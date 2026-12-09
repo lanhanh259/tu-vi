@@ -1,0 +1,40 @@
+0.205	0.935	0.652	Trong “Thap Bat Phi Tinh"thoi ki dau,nguoi xua luan doan
+0.129	0.912	0.730	I6c menh rat vo doan, sao nao nhap vao cung nao cur y nhu vay ma
+0.131	0.890	0.727	doan cat hung, ve sau moi phat trien them, chi y toi "tam phuong tur
+0.129	0.871	0.074	chinh".
+0.193	0.868	0.665	'sau do moi phat trien khai niem "tinh he". Ti vi Dau Sa
+0.129	0.846	0.730	chieu theo truyen thong nay, hir do bat dau Iuru y den to hgp "tinh
+0.129	0.822	0.727	he". Co nhieu cach cuc, hirc la tir tinh chat cia "tinh he" roi phat trien
+0.129	0.801	0.728	thanh. Vi du nhu"Vi Tham dbng hanh”，"That Sat trieu dau". "Tam
+0.129	0.778	0.700	hap Hoa Tham"， v.v..， toan la tinh chait cua to hop tinh he co ban.
+0.203	0.755	0.655	Nhung hau nhan lai co khuynh huong phat trien khong lanh
+0.129	0.732	0.731	manh, do chinh la xem trong cach cuc mot cach qua dang, ma bo sot
+0.129	0.710	0.729	mot dieu, thuc ra cach cuc chinh la tinh he. Vi vay, cuoi doi Minh
+0.129	0.688	0.355	mdi thanh lap nhieu"nguy cach"
+0.476	0.686	0.382	dem nhieu j hi tap nhap vao cach
+0.127	0.667	0.425	cuc tinh he, bien thanh rong ran lan Jon.
+0.203	0.641	0.655	Churong nay thao luan ve cach cuc. Vurong Dinh Chi can cu
+0.127	0.618	0.727	vao bdi canh xia hoi hien dai de gan loc va chi ra nhimg"nguy cach”"
+0.127	0.595	0.729	de ban doc biet duoc y nghia thuc su cia cach cuc, ma khong suy
+0.127	0.573	0.731	diEn mo h6, khi luan doan khong con cau ne vao ten goi cua cach
+0.127	0.550	0.043	CUC.
+0.203	0.528	0.655	Nhieu nguoi thich nhien ciru Dau So, nhung cac sach hien co
+0.127	0.506	0.731	tren thi truong, thong thuong co khuyet diem la thieu thuc te, sao
+0.127	0.483	0.729	chep cia nguoi di trudc qua nhieu, va thurong thain bi hda khoa Dau
+0.127	0.461	0.729	S6. Trong thuc te, muon nghien ciru Dau So chang kho, chi can nhan
+0.127	0.437	0.729	thic dugc mot so' ket cau chi yeu cia tinh he, thi da co the luan doan
+0.127	0.416	0.158	kha chuan xac.
+0.201	0.392	0.655	Cai kh6 cia nguoi moi nghien ciru Dau S6 la, trong cac sach
+0.127	0.370	0.731	thong thuing chi de cap tinh chat cia cac sao d cung menh va cung
+0.127	0.347	0.731	than ma it nhac tdi cac cung khac.Doi voi tinh chat cat hung d cac
+0.127	0.324	0.729	cung nhu tir nt. phu the, tai bach, su nghiep, v.v..chi ndi vai loi van
+0.127	0.303	0.731	tat,do d6 khi luan doan cam thay nghi hoac. VE phuong dien nay，
+0.127	0.279	0.731	ching toi co ve nhu cing co cing khuyet diem. Nhumg do la vi, khi
+0.127	0.257	0.729	ban vE tinh chat cia tinh he, ching toi cung cap cho ban doc mot tieu
+0.129	0.234	0.729	diem, thoat nhin giong nhu chi noi vE truong hop d cung menh （hay
+0.129	0.212	0.729	cuing than）， thuc ra nhimg tinh chat nay deu co the van dung G 12
+0.129	0.187	0.060	cung.
+0.205	0.168	0.652	Vi du nhu "Tir Vi, Tham Lang" & cung Dau, neu cung Dau la
+0.129	0.144	0.729	cung menh, ban doc co the luru y xem co hoi hop luc cat tinh, Loc
+0.127	0.095	0.041	400
+0.472	0.103	0.387	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI

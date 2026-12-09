@@ -1,0 +1,47 @@
+0.213	0.937	0.647	An Long Dirc, khdi tir nam Ti cung Mui, theo chieu thuan ma
+0.133	0.915	0.398	an 12 chi cua nam sinh. （Xem hinh 37）
+0.211	0.893	0.650	An Nguyet Dirc, khdi tir nam Ticung Ti, theo chieu thuan ma
+0.133	0.870	0.396	an 12 chi cua nam sinh. （Xem hinh 38）
+0.209	0.828	0.409	1.8.27.An Thien Dirc, Nien Giai Than
+0.209	0.805	0.548	Khau quyet an Thien Dirc, Nien Giai theo nam sinh：
+0.209	0.779	0.138	Nguyen van：
+0.211	0.760	0.172	天德星君起酉宫；
+0.216	0.738	0.172	顺至生年定其踪，
+0.209	0.714	0.175	年解戌宫逆行去；
+0.214	0.692	0.175	数至生年可解凶，
+0.207	0.668	0.359	Thien Dicc tinh quin khai Dau cung；
+0.207	0.645	0.324	Thuan chi sinh nitn dinh ki tung.
+0.205	0.623	0.376	Nien Giai Tuat cung nghich hanh khie，
+0.205	0.600	0.299	So'chi sinh nien khi giai hung.
+0.205	0.576	0.125	Dich nghia：
+0.205	0.553	0.305	Thien Dic khdi dcung Dau；
+0.203	0.531	0.431	Ei thuan den chi cia nam sinh thi dirng.
+0.205	0.509	0.413	Nien Giai khdi tir cung Tuat dinghich；
+0.205	0.484	0.384	Dem den nam sinh co the giai hung.
+0.285	0.399	0.018	TI
+0.448	0.400	0.041	NGO
+0.637	0.400	0.041	MUI
+0.811	0.400	0.045	THAN
+0.138	0.387	0.066	Nam Thln
+0.316	0.386	0.064	Nam Dau
+0.499	0.384	0.070	Nam Tuil
+0.686	0.388	0.066	Nim Hoi
+0.263	0.344	0.043	THIN
+0.819	0.345	0.047	DAU
+0.137	0.331	0.064	Nam Mui
+0.686	0.331	0.055	Nam Ti
+0.349	0.295	0.294	An Thien Dic theo chi cia narn sinh
+0.265	0.285	0.041	MAo
+0.811	0.287	0.047	TUAT
+0.138	0.273	0.064	Namm Ngo
+0.686	0.273	0.066	Nam Siu
+0.267	0.223	0.039	DAN
+0.450	0.222	0.047	si|
+0.651	0.222	0.027	™i
+0.823	0.225	0.035	HOI
+0.137	0.211	0.054	Nim Ti
+0.318	0.211	0.066	Nam Thin
+0.499	0.210	0.068	Nam MAo
+0.686	0.211	0.066	Naim Din
+0.454	0.158	0.068	H.39
+0.466	0.093	0.396	TRUNG CHAU TU VI BAU SO -TAM HOP PHAI

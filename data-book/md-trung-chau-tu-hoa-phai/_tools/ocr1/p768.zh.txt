@@ -1,0 +1,36 @@
+0.216	0.920	0.572	cung menh, la y tuong: doi turong giao du co duyen vdi menh tao, c6
+0.216	0.897	0.572	Sn turong tot ve menh tao, hoic co dao hoa nhung khong nhat dinh
+0.216	0.873	0.572	se co quan he nhuc duc: sao dao hoa Hoa Loc nhip ia chu ve co
+0.216	0.853	0.569	duyen, nhung neu muon qua lai xac thit thi phai ton tien moi duod
+0.216	0.830	0.182	doi tugng chap nhin.
+0.275	0.808	0.513	• Can cung dien trach khith sao dao hoa Hoa Loc rhip cung
+0.216	0.785	0.572	thien di va chieu cung menh. la g tuong: co duyen phan nhung cung
+0.216	0.765	0.572	thien di lai la cung vi dien trach cia cung dien trachy, sao dao hoa
+0.216	0.742	0.535	Hoa Loc nhip cung thien di ia y tugng: dbil tuong 4i co gis dinh.
+0.271	0.718	0.517	• Cung ditn trach phi Hoa Ki nhip cung tit ni, gip cung tir
+0.216	0.698	0.572	nor c6 H6a Ki ［nam sinh］， la y tugng: nhfeu dao hoa, ma dho hoa la
+0.216	0.677	0.513	nguiil co tien, khong cin menh tao duing tien dE mun dho hom.
+0.271	0.653	0.513	• Cung tit ach phi Hoa Loc nhip cung tir ndr hojc cang dien
+0.216	0.632	0.569	trach, la co hifn tuong dio hoa. Cung phu mdu l cung vi diin trach
+0.212	0.610	0.572	cia cung phu the, co the lay phi cung hoa turong cio. n6 de xem
+0.216	0.588	0.513	ngubi phbi ngliu co dho hoa hay tinh nhan o ben ngoai khong
+0.275	0.568	0.513	• Lic cung tat ach co sao Hon Quytn ［nam sinhl. docung tat
+0.216	0.543	0.572	ach lh cung vi tir nir cia cung phu the, vi vfy la y tugng: ngudi phoi
+0.216	0.518	0.569	ngau truoc khi ket hon di co hinh vi tinh giao: nfu co sao Hoa KJ
+0.212	0.498	0.576	【nam sinh）. thi chi ve trude khi kit hon di co hanh vi vudit ve au
+0.216	0.473	0.048	yem.
+0.271	0.452	0.517	• Nim cung han luru nien den cung phu the （nguyen cuc） phi
+0.219	0.430	0.561	Hon Ki nhap cung thiln di （nguyen cuc） va xung: cung mink
+0.219	0.408	0.565	（nguyen cuc）， t0t nhat khong nfn ket hon, netu khong, sau khi ket
+0.216	0.385	0.569	hon se xiy ra tinh trang doi dai nhau khong nhuy. Gth du nhur nam
+0.216	0.363	0.572	kit hon gip cung han co can Dinh （khong phai la can oia Thai Tue
+0.216	0.342	0.572	Iuru nien）， tic can cung minh cia luu nien （tire can cung phu the cia
+0.216	0.318	0.572	nguyen cuc） khitn Cur Mon Hoa Ki vay co the dyr dodn cubc hon
+0.216	0.295	0.572	nhan niy co ditu kh6 tim kh6 noi, chang han nhur chu durge cha me
+0.216	0.272	0.327	ding y hoic chura chinh thirc nhip tich.
+0.271	0.250	0.454	（21） Co bon huong xem nim nam nir kat hin nihu sau：
+0.271	0.228	0.517	• Xem cung phu the cia nguyen cuc phi H6a Ki nhap cung
+0.216	0.205	0.569	niao, neu la "ngi cung"， bat luan cung nay co tu hba dieu hay khong.
+0.216	0.183	0.569	cing bst kE cung bi phi Hoa Ki xung la cung no bfc cta nguyen cuc
+0.216	0.162	0.572	hay cung tat ich cia nguyen cuc, phin Iom deu ket hon trong dai vin
+0.216	0.138	0.041	nay.

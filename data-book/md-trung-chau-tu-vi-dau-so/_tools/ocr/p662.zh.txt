@@ -1,0 +1,37 @@
+0.144	0.937	0.700	dieu co the thay truoc. Huong hd Kinh Durong va Linh Tinh d cung
+0.142	0.915	0.702	Tuat lai xung khoi Luru Durong cia dai han cung Giap Nge, cho nen
+0.144	0.895	0.380	at se co song gi6, trac trd vE tinh cam.
+0.218	0.872	0.626	Den dai han Dinh Dau （tir 24 deh 33 tuoi），cung phu the cua
+0.144	0.850	0.701	dai han a cung At Mui, va chinh diefu, mugn Thien Dong va Cu Mon
+0.144	0.827	0.702	cua doi cung de an sao, trong dai han Einh Dau Cu Mon Hoa Ki.
+0.144	0.806	0.700	cing vdi sao Hoa Loc cua nguyen cuc t6 hgp thanh tinh he "Ki xung
+0.144	0.786	0.700	Loc"， dong thoi co Thai Am Hoa Loc, Thai Duong Hba QuyEn va
+0.144	0.763	0.702	Thien Luong d cung Ki Hoi hoi chieu. "Am Duong Loc QuyEn" hoi
+0.144	0.741	0.700	hop, vi vay day la van trinh ket hon; nhumg co Luu Duong cia dai
+0.144	0.718	0.700	han va Cu Mon Hoa Ki cing thi cung phu the, nen da ngim phuc
+0.144	0.697	0.702	nguy co; them vao do "Thai Duong, Thien Luong" co Thien Nguyet
+0.144	0.675	0.702	d6ng do, la tinh he chi va benh man tinh thuGc he than kinh, ma
+0.144	0.653	0.702	cung Hoi lai co Dia Kifp, do do cupc tinh duyen nay thuc tinh khong
+0.144	0.631	0.261	dam khen nggi, tang bdc.
+0.220	0.608	0.624	Nam Mau Nge （1978）， cung menh cia luru nien va cung phu
+0.144	0.586	0.700	the cia luru nien cing hoi hop Tham Lang Hoa Loc, lai them cac sao
+0.144	0.565	0.700	dao hoa dong do, vi vay chi ve "thanh hon ma khong co nghi la
+0.144	0.544	0.700	chinh thirc'. T6t nhat la ching ta xem thir tinh huong cung phu the
+0.144	0.522	0.700	cia luru nien （cung Nham Thin）， co Luru Da La dong do, xung hoi vdi
+0.144	0.500	0.437	Da La cia menh ban, cung chang tha khen.
+0.218	0.477	0.624	Cho nen sau khi ket hon vao nam Ki Mui （1979）， vao nam
+0.144	0.455	0.700	Quy Hoi （1983）， cung phu the cia luru nien mugn t6 hop "Thai
+0.144	0.433	0.698	Durong, Thien Lurong" va Thien Nguyet de an sao; bi Kinh Duong
+0.144	0.412	0.698	cia luru nien d cung Siru hpi chieu, dan dong Liru Da cia dai han d
+0.144	0.389	0.699	cung Ti, the la tinh cam vo chong d6 va, nguyen nhan la vi chong sir
+0.144	0.367	0.501	dung ma tiy （benh man tinh thuGc he than kinh）.
+0.218	0.345	0.625	Lai xem cung phic durc （Ki Hoi） cia dai han Dinh Dau, bi
+0.144	0.324	0.696	Luru Durong va Luu Da cia dai van hoi chieu; d tinh ban goic lai co
+0.144	0.302	0.696	Dia Khong va Dia Kiep, them vao do lai hoi chieu Thien Co, Thien
+0.143	0.280	0.699	Mi, Hinu Bat; cho toi muon "Thien Dong, Cur Mon" 6 cung Mui de
+0.144	0.258	0.696	an sao, va "Thai Duong, Thien Lurong"， deu la cac sao hurong trumg
+0.144	0.236	0.224	cho dieu tieng thi phi.
+0.218	0.216	0.620	Con tring hop mot dieu nira la, cung menh cia dai han Dinh
+0.146	0.194	0.692	Dau cing hoi hop voi tinh he dong dang day chinh la tugng trung
+0.144	0.173	0.676	cho tinh than cia menh tao d trong tinh huong rat la b6i roi khd xir.
+0.145	0.129	0.223	KHAM THIEN GIM BI CAP

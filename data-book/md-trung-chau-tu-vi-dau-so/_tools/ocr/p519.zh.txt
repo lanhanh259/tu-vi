@@ -1,0 +1,37 @@
+0.207	0.934	0.682	Mh la. cungmenh oh cung Sihu, ldc nay Thai Am d cung Ti，
+0.121	0.911	0.767	Thau Thnmg i aing Di, chu tinh cia cung menh la Vd Khdc, Tham
+0.118	0.890	0.249	Lang （Xem hinh 108）
+0.201	0.866	0.690	Hai la, cung menh o cung Miri, luic nay Thai Ame cung Ngo.
+0.117	0.843	0.775	Thar Dhrong tcung Than, chu rinh cia cung menh cing la "Vd Khuic，
+0.117	0.820	0.148	Tham lang"
+0.256	0.819	0.190	'.（Xem hinh 169）
+0.201	0.796	0.688	Noi cach khAc, chang ta thir nghien ciru nguti 8o "Thai
+0.115	0.771	0.772	Durong Thai Am giAp menh"， cung menh la hai sao Vi Khdc va
+0.115	0.748	0.772	Tham Lanp. Vi Khic la sao tifh tai, ding thdi con mang chit tinh
+0.113	0.725	0.776	chat di doan, khong hop quain, cho nen cach xir su lai co su quyet
+0.113	0.700	0.776	dodn. Tham Lang la sao chu vE tai nghe ki xho, dong thdi con gibi
+0.111	0.678	0.779	gieo te thi tac. Cho nen luic Vi Khie va Tham Lang cing thu cung
+0.109	0.653	0.669	menh, hai chnd tinh nay c the h6 tuong tao thanh tac dung.
+0.195	0.629	0.696	Mot ngubi neu c rinh quyet doan va nang Iurc quan li tai
+0.111	0.606	0.780	chinh. d5ng thbi con o ki nang chuyen mon ma lai gibi giao te，
+0.111	0.581	0.778	khdng chin noi cing biet, duong nhien la nhan vat thanh cong tren
+0.111	0.557	0.674	thurong truing. Nhung menh auc nay cing co khuytt diem.
+0.195	0.533	0.694	Truroc tien, Vi Khic chi vE cham phat, cho nen chl oo the la
+0.109	0.511	0.643	nhan vat tay trhng lam nen, gian kh6 sang Iap su nghifp.
+0.195	0.488	0.694	Ke aeh, mit xiiu cia Tham Lang la d chim ddm trong tiru
+0.111	0.462	0.778	shkc co bec, do d6 cing d nguy co, nhe thi su nghiep vi vay ma
+0.107	0.438	0.782	khong thufn boi nang thi tham chivl thdng minh nen phem sai lam
+0.109	0.414	0.780	md dln deh tai hoe lao nguc. Bti vi ngut cd menh cc boai nay
+0.109	0.390	0.739	thurdng thich gtb tro, gib tro ma nhap ta dao, drong nhien bat lgi.
+0.191	0.366	0.698	Cho nen ngurti "Thai Drong, Thai Am giap menh"， rat so
+0.105	0.342	0.786	cung menh gAp Kinh Durong. Lic menh d cung Siru, cung tai bach it
+0.107	0.317	0.782	se gAp Liem Trinh, Pha Quan; lic menh d cung Mui, cung tai bach
+0.105	0.293	0.784	cing e BAp Litm Trinh, Pha Quan. Liem Trinh, Pha Quan hoi hop
+0.107	0.270	0.784	woi Kinh Durong d hal cung Siru hoac Mui, se vitifn bac hodcsu
+0.105	0.245	0.491	nghitp ma din dehn kitn tung pham phap.
+0.191	0.222	0.698	Hon nira, bat kf cung menh d cung Siru hay cung Mii, cung
+0.104	0.197	0.783	phuic dirc hr oe Bop Thien Tuong lac ham, cho nen ha "Thai Duog，
+0.105	0.174	0.729	Thai Am gihp menh"， di la menh rot caing chd vt bon ba vat va.
+0.189	0.153	0.700	C6 thu cho rkng "Thhi Duong Thai Am glisp menh' la quy
+0.102	0.126	0.787	ac, thurc re phai co them nhifu difu kien, cung menh khdng g4p
+0.480	0.083	0.407	TRURIG CHAU TU VI BAU BD•TAM HOP PHA！

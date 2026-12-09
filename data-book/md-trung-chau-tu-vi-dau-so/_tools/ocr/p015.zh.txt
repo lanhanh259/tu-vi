@@ -1,0 +1,35 @@
+0.183	0.959	0.729	Phi Tinh phai la mot chi cua Bhc phai Tu Vi Diu Si cing non
+0.094	0.934	0.821	ro len trong thari ki nay. hien dang rat thinh hinh Dai Loanva
+0.092	0.908	0.819	Trung Quac Iuc dia. Dai bieu noi tieng hien nay la Luromg Nhue Du
+0.092	0.881	0.823	煲来崎 mi sur phy cia Luong Nhugc Du la Chu Thanh Ha 周清河，
+0.092	0.856	0.819	mot cao thu tien bai cia Phi Tinh phai, noi dung Tur Vi Diu s6 oia
+0.094	0.830	0.819	phai nay se duroc trinh bay daiy du trong Trung Chiu Tir Vi Daiu sa-
+0.097	0.805	0.563	TiHoa phai cia cing tic gid Nguyin Anh Vi
+0.183	0.779	0.727	Co nhicu nguoi cho ring Tu Vi Bau S6 cua Phi Tinh phai la
+0.094	0.752	0.813	do nguoi cin dai phat minh. So di co su hieulam nay, la du he cu
+0.094	0.726	0.815	nghi rang Tir Vi Driu So phi tinle bi ngh cua Sai Minh Hoinh la can
+0.094	0.703	0.815	nguyen cua Phi Tinh phai. Rat nhiEu nguoi cho ring Tir Vi Dau sa
+0.092	0.676	0.667	cua Phi Tinh phai la do Sai Minh Hoah tu sang che ra.
+0.181	0.649	0.727	Thuc ra. truoc khi Ti Vi Di S6 phi tinh bi nghi luru tnuyen
+0.094	0.624	0.815	rong rai, li luan Tur Vi Dau So cua Phi Tinh phai da xuat hien tir lau
+0.094	0.597	0.813	Va lai. Phi Tinh phai cing co nlueu phan chi, Sai Minh Hoanh cing
+0.092	0.573	0.815	la mot chi phai trong so do'，nhumg la phai dupc nhieu ngubi biet
+0.092	0.550	0.303	den nhat vao thoi ki nay.
+0.181	0.523	0.727	Ngoai inir cac bic tien boi nhu Ong Phic Dy 補裕，Phuromg
+0.092	0.496	0.815	Ngoai Nhin才外人，Ti Tang Sinh 檢常生，va Luromg Nhuge Vng
+0.092	0.471	0.815	無素望 （hoc tro cia Sai Minh Hoanh），v.v...con cd mot s6 nguei it ai
+0.090	0.445	0.815	bit den o Trung Qubc luc dia, rhumg cing la cao thu truyen day
+0.092	0.421	0.816	theo truyEn thong Bic phai Phi Tinh.Ngay nhu o Dai Loan, chi ndii
+0.092	0.394	0.814	soi dong mon cing Iia voi Sai Minh Hoanh, it nhat cing c6 nim
+0.092	0.369	0.816	ngubi. Hon nda, Sai Minh Hoanh trong quyen 1 cua Klim Thien tu
+0.090	0.344	0.815	hdin Tir Vi Driu Sti phi tinh bi nghi cing co nei， "bi nghir la do Gng tip
+0.092	0.319	0.814	dai thanh truyEn thGing Phi tinh Ti Vi Dau So. Cho nen. phai ndi "bi
+0.092	0.294	0.814	nghi" la st hoc cia 6ng duoc Inuyin thira moi ding: Vidu nhu"Phi
+0.092	0.269	0.812	tinh chuyin yin quan quyEY"飛星轉燕關訣 Irong Khaim Thin tie hi
+0.092	0.245	0.812	Ti Vi Dfu st phi tinh bi nghi（Phan Tir Ngu goi la "Phi yeh quyrh
+0.090	0.218	0.812	Iim”療燕度林，ong duoc bi mruyin tir Trung Qubc Iue diavgy da lun
+0.090	0.193	0.812	tnuyen rong rai trudc khi"bi nghi xuat hifn, rat nhieu phai xem na
+0.090	0.174	0.140	la"bibio”.
+0.087	0.080	0.666	* Phai To Vi D6u S6 eia Sai Mich Hodnh eto pi ls "Kham Thits mbn”
+0.087	0.055	0.717	*Xin zem them Nghitn cin Tah Menh hr cia cing Uic pi Nguydn Anh Vo.
+0.090	0.028	0.152	LOI GION THIE！

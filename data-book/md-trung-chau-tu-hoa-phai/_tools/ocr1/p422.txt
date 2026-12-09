@@ -1,0 +1,29 @@
+0.279	0.917	0.506	Công việc hay sự nghiệp phù hợp với hứng thú, có thế vận
+0.219	0.893	0.160	Dụn được sở học.
+0.275	0.872	0.509	Vợ chồng đều thích hợp đi làm hưởng lương hoặc theo ngành
+0.216	0.852	0.297	văn hóa giáo dục, trợ lực lẫn nhau.
+0.283	0.807	0.428	Cung quan lộc phi Hóa Khoa nhập cung phụ mẫu:
+0.279	0.783	0.509	Công việc hay sự nghiệp có thể được cha mẹ, trưởng bối
+0.219	0.762	0.569	quan tâm giúp đỡ, đề bạt, nâng đỡ; việc học thuận lợi, nhậm chức
+0.216	0.740	0.572	bình ốn; đại đa số đêu làm công việc vệ văn, trong cơ cấu lớn hoặc co
+0.216	0.717	0.439	cấu công, dễ thăng tiến, tài năng có chỗ để phát huy.
+0.271	0.695	0.517	Cha mẹ là người sáng suốt, có lí lẽ, gia giáo, thỏa mãn với tố
+0.216	0.673	0.071	nghiệp.
+0.275	0.628	0.260	(4) Cung quan lộc phi Hóa Kị:
+0.275	0.607	0.383	Cung quan lộc phí Hóa Kị nhập cung mệnh:
+0.271	0.583	0.520	Khá bảo thủ, không cầu tiến bộ, tham vọng không lớn, không
+0.216	0.563	0.108	có hoài bão.
+0.268	0.542	0.524	Công việc hay sự nghiệp đều không được thuận lợi, vất và
+0.216	0.453	0.532	cơ nghiệp, không do ý muốn, thì nên làm ăn nhỏ sẽ ổn định hơn.
+0.271	0.430	0.517	Dù có tiền trong tay cũng than túng thiếu, rất khó mượn tiên
+0.212	0.408	0.097	mệnh tạo.
+0.279	0.362	0.401	Cung quan lộc phi Hóa Kị nhập cung huynh đệ
+0.279	0.343	0.506	Công việc hay sự nghiệp đêu không thuận lợi, sẽ xảy ra tình
+0.212	0.320	0.138	trạng đứt đoạn.
+0.275	0.298	0.509	Sự nghiệp lỗ vên khó chống đỡ, sinh kể gia đình thu không
+0.219	0.277	0.446	ằng chi, công việc làm gặp nhiều phiên phúc, rắc rối.
+0.271	0.253	0.357	Anh chị em không trợ lực, mạnh ai nấy lo.
+0.271	0.232	0.520	Dễ phạm tiều nhân, phần nhiu dễ bị bạn bè ánh hưởng phát
+0.212	0.210	0.245	triên theo chiều hướng xãu.
+0.271	0.165	0.398	Cung quan lộc phi Hóa Kị nhập cung phu thê:
+0.268	0.145	0.524	Là Thủy Mệnh Kị, sự nghiệp có biến động thay đổi lón, nên

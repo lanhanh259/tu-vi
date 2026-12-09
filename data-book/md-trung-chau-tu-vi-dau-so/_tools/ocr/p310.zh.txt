@@ -1,0 +1,36 @@
+0.211	0.937	0.191	（11） Thien Tuong
+0.211	0.914	0.639	Thien Tuong G cung tat ach, chi vE benh & bang quang, nieu
+0.136	0.892	0.717	dao, co lic cing chi va benh d tii mat; ciing chi ve cac benh do than
+0.136	0.870	0.719	thuy mat dieu hoa gay ra, nhu tieu duong, soi than, soi bang quang：
+0.136	0.847	0.717	cing chu ve cac benh ngoai da, nhur di img da, benh soi （thap chan），
+0.136	0.826	0.717	benh nam ngoai da. Neu gap Hong Loan, Thien Hi, Ham Tri, Thien
+0.138	0.804	0.717	Dieu, thi chi vE nudc tieu duc （gonorrhoea）， benh lau, giang mai.
+0.136	0.781	0.474	Gap sat tinh, thi chi ve benh tinh duc kho tri.
+0.214	0.758	0.639	Thien Tuong o cung tat ach co Kinh Duong, Da La, Thien
+0.138	0.735	0.715	Hinh hoi chieu, chu ve phong thap, dau xuong. tim suy nhurgc, tay
+0.136	0.714	0.285	chan bai liet, mat cam giac.
+0.214	0.691	0.639	Thien Tuong co Hoa Tinh, Linh Tinh, Thien Nguyet hoi
+0.136	0.669	0.659	chieu, chi ve cam mao, sot ret, cing chi ve benh nam ngoai da.
+0.214	0.648	0.641	Thien Tuong o cung tat ach, doi cung co "Tir Vi, Pha Quan"
+0.136	0.625	0.717	vay chieu; nhumg Pha Quan khong Hoa Loc, cung khong dugc Loc
+0.136	0.602	0.715	Tan dbng do, la tien thien bat ric. Neu van trung nien, van nien ma
+0.136	0.580	0.466	gip tinh he nay thi chi va hau thien hao ton.
+0.214	0.536	0.189	（12） Thien Luong
+0.214	0.513	0.637	Thien Luong thi cung tat ach, phain nhieu co the khien benh
+0.135	0.491	0.717	tat chuyen nguy thanh an. Nhumg neu co sat tinh hoi chieu, thi mac
+0.138	0.468	0.715	benh ning roi moi lanh benh, nho nang luc Thien Luong tieu tai giai
+0.138	0.446	0.051	kho.
+0.214	0.424	0.639	Thien Luong chi ve benh da day, ruot, roi loan tieu hoa；
+0.135	0.401	0.655	Thien Luong o hai cung Dan hoac Than, chi vE dau bung kinh.
+0.213	0.380	0.637	Thien Luong co Kinh Duong, Da La, Thien Hinh dong do
+0.137	0.357	0.711	hoic hoi chieu, chi ve ngoai thurong & tay chan, hoic gan cot bi ton
+0.137	0.335	0.713	thuong; cing chi vE nguc, eo, lumng bi thurong, hoic viem ruot thira，
+0.138	0.312	0.255	hoac viem ruot cap tinh.
+0.214	0.291	0.637	Thien Luong co Hoa Tinh, Linh Tinh dong do, chi ve nhet，
+0.138	0.270	0.710	khai u, phi thing; cing chi vE ung thu vi, ung thu da day, neu gip
+0.138	0.246	0.441	them Hoa Ki, Thien Hinh thi cang nghiem.
+0.213	0.225	0.635	Thien Luong co Dia Kiep, Dia Khong, Dai Hao ding d6 hoic
+0.137	0.202	0.651	hoi chieu, chi vE phong thaip, benh te nhirc tay chan minh may.
+0.213	0.181	0.633	Thien Lurong co Thien Nguyet, Am Sat dong d6, thi dE mac
+0.136	0.158	0.641	benh dich, cam cum, cac chimg choang ngat co tinh hu nhurgc.
+0.138	0.114	0.230	KHAM THIEN GIAM BI CAP

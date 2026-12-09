@@ -1,0 +1,33 @@
+0.308	0.919	0.290	3.3.THUOC TINH NGO HANH COA CAC SAO
+0.344	0.874	0.349	Lay ngi hanh lam phuong thic phin tich sirc manh I6m nho
+0.308	0.852	0.385	cua cac sao, tuy khing ling man duy mi nhu Thiu Thien phai （thin
+0.308	0.832	0.385	hda cic sao bing cic nhin vit trong truyen Phong Thin didn nghin），
+0.308	0.810	0.387	nhung neiu chc ban hifu ro tinh chat cia kim, mfs, thiy, hoa, tha
+0.308	0.786	0.385	trong cuie sing thuing nhat. co the tiy lic nim duoc g tugng cia
+0.308	0.766	0.385	ching, vi diin diin theo chi l nay dE phin bift tinh chat cia chic sao，
+0.308	0.744	0.382	hifu ro bith hoa cia chc sao 6 12 cung vi khic nhau, biet duoc biei
+0.308	0.721	0.387	hoo cin chic sao lic gip si hda, thi Nic gip cac loi phu tinh, hung
+0.305	0.699	0.387	tinb se khdng bi roi logn. Difu quan trong hon la, trong quh trinh
+0.305	0.678	0.387	Iuin dodin menh vin, cic ban nhin qua len co thf thily duoc hudng
+0.308	0.655	0.323	“hoa khi" cia sao dE dua ra Wi gili doin khGp voi thuc tE，
+0.346	0.635	0.346	Trong Ti Vi Diu S5, tinh chit cia che sao c6 lien quan voi
+0.308	0.614	0.387	ngi hinh sinh khlc, vi viy nftu themn t hba, se theo d6 mh coy
+0.308	0.591	0.385	nghin: nang Ven, Lam thay dot, holc giy tro ngail.. khith tinh ngd
+0.308	0.567	0.385	hanbh vdin co cia cic sao se co che cich giai thich khac nhau. Boi vi，
+0.305	0.547	0.387	ngay ch cing Ih sao thude mnbe hay thude hoa, thi tinh chat cia che
+0.308	0.524	0.387	sa0 cing di co nhieu chi khkc nhau, hubing h6 co them cic tic dong
+0.308	0.502	0.385	cia nir h6a? Do d6, mudn luln gili nh hoa mot cich ro ring, e rang
+0.305	0.480	0.269	con phai xem xet tinh chst ngi hinh cia che sao
+0.344	0.456	0.349	Trong Ti Vi Diu S5 Tu Hbe phit, Nic lujn dodn thot ditm
+0.308	0.431	0.387	ing nghifm su vik, thong thuing L tim cung tring ditp va dsi img
+0.305	0.412	0.387	giina tie hoa cia nguyin cuc vi ti hbo （dai van）， va voi ti hoa （luru
+0.305	0.392	0.387	ntenl nhumg phan nhifu Lai it chi y sr dsi ing cis cung chirc. Vidu
+0.305	0.369	0.387	nhu lujn vE thi cir hay ching nhin, co Nic phai lay cung han phu
+0.308	0.350	0.379	mlu tring ditp voi cung, quan le dE nghitm chimg, c6 lic phai l5
+0.308	0.263	0.385	ngi hanh cia ching cing thufc pham vi tham khio de gisi doin
+0.308	0.241	0.385	ditim ing nghifm, vi du nhu lic dai vin dihn cung co Thhi Duong
+0.308	0.221	0.385	Thai Am H6a Ki, thi sur vife co the co lien quan dein cha me, hic gip
+0.305	0.199	0.387	cung han Iunu nien c6 Hba Tinh hay Linh Tinh, c6 the la thoi diem
+0.308	0.177	0.382	xiy ra sur kifn dot ngit: Nic hinh han huru nitn den cung co Thier
+0.308	0.126	0.021	322
+0.492	0.130	0.197	TRLNGCHAU TU SIDAL SO-TU HOA PHAH

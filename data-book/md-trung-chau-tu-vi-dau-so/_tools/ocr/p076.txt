@@ -1,0 +1,34 @@
+0.211	0.935	0.470	Người sinh năm Dân Ngọ Tuất heo mặt đen;
+0.211	0.914	0.444	Người sinh năm Tị Dậu Sửu cọp gầm thét.
+0.209	0.871	0.651	Kiếp Sát lấy tam hợp cục để định vị, ví dụ như Thân Tí Thin
+0.131	0.845	0.731	tam hợp thủy cục, vị trí Tuyệt của thủy cục là Tị, an Kiếp Sát ở đây.
+0.133	0.823	0.727	Vi vậy Dân Ngọ Tuất tam hợp hoa cục, vị trí Tuyệt ở cung Hợi, an
+0.131	0.800	0.731	Kiếp Sát ở cung Hợi. Hợi Mão Mùi tam hợp mộc cục, an Kiếp Sát ở
+0.131	0.777	0.694	cung Thân; Tị Dậu Sửu tam hợp kim cục, an Kiếp Sát ở cung Dần.
+0.207	0.756	0.655	Còn một cách nhớ đơn giản khác là, Kiếp Sát ở trước Hoa Cái
+0.131	0.732	0.669	một cung. Ví dụ Hóa Cái ở cung Mùi, thì Kiếp Sát ở cung Thân.
+0.205	0.688	0.195	1.8.25 An Đại Hao
+0.205	0.666	0.497	Khẩu quyết an Đại Hao theo chi của năm sinh.
+0.205	0.640	0.140	Nguyên văn:
+0.205	0.620	0.177	12m# ***t*;
+0.207	0.597	0.172	F01it-ğ
+0.205	0.574	0.175	FO NE PA i€*3# 14;
+0.211	0.552	0.172	**R*TT#.
+0.203	0.527	0.322	Đăn dụng niên chi khứ đối xung;
+0.203	0.505	0.309	Âm dương di vị quá nhất cung.
+0.203	0.483	0.320	Dương thuận âm nghịch di kì vị;
+0.203	0.457	0.341	Đại Hao nguyên lai bất khả phùng.
+0.201	0.434	0.125	Dịch nghĩa:
+0.201	0.411	0.491	Dùng cung đối xung với cung có chi của năm;
+0.203	0.390	0.343	Âm dương dời vị qua một cung.
+0.203	0.367	0.407	Dương thuận âm nghịch thay đổi chỗ;
+0.201	0.342	0.335	Đại Hao vốn là không nên gặp.
+0.201	0.298	0.663	Phương pháp an Đại Hao là, ở đối cung của cung độ có chi
+0.125	0.275	0.737	của năm sinh, an Đại Hao trước một cung hoặc sau một cung. Dương
+0.127	0.251	0.690	chi đi thuận là trước một cung, âm chi đi nghịch là sau một cung.
+0.203	0.205	0.659	1.8.26. An Phi Liêm, Phá Toái, Hoa Cái, Hàm Trì, Long Đức,
+0.127	0.184	0.136	Nguyệt Đức
+0.203	0.160	0.659	Khẩu quyết an Phi Liêm, Phá Toái, Hoa Cái, Hàm Trì, Long
+0.129	0.138	0.427	Đức, Nguyệt Đức theo chi của năm sinh.
+0.127	0.091	0.029	80
+0.466	0.093	0.396	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI

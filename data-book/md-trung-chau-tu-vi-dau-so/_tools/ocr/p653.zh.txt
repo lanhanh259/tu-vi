@@ -1,0 +1,43 @@
+0.140	0.933	0.717	ngvoi biet, do la "Kien Hinh tam ngau". Day la ki thuat luan doan bi
+0.138	0.913	0.483	truyen cua phai Trung Chau Vurong Dinh Chi.
+0.211	0.890	0.644	Goi la "Kien tinh tam ngau" （gip sao thi tim doi）， bdi vi trong
+0.137	0.866	0.720	Dau Sa co nhieu “sao doi, khi gap mot minh thi sirc manh hiru han，
+0.137	0.844	0.720	nhumg khi xuat hien thanh doi thi sirc manh tang cuomg. Dai voi
+0.137	0.824	0.717	diem nay, thuc ra co nhan ciing da tiet 16 dbi chit. Vi du nhur ca nhan
+0.135	0.801	0.722	dura ra nguyen tac"phing Phi khan Tuong” （gp Thien Phi thi phai
+0.135	0.777	0.720	xem Thien Tudng）， "phing Tuong khan Phu" （gap Thien Tuong thi
+0.135	0.755	0.721	phai xem Thien Phu）， boi vi Thien Phi va Thien Tuong la "sao doi.
+0.135	0.733	0.695	Nhumg vi co nhan thich gitr bi mat, cho nen chi n6i so qua ma thoi.
+0.207	0.711	0.647	Dudi day ching toi xin liet ke mot s6 "'sao doi" de ban doc
+0.133	0.692	0.119	tham khao.
+0.207	0.665	0.651	Chinh dieu： "Thien Phd, Thien Tuong”： "Thai Am, Thai
+0.133	0.643	0.674	Duong"："Thien Dong. Thien Luong”； "Liem Trinh, Tham Lang”
+0.207	0.621	0.589	Phu dieu： "Ta Phu, Hin Bat"： "Thien Khoi, Thien Viet"
+0.205	0.597	0.586	Ta dieu： "Van Xuong, Vin Khic'；"LGc Ton, Thien Ma"
+0.205	0.576	0.651	Tap difu： "Hong Loan, Thien Hi"； "Ham Tri, Dai Hao"；
+0.131	0.552	0.725	"Long Tri, Phuong Cac”； "An Quang. Thien Quy"： "Tam Thai, Bat
+0.131	0.531	0.727	Toa"："Ca Than, Qua Tu"； "Thien Kh6c, Thien Hu"； "Thien Phiic，
+0.131	0.508	0.368	Thien Tho”："Dai Phu, Phong Cao"
+0.205	0.485	0.647	Nhumg the nao moi gpi la "sao doi"' xuat hien? Sirc manh Iom
+0.131	0.462	0.725	nho cia no co the dura vao nguyen tac se thuat durbi day de dinh，
+0.131	0.440	0.696	Trong hinh 263, ching toi dua ra 4 tinh huong"sao doi" xuat hien.
+0.287	0.397	0.018	T！
+0.454	0.397	0.041	NGO
+0.641	0.398	0.033	MUI
+0.807	0.399	0.045	THAN
+0.314	0.384	0.074	Van Xuog
+0.678	0.386	0.066	Van Khuc
+0.267	0.342	0.043	THIN
+0.815	0.344	0.045	DAU|
+0.267	0.283	0.041	MAO
+0.809	0.289	0.049	TUAT
+0.692	0.273	0.055	hal Duon
+0.692	0.261	0.045	hitn Hu
+0.604	0.244	0.039	上
+0.269	0.225	0.043	DAN|
+0.454	0.226	0.047	suu|
+0.819	0.233	0.035	HOl
+0.135	0.214	0.072	Thitn Khde
+0.456	0.150	0.076	H.263
+0.471	0.103	0.386	TRUNG CHAU TO VI BAU SO-TAM HOP PHAI
+0.131	0.095	0.037	658

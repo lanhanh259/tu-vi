@@ -1,0 +1,37 @@
+0.131	0.937	0.181	chủ về phúc lớn.
+0.211	0.916	0.643	Thiên Y * * là Thái Âm ở cung Ngọ, còn có tên là "Hàn
+0.133	0.893	0.723	Nguyệt" * A, chủ về giàu tình cảm, nhiều ảo tưởng, hoặc đa tình;
+0.133	0.871	0.674	bất lợi về kết hôn lần đầu, hoặc vì kết hôn lần đầu mà bị đà kích.
+0.211	0.849	0.646	Thiên khuê * ‡ là Thái Âm ở cung Mùi. Tuy chợt âm chợt
+0.133	0.825	0.723	dương, lúc nóng lúc lạnh, nhưng tính tình hào sảng. Có điều người
+0.131	0.802	0.343	sinh vào cung này bất lợi về mẹ.
+0.211	0.781	0.645	Thiên hoàng kit là Thái Âm ở cung Thân, chủ về là phúc
+0.133	0.757	0.723	dây lộc trọng, giỏi ứng biên, có thủ đoạn, nhiều ảo tưởng, có hùng
+0.131	0.735	0.423	tâm, sự nghiệp có thể phát triển lớn lao.
+0.211	0.713	0.645	Thiên tường * #* là Thái Âm ở cung Dậu, có thể phú quý, chi
+0.133	0.690	0.214	bất lợi về hôn nhân.
+0.209	0.668	0.649	Thiên trợ k8h là Thái Âm ở cung Tuất, còn gọi là "Nguyệt
+0.133	0.645	0.723	chiếu hàn đàm" (Trăng chiếu đằm nước lạnh), chủ về người thông
+0.133	0.622	0.723	minh cơ trí, giàu tình cảm nên gần như mềm yếu, nhưng có thể phú
+0.133	0.599	0.053	quý.
+0.211	0.578	0.649	Thiên triều *#A là Thái Âm ở cung Hợi, còn gọi là "Nguyệt
+0.131	0.555	0.725	lãng thiên môn", chủ về nhiều mưu lược, giỏi kế hoạch; nếu Hóa Kị
+0.133	0.532	0.357	thì trái lại, sẽ có nhiều thành tích.
+0.209	0.488	0.649	Trên là khái quát các đặc tính của Thái Âm ở 12 cung độ.
+0.133	0.463	0.723	Dưới đây là thể lệ thích hợp áp dụng cho tình hình chung của 12
+0.133	0.440	0.095	cung độ.
+0.209	0.420	0.645	Phàm Thái Âm nhập mệnh, thành Thái Âm độc tọa, nam
+0.133	0.396	0.723	mệnh hay nữ mệnh đều bất lợi về người thân phái nữ. Nam mệnh thì
+0.133	0.374	0.723	nên lưu chú ý mẹ, mẹ mất thì lưu ý vợ, vợ mất thì lưu ý con gái; nữ
+0.131	0.351	0.725	mệnh thì lưu ý mẹ, mẹ mất thì lưu ý bản thân (thực ra là bất lợi về
+0.131	0.329	0.725	người phối ngẫu), ở tuổi vãn niên thì nên lưu ý con gái. Người sinh
+0.133	0.305	0.594	ban ngày thì càng tệ, người sinh vào ban đêm thì khá tốt.
+0.211	0.285	0.641	Thái Âm thủ mệnh, nam nữ đều dễ được người khác giới yêu
+0.133	0.261	0.719	thích, nhập cung miếu thì càng nghiệm; cung hãm thì chưa chắc
+0.133	0.239	0.719	đúng: người sinh vào ban đêm thì xử sự bằng tình cảm, người sinh
+0.133	0.217	0.719	ban ngày thì không dễ gì xử sự bằng tình cảm. Thông thường, trong
+0.131	0.195	0.565	hôn nhân hoặc tình yêu đều dễ sinh sóng gió, trắc trở.
+0.209	0.172	0.643	Thái Âm ở cung mệnh, chủ về hướng nội, nhưng giòi dùng
+0.131	0.149	0.719	tâm kế, ôn hòa thắng thắn, thông minh nhanh trí, tháo vát; nam
+0.131	0.104	0.234	KHÂM THIÊN GIÁM BÍ CẤP
+0.803	0.102	0.039	231

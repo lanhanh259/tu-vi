@@ -1,0 +1,37 @@
+0.152	0.928	0.718	di kinh nguyer khong difu hea. Liem Trinh Hia Ki pap sao sit.
+0.148	0.904	0.551	hinh rhi ve ung thu mau. hoac thieu mau bam sinh.
+0.226	0.885	0.644	Lffn Trinh la sao dao hoa thir, vi vay com chi ve thi dim. y
+0.148	0.861	0.662	dam. di tinh. benh liu. ginng mai, va cac benh ve tinh duc khac.
+0.225	0.841	0.644	Liem Trinh thi cung tal ach. cang chi ve de mic caic benh
+0.143	0.818	0.726	cam cim:pap Thien Nguyet, thi cam mao trifn mifn.gay nen di img
+0.144	0.793	0.232	mui.di img khi guan.
+0.221	0.774	0.648	Neu Liem Trinh Hoa Ki, gap sat tinh, Dia Kh6ng, Dia Kiep,ti
+0.141	0.751	0.728	Co tai nan chay mau. Gap them Thien Hinh thi cang nghiem; neu khong
+0.141	0.729	0.686	c6 Thien Hinh. cing chi ve benh tat ve mau mi, nhe thi de coi mun.
+0.219	0.706	0.650	Lien Trinh co Tham Lang dbng do, nam menh chi ve mong
+0.139	0.684	0.732	finh. di tinh: nir menh chi ve dau bung kinh, hoic benh tir cung. Gap
+0.137	0.661	0.734	cac sao sat, ki. hinh, hao va Dia Khong, Dia Kiep, thi cd khd ning mic
+0.135	0.639	0.738	benh ung thur duing sinh duc; neu cac sao sat, ki nhe, nir menh chi ve
+0.135	0.615	0.733	benh lech hir cung, hoaic benh kin cia phu nir. Chi gap Hoa Tinh, nam
+0.135	0.593	0.647	menh va nu menh deu chi vE dau that lumg, dau tirc vung gan.
+0.213	0.569	0.655	Liem Trinh co Thien Tudng dong d6, chi ve benh tieu
+0.133	0.546	0.737	duing, hoac sti bang quang hay sbi than. NEu gip cac sao dao hoa，
+0.133	0.523	0.735	nhu H6ng Loan, Thien Hi, Ham Tri, Thien Dieu, thi chi ve cac benh
+0.131	0.500	0.741	lien quan den tinh duc nhu benh lau, nudc tieu duc （gonorrhoea），
+0.129	0.477	0.692	Y.v... Nam menh con chi ve di tinh, phdi nir thi cac benh am hu.
+0.209	0.453	0.661	Liem Trinh co That Sat dong do, chu vE ldc be nhieu benh, lao
+0.129	0.431	0.741	ph6i, ho, ho ra mbu. Neu gip Kinh Duong, thi chi ve dai tien ra
+0.129	0.406	0.743	mdu: Bap Hoa Ki, Thien Hinh, sat tinh nang thi chu ve ung thur ruot，
+0.129	0.384	0.405	hokc bat ngo bi thurong ma chay mdu.
+0.207	0.360	0.665	Liem Trinh co Pha Quan d6ng de, cing chi vE benh sbi than，
+0.127	0.337	0.744	sbi bang quangi neu Hda Ki va gap them sat tinh, thi co kha ning
+0.129	0.318	0.437	phai phau thuat, hokc mat co nhieu theo.
+0.205	0.272	0.154	（7） Thien Phi
+0.203	0.246	0.670	Thien Phi thi cung tst ach, th6ng thuong chi ve benh da
+0.125	0.222	0.748	day. curbc khi （te phi chan）. phi thing, te liet do thap khl, c6i trudmg.
+0.205	0.198	0.665	Neu hoi chieu voi Hoa Cai, Thien Tai, la th6 bi moe lam ton
+0.121	0.175	0.591	thuong. chi ve cac chimg bu6n non, r6i loan nhip tim.
+0.203	0.152	0.669	Do chi ve dau da day, neu Bip cac sao thube hba, se chu va
+0.121	0.128	0.749	vi nhiet, cing chi ve cac chimg h6i mieng sau rang, nhot & lubi; neu
+0.115	0.076	0.043	310
+0.476	0.083	0.397	TRUNG CHAU TU VI DAU BO-TAM HOP PHAI

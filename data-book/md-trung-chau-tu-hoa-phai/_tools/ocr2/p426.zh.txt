@@ -1,0 +1,37 @@
+0.349	0.919	0.346	Thien Phi la sao khong co tie hoa, vi khong cin thiett: co
+0.308	0.899	0.387	thuyet khac la, do thupe tinh ngi hanih lh tho, tho thi thich yen tinh，
+0.308	0.877	0.387	khong thich dong, ding thi gi6 bui nsi Jen tir phia, chain ding Iim la
+0.308	0.855	0.387	nui l6, dat nit, d6 co the khing phli lh hitn tyng tot. Lic Thien
+0.308	0.833	0.387	Phi xust hitn o cung minh, cung ti bach hoje cung quan l6c, doil
+0.305	0.811	0.146	ngubi thuc tE se the nho？
+0.346	0.790	0.349	Cung minh co Thitn Phi la ngubi trim 6n, co tinh "thu vao”.
+0.308	0.769	0.387	bung do coi mo, rong ral: tuy khing phli rat khodng dot, lgc quan，
+0.308	0.747	0.387	nhung co the omn vdo long moi nifmn vui, nifm hanh phais, Ln nbi bi
+0.308	0.724	0.385	thuong, bat ci cim nhin cay dlng ngot bui nio cing co the gio
+0.308	0.704	0.387	trong tiim, di khong chiu noi vin cln ring chiu dung, khbng dE 16 ra
+0.305	0.680	0.390	ben ngoai. Co the noi ho lh nguot co cing phu him duong khd cao.
+0.308	0.658	0.387	se chd ding boi dhp bin thin nhung se khdng chd ding bifu l6 thai
+0.308	0.638	0.387	46. Hai cha "tich cuc dsi vol ngubi Thitn Phd thi minh thuing
+0.308	0.616	0.385	thuing Ia cliu tric thien ning o ben trong tim hon：； con doi voi vied
+0.308	0.596	0.387	in mic, di dimg thi phhi o6 chat luong cao cho hop voi "thin phin".
+0.308	0.574	0.385	Tuy trong ho trfm tinh, trang trong, doan trang, c mbt pho triet hos
+0.308	0.551	0.385	vE cufe sting cia rieng minh, nhung se khdng Lim gi vuot qud tim
+0.308	0.530	0.387	tay, mi co khuynh huSng o yin voi hifh trang. Tuy nhien, Thien Pha
+0.308	0.507	0.387	hosic t6 hop tinh he Thien Phi tha minh cang la ngubl co ube vong
+0.308	0.487	0.385	theo dudi mot the gioi diy bilih ding thay dsi khion lubng: c6 difu，
+0.308	0.465	0.387	dai da s5 deu lo xa, doi voi vien cinh tuong Iai ho cim thay khong
+0.308	0.443	0.385	xhie dinh, khitin cho nguoi Thitn Phi thi minh se Lly thsi do bbo thal
+0.310	0.423	0.169	16 d5i mlt vot cufc doi oua ho
+0.349	0.401	0.346	Cung tai bach duroc dinh vi lh cia ng6 giso dich, duong nhien
+0.308	0.379	0.387	dai bieu cho tai nghi, nghe chuyin mon, so trubng dic bift va
+0.308	0.355	0.387	phurong thic kitin tien miu sinh cis duong su. Vi vay. nguoi Thien
+0.308	0.333	0.385	Phi o cung tai bgch, co ning iuc quy hopch, gibi vach phuong an ke
+0.308	0.313	0.385	hogch o quy mo Ion, thuc hitn chc kE hogch hay giao dich kim ngach
+0.308	0.293	0.385	kha lon. cing c kha ning dim nhifm chire vu c5 viin lSu dai. Nguoil
+0.308	0.271	0.385	c6 Thien Phi tga cung tai bach, chiic v tat nhien khing thsip.
+0.308	0.247	0.385	thuing la ngubl o cap quin i mi khing phai lh nhin vien nghitp
+0.308	0.227	0.385	vu marketing. Vi Thitn Phi liy trinh d6 va noi him & mic d6 cao
+0.308	0.189	0.385	*Khic voi quan ditm cia phai Toung Chfs Vuong Diah Chi, xin tham kio Trung
+0.308	0.172	0.331	Chde Ti Vi Diu Si- Tom Hep phdi cin cing te git Nguyln Anh va.
+0.308	0.135	0.021	426
+0.495	0.140	0.197	TRENG CHAE TU VI DAU SO-TU HOA PHAI

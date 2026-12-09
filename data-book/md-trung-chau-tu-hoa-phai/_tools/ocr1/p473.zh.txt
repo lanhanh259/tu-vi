@@ -1,0 +1,38 @@
+0.216	0.920	0.572	Ki ［nam sinh］， can cung khitn sao B Hoa Quytn, ve ci tinh se khac
+0.216	0.897	0.572	noan toin voi truing hop sao A Hoa Ki Inim sinhl, can cung khien
+0.216	0.877	0.204	Sa0 A lai tu Hba Quyen.
+0.275	0.855	0.513	Rat nhieu nguii nghien cinu Tir Vi Dau S6 Ti Hoa phai cam
+0.216	0.833	0.569	thay ma ha, mat phuong huong doi vGi vife dinh vi can cung tu hoa.
+0.216	0.810	0.572	Neu cac ban dinh nghia no la "oo che phong ve" thi tinh hinh se ro
+0.216	0.788	0.572	ring hom; c6 the noi day Ia ding thai phan dmg, cing co nguoi giai
+0.216	0.767	0.572	thich no la cung "tiet khi". Nhug xin chc ban dimg cho rang "tiet
+0.216	0.743	0.572	khi" la “chuyen xau". Neu trong mot cung khong co tir hoa ［nim
+0.216	0.722	0.572	sinh］ hoic tar hoa Idai van）， co thf true tiep xem xet vin de tur hoa
+0.216	0.700	0.572	khong? Ve li luan Ih khong duoc. Nhung nfu cung nay la cung
+0.216	0.678	0.572	menh, cung quan Ioc hay cung tai bach cia dai van, thi phai xet din
+0.216	0.655	0.572	viin de ty hda. Vi ba cung nay tuong quan mft thiet vGi cuoc sding
+0.216	0.633	0.572	thuong ngiy. Con nfu cung phu the khong co ti hon ［nam sinh］
+0.215	0.611	0.573	hasc tir hoa ［doi van］ thi co luin din vin de tu hoa khiong? Dip an
+0.216	0.588	0.572	Khing dinh ln kiong. Gih thiat trong thue t menh too da ket hon.
+0.216	0.568	0.572	vay tinh trang vo chong tde dong Iln nhau nhit dinh se co, cho nen
+0.216	0.545	0.572	mot khi da ket hon, thi duong nhien da khoi dong he thong can cung
+0.216	0.522	0.572	turhoa. Ngoii ra, can cung luru nien phi t hoa caing co the khoi ding
+0.216	0.500	0.219	he thbing can cung tur hoa.
+0.271	0.478	0.517	Vidu nhur mot ching tral dang di tren duing vio ban dem，
+0.216	0.455	0.572	d0t nhen bi mot rgudi phu nir om hin, lie do dong thc phan img
+0.216	0.435	0.572	ctn chaing trai oe nhur th nho? Vin de nay phai chn ci hien tuong tr
+0.216	0.412	0.572	hoa de luan giat: tly theo cung tu Hoa Loc, tu Hoa Quyitn, tu H6a
+0.216	0.390	0.572	Khoa, hay tu Hoa Kj ma ching trai se co dong thai phan dmg khac
+0.216	0.368	0.052	nhaui
+0.275	0.347	0.517	Mot ngubi cung menh c6 H6a Ki ［nam sinh］， se chi ve khong
+0.219	0.323	0.569	thich giao du, cing khong thich noi chuyin voi ngubi la, trong doan
+0.219	0.302	0.569	the cing se khong boc 16 bin than; gop tinh trang bi doi xir v6 lt, tuy
+0.216	0.280	0.572	trong long c6 tinh todn nhung se nhin, khong noi ra; nhumg tnuing
+0.216	0.260	0.572	hop c ty Hda Ki thi se khong thay hien tuong "nubt nu6c mat, nhin
+0.216	0.237	0.572	nhuc, Cung tai bach co Hoa Quyin Ia nguoi gioi kitm tien, vifc gi
+0.216	0.215	0.572	cing c6 stic Lim cho t6t, lay thai do nghiem tic de thuc hifn cho
+0.219	0.193	0.569	khong n6i suong: ho lam vife tich auc, cham chi de tao dung sur
+0.216	0.170	0.572	nghiep: nhung lic sao Hoa Quyin trong cung tai bach lai tu Hoa
+0.219	0.148	0.569	Quyien, se co hien tugng the nao? Trubc tien de sang mot ben khoan
+0.219	0.100	0.033	474
+0.494	0.105	0.290	TRUNG CHAL TUYIDAL SO-T HOA PHAI

@@ -1,0 +1,34 @@
+0.308	0.919	0.208	4.13. HINH PHG CUA THAT SAT
+0.349	0.875	0.213	4.13.1. Y tugng co bin cia Thit Sat
+0.349	0.832	0.067	Gioi thieu：
+0.349	0.811	0.346	That Sst Ii sao thir 6 cia Nam Dfu, thube kim ma con c6 tinh
+0.308	0.788	0.387	hoa, cho nen la dai sit tuing trong Diu Sf, vi vay g tuong cia That
+0.308	0.766	0.385	Sdt la kieu ding thifn chith, hay chlng d5i, tinh hijp tijp, dbe Iip.
+0.308	0.744	0.387	dim mao hitm, qus dodn va tich cwc cao d6. H6a khi lam "tudng，
+0.308	0.722	0.387	con chi vE "quyen'， dic bift la lc o6 Ti Vi d5ng cung hay hei chitu
+0.308	0.699	0.385	thi cing nfng. That Sit chi ve"sit phot tifu dieu'， con chi vE nguy
+0.308	0.678	0.387	hitim, Ia thin chitin diu, coi phong ding minh co mang tinh chat
+0.308	0.658	0.059	“c6 khac".
+0.349	0.636	0.062	Tinh chit
+0.346	0.613	0.349	（1） Tinh cia That Sut hip tip, ning nay. khs cuong nghi. co
+0.308	0.591	0.387	khi khai diing minh, hung hin, co nling Iuc canh tranh, khong thich
+0.308	0.569	0.177	bi nguoi khac uoc thac, qudn LL
+0.346	0.549	0.346	（2） Dim xung phong, dim myo hifm, dim doi mjt voi nguy
+0.308	0.527	0.387	nan, dim khitu chith voi quyfn uy. nhumg gii tlin clng mi khong
+0.308	0.503	0.082	gioi thi thanh
+0.344	0.483	0.349	（3） Hi nb ai lac dfu l rao ske mit nhung sau khi phit diet rai
+0.308	0.460	0.236	ihi giing nhu "sau con mua troi lpi sing"！
+0.344	0.439	0.067	Hinh thii：
+0.346	0.418	0.346	（1） Mit hinh chir nhit mlt to c6 thin oai; thin the cao to，
+0.308	0.394	0.064	trdng kitn
+0.344	0.374	0.349	（2） Dai bifu cho bo vi co the kinh phE, khi quin, cft sling. rujt
+0.346	0.350	0.072	Vitn dia li
+0.346	0.330	0.349	Co quan quan su, doanh trai quin dfi, cuc canh sft, ving aat
+0.308	0.308	0.131	cao, hoang vu Lanh Iio.
+0.346	0.286	0.082	Tugng tnung
+0.349	0.266	0.344	Quin cinh, Lic si ngoai khoa, nghe nghitp c6 tinh chat cin
+0.308	0.244	0.385	phai xir li va phin doin Lhp tis, nghe nghitp co tinh chat ki thuat
+0.308	0.222	0.385	chuyen nghiep: bi thuong ben ngosi, dinih nihau, su kien dang so.
+0.308	0.200	0.385	cong kich; vit co tinh sit thucng, hung khi vo khi y leu, dung a
+0.308	0.180	0.356	phau thuit, cong nghisp ning sin xust vft phsmn kim logi, w.v...
+0.310	0.130	0.021	454

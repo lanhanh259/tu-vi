@@ -1,0 +1,36 @@
+0.346	0.918	0.349	Ngũ hành của Thái Âm thuộc âm Quý thủy, về cá tính có chỗ
+0.308	0.894	0.387	ảm trấm kin đéo, không muốn ai biết. Tuy nói hóa khí làm "phủ
+0.310	0.872	0.382	quý và "sáng sủa", nhưng "phủ quý" của nó lại thuộc loại "phát
+0.310	0.852	0.382	muộn"; đây là đõi ứng với tinh chất "phát sớm" của Thái Dương)
+0.308	0.832	0.390	Tuy cũng thuộc Quý thủy như Phá Quân, nhưng Thái Ảm thủy
+0.308	0.810	0.387	giống như cái hồ sâu, có khí núi, hơi nước, sương mù bay la lững che
+0.312	0.776	0.379	thý tinh mắt hố uong binh hận, nhưng tho hểng tùn nộ h ạ xối
+0.305	0.744	0.392	giới sâu kín khôn lường dưới đây hồ; còn Phá Quân thúy thì giống
+0.308	0.721	0.387	như dòng suối cháy xiết, lúc đông lúc tây, khiến người ta khó đoán
+0.308	0.702	0.385	định. Vì vậy, nữ mệnh Thái Ảm có khí chất nhu thuận, văn nhã,
+0.308	0.680	0.387	thích yên tinh; còn nữ mệnh Phá Quân thì có tính "kiếm soát" nạn
+0.308	0.657	0.159	tai, còn có nết đẹp hoang di.
+0.349	0.636	0.346	Thái độ xử thế của người Thái Ảm thủ mệnh là thuộc loại bi
+0.308	0.614	0.387	động dù Thái Âm Hóa Lộc thì cũng vậy. Nhưng giữa Thái Ảm và
+0.305	0.591	0.390	Thái Ảm Hóa Lộc khác nhau rất lớn, trường họp sau tâm tính nhiệt
+0.305	0.571	0.390	tinh, thường mang tinh cảm chân thành ra đõi đãi, không những sẽ
+0.305	0.549	0.390	không từ chối, cự tuyệt người ở xa, mà còn có thế đáp ứng ý muốn
+0.305	0.527	0.390	của họ; nhưng trường hợp Thái Âm không có tứ hóa, là thuộc loại
+0.321	0.492	0.371	an mình không tích, không cảm thấy hứng trúi nhung dủ vư
+0.308	0.460	0.387	mặt tươi cười, cũng không làm họ động lòng được, khiến người ta có
+0.305	0.439	0.244	cảm giác họ là người lạnh nhạt, thâm trâm.
+0.349	0.418	0.346	Nhưng người Thái Âm Hóa Quyền lại có thế hóa bị động
+0.308	0.396	0.387	thành chủ động, một khi Thái Âm thủy sặp Hóa Quyền hòa, sẽ thay
+0.308	0.375	0.387	đối bán tính "thiên phú" của Thái Âm, đặc sắc lớn nhất là tích cực
+0.308	0.354	0.390	nhưng không hấp tấp, là cao thủ trù tính kế hoạch. Lúc các sao thông
+0.308	0.332	0.387	thường Hóa Quyến, sẽ chủ động "phát sáng", không cam chịu cảnh
+0.313	0.310	0.377	ịch mịch, mà tìm cách làm cho bản thân nồi bật, trong cử chi lời nói
+0.313	0.290	0.377	cà hành vi có thể nhìn ra "bản ngà" của họ; còn Thái Ảm Hóa Quyến
+0.310	0.266	0.385	tuy "rất kịch liệt", nhưng văn giữ được bề ngoài bình tính. Nam
+0.308	0.246	0.385	mệnh Thái Âm Hóa Quyên có nét đẹp mạnh mẽ, chó không chi có
+0.308	0.224	0.387	khí chất dịu dàng hoặc "phấn son" nha Thái Âm, Thái Âm Hóa Lộc.
+0.308	0.204	0.136	hay Thái Âm Hóa Khoa.
+0.349	0.180	0.346	Người Thái Âm Hóa Khoa khá lí trí, tuy nhay cảm, nhưng it
+0.308	0.160	0.387	thấy tinh trạng nhu nhược, thiếu quyết đoán, độ tích cực tuy không
+0.308	0.116	0.077	THIÊN CƠ LE AN
+0.669	0.113	0.021	431

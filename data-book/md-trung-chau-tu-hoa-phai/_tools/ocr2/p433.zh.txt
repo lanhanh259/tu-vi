@@ -1,0 +1,30 @@
+0.349	0.918	0.346	4.8.3. Tinh di ding cia Thai Am Hoa Khoa cia can Canh
+0.308	0.896	0.095	va cia can Qu
+0.349	0.852	0.346	Trong cic sao hinh hoa, can Canh vi can Quy deu khith Thal
+0.308	0.830	0.387	Am HGo Khoa. Do thiin can khic nhaa, ve vin dung, cho giting
+0.308	0.811	0.159	nhau va khsc nhau thEnbo？
+0.349	0.791	0.346	Canh ngi hanh thodc kim, vi la Thai Am H6a Khoa cia can
+0.308	0.769	0.387	Cankh, nen chi vE sie Whbe holc phlu thult, thity "huyet quang".
+0.308	0.746	0.387	Quy nga hinh thude thiy, vi lh Thai Am H6a Khoa cia can Quy. nin
+0.308	0.724	0.321	chi vE hoc hinh hofc dho hoa, lh sao co duyin voil nguoi.
+0.349	0.704	0.346	Can Canh thube kim, kim c6 tinh ndl Iem"， （thu vho ben
+0.308	0.682	0.387	trong）， qudn khi lanh Jo tieu difu cia troi dst.O "dja" la “kim logir.
+0.308	0.660	0.387	Ia y nuong: binh bith o nhin gian, ih g tuong: huyet quang"： can
+0.308	0.638	0.387	Qug thufc thiy. in chira y vi avc doan, bitn ding, kit thic, ba ding
+0.308	0.616	0.192	cia thiy tinh, ia y tuong: dho hoa
+0.346	0.581	0.349	（1） Dya vio dbc tinh co bain cis tinh difu de phin bift chb di
+0.308	0.557	0.082	dong nhu saur
+0.344	0.535	0.351	• Thai Am, nga hinh thufe thiy, thdy chi vE tri, cho nen
+0.308	0.513	0.385	Thai Am co tai vin bait con H6a Khoa thi thi hoa trin tre, lh y tuong
+0.308	0.490	0.387	cong danh. Vi viy, Thai Am H6o Khoa sE thien ning vE bifu hifn tai
+0.308	0.446	0.187	cing mo ring mirc do danh tifng.
+0.308	0.399	0.387	hoi cheu, holc gitp cung tit se thing tuf hon nguii, vin chuong
+0.308	0.313	0.231	thi trai lai, se chi vE lunu truyin titing xiu.
+0.346	0.274	0.346	（2） Do thien can khic nhau, nin hoe khi khic nhau, se co su
+0.308	0.254	0.110	khic nhau nhu sau：
+0.346	0.232	0.346	- Ngubi sinh ndm Canih, khh co ngi him, Ba chin tai thuc hpc，
+0.305	0.210	0.387	bieu hifn cia ho cing ia do co thuc luc mni noi ting: ngubi sinh nam
+0.308	0.190	0.385	Quy, tai hoa thuing khs khos tnong, khing thuc hosc thupe logi tai
+0.308	0.167	0.385	hoa phat dot ngit ngin han, Ibe Ien rai thal, cho nen mirc d6 nail
+0.308	0.145	0.292	tieing khong the dai lau, hoje chi co hur danh ma thoi.
+0.308	0.109	0.077	THtEx CO LEAY

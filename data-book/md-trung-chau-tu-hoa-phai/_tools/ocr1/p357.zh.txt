@@ -1,0 +1,33 @@
+0.275	0.918	0.513	Nguoi phai ngau co tinh huing ngoai, thuiong bon ba d bin
+0.212	0.893	0.576	ngoai, khong trg iuc cho su nghiep cia menh tao. Menh tao se sing
+0.212	0.872	0.576	voi nguoi phoi ngau din gia, va cing cai nhau din gia. Ngubi phoi
+0.212	0.850	0.572	ngiu dbe toin bo tinh than vao cong vifc, co tinh chuyin nghifn，
+0.216	0.827	0.572	nhung cong viec hay su nghitp khong on dinh, thurong co tinh trang
+0.216	0.805	0.572	bo dd mita chimg. Lic ra ngodi menh tao nin cain than, phong sur co
+0.216	0.783	0.257	giao thong: nen ket hon muon.
+0.275	0.740	0.413	Cung phu the phi Hoa Ki nhfp cung dien trach：
+0.271	0.717	0.517	Menh tao thuing ket hon mubn, muon thi c con trai. Nguoi
+0.216	0.697	0.572	phoi ngiu'tuy chdm lo cho gia dinh, nhumg thuimg bon ba d ben
+0.212	0.675	0.580	ngoai. Tinh cim vg chbng khong dugc hba hop, hon nhin de co
+0.216	0.652	0.572	ngubi thi ba xen vio, nhumg di co tinh nhin & bin ngoai van kho li
+0.216	0.628	0.509	hon; menh tao ra ngodi phai cin thin phong su c6 giao thong.
+0.275	0.583	0.405	Cung phu the phi H6s Ki nhsp cung phiic dic
+0.275	0.563	0.513	Taim thin cta ngubi phdi nglu khong duoc yin 6n, hy dam
+0.216	0.542	0.572	diu vho nhang chuyen khong giai quyit duoc, tur tuong d& bi xung
+0.216	0.518	0.572	dong, doi odng hon nhan cia hal ngudi khong dugc hanh phiic, vo
+0.216	0.497	0.572	chong:d& wi tien buc mi cai va; ngvoi phdi ngiu khong gilr duoc titn，
+0.216	0.472	0.480	thuong vi tam trang khong tot ma teu tfen df giti khudy.
+0.275	0.428	0.401	Cung phu the phi H6a Ki nhap cung phu mic：
+0.275	0.408	0.513	Nguoi phoi nghu co gia the khong t0t, the chat ytu, xir sur
+0.216	0.385	0.572	khong hoa hop vGi cha me cin menh tgo. Vg chibng duyen bac, gin
+0.216	0.363	0.572	nhau ft md xa nlau nhitu, d& xay ra tinh trang li hon. Cong vifc hay
+0.216	0.342	0.572	sur nghitp cia ngui phoi ngiu khong thuan lpi, khd duroc de bat.
+0.216	0.318	0.424	nang doy sau kit hon su nghitp thuing xu6ng d6c.
+0.275	0.275	0.230	5.5.4. Cung tir nir phi h6a
+0.283	0.230	0.227	（1） Cung ti nir phi Hoa Lod
+0.283	0.212	0.349	Cung tir nir phi H6a Loc nhap cung menh：
+0.275	0.187	0.513	Dio hoa nhieu, co duyen voi nguoi khac gioi, nhiet tinh, co
+0.216	0.165	0.572	tinh thin dao hoa, ura phong hoa tuyet nguyet; nhat dinh co con，
+0.219	0.143	0.569	quan he dsi dai giira menh tao wti con cai rat tot, tinh cam than mit：
+0.216	0.092	0.037	358
+0.491	0.098	0.297	TRUNG CHAUTU VI DAUSO-TO HOA PHAE

@@ -1,0 +1,24 @@
+0.212	0.920	0.171	bán nhà đễ xoay sở.
+0.268	0.898	0.320	Tiên bạc thường bị thiếu hụt, tốn thất.
+0.286	0.855	0.368	ung điền trạch phi Hóa Kị nhập cung tật ách
+0.286	0.835	0.323	B rời xa cố hương, định cư ở tha hương.
+0.271	0.798	0.513	Ding ngưa hg tật vì na tại bác huyên thị phi rắc rối, có thể ct
+0.216	0.768	0.223	không ở chung với cha mẹ.
+0.264	0.745	0.524	Nữ mệnh có thể bị kẻ xấu xâm phạm, khiến thân tâm bị tõn
+0.212	0.723	0.082	thương.
+0.271	0.678	0.416	Cung điễn trạch phi Hóa Kị nhập cung thiên di:
+0.294	0.655	0.468	lường hay đời nhà, sẽ rời xa cố hương, định cư ở tha hươ
+0.242	0.635	0.520	mưu sinh; ở bên ngoài dễ có tai ách, nên lưu ý phòng sự cố g
+0.208	0.587	0.584	dưng i n um ui ga dinh nhn duy h bac vil.
+0.260	0.547	0.532	Không có duyên với bất động sản; mua nhà lần đầu bị thiếu
+0.271	0.348	0.275	Lớn lên anh chị em đều ở riêng.|
+0.282	0.304	0.406	Cung điên trạch phí Hóa Kị nhập cung quan lộc:
+0.279	0.282	0.502	Công việc hay sự nghiệp đều không thuận lợi, sáng lập cơ
+0.212	0.256	0.577	nghiệp sẽ bị thiếu văn, người nhà sẽ chi viện, nhưng dễ vì thua lỗ mà
+0.223	0.235	0.201	inh phiên phức, rắc rõi.
+0.279	0.215	0.506	Nếu mua nhà, không nên lấy dánh nghĩa của người phối
+0.216	0.195	0.145	ngẫu đẽ đăng ki.
+0.268	0.172	0.524	Người phối ngẫu có mỗi quan hệ xa cách với gia đình của
+0.216	0.150	0.089	mệnh tạo.
+0.215	0.107	0.153	KHÁM THIỂN RÍ SCHI
+0.751	0.098	0.033	435

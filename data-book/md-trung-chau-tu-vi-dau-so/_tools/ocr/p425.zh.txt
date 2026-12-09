@@ -1,0 +1,77 @@
+0.123	0.933	0.734	cau chang durgc t6t. Thai Am a cung su nghifp la sao tien tai, nhumg lac
+0.123	0.910	0.736	ham; d cung tai bach la Thai Duong Thien Luong, cing chang chiu va
+0.123	0.886	0.736	vueng tai, nhieu lam thi cing chi co the ndi ngvoi nay sang quy thanh
+0.123	0.867	0.660	cao, nhung lai dE chu6c oan. Khong biet cach cuc nay tot cha nao？
+0.123	0.824	0.090	SVNCHIEP
+0.292	0.826	0.101	CIAOHGU
+0.448	0.824	0.125	NGO THIEN DI
+0.632	0.822	0.039	MiI
+0.123	0.813	0.093	ThuiAmhdm
+0.671	0.821	0.082	TAT ACH
+0.306	0.813	0.125	Tham Lang vrmg
+0.497	0.811	0.109	Thitn Dbng hdm
+0.807	0.818	0.045	THAN
+0.680	0.808	0.094	Va Khic hinh
+0.495	0.798	0.088	Cy Min hdm
+0.678	0.797	0.125	Thien Tuong mitu
+0.121	0.756	0.105	DIEN TRACH
+0.254	0.757	0.043	THIN
+0.306	0.753	0.068	Vidu1
+0.123	0.744	0.107	Thieh Phu mieu
+0.678	0.751	0.084	TAI BACH
+0.811	0.750	0.041	DAU
+0.123	0.730	0.121	Liem Trinh oemg
+0.306	0.735	0.277	Cung menh tai Sinu, de chu6c oan.
+0.688	0.738	0.101	Thai Duong nha
+0.688	0.727	0.103	Thitn Lurong bin
+0.121	0.685	0.084	PHOC DIC
+0.253	0.687	0.043	MAO
+0.679	0.682	0.056	TUNG
+0.119	0.674	0.095	vs chinh difu
+0.807	0.681	0.043	TUAT
+0.679	0.672	0.097	Thil Sit midur
+0.123	0.610	0.066	PHUMA！
+0.252	0.610	0.109	DAN MENH
+0.446	0.610	0.138	SUU HUYNH DE
+0.647	0.609	0.107	Ti PHU THE
+0.815	0.609	0.037	HaI
+0.123	0.597	0.088	Pha Quln ham
+0.493	0.597	0.078	Ti Vi bih
+0.677	0.596	0.099	Thitn Ca binh
+0.456	0.533	0.064	H. 87
+0.125	0.490	0.062	PHU THE
+0.267	0.489	0.127	TI HUYAHDE
+0.444	0.491	0.105	NGOMENH
+0.636	0.491	0.121	MUIPHU MAU
+0.805	0.491	0.049	THAN
+0.119	0.478	0.090	Thiea Co bimh
+0.304	0.477	0.082	Ti Vimitu
+0.677	0.477	0.103	Phd Qulnham
+0.121	0.421	0.054	TUNGT
+0.248	0.419	0.045	THIN
+0.289	0.417	0.087	vidu2：
+0.677	0.422	0.087	PHic Dirc
+0.811	0.422	0.049	DAU
+0.123	0.407	0.099	Thde Stt wnomg
+0.304	0.402	0.357	Cung menh tai Mui, la"'quan vien thu thue"
+0.121	0.348	0.080	TAI BACH
+0.251	0.348	0.045	MAo
+0.678	0.352	0.107	DIEN TRACH
+0.801	0.352	0.053	TUAT
+0.119	0.278	0.078	TAT ACH
+0.250	0.278	0.134	DAN THIEN DI
+0.437	0.279	0.045	si
+0.476	0.280	0.103	TGIAOHGU
+0.649	0.282	0.119	TI SUNGHIEP
+0.815	0.283	0.037	HOI
+0.121	0.265	0.099	Va KiGc mhin
+0.304	0.265	0.115	Thito Ddng hdm
+0.495	0.267	0.123	Than Lang vrng
+0.678	0.271	0.097	ThaiAm mitu
+0.121	0.253	0.123	Thaitn Tukg midu
+0.304	0.252	0.097	Cy M6e bhr
+0.456	0.202	0.066	H.88
+0.185	0.162	0.674	Lai xem tinh hinh thd inenh cung Mii, cung tai bach co
+0.117	0.136	0.742	Thai Duong, Thien Luong nhap mieu, tot mot diem, nhumg Thai
+0.465	0.089	0.392	TRUNG CHAU TU VI SAU SO -TAM HOP PHAI
+0.117	0.078	0.039	428

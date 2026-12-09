@@ -1,0 +1,30 @@
+0.349	0.919	0.187	Va Khic, Tham Lang thi mink
+0.349	0.899	0.303	• Uu diem: Nhifu toan tinh, co the chiu dung kh6 cc.
+0.349	0.875	0.233	• Khuyet diem Nang tinh duc va vat duc.
+0.349	0.837	0.182	Va Khac, Thien Phi thi menk：
+0.349	0.813	0.346	• Uu difm： "Thu vbo trong'：， trim 6n, co tic phong rat qua
+0.308	0.791	0.241	quyet, co ning iuc lanh dgo va kinh doanh
+0.346	0.771	0.341	• Khuyiht diim Hlip tip.ning niy.co tim rhin thiin ain d duip.
+0.349	0.727	0.187	Thien Dong, Cu Mon tho mfnls
+0.346	0.709	0.303	•Uu diin: Tinh clm phong phi, tim dia thifn luong.
+0.349	0.685	0.346	• Khuyet dim Tim trang hay thay d6i qult crbng wong
+0.308	0.663	0.185	buong, thitu ning luc khai sing.
+0.349	0.620	0.213	Thien Dong Thien Luong tho mink：
+0.346	0.599	0.346	• Uu diem: Chuyen tim hoc tip, hoa hop voi mol nguot, suy
+0.308	0.577	0.208	nghi chu dho, thong minh, muu luys.
+0.344	0.557	0.315	• Khuyih difm: Thifu ning huc khai sing thitlu tich cvc.
+0.349	0.510	0.190	Thitn Dong Thai Am thi mfnh
+0.346	0.490	0.346	• Uu difm: Tnh cim phong phi, tam dia thifn luong, thin
+0.308	0.470	0.085	thitn hoa nhi.
+0.346	0.448	0.349	• Khuyet difm: Thabng bi cim xbe difu khith, thitlu sic dE
+0.308	0.424	0.190	khing ap lunc, thitu luc xung kich
+0.349	0.380	0.195	Liem Trinh, Thien Phi thi menk：
+0.346	0.359	0.349	• Uu difm: Sing suot, gibi giang c ning iuc Lip kE hogch, co
+0.305	0.337	0.128	the ndm dupc dal cuc.
+0.346	0.315	0.346	• Khuyat difm: Tham lam, da nghi, cuing bao, phich ISi，
+0.308	0.295	0.164	thich ra oai, muc ha v6 nhan
+0.349	0.251	0.200	Liem Trinh, Tham Lang thu menk：
+0.349	0.229	0.344	• Uu difm Truc gibc nhay ben, o6 khsu lai, co siic thu hit，
+0.308	0.207	0.185	nhieu tai nghe, gibi lap kE hogch
+0.308	0.165	0.154	duc, thieu tinh tur kiem chE
+0.495	0.123	0.197	TRLNG CHiU TU VI DAU SO-TU HOA PHLAT

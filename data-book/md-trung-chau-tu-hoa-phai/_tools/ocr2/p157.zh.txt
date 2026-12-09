@@ -1,0 +1,36 @@
+0.303	0.918	0.387	xuat tir cung phu the, cho nin s kifn tinh cam o bin ngoai lh tir
+0.303	0.896	0.387	ngubi phoi ngiu. Dtn day cin phii liy "hinh phi cia chc sao o
+0.305	0.874	0.385	cung phu the de giai doin. Chc ban nihat dinh khing duge chi liy si/
+0.305	0.852	0.385	tri cia Los Ki ma luin doin, mb cin phai xem xet tinh chat cia cac
+0.303	0.828	0.144	sto o cic cung lien quan.
+0.344	0.788	0.305	2.3.4. Vin de tinb yen, hin abin trong cuns phu the
+0.344	0.742	0.346	Vin de "tinh yiu, hon nhin" trong mfnh Ii chitim mit bo
+0.305	0.721	0.385	phan rat quan trong. Bat kf nam hay na, vEco bin deu quan tm den
+0.305	0.699	0.385	“mdt mire kia' cia ban thin, vi ching huy ning Ih mfiu chot dE chiu
+0.305	0.678	0.387	tgo thinh moe doi ngubi vien min, khing co ching hay ning, bgn
+0.303	0.657	0.385	chi moi co mot nira doi nguol. Do d6, khbng phin bift nam na, vifd
+0.303	0.635	0.387	chon lua trong hon nhin, kinh doarh hia nhin thinh hay bai, la vin
+0.305	0.611	0.385	de trong tam co anh hudng dehn chit lupng cufe sing trong sudt
+0.303	0.591	0.138	hinh trinh cia cufe dir.
+0.344	0.569	0.346	Nguyin tikc thong thuing cia Diu S5 khi iufn dodn vE hon
+0.303	0.547	0.387	nhan tinh cim L Lly cung phu the Jm chi. Cung phu the lh cung
+0.308	0.525	0.379	'3' trong menh bin, bat luin nam minh hay nir menh, trude khi ket
+0.305	0.502	0.392	hon, day la cung ding de quan sit sinh hogt tinh cam, duyen Phon.
+0.303	0.481	0.387	vi tic dong qua lai voi nguii khic gidi. Do lh cung bifu thi tinh hinh
+0.303	0.460	0.387	tic dong qua lai voi ngubi khbe gii. nfu la Sm nam duong ni vin di
+0.303	0.436	0.387	nghich, bat lujn Ih thiy cyc hay hoa ouc, lic dai vin diin cung phu
+0.305	0.416	0.385	the cia nguyen cuc, tuGi the deu khoing trin hai muoi, la ngwbi da
+0.305	0.392	0.385	thainh nien, tuGi thic thich hop dE ket hin, nfu khong co kEt cfis hofc
+0.303	0.372	0.387	hba tuong dsc bift, theo phip lujn doin menh phi bith, dau goi day
+0.303	0.350	0.103	Ia "han ket hon”.|
+0.346	0.328	0.344	Con nelu menh to la duong nam im ni vin di thuin, din dai
+0.303	0.305	0.390	vin thd ba la cung phic dikc.， nin cung phric dir cing thubc han
+0.303	0.286	0.387	ket hon". Nghitn ainu Ti Vi DSu S5 Ti H6a phli cin phai biet mot
+0.303	0.261	0.387	dieu la, bat kE dai vin di thuin hay di nghics, cung phu the trong
+0.303	0.241	0.387	minh bian ia cung ding de huin doin cich oyc cao hay thap cia vo
+0.303	0.221	0.387	chong, do d6 neu mudn bitt tinh hinh tsc ding Iin nhau gitra vg
+0.303	0.197	0.387	ching, cin phai liy cung phu the lam difm IAp thai cuc, roi ding phi
+0.303	0.177	0.187	tinh ti hoa de diln dich g hayng.
+0.346	0.155	0.344	Cung phic dirc cia mfnh bin, do lh cung vi quan Ioc cia
+0.303	0.111	0.079	THIEN CO LPAN|
+0.664	0.104	0.021	I57

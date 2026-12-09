@@ -1,0 +1,38 @@
+0.123	0.934	0.736	hoa cát giả, túng ngộ tài quan dã bất vinh). Nói cách khác, tức là ưa ở cung
+0.125	0.912	0.736	Mão, mà không ưa ở cung Dậu. Nguyên nhân là vì Thiên Cơ thuộc
+0.125	0.890	0.736	mộc, ở cung Dậu thì bị kim khắc chế, không như ở cung Mão được
+0.125	0.868	0.207	vượng khi của mộc.
+0.197	0.845	0.546	Do đó có thể thấy trong "Cự Cơ đồng lâm cách"
+0.733	0.838	0.127	, Sao Thiên
+0.123	0.821	0.738	Cơ đúng là then chốt của cách cục. Chú yếu là vì Thiên Cơ chủ về
+0.123	0.798	0.738	mưu trí, quyền biến, và linh động; nếu Thiên Cơ bị khắc chế, thì "khi
+0.123	0.776	0.425	ám" của Cự Môn không được điều hòa.
+0.195	0.752	0.666	Nhưng "Cự Cơ đồng lâm" cũng có nhiều khuyết điểm, nó
+0.123	0.728	0.738	khá dễ thành sốc nổi, không thiết thực, hơn nữa còn có cái tệ là học
+0.121	0.705	0.741	nhiều mà không thành. Trong cổ ca nói "học tựu" trong "Học tựu nhất
+0.123	0.682	0.737	triêu đằng đạt khứ" là nói "học hành thành tựu", e rằng đã thêm vào
+0.122	0.661	0.285	phần bổ cứu hậu thiên rồi!
+0.195	0.636	0.665	Người xưa nói "Cự Môn mà giao du với người thì trước thiện
+0.121	0.613	0.746	sau ác" (E/1*1,#** * Cự Môn giao nhân, thuỷ thiện chung ác),
+0.123	0.589	0.733	khuyết điểm này khác với khuyết điểm của "Cự Cơ đồng lâm cách"
+0.123	0.565	0.739	Có điều, nếu người thuộc cách cục này có thể sửa đôi khuyết điểm kể
+0.121	0.541	0.741	trên, gần quân tử mà lánh xa tiêu nhân thì tự nhiên sẽ có phong khi
+0.123	0.517	0.216	thanh cao tiết nghĩa.
+0.190	0.474	0.291	- Hùng bá triều viên cách
+0.191	0.450	0.676	"Hùng bá triều viên cách" tức là Liêm Trinh thủ mệnh ở hai
+0.123	0.424	0.509	cung Mùi hoặc cung Thân (Xem hình 113, 114).
+0.195	0.403	0.109	Cổ ca nói:
+0.197	0.379	0.183	*******.
+0.197	0.355	0.181	se tro t # T # x
+0.195	0.331	0.185	*%iittáü,
+0.197	0.307	0.183	=R4***.
+0.197	0.284	0.113	Phiên âm:
+0.197	0.262	0.370	Thân Vị Liêm Trinh đắc địa phương,
+0.199	0.236	0.310	Túng gia Thất Sát bất vi hung,
+0.199	0.214	0.375	Thanh danh hiển đạt phong vân viễn,
+0.199	0.189	0.304	Nhị hạn ưu du phú quý trung.
+0.199	0.166	0.130	Dịch nghĩa:
+0.199	0.146	0.388	Thân Mùi Liêm Trinh đắc địa cung,
+0.199	0.121	0.396	Dù thêm Thất Sát cũng không hung,
+0.473	0.081	0.392	TRUNG CHÂU TỬ VI ĐÂU SỐ - TAM HỢP PHÁI
+0.131	0.070	0.031	460

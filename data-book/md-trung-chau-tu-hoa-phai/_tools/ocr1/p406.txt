@@ -1,0 +1,29 @@
+0.275	0.917	0.498	Công việc hay sự nghiệp của người phối ngẫu khá thuận lợi.
+0.275	0.895	0.420	Thường giao tế thủ tạc với bạn bè có cùng sở thích.
+0.275	0.852	0.398	Cung nô bộc phi Hóa Lộc nhập cung phụ mẫu:
+0.275	0.827	0.190	Cha mẹ có phúc trạch.
+0.271	0.805	0.316	Có thể thừa kế sự nghiệp của cha mẹ.
+0.275	0.785	0.349	Có thế được cha mẹ, trưởng bối quan tâm.
+0.271	0.740	0.286	(2) Cung nô bộc phi Hóa Quyền:
+0.283	0.695	0.383	Cung nô bộc phi Hóa Quyền nhập cung mệnh
+0.279	0.675	0.502	Bạn bè có lực cạnh tranh mạnh, khiến mệnh tạo có cảm giái
+0.216	0.653	0.093	bị áp bức. (
+0.219	0.618	0.561	thường hay dùy với bạn bở vợ canh tranh, ranh quyền chủ đạo, càng
+0.271	0.588	0.498	Hai bên cũng có thế bàn bạc, hỗ trợ nhau, khẳng định nhau.
+0.286	0.542	0.409	Cung nô bộc phi Hóa Quyền nhập cung huynh để
+0.283	0.522	0.494	Anh chị em có tính độc lập rất mạnh, ra bên ngoài góp nhiê
+0.219	0.498	0.264	cạnh tranh, có thế có thành tựu.
+0.268	0.477	0.405	Sinh kế gia đình sung túc, nhưng tiêu xải nhĩều.
+0.271	0.455	0.517	Trong công việc hay sự nghiệp, bạn bò hay cạnh tranh với
+0.216	0.432	0.093	mệnh tạo.
+0.271	0.410	0.517	Bạn bè của mệnh tạo thích tạo sự chú ý, khá chuyên quyền.
+0.216	0.388	0.379	hay đấu đá với người khác mà chuốc thị phi.
+0.290	0.343	0.387	ung nô bộc phi Hóa Quyền nhập cung phu thể
+0.286	0.322	0.487	Sạn bè xem trọng sự nghiệp, có thể trợ giúp mệnh tạo làn
+0.219	0.300	0.565	cho sự nghiệp phát triễn, nhưng cũng sẽ can dự vào công việc hay su
+0.219	0.278	0.182	nghiệp của mệnh tạo.
+0.271	0.257	0.517	Người phối ngẫu có cá tính mạnh, thế chất yếu, dễ gặp nạn
+0.216	0.233	0.104	tai bất ngò.
+0.275	0.215	0.513	Người phối ngẫu rất có duyên với người khác giới, dễ bị đào
+0.216	0.190	0.138	hoa quyền dụ.
+0.275	0.147	0.398	Cung nô bộc phi Hóa Quyền nhập cung tử nữ:

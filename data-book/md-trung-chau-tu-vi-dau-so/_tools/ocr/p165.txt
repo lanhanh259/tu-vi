@@ -1,0 +1,56 @@
+0.144	0.932	0.080	TÁI BẠCH
+0.236	0.934	0.025	TI
+0.318	0.937	0.109	TUNU NGO
+0.497	0.937	0.125	PHU THẺ MÌN
+0.680	0.935	0.138	HUYNH ĐẸ THAN
+0.146	0.919	0.113	Thiên Tưởng hinh
+0.320	0.924	0.121	Thiên Lương mến
+0.499	0.924	0.111	Liêm Trinh mều
+0.499	0.912	0.103	Thất Sất vưng
+0.144	0.872	0.125	TẠT ÁCH THIN
+0.680	0.871	0.060	MIỆNH
+0.743	0.874	0.043	DAU
+0.144	0.858	0.087	Cự Môn hình
+0.139	0.811	0.132	THIỂN DI MÀO
+0.680	0.812	0.131	PHỤ MẬU TUAT
+0.146	0.795	0.078	Từ Vi vượng
+0.680	0.799	0.113	Thiên Dông hình
+0.146	0.785	0.101	Tham Lang bình
+0.136	0.748	0.142	GIAO HỮU DẪN
+0.316	0.751	0.090	SỰ NGHIỆP
+0.415	0.750	0.041	SUU
+0.495	0.751	0.138	ĐIỂN TRẠCH TÍ
+0.680	0.751	0.134	PHÚC ĐỨC HƠI
+0.142	0.735	0.103	Thiên Co vucmg
+0.318	0.738	0.103	Thiên Phú niều
+0.497	0.737	0.111	Thái Dương hđm
+0.680	0.737	0.095	Va Khúc hinh
+0.141	0.723	0.095	Thái Âm nhân
+0.680	0.725	0.103	Phả Quân bình
+0.456	0.678	0.062	H. 51
+0.201	0.632	0.261	- "Từ Vi, Thiên Tướng"
+0.203	0.609	0.649	"Từ Vi, Thiên Tướng" đồng độ ở hai cung Thìn hoặc Tuất. Tư
+0.133	0.586	0.719	Vi là đế diệu, Thiên Tướng là sao "ấn", thoạt nhìn thì có vẻ là một kết
+0.131	0.562	0.721	cấu rất lí tưởng; nhưng khi hai sao này đồng cun, thì lại vì Phá Quân
+0.133	0.541	0.719	của đối cung mà thay đổi tinh chất. Phái Trung Châu xem trọng đặc
+0.133	0.519	0.593	tính của toàn bộ kết cấu của các tinh hệ, đây là một ví du.
+0.205	0.496	0.647	Tinh hệ "Từ Vi, Thiên Tướng", rất ưa được Lộc Tồn hội chiếu,
+0.131	0.472	0.719	có thể giàu có, nhưng thành kiến chủ quan cực sâu, mà còn thích
+0.133	0.450	0.719	tranh quyền, nên dễ bị người ta gạt bỏ, chèn ép. Nếu không có Lộc
+0.131	0.427	0.721	Tồn, mà Tử Vi Hóa Quyền, thì tinh thích tranh quyền càng kịch liệt;
+0.131	0.404	0.721	còn nếu Hóa Khoa, tính thích tranh quyền tuy hơi giảm, nhưng lòng
+0.133	0.382	0.583	tự tôn và trọng danh dự càng nặng, dê bị người ta úy kị.
+0.205	0.359	0.647	Nếu không gặp Lộc, Quyền, Khoa, thì tinh hệ này ưa được
+0.131	0.336	0.251	"bách quan triều cùng"
+0.374	0.336	0.476	, mà không ưa các sao sát, kị hội hợp. Nếu
+0.133	0.313	0.719	được Tà Phụ, Hữu Bật, Văn Xương, Văn Khúc hội chiếu, thì sự
+0.133	0.291	0.719	nghiệp có thê thành tựu, là nhân vật lãnh đạo, tinh tình ôn hòa đôn
+0.133	0.268	0.719	hậu. Nhưng vì ảnh hưởng của Phá Quân ở đối cung, trong đời người
+0.133	0.247	0.428	ắt phải trải qua một lần sóng gió, trắc trở.
+0.207	0.223	0.645	Nếu không gặp cát tinh, mà có tứ sát hội hợp, thì lấy trường
+0.136	0.200	0.715	hợp Kinh Dương, Đà La là khá tốt, thích hợp hoạt động trong lãnh
+0.136	0.178	0.717	vực thương mại. Nếu gặp Hoa Tinh, Linh Tinh, do Tử Vi phải hao
+0.135	0.155	0.717	phí sức lực hóa giải nên tăng thêm vất và, gian khổ. Giả dụ như gặp
+0.138	0.133	0.713	Hòa Tinh, Linh Tinh mà còn gặp thêm Địa Không, Địa Kiếp, Thiên
+0.136	0.096	0.037	168
+0.466	0.097	0.386	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

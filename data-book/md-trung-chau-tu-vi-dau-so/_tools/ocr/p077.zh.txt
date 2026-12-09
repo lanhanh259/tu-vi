@@ -1,0 +1,35 @@
+0.211	0.938	0.142	Nguyen van：
+0.213	0.918	0.177	蜚廉分方顺年移；
+0.216	0.895	0.175	西南东北各轮之.
+0.220	0.872	0.177	破碎轮排已丑西；
+0.214	0.850	0.177	不关生月与生时.
+0.220	0.826	0.177	辰壬成未轮华盖；
+0.220	0.804	0.177	西午卯子布成池.
+0.213	0.782	0.177	龙德起羊月起巳；
+0.213	0.760	0.178	六星都起据年支.
+0.211	0.734	0.361	Phi Liem phan phuong thuan nien di；
+0.211	0.711	0.302	Tay nam dong biic cic luan chi.
+0.211	0.690	0.300	Phi Tohi luin bai Ti Sin Daui
+0.211	0.666	0.337	BAt quan sinh nguyet dir sinh thai.
+0.211	0.644	0.335	Thin Sit Tunt Mii luan Hoa Cai；
+0.211	0.621	0.292	Dau Ngo Mio Tibo Him Tri.
+0.211	0.597	0.380	Long Dic khbi Diong Nguyet khdi Ti
+0.211	0.575	0.283	Luc tinh d6 khai ce nien chi.
+0.211	0.552	0.127	Dich nghia：
+0.209	0.528	0.458	Phi Liem chia ra di thuan theo chi cia nam；
+0.211	0.506	0.417	Lan luot cac phuong tay nam dong bic.
+0.209	0.484	0.397	Pha Toai luan phien an d Ti Sinu Dau；
+0.209	0.459	0.285	Bat ke thang sinh gio sinh.
+0.209	0.438	0.452	Thin Siru Tuat Mui luan phien an Hoa Cai；
+0.209	0.414	0.324	Dau Ngo Mao Ti bay Ham Tri.
+0.209	0.392	0.476	Long Dirc khbi d Mui, Nguyet Dic khdi & Ti
+0.207	0.370	0.421	Sau sao deu khdi theo chi cia nam sinh.
+0.209	0.323	0.647	An sao Phi Liem, nam Ti khoi tir cung Than, theo thir ty 12
+0.129	0.299	0.725	chi cia nam, truoc tien o phuong tay （Than Dau Tuat）， ke den la 6
+0.129	0.278	0.723	phuong nam （Ti Nge Mii）； tiep theo la d phuong dong （Dain Mao
+0.129	0.255	0.649	Thin）， cu6i cing an o phuong bac （Hoi Ti Siru）. （Xem hinh 33）
+0.209	0.232	0.643	An Pha Toai, ngudi sinh nam Ti an tai cung Ti, v.v...chieu
+0.129	0.209	0.665	theo cung tam hgp Ti, Siru, Dau ma luan chuyen. （Xem hinh 34）
+0.207	0.187	0.645	Hoa Cai, ngudi sinh nam Ti khoi tir cung Thin,can cir thir tu
+0.129	0.164	0.721	bon cung Thin, Siru, Tuat, Mii ma an 12 chi cia nam sinh. （Xem hinh
+0.127	0.142	0.037	35）

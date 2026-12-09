@@ -1,0 +1,35 @@
+0.308	0.916	0.385	Quan dong deu de doi mit voi nhing bith ding thay doi trong dai.
+0.308	0.894	0.387	Tuy nhimg bitn ding niy co the tft mh cing c6 the xfiu, nhumg neu
+0.308	0.872	0.387	xdy ra trong tinh cam, luon la dai bifu cho sy ding titc... roi lai ding
+0.308	0.850	0.385	tiec... Nhung nguoi cung phuc dirc co Phd Quan thuong c6 tinh khi
+0.308	0.828	0.387	bGke ding nhat thori, rat co the se vi tranh chiip nho ma diy tinh cim
+0.308	0.806	0.387	dihn bo vurc tham, thanh ket quh pha cuc. Do do, ngubi cung phic
+0.308	0.786	0.203	dirc c6 Phs Quin nin ket hon mudn.
+0.349	0.741	0.292	Cung phu the co Thii Duong Thli Am dong cung
+0.354	0.719	0.333	hal Am va Thal Duong lh hai sao cuc doan dol nhau. Thal
+0.313	0.697	0.374	Juong dai bieu cho cha, Thil Am dai bifu cho me: Thai Duong da
+0.308	0.675	0.385	bifius cho bE ngolil, Thai Am dai bufs cho ben trong v.V... Dang ketl
+0.305	0.655	0.387	hop niy ngim chi se co hai cufe tinh tro Wen bi tinh trang "tral
+0.308	0.633	0.385	nghich nhau”. Nhung khic voi truing hop Thitn Co vh Thien
+0.308	0.609	0.385	Lurong toa thu cung phu the, lh khong phin umg ve tuoi tac, ma La
+0.308	0.591	0.385	khic bift vE tinh cich hofe cbng vilc c6 thE mbt ngubl cbi mb, mbt
+0.308	0.566	0.387	nguoi ghh din: co the mot rguos theo van, mot nguoi theo vo... ch
+0.308	0.545	0.387	tinh rait khac nhau, de xdy ra tranh chl, minh cich nay cing khong
+0.308	0.522	0.131	thich hop ket hon som.
+0.349	0.481	0.346	Cung phu the co Thii Duong holc Thii Am doc toa lac
+0.308	0.460	0.031	him：
+0.351	0.436	0.338	Thai Duong Iec him Ia Thai Duong o chc cung Diu, Tuat，
+0.310	0.418	0.379	Hot TL Sinu: Thai Am lac him la Thai Am o chc cung Mio, Thin Ti
+0.308	0.394	0.387	Ngo, Mil, Than. Vi Thai Am lh miu nguid vo mi menh tpo mong
+0.308	0.372	0.387	mudin: cin Thai Duong Ih mlu nguti ching mb menh to mong
+0.308	0.348	0.382	mudin; tnuing hop ching Iac him o trong cung chi vE hon nhar
+0.308	0.330	0.385	thuing thuong sau khi ket hon mbi phit hitn "mbt nia kia" khing
+0.308	0.305	0.387	phai ta hini tuong ma minh mong mudn, halc cam thay cubc sing
+0.308	0.286	0.385	hon nhan khing mi min nhu minh di nghit, khing bang ket hon
+0.308	0.263	0.387	muin mot chit, hai bin hifu nhau nhifu hon, de tranh ngiy sau hoi
+0.308	0.241	0.185	hin vi lic dfu da gus hon nhitn.
+0.349	0.199	0.156	Cung phu the co Thien Co
+0.349	0.175	0.344	Thien Co la mjt seo rat co duyen voi tin gido; thong thuong
+0.308	0.155	0.385	ngu0i c6 Thien Co toa cung phu the cing co khuynh hudng ket. hon
+0.308	0.114	0.077	THIEN COLIAN
+0.667	0.106	0.023	769

@@ -1,0 +1,37 @@
+0.211	0.937	0.645	Nếu có tứ sát hội chiếu, có thể làm nhân viên hành chính,
+0.136	0.915	0.719	nhưng cũng nên học nghề. Cố nhân nói, "Liêm Trinh, Phá Quân gặp
+0.135	0.892	0.489	tử sát, chủ về nhờ tay nghề khéo mà yên thân."
+0.211	0.871	0.645	Nhưng nếu sát tinh quá nhiều mà lạc hãm, thì một đời ắt
+0.133	0.848	0.721	nhiều thị phi, tranh chấp, còn dễ bị thần kinh suy nhược hay bệnh
+0.133	0.826	0.721	tim mạch, cũng dễ bị chứng da mẫn cảm, dị ứng. Nếu có các sao sát,
+0.133	0.804	0.554	kị, hình cùng chiếu, thì có thể thất bại do phạm pháp.
+0.209	0.781	0.647	Người sinh năm Bính, Liêm Trinh Hóa Kị mà còn gặp sát
+0.133	0.759	0.721	tinh, nếu cung mệnh có Thiên Hình đồng độ, nên đề phòng tai nạn
+0.133	0.736	0.721	giao thông. Tinh hệ có kết cấu Liêm Trinh Hóa Kị gặp Phá Quân và
+0.133	0.714	0.723	Thiên Hình, dù không ở cung mệnh, mà ở cung thiên di, cũng chủ về
+0.131	0.693	0.723	dễ xảy ra tai nạn giao thông. Nếu gặp Kinh Dương ở đối cung (tức
+0.131	0.669	0.723	khi tinh hệ này ở cung mệnh, cung thiên di gặp Kinh Dương; hoặc
+0.131	0.648	0.725	khi tinh hệ này ở cung thiên di, gặp Kinh Dương ở bản cung hoặc
+0.131	0.624	0.723	cung mệnh), thì họa càng nặng. Tính chất này càng chính xác khi tinh
+0.131	0.601	0.723	hệ "Liêm Trinh, Phá Quân" ở cung Dậu, không thể không đề phòng.
+0.131	0.578	0.721	Phép xu cát tị hung là nên gia nhập quân đội hay cảnh sát, hoặc làm
+0.131	0.555	0.554	công tác nghiên cứu, hoặc công việc xét nghiệm máu.
+0.203	0.534	0.651	"Liêm Trinh, Phá Quân" ở cung Dậu, có Hoa Tinh đồng độ,
+0.131	0.512	0.723	do Hoa Tinh lạc hãm nên thành tinh hệ có kết cấu khác. Tính cách
+0.131	0.488	0.721	người này thiếu tình thân, hơn nữa còn nặng tính phản bội. Nếu
+0.131	0.467	0.725	Liêm Trinh Hóa Ki, gặp thêm Thiên Hình thì dễ vì sự nghiệp thất bại
+0.131	0.443	0.388	mà nảy sinh ý không còn muốn sống.
+0.205	0.422	0.649	Nữ mệnh "Liêm Trinh, Phá Quân", phần nhiều nếu chồng có
+0.131	0.398	0.723	tinh nhân bên ngoài thì trái lại, có thể giữ chồng đến bạc đầu. Vì vậy
+0.131	0.377	0.723	nên lấy sự nghiệp làm trọng, nếu không sẽ xảy ra sóng gió, trắc trở
+0.131	0.352	0.723	một cách vô ích. Nếu như ở cung mệnh hoặc cung phúc đức có sao
+0.131	0.331	0.723	đào hoa tụ tập, thì bản thân mệnh tạo sau kết hôn cũng dễ trở thành
+0.131	0.309	0.181	người ngoại tình.
+0.203	0.264	0.292	- "Liêm Trinh, Thiên Phù"
+0.205	0.241	0.649	"Liêm Trinh, Thiên Phú" đồng độ ở hai cung Thìn hoặc Tuất.
+0.131	0.219	0.721	Hai sao này gặp nhau sẽ biểu hiện tính chất lằng lặng làm việc, có tinh
+0.133	0.196	0.719	thần gánh vác trọng trách. Rất nên làm việc trong ngành tài chính kinh
+0.131	0.174	0.723	tế, hoặc đảm nhiệm công tác hành chính của công ti, chỉ cần gặp Lộc
+0.133	0.153	0.610	Tổn hoặc Hóa Lộc, thì có thể thăng tiến đến địa vị lãnh đạo.
+0.133	0.105	0.037	212
+0.468	0.107	0.386	TRUNG CHÂU TỬ VI ĐÂU SỐ - TAM HỢP PHÁI

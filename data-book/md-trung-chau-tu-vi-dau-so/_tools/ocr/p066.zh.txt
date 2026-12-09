@@ -1,0 +1,37 @@
+0.208	0.934	0.229	Ngudi sinh nam Canh：
+0.206	0.919	0.639	Thai Duong Hoa Loc, Vi Khiic Hba QuyEn, Thai Am Hba
+0.135	0.886	0.263	Khoa, Thien Ding Hoa Ki.
+0.208	0.868	0.213	Ngubi sinh nam Tan：
+0.207	0.850	0.640	Cur Mon Hoa Loc, Thai Duong Hoa Quyen, Van Khic Hoa
+0.135	0.820	0.258	Khoa, Van Xuong Hoa Ki.
+0.206	0.799	0.240	Nguoi sinh nam Nham：
+0.205	0.782	0.644	Thien Luong Hba Loc, Tiu Vi Hoa Quyen, Ta Phu Hoa Khoa，
+0.133	0.753	0.169	Vi Khic Hba Ki.
+0.203	0.730	0.224	Ngubi sinh nam Quy：
+0.203	0.712	0.648	Pha Quan Hoa L6c, Cu Mon Hba Quyen, Thai Am Hba Khoa，
+0.131	0.685	0.201	Tham Lang Hba Ki-
+0.199	0.648	0.485	- Khau quyet an Tir Hoa cia Vurong Dinh Chi：
+0.201	0.622	0.138	Nguyen van：
+0.203	0.603	0.255	甲廠破武阳；乙机梁紫阴.
+0.203	0.580	0.255	丙同机昌廉；丁阴同机巨
+0.205	0.557	0.253	戊贪阴阳机；己武贪粱曲.
+0.203	0.534	0.257	庚阳武府同；辛巨阳曲昌.
+0.203	0.512	0.257	壬梁紫府武；癸破巨阴贪.
+0.205	0.490	0.473	Giap Liem Pha Vi Duong; At Co Luong Tir Am.
+0.205	0.466	0.502	Binh Dong Co Xuong Liem; Dinh Am Ding Co Cu.
+0.205	0.443	0.513	Mau Tham Am Duong Co, Ki Vi Tham Luong Khiic.
+0.207	0.420	0.559	Canh Duong Vit Phi Dong; Tin Cy Duong Khic Xuong.
+0.207	0.399	0.483	Nham Lurong Tie Phi Vi; Quy Pha Cu Am Tham.
+0.207	0.374	0.123	Dich nghia：
+0.209	0.355	0.520	Gisp: Liem Pha Vi Duong: At: Co Luong Ti Am.
+0.209	0.334	0.548	Binh: Dong Ca Xuong Liem; Dinh: Am Dong Ca Cu.
+0.211	0.309	0.567	Mau: Tham Am Durong Co; Ki: Vi Tham Luong Khic.
+0.211	0.286	0.606	Canh: Duong Vi Phi Dong: Tan: Cu Durong Khic Xuong.
+0.214	0.264	0.532	Nham: Luong Ti Phi Vi; Quy: Pha Cu Am Tham.
+0.214	0.241	0.076	Chiy
+0.215	0.218	0.641	Lien quan den ba can Mau, Canh, Nham cia tir hoa, co nhieu
+0.140	0.195	0.715	thuyet khac nhau. Theo phai Trung Chau Vuong Binh Chi， "Mau
+0.141	0.173	0.715	Tham Am Duong Co"， Hiru Bat khong Hoa Khoa, ma Thai Duong
+0.141	0.152	0.717	Hba Khoa； "Canh Durong Vi Phi Dong”， Thai Am khong Hba Khoa，
+0.138	0.098	0.035	70
+0.476	0.101	0.382	TRUNG CHLAUTU VI BAU SO -TAM HOP PHAI

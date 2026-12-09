@@ -1,0 +1,5 @@
+0.212	0.910	0.580	nen tuy nhing phi van nay van la tur lieu quy dang tham khao，
+0.212	0.888	0.584	nhung tinh thuc dung cia nfi dung di giam di rat rhitu. Cac nha
+0.212	0.867	0.580	Diiu SG khong the chi om khu khur phi van ma phan nhur dinh
+0.219	0.843	0.565	tong cot, neu khong, se danh mat co hoi tham nhap chb sau kir
+0.216	0.823	0.201	nhat cia Tir Vi Diu Sa.

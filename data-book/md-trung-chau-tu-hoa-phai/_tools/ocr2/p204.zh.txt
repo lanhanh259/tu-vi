@@ -1,0 +1,34 @@
+0.308	0.916	0.215	2.5.CUNG TAI BACH BIET LUAN
+0.349	0.872	0.249	2.5.1. Him nghia co bin cia cung tai bach
+0.349	0.828	0.346	*Tai bach （tien tai cia cai） la nguon nubi song, cung tai bach
+0.308	0.808	0.387	quin vE thi vit bao gom tifn bac, cia cal, vat chat. y phuc; cing
+0.308	0.785	0.387	quan vE cich cuc tai bach cao thip the nho, sung tic hay ngheo nan：
+0.305	0.766	0.390	vh co hoi vE tihi vin tot hay xiu, ning hupc kitim tifn cao hay thifp.
+0.305	0.744	0.179	phurong thic kitin tifn thenbo.
+0.346	0.722	0.349	Tir t5 hop tinh difu o cung thi bach, co the luin dodn ra
+0.305	0.700	0.390	khuynh huong nghe nghitp. nin theo nghe gi df kitin kiein, vh co
+0.305	0.678	0.390	the gidn tiffp bift duge phuong cich giso tiffp vi thai d6 d5i dai voi
+0.305	0.657	0.069	nguoi khkc，
+0.349	0.635	0.346	Cung ti bach cing bifu thi ning Iure qudn I tfn boc cia
+0.305	0.614	0.300	menh tao, bao gSm tifn cis ra vha, duoe mit the nbo.
+0.349	0.591	0.344	Lien quan din vin de phuong hudng tiai boch dein, phal bg
+0.308	0.572	0.387	quan niem gioi han mubi hai cung. cin bift ring, chc cung dfu c6 thEl
+0.308	0.551	0.385	inh hurong dtn tai bach. Vi du nhu xem tinh hinh lim an cia mot
+0.305	0.527	0.390	cong ti, thong thuing cin phli xem che sao cing voi t hda d cung
+0.305	0.503	0.390	quan Ic va cung vi difn trach （hie cung tht ach） cis cung quan I0c，
+0.305	0.483	0.390	gay anh hubng dsi voi cung thi bach nihu the nbo. Neu lufn vEnguot
+0.305	0.463	0.390	hop thc thi phai xem xet tir hoa cia cung tir na. Neu lujn ve nghe
+0.305	0.443	0.390	nghitp lin quan dtih sle tinh, cin phil lly cung ti nir va cung tit
+0.308	0.419	0.387	ich lam dung. Duong nhiln nfa hafn vE nguabi Lam vife hubng
+0.308	0.397	0.385	luong thing thuing, lhy cung quan Ic （dai bifu cho cing vifc） L2
+0.308	0.377	0.385	phurong hudng tai dln nflu lufn vE ngubi lam nghe kinh doanh ball
+0.308	0.355	0.387	dong sin thi phai lsy cung dien trach va tuyin "huynh nsr lam
+0.305	0.335	0.313	dung: khing duryc cf chiip vao mjt cung dE huin doin
+0.349	0.313	0.346	Tong huin vE thi bach, lity ni hia dE nbi, can phai chi y tur h6a
+0.305	0.290	0.390	phi nhip qua lai giia chc oung Tic cung tif bech phi Hos Loc hay phi
+0.308	0.268	0.385	H6a Ki den cung nio? Hay cung nibo phi H6a Lic hay phi H6a Ki dtn
+0.308	0.246	0.387	cung tii bach cia ta? Tham chi cin phii buit cung nao la cung vi trong
+0.305	0.227	0.390	dieim lien quan din thi bach phi H6a Lic hay phi H6a Ki den cung tai
+0.305	0.205	0.390	bach cia ta? Trin thuc tE, bat kE lh luin tii bach, luSn tinh cim, hay
+0.305	0.153	0.023	204
+0.495	0.157	0.200	TRLNG CHD TO VI DAESO-TO HOA PHAI

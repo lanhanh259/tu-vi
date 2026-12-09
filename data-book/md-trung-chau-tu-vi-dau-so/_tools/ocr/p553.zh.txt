@@ -1,0 +1,34 @@
+0.131	0.936	0.226	tram nghe deu thong.
+0.201	0.915	0.115	-Chi giai：
+0.203	0.890	0.513	Day la nbi gap Pha Quan, Hoa Ki, va tir sat tinh.
+0.199	0.847	0.160	-Nguyen vin：
+0.203	0.823	0.362	贪狼武曲同守身命，无吉命反不长，
+0.201	0.800	0.648	Tha Lang Vii Khic dong thiu thin menh,z6 cit meinh phin bat traimg.
+0.199	0.778	0.142	- Dich nghia：
+0.201	0.753	0.661	Tham Lang Vi Khdic cing thi cung than hay cung menh，
+0.129	0.732	0.446	khong co sao cat, chi vE menh khong tho.
+0.199	0.709	0.115	- Chu giai：
+0.201	0.685	0.641	Day la noi khong co sao cat ma con gip Kinh Duong, Da La.
+0.197	0.640	0.162	-Nguyen vin：
+0.201	0.618	0.361	贪武破军无吉曜，迷花恋酒以亡身.
+0.201	0.594	0.624	Tham Vi Pha Quan vo cat dieu, me hoa luyen tin di wong than.
+0.197	0.571	0.146	- Dich nghia：
+0.197	0.549	0.665	Tham Lang, Vi Khic, Pha Quan, khong co sao cat, chi ve
+0.127	0.527	0.329	dam me tinu sac ma mat mang.
+0.197	0.501	0.117	-Chi giai：
+0.201	0.479	0.661	Gip cac sao dao hoa mti ding, Bap sat tinh chi chi vE nghe
+0.127	0.454	0.099	thi cong•
+0.199	0.409	0.160	-Nguyen vin：
+0.201	0.387	0.362	贪月同煞会机粱，贪财无厌作经商，
+0.201	0.364	0.660	Tham Nguyet dong sat hpi Ca lucong, tham tai va yeim taic kinh
+0.127	0.339	0.078	thuong.
+0.197	0.316	0.146	-Dich nghia：
+0.197	0.296	0.666	Tham Lang, Thai Am, Thien D6ng, sat tinh hoi Thien Co，
+0.127	0.273	0.721	Thien Lurong, chi vE tham tifn, Lam an kinh doanh kh6ng biet chan.
+0.199	0.246	0.120	- Chi giai：
+0.201	0.227	0.662	Xem cac muc lien quan den cach cuc "Ca Nguyet Ding
+0.129	0.202	0.253	Luong' trong sach nay.
+0.201	0.155	0.158	- Nguyen vin：
+0.205	0.133	0.337	實雅廉贞同度，男多浪荡女多淫，
+0.471	0.094	0.392	TRUNG CHAU TU VI BAU SO -TAM HOP PHAI
+0.127	0.084	0.041	556

@@ -1,0 +1,37 @@
+0.216	0.920	0.572	Quyen se bio ve Hoa Lic, cho nen luic nay khong tihe coi la "Song
+0.216	0.898	0.569	Ki" thiy kich chitn H6a Quyin hoa, ma la y tuong: vi kitim tfen se
+0.212	0.878	0.576	lam den cing, bit chip thu doan. NEu c H6a Khoa ［can cungl nhap
+0.212	0.855	0.572	vio, hung tinh cia tur Hoa Ki se giam yfu, vi bi Hoa Khoa chuyEn
+0.212	0.835	0.576	hoa. Tu Hoa Ki bi khong chE nhumng vin con hung tinh, nen duong
+0.212	0.812	0.375	su kitim tfin si khd so vit vi, nhung co titn.
+0.271	0.790	0.517	（3） Tinh trang H6a Loc lai ty Hoa Ki co the luan giai la: Troi
+0.212	0.767	0.576	ban cho co hoi kiem tien va thira hurong, nhung duong su khong
+0.216	0.743	0.569	nam bat dugc mot cach thich dang, khong xem trong co hot, hoac
+0.216	0.723	0.569	khong thuan theo the ma Jam, lai c hanh dong voi the nghich; von
+0.212	0.702	0.576	c the da dang dat thinh muc dich, nhung menh too phai ton rat
+0.212	0.678	0.576	nhiteu tam Iuc de holn thanh, ket qua khong nhing kifim khong
+0.216	0.658	0.290	dugc tfen, tham chi con bi ton thitl.
+0.268	0.635	0.520	（4） Tic dung cia hung tuong niy chi xhy ra vdi sao Hoa Loc
+0.216	0.612	0.572	tu Hoa Ki, neu trong cung con co chc sao khsc ding cung chc sao
+0.219	0.592	0.565	nay se khong bi anh huong, vin phat huy tic dung binh thuong cia
+0.219	0.570	0.565	ching. Vi du, ti hba ctia dal van hokc luru nien khong kich dong soo
+0.216	0.548	0.572	Hoa Loc Iai tu Hoa Ki. thi hung, tuong nay vln & trong trang thai
+0.216	0.525	0.572	tinh, giding nhur ten dei luru manh o nha ke can, nfu ban khong gby
+0.219	0.502	0.498	sur voi han, tuy hol co dp luc nhung hin se khong lam gi ban.
+0.279	0.482	0.506	（5） Cung phic aic thly Hda Ki hose "Song Ki" si c phic
+0.212	0.458	0.576	cim lo Au phin muon hole mhc ching uu ult （melanchollia）. Nhung
+0.219	0.437	0.565	Ic cung tai bach thty Hoa Loc Inim sinh］ Iai tu Hoa Ki chuyein
+0.219	0.417	0.565	hinh "Song Ki"， la g tuong: menh too sie cam thiy chan dbi va co yi
+0.216	0.392	0.572	nghi muGn tu sat （chimg trim cim）， diy la y tuong cia tnring hop
+0.216	0.372	0.301	tu Hoa Ki xung kich cung phic dic.
+0.275	0.327	0.126	Vidu thuc te：
+0.271	0.305	0.517	Day la viin de phi cung hba turong cia cung phu the, gid du
+0.212	0.285	0.576	nhu Hoa Loe ［nim sinhl nhap cung phu the, ma cung phu the lei tur
+0.212	0.262	0.216	Hoa Kithi y tuong lagi？
+0.271	0.240	0.353	Menh bin thuc te nhur sau： （Xem hinh 19）
+0.275	0.218	0.126	Menh tao hoi：
+0.275	0.195	0.509	“Hba Loc ［nam sinhl gap tu H6a Ki se bitn thanh "Song Ki™.
+0.219	0.175	0.565	cung phu the co "Song Ki" la diem sinh li tir biet? Hay chi la vo
+0.216	0.150	0.572	chong khong hop nhau?Ngoai ra, cung phu the c Ki thong thuing
+0.216	0.108	0.152	KHAM THIEN BI NGH！
+0.747	0.098	0.033	467

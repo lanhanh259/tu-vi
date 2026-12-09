@@ -1,0 +1,37 @@
+0.238	0.928	0.622	Nêu Thải Ảm lạc hàm, thì không được hưởng phúc ấm của
+0.162	0.907	0.701	mẹ, có thể mẹ mất sớm hoặc mẹ li hôn tái giá, mệnh tạo theo cha;
+0.160	0.886	0.704	hoặc lúc bé mệnh tạo ở với mẹ nhưng mẹ nhiều bệnh không thể
+0.158	0.866	0.705	chăm sóc cho mệnh tạo. Những trường hợp trên cần phải xem xét kĩ
+0.158	0.844	0.703	các sao hội hợp mà định; thông thường gặp các sao đào hoa, Thiên
+0.158	0.823	0.704	Hình thi chủ về tái giá; gặp Thiên Nguyệt, Thiên Hư, Âm Sát thi chủ
+0.158	0.802	0.662	vẽ mắc bệnh; gặp Hóa Kị và các sao sát, hình thì chủ về mất sớm.
+0.232	0.780	0.629	Phàm Thái Âm Hóa Kị ở cung phụ mẫu, vẫn cần phải xem
+0.154	0.759	0.709	xét Thái Dương ở mệnh bàn, nếu lạc hãm mà gặp các sao sát, hình thi
+0.152	0.737	0.711	chủ vẽ cha mất trước, cha mất thì mẹ thành quả phụ, cũng hợp với
+0.152	0.715	0.315	tính chất của Thái Âm Hóa Kị.
+0.226	0.695	0.637	Thái Ảm hội tứ sát tinh, Thiên Hình, Hóa Ki, Âm Sát, Cô
+0.148	0.671	0.715	Thần, Thiên Hư, chủ về lúc bé làm con thừa tự của bác hay chú. Gặp
+0.148	0.649	0.717	Thiên Mã thì chủ về xa cách cha mẹ, nếu không sẽ có "hình thương
+0.145	0.626	0.110	khắc hại".
+0.220	0.604	0.645	"Thái Âm, Thái Dương" đồng độ, ở cung Sừu thì bất lợi về
+0.144	0.580	0.351	cha; ở cung Mùi thi bất lợi vẽ mẹ.
+0.218	0.536	0.158	(9) Tham Lang
+0.218	0.514	0.647	Tham Lang thủ cung phụ mẫu, nhập miếu, Hóa Lộc, Hóa
+0.140	0.493	0.719	Quyền, hoặc có sao cát hội chiếu, chủ về cha mẹ không có hình khắc.
+0.215	0.468	0.653	Nêu Tham Lang Hóa Kị, hội Kinh Dương, Đà La, Hóa Tinh,
+0.140	0.446	0.725	Linh Tinh, Thiên Hinh, Địa Không, Địa Kiếp, chủ về lúc nhỏ rời xa
+0.137	0.423	0.731	cha mẹ hoặc làm con nuôi người khác, nếu không sẽ có hình khắc.
+0.138	0.401	0.731	Nếu lại gặp Thiên Nguyệt, Âm Sát đồng độ, thì cha mẹ bị nạn tai,
+0.136	0.376	0.731	bệnh tật. Có Thiên Đức, Thiên Thọ, Thiên Phúc đồng độ, thì có giải
+0.133	0.355	0.051	cứu.
+0.209	0.331	0.657	Tham Lang nhập cung phụ mẫu, thông thường chủ về tình
+0.131	0.308	0.735	cảm cha mẹ con cái hòa hợp, nhưng có tự tư tự lợi, chi nghĩ đến bản
+0.131	0.286	0.057	thân.
+0.207	0.263	0.663	Nếu "Tham Lang, Liêm Trinh" đồng độ, hoặc gặp Hồng Loan,
+0.129	0.240	0.741	Thiên Hi, Thiên Hình, Thiên Diêu, Hàm Tri, chủ vẽ mệnh tạo là do nhị
+0.127	0.216	0.739	phòng hay kể thất sinh ra, nếu không sẽ chủ về có hình khắc. Đại hạn
+0.127	0.192	0.739	và lưu niên mà gặp tinh hệ có kết cấu này thi chủ vẽ cha tuổi già vẫn
+0.125	0.170	0.742	phong lưu, hay vấn còn nhiễu thù tạc phong hoa tuyết nguyệt, nếu
+0.125	0.147	0.577	không sẽ chủ về cha mẹ chim đắm trong thú vui riêng.
+0.117	0.094	0.045	394
+0.474	0.099	0.395	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

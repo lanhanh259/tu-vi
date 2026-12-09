@@ -1,0 +1,31 @@
+0.268	0.917	0.394	Cung tật ách phi Hóa Kị nhập cung điên trạch:
+0.268	0.895	0.509	Tài vận không thuận lợi, dễ phá tài; nhưng rất biết làm ăn,
+0.204	0.873	0.572	thường hay suy nghĩ làm thế nào để kiếm tiên, rất thích mua bất
+0.204	0.850	0.349	động sản, nhất định sẽ có cơ hội mua nhà.
+0.264	0.828	0.513	Sức khỏe kém, thể chất không được tốt, cơ năng sinh thực khi
+0.204	0.807	0.305	không được tốt, có thể có khuyết tật.
+0.264	0.785	0.513	Cuộc sống khá vất vả, gặp nhiều tai kiếp bất ngò, cần thận
+0.212	0.763	0.558	›hòng sự cõ giao thông: nữ mệnh dễ bị lưu sản, hoặc phải sinh mỗ
+0.212	0.742	0.286	hăn nhiều dễ mắc bệnh phụ khoa.
+0.268	0.718	0.502	Không thích ra ngoài, ở nhà thường không yên ổn, không có
+0.212	0.698	0.413	tuyên với con cái, dễ có sự ngăn cách giữa hai đời.
+0.264	0.652	0.394	Cung tật ách phí Hóa Kị nhập cung phúc đúc:
+0.268	0.630	0.509	Mạng vất và, phúc trạch kém, duyên với người chung quanh
+0.208	0.610	0.591	không được tốt, tâm trạng không yên ổn, đễ có sự thiên lệch, tư •
+0.204	0.585	0.141	tưởng cực đoan.
+0.260	0.565	0.517	Sức khỏe kém, dễ mắc bệnh, chữa trị gian nan, sẽ kẻo dài
+0.204	0.542	0.100	nhiều năm.
+0.264	0.518	0.468	Công việc hay sự nghiệp không thuận lợi, khó kiếm tiên.
+0.264	0.498	0.513	Nặng chủ quan, kiên trì với ý kiến của bản thân, đễ thành
+0.201	0.477	0.130	người cố chấp.
+0.271	0.428	0.372	Cung tật ách phi Hóa Kị nhập cung phụ mẫu
+0.268	0.410	0.502	Lúc còn nhỏ sức khỏe kém, dễ bị khuyệt tột bẩm sinh, phú
+0.204	0.383	0.056	trong
+0.264	0.362	0.509	Quan hệ với trưởng bối không được tốt, phăn nhiêu rời xa
+0.204	0.342	0.572	cha mẹ rất sớm, cũng dễ bị nạn tai bệnh tật nghiêm trọng, nguy đến
+0.204	0.317	0.100	tinh mạng.
+0.268	0.297	0.442	Ra ngoài không thuận lợi, thường không hợp thủy thố
+0.268	0.277	0.494	Công việc hay sự nghiệp không thuận lợi, đễ gặp nguy cơ vị
+0.208	0.252	0.498	tài chính và tinh trạng văn thư thị phi kiện tụng, khó xoay sở.
+0.260	0.232	0.513	Tài vận của anh chị em không thuận lợi, dễ phá tài, không
+0.204	0.208	0.119	giữ tiền được.

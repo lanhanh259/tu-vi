@@ -1,0 +1,37 @@
+0.136	0.935	0.721	Iei vai ban bi va nguoi duoi quyen; nhug neu gap Dai Hao, at vi
+0.135	0.913	0.721	ban be hoac nguoi duoi quyen ma pha tai; gip Dia Khong. Dia Kiep，
+0.133	0.891	0.721	thi chu ve bi ban be hoac nguoi duoi quyen Phan boi vao nhimg luc
+0.133	0.868	0.719	quan trong. Vi Khic va Pha Quan cung a cung giao hiru, ma Vi
+0.136	0.848	0.719	Khiic Hoa Ki, lai gap them cac sao sat, hinh, Am Sat, chu ve bi ban
+0.133	0.825	0.285	dimg, dan deh pham phap.
+0.207	0.782	0.167	（5） Thien D6ng
+0.207	0.757	0.647	Thien Dong thu cung giao hinu, chu ve giao du rong ma
+0.133	0.735	0.721	khong cau ne nguoi o tang lop nao. Neu gap du Ta Phu, Hiru Bat，
+0.133	0.712	0.721	Van Xuong. Van Khdic, Thien Khoi, Thien Viet, cang chu ve giao du
+0.133	0.691	0.723	khap ngi h6 tu hai. Ve phuong dien nguoi dudi quyen,cing chi ve
+0.131	0.670	0.228	nhieu ma con dac luc.
+0.205	0.646	0.651	Neu Thien Dong lac ham, thi trong so ban be hoic ngubi duoi
+0.131	0.624	0.725	quyEn co nhifu nguoi muon ham hai menh tao, ban be hiru ich hogc
+0.131	0.600	0.347	co the tro giup menh tao lai rat it.
+0.205	0.579	0.647	Thien Ding ua hoi chieu vdi Thai Am hoac Thien Luong, chi
+0.133	0.555	0.723	vE co ban be hiru ich, ban be tot, ngwoi duoi quyen co the tro luc.
+0.133	0.534	0.296	hoac cvong nghi thang than.
+0.205	0.511	0.649	Thin Ding khong wa hoi chieu vori Cur Mon, chi ve dE bi ban
+0.131	0.488	0.376	be hoic nguoi durdi quyen hieu lam.
+0.205	0.465	0.649	Thien Dong lac ham lai gap Kinh Duong. Da La, chu ve bi
+0.131	0.443	0.723	ban be lam lien luy, hoac nguoi dudi quyEn ham hai; nhap mieu thi
+0.131	0.420	0.628	chi chu ve bat hoa, hoac ngudi dudi quyen khong co tra luc.
+0.205	0.398	0.651	Thien Dong lac ham ma gip Hoa Tinh, Linh Tinh, chu vE bi
+0.131	0.375	0.723	ban be gian, hoac va cham, xung dot voi nguoi duoi quyen; nhap
+0.131	0.353	0.279	mieu thi mic d6 giam nhe.
+0.205	0.331	0.649	Thien Ding lac ham, tuong hoi voi Dia Khong, Dia Kiep, chi
+0.131	0.308	0.723	vE vi ban be hoic nguai dudi quyan ma pha tai; gip them Kinh
+0.133	0.286	0.721	Duong. Da La, Thien Hinh, Am Sat, thi bi lam lien luy nen dinh dang
+0.131	0.264	0.407	den phap luat, gay nen pha tan hao tai.
+0.205	0.241	0.649	"Thien Ding. Thai Am" dong do, trong cac tinh hinh thong
+0.131	0.219	0.723	thuong deu chi ve co ban be hiru ich, hoac nguoi dubi quyen co
+0.133	0.195	0.723	nhieu tro luc. Nhumg neu gap du tir sat tinh, con gip them Thien Hu，
+0.135	0.174	0.721	Am Sat, thi vi ban be ma bi hai, hoac nguoi dudi quyen co am muu，
+0.133	0.153	0.246	nen cain than de phong
+0.133	0.107	0.037	336
+0.468	0.107	0.387	TRUNG CHAU TU VI DAU SO - TAM HOP PHAI

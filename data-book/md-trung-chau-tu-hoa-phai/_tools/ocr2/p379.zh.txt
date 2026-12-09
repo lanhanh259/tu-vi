@@ -1,0 +1,36 @@
+0.310	0.919	0.387	chi vE hoa phic, gibo h6a. Tham Lang thube Gifp moc, cin la Quy
+0.310	0.899	0.387	thiy. Gisp mic cia Tham Lang co lien quan dein gibo hos ban diu
+0.308	0.877	0.390	hoc thust, tahi nghe, triet li, son gibo. Qug thiy cis Tham Lang thi chi
+0.310	0.857	0.205	vE phs tin, hur hao, dio hoa, sike duc
+0.351	0.833	0.346	Tir Vi 6 hai cung Ti hoke Nge thi Tham Lang o doi cung: Tir
+0.310	0.810	0.387	Vi o hai cung Mio hokc Dau thi ding cung voi Tham Lang. Ti Vi
+0.310	0.790	0.387	thi minh & hai cung Thin hoke Tuit thi Tham Lang o cung phu the：
+0.310	0.769	0.387	Tir Vi thi menh o hai cung Sinu hole Mii thi Tham Lang o cung
+0.310	0.747	0.387	quan Ioc, Ti Vi thi menh o hai cung Din hofc Thin thi Tham Lang
+0.308	0.726	0.390	o cung phic dic, Ti Vi thi mfnh o hai cung Ti hofc Hoi thi Tham
+0.310	0.704	0.387	Lang cung thi bach. Trong s5 d6, truing hop Tir Vi thi menh o chc
+0.310	0.684	0.387	cung Ti，. Ngo. Mic, Diu li bi inh hucng rit Kin cin Tham Lane
+0.308	0.657	0.177	nguyen nhan chu yeu nhu sau
+0.349	0.638	0.349	Tu Vi cha vE tinh thin, Tham Lang chi vE vit duc, Tir Vi del
+0.310	0.618	0.267	toa co dic tinh df uoin nin, d& bi vit duc loi keo
+0.354	0.596	0.341	Tham Lang tam hop lh That Sit, Phi Quln, Tham Lang, lam
+0.313	0.574	0.382	vult hifn dic tinh dln ding, trbi nai, be dlng, bat 6n; khithn tinh
+0.308	0.552	0.197	ving ving cia Tir Vi bi xung kich
+0.349	0.530	0.349	Tir Viocic cung TL Ngo. Mio, Diu bi anh hurbng khs I6n cia
+0.310	0.510	0.387	Tham Lang: dfu chi vi dio hoa, theo dudi vit duc. Ntu Tham Lang
+0.310	0.488	0.387	lei ghp sao dbo hoa vh Kinh Duong, Di La, thi tinh cia Tir Vi se
+0.310	0.468	0.387	chuyin hoa thanh dio hoa dim duc, me luytn tinua skc ma bo het moil
+0.310	0.444	0.046	chuytn.
+0.351	0.423	0.346	Neu che soo hbi nhip lh nhimng sao im nhu nhu Linh Tinh，
+0.310	0.402	0.387	Di La, Am Sit thi Tir Vi se chuyin thinh nhu nhupc, thitu quyet
+0.310	0.380	0.387	dodn, cuong nhu mit cin bing, hay suy di tinh lai, Iin IGa, ph.in
+0.310	0.359	0.146	nhieu vE sau phai hai tifc.
+0.349	0.337	0.349	Trai lgi, ua 16 hop "Tir Vi. Tham Lang'. hol c6 sao Khing la
+0.310	0.315	0.387	theo neo chinh, gip themn khoa tinh Thitn Khbi, Thien Vift, thi loi vel
+0.310	0.293	0.241	phat trien trong IEnh vuc hoc thujt, tritt li
+0.351	0.273	0.346	Neu Ti Vi thd mfnh o hai cung Thin hode Tuat, thi Tham
+0.310	0.229	0.387	nen ket hin som. Ti Vi 6 hai cung Din hole Thin, thi Tham Lang o
+0.310	0.207	0.182	cung phic dirc, bat loi nir menh.
+0.351	0.185	0.287	（8） Xem anh hubng cia Thitn Tuing doi voi Tir VE：
+0.351	0.163	0.346	Thien Tuong la “ain tinh'， de tinh c6 "Sin" moi "quyen lurc™
+0.672	0.113	0.021	379

@@ -1,0 +1,38 @@
+0.207	0.939	0.113	- Phan An
+0.211	0.916	0.647	Lại về công danh; có thể giải hung. Ưa tọa cung mệnh và
+0.133	0.892	0.114	cung thần.
+0.209	0.874	0.121	- Tuế Dịch
+0.209	0.850	0.649	Chú về chuyển động, dời chuyển. Cung mệnh hay cung thiên
+0.133	0.828	0.556	di của lưu niên mà gặp nó thì chủ về bôn ba bận rộn.
+0.207	0.806	0.123	- Tức Thân
+0.211	0.781	0.600	Chủ về trầm mặc, lặng lẽ. Không ưa đồng độ với sát tinh.
+0.207	0.760	0.109	- Hoa Cái
+0.211	0.736	0.647	Chủ về cô độc, cao ngạo; cũng chủ về tài nghệ. Lưu nhật mà
+0.133	0.712	0.357	gặp nó thì chủ về hóa giải tai ách.
+0.209	0.692	0.113	- Kiếp Sát
+0.211	0.669	0.649	Chủ về cướp tiền tài. Không ưa đồng độ với Vũ Khúc, Thất
+0.133	0.646	0.300	Sát, Hoa Tinh, Kinh Dương,
+0.207	0.625	0.101	- Tai Sát
+0.211	0.602	0.402	Chủ về tiền bạc bị tiểu nhân dòm ngó.
+0.209	0.579	0.125	- Thiên Sát
+0.211	0.556	0.639	Chủ về nữ mệnh bất lợi đối với cha, chồng; đi xa hoặc chia li.
+0.209	0.536	0.105	- Chi Bối
+0.211	0.511	0.366	Chủ về phi báng, nói xấu, bêu rếu.
+0.209	0.490	0.113	- Hàm Tri
+0.211	0.467	0.647	Chủ về đào hoa; gặp Đại Hao thì chủ về vì sắc tình mà phá
+0.133	0.443	0.041	tài.
+0.209	0.419	0.144	- Nguyệt Sát
+0.214	0.399	0.639	Chủ về nam mệnh bất lợi đối với mẹ, vợ; đi xa hoặc ở hai nơi.
+0.209	0.375	0.144	- Vong Thần
+0.213	0.353	0.569	Chủ về hao tài. Lưu nhật mà gặp nó thì chủ về mất đồ.
+0.209	0.331	0.124	- Tuế Kiến
+0.211	0.309	0.645	Chủ về cát hung của một năm; ưa lục cát tinh; kị đồng độ với
+0.129	0.286	0.095	sát tinh.
+0.207	0.263	0.111	- Hối Khí
+0.209	0.240	0.446	Chủ về sóng gió, trắc trở, không thuận lợi.
+0.209	0.217	0.136	- Tang Môn
+0.214	0.196	0.183	Chủ về bất hạnh.
+0.209	0.172	0.140	- Quán Sách
+0.214	0.152	0.368	Chủ về ràng buộc, trói buộc, gò bó.
+0.136	0.106	0.234	KHĂM THIÊN GIÁM BÍ CÁP
+0.803	0.105	0.043	157

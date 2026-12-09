@@ -1,0 +1,37 @@
+0.207	0.932	0.645	"'Thien Dong, Thai Am" trong tinh hinh thong thuong, chi ve
+0.133	0.908	0.719	nguon tien tai dugc mat bat dinh, kho tich tu. Nhumg neu gap cac sao
+0.133	0.886	0.717	cat thi van du gia, chi vE dua vao tri thirc va ki nang chuyen mon
+0.136	0.865	0.591	ma trd nen giau co, nhat la theo nganh y durgc, phap luat.
+0.211	0.844	0.641	Hai sao Thien Dong, Thien Luong hoi Thai Am, Thien Co，
+0.136	0.820	0.715	neu lai gap cac sao cat, van chi ve mot doi y loc sung hic; gap Kinh
+0.136	0.797	0.717	Duong. Thien Hinh, thi co tranh chap, nhung theo nganh y dugc，
+0.136	0.775	0.715	phap luat hoac cong tac xa hoi thi co the mien: gip sat tinh, cing chi
+0.136	0.754	0.715	vE muu sinh bang nghe chuyen mon; khong co sat tinh, co the lam
+0.136	0.730	0.115	cong chirc.
+0.211	0.687	0.158	（6） Liem Trinh
+0.214	0.664	0.639	Liem Trinh nhap mieu d cung tai bach, chi va kiem tien trong
+0.135	0.641	0.121	canh tranh.
+0.214	0.618	0.641	Neu nhap cung ham, thi chi ve co tien bac trong gian nan，
+0.136	0.596	0.392	tien den roi tien di, tu tan bat thurong.
+0.214	0.574	0.641	Liem Trinh Hoa Ki, chi ve vi tien bac ma gay ra phien phic，
+0.135	0.552	0.715	hoac vi gap rac roi, kho xir vE tinh cam ma pha tai. Liem Trinh Hoa
+0.136	0.529	0.717	Kigap di cac sao sat, hinh, ki, chi ve vi tien bac ma gay nen nan tai.
+0.138	0.507	0.715	Liem Trinh Hba Ki gap Dia Khong. Dia Kiep, Dai Hao, thi nen de
+0.136	0.484	0.193	phong trom curdp.
+0.214	0.462	0.639	Ket cau xau nhat la Liem Trinh gap du cac sao nhu Hoa Ki.
+0.138	0.440	0.713	Kinh Duong. Da La, Dia Khong. Dia Kiep, chi va vi pham phap ma
+0.136	0.416	0.082	pha tai.
+0.211	0.396	0.639	"Liem Trinh, Thien Tudng" dugc Tir Vi, Thien Phi, Vi Khic
+0.136	0.374	0.715	hoi chieu, rat thich hop kinh doanh buon ban; gap them cat tinh thi
+0.135	0.351	0.719	chi vE du gia: gap Kinh Duong hoic Hoa Tinh ding cung, thi co tha
+0.136	0.329	0.604	thanh cv phd; nhung neu gip them sat tinh, thi co pha tai.
+0.214	0.307	0.639	Hai sao "Liem Trinh, That Sat" dong cung & Siru hoic Mii，
+0.135	0.285	0.719	truong hop & cung Mui thi co the thanh dai phi, d cung Siru la ke
+0.137	0.262	0.713	do; nhung deu chi va kiem tieh trong canh tranh. Neu gap them cac
+0.136	0.239	0.310	sao sat, ki thi chi ve ban han.
+0.209	0.218	0.639	"Liem Trinh, Pha Quan" ua thay Vi Khic, Tham Lang 6
+0.135	0.195	0.713	cung menh hoi hop voi Hba Tinh va Linh Tinh cia ban cung, chi ve
+0.135	0.172	0.711	co the hoanh phat, nhumg e la sau khi phat se hoanh pha. Neu gip
+0.135	0.151	0.713	cac sao cat Loc Ton, Hoa Loc, cing chi ve kiem tieh trong viat va，
+0.138	0.107	0.230	KHAM THIEN GIAM BI CAP
+0.797	0.104	0.043	293

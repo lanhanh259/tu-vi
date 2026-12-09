@@ -1,0 +1,34 @@
+0.305	0.919	0.390	thành "năng lực". Cho nên phải xem hai cung giáp Thiên Tướng là
+0.305	0.899	0.392	cát hay hung. Nữu hai cung giáp Thiên Tướng là Thiên Lương và Cự
+0.305	0.877	0.390	Môn mang tính "cô khắc hình kị", thì Thiên Tướng không cách nào
+0.305	0.855	0.133	trợ lực cho Từ Vì được.
+0.349	0.811	0.264	(9) Xem ảnh hưởng của Lộc Tổn đối với Từ Vi: |
+0.349	0.791	0.346	Từ Vi ưa gặp Lộc Tôn. Nếu "Từ Vị, Thật Sát" gặp Lộc Tồn, sẽ
+0.305	0.771	0.185	hóa "sát khi" thành "quyên lục".
+0.349	0.727	0.277	Tưởng mạo của người Từ Vi tọa thủ cung mệnh:
+0.346	0.705	0.349	Từ Vì để tọa còn là phúc tính, cho nên tướng mạo đây đặn,
+0.308	0.684	0.387	vũng vàng, già dặn, uy nghiêm; thăn hình cao trung bình hoặc tráng
+0.308	0.662	0.385	kiện: vai rộng, lưng đây, eo tròn, mập mạp, mặt hình chữ nhật, lòng
+0.308	0.641	0.385	bản tay dây, thiên đình khá cao, hai mắt sáng có thần, lông mày
+0.308	0.618	0.387	thanh tú, mềm và xếch lên, đường chi pháp lệnh sâu mà có nét oai
+0.308	0.598	0.385	phong, thái độ ung dung, cử chỉ khoáng đạt nữ mệnh đây đặn, tròn
+0.308	0.576	0.387	trịa, đoan trang quý phải (có đoan trang hay không, phải xem có sao
+0.308	0.554	0.387	đào hoa hội nhập không, sip nhiều sao đào hoa thì làm sao đoan
+0.305	0.530	0.390	trang, thậm chỉ còn trỏi nối). Nhưng tóm lại, Từ Vì là người có phong
+0.305	0.508	0.082	thải quý phải.
+0.349	0.468	0.149	Các biểu trưng của Từ Vi:
+0.346	0.443	0.346	- Về người: Người linh đạo, người chỉ huy, người tổng hợp.
+0.308	0.423	0.387	người có địa vị xã hội, ông (bà) chú, tổng giám đốc, giám đốc, hội
+0.308	0.401	0.385	trường, quản đốc, chủ quản, quản lí, quan viên, người có uy quyền,
+0.308	0.380	0.387	người trọng sĩ diện, tỉnh tự tôn mạnh, người có lòng bao dung, người
+0.308	0.359	0.133	có học, họa giá, giảo sư.
+0.346	0.337	0.349	- Vẽ việc: Lễ chế điến chương, nghi thức, khánh điển, hội chợ
+0.308	0.316	0.387	triến lăm, game show (trò chơi trên đài truyên hình), đại hội, đại
+0.308	0.295	0.051	nhạc hội.
+0.346	0.271	0.346	- Vẽ đất: Tòa nhà cao tăng, nhà sang trọng (tức nhà có đặc
+0.308	0.249	0.385	tính cao, rộng, hảo nhoáng, lớn, sâu), dốc cao, gò lãng, cao nguyên,
+0.308	0.229	0.385	cơ cấu kinh doanh tiên tệ, ngân hàng, thương hiệu bán nữ trang và
+0.308	0.205	0.385	ngọc, quan nha, quan thự, cơ quan công quyền, hội sở, noi phát ra
+0.308	0.184	0.385	quyền lực, phòng khách lón, tiệm ăn hay quản ăn sang trọng, nhà
+0.310	0.162	0.356	hảng cao cấp, biệt thự, khu nhà ở cao điểm hoặc trung tâm điểm.
+0.495	0.120	0.197	TRENG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHẢI

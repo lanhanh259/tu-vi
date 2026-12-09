@@ -1,0 +1,37 @@
+0.211	0.938	0.140	(13) Thất Sát
+0.211	0.914	0.639	Thất Sát ở cung thiên di, thông thường đều chủ về ở quê
+0.136	0.892	0.684	người, có quyền thế, có uy phúc, và khiến cho người ở đó kính nễ.
+0.214	0.869	0.637	Nếu có Thiên Hình đồng độ, thì có tai họa ở quê người. Nếu
+0.136	0.847	0.715	Thất Sát lạc hãm, chú về ở nơi xa bị người ta làm liên lụy, hoặc bị áp
+0.136	0.825	0.478	lực. Nêu lại gặp sát tinh, thì chủ về bị uy hiếp.
+0.211	0.802	0.641	Thất Sát ở cung thiên di có Kinh Dương và Đà La đồng độ, ở
+0.136	0.781	0.717	quê người rất nên theo võ nghiệp, hoặc theo ngành khoa học ứng
+0.136	0.757	0.717	dụng, nghê nghiệp chuyên môn; nêu không sẽ chủ về ít duyên với
+0.136	0.737	0.544	người, còn phải trải qua gian khổ mới được ổn định.
+0.214	0.714	0.637	Thất Sát ưa Hoa Tinh và Thất Sát đồng cung, chủ về có tiền
+0.136	0.692	0.715	của bất ngờ. Nếu có Linh Tinh và Thất Sát đồng độ, chủ về lấy võ
+0.136	0.670	0.717	nghiệp, hoặc nghề nghiệp để lập thân, thì sự nghiệp có thể thành
+0.138	0.647	0.045	tựu.
+0.214	0.625	0.639	Nếu Thất Sát có Địa Không, Địa Kiếp đồng độ, thì nên đầu tư
+0.136	0.602	0.717	vào ngành công nghiệp, nêu không sẽ chủ về lông bông không nơi
+0.138	0.578	0.119	nương tựa.
+0.214	0.558	0.637	Thất Sát có Vũ Khúc Hóa Kị đồng độ, chủ về ở quê người có
+0.136	0.535	0.715	tai họa, hoặc sự nghiệp thất bại, còn chủ về dính dáng đến phạm
+0.136	0.513	0.068	pháp.
+0.214	0.491	0.639	Thất Sát và Liêm Trinh đồng độ ở cung Sửu, chủ về xuất
+0.136	0.468	0.610	ngoại khó được tốt lành, còn chủ về sinh điều tiếng thị phi.
+0.214	0.446	0.634	Nhưng Thất Sát và Từ Vi mà cùng thủ cung thiên di, thì chủ
+0.138	0.425	0.680	về xuất ngoại được người ở đó tôn trọng, kính nễ, rất là cát tường.
+0.211	0.381	0.154	(14) Phá Quân
+0.213	0.357	0.637	Phá Quân thủ cung thiên di, nếu rời quê hương, đều chủ vẽ
+0.135	0.336	0.715	dùng nghề nghiệp để mưu sinh, hoặc dựa vào tri thức chuyên môn,
+0.135	0.315	0.715	kĩ năng chuyên môn để lập nghiệp. Nếu gặp cát tinh, sẽ được người
+0.138	0.290	0.246	kính phục, ngưỡng mộ.
+0.213	0.270	0.637	Phá Quân thủ cung thiên di ở cung Tí hoặc cung Ngọ, rất nên
+0.135	0.247	0.713	xuất ngoại đi xa, hoặc định cư ở nước khác; gặp sao cát thì có thể
+0.136	0.223	0.099	phát đạt.
+0.213	0.204	0.635	Pá Quân rất tưa cùng Tử Vi thủ cung thiên di, chủ về được
+0.136	0.180	0.419	người trợ lực, có thể sáng lập sự nghiệp.
+0.214	0.161	0.632	Nếu Phá Quân và Vũ Khúc đồng độ, ắt có tài năng kiêm văn
+0.138	0.115	0.232	KHÂM THIÊN GIẢM BÍ CÁP
+0.797	0.112	0.041	325

@@ -1,0 +1,36 @@
+0.349	0.921	0.346	Tren la lujn giti y nghis mo ring tinh chat "tha cung" cia
+0.308	0.901	0.387	cung thitn di trong minh bin, la de cip nihing vin de rat kho lay no
+0.308	0.879	0.387	Iap thhi cyc （lam chusin）， d6 lha vi cung thien di la khong gian t6n tail
+0.308	0.857	0.387	tri thdikc, vin hoa... cia nhin loai, nhung nea thu nho pham vi vao
+0.305	0.833	0.390	the che mfnh ban, so sdnh voi cung tit ach thi cung thien di la noil
+0.308	0.813	0.387	ting chira "hifn y thde" （cin cung tit ach la noi chat china nhing gi
+0.308	0.791	0.387	sau tham nhat trong tam hin; nbi theo ngin ngir hitn dai, day la noi
+0.305	0.771	0.205	ting chira tifm g thic hay vo thic）.
+0.346	0.746	0.349	Dinh nghia "hifn g thdk trong mvnh bin la g thdire cia menh
+0.308	0.726	0.385	tgo vE tien d5, vE muc tifu li tuong va chi hadng doi voi tuong hai）
+0.305	0.704	0.390	cing c6 thE lh nhimg tinh hu5ing bi roit Ning ting, kh6 xir mi menh
+0.308	0.680	0.387	tao phai d5i mit, va tro luc mi minh tao co the y thirc duoc. Neu lhy
+0.305	0.658	0.387	y nghia niy dE Ifp thai cyc, thi co the phin tich tinh hinh thurc hitn
+0.308	0.636	0.387	tim nguyfn holc Iic gip phitn phic; mh cung thien di lh cung ding
+0.308	0.614	0.387	dE luin dodn luc dich ding, tinh hinh di cong thc xa, thdm chl lh dil
+0.305	0.593	0.390	din, v.v.. cho nen, nfu liy no dE lfp thai auc, thi vin phai guay ve
+0.308	0.571	0.387	menh bin nguyin cuc de bufn dodn chnh ngo ghp phli Nic menh tgo
+0.305	0.551	0.390	o xir la, cho khong phil mang cung nb be "bithn thinh" cung vi
+0.305	0.525	0.318	huynh de cia cung thien di thi khing ckch nko luin gikl.
+0.349	0.507	0.346	Ngoli ra, cung thitn di lh cung im duong phot doi voi cung
+0.308	0.483	0.387	thi bach, nen Idic cung ti bechi co vin de, co the tim chu tra lof ocung
+0.305	0.463	0.390	thien di: Nie hanh vi caa cung tii buch lh bin thir gi do'， viy cung
+0.305	0.441	0.390	thien di lh "mua thir gi d6; boi vi cung thien di lh "mft nira" cia
+0.308	0.419	0.385	"ving tron thai cuc, ma 'mft niz kis' lh cung ti bach. Cung thitn
+0.308	0.396	0.387	di con ta cung vi giao dich cio cung phu. tha. do la not, sou khi hon
+0.308	0.375	0.385	nhain thinh I5p no se phat huy the dung o "phgm vi" auc Im （wi dul
+0.305	0.354	0.349	rhu no con lh cung co the ding dE lufn gitl EQ cno hay thip）.
+0.349	0.333	0.344	TrurGc khi nbi vE hifn tuong cung thien di ty hoa va phi hoa，
+0.305	0.311	0.390	ban doc cain phai dieu chinh mft s6 quan nifm ve bo cuc sao vi tr
+0.305	0.290	0.390	hoa ［nam sinh］ cho phi hop woi dinh nghia cia cung thien di nhur
+0.305	0.269	0.095	vira thuit o tren
+0.482	0.229	0.036	叫wa
+0.377	0.212	0.072	cung thita di
+0.346	0.153	0.349	Ti cung thitn di din cung tit ach, la nhing kithn vian va tri
+0.305	0.113	0.023	250
+0.495	0.116	0.195	TRLG CHAUTU VTBAL SO-TU HOA PHA

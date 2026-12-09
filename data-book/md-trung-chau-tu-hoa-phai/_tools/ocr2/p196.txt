@@ -1,0 +1,38 @@
+0.305	0.919	0.177	trở thành sát thủ của hôn nhân.
+0.346	0.899	0.346	Trên thực tế, danh từ "đào hoa" không phải chỉ nói về sắc
+0.305	0.877	0.390	tinh, cũng không phải chuyên dùng để chi "tinh nhân ở bên ngoài".
+0.305	0.857	0.390	Mà "đào hoa" là chỉ về "hoa", "hoa" là "cái đẹp", cũng chủ về xinh
+0.308	0.835	0.387	đẹp, cho nên nghĩa gốc của "đào hoa" là phiếm chỉ sự phát lộ của tài|
+0.308	0.811	0.385	hoa và vẻ đẹp, do đó người người đều có thể yêu và thưởng thức. Sự
+0.308	0.791	0.387	phân biệt lớn nhất giữa "tinh nhân ở bên ngoài" với "đảo hoa" là ở
+0.308	0.768	0.387	chỏ, "tinh nhân ở bên ngoài" là thuộc về "nhà vàng giấu mì nhân".
+0.305	0.749	0.390	còn "đào hoa" thì thuộc về "săp dịp thì vui choi", đo đỏ có "đào)
+0.305	0.726	0.390	hoa" không nhất định là "có tỉnh nhân ở bên ngoài", nhưng "có tinh)
+0.305	0.705	0.256	nhân ở bên ngoài" nhất định phải có đào hoa.
+0.349	0.684	0.344	Theo Từ Hóa phái nói chung, theo Khâm Thiên mỗn nói
+0.308	0.663	0.385	riêng, nếu chi dùng một cung phu thê để quan sắt, hoặc chỉ dùng.
+0.305	0.641	0.390	một cung tử nữ để quan sát về tình hình đào hoa và có tinh nhân ở
+0.305	0.618	0.390	bên ngoài thì không đủ, mà cần phải dùng hai cung, phân biệt tử
+0.305	0.599	0.390	hóa, đồng thời cân phải dựa vào các nguyên tắc như "tam dịch họp
+0.308	0.576	0.385	nhãt". "cung chức hoán vị". "cung trùng điệp", và "Lộc Kị truy
+0.305	0.554	0.390	tung": (tức nguyên tắc gip Lộc thì phải tim xem Kị ở đâu, thấy Kị thì
+0.305	0.530	0.390	phải tim xem Lộc ở đâu), mới có thể phân biệt đào hoa hay có tinh
+0.305	0.508	0.103	nhân ở bên ngoài.
+0.346	0.487	0.349	Trong tiết "Phi cung hóa tượng của cung phu thể" đã thuật
+0.305	0.463	0.387	phương pháp xem đào hoa tử góc độ cung phu thẻ; trong tiết này
+0.305	0.443	0.387	chúng ta sẽ lãy góc độ cung tử nữ để quan sát văn để đào hoa giữa
+0.305	0.421	0.059	vọ chồng.
+0.349	0.399	0.290	Ý tượng cơ bản của tứ hóa [năm sinh) ở cung tử nữ:
+0.346	0.375	0.349	- Hóa Lộc: Con cái có duyên với người, thông mính, có nhiêu
+0.305	0.354	0.390	con cái, mệnh tạo rất thương con. Vì là cung vị đảo hoa, cho nên chủ
+0.308	0.332	0.385	vẽ cuộc đời mệnh tạo nhiều đảo hoa, có duyên với người khác giới,
+0.305	0.310	0.387	tính dục mạnh. Vì là cung vị đầu tư, cho nên chủ về thích hợp làm cổ
+0.305	0.288	0.369	đông hợp tác trong sự nghiệp, có tổ nghiệp, đi đâu cũng không tệ.
+0.356	0.266	0.326	Hóa Quyền: Con cái cá tính mạnh, chủ quan, phách lá
+0.315	0.246	0.369	ích ra oai, ưa đánh nhau, không nghe lời dạy đỏ; có thể có nh
+0.308	0.222	0.387	rộng lớn, có nhà cho thuê. Nữ mệnh phân nhiều dễ bị hư thai, cũng
+0.308	0.202	0.090	đễ bị khinh bạc.
+0.346	0.178	0.349	- Hóa Khoa: Con cải sáng suốt, nho nhã, biết nghe lời; mặt
+0.308	0.158	0.387	mày sáng láng, hiểu học; có thể có it con cái; con cải gây, không mập;
+0.305	0.113	0.021	196
+0.497	0.116	0.197	TRENG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHÁI

@@ -1,0 +1,37 @@
+0.133	0.934	0.724	Quyen, Khoa, Ki cung chieu, day la diem Liu Bi vi tam li buon phien
+0.133	0.916	0.287	ma trit ganh ning len ong.
+0.207	0.890	0.650	Sau nam 43 tuoi, vao dai han Ki Hoi, thien ban chi durgc
+0.133	0.867	0.726	Quyen Loc cing chieu, lai gip Van Xurong Hba Ki. Nam Quy Mao，
+0.133	0.845	0.726	Luru Bi chet & Vinh An, ong nhan di chieu pho ta Luru Thien. Thai
+0.133	0.821	0.724	Am Hoa Khoa, con Van Khic Hoa Ki xung Hoa Khoa ma vay chieu
+0.131	0.798	0.726	cung menh, cho nen thanh danh ngay cang thinh ma am ki ngay
+0.131	0.779	0.099	cang sau.
+0.205	0.754	0.652	Gia Cat Lupng co con rat muon, nam Dinh Mui 47 hrbi moi sinh
+0.131	0.730	0.726	Gia Cat Chiem. Phai Trung Chau chi tinh duroc nam mang thai, khong
+0.131	0.707	0.726	tinh duoc nam sinh con. Duong thoi, vg ong mang thai vao lic ong 46
+0.129	0.685	0.728	tuai （nam Binh Ngo）， la nam cung tir nir Thien Dong Hoa Loc, xung
+0.129	0.663	0.622	khdi Cur Mon Hoa Lic, cung menh gip Hong Loan Thien Hi.
+0.205	0.639	0.653	Lic ong 48 tuoi （nam Mau Than）， la Ma Tac pham sai laim, bai
+0.129	0.616	0.727	tran quay vE Han Trung La nam cung no boc hoi hop Thien Co Hba
+0.129	0.594	0.446	Ki Van Khiic Hba Ki, Van Xuong Hoa Ki.
+0.205	0.570	0.651	Qua nam Ki Dau, ong chinh phat Nguy, dang chiem hai quan
+0.129	0.549	0.727	Vu D6, Am Binh. Cung su nghiep cd Thien Luong song Hba Khoa
+0.129	0.525	0.731	xung chieu Thai Duong Hba QuyEn, dang thdi hoi nhap cung menh；
+0.129	0.501	0.727	dang tiec la Van Khic Hoa Ki lai hoi Van Xuong Hoa Ki, cho nen
+0.129	0.478	0.335	khong the thanh cong tron ven.
+0.203	0.456	0.653	Dai han Mau Tuat, cung menh co Tham Lang Hoa Loc, dugc
+0.129	0.433	0.727	Vi Khic trieu cing, cho nen luc 54 tuoi xuat binh den Ta C6c, Tu Ma
+0.129	0.410	0.729	Y cam chiu tieng hen, khong dam ing chien, oai danh cia Gia Cat
+0.129	0.385	0.366	Lupng co the noi la cuc hien hach.
+0.205	0.364	0.652	Nhumg dai han cung tat ach, co Thai Durong, Vin Xurong Hba
+0.129	0.342	0.729	Ki hpi Thien Luong: lai co Kinh Duong, Da La giap cung; la tinh he
+0.131	0.319	0.726	uong lam thu6c. Luc ong 54 tudi nam Giap Dan, cung tat ach Thai
+0.133	0.297	0.723	Am tpa thi, Van Khic Hba Ki cing den, vira khop Thai Duong Hoa
+0.131	0.273	0.725	Ki, Vin Xuong Hba Ki hoi hop, Thien Luong o tam phuong den hoi，
+0.129	0.250	0.728	la img nghiem uong lam thudc, nen ngubi ta nghi ngo cai chet cia
+0.133	0.226	0.556	Gia Cat Luong la do uong Iam thu6c. （Xem hinh 280）
+0.207	0.180	0.051	B B
+0.207	0.160	0.650	Menh tao nay "Thien Co, Thai Am" toa thu cung menh, co
+0.133	0.138	0.726	Thien Ma dong do. "Thien Co, Thai Am" da thufc tinh he bith dong
+0.473	0.096	0.384	TRUNG CHAU TU VI BAU SO -TAM HOP PHAI
+0.133	0.085	0.037	690

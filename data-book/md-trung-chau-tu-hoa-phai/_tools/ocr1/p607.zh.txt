@@ -1,0 +1,35 @@
+0.212	0.918	0.580	phing thoi: bat ke no luc the nao, din ltic c6 Ioi ich, phin nhieu ban
+0.208	0.897	0.134	be huing het.
+0.283	0.875	0.498	Veu Iai nhin cung & cung tam hop cia cung menh, ma Los
+0.223	0.852	0.558	2uyen, Khoa ［nim sinh］ o hai cung menh, di, thi "tam hoa cat" nay
+0.212	0.830	0.580	la ctio bin than menh tao. Nhung netu lai nhan cung &cung phu the，
+0.212	0.810	0.580	thi Loc, Quytn, Khoa Inam sinhj sie bi ngvoi phai ngaiu dieu khien.
+0.212	0.785	0.580	do nguoi phoi ngiu ban cho, vi viy phai sau khi kat hon thi "tam
+0.208	0.762	0.584	hon cat niy mnoi co tfc dung neu khong kat hon thi ching co tic
+0.208	0.740	0.082	dung gi.
+0.271	0.718	0.517	NEu Loc, Quytn, Khoa ［nam sinhj o tuyEn "menh di. y
+0.212	0.697	0.368	tuong cia kai nhin cung 6 12 cung nhu sau：
+0.268	0.675	0.520	• Lai nhan cung o cung menh, cung tai bach, cung quan I0c：
+0.216	0.655	0.520	Phai dua vio nb lue cia bin than df kieim tien, vi viy se vit va.
+0.268	0.632	0.524	•Lai nhin cung d cung huynh de, cung no boe: Phai dua vao
+0.212	0.612	0.238	ban be, anh em dti phat tai.
+0.271	0.588	0.517	• Lai nhin cung o cung phu the: Sau khi thinh gia that thi
+0.212	0.565	0.576	Loc, Quyin, Khoa moi co tdc dung, khong ket hin thi khing co ich
+0.208	0.542	0.208	Ioi gi cho syr phit tridin.
+0.271	0.520	0.517	• Lai nhan cung o cung tir nor. Mot li, phai roi xa que huone.
+0.219	0.498	0.561	i cung ti nir la cung vi thien di cin cung ditn trach, d que nhi
+0.219	0.475	0.561	shong chch nho phat huy. phai diin tha huong, moi co Loc, Quyin
+0.212	0.453	0.576	Khoa: hai 1h, phai sau khi co con thi Loc, Quyin, Khoa cia tuyEn
+0.216	0.432	0.572	"menh di" moi co tdc dung t6t: vi Loe, Quytn, Khoa may la cua "con
+0.212	0.410	0.082	chi" cho.
+0.271	0.387	0.517	• Lai nhan cung d cung tat ach: Ban than phai nd Iurc vit va
+0.212	0.365	0.204	cta mdi co the phat tai.
+0.271	0.340	0.520	• Lal nhian cung i cung thien di: Phai rot xa que huong de
+0.212	0.318	0.506	phat tritn, thi Loc, Quyin, Khoa nay moi phat huy tic dung.
+0.279	0.297	0.502	• Lai nhan cung d cung ti chinh menh, di, ti, dien: Chi vi
+0.223	0.277	0.561	Iich mi, neu tur hoa ［nam sinh］ cing o menh, di, ti, dien, nhat dinh
+0.271	0.185	0.517	• Lai nhin cung i cung dien trach: Phin nhieu phai dua vao
+0.216	0.163	0.572	sin nghiep cia t6 tien, co the cam tfen cio gia dih chi ra. Nhung
+0.212	0.143	0.576	neu Hoa Ki Inam sinhl o cung phu milu va xung cung tit ach, thi
+0.216	0.092	0.030	698
+0.491	0.098	0.297	TRUNG CHAUTE VI DAUSO-TO HOA PHAI

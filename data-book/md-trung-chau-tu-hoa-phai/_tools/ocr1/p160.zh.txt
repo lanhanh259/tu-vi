@@ -1,0 +1,37 @@
+0.212	0.920	0.580	kha nhieu co hoi, va cing se tao thanh tinh trang mat quan binh giira
+0.212	0.898	0.186	hai cung menh va di.
+0.264	0.875	0.528	（2） Hoa Quyin & cung thien di tuy c nhieu co h6i, nhung vi
+0.212	0.853	0.580	H6a Quyen von c6 ham y la bitn doi mau le, them vao do, neu sao
+0.212	0.830	0.580	Hoa Quyien la logi sao co tinh bithn dong Iom, thi co hfi se qua di
+0.212	0.808	0.580	nhanh nhur chop, menh tao rat kh6 nim bit. Mudn biet co nim bat
+0.212	0.785	0.580	duoc hay khong thi phai xem vi tri cia Hoa Loc va Hba Ki ［nam
+0.216	0.763	0.576	sinh］， tam khoi dong niem gita hai bo khong thich dang, rat de lam
+0.212	0.742	0.141	ca hoi vuot mit.
+0.279	0.718	0.506	（3） O ben ngoai c6 co hoi, nhumg cing co ap Iurc, nhing ngub）
+0.219	0.697	0.565	menh tao gip neu khong phai la gidi chuyin nghiep thi cang la
+0.212	0.675	0.580	quyin quj, cho nin cung thien di co Hoa Quyin co the khien menh
+0.212	0.652	0.576	tgo thuring xuyen phai doi mit voi co hpi va ap luc, duong nhien si
+0.212	0.630	0.286	thic diiy menh tgo truong thanh.
+0.271	0.608	0.520	（4） Ngohi ra, Hoa Quyin d cung thien di, Ih chi ve thly mon
+0.216	0.585	0.576	muc tieu I6m, cho nen ban than duong sw cim thliy si menh cia
+0.212	0.562	0.580	minh khd ning, trong Iong se vach ra mot vien trinh, mft muc teu
+0.216	0.542	0.539	truong, ki, cang si dde thic bin than gip rit, nb lue df dot thianh.
+0.271	0.517	0.520	（5） Tiep theo tren, cung thifn di tuong trung, nhGmg su tinh
+0.216	0.495	0.576	thiy trube mdt, co the mo rong ra dE lusn vit ki vong trong tuong lat.
+0.216	0.472	0.576	Hoa Quyitn chi vie bitn dong manh, nfu la Pha Quan Hoa Quyin d
+0.216	0.448	0.576	cung Ti thdy, tuy menh tgo co muc tieu tnuong ki, nhung muc tieu
+0.216	0.425	0.576	nay lai thay doi khd nhanh, lien doi voi moi truing lam vifc, co the
+0.216	0.405	0.257	cang se thay doi nhanh chong.
+0.271	0.382	0.517	（6） TiGp theo dftu （1）， tuyEn "menh di" co Hoa Quyin khoi
+0.216	0.358	0.576	ding se khitin menh tao bi din dht ra ben ngoii phat trien; dong
+0.212	0.335	0.580	thdi, Hoa Quyien Ia chi ve bitn h6a, nen cing tugng trug cho
+0.216	0.315	0.576	hoin canh thurong thay dai. Tong hop dE luan, co the noi luc "dich
+0.212	0.292	0.160	ding" khd manh.
+0.271	0.268	0.520	（7） Tiep theo dieu （4） vi （5）， vic Hoa Quyin, nen muc tieu va
+0.216	0.247	0.576	li tuong cia minh tao la doi tuong kha cu the, ding thoi Hba Quyitn
+0.216	0.225	0.572	con la luc hinh dong vi lurc tao tfc, cho nen vifc menh tao thurc hitn
+0.216	0.202	0.576	dugc li turbng Ia c6 kha nang kha cao, lic & ben ngoai cang rat tich
+0.216	0.178	0.572	cvc. Hon nia, vi luc hinh dong manh, nen c6 tugng chi dong ra ben
+0.216	0.158	0.572	ngoai, cho khong phai bi hoin canh bic bach ma phai ra ben ngoai，
+0.216	0.135	0.546	con co co hoi thuc hien li tubng ctia minh sau khi roi xa que huong.
+0.216	0.092	0.152	KHAN THIEN BINGHI

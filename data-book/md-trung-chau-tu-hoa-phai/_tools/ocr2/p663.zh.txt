@@ -1,0 +1,34 @@
+0.346	0.918	0.236	6.3.6. Ngwii hy yen miu ngwioi tha nio？
+0.346	0.872	0.349	Lam the nio de theo dusi ngwii yeu li tuing? Ngubi anh iy
+0.305	0.850	0.392	thich co phai la ban khing? Trong thoi dai nay din ong tit hau nhur
+0.305	0.828	0.390	di gin tuyet ching gip dupe dsi tuong t5t thi phai dung tim dai
+0.308	0.806	0.387	dai moi ding, nhumg doi tugng cia ban, tim hin ho huing vE mau
+0.305	0.785	0.390	nguii nhu the nio? Trong Ti Vi Dau S6, nfu chi xem ho yeu thich
+0.305	0.764	0.390	logi nguoi nio, thi c6 the xem xet cic sao o cung phu the cia ho.
+0.305	0.742	0.392	Nhung mudin biet duyin hin nhin phit trifin trin thuc si the nao thi
+0.305	0.721	0.323	phai tham khio tinh hinh can cung phi h6a kh& phdc tap.
+0.346	0.677	0.259	Cung phu the cua nguoi ay la vo chinh ditu：
+0.346	0.657	0.349	Dang din ong nay co the y chi khh bec nhugc, de titp nhin
+0.305	0.635	0.390	tinh cim cia ngvoi khic, chi cin quen duoc ho la co hoi thinh cong
+0.308	0.613	0.385	ve rat lon. C6 difu. ho de ding tim nhung cing de thay doi, vei hg
+0.308	0.593	0.387	giy hay beo deu una difm, tring hay den fu xinh dep, c6 the giao
+0.305	0.569	0.390	du khong bao Jhu thi trdi tim cia ho di chuyfn sang nguoi khdc. NEu
+0.305	0.547	0.390	cung phu the bi Kinih Duong, Di La hole H6a Tinh, Linh Tinh gitp
+0.303	0.524	0.392	cung se bien thinih nguoi tam dong nhug khong dhm hanh dong
+0.305	0.503	0.390	thsm chi dua dtin trube mit mh con chay trdin vi. so phien phir. NEiu
+0.305	0.483	0.390	mubn sding voi ho liu dhi, co thE ban phii hao tin nhifu tam tu hon
+0.305	0.460	0.056	mot chut.
+0.346	0.418	0.290	Cung phu the cia ngrbi iy c6 Liem Trinh doc toa：
+0.346	0.396	0.349	Miu ngubi yeu li tuing ditn hinh cia ho hoi gibng nhan vit
+0.305	0.369	0.392	ni trong truyen tranh cua Nhat ban, luon giurong doi mat to hon
+0.308	0.348	0.390	nhen Ien de me hobc chc ching trat, tit nhat la ban nen biet chit
+0.308	0.328	0.390	dinh vEnghe thust, nhu ve tranh hay din piano.. Bifu hitn be ngoii
+0.308	0.306	0.387	phai thanh nha, nhung vho thoi difm cin thiet thi phal rat thinh
+0.305	0.286	0.390	thuc. Nhung neu Liem Trinh ding cung voi sao khsc thi lai hoan
+0.305	0.264	0.390	toin khac, Gia thiet cung phu the co Liem Trinh dong cung vos Thien
+0.308	0.244	0.387	Tuing, nguoi ay yeu thich miu phu nit tao nh& va c6 tai nbi chuyen，
+0.305	0.221	0.390	neu la Liemn Trinh dong cung voi Thien Phi, mau phu nir ma ho yeu
+0.305	0.199	0.390	thich co the it noi nhung co thi va kinh nghifm chuyin mon; neu la
+0.305	0.178	0.390	Liem Trinh dong cung w6i That Sit, thi mau phu nir ma ho yeu thich
+0.308	0.157	0.387	se la "dai tir co tinh nong niy: neu la Liem Trinh dong cung v6il
+0.305	0.113	0.079	THIEN CO LTAN|

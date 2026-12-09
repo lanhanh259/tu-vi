@@ -1,0 +1,31 @@
+0.305	0.919	0.356	5.2. CAC SAO THUONG DUNG TRONG PHI TINH PHAI
+0.344	0.872	0.351	Phi Tinh phai （Luong Nhupc Du） luin menh thuong dung
+0.305	0.852	0.390	chu yeu chi c6 18 sao, ly 12 cung trong minh bin Lam truc chinh, lay
+0.305	0.828	0.390	tir hoa lam "dung thin”： ba b phin 'cung'， "tinh diftu”， "hoa
+0.305	0.810	0.390	tuong" cin phai duroe tir hos quin xuytin toin aye moi co the dirh
+0.305	0.785	0.205	thanh cach cuc, dodn duoc cat hung
+0.344	0.764	0.351	Vi du tring hop cit tinh Ti Vi nhip cung minh, nguoi thi
+0.305	0.744	0.390	tuing mao duing duing, tai sao mli khdng thiy phat dat? Sau khi
+0.305	0.722	0.390	xem nh hoa moi thly dups cich cvc cia no khong tot. Tral lai，
+0.305	0.699	0.390	thuing thly truing hop ngwbi co hung tinh toa cung menh Iai thanh
+0.305	0.677	0.374	tuu lon, thay deu lh vi tir hoa cua cach cuc chinh the la cat, la vinh.
+0.346	0.657	0.244	Tuong nghia cua cac sao xin thuat nhu sau
+0.346	0.614	0.074	5.2.1. Ti Vi
+0.346	0.572	0.349	Ngi hinh thube Ki th5, la dE toa giia troi, chi vE ton quy: co
+0.305	0.549	0.390	the hoa giti nguy nan, tieu trir tai nan, keo dhi tudi tho, cho nin goi
+0.305	0.529	0.128	Ih “sao tho" （tho tinh）.
+0.344	0.505	0.351	• D6 co quy git, chiu bdu, kim cuong, bin d6 sao diy troi, xe
+0.305	0.485	0.346	hoi cao chip nhip khliu, d6 gia dung cao ciip, nhh Ifu cao ting.
+0.344	0.463	0.290	•Tinh xbo, cao quy. phiim vit dke tifn, mby vitinh
+0.346	0.421	0.095	5.2.2. Thitn Co
+0.344	0.379	0.351	Nga hinh thube At mfc, la sao tinh todn"， hba khi lam
+0.305	0.357	0.328	“thien" （kheo Jeo）， lh "uri". o hju trning vach ra kf hoach.
+0.344	0.337	0.351	- Thong minh mnin titp, tri tue, suy nghi siu xa, lhp kE hoach.
+0.305	0.313	0.392	Thien Co Hoa LAc thi hay thay d6i, nhitu y tuing, khong gibi hanh
+0.305	0.291	0.390	ding thuc tifn; Thien Co H6a Ki thi thich "dim diu vao nhing vin
+0.305	0.269	0.156	de khong giai quyet duo？.
+0.346	0.247	0.310	•Thifn dinh, trim tuong, triet hoc. menh li, Phit phip.
+0.346	0.226	0.226	• Dich ma, chi ve di chuyen, bien dong.
+0.344	0.205	0.351	•Truc chuyen, d6 kim khi difn miy gia dung, xe miy. xe hoil
+0.305	0.184	0.390	nhap khsu thong thuong, quj dpo, cong truing nho, garage, tram
+0.305	0.133	0.074	THENCOLA

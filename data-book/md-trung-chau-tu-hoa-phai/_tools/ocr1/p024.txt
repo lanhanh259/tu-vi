@@ -1,0 +1,38 @@
+0.216	0.918	0.572	vật tương phản nhau hoàn toàn; khi lưỡng nghi hợp lại thành một sự
+0.216	0.897	0.572	vật hoàn chỉnh, gọi là "thái cực". Nghĩa của âm dương là đõi nhau,
+0.216	0.873	0.572	cực kì hàm súc, như nhật nguyệt, nam nữ, ngày đêm, sáng tối, trước
+0.216	0.853	0.572	sau, trái phải, trên dưới, lớn nhỏ, đen trắng, v.v.... Trong Bác phái Tử
+0.216	0.830	0.572	Vi Đấu Số lấy nó làm cơ sở cho luận chứng tương đối về được hay
+0.212	0.808	0.297	mất, hưng thịnh hay suy sụp, v.v....
+0.275	0.787	0.513	Ví dụ như lấy mệnh cách làm góc độ luận đoán, đương nhiêện
+0.216	0.762	0.572	phải xem cung mệnh là dương, cung thiên di là âm, để đoán mệnh
+0.212	0.742	0.576	cách cao hay thấp. Lấy vận khí làm góc độ luận đoán, đương nhiên
+0.216	0.718	0.569	phải xem cung quan lộc là dương cung mệnh là âm, để đoán vận
+0.216	0.698	0.572	trình phát triển thế nào. Sao âm dương, lưỡng nghi thì lấy Thái
+0.212	0.675	0.576	Dương và Thái Ảm làm đại biểu; các sao khác như Thiên Hình là
+0.216	0.653	0.532	dương. Thiên Diêu là âm; Hòa Tinh là dương, Linh Tỉnh là âm...
+0.271	0.632	0.517	Liên quan đến cung âm dương đối nhau, đương nhiên lấy tử
+0.216	0.608	0.572	hóa phi tinh để luận đoán. Nếu cung mệnh phi Hóa Kị nhập cung
+0.216	0.585	0.572	quan lộc, luận vẽ vận trình, cung mệnh và cung quan lộc là hai
+0.216	0.565	0.569	cung có quan hệ âm dương, chủ về vận khí đình trệ, có trở ngai.
+0.216	0.542	0.569	không phát triển, việc gì cũng nên thoái lui phòng thủ thì yên ổn.
+0.216	0.518	0.572	Luận vẽ hôn nhân, Hóa Kị xung cung phu thê; cung phu thê và
+0.216	0.498	0.572	cung mệnh là hai cung có quan hệ ấm dương của hôn nhân, chủ vè
+0.216	0.475	0.572	vận tinh duyên hôn nhân phát muộn. Nếu cung tật ách phi Hóa Kị
+0.212	0.452	0.576	nhập cung tải bạch và xung cung phúc đức; cung tật ách và cung
+0.212	0.430	0.572	phúc đức là hai cung có quan hệ âm dương của sức khỏe cơ thể,
+0.216	0.408	0.572	chủ về không được khỏe mạnh, dễ mắc bệnh mà khó chấn đoán
+0.216	0.385	0.134	được căn bệnh.
+0.271	0.362	0.517	Trong Bắc phái Từ Vi Đấu Số, có thể lấy hai cung giao dịch
+0.216	0.338	0.572	làm âm dương. Như cung mệnh phí Hóa Lộc nhập cung phúc đức.
+0.216	0.318	0.572	nếu lấy cung mệnh là dương, thì đối tượng giao dịch là cung phúc
+0.216	0.295	0.572	đức sẽ là âm. Các cung ở bên ngoài, động là dương, tức hành hạn đại
+0.216	0.273	0.572	vận, lưu niên là động tượng, là dương: tĩnh là âm, mệnh bàn nguyên
+0.212	0.252	0.576	cục là tĩnh, là âm. Nếu lãy âm dương đại biểu cho nhân vật, thì sao
+0.216	0.227	0.572	dương chủ về nam, sao âm chủ về nữ. Luận vẽ bệnh chứng, sao ảm
+0.216	0.205	0.572	chủ về ngũ tạng, sao dương chủ về lục phủ. Luận về cá tính, sao
+0.216	0.182	0.572	đương chủ về cương. gấp; sao âm chủ về nhu, hoãn. Luận vẽ tinh
+0.216	0.160	0.572	cảm, sao dương là người nghĩa khí, sao âm là người thực tế. Luận vẽ
+0.216	0.138	0.572	tài hoa, sao dương thi biếu hiện ra bên ngoài, sao âm thì ăn giấu bên
+0.216	0.095	0.156	KHẢM THIÊN BÍ NGHI
+0.758	0.088	0.022	25

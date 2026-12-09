@@ -1,0 +1,37 @@
+0.211	0.932	0.645	Ki dieu la Thien Tuong d doi cung cia cung dien trach, dugc
+0.131	0.911	0.721	"Thai Duong, Cur Mon" va "Thien Co, Thien Luong" giap cung
+0.131	0.889	0.725	"Thai Duong, Cu Mon' co ham nghia la nguoi ngoai qu6c, cang
+0.133	0.869	0.302	khien ngudi cam thay tuyet.
+0.207	0.843	0.648	Hoang Kim Vinh tix 14-23 tuoi cung didn trach cia dai van d
+0.131	0.820	0.726	cung Thin, muon Thien Luong, Thien Co Hoa Ki de an sao, hpi Thai
+0.133	0.797	0.724	Duong Hoa Khoa, Cu Mon, va Thien Dong, Thai Am Hba Quyen.
+0.131	0.774	0.724	Nhumg Thien Co Hoa Ki lai Hoa Loc o dai van; Thai Am Hoa QuyEn
+0.129	0.752	0.726	lai Hoa Kid dai van, tinh chat sao da du bao lic con nho ng da lay
+0.131	0.729	0.726	bang hei lam dat lap than, dong thoi con dugc nguai nudc ngoai
+0.131	0.707	0.726	trong dung Thien D6ng, Thai Am, Thien Co, Thien Luong hoi hop，
+0.129	0.684	0.725	cd them tinh chat phirc tap cua Hoa LOc, Hoa Quyen, Hoa Ki chinh la
+0.131	0.661	0.723	phi hgp dac diem cia bang hoi. Co dieu, cung phic dirc cia nguyen
+0.129	0.638	0.727	cuc co Hoa Tinh, Thien Ma, mugn Thai Duong Hoa Khoa va Cu Mon
+0.131	0.616	0.727	de an sao, dang tiec hoi Thien Luong, Thien Co Hoa Ki va Linh Tinh，
+0.129	0.593	0.725	cho nen khi do khong Iom bang Da Nguyet Sanh. Cung phtic dic cia
+0.129	0.570	0.727	D6 Nguyet Sanh la "Liem Trinh, Thien Phi"，hir sat cing chieu; lai
+0.129	0.547	0.729	gap Ta Phu, Hiru Bat, Vin Xuong Vin Khic, cho nen tuy bon ba，
+0.129	0.524	0.671	nhung thu hoach Ion, day chinh la vai tro dam phan ngoai giao.
+0.207	0.501	0.649	O sau lumng, thanh danh cia Hoang Kim Vinh cing khong
+0.129	0.478	0.729	bang Da Nguyet Sanh, la do nguyen co cung phic durc khong tot，
+0.129	0.454	0.503	nen bia mieng khong duoc hay. （Xem hinh 298）
+0.207	0.413	0.068	Ong1
+0.205	0.390	0.649	Cung dien trach cua nguoi nay la Pha Quan doi cung vdi "vi
+0.131	0.367	0.723	Khiic, Thien Tuong"：d6ng thoi co Hoa Tinh, Linh Tinh chieu xa: va
+0.129	0.346	0.730	co LGc Ton, Thien Ma dong do. Cho nen bifu hien sac thai luru lac, roi
+0.131	0.321	0.489	xa ngubi than, hon nira con tiem phuc hoa tai.
+0.207	0.300	0.650	Liic 29 tuoi van trong dai han Quy Mii, cung dien trach Liem
+0.131	0.278	0.728	Trinh, Thien Phi Hba Khoa co Hba Tinh, Linh Tinh dong thoi hfi chieu.
+0.207	0.254	0.650	Nam Mau Ngo （1978）， cung dien trach cia luru nien roi vao
+0.131	0.231	0.726	cung do Vin Xuong Kinh Duong, mugn hoi Thai Duong, Thien
+0.133	0.208	0.724	Lurong, bi Thien Co Hba Ki, Kinh Durong, Ba La cia luru nien giap
+0.133	0.185	0.724	cung, kich phat Thien Dong Hoa Ki gip Kinh Durong cia dai van
+0.133	0.163	0.722	cing chieu xa vao, do do xay ra hba tai, vao d rha thue cia chinh
+0.133	0.138	0.537	Phu. Day la do "Thai Duong, Thifn Luong" tao ra.
+0.477	0.098	0.380	TRUNG CHAUTU VI DAU SO -TAM HOP PHAI
+0.133	0.085	0.039	726

@@ -1,0 +1,22 @@
+0.308	0.918	0.387	quá chủ động. Thái Âm có thế rất bảo thú, còn hơi do dự nhút nhát.
+0.308	0.896	0.387	bạn phải nhẹ nhảng rút ngắn dẫn khoảng cách giữa hai người. Họ có
+0.308	0.874	0.387	quan niệm gia đình rất truyên thống, rất hiểu thuận; nếu bạn quả
+0.308	0.852	0.387	hoạt bát và hướng ngoại, dù lúc đâu có thể hấp dẫn họ, nhưng tinh
+0.308	0.828	0.156	cảm có thể sẽ không lậu dài.
+0.349	0.785	0.259	Thiên Đồng hoặc Thiên Lương ở cung mệnh:
+0.346	0.764	0.349	Họ rất ghét bạn cử mang những chuyện không vui đến làm
+0.308	0.742	0.387	phiến họ, hoặc cứ nhai lại chuyện cũ; tuy họ cũng thích kể lễ những
+0.305	0.719	0.392	chuyện trước kia, nhưng bạn chi nên nghe họ nói mà thôi. Họ quen
+0.308	0.697	0.387	tự do tự tại, rất ghét làm gì cũng phải báo cáo với bạn, càng ghét ai
+0.308	0.675	0.390	ép buộc họ làm điêu gì đó. Nguời này rãt xem trọng sự giao lưu vẽ
+0.305	0.653	0.387	tâm hỗn, đương nhiên rất cần sự quan tâm của bạn, nhưng đùng làm.
+0.305	0.631	0.387	cho họ cảm thấy rằng tinh yêu là một áp lực lúc nào cũng đeo bám
+0.305	0.611	0.021	họ.
+0.349	0.567	0.215	Thiên Cơ hoặc Cự Món ở cung mệnh:
+0.346	0.545	0.349	Bạn giờ trò thông minh vặt thì còn được, nhưng trổ tải miệng
+0.305	0.524	0.390	lưỡi thì phải coi chứng. Luận về co trí, thông minh, năng lực quan sát
+0.305	0.503	0.390	hay tài nói chuyện, họ đều rất khó bị quật ngà, người bị thua có khả
+0.305	0.481	0.390	năng là bạn. Thiên Cơ có tính cô độc và tự đánh giá cao về bản thăn:
+0.305	0.460	0.387	Cụ Môn thì rất trăn quý những gi cũ kí, không còn tôn tại; cả hai đêu
+0.305	0.438	0.390	không thích giống người khác, tốt nhãt là bạn đừng bao giờ nói rằng
+0.305	0.416	0.374	người khác đêu làm như vậy, họ nhất định không nghe lời bạn nói.

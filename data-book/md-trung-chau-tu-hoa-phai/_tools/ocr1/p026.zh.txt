@@ -1,0 +1,37 @@
+0.216	0.920	0.572	Trong Daiu S6 la Tu hoa tugng, tirc Hoa Loc, H6a Quyin, H6a Khoa，
+0.216	0.898	0.576	H6a Ki: cing dai bitu cho xuan, he, thu, dong. Ti hoa la dung thin
+0.216	0.877	0.572	trong Daiu S6, lic tie hba "phi dong"， cat hung Iien hitn hifn. Muon
+0.216	0.853	0.576	tim hieu Bac phai Tir Vi Dau So, truoc tien cin phai xic lp mot quan
+0.216	0.835	0.591	nifm thit ro rang，"sao" （tinh difu） la tuong.chi vie hinh thai, khong、
+0.216	0.808	0.572	chu ve cat hung ma cat hung hoin toin la do dong thai cua tire hoa
+0.219	0.787	0.580	san sinh. Cac sao sau khi dugc tir hoa tuong cua muoi thien can
+0.216	0.767	0.576	hanh hoa dieu. phai hop voi su bitn hoa cia cic cung chirc se xay ra
+0.216	0.743	0.576	hien tuong cit hung, sau d6 phoi hop voi cac cung vi dia chi （cung
+0.216	0.722	0.439	han Iuu nien） d& chi ra thoi gian imng nghiem survifc.
+0.271	0.702	0.520	Dich trye noi： "Thai cve sinh luing nghi, luomg nghi sinh tr
+0.216	0.678	0.576	tugng". Ti tuong ia Lao durong, lo am, thieu duong, thitu am.
+0.216	0.657	0.580	Trong Bdc phai Tir Vi Dsiu st, tir tuong tirc ta tcr hoa. Loc ta lao
+0.201	0.635	0.591	a durong, Quyin Ih thifu durong, Khoa Ja thitu am, Ki la lao am. Lic
+0.212	0.612	0.580	cung A phi hon nhip cung B si co thiy tugng cia nd, cho nen goi la
+0.219	0.590	0.130	"ti hoa tuong"，
+0.271	0.568	0.520	Hoa LAc thuge phuong tay kim, s6' 4 va 9, chu vie tai lGc, l0c
+0.219	0.545	0.572	an; noi ve luc thin thil chi ve "duyfn"， quy nhan; con Ih ditm cit lol.
+0.219	0.525	0.572	mol vifc thuan Jot, chlu tai co tai, chlu quan co quan. Nhu cung tir na
+0.219	0.502	0.572	phi Hoa Loe nhap cung menh, at co duydn vdi con chhu, con cai
+0.216	0.480	0.576	thong minh, co tai nang nghe thuft, duyen voil nguoi tot. Dly Ih noil
+0.216	0.458	0.576	phuong difn Loc chd vi "duyen". NEu cung menh phi Hoa Lec nhip
+0.216	0.435	0.576	cung phic dirc, thi chi ve co Iee in, mang dugc huong thu chieu
+0.216	0.415	0.580	cung tai bach la g-tugng: at co tien; nir menh cong vifc nhu g, tinh
+0.216	0.393	0.368	trang kinh doanh va boi canh xa hoi kha tot.
+0.275	0.372	0.517	Hoa Quyitn thuoc phuong nam hoa, cha ve tinh kich liet, co
+0.219	0.348	0.576	bitn dong, cuong curong xim chitm, no luc, xung Iuc. Neu cung
+0.219	0.328	0.576	menh phi Hoa Quytn nhap cung tai bach, chi v't dua vio tai ning va
+0.219	0.305	0.576	c xung luc kifim tfen: o tfen nhumng khong mubn de yen ma thich
+0.219	0.283	0.576	diu tu. co the shng lap duoc srnghiep. Hba Quyin chifu cung Phiic
+0.219	0.262	0.576	dirc, la y tuong: tieu xai tfen ring rii, dam kitm tfen va dim xai tien.
+0.216	0.240	0.576	Neu cung menh phi Hoa Quyin nhap cung tat ach, thi chi vie vat va，
+0.216	0.220	0.093	rat n6luc.
+0.271	0.195	0.524	Hoa Khoa thu6e phuong ding m6c, s6' 3 va 8, phurong dong
+0.216	0.175	0.576	ia phuong vi "De xuat d cung Chin"， la bat dhu giho hoa van vit，
+0.216	0.152	0.580	cho nen Hda Khoa chi ve thi ci, quy nhan, phong do. giai nguy. Ve
+0.216	0.108	0.152	KHAM THIEN BI NGHI

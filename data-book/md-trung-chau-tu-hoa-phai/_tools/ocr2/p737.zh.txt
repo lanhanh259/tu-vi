@@ -1,0 +1,31 @@
+0.308	0.919	0.387	dien thien tai cia minh; ciu chuyin rat thing tuc cling se thanh de
+0.308	0.896	0.387	tai thi vi: khi nhin chim chim vio mlt cia "ngubi ay,se dupc dap
+0.308	0.874	0.387	img mot cach hao hic: d6 cing la hitn tuong tinh yeu dupe lam ting
+0.308	0.852	0.151	d6 nong bing cvc nhanh
+0.349	0.810	0.151	Cung tai bach co Hoa Loc
+0.346	0.788	0.349	La cao thi trong finh yeu, rat nhift tinh, hoi han an ciin, tinh
+0.308	0.768	0.387	tE, loi noi va hanh vi bu yim v6n va, khbng nhimg c6 thE lam trai tim
+0.308	0.744	0.315	cia nguii yiu tan chiy mi cin co the lim cho n6 sbi len.
+0.349	0.702	0.159	Cung phuc durc c6 Hoa Loc
+0.346	0.680	0.349	La vi thin ho ve cis tinh yeu, dE gio gin tinh yeu ho sin sang
+0.308	0.658	0.387	nhdy vbo dSu soi Nina bing di ngtn ngi co thf lh khing lot, nhung vin
+0.308	0.636	0.359	co the lim cho nguii yiu cim nhjn dupe tinh yfu nGng Sim cia ho.
+0.349	0.596	0.141	Cung tit ach c6 Hoa Lic
+0.349	0.574	0.346	Bat kE din ong hay phy ni, ho deu thude miu nguoi c6 be
+0.308	0.551	0.385	ngoli Lanh nhot, trfim tinh, it noi nhung nol tam rit phong phd: tuy）
+0.308	0.529	0.387	nhiet tinih rat ning bong, nhung kho cha ding boc bach, mot khi
+0.308	0.507	0.387	duoc khoi ding thi tudn trho nhu ngon ndf Nia, sike quyein rd se boc
+0.308	0.485	0.385	i6 himg huc trong phong the! Bin Lnh cia mau ngubi nay la bitin bil
+0.308	0.461	0.126	ting thanh chi ding！|
+0.349	0.416	0.128	Tham Lang thi meal
+0.346	0.396	0.349	Moi ngiy ho deu sing tpo ra mit ve ling man, difm xuyit
+0.308	0.374	0.387	miu sic cho tinh yeu, Lim cho ngvdi yiu sbi nfl dut dao niem vul va
+0.308	0.350	0.387	hanh phuc. Kha giau sang kien, co xuat phat ti day long hay khong
+0.308	0.328	0.387	Ia mit chuyin khic, nhung thuing Lam cho tinh yeu them Sim ap la
+0.308	0.308	0.049	su thuc|
+0.346	0.264	0.131	Liem Trinh thi mink：
+0.346	0.241	0.349	La mot mlu ngubi ph6 truong phia phitim khac, ho thich kifu
+0.308	0.219	0.387	tinh yeu ong buGmn, phong hoa tuyet nguyft nhu trong tranh thiry
+0.305	0.195	0.387	mic, lam nhu yeu la phai chet Tinh yeu cia ho se lien quan den
+0.308	0.173	0.387	nhieu ngubi hofc khing co ai ci, ih nguii tzo ra tinh yeu b6e hira
+0.308	0.153	0.131	bing thanh ngupi lanh

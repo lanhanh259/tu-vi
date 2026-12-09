@@ -1,0 +1,38 @@
+0.216	0.918	0.569	Ii thuyet cua Tu H6a phai de dua ra loi doin nay, ching Ie co cha
+0.212	0.895	0.572	nao Tam LSn? Thuc ra, day la do ngubi niy thitu kinh nghiem dosn
+0.216	0.873	0.569	menh. Lic nhin vao menh bin cia nguoi phu nir niy la ching ta da
+0.216	0.850	0.569	biet, ba co hai lan hon nhan, dog tuong cua cung tir ni tur Hoa Loc
+0.216	0.828	0.569	chi ve hien tuong co "nhfeur doi tuong tinh gino, nhung dsi cung co
+0.216	0.808	0.572	Hoa Khoa ［nam sinh］ la chi ve hop voi phep the l gibo, t6m lai
+0.216	0.783	0.569	khong the noi quan he tinh giao voi nguoi chong thir hai la phi phap！
+0.223	0.765	0.558	Jhumng niu cung dien trach khong co Hba Khoa （nim sinil. ma le
+0.219	0.742	0.546	am hba khac thi sao? Duong nhien tinh tiet se khing phai nhur viy
+0.271	0.718	0.517	Dubi day la cic y tuong co bin cia tnrong hop cung tir nir tw
+0.216	0.698	0.093	H6a Khoa：
+0.268	0.675	0.517	（1） Truong hop cung tir nir c6 Hoa Khoa ［nam sinhl. lay
+0.216	0.657	0.572	ruong: con chi thanh I, thong minh. Vi H6a Khoa con doi bieu cho
+0.216	0.632	0.572	quy nhin, cho nen o dly con cai la quy nhin cia minl tgo, trong
+0.216	0.610	0.572	qus trinh duriong duc con cai nen ngwii, bieu hifn cia con chi khin
+0.216	0.587	0.572	cho menh tao cam tiiy vinh dy, din khi menh tao ve gia c6 con cai
+0.216	0.565	0.572	hifu thuan phung duong. Nhung lic co tur Hon Khoa thi con cai
+0.216	0.545	0.572	khong nhat dinh I& thanh tG, thong minh, ma lh co lue tic dong
+0.216	0.520	0.572	“phung hung hoa cat". Gla thiet trong cung tu nor khong co tur hoa
+0.216	0.500	0.569	［nam sinh/ dong cung. ma chi xuit hien tu Hon Khoa, day la y tuong：
+0.216	0.478	0.569	con chi khong ∞ tinh tich cuc tiei thd, tuy thude mdu nguoi bi dong
+0.212	0.455	0.576	nhung taim dio khong xiu, ma con co chie thong minh （nhung khong
+0.216	0.435	0.561	bang Hon Khoa ［ndm sinbJ la thubc mbu nguoi thong tue bim sinh）.
+0.271	0.412	0.513	（2） Cung tir mcr tur Hoa Khoa cang Ia mot hien tugng dio hoa，
+0.219	0.388	0.435	chc ditu kifn tinh lip hien tuong dho hoa nhur sau：
+0.275	0.368	0.349	•Cung tir nir co tir hoe ［nim sinh］ toa tha.
+0.275	0.347	0.472	• D6i cung （cung dien trach） co tor hoa Inim sinh］ toa thu.
+0.271	0.323	0.517	• Doi cung dien trach phi ti hoo nhap cung ti na, lai gop tu
+0.216	0.303	0.093	HoaKhoa.
+0.275	0.282	0.509	Do tur Hoa Khoa khong gibng tam hoa khac, ia duyen tuong
+0.219	0.262	0.565	hop nang vt mit tinh thian, roi moi dien bitn thanh chuyen phong
+0.212	0.238	0.572	nhi dio hoa, thoi gian quen biet chuain bi khi dai, cho men tang them
+0.216	0.215	0.572	co hoi bi phat hitn, tuy se menh too rat ciin than, nhung rot cuge giiy
+0.216	0.193	0.204	van khong boc dugc lir.
+0.268	0.172	0.520	（3） Gia thiet cung tir ni khong c6 tir hoa （nam sinhl, ma chi
+0.216	0.150	0.572	thiy tur Hon Khoa, diy la y tuong: lic gino du vsi ban khac giti
+0.216	0.105	0.149	KHAN THIEN BIAGI
+0.743	0.098	0.033	SI

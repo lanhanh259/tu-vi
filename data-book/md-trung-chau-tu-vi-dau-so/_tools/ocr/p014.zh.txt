@@ -1,0 +1,36 @@
+0.190	0.957	0.699	Bo Hier doi Tir Vi ra doi hir n.dm 1985 den 1966,t6ng cong gom
+0.110	0.931	0.779	7 rip. Vi tac gl, ngoai LReu V6 Cu Si, cn cb gito su Hira Hung Tri
+0.108	0.908	0.783	讲兴，thuit si TueCanh总耕，Quich tien sinh 郭先生，Tupmg Som Cur
+0.108	0.881	0.475	5i 東山居士，PhiVin CurSi非居士，v.V..
+0.189	0.860	0.703	Trong bg Hien der Tie Wi co mot phain goi la "Ti Vi quang
+0.109	0.834	0.781	truomg"， hinc la phain dang thur do doc gia giri den hgii dp cia c
+0.109	0.808	0.780	hic gia. day cing la mat sing kin, va cing la nhan t6' khien bG sach
+0.108	0.782	0.781	nay co sirc anh hurimg kha Iom vio lic d6. B6 Hier dai Tie Vi mbi tap
+0.109	0.760	0.780	deu co dir she, nhst la trong tip 7. co nhieu quan nifm dang chi j.
+0.109	0.734	0.778	Diu dang dupc nhhc den la ni hurc hien dai hoa Dsu 56 cua bo sach
+0.109	0.708	0.776	nay. Trong do dua ra quan diem cin nhan manh tinh thoi dai trong
+0.111	0.684	0.776	vitc tim hieu ban chat cia Dau 56. Mot so van de duoc neu ra trong
+0.111	0.660	0.778	bo sach,ngiy nay da duoc giai quyei, mot so van dE khic con dgi s
+0.111	0.635	0.778	nd lur cia hau hoc. Phuong hurong cua phai Hien Bai la str dung
+0.111	0.610	0.778	lIogic dE khao nghiem minh li, tir do xic nhan kha nang va ch& han
+0.111	0.585	0.781	che cia Dau s6, day la buoc tien Iom trong viec hien dai hda Dau 5o.
+0.113	0.560	0.774	Vi tnuoc do, quan niem cia ngvoi luan menh Dau 56 la: bat ke su
+0.113	0.535	0.775	tinh nao cing dEu co the can cir vao mtnh bin ma du doan ra,du
+0.113	0.510	0.775	menh tao co guan he voi nguoi khic hay khong. Nhumg trong bo
+0.111	0.486	0.778	Hifn dai Tir Wi lai phi dinh nguyen thc banh truong nay. chi truong
+0.111	0.462	0.779	rlng.dbi voi nhimg su vit ma ban than minh co thE quyet dinh
+0.108	0.439	0.781	dugs, Difu S8 moi co the luin doin, neu menh tao khong cd quan he
+0.109	0.414	0.783	gi voi nguti khac thi khong cach nao luin dosn, trit phi trong mai
+0.109	0.389	0.783	quan he voi ho. Day la thanh huru Iom aia bo Hien dai Tfe Vi, tuy chi
+0.109	0.365	0.781	hoin thanh mot nira trudc. VE nira sau lien quan dtn "diEu kien d
+0.106	0.340	0.783	trong mai quan her thi phai doi sur phu cia ong la Tie Van giing giai.
+0.188	0.315	0.699	Vao thing ba nam 1965, trong gioi nghien cinu Diu S6 xay ra
+0.109	0.290	0.783	mGi sur kien Iom, do la su xuat hien cia mail bo sach "thien co bi cap"
+0.109	0.268	0.781	Boi Hoa Son Khim Thitn Tir Hon Ti Vi Dair S6 phi tinh bi nghi
+0.110	0.244	0.781	華山飲天四化素推牛數統星秘集.la bi truyEn cua T6 Tam Llo Nhin
+0.110	0.220	0.781	truyin lai cho Sai Minh Hoanh 藥明友.Sur xuat hien cia n6 tao thanh
+0.110	0.196	0.777	mot trho hru cuc I6m vE sau, ban dsu dugc rao bin tren tap chi Tinh
+0.110	0.171	0.779	tutng voi gia mot van nam ngin nguyen （don vi tien te cia Dui
+0.111	0.148	0.535	Loan）， sau gih ning len toi ba tram van nguyen.
+0.108	0.087	0.681	*Xin zem them Nghiln cin Tinh Mtnk hgc cin cing tac pd Nrugea Aah Vo.
+0.472	0.050	0.418	TRUNG CHAU TO VE DAU SO-TAM HOR PHAI

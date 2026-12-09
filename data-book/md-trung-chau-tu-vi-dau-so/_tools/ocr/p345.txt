@@ -1,0 +1,38 @@
+0.136	0.936	0.478	những thiết bị phòng trộm cướp, nghê bảo an.
+0.211	0.914	0.645	Phảm Từ Vi Hóa Khoa ở cung sự nghiệp, rất thích hợp phát
+0.133	0.891	0.723	triển trong chinh giới, nếu không cũng nên làm những nghế nghiệp
+0.133	0.869	0.281	có tính phục vụ công cộng.
+0.207	0.847	0.649	Từ Vi thủ cung sự nghiệp không sợ tử sát tinh. Nhưng nếu có
+0.133	0.825	0.723	Địa Không, Địa Kiếp, Đại Hao đồng độ hoặc hội chiếu, thì phần
+0.131	0.802	0.725	nhiều sẽ xảy ra những trở ngại mới trong lúc phát triển, chỉ nên theo
+0.131	0.779	0.725	đuổi sự nghiệp mang tinh tưởng tượng sáng tạo như ngành công
+0.131	0.757	0.725	nghiệp, không thích hợp làm việc trong chinh giới hay kinh doanh
+0.131	0.734	0.725	buôn bán. Làm một nhà công nghiệp mang óc tưởng tượng ra thực
+0.131	0.712	0.503	hành, biến thành sản phẩm mới là li tưởng nhất.
+0.205	0.690	0.653	"Từ Vi, Phá Quân" đồng độ, chi nên theo ngành công nghiệp,
+0.129	0.667	0.729	thương nghiệp, không thích hợp làm việc trong chính giới. Cuộc đời
+0.129	0.644	0.729	sự nghiệp trong thành công có thất bại, không được toàn mĩ cho lắm.
+0.129	0.623	0.727	Nếu Phá Quân Hóa Lộc, sự nghiệp tuy có thể thành tựu nhưng vẫn
+0.129	0.599	0.729	không như li tưởng. Nếu có Lộc Tồn đồng độ, thì thường chuốc đố
+0.129	0.576	0.725	kị, gây ra cạnh tranh. Nếu Từ Vi Hóa Khoa thì danh lớn hơn lợi. Nếu
+0.129	0.554	0.727	có Văn Xương, Văn Khúc hội hợp thì nên theo đuổi sự nghiệp văn
+0.129	0.531	0.167	hóa nghệ thuật.
+0.203	0.509	0.653	"Từ Vi, Thiên Phủ" cùng ở cung sự nghiệp, cần phải gặp các
+0.129	0.486	0.727	sao phụ tá và cát hóa, được "bách quan triều cùng" mới có thể thành
+0.129	0.464	0.725	tựu sự nghiệp lớn lao. Nếu không có sao cát "triều củng", thì chi là
+0.129	0.440	0.719	một người làm công việc chủ quản thông thường. Nếu có Lộc Tồn
+0.129	0.418	0.725	Hóa Lộc đồng độ hoặc hội chiếu, thì thích hợp làm chủ quản bộ môn
+0.129	0.395	0.725	về tài chính kinh tế. Nếu có "Lộc Mã giao trì" ở đôi cung nữ mệnh
+0.129	0.371	0.727	nên giúp chồng phát triển thương vụ, nam mệnh thì chủ vẻ nhờ vợ
+0.127	0.349	0.727	mà có tiền của, hoặc kinh doanh cho sự nghiệp của nhạc gia, nếu
+0.129	0.326	0.544	không phải vậy thì nên kinh doanh xuất nhập khẩu.
+0.203	0.303	0.653	"Tử Vi, Tham Lang" đồng độ, gặp Hóa Lộc, Hóa Quyền, Hóa
+0.129	0.281	0.727	Khoa, Thiên Khôi, Thiên Việt, Tả Phụ, Hữu Bật, Văn Xương, Văn Khúc,
+0.129	0.259	0.727	được "bách quan triều cùng", ắt là nhân vật lớn trong chính giới, giỏi
+0.129	0.236	0.727	giao tế và sở trường về nghệ thuật; nếu có sát tinh đồng thời hội hợp, thì
+0.129	0.214	0.727	nên theo ngành kinh doanh buôn bán, ngành công nghiệp, cũng sẽ dễ
+0.131	0.192	0.727	phát triển. Nhưng gặp Địa Không, Địa Kiếp, Đại Hao đồng độ, thì chi
+0.131	0.169	0.725	thích hợp với ngành công nghiệp, nếu đầu cơ ắt sẽ thất bại, có điều sự
+0.129	0.147	0.493	nghiệp phát triển vẫn sẽ xảy ra sóng gió, trắc trở.
+0.131	0.098	0.037	348
+0.470	0.102	0.386	TRUNG CHÂU TỬ VI ĐÂU SỐ - TAM HỢP PHÁI

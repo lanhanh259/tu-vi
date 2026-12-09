@@ -1,0 +1,35 @@
+0.208	0.920	0.587	minh tao rit quan tam gia dinh, nhung lai thu xep khong hop li, vi
+0.208	0.898	0.576	day chi la quan tam bing tinh cam, cho khong co hanh dong thuc te.
+0.264	0.877	0.532	（13） Hba LGc von chi ve "nhieu"， neu gap Dia Khong Dia
+0.208	0.853	0.587	Kiep, ty Hoa Ki, hodc Lec Ton, la chi ve trong long thi muon co
+0.204	0.830	0.491	nhieu, nhung canh g4p go tinh cam trong thuc tE lai rat it.
+0.268	0.785	0.524	Trong Ti Vi Dau Sd, mubn luan giai mot su kien nao d6 c6
+0.208	0.762	0.587	thanh lsp hay khong, thuong thurong phai dua vao tic dong cia
+0.208	0.740	0.584	nhieu tuytn cung moi dugc. Cung tir nar co Hoa Loc thuing Ia tuyEn
+0.208	0.717	0.587	dhu tien durgc ding de luin doan moi quan he dao hoa. Tuy khong
+0.208	0.695	0.587	the dodn dinh true tifp cung tir nir co Hoa Loc it se lien quan din
+0.208	0.673	0.587	dho hoa, nhung neu sao Hoa Loc Ia Lifm Trinh, Tham Lang, Thien
+0.208	0.652	0.587	Dong, v.v..， la chc sao ngim chia slic thhi dho hoa, thi phitn nhieu se
+0.208	0.628	0.435	xiy ra vin dio hoa theo khuynh huong cia sao d6.
+0.271	0.587	0.372	4.2.5. H6a Loc |nim sinh］ or cung tii bach
+0.271	0.542	0.524	Nghien ciru huyitn co Ti Vi Dlu St ching phai dE thong
+0.212	0.517	0.580	thien thau dja, ma muc dich cuoi cung Ia giup nguei ta hieu dugc
+0.208	0.495	0.587	bin than, de "xu cat ti hung”. Tir "thuy tugng" thien ban, ban co
+0.212	0.473	0.584	the luan ra ch tinh, tu turong, phuong thire s6ng: tir goc do dia bin va
+0.212	0.450	0.584	nhan bin, ban co the bidt dugc tinh hinh cht hung hoa phiic co the
+0.212	0.427	0.584	xhy ra trong thoi gian nao, sau khi dinh duge xu thi cia cat hung
+0.212	0.405	0.584	hoa phic, liy do de don abic cinh tinh, cudi cing vifc tri menh cai
+0.212	0.382	0.584	vin vin nim trong tay cia chi nhin menh ban, vi dinh s6 la tuong
+0.212	0.358	0.584	aoi cho khong phai dinh s6 la tuygt doi. NEu thoi ditim lusn menh
+0.212	0.337	0.584	con chch xa voi su kien se thanh hifn thuc, thi dinh s6 tin tgi met
+0.212	0.315	0.584	cich tuong doi, khong phai la xu the tat dinh, khong cach nao thay
+0.212	0.292	0.584	doi. Nhimg lugn doan con chura hinh thanh Irong thuc te tli dinh s6
+0.212	0.268	0.584	vin con o tuong lai, cai "nhan" chua dugc kich thich de phit ra phan
+0.212	0.248	0.584	iimg, thi chua co cai "qua" cia no. Vi vay. menh li hoe vira la tic
+0.216	0.223	0.576	menh luin vira khong pha la tuc menh iuin. Neu thuc su chuyen gi
+0.212	0.203	0.465	cing da duroe dinh sin thi menh li hec ding de lam gi？
+0.271	0.182	0.524	Noi chung, Hoa Lic d cung tai bach la chi ve thai de xir su
+0.216	0.160	0.580	cia menh tao c6 the lam cho nguoi khac cam nhan duge tinh cam
+0.216	0.137	0.580	nong hau cia mfnh tao: ho co mot sirc quyin ra rit dic biet, do do
+0.216	0.085	0.033	120
+0.494	0.092	0.301	TRUNG CHU TU S1 DAL: SO-TE HOA PHAI

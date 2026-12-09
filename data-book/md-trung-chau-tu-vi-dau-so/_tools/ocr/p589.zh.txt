@@ -1,0 +1,33 @@
+0.209	0.937	0.140	• Dich nghia：
+0.211	0.911	0.650	Hirnu Bat, Tir Vi, Thien Phi dong cung, chi ve tien tai quan
+0.135	0.892	0.148	chirc song mi.
+0.207	0.870	0.117	-Chi giai：
+0.209	0.845	0.539	GAp Linh Tinh xung pha, chi vE ket cuc khong tot.
+0.205	0.802	0.160	-Nguyen vin：
+0.209	0.778	0.415	左辅守命，紫府禄存三合拱照，文武大贵.
+0.207	0.754	0.637	Ta Phu thi menh, Tie Phi Lpc Ton tam hop cing chiei , uin wi dai quy.
+0.203	0.735	0.146	-Dich nghia：
+0.207	0.709	0.656	Ta Phu thi menh; Tur Vi, Thien Phi, Loc T6n tam hop vay
+0.131	0.689	0.312	chieu, chi vE van vo daiquy.
+0.203	0.666	0.119	- Chi giai：
+0.205	0.641	0.331	Co cac sao sat, ki thi giam quy.
+0.201	0.596	0.162	- Nguyen vin：
+0.207	0.574	0.345	右弼守命，会府相昌曲，终身福厚，
+0.205	0.550	0.639	Hinu Bat thii merh, hai Phi Tuetmg Xuong Khic, chung than phichau.
+0.201	0.528	0.146	- Dich nghia：
+0.205	0.505	0.653	Hiru Bat thi menh, hoi Thien Phi, Thien Tu6ng, Vin Xuong，
+0.129	0.482	0.491	Vin Khic, chi ve suot doi hubng nhieu phic.
+0.201	0.458	0.117	-Chi giai：
+0.203	0.435	0.232	Giong chi giai truoc.
+0.201	0.389	0.160	- Nguyen vin：
+0.205	0.368	0.181	左辅机昌亦主贵，
+0.203	0.344	0.302	Ta Phu Co xrong difc chi quay.
+0.201	0.320	0.146	-Dich nghia：
+0.203	0.299	0.512	Ta Phu, Thien Co, Vin Xurong cing chi vE quy.
+0.201	0.274	0.121	•Chi giai：
+0.205	0.253	0.331	C6 cac sao sat, ki thi giam quy.
+0.201	0.206	0.162	- Nguyen vin：
+0.207	0.184	0.372	左辅日月，贪武合，终身利禄有声名，
+0.203	0.163	0.646	Th Phu Nhat Nguyet, Tham Vi hop, chung than Lgi lfc hieu tharh darh.
+0.473	0.099	0.388	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI
+0.127	0.088	0.041	s94

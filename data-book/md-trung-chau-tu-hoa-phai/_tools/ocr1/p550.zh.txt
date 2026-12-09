@@ -1,0 +1,36 @@
+0.219	0.920	0.569	thiat khong c6 hanh vi hop tdic, thi se khiong sinh ra hifn tuong cia
+0.219	0.897	0.572	tur Hoa Loc nhu ke tren; nhung neu mang li luan nay img dung trong
+0.219	0.877	0.569	chuyin tinh cam nam ni, tire la noi, nfu khong xay ra moi tinh sail
+0.219	0.853	0.572	Iam thi se khong khitn cho ban than bi ton thuong （vi doan "nghiet
+0.219	0.833	0.572	duyen" sai lam nay nhat dinh se tao thinh sur xung kich, lam hao t6n
+0.216	0.810	0.450	tien bac hiru hinh hay gay ton thuong tai khi vo hinh）.
+0.279	0.790	0.509	（5） Hanh vi li tai trong sinh hoat thuc te cua cung dien trach
+0.216	0.767	0.576	tur Hon Loc la co y do lay bat dong san the chap de vay mugn tien，
+0.219	0.745	0.572	roi mua mot bait ding san khac; nhung co the nho phuong phap dau
+0.219	0.722	0.572	tur niy ma tro nin ginu co hay khong, thi phai xem xet toan bo ket
+0.219	0.700	0.572	cau menh ban, Cudi cing, kieu Jim an nay can phai nghi den tinh
+0.219	0.678	0.572	khong Lau dai cia tu Hoa Loc, nfu vi xung dong trong thoi gian
+0.216	0.657	0.576	ngan （mire do chiip trude vio phan doan sai Fm cda bin than） ma
+0.216	0.635	0.576	hanh sur thidu ke hoach, rat co the vie sau ban than se tiep tuc chud
+0.219	0.613	0.331	Iay nhing phiten phirc mot cach bat lurct
+0.279	0.590	0.506	（6） Cung ditn trach Ia cung vi gino dich cia cung tat dch, I！
+0.227	0.570	0.558	hd ve co hoi vi thai do lic mac benh va chira tri. M6 thic hanh v
+0.219	0.545	0.572	caa tu H6a Loc la tu tim chlu duoc nhieu phic, nhung it nhieu cang
+0.219	0.525	0.569	c ham y "binh glip phai chay thily chay thudic khap nol”， va "om
+0.223	0.503	0.561	glcr thai do lac quan bst ke din thue se". Nhuoe dlim nay cang Ik
+0.216	0.480	0.394	thuong tinh, nhumg din ra diy la df canh gifc.
+0.275	0.435	0.297	（2） Cung dien trach tu Hoa Quyin：
+0.275	0.413	0.513	Cung dien trgch Ia cung vi chi ve bit dong sin, Ih "tong kho
+0.216	0.392	0.572	tien cla" vi con ding di luin dodn sur kien dio hoa phong nha：
+0.227	0.370	0.550	ang co the ding di doin phuong phiap tri lieu va benh dau d dar
+0.227	0.350	0.554	sia thiet o cung dien trach gip Hoa Ki Inam sinh］， la y tuong: rat c
+0.216	0.328	0.572	thi mfe benh man tinh, can phai ding thude lau dai; neu thaly cac
+0.216	0.305	0.576	sa0 Kinh Duong, Di La, Hoa Linh, thi can phdi tri lifu theo kifu can
+0.216	0.283	0.346	thitp sau nhu phhu thuat hojc chim ciru.
+0.268	0.263	0.524	Tuy tac dong cia cung dien trach tu hoa la dit trin nien tang
+0.223	0.238	0.498	ni dong nhung vin la y cir quan trong de luin giai minh ban.
+0.275	0.217	0.509	Durbi day lh caic y turong co bin cia cung dien trach tur H6o
+0.216	0.197	0.071	Quyin：|
+0.268	0.173	0.524	（1） Truing hop cung ti nir co ti hoa Inam sinh］ （bait kE la
+0.212	0.152	0.580	Hoa Loc, Hoa QuyEn, H6a Khoa, hay Hba Ki）. neu cung dien trach
+0.212	0.108	0.156	KHAN THIEN BI NGHI

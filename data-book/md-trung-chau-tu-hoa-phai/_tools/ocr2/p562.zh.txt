@@ -1,0 +1,33 @@
+0.349	0.921	0.346	Cung tift ach co Dia King ding 4i. phin nhieu chi vE benh
+0.308	0.897	0.387	hiEm gip. Vi du nhu Thien Lurong tha cung tit ich, co Dia Khong
+0.308	0.877	0.387	ding di. gip Hba Tinh va Linh Tinh, la g tupng: mbc benh lao, viem
+0.349	0.833	0.346	Dia Kitip chi vE t6n thait vat chat, nhung di ching vE sau nhe
+0.308	0.811	0.387	hon Dia Khong That bgi cua Dis Kifp ciing gi6ng nhur co duoc mot
+0.310	0.791	0.385	mon d5 c6 dic gis, nhumg diin tay thi bi va, tuy c6 the sira chira，
+0.308	0.769	0.387	nhumg khing cin dupc nhu ci: con thih bgi cis Dia Khong thi gibng
+0.308	0.747	0.387	nhu muon mua mft mcn d5 c6 nhumg bi nguwii ta nhanh chin mua
+0.308	0.726	0.385	trubs, cufe dii thuing hay hi tlfe. Xet tir goc do tinh than, dh kich
+0.308	0.705	0.387	cin Dia Khbng ning hon: xet tir goe d6 vit chat, thi ton that cia Dia
+0.308	0.682	0.387	Kip ning hom. Do do co the blll, Dia Khdng khing nen nhip cung
+0.308	0.662	0.385	phic dirc, cung phu the, cung tir ni; con Dia Kip thi khonig nen
+0.308	0.638	0.267	nhap cung menh, cung su nghitp, cung tai bech
+0.349	0.618	0.344	Ngubi co Dia Kitip thi cung mfnh, nin thiet thuc, thich hop
+0.308	0.596	0.387	khoi nghitp bing cong nghe, vi co the sing tpo ra chi moi nen cing
+0.308	0.574	0.385	chi vE co the phht dot. Dia Kifp ua o hai cung Thin hole Tust, do
+0.308	0.552	0.385	nhap Thien La, Dja Vong nin co khuyrh hudng hifn thuc hon.
+0.308	0.530	0.385	Khong, Kifp mi gihp cung mfnh thi duing doi gip ghenh, nhieu
+0.346	0.485	0.349	Khong. Kiip dong a da cung mnkrh, hoke chia ra d hual cung
+0.308	0.465	0.385	doi xung phin nhieu chi ve tuGi tre bat Iot, khong duoc cha me che
+0.308	0.443	0.277	cho, hofc hay benh dau, nghio khd, nhifu tai ach.
+0.349	0.419	0.344	Khong, Kitip thi cung merh hoke gip cung minh, c6 nhin
+0.308	0.397	0.385	cho ring nen xust gia. O thoi hifn dai co thf nghien cinu rhimg mon
+0.308	0.375	0.385	hpc it ngubi chiiy. Dia Khing nin nghitn cinu triet hoc; Dia Kitfp nen
+0.308	0.354	0.385	theo nginh cing nghe. Cung phu the va cung mfnh chia ra thay
+0.308	0.332	0.385	Khong, Kitp, ia y tugngs vo chong tinh chch khing hop rhau, doi
+0.308	0.310	0.331	sding hon nhan co difu kh6 hdi, thuing dau kh6 venbi tim
+0.346	0.268	0.183	5.1.21. Thiin Hinh, Thitn Dite|
+0.349	0.224	0.344	Thien Hinh thuoc duong hoa, ia tinh tay cua hoa; Thien Ditu
+0.308	0.200	0.385	thube Sm thiiy, la tinh tiy cis thiy. Thien Hinh chi ve tu kiem che.
+0.308	0.180	0.385	Thien Dieu chi ve phong ting, cho nin. lh 7d5i tinh" c6 bain chat
+0.308	0.155	0.103	tuong phan nihau.
+0.492	0.113	0.200	TRUNG CHAU TU NI BAU SO-TO HOA PHAI

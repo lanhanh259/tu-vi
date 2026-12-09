@@ -1,0 +1,38 @@
+0.308	0.919	0.387	hien truing phuong thic xir Ii la tric titjp, cing khing bao gid co
+0.308	0.899	0.387	tong tic miu me bE ngohi, du lih Tham Lang co nhifu difu kifn dal
+0.313	0.875	0.374	hanh cing chuyin gi cing lim dugc, cing ning tinh xie li lp tin
+0.313	0.855	0.377	lo do ba sao Sit Phi Tham khing c6 H6a Khoa Bh cho thi vi cia Ti
+0.308	0.835	0.062	Vi Diu S5
+0.351	0.813	0.344	Thit Sit Phi Quin, Tham Lang lh ba sao c6 luc tao tac tich
+0.308	0.793	0.387	cwc trong Tir Vi Dau S6, dai van hoic hnu nitn gip mot trong ba sao
+0.308	0.771	0.387	nay thi hai sao con Iai tit nhitn se theo nhau nhu bong voi hinh o cac
+0.308	0.749	0.385	cung tam hop. lh diem trifu bitn ding khie thuing: noi ve dol
+0.308	0.729	0.385	nguot, tih chat cia ba sao niy lh lity thf manh, noi bit, tem phuc，
+0.305	0.705	0.387	hose thoat Sin thoot hifn lim phiong thdke t5n tai trong minh vin
+0.305	0.685	0.387	cta mbl ch nhin. Thong thaing ngubi ta cho rlng chl cSin hanth hon
+0.305	0.663	0.387	Iuu nien gip mot sao trong Sit PhA Tham thi co the oe xay ra bith
+0.305	0.641	0.379	dong, Iof ndi ndy khong sal, nhumg cing chua chlk bith aing duyc.
+0.349	0.620	0.344	Liy Thit Sar lam vi du. a6 lh muu dinh roi moi "40ng"， mi
+0.308	0.598	0.385	loai “muu dinh' niy Ih loai munu sfu nghi xa, suy nghi co tinh rat
+0.308	0.577	0.385	aoc Ifp, luzc tao thc tich oys cho khong phai la "xung aing" nhu
+0.305	0.556	0.387	nhieu nguoi ds hifu ISm. Cho nen Iic gip Thit Sit 0 cung minh cia
+0.305	0.534	0.387	hunu hien, la hanh vi chi ding Lam cho bitin ding thay doi, mi rat
+0.305	0.510	0.385	hitim khi vi nihin 15 tur duy va luc tgo thc cis ngubi khdc （Th Phu，
+0.305	0.490	0.059	Hou Bst
+0.349	0.466	0.344	Pha Quin nhip cung minh cia Iunu nitn thi khing logi trir co
+0.305	0.443	0.387	nhin t6 tim trang hay cam xic trong ds, co th vi blt min voi hien
+0.305	0.423	0.385	trang hay khong muon an phan, it nhieu cung co tinh xung cong.
+0.308	0.402	0.382	trong do, si co hanh vi kifu "tfn tram hju tiu. Nhumg tinh xung
+0.308	0.379	0.385	aing niy thuing thuing ia co tinh trang trong ling cam thiy khong
+0.305	0.357	0.385	yin, mutin thay dsi hoin canh sdine, tinh xung ding vugt khoi su
+0.305	0.337	0.385	kitm sost cia li tri. Vi "hurc phi howi" cia ban thin Pha Quin la luin
+0.305	0.315	0.223	ket qua, tinh chat tuong ty nhu H6e KT
+0.346	0.291	0.346	Con "ding' cia Tham Lang hh xult phit tir li tuing, duc
+0.305	0.271	0.385	vong, long tham, su hirng thi va c6 suy tinh huing toi tuong lai, lal
+0.308	0.249	0.385	dsilu oe ting them soi nat; ni theo quan dim y hoc, ih kich thich t5
+0.308	0.227	0.385	cuia tuyen noi tiet qua thinh: do d6 d6 hogt bat, sirc tuing tugng
+0.308	0.207	0.382	cing theo do mna ting Iin. Ntu sic mnanih niy bi nihan 16 tinh cam
+0.308	0.184	0.382	din dong thi se theo dudi hubng tinh duc net sirc manh nay bi
+0.305	0.163	0.385	nghe thuit din dong, thi ding huirg se diy khing khi vin nghe：
+0.305	0.116	0.023	468
+0.492	0.123	0.197	TRLNG CHiL TC VIDU SO-TU HOA PHAI

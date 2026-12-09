@@ -1,0 +1,38 @@
+0.201	0.918	0.576	Isp thai cuc the va dung mi quan sit, nhumng tuyet doi khong the
+0.201	0.897	0.572	trong oot Tan ma dung din ba cung, vi nhu vay se lam cho turong bi
+0.201	0.873	0.372	roi loan, thanh the va dung Khong phin bict
+0.260	0.853	0.513	KE din, nguyen cuc, dai van, luru nien, trong ba ban chn phai
+0.201	0.830	0.572	ding bin nio de luan doan, mdi quan sat dugc mot s6 sur tinh? Ve
+0.201	0.808	0.569	nguyen tic, vin de khong phai la ding bin nao de Juan doan, ma La，
+0.204	0.787	0.569	truGe tien phai biet menh tao muon hoi chuyen gi. Thong thuimg khi
+0.201	0.765	0.572	quan sat can phai phan biet su tinh thanh "cach'' va "van". N6i
+0.204	0.743	0.569	“cach" tie la, nguyin cuc co "cach" cia nguyin auc, dai vin co
+0.201	0.720	0.572	"chch"' cia dai van, luru nien c6 "cach" cia luru nien, tiay theo nhu
+0.201	0.698	0.572	ciu khic nhau md chon bin nao; con vi "van"， thong thuing quan
+0.201	0.677	0.230	sht tir dai van din luru nien.
+0.260	0.655	0.513	Lic luan dodh, trinh tu vin dung tam bin "thien, dio, nhan"
+0.201	0.630	0.572	la dung mgnh bao nguyin cuc de tham nhip, tuc menh ban nguyen
+0.201	0.608	0.572	cuc quin doi vin vh tmg o luru nien; luc lay dai vin ban dE tham
+0.201	0.587	0.572	nhap, tic dai vin quin luru nien vi img o luu nguyet. Laru nitn, Iuu
+0.201	0.563	0.439	nguyet, va luu nhat cang vin dung theo trinh tur niy.
+0.260	0.542	0.513	Ditu quan trong Ia dinh vi ro the va dung. Thong thuimg.
+0.201	0.518	0.572	nguyfn cuc Ia the, dai van ban vi lunu nien ban Ih dung dung xung
+0.201	0.495	0.572	the thi nghiem trong, the xung dung thi nhe hon, sao cd the noi
+0.201	0.473	0.357	“khong phan biet Ion nho hay manh yfu"？
+0.260	0.452	0.513	Lien quan dehn quan nifm "muh biet hinh: hgr the' nac, nen
+0.201	0.430	0.572	dting dgi udn ovh Jcu nien, md de tien thien sang mot ben"， noi nhu viy la
+0.201	0.408	0.572	khong hifu Ii luan "t tuong tam dich" cia tam ban "thien, dia.
+0.201	0.385	0.591	nhan". Theo Khim Thien mon, nguyen tc co ban Ia, bit luan ding /
+0.201	0.362	0.572	dai vin bin hay luru nien ban de phi hoa, deu khong dugc de nguyen
+0.201	0.342	0.572	cuc tien thien sang mot ben, li do rat don gian, khong co "the" ma chi
+0.201	0.318	0.375	c "dung"， thi khong bitt lsy gi deguy chieu.
+0.260	0.298	0.513	Ki den, vi thuyat noi "Lins nien chi phe trich dli wbi dai wn，
+0.201	0.275	0.572	cho nin nguyin cuc tien thien co the' thodi hui. Lau nguyit chi phu track dui
+0.201	0.253	0.572	woi lucru nien, cho nen dei oin cin phai diong sang mot ber. Bbi wi tien thien
+0.201	0.228	0.572	d6i ai lr nien, dei un dli ooi luru nguyft, Koang caich thucc gut xa，
+0.201	0.208	0.572	chding gitp digcgi nttu khong, mot khi tie hon xat hifhre oli nhom se Witn
+0.201	0.187	0.572	cho ngzcoi ta hea madl, roi loan." Tren da thuyet minh ve trinh tu van
+0.201	0.163	0.572	dung tam bin "thien, dja, nhan"， vi du nhu lay nguyen cuc, dai vin
+0.201	0.142	0.572	Iuru nien de noi, lic ding tir hoa cua luru nien, thi phai huing Ien de
+0.201	0.092	0.033	702
+0.476	0.098	0.297	TRUNG CHAU TITVI DAU SO•TOHOA PHAT

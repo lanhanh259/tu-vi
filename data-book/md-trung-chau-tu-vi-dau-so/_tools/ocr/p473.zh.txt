@@ -1,0 +1,63 @@
+0.205	0.934	0.659	Nhumg tai sao cach cuc"Dao hoa pham chi " ma gip sat tinh
+0.129	0.912	0.736	thi lai bi cho la lam tang nhan?Day voin cin cir vao khau quyet coi
+0.129	0.889	0.734	dai："Tir Vi cu Mao Dau, gap tir sat Kiep Khong, phain nhieu lam
+0.127	0.866	0.738	tang nhan thoat tuc”（紫居卯西，遇劫空四煞，多为脱俗僧象 Tie cur
+0.129	0.844	0.575	Mio Dhu, ngG Kiep Khong tie sat, da vi thoat tuc tang gia）.
+0.201	0.821	0.662	Lien quan den diem nay, co nhan nhat dinh da co nhieu kinh
+0.127	0.796	0.737	nghiem, sau do moi dam xem de tinh Ti Vi la mang xuat gia. Co mot
+0.127	0.776	0.738	diem cain chi y, co nhan con cho rang ngudi co Tir Vi tpa menh xuat
+0.127	0.753	0.460	gia con duoc hoang de phong la "qu6c su"
+0.576	0.750	0.287	'.Quan diem nay e rang co
+0.125	0.728	0.732	lien quan deh phong tuc sing bai tang nhan, dao si vao doi Nguyen.
+0.129	0.687	0.078	PHOC DUC
+0.275	0.688	0.021	TI
+0.308	0.689	0.105	DIEN TRACH
+0.450	0.687	0.045	NGO
+0.497	0.686	0.091	SVNGHIEP
+0.641	0.685	0.035	MUI
+0.684	0.684	0.084	GIAO HOU
+0.129	0.674	0.115	Thlts Turdmg binh
+0.310	0.674	0.125	Thien Luongmidu
+0.813	0.682	0.045	THAN
+0.501	0.673	0.111	Liem Trinh mtfu
+0.499	0.662	0.107	Thdt Sat weong
+0.499	0.651	0.062	Dia Kitp
+0.127	0.618	0.074	PHU MAU
+0.255	0.618	0.043	THIN
+0.300	0.614	0.460	Ngudi sinh gio Than, ngay 28, thang 10, nam THIEN DI
+0.819	0.613	0.039	DAU
+0.127	0.604	0.086	Cy Mdn hinh
+0.310	0.600	0.162	Quy （Ti. Dau, Sin）
+0.127	0.544	0.052	MENH
+0.257	0.547	0.043	MAO
+0.682	0.545	0.076	TAT ACH
+0.805	0.544	0.051	TUAT
+0.127	0.533	0.082	Ti Vinromy
+0.686	0.533	0.111	Thien Dbng binh
+0.127	0.520	0.136	Tham Langhinh （Ki）
+0.127	0.508	0.070	Die Khdng
+0.127	0.475	0.082	HUYNH DE
+0.259	0.475	0.123	DAN PHU THE
+0.450	0.475	0.105	SUTUNG
+0.649	0.473	0.117	T TAIBACH
+0.823	0.475	0.035	HGI
+0.127	0.461	0.105	Thltn Ca nurmg
+0.306	0.463	0.113	Thien Phimitu
+0.499	0.464	0.113	Thii Duoeg ham
+0.684	0.463	0.097	va Khic himnh
+0.127	0.449	0.092	TadiAmnhdn
+0.682	0.448	0.142	Pha Qudo binh （Lac）
+0.684	0.427	0.064	Hon Tinh
+0.452	0.398	0.078	H. 129
+0.191	0.353	0.674	Theo Vuong Dinh Chi, phai Trung Chau cing co tuong
+0.123	0.332	0.741	truyen ring, Tir Vi gip sao khong, at se la ngudi thich ban luan va
+0.123	0.307	0.738	Thien hoc, nhung khong nhat dinh se xuat gia, vE tinh chat thi tuong
+0.125	0.283	0.736	dong. Theo y kien cua Vurong Binh Chi, thuyet nay bi anh huong boi
+0.123	0.259	0.738	Canh van hoa co dai. Neu la ngay nay, co the luan doan md rong la
+0.125	0.236	0.736	thich nghien ciru triet li, huyen hoc, kh6ng nhat dinh la xuat gia lam
+0.124	0.211	0.129	hba thurgng.
+0.197	0.189	0.664	Nhug nguoi co Tir Vi tpa menh, ding la co nhimg ch6 tan
+0.125	0.166	0.736	quy khac nhau tily theo phong tuc cia mai thoi dai, xuat gia vao thoi
+0.125	0.143	0.734	c6 dai durpc xem la chuyen cia bac dai truong phu, cing co li cia no.
+0.469	0.082	0.392	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI
+0.119	0.073	0.049	076

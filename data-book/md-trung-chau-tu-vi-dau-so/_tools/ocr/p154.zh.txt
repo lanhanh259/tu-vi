@@ -1,0 +1,38 @@
+0.207	0.939	0.113	• Phan An
+0.211	0.916	0.647	Loi vE cong danh; cd the giai hung. Ua tpa cung menh va
+0.133	0.892	0.114	cung than.
+0.209	0.874	0.121	- Tue Dich
+0.209	0.850	0.649	Chi ve chuyen dong, doi chuyen. Cung menh hay cung thien
+0.133	0.828	0.556	di cia luru nien ma gap n6 thi chi ve bon ba ban ron.
+0.207	0.806	0.123	•Tirc Than
+0.211	0.781	0.600	Chi vE tram mac, lang le. Khong wa dong d6 voi sat tinh.
+0.207	0.760	0.109	- Hoa Cai
+0.211	0.736	0.647	Chi vE co doc, cao ngao; cing chi vE tai nghe. Luu nhat ma
+0.133	0.712	0.357	gip no thi chu ve hoa giai tai ach.
+0.209	0.692	0.113	-KiEp Sat
+0.211	0.669	0.649	Chi vE cuop tien tai. Khong ua d6ng d6 voi Vi Khic, That
+0.133	0.646	0.300	Sat, Hba Tinh, Kinh Duong.
+0.207	0.625	0.101	-Tai Sat
+0.211	0.602	0.402	Chi ve tien bac bi tieu nhan dom ngo.
+0.209	0.579	0.125	-Thien Sat
+0.211	0.556	0.639	Chi vE nir menh bat lpi doi voi cha, chong: di xa hoac chia li.
+0.209	0.536	0.105	-Chi Boi
+0.211	0.511	0.366	Chi ve phi bang, n6i xau, beu reu.
+0.209	0.490	0.113	-Ham Tr
+0.211	0.467	0.647	Chi ve dao hoa; gap Dai Hao thi chi vE vi sac tinh ma pha
+0.133	0.443	0.041	tai.
+0.209	0.419	0.144	- Nguyet Sat
+0.214	0.399	0.639	Chi vE nam menh bat lgi doi vdi me, vo; di xa hoicd hainoi.
+0.209	0.375	0.144	- Vong Than
+0.213	0.353	0.569	Chi vE hao tai. Luu nhat ma g4p no thi chi vE mat da.
+0.209	0.331	0.124	-Tue Kien
+0.211	0.309	0.645	Chi ve cat hung cua mot nam; va luc cat tinh; kid6ng d6 vai
+0.129	0.286	0.095	sat tinh.
+0.207	0.263	0.111	-H6iKhi
+0.209	0.240	0.446	Chi vEsong gid, trhc tro, khong thuan lgi.
+0.209	0.217	0.136	- Tang Mon
+0.214	0.196	0.183	Chi vebat hanh.
+0.209	0.172	0.140	- Quan Sach
+0.214	0.152	0.368	Chi vErang bupc, trbi bupc, go bo.
+0.136	0.106	0.234	KHAM THIEN GLAM BI CAP
+0.803	0.105	0.043	157

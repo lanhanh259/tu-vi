@@ -1,0 +1,36 @@
+0.308	0.919	0.387	cip. ma co bifu hien ung dung nha vay con lam cho ngubi c6 cach
+0.308	0.897	0.387	cus "Ti Vi Pha Quan' nay dupc ban khbc gioi hitp tro, do do, trong
+0.308	0.875	0.387	xa giao, nguoi nay ludn nghi cach lam cho ngubi ta chi g. con co gip
+0.308	0.854	0.387	gi bat ngo. Neu trong cich ayc cin due sao dio hoa khoi dong, thi
+0.308	0.832	0.387	nang Iuc thurc hien cia "Tir Vi. Phi Quin' se dhuyin sang phuc wu vil
+0.308	0.810	0.387	“Liem Trinh, Tham Lang"， bitn thinh "ngubi ching doi cia trao lunu
+0.308	0.786	0.387	mdir trong tinh cim. Cach ouc Ti Vi, Pha Quin' o cung Miui wu
+0.305	0.764	0.387	hon o cung Siru, nguyin nhin lh vi tinh thuy cua Pha Quin qus han
+0.305	0.742	0.390	Niu ban doc biet nguyin Ii ngi hanh, thi co the biet o cung Miui con
+0.308	0.719	0.387	co dur hoa, co the tro giip Tir Vi de nen Phs Qulnr con o cung Sinu la
+0.308	0.700	0.385	noi dur khi hin, Tir Vi mosn kifm che Phi Quln thi phai hao t6nl
+0.308	0.675	0.387	nhieu khi luc, cing vi viy md ngubi co Ti Vi Pha Quin" o cung
+0.305	0.655	0.387	Stru bi mau thuln ndi tim hom nhifu so voi truing hop cung Miil
+0.305	0.631	0.387	ning Iuc hinth ding vi viy cing manh hon o cung Mii, dong tholl
+0.305	0.609	0.385	tinh chding doi cia truing hop o cung Sinu cing manh hon rat nhieu.
+0.349	0.566	0.308	*Tir Vi, Thien Phir thi minh o cung Din hodc Thin：
+0.346	0.545	0.349	*Ti Vi Thien Pha" tha menh o cung Din hodc Thin, cung
+0.305	0.524	0.387	Din hay cung Thin dfu co chb uu lift rieng rhung lugn vE tai phal
+0.305	0.502	0.205	thi G cung Thin wu hon d cung Din
+0.349	0.481	0.346	Thien Phi Ih Lon thir hai so wGi Tir Vi, cing thubc th6, la Mju
+0.305	0.460	0.387	th6, lh "dat- kho rao o chb cao rong, Hai sao Ti Vi Thien Phir
+0.308	0.436	0.385	cing o cung Din holc Thin, do bin tinh tuong tu nhou, mb sir
+0.308	0.416	0.385	manh caing chuyen nhst vi to tft. do do c5 nhin dinh gih 5 hop sao
+0.305	0.394	0.390	nay rit cao, cho ring "Tir Vi, Thitn Phi" dong cung gip Liem Trinh
+0.305	0.372	0.387	Hoa Loc hay Vi Khdic H6a Lic, nhit dinh la nha giou co hodc la bic
+0.308	0.350	0.385	cong khanh, con binh lujn "Tir Vi. Thitn Phi d5ng cung la sinh quy
+0.305	0.328	0.387	nhin, troi dat sing rio, vin tugng dfu tuoi moi, ua gip cung Din
+0.305	0.308	0.387	hose Than cing dhe dja, danh tieng lbi lac ding can khon
+0.305	0.286	0.382	（四富紫府貴生人，天地清明萬象新，喜建實申同得地，譬名磊落動乾
+0.308	0.264	0.385	地 Ding cung Tir Phi qugj sinh nhin, thitn Aje tank minh ogm tunong tim，
+0.305	0.242	0.387	Hi pihiang Din Thin dsing ake din, thenh domh l lec afing kifn khan.）. T6
+0.305	0.221	0.387	hop "Tir Vi, Thien Phir cing rit thich Ta Phu. Hinu Bat. Neu hai sao
+0.305	0.200	0.387	Ta Phu, Hiu Bat chia ra d cung quan lfc va cung thien di vay chitu，
+0.308	0.178	0.385	c6 the khithn cho nguoi "Tir Vi. Thien Phi" o6 luc tao tac khong
+0.305	0.157	0.387	nhing la phic Joc song toan, ma con c6 danh titing don xa. Cho nen
+0.667	0.106	0.021	367

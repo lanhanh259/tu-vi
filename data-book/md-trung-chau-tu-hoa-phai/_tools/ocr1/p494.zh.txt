@@ -1,0 +1,37 @@
+0.212	0.920	0.572	cung huynh de la cung vi dien trach cia cung tai bach, con tur H6a
+0.212	0.898	0.576	Loc la dong thai phan umg, y tuong la: nguoi xin tro gitip dua vio
+0.212	0.875	0.572	tinh nghia de duge chi vifn tfen bac （vi lia "tift khi"， nen menh tao se
+0.212	0.853	0.309	bi bat loi trong chuyen tich liy tienl）
+0.271	0.828	0.502	• Anh em caa menh tao rat co duyen voi ngubi chung quanh
+0.271	0.810	0.517	• Lie bi benh tst co thai do lopc quan; lic mac benh khong
+0.212	0.787	0.554	nhimng phai tieu xii tien, ma con tieu rat nhieu tien moi khoi bnh.
+0.271	0.763	0.517	• Anh cm la ngubi ning cam tinh, tiy hiing; cing c mot s6
+0.216	0.743	0.569	ngurii co tinh y lai. Do tur hoa la "tiet khi”"， se mang khi cta "H6a
+0.212	0.722	0.576	Loc'" bin sang dbi cung, cho nen tuy co tai, nhung kf hoach quin li
+0.212	0.698	0.375	tai chinh thuing thuing Ia thieu nguyin tac.
+0.271	0.655	0.297	（2） Cung huynh de tur Hoa Quyin：
+0.271	0.632	0.517	Cung huynh de trong menh bin con Ja cau noi gita menh tao
+0.212	0.610	0.576	vdi nguti phai ngiu. Con duimg giao Iu gilra ve chiong c thong
+0.216	0.587	0.572	su6t hay khong, c6 tgo tic gi trurbe khi thanh than vh sau khi thanh
+0.216	0.565	0.569	thin hay khong, tinh hinh nay cang co the xem d cung huynh de.
+0.216	0.545	0.572	Nhe da thust, truong hop cung huynh de co HGa Ki fnim sinhj hosc
+0.216	0.522	0.572	cung huynh de phi Hoa Ki nhap cung phu mdu, se xay ra chuyin
+0.216	0.498	0.572	ding tifc gicra me chiong ning diu hoje biit hoa voi cha me ve, xay
+0.216	0.478	0.572	ra trd ngai la do nguoi chi than trong gia dinh giy ra. Truong hop
+0.216	0.455	0.572	trong cung huynh df co Tir Vi diong cung, gitra vo ching co the wi
+0.216	0.432	0.572	tnrong boi trong nhi co tinh doc dodn hay 》 "phu guyen" khien cho
+0.216	0.412	0.572	sur hoa hop cia hai ngubi bi quay roi. Ve chiong tan hon gip minh
+0.216	0.388	0.572	chch nhy, tit nhat lh nen d riing: ndfu khong co tinh tinh tot vh su tu
+0.216	0.368	0.572	duong. cao se khong chding noi tht manh cua truing bGi. Neu la no
+0.216	0.345	0.572	menh, cing co the chiu khong noi miy "bi co" Kin nho, NEu la “Tir
+0.219	0.325	0.565	Vi. Thien Phar dong cung vdi Hoa Tinh, Linh Tinh o cung huynh de，
+0.219	0.302	0.565	i y tuong: se xust hien Jurc phi hogi o the manh, cho nen ngubi c
+0.216	0.280	0.572	ket cau menh ban nay trudc khi ket Ion phai co su sap xep hop li.
+0.212	0.258	0.197	moi khong gip tro luc.
+0.268	0.237	0.520	Chc cung trong Tir Vi Dfiu Si giong nhur nhing mfc xich, se
+0.216	0.215	0.572	khong phan biet nang nhe, ma quan trong nhur nhau. Vi du: Gia thiet
+0.216	0.192	0.572	nim 2007, can cung tai bach hay cung quan Joc cia dai vin phi xuat
+0.219	0.170	0.565	H6a Kinhap cung thien di cia luru nien, nam do vin the noi lam visc
+0.219	0.148	0.565	rit co the gap nhieu ap lirc, co thebi"de" chiu khong thiu; din nim
+0.216	0.105	0.149	KILAITIY BISGH
+0.747	0.098	0.033	495

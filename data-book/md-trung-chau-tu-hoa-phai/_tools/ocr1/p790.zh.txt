@@ -1,0 +1,38 @@
+0.208	0.918	0.584	voi ngubi, dong thoi mufn cau tai can phai di xa moi co thu hoach：
+0.208	0.897	0.561	menh tao va arh em cia menh tao feu thubc cich cuc di xa de cau tai.
+0.271	0.873	0.517	Cung huynh de phi Hoa Ki nhap cung tit ach, phi Hoa Los
+0.212	0.852	0.580	nhap cung phu mau, la y tuong: anh em trai va chi em gai rat quan
+0.212	0.830	0.580	tam menh tao. Nhung Lic, Ki d ban cung va doi cung la chi ve thi
+0.212	0.808	0.580	phi, nhurg ve co bin la co y tot: hon nira, menh tao ci Hba Khoa
+0.208	0.785	0.320	Inam sinh］ nin clng se tiep nhan li le.
+0.271	0.767	0.048	HOi：
+0.271	0.742	0.520	Cung dien trach va cung no boe ding thoi phi Hba Lie nhap
+0.212	0.720	0.580	cung phu the, dong thoi phi H6a Ki nhap cung tai bach， "Song Ki"
+0.216	0.698	0.572	nay chinh Ia "Thuy Menh Ki™. la Ki xuat: y tuong niy co phai la: vi
+0.216	0.678	0.572	giao du bon be ma phi tai, hote tieu tien vio vifc mua nhias Loe o
+0.208	0.653	0.387	cung phu the, co phai nguyen nhan la do vo？
+0.271	0.633	0.074	Tra loi：
+0.264	0.610	0.532	Liy "Thiy Minh Ki ae luan ha khong sai. Chc cung phu the, no
+0.212	0.587	0.580	boc, din trach san sinh moi quan he, dinh ding khd nhieu nhin 16 con
+0.212	0.565	0.558	ngudi, co turong dio how, tt nhat la dimg tir goc do nay de giai thich.
+0.268	0.545	0.056	Hoi：
+0.264	0.523	0.528	Ndi "Minh to c6 Hoa Khon （nkm sinhl nen caing oi tep rhanli
+0.212	0.498	0.576	L." Phim ti hon d cung tat ich ditu cho l giding nhu dcung menh sao？
+0.268	0.480	0.086	Tri loi：
+0.275	0.455	0.509	Hal cung menh vi tat ach tuy thudc "nhit Iuc cong tong"
+0.223	0.435	0.558	hung ham nghia cia cung chirc hoan toin khac nhau, vi vay tur ho
+0.212	0.412	0.576	d cung tat ach khong the co cing him nghia vdi t hoa d cung menh.
+0.268	0.390	0.056	Hoi：
+0.271	0.367	0.520	Cung huynh de la cung vi tai bach cia cung ditn trach, cung
+0.212	0.343	0.580	huynh de co Hoa Lic （ndm sinh） la thich hop lam in trong nginh bit
+0.212	0.323	0.580	dong sin, mua nhia sE rat tst hoae sE ting gis tri. Lugn gisi nhur wiy
+0.208	0.302	0.152	co ding khong？
+0.271	0.280	0.074	Tra l0i：
+0.271	0.258	0.517	Cung huynh de co Thai Duong Hba Loc ［nim sinh］ toa thi，
+0.212	0.237	0.580	muon xem nguin tfen tai cia menh tgo phai liy tinh cia sao de xem
+0.212	0.213	0.580	xet, Thai Duong thubc loai sao bic ai, nen c6 tuong lam nhimng nghe
+0.212	0.190	0.580	nghitp co tinh phuc vu, nhan vien cong vu hojc giso su. Tien them
+0.216	0.168	0.580	mot bu6s, Loc chuyin phi hba cing loai, can At khiein Thien Co H6a
+0.212	0.148	0.580	Loc & cung phu miu, co tht lam cong chirc, cong tic quin H, ki
+0.212	0.102	0.160	KHAM THIEN BINGHI
+0.751	0.095	0.033	791

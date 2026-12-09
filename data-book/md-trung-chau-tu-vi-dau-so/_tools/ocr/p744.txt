@@ -1,0 +1,57 @@
+0.135	0.935	0.724	Hóa Quyền, ắt sẽ có Lộc Tôn hội hợp; cung tài bạch muợn "Thai
+0.137	0.911	0.507	Dương, Thiên Lương" an cung. (Xem hình 315)
+0.216	0.890	0.645	Gặp sao lộc nặng chưa chắc là hợp với "Thiên Đóng (ự
+0.137	0.868	0.723	Môn", chủ về ưa thích an nhàn. Nếu lại gặp đào hoa, hoặc sao lẻ phụ
+0.136	0.846	0.727	tá (nhất là Văn Xương, Văn Khúc), thì sẽ chủ về rồi răm tình cảm,
+0.137	0.820	0.317	thường dễ bị đau khổ vì tình.
+0.216	0.801	0.647	Nếu cung mệnh có sao lộc nhẹ, mới chủ về tài lộc dối dào,
+0.135	0.777	0.481	nhưng cuộc đời vẫn có một thời kì gian khô.
+0.214	0.756	0.649	Cung sự nghiệp là Thiên Cơ "Lộc trùng điệp", thích hợp vòi
+0.136	0.731	0.727	công tác kế hoạch tài vụ, tài chính và kinh tê, vạch kế sách; nhưng
+0.135	0.709	0.535	cũng phải hao phí nhiều tâm lực trong công việc.
+0.214	0.685	0.649	Khuyết điếm của nhóm tinh hệ này là cung tử nữ không tốt,
+0.136	0.665	0.513	chủ về dễ bị người do mình đề bạt đoạt quyền.
+0.139	0.617	0.101	ĐIÊN TRẠCH
+0.296	0.618	0.125	TI SỰ NGHIỆP
+0.456	0.620	0.148	NGO GIAO HU
+0.659	0.620	0.043	MÜI
+0.704	0.619	0.076	THIÊN DI
+0.821	0.616	0.039	THÁN
+0.140	0.605	0.095	Về chính diệu
+0.324	0.606	0.168	Thiên Ca miéu (Quyền)
+0.513	0.607	0.084	Từ Vi miễu
+0.705	0.605	0.093	Và chính diệu
+0.513	0.594	0.111	Phá Quân miêu
+0.146	0.547	0.070	ĐỨNG ĐỨC
+0.269	0.549	0.047	THÌN
+0.706	0.547	0.072	TẠT ÁCH
+0.830	0.545	0.033	DA:
+0.146	0.535	0.113	Thal Durong ruimy
+0.706	0.534	0.099	Thién Pho hinh
+0.135	0.478	0.080	PHỤ MÀU
+0.271	0.477	0.043	MÃO
+0.717	0.475	0.060	AI BẠC +
+0.815	0.474	0.043	ThA!
+0.138	0.464	0.088	Ve Khic hdm
+0.716	0.464	0.080	hái Ảm nưm
+0.136	0.453	0.092	Thất Sảt hàm
+0.136	0.406	0.051	MỆNH
+0.273	0.406	0.142	DÂN HUYNH DỆ
+0.460	0.403	0.131	SỨU PHU THÊ
+0.675	0.403	0.082	TI TÚ NỮ
+0.136	0.394	0.156	Thiên Đông nhân (Lộc)
+0.322	0.392	0.133	Thiêe Tướng miễu
+0.517	0.391	0.103	Cy Môn rương
+0.136	0.381	0.125	Thiên Lương miếu
+0.706	0.389	0.101	Lida Triab na
+0.706	0.376	0.101	Tham Lang kin
+0.472	0.326	0.076	H. 316
+0.205	0.279	0.658	"Thiên Đồng, Thiên Lương" đồng độ ở hai cung Dẫn hoặc
+0.129	0.257	0.734	Thân, mà Thiên Đồng Hóa Lộc, ắt sẽ bị Kinh Dương hoặc Đà Là
+0.129	0.234	0.734	chiếu xạ: cung sự nghiệp là Thiên Cơ Hóa Quyền; cung tài bạch la
+0.129	0.210	0.735	Thái Âm độc tọa, có Kinh Dương, Đà La cùng chiếu, hoặc Đa L
+0.126	0.191	0.275	đồng độ. (Xem hình 316)
+0.207	0.163	0.652	Tinh hệ có kết cấu dạng này ưa Kinh Dương mà ghét Đà la
+0.127	0.141	0.736	Gặp Đà La hội chiếu sẽ dễ thành người thích tán gầu, lười biếng, vớ
+0.127	0.118	0.732	oải; nếu gặp thêm các sao khoa văn và đào hoa, thì chú trọng vự teu
+0.129	0.090	0.240	KHÂM THÊN GIÁM BÍ CÁP

@@ -1,0 +1,5 @@
+0.212	0.918	0.576	hay nho, lEy truong hop thiy nhi cuc "Liem Trinh, Tham Lang" thi
+0.212	0.767	0.580	nho, cach cue cao thap, la hoan toan khic nhau, ngay ca bung da, chi.
+0.208	0.745	0.584	huong caing khic nhau hoin toan, nen si tao ra menh van hoian toin
+0.212	0.565	0.580	mflu chdt rit quan trong lien quan dfn khd ning ban co the "doan
+0.212	0.545	0.230	vifc nhu thian" hay khong！

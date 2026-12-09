@@ -1,0 +1,35 @@
+0.212	0.916	0.573	(năm sinh] tọa thủ cung phúc đức của nguyên cục, lúc đại vận đến
+0.212	0.893	0.573	cung Dậu, Liêm Trinh Hóa Lộc biến thành ở cung quan lộc của đại
+0.212	0.872	0.573	vận là chủ về quan lộc, trong đại vận này ắt sẽ thăng quan tiến chức.
+0.215	0.850	0.569	Nhưng nếu Liêm Trinh tự Hóa Lộc, bất luận có chủ về quan lộc hay
+0.215	0.827	0.573	không, đù ở cung quan lộc của đại vận, hay ở cùng quan lộc của lưu
+0.216	0.802	0.387	niên, đều không thể thăng quan. (xem hình 28)
+0.223	0.755	0.048	THIÊN D
+0.610	0.755	0.078	MÙI TỪƠNG
+0.743	0.757	0.033	THAN
+0.219	0.732	0.089	Pai Qeln Qusta
+0.290	0.688	0.045	THEN
+0.747	0.690	0.033	DẦU
+0.428	0.648	0.149	Người sinh nãm Giáp |
+0.647	0.655	0.059	DAI VĂN
+0.316	0.622	0.037	MÀO
+0.743	0.622	0.037	TUAT
+0.212	0.613	0.082	AN LOC.
+0.327	0.548	0.100	DAN PIE NES
+0.405	0.542	0.041	inh Lie
+0.364	0.532	0.045	Thắt sai
+0.480	0.483	0.048	H. 28
+0.610	0.437	0.071	MÔT TUN
+0.747	0.438	0.033	THÂN
+0.230	0.415	0.067	a Quie Qoi
+0.647	0.415	0.045	Tos An
+0.751	0.370	0.030	DAU
+0.424	0.328	0.152	Người sinh năm Giáp
+0.316	0.303	0.037	MÃO
+0.743	0.303	0.037	TUAT
+0.212	0.295	0.082	SUA LON.
+0.227	0.233	0.056	18.8 IIC95
+0.364	0.193	0.112	DAI VAN MAU NIÊN
+0.502	0.185	0.033	12-21
+0.643	0.185	0.026	2-1
+0.480	0.165	0.045	H. 29

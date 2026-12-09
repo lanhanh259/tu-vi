@@ -1,0 +1,31 @@
+0.310	0.914	0.215	de thanh cing hon nguoi binh thuing
+0.351	0.872	0.174	Cung quan l6c ci Thien Ding
+0.351	0.848	0.341	Thitn Dong la chniu cung phic dic ten thitn, ngubi Thien
+0.310	0.828	0.382	Ding thi minh troi sinh thich huing thu. co phim chat, nhat la co
+0.310	0.806	0.382	khsiu phiis, durge in di bopi son hbo hai vi. Ntu cung quan I0e co
+0.310	0.785	0.382	Thien Ding, tGt nhat la nin thir cong the voi cic tap chi viet ve iim
+0.310	0.763	0.382	thuc, dic bift sru tip chc dE thi vE thi hitiu in using, Ngoli ra, vil
+0.310	0.741	0.382	Thiin Ding thufc thdy, trol sinh co tai noi chuyfn va rat co duyin
+0.310	0.719	0.382	voi ngubi chung quanh, cing co the Iam thdm, holc kiem nhiem
+0.310	0.697	0.382	nghe co tinh chit nghitp vu cin co tai noi chuyin va thuyet phuc, vi
+0.310	0.677	0.287	du nhu bin hing truc tiffp, mbi gioi bdo hifm, v.v...
+0.351	0.631	0.169	Cung quan Joc c6 Tham Lang
+0.351	0.611	0.341	Thang thuing ngubi ta cho ring Tham Lang thi mfnh chi cd
+0.308	0.589	0.385	ban lanh tinu sic, an noi kheo los thuuc ra, Tham Lang Ia thin "hoa
+0.310	0.567	0.382	Bidi tai ach" cia Blc Dlu, troi sinh oo gikc quan thir 6, thich hoc thust
+0.310	0.545	0.382	truong sinh, menh li va ton giho. Nguoi cung quan Ifc hotc cung tat
+0.310	0.524	0.382	ich co Tham Lang thuing thuing troi stnh co ning khufu vE menh
+0.310	0.503	0.382	IL tot nhat lh nen thi Lm nghE doin minh nghitp du, hoje thir Lm
+0.308	0.480	0.385	nghe day khi cong yoga, v.w..Ngodi ra Tham Lang con lh sao da thi
+0.310	0.460	0.382	da nghe, bitt hubng thu cufe sfing: nen c6 thf Lam them bin thoil
+0.310	0.439	0.382	gian che cing vife ve mi thuit nhitp anh, vitt lich, v.w.. cing co tha
+0.308	0.418	0.118	co thanh tich kha t6t.
+0.351	0.372	0.218	Cung quan loc co Tu Viva Thien Phir
+0.349	0.350	0.344	Ti Vi va Thien Phi tuong trung cho "thien dja"， dai bitu cho
+0.308	0.327	0.385	su rong ion vo han; neu ching o cung tai bgch, thuing thuing rat co
+0.308	0.305	0.385	thE lh nhin si trong gifi tam gibo cinu lunc. Lfc mit trong hai sao niy
+0.308	0.286	0.385	o cung quan Idc la chi vE mfnh tpo c6 khi d6 cao xa to tit, c6 thE bao
+0.308	0.263	0.385	dung Ioi suy nghi va kien giai khac vdf minh, cing vui ve tiep nhin
+0.308	0.242	0.385	cic logi thing tin mbi. Do d6, ngubi c6 Thitn Phi hay Ti Vio cung
+0.308	0.221	0.385	quan loc c6 the thir Lam thim che nghe phu nhu bin hing marketing
+0.308	0.199	0.385	trin mgng... doi tuong mua bin cing nhifi cing tat, co the ning cao

@@ -1,0 +1,33 @@
+0.346	0.919	0.333	• Cung vi phu the cia cung tit ach lip thdi cpc hh cung no bic
+0.349	0.897	0.346	Xem viin dE di truyEn, khuynh hurbng tinh duc va tinh hinh
+0.308	0.875	0.179	sirc khoe tinh duc cia menh tao.
+0.346	0.854	0.346	• Cung vi tir ni cia cung tit sch Ihp thai cuc la cung quan Ic：
+0.349	0.832	0.346	Xem hanh vi cia mfnh t2o trong lic giao tE thi tac o ben
+0.308	0.811	0.279	ngoai （cung ti nir la cung difn trach o bin ngoai）.
+0.346	0.790	0.349	- Cung vi tai bach cia cung tit ach Iip thai cuc lh cung dien
+0.308	0.769	0.036	tad
+0.349	0.747	0.346	Cung tSt dch dai bifu cho sic khbe va tiim thire cia mfnh tao.
+0.308	0.726	0.387	cung tai bach lh cong oy giao dih va phuong cich kitim ten: cung
+0.308	0.704	0.387	difn trach lh kho tifn, lh gia dinh, tinh trang sic khbe co the tieu hao
+0.308	0.684	0.387	holc tam thdrc Lao tn thuong co lien quan diin tinh hinh gia dinh co
+0.308	0.660	0.387	yen Sn hay khdng: vi viy co thE xem nkng luc thi chinh, tinh trang
+0.308	0.638	0.172	tich Iay tEn bac cia mfnh tpo
+0.346	0.616	0.344	• Cung vi at ich cia cung sit ach Iip thalt ouc la cung phuc duc
+0.349	0.598	0.346	Xem thm thac, nhin cich o ting sau thdm nhat, vh nguyin
+0.308	0.574	0.221	nhin gay ra bfnh tifm in noi mfnh Lgo
+0.346	0.529	0.349	•Cung vi then di cia cung tit ach Iip thhi cuc la cung phu
+0.308	0.508	0.033	mhu：
+0.349	0.485	0.346	Ding de xem thai do bifu dat tam tur thimn kin va tinh cim
+0.308	0.463	0.079	cua menh tao
+0.349	0.418	0.338	• Cung vi nb boe cia cung tit ach Iip thai cuc la cung minh：
+0.351	0.396	0.344	Cung vi no be cing l cung vi "tuyft tinh ,nen co the ding
+0.310	0.374	0.385	de xemn benh tat kin trong co the, kifp s5 tEm phuc trong cufc doi
+0.310	0.352	0.079	cua minh tao.
+0.349	0.308	0.346	•Cung vi quan Ie cis cung tit ach Lip thai cuc la cung
+0.310	0.286	0.059	huynh de：
+0.349	0.264	0.346	Ding dE xem khi the va vin the cia co the tot hay xifiu, B
+0.310	0.242	0.267	cung vi quan sit kitp s6 sic khbe aia minh to.
+0.349	0.200	0.344	- Cung vi dien trach oia cuing tit ath lip thli apc la cung phu the
+0.349	0.178	0.349	Xem tinh hinh sic khbe the chat va ning Iuc tinh duc cia
+0.310	0.157	0.387	minh tyo. Cung iift Ach chi vE stc khbe co the va tim thirc, cung
+0.674	0.109	0.018	57

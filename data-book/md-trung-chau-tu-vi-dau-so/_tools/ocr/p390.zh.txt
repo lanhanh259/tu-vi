@@ -1,0 +1,36 @@
+0.209	0.936	0.647	Liem Trinh d cung phu mau lac ham,hoac Hoa Ki. chi ve
+0.131	0.913	0.723	lam con thira ty cia bac hay chi, hoac lam con nuoi nguoi khac. Neu
+0.133	0.890	0.721	duoc Thien Phi, Thien Tuong d6ng do hoac hoi chieu, ma con gip
+0.131	0.868	0.723	cac sao cat Thien Phic, Thien Tho thi co giai ctru, mtrc do khac hai se
+0.131	0.844	0.439	giam nhe. chi chu ve tinh cam khong hop.
+0.209	0.823	0.647	Liem Trinh co Thien Ma, Thien Hu dong do hoac hoi chieu，
+0.131	0.801	0.322	chi ve luic be da rai xa cha me.
+0.209	0.778	0.647	Liem Trinh co That Sat, Pha Quan, Tham Lang hoi chieu hoac
+0.133	0.756	0.723	dong do, deu chi ve cha me bi "hinh thuong" neu lai gap them tir
+0.131	0.733	0.725	sat, Dia Khong. Dia Kiep, Thien Hinh, Ca Thain, Am Sat, thi chi ve
+0.131	0.711	0.552	hinh khac tir vong, tai hoa lom, hoaic mac benh nan y.
+0.209	0.688	0.647	Neu Liem Trinh thi cung phu mau, co Hong Loan, Thien Hi，
+0.131	0.666	0.727	Ham Tri, Thien Dieu, Thien Hinh dong do hoic hoi chieu, chi ve
+0.133	0.642	0.723	menh tao la do nhi phong hay ke that sinh ra, neu khong se chiva
+0.131	0.620	0.725	cha co tinh nhan ben ngoai. Trong xa hoi hien dai, cing co the chi ve
+0.133	0.598	0.253	me co hai lan hon nhan.
+0.209	0.555	0.148	（7） Thien Phi
+0.209	0.531	0.647	Thien Phi thu cung phu mau, thong thuong deu chi vE tinh
+0.131	0.507	0.725	cam cha con hoa hgp. cung chu ve lic be co day du cha me. Nhung
+0.131	0.485	0.723	neu Thien Phi co Kinh Duong dong cung, thi chi ve cha con y kien
+0.131	0.463	0.088	bat hoa.
+0.209	0.440	0.647	Thien Phi thi cung phu mau ua gip cac sao cat, deu chi vE
+0.131	0.417	0.723	dugc huong phic am cia cha me. Nhumg neu Loc T6n d6ng do thi
+0.131	0.396	0.721	chi vE cha me ua nam quyEn tai chinh, tudi gia rai cing khong chju
+0.131	0.372	0.723	giao lai cho menh tao. Neu thay d cung huynh de co cac sao thi phi
+0.131	0.350	0.721	tranh chap, thi chi ve cha me co thien kien, quyen se giao cho anh
+0.131	0.329	0.224	chi em cia menh tao.
+0.207	0.307	0.647	Thien Phi d cung phu mau, co Kinh Duong, Da La, Hba
+0.131	0.284	0.725	Tinh, Linh Tinh, Dia Khong, Dia Kiep, Thien Hinh hpi chieu, chi vE
+0.131	0.261	0.723	cha me bi"hinh thurong"， lam con nubi hay lam con thira hy cia bac
+0.131	0.238	0.216	hay chi, nen o rieng
+0.205	0.196	0.136	（8） Thai Am
+0.207	0.172	0.645	Thai Am thi cung phu mau, nhap mieu, co sao cat hoi hop.
+0.131	0.150	0.665	chi ve cha me day di, khong co hinh khac, t6n thuong, hoa hai.
+0.131	0.105	0.232	KHAM THIEN GIAM BI CAP
+0.799	0.098	0.047	39

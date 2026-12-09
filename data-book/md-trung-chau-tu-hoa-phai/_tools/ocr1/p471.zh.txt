@@ -1,0 +1,32 @@
+0.216	0.920	0.576	Hoa Loc gap can cung phi h6a khitin Litm Trinh lai tur Hoa Loc.，
+0.216	0.897	0.580	thong thuong y tuong la: Trong cufc doi, nam nay qua nam no se
+0.212	0.875	0.584	tieu hao din Iuc tac dong cia Hoa Loc. Xin air vl du dE thuyet minh，
+0.216	0.853	0.580	Liem Trinh Hoa Loc, Pha Quan Hba Quyin, can cung khitin Pha
+0.216	0.830	0.580	Quan lai tu Hoa Loc, o day lai khong lo co tinh trang "triet tieu"，ma
+0.216	0.808	0.580	la se phat durong quang dai gia van tir di san duoc thira ke, nho kinh
+0.216	0.787	0.268	doanh khaim kha ma tang them.
+0.264	0.762	0.532	Liic sao Hoa LGc Inim sinhl gip can cung khien n6 lai tu Hoa
+0.216	0.742	0.580	Quytn, y tuong cia no se khac voi trurimg hop Hoa Quyin intm
+0.212	0.718	0.580	sinhl gip can cung khitn no Iai tu Hba Loe. Nhung hien tuong niy
+0.212	0.698	0.580	Iic xiy ra o "nga cung" thi cing luan gihi khdc voi truing hop xay
+0.212	0.675	0.580	ra d "tha cung". Vitur hoa co co che cia no, tu h6a la phin img tac
+0.216	0.653	0.580	dong cin ti hoa Inam sinh］， holc Ia phin img tc dong cia tir hoa
+0.212	0.632	0.468	［dgi vin］. Tro lai vi dy d tren, neu cung ditn trach thily：
+0.271	0.608	0.264	（1） Hon Quyien Iai tu H6a Loc：
+0.271	0.585	0.520	• Hien tuong tr hoa Inim sinh］ vh tur hoa xdy ra d "ngi
+0.212	0.563	0.584	cung"， te dung cia Hoa Quytn quay Jai giao cho Hoa LAc, tire ta lic
+0.212	0.542	0.584	n6 luc kinh doanh oe sdng Iap ra mot su nghiep moi tot dep. Ngoal
+0.212	0.518	0.584	ra, Hon Quyin co cong dung bdo ve Hoa Loe khong bi Hoa Ki lam
+0.216	0.498	0.580	thay ddi tinh chit, va con co ning luc bltin thinh thuc te, cho nen day
+0.216	0.475	0.554	i y tuong: menh tgo chi can "gleo trbng" thi se co "thu hoach J0m"
+0.268	0.452	0.528	• Vi bith dong thay ddi xay ra d "ngi cung". nen khong the wi
+0.212	0.428	0.584	tur hoa mi thanh qua chay ra ngohi, vi viy menh tgo se co con chfu
+0.212	0.408	0.387	lam ve vang, cho khong phal "pha gla chi tor.
+0.264	0.385	0.528	• Cing co y tugng bit dong sin ting gis, tic ting them tal
+0.212	0.363	0.045	pha！
+0.271	0.318	0.260	（2） Hba Loc lai tu Hoa Quyen：
+0.271	0.297	0.524	• Menh tao Ih nguoi hoin thinh duoc tam nguyen, co the
+0.212	0.273	0.584	thuc hifen durge udc mo tur mua bat ding san hoie tfu dumg nhi cira.
+0.279	0.185	0.498	• Vi hifn tuong nay xay ra d "nga cung". la cung ditin trac
+0.227	0.165	0.532	vo nen do caing ia thanh qua cua menh tao do ban than da na lus
+0.494	0.098	0.301	TRING CHAU TE VI DAU SO-TO HOA PHAI

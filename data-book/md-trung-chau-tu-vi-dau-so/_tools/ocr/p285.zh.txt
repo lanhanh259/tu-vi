@@ -1,0 +1,39 @@
+0.211	0.938	0.097	（1） Tir Vi
+0.211	0.915	0.643	Tt Vi thi cung tai bach, trong tinh hinh thong thuromg. chi ve
+0.136	0.892	0.084	giau co.
+0.213	0.871	0.641	Hoi chieu Pha Quan, chu ve can phai trai qua song gid, trac
+0.136	0.850	0.719	tro roi mdi dugc tien cua, nhung sau khi co duoc tien cia van gip
+0.136	0.826	0.717	sbng gid, trac tro. Hoi sat tinh thi nen de phong sau khi duoc tien cua
+0.136	0.803	0.228	se bi pha tan, that bai.
+0.211	0.781	0.643	Tinh hinh hoanh phat, phat len mot cach nhanh chong la Tir
+0.136	0.759	0.719	Vi co That Sat hoi chieu, con co cac sao cat hoi hop, rat wa gap Ta
+0.136	0.736	0.657	Phu, Hiru Bat, chi vE nguon tien tai den tir nhieu phuong dien.
+0.209	0.714	0.645	Mot tinh hinh khac la, Ti Vi co Kinh Duong hoic Da La hoi
+0.133	0.693	0.721	chieu; Tur Vi co Hoa Tinh hoac Linh Tinh hoi chieu. Nhat la luc Ti Vi
+0.133	0.670	0.719	hoac Hoa Tinh, Linh Tinh, Kinh Duong. Da La nhap mieu, cang chi
+0.133	0.647	0.721	VE hoanh phat, chi so khong duroc lau. Nhumg neu gip them cac sao
+0.133	0.626	0.721	hinh, ki, Dia Khong, Dia Kiep, thi di co hoanh phat cung e rang se
+0.133	0.602	0.304	pha tan roi ngheo kh6 tra lai.
+0.207	0.580	0.647	Ti Vi thi cung tai bach, khong wa Dia Khong. Dia Kiep, Dai
+0.133	0.558	0.723	Hao dong cu hoac hpi chieu, chii ve bi ngudi ta hiep dap, chen ep.
+0.133	0.536	0.723	boc lot khien hao ton, pha tan. Di co cac sao cat dong thoi hoi chieu，
+0.131	0.513	0.554	ciing chi vE tien den roi tien di, khong tich luy durgc.
+0.207	0.491	0.647	Tir Vi ua dong do hoac hoi chieu voi Loc Ton hoac Hba Loc, chi
+0.131	0.468	0.674	vE co the tich liy tien cua, cing chi vE co so truong quan li tai chinh.
+0.205	0.447	0.651	"Tir Vi, Thien Phu"， chi vE tien bac dbi dao, mot ddi giau co，
+0.133	0.424	0.669	nhumg gioi tich liy tien bac chua chac da gibi van dung tien bac.
+0.205	0.402	0.222	"Tir Vi, Tham Lang”
+0.417	0.401	0.435	"， nen ding tai nghe cia ban than de cau
+0.131	0.378	0.723	tai, khong gip cac sao sat, ki thi chi ve trai qua gian nan nhung co
+0.131	0.358	0.721	the giau co. Gap Hoa Tinh, Linh Tinh, vi co Tir Vi khac che strc manh
+0.131	0.335	0.723	cia Hba Tinh, Linh Tinh, nen khong bing"Hoa Tham cach”， "Linh
+0.133	0.312	0.435	Tham cach"， co the phat len nhanh chong.
+0.207	0.291	0.240	"Tir Vi, Thien Tuong"
+0.439	0.289	0.413	'，neu cung menh la That Sat cua cach
+0.133	0.267	0.719	cuc "Hing ti kifn nguyan'， khong gip cac sao ac, sao sat, thi tien
+0.133	0.246	0.721	cia doi dao. Neu gp sao ac, sao sat, thi tien cia co thanh turu cling bi
+0.133	0.222	0.721	pha. Can phai xem ki cung tai bach cia timng dai han ma dinh.
+0.133	0.201	0.719	Nhumg trong doi at se co ngu6n tien tai bat ngo, nhd vay ma phat len
+0.133	0.179	0.142	nhanh chong.
+0.133	0.130	0.039	288
+0.470	0.132	0.384	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI

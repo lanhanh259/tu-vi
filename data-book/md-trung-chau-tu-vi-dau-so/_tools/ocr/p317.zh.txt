@@ -1,0 +1,37 @@
+0.211	0.936	0.165	（5） ThiEn D6ng
+0.211	0.914	0.641	Thien Ding o cung thien di, chi ve dong tinh deu duoc. NEu
+0.136	0.892	0.719	gap "Loc Ma giao tri" d cung thien di, chi vE d tha huong co the tro
+0.136	0.869	0.561	nen giau co. Neu khong cing chi ve di xa duroc phic.
+0.211	0.847	0.645	Nhumg neu Thien Dong lac ham co Kinh Duang, Da La hoi
+0.133	0.825	0.721	chieu, thi d ben ngoai phain nhieu bi roi bori va tai hoa. Neu co Hoa
+0.136	0.802	0.719	Tinh, Linh Tinh va Thien Hinh hoi chieu, thi o ben ngoai co tranh
+0.133	0.781	0.723	chap, dau da. Neu co Dia Khong, Dia Kiep hoi chieu, chi ve mat mat
+0.133	0.757	0.721	tien bac, tai vat trong chuyen di xa,hoac vi chuyen pha tan hao tai
+0.133	0.735	0.292	ma phai o lai noi dat khach.
+0.209	0.714	0.645	Neu Thien Dong nhap mieu, gip ti sat tinh, Dia Khong, Dia
+0.133	0.691	0.331	Kiep, van chi ve khong yen on.
+0.205	0.670	0.649	"Thien Dong, Thai Am" dong do, chi ve vien du tring
+0.133	0.648	0.719	duong, di xa trd nen giau co, nhung khd tranh bon ba vat va. Neu
+0.133	0.625	0.396	Thai Am lac ham, thi chi vE gian kh6.
+0.205	0.602	0.649	"Thien Dong, Cu Mon" dong do, rat ua co LGc Ton, Hoa Loc，
+0.133	0.581	0.721	Hba Quyen ding cung. chi vE vien du tring duong, tay trang sang
+0.131	0.557	0.715	lap su nghiep, nhumng cing gAp nhieu bubn phidn, dieu tieng thi phi.
+0.205	0.536	0.649	"Thien D6ng, Thien Luong" d6ng d6, chi ve di xa phat trien 6n
+0.133	0.512	0.719	dinh. Neu gap Ta Phu, Hiru Bat, Thien Khoi, Thien Viet, Van Xuong
+0.133	0.491	0.721	Vin Khic, phan nhieu duoc tro lurc, diu dht, gitp do. Nhurmng neu Thien
+0.133	0.468	0.721	Dong Hoa Ki thi gap nhiau dieu tieng, sur tinh roi bori, khong durgc yin
+0.131	0.445	0.540	6n: gap sat tinh, chi vE bi tieu nhan am muru xam hai.
+0.205	0.402	0.158	（6） Liem Trinh
+0.207	0.378	0.649	Liem Trinh d cung thien di, khong nen luru luyen noi sinh ra，
+0.133	0.357	0.721	ma nen di xa, o tha hurong: wa dugc cac sao cat hpi chieu; rat ngai
+0.133	0.335	0.368	Hoa Ki, ke den la ngai gep sat tinh.
+0.209	0.312	0.645	Liem Trinh la sao dao hoa thir, vi vay neu Liem Trinh Hoa Ki，
+0.133	0.291	0.719	chi vEd ben ngoai vi tiru sac ma chu6e hoa. Gip them sat tinh, Thien
+0.133	0.267	0.721	Hinh, Dai Hao d tam phuong tir chinh, na khong co cat tinh hoa
+0.133	0.245	0.721	giai, thi chi ve chet d tha huong. Neu cac sao sat, hinh ma nhe, co
+0.133	0.224	0.721	sao cat nang do, nhung gAp Thien Nguyet, thi chi vE nhiem benh d
+0.133	0.201	0.119	tha hurong.
+0.209	0.179	0.645	Liem Trinh rat ua gip Tir Vi, Thien Tuog. co the hoa giai
+0.136	0.157	0.713	tinh hung cia no, ma con chi vE d que ngubi dugc quy nhan tro luc.
+0.136	0.110	0.035	320
+0.472	0.115	0.382	TRUNG CHALITI VI DAUSO -TAM HOP PHAI

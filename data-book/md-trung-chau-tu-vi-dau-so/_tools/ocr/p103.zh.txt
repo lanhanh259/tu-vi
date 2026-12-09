@@ -1,0 +1,34 @@
+0.136	0.935	0.715	c8 nhan noi nhur vay. Nhumg can chi y. luan doan nay thuc ra ca
+0.137	0.912	0.705	khai quat, chi la khuynh hubng ca ban, khong tha lay lam dinh luin
+0.213	0.865	0.140	Nguyin van：
+0.214	0.844	0.203	俊雅文昌，聶幕文曲.
+0.214	0.823	0.386	Tudin nha Van Xuong, Ibi lgc Van Khic.
+0.211	0.799	0.128	Dich nghia：
+0.214	0.779	0.645	Van Xuong thl thanh nhi tuain tu, Van Khic thi quang minh
+0.136	0.756	0.076	Lbi lac.
+0.213	0.733	0.101	Chi gidi：
+0.214	0.713	0.647	Vin Xuong, Vin Khde deu chi vE ngubi co mnkit mndy thanh ti
+0.138	0.690	0.723	nhu tranh, nhumg Van Xuong thi nhan nha thong mirh, Vln NOwdc
+0.138	0.667	0.725	thi lbi lac rong rai. NEu hai sao Van Xuong, Vin Khic hai hop cung
+0.137	0.647	0.725	menh, chi vE ngubi co khubn mat hoi tron, di"chinh dieu" chu va
+0.136	0.623	0.540	Bay 6m vin co the la nguoi co ham dudi tron nhon.
+0.213	0.578	0.138	Nguyen van：
+0.214	0.557	0.300	在庙瓷坐异痣，炎陷必有斑痕，
+0.214	0.534	0.520	Tgi mitiu dinh ainh di chl, that ham （at hin ban ngdn.
+0.213	0.512	0.126	Dich nghia：
+0.214	0.491	0.643	O cung mieu nhat dinh co nbt ruBi la, d cung thht ham ar cs
+0.138	0.468	0.055	theo.
+0.211	0.445	0.101	Chi gisi：
+0.211	0.422	0.643	Vin Xurong, Van Khic chi vE "Loang 18 Lm tiimn"， nhu bon，
+0.135	0.400	0.719	Pd, not rubi, theo, tan nhang. VE dal thE, nhap mieu tuy co "loang i6
+0.135	0.377	0.719	Im timn" nhug khong anh hurdmg den dung mao, neu Lac hhm te
+0.133	0.354	0.703	c tin hai den dung mao, nhug phai gAp chc sao mt, ki moi ding
+0.211	0.312	0.142	Nguyln vhn：
+0.213	0.288	0.229	左補右弼，见温良規機.
+0.209	0.263	0.394	Ta Phu Hiru Bal, kiehn On liomng guy ma.
+0.209	0.244	0.127	Dich nghia：
+0.207	0.217	0.558	Ta Phu, Hinu Bat, thay phong thai 6n hba hien lanh.
+0.207	0.198	0.105	Chi giki：
+0.205	0.171	0.640	Ta Phu, Htiu Bat hei hop cung menh, co tha khien thin ieeh
+0.131	0.149	0.663	cia ngubi ta thanh thanh to.Ta Phy thi don hau hon Hiru Bbt.
+0.133	0.112	0.236	KHAM THIGN CIAM M CAP

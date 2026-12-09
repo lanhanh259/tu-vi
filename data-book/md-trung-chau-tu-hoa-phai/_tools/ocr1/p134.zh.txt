@@ -1,0 +1,31 @@
+0.212	0.920	0.572	Lic muon xem benh tat co nguy den tinh mang hay khong, phai xem
+0.212	0.898	0.572	phoil hop ba cung tat ach, dien trach, huynh de dE tim hieu toin difn.
+0.212	0.878	0.576	Trong d6, bat ci cung nao xuat hitn ditm tuong bitn dong c6 tinh
+0.212	0.855	0.576	hiy diet, thi phai xem H6a Khoa d cung nao, de phan tich tinh hinh
+0.216	0.833	0.167	an nguy cia co the.
+0.271	0.810	0.517	Noi chung Hoa Lic d cung ditn trach la chi ve menh tao la
+0.216	0.788	0.572	ngubi mang kho thoe di dau thai, tir lic moi sinh ra da mang loi tai
+0.212	0.768	0.576	van cho ngubi nha lien tuc miy nim; bat luan cule doi co gap nhieu
+0.212	0.745	0.576	mua gi6 hay khong, rot cubc menh tqo cang sf co nhitu bat dong
+0.212	0.723	0.576	sin, thuoe ting lop giau co; menh tao co tinh cam phong phi doi voi
+0.212	0.702	0.576	gia dinh, vi viy khong loal trir se co rit nhitu "gin dinh™； vi rat thich
+0.216	0.678	0.569	mua sam do bay bifn trong nha, cho nen nha cia menh tqo neu
+0.271	0.612	0.517	Dubi diy xin t6m tat cac g tugng co ban ctia trving hop Hoa
+0.216	0.590	0.353	Loc Inam sinhl o cung dfen trach nhur sau：
+0.268	0.568	0.524	（1） Truong hop cung ditn trach co Hoa Loc, thong thuong
+0.216	0.545	0.572	snu khi menh tqo sinh ra, gia vin bong nhien chuyfin bitn tot len，
+0.212	0.523	0.580	tinh trang cha me va kinh t trong nhia deu duoc naing cao, khien
+0.216	0.502	0.346	menh tgo co hoin canh hoc hanh khd tot.
+0.216	0.415	0.327	voi cach xir li moi vitc deu chlu hai hba.
+0.279	0.392	0.498	（3） Vi Hoa Loc c6 xu the la "nhieu"， do do, thuong thubn
+0.227	0.372	0.550	venh tao se co nhftu bat dong sin, dong thoi trong nha co rit nhiel
+0.216	0.348	0.063	d6 dac.
+0.275	0.323	0.509	（4） Hoa LGc cang chi ve thich xa hoa, vi vay noi cu tri cia
+0.216	0.303	0.569	menh tao thuing thuing duge trang hoang rat hoa 1e, sang trong.
+0.212	0.235	0.576	dien trach cho nen noi menh tao dat ki vong la gia dinh, va menh t00
+0.212	0.215	0.584	cling trong mong ngubi nha doi xir voi nhau hoa hop, hi vong co the
+0.216	0.193	0.156	“'hoa khi sinh tai".
+0.268	0.170	0.524	（6） Lic cung dien trach chi ve gia dinh, cing nen xem xer doi
+0.216	0.150	0.572	cung ciia n6 la cung tir ni. C6 Hoa Loc la chi ve con cai huong va
+0.216	0.105	0.152	KHAM THIEN Bi NGHI
+0.743	0.098	0.037	135

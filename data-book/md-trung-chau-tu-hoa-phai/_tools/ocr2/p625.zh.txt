@@ -1,0 +1,34 @@
+0.310	0.919	0.382	trong nha c6 qui nhieu tien, cha me ruing chifu lim cho con chi hu），
+0.308	0.897	0.385	cang giling nhur vien keo bay ra, ban cing phai dua tay lay no bo vio
+0.308	0.874	0.385	mifng moi an dupc. Nhung di trihi sinh khing c6 mang phat tai ban
+0.308	0.852	0.385	cing khong cin phai than oin, vi khing chimg tai ban da khong 1ao
+0.308	0.830	0.100	ra menh tot khac.
+0.349	0.788	0.195	6.1.12. Ai tich liy duyc tite cia？
+0.346	0.744	0.346	Co mit s6 nguii thuing than vin, di Lam ds 5,6 nim roi ma
+0.308	0.724	0.385	van khong de dinh dupc tien, co mdt s6 nguoi khic Lai lo Ling no
+0.308	0.700	0.385	Lim vifc cia minh gap vin dE ve ti chinh, v.v... tat ch nhang hien
+0.308	0.678	0.331	tuong niy diu dupc bifu thi trong mnfnh ban cia menh too.
+0.346	0.655	0.346	Xem ve nang Iuc kiem ten cin phat tong hop cug tai bach
+0.308	0.635	0.385	va cung quan Iic；： xem vE cich titu xli tifn thi cin oi cung tir nd; com
+0.310	0.614	0.382	xem vE kha nang de dinh tien thi phsi quan sit tSng hop cung difn
+0.308	0.593	0.385	trach vi cung huynh de. Ti hoa va ckc phu tinh o cung tir ni sf co
+0.308	0.569	0.385	cong dung khic voi lic d cic cung khic. Gih thiet Hoa Lic o cung tir
+0.308	0.547	0.385	nGi, xin dirng cho d6 lh chuytn t8t. Vi.co khi ning mfnh tao se mang
+0.308	0.525	0.385	tiEn tieu xai trong chuyfn vui chol tinu sle holc giao du vGt ngudr
+0.308	0.502	0.385	khdc giot. Cho nen neu chc sao o cung tai bach binih thuong, md cung
+0.308	0.481	0.323	Nir nir c6 H6a LAc, nhu viy menh tpo rat kh6 dE dinh tienl
+0.346	0.458	0.346	Trong tG hoa, ngosi trir HGa Khos, Nic Hoa LAc, Hoa Quyin，
+0.308	0.438	0.382	hay Hoa Ki d cung tir nit, dfu khdng c6 loi trong vifc rich Iay tifn.
+0.310	0.414	0.379	Co mot s6 nguoi rat biet kiem ten, chirc vi trong nghe nghitp cing
+0.308	0.392	0.385	cao mnd vin khing dE danh duryc tkin Cung din trach la dai bieu
+0.308	0.372	0.385	cho bat ding sin va "kho tifn'， nfu trong cung khing c6 che sao
+0.308	0.350	0.310	mieu vuong, thil se co viin de trong vife difu tift thu chi.
+0.349	0.328	0.344	Thong thuing ngubi ta cin cir che sao d cung tai bach dE lam
+0.308	0.306	0.385	cin ci cho vifc luin doin vE chuyin "phd taiT: nhit la iic thay Dia
+0.308	0.286	0.385	Kitp, Dia Khong lifn phin se bi cuip tien. Thuc ra, Dia Kitp, Dia
+0.308	0.264	0.385	Khang o cung tai bach khing phii la "cuop tien'， ma la co quan he
+0.308	0.242	0.385	mat thiet voi tinh trang bat lo vE ngutn ten. Con liic hai sao Dia
+0.308	0.221	0.385	Kitp, Dia Khong o cung tir nii, thuing thuing chii ve cach sir ding
+0.308	0.200	0.385	tein boc khing durpe thba ding giding nhu ong nubc bi ro ri, vo tinh
+0.308	0.180	0.069	Lamn hao hut，
+0.346	0.158	0.346	Ban lam viec vat vi. o5 ging het sirc lam tron chic trach de

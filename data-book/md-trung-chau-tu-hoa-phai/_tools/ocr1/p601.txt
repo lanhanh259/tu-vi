@@ -1,0 +1,38 @@
+0.275	0.922	0.517	- Chủ về đảo hoa: Lúc Liêm Trinh Hóa Lộc [năm sinh] tọa |
+0.212	0.898	0.576	cung của đại vận, Liêm Trinh này chủ về đào hoa, không phải chủ vẽ
+0.216	0.877	0.572	địa vị. Nếu Liêm Trinh Hóa Lộc là tự hóa, thì đào hoa này không
+0.216	0.853	0.569	nhiệt tinh lẫm, sẽ chóng chia tay. Ví dụ như người sinh năm Giáp.
+0.216	0.833	0.572	Liêm Trinh Hóa Lộc [năm sinh] ở cung lưu niên hay đọi vận, thì
+0.216	0.810	0.572	trong hạn này sẽ có vận đào hoa, xảy ra vẫn đề tình cảm. (xem hình)
+0.216	0.788	0.030	30)
+0.275	0.765	0.509	- Cnu ve tien bac: Luc Liem Trin Hoa Lọc nam sinh, toa thui
+0.216	0.743	0.572	cung quan lộc của đại vận, cung tải bạch của đại vận, do cung quan
+0.212	0.720	0.576	lộc của lưu niên hay cung tài bạch của lưu niên đêu liên quan đễn
+0.212	0.698	0.576	tiên bạc, có sao chủ về quan lộc và kiếm tiên toa thủ, nên trong hạn
+0.212	0.677	0.193	này sẽ kiếm được tiên.
+0.279	0.633	0.245	Ví dụ Phá Quân Hóa Quyền:
+0.275	0.608	0.513	Chủ về vất vả: Người sinh năm Giáp, đại vận ở cung Sửu, 10
+0.212	0.587	0.316	năm này chủ về vất vả. (xem hình 30)
+0.480	0.542	0.074	D0 TẢIBAC
+0.736	0.542	0.045	THÂN
+0.323	0.533	0.100	"TarA"
+0.223	0.517	0.052	Tham Las
+0.643	0.468	0.063	PHU THÊ
+0.651	0.458	0.078	e kade Kina
+0.420	0.442	0.152	Người sinh năm Giáp
+0.651	0.447	0.045	rit sat
+0.320	0.398	0.037	MÃO
+0.732	0.398	0.048	THAT
+0.216	0.390	0.071	guan to
+0.230	0.328	0.059	IEN TRẠC
+0.316	0.328	0.115	DAN PHÊC DIC
+0.628	0.330	0.056	11 [MENH|
+0.230	0.317	0.052	i chinh thệ
+0.651	0.317	0.059	o rhish dh
+0.364	0.302	0.086	Phi Quản Quyêe
+0.372	0.290	0.045	A VAN
+0.476	0.258	0.048	H. 30
+0.275	0.212	0.513	- Phá Quân Hóa Quyền [năm sinh] tọa cung đại vận, trong|
+0.216	0.190	0.572	đại vận này chủ về vất vả. Lưu niên đến cung đại vận có Phá Quân
+0.216	0.167	0.569	Hóa Quyền [năm sinh] tọa thú, lưu niên này chủ về vất và. (xem
+0.216	0.145	0.074	hình 31)

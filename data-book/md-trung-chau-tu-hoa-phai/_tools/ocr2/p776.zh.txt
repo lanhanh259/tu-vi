@@ -1,0 +1,37 @@
+0.346	0.919	0.349	•Gidi quyet vain de tinh cim khing ging nhur bi cim mao thi
+0.308	0.899	0.387	uding thude; vi se sinh ra thoi quen, va tinh y lai vao nhau; khong
+0.308	0.877	0.385	phai la di tim mot tinh nhin khac rat hieu ro hay dong tinh woi menh
+0.308	0.855	0.385	tao, de lap day sur trong rong. Vi ve mjt tim li, co the tao thanh met
+0.308	0.832	0.385	dang thoi quen xiu, cing bi dap thi cang trong rong, mot khi dal
+0.308	0.811	0.385	“nghien" rGi thi kho chi sira, cho nin ding "bifn phap phing ngira
+0.308	0.788	0.387	air dsu lh phurong phap xir li hay nhit Do la ning cao y thdirc tu
+0.308	0.769	0.387	gihc, gii mot khodng cich an toln doi voi vife quan tim qud nhieu
+0.308	0.747	0.123	doi voi ban khic gidn！
+0.349	0.704	0.344	Cung phu the c6 H6a Quyen hay Hoa Ki, Kinh Duong hay
+0.308	0.684	0.185	Di La, H6a Tinh hay Linh Tink
+0.349	0.660	0.344	Gil thiet trong cung phu the ngoii chinh tinh ra, con c6 hal
+0.308	0.638	0.387	hung tinh, nhu viy mfnh tpo phli dE phing tins khi cia doi tuong
+0.308	0.616	0.385	hon nhin. Sau khi ket hon cich xir su si lic ndng lic lanh: lGic vui vel
+0.305	0.593	0.387	harh phdic thi nong dim mit thom cin ruvu ngons Ic tno mat.
+0.308	0.571	0.385	khing nem chen nean dia hay ding tay ding chain la, khd rdi, neu
+0.308	0.551	0.385	teing cli va tranth chlip iim i giling nhu chi cho thi cing khong co gi
+0.308	0.529	0.097	dang ngac nhitn
+0.346	0.508	0.349	Hung tinh tire lh chc sao Hoa Tinh, Linh Tinh, Kinh Duong va
+0.308	0.487	0.385	Di La, nhung Kinh Duong va Di La king thf ding cung, cho nen
+0.308	0.463	0.385	trong :5 hop tren Ih se se duyin voi mbe trong, s5 Hoa Tinh hay Linh
+0.308	0.441	0.385	Tinh, Kinh Duong hay Di La. Cic sao niy o cung phu the khong c6
+0.308	0.419	0.387	quan he gi voi giiu ngheo, qug tiene mns chi yfu l chi ve ch tinh cia
+0.308	0.397	0.385	nguvoi phci ngiu. Neiu trong cung phu the co sao Hba Quyin hosc
+0.308	0.375	0.385	H6a Ki lai co them mbt sao trong s6 bin hung tinh, nhur vay quan be
+0.308	0.355	0.385	hon nhin se giting nhur tro choi xe quay vong iren khongs trong tinh
+0.308	0.332	0.387	yeu tuyet doi khing c6 cho cho sr lanh lo va im lang, cang khing
+0.308	0.311	0.385	durps qud don difu va v6 vi ma se lh "nbo rhift am T'； nhung kha
+0.308	0.291	0.190	nang hon nhin bi di vi cing caol
+0.346	0.268	0.346	T6 hop cia 14 chinh tinh trong menh bin chi la quy nap so
+0.308	0.247	0.385	b6, neu khong co them chc sao khic va ni hoa nhip vao dE phin bift，
+0.308	0.226	0.385	thi 14 chinh tinh cing chi dE tham khio, d6 chi lh hinh tuong khai
+0.308	0.202	0.385	quat mni chura co linh hoin hay ding tinai cia no. Bit luin la phin Logi
+0.308	0.182	0.385	dE ndm tinh chat chi yeu hay nim bifu bet, deu cin phai can nhbc
+0.308	0.160	0.385	mot cich ti mi anh habng cia chc sao nay din hubmng di cia toin
+0.308	0.114	0.021	776
+0.495	0.120	0.197	TRLNG CHAU TU VI DAUSO-TU HOA PHAI

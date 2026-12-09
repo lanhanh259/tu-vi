@@ -1,0 +1,34 @@
+0.346	0.918	0.349	• Cung vi phu mlu cis cung huynih de lip thsi cuc la cung
+0.308	0.897	0.038	menh：
+0.346	0.874	0.349	Xem cing danh va hpe luc cia anih emny, xem quan he cia anh
+0.308	0.852	0.277	em voi co quan lam vifc, xem cha wo cia anh em
+0.349	0.811	0.187	1.8.3. Cung phu the lip thai cge
+0.346	0.768	0.092	•Cung phu the
+0.346	0.746	0.349	Xem ch tinh, hinh vi, hinh tuyng cia ngubi phoi nghu, tic
+0.305	0.722	0.390	xem vE doi tuvng cia tinb duytn hon nhdn, va duyin phin voi
+0.305	0.704	0.228	nguoi khac gidi va tinh trang hon nhlnc.
+0.346	0.680	0.349	• Cung vi huynh de cia cung phu the lip thai cuc la cung tir
+0.305	0.662	0.023	nOr
+0.346	0.638	0.349	Ding de xem ch tinh, hinh vi va tinh hinh dsi dll cin anh chi
+0.308	0.614	0.387	em chong （hay vol: cing co the xem vE mdi quan hf giia nhing
+0.305	0.594	0.174	nguoi ngang vai voi menh tpo.
+0.346	0.571	0.349	•Cung vi phu the cia cung phu the Lhp thai cuc l cung tas
+0.349	0.530	0.346	Xem tinh hinh doi dai nhau giia vo chong, tinh cim vo
+0.308	0.507	0.385	chong, inh duyin hGu hay bec. Wi cung thi bech la oung vi doi dui，
+0.308	0.485	0.385	bat luan cung menh hay cung phu the phi Hda Ki nhip hobc xung
+0.308	0.465	0.385	cung tai bach, dfu se hinh thanh viin dE d5 dai nhau giia ngwdl, su
+0.305	0.443	0.390	vifc, hay vit. Day goi lh nguyin the "tam tam quy nhat， "nhat ham
+0.308	0.423	0.385	tam, tam d5ng ngir; nghia lh： "1 l cung minh, ngubi phbi nghu
+0.308	0.401	0.387	cia menh tao la cung phu the （"37）， cung vi phu the （"3"） cia nguoi
+0.308	0.379	0.385	phoi ngau la cung tai bach （*5）. cho nen cung thi bach giong nhu
+0.308	0.359	0.385	cung menh （"17） cia minh to Neu cung tihi bech khing dupe nhur li
+0.308	0.337	0.385	tuong, c6 Jic lurc phs hogi cia n6 d5i voi tinh camn hon nhin con 16m
+0.305	0.315	0.387	hon o cung phu the. Diy goi li "vo ching nghbo thi tram su deu
+0.305	0.293	0.387	buon"！ Cho nen cung nay rat ngai bi H6a Ki cia cung menh hay
+0.305	0.271	0.338	cung phu the nhap hoic xung, deu chi ve tnh cim thay doi.
+0.346	0.247	0.344	• Cung vi hi ni cis cung phu the lip thai opc lh cung lit ich：
+0.349	0.229	0.346	La dio hoa cia ngubi phbi nghu, nin co the xem tinh hinh
+0.305	0.207	0.390	giao tE, thi toc cia ngubi phai ngiu; xem duyin vi ngubi khac gioi
+0.308	0.187	0.385	vi tinh trang hop tie diu tu & bin ngosi cia nguii phoi ngiu. NEu
+0.308	0.163	0.385	cung tit ach cia nguyen auc phi Hba Lik nhjp. cung menh cia
+0.495	0.120	0.197	TRLNG CHAL TO VI DAUSO-TO MOA MLI

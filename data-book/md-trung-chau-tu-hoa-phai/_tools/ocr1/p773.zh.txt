@@ -1,0 +1,36 @@
+0.216	0.920	0.572	mot trong cic cung “1"， "5". "g". "10". la tuong mua bat dong sin
+0.216	0.897	0.197	bang hinh thirc tra gop.
+0.275	0.875	0.509	- Cung dien trach khong dupc bi Hba Ki den xung, neu bi
+0.216	0.853	0.572	Hoa Ki den xung, la co tugng mat sin nghiep, bi Ki xung lam "kho
+0.216	0.830	0.141	tien" trong rong.
+0.275	0.808	0.513	- Cung dien trach phi Hoa Ki nhap cung menh, khong dugc
+0.216	0.787	0.569	di xa muru sinh; phi H6a Ki nhip cung thien di thi di xa se tot hom.
+0.216	0.765	0.572	Hanh han din cung ditn trach phi Hoa Ki nhap cung thien di la
+0.215	0.742	0.127	tuong doi nha.
+0.275	0.718	0.513	• Cung ditn trach cia Junu nien phi H6a Ki xung cung quan
+0.216	0.698	0.572	Ioc, phan nhitu la hien tuong that nghiep: hosc lic Iuru nguyet tring
+0.216	0.675	0.364	diep cung quain l6c, la tugng se roi chirc ww.
+0.275	0.635	0.472	10.2.2. Lafn dofn tinh hinh bifn dfng trong sy nghifp
+0.275	0.590	0.513	Nguyen tac lusn dodn tinh hinh bitn dong trong cong vitc
+0.216	0.568	0.446	Lim in nhur thiit nghiep. phd sdn, sfp tifm... nhur sau：
+0.271	0.545	0.517	• Cung mfnh cia dai vin phi H6a Kinhp cung quan Joe cia
+0.216	0.525	0.439	nguyin cuc, lag tuong: khong co bitn dong thay dai.
+0.271	0.500	0.517	• Cung menh cia dai vin phi Hoa Ki xung cung quan Joc cua
+0.216	0.478	0.323	nguyin cuc, l y tuong: mudin thay d6u.
+0.268	0.455	0.520	Cung quan I0c cta dai vin phi Hoa Ki nhap cung menh cia
+0.216	0.435	0.572	nguyin cuc, nhat dinh ot co bithn aong, nhumg la bltin dong nhb; neu
+0.216	0.413	0.572	Cung quan Ioc cia dai vin phi Hba Ki nhap cung thien di cia
+0.212	0.390	0.576	nguyen cuc va xung cung menh cia nguyen cuc la y turgng: se co
+0.216	0.370	0.126	bien dong Iom.
+0.271	0.347	0.517	• Cung quan Ioc cia dai van phi Hoa Ki nhap cung quan Ioc
+0.216	0.323	0.390	stia nguyen cuc, la g tuong: khong thE thay doi.
+0.271	0.302	0.517	• Cung quan Ioc cia dgi van phi H6a Ki xung cung quan loc
+0.216	0.282	0.375	cia nguyen tuc, lag tuong: d& bi that nghiep.
+0.271	0.258	0.517	• Cung quan loe cia dai van phi H6a Ki nhap cung thien di
+0.216	0.237	0.569	cua nguyen cuc hay cung phu the cia nguyen cuc; hoic cung menih
+0.216	0.215	0.569	cia dai van phi Hba Ki ihap cung minh cia nguyen cuc, la y tuong：
+0.216	0.192	0.572	trong 10nim nay sunghiep khong thujn loi; hon nira, lic cung quan
+0.216	0.170	0.569	l0c cia luru nien din cung quan I6c cia dai vin phi Hoa Ki, la y
+0.216	0.148	0.361	tuong: nim do sur nghiep sE xay ra song gi6.
+0.216	0.098	0.033	774
+0.491	0.102	0.294	TRUNG CHAU TU VI BAU SO-TO HOA PIAT

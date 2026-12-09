@@ -1,0 +1,33 @@
+0.349	0.919	0.164	Tir Vi, Thien Phi thi menh：
+0.349	0.899	0.346	• Uu difan: Vimg ving cin thin, thong minh, hitu hoc, co
+0.308	0.877	0.095	nang iuc quan l
+0.346	0.857	0.349	• Khuyet difm: Tinh cach miu thuln, our phu, ua ndm quyEn，
+0.308	0.835	0.087	thich lam ke ca
+0.349	0.798	0.169	Tir Vi, Tham Lang thi minh
+0.346	0.776	0.349	•Uu diem: Da thi da nght, gibi vin dung quan hf giao wt, co
+0.308	0.754	0.182	the boe le uu difm cia bin thin
+0.346	0.732	0.346	• Khuyet difm: Quft cuvong of chip, tham Lam khdng biet
+0.308	0.712	0.131	chin mat cao hon dFu.
+0.349	0.673	0.179	Tir Vi, Thien Tuing thi mtnk
+0.346	0.652	0.346	•Uu difm: Vimg ving ning li urh, cin thin, co nguyen tdc, co
+0.308	0.630	0.095	ning luc quin iE
+0.346	0.608	0.349	• Khuyit difmn: C5 chiip, ua khifu khich. khong bitt quyin
+0.308	0.586	0.290	bitn, xu s khong xemn trong phiuong dien tinh cim
+0.349	0.549	0.151	Tir Vi, That Sat thi mfnh：
+0.346	0.527	0.346	• Uu difm: Cili quyfn bith, co ning luc qudn li, quan hf giao
+0.346	0.481	0.346	• Khuyet diem: Phich ki, thich za oal, chi quan, aoe doin，
+0.308	0.460	0.213	thich hanh ding mit minh, ua ra Iinh
+0.349	0.423	0.174	Thien Co, Thai Am thi mink
+0.346	0.399	0.344	• Uu diemi: Sing su8t, trim tinh, tim tu sEnhi tic tri da muu.
+0.346	0.379	0.346	- Khuyet difm: Tu tu t lot, ura tinh toin so do） hay thay dai.
+0.308	0.354	0.072	nang tim co.
+0.349	0.318	0.172	Thien Co, Cu Mon thi menk：
+0.349	0.296	0.344	• Uu difm: Thong minih, binh tim tinh khi, muu lurgc, c6 sirc
+0.308	0.273	0.172	thuyet phuc, gioi lap ke hogch
+0.346	0.251	0.346	•Khuyet difm: Chi guan, da nghi, ua tinh tokn so do, ngwy
+0.308	0.229	0.233	ke da doan, quan he giao te thieu hia hop.
+0.349	0.192	0.197	Thien Co, Thien Liong thi menh：
+0.349	0.172	0.344	- Uu ditm: Tam dia thifn hrong, os khiu tai, oo nang liyc t6
+0.310	0.148	0.121	chirc va lp kE hopch.
+0.308	0.111	0.023	14
+0.495	0.116	0.197	TRLNG CHU TU VI DAU SO -TC IOA PHLAL

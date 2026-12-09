@@ -1,0 +1,37 @@
+0.310	0.889	0.387	ach cia tir sat Kinh Duong, Di La, Dia Khong Dia Kitp, thjm chi hic
+0.310	0.867	0.387	HGa Ki va That Sat ding cung, sirc anh huing dsi voi That Sht cing
+0.310	0.845	0.385	khong ro ret. Co dieu, Nic That Sit ap che Iuc sit va Hoa Ki la dal
+0.310	0.823	0.385	xuit todn luc, tuy khing t6n hpi stre manh cia That Sht, nhumg vin
+0.310	0.803	0.385	thuoc pha cach, se khithn minh vin cia ngubi c6 That Sat toa menh
+0.310	0.779	0.385	caing bith dong kich lift hom. Cho nin truimg hop sip sit tinh
+0.310	0.759	0.387	thuing thuing phai trai qua gian nan gip bpi moil co thinh tu. That/
+0.310	0.739	0.385	SAt nhip cung mnh ma himn dia, nflu dong cung voi ti sft tinh vil
+0.310	0.715	0.385	Dia Khong, Dia Kitip, thuing thuing Tht Sut se khing di sirc ap
+0.308	0.695	0.387	chei, lam cho menh vin nghich y, khitin mnenh tpo tifu ma y chi phin
+0.310	0.675	0.385	diiu, thm y ngudi lanh, dl din voi ton giio mi di vbo con duing xuit
+0.310	0.652	0.385	Bia. NEu Thit Sut doe toe o ham die ghp Dis Khong, Dia Kip, mal
+0.310	0.631	0.382	khong co hung tinh khkc xung ph&， thuing thurong tinh chit cix
+0.310	0.609	0.382	Khong Kiep se bifu hitn o phuong ditfn tinh cich, tuy van c6 tao tac.
+0.310	0.588	0.385	nhung vE tinh thin thi l ve trdng rong, se co tinh trang "mit nhin
+0.310	0.564	0.385	cao mh tay voi khang tof"， "chi kon bling miing , de tu cho minh co
+0.310	0.544	0.385	thi ma khdng gip thbl, mfnh vin kvong duge nhury. Vi viy. thuing
+0.310	0.520	0.385	thuing That Sit gip "luc hung' . do vin d5 bi xung kich qus manh，
+0.308	0.500	0.387	khong nen tu kinh doanh lim Jn. phin nhifu thich hop nghe ki
+0.310	0.476	0.385	thust hay chuytn mon nbo do, holc tro gidp nguii khkc khai sing
+0.310	0.455	0.118	su nghitp la tot nhat.
+0.351	0.433	0.344	That Sat con chi vE "sit phat tifu dieu'，vi vay gai gbc, mao
+0.308	0.409	0.387	hifm, cufe doi thinh bai thing trim voi biin d6 rat Iin： "lurc xung
+0.310	0.387	0.385	kich”， "sdng gi6 hung hifm"， "bith ding Iin' va "nan tai" deu trd
+0.310	0.365	0.382	thanh tir hinh dung tinh chat cua That Sat. Do no co xung huc kha
+0.310	0.343	0.382	Ion, cho nen co the thay doi tinh the thinh cuc difn mot; xung kich，
+0.310	0.322	0.385	qua doin, tich ops, mau le, kitn quyet, manh me lh so truing 4ic
+0.310	0.301	0.385	biet cia That Sit; nhumg khuytt diem cia no la thittu nhin nai, thitu
+0.310	0.278	0.385	ben bi. Vi thufc loai “sao ding'. cho nin khd de xiy ra tai kiep
+0.310	0.254	0.382	"huyet quang"， nhat la That Sat co th sit tinh Kinh Duong, Di La，
+0.310	0.234	0.382	Hba Tinh, Linh Tinh ding cung, la cach oyc xung pha; nfu ching tpa
+0.310	0.214	0.385	thi cung minh, thuing thuing co nhitu co hfi ghp tai hitmn bat ngo
+0.310	0.189	0.092	hon nguoi khhc.
+0.351	0.168	0.341	That Sat Ia logi sao chi vE co doc, Ii tri; tuy kho nhoc, vat va，
+0.310	0.146	0.382	nhung co tha hanh tuu: ngubi co no toa minh Hic nh6 thuing vi anh
+0.310	0.126	0.382	hubng cia hoin canh ma phai nim trai mii vi ding cay. cho nen co
+0.310	0.084	0.077	THIEN COLUAN

@@ -1,0 +1,38 @@
+0.216	0.920	0.572	Mã Ki, đương nhiên cũng có Tiến Mã Lộc hay Thoái Mã Lộc, còn lại
+0.216	0.900	0.398	Quyền và Khoa cũng phòng theo đây mà suy ra.
+0.275	0.857	0.145	(1) Tiến Mã Lộc:
+0.275	0.833	0.513	Giá thiết thái cực điểm là cung mệnh, nếu cung mệnh phi
+0.216	0.810	0.572	Hóa Lộc đi nghịch hai cung đến cung phu thẻ, lại trùng hợp cung
+0.216	0.790	0.569	phu thê xuất hiện tự Hóa Lộc, như vậy động thái phi Hóa Lộc này lại
+0.216	0.767	0.572	phải đi nghịch thêm hai cung đến cung tài bạch. Vì tiến tới phía
+0.212	0.743	0.312	trước, nên được gọi là "Tiến Mã Lộc".
+0.275	0.703	0.152	(2) Thoái Mã Lộc:
+0.275	0.682	0.509	Một tình huống khác, cũng lấy cung mệnh làm thái cực điểm.
+0.216	0.660	0.569	Lúc cung mệnh phi Hóa Lộc đi thuận hai cung đến cung phúc đức,
+0.216	0.635	0.572	lại trùng hợp cung phúc đức xuất hiện tự Hóa Lộc, động thái phi
+0.216	0.613	0.572	Hóa Lộc này phải đi nghịch hai cung, lùi vẽ cung mệnh. Vì là lùi lại.
+0.216	0.593	0.301	cho nên được gọi là "Thoái Mã Lộc".
+0.275	0.550	0.134	(3) Tiến Mã Kị:
+0.275	0.525	0.513	Nếu cung phúc đức ở Giáp Dân, can Giáp khiến Thái Dương
+0.216	0.503	0.572	Hóa Kị ở cung mệnh, mà cung mệnh là Giáp Tỉ nên Thái Dương lại
+0.216	0.480	0.572	tự Hóa Kị, Hóa Kị này phải đi theo chiêu nghịch hai ô đến cung phu
+0.216	0.458	0.506	thê (Dăn +> Tỉ => Tuất), đây gọi là Tiến Mã Kị. (Xem hình 14)
+0.335	0.415	0.074	THIENS
+0.465	0.418	0.097	NOO TẠT ÁCH
+0.230	0.350	0.045	HAN LO
+0.320	0.352	0.033	mIN
+0.357	0.350	0.093	Bms Tim Ta
+0.743	0.352	0.037	DAU
+0.359	0.337	0.363	Con ig n PN Ki(o Ki / up Tha Dam (e- Ki) Vatas ea
+0.409	0.312	0.212	pi Tị nự Ilio Ki =* Ki choyên phi Ka (f)
+0.379	0.300	0.164	• Thiển Đòng tử Kit e cun Quy H
+0.219	0.283	0.138	DIÊN TRICIE ATMÃO
+0.651	0.282	0.126	HU THE NHAM TUAT
+0.219	0.268	0.033	Te 11
+0.219	0.207	0.201	PHÉC DỘC GIÁP DAN PHỤ MÁT
+0.591	0.205	0.119	GIÁP TÍ HUANH DẸ
+0.755	0.205	0.026	HOI
+0.647	0.183	0.052	Ph quin
+0.480	0.135	0.041	H.14
+0.216	0.098	0.033	314
+0.491	0.102	0.294	TRUNG CHÂU TỪ VỊ ĐẢU SỐ - TỪ HÓA PHÁI

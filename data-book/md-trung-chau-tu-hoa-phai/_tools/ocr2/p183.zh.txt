@@ -1,0 +1,38 @@
+0.308	0.921	0.387	tinh cam theo kifu ten tritn din din thanh iu dhi, co tinih cam theo
+0.308	0.901	0.390	kieu chin thanh va sau sic v.v... doi tuong dio hoa cing co the
+0.308	0.879	0.238	phin logi thanh da ket hon, chua ket hin_
+0.349	0.857	0.346	Trong Tir ViDau S5 Ti H6a phail, cung chi yeiu ding de luin
+0.310	0.835	0.385	doin ve dao hoa la cung tir nir. NEu lha dio hoa sau khi ket hin thi
+0.308	0.813	0.387	xem thim cung dien trach. Dio hoa doi voi nguo chua ket hon la co
+0.308	0.791	0.387	co hoi ket giao voi ban khic gidi, cin ngubi da ket hon ia c6 co hoil
+0.308	0.769	0.387	8ip go tinh caim o ben ngoii. Vi viy trube khi ket hon va sau khi kat
+0.308	0.749	0.387	hon. j nghia cin dio hos se khbe nhau; ding cung difn trach dE luin
+0.308	0.727	0.272	dodn lh vi tinh trang hin nhin co thf se thay dai.
+0.349	0.704	0.346	Cung tir no la cung vi ding de luin doln doi sing tinh duc
+0.308	0.684	0.387	cua minh tao; chc viin dE lien quan dlin doi sing tinh duc nhu manh，
+0.308	0.660	0.387	yiu, mirc d6 phirc tap, mic do nhu ciu, v.v... deu co the cin cir vao
+0.308	0.638	0.387	che sao va tir hda trong cung dE gili dodn. Nhur ds thubt, chi khi ndo
+0.308	0.616	0.387	t hoa ［4ol vin） nhip vio cung co ti hoa （nlm sinh） moi phai vin
+0.308	0.594	0.387	dung nguyen tae "phi hoe vi ty hoa". Lay cung sir ni Lim vi du. neu
+0.308	0.571	0.387	khong co t hoa ［dgi vin） phi nhdp thi se khdng thdic diy can cung
+0.308	0.549	0.387	phi tr hoa de dip img, difu niy cing ging nhur ai cing c6 tha
+0.310	0.529	0.382	'pham t0idho hoa, nhung nfu bin thin khong co duc clu, turt
+0.305	0.507	0.390	khong co doi tupnig cing kiing co sr dln du dih tir bin ngokil, thil
+0.308	0.483	0.387	Lim sao c6 duoe quan he dio hoa. Cho nin liy cung tie nir dE luin
+0.308	0.461	0.387	doin dao hoa phai co rat nhifu difu kien tien quyet, ngoii vifc can
+0.308	0.439	0.385	cu vho cac sao o cung menh cua nguyen cuc va cac sao o cung phu/
+0.308	0.421	0.385	the, chic sao va tir hoa cia can cung tir nir lh cin cir dE xic dinh su
+0.305	0.396	0.390	kifn dio hoa co thuc su xly ra hay khong. Chc ban deu bitt, co rat
+0.308	0.374	0.387	nhieu nhiin t6 tao thinh su kiin dio hoa, cic ching loai va kich tinh
+0.305	0.352	0.390	cia dho hos cing rit nhifu, khong thE Let ke het durpc. Cho nen tat
+0.305	0.328	0.387	nhitn cing co nhieu phuong phip gibi dodn vE dho hoa. Trong do
+0.305	0.308	0.390	phuomg phap dom gihn nhit ll ing dung Ii lufn tt hba, phi hoa sh tur
+0.305	0.286	0.205	hoa Xin iuu y mot s dimn nbu sau：
+0.344	0.266	0.351	• Can cung tir nir khith H6a Lic nhip cung thien di, lGc cung
+0.305	0.246	0.387	thien di ty Hoa Lic, chi vE minin tao ci vin dio hoa rat inanh, boi vi
+0.305	0.224	0.387	minh tao se ginh trich nhifm dio hoa, cho nen su kifn dio hoa niy
+0.305	0.200	0.074	itgip racroi
+0.344	0.180	0.351	• Can cung tir nir khithn H6a Lic nhip cung thien di, hic cung
+0.305	0.158	0.387	thien di tur Hoa, Ki, ha chi ve vin gugy nhan o ben ngoai khong dups
+0.305	0.116	0.077	THIEN CO LNAN
+0.667	0.109	0.023	183

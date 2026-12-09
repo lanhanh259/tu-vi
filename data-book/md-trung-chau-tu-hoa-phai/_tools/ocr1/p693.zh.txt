@@ -1,0 +1,38 @@
+0.212	0.920	0.576	nguoi co vui ve, hanh phuc nay khong: Co thoa man voi thanh tuu
+0.216	0.897	0.572	cia ban than hay khong? Lic bi xung kich, thanh qua aia sur n6 Iyc
+0.212	0.877	0.580	c tieu tan thanh may khoi hay khong? Ban than c6 dugc hubng thu
+0.216	0.855	0.390	day du thanh qua no luc cia minh hay khong？
+0.275	0.833	0.517	Chi lay cung co Hoa Loc, Hoa Ki ［nam sinh］ de thuyet
+0.216	0.810	0.576	minh. Gia thiet cung menh co sao Hoa Ki, cung phu the cd sao
+0.216	0.787	0.576	Hoa Loc la nhom A; cung menh co sao Hoa Loc, cung Phu the
+0.216	0.765	0.572	co sao Hoa Ki la nhom B, nhung cac sao d cung minh va cung
+0.216	0.745	0.576	phu the cia hai nhom A va B deu giong nhau, viy chc ban si
+0.216	0.720	0.576	luan giai tinh hinh hon nhan cua ho the nao？！ Giong nhau
+0.216	0.700	0.572	chang? Ro rang van the tien thien cia hai nguoi se khac nhau，
+0.216	0.677	0.572	ngoal ra, cudc s6ng hon nhan cia nhom A, doi voi menh tgo ma
+0.216	0.655	0.572	noi se vi hon nhan ma tra gis mpi thi, ae cube sdng hon nhan
+0.216	0.633	0.572	duroc em im ho se nudt gibn nin nhin, nhung cubi cang vin la li
+0.216	0.610	0.572	hon; con nhom B thi menh tao tuy la nguoi da tinh, day cam
+0.216	0.587	0.572	tinh, nhung loi kho gip dugc doi tugng de phoi doi, truoc khi
+0.216	0.565	0.572	ket hon se thay kho khan tring tring, gop nhiteu tro luc, sau khi
+0.216	0.545	0.572	kit hon con co thf vi ngubi phoi nglu mh om ning ngd vuc，
+0.216	0.520	0.572	truoe sau khong cach nio buong bo. Canh ng6 gip phai trong
+0.216	0.497	0.572	tinh truong cia hai nhom hoin toan khac nhau, tuy ket luin
+0.216	0.475	0.572	dieu Ja hor nhan bit hanh, nhung thuc ra, lich trinh tam 10 cla
+0.216	0.453	0.223	ho hodn toan Khdc nhau！
+0.271	0.430	0.517	Lai vi du, vio mor dgi vin nao do, can cung dai vin
+0.216	0.408	0.572	khitn Hoa Ki o cung phu miu cta dia bin, con Hoa Khoa 6
+0.216	0.387	0.572	cung quan I0c cia dia bin, gis dinh nguoi nay la nhom C; con
+0.216	0.365	0.572	nguoi khde thi can cung dai vin khitn Hoa Ki b cung phu miu
+0.216	0.345	0.572	ciaidia ban, H6a Khoa d cung tai bach cia dia ban, gia dinh
+0.216	0.320	0.572	nguroi nay la nhom D. Gia thiet cac sao o dia ban cua hai ngubi
+0.216	0.298	0.572	deu gi6ng nhau, chi khac ti hoa, nhur vay trong dai vin hay
+0.216	0.278	0.572	ngtrbi nhom C se d& sinh benh nhung khong den nbi nghiem
+0.216	0.253	0.572	trongi di benh ning cang chong khoi; nhung nguoi nhom D thi
+0.216	0.232	0.572	khong dugc lac quan cho lam, cothE 1am trong benh! Lic nay wi
+0.216	0.208	0.572	tri cia sao Hoa Khoa dong vai tro then chot trong chuyen co
+0.216	0.188	0.572	nguy ich hay khong. Din day c6 le chc ban da biet nguyen nhin
+0.216	0.167	0.572	tai sao ngubi thuoc nhom C va nhom D du c6 16 hop sao ding
+0.216	0.145	0.297	dang vin co vin trinh khac nhau.
+0.216	0.095	0.033	694
+0.491	0.102	0.294	TRLING CHAUTI VIDAUSO-TU HOA PHAI

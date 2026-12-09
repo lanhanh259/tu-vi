@@ -1,0 +1,52 @@
+0.209	0.937	0.121	- Chú giái:
+0.214	0.918	0.626	Gặp sao lộc mới đúng: gặp các sao sát, kị thì như chu gài nêa
+0.209	0.867	0.164	- Nguyên van:
+0.214	0.850	0.376	/*TAMA* SARMARN
+0.214	0.823	0.637	Cơ Lương Tham Nguyệt Đông Ca hội, mô dạ kinh thương vở nhân thay,
+0.211	0.799	0.148	- Dịch nghĩa:
+0.214	0.778	0.643	Thiên Ca, Thiên Lương, Tham Lang, Thái Ẩm, Thiên Dông •a
+0.135	0.754	0.527	gặp nhau, chủ về ngày đêm làm ăn không ngủ.
+0.211	0.729	0.123	- Chú giải:
+0.216	0.706	0.641	Hể Thiên Co, Thiên Lương, Tham Lang, hay Thái Ảm ba
+0.136	0.684	0.690	mệnh, đến cung hạn "Thiên Đồng, Thiên Cơ" thì như thuyết này
+0.146	0.633	0.062	AT ACH
+0.291	0.636	0.122	TI TÀI BẠCH
+0.470	0.636	0.039	NGO
+0.521	0.637	0.060	TỪ NỮ
+0.715	0.637	0.066	PHU THẺ
+0.146	0.623	0.090	Thita Pld Aird
+0.331	0.624	0.160	Thidn Ding Nam (Loc)
+0.521	0.624	0.101	Ve Khóc mah
+0.723	0.621	0.084	Tel Duwng odd
+0.329	0.611	0.094	Thái Ảm Aàn
+0.522	0.610	0.119	Tham Lang anh
+0.721	0.610	0.066	Cop Mille on
+0.326	0.597	0.089	Kinh Duong
+0.133	0.539	0.082	THIÊN DI
+0.275	0.535	0.415	THIN Sinh giờ Tỉ, ngày 22, tháng 9, nâm Bình TI
+0.715	0.537	0.074	HUYNH DE
+0.133	0.525	0.047	De La
+0.715	0.524	0.099	Toile Tong the
+0.133	0.512	0.072	Vin Khóc
+0.136	0.499	0.064	Long Tri
+0.390	0.452	0.255	Chú về có nghì giải tày thân
+0.136	0.443	0.086	GIAO HỮU
+0.275	0.441	0.045	MÃO
+0.136	0.428	0.117	Lifm Triak akdn
+0.710	0.428	0.123	Thie Ce anh Cole
+0.135	0.416	0.117	Mut Quân Hương
+0.713	0.414	0.105	Thee Lang -
+0.713	0.400	0.055	Lash Tesl
+0.710	0.388	0.099	Vin soong i Khee
+0.713	0.374	0.057	Thale Ta
+0.713	0.361	0.068	Planeg Can
+0.137	0.344	0.085	SỰ NGHIỆP
+0.277	0.343	0.156	DÂN ĐIÊN TRẠCH
+0.470	0.342	0.142	SƯU PHÚC BỨC
+0.676	0.339	0.107	my nade:
+0.717	0.318	0.068	Thán see cam
+0.472	0.237	0.083	H. 162
+0.203	0.198	0.171	- Nguyên văn:
+0.209	0.174	0.301	MERRA ***CMA.
+0.209	0.149	0.539	Co Lương đông Thàn Tuớt, tất hữnu cao nghệ tùy thấm
+0.133	0.078	0.240	QUẦM THIÊN CIẢM BÍ CÁP

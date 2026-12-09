@@ -1,0 +1,35 @@
+0.308	0.919	0.385	lực đến cung hạn lưu niên có Hóa Kị phí nhập là dùng. Nếu Hóa Ki
+0.308	0.899	0.385	ở sau Hóa Khoa, thì vận hạn học lực chi đến cung hạn Hóa Khoa.
+0.310	0.877	0.382	nhưng sẽ tiếp tục đi tu học hay tự học thêm đến cung hạn có Hóa Kị
+0.308	0.854	0.056	phi nhập.
+0.349	0.833	0.346	Cung có Hóa Khoa (năm sinh), can cung phí Hóa Kị đến cung
+0.308	0.811	0.385	A và xung cung B, lúc lưu niên đến cung A hay cung B, thì việc học
+0.310	0.790	0.208	hành dừng lại hoặc là năm tốt nghiệp.
+0.349	0.768	0.344	Do can Tân khiến Văn Xương Hóa Kị, cho nên lúc lưu niên
+0.308	0.747	0.387	đến cung có Hóa Kị (của can Tân) nhập cung, thì cung này là hạn tốt
+0.308	0.724	0.123	nghiệp hoặc nghi học.
+0.349	0.705	0.344	Nếu can Tân của cung phụ mẫu khiến Văn Xương Hóa Kị ở
+0.308	0.680	0.385	cung điên trạch, người nảy không phải là không có học, mà là lười
+0.308	0.662	0.057	học hành.
+0.348	0.641	0.347	Nứu can Tân của cuộg phụ mho khiến Văn Xương Hóa Kị ở ở
+0.308	0.616	0.385	cung phu thể và xung cung quan lộc, là vì nhân tố gia cảnh hoặc
+0.308	0.596	0.385	không có hoàn cảnh học tập làm ảnh hưởng đến vận học hành, hoặc
+0.308	0.571	0.387	khiên không thế tiếp tục việc học (vì Hóa Kị ở cung phu thể xung
+0.308	0.551	0.385	cung quan lộc, xung cung quan lộc là xung cung vị điên trạch của
+0.308	0.529	0.085	cung vẫn thu).
+0.349	0.490	0.297	6.2.4. Trọng điểm của phương pháp xem vận thi cử
+0.349	0.444	0.344	Trên là phương pháp thường thấy dùng để xem về vận học
+0.308	0.426	0.385	lập thi cử trong Tứ Hóa phái. Trong thực tế, nếu chỉ căn cứ các sao ở
+0.308	0.402	0.385	cung mệnh đễ đoán vận thi cử tốê hay xấu, thì chẳng khác nào lên
+0.308	0.379	0.385	cây bắt cá. Dù cung mệnh của lưu niên xuất hiện Hóa Khoa, Văn
+0.308	0.355	0.385	Xương. Văn Khúc, thì cũng chỉ có co hội hoặc hứng thủ học tập, học
+0.308	0.335	0.385	nghẽ, làm tăng thêm trí thức, chó chống liên quan gì nhiều đến vận
+0.308	0.311	0.385	thi cử tốt hay xấu! Nhưng đại đa số các nhà mệnh lí thường lấy cung
+0.308	0.290	0.385	mệnh của lưu niên làm cung luận đoán vận thi cử, đương nhiên tân
+0.308	0.268	0.385	suất đoán sai khá cao. Không thể lấy cung mệnh của lưu niên làm
+0.308	0.247	0.385	chỗ y cứ, thể xem xét cung quan lộc của lưu niên có được không?
+0.308	0.226	0.385	Giữa cung quan lộc của lưu niên và vận thi cử có liên quan về hình
+0.308	0.204	0.385	thái ý thức không? Thực ra, trong việc luận đoán vận thi cử tốt hay
+0.308	0.178	0.359	xấu, cung quan lộc của lưu niên chi đóng vai trò phụ trợ mà thỏi.
+0.349	0.160	0.344	Cung phụ mẫu là cung vị "quang minh", cho nên xem xét từ
+0.667	0.106	0.021	641

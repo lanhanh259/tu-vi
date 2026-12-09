@@ -1,0 +1,37 @@
+0.131	0.935	0.725	khic khong phai la chinh dieu, nhat dinh se xuat hien nhimg bien
+0.131	0.914	0.725	hoa dac thu. Nhur "Thai Duong, Thien Luong" vbin mang tinh chat
+0.131	0.890	0.725	hinh, ki, tai nan, nhumng gap Van Xuong va Loc Ton, lai cau tao thanh
+0.131	0.868	0.725	cach "Duong Luong Xuong Loc" dai loi cho thi cu hoac tuyen chon
+0.131	0.845	0.725	de bat. "Thai Am, Thien Co" voin chi ve thong minh co tri va kheo
+0.129	0.820	0.729	leo, nhung khi dong cung hay hoi chieu voi Van Khic, lai chi ve
+0.129	0.798	0.727	linh cach dao dong troi noi, bat loi chosu nghiep. Lic luan doan Dau
+0.129	0.775	0.688	56, can luru y nhimg bien hoa nay, co the noi do la dieu kifn at co.
+0.205	0.753	0.651	Noi cach khac, tinh he la ban the, sau khi hoi hop voi tinh he
+0.129	0.730	0.731	khac hoic sao khac thi ban the nay se xay ra su thay d6i tinh chat.
+0.129	0.706	0.727	Theo Vurong Dinh Chi, hoc Dau So, thuc ra cing chinh la hieu ro tinh
+0.129	0.683	0.727	chat va su bieh hoa cia ban the trong tinh huong cu the d 12 cung ma
+0.129	0.662	0.729	thai. Nhu "Thien Dong, Thai Am" d cung menh hay cung than la chi
+0.129	0.637	0.653	vE huong noi, nhumg d cung huynh de thi chi ve co nhieu chi.
+0.203	0.616	0.655	Truoc khi tim hieu tinh chat va su bien hoa cia cac tinh he，
+0.129	0.592	0.727	ban can phai hieu mot cach ti mi 14 chinh tinh t6 hop thanh cac tinh
+0.129	0.568	0.727	he co ban. Tiet nay ching toi se gioi thieu dac tinh cia 14 chinh dieu
+0.127	0.547	0.729	（tinh cia 14 chinh dieu）， va mot s6 tinh he ca ban quan trong （tinh
+0.129	0.523	0.729	cia 14 chinh dieu）. Co duroc nhimg co so nay, moi co the hieu ro y
+0.129	0.500	0.349	nghia cia ching khi vao 12 cung.
+0.203	0.457	0.127	3.1.1. Tir Vi
+0.203	0.432	0.653	Ti Vi mieu d ba cung Siru Ngo Mui, khong wa hai cung Thin
+0.129	0.411	0.058	Tuat.
+0.203	0.387	0.653	Tir Vi thupc am tho, la Bac Dau chi tinh. Trong 14 chinh difu
+0.129	0.364	0.729	cia Dau So, no la Lanh dao cia cac sao, cho nen co nhan goi la "de
+0.129	0.344	0.242	dieu"， vi voi hoang de.
+0.207	0.320	0.624	Do vi voi hoang de, nen de nhd dac tinh cia Ti Vi nhu sau：
+0.203	0.295	0.653	- Co khi quy phai, co tai lanh dao, co phong thai cia nguoi ra
+0.127	0.273	0.729	Ienh. Con tai nang lanh dao co hoan mi hay khong, menh lenh co
+0.129	0.250	0.725	chinh xac khong, thi can phai xem Tir Vi d cung vi nao, va hoi hop
+0.129	0.227	0.697	vGi cac sao d tam phuong ti chinh cat hung ra sao moi dinh dugc.
+0.201	0.204	0.654	- Co luc dieu giai, tirc la gibi khong che va lam thay doi. Cho
+0.129	0.182	0.725	nen Tir Vi co tha kem che cac sao hung ham nhu Hba Tinh, Linh
+0.129	0.159	0.730	Tinh, Kinh Duong, Da La, Dia Khong. Dia Kiep, Hoa Ki. Nhung lai
+0.129	0.137	0.729	khong tranh dugc anh hubmg cua am tinh Cu Mon. Bbi vi, hoang de
+0.129	0.092	0.039	124
+0.466	0.091	0.388	TRUNG CHAU TU VI DAU SO- TAM HOP PHAI

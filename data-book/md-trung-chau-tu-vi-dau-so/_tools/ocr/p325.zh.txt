@@ -1,0 +1,39 @@
+0.135	0.938	0.723	sira doi thanh "cung giao hiru" ding la da mang lai cho khoa Dau So
+0.133	0.916	0.285	co xua mot ham nghia moi.
+0.209	0.893	0.645	Co le nhieu nguai se hoai nghi rang： "Co nhan truyen lai
+0.133	0.871	0.721	phap mon nay, sao co the tuy tien sura doi? Thuc ra ban than Dau Sa
+0.131	0.848	0.723	la doi doi turong truyen, da luon luon bien dong thay doi, tir "Thap
+0.133	0.828	0.721	Bat Phi Tinh" phat trien thanh "Tir Vi Dau So"， chinh la mot bien
+0.133	0.805	0.723	dong thay doi cuc Ion. Ve sau, tir thdi Nam Tong deh Minh, Thanh，
+0.133	0.781	0.721	doi nao cing co ngudi truyEn lai khong it khau quyet kha hiru dung.
+0.133	0.759	0.721	do cing la su bieh dbi cach tan trong Dau So. Vi vay van de khong
+0.133	0.738	0.721	phai d cho co nen thay doi hay khong, ma la nhimg thay doi cach tan
+0.133	0.714	0.244	do co hop li hay khong.
+0.207	0.693	0.517	Thir xet tam phuong tir chinh cia "cung na boc"
+0.715	0.691	0.140	"，doi cung la
+0.131	0.670	0.725	cung huynh de, cung hoi hop la cung phu mau va cung tirnir, day ro
+0.131	0.647	0.725	rang la mot to hop t6 tong ba doi va no boc, cing tirc la mot mo thirc
+0.131	0.625	0.298	dien hinh cia gia toc co xua.
+0.207	0.602	0.649	Ngay nay lay tinh chat "no boc" bien doi thanh tinh chat
+0.129	0.581	0.725	"'quan he giao te". Theo Vuong Dinh Chi, cing lay "cung huynh de"
+0.131	0.557	0.723	xem la guan he voi ngudi ngang vai; lay "cung phu mau" xem la
+0.131	0.535	0.725	quan he voi bac truong bai; lay "cung tir ni" xem la quan he voi
+0.131	0.512	0.725	nhimg nguoi thuoc vin boi. Cac sao cia ba cung vi nay hoi chieu voi
+0.127	0.490	0.729	"'cung giao hiru"， vi vay se phan anh cac moi quan he giao te mot
+0.131	0.468	0.156	cach chinh the.
+0.207	0.446	0.647	Luc luan doan Dalu S6, khi lay "cung giao hiru" ding de luan
+0.131	0.423	0.725	doan vE moi quan hf voi nhan vien Jam thue hoicnguoi dudi quyEn；
+0.131	0.400	0.723	cing can dong thdi lay "phu mau" xem la 6ng chi, thurong cap, hoac
+0.131	0.378	0.723	bac tien boi trong nghe nghiep cia menh tao; lay "tir nu/' xem la tro
+0.131	0.354	0.725	thu truc thuGc, hoic nhimg nguoi thuoc lop vin boi trong nghe
+0.131	0.333	0.723	nghiep cia menh tao; va lay "huynh de" xem thanh nhimg ngvoi
+0.131	0.311	0.723	ngang vai voi menh tao; cbn "'cung giao hiru" la mot phan anh
+0.129	0.287	0.078	chung
+0.207	0.267	0.645	Ngudi moi hoc Dau S6 thurong mac phai mot benh, d6 la
+0.133	0.243	0.721	khong quan sat toan dien cac sao cia cac cung co lien quan. Lay viec
+0.133	0.222	0.719	quan sat cac sao cua "cung no boc" lam vi du, c6 nhan lay "cung phu
+0.133	0.199	0.719	mau" va "cung n6 boc trong tam phurong tir chinh de do lurong, sau
+0.133	0.177	0.721	do mdi xem den tinh he cia "'cung phu mau" va "cung no boc" co
+0.133	0.154	0.721	quan he h6 tuong nhu the nao, tir do co thg bitu thi tinh trang no boc
+0.133	0.106	0.035	328
+0.468	0.112	0.386	TRUNG CHAU TU VI DAU SO -TAM HOP PHA！

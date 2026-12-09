@@ -1,0 +1,56 @@
+0.138	0.935	0.717	Pong Luong doi Cu Mon"， van mang sic thai phuc vu xa hoi hay
+0.136	0.914	0.719	lam cong chirc; nen tuy Hba Loc hay gip Loc Ton, van khong nen
+0.136	0.890	0.353	theo nganh kinh doanh buon ban.
+0.211	0.869	0.645	Rat ua nguai sinh nam Dinh, co nhan noi "Thien Dong cung
+0.136	0.846	0.719	Tuat la phan boi, nguoi sinh nam Dinh hoa cat la chi ve dai quy"
+0.133	0.826	0.725	（天同成宫反背，丁人化吉主大贵 Thien Dong Tuat cung wi phan bai，
+0.136	0.802	0.624	Dinh nhan hod cat chii dai quy）， thuc ra d cung Thin cing vay.
+0.209	0.779	0.645	Nguoi sinh nam Dinh & cung Thin, la hoi hop voi Thien Ding
+0.136	0.757	0.721	Hba QuyEn, Thai Am Hoa Loc, Thien Co Hoa Khoa, Cu Mon Hoa Ki.
+0.136	0.734	0.721	Neu lam viec trong chinh gidi hay trong cong ti lom, chi ve nho trai
+0.133	0.711	0.723	qua gian kh6 ma thanh turu rat cao; di co them sat tinh, cung co the
+0.133	0.689	0.721	theo nganh giao duc, vin hoa, tat se danh loi cing den. （Xem hinh
+0.133	0.668	0.037	62）
+0.140	0.631	0.080	PHVMAU
+0.314	0.631	0.093	PHUC DUG
+0.490	0.631	0.114	DIEN TRACH
+0.628	0.631	0.039	MUT
+0.675	0.631	0.101	TSVNGHIEP
+0.795	0.631	0.053	THAN
+0.139	0.616	0.097	Ya Kbic binh
+0.318	0.617	0.117	Thai Duong midu
+0.499	0.618	0.109	Thita Phi mieu
+0.682	0.617	0.148	Thitn, Ca binh（Khoa）
+0.142	0.604	0.103	Pha Quln nhan
+0.682	0.605	0.136	Thai Am binh （Loc）
+0.684	0.568	0.089	CIAO HCU
+0.801	0.568	0.043	DAU
+0.682	0.556	0.080	Tir vibinh
+0.682	0.542	0.115	Tham Lang binh
+0.140	0.506	0.086	HIIYNI! DE
+0.261	0.507	0.045	MAO
+0.682	0.506	0.082	THIEN DI
+0.801	0.506	0.047	TUAT
+0.682	0.492	0.121	Cer M6n hdm （Ki）
+0.140	0.445	0.074	PHU THE
+0.265	0.444	0.039	DAN
+0.318	0.445	0.060	TUNG
+0.437	0.443	0.146	SUU|TAIBACH
+0.677	0.443	0.087	TATACH
+0.807	0.443	0.043	HOI
+0.324	0.430	0.111	Utm Trinb nromg
+0.499	0.430	0.128	Thita Luoogmitu
+0.682	0.431	0.124	Thitn Tuoog binh
+0.324	0.419	0.084	nhkt Stt mitu
+0.454	0.368	0.068	H.62
+0.205	0.327	0.651	Thien Ding doc tpa d cung Tuat, ngoai trir co Hoa L6c, Hba
+0.133	0.305	0.721	QuyEn, Hoa Khoa, Hoa Ki tu tap du; Thien Luong con duroc L6c Tan
+0.133	0.282	0.721	dong do, nen canh ngo thoi ki dau cua doi ngudi gian kha hon ngudi
+0.133	0.259	0.721	an menh d cung Thin, nhung sau trung nien thanhh tyu se hon han
+0.133	0.236	0.721	ngvoi an menh d cung Thin. Day la loai menh cuc"het con bi cuc
+0.136	0.215	0.322	den h6i thai lai" . （Xem hinh 63）
+0.209	0.193	0.645	Nir menh Thien D6ng doc tpa, tinh huong rac roi khd xir va
+0.136	0.169	0.721	mit tinh cam khong ning bang truong hop "Thien Ding, Cu Mon"
+0.136	0.148	0.719	dong d6: di gip sat tinh, co xay ra dau kha vi tinh thi cubi cing
+0.131	0.104	0.043	204
+0.470	0.107	0.384	TRUNG CHAU TU VI BAU SO-TAM HOP PHA！

@@ -1,0 +1,52 @@
+0.214	0.938	0.140	- Dịch nghĩa:
+0.217	0.918	0.642	Hóa Khoa thủ cung thân hay cung mệnh, gặp sao ác cũng là
+0.137	0.895	0.070	vàn sĩ.
+0.216	0.872	0.111	- Chú giải:
+0.216	0.850	0.172	Nhưng bần hàn.
+0.211	0.805	0.158	- Nguyên văn:
+0.214	0.785	0.304	//702124
+0.214	0.765	0.585	Hoa Khoa độc hiêm Thiên Không Tuân Không, ngộ tắc hư danh.
+0.209	0.740	0.142	- Dịch nghĩa:
+0.211	0.719	0.651	Hóa Khoa chỉ ngại Thiên Không và Tuần Không, gặp chúng
+0.133	0.697	0.201	thì chi có hư danh.
+0.207	0.672	0.119	- Chú giải:
+0.211	0.650	0.273	Có danh mà không có lợi.
+0.207	0.605	0.159	- Nguyên văn:
+0.211	0.583	0.257	#test#,#=i7*i.
+0.209	0.560	0.448	Khoa Quyền đối cùng, dược tam cấp vu vù môn.
+0.205	0.537	0.146	- Dịch nghĩa:
+0.209	0.516	0.643	Hóa Khoa, Hóa Quyền đối nhau, chủ về thăng tiến vượt cấp.
+0.207	0.492	0.117	- Chú giái:
+0.209	0.471	0.587	Hai sao đối nhau, chủ về dễ đỗ đạt. (Xem hình 246, 247)
+0.136	0.429	0.055	TỪ NỮ
+0.287	0.429	0.105	TI PHU THÊ
+0.448	0.429	0.140	NGO HUYNH ĐẸ
+0.637	0.428	0.103	MỪI MỆNH
+0.803	0.429	0.055	THÂN
+0.136	0.416	0.088	Th Ảm Adn
+0.316	0.415	0.121	Tham Lang nupng
+0.499	0.416	0.111	Thiêa Đồng hôm
+0.682	0.416	0.146	Va Khúc bình (Khoa)
+0.499	0.403	0.090	Cy Mia hda
+0.684	0.404	0.121	Thiêe Tudag mitu
+0.136	0.359	0.082	TÀI BẠCH
+0.269	0.358	0.049	THIN|
+0.316	0.357	0.072	Vi dụ 1:
+0.682	0.359	0.082	PHỤ MÂU
+0.813	0.358	0.043	DAU
+0.133	0.347	0.109	Thite Phi mit
+0.318	0.342	0.172	Người sinh nàm Giáp
+0.682	0.346	0.123	Thti Dương nhân
+0.133	0.334	0.125	Litm Trish wunx
+0.682	0.333	0.126	Thiêa Lương hinh
+0.133	0.290	0.074	TẬT ÁCH
+0.265	0.290	0.043	MÃO
+0.688	0.289	0.080	PHÚC ĐỨC
+0.813	0.289	0.047	TUAT
+0.690	0.278	0.088	Thất Sát miếu
+0.131	0.220	0.080	THIÊN DI
+0.127	0.211	0.278	P gala tam (On DAN/ GIAO HƠN
+0.454	0.216	0.140	SƠN SN VI BM
+0.825	0.217	0.033	HỌI
+0.454	0.147	0.082	H. 246
+0.476	0.109	0.392	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

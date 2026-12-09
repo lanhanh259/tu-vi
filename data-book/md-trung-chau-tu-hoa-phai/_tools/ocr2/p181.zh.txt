@@ -1,0 +1,33 @@
+0.351	0.918	0.344	Cung tir nir cing bieu thi ning Iuc hogt ding tinh giao, ham
+0.313	0.897	0.338	musn tinh duc cao hay thiip, cic hirh thire sinih hogt tinh duc.
+0.349	0.874	0.346	Cung tie ni con la cung vi "hop thc'， xem cit hung, thuin lori
+0.308	0.852	0.310	hay tro ngai, dupc mat, thanh bai trong hop tic lim in.
+0.349	0.832	0.346	Cung tir nir ding thoi cin bifu thi tai kitp bat ngo o ben
+0.308	0.808	0.387	ngoai. Cho nin can cung tir nir kihing dupc co Hda Kj xung chc cung
+0.310	0.788	0.326	1,6,9,10 （tuirc menh, tit. quan, difn） chi vE tai hoa bat ngo，
+0.349	0.766	0.344	Cung tih nir clng bifu thi tinh hinh vui choil githi trl, slke tinh
+0.308	0.744	0.387	vh dich ma, bith dong, du lich, di xa, dai bifu cho nhing noi nhu/
+0.308	0.721	0.221	nha hang khach san, them an. quan in..
+0.349	0.700	0.346	Neu cung tir nG lh cung vi "1"， cuing quan Ife lh cung vi dtm
+0.308	0.678	0.387	nghich diin “6'， viy cung ti nir va cung quan Wk theo Ha D6 noi la
+0.310	0.657	0.338	'nhat luc cing ting". gica hai cung co khi tning tuong imng
+0.349	0.635	0.346	Cung tir nir lh cung vi "1'， cung phic die lh oung vi dim
+0.308	0.613	0.387	nghich den "8'， vay cung phic duc lh cung vi "tuyit tinh cua cung
+0.346	0.571	0.349	Cung tir no, cung thien di, cung din trach, cung mfnh, lha tir
+0.308	0.549	0.274	chinh cia cung ti ni; th chinh lh "the, lh "tinh.
+0.349	0.527	0.346	Cung tir nc, cung no boe, cung phu miu la tam phuong cia
+0.308	0.507	0.259	cung tir ni, tam phuong Ih -dung'. l -ding：.
+0.346	0.483	0.349	Cung vi "khi so" cia cung si nit l cung phu miu: cung tir
+0.308	0.461	0.246	nir cing ih cung vi "khi so cia cung nb bic
+0.349	0.439	0.344	Muoi hai cung chis ra bn cung vh dsi cuns, cung tie nG l
+0.308	0.419	0.385	ban cung, thi cung diin trach lh d5i cung， "hir dien hop lai thanh
+0.308	0.397	0.244	thai cuc, tuytin "tir ditn" la tuytn "bat ngi，
+0.346	0.355	0.203	2.42. Huyin aghia cia cung ti na
+0.346	0.313	0.346	Nir mfnh thay cung huynh de o6 Hoa Ki ［nim sinh］， se co
+0.305	0.291	0.387	hifn tugng me chong ning dsu bat hoa; con cung huynih de phi H6a
+0.308	0.268	0.385	Ki nhap cung phu miu, cing se thiy tinh hinh "nubc Nira khong
+0.308	0.247	0.385	dung nhau". Cih thiet cung ti nir phi Hba Lic nhip cung minh, phil
+0.305	0.224	0.387	Hoa Ki nhip cung dien trach la se xuat hiin hien turong dio hoa.
+0.308	0.205	0.385	khong phai la khong chiu ket hon, nhung trong quan he tinh yeu
+0.308	0.182	0.385	nam ni de xay ra hifn tuyng sinh hoat vo ching hofc song chung
+0.308	0.162	0.385	ma khong co danh phin chinh thic, vi tranh thai qud nhifu nen

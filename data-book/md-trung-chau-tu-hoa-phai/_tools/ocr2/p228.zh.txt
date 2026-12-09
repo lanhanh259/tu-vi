@@ -1,0 +1,35 @@
+0.305	0.918	0.364	thoi. Dia Khong lam giim sic manh cia chc sao khac dong cung
+0.346	0.899	0.349	（3） Thich hop cic nghe nghitp len quan dein ton giso, tu
+0.305	0.874	0.390	tuong, triet hoc, cong ich hotc nghe nghitp khiong chinh ding nghe
+0.305	0.854	0.372	nghiep it nguoi chi g, hofc cing vifc co tinh chait thufc tuythn sau.
+0.346	0.833	0.349	（4） Ngubi cung tai bech co Dia Khing nhieu lic se ngiu
+0.308	0.815	0.387	ahien co shing phist kifh theo csich suy nghi ka la cta minh, thfm
+0.308	0.790	0.385	chi di truoc thoi dai. Do thos dai ngay nay bien thuen qus nhanh, day
+0.305	0.769	0.341	Ia nhimg co hoi dE ho dat duoc thinh cng trong su nghitp.
+0.349	0.724	0.156	Cung tai bach co Dia Kiep：
+0.349	0.705	0.346	Dia Kitp trong Ti Vi Dfu S5 l mge trong 6 dei hung tinh，
+0.305	0.682	0.390	nhung Dia Kutjp co tinh cdng kich khic woi Kinh Duong, Di La, Hoa
+0.308	0.660	0.385	Tinh vi Linh Tinh. Dim nguy hai tho nhat cin Dia Kitp o cung aal
+0.305	0.638	0.388	bach lh phd hoal tinh hodn mi cua ckc chinh tinh dong cung. con hal
+0.305	0.618	0.390	thap nang Iurc chc sao khkc, nhumng chb t0k cia Dia Kifip Ia se khien
+0.305	0.596	0.369	hung tinh cia cic sfit tinh khic trong cung phat tic khing qus do.
+0.346	0.574	0.349	（1） Cung tai bech thiy Dia Kkp khong chi ve tien bac se bi
+0.308	0.551	0.385	cudp. mh lh do nhay chmn d5i vfi vife kkion ten se bi gidm, khitin kho
+0.305	0.532	0.172	ndm blt kip thoi co kitim tifn
+0.349	0.508	0.346	（2） Ngubi cung thi buch co Dia Kitp, d5i voi vife kitm tien
+0.305	0.488	0.390	thuing co hifn tuong "mlt nhin cao mh tay vdi khong tot hofe qus
+0.305	0.466	0.390	Ii tuing hoa, cho nen gita Ii tuing va thuc sf thring co mot khoding
+0.305	0.446	0.049	cich xa
+0.351	0.423	0.344	13） Do n6 se Lam gidm ds sing cis chc chinh tinh ding cung.
+0.308	0.401	0.387	cho nen vE li lujn, lh thitu ning Iuc canh tranh. Vi viy nguil cung
+0.308	0.379	0.387	tai bach co Dia Kip khing thich hop lam nhing nghe nghitp dang
+0.308	0.359	0.387	thinh hanh holic theo xu the cia trio hunu. Dia Kitp c6 tinh hoi khinh
+0.308	0.335	0.387	man, nen cing khong thich hop nhing cing vifc nhu quan he cing
+0.308	0.313	0.387	cing mo rong thi truing v.w... Tong hop cic nhin 16 trin, ngudi
+0.308	0.293	0.387	nhur viy chi thich hop lim nhin vitn cia tuythn sau, hofic cing vifc
+0.305	0.269	0.313	lien quan toi ton gido, tin ngwong, tnet hoc va cing ich.
+0.349	0.249	0.346	（4） Dia Kifp bat loi trong cac nehe mua bin truc tefp dinh
+0.308	0.229	0.074	den tifn bac.
+0.349	0.185	0.154	Cung tai bach co Lis Ton：
+0.349	0.163	0.346	Lie Ton durpe cho la sao cit tuing, Lie Ton trong ngi hanh
+0.497	0.120	0.197	TRING CHAE TU SI DAU SO-TUHOA PHAI

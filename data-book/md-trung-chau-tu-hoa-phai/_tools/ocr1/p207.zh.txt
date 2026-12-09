@@ -1,0 +1,35 @@
+0.275	0.920	0.513	（7） Cung phic dic la cung vi khi s6 cia cung phu the, tugng
+0.208	0.898	0.580	trung cho tinh hinh sdng v6i nhau cia hai ngubil, sau khi ket hon
+0.208	0.875	0.580	Hoa Khoa G cung phic dtrc se phat huy luc tac dong, vg ching menh
+0.212	0.853	0.576	tao se song v6i nhau hoa hop, quan he cua hai nguoi la sy phoi hop
+0.208	0.830	0.580	rat an y, danh gid cao g vi tinh yeu cia nhau, it co chuyen tranh chap
+0.212	0.808	0.059	cii vi.
+0.271	0.787	0.520	（8） Tiep theo tren, vi H6a Khoa con tic dung bio ve, Hda
+0.212	0.765	0.572	Khoa d cung phic dirc se co cong dung che cho cho hon nhan, vi vay
+0.212	0.742	0.576	se khd xiy ra blfn dong, thay doi trong hon nhan, di khong ngimg
+0.208	0.720	0.584	nghe tin don theu det, nfu co that cing kho bi bat qui tang, nhumg
+0.212	0.698	0.316	di toi chimg xhc thuc, vin kh6 li hon.
+0.275	0.678	0.513	（9） Xet tir goc do cung thien di, cung phic dirc la cung vitai
+0.208	0.655	0.584	bach cua cung thien di, cho nen truong hop Hoa Khoa d cung phic
+0.212	0.632	0.580	dirc Ia chi vi lic ra ben ngodi, hay lic di cong tac xa, minh tao deu
+0.208	0.610	0.580	c bitu hien kha t6t, dong thoi con c6 the phat huy so hoc, nang luc.
+0.212	0.587	0.405	nghe chuyin mon mot cach hop If va dung muc.
+0.271	0.565	0.517	（10） Cung phiic dirc thiy Hoa Khoa （Hoa Khon ［dal van） thi
+0.212	0.543	0.580	cing img nghiem）， la c6 cong dung bio ve, ciru vin chc tinh huong
+0.208	0.522	0.584	tinh menh gip phai nguy co nhur 1am trong benh phai phau thuat.
+0.208	0.498	0.517	v.v.. nin phin nhitu deu vuot qua tai sch mot chch binh yan.
+0.271	0.455	0.520	Thong thuong, cung phic dic la cung vi ding de xem
+0.208	0.432	0.584	"kitp niy" co phic bho hay khong: ve huyien nghia, cung phic
+0.212	0.412	0.580	dirc co tht chong da cho cung tai bach, durong nhien co the chi tri
+0.212	0.388	0.580	tic dong qua lai gita "tai nang" va "tien bac"， cho diin vifc minh
+0.212	0.367	0.580	1go c6 the kitm tien de tro nen giau c6 hay khong. Dong thoi cung
+0.212	0.345	0.580	phic dirc con inh huong dtn cung phu the, muon biet gia dinh co
+0.208	0.322	0.584	hoa muc hay khong la xem cung nay. Liy quan didm phic bio de
+0.212	0.300	0.580	giai thich, xet o goc do "nhan qua thuc tien"， cung phic dirc con
+0.208	0.277	0.584	lien quan din tam tinh vi tam cinh cia menh tao, mic de lac
+0.212	0.255	0.580	quan dai voi cuoe doi, cho din tam li doi nhan xir thes neu chi
+0.208	0.233	0.584	luan la do phic bio, am dic, tich thien thi khong cach nio phin
+0.208	0.212	0.584	tich ra cic tinh huong nhu di thuat d tren, rot cufc khong the nao
+0.208	0.188	0.584	Iusn giai dugc menh tao se gip vin de gi, va anh huing the nao
+0.208	0.168	0.134	din hanh han.
+0.494	0.102	0.294	TRINCCHATTMDAESO-TAOA

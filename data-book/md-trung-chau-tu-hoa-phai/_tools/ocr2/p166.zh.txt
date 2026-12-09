@@ -1,0 +1,31 @@
+0.308	0.919	0.387	rinh, sau khi ket hon phin nhifu vin con khing it dio hoa giy bai
+0.308	0.896	0.387	roi, kho xur cho ban. Tuy hien tuong tinih cam cia ban rat ki la va kho
+0.308	0.875	0.387	doin, nhung ban nen tim cho minh mnft nguoi 6n dinh ding tin de
+0.308	0.854	0.282	lim nguoi ban doi, nhu viy d5i woi ben se 10t hon
+0.349	0.811	0.190	Ni menh cung phu the co Tit Vi：
+0.346	0.790	0.349	Bat ke "mot mira kia cia ban co cufx sing ring tur nhu the
+0.308	0.768	0.382	ndc, nhumg trong rhjn xet cis mpi ngwbt， "ngwbi ay" co phong thiy
+0.308	0.747	0.382	cia bic de vuong, chi haing cao xa, khSu khi manh me, rat ool
+0.308	0.726	0.385	phong. Nhumng c6 Ie lh nguii iiy da -oai phong thsi qus"， ho del
+0.305	0.704	0.387	mdc chimg benh "chi cao mi tay voi khong toi"， hon nia, ho rat gia
+0.305	0.680	0.387	tnuong. Neu ban Lam "ban dol cia nguol ay, thi nen trg gidp ho mi
+0.308	0.658	0.385	chia se dol chait ganh nlng: nfiu khdng, c6 the bgn se bl ngubi nha
+0.305	0.638	0.169	goi la "vo cia thing gin do.
+0.349	0.594	0.254	Nir menh cung phu the c tinh hf Thien Cor
+0.349	0.576	0.346	Thien Co hosc "Thitn Co, Thai Am"， "Thien Co, Cu Min"，
+0.310	0.551	0.385	Thitn Co, Thitn Luong' o cung phu the, lh bifu thi ngubri phaa
+0.308	0.530	0.385	ngaiu da tli phin nhifu ho rit tinb j, hitn hoa, biah di: l ngwbi tot，
+0.305	0.507	0.390	nhumng cing co Idic Iam cho ngudt ta phat dien. VE co ban, ban mudin
+0.308	0.485	0.385	gi ho cing dap ung, chuyin gi ho cing noi "tot tol, nhung iam vitc
+0.308	0.465	0.385	thi hay do du. khing quyet doin, hay Iin Nira. Ho thuing hay nol, wi
+0.308	0.443	0.385	ban ho se lam rit nhieu chuyen, rhung not cufe khong lam tdt duroe
+0.308	0.421	0.387	chuyin nio; ding co la "khing muda lam cho nguoi yeu buon".
+0.305	0.401	0.315	nhumng ph.iin nhiEu se lim cvo bon phli d6 khbe do curbi.
+0.349	0.357	0.226	NG menh cung phu the co Thai Duong：
+0.349	0.335	0.346	*Mot nia kis" cia ban ih nguii din 6ng gi6ng nhur inh ning
+0.308	0.315	0.387	mit troi, pham chuyen gi cing suy nghi o phuong difn tich oupc, co
+0.308	0.293	0.385	trich nhifm voi gia dinh, d5i voi ban be thi c6 nghia khi Ding la hoil
+0.308	0.269	0.382	co chit khi khai dai trugng phu nhung tin trong xuong tuy la
+0.308	0.249	0.385	giong nhu "phu nir thi nen o nhi vohl con chl' Nhung ho rat c6 stic
+0.308	0.227	0.385	thu hit ban be nir gioi, dupe nhifu phu niz theo duoi. Chc ban gail
+0.308	0.204	0.385	deu rat nguing mi banl Co ding rhu vay bon co hanh phic

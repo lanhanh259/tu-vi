@@ -1,0 +1,29 @@
+0.305	0.921	0.390	Da La, Hba Tinh, Linh Tinh cing khong phai hoin toan la hung su.
+0.305	0.899	0.390	trong d6 cing c6 y nghis quyes dodn, tich cuc. Huding h6, du lic
+0.305	0.879	0.390	cung han luu nien thaiy Kinh Duong, Di La, ntiu cic sao khac trong
+0.305	0.855	0.390	cung khong bi anh huing cia th hoa cia thien ban, tir hoa ［dai vinl.
+0.305	0.833	0.387	thjim chi ta t hoa ［ln nitn）， thi chc hung tinh nay khong o6 tic
+0.346	0.790	0.346	Moi mot sao deu co thuie tinh ngi hinh khic nhau, cho nin，
+0.305	0.769	0.390	thuoe tinh khic nhau o mbi cung vi nhit dinh se vi tinh hinh tuong
+0.305	0.747	0.390	sinh, tuong dung ma lam ting them sic manh, va nhat dinh cing se
+0.305	0.726	0.390	c tinh hinh chdng aoi, bai xich nhau mi lam gidm bot sic manh; vi
+0.305	0.704	0.387	vhy nguyen the lufn "hinh phi thong thuing cia cic sao cing cin
+0.305	0.682	0.385	phai can cir cung vin6 toa lac mh difu chinh o mic d6 tuong duong.
+0.346	0.660	0.349	Nguoi Thien Dong toa menh giting voi nguol Sit Phd Thuam
+0.308	0.638	0.385	toa menh, cai da si" tfu co tinh tu llp, rit xa que cha dit 16 de phall
+0.308	0.618	0.385	trien: cho khac nhu lh, nguol Thien Dong toa menh co thal d0
+0.308	0.596	0.387	chuyen bith nhu hoa hon, co him g dugc nguii nha dong thuin va
+0.308	0.574	0.387	chic phic: con nguoi co Sit Phih Tham tpa minh thi co tinh cuong
+0.305	0.556	0.308	cuing. co phong caich mufn ngubi nhi phii thoa hitp.
+0.395	0.512	0.069	T|OENTEAC
+0.667	0.512	0.021	TAR
+0.377	0.443	0.079	TN Kimsok
+0.672	0.443	0.015	04
+0.356	0.379	0.046	CINH MAO
+0.667	0.379	0.023	TUAT
+0.485	0.244	0.031	H.30
+0.349	0.204	0.346	Thube tinih ngi hanih cia Thien Eing la duong thiy （Nham
+0.308	0.180	0.387	thiy）. cho nen nguoi Thier Ding toa minhi duoe anh duong quang
+0.308	0.160	0.385	chieu sang nhieu hon ngubi thufe tinh am thiy nhu Ph& Quin, Cu
+0.308	0.113	0.021	410
+0.495	0.120	0.197	TRNG CHAE T NI DAE SO-TI HOA PHAI

@@ -1,0 +1,33 @@
+0.275	0.918	0.517	Dù sao tọa thủ cung Mão đều là "Vũ Khúc, Thất Sát", nhưng
+0.216	0.897	0.572	rất có thế trong đại vận Ki Mão sự nghiệp của ông A lại huy hoàng:
+0.216	0.873	0.576	còn cô B trong đại vận Đinh Mão có thể phải đối mặt với sự nghiệp
+0.216	0.850	0.572	gia đình đỗ vỡ. Do các cung có tử hóa (năm sinh] khác nhau sẽ sinh
+0.216	0.828	0.572	ra ảnh hưởng khác nhau đối với. "Vũ Khúc, Thất Sát". Ngoài ra, can
+0.216	0.807	0.576	cung đại vận sẽ định giới hạn của "Vũ Khúc, Thất Sát"; thêm vào đó
+0.216	0.783	0.572	là tác dụng của các sao khác trong cung, sẽ khiến cho cùng là đại vận
+0.216	0.762	0.572	ở cung Mão (khác cung chức), nhưng hai người A và B sẽ gặp phải
+0.216	0.740	0.572	cảnh ngộ cuộc đời hoàn toàn khác nhau. Tuy hành hạn cũng đêu là
+0.216	0.717	0.572	"Vũ Khúc, Thất Sát", nhưng ở địa bàn khác nhau, lúc hành hạn đến
+0.216	0.695	0.572	cung này sẽ thấy cát hung họa phúc hoàn toàn khác nhau. Huống hò,
+0.216	0.673	0.576	cung mệnh, cung tài bạch và cung quan lộc của đại vận có tính liên
+0.216	0.652	0.572	quan bất khả phân "nhất thể tam diện"; can cung của chúng phí hóa
+0.216	0.628	0.572	cũng sẽ ảnh hưởng đến sự hưng suy của hành hạn "Vũ Khúc, Thất
+0.216	0.607	0.045	Sát".
+0.275	0.565	0.401	9.3.4. Ví dụ về phương pháp giải đoán đại vận
+0.275	0.517	0.442	Lãy hai mệnh bàn A và B làm ví dụ (xem hình 49, 50):
+0.335	0.473	0.108	"I DIÊN THACHI
+0.725	0.477	0.045	THÂN
+0.320	0.408	0.033	THÊN
+0.647	0.408	0.052	THIÊN ĐỘ
+0.747	0.408	0.033	DAU
+0.320	0.342	0.037	MÃO
+0.743	0.342	0.041	TUAT
+0.643	0.333	0.059	TÂm TON
+0.654	0.318	0.041	ble РЫ
+0.621	0.275	0.086	TỈ I TÀI BẠCH
+0.755	0.272	0.030	HOI
+0.506	0.262	0.059	Tham Leng
+0.219	0.250	0.071	Thite Tuing
+0.361	0.248	0.048	Cụ Min
+0.643	0.248	0.056	Thi Ảm
+0.476	0.202	0.048	H. 49

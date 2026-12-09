@@ -1,0 +1,38 @@
+0.216	0.915	0.569	toi tinh lui roi moi quyet dinh, nen kho nam bat augc co hot, cung
+0.216	0.893	0.572	hiem thay co the chon lua quyet djnh ngay lap tic; do do tu Kinh
+0.219	0.870	0.572	doanh hay tue sing lap co nghitp la bat loi. di lam viec huring luong
+0.216	0.848	0.572	thi c6 loi hon. Con tinh chat da nghi, lo ling, canh gisc cia cung
+0.216	0.827	0.572	phic duc ty H6a Ki la xuat phat tir mot sur kien tinh co xay ra nao
+0.219	0.805	0.569	d6, vi vay ma co phan doan kha bi quan; tinh trang nay khong lin
+0.216	0.782	0.572	can truc tiejp voil sur nghiep tu kinh doanh hay viec sang lap co
+0.216	0.758	0.572	nghitp . Hoa Ki Inam sinh］ la lo Jang thanh tinh, co dfu vet de nhin
+0.216	0.737	0.572	ra: con cim gidc thifu an toin cia tu H6a Ki khong phai la tinh cach
+0.216	0.713	0.572	thuong ngay, mi chi la phan tmg doi voi mot su kien nio do （vi tac
+0.216	0.692	0.335	aong cia tu hoa khong keo dai lien tuc）.
+0.271	0.672	0.517	（3） Ldic khoi dong cung phie dirc tu H6a Ki. menh tao se rit
+0.216	0.648	0.572	bi quan, roi loan: vi no se khien cho li tinh tieu tram, nin Jic xiy ra
+0.216	0.625	0.572	sur c6 nghiem trong de mait nang Iuc phan biet thi phi ma xdy ra tinh
+0.216	0.602	0.513	trang song khep kin, khong giao Juu voi hoin canh ben ngoil.
+0.271	0.582	0.517	（4） Nguol cung phie dic thdy H6n Ki Inam sinh］ binh
+0.216	0.558	0.572	thubng rit so lien can diin chuyfn thi phi, ho khong co ban linh cudn
+0.212	0.535	0.576	vho ving thi phi giding nhur nguii co Hoa Ki ［nhm sinh） o cung tail
+0.212	0.512	0.576	bach, Con lic cung phic dirc tu Hoa Ki phat thc, se thiy ngubi nay
+0.212	0.492	0.576	co khi d6 hep hol, da nghi, ua so do; se mang trang thai tim li nay
+0.216	0.468	0.572	bln sang cung tai bech, cho nen se co bifiu hifn hep hoi, tinh todn chi
+0.216	0.448	0.022	Hi.
+0.275	0.422	0.513	（5） Cung phic dirc co Hon Ki Inim sinhl, quan he vo chiong
+0.216	0.402	0.572	kho ma cat turimng di ft khi tranh cai nhau cling thfy vo vi. Con tu
+0.212	0.378	0.576	Hoa Ki la tu minh troi bufc minh, khitn cho quan he vo chiong roi
+0.212	0.358	0.576	vho tinh trang kho duy tri, dh xiy ra trhe trd day la do EQ khong
+0.216	0.335	0.569	cao, khith cho mbi quan he rol vao vang'sinh tay hosc bang gii，
+0.212	0.312	0.576	nhumng lic tsc dong cia tu H6a Ki khong con thi bang gid cing tan
+0.212	0.292	0.067	nhanh！
+0.271	0.265	0.517	（6） Nguoi thay cung phdc dirc co Hoa Ki ［nim sinh］ nin boi
+0.212	0.245	0.576	duing sb thich, himg thi cia minh, neu khong cuoc sding se thay vo
+0.212	0.223	0.576	vi khong nhing khong biet huing thu sir thi vi cia tinh cim, ma
+0.212	0.202	0.572	con cim thiy cubc sing thieu "chat luong". Con ngudi "tu Hoa Ki
+0.212	0.177	0.572	tuy binh thuing luon dap imng so thich, thi hitu cua minh, nhumg lic
+0.212	0.155	0.576	phat tac co the chi thay wu phien, khiehn rhing himg thd, sd thich va
+0.212	0.132	0.283	Ihi hieu deu ding lai gita chimg.
+0.212	0.088	0.152	KHAM THIES BIAGH！
+0.747	0.082	0.033	561

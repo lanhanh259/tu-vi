@@ -1,0 +1,37 @@
+0.216	0.920	0.572	co thai do gitr gin su yen on; menh tqo rat it khi co nhing dong niem
+0.212	0.898	0.576	hay hanh vi cur chi khong theo le thuong ma luon the hien phong
+0.216	0.877	0.171	thai tri thirc, co hoc.
+0.275	0.853	0.513	Dubi day xin tom tat cac y tugng co ban cia truong hop Hda
+0.216	0.830	0.353	Khoa ［nam sinh］ o cung quan loc nhu sau：
+0.275	0.808	0.513	（1） Nhu da biet, cung quan loc la tu duy o tang tham sau voil
+0.216	0.787	0.572	tam nhin xa, dong thoi cang dai bifu cho co sd di Jen cia doi nguoi；
+0.216	0.765	0.572	truong hop Hoa Khoa xuat hien cung quan I6c, bat luan la vifc hoc
+0.216	0.742	0.572	hanh hay tifp thu kitn thic, menh tao dtu tuin tu tifh timg bubc，
+0.216	0.718	0.576	haip thu va tieu hoa kitin thikc voi trang thai tam li vimg ving khong
+0.216	0.697	0.572	haip tip: ho mong mu6n sau khi hieu biet thong sudt se mang ra vin
+0.216	0.675	0.550	dung, cho nen thubng thuing ho la ngubi co thuc hoc, c6 thuc luc，
+0.275	0.650	0.513	（2） Cung quan loc con chu ve ning luc hoc tap, truong hop co
+0.216	0.630	0.572	Hoa Khoa, la chi ve minh tao rat co himg thd doi voi hec vin va
+0.216	0.608	0.576	kitin thirc, co tinh thin tu tim hieu, nghien cinu mot chch bien bi; ma
+0.216	0.585	0.572	muc dich tim hieu, nghien cinu khbng phai la vi muGin ning cao dio
+0.216	0.563	0.572	vh phin nhitu xuft phat tir niem himg thi cia bln than. Hoa Khca
+0.216	0.542	0.572	con co tdc dunng "bitn bi"， "Iau dai"， Lim cho viec hoc khong phai lic
+0.216	0.517	0.134	nong luc nguoi.
+0.275	0.493	0.513	（3） Vi lien quan den tur duy, EQ nin tnurong hop Hoa Khoa d
+0.216	0.472	0.572	cung quan I0c lh chi vie menh tgo c6 EQ khd cao, lic Lam vife deu cd
+0.216	0.448	0.572	kE hoach trudc, tinh logice va tinh suy luin cia ho cang nhit tri. Noi
+0.216	0.425	0.576	mot cich tong the, cong vifc giao cho menh tgo deu duge xir li thoa
+0.216	0.403	0.145	ding va chu dio.
+0.271	0.382	0.517	（4） B6 tic y （1） vi （3）， do menh tao la ngudi co thue luc, lic
+0.216	0.358	0.572	lam vite co dom trude ngo sau, nen trong tinh hudng H6a Lec vi
+0.216	0.335	0.572	Hoa Ki o vi tri thich dang, thuong thuing/voi cach Lam vife bang
+0.216	0.313	0.572	thhi do nghiem tdc, menh tao co thE nhb hoc vSn va nang Iuc hon
+0.216	0.293	0.375	nguoi cia minh mi co thanh danh hifn hich.
+0.275	0.268	0.513	（5） Cung quan loe con la noi ding de xem tiet khi cia mjt
+0.216	0.247	0.576	nguoi. Throng hop Hoa Khoa & cung quan l6c, thong thuong la mau
+0.216	0.225	0.576	ngubi quang minh Ioi lac, khong phai tam thubng. Bit luin trong
+0.216	0.202	0.576	moi truing lam viec hay lic con di hoc, thim chi trong cude sting
+0.216	0.178	0.572	thuing ngiy, m@nh tao cing deu sinh hoat rat co quy Juit, co quy ci.
+0.219	0.158	0.413	cho nen thuong dugc moi ngubi xem la miu muc.
+0.275	0.135	0.513	（6） Cung quan lic con la cung vi chi ve tam li & tang thim
+0.219	0.092	0.149	KHAM THIE BINGHI

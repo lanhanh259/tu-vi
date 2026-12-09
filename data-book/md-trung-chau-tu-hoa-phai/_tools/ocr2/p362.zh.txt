@@ -1,0 +1,35 @@
+0.308	0.919	0.387	Ta Phu, Hiu Bit moi khong phai lh "c6 quin, day la y tuong: menh
+0.308	0.899	0.192	tao co naing lurc va c6 bieu hien toe.
+0.349	0.837	0.346	Trong menh bin Diu S6，. neu Tir Vi ding cung voi Ta Phu d
+0.308	0.816	0.387	cung menh, hosc ding cung woi Hinu Bjt o cung menh. Gis thiet mot
+0.308	0.795	0.387	nguoi cung menh o TL co Ti Vi dfng cung voi Ta Phu. va mot ngudi
+0.308	0.773	0.387	khdc cung minh o Ngo cing o6 Ti Phu ding cung voi Tir Vi, thi
+0.305	0.751	0.387	khong the lufn giai nhur nhau. Theo quan diim cia Tir Hoa phat
+0.308	0.731	0.385	ding Diu S5 dodn minh, trube titn phbi xem trong dien bitn cia t
+0.308	0.709	0.385	hoa, trong qud trinh du dodn vin thef, phii xem xet luc thc ding hol
+0.308	0.685	0.385	nuong cia ti hdo gica chc cung nguyin cuc. dai vin va luu nien dal
+0.308	0.663	0.200	iugn gial ra cac hien tuyng cuoc dot
+0.346	0.645	0.346	O diy xin cir moe vi du khing iien quan din ti hba dE thuyet
+0.308	0.621	0.387	minh: Mjt ngubi co Ti Vi Hba Tinh toa menh o cung TL. va met
+0.308	0.598	0.385	nguoi khic co Ti Vi doc toa o cung Ii nhung cung tat ach co Hoa
+0.308	0.576	0.387	Tinh, vay hai nguoi ndy khdc ntheu th nho? Ai la nguel co tinh tok？
+0.308	0.556	0.385	Ai la ngubi co tinh xiu? Gili thich hop I lh, nguii co Ti Vi va Hoal
+0.308	0.534	0.385	Tinbh toa minh thuing hay phit tinh cuGng: cin ngubi co Tir Vi do
+0.308	0.512	0.385	toa cung menh, Hoa Tinh G cung tit ich, thuing difn xust dE ban
+0.308	0.488	0.382	thin co dang ve ung dung sang quy. su de tp co ldc se noi giong t6）
+0.308	0.468	0.382	nhumng d6 lh lGic ds bi "n6 hoa cing tlm"， benh chimg ds xuat hifn
+0.308	0.446	0.385	Tuy chi lh phin tich ch tinh, nhumg nfiu mudin phin tich sfu hon dal
+0.305	0.423	0.387	biet nguoi nay tot hay xiu, thi cin phai phoi hop voi ti hoa, va xem
+0.308	0.402	0.338	xet them cic sao o cung phic dikc mndi co thf dua ra ket lujn！
+0.487	0.375	0.018	*
+0.346	0.340	0.346	Ngubi co Tir Vi toa minh o cung Ti thube thiy nhi cuc co
+0.308	0.320	0.385	tinh cau toin va hoi kem tinh ep bude nguoi khic, sau lumg bieu hien
+0.305	0.298	0.387	Noi ndi va hinh vi co phtp thc va li le, khing kho phat hien ho dal
+0.305	0.274	0.387	nhifu ISn sira d5i moi xhc dinh duoc hudng tur duy. tuy be ngoai 6n
+0.308	0.254	0.385	tSn nho nhi, nihung trong nfi tim khs nong niy. thai do doi voi cing
+0.308	0.234	0.382	vifc va sur nghiep la truy cu ve hoa le vi hoin mi- thim-chi se dsu
+0.308	0.212	0.385	tua via thir trude nhieu phuong ditn. Di ho c6 bitu hifn rat nhe
+0.305	0.192	0.387	nhang, nhumng bin than cing di nhifu Lin thay doil bat dinh, kift tac
+0.308	0.170	0.385	sau khi tuong tugng di cich phii co ve bE ngohi cuc ki tot dep, no
+0.305	0.116	0.021	362
+0.492	0.120	0.200	TRING CHAU TO SI DAE SO -TO HOA PHAI

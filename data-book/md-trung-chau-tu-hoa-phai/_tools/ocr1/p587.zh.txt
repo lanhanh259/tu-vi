@@ -1,0 +1,27 @@
+0.468	0.913	0.030	NOO
+0.320	0.852	0.033	TiiiN
+0.758	0.852	0.026	DAL
+0.323	0.788	0.030	MkD
+0.476	0.653	0.048	H.23
+0.264	0.625	0.528	（4） "Tha cung" phi Hoa Loc vi phi Hon Ki deu nhap "ngi
+0.208	0.602	0.067	cung"：
+0.268	0.580	0.524	La co toin that, thuoc hung. Neu Loc va Ki dong thoi nhap
+0.208	0.558	0.565	"tha cung"， la Song Ki xung "ngh cung".chng hung, co t6n thit bom.
+0.271	0.537	0.071	Vidu 1：
+0.271	0.512	0.520	Cung no boc phi Hoa Loe va phi Hoa Ki deu nhap cung
+0.208	0.490	0.178	menh. （xem hinh 24）
+0.271	0.468	0.071	Vidu2：
+0.271	0.440	0.520	Cung ng bic phi Hion LAc vh phi Hon Ki deu nhap cung phu.
+0.208	0.422	0.346	miu vi xung cung tat dch. （xem hinh 25）
+0.468	0.387	0.030	NGO
+0.323	0.325	0.033	nitN
+0.758	0.325	0.026	DAL
+0.320	0.262	0.037	MAO
+0.751	0.262	0.037	TUAT
+0.212	0.198	0.059	mufm
+0.323	0.198	0.037	DAN|
+0.502	0.198	0.067	OLKL0K
+0.628	0.198	0.097	1 DIEA TRACI
+0.480	0.127	0.045	H.24
+0.212	0.085	0.030	SRR
+0.494	0.090	0.297	TRUING CHAU TEV DAU SO-TUHOA PILE

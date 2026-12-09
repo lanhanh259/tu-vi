@@ -1,0 +1,33 @@
+0.216	0.918	0.309	6.1. KHAI NIEM CUNG TV HOA
+0.271	0.875	0.517	Khai niem "cung tr hoa" la mot bo phin trong khai nitfm
+0.216	0.852	0.572	"cung phi hoa"， duong nhien, y tuong cia cung tu hda som muGn
+0.219	0.830	0.561	cing si imng nghiem trong menh ban. Cung tu hoa la "khi tiet" cis
+0.223	0.808	0.558	ung vi nhur da thuat & trudc, cing co the xem no Ia "phan img"
+0.216	0.787	0.572	Day la vi lic bi xung kich hay khoi dong moi sinh ra hien tugng tu/
+0.216	0.763	0.052	hda.
+0.260	0.743	0.528	Musn ing dung Tir Vi Diu S6 cia Tu Hoa phai, trube tien
+0.216	0.655	0.572	"ty hba" feu co mit doc dao cia rieng no. Trong' sinh hoat cufc sing
+0.216	0.632	0.572	se c rit nhieu hien tuong khic nhau; nhumng "y tuong co bin" la co
+0.216	0.608	0.126	so cia ching.
+0.283	0.588	0.498	Gid thiat ong A cung tir nir d cung Stru, can cung tir na la A
+0.223	0.567	0.554	sinu, trong, cung tir nir c6 Thien Co, thifn tuong, tor hoa cia can At l
+0.216	0.545	0.572	Thien Co Hoa Loc, Thien Luong Hoa Quyin, Tir Vi Hoa Khoa, Thai
+0.216	0.522	0.572	Am Hoa Ki. Chn cir nguyin tdc niy, se xdy ra tinh hinh Thien Co
+0.216	0.498	0.435	Hda Loc, tie l cung tir nt co dong thai tu Hoa LAc.
+0.286	0.477	0.487	al gis thitt ong B co cung tai bach & cung Tuit, can cung，
+0.234	0.457	0.539	ihp Tuft: thien tuong to hoa cua can Gihp Ia: Liem Trinh Hoa Lol
+0.216	0.433	0.572	Phi Qusn Hoa Quyin, Va Khic Hoa Khoa, Thai Duong H6a Ki. 0
+0.219	0.412	0.569	day, can cung GiAp Tuit se khiein Phh Quin tu Hoa Quytn; noi mon
+0.216	0.390	0.383	cach don giin la, cung tii bach tu Hon Quyitn.
+0.271	0.368	0.517	Loi lky menh bin cia ong C dE lam vi du. ong C e6 cung tai
+0.216	0.345	0.569	bach tur Hoa Loc, con can cung phu the phi Hoa Ki nhip cung tal
+0.216	0.323	0.569	bach. Nhur vay rhin duyen khoi dong cung tai bach ty Hoa Lic la do
+0.216	0.302	0.572	Hoa Ki tr cung phu the phi nhap, day la dong thai tir hoa phi nhap
+0.219	0.278	0.569	dE lap day cai "h6 siu"， vi vay dong thai "tu Hoa Loe" Ia mot phan
+0.216	0.255	0.052	如g
+0.271	0.235	0.517	Cung tai bach la cira ngi giao dich de kitim tien muu sinh
+0.219	0.213	0.569	cing la noi bifu hien Joi noi va hanh vi doi ngogi, cho nen doi voi
+0.219	0.192	0.565	ong C, truong hop nay ngoai trir kha nang t6n that tien bac, con co
+0.223	0.172	0.558	mha vi vay ma co thai do "rhan nhin" dE tiep nhan nhing rai rim
+0.216	0.118	0.033	458
+0.494	0.122	0.294	TRUNG CHAU TU VE DAU SO-TO HOA PHAT

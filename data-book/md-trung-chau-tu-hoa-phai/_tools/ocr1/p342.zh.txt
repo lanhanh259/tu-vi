@@ -1,0 +1,17 @@
+0.212	0.920	0.576	luc va y kitn ve menh tao: anh chi em lic con nho rat nghich ngom.
+0.216	0.897	0.572	de bi ton thuong, nhung co tai ning, duoc nguoi ta xem trong; bin
+0.216	0.875	0.572	thain menh tqo caing hifu cuong o ben ngoai va canh tranh voil
+0.212	0.855	0.580	ngubi khac: tien menh tao kitm duoc se bi nguoi phoi nghu quan li.
+0.212	0.832	0.535	phai chi ra mot khoan tien Iin cho vifc chi dung trong gia dinh.
+0.275	0.787	0.442	Cung huynh de phi ll6a Quyin nhap cungno boc：
+0.208	0.697	0.327	nhung khong dein n6i mat kteim soit.
+0.275	0.545	0.468	Cung huynh df phi Hoa Quyin nhip cung din trach：
+0.275	0.523	0.513	Anh chi em ndm quyitn trong gia dinh, ldic cho me phan chio
+0.212	0.502	0.584	tai sin se co tranh chip, chi em dau & chung khong hoa hop: menh
+0.283	0.388	0.442	Cung huynh de phi Hoa Quyin nhip cung phic dirc
+0.283	0.368	0.498	Anh chi em co ning Iue quin Ii tai chinh, hop tiic lam in vo
+0.283	0.257	0.442	cung huynh de phi Hoa Quyien nhap cung phu miu
+0.279	0.237	0.506	Cha me la nguoi co ca tinh manh, thuing ci tranh chip, vies
+0.212	0.212	0.580	kit hon cia ho li quyet dinh dot ngot, kieu tiEng set ai tinh: anh chi
+0.219	0.192	0.565	em hieu thao voi cha me, nhumg hay cii li: menh to rat biet kicn
+0.219	0.172	0.450	Iien, thuonig kieim duoc tien trong tinh hinh canh tranh

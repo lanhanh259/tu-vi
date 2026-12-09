@@ -1,0 +1,35 @@
+0.216	0.920	0.572	cing la Hoa Loc: vi muon co thanh tich cao, cho nen ban se lay thai
+0.216	0.898	0.572	do nghiem tic dE hoc hinh, do cing la H6a Loc, v.v... Pham dong
+0.212	0.877	0.576	tam khci niem diu la tac dung cia Hba Loc! Vi chi quan, H6a Loc la
+0.216	0.853	0.572	tuong cat lot: nhung ve khach quan, Hoa Loc khong nhat thiet la
+0.216	0.833	0.569	turong cat loi, vi cing co the no la hoa cin cia nhimg hanh vi sai trai！
+0.271	0.810	0.517	Can nam sinh se dinh hinh moi rang buoc cia tur hoa d menh
+0.216	0.787	0.572	bin, co mong tuong, li tuong nguyen vong. muc tieu khong phai la
+0.216	0.765	0.572	chuyen xiu; nhung khong phai lic nao cing la chuyen tot, nhung
+0.212	0.743	0.576	Hoa Loc phin nhitu co Ioi cho ban thin, cho nen c6 nhin xep no vao
+0.216	0.720	0.156	loai tuong cat loi.
+0.271	0.668	0.517	Tin vin da de cip truing hop Hoa Lic d cung menh sinh ra
+0.212	0.647	0.572	hifu imng vi ch tinh nhu the nao, do chi la y tuong co ban ma thoil.
+0.216	0.625	0.572	NEu mubn cu the hda chi vt, liy trbng hop Liem Trinh Hoa Lic
+0.216	0.602	0.572	thd menh Jam vi du, ngubi niy se dong tam khoi nifm chuyen
+0.216	0.578	0.572	phong nha ling man, vi mudn bifu hifn bain tan nen menh tgo phai
+0.216	0.557	0.572	sieng ning hoc t6p, do xir sur khd cam tinh, lai co tinh hay quan tam
+0.216	0.535	0.572	chim sde nguoi khdc, cho nen c6 stre thu hit ngubi khdc gidi; co
+0.216	0.512	0.572	thuam vong hoat dong trong chinh gidi, ham mu6n Linh dao, c tinh
+0.216	0.488	0.572	thiin khdng chiu dhu hing, c6 se tnring kifm Igi Ifc trong cuc din
+0.216	0.465	0.569	r0i logn hodc ndo nhiet, thich chau ngoc qug bdu; ham mudn tinh
+0.216	0.445	0.572	cam rat manh me, nhung khong nhat thiet se theo dubi su thoa min
+0.216	0.422	0.572	tinh duc Diy la rhomg tinh chft cta trving hop Liem Trinh H6a
+0.216	0.400	0.572	Loc d cung menh truing hop cung huynh de holc d cac cung khdc
+0.216	0.378	0.160	se co y turong khac.
+0.253	0.355	0.532	：Tuy cac sao tmg o chc cung trong minh bin co do aring
+0.216	0.333	0.569	nhuroc khac nhau, nhung theo nim thang troi qua khien hoat ban
+0.216	0.312	0.572	chuyein dong, ka pham vinhiem vu va stirc anh huing cia tie hoa phi
+0.216	0.292	0.572	cho cic sao hinh hoa, hu6ng ha luic hoat ban chuyin dong, chc sao
+0.216	0.268	0.572	cia nguyen cuc.da chuyein hoa thinh minh bin bifu thi cuoc doi
+0.216	0.247	0.572	thuc, ve li luan, khong con lien quan din do cuong, nhurgc cia cac
+0.216	0.225	0.569	sao. Tirc li nol, o dia ban va nhan ban, khong luan sao cuing nhurgc，
+0.216	0.202	0.349	ma luan phi cung hoa tuong cia caic sao.
+0.275	0.148	0.513	Cuc ngi hinh la then chot quyet dinh sin khau cupe dori lom
+0.216	0.095	0.033	674
+0.491	0.102	0.297	TRUNG CHAUTU VI DAUSO-T（HOA PHAI

@@ -1,0 +1,40 @@
+0.209	0.936	0.391	Hoa Cál, Kiếp Sát, Tai Sát, Thiên Sát;
+0.209	0.915	0.606	Chí Bối, Hàm Trì, Nguyệt Sát, Vong Thấn. (Xem hình 49)
+0.456	0.879	0.041	WOO
+0.647	0.880	0.037	MUI
+0.817	0.878	0.041	THAR
+0.310	0.863	0.099	Dên, Ngo, Tul
+0.271	0.828	0.045	THIN
+0.825	0.828	0.035	DAT
+0.679	0.814	0.085	TL Fide, Sou
+0.402	0.794	0.185	An Tướng tiền chư tinh
+0.273	0.778	0.043	MAKD
+0.409	0.778	0.164	theo chi của lưu niên
+0.817	0.778	0.045	TUAT
+0.133	0.763	0.093	Moi, Mae, Mai
+0.275	0.733	0.041	DAN
+0.456	0.733	0.041	T0U
+0.828	0.732	0.035	TROT
+0.493	0.719	0.090	Thên, Tỉ, Thia
+0.456	0.673	0.066	H. 49
+0.207	0.612	0.567	1.8.43. Khấu quyết an năm sinh Bác Sĩ Thập nhị thần
+0.209	0.591	0.136	Nguyên văn:
+0.209	0.569	0.382	*+4t+*x;****.*..
+0.207	0.545	0.376	#7#xA*1;t0&4+4
+0.207	0.520	0.376	*******:******
+0.207	0.496	0.314	Bắc St thông minh Lực Sĩ quyền;
+0.205	0.475	0.320	Thanh Long hí khí Tiều Hao tiên.
+0.205	0.452	0.337	Tướng Quân uy và Tấu Thư phúc;
+0.205	0.432	0.330	Phí Liêm khẩu thiệt Hí Thân diên.
+0.205	0.407	0.297	Bệnh Phù Đại Hao giai phi cát;
+0.203	0.385	0.369	Phục Binh Quan Phú tương câu triên.
+0.203	0.365	0.123	Dịch nghĩa:
+0.201	0.339	0.346	Bắc Sĩ thông minh Lực Sĩ quyến;
+0.201	0.317	0.400	Thanh Long vui mừng, Tiếu Hao tiến.
+0.200	0.295	0.375	Tướng Quân oai vũ, Tâu Thư phúc;
+0.200	0.274	0.353	Phí Liêm điều tiếng, Hi Thắn thọ.
+0.200	0.253	0.364	Bệnh Phù, Đại Hao đều không cát;
+0.198	0.229	0.394	Phục Binh, Quan Phủ cũng rất phiến.
+0.196	0.182	0.645	Lấy can năm sinh định Lộc Tốn đã khởi Bắc Sĩ, chia ra thuận
+0.118	0.159	0.723	nghịch, theo thứ tự như sau: Lực S1, Thanh Long Tifu Hao, Tưống
+0.120	0.122	0.232	KHÂM THIÊN GIÁM BÍ CÁP

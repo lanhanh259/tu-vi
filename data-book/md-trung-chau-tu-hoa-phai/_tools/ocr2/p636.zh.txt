@@ -1,0 +1,36 @@
+0.308	0.918	0.387	cung am, cac cung duong chi ve "danh'， ckc cung am chi vE "loi™，
+0.308	0.899	0.387	cho nen thong thuing ti hoa nhip cung am se kitim dupc titn, nhat
+0.308	0.879	0.385	ia Loc, Quytn, Khoa phi nhip bin cung huynh di, n6 boc, phu mlu）
+0.308	0.857	0.221	tit ach, la g tuong: at se kitim dupe tien.
+0.349	0.833	0.346	NEu Lie QuyEn phi nhfp cung Nie nit la s6 am, tuy se kitim
+0.308	0.813	0.387	durpc tien, nhung vi xung cung ditn trach, do d6 chi ra qus nhieu，
+0.308	0.791	0.385	ma tifn kitin dupc thi it, c6 hitn tugng "uuat sieu". Xft o goe di
+0.305	0.771	0.387	khsc, tirc la dSu tu lin, nhung thu h5i w trong thoi gian ngin ral
+0.346	0.727	0.349	Lic nhip cung tir nG lh tuong cit Ioi gih trudc mdt. Vi du bo
+0.305	0.705	0.390	voin ra Lam in, trong thuc sE nim nay thu hoi vn khong nhieu, thi
+0.305	0.684	0.390	khong the noi lh co lot, vi viy qua nim sau tsi xliu clt hung the' nio
+0.308	0.662	0.387	se co dnh hubng rit Km din vife diu tu cia nlim nay. NEu nim sou
+0.305	0.638	0.390	Loe nhap cung huynh de hay cung no be lh cha ve co Iot, quyet
+0.308	0.618	0.387	dinh dfu tur cia nim nay lh ding dln nhuog nitu nim sau LAc
+0.308	0.594	0.387	QuyEn nhap chc cung duong, ma Hos Ki nhdp cung huynh de hay
+0.305	0.574	0.390	cung no boc, thi nim sau ching duoe gi, tren thoe df lh B6 voin rat
+0.308	0.554	0.038	nhifu！|
+0.349	0.530	0.346	Ngobi ra, con co mft dim cin phbi cha y, Nic Loc nhip cung
+0.308	0.510	0.387	nir ni vh xung cung difn trach, oe kitin dupe tien nhumg cing se tieu
+0.308	0.488	0.387	xai het. Hon nira, cung tir nir cin chi vE dio hou, se tieu xai tien vi
+0.305	0.463	0.390	nguoi khdc gidt, nhu nha ving giiu mi nhin （ni minh co the nubil
+0.305	0.443	0.390	trai tre）， hojc la hao tai trong chuytn tinu sfc. Cho nin LAc Quyin mi
+0.308	0.423	0.385	nhap bsin cung huynh de. no boc, phu mlbu, sit ich la tst nhat, neu
+0.305	0.399	0.256	nhip cung ditn trach thi sf mang ten ve nhia
+0.349	0.375	0.346	NEu Loc Quyin nhap cung im, ma cung niy tur Hoa Ki, la
+0.308	0.355	0.387	nuong se kitimn durge tifn, nhung kitin dupc tifn Lai tifu xai het, nhu
+0.308	0.338	0.195	in uong, mua shmn hole tsi diu tu.
+0.349	0.313	0.346	Lic Quyen nhip cung im chi vE kitim dupc tien, nhumg H6a
+0.308	0.291	0.387	Ki nhap cung difn trach hofe cung mfni, la y tuong: ban thin se tieu
+0.308	0.268	0.387	het s6' tien kitin duroc. Tirc tir Loc Quyin mi tim noi chuyin phi H6a
+0.308	0.247	0.387	Ki nhap, thi co the biet hubng di cia tiin kitim dups, tieu diung vio
+0.308	0.226	0.387	chuyen gi. Vi du nhu Lie nhip cung phiu miu, Quyin nhip cung
+0.308	0.205	0.387	huyni de la chi ve it se kitim duoc tifn, nhumg ntlu hubng chuyEn
+0.308	0.180	0.387	phi Hoa Ki la nhap cung thien di va xung cung menh, hodc nhap
+0.308	0.163	0.382	cung difn trach, thi chi ve sii tin kitim dupe bi bin than titu xai het.
+0.497	0.120	0.197	TRENG CEAE TE N DAU SO-T（HOA PHAT

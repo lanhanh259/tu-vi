@@ -1,0 +1,32 @@
+0.349	0.918	0.346	- Liêm Trinh tự Hóa Lộc để chây máu; Liêm Trinh tự Hóa
+0.308	0.897	0.387	Quyền, dễ bị máu ứ bâm tím (hoặ: Liêm Trinh không Hóa Quyền mà
+0.308	0.877	0.387	đồng cung với sao Hóa Quyền khác); Liêm Trinh tự Hóa Kị, dễ bị nội
+0.308	0.852	0.046	thương
+0.351	0.832	0.308	- Độc phẩm (như ma tủy, morphine, thuốc lá...), trái cây.
+0.349	0.811	0.344	- Máy vi tính, tủ lạnh, tủ đông, máy giật, máy lạnh, đỗ điện
+0.308	0.788	0.057	gia dụng
+0.346	0.747	0.100	5.2.7. Thiên Phủ
+0.354	0.704	0.333	Ngũ hành thuộc Mịu thố, là "Lộc khô" (kho lộc)"; chú vẽ đ3i
+0.315	0.684	0.372	ai (Trời sinh vạn vật để nuôi dưỡng con người X.1. X lừ NA
+0.308	0.660	0.179	Thiên sinh vẹn vột đi dưỡng nhân).
+0.346	0.636	0.349	- Có thể nuôi gia súc, trông cây: đặc săn vùng núi; thổ sản (vi
+0.308	0.616	0.387	dụ như nấm hương, mãng tre, khoai lang, nấm mèo (mộc nhĩ), đậu |
+0.308	0.593	0.103	phộng (lạc), v.v...
+0.349	0.571	0.344	- Ưa sĩ diện (dàn dụng hoàn cảnh sinh hoạt), chủ trọng cách
+0.310	0.554	0.379	in mặc (nữ mệnh có thể thích may vá, đan móc, đi đạo silu thì, mua
+0.346	0.505	0.349	- Ứng ở cơ thế con người chú về tì (tuyến tuy), vị (dạ dày)
+0.308	0.485	0.069	"thuộc thố".
+0.346	0.444	0.092	5.2.8. Thái Âm
+0.346	0.399	0.346	Ngũ hành thuộc Quý thùy; hiên thục, ngọc khiết bằng tâm,
+0.305	0.377	0.159	người mẹ, chủ về điên trạch.
+0.349	0.355	0.341	- Nhập cung điên trạch thấy Hóa Kị, chủ về xem trọng tiên
+0.310	0.335	0.379	bạc (cung điển trạch là "cộng tông lục vị" của cung tải bạch), nhà cửa
+0.308	0.311	0.044	sach se.
+0.346	0.291	0.277	- Mặt trăng mọc, mặt trăng lện, chủ về "dịch mã".
+0.346	0.271	0.346	- Chú về du lịch, tiệm ăn lớn, nghé cho thuê (phòng, nhà, xe
+0.308	0.247	0.118	gắn máy, xe du lịch).
+0.351	0.226	0.336	• Xinh đẹp, sạch sẽ: Đồ trang điểm, đỗ dùng thanh khiết, ý
+0.313	0.207	0.359	hục thời trang, đó trang sức, giải phẩu thậm mĩ, làm đẹp, làm tóc
+0.346	0.184	0.346	- Ứng ở cơ t-F con người: Kinh nguyệt phụ nữ, mắt (quang
+0.308	0.162	0.056	minh), da.
+0.305	0.113	0.023	570

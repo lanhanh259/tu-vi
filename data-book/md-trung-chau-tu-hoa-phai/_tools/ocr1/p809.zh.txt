@@ -1,0 +1,23 @@
+0.275	0.920	0.513	Thuat so gia co dai dhia muoi hai dja chi lam ba nhom: Dan，
+0.216	0.898	0.572	Than, Ti Hoi la "Ti Thong Sinh"， cing goi lia "Tir Vuong Diar: Ti，
+0.216	0.877	0.572	Ngo, Mio, Dfu la "Ti Moc Duc"； Thin, Tuat, Siru, Mii la "Tu Mo
+0.216	0.855	0.572	Kha". "Ti Moc Duc" con goi la "Ti Bai Dia"， do di co the noi "bai
+0.216	0.832	0.572	djar, tire la noi Ti, Ngo, Mio, Diu. Ti la "bai dio" cia moc; Nge la
+0.216	0.812	0.572	"bai dia" cia kim: Mio la "bai dia" cia hoa; DSu la "bai dia" cia
+0.216	0.790	0.108	thiy va th6.
+0.268	0.767	0.524	Tai sao goi la "sinh gip bai dia"？ Cain phai liy "nap am cia
+0.216	0.743	0.572	sung manh" lim co so. Neu cung minh d cung Ngo. tic la "sinh gip
+0.216	0.723	0.572	bai dia". Trong Ti Vi Btiu Sf todn tfp phian chi doan phi vin niy noi
+0.208	0.698	0.580	Isy "nim sinh rap am" Lim chusin, la khong ding phai lsy “cung
+0.212	0.677	0.227	menh nap am" lam chufin.
+0.212	0.545	0.572	ngohl md thol. Nfu theo thuydt cia Trung Chlu phai Vuong Dinh
+0.216	0.523	0.572	Chi, cac sao chi ve bith dong rat so gip bai dia, vi du nhur Thien Co.
+0.216	0.503	0.572	Cu Mon J cuing Mio. Neiu li Dinh Mio, nap am Dinh M5o thule
+0.212	0.412	0.576	thiy nhi cuc va th6 nga cuc cung menh o Diu, pha vin Jei luGn
+0.212	0.323	0.576	hop voi chc sno chi ve bien dong nhur Thiat Sat, Phd Quan, Tham
+0.212	0.303	0.576	Lang, Thien Co, Cy Mon va che sao hinh ki, mbi thuoe pham vi img
+0.212	0.280	0.086	nghiem？
+0.275	0.258	0.506	Dudi day xin dura ra mot vi du thuc tE an menh o dat "Tu
+0.219	0.238	0.223	3oi dEban doctham khio：
+0.268	0.215	0.517	Duong nam, sinh gio Dian, ngay XX, thang 10, nam Nham
+0.212	0.192	0.223	Ngo （1942） （Xem h inh 71）

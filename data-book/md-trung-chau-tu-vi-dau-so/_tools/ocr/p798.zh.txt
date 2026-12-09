@@ -1,0 +1,34 @@
+0.213	0.934	0.353	19. TU VI （can Nhim Hba QuyEn）
+0.215	0.886	0.610	Ti Vi Hoa Quyen. giong nhu hoang de dich than chi tri xili
+0.137	0.866	0.688	chinh su, cho nen thuong de khieh cho bang nha cam thay khimg
+0.137	0.844	0.689	xir suy nghiem cin la khong dugc: xet o mot goc do khac, do la co khi
+0.137	0.823	0.628	the birc ngubi Day la dac diem Ion nhat cua Tu Vi Hba Quyin
+0.217	0.799	0.611	Do co dac diem nay nen nguti Tir Vi Hba Quyin thu menh
+0.137	0.778	0.695	rat vat va ma it duyen voi nguoi, boni vi o ben ho se bi ap luc, bat ke
+0.137	0.756	0.697	la thuong cap hay ngvori dubi quyEn deu cam thay khing duo thoai
+0.137	0.733	0.699	mai, chi ngubi ngoai cuoc moi co the tan thuong ho. Nguoi Ti Vi
+0.137	0.711	0.699	Hba QuyEn thuong hay oan trach sao minh qua vat va ma chang
+0.138	0.690	0.331	dugc gi. nguyen nhan la o day.
+0.218	0.667	0.622	Hoa Quyen chi ve quyEn lurc thuc te, cho nen Ti Vi Hia
+0.137	0.644	0.705	Quyen se ganh vac cong viec cu the, tat nhien menh tao cimg co nang
+0.136	0.622	0.710	Iuc mot minh dam trach cong viec. Nhung ha cung menh la Ti vi
+0.138	0.601	0.710	Hba Quyn, thi cung tai bach at se la Vi Khic Hba Ki, do do khimg
+0.138	0.576	0.713	thich hop tu kinh doanh Iam an. Day la khuyet diem Kon nha cia Tir
+0.138	0.555	0.713	Vi Hba QuyEn, bbi vi ban than ho dam lam dam chiu, chi co the lam
+0.138	0.531	0.710	viec cho ngubi khac, ma khong mang thong minh tai trl cia minh ra
+0.138	0.508	0.318	muru cau Igi ich cho ban than.
+0.215	0.488	0.637	Ban than Tir Vi von da co ssc thai doc doan, ytu ghet dau co
+0.136	0.464	0.717	tinh kich dong, sau khi Hba Quyin thi tinh da kich dong cang thng
+0.135	0.439	0.715	do do thuring anh huing den tai lanh dao cia he. Bot vi ngudi gion
+0.136	0.416	0.649	phat huy tai lanh dao thi khong nen kich dong va uong buong
+0.216	0.395	0.637	Ban than Tir Vi vbn co dic tinh bao dung chiu dung sau khi
+0.136	0.373	0.717	Hba Quyen thi dic tinh nay cang duoc phat huy, cho nen de tha thi
+0.136	0.350	0.622	cho dbi phuong khitn ngubi ta nhieu hic cam thiy batngo.
+0.214	0.308	0.641	Tir Vi aoc toa, Hoa Quytn 6 hai cung Ti hosbc Nge, a se Bp
+0.135	0.283	0.721	Kinh Duong, Da La hoac dong do vbi Kinh Durong: Tham Lang dlc toe
+0.133	0.261	0.723	d dti cung hai "Liem Trinh, Thien Phi"， ma Thien Phui H6a Khoa, hot
+0.131	0.239	0.723	"Vi Khic, Thien Tudng" ma Vi KOhnie Hba Ki. Cho nen ngoai rhomg
+0.133	0.219	0.721	dic diem Cia Tir Vi Hoa QuryEn, vE phurong din w nghitp com cb ake
+0.133	0.195	0.721	thsi dac biet cia Thien Phi Hba Khoa. Ed ia xem trong ury tn, d mer
+0.133	0.173	0.719	mise d3 nhat dinh ho kha bao thil, nhido vay di giho bot ngay heet do Ve
+0.135	0.148	0.569	KhGic Hba Kimang lai. Chi c bieu hitn teu xad ang phd.

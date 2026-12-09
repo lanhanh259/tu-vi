@@ -1,0 +1,33 @@
+0.308	0.918	0.236	6.4. LUẬN ĐOÁN TAI ÁCH BÁT NGỜ
+0.349	0.874	0.195	6.4.1. Điềm tượng tai ách bắt ngờ
+0.349	0.830	0.344	Theo Tứ Hóa phái, cung quan trọng dùng để xem sự cố tai
+0.308	0.806	0.385	ách bất ngò, đương nhiên phải lãy băn cung mệnh, đi, tử, điên làm
+0.308	0.786	0.387	chú: bởi vì bốn cung này là cung tử chính. Cung tử chính là chủ vẽ
+0.308	0.764	0.385	các sự tình như di động, đời chuyến, địch mã, bất ngò, tai ách; do đó
+0.308	0.742	0.385	muốn luận đoán tỉnh trạng có ý thức thay đãi và tai ách bất ngò hay
+0.308	0.721	0.241	không, thì phải dùng bốn cung này đễ xem.
+0.349	0.699	0.344	Còn có một phương pháp đơn giản khác dùng để luận đoán
+0.308	0.677	0.387	"tai ách bất ngờ", đó là lấy cung vị quan lộc (tức cung phu thể) của
+0.308	0.655	0.385	cung thiên đi, nữu nó phí Hóa Kị nhập các cung như huynh đệ, nô
+0.308	0.631	0.385	bộc, mệnh, thì có thế đoản định là có tai ách bất ngò; nếu nó phí Hóa
+0.308	0.611	0.385	Kị nhập cung tài bạch, cung phúc đức thì không sao; nếu nó phí Hóa
+0.308	0.591	0.385	Kị nhập cung phụ mẫu và xung cung tật ách, nhập cung quan lộc và
+0.308	0.566	0.385	xung cung phu thể thì tai ách ắt sẽ năng. Xem cung phu thê phí Hóa
+0.308	0.544	0.292	Kị rơi vào cung nào, đó là nguyệt lệnh của số tai ách.
+0.346	0.522	0.349	Ngoài ra, cung thiên di của lưu niên phi 1 lốa Kị xung cung
+0.308	0.500	0.385	mệnh của nguyên cục, cung quan lộc của nguyện : ạc, hay cung điên
+0.308	0.478	0.385	trạch của nguyên cục, đêu có tai ách. Phép luận này cứ mỗi muời hai
+0.308	0.456	0.385	năm thì có một lân, cho nên phải lấy đại vận để phân biệt. Xem lúc
+0.308	0.434	0.385	cung thiên đi của lưu niên phí Hóa Kị xung cung mệnh, cung quan
+0.308	0.412	0.385	lộc, hay cung điên trạch của nguyên cục, sao Hóa Kị này đồng thời
+0.308	0.391	0.385	cũng phải ở một trong các cung mệnh đi tử điên của đại vận, hay
+0.308	0.369	0.385	đông thời xung một trong các cung mệnh đi từ điên của đại vận. So
+0.308	0.347	0.387	sánh các trường hợp trên, thì xung cung mệnh nặng hơn xung cung
+0.308	0.325	0.385	điên trạch; trường hợp xung cung quan lộc tuy sẽ xảy ra, nhưng tai
+0.308	0.303	0.156	ách sẽ không nghiêm trọng.
+0.349	0.261	0.344	Tóm lại, những tôn hại bất ngò đêu có liên quan đến các
+0.308	0.239	0.387	cung: mệnh, thiên di, điên trạch và tử nữ; còn bệnh tật phát đột ngột
+0.308	0.217	0.387	hoặc bệnh ngâm đột nhiên trở nặng và thậm chí nguy hiểm đến tánh
+0.305	0.195	0.387	mạng thì phải xem xét tuyến "nô huynh". Còn can cung tật ách khiến
+0.308	0.175	0.387	Hóa Kị nhập cung mệnh, thường thường chủ về bệnh tật bấm sinh
+0.667	0.123	0.023	789

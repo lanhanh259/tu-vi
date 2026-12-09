@@ -1,0 +1,37 @@
+0.351	0.919	0.341	Phảm tài tinh nhập cung mệnh, là chủ vẽ khó tránh cô khắc,
+0.310	0.894	0.385	Vũ Khúc cũng là tướng tỉnh, phải nữ không nên thủ cung mệnh.
+0.310	0.874	0.385	nhập cung lục thân cũng không tốt, dễ bị cô độc, trong sinh kể túi bị
+0.310	0.850	0.382	trống rổng, nhưng phải có Dương Nhận (tức Kinh dương) hoặc Đà
+0.310	0.832	0.364	La đông cung, mới chú vẽ cô độc, nếu không sẽ chủ về tính cương
+0.349	0.806	0.346	Vũ Khúc ở cung mệnh, Phá Quân ở cung thân, hoặc Vũ Khúc
+0.308	0.786	0.387	ở mệnh thân đông cung. phần lớn đều rời xa quê hương, là người lập
+0.308	0.766	0.387	thân bằng tay nghề giỏi, suốt đòi nhiều thành bại, nhiều vất và, khỏ
+0.308	0.744	0.069	được đắc ý.
+0.349	0.721	0.346	Vũ Khúc luận về tiến bạc, thích hội hợp Tham Lang, nhất là ở
+0.308	0.699	0.385	can Kì, vận Ki, Lộc Quyến cùng vào bản cung, là chủ về "thiên tài"
+0.308	0.677	0.385	(tức tiên thu nhập không thường xuyên), hoạnh phát: gặp Lộc Tôn,
+0.310	0.655	0.305	Thiên Mã cùng tốt, nhưng phải kiếm tiến ở phương xa.
+0.349	0.633	0.344	Vũ Khúc là một sao kiêm cả động lẫn tinh: vì khi có tâm tinh
+0.308	0.611	0.385	tốt thì nó có thể bãt động, còn lúc tâm tỉnh không được tốt, thì cô độc
+0.308	0.589	0.210	không vui, nên goi nó là "sao quả tú".
+0.346	0.569	0.349	Vũ Khúc Hóa Lộc nhập cung mệnh, cung tải bạch hoặc cung
+0.308	0.545	0.387	điển trạch, là ý tượng: rất biết kiểm tiên, cuộc đời không bao giò rầu
+0.308	0.525	0.126	lo vì không có tiên xài.
+0.346	0.502	0.346	Vũ Khúc Hóa Lộc nhập cung tải bạch nhất định kiếm được
+0.308	0.480	0.385	tiến, nhưng phải xem tính tinh của sao, ý tượng của sao hóa để đoán
+0.308	0.458	0.192	đựa vào cái gì mà thu được lợi ích.
+0.346	0.438	0.344	Vũ Khúc Hóa Quyên nhập cung mệnh, là người có tính
+0.308	0.418	0.385	cương cường. (Hóa Quyến là tướng tinh) nam mệnh không được
+0.308	0.394	0.382	nhập cung phu thê (chủ về tính cương cường). Nếu nhập cung lục
+0.308	0.374	0.385	thân, là ý tượng; vị lục thân này nấm quyên, nữ mệnh không được
+0.305	0.350	0.100	nhập cung mệnh:
+0.346	0.328	0.349	Vũ Khúc Hóa Quyên không được nhập cung tật ách, sẽ chủ về
+0.308	0.308	0.385	bị nhiều tai ách trên co thể, nhất là nữ mệnh phần nhiều dễ bị hư thai.
+0.308	0.283	0.372	(Tướng tinh không được nhập cung tật ách, nữu không sẽ là tai ách.) |
+0.346	0.266	0.346	Vũ Khúc Hóa Khoa, chủ về tiên tài, là sao chỉnh tài (tiên thu
+0.308	0.242	0.210	nhập bình thường), nhưng hơi vô lực.
+0.344	0.222	0.349	Vũ Khúc Hóa Kị, bất luận nam nữ, không được nhập cung
+0.308	0.199	0.385	quan lộc xung cung phu thê, là ý tượng: muốn kết hôn khá khó khăn.
+0.308	0.178	0.385	hoặc sau khi kết hôn lại lí hôn, vì Hóa Kị là sao quả tú, là ý tượng: cô
+0.308	0.155	0.026	qua.
+0.305	0.114	0.079	THIÊN CƠ LEÊN

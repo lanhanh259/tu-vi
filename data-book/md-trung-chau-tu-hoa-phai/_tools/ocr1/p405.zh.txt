@@ -1,0 +1,28 @@
+0.275	0.920	0.216	Cung ni bocty Hoa L6c
+0.275	0.900	0.506	Giao du ban be co tfen, co dia vi, ban be doi xir voi nhau tot dep.
+0.271	0.878	0.517	Rat co y tir voi ban be, qua lai tfen bac, ban be khong tra cang
+0.216	0.855	0.572	khong de bung: la ngubi tot qua mirc, khong so do tinh todn v6i ban
+0.216	0.835	0.026	be.
+0.271	0.812	0.517	Giao du rong nhitu ban be, hop tac voi ban be de kitim duoc
+0.212	0.792	0.428	ten. （Xin xem thim muc lien quan trong chirong 6）
+0.216	0.678	0.561	rurgng: se ket hon som, nhung khong nen qua lgi tien bac voi ban be.
+0.283	0.658	0.498	Veu dong thoi cung no boc phi H6a Ki nhap cung tai bach, l
+0.227	0.638	0.242	tuong: doi dsi ban be rat tot.
+0.271	0.612	0.517	Nfu H6a Ki xung cung mfnh holc xung cung dien trach, la y
+0.216	0.592	0.428	turong: ban be se lim hao ton tfen bac ctia menh tao.
+0.268	0.570	0.520	NEu H6a Ki xung cung tam hop cia cung menh, bon be se
+0.219	0.548	0.569	lam hao tdn tfen bgc cia menh tgo; nhung nfu Hoa Ki nhap cung
+0.216	0.525	0.572	dfin trach, Ia y tuong: co co hoi kifim tfen, ben be se noi cho menh
+0.216	0.503	0.074	too biet.
+0.275	0.458	0.409	Cung no boe phi H6a Loe nhap cung dien trach：
+0.275	0.437	0.509	C6 the hop the, ban be co the gitp menh tao kitm tfen, cing
+0.216	0.370	0.335	s tink trang song chung nhur vo chiong：
+0.275	0.350	0.450	C6 thu nhap cia td nghitp dt chi dung trong gia dinh.
+0.275	0.305	0.405	Cung n6 b6c phi Hoa Loe nhip cung phic dirc
+0.271	0.285	0.517	Co phic Sm cia t6 tien, phac trach t6t, sur nghitp co the phat
+0.216	0.263	0.134	trien thuan loi.
+0.268	0.242	0.520	Menh tgo c6 duyen vGi nguoi khic gidi, de co dho hoa xen
+0.216	0.220	0.130	vio hon nhin.
+0.268	0.200	0.520	Bin be co the gitip cho su nghiep cia ngubi phoi ngiu phat
+0.216	0.175	0.048	trien.
+0.494	0.132	0.286	TRING CHAUTT M DALSO-TI HOA PA

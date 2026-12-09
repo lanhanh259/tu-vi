@@ -1,0 +1,30 @@
+0.271	0.918	0.320	Sau ket hon, soing vui ve, de phat phi.
+0.275	0.875	0.428	Cung phu mau phi Hoa Loc nhip cung phic dic
+0.271	0.852	0.520	Cha me tinh tinh coi mo, thich giao tE, xem trong chuygn
+0.212	0.830	0.584	hubng thuw, ua the difn, vi musn chifm cam tinh ma tieu xai ten rat
+0.212	0.807	0.078	rong rai.
+0.271	0.720	0.242	Cung phu miu tu Hoa Loc：
+0.271	0.698	0.498	La ngubi co khi do lom, co the lim cha hoic o ctp chi quan.
+0.275	0.677	0.513	Thong minh, thinh tich tot: lic con di hoe duroe thily co
+0.208	0.652	0.383	thuong yfu; lic di lim dugc moi nguoi men.
+0.275	0.630	0.401	Co phic fm cta t6 tien, nhurg khong gitr durgc.
+0.271	0.610	0.517	Cha me l nguoi khiem tom, co tinh doc ISp, c duyin voi
+0.208	0.585	0.502	nguei chung quanh, con co khiu tal, rong rai mi nhiet tinh.
+0.268	0.565	0.524	Ngwii phdi ngau xuat thin ti gia dinh giu co. （Xin xem
+0.208	0.542	0.316	them muc lien quan trong chuong 6）
+0.268	0.497	0.309	（2） Cung phu miu phi Hon Quyim：
+0.271	0.475	0.428	Cung phu mlu phi H6a Quyin nhap cung menk：
+0.268	0.452	0.524	Menh tao nb Juc Iam vifs, c the duoc cha me, trudng boi
+0.212	0.430	0.457	quon tam vi h& tro. qus trinh truong thanh rat dicy.
+0.264	0.408	0.309	Li nguii wa chi l. khong chiu thua.
+0.264	0.383	0.528	Lic menh tgo di doi no. phai lam mjt "nghu"， nhumg cing
+0.208	0.362	0.309	khong nhat dinh ngubi ta se tra do.
+0.275	0.317	0.454	Cung phu mlu phi H6a Quyien nhap cung huynh des
+0.275	0.295	0.517	Anh chi em phin nhitu la ngubi co tai nang, tinh tinh cuong
+0.208	0.272	0.331	nghi, co tic phong lim viec qua quyet.
+0.264	0.250	0.532	Cha me day di anh chi em menh tqo kha nghiem khdc, phian
+0.208	0.227	0.361	nhfeu phai canh tranh voi ban be dong su.
+0.279	0.205	0.364	Cha me co the chu cap cho sinh ke gia dinh.
+0.275	0.183	0.394	Giira cha me thuing xay ra tranhchip y kien.
+0.275	0.138	0.442	Cung phu miu phi H6a Quyin nhip cung phu the：
+0.491	0.095	0.305	TRUNG CHAL TO VE DAU SO-TUHOA PHI

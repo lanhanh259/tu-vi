@@ -1,0 +1,36 @@
+0.250	0.935	0.617	Nêu cung điến trạch của lưu niên gặp Liêm Trinh Hóa Kị. căn
+0.174	0.913	0.695	ten tet các sao của cung tật ách, để phòng bị nạn tai tật bệnh, hoặc
+0.172	0.893	0.242	người trong nhà bát an.
+0.242	0.853	0.146	(7) Thiên Phủ
+0.242	0.831	0.627	Thiên Phú thủ cung điểến trạch. thông thường đều chủ về có
+0.168	0.810	0.703	nhà cửa của ông bà cha mẹ để lại, mà còn có thế giữ được và cũng tự
+0.168	0.788	0.111	mua được.
+0.240	0.767	0.631	Thiên Phủ gặp Văn Xương, Văn Khúc hội chiều hoặc đồng
+0.166	0.746	0.705	độ, gọi là "Văn tinh nhập trạch"; lại gặp sao lộc, chủ về kinh doanh
+0.164	0.723	0.707	nhà cửa có lời; không gặp sao lộc, thi chủ về trong nhà có người học
+0.164	0.701	0.296	cao, có thế vinh tông diệu tố.
+0.238	0.680	0.635	Thiên Phú hội Hồng Loan, Thiên Hi, Long Trì, Phượng Các,
+0.162	0.658	0.444	chú về mệnh tạo ở nhà lớn cũ mà xinh đẹp.
+0.236	0.637	0.637	Thiên Phủ hội Kinh Dương, Đà La, chủ về tranh chấp địa sản,
+0.160	0.615	0.653	hoặc chủ về mua nhà cửa đất đai nhưng giao dịch không thành.
+0.232	0.593	0.641	Thiên Phủ gặp Hòa Tinh, Linh Tinh, nhà ở không yên tịnh;
+0.158	0.572	0.713	nếu gặp thêm sát tinh, Địa Không, Địa Kiếp, Đại Hao, chủ về hỏa
+0.158	0.549	0.271	hoạn, hoặc sự bóng sự gió.
+0.232	0.527	0.641	Thiên Phủ gấp Địa Không, Địa Kiếp, Đại Hao, chủ về nhà cửa
+0.156	0.505	0.715	phả tán; cung điên trạch của lưu niên mà gặp kết cấu tinh hệ dạng
+0.154	0.482	0.622	này thì nên để phòng người trong nhà mắc bệnh mà phá tài.
+0.228	0.440	0.129	(8) Thái Âm
+0.228	0.416	0.645	Thái Ăm thủ cung điến trạch, nhập miếu thì nên ở làng quê,
+0.150	0.393	0.520	cũng chủ về nhà ở yên tịnh, có cảnh cây có hoa lá.
+0.224	0.371	0.649	Thái Âm nhập miếu chủ về có đất đai nhà cửa của ông bà cha
+0.146	0.347	0.729	mẹ để lại: hãm địa thì hơi ít; nếu lại gặp các sao sát, hao, chủ về ông
+0.142	0.326	0.733	bà cha mẹ không có đặt đai nhà cửa để lại, hoặc đất đai nhà cửa của
+0.144	0.303	0.273	ông bà cha mẹ bị phá tán.
+0.222	0.280	0.653	"Thái Âm, Thiên Đăng" đỗng độ, chủ về không có đất đai
+0.138	0.256	0.737	nhà cửa của ỏng bà cha mẹ, hoặc tuy có mà bị phá tán, về sau mới
+0.136	0.233	0.314	tay trắng làm nên rồi tự mua.
+0.214	0.210	0.659	"Thái Ảm, Thiên Cơ" đồng độ, địa sản thường hay thay đối,
+0.127	0.187	0.749	hoặc chủ về lúc nhiều lúc it. Cung điển trạch của lưu niên mà gặp hai
+0.125	0.163	0.729	sao này nhập thú, chủ về có tình huống chuyển đời hoặc đi chơi xa.
+0.119	0.111	0.041	399
+0.474	0.118	0.398	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI

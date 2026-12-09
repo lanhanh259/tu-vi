@@ -1,0 +1,37 @@
+0.131	0.937	0.725	Thien Tai hoi hop. thi thich hop lam cong tac van nghe. Neu gap
+0.131	0.914	0.725	Ham Tri, Thien Dieu, Hong Loan, Thien Hi, thi nen theo nganh nghe
+0.131	0.893	0.723	thuat bieu dien. Gap Thien Ma thi thich hop lam nghe huong dan du
+0.129	0.871	0.049	lich
+0.207	0.848	0.649	"Liem Trinh, That Sat' dong do d cung su nghifp, rat thich
+0.131	0.825	0.725	hop gia nhap quan doi. canh sat, hai quan, cac cong viec giam sat va
+0.131	0.803	0.725	ki luat, cong tac bao an. Neu gap Van Xuong. Van Khic, hoic Long
+0.131	0.781	0.727	Tri, Phuong Cac, thi nen co nghe chuyen mon de muu sinh. Neu lai
+0.131	0.757	0.725	gip Thien Nguyet, va co hai sao van vay chieu hoicdong d6, thi lam
+0.131	0.735	0.725	bac si ngoai khoa, thay thudc, y su vE trat da. Neu co Thien Tru dong
+0.131	0.712	0.725	do, thi co the theo nganh am thuc. Neu Liem Trinh Hda Ki, thi thich
+0.131	0.689	0.725	hop gia nhap quan doi hay canh sat, cing co the lam nhimng cong
+0.131	0.667	0.283	vifc co lien quan den mau.
+0.207	0.624	0.150	（7） Thien Phi
+0.209	0.599	0.647	Thien Phi thu cung su nghiep, nhap mieu, duoc cat tinh vay
+0.131	0.577	0.727	chieu, chi vE su nghiep phat trien, co thanh huu. Neu d ham dia, hoi
+0.133	0.555	0.723	Van Xuong, Van Khic, co nhan cho rang bat qua chi la vien thu lai，
+0.131	0.532	0.489	hirc nguoi trong coi ve van thu cia huyen phi.
+0.209	0.509	0.649	Neu Thien Phu d cung sur nghiep, gip Loc Ton, Thien Ma，
+0.131	0.487	0.725	chi vE co the lam an kinh doanh ma trd nen giau co, nhung khong
+0.131	0.464	0.667	nen sang lap su nghiep moi, chi nen tiem tien tir cuc dien da co.
+0.209	0.440	0.647	Thien Phi Hoa Khoa, thich hgp lam viec trong nganh tien te，
+0.131	0.419	0.723	tai chinh, ngan hang, hoic tu kinh doanh, it nhat cing mot minh
+0.131	0.397	0.493	dam trach cong viec, nhug khong nen dau co.
+0.207	0.374	0.647	Thien Phi gip sat tinh, thich hop theo nganh cong nghiep: co
+0.131	0.352	0.725	Dia Khong, Dia Kifp dong do, trai lai se chi vE co nghi luc kinh
+0.131	0.329	0.643	ngudi trong vifc phat trien su nghifp trong gibi cong nghiep.
+0.207	0.307	0.645	Thien Phi cd hai thuong cach giau co trong sy nghiep nhu
+0.131	0.283	0.045	Sau：
+0.209	0.262	0.643	Mot la， "Thien Phi, Vu Khic" & cung Ngo. hrong hoi vdi "Ti
+0.131	0.239	0.721	Vi, Thien Tuong" d cung Tuat hay d cung Dain dugc LGc T6n, khong
+0.131	0.217	0.719	co cac sao sat, ki, gap cat tinh phu tro, chi ve dai quj, thich hop lam
+0.131	0.193	0.224	viec trong chinh gioi.
+0.207	0.171	0.645	Hai la Thien Phi d cung Siru, co LGc Ton d cung Dau den hoi
+0.129	0.150	0.600	hop, khong co sat tinh, gip cat tinh, cing chi va dai quy.
+0.131	0.105	0.232	KHAM THIEN GIMBI CAP
+0.803	0.100	0.041	357

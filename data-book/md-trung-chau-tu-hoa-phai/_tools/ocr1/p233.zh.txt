@@ -1,0 +1,38 @@
+0.216	0.920	0.561	co Hoa Ki, thi lap tirc co dic tinh de dinh huing cho viec luan doan.
+0.275	0.900	0.513	Noi chung. Hba Ki 6 cung thien di, nhu nguoi ta thuong noi.
+0.212	0.877	0.576	& nha nho cha me, ra ngoii nho ban be. Muon xing pha ngoii doi
+0.216	0.857	0.572	phai co chit it ten tudi, con rat can co ban be giup do. Chi tai menh
+0.216	0.833	0.572	tao bo s6 ban nay, khong mo mieng: co le vi da mat qua mong ma
+0.216	0.812	0.572	cling co the vi long tur ton qus lon, khong cach nao chiu nbi tinh canh
+0.216	0.790	0.576	bi tir chai. Lic nio cang tqo ap luyc cho minh, duong nhien se khong
+0.216	0.767	0.572	giai quyit dugc tinh trang Iung ting. Menh tao cing khong cach nao
+0.216	0.747	0.572	ranh roi, an phan & nha, ma lic nao cling tat bat, miet mai, bon ba vat
+0.216	0.723	0.572	va & ben ngoal; tam su nao ai bitt, dfeu gi that sur Jam cho minh tao
+0.215	0.702	0.097	thong kho？
+0.271	0.678	0.517	Dubi day xin t6m tlt cac y tuong co bin cia tnuring hop Hoa
+0.216	0.657	0.323	Ki ［nam sinh］ o cung thien di nhu sau：
+0.271	0.635	0.517	（1） Cung thien di dei bieu cho kkin vin va cim quan cia
+0.216	0.612	0.572	menh tao vie tien dio, vien canh tuong lat: tnrong hop co H6a Ki d
+0.216	0.590	0.572	cung thien di, trong cich niin ve tuong lai cia menh tgo, la canh tri
+0.219	0.570	0.565	dhy chong gai vh hon loan, kh6 shng sia: do do se khitin menh tao c
+0.216	0.547	0.572	chch suy nghi toan li miu xAm, qud do bi quan; hon nira, vi dai vin
+0.219	0.525	0.569	se din khot Hoa Ki dein xung kich cung mfnh, nen cude doi cia
+0.216	0.502	0.572	menh tgo hay doi mit voi nhimg Ap lurc, tinh hudng that Ioi, va trd
+0.216	0.480	0.572	ngai tring triing di dang 6 trong dai vin binh an vo su, duong su/
+0.216	0.457	0.572	cang d& vi kinh mghuitim da trhi quo ma cam thiy lo Ifng khong yin
+0.216	0.435	0.413	vitsen do tuong lat, khong cach nio dln th durgc
+0.275	0.413	0.513	（2） Cung thuien di cang Iia cung vi khi s6 cia cung phie dirc，
+0.216	0.392	0.572	cung phic dire chi vi thi hieu, himg thd, va trang thai tam li c ditu
+0.216	0.370	0.572	chinh cho thich img hay khong: trrong hop c6 Hoa Ki o cung thien
+0.216	0.347	0.572	di ngoai trir tinh hu6ng xung kich cung menh, con chi ve nang Iuc
+0.216	0.325	0.572	ditu chinh tam trang cia menh tgo khong duge s6t, phfim chat cia
+0.216	0.305	0.572	so thich via thi hitu cang khong tot, su rang bude voi thi hieu cang
+0.216	0.282	0.572	khong manh, menh tao rat khb dua vho so thich va thi hieu de giai
+0.216	0.258	0.301	tba ap luc hay dieu chinh tam trang.
+0.275	0.237	0.513	（3） Tiep theo tren, cung phic dirc la cung vi chuin bi tnubc
+0.216	0.215	0.572	khi dong tam khbi niem. Lic cung vi khi s6 cia n6 （tic cung thien
+0.216	0.193	0.572	di） thaty H6a Ki. la chi vi truoc khi hanh dong, menh tao thuomg hay
+0.216	0.170	0.572	c6 hubng suy nghi khong chinh xac, EQ cing khong cao, truvc titp bi
+0.216	0.148	0.572	anh hubng chinh Ia quyit sach cia menh too, thuing thuong quyet
+0.216	0.100	0.033	234
+0.491	0.105	0.297	TRLNG CHAU TO VI DAU SO -TUHOA PHAI

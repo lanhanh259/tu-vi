@@ -1,0 +1,28 @@
+0.212	0.920	0.580	theo tir hoa khic nhau mi xiy ra hien tuong khac nhau. Lic truy ciru
+0.212	0.898	0.580	ngon nguion, truong hop cung tai bach phi hda ma co tie hoa （nam
+0.212	0.877	0.580	sinh］ so voi truong hop phi hoa ma khong co tir hoa ［nim sinh］， la
+0.212	0.855	0.580	khac nhau. Ti hoa ［nam sinhl o "nga cung” hay "tha cung”cua
+0.216	0.833	0.580	menh ban, doi voi cung tai bach phi hoa nhip cung quan loc cang se
+0.212	0.812	0.242	co hifn tuong rat khsc nhau.
+0.271	0.790	0.520	Khong xet diin truing hop co tir hoa ［nam sinh］ ton tgi trong
+0.212	0.767	0.580	cung tai bach hay khong, mi chi don thuin lay cung tai bach phi hoa
+0.212	0.745	0.584	nhap cung quan Ioc di nghien cin tim hieu, thi se de thay cac hifn
+0.212	0.722	0.138	tugng nhu sau：
+0.271	0.700	0.520	- Cung tal bach la cira ng6 kitm tien, cung quan Ioc la cung vi
+0.216	0.678	0.528	diung df xem co di ning Iuc dam nhiem chirc trach hay khong.
+0.268	0.612	0.528	•Cung quan Ioc Ia cung vi khi sd, con cung tai bach Ia cung vi
+0.212	0.590	0.249	mang noi bim phong dai ra.
+0.268	0.568	0.524	• Cung tai bach llen quan din su bieu dat ve tien bec va tinh
+0.216	0.545	0.576	chm, con cung quan I0c li tinh chi, tet thdo, la chi hurong "tu duong
+0.212	0.523	0.190	ben trong cho sdng”.
+0.212	0.347	0.580	thitt Hoo Ki d "tha cung"，vidu nhur d cung phu mlu, thi y tuong
+0.212	0.325	0.082	nhu sau：
+0.268	0.303	0.524	• Cisc ming dep khong the thinh sur thuc, ma chi la khong
+0.212	0.282	0.238	tuong, vong tubmg ma thoi.
+0.275	0.258	0.513	- Gis thiet sao Hoa Loc Ia loai sao hinh dong, thi rit co thE vi
+0.216	0.238	0.572	c thai do lam vitc qus nghiem tic ma tin hai than tam, tham chi
+0.216	0.213	0.216	anh huong den stic khbe.
+0.286	0.190	0.491	Vi Hoa Kio cung phu mau la bin sang huong cung tit acl
+0.227	0.172	0.550	y tuong: tinh thian ham hieu bitt se bi tinh trang bing dung khin
+0.216	0.148	0.480	con hojc cong vifc mubi phian da duoc chin ma lai bo do.
+0.216	0.105	0.156	KHAM THIEN BiNCHI

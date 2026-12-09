@@ -1,0 +1,35 @@
+0.310	0.918	0.387	vh Thai Am （thiy） ding cung voi Hbs Tinh, Linih Tinh （hoa）， la chi
+0.308	0.897	0.074	vEit con cai.
+0.349	0.875	0.349	• Ni minh, nam sinh de, cung hgn luu nitn tring ditp cung
+0.310	0.854	0.385	tit ach hosc cung tir nir cis nguyin auc, lh chi vE con sinh ra sel
+0.310	0.832	0.057	giong me.
+0.349	0.810	0.346	• NEu mit trong chc sao nhur Ti Vi. Vi Khic, sao Hoa
+0.310	0.788	0.385	Quyen, Co Thin, Qua Ti, That Sat, Phi Quin, luc sat, Thien Hinh mal
+0.308	0.768	0.387	doc toa d cung menh, phin nhifu la khdng co hin nhain hodc ket hin
+0.308	0.746	0.390	muon: nfu gip cung tie ni vo chinh difu, co sao Hoa Ki, sit tinh
+0.308	0.724	0.387	cing hoi chifu, la chi vE vin con n5i doi kem, co con mufn, hofs
+0.308	0.700	0.100	khong co con tral
+0.349	0.682	0.346	• Chc ket cfiu sou dly vgin con chi dl co vin de: Dia Khong.
+0.308	0.658	0.387	Dia Kitp nhip cung tir na, tam phuong sip sit tinh xung chitiu, l
+0.308	0.638	0.387	chd vE vo sinh hosc khing c6 con trat Da La, Hba Ki d cung tir nG, la
+0.308	0.616	0.387	chi vE sinh de de bi dm tit （nllu cung minh lai ghp Litm Trinh Hoa
+0.308	0.594	0.390	Ki. Cu Mon H6a Ki hay Vi Khic H6a Ki, lh chi ve de bi chimg vo
+0.308	0.571	0.390	sinh）： sdit tinh nhdp cung ait ach, hodc cung tht ach phi Hoa Kj xung
+0.308	0.552	0.387	cung tir ni hay xung cung mtnh, dk bi chomg vo sinh: dom tinh Ta
+0.308	0.529	0.387	Phu hay Hinu Bit nhip cung tir ni, holc dom tinh Vin Xuong hay
+0.308	0.507	0.387	Vin Khiic H6a Ki nhip cung tir na, lh chi ve vin con noi doi kem，
+0.308	0.485	0.115	de bi chimg v6 sinh
+0.349	0.443	0.197	2.4.4. Xem dio hoa tir cung tir no
+0.349	0.401	0.346	Cung tir nt trong minh bin lh cung "4".bat lufn nam menh
+0.308	0.379	0.387	hay nir menh, ngoai trir dung de xemn vE tinh hinh con chi, con lail
+0.308	0.357	0.387	dEu ding de quan sft moi quan he giso tE, tinh hinh giao du, tinh
+0.308	0.335	0.387	trang diu tur hop thc unu hay lift v.w. cia menh tgo. Xay ra su kitn
+0.308	0.313	0.390	dio hoa nam ni cing thuing do nhing nihin s6 tic ding da thujto
+0.346	0.269	0.349	Trong xi hpi thoi cs dai, sinh hoat nong nghitp la chinh. phu
+0.305	0.247	0.390	nie it khi ro ben ngohi; con trong xi hoi hitn dai, sinh hoat cing
+0.308	0.227	0.387	thuong ia chinh, phu ni di lam vife khong khkc nam giGt, vi co quan
+0.305	0.207	0.387	he trong cing vifc, tinih hinih giao du qua lai, tac ding Jin nhau voil
+0.305	0.185	0.385	ngubi khic gioi khi phic tap. gip go liu ngay de sinh tinh, su kitr
+0.308	0.165	0.387	"dbo hoa" va "tinh nhin o bin ngoai" yi vay xiy ra kha ph6 bithn, de
+0.305	0.120	0.079	THIEN COLIAS
+0.667	0.113	0.023	195

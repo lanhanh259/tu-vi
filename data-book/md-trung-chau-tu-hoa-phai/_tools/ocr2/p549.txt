@@ -1,0 +1,36 @@
+0.351	0.918	0.344	Thiên Lương Hóa Kị nhập cung mệnh, xung Thái Dương, là ý
+0.310	0.897	0.385	tượng: không, được cha che chỗ, xung Thái Âm thì chủ về không
+0.310	0.875	0.097	được mẹ che chỏ.
+0.349	0.854	0.346	Thiên Lương Hỏa Kị phí xuất là mất lục thân trường bôi.
+0.310	0.833	0.385	nhưng Thiên Lương thuộc sao dương, nên chủ về mất trường bôi
+0.310	0.811	0.056	phái nam.
+0.349	0.786	0.344	Tượng ở người: thấy thuốc, nhà thuật số, nhân viên công ích,
+0.310	0.768	0.105	nhân viên tôn giáo.
+0.349	0.746	0.256	Tượng ở sự việc: tử thiện sự nghiệp, giáo dục.
+0.349	0.724	0.182	Tượng ở đất: bệnh viện, biệt thự..
+0.349	0.704	0.228	Tượng ở bệnh: ti (tuyến tụy), vị (đạ dày).
+0.349	0.682	0.118	Màu sắc: vàng trắng.
+0.349	0.640	0.097	5.1.13. Thất Sát
+0.349	0.596	0.344	Canh kim, thuộc dương, là sao thuộc tinh hệ Nam Đấu, là
+0.310	0.576	0.385	"tướng thân", chủ về "cô khắc" (cô độc và hình khấc), hóa khí làm
+0.308	0.554	0.387	"sát" (giêl), cai quản việc sũng chết, cũng là tưởng tinh, tượng trưng
+0.310	0.530	0.382	cho sự khủng bố, đen tối, thân kị; ua gip Từ Vì, vì có thể hóa "sát"
+0.310	0.508	0.382	thành "quyền lực", kiếm soát nó, là người thông minh, giỏi giang. tài.
+0.308	0.487	0.385	hoa, cá tính nóng vội, hi nộ đêu dễ lộ ra ngoài mặt, hiếu thắng.
+0.308	0.465	0.385	không ưa nói nhiều, có tinh thân chính nghĩa, do đó thích hợp làm
+0.308	0.441	0.115	quản nhân, cảnh sát.
+0.349	0.419	0.344	Thất Sát nhập cung mệnh, tuổi trẻ đường đời gập ghênh,
+0.308	0.399	0.387	không thuận lợi, nhiêu vất và, bản ba bất định, bản tính chịu đựng
+0.308	0.375	0.085	được gian khố.
+0.349	0.354	0.344	Thất Sát nhập cung mệnh, kết hôn muộn thì tốt hơn, kết hôn
+0.308	0.332	0.385	sớm không cát lợi; do là sao chủ về tài cán giới giang, kết hôn sớm thì
+0.308	0.308	0.385	phải vì đôi tượng mà trả giá rất nhiêu, khiến bản thân càng vất và
+0.308	0.288	0.046	bôn ba.
+0.349	0.266	0.344	Thất Sát là sao chủ về "huyết quang", ở cung tật ách là bất lợi.
+0.308	0.244	0.254	gặp Dương Nhận hoặc Đà La thì dễ bị tàn tật.
+0.349	0.221	0.344	Thất Sát có Thiên Diêu đông cung, nên chú ý nhiêu vấn để
+0.308	0.199	0.385	tranh chấp đào hoa; nhập cung mệnh, cung phu thẻ hoặc cung phúc
+0.308	0.178	0.385	đức, là ý tượng: vì đào hoa mà chuốc họa, nhất là nữ mệnh, có điêm
+0.308	0.158	0.313	hôn nhân không mĩ mãn, hoặc luân lạc chõn phong trần.
+0.308	0.113	0.077	THIÊN CƠ LEỆN
+0.667	0.106	0.021	549

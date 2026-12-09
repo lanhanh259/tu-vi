@@ -1,0 +1,29 @@
+0.208	0.922	0.067	thu chi.
+0.268	0.877	0.253	Cung phúc đức tự Hóa Khoa:
+0.264	0.855	0.517	Là người có tu dưỡng tính tình, hành sự sáng suốt, có lí lễ,
+0.212	0.832	0.565	không cục đoan, có phong độ, rộng lượng, có thể tự lập, có thiện
+0.212	0.810	0.569	tâm, thích giúp người khác, có kế hoạch kiếm tiền rõ ràng, nguồn
+0.208	0.790	0.212	tiên bình ổn, ít sóng gió.
+0.260	0.767	0.509	Tâm trạng ổn định, thái độ nhã nhặn, có thị hiếu lành mạnh.
+0.264	0.747	0.524	Người phối ngẫu làm việc có phong độ, dễ được quý nhân
+0.219	0.725	0.212	rợ giúp, dễ có thanh danh
+0.275	0.703	0.498	Quan hệ hôn nhân bề ngoài có vẻ bình ổn, nhưng thực r.
+0.204	0.677	0.517	không êm ấm. (Xin xem thêm mục liên quan trong chương 6)
+0.264	0.635	0.457	Cung phúc đúc phi Hóa Khoa nhập cung phụ mẫu:
+0.264	0.613	0.420	Cha mẹ có thế được hưởng phước ấm của tổ tiên.
+0.260	0.592	0.524	Vận về giả của mệnh tạo có thể được hưởng phước thanh
+0.208	0.572	0.056	nhàn.
+0.264	0.525	0.271	(4) Cung phúc đức phí Hóa Kị:
+0.268	0.478	0.387	Cung phúc đức phi Hóa Kị nhập cung mệnh:
+0.264	0.457	0.520	Bụng dẹ hẹp hỏi, thiếu tu dưỡng tính tinh, hay so đo tính
+0.208	0.437	0.268	toán, thích tranh đoạt danh lợi.
+0.208	0.327	0.123	tiên lãng phí.
+0.297	0.282	0.364	ng phúc đức phi Hóa Kị nhập cung huynh c
+0.297	0.262	0.457	chồng không hòa họp, hôn nhân khó hạnh phúc, dễ xảy
+0.212	0.238	0.327	tinh trọng ở riêng, li di, tinh cảm đỗ võ.
+0.268	0.217	0.513	Khó có tổ nghiệp, sinh kế gia đình phải dựa vào bản thân, thu
+0.208	0.195	0.193	nhập hay bị đút đoạn.
+0.268	0.172	0.509	Anh chị em sống với nhau không hòa hợp, khó có bạn bè tri ki.
+0.264	0.150	0.520	Phần nhiêu ít biết bà con dòng họ; nếu chia gia sản sẽ không
+0.212	0.108	0.156	KHÂM THIÊN BÍ NGHI
+0.743	0.098	0.033	443

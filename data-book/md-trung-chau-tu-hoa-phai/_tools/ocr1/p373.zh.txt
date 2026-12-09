@@ -1,0 +1,32 @@
+0.275	0.920	0.398	Cung tai bach phi Hoa Locnhip cung phuthe：
+0.271	0.898	0.517	Da tinh vGi ngubi phai ngau, rat quan tam chim soc, cho
+0.212	0.875	0.576	ngubi phoi ngau tien tieu xai: c6 the ngubri phoi ngau cing trg giup
+0.212	0.853	0.550	menh tao kiem tien. Su nghiep thuan loi, tai phi khong den noi te.
+0.271	0.810	0.383	Cung tai bach phi Hoa Loc nhip cung tir nt：
+0.271	0.788	0.517	Si ra ngoai kifm tien, lo ling cho gia dinh, co the nho hop tac
+0.212	0.767	0.576	lam an ma kifm duoe tien, cd dieu kien thinh ngwbi giau cd, c6 the
+0.216	0.745	0.572	cho con cai （di l6n） tien di tieu xiai. Menh tao rit co duyin voi nguoi
+0.212	0.722	0.323	khac gioi, di xay ra chuyen ngoai tinh.
+0.271	0.677	0.230	Cung tai bach tur Hoa Loc：
+0.271	0.655	0.517	Menh tao la nguii khong qud xem trong tfen bac, rit biet tieu
+0.216	0.632	0.569	xai tien, chd trong huring thu, co the vi tinh nguoi ma tieu tOn mot so
+0.216	0.610	0.569	Iien Iom. Ve tfen bac, menh tao sE khong tift giim, nhung cing rit
+0.212	0.587	0.576	bit kitim tien, tfe di litn c titn diin, trong ngubi khong bao gio
+0.216	0.565	0.572	thitu tfen tieu xdi, tur kitm tien tur tieu xai. Miu nguoi niy khong biet
+0.216	0.543	0.569	cti gi goi ha "tet kifm"， cho nen tt nhat la dimng df ho gitr tfen.
+0.216	0.518	0.572	Menli tao la nguol rft da tink, co nhieu ban be, ban be khdc gioi cang
+0.212	0.498	0.576	nhitu, giao du voil ngubi khd nhiet tinh, vui ve. （Xin xem them muc
+0.212	0.475	0.223	IIen quan trong churong 6）
+0.275	0.430	0.387	Cung tai bach phi Hoa Loc nhip cung tit ich：
+0.271	0.408	0.513	Menh tgo thich kitm tftn, ding tri tue kifim tien rit nhe
+0.212	0.385	0.572	nhang se diu tur vio cira tiem, cong xuing hode mju dich, cing co
+0.223	0.363	0.550	ne lam cong chikc huring luong nha nurdc; thuing teu xai cho bia
+0.223	0.342	0.554	han sli tfen Ion, in mjc deu ding loal cao chp; hay ding do b6, thu
+0.216	0.320	0.480	phdim be duong, neu khong, cang tm tien cho thudc men.
+0.271	0.275	0.405	Cung tai bach phi Hoa Loc nhap cung thien di：
+0.271	0.252	0.513	Kicm tien phai di xa, nent dinoi khic de tim hudng phit trien
+0.216	0.232	0.569	c the ta nube ngoai de khai pha thji truing moi; dua vio bin than de
+0.219	0.210	0.565	kiem tfen,/la cach cvic ty lap, j ben ngoai rat co duyen wGi ngubi chung
+0.216	0.188	0.528	quanh bung de rong rai, c6 the cho nguroi phbi ngau tfen tieu xiai.
+0.216	0.115	0.030	374
+0.491	0.122	0.297	TRLNG CHAL TI VI DAU SO-TUHOA PHAI

@@ -1,0 +1,34 @@
+0.349	0.919	0.167	Cung dien trach co H6a Lic
+0.349	0.896	0.346	Phan nhifu ngubi niy sinh ra trong gia dinh gilu co, siing
+0.308	0.874	0.131	cuoc song sung suong.|
+0.349	0.832	0.185	Cung dien trach co H6a Quyfn：
+0.349	0.808	0.346	Phin nihifu ngubi nay xuat thin tir gie dinh gibu co, nhumg
+0.308	0.788	0.387	khong co s5 tot t5i ngiy di choi, ma phbi lo Bifu vifc kinh doanh lam
+0.308	0.764	0.387	in cua gia dinh duoi sy gilm slt cia cha me, con vat va hon di lam o
+0.308	0.742	0.387	ben ngoli, tham chi ngay ch quyin Ioi nghi phep cing khing co，
+0.308	0.722	0.387	dieu sot duy nhit la khong phai lo mitng in. Ngoll ra, con met kha
+0.308	0.700	0.346	ndng khic lh menh tao co mang nho bit dfng sin ma phat tal：
+0.349	0.657	0.162	Cung huynh de co Hos Lic
+0.349	0.635	0.346	Cung huynh de duos coi lh "kho tifn"， cing lh cung chi vel
+0.308	0.611	0.387	gis tri bt ding sin va gii gin tien. Vi viy. ngubi cung huynh de col
+0.308	0.591	0.387	Hoa Loe troi sinh co nhifu co hi phat tai hom nguoi khic, biat kE o
+0.308	0.569	0.387	trong tinh hinh roi ren thef nio ho cing c6 thi vin cuc tot. Vi cung
+0.308	0.545	0.387	huynh de la cung cha ve anh em, byn be, nin no cing ngim bho co
+0.308	0.524	0.387	the nho co anbh em hole ban be tro giip mh phit tai, it nhst thi ldic o
+0.308	0.502	0.387	trong nghich canh cing se co nguoi ra mlt tro giip, Lam tieu tai giar
+0.308	0.480	0.028	nan
+0.349	0.436	0.179	Cung huynh de co Hoa Quyfn：
+0.349	0.416	0.346	Day ih mot logi cach cuc "hognh phir'， mot thoi ki nao do
+0.308	0.391	0.387	trong cufk dor bong nhiten vin xiu choy mit chi trong mot dimn ho
+0.308	0.370	0.387	dit ngit co gis hon Bip tram Iin, ma loai hogh phat nay thuing
+0.308	0.350	0.387	thuing xust phat tir "loan the xust anh hing'， nhat la truing hop
+0.308	0.328	0.387	ding cung voi “Sht Pha Tham' thi cing ing, Duong nhitn, dong
+0.308	0.306	0.387	thoi cing ngiim bdo minh tao c6 anh em bgn be trg giip, cho khing
+0.308	0.285	0.205	phai chi dua vho sirc cia mjt nguci.
+0.349	0.242	0.346	Duong nhien, cac 16 hop phat tli khing chi co may logi ke
+0.308	0.221	0.387	tren. NEu xemn xet hifn tuong phi hbs dE luin doan thi cang chinh
+0.308	0.199	0.385	xdc hon, cing c6 the vi ti hbo khic mna bi phi cach, hokc vi chinh
+0.308	0.178	0.385	tinh khic nhau trong cung mi co su khic bift. Nhung bat ke the nao，
+0.308	0.158	0.385	co mang phit tai con phii co su nb luc tuong duong mol dugc （wi du
+0.308	0.111	0.023	624
+0.497	0.116	0.192	TRING CRAL TU MIDAISO-TI NOA PHA

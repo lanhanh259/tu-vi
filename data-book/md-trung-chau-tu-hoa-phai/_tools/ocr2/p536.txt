@@ -1,0 +1,35 @@
+0.349	0.919	0.349	Nêu Thiên Đông Hóa Kị nhập cung nô bộc, là ý tượng: không
+0.305	0.899	0.059	Co ban tol
+0.346	0.875	0.169	Tượng ở người: thây dạy học.
+0.346	0.855	0.272	Tượng ở sự việc: ăm thực, bánh trái (đố ăn vật).
+0.346	0.833	0.349	Tượng ở vật: đã chơi, ống nước, rảnh nước, y phục, giải trí.
+0.305	0.811	0.208	và những thứ có liên quan đến nước.
+0.349	0.790	0.203	Tượng ở đất: hoa viên, miễu thổ địa.
+0.346	0.766	0.267	Tượng ở bệnh: bằng quang, bệnh thoát vị bẹn.
+0.346	0.747	0.090	Màu sắc: trắng.
+0.349	0.705	0.105	5.1.6. Liêm Trinh
+0.349	0.663	0.346	Ngũ hành Đinh hỏa, Ik sao Bắc Đầu, là sao "tỉnh hỗn" (tức)
+0.305	0.640	0.390	linh hỗn), hóa khí làm "tủ", cai quản phẩm trật và quyền lệnh, cũng
+0.305	0.618	0.390	là chủ quan lộc (lúc ở cung quan lộc), tượng trưng cho "tù", là ý
+0.305	0.598	0.387	tượng: tinh trạng kinh doanh làm ăn không được tốt, khó phát triên.
+0.308	0.576	0.387	O cung tật ách để có tai nạn bất ngò và bệnh nan y. Liêm Trinh ở
+0.308	0.554	0.387	cung mệnh, cung thân, cung tử nữ, cung điên trạch là sao đào hoa
+0.308	0.530	0.385	thứ, nếu có Hóa Kị đông cung thì trái lại, sẽ có tác dụng kiếm soát.
+0.308	0.510	0.385	Liêm Trinh ở cung mệnh là người có tính cách khá cứng rắn, phiêu
+0.308	0.490	0.387	đăng, hiếu động, có khuyết điểm là không câu nệ tiếu tiết nên dễ
+0.308	0.466	0.387	thành tà đạo, tính thẳng miệng nhanh và rất hiểu thắng, đầu cơ sáng
+0.308	0.446	0.095	suốt và khéo léo.
+0.346	0.423	0.349	Liêm Trinh khác với Thái Dương, Thái Dương thuộc động.
+0.308	0.401	0.387	cần phải lao lực mới có thu hoạch: còn Liêm Trinh thuộc tỉnh, tình
+0.308	0.379	0.387	trạng kinh doanh làm ăn chủ về cờ bạc, đầu co, đào hoa bất chính
+0.305	0.357	0.390	(nhục dục), bản tính thiện ác có đủ. Phần lớn lúc ấu tho rất vất và, có
+0.308	0.335	0.387	khả năng chịu đựng được khố sở, vất vả; nhưng sau khi lớn lên có
+0.308	0.311	0.387	thành tựu rồi, thì xem trọng hưởng thụ vật chất, thậm chí khi kiếm
+0.308	0.291	0.385	tiên sẽ bất chấp thủ đoạn, vì vậy để bị lợi lộc dụ đỗ, dẫn đến cờ bạc.
+0.308	0.269	0.267	mẹo hiểm, đầu cơ, v.v... thảy đêu do lòng tham.
+0.349	0.247	0.341	Liêm Trinh giống Tham Lang, sau khi được "cường hóa" thì
+0.308	0.227	0.385	chủ về tham lam và tranh giành, dễ bị khuyết điểm vi thông minh
+0.308	0.204	0.387	quá nên phạm sai lâm, do đó mà để biến thành người xấu. Có thể
+0.308	0.182	0.385	dùng câu "gân mực thì đen, gên đèn thì sảng" để hình dung về Liêm
+0.308	0.114	0.021	536
+0.495	0.118	0.195	HABASBSTHDATHA

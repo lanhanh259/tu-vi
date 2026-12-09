@@ -1,0 +1,41 @@
+0.135	0.926	0.087	TAI BACH
+0.277	0.930	0.045	MAO
+0.339	0.936	0.370	G#p Lec, Quytn, Khoa cha vl db dgt cao
+0.715	0.930	0.101	DILNTRATH
+0.135	0.914	0.121	Thal Duongmllu
+0.135	0.901	0.129	Thien Loong.midu
+0.731	0.903	0.076	Thit Phs mih
+0.136	0.887	0.131	vsn Xuong（Khoa）
+0.136	0.854	0.082	TATACH
+0.283	0.858	0.131	DAN THILN DI
+0.478	0.860	0.144	SUUGIAO HONU
+0.694	0.858	0.109	T BVNOHtE
+0.140	0.841	0.101	Va Khoe mhan
+0.333	0.845	0.164	Thien Dbng hom （L.8c）
+0.534	0.847	0.129	Tham 1.ang vupng
+0.723	0.844	0.086	thuiAmmlk
+0.140	0.830	0.131	Thien Tuteg midi
+0.333	0.831	0.099	CeM8n him
+0.723	0.831	0.064	Ven Khse
+0.487	0.778	0.084	H. 166
+0.213	0.727	0.171	- Nguyen van：
+0.222	0.704	0.304	日月同来命安丑， 伯之材，
+0.214	0.679	0.546	Nhat Nguyet dong Mii merh an Sie, hdi ba chi tai
+0.213	0.655	0.156	•Dich nghia：
+0.216	0.632	0.643	Thai Duong, Thai Am cung cung Miul, menh an b cungSin
+0.131	0.606	0.312	la tai nang dehn bac hau ba.
+0.215	0.582	0.126	-Chi gibi：
+0.216	0.559	0.645	Cung Stru v& chinh difu， "Thai Duong, Thai Am" dimgh
+0.133	0.533	0.727	cung Mil den chieu, lal tdt hon "Thai Duong, Thai Am' thi metd
+0.133	0.509	0.122	cung Mui.
+0.213	0.460	0.173	- Nguyen vin：
+0.222	0.435	0.386	日月命身居丑米，三方无言反内凶，
+0.217	0.411	0.644	Nhat Ngwyft mgirh than cue Sinu Mit, tam phsemg wo ctl phtenn
+0.131	0.388	0.066	hung.
+0.211	0.363	0.157	- Dich nghia：
+0.211	0.341	0.647	Thal Duong, Thai Am an merh than d hai cung Se bef
+0.131	0.312	0.507	Mui, tam phuong khong c6 seo cdt la hung
+0.209	0.289	0.131	-Chi gia：
+0.209	0.264	0.648	Thei Duong, Thal Am Qeng de, Cln phali BAp ck 此t b
+0.131	0.243	0.171	c6 la pha cach.
+0.130	0.183	0.257	KHAM THILN GLAM BI CAP

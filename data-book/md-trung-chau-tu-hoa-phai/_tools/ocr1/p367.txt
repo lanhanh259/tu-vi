@@ -1,0 +1,33 @@
+0.275	0.920	0.513	Con cái ra ngoài cát lợi, gặp nhiều quý nhân, có thanh danh.
+0.212	0.898	0.576	Mệnh tạo ra ngoài cũng gặp nhiều quý nhân, hiếm khi gặp tai ách.
+0.212	0.875	0.576	gặp tai ách thì được cứu; nhân viên của mệnh tạo phần lớn đều giúp
+0.212	0.852	0.576	mệnh tạo; hợp tác làm ăn ở bên ngoài rất có tiếng tăm; mệnh tạo rất
+0.212	0.832	0.454	có duyên với người khác giới, có đảo hoa ở bên ngoài.
+0.271	0.787	0.390	Cung tử nữ phi Hóa Khoa nhập cung nô bộc:
+0.271	0.765	0.517	Con cái giao du hiên hòa với bạn bè, bạn bè không nhiều.
+0.212	0.743	0.576	nhưng có trợ lực, phần nhiều đều là người lễ độ. Mệnh tạo sống với
+0.212	0.718	0.576	người phối ngẫu chủ trọng bầu không khí tao nhã đâm ấm; hai
+0.208	0.697	0.580	người đều có duyên với người khác giỏi; có thế hợp tác, nhờ bạn bè
+0.208	0.675	0.539	trợ lực mà kiếm được tiền, mà không cần tốn tiên giao tế thủ tạc.
+0.279	0.628	0.394	Cung tử nữ phi Hóa Khoa nhập cung quan lộc:
+0.279	0.610	0.502	Con cái ưa yên tĩnh, văn nhã, hiếu học, có tài, thành tích d
+0.212	0.585	0.576	trường rất tốt; lớn lên dễ có tiếng tăm, chuyên tâm làm việc, xử sự
+0.216	0.565	0.569	hòa họp với bạn học, đông sự, đồng nghiệp; dễ được cấp trên trọng
+0.216	0.542	0.569	dụng, có thế làm việc trong lãnh vực văn hóa, giáo dục, hoặc nghè
+0.212	0.518	0.576	nghiệp có tính phục vụ. Mệnh tạo có thế!: xp tác làm ăn, kinh doanh
+0.212	0.497	0.576	thuận lợi, nhưng không làm lớn; sau kết -Ôn ở bên ngoài vẫn rất có
+0.212	0.475	0.576	duyên với người khác giới; là đảo hoa ở bên ngoài, không mang về
+0.212	0.452	0.041	nha.
+0.275	0.407	0.416	Cung từ nữ phi Hóa Khoa nhập cung điên trạch:
+0.271	0.385	0.517	Môn phong gia giáo tốt đẹp, con cái hiên hòa, lễ độ, có thể lo
+0.216	0.362	0.569	cho gia đình, cuộc sống gia đình vui vé. Mệnh tạo ở bên ngoài luôn
+0.216	0.342	0.569	nghĩ về gia đình, đối xử tốt với người phối ngẫu; rất có duyên với
+0.212	0.318	0.576	người khác giới, họp tác làm ăn kinh doanh khá bình ốn, dễ có thanh
+0.212	0.297	0.576	danh; nếu gặp khó khăn trắc trở, có thể ứng phó hợp cách, hoặc được
+0.212	0.273	0.379	gia đình giúp sức chống đỡ, giải trử nguy co.
+0.279	0.228	0.401	Cung tử nữ phi Hóa Khoa nhập cung phúc đức:
+0.279	0.208	0.506	Con cái có tâm tinh cởi mở, tư duy ổn định, có công phu tu
+0.212	0.185	0.576	dưỡng vẽ văn nghệ, có thị hiếu thanh nhã, giỏi quản lí tài chính, lập
+0.216	0.163	0.572	kế hoạch, làm ăn khó có chuyện thua lỗ lớn, giỏi tích lũy. Người phối
+0.216	0.142	0.572	ngẫu giỏi quản lí gia đình. Mệnh tạo có thể hợp tác để tạo dựng sự
+0.491	0.097	0.297	TRUNG CHÂU TỪ VỊ ĐÂU SỐ - TẾ HÔA PHẢI

@@ -1,0 +1,31 @@
+0.218	0.938	0.111	-Chiu gian
+0.220	0.916	0.641	O ok sng Din, Thin Ti, Hori la di bain xa, cim G cir oung Ti
+0.140	0.895	0.690	Nege. Mio. Dinu ba moi cira Haitu buin bin tai dh6. （Xemn hanh 175.176）
+0.211	0.851	0.160	-Nguyan va
+0.217	0.828	0.260	武曲雞炎食要，便作經面.
+0.214	0.806	0.499	Vi Khric Latw Trinsh then sit, tifn taic hainh throng.
+0.209	0.785	0.142	- Did nghia
+0.214	0.762	0.649	Vi Knic, Liem Triah, Tham Lang That Sat, Li Lam an kinh
+0.133	0.742	0.078	doanh
+0.209	0.718	0.117	-Ohui giai
+0.211	0.695	0.651	Diy La noi truing hop "Vi Khaic, That Sat' 6 hai aung Mso
+0.133	0.674	0.113	hotcDiu
+0.205	0.627	0.161	- Nguyin rinc
+0.209	0.605	0.287	或面食猿加熟忌，粒艺之人
+0.211	0.583	0.464	Vi Kaic Them Long gin sit lo, ki nghi di mhian
+0.205	0.560	0.142	-Did nghia：
+0.207	0.537	0.657	Vi Khic, Tham Lang them cic sao shit, ki, li ngrtri oo nghe
+0.131	0.515	0.140	duyin min
+0.205	0.469	0.657	Chp Hou Tink, Linh Tinh thi khing ding Sht tinh a diy La
+0.127	0.446	0.491	dad Keh Duong Di La, Dis Khing Dia Kip.
+0.203	0.402	0.161	-Nguyta vir
+0.209	0.380	0.275	武面會膜附宅位，，機发资财
+0.205	0.356	0.495	Vi Kkic Then Long bai brpch ai, hogpusk phet tue biai
+0.201	0.334	0.146	- Didh mghie：
+0.207	0.312	0.657	Vi Khic Tham Lang d amng thi bgch hay difn trach, dui wE
+0.125	0.289	0.251	oi tifn Cia hognt phit
+0.199	0.265	0.123	-Chi gbi：
+0.205	0.243	0.657	Cin phii gAp Hba Tini, Linh Tinh, moi la drin caith "Hba
+0.127	0.221	0.088	Them”.
+0.201	0.197	0.163	- Nguytn rln
+0.205	0.176	0.267	武面破耳，欧訊政寥營取.

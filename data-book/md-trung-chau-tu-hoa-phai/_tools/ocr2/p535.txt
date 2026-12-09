@@ -1,0 +1,35 @@
+0.349	0.919	0.344	Thiên Đồng độc tọa thủ cung mệnh, nếu có tử sát tinh đồng
+0.308	0.899	0.385	cung, thì trái lại, sẽ có lực kích phát, nhưng dễ đi vào tà đạo hoặc tư
+0.305	0.875	0.387	tường thiên lệch, thích họp nhất là theo sự nghiệp văn chương, hoặc
+0.308	0.855	0.385	kiếm tiên bằng nghệ thuật. Thiên Đông và Thái m ở cung Tỉ là roi
+0.305	0.833	0.305	vào đất thuộc thủy thì ngoại lệ, sẽ khai sáng sự nghiệp.
+0.346	0.811	0.349	Thiên Đồng Hóa Lộc là sao phúc thọ, thích nhập cung phúc
+0.308	0.790	0.387	đức, cung tật ách, là ý tượng: tăng phúc thọ, có thế hưởng phước.
+0.305	0.769	0.208	cũng có công năng gặp nạn hóa lành.
+0.346	0.746	0.349	Thiên Đồng Hóa Lộc ở cung mệnh, cung tải bạch, cung quan
+0.305	0.724	0.390	lộc đêu không phải là điêm cát, là ý tượng: không cầu tiến, chỉ muốn
+0.307	0.681	0.385	nớng lc. nhe H Cut d ome he lt tol dod ve blt tal ch
+0.305	0.660	0.054	sức khỏe.
+0.346	0.636	0.351	Thiên Đồng Hóa Quyên ở cung quan lộc, có thể nắm đại
+0.305	0.614	0.226	quyên vẽ phương diện kinh tẽ tải chính.
+0.344	0.591	0.351	Thiên Đồng Hóa Khoa, chủ về phúc khí, nhập cung phúc đức
+0.305	0.571	0.051	là rất tôt.
+0.346	0.547	0.349	Thiên Đống Hóa Kị nhập cung mệnh, là ý tượng: vất vả, là
+0.305	0.527	0.390	mạng không được hưởng phước, tức phải nỗ lực làm việc, nhưng
+0.303	0.503	0.292	tiên kiếm được cũng khó thu xếp thu chi quản bình.
+0.344	0.483	0.351	Thiên Đồng Hóa Kị nhập cung mệnh, là người lười biếng.
+0.305	0.460	0.390	không thích làm việc, dù kiếm được tiên cũng là có phúc mà không
+0.305	0.438	0.292	hưởng, hơn nữa, có co hội cũng không biết nấm bắt.
+0.344	0.416	0.354	Thiên Đông Hóa Kị nhập cung tật ách, là ý tượng: co thể
+0.305	0.394	0.387	nhiêu bệnh đau, vì "phúc tinh" mà Hóa Kị nên mất đi năng lực giải
+0.305	0.374	0.282	ngủy, cho nên lúc mắc bệnh sẽ hôi phục khá châm.
+0.346	0.350	0.346	Thiên Đồng Hóa Kị không nên nhập cung phúc đức, là ý
+0.305	0.330	0.387	tượng: không có phúc để hưởng, gặp tai ách cũng không có năng lực
+0.305	0.308	0.046	chế hóa.
+0.346	0.286	0.349	Thiên Đồng Hóa Kị nhập cung quan lộc, là ý tượng: bôn ba
+0.305	0.266	0.315	vất và, và không có quý nhân tương trọ trong sự nghiệp.
+0.346	0.242	0.349	Thiên Đông Hóa Kị nhập cung tài bạch, là ý tượng: thu nhập
+0.305	0.221	0.328	kém, tiên kiếm được không đủ để chỉ dụng trong gia đình.
+0.344	0.200	0.351	Nếu Thiên Đồng Hóa Kị nhập các cung lục thân, là ý tượng;
+0.305	0.178	0.390	cung lục thân này sẽ võ phúc, không được hưởng thụ, co thể không
+0.305	0.116	0.077	THIÊN CƠ LUẬN

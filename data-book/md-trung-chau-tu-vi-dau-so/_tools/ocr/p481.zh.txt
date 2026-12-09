@@ -1,0 +1,85 @@
+0.127	0.934	0.737	138）. NEu khong nhap cach, cain phai xem co luc cat tinh tro giuip hay
+0.125	0.911	0.739	khong ma dinh. Neu duac Iuc cat tinh tro giup, c6 nhan cho rang
+0.125	0.893	0.416	menh tao nay la"uy train bien curong".
+0.127	0.847	0.086	HUVNH DE
+0.279	0.848	0.025	TI
+0.310	0.847	0.057	MENH
+0.454	0.847	0.125	NGO PHUMAU
+0.127	0.833	0.084	Tiylwong
+0.312	0.834	0.083	Kinh Duong
+0.641	0.841	0.131	MUI PHIIC DUC
+0.809	0.836	0.045	THAN
+0.127	0.822	0.093	Thlr she binh
+0.125	0.778	0.076	PHUTHE
+0.259	0.778	0.043	THIv
+0.310	0.774	0.072	VidyI：
+0.127	0.764	0.097	Thiln Ce mitu
+0.686	0.771	0.099	DIEN TRACH
+0.821	0.768	0.037	DAU
+0.125	0.750	0.131	Thitn Luoot wrom&
+0.312	0.757	0.177	Ngudi sinh nam Binh
+0.686	0.759	0.099	Phs Qubn ham
+0.686	0.747	0.109	Litm Trioh binh
+0.127	0.705	0.053	TUNO
+0.261	0.706	0.041	MAO
+0.684	0.702	0.090	SUNGHIEP
+0.125	0.692	0.117	Thitn Turng ham
+0.813	0.700	0.043	TUAT
+0.125	0.634	0.081	TAI BACH
+0.257	0.634	0.043	DAN
+0.295	0.634	0.093	TATACH
+0.450	0.635	0.128	Si THIEN DI
+0.657	0.634	0.115	TI CIAO HO
+0.823	0.631	0.037	HOI
+0.125	0.621	0.125	Thii Duong wucmg
+0.312	0.621	0.101	Va Khic mifu
+0.499	0.621	0.166	Thien, Dbog neemg （Loc）
+0.684	0.619	0.115	Thien Phi woyk
+0.125	0.609	0.092	CrMBn mieu
+0.310	0.609	0.119	Tham Lang midu
+0.499	0.610	0.099	Thai Am mien
+0.456	0.557	0.076	H.137
+0.125	0.514	0.086	HUYNH DE
+0.281	0.515	0.084	TI MENH
+0.448	0.514	0.045	NGO
+0.491	0.515	0.088	PHUMAU
+0.641	0.516	0.129	MUT PHUC DiC
+0.809	0.515	0.047	THAN
+0.123	0.500	0.089	Ti Vinmg
+0.310	0.501	0.086	Kinh Duong
+0.125	0.489	0.092	ThltSut binh
+0.125	0.476	0.055	Loe Tbn
+0.125	0.444	0.072	PHU THE
+0.251	0.442	0.055	THIN
+0.310	0.440	0.074	Vi du 2：
+0.684	0.446	0.103	DIENTRACH
+0.821	0.445	0.039	DAU
+0.125	0.430	0.099	Titn Cemidu
+0.310	0.424	0.177	Ngudi sinh nam Mau
+0.684	0.432	0.099	Pha Quln hdm
+0.125	0.416	0.134	Thifs Luag vmg
+0.684	0.419	0.111	Liem Trioh binh
+0.125	0.372	0.057	TUNG
+0.248	0.371	0.051	MAO
+0.684	0.375	0.090	SV NGHIEP
+0.813	0.377	0.047	TUAT
+0.125	0.358	0.120	Talla Tug ham
+0.123	0.300	0.085	TAI BACH
+0.253	0.300	0.049	DAN
+0.296	0.300	0.097	TAT ACH
+0.444	0.303	0.136	SiU THIEN PI
+0.655	0.307	0.117	TI GIAO HIU
+0.815	0.307	0.043	HOI
+0.127	0.287	0.125	Tali Durmgvugng
+0.312	0.288	0.101	Va Kbicmitu
+0.517	0.290	0.092	alea Dbng wry
+0.688	0.294	0.113	Tbitn Phi sigug
+0.127	0.275	0.092	Cy M&a mifu
+0.314	0.275	0.156	Tham Lang midu （Loc）
+0.517	0.280	0.068	iAmmd
+0.450	0.225	0.086	H. 138
+0.197	0.183	0.652	Ngoai ra con co hai cach cuc cing goi la "Ma dau ddi kitmn"：
+0.192	0.159	0.673	MGt La, Tham Lang va Kinh Duong thi menh cung Ng0.
+0.121	0.138	0.744	nhat la ngubi sinh nim Mau c6 Tham Lang Hba L6c thi cang cat lei
+0.473	0.088	0.392	TRUNG CHAUTU VI BAU SO-TAM HOP PHAI
+0.121	0.075	0.043	44

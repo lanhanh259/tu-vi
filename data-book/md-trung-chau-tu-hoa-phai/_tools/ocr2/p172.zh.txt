@@ -1,0 +1,36 @@
+0.349	0.919	0.192	Nir menh cung phu the co Di La
+0.346	0.897	0.349	Neu noi ra co the se co ngubi phin dai, nhung ca tinh cia
+0.308	0.874	0.385	chong ban ding la giling mit loai tinh cich cis phu ni, tur khep kin
+0.305	0.854	0.387	hayy hoai nghi, co vin de cing khing Win tilng, iu than ofn tu din
+0.305	0.833	0.387	vit lai ua nho thi xua, co cai nhin thitn cin, hep hoi.. （ching toil
+0.308	0.810	0.387	vira moi hinh dung nhin vat Lam Dai Ngoe trong thc pham Hing
+0.305	0.790	0.390	LAt Mfng cia Tao tuyet Cin）， nghe co ve rat ding so phai khing
+0.305	0.769	0.390	ban? Nhumg thuc roa bo Lh mnlu tinh nhan din hinh cia rat nhieu na
+0.308	0.747	0.387	sinh: vi ho rat diu dang, Ling man, chu dbo, tinh cam em di nhu
+0.305	0.726	0.390	nube. Nhung noi cho cing thi ching va tinh nhin la hai chuyen khic
+0.305	0.705	0.390	nhau, mot tinh nhin oue ki ling man chua chke I mot nguii chong
+0.305	0.682	0.387	hoin mi. DSi voi rit nhifu phu na thi duos "an keo ngot" con quan
+0.305	0.662	0.390	trong hon Lh duroe "An banih mi tret bef : con nhing phu ni thinh dat
+0.305	0.640	0.387	nehy nay. trong thiy chc 6ng chia Ion hay nhing dan ong nd luc binh
+0.305	0.618	0.387	thuing, ho dfu che: trong nhd co vi holng tir nily thi Ling man g/
+0.305	0.598	0.387	chu? Huding h6 da siiu da cim chi lh ch tinh cia "ngubl iy, tuy
+0.305	0.574	0.390	khong co nghia la ho sling diura vio din ba, co dieu, tim hon cia vi
+0.305	0.556	0.387	hoing tir nby co the rat min clm, ma con rat thi dal. Vi vAy lic ben
+0.305	0.530	0.390	noi chuytn voi "nguii ay' cin phai thin trong, dimg Lam ho bi ton
+0.305	0.510	0.049	thuong
+0.349	0.465	0.223	NG menh cung phu the co Van Xuong
+0.349	0.444	0.344	*Mot nira kia" cda ban co khi chat On hoa, thanh nhi, lh mau
+0.305	0.421	0.390	dan ong din trai, chch in mnfc sang trong vi co phim vi phong thai
+0.305	0.399	0.390	ung dung, co khi chat ho c6 the lin doi ngsi ngim sao vGi ban, ding
+0.305	0.375	0.387	Ia mot tinh nhan tuyet voi. Nhung nit ban la ngadi phu nie thi gios，
+0.305	0.355	0.390	c6 the se phat dien vi “nguoi ay. ngubi gi mi ching quan tim gi
+0.305	0.332	0.390	dein su nghitp, chi biet vuil chol, con lh mge chuyin gia yeu duong
+0.305	0.310	0.387	nira chut Lic da quyet dinh khing mudn yeu nia， "ngubi ay" co tha
+0.305	0.290	0.297	Isp tirc phii tay, khithn ban phai cim thiiy "6m lanh".
+0.349	0.246	0.210	Nir menh Van Khic 6 cung phu the
+0.349	0.224	0.346	"Mjt nira kia" cia ban co the la mit nguii dan ing ding yiu
+0.305	0.200	0.387	hoiic dien trai： “nguti ay Nic nbo cing co nu aubi ngot ngio trin
+0.305	0.178	0.390	moi, neu ban mudn lam mit tinh niin theo kifu"chi" hay “me"cia
+0.305	0.158	0.390	“ngubi ay thi ho si la "mgt nira kia" tot nhat cia ban. Neu khing.
+0.305	0.113	0.023	172
+0.495	0.116	0.200	TRLNG CHAE TE SI DAUSO-TO HOA PHLA：

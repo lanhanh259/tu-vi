@@ -1,0 +1,35 @@
+0.211	0.937	0.641	Nhung hau nhan lai thien lech, phai tim cho ra cach cuc "hai
+0.136	0.915	0.717	sao deu sang"， voi y do lam tang ve vang cho cach cuc nay, do do
+0.136	0.893	0.717	dua ra cac cach cuc "Nhat Nguyet tinh minh" va "Nhat Nguyet hbi
+0.136	0.871	0.715	minh"， ngoai ra con cat lurc tim ra tinh he Nhat Nguyet cu cung mieu
+0.135	0.848	0.717	vuong ha hurong hoi chieu, lam thanh mot cach cuc, con khong ding
+0.136	0.826	0.302	cai ten "dan tri" va "que tri".
+0.214	0.802	0.639	Cach cuc nay co tinh gioi han cuc bo rat lon. Thi nhat la phai
+0.136	0.781	0.717	gap sao loc: thir hai la phai gap cac cat tinh Van Xurong, Van Khic，
+0.136	0.759	0.715	Ta Phu, Hiru Bat; thir ba la phai gap mot it sat tinh trong s6 Hba
+0.138	0.737	0.715	Tinh, Linh Tinh, Kinh Durong, Da La. Nhung neu phi hop nhimg
+0.136	0.714	0.647	dieu kien nay, ve cin ban khong can phai ne vao cach cucnita.
+0.209	0.674	0.285	- Nhat chieu l6i mon cach
+0.211	0.653	0.643	"Nhat chifu loi mon cach" hirc la Thai Duong thi menh 6
+0.136	0.628	0.372	cung Mao （Xem hinh 93）. Ca ca noi：
+0.215	0.607	0.175	太阳卯位贵堪夸，
+0.216	0.584	0.175	必主平生富贵家，
+0.215	0.562	0.173	纯粹少年登甲第，
+0.216	0.541	0.175	战征声势动夷华.
+0.213	0.518	0.109	Phien am：
+0.214	0.496	0.345	Thai Duong Mao wi quyj kham khoa，
+0.214	0.472	0.294	Tat chii binh sinh phii guyi gia，
+0.214	0.450	0.337	Thuan tuyj thiti nien ding giap de.
+0.186	0.427	0.372	• Chieh chinh thanh the dong Di Hoa.
+0.214	0.404	0.123	Dich nghia：
+0.211	0.385	0.372	Thai Duong cung Mao quj ai bang，
+0.213	0.363	0.330	Tat chi cuoc doi lam giau sang
+0.216	0.340	0.320	Tuai tre di dat cong danh toai，
+0.215	0.317	0.421	Chinh chien oai phong dong bien cuong.
+0.213	0.273	0.637	Cach cuc nay v6n rat co, trong ban chep tay ddi Nguyen da
+0.137	0.251	0.716	co de cap, cung Mao la noi Thai Duong bar dau moc, nan theo ca
+0.137	0.228	0.713	nhan la chi vE phi quy. Nhung cach cuc nay con phai b6 sung mot
+0.138	0.205	0.386	sa dieu kien, va lai con cd tranh luan.
+0.213	0.185	0.635	Thai Duong d cung Mao thi khong phai doc toa, tat nhien con
+0.137	0.162	0.711	c6 Thien Luong d6ng cung, cho nen khong the vi Thai Durong i mdi
+0.137	0.114	0.233	KHAM THIEN GIAM BI CAP

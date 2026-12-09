@@ -1,0 +1,35 @@
+0.205	0.937	0.158	-Nguyen van：
+0.211	0.916	0.294	同月陷宫加煞雪，技艺，赢黃，
+0.209	0.890	0.563	Dong Nauyet ham cung gia sit treng. ki nghf,ruy hoimg.
+0.205	0.871	0.142	- Dich nghia：
+0.207	0.846	0.652	Thien Dang, Thai Am d cung ham co them sat tinh nang. chi
+0.131	0.825	0.639	vE lam nghe de song. （than tha） vang vpt gay yeu, kh6n khd.
+0.203	0.803	0.117	- Chi giai：
+0.205	0.779	0.656	"Thien Dong, Thai Am" gup sat tinh nang, chu vE la tho thuyEn，
+0.131	0.756	0.728	ma con mic nhieu benh. O cung Nge lac ham thi duong nhien, d cung
+0.129	0.734	0.577	Ti cing co khuynh hurong nay gap sao Ki thi cang ding.
+0.201	0.688	0.161	-Nguyen vin：
+0.205	0.666	0.333	天同成宫化忌，丁人命遇反为佳，
+0.205	0.647	0.631	Thien Dong Tuat cung hiaki, Dinh nhin menh nge phin oigiai.
+0.199	0.620	0.146	• Dich nghia：
+0.203	0.598	0.657	Thien D6ng & cung Tuat Hba Ki, ngudi sinh nam Dinh cd n6
+0.129	0.576	0.179	thi menh lai tot.
+0.201	0.552	0.117	-Chigiai：
+0.203	0.529	0.656	b day co cha sai lam. Thien Ding d cung Tuat, ngudi sinh nam
+0.129	0.507	0.670	Dinh thi Cu Mon Hba Ki d cung Thin, mti la cach cuc "phan bai"”.
+0.199	0.460	0.162	- Nguyen van：
+0.203	0.438	0.181	女命天同必是贤.
+0.203	0.414	0.337	Nic menh Thiin Dong tat thi hien.
+0.201	0.391	0.144	- Dich nghia：
+0.203	0.371	0.409	Nir menh Thien Dang &t se la vg hien.
+0.199	0.345	0.121	-Chigiai：
+0.203	0.326	0.660	d day luan chura chinh xac. Neiu"Thien Dong, Cu Mon"， thi
+0.127	0.301	0.734	chi vE phan nhieu gap tinh huong rac roi kh6 xir vE tinh cam. Hon
+0.127	0.280	0.731	nira, neu Thien Dong hba cat d hai cung Ti hokc Hoi, ni menh tuy
+0.127	0.253	0.181	dep nhung dam.
+0.205	0.209	0.127	Liem Trinh
+0.201	0.184	0.163	- Nguyen van：
+0.205	0.162	0.360	康贞中来宫无煞，富贵声扬播远名。
+0.203	0.142	0.634	Liem Trinh Thin Miti cung wi sit, plhi quaj thanh duong bivien danh.
+0.472	0.101	0.389	TRUNG CHAU TU VI BAU SO -TAM HOF PHAI
+0.125	0.089	0.043	$36

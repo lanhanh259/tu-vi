@@ -1,0 +1,37 @@
+0.279	0.918	0.506	Chỗ khiến cho người ta :đau đầu chính là làm rõ lúc nào là
+0.216	0.897	0.572	tiến mã, lúc nào là thoải mã. Trên thực tế, nếu bạn đọc xem kĩ định
+0.216	0.875	0.572	nghĩa thì biết rằng "trủ mã" (chỗ mã dừng lại) luôn đi nghịch, thuẫn
+0.216	0.852	0.569	túy chi tại vi vị trí của cung phi xuất phân chia ranh giới nên mới có
+0.216	0.830	0.572	sự phân biệt tiến mã và thoái mã. Vì vậy nên ghi nhỏ lúc nào "trú
+0.216	0.807	0.301	mã" cũng đi nghịch thì sẽ không sai.
+0.275	0.787	0.513	Lấy hai ví dụ trên để nói, nếu phí Hóa Kị gặp tinh huống tự
+0.216	0.765	0.383	Hóa Ki, thì gọi là Tiến Mã Kị hay Thoái Mã Kị.
+0.271	0.742	0.517	Về phương pháp vận dụng, có một số người cho rằng, gốp
+0.216	0.720	0.569	Tiến Thoái Mã thì mang phi hóa trực tiếp đến cung đi nghịch. Như
+0.216	0.700	0.569	trong ví dụ trên, có hiện tượng "cung mệnh phi Hóa Lộc nhập cung
+0.216	0.677	0.569	phu thể", nhưng vì là tiến mã, nên trực tiếp thành "cung mệnh phi
+0.216	0.655	0.572	Hóa Lộc nhập cung tài bạch". Như vậy quá trình "cung mệnh phi
+0.216	0.632	0.424	Hóa Lộc nhập cung phu thể" bỗng nhiên biến mất.
+0.271	0.612	0.517	Thực ra hiện tượng tiến thoái mã không thăn thông quảng
+0.216	0.588	0.572	đại đến mức có thể làm thay đối phương hướng phí hóa. Điều vừa
+0.216	0.567	0.572	thuật ở trên là sai lâm, do người ta không hiểu nguyên lí tiến thoái
+0.216	0.545	0.037	mã.
+0.271	0.522	0.513	Cân lưu ý, nếu đi nghịch, mục đích bay đến là cung phu thê,
+0.216	0.502	0.569	là cung vị "đổi đãi", dùng để giải thích mỗi quan hệ đối đãi. Lúc
+0.216	0.477	0.569	cung phu thê tự hóa, thì mỗi quan hệ đối đãi xuất hiện biến số, phải
+0.216	0.455	0.569	mở rộng đến cung tài bạch. Thực ra cung tài bạch là cung vị đõi đãi
+0.216	0.433	0.569	của cung phu thê (cung vị phu thê của cung phu thê), cho nên cung
+0.216	0.412	0.569	mệnh phi hóa xuất quay trở lại quan điểm xuất phát của chính cung
+0.219	0.387	0.071	phu thè.
+0.271	0.367	0.513	Lúc đi thuận, tình hình trực tiếp sẽ nhiều hơn. Cung mệnh
+0.216	0.343	0.569	chính là cung vị đối đãi của cung phúc đức, phi đến cung phúc đức
+0.216	0.322	0.454	rồi vì tự hóa mà dội trở vẽ, là trực tiếp bay về bản thân.
+0.275	0.300	0.509	Hiểu được đây chi là thay đổi của cung vị đối đãi, thì sẽ hiểu
+0.216	0.277	0.569	được thực ra mục đích của phi hóa không thay đối, mà chi là nhấm
+0.216	0.255	0.569	đến mục tiêu đối đãi khác của nó. Phi hóa vẫn đến cung phu thê,
+0.216	0.232	0.569	hiện tượng chạy đến cung tài bạch có thế xem là một trong những
+0.216	0.212	0.532	nguyên nhân tạo thành kết quả của quá trình phi hóa, ví dụ như:
+0.275	0.188	0.509	- Cung mệnh phi Hóa Lộc nhập cung phu thê gặp tự Hóa
+0.216	0.167	0.569	Lộc, xuất hiện hiện tượng Tiến Mã Lộc, phi Hóa Lộc đến cung tài
+0.216	0.122	0.152	KHẨM THIÊN BÌ NGHI
+0.747	0.115	0.030	317

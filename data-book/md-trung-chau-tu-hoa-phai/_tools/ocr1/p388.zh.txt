@@ -1,0 +1,27 @@
+0.279	0.920	0.383	Cung tat ach phi Hoa Khoa nhip cung ti ni.：
+0.279	0.897	0.509	Kat yeu thurong con chi, co duyen siu nang voi con cal, de cho
+0.215	0.876	0.298	con cli co khong gian tuphat trien.
+0.275	0.853	0.413	Vo chong sinh hogt tinh giao hoa dieu, co tiet chE.
+0.279	0.832	0.476	it tai hoa, ra ngoai nfu gAp nen tai se phing hung hoa cat.
+0.279	0.787	0.401	Cung lat ach phi Hoa Khoa nhap cung lai bach：
+0.275	0.763	0.513	Ding tien co kE hoach ro rang can doi thu chi, ani chinh
+0.216	0.743	0.398	thuan Joi, cong vifc hay su nghiep deu binh Gn.
+0.271	0.722	0.517	Nam menh co the kitm tin cia phu ni, nir menh co the sinh
+0.216	0.700	0.190	nhai bing nghe thuat.
+0.268	0.677	0.520	Huong thu se co tiet che, khd xem trong hurimg thw va
+0.216	0.657	0.201	phuong dien tinh thihn.
+0.275	0.633	0.387	Anh chi em co tht gidp do tfen bac cho nhau.
+0.275	0.588	0.405	Cung tst ach phi Hoa Khoa nhip cung thien di：
+0.275	0.567	0.509	Quan he gtao tE tot dep, cach xir sur voi ban be khd skng suGt，
+0.216	0.543	0.149	co Ii le, hien hoa.
+0.271	0.522	0.509	Ra ngoai binh thugn, gip nhfeu quy nhan, co thet it bfh dau.
+0.275	0.477	0.398	Cung tit ich phi Hoa Khoa nhap cung nd boe
+0.271	0.455	0.517	Gino du ban be hfen hoa, IE d6, co H 1E, co thi nhng: khong
+0.216	0.433	0.178	giao du Fhm bon xfu.
+0.271	0.408	0.513	Co the co quy khi, kh6 bi binh di truyin; neu gip tai ach，
+0.216	0.387	0.387	thuing se co quy nhin xuat hien de gidi quyet.
+0.271	0.365	0.193	Hoa hop vbi dong sur.
+0.275	0.320	0.409	Cung tit ach phi Hoa Khoa mhap cung quan l0c
+0.212	0.230	0.234	hoc, dong su, ding nghifp.
+0.275	0.165	0.424	Cung tst ach phi Hba Khoa nhip cung diin trach：
+0.216	0.122	0.156	KIAM THIEN BI NGHI

@@ -1,0 +1,35 @@
+0.351	0.919	0.203	2.5.4. Xem thi phi cia ban o diu？
+0.354	0.877	0.344	Trong menh ban, viin de tai phi co litn quan din cung ditn
+0.303	0.857	0.392	*trach, cung huynih df vacung thi bach Musn xem minh tao ding
+0.310	0.833	0.385	Phuong thdrs gi dE kitim tien, hofe thich hop lim cong vifc gi lam
+0.310	0.813	0.385	nghE gi de munu sinh, tot nhat la xemn chc sao j cung tai bech thi nbo
+0.313	0.791	0.382	de dinh doat. Duong nhitn cing phii xem co sit tinh chuitu hpi hay
+0.310	0.771	0.387	khong, d0 sing cia chinh tinh o trong cung, vh tinh hinh tG hoa khot
+0.313	0.749	0.382	dong nhu the ndo, moi doin chinh xhc nhumg inh hubng cia chinh
+0.310	0.729	0.385	tinh la khong thf xem thurbng. Trong tet niy ching ta se cin cil
+0.313	0.705	0.382	chinh tinh o cung tai bach dE tim hifu menh. to co th Lam cong vies
+0.313	0.685	0.162	8i lam nghe gi dEc6 tli pher
+0.351	0.643	0.138	Cung tai bach c6 Tir Vi：
+0.351	0.621	0.346	Ti Vi Da sao t8n quf. quy nhifu hon pha. Niiu Ti Vib cung
+0.313	0.601	0.382	tal bach, menh tgo at phiai lay urinh ap chuytn mon va danh vong cf
+0.313	0.577	0.382	nhan ra kinh doanb thi phi, ngu6n tfn So dinh co thE difu chuyin
+0.310	0.557	0.385	tiEn vdin, thuing duys quy nhin chi difm va tro gitp: co the gis del
+0.310	0.534	0.385	kieim tlen, co nhifu phuong cach kum tlfn, nhur diu tur c6 phifu, bat
+0.313	0.512	0.379	dong stn, ving bec kim crong dh quy. mua bin ngoal te. hofe chr
+0.310	0.492	0.382	nghE chuyfn mon trong nginh cong nghitp hing diu ho deu co khi
+0.310	0.468	0.385	nang de tham gia. Thuing la ngwit co thu nhip cao, nhumng Tir Vi la
+0.313	0.446	0.382	so ua si dien, chi trong hinh tugng cia bdn than, nin kifimn duos
+0.310	0.424	0.385	nhieu thi tieu xii nhieu, thjm chi cin vugt qus kha ning cia minh，
+0.310	0.402	0.385	cin phai chi y difu tet vike dhi thu cho cin dsi, trbnh din tin dung
+0.310	0.379	0.290	ngin hang dE mo rong pham vi hoat ding guh mdc.
+0.351	0.337	0.156	Cung tai bach co Thien Cer
+0.351	0.316	0.344	Tic tri da muu, so trbng vE lip kE hoach la uu diem cia
+0.310	0.295	0.385	Thien Co, rat co diu de kinh doanh buin bin. Do d6 thich hop rhat
+0.310	0.271	0.385	Ia lam nhimg cing vifc cin ding nio, vin dung iri tue va tai ning
+0.310	0.251	0.385	chuyen min de kitin tifn, cing thich hop voi linh vuc cong nghe kil
+0.310	0.227	0.385	thuit cao holc lam nguti moi gi0i mua bin. Thien Co rat nhay cam
+0.310	0.207	0.385	voi sat tinih; neiu gAp sat tinh, ve cich quin Ii tai chinh, de co tinh
+0.310	0.185	0.385	huong qus khich hay mat thing bing va hinh vi diu co hoje diu 6c
+0.310	0.165	0.049	roi cam，
+0.310	0.120	0.077	THIEN CO LUAN
+0.669	0.113	0.023	233

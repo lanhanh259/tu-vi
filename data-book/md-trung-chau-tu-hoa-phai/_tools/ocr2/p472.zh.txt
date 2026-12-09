@@ -1,0 +1,29 @@
+0.669	0.916	0.021	THAM
+0.382	0.808	0.021	MAO
+0.669	0.808	0.023	FUAT
+0.403	0.734	0.036	32
+0.503	0.736	0.033	耶，
+0.346	0.655	0.349	Tong hop tir hai hinh trin, co thf biel chinh vi cia Phh Quan
+0.305	0.631	0.123	Iho hai cung Ti.Ngo.
+0.346	0.611	0.349	Lien qian dehn Phs Quin Ti Vi Dls Sf toin thur viet, Pha
+0.305	0.589	0.390	Quin thade thiy, Ih sao thdr 7 cia Bbc DSiu lh thfin cai quin cung
+0.305	0.567	0.387	phu the, cung tir ni, va cung no bic. o Ti Ngo lnhip mieu: tai troi
+0.303	0.545	0.321	Ih sat khi, tai s6 lh "hao tinh'， cho nin h6a khi lam "hao”，
+0.346	0.522	0.346	Chi vE hung bao, gibo hoot, gian tri, it hop voi ngubd khdc.
+0.303	0.502	0.390	dong thi hao t5n nguoi, khoeg pho ngubi thifn, ua giup ngubi Ac，
+0.303	0.478	0.387	xem luc thin nhur ke thi, xir sp voi cot nhuc khing co nhin nghia
+0.303	0.456	0.390	Nhung nfu sinh nhing nim Quy. nim Cilp thi hop cich, chi vil
+0.303	0.436	0.390	phi quy. O him dia ma bi sit tinh xung phi, thi chi vE lam nghe tay
+0.302	0.414	0.390	chan, dl bi tin tit khing git t5 nghitp: nin xull gha Lamn tang nhin
+0.303	0.391	0.295	hay dao si; nir menh bi xung pha thi dim ding vo si
+0.346	0.370	0.346	Pha Quin mi ding cung wi Ti Vi thi mat uy quyin. Cip
+0.303	0.348	0.390	Thien Phi thi trh nguy. Gap Thitn Co thi trjm cip. Ding d5 vbi
+0.303	0.328	0.387	Liem Trinh, Hoa Tinh, Linh Tinh thi de giy ra chuyen "quan phir，
+0.303	0.305	0.390	Dong d6 voi Cu Mon, thi mitnh lubi dsiu da Ding d5 voi che sao
+0.303	0.283	0.387	hinh ki. thi suot doi tin tit Ding d6 voi Vi Khac nhip cung tai bach
+0.305	0.261	0.385	thi dong khuynh tay boi. Ding d6 wh vin tinh thii cung minh la
+0.305	0.239	0.341	cuic doi ban si. Gip chc sao hung, li ket be ket ding pha bai.
+0.346	0.219	0.344	Phi Quin & him dia thi hga khing nhe. Nhung Thien Lurong
+0.305	0.197	0.387	co the khing che tinh xiu cis no, Thitn Lie （tic Lfx Tin） co the giai
+0.303	0.173	0.387	tinh cuong cia no, Neu gip hunu sft tirh tu tip xung chitu thi gia
+0.303	0.155	0.387	nghiep trong rong, khing cin gi Ding d6 woi Vin Khdic & cic cuing

@@ -1,0 +1,34 @@
+0.283	0.920	0.506	Sự nghiệp kinh doanh của mệnh tạo hoặc nơi mệnh tạo đi
+0.216	0.898	0.420	làm, đều có vận kinh doanh bình ổn, có phát triển.
+0.283	0.853	0.364	Cung nô bộc phi Hóa Lộc nhập cung tử nữ:
+0.283	0.830	0.435	Có duyên với người khác giới, gặp gỡ nhiều đào hoa.
+0.279	0.810	0.513	Giao tế thù tạc nhiều với bạn bè, bạn bè có thế giúp mệnh tạo
+0.219	0.788	0.086	kiểm tiền.
+0.279	0.765	0.513	Nếu đồng thời cung nô bộc phí Hóa Kị nhập cung mệnh, là ý
+0.219	0.745	0.569	tượng: bạn bè ý lại vào mệnh tạo, mục đích của họ là muốn tiên bạc
+0.216	0.720	0.572	của mệnh tạo; nếu Hóa Kị xung cung mệnh, là ý tượng: bạn bè sẽ
+0.216	0.698	0.572	moi tiên của mệnh tạo, mệnh tạo chi có chi ra mà không có thu
+0.216	0.678	0.063	hoach.
+0.279	0.632	0.390	Cung nô bộc phí Hóa Lộc nhập cung tài bạch:
+0.271	0.610	0.517	Bạn bè thường tìm mệnh tạo để thù tạc, còn có thể giúp mệnh
+0.216	0.588	0.119	tạo kiếm tiên.
+0.271	0.565	0.517	Nếu đồng thời cung nô bộc phi Hóa Kị nhập cung mệnh, là ý
+0.216	0.543	0.572	tượng: bạn bè giúp mệnh tạo rất nhiều, bạn bè của mệnh tạo phăn
+0.216	0.520	0.572	nhiu đều là bạn thâm giao nhiều năm; nếu mở công ti, là ý tượng:
+0.216	0.497	0.576	nhân viên làm thuê lâu dài, trung thành và tận tụy, nhưng không thế
+0.216	0.477	0.569	hợp tác cổ đông với bạn bè hoặc nhân viên, dễ có phiên phúc, rắc rõi.
+0.271	0.452	0.517	Nếu Hóa Kị xung hoặc ở cung tam họp của cung mệnh, là ý
+0.216	0.432	0.394	tượng: bạn bè sẽ làm mệnh tạo hao tốn tiên bạc.
+0.275	0.385	0.383	Cung nô bộc phí Hóa Lộc nhập cung tật ách:
+0.275	0.362	0.372	Bạn bè thường trả tiên mời mệnh tạo thù tạc.
+0.271	0.340	0.517	Có duyên với người khác giới, nhiều đào hoa, co thế khỏe
+0.212	0.318	0.290	mạnh, có thể phùng hung hóa cát.
+0.275	0.272	0.390	Cung nô bộc phi Hóa Lộc nhập cung thiên di:
+0.271	0.250	0.517	Bạn bè giao du hòa hợp, rất quan tâm mệnh tạo; có cơ hội
+0.212	0.228	0.312	kiếm tiên sẽ giới thiệu cho mệnh tạo.
+0.271	0.203	0.517	Người phối ngẫu rất có duyên với người chung quanh, thích
+0.212	0.183	0.331	ra ngoài vui chơi, gặp nhiều quý nhân.
+0.268	0.162	0.520	Tình cảm vợ chồng tốt đẹp; công việc của người phối ngẫu
+0.212	0.140	0.126	khá thuận lợi.
+0.216	0.095	0.152	KHÂM THIÊN BỈ NGHI
+0.751	0.085	0.030	405

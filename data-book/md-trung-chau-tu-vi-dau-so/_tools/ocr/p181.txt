@@ -1,0 +1,62 @@
+0.140	0.938	0.715	Thái Âm hội hợp, chủ về vừa phú lại vừa quý: còn người mượn sao
+0.140	0.914	0.717	nhập cung Dậu thi vì có Thiên Lương. Thiên Cơ hội hợp, nên ngoài
+0.140	0.892	0.713	việc liên quan đến tài nói năng có lí lễ, còn đặc biệt thích hợp nghiên
+0.140	0.871	0.715	cứu học thuật, cũng nên làm việc có liên quan đến công tác pháp
+0.137	0.848	0.719	luật, nhưng dù địa vị xã hội cao, giảu có, thì cũng không bằng người
+0.140	0.826	0.222	an mệnh ở cung Mão.
+0.209	0.805	0.645	"Thái Dương, Thiên Lương" thủ mệnh ở cung Dậu, tuy tổ
+0.138	0.781	0.717	hợp các sao tương đồng với ở cung Mão, nhưng do Thái Dương của
+0.138	0.758	0.717	cung Dậu là mặt trời đã lặn về tây, cảnh xế chiều tuy đẹp, chi đáng
+0.138	0.736	0.717	tiếc là hoàng hôn đã gần kề. Nên người an mệnh ở bản cung, mệnh
+0.138	0.715	0.715	vận thường không bằng người an mệnh ở cung Mão; dù cùng là cách
+0.136	0.693	0.719	cục "Dương Lương Xương Lộc", nhưng thành tựu cũng có chỗ
+0.136	0.670	0.721	không bằng. Về đại thể, do cảnh xế chiều khá cô độc, nên lúc trung
+0.136	0.646	0.717	niên sáng lập sự nghiệp và có thanh danh rồi, cần chú ý tích lũy; sau
+0.138	0.624	0.559	trung niên, nên nghiên cứu triết lí để kí thác thân tâm.
+0.209	0.601	0.645	Giá dụ cung Mão vô chính diệu, phải mượn "Thái Dương,
+0.136	0.578	0.719	Thiên Lương" của cung Dậu để an sao, thì cũng nên làm công việc
+0.136	0.555	0.719	nghiên cứu học thuật hay công tác pháp luật, hoặc các ngành nghề có
+0.136	0.533	0.355	tính phục vụ xã hội. (Xem hình 55)
+0.144	0.496	0.080	PHÚC ĐUC
+0.318	0.495	0.097	ĐIÊN TRẠCH
+0.437	0.495	0.037	NGỌ
+0.497	0.496	0.088	SỰ NGHIỆP
+0.626	0.496	0.035	MÚI
+0.682	0.496	0.082	GIAO HỮU
+0.795	0.496	0.043	THAN
+0.144	0.484	0.084	Thái Ảm hôm
+0.320	0.483	0.117	Tham Lang vượng
+0.497	0.483	0.109	Thiên Đồng hđm
+0.682	0.483	0.092	Vũ Khúc bình
+0.497	0.471	0.086	Cụ Môn hđm
+0.682	0.471	0.123	Thiên Tướng miễu
+0.142	0.434	0.072	PHỤ MẤU
+0.257	0.434	0.039	THEN
+0.680	0.434	0.078	THIÊN DI
+0.807	0.435	0.039	DẬU
+0.144	0.422	0.099	Thiên Phù miếu
+0.682	0.420	0.117	Thái Dương nhàn
+0.143	0.410	0.116	Liêm Trinh vượng
+0.682	0.408	0.119	Thiên Lương binh
+0.142	0.373	0.049	MỆNH
+0.259	0.373	0.039	MÃO
+0.680	0.371	0.074	TẬT ÁCH
+0.797	0.371	0.047	TUẤT
+0.680	0.358	0.094	Thất Sát miễu
+0.142	0.321	0.080	HUYNH ĐẸ
+0.263	0.322	0.035	DÂN
+0.316	0.321	0.072	PHU THẾ
+0.441	0.321	0.039	SỮU
+0.493	0.322	0.060	TỪ NỨ
+0.679	0.321	0.085	TÀI BẠCH
+0.811	0.320	0.033	HỢI
+0.143	0.310	0.093	Phá Quân hăm
+0.499	0.309	0.072	Từ Vi binh
+0.680	0.308	0.099	Thiên Cơ binh
+0.456	0.248	0.062	H. 55
+0.205	0.206	0.647	Thái Dương có Thiên Lương đồng cung, nên không ưa Hóa
+0.137	0.184	0.717	Lộc. Nếu Thái Dương Hóa Lộc, bất luận an mệnh ở cung Mão hay
+0.135	0.162	0.719	cung Dậu, đều dễ chuốc vào người những tình huống phải bối rối
+0.135	0.140	0.719	khó xử, cũng dễ bị người ta chi trích, hoặc hễ được tài lợi thì bị quấy
+0.136	0.106	0.037	184
+0.466	0.104	0.386	TRUNG CHÂU TỬ VI ĐÂU SỐ - TAM HỢP PHÁI

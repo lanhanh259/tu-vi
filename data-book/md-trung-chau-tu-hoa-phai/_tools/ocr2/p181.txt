@@ -1,0 +1,34 @@
+0.351	0.918	0.344	Cung từ nữ cũng biểu thị năng lực hoạt động tính giao, ham.
+0.313	0.897	0.338	muốn tính dục cao hay thấp, các hình thức sinh hoạt tính dục.
+0.349	0.874	0.346	Cung từ nữ còn là cung vị "họp tác", xem cát hung thuận lợi
+0.308	0.852	0.310	hay trở ngại, được mất, thành bại trong hợp tác làm ăn.
+0.349	0.832	0.346	Cung từ nữ đông thời còn biểu thị tai kiếp bất ngờ ở bên
+0.308	0.808	0.387	ngoài. Cho nên can cung từ nữ không được có Hóa Kị xung các cung
+0.310	0.788	0.326	1, 6, 9, 10 (tức mệnh, tật, quan, điên) chủ về tai họa bất ngờ.
+0.349	0.766	0.344	Cung tử nữ cũng biếu thị tỉnh hình vui chơi giải trí, sắc tinh,
+0.308	0.744	0.387	và dịch mã, biến động. du lịch, đi xa; đại biêu cho những nơi như
+0.308	0.721	0.221	nhà hàng khách sạn, tiệm ăn, quản ăn...
+0.349	0.700	0.346	Nếu cung từ nữ là cung vị "1", cung quan lộc là cung vị đếm
+0.308	0.678	0.387	nghịch đến "6", vậy cung tứ nữ và cung quan lộc theo Hà Đồ nói là
+0.310	0.657	0.338	"nhất lục cộng tông" - giữa hai cung có khí trường tương ứng.
+0.349	0.635	0.346	Cung tử nữ là cung vị "1°, cung phúc đúc là cung vị đếm
+0.308	0.613	0.387	nghịch đến "8", vậy cung phúc đức là cung vị "tuyệt tinh" của cung
+0.346	0.571	0.349	Cung tử nữ, cung thiên đi, cung điên trạch, cung mệnh, là tứ
+0.308	0.549	0.274	chính của cung từ nữ; tử chính là "thể", là "tinh".
+0.349	0.527	0.346	Cung từ nữ, cung nô bộc, cung phụ mẫu là tam phương của
+0.308	0.507	0.259	cung từ nữ; tam phương là "dụng", là "động".
+0.346	0.483	0.349	Cung vị "khi số" của cung tử nữ là cung phụ mẫu; cung tử
+0.308	0.461	0.246	nữ cũng là cung vị "khi số" của cung nô bộc
+0.349	0.439	0.344	Mười hai cung chía ra bán cung và đỗi cung, cung tử nữ là
+0.308	0.419	0.385	bản cung, thì cung điển trạch là đối cung, "từ điễn" họp lại thành
+0.308	0.397	0.244	thái cực, tuyến "từ điễn" là tuyến "bãt ngờ".
+0.346	0.355	0.203	2.4.2. Huyền nghĩa của cung từ nữ
+0.346	0.313	0.346	Nữ mệnh thấy cung huynh đệ có Hóa Kị [năm sinh], sẽ có
+0.305	0.291	0.387	hiện tượng mẹ chồng nàng dâu bất hòa; còn cung huynh đệ phí Hóa
+0.308	0.268	0.385	Kị nhập cung phụ mẫu, cũng sẽ thấy tinh hình "nước lửa không
+0.308	0.247	0.385	dung nhau". Giả thiết cung từ nữ phí Hóa Lộc nhập cung mệnh, phi
+0.305	0.224	0.387	Hóa Kị nhập cung điên trạch, là sẽ xuất hiện hiện tượng đảo hoa.
+0.308	0.205	0.385	không phải là không chịu kết hôn, nhưng trong quan hệ tình yêu
+0.308	0.182	0.385	nam nữ dé xảy ra hiện tượng sinh hoạt vọ chống hoặc sống chung
+0.308	0.162	0.385	mà không có danh phận chính thức, vì tránh thai quá nhiêu nên
+0.664	0.111	0.023	187|

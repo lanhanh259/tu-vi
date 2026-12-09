@@ -1,0 +1,22 @@
+0.308	0.918	0.387	qua chi dong. Thai Am co the rat bao thi, con hoi do du nhit nhat.
+0.308	0.896	0.387	ban phai nhe nhing rit ngin din khoing cich giia hai ngubi. Ho co
+0.308	0.874	0.387	quan nifm gia dinh rat truyin thong, rat hifu thuin; neu ban qua
+0.308	0.852	0.387	hoat bat va hurbng rgoai, du Nie dsu c6 the hap din ho, nhumg tinh
+0.308	0.828	0.156	cam co the se khing lau dai
+0.349	0.785	0.259	Thien Ding hojc Thien Luong o cung menh：
+0.346	0.764	0.349	Ho rat ghet ban ci mang nhimg chuyen khong vui den lam
+0.308	0.742	0.387	phien ho, hole ci nhai lai chuytn ai; tuy ho cing thich kE lE nhing
+0.305	0.719	0.392	chuyin trube kia, nhumng ban chi nin nghe ho noi mh thdi. Ho quen
+0.308	0.697	0.387	t do tu tal, rit ghet lim gi cing phil bdo cho voi ban, cing ghet ail
+0.308	0.675	0.390	tp buic ho Lam difu gi do. Ngubi niy rait xem trong sv giao lunu vE
+0.305	0.653	0.387	tumn hon, duong nhien rat cin sur quan tim cia ban, nhung ding lim
+0.305	0.631	0.387	cho hg chmn thay rang tinh yeu lh mdt Ap Iue Nie nbo cing deo bim
+0.305	0.611	0.021	ho
+0.349	0.567	0.215	Thien Ca hodc Cu Mon o cung meak：
+0.346	0.545	0.349	Ban gid tro thong minh vit thi cin duoc, nhung tr6 tai mifng
+0.305	0.524	0.390	Iuoi thi phai col chimg. Lujn vE co tri, thdng minh, nang luc quan sat
+0.305	0.503	0.390	hay tai noi chuyin, ho deu rat kh6 bi qubt ngh, ngwbi bi thua co kha
+0.305	0.481	0.390	ning Ia ban. Thitn Co co tinh co dfe va tur dinh gid cao vE bin thin：
+0.305	0.460	0.387	Cu Mon thi rit trin quy nhing gi ci kt, khing cin t6n tal: ca hai deu
+0.305	0.438	0.390	khong thich gidng nguii khic, tot nhat lh ban ding bao gio noi ring
+0.305	0.416	0.374	nguii khse diu Lam nihur viy. ho nhat dinh khing nghe loi ban noi.

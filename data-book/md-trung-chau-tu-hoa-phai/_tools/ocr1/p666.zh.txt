@@ -1,0 +1,38 @@
+0.212	0.920	0.576	nhap Thai Am va phi Hoa Quyen nhap Thien Dong o cung tat ach
+0.212	0.898	0.576	cia dai vin （tirc cung dien trach cia thien ban）. Xet o g6c d6 dai vin，
+0.212	0.878	0.576	cung tit ich cia dai vin la cai "nghia dja"， cho nen hifn tugng cung
+0.212	0.855	0.576	tai bach cia dai vin phi Hoa Loe va Hoa Quyin tam thoi mat tac
+0.212	0.833	0.580	dung tot trong dai van nay. Ngoai ra, can cung la Dinh Siru con phi
+0.212	0.810	0.398	Hoa Kinhip Cur Min & cung tir nir cia dai vin.
+0.271	0.787	0.520	（4） Van Khic Hoa Ki Inam sinh］ va Cu Mon Hoa Ki ［can
+0.212	0.767	0.580	cung］ diay ray "khi Hoa Ki" o cung tir nir cua dai van, lam cho Thien
+0.212	0.743	0.576	Tuong Gcung phu the cia dai van yeu the, thuing thuring la bieu thi）
+0.212	0.722	0.249	tinh cam vo chong sip d6 vo.
+0.271	0.702	0.517	（5） Bst k& tuyiin "ti dien"cia nguyin cuc hay tuytin "tir dien"
+0.212	0.678	0.580	ctia dai vin diu c lien quan diin chuyin dio hoa ngogi tinh; mi can
+0.212	0.655	0.580	cung tai bach caa dai vin Ia Dinh Stru phi te hda la nhap cung ditn
+0.216	0.635	0.576	trach cia thien ban, can cung ditn trach la Binh Ti tgr Hoa LAc va tu
+0.212	0.612	0.576	Hoa Khoa da huong img: dong thoi Hoa Ki ［can cung） nhap cung tir
+0.216	0.588	0.576	na cia dai vin gop Vin Khic Hoa Ki ［nhm sinh］ huong img, cho
+0.216	0.568	0.520	nen, nguyen nhan mat vifc Ja do sy kifn dio hoa la khd ro reut
+0.275	0.545	0.513	（6） Cung tai bach cia dal vin Dinh Siru phi Hoa Loc vh Hoa
+0.219	0.523	0.569	Quyin nhap cung tat ich can dai vin, co the noi lh mang If tuong cial
+0.216	0.502	0.576	Hoa Quyitn va H6a Loc dem "chon"， si quen mat vifc vi "titn do
+0.212	0.478	0.576	surong Iai" ma phtin dlfu: ma Hoa Loe va Hoa Quyin （can cungi niy
+0.212	0.457	0.576	con whap cung dien trach cta thien ban, la "dung te dong vho the".
+0.212	0.435	0.576	d6 li thoi bing ngon lim dio hoa; noi mot cach khic, mat tdt va tinh
+0.212	0.413	0.576	Ii tuong cia Hoa Loc vi Hoa Quyen Ican cungl nay bi dio hoa thay
+0.212	0.392	0.041	the.
+0.268	0.370	0.074	Lwuy：
+0.275	0.347	0.509	• Hoa Quyin va Hoa Loc ［nam sinh］ deu d cung quan I0c，
+0.219	0.325	0.565	theo IGp lugn cua mot s6 nha Daiu S8 Tu Hoa phai: H6a LAc va Hoa
+0.216	0.303	0.572	Quyin ding cung Ia cich "Loc Quyin giao nhau"， chi ve lam in
+0.216	0.282	0.576	sang lsp co nghiep . Nhung trong thuc te, tir lic menh chi burbc vao
+0.216	0.258	0.572	xa hoi dein nay, Iam su6t trong mot cong ti, sur thuc la khong cach
+0.212	0.237	0.576	nio tur kinh doanh lam an hosc sing lap duoe su nghitp. Nguyin
+0.212	0.215	0.576	nhan la vi co Dia Kitp va Dia Khong chia ra d cung menh va cung
+0.216	0.192	0.572	quan l6c. Cho nen lic phan tich menh bin, dimg xem thuong sic
+0.212	0.170	0.316	anh huong cia Dia Kiep, Dia Khong！
+0.271	0.148	0.517	• Lic nay la luru nien Ki Stru, ma cung phu mau cia luru nien
+0.216	0.105	0.156	KHAM THIEN BE NGHI
+0.747	0.098	0.030	667

@@ -1,0 +1,35 @@
+0.308	0.921	0.387	Phs Quin o cung minh, mi phong cach tgo thc igi hoin toan noi ket
+0.308	0.897	0.387	voi khi cia Tham Lang i cung quan Ic. Cho nin co the noi, ngubi cd
+0.310	0.877	0.382	Pha Quan thi minh co khuynh huing nhin nhing nhiem vu mang
+0.308	0.855	0.385	tinh khieu chitih, theo con duing ki khu kho di ma titn t6i, holc thay
+0.308	0.835	0.387	dde tien ra diu co theo kifu dinh bac, hose vi ciru chi ma thi trien
+0.308	0.811	0.387	tai nang, c6 the la chitin tuing thip bit ban vo nghe, cing c6 thE la
+0.308	0.790	0.387	irom cuGp, hofc la ngubi phy ni mgnh me khi th oai phong, hojc
+0.305	0.768	0.390	nir nghe nhin yiu kifu v6 cing quytin ri. Nhugn cic y tuong kE trin
+0.308	0.746	0.387	deu cin phai dua vho cic chinh tinh ding cung voi phu tinh, cit tinh，
+0.308	0.726	0.387	hung tinh o ngh cung'， sou khi sinh kke che hoe mdl co thE bifu
+0.308	0.704	0.387	hifn duoc ch tinh thit su cia mfnh tao, va moi tinh ra duoc hitn
+0.308	0.680	0.244	tuong va qug tich menh vin cua nguos niy，
+0.346	0.662	0.346	0 thoi thinh binh, ngubi co Pha Quin thi menh khong cach
+0.308	0.638	0.385	ndo l6 ro ch tinh, nhumg ho Lai rit min cim asi voi holn cinh bith
+0.308	0.618	0.385	dong thay dai, cing dh bi ben ngoli anh huing ma c ding thai sall
+0.349	0.574	0.344	Chc ban hay tuing tugng tinh huding ding song chay xiet, an
+0.308	0.551	0.385	Ih vi dio the chay qua nimg chy ndi dh, thhp xudng qud nhifu moi
+0.308	0.530	0.385	khlehn nube chay kich Eet nhu vay. Thufe tinh nurde chay xuding la
+0.308	0.507	0.385	qudn tinh cia Phia Quin （thay） cin tinh nguyin the lh Thitn Luong
+0.308	0.488	0.382	o cung tat ach. Gilh thilt Nie Tham Lang o cur s quan Ie khdng bi
+0.308	0.465	0.385	kiem che, lic d6 Pha Quin （thdy） c6 thf tro thinh "con hing thiy
+0.308	0.443	0.382	cuGn cufn". co khd nang thinh "hao tinh'， dfu chin cia no di qua se
+0.308	0.423	0.385	dE lai cinh tuyng dieu linh teu difu. Cing do tinh &m hin cia Phs
+0.308	0.401	0.385	Quin Quy thdy. cho nin doi vof ngurbi khing hop $. ho se lubri chao
+0.310	0.379	0.379	not. Tuy ch tinih cua Pha Quan kho ro net, nhung quan sat tir t6 hor
+0.308	0.357	0.385	sao d cung thien di, lai co the nhin thfiu y hubng, khat vong va lil
+0.308	0.335	0.226	tuing cia ngubi c6 Pha Quin thi mfnh
+0.346	0.313	0.346	Thiy chi ve tri, cho nin ngubi co Pha Quin thi mfnh khong
+0.308	0.291	0.385	phai ngu xuin, ngay ngi, ngtk ngih, hinu ding v6 muu nhung ve
+0.308	0.269	0.382	phurong dien nhin npi thi lai bat nic, ngoai trir co lyc xung kich, com
+0.308	0.247	0.382	c6 tinh xung ding, it nhifu cin kem tinh co meil noi ci. Vi viy ho
+0.308	0.226	0.385	cing khong co tam trang nhd nhung, cing khning qud vuong vit
+0.305	0.204	0.387	nhirng noi hojic holn canh di nimg i hay ting trhi qua. Nhung cac
+0.308	0.182	0.385	ben ding bao gio cho ring nguti co Phi Quin thi menh ia tuyet doi
+0.308	0.162	0.382	cuong liet, vi lic Pha Quin gip Vin Khic, thi tinh hinh niy st coy

@@ -1,0 +1,36 @@
+0.305	0.919	0.203	hoi bat cin la co nguy co lit thuyin.
+0.346	0.894	0.349	Thien Khox, Thien Hu nhip cung than, lai goi la "Hoang
+0.308	0.877	0.328	TuyEn tinh”黄泉是， chi vE lic vin nitn ft nho ciy luc than
+0.346	0.854	0.349	Thien Khoc o trong 12 cung chu ve. duyin phan bac, co mic
+0.308	0.833	0.069	cim xa chch.
+0.349	0.811	0.346	Thitn Hu & trong 12 cung chi ve danh Jon hon thuc （hiru
+0.308	0.790	0.082	danh v6 thuc）.
+0.346	0.766	0.208	Thien KhGe, Thien Hur nihip 12 cung
+0.344	0.746	0.351	•Cung huynh de: Thien Khdk nhip thi gica anh em co rhieu
+0.305	0.724	0.390	tranh cil, tinh cim Lanh nhat: Thien Hu nhip thi tuy nhifu anh em.
+0.305	0.702	0.264	nhung bin thin menh tgo kinbng nho cly duos
+0.346	0.680	0.349	• Cung phu the: Thiin KhGe nhip thi vo choing khd giao lru
+0.308	0.658	0.387	vh thong chm rhau, de xdy ra tranh chip hosc tranh chi，. gin nhau it
+0.308	0.636	0.387	md xa nhau nhifu: Thien Hur nhip thi hin nhin co ma nhu khong.
+0.305	0.614	0.390	hole chi co tren danh nehia, co the vi cong vife mh gin nhau it xa
+0.308	0.593	0.241	nhau nhieu, nhung khing kho co hin phai
+0.346	0.571	0.351	• Cung ti na: Thitn Khk nhip thil gita con chi kho giao Ira
+0.308	0.549	0.387	voi nhau, holc ve sau con chi Im lin timg dia ra o rieng, it ghp
+0.305	0.527	0.390	nhau: Thitn Hu nhbp thi co sinh mi king o duing, di co cing
+0.308	0.505	0.387	nhu khong. den gis khing co con dE nho chy. Thien KhGe, Thien Hul
+0.308	0.487	0.251	nhip cung nay de co nuong truy thal, lnu sinl
+0.346	0.465	0.349	• Cung tai-bach: Thitn KhGe nhip thi tifn bac c6 vho c6 ra.
+0.308	0.441	0.387	nhu thain tai di qua duing: Thiin Hu nhip thi hur danh, hu vinh，
+0.305	0.421	0.262	thaiy nhu co tifn, nhung thuc wthi tring rong.
+0.344	0.397	0.351	• Cung tit ach: Thiten Kih6e nhip thi chi ve cic binh ching ei
+0.305	0.375	0.390	tang, can tang, phe tang khi huyet bat nic, Thitn Hu nhip thi tm
+0.305	0.354	0.182	khi khong thuan, hu hoa vuong/
+0.308	0.311	0.387	difu titing thi phi: Thien Hu nhfp thi nir nho da xa gia dinh, di d6 dil
+0.308	0.290	0.156	day phat trien rat kho khan.
+0.344	0.271	0.351	• Cung no boe: Thien KhGe nhip thi df bi nguoi ta xem
+0.308	0.249	0.387	thuing: Thien Hur ninap thi tai mri khong bing nguti, di bi ngvdi ta
+0.308	0.226	0.033	de tp.
+0.349	0.204	0.346	• Cung quan Iic Thien Kinde nhjp thi lam vife Nic durpc lic
+0.308	0.185	0.387	mat, ura io tuong, khong thuc ne Thitn Hu nhip thi c6 hur danh, nhin
+0.308	0.160	0.385	co ve to tit nhumg thurc i thi tring ning, lai khong phai la cho muon
+0.667	0.111	0.023	$23

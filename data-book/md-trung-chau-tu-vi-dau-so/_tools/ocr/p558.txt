@@ -1,0 +1,34 @@
+0.209	0.937	0.140	- Dịch nghĩa:
+0.213	0.916	0.641	Cự Môn, Thiên Cơ ở cung Mão, người sinh năm Ất, Tân, Ki,
+0.138	0.894	0.368	Bính làm quan đến bậc công khanh.
+0.211	0.871	0.113	- Chú giải:
+0.214	0.851	0.639	Ở đây trường hợp có sao lộc là tốt, có sát tinh đồng cung thi
+0.140	0.827	0.134	không đúng.
+0.211	0.783	0.154	- Nguyên văn:
+0.218	0.762	0.343	E*..
+0.214	0.740	0.632	Cự Cơ Dậu thượng hóa cát giả, túng hữu tài quan bất thiện chung.
+0.209	0.716	0.140	- Dịch nghĩa:
+0.216	0.695	0.637	Cự Môn, Thiên Cơ ở cung Dậu được hóa cát, dù có tiền tài
+0.138	0.672	0.378	danh vọng cũng không thiện chung.
+0.211	0.650	0.115	- Chú giải:
+0.211	0.629	0.641	"Thiên Cơ, Cự Môn" ở cung Dậu, chủ về giàu thì không sống
+0.138	0.605	0.246	thọ, nghèo lại sống thọ.
+0.211	0.560	0.154	- Nguyên văn:
+0.218	0.540	0.320	E+RÈ13,‡^фi&**.
+0.214	0.517	0.528	Cự Cơ Thìn cung hóa kị, tân nhân mệnh ngộ phản vi kì.
+0.209	0.493	0.140	- Dịch nghĩa:
+0.214	0.472	0.639	Cự Môn, Thiên Cơ ở cung Thìn Hóa Ki, người sinh năm Tân
+0.136	0.448	0.359	là mệnh phản thành cách đặc biệt.
+0.209	0.427	0.117	- Chú giải:
+0.214	0.406	0.637	Ở đây dường như có sự lầm lẫn. Nên là Cự Môn ở cung Thìn
+0.138	0.384	0.713	Hóa Kị, Thiên Đồng của đối cung Hóa Quyền, thành cách đặc biệt,
+0.138	0.361	0.388	nhưng tất sẽ là người sinh năm Đinh.
+0.209	0.316	0.160	- Nguyên văn:
+0.218	0.295	0.388	E/*****
+0.214	0.273	0.637	Cự Môn Dương Đà vu thân mệnh tật ách, luy hoàng khốn nhược
+0.137	0.249	0.146	đạo nhi xướng.
+0.209	0.227	0.142	- Dịch nghĩa:
+0.211	0.205	0.637	Cự Môn, Kinh Dương, Đà La ở cung thân, cung mệnh, cung
+0.133	0.183	0.688	tật ách, (thân thể) vàng vọt gãy yếu, khốn khó, trộm cắp hay kĩ nữ.
+0.138	0.118	0.230	KHÂM THIÊN GIÁM BÍ CÁP
+0.797	0.113	0.043	S61

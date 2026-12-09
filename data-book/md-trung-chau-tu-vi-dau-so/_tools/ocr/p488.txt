@@ -1,0 +1,35 @@
+0.216	0.935	0.115	Cố ca nói:
+0.218	0.912	0.192	**14#.
+0.215	0.891	0.193	-*$**7*.
+0.217	0.866	0.192	it*17t#
+0.219	0.842	0.190	#RiL**A R.
+0.218	0.817	0.115	Phiên ảm:
+0.217	0.794	0.342	Giáp Địa văn tinh ngô thú thân,
+0.218	0.770	0.322	Nhất sinh lao lục bại vô thành,
+0.215	0.745	0.327	Phùng tài đắc lộc thể gian háo,
+0.218	0.721	0.310	Số tận hoàn giáo yếu thá bẫn.
+0.218	0.693	0.134	Dịch nghĩa:
+0.216	0.672	0.337	Sao văn ở thân gặp Địa giáp,
+0.218	0.649	0.372	Một đời vất và bại thành không,
+0.216	0.624	0.384	Phùng tài được lộc đời bỗng vui,
+0.216	0.597	0.329	Số hết trở về nghèo còn yêu.
+0.302	0.554	0.027	TI
+0.485	0.554	0.043	NGO
+0.688	0.555	0.037	MUI
+0.281	0.487	0.309	THÌN Người sinh giờ Hợi, tháng 1!
+0.281	0.432	0.043	MÀO
+0.727	0.417	0.053	Đra Kiếp
+0.283	0.371	0.041	DÂN
+0.485	0.367	0.041	SỪU
+0.698	0.368	0.088	Tl Cong rhia
+0.532	0.352	0.080	Đha Không
+0.723	0.356	0.070	Veo Xuves
+0.484	0.298	0.083	H. 146
+0.212	0.260	0.641	Cách cục này không có trong bản chép tay đời Nguyên có li tg
+0.131	0.234	0.717	người đời Minh định cách. Theo bí truyển của phái Trung Châu, của
+0.131	0.209	0.684	cục này được giải thích khá tỉ mí. Vương Đình Chi tiết lộ như sau:
+0.213	0.188	0.632	Văn Xương thủ cung thân, bất luận có hay không có daê
+0.131	0.165	0.715	diệu, thông thường đều lợi vẽ khoa cử công danh, nhưng nếu bị Da
+0.131	0.140	0.711	Không, Địa Kiếp giáp cung, trái lại, có thể bất lợi về thì củ. Nop
+0.129	0.116	0.716	nhân bất lợi chắng phải vì không đủ trình độ, mà là thất bại chung?
+0.128	0.051	0.249	KHÂM THIÊN GIẢM BÍ CẤP

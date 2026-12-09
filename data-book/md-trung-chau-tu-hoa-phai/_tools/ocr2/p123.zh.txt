@@ -1,0 +1,33 @@
+0.310	0.918	0.387	kifu ngin han, hoskc chop thoi co dang thinh hinh. Ba sao nay day
+0.313	0.897	0.382	sirc sdng, rat ki gap Vin Khic ding cung Tham Lang gip Van Khuc，
+0.313	0.875	0.382	tinh chat khing duoe tinh thuin, se bitn thanh khoa truong phi
+0.310	0.854	0.387	phitim: Phi Quan gip Vin Khis, se mang tat ca thanih qud da no luc
+0.310	0.832	0.387	c6 duoc thay vio ngon lira, nguyin nhin la do danh gis sai tinh
+0.310	0.811	0.387	hinh, hosc vi nguoi khic gioi mi pha sadhl Neu cung menh cia ban
+0.310	0.791	0.385	thudc nhom Sit Phi Tham thi ban c6 dim huroe va kith thirc hom
+0.310	0.724	0.387	c6 tinh mgo hifmn cao, ioi nhuin cao. Trong tinh the nghich, ban co
+0.310	0.702	0.387	thao thic rit sot, nhumg phii c6 manbh moi va co hdi，. hon nira con phai
+0.310	0.680	0.387	c6 thong tin chinh xke. Difu quan trong la phil bitt di, thity duoc roi
+0.310	0.657	0.385	thi dumng: neu qua thum iot niuan cao, doc tul danh mot tran, mol
+0.310	0.638	0.385	khi that bai thi kho ma dimng diy. Dly la nhom menh cach gioi xong
+0.308	0.616	0.390	xdo trong cic tinh cinh roi ren, trong IGic ngubi ta dfu tu "theo
+0.308	0.594	0.303	huGng gis Len' thi ho dsu tur "theo hudng gis xudng".
+0.346	0.551	0.351	（4） Thien Co, Thien Ding, Thii Duong Thii Am, Thien
+0.308	0.529	0.103	Luong thi menk：
+0.346	0.507	0.351	Nguoi thude 16 hop tinh he niy co tu tuing if nhi, rat min
+0.308	0.485	0.390	cam, nhumg gan nh6, doi voi vife diu tu vio thi tnving chimng khodin
+0.308	0.463	0.390	va tien se ho ludn theo phuromg chim tich tifu thinh dai rat thich
+0.308	0.441	0.387	hop voi sy nghitp hay hop tic Lm in theo kitu phat triEn timg
+0.308	0.421	0.387	budc, tir nho thinh Iin. Thich hop vof cic nginh nghe nhu kinh
+0.308	0.399	0.390	doanh tiin se, bso hitm y Bifu, gili tri, du lich, difn anh, truyen hinh
+0.308	0.375	0.390	va sin phim dien gia dung v.w.. Chi cin lh cing vife lam in hay
+0.308	0.357	0.390	dsiu co theo kifu ding vh it mnh loi nhieu thi hp deu c6 himg thul
+0.305	0.333	0.390	Ho thuic nhomn ngubi cin thin bdo thi trong vifc qubn li tai chinh，
+0.308	0.311	0.390	nhung cing co thm li thich diu co, trong finh huding vin duroc bbo
+0.305	0.291	0.392	dhm, ho cing co gan die Ni dinh mjt trin, co hpl trong mjt dem tro
+0.305	0.271	0.208	nen gidu co khong phat la khing col
+0.351	0.226	0.338	3） Tinh he Cu Mon, bat ke la Thai Duong, Cur Mon"
+0.310	0.205	0.382	Thien Co, Cur Mon"，"Thien Ding Cur Min"， hay Cur Mon dic toz
+0.305	0.185	0.082	a cung menh：
+0.344	0.162	0.351	La t6 hop tinh he ning tinh hoii nghil, thuong dit ciu hoi，
+0.669	0.111	0.021	£23

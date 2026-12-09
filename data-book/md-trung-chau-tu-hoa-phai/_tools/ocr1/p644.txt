@@ -1,0 +1,38 @@
+0.219	0.920	0.569	định số ở trong "địa", cho nên "địa" là then chốt để "nhân" ứng
+0.216	0.897	0.572	nghiệm cát hung, đây là thủ pháp Đầu Số tam dịch thiên địa nhân
+0.216	0.875	0.275	họp nhất của Khâm Thiên môn.
+0.271	0.852	0.517	Kẽ đến, "thủ tượng ứng số" cũng là một loại thủ pháp "tứ
+0.219	0.832	0.565	hóa tam dịch", vi hành hạn võn là bàn vẽ thời gian và không gian có
+0.219	0.810	0.565	thể xáy ra cát hung họa phúc, cho nên về thủ pháp có nguyên tắc
+0.216	0.785	0.572	hướng lên để tìm không gian (thủ tượng), hướng xuống để tim thời
+0.219	0.765	0.119	gian (ứng số).
+0.275	0.745	0.509	Nguyên tắc thuật ở trên căn phải dựa vào các phép tắc như
+0.216	0.722	0.572	"tam dịch hợp nhất", "cung chức hoán vị". "cung trùng điệp", và
+0.216	0.698	0.572	"Lộc Kị truy tung" (truy tìm dấu vết của Lộc Ki), từ đó rút ra để diễn
+0.216	0.678	0.130	dịch phân tích.
+0.271	0.653	0.517	Lưu niên (định thời gian) đến (trùng điệp với) cung của đại
+0.216	0.632	0.572	vận, xem cung của đại vận là cung nào của nguyên cục để định sự
+0.216	0.612	0.572	kiện (tức không gian hay phạm vi xảy ra sự kiện), đây vốn là hai
+0.216	0.588	0.572	"mã" của sự kiện. Lúc vận dụng tử hóa phải dựa vào một cấp đề
+0.216	0.565	0.572	quản cấp còn lại, nguyên tắc trình tự rất rõ ràng, không được phi hóa
+0.216	0.545	0.569	loạn xạ, mà tạo thành tỉnh hình Lộc Quyền Khoa Kị ùn ủn phi xuất.
+0.216	0.522	0.572	Lưu niên phi hóa nhập đại vận, phải hướng về đại vận đề "thủ
+0.216	0.498	0.572	tượng" mà "ứng số" ở lưu nguyệt; lúc này đại vận đóng vai trò trung
+0.216	0.477	0.572	gian, cho nên lưu niên và đại vận định vị trí khác nhau, không được
+0.216	0.455	0.234	luận giải lẫn lộn thành một.
+0.271	0.432	0.048	Hoi:
+0.268	0.408	0.520	Tứ hóa của nguyên cục có thể xung lưu niên không, và ngược
+0.216	0.387	0.037	lại?
+0.271	0.363	0.078	Trả lời:
+0.271	0.340	0.517	Từ hóa của nguyên cục là "tử hóa [năm sinh]" hoặc "các cung
+0.212	0.318	0.576	của nguyên cục phi hóa". Do "tứ hóa [năm sinh)" là cái võn có, thuộc
+0.223	0.298	0.558	rê bất biến, tiên thiên, nên gọi là "phục tượng"; còn "các cung của
+0.219	0.275	0.561	nguyên cục phi hóa" là tượng hậu thiên, nên gọi là "phi tượng"; ha
+0.216	0.253	0.227	thứ có bản chất khác nhau.
+0.271	0.230	0.517	Bất kể nam mệnh hay nữ mệnh, "tứ hóa [năm sinh)" roi
+0.216	0.208	0.572	vào cung nào, chi dùng để quan sát "cách" tiên thiên của mệnh
+0.219	0.183	0.565	tạo; còn "các cung của nguyên cục phi hóa" thì phải phân chia rõ
+0.219	0.165	0.565	ràng là xem "cách" hay xem "hành hạn"; xem "cách" thì lãy cung
+0.216	0.142	0.572	A tự làm thế và dụng, lấy cung B nơi tử hóa quy nhập để xem
+0.216	0.098	0.152	KHÂM THIỂN BINGHI
+0.751	0.090	0.030	645

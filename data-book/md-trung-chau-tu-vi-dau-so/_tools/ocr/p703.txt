@@ -1,0 +1,68 @@
+0.306	0.935	0.651	Theen l urng có vungc tàu hạnh cửu thiển hàn câp cát tinh nàng
+0.222	0.914	0.739	d đán pháu hết sen thân truygc khing uns phic tay viu thi miy
+0.220	0.892	0.739	cảt tửa hó Niu kiết an phần giê mình ngai trừ nhâm thưi
+0.224	0.869	0.737	hung log không đưng kinh đoanh trong niên han Nit ki mu*
+0.220	0.847	0.435	nuy yua hnx kiếp rên (Niem hình 290)
+0.248	0.807	0.053	P BACT
+0.357	0.806	0.043	P M
+0.413	0.807	0.049	TV NE
+0.526	0.807	0.140	M NU/Pur THe
+0.715	0.807	0.055	K MW
+0.780	0.807	0.088	MAT ND D4
+0.889	0.807	0.066	( THAN
+0.257	0.794	0.084	• Lome ad
+0.413	0.794	0.097	Tol san -an
+0.780	0.794	0.111	Lifa Trat mi
+0.595	0.781	0.074	ViD Teme
+0.778	0.782	0.057	Kur Se
+0.433	0.768	0.043	Quang
+0.595	0.770	0.070	Too Masl
+0.776	0.770	0.057	co Te
+0.780	0.757	0.070	Miding (var
+0.692	0.745	0.053	Ta The
+0.780	0.745	0.080	Phaie Ktupe
+0.690	0.732	0.051	Moe 1 T
+0.780	0.733	0.080	Tal khung
+0.509	0.719	0.057	Po Liee
+0.690	0.720	0.057	Tol i nee
+0.780	0.720	0.068	Pe Ats
+0.867	0.720	0.078	Tereg (bela
+0.509	0.708	0.057	Ter Tol
+0.867	0.709	0.055	Aid su
+0.511	0.695	0.057	Pd PN
+0.867	0.696	0.053	MỘ AN
+0.308	0.672	0.082	7 pâ Qu
+0.583	0.669	0.076	/Bf Vegas
+0.774	0.670	0.072	LaN (e
+0.780	0.651	0.051	MENH
+0.899	0.652	0.055	t DAL
+0.778	0.639	0.051	Ao Plu
+0.871	0.627	0.084	Fun Allag
+0.456	0.617	0.115	del Vừ Khúc
+0.871	0.613	0.053	Tiếu Ne
+0.452	0.602	0.144	clei Thita Todog
+0.869	0.600	0.064	Thag MD
+0.778	0.525	0.033	A12
+0.778	0.513	0.064	Quen Da
+0.784	0.493	0.068	MAV MAL
+0.889	0.495	0.068	M TUAT
+0.782	0.481	0.144	Pld Cuula wame (Lên
+0.778	0.468	0.088	Thiền Nguyt
+0.778	0.456	0.068	Thefe Tha
+0.875	0.442	0.074	Thanh Len
+0.875	0.430	0.060	Tulo Sa
+0.873	0.418	0.072	Quân Sach
+0.780	0.354	0.057	Mr Dei
+0.333	0.335	0.055	6 BAN
+0.731	0.335	0.037	C r
+0.784	0.334	0.076	PHOC BAR
+0.901	0.334	0.053	O HO
+0.518	0.316	0.181	L PERS
+0.776	0.286	0.047	iii!
+0.587	0.276	0.033	FF
+0.427	0.262	0.045	tHit
+0.337	0.230	0.039	RET
+0.396	0.185	0.041	FE
+0.593	0.183	0.041	Deted
+0.782	0.184	0.078	Trasng Sel
+0.548	0.156	0.076	H. 289

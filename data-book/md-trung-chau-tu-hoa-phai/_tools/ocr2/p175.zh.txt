@@ -1,0 +1,30 @@
+0.351	0.919	0.169	Cung phu the co Tham Lang
+0.351	0.897	0.346	Tinh trang Tham Lang doc toa o cung phu the co ba logi ket|
+0.310	0.875	0.385	cau, mot la Tham Lang o cung Ti hole Ngo, hai la Tham Lang o cung
+0.310	0.854	0.387	Din hosc Thin, ba la Tham Lang o cung Thin hose Tust, ba loai
+0.310	0.832	0.387	（aing ra phhi ndi la sfu cich cuc） Tham Lang khic nhau nay se co
+0.310	0.811	0.387	hoan canh tinh yeu hin nhin hoan toan khic nhau. Khing dugc he
+0.310	0.791	0.190	thay Tham Lang thi coi nhu nhau.
+0.351	0.766	0.341	Truing hop Tham Lang toa thi cung phu the o cung Ti hobd
+0.313	0.747	0.382	Ngo: Vi "Va Khic, Thitn Tuing" lh ngvoi thdng minh, nhiet tam
+0.310	0.727	0.385	nhin nai va ben chil, phong cach hinh ay bbo thi, ving ving, cin
+0.310	0.704	0.385	thin, rat thuc dung. d6 lupng, tu tuing tinh clm cing khd cao nha：
+0.310	0.684	0.385	con ngubi phoi ngiu Tham Lang thi o6 tham vong I6n, luon toan
+0.310	0.658	0.385	tinh cho tuong Lal, diu oe tinh toan mnau le lai gii quyen bien, giau
+0.310	0.640	0.385	tinh cam nhumg khong chuaytn nhit, rat co duyin voi nguii khkc
+0.313	0.616	0.379	giot, mieng mom lanih Ioi, rat biet nol chuytn: phong cach hanh su
+0.310	0.596	0.382	hay khoa tnuong, huinh hoang, thii 06 sing chi lo cho bin thin, mfs
+0.310	0.576	0.385	ke ngwoi ban doi, cho nin mbi ring bufe cia cubc hon nhan nay la
+0.310	0.552	0.256	tiay thufc vio ngwbi phbi ngiu （Xem hinh 12）
+0.667	0.513	0.023	Tuks
+0.390	0.505	0.059	"7E
+0.672	0.446	0.018	D4U
+0.426	0.429	0.162	Tham Lang ioe th aung ptu ta
+0.472	0.412	0.056	oang Npo
+0.669	0.379	0.023	TUAT
+0.485	0.246	0.033	H.12
+0.344	0.200	0.349	Truing hop Tham Lang toa thd cung Phu the o cung Din
+0.308	0.180	0.385	hosbe ThSn: Nguot "Tir Vi, Thien Tuong:c6 tinh cain thin, ua si ditn，
+0.305	0.160	0.387	hoi cau toan, co chaip, nhimg gi bin than da nhin dinh se kh6 thay
+0.305	0.120	0.079	THIEN CO LUIAK
+0.667	0.113	0.023	175

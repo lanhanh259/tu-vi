@@ -1,0 +1,37 @@
+0.203	0.936	0.643	Ti Vi Dau So phai Trung Chau co mot phuong phap rieng de
+0.127	0.915	0.678	phan biet mot so dac trumg hinh dang va difn mao cia menh tao.
+0.205	0.892	0.641	Nguoi ta khong the gip mot ngubi lien noi chinh xac toan bo
+0.127	0.870	0.719	t6 hop tinh he cung menh cua nguoi do, nhumng sau khi lap xong
+0.127	0.849	0.735	menh ban thi co the can ctr vao tinh he cira cung menh de giam dinh
+0.127	0.826	0.721	phan biet, muc dich la kiem tra xem menh ban vita lap xong co ding
+0.127	0.805	0.287	la cua menh tao hay khong
+0.205	0.783	0.643	Thong thuong, nguoi luan doan Tir Vi Dau S6 chi dya vao lori
+0.127	0.760	0.721	bao cua nguoi ta ve gio, ngay, thang, nam sinh, dE lap menh ban, an
+0.127	0.738	0.723	sao. Sau khi lap xong menh ban Lap tirc luan doan, nhieu lic phan
+0.129	0.716	0.721	doan sai ve van trinh cia menh tao. Cho nen dura vao dien mao, hinh
+0.129	0.693	0.723	dang, dac trung sinh li de kiem dinh menh ban co chinh xac hay
+0.129	0.671	0.446	khang, la mot vifc khong the xem thuong.
+0.205	0.649	0.366	Menh ban sai co hai nguyan nhan：
+0.207	0.626	0.645	Mot la, nguoi ta bao sai tur lieu. Tinh hinh thuong gap nhat la
+0.129	0.603	0.173	bao sai gid sinh.
+0.205	0.582	0.649	Hai la, theo su phy cia Vuong Dinh Chi, mbi mot gid sinh co
+0.127	0.559	0.727	su phan biet "thien ban"， "dia ban"， va "'nhan ban". N6i mot cach
+0.129	0.535	0.725	khai quat la, trong khoang 15 phit dau cia gio sinh thi ding "dja
+0.129	0.512	0.727	ban de luan doan; trong khoang 15 phit cuoi cia gio sinh thi ding
+0.127	0.490	0.727	"'nhan ban" de luan doan; con trong khoang 1 gio 30 phut gitra cua
+0.129	0.468	0.727	gid sinh thi ding "thien ban" de luan doan. Nhumg chi ding trong
+0.129	0.444	0.727	nhirng tinh huong do sinh ra G noi khact hoic co the do lien quan
+0.129	0.423	0.727	den "am dirc" cia to tien va cha me. Theo kinh nghiem cia Vurong
+0.127	0.399	0.729	Einh Chi, rat kho phan chia mot cach may moc de quy dinh thoi gian
+0.127	0.376	0.384	cia thien ban, dia ban, va nhan ban.
+0.207	0.354	0.653	Trong tinh hinh nay, vifc giam dinh phan biet than hinh, difn
+0.129	0.329	0.500	mao, va dac trumg sinh li tro thanh quan trong.
+0.213	0.308	0.647	Cung vi ding de giam dinh phan biet thong thurong la cung
+0.127	0.285	0.734	menh. Nhumng cac sao cia cung menh phain nhieu lai chi ve hirh
+0.127	0.262	0.733	dang tien thien cia menh tao. Neu hinh dang hau thien co su thay
+0.129	0.237	0.534	doi gi quan trong thi can phai xem kem cung than.
+0.207	0.216	0.655	Noi "hinh dang tien thien" la chi dien mao va hinh dang 8
+0.127	0.156	0.734	'6 Tirc khong sinh ra d Toung Chau Lpc Dwong, vi Vuong Dinh Chi chi fnuong akt sinh phiaa Afy theo gt ned
+0.127	0.130	0.039	ndy.
+0.127	0.100	0.238	KHAM THIEN GIAM BI CAP
+0.809	0.098	0.047	101

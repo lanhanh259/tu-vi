@@ -1,0 +1,23 @@
+0.212	0.920	0.580	menh tao noi gian ho se nhuong nhin （vi Hoa Quyen manh hon Hoa
+0.212	0.898	0.063	Khoa）.
+0.271	0.853	0.520	d/ Hoa Quyin ［nim sinh］ 6 cung phu the, cung phu the lai tu
+0.212	0.832	0.074	Hoa Ki：|
+0.268	0.808	0.517	Lic menh tao quan thic nguoi phoi ngau se din din tranl
+0.219	0.788	0.520	：ii, khong nhuong nhin nhau, duing la oan gia, ca doi cai nhau.
+0.271	0.743	0.520	（2） H6a Quyien ［nam sinhl & cung tii bach, mi cung tai bach
+0.212	0.720	0.097	co tur hoa：
+0.264	0.608	0.528	W Hon Ouyin （nam sinkl d cung tai bach, md cung tai bach
+0.212	0.588	0.164	c ty Hoa Quyin：
+0.268	0.567	0.524	Hoa Quyitn （nam sinh） va tu Hoa Quyitn oe triet tieu nhau，
+0.216	0.543	0.572	Hon Quyitn choy sang nhap cung phic dirc: la khong biet trin quy
+0.212	0.522	0.576	tfen bac, rit dim hurong thu, cho ring "tien Ia van ning" md ngo
+0.204	0.493	0.387	nhian ve bin thain （tic y co tfien ma te th）.
+0.268	0.453	0.524	& Hon Quyin Inim sinhl o cung tai bach, mh cung tai boch co
+0.212	0.433	0.123	tu H6a Khoa：
+0.264	0.412	0.428	Co quy nhan ning do, gidp minh tgo kifm tien.
+0.268	0.365	0.520	d/ Hoa Quyitn Inam sinkl o cung tai bach, md cung tai bach
+0.212	0.345	0.127	ct H6a Ki：
+0.260	0.323	0.420	Git tien bac nhung bin than khong musn gitr.
+0.268	0.278	0.524	ve hien tugng Hoa Khoa ［n&m sinhj va H6a Ki ［nam sinh］
+0.212	0.257	0.580	gip cung tr hba, ban doc co the can oir nhing ditu thust tren day
+0.212	0.233	0.097	ma suy ra.

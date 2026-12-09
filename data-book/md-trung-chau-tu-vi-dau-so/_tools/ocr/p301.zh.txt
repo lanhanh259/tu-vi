@@ -1,0 +1,36 @@
+0.209	0.934	0.639	Thien Khoc la durong kim, chu ve benh benh lao, ho dai dang.
+0.209	0.914	0.581	Thien Hu la am tho, chu ve benh hur ton, phu nir am hu.
+0.209	0.891	0.643	Hong Loan la am thuy, chu ve benh than han, than hur, benh
+0.133	0.868	0.167	kin cua phu nir.
+0.209	0.847	0.591	Thien Hi la duong thuy, chu ve benh than,benh tucung.
+0.207	0.824	0.645	Tam Thai la duong tho, chu ve benh roi loan tieu hoa, mun
+0.133	0.800	0.094	trimg ca.
+0.209	0.780	0.643	Bat Toa la am tho, chi va vi dinh duong qua du dan den cac
+0.133	0.757	0.280	benh beo phi, mo mau cao.
+0.207	0.735	0.587	Long Tri la duong thiy, chi va benh o tai, tai diec, tai d.
+0.209	0.712	0.643	Phurong Cac la duong tho, chu ve benh tan nhang. benh beo
+0.133	0.690	0.045	phi.
+0.205	0.669	0.435	Thien Tai la am moc, chi vE benh noi tiet.
+0.207	0.646	0.571	Thien Tho la durong thd, chi ve benh co quan tieu hoa.
+0.209	0.624	0.645	Thien Quan la duong tho, benh ngoai da, benh thap khi, roi
+0.131	0.602	0.144	loan tieu hoa.
+0.207	0.578	0.450	Thien Phic la duong tho, chu ve benh ti vi.
+0.209	0.557	0.645	An Quang la duong hba, chi va benh kinh duong minh, hu
+0.133	0.536	0.047	hoa.
+0.207	0.512	0.626	Thien Quy la duong tho, chi ve benh ti vi, roi loan tieu hoa.
+0.209	0.490	0.413	Dai Phu la duromng tho, chi ve benh ti vi.
+0.207	0.467	0.561	Phong Cao la am tho, chii vE benh ve durong an uong.
+0.209	0.445	0.581	Co Than la durong hoa, chi va benh nhiet, huyet ap cao.
+0.209	0.423	0.417	Qua Ti la am hoa, chi vE chimg phong.
+0.211	0.378	0.643	Ding Dau So de luan doan benh tat, tai ach, khong the chi
+0.133	0.356	0.721	ding cung tat ach cua nguyen cuc,ma phai tien hanh xem xet cung
+0.131	0.334	0.723	tat ach cia rimg dai han moi co the suy ra de luan doan caic benh tat
+0.133	0.311	0.719	chu yeu trong cuGc doi cua menh tao. Co lic con phai xem xet cung
+0.133	0.289	0.719	tat ach cua luru nien, mdi co the doan dugc sy phat trien cia benh
+0.136	0.267	0.719	tinh. Day la ki thuat quan trong ding de luan doan tat benh, ban doc
+0.135	0.247	0.108	can chi y.
+0.209	0.208	0.101	（1） Tir Vi
+0.211	0.182	0.643	Tir Vi thu cung tat ach, thong thuong deu chi va benh ti vi.
+0.138	0.160	0.717	thurong bi tinh trang tieu chay, 6i mira, dau bung, khi truong. Benh ti
+0.138	0.112	0.039	304
+0.472	0.114	0.382	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

@@ -1,0 +1,33 @@
+0.310	0.919	0.382	cia khoing thoat khoi tinh chat duoc bieu thi trong cung phu the cia
+0.310	0.899	0.385	thien banc neu ban mudin bude vio l duing cing voi ngubi ma ban
+0.310	0.875	0.385	dang giao du, nhung nguif ay lai khong khop voi tinh chat dupc
+0.310	0.857	0.382	bitu thi o cung phu the cas thitn bin, lh g nung: khi chit cia hai
+0.308	0.832	0.095	nguoi co vin de.
+0.349	0.790	0.221	63.3.Hai nguo la mgt cap tre sinh：
+0.349	0.747	0.344	Nguoi xua thuing nol "ndi nbo Gip vung nay, tuy ciu nay
+0.308	0.729	0.385	hoi gifu cot nhumg no th thuc vf hon nhiin. Ding menh ban Tir Vi
+0.308	0.705	0.385	Dlu S5 dE xem mdrc d6 khE hop gica mfnh tpo voil doi tuong tinh
+0.308	0.684	0.385	chm se rat thd vi mh con thay dupcg nghis slu xa trong d6. Cho nin
+0.308	0.663	0.385	Nic ban xem menh bln cis minh va menh bin cia ngwbi yfu （hoic
+0.308	0.638	0.387	nguit phoi ngmu trong hdn.nhin）， doi chifu va phan tich, co the
+0.310	0.620	0.382	dodn duoc tinh hinh dai khAl Do df muc gibi han, o dhy chi phin
+0.308	0.596	0.385	tich chc dlem chinh yeu, muon biet quan he cua hal bin mot cich
+0.308	0.576	0.385	tinh tE, ching ta cin phai quan sit cic cung cia nguyin auc, dai vin
+0.310	0.554	0.382	va luna nien co lien quan din chuytn tinh chm. Xem d6 6n dinh cia
+0.308	0.532	0.385	cic sao vi tinh trang khoi ding cia t hba trong cic cung nay, md
+0.308	0.512	0.146	co thf phan tich thaiu dho.
+0.349	0.488	0.344	Trudc tien, Lay Ti Vi lim tifu dich, xem Ti Vi toa lac o cung
+0.308	0.466	0.385	Ti, cung Sina cung Din. hay cung Hoi, df bitl tinh hinh cia hai
+0.308	0.444	0.090	ngudt, nhur sau：
+0.349	0.401	0.131	（1） Hai nguoi khe hop：
+0.349	0.380	0.344	Bat luSn cung minh o cung vi nio, chi cin Tir Vi cia hai
+0.308	0.359	0.385	nguii o cing mft cung vi dja chi （hie la cing mft minh bin nguyen
+0.308	0.337	0.385	cuc）. la da ciiu tao thanh dieu kitn "vit di logi tu" （vat tu hop theo
+0.308	0.315	0.385	Iodi）. Noi theo xac suat lh o6 1/12 co hoi tirc lh, menh tao se logi tnir
+0.308	0.293	0.385	11/12 ce hoi khhc moi xe duyin hay cing thic hop, cho nin moi thi
+0.308	0.271	0.331	khong phai la ngiu nhien, vi xic xuat 11/12 khirg I6m sao2l）
+0.349	0.226	0.246	（2） Hai nguoi co guan he dao hoa thin nat
+0.349	0.205	0.344	Gia thiet minh bin nguyen qyc cia hai ngutri da oo ket cfiu
+0.308	0.184	0.385	dong dang nhur da thujt o tren, neu cung mnenh, cung tai bach, cung
+0.308	0.162	0.385	quan ifc, hay cung thien di cia ban tring voi cung minh cia ngwii
+0.667	0.109	0.021	653

@@ -1,0 +1,31 @@
+0.216	0.922	0.041	kem.
+0.275	0.898	0.509	Menh tao khong nen Jam nguoi bio lanih, de bi hao tai; cung
+0.216	0.877	0.349	khong nen cho .nguoi ta vay tien de liy lai.
+0.275	0.857	0.483	Sirc khoe cia menh tao cing khong t6t, de mic benh ning.
+0.275	0.833	0.398	Thich nghien ciru triet hoc, ton giso, tin nguong.
+0.275	0.792	0.264	5.5.12. Cung phu miu phi hoa
+0.275	0.748	0.271	（1） Cung phu miu phi Hoa Loc
+0.275	0.703	0.390	Cung phu miu phi Hoa Loc nhip cung menh
+0.271	0.683	0.517	Cha me rit quan tam cham sde menh tgo, duyin phan sau
+0.216	0.660	0.052	ning
+0.268	0.638	0.520	Quan he tdt dep voi chp tren hay tnrong bii, thuing durgc ho
+0.216	0.615	0.086	quantim.
+0.271	0.595	0.227	Di doi ng co the thuin loi.
+0.271	0.572	0.517	Nguol phdi ngiu co thf gidip vGin cho sur nghiep cia menh
+0.271	0.528	0.442	Minh tao la ngubi thich hoc hanh, co thanh tich cao.
+0.290	0.482	0.394	ung phu mlu phi Hoa Loc nhap cung huynh d
+0.290	0.462	0.480	inh chm cia cha me t6t dep, ho rit quan tam chhm sdc ar
+0.216	0.438	0.483	chi em menh tao, con co the chu cip cho sinh ke gia dinh.
+0.286	0.397	0.394	ung phy mnfu phi H6a Loe nhap cung phu the：
+0.283	0.375	0.494	Zha me hode tniing bGi tre giip rhitu cho su nghifp ci.
+0.219	0.350	0.435	ment tao, tinh thin hoa hop.sw nghitp humng vuong.
+0.268	0.330	0.517	INguol phoi ngfu duoc gia dinh cia minh quan tim vi giip
+0.216	0.308	0.030	QO.
+0.264	0.288	0.524	Nguoi phoi ngiu rit co duyin voi ngubi khbc gibi, sau ket
+0.216	0.265	0.312	hin vin giao du vdi ban be khhc gici.
+0.275	0.243	0.506	Quan he cia ngubi phoi nghu voi cha me menh tgo khs 16
+0.223	0.222	0.309	1ep, thuing dugc quan tam chitu cs.
+0.275	0.177	0.394	Cung ph m&u phi Hoa Loc nhap cung ti nir
+0.275	0.157	0.513	Con cai thong minh, rit co duyen wsi nguoi chung quanh, co
+0.216	0.105	0.030	44③
+0.491	0.112	0.297	TRUNG CHAU TIY VI DAU SO-TU HOA PHAI

@@ -1,0 +1,36 @@
+0.140	0.936	0.632	đồng độ hoặc hội chiếu, thì để phòng trộm cướp hoặc hoa tai.
+0.213	0.916	0.641	"Thiên Đồng, Cự Môn" đồng độ, chủ về tay trắng sáng lập sự
+0.140	0.894	0.686	nghiệp, nhưng không thích hợp mưu sinh bằng nghề chuyên môn.
+0.211	0.871	0.643	"Cự Môn, Thái Dương" lợi về giao du với người ngoại quốc,
+0.138	0.849	0.511	có thế được xem trọng, vì vậy mà trở nên giàu có.
+0.211	0.805	0.189	(11) Thiên Tướng
+0.211	0.783	0.641	Thiên Tướng ở cung tài bạch ắt có Thiên Phủ hội chiếu, "ấn
+0.138	0.761	0.715	tinh" và "kho tiền" tương hội, nếu được các cát tinh Lộc Tôn, Hóa
+0.138	0.738	0.717	Lộc hội chiếu, đương nhiên sẽ chủ về tiền của dồi dào; dù ở hãm địa,
+0.136	0.716	0.320	cũng chủ về tay trăng làm nên.
+0.211	0.693	0.641	Nếu Thiên Tướng đồng độ với Liêm Trinh, có thể kinh doanh
+0.136	0.671	0.719	buôn bán, chủ về dễ gặp thời cơ; nếu đồng độ với Vũ Khúc, thì nên
+0.136	0.649	0.349	sự nghiệp nhờ nghề chuyên môn.
+0.211	0.627	0.643	Thiên Tướng có Từ Vi hội chiếu, cuộc đời ắt gặp cơ hội phát
+0.136	0.604	0.234	đạt một cách đột ngột.
+0.211	0.581	0.643	Thiên Tướng có Vũ Khúc, Phá Quân vây chiếu, chủ về được
+0.136	0.559	0.702	mất bất thường, hoặc chủ về phá hết tổ nghiệp rồi mới tự kiếm tiền.
+0.209	0.536	0.645	Vũ Khúc có Phá Quân vây chiếu, lại gặp thêm Địa Không,
+0.136	0.515	0.719	Địa Kiếp, Đại Hao, thì không có tiền của bền vững, hoặc thậm chí chi
+0.136	0.492	0.717	tiêu quá mức; nếu có thêm sát tinh, Thiên Hình hội hợp, thì vi tiền
+0.136	0.470	0.717	mà xảy ra tranh chấp; sát tinh nặng mà còn gặp Hóa Kị thì có thể dẫn
+0.136	0.448	0.721	đến thất bại, hoặc tai họa lao ngục; nếu không có cát tinh giải cứu,
+0.133	0.424	0.382	thậm chí có thể nguy đến tính mạng.
+0.211	0.403	0.643	Vũ Khúc có Phá Quân vây chiếu mà gặp các sao sát, hình, kị,
+0.136	0.380	0.423	mới chủ về lúc được lúc mất, khó tích tụ.
+0.209	0.336	0.189	(12) Thiên Lương
+0.209	0.315	0.645	Thiên Lương rất ưa hội hợp với Thái Âm. Nếu nhập miếu mà
+0.133	0.292	0.721	hội chiếu Thái Âm, Hóa Lộc, Lộc Tồn, thì có thể phát đạt. Nếu gặp
+0.136	0.270	0.721	thêm Thiên Vu thì có thể được thừa hưởng di sản, hoặc không làm gì
+0.135	0.249	0.115	mà có tiền.
+0.209	0.225	0.647	Thiên Lương hội hợp với Hóa Lộc, Hóa Quyền, Hóa Khoa,
+0.136	0.202	0.409	chủ về giàu có mà không có công danh.
+0.211	0.180	0.641	Thiên Lương không ưa ở cung tài bạch là cung Tí, chủ về tuy
+0.136	0.158	0.464	có nguồn tiền tài, nhưng hao tán cũng nhiều.
+0.136	0.113	0.039	296
+0.472	0.114	0.380	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI

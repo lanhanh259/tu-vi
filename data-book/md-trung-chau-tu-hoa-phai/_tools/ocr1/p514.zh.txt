@@ -1,0 +1,30 @@
+0.216	0.920	0.572	Duong, Cur Mon d cung tai bach thi noi se lam thay giao, lam nha
+0.212	0.897	0.576	binh luan, ma can phai quan sft cich cuc ciia cung quan I6c xem co
+0.212	0.875	0.576	"dic vi" hay khong, c di kha nang lam thay gido hay khong: ma
+0.212	0.853	0.576	ngay ca da lam thay giao, cing co nhieu cap bac khac nhau nhu thay
+0.216	0.832	0.572	giso titu hoc, thay giso trung hoc, hay thiay giso dai hoc. Nhimg dieu
+0.212	0.810	0.576	nay can phai can cir cung quan loc, la dai bieu cho khi so de phan
+0.212	0.787	0.576	biet mot cach nghiem tac. Huong ho, d cung tai bach niu la Cu Mon
+0.212	0.765	0.576	Thai Duong, Thien Hink, thi nghie nghifp cua ho co the biein thanh
+0.212	0.745	0.576	Iust sur hoac nhin vien tu phap. Neu o cung tai bach co nhieu phu
+0.212	0.722	0.576	tinh hoic hung tinh, thi kha nang thay doi huGng nghi nghifp si cuc
+0.275	0.655	0.257	（1） Cung tai bach tu H6a Loc：
+0.271	0.633	0.517	Cung tai bach tur hda se tao ra sur c hosic hifn tuong gi? Gis
+0.212	0.610	0.576	thiet ching ta xem menh bian dodn ra nguti no la mot vi giso su, vi
+0.216	0.590	0.572	di doin ding. Nhung doin ding huing nghit nghiep meil chi la
+0.216	0.565	0.572	cong phu co ban. Ngubi no lim gido su, nhug trong cung tai bach
+0.216	0.543	0.572	co sno tu Hoa Loc, la g tuong: thai do day hoe ctia vi giho sur niy
+0.216	0.522	0.572	thieu nguyen tic li tinh, ma ning ve cim tinh, thuong se ding
+0.216	0.502	0.572	phuong thie day theo kitiu nglu himg, tic Ia lic gidng bhi rit co
+0.271	0.345	0.517	Dubi day la cac y tuong co bin cia truong hop aung tai bach
+0.216	0.325	0.104	tu Hoa Loc：
+0.271	0.302	0.513	（1） Cic sao d cung tai bach con la dai bifu cho menh tao trong
+0.219	0.282	0.565	cach nhin cia ngubi phoi ngSu; ldc cung tai bach tu H6a Loc, menh
+0.212	0.258	0.576	tao trong cach nhin cia nguoi phoi ngiu Ia nguoi da tinh nhumg
+0.216	0.238	0.572	khong chuyin nhat, tuy dai nhan xir the rat van nha va le d6,nhumng
+0.216	0.215	0.572	lai la nguoi chi suy nghi cho ban than, tu tam khd nang, loi noi
+0.219	0.192	0.569	huong khong phat xust tir day long, con la ngubi khong ben chi，
+0.216	0.172	0.130	thitu nhin nai.
+0.268	0.148	0.524	（2） Vi tu Hoa Loc la hien tuong "Loc xuat"， cho nen se vi cam
+0.212	0.105	0.160	KHAN THIEN BNGHI
+0.743	0.098	0.037	S1S

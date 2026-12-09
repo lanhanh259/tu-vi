@@ -1,0 +1,38 @@
+0.212	0.918	0.576	thi menh cach cia ngubi phoingau khong co hien tugng nay. nhumg
+0.212	0.895	0.576	chi can ket hon voi menh teo, sau khi o trong hoan canh tiep xic
+0.212	0.873	0.576	nhau Jau ngay, din dan se dung nhap vio pham vi khi truong theo
+0.212	0.852	0.576	calu tric cia menh tao. N6i mot cach khac, ban than ngubi phoi ngau
+0.212	0.828	0.576	phai co di dieu kien mdi nhap vao duge cung phu the cia minh tao，
+0.212	0.807	0.576	tirc co "duyen no" hai ngubi mdi co the ket thanh vg chong. Cing
+0.212	0.785	0.572	mot li Je, cung phu the c6 Hoa Loc, Hoa Quyin, hay Hoa Khoa ［nam
+0.208	0.762	0.580	sinh］，deu la ngubi co the lay vo （chiong）. nguoi khong di dieu kifn
+0.212	0.740	0.576	thi se bo di. Trong tir hoa ［nam sinh］， truimg hop Hoa Ki ［nam sinh］
+0.212	0.718	0.576	Ia co sur buon bi, lsy mat nguori buon ba khong phai la dfeu de dang.
+0.212	0.697	0.576	cho nen menh tao thuing ket hon muon, dhy la hien tuong rat tur
+0.212	0.675	0.056	nhien，
+0.271	0.652	0.517	Truing hop cung menh phi Hoa Ki nhap cung phu the，
+0.212	0.630	0.576	khong lien quan gi din hien tuong ket hon som hay ket hon mufn.
+0.212	0.608	0.576	Nhur ching ta di biet, trong truing hop niy phai sou khi hon nhin
+0.212	0.585	0.580	thinh Iip hojc ds co quan he vo ching xiy ra mo thirc hinh vi nay：
+0.212	0.563	0.576	hon nira, trong qus trinh hanh han, sao cung menh phai duoc khoi
+0.212	0.542	0.576	dong hode lic cung menh tring difp vdl cung tam hop menh, tai/
+0.212	0.518	0.576	quan cia dai van, moi co the phi Hon Ki nhap cung phu the. Ma phi
+0.212	0.498	0.576	Hoa Ki nhap cung phu the Ih mo thde hanh vi doi dai cia menh too
+0.212	0.475	0.576	ddi voi nguol phdi nghu, no ching len can gi din tinh trang nguci
+0.212	0.453	0.576	phoi ngau co gia the tot hay khong. ngubil ph6i ngau co Iac quan, coi
+0.212	0.430	0.576	md hay khong. bdi vi ngubi phoi ngau cang c the lh nguoi dugc
+0.212	0.407	0.580	moi nguoi kinh trong. vui ve khi tiep cin. Hien tugng cua tnring
+0.212	0.385	0.576	hop cung menh phi Hoa Ki nhap cuing phu the co the la y tuong：
+0.212	0.362	0.580	menh tqo nghi ngo nguoi phoil ngiu, cang co the Ia ghen tuong: tinh
+0.212	0.342	0.580	huding, tot nhat doi voi ngubi phoi nglu la cung menh phi Hoa Loc
+0.212	0.317	0.576	nhap “ngi cung" cia cung phu the, khifin kat cuc cia truong hop
+0.212	0.295	0.580	cung menh phi Hoa Ki nhip cung phu the thanh co Igi cho ngudi
+0.212	0.275	0.520	phoi ngau, nhumg khong nhat dinh se bat loi d6i voi minh tao.
+0.271	0.252	0.517	Trong tinh huong nay vo chong co li di khong? Ngudi phoi
+0.208	0.228	0.584	ngau can phai cs ditu kifn gi di chiu dumg? Gia thiet cung phu the
+0.212	0.207	0.576	c H6a Khoa Inam sinh］ hoic tu Hoa Khoa, vay co the hoa giai
+0.212	0.183	0.576	nhirng yeu cau va cich doi dai vo li cia menh tao khong? Tinh hinh
+0.212	0.162	0.576	nay giong nhu "ding bSn Iang dE danh bat ngan can"； nhumg neu
+0.212	0.142	0.576	cung phu the co Hoa Quyin ［nam sinh）， thi lic xay ra sur ct se co cai
+0.212	0.093	0.030	260
+0.491	0.098	0.297	TRUNG CHAU TU NI DAU SO -TITHOA PHAI

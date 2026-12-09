@@ -1,0 +1,32 @@
+0.212	0.917	0.576	có tính phục vụ; theo con đường học vẫn dễ có danh tiếng, việc học
+0.212	0.895	0.580	phát triển đều, thành tích bình ổn; tự sáng lập cơ nghiệp nên làm với
+0.212	0.872	0.580	quy mô nhỏ, không nên làm với quy mô lớn, việc làm ăn bình thuận,
+0.216	0.852	0.572	không có lời to, nhưng cũng không thiếu hụt, chi không có trở ngại
+0.216	0.828	0.572	mà thôi; nếu đi làm hướng lương. dễ được cấp trên trọng dụng, đề
+0.212	0.805	0.580	bạt, nâng đỡ; có nghĩ đến chuyện đào hoa, nhưng thông thường chi
+0.212	0.785	0.309	muốn mà thôi, không có hành động.
+0.271	0.740	0.424	Cung mệnh phi Hóa Khoa nhập cung điền trạch:
+0.271	0.717	0.520	Nhà ở không lớn nhưng đẹp vài sạch sẽ, trang trí thanh nhã
+0.212	0.695	0.584	và ấím củng. phong cách trí thức, thích cuộc sống có ý vị tình cảm;
+0.212	0.673	0.580	gia tộc đổi xử với nhau hòa hợp, có gia giáo; mua tậu nhà cửa không
+0.212	0.652	0.584	gặp rắc rồi gì, có thể mua nhà trả góp hoặc vay tiền mua nhà; gia
+0.212	0.630	0.580	trạch bình an, ít có tai ách; rất có duyên với người khác giới, đối xử
+0.216	0.608	0.357	với người khác giới lịch sự, hiên hòa lễ độ.
+0.275	0.562	0.413	Cung mệnh phí Hóa Khoa nhập cung phúc đức:
+0.271	0.538	0.520	Nguồn tiên bình thuận, ốn định; lúc hưởng thụ sẽ cân đõi cản
+0.216	0.518	0.580	đối thu chỉ, không tiêu xải loạn xạ, sử dụng đồng tiên có kế hoạch.
+0.216	0.495	0.580	suy nghĩ và tính toán tỉ mi, làm ăn thường không bị thiếu hụt tiên.
+0.216	0.473	0.576	không làm lỗ vốn, tính toán cân nhắc rõ rằng; có thị hiếu thanh nhã.
+0.212	0.452	0.580	tốt đẹp; việc học hành cũng không tệ, có tiếng tấm, thường thường sẽ
+0.216	0.428	0.576	có biệu hiệu hoặc được xưng tụng; cuộc sống hôn nhân êm ấm, ít có
+0.216	0.405	0.082	sóng gió.
+0.271	0.362	0.413	Cung mệnh phi Hóa Khoa nhập cung phụ mẫu:
+0.271	0.337	0.520	Rất quan tâm chăm sóc cha mẹ; hiếu thuộn, vãng lời, không
+0.223	0.317	0.565	ây chuyện phiên phúc, dẻ được trường bối nâng đỡ; nên đi làm
+0.219	0.297	0.569	hưởng lương, dễ được đề bạt, nâng đỡ; lợi vẻ thi cử, nhưng không
+0.212	0.273	0.580	nhất thiết là đứng đầu, nhưng sẽ vừa ý, không gặp trở ngại: phong
+0.212	0.252	0.457	thái nhã nhặn, tú lệ đoan trang, hiên hòa lễ độ, lịch sự.
+0.271	0.205	0.242	(4) Cung mệnh phi Hóa Kị:
+0.271	0.162	0.201	Cung mệnh tự hóa Kị:
+0.271	0.140	0.520	Tỉnh khi không ổn định, cá tính kì quái, cổ chấp, không tín
+0.751	0.088	0.033	335

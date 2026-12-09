@@ -1,0 +1,28 @@
+0.308	0.919	0.213	1.10. Ý NGHĨA CỦA CUNG THÂN
+0.349	0.872	0.346	Ngoài 12 cung chức kẽ trên, trong Từ Vi Đấu Số còn có thêm
+0.308	0.852	0.387	một cung chức khác, đó là cung thân. Đầu Số bải bố 12 cung vị, theo
+0.308	0.830	0.387	nguyên tắc đếm thuận đến tháng sinh rồi đểm nghịch đến giò sinh
+0.308	0.806	0.387	để định cung mệnh, và đếm thuận đến tháng sinh rồi đếm thuận đến
+0.308	0.786	0.387	giò sinh để định cung thân, như vậy cung thân ắt phải đông cung vỏi
+0.308	0.766	0.387	một trong sáu cung có số lề là cung mệnh, cung phúc đức, cung quan
+0.308	0.744	0.387	lộc, cung thiên đi, cung tài bạch, cung phu thê. Thông thường có ý
+0.305	0.721	0.090	nghĩa như sau:
+0.349	0.680	0.138	1.10.1. Vị trí cung thân
+0.349	0.635	0.233	(1) Cung thân đồng cung với cung mệnh:
+0.346	0.614	0.310	Rất chủ quan, khó bị nhân tố bên ngoài gây ảnh hưởng.
+0.349	0.571	0.246	(2) Cung thân đồng cung với cung phu thê:
+0.349	0.549	0.346	Xem trọng trách nhiệm gia đình, còn xem trọng niêm vui
+0.308	0.529	0.354	trong sinh hoạt gia đình, đễ bị người phối ngẫu gây ảnh hưởng.
+0.349	0.485	0.246	(3) Cung thân đồng cung với cung tải bạch:
+0.349	0.463	0.346	Xem trọng giá trị đông tiên, dễ bị nhân tố kinh tế tác động
+0.308	0.441	0.162	đến hướng đi của mệnh vận.
+0.346	0.397	0.249	(4) Cung thân đồng cung với cung thiên di:
+0.349	0.377	0.344	Dễ bị hoàn cảnh thay đõi gây ảnh hướng, nhà ở và nơi làm
+0.308	0.354	0.100	việc hay thay đổi.
+0.351	0.313	0.249	(5) Cung thân đồng cung với cung quan lộc
+0.349	0.290	0.346	Có nhiệt tinh trong sự nghiệp, có khuynh hướng xem trọng
+0.308	0.269	0.364	danh vị và sự nghiệp, cũng xem trọng sự cảm thụ trong công việc
+0.349	0.226	0.256	(6) Cung thân đồng cung với cung phúc đức:
+0.349	0.205	0.346	Rất biết cảm thụ và hưởng thụ cuộc sống, nặng quan niệm
+0.308	0.182	0.192	nhân quả và phúc đức của tố tiên.
+0.495	0.138	0.200	TRENG CHÂU TỪ VI ĐẦU SỐ - TỪ HỘA PHÁI|

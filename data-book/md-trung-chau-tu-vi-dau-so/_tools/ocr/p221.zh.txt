@@ -1,0 +1,38 @@
+0.138	0.937	0.721	（la doi cung） durgc anh hurong tot kha lon. Con o cung Ti thi Tir Viroi
+0.138	0.916	0.721	vao nhan dia, do do Tham Lang cua cung Ngo （la doi cung） dugc
+0.137	0.892	0.214	anh hurong tot hoi it.
+0.211	0.871	0.645	Tir Vi doi voi anh huong cua Tham Lang, chu yeu la giam
+0.136	0.848	0.723	thieu tinh cach hieu dong troi noi, khieh nguoi co Tham Lang dong 。
+0.136	0.825	0.721	cung menh co khuynh hurong vin nghe hoac ton giao, triet li. Nhung
+0.136	0.803	0.721	anh huong nay cing chang hoan toan tot, bdi vi sau khi Tham Lang
+0.133	0.781	0.723	bi Tir Vi kem che, dong thdi cung se mat di so truong giao te, do do
+0.133	0.758	0.723	tuy chi huong cao thurong hon, nhumg doi nguoi lai gip nhieu song
+0.133	0.736	0.175	gid, trac trd hon.
+0.207	0.714	0.651	Tham Lang toa cung Ti, tat nhien se chiu anh hurong cia Tir
+0.133	0.692	0.723	Vi kha lon, do do se ura tu hoi voi Hba Tinh hoic Linh Tinh. Lay
+0.133	0.669	0.725	truong hep "Linh Tham cach" tat hon, truong hop"Hba Tham cach”
+0.131	0.648	0.727	lake do; chi can khong gip them cac sat tinh khac, thi trong doi at se
+0.131	0.624	0.725	co mot lan co hoi phat len mot cach nhanh chong,Bip sao l6c thi
+0.131	0.601	0.725	cang dep. Neu gap Dia Khong. Dia Kiep, Kinh Duong, Da La thi nen
+0.131	0.578	0.725	ding nghe chuyen mon de muu sinh,dong thai de bi say dim trong
+0.131	0.556	0.511	duc vong, tiru sic, ma ty cho minh la phong nha.
+0.207	0.532	0.649	Tham Lang o cung Nge chiu anh hurong cia Ti Vi it hon, neu
+0.131	0.510	0.723	d tam phurong tir chinh khong co sat tinh, sao ac, thi co thg nam
+0.131	0.488	0.723	quyEn Ion vE tai chinh, la bac hing tai vi lurgc, goi la cach "Moc hba
+0.129	0.465	0.727	thong minh”.Gip Loc Ton hoac Hoa Loc cang dep. Neu co sat tinh la
+0.129	0.443	0.727	pha cach, chi nen kinh doanh lam an. Cing wa Hba Tinh, Linh Tinh
+0.131	0.422	0.725	dong do. lay truong hop "Hba Tham cach" lam thuong cach， " Linh
+0.129	0.398	0.727	Tham cach la ke do; cung chi ve mot doi at gap co hoi phat mot
+0.129	0.376	0.727	cach dot ngot. Nhumng neu la cach "Moc hba thong minh" thi khong
+0.129	0.354	0.345	g p hai sao Hoa Tinh, Linh Tinh.
+0.205	0.331	0.653	Neu khong nhap cach"Hba Tham"， "Linh Tham" hoic "Moc
+0.129	0.307	0.725	hoa thong minh"，di co gap sao l6c cing khong nen kinh doanh lam
+0.129	0.285	0.725	ain, co the lam nhimg nghe co tinh tieu ding, hoic d lanh vuc van
+0.129	0.261	0.725	hoa van nghe. Neu gip cac sao dao hoa, nen theo cac nghe nhunghe
+0.129	0.240	0.496	thuat bieu dien, trang didm, lam toc, thoi trang.
+0.209	0.217	0.645	Tham Lang khong can phai gip sao dao hoa; d cung Ti thi
+0.129	0.194	0.725	khong ngai Hoa Ki, c6 the lay tinh chat dao hoa chuyen hda thanh tai
+0.129	0.172	0.725	ning vE phuong dien van nghe; Hoa Ki d cung Ngo, thi chu ve la
+0.129	0.149	0.725	ngudi doat tinh, con co thien huong gibi trang diem, thich chai
+0.125	0.105	0.043	224
+0.468	0.105	0.388	TRUNG CHAU TU VI BAU SO- TAM HOP PHAI

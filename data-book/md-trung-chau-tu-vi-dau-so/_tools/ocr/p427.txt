@@ -1,0 +1,83 @@
+0.137	0.932	0.719	chỉ xuất hiện ở hai cung Sưu và Mùi. Khi ở cung Sửu, Thái Ảm nhập
+0.137	0.911	0.719	miêu mà Thái Dương thất địa; tóm lại có một nao thiếu độ sáng, về
+0.133	0.888	0.723	cản bản không thể nói là "Nhật Nguyệt tinh minh" (Nhật Nguyệt
+0.135	0.869	0.117	đều sáng).
+0.138	0.829	0.074	PHU THẾ
+0.292	0.827	0.021	11
+0.310	0.826	0.095	HUYNH DE
+0.454	0.826	0.041	NGỌ
+0.501	0.826	0.049	MẸNH
+0.639	0.828	0.033	MÚI
+0.680	0.828	0.078	PHỤ MÁU
+0.807	0.831	0.045	THAN
+0.135	0.815	0.115	Thiên Đồng midu
+0.320	0.813	0.111	Thiên Phố Meng
+0.501	0.815	0.111	Thái Dương hình
+0.682	0.818	0.107	Tham Leng Anh
+0.320	0.802	0.103	Vô Khóc vượng
+0.501	0.803	0.127	Thái Ăm hinh (l.ộc)
+0.501	0.791	0.076	Kinh Nương
+0.138	0.761	0.055	TU NG
+0.320	0.757	0.187	Vi dụ 1: Sinh nâm Đinh
+0.678	0.762	0.082	PHÚC BUC
+0.813	0.763	0.039	DAU
+0.135	0.749	0.111	Phả Quần mamx
+0.318	0.742	0.351	Cự Môn Hôa Kị bay đến cung phúc đức vh
+0.680	0.750	0.154	Thiên Ca vượng (Khua)
+0.678	0.736	0.121	Cv Môn miốu (knl
+0.316	0.725	0.109	cung tôi hạch
+0.131	0.693	0.078	TÀI BẠCH
+0.267	0.694	0.043	MÀO
+0.678	0.693	0.101	ĐIỆN TRẠCH
+0.805	0.695	0.043	HÀI
+0.677	0.680	0.080	Từ Vi nhân
+0.678	0.669	0.123	Thiên Tưởng nhân
+0.138	0.624	0.057	ẠT ACT
+0.267	0.624	0.121	DÂN THIÊN DI
+0.450	0.626	0.132	SINT CHAO HONI
+0.653	0.626	0.115	11 SỰ NGHIỆP
+0.140	0.613	0.097	18m Trinh mid
+0.495	0.613	0.103	Thầi Sảt vưng
+0.680	0.613	0.117	Thiên Lương hơm
+0.456	0.549	0.066	H. 89
+0.125	0.508	0.093	SỰ NGHIỆP
+0.283	0.508	0.113	TI GIẠO HOU
+0.445	0.509	0.123	NGO THIÊN DI
+0.649	0.507	0.090	ÚI TẬT ÁC
+0.797	0.508	0.055	THÂN
+0.127	0.494	0.119	Thiên Lương hôm
+0.312	0.496	0.111	Thất BAi VAMK (
+0.692	0.496	0.086	Om Trinh mt
+0.127	0.483	0.060	Lớc Tôn
+0.127	0.440	0.103	ĐIỆN TRẠCH
+0.259	0.437	0.240	THÌN Vi dụ 2: Sinh năm Mậu
+0.676	0.438	0.082	TÀI BẠCH
+0.811	0.438	0.039	ĐAU
+0.127	0.427	0.076	Tế Vi binh
+0.127	0.414	0.133	Thiên Trong vamg
+0.310	0.421	0.359	Thiên Ca Hóa Kị bay đến cung phúc đức và
+0.310	0.406	0.111	cung tái hạch
+0.127	0.371	0.086	PHÚC ĐỨC
+0.261	0.370	0.039	MÀO
+0.127	0.356	0.136	Tala Ce vuonu (KI)
+0.669	0.362	0.121	Từ Nun VUnH
+0.805	0.368	0.049	TUẤT
+0.115	0.344	0.105	Ca Men midu
+0.136	0.299	0.057	HỤ MẢI
+0.261	0.300	0.039	DÂN
+0.298	0.300	0.068	MENH
+0.439	0.300	0.140	SỨ HUYNH ĐỆ
+0.645	0.301	0.105	TI PHU THÊ
+0.815	0.297	0.035	HỌI
+0.135	0.289	0.088	bem Lang bir
+0.322	0.287	0.136	hải Dương hăm (Khoi
+0.505	0.287	0.082	Q Khôc vun
+0.678	0.286	0.111	Thiên Dỗng miêu
+0.324	0.278	0.121	hái Ảm miễu (Quyd
+0.505	0.275	0.080	hiệa Phô mu
+0.454	0.225	0.066	H. 90
+0.189	0.183	0.667	Huỗng hỗ, phầm "Thái Ảm, Thái Dương" đồng cung, trong
+0.117	0.160	0.739	tam phương tử chính nhất định sẽ có cung vô chính diệu, cung sự
+0.117	0.138	0.740	nghiệp là Thiên Lương lạc hầm đóng, cung tài bạch thì phải mượn
+0.466	0.104	0.390	TRUNG CHÂU TỪ VI DẦU BỐ - TAM HỢP PHẢI
+0.111	0.094	0.043	430

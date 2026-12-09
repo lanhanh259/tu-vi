@@ -1,0 +1,37 @@
+0.207	0.936	0.639	Nam menh lay durgc vo dep: gip Hoa Ki thi li hon rai tai hon
+0.125	0.914	0.722	lay duoc vo dep: gip dao hoa thi vg co tinh nhan ben ngoai: gip
+0.129	0.892	0.719	That Sat, Pha Quan thi vg chong bat hoa: gip tir sat thi hinh khac, vi
+0.129	0.871	0.444	chuyen tinh cam nam nir ma co kien tung.
+0.207	0.848	0.641	Nir menh, Liem Trinh gap sat tinh, chi ve chong chi co hu
+0.129	0.827	0.433	danh, hoac chu ve khong cir hanh hon le.
+0.207	0.802	0.643	Liem Trinh gap Thien Phu, chu vE nguoi phai ngau tinh
+0.129	0.782	0.380	curong cuong, kho tranh khic khau.
+0.205	0.759	0.648	"Liem Trinh, Thien Tuong" gap Ta Hiru, luc sat, Van Xuong.
+0.129	0.737	0.723	Van Khic, Hoa Ki, chi vE chia li, hoac nguai phai ngau khong trung
+0.129	0.714	0.702	trinh; sat tinh nang thi chu vE tranh chaip bat hoa, khong co con cai.
+0.207	0.692	0.645	"'Liem Trinh, That Sar" chi va vo dep ma dam; gip cat tinh
+0.129	0.669	0.727	thi co the tranh dugc hoa; gip Ta Phu, Hiru Bat, luc sat, Hba Ki thi
+0.129	0.646	0.690	hon nhan bat lgi. Nir menh chi vE co chong gibi quan li tai chinh.
+0.209	0.623	0.643	Liem Trinh doc toa hai cung Dan hoic Than, chi vE gain nhau
+0.129	0.600	0.725	it ma xa nhau nhieu. Nam menh chu vE lay dugc vo thanh bach; gap
+0.129	0.578	0.725	cac sao sat, ki, van co song gio, trac tro. Nir menh thi chong khong co
+0.129	0.555	0.175	tinh cam thu vi.
+0.207	0.532	0.649	"Liem Trinh, Pha Quan"， gap sat tinh thi chi va bat hoa；
+0.131	0.508	0.723	khong co sat tinh thi chi vE hon nhan mi man, nhumng cing c6 tinh
+0.129	0.485	0.179	nhan ben ngoai.
+0.207	0.463	0.647	"Liem Trinh, Thien Phi" chi ve tinh cam bat hoa, co tranh
+0.129	0.440	0.725	chap, nguoi phoi ngau gioi giao te. "Liem Trinh, Thien Phi" Bap Ta
+0.131	0.417	0.725	Phu, Hiru Bat, Hba Ki, luc sat, chi vE co ngubi ben ngoai, ngvoi phoi
+0.131	0.394	0.725	ngau tinh curong ma khong khac. "Liem Trinh, Thien Phi Bip sao
+0.131	0.370	0.426	dao hoa, chi ve yeu ngubi da co chong.
+0.209	0.349	0.651	"Liem Trinh, Tham Lang" phan nhieu chi vE ngudi phoi
+0.131	0.327	0.729	ngau xinh dep. Nam menh chi vE vo khong hien thuc nhung gioi
+0.131	0.299	0.185	giao tiep thi tac.
+0.211	0.255	0.156	（7） Thien Phi
+0.211	0.234	0.650	Chi ve ngubi phoi ngau lam vifc co nang lyc, cing gibi quan
+0.131	0.210	0.732	ii tai chinh. Ngubi phoi ngau co gia the' hoac xu huong, so thich hop
+0.131	0.183	0.066	nhau.
+0.213	0.164	0.650	Nam menh chi vE co vg thong minh, nhd tu6i; nir menh chi
+0.133	0.138	0.345	vE lay chang sang quy, Ion tuoi.
+0.133	0.093	0.240	KHAM THIEN GIAM BI CAP
+0.813	0.095	0.041	165

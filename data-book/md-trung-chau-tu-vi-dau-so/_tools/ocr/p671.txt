@@ -1,0 +1,76 @@
+0.078	0.936	0.713	Nhâm Tuất, Vũ Khúc Hóa Kị ở tiếu hạn một tuổi* (tức cung mệnh
+0.076	0.911	0.634	của thiên bàn), cho nên luận đoán là đường hô hấp có khối u.
+0.078	0.873	0.078	TÁI BẠCH
+0.211	0.872	0.037	A TI
+0.261	0.871	0.049	TỪ NG
+0.372	0.870	0.055	B NGO
+0.439	0.871	0.068	PHU THÊ
+0.552	0.871	0.053	n MUI
+0.616	0.873	0.082	HUSNH ĐỆ
+0.721	0.876	0.064	M THAN
+0.076	0.860	0.107	Lim Trinh Le
+0.259	0.858	0.103	Co Mie mamr
+0.439	0.858	0.117	Thefe Tereng shan
+0.616	0.861	0.119	Thete Ddeg nay
+0.078	0.848	0.105	Thes Long Ah
+0.259	0.847	0.053	Hên Bả
+0.437	0.845	0.057	Que Te
+0.616	0.850	0.154	Thide Leeng hdm (t de :
+0.078	0.836	0.066	Thiên Viện
+0.259	0.835	0.047	Amm Sal
+0.437	0.835	0.084	Thaie Nguyệt
+0.616	0.837	0.047	Ta Phu
+0.078	0.825	0.068	Thato Dete
+0.616	0.826	0.062	Thên Ma
+0.074	0.813	0.070	lideg Loan
+0.616	0.814	0.057	Du Katp
+0.074	0.802	0.064	Thaie Vo
+0.072	0.758	0.074	TẬT ÁCH
+0.185	0.757	0.060	6 TH/N
+0.254	0.754	0.087	Dương nữ
+0.616	0.759	0.051	МЕЧН
+0.733	0.762	0.053	k DAE
+0.072	0.746	0.092	Thi Ảm chd
+0.255	0.741	0.101	Thổ ngô cục
+0.618	0.749	0.129	Va Khac namg (Ksl
+0.618	0.736	0.088	Thất Sốt nhum
+0.255	0.725	0.154	Mệnh chủ Lộc Tôn
+0.255	0.709	0.172	Thân chủ Vân Xương
+0.066	0.644	0.074	THIÊN DI
+0.181	0.642	0.057	O MÃO
+0.614	0.643	0.080	PHỤ MÀU
+0.715	0.644	0.070	C TUAT
+0.066	0.630	0.066	C THẦN
+0.616	0.631	0.105	Tail Dereg Ade
+0.066	0.617	0.152	Tolle Phri Awl (Klee)
+0.066	0.605	0.072	Tade Kbd
+0.062	0.512	0.082	GIAO HỚI:
+0.179	0.511	0.055	N DÂN
+0.246	0.511	0.092	SV NGHIỆP
+0.429	0.509	0.099	BIEN TRẠCH
+0.565	0.512	0.131	N TI PHÚC ĐỨC
+0.731	0.512	0.049	T HOI
+0.066	0.500	0.064	Des Kadag
+0.248	0.499	0.127	T& Vh ash (Quyda)
+0.433	0.499	0.092	Thita Co mufa
+0.614	0.498	0.053	Lớc Tóe
+0.246	0.485	0.109	Pl Gela wray
+0.427	0.485	0.068	Luah Tab
+0.612	0.486	0.055	Cô Thần
+0.246	0.473	0.072	Vin Xuong
+0.429	0.472	0.076	Kinh Deced
+0.612	0.474	0.057	Thebn Hi
+0.246	0.461	0.064	Vên Kóe
+0.246	0.448	0.070	Tiado Hish
+0.386	0.386	0.076	H. 273
+0.123	0.341	0.671	Hạn hai tuổi của bé gái ở cung tài bạch, năm này là năm Quý
+0.051	0.320	0.743	Hợi, Kinh Dương và Đà La của lưu niên ở tam phương hội chiếu tiếu
+0.051	0.294	0.741	hạn, trong cung Tham Lang lại hóa làm sao Kị, còn hội hợp với các
+0.047	0.273	0.749	tạp diệu Thiên Hình, Kiếp Sát, Đại Hao, chủ vẽ mắc bệnh có tính chất
+0.047	0.250	0.749	hao tốn. Trong thực tế, năm đó bé gái tiếp nhận xạ trị, thế chất
+0.045	0.225	0.269	đương nhiên bị hao tốn.
+0.127	0.204	0.669	Hạn 3 tuổi ở cung tật ách, lưu niên là Giáp Tí, trong hạn Thái
+0.047	0.181	0.747	Ám tọa thủ mà có Thái Dương Hóa Kị vây chiếu, còn có từ sát tinh
+0.039	0.129	0.667	• Xea xeca phu lục "Phuing pháp tinh tuu bạo cho trẻ caa" ở cuối chương này.
+0.039	0.089	0.043	676
+0.400	0.096	0.394	TRUNG CHÂU TỪ VI BÂU SỐ - TAM HỢP PHẢI

@@ -1,0 +1,31 @@
+0.279	0.920	0.431	Cung quan lộc phi Hóa Khoa nhập cung huynh đệ:
+0.279	0.898	0.509	Công việc hay sự nghiệp đêu bình ổn thuận lợi, đi làm cho
+0.216	0.873	0.428	công ti có chế độ đãi ngõ hợp lệ ít xảy ra tranh luận.
+0.279	0.852	0.509	Vê công việc, có thể được anh chị em trợ lực, ở bên ngoài gặp
+0.216	0.830	0.141	nhiều quý nhân.
+0.279	0.808	0.349	Nhờ người khác giói thiệu mà có việc làm.
+0.279	0.763	0.420	Cung quan lộc phi Hóa Khoa nhập cung phu thẻ:
+0.275	0.743	0.513	Nên đi làm hưởng lương, có quý nhân giúp đõ, đề bạt, nâng
+0.216	0.722	0.045	đõ.
+0.279	0.610	0.401	Cung quan lộc phí Hóa Khoa nhập cung tử nữ:
+0.275	0.590	0.506	Con cái có khi chất, có tải năng, cơ thế khóe mạnh, ít bệnh tật.
+0.275	0.565	0.513	Công việc hay sự nghiệp đêu bình ổn thuận lợi, có thanh
+0.216	0.545	0.502	danh, ở bên ngoài phần nhiều đều được quý nhận tương trọ.
+0.271	0.523	0.517	Nếu có hợp tác làm ăn, sẽ bình ổn, nhưng quy mô không lớn.
+0.216	0.498	0.279	lợi nhuận ít, nhưng có tiếng tăm.
+0.271	0.478	0.517	Rất có duyên với người khác giới, giao du với nhiều bạn bè
+0.216	0.453	0.353	khác giới, thiên về phương diện tinh thần.
+0.275	0.408	0.424	Cung quan lộc phí Hóa Khoa nhập cung tải bạch:
+0.275	0.388	0.513	Đi làm hưởng lương, tiên bạc bình ốn, ít có sóng gió, thu
+0.212	0.363	0.208	nhập ít nhưng đêu đặn.
+0.271	0.342	0.517	Đầu tư sóng lập co nghiệp làm ăn, giỏi tính toán giá thành,
+0.216	0.322	0.572	vốn ít, lời ít, chỉ cầu có tiếng: sẽ kiếm được tiên, lợi nhuận không
+0.212	0.298	0.193	nhiều, nhưng bình ốn.
+0.275	0.253	0.413	Cung quan lộc phi Hóa Khoa nhập cung tật ách:
+0.275	0.232	0.513	Cơ sở doanh nghiệp có quy mô không lớn, nhưng rất ngăn
+0.212	0.208	0.576	nắp, đi làm thoải mái, vui vẻ; công việc hay sự nghiệp đều bình ốn
+0.216	0.187	0.086	thuận lợi.
+0.275	0.165	0.513	Cơ thể khỏe mạnh, làm việc có kế hoạch, rất có tài năng mà
+0.216	0.143	0.569	không phô trương: nếu có nạn tai bệnh tật, dễ gặp thầy thuốc giỏi,
+0.216	0.098	0.156	KHẨM THIỂN BỈ NGHI
+0.751	0.092	0.030	421

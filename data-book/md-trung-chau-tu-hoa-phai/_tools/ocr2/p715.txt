@@ -1,0 +1,34 @@
+0.308	0.919	0.387	Đừng để họ nghi ngò, nẽu không, họ né tránh người ta cũng rất
+0.305	0.897	0.390	nhanh, phản ứng lanh lẹ và không chịu thua thiệt là đặc điểm của họ.
+0.308	0.875	0.385	Họ rất ghen tuông, về tình cảm, Liêm Trính được coi là mẫu người
+0.308	0.855	0.385	bảo thủ, nhỏ cải cũ, rất trung thành. Tuy là sao đào hoa thứ, nhưng
+0.305	0.832	0.390	nếu không có sao đào hoa khác chiếu hội hoặc bị tứ hóa khơi động.
+0.305	0.811	0.390	thì người bạn đời của mệnh tạo rất chung thủy trong đời sống tình
+0.305	0.790	0.026	cam
+0.349	0.747	0.151	Cung thiên đi có Hóa Lộc:
+0.349	0.726	0.349	"Một nửa kia" là người rất biết hưởng thụ cuộc sống, sống
+0.308	0.704	0.387	chung với họ là ăn uống vui chơi, trong tình yêu của hai người đây
+0.305	0.682	0.392	những hỗi ức hạnh phúc thú vị. Nhưng. đào hoa của họ cũng rất
+0.305	0.660	0.392	vượng. mệnh tạo đừng bao giò nghĩ rằng đã kết hôn rỗi thì không
+0.308	0.638	0.390	cần trang điểm, đề cho dung nhan tiêu tụy, bởi vì họ có thể trò mặt
+0.305	0.616	0.392	rất nhanh! Nhưng. người có Hóa Lộc ở cung thiên đi luôn đổi xử rât
+0.308	0.596	0.390	dịu dàng, ngay cả lúc mở miệng nói lời chia tay hoặc nói lí do chia
+0.305	0.571	0.390	tay nghe cùng rất đằng hoàng, giống như viên thuốc độc bọc đường.
+0.305	0.551	0.392	khiến người ta rơi vào trạng thái mâu thuẫn, vừa cảm thấy đáng tiếc
+0.305	0.530	0.085	Vira cam đông"
+0.346	0.487	0.172	Cung thiên đi có Hóa Quyền:
+0.346	0.466	0.349	"Một nửa kia" của mệnh tạo "có thể đã tứng là người nhu
+0.305	0.441	0.392	mì, hiên hòa, nhưng mệnh tạo không có co hội thấy được họ như
+0.305	0.421	0.390	vậy, vì sau khi hai người sống chung, họ sẽ quản mệnh tạo rất chặt.
+0.305	0.399	0.390	không cho hút thuốc, không cho uống rượu, tiên phải nhập kho,
+0.305	0.377	0.390	v.v... không được làm trái, mệnh tạo đừng hàng giờ trò. Dù họ
+0.305	0.355	0.390	không phải là anh hùng hảo kiệt, nhưng cùng nhò có một vị hào kiệt
+0.305	0.335	0.390	kiếu này mà cuộc hôn nhân của hai người vững chắc hơn người bình
+0.346	0.269	0.164	Cung thiên đi có Hóa Khoa:
+0.346	0.249	0.349	"Một nửa kia" của mệnh tạo là mẫu mẹ hiên vợ tốt điễn hình.
+0.305	0.226	0.390	ngoan ngoãn như con cửu, hàng ngày lo việc nhà, chăm sóc con cái,
+0.305	0.205	0.390	không hỏi đến tuyệt đõi không lài nhải, lôi thôi rắc rõi, mà giống như
+0.305	0.185	0.387	mô thức "tương kính như tăn", còn một cách giải thích là hai người
+0.305	0.162	0.387	xử sự khách sáo với nhau, giữ một khoảng cách an toàn. Lúc giữa
+0.305	0.120	0.074	THIEN CO LUAN
+0.667	0.113	0.023	715

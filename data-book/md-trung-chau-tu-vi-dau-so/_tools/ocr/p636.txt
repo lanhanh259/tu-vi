@@ -1,0 +1,55 @@
+0.214	0.935	0.164	- Nguyên vẫn:
+0.219	0.916	0.275	*t#it,#38B1H.
+0.218	0.895	0.413	Thiên Diêu thủ thiên di, xuất lộ đn phù trì
+0.216	0.868	0.148	- Dịch nghĩa:
+0.218	0.845	0.641	Thiên Diêu thủ cung thiên di, ra đường được nhiều người
+0.140	0.818	0.099	nâng đỡ.
+0.218	0.797	0.119	- Chú giải:
+0.219	0.775	0.324	Không có sát tinh mới đúng.
+0.215	0.727	0.167	- Nguyên văn:
+0.219	0.681	0.334	Thiên Diêu điên trạch chủ phá tố
+0.217	0.657	0.150	- Dịch nghĩa:
+0.220	0.634	0.569	Thiên Diêu ở cung điền trạch, chủ về phá tổ nghiệp.
+0.216	0.609	0.127	- Chú giải:
+0.218	0.585	0.464	Kị nhất là gặp Phá Quân. (Xem hình 256)
+0.142	0.541	0.107	ĐIÊN TRẠCH
+0.302	0.541	0.129	TI SỰ NGHIỆP
+0.487	0.541	0.129	NGO GIAO HỮU
+0.671	0.542	0.117	MÙI THIÊN DI
+0.817	0.542	0.035	THAN
+0.144	0.528	0.101	Vo Khúc hình
+0.335	0.530	0.125	Thải Dương miều
+0.538	0.530	0.101	Thiên Phú mic
+0.721	0.528	0.111	Thiên Ca hinh (lác)
+0.144	0.515	0.103	Phá Quân nhân
+0.719	0.515	0.107	Thái Ảm bình (Ki)
+0.150	0.504	0.066	Thiên Diều
+0.144	0.469	0.097	PHÚC ĐỨC
+0.277	0.466	0.509	THIN Sinh giờ Thìn, ngày 16, tháng 5, nâm Át (Ti, TẠT ÁCH
+0.144	0.456	0.117	Thiên Đồng bình
+0.335	0.448	0.095	Dậu, Sửu)
+0.719	0.456	0.070	Từ Vi binh
+0.719	0.443	0.094	Tham Laog binh
+0.142	0.396	0.082	PHỤ MÁU
+0.277	0.395	0.047	MÃO
+0.448	0.398	0.162	Phá tán tổ nghiệp
+0.719	0.397	0.072	TÀI BẠCH
+0.813	0.403	0.039	TUAT
+0.719	0.383	0.076	Cy Mám hàn
+0.142	0.323	0.055	MỆNH
+0.287	0.321	0.142	DẪN HUYNH ĐẸ
+0.146	0.310	0.060	Linh Tinh
+0.483	0.318	0.129	SỮU PHỤ THÊ
+0.690	0.321	0.075	TI TE NO
+0.148	0.298	0.033	DA LA
+0.343	0.305	0.117	iêm Trinh vum
+0.532	0.305	0.130	Thiên Lương miếu
+0.719	0.310	0.094	Thiee Turing hod
+0.341	0.296	0.089	Thất Sảt miếu
+0.483	0.238	0.084	H. 256
+0.213	0.195	0.169	- Nguyên văn:
+0.219	0.170	0.226	Atiot, 4 tiu sL.
+0.215	0.145	0.429	Thiên Diêu phúc đức, thân mang tâm loạn.
+0.211	0.124	0.154	- Dịch nghĩa:
+0.216	0.099	0.589	Thiên Diêu ở cung phúc đức, thân bận rộn, tâm rồi Loạn.
+0.132	0.063	0.253	KHẨM THIÊN GIẢM BÌ CÁP

@@ -1,0 +1,36 @@
+0.308	0.919	0.387	vị danh vọng trong xã hội. Phá Quân đông cung với Vũ Khúc ở hai
+0.308	0.899	0.387	cung Tị hoặc Hợi, ở cung Tị bốt hơn ở cung Hợi, tam phương có Thát
+0.308	0.875	0.387	Sát, Tham Lang hội hợp. Phá Quản ở cung Tỉ, người sinh năm Canh
+0.308	0.855	0.387	tốt hơn người sinh năm Quý, vi năm Canh Vũ Khúc Hóa Quyên,
+0.305	0.833	0.392	năm Quý Phá Quân Hóa Lộc, trước trung niên rãt tốt, nhưng vận vẽ
+0.305	0.811	0.097	giả thì không tốt.
+0.349	0.790	0.346	Như đã thuật ở trên, do Phả Quản chủ về "hao", ngoại trừ hai
+0.305	0.768	0.390	cung Tỉ, Ngọ, các cung khác bất luận là tốt hay xấu, ý tượng của nó
+0.305	0.749	0.118	xín tóm tất như sau:
+0.346	0.726	0.349	- Cung mệnh: Phá Quân tọa cung mệnh ở hãm địa, sẽ rời bỏ
+0.308	0.704	0.387	nơi sinh ra, rời xa cha mẹ, đi nơi khác, phần đấu sáng lập cơ nghiệp;
+0.305	0.682	0.390	làm con nuới người ta, hay lúc nhỏ được gời cho người khác nuôi
+0.305	0.662	0.103	dưỡng hoặc ở rẽ.
+0.346	0.640	0.346	- Cung huynh đệ: Anh em trai không có tỉnh cảm với chị em
+0.305	0.618	0.390	gái, khó thông cảm nhau, lúc phân chía sản nghiệp của tố tiên, rất
+0.305	0.596	0.390	tính toán, so bì, tranh chấp; anh em không trợ giúp nhau, không thế
+0.305	0.574	0.144	làm việc chung với nhau.
+0.346	0.552	0.346	- Cung phu thê: Nên kết hôn muộn, hoặc trước khi kết hôn
+0.305	0.530	0.387	giao du bạn khác giới dễ gặp trở ngai, không được thuận lợi, hoặc bị
+0.305	0.510	0.197	cha mẹ hai bên phần đõi, có ý kiên.
+0.346	0.488	0.346	- Cung từ nữ: Dễ có hiện tượng không giữ được thai con trai
+0.305	0.465	0.387	đầu tiên, thai con trai thứ hai mỏi giữ được, hoặc sinh con gải trước
+0.305	0.443	0.341	rối sinh con trai, thông thường co hội sinh con gái nhiều hơn.
+0.346	0.423	0.346	- Cung tài bạch: Rit biết kiếm tiên, nhưng không giữ được.
+0.305	0.399	0.387	thành lớn bại lớn, tiên đến tiên đi. Nên lấy tiên mua bất động sản
+0.305	0.377	0.313	mới giữ được, trong nhà không nên giữ tiên mặt nhiêu.
+0.346	0.355	0.346	- Cung tật ách: Cơ thể có khuyết hàm, có sẹo, hoặc mắc bệnh
+0.305	0.333	0.197	mạn tính, thường phải uống thuốc.
+0.346	0.311	0.346	- Cung thiên di: Rất muốn ra ngoài khai sáng, nhưng khó
+0.305	0.288	0.387	thành công. hơn nữa ở bên ngoài thường không trụ, mà đi cũng
+0.346	0.244	0.346	- Cung nô bộc: Phú Quân ở cung nô bộc, cung mệnh ắt có
+0.305	0.221	0.387	Thiên Lương, tính nhân từ, thường trọ giúp bạn bè, nếu không có
+0.305	0.200	0.387	Thiên Lương tác động đến, hoặc Phá Quân không có cách trợ giúp
+0.305	0.178	0.331	bạn bè, sẽ bị bạn bè ôm oán hận, thậm chí nói xấu sau lưng.
+0.346	0.158	0.346	- Cung quan lộc: Có danh mà không lợi, bẽ ngoài thì có chức vị
+0.492	0.116	0.200	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHẢI

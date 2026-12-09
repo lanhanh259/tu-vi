@@ -1,0 +1,36 @@
+0.214	0.937	0.641	Thien Tuong hoi tur sat, con gap Ta Phu, Hiru Bat, chu ve ba
+0.138	0.916	0.717	dira con dau de bi mat, nhi phong hay ke that sinh con trai thi do
+0.137	0.893	0.411	hon, nhung con dau van de bi sinh non.
+0.211	0.871	0.643	Thien Tuong gip tam cat hoa Quyen Loc Khoa, co Thien
+0.138	0.847	0.717	Khoi, Thien Viet, Ta Phu, Hiru Bat, Thien Phu hoi chieu, chu ve co
+0.136	0.826	0.458	nam con tro len,con cai nhan tir hieu thuan.
+0.211	0.804	0.643	Thien Tuong rat so gip sat tinh, chu ve xin con nuoi, hoic co
+0.136	0.781	0.312	con dong thur, co con re trurdc.
+0.209	0.738	0.187	（12） Thien Luong
+0.209	0.715	0.645	Thien Luong nhap mieu d cung tir nt, hoi chieu cac sao Ta
+0.133	0.694	0.721	Phu, Hiru Bat, tam cat hoa, Thien Vu, An Quang. Van Xuong, Vin
+0.133	0.670	0.721	Khic, Thien Khoi, Thien Viet, chi ve con cai thong minh, da tai, lam
+0.133	0.649	0.667	vifc co nguyen tac, tinh tinh thang than, tam tir, co the phi quy.
+0.207	0.625	0.649	Thien Luong mieu vurgng, chu vE co hai con; ham dia, chu ve
+0.131	0.603	0.123	co mot con.
+0.207	0.581	0.585	Thien Luong d cung tir nir, phan nhieu co con gai trudc.
+0.207	0.558	0.649	Thien Lurong gip Ta Phu, Hinu Bat, Van Xuong, Van Khiic，
+0.133	0.536	0.444	Thien D6ng. co mot dura con trai dong thir.
+0.207	0.513	0.647	Thien Luong thu cung tir nir khong nen gip sat tinh, chi ve
+0.131	0.492	0.723	co con trai som thi khac. Lai gip Dia Khong, Dia Kiep, chi ve mat
+0.131	0.468	0.721	het con, co nguy co tuyet tur. Thien Luong co Hoa Ki hoi chieu, chi
+0.131	0.447	0.343	vE con cai nhieu nan tai tat benh.
+0.205	0.423	0.517	Thien Luong, Thien Co, chi ve sinh non, hai con.
+0.205	0.382	0.142	（13） That Sat
+0.205	0.356	0.647	That Sat thu cung tir ni, nhap mieu hoic thira vuong, gip Ta
+0.131	0.334	0.725	Phu, Hiru Bat, Thien Khoi, Thien Viet, Vin Xuong, Vin Khic, chi vE
+0.131	0.312	0.267	con cai co the humg thinh.
+0.207	0.290	0.649	That Sat thi cung tir nir chi ve c6 doc, nen sinh gai tru6c，
+0.131	0.267	0.136	sinh trai sau.
+0.205	0.246	0.649	That Sat mieu vuong hoi cat tinh, chi vE co mot con trai; d
+0.131	0.223	0.723	cung binh rhan, co mot con trai nhung la pha gia chi ti； & ham dia
+0.133	0.201	0.335	ma gap sat tinh, chi vE tuyettu.
+0.201	0.179	0.651	That Sat chi wa dong d6 voi Tir Vi, chi ve co ba con, ma con
+0.133	0.158	0.109	hieu thao.
+0.129	0.108	0.043	284
+0.468	0.113	0.384	TRUNG CHAU TU VI BAUSO -TAM HOP PHAI

@@ -1,0 +1,34 @@
+0.195	0.934	0.678	So sAnh hai cung vi. i cung Thin wu ho icunx Tuit.cung
+0.113	0.911	0.542	Thin thl Thbi luong nhap mitiu, danh Igi dfuwru.
+0.195	0.865	0.678	Thsi Durng doc tya, Hoa L.oc d hal cung Ti hole Het cungta
+0.117	0.842	0.536	bach Ia Thien Iuong: cung su nghiep la Thai Am.
+0.197	0.819	0.676	H6a l.oc d cung Ti. chi vi hubng thu; Hba L.oe drung Hoi thi
+0.115	0.796	0.758	lac ham, cude song don s. Noi ve danh khl, t cung Ti cing hom d
+0.115	0.772	0.756	cung Ilyi. Co ditu, Thdi Duong Hoa Loc thi bat ke the nao, camg phai
+0.117	0.750	0.754	nha danh ticing ma kitim tien. Thien Luong & cung tai bach, rat nen
+0.117	0.725	0.754	dura vio phal mninh sing tgo ma thu lgi; hoac nho thuong hieu, tlenp
+0.117	0.703	0.754	tm cing e thd tri nen gihu co. Ntu khong, nen lam nhimg ring vice
+0.117	0.680	0.378	nihu kiem todn, gihm sdl, ba hiem.
+0.197	0.635	0.347	8. CU MON （can Tan Hba LOc）
+0.197	0.587	0.674	Cu Mon chu vE ditu tieng thi phi, Hoa Loc, thl nhuyen hba
+0.117	0.562	0.756	thanh nbi ning de phuc vu. Cho nen y nghia co ban la lgi ve day hos.
+0.117	0.541	0.758	Iuat su, lam mbi gidi hoac quang ba. O xa hoi hien dai cing co Ig va
+0.117	0.517	0.758	nghe thuat bieu diln, co the khien tai nang bifu difn （nhat la ca
+0.117	0.491	0.302	xurdng） dugc hoan nghenh.
+0.199	0.469	0.674	Nhung Cu Mon la"am tinh"， khong Hba L.oc, cing da ua che
+0.117	0.445	0.754	hao quang cia ngudi khdc. Sau khi Hba Lec cbn co khuynh hudng
+0.117	0.421	0.756	bieu hien ban than, do do sinh ra thi phi, co the anh hurbmg den su
+0.117	0.398	0.754	nghiep. Ngubi xua cho rang "Cu Mon Hoa Loc, phu quy khong
+0.117	0.375	0.435	duoc lau"， la vi luan dinh tinh chat nay.
+0.197	0.352	0.678	Cu Min Hoa L6c khing va co sat tinh dong do. co sat tinh thi
+0.115	0.329	0.758	thanh phd cach. Ghet nhat la Hba Tinh, L.inh Tinh, chu ve binh dia
+0.117	0.305	0.600	ndi con song gid, thuong thuomg la do ban than gay ra.
+0.195	0.284	0.671	Cu Mon sau khi Hba Loc se cd shc thai dko hoa; neu lai hei
+0.115	0.259	0.542	cac sao dao hoa thi tinh cam cang de ndi song gib.
+0.195	0.235	0.669	Cu Mon dbc toa, Hoa Loc b cung Ti holc Ngo: cung s
+0.115	0.214	0.749	nghiep la Thai Durong Hba QuyEn; cung tai bach mugn "Thitn Ding
+0.114	0.192	0.353	Thien Luong”， atsekem Da La.
+0.195	0.167	0.667	Neu co Van Khuc Hda Khoa dbng de hay hol hop. la cAch
+0.113	0.146	0.752	"Thach trung Ain ngoc"， tai loc ee theo teng thm holc die vi mh din，
+0.115	0.123	0.745	nhumg lic tre at phai Gai qua gian khd trudc. Lic nay ngubi Cu Mdn
+0.115	0.079	0.236	KHAM THILN GIAN NI CAP

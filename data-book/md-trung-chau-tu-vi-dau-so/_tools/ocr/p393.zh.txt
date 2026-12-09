@@ -1,0 +1,36 @@
+0.133	0.935	0.723	doi bi do vo, hoar cha me bi benh ning: Thien Tuong va Liem Trinh
+0.133	0.914	0.725	hoi hap voi tir sat tinh thi luic nho co khac; neu gap cac sao hinh, ki
+0.133	0.892	0.632	nang thi chu ve roi xa cha me hoac lam con nuoi nguoi khac.
+0.205	0.868	0.653	Thien Tuong co Thien Khoi, Thien Viet, Ta Phu, Hiru Bat，
+0.133	0.846	0.723	Giai Than, Thien Durc, Thien Vu, Thien Tho hoi hop.du gip cac sao
+0.131	0.824	0.351	sat, ki cing chu ve duoc giai ciru.
+0.203	0.783	0.191	（12） Thien Luong
+0.205	0.760	0.651	Thien Luong hoa khi la "am" （che cho）， nhap cung phu mau
+0.129	0.739	0.119	la sao lanh.
+0.205	0.715	0.653	NEu co Hoa Loc, Hoa Quyen, Hoa Khoa dong do hoac hoi
+0.129	0.693	0.727	chieu, deu chi vE duoc cha me che cho, ma con co di san; gip Thien
+0.129	0.669	0.727	Vu hoi hop thi cang ding. Co dieu, Thien Luong khong wa co LGc
+0.129	0.648	0.729	Ton d6ng do, chi vE gitra hai doi co su bat hoai neu lai gip cac sao
+0.129	0.624	0.394	sat, hinh thi chu ve tranh chap di san.
+0.203	0.602	0.653	Thien Luong lac ham, thong thuong deu chu ve "hinh
+0.129	0.580	0.182	thuong khac hai"
+0.203	0.556	0.653	Thien Luong hoi Kinh Duong Thien Ma, chu ve luc nho da chia
+0.129	0.533	0.669	li voi gia dinh; neu sat tinh ning thi chu ve lam con nuoi hoic o re.
+0.201	0.512	0.655	"Thien Luong, Thien Dong"dong do, thong thuong khong
+0.129	0.489	0.729	chi ve "hinh thuong khac hai". Khong co sat tinh, gap Thien Ma, thi
+0.129	0.466	0.729	chi vE gitra cha con duyen phan bac, hoac cha thurong xa gia dinh，
+0.129	0.444	0.729	hoac menh tao roi xa cha me. Co dieu, neu Thien Dong Hoa Ki, hoi
+0.129	0.422	0.729	sat tinh, thi cung chi vE co "hinh thuong"， hoac hai dori bat hoa，
+0.129	0.398	0.394	cing co the lam con nubinguori khac.
+0.201	0.376	0.657	"Thien Luong, Thien Dong" dong do, chii vE lic be cha me
+0.129	0.352	0.191	da roi xa gla dinh.
+0.203	0.332	0.657	"Thien Luong. Thai Duong"ddng do, hoi cat tinh, chi vE
+0.129	0.308	0.727	khong co "hinh thuong khac hai"； neu d cung Mao lai chi vE durgc
+0.131	0.286	0.727	huong phic aim cua cha me; d cung ham thi san nghiep cua cha bi
+0.131	0.263	0.723	tieu ma. Neu gip sat tinh, van chi vE hinh khac va chia li, nen lam
+0.131	0.238	0.316	con nudi nguoi khac hoaco re
+0.203	0.197	0.144	（13） That Sat
+0.205	0.173	0.653	That Sat thi cung phu mau la sao ac, thong thuong deu chi ve
+0.131	0.151	0.715	licnho da chia li voi gia dinh, hoic cha me co "hinh thuong khachai".
+0.472	0.105	0.384	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI
+0.127	0.097	0.045	396

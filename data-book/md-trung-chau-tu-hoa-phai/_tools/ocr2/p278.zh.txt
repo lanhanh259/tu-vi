@@ -1,0 +1,35 @@
+0.308	0.912	0.241	2.10. CUNG DIEN TRACH BIET LUAN
+0.349	0.872	0.269	2.10.1. Ham nghia cr bin cia cung dien trgch
+0.349	0.828	0.344	Cung ditn trach chi quin gia dinh, cin goi la cung "danh gia
+0.308	0.806	0.385	vin”名家運， cho nin bifu trung cho tinh hinih doi dai nhau gica
+0.308	0.786	0.387	nhing ngubi trong nhi. Ti 6 hop tinh difu o cung din trach, co the
+0.308	0.764	0.385	Iubn dodn thi phi va xem c6 thina kE t6 nghitp khong. c6 tur mua bat
+0.308	0.742	0.385	dong sin duoc khong: hon nira, tir cung vi nby con c6 the dodn ra
+0.305	0.721	0.387	hoin cinh nhi o, va moi quan he gita minh tao voil ngubi trong gia
+0.308	0.700	0.031	dinh.
+0.349	0.677	0.346	Cung dien trach lh nol cit gii ten, nen goi la "kh6 vi" （kho）：
+0.308	0.655	0.385	xem t6 nehitp （sln nghitp va su nghitp cia gia tfc） c6 hay khong.
+0.308	0.633	0.223	mua dupc bat dong sin nhiu it the nia
+0.346	0.613	0.346	Cung difn trach con lh oin cinh nihh o, co the ding dF luin
+0.308	0.591	0.385	cah im trach Lin duong trach Phim cic vife nhu mua ban nha cir，
+0.308	0.569	0.385	dol nha, di cu deu thubc cung nay. Neu cung difn trach c6 sao dao
+0.308	0.547	0.385	hoa, chi vE nguoi nay co yeu cfu rit cao vf holin canh nhi 6, xem
+0.308	0.524	0.151	trong chit lupng sinh hogt
+0.349	0.502	0.344	Cung dien trach cing gileg nhu cung minh thi hai, cung
+0.308	0.476	0.385	dien trach ma bi xung thi giong rhu cung menh bi xung. Cung dien
+0.308	0.456	0.385	trach co nhifu sat tinh con bi xung, thi cin phai dE phong hoa hogn，
+0.305	0.434	0.064	trom curop
+0.349	0.414	0.344	Cung difn trach co the xem tinh hinh giao du cia ngubl phbi
+0.308	0.392	0.385	ngiu voi ban khsc gioi cis hor sau khi ket hin co thf ding cung nay
+0.308	0.369	0.385	de xemn giai doan chomn o6 tinh nhin o bin ngcai cia ngubi phoi
+0.305	0.347	0.036	ngiu
+0.346	0.323	0.344	Cung dien trach l cung vi "tuyet tinh' cia cung phu the，
+0.308	0.301	0.385	cang ia cung "Pphs tin thit bai". nftu can cung phu the va can cung
+0.308	0.281	0.385	dien trach phi hba lan nhau, diy goi la "phu dien giao djch"， lic nay
+0.308	0.259	0.385	cin phai luru y tind hinh phi cung hda turong, co ka ning xay ra thay
+0.305	0.239	0.115	doi trong hon nhan！
+0.346	0.217	0.346	Ntu chi luin ve dio hos, thi cung tir nie dpi bifu cho ngubr
+0.305	0.197	0.336	rusi tre, con cung dien trach dai bifu cho ngubi khs 16n tu8i.
+0.346	0.173	0.346	Neu cung ditn trach la cung vi "'" thi cung phu the la cung
+0.305	0.121	0.023	278
+0.492	0.126	0.200	TRLNG CHU TU VI BAUI SO- TE HOA PLAI

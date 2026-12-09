@@ -1,0 +1,38 @@
+0.212	0.918	0.576	cua menh tao. Moi mot nguoi si co kieu phan xa theo quan tinh khac
+0.212	0.897	0.572	nhau （vi du: co ngubi se la cung Ti phi Hda Quyin nhap cung Tuat，
+0.212	0.873	0.576	cing co nguoi phi Hba Loc nhip cung phu the...）： nhung truing
+0.212	0.852	0.576	hop cung menh phi hda nhap cung phu the thi goi la tt “ngi cung"
+0.212	0.828	0.576	phi nhap "tha cung"； con tnuing hop cung quan Ioc phi hGa nhap
+0.212	0.808	0.576	cung phic dtre thi goi la tr "ngi cung" phi nhap "ngi cung'".y nghia
+0.212	0.787	0.123	rit khicnhau.
+0.271	0.763	0.517	Lay truong hop cung minh phi Hoa Ki nhip cung phu the
+0.212	0.743	0.576	lam vi du, day la phan xa theo quan tinh cia menh tao, nhumng tac
+0.216	0.720	0.572	dung cia phan xa nay chi phat huy hieu qua （gay tac dong hay chiu
+0.212	0.698	0.576	te dfng） sau khi quan he vg chiong da thanh lip. Neu cung Ti la
+0.212	0.678	0.576	cung phu the, thi cung Tuat la cung tai bach, tir cung phu the phi
+0.212	0.655	0.576	H6a Ki nhap cung tai bach, co the doin sau khi quan he vg chiong da
+0.216	0.632	0.572	thinh I6p, moi thly moi quan he "tha cung" phi H6a Ki nhip “nga
+0.212	0.608	0.576	cung"， vi suic anh huong cta phi Hoa Ki. Trubc khi tim hifu siu
+0.216	0.587	0.572	them khdi nifm “phi hoa"， trudc tien ching ta phdi nam vimg nhimg
+0.216	0.567	0.130	vin di sau dhy：
+0.271	0.543	0.323	• Khdi nifm "ngi cung" va "tha cung"，
+0.271	0.520	0.517	• Menh ban se tay theo thot gian thay doi （doi vin ban） mi
+0.216	0.498	0.572	chuytin dong, nhung mot khi hieu dmg phi hoa xdy ra, tit se tao
+0.216	0.475	0.572	thinb hifu tng cht hung hoa phdc gida chc cung cia menh ban
+0.216	0.453	0.573	nguyen cuc. Nam vang khai nifm nay mol co the hieu duoc menh
+0.216	0.433	0.572	bin ghy ra hifu img gi. cang tren co sb nay, ching ta moi c6 the
+0.216	0.412	0.572	nghien ctru ti mi stc anh huing cia moi quan he phi hoa gitra chc
+0.216	0.388	0.361	cung cia thien ban （menh ban nguydn cuc）.
+0.271	0.368	0.517	Vi du nhur: Lic hanh han den cung Thin （oung quan loe cia
+0.216	0.343	0.572	thien ban）， viy cung Ti la cung tai bach cua dai van （cung menh cia
+0.216	0.322	0.572	thin ban）. Can cung tam hop cta dai vin phi hba thi cang tuong tur
+0.216	0.300	0.572	nhu can cung menh cia dai vin phi hoa （vi menh, tal, quan la ba mat
+0.216	0.277	0.572	cua mot the, phan xa theo quan tinh cua cung Ti （cung menh cua
+0.216	0.255	0.572	thien bin） la phi Hoa Ki nhap cung Tuat （cung phu the cia thien
+0.216	0.235	0.572	ban）， cho nen ldc luan menh, co the thay trong vin han nay. gitra
+0.216	0.212	0.569	minh tao vi ngubi phoi ngiu se xiy ra va chem, tham chi bat hoa，
+0.216	0.188	0.572	Cing mot li le, hanh han dein cung Than cing xay ra tinh hudng
+0.216	0.167	0.572	cung Ti phi Hoa Ki nh@p cung Tuat, ciing se xay ra tinh trang vo
+0.216	0.145	0.572	ching khong hop nhau. Cho nen ltic luan menh bat buoc phai tim
+0.216	0.097	0.033	254
+0.491	0.102	0.297	TRUNG CHAU TIVI DAU SO -TEHOA PIAI

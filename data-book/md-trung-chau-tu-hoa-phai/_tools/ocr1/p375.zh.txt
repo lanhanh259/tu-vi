@@ -1,0 +1,33 @@
+0.212	0.920	0.576	tai nang va nghie chuyen mon cia minh de muu cau lpi ich; neu hop
+0.212	0.898	0.502	thc lam in caing co the chi lay nghe chuyen mon ra hin hap.
+0.275	0.853	0.446	Cung tai bach phi H6a Quyen nhip cung huynh de：
+0.271	0.832	0.517	Biet kiem tien, kha lao tam lao lurc, phai cho ra trudc, phain
+0.212	0.812	0.580	dsu va canh tranh, moi kieim duroe sien; tfen kitim duoc dem ra lo cho
+0.212	0.785	0.576	sinh hoat gia dinh, con co the giip vin cho anh chi em; thai d6 doi
+0.212	0.765	0.550	xir voi ban be hoi cao ngao, con xem thuing cip tren hay ong chi.
+0.271	0.718	0.435	Cung tai bach phi H6a QuyEn nhip cung phu the：
+0.275	0.697	0.509	Thuing khong thoa min mire thu nhap hitn co, se tim cac
+0.216	0.677	0.569	khai mo "thi 10"， cho nen se c nhitu su nghifp, co nhieu cong vifc
+0.216	0.653	0.576	Co the giao tfen cho nguci phoi ngbu quan H, gida menh tg0 wGi
+0.212	0.630	0.580	nguci phoi ngiu thuimg co y kiein nghich nhau, nhung vin co the
+0.212	0.612	0.580	gino Iuru cam thongcho nhau; menh 1g0 se qudn thdc phoi ngiu.
+0.212	0.587	0.580	nhung cang se quan tam chim lo vi nghe theo kien nghi cua ngwoi
+0.216	0.565	0.097	phoi ngiu.
+0.275	0.520	0.409	Cung tai bach phi Hoa Quyen nhip cung tir nir
+0.283	0.498	0.502	co the hop thc lam an voi nguoi khhc, cang co the dau tur ba
+0.223	0.478	0.561	long, san; sau khi kifim duoe tftn se tsi diu tur, si mun tbu nha cial
+0.212	0.453	0.580	mua nhitu bat dong sin. Tieu xai nhieu tien trong chuytn glao te tha
+0.216	0.430	0.572	tac, huing thu: cho con cai （ds 16m） tfen tieu xal, co the ding danh
+0.216	0.412	0.216	nghia con chi df gitr tien.
+0.275	0.365	0.260	Cung tai bach ty Hoa Quyen：
+0.271	0.343	0.520	Co duc vong tfen bac rit monh, thich nam quyitn tai chinh
+0.212	0.320	0.580	ning luc kitim tfen khong te, nhumg rit co tham vong, hoi bi tinh
+0.216	0.298	0.576	trang "mbt nhin cao mi tay voi khong toir, t6m lai phai trai qua song
+0.216	0.277	0.576	gtd trac tro, no Iuc phan dsu, canh tranh voi ngudi khac moi co
+0.216	0.255	0.576	thanh qua; co co hoi kitim duoc mot s6 tien ion, nhumng tieu xai tien
+0.216	0.232	0.572	khong biet tiet che, vi huring thu. pho trurong ma tieu xai rat nhitu
+0.216	0.212	0.572	tien; trong xi gino, ua tranh hon thua, khoa truong; sdng voi nguii
+0.216	0.188	0.576	phoi ngiu cang c6 tinh trang pho truong, hoi thieu tu tin. （Xin xem
+0.216	0.165	0.312	them muc lien quan trong chuong 6）
+0.216	0.098	0.030	276
+0.494	0.102	0.297	TRUNG CHAU TIVI DAU SO-TO HOA PHAI

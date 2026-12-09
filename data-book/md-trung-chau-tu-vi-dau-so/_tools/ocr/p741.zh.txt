@@ -1,0 +1,51 @@
+0.214	0.935	0.651	Chr sao cia cung tai bech co ban chat hieu dong, trbi noi, ma
+0.143	0.914	0.721	con bi Da La hohc Kinh Duong quiy nhieu, galy kho khan, nen chi loi
+0.144	0.894	0.721	ve hen bac trutr mat, khong duor qus tham vong. Neu co ke hoach
+0.143	0.871	0.721	kiem tien lau dai thi kho tranh gap song gio, traic tro; neu kinh doanh
+0.139	0.848	0.336	Jam an thi con co nguy co vo no.
+0.207	0.827	0.657	Cung su nghiep la "Thai Duong, Cu Mon"， chu ve de duos
+0.140	0.802	0.630	ngurci ngoei qubc （hay nguoi o phuong xa） tam thoi ing ho.
+0.203	0.761	0.664	Thien Ca dic toa Hoa Loc d hai cung Ti hosc Hoi; ddi cung
+0.136	0.736	0.729	Lai li Thai Am Hoa Ki; cung tai bach ia "Thien Dong, Cu Mon"'： cung
+0.136	0.714	0.729	su nghifp muon "Thai Duong, Thien Luong”" an cung hai hop. co
+0.136	0.690	0.729	Lox Ton dong cung （xer hinh 313）. Nhom tinh he nay, tai L6c khong
+0.133	0.668	0.733	vuomng, rat nen ding so hoc dE kieimn tien, tien hanh nghien cinu hoc
+0.133	0.646	0.733	thuat, hoac riep nai td nghiep cho dimg thay dai nghe, neu khong se
+0.132	0.623	0.295	phitam lyc, hoac phi loi n6i.
+0.136	0.578	0.043	MIENH
+0.275	0.580	0.021	H！
+0.294	0.581	0.086	PHU MAU
+0.439	0.581	0.041	NGO
+0.491	0.581	0.084	PHUC BiC
+0.637	0.581	0.037	MUI
+0.680	0.580	0.099	BIEN TRACH
+0.809	0.580	0.047	THAN
+0.135	0.565	0.118	Tuita Ce biah :LocJ
+0.302	0.568	0.076	Ti viaa
+0.491	0.569	0.094	Vi ckeh difs
+0.686	0.569	0.091	Pa Qelekdn
+0.127	0.508	0.082	HCDNH BE
+0.244	0.509	0.045	THIN
+0.815	0.508	0.043	DAL
+0.131	0.496	0.090	nl sermmk
+0.129	0.438	0.064	PHL THE
+0.251	0.438	0.039	MAO
+0.680	0.438	0.084	GIAO HOL
+0.813	0.438	0.045	TUAT
+0.692	0.424	0.101	Lfa Trieh uom
+0.250	0.366	0.128	DAN TAI MACH
+0.441	0.367	0.117	SUUTAT ACH
+0.649	0.367	0.109	riTntrD
+0.823	0.368	0.037	HO
+0.489	0.352	0.117	Tase Lang wp
+0.677	0.354	0.132	Tasi Am akfu （KI）
+0.127	0.342	0.111	Tuita Tabeg oik
+0.298	0.339	0.086	Cu MleAde
+0.446	0.288	0.076	H. 313
+0.191	0.243	0.676	Thien Co bi Thhi Am Hba Ki gay anh hurbmg co the Bip co
+0.123	0.221	0.741	hinhumg lai bo qua ma khong biet tai sao, cing chi vE bi du d dau
+0.123	0.196	0.741	hu ma ton that, hosc nhan Lim co hoi. vong dong thay dbi cong viec
+0.122	0.176	0.147	nen bi tthc tro.
+0.191	0.150	0.676	Tinh he "Thien Dang Cu Mbn"thi cung tai bach, tuy co
+0.123	0.126	0.743	Thin Co Hoe Lic hai hop. Lai co Lic Ton cing hoi hop. cing chi chi
+0.456	0.086	0.411	TRLRG OIAU TU V BAU BO • TAN IGE PIA！

@@ -1,0 +1,37 @@
+0.208	0.920	0.584	ve binh tat; day Ja tri thic quy bau, kha hoan thien, duoc c6 nhan
+0.212	0.898	0.342	bao ton tir nhimg nghifm chimg thuc te.
+0.264	0.875	0.532	Dubi day la cac y tuong co ban cia inuong hop cung tit ach
+0.212	0.853	0.130	tur Hoa Quyen：
+0.268	0.832	0.524	（1） Truong hop cung tat ach tur hoa, luin o goe do y hoc hien
+0.212	0.812	0.580	dai. ching phai la hien tuong tot. Vi du, cic sao dai bieu cho phin
+0.208	0.787	0.584	nao, nhu luc Thai Duong tu Hoa Quyen, la y tuong: cd tat benh ve
+0.208	0.765	0.587	thi gidc, neu ding cung voi hung tinh, thi can de phing bi tring
+0.212	0.745	0.580	phong （tai bitn mach miu nio） va benh bitn ve tim mach; nfu Thien
+0.212	0.720	0.580	Co tu Hoa Quyen thi phai du phong chimg nio thiy hung phin qua
+0.208	0.700	0.584	d6 lam cho tuytn thugng thin roi loan phan tiet. Nguoi nhu viy co
+0.212	0.677	0.580	the giong nhu mot s6 ngubi trong Nghia Hoa doan tu cho minh co
+0.212	0.657	0.580	"thin cong phy ther "dao thuong bit nhap"， hose tu cho minh la sit
+0.212	0.632	0.580	gih cia thin linh, co khh nang "thong linh”； duong nhitn, Inurimg
+0.212	0.612	0.580	hop nay khsc voi ngubi mbc benh tam thin phan liet va chimg
+0.208	0.590	0.584	hoang tubng, nhumg rst nhitu nguii benh thin kinh co bieiu hien
+0.212	0.567	0.309	quai di khac voi nguoi binh thuong！
+0.268	0.545	0.524	（2） Lic bi kich thich, ho di thinh no, xung dong, khb giao luru
+0.212	0.522	0.580	trao doi, dimng noi dti chuyen thoa hifp. Trurong hop cung tft ich oo
+0.212	0.498	0.580	Hoa Quyin ［n.am sinh）， Ih chi ve y thie chuydin dong nhanh, thin
+0.212	0.478	0.580	kinth nao linh hoat, con cha vi sieng ning ren luyen the phach; con
+0.208	0.455	0.584	cung tat ach tur Hon Quyin Ia phong xult ning lugng di thuing, d
+0.212	0.432	0.580	day khong lien quan den tinh trang co the co khoe manh hay khong.
+0.212	0.410	0.580	ma chi ve hien tuong di thuomg, nhu sau khi noi gisn hodc clng
+0.212	0.388	0.584	thing se Jam roi loan sur phan tiet acid da day. din din benh dau bao
+0.212	0.365	0.580	ti, hosc cuing giip trang, v.v.. thay deu thufe binh trang do ding
+0.212	0.343	0.580	thai tu Hoa Quyin bitu thi. Duong nhien, cin phai xem vi tri cia
+0.212	0.320	0.509	cung tat ach va sao nao tur Hoa Quyen de lusn gidi phan biet
+0.268	0.298	0.528	（3） Ve benh tat, Dong.y chia ra hai logi: chimg thuc va chimg
+0.208	0.278	0.587	hu: chc chimg trang cia tu Hoa Quyien thuing thuing I chimg
+0.264	0.232	0.532	（4） Hifn tuong xay ra do tu Hba Quyin khong co tinh keo
+0.212	0.210	0.580	dai, ma chi la phan imng trong tinh huong dic biet, cho nen thuimg
+0.212	0.187	0.580	thuong co the chira khoi benh. Nhung cung tait ach cua thien ban
+0.212	0.167	0.580	xust hifn dong thai tu Hoa Quyin thi can phai dfeu duing lau dai.
+0.212	0.145	0.580	bat luan la benh tat co the, benh ve tam li, hoie trang thai roi logn
+0.212	0.095	0.033	524
+0.494	0.102	0.294	TRINGCNITMDAISO-TI HOA PHAH

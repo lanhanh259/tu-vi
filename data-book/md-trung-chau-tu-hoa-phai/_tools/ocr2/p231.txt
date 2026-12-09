@@ -1,0 +1,33 @@
+0.351	0.918	0.344	(2) Lúc không được như ý vẽ tiên bạc, sẽ có "quý nhân "xuất
+0.308	0.897	0.356	hiện kịp lúc, dù rất cùng quản cũng không sọ không có tiên xài.
+0.349	0.875	0.346	(3) Có cơ hội kiêm nhiệm, làm thêm bán thời gian, nếu đi làm
+0.308	0.854	0.244	hưởng lương thì có thể làm thêm ngoài giò.
+0.349	0.832	0.346	(4) Người có Tả Phụ hoặc Hữu Bật ở cung tài bạch bận rộn
+0.307	0.810	0.136	hơn người bình thường.
+0.349	0.768	0.346	Lúc Tà Phụ hoặc Hữu Bặt roi vào cung tài bạch, còn chủ về có
+0.308	0.746	0.387	thể làm việc ở cấp quản lí; trong nghề nghiệp rốt cuộc cũng được lên
+0.308	0.724	0.387	chức vị cao. Nữu làsự nghiệp tự kinh đoanh, thì công việc kinh
+0.308	0.702	0.387	doanh sẽ có quan hệ với xí nghiệp; nếu là thương nghiệp mậu dich.
+0.308	0.680	0.290	thì chủ về có giao địch nhiều loại sản phẩm chủ lực.
+0.349	0.616	0.346	Các sao kể trên có khả năng xuất hiện đông thời một hoặc hai
+0.308	0.593	0.390	sao ở cung tài bạch. Ngoại trử Địa Kiếp. Địa Không sẽ làm giảm độ
+0.308	0.571	0.387	mẫn cảm của các sao khác, hoặc năng lực kiếm tiến sẽ kém đi, các sao
+0.308	0.549	0.390	còn lại thực ra cùng có giá trị đối với việc giao dịch kiểm tiến. Vi dụ
+0.305	0.527	0.390	như hai sao Địa Kiếp, Địa Không cũng không đến nỗi quả tệ: người
+0.308	0.503	0.387	có hai sao này ở cung tải bạch, nếu làm những nghề nghiệp liên quan
+0.305	0.483	0.321	tới tôn giáo, thì có thế thành tựu hơn người bình thường!
+0.349	0.439	0.151	(3) Ảnh hưởng của tứ hóa:
+0.349	0.418	0.151	Cung tải bạch có Hóa Lộc:
+0.346	0.394	0.349	(1) Dục vọng kiếm tiên khá mạnh, khát vọng đổi với tiên bạc
+0.305	0.374	0.205	hơi vượt quả năng lực của bán thân.
+0.346	0.350	0.223	(2) Thích có nhiều con đường kiếm tiên.
+0.349	0.328	0.346	(3) Cơ hội kiếm tiên nhiều hơn người bình thường, cho nên
+0.305	0.306	0.326	cũng có nhiêu co hội kiêm nhiệm, làm thêm bán thời gian.
+0.346	0.285	0.349	(4) Rất biết cách nấm điểm mấu chất để nhảy vào nghẽ
+0.305	0.263	0.387	nghiệp mới lạ, có nhiều kĩ năng kiếm tiên, kiến thức phong phú,
+0.305	0.241	0.162	nhưng đa mà không chuyên.
+0.346	0.219	0.349	(5) Đủ năng lực đảm nhiệm công việc ở tuyến đầu, giỏi lập |
+0.305	0.200	0.390	quan bệ giữa với người khác, thích họp với nghé nghiệp có tinh phục
+0.305	0.178	0.205	vụ, nghiệp vụ, quan hệ công cộng....
+0.346	0.157	0.349	(6) Bản thân có thể gần güi, sốt sẵng, và khá sôi nồi trong
+0.667	0.106	0.023	231

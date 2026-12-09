@@ -1,0 +1,35 @@
+0.310	0.919	0.385	chura ket hon thi dai bitu cho ngubi yeu, nguiot ds ket hon thi Gei
+0.310	0.899	0.382	bifu cho ngwbi phbi ngiu: lujn ve s tinh, lh tinih duytn chua kal
+0.310	0.877	0.382	hon va tinh duyen da ket hon DSi voi ngwoi chura ket hon thi
+0.310	0.854	0.382	chudng qudn vE sy phat trlen cia tinh yeu, ngubi da ket hon thi
+0.310	0.833	0.382	chubmg quan ve tinh trang thinh bai trong hon nihan. Tinh duyen voil
+0.310	0.811	0.385	nguoi khdc giGi hfu hay bec, xdy ra somn hay mufn, doi voi ngubi
+0.310	0.790	0.385	chua ket hin la bifu thi tinh y su dim hay mong manh cia doi
+0.310	0.768	0.385	auong, mo thirc phat trin tinh duytn: dsi voil nguil ds ket hon la
+0.310	0.747	0.385	bifu thi ca tinh va thi nlng cia ngati phoi nghu, chch cuc cao thip
+0.310	0.726	0.264	theinho, quan nifm hon nhin va ki vong cia ho.
+0.349	0.704	0.346	Lien quan dein moi quan he 45i dli qua lai trong tinh duyen
+0.310	0.682	0.385	voi nguoi khkc gioi, cfn phll xem xet ning hop tinh cia chc sao cing
+0.310	0.662	0.303	voi thc dong cia to hba 6 hai cung phuu the va thi bech
+0.351	0.638	0.341	Lujn vE tinh cim o cung phu the lh noi vE hon nhin, o cung
+0.310	0.618	0.382	quan Ic lh noi vE tinh duyin bin ngodl. Con luin vE su nghitp thi
+0.310	0.596	0.349	cung phu the lh o ben ngoll, cha vE su nghitp Lam in mo rong.
+0.349	0.574	0.346	Neu cung phu the lh cung vi "1'， cung no bpc lh cung vi"6.
+0.310	0.552	0.385	thco Hh D5, viy cung phu the va cung no bok lh "nhat luc omg
+0.310	0.530	0.256	tong-. gica hai cung co khi tnving tong imng.
+0.349	0.508	0.346	Cung phu the lh cung vi "1"，cung dien trach lh "8"， viy cung
+0.310	0.487	0.385	dien trach la cung vi "tuyit tinh" cia cung phu the. Ntu hal cung co
+0.308	0.465	0.336	tir hoa phi nhip qua Lai thi goi lh "tuyfn the dien giao dich.
+0.349	0.443	0.344	Cung phu the, cung tit ach, cung quan Ic, cung phu miu la
+0.308	0.421	0.305	t chinh cia cung phu the ni chinh lh "the, la "dinh”.
+0.349	0.399	0.346	Cung phu the, curg thitn di cung phdc dic la tam phuong
+0.308	0.375	0.295	cia cung phu the: tam phuong la"dung'， lh-ding"：
+0.349	0.355	0.344	Cung vi "khi so cis cung phu the Bh cung phic diks, cho nen
+0.308	0.333	0.387	cht hung cia cung phu the cin phli xem kem aung phic dirc cung
+0.308	0.311	0.282	phu the cing la cung vi"khi s6" cia cung thitn di
+0.349	0.290	0.344	Mubf hai cung chis ra ban oung va doi cung. cung phu the la
+0.310	0.268	0.382	ban cung, thi cung quan ifc lh dsi cung "phu quan" hop lai thinb
+0.308	0.249	0.277	thii cuc, tuythn "phu quan' Bh tuyth "cng danh".
+0.346	0.207	0.218	2.3.2. Huydn aghia cia cung phu the
+0.349	0.162	0.344	Cac sao d cung phu the co ding la tinh tuong cia ngubi phai
+0.667	0.109	0.021	745

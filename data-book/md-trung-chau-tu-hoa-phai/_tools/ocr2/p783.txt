@@ -1,0 +1,33 @@
+0.346	0.919	0.349	Thiên Lương vả Kinh Dương giáp cung tử nữ, hoặc Hóa Kị
+0.308	0.899	0.187	và Kinh Dương giáp cung tử nữ:
+0.346	0.879	0.349	Nói "giáp", tức là nói các sao trong cung phu thê và cung tài
+0.305	0.855	0.390	bạch ở hai bên cung từ nữ, vi dụ như Thiên Lương ở cung phu thè.
+0.305	0.833	0.392	còn Kinh Dương ở cung tải bạch. Đây cũng là tố hợp khó có con, dủ
+0.305	0.813	0.344	có, con cũng không được khỏe mạnh, co thể suy, nhiều bệnh.
+0.346	0.771	0.259	Cung tật ách hoặc cung tử nữ có Hồng Loan:
+0.346	0.747	0.351	Hồng Loan là đại biểu cho đào hoa, còn đổi với phụ nữ mang
+0.305	0.726	0.392	thai, thường thường biểu thị "máu". "khó sinh". Cho nên nếu mang
+0.305	0.704	0.392	thai trong lưu niên này, phải chủ ý giữ gin và kiểm tra định kì trước
+0.305	0.684	0.392	khi sinh. Nhưng. Hỗng Loan chỉ chủ về nguy hiểm và một số văn để
+0.308	0.662	0.390	sức khỏe trong quá trình sinh đẻ, không có ảnh hưởng xấu khác đổi
+0.305	0.638	0.392	với tương lai của đứn bé. Ngoài ra, nếu người có Hỗng Loan ở cung
+0.308	0.616	0.387	từ nữ, tương lai đứa con thường sẽ rất tuẫn tả hay xinh đẹp, còn rât
+0.308	0.598	0.387	có duyên với người khác giới, thậm chỉ có thể thành người mẫu hay|
+0.305	0.576	0.392	minh tinh được nhiều người mê. Nhưng duyên với người khác giới
+0.305	0.552	0.390	quả tốt thường thường cũng là chuyện phiên phúc, tương lai mệnh
+0.305	0.530	0.279	tạo khó tránh phải ôm lấy phiến phúc của con cái.
+0.349	0.488	0.218	Cung tử nữ có Hóa Kị hoặc tự Hóa Kị:
+0.346	0.466	0.351	Lúc đến đại vận này, phải địc biệt cần thận, dễ bị lưu sản
+0.305	0.443	0.392	hoặc yếu mạng. Nhưng nếu cung tử nữ phí Hóa Quyền hoặc phi
+0.305	0.421	0.390	Hóa Khoa nhập một trong các cung mệnh, quan lộc hay điên trạch.
+0.305	0.401	0.385	hoặc tự hóa, thì có thể chi là lo lằng, sọ hãi nhưng không nguy hiểm.
+0.346	0.357	0.349	Hóa Lộc hoặc Hóa Quyền [năm sinh] trong mệnh bản của
+0.305	0.337	0.326	đứa bé ở cung điển trạch trong mệnh bản của mệnh tạo:
+0.346	0.313	0.349	Sau khi sinh đứa bé có thể khiến gia vận hưng vượng, nhưng
+0.305	0.291	0.390	số tiên này là dùng để nuôi đứa con này, tương lai e rằng đứa bé này
+0.305	0.269	0.221	sẽ tiêu xài tiên như thùy, khô phát đạt.
+0.346	0.227	0.349	Nhật, Nguyệt lạc hãm tọa thủ cung mệnh, lại gặp Kinh
+0.308	0.207	0.090	Dương Đà La:
+0.346	0.185	0.346	Là chủ về vì mệnh tạo hay so ý khiến con cái có thể bị tai nạn.
+0.305	0.143	0.077	THIỂN CỦ LẨN
+0.669	0.135	0.021	783

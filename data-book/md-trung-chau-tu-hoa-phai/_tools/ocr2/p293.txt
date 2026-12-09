@@ -1,0 +1,36 @@
+0.349	0.919	0.167	Liêm Trinh ở cung phúc đức
+0.349	0.897	0.346	Mệnh tạo là người có bẽ ngoài trấm tình, nhưng trong lòng
+0.308	0.874	0.387	rất nóng bòng. Vì quả mẫn cảm với ngoại giới, nên họ thường dùng
+0.308	0.854	0.385	về lãnh đạm để phòng vệ. Họ cũng hay có tâm trạng bất bình và oán
+0.308	0.833	0.385	giận người đời, tính báo on và báo thù đêu rất mạnh. Đối với "một
+0.308	0.813	0.385	nửa kia", họ rất tinh tế và mắn cảm, mọi thiệt thỏi phần nhiều đêu
+0.308	0.791	0.387	khẳng khải chịu đựng, không nói nửa lòi than văn, chỉ một mình lo
+0.308	0.771	0.387	lắng, đau khố. Có thể nói mệnh tạo rất trung thành với tỉnh cảm của
+0.308	0.749	0.387	mình, kiên định và khó thay lòng đối dạ. Mỗi một cuộc tinh họ đêu
+0.308	0.726	0.251	lấy chân tình để đôi đãi, không bao giờ quên.
+0.349	0.684	0.164	Thiên Phú ở cung phúc đức
+0.349	0.662	0.346	Mệnh tạo là người rất có lộc ăn, khấu phúc khá tốt; tuy không
+0.308	0.638	0.387	có sáng kiến gì, nhưng đối với nghệ thuật và cái đẹp, họ lại rất giỏi
+0.308	0.618	0.387	đánh giá, phẩm chất không tệ; cá tính hòa hợp, bảo thú, là người tuy
+0.308	0.596	0.385	trông có về hảo phóng, rất trong sĩ diện, nhưng muốn họ lãy tiên
+0.308	0.572	0.385	trong túi ra thì không đễ, còn có tật xấu là rất có chấp, năng lực quần
+0.308	0.551	0.387	lí không tệ, nhưng lại hơi thiếu quyết đoán, bụng dạ cũng không
+0.308	0.529	0.385	rộng rãi lầm, về giả họ hay lầm bãm trong miệng. luôn cố bảo vệ và
+0.308	0.507	0.385	duy trì tinh cảm. Thiên Phủ xem trọng cảm giác an toàn, ý thức nguy
+0.308	0.483	0.382	cơ rất cao, lúc ý kiến không hợp nhau họ rất cố chấp quan điểm của
+0.308	0.463	0.385	mình, nhưng một khi phát hiện bản thân mình phách lôi, thích ra oai
+0.308	0.439	0.387	vô lí có thể ảnh hưởng đến hôn nhân thì họ sẽ hơi "chùng lại", khó
+0.308	0.418	0.169	xảy ra chuyện nói lời chia tay.
+0.349	0.374	0.154	Thái Âm ở cung phúc đức
+0.349	0.352	0.346	Thái Âm là mặt trăng, lúc ở cung phúc đức, khó tránh sẽ lo
+0.308	0.328	0.385	nghĩ nhiêu, thiên nặng cảm tính vả xem trọng ý vị cuộc sống, thì
+0.308	0.308	0.387	sống ung dung nhàn nhã cho qua ngày tháng. Mệnh tạo rất có "gen")
+0.308	0.286	0.387	nghệ thuật, nếu Thái Ảm ở cung vị miếu, vượng, có thể về giả được
+0.308	0.264	0.385	hưởng phước, cá tính cũng khá cời mở hoạt bát, về tình cảm họ thích
+0.308	0.242	0.387	lăng mạn, là người biết theo đuối ý vị cuộc sống; nếu Thái Âm ở
+0.308	0.221	0.385	cung vị lạc hãm, họ là người tinh cảm phong phú, tâm tinh bất định,
+0.308	0.199	0.385	lo lững, tăn mạn, hoặc chỉm trong ào tưởng, tự cho mình hoặc tự
+0.308	0.178	0.385	tường tượng mình là ý trung nhân của người ta, cách suy nghĩ không
+0.308	0.157	0.385	thoáng, ưa đâm đâu vào những việc không giải quyết được, do đỏ
+0.308	0.114	0.077	THIÊN CƠ LUẬN
+0.667	0.108	0.023	293|

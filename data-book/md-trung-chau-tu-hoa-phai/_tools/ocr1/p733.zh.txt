@@ -1,0 +1,37 @@
+0.216	0.918	0.572	Kitp hoic Dia Khong ding cung vay cir mbi 12 nim nhat dinh se lai
+0.216	0.895	0.572	gap ching, day la sw thuc, vay deu se bi Dia Kitp, Dia Khong gay thc
+0.216	0.873	0.576	dong sao? Co rat nhieu nguoi nghien airu Tir Vi Diu S6 da nhieu
+0.216	0.850	0.390	nam,nhung cung khong chu y den van de nay：
+0.275	0.830	0.513	Tinh tiy cia Tir Vi Biu S6 la d cho tmg dung Hba Loc, H6a
+0.216	0.808	0.572	Quytn, H6a Khoa, Hoa Ki. Tir Vi Diu S6 mi thieu te hba thi cing
+0.216	0.785	0.572	gi6ng nhu mGt vit the khong hoat ding. Hu6ng ht, chi co tir hoa
+0.216	0.765	0.572	mbi co the xuyin subt menh ban nguyen cuc, dai vin ban, Iuru nien
+0.216	0.742	0.323	ban va lunu nguyet bin mot cach hop Ii.
+0.275	0.720	0.513	Nghien ciru Tir Vi Daiu S6 cia Tir H6a phai trude tien chn
+0.216	0.695	0.572	phai nim ving nguyin li va ham y cia te hda, tire la cin phai nim
+0.212	0.675	0.576	ro g nghia thuc tE cia Hoa Loc, Hoa Quyin, Hoa Khoa, Hoa Ki, va
+0.216	0.652	0.572	tinh chft ciia moi sao sau khi hoa tugng. Ntiu ci c din dung tieu
+0.212	0.630	0.576	han de luin dodn van trinh cia timg nim, tft se phat hien nhieu cho
+0.216	0.607	0.517	sai Fam, ve thuc chit se khong cach nao tmg dung durgc tir hda.
+0.487	0.588	0.026	*
+0.275	0.553	0.513	Nhu da biet, dei vin 10 nim Ia bieu thi nhomg sur kien hay su
+0.212	0.532	0.572	c oe xay ra trong cufe doi cia menh chi vho khoing thol gian nay，
+0.216	0.508	0.572	Con luru nien Ja thoi diim img nghifim nhimg sw kien hay su c6 ke
+0.216	0.487	0.572	trin. Vi du: ong A se ket hon trong khoding thoi gian 10 nim tir 23
+0.216	0.465	0.572	den 32 tudi. Se oinh con? Se li hon? Se thing quan? Hay bi phlu
+0.216	0.442	0.569	thubt? Xem xet vin Iunu nien thi co the suy ra nam nio se ket hon，
+0.212	0.420	0.572	iam nio se thing quan, hay nim nio se gip tai kitp "huydt quang"
+0.212	0.398	0.576	phai phiu thuat. Ve li thuyet, cfic hifn tuong trong dai vin 10nim se
+0.216	0.375	0.487	xdy ra timg sur kifn trong ving 10 Juru nien cia dai vin nay，
+0.271	0.353	0.517	Neu t6 hop sao trong cung mfnh cia dai vin 23-32 tuGi cua
+0.216	0.332	0.569	ong A, khong thay Linh Tinh, viy 10 luru nien cia dai vin nay se
+0.216	0.310	0.572	khong xay ra chuyen dang tiEe do Linh Tinh chi dao. Vi du nhu ong
+0.216	0.288	0.572	A den dai van 23-32 tu6i, t6 hop sao "Thsi Duong, Thai Am”， hnu
+0.212	0.265	0.572	nien nim 2012 dEn cung Thin, di trong cung Thin co Linh Tinh, Hoa
+0.216	0.243	0.572	Tinh, nhug vin co the xem nhr khong co, trir phi can cung dgi vgn
+0.216	0.222	0.572	*Thai Duong, Thai Am" khoi dong khifn sao trong cung Thin co ti
+0.212	0.200	0.572	hoa nhgp vao, nhu vay se kich dong Hoa Tinh hojc Linh Tinh; neu
+0.212	0.178	0.572	khong, trong nim 2012 se khong xay ra sur c do Hoa Tinh hojc Linh
+0.212	0.155	0.572	Tinh phat tdc. Co nhur viy. m6i 12 nam moi khong phai tan nao cing
+0.212	0.133	0.327	bi H6a Tinh hay Linh Tinh hoinh hanh.
+0.212	0.095	0.033	334

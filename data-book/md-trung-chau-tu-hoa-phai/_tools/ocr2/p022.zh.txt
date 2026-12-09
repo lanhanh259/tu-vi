@@ -1,0 +1,35 @@
+0.346	0.921	0.349	- Mubi hai cung chie tr c6 tinh logie cia ching, tirc la noi.
+0.305	0.901	0.390	tam hop thi "menh, tai, quan' lh tuy tin chi dso vE tien tai, su nghitp
+0.308	0.879	0.387	cia mit doi nguoi. Tuytn tam hop "the, di, phdc" la chi vE hon
+0.346	0.835	0.349	• Cung A （la "1' dEim nghich den cung thndr 9 theo thir ty 12
+0.305	0.813	0.390	cung chirc, do la cung vi khi sf" cia mft cung A, tic la cung vi
+0.305	0.791	0.390	quan Ifc cia cung A. Cung vi "khi s5"lh dai bifu cho dinh s5 chua
+0.308	0.769	0.385	dein va se diin, ngim bso tinh hinh bitin hba cat hung trong tuong ball
+0.308	0.749	0.387	cua cung niy. Vi du, Nic cung thi bech Iip thsi oure la cung vi "1".
+0.308	0.727	0.387	diim nghich den cung vi thc -g h cung menh, day lh cung vi"khi
+0.308	0.705	0.387	so' cia cung tai bach, s6 cia hai cung niy gop lpi thinh “10"， “10" la
+0.308	0.685	0.385	od nga hanh cusi cing, nhin bifa hitn cla chang c6 the bitt duos
+0.308	0.663	0.382	tinh hinh cit hung cia cung Ip curc. Cung vi "khi so" cia cung A/
+0.308	0.641	0.385	dsi voi cung A ma noi, co the ding dE quan sit khi phat ra tir cung
+0.308	0.620	0.382	A: day lh cung du bio cit hung bith hda trong tuong lai. Cho nen Ios
+0.305	0.598	0.387	cung menh la cung vi "khi so' cta cung tai bach, tien bac bilin hoa
+0.308	0.577	0.385	cat hurg thf' nio dfu cs thE thiy duroe ti cung mfnh. Vi vay. co the
+0.308	0.554	0.385	xem vin tifn boc cia mfnh tao cao hay thiip, va tinh trang chi xust
+0.305	0.532	0.387	the nho tir cung menh. Phim cung tam hop cia mgt cung nio do，
+0.308	0.512	0.385	dfu lh cung vi "khi sb cis nhau, nhu truong hop cung menh, cung
+0.308	0.492	0.385	tii boch va cung quan We lh tam hop, cung vi -khi sor cia cung
+0.308	0.466	0.387	minh Ih cung quan Ioc, cung vi "khi so cia cung quan Ifc la cung
+0.308	0.446	0.387	tihi bach, cung vi "khi so" cia cung tihi bech l cung menh: con truing
+0.308	0.423	0.385	hop cung huynh de, cung iit ach vh cung dien trach la tam hop. cung
+0.308	0.401	0.385	vi -khi sor cia cung huynh de lh cung difn trach, cung vi "khi so™
+0.308	0.379	0.385	cia cung difn trach l cung ait ach, cung vi "khi so cia cung tit ach
+0.305	0.357	0.105	la cung huynh de.
+0.346	0.333	0.346	- Cung dim nghich din 8 theo thi n 12 cung chirc l cung wi
+0.305	0.313	0.387	“tuyet tinh". Cung vi "tuyet tinh" la noi ma chc hang muc su tinh do
+0.308	0.291	0.336	cung chirc nay chi quan se bitn dai, hay bithn mnat hoin todn.
+0.346	0.269	0.346	- Cung dim nghich den 6 theo thi tu 12 cung chirc lh cungwi
+0.308	0.249	0.385	tt ich. "Cung vi tft aiche la bin th cia cung chie niay so tai “Ha
+0.308	0.226	0.385	D6" noi： “Nhat Iuc cing ting . Cho nen cung thir 6 dem nghich
+0.308	0.204	0.385	trong che cung Ia "thf, cung thd 8 diim nghich trong chc cung la
+0.310	0.184	0.382	"bith"： Cung X la cung vi tit ach cia "la' "u' cing la cung vi
+0.308	0.160	0.136	"tuyft tinh" cis cung X

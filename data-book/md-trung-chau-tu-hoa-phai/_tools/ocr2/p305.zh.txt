@@ -1,0 +1,32 @@
+0.308	0.919	0.385	su nghiep co the noi do la co quan chi qudn cia su nghiitp, hojc ia
+0.308	0.899	0.385	co chiu thuong nghitp caip trin, noi cung chjp nguin xung luc chi yeu
+0.308	0.877	0.385	cho menh tao hay cho cing ti cia minh tao, thjm chi co thE la boil
+0.308	0.854	0.385	canh sin nghitp cia mfnh tpo. Toen Lai, diy chinh lh nguti, co quan
+0.308	0.833	0.385	hay boi canh nim quyen sinih sat ve su nghitp cia menh tao. NEu
+0.308	0.813	0.385	cung no boc co sft tinh va bi xung thi con duing sfng lsp co nghitp
+0.308	0.791	0.385	nhat dinh se gip ghenh, cung no bfc phi H6a Ki nhip cung thien di
+0.308	0.773	0.387	va xung cung menh con bitu thi boi chinh bat lei cta vife sing I5p co
+0.349	0.689	0.344	Ding o gbe df vin dung cung chire vh cung chire hofn vi
+0.308	0.668	0.385	mot s6' quan nitm va nguyen the cin Lam ro, cic viin de tuong quan
+0.308	0.643	0.144	xin thuyet minh nhu saur
+0.349	0.623	0.346	Trin thuc t, mubt hai cung trong mfnh ban, mol mot cung
+0.308	0.603	0.385	dfu c him nghla co bin vE chic nlng va him y dic dinh cia cung
+0.308	0.579	0.385	vi sau khi hokin vi dhy moi L nguyin nhin &hutn Tir Vi Diu S6 thien
+0.308	0.561	0.385	biehn van hoa. Cho nen muoi hal cung trong minh bin tuy co chirc
+0.308	0.539	0.385	danh die dinh, nhumg mndi cung diu co thEf lip thai apc. Y ndi modi
+0.308	0.515	0.385	hai cung trong mfnh bin dfu o6 the hodn vi dE ding, lgi con vi su
+0.308	0.493	0.385	khic nhau cia lip ouc the va dung, nin gbe d6 -thi tuong" dE lufn
+0.308	0.471	0.385	vife co su khu bift. Dly lih cho tinh yeu cia Blc phai Ti Vi Dfu S6，
+0.308	0.449	0.385	cing la cha khitin ngubi mdi nghiin aio TG H6a phai thuing cim
+0.308	0.428	0.385	thay kho hieu. O diy liy cung phu miu liam vi du, xin trinh bay nihu
+0.349	0.384	0.300	（1） Ham nghia thong thuing cia cung chirc phu miu：
+0.349	0.362	0.344	• Bieu thi ch tinh, tai ning, cach cuc cao thip cua cha me: tinh
+0.308	0.340	0.254	hinh cat hung cin cha me: in huf cia cha me.
+0.349	0.318	0.346	• Chi ve duyen phin gitra cha me vi minh tao diy ming the
+0.308	0.296	0.251	nio; su che cho cia cha me dai woi menh tpo.
+0.351	0.273	0.338	• Cung truong thuyng: chu ve duyen phan voi sur tnong
+0.308	0.256	0.385	tnring boi, ciip trin, diy mong tht nio va tinh hinh d5i xir voi nhau
+0.308	0.231	0.282	ra sao cing chi ve cing quyin, co quan nhi nube.
+0.349	0.210	0.346	• Cung vin thur chi ve hoe hinh, gito duc, cing danh, khe
+0.308	0.188	0.305	uoec, vin kitn; cing chi vEdiu nbo, chi s6 1Q cao thip.
+0.349	0.168	0.297	- Chi vE danh phin kini luin vE tinh duyin hin nhan.

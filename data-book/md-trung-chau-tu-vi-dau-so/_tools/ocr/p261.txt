@@ -1,0 +1,37 @@
+0.211	0.937	0.162	(5) Thién Đồng
+0.211	0.915	0.643	Gặp lục cát tinh, chủ về người phối ngẫu xinh đẹp, ung dung,
+0.140	0.890	0.168	tự nhiên, lịch sự.
+0.211	0.871	0.641	Nữ mệnh Thiên Đồng thủ cung phu thể gặp tứ sát, Hóa Ki,
+0.138	0.848	0.715	chủ về hữu danh vô thực, làm nhị phòng, hoặc li hôn, tái giá, hoặc
+0.138	0.824	0.715	người phối ngẫu bị tật bệnh nạn tai. Gặp Cự Môn thì điều tiếng liên
+0.140	0.801	0.057	miên.
+0.209	0.782	0.643	Nam nữ đều nên kết hôn muộn, chủ về đã đính hôn rồi hủy
+0.138	0.759	0.713	bò hôn vớc sau đó mới kết hôn, hoặc lây nhau nhưng không cử hôn
+0.136	0.738	0.715	lễ chinh thức. Nếu không, thì dễ có nhiều vạ, khó tránh lấy vợ nhỏ
+0.137	0.714	0.479	tuổi. Gip tứ sát cũng chủ về hữu danh vô thực.
+0.205	0.693	0.645	Thiên Đồng, Cự Môn, chủ về trắc trở, trước hôn nhân xảy ra
+0.135	0.670	0.719	.ong gi. Nữ mệnh gặp bản cung, có thể lấy chồng sang quý, chủ về
+0.136	0.646	0.715	ấy nhau không có danh phận chính thức, nếu không, đến trung niên
+0.135	0.623	0.225	có thể xảy ra sóng gió.
+0.205	0.602	0.647	• Thiên Đồng, Thiên Lương" thời kì tân hôn và lúc già thì cát,
+0.136	0.578	0.715	thời kì trung niên gần nhau ít mà xa nhau nhiều, hoạc tái hôn, cũng
+0.136	0.555	0.713	chủ về sau khi li hôn có thể lấy vợ đẹp, hoặc lây chồng đa tài. Nam
+0.136	0.532	0.713	mệnh chủ về lấy được vợ giỏi giang biết chăm lo gia đình; nữ mệnh
+0.136	0.509	0.407	chủ về bản thân vất vả chăm lo gia đình.
+0.205	0.487	0.643	Thiên Đồng độc tọa ở hai cung Mão hoặc Dậu; ở cung Mão
+0.136	0.465	0.713	nên kết hôn sớm; ở cung Dậu nên kết hôn muộn. Nữ mệnh thiếu
+0.136	0.441	0.713	duyên với chống, trung niên cô độc. Gặp các sao đào hoa như Hàm
+0.135	0.419	0.688	Trì, Hồng Loan, Thiên Hi, chủ về tinh cảm thay đổi, có người khác.
+0.207	0.395	0.641	Thiên Đồng độc tọa ở hai cung Thìn hoặc Tuất, chủ về yêu
+0.135	0.373	0.713	đương gặp trở ngại, sau kết hôn ở nơi khác, vợ chồng không cùng xu
+0.137	0.353	0.402	hướng, sở thích. Ở cung Tuất nặng hơn.
+0.207	0.328	0.643	Thiên Đồng độc tọa ở hai cung Tị hoặc Hợi, chủ về thể hình,
+0.138	0.306	0.715	địa vị sang hèn, tư tưởng đều không hợp nhau, thân gia bất hòa, dễ
+0.138	0.285	0.232	có tình nhân bên ngoài.
+0.209	0.259	0.642	Thiên Đồng, Thái Âm, chủ về nên lấy chồng lớn tuổi, hoặc lấy
+0.137	0.238	0.711	được vợ có năng lực làm việc. Nữ mệnh dễ nảy sinh thay đổi tình
+0.137	0.216	0.430	cảm, chỉ cuộc hôn phối cuối cùng mới đẹp.
+0.207	0.175	0.152	(6) Liêm Trinh
+0.211	0.147	0.626	Liêm Trinh chủ về hình khắc, gặp sát tinh nhiều thì khắc ba lần.
+0.138	0.105	0.039	264
+0.456	0.097	0.392	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

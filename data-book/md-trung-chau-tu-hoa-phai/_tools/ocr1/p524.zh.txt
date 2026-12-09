@@ -1,0 +1,36 @@
+0.216	0.922	0.056	tam ii.
+0.275	0.898	0.513	（5） Trong Iruong hop hoi hop hay dam phdn thuong vw, lic
+0.216	0.877	0.572	ngubi cung tat ach tu H6a Quyin bi kich thich, hoac cho rang minh
+0.216	0.853	0.572	khong dugc ton trong, khong dugc thong bho truoc ma tu tsen thay
+0.216	0.833	0.572	dbi chuong trinh nghi su hoic noi dung, thuing thubng se kich phat/
+0.219	0.810	0.569	"phan img"cua tu Hoa Quyen, nhu vay cugc hpi hop hay dam phin
+0.216	0.787	0.569	thuong vu co the rat kho thu dugc kat cuc hoan m; neu khong bo ve，
+0.216	0.765	0.572	ho co the tim li do phan doi toi cing: cho nen binh thuimg ngubi nay
+0.216	0.745	0.572	giong nhu con de nho, nhung chi trong nhay mft co the bifn thinh
+0.216	0.722	0.082	manh ho.
+0.275	0.678	0.253	（3） Cung tat ach tu Hoa Khoa：
+0.275	0.657	0.513	Cong dung ro ret nhat cia cung tat ach tr Hoa Khoa la sau
+0.216	0.635	0.572	khi than tam bi xung kich, tiem ning trong co the se sinh ra sirc
+0.216	0.612	0.572	manh bho ve "ban than" （hifn tugng cia he mien djch, co the sinh ra
+0.216	0.590	0.572	khang tht, diu thuoe cong dung cia tu Hoa Khoa）. Nhung khong
+0.216	0.568	0.572	phai ngudi nao cang co siie manh tu ciu bin than. Gid thiet mot
+0.216	0.545	0.572	ngubi cd menh cich khong t0t, ro rang Iin mlc benh nhe, nhug co
+0.216	0.522	0.572	the cang chia tri benh tinh caing trd nen xSu di: lei co ngwil tuy da bi
+0.216	0.500	0.569	bac si phin som muon gi cing se qua doi, vay mh ho khbng chiu di
+0.216	0.478	0.572	"diu thal". mi con git duoe thin xhc ca de khde lal, ngubi ta noi
+0.216	0.455	0.569	day Ia "phep lo" hay "ki tich"， nhung ddi voi ngubl am hifu menh Ii
+0.216	0.435	0.569	thi nhirng tnring hop ki trin vin nim trong pham vi tinh todn cia
+0.216	0.413	0.123	Tir Vi Dlu Sa：
+0.271	0.388	0.517	Dubi day la chc y tugng co ban cia truring hop cung tat ach
+0.216	0.367	0.119	tu H6a Khoa：
+0.271	0.342	0.513	（1） Cung tar ach ty Hoa Khoa La g tuong: phat huy tfemn ning，
+0.216	0.322	0.569	Ihuring thaly nhdrg truing hop dang bi benh bitin nghiem trong，
+0.216	0.302	0.572	trong tinh trang chia tri khong co hifu qus, bng nhien sirc khde
+0.216	0.278	0.569	khoi phuc hoan toan, hoje khoi phuc cuc bo theo kifu "xuat hifn ki
+0.212	0.255	0.572	tich"， vi du nhur ngubi thuc vit tinh lai, ngubi binh ung thur thoi ki
+0.212	0.233	0.572	cuoi benh tinh bong nhien chuyen bien nhe di. Day la y turong chinh
+0.216	0.210	0.569	cua cung tat ach tur Hoa Khoa, nhung khong phai nguoi nao dang bi
+0.216	0.187	0.450	binh nguy nan cing deu co vin may gip caich cuc nay.
+0.271	0.167	0.517	（2） Mot nguoi da timg trai qua kinh nghiem dau kh6, bait ke
+0.212	0.143	0.576	la nguoi tnan mat hay bi nguoi yeu bo roi, tien bac bi cuip, hoic gip
+0.216	0.102	0.152	KHAM THIFN RISCH

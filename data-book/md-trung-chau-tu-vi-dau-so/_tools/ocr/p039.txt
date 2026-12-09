@@ -1,0 +1,66 @@
+0.306	0.947	0.078	Địa chi
+0.508	0.952	0.109	Ngũ hành
+0.304	0.923	0.025	Ti
+0.511	0.928	0.053	Thủy
+0.306	0.899	0.043	Sửu
+0.511	0.906	0.041	Thổ
+0.308	0.876	0.041	Dần
+0.511	0.879	0.043	Mộc
+0.308	0.852	0.045	Mão
+0.511	0.856	0.043	Mộc
+0.308	0.828	0.047	Thin
+0.511	0.834	0.043	Thổ
+0.513	0.809	0.043	Hoa
+0.308	0.779	0.045	Ngo
+0.513	0.783	0.041	Hóa
+0.310	0.757	0.043	Mui
+0.513	0.760	0.041	Thổ
+0.308	0.732	0.053	Thần
+0.513	0.735	0.045	Kim
+0.310	0.707	0.041	Dậu
+0.515	0.712	0.043	Kim
+0.308	0.685	0.053	Tuất
+0.515	0.687	0.041	Thể
+0.308	0.661	0.041	Hoi
+0.515	0.661	0.055	Thùy
+0.177	0.615	0.199	- Địa chi lục hợp
+0.183	0.595	0.723	Mười hai địa chi chia thành sáu tố, mỗi tố có hai địa chi mang
+0.094	0.567	0.811	ngũ hành khác nhau, hợp lại thành một, hóa khi biến thành một ngủ
+0.094	0.542	0.811	hành khác, chi có "Ngọ" và "Mùi" sau khi hóa họp thi không thuộc
+0.094	0.517	0.813	ngũ hành nào, mà lãy "Ngọ" làm Thái Dương "Mùi" làm Thái Âm.
+0.094	0.491	0.464	Các tổ hợp này gọi là "địa chi lục họp"
+0.119	0.443	0.039	Dịa
+0.218	0.443	0.027	Tí
+0.316	0.444	0.047	Dần
+0.417	0.444	0.047	Mão
+0.517	0.443	0.049	Thin
+0.721	0.442	0.043	Ngọ
+0.817	0.445	0.043	Mui
+0.115	0.421	0.037	chi
+0.218	0.422	0.045	Siu
+0.318	0.421	0.039	Hợi
+0.417	0.421	0.051	Tuất
+0.517	0.420	0.045	Dậu
+0.618	0.420	0.055	Thần
+0.119	0.397	0.043	Hóa
+0.218	0.398	0.043	Thố
+0.318	0.397	0.043	Mộc
+0.417	0.397	0.045	Hòa
+0.517	0.397	0.045	Kim
+0.618	0.395	0.055	Thủy
+0.719	0.395	0.053	Thái
+0.819	0.397	0.047	Thai
+0.119	0.373	0.041	hợp
+0.721	0.371	0.068	Dưong
+0.821	0.374	0.033	Am
+0.179	0.329	0.209	- Địa chi lục xung
+0.183	0.305	0.725	Mười hai địa chỉ có "lục hợp", còn có "lục xung", "lục xung"
+0.097	0.278	0.811	trong Từ Vi Đầu Số khác với "lục xung" trong "Từ Bình". Trong
+0.094	0.254	0.814	thuật Từ Bình, hễ đối cung ắt phải tương xung; như Ti Ngọ. Siu
+0.096	0.227	0.812	Mùi, v.v... Lục xung trong Từ Bình có ý nghĩa phá hoại và xung
+0.097	0.203	0.696	khai, nhưng Từ Vi Đầu Số "lục xung" có ý nghĩa hơi khác.
+0.183	0.177	0.725	Đầu Số muốn luện đoán tinh hình cát hung của mệnh bản, phải tra
+0.097	0.153	0.811	xét tam phương tử chính. "Tam phương" chính là địa chi tam hội cục (sẻ
+0.096	0.127	0.810	giải thích ở sau). Còn "tứ chính" là cộng thêm cung đổi nhau với bản cung:
+0.098	0.102	0.808	Dây chính là "lực xung". Trong Đấu Số bất kế là cát tinh hay hung tinh, khi
+0.100	0.056	0.260	KHẨM THIÊN GIẢM BÍ CÁP

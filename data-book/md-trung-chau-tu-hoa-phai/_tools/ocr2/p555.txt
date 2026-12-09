@@ -1,0 +1,35 @@
+0.305	0.919	0.146	biên bản phạt hành chính.
+0.346	0.899	0.349	Văn Khúc Hóa Kị, không được cờ bạc, chú ý văn đẽ tranh
+0.305	0.875	0.133	chấp, điều tiếng thị phi.
+0.346	0.835	0.179	5.1.17. Thiên Khôi, Thiên Việt
+0.346	0.791	0.349	Thiên Khôi thuộc dương hóa, Thiên Việt thuộc âm hóa, đêu
+0.305	0.769	0.390	thuộc tinh hệ Nam Đấu, cai quản vẽ tài năng, nhưng tính chất của nó
+0.305	0.746	0.390	khác với Văn Xương. Văn Khúc là cai quản về khoa danh (khoa cử và
+0.305	0.726	0.390	danh tiếng). Ở nhân mệnh, Văn Xưong. Văn Khúc, Thiên Khôi, Thiên
+0.305	0.704	0.390	Việt đêu chủ vẽ thông minh và lợi về câu danh; nhưng thông minh
+0.305	0.682	0.390	của Văn Xương. Văn Khúc mang sắc thái phong lưu nho nhã; còn
+0.305	0.658	0.290	Thiên Khôi, Thiên Việt thi chân chất, không hoa mĩ.
+0.346	0.636	0.349	Thiên Khôi, Thiên Việt đêu thuộc sao quý nhân, khá có duyên
+0.305	0.614	0.390	với người, nhưng không phải "quý nhân" có thế trợ giúp, đây là hiện
+0.305	0.593	0.390	tượng Thiên Khôi, Thiên Việt tọa cung mệnh. Duyên với người này
+0.305	0.571	0.390	có khuynh hướng tác dụng về tinh cảm, cho nên tác dụng quý nhân
+0.305	0.551	0.305	của Thiên Khôi, Thiên Việt kém hơn Tả Phụ, Hữu Bật.
+0.346	0.529	0.349	Thiên Khôi, Thiên Việt là thân "hòa hợp", tức là có duyên với
+0.305	0.507	0.390	người, thuộc duyên với người khác giới. Cho nên nếu Thiên Khôi.
+0.305	0.483	0.390	Thiên Việt tọa cung phu thể, thì tinh cảm sẽ thuộc loại thân tượng
+0.305	0.461	0.390	hóa, tức có thiên hướng như một kiếu ngưỡng mộ; như học sinh
+0.305	0.441	0.390	ngưỡng mộ thấy giáo, văn bỗi nguỡng mộ trường bối (chủ bác, cô
+0.305	0.419	0.041	cậu...).
+0.346	0.397	0.349	Thiên Khôi có Hòa Tỉnh đông độ, là quả dương cương: luận
+0.308	0.375	0.387	vẽ bệnh tật cũng chủ vẽ đến đữ đội như lửa táp. Thiên Việt có Linh
+0.305	0.355	0.390	Tinh đông độ, là quá âm nhu, co hội dễ đến nhưng không biết.
+0.308	0.333	0.387	chuyên qua rồi mới biết thì hỗi không kịp; luận về bệnh tật cũng chủ
+0.308	0.310	0.387	vẽ kéo dài triên miên. Thiên Khỏi, Thiên Việt không phảt ở cung
+0.308	0.291	0.385	mệnh mới có lợi: ở cung điển trạch có lúc chủ về nơi làm việc có thể
+0.305	0.266	0.138	tạo cơ hội cho mệnh tạo.
+0.346	0.247	0.349	Ở cung phụ mẫu thì chủ vẽ cấp trên hoặc cơ cầu chủ quản
+0.305	0.226	0.272	chủ động năng đã hoặc để bạt, tiến cử mệnh tạo.
+0.346	0.202	0.349	O cung phúc đức là sao rất có lợi về nghiên cửu học thuật.
+0.308	0.184	0.387	niếu là cách cục "Dương Lương Xương Lộc" thị chủ về tải học có thế
+0.308	0.160	0.041	thi thố.
+0.669	0.109	0.021	555

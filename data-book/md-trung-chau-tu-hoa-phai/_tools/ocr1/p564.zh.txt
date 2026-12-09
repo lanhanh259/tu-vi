@@ -1,0 +1,35 @@
+0.275	0.920	0.513	（1） Cung tr hoa se chitu doi cung, anh huing dtn doi cung.
+0.216	0.897	0.572	cho nen cung phu mau tu Hoa Quyin se khien cung tat ach sbi noi
+0.216	0.875	0.572	Ien, tic la noi, se dan phat tam trang phan no. gian di, kich dong, va
+0.216	0.852	0.572	cing si thic day ning luc tu duy khitn cho y thire chuyEn bien
+0.216	0.828	0.572	nhanh. Nhumg rot cu6c, tu Hba Quyten vin khong o6. tinh kfo dai
+0.216	0.807	0.572	giong nhu Hoa Quyen Inam sinh］， cho nen sao Hoa Quyin co the
+0.216	0.783	0.572	Khien menh tao tro nen ngao.man, qua tu tin va khong tin nhiem ai
+0.216	0.762	0.576	（chi trong lic tur Hoa Quyin bi kich dong mdi dan phat nhimng hien
+0.216	0.740	0.100	tugng nay）.
+0.271	0.718	0.517	（2） Cung dai bitu cho song than tur Hda Quyin, doi voi menh
+0.219	0.697	0.572	tgo ma noi, hanh vi ty luc cia song than cing kifiu nang cao sr ton
+0.216	0.675	0.576	nghiem cia minh. Vi vay lic tur Hoa Quyin lag tuong: tuyin b5 mor
+0.216	0.650	0.576	chch manh ma "hai ngubi se sding tue tic"， nhung trong thurc te co
+0.216	0.630	0.572	Iam duroe hay khong, thi phit luan rieng. Lic cung phy mlu sw H6n
+0.219	0.607	0.572	Quyin, gita hai nguoi voi menh tao se xay ra sur va cham hoic kh6
+0.219	0.585	0.569	giao Iunu trao doi, trong do cang co phin xir su chi dua vio tinh cim，
+0.216	0.562	0.572	rit chi quan vh thltftu lf trl, con co tinh trang "banh trrdng cai toi"
+0.219	0.540	0.569	ma ning Juc khong dot tdi duroc, nguyen nhan cia no cang phat xuat
+0.216	0.518	0.572	tir trang thsi tam li cia cha me, mu6n bifu hifn su ton nghiem. Tinh
+0.216	0.495	0.576	trang niy co the vi viin de phung duong giy ra, hodc la hfn tuong
+0.216	0.472	0.572	phin img "khong thoa hitp". Nhimg bifu hifn cd chfp niy deu co
+0.216	0.450	0.450	the xdy ra lic cung phu miu xuit hien tu Hoa Quyin.
+0.216	0.358	0.572	Hon Ki se tao ra hien tuong "qua khich"； nhat la luc tc dong cia
+0.216	0.338	0.572	Hoa Quyitn c6 tinh kich liet, tich auc, va bic thiet, lgi dinh dfn sur ton
+0.216	0.317	0.572	nghiem: cho nen co the “kinong tranh cai thi thoi, mot khi da tranh
+0.216	0.293	0.279	cai thi khong ai khuyen can noi".
+0.279	0.268	0.506	（4） Cung phu mau la cung vi bieu hien loi noi va hanh vi giao
+0.223	0.248	0.558	lich cia cung no boc, vi caing la cung vi dai bifu cho song thian; Ids
+0.212	0.227	0.580	tur Hoa Quyin Ia thube ve dong thai phin img cta song thin, cho
+0.216	0.203	0.569	nen co y tuong: song thin co y kien, tham chi la phan imng manh dai
+0.219	0.183	0.569	vdi st ban be qua lai gin gui cia menh tao di c6 loi noi via hanh vi
+0.216	0.160	0.152	khong thoa dang.
+0.271	0.138	0.517	（5） Cung phy miu la cung vi chi ve "quang minh” va cong
+0.216	0.090	0.156	KHA THly ad NGm
+0.751	0.085	0.033	565

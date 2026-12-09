@@ -1,0 +1,44 @@
+0.228	0.938	0.294	Ba hentam fe,chin ta P.
+0.230	0.919	0.489	Muroi nxva. ding.hoshap d Dan （Xen hinh 47
+0.460	0.885	0.041	Hio
+0.641	0.887	0.035	MUI
+0.805	0.893	0.043	TAN
+0.331	0.870	0.057	Thdng 10
+0.287	0.836	0.039	THiA
+0.152	0.822	0.051	TAng'
+0.375	0.799	0.247	An Thian Nauyf theo thang ainh
+0.805	0.796	0.045	TUAT
+0.287	0.742	0.035	TAR
+0.674	0.732	0.053	Theg 7
+0.466	0.685	0.062	H.47
+0.219	0.642	0.190	1.8.34.An Am Sit
+0.220	0.618	0.400	Khfu quyAi an Am Shr theo thang sinh.
+0.220	0.595	0.134	Nguyen van：
+0.220	0.575	0.324	資子成，中午质，分六月，阴解临.
+0.220	0.555	0.561	Dan Ti Tual, Than Nxe Thin. phan lnc nguyft. Am Sat lam
+0.218	0.531	0.121	Dich nghle：
+0.218	0.510	0.589	Dln Ti Tuht, ThAn Ngo Thin, chla adu thang, Am Sat dehn.
+0.218	0.466	0.639	Phep an Am Sat la thang gleng khdl tir cung Dln,cach mot
+0.144	0.445	0.708	cung an thAng hal, cir nhu vay di nghich tulin tu bay bd dd 12 thang.
+0.140	0.421	0.150	（Xem hinh 48）
+0.456	0.386	0.041	Hoo
+0.639	0.384	0.043	Miul
+0.805	0.386	0.050	TA
+0.318	0.371	0.053	Thn＄ '
+0.682	0.371	0.043	ThAag
+0.318	0.358	0.060	ThAng1！
+0.684	0.361	0.047	Nig 1G
+0.815	0.335	0.039	BAL
+0.144	0.319	0.041	TNANE
+0.144	0.310	0.047	ThhngI
+0.392	0.297	0.206	An Am Sar thao thAng alnh
+0.275	0.288	0.045	RAm
+0.809	0.284	0.043	TUXT
+0.680	0.260	0.045	Thng
+0.273	0.238	0.045	TAN
+0.456	0.238	0.045	TUu/
+0.819	0.235	0.035	Fol
+0.144	0.209	0.037	TWN
+0.507	0.212	0.031	MAg
+0.456	0.180	0.070	H.48
+0.474	0.132	0.381	TRUNG CHAU TU VI BAU BO - TAM HOP PHA！

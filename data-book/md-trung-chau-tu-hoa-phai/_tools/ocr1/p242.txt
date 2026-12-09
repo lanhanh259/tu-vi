@@ -1,0 +1,37 @@
+0.212	0.920	0.472	lòng, đương nhiên sẽ cảm thấy rất đau khô và trống trải.
+0.271	0.897	0.517	Dưới đây xin tóm tắt các ý tượng cơ bản của trường hợp Hóa
+0.216	0.875	0.342	Ki [năm sinh] ở cung điên trạch như sau:
+0.271	0.852	0.517	(1) Cung điên trạch là cung vị tật ách của cung tài bạch, liên
+0.212	0.832	0.576	quan đến ý niệm ở tăng sâu thẩm nhất trong tâm hồn về phương
+0.212	0.810	0.576	cách kiếm tiền, đồng thời còn có ý tượng là "kho tài bạch". Trường
+0.212	0.785	0.580	hợp cung điên trạch có Hóa Kị, là ý thức về nguy cơ có kiếm được
+0.212	0.765	0.580	tiên liên tục hay không, bản thân thiếu cảm giác an toàn về tài phú; là
+0.212	0.742	0.576	người nặng tư duy thực dụng. Vì cung điên trạch là "ngã cung", có
+0.212	0.720	0.580	Hóa Kị là chủ về không ra ngoài, biểu hiện trong cuộc sống thường
+0.212	0.698	0.539	nhật là mệnh tạo sẽ giấu tiên riêng để chi dụng trong lúc căn kíp.
+0.271	0.675	0.517	(2) Tiếp theo trên, tuy mệnh tạo lúc nào cũng có cảm giác
+0.216	0.653	0.576	không an toàn về tiên bạc, nhưng vì quan hệ nhân quả đối ứng của
+0.216	0.632	0.576	Hóa Lộc và Hóa Kị, nếu Hóa Lộc [năm sinh] ở "ngã cung", mệnh tạo
+0.216	0.612	0.572	sẽ vì cảm giác không an toàn này mà liêu mạng kiếm tiên, quyết tâm
+0.212	0.587	0.580	tích lũy tiên bạc, có tiêm lực làm cho gia sản trở nên to tát. Nếu Hóa
+0.212	0.565	0.580	Lợc [năm sinh] ở "tha cung", tuy muốn có nhữều tải phú, nhưng
+0.216	0.543	0.572	thường thường là trái với ý nguyện, sẽ vì đầu tư sai lâm mà hao tốn
+0.212	0.522	0.580	"kho tiên". Cho nên có Hóa Lộc [năm sinh] ở "tha cung", là người
+0.212	0.498	0.390	mê tiên của nhưng không giỏi quản lí tiên của.
+0.271	0.477	0.517	(3) Nếu đối góc độ xem xét, thì cung điên trạch là đại biểu
+0.219	0.455	0.569	hiện cho nơi sâu thẩm nhất trong tâm hồn; trường hợp cung điên
+0.212	0.433	0.580	trạch có Hóa Kị, là nơi sâu thẩm nhất trong tâm hồn có biểu hiện
+0.212	0.412	0.580	không được tốt, tình huống thực tế là mệnh tạo thường dùng mưu kẽ
+0.212	0.388	0.576	và tiếu xáo, lúc gặp sự cố xảy ra đột ngột sẽ có phán ứng sai lăm,
+0.216	0.367	0.182	thậm chí dễ nỗi giận. |
+0.279	0.343	0.502	(4) Cung điên trạch còn tượng trưng cho hoàn cảnh nhà ở
+0.223	0.325	0.558	rường hợp cung điên trạch có Hóa Kị, vì Hóa Kị có ý tượng là "thu
+0.216	0.303	0.572	vào", còn có ý tượng "bừa bộn, ngồn ngang", nên trong nhà dễ thấy
+0.216	0.280	0.572	bừa bộn, ngốn ngang; truy cửu nguyên nhân, phăn nhiều là vì mệnh
+0.216	0.255	0.576	tạo mua hay sưu tập rất nhiều đò đạc, gia cụ vật phẩm, mà xếp đặt
+0.216	0.235	0.572	bài trí rất lộn xộn; còn có thói quen thanh lí đỗ linh tinh theo kiểu bò
+0.216	0.212	0.572	mà không vút đi, ngay cả phòng khách được sửa sang sạch sẽ nhưng
+0.212	0.192	0.576	lại giống như gian phòng chứa đỗ vật linh tinh, nếu không có sự
+0.216	0.170	0.572	chuẩn bị tâm lí để mở cửa bước vào, bạn sẽ có cảm giác ở đây từng là
+0.216	0.147	0.145	bãi chiến trường.
+0.747	0.097	0.033	243

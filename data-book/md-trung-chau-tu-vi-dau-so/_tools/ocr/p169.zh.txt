@@ -1,0 +1,37 @@
+0.137	0.936	0.666	unh dong d6, thi co the phai thay doi, nhung thay doi thi bat loi.
+0.206	0.890	0.249	•"Thien Co, Thai Am"
+0.209	0.869	0.645	"Thien Co, Thai Am" dong d6 o hai cung Dan hoic Than；
+0.135	0.847	0.719	cung tai bach co Thien Dong. cung su nghiep co Thien Luong. la mot
+0.138	0.824	0.715	tinh he dien hinh cua cach cuc "Co Nguyet Dong Lurong".Co nhan
+0.137	0.802	0.717	noi： "Ca Nguyet Dong Luong la lam thu lai"（机月同梁作吏人Ca
+0.139	0.779	0.713	Nguye dong lirong taic Iai nhin）， trong truong hop nay rat la ding tieu
+0.138	0.755	0.072	chuan.
+0.211	0.735	0.641	Dac tinh cac sao cua ban cung la xir su co mach lac, lop lang.
+0.135	0.713	0.717	ngin nap, thir tu, co the dua vao do de dinh phuong ke va ke hoach
+0.136	0.690	0.717	lam viec, cho nen thich hop lam cong chirc, hoic dam nhiem chirc vu
+0.136	0.666	0.717	trong cong ti. Xa hoi hien dai xem trong viec quan li cong ti, rat thich
+0.136	0.644	0.343	hop vai nguai co menh cach nay-
+0.209	0.623	0.637	0 phuong dien khac, cach cuc "Ca Nguyet Ding Luong"
+0.133	0.601	0.719	con chi vE menh tao thien vE mat am nhu, phai nam nho vay ma de
+0.136	0.577	0.717	tiep can phai nir, biet ro tam li ni gidi; phai ni cing chi ve dung
+0.133	0.556	0.608	mao xinh dep. giau tinh cam, de dugc phai nam theo duoi.
+0.207	0.533	0.645	Nhumg tinh cach am nhu nay cing co the phat trieh thanh co
+0.133	0.510	0.719	thi doan xau ben trong, nhu kieu mua chuoc long nguoi. Day cing
+0.133	0.488	0.719	la nhan t6 co ban cia "lai nhan"（nhan vien trong coi van thu trong
+0.136	0.464	0.216	huyen phu thoi xua）.
+0.207	0.442	0.645	Cho nen bat ke nam menh hay nir menh, khong nen co Vin
+0.136	0.420	0.717	Xuong, Van Khiic dbng do hay hpi chieu. Bdi vi them vao van tinh la
+0.133	0.398	0.719	am nhu thai qua, khong nhing de thanh te mau me khong thuc, con
+0.133	0.375	0.588	de co thbi noi nang kheo leo de lam ngudi khac vui long.
+0.207	0.352	0.645	Cach cuc cia ban cung rat nen gip Ta Phu, Hiru Bat va Loc
+0.133	0.331	0.719	T6n, co the lam tang khi the, con khieh tam chi trd nen cao thurong.
+0.136	0.307	0.715	NEu gip Hoa Loc, Hoa QuyEn, H6a Khoa cing chieu, thi co the phii
+0.136	0.286	0.717	quy, tuy chi la tham muu, ca vain van co the nam giur chirc quyen. Co
+0.135	0.262	0.717	dieu, neu Thien Co Hoa Lpc d cung tai bach thi co hien tugng sau khi
+0.136	0.241	0.717	hao ton mdi co tien vao; gap sat tinh thi thu khong bang chi; gip cat
+0.135	0.221	0.280	tinh thi chi it ma thu nhieu.
+0.209	0.195	0.641	Nir menh "Thien Co, Thai Am"， be ngoai xinh dep, noi tam
+0.137	0.173	0.713	thi nhieu boi roi, hay roi vao cac tinh huong ling ting kho xir; neu
+0.137	0.150	0.715	Thien Co Hba Ki thi da sau da cam,dbi vdi nguoi khac gioi thi Luc
+0.138	0.106	0.035	172
+0.466	0.107	0.386	TRUNG CHAU TU VI DAU SO - TAM HOP PHAI

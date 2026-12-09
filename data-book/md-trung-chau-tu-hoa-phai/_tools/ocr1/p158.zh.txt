@@ -1,0 +1,37 @@
+0.260	0.920	0.513	（7） Them vao do, neu d cung dien trach co hung tinh tu tap，
+0.201	0.898	0.572	Iic xem ve benh chimg thi co nguy co kha cao mic cac benh nhu roi
+0.201	0.877	0.572	loan chuy En hoa, tim mach, v.v... Ngoai ra, Hoa QuyEn la hoa, lic
+0.204	0.857	0.569	lay Hoa Quyin de luan ve benh, phan nhieu la cac benh lien quan
+0.201	0.833	0.208	den chimg viem, sdt cao.
+0.260	0.812	0.513	（8） Xem xet cung tit ich i gbe do la cung vi tir nir cia cung
+0.201	0.790	0.572	phu the, cung tat ach co Hoa Quyin, la chi ve nguai phoi ngiu c
+0.201	0.767	0.576	nhu cau cao ve chuyin rieng tu ve chong, Irudc khi ket hon co the da
+0.201	0.745	0.572	ttimng c6 mot tinh yeu say dim. Trong mot s6 tinh hu6ng phi hoa, can
+0.201	0.722	0.576	cir cung tat aich co Hba Quyin co the luin ve vin dao hoa cua ngudi
+0.201	0.702	0.097	phoi ngau.
+0.257	0.678	0.517	（9） Vi cung tat ich cin Ia cung vi phic dic cia cung no boc，
+0.204	0.657	0.569	cho nen, neu bin than menh tao c6 hitn tuong dio hoa, thi co the
+0.204	0.635	0.565	xem xet can ci cung tit ich co Hoa Quyin dE luan ve tinh hinh gip
+0.201	0.612	0.446	go dio hoa cia menh tgo, rit co the li tinh yeu tay ba.
+0.260	0.590	0.513	（10） Cung tit ach con th cung vi khi sd cia cung ditn trach.
+0.201	0.568	0.572	trong truong hop cung tat ach co Hoa Quyitn, la noi tham sau nhat
+0.201	0.547	0.572	trong noi tam ngim c6 khat vong, thic giuc menh tao mudn c6 bat
+0.201	0.522	0.606	dong shn; Hoa Quyin cang cha ve co nhieu bit dong san, va giQ
+0.201	0.502	0.572	duoc bat dong shn: ding thoi vi Hoa Quyien con c ham nghin la
+0.204	0.478	0.569	"bin doir, nin cang co tugng mau chong hodn chuyih bit dong san.
+0.260	0.455	0.513	（11） NGu liy cung din trach de xem vt moi tnving lam vifc，
+0.201	0.435	0.572	thi menh tao Jam vifc d cong ti hay tap doan khd manh, co Iuc canh
+0.201	0.412	0.572	tranh, vi menh too thuing phai img pho voi nhimg bitn dong trong
+0.201	0.392	0.178	moi truing Lim vifc.
+0.257	0.368	0.517	（12） Cung tit ach con dal bifu cho cha, trrimng hop co Hoa
+0.201	0.347	0.572	Quyin, thuing thuing c6 ham y la cha co the de dp, uy nghiem.
+0.201	0.325	0.572	thuong c6 nghie chuyen mon dac biet. Ngoai ra, Hba Quyin d cung
+0.201	0.302	0.572	vi thien di cia cung phu miu, cha co the vi ban ron cong vifc ma
+0.201	0.282	0.572	thuong khong o & nha, din din tinh trang co sur ngin cach voi
+0.201	0.260	0.086	menh tao.
+0.260	0.215	0.517	Ti Vi Dau s6 phat xuit tir doi T6ng, co lien quan vdi Thiet
+0.201	0.193	0.572	Ban Thian St, cho nen trong ten goi co char "s8"， no khong chi lusn ve
+0.197	0.172	0.576	cac sao, cung vi tir hoa ma thoi, trong d6 con lien quan den li luan ve
+0.201	0.150	0.569	“sa" o tang cao. Nghy nay thuong ngubi ta chi lay y tuong cia cac
+0.197	0.105	0.156	KHAM THIEN BI NGHI
+0.732	0.098	0.030	159

@@ -1,0 +1,60 @@
+0.138	0.937	0.717	ahumg cing chi ve 10 nam pha tan, that bai. Tuy nhien, theo Vuong
+0.138	0.916	0.717	Dinh Chi, trong xa hoi hien dai, cach cuc nay co the giai thich theo
+0.137	0.893	0.134	hurong khac.
+0.137	0.855	0.077	THIEN DI
+0.287	0.852	0.107	T TATACH
+0.448	0.853	0.127	NGO TAI BACH
+0.630	0.853	0.039	min
+0.676	0.853	0.057	TUNG
+0.795	0.853	0.051	THAN
+0.320	0.840	0.097	ThlEn Ce mitu
+0.497	0.841	0.074	Ti vimidu
+0.497	0.827	0.103	Pha Quln mitw
+0.143	0.786	0.076	GIAO HGU
+0.259	0.784	0.049	THIN
+0.310	0.782	0.335	Vidu 2: Cach cue "Sal cing Liem Trinh""
+0.676	0.783	0.072	PHU THE
+0.809	0.784	0.039	DAU
+0.144	0.773	0.113	Thai Durog wuoms
+0.678	0.773	0.101	Thleo Pai himh
+0.137	0.717	0.091	SU NGHIEP
+0.269	0.717	0.041	MAO
+0.678	0.717	0.088	HUYNH DE
+0.793	0.715	0.052	TUAT
+0.139	0.703	0.091	VG Khic ham
+0.678	0.704	0.103	Thdi Am vrong
+0.140	0.693	0.088	Thlt Sat ham
+0.140	0.647	0.097	DIEN TRACH
+0.275	0.647	0.035	DAN
+0.318	0.648	0.082	PHUC DUC
+0.452	0.648	0.035	sUU
+0.499	0.646	0.070	PHV MAL
+0.649	0.647	0.076	TIMENH
+0.815	0.647	0.031	HO！
+0.140	0.635	0.111	Thitn Ddng nhin
+0.320	0.635	0.119	Thitn Tudmg midu
+0.499	0.634	0.094	Cy M6n womg
+0.676	0.634	0.107	Llm Trinh hdm
+0.142	0.624	0.117	Thiln Lueng mifu
+0.680	0.622	0.103	Tham Lang hdm
+0.793	0.613	0.010	•
+0.456	0.573	0.074	H. 135
+0.211	0.531	0.639	Vuong Dinh Chi da timng luan menh cho mot ngudi trong gidi
+0.133	0.509	0.715	lam an kinh te thupc cach auc nay. Ong an minh d cung Ti Bip
+0.133	0.488	0.719	"Liem Trinh, Tham Lang"，den ngoai 40 tu6i, dai han gip "Vi Khic，
+0.135	0.463	0.306	That Sar"，dot nhien giau len.
+0.211	0.442	0.637	Nguyen nhan la vi "Liem Trinh, Tham Lang" cing c6 tinh
+0.136	0.421	0.715	chat dau co; con "Vi Khdic, That Sat" lai chi vE qua quyet, gep ca
+0.135	0.396	0.429	duyen lap tirc giau len mot cach dot ngot.
+0.211	0.375	0.637	Cach cuc bien hba rat nhieu, ngudi moi nghien ciru Dau S6
+0.133	0.352	0.540	rat kh6 nam vimg, nen khi luan doan phai cain than.
+0.207	0.307	0.242	- Cu phing ti sat cach
+0.211	0.287	0.637	Cach cuc "Cu phing tir sat" tirc la Cu Mon lac ham thi cung
+0.136	0.265	0.713	than; ti sat Hba Tinh, Linh Tinh, Kinh Duong, Da La thi cung menh
+0.131	0.241	0.277	（Xem hinh 136）.Ca ca noi：
+0.213	0.219	0.171	巨门落陷在身宮，
+0.211	0.198	0.172	四煞偏于命里逢，
+0.211	0.175	0.173	若是吉星无散解，
+0.211	0.153	0.175	必遭流配远方中。
+0.135	0.112	0.231	KHAM THIEN GIAM BI CAP
+0.795	0.110	0.041	灬I

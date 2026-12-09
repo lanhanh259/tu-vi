@@ -1,0 +1,33 @@
+0.216	0.907	0.546	7.4. QUAN HE CUA TU HOA INAM SINHII VOI CAC CUNG
+0.275	0.863	0.502	7.4.1. Ti hoa Jnim sinhl nhip cung mfnh hoac cung luc thin
+0.271	0.823	0.517	Hoa Loc: Khong co chuyen gi la khong bin toi, noi khoe, ma toin
+0.216	0.803	0.164	la chuyen kitim titn.
+0.271	0.778	0.468	H6a Quyin: Ua tranh luan voi ngubi khhc, thich ra mit.
+0.271	0.757	0.517	H6a Khoa: Noi khbe, thude ve vin, noi toi noi lui deu la cong
+0.216	0.733	0.546	danh su nghiep: sg mem khong so cimg. phan biet thi phi ro rang.
+0.268	0.712	0.520	Hoa Ki: Khong thich noi nhieu, ndi nang cham chap. sip ing.
+0.216	0.692	0.572	di co hien turong tro mit, thich nghe Joi ninh hot, tinh hip tfp, nong
+0.216	0.668	0.041	nay.
+0.271	0.645	0.520	Lic Quyin: Noi khoe, loi noi co stre thuyet phuc, lic co titn
+0.216	0.623	0.572	cang ua ra mat. l6 diken, hoi chudng hur vinb, quan he giaio du voi
+0.216	0.600	0.186	ngubi o ting lop cao.
+0.275	0.578	0.509	Loc Khoa: Khong c chuyin gi la khong ban tdi, vin vo deu
+0.219	0.558	0.565	co, biet noi dia. Khi noi chuyen tir ton, nha ra ting chit, lim vifc dhy
+0.216	0.535	0.245	dua kdo dai, tinh khinh man.
+0.268	0.512	0.520	Loc Ki: Tinh khi bst dinh, lic xiflu lc tt, chuyfn gun roll
+0.212	0.488	0.546	khong de bung cang thusc miu.ngurtl c6 tinh hifp tip, nong nay.
+0.275	0.468	0.517	Quyin Khoa: Ua tranh Jujn, tinb ki le. lic co li cding khueh
+0.216	0.443	0.164	nguoi ta tim phuc.
+0.271	0.423	0.520	Quyin Ki: D& tro mst. noi co li nhung bieu dat khong ro
+0.216	0.398	0.572	ring: ngang nguoc, khong chinh truc, ua tranh gianh voi nguoi，
+0.216	0.377	0.572	khong chiu thua, khong chiu phoc. do vit di ua thich thi nhat dinh
+0.216	0.355	0.394	phal co cho bang durgc, tinh hip tiip, nong nty.
+0.268	0.332	0.520	Khoa Ki: Co li moi ndi chauyen, thufc miu ngudi thic yin
+0.216	0.310	0.249	tinh so mim kiong so cing：
+0.216	0.263	0.572	Hsi cu Z.d.2. Mginh chch cia r boa （nim sinbl Gr cung tam hop
+0.275	0.210	0.509	Loc Quyien: La nguoi lam in, xem trong vifc kiem tien, thien
+0.219	0.188	0.565	ning phurong difn vit chat, muon kitim nhftu tien nen phai chi y）
+0.219	0.163	0.543	biy ra san choi, khong co himg thi noi nhimg chuyin ve tinh thian
+0.279	0.145	0.502	Loc Khoa: La ngubi ding tri thire de kieim tien, luan ve menl
+0.216	0.100	0.156	KHAM THIES BE NGI
+0.751	0.092	0.033	S97

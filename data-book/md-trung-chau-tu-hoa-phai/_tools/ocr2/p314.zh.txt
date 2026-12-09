@@ -1,0 +1,36 @@
+0.349	0.918	0.344	• Nha Thitn Co va Phs Quin huin o hai cung vi luc hop trong
+0.308	0.899	0.372	tinh ban, cho nin Thien Co vi Phi Quin se co anh hubng IEn nhau，
+0.349	0.854	0.346	Tren la thio luin phamn vi -che sao anih huing Lin nhau'， ve
+0.308	0.833	0.385	cac mai quan he anh huing lin nhau giira che sao, thuing duoe cac
+0.305	0.811	0.241	nha Diu S6 Ti Hoa phai quy nap nihur sau：
+0.346	0.791	0.146	• Moi quan he ding aung
+0.346	0.769	0.233	• Mbi quan he giia bin cung va doi cung
+0.346	0.747	0.272	• Moi quan he gita bin phuong vi tam phuong
+0.344	0.722	0.351	•MGi guan he gtie hai cuns w）"LwaCs, nhu Thai Duong ®
+0.305	0.704	0.231	cung mfnh, Liem Trinh &t o cung sit idh
+0.346	0.680	0.346	- Moi quan he cung vi es.hor, nhu Thien Co va Fha Quan it
+0.308	0.660	0.205	se co moi quan he luc hop o tinbh bin
+0.346	0.638	0.346	• Mdi quan he gidp cung nhu Thitn Tuong co Thien Luong
+0.308	0.616	0.123	va Cu Mon glap cung
+0.349	0.572	0.318	（5） Phan biet ham nghis cua ckc sao co tinh chit tuong tu
+0.346	0.552	0.346	Dei loai nhu buAn vi guy rhin, huln vE thi vin. luin vE guan
+0.308	0.530	0.385	I6c, v.v.. dfu co the quy nap cic sao tuong quan, ri cin thjn phan
+0.305	0.507	0.387	bift cho khic nhau gita ching Nhu noi toi cke sao chd vE quan I6c.
+0.305	0.487	0.387	thi Tir Vi, Thai Duong, Liem Trinh deu chi vE quan ic; nhung Tir Vi
+0.305	0.463	0.387	thiin vE nang luc Linh doos Thai Duong thitn vE trang thai ding md
+0.308	0.443	0.385	ring ra mol ngudt; Liem Trinh thuin vf trang thii tinh, chi vE trinh
+0.305	0.421	0.174	tyr hanh chinh trong su nghitp.
+0.346	0.399	0.344	Trong tinh dieu co "sao dor giong nhu song thai, turc la co
+0.305	0.379	0.385	tinh chst gibng nhau mi cing o6 tinh chat khic nhau, cfn phli phain
+0.305	0.357	0.118	biet mbt cich tinh tei
+0.346	0.333	0.346	Nhu Ta Phu va Hin Bit deu la sao quy nhan, nhung Ta Phu
+0.305	0.313	0.387	hanh thitn Vinh, thuic durong hifn （16 ra）， con Hinu Bit thi hanh che
+0.305	0.290	0.179	Vinh, thuoc im them （tem tang）：
+0.346	0.271	0.344	Nhu Vin Xuong via Vin Khie deu lh sao chi vE khca ci.
+0.305	0.247	0.387	cong danh, van hoc, nhung Van Xuong thien ve ditn chuong hoc
+0.305	0.227	0.387	thuit （chinh thding）， cin Vin Khic thi thitn ve tai nighe, nghe thust
+0.305	0.204	0.118	（khing chinh thoing）.
+0.346	0.182	0.346	Nhu Van Xuong va Vin Khic cing deu la sao chi ve tinh
+0.305	0.160	0.385	cim, nhumg Van Xuong kimn Tan kim, kiem "sat khi"， xix li tinh cim
+0.305	0.114	0.023	374
+0.492	0.120	0.197	TRLNG CHAU TO WI BAUSO-TTHOA PHAI

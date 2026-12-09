@@ -1,0 +1,33 @@
+0.308	0.918	0.387	dirc, khong chi ve tho, ma de bi thuong bat ngo, mbc benh kha
+0.305	0.896	0.069	phitn phdic，
+0.349	0.872	0.344	Tham Lang Hoa Quyen nhap cung tur nur xung cung dier
+0.308	0.852	0.387	trach, la y tuong: giira minh tao woi con chi y kitn khong hop nhau，
+0.308	0.830	0.179	de co sur ngin cich giia hai dot
+0.308	0.766	0.031	kem.
+0.344	0.744	0.351	Tham Lang H6a Ki nhip cung tai bach, de vi dbo hoa mh xdy
+0.305	0.722	0.144	ra tranh chip vE tien bec
+0.346	0.699	0.349	Tham Lang Hoe Ki nhip cung difn troch, l g tuong: cufe doi
+0.305	0.678	0.146	hay tranh gianh dho hoa.
+0.346	0.657	0.349	Tham Lang Hoa Kinhip cung phu mlu hay cung tit ach, la y
+0.305	0.633	0.110	tuong: benih nan y-
+0.346	0.614	0.349	Tuong 6 ngwbt: gibo su, lim（vife trong Linh vue nghe thuat
+0.305	0.593	0.326	bitu dien, ngubi di thm huong luong trong nginh giti ti
+0.344	0.569	0.318	Tung o sy vife: duc vong. Iing tham, co bac, rugu che.
+0.346	0.549	0.279	Tuong 6 vit: nghe phim, nhac khil, ruou, cay 10m.
+0.346	0.527	0.349	Tuong o dit: qudn ruypu, noi day khi cong, mitiu, cng ti
+0.305	0.505	0.080	chimg khodn，
+0.346	0.481	0.349	Tuong o benh: gan （tang can）， mjt （dam）， tang than, bin
+0.308	0.463	0.033	chin.
+0.346	0.439	0.087	Miu sdc: xanh，
+0.349	0.396	0.092	5.1.10.Cg Mon
+0.349	0.354	0.346	Ngi hanh Quy thiy, thufe im, la sao cia Bhc Diu, lh thin cai
+0.305	0.332	0.390	quin miing luot, hoa khi lam -sm"（che pha）， Ih g tuong: thi phi, con
+0.305	0.310	0.326	goi la "Cach Glsc Sar隔角热，lay nngng: d6 ki vanghi ki.
+0.346	0.288	0.349	Cu Min chi ve ngim lo Su, la tugng tnung cho tranh lufn thi
+0.305	0.266	0.228	phi, co tinh noi Lam nham khing nging.
+0.349	0.244	0.346	Cu Min nhip cung minh, la g tuyng: cufe doi de chufe thi
+0.305	0.222	0.390	sinh phi, it hop voi luc thin, gioi doi tra, cong vifc trdi sut khong Gn
+0.308	0.200	0.300	dinh, hoc ring ma it tinh, lso tim nhifu, thanh tinhit
+0.349	0.178	0.346	Cu Min la mot sao c6 dfs, chi co Lic Ton moi giai duoe tinh
+0.308	0.158	0.387	chait nay cia no, dai van hoic Iunu nien dEin cung han Cur Mon toa
+0.495	0.113	0.200	TRLNG CHAL TO VI BAL SO - TOTMOA PHLD

@@ -1,0 +1,36 @@
+0.216	0.920	0.572	tham tram, khong 16 ra ngoai, cho nen nhin bieu hien be ngoii cat
+0.212	0.897	0.364	kho doan ra nguoi nay co tai nang den diu.
+0.271	0.877	0.517	Tir nhimg ditu di thuat o tren, khong kho phat hien nhan
+0.216	0.855	0.569	sinh Ia menh van vin cd, nhung duoi tac dong cia minh vin vin co，
+0.216	0.833	0.572	cudc sbng hay li tuong se sinh ra "phin ding" de dap lai tac dong cua
+0.216	0.812	0.572	menh vin. Vi viy dong thai tpr hoa co the xem Ia "no Iuc hau thien"
+0.216	0.788	0.572	hoae co ltic la "khic quanh dang tife" trong cujc doi. Co nguoi dudi
+0.216	0.768	0.576	su tan pha cia "cuing phong bao tip" cudc doi, di co di su cimg
+0.219	0.745	0.565	coi, bien bi de manh me ding Ien; nhung cing c nhieu nguoi khong
+0.219	0.723	0.528	chiu noi thir thich ma mat het tinh thian, mst het g chi phan daiul
+0.275	0.680	0.227	（4） Cung mngnh ty Hoa Ki：
+0.283	0.657	0.498	Nguti cung menh tu H6a Ki. "ea chef phong ve" khong duou
+0.223	0.635	0.558	nanh Ifm, khong tin vsn tot se din voi minh, phim chuyin gi cing
+0.216	0.613	0.572	om gitr thai do "ngimg tranh chaip di ngubi khac dugc yen Gn". vi
+0.216	0.592	0.572	viy ma chiu dung su bat cong. hi sinh quyitn loi cia bin thin; da
+0.216	0.570	0.572	nghi, kho tin tuong al; khong thich can du vho chuyen cia nguoi
+0.219	0.547	0.569	khdc, cho nen cOng khong chi dong gino du voil al; tuy ban be khong
+0.216	0.525	0.572	nhfeu, nhung Ioi c6 ban be tim gino: vi sg hoa din vdi minh, cho nen
+0.216	0.502	0.572	ngudi nhur viy se khong hai nguei khdc hoac chitm Ipi the cia nguei
+0.216	0.480	0.572	khac; co khi tin tuong rang nguei tot se co qui bdo t0t, nhumg ho
+0.219	0.458	0.569	khong thich mdc no in tinh cda ai, cho nen trong tinh trang khong co
+0.216	0.437	0.572	ap luc, ho se la ngubi hay lam viee thien: lic gip ap luc hay tric tro
+0.216	0.415	0.569	trong dai, de vi sg ma rit lui, cho nen thuing chi co "nhier huyat"
+0.219	0.393	0.569	khodng 5 phit. Nguii nhu vay quan he gino te vin kha tot, nhung
+0.216	0.372	0.572	Iic o trong trong hop phat lua chon dimg ben niao, ho co the se
+0.216	0.350	0.089	ving mat.
+0.275	0.328	0.513	Lic cung menh tur Hoa Ki se xung chieu doi cung, cho nen
+0.216	0.307	0.572	vin o bin ngoai, xuat ngoai deu khong tGt; tu Hoa Ki c6 ham y hi
+0.216	0.283	0.572	sinh moi thir de bio ve bin than, cho nen ngubi nhur viy se khong
+0.216	0.262	0.572	chu dong tranh thi co hoi, ngay ca lic co hpi din, luic diu thuing se
+0.216	0.238	0.572	hoai nghi hoac khong chip nhan, cho nin minh tao la nguoi khing
+0.216	0.218	0.572	gioi nim bit co hoi. Nguii c minh cich niy, tst nhat la trong cung
+0.216	0.198	0.572	menh ren co t6 hop sao khic naing Ien, ntu khong se thaly cuoc doi
+0.216	0.177	0.063	kho sa！
+0.275	0.153	0.513	Ngubi c6 Hoa Ki Inim sinh］ 6 cung minh, mit doi co nhieu
+0.487	0.110	0.301	TRLNG CHIALTIVI DAE SO.TE HOA PILan

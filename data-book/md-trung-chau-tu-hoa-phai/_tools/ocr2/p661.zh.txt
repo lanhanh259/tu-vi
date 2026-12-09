@@ -1,0 +1,33 @@
+0.310	0.919	0.385	ban hi vong "nguii ajychuyin nhat trong tinh cim, trong long
+0.310	0.897	0.385	“ngwbi aiy chi c6 mjt minh ban, c6 tha cho ban tst ca ma khong hiai
+0.313	0.875	0.379	hin Neu trong cung tai bach holc cung minh cia "nguoi aycol
+0.310	0.855	0.382	That Sat, ban se rat de cam nhjn dupe tinh xung kich va si tinh cia
+0.310	0.832	0.382	“nguoi ay,la "mot nira kis trong ii tuorg cua ban. Neu cung quan
+0.310	0.811	0.382	Ioc cia “nguod ay o6 Thit Sit, co the sau mjt thbi gian quen biel
+0.310	0.790	0.197	ban mdi phat hifn einh chat cia ho.
+0.351	0.746	0.344	NEu cung phu the cia ban co Tham Lang: cung menh, cung
+0.310	0.724	0.308	tai bach, cung quan Ioc cia "nguoi ay"co Tham Lang：
+0.349	0.704	0.344	DSi tuong mh ben dinh gih cao lh ngwoi hifu biet nhifu, da
+0.310	0.682	0.382	tii da nghf, co nhufu difu kifn de thinh cing, chuytn gi cing Jm
+0.310	0.658	0.385	duoc; ho blet sng ble hubng thu, lh cao tha tinh truong mieng
+0.310	0.638	0.382	mSen Lanh Iot, blet ndi chuyin yeu duong, ludn ludn biet kht nbo not
+0.310	0.618	0.385	chuyin gi, co.the Lam cho ban tinh dfu cholng mdt how; nhung
+0.310	0.594	0.382	“nguii aykhdng chi la mfe cong nie In chot, md tll lgi, vesu
+0.308	0.572	0.385	nghitp, ngurti Eiy rat co bin Lanh, co thE vin dung chc yfu t6bat. ngb.
+0.308	0.552	0.385	hofic hao tdin t6i thifu mh thu boi nhain s0i da. NEu cung tai bach
+0.308	0.530	0.385	hofe cung mfnh cia “ngubi Ey co Tham Lang, c6 thf quen biet
+0.308	0.507	0.385	khong Liu ban ds cdm nhdn duoc stke quytn ri kinh nguoi cia ho
+0.308	0.487	0.385	Neu Tham Lang o cung quan Ie cia "ngubi iy.c the sau khi quen
+0.308	0.463	0.274	biet nhau Ifu ban moi phat hien tinh chat cia ho.
+0.349	0.421	0.344	NEu cung phu the cia ban c6 Vi Khic cung minh, cung tii
+0.308	0.397	0.303	bach, hay cung quan loe cia "ngudi iy o6 Va Khic
+0.349	0.375	0.344	DGi tuong ma ban dinh gih cao li ngubi rit co dso dikc, rat co
+0.308	0.355	0.385	nguyin tic, chuyin gi cing co trit tur kip lang, kh6 thba hitp. C6 lel
+0.308	0.333	0.385	mft s6 nguoi se nghi ring day vin la miu ngubi ngoan c5, thitu
+0.308	0.311	0.385	quyEn bith, hoc ma khong tieu hoa; nihumg ban se cho ring ch tirh
+0.308	0.290	0.385	busng binh o5 chsp la da thuong, Vi lsi, trong cubr sing hon rhan，
+0.308	0.268	0.385	cong vife luon luon dups dit o vi tri trude ban, NEu cung tai bach
+0.308	0.247	0.385	hofc cung menh aia "ngubi Ey' co Vi Khic, ban se rat d& cam nhin
+0.308	0.226	0.385	duoc tinih nghitm tic cia ho. NEu o cung quan ls cia "ngwbi ajy co
+0.308	0.204	0.385	Vi Khic, c6 the sau khi guen bitt moe thoi gian ban mfi phit hifn
+0.308	0.184	0.115	ho won nhu the nao.

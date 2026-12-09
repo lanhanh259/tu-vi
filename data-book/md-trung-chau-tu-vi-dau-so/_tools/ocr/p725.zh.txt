@@ -1,0 +1,36 @@
+0.131	0.934	0.726	cung menh dai han. Cho nen bi dia vi loi loc lam mo mat ma dan toi
+0.131	0.915	0.312	co nhing quyet dinh sai lam.
+0.209	0.888	0.646	Nghien ciru cung Phic dirc cua Uong Tinh Ve. Thien Phi toa
+0.131	0.866	0.724	thu, chi gap mol sat dieu Kinh Duong, hoi Thien Tuong la "quyEn
+0.131	0.843	0.724	aim" giap cung, tinh chal rat tot, hon nura con hoi Van Xuong, Van
+0.133	0.821	0.724	Khic, chi ve co van tai, thong minh, nhumg co nhimg khiem khuyet
+0.131	0.802	0.308	dang tiec nhu vay la do dau？
+0.207	0.776	0.650	Theo phurong phap luan doan cua phai Trung Chau, thi biet
+0.131	0.753	0.726	do muon hei nhom sao Tur Vi va Tham Lang Hoa Ki. Vi vay Thien
+0.131	0.731	0.726	Khoi, Thien Viet tuy dong thoi hoi chieu cung phic dirc, nhumg cing
+0.129	0.708	0.728	co sat difu Linh Tinh, va lai Tham Lang Hoa Ki nen cang lam tang
+0.129	0.686	0.571	sic thai truy cau vat duc noi con nguoi Uong Tinh Ve.
+0.205	0.663	0.651	Dieu ki la la, nhom tinh he "Tir Vi, Tham Lang" Hba Ki co
+0.131	0.639	0.727	Linh Tinh, la muon sao nhap cung phu the sau do turong hoi voi
+0.129	0.618	0.727	cung phic dirc. Vo cua Uong Tinh Ve la Tran Bich Quan coi tien nhu
+0.129	0.594	0.727	mang song, va lai ca doi kem che chong, tu tuomng cia Uong Tinh Ve
+0.129	0.571	0.226	bi ba gay anh huomg.
+0.205	0.548	0.651	Luan doan Dau So co Iic cam thay thi vi vo cung, cung phic
+0.129	0.526	0.727	durc cia Uong Tinh Ve la mot vi du. Neu cung phic dic von khong
+0.129	0.503	0.727	co nhimg khiem khuyet dang tiec, tuy cung phic duccua dai van
+0.131	0.482	0.725	Mau Ngo co nguy co la Thien Co Hoa Kiva gap sat Hao, cing chang
+0.129	0.457	0.725	the vi vay ma thay doi y niem khong gitr minh trong sach, thi dau
+0.129	0.434	0.637	den noi roi vao bin nho, khong the ciru van. （Xem hinh 300）
+0.205	0.392	0.068	OngJ
+0.205	0.369	0.650	Cung phic dirc cia menh ban nay, mugn Thien Luong va
+0.131	0.347	0.730	Thien Hinh de an sao, con hoi hop vti Cu Mon Hoa Ki, trd thanh td
+0.127	0.325	0.732	hop sao manh me, tinh chat co chap, hon nira co tha vi vay ma chuaic
+0.131	0.299	0.187	thi phi kien tung.
+0.207	0.279	0.650	Do cung phic dirc von da hien khuyet diem, nen trong dai
+0.131	0.257	0.726	Van Giap Thin tir 32-41 tuoi, Tir Vi tpa thi cung phic dirc 6 Ngo, co
+0.131	0.234	0.726	Loc T6n dong d6, sao hoi hop hau nhu khong Bip bat lgi gi. Nhumng
+0.131	0.211	0.726	cung Phu the da mai phuc mot t6 hop sao rat xau, la luong tring
+0.131	0.188	0.726	"Hinh Ki giap an" hoi chieu cung phic dirc cia van nay. Day la
+0.133	0.164	0.582	phurong phap luan doan doc dao cia phai Trung Chau.
+0.476	0.100	0.382	TRUNG CHAUTU VI BAU SO-TAM HOP PHAI
+0.133	0.088	0.037	730

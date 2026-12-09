@@ -1,0 +1,36 @@
+0.135	0.933	0.717	cho nen thong thurong, That Sat doc toa d cung Ti khong bang doo
+0.136	0.911	0.168	toa d cung Ngo.
+0.211	0.891	0.643	Co dieu That Sat o cung Ti hay cung Ngo van thuoc cach cuc
+0.136	0.868	0.717	tot, chu vE duoc nguai de bat, va duoc ban be tro giup. Neu co Ta
+0.135	0.846	0.719	Phu, Hiru Bat, Van Xuong, Van Khiic hoi chieu, lai duac Vi Khic
+0.136	0.824	0.719	Hoa Loc hoac Hoa QuyEn d doi cung turong chieu, chi ve nen theo
+0.135	0.801	0.717	vo nghiep, hoac lam chi quan ve tai chinh kinh te, co nhan gpi la
+0.133	0.779	0.719	"'van vo toan tai". Nhung neu co tir sat cing chieu, lai kiem Thien
+0.133	0.757	0.719	Hinh, Am Sat, Thien Khoic, Thien Hu hoi chieu, thi chi ve chet o sa
+0.133	0.733	0.080	truong
+0.209	0.712	0.643	Neu khong gip sao cat, cing chi vE co muru lugc, nen theo
+0.133	0.689	0.721	nganh cong thurong nghiep, tuy cuoc doi kho tranh mot lan gip song
+0.133	0.666	0.382	gid, nhumg nhat dinh se lai dimg len.
+0.207	0.645	0.645	Neu That Sat d cung Ti hoac Ngo ma gip Kinh Duong, Thien
+0.133	0.623	0.719	Hinh, thi co the lam bac si ngoai khoa, san khoa hoic nha si. Cip Vi
+0.133	0.602	0.501	Khic Hoa Lochay Hba Quyen, at thanh danh y.
+0.205	0.557	0.266	• 'That Sat, Liem Trinh”
+0.205	0.533	0.647	"That Sat, Liem Trinh" d6ng do d hai cung Siru hoac Mui, xin
+0.133	0.511	0.429	tham khao d muc "Liem Trinh, That Sat".
+0.203	0.467	0.474	- That Sat doc tpa d hai cung Dan hoac Than
+0.207	0.444	0.647	That Sat doc toa d hai cung Dain hoic Than, doi cung la "Tir
+0.133	0.422	0.719	Vi, Thien Phi. Luc That Sat d cung Dan, goi la "That Sat nguong
+0.133	0.399	0.719	dau"： neu d cung Than, la "That Sat trieu dau". So sanh hai truong
+0.133	0.376	0.513	hgp thi That Sat d cung Than tot hon d cung Dan.
+0.205	0.355	0.647	"Trieu dau" va "'nguong dau" deu la cach cuc tot, chi vE co
+0.133	0.331	0.719	nang luc quan li rat tot, co the dam trach cong vifc mot minh. Cho
+0.133	0.309	0.719	nen bat kE phat trien d nghe nghiep nao cing deu la nhan vien chi
+0.133	0.286	0.719	quan. Nhat la khi cung menh hoac cung thien di gap Loc Ton dong
+0.133	0.265	0.721	do. cang chi ve khong lo thieu thon tien bac. Co dieu, neu gip sat
+0.133	0.242	0.721	tinh dong do hoic hpi hgp, thi chii ve duong doi nhieu gap genh，
+0.133	0.220	0.719	trac tro. Di the nao, mot khi That Sat dong cung menh thi cuoc doi
+0.136	0.199	0.717	at se co mot lan gip song gi6 rat lon; nhe Lim thi cing chi vE su
+0.133	0.176	0.719	nghiep phat trien dinh don, tam tinh saiu kh6, chi can co hanh dong
+0.136	0.153	0.717	thiet thuc thi cuoi cing cing co the vugt qua khd khan, vi vay, di
+0.136	0.108	0.037	240
+0.468	0.110	0.384	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI

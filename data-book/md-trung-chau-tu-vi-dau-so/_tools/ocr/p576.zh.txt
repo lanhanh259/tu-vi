@@ -1,0 +1,38 @@
+0.140	0.914	0.080	CAAO HCL
+0.275	0.853	0.051	TAN
+0.323	0.857	0.218	Le nitn Netmn TT（1972）
+0.700	0.863	0.051	T-
+0.427	0.812	0.164	Mfeh bee Lerw aile
+0.142	0.782	0.097	OIEN TRACH
+0.275	0.785	0.039	MAO
+0.142	0.757	0.111	Thae Loag hr
+0.140	0.714	0.084	rnicslic
+0.281	0.716	0.041	DAN
+0.322	0.718	0.086	PaMAN！
+0.817	0.717	0.037	•
+0.142	0.701	0.103	Tiata Ce wy
+0.331	0.707	0.101	Tsa Pih il.
+0.524	0.708	0.101	ne Bwwegb
+0.524	0.696	0.150	Chad Deeed Le Deme
+0.517	0.672	0.060	TalK
+0.474	0.643	0.080	H.217
+0.213	0.596	0.146	-Did nghia：
+0.218	0.574	0.643	That Sat, Kinh Durong, Linb Tinh, lunu rben Bach Hd, dee
+0.138	0.552	0.444	（ai hoa "hinh khic.（Xem hinh 216,217）
+0.213	0.528	0.124	-Chi gidi：
+0.216	0.505	0.639	Nguyen cuc That Sat, co Kinh Durong, Lirh Tinh cimgbm
+0.136	0.481	0.719	dEn. Lou nitn co Bach H8, dhui ve phem phap, kitn tng i
+0.136	0.459	0.441	khong den nbi bi "hinh bhhc chet chdc.
+0.213	0.415	0.164	-Nguytn vln：
+0.218	0.391	0.296	七条流羊二官符，离多道配，
+0.218	0.366	0.536	That Sut Lunu Dueomng nhi puan phi, li hong teo phdi
+0.211	0.344	0.150	•Dich nghis：
+0.216	0.320	0.643	Thait Sat, Luru Duong, hai Quan Phi, chi vE bi di diy. de
+0.138	0.299	0.127	que huong.
+0.211	0.274	0.123	-Chi gii：
+0.216	0.250	0.639	That Sat va Quan Phi an menh, huru nieh dehn ben cong"
+0.138	0.226	0.715	BAp Iuru nitn Quan Fhis dong df. mnd con Btp Lnu Doorg lte
+0.135	0.203	0.670	nguyen cuc din cung han co Hba Tinh, Linh Tinh thi rat husre
+0.209	0.159	0.166	-Nguytn vin：
+0.213	0.134	0.276	七桑常盛，化叔质作韻样.
+0.137	0.092	0.242	mnn Tatte guw n CAF

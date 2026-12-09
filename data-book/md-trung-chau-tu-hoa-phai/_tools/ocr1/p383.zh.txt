@@ -1,0 +1,26 @@
+0.275	0.920	0.390	Cung tat ach phi H6a Loc nhap cung phu the：
+0.271	0.897	0.520	Se rat yeu thuong ngubi phoi ngilu, tinh cam vg chiong t6k
+0.212	0.875	0.145	dep. hanh phic.
+0.260	0.853	0.502	Sau ket hon de phat phi, su nghiep lam an kitm dugc tien.
+0.271	0.808	0.375	Cung tit ich phi Hoa Loc nhip cung tir ntr
+0.271	0.720	0.323	Ra ngoai giao te thi tac nhitu, vui ve.
+0.271	0.675	0.394	Cung tit ich phi Hoa Loc nhap cung tai bach：
+0.271	0.653	0.520	Co the nhi duoc truong boil, cip tren tro luc ma kitim tien
+0.279	0.588	0.506	Dua vio bin than di kitim tfen, nam minh co the kitim tier
+0.219	0.522	0.160	gidp vin menh too）
+0.268	0.498	0.249	Menh tao thich huomg thy.
+0.271	0.450	0.227	Cung tst ach tu Hoa Loc：
+0.271	0.430	0.517	Tinh khi tot, tu duing tot, co d6 luong, khong hay so do tinh
+0.212	0.407	0.238	toin. lac quan, di phat phi.
+0.271	0.385	0.513	Co the suy nhugc, the chait hur nhuoc, he tieu hoa khong duos
+0.216	0.363	0.405	tot, an uoing thicu tiet che, co the de bi benh dau.
+0.268	0.342	0.520	Quan he tot dep voi ctp tren, truing boil: co bie ngohi tot dep，
+0.212	0.318	0.580	nhung ben trong thitu khi chat, khong ben. （Xin xem them muc lien
+0.212	0.295	0.197	quan trong churong 6）
+0.275	0.252	0.394	Cung tit ach phi Hoa Lic nhip cung thien di：
+0.275	0.230	0.513	Ra ngoai thuin loi, rit co duyin voi nguii chung quanh，
+0.212	0.208	0.305	thich vien du vui choi cing ban be.
+0.271	0.185	0.268	Tinh cam vg chiong hanh phiac.
+0.275	0.165	0.416	Su nghiep hay cong vife deu phat tritn thuan loi.
+0.216	0.115	0.033	384
+0.491	0.118	0.301	TRUNG CHAU TO VI BAUSO-TE HOA PHAI

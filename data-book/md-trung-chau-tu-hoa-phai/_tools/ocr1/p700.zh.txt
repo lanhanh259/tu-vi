@@ -1,0 +1,36 @@
+0.227	0.920	0.572	khoing thoi gian xiy ra su vifc; nhin ban la tmg s6. Cho nen
+0.227	0.897	0.572	phuong phap vin dung phi tinh tir hoa co thuyat "thien nhin hop
+0.227	0.875	0.572	nhat, ding dia ban lam trung gian"； tie dei vin phai thong qua
+0.227	0.852	0.572	nguyen cuc de lay tuong, ma img s6' d huru nien; hunu nien phai quy ve
+0.223	0.828	0.576	nguyen cuc, lay dai van de phan biet su viec tmng nghiem, Cang nhu
+0.223	0.808	0.576	viy, luru nguyet phai quy ve dai van, lay Juru nien de phan bift su
+0.227	0.787	0.149	vicc img nghifm.
+0.283	0.765	0.517	Mai mot cung deu chia Lam ba cap, mot cap quin mot cap.
+0.227	0.742	0.572	Phi cung hda tuong cia nguyin cuc thuoc ve tupng cach cuc phai
+0.227	0.720	0.572	doi din hanh han dai vin va luru nifn dan phat moi co cat hung: dei
+0.223	0.697	0.572	vin cing vay. phai doi diin hinh han Juru nien va hnu ngayet din
+0.227	0.677	0.572	phat mnoi dmg cat hung. Tiy theo goc do duroc hoi la gi nhu Hoi ve
+0.227	0.653	0.572	cach cuc cia ngvoi phoi ngau? Hoi ve tinh cim vo ching trong dei
+0.223	0.632	0.576	vin nao d6? Hbi ve tinh cam ve chiong trong Junu nien niy? Tiy theo
+0.223	0.610	0.480	clu hoi mi ding cap nio lam chufin trong vifc luin dofn，
+0.286	0.565	0.509	Co quan ditm cho ring, ngwgyin cuc, dai on oh luns nifn, mdt bol
+0.223	0.542	0.572	phan deu co tac duns rieng cia nd, ce ngwyen ldc he khong phan bife Jom
+0.223	0.520	0.572	nho hay mamh yii. Ket cdi cua ngiyen cuc Ie hurgng cue t6 hop sao, thupc
+0.223	0.500	0.576	tien thien, caing chinh Ia sue srue hay Hift cia ket ofi chinh thd dai oin oa
+0.223	0.477	0.576	Iune nien aiu la hinh hen thudc plam or thoi gian hau thien, vi ofy ci II
+0.223	0.455	0.576	ludn, madh bviet hanh hor the mda, nen ding dei odn oud line nien, ma de
+0.223	0.432	0.572	nguyin cuc sang mft bin. Ve dpi the, lns nitn chi plne trach aoi ofi dei
+0.227	0.410	0.569	ufn, cho men nguyin cc tien thien co the thodi Jui. Lice nguyft chi pie
+0.223	0.387	0.572	tnich doi uoi Jucu nien, cho nen dei uan cin phti dimg sang mot bin. Boi wi
+0.227	0.363	0.569	nsusen cue di wi hicu nien, dei oan doi ofi hre nswgyft, koding ctch gu
+0.223	0.342	0.572	x, chdng giip dirpe gi. nahr khong, mpt khi ne hoe xuat hifn wti mhdm si
+0.216	0.318	0.569	Nhitht cho nguoi ta hoa wat, r0fi loer. Chi co mgt ngogi le diry nhat la, lik
+0.223	0.300	0.561	Tudn mnot see kifn trong aai, chn phai kifis xem co Hop cich hay khomg, n
+0.212	0.275	0.323	Vruny lai xem xet ket cfi clia ngugin cuc.
+0.286	0.253	0.509	Duong nhien, mot viin de mi ding ddn ba cung, quan nifm
+0.223	0.232	0.572	nay da pham sai Tam ngay tir dsu, vi ding Dflu S6 de luan doain, ve
+0.223	0.208	0.572	co bin tuy phai ding tam ban "thien, dia, nhan" de quan sft hoic
+0.223	0.188	0.572	vin dung. Tirc ding phoi hop menh ban nguyen cuc, dai van ban，
+0.223	0.167	0.572	Juu nien ban de luan doan cat hung hoa phic; nhung lic lusn doan，
+0.223	0.145	0.572	c6 thE chn cir vio tinh hu8ng thue tE di chon "ban" khac nhau ma
+0.758	0.093	0.030	701

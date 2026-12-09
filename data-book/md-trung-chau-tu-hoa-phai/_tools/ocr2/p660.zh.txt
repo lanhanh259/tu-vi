@@ -1,0 +1,33 @@
+0.308	0.916	0.385	bach cia "nguith iy, trong sinh hoat bint thuing co the toalt ra khnil
+0.308	0.897	0.385	vuong gih, hap din su chi y cua ban，； neu o cung quan loc, c6 the
+0.308	0.875	0.387	phal trai qua mot thoi gian quen biet moi phit hien nhing tinh cach
+0.305	0.857	0.138	tiem an cia "ngudi iiy.
+0.349	0.811	0.346	NEu cung phu the cia ban co Thai Duong cung menh, cung
+0.308	0.788	0.338	tii bach, hay cung quan Jfe cis "ngudt iy o Thai Duong
+0.349	0.766	0.346	VEtinh camn, nhimg nguol co tinh cor mno, lec quan, co tai not
+0.308	0.746	0.387	chuyen rit de thu hdt bon. Ho dic bift dinh gid cao tinh Ling man
+0.308	0.724	0.387	hon nhien， "nguoi ay co the vi li tuong mh bit chip tat ch xong t0t
+0.308	0.704	0.385	phia trudc, vi cim thaly ring nb luc co thf vuot qua moi kh6 khan，
+0.308	0.684	0.385	khong. so chong gai cin tro; tuy ho khing bift diu ding vi quan tim
+0.308	0.662	0.387	chim sde cing khong sao. Neu cung minh hole cung tai bach cia
+0.305	0.638	0.390	"ngubi ayco Thai Duong rit de dE lai cho ben &in tuong ho la ngubi
+0.305	0.618	0.390	hoat bit, cof mnd, hon nhien, nb luc, nhing tinh cich niy se thu hit
+0.308	0.594	0.387	su chi y cia ban NEu Thii Duong o cung quan Wc, co the phai trai
+0.305	0.572	0.390	qua mot thoi gian ban mndi phit hifn ra nhing tinh chat cia "nguti
+0.349	0.510	0.346	Neu cung phu the cia ban c6 Thii Am cung minh, cung tii
+0.308	0.487	0.305	bach, hay cung quan lfc cia "nguoi ay co Thai Am：
+0.349	0.463	0.346	Ban se dic bift dinh gis cao ngubl co tinh nhu hoa, quan tam
+0.308	0.441	0.387	chim soe, thong minh, gioi hifu g nguoi khkc, c6 khi chat vin nghe：
+0.308	0.419	0.387	“nguot ay phai thjt nhifu ni tinh, holc la nguit din ong diu ding
+0.315	0.397	0.367	nh tE, gioi biet y nguoi. Gis thet cung mfnh holc cung tai boch c）
+0.321	0.377	0.362	guoi ayc6 Thai Am, bgn se bi khd Sm nhu cia 'nguoi sy hip di
+0.305	0.355	0.387	rait nhanh, khong cich nao ching lai. Nhung nelu cung quan lfc cia
+0.308	0.335	0.385	“ngwoi ay" li Thai Am, noi khong chimg tring ho rat co nam tinh，
+0.308	0.311	0.385	mai sau khi quen bit Iau ngiy moi phit hitn nfi tam cia "ngubi iy"
+0.305	0.290	0.133	rit man cim, diu dang.
+0.349	0.247	0.344	Neu cung phu the cia ban co That Sit cung minh, cung tii
+0.308	0.227	0.297	bach, hay cung quan loc cia "ngubi iy oo ThatSit
+0.349	0.205	0.344	“Mot nira kia' trong If tuing cia ban li ngubi diy ca tinh
+0.308	0.184	0.382	manh, gan da, co the vi li tuing mna bat chap tal ca, bin than hay
+0.308	0.162	0.385	ngubi khic co bi thuong tich diy minh cing khong tiEc. Ngodi ra，
+0.495	0.120	0.197	TRLNG CHU TEV BAESO-TO HOA PHLLI

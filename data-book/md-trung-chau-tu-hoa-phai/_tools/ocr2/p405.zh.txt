@@ -1,0 +1,34 @@
+0.308	0.918	0.387	hien be ngoai cis ho thay co we ianih nhat, ling ie, nihumg nji tim lei
+0.308	0.896	0.385	khong phai Iinh dam, ha khkc, vo tinh, ma la ngubi ngay thang
+0.308	0.874	0.095	khong hifm dfc.
+0.349	0.854	0.346	Thing thuring chc nha nghitn aihu Diu S5 cho ring Vi Khis
+0.308	0.832	0.385	1a sao cuc ki nhip the, oo lien quan den tien te, guan canh, nhin vien
+0.308	0.810	0.387	chsip phap, ki nghe gia: thuc ra, Vi Khic lh nguii co gisic quan thir6
+0.308	0.790	0.385	nhay ben, cin co tinh chat "xust the" khi manh. Chc nha sin giso，
+0.308	0.768	0.387	nha thong linh, dong bing v.v- thuins thuing la ngubi co Va
+0.308	0.746	0.321	Khic dic toa cung menh, holc s5 hop Vi Khdic toa menh，
+0.346	0.724	0.349	Trong the gioi Tir Vi Dfu S5, sic manh cia VG Khdc chi kem
+0.308	0.704	0.385	Ti Vi Thien Pha, Thai Duong, Thii Am, cho nin no c6 thE phat huy
+0.308	0.678	0.385	tic dung khd manh. Va Khic la Tan kim, la tral qua toi luyen moll
+0.308	0.660	0.385	thanh a5 vit kim thubc. Cho nin, ngubl c6 VG Khac dfe toa thd
+0.308	0.638	0.385	menh hay 15 hop Vi Khic toa minh, cube doi se khong thuin Ioll
+0.310	0.616	0.382	togi y mot cich em thdmt Mh phai trai qua rit nhifu gian kh6, gip
+0.308	0.594	0.385	nhieu trac tro rin luyen mot thanh tall! Du lh t6 hop "VG Khac, Thitn
+0.308	0.574	0.387	Phi" duroe xemn la toit nhit, vin kho tranh kiv6 rhoc, vit vi. mot dor
+0.308	0.551	0.197	Bip song gio trie tro cing khbng it.
+0.349	0.508	0.141	4.4.2. VG KhGc tinh giul|
+0.349	0.465	0.344	Trong “hinh phd cis Va Khic c6 iinh "co khac"， lh bei vi
+0.308	0.443	0.387	kim co tinh thu vho, cuong nganh, khong gioi giao du, thuong dimg
+0.308	0.423	0.387	mot minh ben ngoai dim dong, cho nen de co chm gike co die vil
+0.308	0.401	0.385	phuong difn tinh thin: dimg noi lh ngubt ngodl, di lh nguoi than
+0.308	0.379	0.385	cin cing kh6 co thai d6 thin thiet, nhumng khing phai ho Iinh dam，
+0.308	0.357	0.385	kihong quan tam, ma la thitu tinh nhu. Noi "khde'， khong phii la
+0.308	0.333	0.385	cim dao chem nguii, cing khing phai la dung chia thir ning lupng
+0.308	0.311	0.382	vo hinh nao do hai nguos khikc, mna la vi khi the be ngoal lanh ung.
+0.308	0.291	0.382	qui doin, khong noi ma co uy. chsp trude g thire chi quan, cho ner）
+0.308	0.268	0.367	khitn ngubi khac nay sinh cim gikc ay ki mi "kinh nhi vien chim！|
+0.349	0.246	0.344	Vi Khic thi minh lh nguii thinh tin thing thin, ning nghia
+0.308	0.224	0.385	khi, trong lori hira; cufe dot ho c6 thf khing bing nguot gibi ninh
+0.308	0.202	0.385	hot, muru lurc, tinh tosn khfo lko, mni phin nhitu la vait va, khd so.
+0.308	0.180	0.385	nhumg ho bing Jong voi si manh, co tinh tinh khodng dat, lac quan，
+0.310	0.158	0.382	lay chan tinh de doi dai, do la tinh cach cia ngubi Vi Khic thu

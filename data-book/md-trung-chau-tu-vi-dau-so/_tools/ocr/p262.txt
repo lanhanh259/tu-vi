@@ -1,0 +1,37 @@
+0.207	0.936	0.639	Nam mệnh lấy được vợ đẹp; gặp Hóa Kị thì li hôn rồi tái hôn
+0.125	0.914	0.722	lấy được vợ đẹp; gặp đào hoa thì vợ có tình nhân bên ngoài; gặp
+0.129	0.892	0.719	Thất Sát, Phá Quân thì vợ chồng bất hòa; gặp tứ sát thì hình khắc, vi
+0.129	0.871	0.444	chuyện tình cảm nam nữ mà có kiện tụng.
+0.207	0.848	0.641	Nữ mệnh, Liêm Trinh gặp sát tinh, chủ về chống chỉ có hư
+0.129	0.827	0.433	danh, hoặc chủ về không cử hành hôn lễ.
+0.207	0.802	0.643	Liêm Trinh gặp Thiên Phú, chủ về người phối ngẫu tính
+0.129	0.782	0.380	cương cường, khó tránh khắc khẩu.
+0.205	0.759	0.648	"Liêm Trinh, Thiên Tướng" gặp Tả Hữu, lục sát, Văn Xương,
+0.129	0.737	0.723	Văn Khúc, Hóa Kị, chủ về chia li, hoặc người phối ngẫu không trung
+0.129	0.714	0.702	trinh; sát tinh nặng thì chủ về tranh chấp bất hòa, không có con cái.
+0.207	0.692	0.645	"Liêm Trinh, Thất Sát" chủ về vọ đẹp mà dâm; gặp cát tinh
+0.129	0.669	0.727	thì có thể tránh được họa; gặp Tà Phụ, Hữu Bật, lục sát, Hóa Kị thì
+0.129	0.646	0.690	hôn nhân bất lợi. Nữ mệnh chủ về có chồng giỏi quản lí tài chính.
+0.209	0.623	0.643	Liêm Trinh độc tọa hai cung Dần hoặc Thân, chủ về gần nhau
+0.129	0.600	0.725	ít mà xa nhau nhiều. Nam mệnh chủ về lấy được vợ thanh bạch; gặp
+0.129	0.578	0.725	các sao sát, kị, vẫn có sóng gió, trắc trở. Nữ mệnh thì chồng không có
+0.129	0.555	0.175	tình cảm thú vị.
+0.207	0.532	0.649	"Liêm Trinh, Phá Quân", gặp sát tinh thì chủ về bất hòa;
+0.131	0.508	0.723	không có sát tinh thi chủ về hôn nhân mì mãn, nhưng cũng có tình
+0.129	0.485	0.179	nhân bên ngoài.
+0.207	0.463	0.647	"Liêm Trinh, Thiên Phủ" chủ về tình cảm bất hòa, có tranh
+0.129	0.440	0.725	chấp, người phối ngẫu giỏi giao tế. "Liêm Trinh, Thiên Phú" gặp Tà
+0.131	0.417	0.725	Phụ, Hữu Bật, Hóa Kị, lục sát, chủ về có người bên ngoài, người phối
+0.131	0.394	0.725	ngẫu tính cương mà không khắc. "Liêm Trinh, Thiên Phú" gặp sao
+0.131	0.370	0.426	đào hoa, chủ về yêu người đã có chồng.
+0.209	0.349	0.651	"Liêm Trinh, Tham Lang" phần nhiều chủ về người phối
+0.131	0.327	0.729	ngẫu xinh đẹp. Nam mệnh chủ về vợ không hiền thục nhưng giỏi
+0.131	0.299	0.185	giao tiếp thù tạc.
+0.211	0.255	0.156	(7) Thiên Phủ
+0.211	0.234	0.650	Chủ về người phối ngẫu làm việc có năng lực, cũng giỏi quản
+0.131	0.210	0.732	ii tài chính. Người phối ngẫu có gia thế hoặc xu hướng, sở thích hợp
+0.131	0.183	0.066	nhau.
+0.213	0.164	0.650	Nam mệnh chủ về có vợ thông minh, nhỏ tuổi; nữ mệnh chủ
+0.133	0.138	0.345	về lấy chồng sang quý, lớn tuổi.
+0.133	0.093	0.240	KHÂM THIÊN GIÁM BÍ CÁP
+0.813	0.094	0.041	265

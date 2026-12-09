@@ -1,0 +1,32 @@
+0.209	0.938	0.269	-Thien Khoi, Thien Viet
+0.211	0.915	0.643	Thong thuromg chi vE ban be co tro luc, con co nhiEu nguoi
+0.136	0.892	0.717	duroi quyen. Nhumg neu co cac sao sat, ki, hinh, hao va Dia Khong.
+0.136	0.871	0.719	Dia Kiep hoi hop, trai lai se chu ve ban be va nguoi dudi quyen vo
+0.135	0.848	0.158	tinh bac nghia.
+0.209	0.808	0.359	-Hba Loc, Hba Quyen, Hoa Khoa
+0.214	0.785	0.641	Thong thuong chi ve dugc giao du voi nhimg ngudi co dia vi
+0.136	0.763	0.719	cao trong xi hoi, con co nhifu thubc cap dac luc, co the gitip ban than
+0.136	0.740	0.717	menh tao lam cho gia van humg thinh, sing lap duoc su nghiep. NEu
+0.133	0.719	0.719	lai hoi hop them sao cat, thi hai ben se diu dat, luc giip do nhau
+0.135	0.695	0.099	cang lon.
+0.211	0.672	0.643	Neu gip sao ac, sat, tuy giao du voi nguoi co quyen the，
+0.136	0.651	0.721	nhumg cing nen de phong vi vay ma chu6c lay ton that, hoic dE bi
+0.136	0.629	0.513	ngudi dudi minh thao ting nguoi tren cia minh.
+0.209	0.586	0.224	• Loc Ton, Thien Ma
+0.214	0.561	0.641	Chi vE xuat ngoai co the dugc nguoi tro luc trong cong vifc
+0.135	0.539	0.107	kiem tien.
+0.214	0.517	0.641	Neu chi co Loc Ton dong do, ma chinh dieu khong cat, trai lai
+0.136	0.494	0.641	se chi ve bi ngudi ta dau da: gip them sat tinh thi cang hung.
+0.209	0.449	0.230	- Kinh Drrong, Da La
+0.211	0.427	0.390	Thong thuong chi ve bi lam lienluy.
+0.214	0.405	0.569	Gap sao hinh, ki, thi co nguy co bi lien luy pham phap.
+0.214	0.383	0.630	Neu gap Dia Khong, Dia Kiep, Dai Hao, chi va bi luy ma pha san.
+0.209	0.339	0.242	- Hba Tinh, Linh Tinh
+0.211	0.316	0.423	Thong thuong chi vE bi nguoi hieu lam.
+0.213	0.294	0.639	Neu gip them Am Sat, Kiep Sat, Dia Khang, Dia Kitjp, chi ve
+0.135	0.272	0.701	bi ngudi hai ngaim ma ton that, hoac chi ve bi trom cap, xam pham.
+0.211	0.227	0.234	3.3.9. Cung su nghiep
+0.209	0.184	0.641	"Cung su nghiep"，co nhan goi la "cung quan l6c'，do la vid
+0.136	0.161	0.713	thai ca dai dia vi xa hoi cia nhimg ngubi trong gioi cong thuong
+0.136	0.113	0.234	KHAM THIEN GIAM BI CAP
+0.799	0.110	0.043	349

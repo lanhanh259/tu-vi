@@ -1,0 +1,35 @@
+0.133	0.924	0.704	soi xfl 'Thal Am trong menh hAn ci sht tinh d0ny d10 hay knimg
+0.133	0.903	0.706	Nei ci sht tinh,chi ve khdc mne: neu khong co sAt tinh.mnaufuhil
+0.133	0.881	0.713	vi chc snc Thoien Lsrong. Thlen Tho, Cilal ThAn, Thifn thiedfeg.
+0.132	0.855	0.393	hode haiehleu.thiehi ve khAecha.
+0.207	0.836	0.637	"Thai lovenk, Thal Am" dfng da tz curx Sirs. bat lo wedte
+0.133	0.811	0.713	iGny do a cung Mi, bat Iyt ve me. 'Thhi Turong Hliom Ki Bhio
+0.131	0.789	0.717	thuring chi ve cha bl nan Ial henh tat, Thhl Am Hlia Ki thdng, thutg
+0.130	0.762	0.328	rhii vf me bi nan tni benh tat.
+0.209	0.742	0.641	"Thsi B2rmng, Cu Mon' dGng d0, chu vE bat hisa vi rhe.s
+0.131	0.714	0.338	khoinp Ciuh blel gicra hal dini.
+0.209	0.694	0.639	"Thil Teonp, Thifn I.rog" d6ng d6, ch Cail tInh hfli thnes
+0.129	0.669	0.721	mnil kidng eh shl tin, chi ve cha me khamg co hinh kihdhc, nei dhy
+0.131	0.645	0.721	do icurg Min cion chi vf durec hucng phiic Am cia cha me, Murs
+0.131	0.622	0.717	rhe snto sht, hinh hol hop, thl chi vf hinh khalc, rtl xa cha me.heh
+0.131	0.595	0.285	Iam con nufi nguinl khac.
+0.211	0.549	0.144	（4） VD Khlic
+0.214	0.525	0.641	Vu Khie mang tnh chat co doc vh hinh khdr, thi rumg ph
+0.131	0.499	0.518	mnau, thong thurimng chi va hinh khhe cha me.
+0.214	0.475	0.639	Neu nhap milei, cin co cht tinh hol hop, thl nen lam （mm Hhe
+0.131	0.450	0.721	tur cia bhe hay chii, hoac rbi xa cha me, thi co the tranh hinh khke De
+0.133	0.424	0.719	Vu Khic la sao tifn tal, cho nen neu lue be hols litc trt. menh （ow
+0.131	0.400	0.721	bi nen tal benh tat mh lim cha me hao tal, phh tan dla san ihi kitm
+0.129	0.380	0.169	cbn hinh khbc.
+0.214	0.351	0.643	Va Khic cung phu mau ua gAp Thien Ihu, Thitn The.
+0.129	0.330	0.232	the trAnh hinh khhc.
+0.211	0.302	0.641	Nhung Vu Khic rot cuoc van mang nhc thai c6 doc vhen
+0.129	0.279	0.727	khdc，.cho nen du tcanh duoc hinh khhc, canp chi ve khiomg duotcw
+0.129	0.254	0.181	ine yeu thuong.
+0.211	0.229	0.645	NAu Va Khtic d cung phu mluc6 tir eAt tinh, Bia Khons a
+0.129	0.203	0.725	Klep, Thien Hinh, Co Than hol chiet, thl lic be che me hiohbk
+0.127	0.179	0.729	Huosc bi nen tal berh tBt: neu Jal Rep nao kl, hiu ve che re we
+0.127	0.155	0.729	hay mdc benh nan y, hosc cha me gla nghiep difu linh, kirh sie
+0.127	0.137	0.068	khan.
+0.209	0.104	0.650	Va Khuc co That Sht, Va Khic, Pha Quln ddng dp hakrk
+0.124	0.079	0.491	chleu, deu chi ve "hinh thurmg khdc hel"

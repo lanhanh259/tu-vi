@@ -1,0 +1,50 @@
+0.349	0.919	0.346	Như Vũ Khúc và Tham Lang đông cung ở Sửu hoặc Mùi, ưa
+0.308	0.899	0.167	gặp Hòa Tinh hoặc Lính Tinh.
+0.349	0.875	0.344	Như: Thiên Đỗng ở cung Tuất là hãm địa, người sinh năm
+0.308	0.854	0.385	Đinh, đổi cung là Cự Môn Hóa Kị đến xung, Hóa Kị này không phải
+0.308	0.832	0.333	là họa mà trái lại, mà là tác nhân tạo thành cách cục đặc biệt.
+0.346	0.810	0.349	Nữu gặp lục sát tinh mà thành cặp, thì tác dụng tiêu cực của
+0.308	0.788	0.144	chính tinh càng hung tọn.
+0.346	0.766	0.346	Tùy theo phương thức gặp lục sát tinh mà phân biệt cao thấp
+0.308	0.746	0.051	như sau:
+0.318	0.702	0.041	Phụ tinh
+0.379	0.702	0.059	Mach nhi
+0.441	0.702	0.103	Manh trang Hhx manh
+0.562	0.702	0.036	Mạnh a
+0.618	0.702	0.046	[ Yêu nhit
+0.318	0.665	0.046	[Hia Tinh
+0.379	0.663	0.049	Ciáp cung
+0.441	0.662	0.236	Dối cung vi Sing lun hap Cunglechep |Cung hf cle
+0.321	0.648	0.046	Linh Tinh
+0.441	0.645	0.054	cung toe hep
+0.382	0.628	0.056	Minh o Milo
+0.441	0.630	0.059	Mh o DEs
+0.503	0.628	0.054	Minh o Ngo (
+0.562	0.628	0.121	Mãnh Hie • Mệnh Hòn à
+0.382	0.611	0.110	Din va Thin Hie e Thàn.
+0.500	0.613	0.082	Hep Die vs M00
+0.438	0.598	0.054	Linh a Tull (
+0.559	0.596	0.115	Thit họp Lic Linh é Tull
+0.318	0.576	0.051	Da Không
+0.377	0.576	0.051	Gup cung
+0.436	0.576	0.177	Cung tun hop Bin cung vi Dêng cung
+0.321	0.561	0.041	Dia Kiếp
+0.500	0.559	0.044	Dil cung
+0.382	0.540	0.108	Meholoi Moben
+0.562	0.540	0.056	Minh Kilp.
+0.379	0.522	0.169	TI và T-l Sin Diu hop Kaip & Dên
+0.556	0.524	0.062	Khóng ở Họt
+0.497	0.508	0.059	[Kháng ó Thân
+0.321	0.488	0.356	Kinh Dương (Hai sao Kinh dunng và D8 Ca không bao giò gilp nhau, vi vãl sº giap
+0.318	0.473	0.028	Di La
+0.346	0.428	0.346	Nếu chính tinh đồng thời gặp bát cát tinh và lục sát tinh hội
+0.305	0.406	0.387	họp hay xung chiếu, trước tiên phải xem chính tinh mạnh hay yếu,
+0.308	0.384	0.385	kế đến xem chính tinh ưa ghét các phu tinh nào, rổi phải phân biệt
+0.308	0.364	0.208	cát tinh và sát tinh mạnh yẽu thế nào.
+0.349	0.322	0.323	(7) Ảnh hưởng của cùng chức và cung vị đồi với tỉnh diệu:
+0.346	0.298	0.346	- Hàm nghĩa của tinh diệu có liên quan đến cung chức mà nó
+0.346	0.254	0.346	Như Từ Vì ở cung mệnh và Từ Vì ở cung nô bộc, định nghĩa
+0.308	0.234	0.385	đương nhiên khác nhau. Vì để tinh ở cung nô bộc, là quý tinh mà
+0.308	0.212	0.382	nhập tiện cung, trái lại sẽ chủ về người quý mà ta tiện, mà Để tinh
+0.308	0.190	0.228	cũng sẽ làm cho các sao khác phảt bởn ba.
+0.346	0.170	0.344	Như Vũ Khúc ở cung tài bạch và Vũ Khúc ở cung phu thê,

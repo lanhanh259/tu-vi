@@ -1,0 +1,30 @@
+0.121	0.936	0.134	dau da diy.
+0.203	0.926	0.649	TRien Fhi co That Sat, Thien Hinih hel.chieu, chd vebi thumg
+0.201	0.873	0.145	（8） Thai Am
+0.203	0.852	0.661	Thbi Am thi cung tat ach, thong thuomng deu chu ve im to
+0.121	0.825	0.745	bieu hien la tieu chay. kiet li, phi chan, am 02, hoac tl vi va iw
+0.120	0.795	0.214	trurimg thaip nhiet.
+0.203	0.777	0.663	Thai Am thi cung tat ach Bap cic sao dao hoa, nhu Hig
+0.123	0.752	0.744	Loan. Thien Hi, Ham Tri, Dai Hao, Am Sat, Thien Hu, nam miel
+0.121	0.726	0.745	chi ve than hu, tinh Lanh2l; nir menh chi ve lanh cam. Neu Rp:s
+0.121	0.701	0.746	sao sat, hinh. ki, thi am phain rat hao ton, vi vay dan dein khihur
+0.123	0.677	0.745	bat hioa gay nen cac benh chimg kh6 tri nhu rieu duong, thiny thing
+0.121	0.650	0.240	co truing va bailiet.
+0.203	0.627	0.665	Thai Am gap Thien Dong, chi vE benh mat, nhu ching tin
+0.123	0.600	0.743	mu6i bay, cing chi va cac benh co dom; neu gap them Van khu
+0.123	0.576	0.320	Hba Ki thi chu ve benh sdi.
+0.209	0.551	0.657	Thai Am gap Thien Co, cing chi vE benh kin cua phur
+0.123	0.526	0.744	Neu Thai Am Hba Ki, thi trai lai, se chi vE gan vugng Bay nen ker
+0.123	0.500	0.745	NEu Thien Co Hoa Ki, gip thamn sat tinh, Thien Hu, Am Sal.nw
+0.123	0.475	0.745	menh chi ve duong nuy"， nir thi am nuy. Trong tinh hubing thin
+0.121	0.451	0.534	thuong, cing chi vE thain kinh qua man cam.
+0.202	0.403	0.180	（9） Tham Lang
+0.200	0.373	0.665	Tham Lang d cung tat ach, tlhong thurtng dtu ctu otwe
+0.121	0.349	0.745	Ban, mil, can vuong, ti hu, roi loan chuyen hoa d gan, luc be dhuit
+0.120	0.328	0.329	vE chimg can phong co giat.
+0.203	0.299	0.661	Tham Lang hoi hgp voi Kinh Duong, Di La, Hoa Tunhd
+0.121	0.275	0.744	vE benh tri; neu gap them Liem Trinh, thi chu ve cdc chumg dau s
+0.118	0.252	0.676	ving gan, hohc dau choang, deu datu kinh nien, thieu mhu
+0.117	0.184	0.439	'0 Tir chimng nhet mo chay nutrc vang & am deo.
+0.117	0.159	0.731	*' Con Bpl ld tinh han, theo Vay y l& tinh tring lohng.yu, nen khdeg do mak tbh Cos
+0.119	0.150	0.191	' MNuy"la chtne ite

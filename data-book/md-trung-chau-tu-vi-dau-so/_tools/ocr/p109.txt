@@ -1,0 +1,36 @@
+0.205	0.936	0.647	8. Mặt dưới tròn trên vuông: là trán vuông, mà bộ phận ham
+0.129	0.914	0.113	dưới tròn.
+0.207	0.871	0.244	2.2.2. Tám loại sắc mặt
+0.209	0.846	0.645	1. Sắc hoa tử đằng: màu da đỏ trong, giống như đen mà
+0.131	0.823	0.579	không phải đen, giống như trăng mà không phải trắng.
+0.209	0.801	0.614	2. Màu hồng vàng: màu da vàng, nhưng hơi kèm sắc hồng.
+0.209	0.778	0.618	3. Màu vàng trắng: màu da trắng, nhưng hơi kèm sắc vàng.
+0.209	0.756	0.618	4. Màu xanh trắng: màu da trắng, nhưng hơi kèm sắc xanh.
+0.209	0.732	0.610	5. Màu xanh vàng: màu da vàng, nhưng hơi kèm sắc xanh.
+0.209	0.709	0.561	6. Màu tía đen: màu da đen, nhưng hơi kèm sắc xanh.
+0.209	0.687	0.585	7. Màu vàng đen: màu da đen, nhưng hơi kèm sắc vàng.
+0.209	0.664	0.622	8. Màu hồng trắng: màu da trắng, nhưng hơi kèm sắc hồng.
+0.209	0.618	0.441	2.2.3. Các sao chủ về hình dáng, tính cách
+0.207	0.597	0.084	- Từ Vi
+0.209	0.573	0.647	Sắc mặt là màu tử đằng, tuổi già có thể chuyển thành màu
+0.133	0.550	0.723	hồng vàng. Cũng có thể vi chịu ảnh hưởng của các sao khác mà hiện
+0.133	0.528	0.725	thành màu vàng trắng. Khuôn mặt dài tròn, hoặc hơi gầy; eo lưng nở
+0.135	0.504	0.719	nang, đây đặn; vóc người trung bình. Tính tinh đôn hậu, hào sảng
+0.133	0.480	0.723	thăng thăn, nhưng phần nhiều có tính cao ngạo, chủ quan rất mạnh,
+0.133	0.458	0.723	yêu ghét tùy tâm trạng, còn có phản ứng rất mạnh đối với điều yêu
+0.133	0.435	0.723	hay ghét. Nhưng dễ bị thiếu quyết đoán, tuy có tài lãnh đạo, nhưng
+0.133	0.412	0.142	dễ tin người.
+0.209	0.391	0.647	"Từ Vi, Phá Quân" đồng cung, nếu có các sao sát, kị tụ hội,
+0.133	0.367	0.538	thì có thể nhãn thần hay biểu lộ sự do dự, bất định.
+0.211	0.346	0.649	Tử Vi gặp các sao phụ tá, chủ quan mạnh mà thiếu chủ kiến,
+0.135	0.324	0.709	nhưng hình dáng, tướng mạo thì bề thế, hai mắt hiền từ mà có thần.
+0.211	0.301	0.557	"Từ Vi, Tham Lang" đồng cung, khuông mặt hơi bẹt.
+0.209	0.280	0.649	"Từ Vi, Lộc Tồn" đồng cung, hình dáng tuy bề thế, nhưng
+0.133	0.254	0.183	thần thái cô độc.
+0.209	0.232	0.126	- Thiên Cơ
+0.211	0.210	0.647	Sắc mặt xanh trắng, tuổi già có thể chuyển thành màu xanh
+0.135	0.187	0.724	vàng. Khuôn mặt dài tròn hơi gầy, hoặc mặt dài tròn. Thiên Cơ nhập
+0.133	0.164	0.726	miếu thì thân dài, mập mạp; lạc hãm thì hơi gầy và thân người vừa
+0.133	0.137	0.093	hay cao.
+0.136	0.095	0.236	KHÁM THIÊN GIÁM BÍ CÁP
+0.809	0.097	0.045	113

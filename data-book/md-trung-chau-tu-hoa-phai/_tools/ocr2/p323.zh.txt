@@ -1,0 +1,35 @@
+0.315	0.919	0.385	Luong tho, co the ban thin phai ginh trach nihiim giai quyet su tinh，
+0.315	0.899	0.387	hoic lien quan dein su vife bi rat nhifu chi trich o ben ngoai. Nhing
+0.315	0.877	0.387	tinh huding ing nghifm xay ra co lin quan rat nhieu voi thufe tinh
+0.315	0.857	0.385	ngi hanh cia cic sao, duong nhiin cic loai ngi hanh con dai bieu
+0.318	0.835	0.382	tho trang thai tim If cing se duoc bifu thi trong dai vin do. Vi vayl
+0.315	0.813	0.387	neu cic ban ndm vimg thufe tinh ngi hanh cia cic sao, se tro giup
+0.315	0.791	0.159	cho vifc lufn gidi menh bin
+0.356	0.751	0.215	3.3.1.Lujn ve chc sao thufe tinh tha|
+0.356	0.705	0.346	Nhifu nguol nghi ring, Tu Vi Dfu S5 khong vin dung
+0.313	0.682	0.390	nguyen li tuong quan cia nga hanh kim mfe, thiy, hoa, th6, mh dhi
+0.315	0.662	0.387	luin tinh trang mnitu, vuong, lot, him cia che sao de dinh manh ytu：
+0.315	0.638	0.387	co phail chi xem trong chc sao phi hoa, hole chi chi trong chc cung
+0.315	0.616	0.387	tam hop, xem co hung sit tinh hay khdng. aoi cung co sft tinh xung
+0.315	0.594	0.387	chifu hay khing. Dlin IGc lufn minh thuc sE, moi phat hitn, ngubil
+0.315	0.572	0.387	Tir Vi toa thi cung mdnh khong phli ai cing thlt su ndm quyin
+0.315	0.551	0.387	khuynh dbo thien ha. Rot cufc thi, anh hudng cia mifu, vwong, lot.
+0.313	0.530	0.390	him la o phuong difn nko, o ting bfc nbo? Co phii bat cir ngubi ndo
+0.315	0.508	0.387	c6 Ti Vi tha menh o cung Ngo cing dfu lh ong chu? Trring hop
+0.313	0.485	0.390	cung tam hop cia cung mfnh co slt tinh, phin nhieu khong chil lh co
+0.315	0.463	0.385	tay nghe gibil, trong s5 ho cing khing it nguoi Lam bac si, lust sur，
+0.315	0.441	0.387	holc co gia thi to tAt. NEu chi dua vio mitu, vuong, lot, him, thi
+0.313	0.419	0.308	duing nhur chua di difu kitn dE hujin doin chinh xac！
+0.356	0.397	0.346	Con lufn dein tinh trang phi tinh giso nhau, trudc tien phai ke
+0.315	0.375	0.387	1A, tir hoa ［nim sinh），. t hoa （dai vinl ti hbo ［hnu nitn）. t5ng cong
+0.315	0.354	0.387	c6 12 muc tir hoa, neu lai thim vao cac tinh trang phi hoa, thi dung ia
+0.313	0.335	0.390	cing "phi hoo" thi caing roi boan, din dih tinh trang khong ro lic nbo
+0.313	0.311	0.390	I vui mimg, hic nbo la lo ling: thjm chi Nic gilig tugng cia phi tinh
+0.313	0.291	0.390	khong biet do la sur kifn, tinh caim （tinh thin）， hay la tien bac （vit
+0.318	0.269	0.379	hat）. Do khong nam vimg cic nguyin thc luin doan co bin, lam cho
+0.305	0.254	0.392	Lca menh ban phi tinh mit mnia. B）ng thit.， nitu chi lusin din phi H6g
+0.313	0.226	0.387	Loc, H6a Quyin, Hba Khoa, H6a Ki. mi khing xem xet duing dil
+0.313	0.204	0.387	thuin hay nghich aia phi hda, cung vi ma ching di qua, cho den y|
+0.313	0.182	0.387	tuong cia cic sao 6 qus trinh trung gian, va y tuong cia cac sao al
+0.313	0.162	0.387	difm cuoi cing nhur viy cing rat kh6 lufn dosn mot cach chinh xas
+0.674	0.109	0.023	323

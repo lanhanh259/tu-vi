@@ -1,0 +1,37 @@
+0.305	0.918	0.390	Min, Thien Luong, Vi Khic, thi rat co the meinh tao quen bitt cit
+0.305	0.897	0.382	nhieu nguoi, nhung ding tif ha rit kho c6 doi tuyng dE thanh thin.
+0.344	0.874	0.351	Neu trong cung phu the la chkc sao nhur s5 hop "Vi KhGic, Phal
+0.308	0.854	0.387	Quin"， hobe 05 hop "Liem Trinh, Phi Quin'， lai co them Dia Kitp
+0.305	0.832	0.390	hosc Dia Khong, thi hien tuong siing chung ma khong ket hon c6 tin
+0.308	0.810	0.387	sust rat cao. C6 mjt s5 ngubi cung phu the khong c6 chinh tinh tga
+0.305	0.786	0.390	thd, con cung tir nir thi chinh tinh tu tap, con co Ta Phu hosc Hir
+0.305	0.766	0.390	Bit dong cung, nhu viy troce khi ket hon hay sau khi ket hon co khi
+0.305	0.742	0.390	ning xay ra tinh huding "bit ca hai tay: di khing phai la "bat ca hal
+0.308	0.721	0.387	tay' thi the gii tinh duc cia ho cing se khing ving v. ngay ca
+0.305	0.699	0.346	truing hop di co hin nhin cing kho mong &itr dugc Ibu dai
+0.346	0.678	0.349	Co mdt s6i ngubl ket hon mudn md vin kh& hanh phic? Ai
+0.305	0.655	0.392	dihn trung nien moi tim duoc tinh yeu thjt su? Co ngubi via nghi
+0.305	0.633	0.390	dthn chuyen hon nhin Lh mudn dien diu: c6 ngubi lai so hin nhan，
+0.305	0.611	0.390	thh sding mot minh tu tai: rok cufe ngubi the nbo thi de bi tinh trang
+0.305	0.589	0.390	ket hon mufn? Trong Tir Vi Diu S5, cung phu the duong nhien la
+0.305	0.567	0.390	ding dE xem vE quan hf vg ching: nhung ding thoi cing cin xem
+0.305	0.542	0.390	cung thien di （cung vi tai bech cia cung pinu the）， va xem cung phic
+0.305	0.524	0.390	dire （cung vi Auan Ife cis cung phu the）， thfm chi ngay ch cung
+0.308	0.502	0.387	menh va cung quan Ife cing phai xem xft mot iuot, moi co the du
+0.308	0.483	0.387	dofn vin tinh cam mbt ckch tinh vi va chulin xhc. Durbi dly xin dua
+0.308	0.460	0.387	ra mot sdi kit chiu menh bin Lam vi du dE thuyft minh vE tinh huding
+0.305	0.436	0.192	kEt hon mufn hay khong kat hin.
+0.346	0.394	0.279	Thien Ding thi mtnh hai cung Thin hoic Tuit：
+0.346	0.372	0.349	Theo kinh nghifm cia c6 nhin va tu lifu thding ke cia clc
+0.305	0.348	0.390	nha Diu S5 hifn dai, nguct ta phit gibe truing hop phu nir c Thitn
+0.305	0.328	0.390	Ding toa thi cung minh cs hitn tugng chim ket hon hojc khong ket
+0.305	0.306	0.387	hon vGi tin si khi cao. Phin Nom niz menh Thitn Dong deu thanh ti
+0.305	0.285	0.390	nhung Lgi co the Lam mat duyin hin nhin. Liy truing hop phu niz
+0.308	0.263	0.387	c6 Thitn BSng thi menh cung Thin hose Tust Lam vi du, cung phu
+0.308	0.241	0.387	the se o cung Din holc cung Thin, trong do khing o6 chinh tinh Gii
+0.308	0.222	0.387	thiet Thien Bsng & cung Thin hoie Tust khong o6 tir hoa hay khing
+0.305	0.199	0.390	co phy tinh ding cung, vay kha nang thanh Lp hon nhan la rat it. Di
+0.308	0.177	0.387	co tir hoba, cing thuing dimg Lai o tinh trang c6 tinh yeu ma khong
+0.308	0.157	0.387	c6 hon nhan. Mjt vi du khbc, trubng hop Thien D5ng o cung Mio
+0.308	0.113	0.077	THIEN CO LIIAN
+0.669	0.106	0.021	767

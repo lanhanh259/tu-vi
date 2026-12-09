@@ -1,0 +1,32 @@
+0.308	0.919	0.287	1.1. DINH NGHiA CUNG VIVA CUNG CHGC
+0.349	0.874	0.346	Trong Ti Vi DSiu S6 Ti H6e phii, ngubi ta phin biet khsi
+0.308	0.852	0.310	nifm "cung thinh hai logt, d6 lh cung vi va cung chiic
+0.349	0.830	0.346	Dinh nghis cio cung vi va cung chirc it nhit cing c6 bo ting
+0.308	0.808	0.087	nghia nhur sau：
+0.346	0.788	0.349	（1） Cung vi va cung chic co su phin bift ve him nghia co
+0.308	0.766	0.108	tinh chuyen thuoc.
+0.349	0.744	0.346	（2） Trong chc him nghia co tinh chuyin thudc, cung yi va
+0.308	0.724	0.344	cung chic con phin bift "tinh tuydt d5i va "tinh tuong dai.
+0.349	0.702	0.346	（3） cung choc vh cung vi cin c6 him nghia "tinh ting hop"
+0.308	0.682	0.159	vi "tinh the dong Ln rhaur，
+0.349	0.636	0.346	Cung chirc （tie cung mfnh, cung huynh de. cung tir ni..）
+0.308	0.614	0.385	trong bG sich nay chaing toi thoing gol tlt la cung'， rieng 12 cung.
+0.308	0.593	0.385	vi dia chi ching tbi vian viet theo thoi quen la， "cung Ti， "cung
+0.308	0.571	0.387	Siru”.. khi doc xin hifu la"cung vi TF， 'cung vi Sin.. Chc tnving
+0.305	0.549	0.390	hop duoc viet lh cung vi khkc c6 lic lh goi chung hai tinh ning cung
+0.308	0.525	0.385	vi va cung chirc, nhung phin Ion ih dung de chi vi tri s cin chc cung
+0.308	0.502	0.167	churc, nhu se trinh bay o duon
+0.349	0.458	0.344	"Cung chuc vh "cung vi' sau khi dupc dinh vi o "tinh bin
+0.308	0.438	0.277	dia chi^ （la ban c5 dinh） vh dinh 12 cung chic thi
+0.349	0.414	0.187	• Thien can duoe an trude djs chi.
+0.349	0.389	0.344	• Thio luan ve sur tinh cin con ngwot, 12 cung chirc Guoc bai
+0.308	0.369	0.385	bs theo thir tu nghich chiu kim ding hio. Cung vi va cung chirc da
+0.308	0.347	0.315	dinh thi lujn li le va dinh cht hung moi dupc hinh thinh
+0.349	0.327	0.254	• Cic sao Nam Bhc Dlu moi c6 tni so c5 dinh
+0.349	0.305	0.344	• Phurong vi da dinh thi tse ding giao dich Ifn nhau xuyin
+0.308	0.279	0.385	suot glira cung voi cung giua sao voi sao.phep lujn menh moi thanh
+0.305	0.259	0.159	Ip duoc khung gis ket ciu
+0.349	0.237	0.344	- Ding can dE bai b5 ti hoa, la bieu thi hitn tuong dien bien
+0.308	0.215	0.097	io hoa va cing：
+0.346	0.192	0.226	• Khing gian va thoi gian dupc dinh vi|
+0.492	0.126	0.200	TRING CHAU TE NI DAE SO-TITHOA PRAI

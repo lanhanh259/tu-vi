@@ -1,0 +1,33 @@
+0.232	0.932	0.594	Kim sinh Tị, mộc sinh Hợi, hóa sinh Dân, thuy thổ sinh Thán
+0.232	0.889	0.346	1.8.41. An Thái Tuế Thập nhị thần
+0.232	0.870	0.606	Khẩu quyết an Thái Tuế Thập nhị thấn theo chi của năm sinh.
+0.230	0.844	0.132	Nguyên văn:
+0.234	0.825	0.358	***2*/*: ***#•4K.
+0.232	0.803	0.357	*****x*:*&***#Ł.
+0.230	0.779	0.312	Thái Tuế Hôi Khí Tang Môn khơi;
+0.228	0.758	0.315	Quán Sách Quan Phù Tiếu Hao ti.
+0.228	0.738	0.310	Tuể Phá Long Đức Bạch Hổ thần;
+0.228	0.718	0.343	Thiên Đức Điều Khách Bệnh Phù chí.
+0.228	0.693	0.119	Dịch nghĩa:
+0.226	0.672	0.356	Khởi Thái Tuế, Hối Khí, Tang Môn,
+0.226	0.653	0.374	Quán Sách, Quan Phú, đến Tiếu Hao,
+0.226	0.632	0.339	Tuế Phá, Long Đức, đến Bạch Hỗ,
+0.226	0.610	0.429	Thiên Đức, Điều Khách, Bệnh Phù là dừng.
+0.226	0.566	0.616	Tức lấy cung có địa chí của năm sinh an Thái Tuế, các sao
+0.154	0.545	0.509	khác lần lượt an theo chiều thuận ở 11 cung còn lại.
+0.226	0.502	0.310	1.8.42. An Tướng tiền chư tinh
+0.226	0.481	0.614	Khẩu quyết an Tướng tiền chư tinh theo chỉ của năm lưu
+0.154	0.461	0.053	niên.
+0.226	0.438	0.133	Nguyên văn:
+0.226	0.417	0.181	#LE*AGEN;
+0.228	0.394	0.181	*******.
+0.228	0.371	0.181	*KM**=*;
+0.226	0.347	0.183	****A*t.
+0.226	0.325	0.339	Tướng Tinh tam hợp khởi vượng địa;
+0.226	0.302	0.349	Phan An Tuế Dịch Tức Thấn phương.
+0.226	0.282	0.238	Hoa Cới Kiếp Tai tam sát;
+0.226	0.261	0.322	Chi Bởi Hàm Tri Nguyệt Sát Vong.
+0.226	0.239	0.121	Dịch nghĩa:
+0.224	0.219	0.413	Tướng Tinh khởi ở cung vượng tam hợp;
+0.224	0.198	0.386	Rồi đến Phan An, Tuế Dịch, Tức Thiần.
+0.474	0.145	0.363	TRUNG CHẢU TỪ VI BMU SỐ - TAM HỢP PHÁI

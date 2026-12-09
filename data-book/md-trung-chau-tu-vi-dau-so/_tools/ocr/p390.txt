@@ -1,0 +1,36 @@
+0.209	0.936	0.647	Liêm Trinh ở cung phụ mẫu lạc hãm, hoặc Hóa Ki, chủ vẽ
+0.131	0.913	0.723	làm con thừa tự của bác hay chú, hoặc làm con nuôi người khác. Nếu
+0.133	0.890	0.721	được Thiên Phú, Thiên Tướng đồng độ hoặc hội chiếu, mà còn gặp
+0.131	0.868	0.723	các sao cát Thiên Phúc, Thiên Thọ thì có giải cứu, mức độ khắc hại sẽ
+0.131	0.844	0.439	giảm nhẹ, chi chủ về tình cảm không hợp.
+0.209	0.823	0.647	Liêm Trinh có Thiên Mã, Thiên Hư đồng độ hoặc hội chiếu,
+0.131	0.801	0.322	chủ về lúc bé đã rời xa cha mẹ.
+0.209	0.778	0.647	Liêm Trinh có Thất Sát, Phá Quân, Tham Lang hội chiếu hoặc
+0.133	0.756	0.723	đồng độ, đều chủ về cha mẹ bị "hình thương"; nếu lại gặp thêm tử
+0.131	0.733	0.725	sát, Địa Không, Địa Kiếp, Thiên Hinh, Cô Thân, Âm Sát, thì chủ về
+0.131	0.711	0.552	hình khắc tử vong, tai họa lớn, hoặc mắc bệnh nan y.
+0.209	0.688	0.647	Nếu Liêm Trinh thủ cung phụ mẫu, có Hồng Loan, Thiên Hi,
+0.131	0.666	0.727	Hàm Trì, Thiên Diêu, Thiên Hình đồng độ hoặc hội chiếu, chủ về
+0.133	0.642	0.723	mệnh tạo là do nhị phòng hay kế thất sinh ra, nếu không sẽ chủ về
+0.131	0.620	0.725	cha có tinh nhân bên ngoài. Trong xã hội hiện đại, cũng có thể chủ về
+0.133	0.598	0.253	mẹ có hai lần hôn nhân.
+0.209	0.555	0.148	(7) Thiên Phủ
+0.209	0.531	0.647	Thiên Phủ thủ cung phụ mẫu, thông thường đều chủ về tinh
+0.131	0.507	0.725	cảm cha con hòa hợp, cũng chủ về lúc bé có đầy đủ cha mẹ. Nhưng
+0.131	0.485	0.723	nếu Thiên Phú có Kinh Dương đồng cung, thì chủ về cha con ý kiến
+0.131	0.463	0.088	bất hòa.
+0.209	0.440	0.647	Thiên Phủ thủ cung phụ mẫu ưa gặp các sao cát, đều chủ về
+0.131	0.417	0.723	được hưởng phúc ấm của cha mẹ. Nhưng nếu Lộc Tổn đồng độ thì
+0.131	0.396	0.721	chủ về cha mẹ ưa nắm quyền tài chính, tuổi già rồi cũng không chịu
+0.131	0.372	0.723	giao lại cho mệnh tạo. Nếu thấy ở cung huynh đệ có các sao thị phi
+0.131	0.350	0.721	tranh chấp, thì chủ về cha mẹ có thiên kiến, quyền sẽ giao cho anh
+0.131	0.329	0.224	chị em của mệnh tạo.
+0.207	0.307	0.647	Thiên Phủ ở cung phụ mẫu, có Kình Dương, Đà La, Hòa
+0.131	0.284	0.725	Tinh, Linh Tinh, Địa Không, Địa Kiếp, Thiên Hình hội chiếu, chú về
+0.131	0.261	0.723	cha mẹ bị "hình thương", làm con nuôi hay làm con thừa tự của bác
+0.131	0.238	0.216	hay chú, nên ở riêng
+0.205	0.196	0.136	(8) Thái Âm
+0.207	0.172	0.645	Thái Âm thủ cung phụ mẫu, nhập miếu, có sao cát hội hợp,
+0.131	0.150	0.665	chủ về cha mẹ đầy đủ, không có hình khắc, tổn thương, họa hại.
+0.131	0.105	0.232	KHÂM THIÊN GIẢM BỈ CẤP
+0.799	0.098	0.047	393

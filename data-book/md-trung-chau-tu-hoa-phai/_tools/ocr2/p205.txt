@@ -1,0 +1,37 @@
+0.310	0.919	0.310	luận sự nghiệp, thảy đều cùng một li, "nhất đĩ quản chỉ"!
+0.351	0.899	0.341	Cung tài bạch chủ về hiện kim, cung điên trạch là "khố vị")
+0.310	0.875	0.382	(kho), cung huynh đệ chủ về tài khoản ngân hàng, cung phúc đức
+0.310	0.854	0.382	chủ về khuynh hướng tiêu xải tiên, bốn cung này đêu có liên quan
+0.310	0.833	0.382	đến "tài bạch" (vẽ văn để này còn có thuyết khác, chúng ta sẽ tim
+0.310	0.811	0.056	hiểu sau).
+0.349	0.788	0.344	Cung tài bạch chủ về quan hệ đối đãi trong tình duyên với
+0.308	0.766	0.385	người khác giới; trường hợp chưa kết hôn thì biều thị cách đôi đãi
+0.310	0.746	0.382	của đối tượng tỉnh yêu; trường họp đã kết hôn thì biếu thị cách đối
+0.308	0.724	0.108	đãi giữa vọ chồng.
+0.349	0.702	0.344	Theo thuyết "Tam tam quy nhấl", cung mệnh là cung vị "1"
+0.313	0.680	0.374	thứ nhất), cung phu thẻ là cung vị "3" (thứ ba), cung tài bạch L
+0.313	0.662	0.374	ung vị "5: (thở năm): ý nghĩa của nó là, người phối ngẫu của mện!
+0.308	0.638	0.385	tạo là cung phu thể (tam), còn cung vị phu thể (tam) của người phối
+0.308	0.616	0.385	ngàu là cung tải bạch, tức cung tải bạch tương đương với cung mệnh
+0.310	0.594	0.382	(nhất) của mệnh tạo. Vì vậy cung tài bạch trong chuyện tỉnh duyên là
+0.308	0.574	0.382	chủ về cách đõi đãi giữa hai người, luận về người thì nói về "ta".
+0.310	0.551	0.382	"Ta" ở đây hoi khác với "ta" của cung mệnh, đây là nói vẽ đổi tượng
+0.308	0.529	0.385	quan hệ tình duyên với người phối ngàu, túc là hình ảnh của "ta"
+0.308	0.505	0.082	trong lòng họ.
+0.349	0.483	0.344	Nếu cung tài bạch là cung vị "T" (thứ nhit), cung điên trạch
+0.310	0.463	0.382	là cung vị đếm nghịch đến "6", cung tài bạch và cung điên trạch theo
+0.308	0.441	0.385	Hà Đồ nói là "nhất lục cộng tông". giữa hai cung có khí trường
+0.308	0.421	0.067	tương ứng.
+0.349	0.399	0.344	Cung tài bạch là cung vị "1" (thứ nhĩt), cung phụ mẫu là
+0.308	0.379	0.385	cung vị đếm nghịch đến "5:, vậy cung phụ mẫu là cung vị "tuyệt
+0.308	0.355	0.133	tinh" của cung tài bạch.
+0.349	0.335	0.341	Cung tài bạch, cung nô bộc, cung phúc đức, cung huynh để.
+0.310	0.313	0.310	là tử chính của cung tài bạch; tử chính là "thể" , là "tinh".
+0.349	0.291	0.346	Cung tài bạch, cung quan lộc, cung mệnh là tam phương của
+0.308	0.268	0.272	cung tài bạch; tám phương là "dụng" . là "động".
+0.346	0.247	0.346	Cung vị "khí số" của cung tài bạch là cung mệnh; cung tài
+0.308	0.226	0.269	bạch cũng là cung vị "khi số" của cung quan lộc.
+0.349	0.204	0.344	Mười hai cung chía ra bản cung và đổi cung, cung tải bạch là
+0.310	0.182	0.382	bản cung, thì cung phúc đức là đôi cung, "tài phúc" hợp lại thành
+0.308	0.163	0.310	thái cực, tuyến "tài phúc" là tuyến "năng lực tài chính".
+0.667	0.113	0.021	205

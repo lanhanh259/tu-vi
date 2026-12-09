@@ -1,0 +1,34 @@
+0.209	0.936	0.643	Thất Sát thủ cung tử nữ, chủ về tình cảm cha con có khoảng
+0.133	0.915	0.057	cách.
+0.209	0.892	0.643	Thất Sát độc tọa, gặp tử sát, các sao hình, kị, Địa Không, Địa
+0.136	0.870	0.719	Kiếp, chủ về không có con trai, nhưng không nên bắt rế, vì không
+0.133	0.850	0.086	đắc lực.
+0.211	0.826	0.643	Thất Sát có Hóa Kị hội chiếu, sát tinh ít, chủ về có con cái
+0.136	0.803	0.310	nhưng nhiều nạn tai tật bệnh.
+0.211	0.781	0.641	Thất Sát có Địa Không, Địa Kiếp hội chiếu, con cái phá tán
+0.135	0.759	0.091	tiền bạc.
+0.211	0.714	0.152	(14) Phá Quân
+0.211	0.692	0.643	Phá Quân nhập cung từ nữ, chủ về con đầu bị "hình thương",
+0.136	0.669	0.721	phần nhiều sinh thiếu tháng, sinh non; nhị phòng hay kế thất sinh
+0.136	0.647	0.548	con trai thi đỡ hơn, lập con thừa tự trước cũng được.
+0.211	0.624	0.643	Phá Quân nhập miếu, chủ về có ba con trai, tính cương
+0.136	0.601	0.600	cường. Gặp sao lộc thì con cái làm hưng thịnh gia nghiệp.
+0.211	0.578	0.645	Phá Quân thủ cung tử nữ gặp tứ sát, chủ về có một con trai,
+0.133	0.557	0.234	nhưng không đắc lực.
+0.211	0.536	0.643	Phá Quân gặp Kinh Dương, Đà La, là tương sinh mà có khắc
+0.133	0.512	0.452	chế, chủ về có một con trai nhưng khó nhờ.
+0.211	0.491	0.647	Phá Quân gặp Hoa Tinh, Linh Tinh, Địa Không, Địa Kiếp,
+0.133	0.467	0.405	chủ về có một con trai nhưng khó nhờ.
+0.211	0.446	0.641	Phá Quân nhập cung tử nữ, con trưởng dễ bị phá tướng, hoặc
+0.133	0.423	0.300	nói cà lăm, sinh thiếu tháng.
+0.211	0.379	0.413	(15) Ảnh hưởng của các sao phụ, tá, sát
+0.207	0.336	0.109	- Lộc Tồn
+0.211	0.313	0.643	Chủ về nhị phòng, kế thất sinh con trai đắc lực, hữu dụng:
+0.133	0.291	0.719	con cái tính tinh cần thận, giỏi giữ tiền. Gặp sát tinh thì chủ về keo
+0.136	0.267	0.140	kiệt, bún xin.
+0.207	0.224	0.128	- Thiên Mã
+0.211	0.202	0.639	Chủ về xa con cái. Gặp Hóa Lộc, Lộc Tốn, con cái nên ra nước
+0.133	0.178	0.578	ngoài phát triển. Gặp "tam hóa cát", con cái ắt phát đạt.
+0.209	0.159	0.641	Thiên Mã hội tứ sát, các sao hình, kị, chủ về con cái không
+0.136	0.113	0.232	KHÂM THIÊN GIÁM BÍ CÁP
+0.799	0.110	0.043	285

@@ -1,0 +1,38 @@
+0.211	0.935	0.643	Tham Lang doc toa d hai cung Thin hoic Tuat, la "Thien La，
+0.140	0.913	0.111	Dia Vong"
+0.242	0.913	0.610	，se giam sac dao hoa; Khong gip cac sao sat, Ki thi chu ve
+0.137	0.892	0.715	thanh bach. Nir menh thi truoc hon nhan gip nhieu rae roi ve tinh
+0.136	0.869	0.051	cam.
+0.209	0.826	0.136	（10）Cur Min
+0.209	0.803	0.511	Chi ve thuong co dieu tieng. nen lay vo lon tuoi.
+0.209	0.781	0.645	Cu Mon co Thien Co ding cung. gip Hoa Loc, Hoa Quyin，
+0.136	0.759	0.466	Hba Khoa, chu ve nguai phoi ngau xinh dep.
+0.209	0.736	0.643	Cu Mon co Thien Ding d6ng do, chi ve nguoi phoi ngau
+0.133	0.714	0.352	xinh dep nhumng hinh khac sinh li.
+0.209	0.692	0.645	Cur Mon ua gip Loc Quyen, Ta Phu, Hiru Bat; chi vE chong
+0.133	0.669	0.357	phi quy da tai, su nghiep Ion lao.
+0.207	0.649	0.647	Cur Mon co Thai Duong dong cung, ngudi phai ngau tinh
+0.133	0.624	0.251	tinh ro rang, minh bach.
+0.207	0.602	0.645	Cur Mon gip Kinh Duong, Da La, Hoa Tinh, Linh Tinh, nam
+0.133	0.581	0.721	menh phain nhieu khac hai vo hoic sinh li. Lai gap Thien Hinh, nir
+0.133	0.558	0.721	menh chi ve khong cir hanh hon le, neu khong se nhifu lan len xe
+0.133	0.536	0.047	hoa.
+0.207	0.512	0.647	Cu Mon Hoa Ki, phan nhieu tinh cam vo vi, hay cai va.Nir
+0.133	0.491	0.721	menh nen lay chong Ion tudi, neu khong tinh cam de thay doi, co
+0.133	0.467	0.719	nguoi khac. Nam menh va nir menh truoc hon nhan deu de yeu
+0.133	0.445	0.647	ngudi da co gia dinh. Moi tinh dau thuomg khong tha ket hgp.
+0.207	0.422	0.647	Cu Mon doc toa d hai cung Ti hoac Ngo,chu ve vg cochi
+0.133	0.400	0.719	hurong cua dan ong. Gip Thien Khoi, Thien Viet, Ta Phu, Hiru Bat，
+0.133	0.379	0.719	Hba L6c, Hoa Khoa, Hba QuyEn, chi vE nguai phoi ngau co danh
+0.133	0.356	0.721	tieng hon menh tao; nir menh thuong gap nhimg tinh huong rac roi
+0.133	0.333	0.721	kho xir vE tinh cam. Gap Ta Phu, Hiru Bat nhumng mot sao d cung
+0.133	0.311	0.719	phu the, con mot sao d cung menh, chi ve sinh li; gip cat tinh thi gain
+0.133	0.288	0.721	nhau it ma xa nhau nhieu, hoic o rieng noi khac, nhung tinh cam lai
+0.132	0.267	0.099	hba muc.
+0.209	0.244	0.643	Cu Mon doc tpa d hai cung Thin hoac Tuat, gap H6a Ki, chu
+0.133	0.222	0.719	vE ngubi ph6i ngau lic nho gap nhieu trac tro, bat dac chi, hon nira
+0.133	0.199	0.719	con chuoc nhieu thi phi. Gip Ta Phu, Hiru Bat, chi vE tinh cam
+0.136	0.178	0.717	khong t6t. Khong co sat tinh thi chi vE ngudi phai ngau vat va lam
+0.135	0.157	0.052	viec.
+0.136	0.110	0.037	268
+0.470	0.111	0.382	TRUNG CHAUTU VI DAU SO - TAM HOP PHAI

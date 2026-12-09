@@ -1,0 +1,36 @@
+0.133	0.935	0.723	đin bị đó và, hoặc cha mẹ bị bệnh nặng: Thiên Tướng và Liêm Trính
+0.133	0.914	0.725	hội hợp với tử sát tinh thì lúc nhỏ có khắc; nếu gặp các sao hình, kị
+0.133	0.892	0.632	nặng thi chủ về rời xa cha mẹ hoặc làm con nuôi người khác.
+0.205	0.868	0.653	Thiên Tướng có Thiên Khôi, Thiên Việt, Tả Phụ, Hữu Bạt,
+0.133	0.846	0.723	Giải Thần, Thiên Đức, Thiên Vu, Thiên Thọ hội hợp, dù gặp các sao
+0.131	0.824	0.351	sát, kị cũng chủ vê được giải cứu.
+0.203	0.783	0.191	(12) Thiên Lương
+0.205	0.760	0.651	Thiên Lương hóa khi là "ấm" (che chỏ), nhập cung phụ mẫu
+0.129	0.739	0.119	là sao lành.
+0.205	0.715	0.653	Nếu có Hóa Lộc, Hóa Quyền, Hóa Khoa đồng độ hoặc hội
+0.129	0.693	0.727	chiếu, đều chủ về được cha mẹ che chở, mà còn có di sản; gặp Thiên
+0.129	0.669	0.727	Vu hội hợp thì càng đúng. Có điều, Thiên Lương không ưa có Lộc
+0.129	0.648	0.729	Tôn đồng độ, chủ về giữa hai đời có sự bất hòa; nếu lại gặp các sao
+0.129	0.624	0.394	sát, hình thi chủ về tranh chấp di sản.
+0.203	0.602	0.653	Thiên Lương lạc hãm, thông thường đều chủ về "hình
+0.129	0.580	0.182	thương khắc hại"
+0.203	0.556	0.653	Thiên Lương hội Kinh Dương, Thiên Mã, chủ về lúc nhỏ đã chia
+0.129	0.533	0.669	li với gia đình; nếu sát tinh nặng thì chủ về làm con nuôi hoặc ở rê.
+0.201	0.512	0.655	"Thiên Lương, Thiên Đồng" đồng độ, thông thường không
+0.129	0.489	0.729	chủ về "hình thương khắc hại". Không có sát tinh, gặp Thiên Mã, thì
+0.129	0.466	0.729	chủ về giữa cha con duyên phận bạc, hoặc cha thường xa gia đình,
+0.129	0.444	0.729	hoặc mệnh tạo rời xa cha mẹ. Có điều, nếu Thiên Đồng Hóa Kị, hội
+0.129	0.422	0.729	sát tinh, thì cũng chủ về có "hình thương", hoặc hai đời bất hòa,
+0.129	0.398	0.394	cũng có thể làm con nuôi người khác.
+0.201	0.376	0.657	"Thiên Lương, Thiên Đồng" đồng độ, chủ về lúc bé cha mẹ
+0.129	0.352	0.191	đã rời xa gia đình.
+0.203	0.332	0.657	"Thiên Lương, Thái Dương" đồng độ, hội cát tinh, chủ về
+0.129	0.308	0.727	không có "hình thương khắc hại"; nếu ở cung Mão lại chủ về được
+0.131	0.286	0.727	hưởng phúc ấm của cha mẹ; ở cung hãm thì sản nghiệp của cha bị
+0.131	0.263	0.723	tiêu ma. Nếu gặp sát tinh, vẫn chủ về hình khắc và chia li, nên làm
+0.131	0.238	0.316	con nuôi người khác hoặc ở rê
+0.203	0.197	0.144	(13) Thất Sát
+0.205	0.173	0.653	Thất Sát thủ cung phụ mẫu là sao ác, thông thường đều chủ về
+0.131	0.151	0.715	lúc nhỏ đã chia li với gia đình, hoặc cha mẹ có "hình thương khắc hại".
+0.472	0.105	0.384	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHẢI
+0.127	0.097	0.045	396

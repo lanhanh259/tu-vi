@@ -1,0 +1,34 @@
+0.194	0.936	0.161	（14） Pha Quan
+0.194	0.923	0.665	Pha Quan thi cung phiic durc, nhap mieu, chu ve gi quvel
+0.118	0.899	0.741	doan, do do cing it bi vat va. Neu Pha Quan lacham, pham am vi
+0.117	0.875	0.742	gi cing phai lao tam phi suirc, ma con thieu quyet doan, rit de si
+0.124	0.852	0.735	Shet Bay doi, cing chinh vi do dur, thieu guyet doam, mal Laim tang
+0.120	0.826	0.454	tinh huong boi roi kho xir trong cuoc doi.
+0.199	0.809	0.662	Neu Pha Quan co Vi Khic Hba Ki dong de, chu vE menh t8o
+0.118	0.783	0.742	de co nhimg quyet doan sai lam, o trong tinh trang mi mit, wi vay
+0.118	0.755	0.396	lam viec gi cing thuong bi tro ngai.
+0.199	0.739	0.665	Net Pha Quan co Liem Trinh Hoa Ki dong dG,chi vE khicain
+0.118	0.712	0.747	quyet doan lai khong quyet doan, hanh dong do dw, phan img sal
+0.118	0.690	0.652	laim, hanh dong khong mang lai hieu qua tot cho ban than.
+0.203	0.669	0.659	Neu Pha Quan thu cung phic dirc, khong co Hoa Ki dong do.
+0.123	0.643	0.742	ma hoi tir sat tinh, chi ve de chuoc buon phien,hanh dong van
+0.121	0.614	0.169	khong on dinh.
+0.199	0.596	0.670	Chi truvong hop Pha Quan co Tir Vi d6ng do mdi cd the co
+0.119	0.571	0.748	dugc tam trang say me, sinh hoat tinh than tot; nhumg neu co sat tinh
+0.119	0.546	0.491	hoi chieu, co luic cing dE bieh thanh qua da.
+0.199	0.501	0.251	3.3.12. Cung phu mau
+0.199	0.451	0.634	Trong Dau Sa, cung phu mau co bay•u sa vE luan doin：
+0.201	0.427	0.667	Mot la, luan doan duyen phan cia menh tao doi voi chame.
+0.119	0.403	0.727	cac tinh huong song chet ton vong, cat hung hoa phic cia cha me.
+0.199	0.381	0.671	Hai la, moi quan he gitra menh tao voi thuong cap, ong chi
+0.119	0.360	0.148	nhu the nao？
+0.199	0.331	0.671	Ba la, trong xi hoi phai co quan lai quan hat hoic cap chu
+0.119	0.306	0.750	quan trong cong vifc, ho cd the udc thic hanh dong Cia menh 1P0
+0.119	0.282	0.752	trong mot thoi ki. Nhimg quan lai quan hat hoac caip chi quan tong
+0.119	0.260	0.586	cong viec nay co moi quan he the' nao v6i menh tao？
+0.199	0.235	0.669	Trong ba diem tren, cung phu mau cua thien ban （hofic dp
+0.116	0.212	0.510	ban） chu yeu ding de luan doan diem "Mor
+0.199	0.186	0.672	Sau khi luan doan dugc tinh chat chi yau, van can phai cen
+0.117	0.164	0.754	str vao cung phu mau cia timg dai han va mai mot lunu nien （nhin
+0.117	0.139	0.752	ban） dE luan doan, dE xem cat hung hoa phic cia cha me o mdi te
+0.116	0.076	0.248	KHAM THIEN GIAM BI CAP

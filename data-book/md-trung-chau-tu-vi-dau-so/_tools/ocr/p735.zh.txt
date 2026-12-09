@@ -1,0 +1,60 @@
+0.152	0.933	0.724	Cing si t6t hon nira nam dau. Day la vi "Liem Trinh, Thien Phi" 6
+0.150	0.911	0.622	"Thien La, Dia Vong"， cho nen moi loi ich deu chi vE tur tir.
+0.230	0.889	0.645	Khuyet diem cua menh ban nay la d cung huynh de,cung
+0.150	0.867	0.723	giao hiru va cung phu the. Dac biet doi vdi nir menh, can phai xem
+0.148	0.844	0.396	trong tam trang cia nguoi phbi ngau.
+0.152	0.802	0.072	PHyMAL
+0.304	0.802	0.111	TI PHUC DLC
+0.466	0.803	0.039	NGO
+0.511	0.806	0.105	DIEN TRACH
+0.653	0.806	0.129	MUI SUNGHIEP
+0.823	0.807	0.045	THA1
+0.335	0.791	0.117	Tham L.ant •umg：
+0.517	0.790	0.099	Ihitn Doog how
+0.694	0.794	0.144	Vo Khir hiokiKluan
+0.515	0.781	0.078	（'v Mbn hdn
+0.694	0.782	0.123	Thitn Tubng mitu
+0.142	0.735	0.057	HMENH
+0.281	0.735	0.039	THIN
+0.694	0.738	0.087	GIAOHIL
+0.832	0.739	0.037	IA1
+0.150	0.723	0.101	Thutn Phu mutu
+0.694	0.725	0.119	Thdl Dueng nlhun
+0.144	0.711	0.162	Lkin1nnh iwimg-dic）
+0.694	0.713	0.121	Thitn 1.uaeg hinh
+0.144	0.666	0.084	HIY'NH DE
+0.279	0.667	0.039	MAO
+0.692	0.669	0.078	THIENDI
+0.819	0.669	0.045	TUAT
+0.144	0.654	0.095	v&chinb difu
+0.692	0.656	0.094	Thhr Sbt mutu
+0.144	0.598	0.070	PH! THE
+0.277	0.597	0.037	DAN
+0.324	0.598	0.060	TUTUC
+0.456	0.598	0.041	si
+0.507	0.598	0.078	TAI BACH
+0.659	0.599	0.107	Ti IAT ACH
+0.836	0.598	0.033	HO！
+0.144	0.584	0.097	Pah Oala Adm
+0.324	0.584	0.095	Va chisb difu
+0.507	0.584	0.074	Tu Mabinh
+0.692	0.585	0.099	Thifs Ce binh
+0.456	0.522	0.084	H.306
+0.211	0.481	0.665	"Liem Trinh, Tham Lang” Hba Loc ghp sat tinh & hai cung Ti
+0.136	0.456	0.741	holc Hoi: cung sy nghitp la "Vi Khic, That Sar'Hba Khoa; cung tai
+0.135	0.434	0.740	bach Ia "Tir Vi, Pha Quan' Hba Quyen co kem Da La hosc hoi hop
+0.133	0.411	0.741	voi Kinh Durong Da La: co tinh chat khong giir dugc dat dai nha cira
+0.133	0.386	0.739	cia ong ba, cha me. ma phai tu Lp. Cho nen dai han tot hon & tam
+0.133	0.364	0.432	phurong cia nguyen cuc. （Xem hinh 307）
+0.207	0.340	0.669	Ki cau tinh he nay thich hop voi cac nghe nghitp co lien
+0.129	0.318	0.748	quan dihn nghe thuat, hosc cong nghe: Bip dho hoa thi cing co tha
+0.129	0.294	0.746	thich hop vdi aur nghitp nghe thuat hosc nganh gisi tri, vui choi, tieu
+0.127	0.273	0.747	diing. Co difu cung tai bach la "Tir Vi, Pha Quan" ddng di vti Da
+0.123	0.248	0.754	La. chi vE bskmn dupc tfn nharng co hien turong co keo dai va khd
+0.123	0.225	0.754	tich hiy; con dok wE ban thin khbng mu8n thi tac mi phai tieu xai
+0.119	0.201	0.756	qus lon Cung Pioun the la Thin Phi; neu cung mtnh holc cung phic
+0.119	0.180	0.756	duic cd chc sao dho hoa, cfng chi vE thi hon nhumng vg chong civin
+0.117	0.157	0.758	con madeg vit tinb chon, chira dit khoht. Thai Durong Hba Ki den
+0.113	0.133	0.731	cung Bieo hira, dhi vE lhbeg alc huwc, mns con oo trarkh chip ngim.
+0.472	0.092	0.400	TBUING CHLAU TU VT BAU BO-TAN ROR PHA！
+0.111	0.080	0.039	14

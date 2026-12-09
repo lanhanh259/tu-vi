@@ -1,0 +1,34 @@
+0.212	0.920	0.576	cung phiic dirc, chu ve gitra vg chong thuong hay cai va vi tien bac.
+0.219	0.832	0.569	ohuong Kien, thi giuong ngi c6 the dat o phuong vi Kitn, tic la
+0.219	0.810	0.569	nuong tay bac; con dau phai o phuong vi T6n, tic la diu hurbng ve
+0.216	0.785	0.450	dong nam. ti ldc ngu mat se huing ve phuong Kien.
+0.275	0.765	0.509	（31） Xem ve nhi phong c the ding cung tir ni, neu cung tio
+0.219	0.743	0.565	ar phi H6a Loc nhap cung phu miu, chia ve 'ngubi ay" dsi xir to
+0.212	0.720	0.580	voi cha me. Neu cung tir nir phi H6a Khoa nhip cung menh, chi ve
+0.212	0.698	0.580	co the sding voi nhau din bac diau. Cung tir nir phi H6a Ki nhip cung
+0.212	0.677	0.580	tai bach, chi ve sau khi tsi hon tinh hinh tai chinh khong dugc tot. vi
+0.212	0.655	0.580	phi Hoa Ki nhap cung tai bach nen nhi phong ndm tien cia menh
+0.212	0.632	0.048	1ao.
+0.275	0.610	0.502	（32） Cung dien trach tyr Hoa Ki, hoic cung dien trach phi Ho
+0.230	0.590	0.546	I nhap cung phu mlu via xung cung tse ach, Ih tuong lic mho d
+0.219	0.567	0.387	mit gia dih, khong duoc cha me nudi day t0t.
+0.271	0.543	0.517	（33） Cung vi quan Joc ctia cung phu miu lh cung no b0k. phi
+0.216	0.523	0.576	Hoa Loe nhap cung phie dic cia nguyen cuc la tot; phi H6a Quyin
+0.216	0.497	0.572	nhip cung phdic dic thi vit va: phi Hoa Khoa nhip cung phac dir
+0.219	0.478	0.569	Hi cuoc sbing o mic trung binks: phi H6a Ki nhap cung phic dic
+0.216	0.453	0.089	khong tot.
+0.275	0.433	0.509	（34） "The”Hoa Ki xung "dung"， sau khi qua khoi cung b
+0.219	0.412	0.565	xung mGi tot. "Dung”Hoa Ki xung "the"， &t se xiy ra sur cd. MuGr
+0.212	0.388	0.580	bift sur c6 gi thi phai xem phi Hoa Lic nhap cung nio, xem cung
+0.216	0.367	0.572	phst xa ta cung nio, Luru nien phai din cung duroc Hoa Loc （dai van），
+0.212	0.345	0.580	H6a Quytn Idai vanJ. hay Hoa Khoa ［dai vin］ chitiu hose xung mei
+0.212	0.322	0.104	co hicu lyc.
+0.271	0.300	0.520	（35） Loc, Quyitn rol vio cing mot cung, dihn van sau thi
+0.216	0.277	0.576	kinong gip Loc, Quyin: Loc, Quyin Inam sinhl, hoic cung menh phi
+0.223	0.255	0.561	v6a Loc, Quytn, chia ra nhip cung huynh de va cung no boc, neu
+0.223	0.235	0.561	am vifc trong gibi nghe thuat dien anh se co thanh tuu. Hoa QuyEr
+0.223	0.212	0.558	ihap Thai Duong o cung phic dirc, chi ve thich xem dien anh hoz
+0.227	0.192	0.286	hich nghe nhac bing nhac khidien
+0.275	0.168	0.517	（36） Hai cung phu mlu va phic dirc la cung vi "tao hoa"， co
+0.219	0.147	0.572	the chi bien cuoe doi cia mot nguoi. Hai cung phic dic, thien di co
+0.494	0.102	0.297	TKENG CHAU TEVI DAU SO -TETHOA PHAI

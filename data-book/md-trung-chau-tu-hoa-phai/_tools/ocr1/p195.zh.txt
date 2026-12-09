@@ -1,0 +1,38 @@
+0.208	0.920	0.584	di, thuong thuong co the ngan chin mot cach hiru hieu nhimng nguy
+0.208	0.898	0.580	co di thuat o tren, hose co the vurgt qua hung hiem mot cach an loin，
+0.268	0.875	0.528	Noi chung, Hoa Khoa xust hien o cung thien di la noi co y
+0.208	0.853	0.587	nghia nhat, thuring se chi ve bat luin nam menh hay nir minh deu
+0.208	0.830	0.584	co the co mot nguoi tot lam ban den gia, khien cufc dbi cia menh
+0.208	0.808	0.587	tao khong dEn noi roi vio bat On ma phai so hai; lic binh thuing
+0.204	0.785	0.587	cling c6 cai nhin cao xa hon ngubi binh thuong, dE kitp nguori bu6c
+0.208	0.763	0.193	di tren con duing I6n.
+0.264	0.742	0.532	Dubi day xin tom tit cac y tuong co ban cia truong hop Hoa
+0.208	0.720	0.357	Khoa ［nim sinh］ o cung thien di nhur sau：
+0.268	0.698	0.528	（1） NEu ly H6a Khoa de luan v'e cach nhin vin de, thi chi ve
+0.208	0.675	0.587	ngubi nay co cach phan dodn va suy nghi hop li. Dubi anh huong
+0.208	0.652	0.587	cia Hoa Khoa & cung thien di, menh to doi voi tien do tuong Jai
+0.208	0.630	0.584	diu co tinh todn hop Ii, khong roi vho mo mong cao xa, ft co cich suy
+0.208	0.608	0.532	nghi khong tuong. ma co the vach ra kE hoach mot cach hop 1i.
+0.268	0.585	0.528	（2） Vi Hoa Khoa chi vi cong danh, danh tiing: nen truing
+0.208	0.562	0.587	hop Hoa Khoa d cung thien di, menh tao co udc vong danh tlling va
+0.208	0.542	0.587	hoe vin kha cao, co the si di du hoc, di xa d& hoc hoi. hode vi moe li
+0.208	0.517	0.587	tuong cong ich nho do mi dau tur thoi gian. Cang vi luc tac dong cua
+0.208	0.495	0.584	Hoa Khoa, nen chc hinl vi tqo tde cia menh tqo deu pha hop voi
+0.208	0.472	0.249	nguyen tdc "tifn timg bude”，
+0.268	0.450	0.528	（3） Cung thien di Ja dai bieu cho toin be hoin canh Ion ben
+0.208	0.427	0.587	ngoai, truong hop co Hoa Khoa, la menh tgo o ben ngodi dugc bao
+0.208	0.405	0.584	ve yen on, hoin chnh nol d cia menh tqo heim khi xdy ra chuyen gi
+0.212	0.382	0.584	ki la. Noi mot cich khac, ban than menh too Ia ngubi quan tir khiem
+0.208	0.358	0.587	t6n, toin bo hoin cinh chung quanh cing ngitm chuyEn bitn tuong
+0.212	0.335	0.030	I.
+0.268	0.313	0.528	（4） Vi cung thien di co Hoa Khoa, nen bat luan la di choi xa
+0.208	0.292	0.584	hay di cong tic xa, trude do menh tao deu co kE hoach chu dho ti mi，
+0.208	0.268	0.587	vi theo kE hoach ma lam. Vi vay, vife di cong tac xa cda ho kh6ng
+0.208	0.247	0.587	phai himg dau lam d6. Ngosi ra, titp theo y （3）， toin be hoan canh
+0.208	0.223	0.587	bin ngoai deu d trong tinh huong kho xay ra chuyen bat ngo, cho
+0.212	0.202	0.435	nen ngim bso van di xa hay ra bin ngoai la tot dep.
+0.271	0.180	0.520	（5） Cung thien di la cung vi khi s6 cia cung phic dirc, ma
+0.212	0.155	0.580	cung Phic dicc la ding de luan doan EQ quyet sach trudc khi hanh
+0.212	0.135	0.584	ding va thoi gian dau cia su img bifn; vi vay, cung thien di dong
+0.212	0.085	0.033	196
+0.494	0.092	0.297	TRLNG CHAU TIVI DAU SO-TIHOA PHAI

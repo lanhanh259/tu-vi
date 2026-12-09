@@ -1,0 +1,28 @@
+0.279	0.920	0.413	Cung tai bach phi Hoa Quyen nhip cung lit ac：
+0.275	0.898	0.513	Rat thich kiem tien, vi kitm tien ma luon bfn ron, khong tir vat
+0.216	0.877	0.569	vi; cing se tieu xai tien cho vifc hrimg thu, rat rong rai voi ban than，
+0.216	0.853	0.569	se plo tnrong nguon lue tai chinh cia minh, toan thin ding foan do
+0.216	0.833	0.517	cao cap: se dtn nhumg noi vui choi giai tri, tinu sac, de kiem tien.
+0.275	0.788	0.428	Cung tai bach phi Hoa Quyin nhip cung thien di：
+0.271	0.767	0.517	O bin ngoii duoc nguoi ta ha tro, khang dinh: co thedua vio
+0.212	0.743	0.576	tai nang. nghie chuyin mon de ginh co hpi kitm tien; co the tu lsp
+0.212	0.722	0.576	co nghiep. co bieu hien rat uu ti, c nhieu co hbi, ra ngodi kitm dugc
+0.212	0.700	0.100	nhieu tien.
+0.283	0.655	0.401	Cung tai bach phi Hoa Quyin nhip cung no boc
+0.279	0.635	0.502	Muon kitim tien phai cenh tranh voi ban be; co thE hop tas
+0.223	0.612	0.558	voi ban be, nhumg ban be ndm quyien ve tai vw. co the phat trien; cai
+0.223	0.590	0.390	han chon ban be, dua vio ban be ma kitim ttn.
+0.275	0.543	0.435	Cung tai bach phi Hoa Quyien nhap cung guan I0c：
+0.271	0.523	0.517	Thich diu tur, sau khi ktim duge titn se tdl ting voin, su
+0.215	0.502	0.573	nghitp Kon, thanh qus tot dep, co the phat trien nhftu hukng hose
+0.216	0.478	0.275	phat tridin theo kifu day chuyitn.
+0.275	0.433	0.446	Cung tai bach phi H6a Quyin nhap cung dien trach：
+0.271	0.410	0.517	Rit ham mu6n diu tu, co the dfu tur bit dong sin, kifim duyc
+0.216	0.390	0.572	tien se tsi diu tur, vin dung tien bac hop Ii, biet tich Jiy. se mua t5u
+0.208	0.365	0.561	nhi cira, co nhiteu bit dong sin; nug cing de bi ngvti ta giat.no.
+0.212	0.257	0.260	nghigp cia ngvoiphdinghu.
+0.279	0.212	0.431	Cung tai bach phi Hoa Quyin nhap cung phu miu：
+0.275	0.190	0.506	Biet kifrn tien, co the kinh doanh hosc Jam vifc trong link
+0.219	0.168	0.561	vuc vin hoa giho duc, si co phat trien: ldc cip bach cian ding tien，
+0.216	0.147	0.335	se duoc ban be hoic truong boi tro luc.
+0.216	0.102	0.156	KHAM THIEN B NGII

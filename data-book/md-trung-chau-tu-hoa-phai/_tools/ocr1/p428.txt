@@ -1,0 +1,22 @@
+0.216	0.918	0.413	biết tiêu xài tiền, tiêu xài nhiều ít chẳng quan tâm.
+0.271	0.895	0.517	Mệnh tạo cũng sẽ tự mua bắt động sản, nhà cửa sang trọng
+0.216	0.873	0.572	cũng sẽ bán nhà; có thể làm nghệ liên quan đến bất động sản hoặc
+0.216	0.785	0.572	bên ngoài, thuộc loại đào hoa nhục dục. (Xin xem thêm mục liên
+0.216	0.762	0.190	quan trong chương 6)
+0.279	0.718	0.424	Cung điên trạch phi Hóa Lộc nhập cung phúc đúc:
+0.275	0.697	0.509	Có thể thừa kế tố nghiệp, giàu có, cuộc sống sung túc, có
+0.216	0.673	0.152	phước để hưởng.
+0.275	0.630	0.435	Cung điên trạch phí Hóa Lộc nhập cung phụ mẫa:
+0.275	0.607	0.509	Cha mẹ tính tình rộng rãi, độ lượng: mệnh tạo có thế thừa kế
+0.216	0.572	0.569	tổ tá hếp tưộc sống sung hác, có thể được gia đình quan tâm chăm
+0.271	0.518	0.316	(2) Cung điên trạch phi Hóa Quyền:
+0.275	0.473	0.431	Cung điễn trạch phi Hóa Quyền nhập cung mệnh:
+0.275	0.450	0.513	Dòng họ có tố nghiệp, mệnh tạo có thế được thừa kế sản
+0.212	0.428	0.580	nghiệp của tố tiên, nhưng sẽ xảy ra tranh chấp thị phi; sẽ mua thêm
+0.216	0.403	0.576	bất động sản, lúc xoay chuyến võn liếng bị trở ngại, có thế dùng bất
+0.212	0.383	0.186	động sản giải quyết.
+0.268	0.327	0.524	Cung iên tháp chi th tp hành nh ập cung ny h đr giúp
+0.212	0.293	0.141	của anh chị em.
+0.264	0.270	0.524	Lúc phân chia tài sản của dòng họ, sẽ có hành vi tranh chấp
+0.212	0.248	0.071	tài sản.
+0.216	0.095	0.152	KHÂM THIỂN BÍ NGHI

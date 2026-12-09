@@ -1,0 +1,33 @@
+0.222	0.938	0.117	- Chu gải:
+0.222	0.916	0.622	Thất Sát ở hăm địa, hoặc Phúí Quân không có sao lộc, đều ứng.
+0.218	0.872	0.158	- Nguyên vàn:
+0.224	0.851	0.177	*#*****.
+0.220	0.827	0.335	Thiit Set trâm ngàm phục bết vinh
+0.218	0.806	0.144	- Dịch nghĩa:
+0.218	0.783	0.476	Thất Sát trảm ngâm thì phác mà không vinh.
+0.216	0.761	0.115	- Chủ giải:
+0.214	0.741	0.657	Đậy là nói vẽ nữ mệnh. "Trăm ngâm" là hăm địa ở hai cung
+0.138	0.719	0.129	Tị hoặc Hợi
+0.209	0.672	0.163	- Nguyên văn:
+0.214	0.650	0.177	t*e**t*
+0.214	0.626	0.320	Thiết Sứt lầm thản chang thị yễu.
+0.207	0.604	0.144	- Dịch nghĩa:
+0.209	0.581	0.489	Thit Sát đến cung thản, rốt cuộc là yếu mạng.
+0.207	0.558	0.119	- Chú giải:
+0.209	0.536	0.659	Đây là nói Thất Sát thủ cung thân, nẽu đại hạn hoặc ku niên
+0.131	0.512	0.739	đến cung thân gip "Thit Sát, Phá Quân", Là "trúc la tam hạn". Tuổi
+0.131	0.489	0.628	trẻ mà gặp vận hạn này chủ về yếu mạng hoặc bệnh nặng.
+0.203	0.443	0.162	- Nguyên vin:
+0.209	0.422	0.331	t**E8d.*1bsita
+0.207	0.399	0.550	Thall Sit den car pleic dic, vút nhôn thiết kị tiện vô rgni.
+0.203	0.376	0.146	- Dịch nghĩa:
+0.205	0.352	0.661	Thit Sắt độc tọa ở cung phúc đức, nữ mệnh rất kạ, chủ về hèn mọn.
+0.201	0.329	0.123	- Chú giải:
+0.207	0.307	0.234	Câu này hơi võ doán.
+0.199	0.259	0.165	- Nguyên văn:
+0.207	0.238	0.505	t/9m**.+1^****.**t
+0.205	0.214	0.665	Thall Sit shei ceide, tu hapr Kk Desneg, Ngp sineh whin Mão Diu
+0.127	0.190	0.310	cng en mbale dei hung wong.
+0.201	0.167	0.152	- Dịch nghĩa:
+0.201	0.145	0.669	Thuit Sắt taả minh, năm hạn là Kinh Duong người sinh nim
+0.454	0.100	0.415	TRUNG CHẢN TỪ VI GẢN BÒ - TAM LỢP PHẨU

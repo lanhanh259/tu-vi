@@ -1,0 +1,37 @@
+0.271	0.920	0.520	（21） NEu cung manh cia dai van c6 Hba Loc, can cung minh
+0.212	0.898	0.580	la Nham chuyen phi hoa nhap cung Binh khien Liem Trinh Hba Kio
+0.212	0.877	0.580	cung Mui va xung cung Siru, la y tuong: bat dau tir nam Mui, cic
+0.212	0.853	0.580	nam Than, Diu. Tuat, Hoi, Ti, Siru deu khong tot, xau nhat la nam
+0.212	0.832	0.167	Suru （cung bi xung）.
+0.271	0.808	0.520	（22） Cung quan Ioe cua dai vin phi Hoa Quyien nhap cung
+0.216	0.785	0.576	Din chitu cung Thin; Hoa Quyin Ia khai sang. co the doin biet lic
+0.208	0.765	0.487	Iuu mien den cung Than se hop tic lam in vGi ngubi khac.
+0.268	0.742	0.528	（23） Cung tai bach cia dai vin phi Hoa Lic nhip cung phu
+0.212	0.720	0.584	miu hodc cung tat ach, duyin kim tfien thude ve nginh vin, nhu
+0.216	0.698	0.584	day hoc, v.w.. Nfu phi Hon Loc nhip cung menh cia nguyen cyc
+0.212	0.678	0.572	hay cung phic dic cia nguyen cuc, thi c6 thei buon bin kinh doanh.
+0.275	0.653	0.517	（24） Cung tai bach cua dai vin phi Hoa Loc nhip cung quan
+0.212	0.632	0.580	IGc cia nguyin cuc holc cung phu the cia nguyen cuc, thi di lam
+0.212	0.610	0.580	hurong luong thi tGt hon. NGu phi H6a Loc nhap tuyen "tir dien"， thi
+0.216	0.587	0.576	chi ve hop tic lam an voi nguoi khac kha t6t. NEu phi H6a Loc nhip
+0.216	0.563	0.576	tuytn "huynh no" cia nguyin cuc, cang cha ve hop tdc lam in kha
+0.212	0.542	0.580	t6t. Ntu phi Hoa Loc nhip tuydin "menh di" cia nguyin cuc thi nen
+0.216	0.518	0.502	phat trien ve vin nghuiep. hodc lam nghie moi gidi thi t6thon.
+0.271	0.497	0.520	（25） Cung phic dic cia dai van co Hon Ki, khong duoc xung
+0.216	0.475	0.576	cung phic dic cia nguyen cuc, diy lh nhb ma xung lon, tai dch
+0.212	0.453	0.580	nghiem trong. Nguoc lol, nfu cung phic dirc cia nguyen cuc c6 H6a
+0.212	0.430	0.558	Kixung cung phic dic cia dai vin. trong han niy c tuong tu sit.
+0.271	0.408	0.520	（26） Lic cung phu the cia luru nien diin tring diep voil cung
+0.212	0.385	0.580	phu the cua dai vin, mi cung phu the cia dai vin phi Hoa Khoa
+0.216	0.365	0.569	nhap hodc chitiu cung menh cia luru nien, thi trong luu nien nay si
+0.216	0.342	0.569	ket hon, nhung vin cin xem cung phu the cia nguyen cuc phi Ho
+0.216	0.320	0.498	Ki nhap cung nio, xem Iuru nien di vugt qua chua moi tinh.
+0.271	0.298	0.517	（27） Lic lunu nien tring diep voi cung phu the cia dai van，
+0.212	0.275	0.580	ma cung phu the cia dai van phi Hba Ki, hoic cung phu the cia luru
+0.212	0.253	0.580	nien phi Hoa Ki. la chu ve co tuong ngogi tinh. Cung phu the phi
+0.212	0.232	0.580	H6a Ki nhap cung menh, gip luc aung menh lai ty Hoa Ki, la chu ve
+0.212	0.208	0.182	khong duge ket hon.
+0.275	0.188	0.513	（28） Cung phu the phi HGa Loc nhip cung tit ach, con phi H6a
+0.216	0.167	0.539	Kinhap cung huynh de, la chi ve vo se om titn vi nha cha me ruabt.
+0.271	0.142	0.517	（29） Cung phu the phi H6a Ki nhip cung tai bach va xung
+0.751	0.092	0.030	619

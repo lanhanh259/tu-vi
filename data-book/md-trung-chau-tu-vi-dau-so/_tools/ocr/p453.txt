@@ -1,0 +1,58 @@
+0.194	0.938	0.106	Phiên âm:
+0.195	0.916	0.324	Mệnh ngộ Li minh cùng thọ tinh,
+0.193	0.894	0.321	Nhất sinh vinh đạt mộc ân thâm,
+0.193	0.869	0.331	Phi đằng hông hộc thanh tiêu cận,
+0.190	0.848	0.358	Khi tượng đường đường thị để đình.
+0.191	0.822	0.121	Dịch nghĩa:
+0.191	0.802	0.368	Mệnh gặp Nhật sáng thọ tinh vây,
+0.189	0.778	0.320	Một đời vinh hiễn tăm ân sâu,
+0.191	0.755	0.376	Chim hồng cao bay mây xanh ngát,
+0.189	0.732	0.431	Khí tượng đường đường hầu đế vương.
+0.124	0.682	0.076	HUYNH ĐỆ
+0.261	0.687	0.023	TI
+0.293	0.688	0.050	MẸNH
+0.431	0.691	0.039	NGO
+0.472	0.692	0.093	PHỤ MẢU
+0.620	0.688	0.144	MÙI PHÚC ĐỨC
+0.125	0.670	0.107	Thiên Trơng bình
+0.294	0.677	0.121	Thiên Lương miếu
+0.480	0.677	0.121	Liêm Trinh miếu
+0.803	0.684	0.049	THÂN
+0.483	0.666	0.107	Thất Sát vượng
+0.125	0.612	0.066	PHU THẺ
+0.240	0.616	0.041	THIN
+0.674	0.615	0.107	ĐIÊN TRẠCH
+0.815	0.611	0.037	DAU
+0.127	0.600	0.074	Cy Món bình
+0.123	0.541	0.052	TỪ NỮ
+0.242	0.543	0.041	MÃO
+0.669	0.537	0.123	Sin Đàng linh
+0.801	0.540	0.054	TUAT
+0.125	0.525	0.076	Từ Vi nượmg
+0.127	0.515	0.094	Thue Lang hinh
+0.123	0.467	0.072	TÀI BẠCH
+0.240	0.471	0.121	DÂN TẬT ÁCH
+0.421	0.472	0.045	SUU
+0.468	0.472	0.090	THIÊN DI
+0.642	0.471	0.122	TÍ GIAO HỮU
+0.821	0.469	0.035	HỢI
+0.125	0.454	0.094	Thiês Co vupng
+0.290	0.458	0.105	Thiên Phù miếu
+0.478	0.459	0.117	Thải Dương hàm
+0.671	0.457	0.103	Vũ Khúc hình
+0.127	0.443	0.080	Thu Âm nhàn
+0.671	0.444	0.109	Phá Quán binh
+0.431	0.390	0.080	H. 110
+0.181	0.344	0.682	Trong khẩu quyết của người xưa, thuyết "Thiên Lương cư
+0.127	0.320	0.735	cung Ngọ, làm quan thanh cao hiển đạt" (Lương cư ngọ vị, quan tư
+0.127	0.295	0.733	thanh hiến /41, đi1 do ng xư cn c vào cổ luận
+0.127	0.272	0.736	"Tá đễ tọa quyên uy" # à tr i, "Chức vị lâm vu phong" 4: 1ż Về 7 & mà
+0.127	0.248	0.064	suy ra.
+0.191	0.222	0.672	Theo phái Trung Châu Vương Đình Chi, tuy ba chính diệu
+0.129	0.197	0.732	Từ Vi, Thái Dương, Thiên Lương đều ưa ở cung Ngọ, nhưng cũng
+0.131	0.173	0.730	đều có khuyết điểm chung, đó là cao ngạo quá đáng, cho nên tiếng
+0.131	0.150	0.685	tăm càng lớn thì tình huống khó xử cũng theo đó mà càng nhiều.
+0.193	0.124	0.672	Người Thiên Lương ở cung Ngọ, nếu có sao cát hội hợp, địa vị
+0.133	0.101	0.730	xãi hội có thể khá cao, nhưng tính cao ngạo cũng có thể vì vậy mà lớn
+0.136	0.064	0.029	456
+0.446	0.055	0.417	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHẢI

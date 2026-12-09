@@ -1,0 +1,28 @@
+0.216	0.785	0.572	mot chir s6, do Tir Vi Dliu s6 la tuong khbi tir st, co s6 trubc Foi
+0.216	0.760	0.126	moi co tuong.
+0.268	0.740	0.520	"Tiong" cia Tir Vi Dsu St khong phti la "thien tuong" cin Tir
+0.212	0.717	0.572	Vi vien, ma ta "turong dien hoa" ctia 15 sao hinh hda difu. Diu S6 la
+0.219	0.697	0.565	phuong phap tinh toin con s6"15" cia Hih BO, Lac Thu ma thoi. Tinh
+0.219	0.677	0.565	ditu （500） l5y "so" co nguion gie tir Hh Bt, liy "hurong" hh bat nguion tir
+0.212	0.652	0.524	nga hanh,vi che soo nhip vbo 12 cung phii theo cuc s5i nga hanh.
+0.271	0.630	0.271	Mubi lSm sno bii b6 6 nhur snu：
+0.271	0.608	0.517	Ben trai la duong: Thhi Duong. Va Khic, Thien Biong, Liem
+0.216	0.587	0.145	Trinh, Thiin Co.
+0.268	0.563	0.517	Bin phti li am: Thai Am, Tham Lang, Cur Mon, Thien Luong
+0.216	0.542	0.093	Pha Quan.
+0.271	0.518	0.506	Trung uong: Tir Vi, Ta Phu, Httu Bat, Van Xurong, Vin Khic.
+0.271	0.472	0.513	Ting s6 sao hop voi s6 "15" cia Ha Lac Dich Ii. Trong do co
+0.219	0.452	0.565	10 sao Ih bai bd theo thuydt nga hinh, con 5 seo trung uong Ia bai
+0.216	0.420	0.572	DsHhnen Ckes tah ettu （ano） ti phat co bil bono. Bht Bis ano li theo
+0.216	0.385	0.572	y nghia "thien dja hop nhae"， boi vi con ngubi （nhan） la cim thu khi
+0.234	0.363	0.532	n trii.dsit （thien din） ma sinh ra, troi dat co gi con nguol c6 cai C
+0.234	0.342	0.535	o nen vin dung nguyin li "thien dia hop nhat" chinh la dE s
+0.223	0.317	0.331	Iung vio viec doin menh cia con ngurdi.
+0.212	0.252	0.576	nghic. Khi - thien can, van - dia chi, cho nen goi la "ngi khi, luc
+0.216	0.230	0.572	vain. Noi ve tugng， "10" 1a khi s6， "12" th cung， "15" 1 "vien"： 12
+0.212	0.207	0.572	phuong vi da co, do chinh la 12 loai tuong cia khong gian, cho nen
+0.216	0.185	0.572	con goi la "cung vien". hay "cung chirc". Mbi mit cung deu co ten goi
+0.216	0.165	0.550	"chie ning" cia no, dai bieu cho"st cia nd, sau d6 mdi bai b6 sao.
+0.271	0.142	0.517	Tai sao phii lap "cug chic dE bai b6 sao? Trubc tien ching
+0.216	0.098	0.156	KHAN THIEN BA NGHI
+0.758	0.088	0.022	13

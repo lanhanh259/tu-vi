@@ -1,0 +1,37 @@
+0.138	0.935	0.717	mieu va co sao phu, ta cat hoi chieu, van chi ve hieu su, thich thi phi，
+0.138	0.912	0.715	ma con da nghi va hay do ki. Cho nen kho tranh phai lao tam phi sirc
+0.133	0.890	0.536	lo lieu nhieu viec, viec gi cing muon dich than lam.
+0.209	0.867	0.643	NEu Cu Mon Hba Ki, thi tinh da nghi cang ning. hanh dong
+0.133	0.845	0.719	thuong do du, lam viec hay bo do nira chirng. Neu lai gap Thien Ca
+0.136	0.822	0.717	dong do thi tinh hay thay doi nira chimg truoc khi cong viec hoan
+0.133	0.800	0.721	thanh cang manh, dan den hao phi tinh than, ma con nay sinh su hai
+0.133	0.778	0.719	tiec trong long va khong git chir tin voi nguoi khac; du Cu Mon
+0.133	0.756	0.437	khong Hoa Ki, mirc do cing chi giam nhe.
+0.209	0.733	0.643	Cur Mon thi cung phic dirc, co sao phu, ta cat hoi chieu, chi
+0.133	0.711	0.721	ve duroc huong thu sinh hoat vat chat, nhumg tinh thain van it khi
+0.133	0.688	0.721	cam thay thoai mai. Can phai co Thien Dong dong do, moi co the
+0.133	0.666	0.719	cam thay tam an thain yen, khong co cai tam nghi ngo, thay doi va
+0.133	0.644	0.082	hoi tiec.
+0.205	0.621	0.647	"Cu Mon, Thai Duong" dong do, tuy Thai Duong co the giai
+0.131	0.599	0.721	"am" cia Cu Mon, nhumg Thai Duong la sao hieu dong, troi noi, nen
+0.133	0.578	0.674	du co the lam tang huong thu, nhumng van chi vE lao tam kha ti.
+0.207	0.554	0.645	Cu Mon thi cung phic durc, neu co Kinh Durong, Da La, Hoa
+0.133	0.532	0.719	Tinh, Linh Tinh dong d6 hoic hoi chieu, thi cai tam thi phi nghi ki
+0.131	0.509	0.721	cang them ning, tao ap luc ve tinh than. Neu gap cac sao hinh, ki, thi
+0.133	0.487	0.719	nhieu dieu tieng hi, thuong gap phien phirc, khien than tam deu
+0.133	0.465	0.092	met moi.
+0.205	0.420	0.191	（11） Thien Tuong
+0.207	0.397	0.645	Thien Tuong thu cung phic durc,nhap mieu, la nguoi chinh
+0.133	0.375	0.719	truc, rong rai, co tinh than chinh nghia, giau long cam thong. NEu lac
+0.133	0.353	0.719	ham, thi de roi vao chi nghia li turong, lic hien thuc khong nhu li
+0.133	0.332	0.721	huong thi long khong yen, dE kich dong, do do thurong xay ra thi phi
+0.133	0.309	0.128	phien phirc.
+0.209	0.286	0.641	Cho nen, Thien Tuing toa thi cung phic dirc, rat ki co Vi
+0.136	0.264	0.719	Khiic hay Pha Quan vay chieu, chi va dE kich dong, hoac bon ba vat
+0.136	0.242	0.717	va de cau dat toi li turong. Neu co them Dia Khong Dia Kiep dong
+0.133	0.220	0.719	cung thi li turong lai roi vao khong tuong, lau ngay de bitn thanh nam
+0.133	0.198	0.676	mo glica ban ngay, nhieu khong tudng ma it co hanh dong thuc te.
+0.209	0.175	0.643	Thien Tuong rat ua dugc Hba L6c, Hba QuyEn, Hba Khoa
+0.133	0.153	0.719	（dac bift la co Thifn Phi Hba Khoa hoi chieu）， lai dugc cac sao phu，
+0.133	0.107	0.041	384
+0.470	0.109	0.382	TRUNG CHAU TU VIDAU SO-TAM HOP PHAI

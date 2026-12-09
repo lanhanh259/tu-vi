@@ -1,0 +1,32 @@
+0.349	0.919	0.346	Cho nin cung chic va cuing Vi co len quan rat mat thuet vos
+0.308	0.899	0.387	phi tinh ti hoa, thong thuirg ngubi mGi hoc Bsc phai Ti Vi Diu S6|
+0.308	0.877	0.364	rat de bo sot hoic khing biet ro su bitn hoa gira ching voi nhau.
+0.349	0.835	0.346	1.1.1. Phin bigt him nghta co tinh chuyfn thugc cia cung
+0.308	0.815	0.095	chic.vi cung v
+0.351	0.773	0.290	（1） Ham nghia co tinh chuyen thuoc cua cung chuc/
+0.349	0.751	0.346	Ti Vi Dfu S5 tuy Lh hoc thuyet cia Dyo gia, nhung vE mat
+0.308	0.731	0.387	thiet ke toln bo chinh the deu Ily "con ngubi™ Lam dsi tuong dE bifu
+0.308	0.709	0.385	hien, Theo quan nifm cin DSu S5, doi ngubi se tifp xic voi 12 pham
+0.308	0.685	0.385	tri. dih thinh 12 cung chic. Col lh -chak'， I dE phin bift cr
+0.308	0.663	0.385	pham tru cua su vifc, co chuc danh moi dugs phu cho cong n.ing
+0.308	0.643	0.387	Noi mot cich khac, co chic danh mol co cong ning va phom vi cia
+0.308	0.621	0.387	viin de thuc tf, giia ching voi nhou gilng nhu thai cve im duong
+0.308	0.599	0.067	luong nghi，
+0.349	0.577	0.346	Mubi hai cung chic, ti cung minh diim nghich theo thir tu
+0.308	0.556	0.385	Ia: cung huynh de, cung phu the, cung tir nG, cung tii bach, cung tit
+0.308	0.532	0.385	ach, cung thitn di, cung no bos. cung quan loc, cung din trach, cung
+0.310	0.510	0.379	phic dirc va cung phu miu. （Mubi hai cung cia Dliu S6 win bal
+0.308	0.488	0.385	nguon tir Qud Lao Tinh tong, sin gol cin 12 cung ban dfu cia Qus
+0.308	0.466	0.221	L.o Tinh tong c6 hoi khAc vGi DEu S5n
+0.346	0.443	0.346	• Co hai nguyen nhin khiin 12 cung chirc dupc xtp theo
+0.308	0.421	0.385	chieu nghich: Mot lh, Deo gia chudng im, nghich la Sm. Hai la, tir
+0.308	0.399	0.385	xura dong thbi gian vin chuy tn theo chifu thugn; con 12 cung sur tinh
+0.308	0.375	0.385	cia con ngubi la thube "khdng gian' nen durpc bai b6 theo chieu
+0.305	0.354	0.387	nghich; moe thuin mot nghich goi lh "thien nhin tuong di"， moi co
+0.308	0.332	0.385	the so hoa vi cing. Netu di theo chifu thujn thi chi co mot 15 hop
+0.308	0.308	0.385	don nhat, cho nin bay b6 nghich la khsi niem rat quan trong cia Dau
+0.349	0.242	0.277	（2） Ham nghia c6 tinh chuyin thupc cia cung vi：
+0.349	0.199	0.344	“Vi" la vi tri, cung vi tie la "tinh bin" cia Tie Vi Diu S6.
+0.308	0.177	0.387	Cung vi cia tinh ban ia bat ding c dinh. Tinh ban bitu thi phurong
+0.308	0.140	0.351	'Xin Ooc thtm Nighibr cih Tiek Mieh Aoc cin oing the gil Nguyen Anh VE，
+0.308	0.109	0.077	THIEN CO LUAN

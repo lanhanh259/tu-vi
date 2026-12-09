@@ -1,0 +1,34 @@
+0.308	0.919	0.387	cung tir nir, ma cung tir nir co H6a Ki ［nlm sinih］ va sit tinh, la y
+0.308	0.899	0.190	tuong: con cai co phic phin kim.
+0.346	0.877	0.351	• Cung tir nir phi H6a Ki nhip cung ti chinh cia cung tie nir
+0.308	0.855	0.387	（hofc cung vi tit ach cia cung tie ni） lai gip H6s Ki ［nim sinh）， lag
+0.308	0.833	0.387	tuong: con chi d& bi t6n thuong （Sso H6a Ki ［nim sinh） thube tinh he
+0.308	0.811	0.387	Nam Diu thi con trai bi, H6o Ki ［nim sinh） thude tinh he Bac Dfu thi
+0.346	0.768	0.349	• Luc tuytn "nir difn' cia lunu nien tring ditp voi tuyin "phu
+0.308	0.746	0.387	a （cung vi quan Ife cis cung tir na） cin nguyin cvc gip cung
+0.308	0.726	0.387	mfnh cia dgi vin co sft tinh va Hoa Ki （luru nienl nhjp cung, la chi
+0.308	0.705	0.144	vE con chi df ghp tai nan
+0.346	0.684	0.349	• Cung tir nir c6 Ti Phu holc Hiu Bit gip sdt tinh, cung phu
+0.308	0.660	0.387	tte phi Hoa Ki nhap cung tir na, lh chi ve con chi df bi cha duong
+0.305	0.638	0.123	hay me kEngugcdui，
+0.346	0.616	0.349	• Hoa Ki ［nim sini） o tuytn "ti difn' ， nfu cung dien trad
+0.308	0.594	0.387	xung cung tie na thi con chi da sw. nfiu cung tie nir xung cung dien
+0.308	0.572	0.138	trach thi gia trach da su：.
+0.346	0.551	0.349	• Ni menh. lic cung tit Ach cie dai vin tring ditp vol cung
+0.308	0.530	0.387	nir nir cia nguyin cuc, thi nin chi y con ciil phing tai nan bat ngo，
+0.305	0.508	0.146	hote mdc bfnh phu kh6a
+0.346	0.487	0.344	• Hoa Ki ［nam sinh） o cung tu nur cua nguyen cuC Gal var
+0.308	0.468	0.382	dthn cung tir ni lai tu Hos Ki la g tuong. con chi ft o6 vin dE （sod
+0.308	0.444	0.387	Hoa Ki thube tinh he BSc DSu la con ghi bl, con thubc tinh he Nam
+0.305	0.423	0.387	Diu la con trai bi）： nlm img nghifm: cung ti niz cia iunu nien co Hba
+0.308	0.401	0.387	Ki ［dei vinl la y tuong: con chi di trube holc bi tai nan nghiem
+0.308	0.379	0.036	trong-
+0.346	0.357	0.349	• Hoa Ki ［nim sinhj o cung dkin trach xung cung tir na, hojc
+0.308	0.335	0.387	H6s Ki ［dai vinl nhip cung thien di xung cung minh: nim img
+0.308	0.315	0.387	nghiem Neu cung minh cia luna nitn c6 H6a Ki （dgi van） lry
+0.308	0.293	0.385	nuong: mfnh tgo gip tai nans nfu tuyin "tir difn" cia luru nitn co
+0.305	0.273	0.269	H6a Ki ［dai vin］， la g tuong:con cai ghp tai ngn.
+0.346	0.251	0.346	- Cung tir nir cia nguyin cuc （can At） c6 Thhi Am tu H6a K
+0.308	0.227	0.385	cung tie nir aia dai vin tur Hoa Quyin hobe tu Hoa Ki sao Hoa
+0.308	0.207	0.385	QuyEn thufe tinh he Nam Dfu holc sao Hoa Ki thufe tinh he BSc
+0.308	0.185	0.192	Diu, la chi ve con gai gip tai ngn.

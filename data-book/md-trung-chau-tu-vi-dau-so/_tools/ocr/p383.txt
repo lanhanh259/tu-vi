@@ -1,0 +1,37 @@
+0.240	0.932	0.627	Thiên Lương thủ cung phúc đức ở Ti. Thân hoặc Hợi, gặp Địa
+0.162	0.911	0.604	Không. Địa Kiếp, Thiên Mã, chủ về tính hời hợt, hiểu động.
+0.238	0.891	0.629	Thiên Lương có Lộc Tôn hoặc Hóa Lộc hội hợp, thi làm việc
+0.160	0.869	0.707	thường không rõ ràng, minh bạch, còn ưa che lấp lồi lầm, hay cho
+0.160	0.850	0.706	mình là đúng, thể là cuộc đời rất dễ gặp những tinh cảnh bối rôi khỏ
+0.158	0.826	0.035	xư.
+0.232	0.784	0.138	(13) Thất Sát
+0.232	0.763	0.634	Thất Sát thủ cung phúc đức, nhập miếu, thì phẩm cách cao
+0.152	0.740	0.715	thượng, nhưng dễ rơi vào tình trạng lí tưởng quá cao. Cho nên dù có
+0.150	0.719	0.717	các sao phụ, tá cát hội hợp, cũng chi chủ về ít bị tị hiểm đô kị, nhưng
+0.150	0.697	0.719	vẫn vì lí tưởng quá cao nên ít duyên với người; cũng chủ về vợ có
+0.146	0.674	0.598	hình khắc, nên chậm lập gia đình, cũng nên chậm có con.
+0.226	0.652	0.641	Nếu Thất Sát có Tử Vi đồng độ, lí tưởng càng cao, cho nên
+0.146	0.630	0.308	càng dễ cảm thấy bất đắc chí.
+0.224	0.608	0.643	Lí tưởng cao của Thất Sát khác với lí tưởng cao của Thiên
+0.146	0.585	0.723	Tướng. Lí tưởng của Thiên Tướng có tính chất tập thể, vi dụ như có
+0.146	0.563	0.723	liên quan đến xã hội, nhân quần thế thái; còn lí tưởng của Thất Sát
+0.144	0.541	0.725	thì thuần túy thuộc vẽ cá nhân; do đó Thiên Tướng có thể nói là lí
+0.144	0.517	0.540	tưởng chủ nghĩa, còn Thất Sát là cá nhân chủ nghĩa.
+0.220	0.495	0.649	Thất Sát rất ngại đồng độ với Vũ Khúc, mà Vũ Khúc còn Hóa
+0.142	0.474	0.729	Kị, chủ về nhiều thị phi, nhiều lo lắng, cảm thấy đời người rất trống
+0.140	0.451	0.062	rổng.
+0.216	0.427	0.655	Thất Sát có Liêm Trinh Hóa Kị đồng độ, chủ về một khi lí
+0.138	0.404	0.731	tưởng cả nhân gặp trở ngại, thì mệnh tạo không chịu đối diện với
+0.135	0.382	0.733	hiện thực, thế là vẫn nhiều bôn tẩu vất vả, lòng buồn phiến không
+0.136	0.358	0.735	yên. Nếu Liêm Trinh không Hóa Kị, thì chi chủ về bận rộn, vất vả, về
+0.133	0.336	0.361	mặt tình cảm không gặp trở ngại.
+0.218	0.313	0.655	Thất Sát có Kình Dương, Đà La, Hoa Tinh, Linh Tinh, Địa
+0.131	0.289	0.739	Không, Địa Kiếp, Đại Hao, Thiên Hình đồng độ, chủ về hao phí tâm
+0.129	0.265	0.741	lực, mà còn bôn ba vất và không yên, đồng thời duyên với người
+0.127	0.244	0.421	cũng không tốt, dề chuốc tị hiểm đố kị.
+0.207	0.219	0.661	Nữ mệnh có Thất Sát ở cung phúc đức, thường kết hôn muộn
+0.125	0.197	0.745	hoặc ở chung mà không thực hiện nghi lễ chính thức, nếu không e
+0.123	0.174	0.747	rằng có "hình thương, khắc hại", cần phải xem thêm các sao ở cung
+0.121	0.150	0.196	phu thê mà định.
+0.111	0.097	0.049	386
+0.474	0.105	0.398	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

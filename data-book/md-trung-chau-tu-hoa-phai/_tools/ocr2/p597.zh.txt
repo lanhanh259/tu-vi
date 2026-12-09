@@ -1,0 +1,26 @@
+0.349	0.919	0.344	• Moi truing Lim vifc cia ngubi phg ni nay c6 t6e d6 luru
+0.310	0.897	0.379	chuyEn nhan vien khs nhanh, rhug diy sirc siing vi sirc hoat ding.
+0.346	0.875	0.346	• Kinh Duong lam cho pham vi nghE nghitp duoc thu nhd lai.
+0.310	0.854	0.385	cho nen mbi trubng Lam vife cia ngabi phu nit nay co the la benh
+0.308	0.833	0.387	vifn, ke din moi la co caiu quin dbi hay cinih sat Cho nin trong
+0.308	0.811	0.387	turong lai ngubi phu nir niy nin choe nghi nghitp theo hudng nay.
+0.308	0.790	0.385	hon nira co X co the dupc ngubi ta d5n dgi voi dinh gia khd toit, com
+0.310	0.769	0.249	co the dim nhifm cong vike mdt cich vul vet
+0.344	0.726	0.349	Nhung gid thiet nguoi phu ni niay sinh nim Binh, viy qugl
+0.308	0.710	0.321	tieh cin minlhi van se hoin toin khse nhau： （Ckemn hinh 42）
+0.664	0.665	0.026	TuAN
+0.313	0.599	0.041	TAIRACE
+0.590	0.461	0.051	OEENTEM
+0.487	0.391	0.028	H.42
+0.346	0.345	0.346	• Tai phi cia ngubi phu ni niy se sung tic hon trubng hop
+0.308	0.325	0.338	trua6c, nhung cufe soing hin nhin lai khing durpe hanh phic
+0.346	0.301	0.346	• Litm Trinh H6a Kj o cung tai bach, se phat huy tinh chatl
+0.310	0.281	0.382	"cit git" va "thu vao"； com Ti Vi b oung quan Wie thi khing c6 tinh
+0.308	0.259	0.385	tich auc lim ting thim tst lanh va hoa hop, khing cach nio lam cho
+0.310	0.237	0.385	"Liem Trinh H6a Ki d5ng cung vi Di La o6 the dung theo hubng
+0.315	0.212	0.374	hinh ding, cho nen tury co ning huc Linh dso thi huy nhung co thh
+0.313	0.194	0.374	im khing dugc moi truing de phit huy. Dudi iuc tc ding cia Ti
+0.308	0.172	0.385	Vi. khien Lifm Trinh H6a Ki d6ng cung wi Da La co duroc is bia ha
+0.308	0.152	0.223	thain la van theo huring tieu cue nhu ail
+0.308	0.114	0.077	THIEN CO LILN
+0.669	0.109	0.018	1-

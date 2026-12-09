@@ -1,0 +1,36 @@
+0.212	0.920	0.587	khong thuan lpi toai y. Truong hop Hoa Loc ［nam sinh］ o cung phic
+0.212	0.898	0.587	dirc, con Hoa Ki ［nam sinh］ o cung tai bach se thay vui ve hon nhiteu，
+0.201	0.875	0.602	•tuy hoan canh kitim tien si gip tro luc, khong duoc thuan Igi, hogc
+0.212	0.852	0.587	co dupc phi quy trong kho khin va gian khd, kiem dugc tien trong
+0.212	0.832	0.587	tinh hinh roi loan, hoic kiem duoe tfen nho lach phap luat tinh kha
+0.212	0.808	0.587	thue dung, c the bi xem la "thuong tien nhu mang stng". Nhung.
+0.212	0.785	0.587	cung phic dire co Hoa LGc ［nam sinh］ la chi ve long day hi vong val
+0.212	0.762	0.591	lac quan; nguyen nhan cia hi vong la tin tuing "Hba Ki［nam sinh］ o
+0.212	0.738	0.528	cung tai bach nhat dinh se phat huy duoc bin Janh kieimn tien”.
+0.271	0.718	0.528	Neu Hoa Lic vi Hoa Ki chia ra d cung huynh de va cung no
+0.212	0.695	0.587	boc, nhit dinh se "dslu nhau"； boi vi cung huynh de vh cung no boc
+0.216	0.673	0.587	deu la "tha cung"， Hoa Ki nhat dinh se xung kich Hon Loc. Ngubi co
+0.212	0.650	0.587	kit caiu nay. cung nao bi xung kich cang se lam cho menh tao bi t6m
+0.216	0.630	0.584	that, do co the la tinh than, tinh ban, sic khoe, tien bac. Mudn bitt
+0.212	0.605	0.591	tinh hinh sur c6' ning nhe the nao, phai xem xet hien tugng phin img
+0.216	0.583	0.201	day chuyien cia tar h6a.
+0.275	0.542	0.238	3.6.5. Th& nio la Song Ki？
+0.275	0.493	0.524	Gid thiet menh tao sinh nam Miu, o cung Ti co Thien Co Hoa
+0.219	0.472	0.580	Ki ［nim oinh］， Iic din Iuru nien Mju T （2008）， cung menh cia lunu
+0.216	0.448	0.584	nien nhip cung Ti, vay trong Iuu nien Mbu Ti se gip Thien Co Song
+0.219	0.427	0.580	Ki? Dap an Ih "khong"， boi vi thien bin xe inh Jen shsn bin chi la
+0.238	0.403	0.543	ady tuong" cia cic sno; tnr phi o can cung dgi vin khin tu hoa ［4
+0.234	0.383	0.550	inj Kich dong Thien Cor,/htu khong, trong lunu nien MSu Ti menh t
+0.219	0.358	0.580	chi gop vin luru nien Thien Co Hoa Ki. chi bi anh huing trong met
+0.230	0.335	0.558	vdi gian ngir, phiic hay hon deu c mirc do khong kin. Cing mot ll
+0.230	0.315	0.558	Eu sinh nim At, Thien Co Hoa Loc d cung Ti, trong van luu nie
+0.219	0.292	0.580	Msu Ti （2008）， cang khing bi H6a Lfe chuycin sang H6a Ki （Song Ki）.
+0.219	0.268	0.580	ma chi la Thien Co Hoa Ki ［lunu nien）， cho nin gap tinh trang nay cac
+0.219	0.248	0.580	ban khong nen hoang mang. Gis thiel ong B sinh nim At， & cung Sinu
+0.223	0.225	0.576	c6 Thien Co Hoa Loc va Thai Am H6a Ki day c6 phai la Hoa Lic
+0.219	0.202	0.580	chuytin sang H6a Ki （Song Ki） khong? Dip dn clng Ia "khong". vi
+0.219	0.180	0.580	Thien Co va Thai Am la hai sao rieng biet, cho nen Thien Co H6a Loc
+0.219	0.157	0.580	Jia mot chuyen, con Thai Am Hoa Ki la mot dhuyen khac. Hai mat ma
+0.219	0.135	0.379	niy tuyet d5i khong trin lin thanh mot durgc.
+0.219	0.085	0.033	109
+0.502	0.088	0.294	TKUG CHAUTU YTDAU SO-TU HOA PHAI

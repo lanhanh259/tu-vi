@@ -1,0 +1,38 @@
+0.349	0.921	0.346	Sao tpa thi cung thitn di la dai bitu cho khat vong trong long
+0.308	0.901	0.387	cia menh tao, cing Ia tieu dich dE nhimn soi, va cing la hoan canh
+0.310	0.879	0.385	menh tpo phai doi mit （dang xiy ra hole cin chua xdy ra）. Vi viy
+0.310	0.859	0.385	khong, the gioi han cing ning cia cung thitn di o hitn tuong "dich
+0.310	0.837	0.385	dong". nhat la hic hogt bin chuyin ding, ching ta se thay ro cong
+0.308	0.815	0.387	ning cia no hom. Vi du nhu, nim nay trong cung tit ach aia Iuru
+0.308	0.793	0.387	mien tich chia ndo la nbi buSn lo thim kin, benh tat, tham vong hay
+0.308	0.769	0.387	tim tinh mo tuing duoc tholi mhi, duoec nhur g: dih sang nidm, rat col
+0.308	0.751	0.387	the nhing difu vira kE si thinh hitn tuong. phai dbi mit. Cho nin.
+0.308	0.727	0.387	nhu tiin vin ds de cip, cong ning cis cung thin di la img voi thuc
+0.308	0.705	0.387	VE （cung tit Ach cia lunu nitn ndm nay dihn sang nim la bitin. thanh
+0.308	0.685	0.387	cung thitn di cia Iuu nien）. Do d6 cin phii vin dung cung phi hoa
+0.308	0.663	0.387	vio luin gidi nay. Vi du nhu, cung thitn di phi Hoa Quyfn nhip
+0.308	0.641	0.387	cung tai bach, Ih nguoi niy co hinh ding thue I' ds tnuy cfu lf
+0.308	0.620	0.387	nubng. nguytn vong. Lai gih thilt cung thien di co Hoa Quyfn （nam
+0.308	0.598	0.387	sinhl va phi H6a Loc nhlp cung tai bach, lh cha ve diin phuong xa co
+0.308	0.577	0.290	the topi nguyin, hose nho -dich dong' dE kitimn tien，
+0.349	0.554	0.346	Mot trong nhing cng ning phai sinh cia cung thien di la co
+0.308	0.534	0.082	the luln dodn：
+0.349	0.508	0.285	• Khuynh hudng nghe nghitp cis nguoi phoi ngiu
+0.349	0.488	0.344	• Bicu hifn cia ngubi phbi ngiu, tuy bifu hitn cia nguol
+0.308	0.465	0.387	phoi ngiu khong nhat dinh lh luc thc ding thdc diy menh tao tifn
+0.308	0.444	0.387	toi, cing khing nhat dinh nb se tao ra nhin t5 khieh menh tao "dich
+0.308	0.421	0.387	ding". nhung do cung thien di cin lh cung vi thi bach （cung giao
+0.308	0.397	0.385	dich） cua cung phu the Cho nin, cung thitn di co moi lien quan mat
+0.308	0.377	0.221	thiet voi bifu hitn cia ngubi phbi ngiu
+0.346	0.355	0.349	Ynghia cia tie "thien di khd ro ring, d6 lh hifn tung "dich
+0.308	0.333	0.387	dong". bao gim di xa, du lich, thim dhi lh doi nhia.. do d6 ngubi ta mo
+0.305	0.311	0.390	ring thanh "van Nic o bein ngoai hay xuat ngogi . Nhieu ngubi cin cir
+0.310	0.290	0.385	chic sao a cung thien di dE luin doin tinh hinh cit hung cia vin Nic a
+0.310	0.266	0.382	bin ngodi hay xuat ngoai Thur ra, muin lujn dodn tinh tE, khing
+0.308	0.246	0.385	nhing diung cung thien di li tifu diem （tie bithn no thanh "cung minh"，
+0.308	0.224	0.385	thuit ngi doan minh goi li 1hp thii cupc7）， mi cin phai phoi hop w6i
+0.305	0.202	0.387	cung vi gino dich va cung vikhi s6ci ns, thi mdt c6 that lufn gili duos
+0.308	0.180	0.385	*vin lic o ben ngoli hay xult ngosi" mft ckch tinh nE, niu khong
+0.305	0.160	0.303	nhieu Lfm thi chi co the doin durc mjt phin ba su thgc.
+0.305	0.113	0.023	254
+0.492	0.116	0.200	TRLNG CHAL TU NI DAU SO-TCHOA PILAI

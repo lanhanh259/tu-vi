@@ -1,0 +1,38 @@
+0.138	0.937	0.721	(là đổi cung) được ảnh hưởng tốt khá lớn. Còn ở cung Ti thì Tứ Vi rơi
+0.138	0.916	0.721	vào nhàn địa, do đó Tham Lang của cung Ngọ (là đối cung) được
+0.137	0.892	0.214	ảnh hưởng tốt hơi ít.
+0.211	0.871	0.645	Từ Vi đối với ảnh hướng của Tham Lang, chủ yếu là giảm
+0.136	0.848	0.723	thiếu tính cách hiếu động trôi nổi, khiến người có Tham Lang đóng ở
+0.136	0.825	0.721	cung mệnh có khuynh hướng văn nghệ hoặc tôn giáo, triết lí. Nhưng
+0.136	0.803	0.721	ảnh hưởng này cũng chẳng hoàn toàn tốt, bởi vì sau khi Tham Lang
+0.133	0.781	0.723	bị Từ Vi kềm chế, đồng thời cũng sẽ mất đi sở trường giao tế, do đó
+0.133	0.758	0.723	tuy chí hướng cao thượng hơn, nhưng đời người lại gặp nhiều sóng
+0.133	0.736	0.175	gió, trắc trở hơn.
+0.207	0.714	0.651	Tham Lang tọa cung Tí, tất nhiên sẽ chịu ảnh hưởng của Tử
+0.133	0.692	0.723	Vi khá lớn, do đó sẽ ưa tụ hội với Hóa Tinh hoặc Linh Tinh. Lấy
+0.133	0.669	0.725	trường hợp "Linh Tham cách" tốt hơn, trường hợp "Hoa Tham cách"
+0.131	0.648	0.727	là kế đó; chỉ cần không gặp thêm các sát tinh khác, thì trong đời ắt sẽ
+0.131	0.624	0.725	có một lần cơ hội phát lên một cách nhanh chóng, gặp sao lộc thì
+0.131	0.601	0.725	càng đẹp. Nếu gặp Địa Không, Địa Kiếp, Kinh Dương, Đà La thì nên
+0.131	0.578	0.725	dùng nghề chuyên môn để mưu sinh, đồng thời dễ bị say đắm trong
+0.131	0.556	0.511	dục vọng, từu sắc, mà tự cho mình là phong nhã.
+0.207	0.532	0.649	Tham Lang ở cung Ngọ chịu ảnh hưởng của Tử Vi ít hơn, nếu
+0.131	0.510	0.723	ở tam phương tứ chính không có sát tinh, sao ác, thì có thể nắm
+0.131	0.488	0.723	quyền lớn về tài chính, là bậc hùng tài vĩ lược, gọi là cách "Mộc hỏa
+0.129	0.465	0.727	thông minh". Gặp Lộc Tồn hoặc Hóa Lộc càng đẹp. Nếu có sát tinh là
+0.129	0.443	0.727	phá cách, chi nên kinh doanh làm ăn. Cũng ưa Hóa Tinh, Linh Tinh
+0.131	0.422	0.725	đồng độ, lấy trường hợp "Hoa Tham cách" làm thượng cách, " Linh
+0.129	0.398	0.727	Tham cách" là kế đó; cũng chủ về một đời ắt gặp cơ hội phát một
+0.129	0.376	0.727	cách đột ngột. Nhưng nếu là cách "Mộc hoa thông minh" thì không
+0.129	0.354	0.345	gặp hai sao Hoa Tinh, Linh Tinh.
+0.205	0.331	0.653	Nếu không nhập cách "Hỏa Tham", "Linh Tham" hoặc "Mộc
+0.129	0.307	0.725	hoa thông minh", dù có gặp sao lộc cũng không nên kinh doanh làm
+0.129	0.285	0.725	ăn, có thể làm những nghề có tinh tiêu dùng, hoặc ở lãnh vực văn
+0.129	0.261	0.725	hóa văn nghệ. Nếu gặp các sao đào hoa, nên theo các nghề như nghệ
+0.129	0.240	0.496	thuật biểu diễn, trang điểm, làm tóc, thời trang.
+0.209	0.217	0.645	Tham Lang không cần phải gặp sao đào hoa; ở cung Tí thì
+0.129	0.194	0.725	không ngại Hóa Kị, có thể lấy tính chất đào hoa chuyển hóa thành tài
+0.129	0.172	0.725	năng về phương diện văn nghệ; Hóa Kị ở cung Ngọ, thì chủ về là
+0.129	0.149	0.725	người đoạt tình, còn có thiên hướng giỏi trang điểm, thích chải
+0.125	0.105	0.043	224
+0.468	0.105	0.388	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI

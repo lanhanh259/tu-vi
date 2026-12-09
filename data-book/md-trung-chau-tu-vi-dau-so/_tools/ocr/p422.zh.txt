@@ -1,0 +1,59 @@
+0.133	0.937	0.719	l6c: hay mot sao thi cung tai bach, mot sao thi cung thien di: hoac
+0.138	0.914	0.715	mot thi cung quan loc, mot thi cung thien di, nhu vay moi la cach
+0.136	0.894	0.230	cuc tot. （Xem hinh 85）
+0.138	0.853	0.088	HUYNH DE
+0.287	0.852	0.086	TIMENH
+0.449	0.852	0.124	NGOPHV MAU
+0.626	0.853	0.136	MUt PHUC DUC
+0.792	0.852	0.052	THAN
+0.140	0.841	0.094	Thitn Ca hinh
+0.320	0.841	0.074	Ti Vimtu
+0.678	0.839	0.097	Pht Qaln hdm
+0.138	0.785	0.074	PHU THE
+0.269	0.783	0.039	THIN
+0.308	0.781	0.181	Ngudi sinh nam Giap
+0.678	0.783	0.166	DIEN TRACH DAU
+0.142	0.773	0.101	Thht Sht vuumy.
+0.140	0.717	0.058	TUNG
+0.267	0.716	0.041	MAO
+0.676	0.716	0.090	SUNGHIEP
+0.793	0.716	0.053	TUAT
+0.154	0.704	0.090	hhi Duromg mie
+0.682	0.703	0.152	Litm Trimh nnng （Loc）
+0.154	0.693	0.095	hitn Luonemre
+0.682	0.693	0.097	Thitn Phi mitu
+0.142	0.648	0.076	TAI BACH
+0.273	0.648	0.035	DAN
+0.320	0.648	0.070	TATACH
+0.454	0.650	0.035	si
+0.499	0.648	0.072	THIEN DI
+0.641	0.648	0.029	™I
+0.677	0.648	0.080	GIAO HOU
+0.813	0.647	0.029	HOI
+0.144	0.636	0.092	Vo Khie nhan
+0.320	0.635	0.107	Thitn Dbng hdm
+0.499	0.634	0.119	Tham Lang nrmg
+0.678	0.636	0.092	Thai Ammidu
+0.144	0.624	0.117	ThiEn Tubg miea
+0.322	0.624	0.087	Cr Minhlm
+0.140	0.611	0.055	Loe Tdn
+0.466	0.573	0.060	H.85
+0.216	0.531	0.634	Neu co sao Ki xung pha cung menh hoic tam phuong, thi
+0.140	0.509	0.331	cing khong the goi la hop cach.
+0.216	0.488	0.634	Cha hay cia "Song Loc trieu vien" la dE phat tai, nhat la song
+0.140	0.465	0.713	Loc phan bd d cung tam hop, mai 12 nam la mot vong tuain hoan, chi
+0.137	0.442	0.713	it co 3 lan cung menh cua luru nien durgc song Loc hoi hop, cach vai
+0.140	0.421	0.710	nam thi co mot lan nguon tien tai thuan Ioi, khi the tai van cia cuoc
+0.139	0.397	0.450	doi nguoi nay nho vay cing dE xuyen suot.
+0.215	0.376	0.635	Nhung cach cuc nay co phan biet cao thap. Neu sao thi cung
+0.139	0.353	0.709	menh cat loi ma con co Iyc manh, thi cach cuc cao. Neu sao cia cung
+0.140	0.333	0.710	menh co tinh hieu dong, trai ndi, nhu"Thien Co, Cu Mon"， thi cach
+0.140	0.309	0.713	cuc thap. Con can phai xem su phan bd cia tir sat, cung menh hai sat
+0.142	0.287	0.458	rinh nhieu thi nhieu tien ma cing nhieu hpa.
+0.211	0.241	0.283	• Tam hop Hba Tham cach
+0.216	0.221	0.634	Tham Lang thi cung menh, co Hba Tinh dong cung, lai
+0.139	0.198	0.709	khong gip cac sat dieu con lai, cing khong B4p Hba Ki Dia Khong，
+0.139	0.177	0.710	Dia Kiep, la cach tot nhat （thurong cach） cua "Hoa Tham caich". Neu
+0.140	0.154	0.708	Tham Lang thi cung menh, Hba Tinh chi tuong hGi b tam phurong
+0.141	0.112	0.227	KHAM THIEN GIAM BI CAP
+0.799	0.111	0.041	45

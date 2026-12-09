@@ -1,0 +1,33 @@
+0.275	0.920	0.398	Cung menh phi H6a Khoanhip cung tai bach：
+0.275	0.897	0.513	Thu nhap binh on, co tien tieu xai binh on, tuy khong nhicu.
+0.212	0.877	0.576	nhung cing khong thitu, can doi thu chi, tien co durgc co the du
+0.212	0.853	0.572	kien, nhu tien luong: lic thieu tien ding thi co the xoay so dupc，
+0.216	0.832	0.572	thuing thuing lic quan trong tien moi dugc diteu den, phian nhieu
+0.212	0.810	0.576	Ia tien luong cia cong viec ki thuat chuyin mon; se tieu tfen vi tinh，
+0.216	0.788	0.572	vithe difn; thai do xir sur hien hoa le do, co li tinh: doi vdi ngubi phoi
+0.212	0.765	0.424	ngiu, nguoi yeu se tao ra biu khong khi lang man.
+0.275	0.722	0.387	Cung menh phi H6a Khoa nhip cung tat ach：
+0.271	0.702	0.517	Co thE cin d5i, khong cao to lim, the chat tst, it sinh benh.
+0.216	0.677	0.572	mic benh cing di chaa: c quy khi. gip nan tai co the duoc quy
+0.216	0.653	0.572	nhan trg luc: tinh khi tot, hiten. hoa Je do, d6i voi cha me, tnabng boi
+0.216	0.632	0.572	diu rit ton kinh; thich biu khong khi lang mgn; phong khach trong
+0.212	0.612	0.572	nha sira sang sach se, ngin ndp, iim cing: mo tiem nho gon ma dep，
+0.227	0.587	0.550	In phong lam vifc hay cong ti diu sach sh nhung khong I6m; tha
+0.227	0.567	0.390	6 do voi dho hon hien hon le do, khong, tay tier
+0.275	0.520	0.398	Cung menh phi Hoa Khoa nhap cung thien di：
+0.275	0.497	0.513	O ben ngohl c danh Iting tt, co guy nhin, de duoc ngudi
+0.216	0.475	0.572	khdc giup do, thai do xir sgr hitn hoa, co thf phing hung hoa cat: thu
+0.216	0.452	0.572	nhop binh Gn, nhung khong nhfeu Lim, co lpi nho; cach xir su trong
+0.212	0.432	0.260	hon shan, tinh chm rat li tinh.
+0.275	0.387	0.390	Cung menh phi H6a Khoa nhap cung no boc
+0.275	0.365	0.513	Thai do xir sur s6t, khong so do tinh todn, khong ci gay su cha
+0.216	0.343	0.572	y: co thE durge ban be tuong tro, ban be Ia qug nhan, bon be hitn hoa
+0.216	0.322	0.572	i do: c6 sd hoc chuyin mon, anh chi em co thi ning, danh tiing：
+0.216	0.298	0.435	quan he t6t vai chi, ban be, ding sur, xir sur hoa hop.
+0.275	0.253	0.401	Cung menh phi H6a Khoa nhip cung quan loc
+0.271	0.230	0.517	Chuyin tam hoc hanh va lam vifc, hoa hop vGi ban hoc, dong
+0.216	0.210	0.572	su, dong nghiep: Chuyen tam Ioc hinh va Lam vife, hoa hop voi ban
+0.216	0.185	0.572	hoc, ding sw, dong nghiep: nen dilam hurong luong, cong vifc thu.in
+0.216	0.165	0.572	Ioi, nen theo lam vifc trong Ianh vuc vin hoa,gito duc,nghie nghiep
+0.216	0.117	0.030	334
+0.491	0.122	0.297	TREING CHAU TUN DAL SO - TEHOA PHAT

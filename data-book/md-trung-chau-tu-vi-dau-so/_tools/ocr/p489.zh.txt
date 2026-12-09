@@ -1,0 +1,36 @@
+0.197	0.935	0.660	Neu nhur cung menh co chinh dieu tot, thi con co phuong
+0.123	0.910	0.735	phap bi ciru, co the bo thi cir ma chuyen sang kinh doanh buion ban，
+0.123	0.891	0.485	hoac di"con duong khac' ma tim cong danh.
+0.197	0.866	0.659	Vin Khuc thu cung than, bat luan co hay khong cd chinh
+0.121	0.844	0.736	dieu, deu loi ve kiem song bang ngoi bit, nhung net bi Dia Khong，
+0.121	0.820	0.738	Dia Kiep giap cung, thi trai lai, chi ve that loi trong vifc soing bang
+0.121	0.797	0.737	ngbi bit, neu nhur cung menh co chinh difu tot, thi co the lam nghe
+0.123	0.777	0.146	khac de song.
+0.197	0.753	0.662	Nen nhimg difu dugc truyen lai d tren chi thich hop vdi xa
+0.121	0.729	0.737	hoi doi Thanh ma thoi, ngay nay chura chac da thich hop. Vi vay
+0.123	0.706	0.667	khong nhat dinh the lurong nhu"S6 het trd vE ngheo con yeu".
+0.191	0.662	0.267	- Khoa tinh sat tau cach
+0.197	0.638	0.667	Cach cuc "Khoa tinh sat tau" hirc la sao Khoa thi than menh，
+0.123	0.614	0.711	gap tir sat, Hoa Ki, Dia Khong, Dia Kiep qua nang （Xem hinh 147）.
+0.197	0.592	0.109	C6 ca noi：
+0.197	0.568	0.183	命宫科曜正为清，
+0.199	0.545	0.175	凶众多为林下人，
+0.197	0.521	0.183	甚至吉星不失局，
+0.197	0.498	0.185	读书至老没功名.
+0.197	0.475	0.111	Phien am：
+0.197	0.451	0.374	Mienh cung khoa dipu chinh wi thanh，
+0.197	0.427	0.320	Hung chiing da wi lam ha nhan，
+0.199	0.404	0.307	Tham chi cat tinh bat that cuc，
+0.199	0.382	0.312	Doc thu chi lio mot cong danh.
+0.199	0.355	0.130	Dich nghia：
+0.199	0.334	0.407	Menh cung khoa difu that thanh cao，
+0.199	0.309	0.403	Sao hung nhu nui thanh nguoi dudi，
+0.199	0.286	0.368	Tham chi cat tinh khong that cuc，
+0.201	0.264	0.372	Hochanh toi gia van khong xong.
+0.201	0.222	0.665	Co nhan rat trong khoa cir cong danh, cho nen thuat si hai doi
+0.129	0.199	0.737	Minh Thanh cing rat trong"Hba Khoa". Pham co sao Khoa thi menh
+0.129	0.177	0.740	thi cho rang thi cir dac loi, do do co tha xuat than theo con duing chinh.
+0.129	0.155	0.739	Neay nay lay Hba Khoa lam danh du, khong rhat dinh "cung menh co
+0.129	0.129	0.619	Sa0 Khoa" thi cd the duoc cong danh theo con duing chinh.
+0.475	0.086	0.392	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI
+0.127	0.070	0.043	∞2

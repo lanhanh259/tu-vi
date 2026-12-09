@@ -1,0 +1,35 @@
+0.308	0.919	0.390	nam menh, khing nen nhip cung ditn trach cia nir menh, cing chi
+0.308	0.896	0.215	ve phu nir gioi giang ua tranh quyin
+0.349	0.875	0.346	Thii Duong H6a Ki la diem xaiu, khing un nhip cung quan lc.
+0.308	0.854	0.372	Ia g tupng: su nghitp khong humg thinh mit vife cing khing thinh.
+0.346	0.830	0.349	Thai Duong Hoa Ki rhjp cung Iuc thin, la g tuong: bat Ioil
+0.308	0.810	0.310	cho phli nam trong luc thin, phin nhifu co thuong tin.
+0.346	0.786	0.351	Thhi Duong H6a Ki nhip cung tht ach. lh g tuomng: c benh tht
+0.308	0.769	0.038	o mdt
+0.349	0.744	0.346	Thai Duong o thoi ki Su tho thi cha ve cha, o thoi ki trung
+0.308	0.724	0.387	nien thi chi vE bin thin neu lh phai nam: phai na thi chi vE chong. o
+0.308	0.702	0.197	thot ki van nien thi chi vE con tral.
+0.349	0.678	0.346	Thai Duong Hoa Lic nhip cung quan Wkc, mi H6a Ki cing
+0.308	0.655	0.387	dong thoi nhip cung quan lc, lh g tuong tuy co mang Lam ong chi，
+0.308	0.635	0.387	nhung vE su nghitp gip nhifu sng gi6 khbng thudn lot, hon nia
+0.308	0.613	0.387	cang khong muGn Jam thue cho ngvoi khkc Iu dhl, rot cudc mot vitc
+0.307	0.591	0.106	cing khing thanh
+0.346	0.569	0.349	Tuong o nguot: cha, ching. con trai, chinlh tri nhin vit, nhan
+0.308	0.549	0.290	viln phuc vu. ngudl c6 thp quin sinh hogt ban dim.
+0.346	0.525	0.349	Tuong o sy vifc: chinh trl, cong ich, vin gido su nghifp, dich
+0.308	0.503	0.077	ma, xung luc.
+0.346	0.483	0.331	Tuong o vit: mnht, nguon ning luong mb to, den difn, gas.
+0.346	0.460	0.349	Tugng o dit: cong xuing, truing hoc. co quan nha nubc, cay
+0.305	0.438	0.126	xlng （tram xing d5u），
+0.346	0.418	0.346	Tuong o beni: 16m d6m, mun, tim, mach mdu, diu luoi, nho，
+0.308	0.396	0.054	chan trai.
+0.344	0.374	0.149	Mau sic: d6, vang chanh
+0.349	0.332	0.093	5.1.4. V0 Khic|
+0.346	0.290	0.349	Vi Khic la Tin kim, thubc am, lh szo chinh tai cia Bsc Diu，
+0.305	0.266	0.390	Ia y tuong: tai bach, cing Ih furing tinh, cin la sao qus ti, la nguii co
+0.305	0.246	0.390	tinh curong, ngay thing, khi di ring rii, khing suy nghi siu xa, qua
+0.308	0.224	0.387	dodn, lam vifc muSn rhanh chdng vi lh tuong tinh, nen khong bao
+0.305	0.202	0.390	gib chiu thua, thich nimn quyEn: cin la tai tinh, cofe doi khong thost
+0.308	0.180	0.385	khbi quan he voi tien bac, tai tinih rhip cung tat bach, co nanig luc
+0.308	0.158	0.090	quan li tien bac.
+0.495	0.116	0.197	TRLNG CHAU TE NI DAUSO-TE HOA PHA！

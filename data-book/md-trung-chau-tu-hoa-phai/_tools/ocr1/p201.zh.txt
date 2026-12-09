@@ -1,0 +1,37 @@
+0.216	0.920	0.572	sau, truong hop co Hoa Khoa, la chu ve noi tam cia menh tao c6 stirc
+0.216	0.898	0.569	manh on dinh, bin ngoai di song to gi6 Iim cing rit kh6 dao dong.
+0.216	0.877	0.572	Lai vi H6a Khoa chu ve ngan nip. co ldp lang, on dinh, cho nen phian
+0.216	0.853	0.569	nhieu la nguoi co tam tinh binh hoa, biet tien thoai, khong thich gay
+0.216	0.832	0.394	sur voi ai, la nguoi rit biet "minh triet bbo than"，
+0.275	0.810	0.513	（7） Cing do cac tinh chat da thuit & tren, nguoi co H6a Khoa
+0.216	0.787	0.572	o cung quan loc, neu khing co cac tinh huong tu hoa hay tir hoa
+0.216	0.765	0.572	khac, ve ban chit, ho thieu tinh thich ra oai, phach Ioi va khong co
+0.216	0.743	0.572	tim li "ke ca"， cing it khi c6 thai do ra lenh （trir phi cung menh thay
+0.216	0.720	0.572	Hoa Quyen）： thong thuong cing thieu tinh thin toan tinh cho tuong
+0.216	0.698	0.572	Ial, saing Ifp co nghiep, chi trong tinh hu6ng cung tai bach va cung
+0.216	0.678	0.509	quan loc phi hoa Jan nhau, moi Lim thay doi cac tinh chit nay.
+0.275	0.653	0.513	（8） Luc tac dong cia Hon Khoa con bao gom "lam giam nhe".
+0.216	0.632	0.572	"lam hoa hoin”， "lam bot cing thing"， "cii thien"； con cha vi quy
+0.216	0.610	0.572	nhin vi hon giai tai dch: nen trong moi truring lam vifc ho tao duoc
+0.216	0.587	0.572	sur ding tinh cia cfp trin, chua noi din hanh vi 6n dinh, vimg ving
+0.216	0.565	0.572	cia he thuong thurong da co y "minh triet bio than”， co tde dung
+0.219	0.542	0.569	“pha ho" trong moi tnring Jam vifc. Them vio d6, menh tao co Jdic
+0.216	0.520	0.572	thitu tinh thin toan tinh cho tuong lai, nen neu lam vifc trong mot
+0.216	0.498	0.572	co cflu dang Ion li rat thich hop （trdi sip xu6ng cang kh6 lam t6n
+0.216	0.475	0.160	thuong mfnbh tgo）.
+0.275	0.453	0.513	（9） Cung quan Ioc la cung vi khi sd cua sinh menh, thay Hoa
+0.216	0.432	0.572	Khoa b d6, la tc dung bdo vf cia menh bin phi trin cung vi khi so
+0.216	0.410	0.572	cua sinh menh. vi vay menh tao thuing thuing c6 sdic sding vi sirc
+0.219	0.387	0.569	manh tinh thin rat ngoan cuong. Hon naa, vi Hoa Khoa Ja luc tac
+0.219	0.365	0.569	4ong phi ho sinl menh, nen cufe doi menh tgo it khi gip nguy co
+0.216	0.345	0.572	tie thoi. dia gip nguy hitim, thubng thuong caing co the chuyen nguy
+0.216	0.322	0.086	thanh an.
+0.275	0.300	0.513	（10） Vi H6a Khoa d cung quan loc, Ia cung tam hop cua cung
+0.216	0.277	0.572	menh, la chi ve co ning Iuc, con rit dupc su dong tinh cua hoan
+0.216	0.255	0.572	cinh bin ngoai, nhit la trong danh gid ve nang Iuc chuyin nghiep
+0.216	0.235	0.572	cina menh tao. Xet o goc di nay, menh tao cang rat thich duocnguoi
+0.219	0.212	0.565	ta khen ngoi va khing dinh; vi tac dung cia Hon Khoa co thien
+0.219	0.192	0.565	huong lau dai, nen khi duoc "gii ding chd ngira"， doi voi ho, co the
+0.216	0.170	0.223	noi se khitn ho vui rat lau.
+0.271	0.147	0.517	（11） Lic xem cung quan loc la cung vi thien di cua cung phu
+0.216	0.098	0.033	202

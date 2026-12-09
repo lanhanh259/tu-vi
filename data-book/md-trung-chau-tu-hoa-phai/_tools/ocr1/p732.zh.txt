@@ -1,0 +1,37 @@
+0.219	0.917	0.569	menh van mot cach hop li. Trong khung gis kit chu nay, gitra chcbi
+0.219	0.890	0.569	phan nhur nguyen cuc, dai van va luu nien la khong co su dat doan，
+0.216	0.868	0.572	vi thin can khien cho tir hoa sinh ma luc din dong lien quan, vi du：
+0.216	0.845	0.572	can cia nim sinh, can cia cung dei vin, can cia cung Iuwnien, can
+0.216	0.823	0.572	cia luru nguyet... se dinh lien voi nhau, de bifu thi su bitn ding thay
+0.219	0.800	0.569	doi cua caic van trinh trong cube doi, Nhumng neu lay khai niem "tieu
+0.216	0.778	0.572	han' dE giai doan menh ban, kat qua nhat dinh khong co su lien
+0.216	0.755	0.086	quan nay.
+0.275	0.733	0.513	Tue van la lay thien can ket hop dja chi ma cau tao thanh
+0.216	0.712	0.569	n.im, con tieu han la khoi vin trong cung ma khong ding den "thien
+0.216	0.688	0.572	can"， toi sao chi ding dia chi de iuin menh? Sir dung phurong phap
+0.216	0.668	0.572	"lip tieu han" di lugn vin trinh cin ting nam, khong nhimg khong
+0.216	0.647	0.572	cich nao tmg dung ti hoa cia thien ban, ma ldic luin dofn tir hoa
+0.216	0.623	0.502	cia doi vin va ti hoa cia Thai Tue luu nien cing se rot logn.
+0.275	0.600	0.513	Trong menh ban Tiur Vi Diu S6 co 12 cung, the di cua luru nien
+0.219	0.580	0.569	Ia cir moi 12 nim Ih mot vong, tuian hoin. Lay nim Binh Tuat （2006）
+0.216	0.557	0.569	Jam vi du. sau 12 nim lh nim MSu Tuat （2018）， 12 nlm trudc la nam
+0.219	0.535	0.565	Cldp Tust （1994）， feu phai qud canh cung Tust, moi ngubi deu biet
+0.216	0.512	0.572	ba chi 12 nim nay menh tao sf gip phai canh ngd cuoc doi hoin toln
+0.216	0.492	0.572	khic nhau, dhy la nguyen nhan tao thanh han the khdc nhau, vi vho
+0.216	0.467	0.572	doi van khdc nhau se khien cho moi Fan den vin the luu nien cung
+0.216	0.447	0.572	Tuft se rit khic nhau, do c6 nhin t5 thien can cia Iuru nien tham du
+0.216	0.423	0.572	vho. Vi vay vin trinh se khong Isp lai mot cach may moc. NEu theo
+0.216	0.400	0.572	cach tinh cia phai Tieu Han, gid sir mot nguoi da bi tai nan giao
+0.216	0.378	0.569	thong, vay cir 12 nam Jai bi tai nan mot Tan..？ Vi t hoa cia dai vin
+0.216	0.355	0.572	khong the thc dong doi voi tifis han,vi s6 nim tifu han cia phai Tifu
+0.216	0.333	0.361	Hon Ia diing biet l6p voi he thong thien can.
+0.275	0.312	0.513	Gia thiet d cung Tuat c Kinh Durong, viy cir mbi 12 nim mot
+0.212	0.290	0.572	Tain lic dan cung Tuat, thi Kinh Duong deu se phat tac hung tinh
+0.216	0.267	0.572	sao? Nhat dinh Ia khong phai viy. the thi tai sao? Nhumg trong
+0.212	0.245	0.572	phurong thic tinh toan cia phsi Tieu Han thi khong cach nio khitn
+0.212	0.223	0.572	cho Kinh Durong se nhur "con sur tir ngi yen" vao lic nao d6 ma
+0.212	0.202	0.572	khing phat tac oai phong? Day cing chinh la cho phai Tieu Han
+0.216	0.178	0.569	khong cach nao tu hoin thifn thuyet cia minh. Vi vay sir dung
+0.216	0.157	0.569	phuong phap nay de Juan doan tue van, thi se xiy ra tinh trang air
+0.216	0.135	0.569	moi 12 nam mot Ian lich sir se tai dient Neu trong cung Tuat coi Dia
+0.747	0.082	0.033	733

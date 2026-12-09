@@ -1,0 +1,37 @@
+0.275	0.920	0.513	Trong truing hop niy, cung tat ach cia nguyen cuc co cac
+0.216	0.898	0.572	sao Tie Vi, That Sat, Dia Khong, Dia Kitp, Thien Hinh. Tir Vi la am
+0.216	0.875	0.572	tho, la y tuong: ti （tuyEn tuy） vi phin diau; That Sat la duong kim, la
+0.216	0.853	0.572	y tugng: dai tnring, khi quan va than kinh; con Dia Khong, Dia
+0.216	0.832	0.572	Kifp, Thifn Hinh Ia dura vio sur bifn hoa cua cac chinh tinh ma c6 tac
+0.216	0.808	0.483	dung phu; cung nay chi ve thi thieu duong tam tieu kinh.
+0.275	0.787	0.513	Ngoai ra, H6a Ki ［nam sinhj cung thien di cia nguyin cuc.
+0.216	0.765	0.572	trong cung co Thien Co Hoa Ki ［nim sinh）， Thien Luurong tur H6a Loc
+0.212	0.743	0.576	va Vin Xurong, Am Sat. Thien Co chi ve thian kinh nao, Thifn Luong
+0.216	0.722	0.572	caing chi vi nao bo, Vin Xurong la thin kinh, Am Sit la sao quy than.
+0.216	0.697	0.572	Quan sat tinh hinh Ki chuyen phi Hoa Ki de de bie kat qus, phi H6a
+0.216	0.675	0.572	Ki nhap Va Khic o cung dien trach cia nguyen cuc, Lai gAp tu H6a
+0.216	0.652	0.572	LAc, roi chuytn phi Hoa Ki nhap Van Khic cung minh va xung
+0.216	0.628	0.572	cung thien di. Ching ta thiy, ngoei trir vife Van Khic cing chi ve
+0.216	0.608	0.572	thin kinh, dong thoi con xung aong chc sao d cung thien di cia
+0.216	0.585	0.572	nguyin cuc, thi cung Ki nhip chinh Ia cung minh cia nguyen cuc.
+0.216	0.563	0.461	tirc doi vin diu tien, cho thiy benh vGn thuoe tien thien，
+0.271	0.542	0.513	Quan sft hifn tuong cung tat ach cia nguyin cuc phi hba，
+0.216	0.518	0.569	can Quy khlen Phi Quan H6a Loc nhip cung huynh de cia nguyin
+0.216	0.495	0.572	cuc. khitn Tham Lang Hon Ki nhap cung dien trach Ial xung pha
+0.212	0.475	0.572	Hoa Loc ［nbm sinh）. lh chd ve do van co the khong tot lam anh
+0.212	0.452	0.572	hubng dlin phdic khi cia ban than. Cung Ki nhap lai chuyfin phi Hoa
+0.216	0.428	0.572	Ki caing la nhap cung menh, cang co the xic dinh dai vin dau tien co
+0.212	0.408	0.576	the da mhc benh, hon nia con thubc ve benh chimg thin kinh nao
+0.212	0.385	0.030	bo，
+0.268	0.363	0.520	Benh chimg thin kinh nio be trong han nay dmg vao ldc nio？
+0.216	0.342	0.572	Lay hifn turgng cung minh cia nguyen cuc phi hba de xem xet, phi
+0.216	0.318	0.569	Hoa Loc nhap Thien Bing d cung phic dirc, phi H6a Ki nhap Liem
+0.216	0.298	0.569	Trinh d cung huynh de ctia nguyen cuc va xung cung no boe cia
+0.212	0.275	0.572	nguyin cuc, cung huynh de cta nguyen cuc Ia cung vi "khi so" cia
+0.212	0.253	0.572	cung tat ach. Ki nhap cung nay chinh la cung tat ich cia luru nien
+0.216	0.230	0.569	Canh Thin lic nam menh tao 3 tu6i, cho nin img nam nay phat
+0.212	0.208	0.572	binh Bay gio xem xet cung minh cia luu nien Canih Thian, can Canih
+0.216	0.187	0.569	khitn Thai Duong tur Hba Loc & cung menh cia luru nien （tic cung
+0.216	0.165	0.569	quan loc cia nguyen cuc）， khitin Thien Dong Hoa Ki & cung phu the
+0.212	0.143	0.572	cia luru nien （tire cung phic dic cia nguyen cuc） vi xung cung quan
+0.216	0.093	0.030	798

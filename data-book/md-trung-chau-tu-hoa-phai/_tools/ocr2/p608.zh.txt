@@ -1,0 +1,31 @@
+0.349	0.919	0.133	Cung tir nir co Hoa Ki：|
+0.346	0.899	0.349	Di cs nha cing it khi o nha, di ty mua nha cing se khing o
+0.308	0.877	0.387	lau trong can nha minh dimg tin. Ngubi co kat ciu meinh bin kifu
+0.308	0.855	0.385	nay thuong khong c6 lien quan truc tlep vol chuy in di xa Lam an hay
+0.305	0.837	0.390	hoc hinh; ma phan nhifu lh con chi cia ho sau khi Ion Jen coi the se di
+0.308	0.811	0.233	xa, o ben ngoai de hoc hanh hay iam vac.
+0.349	0.771	0.151	Cung thien di co Hoa Lic
+0.346	0.749	0.346	Nguyin nhin "dich ding' thuing thuing lh v di du lich，
+0.305	0.727	0.387	nghi he, cho nen thm tinh Idc di xa, xult ngogi thubng la rat vui ve.
+0.305	0.705	0.372	VEtinh yfu nam nit, se co khuynh hudng yfu ngubi o phuong xa.
+0.349	0.663	0.151	Cung thien di co Loc T6m：
+0.349	0.641	0.346	Nguyin nhin "dich ding' thuing thuing la di dan, cho nen
+0.305	0.620	0.369	phin nhifu lGc deh nien han thich ding se ra nulc ngoli dinh cul
+0.349	0.577	0.169	Cung thien di co Hoa Quyfn：
+0.349	0.554	0.346	Hien tuong dich ding' kh din dfp, nguyen nhin xuat
+0.308	0.532	0.387	ngoei hay di xa lh vi nhitm v. Nguo co cach cuc nay du cung vot
+0.308	0.512	0.387	nguii nhh ra nude ngoil hay din noi khkc cur tni, thi thoi gian cing
+0.308	0.488	0.062	khong dat.
+0.349	0.444	0.154	Cung menh vo chinh ditu
+0.349	0.424	0.346	Ngubi c6 ket cliu minh bin kifu nay phin nhieu se thuong
+0.308	0.401	0.387	xuyen o ben ngoil, xa que huong, bat kE lh xult ngogi du hoc hole vi
+0.308	0.380	0.387	cong vifc Lim in. Do cung minh vo chinh dkfu, cho nen ngubi niy se
+0.308	0.355	0.387	bi cac soo cia cung thien di dan dit giy anh huong, cho nin thuong
+0.308	0.337	0.385	o nha khong lau, di lam an o trong nude cing de vi nghe nghitp hay
+0.308	0.313	0.274	nhin to hoan canh ma thue nha o bin ngodi de df
+0.349	0.271	0.131	Cung minh co H6a Ki
+0.349	0.249	0.346	Thud Su nitn c6 nhieu khh ning di hpc d noi khic, vao dai
+0.308	0.226	0.387	vin thir hai phan nhieu di hoc o xa hofc xuat ngogi du hoc, nhung
+0.308	0.205	0.387	chi di mot thoi gian roi cing quay vE Tuy ho c6 nhieu co hoi "dich
+0.308	0.182	0.364	dong".di xa, nhumg menh tao co khuynh huong "l rung ve ooi.
+0.308	0.118	0.021	608

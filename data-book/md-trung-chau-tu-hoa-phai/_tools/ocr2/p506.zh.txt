@@ -1,0 +1,33 @@
+0.308	0.919	0.310	4.20. VAN DE TUAN TIET VA CACSAO KHONG
+0.346	0.874	0.349	Trung Qu6e c6 dai khing c6 khai nifm "tuan" 週la "bay
+0.308	0.852	0.387	ngiay"， mi c6 khsi nifm "tuan'句 la don vi 10 de tinh thoi gian. Theo
+0.308	0.830	0.387	thur tich c5 ghi chep. quan nitm "tuin”& trong "Diln cim phap"
+0.308	0.806	0.385	演禽法，Ia do Tay Vuc truy in vao. Dien cim phap khing can cir can
+0.308	0.785	0.379	chi va nga hanh, hoin toan khing co lien quan gi den Tir Vi Diu S6.
+0.344	0.764	0.351	Lici phap Trung Qude dai khii lly 60 lim don vi. do 10 thien
+0.305	0.742	0.390	can kit hop voi 12 dia chi Im duong giao phsi，. sing cong c6 60 55
+0.305	0.719	0.390	hop tir Gilp Ti di Quy Hoi, trong do ci 10 cip thinh mot t6 goi la
+0.308	0.699	0.059	“tuSn" 0：
+0.344	0.677	0.351	• TuSn Gidp Ti Gidp Ti Ar Sin Binh Sinu Dinh MSo Mlu Thin
+0.308	0.653	0.264	Ki Ti Canh Ngo Tan Mii Nhim Thin Quy Dlu
+0.344	0.633	0.351	• Tuin Cidp Tust CiAp Tuak Kt Hot Birh Ti, Dinh Sinu, Mfu
+0.305	0.611	0.313	Din, Ki Mio, Canh Thin, Tin TL Nhim Ngo. Quy Mul
+0.344	0.591	0.349	• Tuin Gihp Thin: Giip Thin, At Diu, Binh Tust, Dinh Hoi，
+0.308	0.569	0.318	Miu Ti, Ki Sinu, Canh Din, Tin Mio, NhSm Thin, QuyTi
+0.344	0.547	0.349	• Tuin Cidp Ngo: Cidp Ngo. At Mil Binh Thin, Dinh Diu，
+0.308	0.525	0.333	Miu Tuat, Ki Hoi, Canh Ti Tin Sinu, Nhim Diin, Quy MJo.
+0.346	0.503	0.349	• Tuin Gidp Thin: Cidp Thin, At TL Binh Ngo. Dinh Mil, Mbu
+0.308	0.480	0.310	Thin, Ki Dju, Canh Tusi, Tin Hot. Nhim TL Quy Sin.
+0.346	0.460	0.349	• Tusn Gidp Din: Gidp Din, At Mio, Binh Thin, Dinh Ti. Mju
+0.308	0.438	0.321	Ngo, Ki Miui, Canh Thin, Tin Diu, Nhim Tust, Quy Hoi.
+0.346	0.394	0.346	Moi mot t5 deu lEy Giip ding diu, lEy Quy dimg cubi, nguoi
+0.308	0.372	0.387	ta thnuing noi "luc Gifp Iuc Dinh' lh do diy mi ra. C5 nhin mang
+0.308	0.350	0.385	Iuc Cihp giliu vao Miju, Ki, Canh, Tan, Nhim, Quy. phoi vGi ciu
+0.308	0.328	0.385	cung, ding de du doin nhin sur vi thien minh, khoa niy goi lh "Ki
+0.308	0.308	0.387	Min Din Gisp". Trong di ching ta phit hitn mbi mot tusn se co
+0.308	0.286	0.387	hai dia chi khbng phoi voi thitn can. Vi du nhu "Tuat, Hoi" trong
+0.308	0.264	0.387	tuin Giap Ti "Thin, Dju' trong tuin Gihp Tuat： "Ngo, Mui" trong
+0.308	0.241	0.387	tuin Gidp Than； "Thin, Ti' trong tusin Gibp Ngo： "Din, Mso" trong
+0.308	0.221	0.387	tuin Gihp Thin： "Ti, Sinu" trong tuin Gihp Dan; do khong con thien
+0.308	0.197	0.387	can tuong umg trong tusn d6, trong thuit s6 ngwbi ta goi hifn tuong
+0.308	0.126	0.021	506

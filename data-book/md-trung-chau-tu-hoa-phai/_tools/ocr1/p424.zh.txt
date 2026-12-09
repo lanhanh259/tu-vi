@@ -1,0 +1,33 @@
+0.212	0.918	0.572	khac, lam vige lai khong nim duoe trong ditm, se rit vit/vi, di
+0.212	0.893	0.572	mang benh nghe nghiep, cong viec hay sy nghiepdeu co thanh tich
+0.212	0.872	0.454	kem, vin kinh doanh khong t6t. phai guong.chfng d6.
+0.271	0.850	0.513	Cong vife khong c6 co hoi.tot, de pham.tifu nhan, kifn tung.
+0.212	0.827	0.063	thi phi.
+0.275	0.805	0.253	Cong vitc oi nhieu bien dong
+0.275	0.760	0.394	Cung quan l6c phi Hoa Kinhap cung thien di：
+0.275	0.737	0.509	Nin di lam huong Iurong, khong nen, sing isp c nghitp，
+0.219	0.715	0.498	cng visc co nhiteu Ap lurc, thuing bi thc nghen, gip nguy co.
+0.275	0.692	0.517	Nen lim cong tac ngagi vw lam cong tac noi vu sf gip nhitu
+0.219	0.670	0.067	thi phi.
+0.275	0.648	0.517	Thuing vi cong vifc ma phai bon ba d ben ngodi, nin di.xa
+0.219	0.628	0.323	tim hudng phat tritn se thu.Sn Ioi hon.
+0.286	0.605	0.498	cong vifc ban ron, thuong bitin dong, thu nhip it, vin trink
+0.227	0.583	0.279	Jhin nhfeu khGng duoc thuan Ioi.
+0.283	0.537	0.379	Cung quan Joc phi Hoa Kinhip cung no boc
+0.283	0.515	0.502	Cong vifc hay sur nghifp dau khd co thinh tyu. de bi bon bd
+0.219	0.493	0.264	anh hurong, bi ban be choi xfu.
+0.279	0.470	0.506	DE bi ban be gift no, thinh qud do vit va kh6 so lim ra de by
+0.223	0.450	0.561	ban be hoic cip trin doat mat, tfen kifim duoc diu roi vao tai ngud
+0.218	0.425	0.059	khic.
+0.271	0.403	0.520	Di pham tieiu nhin, gip nguy co vit thi chinh, sinh ki gia
+0.219	0.382	0.130	dinh bi t6n hai.
+0.271	0.355	0.520	Di lam huing luong, kho hon hop voi cfp tren, tinh trang noi
+0.219	0.335	0.390	lam vifc （cong ti..） khong dugc tot cho l6m.•
+0.279	0.267	0.223	Cung quan Ioc tu Hoa Ki：
+0.279	0.245	0.509	Cong viec hay sur nghitp deu khing Sn dinh, khong c6 bail
+0.216	0.223	0.576	canh t6l, noi lim vifc （cong ti...） de bi pha san, dong cira; thuing
+0.216	0.200	0.197	hay thay doi cong viec.
+0.275	0.178	0.513	Thm nhin thien can, kh6 kitim tin, khong the thanh tu see
+0.216	0.155	0.572	nghiep,lon, cing kho sang Iap co nghiep, kho gitr dugc thanh qua，
+0.219	0.133	0.257	thich hop di lim huring luong.
+0.751	0.082	0.033	425

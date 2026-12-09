@@ -1,0 +1,56 @@
+0.137	0.932	0.716	vay Vuong Dinh Chi de nghi ngvoi chong nen tim mot vi luong y
+0.137	0.913	0.717	tri danh de chira tri, duong am boi nguyen khi, ket qua dau nam At
+0.135	0.891	0.720	Siru （1985）， doi vo chong no den tim Vuong Dinh Chi de cam on vi
+0.135	0.870	0.629	da ciru vin cubc hon nhan sip dd va cia ho. （Xem hinh 260）
+0.292	0.830	0.111	TI GIAO HG
+0.454	0.828	0.123	NGO THIEN DI
+0.318	0.818	0.115	Thai Duog mitu
+0.639	0.823	0.117	MUI TATACH
+0.501	0.814	0.105	Thitn Phi midu
+0.803	0.820	0.045	THAN
+0.682	0.810	0.097	ThltnCabilmh
+0.682	0.799	0.090	Thdi Am binh
+0.682	0.787	0.066	Linh Tinh
+0.682	0.776	0.043	DaLa
+0.129	0.736	0.177	DIENTRACH N THIN
+0.138	0.724	0.107	Tilee Dbag bimh
+0.811	0.730	0.039	DAU
+0.131	0.710	0.078	Tet Khong
+0.135	0.698	0.085	Thitn Khong
+0.682	0.706	0.109	Tham Lang binh
+0.136	0.642	0.082	PHGC DUC
+0.265	0.641	0.039	MAO
+0.681	0.639	0.058	TUNG
+0.805	0.637	0.043	TUAT
+0.680	0.626	0.088	Cy Mbuham
+0.133	0.547	0.076	PHU MAU
+0.246	0.546	0.057	C DAN
+0.314	0.547	0.055	MEMH
+0.454	0.547	0.037	sUu
+0.493	0.547	0.095	HUYNH DE
+0.649	0.546	0.105	TI PHU THE
+0.815	0.545	0.035	HO
+0.133	0.534	0.113	Vin Khic （Khow）
+0.316	0.534	0.123	Litm Trinh vuong
+0.503	0.533	0.115	Thien Luongmieu
+0.682	0.533	0.117	Thifn Tuing binh
+0.135	0.521	0.072	Thita Khdi
+0.316	0.523	0.093	Thle Sat mifu
+0.503	0.522	0.099	Van Xuong（Ki）
+0.501	0.509	0.072	Hbng Loan
+0.499	0.496	0.056	Ham Tri
+0.456	0.445	0.078	H.260
+0.201	0.404	0.616	（5） Cac ki thuat quan sat tinh hinh cat hung cia cac cung
+0.205	0.381	0.653	Dua vao cac budc quan sat da thuat & tren, thong qua mot vi
+0.129	0.359	0.727	du thuc te, tin rang ban doc da co cai nhin so luge vE phep ticluan
+0.133	0.335	0.653	doan tinh ban, nhumg con cain phai thanh thuc mot st ki thuat.
+0.205	0.313	0.652	Duoi day ching toi xin trinh bay cac ki thuat quan sat de ban
+0.133	0.289	0.161	doc tham khao.
+0.201	0.240	0.223	- Mugn sao an cung
+0.205	0.221	0.650	Khi mot cung vi khong c6 chinh dieu, cain phai mugn sao cia
+0.133	0.198	0.721	doi cung nhap vao ban cung. gpi la "'mugn sao an cung".VE diem
+0.133	0.177	0.724	nay, thong thuong cac sach Dau S6 chi de cap so qua, nhung co hai
+0.133	0.150	0.405	then chot ma Lau nay kh6ng ai ban toi，
+0.205	0.131	0.652	Khi ''muon sao an cung"， at cain phai muon toan bi tinh he
+0.474	0.102	0.383	TRUNG CHAUTU VI BAU SO-TAM HOP PHAI
+0.129	0.092	0.041	654

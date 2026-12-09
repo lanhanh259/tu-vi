@@ -1,0 +1,36 @@
+0.275	0.920	0.509	Menh to ia vaiin di nghich, 27 tuoi la dai van thu 3（26-35
+0.216	0.895	0.572	tu6i） cung menh aia dai van trung difp voi cung phu the cia
+0.216	0.875	0.572	nguyen cuc, 27 tuoi cung menh cia luu nien & cung Than （h cung
+0.216	0.853	0.572	phu mau cia nguyen cuc, cing la cung ditn trach cia dai van）， c6
+0.216	0.832	0.572	Thai Duong tu Hoa Loc. Tu H6a LAc la tugng tieu xai tien, ro ring
+0.212	0.808	0.576	trong nim nay co tugng mua nha. Cung nay vi Cur Mon, Thai Duong
+0.216	0.787	0.569	tur H6a Loc, nin Isy can cung la Canh tim phi H6a Ki d cung nao de
+0.216	0.765	0.572	xem nguyen nhan tieu xai iren, thily phi Hoa Ki nhap Thien Bong o
+0.212	0.742	0.572	cung huynh de cia nguyin cuc, cung huynh de cia nguyin cuc la
+0.216	0.720	0.569	cung vi diin trach cia cung tai bach, chii ve ngin hing, phai tieu xai
+0.216	0.698	0.569	tai khoan trong ngan hang: roi ly Hoa Ki chuythn phi Hon Ki de xem
+0.212	0.677	0.572	kit qus, nire can MAu phi Hon Ki nhap Thien Co b cung diten trach
+0.216	0.653	0.476	cua nguyen cuc, tire lay tien trong ngan hing ra mua nha.
+0.271	0.608	0.498	Tai sno tinh trang kinh fE vh cong vifc cia co ta rit 6ndinh？
+0.271	0.587	0.513	Menh tao von co Hoa Loc ［nam sinh］ d aung minhy, cung
+0.216	0.565	0.569	menh Ja Va Khic va Tham Lang ding cung: Va Khdic chi ve titn te，
+0.216	0.545	0.572	Tham Lang li gidi kinh doanh, cho nen di lam & cong, ti mua ban xe
+0.212	0.520	0.558	hoi, lam pho phong ke todn, thude cong vife trong gioi kind doanh.
+0.268	0.498	0.517	Cung quan Ioe cia nguytn cuc co Tir Vi That Sht: Tir Vi la
+0.216	0.478	0.569	chi quan I0c, nhap cung quan ioe Lh toa chinh vi. Ngodl ta, That Sat
+0.216	0.453	0.569	Ia tudng tinh, co phich Iyc xung phong pha urgn. Can cang. ia Quy.
+0.216	0.435	0.569	cung Quy Ih chd dE hao fon tinh thian; noi chch khdc, day ia hao ton
+0.216	0.410	0.569	tinh thin trong cong vidc. Can Quy khitn Hoa Loc nhap Pha Quin o
+0.216	0.387	0.569	cung tai bach cua nguyen cuc, chi ve doc het tinh than vao cing viec
+0.216	0.365	0.569	ds kitim tien: phi Hoa Ki nhap Tham Lang d cung menh, Ia su nghifp
+0.216	0.343	0.572	dinh vio minh, hon naa, Hoa Loc va Hoa Ki feu nhap "ngi cung".
+0.216	0.320	0.368	duong nhien cong viec va thu nhap 6n dinh.
+0.275	0.300	0.509	Quan sat tinh hinh cung quan I6c cia dai vin thir 3 phi hoa，
+0.216	0.278	0.569	can cung Ia Tin, phi Hon Loc nhip Cur Mon d cung phu mlu cia
+0.216	0.253	0.569	nguyin cuc （Nirc cung dien trach cia dai vin） chieu cung tit ach cua
+0.212	0.232	0.572	nguyen' cuc （lirc cung tir nir cia dai vin）： phi Hoa Ki nhap Van
+0.216	0.208	0.569	Xuong d cung phu the cia nguyin cuc （tirc cung menh cia dai vin）.
+0.216	0.187	0.569	co the thay syr nghiep va cong vifc deu dinh vao nir menh tao,duong
+0.216	0.167	0.569	nhien cong viec va thu nhap on dinh. Nhumng co cha khong t6t la.
+0.216	0.143	0.569	cung bi xung la cung quan loc cia nguyin cuc （tirc cung thien di cia
+0.747	0.095	0.033	28i

@@ -1,0 +1,43 @@
+0.142	0.899	0.704	tác dụng. Như trong hình 266, Lộc Tổn ở cung Tị, Lưu Lộc ở cung
+0.146	0.876	0.702	Hợi, hai bên đối xung; Kinh Dương ở cung Ngọ, Lưu Dương ở cung
+0.144	0.857	0.700	Tỉ; Đà La ở cung Thìn, Lưu Đà ở Tuất, cũng hai bên đối xung, làm
+0.142	0.835	0.704	cho tổ hợp các sao mạnh thêm nhiều. Do đó khi luận đoán 12 cung
+0.142	0.812	0.437	của đại hạn, toàn bộ 6 sao đều có tác dụng.
+0.296	0.772	0.023	TI
+0.454	0.773	0.043	NGO
+0.628	0.773	0.041	MÜI
+0.793	0.773	0.051	THÁN
+0.146	0.759	0.056	Lớc Tôn
+0.322	0.759	0.076	Kinh Dương
+0.275	0.718	0.041	THÌN
+0.807	0.718	0.037	DAU
+0.146	0.705	0.039	Đá La
+0.277	0.662	0.039	MÃO
+0.799	0.662	0.045	TUẤT
+0.673	0.649	0.047	Lưu Da
+0.279	0.608	0.039	DÂN
+0.456	0.608	0.041	SỨU
+0.647	0.608	0.021	TI
+0.811	0.607	0.033	HOI
+0.497	0.594	0.072	Lưu Dương
+0.671	0.596	0.060	Lưu Lộc
+0.456	0.547	0.074	H. 266
+0.216	0.504	0.628	(3) Các sao xung động với lưu diệu thì lấy trường hợp đồng
+0.142	0.483	0.702	cung là mạnh nhất, trường hợp tương xung ở đối cung là kế đó;
+0.144	0.461	0.515	trường hợp hội chiếu ở cung tam hợp là cuối cùng.
+0.216	0.438	0.626	(4) Khi luận đoán đại hạn, cần lưu ý quan hệ xung hội của
+0.144	0.415	0.384	tinh bàn gốc với lưu diệu của đại hạn.
+0.218	0.395	0.624	Lúc luận đoán lưu niên, cần lưu ý quan hệ xung hội giữa lưu
+0.144	0.374	0.700	diệu của đại hạn với lưu diệu của lưu niên; các sao tương đồng ở
+0.142	0.351	0.700	tinh bàn gốc có ảnh hưởng rất nhỏ, trừ phi có hai lưu diệu đống thời
+0.144	0.330	0.701	xung động, nếu không, về căn bản không cần lưu ý. Như trong hình
+0.144	0.307	0.696	267, lúc luận đoán lưu niên, Lộc Tổn của tinh bàn gốc, không có Lộc
+0.142	0.286	0.700	Tồn của đại hạn ở tam phương tứ chính hội chiếu, cũng không có
+0.144	0.264	0.698	Lộc Tồn của lưu niên hội chiếu, nên khi luận đoán lưu niên, có thể
+0.144	0.241	0.696	không cần lưu ý thêm; Kinh Dương và Đà La cũng vậy. Nhưng Kinh
+0.144	0.219	0.696	Dương, Đà La, Lộc Tổn của đại vận thì có Kinh Dương, Đà La, Lộc
+0.142	0.198	0.699	Tốn của lưu niên ở đổi cung của chúng xung hội, sức mạnh của hai
+0.144	0.177	0.694	bên mạnh thêm. Do đó khi luận đoán lưu niên, chi cần xem xét Kinh
+0.144	0.153	0.507	Dương, Đà La và Lộc Tổn của đại vận và lưu niên.
+0.143	0.089	0.223	KHÂM THIÊN GIẢM BÍ CÁP
+0.791	0.085	0.041	663

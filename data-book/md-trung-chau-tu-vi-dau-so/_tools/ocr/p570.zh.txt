@@ -1,0 +1,63 @@
+0.142	0.936	0.700	voi "Thien Co, Thai Am"， chi ve lanh lung, ha khac. （Xem hinh 208）
+0.211	0.891	0.159	- Nguyen vin：
+0.220	0.870	0.253	梁陀阴铃，拟作栋梁之客.
+0.216	0.847	0.489	Lirong Da Am Linh, nghi tac dong luomng chi khach.
+0.214	0.826	0.140	• Dich nghia：
+0.216	0.803	0.637	Thien Luong, Da La, Thai Am, Linh Tinh, gidng nhur bac
+0.140	0.781	0.130	luong d6ng.
+0.213	0.759	0.115	-Chigiai：
+0.216	0.736	0.628	Bon nay sao hoi hop. la trom cudp, hoac nguti tham lam ti tifn.
+0.211	0.692	0.158	- Nguyen vin：
+0.218	0.670	0.279	天粱陷地见羊陀，伤风败俗。
+0.216	0.648	0.575	Thien Luong ham dia kih Duong Di, thuong phong bai tuc.
+0.213	0.626	0.140	- Dich nghia：
+0.216	0.602	0.634	Thien Luong ham dia gap Kinh Duomg, Da La, chi vE lam
+0.140	0.581	0.413	chuyen trai voi thuan phong tuc mi tuc.
+0.214	0.560	0.115	-Chigiai：
+0.216	0.536	0.483	Thien Luong lac ham & cac cung Ti, Than, Hoi.
+0.144	0.493	0.074	TAT ACH
+0.296	0.493	0.101	TITAI BACH
+0.452	0.494	0.103	NGOTiNG
+0.630	0.493	0.119	MUT PHUTHE
+0.795	0.493	0.047	THAN
+0.144	0.481	0.086	Ti Vi wmmg
+0.326	0.480	0.057	C. THAN
+0.144	0.470	0.090	Thli sut himh
+0.320	0.468	0.103	Van Xuong （Ki）
+0.320	0.456	0.074	Thitn Khdi
+0.144	0.413	0.072	THIEN DI
+0.322	0.412	0.439	Ngudi sinh gid Thin, ngby 4, ihang I, nam HUYNH DR.
+0.803	0.414	0.041	DAU
+0.144	0.400	0.097	ThiEn Ce mitu
+0.322	0.395	0.068	Tan Dsu
+0.676	0.401	0.097	PbA Quln hdm
+0.144	0.387	0.127	Thien Luoag nrmg
+0.675	0.390	0.109	Liem Trink binh
+0.144	0.376	0.047	TA Phu
+0.322	0.381	0.238	Thitn ve lam tang nhain, dao si
+0.144	0.364	0.072	Tieu Khdng
+0.144	0.334	0.082	GIAO HOU
+0.273	0.334	0.045	MAO
+0.671	0.334	0.053	MENH
+0.799	0.335	0.045	TUAT
+0.146	0.322	0.115	Thito Tubg ham
+0.673	0.323	0.080	Kinh Duong
+0.673	0.310	0.058	HO B0
+0.673	0.298	0.085	Thien Khong
+0.142	0.254	0.089	SVNGHIEP
+0.275	0.254	0.144	DAN DIEN TRACH
+0.450	0.254	0.131	SU PHOC BUC
+0.647	0.255	0.103	T PHV MAU
+0.807	0.255	0.037	HOH
+0.144	0.243	0.273	Thdi Duong wermg （Quytn） Vo Khuc miku
+0.505	0.241	0.103	Talte Dbng yup
+0.676	0.243	0.107	Thila Paa wmg
+0.133	0.230	0.142	A cy M6w mibu（Lac）
+0.320	0.230	0.111	Tham Laog midu
+0.505	0.232	0.080	Tai Am hi
+0.142	0.217	0.068	Linh Tinh
+0.142	0.205	0.072	Thitn Vilt
+0.140	0.193	0.082	Nauyei Dire
+0.454	0.169	0.076	H.209
+0.136	0.118	0.232	KHAM THIEN GIAM BI CAP
+0.795	0.113	0.043	$73

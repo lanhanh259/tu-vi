@@ -1,0 +1,34 @@
+0.308	0.918	0.236	4.11. HÌNH PHÚ CỦA THIÊN TƯỚNG
+0.346	0.874	0.241	4.11.1. Ý tượng cơ bản của Thiên Tướng
+0.349	0.830	0.064	Giới thiệu:
+0.349	0.806	0.346	Thiên Tưởng cai quản tước lộc, hóa khi làm "in", là chủ quan
+0.305	0.786	0.390	lộc, diện mạo đôn hậu, hiên lành. Địa vị của Thiên Tướng giõng như
+0.308	0.764	0.390	tế tưởng. quý hiến, tải kiêm văn vỏ, nhưng có thiên hướng văn thao;
+0.305	0.744	0.392	diện mạo tuấn tũ, đoan trang, có uy nghi, chủ trọng dáng vẻ bẽ
+0.305	0.724	0.390	ngoài. Vì là sao chủ về phúc thiện, nên người này mặt thường mim
+0.305	0.700	0.167	cười, cách xử sự đây hòa khi.
+0.346	0.682	0.062	Tính chất:
+0.346	0.657	0.351	(1) Tâm địa thiện lưong, có lòng trắc ấn, hiên hòa, không cổ
+0.308	0.635	0.346	chấp, khẳng khái; thích được khen ngoi, tín tụng, khảng định.
+0.349	0.613	0.346	(2) Thiên Tướng có bản chất thành thục, nhưng trường hợp
+0.308	0.591	0.390	có hung tinh đông cung sẽ làm giảm tính chất nảy, còn có thế thành
+0.305	0.569	0.164	người nói đối huyên thuyên.
+0.349	0.549	0.346	(3) Thiên Tướng ở cung mệnh, chủ về có khẩu phúc, rất thích
+0.305	0.527	0.390	ăn ngon mặc đẹp, chú trọng bề ngoài, thích ăn vặt, còn là người șảnh
+0.308	0.503	0.021	an.
+0.349	0.483	0.062	Đặc điêm:
+0.346	0.458	0.349	(1) Thiên Tướng là đại quan phò tí quan trọng, nên phải tinh
+0.308	0.438	0.387	thông văn thao võ lược, vì vậy người này rất thông minh, có biểu
+0.305	0.416	0.085	hiện kiệt xuất.
+0.349	0.394	0.346	(2) Thiên Tướng cũng giống như vàng dát mông, nhờ phụ
+0.308	0.372	0.387	thuộc vào ai đó mà có thành tựu rực rỡ; nhưng nó là thiện hay ác, thì
+0.308	0.348	0.215	phải xem nơi nào chủ sử để phân biệt.
+0.346	0.327	0.349	(3) Thiên Tướng không phải là loại sao mở rộng cương thó.
+0.308	0.306	0.387	cho nên thích họp làm việc trong công ti lón, co quan nhà nước, có
+0.305	0.283	0.344	thể tận dụng năng lực cả nhân, còn phát huy được sở trường.
+0.346	0.261	0.349	(4) Thông thường người có Thiên Tường thủ mệnh, tinh cảm
+0.308	0.241	0.349	hôn nhân dễ gặp sóng gió trắc trở, lại dễ bị dòng đời cuốn trôi!
+0.346	0.219	0.349	(5) Thiên Tướng là người lạc quan tiến thủ, hết lòng với trách
+0.308	0.199	0.387	nhiệm của minh, khoan dung, cứng cáp, chấc chấn, cử chi nhã nhận
+0.308	0.177	0.385	nhưng vùng vàng, có lòng trắc ăn, tinh cảm dễ xung động và cảm động.
+0.669	0.123	0.021	443

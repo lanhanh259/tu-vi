@@ -1,0 +1,28 @@
+0.308	0.919	0.390	oo tim ta tinh xiu, gioi gay xich mnich, gay chia re, ludn cui njnh not，
+0.308	0.897	0.390	tinh tinh va tam tu hay thay d6i, lai ua tranh hom thua, meo hifm va
+0.308	0.874	0.390	co tinh co boc. Nhang tinh chat kE tren diy mnau thuan phirc tap, lam
+0.308	0.854	0.390	sa0 phin bift? Nhung ding Ba ngwbi Litm Trinh thd menh co thal
+0.308	0.832	0.390	dic loi trong hoin canh roi logn, ho phin dodn ve thoi the rat nhay
+0.308	0.810	0.390	ben, cho nin cing de co khit vong thuam gie vao chinh giti. Vi vay co
+0.308	0.788	0.390	tihe noi Liem Trinh la sao rat phdc tap va co nhiEu tranh cai nhat
+0.308	0.766	0.390	trong Ti Vi Diu S6. Ban co thf nol ngubd Litm Trinh thi menh rat
+0.308	0.744	0.295	ding clm, nhung cing co the noi la ho khh yfu duoi
+0.346	0.724	0.351	Xin cir mdt vi du de tham khbo, nam minh "Litm Trinh，
+0.308	0.702	0.277	Tham Lang" thi mfnh o cung Hoi （xemm hinh 31）.
+0.369	0.594	0.023	nis
+0.672	0.594	0.023	DAU
+0.315	0.529	0.036	VANLO
+0.377	0.530	0.023	MAD
+0.667	0.529	0.026	TUAT
+0.485	0.396	0.031	H.31
+0.346	0.352	0.346	NEu Tham Lang vi Litm Trinh Ia dio hoa chinh va dio hoa
+0.305	0.328	0.390	thi, vay tht rhien ngvoi nay se rit plhong iunu tao nha, chic ban co the
+0.308	0.308	0.385	xem ngaoi nily la "ke hso sie khing? C6 phai ngubi "Liem Trinh，
+0.308	0.288	0.385	Tham Lang' thi mnenh deu la ngubi phong tinh? Thuc ra, nhin so da
+0.305	0.266	0.387	biet la khong phail Chi dua vao hai sao "Litm Trinh, Tham Lang” toa
+0.305	0.244	0.385	thi cung mfnh lam soo c6 the phin bift durye ai guy ci, nghitm tic，
+0.308	0.221	0.385	ai bat chinh, ta dao? Trong d6 nhat dinh ha co nhitu y tuong. ho co
+0.305	0.200	0.387	the la ngubi rat co phong do cia mit thin st cing c6 thE la "ke hso
+0.308	0.178	0.223	sic'， hojic viin chi lh ngubi binh thuing！
+0.349	0.157	0.344	Co mot vi sinh nim 1972 （Nham 1i） "Liem Trinh, Tham
+0.664	0.109	0.023	47

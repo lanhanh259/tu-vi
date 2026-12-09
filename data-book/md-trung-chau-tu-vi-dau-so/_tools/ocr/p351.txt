@@ -1,0 +1,37 @@
+0.234	0.927	0.620	"Vũ Khúc, Thất Sát" cùng thủ cung sự nghiệp, nếu gặp các
+0.159	0.906	0.694	sảo Thiên Khỏi, Thiên Việt, Tả Phụ Hữu Bật, Tam Thai, Bát Toa, Đài
+0.158	0.884	0.696	Phụ, Phong Cáo, thì thích hợp gia nhập quân đội hay cảnh sát, hoặc
+0.156	0.863	0.695	làm nhân viên bảo an, có thể lập được công danh. Nếu gặp sát tinh,
+0.157	0.842	0.696	thi nên theo ngành công nghiệp, hoặc những nghề nghiệp thuộc tinh
+0.155	0.821	0.698	chất của "hành kim". Gặp Thiên Phủ đồng độ hoặc hội chiếu, có thể
+0.156	0.795	0.327	theo ngành âm thực, thực phẩm.
+0.227	0.778	0.625	"Vũ Khúc, Phá Quân" đỗng độ, cổ nhân cho rằng tinh hệ này
+0.153	0.756	0.699	cũng thích hợp với võ nghiệp, trong xã hội ngày nay thì thích hợp
+0.151	0.734	0.701	ngành công thương nghiệp, làm việc ở công xưởng, nhưng phải hao
+0.149	0.713	0.703	tốn nhiều sức lực. Gặp Thiên Phủ hội chiếu, cũng có thể kinh doanh
+0.150	0.691	0.703	về ấm thực, thực phẩm. Nhưng bất kể là theo võ nghiệp hay kinh
+0.149	0.669	0.703	doanh buân bán, cuộc đời vẫn gặp nhiều phong ba hiếm trà, vì vậy
+0.147	0.647	0.705	nên có suy nghĩ thiết thực; nếu các sao sát, kị, hình mà nặng thi càng
+0.148	0.622	0.549	không nên mạo hiểm mở rộng sự nghiệp hoặc đầu cơ.
+0.220	0.579	0.167	(5) Thiên Đổng
+0.219	0.558	0.633	Thiên Đống thủ cung sự nghiệp, chủ về tay trắng làm nên.
+0.146	0.536	0.706	Trong các tình hình thông thường, thích hợp với những nghề nghiệp
+0.144	0.513	0.709	có tính mĩ quan và hưởng thụ. Như hướng dần du lịch, làm tóc,
+0.144	0.490	0.474	trang trí, trang điếm và làm đẹp, nấu ăn, v.v...
+0.218	0.468	0.634	Thiên Đồng có Hóa Lộc, Hóa Quyền, Hóa Khoa hội chiếu,
+0.142	0.445	0.708	hoặc Lộc Mã giao trì thì chủ về sự nghiệp phát triển từ nhỏ thành
+0.142	0.422	0.710	lớn, dần dân hanh thông trở thành nhân tài lãnh đạo trong nghế
+0.142	0.401	0.084	nghiệp.
+0.216	0.378	0.639	Thiên Đồng lạc hăm, không thích hợp kinh doanh buôn bán,
+0.140	0.355	0.715	chi thích hợp làm thuê hưởng lương, hoặc làm công chức, làm việc
+0.137	0.336	0.185	trong công ti lớn.
+0.214	0.310	0.643	Thiên Đồng nếu có Đà La, Thiên Mã hội chiếu, thì cuộc đời sự
+0.136	0.286	0.667	nghiệp sẽ xảy ra nhiều thay đối, hoặc hay thay đổi nghế nghiệp.
+0.213	0.265	0.645	Thiên Đồng nếu có Kình Dương, Thiên Hình hội chiếu, phần
+0.133	0.243	0.725	lớn chủ về vì sự nghiệp mà gây ra bất hòa, tranh chấp, hoặc bị kè xấu
+0.133	0.222	0.125	cạnh tranh.
+0.211	0.197	0.649	Thiên Đồng nếu có Hóa Tinh, Linh Tinh đồng độ, thì chú về
+0.131	0.175	0.728	sự nghiệp gặp nhiều nghịch cánh, nên làm thuê thì hơn, không nên
+0.131	0.153	0.253	tự đứng ra kinh doanh.
+0.125	0.102	0.045	354
+0.474	0.106	0.384	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHẢI

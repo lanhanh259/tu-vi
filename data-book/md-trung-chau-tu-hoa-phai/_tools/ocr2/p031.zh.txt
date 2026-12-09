@@ -1,0 +1,32 @@
+0.300	0.919	0.279	1.6. PHAN BIET NGA CUNG VA THA CUNG
+0.341	0.875	0.346	Lien quan din viin de phin bift "ngi cung" va "tha cung".co
+0.300	0.854	0.118	may thuyet nhu sau：
+0.341	0.832	0.349	• Cac cung mfnh, tai bach, tit ach, quam loc, difn trach, phiic
+0.300	0.810	0.226	dirc, la “ngi cung"， con lai lh tha cung
+0.341	0.785	0.349	- Cac cung mtah, huymah de, aai boch, tit ach, quazJbc, dien
+0.300	0.766	0.233	trach, la 'ngi cung , con lai la "tha cung
+0.338	0.746	0.351	• Che cung minh, tli bech, sit ich, quan I0c, difn.trach, la
+0.300	0.724	0.190	“nga cung". cin lai lh "tha cung.
+0.341	0.702	0.349	• Che cung minh, thi bach, quan Ic, difn trach, la “ngi
+0.300	0.680	0.156	cung". con Iai la "tha cung
+0.341	0.636	0.349	Cac thuyet trin deu if le riing, nhung trong thuc te khien cho
+0.300	0.616	0.238	ngvoi moi hoc khong biet theo thuyet nbo.
+0.341	0.594	0.349	“Ngi cung' va "tha cung' c lien quan dein vife vin dung
+0.300	0.571	0.387	quan he doi dsi nhou, cho nin moi chia ra 'ngi cung" va "tha cung"，
+0.300	0.551	0.387	vE nguyen tde, Nic ding dE luln Codn thi quan, luc thin moi ding
+0.300	0.529	0.131	con lai thi khing ding.
+0.341	0.507	0.349	Liy cung dE noi, dai khii chis ra "sdu cung ndi" va "sfu cung
+0.300	0.485	0.390	ngogi， 'sdu cung noi lh ckc cung minh, tai, quan, ait, dien, phic, la
+0.300	0.463	0.387	"ngi cung"： "sfu cung ngoei? lh huynh, phu, si, dl, no, phu, la "tha
+0.341	0.421	0.349	Nhung c6 dic bift cin chi y lh, luin vE bin thin menh tgo.
+0.300	0.399	0.390	thi chc cung minh, thi, quan, dien （uie "1'. "5°， 9'， "107） la cung s6
+0.297	0.375	0.408	sinh; ngoai ra, lujn vE luc thin thi chc cung minh, huyni, phu, tie•
+0.297	0.355	0.203	（tihe "1”， “2".3， "4'） lia cung s5 sinh
+0.341	0.333	0.290	Tai sao cic cung "1". “5'.9."10°lh cung s6 sinh？
+0.341	0.311	0.349	Mudin bain vE vin dE niy, trube tien ching ta phai biet phin
+0.297	0.291	0.392	bift cic cung chir, thong thuing che cung chirc duys phan logi mhu
+0.338	0.247	0.349	• Cic cung Luc thin: cung mfrh, cung huyrh de. cung phu
+0.300	0.229	0.249	ihe, cung tie ni, cung no boe. cuing phu mju.
+0.338	0.205	0.349	• Sdu cung duong: cung menh, cung phu the, cung tai bach，
+0.300	0.184	0.249	cung thien di, cung quan lic, cung phic dirc.
+0.297	0.140	0.079	THIEN COLPAK

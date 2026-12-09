@@ -1,0 +1,33 @@
+0.119	0.939	0.064	lung.
+0.202	0.900	0.151	(4) Vũ Khúc
+0.205	0.881	0.667	Vũ khúc là sao cai quản tài bạch, nhập miêu thì chi vé n
+0.119	0.855	0.754	cửa đời đàe, có tiền một cách thuận kợi; củng chủ vỡ ic năng lu qu
+0.121	0.823	0.117	lí tiền bạc.
+0.205	0.806	0.668	Nàu nhập miêu còn gặp Hón Lộc, Lộc Tôn, Thiên Mã làc
+0.119	0.778	0.754	vực rự phu. Nhưng nêu không có sao cát khắc hội hợp, mà-chi ưc
+0.121	0.754	0.752	Hòa Lộc, Lộc Tến, thì lao tâm lao lực mới kiểm được tiền, hoặ d
+0.119	0.724	0.242	lợi trong cạnh tranh.
+0.205	0.703	0.667	Vũ Khúc không ưra hội chiếu Phá Quân; dủ co xớp sao.
+0.119	0.677	0.754	cũng chủ về tiền đến rồi tiền đi, trồi sụt thất thường, nhưng cư
+0.119	0.652	0.756	cùng cũng co thể tích lủy; nều có sao hung sao đc cùng tụ hội chum
+0.121	0.625	0.479	không có hi vọng tích lây được tiền của.
+0.205	0.600	0.667	Vũ Khúc ưa Từ Vi, Thiên Tướng đống thời hội chiều, chu v
+0.121	0.575	0.269	nguồn tiền tài đồi dào.
+0.205	0.550	0.667	Gặp cách cục "Hòa Tham" hay "Linh Tham" hội chiêu hi
+0.121	0.524	0.723	về có tiền của bất ngờ; nếu đồng cung thì không hằng vây chiêu
+0.205	0.498	0.668	Vũ Khúc rất ghét Kinh Dương và Đà La đồng độ, chủ vi:
+0.121	0.476	0.287	tiền bạc mà sinh tai họa.
+0.205	0.448	0.661	Vũ Khúc gặp Hóa Kị, chủ về tiền bạc xoay chuyến kho khin
+0.121	0.424	0.747	nếu bản thân Vũ Khúc Hón Kị thì tiền hạc xoay chuyển cáng là
+0.121	0.404	0.123	khăn hơn.
+0.205	0.373	0.663	Vũ Khúc gặp Địa Không, Địa Kiếp, chủ về bận nh về H
+0.120	0.348	0.495	kiểm tiền, thành tựu ít mà phá hao nhiều.
+0.205	0.323	0.659	Và Khúc đồng độ với Thiên Thủ, Vũ Khúc là sao tiến tu cn
+0.119	0.299	0.745	Thiên Phủ là kho tiền, nếu có Tà Phụ, Hữu Hật, Lộc Tốn, Hoa lài Mì
+0.119	0.275	0.743	chiếu là cách cục đại phú. Nếu gặp các sao sát, kị, cùng chu về ảm t*
+0.118	0.247	0.590	Cách cục bình thường thì chủ về giàu có sung túc.
+0.203	0.225	0.657	Vũ Khúc đồng độ với Tham lang, có Hòa Tinh hoặi Linh Tat
+0.117	0.200	0.741	hội chiếu, gặp Lộc Tốn, Hóa Lộc, chủ về phát lên một cách nha
+0.117	0.175	0.741	chóng; nếu không gếp Hóa Tinh mà gặp các sao đào hoa thi vin
+0.117	0.152	0.741	mà phá tài; nếu gặp Kinh Dương, Đà La, Địa Không, Đị Kế B
+0.116	0.126	0.718	Hao thì vì cà bạc hoặc đầu cơ mẹo hiểm mà phá sản. Chí thây

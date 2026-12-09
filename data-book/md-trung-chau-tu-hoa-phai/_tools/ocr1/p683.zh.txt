@@ -1,0 +1,37 @@
+0.212	0.920	0.580	dinh, do la cung dai bieu cho con cai, cing co the xem cung tir nir la
+0.212	0.897	0.580	cung chu ve tinh giao hoan lac, cing ia cung chi ve hanh vi mang
+0.212	0.875	0.584	tien ra tieu xai. Cho nen mang cung tir nir dinh vi la "tha cung".
+0.212	0.853	0.223	khong phai la khong c6 Ii.
+0.275	0.833	0.517	Liic Hoa Quyin & cung tir nir la bieu thi menh tao manh vit
+0.212	0.810	0.580	sinh hogt tinh duc; nhung nfu cung tir nir con co them Ta Phu hosc
+0.212	0.787	0.580	Hiru Bit, thi doi tugng khong chi ta mot nguoi （khong cin xem xet
+0.208	0.765	0.584	dihn tinh trang cic sao o cung phu the）. NEu cung tir nir co sao H6a
+0.212	0.742	0.580	Quyin, ma khong co Ta Phu, Hiu Bat: ldic t6 hop sao trong cung phu
+0.212	0.720	0.580	the co luc pha hoai rat ro ret, thi cing co the luin la co tinh nhan o
+0.212	0.700	0.580	ben ngodi. Sao Hoa Quyin nay bieiu thi hanh vi chi xuat thuc te vi co
+0.212	0.678	0.580	tinh nhan o ben ngodi. Ndu c6 sao Hoa Loc i cung tir nd, diem nhe
+0.212	0.655	0.580	nhat la co doi tuong mo mong, rft thich "may mua an ai"， nhug
+0.212	0.633	0.580	mong dep co thanh hay khong thi phai xem too hoa an bai the niao.
+0.212	0.610	0.550	co dieu sao Hon Loc ma d cung tir no thi co nhieu co hoi dio hoal
+0.271	0.558	0.520	Hai ben cia cung menh Ih cung phu mlu va cung huynh de.
+0.212	0.535	0.580	vi quan he nhan luin, day Ia thir tur bai bd co y nghia riit tham siu.
+0.212	0.515	0.580	vi huytn nghia, cung phu mlu va curng huynh de con la curg vi
+0.219	0.490	0.565	guan trong ding de luin doin ve benh tt, sur kien xay ra bit ngo
+0.219	0.467	0.565	：huyen hicu kinh voi cha me. Luc cung huynh de monh me, khong
+0.212	0.445	0.580	nhing tfin cta tai phi dur dat, ding thoi con co ning Iue de khdng
+0.212	0.425	0.580	vi tranh duoc s cd xiy ra bat ngo. Dhy caing Ia cin oi quan trong
+0.216	0.400	0.197	de giai doan menh ban，
+0.275	0.378	0.517	Cung huynh de la cung vi khi s6 cia cung tit achy cho nen
+0.212	0.355	0.584	cung tit ach vi cung huynh de co moi quan he "moi ho rang lanh”：
+0.212	0.333	0.580	nhumng de co anh huong din tinh hinh tot hay xlu cia cung tat ich，
+0.212	0.312	0.580	con phai xem xet phoi hop vGi chc sao trong cung phu mau. Day la
+0.216	0.290	0.576	mot chuoi mic xich lien hoan, trong a6 c6 y vi triet hoc ve gia tri
+0.216	0.265	0.576	nhin sinh, khitn cho nguoi ta phai kham phuc tri tue cia t6 sur Hli di
+0.216	0.245	0.576	Tran Doan va cac vi to su tien boi khac cua Tur Vi Dau So. Luc con
+0.216	0.222	0.580	nho, nhing ngubi than nhan gin gui nhat ngoai cha me la anh chi
+0.216	0.200	0.580	em, IGn Ien sau khi thanh nhan moi thanh thin, rol sinh con de cai：
+0.216	0.178	0.576	d6 la thir tu di nghich chitu kim dong hia. Nhung trong cufe sing
+0.216	0.157	0.576	hien thue lai co xu huong di thuan chieu kim ding ha, tic la tir cung
+0.216	0.133	0.576	tir nir, qua cung phu the va cung huynh de moi den cung menh roil
+0.216	0.093	0.030	684
+0.494	0.098	0.297	TRLNG CHAU TU V DAU SO-TUT HOA PHAI

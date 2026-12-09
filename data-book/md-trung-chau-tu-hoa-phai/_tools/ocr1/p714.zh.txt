@@ -1,0 +1,33 @@
+0.271	0.920	0.502	• Liy "Hoa Loc" Ia moi cau, muon menh tao.hop tac dau tu.
+0.268	0.897	0.524	• Trong dai van nay. menh tao se cam c bat dong sin hoic
+0.208	0.875	0.338	ban doi bat dong san de liy vin lam an.
+0.268	0.853	0.524	- Trong dai van nay, menh tao lam an bi 16 von, tham chi la bi
+0.212	0.828	0.074	oa San.
+0.275	0.785	0.465	（4） Hoa Loc nhip "tha cung"， Hoa Ki nhip "ngi cung"：
+0.275	0.763	0.509	Vidu dai van din cung no bfe cia nguyen cuc, can cung niy
+0.212	0.740	0.584	khien H6a Loc Idei vanl nhap cung phu the （nguyen cuc）， H6a Ki
+0.219	0.718	0.565	dai vanl nhap cung minh （nguyin cuc）. H6a Lic nhap cung phu tha
+0.219	0.697	0.565	a xung cung quan Ioc, bi ngohi la cht tuong （vi Hoa Loc khong
+0.212	0.675	0.580	nhap ba cung thien di, phie dirc, tai bach）， nhung mu6n menh tao
+0.212	0.652	0.532	phai tra gia cho nhang gi minh thu dugc, co kha ning nhu sau：
+0.268	0.628	0.524	Ban be dbi xir tGt voi ngudi phoi ngau cia menh tao, hokc
+0.212	0.607	0.580	musn gitip menh tao Lam An, hogc hia gitp co hoi cho menh 4a0
+0.208	0.585	0.584	trong viin de sur nghifp, cong vifc, nhung rot cuds, vi viy ma menh
+0.212	0.562	0.584	tpo phai thit vong hay tn thuong hinh tugng cia bin than, hojc kat
+0.212	0.538	0.580	qua la d6 vo mdi quan he hop thc. Cang co the noi, bon be viin co y）
+0.212	0.518	0.580	mudn gidip menh tqo nhung Jue bit tong tam, holc ban be voin coy
+0.212	0.495	0.580	do khong t0t, lky loi ich Jam chieu bai de lia menh tgo chi ra tien bac
+0.212	0.472	0.216	hoic bi chc bit lgi khdc.
+0.271	0.428	0.472	（5） H6a Loc nhip "tha cung"， Hoa Ki nhap "tha cung"：
+0.271	0.407	0.520	Lic dai vin den "tha cung" （cung huynh de, cung phu the，
+0.212	0.383	0.584	cung tir ni na, cung no boc, cung phu miu cta nguyen cuc）， khitn
+0.212	0.362	0.580	Hoa Loc va Hoa Ki deu nhap "tha cung" cia nguyen cuc.la y tuong：
+0.212	0.338	0.584	trong dal vin niy menh tao hanh su phai that cin thin, co the vi
+0.212	0.317	0.580	ngubi khdc ma vat va kh6 so, da khong dugc loi ich gi. ma con co the
+0.212	0.295	0.580	chube thi phi, gip "quan phi"， mat sic khoe, v.v.. Nbi mot cach
+0.212	0.273	0.543	khac, day la nguoi khac duge lpi con menh tao thi ganh hau qua.
+0.271	0.230	0.465	9.3.3. Vai tro cia cung chire trong lugn doan dgi vin
+0.271	0.185	0.520	Nhu cac ban da biet, ba cung menh, tai, quan Ja "nhat the tam
+0.212	0.163	0.584	dien" （ba mit cia mot the）， stkc anh huomng cia ching co tinh nhat
+0.212	0.143	0.580	tri. D6 cing la noi, cung tai bach cia dai van co Hoa Ki xung cung
+0.212	0.098	0.156	KH MTMISNT NGH

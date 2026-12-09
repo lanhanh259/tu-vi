@@ -1,0 +1,32 @@
+0.140	0.940	0.727	ne cic sao cua cung Fhu the hoanmi den tau, it nhatuingco mit lin
+0.139	0.918	0.729	siv to trong tinh veu hoaishin nhan, tat nhien sau do de ia vet
+0.140	0.898	0.335	thung long suot da khe quen.
+0.221	0.873	0.648	Thich cau tean cau mi, nhumng bat ke da no lunc nhu the nao.
+0.139	0.850	0.727	sur nghuep phat bren ciing khong &uroc nhu li tuong Nung ment
+0.139	0.828	0.725	tao lan chap truor sur hoan mi v vay sunh ra tthat vong, hom ria，
+0.140	0.805	0.727	trong qua trinh sur kren Fhat tren menh tac rat fau tom khd si va
+0.139	0.782	0.641	vit va. Luc co Da La ding to. khuvnh huongnay cang ro ret.
+0.218	0.734	0.649	Cu Min Hoa k doc toaohatcung Ti noac gv: toi cung ia
+0.139	0.713	0.725	Thien Co Hia Khea, at se co Lir Tor ding t hoi vaw heu. ang
+0.140	0.689	0.725	ram hop la Thal Duorg doe toa va muon 'Thuen Ding Thien
+0.138	0.667	0.402	Linmg'ma Thien Eiing Hoa Quven.
+0.218	0.645	0.651	Cu Min Hoa Ki trong tnh he nav.thuong nhe"hurg su' ma
+0.138	0.621	0.733	bier thanh Iur: kich phat Sur co trakc tro dang tong qua trunh phat
+0.140	0.599	0.731	trren thi ngurg lai rhung mon Lain gp trac tro nhu wiy thuc ra tu
+0.138	0.574	0.735	kiven tho ket nus cang hoin mi "Thiv hang rtrmg ttopc ta lt rc l
+0.138	0.552	0.187	J tem cia no.
+0.216	0.528	0.651	Merth ous nay bat lor vet hon hin tuey giao dan vc mli
+0.136	0.506	0.733	ngniri khar giot nhumng tinh cam vin duv tri Lse dan, botle b tb
+0.138	0.485	0.692	cam thanh sau dam thi bong ntuien viv ra bikn cti, dfn deh thie h
+0.214	0.461	0.651	Oaung Ngo de chude tieu being thi phi hon aung Tl. nleag
+0.136	0.438	0.314	Lai thanh sic manh kich phat.
+0.211	0.393	0.651	•Thiin Eing Cu Min' dong d6 o hat cumg Stme hotr Mains，
+0.136	0.370	0.725	Cu Min Hou Ki Thiin Ecimt ht se Hoa Quvi, win thom khie e fop
+0.136	0.349	0.281	*Thuen Eeng Fea Cuven，
+0.218	0.304	0.639	Thai Duong Cur Min' aing 8 o he aong Din botr Dbi
+0.129	0.281	0.723	cung Din sip Loe Tam, Cu Min Hefe Ki cweg e bop ie ee
+0.131	0.260	0.723	*Thiit Co, Thiin Luong"ma Thidn Co Fibe Khos, va m T
+0.138	0.238	0.655	Aor. Thrin Ding" mi mit sao Hoa Ljc vi mnit sme Hite Qiyt
+0.207	0.216	0.643	Tink Ne miv la cad ohc eie bos Nfe lep, abung a C b
+0.136	0.172	0.710	tmoong balt bot ait voi mooii thiee plvde maes de nf Mhdg ted
+0.131	0.150	0.704	hrop roi rit mind, dih suf tung nife bdng o diagta ott al

@@ -1,0 +1,33 @@
+0.308	0.919	0.387	khong "ki'. Mot khi co them Hoa Lic hay Hoa Quyin, se khien cho
+0.308	0.897	0.387	Hoa Ki nay khong cach nio "thu vio" mjt cach binh thuring, ma
+0.308	0.875	0.387	cung dien trach se co "thdy tuong ton hao; ngubi co minh cach nayy
+0.308	0.857	0.385	trong cude doi se co ldic cing kitimn duoe nhifu tien dE mua nha, sau
+0.308	0.833	0.387	d6 vi chuyin gi d6 ma phii bin, giy ra tin thal; con tinh trang dupc
+0.308	0.811	0.285	mait, nhieu it thi phai xemn sao lon huay nho de dinh
+0.349	0.771	0.346	Can cung difn trach phi Hoa Ki nhip cung phu miu vi
+0.308	0.749	0.105	xung cung tat ach：
+0.346	0.726	0.349	Kho mua nhd, co mndt khokng thoi gian trong cufc doi bi
+0.308	0.705	0.387	nguy hitim vi thua 16 trong vike mua bin bat dfng sdn. Ngoli ra, do
+0.308	0.684	0.387	cung ditn trach con dai bifu cho bu6ng tring cia phu ni, vi viy
+0.308	0.663	0.385	ngodi chuyfn phai cfin thin vin dE bat dlng sin ni mfnh con phall
+0.308	0.640	0.087	chu y sirc khoe，
+0.349	0.599	0.256	Cung huynh de c6 Hoa Loc holc Hoa Quyfn
+0.349	0.576	0.346	Vicung huynh de lh cung vi thi bech cin cung dien trach, chi vE
+0.308	0.554	0.387	gis tri hifn tai cia medi nhi Ldc cung huynh de cin lunu nuen thlly H6a
+0.308	0.534	0.385	Lic holc Hia Quyin, thuing thuing chi vf blt ding sin rat co gis uri.
+0.308	0.510	0.385	Ngubi ta thuing noi "o dit I ch ten'， ngubi c nhi dke tifn thi phai
+0.308	0.488	0.385	co nhieu ten hudng ho cung huyrh de cin lh cung vi dien trach cia
+0.308	0.465	0.387	cung tai bach，. Neu chc sao trong cung tot dep, chu ve co mot it tten got
+0.305	0.444	0.315	trong ngin hing, mh gid tri bat ding sin cing tlng nhunh
+0.349	0.401	0.210	Cung tit ach co Thien Hinh, Hoa Ki：
+0.349	0.379	0.346	Cung tit sch la cung vi khi s6 cis cung difn trach, nhumg
+0.308	0.357	0.385	Thien Hinh Iei la sao chi vE viin de phip lujt: Nic cung sit ach cia
+0.308	0.335	0.385	Iunu nien thsy Thien Hih va Hoa Ki, chi vE rat de bi kien tung, co
+0.308	0.313	0.385	viin de ve phap luat keo dil suoe. NEu trong cung st ach co "thdy/
+0.305	0.293	0.387	turong" nay. lic mua nha nhit dinh phii c6 gilly tb ro rang vE viihn del
+0.308	0.269	0.385	quyEn si hiru, khing dupc vi ngai phien phic khi lam gisy to ma
+0.308	0.247	0.167	chusic nhieu phien phirc hon
+0.349	0.207	0.277	6.1.15. Ai c6 cor hpi thanb dgi gia bat ding sin？
+0.349	0.163	0.344	Trong Tir Vi Dsu St, lien quan dih dsu tu bat dong sin, co
+0.305	0.116	0.023	632
+0.495	0.120	0.197	TRING CHI TET VT BAE SO -TE HOA PHAI

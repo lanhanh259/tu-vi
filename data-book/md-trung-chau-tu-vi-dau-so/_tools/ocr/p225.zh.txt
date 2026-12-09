@@ -1,0 +1,36 @@
+0.137	0.934	0.715	bac, dau co that bal neu gap Ham Tri, Thien Dieu, thi vi sac ma xay
+0.137	0.913	0.715	ra nan tai. Nhug neu co vg sinh con thi difm nan tai hoa thanh
+0.137	0.890	0.113	diem lanh.
+0.209	0.847	0.138	（10） Cu Mon
+0.205	0.802	0.444	-Cu Mon doc tpa d hai cung Ti hoacNgo
+0.209	0.779	0.645	Cu Mon doc tpa o hai cung Ti hoac Ngo. doi cung la Thien
+0.136	0.757	0.444	Co. day goi la cach "Thach trung ain ngoc”.
+0.207	0.735	0.649	"Thach trung an ngec" la noi ngudi tai nang ma khong l6 ra，
+0.136	0.714	0.719	nhung lai co the bieu hien vao nhimg thdi khac quan trong. NEu la
+0.133	0.690	0.721	nir menh, moi nhin thi khong dep lam, nhumg nhin lau se cam thaly
+0.136	0.668	0.719	dep khong the ta. Co nhan xem trong "tai tai gai sac"， y nghia cia
+0.133	0.645	0.361	"Thach trung ain ngoc" la nhu vay.
+0.209	0.623	0.645	Cach cuc "Thach trung an ngoc" cing phan biet cao thap. Lay
+0.136	0.600	0.721	truong hop Cu Mon Hoa Loc hoac Hoa Quyen lam thuong cach；
+0.133	0.578	0.721	truong hap Loc Ton dong cung la ke do; truong hop khong c6 Hba
+0.136	0.555	0.719	L6c, Hoa QuyEn, Loc Ton, nhumg co Ta Phu, Hiru Bat, Van Xurong.
+0.136	0.533	0.581	Van Khic, Thien Khoi, Thien Vift hoi hop. la ke do nira.
+0.211	0.511	0.643	Neu khong gip cat hba, Loc T6n, va sao cat, ma lai gap Kinh
+0.136	0.488	0.719	Duong, Da La, Hoa Tinh, Linh Tinh, Dia Khong Dia Kiep la pha
+0.133	0.467	0.055	cach.
+0.207	0.444	0.647	Dugc thugng cach "Thach trung an ngoc"， nen theo nganh
+0.133	0.421	0.721	phap luat, ngoai giao, quang ba, co the ding tai an noi de dat duoc
+0.133	0.398	0.721	phi quy. Thi cach va cach cuc ke do nira, cing lgi vE cac cong vifc
+0.133	0.377	0.723	phat huy tai an noi, co the nho no ma thanh turu; neu co lan Ion sat
+0.133	0.355	0.723	rinh cing chang anh huomg deh su thanh cong trong su nghifp, bat
+0.133	0.332	0.721	qua trong lic phat trien se t6n cong giai quyet nhirng rac rai, kho
+0.133	0.309	0.530	khan, ma thanh turu ciing chi hoi kem hon ma thoi.
+0.209	0.286	0.645	Nguoi gip pha cach, chi vE cuoc doi khon khd, di phi quy
+0.133	0.263	0.721	cing khong durgc lau. Cap them Cu Mon Hoa Ki, thi menh & cung
+0.133	0.242	0.721	Ti thi khong ki, chi ve luic phat trien se gip phai rac roi, khd khan，
+0.136	0.219	0.719	sau khi giai quyet xong co the tang them ve vang, ruc ro; nhumg thi
+0.136	0.197	0.614	menh d cung Nge thi cuoc doi gap nhieu dieu tieng thi phi.
+0.216	0.175	0.639	Pham la nguoi thuoc cach "Thach trung ain ngoc"， bat kE phi
+0.138	0.153	0.719	quy nhu the nao, trong cuGc ddi deu khong nen len den dinh toi cao.
+0.138	0.107	0.037	228
+0.470	0.109	0.384	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

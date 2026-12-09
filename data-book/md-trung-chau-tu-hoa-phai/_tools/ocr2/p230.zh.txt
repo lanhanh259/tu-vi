@@ -1,0 +1,37 @@
+0.349	0.919	0.346	（1） Van Xuong, Vin Khic o cung tai bach la chi vE cong vitc
+0.308	0.899	0.387	theo kifu Ifu dai, cho nen thong thuing la chi nghe nghiep mang
+0.308	0.879	0.077	tinh van giao
+0.349	0.855	0.346	（2） Vin Xuong, Vin Khic chi ve co phuong phap, cho nen
+0.308	0.833	0.387	cing co tinh truing ki, thich hop woi cong vife nghien ainu hojc lam
+0.308	0.813	0.387	ttheo dur tinh phap quy, kf hoach: thong thuing thich hop voi nhom
+0.308	0.791	0.387	Tam vifc huing hurong: nefu lh sur nghitp ty kinh doanh thi c6 the mo
+0.305	0.768	0.354	vin phong lam vife ch nhan. hoke thinh Lip dounh nghitp nho.
+0.349	0.749	0.346	（3） Van Xuong, Vin Khie cing theo hudng cong vife co tinh
+0.308	0.726	0.387	chat gily vo ching rhin, cho nin khing thith hop lam cong vifc
+0.305	0.705	0.390	ngin han, cing khong thich hop voi cing vife cin phai Lao dong
+0.305	0.684	0.390	bang the luc. Neu Vin Xuong va Van Khdc ding cung thi se la nhan
+0.305	0.662	0.295	vit dac blft trong nghe nghitp. co ning Arc Jinh dyo
+0.349	0.620	0.197	Cung tai bach c6 Hiu Bit Ti Phu：
+0.346	0.596	0.349	La bieu thi co tro luc o cina ngo giao dich, lam ting them do
+0.308	0.576	0.133	de trong vife kitin tifn.
+0.346	0.552	0.346	Hai sao Th Phu, Hinu Bit thuing duoc goi la "sao quy nhin"，
+0.308	0.529	0.385	suy nghi ve y nghia cia ten got lh ca co hamy: tro giip. phu tro. phi
+0.308	0.508	0.385	trl: con c6 him y: thitu no luc, Lam Lai dE sira chia sai Lim. Gid thiel
+0.308	0.483	0.387	Ta Phu holc Hinu Bit nhap cung mninh, l bifu thi trong dai vin thir
+0.308	0.461	0.385	nhat menh tao duoc song than hofe nhieu ngwoi nha chim soc, so di
+0.308	0.443	0.385	c6 hifn turong chitu c5 dlc bilt nhur vay c6 thE lh vi thE chal khong
+0.308	0.418	0.385	dupc tot, hay dupc cha me qua thaong yeu, hofc tir nho ds hoc them
+0.308	0.397	0.382	hoe bir vo cing tin. DEhn dai vin thi hai thay n6 （dai vin thir he
+0.308	0.377	0.382	nhit dinh lh cung huynh de hoic cung phu mfu）. c6 khs ning lh th
+0.308	0.354	0.385	air lien tiep, hay thi roi phihi thi Ia mgt liin nira, hojc trong dgi vin
+0.308	0.332	0.385	thir hai wife hoc hanih c6 khd ning phii hoe lyi. Cing vi Ta Phu, Hau
+0.305	0.308	0.387	Bat co ham y lic Lam lai mbt Lin nirs thi co the thinh cing. vi pham
+0.305	0.288	0.387	vife da thuin Ioi thi khong can phii c6 quy nhan' xuat hifn tro
+0.305	0.266	0.387	gidp: nhumng neu khing o6 quj nhin xuat hitn tro gidp thi se the
+0.308	0.244	0.387	tham tin cing! Cho nen o6 Ta Fhu, Hit Bat thi qug nhin （vin may）
+0.308	0.224	0.133	co the phst hay trg luct
+0.346	0.200	0.349	（1） Trong nghe nghitp, co chikc trach v cong vife khh ning
+0.308	0.180	0.387	ne, cho nin thuring thuring st c6 tro ll tro shi, thim chi la tip the tro
+0.308	0.158	0.092	gidp tac nghitp.
+0.305	0.111	0.023	230
+0.495	0.116	0.197	TRENG CHAL TU VT DAU SO -TU HOA PHAI

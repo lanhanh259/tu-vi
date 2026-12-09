@@ -1,0 +1,37 @@
+0.310	0.919	0.310	luan su nghiep. thay deu cing mot li， "nhat di quin chir：|
+0.351	0.899	0.341	Cung thi bach chi vE hitn kim, cung difn trach Bh "kha vir
+0.310	0.875	0.382	（kho）. cung huyrh de chi ve tai khoin ngan hang, cung phic dirs
+0.310	0.854	0.382	chi vE khuynh hubng tiku xai tifn, bh cung niy difu c6 lifn quan
+0.310	0.833	0.382	dein "tiai bach' （vE viin da nay con co thuyet khas, ching ta se tim
+0.310	0.811	0.056	hieu sau）
+0.349	0.788	0.344	Cung tai bech chi vE quan he d5i dli trong tinh duyin vdil
+0.308	0.766	0.385	nguoi Rhac gidt: tnuong hop chua kEt hin thi bfu thil cach doi dal
+0.310	0.746	0.382	cun doi tuong tinh yfu; trobng hop di ket hde thi bifu thi cich dsi
+0.308	0.724	0.108	dli gita vo ching.
+0.349	0.702	0.344	Theo thuyet -Tam tam quy nhlt"， cung minh la cung vi ""
+0.313	0.680	0.374	thir nhat）， cung phu the lh cung wi ~3 （thc ba）， cung thi bech ！
+0.313	0.662	0.374	ung vi -s" （tho nam）： g nehis cia no Ih. ngub phoi nghu cia menl
+0.308	0.638	0.385	tao lh cung phu the （tam）， con cung vi phu the （tam） cia ngubi phail
+0.308	0.616	0.385	ngau lh cung thi bach, nie cung tai bach tuong duong voi cung mfnh
+0.310	0.594	0.382	（nhit） cia menh tao. Vi vay cung tii bach trong chuyin tinh duyin ia
+0.308	0.574	0.382	chi ve cich dbi dui giia hai ngubi, luin vE ngubi thi nol ve "ar
+0.310	0.551	0.382	*Ta" o dly hoi khbc voi "ta' cin cung mfnh, dly lh noi vE ddi tuong
+0.308	0.529	0.385	quan he tinh duyin voi nguol phoi ngiu, tic lh hinh inh cia "ta"
+0.308	0.505	0.082	trong long ho.
+0.349	0.483	0.344	Neu cung thi bach Lh cung vi "！" （tho nhit）， cug dien tradh
+0.310	0.463	0.382	L cung vi dtim nghich diin ~6'， cung thi bech va cung difn trach theo
+0.308	0.441	0.385	Ha D5 not lh “nhat luc cing tng'. giba hal cung co khi truing
+0.308	0.421	0.067	tuong umng
+0.349	0.399	0.344	Cung tai bach lh cung vi "1" （thi nhit） cung phu miu la
+0.308	0.379	0.385	cung vi dtim nghich den "8, vay oung phu mSu la cung vi "tuyet
+0.308	0.355	0.133	tinh cia cung tai bech.
+0.349	0.335	0.341	Cung thi bach, cung no bfc, cung phic din, cung huynh de.
+0.310	0.313	0.310	la tir chinh cia cung tai bach; ti chinh la "the , lh "tinh"
+0.349	0.291	0.346	Cung tai bach, cung quan Wc, cung minh la tam phuong cia
+0.308	0.268	0.272	cung thi bach: tam phuong la "dung'. b "ding
+0.346	0.247	0.346	Cung vi "khi sor cia cung tai boch lh cung minh; cung tail
+0.308	0.226	0.269	bach cing la cung vi "khi so cia cung quan Ifc.
+0.349	0.204	0.344	Mubi hai cung chis ra bin cung va dsi cung, cung tiai bach la
+0.310	0.182	0.382	bin cung thi cung phic dirc la dai cung "thi phic hop lai thant
+0.308	0.163	0.310	thai cuc, tuythn "tai phic" ih tuyehn "ning iuc tai chinh".
+0.667	0.113	0.021	205

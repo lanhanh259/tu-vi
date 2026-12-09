@@ -1,0 +1,36 @@
+0.279	0.918	0.509	（3） Tu Hon Ki con co y tuong: khong nin qud quan tam ban
+0.216	0.898	0.572	be, neu khong si gay ra su hifu lam, cing co.the tao co hpi cho ben
+0.216	0.875	0.572	be nay sinh y xiu, cho nen giao du diin micnao do thi phai dimg lail
+0.216	0.852	0.502	gitr mot khoang cich nhat dinh, nhur vay moi la thuong sich.
+0.275	0.830	0.513	（4） Y tuong cia cung no bfe tu Hoa Ki la bi ban be tri ki ban
+0.216	0.807	0.572	dtimg, tinh ban la khong dupc trai qua thur thach. Chi "nghia" trong
+0.216	0.785	0.569	"tinh nghia" rit kho duge ban be cam nhan. Nhumg khong phai ban
+0.216	0.762	0.572	be ai cing la ngubi va tinh v6 nghia, nguyen nhan cia nd cing co
+0.216	0.742	0.572	thE duyen khoi te thai do cia ban than menh tao; c6 the lic binh
+0.216	0.718	0.569	thuong minh tgo thieu nhan hau tinh tinh co. doc, tham loi nho，
+0.216	0.695	0.572	hojc chi Ia gia doi be ngoii, nen din thoi khdc quan 'trong bi"8ay
+0.216	0.675	0.572	ong dip lumng ong"， vi vay menh tao can phai binh thm tinh khi suy
+0.216	0.650	0.156	nghide phantinh！
+0.271	0.630	0.517	（5） KhOng nen hop tac lim An, co the vi ngubi hop tac l0 ra so
+0.216	0.608	0.572	ho, khiehn manh tao bi lien Iuy. nhdng moi hoa nay thuong la rat khd
+0.216	0.583	0.097	giai quyet：
+0.271	0.565	0.517	（6） Nen cd' trinh din nhimg noi d& xdy ra thi phi rde roti （choin
+0.219	0.542	0.569	phong nguydt）， hose nhimg ving dit co nhftu hiem hoa. Day Ia x
+0.216	0.520	0.569	huong de gap rhc r6i, lam cho than tam phai khd chiu, hose gip tai
+0.216	0.497	0.104	ach bat ngo.
+0.271	0.475	0.517	（7） Sau khi ket hon dl ro vho tinh trang chay quing xien，
+0.216	0.452	0.572	theo dubi chuyfn tink cim phong nha ben ngoal, vi ldie tinh chm
+0.216	0.428	0.572	khong con hanh phic, mu6n chia tay, co the se bi nguoi phoi ngau
+0.216	0.408	0.572	ding thi doen dap trd, vi viy can phai thin trong cinh gihc, khong
+0.216	0.387	0.130	nen "hn vung".
+0.271	0.363	0.517	（8） Niu truy ctnu nguyin dy cda tinh treng cung no bfe ty
+0.216	0.340	0.572	Hoa Ki c the cang xust phat tir thai do phing ve qui ding cia ban
+0.216	0.318	0.572	be, loi do va tam cling co, nhung bat lugn the nao, nhat dinh sf giy
+0.216	0.295	0.572	tGn hai cho menh tao. Dua vio nguyen li "vat di loal tu"， bu6c phai
+0.216	0.273	0.572	hodi nghi menh tao, lic ban be gip nan, co the cing xiy ra hanh vi
+0.216	0.252	0.286	"so din nbi chay tron khong kip"
+0.271	0.208	0.517	Hifn tuong cung n6 boc tu hba c6 the xay ra img nghifm o
+0.216	0.185	0.572	rit nhieu lanh vuc. Tren chi la lusn giai nhimg y tugng co bin dE ban
+0.216	0.163	0.572	doc kien lap quan nifon, va doan ra dhiu moi cia su tinh trong hic
+0.212	0.142	0.186	luin doan menh van.
+0.216	0.098	0.149	KIAMTHI N PINGHN

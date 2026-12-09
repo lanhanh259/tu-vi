@@ -1,0 +1,88 @@
+0.131	0.932	0.074	PHI:THG.
+0.133	0.918	0.122	TAibe Tutthinh
+0.318	0.926	0.084	HUYNH DS
+0.456	0.926	0.097	NOO MENH
+0.641	0.930	0.119	MITPIIU MAU
+0.809	0.932	0.049	THAN
+0.318	0.914	0.121	Thttn lemg aiku
+0.500	0.915	0.112	Lhe Trinh mik
+0.501	0.903	0.103	mAaalnveg
+0.501	0.891	0.066	Lnh Tinh
+0.131	0.863	0.052	TI/ NO
+0.129	0.851	0.091	（wMhe Hlnh
+0.318	0.858	0.068	Vidy1：
+0.682	0.863	0.074	PHU TH！.
+0.815	0.866	0.043	DA
+0.316	0.842	0.357	Sinh git Dau, ngay 5, thang 3. nam Nham
+0.316	0.826	0.131	（ThAn.Tl. Thin）
+0.314	0.810	0.170	Chu ve phb th nghitp
+0.127	0.794	0.080	TAI RACH
+0.265	0.793	0.041	MAG
+0.682	0.795	0.105	DIEN TMACM
+0.813	0.796	0.045	TAT
+0.127	0.780	0.142	Te Vi rirome （Chnydn）
+0.682	0.781	0.113	Thitn Dbng biah
+0.127	0.768	0.117	Thaml.eng Nnh
+0.123	0.725	0.076	147 AtH
+0.265	0.724	0.037	DAN
+0.312	0.724	0.076	THIE.NDI
+0.449	0.725	0.134	SI GIAOH（NU
+0.649	0.724	0.123	TI BNGIIIEP
+0.125	0.712	0.109	ThlaSe wimg
+0.682	0.711	0.123	Vo KhGc hinli （Ko
+0.125	0.701	0.097	TaAm ahdn
+0.312	0.709	0.152	Thitn Phi muidu（Khom）
+0.497	0.710	0.113	Thai Tuuns him
+0.679	0.700	0.106	PhA Ouln binh
+0.680	0.687	0.062	Hou llh
+0.669	0.674	0.070	Lo Thn
+0.450	0.648	0.080	H. 185
+0.121	0.608	0.091	HUYNH DE
+0.310	0.605	0.051	MENH
+0.445	0.607	0.130	NOOPAU MAU
+0.632	0.608	0.138	MGT PHUC DGC
+0.805	0.609	0.051	THAN
+0.121	0.594	0.097	CeM&n bimh
+0.308	0.592	0.113	Ltm Trtsh bimh
+0.493	0.593	0.138	Thihe Lamg wx
+0.680	0.596	0.101	Thlrsamidu
+0.308	0.580	0.133	Talbn Tetwg mwoma
+0.121	0.537	0.074	PHU TH&
+0.257	0.536	0.039	THIN
+0.291	0.533	0.087	Vidy2：
+0.680	0.536	0.107	DILN TRACH
+0.811	0.536	0.045	DAU
+0.123	0.523	0.113	Tae Lang mide
+0.308	0.516	0.363	Blich ai Stnu, TeAy 26. thtng 6, nkm Nham
+0.679	0.523	0.115	Thile Bbeg binh
+0.308	0.501	0.144	（Dln. Ngo.Tuk）
+0.308	0.485	0.179	Chi ve pha sd nghiep.
+0.121	0.467	0.049	TO ND
+0.259	0.467	0.041	MAo
+0.678	0.465	0.095	BUNGHIEP
+0.805	0.466	0.053	TUAT
+0.119	0.454	0.091	Thdl Am ham
+0.679	0.453	0.132	Va Kade midu （Ki）
+0.680	0.441	0.049	beLa
+0.117	0.395	0.082	TAI BACH
+0.257	0.397	0.039	DAN
+0.306	0.396	0.076	TAT ACH
+0.445	0.397	0.126	SUU THI&N DI
+0.649	0.395	0.117	T OnON6
+0.819	0.395	0.037	HOI
+0.117	0.382	0.138	Th Viaka（Quydn）
+0.306	0.382	0.097	Tala Ceham
+0.493	0.384	0.107	Pal Qalnmidu
+0.677	0.382	0.117	Tai Deongham
+0.117	0.369	0.158	TAla Pad miu （Khos）
+0.493	0.368	0.084	Kinhn Duons
+0.452	0.319	0.076	H. 186
+0.191	0.276	0.126	Thikn Phi
+0.187	0.252	0.171	•Nguyen vin：
+0.195	0.230	0.388	天府成富无熊海，甲已人腆會叉且富，
+0.193	0.207	0.651	Thiln Phii Tult cung w odt ti,Gidp Ki nhdn yeu kim hicu thd phi.
+0.187	0.183	0.154	-Dich nghiu：
+0.191	0.161	0.671	Thien Phi d cung Tuht khong co adt tinh,nguol sinh nim
+0.110	0.137	0.467	Glhp KI la mang Lam quan md con glhu co.
+0.468	0.088	0.394	TRUNG CHAU TO VI BAU BO-TAM NOP PHA！
+0.105	0.074	0.045	$42

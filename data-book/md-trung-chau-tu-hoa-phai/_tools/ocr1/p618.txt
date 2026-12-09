@@ -1,0 +1,37 @@
+0.271	0.920	0.520	(21) Nếu cung mệnh của đại vận có Hóa Lộc, can cung mệnh
+0.212	0.898	0.580	là Nhâm chuyến phi hóa nhập cung Bính khiến Liêm Trinh Hóa Kị ở
+0.212	0.877	0.580	cung Mùi và xung cung Sứu, là ý tượng: bắt đầu từ năm Mùi, các
+0.212	0.853	0.580	năm Thân, Dậu, Tuất, Hợi, Tỉ, Sửu đêu không tốt, xấu nhất là năm
+0.212	0.832	0.167	Siu (cung bi xung).
+0.271	0.808	0.520	(22) Cung quan lộc của đại vận phi Hóa Quyền nhập cung
+0.216	0.785	0.576	Dẫn chiếu cung Thân; Hóa Quyền là khai sáng, có thể đoán biết lúc
+0.208	0.765	0.487	lưu niên đến cung Thân sẽ hợp tác làm ăn với người khác.
+0.268	0.742	0.528	(23) Cung tài bạch của đại vận phí Hóa Lộc nhập cung phụ
+0.212	0.720	0.584	mấu hoặc cung tật ách, duyên kiếm tiên thuộc về ngành văn, như
+0.216	0.698	0.584	dạy học, v.v... Nếu phí Hóa Lộc nhập cung mệnh của nguyên cục
+0.212	0.678	0.572	hay cung phúc đúc của nguyên cục, thì có thể buôn bán kinh doanh.
+0.275	0.653	0.517	(24) Cung tài bạch của đại vận phi Hóa Lộc nhập cung quan
+0.212	0.632	0.580	lộc của nguyên cục hoặc cung phu thê của nguyên cục, thì đi làm
+0.212	0.610	0.580	hưởng lương thì tốt hơn. Nếu phí Hóa Lộc nhập tuyến "từ điên", thì
+0.216	0.587	0.576	chủ về hợp tác làm ăn với người khác khá tốt. Nếu phi Hóa Lộc nhập
+0.216	0.563	0.576	tuyến "huynh nô" của nguyên cục, cũng chủ về hợp tác làm ăn khả
+0.212	0.542	0.580	tốt. Nếu phi Hóa Lộc nhập tuyến "mệnh di" của nguyên cục thì nên
+0.216	0.518	0.502	phát triến về văn nghiệp, hoặc làm nghề môi giới thì tốt hơn.
+0.271	0.497	0.520	(25) Cung phúc đức của đại vận có Hóa Kị, không được xung
+0.216	0.475	0.576	cung phúc đức của nguyên cục, đây là nhỏ mà xung lớn, tai ách
+0.212	0.453	0.580	nghiêm trọng. Ngược lại, nếu cung phúc đức của nguyên cục có Hóa
+0.212	0.430	0.558	Kị xung cung phúc đúc của đại vận, trong hạn này có tượng tự sát.
+0.271	0.408	0.520	(26) Lúc cung phu thê của lưu niên đến trùng điệp với cung
+0.212	0.385	0.580	phu thẻ của đại vận, mả cung phu thê của đại vận phi Hóa Khoa
+0.216	0.365	0.569	nhập hoặc chiếu cung mệnh của lưu niên, thì trong lưu niên này sẽ
+0.216	0.342	0.569	kết hôn, nhưng vẫn cần xem cung phu thê của nguyên cục phí Hón
+0.216	0.320	0.498	Kị nhập cung nào, xem lưu niên đã vượt qua chưa mới tính.
+0.271	0.298	0.517	(27) Lúc lưu niên trùng điệp với cung phu thê của đại vận,
+0.212	0.275	0.580	mà cung phu thê của đại vận phi Hóa Kị, hoặc cung phu thê của lưu
+0.212	0.253	0.580	niên phi Hóa Ki, là chủ về có tượng ngoại tình. Cung phu thê phi
+0.212	0.232	0.580	Hóa Kị nhập cung mệnh, gặp lúc cung mệnh lại tự Hóa Kị, là chủ vẽ
+0.212	0.208	0.182	không được kết hôn.
+0.275	0.188	0.513	(28) Cung phu thê phí Hóa Lộc nhập cung tật ách, còn phi Hóa
+0.216	0.167	0.539	Kị nhập cung huynh đệ, là chủ về vợ sẽ ôm tiền về nhà cha mẹ ruột.
+0.271	0.142	0.517	(29) Cung phu thê phi Hóa Kị nhập cung tài bạch và xung
+0.751	0.092	0.030	6/9

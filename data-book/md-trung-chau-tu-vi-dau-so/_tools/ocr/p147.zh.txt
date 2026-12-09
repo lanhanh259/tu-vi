@@ -1,0 +1,35 @@
+0.229	0.940	0.617	La csc sao cht; ura ngubi sinh vao nam TG M6;ua 6 cac aung
+0.158	0.910	0.210	Thin, Tuat, Siru, Mui.
+0.229	0.895	0.494	K chc sao hung; kibcbc cung Dan, Than, Ti, Hpi.
+0.229	0.874	0.617	Ch thi chi ve ngam sinh quyin huc, hung thi chi ve ngim
+0.160	0.846	0.211	ditu dhen tp.x day.
+0.225	0.828	0.118	• Hba Tiet
+0.232	0.811	0.550	L seo cius Nam Dhu; duong hoa; hoa"sar”； chi cuong
+0.232	0.789	0.619	Ua chc sao cat; u ngarbi stnh & hurong dong nam; ua nguai
+0.160	0.763	0.420	eieth vho Chc nhmn Din, Mho, TL Ngo,Tuh.
+0.229	0.742	0.303	Ua dckc cung Din, Ngo. Tua.
+0.229	0.722	0.451	Ki chc sao hung, ki d cac aumg Thin, Ti, Thin.
+0.228	0.701	0.623	Ca th chi ve phat thi nang hon ngubi: hung thi chi ve gap
+0.158	0.677	0.136	nhleua ted ach.
+0.219	0.656	0.128	-Liah Tinh
+0.228	0.638	0.624	L sao cis Nam Diu; am hba; hba"sat"； chi vE "lier" （cimg
+0.154	0.612	0.047	cl）.
+0.226	0.592	0.255	Ua va ki gidng Hba Tinh
+0.224	0.571	0.626	Car thi chl vE nghm phht phtac, hung thi chivEngim bi xam
+0.152	0.548	0.041	hal
+0.222	0.507	0.189	324. Tt Hos difu
+0.220	0.484	0.105	•Hba Lc
+0.224	0.461	0.441	U seo dis Trung Thien, am th&； chi tai L6c.
+0.220	0.439	0.632	Ua chke sao cht, ua nhlt Lh ghp LAc TBn, Thitn Ma. Ua b cac
+0.150	0.417	0.167	aing Din, ThAn
+0.222	0.395	0.630	KI Dia Khdng, Die KLlp: kh6ng ki chc seo hung, kj b chc cung
+0.148	0.375	0.195	TL Nge. Mio, DNu.
+0.217	0.352	0.140	• Hbn Qurybn
+0.220	0.328	0.493	LA so din Truing Thikn; tm moc thd quyEn thE.
+0.220	0.306	0.632	Ua chc aao cht, ua mhit h Co Mbn vi VG Khiic. Rit ura b cung
+0.215	0.262	0.639	Khorg ki chkc sao huing, nhung ngoai ba cung Sinu, Mho，
+0.144	0.243	0.175	Tu likita
+0.211	0.220	0.127	•Hs Ides
+0.218	0.195	0.575	Lh seo cau Truang Thikn, durong thigy, chid vE thanh danh
+0.217	0.173	0.637	Ua shp Thtla KhdL, Thilo Viet; rlt ua d ba cung Siru, Ngo.
+0.472	0.128	0.379	TRIRG CHAU T M BAU EO-TAM NOE PEAI

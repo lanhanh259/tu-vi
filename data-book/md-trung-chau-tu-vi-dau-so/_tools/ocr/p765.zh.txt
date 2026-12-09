@@ -1,0 +1,33 @@
+0.142	0.935	0.727	hom In hoar Iau Ioe theo tienp tm, danh du ma dten.thich hop lam
+0.140	0.914	0.727	nhimg nghe chuyen nghiep nhur giao chir. luat su. v.v... cang thich
+0.140	0.890	0.567	hop vthi cong viec ban hang, chao hang, hoac phucvu.
+0.209	0.846	0.659	Cu Mon doc toa.Hha Ldc o hai cung Ti hoae Hni: Thai
+0.138	0.822	0.731	Ihnmg cua ddi cung Hoa QuyEn: cung tal bach la ThienCo. sap sat
+0.138	0.800	0.536	rinh.cung ay nghlep la Thien Dding, duro Lec Thn.
+0.209	0.778	0.659	Cu MBn kh6 tuog hei vbi L.Oc va Quyeh. d cung Hgi wu hom
+0.136	0.754	0.735	dcung Ti. Vi Thdl Durong mieu vwomg Hda Quyth d cung thien di
+0.133	0.732	0.735	c6 nhan cho rAng "danh chAn tha bang"（ndi tleing d nuhe ngoai） rat
+0.133	0.709	0.168	Igt vf di du hoc.
+0.207	0.685	0.659	Thong thuong. tinh he nay chi ve bien dong thay ddi.huas
+0.133	0.662	0.735	hien tiAp thay ddi cong vikr. phai bon ba d dat khach.huar hin than
+0.133	0.638	0.731	sOng viec da co mAc thal luru dong,sau nidl dhyIi,nhogvi nghe
+0.133	0.615	0.731	nghlep van nen co tinh chuyen nghiep. tinh hurong thu（nhur quan ！
+0.133	0.594	0.470	nha hang khArh wan. hang khong） la tot nhat.
+0.205	0.550	0.434	9. THIPN LUONG （can Nham Hda Lec）
+0.207	0.500	0.657	Thien Lurong IA aau giAm wAl,chi vE sang qguy thanh can. nen
+0.137	0.479	0.728	khang wa Hbn LAc.Trang murbil can Hda Loc. dAy la trutng hup rat
+0.139	0.455	0.726	ki. Thln L.uwmg Hda lAc a tAnig phlAn phis. quAy rail, edn bat lal ve
+0.139	0.433	0.726	kinh deanh lam An. Lic nAy nen chi y tinh chat cda cung alau hiw.
+0.139	0.413	0.392	do IA then cheh dl luan dafn toAn cuc.
+0.211	0.387	0.653	11e ThiAn l.mg Hta l.oc. At se bl ngucl ta bai xlh. chen中.
+0.133	0.363	0.722	chl trich,nhat la trumg hop Thien I.ung d hal rug Ti har NAe
+0.129	0.340	0.734	（hlnen lam nhirngnghe nghiep cd tnh phur vu. vdng khal tpn
+0.129	0.318	0.730	lusmk.ahdhuyeu vien ke tudn,it vain tai chinh. phue vurdmy
+0.127	0.296	0.500	Onk.hsnha. khiong nen theu duoidfanls tipng
+0.205	0.270	0.654	Then lumgiha ve hoa AlAi Nall lal.naH khi Hoa l.os.thol
+0.125	0.249	0.734	Kian hoa Bldl thsenk keusdal hn. khdi cho menh tauyAm thay roi
+0.123	0.225	0.736	iin da duen May mA kei ugud hda kial ral sei diKk husanmlnul
+0.123	0.202	0.718	khorks de lat d hug tay la thons oeuooe Ten l.mg Bal.a
+0.118	0.156	0.741	wh% la thai Dnsg. td Kinh Bsumg dfng do. hofe hal hep vti klnh
+0.119	0.134	0.742	IRPK 13A 1.a Nhdm tik he nay dA co wd. thar thi goh rdliAm dt
+0.456	0.084	0.402	IAUINICHAI TO VI BAUI NT TAM HUT FHAI

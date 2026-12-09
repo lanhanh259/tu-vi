@@ -1,0 +1,35 @@
+0.346	0.918	0.349	Từ Vi dẫn đạo các sao: Thiên Co, Thái Dương Vũ Khúc,
+0.308	0.897	0.387	Thiên Đông và Liêm Trinh, còn Thiên Phủ dẫn đạo các sao: Thái Âm,
+0.308	0.875	0.387	Tham Lang, Cự Môn, Thiên Tướng, Thiên Lương, Thất Sát và Phá
+0.308	0.852	0.387	Quân. Thuộc tính ngũ hành của Từ Vì là Ki thố, Thiên Phù là dương
+0.308	0.832	0.390	thổ, còn Thiên Lương là dương thố. Tính chất của ngũ hành thố
+0.308	0.810	0.387	không có tính xâm phạm, mà là yên tình, hợp thuận, vững vàng. Từ
+0.308	0.788	0.385	quan điểm sao thuộc hành thổ không có Hóa Kị có thế biết được, ba
+0.308	0.766	0.387	sao Từ Vì, Thiên Phú, Thiên Lương có công dụng áp chế hoặc làm
+0.305	0.744	0.390	cho thông suốt đối với sao đồng cung bị Hóa Kị nhập vào. Bất luận là.
+0.308	0.724	0.385	áp chế hay làm cho thông suốt, đều là đễ giải trừ tượng hung ách.
+0.308	0.702	0.387	Phương thức của Từ Vi là tích cục, cũng có hàm ý là áp chế; còn
+0.308	0.678	0.387	Thiên Phủ thì bao đung, khiến cho sự cố không khuếch đại. Từ Vi và
+0.308	0.658	0.387	Thiên Phú có thế phát huy đây đủ ưu thể to lớn của minh để áp chế
+0.305	0.636	0.390	hay bao dung. cho nên sẽ khiến chuyện lớn hóa nhỏ, chuyện nhỏ hóa
+0.305	0.614	0.390	thành không. Nhưng Thiên Lương thì phải dùng toàn bộ sức mạnh
+0.308	0.591	0.387	để hóa giải tai ách, có thế nói Thiên Lương là phòng tuyến bảo vệ sự
+0.308	0.569	0.385	an nguy và tôn nghiêm của cuộc sống. Công dụng trử nạn giải ách
+0.308	0.552	0.387	của Thiên Lương là bắt nguồn từ thuộc tính ngũ hành Mậu thổ (thổ)
+0.305	0.525	0.390	khắc Hóa Kị thúy). Cũng do Thiên Lương thuộc tính hệ chủ động.
+0.308	0.507	0.387	không phải bị động, nên ý tượng về nghề nghiệp của Thiên Lương
+0.308	0.485	0.385	thường là: cảnh sát, kiểm sát, điêu tra viên, hoặc là nhân viên tư
+0.305	0.463	0.390	pháp phụ trách hòa giái, v.v._. cũng là có hàm ý thường hay gip
+0.305	0.443	0.185	chuyện rắc rõì, thị phí, nguy nan.
+0.346	0.380	0.349	Thiên Lương ở cung mệnh là người có thái độ vững vàng.
+0.305	0.359	0.390	không hời họt, có phong thái của danh sĩ. Lúc Thiên Lương Hóa Lộc
+0.305	0.337	0.390	thường thường sẽ có tinh trạng quá thối phông, khoe khoang, huênh
+0.305	0.316	0.390	hoang: chó không phải là phát tải, hay vì tiên mà khiến cho người ta
+0.308	0.295	0.387	rối loạn: còn làm cho lí tính của Thiên Lương kèm chút cảm tính, kết
+0.305	0.273	0.390	quả này sẽ khiến cho con người thực dụng của Thiên Lương thoát li
+0.308	0.251	0.387	"quỹ tích thường ngày". Hóa Lộc là "dục vọng", vi vậy người Thiên
+0.305	0.229	0.390	Lương Hóa Lộc thủ mệnh không lạnh lùng, lặng lẽ, mà sẽ mang tinh
+0.305	0.209	0.390	chất thuẫn hành thó (không có khí kim) ra để biêu đạt, nên sẽ thối
+0.308	0.187	0.387	phóng khoe khoang, huênh hoang, trái ngược với tính chất thiên
+0.305	0.167	0.390	phú cơ bản của Thiên Lương. Nhưng bản chất của Thiên Lương Hóa
+0.669	0.113	0.021	451

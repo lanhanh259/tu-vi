@@ -1,0 +1,17 @@
+0.113	0.956	0.775	12 cung mệnh bàn, hay 12 cung đại hạn, cho đến lưu niên, luu
+0.111	0.931	0.563	nguyệt, lưu nhật, lưu thời, đều dùng phép tá tinh.
+0.191	0.908	0.699	- Tam phương (ba phương): bản cung và hợp cung (hai cung
+0.111	0.883	0.419	hội hợp), gọi chung là "tam phương"
+0.191	0.860	0.701	- Tọa thủ (ngỗi giữ): chính diệu nhập bản cung- gọi là tọa thứ.
+0.113	0.835	0.777	Như cung mệnh có chính diệu Thất Sát, gọi là Thất Sát tọa thủ cung
+0.113	0.810	0.454	mệnh, hoặc gọi tất là Thất Sát thủ mệnh.
+0.189	0.786	0.698	- Tọa vượng (thừa vượng): lúc sao ở vào trạng thải tốt, tuy
+0.111	0.763	0.729	không bằng nhập miều, nhưng tọa cung vượng, sao vẫn hữu lực.
+0.189	0.738	0.699	- Từ chính (bốn mỗi quan hệ chỉnh): tam phương cộng thêm
+0.111	0.713	0.310	đói cung. gọi là "tứ chính".
+0.189	0.690	0.696	- Văn diệu (sao văn): là chi 6 sao Hóa Khoa, Văn Xương. Văn
+0.111	0.665	0.446	Khúc, Thiên Tai, Long Tri, Phượng Các.
+0.189	0.640	0.696	- Xung: có lúc cũng gọi là xung phá. Các sao sát, kị găp ở tam
+0.111	0.616	0.776	phương tử chính, gọi là xung, xung trong Đấu Số khác với lục xung
+0.109	0.592	0.175	của "Từ Bình".
+0.476	0.059	0.415	TRUNG CHÂU TỪ VỊ DẦU SỐ - TAM HỢP PHẢA

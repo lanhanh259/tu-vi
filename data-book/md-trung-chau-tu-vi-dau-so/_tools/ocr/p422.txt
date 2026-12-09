@@ -1,0 +1,59 @@
+0.133	0.937	0.719	lộc; hay một sao thủ cung tài bạch, một sao thủ cung thiên di; hoặc
+0.138	0.914	0.715	một thủ cung quan lộc, một thủ cung thiên di, như vậy mới là cách
+0.136	0.894	0.230	cục tốt. (Xem hình 85)
+0.138	0.853	0.088	HUYNH ĐẸ
+0.287	0.852	0.086	T1 MỆNH
+0.449	0.852	0.124	NGO PHỤ MÁU
+0.626	0.853	0.136	MÙI PHÚC ĐỨC
+0.792	0.852	0.052	THÀN
+0.140	0.841	0.094	Thiên Cơ hình
+0.320	0.841	0.074	Từ Vì miỄu
+0.678	0.839	0.097	Phá Quân hôm
+0.138	0.785	0.074	PHU THẺ
+0.269	0.783	0.039	THIN
+0.308	0.781	0.181	Người sinh năm Giáp
+0.678	0.783	0.166	ĐIỆN TRẠCH DAU
+0.142	0.773	0.101	Thất Sát vương:
+0.140	0.717	0.058	TỪ NỮ
+0.267	0.716	0.041	MÃO
+0.676	0.716	0.090	SỰ NGHIỆP
+0.793	0.716	0.053	TUAT
+0.154	0.704	0.090	hải Dương mué
+0.682	0.703	0.152	Liêm Trinh vượng (Lớc)
+0.154	0.693	0.095	hiên Lương mi
+0.682	0.693	0.097	Thiên Phú miếu
+0.142	0.648	0.076	TÁI BẠCH
+0.273	0.648	0.035	DAN
+0.320	0.648	0.070	TẠT ÁCH
+0.454	0.650	0.035	SỨU
+0.499	0.648	0.072	THIÊN DI
+0.641	0.648	0.029	TI
+0.677	0.648	0.080	GIAO HOU
+0.813	0.647	0.029	HỌI
+0.144	0.636	0.092	Vo Khúc nhàn
+0.320	0.635	0.107	Thiên Đồng hảm
+0.499	0.634	0.119	Tham Lang wng
+0.678	0.636	0.092	Thải Ảm miễu
+0.144	0.624	0.117	Thiên Tưởng miều
+0.322	0.624	0.087	Cự Môn hàm
+0.140	0.611	0.055	Lộc Tôn
+0.466	0.573	0.060	H. 85
+0.216	0.531	0.634	Nếu có sao Kị xung phá cung mệnh hoặc tam phương, thì
+0.140	0.509	0.331	cũng không thể gọi là hợp cách.
+0.216	0.488	0.634	Chỗ hay của "Song Lộc triều viên" là dễ phát tài, nhất là song
+0.140	0.465	0.713	Lộc phân bố ở cung tam hợp, mỗi 12 năm là một vòng tuần hoàn, chi
+0.137	0.442	0.713	ít có 3 lần cung mệnh của lưu niên được song Lộc hội hợp, cách vài
+0.140	0.421	0.710	năm thì có một lần nguồn tiền tài thuận lợi, khí thế tài vận của cuộc
+0.139	0.397	0.450	đời người này nhờ vậy cũng dễ xuyên suốt.
+0.215	0.376	0.635	Nhưng cách cục này có phân biệt cao thấp. Nếu sao thủ cung
+0.139	0.353	0.709	mệnh cát lợi mà còn có lực mạnh, thì cách cục cao. Nếu sao của cung
+0.140	0.333	0.710	mệnh có tính hiếu động, trôi nỗi, như "Thiên Cơ, Cự Môn", thì cách
+0.140	0.309	0.713	cục thấp. Còn cần phải xem sự phân bố của tứ sát, cung mệnh hội sát
+0.142	0.287	0.458	tinh nhiều thì nhiều tiền mà cũng nhiều họa.
+0.211	0.241	0.283	- Tam hợp Hóa Tham cách
+0.216	0.221	0.634	Tham Lang thủ cung mệnh, có Hoa Tinh đồng cung, lại
+0.139	0.198	0.709	không gặp các sát diệu còn lại, cũng không gặp Hóa Kị, Địa Không,
+0.139	0.177	0.710	Địa Kiếp, là cách tốt nhất (thượng cách) của "Hòa Tham cách". Nếu
+0.140	0.154	0.708	Tham Lang thủ cung mệnh, Hòa Tinh chỉ tương hội ở tam phương
+0.141	0.112	0.227	KHÂM THIÊN GIẢM BÍ CẤP
+0.799	0.111	0.041	125

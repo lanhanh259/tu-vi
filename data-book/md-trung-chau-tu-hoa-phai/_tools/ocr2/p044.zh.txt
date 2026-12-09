@@ -1,0 +1,37 @@
+0.344	0.919	0.349	Li thuy@t am duong ing durg trong du doin hoc rat rong. Vi|
+0.305	0.897	0.387	du nhu qus khir la am, turong La la durong: Nic duong tin cing thi
+0.303	0.877	0.177	cung la Nicsinh menh kit thic
+0.346	0.855	0.344	Theo Tu H6a phhi, cic cung trong Tir Vi Diu S5 deu c6 phail
+0.305	0.832	0.385	dor am duong Vi du nhur. cung minh va cung phu the; neu Lay quan
+0.303	0.811	0.387	he trong ngoii cia cung minh lam chulin, vay cung menh la duong.
+0.303	0.791	0.133	con cung tit ich la im|
+0.346	0.769	0.344	Dudi day Ih lly quan he phai dbi cia cung mfnh va cung phu
+0.303	0.749	0.390	the dE tam co sb lufn thult vf quan he phoi doi aia cung huynh ae
+0.302	0.727	0.085	vh cung tir nir
+0.344	0.705	0.346	Cung huynh de la thin rhin co quan he huyet thding, con
+0.303	0.684	0.387	cung tie ni lh lay menh tao Lam thc nhin giso du voi ban be. Lic
+0.303	0.662	0.387	ding quan nitm nay dE thiet Lp quan h am duong, thi cung tie na
+0.303	0.641	0.387	o day khong chi hurong con chi cia mfnh tao, mi chi hudng bon be
+0.303	0.620	0.149	cia menh tao oben ngodl
+0.344	0.598	0.346	Lai lly cang thi bach Lam vi du, chc sao trong cung tai bach
+0.303	0.576	0.387	Idc dai bitu cho cia ngo giso dich hay cich thic munu sinh, viy cung
+0.303	0.556	0.387	phoi doi cia n6 Ih cung thien di. Cho nen Iic cung thien di c6 Hda
+0.303	0.534	0.387	LAt, lh chuyfn eot doi voi cung tai bpch, nhit lh Nie menh tgo lim
+0.303	0.510	0.326	nhan vitn nghitp vw. khich hing cis mfnh tgo khi nhifu.
+0.344	0.488	0.346	Lai ly cung menh va cung thien di lim vi du, lic cung minh
+0.303	0.466	0.387	Ih am, cung thien di la duong do cung menh Ih qud khir va hifn tai/
+0.303	0.444	0.387	con cung thien di lh tuong fai （6 trin di ndi tuong Lai lh duong）， cho
+0.303	0.423	0.387	nen lic mot nguot het tuoi ttho, cing lh Nic duong tin, tikc la khing
+0.303	0.402	0.387	c6 tuong lai. Nhumg quan h phoi dbi cia cung minh va cung thien
+0.303	0.380	0.387	di cing c6 the gili dodn thinh oung mfnh la duong cin cung thitn
+0.303	0.359	0.387	di lh Sm, vi sao? Boi vi hinh tuyng cia cung minh lh ro rang di thajy.
+0.303	0.337	0.387	nein la duong: con cung thitn di la g thdke ve hoin canh ben ngodi cia
+0.303	0.315	0.387	menh tao, y thie ha tSn tai o trong dfu, vi viy lh im Cho nin cung
+0.303	0.293	0.387	nio cing deu ton tai thufk tinh im va duong, tiry thufe vho goe d0
+0.303	0.271	0.054	quan sat.
+0.346	0.249	0.344	Cung tr hoa la ding thai dieu chinh bo cuc cac sao de img
+0.303	0.229	0.387	voi nhu ciu cia xu the minh vin. Vi du, cung minh ty H6a Ki. H6a
+0.303	0.207	0.387	Ki la “thu vao"， "chju dung'， "titp nhjn'， "ginh vic'；d6 cing la noi
+0.303	0.185	0.387	menh tpo can phai tai b6 sung tic dung cia H6s Ki m6i o6 the "thba
+0.303	0.162	0.387	min" bai toin cia vin the, titp can duge nhu ciu thuc su cia menh
+0.492	0.120	0.195	TRLNG CHAL TU VI DAU SO-TUHOA PHAI

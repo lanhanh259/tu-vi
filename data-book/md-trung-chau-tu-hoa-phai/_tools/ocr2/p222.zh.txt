@@ -1,0 +1,37 @@
+0.308	0.919	0.221	tinh, nen cing thich hop voi vo nghitp.
+0.346	0.897	0.349	• T6 hop “Liem Trinh, Thitn Tubng , vi Tir Vi, Thien Phir
+0.308	0.875	0.387	cing toa thi cung quan lic, nin c6 the dim nhifm chirc vu oo vin
+0.308	0.854	0.200	hoic lip kE hogch trong cing ti kn
+0.349	0.832	0.346	• T6 hop "Ti Vi Thien Tudng"， vi "Vi Khic, Thien Phi" a
+0.308	0.810	0.387	cung quan Hc, la tieip cin vi erf trnung tim quyin luc, nen co the lam
+0.308	0.788	0.387	thu ki cao cip hay chuyin vitn o5 viin, hofc Lam vifc cho co quan
+0.308	0.766	0.156	cong hay xinghitp logi lon.
+0.349	0.724	0.177	Cung tai bach co Thien Luong
+0.349	0.702	0.344	Thien Luong tuong trumg cho y lies, phip luit lh “kim tinh"
+0.308	0.682	0.387	（sa0 che cho）， tuy ban thin lh sao rat triim 6n, nhumg vi Thai Am
+0.308	0.658	0.385	iuon Iuon tam hop voi no, do do Thli Am o cung vuong hay him sel
+0.308	0.638	0.385	co anh hubng ouc Ion. Neu Thii Am o cung vugng, thi cong vife cia
+0.308	0.616	0.385	Thien Luong se co xu huing 6n dinh vh bio thd: nfiu nguoc lal, thi
+0.308	0.594	0.385	nghe nghitp se nhifu bitin ding va thien vE tinh chit nghitp v hon.
+0.308	0.572	0.254	Cac t5 hop Thien Luong o cung tai bach nhur
+0.349	0.551	0.344	• Thien Lrong doe to o cung Ti thi cung quan Iie lh Nhat
+0.308	0.529	0.385	Nguyit dsng cung nfi dung ing vife co lien quan din y lifu hay
+0.308	0.507	0.387	son gito, Neu Thien Luong afc toe o Hol. thi thich hop Lam cong
+0.308	0.485	0.310	chirc hofe cong vife co lien quan vot lanh vuc phlp lujt/
+0.349	0.466	0.344	- Thien Luong o cung Mui thi Thai Am die toa d cung Mio，
+0.307	0.443	0.385	1h loc him co the Lam nhong nehi nghitp co tinh phiuc vu. NEu
+0.308	0.419	0.385	Thien Luong o cung Sinu, vi Thii Am o cung vuong nin oo the liam
+0.305	0.399	0.290	nhimg cing vife lien quan diin y hoe hole xust bin.
+0.349	0.375	0.344	• Thifn Luong o cung Ti hole Ngo. thi cung quan lc co Thai
+0.308	0.357	0.387	Am va Thien Co. Truing hop Thien Luong o oung Ngo. c6 khi ning
+0.308	0.335	0.385	Laim nhinng cing vifc nhu chuytn vitn thet bi y aE, hinh chinh benh
+0.305	0.313	0.387	vien; neu Thien Luong o cung Ti c6 the lam nhimg cong vife lien
+0.305	0.291	0.387	quan diin phip hujt （nhur bo phin phiy trach chc vin de phap lujt cia
+0.308	0.269	0.377	cong ti hay tip doan） hodc nhin vitn cing chirc, thjm chi la luit su.
+0.346	0.247	0.346	• T6 hop "Thhi Duong, Thitn Luong' Ih thiin nang khuynh
+0.308	0.226	0.385	hurdng lam nhimg cing vife litn quan diin phip lust （nhu bo phin
+0.308	0.204	0.385	phu trach chc wiin de phap lujt cia cing ti hay sip doin） hoic nhian
+0.305	0.184	0.387	vien cong chic, nftu cich cuc cao, c6 the thinh bac st nhumg truong
+0.305	0.160	0.387	hop Thai Am G cung Ti thi thitn ve nhing nghe nghifp co tinh phuc
+0.305	0.114	0.023	222
+0.495	0.120	0.197	TRUNG CKAU TOVIDAU SO-TU HOA PHAT

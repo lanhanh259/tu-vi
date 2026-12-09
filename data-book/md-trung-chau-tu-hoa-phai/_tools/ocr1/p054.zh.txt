@@ -1,0 +1,29 @@
+0.216	0.920	0.204	2.3. LAI NHAN CUNG
+0.275	0.875	0.283	2.3.1. Y nghia cia Jai nhan cung
+0.271	0.830	0.517	"Lai nhan cung” 冬国常 la mit trong nhimg c6 quyet duoc
+0.216	0.807	0.576	Kham Thien mon cong ba, la cung vico thien can tring difp v6i can
+0.216	0.785	0.572	nam sinh, durge xem la cung dinh hoa turong tien thien （tie tir hoa
+0.216	0.763	0.104	［nam sinh］）.
+0.271	0.740	0.520	Nhu chc ban da biet, tir hoa ［nam sinh］ co mot vai tro rat
+0.268	0.628	0.524	Lai nhan cung tiy theo cung chire cia no mi co tdc dung
+0.216	0.607	0.149	khic nhau,vidu：
+0.264	0.583	0.528	• Lal nhan cung o cung menh, ti hoa Iniam sinb） deu do cung
+0.216	0.562	0.576	menh cung chp. nhin qud doi nay deu lien quan true titp din too tiic
+0.212	0.540	0.126	cia menh to.
+0.268	0.515	0.524	•Lai nhin cung o cung tr nit, menh vjn co lien quan voil con
+0.216	0.493	0.572	chi, ngoli ra, c th& con cd lien quon voi dho hoa, ban hop thc, hokc
+0.212	0.472	0.186	s duyin voi hoc trb.
+0.275	0.448	0.509	• Lai nhan cung o cung no boc, cat hung hon phic cia do.
+0.219	0.428	0.565	niy deu co lien quan toi bon be, hode chch xir sw, asi dsi voi mo）
+0.212	0.405	0.063	ngubi.
+0.264	0.382	0.528	•Lai nhan cung dcung quan Ioc, doi nay phai vi cong vifc, su
+0.212	0.360	0.178	nghifp mi ban ron.
+0.271	0.315	0.517	Theo Kham Thien Min, thien can cia nim sinh la then chot
+0.212	0.292	0.580	khoi dong tir hoa cia nim sinh, cho nin mu6n gisi thich chc cung co
+0.212	0.270	0.576	tir hon trong menh bin, deu phai quay tro ve cung co can nam sinh
+0.212	0.250	0.576	（bi nhain cung） de xem bin g cia nd, tic cac cung co tir hoa deu lay
+0.212	0.227	0.580	tir hoa cia nam sinh lam ham y ban diu cia no. Boi vi tir hoa cia
+0.212	0.203	0.576	nim sinh chinh la tinh pha bim tien thien, con tuong cia cac ti h6a
+0.216	0.183	0.271	khac dfeu la menh van hau thien.
+0.216	0.132	0.152	KHAM THIEN BI NGHI
+0.758	0.125	0.026	55

@@ -1,0 +1,32 @@
+0.212	0.918	0.506	7.5. SỰ BIẾN HÓA CỦA TINH DIỆU LÚC HÀNH HÓA
+0.271	0.872	0.520	Như bạn đọc đã biết, các sao (tinh diệu) trong Tử Vi Đầu Số
+0.216	0.852	0.576	đêu là "hư tinh", hơn nữa, các "hư tinh" này vốn không "phi" (bay).
+0.216	0.828	0.580	phải mượn can cung hóa khí mới "phi", mỗi một sao đêu sẽ vì tác
+0.216	0.808	0.576	động của tứ hóa mà nảy sinh sự thay đổi tính chất, và cũng sẽ vì tử
+0.208	0.783	0.587	hóa mà sinh ra "tượng". Từ Vi Đấu Số có 10 thiên can phí hóa tử
+0.208	0.762	0.587	tượng, xảy ra mỗi quan hệ với các tinh diệu, sinh ra các "thùy tượng"
+0.268	0.672	0.528	Ví dụ như Tham Lang Hóa Lộc hoặc Tham Lang Hóa Quyền
+0.216	0.650	0.576	sẽ này sinh sự thay đổi tính chất, đương nhiên ở cung khác nhau sẽ
+0.212	0.630	0.580	có cách giải thích khác nhau. Nếu Tham Lang Hóa Lộc, đọi khái có
+0.208	0.607	0.201	thế phân biệt như sau:
+0.268	0.585	0.528	- Chủ về kiếm tiên: Tham Lang Hóa Lộc ở cung tài bạch, chủ
+0.212	0.563	0.112	về "tiên tài".
+0.264	0.542	0.528	- Chủ về đào hoa: Tham Lang, Hóa Lộc ở cung mệnh hay
+0.208	0.518	0.112	cung tử nữ.
+0.268	0.475	0.528	Mỗi sao đêu có rất nhiều cách giái thích, căn cứ vào tứ hóa
+0.212	0.452	0.580	khác nhau mà có cách giải thích khác nhau. Theo Khâm Thiên môn,
+0.212	0.430	0.580	đối với các sao, chi luộn về tính tình của chúng, mà không luận cát
+0.212	0.407	0.472	hung, sau khi có tứ hóa, mới xảy ra tình hình cát hung.
+0.268	0.362	0.524	Dưới đây lấy trường hợp can Giáp khiến Liêm Trinh Hóa
+0.212	0.338	0.580	Lộc, Phá Quân Hóa Quyền, Vũ Khúc Hón Khoa, Thái Dương Hóa Kị.
+0.212	0.318	0.584	để thuyết minh vẽ "Sự biến hóa của tinh diệu lúc hành hóa" và
+0.216	0.295	0.461	phương pháp luận đoán tứ hóa của Khâm Thiên môn.
+0.275	0.275	0.238	Vi dụ Liêm Trinh Hóa Lộc:
+0.268	0.250	0.528	- Chủ về quan lộc: Lúc cung tài bạch hay cung quan lộc có
+0.208	0.230	0.587	Hóa Lộc, là chú về tiên bạc và địa vị. Nếu cung quan lộc của nguyên
+0.212	0.207	0.584	cục hoặc cung quan lộc của đại vận có Liêm Trinh Hóa Lộc [năm
+0.212	0.183	0.584	sinh], đều chủ về quan lộc, có thể thăng quan phát tải; ở cung quan
+0.212	0.162	0.584	lộc của nguyên cục, cung quan lộc của đại vận, cung quan lộc của
+0.212	0.138	0.584	lưu niên đều thuộc trường hợp này. Ví dụ như Liêm Trinh Hóa Lộc
+0.208	0.088	0.037	600
+0.494	0.095	0.301	TRUNG CHÂU TỬ VI ĐÁU SỐ - TẾ HÓA PHẢI

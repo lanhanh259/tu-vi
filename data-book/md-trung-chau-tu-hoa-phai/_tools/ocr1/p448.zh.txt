@@ -1,0 +1,33 @@
+0.275	0.920	0.513	Ban than menh tao co tai nang, co tri tue, dugc cha me hoic
+0.216	0.897	0.572	truing boi chi dfn, them vao d6 con dugc gia dinh eia nguoi phoi
+0.216	0.875	0.476	ngiu tro luc, khitin cong vife hay sunghifp co thanh tmu.
+0.279	0.853	0.416	Cha me cia menh to day d6 con chi nghifm khic.
+0.275	0.830	0.297	Su nghiep cia cha me co thanh tyu.
+0.279	0.787	0.413	Cung phu mau phi H6a Quyen nhip cung tie ni：
+0.275	0.765	0.513	Con cai cin menh tao co tai ning co kha nang lam vifc dbc
+0.216	0.742	0.290	Isp, thong minh, c6 lue xung kich.
+0.275	0.722	0.420	Cha me cia menh tao day da con chi nghiem khic.
+0.275	0.698	0.204	Cha me co dia vi xa hoi.
+0.275	0.653	0.439	Cung phu mau phi H6a Quyin nhfp cung tii back：
+0.275	0.632	0.513	Minh tao hop tic voi nguoi khic bing nghit chuyin mon cia
+0.216	0.610	0.197	minh. co the kitm tien.
+0.275	0.587	0.513	Cha me co the cho titn gidp do minh tgo diu tur sdng Iip co
+0.216	0.563	0.208	nghiep, co the kiem tien.
+0.275	0.520	0.428	Cung phu miu phi Hoa Quyen nhap cung tat hch：
+0.271	0.495	0.513	Menh tao co co the crong tring, co the luc t6t, nghich ngom，
+0.216	0.473	0.097	hieu dong.
+0.271	0.452	0.517	Menh tgo co tinh tinh curong cuing. cd chtp, khong chiu nghe
+0.212	0.428	0.208	lei noi thang wa ra cal.
+0.271	0.408	0.401	Cha me d ben ngohi durgc ngubi ta xem trong.
+0.275	0.362	0.439	Cung phu miu phi Hoa Quyin nhap cung thien di：
+0.275	0.340	0.513	Cha me cia menh tao day d5 con chi nghiem khhic, khong the
+0.216	0.318	0.253	tro chuyen trao doi voi rhau.
+0.271	0.295	0.517	Cha me d ben ngoii canh tranh vGi nhftu ngudi, dugc ngudi
+0.216	0.273	0.331	ta kinh trong, nhung cing dE co thi phi.
+0.275	0.228	0.428	Cung phu miu phi Hoa Quyin nhap cung no bic：
+0.275	0.207	0.513	Cha me co co the khie manh, lam Jung vit va den gia vin
+0.216	0.183	0.152	khong chiu nghi.
+0.271	0.160	0.517	Cha me se can thiep vio chuyen chon doi tuong giao du cua
+0.216	0.140	0.089	menh tao.
+0.216	0.097	0.156	KHAM THICN BI NGHI
+0.751	0.088	0.030	449

@@ -1,0 +1,34 @@
+0.211	0.937	0.152	•Nguyen vin：
+0.220	0.918	0.341	巨门擎火羊陀逢恶暇，防缢死投河.
+0.216	0.895	0.624	Cur Mon, Kinh Hoa, Duong Da phing ac ditu, phong ai tie diu ha.
+0.211	0.871	0.138	- Dich nghia：
+0.216	0.851	0.637	Cu Mon, Kinh Duomg, Hoa Tinh, Kinh Duong, Da La gip sao
+0.140	0.828	0.326	ac, de phong tai nan song nudc.
+0.211	0.806	0.113	•Chu giai：
+0.216	0.785	0.462	Sao ac la chi Hoa Kiva Thien Hinh, Dai Hao.
+0.213	0.740	0.155	- Nguyen vin：
+0.220	0.718	0.248	巨火铃星，连恶限死外道.
+0.216	0.697	0.444	Cu Hoa Linh Tinh. phing ac hon tit ngoai dao.
+0.214	0.674	0.140	- Dich nghia：
+0.214	0.650	0.641	Cu Mon, Hoa Tinh, Linh Tinh, Bip van han xau la chet d
+0.140	0.630	0.144	ngoai duong.
+0.213	0.608	0.113	- Chi giai：
+0.216	0.586	0.637	Cu Mon d cac cung co phan img khac nhau （xin xem muc lien
+0.140	0.563	0.166	quan d phain 2）.
+0.211	0.518	0.156	- Nguyen vin：
+0.220	0.498	0.170	巨宿天机为破荡.
+0.216	0.475	0.273	Cu ti Thien Covipha dang.
+0.211	0.453	0.142	- Dich nghia：
+0.216	0.430	0.470	Cu Mon, Thin Co la chi vE pha sach gia san.
+0.213	0.408	0.113	-Chi giai：
+0.216	0.385	0.556	Day la noi vE nir menh, Hoa Ki gip sat tinh mdi ding.
+0.211	0.341	0.150	Thien Tuing
+0.209	0.318	0.158	-Nguyen van：
+0.216	0.296	0.345	天相廉贞羊陀夹，多招刑杖祸难选。
+0.207	0.275	0.641	Thin Tueong Liem Trinh Duong Di gip, da chieu hinh trumg
+0.135	0.252	0.128	hpa nan dio.
+0.205	0.230	0.146	- Dich nghia：
+0.207	0.207	0.641	Thien Tuong, Liem Trinh, co Kinh Durong Da La giap cung
+0.135	0.187	0.633	phan nhieu kh6 tanh bi hinh phat, hpa. hoan. （Xem hinh 202）
+0.138	0.119	0.230	KIAM THIENGIMBICAP
+0.799	0.117	0.043	sus

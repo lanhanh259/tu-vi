@@ -1,0 +1,36 @@
+0.349	0.921	0.062	Hinh thai：
+0.346	0.899	0.351	（1） Khuon mnit trai xoan hole hoi vubng, the thai vin nha, ba
+0.305	0.875	0.128	ngoai thay trong sach
+0.344	0.855	0.351	（2） Dai bifu cho bs vi co the lh da, gan, than, ho sinh duc cia
+0.308	0.832	0.046	phu miz.
+0.346	0.811	0.072	Vitf dja li：
+0.346	0.790	0.351	Nube cho tring ruing vuin, nhi tro, khich san, phong an
+0.305	0.768	0.226	sang trong, mifu, chung quanh baet thu
+0.346	0.746	0.123	Kifn Lip quan nifm：
+0.351	0.726	0.338	Thai Am lh mat trang, nen trong menh ban Tu Vi Dau S6, gid
+0.313	0.705	0.377	IE tinh d5 sing cia Thii Am, ti cung Sin dtn cung Mil lh cuny
+0.305	0.682	0.390	hamr, khong sdng, vi ban ngdy khing thiy mit tring （nho dieu nay
+0.308	0.662	0.228	aE phan bift do manh yfu cia Thhi Am）
+0.349	0.638	0.346	Anh sfng cia Thai Am lh phin xp tir anh sing cia Thai
+0.308	0.616	0.387	Duong, do d6 c6 the bitt Thai Am co tinh bi dlng, Thdi Am lh cha
+0.308	0.596	0.387	dien trach, hoa khi lam "pha"， D bei "ti" tich tifu thinh da, cho
+0.305	0.572	0.387	khong phai la hognh tai "gibu trong mft dem".Nam menh Thai Am，
+0.308	0.551	0.385	cir chi ding thc trong nhur phai na, NGc Lyc him mlt sfng thi cang rol
+0.308	0.530	0.385	rit, nhumng rit co duyin voi nir gioi NG mfnh Thi Am lac him, di
+0.308	0.507	0.387	co nam gidi ngo g. cing khbng dhm bfe bach, trong co ve khong ci
+0.305	0.487	0.387	mo vE tinh cim. Bit lufn nam mfnh hay nir minh, lic tring sing. y）
+0.305	0.463	0.387	tuong lh vai ve, hanh phic, thong minh, do luong nhan nai, thich
+0.305	0.441	0.387	huong thu. cho trong in mlc, co duytn vol nguoi chung quanh，
+0.308	0.421	0.385	cing rat co duyin voi ngubi khic gidi, co then pihd ve phuong dien
+0.308	0.399	0.385	nghe thujt, co phong thai vin nhi, thich bfu khing khi Ling man，
+0.305	0.377	0.387	hoi than kinh chat （tuy khoing dgt, lyc quan, nhung noi tam vin co
+0.308	0.355	0.385	phuong difn kin dso, vi Thai Am cing o6 dhb khing duoe anh
+0.308	0.330	0.138	durong quang chieu ton）-
+0.349	0.291	0.141	4.8.2. Thai Am tinh gisi
+0.349	0.246	0.344	Nguii o6 Thai Am thi menh sinih vao ban dem thi cht lpi hom
+0.308	0.222	0.385	ngwoi sinh vao ban ngay. Ngoa ra, nguos sinh vao thurong huyin thi
+0.308	0.200	0.387	uu hon sinh vio ha huyin. Trong Tir Vi Diu S6, Thai Duong chia vel
+0.308	0.180	0.385	“qug'"， con Thai Am thi chi ve "phi".Vi Thai Am co y nugng "thu
+0.308	0.160	0.385	vio'， "thu chiro"， do do, ngubi o Thai Am thi minh khs ham sic，
+0.308	0.114	0.077	THIEN CO LIIAN
+0.667	0.106	0.023	429

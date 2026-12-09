@@ -1,0 +1,30 @@
+0.208	0.920	0.368	cuc, can cung menh la Binh Tuat, Dinh Hoi.
+0.268	0.897	0.245	Ytuong cia Oe thuomng tho：
+0.264	0.872	0.524	• Laa nguoi gitr ving cuong vi cia minh, khong chiu khuat
+0.212	0.850	0.056	phuc
+0.271	0.828	0.513	• Co bitu hien be ngoai cimg coi, nhung thue ra noi tam
+0.219	0.808	0.565	sha miem yeu, giong nhu mieng ngbi khong chiu noi su va char
+0.212	0.785	0.063	manh.
+0.271	0.765	0.517	• Ngubi toa menh thufc logi Oe thurong tha ngi cuc muon
+0.219	0.742	0.550	hanh cong, thubng thuing phai trai qua nghich canh moi c6 duroc.
+0.268	0.697	0.364	2.2.3. Cung mfnh cia nguii hoa Ige cue
+0.268	0.653	0.171	（1） Phich Jich hoa：
+0.271	0.632	0.513	Hoa luc cuc d cung Ti va cung Stru la Phich lich hoa luc cuc
+0.219	0.610	0.279	can cung menh la Mau T, Ki Stru.
+0.260	0.587	0.253	Y tuong cia Phich lich hoa：
+0.268	0.565	0.517	• The din cuc manh, di uy luc, co the noi la chiin dong bGi
+0.219	0.542	0.450	ohurong, ding tidke Ih giai doan sau Jai thiCu sikc manh.
+0.268	0.520	0.528	•Nguii thude Phich Iich hoa Juc cue co tur duy mln tifp, co
+0.208	0.495	0.587	di the ntung Can phai dura vio Iuc boc phiat de hoin thant neiu
+0.208	0.472	0.584	khong tuy co the chiflu sang ngin dsm，. nung cang chi giing nhur
+0.208	0.448	0.394	Ainh chop cwe sang nhung mau chong tin Jutt
+0.264	0.407	0.164	（2） Lo trung hoa：
+0.268	0.385	0.520	Hoa luc cuc d cung Din va cung Mao li Lo trung hoa luc cuc，
+0.216	0.363	0.335	can cung menh Ia Binh Din, Dinh Mio.
+0.216	0.275	0.242	nho thi thanh tvu cing nho.
+0.268	0.250	0.532	•NEu ho dung tim theo chinh dao thi phian nhieu se co thinh
+0.216	0.230	0.580	svu rat lon, co thi tro thanh nhan vat anh hing: con ngubi khong
+0.216	0.207	0.576	theo chinh dao thi luxc pha hoai cing manh, de tro thanh la nhing co
+0.212	0.185	0.074	van de.
+0.271	0.140	0.167	（3） Phic dang hia：
+0.494	0.095	0.301	TRLING CHAt TI VI DAUSO-TEHOA PLI

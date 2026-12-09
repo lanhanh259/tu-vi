@@ -1,0 +1,37 @@
+0.238	0.928	0.622	Neu That Am lac ham, thi khong dugc hurong phiic am cia
+0.162	0.907	0.701	me, co the me mat som hoic me li hon tai gis, menh tao theo cha；
+0.160	0.886	0.704	hoac lic be menh tao d voi me nhumg me nhieu benh khong tha
+0.158	0.866	0.705	cham soc cho menh tao. Nhimg truing hop tren can phai xem xet ki
+0.158	0.844	0.703	cac sao hoi hop ma dinh; thong thuong gap cac sao dao hoa, Thien
+0.158	0.823	0.704	Hinh thi chi vE tai gis: gap Thien Nguyft, Thien Hu, Am Sat thi chi
+0.158	0.802	0.662	vE mac benh: gip Hoa Ki va cac sao sat, hinh thi chi vE mat som.
+0.232	0.780	0.629	Pham Thai Am Hoa Ki d cung phu mau, van can phai xem
+0.154	0.759	0.709	xet Thai Durong d menh ban, neu lac ham ma gip cac sao sat, hinh thi
+0.152	0.737	0.711	chi ve cha mat trudc, cha mat thi me thanh qua phu, cing hop voi
+0.152	0.715	0.315	tinh chat cua Thai Am Hoa Ki.
+0.226	0.695	0.637	Thai Am hoi tur sat tinh, Thien Hinh, Hoa Ki, Am Sat,Co
+0.148	0.671	0.715	Than, Thien Hu, chu ve luic be lam con thira ty cia bac hay chu. Gip
+0.148	0.649	0.717	Thien Ma thi chi ve xa cach cha me, neu khong se co "hinh thurong
+0.145	0.626	0.110	khac hai".
+0.220	0.604	0.645	"Thai Am, Thai Duong" dong do, d cung Siru thi bat loi ve
+0.144	0.580	0.351	cha: 0 cung Mui thi bat loi vE me.
+0.218	0.536	0.158	（9） Tham Lang
+0.218	0.514	0.647	Tham Lang thi cung phu mau, nhap mieu, Hoa Loc, Hoa
+0.140	0.493	0.719	QuyEn, hoac co sao cat hoi chieu, chi vE cha me khong co hinh khac.
+0.215	0.468	0.653	Neu Tham Lang Hoa Ki, hoi Kinh Durong, Da La, Hoa Tinh，
+0.140	0.446	0.725	Linh Tinh, Thien Hinh, Dia Khong, Dia Kiep, chi va lic nh6 roi xa
+0.137	0.423	0.731	cha me hoac lam con nubi ngubi khac, neu khong se co hinh khac.
+0.138	0.401	0.731	NEu lai gip Thien Nguyet, Am Sat dong do, thi cha me bi nan tai，
+0.136	0.376	0.731	benh tat. Co Thien Dirc, Thien Tho, Thien Phic dong do, thi co giai
+0.133	0.355	0.051	ciru.
+0.209	0.331	0.657	Tham Lang nhap cung phu mau, thong thuong chi vE tinh
+0.131	0.308	0.735	cam cha me con cai hoa hop, nhung co tu tur tu lpi, chi nghi den ban
+0.131	0.286	0.057	than.
+0.207	0.263	0.663	NEu 'Tham Lang Liem Trinh dong d6, hoac gap Hong Loan，
+0.129	0.240	0.741	Thien Hi, Thien Hinh, Thien Dieu, Ham Tri, chi vE menh tao la do nhi
+0.127	0.216	0.739	phong hay k@ that sinh ra, neu khong se chi ve co hinh khac. Dai han
+0.127	0.192	0.739	va luru nien ma gap tinh he co ket cau nay thi chi vE cha tudi gia van
+0.125	0.170	0.742	phong luru, hay van con nhieu thi tac phong hoa tuyit nguyet,neu
+0.125	0.147	0.577	khong se chi vE cha me chim dhm trong thi wui rieng.
+0.117	0.094	0.045	394
+0.474	0.099	0.395	TRUNG CHAL TU VI DAU SO-TAM HOP PHAI

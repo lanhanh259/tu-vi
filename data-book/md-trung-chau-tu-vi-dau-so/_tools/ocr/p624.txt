@@ -1,0 +1,31 @@
+0.193	0.937	0.168	- Nguyên văn:
+0.198	0.895	0.536	Đà La Tham Lang đỏng thân mệnh, tiu sắc thành Lao.
+0.195	0.868	0.152	- Dịch nghĩa:
+0.199	0.850	0.674	Đà La Tham Lang cùng ở cung thân hay cung mệnh, chá v
+0.118	0.822	0.293	vi tiu sắc mà thành bệnh.
+0.197	0.797	0.123	- Chú giải:
+0.200	0.775	0.357	Gặp các sao đào hoa mới đúng.
+0.197	0.725	0.168	- Nguyên văn:
+0.203	0.703	0.278	R3**73,*4mR.
+0.203	0.681	0.431	Đà La Hòa Linh đông cung, dịch ôn nhi từ.
+0.199	0.654	0.152	- Dịch nghĩa:
+0.203	0.634	0.671	Đà La, Hóa Tinh, Linh Tinh đồng cung chú về bị bệnh da
+0.121	0.606	0.150	dịch mà chết.
+0.201	0.581	0.123	- Chú giải:
+0.203	0.559	0.381	Đây là nói vẽ bệnh truyền nhiễm.
+0.199	0.509	0.168	- Nguyên văn:
+0.205	0.485	0.228	r3*4.**it45.
+0.203	0.461	0.370	Đà La thủ mệnh, xỉ thiệt tao thương.
+0.199	0.437	0.154	- Dịch nghĩa:
+0.203	0.414	0.561	Đà La thủ mệnh, chủ về miệng lưỡi bị thương tật
+0.201	0.390	0.124	- Chú giải:
+0.205	0.365	0.296	Hoặc răng bị khập khẽnh.
+0.201	0.318	0.170	- Nguyên văn:
+0.207	0.292	0.329	rese**+.******.
+0.205	0.267	0.551	Đà La Tị Hợi Dân Thản, phi yếu chiết tún hình thưng.
+0.201	0.246	0.150	- Dịch nghĩa:
+0.201	0.222	0.667	Đà La ở băn cung TL Hợi, Dần, Thân, không yếu mạn, cian
+0.123	0.199	0.177	bị hình thương
+0.199	0.175	0.125	- Chú giải:
+0.203	0.151	0.671	Đà La ở băn cung Tỉ Hợi, Dân, Thân (tác cung Té Nanh)6
+0.121	0.124	0.619	cung hàm. Cảu khẩu quyết này cũng nói hơi quá đáng

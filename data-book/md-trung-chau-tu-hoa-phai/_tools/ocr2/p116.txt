@@ -1,0 +1,31 @@
+0.349	0.919	0.187	Vũ Khúc, Tham Lang thủ mệnh:
+0.349	0.899	0.303	- Ưu điễm: Nhiêu toan tính, có thể chịu đựng khố cực.
+0.349	0.875	0.233	- Khuyết điểm: Năng tinh đục và vật dục.
+0.349	0.837	0.182	Vũ Khúc, Thiên Phả thủ mệnh:
+0.349	0.813	0.346	- Ưu điểm: "Thu vào trong", trấm ổn, có tác phong rất quả
+0.308	0.791	0.241	quyết, có năng lực lãnh đạo và kinh doanh.
+0.346	0.771	0.341	- Khuyết điểm: Hip tập, nóng nảy, có tim nhìn thiến cận, cố chấp.
+0.349	0.727	0.187	Thiên Đồng. Cự Môn thủ mệnh:
+0.346	0.709	0.303	- Ưu điển: Tình cảm phong phú, tăm địa thiện lương.
+0.349	0.685	0.346	- Khuyết điểm: Tâm trạng hay thay đối, quật cường ương
+0.308	0.663	0.185	bướng, thiếu năng lực khai sáng.
+0.349	0.620	0.213	Thiên Đồng. Thiên Lương thủ mệnh:
+0.346	0.599	0.346	- Ưu điểm: Chuyên tăm học tập, hòa hợp với mọi người, suy
+0.308	0.577	0.208	nghĩ chu đáo, thông minh, muu lược.
+0.344	0.557	0.315	- Khuyết điểm: Thiếu năng lực khai sáng, thiếu tích cực.
+0.349	0.510	0.190	Thiên Đồng Thái Âm thủ mệnh:
+0.346	0.490	0.346	- Ưu điểm: Tỉnh cảm phong phú, tâm địa thiện lương, thân
+0.308	0.470	0.085	thiện, hòa nhà.
+0.346	0.448	0.349	- Khuyết điểm: Thường bị cảm xúc điều khiến, thiếu sức để
+0.308	0.424	0.190	kháng áp lực, thiếu lực xung kich.
+0.349	0.380	0.195	Liêm Trinh, Thiên Phủ thủ mệnh:
+0.346	0.359	0.349	- Ưu điểm: Sáng suốt, giỏi giang, có năng lực lập kế hoạch, có
+0.305	0.337	0.128	thể năm được đại cục.
+0.346	0.315	0.346	- Khuyết điểm: Tham lam, đa nghi, cường bạo, phích lãi,
+0.308	0.295	0.164	thích ra oai, mục hạ vô nhân.
+0.349	0.251	0.200	Liêm Trinh, Tham Lang thủ mệnh:
+0.349	0.229	0.344	- Ưu điểm: Trực giác nhạy bén, có khẩu tài, có sức thu hút.
+0.308	0.207	0.185	nhiều tài nghệ, giỏi lập kể hoạch.
+0.317	0.180	0.379	uC, Chiếu tinh tự kiệm hạnh cưng hiểu thắng hùy đố ki, năng tinh
+0.308	0.165	0.154	dục, thiếu tính tự kiêm chế.
+0.495	0.123	0.197	TRUNG CHÂU TỪ VI ĐÂU SÔ - TỪ HÓA PHÁI

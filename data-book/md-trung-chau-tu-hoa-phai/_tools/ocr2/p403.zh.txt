@@ -1,0 +1,32 @@
+0.308	0.919	0.387	nhumng phin nhieu van c6 thE trong doi va hi vong ngay mai troi lai
+0.308	0.899	0.387	saing: gip cit tinh chitu c6 thi sau khi trai qua gian kh6 st c6 thani
+0.305	0.875	0.028	twu
+0.349	0.852	0.344	Thal Duong o cung IL chu ve ngwoi nay tam chi nhu mjt tro.
+0.308	0.833	0.387	chos Iot, tinh tinh Iac quan thing thin trung truc, hogt bdt, hudng
+0.305	0.810	0.390	ngoai, ti thien bao dung iri tuf cao, co nang luc quan sat, co tinh
+0.305	0.790	0.390	thain toan tinh cho tuong lai, ham modn Lam Lanh dao, c6 nhue khi va
+0.308	0.766	0.387	thi nlng co nguyin thc, co chi hubng cao xa, co khfu tai, co nang luc
+0.305	0.746	0.392	nghien oins phan tich vh Lip kE hogch, co bin sic tnong nghia va
+0.305	0.724	0.390	trvc ngin, bung da ring ril, co duyin voi ngubi khic giot, trong si
+0.308	0.702	0.387	difn, thich bifu hien phiim cich, oo khiu phic, thich Lam ngwbi phat
+0.308	0.680	0.387	ngon trubc dhm ding c6 thoi quen n8m dai cuc, ua phit bifu ngon
+0.308	0.660	0.387	lufn nhung khing thich bi phe binh chi trich, mde khi bi cing kich se
+0.308	0.638	0.387	de kich phat tinh tranh cubng hifu thing. Glp cht tinh lh chu vEy
+0.305	0.616	0.392	khi phit manh, tudi tre dlc chl, thing minh, gidi tinh todn, c6 tinh
+0.308	0.594	0.387	thin canh tranh manh mi, kitu ngao, quit cuing, thuing khong
+0.305	0.572	0.390	caich nio chiu Ip vEhay thica nhjn mninh sai Lfm, co Hic c chaip, kien
+0.308	0.552	0.385	tri kitih giti cia ban thin, co dle va da nghl, tim tu dl thay d5i. Gfp
+0.310	0.529	0.385	idt tinh phin nhifu de phii d5i mjt voi song gio trac tro, nhumg rot
+0.305	0.508	0.162	cudc co the khac phiuc duoc
+0.349	0.487	0.346	Thsi Duong o cung Hoi duong nhien ia dugs cht tinh pho
+0.308	0.466	0.387	tro dE tith Jin, nhung vin bi ding bin ron, kh6 nhoc vat va, lh cich
+0.308	0.443	0.387	cuc thanh tuu mufn. Ding ming lh duoc gip cht tinh, co the thanl
+0.308	0.423	0.387	dai cuc: trong hodn cainh thuin Ioi, co the ty tin phat huy khi ds val
+0.308	0.402	0.387	nang Iuc muru tinh sich luoc, Nic gip nghich cinh se dl c6 I5i suy
+0.305	0.379	0.390	nghi tieu cuc, ngai viin de si din Hhitn vin th cang trim lang. Gfp
+0.308	0.357	0.387	sat tinh phin nhifu cufc doi khing ngimg gip sing gio, holc tam tu
+0.308	0.337	0.387	biein thanth xbo trs, tu odn ty trich, lim vife khing co stc ben, nin
+0.308	0.315	0.387	phong bi mat den t5i cia nhin tinh va tinh lubi biting che'ngu tim
+0.308	0.295	0.028	tinh
+0.308	0.120	0.077	THIEN CO LIISN
+0.669	0.113	0.021	403

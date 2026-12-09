@@ -1,0 +1,37 @@
+0.152	0.935	0.708	nen diu co. Boi vi That Sat a cung su nghiep, cuoc doi at se co mot
+0.150	0.913	0.710	Ian bi trac tri nghiem trong, neu dau co thi kho dung lai cucdien
+0.152	0.892	0.049	mai
+0.226	0.871	0.637	That Sat co Vu Khuc hoac Liem Trinh ding do, co Ta Phu，
+0.150	0.851	0.710	Hiru Bat, Thien Khoi, Thien Viet, Tam Thai, Bat Toa, Thien Vu, Thien
+0.148	0.827	0.715	Phuc hoi hop, chi vE quyin uy xuat ching, theo vo nghifp co the
+0.146	0.805	0.715	Vinh than, neu theo nganh cong nghiep cing chi ve danh tieng co
+0.146	0.783	0.263	the truyen ra nuoc ngoai.
+0.222	0.762	0.641	That Sat khong sg tir sat tinh; neu co hir sat tinh dong do hoic
+0.144	0.742	0.717	hoi chieu, thi chui ve lap nghiep trong gian kha, nhumg cuoc doi van
+0.142	0.718	0.287	gap nhieu thi phi, song gi6.
+0.216	0.696	0.645	That Sat co Dia Khong Dia Kiep dong do, thich hop lap than
+0.140	0.676	0.618	bang ki thuat, cong nghe, neu khong se bi pha tan, that bai.
+0.216	0.652	0.647	Pham That Sat thi cung su nghiep, bat ke gap cat tinh hay
+0.138	0.630	0.725	gap sat tinh, deu khong nen theo nganh vin hba giao duc, vi menh
+0.138	0.607	0.725	tao gioi quan li nguoi duroi quyen, chi thich hop hoat dong trong
+0.138	0.584	0.524	quan doi hay canh sat, hoic lanh dao cong xuring.
+0.211	0.541	0.158	（14） Pha Quan
+0.211	0.517	0.651	Pha Quan nhap mieu thi cung sy nghiep, thich hop lam cong
+0.133	0.494	0.665	viec quan li hoac kinh doanh cong xuong hoac theo vo nghiep.
+0.211	0.472	0.653	Pha Quan neu co Loc, Quytn, Khoa hoi hop, la nguoi co quyin
+0.133	0.450	0.627	uy trong vo nghiep. co nhan goi la"Uy tran Hoa Di” 成镇华麦.
+0.211	0.427	0.653	Pha Quan thi cung su nghiep, khong thich hop kinh doanh，
+0.133	0.405	0.729	neu khong at se gip song gid, trac tro; di co cat tinh hpi hop, cing
+0.131	0.382	0.731	luic thanh lic bai, len xuong v6 thuong. Co dieu, neu Pha Quan Hoa
+0.133	0.359	0.727	Loc, hoic co Loc T6n ding do, thi chu va co tinh curong nghi hon
+0.129	0.336	0.733	nguai, mot Ian that bai la mot Ian dimg Ien; co sao cat hoi chieu thi
+0.131	0.313	0.731	cuoi cing cing thanh tyu; neu khong co sao cat, thi ap luc rat nang.
+0.129	0.291	0.734	lai gap Dia Khong Dia Kiep, thi trong cufc doi at se co mot lan va
+0.129	0.269	0.735	no. sap tiem hoac pha san. NEu theo nganh cong nghiep, co tha dya
+0.129	0.245	0.440	vao san pham moi hoan chuyen nguy co.
+0.207	0.223	0.659	Pha Quan thi cung su nghiep, tuyet doi khong dugc dau co，
+0.127	0.200	0.267	neu khong a se that bai.
+0.207	0.178	0.655	Pha Quan cing thich hop nginh giao thong van tai, gap Loc
+0.125	0.153	0.299	Ton, Thien Mi thi cang t6t.
+0.476	0.112	0.386	TRUNG CHAU TIT VI BAU SO • TAM HOP PHA！
+0.123	0.100	0.041	142

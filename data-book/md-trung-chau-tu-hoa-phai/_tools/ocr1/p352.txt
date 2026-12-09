@@ -1,0 +1,31 @@
+0.216	0.920	0.565	mênh tao, nhất là hoat đông giao tế ở bên ngoài. Mệnh tạo thường vị
+0.216	0.895	0.569	đi làm việc ở bên ngoài mà phải bôn ba vất và, thích hợp công tác
+0.216	0.872	0.082	ngoại vụ.
+0.279	0.828	0.405	Cung phu thẻ phi Hóa Quyền nhập cung nò bộc
+0.275	0.807	0.506	Người phối ngàu không tùy tiện giao du bạn bè, mà có chọn
+0.216	0.782	0.572	lựa, rất trung thành với bạn bè; nhưng cũng có cạnh tranh, có nhiêu
+0.216	0.765	0.572	ý kiến tranh luận với bạn bè; đổi với vấn đề sinh kẽ gia đình thì
+0.216	0.742	0.572	không được vừa ý, nhưng cũng có thế gánh vác; đối với anh em bạn
+0.216	0.718	0.491	bè của mệnh tạo cũng có nhiều ý kiến, nhưng vẫn xử sự tốt.
+0.275	0.673	0.431	Cung phu thê phi Hóa Quyền nhập cung quan lộc:
+0.275	0.652	0.513	Người phối ngấu hành sự tích cực, có húng tâm tráng chí, có
+0.216	0.628	0.572	trọ lực cho sự nghiệp của mệnh tạo, phảm chuyện gi cũng ưa chiếm
+0.216	0.608	0.572	thượng phong. giữa vợ chồng thường xảy ra tranh chấp; thích sáng
+0.216	0.585	0.572	lộp cơ nghiệp, có thể nắm quyền, tài năng và năng lực đều có thế
+0.216	0.563	0.201	được khẩng định._.
+0.275	0.520	0.442	Cung phu thê phi Hóa Quyền nhập cung điên trạch:
+0.275	0.498	0.509	Người phối ngẫu ở nhà hay ra oai, nấm quyền, có sức ảnh
+0.216	0.477	0.569	hướng, ưa ra lệnh, nghiêm khắc với con cái. Mệnh tạo có thể nhờ
+0.216	0.453	0.569	người phối ngẫu trợ giúp mở tiệm làm ăn, kiếm tiên mua tậu nhà
+0.216	0.428	0.037	cud.
+0.275	0.387	0.439	Cung phu thê phi Hóa Quyền nhập cung phúc đức:
+0.271	0.363	0.513	Người phối ngẫu có vận sự nghiệp tốt, cũng có thể giúp
+0.216	0.342	0.569	mệnh tạo phát triển, chú trọng hướng thụ, vi thế diện có thể tiêu xài
+0.216	0.320	0.561	một khoản tiên lớn, nhưng cũng có năng lực quản lí tải chính rất tôt.
+0.275	0.275	0.435	Cung phu thê phi Hóa Quyền nhập cung phụ mẫu:
+0.271	0.253	0.513	Người phối ngẫu có sức ảnh hướng trong gia đình của hai
+0.212	0.232	0.572	người, có nhiêu ý kiến không hợp với cha mẹ của mệnh tạo, nhưng
+0.216	0.212	0.491	vẫn cư xử phải đạo, lại rất quan tâm chăm lo cho mệnh tạo.
+0.275	0.143	0.275	(3) Cung phu thê phi Hóa Khoa:
+0.216	0.098	0.152	KHAM THIÊN BINGHE
+0.747	0.092	0.030	35.3

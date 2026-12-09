@@ -1,0 +1,45 @@
+0.641	0.937	0.035	MUT
+0.813	0.937	0.047	THAN
+0.131	0.921	0.053	Thangs
+0.290	0.928	0.076	™Tnng6
+0.675	0.922	0.056	Thang 8
+0.267	0.886	0.043	THIN
+0.823	0.887	0.037	DAU
+0.127	0.872	0.057	mhtng4
+0.676	0.873	0.055	Thang9
+0.370	0.847	0.244	An Thien Dieu theo thang sinh
+0.267	0.836	0.043	MAO
+0.815	0.835	0.043	TUAT
+0.127	0.820	0.055	Thang 3
+0.675	0.823	0.064	Thang 10
+0.269	0.785	0.041	DAN
+0.127	0.770	0.056	Thing 2
+0.308	0.771	0.052	Thang ！
+0.452	0.779	0.101	S00y nang 12
+0.675	0.771	0.062	Thiang11
+0.456	0.725	0.062	H. 44
+0.199	0.680	0.363	1.8.32. An Nguyet Giai, Thien Vu
+0.201	0.659	0.581	Khau quyet an Nguyet Giai, Thien Vu theo thang sinh.
+0.203	0.634	0.138	Nguyen van：
+0.201	0.614	0.177	单月冲宫觅解神；
+0.203	0.591	0.175	双月逢依单月辰.
+0.207	0.568	0.171	已中寅亥天巫位；
+0.209	0.545	0.175	分轮十二月星君.
+0.203	0.522	0.388	Don nguyet xung cung mich Giti Than；
+0.201	0.499	0.368	Song nguyet hoan y don nguyet Thin.
+0.201	0.475	0.296	TiThin Din Hgi Thien Vuwi
+0.201	0.452	0.366	Phin Luin thtip nhinguyet tinh quan.
+0.201	0.430	0.123	Dich nghia：
+0.199	0.405	0.411	Met thang tim Giai Than a cung xung：
+0.199	0.384	0.458	Hai thang van rhu mot thang & cung Thin.
+0.199	0.361	0.436	Ti Than Dan Hoi la cung vi an Thien Vu；
+0.199	0.338	0.374	Chia ra luan phien 12 thang an sao.
+0.201	0.292	0.657	Giai Than nay con gpi la Nguyet Giai, khac vdi Nien Giai an
+0.125	0.268	0.733	theo nim sinh. Phep khoi Nguyet Giai la cir hai thang khbi mot cung.
+0.125	0.246	0.731	Vi du nhu thang gieng thang hai cing mot cung ma thang gieng la
+0.125	0.224	0.733	kien Dan, cho nen Nguyet Giai cia thang gieng va thang hai cing 0
+0.125	0.200	0.592	dbi cung cia cung Dain, tirc la cung Than. （Xem hinh 45）
+0.201	0.178	0.657	Thien Vu khdi tir cung Ti, theo thir tu bon cung Ti, Than，
+0.125	0.156	0.617	Dan, Hoi, chia ra an Thien Vu cia 12 thang. （Xem hinh 46）
+0.119	0.106	0.039	8
+0.466	0.108	0.390	TRUNG CHAU TU VI DAU SO - TAM HOP PHAI

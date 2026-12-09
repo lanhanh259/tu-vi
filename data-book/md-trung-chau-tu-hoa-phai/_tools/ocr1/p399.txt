@@ -1,0 +1,24 @@
+0.212	0.918	0.283	cách hiên hòa, lễ độ, và có lí tính.
+0.271	0.872	0.379	Cung thiên di Hóa Khoa nhập cung tật ách:
+0.271	0.847	0.517	Rất có duyên với người chung quanh, sức khỏe tốt, gặp nhiều
+0.216	0.830	0.342	quý nhân, dễ được trưởng bối quan tâm.
+0.268	0.807	0.480	Ở bên ngoài có tâm tình tốt, tâm trạng ổn định, ít nạn tai.
+0.279	0.762	0.368	Cung thiên di Hóa Khoa nhập cung nô bộc:
+0.279	0.742	0.502	Giao du với bạn bè hiên hòa, lễ độ, có quý khí, có lí tính, cơ
+0.212	0.718	0.327	nhiêu trợ lực, có thể giúp đỡ lẫn nhau.
+0.271	0.697	0.517	Anh chị em quan tâm lẫn nhau, đối xử với nhau rất tốt, ít có
+0.216	0.675	0.164	chuyện tranh chấp.
+0.271	0.652	0.357	Bạn bè phăn nhiều đêu có chút tiếng tăm.
+0.271	0.608	0.398	Cung thiên di Hóa Khoa nhập cung quan lộc:
+0.271	0.518	0.383	Vợ chồng hòa hợp, ít có chuyện tranh chấp.
+0.271	0.475	0.409	Cung thiên di Hóa Khoa nhập cung điên trạch:
+0.275	0.452	0.509	Thường có cơ hội đi ra ngoài, sinh hoạt gia đình vui vẻ, có
+0.208	0.418	0.580	không khí thc tưong thành hã, có dhnh ta măn ới tố nghiệp, vống,
+0.212	0.385	0.141	yên ở quê nhà.
+0.283	0.338	0.383	Cung thiên di Hóa Khoa nhập cung phúc đức
+0.283	0.318	0.498	Ra ngoài có tâm tinh tốt, có thể hưởng phước, làm công việ
+0.212	0.297	0.123	khá nhàn hạ.
+0.268	0.275	0.524	Dùng tiên có kế hoạch rõ ràng. có thể cân đối thu chi, "tài|
+0.208	0.252	0.234	vận" bình ổn, it sóng gió.
+0.212	0.092	0.033	400
+0.494	0.097	0.297	TRUNG CHÂU TỪ VI ĐẦU SỐ - TẾ HÓA PHÁT

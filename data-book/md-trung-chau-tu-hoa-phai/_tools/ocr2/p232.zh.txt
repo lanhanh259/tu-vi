@@ -1,0 +1,35 @@
+0.303	0.919	0.079	nghe nghiep.
+0.349	0.897	0.169	Cung tai bach co Hoa Quyen：
+0.346	0.875	0.349	（1） Co tinh than chien dau cao, ning tinh thuc hien, ning tinh
+0.305	0.855	0.392	thin trich nhiem, ai long tr tin doi vi ning Iuc lam vife cia bin
+0.305	0.833	0.031	than.
+0.344	0.811	0.351	（2） Rat mudn bifu hin, tu duy sic ben, thich hop voi chc
+0.305	0.791	0.390	nghE nghiep cin bon ba, c6 15 chit chuyen nghitp hodc ki nang dsc
+0.346	0.747	0.272	（3） La ngvbi mang tien ra tieu xai trin lubi dao.
+0.344	0.727	0.351	（4） La cao thd nghitp v. du ning Iur dim nhitm clng vifs
+0.305	0.707	0.292	clp quin li, rat thich hop cic cing vifc 6 tuytin dhu.
+0.344	0.685	0.351	（5） Khs dE sinh t6n trong hodn cinth clng vike co Ap luc cao
+0.305	0.663	0.392	vE hieu suat, cho nen rat thich hop voi cic nghf nghitp co khong khi|
+0.305	0.641	0.067	canh tranh
+0.349	0.599	0.185	Cung tai bach co sao Hoa Khok：
+0.346	0.577	0.349	（1） Bho tha, cin thin, Lam vikc co phuong phap, co ngin ndp.
+0.305	0.556	0.349	Ioi noi va hanh vi trung thuc, khing khii, khdng vuot quy ai.
+0.346	0.534	0.351	（2） Khong mudn rhimg vife ngoli khi ning, cach suy nghi
+0.305	0.510	0.256	rit thuc ie, hole co bifu hitn rat binh thuing
+0.349	0.490	0.346	（3） Duoc biet den o noi Lam vife lh nhi danh vong titng tim
+0.305	0.468	0.149	hoc vin, hoc thust, dia vi
+0.346	0.444	0.349	（4） Thude loai nguoi yin tinh, vin nhk; se vi nol lam vifc ma
+0.305	0.423	0.356	mang lai biu khong khi co li tinh, vin nha va toa trong le phep.
+0.349	0.379	0.141	Cung tai bach co Hoa KE：
+0.349	0.360	0.344	（1） C6 thE kitin tien trong hodn cinh loan Lec hole thi phi bat Sn
+0.351	0.337	0.344	（2） Khong co cim gikc an toin doi woi tien bac, cho nen co
+0.308	0.316	0.387	quan nifmn ding ten bac khic woi ngati binh thubng khh thge s va
+0.308	0.293	0.064	thuc dung！
+0.351	0.273	0.344	（3） C6 co hoi lich phip lust de kitimn tien hofc kitm tien
+0.308	0.251	0.387	nhanh nhung hitm nguy: phuong thie kitimn tifn cing c the vugt ra
+0.308	0.229	0.179	ngoai quan niem thong thuing
+0.349	0.205	0.346	（4） Co kha ning Goi dien vos cong vifc co hoan canh phirc tap
+0.308	0.185	0.387	va nhieu thi phi, ho se mang quan nifm thuc dung va xem trong tien
+0.308	0.165	0.154	bac vao trong nghe nghitp.
+0.308	0.118	0.021	232
+0.495	0.123	0.200	TRLNG CHKAU TU VT DAE SO -TO HOA PHLAI

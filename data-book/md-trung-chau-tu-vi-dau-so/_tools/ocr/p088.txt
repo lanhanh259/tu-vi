@@ -1,0 +1,33 @@
+0.209	0.936	0.380	*8M4E*;05-***
+0.209	0.911	0.380	*M***05-**
+0.207	0.887	0.653	Văn Xương thuận số chí sinh nhật; thoái hậu nhất bộ thị Ân
+0.131	0.860	0.070	Quang.
+0.207	0.841	0.655	Văn Khúc thuận số chí sinh nhật; thoái hậu nhất bộ Thiên Quý
+0.129	0.814	0.078	phương
+0.207	0.794	0.121	Dịch nghĩa:
+0.205	0.773	0.655	Văn Xương đếm thuận đến ngày sinh; lùi lại một cung là Ân
+0.129	0.736	0.729	Quang Văn Khúc đếm thuận đến ngày sinh; lùi lại một cung là Thiên
+0.127	0.701	0.060	Quý.
+0.203	0.659	0.210	1.8.38 An mệnh chủ
+0.201	0.635	0.511	Khẩu quyết an mệnh chủ theo chi của năm sinh.
+0.201	0.610	0.138	Nguyên văn:
+0.203	0.589	0.187	7AAEE1;
+0.203	0.565	0.187	***14*7.
+0.203	0.539	0.185	***E**;
+0.201	0.515	0.189	R**1**7
+0.199	0.490	0.343	Tí thuộc Tham Lang Sửu Hợi môn;
+0.199	0.467	0.347	Dân Tuất sinh nhân thuộc Lộc Tôn.
+0.199	0.444	0.316	Mão Dậu thuộc Văn Tị Mùi Vũ;
+0.199	0.419	0.343	Thìn Thân Liêm tú Ngọ Phá Quân.
+0.199	0.396	0.121	Dịch nghĩa:
+0.199	0.373	0.661	Tí thuộc Tham Lang, Sửu Hợi là Cự Môn; Dần Tuất thuộc Lộc
+0.127	0.353	0.049	Tồn.
+0.193	0.326	0.670	Mão Dậu thuộc Văn, Tì Mùi thuộc Vũ; Thìn Thân là Liêm,
+0.127	0.307	0.187	Ngọ là Phá Quân.
+0.193	0.259	0.665	Về phương pháp an mệnh chủ, còn có thuyết an theo chi của
+0.125	0.239	0.128	cung mệnh.
+0.197	0.193	0.208	1.8.39. An thân chủ
+0.199	0.169	0.501	Khẩu quyết an thân chủ theo chi của năm sinh.
+0.201	0.148	0.142	Nguyên văn:
+0.123	0.090	0.035	92
+0.456	0.089	0.402	TRUNG CHÂU TỬ VI ĐÂU SÔ - TAM HỢP PHÁI

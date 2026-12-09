@@ -1,0 +1,37 @@
+0.135	0.933	0.718	menh ban, khong the noi chuyen xay ra la khong co duyen co. （Xem
+0.133	0.916	0.101	hinh 292）
+0.209	0.875	0.047	Ba F
+0.207	0.846	0.648	Pham nguoi da timng hoc Dau Sd, khi xem qua menh ban cia
+0.133	0.822	0.722	nguti phu nir nay at se co mot an tuong. Hion nhan aia ba khong
+0.131	0.799	0.724	nhury, bdi vi cung phu the gap Linh Tinh, lai con gap Van Khuic Foa
+0.133	0.779	0.722	Ki, hon nira, cac sao phu ta con tu tap di, chi ve it nhat cing hai lan
+0.131	0.760	0.087	ket hon.
+0.205	0.733	0.650	Trong dai han Giap Tuat, vi li hon ma di nubc ngoai. Cung
+0.131	0.712	0.726	thien di va chirh dieu, mugn "Thien Co, Thien Luong" dE nhap
+0.131	0.687	0.723	cung, hai Cu Mon va Thai Duong Hoa Ki, gip them Van Khic H6a
+0.131	0.665	0.727	Ki. Thai Durong Hoa Ki khong d cung Phu the cing chi bi chong bo
+0.129	0.642	0.725	hoic gay luy. Vi vay nguoi phu nir nay sau khi di dan, menh van
+0.129	0.622	0.165	cing chang tat.
+0.205	0.596	0.651	Nam 1972 ba rai Huong Cang, song chung voi mot ngudi
+0.129	0.575	0.725	ngoai qudc. Nam do cung thien di d cung Ti, chinh la tinh he Van
+0.129	0.551	0.727	Khdc Hoa Ki hoi Thai Duong Hoa Ki. Cang khong may la, hoi hop
+0.129	0.528	0.727	voi Thien Lurong Hoa Khoa la mugn sao nhap cung, va Thien Co
+0.131	0.506	0.725	Hoa Ki o luu nien. Tirc la, ngudi phu nir nay vi hon nhan khong nhu
+0.129	0.484	0.729	y. lai chon di xa trong nien han cung thien di bi ba sao Ki chieu xa，
+0.129	0.461	0.439	khien anh hubng den menh van mot doi.
+0.203	0.437	0.653	Ba song chung voi nguoi ngoai quoc no, chi keo dai deh nam
+0.129	0.414	0.725	1982 thi xay ra thay doi, do la nam cung phu the cia luru nien lai la
+0.129	0.392	0.335	tinh he"Thai Duong, Cur Mon"”
+0.205	0.369	0.652	Ti truong hop nay, co the biet sy trong yeu cia cung thien di
+0.131	0.347	0.727	doi vai doi ngudi. Ngay nay giao thong phat trien, vifc di chuyen
+0.129	0.325	0.727	hay xuat ngoai dE hon thai xua rat nhieu, nhung nen di hay khong
+0.131	0.300	0.612	nen di, ding la cain phai suy tinh cain than. （Xem hinh 293）
+0.131	0.248	0.726	tieng noi： 'Ngui hai nube dan, ta da cao len thien dinh, thien dinh se phail nguth bat
+0.131	0.228	0.726	nguo.' Sau d6 TAn C6i ve nha khong bao lau thi chet. Tan Cdi chet, moi co mdy ngiy thi
+0.131	0.207	0.726	con tral cia ong la Tan Hi cang chet. Vuong thi thay vAy ben mot dao Bl dEn trit ta, dao
+0.131	0.187	0.726	Bl nam phuc tren ban huong an, trong mo hd thay Tan Hil bi gong cim, thi hdi: Thal su 6
+0.133	0.167	0.724	dau'" TAn Hi dap： "0 Phong Do." Deo Bf theo Loi Tan Hi xudt hon dl den Phong Do thi
+0.133	0.147	0.722	thdy Tan Coi cung deng bi gom cim, chju rat ahibu logi kh6 hinh.Tan Coi ndi: Phitn
+0.133	0.126	0.693	Oug nbi cho phu nhan toi bidt, am mnuu Bdt hai Nhee Phi & Dong 8ong da bi bgi le r6i”
+0.476	0.100	0.382	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI
+0.133	0.088	0.037	714

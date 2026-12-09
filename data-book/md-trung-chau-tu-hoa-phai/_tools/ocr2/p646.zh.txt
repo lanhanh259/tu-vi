@@ -1,0 +1,35 @@
+0.308	0.918	0.387	huynih de va cung tir nir chia ra c6 Dia Kifp va Dia Khong）， hay Hoa
+0.308	0.894	0.387	Tinh va Linh Tinh giap, hodc bi Kinh Duong vi Di La gihp, nhur viy
+0.308	0.874	0.387	bat lujin tru6e khi ket hon hay sau khi kit hin, ve tinh cam minh tpo
+0.308	0.854	0.390	thuing gip kh6 khin, co the ding ti "kh6 so de hinh dung. Nhumg
+0.308	0.832	0.387	tinih hinh tao thanh nhing kh6 khin va kh6 so trong tinh yeu hojc
+0.308	0.810	0.387	hon nhin, nhat dinh can phai dua vao ti hoa cia dai vin hay hunu
+0.308	0.788	0.387	nien de phi vo the be thc nay. Cufe sing hon nhin trong thuc WEcia
+0.308	0.766	0.390	minh tao thuing se vi viy mi co slim chop gibng bio, nfiu khong
+0.308	0.742	0.387	nhat dinh se xuit hitn tinh trang dim dhi Ikm mfng, holc chay
+0.308	0.721	0.387	khong het noi con duing tinh thim chi rat kho tim dupc doi tuong
+0.308	0.700	0.108	tinh yeu thich hopl
+0.349	0.677	0.346	Cung phu the by Ta Ju va Hou But ghap （trong cung huynh
+0.308	0.657	0.387	de va cung tir na chia ra co Th Phu va Hinu Bat）： Ta Phu. Hiu Bat
+0.308	0.614	0.195	se co hitn teong tieu ouc, nhu saur
+0.346	0.593	0.346	• Tuy nguoi theo dudi hole nguing mi minh tao rat nhieu，
+0.308	0.571	0.277	nhung hon nhan cia menh tao van gip khno khin
+0.346	0.549	0.349	• Ngwii khbng as difu kifn rat kh6 thinh lip quan he hon
+0.308	0.527	0.387	nhdin vot menh taol Tirc lh, di di thanh dsi tugng tinh yeu clng kh6
+0.308	0.507	0.164	burbe vio cinh cira hon nhin
+0.346	0.483	0.349	• Co mnot difu bat khd tu nghi Ih, mfnh tpo se ngim tro giip
+0.308	0.461	0.387	nguoi phoi ngau; nhung Iic hinh han din cung phu the thi minh tao
+0.308	0.439	0.385	khong con la ngubi t0t naa, cufk sding hon nhan aing se co bith s6，
+0.308	0.416	0.387	vi Ta Phu va Hinu Bat giap cung phua the co mot ham y khic la"thich
+0.308	0.396	0.103	img e sinh t5n"！
+0.349	0.355	0.218	6.3.1.Mfnh cich nio mhitu dio hoa？
+0.349	0.310	0.344	Trong mgnh ban Ti Vi Diu S6, lien quan din chuyen dao hoa
+0.308	0.290	0.385	phong nha g6m c6 cung tie ni, cung phu the, cung menh, cung phuc
+0.308	0.266	0.385	dikc va cung difn trach. Diong nhitn, neu mudn nghien cinu ti mi，
+0.308	0.244	0.387	can cir caic sao va qug tich can cung phi hoa trong cung no boc va
+0.308	0.222	0.387	cung lit acth, cing co thf tim ra manh msi, nhung d6 lh cach qud
+0.308	0.202	0.387	chuyin nghitp. Trong tet ray ching toi chi thuyit minh nhing ket
+0.308	0.180	0.069	ciu de thay.
+0.349	0.160	0.346	Dao hoa caiu tao thinh difu kitn hin nhin thinh lip, cing co
+0.305	0.109	0.023	646
+0.495	0.116	0.197	TRLNG CHAE TO VI BAU SO-TO HOA PHAI

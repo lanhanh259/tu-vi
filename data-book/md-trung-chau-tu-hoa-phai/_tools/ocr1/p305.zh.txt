@@ -1,0 +1,34 @@
+0.275	0.918	0.517	Nghich Thiy Ki ma gap Hoa LGc ［nim sinhl pha, hoic Thiy
+0.219	0.895	0.572	Menh Ki ma gip Hba Lic din pha, Nhap Kha Ki gap tur hoa, thay
+0.219	0.873	0.572	deu la Tiet Xuat Ki. Can oir cung chic ma lugn cit hung. Thong
+0.219	0.850	0.569	thuong deu chu ve hung, ngogi trir truong hop "Tuong Khiem Ki".
+0.219	0.828	0.572	Neu cung menh Hoa Ki nhap cung thin di, ma cung thien.di tur H6a
+0.219	0.807	0.572	Loc; neu cung phic dirc c6 sao Hoa Lec, H6a Ki ［nam sinh］ toa thi，
+0.219	0.783	0.572	ma cung tai bach phi Hoa Ki nhap cung phic dirc, thay deu la Tiet
+0.219	0.762	0.572	Xuat Ki. Kifm duroc nhitu tien cing khong con, khong phai bi trom
+0.219	0.738	0.572	cuGp, ma la tu tieu xai het. NEu cung phu the phi Hoa Ki nhap cung
+0.219	0.717	0.572	quan l6c, ma cung quan loc khong thay Hoa Loc va Hoa Ki ［nim
+0.219	0.695	0.572	sinh）， thi H6a Ki nay clng Ia Tet Xuse Kl la y tuong: ngudi phoi
+0.219	0.672	0.572	ngiu khong o lai: dai vin din cung phu the, hon nhin se xay ra bien
+0.219	0.650	0.572	c6. NEu cung tai bach phi Hoa Ki nhip cung phic dirc, ma cung
+0.219	0.627	0.572	phic dic khong co Hoa Ki ［nim sinhl, ma lai tu hoa, day la Tiet Xuat
+0.219	0.605	0.572	Ki: neu ta tur Hoa Loc thi vi huing thu ma tieu xai het tien: ty hoa
+0.219	0.582	0.572	Quyin thi sien dfn roi di. gip nhitu thi phi, rdc rSi ma khong con; tu
+0.219	0.562	0.420	Hoa Ki thi bi Jira, holc bi t6n thmt do dau tur bat loi.
+0.275	0.518	0.357	5.4.3. Twong Khifm Kj （Khifm Trai Kj）
+0.275	0.472	0.517	Tue truing hop cung phu the co sao H6a Ki toa thi mi con
+0.219	0.452	0.572	tu Hon Ki, neu cung phu the roi vao chc cung Ti Kh6 "Thin, Tuit.
+0.219	0.428	0.572	Sinu, Mii™， la "Tuong Khitim Ki"， hay con goi lh “Khkm Trhi Ki"，co
+0.219	0.407	0.572	nghia la "mdc no nhau"， tuy vg chong khong hba hgp, nhumng khong
+0.216	0.383	0.175	nhat dinh se phin li.
+0.279	0.340	0.323	5.4.4. Thugn Thiy Ki （Lurw Thuy Ki）
+0.275	0.297	0.517	"'Thuan thiy" la nuGe chay ra thuSn theo tu nhien. Neu cung
+0.219	0.275	0.572	A phi H6a Ki din cung B, ma cung B khong phai la doi cung cia
+0.219	0.253	0.569	cung A, thi H6a Ki niy goi la ~Thuan Thiy Ki" hay "Luu thiy Ki"，
+0.219	0.230	0.572	Cung A gi6ng nhu mot dong nuse chay vie cung B. Neu cung A la
+0.219	0.208	0.569	cung tai bach, mh cung B Ia cung n6 boc, tic cung tai bach phi H6s
+0.223	0.187	0.569	Ki nhap cung no boc, la tien tai chay vio tdi ban be, nhu song Ion
+0.219	0.163	0.572	chay ra bien Dong/ mot di khong tro lai. Vidu nhur cung tit ach phi
+0.219	0.142	0.572	Hoa Ki nhap cung no boc, bat luan cung no bic c Hoa Ki ［nam sinh］
+0.219	0.088	0.030	306
+0.494	0.095	0.297	TRUNG CHAU TU VI DAU SO- TOTHOA PHAI

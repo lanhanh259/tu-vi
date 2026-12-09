@@ -1,0 +1,35 @@
+0.212	0.920	0.420	quan l6c, lay tuong: sur nghiep binh an, thuan loi.
+0.271	0.897	0.420	（3） Cung phu the phi Hoa Khoa nhap cung menh：
+0.271	0.875	0.520	La y tuong: tinh cim vg chong tot dep, doi xir vGi nhau hoa
+0.212	0.852	0.416	hop, vo chong fiu co duyen voi nguoi khic gioi.
+0.275	0.830	0.428	（4） Cung tai bach phi Hoa Khoa nhap cung phu the-
+0.271	0.810	0.513	La y tuong: tien bac binh on, ngubi phoi ngiu la quy nhan
+0.212	0.785	0.580	cich cuc thich hop di lam huong lurong, lam an binh on, phian Iom
+0.212	0.763	0.580	deu khong tham von （voi diteu kien tuyth "phu quan" khong dugs
+0.212	0.742	0.071	tur hon）.
+0.271	0.695	0.517	Loai phi cung hba tuong nay phal chie thanh hai goc do khic
+0.216	0.677	0.532	nhau de lugn gisi, hon naaa, co tur hoa thi se co bien hon thay dai.
+0.268	0.652	0.398	• Liy cung mfnl va cung phu the da luin giai：
+0.271	0.630	0.520	Cung menh phi H6a Khoa nhap cung phu the, cung phu the
+0.212	0.608	0.580	cang phi Hoa Khoa nhap cung menh, la y tuong: tinh duyen cia
+0.216	0.585	0.576	menh tgo vi ngvol phdi ngau tuy khh dep. nhumg cung phu the tu
+0.212	0.563	0.580	Hoa Quyitn va tu Hon Ki nen chi ve ch tinh cia nguoi phoi ngiu
+0.212	0.542	0.580	kha manh, tinh tinh hap tp, nong ndy. uo ganh duo, khong chiu
+0.212	0.518	0.580	thua ai, con de tro mit, co li thi noi khong ro, lgi noi giin Ien ma giy
+0.212	0.495	0.580	80. Tu Hoa Quyin va tur H6a Ki se mang dein cung quan Joc rol quay
+0.212	0.472	0.580	Iai xung cung phu the, Ia g tugng: se anh huong den tinh cam vh
+0.212	0.450	0.234	cich doi dhi gida ve chong
+0.271	0.428	0.413	- Lhy cung tai bach vi cung phu the de luin gidi：
+0.216	0.407	0.576	Cung phu the la cung vi thien di cia cung quan loc, la y tuong: su
+0.212	0.385	0.580	nghifp mo rong o ben ngohi. Cung tai bgch phi H6a Khoa nhip cung
+0.212	0.362	0.580	phu the, la g tugng: sur nghiep d ben ngodi hay cong vifc kitim tien
+0.212	0.338	0.580	binh on. Nhumg cung phu the tur Hoa Quyien va tur Hoa Ki la hay nai
+0.212	0.317	0.580	giin Ien mi gay go: tu Hoa Quyin va tur Hoa Ki se mang den cung
+0.212	0.295	0.580	quan loc, ve cong vigc thuong chi uong phi stc lurc, lam nhieu ma
+0.212	0.272	0.580	huong it, de gip song gi6, vit vi ma thu hoach khong duoc bao
+0.212	0.250	0.052	nhieu
+0.268	0.213	0.156	（2） Vidu thgct
+0.275	0.192	0.513	Gis thiet cung phic dirc co H6a Ki ［nim sinh］ toa thi, lei phi
+0.216	0.170	0.546	Hoa Ki nhap cung tai bach, phi H6a Ki nay co anh huong the nao？
+0.271	0.148	0.520	Thuc ra vin de niy thupc ve quan nifm cin ban cia phi tinh
+0.491	0.095	0.301	TRLNG CHAL TETVI DAU SO-TI HOA PHAI

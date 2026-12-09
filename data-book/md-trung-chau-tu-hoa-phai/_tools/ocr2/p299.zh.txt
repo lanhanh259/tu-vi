@@ -1,0 +1,36 @@
+0.308	0.918	0.387	nhau dir doi ma cai va nhau cing nghitm trong, nam nir vai chinh
+0.305	0.896	0.390	deu la nguoi rat chu quan va co khi the manh, nhip dieu cia cuf
+0.308	0.874	0.387	siing rit tat bat, giira vo chong it co nghi ngoi giai tri, cho nin tinh
+0.305	0.852	0.390	cinh cua moi quan he vo ching nay gi6ng nhur den ngi tu din ving
+0.305	0.832	0.287	sap chuyin qua den do, khing khi rat khin tnong！
+0.346	0.788	0.169	Cung phic dic co Hoa Khoa：
+0.346	0.764	0.351	Co thE sling vGi nhau dihn bec diu, giia vo chong voi nhau
+0.308	0.744	0.387	rat it khi xuic pham nhau nghitm trong, du co cai va, tranh chip, sau
+0.308	0.724	0.390	16 cing giao luu voi nhau mh Lam Lanh nhu ci, hudng h6 nam na
+0.305	0.700	0.295	vai chinh deu la nguoi kh& xem trong vin de si din
+0.346	0.680	0.349	Thai d6 xir su cia minh tao thien vE B tinh hom la cam tinh
+0.308	0.655	0.387	chuyin chi vho sur nghitp hole su vife dang nghitn ciru, cho nen
+0.305	0.635	0.390	thuing co kithn giai khach quan mi khong aot ngit. do do co the lam
+0.308	0.611	0.387	cho hon nhin hoa hop, it thily dit nhin xung kich. Di ghp cinh kho
+0.305	0.591	0.390	khin cang c6 the dua vio tri tuf cia minh va tro luc cia bie trubng
+0.305	0.569	0.390	boi md hoa hung thinh cit, di hai ngubi khong duoc chic phic
+0.305	0.547	0.379	nhung chi cfin hon nhan xic LAp thi co the thiy hoa hop hanh phdct
+0.346	0.502	0.156	Cung phac duc co Hoa KF：
+0.346	0.480	0.349	Vin hin nhin khong duoc li tuine, di cf cning cing chi siing
+0.305	0.460	0.390	trong thit boi, thseiu sinh co dE xoay chuytn cuc difn, hodin canh aia
+0.305	0.436	0.390	nam na vai chinh trong cufe hon nhin nly c thf hinh dung ia “lay
+0.305	0.414	0.390	kh6 lam vui”. Menh tao khing phai lh nguii cofl mo, m EQ cia d5i
+0.305	0.394	0.390	tuong hon phbi cing kiving cao, cufc hin nhin nay thuing bi bau
+0.305	0.370	0.390	khing khi u am bao phi, cofc sing vo chong rat mong doi anh duong
+0.305	0.350	0.267	quang chieu rpi de hing Khot va them sirc sing！
+0.346	0.328	0.349	Thuong thiy la ngabi hay lo ling au sfu, de xung dong, di
+0.308	0.308	0.385	be ngoai tring co ve binh tinh, nhumg trong tim thuing bi ap lurc，
+0.305	0.286	0.387	ngay ch co thinh tyu vE hoc viin va su nghitp, nhung lai kho an
+0.305	0.266	0.387	huimg thiinh qua ma minh da kha si phtih difu. Tuy rat kh6 cin ai
+0.305	0.246	0.387	vio day dE dinh lh ngubi t5t hay ngubi xiilu, nhumng ho ding xic la
+0.305	0.221	0.390	nguoi thinh thuc. Do menh tao co tinlh tieu cuc, bi quan, cho nin
+0.305	0.200	0.387	thuing la ket hon mupn hojc kh6 thinh thin, cing co the vi ho thieu
+0.308	0.178	0.385	sing tao g vi tinh cim trong cufc sting hon nhin, lam cho the gioi
+0.305	0.157	0.364	cia hai ngubi tro nen v vi, hose lam ting tham biein s6 tieu cuc.
+0.305	0.113	0.077	THIEN CO LIAN
+0.667	0.106	0.021	299

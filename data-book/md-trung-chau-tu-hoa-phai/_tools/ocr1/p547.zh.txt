@@ -1,0 +1,38 @@
+0.212	0.917	0.576	co mot phen tao tac, cang se tat bit, miet mai boi dip cho bin than，
+0.212	0.897	0.580	nhung rat de bi nhing kich thich, da kich, xung kich d ben ngoai giy
+0.212	0.873	0.320	anh huing mi sinh ra mat long tu tin.
+0.271	0.850	0.520	（2） Luc cung quan loc tuwr Hoa Ki thi cin phai truy tim xem
+0.212	0.830	0.580	can cung quan Ioc phi Hoa Loc nhip cung nio. Neu Hoa Loc phi
+0.212	0.808	0.580	nhip “ngi cung"， vay tu Hoa Ki la vi ban than ma na lue cho ra, lai
+0.212	0.783	0.580	co the duroc bio dap hop Ii. NEu Hoa Loc phi nhap "tha cung".nhu
+0.208	0.762	0.584	vay se sinh ra luc xung kich giy ton hgi cho ban than, cing la khori
+0.212	0.740	0.580	dau cia mot nhin thic ve cuge khing hoing nghiem trong, ngoai
+0.212	0.717	0.576	tror hieu suat khong ruc ro, con kho co phong do cua mot dui tuong.
+0.212	0.695	0.580	Cho nen nguoi co mezh cich can cung quan I0c phi Hoa Loc nhap
+0.212	0.675	0.580	"tha cung" Lol tur Hoa Ki thi khong nen tur sang I6p co nghitp hokc
+0.212	0.653	0.126	tu kinh doanh
+0.271	0.630	0.520	（3） Y tuong cia cung quan I0c tu Hoa Ki cang tuong tu nhur
+0.212	0.608	0.580	tinh trang co Hda Ki Inhm sinhl, deu tao thanh hien tuong ket hon
+0.212	0.585	0.580	muon. Do tu Hoa Ki oe xung chifu doi cung, nen tinh cim vg ching
+0.212	0.563	0.580	khong hoa hop. vi y thie thuc hien chic trich va cach hanh sur se
+0.208	0.542	0.584	aruc tep anh huong dih nguol phoi ngsu. Trvong hop cung quan
+0.212	0.518	0.580	Ioc co Hon Ki Inhm sinh）， Ia mang luc tic dong cia Hoa Ki tu tap o
+0.208	0.496	0.584	cung quan Ioc, se khong can thitp vho chuytn cia nguoi phoi nghu.
+0.212	0.477	0.580	nhung vin khitin cho mguo phoi nghu lo ling ve tinh cam trong
+0.212	0.452	0.580	tuong Ial cia hal ngudl; cung quan Ioc co Hoa Ki ［nim sinhl tuy la
+0.212	0.432	0.580	kitu tieu cuc, khong phai la "hau y"， nhung van khitn ngubi phoi
+0.212	0.410	0.580	ngliu cam thity bi ap luc: con tu Hon Ki li thuoc luc pha hoai tich cuc
+0.212	0.385	0.580	hoic truc tifjp doi voi hin nhin. May mi, luc tac dfng cia ty Hoa Ki
+0.212	0.363	0.580	khong c6 tinh Jau dai, cho nen doi tuong thanh than cia nguoi cung
+0.212	0.342	0.580	guan Joc tu Hoa Ki phai la lua chon tot nhatl， "ngubi by" phai co khi
+0.212	0.318	0.580	do roing rai va hieu dugc nhing bifu hien khong hop lildc menh tao
+0.212	0.297	0.115	“phat benh"！
+0.268	0.273	0.524	（4） Hien tuong cia tu Hoa Ki la co li tuing va quan niem tu
+0.212	0.252	0.580	cinu minh, nhung thai qus thi cing gibng nhu bat cap. Ve li lusn la
+0.212	0.228	0.580	tieu hao tinh thin va thei gian de bu dap cho bat tic, khuyet diem
+0.212	0.207	0.580	hosc sta chira chuyen dang tiee da xay ra. Cing vi hifu suat khong
+0.212	0.183	0.580	nhur g. hoic khong cich nao tim dugc phuong cach thich hop, khien
+0.212	0.162	0.580	tinh thian cia menh to bi tran tro, tham chi la lo ling, dau kh6. Do
+0.212	0.140	0.584	phin ing khong thoa dang. vi "thai qua thicang gi6ng nhu bat cip".
+0.212	0.092	0.030	548
+0.491	0.098	0.297	TRING CHAIITE MIDAUSO-TI HOA PHAI

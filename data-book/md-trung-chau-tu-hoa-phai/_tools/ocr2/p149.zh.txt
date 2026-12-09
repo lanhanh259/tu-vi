@@ -1,0 +1,36 @@
+0.356	0.919	0.341	（3） Nha hon nhan ma dja vi xh hoi dugc nang cao, sau khi
+0.310	0.897	0.290	hon nhan chinh lip se mau ching thay ing nghitm.
+0.351	0.855	0.344	Cung phu the la "tha cung, cho nen khi lujn giai ham nghia
+0.310	0.833	0.385	cia chc sao d cung phu thie, cin phii lhy cke sao d cung menh lam co
+0.310	0.811	0.385	st dE so stnh va quy chitiu Liy Thii Am Htos Quyin & cung phu the
+0.310	0.790	0.385	lam vidu， （sau khi so slnh）， ngubi phsi ngiu co quyin uy hon menh
+0.310	0.769	0.382	tao, mh quyin uy nay ung nghitm trong cufe soing lh co 15 chatl
+0.310	0.747	0.385	chuyin nghitp, cing o6 thEo roi lim vikc ho lh ngubi thude cip che
+0.310	0.727	0.387	quin. Thai Am Hoa Quyin niy rhu hoa, gilu cim tinh va tich vE
+0.310	0.705	0.385	hon menh tao, di nhur viy. o dly khing phii lh -doi xir dju dang™
+0.310	0.684	0.385	voi minh tao, mh lh mong muSn duoe tn trong: thim chi gioa hail
+0.310	0.662	0.385	nguoi, vE tu tuing vi quan nifm co su chinh Ich, homn nda, con chd
+0.310	0.640	0.262	tm vE su nghitp vh khd bin rin vol cing vifc
+0.351	0.618	0.344	Nhing Iufn thust nby, nfu ding n gbe do cia menh tao li
+0.310	0.598	0.385	kha thoa ding nhumng khong nhit dinh la "ding' ， boi vi quan difm
+0.310	0.576	0.385	nay hodn toin dimg o Iip trubng cia minh to df luin gial, cing
+0.310	0.554	0.385	khong co nghia Lh phi hop holn todn voi minh vin va ch tinh thar
+0.310	0.532	0.385	sv cia ngubi phoi ngau cia ho. Ldc mfnh tgo mang chi non "Hoa
+0.313	0.513	0.380	Quytn" chup len asu ngubi phoi nghu, g tuog cin Thii Am tu H6a
+0.310	0.490	0.382	Ki lh "se rit kho dE tuln theo" va ding phuong thde "uy fn chuyEr
+0.310	0.466	0.385	dE khding Iinh". Diy la qus trinh giso chitin cia Thai Am Hba Quyin
+0.310	0.444	0.356	Ki nfu doi thanh Vi Khdic H6a Quyen Ki, thi se lhp tic tro mit.
+0.349	0.423	0.346	Lic Thai Am Hoa Quytn Lai ty H6a Ki cs thE doin cufe hoe
+0.310	0.399	0.385	nhin nay se li di: nhung nfu cung phu the co sao Hba Quyin iai tur
+0.310	0.377	0.387	Hoa QuyEn, thi phai cln oir phoi hop voi ckc sao d cung vi khi s6 cua
+0.310	0.355	0.313	cung phu the （tikc cfic sao o cung phiic dik） dEluin giui.
+0.349	0.311	0.346	Lic cung phu the c sao H6a Khoa （nim sinhl, mi can cung
+0.310	0.290	0.385	phu the Igi khitin cho sao nay tu H6a Kihoa, thi khing phai la chuyen
+0.310	0.268	0.382	dia. Ngubi phoi ngiu se mang toin bo vinh dur ma menh tzo "an tir
+0.310	0.246	0.387	nhur danh vi. him tude, chdrc vu ra "Lim tieu hao cho din hal"， ma
+0.310	0.226	0.387	khong bitt trin tite, boi vi H6a Khoa Lai ty H6a Khoa thi se bi triet
+0.310	0.204	0.028	tieu.
+0.351	0.180	0.344	Ntu ching ta khing biet hifn tuyng "triet tieu" la nhu the
+0.310	0.160	0.385	ndo thi lam sao luin gisi cho ding voil thuc tE. Gia thiet chi tim hifu
+0.310	0.116	0.079	THIEN CO LIISN
+0.669	0.109	0.023	19

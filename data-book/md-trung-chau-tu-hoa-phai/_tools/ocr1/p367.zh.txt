@@ -1,0 +1,32 @@
+0.275	0.920	0.513	Con chi ra ngoai cat loi. gap nhieu quy nhan, co thanh danh.
+0.212	0.898	0.576	Menh tao ra ngoai cang gap nhieu quy nhan, hifm khi gip tai ich，
+0.212	0.875	0.576	gop tai sch thi dupc cinu; nhin vien cia menh to phin Jon deu gitp
+0.212	0.852	0.576	menh tao; hop tic Jam an o ben ngoai rait co titing tam; menh tgo rat
+0.212	0.832	0.454	co duyen vGi nguii khic gidi, co dio hoa d ben ngoai.
+0.271	0.787	0.390	Cung tir nir phi H6a Khoa nhip cung no bic
+0.271	0.765	0.517	Con cai giao du hien hoa voi ban be, ban be khong nhieu.
+0.212	0.743	0.576	nhumng co tro luc, phian nhieu deu la ngudi le do. Menh tao soing voi
+0.212	0.718	0.576	nguroi phoil ngiu chi trong biu khong khi tao nha dhm Sm: hai
+0.208	0.697	0.580	nguii deu co duyin vti ngubi khhc gioi; c6 the hop thc, nhio ban be
+0.208	0.675	0.539	tro luc ma kitim duge tien, ma khong cin ton titen giao tE thi tac.
+0.279	0.628	0.394	Cung tir na phi H6a Khoa nhip cung quan loc：
+0.279	0.610	0.502	Con chi ura yen tinh, vin nhi, hifu hoc, cd tal, thanh tich （
+0.212	0.585	0.576	Inong rit tdit: Iom Ien de co teng tm, chuyen tam lam vifc, xir su
+0.216	0.565	0.569	hoa hop voi ban hoc, dong sw. dong nghitp: di duoe chp tren trong
+0.216	0.542	0.569	dung. co the lim vife trong Iinh vuc vir hba, gito duc, hobc nghi
+0.212	0.518	0.576	nghiep co tinh phuc vu. Minh tao c6 the'zp tac Jam in, kinh doanl
+0.212	0.497	0.576	thuin lei. nhumg khong Lm Jom; sau ket on o ben ngoli vin rit co
+0.212	0.475	0.576	duyen vdi ngubi khdc giot；： 1i dho hon o ben ngoli, khong mang ve
+0.275	0.407	0.416	Cung tir na phi Hoa Khoa nhap cung dien trach：
+0.271	0.385	0.517	Mon phong gin gido t6t dep, con cai hien hoa, le do, co the lo
+0.216	0.362	0.569	cho gin dinh, cude sfing gia dinh vui ve. Minh tao d ben ngoai luon
+0.216	0.342	0.569	nghi ve gia dinh, ddi xir rot voi ngubi phoi ngiu; rit co duyin vail
+0.212	0.318	0.576	ngubi khac gioi, hop tac lam an kinh doanh kha binh on, di co thanh
+0.212	0.297	0.576	danh; neu gip kh6 khan trac tro, co thE ing ph6 hop cach, hojc duos
+0.212	0.273	0.379	gia dinh gidp sirc chong do. giai trir nguy co.
+0.279	0.228	0.401	Cung tir nir phi Hoa Khoa nhip cung phic dirc：
+0.279	0.208	0.506	Con cai co tam tinh coi md, tur duy on dinh, co cong phu tu
+0.212	0.185	0.576	duong ve vin nghe, co thi hieu thanh nha, gioi quan li tai chinh, l5p
+0.216	0.163	0.572	KE hoach, lim in kh6 co chuyin thua 16 1on, gibi tich liy. Nguoi phoi
+0.216	0.142	0.572	ngiu gioi quan li gia dinh. Menh tao co the hop tac de tao dug su
+0.491	0.097	0.297	TRING CHAt Ti v DAU SO -TE nOA PILn

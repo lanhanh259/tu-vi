@@ -1,0 +1,26 @@
+0.216	0.920	0.576	van phi Fiba Ki nhap cung dfin trach cia nguyin cuc va xung cung
+0.216	0.897	0.572	menh cia dai van; ve nguyen tac, tuyen "tir dien" chinh la tuyen
+0.216	0.875	0.454	bien dong, Nbi cach khic, han nay co tuong "doi nha".
+0.279	0.852	0.513	Luu nien nam 2008, Thien Bing ding cung voi Thai Am H6a
+0.219	0.830	0.572	Ki con tu Hoa Quyen, la cung thien di cia nguyen cuc, cing Ia cung
+0.216	0.807	0.576	tir nix cua dai van chu ve dau tu. Hoa Ki ［nam sinhj xung cung
+0.219	0.787	0.572	menh, turong nay da khong tot, ma Thai Am Hoa Ki con tu Hoa
+0.219	0.763	0.572	Quyin; Quyin Ki chi ve bitn dong, dot blen, canh ng6 gip phis
+0.219	0.742	0.572	khong doi pho duge, mi cung han Iuru nien nay con Ia cung tir ni
+0.216	0.718	0.576	cia dai vin, la y tuong: lim vifc gi cing phai vit va ma khong thu
+0.216	0.685	0.576	honeh dcn aw KAth Than Lang Hon LAc d cumge tit arth cia
+0.216	0.653	0.576	nguyin cuc （tic la cung phu the cia dai van, cang la cung phu miu
+0.223	0.630	0.558	：Ga lunu nien）， ta g huromg: luc moi dfhu tur thi c loi. Thien Co H6a K
+0.223	0.610	0.558	ihap cung phu the cia nguyen cuc （tic la cung phu miu cia do
+0.219	0.522	0.569	H6a Loe, la LAe xult, Thien Co Hoa Ki xung phs Hoa LOc （nam sinh）.
+0.219	0.498	0.242	nen dihu tur se tGin tal, hao tai.
+0.271	0.477	0.513	Luu nien'nam 2009, Va Khic t Hoa LAc diong cung vGr
+0.219	0.455	0.569	Tham Lang tv Hoa Quytn, can Ki khien Hon Ki nhap Viin Khic d
+0.219	0.432	0.565	cung dien trach cia nguyin cuc: cing viy, nhip tuytin "tir dien" tin
+0.219	0.412	0.569	la tuyen bitn dong, do do, vho nim 2009 sau khi mua nha, menh too
+0.216	0.390	0.104	ai doi nha.
+0.216	0.347	0.349	11.6. NO MENH SINH NAM MAU DAN
+0.216	0.325	0.130	Xem benh tst
+0.283	0.280	0.494	vtr menh, sinh gid Thin, ngay 29, thang 9, nam Mau Dir
+0.227	0.258	0.550	bo dai vin thir 2 lic 19 tudi va 23 tuoi mfe benh gi? Vao dai var
+0.212	0.238	0.472	thd 3 16c 27 tudi mac benh nang la tai sao？ （Xem hinh 66）

@@ -1,0 +1,36 @@
+0.131	0.930	0.725	Kinh Duomg durong nhien la chinh ta ed ranh gihi ni rhngwTwe
+0.133	0.907	0.726	Khsi, Thien Viet. Ta Pho, Hth BAt, Van Xirme Vin Khu Bi
+0.131	0.884	0.726	thi sue nghtep co the thanh nru: va nhat la co Fte Tinh. Le Te
+0.131	0.858	0.727	Bei vi e Hda Tinh, Linh Tinh se lam yeu di th •hifu mute
+0.131	0.833	0.251	hoa" cua Tham Lang.
+0.213	0.814	0.646	"Thai Dumg, Thai Am gisp menh' con co hai trh hioh bhke
+0.133	0.783	0.101	nhu sau：
+0.216	0.759	0.643	Met la, Thien Thi thi menh & cung Sinu, Thai Drong o .im
+0.133	0.738	0.470	T, Thai Am & cung Dan. （Xem hinh 170）
+0.218	0.711	0.643	Hail la, Thien Phi thi menh cung Miul, Thai Dwmngo.iay
+0.133	0.688	0.509	Ngo. Thai Am dcung Than.（Xem hinh 171）
+0.218	0.663	0.643	Thien Phd la chi tinh cia Nam Daiu tinh he, md con l btl
+0.133	0.639	0.725	dfic ngan hang trung urong. thong thurong, durong nhien phar co we
+0.129	0.613	0.731	chat tot dep. Nhumg Thien Phd o hai cung Sinu hokc cung Ma lks
+0.133	0.590	0.727	mot dac ditm, d6 la chi durpc dfc tpa cung menh, con cung thed
+0.131	0.566	0.729	At se gap Liem Trinh, That Sat; vi vay tinh chat cia Thien Phe t
+0.133	0.541	0.283	menh cd thay d8i nhifu.
+0.215	0.517	0.648	Lic Thien Phi thi menh d cung Sins rat ura nguion sh
+0.133	0.491	0.727	Binh, bori vi cd Lac TSn d cung Ti hoi hop, Lam menh thir irdh taa
+0.133	0.467	0.725	vE sur nghitp. Ngudi sinh nam GiAp, Dinh, KL, Canh, Quy, te c Ke
+0.133	0.443	0.700	Durong hok Ea La gay roi ram dro Thien Phi, chnura chkc dacat k
+0.213	0.416	0.645	Lic Thien Phi thi menh & cung Mii, rat va nguori athi
+0.133	0.392	0.723	Nham, boi vi co Lic Tan b cung Hoi hbi hop. Nguti sirh nimn C
+0.133	0.370	0.725	Dinh, Ki, Canh, Quy, cing co Kinh Durong hoke Ba La gby id
+0.131	0.347	0.182	cho Thien Phd.
+0.223	0.320	0.635	Dic dim cia Thien Phi doc toa cung menh vin co se
+0.129	0.294	0.730	cach bao thd, con co tha ndi la ngurdi keo kift, blin xin: rhong Lee
+0.131	0.272	0.728	Trinh, That Sat & ddi cung lai co tinh thich mao hiem, m dee
+0.129	0.246	0.728	Mhieu thd vut so thicth; vi vay xung dot voh tinh cthat Then Fele
+0.131	0.222	0.181	tpa cung menh.
+0.215	0.198	0.642	Ldc nay nelu co Lic Tah tro gidip, lam merh then eee
+0.131	0.177	0.725	Heh" cia Thien Phd, ne du de dng phed vtri rinh hieu hao chu Lt
+0.129	0.150	0.726	Trurh, That SAt. Neuree lai, netd kirang phat h Le Tan, m Be
+0.129	0.129	0.727	Durong va DA La hoi hop, Thin Phu phki dmog phed wdi dte ab
+0.127	0.104	0.729	C2e Ltmo Thinh, Thalt SatL st kheth Thaen Phe deus bong i ee
+0.127	0.078	0.731	bdo thu va keo kiet, bin xin cua ro. Liic nay st vi tnehla

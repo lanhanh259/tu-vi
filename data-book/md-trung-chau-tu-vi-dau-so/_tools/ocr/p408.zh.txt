@@ -1,0 +1,40 @@
+0.141	0.927	0.694	Trong boti chinh si boi htn dan.ching a cin phiai ihaen lothn tne
+0.144	0.895	0.101	phi hop.
+0.222	0.886	0.612	Van Xuong va Van Khic cing o cung menh,nguonney a
+0.144	0.863	0.688	nhien phong luru nho nha, co phong cach dic biet, hum nira con ba
+0.145	0.839	0.481	minh tuan td. Day la nhimg uru diem cia ho.
+0.224	0.818	0.612	Nhung hai sao Van Xuong va Van Khic rot cudc vam kihde
+0.145	0.795	0.693	phai la chinh dieu, aurc yeu ot, trong thoi dal xura ly thi clr lame t
+0.144	0.773	0.694	canh tranh Ibn nhat thi con co the （mg pho,con tromg xi ho Pm
+0.145	0.751	0.690	nay. ngoai trir thi cir con co nhifu chuyen tranh guyen doot ln b
+0.144	0.729	0.696	cho nen can phai co chinh dieu hinu Iuc khac phu tru, mon cs s
+0.143	0.701	0.242	thich imng vdi thoi dai.
+0.222	0.685	0.619	Ca nhan khong xem trong ni menh, cha nen cich Gkene
+0.144	0.660	0.698	khong lien quan din nir menh. Ni menh nau BAp hai sao Van Xoa
+0.146	0.639	0.694	va Van Khuc cung toa thi, sau kit hon de co trd ngai vE tinhce
+0.146	0.615	0.698	Neu gap "Thien Phi, Vi Khic" cing chieu cung menh, thi cang e
+0.144	0.591	0.702	bi dan ong da co gia dinh theo duol, galy dau khd, bdi roi khd x ri
+0.143	0.569	0.701	rinh cam.Vi vay "Van que Van hoa" trong bai canh xa hbi ngay sh
+0.144	0.545	0.281	chang tol ait thbi ca dai.
+0.308	0.502	0.018	TI
+0.478	0.503	0.039	NGO
+0.676	0.503	0.033	MU！
+0.522	0.490	0.140	ONgeo seh Bo MAlo）
+0.522	0.477	0.068	Vie Khls
+0.521	0.464	0.079	Vin Xiums
+0.285	0.444	0.046	THIN
+0.339	0.440	0.183	Vanque ven hos cach
+0.339	0.424	0.191	sha we nho nh tunt
+0.287	0.387	0.041	MAO
+0.285	0.328	0.045	DAN
+0.480	0.326	0.049	sn|
+0.339	0.313	0.121	Nigec wsh pe Dtu
+0.333	0.289	0.076	Vin Xumg
+0.489	0.259	0.070	H.75
+0.216	0.220	0.283	-Thit Sat trieu dlu cich
+0.217	0.195	0.639	"That Sat trieu diu cach" hirc Ia That Sat thi menh o 0el
+0.141	0.170	0.715	Dan, di cung la "Tir Vi, Thien Phir dong do; hofke Thit Sk te
+0.139	0.146	0.717	menh b cung Than, dti cung la "Tir Vi, Thien Phi" dtng do 0e
+0.139	0.122	0.716	hinh 76）. Cing co nguti goi truong hop trubc la "Thht Set e
+0.139	0.083	0.246	KHAM THIEN GIM BI CAP
+0.823	0.072	0.033	•

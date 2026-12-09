@@ -1,0 +1,37 @@
+0.136	0.935	0.721	lại với bạn bẻ và người dưới quyền; nhưng nếu gặp Đại Hao, ắt vì
+0.135	0.913	0.721	hạn bé hoặc người dưới quyền mà phả tài; gặp Địa Không, Địa Kiếp,
+0.133	0.891	0.721	thi chủ về bị bạn bẻ hoặc người dưới quyền phản bội vào những lúc
+0.133	0.868	0.719	quan trọng. Vũ Khúc và Phá Quân cùng ở cung giao hữu, mà Vũ
+0.136	0.848	0.719	Khúc Hóa Kị, lại gặp thêm các sao sát, hình, Âm Sát, chủ về bị bán
+0.133	0.825	0.285	đứng, dẫn đến phạm pháp.
+0.207	0.782	0.167	(5) Thiên Đồng
+0.207	0.757	0.647	Thiên Đông thủ cung giao hữu, chủ về giao du rộng mà
+0.133	0.735	0.721	không câu nệ người ở tầng lớp nào. Nếu gặp đủ Tà Phụ, Hữu Bật,
+0.133	0.712	0.721	Văn Xương. Văn Khúc, Thiên Khôi, Thiên Việt, càng chủ về giao du
+0.133	0.691	0.723	khắp ngũ hồ tử hải. Về phương diện người dưới quyền, cũng chủ về
+0.131	0.670	0.228	nhiều mà còn đắc lực.
+0.205	0.646	0.651	Nếu Thiên Đồng lạc hãm, thi trong số bạn bè hoặc người dưới
+0.131	0.624	0.725	quyền có nhiều người muốn hãm hại mệnh tạo, bạn bè hữu ích hoặc
+0.131	0.600	0.347	có thể trợ giúp mệnh tạo lại rất ít.
+0.205	0.579	0.647	Thiên Đồng ưa hội chiếu với Thái Âm hoặc Thiên Lương, chủ
+0.133	0.555	0.723	về có bạn bè hữu ích, bạn bè tốt, người dưới quyền có thể trợ lực,
+0.133	0.534	0.296	hoặc cương nghị thẳng thắn.
+0.205	0.511	0.649	Thiên Đồng không ưa hội chiếu với Cự Môn, chủ về dễ bị bạn
+0.131	0.488	0.376	bè hoặc người dưới quyền hiểu lầm.
+0.205	0.465	0.649	Thiên Đồng lạc hãm lại gặp Kinh Dương, Đà La, chủ vê bị
+0.131	0.443	0.723	bạn bè làm liên lụy, hoặc người dưới quyền hãm hại; nhập miếu thì
+0.131	0.420	0.628	chi chủ về bất hòa, hoặc người dưới quyền không có trợ lực.
+0.205	0.398	0.651	Thiên Đồng lạc hãm mà gặp Hòa Tinh, Linh Tinh, chủ về bị
+0.131	0.375	0.723	bạn bè giận, hoặc va chạm, xung đột với người dưới quyền; nhập
+0.131	0.353	0.279	miếu thì mức độ giảm nhẹ.
+0.205	0.331	0.649	Thiên Đồng lạc hãm, tương hội với Địa Không, Địa Kiếp, chủ
+0.131	0.308	0.723	về vì bạn bè hoặc người dưới quyền mà phá tài; gặp thêm Kinh
+0.133	0.286	0.721	Dương, Đà La, Thiên Hình, Âm Sát, thì bị làm liên lụy nên dính dáng
+0.131	0.264	0.407	đến pháp luật, gây nên phá tán hao tài.
+0.205	0.241	0.649	"Thiên Đồng, Thái Âm" đồng độ, trong các tình hình thông
+0.131	0.219	0.723	thường đều chủ về có bạn bè hữu ích, hoặc người dưới quyền có
+0.133	0.195	0.723	nhiều trợ lực. Nhưng nếu gặp đủ tứ sát tinh, còn gặp thêm Thiên Hư,
+0.135	0.174	0.721	Âm Sát, thì vì bạn bè mà bị hại, hoặc người dưới quyền có âm mưu,
+0.133	0.153	0.246	nên cần thận đề phòng.
+0.133	0.107	0.037	336
+0.468	0.107	0.387	TRUNG CHÂU TỬ VI ĐÂU SỐ - TAM HỢP PHẢI

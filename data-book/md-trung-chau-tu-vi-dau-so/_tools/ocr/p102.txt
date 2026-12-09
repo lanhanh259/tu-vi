@@ -1,0 +1,36 @@
+0.234	0.938	0.123	Nguyễn vấn
+0.236	0.921	0.207	*4+784147.
+0.234	0.901	0.316	Thất Sát như Từ Lộ bạo hỗ bằng hà
+0.234	0.877	0.117	Dịch nghĩa:
+0.232	0.860	0.609	Thất Sát như Từ Lộ "tay không mà đánh hỗ, không thuyền
+0.162	0.834	0.136	mà qua sống"
+0.232	0.812	0.092	Chú giải:
+0.230	0.795	0.611	"Tay không má đánh hỗ, không thuyền mà qua sông" là
+0.158	0.774	0.683	không giản mà uy, chủ yếu là nói nhãn thần và cử chi của người có
+0.158	0.756	0.682	Thật Sát thủ mệnh. Từ Lộ là học trò của Khống Tứ, tinh thấn và
+0.156	0.729	0.343	phong thái của óng rất uy nghiêm.
+0.228	0.686	0.134	Nguyên văn:
+0.230	0.667	0.209	**4******.
+0.228	0.646	0.361	Hoa Linh tự Dự Nhượng thờn thán vi á
+0.226	0.623	0.121	Dịch nghĩa:
+0.226	0.603	0.616	Hóa Tỉnh, Linh Tính thì giống như Dự Nhượng nuốt than
+0.154	0.581	0.113	thành cảm.
+0.226	0.560	0.097	Chú giải:
+0.224	0.538	0.618	Dự Nhượng lm muu hành thích Ngô Vương Liêu, bèn hóa
+0.152	0.518	0.692	trang thay đổi điện mạo, nhưng vẫn sợ người ta nhận ra giọng nói
+0.152	0.495	0.690	của mình, nên đã nuớt than nóng khiến tiếng nói thành ấm ứ. Nếu
+0.150	0.472	0.692	cung mệnh hay cung thân mà gập hai sao Hóa Tinh, Linh Tinh thì
+0.150	0.451	0.690	giọng nói ấm ứ khó nghe, và có nhiều lông tóc, thậm chí lòng tóc
+0.148	0.432	0.060	xoắn.
+0.224	0.387	0.131	Nguyên văn:
+0.226	0.366	0.415	64**4***0:****+*8*R.
+0.224	0.343	0.619	Bạo hồ bằng hà kẽ mục đẹi hung ngận; thôn thán vi á hẽ ám ngôn
+0.150	0.323	0.113	thanh trẩm.
+0.224	0.302	0.122	Dịch nghĩa:
+0.224	0.276	0.618	Người can đảm tay không mà đánh hỗ, không thuyến mà qua
+0.150	0.258	0.692	công thì mắt to và có tnh mất hung dã; "nuốt than thánh câm" Là
+0.148	0.237	0.384	người hung dũ ngắm, giọng nói trắm.
+0.222	0.216	0.099	Chú giải:
+0.221	0.192	0.621	Từ Lộ và Dự Nhượng đều không được thiện chung, cho nên
+0.148	0.146	0.037	100
+0.474	0.148	0.365	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM MỢP PHÁI

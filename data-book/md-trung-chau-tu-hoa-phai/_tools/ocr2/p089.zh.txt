@@ -1,0 +1,36 @@
+0.308	0.919	0.249	duoc dinh gis la ngubi thim tram, kh6 hitd
+0.349	0.897	0.346	Trong Ii lujn cia Tu Hba phii co su phin bift "the dung'.
+0.308	0.875	0.387	laiy goe do "the dung" dE phin tich cung vo chinh dieu. Ching ta
+0.308	0.854	0.387	thay cung thien di lam -the,ckc sao d "the' niy cing la "the"， sno o
+0.308	0.832	0.385	trong cic "the' khic nihau se co cing ning riing trong timg "the
+0.308	0.811	0.385	khdc nhau nay. Nhimg cing ning niy li thubc ve pham tri "dung".
+0.308	0.790	0.387	Chc sao 6 cung thitn di cs cing ning riing cia ching d5i voi minh
+0.310	0.766	0.382	vin cho nen khing the muon no lam "dung' cho cung menh. Vi laml
+0.308	0.747	0.385	viy thi chi "dung" cia cung thitn di se tinh the nbo? Day lh cho han
+0.308	0.724	0.200	che cia thuyet "mugn sao an cung
+0.349	0.704	0.346	Cing theo li lufn cia Ti Hba phht, cung minh va cung tit
+0.308	0.680	0.387	ach la "nhat the luing ditn'： cung minh Lh cha ve tinh hien o ben
+0.308	0.658	0.387	ngolil con cung tat ach Ih chi vE tinh Ein o bin trong. Cung tit sch
+0.308	0.640	0.387	con Lh noi su thdimn nhit trong tim hon vi vay nguoi cung minh
+0.308	0.616	0.387	khong co chinh tinh， "tu nga' cia ho se co nhieu co hoi de trim tu/
+0.308	0.594	0.387	phan tinh. Do bifu hifn cia cung mfnh bi anth hubng kifm chf cia
+0.308	0.574	0.385	cung tit Ach （cung vi co tinh Ein）， nen Ndic binh thubng se khong Lam
+0.308	0.556	0.344	cho bin than noi bst, vi vay moi dl bi hifu Lim thinh "im u".
+0.346	0.530	0.346	Trong tinh huding dinh cung thien di mot niea la "ngi cung：
+0.308	0.510	0.385	mot nira la "tha cung'， niu ding lh co the muyn chc sao cia doil
+0.308	0.488	0.385	cung lam “dung'， thi cing chi c6 the mugn dupc ph.in thufc "ngi
+0.308	0.466	0.387	cung"！ Hubng h6 la khong thf muon chc sao cia dsi cung （cung
+0.308	0.443	0.385	thien di） Lam dung cho ban cung （cung mfnh）， vi cung vo chinh diu
+0.308	0.421	0.387	cing co y nghia quan trong cia no, va bin thin chc sao 0 doi cung
+0.308	0.401	0.387	cing co tsc ding 45i voi cung minh （v6 chinh difu）. Ngubi cung
+0.310	0.379	0.385	menh vs chinh difu, lic khing birc thiet thuing thuong ho se khong
+0.308	0.357	0.387	phat bieu cao xa lam gi, nhat lh trubc mjt nguoi la. Chc sao o cung
+0.308	0.335	0.385	thien di co sirc anh hubng rat I6n d5i v6i cung mfnh, do la bifu hifn
+0.310	0.315	0.385	svr "dich aong". img nghitm o menh tgo lh tinh thin theo dusi li
+0.308	0.291	0.387	tubng, chi it so voi nguii cung mfnh c6 chinh tinh, thi ho khong bao
+0.308	0.269	0.228	gii din dsy trach nhifm cho ngubi khic.
+0.349	0.247	0.346	Vay mutin luin gitl g tuong cia cung vo chinh difu, ching ta
+0.310	0.226	0.382	phat can cir yeu 16 nao? D6 la cic sao khsc （phu tinh, hung tinh...
+0.308	0.205	0.385	trong cung minh） va hifn tuong can cung minh phi hoa, chi co viy
+0.310	0.184	0.380	moi luin giai duoc hinh tuong thit su cia bin than menh tao. Nol
+0.310	0.162	0.380	den day, ching ta phbi xemn tie h6a （ndm sinh］ Ih tir h6a tien thitn，

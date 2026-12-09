@@ -1,0 +1,61 @@
+0.211	0.936	0.643	Hóa Khoa rất sợ Địa Không, Địa Kiếp, cổ nhân cho rằng công
+0.136	0.914	0.279	danh hiểm trở, gập ghênh.
+0.211	0.892	0.643	Nếu Văn Xương, Văn Khúc Hóa Khoa mà có Địa Không, Địa
+0.136	0.869	0.719	Kiếp đồng độ, người này tuy có tiếng về văn chương nhưng cũng
+0.136	0.847	0.719	chẳng được gì. Cho nên nói "Học hành tới già vẫn không xong" là
+0.136	0.825	0.047	vậy.
+0.137	0.785	0.074	THIÊN DI
+0.285	0.783	0.107	TI TẠT ÁCH
+0.454	0.783	0.035	NGO
+0.637	0.786	0.097	MÙI TỬ NỮ
+0.799	0.786	0.045	THÂN
+0.139	0.773	0.089	Thải Âm hăm
+0.320	0.772	0.119	Tham Lang vượng
+0.678	0.773	0.094	Vo Khúc bình
+0.140	0.760	0.041	Đã La
+0.677	0.761	0.121	Thiên Tướng miếu
+0.139	0.717	0.085	GIAO HỮU
+0.269	0.717	0.039	THÌN
+0.312	0.714	0.329	Người sinh giờ Tỉ, ngày 5, tháng 10, năm
+0.673	0.717	0.080	PHU THÊ
+0.807	0.717	0.039	DẬU
+0.145	0.703	0.091	[biên Phủ miê
+0.146	0.692	0.111	Liêm Triab vugn
+0.320	0.698	0.160	Đinh (Ti, Dậu, Sứu)
+0.694	0.703	0.085	bái Dương nh
+0.694	0.693	0.087	biên Lương bì
+0.140	0.648	0.086	SỰ NGHIỆP
+0.271	0.648	0.037	MÃO
+0.684	0.649	0.074	HUYNH ĐỆ
+0.805	0.648	0.043	TUAT
+0.140	0.635	0.055	Hòa Tinh
+0.684	0.638	0.082	Thất Sát miều
+0.140	0.578	0.099	ĐIÊN TRẠCH
+0.275	0.580	0.037	DÂN
+0.312	0.581	0.090	PHÚC ĐỨC
+0.454	0.581	0.037	SỮU
+0.505	0.580	0.064	PHỤ MÁI
+0.647	0.580	0.084	TI MỆNH
+0.797	0.579	0.049	Q HỌI
+0.139	0.567	0.097	Phá Quảa hơm
+0.505	0.568	0.068	Từ Vi binl
+0.678	0.568	0.140	Thiên Cơ binh (Khoa)
+0.678	0.556	0.072	Địa Không
+0.680	0.545	0.060	Địa Kiếp
+0.456	0.507	0.078	H. 147
+0.214	0.466	0.639	Ở xã hội hiện đại, chi cần nổi tiếng trong nghề nghiệp, không
+0.135	0.442	0.715	cần phải đồ đạt cao mới có thể lập thân trong xã hội, do đó cách cục
+0.136	0.421	0.717	"Khoa tinh sát tấu" biến thành có ý nghĩa khác. Có một số người
+0.137	0.398	0.715	thanh danh rất lớn, nhưng lại gây nên nhiều tình huống lúng túng
+0.135	0.376	0.717	khó xử vô vị, thậm chí chuốc lời oán trách, có khả nặng thuộc cách
+0.136	0.351	0.092	cục này.
+0.213	0.331	0.637	Và lại, không chi văn nhân mới vậy, trong xã hội thương
+0.135	0.308	0.715	nghiệp có nhiều văn thư qua lại, nếu gặp "Khoa tinh sát tấu" sẽ dễ vì
+0.135	0.286	0.713	hợp đồng làm ăn mà dẫn tới tranh chấp thị phi. Vương Đình Chi có
+0.135	0.263	0.713	một người bạn, Thiên Cơ Hóa Khoa thủ mệnh, có Địa Không, Địa
+0.135	0.242	0.713	Kiếp đồng độ, "Khoa tinh sát tấu", lúc trong lưu niên cũng rất tốt thì
+0.136	0.219	0.713	bị ngân hàng cho rằng "chữ kí không đúng", có thế nói là cười ra
+0.136	0.198	0.715	nước mắt, sự "gập ghênh" này hoàn toàn không liên quan gì tới thi
+0.136	0.172	0.037	cư.
+0.135	0.112	0.231	KHÂM THIÊN GIÁM BÍ CẤP
+0.803	0.111	0.037	193

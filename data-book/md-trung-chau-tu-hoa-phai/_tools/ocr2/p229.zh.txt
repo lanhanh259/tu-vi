@@ -1,0 +1,35 @@
+0.308	0.919	0.387	thufe thd, tinh chat cia th6 la tinih, bat ding, cho nen Iac xuat hitn o
+0.308	0.899	0.387	cung tihi bach se chi vE in dinh. Lie Tin bi Kinh Duong va Di La
+0.310	0.874	0.382	gitp cung, vEy tuyng, diy lh thoi co yin finh sou khi trai qua motl
+0.310	0.854	0.382	phen mua gi6, nhung su yin tinh niy khbng phli yin tinh vinh vien，
+0.308	0.833	0.385	boi vi theo thoi gian huru chuytn, minh tao vin phai doi difn voi
+0.308	0.811	0.385	nhimg thach thirc mol trong cufe dol. Ngubl c6 LAc Ton & cung tai
+0.308	0.788	0.385	bach, chirc vi co dugc trong cing vifc, nghe nghitp thuing thubng
+0.310	0.768	0.382	do thina ke hay duoc trudng boi, thin hinu dE bot, gii thifu. Do con
+0.310	0.746	0.379	duong giao iuu giia menh tao voi nguos khkc bi Kinh Duong va D
+0.308	0.724	0.385	La giap cung kiEm che, vi viy nlng luc tu phat trien nghitp vu hosc
+0.308	0.704	0.315	kha ning tp tao ra co hoi cia mfnh tao cing bi kifm che
+0.349	0.682	0.344	（1） Ngubi co Lie TSn o cung thi bach thuing co thdi d doi
+0.308	0.660	0.385	nhan xir the tieu cvc, kh6 giin gil, khing sot slng. nhung cing
+0.308	0.638	0.385	khong diin nbi qud ur Linh dame nguyin te xi sur cia ho lh gin vei
+0.308	0.616	0.385	bho thi, ciin thin, khing vuagt qui b6n phin, cho nin thich hop voi
+0.308	0.594	0.385	nhimg cong vife co tinh chlt Lam theo nguyin tke. Cho may min cia
+0.308	0.572	0.254	ho lh di trbi sip ho cing chi chao dbo chit it.
+0.346	0.551	0.346	（2） Ngubl nhu viy. thich hop vof co cfiu lam vife ds thanh
+0.310	0.529	0.382	wp hofc cong vifc co tinh chit khdng cin phli giao t thi tac hay
+0.308	0.508	0.382	ving da chio hoi voi ngubi khic, holc cing vife khong ciin giao Iunu.
+0.349	0.488	0.344	（3） Ngubi co LAe Tin o cung tii bach, tu di tim vike Lam se co
+0.308	0.466	0.385	co hoi khong nhieu; nhung moe khi dh di lim mudn thay doi cong
+0.308	0.443	0.385	vifc khic holc thay doi huing di khi ning cing khdng cao, tire d5i
+0.308	0.421	0.385	voi cong vifc khong viza y. tuy miing ngim thuan oin nihung riait it
+0.308	0.399	0.385	khi dam thay dsi, trir phi lh van bat dic di moi co hanh ding thuc
+0.349	0.335	0.231	Cung tai bach co Vin Xuong, Vin Khic
+0.349	0.308	0.344	Vin Xuong va Van Khic sing thufes bos sao cp 1, dsi wotl
+0.308	0.291	0.385	chc sao khic trong cung thi bach co tha thc ding lam ting them tirh
+0.308	0.269	0.385	nihu hoa va tinh tri thit, cho nin se ning co phim chat cia chc sao
+0.308	0.247	0.385	trong cung. Van Xiong thufe kim, cin Van Khic thube thiy. Van
+0.308	0.226	0.385	Xuong co tinh hoc thuit cin Vin Khdc co tinh varnghe, nghe thugt
+0.308	0.205	0.385	nghe thuat bieu dien holc nghe dic bift Hal sao niy se hia hoan
+0.308	0.184	0.385	tinh xung ding cia cac sao khic trong cung tai bech, khitn cho
+0.308	0.162	0.231	ching ning xu huGng Ii tinh va chmn tinh
+0.308	0.120	0.077	THIEN CO LIAK

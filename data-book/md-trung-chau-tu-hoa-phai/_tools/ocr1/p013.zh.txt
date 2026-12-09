@@ -1,0 +1,37 @@
+0.219	0.917	0.569	ta xem xet ve nim, thang ngay, gio sinh. C6 nhan cho rang. con
+0.216	0.895	0.572	nguoi sinh ra, duong nhien nhan cai khi ban so cia thien dia. Cai khi
+0.219	0.873	0.569	ban so d6 nim trong 4 logi so: nim, thang, ngay, gio. S6 cia thang va
+0.219	0.850	0.569	glo chinh la 12, la dai breu cho menh cua con nguoi, tuong cua thang
+0.219	0.828	0.569	va gio con dai bieu cho chi gi? Tuyng cia thing va gio la dai bieu
+0.219	0.808	0.569	cho "hau”候， “hau" tiec la "thien hau" （khi hau）. Thing va gio co
+0.219	0.783	0.569	nong lanh, ngay dem. Trong mot nam, mat troi co gi khac? Chinh la
+0.216	0.762	0.572	6 thdng vi gio. Menh cia con nguoi la cim thu khi cia thien dioa，
+0.219	0.742	0.569	bitin hoa ma sinh ra, cho nen lay thang vi gio de dinh vi"menh" cia
+0.219	0.718	0.569	ho. Bay chinh Ia lay s6 cia thang va gio sinh ra de lip didm thai cuc
+0.219	0.695	0.569	cho 12 cung chirc, do Ih cung menh cia mot ngubi. Cung menh da
+0.219	0.675	0.569	I6p. sau do ding chtr s6 tuong quan cla cung mfnh de dinh cac
+0.216	0.652	0.569	cung chirc cia nd, gim co: menh, huynh, phu, tir, tai, tat, di, no，
+0.216	0.628	0.572	quan, ditn, phic, phu.Cung chire ds thinh, co the dua vio phep tac
+0.216	0.610	0.264	cia Ha Lac d& bai b6 tinh dieu.
+0.275	0.585	0.509	Bay git ching ta xem xet din vin de nim va ngiy sinh.
+0.223	0.562	0.558	Ngubi xua cho ring, con ngvol liy nim sinh ra Iam "khi"， ngay
+0.219	0.542	0.565	sinh ra Jam "chae. Tu Vi Dfu S6 va Tir Binh c6 quan nifm gidng
+0.216	0.518	0.569	nhau vh nim thing ngiy git sinh. Nim va ngiy sinh trong thien
+0.216	0.495	0.569	can, thang vi gio sinh thi trong dia chi. Khi Ih hoa Khf luro hant：
+0.216	0.473	0.572	chlt la the cua nga hanh. Hoa khi chinh Ja tuir hoa, tir hoa bat
+0.216	0.452	0.569	nguon tir thien can; nga hanh bifu hien d cac sao （tinh difu）. am
+0.219	0.428	0.569	durong tuong hop gop lpi lh "10". V vy lly can cia nim vh can
+0.216	0.407	0.569	cia cung de bai b6 tir hoa tuong. Khi cia thien can c6 10 logi, cho
+0.216	0.383	0.569	nen luu hanh o vin lay 10 nim lam 1 dgi vin. Lay s6 ngay sinh
+0.216	0.362	0.572	dua vio nga tinh de phan chia nga hanh cuc ma dinh vi tri cia Tir
+0.219	0.342	0.565	Vi. Nga hanh cuc s6 la dua vio nguyen tfc nga tinh "chch ba 6".
+0.219	0.317	0.569	Den day cung, sao, va hoa tugng da dinh, tire tugng cua Dau S6
+0.219	0.295	0.565	da c di, s6 cia tao hoa di phin anh trong do. Phuong phap luin
+0.216	0.273	0.569	menh cia Dau S6 khong ngoai luan difm niy. d6 la lay sao de noi
+0.216	0.252	0.569	ve "turong”" cia nga hinh, Iiy “khi" hoa turong de luan Juru hanh
+0.216	0.228	0.569	doi imng: Ste luru hanh lay hai chiteu thuan nghich cia thoi gian va
+0.216	0.207	0.569	khong gian lam "I"， su tang giam cia "so™ thay trong thoi gian va
+0.216	0.185	0.569	khong gian lar tinh hinh cat hung hoa phic. Biy la lay khung gis
+0.216	0.165	0.569	kal cau giah di "1, khi, tuong, st" cia Dich hoe di van dung trong
+0.216	0.142	0.223	viec luan doan minh van.
+0.487	0.098	0.297	TRUNG CHAU TUYVI DAL SO -TCTHOA PHAI

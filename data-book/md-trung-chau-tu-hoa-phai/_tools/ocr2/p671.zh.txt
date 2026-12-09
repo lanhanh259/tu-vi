@@ -1,0 +1,32 @@
+0.303	0.919	0.392	ding nhat thoi ma hitn ding trai tim cho nguoi ta, doi din Nic bi
+0.303	0.897	0.392	phin bsi, hofc trai qua mnft thoi gian dai sing vi nhau, moi thaiy rol
+0.303	0.875	0.392	bo mit that aia "nguil ay, bin thin bj t6n thuong, rot cufe "toi
+0.303	0.855	0.395	doi voi "nguoi ajy" la tinh yeu thit sur hay tinh yiu me mudi? Thuc
+0.303	0.833	0.395	ri, mbi mot bube tren con duing minh vin deu do menh tao dinh
+0.303	0.811	0.395	Goat, moi mot cau chuyen tinh xiy ra cing do menh tao dich thin
+0.303	0.788	0.395	tham du. Vi vay, hitu chinh con nguoi minh la difu kien cin thiet de
+0.303	0.768	0.164	dua ra quyet dinh ding din
+0.344	0.724	0.215	Chinh tinh dic toa thi cung phu the：
+0.344	0.700	0.354	Sao trong cung phu the, neu chi lah chinih tinh doe toa, khong
+0.303	0.680	0.395	c6 Vin Xuong, Vin Khic va tir hoa, nhu vay co hbi thinh thin se co
+0.303	0.658	0.392	hifn tuong "c the gip ma khdng thf tim"， nhat lh cung phu the thiy
+0.303	0.636	0.251	Thien Co, cin cung phic dic vo chinh ditu.
+0.344	0.594	0.331	Cung phu the co Thii Am, Dia Khong, Dia Kifp tpa thi：
+0.344	0.572	0.354	Neu menh tgo la nguod huadng nol, nhu vay hon su se rat kho
+0.303	0.549	0.395	dinh, menh tao phai chuin bi tim li chay dua marathon trin con
+0.303	0.527	0.072	Guong tinh
+0.344	0.485	0.274	Cung phu the co Ti Phu va Hiu Bit giip cung：
+0.344	0.463	0.354	Ngubi phbi ngiu co khi chit unu ti, mfnh tao con lh phic Sim
+0.303	0.443	0.395	ca ngubi phoi nghu. NEu trong cung lh dom tinh toa thi, khong co
+0.303	0.418	0.395	cht tinh hay tir hoa, nhur vay phai lo khong biet doi tupng co the phou
+0.303	0.397	0.392	ngau voi mfnh tpo o diu? Nhat la Ti Phu va Hinu Bjt gifp cung phu
+0.303	0.375	0.395	the khong c6 chinh tinh, di minh tao timg c6 tinh yeu, nhung c6 the
+0.303	0.354	0.392	bi "bit za"， vi doi tugng khing the o Lau dai trong cung phu the cial
+0.305	0.333	0.392	menh tao; cho nen, co hoi thinh thin thim chi cin mubn hon truing
+0.303	0.310	0.395	hop Hba Tinh va Linh Tinih giap cung phu the, hay truing hop Dia
+0.305	0.286	0.392	Khong va Dia Kitp gihp cung phu the, co dieu, tuy mnudn hon hoi
+0.305	0.268	0.390	truing hop vira ki nhumng lai may mnin homs vi Ta Phu va Hiru Bjt se
+0.303	0.246	0.395	khien minh tao tranh duoc tinih yeu me mupi, ma tinh yeu chan
+0.305	0.222	0.318	thainh cia minh tao cing la difu kitn de nguii ta o igi...
+0.346	0.178	0.146	Cung phu the co H6a Ki：
+0.346	0.158	0.351	Cung menh, cung thi bach, cung quan ifc, cung tit ach, cung

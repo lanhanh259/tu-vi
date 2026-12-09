@@ -1,0 +1,34 @@
+0.305	0.919	0.390	huynh de co cat tinh tu tap va cung no bic khing c6 H6a Ki. dai da
+0.308	0.896	0.387	s6 deu se giau co. Phu nir co minh caich nay di hien tai rat ngheo
+0.305	0.874	0.387	kh6, van phai co ling tur tin vio bin thans vi mit ngay nao d6 ho sel
+0.305	0.852	0.049	giau co
+0.349	0.810	0.221	6.1.14. Ban co nba sang trpns khoog：|
+0.346	0.768	0.349	Ban se co bao nhifu bit ding stn? Sau niy co duc d trong
+0.305	0.746	0.390	ngbi nha sang trong dic tien khlng? C6 thf lam ong chi cho thue
+0.305	0.724	0.387	nha khong? Trong Tir Vi Diu S5, cic sao co lien quan nhieu voi "tal
+0.305	0.704	0.390	pha" Iha Va Khic, Thai Am va Tham Lang. Vi Khac lh sao "chinh
+0.305	0.682	0.387	cai" （sa0 "tifn tai" chinh）， chi vE thi phi phin nhifu dua vho nb luc
+0.308	0.660	0.385	cd nhan, nhb gioi diu tu thi chinh va quin li tai sin ma tich Iiy dups
+0.305	0.636	0.387	nhieu tiEn cia. Thai Am lh sao co litn quan din tai phd, dst dai val
+0.305	0.618	0.387	mua bin bat dong sin, hokc bo von ra diu tu dE kieimn loi. Con Tham
+0.305	0.594	0.387	Lang Ia sao co bec, sao co hfl va cing Lh sao dao hoa, co the nhb tr
+0.308	0.574	0.382	tue xuit ssc, cich xi giao va pibi ndm blt co hoi mi trb nin gidu co
+0.308	0.552	0.385	Trong Tir Vi DSu S5, cung difn trach Ih chi vE toin cinh bat dong
+0.308	0.529	0.387	sin va hodn cinh ben trong nofi cu tni; cung huynh de co thE luin
+0.305	0.507	0.390	gidi gis tri bat dong sin: cin cung tht ach lh chi vE tinh trang thuc se
+0.305	0.485	0.100	cun bat dong san
+0.349	0.463	0.344	Trong menh ban, cung difn trach Ih "ngi cung"， c6 Hoa Lfc.
+0.308	0.444	0.382	Hoa Quyin, hay H6a Khoa dfu lh chuyin tot, chi vE co chuytn 5o
+0.305	0.421	0.387	hay Ioi ich tir bat ding sin. Hda Lic o cung difn trach lh chi vel
+0.308	0.399	0.385	"nhieu". co loi ich tiem ting tie bat ding sin. H6a Quyin o cung difn
+0.305	0.379	0.390	trach lh chi vE "hai"， Thitn Tubng cing co g tuyng "hai"， chi vE it
+0.305	0.355	0.387	nhat cing co hai ngsi nha. H6s Khoa d cung difn trach la chi vE bat
+0.305	0.333	0.387	dong san dang co vin tft. co the mua dupc gih tuong doi thip nhung
+0.305	0.313	0.164	Nic ban thi gis cao, Wi nhieu
+0.346	0.290	0.346	Liic sht tinh nhip cung dien trach oia luru nien hay dai vin，
+0.308	0.268	0.385	thuong thuing nin no luc tu mua bat ding sin, vi chc sat tinh deu
+0.308	0.247	0.385	co tinh chat gibi dau da, chitn thing nghich cinh, cing ha van thel
+0.308	0.224	0.387	bao phat. Nieu nim duor thii co cing co the nho diu co bat ding
+0.308	0.202	0.385	stan ma tro nin giau co; nhung cin nho, bgo thanh thi boo bai, khing
+0.308	0.180	0.328	duoc qua nang tam li dsu co, di trinh cuoi cinng miit tat ca.
+0.497	0.116	0.192	TKLNG CHAL TL NI BAN SO-TI NOA PMLAI

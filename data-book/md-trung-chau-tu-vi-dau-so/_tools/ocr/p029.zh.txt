@@ -1,0 +1,36 @@
+0.086	0.962	0.647	cin cur van "ibiin ban" thi khong du de luan doansu
+0.086	0.937	0.811	hdn cua doi nguioi Vi viy cin phai co mer "ban do" bien dorg gidng
+0.088	0.913	0.809	nhu thoi gian,nham bueu hien su bien thien cua nhan su thco thon
+0.086	0.888	0.446	xian. "ban do" nay goi la "nhin ban".
+0.177	0.863	0.723	Liin quan din "dia ban" vi "nhan ban"，thay deu biEi hda n
+0.086	0.838	0.815	"iiien ban™ ma ra. Do do, buoc dau tien la can phai co tu lieu ve gio
+0.088	0.812	0.811	sinh,ngay sinh, thang sinh,va nam sinh cua menh tao de trink.bay
+0.090	0.791	0.366	thien ban"cho thit chinh xac.
+0.177	0.739	0.725	Trin la thuyet minh cua Luc Ban Trieu ve "tam ban'" cua Dau
+0.088	0.715	0.815	Sti Irong sach Tir W Piie Si giing ughin boi chni. Vuomg Dinh Chi chu
+0.090	0.688	0.156	gi nhu su：
+0.179	0.665	0.729	Lin quan den "thien ban" "dia ban"， va "nhan ban"， co
+0.090	0.639	0.817	nhieu y kien khac nhau. Hien nay chc phai Diu so thing thubng chi
+0.088	0.615	0.819	luan "thien ban".khong co "dia ban"，con "nhan ban" thi goi la "lru
+0.090	0.589	0.567	binmu, Rieng phai Trung Chiu la co "tam ban".
+0.180	0.565	0.729	Luc Ban Tritu tien sinh luan vE "dia ban" vi nhu nen mong
+0.088	0.539	0.821	ctia mit ngoi nha, ding de luin doan ve "can nguyEn tien thienr：
+0.090	0.513	0.819	con "nhin ban" la "mar bin do bieh dorg giong nhu: thori ginn, nhdm bitie
+0.088	0.486	0.532	Aritin ser bueht thrien ci niin sur theo thdi ginn"
+0.610	0.487	0.302	"day cing la "lunu ban"
+0.090	0.462	0.518	nher tuc vin thvonggoi. Diy la mot thuyet.
+0.179	0.437	0.731	Co thuyet khac cho ring.dung"dia ban™ va "nhan ban" ia de
+0.090	0.410	0.819	luan doin cac tnvong hop "giao the thoi 文替时 （gio glao thoa,gio
+0.088	0.384	0.819	chuyin tiep）. Tuc 15 phit dau cia mot gio thoi xual ding de tinh
+0.088	0.359	0.127	"dia ban".
+0.205	0.359	0.703	.15 phit cuoi cua mot gio thoi xua ding de tinh "nhin
+0.090	0.333	0.070	ban".
+0.179	0.307	0.729	Vi du nhu. 5 gio den 7 gib sang la gio Mao, nen ngubi sinh
+0.090	0.281	0.817	vio khoing tur 5 gio den 5 gi 15 phit （hoic 5 gi6 30 phit） thi ding
+0.088	0.256	0.819	"dia ban"； sau 5 gic 15 phit （hokc 5 gio 30 phit） den 6 gio 30 phit
+0.088	0.230	0.819	（hoic 6 gio 45 phit） thi ding"thien ban"： tir sau 6gi6 30 phit Choac
+0.090	0.204	0.536	6 gic 45 phat） den 7 gio thi ding "nhan ban"
+0.086	0.107	0.820	" Bac phai loi eo thuyet khake, xin xem trong Trung Chsu Ta Vi Ddu SG. Tu Hl pfu
+0.088	0.080	0.366	ning cia cung lac ga Nguyen Anh Vo.
+0.086	0.057	0.359	"'Ti bang 2 teng dbang hb ngay nay.
+0.090	0.022	0.267	KHAM THIEN GIAH BI CAP

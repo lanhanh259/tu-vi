@@ -1,0 +1,33 @@
+0.215	0.934	0.404	（15） Anh hurbng cia cac sao phu, ta, sat
+0.211	0.885	0.101	-Loc Ton
+0.216	0.867	0.641	Ni menh cung phu the co them hir sat, chu ve lam nhi phong
+0.143	0.843	0.713	hay lam ke that; co them Hoa Tinh, Linh Tinh, Dia Khong, Dia Kiep，
+0.143	0.820	0.711	Bap Tiet Khong, la co doc. Ua tam phuong co Hoa Loc, hoic hoi hop
+0.139	0.798	0.715	Thien Ma, chi ve co the giai co doc, con nho nguoi phoi ngau ma co
+0.141	0.776	0.711	rien; ve chong an ai, nhumng de bi ngvai phoi ngau hiep dap: cing
+0.141	0.752	0.457	chiu vE ngudi phoi ngau gioi quan li tai chinh.
+0.211	0.729	0.641	Loc Ton gap Iuc sat, Ta Phu, Hiru Bat, Pha Toai, Kiep Sat, sao
+0.141	0.705	0.383	khong. sao ki, chu vE tinh cam bat hoa.
+0.205	0.659	0.117	• Thien Ma
+0.209	0.638	0.643	Nam menh chi ve dugc vo giup do, nho vg ma co tien, hoac
+0.138	0.613	0.216	va co van giip ching.
+0.207	0.591	0.552	Thien Ma gip sao l6c, tai khi vuong. giau co sung tuc.
+0.207	0.568	0.643	Thien Ma ua Tir Vi, That Sat, Thien Phi, Thien Turing, Tham Lang，
+0.136	0.545	0.647	Thai Duong, Cu Mon, Vi Khiic; ua nhat la Thien Phi, Thien Turomg.
+0.203	0.498	0.088	•Ta Phu
+0.207	0.475	0.641	Chi ve ngvoi phoi ngau da timng trac tro trong hon nhan，
+0.137	0.452	0.707	hoac lay nhau ma khong co hon lE chinh thirc. Nhumng neu khong gap
+0.135	0.427	0.711	sal tinh thi chi vE vg chong in ai. Gap "tam hba car" thi ngudi phoi
+0.137	0.405	0.707	ngau co thanh tyru. Co them Thai Duong, Thai Am, Cu M6n, Thien
+0.137	0.381	0.709	Co, Hoa Tinh, Linh Tinh, Vi Khic, That Sat, chu ve sinh li. Huu Bat
+0.136	0.361	0.203	cing gibng nhu vay.
+0.205	0.317	0.103	•Hiru Bat
+0.206	0.287	0.638	Co tinh dao hoa, chi vE nguoi thir ba xen vao; doc toa thi
+0.135	0.271	0.109	cang ding.
+0.204	0.240	0.640	Chd vE hai nguoi phy nir co chung mot chong: gap "Thien
+0.134	0.224	0.285	Co, Thai Am" thicang ding.
+0.204	0.194	0.578	Hiru Bat gip sao ki, Dia Khong, Dia Kiep, chi vE sinh li.
+0.201	0.155	0.131	- Van Xuong
+0.200	0.127	0.416	Chi vE nguoi phdi ngau bung da tinh t.
+0.129	0.089	0.039	272
+0.446	0.072	0.395	TRUNG CHAUTU VI DAU SO -TAM HOP PHAI

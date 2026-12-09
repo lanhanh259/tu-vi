@@ -1,0 +1,12 @@
+0.308	0.919	0.387	Iuan giai, mot lo tnuroc khi ket hon, mot giai doan khac la sau khi ket
+0.308	0.899	0.385	hon. Uoe hen trudc khi ket hin cing gibng nhu chufin bi mot bail
+0.308	0.877	0.385	dien giang de co ciu tu thit tot ma khong len quan gi den tap quan
+0.308	0.857	0.387	va le nghi cia the tuc. ho cho ring noi chuyin geu duong ih mgt csch
+0.308	0.837	0.385	huring thu, va ci di tho thin trong tinh yeul Gisi doan thir hai la ki
+0.308	0.813	0.385	vong vE tinh yeu sou khi kat hin, duy tri bo tuing dep de vE hon
+0.308	0.793	0.385	nhin nhur trade kia, toan tim toin j tao nen biu khong khi ling man
+0.308	0.769	0.387	da co truke khi ket hon, khiin cho in ai hos hop trong cufe sding gia
+0.346	0.705	0.177	Cung phu miu co Thitn Ditu
+0.344	0.684	0.346	Minh tao co dung mao xinh dep, di khing noi gi van lam cho
+0.305	0.665	0.387	ngwoi kic gioi cha g. Hon nhin cia cha me rlt cs thE co ti vet cia
+0.308	0.640	0.118	su timg trai dho hoa.

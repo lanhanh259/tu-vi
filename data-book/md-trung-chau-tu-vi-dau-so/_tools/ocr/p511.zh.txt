@@ -1,0 +1,32 @@
+0.214	0.936	0.532	Thar Durong hoa ki, thi phi nhat hir muc hoan thuang
+0.209	0.914	0.144	- Dich nghia：
+0.211	0.892	0.569	Thai Duong Hoa Ki. thi phi va mat con bi thuong tt.
+0.209	0.869	0.117	-Chugiai：
+0.211	0.847	0.524	Rat ki co sat tinh hoi hop. con ki gAp Thien Hinh.
+0.207	0.802	0.160	-Nguyen van：
+0.214	0.779	0.333	日落未申在命位，为人先勤后情.
+0.209	0.757	0.565	Nhat lec Mii Than tai menh wi,wi nhin tien can hiu doa.
+0.205	0.732	0.144	- Dich nghia：
+0.207	0.711	0.665	Thai duong thi menh d hai cung Miui hoic Than, la nguoi
+0.127	0.686	0.347	trudc sieng nang sau luoi biehg.
+0.203	0.665	0.121	-Chigiai：
+0.207	0.643	0.552	O cung Than moi dung,chi ve dau voi dudi chuot.
+0.201	0.596	0.165	- Nguyen van：
+0.207	0.573	0.361	太阳百宫守命，贵而不足，苗而不秀
+0.205	0.551	0.667	Thdi Duong Diu cung thi mpnh, quj nhi bat hieh, mieu nhi bat ti.
+0.201	0.528	0.146	-Dich nghia：
+0.203	0.504	0.671	Thai Duong thi menh d cung Dau, quy ma khong hifn dat，
+0.125	0.480	0.322	nay mam ma khang tr6bong.
+0.201	0.457	0.121	-Chigii：
+0.203	0.435	0.561	O cung Dau la mit troi lan vE tay, cho nen nhur vay.
+0.201	0.388	0.163	- Nguyen van：
+0.207	0.365	0.357	太阳成衰子，一生是非劳碌目还伤.
+0.201	0.341	0.626	Thti Duong Tut Hoi T, rhat sinh thi phi lao luc muc haan thucomg.
+0.201	0.320	0.148	- Dich nghia：
+0.203	0.296	0.671	Thai Durong d Tuat Hoi Ti, mot ddi thi phi vat va ma con bi
+0.121	0.273	0.197	thurong tt mat.
+0.201	0.250	0.121	-Chi giai：
+0.201	0.227	0.674	Cu Mon Hba Ki la vat va, thi phi; Thai Duong Hba Ki chi ve
+0.119	0.203	0.439	bi thuong tst b mbt. （xem hinh 163,164）
+0.476	0.092	0.398	TRUNG CHAU TU VI BAU BO -TAM HOP PHAI
+0.113	0.079	0.049	sI4

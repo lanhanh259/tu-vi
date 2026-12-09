@@ -1,0 +1,61 @@
+0.230	0.922	0.286	2.2.3. Cung mệnh của người hóa lục cục ..
+0.230	0.905	0.286	2.2.4. Cung mệnh của người mộc tam cục
+0.230	0.887	0.086	2.2.5. Cung
+0.316	0.885	0.197	mệnh của người thủy nhị cực
+0.219	0.872	0.227	23. LAINHAN CUNG........
+0.230	0.853	0.242	2.3.1. Y nghĩa của lai nhân cung....
+0.230	0.837	0.320	2.3.2. Mười hai nhân duyên của Lai nhân cung
+0.219	0.820	0.208	I4 ĐU QUẢN.............
+0.230	0.802	0.178	2.4.1. Đầu Quân năm Ti...
+0.230	0.785	0.186	2.4.2. Đầu Quân hậu thiên.
+0.216	0.768	0.104	CHƯƠNG 3:
+0.219	0.750	0.216	LUẬN VỀ HÓA TƯN......
+0.219	0.733	0.268	II TỪ HI ĐÀ ĐỊỌ .........
+0.219	0.720	0.461	3.2. CÁC LOẠI TỪ HOA TRONG BẶC PHÁI TỪ VI ĐẦU SỐ.
+0.762	0.723	0.022	& 8
+0.219	0.700	0.301	3.3. Ý TƯƠNG CƠ BẢN CỦA TỬ HÓA..
+0.227	0.682	0.115	3.3.1. Hóa Lộc.
+0.230	0.670	0.134	3.3.2. Hóa Quyto :
+0.230	0.648	0.119	3.3.3. Hóa Khoa
+0.762	0.647	0.022	76
+0.230	0.628	0.108	3,3.4. Hòa Kia
+0.219	0.613	0.338	34. PHƯƠNG PHÁP VẬN DỤNG TỪ HỘ......
+0.219	0.597	0.390	3.5. SỨC ẢNH HƯƠNG CỦA CUNG CÓ TỪ HÓA.....
+0.747	0.593	0.037	-.. 93
+0.219	0.580	0.335	3.6 PHẦN BIỆT Ý TƯỢNG CỦA TỪ HÓA -.
+0.743	0.578	0.041	....98
+0.230	0.560	0.335	3.6.1. Phần biệt ý tượng cùn từ hóa ở cung mệnh.
+0.762	0.560	0.022	98
+0.230	0.543	0.368	3.6.2. Ý nghĩa của Hón Lộc và Hóa Khoa đồng cung ....
+0.234	0.527	0.350	3.6.3. Ý nghĩa của Hóa Khoa và Hóa Kị đồng cung -
+0.755	0.527	0.030	102
+0.230	0.508	0.208	3.6.4. Thệ nào là Kị phá Lộc?
+0.755	0.508	0.026	103
+0.230	0.493	0.212	3.6.5. Thể não là Song K1.......
+0.751	0.492	0.030	104
+0.230	0.473	0.216	3.6.6. Lộc Kị chiên khắc là gi?.
+0.755	0.475	0.026	105
+0.219	0.457	0.100	CHƯƠNG 4:
+0.219	0.440	0.476	Ý TƯỢNG CỦA TỪ HÓA (NĂM SINH| Ở MƯỜI HAI CUNG. ......
+0.219	0.422	0.502	4.1. VAI TRÒ CỦA TỪ HOA (NAM SINH| TRONG ĐOAN MẸNH....
+0.747	0.422	0.033	. 109
+0.219	0.407	0.424	4.2. Ý TƯỢNG CƠ BẢN CỦA HÓA LỘC (NĂM SINH)| .....
+0.234	0.388	0.271	4.2.1. Hóa Lộc (năm sinh] ở cung mệnh.
+0.230	0.372	0.294	4.2.2: Hòa bộc (nàm sinh] ở cung buynh đề
+0.234	0.353	0.197	4.2.3. Hòa Liệc (năm sinh) ở c
+0.439	0.353	0.078	ang phu thê
+0.230	0.337	0.104	4.2.4. Hòa Lộc
+0.335	0.337	0.167	(năm sinh) ở cung từ nê
+0.234	0.320	0.108	4.2.S. Hòa Lắc (
+0.338	0.320	0.182	(năm sinh] ở cung thi bạch.
+0.230	0.303	0.279	4.2.6. Hòa Lộc (năm sinh] ở cung tật ách
+0.234	0.287	0.286	4.2.7. Hoà Lộc (năm sinh) ở cung thiên di.
+0.230	0.268	0.279	4.2.8. Hóa Lộc [năm sinh] ở cung nô bộc
+0.230	0.253	0.294	4.2.9. Hón Lộc [năm sinh) ở cung quan lộc.
+0.230	0.233	0.309	4.2.10. Hóa Lộc (năm sinh) ở cung điên trạch
+0.227	0.218	0.309	4.2.11. Hóa Lộc (năm sinh) ở cung phúc đức
+0.234	0.200	0.294	1.2.12. Hòà Lộc (năm sinh] ở cung phụ mẫu
+0.223	0.185	0.431	13. Ý TƯƠNG CƠ BẢN CỦA HÓA QUYỀN (NĂM SINH|..
+0.230	0.167	0.290	4.3.1. Hóa Quyến (năm sinh) ở cung mệnh.
+0.230	0.148	0.323	4.3.2. Hóa Quyền (năm sinh) ở cung huynh đệ ....
+0.230	0.133	0.301	4.3.3. Hóa Quyền (nấm sinh] ở cung phu thê.

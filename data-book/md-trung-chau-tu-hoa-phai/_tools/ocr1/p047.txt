@@ -1,0 +1,30 @@
+0.208	0.920	0.368	cục, can cung mệnh là Bính Tuất, Đinh Hợi.
+0.268	0.897	0.245	Ý tượng của Ốc thượng thố:
+0.264	0.872	0.524	- Là người giữ vững cương vị của mình, không chịu khuất
+0.212	0.850	0.056	phục.
+0.271	0.828	0.513	• Có biếu hiện bề ngoài cứng cỏi, nhưng thực ra nội tâm
+0.219	0.808	0.565	chả mềm yếu, giống như miếng ngói không chịu nối sự va chạm
+0.212	0.785	0.063	mạnh.
+0.271	0.765	0.517	- Người toa mệnh thuộc loại Ốc thượng thổ ngũ cục muốn
+0.219	0.742	0.550	hành công, thường thường phải trải qua nghịch cảnh mới có được.
+0.268	0.697	0.364	2.2.3. Cung mệnh của người hỏa lục cục
+0.268	0.653	0.171	(1) Phích lịch hóa:
+0.271	0.632	0.513	Hòa lục cục ở cung Tỉ và cung Sửu là Phích lịch hòa lục cục.
+0.219	0.610	0.279	:an cung mệnh là Mậu Tí, Ki Sửu.
+0.260	0.587	0.253	Ý tượng của Phích lịch hỏa:
+0.268	0.565	0.517	- Thế đến cực mạnh, đủ uy lực, có thế nói là chấn động bốn
+0.219	0.542	0.450	hương, đáng tiếc là giai đoạn sau lại thiếu sức mạnh.
+0.268	0.520	0.528	• Người thuộc Phích lịch hòa lục cục có tư duy mẫn tiệp, có
+0.208	0.495	0.587	đủ thế nhưng cần phái dựa vào lực bộc phát để hoàn thành; nếu
+0.208	0.472	0.584	không, tuy có thế chiếu sáng ngàn dặm, nhưng cũng chi giống như
+0.208	0.448	0.394	inh chớp cực sáng nhưng mau chóng tàn lui!/
+0.264	0.407	0.164	(2) Lô trung hỏa:
+0.268	0.385	0.520	Hòa lục cục ở cung Dn và cung Mão là Lô trung hỏa lục cục.
+0.216	0.363	0.335	can cung mệnh là Bính Dẫn, Đinh Mão.
+0.216	0.275	0.242	nhỏ thi thành tựu cũng nhỏ.
+0.268	0.250	0.532	- Nếu họ dụng tâm theo chính đạo thì phăn nhiều sẽ có thành
+0.216	0.230	0.580	tựu rất lớn, có thể trở thành nhân vật anh hùng; còn người không
+0.216	0.207	0.576	theo chính đạo thì lực phá hoại cũng mạnh, dễ trở thành là những có
+0.212	0.185	0.074	vẫn đề.
+0.271	0.140	0.167	(3) Phúc đăng hỏa:
+0.494	0.095	0.301	TRUNG CHÂU TỬ VỊ ĐẦU SỐ - TẾ HÓA PHẢI

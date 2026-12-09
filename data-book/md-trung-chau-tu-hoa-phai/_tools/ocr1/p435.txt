@@ -1,0 +1,31 @@
+0.275	0.920	0.238	Cung điễn trạch tự Hóa Kị:
+0.282	0.898	0.499	inh ra trong gia đình bận rộn lo chuyện sinh kế, lúc còn như
+0.223	0.875	0.487	ia giáo không nghiêm, duyên phận bạc với dòng họ bà con.
+0.264	0.852	0.532	Nhà ở lộn xộn mà nhỏ, thường thay đổi nơi cư trú; tự mua
+0.212	0.832	0.156	nhà rất khó khăn.
+0.268	0.808	0.528	Không có quan niệm quản lí tài chính, rất lãng phí, không
+0.223	0.785	0.294	iết tiết chế, thường tiêu xài hết tiên.
+0.275	0.765	0.506	Không muốn mấy chuyện lập gia đình, có kết hôn hay không
+0.211	0.742	0.206	cũng chẳng quan trọng.
+0.260	0.719	0.532	Rất có duyên với người khác giới, dễ có đào hoa nhưng
+0.211	0.696	0.124	không giữ lại.
+0.264	0.675	0.346	Có thể làm nghề mua bán bất động sản.
+0.260	0.654	0.532	Lãn đầu mua nhà dễ xảy ra vấn đê, trước năm 35 tuổi không
+0.208	0.633	0.138	nên mua nhà.
+0.264	0.608	0.528	Không quen ở nhà, thường bôn ba ở bên ngoài, dễ vì tai nạn
+0.212	0.588	0.365	bất ngò mà phá tài, cũng phải phòng tủ tội.
+0.268	0.565	0.520	Sau kết hôn vẫn đễ có tinh nhân ở bên ngoài, đối tượng lài
+0.212	0.543	0.576	người độc thân đã II hôn. (Xin xem thêm mục liên quan trong)
+0.208	0.520	0.097	chương 6)
+0.268	0.475	0.435	Cung điên trạch phí Hóa Kị nhập cung phúc đức:
+0.268	0.454	0.528	Thi vận không tốt, thu nhập không ổn định, trong nhà thường
+0.230	0.432	0.528	ông có tiên, cuộc sống không ổn định, không có phước để hườn
+0.279	0.410	0.494	Thu tư làm ăn, vận kinh doanh không được tốt, sẽ lỗ võn; nỗ
+0.219	0.385	0.167	li làm hưởng lương.
+0.216	0.353	0.572	thó m thườn c ay lảng sh tên hợp ch vac để bụ trên ghán tiên bac.
+0.268	0.287	0.439	Cuơn điền ba phi thưo à nhập cưng phụ mu:
+0.271	0.252	0.517	Gia vận không thuận lợi, dễ phá tài, bán bất động sản mà tiên
+0.208	0.232	0.141	khó giữ được.
+0.264	0.208	0.212	Sẽ ở chung với cha me.
+0.268	0.187	0.342	Dễ bị phá tướng vì tổn thương bất ngờ.
+0.491	0.122	0.301	TRUNG CHÂU TỬ VỊ ĐÂU SỐ - TỪ HÓA PHÁI

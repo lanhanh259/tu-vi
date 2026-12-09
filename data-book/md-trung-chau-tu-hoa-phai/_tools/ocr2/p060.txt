@@ -1,0 +1,31 @@
+0.308	0.918	0.387	hay không; cũng dùng để xem hoàn cảnh, nơi ở, nhà trọ, khách sạn
+0.308	0.896	0.195	lúc ra bên ngoài, đi xa, xuất ngoại.
+0.346	0.854	0.349	- Cung vị phúc đức của cung thiên đi lập thải cực là cung tài
+0.308	0.832	0.036	bạch:
+0.349	0.808	0.346	Có thể xem vẽ phúc khí xuất ngoại, xem có cơ hội đột phá
+0.308	0.786	0.190	hoặc có hướng đi mới hay không.
+0.346	0.742	0.349	- Cung vị phụ mẫu của cung thiên đi lặp thái cục là cung tật
+0.308	0.722	0.026	ách:
+0.349	0.702	0.346	Cung phụ mẫu chú về công danh, danh vọng, cho nên có thể
+0.308	0.678	0.387	xem tinh hình công danh lúc ở bên ngoài, lúc xuất ngoại, như tinh
+0.308	0.657	0.218	hình đi du học, đi tu nghiệp... thể nào.
+0.349	0.609	0.182	1.8.8. Cung nô bộc lập thải cục
+0.349	0.572	0.085	- Cung nô bộc:
+0.349	0.551	0.344	Xem mỗi quan hệ giao tẽ, bạn bè, đông sự, khách hàng, tình
+0.308	0.525	0.095	hình ưu hay liệt.
+0.346	0.483	0.346	- Cung vị huynh đệ của cung nô bộc lập thái cục là cung quan
+0.308	0.460	0.023	lộc:
+0.349	0.438	0.346	Dùng để xem thái độ xử sự của bạn bè, bạn đông sự, đồng
+0.308	0.418	0.236	nghiệp có lợi hay có hại đối với mệnh sạa.
+0.346	0.374	0.349	- Cung vị phu thê của cung nô bộc lập thái cực là cung điên
+0.308	0.352	0.036	trạch:
+0.349	0.330	0.346	Dùng để xem gia thế của bạn khác giới. Cũng có thể dùng để
+0.308	0.310	0.387	xem vẽ người phối ngẫu của bạn bè, túc xem tinh duyên hôn nhân
+0.308	0.286	0.174	của bạn bè, xem gia thế của họ.
+0.346	0.244	0.349	- Cung vị từ nữ của cung nô bộc lập thái cực là cung phúc
+0.308	0.224	0.028	đức:
+0.349	0.200	0.344	Xem vẽ hoạt động giao tế thủ tạc, giải trí với bạn bè. Nếu
+0.308	0.180	0.385	cung từ nữ phí Hóa Lộc nhập cung huynh đệ, chủ về mệnh tạo thích
+0.308	0.160	0.385	giao tế, ưa vui chơi có đảo hoa; nữ mệnh dễ rơi vào chốn phong trân.
+0.308	0.109	0.015	60
+0.497	0.116	0.195	TRỤNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHÁI

@@ -1,0 +1,35 @@
+0.308	0.919	0.387	khong co y kien; tuy nhu vay, nhung ho khing duyc la mot ngudi
+0.308	0.899	0.387	din ong chi biet git dsu hole la mot co ghi chi bitt tuin Vinh, mi
+0.308	0.875	0.387	phai co chit thing minh, cube sing phal co thi vi ling man, tt nihat
+0.308	0.857	0.387	nen biet dan piano, ve tranh Fofc lam tho.. Neu ban thjt su yeu mot
+0.308	0.833	0.387	ngubi thich xem phim tinh cam Ling man kifu Qujnh Dao nhu viy.
+0.308	0.813	0.387	c6 Ie ban se phai ofn than s6 menh minh khing t6t, hokc phsi ding
+0.308	0.793	0.387	ki hoe IGp day ngoi thitn dE tu tam duing tinh, mie di trong long co
+0.308	0.771	0.385	nhifu noi bat binh, nhung chi co the tifp tuc gih wo hitin Linh tao nha，
+0.308	0.753	0.218	mang Duing thi ra ngam nga mi thoe
+0.349	0.707	0.346	Neu can cung phu the cia nguoi Ey la Binh, phi Hoa Loc
+0.308	0.687	0.246	nhip cung tii bach （Thien Dong Hoa Lock
+0.346	0.663	0.349	Ho thich mau ngubi tiy himg, xir su tGt voi nhau. ch tinh hoi
+0.305	0.640	0.390	tre con mft chit, khing nhst dinh phai co tiin hay tal giot, nhung
+0.308	0.616	0.385	can phai bvet nol niumg lon hoa ml, ngot ngao, qus su thit mot char
+0.308	0.596	0.385	cing khong sao, tuyet doi khing dupc Lat Ifo. Cac difu kiin niy xem
+0.308	0.576	0.387	ra khong kh6, nhung cin phai c6 ndng khifiu, nfu tinh trof sinh cia
+0.308	0.554	0.379	ban giling Qubch Tinh, thi co lengubi iiy se di yeu Au Duong Khse
+0.349	0.508	0.346	Neu can cung phu the cia ngvoi ay la Dinh, phi Hoa Lic
+0.305	0.487	0.231	nhip cung thi bach （Thii Am Hoa Led：
+0.346	0.463	0.346	Ngubi ho thich phai co tinh diu ding biet quan tim chim
+0.308	0.441	0.385	soc, rit yiu thuong ho, mh cin phai gioi Lam vifc nha vi gii tien
+0.305	0.419	0.387	kifu nhu nguii me, nftu din ong nhur viy mh o xi hoi xua co the bf
+0.305	0.396	0.387	coi lh khutp nhuroc, vo ning. Nhung ngly nay di khkc, day la nguotl
+0.308	0.375	0.385	ching tGt, se lam cho nhieu ba nhifu co phii ganh ti. nhung nfu ban
+0.305	0.354	0.387	Ia nguii co hing tai dai luoc nhu Hin Va de hofc V6 Thc Thien, thi
+0.308	0.330	0.254	giuna giang son va mi nhin chi nen chon mge
+0.349	0.288	0.346	Neu can cung phu the cia ng-Ji iy la Miu, phi Hoa Lic
+0.308	0.268	0.241	nhip cung tai bach （Tham Lang Hoa Lic：
+0.349	0.244	0.346	Doi tuong ma ho me dim la, nam thi phai giing Tay Mon
+0.308	0.222	0.385	Khanh, ni thi phai nhu Phan Kim Litn, khing nhimng da tai da nghe，
+0.308	0.200	0.385	biet tho vin, ma be ngoii con phai tieu sfil phong nhi, khong cin
+0.305	0.178	0.387	phai nguc ho lung trin, chi mge chi bfc mnit la ds me chet nguoi. Rat
+0.308	0.160	0.385	r ring ho thich miu ngubi gibi tung hoinh trong tinh truing, Netu
+0.308	0.113	0.021	668
+0.495	0.116	0.197	TRLNG CHU TE VI DAt SO-TTNOA PHAI

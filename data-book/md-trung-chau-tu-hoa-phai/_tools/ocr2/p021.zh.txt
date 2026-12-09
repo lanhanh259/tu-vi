@@ -1,0 +1,32 @@
+0.308	0.919	0.387	mi la ton tai, hao tai. Do do no la cung vi rat trong tam, chi lujn la
+0.308	0.897	0.387	cung hop tic thi kiing nhing qus hep, mi cin mat di npi ham chirc
+0.308	0.877	0.110	ning vin co cia no
+0.349	0.855	0.344	Do d6 c6 the biet, moi mft cung chik deu bao ham nhieuy
+0.308	0.833	0.387	nghia khsc nhau, sao c6 the mang cung quan le d5i lai thinh cung
+0.308	0.811	0.303	su nghiep, mang cung n6 bic doi thanh cung hop tac？
+0.349	0.751	0.344	Trong minh bin Ti Vi Diu S5 nng c0ng. co 12 cung chirc，
+0.308	0.731	0.387	cic cung chirc tmng dung lien 4ing vei nhau, co the ludn ch cudc doi
+0.308	0.710	0.387	cia chu niin minh ban pham lh sinh, Lbo, benh, ti, sw nghitp, sEn
+0.308	0.689	0.387	t5i, hon rhin gin dinh, ban be, phic phin day mong thf nao... deu
+0.308	0.667	0.387	dugc bifu thi trong 12 cung chic, hfu rthu moi thir gip phai trong
+0.308	0.645	0.223	cube doi，. khong co gi lh khong bao gSm.
+0.349	0.623	0.346	Mudi hai cung chic moi cung deu co the tu Iap thal cuc de
+0.308	0.603	0.385	"chuyEin hodn cung vi". nhu lly cung phu the Lhp thai cuc, thi cung.
+0.308	0.581	0.387	quan Ic la cung vi thien di cua phu the. Dly la khdl nifm hoat bin
+0.308	0.559	0.077	chuyin hodn
+0.349	0.537	0.346	Mubi hai cung chire biy ra dn dinih, Lh rien thien tinh bin
+0.305	0.515	0.387	（menh bin nguyin cuc）， nhung lic vio mfe dai vin nbo d6, thi Ly
+0.308	0.493	0.387	han nay Iam cung menh cia dei vin, tii bly b6 theo chifu nghich
+0.308	0.471	0.387	Mubi hai cung chic. Dly cing Lh mbt khii nifm chuyin hodn hogt
+0.305	0.451	0.028	bin.
+0.349	0.428	0.346	Chc yeiu t5 ciiu tao thini Diu S5 lh: sao （tinh difu） •cung
+0.308	0.407	0.387	chirc + cung, vi - tG hoa + thitn can • dia chi. NEu chi lay cac so da
+0.308	0.382	0.387	Iuin dodn thi chi co 144 minh bin co ban, tring ditp qus Iim lam
+0.308	0.362	0.387	sao phin biet y nghis co tinh ca rhin hou? Nhumg ntiu thim vio khii/
+0.308	0.340	0.385	nifm hoat bin cia cung chic thi bith bo vo cing Igi them ti hoal
+0.308	0.320	0.387	xust nhip ving lai, va him nghia cia can chi trong cung, thi thht ls
+0.305	0.298	0.067	hoin chinh
+0.346	0.274	0.349	Dubi day la tom tit mit si him nghia ting quit cia cung
+0.308	0.254	0.031	chic
+0.346	0.231	0.349	• Mubi hai cung chirc dai bifu cho 12 phuong dien, 12 lich
+0.308	0.212	0.259	trinh, va cing lh 12 nhin duyin cia doi ngudi，

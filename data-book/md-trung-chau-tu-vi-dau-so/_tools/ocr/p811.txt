@@ -1,0 +1,34 @@
+0.201	0.938	0.435	23. VĂN XƯƠNG (can Bính Hóa Khoa)
+0.203	0.891	0.664	Vân Xương ưa Hóa Khoa, nếu so với Văn Khúc, Văn Xương
+0.123	0.867	0.744	Hoa Khoa thiết thực hơn. Do Văn Xương có thể bay vào 12 cung, nén
+0.123	0.845	0.746	chi có thể trinh bày những tính chất thông thường, giúp bạn đọc phối
+0.123	0.822	0.514	hợp với tinh hệ chinh diệu để đưa ra luận đoán.
+0.201	0.799	0.665	Trong các tinh hinh thông thường, Văn Xương Hóa Khoa lợi
+0.121	0.775	0.745	vệ cải cuộc thi cử quan trọng, cũng lợi vễ văn nghệ hoặc phương
+0.121	0.752	0.748	diện nghiên cửu học thuật, chủ về nhỏ đó mà mang lại danh dự,
+0.121	0.728	0.394	thậm chi nhỏ đó mà mang lại lợi lộc.
+0.203	0.705	0.663	Văn Xương Hóa Khoa ở cung nhập miêu, sẽ chủ về làm tăng
+0.121	0.682	0.743	năng lực nghiên cứu, só trưởng về lí giải và có thể phát huy, vi vậy
+0.121	0.659	0.747	chăng phải được hư danh. Chi khi nào Hóa Khoa ở cụng lạc hãm (tức
+0.123	0.636	0.743	ba cung Dẫn, Ngọ, Tuất) thi mới chủ về tự thóa măn về mặt tinh
+0.123	0.613	0.333	thân, có ý vị chi được hư danh.
+0.203	0.590	0.666	Văn Xương Hóa Khua chủ vẽ nhà điến thí mà thánh danh. Ở
+0.123	0.567	0.743	thời hiện đại cũng c thế biểu trựng cho sức cạnh tranh trong thi cử
+0.125	0.544	0.741	hoặc canh tranh đắc lợi ở phương diện văn nghệ học thuật. Nếu gặp
+0.123	0.522	0.745	thêm Thiên Khôi, Thiên Việt, mà chính diệu lại "thuẫn thanh", thì lợi
+0.125	0.496	0.741	vẽ tham gia các cuộc thì cử cấp quốc gia, hoặc các cuộc thi cử chứng
+0.125	0.475	0.743	nhận tư cách chuyên nghiệp cao cấp, Hai sao Thiên Khôi, Thiên Việt
+0.125	0.452	0.741	thường thường có thế giúp thành công, nên Văn Xương Hóa Khoa
+0.125	0.429	0.308	rất ưa được chúng phối hợp.
+0.205	0.406	0.662	Ở đại vận hoặc lưu niên mà gấp Văn Xương Hóa Khoa, có lúc
+0.125	0.384	0.743	chi chú về được phát biu tác phẩm, nhà văn thì có tác phẩm xuất
+0.125	0.361	0.743	bán; cũng lợi về thi cứ, hoặc công tác nghiên cứu trước khi thi cứ có
+0.123	0.339	0.744	tâm đắc đặc biệt, cho nên các cuộc thi cử khóng cấn Văn Xương Hóa
+0.125	0.315	0.694	Khoa ở năm xây ra cuộc thi củ, trước thi cứ một năm cũng có lụi.
+0.205	0.274	0.400	24. THIÊN CƠ (can Đinh Hóa Khoa)
+0.205	0.226	0.663	Thiên Lơ Hóa Khoa không chú về nghiên cứu học thuật, trừ
+0.123	0.202	0.743	phi có Văn Xương. Vên Khúc, Thiên Khôi, Thiên Việt hội lup, mới có
+0.123	0.180	0.743	ý vi nghiên cửu học thuật. Nấu không có thể chi là một số biếu hiện
+0.123	0.159	0.744	không có liên quan gi tới học thuật, nhưng khiến ngườn ta trong
+0.123	0.135	0.745	dung. Ví du như thống một giải đua xe. Đây la du ở xà hội hiện đai
+0.478	0.097	0.386	TRUNG CHÁU TỪ VI ĐẢN BÔ - TAM HỌP PHẢI

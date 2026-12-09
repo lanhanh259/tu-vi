@@ -1,0 +1,23 @@
+0.212	0.918	0.283	caich hien hoa, l& do, va co li tinh.
+0.271	0.872	0.379	Cung thien di Hoa Khoa nhjp cung tat ach：
+0.271	0.847	0.517	Rit co duyen vi nguci chung quanh, stc khde tat, gip nhies
+0.216	0.830	0.342	auy nhan, d& duoc trrong bdi quan tam.
+0.268	0.807	0.480	dben ngobi c6 tSm tinh t6t, tim trang On dinh, it nan tai.
+0.279	0.762	0.368	Cung thicn di Hoa Khoa nhip cung no bic
+0.279	0.742	0.502	Giao du voi ban be hitn hoa, l d6, co quy khf, co li tinh, a
+0.212	0.718	0.327	nhieu tro luc, co the giup do lin nhau.
+0.271	0.697	0.517	Anh chi em quan tm lin nhau, doi xir voi nhau rit sot, it co
+0.216	0.675	0.164	chuyen tranh chip.
+0.271	0.652	0.357	Ban be phin nhieu deu c chit tifng tm.
+0.271	0.608	0.398	Cung thien di H6a Khoa nhip cung quan l0c：
+0.271	0.518	0.383	Ve ching hoa hop, it co chuyen tranh chip.
+0.271	0.475	0.409	Cung thien di Hoa Khoa nhip cung dien trach：
+0.275	0.452	0.509	Thubng co co heil di ra ngoal, sinh hogt gla dinl vui ve, c
+0.212	0.385	0.141	yen o que nhi.
+0.283	0.338	0.383	Cung thien di Hoa Khoa nhip cung phic dirc
+0.283	0.318	0.498	ka ngoai c tam tinh tot, co the huing phurbe, lam cong vie
+0.212	0.297	0.123	khd mhan ha.
+0.268	0.275	0.524	Ding tien co ke hoach ro ring, co the can dai thu chi， “ai
+0.208	0.252	0.234	vin" binh 6n, it song gio.
+0.212	0.092	0.033	400
+0.494	0.097	0.297	TRENG CHAU TI VIDAU SO -TCHOA PHAI

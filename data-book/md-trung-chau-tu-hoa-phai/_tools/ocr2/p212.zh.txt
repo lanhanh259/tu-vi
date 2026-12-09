@@ -1,0 +1,35 @@
+0.313	0.919	0.377	Duong, con cung tai bach chi c6 mot sao van nhugc nhu Thiin Ding
+0.313	0.899	0.377	hai Am, Van Khic, trir phi van trinh chuyin bith gip dupc "quy
+0.308	0.875	0.387	nhan tri ki"， neu khong se c6 tim trang "c thi ma khong gip thoi".
+0.305	0.855	0.390	hofc chim dsm trong cim gibe c6 d6c vi tur dinh gis cao vE bdn thin，
+0.308	0.833	0.387	thjim chi la odn khi ngit troi, thai d6 dsi voi cong vifc se rat t,cing
+0.305	0.811	0.269	khong phai la doi tupng duoc cap tren ura thidh
+0.349	0.790	0.346	Nhumg nfiu trong chc sao d cung thi bach co mot sao H6a Ki.
+0.308	0.769	0.387	thi ngubi nay se vi kitim tifn mi khong ngai vat va, kh6 s6, hom nia
+0.305	0.749	0.390	con co the dimg vimg trong chon thi phi rde roi，. nhumng aifu dit bift
+0.308	0.726	0.387	la. ngwbi nay khong sq trot, cing khdng so dat, mb chi sp phgm
+0.349	0.685	0.346	Thuong nhan khong thliy kitin duoe tifn, thi co thE 16 wtin.
+0.305	0.662	0.390	khong giding nhur ting Iop di lim huing huong, nhumg truing hop di
+0.305	0.640	0.390	Iam viec mh thu vin khong au chi cing khong phii la khong co. Neu
+0.305	0.618	0.387	cir cl lly chc sao o cung thi bach dE gili doln chc truong hop niy thl
+0.305	0.594	0.390	rit guong 80O, Lai gih thie, nguoi :at bult kifimn ten nfu cing rat biet
+0.305	0.574	0.390	tieu xai tien, tham chi co ngwbi "in trube tra sau？， thi Lam suo thinh
+0.310	0.552	0.379	wguoi co tien? Rht nhifu nghe sf kifimn duoc rit nhifu tien, nhung hg
+0.313	0.532	0.377	in chim trong mot dong nol Chc tinh huding nay c6 gidi doin Ei
+0.305	0.508	0.126	cung tai bach khong？
+0.349	0.487	0.344	Cung tai bach chi lh "cia ngo" trong quh trinh ten bac ra vho.
+0.305	0.463	0.390	Chc ban phai xerm xet tGng hop bin cung huyni de, nie niz, tal bach
+0.305	0.443	0.390	va dien trach, mot co the dua ra luin gili tinh IE vE che viin de llen
+0.305	0.421	0.208	quan diin tien bac nhu di niu o trin
+0.349	0.380	0.326	2.5.3. Xem khuynh huong nghe aghifp tir cung tai bach|
+0.349	0.337	0.177	（1） Anh huing cia chinh tinh：
+0.349	0.315	0.346	Ngay nay khoa hoe ki thujt, thong tin, gico thiong vin tai deu
+0.305	0.293	0.390	tien be rat nihanh, ap luc cia vifc rit ngin khoing cach thoi gian va
+0.305	0.271	0.390	khong gian Lam cho nguoi u phai ching mjt. Ngoai ve s6 co the lam
+0.305	0.251	0.390	cho ban tro thanh giu co trong mot dem, co nhifu cing vifc khic
+0.305	0.227	0.390	cing co the khith cho ban trong mnjt ngiy, mjt thaing, hay mot nim
+0.305	0.207	0.390	co the duoc xtp vio hang chc dai gia Chc co hfi nay c6 xuat hifn
+0.305	0.185	0.390	thoang qua trong cubc sing cia ban khing？！ Hay ban chi la nguoi
+0.305	0.165	0.390	vira ham mi vira ganh ti thinh tuu cia ngubi khbc？！ Liic gip co hoi
+0.305	0.118	0.023	212
+0.497	0.123	0.197	TRENG CRAN TE NI DAUSO-TI HOAPHAI

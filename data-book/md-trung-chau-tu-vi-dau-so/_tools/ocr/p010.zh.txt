@@ -1,0 +1,37 @@
+0.193	0.958	0.695	Trum man l9Nl. trow Rioi nghien cuu Dau So con co ba
+0.112	0.933	0.779	Fgunt kha noi tieng khic la Luc Di Cing it 书公，Khong Nhat Xurong
+0.113	0.907	0.382	礼日品，Chung Truc Lim 性原茄.
+0.191	0.885	0.701	Co the noi truoc thap nitn 80 cua the ki 20. Tir Vi Dau 5o
+0.111	0.860	0.779	giong nhu dang o Irong tho: ki tien phuc.cho dtn nim 1982, Tir W
+0.113	0.838	0.777	Diiur Sii rin thurycin 紫亂子社新治 cua Tue Tim Trai Chu恩心考主 n
+0.111	0.810	0.776	dn. gioi nghiin ciru Diu So moi noi con song gi6 mgnh kco dai hon
+0.113	0.785	0.775	10 nam. Trong qud trinh nay, nhieu phuong dien bi truyen an tang
+0.111	0.762	0.489	cun Tu Vi Dau St di dugc dura ra anh sang.
+0.195	0.737	0.692	Nguoi giy anh hurong som nhat o giai doan nay co thE noi la
+0.111	0.712	0.774	Tue Tam Trai Chu, ten tuoi cua ba co an hugng rat sau trong phin
+0.111	0.688	0.774	Icin dos gia o Dai Loan va Huong Cing Truroc nam 1980, nguti hoo
+0.111	0.665	0.778	Diu Si phin nhieu tham du cac lop hoc nho la chinh, nhung tir liic
+0.115	0.640	0.770	Tue Tim Trai Chi bat diu ban luin Diu So trin bao, giong nhur da
+0.113	0.615	0.776	thii vao Bau 56 mot luong sinh khi moi. Tue Tam Trai Chu di sir
+0.113	0.591	0.774	dung ngon ngir thurong ngay de hieu de giai thich Dau s6, khien
+0.115	0.566	0.774	nhing dieu co truyEn kho hieu tro thanh rat dung di. B6 saich Tie wi
+0.115	0.541	0.770	Ddi So tin thucyin co the noi la rat thinh cong vi sau ba viet them
+0.113	0.518	0.773	nhiEil cuon khac' cing deu thanh cbng. Su thinh coing cua bo sich
+0.115	0.493	0.772	Tir Wi Dfiu St hin Phayint khong phai la ngau nhitn, no da lam cho dic
+0.113	0.468	0.773	gia thoi aiy co thE tu lip menh ban va tur minh phin tich timng cung
+0.113	0.442	0.772	Nhumg do bi ding cach giai doan timg cung cho de hitu, nen cing
+0.113	0.420	0.770	khien nguat doe de hiEu lim ve ki thuat va quy tie huan doin Dat
+0.111	0.394	0.777	56. Tom lai. doi rugng cua ba la dai ching pho thong. vi way co mat
+0.110	0.369	0.775	han che, khong di sau vao su tinh b cia Dau So, nhumg cing khong
+0.111	0.349	0.285	phai la khing co tuyer ki.
+0.190	0.323	0.695	Tu loc Dau 56 bit du dupc xem trong. nhieu tic phaim Diu
+0.108	0.296	0.777	5di ra doi, thuyel cua cac nha tram hoa dua no. Mot so thi giang gii
+0.108	0.273	0.779	tam phap co truyin, mot s6 thi chi truong Dau 56 va Tir Binh phai
+0.108	0.250	0.779	hep tham chifu, mgt so thi than bihnda, mang Diiu sd gip chung viri
+0.110	0.224	0.778	tin giao, mot s6 khdc thi nuyen b6 minh duge truyen bi phap chep
+0.110	0.199	0.773	lay cua tien su, v.v.. Trong s6 nay ding chu j co nhimg nguoi sau
+0.111	0.182	0.055	diy：
+0.188	0.150	0.698	• Ngo Tinh吴情，ding liEc sich cia Gng ngay nay hSu nhur da
+0.109	0.097	0.290	' Xun ztm e mue sach tham khie
+0.111	0.059	0.029	14
+0.471	0.053	0.412	TRUING CHAL TU VI DAU SO-TAM HGIP PHAI

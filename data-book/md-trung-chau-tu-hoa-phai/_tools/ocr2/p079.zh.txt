@@ -1,0 +1,33 @@
+0.308	0.897	0.359	1.11. KHAI NIEM TAM PHUONG NHAT THE TAM DIEN
+0.349	0.854	0.346	Cung vi chi ve khi s6 lh aung quan lfc, cung vi chi ve giao
+0.308	0.832	0.390	dich thue hitn la cung tai bach, va cung vi chi ve hinh turgng cia
+0.308	0.810	0.387	menh tgo lha cung menh, day lh co bdn thuong thire de lujn doin
+0.308	0.788	0.387	menh bin Tir Vi Diu S5） Lay aim tra lam vi du ngooi hinh cia Sim tral
+0.308	0.769	0.387	Lh do cung minh bifu thi gis tifn cia Sim tra lh do cung tai bach bieu
+0.308	0.747	0.385	thi gih tri df giao dich con chit laong cia Sim tra cao thiip thE' nio）
+0.308	0.726	0.387	tham chi tudi tho cia no cing la do cung quan We chi vEf khi s5 bieu
+0.308	0.702	0.387	thi. Nhur clc bon da biet, ba cung mfnh tai quan la "nhat the tam
+0.305	0.682	0.390	dieni"， cho nen lic phin tich dai vin bin va luna nitn ban, cin phai
+0.308	0.658	0.387	xem xet moi llen he cia ching Vi du rhu, sung.mbnb.cia dal vin
+0.308	0.640	0.387	phi Hoa Loe nhip cung Din, cung thi bach cia dyi vin phi Hoa Lie
+0.308	0.616	0.387	nhap cung Ti gis thiet Thdi Tuf huru niln o cung Sinu, do lh noi menh
+0.308	0.594	0.387	5g0 nim nay Iuu nien o vio hoin cinh co song Hoa Lic giap menh，
+0.308	0.571	0.387	Lh tuong phu sie tir hift, anh em thin thiet. ch nha hoa hop wul ve. Ig
+0.305	0.551	0.390	hon sia dai vin gidp cung Iunu nitn l hifn tuong "the tc dong
+0.308	0.530	0.387	dung'. lue dao cia no khing, manh Lm Lai gih thiet, cung Siru 2l
+0.308	0.507	0.387	Song Ki gip cung hung tuong cua no cing khong phbi lh kong
+0.308	0.487	0.387	gidi duoc ma difu ding lo Ling lh H6a Ki nhlp cung thien di cia Juru
+0.305	0.465	0.390	nien, do moi la chuyin Int Nhumg day vin la rthf tc ding dung"，
+0.308	0.443	0.382	di chin phin chet cing vin con mnft phin co hfi sding Hubing hd
+0.308	0.421	0.385	cung co H6a Khoa ［dai vin） lh vi tri then choit. cho nen khong cir
+0.308	0.399	0.387	phai Ig Neu cung menh cia dai vin phi Hba Lic nhbp sao A o cung
+0.308	0.377	0.385	Siru, ma H6a Ki ［luu nien） cing nhip sao A o cung Sinu, do la "dung
+0.308	0.355	0.385	xung the . “Hoa Ki phs Hoa Loc , hung tuong khong phai nho. Lud
+0.308	0.335	0.387	nby phai xem cung Sinu l cung chie gi cia dai vin, boi vi sur col
+0.308	0.306	0.387	hyrg tuvng xult hitn se ben guan mnst thile voh oung Sinu dai vain
+0.349	0.271	0.346	Trin Ia thuit mot tfu tiet trong ki thujt giai doin minh bian，
+0.308	0.247	0.387	chi cin hifu duoc tir hoo Idai van） thc ding din cung Iunu nien lb thk|
+0.305	0.227	0.390	tic ding dung, con ti hba ［luru nitn］ the ding din cung dai vin la
+0.308	0.207	0.387	dung tic ding the. Dung phin tro the, hose dung xung kich the se co
+0.308	0.185	0.374	anh huing manh hon rat nhieu so voi tinh trang the tic ding dung.
+0.346	0.163	0.349	Lai gih thiet cung minh cis dsi vin phi H6a Lic nhip sao A

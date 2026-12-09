@@ -1,0 +1,36 @@
+0.308	0.919	0.387	Diu S6, tih hoe lh bieu thui cho thc dung khoi ding sirc sing cia toin
+0.308	0.897	0.079	bo menh binl
+0.349	0.854	0.156	Cung quan loc c LicT6m：
+0.346	0.833	0.346	• Loe TOn thube am th6, tinh th6 don hju, ving ving mis
+0.308	0.811	0.385	mac nhung khong xir sur blng tinh cim; tinh tho "thu vao"， ua tinh
+0.308	0.790	0.385	ma khing ua ding, hon hju ma khong troi nsi phi phitim. Cho nin
+0.308	0.769	0.385	Loc Ton o cung quan Iie phin nhifu co thf lamn mnot nghE lu dai
+0.308	0.749	0.387	bso thi, cain than, tusn tu tifm tith la dke sle cia Loe Ton & cung
+0.308	0.724	0.051	quan Ie
+0.346	0.704	0.346	•Gih thiet chc sao o cung tai bech tifin mgnh va mau, vay Ld
+0.308	0.684	0.385	Ton o cung quan Ie se phat huy cong dung On dinh de doi Igl, lam
+0.308	0.663	0.385	cho menh tao khong dtin nbi rol quf dao quf xa holc c6 nhimg hanh
+0.308	0.634	0.383	Aigg not ra ngodi chouEn tke hay aoy phamn duos hifu ngoti cimg
+0.308	0.618	0.033	nhen
+0.346	0.598	0.346	• EQ cia Lie TOn lh trung thuc. khdng aot ngit phong tha.
+0.308	0.576	0.385	khong tien manh va mau, co the dung nap nhimg thdr khac tinh cha
+0.308	0.556	0.385	hay khdc noi dung, khong kit be kit phil. gibi bio ve bin thin. gic
+0.308	0.534	0.385	mot khoing cich thich ding voi moi ngubi, khdng giao du qus than
+0.308	0.510	0.385	thiet, qus nhift tinh, cing khdng cy tuyit hay qud xa cich moi
+0.308	0.488	0.036	ngwoi
+0.346	0.466	0.346	• Lie Ton co tinh chat ving ving, khing c6 hio khi hay chi
+0.308	0.443	0.385	Ion mudn dot phd lam thay d5i hitn trang, ki ve thi thanh ma bat
+0.308	0.423	0.385	loi vE mo ring cuong thd. Cho nin se co hifn tuyng mii vui vei sur
+0.308	0.401	0.385	an nhan, trir phi van bat dsc di, lh thor the bdt bufc, khong cin cich
+0.308	0.379	0.159	nbo khic, moi chiu thay 4Gi.
+0.346	0.355	0.349	•Trong bat air vw bitn ding bat Iori nbo nguil co Loc Ton o
+0.308	0.335	0.385	cung quan lfe cing dfu rit it bi inh habng. Lic troi sip, ho cing co
+0.308	0.313	0.385	the ne qua mot ben, nhung it co tinh thin tiln thd, vi vay nen lam
+0.308	0.291	0.259	nhing nghe nghitp 6n dinh va da quen thufk.
+0.349	0.271	0.346	- Lie Ton luon bi hai sao Kinh Duong vi Di La giap cung
+0.308	0.247	0.385	kiEim che, cho nin nguyin nhin thii thanh thuing thuring la vi thitis
+0.308	0.227	0.385	co hoi doe pha vong viy, hoic vi nhin 15 hoim canh nen vo tam，
+0.308	0.204	0.385	khong cach nao hoic khing chiu lam thay doi hitn trang. Di muon
+0.308	0.182	0.385	cai sira hay mubn co tpo tac lom mit phen thi cing can phai co Thitn
+0.308	0.160	0.385	Ma dong cung hoic sao Hba Lix ding cung hay o doi cung kich
+0.495	0.120	0.197	TRLNG CHAE TE VI BAUSO -TU HOA PHAT

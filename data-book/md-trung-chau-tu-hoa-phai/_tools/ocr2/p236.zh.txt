@@ -1,0 +1,36 @@
+0.349	0.919	0.151	Cung tai bach c6 Cur Mim：
+0.346	0.897	0.349	Co nang luc quan sat, tai noi chuyin ciing cuc ki t6t, c6 tai
+0.305	0.877	0.390	danh gis ve am thuc, thich hop voi nhing nghe nghifp cin phai
+0.305	0.854	0.390	dong khiu, dong nbo, co tinh canh trarh cao do nhu thay giho, giho
+0.305	0.833	0.390	sur, luit sur, quing ba, mo ring thi truing nhkn vien bin hang, vin
+0.305	0.811	0.390	hoa, xuit bin, hofe mju dich xuat nhip khiu, dpi li bdn hang, moi
+0.305	0.790	0.390	gioi mua ban chuyin nghitp, quan he cing cing, bao hiEm, habng
+0.308	0.771	0.387	din vien du lich, nghe thust bifu diln, fm thuc, v.w...deu rat thich
+0.305	0.749	0.390	hep. Nhumg Cur Mon d& bi bai xich cin phhi irinh hoa xust phat ti
+0.305	0.727	0.059	cli mitng/
+0.349	0.684	0.182	Cung tai bach co Thien Tuong
+0.349	0.660	0.346	Thien Tuong co tinh bao thu, ving vang nhiet tam, xem
+0.305	0.638	0.390	trong hinh tuong ban thin, co duyin vdi ngubt chung quanh, mot
+0.313	0.616	0.377	iot kheng lo y thuc thich hop vor nhimg nghe nghitp co tinh phos
+0.310	0.596	0.379	w. moi gioi, luit su, thol trang , Lam dep, quin li tai chinh, du lich，
+0.305	0.574	0.390	nghi mit, trang hoing, hole lam dai l cho chc thuong phSim nai
+0.305	0.552	0.390	Heing thuing thubng Ih nguti co thu rhdp cao, nhumg khong tinh
+0.305	0.530	0.390	todn tiEn bec, Igi rat nhift tSmn, vi viy cin cha g cic hoa don tinh tien
+0.305	0.508	0.313	vi mon no tinth chm, tranh dimg ra Lam nguot bbo Lnh
+0.349	0.465	0.179	Cung tai bach co Thien Luong
+0.349	0.443	0.346	Thien Luong Ih "dim tinh （sa0 che cho）， o cung ti bpch phin
+0.308	0.423	0.387	nhieu khong lo vE tien bec, di duge thira kE s6 nghitp hay gia sin
+0.308	0.399	0.382	cua cha me, thuong co cua bat ngo, neu lam viec trong co cau cong.
+0.308	0.380	0.385	phai trinh loi duno mht mosn hi 4di cia sau gidp ngwbi ta, nhan
+0.503	0.357	0.192	“ chuytn mbn de kitim tien, binh
+0.503	0.335	0.192	•thien kifin gibi qubn Ii tai chinh：
+0.503	0.313	0.192	：oo vin diu tuo, quin li tai chink，
+0.505	0.291	0.187	khokn, tu phip, y lifu, tin giso，
+0.505	0.269	0.190	at.gito duc, v.v... nhung khong
+0.382	0.261	0.013	du
+0.313	0.185	0.090	thuimg o trotte
+0.508	0.185	0.187	Thai sing, dam mgo hifm, khing
+0.313	0.165	0.103	thich hep woi cac
+0.508	0.163	0.185	k o thuc hifn duoc lf tuing hay
+0.313	0.118	0.023	234
+0.508	0.123	0.185	tNG oie ri veius6.TiwoA PiLI

@@ -1,0 +1,35 @@
+0.308	0.916	0.382	phu mau cia dai van, la y tuong: o6 the nho truing boi holc cha me
+0.308	0.896	0.385	ma thinh hon. NEu cung phu the cia dai van phi H6a Lic phi nhip
+0.308	0.874	0.387	cung quan lfc cia dai vin, lh y tuong: o the do cuong vi cing vifc
+0.308	0.852	0.387	hosc do c6 qua lai trong cing vifc ma tim dupe nguii ban doi cia
+0.308	0.830	0.033	minh
+0.349	0.786	0.285	Cung phu the co Thit Sit, Phi Quin, Tham Lang：
+0.349	0.764	0.346	Co khh ning rat coo minh tao se thinh hin chop nhodng. con
+0.308	0.742	0.387	chd vE dly xung ding trong subt qus trinh tinh yeu hon nlhin. Tinh
+0.308	0.721	0.385	huong ket hon chop nhodng con bao gom iuc cung menh cia dal vin
+0.308	0.700	0.385	c6 Hoa Lic, H6a Khoa, Hoa Ki cin cung phu the cia dai vin c6 H6a
+0.308	0.678	0.387	QuyEin, boi vi Hoa Quyin co tinh chat chi trong hifu suit, tke chitn
+0.305	0.658	0.059	tc thinh
+0.349	0.613	0.344	Neu ban cin ding ding trin con duing tinh duyin hin
+0.308	0.593	0.382	nhan, tia chura dugc ngubi ban doi I tuoing, sot nhat Ia quan sal
+0.308	0.569	0.382	menh ban cua minih, xem trong cung tam hop （oung menh, cung ta
+0.308	0.549	0.385	bach, cung quan Ifc） cia hinh han lunu niin, thiy cung nio c6 t5 hop
+0.308	0.527	0.385	sad dio hoa nhieu nhat, thi nen lot dung tho gian do ma di tim/
+0.308	0.507	0.385	ngubi ben of ki thae tinh yfu. Neu so sinh che nhom cung nhr
+0.308	0.485	0.382	nhom Than Ti Thin, nhom Hol Mo Mul, nhdm Ti Dfu Sinu, nh6m
+0.308	0.463	0.385	Din Ngo Tuat, nhom cung tam hop cia luu nitn nlo c6 sao dho hoal
+0.308	0.438	0.385	nhieu, Nic dein nien huan cia nhoan cung tamn hop nly, ban nen tham
+0.308	0.418	0.385	du nhieu chc cufc gip go xi giao, se de gip duge doi tugng thid
+0.308	0.399	0.382	hop. Nhumg, tinh huding hon nhin cia ngubi hitn Cai rat ki la. nitt
+0.308	0.375	0.385	chi don thuin cin ci cung mfnh cia hunu nitn xust hifn sao dao hos
+0.308	0.354	0.387	de dodn dinh hon nhin, thi ro ring la chura di, ma con phhi ding
+0.308	0.333	0.387	thoi xem xet cic cung aia dai vin va ckc sao phi h6a mdi chinh xac
+0.308	0.308	0.382	hon. Thong thuong ma noi, hanh han din dai van thiz ba hay thir tu
+0.310	0.290	0.382	nEu chc cung cia dai vin tuong, quan din tinh duyin hin nhin （nhu
+0.310	0.266	0.382	cung phu the, cung ti nir, cung diEn trach, via cung phic dirc） xay ra
+0.308	0.246	0.382	sur vifc, tat nhien se lien quan din tinh cimn hin nhin. NEu trong cik
+0.308	0.222	0.382	cung tuong quan co nhifu cat tinh tik linh, cung han luu nien lod
+0.308	0.202	0.385	thaiy Hing Loan, con chitu hbi cat tinh dho hoa d chc cung tuong
+0.308	0.180	0.385	quan, thi dieu kifn hon nhSn thinh Ifp ds xfe dinh khi ro.Ngodi ra，
+0.308	0.160	0.382	doi tupng hon phoi cia mbi ngubi, phin nhifu tuing mgo, tinh cac
+0.495	0.116	0.197	TRLNG CHAU TE M DAU SO -TU HOA PHLAI

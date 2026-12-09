@@ -1,0 +1,36 @@
+0.143	0.931	0.728	cũng co phá tân, thật hại. Nhưng nêu "Liêm Trinh, Phá Quân" thảy
+0.141	0.908	0.732	càc sảo sảt, kị hội hợp, thì phá tán, thất bại đa đoan, một đỏi cùng
+0.143	0.887	0.732	khôn. Nếu lại gắp thêm Đại Hao, thì nghèo đến độ không có đất để
+0.140	0.863	0.099	cẩm dùi.
+0.218	0.843	0.655	"Liêm Trinh, Thiên Phú" gặp Lộc Tồn, Thiên Mã, lại gắp
+0.139	0.819	0.736	thêm Văn Xương, Văn Khúc, Thiên Khôi, Thiên Việt, chủ về một đời
+0.139	0.797	0.736	giàu có sung túc. Nếu không có sao cát, thì gia sản vào bậc trung: gập
+0.138	0.773	0.357	các sao sát, kị thì chủ vẽ thất bại.
+0.213	0.752	0.662	"Liêm Trinh, Tham Lang" rất ưa có Hòa Tinh hoặc Linh Tinh
+0.136	0.730	0.737	đồng độ, hội chiếu cũng cát, chủ về có nguồn tiền tài bất ngờ; nêu
+0.135	0.706	0.740	không, cũng chủ về hoạnh phát hoạnh phá. Nếu lại gặp thêm sát tinh
+0.133	0.683	0.742	thi chủ về phá tán, thất bại càng nặng. Nếu gặp Hóa Kị, thích hợp gia
+0.133	0.660	0.742	nhập quân đội hay ngành cảnh sát, hoặc làm nghề phẩu thuật ngoại
+0.133	0.637	0.742	khoa, nha khoa; hạ cách thì làm đỗ tế, như vậy có thể tránh hung
+0.131	0.615	0.742	hiểm; có cát tinh hội chiếu còn cha về dư giả, nhưng không nên đầu
+0.131	0.591	0.536	ca, cũng nên để phòng vì sắc mà phá tán, thất bại.
+0.207	0.547	0.156	(7) Thiên Phủ
+0.209	0.521	0.667	Thiên Phú là kho tiền, thủ cung tài bạch, chủ về có thể tích tụ,
+0.129	0.497	0.439	vi vậy phẫn nhiều đều giàu có, sung túc.
+0.216	0.475	0.663	Nếu hội Tá Phụ, Hữu Bật, Lộc Tốn, Hóa Lộc, gặp thêm Tử
+0.129	0.451	0.363	Vi, Vũ Khúc là cách cục cự phú.
+0.207	0.427	0.667	Thiên Phú ở cung bình nhàn, trước thì gian nan sau mới có
+0.127	0.406	0.094	tiên của.
+0.205	0.380	0.669	Thiên Phủ gặp Địa Không, Địa Kiếp, Đại Hao, cũng không
+0.125	0.357	0.752	chủ vẽ phá tán, thất bại, mà chi chủ vẽ mỗi khi tiến vào ắt đồng thời
+0.123	0.335	0.152	sẽ có hao tôn.
+0.205	0.311	0.676	Nếu Thiên Phủ có Kinh Dương, Đà La, Hóa Tinh, Linh Tinh,
+0.123	0.289	0.756	Thiên Hình hội chiếu, chủ về vì tiến bạc mà dẫn đến tranh chấp, hoặc
+0.123	0.265	0.220	dính đến kiện tụng.
+0.199	0.220	0.142	(8) Thái Âm
+0.201	0.195	0.678	Thái Ấm chủ vẽ phú, vi vậy khi thủ cung tài bạch thì chủ vẽ
+0.119	0.169	0.084	du giá.
+0.201	0.146	0.680	Thái Ảm nhập cung miếu, tương hội với Lộc Tồn, Hóa Lộc,
+0.117	0.123	0.643	Tá Phụ, Hữu Bật, Văn Xương, Văn Khúc, là mệnh giàu có.
+0.478	0.078	0.402	TRUNG CHÂU TỪ VI ĐÂU BỐ - TAM HỢP PHẢI
+0.111	0.067	0.045	294

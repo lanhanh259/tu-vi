@@ -1,0 +1,28 @@
+0.308	0.919	0.385	dien trach Ih noi quy ve, cho nin cung phu the trong truing hop nay
+0.308	0.897	0.387	co lien quan den tai kifp cia co the, xem cac co quan tren than the co
+0.308	0.874	0.385	Gn dinh khong: neu cung phu the bi kihbc thi thin hoin bat an, anh
+0.308	0.852	0.385	hurong den su nghiep va hon nhin, la nguyin nhin de benh tit nay
+0.346	0.788	0.336	- Cung vi phic dirc cia cung tit ich lip thii onc la cung tir nir
+0.346	0.764	0.349	Xem phuc khi cia co the, tic la xem tinh trang huong thu va
+0.308	0.744	0.385	sire khoe tinh duc, vi cung tir ni lh cung vi dbo hoa, chi vE hoat）
+0.308	0.722	0.385	dong tinh duc. Tren thuc te, iuc can cung tu ni phi hoa nhap cung
+0.308	0.700	0.387	menh cia nguyin cuc lh y tuong: ben ngoii co suc thu hat, quytin ro
+0.308	0.680	0.387	dio hoa: con lic can cung mfnh phi hda nhip cung tir nG, thi surc thu
+0.308	0.658	0.246	hut dho hoa lh cua chinh ban than menh tao.
+0.346	0.614	0.349	• Cung vi phu mlu cis cung tit ach Llp thsi cvc lh cung tai
+0.308	0.594	0.031	bach：
+0.349	0.571	0.346	Co the xem tinh hinh di truyen ve suc khoe, xem the chat co
+0.308	0.549	0.246	the tot hay xfiu, tinh trang kitn todn the nho.
+0.349	0.505	0.187	1.8.7. Cung thien di lap thai cue
+0.349	0.465	0.092	• Cung thien di：
+0.349	0.441	0.346	Ding de xem cinh ngo gip phai o ben ngodi hay o noi xa, tirc
+0.308	0.421	0.387	khing gian hoat dfng cia minh tao ldc 6 ben ngoil; cing ding dE
+0.308	0.399	0.290	xem cich nhin cia menih tao vE viln cinh tuong bai.
+0.346	0.355	0.349	• Cung vi huynh df cis cung thien di lip thsi cuc la cung no
+0.310	0.333	0.026	bic：
+0.349	0.313	0.346	Co the xemn vE hoa phic va tinh hinh tic dong Lin nhau trong
+0.310	0.290	0.262	quan he giao te lic xuat ngoai hay o bin ngoai.
+0.346	0.246	0.349	•Cung vi phu the cia cung thien di lap thhi cuc ia cung quan
+0.310	0.224	0.023	1c
+0.349	0.204	0.346	C6 the xem thhi do xi su va hinh vi xir li cae tinh huding tinh
+0.310	0.182	0.192	cim lic a ben ngoii cia minh tpo.

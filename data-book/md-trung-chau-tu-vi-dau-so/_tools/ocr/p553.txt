@@ -1,0 +1,33 @@
+0.131	0.936	0.226	trăm nghể đều thông.
+0.201	0.915	0.115	- Chú giải:
+0.203	0.890	0.513	Đây là nói gặp Phá Quân, Hóa Kị, và tứ sát tinh.
+0.199	0.847	0.160	- Nguyên văn:
+0.203	0.823	0.362	**#F#******.
+0.201	0.800	0.648	Tham Lang Vũ Khúc đông thủ thân mệnh, vô cát mệnh phản bất trường.
+0.199	0.778	0.142	- Dịch nghĩa:
+0.201	0.753	0.661	Tham Lang Vũ Khúc cùng thủ cung thân hay cung mệnh,
+0.129	0.732	0.446	không có sao cát, chủ về mệnh không thọ.
+0.199	0.709	0.115	- Chú giải:
+0.201	0.685	0.641	Đây là nói không có sao cát mà còn gặp Kinh Dương, Đà La.
+0.197	0.640	0.162	- Nguyên văn:
+0.201	0.618	0.361	* *****W, i*t0w=*.
+0.201	0.594	0.624	Tham Vũ Phá Quân vô cát diệu, mê hoa luyến tửu dĩ vong thân.
+0.197	0.571	0.146	- Dịch nghĩa:
+0.197	0.549	0.665	Tham Lang, Vũ Khúc, Phá Quân, không có sao cát, chủ về
+0.127	0.527	0.329	đam mê tửu sắc mà mất mạng.
+0.197	0.501	0.117	- Chú giải:
+0.201	0.479	0.661	Gặp các sao đào hoa mới đúng, gặp sát tinh chỉ chủ về nghề
+0.127	0.454	0.099	thủ công.
+0.199	0.409	0.160	- Nguyên văn:
+0.201	0.364	0.660	Tham Nguyệt đồng sát hội Ca lương, tham tài vô yếm tác kinh
+0.127	0.339	0.078	thương.
+0.197	0.316	0.146	- Dịch nghĩa:
+0.197	0.296	0.666	Tham Lang, Thái Âm, Thiên Đồng, sát tinh hội Thiên Cơ,
+0.127	0.273	0.721	Thiên Lương, chủ về tham tiền, làm ăn kinh doanh không biết chán.
+0.199	0.246	0.120	- Chú giải:
+0.201	0.227	0.662	Xem các mục liên quan đến cách cục "Cơ Nguyệt Đồng
+0.129	0.202	0.253	Lương" trong sách này.
+0.201	0.155	0.158	- Nguyên văn:
+0.205	0.133	0.337	TO*ARM,33***3*.
+0.471	0.094	0.392	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI
+0.127	0.084	0.041	556

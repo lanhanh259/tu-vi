@@ -1,0 +1,36 @@
+0.212	0.918	0.576	trong cuoc song hien thuc la thuong thay it duoc bac truong boi che
+0.216	0.897	0.576	cho, lic con nho khong biet tran quy va nam bat co hoi de hoc tip.
+0.212	0.875	0.580	binh thuong khong biet "lam bo lam tich"， nguoi nhur vay lic burbc
+0.212	0.852	0.580	vio xi hoi lam vife thuong thuring se d tuytin dau doi difn tructitp
+0.212	0.830	0.532	vdi sur xung kich, it duoc huong tac dung bio ve cia H6a Khoa.
+0.271	0.807	0.520	Truing hop Ta Phu, Hin Bat d cung tat ach, thuong thay
+0.212	0.785	0.580	menh tao co thai d6 xir sur hii hoa; nhung neftu la Thien Phi toa thi
+0.208	0.762	0.584	thi phin nhitu la nguoi thitu khi do ung dung, nhan hau.. Xet d
+0.212	0.740	0.580	phuong dien huyen nghia, cung sat ach giong nhur mot cai kho l6m，
+0.212	0.718	0.580	ben trong no chira ki ttc, con chon gisu tiem ning cia menh tgo.
+0.212	0.697	0.580	dang tiee la bao nhieu nim nay c6 nhin di gillu kin, chi phat bieu ve
+0.208	0.675	0.584	strc khde vi benh tst, nhu ngubi c HGa Loc d cung tat ich se de phat
+0.212	0.653	0.580	phi... ma khong tiet l6 thuring thuomg cude doi cia ngubi nay thitu
+0.212	0.632	0.580	li tuong vi khong co phuomg hubng... Tuy la xem xet cic sao va tir
+0.212	0.610	0.580	hoa ctia can cung tat ach co the lugn dodn benh t8t co the, nhumg
+0.212	0.587	0.580	xem xet cung dien tracheling nhin ra diu m6i cia benh tst nim o
+0.212	0.564	0.480	dhu （cung ditn troch Ia cung vi tai bach cia cung tat 6c）.
+0.271	0.542	0.520	Cung tat ich con Ja noi chira nhang tri thic khong ding din.
+0.212	0.518	0.580	nhung cang co the chn cir cung niy de luan gidi tinh hinh giao du
+0.212	0.498	0.580	voi nguoi khhc gidi cia ngvoi phbi ngiu trude khi kat hon vh sau
+0.212	0.475	0.580	khi ket hon （cung vi tir ndr cla cung phu the）： mot cao thi Tir Hoa
+0.212	0.453	0.580	phai co the cin cur cung tat ach dE dofn doi tuong dho hoa （hay doi
+0.208	0.428	0.584	tuong tinh yeu） ds ket hon chua, hoic da timg pha hogi hon nhan
+0.208	0.408	0.208	cia ngubi khic khong？！
+0.271	0.363	0.346	（1） H6a Loc ［nam sinh］ lai tu H6a Khoa：
+0.268	0.342	0.524	Hoa Loc ［nim sinh］ o cung tat ach la "c6 chi ma kh6 thuc
+0.208	0.318	0.584	hien"， "kifm tfen khG khin". "co tinh cam nhung kh6 boc bach™， it co
+0.219	0.298	0.565	ham mu6n" & ben ngoil; menh tao theo duoi "tham vong" c6 mus
+0.219	0.275	0.565	ieu ro rit, nhung lai lam cho ngubi ta c6 cam giac sai Tim ho la
+0.208	0.253	0.584	ngubi "tiny himg". "ba phar; ho it khi nio th8 16 hoin toin the gici
+0.204	0.230	0.587	noi tam va noi chuyen voi doi turong tinh yeu. Hoa Loc ［nam sinh］ lai
+0.208	0.208	0.584	tu H6a Khoa la tu thuyet phue ban than, hop li hoa cuoc sing bat
+0.212	0.185	0.580	hop li. Cho nen, ngubi H6a Loc ［nam sinh］ lai ty H6a Khoa kha lanh
+0.208	0.163	0.587	nhat voi duc tinh, vat duc; d6 la noi luic tu Hoa Khoa phat tac, cho he
+0.208	0.143	0.584	khong phai la mau ngubi co be ngoai lanh nhat, tram tinh, it ndi ma
+0.494	0.098	0.301	TRUNG CHAU TU VI DAUSO -T（T HOA PHAI

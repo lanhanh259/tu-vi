@@ -1,0 +1,35 @@
+0.305	0.919	0.392	nghich dein "8°， vay cung phu the la cung vi "tuyet tin cia cung ni
+0.305	0.897	0.026	boc
+0.349	0.874	0.346	Cung ni boe, cung Phic dic, cung huynih de, cung tai bach，
+0.305	0.854	0.315	Ia tir chinh cia cung no boe tir chinh la"the. la "tinh”
+0.349	0.833	0.346	Cung n6 bos, cung phu miu, cung tir niz la tam phuong cia
+0.305	0.811	0.272	cung n6 boc: tam phuong la dung".lh 46ng-
+0.349	0.790	0.346	Cung vi "khi so" cia cung no boe la cung tie nir: cung no bic
+0.305	0.769	0.249	cing Ih cung vi "khi se cia cung phu mbe
+0.346	0.746	0.349	Mubi hai cung chis ra ban cung va doi cung, cung no boc la
+0.305	0.726	0.390	bin cung, thi cung huynh de lh doi cung "huynh no" hop Iai thinh
+0.305	0.704	0.279	thdi cvc, tuytin "huynh nor Ih tuytn "thinh tnu.
+0.346	0.663	0.213	2.8.2. Huyen nghta cia cung n6 bfc
+0.346	0.618	0.349	Bat dfu tr cung no bfe di nghich chifu kim ding h6 lh: Cung
+0.308	0.596	0.387	no boe - cung quan Ic P cung diin trach - aung phic dirc-
+0.305	0.574	0.390	cung phu miu - cung minh: a6 la boe thp tir thay - titp thu kitin
+0.305	0.552	0.390	thic di hoc - cam thu sifu ske vi teu hoa khikth thde - Lip nein
+0.308	0.530	0.387	ting chusin bi thm li trube khi di lam - thii dke hoe vi cing danh，
+0.305	0.508	0.390	vin bing. gily ti ching nhin - hinh tuong nGi bit. Diy la qud trinh
+0.305	0.487	0.390	timg bude tir trong ra ngolit: trong d6, cung tit ach vi cung no boc la
+0.305	0.463	0.228	phoi doi im duong gita trong va ngoil.
+0.346	0.443	0.349	Liy benh tit Lam vi du, cung tit ach lh phin noi ti, khong
+0.308	0.419	0.387	cich nio ding mit thuing ma rhin ra duoc benh tht G trong co the.
+0.308	0.397	0.387	Con cung no boc lh phiin duong cis cung tit bch, chimg trang cia no
+0.308	0.375	0.385	khs ro ring, chii vE nhing benh tit co the chin doin dupc bing cich
+0.308	0.352	0.387	quan sit tir ben ngoli, hofc benh ci sau khi phiu thust. Xet o quan
+0.308	0.333	0.387	diem y hoc hifn dal, cung nb boe chi vE nhimg benh di c6 benh sir，
+0.308	0.310	0.385	hodc nhimg chimg trang nghi ngo mi bin thin menh tao cam gisd
+0.308	0.290	0.385	dupc, vi du nhu benih tim mach, dau dsu, dau da diy, tri, nhot, rung
+0.308	0.268	0.233	toc. ghe lo, hfce Iao, hoje benh ngoii da...
+0.349	0.246	0.346	Ung dung thuyet im duong trong Diu S5 da che dinh ra rat
+0.308	0.224	0.387	li luan. Trong do, cung no bie ds lh ngu6n gfe cia tri thic, hoe vin，
+0.308	0.200	0.387	va cing li bifu trung cho nhimg benh at i6 ro boi vi moi mot cung
+0.308	0.180	0.387	c6 the vira lh durong lai wia lh Sm. Co le ban doe se cam thaly mo ha，
+0.308	0.158	0.387	vi nhing quan niem nay quh moi me doi voi ban, nhumg mot khi tim
+0.497	0.116	0.197	TRING CHU T/V DAU SO-TEMOAPIAI

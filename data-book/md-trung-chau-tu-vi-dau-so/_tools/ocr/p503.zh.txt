@@ -1,0 +1,64 @@
+0.230	0.937	0.101	Chuxii.
+0.219	0.916	0.643	Tu Vi ki Ti Me. ki nhat Ih hal cung Thin vi Tuat"Thidn l.n，
+0.138	0.895	0.717	Pin Ving". DAy Ih ndi eo them mno cAt cing nau Irunp ndn mdl phiAl.
+0.139	0.855	0.082	PHINPII
+0.324	0.852	0.101	PIGN TRACH！
+0.456	0.852	0.041	NII9）
+0.505	0.852	0.086	AU NGIFP
+0.643	0.854	0.035	MI！
+0.813	0.858	0.043	11AN
+0.142	0.842	0.119	Thkn Tefmg Auh
+0.326	0.840	0.119	TainIuongwde
+0.505	0.841	0.111	L.ifm Tilnhmidu
+0.507	0.829	0.099	Thdi SAn wami
+0.505	0.804	0.066	IhuenVi
+0.503	0.792	0.055	PeuHfat
+0.137	0.774	0.078	FHUMAU
+0.273	0.773	0.037	1HIN
+0.821	0.780	0.039	IAII
+0.322	0.770	0.355	Nan mcnt xinh wlb U1. nany 10. thfuu 2.
+0.138	0.761	0.088	L'w MBa hinh
+0.322	0.754	0.105	nanCmh T1
+0.684	0.762	0.082	kini tatu
+0.684	0.738	0.058	Iam 1al
+0.686	0.725	0.055	1hien1！
+0.138	0.693	0.051	MRNH.
+0.273	0.693	0.039	MAt）
+0.684	0.693	0.074	14IAtI
+0.813	0.695	0.043	1IAI
+0.136	0.680	0.084	Te Wi wnag
+0.684	0.681	0.111	Thifn Dong hlh
+0.135	0.667	0.115	TAas Leng Nlil
+0.136	0.656	0.074	Hng Lnan
+0.133	0.612	0.088	HIUINNII DR
+0.273	0.612	0.039	IIAN
+0.308	0.612	0.082	ru Tuf
+0.454	0.614	0.101	stniTrirN
+0.653	0.613	0.113	mTAINAC
+0.825	0.612	0.033	1K.MI
+0.136	0.599	0.107	Thtta Co vinm
+0.318	0.598	0.105	Thue Pha mide
+0.501	0.598	0.109	1hal Diomg han
+0.684	0.599	0.148	Va Khar hinh （uydi）
+0.136	0.588	0.097	Thai Am whdln
+0.682	0.586	0.103	Phe Uuln hlh
+0.682	0.574	0.076	DiaKhdng
+0.682	0.562	0.064	Die Kidp
+0.456	0.525	0.078	H.158
+0.205	0.477	0.158	•Nguyen vin：
+0.211	0.456	0.211	紫相质成，酒臣不义，
+0.209	0.432	0.415	Tie Tieng Thin Tudl. qudn thdn bat nghin.
+0.205	0.410	0.144	• Dich nghia：
+0.205	0.387	0.655	"Tir Vi Thien Tudng" d hal cung Thin hohlc Tuat, vul tol bAt nghia.
+0.205	0.365	0.119	-Chi gldi：
+0.207	0.343	0.187	Chi vfphdn bol.
+0.205	0.297	0.161	- Nguyen vin：
+0.209	0.275	0.261	紫徵根再同富，貴不可富，
+0.207	0.253	0.435	Tie Vi Lbe Ton aorg cung. quy bnt kid ngon.
+0.205	0.228	0.146	• Dich nghia：
+0.207	0.206	0.655	Tir Vi Lec TBn d6ng cung quy khang the noi het duyc. （xem
+0.127	0.182	0.154	hinh 159,160）
+0.203	0.160	0.121	•Chi gidl：
+0.207	0.139	0.544	d cung menh mot ding, h& Tir Vico mno loc la guy.
+0.476	0.105	0.388	TRUNG CHAU TO VI AU BO•TAM NOY PHAI
+0.121	0.096	0.043	506

@@ -1,0 +1,37 @@
+0.211	0.934	0.649	Dieu dac biet khien nguoi ta phai kinh ngac la, cung phu the
+0.135	0.911	0.724	Bap Hinu Bat ma khong gip Ta Phu; gap Thien Viet ma khong Bip
+0.133	0.890	0.726	Thien Khoi: gip Van Xuong ma khong gip Van Khic （cung menh
+0.133	0.866	0.725	Bp di 6 sao phu ta dieu, con gip An Quang, Thien Quy, Thien
+0.133	0.845	0.726	Quan, Thien Phuc, cho nen cuoc doi truoc sau deu co dia vi trong xa
+0.133	0.821	0.726	hoi）. Vuong Dinh Chi luon nhan manh, cung phu mau va cung phu
+0.133	0.800	0.726	the deu khong nen gap sao le, hien cung phu the cia ho Duong co ba
+0.131	0.777	0.687	sao le cing chieu, duong nhien cau tao thanh dieu kien nhieu vo.
+0.207	0.753	0.652	Lai xem cac tap dieu, gip Hong Loan （lai la "'sao le"）， Ham
+0.131	0.730	0.730	Tri, Dai Hao; cac sao dao hoa nay hoi nhap cung phic dirc, co the
+0.131	0.709	0.619	biet su hurong thy tinh than cua ho Duong thien vE nir sac.
+0.205	0.684	0.654	Cung phiic duc cua Duong Sam, tuy gip Thien Co Hoa L6c，
+0.131	0.662	0.730	nhumg dbi cung la Cu Mon, con bi Kinh Duong va Da La dong thdi
+0.129	0.639	0.729	chieu xa （cung Than vo chinh dieu, mugn sao cia cung Dan, nen
+0.131	0.617	0.727	Kinh Duong. Da La cing chieu Cu Mon）； Cu Mon rat so Kinh
+0.131	0.593	0.727	Duong va Da La chieu xa, do do cing anh huomg den tu turbmng cua
+0.129	0.571	0.115	ho Durong.
+0.205	0.549	0.536	Tu hoi d cung phic dirc, toan bo ciing la “'sao le"
+0.733	0.547	0.126	，gap Thien
+0.131	0.525	0.729	Khoi ma khong gip Thien Viet, gap Hiru Bat ma khong gip Ta Phu：
+0.129	0.501	0.729	gap Van Xuong ma khong gip Van Khuc, con kiem cac sao sat, ki
+0.129	0.479	0.729	cing den, duong nhien tinh cam kh6 ma cao thurong thanh nha.
+0.131	0.456	0.727	Khong can co Hong Loan, Thien Hi, Ham Tri, Dai Hao tu tap da biet
+0.129	0.433	0.314	durgc tinh chat cia menh cuc.
+0.205	0.410	0.653	Duong nhien, neu chi xet menh ban thi co the biet doi song
+0.129	0.387	0.727	hon nhan cua ho Duong la nhieu vo, nhumng kho doan dugc s6i the
+0.131	0.364	0.725	thiep la bao nhieu. Dau So' khong phai la thaintien, noi nhu vay lavi
+0.131	0.342	0.729	dieu nay lien quan den hanh dong hau thien cia menh tao. （Xem
+0.131	0.318	0.101	hinh 284）
+0.207	0.276	0.053	BaC
+0.207	0.255	0.652	Cung phu the cua nguoi phu nirnay moi nhin thi khong thay
+0.133	0.233	0.728	khuyit diem gi lom, Thien Phi toa thi， "Tir Vi, That Sar" d ddi cung
+0.133	0.209	0.726	vay chieu, muon Vi Khdic Hoa L6c, Tham Lang Hoa Quyen, Ta Php，
+0.133	0.187	0.726	Hinu Bat an cung de hei hop: hoi chieu khac la Thien Tuong cia
+0.133	0.158	0.111	cung Mao.
+0.475	0.097	0.386	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI
+0.131	0.085	0.039	698

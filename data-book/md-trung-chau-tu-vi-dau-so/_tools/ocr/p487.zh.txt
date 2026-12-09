@@ -1,0 +1,35 @@
+0.201	0.933	0.672	Yuong Binh Chi cho rang cach cuc nay co cha Iam lin,bGi wi
+0.117	0.911	0.756	Thien L.uomng va Thai Am khong bao gio dong cung. C6 quyet thi c
+0.117	0.891	0.220	cac thuyit nhur sau：
+0.199	0.866	0.671	"Thai Am thi menh lac ham, hba lam Khoa, Loc hay Quyin
+0.117	0.842	0.756	thi "phan hung" （thanh kh6ng con hung）， di xa roi xa que hurong thi
+0.117	0.820	0.758	cal. Con Bap tir sat thi tiru sac dam ta." （太阴守命落陷，化科標权返凶，
+0.123	0.797	0.749	出外禹祖获吉.更BP四然，酒色淫那.Thai Am thi menh Igc him, hot
+0.119	0.773	0.754	Khoa Lfic QwyEn phan hung, xuai ngoni li t hoach cht. Canh ngi lie sal.
+0.117	0.751	0.169	fire shc dim ta.）
+0.197	0.726	0.674	"Thien l.uong & ham dia ma gip Kinh Duong, Da L.a, thi
+0.117	0.703	0.754	pham thuan phong mi tyc.”（天梁陷地见羊陀，伤风败您.Thiin Lurony
+0.117	0.679	0.485	hdm dia kieh Duong Da, thurong phong bai tuc.）
+0.197	0.659	0.678	"Thien Luong Thai Am thi nir dam ban." （天梁月曜女注贸.
+0.119	0.632	0.400	Thiin Luong Nguyel difu nir dam ban.）
+0.199	0.610	0.672	Theo Vuong Dinh Chi， "Thien Luong cung Nguyer" la Thien
+0.119	0.588	0.754	Luong cur hai cung Ti hoac Hoi, Thai Am cu hai cung Siru hoac Mui；
+0.119	0.564	0.754	hoic Thai Am cu Dan Than, Thien Luong cu hai cung Ti hoic Ngo.
+0.119	0.541	0.754	Tirc theo thuyet： "Thien Luong & Ti Hoi, Thai Am & Dan Than, chi
+0.119	0.517	0.754	vE dam dat, khong & ham dia thi no aim, neu d ham dia thi ngheo
+0.119	0.495	0.752	hen.”（梁已亥，阴寅中；主注侠，不陷衣裸遂，如陷，下敗.Luong Ti Hpi,Am
+0.121	0.470	0.618	Dan Than, chi dam dAt, bat ham y lfc toni, nhi ham, ha tien.）
+0.199	0.448	0.671	Cach cuc nay thuc ra cing chang co gi la khong t6t. Bdi vi
+0.121	0.424	0.752	Thien Luong la sao co khi chat cia danh si, thuc ra khang phai la
+0.119	0.400	0.752	tim thuong. Chi la ngubi trong c6 ve phong Iunu lang tir, cho nen
+0.121	0.376	0.398	ngubi xua danh gis tham te ma thai.
+0.201	0.354	0.669	Vuong Dinh Chi cho rang o day co cha kh6 hieu la, tai sao
+0.121	0.333	0.752	Thai Am lac ham ma Hoa Khoa, Hba Loc hay Hba Quytn lai bien
+0.121	0.309	0.749	thanh khong con hung. Suy nghi ki, thaty Thai Am gip cat tinh chi
+0.121	0.284	0.749	vE giau tinh cam,phong luru lang hi mot khi xay ra chan tinh, ty
+0.121	0.262	0.752	nhien tinh than se BAp nhieu bdi rai kho xir, kho ma lam ke vong
+0.121	0.239	0.057	tinh.
+0.199	0.194	0.279	• Van tinh ngi gihp chch
+0.203	0.173	0.669	Cach cuc "Vin tinh ngd gihp" ric la Vin Xuong hofc Van
+0.121	0.148	0.752	Khic thi cung than, gAp Dia Khong Dia Kikp glAp cung （Xem hinh
+0.121	0.121	0.060	146）.

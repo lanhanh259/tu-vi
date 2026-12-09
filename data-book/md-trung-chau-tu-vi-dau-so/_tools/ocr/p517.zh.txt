@@ -1,0 +1,57 @@
+0.209	0.938	0.156	- Nguyen van：
+0.218	0.918	0.253	日月守命，不如照合并明.
+0.211	0.894	0.515	Nhat Nguyet thii menh, bit nhue chiei hop tinh minh.
+0.209	0.872	0.142	- Dich nghia：
+0.209	0.849	0.649	Thai Duong, Thai Am thui menh, khong bang hop nhau chieu
+0.136	0.826	0.144	va cing sang.
+0.207	0.805	0.115	-Chi giai：
+0.209	0.783	0.322	Day la tong hop hai cau trudc.
+0.205	0.736	0.158	- Nguyen van：
+0.214	0.714	0.279	日辰月成并争辉，权禄非浅.
+0.207	0.691	0.581	Nhat Thin Nauyet Tunt tinh tranh huy, quyen I6c phi thien.
+0.203	0.669	0.146	-Dich nghia：
+0.203	0.647	0.657	Thai Duong & cung Thin, Thai Am d cung Tuat deu tranh
+0.129	0.623	0.616	nhau sang, quyen hanh va lgi lGc khong it. （Xem hinh 167）
+0.203	0.601	0.119	-Chigiai：
+0.207	0.578	0.628	Cain khong co cac sao sat, ki: wa gip Van Xuong, Van Khic.
+0.133	0.537	0.076	PHV MAU
+0.285	0.539	0.117	TI PHOCDiC
+0.452	0.539	0.148	NGO DIEN TRACH
+0.636	0.537	0.136	MUI SU NGHIEP
+0.801	0.537	0.054	THAN
+0.316	0.525	0.105	Thitn Ce mite
+0.499	0.525	0.078	Ti Vimda
+0.499	0.514	0.103	Phh Quhn mitur
+0.136	0.469	0.055	MENH
+0.265	0.468	0.047	THIN
+0.308	0.467	0.460	Sinh gic Than, ngaly 18. thang I1, nam Quy CIAO HON
+0.813	0.468	0.041	DAU
+0.135	0.455	0.121	Thil Drog nomg
+0.682	0.457	0.105	Thien Pbabinh
+0.127	0.400	0.093	HUYNH DE
+0.265	0.399	0.041	MAO
+0.337	0.403	0.316	Chi v co nhibu quyln binh va tai lge
+0.680	0.400	0.082	THIEN DI
+0.801	0.400	0.053	TUAT
+0.131	0.387	0.092	Va Khdc hdm
+0.688	0.387	0.142	Thai Am wemy（Khoa）
+0.135	0.374	0.086	Taln Sar ham
+0.688	0.377	0.062	Phong Cao
+0.129	0.330	0.078	PHUTHE
+0.261	0.330	0.113	DAN TU NG
+0.441	0.330	0.140	SUUTAI BACH
+0.651	0.331	0.107	T TATACH
+0.819	0.331	0.035	HOI
+0.133	0.318	0.117	Thite Dleg nhdn
+0.314	0.318	0.129	Thike Tudng mieu
+0.499	0.318	0.156	Cy M6n wueig （Quytm）
+0.680	0.318	0.111	Lilm Trinh hdm
+0.131	0.305	0.123	Tite Lovag mifu
+0.682	0.307	0.109	Tham Laog ham
+0.131	0.293	0.122	Vin xuong Ta Phu
+0.454	0.254	0.080	H. 167
+0.201	0.210	0.164	- Nguyen vin：
+0.205	0.189	0.335	日月央命央财加吉曜，不叔则富.
+0.205	0.167	0.618	NhGt Nguyft gitp mfnh gitp tai gia cat dieu, bat quyen the phi.
+0.127	0.098	0.043	$20
+0.472	0.106	0.389	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

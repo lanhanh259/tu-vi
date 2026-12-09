@@ -1,0 +1,30 @@
+0.121	0.936	0.134	đau dạ dày.
+0.203	0.926	0.649	Thiên Phú có Thất Sát, Thiên Hình hột chiều, chủ về bị thưng,
+0.201	0.873	0.145	(8) Thái Âm
+0.203	0.852	0.661	Thái Âm thú cung tật ách, thông thương đều chủ vẽ ảm ho
+0.121	0.825	0.745	biểu hiện là tiêu cháy, kiết li, phù chân, ăm lư, hoặc ti vị và tn
+0.120	0.795	0.214	trưởng thấp nhiệt.
+0.203	0.777	0.663	Thái Âm thủ cung tật ách gặp các sao đào hoa, như Hông
+0.123	0.752	0.744	Loan, Thiên Hi, Hàm Trì, Đại Hao, Âm Sát, Thiên Hư, nam mện!
+0.121	0.726	0.745	chủ về thận hư, tinh lãnh"; nữ mệnh chủ về lãnh cảm. Nếu gập va
+0.121	0.701	0.746	sao sát, hình, kị, thì âm phần rất hao tồn, vi vậy dẫn đến khi hu
+0.123	0.677	0.745	bất hòa gây nên các bệnh chứng khó trị như tiểu đường, thuy thủn;
+0.121	0.650	0.240	cố trưởng và bại liệt.
+0.203	0.627	0.665	Thái Âm gặp Thiên Đồng, chủ về bệnh mắt, như chứng thù
+0.123	0.600	0.743	muỗi bay, cũng chủ về các bệnh có đốm; nếu gặp thêm Văn khu
+0.123	0.576	0.320	Hóa Kị, thì chủ về bệnh sởi.
+0.209	0.551	0.657	Thái Âm gặp Thiên Cơ, cũng chủ về bệnh kin của phu nử
+0.123	0.526	0.744	Nếu Thái Âm Hóa Kị, thì trái lại, sẽ chủ về gan vượng gây nên hén
+0.123	0.500	0.745	Nếu Thiên Cơ Hóa Ki, gặp thêm sát tinh, Thiên Hư, Ảm Sat, nas
+0.123	0.475	0.745	mệnh chủ về dương nuy", nữ thì âm nuy. Trong tình huống thỏng
+0.121	0.451	0.534	thường, cũng chủ về thần kinh quá mẫn cảm.
+0.202	0.403	0.180	(9) Tham Lang
+0.200	0.373	0.665	Tham Lang ở cung tật ách, thông thường đều chủ vế hành
+0.121	0.349	0.745	gan mật, can vượng, tì hư, rôi loạn chuyển hóa ở gan, lúc be thu t
+0.120	0.328	0.329	về chứng can phong co giật.
+0.203	0.299	0.661	Tham Lang hội hợp với Kình Dương, Đà La, Hóa Tinh da
+0.121	0.275	0.744	về bệnh trỉ; nếu gặp thêm Liêm Trinh, thi chủ về các chưng đau m
+0.118	0.252	0.676	vùng gan, hoặc đầu choáng, đau đầu kinh niên, thiếu máu
+0.117	0.184	0.439	1° Tức chứng nhọt mũ chày nước vàng ở ăm đạo.
+0.117	0.159	0.731	" Còn gọi là tinh hàn, theo Tây y là tinh trùng loàng, yêu, nên không đủ nắc tàụ dan
+0.119	0.150	0.191	" "Nuy" là chúma liài

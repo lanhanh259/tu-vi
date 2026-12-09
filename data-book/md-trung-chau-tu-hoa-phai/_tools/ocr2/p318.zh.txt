@@ -1,0 +1,45 @@
+0.349	0.919	0.346	Nhu Vi Khic va Tham Lang ding cung 6 Sinu hojc Mii, ua
+0.308	0.899	0.167	gip Hba Tinh hofe Linh Tinh
+0.349	0.875	0.344	Nhu: Thien Ding o cung Tuat la him dis, nguoi sinh nam
+0.308	0.854	0.385	Dinh, doi cung la Cu Min H6s Ki dehn xung H6s Ki nay khong phai
+0.308	0.832	0.333	la hoa mi trai lai, mh Dh tsc nhin tao thinh cich auc dic bift
+0.346	0.810	0.349	NEu gip luc sit tinh ma thinh cip, thi thc dung tieu oue cia
+0.308	0.788	0.144	chinih tinh cing hung tom
+0.346	0.766	0.346	Tiy theo phuong thdre ghp luc sat tinl mi phin bift cao thip
+0.308	0.746	0.051	nhu sau：
+0.318	0.702	0.041	Pho teh
+0.379	0.702	0.059	Mehohi|
+0.441	0.702	0.103	Muet tag Iseud
+0.562	0.702	0.036	Menh i
+0.441	0.685	0.023	Wel
+0.318	0.665	0.046	HiaTioh
+0.379	0.663	0.049	Ctpoung
+0.441	0.662	0.236	De cng r Snswei Cogiier Curg Mde
+0.321	0.648	0.046	LinhTel
+0.382	0.628	0.056	Mih oMle
+0.441	0.630	0.059	wehoDt
+0.503	0.628	0.054	MieNee
+0.562	0.628	0.121	Mad Hie e Minh Hbeo
+0.438	0.598	0.054	LinbaTul
+0.497	0.598	0.026	ma
+0.559	0.596	0.115	Tuhoy La Lioh oTul
+0.377	0.576	0.051	chpcos
+0.436	0.576	0.177	Cag me lp Be oag w Dng og
+0.321	0.561	0.041	Dua Kip
+0.500	0.559	0.044	DSong
+0.382	0.540	0.108	MeholyMihem
+0.556	0.524	0.062	Idngo Ha
+0.497	0.508	0.059	mdigemen
+0.321	0.488	0.356	Kin Doong Hal wo Kieh Gwng s Di Le Weg bp ap aew vwa
+0.318	0.473	0.028	DiL
+0.346	0.428	0.346	Neu chinh tinh dSng thoi ghp bit cat tinh va luc sat tinh hoi
+0.305	0.406	0.387	hop hay xung chitu, trude tiin phal xem chinh tinh manh hay yeu，
+0.308	0.384	0.385	ke den xem chinh tinh ua ghet ckc phu tinh nho, r6i phai phin biet
+0.308	0.364	0.208	cat tinh va sdt tinh manh yfu the nio.
+0.349	0.322	0.323	⑦7） Anh huing cia cing chie vi cung vidsi voi tinh difu：
+0.346	0.298	0.346	• Ham nghia cia tinh dieu co lien quan din cung chirc mna no
+0.346	0.254	0.346	Nhu Ti Vio cung minh va Tie Vi d cung no bis, dinh nghia
+0.308	0.234	0.385	duoig nhien khic nhau. Vi de tinh o cung no bis, la quy tinh ma
+0.308	0.212	0.382	nhap tiitn cung, trai Lai se dhi vE ngubi qug ma ta tien ma DE tinih
+0.308	0.190	0.228	cing se lam cho chc sao khic pha: bon ba
+0.346	0.170	0.344	Nhur Vi Khic i cung thi bach va Vi Khic & oung phu the，

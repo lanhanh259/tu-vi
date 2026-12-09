@@ -1,0 +1,32 @@
+0.212	0.917	0.576	co tinh phuc vu: theo con duong hoc vin dE co danh tieng, vifc hp
+0.212	0.895	0.580	phat tritn deu, thanh tich binh on; tr saing Isp co nghiep nen lam vGi
+0.212	0.872	0.580	quy mo nho, khong nen Lam woi quy mo Jon, viec Lam an binh thuan，
+0.216	0.852	0.572	khong co loi to, nhung cing khong thieu hut, chi khong co tri ngai
+0.216	0.828	0.572	mi thoi neu di lam huong lurong, de duoc cip tren trong dung, de
+0.212	0.805	0.580	bat nang do: co nghi din chuyin dio hoa, nhumg thong thuong chi
+0.212	0.785	0.309	mudn ma thoi. khong c6 hanh dong.
+0.271	0.740	0.424	Cung menh phi Hoa Khoa nhap cung dien trach：
+0.271	0.717	0.520	Nhi o khong Lin nhumg dep vi sach se, trang tri thanh nha
+0.212	0.695	0.584	vi Sim cing. phong chch tri thirc, thich cuoe sding co y vi tinh cim，
+0.212	0.673	0.580	gin toc doi xir voi nhau hoa hop. co gia gido: mua tu nhi cira khong
+0.212	0.652	0.584	gip rhe roi gi c the mua nha trh gop hoic vay tien mua nha: gia
+0.212	0.630	0.580	Irach binh an, it co tai ach; rat co duyin voi ngudi khic gidi，. doi xi
+0.216	0.608	0.357	voi ngubi khic gidi lich su, hitn hoa l& do.
+0.275	0.562	0.413	Cung menh phi Hoa Khoa nhip cung phic dirc
+0.271	0.538	0.520	Nguin tien binh thuSn, 6n dinh; lic huing thu se cin ddi cin
+0.216	0.518	0.580	doi thu chi, khong tieu xai loon xa, sir dung ding titn co kE hoach.
+0.216	0.495	0.580	suy nghi va tinh todn ti mi, lam an thuimg khong bi thifiu hut tiin.
+0.216	0.473	0.576	khong lam 16 vcin, tinh todn can nhhc ro ring: co thi hieu thah nha，
+0.212	0.452	0.580	toi dep: viic hoe hanh caing khong te. ci titing tim, thubng thuong si
+0.216	0.428	0.576	co bifu hieu hose dugc xung tung: cubc soing hon nhin em tim, it co
+0.216	0.405	0.082	$0ng g1o.
+0.271	0.362	0.413	Cung minh phi Hoa Khoa nhap cung phu miu：
+0.271	0.337	0.520	Rit quan tam cham soc cha me: hiciu thuin, vang loi, khong
+0.223	0.317	0.565	say chuyin phien plirc, di duac truimng boi ning da; nen di lim
+0.219	0.297	0.569	huing luong, d& duoe de bat, ning do: Ioi ve thi ci, nhumg khong
+0.212	0.273	0.580	nhat thist la dimg dihu, nhung se vin j, khong gip trd ngaii phong
+0.212	0.252	0.457	thai nha nhan, tu le doan trang, hien hoa lE d6, lich su.
+0.271	0.205	0.242	（4） Cung menh phi Hoa Ki：
+0.271	0.162	0.201	Cung menh tur hoa Ki：
+0.271	0.140	0.520	Tinh khi khong on dinh, cs tinh ki quhi, cf chirp, khong tin
+0.751	0.088	0.033	335

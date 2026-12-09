@@ -1,0 +1,34 @@
+0.308	0.919	0.208	4.13. HÌNH PHÚ CỦA THÁT SÁT
+0.349	0.875	0.213	4.13.1. Ý tượng cơ bản của Thất Sát
+0.349	0.832	0.067	Giới thiệu:
+0.349	0.811	0.346	Thất Sát là sao thứ 6 của Nam Đầu, thuộc kim mà còn có tính |
+0.308	0.788	0.387	hỏa, cho nên là đại sắt tướng trong Đấu Số; vì vậy ý tượng của Thất
+0.308	0.766	0.385	Sát là kiêu dũng thiện chiến, hay chống đãi, tính hấp tấp, độc lập.
+0.308	0.744	0.387	dám mạo hiểm, quả đoán và tích cực cao độ. Hóa khi làm "tướng".
+0.308	0.722	0.387	còn chủ về "quyên", địc biệt là lúc có Từ Vì đông cung hay hội chiếu
+0.308	0.699	0.385	thì càng nặng. Thất Sát chủ về "sát phạt tiêu điều", còn chủ về nguy
+0.308	0.678	0.387	hiểm, là thân chiến đầu, cai phong dũng mãnh, có mang tính chất
+0.308	0.658	0.059	"cô khắc".
+0.349	0.636	0.062	Tính chất:
+0.346	0.613	0.349	(1) Tỉnh của Thất Sát hặp tấp, nóng nảy, khá cương nghị. có
+0.308	0.591	0.387	khí khái dũng mãnh, hung hăn, có năng lực cạnh tranh, không thích
+0.308	0.569	0.177	bị người khác ước thúc, quản li.
+0.346	0.549	0.346	(2) Dám xung phong, đám mạo hiểm, dám đổi mặt với nguy
+0.308	0.527	0.387	nan, dám khiêu chiến với quyền uy, nhưng giới tấn công mà không
+0.308	0.503	0.082	giỏi thủ thành.
+0.344	0.483	0.349	(3) Hì nộ ai lạc đêu lộ ra ở sắc mặt, nhưng sau khi phát tiết rối
+0.308	0.460	0.236	thì giống như "sau con mua tròi lại sáng"!
+0.344	0.439	0.067	Hình thái:
+0.346	0.418	0.346	(1) Mặt hình chữ nhật, mắt to có thân cai; thân thể cao to.
+0.308	0.394	0.064	tráng kiện. (
+0.344	0.374	0.349	(2) Đại biểu cho bộ vị co thế kinh phế, khí quản, cột sống, ruột.
+0.346	0.350	0.072	Vị trí địa li:
+0.346	0.330	0.349	Cơ quan quân sự, doanh trại quản đội, cục cảnh sát, vùng đãt
+0.308	0.308	0.131	cao, hoang vu lạnh lẻo.
+0.346	0.286	0.082	Tượng trưng:
+0.349	0.266	0.344	Quân cảnh. Lác sĩ ngoại khoa, nghề nghiệp có tinh chất cần
+0.308	0.244	0.385	phải xử lí và phán đoán lập tức, nghề nghiệp có tính chất kì thuật
+0.308	0.222	0.385	chuyên nghiệp; bị thương bên ngoài, đính nhau, sự kiện đáng se.
+0.308	0.200	0.385	công kích; vật có tính sát thương, hung khí, võ khí, y liệu, dụng cụ
+0.308	0.180	0.356	phầu thuật, công nghiệp nặng sản xuất vật phẩm kim loại, v.v....
+0.310	0.130	0.021	454

@@ -1,0 +1,37 @@
+0.242	0.934	0.629	Thai Dương hãm mà Hóa Kị, chủ vẽ vợ thi đa nghi, chống thi
+0.164	0.913	0.388	nhiêu nạn tai tật bệnh, hoặc dễ chia li.
+0.240	0.892	0.602	Thái Dương gặp cát tinh, nam chủ vẽ nhờ vợ mà được quý.
+0.238	0.872	0.633	Thái Dương gặp Phá Quân thi thành hôn mà không có nghi lễ
+0.160	0.850	0.119	chính thức.
+0.234	0.828	0.635	Thái Dương ở hai cung Tí hoặc Ngọ, nên kết hôn muộn; nam
+0.158	0.808	0.713	mệnh thi được vợ kiên trinh, biết chăm lo gia đình; nữ mệnh có
+0.156	0.787	0.717	chông lớn tuổi, lạnh nhạt mà tự cam chịu. Dù tình cảm có sóng gió,
+0.154	0.765	0.719	trắc trò, rất cuộc cũng được hóa giải. Gặp nhiều sao trong lục cát
+0.154	0.744	0.717	tinh, lại gặp thêm sát tinh và sao đào hoa, thì vợ chông đều có tinh
+0.152	0.720	0.170	nhân bén ngoài.
+0.230	0.699	0.641	Thai Dương ở hai cung Sữu hoặc Mùi mà có Thái Âm đỗng
+0.150	0.677	0.723	độ, có sự thay đổi trước hôn nhân hoặc sau kết hôn. Gặp lục sát tinh,
+0.148	0.656	0.725	Hóa Kỳ. Tả Phụ, Hữu Bật thì càng nặng; chủ về người phối ngẫu ích
+0.148	0.633	0.725	ki, thân gia bất hòa. Nữ mệnh thi nặng hơn nhiều, chủ về làm kế thất
+0.146	0.610	0.175	hoặc nhi phòng.
+0.224	0.588	0.649	Thái Dương, Cự Môn ở cung Dẫn rất có lợi, không có Hóa Kị
+0.144	0.567	0.616	và Hữu Bật thi đẹp đôi, cũng chủ vẽ lấy người ngoại quốc.
+0.220	0.544	0.651	Thái Dương, Thiên Lương ở hai cung Mão hoặc Dậu, chủ vẽ li
+0.142	0.523	0.729	tán rồi xum họp, hoặc trước hôn nhân có trở lực, người phối ngẫu
+0.140	0.499	0.733	gặp hiẽm nạn, rốt cuộc có thể hóa giài. Nữ mệnh chống không nên
+0.140	0.477	0.207	kinh doanh làm ăn.
+0.224	0.453	0.649	Thái Dương độc tọa ở hai cung Thìn hoặc Tuất, gặp cát tinh,
+0.138	0.432	0.737	chủ vẽ người phối ngẫu nhường nhịn; gặp sát tinh nên lấy chống lớn
+0.136	0.408	0.429	tuổi, lấy vợ nhỏ tuổi, nên kết hôn muộn.
+0.214	0.385	0.659	Thái Dương độc tọa ở hai cung Tị hoặc Hợi, ở cung Tị thì uu
+0.133	0.363	0.739	hơn cung Hợi. Ở cung Tị chi chủ vẽ hôn nhân không có nghi lễ chính
+0.131	0.340	0.743	thức; ở cung Hợi, kết hôn sớm phần nhiều chủ vẽ li dị, là một đôi
+0.129	0.317	0.530	không hoàn mĩ, còn chủ vẽ vợ tính cương cường.
+0.205	0.273	0.142	(4) Vũ Khúc
+0.207	0.251	0.668	Vũ Khúc chủ về cô độc và hình khắc. Gặp Thất Sát, Phá
+0.123	0.225	0.752	Quân, chủ vẽ ba lãn nhân duyên; Vũ Khúc nhập miếu thì khó tránh
+0.121	0.201	0.164	kết hôn muộn.
+0.203	0.178	0.671	Vũ Khúc gặp Văn Xương, Văn Khúc, Hóa Khoa, chủ về vọ
+0.115	0.154	0.760	hiến năng (có đức, có tài). Gặp Lộc Tôn, Thiên Mã thì nhờ vạ mà
+0.476	0.112	0.399	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.113	0.097	0.043	262

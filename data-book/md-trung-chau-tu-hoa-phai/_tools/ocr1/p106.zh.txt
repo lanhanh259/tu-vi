@@ -1,0 +1,3 @@
+0.219	0.920	0.569	"Loc di theo Ki". Vi cung n6 boc phi H6a Ki la cung vi ditn trach cia
+0.216	0.897	0.572	cung no bok, la y tugng: menh tao di kiem tien nhap vao "kho" cia
+0.216	0.877	0.312	ban be, durong nhien ia tuong hao tai.

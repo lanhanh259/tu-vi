@@ -1,0 +1,36 @@
+0.310	0.918	0.382	nhập hoặc xung cung tử nữ của đại vận, lưu niên đến cung bị Hóa Kị
+0.308	0.899	0.295	nhập hay xung, là ý tượng; dễ có hiện tượng lưu sản.
+0.346	0.875	0.349	- Cung nô bộc của đại vận phi Hóa Kị nhập cung tử nữ của
+0.308	0.855	0.387	đại vận, cung từ nữ của nguyên cục phí Hóa Kị xung cung phúc đức
+0.308	0.832	0.338	của đại vận, là ý tượng: sau khi truy thai sẽ khó có con trở lại!
+0.349	0.811	0.346	- Nam mệnh, cung nô bộc của đại vận phí Hóa Kị nhập cung
+0.308	0.791	0.387	quan lộc của đại vận và xung cung phu thê của đại vận, là ý tượng:
+0.305	0.769	0.267	người phối ngâu khó hoài thai hoặc dễ lưu sản.
+0.346	0.746	0.349	- Nữ mệnh, cung tật ách của đại vận gặp Hỗng Loan; Thiên
+0.305	0.727	0.390	Hỉ: còn cung phụ mẫu của đại vận gặp sát tính, là ý tượng sinh dễ bi
+0.305	0.705	0.390	bằng huyết, khó sinh, sinh mỗ. Hành hạn lưu niên gấp kết cấu này
+0.305	0.684	0.110	cũng luận như vậy.
+0.346	0.662	0.349	- Cung tử nữ của nguyên cục phí Hóa Kị nhập cung mệnh
+0.305	0.640	0.390	của đại vận hoặc cung từ nữ của đại vận, là ý tượng: không nên sinh
+0.308	0.618	0.387	đẻ, nếu sinh con sẽ ất khó nuới. Cung tử nữ của (đại vận) phí Hóa Kị
+0.305	0.596	0.390	nhập cung mệnh của lưu niền hoặc cung từ nữ của lưu niên cùng
+0.305	0.576	0.087	luận như vậy.)
+0.346	0.552	0.349	- Cung từ nữ của nguyên cục phí Hóa Kị nhập cung tật ách
+0.308	0.530	0.387	của đại vận, hoặc cung tử nữ của đại vận phí Hóa Kị nhập cung tử
+0.305	0.510	0.390	nữ của lưu niên, là ý tượng; sinh con cái đễ có hiện tượng không
+0.305	0.490	0.031	lánh.
+0.346	0.465	0.349	- Hóa Kị [năm sinh] hoặc Hóa Kị (đại vận) nhập cung từ nữ
+0.305	0.444	0.390	của nguyên cục, cung từử nữ của đại vận, hoặc cung từ nữ của lưu
+0.305	0.424	0.167	niên, đêu không nên sinh đề.
+0.346	0.401	0.349	- Nữ mệnh, cung tử nữ của lưu niên gặp Cự Môn, Liêm
+0.305	0.379	0.392	Trinh, Thiên Cơ, Văn Khúc và Hông Loan, là chủ về lúc mang thai dễ
+0.305	0.357	0.141	bị bệnh biên bằng huyết.
+0.349	0.315	0.138	(3) Bệnh tật của con cái:
+0.346	0.293	0.349	- Hóa Kị [năm sinh] ở cung từ nữ, cung từ nữ lại phí Hóa Ki
+0.305	0.269	0.326	nhập cung tật ách, là ý tượng; bị đi truyến gene không tốt.
+0.346	0.249	0.349	- Hóa Kị [năm sinh] ở cung tật ách, cung tật ách lại phí Hóa
+0.308	0.227	0.359	Kị nhập tuyến "từ điên", là ý tượng: bị di truyên gene không tốt.
+0.346	0.207	0.349	- Cung vị khí số của cung từ nữ, tức cung phụ mẫu, phí Hóa
+0.308	0.185	0.387	Kị nhập cung tử nữ, là ý tượng: dể mắc bệnh di truyên của dòng họ
+0.305	0.165	0.326	(phí cát hóa nhập cung từ nữ thì được di truyền gene tốt).
+0.497	0.123	0.197	TRENG CHÂU TỪ VỊ ĐẦU SÔ - TỪ HÓA PHẢI

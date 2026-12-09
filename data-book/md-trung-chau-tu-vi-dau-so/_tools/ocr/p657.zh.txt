@@ -1,0 +1,43 @@
+0.209	0.934	0.644	Ngudi mdi nghien ciru Dau S6, tot nhat la nen dien cac luru
+0.135	0.912	0.720	dieu cia dai han vao tinh ban moi （nhan ban）， con doi vti ngudi
+0.136	0.894	0.308	thu6c"phurong phap an sao"
+0.435	0.888	0.420	•thi cac luru difu d dau chi nhin mot cai
+0.133	0.869	0.720	ia biet lien, khong can dien vao tinh ban. Nhat la lic luan doan "1uru
+0.135	0.845	0.717	nien"， "luru nguyet"， "lrnu nhar"， gia du nhur dien het cac Iunu dieu
+0.136	0.821	0.717	vao thi ca tinh ban chi chit toan sao, se lam rai mat, dong thdi se anh
+0.133	0.799	0.722	hurbng deh su suy nghi tinh toan. Do do thuoc long "phuong phap
+0.133	0.778	0.723	an sao" la rat quan trong. Neu khong, ban nen lap nhieu tinh ban -
+0.133	0.757	0.300	hirc nhan ban- cua tumg thir.
+0.205	0.732	0.650	Luc luan doan dai han, luru nien, lurunguyet, luru nhat, co mot
+0.131	0.712	0.390	s6 nguyen tac can phai biet, nhu sau：
+0.203	0.686	0.651	（1） Pham co cac Iuru dieu thi lay luru dieu lam chi, cac sao d
+0.133	0.664	0.721	menh ban goc （thien ban） khong xung thi khong sinh ra tac dung.
+0.133	0.641	0.721	Nhur trong hinh 265, tinh ban goc co LOc Ton d cung Ti, Luu Loc d
+0.133	0.620	0.721	cung Than, ca hai chang d cung vi tam phuong tir chinh, Kinh
+0.133	0.595	0.721	Duong goc o cung Nge, Luru Duong d cung Dau; Da La goic & cung
+0.131	0.573	0.723	Thin; Luu Da o cung Mui, cing khong co quan he hoi hop vti cac
+0.131	0.550	0.723	sao d tam phurong tir chinh. Cho nen khi luan doan, Kinh Durong, Da
+0.133	0.528	0.721	La, Loc T6n cia tinh ban goic tuy co anh huong doi voi 12 cung cia
+0.133	0.504	0.721	dai han, nhung tac dung khong Ion; trai lai, Luru LGc, Luu Durong，
+0.133	0.482	0.331	Luru Da se cd tac dung kha lon.
+0.454	0.440	0.037	NGO
+0.639	0.443	0.037	MUI
+0.805	0.445	0.049	THAN
+0.136	0.427	0.051	Loc Tdn
+0.314	0.427	0.082	KInh Duong
+0.499	0.428	0.051	Liu Dil
+0.680	0.430	0.060	Lonu Lie
+0.265	0.382	0.039	THIN
+0.815	0.389	0.039	DAU
+0.136	0.369	0.037	Di La
+0.680	0.373	0.078	Luu Duog
+0.807	0.333	0.045	TUAT
+0.265	0.325	0.043	MAO
+0.267	0.267	0.043	DAN
+0.452	0.270	0.049	stu|
+0.819	0.276	0.037	HOl
+0.454	0.204	0.080	H.265
+0.197	0.164	0.663	（2） NEu cac sao trong tinh ban g8c xung hoi vti luu dieu d
+0.131	0.140	0.726	tamn phurong ti chinh, thi surc manh ting them, hai ben se phat huy
+0.475	0.101	0.382	TRUNG CHAU TO MI DAU SO -TAM HOP PHA！
+0.131	0.089	0.039	662

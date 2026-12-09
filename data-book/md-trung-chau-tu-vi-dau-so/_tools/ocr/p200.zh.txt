@@ -1,0 +1,35 @@
+0.123	0.936	0.728	luc than. cong ti pha san: gap sao phu ta cat thi co nhikiu co hin me
+0.123	0.911	0.729	con chu vE tang them ngudri, niem vui toi tap. Neu gip ca sn l
+0.125	0.889	0.347	hoa, thi nay sinh tinh yeu ki le.
+0.201	0.841	0.538	• Thien Ding dfc tpa d hai cung Mho hoic Diu
+0.205	0.816	0.656	Thien Bing dfc tpa & hai cung Mio hokc Dau, doi cung i
+0.123	0.794	0.739	Thai Am. tinh chat co ban turong dong vti "Thien Ding Thai Am'
+0.125	0.769	0.737	dong do: nhung khong nen co Kinh Durong dbng d6. chi vE than ti
+0.123	0.746	0.218	ton thurong, tan tat.
+0.205	0.722	0.659	Neu gip Thien Khoi, Thien Viet, Van Xuong, Van Khuc.t
+0.123	0.698	0.742	yeu thich van nghe: lai gep them caic sao dio hoa, thi nen theo nganh
+0.123	0.677	0.630	nghe thuat bieu dien, thich hop rhat la bieu diln ca nhac.
+0.211	0.651	0.655	Thien D6ng o cung Mio, cung Dau ura gap sao koc, bat ke Li
+0.121	0.627	0.743	Ton hay Hoa Lac, dfu chi vE canh ngt doi ngubi bindh ytn thuain ln
+0.123	0.604	0.320	co the nhan nha, thong dong.
+0.203	0.581	0.665	Nir menh tuy ua lam dep, trang difm. nhurng ttreh chm khdng
+0.123	0.559	0.742	de roi vao tinh canh boi roi kho vir. Co dieu, neu chic seo ale hox
+0.123	0.535	0.579	dong do d cung menh, at se xay ra chuyin ong burim.
+0.203	0.511	0.661	Thien Dong Hoa Loc, co the lam ting hunimg thu tai fe: Hos
+0.123	0.487	0.741	QuyEn thi su nghiep co bieu hien tot: Hoa Khoa lam tang danh heng
+0.123	0.466	0.745	rat thich hop theo nghe bieu dien. Nir menh Thien Ding Hia Khas
+0.123	0.440	0.474	hai cung Mio hoac Dau, diem le di thuimg.
+0.203	0.418	0.661	Cung menh cia dai han hoic luru nien co Thien Bong dot tou
+0.123	0.395	0.741	d Mao hoac Dau, chi ve cufc sbing binh dam. NEu Thien D6ing Haa
+0.123	0.371	0.737	Ki thi co sira sang hay chuyen doi nha d, noi lam viec.Co cic sao sil
+0.123	0.348	0.741	ki, hinh ty tap di, thi vi hudng lac, bieng nhac ma chuGc hga; neu w
+0.123	0.325	0.743	tham sao dao hoa thi nen de phong benh duimg sinh duc; khGnp~
+0.121	0.301	0.483	sao dao hoa thi de phong bfnh ve "can khi"
+0.199	0.254	0.546	• Thien Ding d6c toa d hai cung Thin hoic Tuat
+0.203	0.231	0.658	Thien Dong dfc tpa d hai cung Thin hoac Tuat, d6i cuny ux
+0.123	0.207	0.735	c Cu Mon din chieu; ve tinh chat co ban thi turong dong voi -Ther
+0.123	0.184	0.733	Ding, Cu Mon' d6ng d6, chi yeu la dieu tieng thi phi. Cach hoa ge
+0.121	0.160	0.733	la lam cac nganh nghe co tinh chat mieng Iursri, nhur giko su br
+0.123	0.136	0.647	hang chao hang, quan hf cong cong, quang ba. quang cho.
+0.203	0.113	0.652	Nhumg ket caiu tinh he kieu nay con la bifn cach "Co Ngwr
+0.123	0.068	0.242	KHAM THIEN GIAM BICAP

@@ -1,0 +1,48 @@
+0.127	0.935	0.169	19 An TuY
+0.129	0.911	0.216	18S An Thitn Fhd
+0.131	0.889	0.338	1.5 10 An 12 chinh deeu cin et
+0.797	0.877	0.031	66
+0.131	0.867	0.489	1&11 An Fhy Bee. Xug Khdk. Khdng Kip
+0.797	0.852	0.029	6%
+0.136	0.841	0.195	1812 An Ti Hde
+0.799	0.828	0.027	71
+0.133	0.818	0.365	1F 13 An Thin Ihdl Thifn Vitt
+0.133	0.796	0.423	I N 14 An LAr Tan Kinh Duons. DaLa
+0.135	0.772	0.336	1 5 15 An Hoa Tinh Linh Tinh
+0.135	0.749	0.494	1 8 16 An Thin Quan Thien Fhik Quy Nhan
+0.136	0.724	0.220	1 17 An Thien Tri
+0.801	0.711	0.029	75
+0.138	0.701	0.236	1 8 18 An Tit Khdng
+0.799	0.686	0.029	76
+0.138	0.677	0.248	1819 An Tuln Khdng
+0.138	0.655	0.370	1820 An Thun Ma Thken Kidng
+0.139	0.631	0.352	1821 An Thin Khd Thifn Hu
+0.141	0.607	0.340	1.822 An HGing Loan Thiln HI
+0.140	0.584	0.298	1.&23. An Ce ThAn, QuATu
+0.144	0.560	0.203	1.224 An Klp Se
+0.146	0.539	0.193	1$25 Am Del Hao
+0.803	0.542	0.029	NO
+0.146	0.515	0.517	1.8.26. AA Fal UAn, Phh Toel, Hon CAl Ham Tri.
+0.803	0.493	0.031	N0
+0.146	0.468	0.396	1.827. An Tiabn Boc, Nin Gild Thin
+0.803	0.470	0.031	A4
+0.145	0.445	0.327	1 1.28. An Thiln Thl Thitn Tho
+0.144	0.420	0.355	1.8.28. An Lang Tr, Piurgss Cks
+0.148	0.398	0.324	1.8.30. An Dl Fhu. FeongClo
+0.805	0.398	0.029	N0
+0.148	0.376	0.359	1.831 An Thiln Ifinh Thtn Diu
+0.805	0.374	0.029	$7
+0.148	0.350	0.351	1.8.32 An NguyeGil.Tuln Vu
+0.148	0.328	0.263	18.33.An Thulen Ngupe
+0.150	0.307	0.191	18.34. An Am Sef
+0.150	0.281	0.370	1.4.30.An Thun Thurong Thitr se
+0.152	0.259	0.304	1.4.86 An Taun Thel, BAf Tge
+0.807	0.259	0.029	91
+0.150	0.237	0.349	IAS.An An Oueg Thlle Quy
+0.807	0.235	0.029	91
+0.807	0.211	0.033	$2
+0.158	0.194	0.201	1星1.Am n tho
+0.809	0.188	0.031	92
+0.158	0.168	0.395	1AAQ AN TrCR Bes Thlp rihd thln
+0.162	0.147	0.348	1A. An Thhl TulTbp eit t
+0.809	0.142	0.031	388

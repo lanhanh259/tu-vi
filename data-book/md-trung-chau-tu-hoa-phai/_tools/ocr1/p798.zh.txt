@@ -1,0 +1,25 @@
+0.212	0.920	0.576	IGc cia Iuru nien （tirc cung tai bach cia nguyen cuc）. Thai Durong chu
+0.208	0.898	0.584	ve phian dau, tu Hoa Lic la Loe xuat, la vin bat loi vi mic banh o
+0.208	0.877	0.580	phin diu. Quan sit tinh hinh Ki chuytn phi Hoa Ki de biet ket qua，
+0.212	0.853	0.576	can Miu khien Thien Co Hoa Ki nhip cung thien di cua nguyin cuc，
+0.212	0.833	0.580	Thien Ca ngogi trir chia ve thin kinh nao, con chi ve tir chi, ket qua
+0.212	0.810	0.576	bi Ki xung la vao luu nien Canh Than lic 3 tuoi, do thin kinh nao bi
+0.208	0.787	0.394	banh ma chan tay bai liet thanhnguoi thuc vat.
+0.212	0.747	0.387	11.8. NAM MENH SINH NAM NHAM DAN
+0.212	0.722	0.119	Xem benh tat
+0.268	0.677	0.520	Menh tgo sinh gio Tuit, ngay X, thang 9, nim Nham Din，
+0.212	0.653	0.580	Bam sinh da co hai co quan sinh duc, co quan sinh duc nam phat
+0.208	0.632	0.584	triein kem, tinh tinh cang co khuynh huing nir hoa, dur dinh phau
+0.212	0.608	0.580	thust de thinh phai na. Xin hol, theo menh li Dilu S6, viin de cia
+0.212	0.588	0.294	menh tao la do diu？ （Xem hinh 67）
+0.316	0.465	0.037	TIN
+0.751	0.467	0.033	DAU
+0.651	0.430	0.045	Na Kitp
+0.747	0.402	0.033	TUAT
+0.320	0.310	0.104	BAN TIIV BLAII
+0.468	0.312	0.078	SUUMEN
+0.584	0.312	0.130	NEIAMT DIUVNIIDE
+0.480	0.218	0.045	H.67
+0.275	0.173	0.517	Theo Ding y, sach Kim qug yei Iunge 金置費略 dura ra ba hoc
+0.212	0.153	0.405	thuyet, phan loai benh tat thinh ba loai nhu sau：
+0.751	0.092	0.033	799

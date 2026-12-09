@@ -1,0 +1,35 @@
+0.308	0.919	0.387	o cung dien trach, phi H6a Ki nhip Liem Trinh o cung menh va xung
+0.308	0.899	0.387	cung thien di. Y tuong nay da chi ve nguoi nay khong nin ra ngoail
+0.308	0.877	0.387	di xa nitu khong di bi tai sch. Bay gio ching ta truy tim Lie Ki can
+0.308	0.855	0.387	Quy khitin Pha Quin o cung mfnh cia nguyen auc tu H6a Lic, va
+0.310	0.833	0.382	phi H6a Ki nhip Tam Lang o cung quan le cia nguyin cuc vil
+0.310	0.811	0.382	sung cung phu the cia nguyin cyc. Pha Quin chi vE su tinh phat
+0.308	0.790	0.387	dot ngot, Ki nhip cung quan Ife chi vE lic lam vifc co the xay ra tai
+0.308	0.769	0.387	nan bst ngo. Ngoli ra, cung bi xung l cung phu the cia nguyen cuc.
+0.308	0.747	0.387	nen co the xay ra trong dai vin thir 3. Bay gio ching ta quan sat cung
+0.305	0.726	0.387	huynh de cia nguyin cuc phi hoa, can cung la Nham khitin H6o Loc
+0.305	0.705	0.387	nhip Thien Luong o cung tit ach cia nguytn cuc, khilin H6a Ki
+0.308	0.684	0.385	nhip Va Khic o cung quan Ie cia nguyin cuc va xung pha Hoa Loe
+0.305	0.663	0.387	Inam sinhl, hinh thanh tinh huding "Song Ki" xung cung phu the cia
+0.308	0.640	0.385	nguyin cuc. Cung quan We xuns cuns phu the cing lh taytin tie
+0.305	0.618	0.246	vong, thoi gian cang img vho dai van thir 3.
+0.346	0.598	0.346	Lic dai vin tring aifp voi cung phu the cia nguyin cyc, lly
+0.308	0.574	0.385	cung menh cia dai vin df quan slt phi hoa, can Tin phi Hoa Li
+0.308	0.552	0.385	nhap Cu Mon o cung no bfc cia nguyin cuc （tic cung tht ach cua
+0.308	0.530	0.385	doi vin）， chuytn phi Hoa Ki nhlp Lifm Trinh o cung menh va xung
+0.308	0.510	0.385	cung thien di, ds thiry tuong c6 lien quan diih co the, lh g nupng: hgn
+0.308	0.490	0.385	nby khong nen ra ngoli di xa, nfu khong dl bi tai ach. H6a Ki nhap
+0.305	0.466	0.387	Liim Trinh o cung mfnh vh xung cung thiln di cln cir nguyin thc
+0.308	0.444	0.385	dai vin quin Iuu nien, chinh la Ki nhip cung phu mau cia lunu nitn
+0.308	0.423	0.385	（nim Canh Thin, 32 tu6il）， va xung cung tik ach cia huna nitn, la
+0.305	0.401	0.313	menh “1" xung "6'， img tuong ti vong trong nfm nay.
+0.346	0.379	0.346	Nim Canh Thin 32 tudi qua doi vi nguyin nhin gi? Lay Dau
+0.308	0.355	0.385	Quin Iunu nitn phi hoa dE quan sdt. Can cung ia Dinh khithn Thai Am
+0.305	0.335	0.387	Hoa Lic o cung quan lie cia lunu nitn （uic cung ditn trach cia
+0.308	0.315	0.385	nguyin cuc, cing ia cung na boe aia dai vin）， Cu Mon Hba Ki a
+0.308	0.290	0.385	cung thien di cia luu nien （tic cung no boe cia nguyin cuc, cing la
+0.308	0.268	0.385	cung tit ich cia dai vin） vi xung cung mfnh cia luru nien （tire cung
+0.305	0.247	0.387	huynh de cia nguyin cus, cing la cung phu miu cia dai van）. Thai
+0.308	0.227	0.385	Am va Cu Mon deu thuie thiy. co the thay vi xuat ngoai lam vifc
+0.308	0.205	0.146	ma bi chet chim tren bitn.
+0.495	0.120	0.197	TRING Cwinni winkt so-riwoA PiAn

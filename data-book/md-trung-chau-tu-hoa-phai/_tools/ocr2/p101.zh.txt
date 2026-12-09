@@ -1,0 +1,25 @@
+0.346	0.919	0.349	Lic cung phu the vo chinh difu nhung co Hoa Tinh hoic
+0.308	0.899	0.233	Linh Tinh, con cung tir nir c6 chinh tinhe
+0.346	0.877	0.346	Trong cubc doi minh tzo nhit dinh s o6 ket hon, nhumg doi
+0.305	0.855	0.387	tugng hon nhin khing the Lam ban dol diin gia, phin nhieu sau khi
+0.308	0.833	0.385	chie tay, menh tao cin trbi qua nhifu Iin duyen khoi duyin dift cay
+0.308	0.811	0.087	dang ngot bui！
+0.349	0.768	0.346	Lac hanh han Iuu nien den cung phu the cia dai vin la
+0.308	0.747	0.115	cung vo chinh difc
+0.346	0.726	0.346	Bat lufn mfnh tao ds ket hin hay dang co tinh nhin, cing
+0.308	0.704	0.385	nin dE cao cinh gidc tinh trang hin nhin hay sinh hogt tinh chm cia
+0.308	0.684	0.385	minh, boi vi cung vo chinh difu thuing thuing co g tuong se xby ra
+0.308	0.662	0.385	spr kifn khong binh thubng, co thE la tinh hading gin nhau thd it ma
+0.308	0.640	0.385	xa nhau thi nhifu, hofc tinh cim thay 45i. Neu minh tao chura ket
+0.308	0.618	0.274	hon, thi phai rat nb lurc moi co co hoi thini thind
+0.349	0.576	0.344	Lic cung mfnh vi cung phu the dfu vo chinh difu, chi co
+0.308	0.552	0.228	TA Phu, Hiu Bat chia ra o hai cung ndy：
+0.349	0.530	0.344	Quan he vo chGng ko thinh Lhp, nihung co th co hifn tuong
+0.308	0.508	0.385	o chung nhu vo chong mh khing ket hon, thol gian co liu dai hay
+0.308	0.487	0.285	khong thi phai xem ket chiu cia anfnh ban md dinh.
+0.346	0.465	0.346	Ngwos cung menh, cung pitu the holc cung Phiuc duc la cung
+0.308	0.446	0.382	vo chinh dieu, bitn s6 tinh cim se Iim hole nhifu hom ngubi khac.
+0.308	0.423	0.385	Nhimg phu tinh, cat tinh, hung sft, c6 the Lam thay dsi apc difn
+0.308	0.401	0.385	menh vin, ciing nhur doi tuong tinh cim cia ho. Trong truing hop
+0.308	0.379	0.385	nay chuyin tinh cim cia ho phin nhiiu se chuytin bitin theo chieu
+0.308	0.357	0.385	hubng xsiu hhon, cin phai xem kalt cliu toan cuc mof c6 thve bitt ro

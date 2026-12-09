@@ -1,0 +1,35 @@
+0.349	0.919	0.344	Mit trong ba cung tam hop cia cung han luu nien c6 Liem
+0.308	0.897	0.095	Trinh xuat hien：
+0.346	0.874	0.346	Liemn Trinh la sao dio hoa chinh, thong thuing Nic hinh han
+0.308	0.854	0.385	iuu nien den cung co Liem Trinh, it nhifu cing se co hifn tugng dao
+0.308	0.832	0.385	hoa. Nhung Liem Trinh co ch tinh manh me lai co chip, neu xir li tot，
+0.308	0.810	0.387	durong nihien ngon Hira tinh hing huc nay se duoe dura vio ding
+0.308	0.790	0.385	phong: neu xir li khong t5t, ngon hira tinh nay se thieu dot than tam，
+0.308	0.766	0.385	se dua minh tgo vho phong benhl NEu 6 mbt trong ba cung Hot，
+0.305	0.746	0.387	Mio, Miui dong thbl con c6 Vin Xuong hofe Van Khdc, lh chi vfl
+0.308	0.724	0.385	nim nay c6 tinh yiu hanh phic nhung neiu ghp That Sit, Pha Quin，
+0.308	0.702	0.385	Kinh Duong, Hoa Tinh, thi phli khuyen minh tao mot chu "tinh yeu
+0.308	0.680	0.382	tuy quy, nhung tinh mang cin quy hon"， de xay ra tinh trang kh6x
+0.308	0.658	0.292	Ioc im i ma con mia dao mda keo, rat lh phifn phirc，
+0.349	0.613	0.344	Mot trong ba cung tam hop cia cung han luu nien c6 Tham
+0.308	0.591	0.093	Lang xoit hifn
+0.349	0.569	0.344	Tham Lang Ih sao dho hoa, nhifu cic nhi Dlu S5 lay no lam
+0.308	0.545	0.385	dai blfu cho tinh phong luu phong ding, nhung thuc ra Tham Lang
+0.308	0.524	0.385	tuy hoi hio shc, nhung Lh phoog huu tao nihk, co phim cich. Thing
+0.308	0.503	0.385	thuing, hnu nitn den cung c6 Tham Lang mfnh to bing c phong
+0.308	0.480	0.385	thai phong hunu vin nihk, xuln tinh dio det, dbo hoa tu nhitn cing se
+0.308	0.458	0.385	no ro noti noi, nen Aho trinh tinh trang glp diu vui d6, dol cho den
+0.308	0.438	0.385	khl xuin tinh khing con. phin nhifu ih nguy thitn cho qua chuyin
+0.313	0.414	0.374	ni cai gi cing khong co. Neu ban khong chi mucn dong vai tro tar
+0.310	0.394	0.374	inh, thi phai nim bi duyin dbo hoe tk xust hien trong thoi gian niy
+0.346	0.350	0.346	MOt trong ba cung tam hop cia cung han luu nien c6 Thien
+0.308	0.330	0.090	Dieu xust hien：
+0.346	0.306	0.346	Thiin Ditu co tic ding theo chu ki, Nic hinh han luu nien
+0.308	0.286	0.385	den cung co Thien Ditu toa vi. menh tao se c6 "xuin tinh dao dgr，
+0.308	0.264	0.385	mang tht ca nhing gi dep nhat aia minh pho bay ra dE hap din su
+0.308	0.244	0.385	chi j cia ngubi khse gibi. Thing Hhuing Bhp cinh ngi dao hoa tinh
+0.305	0.221	0.387	yeu, hose tinh camn sAp gi tinh co, dfu la duyin do Thiin Difu khoil
+0.308	0.200	0.382	tong: netua gip Vi Khie, Thien Phi, co the se lh cufc noi chuyfn
+0.308	0.178	0.382	thanh lich; nhumng neu gip Hba Tinh, Linh Tinh, Kinh Duong, Da La
+0.308	0.155	0.382	thi co the la cufc noi chuyin xiu may xiu mjt Noi mot cach khac，
+0.492	0.113	0.197	TRENG CHAE TU VI BAU SO -TU HOA PHLAI

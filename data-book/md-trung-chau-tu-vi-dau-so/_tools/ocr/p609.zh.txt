@@ -1,0 +1,34 @@
+0.195	0.936	0.158	-Nguyen van：
+0.199	0.916	0.214	双禄守命，吕后专权，
+0.197	0.891	0.392	Song I6c thi menh, Lit hau chuyen quyEh.
+0.195	0.868	0.142	-Dich nghia：
+0.197	0.845	0.629	Hai sao l6c thi menh, thi giong nhu Li Hau chuyen quyfn.
+0.193	0.823	0.119	-Chi giai：
+0.197	0.800	0.651	Hinh 241 6 tren la menh ban Iuru truyan trong ca thur cia Lir
+0.125	0.776	0.723	Hau, vg cia Han Cao T6 Luru Bang. Sau khi Luru Bang chet, ba trong
+0.125	0.754	0.723	dung nguoi ho Lt, tru diet cong than, ban than buong rem dieu
+0.125	0.731	0.727	khifn vifc trieu chinh. Lu Hau chuyen quyen vao dai han Giap Tuat，
+0.125	0.707	0.727	cung menh cua dai han gap Liem Trinh song Hoa Loc, song Loc Ton，
+0.125	0.685	0.565	dbi cung lai co luing tring Thien Ma. （Xem hinh 241）
+0.195	0.643	0.161	-Nguyen van：
+0.199	0.622	0.181	禄存厚童多衣禄.
+0.197	0.599	0.261	Loc Ton haiu trong da y l6c.
+0.195	0.576	0.146	- Dich nghia：
+0.199	0.551	0.333	LGc Ton chi vE nhieu tien cia.
+0.197	0.529	0.119	-Chi giai：
+0.199	0.507	0.257	Day lanbivEnir menh.
+0.197	0.459	0.163	-Nguyen van：
+0.199	0.437	0.158	禄马最喜交驰.
+0.201	0.414	0.201	Lic Mi tii hi giao tri.
+0.199	0.391	0.146	-Dich nghia：
+0.203	0.371	0.386	Loc Tan, Thien Ma rat wa"giao ti".
+0.199	0.344	0.121	-Chi gii：
+0.199	0.325	0.664	Loc Ton, Thien Ma dong cung, hoic Loc T6n, Thien Ma dai
+0.131	0.302	0.730	xung deu ding. Nhung khong nan gap Hba Tinh, Linh Tinh, Dia
+0.129	0.279	0.731	Khong Dia Kiep; cing khong nen BAp Chirh Tiet Khongnet khong，
+0.131	0.254	0.193	chi chi vE bon ba.
+0.203	0.206	0.163	- Nguyin vin：
+0.205	0.184	0.220	禄逢冲破，吉也成凶.
+0.207	0.164	0.384	Lfe phing xung phad, cit di think hug.
+0.477	0.101	0.389	TRUNG CHAU TI VI BAU BO -TAM HOP PHAI
+0.131	0.085	0.049	614

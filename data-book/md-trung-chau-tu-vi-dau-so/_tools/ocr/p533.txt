@@ -1,0 +1,34 @@
+0.205	0.937	0.158	- Nguyên văn:
+0.211	0.916	0.294	F t**,tt,**.
+0.209	0.890	0.563	Đồng Nguyệt hãm cung gia sát trọng, kĩ nghệ, nuy hoàng.
+0.205	0.871	0.142	- Dịch nghĩa:
+0.207	0.846	0.652	Thiên Đồng, Thái Âm ở cung hãm có thêm sát tinh nặng, chủ
+0.131	0.825	0.639	về làm nghề để sống. (thân thê) vàng vọt gây yếu, khốn khó.
+0.203	0.803	0.117	- Chú giải:
+0.205	0.779	0.656	"Thiên Đồng, Thái Âm" gặp sát tinh nặng, chủ về là thợ thuyền,
+0.131	0.756	0.728	mà còn mắc nhiều bệnh. Ở cung Ngọ lạc hãm thì đương nhiên, ở cung
+0.129	0.734	0.577	Tí cũng có khuynh hướng này, gặp sao Kị thì càng đúng.
+0.201	0.688	0.161	- Nguyên văn:
+0.205	0.647	0.631	Thiên Đông Tuất cung hóa kị, Đinh nhân mệnh ngộ phản vi giai.
+0.199	0.620	0.146	- Dịch nghĩa:
+0.203	0.598	0.657	Thiên Đồng ở cung Tuất Hóa Kị, người sinh năm Đinh có nó
+0.129	0.576	0.179	thủ mệnh lại tốt.
+0.201	0.552	0.117	- Chú giải:
+0.203	0.529	0.656	Ở đây có chỗ sai lầm. Thiên Đồng ở cung Tuất, người sinh năm
+0.129	0.507	0.670	Đinh thì Cự Môn Hóa Kị ở cung Thìn, mới là cách cục "phản bối".
+0.199	0.460	0.162	- Nguyên văn:
+0.203	0.438	0.181	***F***.
+0.203	0.414	0.337	Nữ mệnh Thiên Đồng tất thị hiên.
+0.201	0.391	0.144	- Dịch nghĩa:
+0.203	0.371	0.409	Nữ mệnh Thiên Đồng ắt sẽ là vợ hiển.
+0.199	0.345	0.121	- Chú giải:
+0.203	0.326	0.660	Ở đây luận chưa chính xác. Nếu "Thiên Đồng, Cự Môn", thì
+0.127	0.301	0.734	chủ về phần nhiều gặp tình huống rắc rối khó xử về tình cảm. Hơn
+0.127	0.280	0.731	nữa, nếu Thiên Đồng hóa cát ở hai cung Tị hoặc Hợi, nữ mệnh tuy
+0.127	0.253	0.181	đẹp nhưng dâm.
+0.205	0.209	0.127	Liêm Trinh
+0.201	0.184	0.163	- Nguyên văn:
+0.205	0.162	0.360	*******,***1h1i8.
+0.203	0.142	0.634	Liêm Trinh Thân Mùi cung vô sát, phú quý thanh dương bá viễn danh.
+0.472	0.101	0.389	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.125	0.089	0.043	536

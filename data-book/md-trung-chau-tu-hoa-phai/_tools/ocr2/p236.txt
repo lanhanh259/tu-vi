@@ -1,0 +1,35 @@
+0.349	0.919	0.151	Cung tải bạch có Cự Môn:
+0.346	0.897	0.349	Có năng lực quan sát, tài nói chuyện cũng cực kì tốt, có tài
+0.305	0.877	0.390	đánh giá vẽ ấm thực, thích hợp với những nghề nghiệp cần phải
+0.305	0.854	0.390	động khấu, động não, có tính cạnh tranh cao độ như thấy giáo, giáo
+0.305	0.833	0.390	sự, luật sư, quảng bá, mở rộng thị trường, nhân viên bán hàng, văn
+0.305	0.811	0.390	hóa, xuất bản, hoặc mậu dịch xuất nhập khẩu, đại lí bán hàng. môi
+0.305	0.790	0.390	giới mua bán chuyên nghiệp, quan hệ công cộng, bảo hiểm, hướng
+0.308	0.771	0.387	dẫn viên du lịch, nghệ thuật biểu điễn, lm thực, v.v... đều rãt thích
+0.305	0.749	0.390	hợp. Nhưng Cự Môn dễ bị bài xích, cần phải tránh họa xuất phát từ
+0.305	0.727	0.059	cái miệng
+0.349	0.684	0.182	Cung tải bạch có Thiên Tướng:
+0.349	0.660	0.346	Thiên Tướng có tinh bảo thủ, vững vàng, nhiệt tâm, xem
+0.305	0.638	0.390	trọng hình tượng bản thân, có duyên với người chung quanh, một
+0.313	0.616	0.377	lời không lo y thực; thích hợp với những nghề nghiệp có tính phục
+0.310	0.596	0.379	vụ. mỗi giới, luật sư, thời trang , làm đẹp, quản li tải chính, du lịch)
+0.305	0.574	0.390	nghi mát, trang hoàng, hoặc làm đại lí cho các thương phẩm nỗi
+0.305	0.552	0.390	tiếng, thường thường là người có thu nhập cao, nhưng không tính
+0.305	0.530	0.390	toán tiên bạc, lại rất nhiệt tâm, vì vậy cần chú ý các hóa đơn tính tiên
+0.305	0.508	0.313	và món nợ tỉnh cảm, tránh đứng ra làm người bảo lánh.
+0.349	0.465	0.179	Cung tải bạch có Thiên Lương:
+0.349	0.443	0.346	Thiên Lương là "ấm tính" (sao che chỏ), ở cung tài bạch phân
+0.308	0.423	0.387	nhiêu không lo vẽ tiên bạc, đễ được thừa kể tố nghiệp hay gia sản
+0.308	0.399	0.382	của cha mẹ. thường có của bất ngò; nễu lằm việc trong cơ cấu công
+0.308	0.380	0.385	phải tránh lơi duna mỗi mian h1 lễ đi của sau giúp người ta, nhận
+0.503	0.357	0.192	F chuyên môn để kiếm tiên, bình
+0.503	0.335	0.192	• thiên kiến, giỏi quản lí tài chính;
+0.503	0.313	0.192	: cố văn đầu tư, quản lí tải chính,
+0.505	0.291	0.187	khoán, tư pháp, y liệu, tôn giáo,
+0.505	0.269	0.190	xất, giảo đục, v.v..., nhưng không
+0.313	0.185	0.090	thường ở trong
+0.508	0.185	0.187	thai sáng, dâm mạo hiểm, không
+0.313	0.165	0.103	thích họp với các
+0.508	0.163	0.185	kc có thực hiện được lí tưởng hay
+0.313	0.118	0.023	234
+0.508	0.123	0.185	UNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHÁI

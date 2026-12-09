@@ -1,0 +1,38 @@
+0.212	0.918	0.576	thitu mang luGi bio ve, cho nin nguy co bi xung kich truc tiep se
+0.212	0.898	0.576	tang lan nhieu; cang vi H6a Khoa 6 "tha cung"， cho nin bain than
+0.212	0.875	0.580	menh tao thitu Iuc tur kiem cht. N6i o goe di khis, la co gan, nhu
+0.212	0.853	0.342	dam co loi suy nghi toi te. dam pham toi.
+0.275	0.830	0.513	Hoa Khoa tiy theo d cung nio ma co cich luan giai khac
+0.216	0.808	0.572	nhau. Neu Hoa Khoa d cung phu mau, ngoai trir chi ve song thian la
+0.212	0.785	0.580	ngudi thong tinh dat li. menh tao bao ve. chim lo phung duong song
+0.208	0.765	0.580	than; con co y tuong mb rong la, minh tao bao ve, cham lo cho vin
+0.212	0.742	0.576	khoa cir cong danh cia minh. Cho nen menh tao co th& la ngubi rat
+0.212	0.720	0.580	co danh vong vi dia vi. ma danh vong va dia vi la nho hoc van, van
+0.212	0.697	0.576	bing, giay t chimg nhan ma c duoc. Nhung cung phu mfu la "tha
+0.212	0.675	0.576	cung"， cho nen clng ngim bio menh tqo Ja nguoi c gan, dsm lam
+0.216	0.653	0.572	can, hoge sirc tu tiet che kem. Cung phu mau con c6 y nghia md
+0.212	0.630	0.576	rong khic, Ia cung vi quang minh chu ve vin khoa cir. Vi du nhu
+0.212	0.608	0.576	Hoa Khoa （nim sinh］ o cung phu miu, trong cung con thiy Hda LAc
+0.212	0.585	0.576	［nkmsinh）. Ia tinh hudng "Loe phb Khoa”， nhe ti hee hanh kim，
+0.212	0.562	0.576	vin thi cir khong nhur g: nang thi rat co the pham quan phi. Do l
+0.212	0.542	0.576	Iang phi tdc dung cia Hoa LAec vh H6a Khon （nam sinhl: neu sno Hoa
+0.216	0.518	0.576	Khoa ［nim sinh］ Ial tu Hoa LOe, viy rit co the la ngudi thuong
+0.212	0.495	0.580	xuyen phai den toa dn. Ldic cung phu mau lei tu Hoa Quyin, thuing
+0.212	0.473	0.580	thuing la g tugng: cha me di timg thit bai trong sur nghifp. V cung
+0.212	0.452	0.576	phu miu la "tha cung". ma t6 hop sao trong cung lai khong phu hop
+0.216	0.430	0.572	dietu kifn co the ttp rhan toin bo sic manh cia chc sao, ma phii
+0.212	0.408	0.580	mat lue thc dong cia Hba Quyien, mdi pha hop ditu kifn menh the
+0.212	0.385	0.576	cia menh tgo. Nhug tai sao chi huong su nghitp c6 vin de? Ngoai
+0.212	0.362	0.576	trir cimn phai hifu ro nghia gbe va him nghia mo rong cia cung, hifu
+0.216	0.342	0.576	ro y nghia cia Hoa Quyin, con phai biet lic "nga cung" va "tha
+0.212	0.318	0.580	cung" tur hoa se co cach giai thich hoin toan khac nhiau. Neu cung
+0.216	0.297	0.572	phu mau thay Hoa Quyin ［nam sinhj］， d6 la phu quyin rit manh
+0.212	0.275	0.576	menh to phai dua vio su tro luc cia song thin; nhung lic cung phu
+0.212	0.253	0.576	mau thay tur Hba Quyan, la sirc manh cia song than tir thinh bitn
+0.212	0.230	0.546	thanh suy, se hifn hifn dai van thir nhit sau khi sinh ra menh tao.
+0.271	0.208	0.517	Hoc Tir Vi Daiu S6, hieu ro y tuong cia chc sao & 12 cung la tri
+0.216	0.187	0.572	thirc d trinh d6 so caip. Lay Tir Vi lam vi du, neu Tir Vi toa cung phu
+0.216	0.165	0.572	the, vay co the xem xet "hinh phi" cia Tir Vi de mieu ta hinh tuong
+0.216	0.145	0.573	cia ngubi phoi nglu; nhung do chi la doan menh theo kifu ngodi da，
+0.216	0.095	0.030	690
+0.491	0.098	0.294	TRUNG CHAU TU VDAU SO- TU HOA PHAI

@@ -1,0 +1,34 @@
+0.216	0.920	0.576	duyen voi nguoi chung quanh. Neu chuytin phi H6a Ki nhip cung
+0.212	0.898	0.580	phic duirc, la muon ket hon nhung khing dugc thuan loi hoac hon
+0.212	0.877	0.167	nhan khong thanh.
+0.275	0.828	0.361	Cung menh phi Hoa Loc nhap cung tirni：
+0.271	0.808	0.517	Nang quan nifm gia dinh, phin nhieu sau khi sinh con si de
+0.212	0.785	0.580	kifim tien hon; quan he voi con cai rat tot, rit thuong yeu con cai, co
+0.212	0.763	0.576	the duoc quy tir. Co the mo tiem hosc kinh doanh bat dong sin，
+0.212	0.742	0.576	caing co the hop tac lam an （nhumg vin cin phai xem phai hop voil
+0.212	0.718	0.546	cung no boc, cung quan Jbe） de co dho hoa, ning lurc tinh duc tot.
+0.271	0.675	0.394	Cung menh phi Hoa Loc mhap cung tii bach：
+0.271	0.652	0.517	Thuong ten, xem trong tien bac, thich huong thu, tien bec
+0.212	0.630	0.576	vira y, de kitm tfen: co thanh tuu trong vfc sing lop sur nghitp, co
+0.212	0.610	0.580	the kiem tfen trong nginh giti tri; d& kiem titn, dua vao nb luc cia
+0.212	0.585	0.576	bin thin de kitim tfen, cang de co vin titin bst ngd: xem trong ou
+0.216	0.562	0.569	nghiep, tay tring Jim nin, kinh doanh quy mo nho; gioi gino te，
+0.216	0.542	0.569	cham soc, lo lang cho ngubi phbi ngiu, da tinh, xem trong hon nhan
+0.212	0.518	0.115	va tinhcam.
+0.271	0.473	0.375	Cung menh phi Hoa Loc nhap cung tit ach：
+0.268	0.452	0.520	Lac quan, de co tinh luoi bling, di phat phi; luc con nho co
+0.219	0.428	0.561	he chit yfu, tran quy stre khbe, teu xai nhitu tfen cho ban thin
+0.219	0.408	0.561	hich dimng thude b6, thue phsim b6 duong: hitu dong, c6 dau 6x
+0.212	0.383	0.576	duyin voi ngubi chung quanh t5t, hitu thio vei cha me, duoc bic
+0.212	0.362	0.580	truong boi yeu thich, de bat, nang do; co the phat trifn 1Gm sur
+0.208	0.338	0.584	nghiep. NEu chuyin phi Hoa Ki nhap tuyin "phu quan"： ni menh
+0.212	0.318	0.580	chu va c duyin voi nguoi khhc gioi; nam menh chi ve dua dim
+0.212	0.295	0.580	phu nir, thich chuyen tinh giao, deo dinh ngubi phoi ngilu, c tha
+0.212	0.273	0.219	huong lac thi phong the.
+0.271	0.230	0.390	Cung menh phi H6a Locnhap cung thien di：
+0.271	0.205	0.520	Hoi luoi bitng thich di do di day, vui choi, co duyen voi
+0.212	0.183	0.576	nguoi chug quanh, duroe nhieu qug nhan tro gitip, cho tien de
+0.216	0.162	0.572	nguoi phoi ngiu tieu xai; o ben ngoai, c6 mai quan he giao te rong.
+0.208	0.142	0.584	c6 nhitu co hoi kitm tien, duoc dhcy nhung tieu tin cing nhieu; can
+0.212	0.092	0.033	328
+0.494	0.097	0.294	TRUNG CHAUTU VI BAU SO-TU HOA PHAI

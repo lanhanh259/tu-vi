@@ -1,0 +1,46 @@
+0.207	0.938	0.439	Nhâm Lộc Hợi trung tàng; Quý Lộc cư Tí hộ.
+0.207	0.916	0.470	Lộc tiến Kinh Dương đương; Lộc hậu Đà La phú
+0.207	0.893	0.127	Dịch nghĩa:
+0.207	0.872	0.471	Giáp Lộc đến cung Dần; Ất Lộc ở cung Mão.
+0.207	0.847	0.554	Binh Mậu Lộc tại cung Tỉ; Đinh Ki Lộc tại cung Ngọ.
+0.207	0.824	0.470	Canh Lộc ở cung Thân; Tân Lộc ở cung Dậu.
+0.209	0.802	0.448	Nhâm Lộc ở cung Hợi; Quý Lộc ở cung Tí.
+0.207	0.779	0.579	Trước cung Lộc là Kinh Dương; sau cung Lộc là Đà La.
+0.207	0.733	0.653	Trước tiên dựa vào khẩu quyết để định Lộc Tổn ở cung nào,
+0.129	0.710	0.729	sau đó an Kinh Dương trước Lộc Tồn một cung, an Đà La sau Lộc
+0.129	0.688	0.312	Tồn một cung. (Xem hình 32)
+0.456	0.651	0.041	NGO
+0.138	0.638	0.057	Vâm Mậu
+0.312	0.637	0.062	Nâm Ki
+0.643	0.644	0.107	MUI Nam Canh
+0.813	0.650	0.049	THAN
+0.137	0.626	0.056	Nâm Binh
+0.310	0.626	0.076	Năm Đình
+0.271	0.602	0.047	THIN
+0.817	0.600	0.045	DAU
+0.677	0.586	0.066	Nâm Tân
+0.446	0.565	0.103	An Lộc Tồn
+0.273	0.550	0.043	MÃO
+0.815	0.549	0.046	TUAT
+0.125	0.535	0.060	Nam Ái
+0.378	0.533	0.240	Lộc Tồn không ở cung Tứ Mộ
+0.275	0.499	0.041	DĂN
+0.825	0.499	0.037	HƠT
+0.129	0.486	0.070	Năm Giáp
+0.456	0.491	0.107	SUY Nam Quý
+0.667	0.486	0.086	Nam Nhâm
+0.456	0.437	0.072	H. 32
+0.205	0.393	0.343	1.8.15. An Hóa Tinh, Linh Tinh
+0.205	0.371	0.653	Khẩu quyết an Hòa Tinh, Linh Tinh, căn cứ chi của năm sinh
+0.127	0.348	0.164	để khởi giờ Tí:
+0.207	0.326	0.145	Nguyên văn:
+0.211	0.304	0.199	$**;
+0.211	0.281	0.177	*+*1+9*
+0.211	0.258	0.175	eT**;
+0.209	0.235	0.177	**RN*.
+0.207	0.212	0.361	Thân Tí Thìn nhân Dân Tuất dương;
+0.207	0.188	0.382	Dần Ngọ Tuất nhân Sửu Mão phương.
+0.207	0.168	0.306	Tị Dậu Sửu nhân Mão Tuất vị;
+0.207	0.144	0.361	Hợi Mão Mùi nhân Dậu Tuất phòng.
+0.129	0.095	0.236	KHÂM THIÊN GIẢM BÍ CÁP
+0.819	0.092	0.027	73

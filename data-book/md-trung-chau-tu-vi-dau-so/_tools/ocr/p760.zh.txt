@@ -1,0 +1,32 @@
+0.113	0.940	0.035	CO
+0.197	0.929	0.678	*Thien Co, Thai Am" khdng au sur git rien bec, heu sao kix
+0.112	0.905	0.763	lai cha v cd kifm durpc tifn mot cach thufn Ior,vi vfy df co camn
+0.112	0.880	0.765	ginc thia man: nhumg cam gisc thda min cia menh teo cing L v
+0.114	0.858	0.631	'quy" （co rieng tam） chur kh6ng phai vi "phui （gidu cd）.
+0.195	0.834	0.682	Thai Durong d cung Ngo tft hon o cung Ti. Mio cung Neo
+0.113	0.810	0.764	Thai Am viA Thai Duong dfu mifiu vuong d cung Ti thi Thai Durmg
+0.113	0.786	0.764	va Thai Am deu lac ham. Cho nen Thai Durong cia cung T dhk ali
+0.110	0.760	0.683	I6k hoi it ma qua orinh kiei ten cing khk hao tin tinh thin.
+0.195	0.739	0.684	Nhumg Thai Durong Hda Lbc d aung Ngo. anh sang chdi bo
+0.113	0.713	0.768	qua thinh, de bi ngubi khac giti de y lam tang thEm rihc rti khod nin w
+0.113	0.690	0.766	tinh cam, ham nira, con vi chi tieu, ganh vic qus dang ma thirh
+0.113	0.665	0.131	trding rdng
+0.195	0.618	0.682	*Thai Am, Thai Duomng* d6ng d6 d hai cung Sinu hothke Mi
+0.115	0.591	0.764	ma Thai Durong Hoa Loc; cung su nghitp la Thien Lurang doc Na
+0.113	0.570	0.766	cung tai bach mupm "Thien Co, Cur Min" nhhp cung, it se o Kirh
+0.113	0.545	0.189	Duong d6ng d6.
+0.191	0.520	0.688	Thai Durong Hie Lfe khdng blng Thai Am Hoa LGc. chi dwi
+0.113	0.497	0.766	vE danh Him hom Iori. Cung tai bach la -Thitn Ca, Cu Man* o them
+0.113	0.473	0.768	Kinh Durong, kiti tilhn &t se hao ti thm Iuc. holic chic wf phar roa
+0.111	0.450	0.144	nang vat va.
+0.193	0.424	0.688	Thai Durong Hde Lic & cung Mii t6t han 6 cung Sinu. Ten
+0.113	0.401	0.768	Darong d cung Mii ci the giai tinh chat-c6 dfc va hinh khk:0n
+0.113	0.375	0.768	Thitn Lurong khiehn tinh hinkh carnh rranh trong sur rehitp kha tuln
+0.111	0.352	0.261	koi lam tang thu nhap.
+0.193	0.301	0.684	"Thhi Duramng, Cu Mdn' dding af d hai cung Dfin hokr Thin
+0.108	0.278	0.773	ma Thai Drong Hon Lfc. vd Lfr Tih dfirg df hok dsi nhez Se
+0.109	0.255	0.770	su.neh ip la "Thitn DSne, Thai Am". mh Thitn Dong Hos N iwe
+0.106	0.232	0.599	taii bech muyn "Thitn Co. Thien Luong" rhkp cung.
+0.191	0.209	0.692	Do Thai Duong Hcs LAkc cin Nai LGc TSie do oo tea wfse
+0.106	0.185	0.765	danh ude rti mndd co lad danh itd Chng Hon A theu hp Che iet
+0.110	0.144	0.247	IOWMA THAMN GAM N CAP

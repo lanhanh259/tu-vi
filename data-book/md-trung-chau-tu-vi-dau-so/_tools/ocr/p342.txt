@@ -1,0 +1,32 @@
+0.209	0.938	0.269	- Thiên Khôi, Thiên Việt
+0.211	0.915	0.643	Thông thường chủ về bạn bè có trợ lực, còn có nhiều người
+0.136	0.892	0.717	dưới quyền. Nhưng nêu có các sao sát, kị, hình, hao và Địa Không.
+0.136	0.871	0.719	Địa Kiếp hội hợp, trái lại sẽ chủ về bạn bè và người dưới quyền vô
+0.135	0.848	0.158	tinh bạc nghĩa.
+0.209	0.808	0.359	- Hóa Lộc, Hóa Quyền, Hóa Khoa
+0.214	0.785	0.641	Thông thường chủ về được giao du với những người có địa vị
+0.136	0.763	0.719	cao trong xã hội, còn có nhiều thuộc cấp đắc lực, có thể giúp bàn thân
+0.136	0.740	0.717	mệnh tạo làm cho gia vận hưng thịnh, sáng lập được sự nghiệp. Nếu
+0.133	0.719	0.719	lại hội hợp thêm sao cát, thì hai bên sẽ diu dắt, lực giúp đỡ nhau
+0.135	0.695	0.099	càng lớn.
+0.211	0.672	0.643	Nếu gặp sao ác, sát, tuy giao du với người có quyền thế,
+0.136	0.651	0.721	nhưng cũng nên để phòng vì vậy mà chuốc lấy tổn thất, hoặc dễ bị
+0.136	0.629	0.513	người dưới mình thao túng người trên của minh.
+0.209	0.586	0.224	- Lộc Tổn, Thiên Mã
+0.214	0.561	0.641	Chủ về xuất ngoại có thể được người trợ lực trong công việc
+0.135	0.539	0.107	kiếm tiền.
+0.214	0.517	0.641	Nếu chi có Lộc Tồn đồng độ, mà chính diệu không cát, trái lại
+0.136	0.494	0.641	sẽ chủ về bị người ta đấu đá; gặp thêm sát tinh thi càng hung.
+0.209	0.449	0.230	- Kinh Dương, Đà La
+0.211	0.427	0.390	Thông thường chủ về bị làm liên lụy.
+0.214	0.405	0.569	Gặp sao hình, kị, thì có nguy cơ bị liên lụy phạm pháp.
+0.214	0.383	0.630	Nếu gặp Địa Không, Địa Kiếp, Đại Hao, chủ về bị lụy mà phá sản.
+0.209	0.339	0.242	- Hóa Tinh, Linh Tinh
+0.211	0.316	0.423	Thông thường chủ về bị người hiểu lầm.
+0.213	0.294	0.639	Nếu gặp thêm Ảm Sát, Kiếp Sát, Địa Không, Địa Kiếp, chủ vẽ
+0.135	0.272	0.701	bị người hại ngâm mà tổn thất, hoặc chủ về bị trộm cắp, xâm phạm.
+0.211	0.227	0.234	3.3.9. Cung sự nghiệp
+0.209	0.184	0.641	"Cung sự nghiệp", cổ nhân gọi là "cung quan lộc", đó là vì ở
+0.136	0.161	0.713	thời cổ đại địa vị xã hội của những người trong giới công, thương,
+0.136	0.113	0.234	KHÂM THIÊN GIÁM BÍ CÁP
+0.799	0.110	0.043	345

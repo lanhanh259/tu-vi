@@ -1,0 +1,33 @@
+0.310	0.918	0.272	hoac cung dien trach co Hoa Loc hay tu Hoa Lod
+0.349	0.897	0.344	Mau ngubli nay trong cubc doi se o6 nhitu co hbi c6 hon mot
+0.308	0.874	0.387	cin nha hobc bat dong stn: co dat la co tien, chi thu tien cho thue
+0.308	0.854	0.387	cang ds lh mot khodn tien Ion. Nhung nfiu o cung huynh de ding
+0.308	0.832	0.385	thoi con co Hba Ki, vay so dat dai nay co the khong co gih tri bao
+0.308	0.811	0.279	nhieu, th&m chi mudn cho thue cing khing dupe
+0.349	0.769	0.249	Cung quan Ioc co Hoa Loe hay Hoa Quyfn：
+0.349	0.746	0.344	Cung quan Ie cung vi khi s5 cia mft ngudi, cing la cung vi
+0.308	0.726	0.385	bifu hien moi truing Iim vikc; lic cung quan Ie c6 Hba LAe hay
+0.308	0.704	0.385	Hoa QuyEn, chi vE ngubi nily dua vho vife lim cia minh mh kitm
+0.308	0.682	0.385	duoc rit nhifu tin. Neiu cung quan le c6 H6a Lik, cin Hbs Quyin
+0.308	0.660	0.385	hay Hoa Khoa d cung tai bach, thi dim trifu ktimn dupc tien nay se
+0.308	0.636	0.385	cing ro ret hon. Luc nhy, chinh tinh trong cung quan kc se quyet
+0.308	0.616	0.231	dinh nho cong vifc gi mh kitm dupc tien.
+0.349	0.574	0.344	Thai Am vi Thii Duong giip cung mfnh, cung tai bach hay
+0.308	0.552	0.097	cung difn trache
+0.349	0.530	0.344	Thai Duong l chd vE quan Me titn thiltn, con Thli Am lh chi
+0.308	0.508	0.385	vE dien trach ten thien. Truing hop cung mfni dupc Nhat, Nguyet
+0.308	0.485	0.385	ghip cung （phan nheu trong cung Gupc giap i Va Khac tpa tha）
+0.310	0.463	0.382	diu la thuryng cich. Ldc 15 hop kifu ndly xuht hkin o cuhg tai boch
+0.308	0.443	0.385	hay cung minh, la chi vE co the tro nin giu cf, nguyin nhin phin
+0.310	0.421	0.382	nhieu la phat xuat tir cha me. holc dugc ing chi （hay cip tren） t6t
+0.308	0.397	0.054	nang do.
+0.351	0.355	0.295	“Va Khie, Thien Phir cing toa thi cung difn trach
+0.351	0.333	0.341	Thong thuing, chi cin khbng xubt hien "H6a LAs, H6s Ki"
+0.308	0.313	0.385	ding cung， "Hba Quyin, H6a Ki" ding cung holic "H6a Khow, H6a
+0.310	0.291	0.382	Ki" dong cung, diu co the tni nin giiu co （duong rhien cung huynh
+0.310	0.269	0.379	de khong duroc o6 Hoa Ki hay bi H6a Ki xung）. Cich cuc dang niy vi
+0.308	0.249	0.382	cung tai bach oo Thitn Luong, nin cbng vifc kition tien phiin nhieu ls
+0.310	0.226	0.382	Iuit sur, bdc si, nhin vien cing vu cao chp... ndi dhung la nhimng nghe
+0.310	0.204	0.382	mang tinh phuc vu. Do "Va KHic, Thitn Phi" Lh hai sao deu khs
+0.310	0.182	0.382	vimg ving, nen ngu6n ten cing khs 6n dinh, phin nhifu la "tu
+0.308	0.162	0.190	nhap cao" va "tich liy duroc tiEn".

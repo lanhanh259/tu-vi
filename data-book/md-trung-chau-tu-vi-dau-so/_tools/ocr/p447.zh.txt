@@ -1,0 +1,49 @@
+0.140	0.936	0.707	（heu theo cach cuc gdke, Thien Phu holc Thiem Turmg thd menh，
+0.142	0.914	0.704	mot la “tl"，mot la "An"， them vhc VAn Xuomy d6ng cung hai hup
+0.142	0.892	0.704	Ta Fhu, cach cuc thanh durtmg dubng, chinh chinh, duung nhien o
+0.140	0.870	0.314	thE lam quan van lAn quan vo.
+0.216	0.849	0.632	Ch aifu trong xh hoi hien dal, cong danh phi quy khony the
+0.140	0.826	0.708	chi dua vac cong lao noi chieh truimp, cing khong the chl dua vao
+0.140	0.805	0.708	thi cir, cho nen y nghla thanh cach cuc dep bi gldm nhifu Neu Thien
+0.140	0.783	0.708	Fhi gic cung thi nguol nay khd cd nang Iuc IAnh （ac,co the hi vong
+0.138	0.762	0.708	trd thanh chi qudn cue mot dal cong tl: con neiu ThiAn Tudmg thi
+0.140	0.740	0.509	menh thi chi la mot nhan vien tham muu ma thoi.
+0.216	0.719	0.632	Nhumg ngudl thude "Phu cang vAn tinhroit cu6e cinps
+0.138	0.696	0.709	chut phong thhi cua ngudi hoc hanh, chonen cing la cach cus bas
+0.140	0.674	0.690	trung. NAu ndi co the lam quan cao ca van lan vo, thie rang hoiqua
+0.142	0.635	0.053	TUNO
+0.292	0.634	0.099	TI PNU TH&
+0.452	0.633	0.127	HUO NEUYNHI PE
+0.632	0.634	0.093	MUI| MTMM
+0.799	0.635	0.041	THAN
+0.144	0.621	0.117	Tie Dewreg nteu
+0.320	0.623	0.095	Fe galam4h
+0.499	0.622	0.082	Tlla Ce 4n
+0.674	0.621	0.084	Ta Vi wwong
+0.674	0.610	0.101	Tufe PH& kbo
+0.144	0.566	0.074	TAI DSCM
+0.273	0.568	0.045	TOw
+0.316	0.565	0.224	「Naubl sinh alo Dan,thang9
+0.805	0.567	0.039	DAU
+0.144	0.501	0.068	TAT ACM
+0.271	0.502	0.041	MAa
+0.673	0.503	0.084	PHbc a0c
+0.797	0.501	0.047	TUAT
+0.673	0.488	0.109	Thes Leeg nk
+0.146	0.435	0.074	TRUEN DI
+0.275	0.435	0.125	DAN:OIAO MOU
+0.454	0.436	0.129	SUU RV NOMIEP
+0.661	0.435	0.111	1OIENTRACH
+0.811	0.432	0.031	NOI
+0.497	0.422	0.105	Lite Trieh bae
+0.674	0.421	0.099	Cy Nte wamg
+0.497	0.410	0.117	Thiths Tetugai
+0.497	0.398	0.045	Te Hw
+0.456	0.363	0.074	H. 106
+0.216	0.322	0.253	• Ce Luong Bla hel cach
+0.216	0.300	0.632	*Co Lurong Bla hal cach” tirc Ia “Thlen Co,Thifn Luorg"
+0.146	0.278	0.480	cing, thi cung mfnh （Xem hinh 107. C6ca ndi：
+0.222	0.257	0.171	机樂入庙最繼富，
+0.220	0.237	0.172	得地赖露描角金，
+0.220	0.215	0.172	妙算神保血為當，
+0.478	0.134	0.370	TRLISG CHAU TO VI RAU SO• TAR HOE PMAI

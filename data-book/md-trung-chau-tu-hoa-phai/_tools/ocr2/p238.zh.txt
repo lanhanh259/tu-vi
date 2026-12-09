@@ -1,0 +1,35 @@
+0.308	0.919	0.210	2.6. CUNG TAT ACH BIET LUAN
+0.349	0.875	0.244	2.6.1. Him nghia co bin cia cung tit ach
+0.349	0.832	0.346	Thong thuing con nguoi deu thude logi "nhat the luing
+0.308	0.810	0.387	dien". Cung tst ach lh trang thhi tinh in cia cung minh, co the tir sol
+0.308	0.786	0.387	hop tinh dleu o cung tit ach mna bift duoc tinh trang gene di tnuyin，
+0.308	0.766	0.387	the chat khoe mnanh hay boc nhups, c6 the dur dodn khi quan nbo
+0.308	0.746	0.328	trong thin the d& mic benh, vi thuing mkc bfnh chimg gi
+0.349	0.724	0.346	Cung tit ach chi vE sinh IL, tm Ii, benh tht co thE, bao g6m
+0.308	0.700	0.338	benh tem tang trong co the, benh chimg, va tai ach kiep nan.
+0.346	0.680	0.349	VE tim li, cung tt Ach chi vE tm thire, lh noi thaim slu nhat
+0.308	0.658	0.387	trong tim hGn, cing doi bifu cho tim tinh siu kin cia minh to （la
+0.308	0.636	0.138	doan chinh hay gian ta）.
+0.349	0.613	0.346	Cung tat ach la cung. vi "6.dai bifu cho tam thuc, nhimg
+0.308	0.591	0.387	dieu En chia ben trong: con cung mfnh lh cung vi"！" （thd nhat）， doi
+0.308	0.571	0.387	bitu cho “tinh”， nire tinh cich, ch tinh l6 o ben ngodi, Ha D5 roi：
+0.308	0.549	0.387	“nhit luc cing t6ng"， Nic cung iiht ach "luc' bi cung minh "nhat
+0.308	0.527	0.387	xung thi dbo Iin toln bo. Cho nen Canfnh thr lh dong nguyin, cim
+0.308	0.505	0.387	ing rhau md phat ra Lha "tinh'； tinh holl, tam trang lh thugc cung
+0.308	0.483	0.385	phiic dikc. Con cung quan lfe thi cha vE hinh vi l ra ben. ngoal （EQ）.
+0.349	0.463	0.346	Cung tit ich la cung mfnh ngimt Noi "cung menh ngim”，ia
+0.308	0.441	0.287	noi "y nghia cia no doi nhau vol cung menh, nhur
+0.346	0.421	0.349	• Noi vE tim li cia minh to thi cung menh la 16 ra, cung tat
+0.308	0.401	0.385	ach la in kin. Con noi vE sinh li cia mfnh tao thi cung tat sch la 16 ra，
+0.308	0.377	0.141	con cung menh lh Sn kin.
+0.346	0.355	0.349	• Cho nen cung t5: ach phi hba nhip cung menh la duong 16
+0.308	0.333	0.387	ra bin ngoii: cin cung minh phi hia nhip cung tat ach la Gm in kin
+0.308	0.313	0.069	i ben trong
+0.346	0.288	0.349	• NEu cung tiht ach cia nguyin ouc phi Hoa Ki nhap cung
+0.308	0.268	0.387	menh cia nguyin cuc la bifu thi nguot niy tam tinh hop nhat, bung
+0.308	0.247	0.387	da ngay thing, nhanh mim nhanh miing. Nhung nitu cung minh
+0.308	0.226	0.387	cta nguyen cuc phi H6a Ki nhap cung tit ach cia nguyin auc cing
+0.308	0.205	0.387	bifu thi bung da ngay thing nhumg khing nhanh mom nhanh
+0.308	0.182	0.038	mieng
+0.308	0.130	0.023	238
+0.497	0.136	0.195	TRLNG CHAE TU V DiU SO -T（T HOA PHLAI

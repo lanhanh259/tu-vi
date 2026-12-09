@@ -1,0 +1,37 @@
+0.211	0.937	0.162	（5） Thien Dong
+0.211	0.915	0.643	Gap luc cat tinh, chi vE nguoi phoi ngau xinh dep, ung dung.
+0.140	0.890	0.168	tyr nhien, lich sw.
+0.211	0.871	0.641	Nir menh Thien Dong thu cung phu the gap tur sat, Hoa Ki，
+0.138	0.848	0.715	chi ve hiru danh vo thuc, lam nhi phong, hoac li hon, tai gia, hoac
+0.138	0.824	0.715	nguti phdi ng&u bi tat benh nan tai. Gap Cur Mon thi dieu tieng lien
+0.140	0.801	0.057	mien.
+0.209	0.782	0.643	Nam nir deu nen ket hon muon, chu ve da dinh hon roi hiy
+0.138	0.759	0.713	bo honnac sau do moi ket hon, hoac lay nhau nhung khong cu hon
+0.136	0.738	0.715	chirth thirc. Neu khong, thi de co nhieu vo, kho tranh lay vo nho
+0.137	0.714	0.479	tu6i. Cip hir sat cing chi vE hiru danh va thurc.
+0.205	0.693	0.645	ihien Ding, Cu Mon, chi vE trac tro, truoc hon nhan xay ra
+0.135	0.670	0.719	song giwNi menh gip ban cung, co tha lay chong sang quy, chi ve
+0.136	0.646	0.715	aiy rhau khong co danh phan chinh thirc, neu khong, den trung nien
+0.135	0.623	0.225	co th'xay ra song gio.
+0.205	0.602	0.647	*Thien Dong, Thien Luong" thdi ki tan hon va lic gia thi cat，
+0.136	0.578	0.715	thdi ki trung nien gan nhau it ma xa nhau nhieu, hoac tai hon, cing
+0.136	0.555	0.713	chi vE sau khi li hon co the lay vg dep, hoac lay chong da tai. Nam
+0.136	0.532	0.713	menh chi ve lay dugc vo gioi giang biet cham lo gia dinh;nit menh
+0.136	0.509	0.407	chi vE ban than vat va cham lo gia dinh.
+0.205	0.487	0.643	Thien Dong doc toa d hai cung Mao hoic Dau; d cung Mao
+0.136	0.465	0.713	nen ket hon som; a cung Dau nen ket hon muon. Nir menh thieu
+0.136	0.441	0.713	duyen vbi chong. trung nien co dbc. Gip cac sao dao hoa nhu Ham
+0.135	0.419	0.688	Tri, H6ng Loan, Thien Hi, chi vE tinh cam thay doi, co ngudi khac.
+0.207	0.395	0.641	Thien Dong doc tpa d hai cung Thin hoac Tuat, chi vE yeu
+0.135	0.373	0.713	durong gap trd ngai, sau ket hon d noi khac, vo chong khong cing xu
+0.137	0.353	0.402	huromg, st thich. O cung Tuatning hon.
+0.207	0.328	0.643	Thien Dong dGc tpa d hai cung Ti hoac Hoi, chi ve the hinh，
+0.138	0.306	0.715	dia vi sang hen, tu tubng deu khong hop nhau, than gia bat hoa, de
+0.138	0.285	0.232	co tinh nhan ben ngoai.
+0.209	0.259	0.642	Thien D6ng, Thai Am, chu vE nen lay chong Iom tuai, hogclay
+0.137	0.238	0.711	dupc va co nang Iuc lam vifc. Ni menh dE nay sinh thay doi tinh
+0.137	0.216	0.430	cam, chi cuGc hon ph6i cubi cing moi dep.
+0.207	0.175	0.152	（6） Liem Trinh
+0.211	0.147	0.626	Lem Trinh chi vE hinh khhc, gsp sat tinh nhifu thi khaic ba lan.
+0.138	0.105	0.039	264
+0.456	0.097	0.392	TRUNG CHAU TO VI DAU SO-TAM HOP PHAI

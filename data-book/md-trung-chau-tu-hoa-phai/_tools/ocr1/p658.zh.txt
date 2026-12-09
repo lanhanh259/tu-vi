@@ -1,0 +1,34 @@
+0.212	0.918	0.576	mo; gitra cha va anh em co su bait hoa, hoic cha khong co tinh thin
+0.212	0.895	0.576	trach nhiem dbi voi gia dinh, hoic bi anh em gay luy: van co the cia
+0.212	0.873	0.264	menh tao ciing khong dugc tot.
+0.268	0.853	0.520	（2） Ka dtn ching ta phan tich y turong phi tinh "Quyin Lic-
+0.212	0.832	0.149	Ki-Quyin Loc"：
+0.268	0.810	0.517	Co mot khai niem co bin quan trong cia "phi tinh tir hoar，
+0.219	0.788	0.554	16 chinh Ia cung vinko phat xa. thi do cung vi d6 ginh trich nhiem
+0.286	0.765	0.487	rong truing hop nay, cung menh cia nguyin cuc phi Hd
+0.230	0.745	0.543	ke va phi Hoa Quyin nhap cung tir nir, chuyen phi H6a Ki nha
+0.216	0.718	0.572	Liem Trinh o cung thien di va xung cung menh: cung phat xa la cung
+0.279	0.652	0.498	Cung te nir phiem chi con cal, dio hoa, cong so, giao dich, ho
+0.223	0.632	0.558	hc, dfau tur va thuce ha cia menh tao. Cung manh cta nguyen cuc ph
+0.212	0.610	0.517	Hoa Loe vi phi Hon Quyitn nhap cung tir na. y tuong nhu sau：
+0.268	0.587	0.160	a/ lufn vi ngudi：
+0.268	0.565	0.524	• Doi voi con cli rit tt, c duyin phin vbi con chl; cung tir nG la
+0.212	0.543	0.580	caun Binh, Thien Bing Lai tur Hon LAc， "Loe xuste chi vt "hao tin, mst
+0.212	0.518	0.576	md"， co the ta tuong de bi truy thai holc khd c con tral; ngoui ra.
+0.212	0.497	0.502	"Quyin nhip" cang se dli hoi d con chl, hay qutn gifo con chi.
+0.264	0.477	0.468	• Minh tao c tinh duc khd manh, ning duyin dio hoa.
+0.271	0.432	0.164	b/ Lusn ve sur tinb：
+0.268	0.410	0.468	Hop tic lam chi c6 phin, nhung do ban be ndm quyin.
+0.271	0.388	0.520	Tinh hinh "chuytn phi H6a Ki nhip Liem Trinh & cung thien
+0.219	0.365	0.561	li va xung cung menh" co kit qua nhur sau: Luin vit ngubi, de vi vir
+0.219	0.345	0.561	tio hoa ma khitin cho quan he vo chong khong duoc d6t dep. Luar
+0.212	0.320	0.580	ve sur tinh, khong nen diu tur hoac hop tic, neu khong, dE tSn tai, hao
+0.216	0.298	0.201	tai va chu6e "quan phi".
+0.268	0.277	0.517	Nhur da thust & tren, trube tien phai tim hieu "cach" tien
+0.223	0.255	0.558	hien cua menh tao, roi tir "cach" tien thien ching ta co the biet duros
+0.223	0.235	0.554	Tteu kien von co, menh tao thuoc ve "cach tur lap"， da minh xic mo
+0.212	0.210	0.576	diiu, menh tao musn ciu danh Ioi can phai dua vio ban thin na luc
+0.212	0.187	0.576	moi co thinh tru. Do do, g turgng va kit qua phat sinh cia truing
+0.212	0.165	0.576	hop cung menh cia nguyen cuc phi hda "Quyin Lic-Ki-Quyen
+0.212	0.145	0.208	Loc" la khong kh6 hieu！
+0.212	0.100	0.152	KHAM THIEN BI NGHI

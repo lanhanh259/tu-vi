@@ -1,0 +1,26 @@
+0.271	0.920	0.517	Co the giao du voi ban be khac gioi lau dai, doi turong dao
+0.212	0.898	0.428	hoa thuong la nguoi da li hon nhumg khong c6 con.
+0.271	0.878	0.517	Tien bac thuong co hien tuong hao hut, ton that, khong gitr
+0.271	0.812	0.431	Cung ditn trach phi Hoa Ki nhap cung huynh de：
+0.271	0.788	0.513	Khong nen qua lai tien bac voi anh chi em hay ban be, da bi
+0.212	0.765	0.253	ton that phien phikc, raeroi.
+0.268	0.743	0.483	Sinh ke gia dinh thuing bi tinh trang thu khong bing chi.
+0.271	0.722	0.245	Titen bac thuimg bi ton that.
+0.271	0.698	0.517	Din dai han thir hai, thuimg se xa que huong de tim hubng
+0.216	0.677	0.089	phat trifn.
+0.271	0.632	0.416	Cung dien trech phi Hoa Kinhip cung phu the：
+0.216	0.543	0.543	hudrig sing chung nhur ve chiong. hon nhan khong co danh phan.
+0.271	0.498	0.390	Cung diin trach phi Hoa Ki nhip cung tir nir
+0.283	0.477	0.498	Sia van khong duoc tot, ldc con nhd cude sding khong Sr
+0.271	0.388	0.517	Rit quan tam chim sde con chl. nhung c khi ning la mang
+0.216	0.365	0.126	khong con csi.
+0.260	0.343	0.193	Khiong nin tam chi.
+0.286	0.322	0.487	hubng hay giao te thi tac & noi phong hoa tuyit nguys
+0.230	0.302	0.543	no co hon nhan, nhumg nhitu dho hoa, dl co tinh trang sding chur
+0.212	0.275	0.480	nhue va ching, nftu kit hon "nguei bysi mang con dEn！
+0.286	0.233	0.401	zang diin trach phi Hoa Ki nhap cung ti bach：
+0.279	0.212	0.498	Tai vin khong tot, trong nha thuong ting thieu tften bac, sGir
+0.216	0.188	0.156	cinh ingheo ting.
+0.257	0.168	0.535	Nen di lam hubng luong: khong thich hop dau tur sang lap co
+0.216	0.145	0.572	nghiep, thurong bi hut vah, se mang nha ra the chap de vay tien hoac
+0.491	0.103	0.297	TRUNG CHAU TU VI DAU SO -TC HOA PHAI

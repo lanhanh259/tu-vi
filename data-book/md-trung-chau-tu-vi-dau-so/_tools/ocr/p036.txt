@@ -1,0 +1,34 @@
+0.103	0.961	0.803	mệnh ban có chính xác hay không. Phương pháp nay sẽ tưởng thuật
+0.101	0.939	0.066	ó sau
+0.187	0.914	0.721	Cân cứ theo lịch pháp hiện đại, nêu đã biết ngày gió sinh theo
+0.101	0.888	0.700	Tây lịch, có thể dùng phương pháp dưới đây để chuyến đõi.
+0.187	0.844	0.322	1.6.1. Chuyến đổi năm sinh
+0.187	0.818	0.717	Muốn luận đoàn Đầu Sô, cản phải hiết can chi của năm sinh,
+0.100	0.793	0.801	bạn đọc có thể dùng lịch vạn niên để tra tim; sau khi biết can chi của
+0.101	0.767	0.803	năm sinh, như năm sinh là Giáp, Binh, Mậu, Canh, Nhâm là thuộc
+0.099	0.741	0.805	dương, nam mệnh là dương nam, nữ mệnh là dương nữ; năm sinh
+0.101	0.718	0.805	Ất, Đinh, Tỉ. Tân, Quý là thuộc ăm, nam mệnh là âm nam, nữ mệnh
+0.096	0.692	0.114	là ẩm nữ.
+0.183	0.643	0.405	1.6.2. Chuyển đối ngày tháng sinh
+0.181	0.617	0.723	Bạn đọc có thể dùng lịch vạn niên để tra tim, nhung cần chủ
+0.094	0.592	0.811	ý. trên thị trường có một số sách lịch vạn niên không phân biệt cách
+0.094	0.567	0.811	tính múi giờ trong Âm lịch của Việt Nam và Âm lịch của Trung
+0.094	0.541	0.809	Quốc, nên thiếu chính xác nếu dùng cho người Việt Nam, nên chọn
+0.094	0.516	0.343	loại sách có sự phân biệt này.
+0.559	0.482	0.018	:
+0.179	0.467	0.318	1.6.3. Chuyển đổi giờ sinh
+0.179	0.440	0.725	Muốn trình bảy mệnh bản Đấu Số, điều tôi trọng yếu là định
+0.094	0.415	0.809	thời gian sinh ra, Vương Đinh Chi lãy giò của khu vực Lạc Dương
+0.092	0.390	0.811	làm tiêu chuẩn tuyệt đôi; khác với quan điểm của Lục Bản Triệu và
+0.094	0.366	0.163	Lục Tại Điễn.
+0.179	0.340	0.725	Liên quan đến việc phần chia khoảng thời gian trong "giờ
+0.094	0.315	0.809	Ti", cũng có nhiễu tranh luận. Có thuyết lãy từ 11 giờ tỏi đến 1 giò
+0.097	0.290	0.807	sáng. đếu quy thuộc về giò Ti của ngày đó; tức lúc giao vào 11 giò là
+0.096	0.265	0.809	bắt đấu ngày mới. Theo Vương Đình Chi, lúc giao vào 12 giò đêm
+0.096	0.240	0.808	(tức 0 giờ), mới là bắt đấu ngày mới, đến 12 giờ đêm (tức 24 giờ) là
+0.097	0.216	0.222	kết thúc một ngày.
+0.183	0.164	0.441	1.6.4. Phương pháp tính tháng nhuận
+0.183	0.139	0.721	Trung Quốc tinh toán lịch pháp là phối hợp lịch mặt trăng
+0.097	0.114	0.807	(ly chu kì của mặt trăng làm tiêu chuẩn) và lịch mặt trời (lấy chu kì
+0.097	0.089	0.807	của mặt trời làm tiêu chuấn). Sự vận chuyến của mặt tròi và mặt
+0.474	0.036	0.427	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHẢI

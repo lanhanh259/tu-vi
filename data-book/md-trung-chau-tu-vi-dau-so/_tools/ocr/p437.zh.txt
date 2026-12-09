@@ -1,0 +1,36 @@
+0.123	0.933	0.733	s6 Hoa Khoa, nhumng tat nhien,dong thoi Thien Luong se Hoa
+0.125	0.911	0.731	Quyen, cing liam tang quy hien quyen binh, nhumg hai sao lai vinh
+0.125	0.891	0.370	viEn khong co ca hoi de turong hoi.
+0.197	0.866	0.659	Day cing chinh la noi, hoa dieu ma turong hoi, vinh vien
+0.123	0.843	0.736	khong bao gio de hai chinh dieu hiru lurc hoi hop, cach cuc khong
+0.123	0.821	0.692	bao gid toan mi. Su an bai cua Dau S6 co phain hop voi thien dao.
+0.197	0.800	0.402	Hoa Khoa rat ghet gip “'sao khong"
+0.591	0.796	0.270	'.Theo Vuong Dinh Chi，
+0.121	0.775	0.738	"sao khong" day la chi Dia Khong va Dia Kiep. Neu Tuan Khong，
+0.123	0.751	0.735	Tiet Khong va Thien Khong thi khong ke. Cho nen "Giap de ding
+0.123	0.729	0.735	dung cach' khong con hop lam doi voi xa hoi ngay nay, va cing
+0.123	0.706	0.450	khong durgc xem thuong Pha cach cua no.
+0.193	0.665	0.285	- Khoa danh hoi Loc cach
+0.195	0.643	0.668	"Khoa danh hoi Loc cach" tirc la Hoa Khoa thi cung menh，
+0.123	0.617	0.739	tam phuong dugc turong hoi Loc Ton hoic Hoa Loc （Xem hinh 99，
+0.123	0.593	0.162	100）.C6 ca noi：
+0.199	0.572	0.183	科名在命数中强，
+0.199	0.549	0.183	卓越才华远近传，
+0.195	0.525	0.187	一跃连登三级浪，
+0.201	0.503	0.181	衣冠济楚侍经廷.
+0.197	0.479	0.113	Phien am：
+0.199	0.455	0.363	Khoa danh tai menh s6'trung cuong，
+0.199	0.433	0.331	Trac wiet tai hoa wien cin tryen，
+0.199	0.408	0.345	Nhat durgc lien dang tam cap ling，
+0.201	0.384	0.265	Y quan te so thi kinh dinh.
+0.199	0.361	0.131	Dich nghia：
+0.199	0.341	0.363	Khoa cir thanh danh tai menh so，
+0.201	0.315	0.320	Tai hoa trac vift xa gan nghe，
+0.201	0.291	0.331	Ca nhay Vi Mon vuot ba cap，
+0.203	0.271	0.378	Ao mao vinh than chon trieu dinh.
+0.203	0.225	0.663	Cach cuc nay cing lay Hba Khoa lam trong difm, cho nen cain
+0.127	0.202	0.741	phai Hba Khoa thi cung menh mbi hop cach. Theo quan niem cia co
+0.129	0.178	0.737	nhan, trubc tien luan ve khoa cir cong danh sau d6 moi luan vE lgi
+0.127	0.153	0.578	I6c,nhur viy mbi ding vbi tur tubng cia ma thicnay.
+0.203	0.133	0.665	Trong xi hoi hien dai, Vuong Dinh Chi cho rang can phai
+0.475	0.088	0.390	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI

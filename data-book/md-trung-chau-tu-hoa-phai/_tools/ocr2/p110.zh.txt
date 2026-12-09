@@ -1,0 +1,36 @@
+0.305	0.921	0.390	Ie la cau ding de cirh tinh nguii dil Nhung phin tich siu them
+0.305	0.897	0.390	mjt burbes, caic ban si phat gibc mfnh tpa o cac cung Ti, Ngo, Mio.
+0.305	0.877	0.390	Diu co rat nhifu chb phi hop voi g tuing tren Hai cung Ti, Ngo la
+0.305	0.854	0.390	hai cung vi hoanh phit hognih bai, con hai cung Mao, Dju moi goi la
+0.305	0.833	0.390	dakt "Dio Hos". Ngubi toa minh o cung Ti hole Ngo, kha lac quan，
+0.305	0.810	0.390	bien do bien ding thay doi trong cufe doi cing khd Ion, vin thel
+0.305	0.790	0.387	thang trim de tao thinh cuc diin hognh phit hoanh bai; menh tao
+0.305	0.769	0.387	con de boc l6 hi no, ai lac trin sbe mst. Tuy noi day lh menh toa dat
+0.308	0.746	0.387	"Dio Hoa"， nhug khbng phii lh ra khdi ving i gido, ma la trong
+0.305	0.726	0.387	cufe doi se co nhieu Nic "du hi nhin gian'， nti trai cube doi thinh
+0.308	0.702	0.385	oal, moi the se den mau ros di mau, li do ho lac quan hon nhimg
+0.308	0.680	0.382	nguoi toa menh o 8 cung vi khic, khong phai vi ho khong biet tinh
+0.305	0.658	0.387	todn, hay khong biet lo xa, cing khbng phii lh ho khong biet wu
+0.305	0.635	0.387	phien, ma hi no lh do tinih cia bo. Tom lat, ngubi menh toa 4 cung vi
+0.305	0.613	0.387	nay. vE ca tinh kha ta phong lunu, d5i woi cing vifc thi c6 tinh th.in
+0.305	0.593	0.315	trich nhifm, mbt doi se vi tifn, vi tinh mi bdn ba vat vi！
+0.349	0.549	0.331	（2） Cung menh 6 dit -Ti M6 Kh6" Thin, Tuit, Stnu, Mii：
+0.346	0.524	0.346	Chc cung vi Thin, Tult, Sina, Mui gol l dat "Tu Mo"， hofc got la
+0.305	0.503	0.387	dat -Tu KhG”. ™M0"."Kho' dfu cohimy lh thu gic, cit giliu, cing c6y
+0.305	0.481	0.387	tuong bio thi, thin trong. Cho nin mfnh o 4 cung vi nay. Lh nguoi khi
+0.305	0.460	0.387	cuong truc, mfe mac, khs nhlin nal, vi cing khs vit vi, tinh chat cia ho
+0.305	0.436	0.387	Ia "gibu cing lifu, mi nghio cing Ifu". Lic bi hifn thuc bdrc bichi ho se
+0.305	0.414	0.387	cho ring khang Lim khing dinpc nfiumg du bulin thinh dai pii gtia, ho
+0.305	0.392	0.387	cing sE cho ring "con ngutt sthng L dE lim chuytn si". dsi voi the giot
+0.305	0.372	0.387	nay, dep tien bac qua moe bin khoun ndi sot, duing nhur ho din train
+0.305	0.352	0.295	gian li da"tra no'， tra chi no Lo tiin, tri chi ng lso lue
+0.346	0.306	0.308	（3） Cung menh o dit Din, Thin, Ti Hoi dht "Ti Ma"：
+0.346	0.285	0.344	Goi la “Ti Sinh' chinh la 4 cung vi dfu o dat Treing Sinh，
+0.305	0.264	0.387	con goi "Ti Mi" la vi Thitn Mi chi 6 4 cung viniy. cho nin 4 cung
+0.308	0.242	0.385	vi Din, Than, Ti Hoi duyc goi lh dat Ti Sinh hay Tie Mi. Nguoi
+0.305	0.221	0.387	cung menh o 4 cung vi nay se co dic trung gi? Phan Ion deu thiugc
+0.305	0.200	0.385	mau ngubi khiong chju ngsi yen, bon ba, hinh ding mau le min tip.
+0.305	0.178	0.387	kha xem trong tai loi, quan niem kitim tien ka uyen chuyen, rat
+0.305	0.157	0.387	nihay ben trong vife ngini thaiy mii tifn. Trong do, co nhin danh gia
+0.305	0.109	0.023	￥20
+0.495	0.113	0.197	TRLNG CHAU TU N BAU SO-TU HOA PHAI

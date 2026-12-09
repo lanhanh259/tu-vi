@@ -1,0 +1,34 @@
+0.197	0.937	0.171	- Nguyên văn:
+0.201	0.916	0.380	***+********0.
+0.201	0.894	0.671	Kinh Dương đổi thủ tại Dậu cung, tuế điệt Dương Đà Canh mệnh
+0.119	0.865	0.057	hung.
+0.199	0.844	0.150	- Dịch nghĩa:
+0.203	0.823	0.670	Kinh Dương thủ ở cung đổi là Dậu, lưu niên có Kinh Dương,
+0.121	0.799	0.600	Đà La trùng điệp, người sinh năm Canh, mệnh hung.
+0.199	0.772	0.125	- Chú giái:
+0.203	0.749	0.669	Đây là nói về trường hợp Kinh Dương và Đà La của nguyên
+0.119	0.725	0.606	cục trùng điệp với Kinh Dương và Đà La của vận hạn
+0.199	0.676	0.171	- Nguyên văn:
+0.203	0.629	0.476	Dương Đà lưu niên linh, phá diện tự ban ngân.
+0.199	0.603	0.152	- Dịch nghĩa:
+0.203	0.580	0.669	Kinh Dương và Đà La, Linh Tinh của lưu niên, chủ về mặt bị
+0.119	0.557	0.116	lốm đốm.
+0.199	0.531	0.124	- Chú giài:
+0.203	0.508	0.667	Linh Tinh của nguyên cục bị Kình Dương và Đà La của lưu
+0.121	0.484	0.456	niên đến giáp cung, chủ về "hình khắc".
+0.197	0.435	0.169	- Nguyên văn:
+0.201	0.412	0.332	***itit*,**1#*.
+0.201	0.387	0.659	Kinh Dương trùng phùng Lưu Dương, Tây Thi khuynh mệnh vẫn thên.
+0.197	0.363	0.152	- Dịch nghĩa:
+0.199	0.339	0.628	Kinh Dương gặp Lưu Dương, giống như Tây Thi tự vẫn.
+0.197	0.316	0.124	- Chú giải:
+0.201	0.292	0.665	Ở đây cũng nói về trường hợp Kinh Dương và Đà La của
+0.119	0.267	0.693	nguyên cục trùng điệp với Kinh Dương và Đà La của vận hạn.
+0.195	0.223	0.171	- Nguyên văn:
+0.201	0.198	0.355	**8A08.3*4m*#*
+0.199	0.173	0.653	Kinh Dương Nhật Nguyệt đông cung, nam khắc thê nhi nữ hình phu
+0.195	0.152	0.155	- Dịch nghĩa:
+0.199	0.126	0.659	Kinh Dương, Thái Dương, Thái Âm đồng cung, chủ về nam
+0.116	0.106	0.417	mệnh khắc vợ, nữ mệnh khác chồng.
+0.116	0.064	0.250	KHÂM THIÊN GIẢM BÍ CÁP
+0.821	0.057	0.033	425

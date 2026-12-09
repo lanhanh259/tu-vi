@@ -1,0 +1,37 @@
+0.275	0.917	0.513	Theo Kham Thien mon, 12 cung cua minh ban deu lien can
+0.216	0.895	0.572	toi cac nhan t6 hba tugng tien thien va hau thien khic nhau. Ve co
+0.216	0.873	0.572	ban, tir hoa tien thien la ditu kien von co, thong thuong dung de
+0.216	0.852	0.572	Iuan ve "cach" la chinh; ti hoa hau thien thi dua vao lap cuc deluin
+0.216	0.830	0.572	cac su tinh khic nhau, c6 the luan ve "cich" hay "hanh han"， do do
+0.216	0.808	0.572	lic lap cue di lay tuong can phai nhan ro gbe do la luin vie "cach”
+0.216	0.785	0.576	hay lujn ve "hanh han"， Luan ve "cach" thi khong noi cat hung: lugn
+0.216	0.763	0.572	ve "hanh han" thi co cat hung hoa phic. Co dieu, bat kE ha ti hoa
+0.216	0.742	0.576	loai gi chi cin co mol quan he phic tap cia "ban dich"， "giao dich".
+0.216	0.718	0.498	"bien dich thi se sinh ra sur bitin hoa lam thay doi tinh chit.
+0.271	0.675	0.517	（I） Trudc tien ching ta tim hitu "cac" tien thien cua menh
+0.216	0.652	0.078	bin nay：
+0.271	0.628	0.517	Lai nhan cung cia menh tao d cung tat ach, luan vi nguii, la
+0.219	0.610	0.569	xem nhur cung menh cia menh tao （wi "nihat luc cong tong"）， thuoc
+0.216	0.585	0.576	"cach tu I6p"， khong duge huimg phube fm cia choa me hay su tro
+0.219	0.563	0.572	gidip cia bac trubng boi. Lugn vt ou tinh, la noi ve sic khbe （benh tat
+0.216	0.542	0.572	holic tal ich）， dich ma, thich hop di lam hubng luong, hode cong tdc
+0.219	0.517	0.569	gido duc （thily giho） vi cong vifc d tinh chat nghien cthu （hoc gia）.
+0.216	0.495	0.572	LuGn vt su tinh, Ih gify ching nhin, the chip, tin dung vin thu, hop
+0.219	0.472	0.175	dong, holc tien gop.
+0.271	0.452	0.520	Tu hoa ［nam sinh） deu o"tha cung" Ih thudc "cich cau phir：
+0.219	0.428	0.569	Liem Trinh Hoa Loc （nim sinh］ vi Phd Quin Hoa Quyien ［nam sink］
+0.223	0.408	0.561	s cung thien di, bicu thi menh too d ben ngoill rat co duyin vol
+0.219	0.383	0.565	nguci chung quanh, hotc c duyin vi.nguoi khhc gisi, da duoc gus
+0.219	0.363	0.569	nhin tuong tro. cb tal，. co ning luc, xuat ngoai co thi phat trien va di
+0.219	0.342	0.572	thing tien. Do lai nhan cung & cung tat ach cia nguyen cuc, la thuoc
+0.223	0.318	0.565	ve "cach ty isp". ma t hoa Inim sinh］ deu o "tha cung"： noi cach
+0.219	0.298	0.569	khic, LAc, Quyin o ben ngoai &t cin phai dua vio bin than nd luc，
+0.219	0.275	0.572	vat vi bon ba moi so dsc. Nhumng cung thien di la can Quy lai co Pha
+0.223	0.252	0.513	Quan tyr Hoa Loe, caing hifn thi j tuong "khong biet tran quy".
+0.275	0.232	0.513	Vi Khic Hoa Khoa ［nim sinh］ toa cung phu the, ngubi phoi
+0.219	0.208	0.394	nglu cia menh tao gibi quan li tien boc, tai gioi.
+0.271	0.185	0.520	Thai Durong Hoa Ki Inam sinh） nhap cung huynh de, chi ve
+0.219	0.165	0.572	bat loi doi voi anh em, mat mat anh ca, hogc mait mat anh em phai
+0.219	0.142	0.572	nam va bat lpi doi vdi ban be phai nam; con cai tur tuing khong coi
+0.219	0.092	0.033	658
+0.491	0.098	0.297	TRING CHAL TE VI DAU SO•TO HOA PHAI

@@ -1,0 +1,38 @@
+0.271	0.920	0.517	Ciing theo Kham thien mon, neu cung phic dic phi H6a Ki
+0.208	0.898	0.580	nhap cung phu mau hay nhap cung manh; hoic cung phu mau phi
+0.208	0.877	0.580	H6a Ki nhip cung menh, diu xem la o "dE lai tai uong". nguyin
+0.208	0.855	0.580	nhan la do bac truong boil, con menh tao la ngubi "tra no" thay cho ho.
+0.271	0.833	0.517	Cin cir vio cung phic dic cia nguyen cuc dE luan ve "nhin"，
+0.208	0.812	0.584	thong thuing cung phic dic caing dupe xem la "aung vi phu mau cia
+0.212	0.792	0.580	cuing phu mlur, tiee la cung ding dE xem v't t6' phw. Cung phiic dic
+0.208	0.767	0.584	c Thai Duong, Duong Nhan, Thien Dieu; can cung la Nham, khien
+0.212	0.745	0.576	Va Khic H6a Ki b cung phu miu. Va Khic la sao qua ti, tinh cuong
+0.212	0.722	0.576	qua quyet, cing chi ve quan he gitra nguoi voi nguoi kh6 hoa hop，
+0.212	0.702	0.580	giong nhur tet l6 cho biet la c gene di truytn cia doi tnrdc. Cung
+0.208	0.678	0.584	phic dirc phi Hda Ki nhip cung phu mau, tugng con ngim cho biet
+0.212	0.658	0.580	quan he gita t6 phu voi cha cang khong dugc hoa hop, e ring nir
+0.212	0.637	0.468	menh thira ki' nhan t6 di truyin Ja tinh chat aia Va Khdc.
+0.268	0.613	0.528	Cai "nhan" nay noi tfp keo dal dein doi menh tqo la "quar.
+0.212	0.590	0.357	phuong phap xem minh ban nay nhur sau：
+0.268	0.570	0.524	Quan sdt quan he doi dai gita minh tao vh con chl, vi co bin
+0.212	0.547	0.584	la phai Iiy cung menh vi cung tir no "lim the va dung cia nhau" da
+0.212	0.525	0.580	xem xet, trude tien xem thai do cta menh tgo doi voil con chi. phai lly
+0.208	0.503	0.580	cung ti na lim thd, cung menh Lam dung, can cung menh Ia Canh，
+0.212	0.478	0.580	khiihn Thai Duong Hoa Loc o cung phic dire （lh cung vi no boe cia
+0.216	0.458	0.572	cung tir na）， khitin Thien Bing Hoa Ki d cung minh （la cung vi dien
+0.216	0.438	0.572	rach cia cung tir na）， xung cung vi tir nar cia cung tir na, la y tuong：
+0.212	0.413	0.580	menh tao rit luru y vicc giao du ban be cia con chi, doi voi thoi gian
+0.212	0.392	0.580	vui choi ben ngoii cia con cai ditu co kifm sodt, ve quan nitm thi
+0.212	0.372	0.580	menh tao rit xem trong gia giso. Ki din xem, thsi do cia con chi doi
+0.212	0.348	0.580	voi me. Can cung tir nGr la Dinh khitn Thai Am H6a Loc d cung quan
+0.212	0.325	0.580	Ioc, khitn Cu Mon Hoa Ki d cung thien di va xung cung menh, la y
+0.212	0.303	0.580	tuong: con cai cho ring me qud nghiem khkc doi voi vifc hoc tip va
+0.212	0.282	0.580	hink vi & ben ngoai cta ching, khifn gitra hai ben co sur tranh chip
+0.212	0.262	0.349	vimit quan nifm va khong dugc vui ve.
+0.271	0.238	0.524	Ca nhan thuong noi： "Tinh cach quyet dinh menh van".Tren
+0.212	0.215	0.580	nien ting do, ching ta thir phan tich menh cich ctia ngubi phu ni
+0.212	0.193	0.580	nay xem sao. Liy cung menh ~tr lam the va dung" de xem, can cung
+0.212	0.172	0.576	la Canh, khitn Thai Duong Hba Loc & cung phic dirc, khien Thien
+0.212	0.148	0.576	Dong Hoa Ki o cung menh, da bieu thi rat ro la, ngubi nay chi chi y
+0.212	0.105	0.156	KHAM THIEN BI NGH！
+0.751	0.098	0.033	787

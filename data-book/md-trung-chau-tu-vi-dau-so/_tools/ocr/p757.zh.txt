@@ -1,0 +1,35 @@
+0.225	0.932	0.617	CAp Da La thi kha bat hori. chu ve tuoi tre huring thu sa da.
+0.165	0.910	0.544	reu khoing se doi wi vat vi ma chang thu hoach durpc gi.
+0.223	0.890	0.615	Tinh he nay. ham muGin tien bac va sur nghiep deu ning.
+0.161	0.867	0.677	dinh ni duyin co nay ma thuong co hien hurong long quyEn, lam
+0.159	0.844	0.680	qurin thioh stirg se hoa, ura loi keo trong quan he giao tE, nhumg
+0.159	0.823	0.679	rh ban Lau kting Lau dai. Cho nen rat ngai Van Khic Hoa Ki a cung
+0.159	0.801	0.680	pax0 hinu hay oumg huynh de, se chu vE bi ban be hoac ngudi durdi
+0.155	0.780	0.686	govin nein tin hai. Danh gis ve "nhan inh" la then chot de luain
+0.158	0.753	0.218	dosn rthom tinh he nay-
+0.218	0.714	0.622	Vi Khic, Thien Tuing* dong do d hai cung Dan hoic Than，
+0.156	0.691	0.682	ma Vi Khnic Hoa Loc, hon nira, 6 cung Dan con hGi Loc Ton, tai khi
+0.155	0.665	0.147	ihing phai yeu.
+0.213	0.647	0.625	Curg sr nghitp la Tir Vi a cung Ti hoac Ngo. co khi the doc
+0.154	0.623	0.682	Lip. duor Lic Ton dong do hoac doi chieu, su nghiep co thuc chat
+0.154	0.600	0.341	chwr khing khoa truong phi phiem.
+0.211	0.580	0.626	Cung tai bach la "Liem Trinh, Thien Phi"， chi vE gibi quan li
+0.154	0.557	0.559	mi danh, Lai so twong van dug tien bac dE co tieng tam.
+0.209	0.535	0.628	Xit boan bo tinh he la mot kat cau toit, chi vae lic dau thi giip
+0.152	0.512	0.686	nguon khix giy dung su nghitp, nhung khong Lau lien ty Lap ma tro
+0.152	0.488	0.682	nin ga oo, danth Ipi oo di. Nhung neu Van Khic Hoa Ki d cung
+0.150	0.465	0.686	meh hosc aumg Phic dinc, phan nhieu sai Lam la do ganh luy cho
+0.150	0.443	0.686	naoi khi, tuyet doi khing nen dau co, cing khong nen lam ngubi
+0.150	0.424	0.220	bio Linh tien bac cho ai.
+0.209	0.398	0.621	Van Khnic Hoa Kj b cung huyrh de, chi vE bi ban be uy hiejp.
+0.209	0.352	0.626	Vi Khic. That sar' dong d6 d hai cung Mio hosc Dau, ma
+0.149	0.330	0.687	Vi Knic Hoa Lox: cung su nghifp La"Ti Vi, Pha Quan" dong d6 voi
+0.149	0.308	0.685	Knh Duong hoic co Kinh Duong, Da La hoi chitu; cung tai bach la
+0.149	0.284	0.685	Lem Trinh, Tham Lang”ma Tham Lang Hoa QuyEn, co Da La
+0.149	0.265	0.429	ding d6i. hosc Kirh Duong, Da La hbi chitu.
+0.207	0.240	0.632	Toan bd tinth be co ket cau manh me. Vi "Vi Khic, That Sar"
+0.147	0.218	0.688	$i c sie thai quyan buc, lai them Tham Lang Hoa QuyEn, nitu cung
+0.149	0.195	0.688	mirh kthing oi Hia Tinh, Linh Tinh, rat thich hop theo vo nghitp.
+0.149	0.173	0.686	Cip Vin Xuong, Vin Khic thi co tha la bac si ngoai khoa hoic rha
+0.148	0.152	0.459	Khoa, cing thich hop vbi nghe nghip am thuc.
+0.453	0.101	0.379	TBUNG CHAU TU VI BAU BO - TAM HO PHAI

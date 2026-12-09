@@ -1,0 +1,41 @@
+0.133	0.936	0.721	Phụ, Hữu Bật, Thiên Khôi, Thiên Việt, Văn Xương, Văn Khúc, Tam
+0.133	0.914	0.723	Thai, Bát Tọa, Ân Quang, Thiên Quý hội chiếu. Nếu không được
+0.133	0.890	0.725	trăm quan đứng chầu, mà còn gặp tứ sát, hoặc sát tinh nhiều mà cát
+0.131	0.866	0.725	tinh ít, thi chủ về phát lên một cách nhanh chóng, rôi suy sụp cũng
+0.131	0.845	0.727	rất nhanh chóng, phú quý không được lâu. Nếu cát tinh nhiều sát
+0.129	0.821	0.368	tinh ít, thì chủ về tâm cao khí ngạo.
+0.211	0.799	0.645	Thái Dương ngoài việc kị tứ sát Hóa Tinh, Linh Tinh, Kinh
+0.131	0.777	0.652	Dương, Đà La, còn rất ghét Cự Môn. Vì Cự Môn là "ám tinh"
+0.772	0.776	0.086	", có thể
+0.129	0.753	0.729	che ánh sáng của Thái Dương. Nó cũng không ưa bản thân Hóa Kị,
+0.129	0.730	0.177	sẽ bất lợi về mặt.
+0.211	0.709	0.645	Thái Dương lạc hãm ở bốn cung Tuất, Hợi, Tỉ, Sửu. Ở cung
+0.129	0.686	0.729	Tuất, chủ về mắt có tật loạn thị, lòa mắt; ở cung Hợi là cách cục
+0.129	0.662	0.268	"Nhật Nguyệt phản bối"
+0.384	0.662	0.472	", nếu hội các sao Lộc Tồn, Hóa Lộc, Thiên
+0.131	0.639	0.329	Mã, thì gọi là "Lộc Mà giao trì "
+0.452	0.638	0.351	, thì trái lại, sẽ vừa phú vừa quý.
+0.209	0.618	0.647	Thái Dương nhập Mộ ở hai cung Mão, Ngọ. Ở cung Mão là
+0.127	0.595	0.729	"mặt trời mọc ở phương đông", chủ về người có tính chất nắm
+0.129	0.572	0.727	quyền; ở cung Ngọ là "Nhật lệ Trung Thiên" (mặt trời chói lọi giữa
+0.129	0.548	0.727	trời), quyền lộc tuy trọng, nhưng ánh sáng của Thái Dương quá
+0.129	0.526	0.450	mãnh liệt, nên cũng dễ mắc bệnh tật ở mắt.
+0.203	0.503	0.655	Ở nam mệnh, Thái Dương là cha, là con trai; ở nữ mệnh, Thái
+0.129	0.480	0.727	Dương là cha, là chồng, và là con trai. Phảm Thái Dương ở cung
+0.129	0.458	0.727	mệnh, nói chung, hơi có tính chất hình khắc đối với phái nam trong
+0.127	0.435	0.729	lục thân. Mức độ hình khắc tùy theo cung vị, và các sao cát hung
+0.129	0.411	0.273	đồng cung hay hội chiếu..
+0.209	0.388	0.649	Thái Dương ở cung Ngọ, ánh sáng của mặt trời mãnh liệt,
+0.129	0.367	0.727	cho nên mức độ hình khắc đối với phái nam trong lục thân, thông
+0.129	0.343	0.398	thường cũng lớn hơn ở các cung khác.
+0.205	0.320	0.651	Ngoài ra, phàm Thái Dương ở cung mệnh, nên là người sinh
+0.129	0.297	0.727	vào ban ngày, không nên là người sinh vào ban đêm. Người sinh vào
+0.129	0.275	0.727	ban đêm mà ở cung hãm, dù không hội các sao hình sát, mức độ hình
+0.129	0.254	0.729	khắc phái nam trong lục thân vẫn lớn. Nếu người sinh vào ban ngày,
+0.129	0.229	0.366	thông thường mức độ sẽ giảm nhẹ.
+0.205	0.207	0.653	Thái Dương chiếu khắp vạn vật, cho nên chủ về khẳng khái,
+0.129	0.184	0.727	hiền từ, rộng lượng. Nhưng nếu ở cung hãm thì dễ thành màu mè
+0.131	0.161	0.725	mà không có thực chất. Nữ mệnh Thái Dương, chủ về có chí hướng
+0.131	0.139	0.725	của đàn ông, hiền thục mà có chủ kiến, về phương diện tình cảm
+0.131	0.094	0.037	128
+0.460	0.094	0.398	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI

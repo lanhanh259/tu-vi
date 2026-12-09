@@ -1,0 +1,37 @@
+0.351	0.919	0.236	(5) Duyên phận của mệnh tạo với con cái:
+0.349	0.899	0.349	- Xem con cái ắt phải quan sát cung tử nữ và cung phụ mẫu
+0.308	0.875	0.390	(tức cung vị khi số của cụng tử nữ): cung tử nữ của lưu niên xem về
+0.308	0.855	0.092	giới tính của trẻ.
+0.349	0.832	0.349	- Tình trạng con cái tốt xấu ưu liệt thế nào ắt phải căn cứ cung
+0.308	0.811	0.390	tam hợp của cung từ nữ đễ xem. Nếu không có Hóa Kị và sát tinh
+0.308	0.790	0.390	xung chiếu, là chủ về phần nhiều con cái hiểu thuận; nếu có Hóa Kỉ
+0.308	0.769	0.272	và sát tinh xung chiếu, là mệnh tạo chỉ có cho ra.
+0.349	0.746	0.349	- Lúc cát hóa [đại vận) nhập tuyến "tải phúc" hoặc tuyến
+0.308	0.724	0.390	"mệnh di" của đại vận, là ý tượng; con cái có hiện tượng mở mang trí
+0.308	0.705	0.023	tuệ.
+0.346	0.680	0.351	- Cung mệnh phí Hóa Lộc hoặc phí Hóa Khoa nhập cung từ
+0.308	0.660	0.341	nữ, là ý tượng: duyên phận giữa con cái với mệnh tạo khá tốt
+0.346	0.638	0.349	- Cung mệnh phí Hóa Quyền nhập cung tử nữ, là ý tượng:
+0.308	0.616	0.387	mệnh tạo quản thúc con cải nghiêm, dục vọng chiếm hữu mạnh (xem)
+0.308	0.596	0.367	con cái là vật sở hữu của mình), con cái tất nhiên vừa kính vừa sợ.
+0.346	0.571	0.351	- Cung mệnh phi Hóa Kị nhập cung tử nữ, là ý tượng: mệnh
+0.308	0.551	0.318	tạo mắc nọ con cái, tình cảm giữa hai đời không được tốt.
+0.346	0.529	0.351	- Cung mệnh phí Hóa Kị nhập cung từ nữ hoặc cung tật ách.
+0.308	0.508	0.210	là ý tượng: duyên với con cái khá bạc.
+0.346	0.487	0.349	- Cung mệnh phí Hóa Kị nhập cung từ nữ, hoặc ngược lại.
+0.305	0.466	0.392	cung từ nữ phí Hóa Kị nhập cung mệnh, là ý tượng: khó có con thửa
+0.308	0.443	0.015	tu.
+0.346	0.423	0.351	- Cung từ nữ có cát hóa hoặc cát tinh, là ý tượng: sau khi sinh
+0.305	0.401	0.256	con hoàn cảnh sống cải thiện, trở nên tốt hơn.
+0.346	0.379	0.351	- Cung từ nữ có tố hợp song tinh tọa thủ, gip Tà Phụ, Hữu
+0.305	0.359	0.108	Bật có thể sinh đôi.
+0.346	0.333	0.349	- Hóa Kị (năm sinh] ở cung từ nữ, cung từ nử lại phi Hóa Kị
+0.305	0.313	0.392	nhập cung mệnh, là ý tượng: con cái không được hưởng bâu không
+0.305	0.291	0.390	khí ấm áp của gia đình, mệnh tạo cũng không có quan niệm gia đình.
+0.346	0.271	0.349	- Hóa Kị [năm sinh) nhập cung điên trạch, là ý tượng: có con
+0.305	0.251	0.262	muộn, sau khi sính con rãt yêu thương con cát.
+0.344	0.227	0.297	- Cung từ nữ tự Hóa Lộc, có duyên phận với con cái.
+0.344	0.207	0.351	: Cung từ nữ phí Hóa Kị nhập cung tật ách và xung phụ mẫu.
+0.305	0.184	0.390	là ý tượng: khó có con cái, dù có cũng phải xin con nuôi, nếu không
+0.305	0.162	0.080	sẽ khó dưỡng.
+0.305	0.120	0.077	THIÊN CƠ LEẬN

@@ -1,0 +1,32 @@
+0.310	0.918	0.385	co thE ban se phat dien, trin the gidi sao lsi co kifu din ong yels duoi
+0.310	0.896	0.385	nhur vay! Chuyin gi cing khing oo y kifh, chuyin gi cing ndl "duyc
+0.310	0.874	0.385	duroc'. Ding viy. ho la ngubi khing co chi kitin, ngay ca nhing co
+0.310	0.852	0.285	gai khac ngo y von ho. ho cung se not "dupc dupc.
+0.351	0.813	0.251	2.3.7. Cac kieo tinh yeu trong cuog phu the
+0.349	0.769	0.213	Hon nhin cia ban xuat hifn nguy co？
+0.349	0.749	0.346	Tinh yeu Ih hat niin cis hin nhin, hin nhin ma thieu hat
+0.310	0.726	0.382	nhan Ia cai vo rong co danh ma khing co thuc. Li do duy tri honl
+0.310	0.705	0.382	nhan co the se yiu di. Du tinh yiu trong hn nhin duoc ngung tu ral
+0.308	0.684	0.387	kiin c6, cing khd ngin cin gi6 mua cia nim thing Guc khoet, tham
+0.308	0.663	0.203	chi con bi nhin t5 ben ngoli dln du/
+0.351	0.640	0.344	Co mot s5 nguoi yiu nhau vi hifu rS nhau mh chia tay: co
+0.308	0.618	0.385	mot s6 chp vo chong sau khi sding wi nhau mot thoi gian dh rhin
+0.308	0.598	0.387	thay het nhiing difu xfiu xa cia cufc siing hin nhan ma ly di. Trong
+0.308	0.576	0.385	xa hoi co di looi tinhh yeu, ban sf gip phdi tinh yeu kifu gi? Tinh yeu
+0.308	0.554	0.385	cia ban co bat diu khong, hay chim dit o day? Tinh tinh cia nguti
+0.308	0.532	0.387	phoi ngiu est hay khing? Ban se co culr sing hin nhin nhur the
+0.308	0.510	0.369	ndo? Nhing difu niy deu co thf doin ra diu mbi t cung pha the.
+0.349	0.487	0.344	Trong mfnh bin Tir Vi Dfu S5, phuong phip ludin doin tinh
+0.308	0.465	0.385	yeu hon nhin tuye ien quan nhieu curg chic, nhug noi cho cing thi
+0.308	0.443	0.385	moi quan he tinh ytu nom nir vin cin cir vio t5 hop sao o cung phu
+0.308	0.421	0.387	the de luin gihi. Noi hiam cia cung phu the bao gom cufe siing
+0.308	0.396	0.385	chung cia vo chong, no knong chi tian hifu ch tinh cua nguoi phoi
+0.308	0.375	0.385	ngiu ma thoi, m cin co the githi doin tinh hinh quan he thc ding lan
+0.308	0.354	0.385	nhau gita minh tao vol "mbt niza kia". Dudi diy xin dua ra nining
+0.308	0.333	0.385	goi y domn le ve che kitfu tinh yea （chua tinh den che nhin 5 khic thie
+0.308	0.310	0.385	ding nhu chc phu tinh hay hung tinh khic ding cung, hofc can cung
+0.308	0.288	0.385	phi h6a, tur hoa） dE ban doc tham khbo Hic bujin doin ve tinh yeu hin
+0.349	0.222	0.251	（1） Kieu tinh yeu ling man khic cot ghi tim：
+0.349	0.200	0.244	Cung phu the co Vin Khic va Vin Xuong：
+0.349	0.178	0.344	Lic hai sao nay cing o cung phu the, phin nhieu doi tugng
+0.308	0.158	0.382	hon nhin khs unu ni, dien mao khing tim thuring, khi chat 66 16 cal

@@ -1,0 +1,37 @@
+0.308	0.918	0.385	du ke tren rat co the xay ra tinh huding di xa trong dai vin thir ba.
+0.308	0.896	0.190	khong cin doi dein dai vin thir tu.
+0.349	0.874	0.346	Sau khi ket hon se thinih nguti phoi ngiu o trong cung phic
+0.308	0.852	0.387	dic cia dai vin, truing hop cung mfnh vo chinh difu, la g tuong：
+0.308	0.832	0.385	nguoi phai ngau sau khi ket hon, chuyen gi cing khing dim lam
+0.308	0.810	0.387	chi, nen trube khi Lam gi. ngubi phoi ngiu chon chi truong la, rat co
+0.307	0.789	0.385	thE minh se bi chi trich hay bi trbch tft nhimg himg thii so thich hay
+0.308	0.766	0.385	thi hitiu trude kia, sau khi ket hon rat co thf se khing con. Vi viy
+0.308	0.744	0.385	truong hop cung mfnh vo chinh difu, nfu ban lh ngubi di ket hon，
+0.308	0.722	0.385	nen nihkc nhd ban than phai tn trong ngubi phai ngiu. Neu khong.
+0.308	0.702	0.385	rit co the se lam cho ngubi phoi nghu sding mnh khong bift phai lam
+0.308	0.678	0.385	Bi hofe bo nhimg himg thd, so thich, thi hifu tnude kia dE difu
+0.308	0.658	0.354	chinh thin tam. Nhur viy. Nic sSing chung la khbng duge tu dot？
+0.346	0.636	0.346	Lac cung huynh de vo chinh ditu, vE l thuyet, oo the muon
+0.308	0.614	0.385	chkc sao o dsi cung （cung no boe） lhm dung vi cing la "tha cung"；
+0.308	0.594	0.385	nhurg lai cs tinh hudng khbag cach nbo ding, hofc khong cin, hosc
+0.305	0.571	0.387	vdin khong mupn duoe. Thdng thuing cung huynh de vo chinh ditu，
+0.308	0.551	0.382	mfe di duyin vi nguoi khic gioi khd tot, nhumg mudin ket hon，
+0.308	0.529	0.382	thuing thuing se rat kho. Nguil cung huynh de vo chinh difu, do
+0.308	0.507	0.385	doi tuong cia ho o gin kE, cing ging nhu cich xa van dim, vil
+0.308	0.487	0.385	menh tao khbng tim duoe cich blt chuytn hay tiffp cn, di c6 cing
+0.308	0.465	0.382	khong dam Jam. Thim chi se hon lh, mfe di di suy nghi moi chch de
+0.308	0.443	0.382	duoc gin gil cing chi co thf dua mit nhin, ngay ch gili an di cing
+0.305	0.421	0.075	khong duroc.
+0.346	0.397	0.346	Gia thiet menh bin A, cung menh tga Mii, la cung vo chinh
+0.308	0.377	0.382	ditu; cin cung thien di thay Thii Duong, Thii Am' toa thi （xemn
+0.305	0.355	0.387	hinh 2）： cin menh ban B, cung minh toa Sinu, c6 Thii Duong, Thail
+0.308	0.333	0.385	Am' toa thi, con cung thien di vo chinh difu （xem hinh 3）. Liy
+0.305	0.311	0.387	menh bin A Lim vi du cung quan lfe c6 Thiin Ding la dai bifu cho
+0.308	0.290	0.385	khi tiet, tri tue, tri thirc aia ong A; cing co the noi day la ban chat
+0.308	0.268	0.382	tinh thin cia ong A. Cin ing B, cung quan Ifc la Thien Lurong. Thien
+0.308	0.247	0.385	Dong Ih sao co tinh thiy, thitn ning cim tinh, tiy himg, c6 phong
+0.308	0.226	0.385	thli vin nhi, bsu khong khi nghe thujt: con ngi hanh aia Thien
+0.305	0.202	0.387	Luong la thube thd, lh c5' chifp, xem trong nguyin thc, li tinh, thuc
+0.308	0.180	0.385	dung, Lay Thien ESng Lam quan diem chi yeu dE thanh hinh cung
+0.308	0.160	0.385	menh vo chinh difu, se boe l6 ca tinh khsc nhau voi truong hop cia
+0.492	0.116	0.200	TRUNG CHAU TO VI BAU SO -TU HOA PHAI

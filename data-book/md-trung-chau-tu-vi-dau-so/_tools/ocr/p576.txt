@@ -1,0 +1,48 @@
+0.140	0.914	0.080	CANO NOt
+0.298	0.922	0.094	n THÊN B
+0.328	0.916	0.169	Ml Long ada N90x
+0.139	0.903	0.117	Thite Totg bod
+0.144	0.847	0.078	R' NGHIỆ
+0.275	0.853	0.051	THIN
+0.323	0.857	0.218	Loos miên Nhuo TT (1972)
+0.700	0.863	0.051	TỪ NỆ
+0.142	0.836	0.082	Cr Mata hre
+0.427	0.812	0.164	Miped bão laru silo
+0.142	0.782	0.097	ĐIÊN TRẠCH
+0.275	0.785	0.039	MẢO
+0.140	0.769	0.084	To hi nang
+0.142	0.757	0.111	Tham Laag hond
+0.140	0.714	0.084	PHÚC BOC
+0.281	0.716	0.041	DÂN
+0.322	0.718	0.086	PRSU MAR!
+0.470	0.722	0.037	SUU
+0.674	0.723	0.023	11
+0.142	0.701	0.103	Thate Ce mee
+0.331	0.707	0.101	Thite Pad manto
+0.524	0.708	0.101	Thw Baeng he
+0.706	0.708	0.082	vu kale to
+0.142	0.690	0.092	ThI Ảm -o
+0.524	0.696	0.150	Cea Denng Lam Deme
+0.706	0.695	0.088	Pl Qule toe
+0.524	0.682	0.055	Lest Tael
+0.517	0.672	0.060	Tel Keh
+0.474	0.643	0.080	H. 217
+0.213	0.596	0.146	- Dịch nghĩa:
+0.218	0.574	0.643	Thất Sát, Kinh Dương Linh Tỉnh, lưu niêm Bạch Hỗ, dei v
+0.138	0.552	0.444	tai họa "hình khắc". (Xem hình 216, 217)
+0.213	0.528	0.124	- Chú giải:
+0.216	0.505	0.639	Nguyên cục Thất Sát, có Kinh Dương Linh Tinh cùng ba
+0.136	0.481	0.719	đến. Lưu niên có Bạch Hỗ, chủ về phạm pháp, kiện tụng nhan
+0.136	0.459	0.441	không đến nỗi bị "hình khấc" chiết chóc.
+0.213	0.415	0.164	- Nguyên văn:
+0.218	0.391	0.296	t*il+=*#.A9.
+0.218	0.366	0.536	Thill Sát Liu Dương nhi quan phù, li hurong tao phối
+0.211	0.344	0.150	- Dịch nghĩa:
+0.216	0.320	0.643	Thất Sát, Lưu Dương hai Quan Phú, chủ về bị đi đày, rà a
+0.138	0.299	0.127	quê hương.
+0.211	0.274	0.123	- Chú giải:
+0.216	0.250	0.639	Thất Sát và Quan Phù an mệnh, lưu niên đến bàn cang h
+0.138	0.226	0.715	Bếp lưu niên Quan Phú đồng độ, mà còn gp Lưu Doong Nb
+0.135	0.203	0.670	nguyên cục đến cung hạn có Hòa Tinh, Lính Tinh thi rất hung
+0.209	0.159	0.166	- Nguyên văn:
+0.137	0.092	0.242	KHÂM THẮN GIÁM BÍ CÁP

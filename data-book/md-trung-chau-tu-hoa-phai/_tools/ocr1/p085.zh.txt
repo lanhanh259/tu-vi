@@ -1,0 +1,34 @@
+0.164	0.912	0.387	3.4. PHUONG PHAP VAN DUNG TU HOA
+0.223	0.867	0.509	Tai sao Tur Hoa phai rat xem trong tie hoa va coi ching la tinh
+0.164	0.847	0.569	tiy cua Tir Vi Dau So? Ve lf luan, vi ching la mac xich then chat nai
+0.164	0.823	0.569	ket xuyin suot thiin bin （nguyen cuc）， dja ban （dai vin ban） va nhan
+0.164	0.800	0.569	ban （luu nien bin）. Truoc khi tim sau ve tir hoa, chung ta cin phai
+0.164	0.780	0.572	nim vimg tinh chat co bin cia cic sao. Trong Tir Vi Diiu S6, cic sao
+0.164	0.755	0.569	duoc chia thanh nhieu caip. Vi ti hoa lien quan den van de tao ra su
+0.164	0.737	0.569	bitn ddi tinh chat cia cac sao, cho nen trur6c tien ching ta phai phan
+0.164	0.715	0.569	bifr duroe strc manh Iin nhb cia chc sao. Dubi dsy ln liet ke thir tu
+0.164	0.692	0.569	menh yeu cia cie sao, dieu niy rat quan, trong trong lic lufn doin，
+0.164	0.670	0.375	cho nen xin cdc ban can phai nho ki, nhu sau：
+0.227	0.648	0.502	Ti Vi, Thien Phi > Thai Duong, Thai Am > Vi Khic >
+0.167	0.625	0.565	That Sat, Phi Quan, Tham Lang > Thien Co, Thien Luong, Thien
+0.164	0.605	0.569	Dong, Thien Tuomg, Liem Trinh, Cu Mon > Vin Xuong, Vin Khdic，
+0.164	0.583	0.145	Ti Phw, Hiru Bat.
+0.223	0.535	0.509	Vi cic sao co su phin biet Ion nho, manh yeu, cho nin luc tic
+0.164	0.515	0.572	aong cia tr hoa cling phai phan biet theo thir tu Ion nho. Thir tu tren
+0.164	0.492	0.569	ding de tinh todn anh hudng cla chc sao lic so voi nhau, nhat la ldc
+0.164	0.470	0.569	tinh toin so sdnh Iuc tac dong cia Hoa Khoa va Hon Ki, xem sy tinh
+0.160	0.448	0.572	co mghiem trong hay khong, co hoa gisi dugc tal ich hay khong.
+0.164	0.428	0.045	v.V...
+0.219	0.405	0.513	Liic hoat bin cia menh ban chuyin dong, nhieu nhi nghien
+0.164	0.383	0.569	cinu Dliu S6 deu bi dai vin vh lunu nien gay kivo khin, mi nguyin
+0.160	0.363	0.572	nhan Ia do tir hon; hon nira, dai da s6 cac sich Tir Vi Dlu S5 deu ft de
+0.164	0.340	0.569	cap phuong cach luin giai dai vin va Juru nien mot chch tuong tin.
+0.164	0.318	0.569	khitn nguoi hoc Diiu S8 bi tr hoa, ctia thien ban, tir hoa cia dai vin
+0.164	0.297	0.569	va tir hoa cia luru nien Lam cho hoa mat, lic cung tu hoa va phi hoa
+0.160	0.275	0.178	thi cing rSi rim hon.
+0.219	0.253	0.513	Mot s6 nha Diu S6 trong qud trinh luan gibi menh ban da
+0.160	0.232	0.572	quen mat su ton tai cua chc sao d menh ban nguyen cuc, ma chi tap
+0.160	0.208	0.572	trung vho cic sao cia dai van, nhung lai khong dinh vi duge tinh
+0.178	0.188	0.546	ihit cic sao cia dai van, d6 la chua noi dtin cic sao cia luu nien. TU
+0.178	0.167	0.546	Sa co iche do quy pham cia ching, ma ban than cic sao ciing co su
+0.435	0.118	0.294	TRUNG CHAU TE NI DAI SO-TECHOA PHAT

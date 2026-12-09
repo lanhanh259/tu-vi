@@ -1,0 +1,35 @@
+0.308	0.919	0.377	động, tính tự tôn khá mạnh, tính dịu dàng biết quan tâm chăm sóc.
+0.349	0.897	0.349	- Thiên Phú: người phối ngẫu có năng lực lãnh đạo, cũng chủ
+0.308	0.875	0.390	vẽ không giữ được tiên, tức bên ngoài mạnh mả bên trong trống
+0.308	0.855	0.031	rổng
+0.349	0.833	0.297	- Thái Âm: người phối ngầu có tài hoa về nghệ thuật.
+0.349	0.810	0.349	- Tham Lang: người phối ngẫu khá nũng nịu, chủ trọng vật
+0.308	0.790	0.277	chất, chỉ tin vào những gì sở mó được thấy được.
+0.354	0.768	0.338	• Cự Môn: người phối ngàu chủ quan, khó tiếp nhận ý kiết
+0.313	0.744	0.379	của người khác, hơn nữa, dễ xảy ra tranh cải với người khác, do Cụ
+0.308	0.724	0.164	Môn chủ về khẩu tải, thị phi.
+0.346	0.700	0.351	- Thiên Tướng: tuồi tác của người phối nghu chênh lệch khá
+0.308	0.680	0.390	lớn (nam lớn hơn nữ, hoặc nữ lớn hơn nam), goi là "nghịch phối ";
+0.308	0.658	0.285	người phối ngẫu có phúc khi về ăn uống, xinh đẹp.
+0.349	0.635	0.349	- Thiên Lương: tuổi tác của người phối ngâu chênh lệch khá
+0.308	0.611	0.390	lớn, có hiện tượng "nghịch phối", ua được người ta tăng bốc, không
+0.305	0.591	0.103	thích bị phê binh.
+0.346	0.567	0.351	- Thất Sát: người phối ngẫu không ưa bị người ta cầu thúc, do
+0.308	0.545	0.390	Thất Sát là sao tưởng quản ngoài biên cương; chủ về người phối
+0.308	0.522	0.226	ngàu khá vất và, giỏi giang, không ý lại.
+0.346	0.502	0.349	- Phá Quân: người phối ngẫu không ưa bị người ta câu thúc,
+0.308	0.480	0.097	dám tiêu xài tiên.
+0.346	0.456	0.326	- Văn Xương Văn Khúc: người phối ngẫu có sức hấp dẫn.
+0.349	0.433	0.269	- Tà Phụ, Hữu Bật: người phối ngàu khá vất và.
+0.349	0.389	0.346	Sao ở cung phu thê chi luận về cá tính của người phối ngẫu,
+0.308	0.367	0.387	không luận cát hung. Nếu muốn luận đoán cách cục vợ chông, chỉ
+0.308	0.347	0.387	cần dùng cung phu thê làm thể, dùng tử hóa ở tam phương quy vẽ
+0.308	0.323	0.385	cung phu thẻ thì biết được cách cục của người phối ngàu, nói chung
+0.305	0.301	0.392	phép luận đoán mệnh cách như thế nào, thì phép luận đoán cách cục
+0.305	0.279	0.390	cung phu thẻ cũng như vậy. Còn cát hung của cung phu thẻ thì dùng
+0.308	0.259	0.215	tứ hóa của cung phu thế để luận đoán.
+0.346	0.215	0.274	Xem cách cục của người phối ngẫu như thể nào?
+0.346	0.194	0.349	Như đã thuật ở trên, phải dùng cung phu thể là thế, dùng tử
+0.305	0.172	0.390	hóa của tam phương quy nhập cung phu thể thì biết được cách cục
+0.305	0.152	0.126	của người phôi ngẫu.
+0.667	0.103	0.023	159

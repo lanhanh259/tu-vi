@@ -1,0 +1,34 @@
+0.164	0.937	0.286	Thaw ung chu ve khis me.
+0.240	0.918	0.605	"TU Vi, Thien Phur, ba ngudi, anh chi em co chi kifin rieng.
+0.238	0.897	0.629	"Ti Vi, Than Lang". ba ngwci: o nhan cung alh aAp cac sau
+0.164	0.874	0.304	s4h Lishdl hai ngudikdamyc.
+0.238	0.855	0.631	“Tir Vi That Se"， hai ngubi ghp Chc sao sal ki thl mot ngwdi；
+0.162	0.832	0.281	chui veico kng trarh quyth
+0.232	0.813	0.637	"Ti Vi Thien Tuntrngt, ba bein nguti them con aap sat ki thi
+0.158	0.789	0.409	hai ngubi: Bnih cam de pdng sinh di va.
+0.230	0.746	0.140	（2） Taidn Co
+0.230	0.726	0.639	Chu vE it anh chi eo. Neu &Ap sao phu ta cal ihl eo the lang
+0.154	0.703	0.158	theas si ngudi.
+0.228	0.682	0.643	Thien Co nhap mieu shi hai ngwdi, aip cal Linh thi co ngvdi
+0.148	0.660	0.107	hien auy-
+0.226	0.639	0.645	Co Cu Man, haic Thien Luoong hoic Thai Am hai chieiw thi
+0.148	0.616	0.113	kel egvGi.
+0.224	0.594	0.645	Thifn Ca kac ham thu cung huyih de. ank em bat hba co chi
+0.146	0.570	0.725	kilieoibng BAp Thuidn Luong Thidn Hinh shl co kran chAp, kien
+0.222	0.526	0.639	Neu aNp ti skh, Taieo Hik, Thin Nin, clud va hinh kkdl, chiali
+0.222	0.504	0.647	Thitn Co loc hin,BAp caic sao aAt ki Whi khong oo anh em，
+0.144	0.484	0.199	holc oo hinkn khic.
+0.222	0.460	0.643	*Thitn Co Thhi Am' whil hai ngudi. Gip shaoaal bich thl chila li
+0.217	0.438	0.652	"ThienCo. Cy Min" Wel hai naudi oo oifu weing tni phi，
+0.139	0.416	0.122	Fah cklp
+0.216	0.393	0.655	"Thien Co, Thien Lucng" thi hai nauci Wa vi hoan canh ma
+0.138	0.370	0.361	chin h nhumg co tha wring phing.
+0.209	0.323	0.177	（2 ThMi Puag
+0.211	0.300	0.659	Thai Duang ahkip wsieu thl anhh eoa ba nauti ko lin alp sat
+0.133	0.278	0.384	kinh hoi hop tai ank emn chsd ve guy.
+0.211	0.255	0.659	Thai Durnyg toe hhmn va nauti uih vaa ban dfm, ankh emn
+0.129	0.232	0.739	phlin nbifu o trarl ckkipbit boa skin ra, hahc khang aiip $a nhau
+0.127	0.209	0.743	suoc. NAu adp Badt Din Khdng Dia Kip, ThiAn Hin, chi va anh
+0.125	0.187	0.743	een od hinh khdc. hodc ban thin vi ank aon ina bi tdn thuang hpa hei
+0.123	0.162	0.199	mae caich b agd
+0.478	0.121	0.390	TBUNG CWAU TU VA BAV BA• TAM WUIR NWAA

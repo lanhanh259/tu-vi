@@ -1,0 +1,29 @@
+0.310	0.919	0.382	phic dic: vi vay cung niy khing duoc bi pha, pha thi c6 tai jch，
+0.310	0.899	0.382	tham chi gip hung hitm. Cung phie dire chi ve "am tai （tien do
+0.310	0.877	0.382	may man ma c6）， Iuc cung n6 bdc bi xung nic la kho "Sm tai" bi
+0.310	0.857	0.382	khac, duong nhien ton tat cho nin cung thi bach phi H6a Ki nhap
+0.310	0.833	0.382	cung huynh de xung cung n6 bic lh tSn thit Iim, con Igi khing bao
+0.346	0.769	0.349	• Cung vi phic dic cin cung phic dic lip thai cyc la cung
+0.308	0.747	0.054	quani6c
+0.349	0.726	0.344	Co the ding dE xemn tudi tho va f nguyin vE su nghitp cin
+0.308	0.705	0.385	menh tao. Cung quan le dai bifu cho hinh vi, EQ: c nghia lh hanh
+0.308	0.684	0.385	vi tao thc se gay ra phin drng nhin quh co anh huing dtin phdc phin
+0.308	0.663	0.387	cia bin thin, cho nen mudin tich phic phki bdt dSu tir hanh vi ca
+0.308	0.641	0.054	bin thin
+0.346	0.598	0.349	• Cung vi phu mlu cia cung phic dirc Iip thai oyc la cung
+0.308	0.577	0.062	dien trad
+0.349	0.554	0.346	Cung phiic dike chi vE phic phin, phiim chat cia menh tgo：
+0.308	0.530	0.385	con cung phu mau lh sinh ra"hT,nudi dny CtaC,cung vi phu mau
+0.308	0.510	0.385	cia cung phdc dirc lh cung difn trach, bifu thi phic phin, phim dhat
+0.308	0.490	0.385	cin minh tao deu c6 lin quan dihn tinh trang nubi day cia "phu
+0.308	0.466	0.385	mau". Dly Ia gia phong inh hurng diin phidc dic, cho nen co the
+0.308	0.446	0.287	ding dE xem phic phan cia minh to hfu hay boc
+0.346	0.401	0.349	• Cung vi huynh de cia cung phic dic lip thhi cvc la cung
+0.308	0.380	0.056	phy mac
+0.349	0.359	0.341	Ding de xem tinh thuc tiln va thinh tyu thc tEcia li tuing.
+0.349	0.316	0.203	1.8.12. Cung phy mau lip thai cc
+0.346	0.274	0.100	-Cung phu mbu
+0.349	0.251	0.346	Ding dE xem ca tinh, hinh vi va minh cach cia cha me; cing
+0.308	0.229	0.359	ding de xem duyin phin cia minh tgo w6i chua me hju hay bac.
+0.346	0.187	0.349	- Cung vi huynh de cis cung phu mfu lAp thai auc la cung
+0.308	0.167	0.038	menh：

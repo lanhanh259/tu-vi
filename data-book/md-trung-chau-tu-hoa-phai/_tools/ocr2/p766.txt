@@ -1,0 +1,37 @@
+0.308	0.921	0.156	cách nào làm cho họ vừa ý?
+0.349	0.899	0.346	Cũng vậy, có một số đàn ông lúc còn trẻ họ có biểu hiện khá
+0.308	0.879	0.385	kiệt xuất, có thành tựu về học vấn, sau khi nỗ lực học hành và bôn ba
+0.308	0.857	0.385	trong sự nghiệp một thời gian thì bỗng giật mình, thì ra mình vẫn
+0.310	0.833	0.382	còn độc thân, mới phát giác ra năm tháng không tha cho ai, mà phụ
+0.308	0.810	0.385	nữ có điêu kiện phù họp xuất hiện chung quanh họ hầu như đều là
+0.308	0.790	0.082	hoa đã có chủ!
+0.346	0.768	0.344	Kết hôn muộn là xu thế của xã hội hiện đại, tuy thế giới tinh
+0.308	0.747	0.385	cảm vẫn có nhiều màu sắc. Trong, vương quốc hôn nhân ngoài tinh
+0.308	0.724	0.385	yêu ra, còn có những lo toan cho cuộc sống. Bận rộn, áp lực, thận
+0.308	0.702	0.387	trọng. v.v... là những nhân tố làm cho việc kết hôn trở nên khó với
+0.308	0.678	0.387	tới, gây ra hiện tượng phố biến là "kết hôn muộn*1 Trong hiện tượng
+0.308	0.658	0.387	kết hôn muộn của người hiện đại lại xảy ra một tinh trạng rất phố
+0.308	0.635	0.385	biển, đó là hai người yêu nhau có quan hệ nhục thể quá sớm. Theo ý|
+0.308	0.613	0.382	nghĩa phố biến, hôn nhân được xác định bằng quan hệ nhục thế.
+0.308	0.591	0.387	cuộc sống chung? Hay được xác định bằng nghi thức kết hôn? Trong
+0.308	0.569	0.385	mệnh li cũng còn tranh cải, nam nữ vì yêu nhau mà kết hợp, tức là
+0.308	0.544	0.385	quan hệ hôn nhân có thực chất, nhưng tỉnh hình "hữu thực vô danh"
+0.308	0.524	0.385	(có thực chất nhưng không có danh phận) lại phố biến trong xã hội
+0.305	0.502	0.387	ngày nay. Để tránh gây ra sự hiểu lêm, chúng ta xếp trường hợp goi
+0.308	0.483	0.385	là "kết hôn muộn" vào nhóm được xác định bằng nghi thức kết hôn
+0.308	0.461	0.082	theo luật định.
+0.349	0.438	0.346	Chính tinh ở cung mệnh là tính cách của một người và cũng
+0.308	0.416	0.385	là then chốt quan trọng của sự phát triên cuộc đời, còn trạng thái tâm
+0.308	0.396	0.387	lí chọn lựa đối tượng tỉnh cảm và cánh ngô gip phải trong đời sống
+0.308	0.374	0.385	hôn nhân là do các sao trong cung phu thê quyết định. Ngoại trừ tính
+0.308	0.352	0.385	chất của bản thân các sao sẽ là căn cứ cho trạng thái tâm lí chọn lụa,
+0.308	0.328	0.385	chúng ta còn phải tính đến tác động của tứ hóa và cung phu thể có bị
+0.308	0.308	0.385	các sao đôi (lục cát tinh hoặc lục sát tinh) giáp cung kiêm chế hay
+0.308	0.286	0.385	không, đây cũng là những nhân tố chủ yếu có ảnh hưởng đến việc
+0.308	0.264	0.385	tình yêu có được thuận lợi hay không? Cung phu thê như thể nào thì
+0.308	0.244	0.187	bị tinh trạng như đã thuật ở trên?
+0.349	0.200	0.344	Trong mệnh bàn, nếu cung nô bộc có cát tinh tụ tập, như Tử
+0.308	0.178	0.385	Vi, Liêm Trinh, Tham Lang, Văn Xương, Văn Khúc, Thiên Diêu, Hóa
+0.308	0.158	0.385	Lộc, Hóa Quyền; còn các sao trong cung phu thể là Thiên Co, Cự
+0.308	0.109	0.023	766
+0.495	0.116	0.197	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỨ HÓA PHÁI

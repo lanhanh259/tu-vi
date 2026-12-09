@@ -1,0 +1,33 @@
+0.211	0.938	0.146	-Dich nghi
+0.214	0.916	0.637	Vai Khic, Phs Quin, h phi gii nehetp.Pi so weap. at
+0.211	0.892	0.122	-Chi giii
+0.215	0.869	0.324	Cip chr sao sit, ki mnoi ding
+0.211	0.823	0.162	-Nguya vin
+0.217	0.802	0.297	式曲破負于却地，木压雷馆.
+0.214	0.780	0.487	Vi Kaic Phi Trinh o Mio Lin, meic Ap lisi Link
+0.211	0.754	0.148	- Dich nghia：
+0.214	0.729	0.634	Vi Khric Fhi Quin, Liem Trinh o oumg MEio, hh s bio bt ee
+0.211	0.706	0.121	-Cui giii：
+0.216	0.685	0.639	Day la noi oung Mio oi i Khwic, Thiat Sart hit hep om Tia
+0.133	0.659	0.723	Vi Phi Ouin' ain ouneg Miti va TLeon Trink, Them Log onom
+0.133	0.635	0.721	Ho: hoac aung Mio 00 "Lieon Trinh, Fhi Ouin' hit hp oe Thi
+0.133	0.613	0.723	Khic Tham Lang" Cia cung Miri; dhui we co tai hpa bit wgt, aiw
+0.136	0.589	0.620	truring hop deu phi sp cic sao sht, ki moi dmwg weheta
+0.211	0.543	0.167	-Nguyin vin：
+0.218	0.520	0.298	武曲天府同宫子午，主有寿.
+0.211	0.493	0.532	Vi Khic Thie Pli iieg oog TI Ngo. dri hin tlo
+0.207	0.472	0.152	- Dich nghia：
+0.214	0.447	0.639	Vi Khic va Thitn Fui dfng 06 o hai oong TT hokc Ntpa tn
+0.135	0.427	0.134	vEsiing thp.
+0.207	0.402	0.123	-Oui giti
+0.211	0.377	0.469	Cap Hia Tirh, Linh Tinh ti khing ding
+0.207	0.331	0.168	- Nguyin vin：
+0.213	0.308	0.303	或曲七杀大星逐，因财被納.
+0.209	0.283	0.534	Vi Ahic Thlt Set Hie Tik phing, nhdfn iei le b
+0.207	0.262	0.148	- Dich nghia：
+0.209	0.237	0.604	Vi Knic. That Sit Bip Hte Tink, oi rfiy mn bi caipg ae
+0.203	0.217	0.127	-Chi gili
+0.207	0.189	0.539	Day ha ndi Iruing hop o hai cung Mio holkc Den
+0.205	0.171	0.166	-Nguyhn vin
+0.210	0.145	0.300	或由七歌会零準，調财持刀.
+0.204	0.119	0.529	Vi Aaic Thet SAt hept KZok Dhorneg, while iiei fos

@@ -1,0 +1,35 @@
+0.308	0.919	0.387	thieu chi kith, dong thol cing ua si diin, xem trong thin phin, dia
+0.308	0.897	0.387	Vi. Ti Vi cing de thay doi thi an chi mong nguoi ta bio dap. Nhung
+0.308	0.874	0.387	neu gip Dia Khong, Dia Kiep, se c6 tam tinh vuot khoi the tuc.
+0.308	0.854	0.387	thuing thuing kin6 hoa ding voi ngubi khbc, cing kho giao du voi
+0.308	0.832	0.387	nguoi khic, cho nin Lam cho nguoi ta cim thay ho la ngubi co tijch
+0.308	0.811	0.385	holc cao ngio, nhung cuf siing tinh thin cia nguii nay co cim giac
+0.308	0.790	0.385	IrSing ring va co tich! Neu Ti Vi die toa mi khing c6 Van Xuong.
+0.308	0.768	0.385	Vin Khic, Ti Phu, Hi Bat phi tro, la chi ve nguii niy c6 chapl
+0.308	0.747	0.385	kith gidi cia bin thin, chuyln quyfn, tu cho minh lh dung, thim ch
+0.308	0.724	0.385	lh co tinh khi nong ndy. Ngoli ra, nguii Ti Vi tha menh co luc tgo
+0.308	0.705	0.385	tc mnanth lic thuin thE, khonig niha ngubi c6 sao Hba Quytn tha
+0.308	0.680	0.385	menh co the tao thc Iic nghich the Thing thuing nguoi co sao Hoal
+0.308	0.658	0.387	Quytn thd minh cin co the tay tring lam nen, nhung ngubi Tir Vi
+0.308	0.636	0.387	thu mfnh thi khong the chiu dung gian kh6 truong ki （trir phi lh cach
+0.305	0.614	0.338	cuc dhc bift hofc dal vin xult hifn ket cfiu khbng thu.dn Iot）.
+0.346	0.594	0.126	VEbifu hifn bE nigoit
+0.346	0.571	0.349	Lic di chin thuing khbng ror dit, ding tic chjm rli, than
+0.308	0.551	0.387	trong phin nhifu tur thai rat tinh mlc difn mgo ving vang, diy
+0.308	0.529	0.387	din, cao khde; ngubi sinh ra trong gis dinh gilu co, sdc mit tring
+0.308	0.507	0.385	xanh: ngubi xust thin han vi mjt hitn ske tia co, da im. Tudi tre da
+0.308	0.485	0.385	vang tring, trung niin da ving nhujn, Lo niln da sdc tia hokc hSng
+0.305	0.463	0.387	ving: thitn dinh cao, duing chi phip Wnh ro rft mi thanh muc ti，
+0.308	0.443	0.385	song muc hiru thin. Nam minh tao nhs cao qug, tuong mgo don
+0.308	0.419	0.385	hju, co uy nghi, v6e ngubi trung birh mi the hinh ving ving, xem
+0.305	0.397	0.387	trong canih Ioi quy fn the. Ni minh thanh ti cao quy, hinh the tron
+0.308	0.375	0.387	tria day din, nhumg net mat uy nghilm, kho thin can, co the vuong
+0.305	0.354	0.390	phu ich ti. co nang khitti nghf thuit. co mit thim mi, tinh tinh hoot
+0.305	0.333	0.305	bat coi mo, la mi nir co khi chit va rat co sirc quytih ri.
+0.349	0.273	0.344	Bin thain Tir Vi tuy o6 tinh chat tuong tu nhu Hba QuyEn，
+0.305	0.253	0.387	nhung c6 cho khic bift. Ngubi co so Hba Quyin toa minh, ngoei
+0.308	0.229	0.382	trie co y thikc chi quan manh, co tu tim, tu tinh, tu duc ning ne, hg
+0.308	0.209	0.382	con truy ciu loi ith thuc tE, phich lai, thich ra oai, co khi the manh，
+0.308	0.187	0.385	co long tur ton, ling tu tin manh nhang tinh chit niy co mot s6 rat
+0.305	0.165	0.387	giong voi Tir Vi. Cho khac nhau ia, ngubi co Ti Vi thi menh se 16 ra
+0.495	0.120	0.197	TRENG CHAU TI VI DAU SO -TE HOA PHLAI

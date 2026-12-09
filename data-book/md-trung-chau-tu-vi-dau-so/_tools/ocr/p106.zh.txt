@@ -1,0 +1,35 @@
+0.226	0.939	0.132	Nguyin van：
+0.226	0.919	0.240	範還貪雅，這灣情于井小。
+0.223	0.899	0.435	Hno ngd Tham Lang, Irinl dim tinh zu tinh de.
+0.224	0.875	0.119	Dich nghia：
+0.223	0.857	0.529	Hao Bap Tham Lang, thi dam tnh sau toi day gieng.
+0.222	0.831	0.095	Chu giai：
+0.219	0.815	0.627	"'Hao" la chi Pha Quan. Neiu Pha Quan hbi hop voi Tham
+0.148	0.790	0.409	Lang, c6 nhan cho ring chi ve dam bon.
+0.219	0.746	0.134	Nguyen vin：
+0.224	0.727	0.286	文的睡合麋贞，为貪安之曾史.
+0.220	0.706	0.511	Vin Khic am hpp Liem Trinh, wi tham uong chi kao lei.
+0.218	0.682	0.123	Dich nghia：
+0.217	0.662	0.633	Van Khic ma Am hop voi Liem Trinh, la tham vong cia vien
+0.144	0.639	0.078	thu lai.
+0.218	0.616	0.099	Chi glbi：
+0.217	0.596	0.633	Liem Trinh va Van Khic d6ng cung, c6 nhan cho la vien thu
+0.142	0.572	0.160	Ial o cong mon.
+0.218	0.529	0.138	Nguyen vin：
+0.220	0.508	0.242	身命司敏，实計盗之姑儿，
+0.218	0.485	0.386	Than mfnh ti sd, thycgian deo chi ki nhi.
+0.218	0.463	0.123	Dich nghia：
+0.218	0.441	0.620	Hal cung than vi menh quan s6 menh, ding la ki nir gian ta.
+0.218	0.420	0.099	Chi giti：
+0.218	0.398	0.407	Khong ro nghia, nghi phi van mat chi.
+0.215	0.353	0.140	Nguyen van：
+0.220	0.332	0.392	米溢肥滿，天府输神，根科禄主，也应厚童.
+0.216	0.308	0.634	Tir Vi phi man. Thien Phi tinh than, Lpe Ton l6c chi, dd irng hau
+0.140	0.287	0.064	trpng-
+0.215	0.265	0.124	Dich nghia：
+0.214	0.242	0.637	Tir Vi mip mep, dly dan, Thien Phi thlin tinh, L6c TBn chi
+0.140	0.221	0.296	vE l6c, cang imng vimg vang.
+0.213	0.199	0.103	Chi gidi：
+0.216	0.178	0.388	Xin xem lai chi gili d chc doan trubc.
+0.136	0.129	0.045	灬0
+0.472	0.133	0.380	TRUNG CHAU TU VI BAU SO-TAM HO PHAI

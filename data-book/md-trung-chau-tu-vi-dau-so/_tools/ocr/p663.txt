@@ -1,0 +1,97 @@
+0.226	0.934	0.641	Năm Giáp Ti (1984), "Vũ Khúc, Thiên Tướng" ở cung phúc
+0.146	0.911	0.721	đức (Canh Dân) bị Thái Dương Hóa Kị ở cung Mão và Kinh Dương
+0.146	0.891	0.719	của lưu niên, cùng với Cự Môn Hóa Kị ở cung Sửu và Đà La của lưu
+0.144	0.869	0.723	niên giáp cung. Đây là tố hợp tam trùng "Hình Ki giáp ấn", "Song Ki
+0.142	0.846	0.725	giáp", "Dương Đà giáp", mà còn là cục xấu "Linh Xương Đà Vũ". Vì
+0.141	0.824	0.725	vậy năm đó đã từng có ý không còn muốn sống, nhưng may mắn
+0.140	0.802	0.729	được Lộc Tổn của lưu niên đồng độ, hội chiếu Lộc Tốn của đại hạn ở
+0.138	0.779	0.290	cung Ngọ, nên không chết.
+0.215	0.736	0.653	Từ phân tích ở trên, thiết nghĩ bạn đọc đã có cái nhin nhất
+0.136	0.713	0.585	định vẽ phương pháp luận đoán các sao của mệnh bàn.
+0.136	0.672	0.086	GIAO HOU
+0.275	0.672	0.037	Đ TI
+0.318	0.672	0.078	THIÊN ĐI
+0.437	0.671	0.060	M NGO
+0.499	0.671	0.081	TẠT ÁCH
+0.622	0.672	0.057	K MUI
+0.686	0.672	0.082	TÁI BẠCH
+0.791	0.674	0.070	C THÂN
+0.138	0.660	0.097	Thiéa Cer binh
+0.322	0.659	0.068	C. THẦN
+0.505	0.659	0.107	Văn Xương (Ki)
+0.688	0.661	0.103	Phá Quân hđm
+0.136	0.648	0.057	Lạc Tôn
+0.322	0.648	0.074	Từ Vi miếu
+0.505	0.648	0.119	Văn KHúc (Khoa)
+0.690	0.650	0.140	Địa Không (Văn Da)
+0.137	0.636	0.062	Hás Tinh
+0.322	0.634	0.080	Kinh Dương
+0.503	0.634	0.072	Thiên Việt
+0.136	0.623	0.049	Ta Phu
+0.320	0.622	0.064	Thiên Hu
+0.503	0.623	0.064	Thiên Sử
+0.136	0.610	0.088	Thiần Nguyệt
+0.320	0.610	0.074	Thiên Khốc
+0.135	0.597	0.093	Thiên Thương
+0.135	0.585	0.070	Phong Cáo
+0.320	0.573	0.039	64-73
+0.501	0.573	0.045	$4-63
+0.686	0.574	0.043	44-53
+0.133	0.560	0.082	Trường Sush
+0.320	0.560	0.048	Dưỡng
+0.501	0.560	0.037	Thai
+0.686	0.562	0.041	Tuyệt
+0.133	0.540	0.088	SỰ NGHIỆP
+0.248	0.541	0.057	B THÍN
+0.686	0.542	0.057	TỪ NỮ
+0.133	0.529	0.103	Thất Sốt vuor
+0.686	0.536	0.179	HON BH (VAn LC) DAU
+0.320	0.527	0.057	Ăm nữ
+0.131	0.516	0.041	Để La
+0.131	0.503	0.060	Long Tri
+0.318	0.510	0.091	Kim tử cục
+0.686	0.516	0.060	Đai Phu
+0.686	0.504	0.064	Thiên Hi
+0.318	0.493	0.181	Mệnh chủ Tham Lang
+0.316	0.479	0.160	Thân chú Hòa Tinh
+0.129	0.429	0.064	Mộc Dec
+0.127	0.408	0.103	BIỆN TRẠCH
+0.238	0.409	0.066	À MÃO
+0.686	0.408	0.078	PHU THÊ
+0.788	0.408	0.076	N. TUAT
+0.131	0.395	0.109	Thai Deneg suu
+0.685	0.395	0.131	Lim Trinh vượng
+0.125	0.384	0.101	(Khoe)Quyda)
+0.686	0.383	0.113	Thita Phà miếu
+0.127	0.371	0.123	Thlla Larng mitu
+0.686	0.369	0.168	Phượng Các (Vận Dương)
+0.125	0.358	0.074	Hồng Loạn
+0.686	0.358	0.136	Quá Từ (Niên Đa)
+0.125	0.346	0.064	Tam Thai
+0.682	0.345	0.082	Thiên Hình
+0.123	0.295	0.068	Quan Don
+0.123	0.275	0.090	PHÚC BỨC
+0.244	0.275	0.148	G DÂN PHỤ MẬU
+0.431	0.274	0.121	Á SỮU MỆNH
+0.634	0.273	0.142	G TI HUYNH ĐỆ
+0.803	0.272	0.064	HƠI
+0.125	0.261	0.095	Ve Khúc nhon
+0.312	0.261	0.109	Thiến Đồng hôm
+0.499	0.260	0.168	Tham Lang nương (Lốc)
+0.677	0.260	0.167	ThaI Âm miễu (Quyến)
+0.123	0.248	0.125	Thiên Tướng miếu
+0.312	0.248	0.092	Cụ Miên hêm
+0.497	0.248	0.097	(Niên Dương)
+0.686	0.247	0.055	Bái Toe
+0.121	0.235	0.064	Thiên Ma
+0.312	0.236	0.070	Linh Tinh
+0.123	0.222	0.062	Dia Kuép
+0.312	0.224	0.074	Thiên Khôi
+0.123	0.211	0.070	Thete Dadu
+0.119	0.198	0.060	Có Tháo
+0.684	0.172	0.045	14-23
+0.119	0.155	0.078	Lên Quang
+0.310	0.160	0.072	Để Vang
+0.688	0.162	0.035	Bạch
+0.454	0.134	0.080	H. 270
+0.472	0.092	0.398	TRUNG CHÂU TỬ VI BẦU SỐ - TAM HỢP PHÁI

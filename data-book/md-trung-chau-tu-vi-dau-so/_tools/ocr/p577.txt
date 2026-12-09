@@ -1,0 +1,33 @@
+0.207	0.935	0.486	Thất Sát Tử Vi, Hóa Quyên phản tác trinh tường.
+0.205	0.915	0.142	- Dịch nghĩa:
+0.205	0.892	0.531	Thất Sát, Từ Vi, mà Hóa Quyền trái lại sẽ tốt lành.
+0.203	0.871	0.117	- Chú giải:
+0.205	0.847	0.510	Cần có sao lộc, mà không cần được Hóa Quyền.
+0.203	0.803	0.158	- Nguyên văn:
+0.205	0.781	0.263	t*s7, A1*4zđ.
+0.205	0.755	0.507	Thất Sát, Phá Quân, chân y Dương Linh chi ngược.
+0.201	0.735	0.146	- Dịch nghĩa:
+0.203	0.709	0.657	Thất Sát và Phá Quân, đúng là dựa vào sự bạo ngược của
+0.127	0.689	0.261	Kinh Dương, Linh Tinh.
+0.199	0.667	0.119	- Chú giải:
+0.201	0.642	0.659	Thất Sát hay Phá Quân đồng độ với Kinh Dương, Linh Tinh
+0.127	0.620	0.620	đều không cát tường. Đây không chi nói riêng về Thất Sát.
+0.197	0.575	0.165	- Nguyên văn:
+0.201	0.553	0.339	t*#5**
+0.201	0.528	0.620	Thất Sát Liêm Trinh cư miếu vượng, phản vi tích phú chi nhân.
+0.197	0.506	0.148	- Dịch nghĩa:
+0.201	0.484	0.659	Thất Sát và Liêm Trinh ở cung miếu vượng, trái lại sẽ là
+0.125	0.459	0.156	người giàu có.
+0.197	0.435	0.121	- Chú giải:
+0.197	0.415	0.663	"Thất Sát, Liêm Trinh" ở cung Mùi là cách đặc biệt, ở cung
+0.125	0.389	0.224	Sửu thì không đúng.
+0.197	0.342	0.162	- Nguyên văn:
+0.199	0.298	0.474	Thất Sát Liêm Trinh đông vị, lộ thượng mai thi.
+0.193	0.273	0.153	- Dịch nghĩa:
+0.199	0.253	0.661	Thất Sát và Liêm Trinh đồng cung, chủ về chôn thây trên
+0.126	0.227	0.083	đường.
+0.197	0.203	0.123	- Chú giải:
+0.199	0.184	0.665	Xin xem mục liên quan "Thất Sát và Liêm Trinh đồng cung" ở
+0.127	0.158	0.081	phần 2.
+0.471	0.096	0.392	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.125	0.086	0.043	580

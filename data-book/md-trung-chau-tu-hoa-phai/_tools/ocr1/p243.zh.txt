@@ -1,0 +1,38 @@
+0.275	0.920	0.513	5 Cung dien trach cung co the xem ve bat dong san do menh
+0.212	0.897	0.580	tgo mua tSu duroc: trurong hop cung dien trach oo Hda Ki, la chi ve
+0.212	0.877	0.580	menh tao co bat dong san nhumg quyEn si hiru khong ro rang （hai ba
+0.212	0.853	0.580	ngubi cing dimg ten...）. hoic co tinh trang chuyEn doi bat dong san
+0.212	0.832	0.580	rat phien phic, ma bat dong sin con da bi ro ri nu6s, duong ong
+0.212	0.810	0.580	nudc khong thong... Neu co cac hung tinh nhur Hoa Tinh, Linh Tinh，
+0.216	0.787	0.361	Thien Hinh thi de bi trom cuGp hay hoa tai.
+0.271	0.765	0.520	（6） No con la cung vi bieu hien cia cung tiat ach, la bieu hifn
+0.212	0.742	0.580	cta nol sau thim nhat trong tam hon, va con ding dE luin giai binh
+0.212	0.720	0.580	tat truring hop c6 H6a Ki. mot la chi vi quan he gitra benh nhan va
+0.212	0.697	0.580	thily thu6e khong duroc lf tuomg, thuring thuing tim khong ding bic
+0.216	0.677	0.576	si hay benh vien （do khi van cta menh tao gay ra, ngay ch danhy
+0.216	0.653	0.576	clng bitn thanh thiay thude tam thuing）. Hon nira, Hoa Ki con co y
+0.212	0.632	0.580	tuong "lam cho roi rfm"， "Lam phitn”， "thong thd, cham"， nen menh
+0.212	0.612	0.580	tao d& mic benh man tinh, cin phai thubng xuyen kifim tra strc khbe.
+0.216	0.587	0.576	Vi Hoa Ki con co y tuong "mo dm"， "bat minh"， nen ve binh li, phin
+0.212	0.565	0.546	nhieu Ia chi hurong chc benh khong ro rang nhur khbi u, ung thu..
+0.271	0.545	0.520	（7） Cung ditn trach viin la dai cung cia cung tir na, c6 quan
+0.212	0.520	0.580	he mat thiet voi benh tat co the; doi voi no menh, truing hop cung
+0.216	0.498	0.572	dfen trach cd Hoa Ki. ngogi trir chd vit lo lang viin de oirc khbe lic
+0.216	0.477	0.572	mang thai （cin phai thurimg xuyin kitim tra dinh ki dhc biet cha g
+0.212	0.453	0.461	kifm tra benh phu khoa nhst lh tir cung, bubng trimg）.
+0.271	0.430	0.520	（8） LuSn cha me. cung diten trach Ia cung vi phic dirc cia
+0.212	0.410	0.580	cung phy miu, them vio do, cung ditn trach co the xem la cude sding
+0.212	0.385	0.580	gia dinh cia menh tqo; truing hop cung ditn trach co Hba Ki phin
+0.216	0.363	0.572	nhieu trong dal vin thir nthat, lic fu nien, cufe ading gia dinh cia
+0.216	0.342	0.572	menh tgo thubng xdy ra rit nhftu vin de, thong thuimng Ia do hon
+0.212	0.322	0.580	nhan cua song than khong duoc hba hop 1am cho menh tgo c6 tim
+0.212	0.297	0.126	trang bi quan.
+0.271	0.277	0.524	（9） Tiep theo tren, cung dien trach cur d cung vi thien di cia
+0.212	0.253	0.580	cung tir ni, la chi ve cim gidc cia con chi ddi voi gia dinh; truimg
+0.212	0.232	0.580	hop co H6a Ki, Ia con cai cia menh tao khong lac quan vit tuong lai
+0.212	0.208	0.584	cia gia dinh, trong nha se thiy tinh hu6ng u am, tuy mfnh tao mudn
+0.212	0.188	0.580	tich cuc lo cho cufc song gia dinh （Hoa Ki cing la "ubc mu6n"）.
+0.212	0.165	0.457	nhumg doil voi con cal, ching lei thieu cam gihc sm ap.
+0.275	0.145	0.517	（10） Cung dien trach con turong trumng cho hoan cinh chung
+0.212	0.098	0.033	244
+0.494	0.102	0.297	TRLNG CHAU TU VI DAU SO-TU HOA PHAI

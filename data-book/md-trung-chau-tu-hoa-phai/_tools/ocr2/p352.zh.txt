@@ -1,0 +1,35 @@
+0.308	0.919	0.172	4.1. HINH PHO COA TU VI
+0.349	0.877	0.192	4.1.1. Y tugng co ban cia Tir Vi
+0.349	0.833	0.064	Gio thieu：
+0.349	0.811	0.346	Tir Vi vE nga hanh la thupe am tho （Ki tha）， la chi Ne cia sinh
+0.308	0.791	0.387	menh, chuing quin ngi hanh kim, moc, thiy. hoa, tha, de sinh van
+0.305	0.771	0.364	vit: o tren troi la chi tE cia cic sao, cing lh chi cht cia che sao.
+0.346	0.727	0.349	Don hau, gia din, khikmn cune, lE ds, khi chit ung dung rat
+0.308	0.705	0.387	min cam, thich lam chi dao, rat chi quan, chi cao khi ngao, yeu gher
+0.305	0.685	0.390	that thuong, j chi khbng kitn dinh, ua tin loi xiim ninh, ngoli cuong
+0.308	0.663	0.387	trong nhu. Tir Vi o cung quan Ie lh dhe vi. co the hitn thi ro tinh
+0.308	0.643	0.387	chit cia Tir Vi. Dic trung cia Ti Vi lh uu ti, cso caip, tinh xdo, so
+0.305	0.618	0.356	hoc chuyen mon, co cong phu ham duing hole thi nghe ki xdo
+0.349	0.598	0.064	Hinh that：
+0.349	0.576	0.346	（1） Sinh ra trong gin dinh gilu c6 thi sic mit trang dep; ngubi
+0.308	0.554	0.279	xust thain hain vi thi mgt hifn sle bong mbu sis co.
+0.346	0.532	0.349	（2） Nam menh tuing mgo din hiu: ni menh dung nhan
+0.308	0.508	0.313	thanh tu: co the tron trja diy din, voe nguot trung binh
+0.349	0.488	0.346	（3） Dai bifu cho bo vi thin the lh phiin phin dSu, phin nbo，
+0.308	0.465	0.133	cing chu ve Dic mach.
+0.349	0.444	0.051	Y tuong
+0.349	0.423	0.346	Troi, que Kifn, t6n quy, thanh nhi, cao chip, vit phiim trin
+0.308	0.401	0.387	quy. cao to, tiem ving, cin hing bin ds quj. c6 phitu, cong thc vin
+0.308	0.379	0.387	hca giso duc, nghitn cinu hoe thuit, trung tim difu khitn, nhin vitn
+0.308	0.355	0.387	co quan tong chi qudn, bac si khoa tim Ii, bic si khoa tim thin, bac
+0.308	0.335	0.290	si khoa thSn kinh, qudn bar cao cip, nghE kithn tric.
+0.349	0.315	0.072	Vi tri dia li：
+0.349	0.291	0.346	Khu dat quy co gis caoo, trung tim cho, co quan cing, Ifu cao
+0.308	0.269	0.285	nha lon, khu thuong nghitp, nong tnuing logi lon.
+0.349	0.247	0.121	Kien Lip quan niems
+0.349	0.227	0.346	Trung hju, gih din, khiem cung, ngeii cuong trong nhu, linh
+0.308	0.207	0.387	hogt, mnin tifp. j chi khong kien dinh, thitu chi truong, lai thich Lam
+0.310	0.184	0.385	chi ne, co khi chat tim quy. di lim cho ngubi ta nay sinh ling tin
+0.310	0.163	0.385	phuc, kho ha minh ciu xin ai dieu gi Diy la tinh tinh cia Tir Vi.
+0.310	0.113	0.021	352
+0.497	0.116	0.197	TRLING CHAE TE VI DAU SO-TU HOAPHAI

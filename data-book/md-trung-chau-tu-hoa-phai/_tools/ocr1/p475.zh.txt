@@ -1,0 +1,36 @@
+0.216	0.918	0.576	bot co hoi "dich dong". Nhung ngubi c Hoa Khoa va H6a Ki
+0.216	0.895	0.576	thuong thuong la thien ve ki thuat co ditu chi can cir cung minh co
+0.212	0.873	0.580	Hoa Ki ［nam sinh］ thi khong cich nao doan ra dugc nghe nghiep
+0.212	0.850	0.089	thich hop.
+0.271	0.830	0.520	Truong hop Hoa Ki lai tur H6a Khoa khac voi truing hop co
+0.212	0.808	0.580	Hoa Ki va H6a Khoa ［nam sinh］）， vi "ty Hoa Khoa" cia truong hop
+0.212	0.785	0.580	trurde co tde dung nguoc lai H6a Ki, cho nen caing khong the can air
+0.212	0.762	0.580	vio day de luin doan nghie nghifp, nhung lic gip chuyin ca hai
+0.212	0.742	0.580	trrong hop deu co cha gioing nhau la, se chn ai vao li ke de tim su
+0.212	0.717	0.108	dong thuan！
+0.271	0.665	0.520	Lic tmg dung tu hoa, can cung tur hba vh phi hoa dE doan
+0.212	0.643	0.580	menh, ban phaico sur min cim cao do, vi d& roi vio tinh trang tu hoa
+0.212	0.622	0.580	"loan phi"， de xust hifn mau thuin trong li luSn giai dodn. Xin don
+0.212	0.598	0.580	cir mot vi du thuc te, ndr menh co cung tir nir phi Hoa Ki nhip cung
+0.212	0.578	0.580	menh, con cung dien trach tu Hoa Ki. Ve li thuyft, cung tir no phi
+0.212	0.555	0.580	Hoa Ki nhap cung thien di vh xung cung menh hode cung tir na phi
+0.212	0.532	0.580	Hoa Ki nhap cung menh, ditu chi vi ban than khong nhimg khong
+0.212	0.508	0.580	thich mi cin ghet sur kifn dio hoa, nhumg cung dftn trach cia ngutl
+0.212	0.487	0.431	phy no nay Iai tur Hoa Ki tinh hinh co the nhu sau：
+0.264	0.465	0.528	• Sau khi nam nir giao du than mft, khong nhin manh
+0.212	0.442	0.138	chuyin ket hon.
+0.268	0.422	0.528	• Chi vi doi tuong dbo hoa Ia nguoi chua ket hon （lic giao
+0.212	0.398	0.584	du lh aoc thin, dir da timg co tinh yeu hay di timg ket hon nhung
+0.212	0.377	0.123	sau d6 li hon）.
+0.268	0.357	0.524	• Chi vt doi tuong c6 thE la nguti di timg do gin dinh （di co
+0.208	0.332	0.048	con）.
+0.264	0.287	0.528	Luin dodn ve vin dao hoa sau khi ket hon la lay cung dien
+0.212	0.265	0.576	trach Iam chi. Trong vi du tren, ba X da kit hon mot Tan, ching cia
+0.212	0.245	0.576	ba da timng that bai hon nhan mot tan, ba quen biet ngudi nay Iruds
+0.212	0.222	0.580	khi ong ta li hon, nhung khong qua lai gan gui, sau khi 6ng ta li hon
+0.208	0.200	0.584	ho moi chinh thirc ket hon, sau khi ket hon thi chong cia ba co tinh
+0.208	0.175	0.587	nhain o ben ngoai, tinh hinh khd nghiem trong, ba caim thay lo ling
+0.208	0.155	0.584	bat an. Sau day la noi dung loi phe da dugc ba nghiem ching va xac
+0.212	0.132	0.584	nhan la ding （theo yeu cau cia menh chi, xin khong cong bd ro
+0.208	0.093	0.033	476
+0.491	0.098	0.301	TREING CHAU TI' NI DSUSO - TIHOA PHAI

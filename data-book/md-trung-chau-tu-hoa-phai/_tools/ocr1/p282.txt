@@ -1,0 +1,26 @@
+0.268	0.920	0.524	- Lúc xem về mua bán bất động sản, cần phải chủ ý căn thận
+0.208	0.897	0.305	vấn đề tiên bạc, nhất là tiên đặt cọc.
+0.264	0.877	0.528	- Lúc xem về hôn nhân, nữ mệnh sau khi kết hôn sẽ không
+0.208	0.852	0.584	hợp với cha mẹ chồng, hoặc nam mệnh sau khi kết hôn sẽ không hợọp
+0.212	0.830	0.580	với cha mẹ vợ. Dù các sao ở cung huynh đệ cát lợi, thường thường
+0.212	0.810	0.580	đó chỉ là hòa hợp bề ngoài; ngoài ra còn một hàm ý khác, có thế một
+0.208	0.787	0.550	người trong hai người (cha mẹ chồng, hay cha mẹ vợ) đã qua đời.
+0.271	0.743	0.439	(3) Cung phu thê phi Hóa Kị nhập cung phụ mẫu:
+0.268	0.720	0.524	- Người phối ngẫu rất hiểu thuận với cha mẹ của mệnh tạo
+0.212	0.633	0.580	có thế bị bệnh tật tiên thiên (bấm sinh), có khi phải phẫu thuật (nếu
+0.212	0.610	0.580	cung điên trạch hay cung phụ mẫu thấy Kinh Dương. Đà La thì ứng
+0.212	0.590	0.323	nghiệm; nếu không, chi là tiếu phầu).
+0.271	0.543	0.413	(4) Cung tử nữ phi Hóa Kị nhập cung phụ mẫu:
+0.271	0.522	0.520	- Con cái sẽ thấy không được khỏe mạnh, thế chất kém, thậm
+0.212	0.485	0.576	chị còn mắcp tính nặm ámàn phảy điờng được vui về, nhung có tam rià
+0.216	0.455	0.572	hay không thì phải xem cung vị tài bạch và cung vị quan lộc của
+0.212	0.433	0.178	cung tử nữ mà định.
+0.268	0.410	0.520	- Tiêu xài nhiều trong giao tế thủ tạc, thậm chí là trong chuyện
+0.219	0.390	0.546	tào hoa phong nhã hoặc phong lưu dù sẽ không có kết quả tốt. ?
+0.212	0.257	0.580	như: cung từ nữ phi Hóa Lộc nhập cung tài bạch, phí Hóa Kị nhập
+0.212	0.235	0.517	cung phụ mẫu, vậy những hiện tượng có thể xày ra như sau:
+0.271	0.212	0.520	- Con cái trợ giúp mệnh tạo trong công việc làm ăn, dù rót
+0.212	0.192	0.580	tiên bạc vào để cứu viện, hiệu quả vẫn không rõ rệt, mà thấy "như
+0.212	0.170	0.134	muối bò biển".
+0.271	0.145	0.517	- Lúc định vị cung tử nữ là đối tượng đào hoa, vậy, cung tử
+0.751	0.095	0.030	283

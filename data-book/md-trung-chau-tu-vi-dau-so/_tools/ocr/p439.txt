@@ -1,0 +1,37 @@
+0.219	0.933	0.627	Nói vẽ sao nào Hóa Khoa, nếu Vũ Khúc, Thái Âm hoặc Thiên
+0.143	0.909	0.705	Phú Hóa Khoa, thì chủ về có tiếng tăm trong giới làm ăn kinh doanh;
+0.143	0.888	0.703	nếu Văn Xương hay Văn Khúc Hóa Khoa thì chủ vẽ học hành thành
+0.143	0.866	0.705	tài, là người nho nhã; nếu Từ Vi Hóa Khoa thì bất kế là người theo
+0.143	0.844	0.703	ngành nghể nào cũng đều có thế hơn mọi người, rất có thanh danh;
+0.143	0.822	0.703	nếu Thiên Cơ Hóa Khoa thì người này nên phát triển trong giới công
+0.144	0.798	0.331	nghiệp hoặc giới thương nghiệp.
+0.219	0.778	0.627	Vương Đình Chi cho rằng, đế thích hợp với bối cảnh xã hội
+0.144	0.756	0.701	hiện đại, người nghiên cứu Đầu Số không nên câu nệ các cách cục
+0.144	0.735	0.700	của cỗ nhân. Như cách cục "Khoa danh hội Lộc", ngày nay chi là
+0.146	0.710	0.259	người đi dạy học mà thôi.
+0.218	0.672	0.298	-Quyền Lộc tuần phùng cách
+0.218	0.650	0.626	"Quyền Lộc tuấn phùng cách" tức là Hóa Lộc hoặc Lộc Tồn
+0.144	0.627	0.678	và Hóa Quyền cùng thú cung mệnh (Xem hình 101, 102). Cổ ca nói:
+0.220	0.606	0.164	*****4+.
+0.222	0.584	0.163	+#*8*#*.
+0.222	0.563	0.165	+RLR**A.
+0.222	0.541	0.166	4109*18.
+0.222	0.520	0.123	Phiên ẩm: :
+0.222	0.496	0.378	Mệnh phùng Quyên Lộc thực kham khoa,
+0.222	0.475	0.302	Thiên tái công danh phú quý gia,
+0.224	0.453	0.283	Đơn kiến dã ứng thân phú hậu,
+0.222	0.433	0.275	Bình sinh ấn bộ hảo sinh nhai.
+0.224	0.411	0.117	Dịch nghĩa:
+0.224	0.390	0.357	Mệnh gặp Quyền Lộc thực quá hay,
+0.224	0.368	0.368	Công danh phủ quý ngàn năm hiếm,
+0.222	0.347	0.312	Gặp một sao thôi đã phúc dầy,
+0.224	0.326	0.347	Bình sinh vũng bước sống tốt thôi.
+0.224	0.279	0.616	Cách cục này cũng thuộc mệnh cục "Tam Hóa tinh", cùng
+0.152	0.263	0.366	loại với "Giấp đệ đảng dung cách"
+0.509	0.261	0.331	, "Khoa danh hội Lộc cách" đã
+0.150	0.241	0.185	giới thiệu ở trước.
+0.223	0.218	0.617	Khuyết điếm của cách cục loại này là hoàn toàn xem thường
+0.152	0.197	0.688	tính chiết của chính diu thủ cung, mà chỉ xem trọng Hóa Lộc, Hóa
+0.150	0.179	0.552	Quyền, Hóa Khoa, cho nên khó tránh có phấn võ đoán.
+0.152	0.129	0.037	462
+0.474	0.134	0.366	TRUNG CHÂI TỪ VI ĐÀU BÒ - TAM HỢP PHẢI

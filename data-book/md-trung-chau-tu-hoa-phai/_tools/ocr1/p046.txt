@@ -1,0 +1,26 @@
+0.271	0.918	0.145	(3) Sa trung thố:
+0.271	0.895	0.517	Thổ ngũ cục ở cung Thin và cung Ti là Sa trung thổ ngũ cục.
+0.212	0.875	0.316	can cung mệnh là Bính Thìn, Đinh Tị.
+0.271	0.785	0.520	- Tâm tình hoặc cách ứng xử biến hóa đa đoan, lúc vận tốt thì
+0.212	0.763	0.580	giống như rồng bay trên trời, lúc gặp vận xấu thì giống như rồng ở
+0.212	0.742	0.071	bế cạn.
+0.271	0.720	0.520	- Ngăm biểu thi phải trải qua sự phấn đấu, sau cùng mói thu
+0.216	0.698	0.208	được kết quá viên mãn.
+0.271	0.655	0.145	(4) Lộ bàng thổ:
+0.268	0.563	0.524	- Phần nhiều phải trải qua sự đá kích của nghịch cánh mỏi
+0.216	0.545	0.134	được thuận lợi.
+0.283	0.522	0.502	Người tọa mệnh ở các cung này phần lớn đều có tâm tính
+0.227	0.502	0.554	hất phác, rất có tiêm lực, biết sử dụng thời gian để bỏi đấp cho bảa
+0.212	0.478	0.580	thân; nếu họ biết nắm thời cơ thì sẽ phát đạt, còn để ngày tháng trôi
+0.212	0.457	0.387	qua một cách vô vị thì cuộc đời sẽ hoang phêt
+0.271	0.435	0.520	- Người toa mệnh thuộc Lộ bàng thố ngũ cục thường có
+0.216	0.413	0.190	thành tựu khá muộn.
+0.271	0.370	0.149	(5) Đại dịch thố:
+0.271	0.345	0.517	Thổ ngũ cục ở cung Thân và cung Dậu là Đại dịch thổ ngũ
+0.212	0.325	0.357	cục, can cung mệnh là Mậu Thân, Ki Dậu.
+0.264	0.303	0.234	tượng cua Đại dịc th:
+0.219	0.215	0.520	hiếu tích cực là tự giới hạn bản thân, thành người tăm thường.
+0.275	0.195	0.153	(6) Ốc thượng thố:
+0.271	0.172	0.517	Thổ ngũ cục ở cung Tuất và cung Hợi là Ốc thượng thổ ngũ
+0.212	0.128	0.156	KHÂM THIÊN BÌ NGHI
+0.758	0.118	0.022	47

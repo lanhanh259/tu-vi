@@ -1,0 +1,35 @@
+0.308	0.914	0.385	giip phit huy cing dung hos giti tal ach. O day con co himy,quy
+0.308	0.892	0.385	nhin Ia ngubi nha, lic gip hiem ach, oo tihe ting dong vien ca nha
+0.305	0.870	0.336	cing nhau bin bac kE sikch, thi co the giai tnir durgc nguy co.
+0.349	0.828	0.118	（2） Ti Phu, Hiru Bit
+0.349	0.805	0.344	Tre luc cia H6a Khoa thubng thiin ning ve mjt tinh thain, col
+0.308	0.783	0.385	the nhe y kithn cia quy nhin ma hba gihi duge nguy co, cin Ta Phu.
+0.305	0.763	0.264	Hinu Bat la tro lue co thue chit hay vE nhin sp.
+0.346	0.739	0.346	Ta Phu, Hiru Bit o cung mfnh, cung phdc aikc, cung tat bch
+0.305	0.719	0.387	hofc cung quan Ie: C6 lh y tuyng: qug nhin chinh Ih bin thain，
+0.308	0.697	0.387	nhung mu6n phat huy Iuc "t ciu" lh phai c6 tinh thiin "kifn ti"：
+0.305	0.673	0.387	Iuc “khoi phuc tro Lgi oe xay ra tinh hinh tw giup minh roi trol se
+0.305	0.652	0.038	glup？
+0.346	0.631	0.346	Ta Phu, Hinu Bat o cung huynh de. cung ti na, cung thien di，
+0.308	0.609	0.387	cung no boc hofc cung phuy miu： "qug nhin' lh ngubi o trong cung
+0.308	0.588	0.387	nay. NEu o cung thi bech thi quy nhin Bh dSng su hay khach hing
+0.305	0.567	0.387	trong cuong vi cong uic trong d6 co him y. “gsol moe sich lugc
+0.308	0.544	0.315	duong l6i, holc phuong phip mdi d dst soi thinh cing
+0.349	0.503	0.136	6.4.3. Che vi dy thye td
+0.349	0.458	0.092	Vidu thuc 絕E 1：
+0.349	0.436	0.346	Menh tpo sinh vho gio Hol ngly 1.， thing ging nim Gilp
+0.308	0.414	0.387	Thin （1953）. Ldc 35 tudi di xdy ra tai ach nghiem trong, tai sao vay？
+0.308	0.394	0.082	（xem hinh 44）
+0.346	0.370	0.346	Vidu nay thude ve tai ach "dao hoa kitp . Di la tai ach "dao
+0.305	0.350	0.390	hoa kitip"， xet o goe d6 minh li, trnube tien quan sft minh cich cia
+0.308	0.328	0.387	nguoi nay dE blet so so: Ngubi niy co thoil quen hai hoa hay khong？
+0.308	0.306	0.387	Co cach cuc dio hoa troi sinh hay khing? Roi tir do luin dodn ve ket
+0.308	0.285	0.174	qus cia dao hoa la tot hay xSiu
+0.346	0.263	0.349	Minh tao cung menh o Mio, vo chinh difu, chi co Van Khic
+0.308	0.241	0.385	va Kinh Duong ding cung, dsi cung （hitn di） co Tir Vi, Tham Lang
+0.308	0.219	0.387	Linh Tinh, Thien Hinh va Ham Thi. Tir Vi, Tham Lang theo c6 phi co
+0.308	0.199	0.385	ciu： "Dio hoa pham chi lh cupc dam"（就花紀立為至注 Dio hos phgm
+0.308	0.175	0.385	cnu si chi dfim）， con co sit tinh ding d6, la g tupng: thuing gip mi
+0.308	0.157	0.385	nhain, va riat df xiy ra tinh trang kho xie va tranh chaip vE tinh cim
+0.308	0.108	0.021	792
+0.497	0.113	0.195	TRLNG CHAD TO VI BAU SO-TU/HOA PHAI

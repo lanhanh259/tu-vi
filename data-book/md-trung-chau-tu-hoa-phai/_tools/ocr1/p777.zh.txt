@@ -1,0 +1,36 @@
+0.275	0.920	0.509	Mao moc sinh Liem Trinh hoa va kiac che Pha Quan thuy
+0.212	0.897	0.372	（nir menh tao khong tieu xai tien phurg phi）.
+0.275	0.877	0.513	Co mot van de rat ki la la， “Vi Khic, Tham Lang" thi menh
+0.216	0.853	0.569	chi ve khong phat luic con tre, co diing khong? Tai sao co ta moi 27
+0.216	0.830	0.572	tuoi da tu mua durgc nha de o ring? Tai sao tinh trang kinh te va
+0.216	0.810	0.264	cong vife cia co ta rat 6n dinh？
+0.275	0.765	0.513	Theo quan difm cia Tam Hop phai, tinh he "Va Khic, Tham
+0.212	0.743	0.572	Lang"， cic sao tam phuong ti chinh diu c6 tinh chat rat manh，
+0.216	0.720	0.569	mirc do bitn hoa cing Ion, cho nin luc luan doan phai rat can thin.
+0.216	0.700	0.572	Thuc ra nguyin nhin dan dtn bitn hoa Iom la tai Va Khdc, cho
+0.212	0.677	0.576	khong phai tei Tham Lang. （Xin tham thdo them Thug Chiu Diu So
+0.216	0.655	0.572	• Tam Hop phai cia cing thc gia Nguyin Anh Va）. Menh tao ~va
+0.216	0.633	0.569	Khiic, Tham Lang" ding do d cung Mil, can ci ban chat cia tinh he
+0.216	0.610	0.569	tam hop thi cd thien hudng ve duc vong. Do "Va Khdc, Tham Lang"
+0.216	0.587	0.569	cin phai co sao 10c, moi thinh kit ciu t6t dep, do d6 ua Vi Khic
+0.216	0.565	0.569	Hoa Loc hole Tham Lang Hoa LAc. O day Tham Lang Hon Loc la
+0.216	0.542	0.569	duc vong khs manh, menh tao phi hop vei tuong niy: vi duc vong
+0.216	0.520	0.569	al cling cd, ntu tich cuc ma co tiet cht, thi khong Jam t6n hai din
+0.212	0.497	0.572	nguoi khic, trdi Iai se thanh sic manh cia dol nguol. Huong ho
+0.212	0.475	0.576	menh tqo cd Thien Khoi, Thien Viet din hiep tro. cung mfnh lal co
+0.216	0.452	0.465	Thufn Hinb, vi vay di duc vong cao cling se bidt tet de.
+0.275	0.430	0.509	Theo quan difm ctia Ti H6a phai, ding menh li de luan
+0.216	0.407	0.569	dodr, phal co di ba yitu to "cunp, sao.Juong"， thifiu mot caing khong
+0.216	0.387	0.569	duroc. "Va Khic, Tham Lang" chi la "cach cuc" ma thoi, dieu quan
+0.212	0.363	0.572	trong Ia "cach" khong hifn cat hung, nam menh hay nir menh deu
+0.212	0.342	0.572	nhur vfy, hanh han hau thien tot hay xfu, una hay liet, mdi Ia qguan
+0.216	0.318	0.569	trong d6i voi doi nguoi. Ti Hba phai cho ring, cac cach cuc ma col
+0.212	0.297	0.572	nian truyin lai duong nhien co anh huong nhin t6 thoi gian va
+0.212	0.275	0.572	khong gian, hoin canh va boi cinh cla nd, co gid tri tham khio，，
+0.212	0.253	0.572	nhung cing khong the om cing lay no, hoic cho ring, neu menh tgo
+0.212	0.233	0.572	chu tao thanh cach cuc XX thi doi ngubi tat st... Tran thuc tE, noi
+0.212	0.210	0.572	nhur vay la roi vio tic menh Juan, huding ha hoin canh xi hoi luon
+0.212	0.187	0.572	Iuon bithn doi va cach phin loai cia c6 nhan nhieu dieu da khong con
+0.212	0.165	0.572	pha hop vot xi hoi hien dai, vi vay cac cach cuc cia c6 nhin truyin
+0.212	0.143	0.472	lai trong cac phi vin Diu S6 chi nen ding de tham khao.
+0.212	0.095	0.033	778

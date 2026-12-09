@@ -1,0 +1,35 @@
+0.215	0.918	0.576	thay H6a Quyin ［nam sinh］， chi can thiy them tu Hoa Quyen, iay
+0.212	0.897	0.580	tuong: rat co the tinh c gip gi dao hoa trong thoi gian ngin, hien
+0.212	0.875	0.580	tuong thuing thaiy la ~tinh qua dem"， hoge "chuyen tinh nhu set
+0.216	0.852	0.342	dank"， dEn that gip madi cing rat mau！
+0.271	0.830	0.520	（2） Ytuong cia cung dien trach tur hoa la chi ve tinh yeu Tan
+0.212	0.808	0.576	thir hai, thuong thuing se co hanh vi dao hoa sau khi ket hon，
+0.212	0.785	0.580	Nhung trong xa hoi hifn dai co mot si nguoi co quan he vg ching
+0.212	0.763	0.580	rhung khong kit hon, nen j tuong nay co the luan giai la, ngoai tinh
+0.212	0.740	0.305	yeu "chinh"， con co tinh yeu "phu".
+0.271	0.718	0.520	（3） Menh tao rit min cam doi voi chuyen nha o, bit dong sin，
+0.212	0.697	0.580	chicin nhing ngubil lan can co hanh vigiy phuong hai dein nhi cia，
+0.212	0.673	0.580	feu se lim cho menh tgo co phin img manh me, trong do cang bao
+0.212	0.652	0.335	gom tinh trong "chuyin be mi xe ra to"
+0.268	0.628	0.524	（4） Ngudi nhi xir su voi nhau du binh thuong khd hoa muc.
+0.212	0.608	0.580	nhung lic gap chuyen （ion hay nho） thi mbi ngudi motg, du Ia gia
+0.212	0.585	0.580	dinh it ngudi vin in ho. May mi tdc dung cia tu Hoa Quyin khong
+0.212	0.562	0.372	keo dhi, cho men se khong cai nhau qua lau！
+0.268	0.540	0.524	（5） Hien tuong xhy ra cia ty Hon Quyin Ih nhimg "kift tac"
+0.212	0.518	0.580	ngiu himng khong theo "logic"； da vi lo nghi hay himng khdi nhat
+0.212	0.493	0.580	thoi, nhimg chuyen nhur doi nhi, mua nha, ban nhd, trang hoang Lam
+0.216	0.472	0.572	moi lai. hoje mang nha di chm c ds vay tien hop tac lim in, deu la
+0.216	0.452	0.572	nhang bitn dong khong co ke hoach, phi lf tinh. vi "kho tien" nen
+0.212	0.427	0.580	tinh ma khong nen dong, ma tu Hda Quyin la "Quyin xust, vi viy
+0.212	0.405	0.361	thuing thuong khong phai la diem cht Ioi！
+0.268	0.383	0.524	（6） Cung dfen trach ty Hoa Quytn la g tuong: ding cach tri
+0.212	0.358	0.580	Iieu "b6 tro" ngohi cach tri lifu chinh thong, cing rit co the xiy ra
+0.216	0.337	0.572	tinh trang benh dau phii ctnu tri khin cip. Bat luan tinh trang nio
+0.216	0.315	0.576	cing deu phai xem can cung ditn trach phi Hon Khoa nhip cung nio
+0.212	0.292	0.212	mdi dinh dugc cit hung.
+0.268	0.268	0.524	（7） Cung dien trach con la moi truong nghie nghitp, viy tu
+0.212	0.248	0.584	Hoa Quyin rat c6 the la phin imng kich ligt lic gip chuyen, con chi
+0.212	0.225	0.580	vi nhimg cubc diu da ngim giia chc phe phai: nhung nefu lam vifc
+0.212	0.203	0.580	trong mbi truong lien quan den trao Juu thoi thuong, day co the la
+0.212	0.182	0.580	hanh vi tao tin tic haip dan sur chi y de ting thim nang luge canh
+0.494	0.092	0.294	TRENG CHAU TL VIDAL SO-TI HOA PHAI

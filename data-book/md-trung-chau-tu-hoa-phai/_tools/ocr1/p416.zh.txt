@@ -1,0 +1,26 @@
+0.271	0.920	0.230	Cung quan lGc tu Hoa Loc
+0.271	0.897	0.506	Co hinng thd voi nhiteu Janh vuc, khong thE chuyin nhat, ho
+0.212	0.877	0.565	hanh khong chuyin tam, ham vui; khong thich cuoe sing don difu
+0.208	0.855	0.517	kh6 khan,vi vay thuong thurong hoc nhieu ma khong chuyen.
+0.268	0.832	0.509	Li ngubi xir sur rit vimg ving, mit nio cing thiu dho, khong
+0.212	0.810	0.565	xic pham hay Jam phien long ngubi khac, viviy menh tgo den dau
+0.208	0.787	0.357	cing duroe don tiep, quan he xa hoi rat tot.
+0.271	0.765	0.405	Cong vifc hay su nghitp deu phat trin thuan lpi.
+0.271	0.745	0.502	Rat biet lam an, di lam vife cho cong ti se hurng virong hom
+0.208	0.655	0.297	Iai tien bac, tw kitim tfen tu tieu xil.
+0.264	0.632	0.517	Tinh cim vg chong rat tot dep. （Xin xem them muc lien quan
+0.208	0.610	0.141	trong chuong 6）
+0.268	0.565	0.428	Cung quan loc phi Hoa Lac nhap cung dien trech：
+0.264	0.545	0.517	Si mua tSu bat dong sdn, tich Jay tfen duoc, co thf lhm in
+0.208	0.522	0.576	kinh doanh lien quan den bit dong sdn, cang c the mo tiem, kinh
+0.208	0.498	0.565	doanh tai nhi, kit hop co sd doanh nghitp voi nha o thinh mot cho.
+0.268	0.452	0.424	Cung quan I0c phi Hoa Loe nhap cung phic dic
+0.208	0.365	0.193	voi ngubi phoi ngiu.|
+0.279	0.298	0.394	Sung quan loc phi Hoa Loc nhap cung phu mau
+0.279	0.277	0.494	：ong viec hay sur nghitp gip co hoi tt, co the duoc tnuing
+0.208	0.253	0.572	boi, quy nhan de bat,nang do, de thang ten, chic vi cao, co tai ning
+0.208	0.233	0.082	hoc gioi.
+0.264	0.210	0.413	Lam cing chirc co the thang tien, thanh quan to.
+0.264	0.188	0.517	Ve cong vifc, co the duge cha me quan tam, hosc co the lam
+0.208	0.165	0.468	nhing cong vifc ve vin thu, hoic lam cho co quan cong.
+0.743	0.115	0.033	417

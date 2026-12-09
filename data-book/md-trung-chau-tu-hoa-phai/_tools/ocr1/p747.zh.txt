@@ -1,0 +1,14 @@
+0.212	0.920	0.539	Diu S6, xe hoi dau duoi Fau bi trom mat do, t6n that mot s6 tien.
+0.271	0.897	0.520	Da biet Iuru nguyet thang 7 c6 hifen turong pha tai, tie Lay
+0.216	0.875	0.576	cung tai bach cia luru nguyft thang 7 lam khoi ditm, truy tim phi
+0.212	0.852	0.580	cung hba tuong dE quan sat. Cung tai bach cia lunu nguygt thing 7 la
+0.212	0.832	0.580	can Binh, Binh khifn Hoa Ki nhap Liem Trinh & cung tit ach cia dai
+0.212	0.808	0.580	van （tuirc cung tir nir cia luru nien）， tir cung tat ach cia dai van lpi phi
+0.212	0.785	0.580	Hoa Ki nhap Vi Khic o cung huynh de cia dai vin （tic cung phu
+0.208	0.763	0.584	mfu cia Iunu nien）， cung huyrh de cde dai vin Lai phi Hoa Ki nhip
+0.212	0.742	0.580	Thai Duong cung minh cia dai vjn （tire cung phic die cia Juru
+0.208	0.720	0.584	nitn）， cung menh cia dai vin loi phi H6a Ki nhip Thai Am b cung
+0.227	0.632	0.550	i nhap Thai Duong d cung menh cia dai vin （tirc cung phic ai
+0.227	0.610	0.554	ia luru nien） thi ding. Mor duing tir cung tit ach cia dai vin dai
+0.212	0.587	0.580	cung huynh de cia doi vin = cung manh cie dei vin = cung tai
+0.212	0.385	0.104	dang chay，

@@ -1,0 +1,36 @@
+0.138	0.934	0.717	Duong chang chi vE phu; cung su nghiep Thai Am nhip mieu, cing
+0.136	0.911	0.361	chi chi ve"tai phi cia quan vien"
+0.214	0.889	0.641	Them vao do， "Thien Ding, Cu Mon" d doi cung cia cung
+0.138	0.867	0.717	menh bi "that dia"， Vuong Einh Chi cho rang day chi la cach cuc cia
+0.138	0.845	0.201	nhan vien thu thue
+0.214	0.822	0.641	Co nguoi them vao cach cuc nay dieu kien "Van Xuong, Van
+0.138	0.799	0.185	Khuc giap cung".
+0.312	0.799	0.544	'，hoic "Van Xuong, Van Khiic ding cung"， nhumg
+0.138	0.777	0.719	nhu the chi la sirc manh cua Van Xuong, Van Khiic, khong phai sirc
+0.137	0.756	0.717	manh cua Thai Am, Thai Duong. Lay td hop tinh he cia ban cung
+0.138	0.733	0.610	ma noi, thi khong du de cho rang tubi tre da lam quan cao.
+0.211	0.691	0.322	-Nhat Nguyet tinh minh cach
+0.214	0.670	0.643	"Nhat Nguyet tinh minh cach" tirc la an menh d cung Siru
+0.136	0.649	0.721	hoac Mui, Thai Duong va Thai Am cing thi cung menh （Xem hinh
+0.137	0.624	0.185	89, 90）.C6 ca noi：
+0.216	0.603	0.177	命宫日月喜相连，
+0.218	0.581	0.175	更遇科权在化中，
+0.217	0.559	0.175	此命武官须建节，
+0.218	0.536	0.175	文官定主位三公，
+0.216	0.514	0.109	Phien am：
+0.216	0.491	0.405	Menh cung Nhat Nguyet hi tuong phing.
+0.216	0.467	0.351	Canh ng6 Khoa Quyen tai hod trung.
+0.216	0.446	0.298	Thir menh oi quan tu kien tiet，
+0.218	0.423	0.298	Vin quan dinh chii vi tam cong
+0.216	0.400	0.123	Dich nghia：
+0.215	0.379	0.471	Cung menh Nhat Nguyet thich tuong phing，
+0.216	0.358	0.370	NEu gap Khoa Quyen d trong cung，
+0.215	0.335	0.366	Menh lam quan vo ma nen nghiep，
+0.215	0.312	0.358	Quan vin nhat dinh bac tam cong.
+0.215	0.268	0.637	Nguoi d hai doi Minh Thanh khi luan menh, thich suy dien
+0.139	0.247	0.713	ma hd, hon nitra con thich nhin be ngoai de xac nhan ban chat, nen
+0.139	0.225	0.711	cho rang menh cach "Thai Am, Thai Durong" la rat tot. Nhumg vE sau
+0.137	0.202	0.713	can cir vao d6 de luan menh thi khong img nghiem, cho nen them
+0.140	0.181	0.632	vao dieu kien cung menh phai gAp Hoa Khoa va Hioa Quyin.
+0.216	0.161	0.637	Tren thuc te, tinh hinh "Thai Am, Thai Duong” d6ng cung
+0.139	0.109	0.231	KHAM THIEN GIAM BI CAP

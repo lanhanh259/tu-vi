@@ -1,0 +1,34 @@
+0.209	0.938	0.138	- Dịch nghĩa:
+0.216	0.918	0.630	Hóa Quyền Hóa Khoa giáp cung thân hay cung mệnh, chủ vé
+0.140	0.896	0.382	phú quý và nỗi tiếng. (Xem hình 245)
+0.213	0.873	0.111	- Chú giải:
+0.216	0.851	0.224	Giống chú giải ở trên.
+0.211	0.808	0.154	- Nguyên văn:
+0.214	0.787	0.277	triftitit**,#*zN.
+0.216	0.765	0.497	Quyên Lộc trùng phùng phùng sát tấu, hư dự chi long.
+0.211	0.742	0.140	- Dịch nghĩa:
+0.216	0.721	0.634	Hóa Lộc và Hóa Quyền gặp gặp sát tinh, chủ về có danh dự
+0.140	0.699	0.271	lớn nhưng chi là hư danh.
+0.213	0.677	0.115	- Chú giải:
+0.214	0.653	0.552	Hóa Lộc và Hóa Quyền cùng hội hợp, gặp tứ sát tinh.
+0.211	0.610	0.156	- Nguyên văn:
+0.218	0.591	0.343	**7*2t114,4******.
+0.218	0.567	0.540	Quyên Lộc cát tinh nô bộc vị, túng nhiên phú quý dã bôn trì.
+0.213	0.543	0.140	- Dịch nghĩa:
+0.218	0.523	0.616	Quyền Lộc và cát tinh ở cung nô bộc, dù phú quý cũng bôn ba.
+0.216	0.499	0.109	- Chú giải:
+0.218	0.477	0.238	Giống chú giải ở trước.
+0.213	0.433	0.154	- Nguyên văn:
+0.217	0.413	0.368	1t2 i8 * rè 3#h, R7120#*i.
+0.218	0.391	0.632	Hóa Quyên ngộ Dương Đà Không Kiếp, kiến Thiên Sứ chủ nhân sàm
+0.142	0.367	0.090	thụ trích.
+0.214	0.346	0.144	- Dịch nghĩa:
+0.209	0.324	0.643	Hóa Quyền gặp Kinh Dương, Đà La, Địa Không, Địa Kiếp,
+0.140	0.302	0.497	còn gặp thêm Thiên Sứ, vì bị sàm tấu mà bị đày.
+0.214	0.280	0.117	- Chú giải:
+0.216	0.257	0.294	Thiên Sứ là ứng lời sàm tấu.
+0.213	0.212	0.156	- Nguyên văn:
+0.218	0.192	0.300	1#**4,*******.
+0.218	0.170	0.487	Hóa Khoa thủ thân mệnh, phùng ác diệu diệc vi văn sĩ.
+0.142	0.125	0.232	KHÁM THIÊN GIÁM BÍ CÁP
+0.801	0.124	0.043	619

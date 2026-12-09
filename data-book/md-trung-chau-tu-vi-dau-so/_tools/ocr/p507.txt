@@ -1,0 +1,34 @@
+0.216	0.938	0.117	- Chu giải:
+0.218	0.915	0.634	Thiên Đồng, Thiên Lương tọa mệnh, gặp Thiên Co, Thái Ảm.
+0.211	0.872	0.160	- Nguyên văn:
+0.216	0.850	0.285	*RASM$,***.
+0.213	0.826	0.479	Thiên Cơ gia ác sát đồng cung, cấu thầu thứ thiết
+0.209	0.805	0.148	- Dịch nghĩa:
+0.211	0.782	0.659	Thiên Cơ có thêm sao ác, sao sát đồng cung, là chó trộm,
+0.131	0.762	0.117	chuột cắp.
+0.209	0.737	0.118	- Chú giải:
+0.209	0.714	0.593	Thiên Cơ có các sao hình, kị, sát, không, hao đồng cung.
+0.207	0.669	0.162	- Nguyên văn:
+0.209	0.647	0.358	**ET*N.*******
+0.211	0.623	0.649	Thiên Cơ Tị cung Mão Dậu phùng, hiếu ẩm li tổng gian giảo trọng
+0.207	0.601	0.146	- Dịch nghĩa:
+0.209	0.578	0.659	Thiên Cơ gặp ba cung Tị Mão Dậu, ham uống rượu, rời bỏ
+0.129	0.555	0.271	quê hương, rãt gian giảo.
+0.205	0.533	0.121	- Chú giái:
+0.209	0.510	0.624	Thiên Cơ ở ba cung Tị, Mão, Dậu; gặp sao hung mới đúng.
+0.203	0.464	0.165	- Nguyên văn:
+0.211	0.443	0.177	ENx**&*.
+0.207	0.419	0.298	Cự hâm Thiên Cơ vi phá cách.
+0.203	0.396	0.148	- Dịch nghĩa:
+0.207	0.373	0.497	Cự Môn ở cung hăm với Thiên Cơ là phá cách.
+0.203	0.350	0.122	- Chú giải:
+0.203	0.328	0.667	Đây là nói "Thiên Ca, Cự Môn" an mệnh ở hai cung Mão
+0.123	0.307	0.542	hoặc Dậu, nữ mệnh rất kị; chú về nam tà, nữ dâm.
+0.201	0.259	0.164	- Nguyên văn:
+0.207	0.237	0.265	***x.*i**.
+0.205	0.213	0.442	Thiên Cơ Mão Dậu, tất thoái tổ nhi tự hưng.
+0.201	0.190	0.150	- Dịch nghĩa:
+0.203	0.170	0.665	Thiên Cơ ở hai cung Mão hoặc Dậu, ất sẽ lụn bại tổ nghiệp
+0.123	0.144	0.172	mà tự làm nên.
+0.474	0.102	0.394	TRUNG CHÂU TỪ VI BẢU BÔ - TAM HỢP PHÁI
+0.119	0.090	0.043	880

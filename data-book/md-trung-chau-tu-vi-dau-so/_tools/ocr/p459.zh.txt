@@ -1,0 +1,56 @@
+0.215	0.934	0.637	Liem Trinh ura g4p That Sat, boi vi am hba cua Liem Trinh co
+0.133	0.913	0.721	the toi luyen am kim cua That Sat, khieh kim loai thanh khi cu. Luc
+0.135	0.890	0.719	Liem Trinh va That Sat cing cung Mui, duong nhien co nang Iyc
+0.133	0.868	0.721	toi luyen; neu Liem Trinh d cung Than, That Sat cu cung Nge, cung
+0.133	0.847	0.686	co nang Iurc trui ren, vi vay ngubi xua cho rang thupc cach cuc tot.
+0.211	0.824	0.643	Tuy nhien, cung Siru co Liem Trinh va That Sat dong cung，
+0.133	0.802	0.721	thi khong goi la cach cuc t6t, do Mui la mor Mo, moc co the sinh hda，
+0.133	0.781	0.719	co lpi cho Liem Trinh: con Siru la kim M6, nen bat lpi dbi voi Licm
+0.133	0.759	0.070	Trinh.
+0.211	0.735	0.643	Luic thay Liem Trinh a cung Dan, That Sat o cung Ti, cang
+0.133	0.713	0.721	Whong phai la cach cuc tot （xem hinh 115）， la do y nghia cung Thin la
+0.133	0.690	0.431	kim, lgi cho su toi luyen Liem Trinh hon.
+0.136	0.648	0.105	DIEN TRACH
+0.287	0.648	0.121	TI SVNCHIEP
+0.454	0.650	0.037	NGO
+0.491	0.650	0.090	CIAO HOU
+0.637	0.650	0.119	MUITHIEN DI
+0.801	0.652	0.051	THAN
+0.138	0.637	0.115	Takea Ddag midu
+0.318	0.637	0.115	Taite Phd neoR
+0.503	0.637	0.105	Thui Durong binh
+0.680	0.640	0.109	Tham Lang binh
+0.320	0.624	0.105	Ve Khdc vmg
+0.503	0.627	0.084	ThaiAm bimh
+0.144	0.579	0.078	PHUC DUC
+0.265	0.580	0.047	THIN
+0.678	0.581	0.076	TAT ACH
+0.811	0.579	0.039	DAU
+0.142	0.568	0.103	Pd OaBa somB
+0.680	0.567	0.107	Taitn Ce nnim&
+0.680	0.557	0.091	Cy MBn mitu
+0.148	0.510	0.060	HU MAL
+0.267	0.512	0.045	MAO
+0.678	0.512	0.082	TAI BACH
+0.799	0.512	0.051	TUAT
+0.678	0.499	0.078	Ti Vi nhdm
+0.677	0.487	0.128	Thifn Tutmg mhder
+0.142	0.443	0.051	MENH
+0.273	0.444	0.132	DAN HUYNH BE
+0.454	0.445	0.119	SUU PHU THE
+0.649	0.444	0.089	TI TUNG
+0.813	0.443	0.041	HOI
+0.140	0.432	0.113	Lits Triak midu
+0.499	0.432	0.103	mli sarwomg
+0.677	0.431	0.121	Thite Luomg hdm
+0.456	0.371	0.078	H. 115
+0.214	0.326	0.643	C6 nhan luan Dau S6, cb lic rat xem trong ngi hanh sinh
+0.140	0.305	0.717	khhc, cach nay la mot vi dy. Ngubi thubc cach nay at se thanh turu
+0.138	0.282	0.719	sau khi trhi qua gian nan hung hifm, day la dac dim co ban cia cach
+0.139	0.259	0.093	cucnay.
+0.214	0.220	0.271	- Hba tinh hodn quy cach
+0.216	0.199	0.641	"'Hba tinh hoan quy cach" hic la nguti sinh nam Dinh, Thien
+0.140	0.177	0.717	DGng tthi menh d cung Tuat; nguti sinh ndm Tan, Cu Mon thi menh
+0.140	0.153	0.349	d cung Thin （Xem hirh 116,117）、
+0.138	0.109	0.041	462
+0.476	0.117	0.380	TRUNG CHAUTOVI BAU BO-TAM HOP PHAI

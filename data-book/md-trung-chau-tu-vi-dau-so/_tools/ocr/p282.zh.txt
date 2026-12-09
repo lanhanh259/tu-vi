@@ -1,0 +1,34 @@
+0.209	0.936	0.643	That Sat thi cung hir nir, chi ve tinh cam cha con co khoang
+0.133	0.915	0.057	cach.
+0.209	0.892	0.643	That Sat doc toa, gip tir sat, cac sao hinh, ki, Dia Khong, Dia
+0.136	0.870	0.719	Kiep, chi va khong co con trai, nhung khong nen bat re, vi khong
+0.133	0.850	0.086	dac luc.
+0.211	0.826	0.643	That Sat co Hoa Ki hoi chieu, sat tinh it, chi ve co con cai
+0.136	0.803	0.310	nhung nhieu nan tai tat benh.
+0.211	0.781	0.641	That Sat co Dia Khong, Dia Kiep hoi chiiu, con cai pha tan
+0.135	0.759	0.091	tien bac.
+0.211	0.714	0.152	（14） Pha Quan
+0.211	0.692	0.643	Pha Quan nhap cung tir nir, chi va con dau bi "hinh thurong”
+0.136	0.669	0.721	phan nhieu sinh thieu thang, sinh non; nhi phong hay ke thait sinh
+0.136	0.647	0.548	con trai thi do hon, lap con thira tuy trudc cing dugc.
+0.211	0.624	0.643	Pha Quan nhap mieu, chi ve co ba con trai, tinh curong
+0.136	0.601	0.600	cuong. Cap sao l6c thi con cai lam hung thinh gia nghiep.
+0.211	0.578	0.645	Pha Quan thi cung tir nir gip tir sat, chi ve co mot con trai，
+0.133	0.557	0.234	nhumg khong dacluc.
+0.211	0.536	0.643	Pha Quan gip Kinh Duong, Da La, la tuong sinh ma co khac
+0.133	0.512	0.452	che, chi ve co mot con trai nhumg khd nho.
+0.211	0.491	0.647	Pha Quan gap Hba Tinh, Linh Tinh, Dia Khong, Dia Kiep，
+0.133	0.467	0.405	chirve co mot con trai nhumg kho nho.
+0.211	0.446	0.641	Pha Quan rhap cung tir nir, con trubng dE bi pha turong, hoac
+0.133	0.423	0.300	nbi ca lam, sinh thieu thang.
+0.211	0.379	0.413	（15） Anh hubng cia cac sao phu, ta, aat
+0.207	0.336	0.109	-Loc Ton
+0.211	0.313	0.643	Chi vE nhi phong, ke that sinh con trai dac lurc, hiru dung：
+0.133	0.291	0.719	con cai tinh tinh cain than, gibi git tifn. GAp sat tinh thi chi vi keo
+0.136	0.267	0.140	kiet, bin xin.
+0.207	0.224	0.128	-Thien Ma
+0.211	0.202	0.639	Chi vE xa con cai. Cap Hba Loc, Loc T6n, con cai nen ra nubc
+0.133	0.178	0.578	ngoai phat trien. Gip"tam hoa car"， con cai at phat dat.
+0.209	0.159	0.641	Thien Ma hoi tir sat, cac sao hinh, ki, chi ve con cai khong
+0.136	0.113	0.232	KHAM THIEN GIAM BI CAP
+0.799	0.110	0.043	285

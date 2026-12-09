@@ -1,0 +1,34 @@
+0.271	0.918	0.517	Gia vận không phát, rất ít khi ở nhà, cn chú ý phòng sự cố
+0.216	0.898	0.338	giao thông hoặc đánh nhau với người ta.
+0.275	0.853	0.357	Cung thiên di Hóa Kị nhập cung tài bạch:
+0.271	0.832	0.517	Ít có cơ hội kiẽm tiên, vì tiên mà phải bôn ba nhiều, khó sống
+0.216	0.812	0.569	hòa hợp với người khác, không biết giao tế, sự nghiệp phát triển
+0.216	0.787	0.141	không thuận lợi.
+0.271	0.765	0.517	Ra bên ngoài không thuận lợi, vì hưởng thụ mà tiêu xải tiên
+0.215	0.743	0.172	một cách uống phí.
+0.271	0.722	0.517	Tài vận của người phối ngẫu không thuận lợi, tiên bạc dễ bị
+0.216	0.700	0.476	hao tốn; bận rộn kiếm tiên nên không có phúc hưởng thụ.
+0.271	0.655	0.361	Cung thiên di Hóa Kị nhập cung tật ách:
+0.271	0.635	0.517	Thường có cơ hội đi nước ngoài, nhưng ra bên ngoài không
+0.216	0.612	0.572	được thuận lợi, thường không hợp thủy thổ, ảnh hưởng đến sức
+0.212	0.578	0.480	khảc thần đàm việc co sử doanh nghiệp không ổn định.
+0.268	0.545	0.520	Ra bên ngoài gặp nhiều nạn tai, tâm trạng không ốn định, để
+0.216	0.523	0.442	bị thua thiệt, ít được trưởng bối, quý nhân quan tâm.
+0.268	0.480	0.234	Cung thiên di tự Hóa Kị:
+0.271	0.458	0.517	Tính khí bất định, tâm trạng dễ bị hoàn cảnh bên ngoài ảnh
+0.216	0.437	0.197	hướng hoặc kích thích.
+0.271	0.415	0.305	Tính tình kì quái, thắng ruột ngưa.
+0.275	0.392	0.283	Có mặc cảm tự ti, dễ bị thiệt thời.
+0.275	0.370	0.457	Ra bên ngoài không được yên ổn, thường nhỏ gia đình.
+0.275	0.347	0.513	Ít gøp quý nhân, duyên với người chung quanh rất kém, it
+0.219	0.325	0.442	được trọ lực, dễ phạm tiểu nhân, chuốc nhiêu thị phí.
+0.279	0.305	0.502	Không nhẫn nại, thiếu bình tĩnh, thường có cơ hội xuất ngoa
+0.223	0.282	0.558	hay đi xa, ra bên ngoài sẽ bôn ba nhiêu, không được thuận lợi, nêt
+0.216	0.263	0.375	phòng nạn tai bất ngờ, dễ có "huyết quang".
+0.268	0.238	0.520	Cơ thế suy nhược, tiên thiên bất túc; làm lụng khá vất vả.
+0.219	0.217	0.375	giữa vợ chồng thường hay xảy ra tranh chấp.
+0.268	0.197	0.520	Vận về già khá cô độc, một đòi nhiêu thăng trăm, khả gặp
+0.216	0.173	0.056	gênh.
+0.271	0.150	0.520	Người phối ngẫu tiêu xài nhiều tiên ở bên ngoài. (Xin xem
+0.216	0.102	0.033	402
+0.491	0.107	0.297	TRUNG CHÂU TỪ VI ĐÁU SỐ - TỪ HÓA PHÁI

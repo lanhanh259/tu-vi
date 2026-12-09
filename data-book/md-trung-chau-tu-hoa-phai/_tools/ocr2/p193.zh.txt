@@ -1,0 +1,33 @@
+0.308	0.921	0.387	（cung vi tiat ach cia cung tir na）， la g tuong: phin nhieu la khong co
+0.308	0.901	0.387	con cai, netu co thi cing nin xin con cia anh em cing ho lam con
+0.346	0.857	0.349	- Hai cung tir ni, phu mnfu khong Guos phi H6a Ki quay ve
+0.308	0.833	0.387	tur xung （nhur cung tir nir phi H6a Ki nhjp cung dien trach）， la y
+0.308	0.811	0.385	tugng: mang khing co con cal. NEu cung tir ni, cung phu miu co
+0.308	0.790	0.233	tam hoa cat ［ndmn sinbhl thi c6 thwf hbs giki
+0.346	0.769	0.349	• Cung tie ni, cung ditn trach, cung phu miu, cung tit ich co
+0.308	0.749	0.385	tam hoa cht （nim sinh］ mi gip thm Khong Vong, Thien Hinh, thi
+0.308	0.726	0.385	trbi lai, se phd phic phjn cia con chi. Nhat Ih truing hop cung tt na
+0.308	0.705	0.385	phi Hoa Ki nhip cung phg mfu, hole ngwoe Ial, cung phy miu phi
+0.308	0.684	0.385	Hoa Ki nhap cuing tir ni, mi gip tam hba cit, lh chd vE kh6 c6 con
+0.346	0.641	0.346	- Cung menh phi HGe Ki nhfp curg tht ach, hose nguoc lai，
+0.308	0.618	0.385	cung tit ach phi H6a Ki nhip cung mnie mi cung minh phi H6a Kj
+0.308	0.598	0.387	nhip cung ti ni, hole nguoe lal, cung tir nir phi H6a Ki nhap cung
+0.308	0.576	0.185	minh, lh y turong: kh6 c6 con chi.
+0.346	0.554	0.349	•Cung no bfe phi cht hos nhap cung tir ni, phi H6a Kinhap
+0.308	0.530	0.385	cung tit ach.， lh y tuong: c6 thf mang con ring o ben ngoli vE nhal
+0.308	0.510	0.277	nubi duing （H6a Ki nhip lh c6 chuyin ding tik）
+0.346	0.487	0.346	• Dia Khong, Dia Kufp rhip cung tie no, lh chi vE con chil de
+0.305	0.466	0.290	yiu mang hoje chi co con ghi mi khing c6 con trail.
+0.346	0.443	0.346	•Ni menh co Kinh Duong, Quh Ti, Hoa CAl, Bach HS, Loc
+0.305	0.423	0.387	T6n, Va Khic o cung minh, cung thin, cung tht ach, hay cung tir ni，
+0.308	0.402	0.367	la chu vE kh6 sinh de; trong d6 Kinh Duong la nghitm trong nhit
+0.346	0.380	0.349	• Kinh Duong nhip cung tir nit, lh chi ve con cli phiin nhieu
+0.308	0.359	0.267	Ia bat hieiu, hogc khong phung duing mfnh tao
+0.346	0.335	0.346	•Dia Khong, Dia Kufp o cung tir ni, cung tir ni Lgi phi H6a
+0.308	0.315	0.387	Ki nhip cung phu mlu va cung tit ach, li chi ve kh6 c6 con cht, vo
+0.346	0.269	0.346	• Cung no boc （cung vi tit ach cia cung phu the） phi Hoa Ki
+0.308	0.247	0.385	nhap cung difn trach va xung cung tie ni, lh mang khing co con ca：
+0.308	0.227	0.269	neu cung tie nir ty Hoa Ki lh tuong df bi Duru sin
+0.346	0.202	0.346	- Cung ditn trach phi HHse Ki nhip cung tir ni, quay lat xung
+0.308	0.184	0.385	cung dien trach; hoje nhap cung thien ai va xung cung menh, la chil
+0.308	0.162	0.174	vE khong c6 duyen woi con cail

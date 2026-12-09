@@ -1,0 +1,38 @@
+0.318	0.918	0.382	thủ, mà không có Lộc Tôn đông cung, sẽ đễ có chuyện phiên muộn,
+0.318	0.896	0.154	cô độc và tâm thận rồi loạn.
+0.356	0.874	0.344	Cự Môn cũng là một sao dịsh mã, nếu thủ cung mệnh ở các
+0.315	0.852	0.387	cung Dẫn, Thân, Tị. Họi mà gặp Thái Dương, là ý tượng: rời xa quê
+0.315	0.830	0.385	hương, là cách tự lập, hoặc dời nhà, rời khỏi nơi sinh ra, hoặc duyên
+0.318	0.810	0.382	hôn nhân và con cái rất kém, đễ có tranh chấp, còn có động thái dịch
+0.318	0.788	0.100	mã bôn ba vất và.
+0.356	0.766	0.344	Cự Môn nhập cùng lục thân, là ý tượng: tính bải xích khả
+0.315	0.744	0.385	mạnh, tượng trưng cho sự bỏ roi, là ý tượng: băn thân và lục thân
+0.315	0.722	0.385	duyên phận bạc bẽo. Nếu ở cung phụ mẫu thì nên nhận cha mẹ nuôi,
+0.318	0.700	0.382	hoặc từ nhỏ đã cho làm con nuôi của thần thánh; ở cung phu thề thì
+0.315	0.678	0.108	nên kết hồn muộn.
+0.356	0.655	0.344	Cự Môn Hóa Lộc nhập cung mệnh, là ý tượng: có khẩu phúc.
+0.297	0.643	0.374	I có khấu tải, nhiêu nghề mà không tỉnh, nhưng giời khoa trương.
+0.356	0.613	0.344	Cự Môn không phảt là "tải tinh" (sao tiên tải), nếu Hóa Lộc
+0.315	0.591	0.385	chủ vẽ đựa vào miệng lưỡi để kiếm tiến, như nghị sĩ, dân biểu, đại
+0.315	0.569	0.385	biểu quốc hội, đại biểu hội đông nhẵn dân, người môi giời, giáo su,
+0.315	0.549	0.031	ca si.
+0.356	0.525	0.344	Cung can Tân khiến Hóa Lộc nhập Cự Môn ở cung phúc đúc.
+0.315	0.505	0.387	là ý tượng: cuộc đời có khẩu phúc, vì cung phúc đức là cung vị
+0.315	0.481	0.385	hưởng thự; tọa cung quan lộc, là ý tượng: có khẩu phúc trong sự
+0.315	0.458	0.387	nghiệp hoặc công việc, vi đụ như: thường giao tế thủ tạc, làm công
+0.315	0.439	0.090	việc về ầm thực.
+0.351	0.416	0.349	Nữ mệnh không ưa Cự Môn, tọa cung mệnh khó tránh nhiều
+0.315	0.396	0.385	thị phí; nếu gặp Văn Xương hoặc Văn Khúc đông cung, bất kể tứ hóa
+0.315	0.374	0.303	của nó thế nào, ắt chủ vẽ tỉnh cảm không chuyên nhất.
+0.354	0.352	0.346	Cự Môn Hóa Kị chủ về điều tiếng thị phí; nhập cung điên
+0.315	0.330	0.387	trạch thì trong nhà không yên ổn; gặp thêm Thiên Hình hoặc Dương
+0.315	0.310	0.182	Nhận, e rằng có họa tai lao ngục.
+0.354	0.288	0.346	Cự Môn Hóa Kị nhập cung tật ách, cung phụ mẫu, là ý tượng:
+0.315	0.264	0.385	thích nhiêu chuyện, nữ mệnh là người dùng miệng lưỡi để kiếm tiên.
+0.354	0.242	0.346	Cự Môn Hóa Kị nhập cung mệnh, cuộc đời dễ chuốc lấy thị
+0.315	0.221	0.264	phi, thường gip phải cảnh ngộ không thuận lợi.
+0.354	0.199	0.346	Cự Môn Hóa Kị nhập cung tải bạch, là ý tượng; thị phí tranh
+0.315	0.177	0.385	chấp về tiên bạc; nhập cung quan lộc, là ý tượng; thị phí trong sự
+0.315	0.155	0.385	nghiệp, trong công việc. Cự Môn Hóa Quyên nhập cung tải bạch.
+0.313	0.113	0.079	THIÊN CO LE ẬN
+0.674	0.106	0.021	545

@@ -1,0 +1,34 @@
+0.308	0.919	0.387	Loc khong phai la hai nguii, hojc muu toan tinh ke xiu xa, ma la co
+0.308	0.899	0.387	so truing ve kE chuyen, dien giang. bifu dien tuyen truytn. Thifn
+0.308	0.877	0.387	Luong H6a Quyen se lam ting thim d6 nghitm khis, nghiem tic va
+0.308	0.855	0.387	cain thin aia Thien Luong, vi: Hda QuyEn li hoa, trong tinh hudng
+0.308	0.833	0.387	hoa sinh tho se lam ting them d6 tich apc vh lic tao the cia Thien
+0.305	0.811	0.390	Luong, cing se lam ting nhanh t6e dp hoa gili tai ach va ning luc
+0.308	0.790	0.387	phin tich, phan dodin thi phi Trong khi Thitn Luong H6a Lfk la so
+0.308	0.771	0.387	inuong vE kE chuyin, viel tifu thuytt v hitp hafe Viet kich bin, thi
+0.305	0.749	0.387	Thien Luomng Hoa Quyin giing nha quan kifm sst khbi 85 nghi
+0.308	0.726	0.385	pham, hokc gidng nhu thim phin phin hinh phat d6i voi ni pham，
+0.310	0.705	0.382	iofc nhur bic si ngoei khoa dang phlu thujt. H6a Khoa lh mde khi，
+0.308	0.684	0.385	*mdc se khsc th6 , img nghifm vE mjt thuc chat la, vi H6a Khoa la
+0.305	0.662	0.387	dong thai “moc'， khdng phii doi tuong m' cu the, lly gbe df cia
+0.305	0.641	0.387	Thien Luong dE nol khi mde cia H6s Khoa se vi khi thS cia Thien
+0.305	0.554	0.092	Khoa thu menh
+0.349	0.530	0.344	Thien Luong o cung tai bach, vE nghe nghitp la co xu hudng
+0.305	0.510	0.385	tri nan giti ach, phgm vi co thf dinh vi lh luft sur, kifm sft quan，
+0.305	0.488	0.385	thiim phdn, canh sat, niin vien tu phip, bdc st y th, holc thay gilo，
+0.305	0.466	0.385	giso sur, v.v.. holc lh gikm d5e, nhin vitn kifim todn hay gifm sft，
+0.305	0.444	0.031	V.V..|
+0.346	0.423	0.344	Cung quan Iic la nol chi vE khi tet, tu tuing tinh cam, cho
+0.305	0.402	0.385	nen Thien Luong o cung quan lic lh ngubi hinh sur c6 phuong phap
+0.305	0.379	0.387	ro ring. Cing vi co him y trir ngn gili ach, cho nin gin voi khuynh
+0.305	0.357	0.385	huring thi phi dinh ding deh quan phir, vi vay on dinh, ganh vse
+0.305	0.335	0.385	ving ving, nghiem tic, thanh cao, va cin thin ih khi do cia Thien
+0.305	0.311	0.385	Luong o cung quan Ic. Lic phit sinh tinh trang roi ban chat thien
+0.308	0.290	0.382	phi cing xa, thi cang din gin thi phi. co khs ning giy ra "quan phir
+0.344	0.247	0.346	D6 cao via di tham siu cia minh tao se quyet dinh thai d0
+0.305	0.226	0.385	cin ho. Nhing dieu niy ting chia o cung quan ipc, d6 cing ia noi
+0.308	0.204	0.382	phit nguyen quan difm hgch tam cia mit ngubi ve gis tri. Trong
+0.308	0.180	0.382	minh ban Ti Vi Dau S5, cung quan lfx dupe don gidn hoa thinh
+0.305	0.160	0.385	cung sur nghitp. nhumg huyin nghis cia cung quan Ifc la cung vi
+0.305	0.109	0.023	452
+0.492	0.116	0.197	TRENG CKAL TE WI DAU SO-TU HOA PLI

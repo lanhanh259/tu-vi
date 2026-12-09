@@ -1,0 +1,35 @@
+0.216	0.918	0.457	6.3. PHUONG PHAP PHAN TICH CUNG TU HOA
+0.271	0.873	0.517	Lic （A） cung no bfc co Hba Loc Inam sinh］ lai thay tu Hoa
+0.216	0.852	0.572	Ki vi （B） cung no boc c Hoa Ki ［nam sinb］ lai thay tur Hoa L6c, se
+0.216	0.828	0.572	xay ra hien tuong gibng nhau khong? Lic Hoa Lac ［nim sinh） gip tu
+0.216	0.808	0.572	Hoa Ki, ve quan niem, la co Hba Loc ［nam sinh］ o trude, con tu Hda
+0.216	0.785	0.572	Ki la o sau; hodc co y tugng Hoa Loc ［nam sinhl o ben ngoai, con tu
+0.216	0.763	0.572	Hoa Ki thi o trong. Trong cac tift muc lien quan den "cung tu hoa".
+0.216	0.743	0.572	ching toi di nhieu Ian de cap truing hop tyr hoa se ban den dai
+0.216	0.722	0.576	cung vi trong truong hop nio thi "ban ma khong bay den". Nhumg
+0.216	0.698	0.572	bat Jufn Ia bin diin hay khong bin din doi cung, chi cin co tu hoa
+0.216	0.675	0.375	thi nhat dinh se co tinh hu6ng nio do xiy ra.
+0.275	0.655	0.513	Cho nen lic （A） cung no boc co Hba LAc Inam sinh］ lei tr
+0.219	0.632	0.565	H6a Ki. se co "hifn tugng cia "Hoa Loe ［nim sinh）， vi clng se co）
+0.219	0.610	0.565	hien tuong cia “tw H6a Ki"， con them hifn tuong cia quan he gidra
+0.216	0.587	0.572	Hoa Loe va Hoa Ki. Con lic （B） Hoa Ki ［nam sinh］ lai tu Hoa Loc, se
+0.216	0.565	0.572	co hifn tugng cia Hoa Ki ［ndm sinh） va hien tuong cia tur Hoa LAc，
+0.216	0.545	0.428	vi hien tuong cia quan he gitra Hoa Ki va Hoa LAc.
+0.275	0.520	0.513	Cho nen nou nghien ciru ti mi hai truong hop （A）， （B） se phat
+0.216	0.498	0.572	gidc hifn turong xdy ra hoin toin khic nhau; ngay ch truing hop
+0.216	0.477	0.572	Hoa Loc ［ndm sinh lat tw Hoa Ki va Hoa Ki Inim sinh］ loi tu Hoa
+0.216	0.455	0.572	Loc cang co hien tuong khdc nhau. Noi ve truing hop cung no boc
+0.216	0.433	0.572	co Hoa LAc Indm sinh］ Loi tu H6a Ki la hien tuong Hoa Loc chuyen
+0.216	0.412	0.572	sang Hoa Ki la doi xir tot voil ban be, nhumg nguoi nhin LSnh an hue
+0.216	0.390	0.572	lai ly "lay odn bdo dirc". gay bat loi cho menh tao; H6a Loc ［nim
+0.216	0.370	0.572	sinh］ oe bi tur Hba Ki xam thuc mit （kim sinh thiy）， con tur Hoa Kithi
+0.219	0.347	0.569	se dsy ra doi cung, khithn cho cung huynh de “bi thuong”.Con cung
+0.216	0.325	0.572	no boe co H6a Ki ［nam sinh］ Lai ty H6a Loc, la y tugng:menh tgo cho
+0.216	0.302	0.572	ring khong can nghi nhfeu ve minh, nhung ban be lai khd quan tam
+0.216	0.280	0.572	menh tpo, co dfeu, cach bieu dat cua ho khong dugc thoa dang, cho
+0.212	0.258	0.576	nen gita hai ben co sur ngin chch, hon nia t6 chat va dia vi xi hoi
+0.216	0.235	0.572	cia ban be khong dugc cao, cho nen doi vGi menh tao it thay co tro
+0.216	0.215	0.572	Iuc... ma "tu HGa Loc" Ia sir dung Juc khong thich dang, co y dinh
+0.216	0.193	0.569	phi Ien Hoa Ki ［nam sinh）. （Xin nhac lgi, lic cung no bie c6 Hoa Ki
+0.216	0.172	0.565	Inim sinh］ vSn se ban ra doi cung, tic cung huynh de se bi thuong.）
+0.491	0.125	0.297	TRUNG CHAU TU VI DAUSO -TETHOA PHAI

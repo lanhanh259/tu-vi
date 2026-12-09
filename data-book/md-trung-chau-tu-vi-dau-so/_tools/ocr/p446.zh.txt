@@ -1,0 +1,35 @@
+0.133	0.938	0.717	van nha, ma con lam manh them Iuc tau so dan hac,cho nen cach
+0.133	0.915	0.682	nay goi la "Van Luong chan ki"， "chain kir la chain hung ki cuong.
+0.211	0.892	0.641	Co nhan trong quy hom trong phi, cho nen cach nay co the
+0.133	0.870	0.717	thanh lap. Nhumg neu a ngay nay thinguoi co cach cuc nay thu
+0.136	0.849	0.717	menh chua chac thanh cach cuc tot, vi hay vach toi ngudi khac, de
+0.133	0.827	0.158	chuoc oan thi.
+0.209	0.784	0.265	- Phu cung van tinh cach
+0.211	0.763	0.639	"Phu cing van tinh cach" hirc la Van Xuong thu menh, co Ta
+0.136	0.740	0.717	Phu hoi chieu （Xem hinh 106）， chang han nhu Van Xuong d cung
+0.136	0.718	0.372	Dan, Ta Phu d cung Ngo. Ca ca noi：
+0.214	0.698	0.175	辅星拱命最堪言，
+0.214	0.676	0.177	敏捷才华众莫先，
+0.214	0.654	0.177	轻则帅臣兼五马，
+0.216	0.633	0.172	重须入相振威权。
+0.211	0.610	0.109	Phien am：
+0.214	0.587	0.341	Phu tinh cing menh toi kham ngon，
+0.214	0.565	0.312	Min titp tai hon ching mac tien，
+0.213	0.543	0.317	Khinh tiic soni than kiem ngi ma，
+0.214	0.519	0.351	Trong tu nhip tucong chan uy quyen.
+0.214	0.496	0.123	Dich nghia：
+0.211	0.476	0.347	Sao Phu chieu menh tot khbi che，
+0.216	0.453	0.320	Man tiep tai hoa khong ai bang
+0.216	0.431	0.322	Nhe thi soai than kiem ngi ma，
+0.214	0.408	0.372	Nang thi lam turong chan quyen uy.
+0.214	0.364	0.634	Can cir de thanh lap cach cuc nay la co guyet "Van Xuong. Ta
+0.136	0.341	0.715	Phu, chirc vi den Tam Dai". Cau co quyet nay thay 6 ban chep tay
+0.135	0.319	0.713	doi Nguyen. Lic Vurong Dinh Chi muon doc ban van nay, da doi
+0.136	0.297	0.713	chieu voi ban khac dai Minh thi phat giac ban chep tay doi Nguyin
+0.135	0.276	0.713	co mot hang chir chi thich nh6： "At Phu Tuong la chinh difu, khong
+0.135	0.251	0.313	gap cac sao sat, ki moi ding."
+0.214	0.232	0.634	Ban in doi Minh tiet lo cau nay, chi la phan dau cia bai ca
+0.135	0.208	0.713	quyet. Day cing chinh la noi, nguoi doi Nguyen khi dinh ra cach cuc
+0.135	0.186	0.711	nay, khong chi don thuan lay hai sao phu ta la Ta Phu va Van Xurong
+0.135	0.164	0.713	lam can cir, ma con ding thdi chi y den chinh dieu thi cung menh.
+0.136	0.112	0.230	KHAM THIEN GIAMBI CAP

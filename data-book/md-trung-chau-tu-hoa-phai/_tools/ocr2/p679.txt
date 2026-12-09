@@ -1,0 +1,33 @@
+0.349	0.916	0.226	Thiên Đóng và Thiên Lương thủ mệnh:
+0.346	0.896	0.349	Trong Từ Vi Đầu Số, Thiên Đông là phúc tinh, tính khí hơi trẻ
+0.305	0.875	0.390	con; còn Thiên Lương là "ấm tinh". Nếu đàn ông có Thiên Đồng ở
+0.308	0.854	0.387	cung mệnh, về co bản, khá giàu cảm xúc, cần phải được người ta yêu
+0.308	0.832	0.387	thương chăm sóc, tìm một phụ nữ giới giang lớn tuổi hơn minh làm
+0.305	0.808	0.392	người bạn đời là rất thích hợp! Còn người cung phu thẻ có Thiên
+0.305	0.790	0.392	Lương, bất kế là nam mệnh hay nữ mệnh đêu rất dễ sinh đỏi với
+0.305	0.766	0.392	người lớn tuổi hơn mình nhiêu; họ thường đính giá cao người khác
+0.305	0.744	0.392	giới có khi chất vũng vàng, giả dận. Nữ mệnh có Thiên Lương tọa
+0.305	0.724	0.392	thủ cung mệnh phần nhiều đêu là người có cá tính và nguyên tắc; họ
+0.305	0.700	0.390	là người phụ nữ mạnh mẽ, hơi có tâm li của "chị hai", rất biết chăm
+0.305	0.678	0.318	sóc người, rất có khả năng lấy chống nhỏ tuổi hơn mình.
+0.349	0.636	0.151	Đản ông Từ Vi thủ mệnh:
+0.346	0.614	0.349	Mẫu người này có tính rất phách 1ối, thích ra oai, thích được
+0.305	0.594	0.390	người ta chiều chuộng, cũng có khả năng ly vợ lớn tuổi hơn mình,
+0.308	0.571	0.390	vì những phụ nữ lớn tuồi có thế vỏ về chiêu chuộng họ, chỉ cân
+0.305	0.549	0.392	người phụ nữ này diện mạo khá tốt, nhìn không thấy già, thì họ có
+0.305	0.525	0.082	thế tiếp nhận.
+0.349	0.483	0.167	Đàn ông Thái Ảm thủ mệnh:
+0.349	0.461	0.346	Đàn ông Thái Ảm thủ mệnh có tính cách khá dịu dàng, biết
+0.305	0.438	0.390	quan tâm chăm sóc người khác; họ khó cự tuyệt phụ nữ chủ động tỏ
+0.305	0.416	0.336	tinh, nên cũng có nhiêu khả năng lấy vọ lớn tuổi hơn minh!
+0.346	0.372	0.192	Phụ nữ Sát Phá Tham thủ mệnh:
+0.346	0.350	0.349	Mẫu phụ nữ này phần nhiêu đêu rất mạnh mè, giỏi giang.
+0.305	0.327	0.390	dũng cảm đột phá truyên thống. không sọ cải nhìn của thế tục, thậm
+0.305	0.305	0.392	chí trong các cuộc tranh luận họ có thể chiếm thượng phong, nên rất
+0.305	0.283	0.238	có khả năng lấy chống nhỏ tuổi hơn mình.
+0.346	0.242	0.197	Phụ nữ có Thái Dương thủ mệnh:
+0.346	0.217	0.349	Đây: là mẫu người hiểu thuận, chăm lo cho gia đình, giỏi
+0.305	0.195	0.392	giang. Vì Thái Dượng là "phu tinh" của phụ nữ, nên phụ nữ có Thái
+0.305	0.173	0.390	Dương thủ mệnh thường thường đều là người cột trụ trong nhà. Tuy
+0.305	0.153	0.390	duyên với người khác giới khá tốt, nhưng vẽ tình cảm thì chưa chấc
+0.669	0.103	0.021	679

@@ -1,0 +1,80 @@
+0.287	0.938	0.326	Xuing wi hin ca chung nhat ty.
+0.287	0.916	0.326	Phong hre daing tan to tin trang.
+0.287	0.894	0.123	Dich nghia：
+0.287	0.873	0.431	Nguyet Luong lac ham nhieu t6n thuong，
+0.285	0.850	0.353	Tat se phieu bong tai tha phuong，
+0.287	0.828	0.333	Ca nhac hat mia su6t ngay say，
+0.287	0.806	0.366	Phong luu pha tan sach dien trang.
+0.240	0.766	0.047	ENDI
+0.367	0.766	0.099	TI TAT ACH
+0.522	0.765	0.131	NGO TAI BACH
+0.708	0.765	0.101	MUITUNG
+0.877	0.764	0.045	THAN
+0.238	0.753	0.088	In Dong midu
+0.396	0.753	0.109	Thito Phi vurmg
+0.575	0.753	0.111	Tui Duong binh
+0.751	0.753	0.111	Tham Lang bimh
+0.394	0.740	0.103	Yo Khuic mumg
+0.575	0.741	0.092	ThuiAm binh
+0.240	0.698	0.055	OHI
+0.345	0.697	0.039	THIN
+0.396	0.695	0.066	Vidu1：
+0.752	0.698	0.076	PHU THE
+0.877	0.695	0.043	DAU
+0.244	0.685	0.080	Qain vog
+0.396	0.680	0.279	Thien Luong thi menh tai cung Hoi
+0.396	0.665	0.247	La danh si phong Iunu lang dang
+0.240	0.629	0.064	NGHIEP
+0.343	0.629	0.043	MAO
+0.749	0.629	0.089	HUYNH DE
+0.875	0.629	0.049	TUAT
+0.752	0.617	0.080	Tir Vinhan
+0.751	0.604	0.123	Thitn Turng mhin
+0.240	0.560	0.078	NTRACH，
+0.343	0.562	0.138	DAN PHOC DUC
+0.524	0.562	0.041	si
+0.573	0.562	0.078	PHU MAU
+0.723	0.560	0.082	TIMENH
+0.885	0.560	0.037	Hd！
+0.238	0.549	0.091	•Trinh midu
+0.575	0.548	0.101	Thli sar neong
+0.751	0.549	0.120	Thitn Luoog ham
+0.530	0.486	0.076	H.144
+0.238	0.445	0.078	IN TRACH
+0.392	0.445	0.093	SUNGHIEP
+0.519	0.446	0.138	NGOCIAO HOU
+0.708	0.447	0.117	MUT THIEND！
+0.873	0.447	0.047	THAN
+0.236	0.432	0.099	ba Tiing binh
+0.396	0.432	0.119	Thite Lurong mnidu
+0.575	0.434	0.109	Liem Trinh midu
+0.396	0.423	0.056	Loe Tbn
+0.575	0.422	0.101	Thlt sut vumg
+0.234	0.376	0.066	ICDuc
+0.341	0.375	0.123	THINyVidu2：
+0.749	0.378	0.074	TATACH
+0.879	0.379	0.043	DAU
+0.238	0.365	0.066	M&n bimh
+0.394	0.360	0.351	Thai Am thi menh tpi cung Dan hay cung
+0.392	0.344	0.152	Than duoc hoa cat
+0.392	0.329	0.358	La lang tir da tinh, tinh than kh6 iranh bdi
+0.236	0.307	0.054	JMAU
+0.343	0.309	0.043	MAO
+0.386	0.313	0.103	Trbi,kh6 xir
+0.755	0.310	0.066	TAI BACH
+0.238	0.296	0.062	Vi womg
+0.240	0.283	0.084	m Lang binh
+0.238	0.222	0.029	NH
+0.355	0.223	0.115	DANHUYNH DI
+0.521	0.225	0.126	SirU PHUTHE
+0.719	0.225	0.084	TI TUNG
+0.881	0.227	0.033	HOI
+0.244	0.209	0.117	a Cer nrog （Khoa）
+0.404	0.214	0.082	bien Phimie
+0.571	0.212	0.109	Tal Duong hdm
+0.747	0.214	0.095	Va ichde binh
+0.242	0.200	0.099	i人m nhan （Loc）
+0.747	0.202	0.099	Pad QolnAik
+0.524	0.149	0.080	H.145
+0.232	0.113	0.209	AM THIEN GLAM BI CAP
+0.873	0.112	0.039	4

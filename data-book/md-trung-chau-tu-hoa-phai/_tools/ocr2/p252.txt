@@ -1,0 +1,32 @@
+0.349	0.918	0.346	- Nhiệt tình trong cách đổi nhân xử thể, làm tăng quan hệ
+0.308	0.896	0.310	giao tế, đuyên với người chung quanh trở nên tốt hơn.
+0.346	0.879	0.110	- Ý niệm kiếm tiên.
+0.349	0.833	0.297	(2) Cung thiên di phí Hóa Quyên nhập cung tài bạch:
+0.346	0.811	0.349	- Làm tăng thêm độ tích cực làm việc và lấy thái độ nghiêm
+0.305	0.788	0.336	túc để chịu trách nhiệm, và xác định rõ hướng nghề nghiệp.
+0.346	0.768	0.159	- Tăng thêm lực hành động.
+0.346	0.747	0.200	- Rất chú ý biếu hiện lời nói cử chỉ.
+0.346	0.724	0.126	- Lời nói sắc bén hơn.
+0.349	0.680	0.290	(3) Cung thiên đi phí Hóa Khoa nhập cung tài bạch:
+0.346	0.658	0.349	- Thái độ làm việc hợp lí hon, sẽ y theo chế độ pháp quy mà
+0.305	0.640	0.267	làm, hành sự cán thận cho nên ít phạm sai lim.
+0.344	0.616	0.336	- Sẽ an phận với nghề nghiệp sản có, hoặc quay về nghề cũ.
+0.349	0.572	0.274	(4) Cung thiên di phí Hóa Kị nhập cung tài bạch:
+0.349	0.552	0.346	- Không có cảm giác an toàn về tiên bạc, làm nảy sinh ý niệm
+0.308	0.532	0.131	kiếm tiên rất mạnh mẽ.
+0.346	0.508	0.349	- Có khả năng đinh vào chuyện thị phi, hoặc nháy vào môi
+0.308	0.488	0.269	trường làm việc đây thị phí rắc rõi đã kiếm tiên.
+0.346	0.465	0.349	- Cách đôi nhân xử thể biến thành khá thực dụng, thiên nặng
+0.308	0.443	0.069	chủ ý lợi ki.
+0.349	0.399	0.346	Cung thiên đi và cung mệnh là trục chính trong mệnh bàn, là
+0.308	0.379	0.387	nhân tố thúc đấy mệnh tạo "dịch động", là cảm giác phán đoán của
+0.308	0.357	0.387	mệnh tạo đõi với tiên đỗ, cũng là hi vọng và khát vọng về tương lai
+0.308	0.335	0.087	của mệnh tạo.|
+0.349	0.313	0.346	Đương nhiên, cung thiên di cũng như các cung chức khác, nó
+0.308	0.291	0.387	cũng có công năng phái sinh. Lúc cung thiên di có các hung sát như
+0.308	0.269	0.387	Kinh Dương. Đã La, Hòa Tình, Linh Tinh, không chủ về vận xuất
+0.308	0.249	0.262	ngoại xấu, mà có các hàm nghĩa khác như sau:
+0.349	0.227	0.346	- Nhân tố "dịch động" bị phá hoại, ảnh hưởng đến phẩm chất
+0.308	0.204	0.387	bình thường của lực dẫn động (hung sát tinh sẽ phá hoại tính hoàn
+0.308	0.184	0.126	chinh của chính tinh).
+0.497	0.120	0.200	TRING CHÂN TỪ VI ĐẦU SỐ - TÚ HÒA PHÁI

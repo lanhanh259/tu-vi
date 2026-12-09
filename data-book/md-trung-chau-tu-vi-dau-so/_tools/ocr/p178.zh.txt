@@ -1,0 +1,37 @@
+0.131	0.937	0.517	la sac thai dic biet chi vE "'quy" cia Thai Duong.
+0.211	0.913	0.643	Thai Duong Hoa Loc, Hoa QuyEn, hay Hoa Khoa d cung Mui
+0.133	0.892	0.721	se khien cho Thai Duong von da dac dia cang them sang, cho nen
+0.133	0.868	0.723	tinh tinh kha thien ve huong tich cuc, nhung lai mat di ve yen tinh，
+0.133	0.847	0.721	lanh leo cua Thai Am. Ding thoi dac tinh chu ve quy ma khong chu
+0.133	0.823	0.721	vE phu cua Thai Duong cung se phat huy triet de, chu va ngudi co
+0.136	0.802	0.719	dia vi ma tien cia thi chua chac dai dao. Neu co Van Xuong. Van
+0.136	0.778	0.719	Khic o hai cung Mao hoic Hoi den hoi hop, thi Thai Duong cia
+0.133	0.757	0.257	cung Mui cang xuat sac.
+0.211	0.734	0.643	Thai Am Hoa Loc, Hoa QuyEn, hoac Hoa Khoa 0 hai cung
+0.133	0.711	0.721	Siru hoac Mii se khong bing Thai Duong duoc hba dieu. Thai Am
+0.136	0.689	0.719	Hoa Loc thong thuong se bat loi ve tinh cam, ma con bi nhieu dieu
+0.136	0.668	0.723	tieng thi phi; Thai Am Hoa QuyEn thi dE cam thay luc bat tong tam，
+0.135	0.645	0.721	khong cach nao khai trien su nghifp: Thai Am Hba Khoa thi chi ve
+0.136	0.623	0.335	durgc hur danh ma thieu thuc te.
+0.214	0.600	0.643	Thai Am va Thai Duong d hai cung nay cing khong nan gip
+0.136	0.576	0.719	tir sat Hoa Tinh, Linh Tinh, Kinh Duong, Da La; nir menh ki nhat la
+0.136	0.554	0.721	c6 Hoa Tinh dong cung, tuy bung khong co y gi, nhung dE xir su
+0.135	0.530	0.161	bang tinh cam.
+0.213	0.508	0.643	Cung menh cia dai han hoic luru nien gap "Thai Duong, Thai
+0.138	0.486	0.719	Am"， nen de phong cach xir su thieu tinh toan, va lai khong nen doi
+0.136	0.461	0.179	hoi qua li turong.
+0.209	0.419	0.279	-'Thai Durong, Cur Mon"
+0.211	0.396	0.645	"Thai Duong, Cu Mon" ding d6 d hai cung Dan hoic Than.
+0.135	0.373	0.719	Cur Mon la am tinh,cain phai co hao quang cia Thai Duong chieu
+0.135	0.352	0.719	sang moi giai duoc md am cia no. O cung Dan, Thai Duong ia mat
+0.135	0.328	0.717	troi moc d phuong dong: cung Than, Thai Duong la mat troi lan
+0.135	0.306	0.664	gan ve tay, cho nen tinh he cia hai cung co tinh chat khac nhau.
+0.213	0.284	0.639	0 cung Dan, anh sang cia Thai Duong moi l6, nen tuy tien
+0.135	0.261	0.717	trinh cao xa, nhumg lai khd tranh phai trai qua mot phen ging
+0.135	0.238	0.717	gurongi nhat la bi anh hubng cia Cur Mon, Igi ich, dan du, va su
+0.135	0.215	0.701	nghiep deu co lien turong cham durgc cham phat, van canh kha yeu.
+0.213	0.194	0.639	O cung Than, anh sang cia Thai Duong da bit dau yeu, bi
+0.135	0.171	0.717	anh huong cia Cur Mon cang kh6 tranh hifn tuong "dugc mar" di
+0.135	0.149	0.715	lien voi nhau, nen doi ngubi tuy ciing co lic huy hoang, nhung can
+0.136	0.104	0.232	KHAM THIEN GIAM BI CAP
+0.805	0.103	0.037	10/

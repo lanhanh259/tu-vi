@@ -1,0 +1,36 @@
+0.216	0.920	0.572	một trong các cung "1", "5", "9", "10", là tượng mua bất động sản
+0.216	0.897	0.197	băng hình thức trả góp.
+0.275	0.875	0.509	- Cung điên trạch không được bị Hóa Kị đến xung nếu bị
+0.216	0.853	0.572	Hóa Kị đến xung. là có tượng mất sản nghiệp, bị Kị xung làm "kho
+0.216	0.830	0.141	tiên" trống rông.
+0.275	0.808	0.513	- Cung điền trạch phí Hóa Kị nhập cung mệnh, không được
+0.216	0.787	0.569	đi xa mưu sinh; phi Hóa Kị nhập cung thiên di thì đi xa sẽ tốt hơn.
+0.216	0.765	0.572	Hành hạn đến cung điên trạch phí Hóa Kị nhập cung thiên di là
+0.215	0.742	0.127	tượng dời nhà.
+0.275	0.718	0.513	- Cung điên trạch của lưu niên phí Hóa Kị xung cung quan
+0.216	0.698	0.572	lộc, phần nhiều là hiện tượng thất nghiệp; hoặc lúc lưu nguyệt trùng
+0.216	0.675	0.364	điệp cung quản lộc, là tượng sẽ rời chức vụ.
+0.275	0.635	0.472	10.2.2. Luận đoán tình hình biến động trong sự nghiệp
+0.275	0.590	0.513	Nguyên tắc luận đoán tình hình biến động trong công việc
+0.216	0.568	0.446	làm ăn như thất nghiệp, phá sản, sập tiệm... như sau:
+0.271	0.545	0.517	- Cung mệnh của đại vận phi Hóa Kị nhập cung quan lộc của
+0.216	0.525	0.439	nguyên cục, là ý tượng: không có biến động thay đổi.
+0.271	0.500	0.517	- Cung mệnh của đại vận phí Hóa Kị xung cung quan lộc của
+0.216	0.478	0.323	nguyên cục, là ý tượng: muốn thay đối.
+0.268	0.455	0.520	- Cung quan lộc của đại vận phi Hón Kị nhập cung mệnh của
+0.216	0.435	0.572	nguyên cục, nhất định sẽ có biến động, nhưng là biến động nhỏ; nếu
+0.216	0.413	0.572	Cung quan lộc của đại vận phí Hóa Kị nhập cung thiên di của
+0.212	0.390	0.576	nguyên cục và xung cung mệnh của nguyên cục là ý tượng: sẽ có
+0.216	0.370	0.126	biến động lớn.
+0.271	0.347	0.517	- Cung quan lộc của đại vận phí Hóa Kị nhập cung quan lộc
+0.216	0.323	0.390	của nguyên cục, là ý tượng: không thể thay đổi.
+0.271	0.302	0.517	- Cung quan lộc của đại vận phí Hóa Kị xung cung quan lộc
+0.216	0.282	0.375	của nguyên cục, là ý tượng: dễ bị thất nghiệp.
+0.271	0.258	0.517	- Cùng quan lộc của đại vận phi Hóa Kị nhập cung thiên di
+0.216	0.237	0.569	của nguyên cục hay cùng phu thể của nguyên cục; hoặc cung mệnh
+0.216	0.215	0.569	của đại vận phi Hóa Kị nhập cung miệnh của nguyên cục, là ý tượng:
+0.216	0.192	0.572	trong 10 năm này sự nghiệp không thuận lợi; hơn nữa, lúc cung quan
+0.216	0.170	0.569	lộc của lưu niên đến cung quan lộc của đại vận phi Hóa Kị, là ý
+0.216	0.148	0.361	tượng: năm đó sự nghiệp sẽ xảy ra sóng gió.
+0.216	0.098	0.033	774
+0.491	0.102	0.294	TRUNG CHÂU TỪ VI ĐÂU SỐ - TỪ HÓA PHÁI

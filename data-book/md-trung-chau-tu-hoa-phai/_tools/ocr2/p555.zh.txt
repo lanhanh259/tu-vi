@@ -1,0 +1,35 @@
+0.305	0.919	0.146	bien ban phat hanh chinh
+0.346	0.899	0.349	Van Khic Hia Ki khing duoc co bac, chu y viin de tranh
+0.305	0.875	0.133	chip, dieu tieng thi phi.
+0.346	0.835	0.179	5.1.17. Thien Khoi, Thitn Vift
+0.346	0.791	0.349	Thien Khoi thuie-duong hba, Thien Vift thufe am hoa, deu
+0.305	0.769	0.390	thube tinh he Nam Dlu, cai quin vE tai ning, nhumg tinh chit cia no）
+0.305	0.746	0.390	khic voi Vin Xuong, Vin Kihic la cai qudn vE khoa danh （khoa cir va
+0.305	0.726	0.390	danh tifng）. O nhin mfnh, Vin Xuong, Vin Khis, Thien Khoi, Thin
+0.305	0.704	0.390	Vift deu chu vE thong minh va loi vE ciu danl nhung thong minh
+0.305	0.682	0.390	cda Vin Xuong, Vin Khdc mang sic thai phong hunu nho nhl: con
+0.305	0.658	0.290	Thien Khoi, Thitn Vift thi chin chait, khdng hoa mt.
+0.346	0.636	0.349	Thien Khoi, Thien Viet deu thufe sao qug nhin, kha co duyin
+0.305	0.614	0.390	voi ngubi, nhung khdng phai "quy nhan" co the tro gidp, day la hifn
+0.305	0.593	0.390	tugng Thien Khoi, Thitn Viet tpa cung mfnh. Duyin voi nguoi nay
+0.305	0.571	0.390	c6 khuynh huing thc dung vE dinh cim, cho nkn thc dung quy nhan
+0.305	0.551	0.305	cua Thien Khol, Thien Viet kem hon Ta Phu, Hin Bat
+0.346	0.529	0.349	Thien Khoi, Thitn Viet lh thiin "hoa hop"， te la co duyin voi
+0.305	0.507	0.390	ngubi, thufe duyen voi ngubi khic gidi. Cho nin neiu Thien Khbi，
+0.305	0.483	0.390	Thien Viet toe cung phu the, thi tinh cam se thubc loai thin turong
+0.305	0.461	0.390	hoa, tirc co thierr huong nihu mot kifu nguong mo: nhu hoc sinh
+0.305	0.441	0.390	ngwong me thly gido, vin bi ngving mb truong boi （chi bac, co
+0.305	0.419	0.041	∞u.〕
+0.346	0.397	0.349	Thien Khoi co Hoa Tinh ding d6, lh quh duong cuong: iugn
+0.308	0.375	0.387	vE benh tht cing chi vE din da dbi nhu Nia thp. Thien Vift co Lini
+0.305	0.355	0.390	Tinh ding d6, la qud am nhu, co hfi de din nhung khong biet
+0.308	0.333	0.387	chuyin qua rSi moi biet thi hoi khbng kip: luin vE benh tat cing chi
+0.308	0.310	0.387	ve keo dai trien mien. Thien Khoi Thien Viet khong phat o curg
+0.308	0.291	0.385	menh moi c6 lot: o cung difn trach c6 Nic chi vE noi lim viec co the
+0.305	0.266	0.138	tao co hoi cho menh too
+0.346	0.247	0.349	O cung phu mau thi chi ve caip tren hokc co cau chi quan
+0.305	0.226	0.272	chi ding ning da hoie dEbot, titin cir menh tpo.
+0.346	0.202	0.349	O cung phic dirc la sao rat co loi ve nghien airu hoc thujt
+0.308	0.184	0.387	netu la cschi cuc -Duong Luong Xuong Lo" thi chi ve thi hoe co the
+0.308	0.160	0.041	thitho.
+0.669	0.109	0.021	555

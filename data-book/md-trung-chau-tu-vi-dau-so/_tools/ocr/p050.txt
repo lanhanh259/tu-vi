@@ -1,0 +1,40 @@
+0.142	0.938	0.715	thuận là Đinh Mão, Mậu Thìn, Ki Ti, Canh Ngọ, Tân Mùi, Nhâm
+0.142	0.916	0.565	Thân, Quý Dậu, Giáp Tuất, Ất Hợi, Bính Tí, Đinh Sừu.
+0.218	0.873	0.279	1.8.4. An thiên can 12 cung
+0.218	0.850	0.641	Do năm sinh khác nhau, 12 cung đều có thiên can của nó,
+0.141	0.827	0.502	phương pháp an là dùng "Ngũ hồ độn" đề định.
+0.218	0.804	0.639	Vi dụ người sinh giờ Ti, ngày 17, tháng 5, năm Quý Sửu. Lập
+0.142	0.781	0.715	mệnh ở cung Sửu, do năm đó thiên can là "Quý", nên tháng giêng
+0.140	0.757	0.717	năm đó là Giáp Dần. Như vậy cung Dân có can là Giáp, theo thứ tự
+0.140	0.736	0.717	chiều thuận đến cung mệnh là Ât Sửu. Trong "nạp âm ngũ hành"
+0.140	0.714	0.444	"Ất Sửu" là "Hải trung kim". (Xem hình 7)
+0.137	0.672	0.091	SỰ NGHIỆP
+0.257	0.674	0.314	DINH TI GIAO HỨU MẬU NGO THIẾN DI
+0.620	0.673	0.234	KỈ MÙI TẠT ÁCH CANH THÂN
+0.140	0.621	0.485	ĐIẾN TRẠCH BÌNH THÌN Giờ Ti. ngày 17, tháng 5, năm Quý Sứu
+0.678	0.622	0.078	TÀI BẠCH
+0.782	0.624	0.074	TẢN DẦU
+0.322	0.605	0.072	Âm nam
+0.140	0.560	0.086	PHÚC DỨC
+0.257	0.560	0.066	AT MÃO
+0.676	0.559	0.072	TƯ NỮ
+0.749	0.559	0.105	NHAM TUAT
+0.137	0.495	0.078	PHỤ MÀU
+0.242	0.496	0.129	GIAP DÂN MỆNH
+0.441	0.496	0.144	ẤT SỬU HUYNH ĐẸ
+0.620	0.495	0.129	GIẤP TỈ PHU THẺ
+0.789	0.494	0.066	QUY HƠI
+0.472	0.422	0.053	H.7
+0.216	0.377	0.269	1.8.5. Định cục ngũ hành
+0.216	0.353	0.641	Sau khi định xong 12 cung thiên can, 12 cung đều có đủ thiên
+0.140	0.334	0.719	can và địa chi. Lấy can chi của cung mệnh, dùng 60 Hoa Giáp nạp
+0.140	0.310	0.719	âm để định cục ngũ hành. Phân biệt như sau: thủy nhị cục, mộc tam
+0.138	0.286	0.456	cin cớn tớt cuc t nũ cục và hỏa lục cục.
+0.218	0.262	0.214	Khẩu quyết nạp âm:
+0.220	0.219	0.117	*THA#
+0.220	0.197	0.287	*2#*)
+0.220	0.174	0.097	**##x
+0.220	0.154	0.119	*****
+0.220	0.131	0.287	#**(3p**)
+0.136	0.086	0.033	54
+0.480	0.093	0.380	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHẢI

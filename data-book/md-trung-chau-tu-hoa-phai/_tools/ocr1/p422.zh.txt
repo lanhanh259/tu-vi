@@ -1,0 +1,29 @@
+0.279	0.917	0.506	Cong vifc hay su nghisp phi hop voi himg thi, c the vin
+0.219	0.893	0.160	dung dugc si hoc.
+0.275	0.872	0.509	Ve chong dieu thich hop di lam huong luong hoie theo nganh
+0.216	0.852	0.297	vin hoa giso duc, tro luc ln nhau.
+0.283	0.807	0.428	Cung quan J6c phi H6a Khoa nhip cung phu miu：
+0.279	0.783	0.509	Cong vifc hay su nghifp co the duoe cha me, tnubng bGi
+0.219	0.762	0.569	quan tam giup do, de bat, nang do: vifc hoc thuan loi, nhim chirc
+0.216	0.740	0.572	binh Gn: dai da sti deu lam cong vifc ve vin, trong co chlu Jon hoic co
+0.216	0.717	0.439	cilu cong, de thing Hitn, ti ning co cha de phit huy.
+0.271	0.695	0.517	Cha me la ngubi sing suot, co li le, gia giho, thda min vdi to
+0.216	0.673	0.071	nghifp.
+0.275	0.628	0.260	（4） Cung quan lec phi Hoa Ki：
+0.275	0.607	0.383	Cung quan J6c phi Hoa Kinhip cung menk：
+0.271	0.583	0.520	Khd bho tha, khong chu tith ba, tham vong khong Lon, khong
+0.216	0.563	0.108	c hoii bio.
+0.268	0.542	0.524	Cong vifc hay sur nghitp deu khong duoc thuln Igi, vit va
+0.216	0.453	0.532	co nghitp, khong do g muGin, thi nen Lam in nho se Sin dinh hon.
+0.271	0.430	0.517	Di co tien trong tay clng than ting thitu, rat kho muon tien
+0.212	0.408	0.097	menh tao.
+0.279	0.362	0.401	Cung quan Ioc phi Hoa Ki nhap cung huynh de
+0.279	0.343	0.506	Cong vifc hay sur nghiep deu khong thuan Joi, se xiy ra tinl
+0.212	0.320	0.138	trang dut doan.
+0.275	0.298	0.509	Sur nghiep 1o vin khd choing do, sinh ke gia dinh thu khong
+0.219	0.277	0.446	oing chi. cong vifc Lim gip mhitu phien phirc, ric rSi.
+0.271	0.253	0.357	Anh chi em khong tro luc, manh ai nay lo.
+0.271	0.232	0.520	De phom tieu rhain, phin nhieu d& bi ban be anh huing. phal
+0.212	0.210	0.245	iritn theo chieu hurbng xiu.
+0.271	0.165	0.398	Cung quan l6c phi H6a Ki nhap cung phu the：
+0.268	0.145	0.524	La Thiy Menh Ki su nghifp co bitn dong thay doi l6n, nin

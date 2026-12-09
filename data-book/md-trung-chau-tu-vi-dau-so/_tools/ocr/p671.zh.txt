@@ -1,0 +1,69 @@
+0.078	0.936	0.713	Nham Tuat. Vi Khic Hoa Ki d tfu han mor tuaim （hirc cung menh
+0.076	0.911	0.634	cua thien ban）. cho nen luan doan la durimg hd hap co kh6i u.
+0.078	0.873	0.078	TAI BACH
+0.211	0.872	0.037	An
+0.261	0.871	0.049	TUNC
+0.372	0.870	0.055	• NGO
+0.439	0.871	0.068	PHL THE
+0.552	0.871	0.053	P MUI
+0.616	0.873	0.082	HE'MH DE
+0.721	0.876	0.064	M THAN
+0.076	0.860	0.107	Ie Trbeh L
+0.439	0.858	0.117	Thefe Tatg whn
+0.616	0.861	0.119	Thute DdegAs
+0.078	0.848	0.105	Thee Ig 4
+0.259	0.847	0.053	New 84
+0.437	0.845	0.057	OuTe
+0.616	0.850	0.154	Tite Leoag hm （！ oc）
+0.259	0.835	0.047	Am Sea
+0.437	0.835	0.084	Thele Hmwrts
+0.616	0.837	0.047	Ta Paw
+0.616	0.826	0.062	ThdnMA
+0.616	0.814	0.057	Daa Katp
+0.074	0.802	0.064	Thde vo
+0.072	0.758	0.074	TATACH
+0.185	0.757	0.060	GTHI
+0.254	0.754	0.087	Duongno
+0.616	0.759	0.051	MENH
+0.733	0.762	0.053	K DA！
+0.255	0.741	0.101	Thd ngd cuc
+0.618	0.749	0.129	va khe wmxIKa
+0.618	0.736	0.088	Thi Sdr nhun
+0.255	0.725	0.154	Menh chi LAc Tbn
+0.255	0.709	0.172	ThAn chu Van Xuog
+0.066	0.644	0.074	THIEN DI
+0.181	0.642	0.057	O MAO
+0.614	0.643	0.080	PHV MAU
+0.715	0.644	0.070	C TUAT
+0.066	0.630	0.066	C.THAS
+0.616	0.631	0.105	TA Dureeg Ale
+0.066	0.617	0.152	Tla Pis Ash （Kbea）
+0.062	0.512	0.082	GHAO HCL
+0.179	0.511	0.055	N DAN
+0.246	0.511	0.092	WVNGHIgP
+0.357	0.510	0.076	0 sUU
+0.429	0.509	0.099	DAENV TRACH
+0.565	0.512	0.131	N Ti/ mco（ic
+0.731	0.512	0.049	T HO！
+0.066	0.500	0.064	DeKhdeg
+0.248	0.499	0.127	Temath 10wyle）
+0.433	0.499	0.092	Tit Ce mih
+0.614	0.498	0.053	Lac Tba
+0.246	0.485	0.109	P O-le araw
+0.427	0.485	0.068	LehTash
+0.612	0.486	0.055	Ca Tide
+0.429	0.472	0.076	Kkeh Duceg
+0.612	0.474	0.057	Thaba H：
+0.246	0.461	0.064	VisKh
+0.386	0.386	0.076	H.273
+0.123	0.341	0.671	Han hai tubi cia be BAi o cung tai bach, nim nay la nam Quy
+0.051	0.320	0.743	Hoi, Kinh Duromng va Da La cia luru nien & tam phuong hoi chitu tieu
+0.051	0.294	0.741	hanw trong cung Tham Lang lai hba lam aao Ki. con hbi hop voi cac
+0.047	0.273	0.749	tep ditu Thifn Hinh, Kiep Sal, Dai Hao, chu vE mdc benh co tinh chat
+0.047	0.250	0.749	hao ton. Trong thyc te, nam d6 be gdi tiep nhan xa tri, the chat
+0.045	0.225	0.269	durong nhien bi hao t6n.
+0.127	0.204	0.669	Han 3 tubi d cung tai ach, lunu nien la Gisp Ti, trong han Thai
+0.047	0.181	0.747	Am toa thi ma cd Thhi Durong Hba Ki vay chifu, con cd tir sAt tinh
+0.039	0.129	0.667	• Xsa zea pbu byx "Phuoog phdp tinb ufhu bgn cho Ire coo ' b cudi choong nty.
+0.039	0.089	0.043	$7
+0.400	0.096	0.394	TRLNG CHMAU TUT VI BAU SO -TAM HOR PMAI

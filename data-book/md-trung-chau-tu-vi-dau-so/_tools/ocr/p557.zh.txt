@@ -1,0 +1,34 @@
+0.135	0.934	0.724	dcung Than muon sao an cung, chi vE truoc co danh tieng sau mai
+0.133	0.912	0.726	co loi loc neu an menh cung Dan, thi trurdc co loi l6c sau moi co
+0.133	0.892	0.333	danh tieng： （Xem hinh 198, 199）
+0.203	0.848	0.160	-Nguyen van：
+0.209	0.825	0.355	巨门子午种权禄，石中隐玉福兴隆.
+0.205	0.799	0.654	Cu Mon Ti Ngo Khon Quyen L6c, thach trung an ngecphic humg long.
+0.201	0.779	0.146	-Dich nghia：
+0.205	0.753	0.654	Cu Mon & hai cung Ti hoic Nge. Hoa Khoa, Hoa QuyEn, Hoa
+0.131	0.730	0.674	Loc, la cach cuc "Thach trung in ngoc" huong phic humg thinh.
+0.201	0.709	0.117	-Chu giai：
+0.205	0.685	0.654	Xem cac muc lien quan den cach cuc "Thach trung ain ngoc"
+0.129	0.663	0.161	trong sach nay.
+0.201	0.617	0.158	- Nguyen vin：
+0.205	0.594	0.571	巨在亥宫日命已，贪禄驰名，巨在已宫日命亥，反为不佳，
+0.201	0.569	0.659	Cu tai Hoi cung Nhat menh Ti, tham l6c tri danh. Cu tai Ti cung
+0.129	0.547	0.320	Nhat menh Hai, phin vi bat giai.
+0.199	0.525	0.144	- Dich nghia：
+0.201	0.503	0.659	Cur Mon b cung Hoi, Thai Durong thi menh d cung Ti, tham
+0.129	0.479	0.731	huromg l6c va theo dudi danh vong. Cu Mon & cung Ti, Thai Duong
+0.129	0.456	0.374	thi menh d cung Hoi, la khong tot.
+0.199	0.432	0.119	- Chi giai：
+0.201	0.410	0.600	Thai Duong d cung Ti thi tot, d cung Hoi thi khong hay.
+0.199	0.361	0.160	- Nguyen van：
+0.205	0.340	0.179	巨日拱照亦为奇.
+0.201	0.316	0.302	Cu Nhat cing chiei difcwi ki.
+0.197	0.292	0.146	- Dich nghia：
+0.201	0.271	0.598	Cr M6n co Thai Duong vay chieu cing la cach dac bift.
+0.199	0.245	0.119	-Chi giai：
+0.199	0.227	0.657	Tuic la Cu Mon thi menh d cung Hoi, Thai Duong dcung ™.
+0.199	0.176	0.160	- Nguyen van：
+0.205	0.154	0.292	巨机居卵，乙辛己两至公卿.
+0.199	0.132	0.472	Cy Co cu Mio, At Tan Ki Binh chi cong khanh.
+0.471	0.092	0.390	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI
+0.125	0.081	0.039	s@

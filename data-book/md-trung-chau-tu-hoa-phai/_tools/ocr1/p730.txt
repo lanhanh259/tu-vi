@@ -1,0 +1,31 @@
+0.212	0.918	0.424	9.4. PHƯƠNG PHÁP LUẬN ĐOÁN LƯU NIÊN
+0.271	0.875	0.413	9.4.1. Mối tương quan giữa đại vận và lưu niên
+0.268	0.830	0.524	Lấy vị trí của cung tài bạch làm ví dụ, là vị trí từ cung mệnh
+0.212	0.807	0.576	đi nghịch chiêu kim đồng hồ đến cung thứ 5. Theo tuổi tác tăng lên,
+0.212	0.783	0.576	chắc chẵn số tuổi của bạn hiện giờ không thể dừng lại ở cung mệnh.
+0.208	0.765	0.543	có thể tuổi tác của bạn đã ở vào đại vận thứ hai, đại vận thứ ba...
+0.268	0.742	0.524	"Đại vận" là vận trình 10 năm, nếu mệnh tạo ở trong 10 năm
+0.212	0.720	0.580	của đại vận thứ hai thì có thể cung mệnh của đại vận đã trùng điệp
+0.208	0.698	0.584	với cung huynh đệ hay cung phụ mẫu của thiên bàn. Nếu là cung
+0.212	0.675	0.580	huynh đệ, thì cung tài bạch của đại vận phải lấy cung huynh đệ của
+0.212	0.653	0.580	thiên bàn làm "1", đi nghịch chiêu kim đồng hò đến cung tật ách của
+0.212	0.630	0.580	thiên bản là "5", vậy cung tật ách của thiên bàn tức là cung tài bạch
+0.212	0.608	0.580	của đại vận thứ hai. Nếu cung mệnh của đại vận thứ hai của mệnh
+0.212	0.587	0.580	tạo là cung phụ mẫu của thiên bàn, thì từ cung phụ mẫu của thiên
+0.212	0.565	0.576	bản đếm "1", cũng đi nghịch chiêu kim đồng hồ đến cung số "5",
+0.212	0.542	0.580	vậy cung tử nữ của thiên bàn là cung tài bạch của đại vận thứ hai.
+0.212	0.520	0.580	Nếu tuối tác của mệnh tạo đã vào đại vận thứ ba, thì cung tài bạch
+0.212	0.498	0.580	của đại vận này sẽ là cung phu thê hoặc cung thiên di trong mệnh
+0.212	0.477	0.584	bàn nguyên cục. Trên là giảng giải vè "định số" của hình thái cổ
+0.216	0.453	0.576	định, và theo thời gian lưu chuyến, những "định số" này sẽ dời sang
+0.216	0.432	0.576	cung khác. Bởi vì chi cần cung di động thì sẽ sinh ra "biến số", "biến)
+0.216	0.412	0.576	số" này chính là "vận", tinh hoa của mệnh lí, còn "định số" chính là
+0.212	0.388	0.074	"mệnh".
+0.268	0.335	0.524	Lúc ứng dụng Từ Vi Đấu Số để luận giải vận thế, then chốt
+0.216	0.312	0.576	quan trọng nhất là lúc luận đoán vận thể lưu niên, có hai chủ trương.
+0.212	0.292	0.580	Một là, dùng Thái Tuế lưu niên, tức là lấy tuế vận để luận đoán; hai
+0.212	0.268	0.309	là, dùng phương thức "lập tiêu hạn"
+0.271	0.248	0.520	Phương thức dùng tiểu hạn khá đặc biệt, và có khá nhiều chỗ
+0.212	0.225	0.580	mãu thuẫn. Phương thức vận dụng "tiếu hạn" là lãy địa chi của năm
+0.212	0.178	0.152	KHAM THIÊN BINGHI
+0.751	0.172	0.033	731

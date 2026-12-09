@@ -1,0 +1,35 @@
+0.275	0.920	0.468	（1） H6a Loc xung "ngi cung"， Hba Ki nhap "ngi cung"：
+0.275	0.897	0.513	Vi du: Dai van hifn tai cia ong A la d cung no boc cia thien
+0.216	0.875	0.572	bin）， can cung dai vin nay khithn H6a Loc ［dai vin］ nhip cung thien
+0.216	0.853	0.572	di （thien ban） vi H6a Ki ［dai vin］ nhap cung tai bach （thien ban）.
+0.216	0.830	0.572	Day la cat tuong neu lay thien ban cia menh tao lam ban vi. d6 tirc
+0.219	0.808	0.569	la noi, ban be cung cip "Hoa Loc" cho menh tgo, muon menh tao lay
+0.216	0.785	0.572	cung tai bach dai bieu cho sur "giao dich" de tep nhgn. Cac hifn
+0.216	0.765	0.372	turong c6 the xay ra trong hien thuc nhur sau：
+0.271	0.743	0.517	- Muon menh tao Jam viec cho ho va duoc tra tien thi lao hao
+0.216	0.717	0.067	Phong.
+0.271	0.695	0.517	• Di cong tic xa Lim thay cho ho, hoje laim dai bifu cho cong
+0.216	0.675	0.164	viec lam in cua ho.
+0.271	0.653	0.372	• Ban be mac no va tra lai tfen cho menh too.
+0.275	0.605	0.513	Cic imng nghitm tren phai hoi ai dfeu kien lan: H6e Lik phat xuil
+0.216	0.583	0.572	tie"tha cung" （ain thien bin） nhip cung thieri dl, cung ti bpch hofccung
+0.216	0.562	0.572	phic dic.cta thien bin; con Hda Ki nhip “ngi cung" cin thuitn bin，
+0.216	0.538	0.509	nhung Hoa LAkc vi Hoa Ki khong dure ding cung holc ddi xung
+0.279	0.493	0.461	（2） H6a Loc nhap "ngi cung"， Hoa Ki nhap "ngi cung"：
+0.279	0.472	0.506	Day la cht tuong. Lty Hoa Loc va Hoa Ki ［doi vanl phat xual
+0.216	0.448	0.572	tr cung no boc Jam vi dw. gia thit Hon Loc ［dai van］ nhap cung tai
+0.216	0.427	0.572	bach, Hoa Ki ［dei van］ nhip cung quan loc, Ih g tuong: ban be （hoac
+0.216	0.405	0.572	khach hing） La guy nhan, ho cung cip cho menh too co hoi kieim tien，
+0.216	0.383	0.572	mu6n menh too Liy cung quan Ioe dE tiep nhan tien bac. Tic th liy
+0.216	0.360	0.572	hinh thai su nghiep kinh doanh de tiep nhin loi ich nin tang do ban
+0.216	0.337	0.108	be cung cip.
+0.275	0.295	0.468	（3） H6a Loc nhap "ngi cung"， Hoa Ki xung "ngi cung"：
+0.271	0.272	0.517	Vi du nhu cung no boe （nguyin cuc） khien Hoa Loc （dai vin］
+0.216	0.252	0.572	nhap cung tai bach （nguyin cuc）， Hoa Ki ［dai van］ o cung tir nir
+0.216	0.227	0.572	（nguyen cuc） va xung cung dien trach （nguyen cuc）. Tuy H6a Loc
+0.212	0.205	0.576	nhip “nga cung"， nhug Hoa Ki 6 ™tha cung" at se quay lai xung
+0.216	0.185	0.572	"'ngi cung". va phi hoai tinh hoin chinh von co "ngi cung". cho nen
+0.216	0.162	0.572	du kitm dupe tfen cang phai tra gid mot cach tham thuong. Cichifn
+0.216	0.140	0.368	turong co the xay ra trong hien thucnhu sau：
+0.216	0.092	0.033	714
+0.491	0.095	0.297	TRUNG CHAU TU VI BAU SO-TU HOAPHAI

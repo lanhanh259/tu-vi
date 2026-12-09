@@ -1,0 +1,37 @@
+0.209	0.936	0.183	"Từ Vi, Thất Sát"
+0.386	0.935	0.466	người phối ngẫu có thuật giữ chồng, có lực
+0.133	0.913	0.257	khai sảng, giỏi nói năng.
+0.211	0.871	0.136	(2) Thiên Cơ
+0.211	0.847	0.641	Chủ về người phối ngẫu dễ thích ứng hoàn cảnh, tình cảm dễ
+0.133	0.824	0.719	thay đối. Không nên gặp Tả Phụ, Hữu Bật, Hoa Tinh, Linh Tinh; chủ
+0.136	0.802	0.717	về tình cảm thay đổi thường do tính tự do phóng khoáng, thích sao
+0.133	0.778	0.721	làm vậy mà ra; gặp cát tinh trong niên hạn tốt có thể hòa hợp lại;
+0.133	0.758	0.719	người phối ngẫu có nhiều tài, nam mệnh nên lấy vợ nhỏ tuổi hơn
+0.136	0.734	0.717	mình, cần phải chênh lệch từ ba tuổi trở lên, vợ tính tình khéo léo, co
+0.136	0.713	0.719	trí và biết chăm lo gia đinh, dễ bất hòa với thân gia; gặp các sao sát,
+0.136	0.690	0.717	kị thì càng đúng. Thường có hôn lễ một cách không chính thức, hoặc
+0.133	0.668	0.394	chủ về người phối ngầu thích đầu cơ.
+0.211	0.647	0.641	Thiên Cơ độc tọa ở cung Sửu thì chủ về người phối ngẫu dễ
+0.136	0.624	0.717	đi xa, lí biệt; ở cung Mùi thì chồng dễ bị dụ dỗ, trước hôn nhân dễ
+0.136	0.601	0.255	xảy ra sóng gió, trắc trở.
+0.209	0.579	0.645	"Thiên Cơ, Thái Âm", ắt phải có một thời kì sóng gió, trắc trở;
+0.136	0.555	0.717	gặp Tà Phụ, Hữu Bật, Hòa Tinh, Đà La, Văn Xương, Hóa Kị thì càng
+0.136	0.533	0.717	nặng. Gặp Hóa Lộc, Hóa Quyền và lục cát tinh thì văn nhã phong
+0.133	0.511	0.715	lưu, được vợ là người thông minh, nên lấy người nhỏ tuổi hơn mình.
+0.209	0.490	0.643	"Thiên Cơ, Cự Môn", trước hôn nhân dễ xảy ra sóng gió, trắc
+0.136	0.467	0.717	trở; cũng chủ về nửa cuộc đời phiêu bạt, hoặc sớm thành cô quả, nhẹ
+0.136	0.445	0.717	thì bằng mặt mà không bằng lòng, người phối ngẫu mê cờ bạc hoặc
+0.136	0.421	0.246	có tình nhân bên ngoài.
+0.209	0.400	0.643	"Thiên Cơ, Thiên Lương", trước hôn nhân từng li hôn, hoặc
+0.135	0.377	0.715	bị gia đình phản đối; sau kết hôn dễ có sóng gió, trắc trở, hoặc người
+0.131	0.354	0.632	phối ngẫu bị nạn tai tật bệnh, nhưng rốt cuộc có thể hóa giải.
+0.211	0.334	0.641	Thiên Cơ độc tọa ở hai cung Tị hoặc Hợi, chủ về tình cảm dễ
+0.136	0.311	0.717	thay đổi, yêu đương hay bị trở ngại. Nữ mệnh đoan trang gặp người
+0.136	0.287	0.205	không đàng hoàng.
+0.211	0.242	0.168	(3) Thái Dương
+0.211	0.222	0.637	Thái Dương gặp Kinh Dương, Đà La, lúc đầu nồng ấm về sau
+0.135	0.200	0.715	nguội lạnh, chủ về kết hôn không chính thức; nữ chủ về người phối
+0.135	0.178	0.713	ngẫu quý hiển. Thái Dương lạc hãm thì người phối ngẫu bình
+0.136	0.153	0.331	thường, nhưng cũng nhiệt tình.
+0.136	0.110	0.232	KHÂM THIÊN GIẢM BÍ CÁP
+0.799	0.109	0.039	261

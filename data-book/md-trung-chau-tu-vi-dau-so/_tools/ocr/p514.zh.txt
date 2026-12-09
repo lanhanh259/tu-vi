@@ -1,0 +1,34 @@
+0.209	0.937	0.154	•Nguyen van：
+0.216	0.916	0.275	日守夫要诸吉聚，因妾得贵.
+0.211	0.894	0.444	Nhat thi phu the chic cat tu,nhan the dic qugy.
+0.209	0.871	0.140	- Dich nghia：
+0.211	0.851	0.641	Thai Duong thi cung phu the cd cac sao cat ty tap, chi ve
+0.136	0.828	0.226	nho vg ma dugc quy.
+0.209	0.805	0.115	- Chu giai：
+0.214	0.784	0.593	Cain gip Van Xuong, Van Khic, va con phai mieu vuong.
+0.209	0.739	0.156	- Nguyen van：
+0.218	0.718	0.279	日守夫妻居陷地，加煞伤妻.
+0.214	0.696	0.462	Nhat thii phi the cu him dia, gia sat thuong the.
+0.209	0.673	0.144	- Dich nghia：
+0.214	0.652	0.639	Thai Duong thi cung phu the & ham dia, tham sat tinh thi ton
+0.138	0.629	0.119	thuong vo.
+0.211	0.607	0.113	-Chi giai：
+0.216	0.584	0.320	Kh6ng can co Hoa Ki da ding.
+0.209	0.540	0.158	-Nguyen vin：
+0.216	0.518	0.347	太阳旺宫财宅位，若无空煞主积财。
+0.214	0.496	0.626	Thai Duong wuong cung tai trach wi, nhupc w6 khong sat chii tich tai.
+0.209	0.472	0.142	- Dich nghia：
+0.214	0.451	0.639	Thai Duong mieu uong d cung tai bach hay difn trach, neu
+0.138	0.428	0.645	khong co sao khong va sao sat la chi vE tich liy dugc tien cia.
+0.209	0.406	0.119	- Chi giai：
+0.214	0.385	0.641	Toi ki Dia Khong, Dia Kiep; ke d6 la ki Hba Tinh, Linh Tinh.
+0.138	0.362	0.715	Cung difn trach ma gap Thai Durong mieiu vuong chi vE dugc phic
+0.136	0.339	0.246	am cia bacton truong.
+0.209	0.294	0.158	- Nguyen vin：
+0.216	0.272	0.302	太阳居迁移，难招祖业主离家。
+0.211	0.251	0.522	Thai Duong cur thien di, nan chieu ti'nghifp chi li gia.
+0.207	0.228	0.144	-Dich nghia：
+0.211	0.207	0.639	Thai Duong d cung thien di, khd duge dat dai nha cira cia
+0.133	0.185	0.439	ong ba cha me, chi vE chia li voi gia dinh.
+0.133	0.118	0.236	KHAM THIEN GLAM BI CAP
+0.799	0.114	0.047	sI7

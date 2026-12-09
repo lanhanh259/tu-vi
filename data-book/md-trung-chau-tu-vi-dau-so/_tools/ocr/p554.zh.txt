@@ -1,0 +1,64 @@
+0.211	0.937	0.591	Tham Lang Liem Trinh dong do, ram da lang dang ni da dam.
+0.207	0.915	0.140	-Dich nghia：
+0.209	0.894	0.639	Tham Lang va Liem Trinh d6ng do, nam menh phain nhieu
+0.138	0.871	0.441	phong dang nir menh phan nhieu da dam.
+0.209	0.849	0.113	-Chi giai：
+0.211	0.828	0.639	Gap sat tinh va sao dao hoa, con g4p Thien Ma ma khong co
+0.136	0.805	0.715	sao l6c; hoic gap Hoa Tinh ma khong co sao Ioc mdi ding. （Xem
+0.137	0.783	0.146	ninh 196,197）
+0.140	0.742	0.047	MENH
+0.318	0.743	0.074	PHV MAU
+0.450	0.742	0.045	NGO
+0.497	0.743	0.080	PHUC DUC
+0.634	0.744	0.146	MUT DIEN TRACH
+0.793	0.743	0.051	THAN
+0.138	0.731	0.107	Lilm Triah hdm
+0.320	0.731	0.099	Cy Mba vrpng
+0.499	0.730	0.119	Thlts Turdog mhon
+0.679	0.730	0.113	Thlen Dlng mms
+0.142	0.719	0.103	Tham Lang hdm
+0.680	0.719	0.109	Thifn Luomg hdm
+0.138	0.706	0.039	DA La
+0.138	0.695	0.064	Thitn Ma
+0.226	0.695	0.055	Ca Thin
+0.139	0.682	0.068	Vin Khic
+0.226	0.682	0.070	Thitn Ditu
+0.140	0.664	0.086	HUYNH DE
+0.269	0.664	0.043	THIN
+0.318	0.661	0.072	Vidu I：
+0.682	0.662	0.066	SV NEhif：
+0.807	0.664	0.043	DAU
+0.140	0.652	0.095	Thui Am nhan
+0.318	0.644	0.355	Sinh git Sin, ngaly S, thang 5, nam Dinh
+0.682	0.651	0.095	Va Khdc Vugms
+0.675	0.640	0.099	Tdi Sat Mhin
+0.676	0.627	0.074	Thitn Vita
+0.318	0.616	0.285	Cha ve nam lang ding, ni tham dam
+0.676	0.615	0.156	Vin Xuong Thifn Hu
+0.137	0.584	0.077	PHU THE
+0.267	0.584	0.045	MAO
+0.676	0.584	0.086	CIAO HGU
+0.138	0.571	0.105	Thita Phi binh
+0.136	0.504	0.057	TUNG
+0.269	0.504	0.130	DAN TAI BACH
+0.454	0.504	0.119	Si TATACH
+0.647	0.504	0.103	Ti THIEN DI
+0.813	0.504	0.035	Hai
+0.316	0.492	0.080	Ti vimitu
+0.497	0.491	0.099	Thitn Camitu
+0.675	0.493	0.070	Linh Tinh
+0.316	0.478	0.113	PaA Qulb nrmg
+0.676	0.479	0.076	Thien Khai
+0.318	0.455	0.076	Thien Hinh
+0.456	0.418	0.074	H. 196
+0.205	0.375	0.160	- Nguyen van：
+0.214	0.354	0.324	贪遇羊陀居孩子，名汐泛水桃花.
+0.209	0.333	0.581	Tham ngf Duong Bi cu Hpi Ti, danh ui Phitmn thiy aio hoa.
+0.207	0.310	0.143	- Dich nghia：
+0.207	0.286	0.643	Tham Lang Bip Kinh Duong, Da La d cung Hoi va Ti, goi la
+0.136	0.264	0.240	'Phieim thily dao hoa”.
+0.205	0.241	0.119	-Chi giai：
+0.201	0.221	0.649	Xem cac muc lien quan den cach cuc"Phifm thiy dao hoa"
+0.137	0.198	0.159	rong sach nay.
+0.137	0.118	0.229	KHAM THIEN GIAM BI CAP
+0.797	0.113	0.043	$57

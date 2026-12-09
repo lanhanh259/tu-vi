@@ -1,0 +1,32 @@
+0.310	0.918	0.385	tw, khitin menh tao bi "phs tar ning nE. Ngosi ra, rhing chuyin
+0.310	0.897	0.385	tinh ling man 7phong hos tuyit nguyit'，niu menh tpo xit li khong
+0.310	0.875	0.179	tot cing se lam taf tien bi thing
+0.349	0.833	0.213	Vin Xuong H6a Ki d cung huynh de
+0.349	0.811	0.346	Van Xuong va VEn Khic tuy co thufe tinh nga hanih khic
+0.308	0.791	0.387	nhau, nhumg y tupng cia ching Iyi tuong tu nhau, deu la sao dio
+0.308	0.769	0.385	hos vh sao vin nght, chi vE phong hnu hbo phong, Nhumg so voil
+0.308	0.749	0.385	Van Khic, thi Vin Xuong vimg ving hon, kbng trsi nsi phi phitm.
+0.308	0.727	0.387	Neu VSn Xuong o cung tii bach, vE cing vife cing co the Lam nghe
+0.308	0.705	0.387	Iien quan dein mdy tinh, v.v... Nhung nfiu Van Xuong Ho Ki o
+0.308	0.684	0.385	cung huynh de.， thi phai cin thin dE phong co sai sot ve vin thu, hop
+0.308	0.663	0.385	ding: mot khi khong cin thin se Lam tGn that tlfn bac. Ngoli ra, cin
+0.308	0.643	0.377	phai cha g viin dE tien bec voil "mbe niro kis"， co the se bi mat uit ck.
+0.349	0.599	0.295	Cung huynh df bi Hoa Ki o cung n6 boe xung kich：
+0.349	0.577	0.344	Cung no bde la di cung cia cung huynh de, cing Ih cung vi
+0.308	0.556	0.387	chi vE ban be; ldc cung nd bfc c6 H6a Ki “kho tifn" se bi anh huing
+0.308	0.530	0.385	khong tz. Do do, ngvol co kat chiu niy khong nen tiy tien hop thc
+0.308	0.510	0.387	voi bon be, vife dsu tur vdin cing phii c5 het sirc ding dinh dihn bon
+0.308	0.488	0.246	be, de tranh sau nay mit tifn den ba cho ho.
+0.349	0.444	0.305	2.2.5. Xem tro nggi trong tinh yeu tir cung huyah de
+0.349	0.401	0.344	Tim ra duoc nhan to gay tro ngai trong tinih yeu thi ban se
+0.310	0.384	0.382	hanh phic hon. "Mit nin kia" cia ban yiu theo kifu "bst ch hai
+0.308	0.360	0.387	tay"？ Thitu giao luru, thuing chi va nhau? Bi Eic truing b6i trong
+0.308	0.340	0.385	nha ngiin cin? Cir cii vi nhau hobi lim ban chan nan, met moi? Vi
+0.308	0.315	0.387	tinh cim bic dong mh yiu rhou, sou d6 tinh cam.ngusi lanh? Trong
+0.308	0.295	0.385	12 cung, vi ti cung huynth de o gita oung minh va cung phu the.
+0.305	0.273	0.390	Luc lujn doin vE tinh cim o6 the xem no lh cfu nbi gioo luu gitta vo
+0.308	0.251	0.385	chong. NEu trong cung huynih de co cbe sao hung sat, lic hai ngudi
+0.308	0.231	0.379	giao lunu vGi nhau, trong nhay mbt tinh the co the se thay dai rat Jon.
+0.349	0.185	0.241	Cung huynh de co Vin Xuong Vin Khic
+0.349	0.165	0.346	La bieu thi the gioi cia hai ngubi giso Junu hoa hop; nhit la
+0.308	0.123	0.074	THIEN COLFAS

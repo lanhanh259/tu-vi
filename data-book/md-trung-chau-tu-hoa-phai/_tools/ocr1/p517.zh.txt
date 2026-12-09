@@ -1,0 +1,36 @@
+0.216	0.920	0.565	nhin ra phuong cach ktem ten va cach teu xal ten cua menh tao
+0.216	0.897	0.569	eu cung tal Dach co ha sto A va b toa uhu, uc sao A wusoa uyen，
+0.216	0.877	0.572	tic la theo tp tinh cia sao A tu Hoa Quyin ma mang tien ra phat
+0.216	0.853	0.572	tan, tnuong hop sao A manh hon sao B, vay co the con du tien de
+0.216	0.833	0.524	nhap vao cung huynh de （"kho tien" cia cung tai bach） khong？
+0.275	0.790	0.268	（3） Cung tai bach ty H6a Khoa：
+0.275	0.767	0.513	Truing hop co sao Hoa Khoa Inam sinh］ tpa thi cung tai
+0.216	0.745	0.572	bach, Ia y turgng: chch Lam vifc co phuong phap ro rang, khong hen
+0.216	0.722	0.572	mi cling khong gay hin, hop tinh hop Ii, se khong lam nguoi gian，
+0.216	0.702	0.572	di d cing voi nguoi xfu vin khong xfu theo. Xem ve kifm tien, ho
+0.216	0.678	0.572	dua vio 16 chat chuyen nghiep de muu sinh, liy tieng tam, danh
+0.216	0.655	0.572	vong de tha thang trong nghit nghiep, khong ua dau co, cho nen se
+0.216	0.635	0.572	khong lam nhimg nghi nghifp hay cong vifc gip nhitu song gio
+0.216	0.612	0.572	hung hifimn, chi chu yen 6m, vi vay thich hop lam cong vifc Gn dinh
+0.216	0.590	0.141	di hudng luong
+0.275	0.568	0.513	Con truing hop cung thi bach tu Hoa Khoa， "san khfu phat
+0.216	0.545	0.572	huy" cta ho khong bing tnving hop Hoa Khoa ［nim sinhl: tu Hoa
+0.219	0.525	0.565	Khoa lh "Khoa xuir"， tic 1h sno hoa phi xuft tir cung tai bach, cho
+0.219	0.503	0.565	nen ngurdl c6 ket chlu niay thudc nhom ai lam viec huong lvong, diu
+0.216	0.478	0.572	tur cho minh co mot nghit nghiep, nhung khong nhiit dinh la ngudi
+0.216	0.457	0.572	trongs giGi chuyen nghiep, lic Lam vho tinb trang khong con chch nio
+0.219	0.437	0.387	khic moi hieh thi cng dung cia ty H6a Khou.
+0.271	0.412	0.517	Duoi day la chic y tuong co ban cia truing hop cung tai bach
+0.216	0.392	0.123	tu Hoa Khioa：
+0.271	0.368	0.517	（1） NEu trong cung tai bach khong co tie hoa ［nam sinh）， cang
+0.219	0.348	0.569	khong cs cht tinh Ta Phu. Hiu Bat ding cung, ma c6 sao tu H6a
+0.223	0.325	0.561	Khoa la y tuong: d cuong vi cong vifc, menh tao khong dua vic
+0.219	0.305	0.565	ning luc chuyin nghitp de thi thang, cing khong co bieu hien gi
+0.216	0.282	0.572	die shc 1am cho nguoi ta chi y, hoi bi dong, thuong tieu cue nhiteu
+0.216	0.262	0.572	hom tich cure. Boi gbe do khic dE luan, ia chi cau yen 6n ma thoi, neu
+0.219	0.238	0.569	gap chuiyen cing khong tranh cong, nhumng c6 tha din day trach
+0.216	0.217	0.572	rhiem hoic mang 16i fam d6 thira nguoi khac. Vi cung tai bach tu
+0.216	0.195	0.572	H6a Khioa co y tuyng： "bao ve ban than"， la bao ve vifc lam, ma
+0.216	0.172	0.572	khong tranh gianh lgi I6c vugt qud gibi han, cing khong dura vao
+0.219	0.152	0.450	quyEn thE de tranh gianh tai loi khong phai cia minh.
+0.494	0.108	0.294	TRUNG CHAU TU VI DAU SO•TC HOA PHAI

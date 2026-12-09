@@ -1,0 +1,36 @@
+0.212	0.918	0.580	Tuong doi gitra cung tat ach la "ben trong"， voi cung menh la "ben
+0.212	0.898	0.576	ngoai" cia no; tuong doi gita cung menh la "hinh tuong cia menh
+0.212	0.875	0.576	chi"， vi cung thien di la "vien canh ben ngoaim cia nd; tuong dai
+0.212	0.853	0.580	gitna cung dien trach Ja "gia dinh"， voi cung tir nir Ia "dao hoa d ben
+0.212	0.832	0.580	ngoair. Lam cha me si vi con cai ma cho ra, vin khong cach nao thu
+0.212	0.810	0.576	hai, cho nen ve huyen nghia, cung tir nir con la cung vi chi xuat hay
+0.212	0.787	0.580	tieu xai tfen bac, tieu hao ve tinh than. Cho nen mu6n luan doin ve
+0.212	0.765	0.457	thoi quen tieu xai thi phai cin cir che sao d cung tir ni.
+0.268	0.743	0.524	Tir cung tai bach la cung vi giao dich di kiem titn, qua cung
+0.212	0.720	0.580	tir nir la cung chi ve tieu xai chi dung. roi tiet kiem de danh o cung
+0.212	0.700	0.580	huynh de 1a "cai kho” （cung huynh de la cung vi dien trach cia cung
+0.212	0.678	0.580	tai bach）： moi quan he d cang huyin nghia niy la hoe thuyet kha
+0.212	0.657	0.580	quan trong trong Ti Hon phai. Vi du Jdc cung tir nir co Hoa Loc, la
+0.216	0.633	0.576	chi ve menh tao co duc vong manh mi, khong nhing rit muon tieu
+0.216	0.612	0.576	xidi tien, ma con vi chm xic,vi yeu ngubi khhc gioi, hay vi theo duoi
+0.216	0.588	0.572	dio hoa dE thda min tinh duc, v.v...mh teu xai tien. Tren nin tang
+0.219	0.568	0.569	：da li thuyat nay, cung tir nar con ding di lusn dodn vi vin dio hou，
+0.212	0.545	0.442	chc sur kifn nhur co tinh nhan o ben ngoii, ngoai tinh.
+0.271	0.488	0.517	Phan tich vi gisi doin menh bin cta mot nguii la Lam mot
+0.216	0.468	0.576	cuoc phau thuat cai "the" cia tinh thian, tai phd, va mo thic hinh vi.
+0.216	0.445	0.572	Cung tai bach Ia noi bifu hien hanh vi: va co the xem cung phic dir
+0.212	0.423	0.580	Ia cung bietu thi dong co cia hinh w, cing co the xem n6 la quyien
+0.212	0.402	0.580	mina, ke hoach trong diu trudc khi hainh dong. Duong nhien cung
+0.212	0.378	0.580	phic dirc con co nhitu ham y khac, lic nghien cinu tim hifu mo thirc
+0.212	0.358	0.498	hanh vi, thi no la cung chi vt dong co dang dugc che giiu.
+0.268	0.337	0.524	Cung phic diic hay cung tai bach deu thuoe “nga cung".
+0.212	0.315	0.580	nhung cung phic die duoc xem la j nifm cit chia trong long, bieu
+0.212	0.292	0.580	hifn cta n6 khong nhin thay dugc; con bitu hitn cla chc sao d cung
+0.212	0.268	0.580	thi bach thi nhin thly duoc. Cing gi6ng viy, cic sno d cung minh
+0.212	0.248	0.580	dai bieu cho hinh tuong nhin thaiy duoc, con cac sao G cung tit ach la
+0.216	0.225	0.576	dai bifu cho tri tue, noi sau tham nhat trong tam hon, v.v.-la thir
+0.216	0.203	0.565	“khong nhin thay duoe"， nhung loi tin tai trong dau cia mbi ngudi.
+0.271	0.182	0.517	Cung sat ach vi cung minh cing cing thuoc pham tri "nga
+0.212	0.158	0.576	cung”. Lay cung tir nir Jam vi du "con cai™ la tdr "toi"ma sinh ra, cho
+0.212	0.138	0.576	nen ve li luan, co tht chuytin thanh cung "chi xuat". ve y tuong c
+0.212	0.102	0.160	KHAM THIEN B NGHI

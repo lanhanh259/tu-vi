@@ -1,0 +1,37 @@
+0.208	0.920	0.580	Iuong y' ciru chira, ma khoi benh an toan; hon nira, nha d thanh nha，
+0.208	0.898	0.584	chinh te, cho hay cia no lia se khong bi trom curGp. Hoa Khoa d cung
+0.208	0.877	0.580	chi ve bat dong sin, cung giong nhu tien cua dugc bio ve. Ngubi co
+0.208	0.853	0.584	ket cau menh bin nay, lic gip tai ach nguy hiem, hay luc lien quan
+0.212	0.832	0.580	den vin de lpi hai, deu ding thai do binh tinh va co li tinh de img
+0.212	0.810	0.283	pho du sur vifc rat kh6 gidi quyet.
+0.268	0.787	0.524	Duoi day xin tom tat cac y tuong co bin cia truong hop Hoa
+0.208	0.765	0.372	Khoa Inim sinh］ o cung dien trach nhu sau：
+0.268	0.742	0.524	（1） Truong hop cung dien trach thay Hba Khoa, la chi vie
+0.208	0.720	0.584	menh too c6 ning Iuc quan li tiin bac, sir dung tai san, bat dong sin
+0.212	0.698	0.576	hop li, la nhan tai qudn li tai san va quy hoach bit dong san. Vi Hoa
+0.216	0.675	0.572	Khoa co tfc dung keo dai, tang sur vimg bien, cho nen cach qudn li
+0.208	0.653	0.584	tien bac va ning lurc quy hoach bit dong san cia ho cing thude logi
+0.208	0.633	0.178	co kE hoach lau dai.
+0.264	0.608	0.528	（2） Do luc tic dong cia Hoa Khoa d trong cung dien trach la
+0.208	0.588	0.584	vin hai, ziai nguy, cho nen tai sdn ctia menh tao durgc bio ve, titn
+0.208	0.565	0.584	bac thuong lic nio cang co, menh too con co thoi quen git tien
+0.208	0.542	0.271	rieng, ning luc gic tien cuc tot.
+0.268	0.520	0.524	（3） Nhung Hon Khoa d cung dien trach, khong nhat dinh se
+0.216	0.498	0.572	git duge mii bat dong sdn, ma phai xem cung tat ach （cung vi khi sd
+0.212	0.477	0.576	cdn cung dfin trach） d& dinh. Vi c6 H6a Khoa, nin di bi phd sin hay
+0.208	0.453	0.561	bat dong sin bi t6n that, van co the gilu rieng dugc mot sd cia cal.
+0.268	0.432	0.524	（4） Lic xem cung dien trach la thue the bit dong san, thiy co
+0.208	0.408	0.584	H6a Khoa, la chi ve nha G trang hoing, bai tri thanh nhia, trong nha
+0.212	0.385	0.580	lic nio cang sach se, chinh fe, nhung khong phai trang tri kifu khoa
+0.212	0.362	0.431	trvong hio nhodng theo thoi tuc, g tu rit tinh xio.
+0.264	0.342	0.528	（5） Y tuong cia cung ditn trach con c6 thf suy rong ra thanh
+0.212	0.318	0.580	chc tinh huGng cufc soing cia nhing trong ngubi nha: truong hop c
+0.208	0.297	0.584	Hon Khoa, c6 the dodn menh tao va nguoi nha sdng vti nhau hoa
+0.208	0.275	0.584	hop vui ve; nha d hitm khi bi trim curbp, hoa tai, ro ri nude; hom
+0.208	0.252	0.383	nira, con co the sGng hoa muc voi xom gieng.
+0.268	0.232	0.524	（6） Cung dfen trach Ia cung vi tai bach cia cung tit ach, co the
+0.212	0.210	0.580	xem Ia cung vi bifu hifn cia ting tham sfu trong tam hon, thiy Hoa
+0.212	0.185	0.580	Khoa la mau nguoi li tri; di be ngoai trong giong nhu nguoi xiu，
+0.208	0.165	0.587	hosc tinh khi co ve nhu khong dugc tot lam, nhug ho la ngubi mat
+0.212	0.143	0.145	ic ma tam thitn.
+0.494	0.102	0.294	TRING CIAT MDASO-THOAR

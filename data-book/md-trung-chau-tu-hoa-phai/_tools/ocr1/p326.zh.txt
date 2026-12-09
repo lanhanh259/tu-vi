@@ -1,0 +1,29 @@
+0.212	0.918	0.476	5.5. Y TUONG CO BAN CUA CAC CUNG PHI HOA
+0.271	0.873	0.230	5.5.1. Cung mgnh phi hoa
+0.271	0.830	0.249	（1） Cung menh phi Hoa Loc：
+0.275	0.808	0.208	Cung menh tu H6a Loc
+0.275	0.787	0.513	Tu hoa, tirc la can cia ban cung khien cho sao trong ban cung
+0.216	0.763	0.572	xay ra hien tuong tir hba. Pham nguti cung menh co tur hoa, hitu het
+0.212	0.740	0.580	khong the chju duge thir thach, hanh sy chi nong duoc co nam phit.
+0.212	0.718	0.580	hay sha thi cho minh, luon tim ra dugc mot cai co de thoai thic.
+0.219	0.697	0.569	Cung menh tu Hoa Loc la nguti co khaiu tai, noi chuyen co ki thuit，
+0.219	0.675	0.572	ring den gi noi cang co li, biet cach umg pho, khong bao gib xic
+0.212	0.652	0.580	pham hay lam ngubi khdc phitn Jong: lich su va nhi nhin, co chimg
+0.212	0.628	0.580	muc, co duyin voi ngubi chung quanh, khong tho tuc: co khifu
+0.212	0.610	0.584	thuong thic nghe thuat. thong minh lank loi. khi da tinh, d& bi cim
+0.212	0.583	0.580	ding de khdc: y thure khong thifu, teu xi tien rat ntanh, lam vifc
+0.219	0.562	0.565	khong chuyin tam, thuimg hay quen nhang ditu minh hia hen vol
+0.219	0.542	0.476	ngwoi khhc. （Xin xem them muc lien quan trong chuong 6）
+0.279	0.495	0.390	Cung menh phi H6a Loc nhip cung huynh de：
+0.279	0.475	0.506	Tinh cam voi anh chi em kha tot, co the nho anh em gitp dd
+0.219	0.385	0.569	huong ngoal. c nhitu co hoi kitim tien, mudn Lim in d nol dong
+0.219	0.365	0.569	dic, thich hop voi nhing nghit nghiep nhu nghe thuat bieu dien，
+0.212	0.342	0.580	nginh giai tri: sinh ki gia dinh sung tic, clng di bi ngubi ta giir
+0.216	0.320	0.104	tien, be hui
+0.275	0.275	0.383	Cung minh phi Hoa Loc nhip cung phu thes
+0.271	0.255	0.520	Phai nghu la ngwbi thong minh, cd tro gitp cho su nghitp
+0.223	0.232	0.558	iia minh tao, sau kit hon sur nghitp cia minh tao kha thuan le
+0.227	0.208	0.554	ninh tgo truong thanh som, rat duyin voi ngubi khac, nen cing d
+0.216	0.188	0.576	ket hon som, co tinh tham voi ngubi phai ngau; menh tao rat co
+0.216	0.135	0.152	KHAM THIEN BIAGH！
+0.755	0.128	0.030	327

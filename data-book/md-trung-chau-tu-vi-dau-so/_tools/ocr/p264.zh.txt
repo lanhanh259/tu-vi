@@ -1,0 +1,35 @@
+0.283	0.931	0.585	Tha Am dis hw o huat cungk Thin hodkc Tuat truos Mas
+0.205	0.906	0.570	sap nhaiu snng sh tth mro. xau ket hin thi mi man
+0.207	0.861	0.676	nu khing nin La nu minh i cuny Ho Mi homncungTy Ntws
+0.204	0.839	0.673	soo sot Ai Ta Fhu Hhins Balt, neun laiw ctdeng kin ho mibrahle
+0.207	0.815	0.686	nunsi tri kin thi ai the sing won nhau diin ber dfl neu khdig w
+0.207	0.791	0.689	SNE EK Hae Iri Thal Am air nea cung Ho lan nhdp mns.
+0.207	0.768	0.694	hen thur: gap Thven Khei Then Yiet. chdl vE nheo wp mdh i wh
+0.209	0.745	0.686	Ni menh ihi kning nen vo Ta Fhu, Hin Bal dtdngvwie.i
+0.207	0.721	0.676	ching w rinh nhan bein ngoai ma lai khong dep bang metndhitn
+0.283	0.672	0.172	（9） Tham Lang
+0.285	0.650	0.622	Tham Lang Bap sat tinh nam menh chi vt ba lan bimike，
+0.207	0.627	0.704	neu nhap mieu chi ve lay vo muon moil tranh dhuer hinh Lhk，
+0.209	0.602	0.702	menh thi nen lay choing lom tudi va ket hdn mudn. Themn t sns
+0.209	0.578	0.109	vesinh li.
+0.287	0.556	0.626	Tham Lang gap Liem Trinh gip cac sao dio hoa TamBe
+0.209	0.533	0.706	chi ve co dio hoa va co bat hoa, tranh chap vdi vg. hokc sog，
+0.209	0.507	0.704	thiep ma giam yeu thuromg chinh that. Tham Lang dir tpa sia
+0.209	0.483	0.651	hoa, cing chi vE vo la ngudril xuat than tir chdin phong trn.
+0.290	0.459	0.626	Nir menh ma cung phu the cd Tham Lang, phin nhofu dt
+0.209	0.436	0.708	co tinh nhan ben ngoai, kho tranh hinh khac. Nam menh wh ne et
+0.209	0.412	0.454	deu chi ve nguoi phai ngdu co tai nghe.
+0.290	0.387	0.630	Tham Lang gip Hia Tinh, Linh Tinh, chd ve nguti phaw
+0.209	0.364	0.713	Phat dat: neu Tham Lang Hia Ki it sao dio hoa gip sao khimg .
+0.207	0.342	0.449	vE ngubi phdi ngtu tinh tinh trim lang.
+0.287	0.315	0.633	Tham Lang Bip Kinh Duong nguci phai nethuco kinang aw
+0.289	0.291	0.629	Tham Lang Bip Da La, ngubi phdi nghu cd diken meo ts
+0.287	0.267	0.637	Tham Lang dfc toa d hai cung Ti hoac Ngo, rat us te
+0.209	0.246	0.715	Joc, nguth phdi nghu giau cd, nen lay ve nhd tuti. Nhurg i te
+0.208	0.223	0.516	thdy dao hoa" chi vE co tinh nhan ben ngoai.
+0.287	0.195	0.640	Tham Lang dbc toa i hai cung Din holke Thi ele
+0.208	0.173	0.706	Duong Dia Khdng Dia Kiep, Hda Ki chd v ngutd pha N
+0.206	0.148	0.722	Phan wi vE ki thuat chuyen man.Cap Th Phu, Hinu BL Then pe
+0.206	0.125	0.723	Thten Yiet, chd vE nguer phdi nglhlu khai ngeo mlth e boke Wtlee
+0.207	0.106	0.390	nhung e la co tinh nhan ban ngoai.
+0.208	0.066	0.244	NOHAM THIN GIAMN CAP

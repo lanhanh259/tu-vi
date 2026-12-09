@@ -1,0 +1,35 @@
+0.275	0.917	0.502	5.3.3. Ý nghĩa của hiện tượng các cung mệnh, tài, quan phí hóa
+0.271	0.873	0.141	(1) Cung mệnh:
+0.271	0.850	0.517	Cung mệnh là cung vị quan lộc của cung tài bạch, vì vậy
+0.212	0.828	0.576	muỗn xem mệnh tạo làm nghề nghiệp gì, phải lấy lúc cung mệnh phi
+0.212	0.807	0.450	Hóa Lộc, phi Hóa Quyền, hay phi Hóa Khoa làm chủ.
+0.271	0.783	0.375	- Cung mệnh phi Hóa Kị nhập cung tài bạch:
+0.271	0.762	0.517	Muốn kiếm tiên phải dựa vào bản thân, tự sáng lập cơ nghiệp
+0.208	0.740	0.375	, tiên vốn ngẫn hạn, thuộc mệnh cách tự lập.
+0.271	0.718	0.383	- Cung mệnh phí Hóa Kị nhập cung quan lộc:
+0.271	0.697	0.520	Không nên bỏ vũn ra để sáng lập cơ nghiệp , có thế làm ăn
+0.212	0.675	0.413	vốn nhỏ bằng tiền mặt, hoặc đi làm hưởng lương.
+0.271	0.652	0.498	- Cung mệnh phí Hóa Kị nhập cung huynh đệ hoặc cung nô bộc:
+0.271	0.632	0.517	Khó có thể một mình cáng đáng công việc, vì vậy không thích
+0.212	0.607	0.167	hợp làm chủ quản.
+0.271	0.587	0.208	- Cung mệnh tự Hóa Kị:
+0.271	0.565	0.502	Thích hợp với những nghề ít người chủ ý hoặc nghề tay trái.
+0.275	0.520	0.156	(2) Cung tài bạch:
+0.271	0.497	0.517	Lúc xem mệnh tạo làm nghè gì, kiếm được tiền như thế nào,
+0.216	0.475	0.290	phải ly cung tài bạch lập thái cực.
+0.268	0.452	0.398	- Cung tài bạch phí Hóa Kị nhập cung thiên di:
+0.271	0.432	0.517	Năng lực kiếm tiên kém, vận khí kiếm tiên không tốt, không
+0.216	0.410	0.420	đủ no ấm, vất và mà không thu hoạch được nhiêu.
+0.275	0.387	0.401	- Cung tài bạch phí Hóa Kị nhập cung quan lộc:
+0.275	0.365	0.513	Muốn kiếm tiên phải có vốn liếng, nhưng không bảo đảm sẽ
+0.216	0.343	0.138	kiếm được tiên.
+0.271	0.322	0.394	- Cung tài bạch phi Hóa Kị nhập cung phu thê:
+0.271	0.300	0.517	Không nên giữ chức tài vụ, còn chủ về kiếm được tiên thì
+0.216	0.277	0.283	giao cho người phối ngẫu quản lí.
+0.271	0.255	0.409	- Cung tài bạch phi Hóa Kị nhập cung phúc đúc:
+0.271	0.233	0.517	.Kiếm được bao nhiêu thì xài hết bãy nhiêu, không đủ no ăm,
+0.216	0.212	0.572	cũng chủ vẽ chưa kiếm được tiên đã phải tiêu tiên để giao tế, có kiếm
+0.216	0.190	0.572	được tiên hay không còn chưa biết, đây là điêm chưa kiếm được tiên
+0.216	0.168	0.123	đã có tổn thất.
+0.216	0.115	0.033	278
+0.491	0.122	0.297	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỨ HÓA PHÁI

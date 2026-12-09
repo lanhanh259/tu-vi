@@ -1,0 +1,34 @@
+0.203	0.937	0.140	Nguyên vẫn:
+0.207	0.920	0.645	8A**05*t,******.32**2*,Ł*7#,8*4
+0.203	0.872	0.662	Nhật Nguyệt Khúc Tưởng dữ Thiên Cơ, giai vi mĩ tuấn chi tư, nãi
+0.125	0.850	0.623	thị thanh ki chi cách, thượng trường hạ đoán, mục tú mi thanh.
+0.203	0.826	0.127	Dịch nghĩa:
+0.201	0.805	0.667	Thái Dương, Thái Âm, Vũ Khúc, Thiên Tướng và Thiên Ca,
+0.125	0.781	0.744	đều là người xinh đẹp, tuấn tú, là cách thanh cao đặc biệt, trên dài
+0.125	0.758	0.306	dưới ngắn, mục tú mi thanh.
+0.203	0.735	0.099	Chú giải:
+0.201	0.713	0.663	Cổ nhân xem trọng hình dáng vững vàng, vì vậy cho rằng
+0.121	0.691	0.743	"trên dài dưới ngắn" là cách cục tốt, khác với quan điểm thẩm mĩ
+0.125	0.669	0.741	của người hiện đại. Ngày nay người đẹp là phải "trên ngắn dưới
+0.125	0.647	0.538	dài", quan điểm xưa và nay đúng là có khác nhau.
+0.203	0.600	0.143	Nguyên văn:
+0.203	0.580	0.310	**.**.
+0.203	0.556	0.552	Vũ Khúc Tham Lang, hình tiểu thanh cao nhi lượng đại.
+0.201	0.533	0.130	Dịch nghĩa:
+0.201	0.510	0.667	Mệnh Vũ Khúc, Tham Lang, thân hình nhỏ, giọng nói cao mà
+0.123	0.489	0.047	lớn.
+0.201	0.465	0.101	Chú giái:
+0.201	0.441	0.666	Ở đây là nói ba tình huống: Vũ Khúc đóng ở cung mệnh,
+0.121	0.417	0.735	Tham Lang đóng ở cung mệnh, và "Vũ Khúc, Tham Lang" đồng độ.
+0.199	0.374	0.146	Nguyên văn:
+0.203	0.350	0.433	*MPEE. R*m** *aan.
+0.199	0.326	0.666	Thiên Đông Đà Kị, phì măn mục miễu nhi hồi manh, hình xu mạt
+0.121	0.308	0.043	thô.
+0.199	0.284	0.127	Dịch nghĩa:
+0.197	0.256	0.664	Thiên Đồng gặp Đà La, Hóa Ki, thì mặt mập, mắt chột hay
+0.120	0.238	0.365	mắt quáng gà, dáng thô, mặt xấu.
+0.199	0.216	0.103	Chú giải:
+0.194	0.187	0.664	Thiên Đồng và Đà La đồng cung, mắt chột, người mập; nếu
+0.118	0.164	0.741	còn gặp thêm các sao sát, kị, thì dáng thô, mặt xấu; nếu lại gặp các
+0.118	0.125	0.240	KHÂM THIÊN GIÁM BÍ CÁP
+0.813	0.107	0.041	!II

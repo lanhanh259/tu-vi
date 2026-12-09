@@ -1,0 +1,36 @@
+0.216	0.920	0.572	con phai tim hieu tinh trang Hoa Ki ［nam sinh］ o "ngi cung" gay ral
+0.216	0.898	0.576	phan imng tu hoa va phi hba? Hien tuong nay cing gi6ng nhu.mot
+0.212	0.877	0.580	nguoi bi tan tat bam sinh （tien thien）， khOng cach nao thay dai, trong
+0.216	0.853	0.576	cuoc dor ho, sur kiin "tan tar nay tat nhitn st co anh huong xiu den
+0.212	0.833	0.580	nhin sinh quan va sur phan dsu cia ho, tac dong qua lgi giira ho voi
+0.216	0.810	0.576	ba con thin hiru chung quanh cing khong cach nao tu nhien giong
+0.212	0.788	0.576	nhur nguoi binh thuong dugc... Lic dai vin ban （dia ban） chuyin
+0.216	0.767	0.576	dong. "ngi cung" cia nguyin cuc （thien ban） c6 the bitin thanh “tha
+0.212	0.743	0.580	cung" trong dai van ban, nen cing phai luu y xem xet; nhumg toin
+0.212	0.722	0.580	bo nhing bitn dong thay doi cia dai vin deu phai quy ve thien ban
+0.216	0.700	0.576	de lugn giai cat hung hoa phic. Rat nhitu hien tuong hay su c5 trong
+0.216	0.675	0.576	cuoc doi xay ra tinh trang cat hung hoa phic ngay lip tirc, nhung
+0.216	0.657	0.576	ching vin c6 y nghia vi gid tri nhit dinh doi voi cube doi, di ching
+0.216	0.633	0.576	co keo dai hay khong. vi vay nhimg hifn tuong hay sur c6 niy deu co
+0.212	0.612	0.580	dliu tich & thien ban! Xin che ban dimg quen, tit ca nhimg bitn ding
+0.212	0.588	0.580	thay d6i, bat ke la cat hay hung deu chuyin nham din menh tao, vi
+0.212	0.568	0.580	viy phai dimg o goc do cia menh tao di nghien ciu tim hieu tinh
+0.212	0.545	0.580	trang cat hung hoa phict DAy Ia nguyin thc rit quan trong, neu
+0.212	0.522	0.580	ching ta khong nim vimg. co the se bi hiGn tuong t hoa lim cho rGi
+0.212	0.502	0.049	loan！|
+0.275	0.478	0.517	Cung nb boc co anh huong rat quan trong doi vei menh tgo.
+0.212	0.455	0.580	qua do ching ta co the blat duoc menh too thuoc nhom ngudi nio
+0.212	0.433	0.576	hay thudc thng l6p nao trong xa hoi （theo nguyen tac "vit di losi
+0.212	0.412	0.580	tv"）. Ngoai cung quan loc va cung tai bach, c the ding cung no boc
+0.212	0.388	0.580	de lusn dodn menh tao co thuoc chp nhftu hay it, co the thinh nguoi
+0.212	0.365	0.580	o cip chi quin hay khong, hay la thinh ong chi, tham chi con phan
+0.212	0.343	0.580	biet menh tao ket giao voi ban xiu hay ban totl NEu cung no bic
+0.212	0.322	0.580	durgc Ta Phu vi Hiu Bit gidp cung, thi menh tao co thei thanh "xp"
+0.212	0.298	0.580	mot phuong, la nhan tai o cap chi quan trong su nghiep tu kinh
+0.212	0.277	0.580	doanh hojc trong nghie nghitp. Cho nen lufn dodn cung no bfe
+0.212	0.255	0.502	khong chi la "no boe" don gian nhur nghia mit char cho thay.
+0.271	0.232	0.520	Cung vi khi s6 cia cung tat ich Ia cung huynh de, se co sirc
+0.212	0.210	0.576	anh huong truc titp dtn dsi cung la cung no bc; cung huynh de con
+0.212	0.188	0.580	Ia cung vi dien trach cia cung tai bach, vi vay cung no boc la vi tri
+0.212	0.167	0.580	bio ve cung huynh de khong bi cac cung khac buc hai. Gis thiet cung
+0.212	0.145	0.576	n6 boc xuat hitn Hoa Ki vay cung huynh de co the gap nguy co.

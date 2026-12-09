@@ -1,0 +1,37 @@
+0.216	0.920	0.569	day la qua trinh rat khoa hoc, rat phi hop voi nhan tinh. Xin nhic
+0.216	0.900	0.572	nhd chc ban, xu huGng niy cing gi6ng nhu luru nien deu thugc loai
+0.216	0.878	0.569	di thuan theo chieu kim dong ho （vi vay co nhan goi "luru nien ban"
+0.216	0.855	0.572	Ia "ahan ban"）. Con xu hurong bit diu tir cung phu mau di nghich
+0.216	0.835	0.569	chitu kim dong hio, trube tien la cung menh, roi den cung huynh de，
+0.216	0.813	0.572	tiEp din Ja cung phu the, roi moi din cung tir nir. Day la thir tu cia
+0.216	0.792	0.572	moi quan he nhan luan. Chi ndi ve phuong thic b6 tri chc cung chirc
+0.212	0.768	0.576	trong minh ban, cing da khitin cho ngubi ta cam thay cac bic t6 sur
+0.216	0.747	0.219	duing la cuc ki cao minh！|
+0.271	0.702	0.234	（） Cung tir na tu Hoa Loc：
+0.275	0.682	0.509	Trong tiet nay ching ta se tim hieu ve cung tie nd, cung tu
+0.219	0.662	0.565	nir la mot cung thuong bi bo sot hay xem nhe. Vi thong thuong
+0.216	0.638	0.572	nguei ta chi ding de luan gisi vi sd con cai hay ch tinh cia con cal：
+0.216	0.617	0.572	nhumg ngiy nay do anh huring cia vifc han che sinh ae va phuong
+0.216	0.595	0.569	phap ngia thai, cho nen Jic tinh toin s6' con cai co tht khong ding，
+0.216	0.575	0.572	do do cung nay bi nhitu nha menh li hieu Bhm, khong chu y den
+0.219	0.552	0.565	tinh quan trong cia no. Thuc ra, mudn bidt con cli co thinh tyu
+0.219	0.532	0.565	hay khong, khong thi chi ding cung tir ni dt lusn dodn. Nhung
+0.216	0.507	0.572	tinh cin clc sao & cung tir na con li chb y cir quan trong de biet
+0.216	0.485	0.572	menh too co thich hop hop tdc lam Jn khong: hon naa, vi phuong
+0.216	0.462	0.572	dien an tohn gino thong. sur c6 tai nan xe co, cang co the xem xet ti
+0.216	0.442	0.572	cung nay. Tinh quan trong cia no khong chi nbm trong nghia den
+0.216	0.420	0.572	cia mit chir "nir na" （con cai）； hu6ng ho, cung tir nir con la cung vi/
+0.216	0.397	0.572	khi s6 cua cung no boc, tinh nghia siu can gita ban be, la ban xiu
+0.216	0.375	0.572	hay ban tot, v.w... ffiu co the xem xet tir cung tie na. Ngoii ra, cung
+0.216	0.355	0.572	tir nir （lien tuyin cia cung dien trach） con la tuytin hoan lac, tirc la
+0.216	0.333	0.572	cung chi ve dio hon, tinh giao: con ding de luan gidi ve chuyen
+0.216	0.312	0.572	ngoai tinh. Hon nita, lic lugn doan phi sinh hoat gia dinh, tien
+0.216	0.288	0.572	ding trong viec giao te, thay feu phal can cir chc sao d cung tir nir
+0.216	0.268	0.572	di biet. Vi vay tinh quan trong va cong dung cia cung nay, sau khi
+0.216	0.245	0.260	hicu ro se cing nim ving hon.
+0.275	0.223	0.483	Durbi day la cac y turong co ban cia cung tie nir tr H6a Loe：
+0.275	0.202	0.509	（1） Manh tao di gip rdc ratl ve phuong dien tinh cam, tiec la
+0.216	0.180	0.572	sur kien dao hoa. Ty Hoa Loc la "Loc xuat" cia cung tir nir, neu noi
+0.216	0.158	0.569	no la "phan ing"， thi diy la hifn tuong kh6 kiem che "tinh cam mbi
+0.216	0.115	0.152	KHAM THIEN BI NGHI
+0.743	0.108	0.037	507

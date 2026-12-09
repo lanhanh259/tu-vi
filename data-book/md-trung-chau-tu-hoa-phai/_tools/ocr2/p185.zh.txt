@@ -1,0 +1,35 @@
+0.349	0.919	0.346	- Cung no bi phi Hos Lic nhip cung tir ni, phi Hoa Kjnhap
+0.310	0.897	0.385	cung tit sch, mi cung ti ni gip Ti Phu hofe Hinu Bit，. lh g tugng：
+0.310	0.874	0.385	menh tao co con rieng: cung tie ni khing co Ta Phu hodc Htiu Bt, ia
+0.308	0.855	0.218	y tuong: ngubi phbi ngiu co con riing.
+0.349	0.833	0.344	• Cung n6 boc phi H6a Lic rhip cung nie nct, phi H6a Ki nhip
+0.310	0.811	0.382	cung tit ach, ma cung tir ni oo cat tinh, ia y tupng: con ngoai hin co
+0.310	0.791	0.382	the nhin t6 quy ting: neu cung tir nir c6 sao H6a Ki va sft tinh, lay
+0.310	0.769	0.195	tuong: co difu ding tife v con chi
+0.349	0.747	0.344	• Cung phu the phi H6a Ki nhip cung tie na, cung vi sit ad
+0.308	0.726	0.387	（Nirc cung no boe） cia cung phu the phi H6o Ki nhjp cung menh, la y
+0.308	0.707	0.385	huong: nguoi phoi nghu khing thve sirth at; neu cung tir nir c suo
+0.308	0.684	0.333	dlo hoa hole Cu Mon, lh chi vE mfnih tao co con ngoei hon.
+0.349	0.662	0.346	• Cung vi tihr na （tie cung sht Ach） cis cung phu the phi H6a
+0.310	0.640	0.382	Ki nhap cung mfnh hofe cung phic dic, la g tuong: kho song chung
+0.310	0.620	0.362	voi con chi cia nguii phoi ngau: co cit tinh thi co the sding chung.
+0.346	0.599	0.346	•Cung tir nG cin dai vin c6 Cur Mon Hoa Loc hofe Hoa Ki，
+0.308	0.577	0.310	ding cung voi sao dio hoa, lhg tuong: dl c6 con riing
+0.349	0.532	0.131	（2） Tinh trang sinh de：
+0.346	0.510	0.346	•Cung tir nir cia dai vin phi H6e Ki nhip cung huynh df cia
+0.308	0.490	0.385	Iuu nien （hic cung vi phdc die cia cung tir na）， l g tuong: ni menh
+0.308	0.468	0.077	de bi Juru san.
+0.346	0.444	0.346	• Cung tir ni cia dyi vin phi H6a Ki nhip cung tit ach cia
+0.308	0.424	0.205	Iunu nifn, sau khi sinh co thE khh yEu.
+0.346	0.401	0.346	• Cung tir nir cia dai vin pii Hoa Ki nhip tuytin "phu ait
+0.308	0.380	0.382	hosc tuytn "phu quan" cia huna nitn lh y tuong: ni menh sinh ae
+0.308	0.315	0.385	phi H6a Ki xung cung ti ni cia huru nien, la g tugng: Nic sinh san
+0.308	0.293	0.123	phii chi y tre so sinh.
+0.346	0.271	0.346	• Cung vi tai bach （tie cung ni bie） cia cung tir nir （dai van）
+0.308	0.247	0.385	phi Hoa Ki xung cung minh cia lns nitn, hh y tuyng: kic sinh de
+0.305	0.227	0.387	phai chi g stic khde cia vp （nam minh）， phai chui y strc khbe cia bin
+0.305	0.205	0.095	thain （nir menh）.
+0.346	0.182	0.346	• Cung vi tai bach （tince cung no bic） cia cung tir nir （Cai vin）
+0.308	0.162	0.385	phi Hoa Ki xung cung phu the cia luru nitn, lh g tuong: IGc sinh sin
+0.308	0.120	0.077	THIEN CO LEAN
+0.664	0.113	0.023	185

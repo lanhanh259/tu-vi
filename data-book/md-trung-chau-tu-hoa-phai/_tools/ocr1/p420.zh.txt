@@ -1,0 +1,31 @@
+0.279	0.920	0.431	Cung quan l6c phi H6a Khoa nhip cung huynh de：
+0.279	0.898	0.509	Cong vifc hay su nghitp deu binh 8n thusn Ioi, di lam cho
+0.216	0.873	0.428	cong ti co che do dai ngo hop fit xay ra tranh uan.
+0.279	0.852	0.509	Ve cong vifc, co the duge anh chi em tro luc, d ben ngoai gip
+0.216	0.830	0.141	nhieu quy nhan.
+0.279	0.808	0.349	Nho ngubi khac gibi thieu mi co vifc lam.
+0.279	0.763	0.420	Cung quan loc phi Hoa Khoa nhip cung phu the：
+0.275	0.743	0.513	Nen di lam hurbng huong, co quy nhan giuip do, de bet, nang
+0.216	0.722	0.045	d6.
+0.279	0.610	0.401	Cung quan Ioc phi Hoa Khoa nhip cung ti nt：
+0.275	0.590	0.506	Con chi c6 khi chit, co thi ning. co thE kibe manh, ft benh tSt.
+0.275	0.565	0.513	Cong vifc hay sur nghifp ditu binh 6n thufn Jgl, co thanh
+0.216	0.545	0.502	danh, o ben ngohi phin nhitu deu dupc qug nhan tuong tro.
+0.271	0.523	0.517	Neu c6 hop thc Jam in, se binh on, nhumng quy mo khong 1om
+0.216	0.498	0.279	loi nhuan it, nhug co ting tm.
+0.271	0.478	0.517	Rit co duyen voi nguid khde gioil, giao du voi nhftu ben be
+0.216	0.453	0.353	khac gidl, thien ve phuong dien tinh thin.
+0.275	0.408	0.424	Cung quan l6c phi Hoa Khoa nhip cung tai bach：
+0.275	0.388	0.513	Di lam hurong Iuong, tien bac binh 6n, it co song gid, thu
+0.212	0.363	0.208	nhip it nhung dtu din.
+0.271	0.342	0.517	Diu tur sdng lip co nghitp lam anv gioi tinh todn gid thanh，
+0.216	0.322	0.572	von it, loi it, chi cau co tieng: si kiem duge tfen, Ioi nhuan khong
+0.212	0.298	0.193	nhieu, nhung binh 6n.
+0.275	0.253	0.413	Cung quan loc phi Hoa Khoa nhip cung tit ach：
+0.275	0.232	0.513	Co sb doanh nghitp co quy mo khong I6n, nhug rit ngin
+0.212	0.208	0.576	nap. di lam thoai mai, vui ve: cong vifc hay su nghiep deu binh 6n
+0.216	0.187	0.086	thuan loi.
+0.275	0.165	0.513	Co the khoe manh, lam vifc co kEt hoach, rat co tai nang mi
+0.216	0.143	0.569	khong ph6 truong: neu co nan tai benh tat, de gap thiay thude gioi，
+0.216	0.098	0.156	KHAM THIEN BI NGHI
+0.751	0.092	0.030	427

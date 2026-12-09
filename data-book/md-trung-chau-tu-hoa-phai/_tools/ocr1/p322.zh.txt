@@ -1,0 +1,36 @@
+0.271	0.920	0.517	Truoc tien xem Thai Am Hba Ki ［nam sinh］ d cung thien di，
+0.212	0.900	0.572	la cach cuc tu nho da roi xa gia dinh, cung chu ve tu nho da roi xa
+0.212	0.877	0.580	que huong via phai phan dau moi co lien do, day la menh cach tien
+0.212	0.855	0.576	thien. Nhung nguoi sinh nam At se co Loc Ton o cung Mao, hinh
+0.212	0.833	0.580	thanh cach cuc "Kinh Di giap Ki"， la bai cuc, la y tugng: d ben ngoai
+0.212	0.810	0.580	phai dua vao ban than, khong co quy nhan giip do, mpi viic deu
+0.212	0.788	0.580	gip tro ngai, khong durgc thuin Ioi, quan trong nhat la phai de
+0.208	0.767	0.223	Phong tai nan giao thong.
+0.271	0.747	0.520	Cung menh la can At, khien Thai Am H6a Kio cung thien di，
+0.219	0.723	0.565	ni Thai Am cang Hon Ki ［nam sinhj & cung thien di, khong c ty
+0.219	0.702	0.565	i6a. Tikc la phi Hoa Ki ban din cung thien di va gip Hba Ki Inir
+0.212	0.678	0.580	sinh］ o cung thien, di quay lai bin cung menh, tuong nay goi la
+0.216	0.657	0.576	“Nghich Thiy Kir. La y tuong: da sur （clng chi vie nhieu thi phi）， rat
+0.212	0.635	0.584	ban ron vit vi: co the lam mhimg cong vifc it nguoi chi y. hojc lam
+0.216	0.612	0.576	Sn baing tin mat. “Nghich Thiy Ki" chi ve tien tai, giong nhu trong
+0.216	0.590	0.572	plhong thiy dia li goi la "thu nghich thiy"， la tuong kidm duoc tien.
+0.216	0.572	0.572	Nhung "tuong" chi thude vi "cach" ma thoi, co phat dot hay khong.
+0.212	0.547	0.286	cin phai xem hanh han hau thien.
+0.275	0.522	0.513	Cung thien di Ial phi Hoa Ki nhap Van Khic o cung menh，
+0.216	0.503	0.572	Van Khic Hon Ki chi vt o ben ngoul de xiy ra ditu teng thi phi
+0.212	0.478	0.580	caing chi ve de xdy ra viin de vi van thu, glly chimg nhan, khe uoc.
+0.219	0.458	0.565	hi phieu, tot nhat khong nen dimg ra lam ngubi bio dim cho al: 16
+0.219	0.437	0.565	se phii tuan tha lust giao thong de trinh bi phat. d phuong ditr
+0.212	0.415	0.580	khkc, Phh Quan ki the & Vin Khac, Vin Khic H6a Ki la “hao"， lay
+0.212	0.392	0.580	tuong: t6n tai, hao tai, thft tinh, duyen tim mi tinh chua dirt, hokc
+0.212	0.372	0.275	gip su c6 phitn phirc, kh6 xir li.
+0.275	0.348	0.513	Tom Lai, menh tao tuy co cach cuc "Nghich Thiy Ki"， nhung
+0.216	0.327	0.569	vin thuse ve cuc pha bai. Ki tien thien & cung thitn di la "cach" d
+0.212	0.305	0.576	xa, lgi bi"Kinh Da giap cung". khong chi kho phit trifn & ben ngoui.
+0.212	0.282	0.576	Cung menh phi Hoa Ki loi bi phin hoi, cung thien di lai phi H6a Ki
+0.212	0.262	0.580	nhap cung menh, la g tuong: mubn di ma di khong duroc, chi co tha
+0.212	0.237	0.576	dua vao n& Iuc cia bin than. Cho nen khong durpc cho ring chi chn
+0.212	0.215	0.580	co cach cuc"Nghich Thay Ki™， thi co the kitim duge tien hoic phat
+0.212	0.193	0.465	tini, mi can phai quan sat toin cuc, moi co the luin dinh.
+0.271	0.172	0.517	Cu Mon va Van Xuong tu H6a Loc va H6a Ki, la tuong trai
+0.212	0.128	0.152	KHAM THIFN BINGHI

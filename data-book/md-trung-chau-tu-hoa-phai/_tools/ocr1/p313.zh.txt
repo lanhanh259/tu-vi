@@ -1,0 +1,31 @@
+0.216	0.920	0.572	Ma Ki, duong nhien cing co Tien Ma Loc hay Thoai Ma L.oc, con lai
+0.216	0.900	0.398	Quyin va Khoa cung phing theo day ma suy ra.
+0.275	0.857	0.145	（1） Tien Ma Loc
+0.275	0.833	0.513	Gia thiet thai cuc difm la cung menh, nfu cung menh phi
+0.216	0.810	0.572	Hoa Lo di nghich hai cung den cung phu the, lai trung hop cung
+0.216	0.790	0.569	phu the xust hien tyr H6a Loc, nhur vay dong thai phi H6a Loc nay lai
+0.216	0.767	0.572	phai di nghich them hai cung dEn cung tai bach. Vi tiein t6i phia
+0.212	0.743	0.312	trubc, nen dugc goi la "Ten Ma Locr
+0.275	0.703	0.152	（2） Thoai Ma Loc
+0.275	0.682	0.509	Mot tinh hudng khdc, cang liy cung menh Jam thai cue diem.
+0.216	0.660	0.569	Lic cung menh phi H6n Loc di thuan hai cung dEn cung phiic dirc，
+0.216	0.635	0.572	Ioi tring. hop cung phdc dirc xuat bien tu Hon Loc, dong thai phi
+0.216	0.613	0.572	Hoa Loc nay phai di nghich hai cung, lui ve cung minh. Vi la lui lai.
+0.216	0.593	0.301	cho nen duoc goi lh "Thodi Mi Loc"，
+0.275	0.550	0.134	（3） Titn Mi Ki：
+0.275	0.525	0.513	Neu cung phic dic o Gidp Din, can Gifp khith Thai Duong
+0.216	0.503	0.572	Hoa Ki d cung menh, m cung mfnh Ih Gidp Ti nen Thai Duong Iei
+0.216	0.480	0.572	tu Hoa Ki, Hoa Ki niy phai di theo diitu nghich hai O den cung phu
+0.216	0.458	0.506	the （Bin to T - Tuft）， day goi la Tin M. Ki. （Xem hinh 14）
+0.465	0.418	0.097	NOO TAT ACH
+0.230	0.350	0.045	IANLO
+0.320	0.352	0.033	TIN
+0.409	0.312	0.212	o Ti w Iie Bi c Bh chndn phi Katf
+0.379	0.300	0.164	Th Dhet& Kiseong Onl
+0.219	0.283	0.138	DIN TRSCIE ATMIO
+0.651	0.282	0.126	HETHE AHAM TUAI
+0.219	0.207	0.201	PIICC BIC GAP DAN PHN MAT
+0.591	0.205	0.119	GIAP TI BIUSNH DE
+0.480	0.135	0.041	H.14
+0.216	0.098	0.033	314
+0.491	0.102	0.294	TRUNG CHAt: TE YI DAI S0 -TI nOA PHAI

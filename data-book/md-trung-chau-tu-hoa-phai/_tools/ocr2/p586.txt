@@ -1,0 +1,35 @@
+0.346	0.919	0.346	- Có dục vọng quyên lực và muốn làm lãnh đạo, vì vậy có
+0.308	0.897	0.385	quyết tâm phăn đấu, đổi với bản thân có đòi hỏi rất cao và thường
+0.308	0.875	0.215	xuyên đốc thúc để đạt thành mục tiêu!
+0.349	0.854	0.344	- Theo đuối quyền uy, cho nên có công phu mang tính chuyên
+0.308	0.833	0.385	nghiệp để vượt lên; có khát vọng trong nghề nghiệp, cho nên biểu
+0.308	0.811	0.385	hiện rất mạnh mẽ tinh thân trách nhiệm, tinh thân chuộng vinh dự
+0.308	0.790	0.154	và tác phong rất quả quyềt!
+0.346	0.768	0.346	- Lòng tự tin, tinh thần tiễn thú, tâm trạng theo đuỗi thành
+0.308	0.747	0.385	tựu, tháy sẽ cấu trúc thành tính chất của Hóa Quyền. Hóa Lộc là li
+0.308	0.722	0.385	tường, là khát vọng, nhưng không nhất định sẽ có hành động cũng
+0.308	0.702	0.385	không nhất định sẽ có tính thân thực tiền. Còn Hóa Quyên là quyết
+0.308	0.680	0.385	tâm thực hiện, cho nên sẽ có hình động thực tế, cũng nhờ vậy.
+0.308	0.660	0.385	thường thường họ nối bật trong đoàn thế, cũng nhờ có cải nhìn
+0.308	0.638	0.385	hướng tới tưởng lai và năng lực linh đạo chỉ huy, nên được nhiêu
+0.308	0.616	0.385	người tin nhiệm, được khẳng định và tôn trọng. Vì vậy, Hóa Quyên
+0.308	0.594	0.385	ở cung quan lộc thường là người có khả năng làm việc ở cấp lãnh
+0.346	0.552	0.346	- Bản thân giữ ki luật rất nghiêm, nhưng có đõi đãi khoan
+0.308	0.529	0.310	dung với người khác hay không thì còn phải luận thêm!
+0.346	0.507	0.346	- Nếu trong cung quan lộc ngoài Hóa Quyến, còn có các sao
+0.308	0.487	0.385	khác như Kinh Dương. Đã La, Hòa Tỉnh, Linh Tỉnh, là chủ vẽ phách
+0.308	0.463	0.385	lối, thích ra oai, có khuynh hướng khững khăng một mực và độc tài,
+0.308	0.441	0.385	có tính hay ép buộc người khác, giảm tinh hợp quần, vì sẽ nặng tính
+0.308	0.421	0.103	anh hùng cá nhân.
+0.346	0.397	0.344	- Nếu cung quan lộc có Hóa Quyền và Hóa Lộc đồng cung.
+0.308	0.375	0.385	trong nghẽ nghiệp mệnh tạo cùng lúc vừa chăm chút hình tượng bản
+0.308	0.354	0.385	thân vừa chăm lo sự nghiệp thành tựu, còn dư sức lập kế hoạch cho
+0.308	0.332	0.385	tương lai hoặc làm thêm công việc người nghề chính. Vi dụ như, vừa
+0.308	0.310	0.385	đi làm vừa đi học thêm, mà môn học thêm này có thể trợ giúp cho
+0.308	0.286	0.190	việc thăng tiến trong nghề nghiệp.
+0.346	0.242	0.187	Cung quan lộc có sao Hóa Khoa:
+0.346	0.222	0.344	Hóa Khoa chủ vẽ phong thái văn nhã, thanh cao, hiên đạt.
+0.308	0.202	0.385	học thúc, học vấn, khí chất, hàm dưỡng, lí trí, làm việc có phương.
+0.308	0.177	0.385	pháp, có khuynh hướng xem trọng hình tượng, phẩm đức, giữ chỉ
+0.308	0.155	0.154	hướng, danh vọng, chức vị.
+0.492	0.113	0.200	TRENG CHÂU TỪ VI ĐẢU SỐ - TỪ HÓA PHẢI

@@ -1,0 +1,35 @@
+0.216	0.918	0.457	10.2. LUẬN ĐOÁN SỰ NGHIỆP VÀ SẢN NGHIỆP
+0.279	0.873	0.409	10.2.1. Phi cung hóa tượng của cung điền trạch
+0.279	0.828	0.509	Dưới đây là một số ý nghĩa của phi cung hóa tượng xảy ra ở
+0.216	0.807	0.327	cung điên trạch theo Khâm Thiên môn:
+0.275	0.783	0.513	- Cung điển trạch phi Hóa Lộc, Hóa Quyền, Hóa Khoa, chiếu
+0.216	0.763	0.569	cung mệnh, cung tài bạch, cung quan lộc, là ý tượng: có thể thứa
+0.216	0.742	0.494	hưởng sản nghiệp của tổ tiên, nhưng không được có tự hóa.
+0.271	0.718	0.517	- Cung điên trạch tự hóa hoặc phi Hóa Kị nhập cung tử nữ
+0.212	0.695	0.576	quay lọi xung, hoặc phí Hóa Kị nhập cung thiên di xung cung mệnh.
+0.216	0.675	0.572	khó được thừa hưởng sản nghiệp của tổ tiên, dù có thừa hưởng cũng
+0.216	0.652	0.572	giống như không có; phải dựa vào nỗ lực của bản thân mới có bất
+0.215	0.630	0.573	động sản. Đây là mệnh cách tự lập; tự Hóa Lộc cũng phải dựa vào nò
+0.216	0.608	0.149	lực của bản thân.
+0.275	0.585	0.513	- Cung điên trạch phí Hóa Kị xung cung huynh đệ, cũng chủ
+0.216	0.563	0.357	về không có tố nghiệp, dủ có cũng khó giữ.
+0.275	0.540	0.513	- Cung điên trạch phí Hóa Lộc nhập cung phúc đức, là ý
+0.216	0.518	0.476	tượng: tổ tiên có tiên, vì vậy biết được có tổ nghiệp để lại.
+0.275	0.495	0.513	- Cung điên trạch có sao Hóa Ki [năm sinh), cũng chủ về có tố
+0.216	0.472	0.572	nghiệp, nhưng không nhiều hoặc có nhiều người cùng hượng. hoặc
+0.216	0.450	0.569	mệnh tạo bỏ không nhận; lúc tự mua bất động sản, lăn đầu tiên sẽ
+0.216	0.427	0.342	không thuận lợi hoặc gặp chuyện thị phi.
+0.279	0.407	0.509	- Lúc có sao Hón Kị [năm sinh] tọa cung từ nữ, là ý tượng: lúc
+0.216	0.383	0.572	còn trẻ thường phải dời chỗ ở, không đủ sức mua nhà; muốn mua
+0.216	0.360	0.572	nhà, người thuộc vận đi thuận thì phải sau đại vận thứ 4; người
+0.216	0.340	0.569	thuộc vận đi nghịch thì phải sau đại vận thứ 5, nếu không sẽ dễ có
+0.216	0.317	0.271	hiện tượng bị tốn thất, thiệt thời.
+0.275	0.293	0.513	- Người sinh năm Đinh, Cự Môn Hóa Kị [năm sinh] tọa cung
+0.216	0.272	0.572	điên trạch, là ý tượng: trong nhà dễ bị trộm cắp; thời gian ứng
+0.216	0.248	0.572	nghiệm là lúc cung điên trạch của nguyên cực thành cung tam hợp
+0.216	0.227	0.572	của cung hạn lưu niên; nhất là khi cung quan lộc là cung hạn lưu
+0.216	0.205	0.290	niên, đây là điêm tượng cực mạnh.
+0.271	0.183	0.513	- Cung điên trạch của đại vận phi Hóa Kị nhập cung điên
+0.216	0.160	0.572	trạch của nguyên cục là "quy vị", nếu đồng thời phi Hóa Lộc chiếu
+0.216	0.113	0.156	KHÂM THIÊN BÍ NGHI
+0.751	0.105	0.030	773

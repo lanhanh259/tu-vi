@@ -1,0 +1,35 @@
+0.197	0.932	0.668	Tir cac nguyen tac ten, ching ta thay tieu han chi khono4
+0.119	0.908	0.746	cung Thin, Tuat, Sinu, Mui, nen phem vi rat hep. khong bao qust.man
+0.119	0.885	0.744	di y nghia cia nhan ban. （Xin xem them muc lien quan trong Nghsh
+0.118	0.861	0.591	cine Tish Menh hec cia cing tac gis Nguyen Anh Vi.）
+0.198	0.819	0.380	5.2.3. Cach luan doan Iuru nguyet
+0.201	0.773	0.667	Ding Dau sa de luan doan lfc menh, khong nen thurtmg
+0.121	0.749	0.750	xuyen luan doan cat hung cia luru nguyet, boi vi qus ti mi, bat kecot
+0.119	0.725	0.748	hay hung cing deu se anh huong den tam trang cia menh tpo
+0.121	0.700	0.750	Nhumg trong mot so tinh huong, vi du nhu nam do de xay ra tainen
+0.117	0.677	0.756	giao thong, tot nhat la luan doan Iunu nguyet de tro giup them, vem
+0.119	0.654	0.754	vao thang nao co hung hiem de co' tranh di xa bang xe co. Boi vi ten
+0.119	0.631	0.752	thurc te kho ma hoan toan khong di xa trong vong mot nam, cho nen
+0.119	0.605	0.360	luan doan Iru nguyet de bd tro.
+0.201	0.583	0.671	Hinh 272 la tinh ban cia mot nir menh. Vao thang nam, nim
+0.121	0.558	0.752	At Mao （1975） menh tao bi tai nan giao thong, vi vay ma gay xuong.
+0.119	0.533	0.754	Vuong Einh Chi can cir vio menh ban de truy tim diem bao cia su
+0.117	0.509	0.084	co nay.
+0.201	0.485	0.671	Nam 1975, cung menh cia dai han o Mau Than, co "Thien
+0.119	0.463	0.756	Dong Thien Luong" dong do, co Dia Khong va Dia Kiep dbi ring
+0.117	0.437	0.758	hoi hop voi Thifn Co （von la Hba Khoa, dai van thi Hba Ki）， Hoa
+0.119	0.415	0.437	Tinh, Thai Am （Hoa Loc）， Thien Hinh.
+0.199	0.389	0.674	Cung thien di vo chinh dieu, mugn sao cia cung Miu Than
+0.117	0.365	0.758	de an, bieh thanh Dia Khong va Dia Kiep dong cung, hoi hop voi Cu
+0.119	0.340	0.756	Mon Hda Ki （con la "Duong Da giap kir）， con hbi hop von Thar
+0.117	0.317	0.352	Durong lac ham cia cung Tuat.
+0.199	0.291	0.676	Ket cau cia tinh he da hien thi diem hung hiem trong daihen
+0.117	0.267	0.463	nay, vi vay can phai tim nam nao xay ra.
+0.199	0.242	0.678	Menh tgo vao nim Tan Hoi （1971）. va nam Quy Siu （197）
+0.117	0.219	0.758	dEu da timg lai xe di xa, nhumg chura bi thurong gi （t6t nhat ben ae
+0.117	0.194	0.758	thir t Iuan doan xem tai sao）. Nhumg den nam At Mio （1975）. cur
+0.115	0.170	0.760	menh cia luru nien d cung Mio, tring hop voi tinh hinh Kirh Doa
+0.115	0.146	0.760	cia luru nien va Da La cia lunu nien gisp cung （tuy ching phaiPe
+0.115	0.123	0.760	KT,nhumg do Thien Phi khong Hoa Ki nen cing thuile tih de
+0.113	0.098	0.760	khong cat huong）， hai cung Hoi v8 chinh difu, muyn "Lem Tt
+0.115	0.054	0.238	KHAM THIEN GIAM aI~A

@@ -1,0 +1,37 @@
+0.133	0.936	0.721	thức chuyên môn làm cho gia vận hưng thịnh, như làm việc trong
+0.133	0.916	0.723	các ngành nghề y khoa, pháp luật, nghệ thuật biếu diễn, ngoại giao,
+0.133	0.892	0.721	quan hệ công cộng, quảng bả. Gặp Thiên Cơ, thi chủ về chuyên viên
+0.133	0.871	0.721	máy tính, kế toán; gặp Văn Xương, Văn Khúc, có thể theo ngành
+0.133	0.847	0.441	nghệ thuật, hoặc khoa thuật sô tinh tướng.
+0.207	0.826	0.647	Cự Môn gặp Hóa Lộc, Hóa Quyền, Hóa Khoa, và được các sao
+0.133	0.803	0.721	phụ tá hội chiếu, chủ về nhờ dùng tài ăn nói hoặc tri thức chuyên môn
+0.133	0.781	0.721	mà thành danh. Nếu đồng thời gặp sát tinh, Thiên Hình, thì làm lãnh
+0.131	0.759	0.725	đạo bang hội. Nếu gặp Hoa Cái, là nhân tài truyền bá tôn giáo. Không
+0.131	0.736	0.725	có các sao sát, kị, hình, là nhân vật trọng yếu trong chính giới hay trong
+0.131	0.714	0.632	quân đội, hoặc là người có tiếng tăm trong giới thương nghiệp.
+0.205	0.692	0.632	Cự Môn nếu có Thái Dương đồng độ, chủ về danh lớn hơn lợi.
+0.205	0.669	0.653	Cự Môn nếu có Thiên Cơ đồng độ, thì sự nghiệp thường có
+0.129	0.646	0.727	biến động, không giữ một nghề hay một chức vụ, là người nặng về
+0.131	0.624	0.419	ham muốn vật chất, nhiều không tường.
+0.205	0.600	0.649	Cự Môn nếu có Thiên Đồng đồng độ, chủ về làm việc có đầu
+0.131	0.578	0.166	mà không đuôi.
+0.205	0.555	0.651	Cự Môn thủ cung sự nghiệp, nếu các sao sát, kị mà nặng, lại
+0.131	0.533	0.725	gặp Thiên Mã, là khách giang hồ phiêu bạt. Nếu gặp sao văn, thì
+0.131	0.510	0.390	cũng nghèo nàn, là văn nhân thất chí.
+0.205	0.466	0.191	(11) Thiên Tướng
+0.205	0.443	0.651	Thiên Tướng thủ cung sự nghiệp, ưa hội chiếu với Hóa Lộc,
+0.131	0.420	0.723	Hóa Quyền, Hóa Khoa, Lộc Tồn, và các sao phụ tá, chủ về là nhân
+0.131	0.398	0.723	vật trọng yếu trong chính giới, hay nhân vật lớn trong giới công
+0.131	0.374	0.163	thương nghiệp.
+0.205	0.352	0.630	Thiên Tướng có Tử Vi hội chiếu, nên lập thân trong chính giới.
+0.205	0.331	0.651	Thiên Tướng có các sao cát hội chiếu, mà không có sát tinh,
+0.131	0.307	0.723	chủ về lập thân trong chính giới cũng tốt, nhưng không nên mưu
+0.133	0.286	0.723	tính giành vị trí tối cao, nếu không sẽ thành bia cho người ta nhắm,
+0.131	0.262	0.581	lúc đến niên hạn có vận trình không tốt sẽ dễ ngã ngựa.
+0.207	0.240	0.647	Thiên Tướng có Vũ Khúc hoặc Liêm Trinh đồng độ, thích hợp
+0.133	0.217	0.721	gia nhập quân đội hay cảnh sát, hải quan, cũng có thể theo ngành
+0.133	0.196	0.138	công nghiệp.
+0.207	0.174	0.649	Thiên Tướng nếu có "Vũ Khúc, Phá Quân" vây chiếu, chủ về
+0.131	0.150	0.723	sự nghiệp lên xuống vô thường, không thích hợp làm việc trong
+0.129	0.103	0.043	360
+0.468	0.107	0.386	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

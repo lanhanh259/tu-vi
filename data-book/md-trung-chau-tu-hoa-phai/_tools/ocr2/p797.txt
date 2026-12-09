@@ -1,0 +1,30 @@
+0.351	0.919	0.087	Vi dụ thực tế 3:
+0.351	0.897	0.164	Đoán thời gian xáy ra tai nạn
+0.349	0.875	0.344	Mệnh tạo rất yêu thích môn đua xe đạp, trong một lẫn tập
+0.308	0.854	0.387	luyện, lúc trở về xuống con đường đốc, vì quay đầu lại nhin đông
+0.310	0.832	0.385	đội xem có theo kịp không, thì bị tế, phần lớn là bị thương ở tay và
+0.308	0.810	0.328	chân phải, được đưa vào bệnh viện chữa trị. (Xem hình 46)
+0.479	0.769	0.069	N00 PHIC ECC
+0.664	0.769	0.026	THAN
+0.310	0.747	0.028	Hili
+0.313	0.672	0.046	HUYNH DE
+0.669	0.672	0.021	DAU
+0.313	0.588	0.023	19-34
+0.379	0.571	0.026	MÃO
+0.654	0.574	0.026	TUAT
+0.382	0.473	0.021	DẦN
+0.336	0.460	0.031	Long Ki
+0.405	0.455	0.051	Ta lan..
+0.313	0.389	0.021	15-40
+0.482	0.374	0.038	H. 46
+0.349	0.323	0.346	Như đã biết, luận đoán về tai ách bất ngò đương nhiên lấy
+0.308	0.303	0.387	bốn cung mệnh, di, từ, điên làm chú, vì cung tứ chính chủ về các sự
+0.308	0.281	0.310	tình như di động, dời chuyẽn, dịch mã, bất ngò, tai ách.
+0.349	0.259	0.346	Mệnh tạo là vận đi nghịch, vận này cung mệnh của đại vận
+0.308	0.237	0.387	trùng điệp với cung từ nữ của nguyên cục, có Tham Lang Hóa Ki
+0.308	0.214	0.385	[năm sinh] tọa thù. Theo Phả tinh là phố, Kị này là "Sách Mã Ki"
+0.310	0.193	0.385	81 4,.6; Tham Lang hiếu động không chịu yên tĩnh, cũng chủ về họa
+0.310	0.172	0.382	phúc; còn Hóa Kị ở cung tử nữ của nguyên cục, cung tử nữ của
+0.308	0.152	0.385	nguyên cục chủ về ở ngoài gia đình, vi vậy tượng này chủ vế vào đại
+0.308	0.116	0.079	THIÊN CƠ LUẬN |
+0.669	0.111	0.021	797

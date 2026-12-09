@@ -1,0 +1,38 @@
+0.216	0.920	0.572	nguyin cuc co tur Hba Ki. thi khong duoc. Vi Hoa Lic nhap cung phu
+0.216	0.897	0.572	mau tic la Hoa Loc nhap cung vi dien trach cua cung tai bach （cia
+0.216	0.877	0.569	dai van）. Ntu cung menh cia nguyen cuc tu H6a Ki thi thanh Ki
+0.216	0.853	0.572	xung cung quan Joc cua dai vin, dong thoi cing la Ki xung cung vi
+0.216	0.832	0.572	tai bach cia cung tai bach （cia dai vin）， duong nhien khong the hop
+0.216	0.810	0.572	taic ma thanh tyu, vin de phat xuat tir hanh vi cia ban than menh
+0.216	0.787	0.033	1ao.
+0.271	0.763	0.517	（13） Cung menh cua nguyen cuc phi Hoa Ki nhap cung quan
+0.216	0.742	0.572	I6c, chi ve bao nhitu tam tri deu din vao sw nghiep, co tinh thin
+0.216	0.720	0.572	trich nhifm, nguoi khdc lam thay thi menh tao khong yin tam, tic
+0.216	0.698	0.535	moi viec deu phai dich than lo lieu hay xem qua thi moi yen tam.
+0.264	0.678	0.524	•（14） Can cung quan Ioc cia nguyen cuc la GiAp khitn Liem
+0.216	0.653	0.572	Trinh Hoa Loe d cung tat ach chu ve su nghitp co lien quan din sic
+0.216	0.633	0.223	khbe, phai lam vifc nhitu.
+0.271	0.608	0.517	（15） Hon Ki ［nam sinh］ toa cung tai bach, tuy co the kitm
+0.216	0.587	0.572	duroe tien, nhung rit vat va. “Ki xung" lh thugc ve chinh xung， （xung
+0.216	0.565	0.569	thing）. “Ki ton" Ih thude vie thien xung （xung Ifch）. Ki ton din trudc，
+0.216	0.542	0.509	1a tap qudn cia bin than, co kinh nghiem, nen khong daing so.
+0.271	0.518	0.517	（16） Ve bien dong Iin trong cufe dil，. phai diung cung quan
+0.219	0.495	0.569	Ioc de xem, neu cung quan Ioc phi Hoa Ki nhap cung thien di vi
+0.216	0.475	0.546	xung cung menh, thi phai di Lam huong luong moi t6t va 6n dinh.
+0.271	0.453	0.517	（17） Dol van phai den lic tring dicp voi cung menh cua
+0.216	0.432	0.572	ngiyin cuc hoa xuit Loc, Quyin, Khoa moi.tot. Cung doi vin mi phi
+0.216	0.408	0.569	Hoa Loc, Quyin, Khoa, Ki thi phai nhap tam phuong cia cung menh
+0.216	0.387	0.539	（nguyen cuc）， moi c6 hifu lue doi voi cung menh cia nguytn cuc.
+0.271	0.362	0.517	（18） Cung menh cia dal vin hay cung quan loc cia dal vin
+0.216	0.342	0.572	ma phi H6a Ki, thi khong duoe nhap cung thitn di cia nguyen cuc
+0.216	0.318	0.569	vh xung cung menh cia nguyen cuc, hojlc nhap cung phu the cua
+0.219	0.297	0.565	nguyin cuc va xung cung quan Joc cia nguyEn cuc, hoa tugng dang
+0.219	0.277	0.323	nay tot nhat la nen di lam huong luong.
+0.271	0.253	0.517	（19） Cung quan loc cia dai vin phi H6a Ki nhap cung menh
+0.216	0.232	0.506	cia nguyen cuc, chi ve trong dai van nay sur nghitp on dinh.
+0.271	0.208	0.517	（20） Cung quan Ioc cia dai vin phi Hda Ki nhip cung quan
+0.216	0.188	0.572	lGc cia nguyin cuc, la "guy v'.git duge su nghigp. NEu sao H6a Ki
+0.219	0.165	0.569	Ia Cu Mon, Cu Mon la"am tinh"， muon sing Iip coinghitp thi phai
+0.216	0.143	0.286	Iam am tham, khong co bang hieu.
+0.216	0.095	0.033	618
+0.491	0.102	0.290	TRING CHALITI MDAnSO-TIHOAR

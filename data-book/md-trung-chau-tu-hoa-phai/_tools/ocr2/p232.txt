@@ -1,0 +1,35 @@
+0.303	0.919	0.079	nghẽ nghiệp.
+0.349	0.897	0.169	Cung tải bạch có Hóa Quyền:
+0.346	0.875	0.349	(1) Có tinh thân chiến đầu cao, nặng tính thực hiện, nặng tinh
+0.305	0.855	0.392	thần trách nhiệm, đủ lòng tự tin đỡi với năng lực làm việc của bản
+0.305	0.833	0.031	thân.
+0.344	0.811	0.351	(2) Rất muốn biếu hiện, tư duy sắc bến, thích hợp với các
+0.305	0.791	0.390	nghẽ nghiệp cần bôn ba, có tố chất chuyên nghiệp hoặc kĩ năng đặc
+0.346	0.747	0.272	(3) Là người mang tiến ra tiêu xải trên lười đao.
+0.344	0.727	0.351	(4) Là cao thủ nghiệp vụ, đủ năng lực đảm nhiệm công việc
+0.305	0.707	0.292	cấp quản lí, rất thích hợp các công việc ở tuyến đâu.
+0.344	0.685	0.351	(5) Khá đễ sinh tốn trong hoàn cánh công việc có áp lực cao
+0.305	0.663	0.392	vẽ hiệu suất, cho nên rất thích hợp với các nghề nghiệp có không khi
+0.305	0.641	0.067	cạnh tranh.
+0.349	0.599	0.185	Cung tài bạch có sao Hóa Khoa:
+0.346	0.577	0.349	(1) Bảo thủ, cần thận, làm việc có phương pháp, có ngăn nấp.
+0.305	0.556	0.349	lời nói và hành vi trung thực, khăng khái, không vượt quy củ.
+0.346	0.534	0.351	(2) Không muốn những việc ngoài khả năng, cách suy nghĩ
+0.305	0.510	0.256	rất thực tế, hoặc có biểu hiện rất bình thường.
+0.349	0.490	0.346	(3) Được biết đến ở nơi làm việc là nhờ danh vọng, tiếng tấm.
+0.305	0.468	0.149	học vấn, học thuật, địa vị.
+0.346	0.444	0.349	(4) Thuộc loại người yên tỉnh, văn nhã; sẽ vì nơi làm việc mà
+0.305	0.423	0.356	mang lại bấu không khí có lí tính, văn nhã và tôn trọng lễ phép.
+0.349	0.379	0.141	Cung tải bạch có Hóa Kị:
+0.349	0.360	0.344	(1) Có thể kiểm tiên trong hoàn cảnh loạn lạc hoặc thị phi bit ổn.
+0.351	0.337	0.344	(2) Không có cảm giác an toàn đối với tiên bạc, cho nên có
+0.308	0.316	0.387	quan niệm dùng tiên bạc khác với người bình thường khá thực tế và
+0.308	0.293	0.064	thực dụng
+0.351	0.273	0.344	(3) Có cơ hội lách pháp luật đề kiếm tiên hoặc kiếm tiên
+0.308	0.251	0.387	nhanh nhưng hiểm nguy; phương thức kiếm tiên cũng có thế vượt ra
+0.308	0.229	0.179	ngoài quan niệm thông thường.
+0.349	0.205	0.346	(4) Có khả năng đổi điện với cống việc có hoàn cảnh phức tạp
+0.308	0.185	0.387	và nhiêu thị phí, họ sẽ mang quan niệm thực dụng và xem trọng tiên
+0.308	0.165	0.154	bạc vào trong nghề nghiệp.
+0.308	0.118	0.021	232
+0.495	0.123	0.200	TRUNG CHÂU TỪ VT ĐẦU SỐ - TỪ HÓA PHẢI

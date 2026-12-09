@@ -1,0 +1,31 @@
+0.271	0.915	0.294	（3） Cung huynh de phi Hba Khoa：
+0.283	0.868	0.401	ung huynh de phi H6a Khoa nhap cung minh：
+0.279	0.848	0.502	Anh chi em sing hoa muc, gap chuyen cap bach cing se trg
+0.212	0.823	0.576	glip menh tao: cong vifc, su nghiep cia menh tao deu binh on, kieim
+0.212	0.803	0.580	duoc tien nhumg ciing khong nhiteu lim: co the dua vao tai nang va
+0.212	0.780	0.513	Ki thust chuyen mon de kiemn tien; sinh hoat gia dinh binh Gn.
+0.275	0.735	0.260	Cung huynh de tw H6a Khoa：
+0.271	0.715	0.520	Anh chi em c6 tinh khi tot, hfen hoa l& do, thanh ti, doan
+0.212	0.692	0.580	trang: bieu hifn be ngoai cia menh tgo khd on hoa nho nha, clng
+0.212	0.670	0.580	thuong giao du voi ban be co tu duong tinh tinh, co hoc thirc,gio
+0.212	0.650	0.580	du vai ban be khid hoa hop, it co xuing dot; trong anh em voi nhou
+0.212	0.625	0.580	clng khong so do loi hai, xir sur hoa hop: co the cia menh tgo it co tai
+0.230	0.605	0.543	h nghiem trong: tinh hinh chi tieu trong gia dinh binh 6n, khong
+0.230	0.582	0.446	Iefu thon. （XIn xem them muc lien quan trong chiuong
+0.275	0.535	0.431	Cung huynh de phi Hoa Khoa nhip cung phu the：
+0.275	0.515	0.513	Anh chi em xir sur hoa hop voi nguoi phdi ngiu cia menh
+0.212	0.490	0.576	tao, chi cm dau sdng hon muc voi nhau, ddi voil sur nghifp cia menh
+0.219	0.470	0.565	ao ho caing co quan tam, tro luc: ngwoi phoi nghu phitn nhieu duox
+0.219	0.448	0.561	rurbng boi quy nhan quan tam, yeu min, de bot, niing do, thich hoy
+0.208	0.425	0.353	Tam cong chic, theo su nghiep vin giho.
+0.275	0.378	0.413	Cung huynh de phi Hoa Khoa nhip cung tir nir
+0.279	0.357	0.506	Ngubil phoi ngiu cia anh chil em phin nhfeu deu co gia thie
+0.219	0.335	0.569	Ihanh bach, hitn hoa Ie do, khiem t6n; chi em dau hba thujn: su
+0.216	0.312	0.572	nghiep, cong vife cia anh chi em deu binh thuan, co tai nang d ben
+0.216	0.292	0.569	ngoai co thanh danh; tien menh tao tich liy duoc tieu hao khong
+0.208	0.268	0.483	nhieu, khong lo thieu thon tien chi dung trong sinh hoat.
+0.275	0.222	0.431	Cung huynh de phi Hoa Khoa nhip cung tai bach：
+0.279	0.202	0.513	Anh chi em quan Ji tai chinh co ke hoach, nguin tien binh
+0.212	0.178	0.576	thuan; minh tao gioi str dung ding viin, can doi thu chi, ding tfen
+0.212	0.158	0.539	de ra tien, nhumg khong diu co mao hitim, vin dung rit on thoa.
+0.494	0.092	0.297	TRUNG CHAU TIYVI DAUSO-TOHOA PHAI

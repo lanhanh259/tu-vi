@@ -1,0 +1,26 @@
+0.256	0.933	0.402	Tir Vi nghi Nge chu, dfc ki c le wing
+0.256	0.912	0.459	Thitn Cohi dko hoa, Sin Miti oi md drog
+0.257	0.887	0.515	Thai Durong hi the cung. Tult Hei Ti mhltgueng
+0.257	0.864	0.464	Vi Khiic nghicu Me. Ti cung tde bo lurong
+0.256	0.837	0.535	Thien Dong Ti Hpi cht, Ngo hdm Sinu Mi thweomg
+0.257	0.816	0.542	Litm Trinh hi Than Din, deo hoa hiru hitm phurmg
+0.257	0.792	0.517	Thitn Phi oo ham dia, Mao Ti Thdmn binh thong
+0.256	0.766	0.485	Nguyet h Hoi Ti Sinu, Mo Thin Ti o quang
+0.257	0.742	0.567	Tham Lang nghi nhap M6. Than Din lec hdm phoromg
+0.257	0.717	0.497	Cr Mon hi kim mpc. Thin Tudt vi hung duong
+0.257	0.693	0.552	Thien Tubng da mitiu dia, duy hitm Mao Dtu phing
+0.257	0.668	0.550	Thien Lwong difc de mitu, Ti Than Hpi hdm thuromg
+0.257	0.644	0.480	ThAt Sat hilm Ti Hpi, du cung giai cat tuomg
+0.257	0.619	0.485	Phd Quan ki Mao DAu, loi hi Ty Nge phiong
+0.257	0.593	0.526	Xurong Khsic hi loin cuc,ham ou hod pitm huong
+0.257	0.570	0.480	Hod Linh ty nghi hod, thurj cuc kith tai womg
+0.257	0.545	0.499	Kinh Duong hl Tie M6, hie Inong khi bit durmg
+0.257	0.521	0.452	Dd La difc nghi M6. ti manh idlc od lnomg
+0.257	0.494	0.466	Hod LAc ki nir irong hi cu Din Thin aheong
+0.257	0.470	0.507	Hod Quyth nghi Sins Tudl, dry k Hir sll huong
+0.255	0.445	0.528	Hod Khow hl Than Sinu, Kitp Khing dpi blt hnomg
+0.254	0.421	0.467	Hod Ki Hl Ty Stnu, hod cuc thiem ai thong
+0.255	0.398	0.546	Hinh Ditu nghi thurj mdc, Nhdm Miti vi Mf taeing
+0.254	0.372	0.510	Loen Hi Sinu Tuft Hgi, hyna hl toe dong plong
+0.254	0.348	0.455	Chue tinh Iri hi ki, dodn lodm te tixh hong
+0.167	0.061	0.252	IAe TWntN GLAI I CAP

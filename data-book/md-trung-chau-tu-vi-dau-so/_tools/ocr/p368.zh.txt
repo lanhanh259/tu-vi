@@ -1,0 +1,36 @@
+0.200	0.920	0.636	Thai Am rat ua co Thai Duong dong dk. chu vf so nhue
+0.122	0.897	0.716	san. Nhung neu Thai Durog Hoa Ki hode Thai Am Hoa Ku th d
+0.124	0.874	0.716	ve trong nha co nhieu nguoi gia co doc khong con chau New spaw
+0.124	0.853	0.718	tinh. Thien Hinh, Dai Hao cing hai hop. thi chiu vE gia mrach bea
+0.124	0.830	0.716	kien hung lien mien, nhitu benh dau, nhieu dieu beng thi phu bot
+0.124	0.804	0.372	c rinh canh cha me con cai chia li.
+0.203	0.788	0.643	Thai Am co Loe Ton, Hioa Loc d6ng di hoac hai chutu dhe w
+0.126	0.764	0.640	mua nhieu dia san, rat nen mua nong trai, dat dai co ao. hd.
+0.203	0.743	0.645	Thai Am co Dia Khong Dia Kiep, Dai Hiao hoi chieiu oe
+0.125	0.718	0.723	dia san bi pha tan: co Kinh Duong, Da La, Hoa Tinh, Linh Tinh ie
+0.124	0.693	0.341	chieu, thi nha cira de bi hoa tai.
+0.201	0.672	0.647	Thai Am gap sat tinh, lai BAp Thien Hiank, Dal Hao. Bip tieo
+0.125	0.650	0.725	Van Khdic Hoa Ki. de phiong nha d bi trom vieng. Neu Bip Kitpsx
+0.127	0.626	0.586	Am Sat dbng do. chu vE nen ae phong nha o bi cvrop.
+0.205	0.604	0.645	Thai Am gap sat tinh. Dai Hao, lai co Thien Nguyel ding &i
+0.125	0.579	0.459	chi va trong nha nhieu nguoi bi benh rat.
+0.203	0.531	0.166	（9） Tham Lang
+0.205	0.511	0.651	Tham Lang o cung difin trach la sao ac, chi vei hao tan hatk
+0.125	0.487	0.731	tu tan bat thurimg Vi vay, thbng thuimg chu vE ong bia cha me Lhing
+0.125	0.464	0.598	co dat dai nha cira de lai, hoilc co ma khong gitr durps.
+0.211	0.440	0.647	Tham Lang nhap mieu, co Hba Tinh hofc Linh Tinh dfeg ln
+0.125	0.416	0.733	hay hbi chiteu, chi vE co the tyr mua rha cira. Co ditu, rhao b sta
+0.127	0.392	0.731	khuyet difm. hoac da timg tu b6, sira chira. NEu lai co them Du
+0.127	0.368	0.735	Khong, Dia Kiep. Dai Hao vi tir sat tirh hbi chieu hodc d6rng i盒
+0.123	0.344	0.737	chi vE hoa hoan, holc binh deo.trom curop: gap Hbo Tinh Smg a
+0.127	0.321	0.565	thi cang ding Bap Linh Tinh d5ng d6 thi nhe hom.
+0.207	0.297	0.653	Neu d trong tinh hinh thuat o tren ma ding thiort on ser aa
+0.127	0.274	0.733	hai chieu thi chi chi vE bi mot phen hu vis.chu khoing Ltn guen Se
+0.127	0.254	0.224	nha a cia menh tao.
+0.205	0.226	0.658	Tham Lang Hoa Ki, chi vE vi nha cira ma by nhiku bu st
+0.127	0.201	0.736	dhi phi, Tham Lang rat ura co Hoa Lf, His Quyin Hou Kitea ie
+0.124	0.180	0.550	Ton hoi chifu, chu vE menh tao co nhifu dia sin.
+0.207	0.153	0.660	Neu co Hdng Loan. Thien Hi, Long Tri, Phurms Cx b
+0.122	0.130	0.743	chtfu thi nha o sim sang dep de. Co Hoe Tih. Linh Tirkh Cine w
+0.124	0.112	0.299	dt,thi nha ci Kom va dep.
+0.124	0.068	0.247	NIRAM THUIGI GIAM ICAP

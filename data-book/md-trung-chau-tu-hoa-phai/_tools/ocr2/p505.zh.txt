@@ -1,0 +1,31 @@
+0.308	0.918	0.387	hose chic thuyet than bi, neu ho chim dim trong a6 thi cing khing
+0.308	0.896	0.387	phii la chuyin xfu, Nguoi cung tit ach o6 Dia Kitp, Dia Khong cing
+0.310	0.874	0.385	c6 tinh chat giong nhur trin, do thanh tam cung nhu nihau, nhumg
+0.308	0.850	0.387	phuong thirc bifu hitn khhc vi truing hop cung minh co hai thin
+0.349	0.810	0.346	Dis Kitp, Dia Khong khing c6 luc cing kich chi dong: neu
+0.308	0.788	0.387	cung mnenh khong co ching. mi roi vho cung khic. thi cing giong
+0.308	0.768	0.385	ahur nha Lin cin co -din Jor-， chi cin khong dap phiai thi se khong ni.
+0.308	0.744	0.385	Nhung truing hop c6 Kinh Duong, Di La, Hba Tinh, Linh Tinh thi/
+0.308	0.724	0.385	khsc, ngooi trir thic dung tifp xic lh n5, d5 wof d5i cung ching, con
+0.308	0.699	0.385	co luc cing kich giGing nhur dan phia. phi dant Ntu trong cing mor
+0.308	0.680	0.385	cung ma thaiy Kinh Duong, Dh La, Hoa Tinh, Linh Tinh, them vio
+0.305	0.657	0.387	Dia Kitp hotc Dia Khong: thi cung niy ding la cyc ki "nbo rhier"，
+0.310	0.635	0.382	Tnuoc tien chung se lam giam tinh chit von co cua cht tinlh va chc sao
+0.308	0.613	0.385	khic: cing Jam gidm tinh beo nguoc cia hung tinh, va thim vio luc
+0.308	0.591	0.382	pha hogi cia ching. VE todn thE, vin lha xfu nhieu hom "aot
+0.308	0.567	0.385	Nhung Nic lujn mfnh, cin phll lumn dinh mdke d6 khkc bift giia
+0.308	0.545	0.385	“xdu" vo "so". Do tinh chlt cis Dia Kkfp, Dia Khong Ih khong bi
+0.308	0.524	0.385	xung kich thi se khong phin kich, nin khing phom diin tinh chat
+0.305	0.503	0.064	nhin ckc！
+0.344	0.480	0.351	Neu d cung tai bach thiy Dia Kip, thi se thifiu tinh cha dong
+0.308	0.458	0.385	ho hho, cha dong tranh tho. V cung tai bach la cira ngo giao dich，
+0.308	0.436	0.385	cho nen co hor kiemn tien se giam bot. Vi hanth vi tao tac co tinh thien
+0.308	0.414	0.382	chsip, cho nin cach kitim tifn co nhifu so sbt. Neu cung quan I6c thay
+0.305	0.391	0.390	Dia Kiep, Dia Khong, se chi ve lam vifc thieu tich cuc. cing khong
+0.308	0.370	0.385	gidi canh tranh, md con tg Lim kho bin thin do cs chip kitih giti cia
+0.308	0.348	0.385	minh; nhifu Nic ngiu nhitn co g ruing sing tao dic dio, thich hop
+0.308	0.325	0.387	voi nhing nghe nghitp holc chikc vi it ngubi chi y. Dia Kitp, Dia
+0.308	0.303	0.385	Khing o cung quan Ic, thuing thuing se lien luy den ban thin，
+0.308	0.283	0.387	khiein menh tao hay khen la tuyft difu nhung khing tien toi. Truing
+0.308	0.259	0.385	hop Dia Kicp, Dia Khong o cung dien trach, thuing thay hien tuong
+0.308	0.241	0.290	trong nhh bi ro ri nudc, duing ing nubc bi tac npin.

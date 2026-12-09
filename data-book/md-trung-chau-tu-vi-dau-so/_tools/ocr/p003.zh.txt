@@ -1,0 +1,34 @@
+0.102	0.960	0.814	hwim wu.dat da phi nhieu, nguon nurde doi dao, Irong lich sir.diy
+0.102	0.934	0.816	la sung dai maciu binh pia phaichiem lay, con La noi li tucng de lip
+0.100	0.909	0.818	quin do Bhe dau lu nim 77U TCN.， Irucc siu di co chin vuonp treu
+0.098	0.883	0.820	is Ding Chu. Diing Hlan, Tae Nguy, Tay Tan, Bac Nguy. Tuy.
+0.097	0.858	0.821	Duong. Hiju Luong. va Hiu Duong, chon noi nay lam kinh di. v
+0.096	0.835	0.660	viy L.ac Duong duoc goi lh "Cinu trieu c6.d5”九制古都.
+0.179	0.810	0.741	Vin dai Duong. thiin van hoc vi chiem tinh hee tir phia Tay
+0.094	0.783	0.825	Vue du nhap vao Trung Quoic,da thucdiy Tinh Minh hoc cua
+0.090	0.757	0.830	Trung Qubc phat trien mot buoc Iom, tir do lich phap va bat tur sinh
+0.088	0.732	0.832	than （nam thang ngay gio sinh） tro thanh nhan to trong yeu trong
+0.088	0.706	0.832	Tinh Menh hoc. Nhing hoat dong soi noi nay chu yeu tap trungo
+0.088	0.679	0.296	Lac Duong, Trung Chau.
+0.166	0.653	0.754	Trong s6 cac Dao kinh truyEn lai tir dori Durong co Bdic Eu
+0.082	0.628	0.836	kimh 北+丝，Nant Dit kinh 北牛址，Phit thuyil Bic Da thit tinh Dim
+0.082	0.603	0.836	Mfnl kinl 佛现北斗七星延命蛙，rrong do di co nhimg ghi chip
+0.078	0.577	0.840	tuing Iin ve phurong phap bai bo sao menh chi vi sao than chi nhu
+0.078	0.550	0.840	Irong Tu Vi Dau So. Theo quan niem cia duong thoi. sao minh chu
+0.080	0.525	0.838	vi san than chu la mau chot guan trong cua kiep so nhin sinh. vi vay
+0.080	0.499	0.840	Dao gido co “Ki an le dau"新安档+，"Ki nhuromng khoa nghi"a
+0.080	0.473	0.840	新模料儀.Trong Bhc Diu Kinh con dE cap 12 cung， "Giap cat tro tinh”
+0.082	0.448	0.838	中吉助星，cho den cac cach cuc hung din den chc loai menh vin tai
+0.082	0.421	0.834	kiep nhu trong Tu Vi Dau So. Dieu nay cho thay ba cudn kinh ka tren
+0.082	0.395	0.834	co lien quan rat mat thiet voi Ti Vi Dlu So sau nay. NEu cac ban chi
+0.082	0.370	0.836	giai kinh van thbi ay con luru truyin du din ngay nay. co le ching ta
+0.082	0.344	0.838	se biet cac yeu quyet cua Tir Vi Dau So vao thari ay turomg tin hon.
+0.082	0.319	0.836	Hien tugng chon Tir Vi lam sao ton quy nhat trong 14 chu tinh co
+0.084	0.294	0.832	nguin goc ti Bdc Dail kinh 北4丝，Nam Di kinh 北4姐，trong d6 an
+0.082	0.270	0.836	chira khai niem "sb" trong HuyEn hoc, hau the goi la "Ti Vi Dau so"
+0.084	0.243	0.464	thuc su co ham y uyin nguyin cua no.
+0.172	0.218	0.744	Sau thoi Bac Tong, cac he thbing tinh menh hoc din din hoin
+0.084	0.193	0.834	thien, Nga Tinh thuat （birc That Chinh Tur Du） va Ti Binh thuat
+0.086	0.168	0.830	（khoa menh li Ti Tru） da phat trien thanh hai lunu phai Tinh Menh
+0.088	0.142	0.828	hox lim o Trung Qu6c. Trong do. Ngo tinh thuit phai Cam Duong
+0.086	0.076	0.460	'M* Eul nghi i& eing too clu an trong Dpe gio.

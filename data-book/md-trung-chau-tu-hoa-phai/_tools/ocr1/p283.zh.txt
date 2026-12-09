@@ -1,0 +1,34 @@
+0.212	0.918	0.576	nir phi Hba Loc nhap cung tai bach, phi H6a Ki nhap cung phu mau，
+0.216	0.895	0.576	la y tuong: menh tao se hao ton tfen bec （vi cung tir nir con la cung wi
+0.216	0.875	0.576	tieu xai, chi ra）. Lic "nguoi tieu xai" dura tay ra phia "cung tai bach"
+0.216	0.852	0.576	（chi ve cira ngo kifm tfen）， se it thiy ho dura tien ra ma phian nhieu la
+0.212	0.828	0.580	thay can tien; hu6ng hit, nguyin nghia cta n6 la: d6i tugng dao hoa
+0.216	0.808	0.576	c tam duc ve tfen tai）. Theo nguyin thc "Loc di theo Ki"， di dai
+0.212	0.783	0.580	tuong dao hoa rot tien bac vao de gitp strc, menh tao cing se thiet
+0.208	0.762	0.480	hai ma khong thay. hoic va ba, khong aiu gitip duocgi.
+0.271	0.740	0.520	•U ng dung Ii thuyEt nay vao vifc luan doin hop tac sr
+0.212	0.652	0.335	tao ma ban hop thc Jam an se tham bai.
+0.271	0.607	0.435	（5） Cung tai bach phi H6a Ki nhap cung phu miu：
+0.271	0.585	0.520	• Se bi tinh trang that nghifp tom thdi, tien do or nghitp sip
+0.212	0.563	0.201	nhitu song gio trdc tro.
+0.271	0.538	0.520	•Ki ning muu sinh khong theo kip thios dal, tal vin khong
+0.212	0.518	0.294	nhurg, de roi vlo canh ting quin.
+0.271	0.497	0.520	• Se xuit hifn loi dim dai. phong cach xir sw phi nghim; neu
+0.212	0.475	0.580	thien chtp. co the roi vio tinh trang kho thu xtp tan cuc: cang co the
+0.212	0.452	0.580	xult hifn tinh trang "luong bal cau thuong". t0n hal ngubi ma cang
+0.212	0.428	0.152	bit lgi cho minh.
+0.279	0.405	0.506	• Tinh trang tai chinh khong dugc tot, co the bi no xiu hoh
+0.219	0.385	0.565	am sup d6 gia sin cia nguoi ta, thim chi tinh hinh co lien quan dar
+0.212	0.360	0.097	song than.
+0.271	0.338	0.316	• Vi qus lao luc ma t6n hgi sic khbe.
+0.271	0.317	0.520	• Khong nen tu kinh doanh buon bin, vi tinh hinh tai chinh se
+0.208	0.297	0.375	khong duoe tot, kho xoay chuytn ving van.
+0.271	0.273	0.520	• Mot ngubi trong song than, hosc menh tgo, co the bi benh
+0.208	0.250	0.584	tat baim sinh, trong giai dogn trubng thanh hosc vi gus lao Iuc ma
+0.212	0.228	0.138	benh boc phit.
+0.271	0.205	0.520	• Nen tranh chuyen vay muon tfen bac voi ban be hay gia
+0.216	0.185	0.520	dinh, neu khong se vi chuyen tien bac ma ton thuong tinh cam.
+0.275	0.163	0.513	• Lic xay ra tinh hinh kho khin trong vifc xoay chuy Ein wSn
+0.212	0.140	0.580	litng, hosc thay nguy co ve tai chinh, cing co the dinh daing den gin
+0.212	0.092	0.030	-0-
+0.494	0.097	0.301	TRLNG CHAU TI/ VI DAUSO-T（HOA PHAT

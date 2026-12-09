@@ -1,0 +1,25 @@
+0.308	0.919	0.385	nhumg neu la khat vong ve tien d5 su nghip, thi se ding cim titr
+0.308	0.899	0.385	toi phia tru6e. Cho nen bitin 4ing cia Tham Lang khong chi la phan
+0.308	0.877	0.177	Gng trong mdi trvong Lam vifd
+0.349	0.855	0.344	Co thuyet cho ring, Iic hanh han din cung That Sat tpa thi，
+0.305	0.833	0.390	can cung la Quy （Phd Quin Hoo Lic, Tham Lang H6a KI） se thay
+0.308	0.815	0.385	pha bai? Li bai cuc? Thuc ra luin minh va luin van cin phai xem xel
+0.308	0.795	0.133	tir gte dihn ngon cia nd，
+0.315	0.753	0.028	1ENP
+0.310	0.685	0.023	4-M
+0.664	0.576	0.026	TAT
+0.305	0.556	0.051	關”
+0.597	0.503	0.023	1-34
+0.310	0.471	0.054	翡。
+0.482	0.391	0.033	H.35
+0.346	0.347	0.346	“Sdt Pha Tham' trong minh bin Diu S5 luon luon o phuong
+0.308	0.327	0.385	tam hop: con trong, 10 can cung （Giip, At, Binh, Dinh...）， ti hba cia
+0.308	0.305	0.385	can Quy La Phs Quin Hoa LAe, Cu Miin Hba QuyEn, Thai Am H6a
+0.305	0.281	0.385	Khoa, Tham Lang H6a Ki Lic hinh han dihn oung co can Quy, neul
+0.305	0.261	0.387	sa0 toa thi la mit sao trong "Sat Phi Tham （hai sao con lai tat nhitn
+0.308	0.237	0.382	sE thay o tam phuong）. Liy dai vin That Sat Lam vi du, Pha Quin
+0.305	0.217	0.385	Hoa Lie, Tham Lang H6a Ki deu o "ngi cung' cia dai vin, cho nen
+0.305	0.194	0.387	dai vin nay tuy se thay vin the bithn ding thing trim voi bien do
+0.305	0.175	0.385	khs Nom, nhumng vian co the thi tritn hsc to tsc, vian co thi co thnu
+0.305	0.153	0.385	hoach, la lpi nhieu hom tF hai, dupe nhifu hom mnst. Do cung tam hop
+0.664	0.116	0.023	469

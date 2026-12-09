@@ -1,0 +1,34 @@
+0.187	0.961	0.460	Thuật ngõ co bản dùng trong sách này:
+0.181	0.912	0.725	- Han cũng (cung gối): tươ cung chu về việt dang xem. Nhur
+0.101	0.887	0.678	vem tiền tải là cũng lải bạch, cung lài bạch tức là bản cụng
+0.179	0.863	0.577	- Bình nhân: sao ở vào cung thuộc loại trung tinh.
+0.181	0.837	0.725	- Cũng chiêu (vây chiếu): sao gặp ở đềi cung. Như Thất Sảt
+0.099	0.812	0.803	lọa thú, đội cung la "Từ Vi, Thiên Phú": goi là "Tư Vi, Thiên Phu"
+0.096	0.786	0.631	cung chiu Thật bôt. Con goi là "triểu củng" (chấu về).
+0.179	0.764	0.727	- Chính diệu: la chi 14 sao Tử Vi, Thiên Co, Thái Dương. Vũ
+0.097	0.740	0.809	Khúc, Thiên Đông, Liêm Trinh, Thiên Phú, Thái Âm, Tham Lang Cự
+0.094	0.712	0.628	Môn, Thiên Tưởng Thien Lương, Thất Sát, Phá Quản,
+0.177	0.687	0.729	• Nảo hoa chu tinh (các sao đảo hoa): là chi 6 sao Hỗng Loan,
+0.094	0.661	0.809	Thiên Ha, Hàm Tri (con gọi là Đảo Hoa Sät). Đại Hao, Thiên Diêu,
+0.094	0.636	0.809	Mộc Dục Liêm Trinh và Tham Lang cũng có tính chất đão hoa,
+0.094	0.610	0.345	nhung đã xép vào chinh diệu.
+0.177	0.586	0.727	- Đối cung (cung đổi diện): là cung đổi nhau với bán cung, có
+0.094	0.560	0.809	quan hề "iục xung". Như Ti Ngọ xung nhau, cung Tỉ và cung Ngọ là
+0.094	0.535	0.216	đói cung của nhau
+0.179	0.509	0.725	- Đong độ (cũng đên một cung): các sao cũng bay vào một
+0.097	0.486	0.809	cung. Như ngoài Thất Sát tọa thủ, trong cung còn gặp Lộc Tôn, gọi là
+0.097	0.461	0.811	"Thất Sát có Lộc Tôn đông độ", hay gọi là "Thất Sát đồng độ với Lộc
+0.101	0.439	0.062	Tön".
+0.181	0.410	0.725	• Giáp cung: hai sao ở lân cung của bản cung, gọi là giáp
+0.099	0.385	0.809	cung. Như cung Dẫn có Vũ Khúc Hóa Kị, Kinh Dương ở cung Mão,
+0.101	0.360	0.700	Đã La ở cung Sưu, tức là Kinh Dương và Đã La giáp Hòa Kị.
+0.181	0.335	0.542	• Hao diệu (sao hao): là chi Đại Hao, Tiếu Hao.
+0.180	0.311	0.723	- Hình diệu (sao hình): là chi Kinh Dương Thiên Hình, Quan
+0.099	0.284	0.809	Phi, Hạch Hũ, là các sao mang lại điều không may từ chỉnh diện,
+0.097	0.262	0.121	công khai
+0.178	0.234	0.727	- Hóa diệu (sao hóa): là chi bốn sao Hóa Lộc, Hóa Quyền, Hóa
+0.100	0.211	0.158	Khoa, Hóa Ki
+0.178	0.183	0.728	- Hội chiều (hội họp): các sao gặp ở cung tam hợp, như Thất
+0.096	0.158	0.808	Sát loa thủ cung Thân, Tham Lang tọa cung Thin, Phá Quản tọa cung
+0.092	0.118	0.035	25
+0.455	0.118	0.446	TRUNG CHÂU TỨ VI ĐẦU SỐ - TAM HỌP PHẢI

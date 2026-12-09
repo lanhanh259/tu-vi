@@ -1,0 +1,31 @@
+0.216	0.918	0.394	10.1.LUAN DOAN HON NHAN TiNH CAM
+0.275	0.873	0.390	10.1.1. Phi cung hoa tugog cia cung phu the
+0.275	0.830	0.513	Nguyen tac luin doin hon nhan tinh cam, thong thuing lay
+0.216	0.808	0.572	cung phu the lam chi, nhumng cung phu the co ba loat: nguyin cuc，
+0.216	0.787	0.349	dai van, luu nien, Iiy loai nao lam chuain？
+0.271	0.763	0.520	（1） Cung phu the cia nguyen cuc, cung phu the cia dei vin，
+0.216	0.742	0.572	cung phu the ctia luru nien, mot Ia thien ban, hai Ia dia ban, ba la
+0.216	0.720	0.572	nhan ban. Day Ia "thien dia nhan". Thien bin thubc tuong khong
+0.216	0.698	0.572	gian: dia bin thube turong thei gian; nhan bin thuoc tugng img s6.
+0.216	0.678	0.572	Trong Bic phai Tir Vi Dfu St noi chung, trong Kham Thien mon noi
+0.216	0.653	0.572	rieng, deu theo nguyEn tac thien nhin hop nhat, dung dia lam trung
+0.216	0.632	0.576	gian; tic dai vin phai quy vt nguyen cuc dE lly tuong ma img st 6
+0.216	0.612	0.572	Iuru nien, luru nien phai quy vt nguyinr cuc nhung liy doi vin de
+0.216	0.587	0.572	phin bift: cang viy, luu nguyet phai quy ve dai vin, nhug Liy luu
+0.216	0.565	0.572	nien de phin bift; niher vay mdi co the noi "oo tuong &t phai c var"，
+0.216	0.543	0.245	mh khong roi vio cho mo ho.
+0.275	0.522	0.513	（2） Mbi mot cung diu phan ba clp. mot chp quin mot chp，
+0.216	0.498	0.572	day Ih thie tu Ion nhd. Tir hoa cia nguyen cuc quy vie menh bin
+0.216	0.477	0.572	nguyin cuc, la turong thuoc cich cuc; Iic tur hoa cia nguyen cuc gip
+0.216	0.453	0.572	tre hoa caa hinh han doi vin holc luu nien mol dng cht hung: lic tr
+0.216	0.433	0.572	hoa cia dai van gip tr hba cia hanh han Iuru nifn hole Iuu nguyet
+0.216	0.408	0.572	mdi dmng cht hung: Idic tr hoa cia luru nien gip tt hoa cia hanth han
+0.216	0.387	0.572	Iuru nguyet hose luu nhat moi umng cat hung. Koi xem ban hoi goc do
+0.216	0.367	0.572	nao? Hoi vi cach cuc cia ngubi phbi ngau? Hoi ve tinh cam ve
+0.219	0.343	0.565	chong trong dai vin niy? Hoi ve tinh cam vg chong trong luu nien
+0.216	0.323	0.457	nay? Lic do moi o can cir de chon csp nao Lam chuain.
+0.271	0.278	0.517	Theo Kham Thien mon， "cach chi la "tugng"， khong co cat
+0.216	0.257	0.572	hung, co tuoing roi at se co sur vit cia n6, cat hung hoa phic phai doi
+0.216	0.235	0.242	den hanh han moi hien hien.
+0.216	0.115	0.030	750
+0.487	0.122	0.297	TRUING CHAU TU MI DAU SO -TEHOA PHAI

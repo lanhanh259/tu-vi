@@ -1,0 +1,37 @@
+0.131	0.935	0.425	3.2. TÓM TÁT VỀ CHƯ TINH HÌ KỊ
+0.211	0.890	0.187	3.2.1. Chính diệu
+0.209	0.869	0.084	- Từ Vi
+0.211	0.845	0.647	Là chủ tinh của Bắc Đầu, âm thổ, hóa "tôn quý", là chủ quan
+0.131	0.823	0.045	lộc.
+0.214	0.800	0.647	Ưa các sao cát, ưa nhất là Thiên Phủ, Thiên Tướng; ưa ở ba
+0.133	0.777	0.485	cung Sưu, Mùi, Ngọ; kị ở hai cung Thìn, Tuất.
+0.211	0.754	0.647	Ghét các sao hung, ghét nhất là Tham Lang, Phá Quân; không
+0.133	0.730	0.349	kị Hoa Tinh, Linh Tinh, Thất Sát.
+0.211	0.709	0.647	Cát thì chủ về độ lượng, hung thì chủ về dễ nhiễm xấu; có thể
+0.133	0.685	0.168	hoa giải tai ách.
+0.209	0.666	0.123	- Thiên Cơ
+0.211	0.641	0.647	Là sao thuộc Nam Đầu, âm mộc, hóa "thiện" (khéo), là chủ
+0.133	0.618	0.113	huynh đệ.
+0.211	0.595	0.626	Ưa các sao cát; ưa ở các cung Tí, Ngọ, Mão, Dậu, Dần, Thìn.
+0.211	0.573	0.585	Kị các sao hung, kị nhất là Cự Môn; kị ở cung Sửu, Mùi.
+0.211	0.550	0.647	Cát thì chủ về trí tuệ, hung thì chủ về mơ tưởng, khéo điều
+0.133	0.528	0.049	hòa.
+0.207	0.505	0.156	- Thái Dương
+0.211	0.484	0.647	Là chủ tinh của Trung Thiên, dương hỏa, hóa "quý", là chủ
+0.133	0.458	0.100	quan lộc.
+0.211	0.438	0.648	Ưa các sao cát, nhất là Thái Âm; ưa ở các cung Mão, Thìn, Ti,
+0.133	0.414	0.058	Ngọ.
+0.211	0.392	0.647	Kị các sao hung, kị nhất là Cự Môn; kị ở các cung Dậu, Tuất,
+0.131	0.368	0.088	Hợi, Tí.
+0.209	0.347	0.647	Cát thì chủ về phách lực, hung thì chủ về phù hoa; khéo bao
+0.129	0.323	0.076	dung.
+0.207	0.302	0.121	- Vũ Khúc
+0.209	0.280	0.569	Là sao của Bắc Đầu, âm kim, hóa "tài", là chủ tài bạch.
+0.209	0.258	0.645	Ưa các sao cát; ưa nhất là Thiên Phủ, Thiên Tướng, Văn
+0.129	0.234	0.727	Xương, Văn Khúc; lợi cho người sinh vào năm Tứ Mộ, người sinh ở
+0.129	0.211	0.166	hướng tây bắc.
+0.201	0.190	0.653	Kị các sao hung, kị nhất là Phá Quân, Hoa Tinh, Linh Tinh;
+0.131	0.167	0.723	không sợ Kinh Dương, Đà La; bất lợi cho người sinh ở hướng đông
+0.131	0.145	0.060	nam.
+0.131	0.100	0.236	KHÂM THIÊN GIẢM BÍ CÁP
+0.801	0.095	0.045	145

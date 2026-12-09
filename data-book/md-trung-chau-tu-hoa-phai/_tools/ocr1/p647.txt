@@ -1,0 +1,35 @@
+0.212	0.920	0.420	quan lộc, là ý tượng: sự nghiệp bình ăn, thuận lợi.
+0.271	0.897	0.420	(3) Cung phu thê phí Hóa Khoa nhập cung mệnh:
+0.271	0.875	0.520	Là ý tượng: tinh cảm vợ chông tốt đẹp, đối xử với nhau hòa
+0.212	0.852	0.416	họp, vợ chồng đều có duyên với người khác giới.
+0.275	0.830	0.428	(4) Cung tài bạch phi Hóa Khoa nhập cung phu thê
+0.271	0.810	0.513	Là ý tượng: tiên bạc bình ổn, người phối ngẫu là quý nhân
+0.212	0.785	0.580	cách cục thích hợp đi làm hưởng lương, làm ăn binh ốn, phần lón
+0.212	0.763	0.580	đêu không thâm võn (với điều kiện tuyến "phu quan" không được
+0.212	0.742	0.071	tự hóa).
+0.271	0.695	0.517	Loại phi cung hóa tượng này phải chia thành hai góc độ khác
+0.216	0.677	0.532	nhau để luận giải, hơn nữa, có tự hóa thì sẽ có biến hóa thay đối.
+0.268	0.652	0.398	- Lấy cung mệnh và cung phu thê để luận giải:
+0.271	0.630	0.520	Cung mệnh phi Hóa Khoa nhập cung phu thê, cung phu thê
+0.212	0.608	0.580	cũng phi Hóa Khoa nhập cung mệnh, là ý tượng: tinh duyên của
+0.216	0.585	0.576	mệnh tạo và người phối ngàu tuy khá đẹp, nhưng cung phu thể tự
+0.212	0.563	0.580	Hóa Quyền và tự Hón Kị, nên chủ về cá tính của người phối ngẫu
+0.212	0.542	0.580	khá mạnh, tính tinh hấp tấp, nóng nảy, ưa ganh đua, không chịu
+0.212	0.518	0.580	thua ai, còn dễ trở mặt, có lí thì nói không rõ, lại nỗi giận lên mà gây
+0.212	0.495	0.580	gồ. Tự Hóa Quyền và tự Hóa Kị sẽ mang đến cung quan lộc rồi quay
+0.212	0.472	0.580	lại xung cung phu thê, là ý tượng: sẽ ảnh hướng đến tình cảm và
+0.212	0.450	0.234	cách đối đãi giữa vợ chồng.
+0.271	0.428	0.413	- Lấy cung tài bạch và cung phu thê để luận giải:
+0.216	0.407	0.576	Cung phu thê là cung vị thiên di của cung quan lộc, là ý tượng: sự
+0.212	0.385	0.580	nghiệp mở rộng ở bên ngoài. Cung tài bạch phí Hóa Khoa nhập cung
+0.212	0.362	0.580	phu thê, là ý tượng: sự nghiệp ở bên ngoài hay công việc kiếm tiên
+0.212	0.338	0.580	bình ốn. Nhưng cung phu thê tự Hóa Quyền và tự Hóa Kị là hay nối
+0.212	0.317	0.580	giận lên mà gây gỏ; tự Hóa Quyền và tự Hóa Kị sẽ mang đến cung
+0.212	0.295	0.580	quan lộc, về công việc thường chi uống phí sức lực, làm nhiều mà
+0.212	0.272	0.580	hưởng ít, dễ gặp sóng gió, vất và mà thu hoạch không được bao
+0.212	0.250	0.052	nhiêu
+0.268	0.213	0.156	(2) Vi dụ thực tế:
+0.275	0.192	0.513	Giá thiết cung phúc đức có Hóa Kị [năm sinh] tọa thủ, lại phi
+0.216	0.170	0.546	Hóa Kị nhập cung tài bạch, phi Hóa Kị này có ảnh hưởng thế nào?
+0.271	0.148	0.520	Thực ra văn đề này thuộc về quan niệm căn bản của phi tinh
+0.491	0.095	0.301	TRUNG CHẢU TẾ VỊ ĐẦU SỐ - TẾ HÓA PHAI

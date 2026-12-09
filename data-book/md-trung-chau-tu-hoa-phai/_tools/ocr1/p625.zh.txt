@@ -1,0 +1,28 @@
+0.275	0.918	0.513	Cung phu the cia dai van hay Iuu nien phi H6a Ki nhap cung
+0.212	0.898	0.494	tar ach cia nguyen cuc,di cai va kon van khong theli hon.
+0.271	0.855	0.435	（3） Cung phu the phi H6a Ki nhip cung phu miu：
+0.275	0.832	0.509	Hoa Ki nhap cung phu mau, vi xung cung tit ach, nen vo
+0.219	0.810	0.565	hing gin nhau it ma xa nhau rhitu: vi "Ki xung" la va duyin, xung
+0.212	0.787	0.576	cung tat ach, chi ve tinh hinh tu tan. Neu xung cung menbh thi chi ve
+0.216	0.765	0.494	vin de ca tinh, tirc Ja ca tinh cia hai nguoi khong hop nhau.
+0.268	0.743	0.517	NEu cung phu the cin dai van hay Iuru nien phi H6a Ki xung
+0.212	0.720	0.576	aung it iich cia nguyin cuc, trong dgi vin nay hay trong nam niy.
+0.212	0.698	0.312	neu vg chong cai vi thi c6 the li hon.
+0.275	0.543	0.509	Niu cung menh phi Hon Loc nhap cung huynt de, dhid vi
+0.219	0.522	0.565	Ihain thiet voi anh em. Nhung vin phai xem n6 phi H6a Ki nhap
+0.216	0.498	0.509	cung nho, vi Loc phai phin biet Ia "Loc nhip"hay "Loc xuai”.
+0.271	0.477	0.513	Niu Loe xuit, chi va tien bac xult ra: neu Ldc nhap, chi vi
+0.216	0.455	0.126	kitm tien vho.
+0.275	0.408	0.394	（5） Cung menh phi H6a Ki nhap cung phu the：
+0.275	0.388	0.509	Chi ve "mdc ne^ ngwoi phdi ngiu, vi nguoil phoi ngiu ma
+0.216	0.367	0.569	vist vi, bi lo hitp dhp. xem thuong. Do H6a Ki chi ve "dinh vio"，
+0.212	0.343	0.576	cho nen dsi vsi ngubi phoi ngiu chuyin gi menh tao cing phii lo
+0.216	0.320	0.572	lieu, nhur an uong y phuc, kitu toc, v.w.. mbu ngubi nay nhat dinh
+0.212	0.298	0.338	se co nguoi phoi ngiu din de"doi no".
+0.268	0.255	0.520	（6） Cung menh phi H6a Ki nhap cung phu the, cung phu the
+0.216	0.233	0.126	Iai tu H6a Ki：
+0.279	0.210	0.502	Cung menh phi H6a Ki nhap cung phu the, cung phu the lai
+0.223	0.188	0.558	w H6a Ki bieu thi menh tao "dinh vao" ngubi phoi ngau, rat yeu ho
+0.216	0.165	0.572	nhung do dbi ruong tu HGa Ki. nin ho khong thich doi d nha, naiu
+0.216	0.145	0.572	menh tao ray ra thi ho ching li gi den menh tao ma bo di: ve chiong
+0.491	0.100	0.294	TRLNG CHAUTE VI DAU SO-TY HOA PHA

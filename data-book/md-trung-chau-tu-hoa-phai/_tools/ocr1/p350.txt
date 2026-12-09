@@ -1,0 +1,26 @@
+0.208	0.918	0.580	dễ bị người giật tiền; công việc hay sự nghiệp của mệnh tạo gặp
+0.208	0.898	0.572	nhiều cơ hội tốt, có không gian để phát triển, có thể làm ăn mua bán.
+0.271	0.852	0.416	Cung phu thê phi Hóa Lộc nhập cung quan lộc:
+0.271	0.830	0.517	Người phối ngẫu rất có duyên với người chung quanh, quan
+0.212	0.808	0.580	tâm sự nghiệp của mệnh tạo, có trợ lực cho sự nghiệp của mệnh tạo:
+0.208	0.785	0.584	người phối ngẫu nặng tinh thăn sự nghiệp, có hứng thú với nhiều
+0.208	0.763	0.584	lãnh vực, công việc hay sự nghiệp đều vừa ý, vui vẻ trong công việc.
+0.212	0.743	0.472	làm việc bận rộn, đi làm có lương cao, thăng tiến nhanh.
+0.271	0.697	0.424	Cung phu thê phi Hóa Lộc nhập cung điên trạch:
+0.271	0.677	0.520	Người phối ngẫu rất chấm lo cho gia đình, rất có duyên với
+0.212	0.652	0.580	người khác giới, nhiều bạn bè, cuộc sống vợ chồng khá hạnh phúc.
+0.212	0.632	0.580	Hoàn cảnh công việc hay sự nghiệp của mệnh tạo khá tốt đẹp, có
+0.212	0.607	0.093	phát triên.
+0.271	0.563	0.416	Cung phu thê phí Hóa Lộc nhập cung phúc đức:
+0.268	0.543	0.524	Người phối ngẫu có phúc khi, được hưởng thụ, cuộc sống vợ
+0.212	0.518	0.576	chồng khá hạnh phúc, người phối ngẫu có sự nghiệp riêng của mình,
+0.212	0.493	0.372	còn có thế chỉ viện tiên bạc cho mệnh tạo.
+0.271	0.342	0.290	(2) Cung phu thê phí Hóa quyền:
+0.275	0.297	0.413	Cung phu thê phi Hóa Quyền nhập cung mệnh:
+0.268	0.277	0.524	Người phối ngẫu có thế mạnh, sẽ quản thúc mệnh tạo, giữa
+0.212	0.252	0.580	vợ chồng dễ có tranh chấp; lúc người phối ngẫu ra bên ngoài, đêu có
+0.223	0.230	0.561	nục tiêu rõ ràng, khá chủ động, tích cực; về sự nghiệp hay công việc
+0.223	0.208	0.457	lêu có tác phong hành sự quả quyết, rõ ràng và mau lẹ.
+0.279	0.163	0.435	Cung phu thê phi Hóa Quyền nhập cung huynh đệ:
+0.275	0.142	0.513	Người phối ngẫu nắm quyền về sinh kế gia dình, thường có
+0.212	0.098	0.160	KHÂM THIÊN BI NGHI

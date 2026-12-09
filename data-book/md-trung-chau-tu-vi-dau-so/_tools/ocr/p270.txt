@@ -1,0 +1,35 @@
+0.183	0.932	0.616	Văn Xương có Thái Cơ, Thái Âm đồng độ, chủ vẽ xinh đẹp.
+0.184	0.911	0.639	Văn Xương ưa đồng cung với Tử Vi, Thiên Phú, Thái Dương.
+0.107	0.890	0.721	Thái Âm, Thiên Tưởng, Văn Khúc, Tả Phụ, Hữu Bật, Thiên Khôi.
+0.109	0.868	0.122	Thiên Việt.
+0.189	0.844	0.641	Văn Xương gặp tam hóa cát thì chủ về phú quý. Văn Xương
+0.111	0.822	0.721	không ưa Hữn Bật, Liêm Trinh, Phá Quân, tứ sát, Địa Không, Địa
+0.111	0.800	0.150	Kiếp, Hoa Kị.
+0.193	0.777	0.639	Văn Xương gặp Liêm Trinh, chủ về có tinh nhân bên ngoài
+0.113	0.756	0.725	Gặp Phá Quân, người phối ngẫu vất và. Văn Xương Hóa Kị, về hón
+0.113	0.733	0.228	nhân thiếu học thức.
+0.195	0.709	0.647	Văn Xương chủ về nhiều lần yêu đương. Gặp sát tinh cùng ở
+0.115	0.685	0.713	cung mệnh hay cung phúc đức, chủ về không cát tường, ngoại tình.
+0.195	0.642	0.134	- Văn Khúc
+0.199	0.618	0.651	Chủ về có tài ăn nói, mang tính đào hoa. Luận đoán giống
+0.119	0.592	0.136	Văn Xương.
+0.201	0.572	0.651	Văn Khúc đồng cung với Văn Xương, chủ về có nhiều tinh
+0.121	0.548	0.283	cảm thú vị ở khuê phòng.
+0.203	0.526	0.656	Văn Khúc và Văn Xương, một sao ở cung phu thê và một sao
+0.123	0.503	0.740	ở cung thiên di, chủ về người phối ngẫu dương danh ở hải ngoại,
+0.125	0.477	0.538	nhưng gặp sát tinh thì có người khác ở bên ngoài.
+0.207	0.456	0.660	Cung Tuất gặp Văn Khúc và Văn Xương, chủ về dễ chia li.
+0.125	0.430	0.460	Văn Khúc độc tọa cũng dễ chuốc đào hoa.
+0.207	0.382	0.152	- Thiên Khôi
+0.211	0.360	0.583	Chủ về người phối ngẫu có gia thế không tầm thường.
+0.211	0.338	0.662	Thiên Khôi ưa Thiên Phú, Thiên Tướng, Từ Vi, Vũ Khúc,
+0.129	0.312	0.745	Tham Lang, Phá Quân, Thái Dương, Thái Âm, Tả Phụ, Hữu Bật, Văn
+0.131	0.288	0.584	Xương, Văn Khúc, "tam hóa cát", Lộc Tồn, Thiên Mã.
+0.213	0.238	0.146	- Thiên Việt
+0.217	0.218	0.616	Có tính đào hoa, chủ về gặp quý nhân là người khác giới.
+0.217	0.195	0.663	Kị gặp Văn Xương, Văn Khúc, chủ về đào hoa, dễ có tinh
+0.135	0.164	0.183	nhân bên ngoài.
+0.220	0.145	0.331	Luận đoán giống Thiên Khôi.
+0.219	0.123	0.665	Thiên Khôi và Thiên Việt chia ra một sao nhập cung phu thê,
+0.836	0.078	0.043	273
+0.139	0.067	0.251	KHÂM THIÊN GIẢM BÍ CÁP

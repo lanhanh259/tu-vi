@@ -1,0 +1,37 @@
+0.195	0.935	0.660	"Loc hop uyen uong"， la nguoi co vang bac day nha va co
+0.127	0.911	0.727	nubc vi cao, hirc phi quy song toan. Trong xi hpi co dai, cach luan
+0.127	0.887	0.728	doan nhu vay la rat ding, nhung trong xa hoi thuong nghiep hien
+0.127	0.864	0.730	dai, nhu da thuat o tren, dia vi xa hoi cua ngvoi giau co cing cao, vi
+0.127	0.842	0.727	viay cach cuc nay co the dinh thang la menh giau co. Ngudi lam quan
+0.125	0.817	0.731	co the quy ma khong Phu, neu Lam quan ma giau co mot phuong thi
+0.125	0.794	0.694	phin nhieu thuoc quan tham, do do khong Phu hop voi cach nay.
+0.195	0.771	0.662	Ding Dau S6 de luan menh; thuong thuong Can phai can ci
+0.125	0.749	0.731	boi canh xa hoi de luan doan, khong the cau ne thuyet xua, cach nay
+0.123	0.727	0.532	ia thuoc loai nhu vay. Bai co ca d tren can sira doi.
+0.190	0.680	0.289	• Song Lfc trieu vien cach
+0.195	0.656	0.663	Cach cuc "'Song Loc trieu vien" co ch6 khac voi "Loc hop
+0.125	0.632	0.122	uyen uong”
+0.238	0.633	0.620	，trong "L6c hop uyen uong" la sao I6c thi menh, va sao
+0.121	0.610	0.737	lGc khac den hop con "Song Loc trieu vien"' thi cung menh khong co
+0.123	0.586	0.735	sao l6c, nhumg Loc Ton va Hoa Loc chia ra d cung tam phurong cia
+0.125	0.562	0.733	cung menh. Nhu cung menh d cung Ti, Loc Ton d cung Than, Hoa
+0.125	0.539	0.735	Loc d cung Thin; ba cung Than, Ti, Thin turong hop; hoic sao l6c d
+0.125	0.515	0.439	doi cung cing co the hop cach. Ca ca noi：
+0.195	0.492	0.181	财官二处与迁移，
+0.195	0.469	0.181	双禄逢之最有宜，
+0.195	0.445	0.181	德合乾坤人敬重，
+0.195	0.423	0.181	滔滔富贵世稀奇.
+0.195	0.398	0.109	Phien am：
+0.195	0.374	0.292	Tai Quan nhi xie diz thien di，
+0.195	0.350	0.331	Song l6c phing chi toi hirunghi，
+0.195	0.328	0.364	Dic hgp kith khon nhan kinh trong.
+0.197	0.304	0.279	Thao thao phi guj thehiki.
+0.197	0.280	0.128	Dich nghia：
+0.197	0.257	0.353	Hai cung tai quan cing thien di，
+0.197	0.234	0.320	Gap dugc song loc laratnen，
+0.197	0.212	0.409	Dic hop kien khon ngubi kinh trong，
+0.199	0.188	0.349	Giau sang phi quy thoi rat hen.
+0.199	0.144	0.667	Cach cuc nay neu song lfc cing thi mot cung thi kh6ng hop
+0.129	0.121	0.736	chch. Ma cain phai mgt sao thi cung tai bach, mot sao thi cung quan
+0.471	0.080	0.394	TRUNG CHAUTU VI DAU SO -TAM HOR PHA！
+0.129	0.070	0.037	04

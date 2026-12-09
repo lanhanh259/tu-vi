@@ -1,0 +1,35 @@
+0.197	0.936	0.392	Than Diu Tuat phuong thue Hgi Mit：
+0.199	0.913	0.339	Hgi Ti Stinu phuong Dan Tudt san.
+0.199	0.890	0.127	Dich nghia：
+0.199	0.869	0.440	Ngubi sinh nam Dan Mio Thin 6 Ti Sru：
+0.199	0.846	0.458	Ngubi sinh nam Ti Nge Mii sg Than Thin.
+0.199	0.826	0.514	Ngubi sinh nam Than Diu Tuat thudc Hoi Mui：
+0.197	0.802	0.466	Ngubi sinh nam Hpi Ti Siru gian DAn Tui.
+0.193	0.757	0.671	Truabe tien Liy vutng ihin trong "tam phoong' dE tow oung
+0.117	0.733	0.747	soug rthur nguabi strh nian Din, Mao, Thin, Bi Mio B voprg thila, lec
+0.119	0.710	0.745	xmng cia Miho 6 Diu. Sau khd dupc Diu, cac aumg cm lal trong aagi
+0.117	0.689	0.731	harh cia no la vi tri Co Than va Qua T4. Nhu Diu tuuoc T Dau St
+0.115	0.666	0.612	kim aud'， cho nen cung Ti an Co Than, cung Stru an Qua Ta.
+0.195	0.645	0.667	Trong 'Hoi Ti Stru"， "Ti" xung"Ngo"： 'Dan Nge Tuar' tam
+0.117	0.623	0.524	hop. cung Dan la Ca Than, cung Tuat la Qua Ti.
+0.194	0.602	0.264	Trong 'Dan Mio Thin”
+0.452	0.602	0.419	. "Mao" xung"Dau™； "Ti Dau Siru"
+0.115	0.578	0.548	tam hgp. cung Ti la Co Than, cung Siru la Qua Tu.
+0.193	0.557	0.682	Trong "Ti Nge Mui"， "Ngo"xung "Ti”； "Than Ti Thir" tam
+0.113	0.533	0.538	hep, cung Thin la Co Than, cung Thin la Qua Ta
+0.193	0.511	0.684	Trong "Thian Dau Tuar， "Diu" mung ™adf； "Hoi Mio Mtir
+0.113	0.486	0.577	tam hop, cung Hoi la Co Than, cung Mtti La Qud Th.
+0.189	0.441	0.220	1.8.24.An Kikp Sat
+0.189	0.417	0.522	Khau quyat an Kitp Sat theo chi cia nam sinh.
+0.189	0.393	0.148	Nguyen vin：
+0.189	0.371	0.187	中子质人蛇开口；
+0.193	0.348	0.189	玄卵未人癫遠走.
+0.191	0.323	0.185	實午成人猪面黑；
+0.197	0.299	0.185	已爾丑人魔咆啡.
+0.186	0.274	0.340	Thin Ti Thin rhan xa khai khds；
+0.186	0.250	0.346	Hoi Mio Miai nhan hatu oieh tald.
+0.182	0.224	0.354	Din Ngo Tuat whin true dien hdc.
+0.184	0.202	0.311	Ti Diu Sin nhan ho bio hao.
+0.183	0.178	0.133	Dich nghia：
+0.180	0.150	0.530	Ngurbi sinh namn Than Ti Thin, rfn mo mitng
+0.180	0.123	0.503	Ngurti sinh nam Hod Mio Mii khi chay xa.

@@ -1,0 +1,45 @@
+0.115	0.937	0.752	ma Thien Phu Hoa Khoa；"Nham Luong Tir Phi Vu"， Ta Phu khong
+0.115	0.910	0.403	Hoa Khoa, ma Thien Phu Hoa Khoa.
+0.197	0.890	0.674	Khac voi Luc Ban Trieu, dieu chi yeu nhat la Ta Phu Hiru Bat
+0.117	0.865	0.754	khong Hoa Khoa. Khac voi Man phai （phai Thau Thien）， Canh can tir
+0.117	0.841	0.754	hoa la "Canh Duong Vu Ding Am'"， Thien Dong khong Hoa Ki.
+0.117	0.818	0.754	Trong Bac phai co thuyet "Canh Duong Vi Ding Turong"， lay Thien
+0.117	0.791	0.166	Tuong Hoa Ki.
+0.197	0.747	0.381	1.8.13. An Thien Khoi, Thien Viet
+0.197	0.724	0.622	Khau quyet an Thien Khoi, Thien Viet theo can cia nam sinh.
+0.197	0.698	0.146	Nguyen van：
+0.201	0.677	0.265	甲戊庚牛羊；乙己鼠猴乡.
+0.199	0.653	0.267	丙丁猪鸡位；壬癸兔蛇藏
+0.199	0.630	0.265	庚辛逢马虎；魁钺贵人方.
+0.197	0.609	0.524	Giap Mau Canh nginu dong; At Kithiehau huong.
+0.199	0.586	0.444	Binh Dinh tru ke wi Nham Quj thd'xi ting.
+0.199	0.561	0.528	Canh Tan phing maho, Khoi Viet quy nhin phirong.
+0.199	0.536	0.130	Dich nghia：
+0.197	0.514	0.460	Sinh nam Giap, Mau: an d cung Sin, Mii.
+0.197	0.492	0.398	Sinh nam At, Ki: an d cung Ti, Than.
+0.197	0.468	0.462	Sinh nam Binh, Dinh:an & cung Hoi, Dau.
+0.197	0.445	0.456	Sinh nam Nham, Quy: an & cung Mao, Ti.
+0.197	0.424	0.464	Sinh nim Canh, Tan: an bcung Ngo, Dain.
+0.199	0.398	0.423	Do la phuong cia quy nhan Khai Vift.
+0.454	0.344	0.047	NGoT
+0.645	0.344	0.043	MiuTl
+0.825	0.344	0.053	THAN
+0.304	0.330	0.068	Nam Tan
+0.263	0.293	0.045	THIN
+0.832	0.290	0.043	DAU
+0.265	0.241	0.045	MAO
+0.431	0.243	0.132	An Thien Kh6i
+0.823	0.238	0.049	TUAT
+0.125	0.225	0.060	Nam Quj
+0.127	0.214	0.060	Nam Nhir
+0.265	0.189	0.047	DANT
+0.454	0.185	0.049	sT.
+0.840	0.188	0.035	HOd
+0.308	0.175	0.068	Nam Canh
+0.501	0.173	0.045	Nam Ki
+0.684	0.173	0.076	Nam Dinh
+0.312	0.163	0.060	Nim MAu
+0.501	0.161	0.043	NimA
+0.686	0.160	0.070	Ntm Binh
+0.300	0.149	0.080	MNAm Cite
+0.456	0.126	0.072	H.30

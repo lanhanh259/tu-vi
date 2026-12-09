@@ -1,0 +1,37 @@
+0.127	0.935	0.723	tuy co the nhiep phuc quan than, nhug lai de thich nghe ldi sam
+0.127	0.912	0.723	tau, Cur Miin giong nhu ninh than hay sam tau, co the gay anh huong
+0.127	0.892	0.294	den su bieu hien cua Tir Vi.
+0.203	0.868	0.649	• Co luc khac che, la noi doi vdi hai sao That Sat, Pha Quan.
+0.129	0.844	0.721	Pha Quan tuy giong nhu tuong soai o ngoai tran dia, khong nhan
+0.129	0.822	0.721	menh lenh cua quan vurong, nhumg khong co That Sat lam sao tau
+0.129	0.800	0.723	bao voi Ti Vi. Nhung "Tir Vi, Pa Quan" dong cung. cing co the
+0.129	0.776	0.550	bien Iuc pha hoai cua Pha Quan thanh luc khai sang.
+0.205	0.754	0.647	- CU luc canh tranh, dac biet la doi thi cang manh thi dau chi
+0.129	0.731	0.721	cua Ti Vi cang manh. Neu nhu hoi hop voi cac sao co su tro giup
+0.129	0.708	0.721	cho luc canh tranh nlhu Thien Phu, Thien Tuong, Hoa QuyEn, Hoa
+0.129	0.687	0.723	Khoa, thi cang khong dE nhuong bo. giong nhu bac quan vuong lay
+0.129	0.665	0.181	xa tac lam trong.
+0.205	0.641	0.647	- Co long tu ton, ma con co tinh cach manh me. giong nhu
+0.131	0.618	0.721	hoang de nhat dinh phai gitr su ton nghiem cia ban than. Cho nen ve
+0.131	0.595	0.721	tinh cach thuong c6 bieu hien ty cao hr dai, thien ac tiy tam. Neu no
+0.131	0.574	0.721	hoi chieu vai sat tinh ma khong co sao cat, thi de kich dong theo kitu
+0.131	0.549	0.721	thuong thi cho song, ghet thi cho chet. Nhumg khi a trong nghich
+0.131	0.528	0.684	canh, Tir Vilai co the giau n6i kh6 trong long. khong chiu bieu 16.
+0.211	0.504	0.641	Vi Ti Vi la dd dieu, cho nen rat ua tram quan dimg chau
+0.131	0.481	0.723	（bach quan trieu cung）， rat ki quain than xa lanh （tai da co quan）.
+0.133	0.458	0.721	Bach quan va quain thain, la chi cac sao Ta Phu, Hinu Bat, Van Xurong，
+0.133	0.436	0.719	Van Khic, Tam Thai, Bat Toa, An Quang, Thien Quy, Loc Ton, Thien
+0.133	0.413	0.719	Ma, Thien Khoi, Thien Viet. Tuy Ti Vi cing ua Thien Phi, Thien
+0.133	0.392	0.719	Tuong trifu cing, nhumg van khong bang cach cuc "Bach quan trieu
+0.133	0.369	0.719	cing". Cho nen Ti Vi dong d cung menh dugc"bach quan trieu
+0.133	0.346	0.724	cing"， thi co the dai phi dai quy: con dugc "Phi Tuong trieu vien"
+0.133	0.324	0.724	thi chi la cach cuc khong thaip, neu chi mang dac tinh cia Tir Vi de
+0.133	0.299	0.493	phat huy ma thoi thi chura chalc co the phi quy.
+0.211	0.279	0.641	NEu khbng co "ttam quan dimg chaiu"， ma la "quan thain xa
+0.131	0.255	0.723	lanh"gia du nhu ngay ca "Phi Tuong trieu vien" cing khong co，
+0.133	0.232	0.719	the' thi giong nhu vi vua co doc noi hoang da （tai da co quan）. Lic
+0.133	0.210	0.719	nay Tir Vi se co bieu hien xir su thieu hoa hop, day la do su ton quy
+0.131	0.186	0.608	cia hoang de, vi vay khac voi tu tuong cia nguoi thurong.
+0.209	0.166	0.646	"Tai da co quan" lai gAp Dia Khong, Dia Kiep, va tir sat, thi
+0.131	0.143	0.722	chi thich hop phat huy tur tuong sieu thoat, Cho nen c6 nhan cho
+0.133	0.096	0.235	KHAM THIEN GIAM BI CAP

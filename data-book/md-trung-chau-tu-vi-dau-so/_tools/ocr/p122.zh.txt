@@ -1,0 +1,37 @@
+0.156	0.930	0.685	rang mrurbng hop nay thich hop Lam tng nhan, dao si. Nhumng 6 theor
+0.154	0.909	0.687	haen dai. co the phat arien thanh nhan vat co tur brbmng dhc biet. Neu
+0.154	0.889	0.691	BAp durpc Tham Lang, Thien Tai, hosc Liem Trinh. thi co kha ning la
+0.154	0.863	0.339	nghe thuat gia hoac nha thiet ke.
+0.227	0.846	0.615	Nhung nfu "lai da co quln" gAp cac sao sat, khdng con
+0.154	0.824	0.693	hurong hfi vGi Thai Am, thi trai lai, tur turing sicu thodt se khong phat
+0.154	0.802	0.691	huy. Do anh hurbng cia Thai Am, se bith thanh ngubi hi kng thi
+0.152	0.778	0.277	doan, thich gio manh khde.
+0.228	0.759	0.617	Ngoai trin "tam phuong tt chtnth”， Tir Vi con chiu anh huring
+0.154	0.737	0.690	Sia hai cung d ben trai va ben phai, N6 rat ura Ta Phu, Hinu Bat giap
+0.152	0.714	0.491	cung kE den la Van Khic, Vin Xuong giap cug.
+0.226	0.695	0.618	NEu gap phai Hoa Tirh, Linh Tinh giap cung hoic Kinh
+0.152	0.671	0.692	Durong Da La giap cung: thi Tir Vi co kha nang tro thianh bao chua.
+0.152	0.650	0.501	cing tirc ka phat huy toan bo tinh chaft xiiu cia nd.
+0.224	0.608	0.158	3.1.2 Thien Ca
+0.224	0.586	0.608	Thien Co mieiu G hai cung Ti, Nge: ham ohai aug Sin, Mii.
+0.222	0.564	0.620	Thien Co ie sao thir nha cia Nam Diu, ngi hanh tuubc am
+0.150	0.544	0.347	mor, hda khd la “thitn"（khdo Ko）.
+0.224	0.520	0.618	Tinkh chiht oo bin cia Thitn Co la mu tri, quyEn bitin va Linh
+0.150	0.500	0.400	haat, co thE v vdi mnu si hosc quan sur.
+0.224	0.476	0.620	Noi wE phuong difn toit, Thien Co dri wE thing minh, nhay
+0.150	0.454	0.694	ben, xir sur co mach Lac, kip Lang, cho nen hoc hinh gibi giang. co the
+0.148	0.432	0.694	tro thanh nguoi da tiai da nghe. Va Lai, nhio dic tinh thing minh，
+0.146	0.409	0.698	nhay ben, nguibi naly Lam su phin iing kha Lanh ke, doi voil nguoi thi
+0.148	0.390	0.165	kiheo an kheo d.
+0.221	0.369	0.623	Do cac dac tinh tren, nen Thitn Co co phaim cach vE tri tue.
+0.146	0.346	0.696	gioi ding nio, cing so truing vE phin tich via vach ke sach, kiem co
+0.146	0.323	0.680	kining chuyin mon, day deu la dic tinh cia miru than va quan su.
+0.222	0.301	0.620	NGi vE phoong dien khuyet dim, Thien Co ci dic tinh hay lo
+0.146	0.280	0.697	nehi qui ding, ttharing lao tam khd ti. Cho nen co bieu hien khong
+0.148	0.259	0.696	tthE kien tri trong mot kE hoapch. Boi vi khi tiin hanh kE hoech toi mot
+0.146	0.237	0.696	giai doan nio do, ngvioi nay se vi sry nghi tinh todn gus nhieu nen
+0.148	0.215	0.697	mwudn thay doi kE hoach. Nbi cu thE hon, ngudi co Thien Co thi cung
+0.147	0.195	0.697	menh da oo tih ding nfi nany arong ni no. hoc nhifu ma khing
+0.146	0.174	0.271	thyc tE duc wong qua cao.
+0.144	0.125	0.039	126
+0.476	0.129	0.365	TIUIC CHAU TU WI BAU 3O-TAR IOP PIS

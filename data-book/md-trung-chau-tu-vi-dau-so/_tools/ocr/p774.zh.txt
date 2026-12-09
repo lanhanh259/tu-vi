@@ -1,0 +1,33 @@
+0.193	0.921	0.627	Cung thien di co Hoa Lor. Hoa QuyEn, Hoa Ihos tu hoi. doo
+0.119	0.903	0.298	nen cing Ioi vE chuyen dixa
+0.193	0.879	0.634	Chi co mot khuyet dkm la khong Bidi xi li theo che di cong
+0.117	0.860	0.493	n. cho nen thuring thuong co cam giac roi loan.
+0.195	0.818	0.639	"Vi Khic. Pha Quan" o hai cung Ti hoic Hon. Vi Khic Hoa
+0.121	0.795	0.717	Khoa. Pha Quan Hoa Quyen; cung su nehitp ia Tir Vi. Tham Lang™.
+0.119	0.774	0.723	at se co Da La va Kinh Durong hoi chieu hoic Kinh Duong dong d6：
+0.119	0.752	0.725	cung tai bach Ia "Liem Trinh, That Sar. Liem Trinh Hoa Loc, ar cinng
+0.119	0.729	0.595	co Kinh Durong va Da La hoi chieu, hoac Da La ding do.
+0.201	0.707	0.645	Nhom tinh he nay, ngubr doi Thanh co thuyet "Vi Khax, Pha
+0.121	0.685	0.729	Quin Hoa Khoa, Hoa QuyEn, nhaim chvirc vE quln nhuu". Do do co the
+0.119	0.661	0.731	thiy sarc thal dic biet cia no. Gioi quin li tiai dhinh. go kitm bien, l
+0.121	0.640	0.733	hai dac diem kin nhat cia tinh he niny. Neu kinh doanh Lamn in, thi kho
+0.121	0.618	0.735	tranh vi tham vong quh Lom ma Lam Lang vit va kh6 ry. nhurng bai da
+0.121	0.594	0.676	khien cho ngubi khac phai gift minh vi thinih tich cia menh tpo.
+0.203	0.571	0.657	Nhom tinh he nay dong thiri cing co mot nguy c. do kia do
+0.121	0.550	0.569	lam viec qua vat va nen de anh hurbng din sirc khbe.
+0.203	0.525	0.661	Thich hop voi cac nginh nghe kinh doanh phuc vw. co tinh
+0.123	0.501	0.171	chat titu ding.
+0.205	0.480	0.663	NEu nham chirc, lam cong hurbng hrong, thi nin dE phing c
+0.123	0.455	0.746	quan he khdng tokt vti thuong cap. Vi Thai Duong Hoa Ki d cug
+0.125	0.432	0.743	phu mau, cing de xay ra tinh hu6ing soi bdi, boi moxr； *Vi Khic, Fha
+0.123	0.407	0.374	Quan' o rung Hoi thi cang nang-
+0.203	0.363	0.454	12 THIEN LUONG （can As Hba Quyfa）
+0.207	0.314	0.664	Thikn Luong tinh chik co sang quy tharth cao, khi Hia Lfc se
+0.123	0.291	0.747	hinh thinh su msu thuin vE ban chail, rhonng Hoa Quyin ti Lhing eo
+0.125	0.265	0.713	anh hurimg, trai lai con Lam manh themn mikc 06 sang qug thanh ona
+0.205	0.241	0.662	Mi du nhu, Thien Lurong di satc dion nhito dhuiss wu qudr
+0.125	0.218	0.745	dok.Biam dbc quin hi cdng tic, neu Hba Qurytn thi ob lhd os dis ni
+0.123	0.194	0.743	Cia mft chuytn vitn nhour chouyin vitn kilflen bodn, chayto vitn ktbeo
+0.125	0.168	0.288	sit, cho dihn hst sr. w.v...
+0.205	0.148	0.659	ThiAn Luong Hoe Quryfn mi c ahife see pln sh bt doit
+0.123	0.124	0.741	hokr ding op, kndrg nhiing b tupng brung do Pry fn ler, ih cn

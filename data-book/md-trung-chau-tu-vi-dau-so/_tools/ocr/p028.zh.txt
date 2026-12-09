@@ -1,0 +1,38 @@
+0.107	0.962	0.546	I.I IHIEN HAN, BIA BAN VA NHAN BAN
+0.189	0.915	0.645	Vi vin di"1am hin" Luc Bin Trieu phit bieunhu sou：
+0.189	0.891	0.719	tu Vi Diu St chn c Tu Vi vien. Bac Dsu, Nam Diu va cid
+0.103	0.866	0.807	nhie san khic bay vio cic eung do de luin doan cat hung hoa phic.
+0.101	0.839	0.809	dluerny: nhien ching ta cin phai co mot "ban do" （Linh ban） de ghi
+0.101	0.815	0.706	chip ding thiicua cseso，"bin dor nay goi la "minh ban".
+0.187	0.790	0.721	Minh ban may chia lim 12 cung. lay 12 dia chi de c6 dinh vi
+0.101	0.765	0.807	tri, sau di chinu thero nguyin tc de din cac sao vao himg cung trang
+0.098	0.741	0.807	aieh ban Met menh bain Iai chia thanh ba "ban do"： Mot la "thien
+0.101	0.715	0.462	hinr, hai la "dia ban". bea la "nhin binm
+0.550	0.716	0.359	*Ba ban di niy co cong dung
+0.099	0.690	0.234	khis nhau.nhu sau
+0.183	0.668	0.126	Thien ban
+0.181	0.640	0.727	Trong Tur Vi Dsu So, thien ban la ban di chinh.dung de dinh
+0.097	0.615	0.809	ra cich cuc cao thap ve tinh cach. j chi, danh loi va su nghiep cua
+0.097	0.592	0.809	minh lao. Con co the luan doin ve su hinh kh&c va thanh baicia cha
+0.097	0.565	0.809	me,anh em. vo chong. con cai; la khai quat ve cac trang thai biteu
+0.097	0.539	0.809	hien cua doi nguoi. Giong nhu kien truc cda mot toi nha, thien ban
+0.094	0.514	0.813	chinh la phic thao vE ngoi nha nay. qua do ching ta co the biet durpc
+0.094	0.489	0.815	toa nhi nay ko Lon hay nho be, theo kieu c6 dien hay la hien dai，
+0.097	0.464	0.066	V.Y.--
+0.182	0.440	0.097	Dia ban
+0.183	0.412	0.723	Dis ban dung dE luin doan vE ckn nguyen tien thitn. Giong
+0.098	0.388	0.807	nhur kien tric cia mGt toa nha,dia ban chuy in nghien cinu nin mong
+0.096	0.363	0.807	cdn toa nha xem no siu hay can, chat lieu kien tnic Ia xi mang cot sit，
+0.096	0.338	0.808	hay la cat dit go vin. Nhung tur thoi cin dai tro lai day,nhieu nha
+0.096	0.315	0.456	Diu Sei khing con chu mong"dia ban"
+0.542	0.310	0.361	'.Theo Luc Bin Trieu, vao doi
+0.099	0.288	0.809	Minh, khi luin doin Diu si nguoi ta deu phat tra xet "dia ban" de
+0.096	0.261	0.806	tim ra can co tien thien cua menh tao, xem no co ving vang hay
+0.097	0.240	0.082	khong.
+0.180	0.216	0.117	Nhin ban
+0.178	0.184	0.722	Cac sao o cac cung luc nguoi ta sinh ra dugc ghi het vao
+0.092	0.160	0.812	"thiin ban"，nhumg mot nguci sau khi sinh ra nhat dinh khing the
+0.092	0.134	0.808	ding lai lic do, thoi gian se khong dirg troi qua, hoan canh va nhin
+0.090	0.108	0.812	s cang khang ngimg bien dong trong timg giay. cho nen neu chi
+0.090	0.052	0.029	32
+0.455	0.046	0.443	TRUNG CHAU TUVI DAU SO-TAM HOP PHAI

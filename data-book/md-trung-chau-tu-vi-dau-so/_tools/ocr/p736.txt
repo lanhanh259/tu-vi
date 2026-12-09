@@ -1,0 +1,59 @@
+0.129	0.911	0.049	MẸNH
+0.287	0.919	0.021	TI
+0.318	0.922	0.084	PHỤ MÀU
+0.464	0.927	0.039	NOO
+0.515	0.930	0.090	PHÚC BỨC
+0.667	0.932	0.037	MUI
+0.710	0.929	0.097	BIẾN TRACH
+0.515	0.916	0.131	Thiên Tưởng nhân
+0.127	0.901	0.156	Line Trinh hôm (1.0c)
+0.318	0.908	0.109	Cụ Mên nưong
+0.715	0.914	0.111	Tolla dong romy
+0.713	0.902	0.111	Theo Loug le
+0.127	0.888	0.114	Tham Lang hâm
+0.129	0.844	0.086	HUYNH DỆ
+0.267	0.850	0.045	THÌN
+0.713	0.857	0.088	SV NGASP
+0.711	0.842	0.138	Ve Khán vưng (kâm
+0.129	0.831	0.097	Thải Ảm nhớn
+0.715	0.831	0.086	Thấc bas nha
+0.128	0.774	0.078	PHI: THÊ
+0.271	0.777	0.043	MAO
+0.714	0.783	0.080	GIAO NER
+0.834	0.778	0.033	MaT
+0.129	0.760	0.105	Thiên Phu hinh
+0.714	0.768	0.133	Thài Đưong nàa Kr;
+0.129	0.702	0.054	TE N(I
+0.271	0.705	0.039	DAN
+0.316	0.706	0.088	TÀI BẠCH
+0.472	0.709	0.037	SUU
+0.519	0.710	0.078	TẠT ÁCH
+0.686	0.709	0.101	11 THỆ MỊ
+0.129	0.690	0.099	Về chinh diệu
+0.322	0.693	0.082	Tu Vi miếu
+0.521	0.698	0.105	Thito Ca miéu
+0.716	0.695	0.090	Vô chiab duo
+0.322	0.680	0.181	Phá Quáe rumx (Quyên)
+0.322	0.666	0.045	De la
+0.478	0.629	0.078	H. 307
+0.205	0.585	0.365	2. THIÊN CƠ (can Ất Hóa Lộc)
+0.207	0.535	0.665	Bán chất của Thiên Cơ là mưu trí, linh động quyền biến ma
+0.125	0.511	0.749	còn nhạy bén; cho nên khi Hóa Lộc ắt sẽ chủ động tim ra ca hội để
+0.125	0.486	0.462	thành sự nghiệp, vi vậy mà được lợi ích.
+0.205	0.461	0.667	Nhưng mưu trí và linh động quyền biến của mệnh tạo it có
+0.125	0.437	0.745	phách lực khai sáng sự nghiệp lớn, mà thường thành người khéo đấu
+0.125	0.413	0.746	cơ, cho nên vẫn bị giới hạn khá lớn, ánh hướng đến sự thanh tự của
+0.125	0.388	0.745	sự nghiệp và tiền bạc. Thiên Cơ Hóa Lộc, chi là nhân tài tham mơn.
+0.125	0.365	0.743	cõ vấn, chủ về kẽ hoạch, thiết kẽ, hoặc làm công việc đi đây đi đó do
+0.125	0.341	0.359	người khác (như làm mởi giới).
+0.207	0.316	0.661	Do bản chất thích biến động nên cũng khó giữ một nghé, ta
+0.125	0.294	0.743	đứng núi này trông núi nọ. Cho nên hể Thiên Cơ Hóa Lộc ở cung
+0.125	0.268	0.745	mệnh, cần phải đồng thời lưu ý các sao ở cung phúc đức và các so *
+0.125	0.246	0.741	cung sự nghiệp, chúng phái có tính chất ổn định và có lực tiến thi
+0.123	0.219	0.743	mới tốt; nếu tính chất các sao thuộc loại không ăn định mà còn do
+0.125	0.195	0.740	dự, thiếu quyết đoánm sẽ ảnh hướng đến Thiên Cơ Hóa Lộc ở cáa
+0.123	0.170	0.632	mệnh, khiến thành tựu của người này bị nhiều hạn chế.
+0.205	0.148	0.663	"Tiến tái" của Thiên Cơ Hóa Lộc không dễ giữ được Ha, v
+0.123	0.123	0.739	vãy, nếu cung điến trạch sốt thì nên chú ý cơ hồi mua thê nhả cón
+0.123	0.100	0.737	đết đai; nếu không phải xem cung phu thế có các sao chá vớ ti ta
+0.122	0.084	0.128	hay không

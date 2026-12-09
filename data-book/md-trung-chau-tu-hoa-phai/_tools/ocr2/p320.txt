@@ -1,0 +1,34 @@
+0.305	0.916	0.387	như can Ất là Thiên Cơ Hóa Lộc can Bính là Thiên Cơ Hóa Quyền,
+0.305	0.896	0.346	can Đinh là Thiên Cơ Hóa Khoa, can Mậu là Thiên Cơ Hóa Kị.
+0.346	0.848	0.349	(11) Hàm nghĩa của tinh diệu có liên quan đến can cung nó
+0.305	0.828	0.387	toa thủ. Như Cự Môn tọa cung Tân, khiến Cự Môn tự Hóa Lộc; toa
+0.305	0.805	0.390	cung, Quý khiến Cự Môn tự Hóa Quyền; tọa cung Đinh khiến Cự
+0.308	0.785	0.385	Môn tự Hóa Kị. Can cung khác nhau sẽ phí xuất tử hóa khác nhau,
+0.305	0.763	0.277	đương nhiên sẽ ảnh hưởng đến tình của Cự Môn.
+0.346	0.719	0.346	(12) Hàm nghĩa của tinh diệu có liên quan đến tố hợp tinh hệ.
+0.305	0.697	0.390	Tổ hợp tinh hệ (hoặc gọi tất là "tổ hợp", hay "nhỏm sao") nói ở phạm
+0.308	0.675	0.387	vi rộng, như nhóm sao "Cơ Nguyệt Đông Lương" và tố họp tinh hệ
+0.308	0.652	0.387	"Từ Vũ Liêm" đương nhiên tính của chúng sẽ khác nhau. Nói ở
+0.308	0.630	0.385	phạm vi nhỏ, cùng là tố hợp tinh hệ "Từ Vũ Liêm", nhưng "Từ Vi,
+0.308	0.609	0.385	Thiên Tướng" và "Từ Vì, Thit Sát" đương nhiên tính của Tử Vì sẽ
+0.305	0.588	0.064	khác nhau.
+0.346	0.544	0.349	(13) Hàm nghĩa của tinh diệu có liên quan đến cách cục đặc
+0.305	0.522	0.390	biệt. Cách cục đặc biệt là chọn ra các trường hợp rất tốt đẹp hoặc cực
+0.308	0.500	0.385	kì hung tàn trong những tố hợp tinh hệ mà thành: Trong Từ Vì Đầu
+0.310	0.480	0.385	Số toàn thu và Từ Vi Đấu Số toàn tập có khá nhiều cách cục. Phương|
+0.308	0.456	0.351	thức hình thành cách cục đặc biệt đại khái có mãy loại như sau:
+0.346	0.436	0.349	- Dựa vào các tố hợp tinh hệ hoặc các tinh hệ biến hóa mà
+0.308	0.412	0.313	chọn ra các trường họp rất tốt đẹp hoặc cục kì hung tàn.
+0.346	0.392	0.349	- Dựa vào sự ưa ghét giữa các sao để chọn ra các trường hợp
+0.310	0.369	0.174	rất tốt đẹp hoặc cục kì hung tân
+0.346	0.348	0.349	- Dựa vào nguyên tắc sinh khắc chế hóa của các sao, để chọn
+0.308	0.325	0.346	ra các trường họp sinh phù hay tương khắc chế hóa điễn hình.
+0.346	0.306	0.349	- Dựa vào bát cát tinh hoặc lục sát tinh có tác động đến chính
+0.308	0.283	0.359	tinh, để chọn ra các trường họp rất tốt đẹp hoặc cục kì hung tàn.
+0.346	0.263	0.349	- Dựa vào tứ hóa [năm sinh] Lộc Quyên Khoa Kị ảnh hưởng
+0.308	0.241	0.387	đến chính tinh, để chọn ra các trường họp rất tốt đẹp hoặc cực kà
+0.308	0.217	0.056	hung tân.
+0.349	0.175	0.346	(14) Mật mã hàm nghĩa của tinh diệu được tổng kết trong
+0.310	0.155	0.172	cách bày bố các sao ở tinh bàn:
+0.310	0.106	0.021	320
+0.497	0.113	0.197	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHÁI

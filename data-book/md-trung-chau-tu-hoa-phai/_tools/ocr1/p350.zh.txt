@@ -1,0 +1,26 @@
+0.208	0.918	0.580	de bi nguoi giat tien; cong vifc hay su nghiep cia menh tao gip
+0.208	0.898	0.572	nhitu co hoi tot, co khong gian dephit trien, co thalam in mua ban.
+0.271	0.852	0.416	Cung phu the phi H6a Loc nhip cung quan l6c
+0.271	0.830	0.517	Ngubi phoi nglu rat co duyen voi nguoi chung quankh, quan
+0.212	0.808	0.580	tam sr nghifp cia menh tao, c6 tro Jurc cho sur nghiep cia menh tao：
+0.208	0.785	0.584	nguoi phoi ngiu ning tinh thin su nghiep, c6 himg thi vGi nhieu
+0.208	0.763	0.584	Iinh vuc,cong vifc hay sur nghifp deu viag, vui ve trong cong vifc.
+0.212	0.743	0.472	Iam vifc ban ron, di lam co luong cao, thing tien nhanh.
+0.271	0.697	0.424	Cung phu the phi Hba Loc nhap cung dien trach：
+0.271	0.677	0.520	Nguii phoi ngiu rst chim lo cho gia dinh, rit co duyin voi
+0.212	0.652	0.580	ngvbi khhc gidi, nhieu ban be, cudc song vo chiong kha hanh phic.
+0.212	0.632	0.580	Hoin canh cong vifc hay sur nghifp cia menh tgo kha tot dep, co
+0.212	0.607	0.093	phat tricn.
+0.271	0.563	0.416	Cung phu the phi Hoa Loc nhap cung phic dic：
+0.268	0.543	0.524	Ngurol phoi ngiu co phic khi, duoc huong thu. cudc sding vo
+0.212	0.518	0.576	ching khd hanh phdic, ngubil phdi nghu co sy nghitp rieng cia minh，
+0.212	0.493	0.372	con co the chi vien tien bac cho menh tgo.
+0.271	0.342	0.290	（2） Cung phu the phi Hoa quyin：
+0.275	0.297	0.413	Cung phu the phi Hoa Quyin nhap cung menh：
+0.268	0.277	0.524	Ngubi phai ngau co the manh, se quan thic menh tao, gir
+0.212	0.252	0.580	vo chiong de co tranh chap: lic ngubi phoi ngau ra ben ngoai, deu co
+0.223	0.230	0.561	nuc tieu ro ring, khs chi ding, tich cuc; ve sur nghitp hay cong vifs
+0.223	0.208	0.457	feu co tac phong hinh su qud quyit, ro rang va mau le.
+0.279	0.163	0.435	Cung phu the phi Hoa Quyin nhap cung huynh de：
+0.275	0.142	0.513	Ngubi phoi ngiu nim quyin ve sinh ke gia dinh, thuimg co
+0.212	0.098	0.160	KHAM THIIEN Bi NGI

@@ -1,0 +1,73 @@
+0.125	0.937	0.099	Cu Mon
+0.123	0.914	0.166	- Nguyin van：
+0.130	0.896	0.575	巨日中富立命，先服名而食様，巨日命富資位，食媒比&
+0.127	0.871	0.639	CK Nhdt Than cung Lap menh, tian khus darh nht （huc lke Ce ie
+0.048	0.846	0.382	mfnh cung Dan ui, tham loc tri danh.
+0.125	0.822	0.150	- Dich nghia：
+0.129	0.802	0.641	Cu Mom, Thai Duong thu manh o cung Than, trudk ci ten
+0.049	0.778	0.719	sau co l8c. Cu Min, Thhi Durong thi menh b cung Din, gon la"ten
+0.047	0.752	0.320	Ioc va theo duai danh vong”
+0.052	0.703	0.056	TUAG
+0.214	0.705	0.021	TI
+0.242	0.708	0.076	PHU TH®
+0.386	0.709	0.043	NGO
+0.437	0.710	0.088	HUYAH DY
+0.587	0.710	0.033	MLJI
+0.628	0.709	0.049	MCAW
+0.053	0.690	0.086	Te Vi wuymg
+0.053	0.677	0.092	Tals Ban binh
+0.053	0.645	0.080	TAI BACH
+0.193	0.647	0.041	THIN
+0.244	0.645	0.072	VIdu1：
+0.630	0.650	0.070	PHELMAL
+0.053	0.632	0.101	Tilla Cemidu
+0.244	0.629	0.187	An menh dcung ThAn
+0.053	0.618	0.136	Talfs LewsmuoE
+0.244	0.613	0.216	Chi ve danh trudc Ioi ssu
+0.053	0.586	0.074	TAT ACH
+0.191	0.588	0.041	MAO
+0.630	0.590	0.076	PHOcaCc
+0.055	0.573	0.119	ThBn Tufng hdm
+0.053	0.527	0.076	THIEN DI
+0.197	0.528	0.037	DAN
+0.244	0.528	0.087	CIAO HCU
+0.392	0.528	0.041	SU
+0.439	0.528	0.090	WNGHIE®
+0.630	0.530	0.093	BRLN TRACM
+0.053	0.513	0.129	ThA Deosg rionR
+0.244	0.515	0.101	Ve Khe ash
+0.441	0.514	0.123	Thle Bdes mupms
+0.630	0.515	0.094	Thstla Pate
+0.053	0.501	0.099	Ce Mla mlfs
+0.244	0.501	0.119	Them Leeg mihu
+0.441	0.503	0.097	Tel Aa mth
+0.398	0.462	0.076	H. 198
+0.053	0.419	0.105	DIEN TRACH
+0.242	0.418	0.097	WRGHIDR
+0.388	0.417	0.041	NOO
+0.439	0.418	0.088	GIAO RCU
+0.585	0.419	0.111	MUTTH飲網
+0.053	0.405	0.086	Te Vi mAmg
+0.055	0.394	0.090	Thl Sde blnh
+0.053	0.360	0.087	PHGCDUC
+0.191	0.360	0.041	THi
+0.244	0.355	0.072	VIdu2：
+0.628	0.361	0.068	TATACM
+0.053	0.347	0.103	Thlta Ce eid
+0.053	0.334	0.137	Thile Leoeg matrg
+0.244	0.339	0.181	An mtnh d cug Dls
+0.628	0.334	0.097	Lie Thet bs
+0.242	0.323	0.222	Chi vet Ipi inade dach sau
+0.053	0.302	0.076	PHy MAU
+0.191	0.301	0.041	MAo
+0.628	0.300	0.076	TA BAC
+0.053	0.288	0.122	Talle Tednghbm
+0.195	0.242	0.037	DAN
+0.057	0.230	0.119	Thel Dewag romh
+0.242	0.228	0.101	Ya Kbr muhe
+0.057	0.219	0.086	Ce Mie ah
+0.242	0.214	0.117	Thsa Leag adk
+0.392	0.172	0.078	H. 199
+0.125	0.132	0.123	•Chigihi：
+0.125	0.108	0.634	CvMSn, Thail Duong cing o cung Din H guy. Nu e ee
+0.047	0.073	0.244	KIAM TWLN GLAN E CAP

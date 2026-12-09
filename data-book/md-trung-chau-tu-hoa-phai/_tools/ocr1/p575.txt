@@ -1,0 +1,36 @@
+0.212	0.917	0.584	Khâm Thiên môn gọi là "tứ hóa tượng", gọi tắt "tứ hóa", chia ra Hóa
+0.208	0.897	0.587	Lộc và Hóa Kị là âm và dương đổi lập nhau; còn Hóa Quyền và Hóa
+0.212	0.872	0.353	Khoa là âm và dương tác động lẫn nhau.
+0.268	0.850	0.506	Cương lĩnh quan trọng trong việc nghiên cứu tứ hóa tượng:
+0.271	0.828	0.520	(1) "Tượng" chia ra ba lãnh vực là người, sự việc, và vật để
+0.212	0.805	0.086	giai doan.
+0.264	0.783	0.528	(2) "Tượng" dựa vào cung để thành lập, cung và tượng hợp
+0.208	0.762	0.428	nhất; cần phải biết tượng từ đâu đến để luận giải.
+0.260	0.738	0.532	(3) Nguyên tắc luận đoán tứ hóa [năm sinh] như điều (2).
+0.208	0.717	0.584	nhưng cần phải phối họp với tính và tình của sao, do tượng của tử
+0.208	0.695	0.476	hóa [năm sinh] là thuộc "thể", tính chất của nó bất biến.
+0.264	0.672	0.532	(4) Lấy kết cấu tố hợp để phân tách thuyết "Tam tượng nhất
+0.208	0.652	0.587	vật" (một vật mã ba tượng), "Tứ tượng nhất nguyên luận", để biết
+0.208	0.628	0.584	cách cục của nó, và để luận đoán nguyên nhân, các nhân tố tác động.
+0.208	0.605	0.108	và kết quả.
+0.271	0.562	0.353	7.1.2. Tượng cơ băn của tử hóa phi tinh
+0.268	0.517	0.115	(1) Hóa Lộc:
+0.268	0.493	0.528	Là mở đầu cho mọi duyên khởi của vũ trụ vạn hữu. Giống
+0.216	0.470	0.572	như sinh mệnh ở trong chuỗi duyên khởi vô tận, nó tượng trung cho
+0.216	0.452	0.572	ự bát đâu cái mói, ví dụ như người có nhận thức mới, tri thức mới.
+0.212	0.427	0.584	sự nghiệp mới, nhưng sinh mệnh trong dòng chảy của thời gian, vạn
+0.216	0.405	0.576	sự vạn vật không ngừng đổi mới, cho nên duyên khởi của Hóa Lộc
+0.216	0.382	0.576	giống như triến vọng mới, để trông cây hoặc chờ đợi, tương đương
+0.212	0.358	0.584	với hạt giống của hi vọng, bất luận đó là người, là việc, hay là vật. Do
+0.216	0.337	0.576	tó luận Hóa Lộc ở người, là khởi điểm của chữ "duyên", Lộc toa)
+0.212	0.315	0.375	cung nào thì cung đó chính là nơi duyên tụ.
+0.264	0.293	0.108	Ví dụ như:
+0.271	0.272	0.517	(1) Hóa Lộc [năm sinh] ở cung thiên di, nơi có duyên tụ tài lộc
+0.212	0.250	0.580	là cung thiên di, tức là "mạng phát đạt ở đất khách", tham chiếu phối
+0.208	0.227	0.587	hợp với tính và tình của sao để biết tài lộc thuộc loại nào. Nói cách
+0.219	0.205	0.565	:hác, Hóa Lộc chiếu cung mệnh, là ý tượng: tự lập, tự tìm mà đượ
+0.219	0.185	0.257	hiêu phúc, hoặc phúc trời ban
+0.268	0.158	0.524	(2) Tham Lang Hóa Lộc [năm sinh] ở cung mệnh, noi có
+0.212	0.138	0.580	duyên tụ là cung mệnh, luận về người là nhờ có duyên với người
+0.212	0.088	0.033	576
+0.494	0.095	0.301	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TẾ HÓA PHÁI

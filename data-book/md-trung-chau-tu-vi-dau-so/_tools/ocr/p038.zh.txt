@@ -1,0 +1,44 @@
+0.118	0.959	0.529	1.7. NHAN THUC CO BAN VE MENH BAN
+0.195	0.915	0.699	Tiet nay trinh bay mot so npi dung co so cua Tu Vi Diu S6.
+0.115	0.890	0.779	lien quan tbi npo hanh can chi, hou cuc, hqp cuc phai hoc thugc long.
+0.114	0.866	0.607	NEu khong st khing cich niao thupc phep "an sao"
+0.710	0.869	0.185	，tham chi khi
+0.112	0.841	0.586	nghien cinu phep luan doan cing se gap phiEn phirc.
+0.191	0.793	0.557	1.7.1. Tuong quan gita 10 thien can va 12 dia chi
+0.191	0.769	0.702	Thien can va dja chi la phi hieu co ban cua thuat s6, hai he
+0.111	0.742	0.783	thing nay khGng turomng dong, nhumg nhat dinh co huong quan. Mibi
+0.113	0.717	0.470	he thtng lai co am duong rieng cia chding.
+0.191	0.693	0.702	Thong thuimg can chi di cap voi nhau, cing chinh la noi.
+0.111	0.668	0.782	thdng thurimng mit thien can co mot dia chi di kem. Thien can c6 10
+0.111	0.645	0.780	dom vi cbn dja chi thi co 12 dom vi: do do mot vong tu.an hoin cia
+0.111	0.619	0.782	can chi la 60 dom vi. （10 x 12 -60）. Luc thap Giap Ti trong thuat so
+0.111	0.593	0.317	Trung Quoc san sinh tir day.
+0.183	0.547	0.185	-Mubi thien can
+0.189	0.524	0.405	Muai thien can theo thu ty nhu sau：
+0.187	0.498	0.702	Giap, Binh, Tuat, Canh, Nhim thubc duong. Nguoi cd nim
+0.107	0.476	0.782	sinh thuoc nhom can niy goi la "duong minh~.Cho nan nam minh
+0.109	0.450	0.780	thi goi la durong nam, nit menh thi goi la "duong nir, nhur sinh vio
+0.109	0.427	0.485	nhimg n&m Gikp Ti, nim Canh Thin, v. v..
+0.195	0.402	0.695	At, Dinh, Ki, Tin, Quy thuoc am. Ngubi co nam sinh thuge
+0.113	0.378	0.777	nhbm can nby goi la "am menh".Nam menh thi goi la "8m nam"， ni
+0.114	0.356	0.281	menh thi goi la"am nor，
+0.382	0.352	0.510	，nhu sinh vao nhimg nam Dinh Ti, nhm At
+0.115	0.331	0.123	Mii,v.v..
+0.261	0.286	0.080	Cibp, At
+0.384	0.286	0.105	Binb,Dinh
+0.505	0.284	0.082	M$u,K
+0.634	0.283	0.097	Canb,Tan
+0.756	0.278	0.107	Mham,9uy
+0.142	0.262	0.092	Npd hanh
+0.386	0.264	0.039	Hia
+0.507	0.263	0.043	Th6
+0.634	0.263	0.043	Km
+0.756	0.257	0.051	Thiy
+0.191	0.219	0.199	- Muir hai dja chi
+0.194	0.196	0.698	Dia chi c6 12 don vi, chia ra thupc ngi hanh kim, mos, thiy.
+0.112	0.171	0.777	hoa, tho. Chi cd tha la chiem 4 don vi: Thin, Tuat, Sinu, Mii: goi la
+0.111	0.147	0.602	“Tir Mo Kha"， trong do Thin goi la goi la "Thien La"
+0.700	0.143	0.190	•Tuat goi la Dia
+0.111	0.122	0.781	Vbng. Dia chi con lay 12 con gidp lam dai biEu, xin xem bing liet ke
+0.111	0.100	0.111	durdi diy：
+0.472	0.052	0.419	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

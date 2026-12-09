@@ -1,0 +1,34 @@
+0.205	0.936	0.374	Dan Than Ti Hoi la cung Thien Ma：
+0.205	0.914	0.439	Cung doi xung tam hgp voi Truong Sinh.
+0.205	0.868	0.649	Thien Khong o truroc cung co chi cua nam sinh mot cung. vi
+0.129	0.846	0.583	du nhu nguoi sinh nam Ngo. Thien Khong d cung Mui.
+0.207	0.823	0.647	Thien Ma lay tam hgp cuc lam chuan, ding cung vi tam hop
+0.129	0.801	0.534	dbi xung voi cung vi Truong Sinh de an Thien Ma.
+0.207	0.778	0.649	Nhu nguoi sinh nam Than Ti Thin, Truing Sinh cung Than，
+0.129	0.754	0.727	Dan xung Than, cho nen nhimng nguoi sinh nam nay, Thien Ma d
+0.129	0.731	0.727	cung Dan; nguoi sinh nam Dan, Ngo, hoic Tuat, thi Thien Ma b cung
+0.129	0.708	0.727	Than; ngudi sinh nam Hoi, Mao Mui, thi Thien Ma d cung Ti: ngvoi
+0.129	0.686	0.571	sinh nam Ti, Dau, hoic Siru, thi Thien Ma d cung Hgi.
+0.209	0.665	0.099	Ghi chi：
+0.207	0.642	0.653	Co hai thuyet an Thien Khong, hien nay cac phai thuong
+0.129	0.618	0.729	ding phurong phap an vira ke tren. Phuong phap an thir hai la "co
+0.129	0.595	0.733	phap"， lay cung dimg trudc cung co chi cia nam sinh khoi gid Ti，
+0.131	0.573	0.573	dem thuan den cung gid sinh la vi tri an Thien Khang.
+0.207	0.526	0.362	1.8.21. An Thien Khdc, Thien Hur
+0.209	0.504	0.637	Khau quyet an Thien Kh6c, Thien Hu theo chi cia nam sinh.
+0.209	0.480	0.144	Nguyen van：
+0.211	0.458	0.179	天廷天虚起午宫；
+0.211	0.435	0.177	午宫起子两分踪.
+0.211	0.412	0.177	哭逆已兮虚顺来；
+0.211	0.390	0.179	生年寻到便居中.
+0.209	0.367	0.366	Thien Khac Thien Hu khoi Ngo cungi
+0.211	0.344	0.346	Ngo cung khdi Ti luong phan tung.
+0.211	0.322	0.331	Khoc nghich Tihe Hu thuan Mit；
+0.211	0.299	0.316	Sinh nien tamn dio tien cu trung.
+0.211	0.274	0.127	Dich nghia：
+0.214	0.254	0.425	Thien Khdc Thien Hu khdi tir cung Ngei
+0.213	0.231	0.362	Cung Ngo khdi Ti chia ra hai dau.
+0.209	0.210	0.651	Thien Khac thi di nghich ve Ti, Thien Hur thi di thuan tdi Miui.
+0.209	0.185	0.349	Den cung chi cia nam sinh thi d.
+0.211	0.142	0.647	Tirc la khdi nam Ti tir cung Ngo di nghich, dam den nam sinh
+0.133	0.093	0.235	KHAM THIEN GIAM BI CAP

@@ -1,0 +1,37 @@
+0.204	0.920	0.576	tao ciing hay gip tinh huong khing dugc thuan loi togi y ve tai vin，
+0.204	0.897	0.576	hoic bi that nghiep trong mot thoi gian ngan. Nhat la ldc Hoa Loc va
+0.204	0.877	0.576	H6a Ki ［nam sinh］ 6 vi tri khong thich ding, thi cac tinh hudng ki
+0.204	0.853	0.138	trin cang ro ret.
+0.268	0.832	0.513	（5） Cing vi Hoa Ki tugng trung cho cai "h6 sau™， nen menh
+0.204	0.810	0.576	tao mu6n tim du moi cach de kiem tien, ban than luon co cam giac
+0.204	0.788	0.576	thieu an toan vi tftn bac, thuing mong muon c that nhitu tien del
+0.204	0.765	0.576	On dinh cufe sding, vi vay co tien hay khong co tien ho cing diu than
+0.204	0.743	0.063	nghio.
+0.268	0.720	0.513	（6） Titp theo tren, Hoa Ki o cung tal bach cang giong nhu cat
+0.204	0.698	0.576	hd sau khong day chuyin hit tfen: cho nin thuing thuing ho deu lia
+0.204	0.677	0.576	nguii thue dung, cubcrdoi caing tieu ton rit nhitu thoi gian trong
+0.204	0.657	0.576	vifc kitin tfen, ho hay lay vifc co tfen hay khong c6 titn dE lam tieu
+0.204	0.633	0.383	chuan danh gis dja vi hay thinh tuu cao thip.
+0.264	0.612	0.517	（7） Cung tai bach la doi cung cia cung phic dirc, truing hop
+0.204	0.588	0.576	cung thi bach c Hoa Kl tuy khong true tlp xung kich cung phic
+0.208	0.568	0.572	dirc, nhurg vin khb tranh tgo sp lue dsi voi cung phic dine vi vay.
+0.204	0.545	0.576	tuy khong tao thinh vin de ve thuc chit, clng khong co inh huing
+0.208	0.522	0.572	doi voi hon nhan, nhung & thic lo xa vh tm Ji ning duge mat cia
+0.204	0.498	0.576	ngubi ndy se khd ning, thubmg thly vi vin de tiin bac mi tam thin
+0.204	0.475	0.101	khong yen
+0.268	0.455	0.513	（8） Cung tai bach Ia cung vi phu the cia ngubi phdi ngiu, la
+0.208	0.435	0.572	nhan dinh vt menh tao trong long nguol phdi nghu. Truing hop
+0.208	0.412	0.572	Hoa Ki o cung tal bach, nguoi phoi ngiu se cho rang menh tgo la
+0.208	0.388	0.572	ngubi da stu da cim, con nhjn dinh menh too khong quan tim chim
+0.208	0.368	0.572	soc, chi nghia ch nhan qud ning, trong cam giac cia nguoi phoi
+0.208	0.345	0.372	ngaiu, menh tao la nguoi chi tot voi ban thin.
+0.268	0.323	0.513	（9） Cung tai bach la dai bifu cho cira ng6 ra vio cia tien bac，
+0.208	0.302	0.572	Hoa Kid cung tai bach, la rat bitt kiem tien, con rat biet tieu xai tien，
+0.208	0.278	0.576	thich mua do xa xi hay la huong thu, nhung menh tao thurong
+0.208	0.258	0.572	thurimng chi tieu xii tien cho ban than va ngubi than ma thol. Hon
+0.208	0.235	0.572	nira, vi Hba Ki o dbil cung cia cung phic dirc, thuing thuring sau
+0.208	0.213	0.390	khi tieu xai tfen duong su se cam thiy xot ruot.
+0.268	0.190	0.513	（10） Cung tai bach con dai bifu cho hanh vi bieu hifn cia
+0.208	0.168	0.572	menh tao, truing hop H6a Ki o cung.tai bach, menh tao si c6 loi suy
+0.208	0.147	0.572	nghi lay tien, lay lpi ich lam tieu chuain cho hanh vi bibu hifn cua
+0.208	0.098	0.030	230

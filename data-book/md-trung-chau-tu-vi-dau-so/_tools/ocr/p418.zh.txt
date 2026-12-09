@@ -1,0 +1,40 @@
+0.292	0.932	0.023	TI
+0.454	0.933	0.093	NGOMENH
+0.628	0.935	0.039	Min
+0.805	0.934	0.047	THAN
+0.314	0.921	0.068	Van Khae
+0.675	0.920	0.075	Van Xuong
+0.271	0.874	0.224	THIN Sinh git Dan, thang 8
+0.815	0.879	0.041	DAU
+0.273	0.822	0.041	MAO
+0.809	0.821	0.043	TUAT
+0.273	0.767	0.043	DAN|
+0.456	0.765	0.043	SU
+0.653	0.766	0.023	™I
+0.819	0.764	0.035	HOI
+0.456	0.703	0.068	H. 82
+0.205	0.660	0.292	- Quy tinh giap menh cach
+0.209	0.637	0.645	Lien quan den ket cau cia cach cuc "Quy tinh giap menh"， co
+0.133	0.615	0.721	nhieu cach giai thich khac nhau, dudi day se thao luan ti mi, nhung
+0.131	0.593	0.669	trurbc tien chiing ta hay xem bai co ca va cach cucnay. C6 ca noi：
+0.211	0.549	0.113	吉星衍”%
+0.209	0.528	0.086	若非剂
+0.209	0.506	0.175	也是丰衣足食家.
+0.209	0.480	0.310	Menh livo hung thiin quy giop，
+0.207	0.459	0.298	Cat tinh dic ngo hio sinh nhai，
+0.209	0.436	0.333	Nhuoc phi hin mac vin chuong si，
+0.209	0.413	0.271	Da thi phong y tic thucgia.
+0.207	0.392	0.125	Dich nghia：
+0.207	0.370	0.361	Menh li khong hung sao quy giap，
+0.207	0.347	0.312	Gap sao cat sinh nhai tot dep，
+0.207	0.325	0.390	NEu khong la van churong chir nghia，
+0.207	0.303	0.277	Thi cing la y thuc du day.
+0.628	0.287	0.016	•
+0.207	0.258	0.645	Bai ca ca noi cach cuc nay kha don gian, nhumg khong da dap
+0.131	0.237	0.643	imng. Vi cach cucnay co ba thuyet ket cau khac nhau, nhu sau：
+0.203	0.214	0.634	- Thuyet 1, cho rang Thien Khoi, Thien Viet gisp cung menh.
+0.203	0.193	0.626	- Thuyet 2,cho rang Nhat Nguyet va Ta Hiru giap cung menh.
+0.203	0.170	0.647	- Thuyet 3, cho rang "Tir Vi, Thien Phi"， Nhat Nguyet va Ta
+0.129	0.146	0.230	Hiru giap cung menh.
+0.129	0.108	0.232	KHAM THIEN GIAM BI CAP
+0.797	0.098	0.045	aI

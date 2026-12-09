@@ -1,0 +1,34 @@
+0.310	0.921	0.385	quan trong ding de luin dodn ve tinh hinh xir sur roi nhau gitra doi
+0.308	0.897	0.387	ban tinih No khong nhung la cung vi tai bach （cung vi doi dal） cua
+0.308	0.877	0.390	cung phu the, mi con la cung vi khi s5 cia cung phic dir. Niu mot
+0.308	0.855	0.387	trong tam hoa Lie, Quyin, Khoa cia ban nhip cung thiin di cinl
+0.308	0.833	0.390	nguoi ay, thi hai nguoi khing nhimg c6 duyin phan khs vugng ma
+0.308	0.813	0.387	con di tsc ding tot cho ngubi ay. Neu ngupc lai la cung menh cia
+0.308	0.791	0.390	nguoi Sy phi Hoa Loc, H6a Quyen, hay H6a Khoa nhip cung thien
+0.308	0.771	0.390	di cia ban, ngosi trir nguol iy de thc ding tot cho ban, con lam cho
+0.308	0.747	0.244	vin the cia ban tang them phin hitu nine
+0.349	0.707	0.226	6.3.5. AisE la "mft nira kia" cia ban？
+0.349	0.663	0.349	Se phat sinh quan he vuot qud gioi han cia tinh ban? Hay chi|
+0.308	0.641	0.390	thich hop Lam ban be? Hai nguoi tilih toi hon nhin qud nhanh? NEu
+0.308	0.621	0.387	dit "ngubi ta" vho vi uri khong aing, thi d5i vi ch hai ngwol deu lal
+0.308	0.598	0.387	chuyen ding HEel Trong Tie Vi Diu S6, Lam the nho dE dodn ra hol
+0.308	0.579	0.387	thich hop lam ngubi yeu hay Lim ban be? Trong mfnh bin, cung phu
+0.308	0.557	0.387	the co the ding de xem vE vifc chon lua doi tuong. hon nhin thidh
+0.308	0.535	0.387	hop. Neu chinh tinh trong ba cung menh, til quan cia mfnh bin
+0.308	0.512	0.387	“nguot ay"， xuat hien trong cung phu the cua ban, vay "ngwor ay
+0.308	0.492	0.387	rit de hlip din ban, khitin ban c6 hdo chm voi ho, tith them mot bud
+0.308	0.470	0.387	df phit trifn thinh ngubi yea. Neiu trong tam phuong cia "ngubrl
+0.308	0.448	0.387	iy" hoin toin khong c6 chinh tinh nhu trong cung phu the cia ban，
+0.308	0.426	0.390	c6 IE Lam ban be thi thich hop hom. Gis thiet trong cung phu the cia
+0.308	0.406	0.390	mot ngubi c6 Thitn Co, thi doi tugng ma tim hon cia ho hubng ve
+0.305	0.382	0.392	I ngubi cung menh co Thitn Co, tinh thing minh va thifn luong cia
+0.305	0.362	0.392	“ngubi aiy rat di haip dln ngubi nay. Dubi day xin phan tich mit s6
+0.305	0.338	0.195	K6 hop dE thuyet minh cu the hon
+0.346	0.295	0.349	NEu cung phu the cia ban co Ti Vi: cung menh, cung ti
+0.305	0.273	0.287	bach, hay cung quan Ibc cia "nguoi ay co Tir Vi：
+0.346	0.251	0.349	Nguoi yieu li tuong trong liong ban se lh mot ngubi co ca tinh
+0.305	0.231	0.390	kien cuing, li tubng cao xa, tuy hoi ngang nguoe khong nbi li EE，
+0.305	0.207	0.390	nhumng rat co nang huc, di de thong ngv moi nguoi. Mau nguoi nay
+0.305	0.185	0.390	co the mang ban den "ving dat mdl" mi bgn mong ubc, theo duoi，
+0.305	0.163	0.390	lam cho ban mo ring tam mht NEu Tir Vi o cung minh hay cung tai
+0.669	0.113	0.021	659

@@ -1,0 +1,30 @@
+0.216	0.922	0.160	dinh trg luc nhieu.
+0.271	0.900	0.312	Thu nhap on dinh, it nhumng deu dan.
+0.275	0.856	0.261	Cung dien trach tu H6a Khoa：
+0.271	0.833	0.513	Gia dinh co gilo duc tot, co bau khong khi thur huong, con chi
+0.212	0.812	0.520	dien mao thanh tui, thong tue, nhu.thuan,co khi chat van.nghe.
+0.271	0.788	0.513	Co nang luc quin li tai chinh phin nhieu deu c6 kE hogch ro
+0.212	0.767	0.576	ring ve tai chinh, ldic can tift kifm thi tiet kifm, lic can tifu xhi thi
+0.212	0.743	0.439	Iitu xai, cach huing thu thanh nhi, khong ling phi.
+0.271	0.720	0.513	Co the co bate ding san, do nguorl khhc gitip do ma co dugc.
+0.219	0.698	0.491	mua nha khong chu lon hoic sang trong, di o la thoa man.
+0.275	0.677	0.283	Nha o thosi mai; cude sding vui ve.
+0.268	0.655	0.520	Rit co duyen vfi ngubi khac gioi, giao du nhieu ban be khac
+0.212	0.632	0.572	gioi, nhumg khong dinh dang nhuc duc. （Xin xem them muc lien
+0.212	0.610	0.193	quan trong chuong 6）
+0.283	0.565	0.428	ung dien trach phi H6n Khoa nhfp cung phic dirc
+0.282	0.544	0.491	36 nhftu phie Sm, phing hung hoa cit, bat tran quy don）
+0.212	0.518	0.223	Iien, train quy hanh phdc
+0.275	0.498	0.506	Ngubi phbi ngiu rit co dayen voi ngubi chung quanh, sdr
+0.219	0.477	0.435	choe tot, chu trong vifc ditu chinh dorl sding tinh thin
+0.268	0.452	0.517	Cong vifc hay su nghiep cia ngubi phdi ngau deu binh Gn
+0.212	0.430	0.368	thusn Joi, nhe nhing: hoa hop vol.dbng sw.
+0.275	0.385	0.439	Cung diin trach phi H6a Khoa nhap cung phu mie：
+0.275	0.363	0.506	Cha me la ngubi sang su6t, co 1i le, hitn hoa, khong so do tinh
+0.212	0.340	0.572	todn voi nguroi khdc, sinh hoat gia dinh vui ve, rat quan tam chkm lo
+0.212	0.320	0.138	cho menh tgo.
+0.271	0.275	0.275	（4） Cung dien trach phi H6a Ki：
+0.290	0.228	0.361	ung diin trach phi Hoa Ki nhjp cung menl
+0.290	0.208	0.480	nh tinh bao thi, quan li tai chinh theo nguyin tac cia minl
+0.216	0.183	0.565	bin thin siet kiem, cing khong thich chitim tien nghi cia ngubi khbc.
+0.212	0.098	0.160	KHAM THIIEN BI NGHI

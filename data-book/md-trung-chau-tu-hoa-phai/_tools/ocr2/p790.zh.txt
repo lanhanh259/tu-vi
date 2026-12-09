@@ -1,0 +1,35 @@
+0.308	0.919	0.387	（tien thien） hay di truyin, rait kh6 tri tin giic. Cung tit ach phi H6a Ki
+0.308	0.897	0.387	nhgp cung phic dise la chi ve mic binih tinh thin, vi du nhur benh
+0.308	0.875	0.387	tam thin phan liet do di truyin, ching hung-trim cim, hofc benh
+0.308	0.854	0.385	tim than do tin thuong thuc thE （dai da s6 la tfn thuong nio bo）.
+0.308	0.833	0.387	Cung thien di phi H6a Ki nhap cung tir nir va xung cung difn trach，
+0.308	0.811	0.387	la y tuong: trong cudc doi de xiy ra sy o5 tai nan giao thbng nghiem
+0.308	0.788	0.387	trong: vi vay Nic cung thien di cia dai vin phi H6a Ki nhap cung tir
+0.308	0.766	0.387	ni cia dai vin vh xung cung diin trach cia dai vin, lh chi vE trong
+0.308	0.744	0.387	dgi vin nay se xay ra tai nan giao thing, Lac cung dien trach phi Hoa
+0.308	0.722	0.387	Ki nhap cung thiln di va xung cung minh, cing chi ve trong aufc
+0.308	0.700	0.385	dori df xdy ra tal nugn glao thong nghikm trong, v vay lic cung ditn
+0.308	0.678	0.385	trach cia ［dai vinl phi H6a Ki nhip cung thitn di cia dai vin vil
+0.308	0.656	0.387	xung cung menh cin dai vin, lh chi vE trong dai vin nay de xiy ra
+0.308	0.633	0.385	tai nan giao thong, holc ton hal. Cho nen chc ban co the img dung
+0.308	0.613	0.385	vho cic cung dai vin khic, lh y tuong: c6 tSn hai do nhin 15 bEn
+0.308	0.589	0.072	ngoli giy ra.
+0.346	0.567	0.349	Cung din trach phi Hoe Ki nhip cung phu miu va xung tit
+0.308	0.545	0.385	ich hole nhip cung tit ich vi xung cung phu mdu, cing chi vEsu
+0.308	0.524	0.385	co' tai nan giao thong, hodc c6 tn hai do nhin s6 ben ngoli mang lol
+0.308	0.502	0.385	Ngoii ra, lGic cung thien di cia luu nitn tu Hoa Ki hofc cung menh
+0.308	0.481	0.385	cda Iunu nitn ty H6a KL nhu viy trong Iunu nien nay phai dic bift can
+0.308	0.456	0.385	thin de phong xhy ra sur c6 tai nan giao thong. "Hoa vo don dhi，
+0.308	0.438	0.382	phiic bat tring lai"， cung difn trach phi H6a Ki nhbp cung phu mau
+0.308	0.414	0.385	ngobi noi dung di thuit o trin, cin chi vE co nguy co phd sin hofc
+0.308	0.392	0.133	"phs tai" nghiem trong
+0.349	0.372	0.346	Khi gip cach cuc kE trin, ban cin phai chi y dE phong su co
+0.308	0.350	0.385	tai nan giao thing va tai ach bat ngo. Sau khi uding rugu bia, nhat la
+0.308	0.328	0.387	le say, tuyet doi khong dure li xe nhing nguaoi thuong khong
+0.308	0.306	0.385	tuin thi lujt giao thing holc thich phing nihanh vuot Su cang can
+0.308	0.283	0.090	Phar than trong-
+0.346	0.244	0.300	6.4.2. Diem turyng boa gili aguy co trong mnfah bin
+0.349	0.200	0.082	（1） Hoa Khou：
+0.349	0.178	0.346	Gih iri ton nhit cia Hoa Khoa 1a tic dung hoa giai tai ach，
+0.308	0.158	0.387	“phing hung hoa cat”. Lic Hda Khoa G cung huynh de, cung phu
+0.495	0.116	0.200	TRLNG CHAU TE V DAU SO -TO MOA PILAI

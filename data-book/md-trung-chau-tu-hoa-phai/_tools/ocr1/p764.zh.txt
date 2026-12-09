@@ -1,0 +1,36 @@
+0.216	0.920	0.569	can phai nam vang nguyen tac nay, con co sur kien dao noa hay
+0.216	0.897	0.569	khong thi pha phan biet Loc Ki nhap cung nao. Neu cung tu nu ph
+0.216	0.878	0.565	H6a Khoa nhap cung menh, lic cd hifn tuong.dao hoa, at do ngud
+0.216	0.853	0.264	khac gioi thieu ma dao hoa den/
+0.275	0.830	0.513	（8） Cung tir nir con Ja cung chi yeu de xem ve sinh hoat tinh
+0.216	0.808	0.572	duc uu hay lift: do do, neu cung tir nir phi Hoa Lic nhip cung phu
+0.216	0.785	0.572	the, hoic nhap cung quan loc chifu cung phu the, la y tuong: menh
+0.216	0.763	0.572	too dsi xir tot voi nguoi phoil ngiu, co the lam cho ngubi phoi.nginu
+0.216	0.742	0.572	thda min tinh duc. Con nfu cung tit ach phi H6a Loc nhap cung
+0.216	0.720	0.572	menh, hoic nhip cung thien di chieu cung menh, la y tuong: ngudi
+0.216	0.700	0.572	phoi ngau doi xir tot voi menh tao, c6 thE lam cho menh tao thba
+0.216	0.678	0.119	miin tinh duc.
+0.275	0.653	0.513	（9） Gla du cung tot ach phi Hoa Loc nhap cung phuc durc
+0.216	0.633	0.569	chitu cung tai bach, va phi Hoa Ki nhip cung phu the, l y tugng：
+0.216	0.610	0.572	ngwoil phdi ngiu phoi hop duoc voi minh tao trong sinh hoat tinh
+0.216	0.590	0.572	duc, dong thoi co lic cing chi dong yeu chu, hai Bxn co thf lam thoa
+0.216	0.567	0.572	min cho nhau. Vi cung tot ach la co the cua menh too, la dho hoa cua
+0.216	0.545	0.572	ngudl phdi ngiu, con cung phiic dirc lh cung vi sur nghifp cia ngudi
+0.216	0.522	0.572	phoi ngau. phi Hoa Loc nhap cung phic die tde la chlfl cung tai
+0.216	0.500	0.572	bach, mh cung tai bach Iai lh ngubi phoi ngau cia ngubl ph6i ngau
+0.216	0.477	0.572	（nire menh tao）： phi Hoa Kj nhap cung phu.the, chinh dieu. dho hoa
+0.216	0.455	0.572	cia ngubi phoi ngiu nhip cung menh cia ngubi,phdingau: cn ak
+0.216	0.432	0.572	nguyen tse "Loe di theo KY". thi biet co the biet duoe ve chiong hoa
+0.216	0.408	0.569	hop ve phurong dien sinh hogt tinh duc; ngugc lai, neu khong phdi la
+0.216	0.387	0.572	tinh hu6ng "Loc di theo Ki™， thi day la hien tugng khong vui hoic
+0.216	0.363	0.100	khong hay.
+0.271	0.342	0.517	（10） Nam manh diung cung tir nir de xem dio hoa, con lay
+0.216	0.320	0.572	cung tat ach di xem ngubi phoi ngau co tinh d6 ki va ghen tuong
+0.216	0.298	0.572	hay khong. Vicung tat ach la cung vi tir nir cia cung phu the. Gia du
+0.216	0.275	0.572	cung Lit ach phi Hoa Ki nhap cung menh, la chi ve ngrdi phoi nginu
+0.216	0.253	0.572	co tinh d6 ki （lic xem ve tinh trang strc khoe co the thi fuan khac）.
+0.216	0.232	0.572	NEu mubn xem nguti phoi ngiu co dao hoa hay khong, thi phai lay
+0.216	0.208	0.572	cung phu the Lap thai cuc, ding phi cung hoa tuomg cia cung tit ich
+0.219	0.185	0.569	quy ve cung phu the dE luan giai. NEu cung tat ach phi H6a Ki nhip
+0.216	0.165	0.572	cung phu the, la g tugng: ngubi phoi ngfu cing thufe chch cuc dao
+0.216	0.098	0.156	KHAM THIEN Bi NGI

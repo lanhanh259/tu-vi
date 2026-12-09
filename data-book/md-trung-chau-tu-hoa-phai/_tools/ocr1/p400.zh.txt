@@ -1,0 +1,33 @@
+0.279	0.920	0.253	（4） Cung thien di phi H6a Ki：
+0.283	0.898	0.335	Cung thien di H6a Ki nhap cung menh：
+0.279	0.877	0.509	Khong thich di xa, di xa se mu6n ve nha, khong chiu d lai lau：
+0.219	0.853	0.331	nhumng ciing thuing bon ba d ben ngoii.
+0.279	0.830	0.509	Ra ben ngoni khong dugo thuan Igi, khong nen di xa lam an，
+0.219	0.808	0.569	o ben ngoai khong co quy nhan, de pham tieu nhan, duyin voi nguoi
+0.219	0.787	0.364	chung quanh rat kem, thuong bithiet thoi.•
+0.275	0.765	0.513	Su nghiep o tha huong hay nubc ngoai dieu bat Joi, nen phat
+0.219	0.745	0.524	trien & que nha, thich hop Lam nghie bubn bin co tinh luu dong.
+0.275	0.722	0.513	Khong nen dau tur sang Lhp co nghitp, thich hop dua vao
+0.216	0.700	0.327	nghie nghiep chuyen mon de muu sinh.
+0.271	0.678	0.517	Di xa di gip sur c giao thong, nen cin thin phong tai hoa
+0.219	0.655	0.138	"huydt quang".
+0.279	0.610	0.368	Cung thien di Hoa Ki nhap cung huynh de：
+0.275	0.588	0.513	Anh chi em khong c6 trg luc, bon be giao du khiong nhitiu, it
+0.216	0.568	0.572	ban be tri ki, ban be khbng, tro lue.qua iai tfen bac vei ben be dl gip
+0.216	0.547	0.167	phitn phirc, ric roi.
+0.275	0.522	0.502	Cong vifc hay surnghitp khong durge thufn lol, it phat trien.
+0.275	0.502	0.513	Ra ben ngodi se teu xhi nhftu tfen, thu khong bling chl, anh
+0.216	0.478	0.242	hubng dtih sinh kf gia dinh.
+0.275	0.433	0.357	Cung thien di Hoa Ki nhap cung phu the：
+0.271	0.412	0.517	Ngubi phoi ngiu tet kiem tfen, so bi chju thiet, hay so do
+0.216	0.390	0.089	tinh toimn.
+0.271	0.365	0.517	Su nghifp roi vio hoin clnih x fu, khong thuin Jpi, met moi
+0.216	0.343	0.271	ban ron ma khong c thunhgp.
+0.271	0.323	0.353	Ra ben ngoui de gip nan tal, d& mlc benh.
+0.268	0.300	0.517	Tinh cam vo chong khong hon hop: su nghifp cia ngubi phai
+0.216	0.278	0.193	ngiu khong c tro luc.
+0.271	0.232	0.349	Cung thien di H6a Ki nhip cung tirni：
+0.271	0.210	0.502	Dich ma dong thuring di xa, bon ba nhitu ma khong thuan Joi.
+0.271	0.188	0.517	Di gap nan tai, thuong hay dbi nha, xuat ngoai, co kha ning
+0.216	0.167	0.063	di dan.
+0.216	0.122	0.156	KHAN THIEN Bi NGHE

@@ -1,0 +1,35 @@
+0.308	0.918	0.387	dien trach, hay cung phiic dic thay His Lic, hoke cung huynih de.
+0.305	0.897	0.390	cung tir ni, cung thien di, cung no bic, hay cung phu mdu thay Hoa
+0.305	0.874	0.387	Loc: con cung phu the thay H6a Ki thi hin nhin se co khuyet difm，
+0.308	0.852	0.387	nhung mirc do dau kho va cim gihc mit mit cia menh tao se khbc
+0.308	0.832	0.387	nhau. Nhht Ia H6a Lic o cung phic dit, cung quan Ifc, hay cung
+0.308	0.810	0.387	thien di, cin H6a Ki o cung phu the, tu tuing tinh chm cia menh tpo
+0.308	0.786	0.387	deu ding ting cho doi tuong, cho nin thuing thuing ho se co tinh
+0.305	0.764	0.323	thin ganh vac va chiu trach nhiem cho tinh ytu cua minh.
+0.346	0.722	0.338	Cung minh co Thii Am ding cung vof Dia Kifp, Dia Khong：
+0.346	0.700	0.346	Doi voi tinh cam menh tao qus bi ding, di Thai Am Hba Lic
+0.305	0.678	0.387	Hoa Khoa, hay HGa Ki cing viy. Chl c6 Thii Am Hoa Quyin mot
+0.305	0.657	0.131	thay binh thuing hon.
+0.346	0.613	0.138	Cung menh c6 Hoa Lic
+0.349	0.591	0.346	Tinh cam phong phid, sef hinu y hay vo y phong difn, nhung
+0.308	0.569	0.387	vi gibu chm tinh, nen cing de bi difn phing Iat. Chinh vi ca tinh niy
+0.308	0.547	0.387	nen khi nang bi tling set ai tinh dinh tring se cao hon nguot binh
+0.308	0.524	0.387	thuimng nhat la Nic cin tre, khing cich nho ding Ii tri kifm che cam
+0.305	0.502	0.303	tinh duoc. Vi viy thuing roi vio tinh yiu me mudl..
+0.349	0.460	0.159	Cung mninh c6 Hoa Quyfne
+0.349	0.436	0.346	Chi cin tam ding thi lip nic hinh ding biet cich ning ban
+0.308	0.414	0.387	thin len, tinh rat tu cao; nhung vi truong thanh somn, cho nen thuong
+0.308	0.392	0.387	cing somn roi vho tinh yiu don phuong mft minh tuong tu. Thong
+0.308	0.370	0.387	thuong se theo y muon chu quan bat chip tinh trang thuc te, khang
+0.308	0.350	0.387	doi doi tuong tra loi lin t6 tinih dSu ten, ma se lien tuc goi di hai roi
+0.308	0.330	0.387	ba... khi E-mail hoi &m vira dlin thi ho ihp tire difn thogil Nguol co
+0.308	0.308	0.387	cich cuc nay, neu cung phu the o6 H6a Ki phin nhifu se co mjt tinh
+0.308	0.288	0.387	yeu nhieu b6i roi, kh6 xir va mft mnol, cin rat d& oin hin ngubi minh
+0.308	0.264	0.387	nimg yeu, co the vi tinh xung ding me mufi cia tinh yeu mi giy ra
+0.308	0.244	0.387	chuyen ding tife. Bat lusn la cich cuc cung minh Hba Lie con cung
+0.308	0.221	0.387	phu the Hoa Quyin, hay cung minh H6a Quyin con cung phu the
+0.308	0.199	0.385	Hoa Loc, neu cung phic dirc co sat tinh tu tip, hojc thay Hba Ki, hay
+0.308	0.178	0.387	co Ta Phu hay Hiru Bit, thi di tinh yeu ds timg tuoi dep, sau khi ket
+0.308	0.158	0.341	hon vin co the tro nen bat hoa hoie c6 ngubi thir ba xen vio！
+0.308	0.113	0.023	672
+0.495	0.116	0.200	TRLNG CKAL TE VT DAUSO -TU HOA PHLAI

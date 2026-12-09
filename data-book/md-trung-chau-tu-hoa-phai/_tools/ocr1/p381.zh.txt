@@ -1,0 +1,32 @@
+0.212	0.920	0.576	la lic nen di xa. Tien bac cia menh tao khong dugc thuan loi, ap Iuc
+0.212	0.898	0.580	Iom, dau tur da bi t6n that, di xa se thuan loi hon. Thi tac G ben ngoii
+0.212	0.877	0.576	thuong tieu xai nhieu tien, nhung hifu qua khing ro ring. Vg chong
+0.212	0.853	0.554	song voi nhau khong duoc hoa hop, tot nhat ia nen ket hon muon.
+0.275	0.810	0.379	Cung tai bach phi Hoa Ki nhip cung no boc：
+0.271	0.788	0.517	Qua lai tfen bac voi ban be, thuring thuing la ban be dugc Igi.
+0.216	0.767	0.572	bin than chiu thiet, Jim cho gia dinh ting thifu; binh thuong hay
+0.212	0.745	0.576	cho ban be tieu xhi titn chung, nhung lic mu6n muon tien ban be thi
+0.212	0.720	0.115	khong dugc.
+0.268	0.700	0.524	De bi nguoi ta giat tien, lam an kho kitm duge tien, cing
+0.212	0.678	0.580	khong nen hop tic voi ngubi khac, toit nhat Ia nen di lam huong
+0.216	0.655	0.502	lurong hofc dua vio nghie nghitp chuyen mon di muu sinh.
+0.271	0.635	0.517	Cung tai bach phi Hon Ki nhap cung n6 boc xung cung
+0.212	0.612	0.580	huynh de ia y turong: khong mugn dige tiiln, rft khd murgn tfin cia
+0.212	0.590	0.067	ban be.
+0.275	0.545	0.398	Cung tai bach phi Hoa Kinhip cung quan Ioc：
+0.271	0.523	0.517	Thich dfiu tur, luc dthu tur khong du tfen, se di murgn titn de
+0.216	0.502	0.572	dau tur; nhig dau tu Lim an nhat dinh se kifm dugc tfen, lic gip
+0.223	0.478	0.558	ain khong toe de bi phs sin. Su nghiep lam in khong kitim duo
+0.223	0.457	0.561	itn, khong thich bop kint doanh mua ban, nlhung co the tam c
+0.216	0.435	0.572	dong. Vi kitm tien mi ban ron, dbi xir khong tot voi ngubi phoi
+0.216	0.412	0.572	ngiu, thurong vi cong vifc, vi tfen bac ma cai vi, hon nhain kh6 hanh
+0.216	0.390	0.052	phic.
+0.275	0.345	0.409	Cung tai bach phi Hoa Ki nhap cung dien trach：
+0.271	0.325	0.517	Tien kifm duge se ding trong sinh hoet gia dinh holc mua
+0.215	0.300	0.123	bait dong san.
+0.271	0.280	0.520	Tuy tiet kiem nhumng khong de danh duroc; neu tich lay durgc.
+0.219	0.258	0.569	nhung cang phai tich Hiy tir ti, se mang tin tich liy dugc ra diu tur
+0.219	0.238	0.565	bat dong sain, mua nha tra gop haje vay tien dEi mua, tien se kh6 bi
+0.216	0.213	0.048	git
+0.271	0.192	0.517	Menh tao c6 quan niem bio thi, si khong dhu co, tfen bac se
+0.216	0.172	0.283	tieu hao din cho dan lic het sach.

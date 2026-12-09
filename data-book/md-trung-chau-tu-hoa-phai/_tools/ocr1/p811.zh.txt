@@ -1,0 +1,35 @@
+0.271	0.920	0.520	Thien Luong Hoa Loc ［nam sinh］ o cung thien di, o ben ngoai
+0.212	0.898	0.584	rat co duyen voi ngubi; Ta Phy Hoa Khoa ［nam sinh］ o cung quan
+0.212	0.875	0.580	Ioc, la y tuong: ngubi nay la bac thiay day hoc; nhung toa can Quy.
+0.216	0.853	0.576	Quy chu ve hao ton tinh than, de co bin dong dot ngot. Tir Vi H6a
+0.212	0.832	0.580	Quyin Inam sinh］ toa cung tir nir, cung tir nir cing la cung vi giao tE，
+0.212	0.808	0.372	Ia chi ve cach img xir o ben ngoai khong t.
+0.290	0.762	0.476	） Tinh trang o cung menh, cung tit ach, va cung phiic dirc
+0.286	0.744	0.495	Cung menh: Can Ki khithn Hoa Loe nhip Vi Khic o cungn
+0.208	0.718	0.584	boc gap Hoa Ki Inim sinh］ la LGc nhap hang ding khing co dhy: phi
+0.212	0.697	0.580	Hoa Khoa nhap Thien Luong d cung thien di, phi Hoa Ki nhap Vin
+0.212	0.677	0.580	Khic d cung tir na, li tuong thuong hay bin ron G ben ngoai vi cong
+0.212	0.653	0.286	vifc va vi chuyen cia nguoi khdc.
+0.271	0.632	0.520	• Cung tat ich: That Sat toa cung tat ich chi vi bien dong.
+0.212	0.610	0.580	can Gitp lai d cung Thin, lay tuong: ngubi niy rat doc Iap, soing dum
+0.212	0.587	0.580	vio ban thin, tinh khi chip truede. Cihp khiin H6a Lac nhip Lim
+0.212	0.563	0.580	Trinh o cung phu mfu, ngurci nhy trong si dfn: phi H6a Ki nhap
+0.212	0.543	0.580	Thai Duong G cung thien di va xung cung menh, lag tuong: tinh khi
+0.212	0.520	0.093	khong t6t.
+0.271	0.495	0.520	• Cung phdc dic: Can Tan khidn Hoa Lec nhip Cu Min G
+0.212	0.473	0.580	cung quan Joc, l thuing lo nghi ve sur nghiep: phi Hoa Ki nhap Van
+0.212	0.452	0.580	Xuong d cung huynh de, Ia the ctia surnghitp. Noi cach khac, hao ton
+0.212	0.428	0.580	tinh thian vi chc sy tinh noi bo trong sur nghifp: xung cung no bGc lia
+0.212	0.405	0.506	turong menh tao c cich suy nghi khdc voil dong sw, cfp trin.
+0.271	0.360	0.193	（3） Cach cuc tai quan：|
+0.283	0.338	0.502	Tai cich: Can At khitn Thien Co tu Hoa LAc, phi Hox
+0.223	0.317	0.561	huyien nhap Thien Luong b cung thien di, phi H6a Khoa nhap Tir Vi
+0.212	0.295	0.576	a cung tir na, phi H6a Kinhap Thai Am o cung phic dirc, ia g tuong：
+0.212	0.272	0.580	rait bitt kitm tien, caing rite thich huong thu. giao te d ben ngoai cing
+0.208	0.252	0.171	tieu xai nhfeu tfen.
+0.275	0.228	0.517	- Quan cach: Can Quy khitn Pha Quan Hoa Loc o cung huynh
+0.212	0.205	0.580	de （the cia sur nghifp）， muon Jam tot sur nghifp: phi H6a Ki nhip
+0.212	0.183	0.580	Tham Lang o cung din trach va xung cung tir ni, cung tir nir la cung
+0.212	0.160	0.580	vino boe ctia cung sur nghiep, cling chap trubc cong vifc cia ban thian
+0.212	0.138	0.509	va de co tinh treng khong hop woi quan nifm cia nguoi khac.
+0.491	0.095	0.301	TRUNG CHAL TE VI DAU SO-TU HOA PHAI

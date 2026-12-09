@@ -1,0 +1,38 @@
+0.212	0.920	0.576	co quan nifm tieu cuc khi phan doan su viec, la ngubi bi quan.
+0.212	0.897	0.576	Ngoai ra, ldc dong tam khoi niem cang de co thai do hoai nghi: gip
+0.208	0.875	0.580	su c6 trb ngai, that loi, de co cach suy nghi tieu cuc va au siau buon
+0.212	0.852	0.037	buc.
+0.268	0.830	0.520	（4） TiGp theo y （2） va （3）， vi ban than lo Jang minh thieu tri
+0.212	0.808	0.580	thirc, cing so minh phan dodn sai lim, nen ho la ngubi kha tram
+0.212	0.785	0.576	mic, cho rang noi nhfeu v6 ich, it noi thi it sai Tim; trir phi can thiel，
+0.212	0.763	0.580	neu khong ho sE khong phat bieu y kien; nhung & day khong co
+0.212	0.742	0.576	nghia la ho khong co chi kien, nhug co lic ho c6 l6i suy nghi be tat，
+0.212	0.718	0.580	ura tu troi minh vao nhimg sur vife khong gisi quyet duoc, nen
+0.212	0.697	0.435	thuing hac tSn qud nhieu cong sikc mot cach w8 ich.
+0.271	0.675	0.520	（5） Titp theo tren, vi co y thire cao vi nguy co, cho nen menh
+0.212	0.652	0.580	tao se khong bin,luan chuyin cao sieu d nhing noi dong ngudi, so
+0.212	0.628	0.580	bin thin phom sai Tam de nguoi ta nim thop: nho vay, thuimng
+0.212	0.608	0.576	thuong ho too duroe tn tuong 1a ngubi thue tha noi ngubi khic.
+0.216	0.583	0.576	Nhung vi Hon Ki nhip "ngi cung" la co y tuong"thu vao"， nen thas
+0.216	0.562	0.442	do img bltin truse nguiy co la ttp nhan vh chiu dug.
+0.271	0.540	0.520	（6） Cung phie dirc con Ia cung vi dgl bifu cho EQ. truong
+0.212	0.517	0.580	hep co Hoa Ki, la chu ve EQ cua menh tao khong cao. Noi mot cach
+0.216	0.495	0.576	khde, bung da cia ho khong phai rong rai thuc su, ldc gip kh6 khin
+0.216	0.472	0.576	trong cong vifc, ho se hoi thin kinh chit, trai voi Sn tuong "la ngudi
+0.212	0.452	0.349	thuc tha" ma ngubi ta cam nhan ban diu.
+0.271	0.428	0.517	（7） Vi cung phic die la cung vi thien di cia cung tai bach，
+0.216	0.408	0.576	truong hop c6 H6a Ki, lic xem vi kitm tien, menh tao si c6 10i suy
+0.212	0.385	0.580	nghi: minh khong co van tot; cho nen se khong co do tuong minh se
+0.212	0.363	0.580	c "hoanh tar"， Ma trai lai, ho la ngubl thure dung tin ring cain ten
+0.216	0.342	0.576	timng burdc, phal rat nb luc, ding hoe thic va hi sinh thol gian moi
+0.216	0.320	0.141	durcc tra tha lao.
+0.271	0.295	0.520	（8） Cung phiic dic la cung vi bieu hien cia cung thien di, lic
+0.216	0.275	0.576	lsy cung thien di lap cuvc de lusn van "ra ben ngoai"， truing hop
+0.216	0.252	0.576	Hoa Ki o cung phiic dirc, la chi ve luic manh tao bin ngoii se co
+0.212	0.230	0.580	biciu hifn rat kem, kho phat huy tri thirc sd truong mot cach hop ii
+0.216	0.208	0.576	trong hoin canh kh6 khan, cho nen neu duge phai ra & ben ngoai
+0.216	0.187	0.305	cong tac, e rang kh6 co bitu hien tat.
+0.271	0.163	0.520	（9） Nhu da thuat & tren, cung phic dic la cung vi khi s6 cia
+0.216	0.142	0.576	cung phu the, H6a Ki dong i cung niy, thuing thuing chi ve dinh
+0.216	0.098	0.156	KHAM THIEN BI NGHI
+0.751	0.090	0.033	247

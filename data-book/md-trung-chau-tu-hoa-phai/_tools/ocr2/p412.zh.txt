@@ -1,0 +1,35 @@
+0.349	0.919	0.349	Cing la Thitn Ding toa cung menh Mio, nhumg hon nhin
+0.308	0.899	0.390	cia ho lai co thet vi ntm sinh va thing sinh khbc nhau, ma co bith
+0.308	0.875	0.387	ding khong gising nhau. Cho nin chi quan sft chinh tinh & cung
+0.308	0.855	0.226	menh de luin giai, thi kh6 mi chinh xac，
+0.349	0.832	0.346	Cic truing hop ding de nghiin ciu la, ngurii Thiin D6ng toa
+0.308	0.810	0.387	menh o Thin hay Tuat, nhit la sinh gio Ti hay Ngo: hosc ngwbi Thien
+0.305	0.788	0.390	Ding toa minh o Thin, sinh gio Mii: hofc nguifi nam sinh Nhim，
+0.305	0.766	0.390	gl0 Ti: theo tur Ifu thding ke cia mot s6 danih gin Tu Hom phfi, bat
+0.308	0.744	0.385	luin nam menh hay nir menh, deu co khuynh hudng tinh yiu ding
+0.305	0.724	0.338	gidi voi tin suit rat cao, tai sao? Dip an cho nghi viin nay l：
+0.349	0.700	0.279	（1） Stc anh huing cin phuy tinh d0i voi chinh tinh，
+0.346	0.678	0.346	（2） Chc sao bay vio cung vi khkc nhau se vi dnh huing cial
+0.305	0.657	0.362	ngi hanh ma khien cho tinhh cia sao xdy ra s thay dGi tinh chat.
+0.346	0.635	0.346	（3） Luc ludn giai mot minh ban, ngoai tri viec xemn xet cung
+0.308	0.613	0.382	minh, dong thoi cin phai xem xet tinh hinh b5 tri chc sao d clc "ngi
+0.305	0.591	0.387	cung". khong the chi cin oi cung minh mi dokn cin, nhit la cin cin
+0.305	0.569	0.331	than tinh todn luc tac ding cia ti hoa de tim hifu siu hon.
+0.344	0.524	0.349	Trong s5 chc sao cia Ti Vi Dfu S6, co sire anh hudng 16m
+0.305	0.503	0.387	nhit Lh cac sao chijp 1. tong cieg c6 14 chinh tinh Lh Tir V, Thitn Co.
+0.305	0.480	0.387	Thai Duong, VG Khdic, Thitn DSng, Litm Trinh, Thien Phi, Thai
+0.305	0.458	0.387	Am, Tham Lang, Cr Min, Thitn Tuing, Thikn Luong Thit Sit. PfA
+0.305	0.436	0.385	Quin. Ngobi 14 chinh tinh, com co phu tinh, huang tinh va tir hoa dil
+0.305	0.416	0.387	de ciu tao thinh cich cuyc cia minh vin. Dy cuing nhupe cia cic
+0.305	0.394	0.385	sa0 trong cung minh la y ci quan trong Nic hain giai minh bin，
+0.305	0.374	0.385	nhumg khong duoc lfy cie sao toa lac o cung mfnh dE luin giai mos
+0.305	0.350	0.133	chch khong c gioi han
+0.346	0.328	0.346	NEu noi cung minh giting nhu mbt chi miy tao hinh, thi cung
+0.305	0.305	0.385	tai bach la cing dung cia no, cin cung quan lfc lh tinh nang cia no
+0.305	0.285	0.387	Liy Thien Ding Lam vi du, Thitn Ding o cung minh va Thien Ding
+0.305	0.263	0.385	o cung thi boch, tuy deu Bh Thien Done, nhumg lai co him y khss
+0.305	0.241	0.385	nhau. Lay truing hop khkc lam vi du, cung minh la "Liem Trinh，
+0.305	0.199	0.385	hop cung tai bach la "Liem Trinh, That Sar, neu mudn gihi thich mot
+0.305	0.157	0.379	Vin Xurong, Van Khic, hofc Hoa Tinh, Linh Tinh, v.v. thi the'nioz！
+0.305	0.109	0.021	$2
+0.492	0.113	0.195	TRING CHAE TI VI DAEI SO -TE'HOA PHAI

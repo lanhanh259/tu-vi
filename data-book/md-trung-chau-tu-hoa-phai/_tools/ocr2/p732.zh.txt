@@ -1,0 +1,31 @@
+0.308	0.919	0.385	hurong thu, nhan ha thodi mai, tac phong lam vifc thieu qud quyet，
+0.308	0.899	0.387	thuing bi cam xic lam dao ding, cin de bi hoin cinh bin ngodi din
+0.308	0.877	0.387	du va lamn xdo trin. Neu ban khing bao dung duoc tinh nhu nhuroc，
+0.308	0.854	0.387	thieu tich cu, de thay dii va irong budng, cis doi tuomg, thi ho la
+0.308	0.833	0.349	Thien Dong day cim tinh Iai da tinh cing de thay long doi da.
+0.349	0.791	0.167	Cung phu the c6 Thien Phir
+0.349	0.769	0.346	Vin vo chong c6 the noi la kha tst, nhung netu trong cung
+0.308	0.747	0.387	phu the con co sit tinh holic cic sao nhu Ta Phu. Hiu Bat, Van
+0.308	0.726	0.387	Xuomng, Van Khic, thi nguoi phoi ngiu cis ban o6 the vi qud sru sa
+0.308	0.704	0.387	nen duoc nhifu ngubi me, theo dudi. D5i voi ban, ding Ih phifn
+0.349	0.640	0.149	Cung phu the c6 Hoa Lic
+0.346	0.618	0.349	Ngubi ban doi cia ban c6 the ndi lh khd da tinh, the gioi tinh
+0.308	0.596	0.387	cim cia ho kha nhifu miu slc. Gid thiet ban vin lh nguoi si tinh
+0.308	0.574	0.387	neu so sdnh, thi the gioi tinh cim cia ho co Nic se bita bai ma thinh
+0.305	0.552	0.390	tai hoa. Ho yeu ban Ia su thuc, nhumg ban yeu ho hon: ho la dio hoa
+0.305	0.529	0.131	no, se khG chung tinhl
+0.349	0.485	0.169	Cung phu the co Hoa Quyfn：
+0.346	0.463	0.346	Co thE noi day Ia bitin s55 rit co huyin co, se diy rhc roi yeu
+0.308	0.441	0.387	hjn va duc tinh, ai thing ai bai cin chua biet duod Nfu trong cung
+0.308	0.421	0.387	dong thoi con thiy H6a KL c6 le ban phai hol troi xanh, tim su nio
+0.305	0.397	0.390	ai biell Nhung. ci mi khing di thi moi cing khing den, se som xuit
+0.305	0.375	0.354	hitn mot co duyin, theo dusi hanh phic moi khing dehn noi te.
+0.349	0.333	0.151	Cung tai bach co H6a Lic
+0.346	0.313	0.349	NEu tinh nhin cia ban, trong mnfnh ban c6 Hba Lfe thi ho rat
+0.308	0.290	0.387	giau cim tinh va da tinh. Trir phi da gih yeu. nfu khong se khitn cho
+0.305	0.268	0.285	ban phai lo Ling, vi ho rit nong bing va quytn rit
+0.349	0.224	0.223	Cung ti nir co Hba Quyin vi Hoa Lic
+0.346	0.204	0.349	Doi tuong cin ban ci the noi lh ngubi c6 ngon Nin tinh himg
+0.308	0.180	0.385	huc, lic khing duge thos min co the se di tim nguti khie Nguyin
+0.308	0.158	0.387	nhin khitn cho tinh yeu nam nir phii chia tay. c6 ldic khing phai vi
+0.495	0.116	0.195	TRINCCHAE TL STDW SO.THOAPRA

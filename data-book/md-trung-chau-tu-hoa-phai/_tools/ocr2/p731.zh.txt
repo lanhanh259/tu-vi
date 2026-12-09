@@ -1,0 +1,34 @@
+0.305	0.919	0.390	lai co Vin Xuong hay Vin Khic ding cung, do Van Xuong, Van
+0.305	0.897	0.387	Khic trong Diu S6 con dai bitfu cho -vg nho"， nin cing img nghitm.
+0.344	0.875	0.351	• Neu Thai Duong ding cung voi Thal Am o cung phu the.
+0.305	0.854	0.390	cling chii vE ngubi nay se co nhi ving chira mi nhin, vi day la dai
+0.305	0.833	0.390	bieu cho tinh hudng co hai ngubi phsi nghu, mot sang （Thai Duong）
+0.303	0.811	0.126	va mot t6i （Thai Am）.
+0.349	0.790	0.344	• Xem trong cung difn trach co Hoa Quyin hay khing. vi
+0.308	0.768	0.385	Hoa Quyen chi vE "song" （hal）， lh g tuong: c6 hai cho o, mtnh toc
+0.305	0.744	0.392	pha choy qua chay lat, holc ia, cung dien trach co Hoa Loc, cang chu
+0.305	0.724	0.233	vEco tinh huding nhi ving chia mi nhin
+0.346	0.684	0.203	6.3.25. Ai c6 vin dio hoa rol rim？
+0.346	0.638	0.351	Tinh yeu dang rit hanh phdc, neiu yeu Ifm ngubi co vin dio
+0.305	0.618	0.392	hoa rSi rlm thi that l khong hay! Tnh rhin co lim dbo hoa, Lam cho
+0.305	0.596	0.390	ban mudn phing tinh dich cing khing phing duoc; Nic moi quen
+0.305	0.572	0.390	nhau thiy ho co ve quan tim chim soc va diu dang, sau khi di co
+0.305	0.551	0.390	quan he thdn m.at thi tro mft, co thli do bec tink, khong chuyen nhat
+0.305	0.529	0.390	trong tinh yeu, mang chin tinl cia nguot ytu cha dop duoi chin
+0.305	0.508	0.390	Tinh yeu cia moi nguoi lh mbt cudn kinh kho doc, ban ds xem menh
+0.305	0.488	0.390	bin cia minh va cia nguii yeu chua? Tir Vi Dfu S5 c6 the phari tich
+0.305	0.465	0.390	mot cach tinh te ve nguy co trong tinh cam va doi tuong tinh yeu cua
+0.305	0.446	0.390	ban Dubi diy Ih trinh bay so b/ mdt s ket citu menh ban co the gip
+0.305	0.424	0.121	vin dio hoa roi ram
+0.346	0.380	0.169	Cung phu the c6 Tham Lang
+0.346	0.359	0.349	Mau nguii nay co doi hbi cao d ngubi ban doi, thich cuis
+0.305	0.335	0.390	sding co y vi va nhieu miu sic, khing thich cufc siing binh binh
+0.305	0.313	0.390	khong co thay doi. Ho la tinh nhin tot, nhung Tham Lang con chi ve
+0.305	0.293	0.387	"nhieu"， cho nen doi tuong giao du cia ho khing dom thuiin. NEu
+0.305	0.271	0.390	thay them Ta Phu, Hinu Bat o cung phu the, chi ve se co tinh nhan o
+0.305	0.247	0.346	ben ngoai, nhumng ban thin ban cing c6 the "urit duing ray
+0.346	0.205	0.174	Cung phu the co Thitn Ding
+0.346	0.182	0.349	Doi tuong cia ban la nguoi diu dang, thifn iuong, nhumg kha
+0.305	0.162	0.390	tiy himg hay quan tam chim sbe ngubi khic, thich cufc siing
+0.305	0.116	0.079	THIEN CO LIAN
+0.667	0.109	0.023	73

@@ -1,0 +1,35 @@
+0.308	0.919	0.387	chi huy qud manh nhu cac chinh tinbh. Logi th6 niy giling nhur ding
+0.308	0.897	0.387	cait co the cho vho cic lopi binh chira khkc nhau, co the nhe nhing
+0.308	0.877	0.387	voe len mot nim, cing c6 the tholi mli dong o trong a6; do do thong
+0.308	0.855	0.385	thuing Ta Phu co hifu luc lam manh them phuong thirc trb chuyin
+0.308	0.833	0.385	trao dbi trong cich doi nhin xir the, cing oo the cuing hoa hinu hifu
+0.310	0.813	0.380	strc manh cia chinh tinh, nhit lh lic cac sao thude tho nhu Tu Vil
+0.310	0.791	0.382	Thien Phi, Thien Luong d5ng cung voi nhau, sic manh cia ching
+0.308	0.771	0.385	hop Iai, hifu qud se tang In gip ba Iin. Trong 12 tinh ban co so，
+0.308	0.749	0.382	tneing hop duy nhit c6 hai sao thofe th5 d5ng oung lh Tir Vi ve
+0.310	0.729	0.380	Thitn Pha o aing Din hose oung Thin, cho nin phai dinh vi hal
+0.308	0.705	0.385	cung nby. Nic hai sao nly cing lal, skc manh cia th6 qud ning. phal
+0.308	0.685	0.385	dupc Ap che dieu chinh （cung Din thobe mbe co the dieu chinh tha）.
+0.308	0.663	0.387	hoie Iam cho sic manh cia th6 hoin thifn Gn thba dE co hanh vi tao
+0.308	0.641	0.387	tic thinh tyu （cung Than thufe kim, co thk difu tiet sirc manh cia
+0.308	0.621	0.387	thd）. do d6 co the thity Nic Ti Phu d5ng cung voi che sao thube tho
+0.308	0.598	0.385	khic o cung vi thude hoa hay thd, se co y nghis the nbol! Th6 cia Tal
+0.308	0.576	0.385	Phu clng gi0ng nhu xi ming. c6 ning Iuc ngung tu. kat dinh, neu
+0.308	0.552	0.385	van dung dupc mot cach hinu hitfu, thi co the tu hop nguosi nha, ban
+0.308	0.530	0.385	be, thgm chi lh tip trung duyc sirc manh dlc bift cia noi sbu tham
+0.308	0.510	0.387	nhat trong tim hin, va dua vio do dE dat durys thinh cong: nhumg
+0.308	0.487	0.385	no co mot tinh chat dbc thi la, cin phai trai qua hon mGt Iin no luc
+0.308	0.466	0.387	（holc that bel）， moi co the dimg In mfe Iin nia, la g tugng: ngung
+0.308	0.443	0.128	tu surc manh trung tan,/
+0.349	0.402	0.218	3.3.2. Lejn ve che sao thuje tiah hia
+0.349	0.357	0.346	Hoa （lura） la anh sing va nhiit vin minh cia lodi nguoi dupc
+0.308	0.337	0.385	khoi diu ti lira （hoa）， Hba dai bifu cho sirc manh hubng len, kith
+0.308	0.315	0.385	Isp t5 chat vin minh va duy tri su siing, Trong Ti Vi Diu St, chc sao
+0.308	0.293	0.387	thufc hoa chiem vai tro rat quan trong trong vifc "thuc hien. Trong
+0.308	0.273	0.387	s5 14 chinh tinh, cic sao thufe tinh hba co Thii Duong va Liem
+0.310	0.249	0.385	Trinh, dieu thi vi la, ca hai sao niy deu chi ve quan Ifdl Do do co
+0.308	0.229	0.385	the thay, 15 su Hi Di Trin Doin di dinh tinh chat aia caic sao thujc
+0.308	0.205	0.385	tinh hoa la luc dgo ning bin thin len, trani thi die vi xa hpi, tu duy
+0.308	0.185	0.387	cube doi d cip cao, hon nira, thuing thuing ia hhubng tich cpc, co luc
+0.310	0.163	0.308	tpo tsc, con c6 luc truyin cim, co the c5 ding nhin tim.
+0.310	0.120	0.074	THIEN COLEAN

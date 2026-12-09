@@ -1,0 +1,34 @@
+0.349	0.919	0.241	（1） Cach cuc thich hop sang iap co nghiep：
+0.349	0.877	0.141	Cung quan loc co Tu VE
+0.346	0.855	0.349	Ho la nguoi co nhieu toan tinh cao xa, tuy co mit s6 ngubi y
+0.308	0.837	0.387	chi khong kien dinh, nhung phin Lon ho co sirc chiu dung cuc manh
+0.308	0.811	0.390	ma con diy tham vong, khong bao gib chiu budng bo, de thanh tyu
+0.308	0.791	0.387	mong tuong ho co thE hi sinh tit ck. Difu quan trong la, khi Tir Via
+0.305	0.768	0.390	cung quan Ic, cung minh aat nhien Da Va Khic: Va Khic lh "ti
+0.305	0.746	0.390	tinb" （sao tifn tal） con chid vE co y chi phiin dsiu va nghi Iuc tuyet vat：
+0.305	0.726	0.392	voi tinh hinh co di dieu kifn trong ngoti nhu viy. trir phi Va Khic
+0.305	0.704	0.392	gip hung tinh phs cich, hole Tir Vi gip Dia Khing. Dia Kitp, neu
+0.308	0.684	0.387	khong nhat dinh co the tao dung mot su nghitp to tht. Nhung ngubi
+0.308	0.660	0.387	c6 VG Khic thi menh md ding cung voi Tham Lang thi thuong li
+0.308	0.638	0.387	phat mudn, nguoi nay likc cin tre skng Lp co nghitp phin nhifu de
+0.308	0.618	0.246	vi qus trong dao nghis mi dln din that bol.
+0.349	0.574	0.167	Cung quan loc co Thien Pher
+0.349	0.552	0.346	Tuy Thien Phi khing co phong thai anh hing. ding minh
+0.308	0.532	0.387	thifn chitn nhu Tir Vi. nhung no co khi db rat kin va thi doan on
+0.308	0.508	0.387	hoa, co the tiep thu cic y kith khic nhau, bao dung nlimg ngubi blt
+0.308	0.487	0.385	ding chinh kith, phurong phip ding ngwoi chi cin cir vho thi ning
+0.308	0.465	0.387	Ia nhing tinh chit mna ong chi phai co. Ho thich tinh todn ki luons
+0.308	0.443	0.387	rGi moi hinh ding timg bube ving ving, phin nhifu deu trai qua
+0.308	0.421	0.387	mot thoi gian hoc tip, sau 06 moi sing Lip co nghitp. Do tinh th.in
+0.305	0.401	0.390	hoc thp cia Thien Phi ngobi vife tifp thu tri thire chuyen mbn o
+0.308	0.377	0.385	truing hoc, ho con tich Iiy kinh nghiem thuc t trong cufc sing, L
+0.308	0.357	0.387	ngubi ntu khong nim chic phin thing thi khbng bao gib tham du
+0.349	0.290	0.344	Cung quan I6c co Vi Khic Hoa Quyin hay dong cung voil
+0.308	0.269	0.097	sao Hoa Quyen：
+0.346	0.247	0.346	Va KhiGc vin lh sao cuong cuing hitiu thing, khing cam chju
+0.308	0.226	0.385	ding dubi nguoi khac; con H6a Quyin thi tupng trung cho ning luc
+0.305	0.204	0.387	hanh ding cuc manh, do d6 Vi Khic toe thi cung quan l6c thuing
+0.308	0.182	0.385	thuing sau khi trai qua moe thoi gian toi luyin roi cin ding cing
+0.308	0.162	0.385	vife mot minh, do khing chiu dimg dudi nguoi khic nen se ra lam
+0.308	0.120	0.077	THIEN CO LEAK
+0.667	0.113	0.021	599

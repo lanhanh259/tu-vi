@@ -1,0 +1,27 @@
+0.275	0.920	0.279	（3） Cung tai bach phi H6a Khoa：
+0.275	0.875	0.398	Cung tai bach phi Hoa Khoa nhip cung minh：
+0.271	0.852	0.517	Tien bac binh on, thuan loi, khong co song gio, co ke hoach ro
+0.219	0.830	0.565	rang, it nhumg deu din, khong lo thitu; neu can ding tften cip bach，
+0.219	0.810	0.565	wuon luon co ngudi tro giup de vuot.qua kho khin. Khong miy chiy
+0.216	0.785	0.572	tien bac lai co cai hay, co the ding tai nang va danh tifng de kiem
+0.219	0.765	0.565	sien; nen di lam huong luong, nfu hop tac vGi ngubi khac se xuat
+0.219	0.743	0.506	von it hon. Boi xir hien hoa wbi moi ngubi, vo chong hoa hop.
+0.279	0.698	0.424	Cung tai bach phi H6a Khoa nhip cung huynh de：
+0.275	0.678	0.506	Thi van binh oni, co kE hoach hop li doi voi s6 tien kiem duos
+0.216	0.653	0.572	co the lo cho sinh kit gia dinh, ciing co the tro giip anh chi em, anh
+0.212	0.632	0.569	chi em clng co thf trg luc cho minh tao: doi dai hoa muc voi ban be.
+0.268	0.585	0.424	Cung tai bach phi H6a Khoa nhap cung phu the：
+0.283	0.565	0.498	Thich hop di Jam huing lurong: tfen bac binh thuan: sq
+0.223	0.543	0.558	ighiep holc cong vife deu thusn Ioi, Jam in tinh todn ti mi, khd xua
+0.216	0.520	0.572	hien nguy co. Ngubi phdi ngliu la guy nhan cia menh tao, co the
+0.216	0.497	0.442	xoay sd tiin bac cho menh tgo: ve chibng honh phiic.
+0.275	0.452	0.398	Cung tdi bach phi Hoa Khoanhip cung ti nG：
+0.279	0.432	0.502	Sinh hoat gia dinh binh on, huing thu nhumg khong ling
+0.223	0.410	0.558	nan. Hop tsic vol nguoi khdc binh thuin, khong c song gid, tier
+0.216	0.387	0.572	khong nhieu nhung deu din: quan he giao v rit tot, co the lam chc
+0.208	0.362	0.524	nshite lien quan di nginh giai tri, resort, holc co tinh phuc va.
+0.219	0.277	0.565	tiet che, khong c truy ciu thi gi. ma luon co thai do xir sur day li
+0.216	0.253	0.576	tinh: ngudi khac co cim gisc menh tao la ngubi rat co tien. Dai xir
+0.219	0.232	0.565	vdi moi nguoi hftin hoa, shing su6t, co. li le; sding vGi nguoi phoi ngiu
+0.219	0.212	0.565	cing lay le dai nhau, quan he vui ve. （Xin xem them muc lien quan
+0.216	0.187	0.138	trong chuong6）

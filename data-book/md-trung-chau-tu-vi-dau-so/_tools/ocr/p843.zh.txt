@@ -1,0 +1,36 @@
+0.240	0.934	0.608	Van Khuc la bieu trung cho la van thu, hop dong; Hoa Ki thi
+0.166	0.913	0.682	Yan thu pham sai lam, do do ma gay ra phitn phirc, tham chi con bi
+0.166	0.894	0.088	ton that.
+0.240	0.873	0.608	Van Khuic thurong thuong con bieu trung cho tinh huong
+0.166	0.852	0.684	duoc nguoi khac gioi de mil, Hoa Ki thi vi vay ma gay ra song gio，
+0.166	0.831	0.684	hoac gay ra hieu lam khong can thiet trong sinh hoat tinh cam. Co sat
+0.164	0.810	0.686	tinh nang thi bieu trumg cho la kho phat trieh tinh cam vai nguoi
+0.162	0.789	0.101	khac gioi.
+0.236	0.768	0.612	Vin Khiic la tai nghe linh tinh, Hda Ki thi lai khong co lien
+0.160	0.746	0.308	quan ve phuong dien tai nang.
+0.234	0.725	0.614	Van Khuc la thien tai ngon ngu. Hoa Ki thi tieu tru nang
+0.158	0.705	0.690	khieu nay. Co sat tinh nang, thi co the noi ca lam, co lic con lam cho
+0.158	0.682	0.306	nguoi khac phe binh, chi trich.
+0.232	0.662	0.616	Van Khuc con mang sic thai kim tien, Hoa Ki thi ton that tien
+0.158	0.641	0.692	bac. Can phai xem xet cac sao hoi hop ma dinh, nhur thu lam chi
+0.158	0.619	0.690	phieu khong co tien bao chimg, hoac bi lira, bi hai. Nhimg.dieu co
+0.158	0.597	0.485	tinh vat chat nay khong co o Van Xurong Hba Ki.
+0.230	0.576	0.618	Van Khic Hoa Ki, con da xay ra tinh huoing bi tinh cam va
+0.154	0.555	0.222	tien bac cing gay luy.
+0.228	0.533	0.620	Van Khic Hba Ki con chi vE de roi vao ao turong, ma con chap
+0.154	0.512	0.651	truroc ao turing, do do nay sinh cam giac co tai ma khong gap thoi.
+0.226	0.491	0.624	Tren la thuat nhimg nguyen tac co ban, cain phai xem xet
+0.152	0.468	0.491	them cac sao hoi hop ma dinh tinh huong cu the.
+0.224	0.428	0.388	37. THIEN DONG （can Canh Hba Ki）
+0.224	0.382	0.626	Tinh chat cua Thien Dong ca ban la tam trang, cho nen luc
+0.148	0.359	0.702	Hoa Ki y nghia ph6 bieh la tam trang khong on dinh, nhap mieu thi
+0.146	0.339	0.396	cang ding vi vay khong phai la tai va.
+0.220	0.317	0.631	Thien Dong chi ve tay trang lam nen, y vi md rong la trung
+0.146	0.295	0.703	nien at se c6 mot khoang thoi gian gian kh6. Sau khi Hoa Ki se lam
+0.144	0.273	0.706	manh them y vi nay. Do do, thurong thurong bieu trung cho tuoi tre
+0.142	0.251	0.708	co gia canh khong te, dot nhien moi thir thay doi, the la phai song
+0.142	0.230	0.405	doc lap, trai qua gian kh6 cua cuoc doi.
+0.218	0.208	0.630	Thien Dong con la sao tinh cam,sau khi Hoa Ki, thurong chi
+0.140	0.185	0.710	xay ra tinh huong roi ram kho xir vE tinh cam, dau kha vi tinh, co
+0.476	0.145	0.374	TRUNG CHAU TU VI DAU SO - TAM HOP PHA！
+0.138	0.135	0.039	850

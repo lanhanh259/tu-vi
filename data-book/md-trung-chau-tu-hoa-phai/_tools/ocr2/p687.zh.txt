@@ -1,0 +1,32 @@
+0.308	0.919	0.233	Vi Khic, Van Xuong Linh Tinh, Di La
+0.346	0.897	0.351	Minh tpo phin nhifu co tinh cach cuong cubng va miu
+0.308	0.877	0.390	thuin, Kic binh thuing ho cing khing gibi giso du, thitu ban be tri
+0.308	0.855	0.387	ki, kha co doc, nhift tinh trong long thuing khing cach nao phat tiel
+0.305	0.833	0.392	hop li hay co the bai giai tam su, ciing de co hinh vi tu hiy hoai ban
+0.349	0.768	0.349	Cung quan Ioc co Hoa Quyen ［nim sinh］ tu Hoa Ki, hoic
+0.305	0.747	0.197	Hoa Ki ［nim sinh］ tu H6a Quyfn：
+0.346	0.724	0.351	Vi cung phu the la doi cung cua cung quan Ifs, thuing
+0.308	0.704	0.387	thuong “mft nira kia" chinh lh d5i tuong phin imng dsu tien tim
+0.305	0.680	0.392	trang cia menh taos cung quan loc con lh vi tni cha ve khi chat tinh
+0.305	0.660	0.390	thin cia menh tao. Vi cung quan lc c6 15 hop sao nhu kE o tren, nin
+0.305	0.638	0.390	ngubi nay kho difu chinh tk duroc tim trang theu ovc cia minh，
+0.308	0.616	0.387	thuing dung tha doan beo luc dE bifu hifn. Gih thiet cung quan Ix
+0.308	0.594	0.390	co them Hba Tinh hofe Kinh Duong, truing hop nay phiin nhifu co
+0.305	0.574	0.392	the mang vg ra lamn bao cht dE dinh. Ne "mft nin kia' cia ban
+0.308	0.552	0.390	aing Ih mau ngubi nay, trir phi ban mdc chimg benh kh5 dim
+0.305	0.530	0.390	（masochism）， nfu khong, phii tim ckch bbo vf bin thin, dE tranh bi
+0.346	0.465	0.349	Cung mfnh c6 H6a Quyfn hay Hoa Ki （nim sinh holc tu
+0.308	0.441	0.326	hoa）， md can cung menh phi Hoa Kj nhip cung quan Ioc
+0.346	0.421	0.349	Thong thuing, nguii cung mtnh phi H6a Ki nhip cung quan
+0.305	0.399	0.390	16c, doi woi "mgt nira kia' hay c6 nhifu y kithn, nhung vi cung quan
+0.308	0.377	0.387	Ioc se thu gidiu "cai toi"， nin nhang bat min cia ho se bi de nen tin
+0.308	0.357	0.387	ahy long, nhifu lhmn la 1im bim lhi nhli vai chu. Nhung neu cung
+0.308	0.333	0.390	menh cia thien bin co tu Hba QuyEn hay Hba Ki. thi tu tuing se
+0.308	0.313	0.390	bitn thinh hanh ding, nhe thi ming chiri "mot nina kia"， ning thi loi
+0.308	0.291	0.390	"mot nira kia" ra dinh dip: co thim Hba Tinh hay Kinh Duong thi
+0.308	0.271	0.390	uy lurc ting giip bol Nelu gip phai mfu ngubi niy. xin bgn can thgn
+0.308	0.247	0.336	tinh todn khi ning phat trken cia cufe siing trong tuong lai.
+0.349	0.205	0.262	Cung phu the c6 ty Hoa Ki cin c6 hung tinh：
+0.349	0.182	0.349	Thong thuing, nguii cung phu the co tur Hoa Ki phan nhieu
+0.305	0.162	0.390	mac chiig benh so hai hin nhin, khong bitt cich giao du voi ngubi
+0.669	0.113	0.021	67

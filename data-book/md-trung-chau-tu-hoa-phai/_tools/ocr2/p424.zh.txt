@@ -1,0 +1,28 @@
+0.305	0.919	0.295	mnd con co the vugt qua su khitu chitin va xung kich.
+0.349	0.894	0.346	Lay tnuing hop cung minh o Diu Lim vi du, tat nhien la
+0.308	0.875	0.385	cung vi chinh difu, dsi cung thitn di la "Ti Vi, Tham Lang"， cor
+0.308	0.852	0.277	cung quan loe la Thiin Phi toa thi （xemn hinh 34）
+0.477	0.813	0.026	NO0
+0.592	0.677	0.049	阴路
+0.667	0.684	0.023	NAT
+0.369	0.614	0.021	DAN
+0.485	0.547	0.031	H. 34
+0.346	0.503	0.346	Nhur di biet, cung mfnh vo chinh difu ti muon che sao cia
+0.305	0.480	0.385	cung tit ach Lam dung, vi hai cung minh, tat co quan he "nhalt luc
+0.303	0.460	0.390	cng Iong". cing Ia “ngh cung'. Con cung thitn di lh dol bifu cho
+0.305	0.436	0.387	muc tfu, lf tubng khit vong cia minh taor v cing la cinh ngb gip
+0.305	0.416	0.385	phai o ben ngoii, hosc lh "hinh tuyng' mfnh tao trong mit ngudr
+0.305	0.392	0.385	khic, di nhien co mot khoing chch sai lith so voi "tur ngi" chin thuc
+0.305	0.370	0.385	cia menh tgo. Cho nin nguii nhu vay, tuy rat chip trube tinh cim，
+0.305	0.348	0.385	nhung dsi tuyng hon phoi lgi thuing khing cich ndo dugc nhur g，
+0.305	0.328	0.385	trong hin rhin khi nang bi phin boi cao hon truong hop chinh
+0.308	0.308	0.190	minh tao "bit ch haitay, tai sao？
+0.346	0.286	0.344	Lic "Ti Vi. Tham Lang" 6 d5i cung duoc tir hoa nhip vio
+0.305	0.264	0.385	kich phit, se khitin minh tgo cim thiy minh co sir minh nio d6; neu
+0.305	0.242	0.385	khong thuing thuing mfnh tso cs the st im thim trong dam ding
+0.305	0.219	0.385	ding phuong thirc tuin ty tifm tien sic tich ning luong de nhay votl
+0.308	0.200	0.379	Ven va thost ra. Do minh tao c5 Cu Min & Thitn La Dia Ving Ham
+0.305	0.178	0.385	"dung"， tinh cia Cu M6n lih trfimn in, binh tim tinh khi, them vao do
+0.305	0.158	0.385	ia gioi phin tich, oo tinh thin tim hitu deh ngon nguon, neu menh
+0.305	0.113	0.021	424
+0.492	0.120	0.195	TRLNG CRAD TO V DiUSO-TE HOA PHAI

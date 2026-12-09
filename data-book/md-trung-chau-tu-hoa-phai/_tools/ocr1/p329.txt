@@ -1,0 +1,33 @@
+0.212	0.920	0.357	nhân; vận về giả khả tốt, nhiêu phúc trạch.
+0.275	0.875	0.394	Cung mệnh phi Hóa Lộc nhập cung phụ mẫu:
+0.271	0.853	0.517	Hiếu thảo với cha mẹ, sống chung vui vẻ với cha mẹ, được
+0.216	0.832	0.572	trưởng bối yêu thích, đề bạt, nâng đỡ; có cách cục làm doanh nhân.
+0.212	0.812	0.480	công chức, thăng tiến nhanh; vận thi cử tốt, thành tích tốt.
+0.283	0.765	0.260	2) Cung mệnh phí Hóa Quyền:
+0.283	0.743	0.227	Cùng mệnh tự Hóa Quyền:
+0.271	0.718	0.517	Trong ngoài phân biệt rất rõ rảng, vì bản thân hoặc để bảo vệ
+0.216	0.697	0.572	bán thân; cá tính mạnh, thích nắm quyền, thông minh tài cán, người
+0.212	0.677	0.580	có thể làm được nhiều việc; không tín nhiệm người khác, chuyên
+0.216	0.653	0.572	quyền, sợ quyền lực rơi vào tay người khác; thông minh, tài cán,
+0.216	0.630	0.572	phán ứng mẫn tiệp. tư tưởng ngoan có, bướng bình, ra oai, phách lối.
+0.216	0.610	0.572	tranh cường hiếu thắng, thường tự cho mình là đúng, nên dễ xảy ra
+0.216	0.585	0.572	phiên phức; thích lãnh đạo người khác, làm việc thường vượt quả
+0.212	0.563	0.576	giới hạn của mình, hay nhúng tay vào chuyện người khác; có quyền
+0.212	0.543	0.576	nhưng không có thực chất, có cấp dưới nhưng không ra lệnh được.
+0.216	0.518	0.572	hoặc những người dưới quyền chỉ là lâm thời, ưa tạo sự chú ý, có lúc
+0.212	0.495	0.576	khoa trương quá sự thật. (Xin xem thêm mục liên quan trong chương
+0.271	0.430	0.428	Cung mệnh phi Hóa Quyền nhập cung huynh đệ:
+0.271	0.408	0.517	Thích can thiệp vào chuyện của anh chị em, có nhiều ý kiến,
+0.216	0.385	0.572	dễ xảy rà tranh chấp, tranh cải, tranh quyền, nhưng giữa anh chị em
+0.216	0.363	0.572	vẫn còn có chỗ để bàn bạc; đối với bạn bè thường có thái độ làm cao.
+0.216	0.342	0.572	rn oai, phách lối, quan hệ xã giao rất nhỏ hẹp; nếu giao quyền lực cho
+0.216	0.318	0.572	anh chị em, bản thân sẽ không có lợi; tình hình chi tiêu trong gia
+0.219	0.297	0.565	đình ổn định sung túc, có quyền quyết định. Lúc hành hạn, lưu niên
+0.219	0.277	0.483	đến, sự nghiệp sẽ có thành tựu, ổn định, có cơ hội mở rộng.
+0.271	0.230	0.416	Cung mệnh phi Hóa Quyền nhập cung phu thê:
+0.271	0.210	0.513	Thích quản thúc phối ngẫu, nhưng cũng nghe lời người phối
+0.216	0.188	0.572	ngẫu; giao quyên cho người phối ngẫu, bản thân vẫn có quyền,
+0.219	0.165	0.565	nhưng giữa vợ chồng dễ xãy ra tranh chấp; dễ có tình yêu theo kiếu
+0.219	0.145	0.565	tiếng sét ái tinh, mới gặp đã yêu; cũng có thể vì gia đình hoặc nhân
+0.216	0.092	0.030	350
+0.491	0.098	0.297	TRUNG CHÂU TỪ VI ĐẢU SỐ - TỪ HÓA PHÁI

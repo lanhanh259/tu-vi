@@ -1,0 +1,32 @@
+0.133	0.934	0.724	Cu Mon, Thien Ma: o cung phu miu co Vi Khuic tuy Hba Loc, Tham
+0.133	0.910	0.726	Lang tuy Hoa Quyin （cha de cua ong la "Nhiep chinh vuomng"）.
+0.131	0.888	0.728	nhumg gap Hoa Tinh dong do, la lam con thira tu cua nguoi khac，
+0.131	0.866	0.532	cing co the nhin ra dau mai tir t6 hop tinh he nay.
+0.204	0.841	0.655	Cung phu mau chiu anh huong cua Liem Trinh Hoa Ki, Hoa
+0.131	0.820	0.726	Tinh, Linh Tinh, Thien Hinh, Dia Khong, Dia Kiep （vi chinh difu toa
+0.129	0.797	0.732	thu trong cung la Thien Turomg, cho nen chiu anh huomg cang lon），
+0.131	0.774	0.726	tinh hinh thong thuong la lam con thira tu cia nguori khac, tinh cam
+0.131	0.751	0.728	do vo. Nhin lai cuoc doi Pho Nghi, dua vao Tir Hi, dua vao quan
+0.129	0.726	0.730	phift Bac Duong, dua vao quan phiet Nhat Ban, v.v...s6' luon thay
+0.129	0.705	0.730	dbi chi, dieu nay cung dugc he sao cia cung phu mau bieu hien
+0.127	0.683	0.734	（cung phu mau cung co the xem vE thurong cap va cap chi quan）.
+0.129	0.662	0.162	（Xem hinh 278）
+0.203	0.620	0.055	BaA
+0.203	0.593	0.655	Cung menh cua menh tao gip Pha Quan, co Loc Ton, Thien
+0.129	0.570	0.731	Ma dong do. la sao hieu dong. troi noi; lai hoi Linh Tinh d cung Ti.
+0.129	0.547	0.729	Pham cung menh gap Hoa Tinh, Linh Tinh, deu co kha nang xuat
+0.129	0.524	0.384	hien tinh huong dac thu voi cha me.
+0.203	0.501	0.655	Cung phu mau muon Thai Duong Hoa L6c va Thien Luong
+0.129	0.477	0.729	ciia cung Mao de an sao; Kinh Duong tga thi hoi Thien Dong Hoa
+0.129	0.454	0.729	Ki, Cu Mon, con hoi Thien Co. Hai tuoi khoi dai van. Dai van Giap
+0.129	0.431	0.729	Than, Thai Duong Hoa Ki, lai la dai van co Kinh Duong, Da La
+0.129	0.408	0.064	chieu.
+0.207	0.385	0.651	Dang chi y la, cung phu mau hoi sao doi Van Xuong, Van
+0.129	0.362	0.729	Khic, nhung chi thay sao le Thien Khai; lai gip sao le Hong Loan ma
+0.129	0.340	0.731	khong thay Thien Hi, cho nen co the luan doan khong phai cha me
+0.129	0.318	0.634	hai lain ket hon, ma tir nhd ta duoc ngudi khac nubi duong.
+0.203	0.294	0.658	Hai tuoi la nam Tan Mao, luru nien Kinh Duong va Da La hoi
+0.131	0.271	0.730	cung phy mau, lai gap Hoa Tinh, Linh Tinh, cung menh co "Thai
+0.133	0.248	0.707	Duong, Thien Luong"， deu la difm co cha me nuoi. （Xem hinh 279）
+0.473	0.088	0.386	TRUNG CHAU TU VI DAU SO- TAM HOP PHAI
+0.129	0.079	0.041	$86

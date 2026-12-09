@@ -1,0 +1,36 @@
+0.212	0.920	0.271	ta cam thay ho la nguoi keo kiet
+0.271	0.900	0.520	Gia thiet luic cung tai bach phi H6a Loc nhip cung no bic, con
+0.212	0.878	0.472	phi H6a Ki nhap cung menh, bieu thi dieu khong hay la：
+0.268	0.855	0.524	（1） Cung no boe la cung vi tir nir cia cung tai bach, cing la
+0.212	0.833	0.584	cung vi chi ve tieu xai, cho ra. Doi voi cung menh, day la ban be
+0.212	0.812	0.584	than haru, la dong su, la thuoc cap hoac tham chi chi la nhing ngudi
+0.212	0.788	0.357	biet nhau qua loe, baog6m ca nam lin nir.
+0.264	0.768	0.532	（2） Cung no bie la "tha cung"， cho nen lic Hoa Lic phat xuas
+0.216	0.743	0.572	tir cung tai bach （tir cung tai bach phi ti hoa thong thuong Ih chi
+0.216	0.725	0.572	huing tfen bac） roi vio cung no boc, la co ham y tien roi vao tui
+0.212	0.700	0.104	ngubi khic.
+0.264	0.678	0.524	（3） Cung tai bach phi Hoa Ki nhip cung menh, Ia gay kh6 so
+0.212	0.657	0.413	cho bin than, vi phai gip rit tiep nhjn tai chinh.
+0.271	0.612	0.520	Cho nen, Iic luan dodn cung tai bach phi Hoa Ki nhap cung
+0.212	0.590	0.580	menh, nhat dinh phai tnuy tim cung bay vio cia Hoa LAc, mei c the
+0.212	0.568	0.584	tim ra chan tubng sur thiuc. Vi cung dftn trach Ia "ngi cung". cho nen
+0.212	0.545	0.580	trong tinh huding Hoa Lec nhip cung dien trach, Hoa Ki nhap cung
+0.212	0.525	0.580	menh Ja "ngi cung"， mfnh tao se cam thty tju duoc sdn nghiep hay
+0.212	0.502	0.580	bft dong sdn. Lic niy Hoa Ki se tie dung theo phuong thac "thu
+0.212	0.478	0.580	vho" ma khong gay ra ton thit, nhung menh tqo oe thly vit va bin
+0.212	0.458	0.580	ron. Ndiu Hoa Loe nhap cung no boc li "tho cung"， do la ngwbi khic
+0.212	0.435	0.576	thi map Jen ma bdn thin thi gily di. Lal gii thidt, cung no boc thiy
+0.212	0.413	0.580	tinh he dao hoa tu t3p, c6 nghia Ja sau khi tieu xai tien mot cach oan
+0.219	0.390	0.561	iong thi bin than phai that lung buec bung trong hiin tugng nay
+0.219	0.368	0.565	shai noi la "rong rai de co duogc ngubi tinh" thi cang khong phai lz
+0.212	0.347	0.368	khong dugc, cd dieu tra gis hoi dse ma thoi.
+0.271	0.323	0.517	Tren ta thuat ve xu the ctia hien tuong phi hba, nhumg xin
+0.212	0.303	0.580	dimg quen, ditm thoi gian khien nhing hifn tuong niy xiy ra mGi
+0.212	0.280	0.580	lin trong yfu. Cho nen, luic ti hoa cia dai van nhip cung tai bach, se
+0.212	0.258	0.580	phit ding hifu ing Loc Ki hoic lic cung tai bach cia thien bin
+0.212	0.237	0.576	thanh cung menh cia dai van hoic cung quan Ioc cia dai van, cing
+0.216	0.213	0.572	se co hieu img Lic Ki tuong tu. lic nay moi thue sur cin din trinh do
+0.212	0.192	0.164	Iujn doin cua ban！
+0.275	0.147	0.513	Cung tai bach thay Hoa Khoa ［nam sinh］， thuimng thuong o6y
+0.212	0.102	0.152	KHAM THIEN BINGHI
+0.751	0.095	0.030	299

@@ -1,0 +1,31 @@
+0.305	0.919	0.390	thin keo pham toi hinh su. vi Kinh Duong tuong quan mnjt thiet voi
+0.305	0.901	0.059	dao kitm
+0.346	0.855	0.349	Thuc ra chc logi menh cich ma cac ban gai phai cain than cani
+0.305	0.833	0.390	gisc cin rat nhifu, vi du rhu bin cing mi khong tith bo, khong co
+0.305	0.811	0.387	kha nang thanh cong, sirc khde khing tok va tim trang bat on, v.w...
+0.305	0.790	0.390	Trin chi don cir vai truing hop dE ban doc tham khio, thuc ra vifc
+0.305	0.769	0.210	dodn minh khong dom gin nhua viy.
+0.346	0.729	0.210	6.3.14. Ai lh ngwdi tioh nguy hifm？
+0.346	0.684	0.349	Trong tinh yiu, ai lh ngubi de dinh mat bdn ngi, mi quing
+0.305	0.663	0.390	hitn dhng? Ngubi Ey la tinh nhin tri ki thin thiet hay la tinh nhan
+0.305	0.638	0.390	nguy hiem? Al se vi yiu m hGn nhien quin mat "chi tol"， trong khi
+0.308	0.618	0.387	chua blet nguoi ta mft chch ro rang? Di ban lh ngubl phu no sing
+0.305	0.598	0.390	sudt mgnh me, hay la ngubi din ong tai gibl, dfu co the vi tinh cim
+0.305	0.576	0.390	kich dong nhat thoi mi yiu me mudt: nhung tinh yeu lai la mot thdr
+0.305	0.554	0.390	tinh cim rit hay thay d5i. Tru6e tien phii biet yeu chinh minh, voil
+0.305	0.532	0.390	mdt chit I tinh, mol c6 the yeu nguol khde duge hanh phic ma
+0.305	0.510	0.390	khong bi lam ton thuong. Chn oi cic sao d cung minh vi cic cung
+0.305	0.488	0.390	khdc tuong quan ban co the luin giai thli d0 vE tinh cam cid ban va
+0.305	0.468	0.390	cia tinh nhin, dE trdnh "da tinh thi nhieu hoi tik . Dudi day la phan
+0.308	0.444	0.385	tich so luoc mfe s5 tinh cich dJc bift trong tinh yeu: do menh bar
+0.308	0.423	0.387	cua moi ch nhan deu la doc nihit vo nhi cho nen, neu muon hieu ro
+0.305	0.401	0.390	hon ve thai d6 cia mot ngubi doi voi tinh cim, ban cin phai xem xet
+0.305	0.377	0.269	toan dien chc sao va ti hoa o cac cung can thiet
+0.349	0.335	0.236	Cung phu the vo chinh difu lai co Di Ls
+0.349	0.313	0.346	Co nhu cfu ve tinh cim rat manh, nhumg lgi hay thay doi chu
+0.308	0.291	0.387	y: mot la so gip nguos khong hien Lanh roi minh chiu thiet, hal ta
+0.308	0.273	0.385	menh tao rat da bi titing set ai tinh, co tinh cim ning bong tir diy
+0.305	0.249	0.390	Iong. Nhumg mfnh tgo Igi hay so sinh, Hic ho khong cich nbo kifm
+0.305	0.227	0.387	soat hay doan dupc doi tugng co nihu li tuong cua minih hay khong.
+0.308	0.207	0.385	bat chot se giin ban thin minh, tu hol khong biet minh da yeu
+0.305	0.184	0.141	“ngui aty"odifm nbo？

@@ -1,0 +1,7 @@
+0.212	0.918	0.576	phai cho rang, Hoa LAc va Hoa Ki ding cung la turong hung, vi sp
+0.216	0.897	0.572	chang bien thanh "Song Kir. Thurc ra, sao A H6a Lic dong cung vi
+0.216	0.875	0.572	sao B Hoa Ki la hai chuyin rieng biet, tri phi xuat hifn-diteu kitn
+0.271	0.765	0.331	5.4.14. Thiy Menh Ki （Thiy Tiet Ki）
+0.271	0.718	0.517	Eay la pha cach cia Nghich Thiy Ki, tic co hinh thai Nghich
+0.216	0.522	0.572	tuong: tam nhftu sal nhftu, ban ron mh ching auoc gi. khong gia
+0.216	0.498	0.416	diroc tftn, kifmn duoc bao nhieu xai het bfy nhitu.

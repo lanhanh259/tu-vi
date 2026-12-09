@@ -1,0 +1,37 @@
+0.216	0.918	0.569	toa thu cung no boc o cung Ti. can cung a Ki, se khien Thien Luong
+0.216	0.897	0.572	tur H6a Khoa. Can cung tai bach Ia Nham Than se khien Thien Luong
+0.216	0.875	0.572	Hoa Lic d cung no bis, nhung Lic Thien Lurong bi luc tic dong cia
+0.216	0.853	0.572	Hoa Loc kich thich, se khoi dong Thien Luong tu Hoa Khoa. Lugn
+0.215	0.832	0.565	gtai khai quat mo thuc nay la, menh tao se vui ve mang tien bac kinh
+0.212	0.808	0.576	nghiem, tri thic, v.v..cho ban be ma khong cin din dap （can cung
+0.216	0.787	0.572	tai bach la Nham Than phi Hon Loc nhap Thien Luong cung no
+0.216	0.765	0.572	boe）， con can cung no boc se khitin Thien Luong tu Hoa Khoa, do la y
+0.216	0.745	0.572	tuong: ban be cia menh tao st lam tieu hao "Loc khi” bay din tua
+0.216	0.720	0.364	cung tai bach mot cach hop li hay bat hop li.
+0.275	0.698	0.513	Tinh trang "hop Ii" la sau khi ban be giai durgc ich nan se bio
+0.216	0.678	0.572	dap menh tao bat ki nhitu hay it, tham chi con tra lai nhitu hon tinh
+0.216	0.655	0.572	trong "bat hop I" la sir dung va chiem hiu luon. Lic Thien Luong
+0.216	0.632	0.572	durgc cung tai bach phi Hoa Lac nhip vio, sinh ra hien tugng tur Hoa
+0.216	0.612	0.572	Khoa, mbi tim hieu day la tinh trang “hop l'" hay "bat hop I'" （vi
+0.216	0.588	0.572	Thien Luong Hoa Loe se din phat long thaimn va tinh thich pha hoa
+0.216	0.567	0.572	gin tao）， Ndu khong, trong finh hinh thong thurong. lic gap tu Hoa
+0.216	0.543	0.572	Khoa, chi can tim hieu mat "hop I" （gia thiet luc can cung tir no/
+0.216	0.522	0.572	khitin sao cua cung no boc Hoa Loc, roi khoi dong tu Hoa Khoa, la y
+0.216	0.498	0.572	tuong: len can din vfin de tien boc, con lien can dlin hien tuong dao
+0.216	0.478	0.569	hoa: Tuic nay. hifn tuong sao cia cung no boe tur hoa se co cich gitl
+0.216	0.455	0.309	thich khic, ching ta se tim hifu sau）.
+0.271	0.432	0.517	Tren la thuat ve truing hop cung tai bach phi Hoa Loc nhip
+0.216	0.410	0.572	cung no boc loi tu Hoa Khoa, la trong cude doi cia menh tao se xdy
+0.216	0.388	0.572	ra hign tuong bi "phh tai" hosc tfen bi "cubp"； neu chi don giin dua
+0.216	0.367	0.572	vio tinh tinh cia cic sao, ma khong biet nguyen Ji phi hoa va tur hoa.
+0.216	0.347	0.275	ching ta se rat kho luan doan ra.
+0.275	0.322	0.509	Dudi day la cic y tuong co ban cia cung no boc tu Hoa Khoa：
+0.271	0.302	0.517	（1） Trube da timg de cap, hifn tugng tur hoa cia cung no bic
+0.216	0.280	0.572	tuy se xiy ra d cung no boc, nhung hifn tugng nay it nhieu cing xay
+0.216	0.258	0.572	ra voi menh tao. Vi ca tinh cua menh tgo xui khitn, moi ket giao loai
+0.216	0.235	0.572	ban be nay. Y turgng cia cung no bfc tu H6a Khoa la mot kieu "cac
+0.219	0.213	0.569	mninh" hay "sing sudt; ban be cia minh tao du hoc hinh khong
+0.216	0.192	0.572	nhitu, nhumg trong mot s6 tnring hop dic bift ho cuc ki xem trong
+0.216	0.172	0.572	hinh turong ban than; ngay ca lic bi cuon vio vong thi phi ho cing co
+0.216	0.147	0.216	bin lanh trir nan giai ach.
+0.491	0.105	0.297	TREING CHALITE VI DAIISO- TI HOA PHAI

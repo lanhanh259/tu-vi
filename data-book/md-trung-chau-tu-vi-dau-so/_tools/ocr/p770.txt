@@ -1,0 +1,34 @@
+0.203	0.937	0.649	Phá Quân độc tọa, Hóa Lộc ở hai cung Thin hoặc Tuát, đổi
+0.125	0.914	0.729	cung là "Từ Vi, Thiên Tướng"; cung tài bạch là Thất Sát gặp sao lộc,
+0.125	0.892	0.405	cung sự nghiệp là Tham Lang Hóa Ki.
+0.203	0.871	0.651	Phá Quân ở "Thiên La, Địa Võng", nên lực biên động thay
+0.127	0.849	0.727	đổi hơi ít, cho nên cuộc đời tương đối ổn định, nhưng thường có biểu
+0.127	0.826	0.729	hiện gánh vác công việc quá mức, hoặc kiêm nhiều chức vị, đúng với
+0.127	0.804	0.400	hiện tượng "người giỏi thì làm nhiều"
+0.205	0.781	0.653	Cung tài bạch là Thất Sát gặp sao lộc (ở cung Tí còn là "Lội
+0.127	0.759	0.400	trùng điệp"), thu nhập tất phải nhiều.
+0.207	0.735	0.649	Khuyết điểm của tinh hệ này là sau trung niên, phần nhiều
+0.127	0.712	0.731	đều thích hợp tác với người khác để làm ăn, nhưng thường thường
+0.125	0.690	0.197	lại có kết quả xâu.
+0.203	0.647	0.659	"Vũ Khúc, Phá Quân" đồng độ ở hai cung Tị hoặc Hợi, Phá
+0.127	0.623	0.735	Quân Hóa Lộc, ắt sẽ gặp sát tinh; cung tài bạch là "Liêm Trinh, Thất
+0.127	0.600	0.733	Sát", cũng gặp sát tinh; cung sự nghiệp là "Từ Vi, Tham Lang", mà
+0.127	0.576	0.437	Tham Lang Hóa Kị, lại cũng gặp sát tinh.
+0.205	0.555	0.657	Ba cung chủ yếu đều gặp sát tinh, trở thành điều tổn thương
+0.127	0.531	0.733	chí mạng của tinh hệ này, do đó cuộc đời gặp nhiều trắc trở, biên
+0.127	0.507	0.733	động thay đổi không như lí tưởng, mà còn thiêu trợ lực, khiến vất và
+0.125	0.485	0.093	thậm tệ.
+0.205	0.462	0.655	Cung tài bạch quả không ổn định, vốn liếng tiển bạc không
+0.127	0.439	0.733	đủ để chống đỡ sự nghiệp, do đó tăng thêm áp lực về mặt tinh thấn,
+0.127	0.415	0.733	hơn nữa, sau trung niên còn xảy ra nhiều tinh huống rôi răm, trắc
+0.127	0.394	0.517	trò, khiến cho đời người có nhiều điều đáng tiếc.
+0.205	0.371	0.653	Nhưng Phá Quân Hóa Lộc, dù sự nghiệp trắc trở, vẫn có thể
+0.125	0.349	0.526	duy trì thu nhập, đây là ưu điểm của tinh hệ này.
+0.203	0.306	0.425	11. PHÁ QUÂN (can Giáp Hóa Quyền)
+0.203	0.260	0.653	Phá Quân Hóa Quyến không bằng Hóa Lộc. Hóa Lộc có thế
+0.125	0.236	0.727	khiến quá trình thay đổi thuận lợi, có kết quả tốt đẹp; nhưng lúc Hóa
+0.127	0.212	0.554	Quyền thi không thể bảo đảm sẽ tránh được thất bại.
+0.203	0.193	0.647	Sác thái đặc biệt của Phá Quân Hóa Quyền là ở phương diện
+0.125	0.169	0.721	thanh thể. Nhưng thanh thể lớn có lúc chi có thể khiến cho người
+0.125	0.124	0.233	KHẨM THIÊN GIẢM BÍ CÁP
+0.795	0.121	0.043	T79

@@ -1,0 +1,35 @@
+0.308	0.919	0.197	1.3. CUNG CHỨC TÔNG LUẬN
+0.349	0.874	0.344	Tên gọi 12 cung chức và thứ tự vị trí của chúng đêu cố định.
+0.308	0.854	0.387	thứ tự theo chiêu thuận là: cung mệnh, cung phụ mẫu, cung phúc
+0.308	0.828	0.385	đức, cung điên trạch, cung quan lộc (hay cung sự nghiệp), cung nô
+0.308	0.808	0.385	bộc (hay cung giao hữu, có phải còn gọi là cung hợp tác), cung thiên
+0.308	0.788	0.385	di, cung tật ách, cung tài bạch, cung tử nữ, cung phu thê, và cung
+0.308	0.764	0.385	huynh đệ. Trong tính toán hành hạn thuộc hậu thiên, cung chức sẽ
+0.308	0.744	0.385	đời chuyến theo hai chiêu thuận và nghịch, nhưng thứ tự của chúng
+0.308	0.722	0.385	vẫn vậy, không thay đối, điễm nảy khi đặc biệt. Mười hai cung chúc
+0.308	0.702	0.385	tuy bao góm đủ người, sự việc và vật chung quanh, nhưng không
+0.308	0.678	0.385	phải chuyện gì cũng đều có tắc dụng. Nói cách khác, sự tinh trong
+0.308	0.658	0.385	thực tế rất là phức tạp, chỉ một số sự tinh có liên quan đến mệnh li.
+0.308	0.635	0.385	Vi dụ như chúng ta không cách nào căn cứ vào cung phụ mẫu để
+0.308	0.613	0.385	luận đoán nghề nghiệp, tải vật của cha mẹ, và cha mẹ còn hay mất:
+0.308	0.591	0.385	hay căn cứ vào cung huynh đề để xem có bao nhiêu anh chị em cùng
+0.308	0.569	0.085	sống với mình.
+0.346	0.547	0.346	Hoàn cảnh xã hội không ngừng thay đối, nên nhiều nhà Đấu
+0.308	0.524	0.385	Số đã điều chỉnh tên gọi một số cung cho thích hợp với xã hội ngày
+0.308	0.503	0.385	nay. Thực ra, điều cân thiết là phải hiếu chức năng của 12 ở tăng
+0.308	0.481	0.318	huyên nghĩa, và diễn giải chúng bằng ngôn ngữ hiện đại.
+0.349	0.458	0.344	Vị dụ như bản chất của phúc đức là nguồn tiến tài, cung quan
+0.310	0.436	0.382	lộc là tinh thân nghiệp, cung nô bộc là chỉ chúng sinh hay người hợp
+0.308	0.412	0.385	tác trong sự nghiệp, còn cung thiên đi đối lại là tác động của hoàn
+0.308	0.392	0.385	cảnh bên ngoài. Cung lục thân cũng đêu có huyển nghĩa tượng trưng
+0.308	0.370	0.236	vượt khỏi ý tượng phố biến thông thường.
+0.349	0.348	0.344	Trước tiên chúng ta thứ tim hiểu tại sao Từ Vi Đấu Số lại chia
+0.308	0.325	0.318	làm 12 cung, và nguyên tắc phân chia này đo đâu mà có?
+0.349	0.306	0.344	Theo các danh gia Bác phái, mười hai cung của Đấu Số là bắt
+0.308	0.285	0.385	nguồn từ Hà Lạc Dịch lí, vì dịch có thái cực, nên sinh lưỡng nghi.
+0.308	0.263	0.382	lưỡng nghi sinh tử tượng, tứ tượng sinh bát quải, thiên địa định vị
+0.310	0.242	0.379	sau mỏi phát sinh vạn vật (như tiên thiên bát quái đõ). Thiên địa
+0.310	0.221	0.382	định vị tức là Kiên Khôn định vị. Cán cứ theo quái 1í, Kiên nạp Giáp.
+0.310	0.199	0.382	Nhâm; Kiên là thiên, Giáp là "1", Nhâm là "9". "1'+*9*-"10°, là 10
+0.310	0.177	0.382	thiên can. Khôn nạp Ất. Quý; Khôn là địa, Ất là "2". Quý là "10".
+0.495	0.133	0.197	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHÁI

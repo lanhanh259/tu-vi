@@ -1,0 +1,30 @@
+0.219	0.920	0.569	trong: lic Iuan giai cung tai bach va cung quan l6c （cong danh su
+0.216	0.898	0.364	nghiep） thi sao durong la hur, sao am la thuc.
+0.651	0.890	0.033	Sps
+0.275	0.855	0.130	1.4.4.Tam tai
+0.275	0.810	0.509	Tam tai la thien, dja, nhan. Con nguoi （nhan） khong c6 tam
+0.219	0.788	0.569	thi thi khong c cho dimg, con ngubi dimg gitta thien dja. Khong
+0.216	0.767	0.572	nhimg chi co con ngubi, ma bit cir su vat nio cing deu ton tai trong
+0.219	0.745	0.067	tam tai.
+0.275	0.722	0.509	Bic phai Tir Vi Diu S6 xem trong tam tai trong viee lujn doan
+0.219	0.703	0.565	menh. Menin ban eo bin tam tai la thien dia nhan ban; cung c6 cung
+0.219	0.678	0.569	tam tai la cung tam hop, vi du nhur cung menh, cung tai bach vi cung
+0.230	0.658	0.546	uan Ioc phuong vicd phuong vi tam tai （"thien khai" o cung Ti， “ak
+0.227	0.638	0.550	'a cung Sinu， "nhan sinb" o cung Din）， v.v.. Vi vay. khong co vie
+0.219	0.612	0.468	gi lakhong c6 tam tai，. kh0ng co vit gi la khong c6 tam tal.
+0.271	0.592	0.517	Tam tai cia Bac phai Ti Vi Diu S6, trong difm la 6 "tam
+0.219	0.568	0.301	dich™： ban dich, giao dich, bien dich.
+0.275	0.530	0.141	1.4.5.Tam dich
+0.271	0.490	0.517	Tam dich Ia ban dich giao dich vi bitn dich, co hai thuyet
+0.216	0.470	0.082	nhu sau：
+0.275	0.448	0.513	• "Bin dich" Ia cung co sao tir hoa ［nim sinh） toa lac, luin vi
+0.219	0.425	0.565	thdiy tuong. “Giao dich" Ia cung A phi hda nhip cung B, luin vey
+0.216	0.403	0.572	tuong phin img tuong quan. "Bien dick™ t tr hoa Idal vin］ nhap
+0.216	0.382	0.569	cung gip tt hoa Inim sinh） holc tu hoa, lufn ve tinh hinh va cham
+0.219	0.360	0.565	nhau mi sinh ra hien tuong vit hba. Tam thi mban dich, giao dich，
+0.219	0.340	0.420	bitn dich" khith cho luan dodn trd nen tinh vi hom.
+0.216	0.252	0.569	cung （chia ra hai loai： "nga cung" va "tha cung"）， hom nia con truc
+0.216	0.228	0.346	tiep nay sinh quan he xung kich d6i cung.
+0.271	0.187	0.149	1.4.6.Tir turgng
+0.271	0.143	0.509	Trong Dich hoc la lso duong, thieu am, thieu duong, lo am.
+0.487	0.108	0.294	TRING CHAUTE VI DAU SO•TEHOAPHAI

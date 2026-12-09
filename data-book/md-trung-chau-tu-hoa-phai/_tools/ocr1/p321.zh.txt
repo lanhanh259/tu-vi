@@ -1,0 +1,28 @@
+0.216	0.920	0.327	cal, thi nhat dinh co mot ben khong cit.
+0.275	0.897	0.513	Tinh hinh knac cua Nghich Thuy Ki la, cung thien di co sao
+0.216	0.875	0.572	Hoa QuyEn ［nam sinhl, con cung minh phi H6a Ki nhip cung thien
+0.216	0.853	0.572	dl. nen sao Hoa Quyin fnam sinhj nay co tic dung nhu cai dip ngin
+0.216	0.833	0.572	nubc, cing tirc la Nghich Thay Ki. Nhumg Ki cia Nghich Thiy Ki va
+0.216	0.810	0.572	Quyen cua Nghich Thiy Ki co su phan biet: tuy nhu nhau, la deu co
+0.216	0.788	0.572	the lam nghie che tgo, md cong xuring, nhung Ki cia Nghich Thiy Ki
+0.216	0.767	0.572	md cong xubng thi khong phai la cong xuring co tinh chait xung Iuc
+0.216	0.743	0.572	dic biet: con Quyen cia Nghich Thiy Ki thi co tinh xung luc hoa, tic
+0.216	0.720	0.572	cong xuong thuoc loat chuyen mon dac biet, ntu khong se kho phar/
+0.216	0.700	0.041	huy.
+0.275	0.677	0.513	Nhung luc Nghich Thiy Ki lai tu hoa, thi cing viy se kiem
+0.216	0.655	0.572	dugc tfin, nhurg khong gitr dugc ma thoi. Neu tu Hoa Khoa thi tot
+0.212	0.632	0.353	hon, ff'nhiitu cing co tve gitr duroe mot sd.
+0.279	0.590	0.394	（5） Vidu thue te cia cich cuc Nghich Thiy Ki：
+0.275	0.567	0.513	Cung menh phi Hoa Ki nhip cung thien di. gip Hoa Ki ［nam
+0.212	0.547	0.576	sinh］， cd phai Ia chch cuc Nghich Thiy Ki cia tuyehn “minh di™
+0.212	0.525	0.576	khonp? Neu cung thien di khong c6 twr hon, nhumng lai phi Hoa Ki
+0.216	0.500	0.372	nhap cung menh, co tinh Ja phh cach khong？
+0.275	0.480	0.119	Vidu thue tte
+0.275	0.458	0.468	Menk tgo sinh nim &t, menh ban nhu hinh 18 duoi day：
+0.212	0.417	0.089	TAI BACM
+0.305	0.417	0.097	TANTITNG
+0.736	0.352	0.048	AT OAU
+0.283	0.288	0.078	MAMAD|
+0.480	0.153	0.045	H.18
+0.216	0.098	0.033	322
+0.491	0.105	0.290	TRING CHAT TU VI DAIISO- TI MIOA PRA

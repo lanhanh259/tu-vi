@@ -1,0 +1,40 @@
+0.205	0.938	0.162	- Nguyen van：
+0.207	0.916	0.312	禄再驶守命，无富化作守财奴.
+0.207	0.893	0.446	Lac Ton dic thi menh, zi ait hia tac thi tai no.
+0.203	0.871	0.146	•Dich nghia：
+0.205	0.849	0.661	LGx Ton die tpa thi menh, khong c6 cat hoa chi lam day t6
+0.125	0.826	0.263	giir tien. （Kem hinh 242）
+0.201	0.802	0.122	•Chi gia：
+0.203	0.780	0.612	Cap sat tinh thi kho giir tien, chi chi vE keo kiet, bin xin.
+0.201	0.733	0.160	-Nguyin van：
+0.203	0.711	0.361	禄存落空亡之地，海火铃巧艺安身.
+0.203	0.690	0.598	LAc Ton Lac khimg wong ci tia, taiu Hoa Linh xio nghe an thin.
+0.199	0.665	0.148	-Dich nghia：
+0.203	0.642	0.666	Loc Ton roi vio cung khong vong Bap Hoa Tinh, Linh Tinh，
+0.125	0.620	0.626	thh wE nhb tay nghE tinh xao ma yen than. （Xem hinh 243）
+0.201	0.596	0.121	-Chi giai：
+0.203	0.573	0.460	Khing vong la noi Dia Kiep va Dia Khong.
+0.448	0.531	0.049	NGO
+0.505	0.531	0.072	PNOC BUC
+0.641	0.531	0.144	MUR BUDNTRACH
+0.813	0.532	0.046	THAM
+0.684	0.518	0.094	Tae Ce Nie
+0.316	0.446	0.460	Si gih Neo, naky I6, mieg 10, nhn Bht W/nGetr
+0.823	0.450	0.039	DAU
+0.314	0.430	0.140	（Dia, Nmo. Tokr）
+0.682	0.435	0.076	TeMhs
+0.688	0.422	0.103	Thsa Lesg bi
+0.686	0.411	0.060	Lat Tal
+0.347	0.382	0.298	Mia bang agtd Mia ate med yos tkte
+0.265	0.367	0.041	Mo
+0.684	0.366	0.086	GIAO HOU
+0.815	0.364	0.045	TUAT
+0.686	0.353	0.084	Ce眺lb
+0.267	0.283	0.035	DAM
+0.312	0.283	0.078	TAA BACM
+0.636	0.283	0.122	TTHENP
+0.825	0.281	0.037	HOM
+0.686	0.270	0.121	Tiea Tetg bim
+0.454	0.195	0.084	H.243
+0.199	0.149	0.160	•Ngrytn vln
+0.205	0.128	0.181	金椰鸳焉一世量.

@@ -1,0 +1,37 @@
+0.131	0.936	0.727	khong de xay ra tinh huong ling ting, kho xir. Co dieu, neu co Hoa
+0.131	0.913	0.468	Tinh dong cung, thi de xir su bang tinh cam.
+0.207	0.868	0.164	3.1.4. Vi Khic
+0.209	0.843	0.647	Vu Khic mieu a bon cung Thin Tuat Siru Mui, ham & cung
+0.131	0.821	0.057	Mao.
+0.209	0.800	0.647	Vi Khic la sao thir sau cia Bac Dau, thuoc am kim, hoa khi
+0.129	0.778	0.203	lam"tai" （tien tai）.
+0.209	0.753	0.645	Ve phurong dien tinh cach, Vi Khic chi vE quyet doan mau
+0.127	0.730	0.727	le, khuyet diem cua no la suy nghi nong can. Nguoi co no thi menh
+0.131	0.708	0.472	co the phat nhanh ma cing co the bai nhanh.
+0.209	0.685	0.647	Vu Khic tinh cuong, vi vay khong nen co them Hoa Tinh，
+0.131	0.664	0.723	Linh Tinh dong do. Neu gap chuing, at de vi xung dong nhat thdi ma
+0.131	0.639	0.588	xay ra tai ach, khi hoa giai nan tai se phai tra gia rat dac.
+0.209	0.616	0.647	Do tinh cuong, Vi Khic cing khong nen gip cac sao van
+0.129	0.593	0.729	（Vin Xuong, Van Khdc, Hoa Khoa）， neu khong se chi ve do du，
+0.131	0.572	0.725	thieu quyet doan, nhumg be ngoai thi gi6ng nhu rat co chiu kieh, dan
+0.131	0.548	0.725	den xir su tien thoai khong hop Li, giong nhu nguoi co van tai ma
+0.129	0.525	0.680	lam cong vifc quan li ve quan su, duong nhien khong thich hop.
+0.209	0.503	0.649	Trong Dau S6, Vi Khic tuy khong phai la chien tuong giong
+0.131	0.481	0.725	nhur That Sat va Pha Quan giong rubi noi sa truong, nhung xet d goc
+0.131	0.457	0.727	do tinh cuong thi cing dugc liet vao hang quan vo, cho nen nbi
+0.131	0.436	0.725	chung cing chdit tinh co dpc va hinh khac, khong nhu hoa nhu cac
+0.131	0.412	0.485	sao vin. Vo cuong vin nhu la dac tinh co ban.
+0.209	0.390	0.647	Vi Khicngai Hoa Ki hon cac sao van, NEu Hba Ki se chi va
+0.131	0.366	0.723	sur nghiep that bai, tien tai hao tan,gap sat tinh thi nen binh tinh
+0.131	0.345	0.725	nhan nai, neu khong dE bi sup d6. Nhung Vi Khiic lai rat va Hoa
+0.131	0.322	0.727	Loc, chi vE ngu6n tien tai nhu ngbi sudi; neu lai Bap them Loc Tan，
+0.131	0.297	0.413	Thien Ma, thi chi vE phat & tha huong.
+0.209	0.277	0.643	Do tinh cuong, ca doc va hinh khac, nen cing bat Igi vE hon
+0.129	0.254	0.723	nhan, chi vE ket hon muon hoac sinh li tir biet. Nhe thi vg chong gan
+0.129	0.232	0.725	nhau thi it ma xa nhau thi nhieu, hoic vo chong khong hoa thuan；
+0.129	0.208	0.725	nang thi phu the li tan. Neu gwp Hoa Ki, Hoa Tinh, Co Than, Qud Ti，
+0.131	0.186	0.719	thi phai xem sao hung nhieu it, va Vi Khic d cung nao, de phan
+0.131	0.164	0.326	doan mirc do hon nhan bat loi.
+0.207	0.143	0.645	Nit menh Vi Khic, chi vE vg doat quyin chang, nhumng cing
+0.131	0.097	0.234	KHAM THIEN GIAM BI CAP
+0.803	0.093	0.041	129

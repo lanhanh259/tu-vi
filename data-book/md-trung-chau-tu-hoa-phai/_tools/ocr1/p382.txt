@@ -1,0 +1,30 @@
+0.275	0.918	0.401	Cung tài bạch phi Hóa Kị nhập cung phúc đức:
+0.275	0.895	0.509	Thích hưởng thụ, tiên kiếm được thường tiêu xải trong
+0.216	0.877	0.569	chuyện hưởng thụ, thị hiếu, không để dành được, có hành vi tiêu xải
+0.208	0.853	0.112	tiên sai lệch.
+0.271	0.832	0.472	Làm ăn mua bán bằng tiên mặt, không nên làm sản xuất.
+0.271	0.810	0.513	Kiếm tiền không nhiều; vợ chồng thường vì chuyện tiên bạc
+0.208	0.787	0.193	mà xảy ra tranh chấp.
+0.257	0.765	0.535	Sẽ đầu tư vào sự nghiệp của người phối ngẫu, thu hồi võn
+0.212	0.743	0.063	chậm.
+0.260	0.722	0.520	Chất lượng hưởng thụ kém, không có tiên vẫn muốn hưởng thụ.
+0.275	0.677	0.401	Cung tài bạch phí Hóa Kị nhập cung phụ mẫu:
+0.275	0.655	0.509	Tài vận không tốt, xoay sở vốn liếng không được thuận lợi.
+0.212	0.632	0.204	để bị người ta giật tiền.
+0.260	0.610	0.532	Dễ vì tiên bạc mà chuốc thị phi kiện tụng; không nên làm ăn
+0.208	0.588	0.361	buôn bán, không nên làm người bảo lãnh.
+0.257	0.497	0.535	Sức khỏe của cha mẹ không tốt; mệnh tạo cho cha mẹ tiên
+0.212	0.478	0.093	tiêu xài.
+0.271	0.433	0.242	5.5.6. Cung tật ách phi hóa
+0.279	0.390	0.242	(1) Cung tật ách phi Hóa Lộc:
+0.279	0.368	0.364	Cung tật ách phi Hóa Lộc nhập cung mệnh:
+0.271	0.347	0.476	Có duyên với người chung quanh, lạc quan, dễ phát phì.
+0.271	0.323	0.513	Sức khóe tốt, có khẩu tài, thông minh lanh lợi, tỉnh cảm
+0.216	0.303	0.572	phong phú, có lộc ăn, sẽ suy tính vì bản thân, sau kết hôn có thể
+0.212	0.280	0.175	hưởng hạnh phúc.
+0.271	0.235	0.413	Cung tật ách phi Hóa Lộc nhập cung huynh đệ:
+0.271	0.212	0.517	Tình cảm anh chị em tốt đẹp, sẽ lấy tiền ra giúp vốn anh chị
+0.208	0.188	0.580	em, sinh kế gia đinh sung túc; sự nghiệp hay công việc đêu kiếm
+0.212	0.172	0.097	được tiên.
+0.268	0.147	0.468	Người phối ngẫu dễ có đào hoa, tỉnh nhân ở bên ngoài.
+0.212	0.102	0.160	KHÂM THIÊN BI NGHI

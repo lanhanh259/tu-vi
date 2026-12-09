@@ -1,0 +1,54 @@
+0.197	0.939	0.117	- Chú giải:
+0.199	0.913	0.653	Hóa Ki gặp sát tinh mới đúng. Nếu hội Thái Âm Hóa Ki, chị
+0.125	0.894	0.476	em dâu nhiều chuyện thị phi. (Xem hình 201)
+0.127	0.852	0.084	PHÚC ĐỨC
+0.275	0.855	0.136	TI ĐIÊN TRẠCH
+0.446	0.853	0.140	NGO SỰ NGHIỆP
+0.626	0.850	0.131	MÙI GIAO HỮU
+0.127	0.839	0.101	Thiên Phủ hinh
+0.308	0.841	0.111	Thiên Đồng hơm
+0.493	0.841	0.099	Vo Khúc miều
+0.793	0.847	0.055	THÂN
+0.308	0.830	0.123	Thái Ảm hđm (Ki)
+0.493	0.828	0.115	Them Lang miếu
+0.676	0.832	0.117	Tha Dom l nhàn
+0.308	0.819	0.064	Hòa Tinh
+0.125	0.783	0.078	PHỤ MẦU
+0.805	0.781	0.045	DẠU
+0.127	0.770	0.080	Kinh Dương
+0.308	0.766	0.089	Dậu, Sửu)
+0.676	0.770	0.121	Thiên Tưởng hàm
+0.308	0.749	0.361	Thái Dương, Cự Môn gặp sát tinh, hội hợp
+0.308	0.735	0.177	với Thái Âm Hóa Ki
+0.300	0.720	0.325	Chủ về chi em dâu nhiều chuyện thi phi
+0.129	0.711	0.051	MỆNH
+0.676	0.714	0.076	TẠT ÁCH
+0.795	0.712	0.055	TUAT
+0.127	0.699	0.111	Liêm Trinh nhòn
+0.678	0.701	0.105	Thiên Cơ miếu
+0.127	0.686	0.107	Phá Quân vượng
+0.678	0.688	0.131	Thiên Lương vượng
+0.127	0.676	0.055	Lộc Tồn
+0.127	0.642	0.082	HUYNH ĐẸ
+0.261	0.645	0.119	DÂN PHU THẺ
+0.450	0.648	0.101	SỮU TỪ NỐ
+0.649	0.645	0.111	TÍ TÀI BẠCH
+0.813	0.644	0.035	HỢI
+0.131	0.630	0.035	Đa La
+0.452	0.568	0.076	H. 201
+0.195	0.519	0.162	- Nguyên văn:
+0.197	0.474	0.384	Cự Môn tử nữ, tổn hậu phương chiêu.
+0.195	0.450	0.148	- Dịch nghĩa:
+0.199	0.429	0.582	Cự Môn ở cung từ nữ, hết tổn thương thì lại chuốc vạ.
+0.197	0.403	0.119	- Chú giải:
+0.201	0.383	0.660	Gặp các sao sát, kị mới đúng; nếu không, tuy có con mà như
+0.129	0.357	0.144	không có con.
+0.197	0.309	0.160	- Nguyên văn:
+0.207	0.288	0.175	E129Ж6m4
+0.203	0.265	0.300	Cự Môn tứ sát hãm nhi hung.
+0.201	0.241	0.144	- Dịch nghĩa:
+0.203	0.219	0.379	Cự Môn, tứ sát tinh hãm mà hung.
+0.201	0.193	0.117	- Chú giái:
+0.205	0.174	0.498	Cự Môn ở hai cung Thìn hoặc Tuất là lạc hãm.
+0.475	0.097	0.393	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.131	0.085	0.045	361

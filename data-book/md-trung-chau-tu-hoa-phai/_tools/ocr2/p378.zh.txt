@@ -1,0 +1,32 @@
+0.349	0.919	0.344	Tir Vi va That Sat ding cung o Ti hofc Hoi, 6 cung Ti tot hon
+0.308	0.899	0.385	vi Thai Duong se o cung Din, Thii Am se o cung Ti, Thai Duong vil
+0.307	0.878	0.109	Thsi Am dEu sing-
+0.349	0.855	0.344	Cho nin trong c5 quyet co Tir chinh ding lim cich”， tirc
+0.308	0.833	0.387	"bdm chinh tinh Ti Vi, Thitn Phi,Thai Duong, Thai Am deu sinh
+0.308	0.811	0.385	vuyng". Thuc ra, phim lh chinh tinh nhu Ti Vi. Thien Pha, Thai
+0.308	0.790	0.385	Duong, Thai Am, diu ua bich quan trifu cing, NEu Tir Vi, Thien
+0.305	0.769	0.390	Phi, Thai Duong Thii Am dfu vuong, duong nhitn quy khong the
+0.349	0.704	0.197	（5） Xem c6 ghp sft tinh hay kh6ng？
+0.346	0.680	0.349	Kinh Duong, Da La, Hoa Tinh, Linh Tinh, Dia Khong, Dia
+0.308	0.658	0.385	Kitp la luc sdt tinh, them Hoa Ki l Iuc st tinh Tir Vi khong so sdt
+0.305	0.638	0.388	tinh, tuy co the che hoa sht tinh, nhung sht tinh nhieu （hat, ba sit|
+0.305	0.616	0.387	tinh） van co inh hubng, vi nhifu sft tinh thi "qug khi cia de tinh bi
+0.305	0.594	0.390	khas, goi lh "t6 hitfp char, nhat la Nc gip sft tinh sao doi, cing lujn
+0.308	0.572	0.387	thap kemn hay binh thuing. Neu tam phuong t chinh co sat tinh va
+0.308	0.551	0.385	cit tinh hoi chifiua, thi goi lh "quln tir o noi hoang da, cin tlfu nhan
+0.308	0.529	0.382	tai vi°. la y tuong: I nguoi gian tra, blt luong, binh sinh co tich ic.
+0.308	0.508	0.385	Nhung Ti Vi cing cin gip mft sft tinh dE lim ting xung Iuc, neu
+0.305	0.487	0.387	thuin clt tinh ma kvong co slt tinh, se rat blo thd, qus cimg ngic.
+0.305	0.465	0.136	caing khong phai la hay.
+0.346	0.423	0.282	（6） Xem inh huing cia Thien D6ng d5i wGi Ti Vi：
+0.346	0.401	0.346	Tir Vi thi menh thi cung sht ach &t co Thien Ding. Tir Vi
+0.308	0.380	0.385	thube Ki th5, si thiip. va khing ua duongs nfu Thien DSng thufc
+0.305	0.359	0.387	Nhim thiy qus vugng, khing bi che hoa, thi Ti Vi se chim dim
+0.308	0.335	0.385	trong dit lac, khong co dinh kith, thich nghe loi xifm ninh, cang co
+0.308	0.315	0.385	nhieu thi hitu va so thich, khong cich nio chuyin nhat, bitn thinh
+0.308	0.293	0.385	khitp nhugs, hanh su tri hoin va khing c6 xung Iuc. Ti Vi chi wEe
+0.308	0.273	0.385	（huytin tuy）. ti ua tho （kh6 rho） ghit thip （im ihiip）. Thitn Dong o
+0.308	0.249	0.385	cung tit ach thiy tinh thai qus, se de bi binh th E hojc roi logn tieu
+0.346	0.185	0.277	（7） Xem inh huing cia Tham Lang dai vGi Tir Vi
+0.346	0.163	0.346	Tham Lang chi ve dao hoa, sse duc, ham mudn vat chat con
+0.492	0.120	0.200	TRENG CHAt TE VI BAU SO-TOTHOAPHA！

@@ -1,0 +1,36 @@
+0.308	0.916	0.387	chdic khong Lom, co thE lam cakc nghe lien quan din y khoa, phap lust
+0.308	0.897	0.387	（nhur bo phin phu trach che viin de phip lust cia cong ti hay tip
+0.305	0.875	0.042	doan）.
+0.344	0.850	0.351	•Thai Duong doc foa cung Nigo, nfu co sht tinl thil co thE la
+0.305	0.830	0.390	quin nihin, canh sit: khing co sit tinh thi co kha ning la cong chirc.
+0.305	0.810	0.082	Iust su, bicsi
+0.344	0.786	0.351	•Neu dfc toa d cung Tico kha ning la nhin vien trong nganh
+0.305	0.766	0.259	quan hf cong cong holcnghe thujt bikfu din
+0.349	0.744	0.341	• "Thai Duong, Cu Min" o cung Din c6 the lh gido su, nghitr
+0.310	0.722	0.256	/u chuyen mon, dien vien long tieng hofc ca sl
+0.344	0.702	0.351	•“Thai Duong, Cu Min' 6 cung Thin, co the lam nghe co
+0.305	0.678	0.277	tinh chit nghitp vw. thur ki. hadc thdng dich viin
+0.346	0.658	0.349	• Thai Duong, Thii Am" o cung Mit, c6 the Lam vife trong
+0.305	0.636	0.254	Linh vuc tai chinh, tien te holc truyen thong
+0.346	0.616	0.349	• "Thai Duong, Thii Am" o cung Sinu c the Lam vifc cho co
+0.305	0.593	0.387	quan cing hole cong ti qude doanh; nfu co thim Vin Xuong, Vin
+0.305	0.571	0.387	Khdic thi co the lh chuyin vin dlc bift, thc gia chauyin muc hayy tc
+0.305	0.549	0.274	gia tur do, nguoi thuc hifn che nhitm vu dkc bift.
+0.346	0.507	0.156	Cung tai bach co Va Khac
+0.346	0.483	0.346	Va Khic lh “tai tinh（sao tien tal）， cing lh sao chi vE qudn
+0.305	0.463	0.390	nhin, cinh sit; no co tinh chat cvong nghi khing vi anh hubng cia
+0.305	0.441	0.390	cac sao khic ma thay d5i tinh chit. Neu n6 ding cung vGi Kinh
+0.305	0.419	0.390	Duong Linh Tinh, Da La, co the se thitn vE wo nghitp hojc ki thuit
+0.308	0.397	0.385	nhung nttu gip Hoa Tinh thi e ring se gip nhifs thst bai trong su
+0.305	0.377	0.277	nghiep.Chc t5 hop Va Khic o cung thi bach nhu.
+0.346	0.355	0.346	• 'VG Khic, Thit Sir va -Vi Khac, Phi Quine la co luc khai
+0.308	0.332	0.385	pha trong cong vife, deu khi vatva tpo dung co nghitp: tnuing hop
+0.305	0.311	0.387	trude c6 the lam vifc trong cic Linh ve nhur ki thust, todn, vat Ei
+0.305	0.290	0.387	hofe laim ki stt.. Con truing hop sau co the lam vife trong linh ws
+0.305	0.264	0.387	tiEn te, dien tie, nghitp vu marketing, v.w.. NEu gip sit tinh, co thal
+0.305	0.242	0.313	thinh la quin nhin, canh sit hojc lam cing vifc lso luc.
+0.346	0.221	0.346	- T6 hop “Vi Khic, Tham Lang' cing oo khi ning la quin
+0.305	0.199	0.390	nhan, canh sit hofc nihin vien ki thuit cao cap; nhung do Tham Lang
+0.305	0.178	0.387	cing la sao van, co kha ning rat lom lam nha thet ke cong nghiep.
+0.305	0.157	0.218	kien tric su hojc chuyin vitn ke todn.
+0.305	0.109	0.023	216

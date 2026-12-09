@@ -1,0 +1,37 @@
+0.208	0.918	0.520	gia dinh, gia dinh la noi con cai co cam gifc am ap,ngotngio.
+0.264	0.897	0.528	（7 Thuing thuing hoan canh gia dinh kha tit, co tien, co
+0.208	0.875	0.587	nhitu bat dong san, nhung neu vi tri H6a Ki ［nam sinh］ khong thich
+0.208	0.852	0.584	dang, se xay ra tinh hinh "Loc di theo Ki". e rang se khong gitr duoc
+0.208	0.832	0.123	bat dong san.
+0.268	0.808	0.528	（8） H6a Loc con so bi xung, truing hop cung ditn trach co
+0.212	0.785	0.584	Hoa Loc, ma Hoa Ki kh6ng 6 "ngi cung"， thi cung dien trach nen co
+0.212	0.763	0.584	them Hoa Quyin hofc Hoa Khoa, di gip xung, cing c6 the gitr duros
+0.212	0.742	0.097	chit "l6c".
+0.271	0.717	0.520	（9） Vicung dien trach Ia cung vi tGng "thu vio"， Hoa Lic d
+0.216	0.697	0.576	cung vi chi ve tdng "thu vao"， nen phin nhitu menh tao se co thoi
+0.212	0.675	0.201	quen thu thap moi thir.
+0.268	0.652	0.528	（10） Cung ditin trach con chi ve moi truing lam vifc, truing
+0.212	0.630	0.584	hop Hoa Loc d cung dstn troch, la lam vifc nhfeu cong ti, hose thay
+0.212	0.608	0.584	adi cong viec nhieu Tan. Vi c6 Hoa Loc, cho nen bat luin nham chirc
+0.212	0.583	0.584	G cong ti co vin Iing hing hau hay khong cang diu chi ve co tinh
+0.212	0.563	0.584	cim hoa hop d noi lam vifc, caing khong lowi trer tinh hudng dong sw
+0.212	0.540	0.230	d5i xir rat t0t voi menh tao，
+0.271	0.517	0.520	（11） Tuyiin "tir dier" phitn nhieu chi ve dio hoa, hurbmg lac.
+0.212	0.495	0.584	Lic luan vit dho hoa, cung ti nor co the dai bifu cho dbi tuong dho
+0.212	0.472	0.584	hoa: tnrong hop Hoa Loc d cung dien trgch Ia chi vh doi tuong dao
+0.212	0.450	0.580	hon co hao cim voi gia dinh cia menh tao, mong mubn thanh thanh
+0.212	0.427	0.584	viin cia gia dinhy, hoic doi tugng dio hoa dom ngo sin nghifp cia
+0.216	0.403	0.576	menh tao, ma doi tuong dio hoa la nguoi da tinh, xir sur theo cim
+0.216	0.385	0.576	tinh. Cung ditn trach c6 Hoa Loc c6 thei din dtn co hoi dho hoa sau
+0.212	0.360	0.108	khi ket hon.
+0.268	0.335	0.528	（12） Cung dien trach con la cung vi bifiu hien cia cung iit
+0.216	0.315	0.580	ach, co thi tuong trung cho y lieu; ldic menh tao bi benh phian nhieu
+0.216	0.292	0.572	diu c thai do doi mit rat lac quan, tich cuc; nhung khong c6 nghia
+0.216	0.270	0.576	la khong nguy hitm.Vi Hoa L.oc co ham nghia la "nhieu"， nen menh
+0.212	0.248	0.305	tao thuring di nhitu noi dE chira tri.
+0.271	0.225	0.524	（13） Cung dien trach con la cung vi phu the cia cung no boc，
+0.212	0.203	0.584	yoday la si c nhing ngwoi phai ngiu cia ban be （bao gom nhing
+0.212	0.182	0.580	ngubi chua quen biet） co co hoi "vao" gia dinh cia menh tao, muon
+0.212	0.158	0.584	tro thanh mot thanh vien trong nha cia menh tao; cho nin, menh tao
+0.212	0.135	0.584	c6 nhieu co hbi guen bitt vbi nhimg ngubi da co hon ubc hose da
+0.494	0.092	0.297	TRUNG CHAL TUVI DAU SO•TU HOA PHAI

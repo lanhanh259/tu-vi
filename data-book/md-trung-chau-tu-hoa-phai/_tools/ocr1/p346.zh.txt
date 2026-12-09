@@ -1,0 +1,25 @@
+0.275	0.920	0.387	Cung huynh de phi Hoa Ki nhap cung tir nir：
+0.271	0.900	0.520	Van trinh cia anh chi em kem, hon nhan khb hanh phic, bon
+0.208	0.877	0.587	ba d ben ngoai rat som, st roi que huong di xa de tim huomng phat
+0.212	0.855	0.584	trien; de vi chuyen phan chia gia san ma xay ra tranh chip, phien
+0.212	0.832	0.580	phirc, rac roi: tieu ton nhitu cho sinh hoat gia dinh, menh too phai
+0.212	0.812	0.506	ganh no thau chi; menh tgo nen chi y vin de day di con cai.
+0.271	0.767	0.416	Cung huynh de phi H6a Ki nhap cung tai bach：
+0.275	0.743	0.513	Anh chi em phian nhieu dfu de xay ra vin de tai chinh, thim
+0.216	0.722	0.572	chi lien luy dein menh tao: menh tao qua lai tien bac vdi ban be cing
+0.216	0.698	0.576	de bi thua thiet: menh tgo c6 khuynh huong tieu xai tien khong
+0.216	0.677	0.576	nging phai biet tiet che moi tot; tinhhinh tai chinh cia sur nghitp.
+0.212	0.653	0.580	cong ti cing co the se gip nhieu nguy co. Cung huynh de phi Hba Ki
+0.212	0.630	0.584	nhip cung tai bach xung cung phic dirc: tnwoe khi bi xung la muon
+0.212	0.610	0.506	khong duoc tien, sau khi bi xung thi co the muon duroc tien.
+0.271	0.565	0.405	Cung huynh de phi Hoa Ki nhap cung tft ach：
+0.271	0.543	0.520	Ant chil em phian nhitu co co the suy nhuroc, khong hop y
+0.212	0.522	0.580	kitn voil cha me. duyen khd bac, it gap nhau; anh chil em co khuynh
+0.212	0.500	0.584	hudng dua vio menh tao; menh tqo it gin gal cha me hole clng c
+0.212	0.477	0.584	tinh trang khong hop y kitin voi cha me: menh tgo kitm tien kha vat
+0.212	0.455	0.584	va khd so, di co nguy ca vit tai chinh; noi bo trong su nghiep hoac o
+0.212	0.435	0.584	noi lim vifc （cong ti...） de xdy ra viin de; menh tao cing si tieu tien
+0.212	0.412	0.283	nhftu cho vifc gitr gin sic khde.
+0.271	0.368	0.413	Cung huynh de phi H6a Ki nhap cung thien di：
+0.212	0.280	0.580	c the khong c anh en lic & ben ngoii menh tao thuong tieu xi
+0.212	0.192	0.509	dau,di met moi, o ben ngoai phai cain than, d& co tai kitp lon.

@@ -1,0 +1,46 @@
+0.222	0.937	0.158	- Nguyen van：
+0.223	0.916	0.284	康贞破火居陷地，自组授河.
+0.224	0.894	0.444	Liem Trinh Pha Hoa cer ham dia, tue di dau hd.
+0.218	0.874	0.146	-Dich nghia：
+0.222	0.850	0.651	Liem Trinh, Pha Quan, Hoa Tinh & ham dia, chi vE tram
+0.142	0.830	0.121	minh tu ai.
+0.216	0.806	0.119	- Chu giai：
+0.216	0.783	0.657	"Liem Trinh, Pha Quan" hai cung Mao hoic Dau, co Hoa
+0.138	0.761	0.735	Tinh dong d6. lai gip sao ki: hoic"Liem Trinh, That Sae' 6 hai cung
+0.136	0.738	0.450	Siru hoac Mui. Bap Pha Quan, cing ding.
+0.209	0.695	0.164	-Nguyen vin：
+0.214	0.672	0.287	康贞贪狭居已亥，流荡天涯，
+0.209	0.648	0.536	Liimn Trinh Tham Lang cu Ti hori, lunu dang thiin nhai.
+0.207	0.626	0.148	-Dich nghia：
+0.207	0.602	0.665	Liem Trinh, Tham Lang & hai cung Ti hoic Hoi, chi ve phieu
+0.131	0.579	0.165	bat, long bong.
+0.207	0.557	0.119	-Chi giai：
+0.209	0.533	0.663	Xin xem muc,lien guan "Tham Lang, Liem Trinh dong do" d
+0.127	0.510	0.086	phin 2
+0.318	0.469	0.074	reeu THtt
+0.454	0.470	0.138	NGO HUYNH BS
+0.649	0.470	0.097	NinMgAH
+0.813	0.469	0.053	THAN
+0.320	0.456	0.103	Thlt San rwng
+0.690	0.457	0.117	Lila Trisk ait
+0.690	0.443	0.076	Yis Xuowg
+0.690	0.432	0.080	Tobmg Cile
+0.129	0.386	0.082	TAI BACH
+0.269	0.384	0.374	Tdin Sirh gst Din, agdy 9, thing 9, ntm Qusy Sinu
+0.690	0.387	0.080	PHV MAU
+0.828	0.386	0.041	DAU
+0.127	0.304	0.074	TAT ACH
+0.265	0.305	0.043	MAO
+0.690	0.305	0.089	FHUC BUC
+0.815	0.303	0.053	TUAT
+0.692	0.291	0.115	Pat Qula neg
+0.125	0.220	0.076	Thetv m
+0.269	0.220	0.041	DAN
+0.318	0.220	0.084	GIAO HOL
+0.453	0.220	0.139	SUU SNGHLE
+0.832	0.219	0.035	HO1
+0.127	0.206	0.148	Te Leg leh（Ka）
+0.507	0.183	0.043	TAP
+0.458	0.133	0.080	H. 183
+0.474	0.099	0.398	TRLNG CHAU TU VI BAU BO-TAM IOR FMAJ
+0.117	0.087	0.041	93

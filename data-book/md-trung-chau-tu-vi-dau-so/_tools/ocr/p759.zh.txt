@@ -1,0 +1,36 @@
+0.694	0.932	0.105	MEN TRACH
+0.828	0.934	0.043	THAN
+0.696	0.866	0.092	SINGHP
+0.836	0.866	0.037	DAL！
+0.698	0.841	0.166	Them Laeg Aeat （Ourai
+0.285	0.800	0.047	MA！
+0.694	0.799	0.087	GAO WOY
+0.825	0.799	0.043	nAAT
+0.146	0.732	0.053	mw
+0.283	0.729	0.031	DLL
+0.328	0.729	0.076	TA! BACW
+0.507	0.728	0.070	TATA
+0.686	0.730	0.080	THINBH
+0.830	0.730	0.039	H™
+0.694	0.716	0.125	Tets TetegMn
+0.456	0.654	0.084	H.324
+0.211	0.609	0.415	7.THAI DUONG （can Canh Hiba LAd）
+0.209	0.560	0.665	Thai Darong chid Hf phar tai, khi Hba Lic clng chlng lam
+0.131	0.538	0.742	thng danh vong, rh ngups lei, nhd danh vong mdil cd ten bec,vidy
+0.129	0.516	0.524	nhur nho nghe danih tieng ma dupe mdi lam vitc.
+0.207	0.491	0.668	Co kic sdng chul vE dupc tai Noc khdng nhifu chi ytu thudc
+0.129	0.471	0.486	v vih du. Vi du nhu durpr bing khen v.v...
+0.205	0.444	0.669	Do bdn ehAin Thai Durong co tinh chat"quy*ma kiang "phi"，
+0.125	0.421	0.746	ndn Gspc Hfing thm nhoifu ham tn tai. Lakc Thai Darong lec him ma
+0.121	0.399	0.752	Hoa LAc, co hic ctm chod vf Bdn thi. Vi du nhu dugc vinh du nhan
+0.123	0.375	0.748	bing Hhea vi vay ma td chir ther mimg most ban be than htru dthn
+0.121	0.352	0.752	thung nui ndn titu tdin kon, Xet o gdc dt ttinh tod todn tidn bec, vo
+0.119	0.332	0.299	aE noi tu kiing bing chi.
+0.197	0.304	0.676	Laic ThA Darang rutu vupng mh Hoa Lc clng co the qulnli
+0.117	0.282	0.754	drpr chii ati atn, nho vhy iul Lam slns thin phin dia vi cia menh
+0.190	0.234	0.683	Cic nepuytn tlhe thuke d trln tde lei la"Thai Derorng dhel ve
+0.113	0.214	0.310	med kthdrg Chd wfptui”，
+0.191	0.163	0.678	Tht Dancng der toa. Hca LAe o hai cung Tl hole Ngoi cung
+0.105	0.141	0.766	w aehitp h Cu Mln: cing thl bech mug Thiln Co Tai Am" at
+0.100	0.118	0.504	Na hop voi oung mfrh, co LAc Toin dling do.
+0.454	0.081	0.415	VTARG CRAU T VA BAN BO. TAM IGP HAA！

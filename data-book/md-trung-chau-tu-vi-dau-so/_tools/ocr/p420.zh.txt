@@ -1,0 +1,57 @@
+0.222	0.937	0.112	Phien am：
+0.224	0.920	0.325	Loc hgp wyEn uong phic khi cao，
+0.225	0.898	0.287	Khi nhan uin wu tat anh hdo，
+0.225	0.875	0.327	Doi kim tich ngoc than winh quy，
+0.225	0.851	0.267	Turdc vi cao thien y tir bio.
+0.228	0.827	0.123	Dich nghia：
+0.227	0.809	0.404	Loc hop uyen uong phudc khi nhieu，
+0.225	0.785	0.328	Hon nguoi van vi la anh hao，
+0.227	0.764	0.380	Ving ngec day nha than vinh quy.
+0.226	0.741	0.337	Tubc vi ao bao thang chirc cao.
+0.228	0.696	0.614	Cach cuc nay con co thuyEt khac, titc LGc Tin hoic Hia li
+0.152	0.671	0.690	khong thi cung menh, nhumng thi cung phu the, cd sao lic din hep
+0.152	0.648	0.692	Nhurng ket cau cach cuc nhu viay thi chi chi vE nho lay vg ma du
+0.150	0.625	0.692	rien cua vo, khong hop voi nguyen y cia bai co ca da dan o ten. Ck
+0.150	0.602	0.637	nen Vuong Dinh Chi chon thuyet "Sao I6c thi cung menh”.
+0.154	0.557	0.084	HUYNH DF
+0.306	0.558	0.023	F1
+0.339	0.559	0.053	MENH
+0.474	0.559	0.041	NGO
+0.528	0.560	0.084	PHVMAU
+0.671	0.560	0.119	MUI|PHEC DUC
+0.815	0.557	0.025	Tww
+0.154	0.544	0.088	Cy Mdn bih
+0.339	0.546	0.156	Liem Trinh hlnk（Ldc）
+0.530	0.546	0.136	Thien Luona vumR
+0.716	0.547	0.080	Thlr Satai
+0.337	0.532	0.138	Thlen Tubng mamg
+0.154	0.488	0.070	PIIU THE
+0.283	0.487	0.041	THIN
+0.156	0.475	0.111	Tham Lang mdu
+0.339	0.483	0.179	Ngubi sinh nam Giap
+0.712	0.487	0.088	DIEN TRACH
+0.717	0.474	0.090	Thiea Dlag bin
+0.152	0.419	0.055	TUNG
+0.290	0.417	0.039	MAo
+0.713	0.415	0.082	SVNGHIEP
+0.154	0.406	0.091	Thal Am ham
+0.717	0.403	0.080	Va Kasc mth
+0.152	0.348	0.078	TAI BACH
+0.287	0.347	0.039	DAN
+0.335	0.345	0.082	TATACH
+0.152	0.336	0.076	Ti vimd
+0.478	0.344	0.039	si
+0.524	0.343	0.084	THIENDI
+0.686	0.344	0.103	TI GAO HIU
+0.339	0.331	0.097	Thiea Cekdm
+0.152	0.323	0.105	Taite Phi midu
+0.528	0.328	0.109	PhA Quln mifu
+0.715	0.331	0.092	Tui Deow dn
+0.152	0.312	0.055	Loc Tdn
+0.495	0.265	0.064	H.84
+0.226	0.225	0.614	Ca nhan luain menh so, lEy "16c" lam chi, cho nen cong
+0.145	0.201	0.691	"loc menh". "Loc" thucra chang tuong duong vori "tai bach （o
+0.148	0.178	0.688	bac cua cai）： vi dy nhu "1oc" cia "quan loc"， "loc" cua "huror lok^ wk
+0.148	0.154	0.686	co lien quan voni than Phan dia vi cua ngudi do, nguoi co dja md
+0.145	0.131	0.568	chac da lam quan, cho nen mdi xem l8c la"rai bach"
+0.146	0.096	0.242	KHAM THIEN GIAM BlCAP

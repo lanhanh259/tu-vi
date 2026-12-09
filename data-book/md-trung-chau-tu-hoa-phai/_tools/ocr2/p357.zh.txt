@@ -1,0 +1,38 @@
+0.308	0.916	0.385	thich: gAp Kinh Duomng, Da La co the kitm che tai hai cia ching. Tuy
+0.308	0.894	0.385	He gip ti sit tinh, Tir Vi vin co the phat huy tinh chat curong nganh
+0.308	0.870	0.385	ctia minh, nhung cing do do mi phs hing khi ton qug cia Tir Vi
+0.305	0.850	0.387	Ntu c6 t5 hop sao khic khong t5t hose ti hba phoi tri khong thba
+0.308	0.827	0.385	ding Iic do Ti Vi rat de thinh lh ngang ting bao ngugs, ua lam
+0.308	0.806	0.387	"dai ca" nhung lai khong co chi truong. Tuy Ti Vi c6 ning luc che|
+0.308	0.786	0.385	sat manh nhur vay, nhumng Nic gip mgt trong hai sao Dia Khong hay
+0.308	0.766	0.385	Dia Kitp thi khs bst lot: bl vi hai soo Dia Khong, Dia Kitfp d& sinh
+0.308	0.742	0.385	ra do tuing holc c6 li suy nghi thifu thuc sE. Do do niu Ti Vi ghp
+0.308	0.719	0.385	hal sao Dia Khang, Dia Kufp holc b Dia Khong va Dia Kif giip
+0.308	0.699	0.385	cung o Ti holc Hol, nguii niy thubng thubng se co thien huring vil
+0.308	0.678	0.385	ton gido. Vi thal do xu li cia Tir Vi lh phal gihl quyet van de, chol
+0.308	0.657	0.385	khong che giliu, do d6 Nic glp chuyin khbng nhury, bE ngoai tuy van
+0.308	0.635	0.385	gic khi do, nhumg thuc ra phin nhifu trong Ing ho deu sg hii, day
+0.308	0.611	0.385	cing Ih thuc trang thf gibi nol tm cis nguoi Ti Vi thd menhl
+0.308	0.591	0.385	Nhumg cing vi viy. y nghis cia Tir Vithd minh o chc phuong ditn
+0.308	0.571	0.064	lh nhu sau：
+0.346	0.547	0.123	•Uu dkm ve ch tinh
+0.349	0.525	0.346	Nguoi Ti Vi tha mfnh, tim tinh kd trung hju, gioi suy ngh
+0.308	0.502	0.385	md con co tue nhan; nfu cach cuc toe thi kitn van qudng bic, co khl
+0.308	0.480	0.387	the khoi vi va trang trong, thhi do khutm cung ving vang mh khong
+0.308	0.460	0.385	nho mon, ngoli cuong trong nhu: vi Ti Vi tuaong trung cho trbil cao
+0.308	0.438	0.387	co the bao trim van vit, cho nen co thli do bao dung nhimg nguoi
+0.308	0.418	0.387	theo minh. Gfp Tih Phu, Hiu Bit thi cha vE xir su hoa hop va khko
+0.308	0.396	0.385	Io, giao du rong, thich ket giao voi ngubi gibi hon minh, thi Sn aal
+0.308	0.374	0.385	mong ngubi ta bdo dap, mi phin nhifu cing se nhu nguyen; nfi tam
+0.308	0.352	0.387	tuy tam cao khi ngao, nhung nguit khke kh6 bitt durgc, doi voi su
+0.308	0.330	0.385	vifc chung quanh ho thuing co ktn gill dfc dho, rat de co quan
+0.308	0.308	0.385	niftm di trude thoi dai: mot khi ho ds ra quytt dinh thi kh6 ma thay
+0.308	0.288	0.385	dsi, long tur ton apc manh, rit xem trong si difn, khong de gi chiu
+0.308	0.264	0.179	thua, khong chiu tiy y phu hpa.
+0.349	0.246	0.144	- Khuyet diem ve ch tinh：
+0.349	0.221	0.344	Thuing la ngutri hoc ring biet nhifu nhumng thieu chuyin
+0.308	0.199	0.385	tinih, danh vong cia ho thuing thuing la thinh qua cia nhieu
+0.308	0.177	0.385	nguii, ua duroc nguoi khic tin trong, thich nghe loi khen ngoi hay
+0.308	0.157	0.385	loi ninh hot, tuong doi di bi lof nbi cia ngubi khac lam dao ding.
+0.310	0.114	0.074	THIEN COLEAN
+0.667	0.106	0.023	357

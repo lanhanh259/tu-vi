@@ -1,0 +1,38 @@
+0.133	0.936	0.725	riêng, phải xem các sao cát hung hội hợp mà định tính chất của sở
+0.133	0.913	0.725	thich. Nêu hội hợp với sao văn, thì thi tửu phong lưu, yêu thích văn
+0.133	0.891	0.725	nghệ; nếu hội hợp với các sao đào hoa, thì phần nhiều là người ham
+0.133	0.870	0.698	mệ từu sắc; nếu hội hợp với sát tinh, thì hút sách, rượu chè, cờ bạc.
+0.211	0.847	0.649	Nhãn thân thường có sắc thái hời hợt, hiếu động; nữ mệnh thì
+0.133	0.823	0.536	nhãn thần lóng lánh, phần nhiều thiếu ngay thăng.
+0.211	0.801	0.626	Nếu hội Văn Xương, Văn Khúc, nhãn thần dễ thành xảo trá.
+0.211	0.777	0.647	Nếu hội sao không, nhãn thần lại biến thành chính trực, trong
+0.133	0.755	0.060	sáng.
+0.211	0.731	0.647	Tham Lang lạc hãm, lại Hóa Ki, gặp Kinh Dương, Đà La, chủ
+0.133	0.710	0.355	về mặt có dấu vết, nốt ruồi, v.v...
+0.211	0.688	0.647	Tham Lang ở cung Tí, gặp Kinh Dương, Đà La, nam mệnh và
+0.133	0.667	0.361	nữ mệnh đều có ánh mắt diễm lệ.
+0.209	0.642	0.109	- Cự Môn
+0.211	0.619	0.649	Sắc mặt xanh vàng; Cự Môn ở cung lạc hãm thì xanh đen. Cự
+0.135	0.596	0.725	Môn đồng độ hoặc hội chiếu với Thái Dương nhập miếu, thì sắc mặt
+0.133	0.573	0.727	hồng vàng; nếu đồng độ hoặc hội chiếu với Thái Dương lạc hãm, thì
+0.133	0.552	0.690	sắc mặt xanh đen kèm hồng; khuôn mặt vuông dài, hoặc dài tròn.
+0.211	0.528	0.649	Thông thường hình dáng đều chủ về gầy nhỏ, hoặc thân
+0.133	0.505	0.727	người trung bình. Nhưng nếu tương hội với Thái Dương ở hai cung
+0.133	0.483	0.361	Tị hoặc Ngọ, thì chủ về mập mạp.
+0.213	0.460	0.647	Tâm tính trung hậu, nhưng đa nghi. Khuôn mặt thanh tú, có
+0.133	0.438	0.727	tài ăn nói, có lòng chính nghĩa, nhưng học nhiều mà ít tinh, hơn nữa,
+0.136	0.414	0.725	thường không có việc gì đáng mà cứ phải bôn ba bận rộn, làm việc
+0.136	0.391	0.251	mà tâm không ổn định.
+0.214	0.369	0.643	Nếu Cự Môn Hóa Kị, là người hay gây chuyện thị phi sau
+0.133	0.348	0.628	lưng, tuy không có ác ý, nhưng dễ khiến bạn bè tranh chấp.
+0.213	0.325	0.534	Cự Môn có Đà La đồng cung, chủ về có nốt ruồi lạ.
+0.209	0.300	0.165	- Thiên Tướng
+0.214	0.280	0.649	Sắc mặt xanh trắng, hoặc xanh trắng kèm vàng; khuôn mặt
+0.136	0.254	0.281	vuông, hoặc hơi kèm tròn.
+0.214	0.233	0.649	Thông thường đều có thân người trung bình; sau trung niên,
+0.137	0.210	0.440	hình dáng có thê chuyển thành mập mạp.
+0.216	0.189	0.643	Thiên Tướng chủ về tướng mạo đôn hậu, ngũ quan đoan
+0.137	0.166	0.724	chính, cử chi vững vàng. Bẩm tính không nén được bất bình, lời nói
+0.136	0.145	0.723	thành thực, khoan dung, đôn hậu, khẳng khái. Cho nên có thế giúp
+0.136	0.097	0.236	KHÂM THIÊN GIẢM BÍ CẤP
+0.809	0.094	0.047	117

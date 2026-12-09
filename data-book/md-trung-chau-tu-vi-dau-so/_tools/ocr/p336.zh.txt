@@ -1,0 +1,29 @@
+0.277	0.924	0.641	Neu Thien Phi Hoa Khoa, Bap FHoo Quyen, Hou Knou ia
+0.197	0.899	0.725	duroc cat tinh hoi dhieu, thi ban be va nguiri durori quyen deu ma
+0.197	0.867	0.074	thanh.
+0.277	0.852	0.647	Thien Phi thi cung giao hinu co tir Salt tirh ding di hoirm
+0.197	0.828	0.727	chieu, thi ban be hoaic ngvoi dudi quyen ty tain bat dinh hoik bie
+0.196	0.803	0.464	be urc hiep, nguoi duoi quyen lam nhuc.
+0.279	0.779	0.651	Neu Thien Phi co Thien Tudng lac haim vo hrc hitl dhaih
+0.199	0.754	0.733	Bp them Dia Khong. Dia Kiep, cac sao sat, hinh, ki, hao. dtu x
+0.199	0.730	0.727	ban be hoaic ngvoi duroi quyEn am miru ham hai, hoic sang de
+0.199	0.703	0.185	trom cap tai vat.
+0.279	0.680	0.651	Thien Phi dbc toa, dong cung von Dia Khing Du Ke
+0.197	0.656	0.735	khong co sao ac khac hoi hop, chi ve co ban be hoic ngvm den
+0.199	0.632	0.737	quyan vi tinh va nghia, ban than menh teo chain thanh doi di w
+0.199	0.608	0.454	ngudi nhumg cudi cing chang duoc gi.
+0.279	0.560	0.146	（8）Thai Am
+0.281	0.533	0.659	Thai Am nhap mieu thi cung giao hiru, chi ve co nthies lw
+0.199	0.508	0.741	be hiru ich, cing dE duroc su tro Iurc cia ngurori duci quyin Nin
+0.199	0.482	0.743	khong nin gap Thien Ca hpi chieu, tuy cing chi vE giao du riea
+0.199	0.458	0.745	nhieu ngvoi duroi quyen, nhung thay doi luon, khd duox bm m
+0.199	0.433	0.583	tham giao, cing khong bao gio co tro thi dacluc.
+0.279	0.408	0.665	"Thai Am, Thai Duong” dong do, la ngubi ket giao rorg w
+0.199	0.382	0.705	sang phung phi, co dieu cing chi va tinh cam lic hau lic be
+0.281	0.358	0.661	Thai Am lac ham thu cung giao hiru, de giao du wori bna
+0.199	0.334	0.745	hosc de tin Jaim nguroi duoi quyen, tieu nhan. Co csc sao k. s
+0.198	0.307	0.524	hop, chi va bi am mou ham hai, xam pham.
+0.281	0.281	0.665	Thai Am BAp Dia Khong, Dia Kiep, Dai Hao chu vevibe*
+0.197	0.258	0.752	ma phs tai, hoac vi thusc caip phem sai ism ma ban thin mtl e
+0.199	0.239	0.213	phai chiu ton that.
+0.198	0.189	0.260	KHAM THIEN GIAM BI CAP

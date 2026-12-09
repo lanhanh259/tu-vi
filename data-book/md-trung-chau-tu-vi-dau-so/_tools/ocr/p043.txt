@@ -1,0 +1,37 @@
+0.199	0.935	0.283	1.7.5. Định nghĩa 12 cung
+0.199	0.917	0.648	Tinh bàn của Đẩu Số tổng cộng có 12 cung, đối với tính chất
+0.120	0.891	0.728	của 12 cung, định nghĩa của phái Trung Châu hơi khác với các phải,
+0.121	0.860	0.099	như sau:
+0.199	0.844	0.652	- Cung mệnh: Luận đoán về tính cách chủ yếu của mệnh tạo.
+0.123	0.820	0.730	có khuynh hướng thích hợp với nghề nghiệp, duyền phận với người
+0.123	0.795	0.730	thân thế nào, định cách cục của người này cao hay thấp, và xu hướng
+0.122	0.767	0.240	chung của mệnh vận.
+0.201	0.748	0.654	- Cung huynh đệ: Luận đoán tình cảm giữa anh em, có được
+0.125	0.724	0.730	trợ lực hay không, đồng thời cũng có thể luận đoán mối quan hệ với
+0.125	0.696	0.307	đồng sự trong nghề nghiệp.
+0.201	0.676	0.656	- Cung phu thê: Luận đoán nên kết hôn sớm hay muộn, khải
+0.125	0.652	0.736	quát về tướng mạo và tính cách đặc trưng của người phối ngẫu, tinh
+0.125	0.626	0.290	cảm và quan hệ hôn nhân.
+0.203	0.604	0.658	- Cung tử nữ: Luận đoán con cái nhiều hay ít, tình cảm giữa
+0.127	0.580	0.734	mệnh tạo với con cái, sinh con cái có thuận lợi hay không, tương lai
+0.125	0.558	0.735	của con cái đại khái như thế nào, trong quá trình trưởng thành có
+0.127	0.532	0.405	hiện tượng hung hiếm gì hay không.
+0.203	0.508	0.658	- Cung tài bạch: Luận đoán khuynh hướng chủ yếu của hình
+0.127	0.485	0.738	thức có tiền bạc, như thu nhập cố định (chính tài), thu nhập bất ngà
+0.125	0.461	0.740	(thiên tài), tiền của do kinh doanh làm ăn mà có, đồng thời có thế
+0.125	0.437	0.721	luận đoán vận thế tài lộc của đời người, xem có dồi dào hay không.
+0.203	0.414	0.659	- Cung tật ách: Luận đoán về sức khỏe, như dễ mắc bệnh gi,
+0.127	0.391	0.735	cơ quan nào trong người yếu nhất, và có bị tai nạn bất ngờ hay
+0.127	0.366	0.526	không, có gặp chuyện gì nguy hiểm hay không.
+0.203	0.343	0.663	- Cung thiên di: Luận đoán về năng lực thích ứng với sự thay
+0.127	0.320	0.737	đổi của hoàn cảnh, bao gồm thay đổi hoàn cảnh sống và hoàn cảnh
+0.127	0.296	0.737	công tác, xem có tốt hay không; thậm chí có thể luận đoán về những
+0.127	0.273	0.257	tao ngộ trong lúc đi xa.
+0.205	0.247	0.657	- Cung giao hữu: Xưa gọi là "cung nô bộc", luận đoán về mỗi
+0.129	0.225	0.733	quan hệ giữa mệnh tạo với đồng sự ngang vai và người dưới quyến.
+0.129	0.202	0.735	xem có đắc lực hay không, có bị đồng sự hay người dưới quyền bán
+0.129	0.182	0.146	đứng không.
+0.205	0.154	0.657	- Cung sự nghiệp: Xưa gọi là "cung quan lộc", luận đon
+0.129	0.131	0.734	khuynh hướng phát triển của sự nghiệp, nên phát triển theo hướng
+0.129	0.107	0.734	nào. Ví dụ như mệnh tạo nên sáng lập sự nghiệp hay là đi làm cỏng
+0.129	0.069	0.241	KHÂM THIÊN GIÁM BÍ CÁP

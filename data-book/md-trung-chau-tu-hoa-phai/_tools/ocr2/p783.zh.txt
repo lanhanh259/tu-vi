@@ -1,0 +1,33 @@
+0.346	0.919	0.349	Thien Luong vi Kinh Duong giip cung tie ni, hojc Hoa Ki
+0.308	0.899	0.187	va Kinh Duong giap cung tir nir
+0.346	0.879	0.349	Noi "gidp".， nic la noi cic sao trong cung phu the va cung tai
+0.305	0.855	0.390	bach o hai ben cung tir ni, vi du nhu Thien Luong o cung phu the.
+0.305	0.833	0.392	con Kinh Duong o cung tai bach Day cing la s5 hop kh6 co con, di
+0.305	0.813	0.344	c, con cing khong durgc knie manh, co the suy, nhifu binh.
+0.346	0.771	0.259	Cung tit ich holc cung tir nir c6 H6ng Loan：
+0.346	0.747	0.351	Hong Loan Lh dpi bvfu cho dio hoa, con doi voi phu no mang
+0.305	0.726	0.392	thai, thuing thuing biftu thn "mbu'， "kho sinh'. Cho nen neu mang
+0.305	0.704	0.392	thai trong lunu nien nay. phai chu y giir gin va kitm tra dinh ki trude
+0.305	0.684	0.392	khi sinh. Nhung, Hing Loan chi chd vE nguy hifm vh moe s5 wiin de
+0.308	0.662	0.390	sirc khce trong qud trinh sinh de, khing co anh hubng xiiu khic doi
+0.305	0.638	0.392	voi tuong lai cia dira be. Neotl ra, nflu ngwoi co Hong Loan d cung
+0.308	0.616	0.387	tir no, tuong Lal dua con thuung se rat tudn ta hay xinh dep. con rai
+0.308	0.598	0.387	c6 duyen voi nguoi khac pioi, thim chi oo the thinh nguoi mau hay
+0.305	0.576	0.392	minh tinh duoc nhifu ngubi me. Nhumng duyfn voi nguoi khic gidi
+0.305	0.552	0.390	qus tot thuing thuong cing lh chuyin phien phdre, tuong lai menh
+0.305	0.530	0.279	tao kho trdnh phai 6m Lly phifn phike cia con cfl
+0.349	0.488	0.218	Cung tir na c6 H6a Ki holc tu Hoa Ki：
+0.346	0.466	0.351	Lic dehn dai vin niy. phii dic bift cin than, dl bi luru sin
+0.305	0.443	0.392	hokc yfu mang. Nhung nfu cung tie nir phi Hoa QuyEn holc phul
+0.305	0.421	0.390	Hoa Khoa nhap mot trong cic cung meni, quan Ioc hay dien tradh
+0.305	0.401	0.385	hosic ty hoa, thi c6 the chi lh lo lang, so hai nhung khong nguy hiem.
+0.346	0.357	0.349	H6a Loc hoic Hoa Quyin ［nim sinh］ trong menh ban cia
+0.305	0.337	0.326	dira be d cung difn trach trong menh bin cia menh tao：
+0.346	0.313	0.349	Sau khi sinh dira be co the khitn gia vin humg vugng. nhung
+0.305	0.291	0.390	s6' tiEn nay la ding de nuti dia con nay, huong lai e rang dira be niay
+0.305	0.269	0.221	se tieu xal tien nhur thay, kho phat det
+0.346	0.227	0.349	Nhit, Nguyet lac him toa thi cung menh, lai gip Kinh
+0.308	0.207	0.090	Durong, Di La：
+0.346	0.185	0.346	La chi vevi mfnh to hay soy khitn con chi c6 the bi tai nan
+0.305	0.143	0.077	THENGOUIY
+0.669	0.135	0.021	783

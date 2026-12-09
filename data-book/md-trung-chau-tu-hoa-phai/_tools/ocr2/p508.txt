@@ -1,0 +1,36 @@
+0.308	0.914	0.390	Tiệt Không. Bàng Tiệt Không). Thiên Không, Địa Không, mỗi loại sao
+0.308	0.896	0.156	đêu có tính chất khác nhau.
+0.351	0.852	0.118	4.21.1. Tuần Không
+0.349	0.808	0.346	Còn gọi là Tuần Trung Không Vong 4) 9 St, thuộc Trung
+0.308	0.786	0.387	Thiên Sát & + 1, lúc ở cung dương là "Không" (không có gi), còn lúc
+0.308	0.764	0.156	ở cung ăm là "Vong" (mat).
+0.346	0.742	0.349	đóng ở vị trí trống trong một tuần như đã thuật ở trên. Nhưng
+0.308	0.722	0.387	Tuấn Không là cản cứ địa chỉ của năm sinh để tim ra cung vị đổi ứng
+0.308	0.700	0.387	trong mệnh bằn; xin nhỏ can đương thì dùng chi dương hoặc cán âm
+0.308	0.678	0.387	thì dùng chi âm là "Chính Không", can dương dùng chi âm hoặc can
+0.308	0.657	0.387	âm thì đùng chi đương là "Bằng Không". "Chính Không" có tác
+0.308	0.635	0.387	dụng mạnh mà còn lộ ra rõ rằng; còn "Bằng Không" thì có tác dụng
+0.305	0.613	0.251	yếu mà còn ăn kín, khi cân thiết mới lộ rõ ra.
+0.346	0.591	0.349	Tuấn Không ở vị trí cuối cùng của một tuấn trong Lục thập
+0.308	0.569	0.385	Giáp Tỉ, là chuấn bị cho một tuần mới nỗi tiếp. Cổ nhân cho rằng
+0.308	0.549	0.385	Tuấn Không là ở góc chết, là linh vực thấn bí khó lường. Có thuyết
+0.308	0.525	0.385	chó rằng Tuần Không có sức mạnh làm đảo ngược tính chất vốn có
+0.305	0.503	0.387	của các sao khác trong cung (thuyết này phố biến ở Việt Nam trước
+0.305	0.481	0.387	đây); nguyên do có thuyết này có lễ liên quan đến bản chất của Tuấn
+0.305	0.461	0.097	Không như sau:
+0.346	0.438	0.346	Về phương diện tính cách, lác Tuần Không có tác dụng tích
+0.308	0.418	0.385	cực, là chủ về tâm tính khoáng đạt, rộng lượng, phảm chuyện gì
+0.305	0.394	0.385	cùng thích thuận theo hoàn cảnh, có xu hướng hưởng thụ về phương
+0.305	0.375	0.385	diện tinh thân, có tuệ căn và dễ này sinh hứng thú đổi với thuật số,
+0.305	0.354	0.387	huyên học, tôn giáo. Nếu đông cung với Văn Khúc, thì trực giác càng
+0.308	0.332	0.385	tăng mạnh. Lúc Tuần Không có tác dụng tiêu cục, thì chủ về xa rời
+0.305	0.308	0.385	hiện trạng, không hợp thực tế, ảo tưởng, mo mộng, theo gió mãy mà
+0.305	0.288	0.385	trôi, lan man không có mục địch, phiêu diêu mịt mờ, có lúc rất đa
+0.305	0.268	0.387	nghi, hay lo lắng, ưa phúc tạp hóa văn đề, tư tưởng loạn động, mông
+0.308	0.244	0.382	lung không rõ rằng, không có ý chí phần đấu, thiếu tinh thân cạnh
+0.305	0.222	0.385	tranh. Tóm lại đời người thiểu tích cực, yếu mềm, không thực tế, thất
+0.305	0.200	0.346	bại, huyên bí, tiêu cực, không theo đuối những gi có thực chất.
+0.344	0.180	0.346	Tổng họp những tính chất trên của Tuần Không, có thế phát
+0.305	0.162	0.382	giác, ngoài ý thức theo đuối sự hướng thụ về tỉnh thần, mọi chuyện
+0.305	0.114	0.021	saR
+0.492	0.116	0.195	TRI NG CHAU TỪ VI ĐAU SO - TỰ HÒA PHAI

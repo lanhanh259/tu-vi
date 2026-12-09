@@ -1,0 +1,36 @@
+0.308	0.919	0.387	cia dai vin nay se khong bi tinh trang Tham Lang H6a Ki "pha" Pha
+0.308	0.899	0.387	Quin H6a Loc （gia thiet Tham Lang H6e Ki khong xung pha H6a
+0.305	0.879	0.390	Loc Inim sinhj）， cho nin, lic lunu nien tring ditp voi cung co That
+0.308	0.857	0.385	Sat tpa thi, thi luc dgo thc uy tic phic cia no se khs manh; hom nira，
+0.308	0.835	0.385	can cung phi ti h6a thay Thil Am Hoa Khoa, lh sao mgnh hon Sftl
+0.308	0.813	0.387	Pha Tham, mi mit trong nhimng cing dung cia Hos Khoa la ngim
+0.308	0.791	0.387	tro giip, hda gihi tai ach, neu cic cung co ti his bay vao hop cach，
+0.308	0.771	0.387	nhur vay tdc ding "cong" hay "si" cia "Sit Fha Tham" se phst huy
+0.308	0.749	0.387	w Gn dinh rat Jon. （nhu hinh 36, Thii Am H6a Khoa ［dai vin） c6 the
+0.308	0.726	0.387	chuyin hoa Hoa Ki ［nam sinh） gihi tri chi ket cpc khong thba ding
+0.308	0.705	0.133	cua Hoa Ki Inim stnhl）.
+0.346	0.668	0.223	4.14.4.Can ngwytn cia Pls Ouie V
+0.346	0.621	0.349	Trube titn ching ta bin vE nguytn the b cuc lap tinh ditu
+0.308	0.601	0.385	trong Diu S5. Nguyin the thiet Ip TU Vi Diu S5 lh can cir vio Dich
+0.305	0.577	0.387	Ii Ha Lac. Dich Ia thai cvc, lh am duong cho nin dich co thai cuc, mal
+0.308	0.556	0.385	sinh luing nghi, luing nghi sinh t tuong, t tuong sinh bat qudt
+0.308	0.534	0.385	Ngubi xua dua vao nguytn li cia thuyet tn thien bit qudi hau
+0.308	0.512	0.385	Itnifn bit quli vinap gidc dE lin huot bui b ra vi lrf cia chc sac, cho
+0.308	0.492	0.385	nen moi noi chc sao la dua vio cic que mi co vi tri. Chu Dich - Thuyal
+0.308	0.468	0.385	Qudi inayin not： "Bat quli xen nhau, tinh todn quh khcr thi di thujn，
+0.305	0.446	0.385	biet tuong Lai thi di nghich cho nen dich lh dEim nghich”（八卦根经，
+0.308	0.426	0.385	数位奢順，如來者送，故易送數也 Bit gult tuonng thdc, s bing gill
+0.308	0.404	0.385	thufn, tri Lai gid nghich, of dich nghich s5 ai）. Noi cich khic, phep an
+0.308	0.382	0.387	sao cia Tir Vi Diu S6 h theo phuong thirc “im nghich duong
+0.308	0.362	0.095	thuSn"， nhu sau：
+0.346	0.338	0.349	• He Ti Vi: Tir Vi, Thitn Co, tring mjt 6, Thai Duong, Vi
+0.308	0.318	0.387	Khic, Thien Ding trding hai &， Lifm Trinh. Do Ti Vi la Ki tho, thufe
+0.308	0.296	0.162	im, cho nin bai ba "nghich".
+0.344	0.274	0.349	• He Thien Phi: Thitn Phi, Thai Am, Tham Lang, Cu Mon，
+0.308	0.251	0.385	Thien Tuong, Thien Lurong, That Sit, trGing ba d, Pha Quin. Do Thien
+0.308	0.227	0.303	Phi la Mau tho, thuic duong cho nen bai bo"thuin：
+0.346	0.207	0.346	Ban dsu Diu S5 bli b5 sao o mknh bin co bin nhu hinh 37.
+0.308	0.185	0.387	Nhin hinh co the thay thitt ke ban diu curg vi cia Phi Qusn la o
+0.308	0.162	0.113	cung Ti thuoc thuy-
+0.308	0.113	0.021	470
+0.492	0.120	0.200	TRLNG CHAU TU VI BAU SO-TU HOA PHAI

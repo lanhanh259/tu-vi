@@ -1,0 +1,34 @@
+0.216	0.920	0.569	sinh］ la hien tuong sinh ra von da co, con tu Hoa Ki la dong thai
+0.216	0.898	0.569	phan img khong thoa ding c the dua vio sr tu durong de tranh
+0.212	0.878	0.576	hote khong che. Tuy tu Hoa Ki khong c6 tic dung lau dai, nhung khi
+0.216	0.855	0.502	phat taic thi luc pha hoai cia no cing khong the xem. thurong.
+0.271	0.835	0.517	（6） Nguii co Hoa Ki Inam sinh］ 6 cung phu mlu phin nhieu
+0.216	0.812	0.572	khong chi trong 1e nghi phien toai con nguoi "tur Hoa Ki" thi da
+0.216	0.790	0.572	cam tam truy lac, tham chi com co the co hanh vi sai trai "thuong
+0.219	0.767	0.342	phong bai tuc" ma khong sq nguii ta biat.
+0.275	0.745	0.509	（7） Cung phu miu tu Hoa Ki co y tugng: cha me can co con
+0.216	0.723	0.245	cai phung duong bao bieu...
+0.271	0.703	0.513	（8） Cung phu miut Hoa Ki con cb g tuong: con cai co lic bi
+0.216	0.680	0.569	that chi hose co khuynh hubng nhu vay: cang nen ciin thfn de
+0.216	0.657	0.572	phong con chi sau khi sinh ra da mhc benh ma yeu mang （cung tir ma
+0.212	0.635	0.353	c6 hung tinh tu tap thi caing img nghifm）.
+0.271	0.582	0.517	Ngoil ra, luc cung phu mlu khong duoe manh, se xay ra
+0.216	0.560	0.572	phan dmg tu hon, trong do dong thai tu Hoa Ki co the se xiy ra cic
+0.216	0.537	0.149	img nghiem nhur：
+0.271	0.515	0.517	（1） Trong nghie nghifp. duyin voi csp tren khong duoc t6t.
+0.216	0.428	0.569	vife khong gisi quyit duoc, cho nen nguoi co kit clu niy, di chc sao
+0.216	0.405	0.569	o cung phu mau chi huong kha ding dhn thi menh tao clng khong
+0.219	0.383	0.268	phai la ngubi co bung da coi mo.
+0.271	0.362	0.513	（3） Thieu khau dirc luc thinh no, neu khong phai la noi loi gay
+0.216	0.338	0.572	tin thuong nguoi khde thi cang buong lei khic bac, cho nen ldic dia
+0.216	0.317	0.572	giom voi nguii co kit cfu nay, rat co the xdy ra tinh trang then qus
+0.216	0.295	0.160	mi thinh noi gifn.
+0.271	0.275	0.517	（4） Than the co the chat khong t6t; thanh tich lic di hoc khong
+0.216	0.250	0.569	miy saing stia, neu khong chiu ci ging co the bo do nia chimg, hoic
+0.219	0.230	0.561	bi d lai lop （dtu nay can co them dieu kin, netu cung quan lic co can
+0.223	0.208	0.558	iao manh chi huong tich cuc, hoie cung phu mau con co cat tink
+0.216	0.187	0.368	dong cung, thi nen tinh toan can nhac ti mi）.
+0.279	0.163	0.502	（5） Cang co y tuong: van trinh cia cha me khong thuan loi）
+0.223	0.142	0.554	ang rat co the xiy ra tinh huong tie nho da khong o chung voi cha
+0.216	0.102	0.033	570
+0.491	0.107	0.294	TRUNG CHAU TIN DAUISO-TIHOA PHAI

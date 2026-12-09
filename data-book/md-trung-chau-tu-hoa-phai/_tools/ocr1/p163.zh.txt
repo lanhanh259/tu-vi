@@ -1,0 +1,38 @@
+0.208	0.920	0.587	hien d cung no boc, la ban be co the manh hay co tinh chuyen
+0.208	0.898	0.587	nghifp: menh tao di trong long bat man ngubi nay vin phai nhan
+0.208	0.875	0.587	nhin. Phan tich o goc d6 khac, ia chi ve dupc ngudi quyin quy hay
+0.208	0.853	0.587	ngubi co the manh ket lam ban be hay co quan he mjt thiet; ditu nay
+0.208	0.832	0.587	cho thay menh tao caing khong phai la ngubi tam thuring! Con mjt
+0.208	0.810	0.587	tinh chat quan trong khac, co he mien dich manh hon nguoi khac dai
+0.208	0.787	0.227	voi nhimg tai ach bat ngo.
+0.268	0.765	0.528	Dubi day xin tom tit cac y tuong co ban cia trving hop H6a
+0.212	0.742	0.361	Quyien ［nim sinhj］ o cung no boc nhu sau：
+0.264	0.720	0.532	（1） Nhur da biet, Hoa Quyin Ia luc hanh dong. cung no boc la
+0.208	0.697	0.587	"tha cung" （khong phai than nhan）， nen kh6 co lien quan voi menh
+0.208	0.675	0.587	tao. Trong truing hop Hoa Quyin d cung no boc, thi menh tao se
+0.212	0.652	0.584	mft di dong Iurc thuc t de dat thanh mong tuomg, mh chuyfin sang
+0.212	0.632	0.156	chu dngudi khac.
+0.264	0.608	0.532	（2） Lic xem cung no boc la luc than, trrong hop c6 Hda
+0.212	0.585	0.584	Quytn, Ia chi ve menh too co nhftu bon be quyien the. Neu Iky
+0.212	0.565	0.584	nguyin the "vat di loal ty" de suy Juan, thi dia vixi hoi cia menh t0o
+0.212	0.543	0.584	cang khong den noi te. vi co the tep xic nhftu nguil trong gioi
+0.212	0.518	0.197	thugng luru cia x& hoi.
+0.271	0.495	0.524	（3） Nhur da thuat d truoe, truing hop Hoa Quyin o cung wi
+0.216	0.475	0.580	Agi bifu cho ngvoi khic, Ih chi vt ngubi cia cung vi nly c6 the
+0.212	0.452	0.587	manh hon mfnh tgo; co Hoa Quyitn, trong sd ban be co nguoi ning
+0.212	0.428	0.584	Iuc chuyin mon rit cao. Ngobi ra, vi Hba Quyin Ia "cich dat thinh
+0.212	0.407	0.584	muc dich"， cho nen menh tao se ki vong d ngubi khhc, giao quyien
+0.212	0.385	0.584	cho nguoi khdc thuc hifn mong tuong cia bin thin, tham chi liy do
+0.212	0.362	0.245	Liam ditim tya cho cuoc sbing.
+0.268	0.340	0.528	（4） Tip theo tren, hic nay vi tri cia Hoa Loc vi Hoa Ki ［nam
+0.212	0.318	0.584	sinhl se anh huog din ket qua va hoan carh ma minh too phu
+0.212	0.298	0.584	thude, dua vio. Tnrong hop H6a Loc va H6a Ki ［nim sinh］ 6 vi ti
+0.216	0.275	0.580	khong thich dang, la chi ve danh hoi hay nhin sfc mit ngubri ta ma
+0.212	0.252	0.584	s6ng, ngim than tho. Trong trring hop Hba Lic va HGa Ki ［nam
+0.216	0.230	0.580	sinhj o vi tri thich dang phan nhitu la ngubi dua d&m vio quyin
+0.212	0.205	0.309	quy, tham chinho d6 ma thinh dat.
+0.271	0.183	0.524	（5） Tiep theo dieu （4）， truong hop Hba Loc vi H6a Ki ［nam
+0.216	0.162	0.580	sinh］ i vi tri khong thich dang, trir phi cung no bfc phi hba mol cach
+0.216	0.138	0.580	hoa hoin, hai img co lpi cho minh tgo, thi co thE dugc cap tren hay
+0.216	0.092	0.033	164
+0.494	0.097	0.301	TRUNG CHAU TI VIBAUSO-TI HOA PHAD

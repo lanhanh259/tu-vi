@@ -1,0 +1,32 @@
+0.205	0.937	0.474	-Cung Phu the: quan loc, thien di, phic dirc.
+0.205	0.914	0.452	- Cung tir nir: dien trach, no boc. phu mau.
+0.205	0.891	0.511	- Cung tai bach: phuc durc, quan l6c, cung menh.
+0.205	0.869	0.495	- Cung tat ach: phu mau, dih trach, huynh de.
+0.205	0.845	0.501	- Cung thien di: cung menh, phuc durc, phu the.
+0.205	0.823	0.563	- Cung giao hiru （no boc）： huynh de. hir nir, phu mau.
+0.205	0.800	0.563	- Cung su nghiep （quan loc）： phu the, menh, tai bach.
+0.205	0.778	0.464	- Cung dien trach : tir nir, huynh de, tat ach.
+0.205	0.754	0.466	• Cung phic duc: tai bach, phu the, thien di.
+0.205	0.733	0.417	-Cung phu mau: tat ach, rir nir, no boc.
+0.209	0.686	0.647	Cung giao hiru con xem kiem nhimg nguoi menh tao giao du va
+0.131	0.663	0.649	nhimg nguoi dong boi, no co quan he mat thiet voi cung huynh de.
+0.209	0.640	0.647	Benh tat co the di truyen, cho nen can xem kiem cung phy
+0.131	0.617	0.727	mau, cung huynh de va cung dien trach （cung dien trach cing dugc
+0.131	0.594	0.298	ding de xem van gia trach）.
+0.207	0.572	0.649	Trong xa hoi thdi co dai, n6 boc nhieu hay it, co trung thanh
+0.131	0.549	0.725	hay khong, dieu nay co quan he rat lon voi menh van cua gia toc,do
+0.131	0.527	0.595	d6 ba cung phu mau, huynh de, tir nir thanli mot t6 hop.
+0.209	0.503	0.649	Doi song vg chong （cung phu the） co quan he rat mat thiet
+0.131	0.480	0.725	voi su nghiep （cung quan 1oc）， hoan canh di lai, noi sinh song （thien
+0.131	0.458	0.495	di） va tinh than cia menh tao （cung phic dirc）.
+0.209	0.435	0.634	Noi chung. deu la nhimg t6 hop cung co tinh logic rat manh.
+0.131	0.376	0.346	1.8. PHUONG PHAP AN SAO
+0.207	0.333	0.647	Tiet nay dac biet gidi thieu cac "khau quyel" va "chuong
+0.129	0.310	0.080	quyer"
+0.199	0.310	0.655	， nhat la "chuong quyer"， tinh thuc dung rat lon. Ngiy xua，
+0.129	0.287	0.725	"chuong quyet" duoc xem la bi mat, khong truyen cho ngvoi ngoal.
+0.131	0.263	0.241	Goila "churong quyer
+0.363	0.265	0.491	'，co nghia la "biquyet an sao tren ban tay"， tirc
+0.131	0.242	0.721	dung ban tay thay cho tinh ban de bay b6 12 cung co dinh, ban doc
+0.129	0.218	0.400	cin phai hoc thuoc long. （Xem hinh 3）
+0.129	0.095	0.236	KHAM THIEN GIAM BICAP

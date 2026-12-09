@@ -1,0 +1,36 @@
+0.346	0.919	0.179	5.1.16. Van Xuromg, Vin Khic
+0.349	0.879	0.344	Van Xuong la Tan kim, thufe &m, cai quin vife thi ci, hoa
+0.308	0.855	0.385	khi Jam sao "vin khbi, chi ve khiu tai, hoc iuc, cing danh, la ngudi
+0.308	0.833	0.385	thing minh, gibi giang, tu huning nhay ben, tinh %， co the Lam van si，
+0.308	0.813	0.067	c6 khSu tai
+0.346	0.790	0.346	Ve phuong dien tinh thin, Vin Xuong chu ve khiu tai, van
+0.308	0.769	0.385	chuong: vE phuong difn vit chit. la y tuoongs chi phitlu, vin thur, khetl
+0.308	0.744	0.126	uoc. gildy chung nhin：
+0.346	0.724	0.346	Vin Xuong o cung minh, lh y tuong: ngubi nay co khiu tai.
+0.308	0.700	0.092	wa thich chi dep
+0.346	0.678	0.346	Vin Xuong vh Van Khdc gip cung minh tt hon lh chitu
+0.308	0.657	0.323	cung minih, lh y tuong: quj cid, la nguoi da hoc da ning
+0.346	0.635	0.346	Vin Khic lh Qug thiy, thufe im, cai qulin vife thi ci, hoa khi
+0.308	0.611	0.385	Ihm "hao'. ih y tuong: ho te, lh sao bitn luin, l nguol thong minh.
+0.308	0.591	0.385	gidi giang tur turing nhay bin, tinh BE. Vin Khic cling chd ve khau
+0.308	0.569	0.128	cii, hoc luc, cong danh
+0.346	0.549	0.346	Vin Xuong va Vin Khic dfu thufe logi sao chi ve hao ton.
+0.305	0.527	0.167	cang la sao chd vE biein thitn
+0.346	0.502	0.346	Vin Xuong va Vin Khdc khing ua ding cung thi cung
+0.308	0.483	0.385	menh hose nhip cung tit ach, chi ve tim tinh khong 6n dinh, tu
+0.305	0.460	0.241	tuong hay thay d5i （vi la sao thufx he gio）.
+0.346	0.438	0.346	Van Xuong va Vin Kihic nhlp cung phGc dic holc giap cung
+0.308	0.414	0.385	phiic dirc, la y tuong: ua thich thi tha, cufe doi shp nhifu quy nhin
+0.305	0.396	0.387	nhung cin de phing vin de tinh cim, v gip quy nhin nhieu se
+0.308	0.374	0.146	khitin dio hoa tang nhieu
+0.346	0.350	0.346	Van Xurong Vin Khncc va Litan Trinh, That Sut, Duong Nhin
+0.308	0.330	0.382	Di La cing dhifu cung minh hole nhip cung mierh, la ngubi gia tra
+0.308	0.308	0.103	khong thinh thuc
+0.346	0.290	0.344	Van Xuong va Vin Khac glp Pha Quan nhip cung luc than，
+0.308	0.266	0.190	1a g tuong: hinh khie nhitu vat vi
+0.346	0.242	0.346	Vin Xuong va Vin Kndic o cung quan Ii, la y tuong: cong
+0.305	0.222	0.223	vife cia ngubi nay nhe nhing thufn Ipi
+0.346	0.200	0.346	Ntu Vin Xuong hote Van Khic H6a Ki, nen lunu y van de chi
+0.308	0.178	0.233	phieu, vin thu, khe ubc. giiy ching nhjn
+0.346	0.157	0.346	Van Xuong H6a Ki, cin dhi j su ci giso thong, nhu bi lap
+0.492	0.114	0.200	TRING CRAE TU VI DAE SO-TU HOA PHAI

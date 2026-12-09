@@ -1,0 +1,38 @@
+0.300	0.919	0.387	dinh; nguii can cung Ti lh Binh thi it nihnieu cing co khuynh huing
+0.300	0.897	0.387	htip tiip. lo ling cing co the se vi dat muc dich ma bat chip thi
+0.303	0.875	0.385	doan: nguoi can cung Ti la Canh ci phong thai cia dai tuirg, nhung
+0.300	0.855	0.385	cuc ki ct chiip... Cin dic tinh chung cia no lh kiin tri voi nhimg gi
+0.300	0.833	0.387	minh cho la ding, tic la noi, ngwbi can cung Ti la Canh se tim li do
+0.300	0.813	0.213	cho vife c5 chaip nguyin thc cia minh
+0.341	0.791	0.346	Nhu cic ban ds bift, cung difn trach cin dai bifu cho noi lam
+0.300	0.769	0.387	vite. Liy "Tir Vi. Pha Quin' thi menh o cung Sina hofc Mui lam wil
+0.300	0.747	0.385	du, cung ditn trach tat se thiy Thai Am toa thi cung Thin holc Tuat，
+0.300	0.724	0.387	Tnnke tien, aifu chic ban sf cim thiy ding IK lh Thsi Am o cung
+0.300	0.704	0.387	Thin cang giing nhu mit tring moc vao ban ngiy: con Thai Am o
+0.300	0.682	0.387	cung Tust thi giding nhur ving tring sing, tai sao co sr khdc bift niay？
+0.300	0.660	0.387	Dueng nhien, neu luin vE su nghitp vi cing vikc, trude tien phii
+0.300	0.638	0.387	xem Thhi Duong o cung vi nbo Lic Thli Am toe cung Thin la cung
+0.300	0.618	0.387	difn trach, viy Thai Duong tit se mit sing o cung Tust: Nie Thai Am
+0.300	0.596	0.387	o cung Tult, viy Thai Duong sf toa cung Thin va t6a sing van
+0.300	0.574	0.385	truong, D6 cing Ih ndi, ngubi "Ti Vi Pha Quln' toa cung Sinu，
+0.300	0.552	0.387	thuing thuing lam vifc d co cliu tur nhin dang Kin, hay cong ti I6m：
+0.300	0.530	0.387	con ngubi "Tir Vi, Pha Quin' o cung Mil, c6 thf lam vifc trong co
+0.300	0.510	0.387	ctiu cong, not lim vifs cang thube lowl Crit Hin'.， Thai Am chi vel
+0.300	0.487	0.387	nhimg nghe nghitp co len quan dih kinh IE, thi chinh, tin sf, va
+0.300	0.465	0.328	nhing nghe nghitp lien quan dehn dal dai, tai sin, cho thue，
+0.341	0.444	0.046	Tai sao
+0.387	0.444	0.297	*Ti Vi Phs Quln' o cung Siu vi cung Mui Jai co
+0.297	0.423	0.390	diim tuong hoin toin khhc nhau nhur viy? Boi vi ngi hinh cia cung
+0.300	0.402	0.385	Siru lly th6 Lim chi, tap khi cia no kE d6 lh kim va thiy: con cung
+0.300	0.380	0.385	Mui cing ly th5 lim chi, kem tap khi lh Dinh hbs va At mie. Tir Vi
+0.300	0.357	0.387	thufe tha, co the uoe thic, khGing che the phs hao di dfi cio Pha
+0.300	0.337	0.385	Qusn, knitin cho no di vio khudn phtp: mi ths cia cung Sinu va
+0.300	0.313	0.385	cung Mii con tro giup Tir Vi manh thim dE difu khitin Pha-Quin
+0.300	0.293	0.385	thuy: cung Mui con co khi Dinh hia dieu tiet Phi Quin Quj thiy；
+0.300	0.271	0.385	cion khi Tan kim va Quy thiy cin cung Siru se tro giip khi thiy cial
+0.300	0.249	0.062	Piss Quin，
+0.341	0.227	0.344	Tuy deu bi Ti Vi va ngi hinh tho cia cung vi difu khitn，
+0.300	0.205	0.387	nhumng Phi Quin o cung Mui khs hop voi quy pham va tuin theo
+0.300	0.184	0.387	phep tic, phurong thic hinh sur biet tiet che. B6 cing la nguyin nhin
+0.300	0.163	0.385	ngubri "Tir Vi, Phs Quan" too thi cung Mii co nhitu co hoi lam vife
+0.490	0.120	0.195	TRI NG CHit TEST DAt SO-TIT HOA PHLAI

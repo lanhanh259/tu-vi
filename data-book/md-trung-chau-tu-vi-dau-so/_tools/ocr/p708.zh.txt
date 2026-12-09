@@ -1,0 +1,76 @@
+0.146	0.933	0.035	Denh
+0.326	0.937	0.025	Ta
+0.505	0.940	0.041	JMA
+0.610	0.941	0.127	hi peuShudn |1uye
+0.146	0.915	0.051	TUNO
+0.263	0.917	0.057	C THIN
+0.330	0.917	0.076	Tan Cds
+0.702	0.919	0.074	PHI NUE
+0.144	0.903	0.156	Thife Phd midu （Khou）
+0.333	0.900	0.097	Duun& nam
+0.146	0.891	0.125	L.ilm Trinh vug
+0.146	0.878	0.076	Yin Xums
+0.333	0.885	0.361	Sinh glo Ngo.ngky 25, cthkn區 12, nam Canh Ngo
+0.702	0.882	0.076	Kiethe therg
+0.146	0.867	0.049	Am Sa
+0.331	0.868	0.045	（850）
+0.148	0.854	0.076	Phuvng Cls
+0.333	0.853	0.101	Moc lam ay
+0.146	0.842	0.064	Nidn Cen
+0.144	0.829	0.053	Chuh Tu
+0.230	0.831	0.064	Bdnh Fho
+0.333	0.838	0.162	Menh chd: Pha Outn
+0.230	0.817	0.078	Npydi pus
+0.333	0.822	0.154	Thln chd: Hoa Tinh
+0.232	0.807	0.074	Dieu Khdch
+0.706	0.794	0.035	11.1
+0.146	0.779	0.047	Duong
+0.704	0.781	0.029	The
+0.146	0.759	0.078	TAI BACH
+0.263	0.762	0.060	K MAO
+0.146	0.747	0.047	Ta Phrp
+0.146	0.735	0.068	An Qusns
+0.706	0.737	0.060	Van Kaes
+0.146	0.722	0.064	Tarw Thss
+0.704	0.722	0.055	IAag Te
+0.146	0.709	0.068	Then Dos
+0.148	0.698	0.053	Ham Tn
+0.146	0.685	0.060	TidnHi
+0.232	0.685	0.053	Hi Thn
+0.230	0.672	0.055	Hbm in
+0.230	0.661	0.072	Thiee Ds
+0.144	0.635	0.045	$-42
+0.706	0.635	0.039	3141
+0.146	0.624	0.072	Bd veng
+0.144	0.602	0.078	TAT ACH
+0.263	0.601	0.060	M DAM
+0.335	0.602	0.080	PHV MAU
+0.456	0.602	0.062	K. s
+0.522	0.602	0.088	GIAO HOU
+0.661	0.603	0.039	Mn
+0.807	0.603	0.033	••
+0.146	0.588	0.101	Ps Qele hde
+0.335	0.589	0.078	Taida Kaon
+0.524	0.589	0.076	Tewae
+0.706	0.590	0.086	Tbte Ce le
+0.146	0.575	0.062	Thite30
+0.335	0.576	0.072	Thee Teo
+0.146	0.563	0.088	Thdn Mgwytt
+0.335	0.563	0.066	ThetleTM
+0.146	0.550	0.064	Pa LAle
+0.335	0.550	0.055	Dal Hes
+0.522	0.550	0.057	De Ple
+0.706	0.551	0.060	Thulswa
+0.146	0.539	0.068	Thita TAa
+0.429	0.538	0.060	The Taw
+0.228	0.525	0.062	Pl Lts
+0.431	0.511	0.066	Long 4ks
+0.144	0.475	0.047	73-$2
+0.335	0.475	0.043	$1-72
+0.522	0.473	0.043	31-02
+0.522	0.461	0.066	Mle Des
+0.482	0.435	0.076	H. 292
+0.218	0.391	0.626	Co ote gla hodi nghl Tan Cai Lim gltn ditp cho npe Ke
+0.143	0.364	0.701	Hau khd chet con co truyfn thuyi "Dong nong w phkr, tea
+0.138	0.315	0.704	•Thoyte tbopte be, Thn Co mofe l ifaee Pal, Son bere we we be Vw ase
+0.148	0.220	0.232	An Teatw cles ad cAr

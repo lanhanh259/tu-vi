@@ -1,0 +1,33 @@
+0.310	0.919	0.385	dinih nghia duong nhien khic nhau. Vi Vi Khic chi ve tien tai mal
+0.305	0.899	0.390	'nhip cung tai bach, la o ding chi; nhumg Vi Khic con chi vE cd
+0.308	0.875	0.285	doc, neu o cung phu the duong nhien la khing tot.
+0.349	0.833	0.349	- Ham nghia cia tinh difu co ben quan den cung vi ma n6 roi
+0.308	0.811	0.028	wao：
+0.349	0.788	0.349	Nhu Tir Vi va That Sat ding cung o cung Ti hofc Hol, o cung
+0.308	0.768	0.156	Ti se manh hon o cung Hoi.
+0.346	0.744	0.351	Nhur Thien Co va Cu Min ding cung o Mio holc Diu, o
+0.308	0.724	0.203	cung Mlo se manh hon d cung Dlu
+0.341	0.700	0.356	Nhu Thdi Duong o ckc cung Ti Hot, Tuat. thi do sing se yeu
+0.308	0.678	0.018	4L.
+0.349	0.633	0.346	Cung chuc va cung vi khong chu anh huong den tinh cua sao）
+0.305	0.614	0.297	ma con anh hubng diin cakch cuc va ch u6 hop tinh he.
+0.349	0.571	0.308	（8） Tinh trang "mnitu vuyng him nhuoe" cia tinh difu：
+0.349	0.551	0.349	Chia yfu dE phin bitt cie sao manh hay yftu, vi co lien quan
+0.308	0.527	0.387	din 12 cung vi Ii Ie cis ching tuong thong nhau, co the lay lam
+0.308	0.505	0.387	dung, nhur Iic mitiu vuong thi Iuc cia so khh manh, d0 sing sel
+0.308	0.483	0.387	vong cht cing them cat, hung thi bot hung, Ngwoc Igl, lic him
+0.308	0.461	0.387	nhuge thi luc cia sao se yfu, d6 slng se mo, cht thi khong thay cit
+0.305	0.439	0.138	ma hung thi cing hung
+0.349	0.397	0.310	（9） Ham nghia cia sao c6 lien quan din tin goi cia sao：
+0.349	0.377	0.349	C6 the tir ten sao mi len tuong ra tinh va tinh cia no. Nhur
+0.305	0.354	0.392	tinh cia Thien Co co lien quan dih chir "co l, tugng trug cho co
+0.305	0.332	0.392	Eri, co bitin, co ding, co muru, tiy co img bitih, co min （nhay ben）， co
+0.305	0.310	0.390	Iinh （linh hoet）， diu co, co hoi, co tim, thin co difu todn, co khni, co
+0.305	0.288	0.390	gidi, co xa （xe may）. phi co, nihur Cu Min la dai bifu cho cai cira lon，
+0.305	0.268	0.392	chni ve "mifng". cho nen ua bitn buin ma din den nhieu thi phi：
+0.305	0.247	0.326	"mieng" chi ve an uong, vivay Cr Mon con lh vit pham.
+0.346	0.200	0.349	（10） Ham nghia cia tinh dieu co lien quan din tie hda ［nim
+0.305	0.182	0.390	sinh｝： Nhu tinh cia Cur Min H6a LAc khic voi tinh aia Cy Mon H6a
+0.308	0.160	0.387	Quyin Sao cang c6 nhitu hinh hba thi him nghia cang phirc tap.
+0.305	0.116	0.077	THIEN CO LEAN
+0.669	0.109	0.021	319

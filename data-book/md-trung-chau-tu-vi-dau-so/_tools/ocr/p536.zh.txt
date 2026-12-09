@@ -1,0 +1,33 @@
+0.207	0.935	0.164	-Nguyen vin：
+0.214	0.917	0.298	康贞入庙会将軍，仲由成猛.
+0.213	0.896	0.580	Liem Trinh nhap miti hpi trong quan, Trong Do uy manlh
+0.209	0.868	0.148	- Dich nghia：
+0.214	0.850	0.628	Lvem Trih nhap mieu Bap tuong quain, uy minh nhu Trengb
+0.211	0.821	0.121	- Chi giai：
+0.216	0.800	0.630	Day la chi trvong hep Liem Trinh dec toa d cung Thin Tmoe
+0.135	0.778	0.713	Do la mot trong 12 hoc tro gioi cia Khong Ti, la nguoi rilt oai phorg
+0.135	0.751	0.314	ding manh. （Xem hinh 183）
+0.211	0.703	0.166	• Nguyen van：
+0.218	0.684	0.187	康贞四熊遭刑發.
+0.215	0.660	0.321	Liem Trinh ti sat tao hinh luc.
+0.214	0.634	0.150	- Dich nghia：
+0.218	0.613	0.593	Liem Trinh gAp tir sat tinh, chi vE hinh phat, cheit chox.
+0.214	0.587	0.123	- Chi giai：
+0.216	0.565	0.556	Phai Hoa Ki, hoac g4p Vi Khic Hoa Ki mdi ding.
+0.214	0.515	0.170	- Nguyen van：
+0.220	0.493	0.216	廉贞白虎，刑杖难选
+0.218	0.468	0.446	Liem Trinh Bach H6, hinh tricgng nan dio.
+0.216	0.445	0.150	-Dich nghia：
+0.218	0.421	0.478	Liem Trinh, Bach H6, kh6 thoat hinh phat.
+0.216	0.398	0.123	-Chi giai：
+0.220	0.376	0.634	Nguyen cyc co Liem Trinh va Bach H6 dong cung, lnu ws
+0.133	0.348	0.499	Lai co Bach Ho den, ma con gap luru sat tinh.
+0.213	0.303	0.171	-Nguyen van：
+0.220	0.278	0.302	康贞破杀会迁移，死于外道.
+0.218	0.253	0.503	Liem Trinh Phd Sat hpi thiln di, tie ou ngogi deo.
+0.216	0.232	0.150	-Dich nghia：
+0.220	0.212	0.637	Liem Trinh, Pha Quan, That Sat tu hoi b cung thitn di dd
+0.138	0.185	0.224	chet o ngoai duromg.
+0.215	0.160	0.120	- Chu giai：
+0.212	0.140	0.647	Cung thin di Bip Liem Trinh, Phs Quan, Thit Skk nse
+0.138	0.116	0.205	gap cac sao sat, ki.

@@ -1,0 +1,32 @@
+0.308	0.919	0.213	2.3. CUNG PHU THE BIET LUAN
+0.351	0.875	0.246	2.3.1. Him nghia co ban cia cung phu the
+0.349	0.832	0.346	Tir t6 hop tinh difu o cung phu the, co the luin dodn ra cac
+0.308	0.811	0.387	tinh hudng nhu tinh trang hin nhin, ket hin sim, ket hon muin，
+0.308	0.791	0.387	khong ket hon, li hon; mi con co thE bift dupe mbi quan hef xir su
+0.308	0.769	0.387	sita vg chong. Cung phu the chuing quln vE tinh duyin voi ngubi
+0.308	0.704	0.387	chl, duc tinh, tinh t （thm trang）， tinh tha （chm xic thd vi）. quan
+0.308	0.684	0.387	niem, xu hudng, hing thd, goi chung "tinh ch". Con "tinh" cia
+0.308	0.662	0.390	cung phu the Ih tinh holi, tinh cim, tinh yfa, tinh duyin, tinh phin：
+0.308	0.638	0.138	soi chung "tinh duytn，
+0.349	0.616	0.349	Tinh hodi, tinh camn, tinh yeu, rinh duyin, tinh phan cia cung
+0.308	0.596	0.049	phu the：
+0.349	0.574	0.346	• "Tinh holi" Ih y thim holi tubng vE ngubi minh ai m6, l
+0.308	0.554	0.208	bdrdiu nghi dihn chuytn yiu duong.
+0.349	0.530	0.346	• "Tinh chm' Ih sur thde min lien thing xdy ra trong long, tinh
+0.305	0.510	0.369	cia hai ngubi da co sr gino cim, doi tuong di bie dfu chlp nhjn.
+0.349	0.487	0.346	• "Tinh yiu"， nguoi ta thuing ndl "yeu lh ham mudin”，la
+0.305	0.465	0.392	Iuc tinh cam trao ra di thanh tip quin; sy quytn luytn tinh cam va
+0.305	0.443	0.272	duc vong chitin haru tran diy trong thin tim ta
+0.349	0.421	0.346	•Tinh duyin" la lc nhin duyin di chin mui, ban den vifc
+0.305	0.401	0.392	cuGi gi. quyin Ioi va nghia v trong vife thuc hitn chirc trach cia
+0.305	0.380	0.233	tinh yeu la "ring bufe va che cho nhau".
+0.349	0.357	0.346	• "Tinh phjn' Ih lic danh phjn da dinih, hai ch the tep nhin
+0.305	0.335	0.277	quy Phom xi hoi, dao dirc, phip lust. nhin luin
+0.351	0.293	0.344	Cho nen luin ve cung phu the la thio luin ve tinh yeu cia
+0.308	0.271	0.387	menh tao trong the gibi cia hai ngwbi. Con lujn vE cung phic dic Ba
+0.305	0.247	0.390	thio Iuin vE thien hudng tinh tw （tim trang）， xu huing duc tinh，
+0.305	0.227	0.203	himng thi va se thich cia minh tao.
+0.351	0.205	0.346	Cung phu the chuing quan chung moi tinh duyin v6i ngubi
+0.305	0.184	0.390	khac gibi. bao gim ngubi va sur tinh: luin vf ngubi, dsi v6i ngudd
+0.305	0.135	0.023	144
+0.497	0.136	0.197	TRLNG CHAt TO VI DAt SO -TO HOA PHAI

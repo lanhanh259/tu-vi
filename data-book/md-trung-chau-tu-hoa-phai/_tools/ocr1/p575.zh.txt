@@ -1,0 +1,36 @@
+0.212	0.917	0.584	Kham Thien mon goi la "tit hoa tuong".goi tae "u hoa"，chia ra Hoa
+0.208	0.897	0.587	Lic va Hoa Kila am va duong doi lap nhau; con H6a Quyin va Hoa
+0.212	0.872	0.353	Khoa la am va duong tic dong iin nhau.
+0.268	0.850	0.506	Cuong Iinh quan trong trong vifc nghien ctnu ti hoa turong：
+0.271	0.828	0.520	（1） "Tuong” chin ra ba Iinh vuc la nguori, sur vifs, va vit de
+0.212	0.805	0.086	2a 40a1
+0.264	0.783	0.528	（2） "Tuong" dua viao cung di thanh Iap, cung vi tuomg hop
+0.208	0.762	0.428	nhat; can phai biet tuong tir dfu den de luan giai.
+0.260	0.738	0.532	（3） Nguyen the lusn dodin ti hoa ［nam sinhj nhur dfeu （2）.
+0.208	0.717	0.584	nhung chin phai phoi hop voi tinh va tinh cia sno, do tuong cia tir
+0.208	0.695	0.476	hoa Inam sinh］ la thuoc"the"， tinh chit cia no bat bien.
+0.264	0.672	0.532	（4） Lsy kit chu t6 hop de phan tich thuyEt "Tam tuong nhat
+0.208	0.652	0.587	vat" （mot vat mai ba tuong）. "Tir turong nhat nguyen Juan"， de biet
+0.208	0.628	0.584	cach cuc cia nd, vi di luin dodn nguyin nhan, chc nhin t6 tac dong.
+0.208	0.605	0.108	v.i kel qud.
+0.271	0.562	0.353	7.1.2. Tugng co ban cia tir hoa phi timh
+0.268	0.517	0.115	（1） Hoa Loc
+0.268	0.493	0.528	L.a mo dau cho moi duyin khoi cua va try van hiu.Gl6ng
+0.216	0.470	0.572	ihur sinh menh o trong chubi duyen khoi vo tin, no tuong trumg cho
+0.216	0.452	0.572	w bht diu cai mol, vi du nhur nguol co nhan thire moi, tri thire moi，
+0.212	0.427	0.584	su nghiep mGi, nhug sinh menh trong dong chay cia thoi gian, vgn
+0.216	0.405	0.576	su van vat khong ngimg doi moi, cho nen duyen khbi cia Hba Loc
+0.216	0.382	0.576	giong nhur trifn vong mdi, de trong cay holc cho doi, tuong duong
+0.212	0.358	0.584	voi hat gidng cia hi vong, bit lusn d6 la ngubi, lh vifc, hay la vit. Do
+0.216	0.337	0.576	16 lusn Hon Lac o nguci, la khoi diim cia chia "duyen"， Loc toa
+0.212	0.315	0.375	cung nio thi cung d6 chinh la noi duyin tu.
+0.264	0.293	0.108	Vidu nhu：
+0.271	0.272	0.517	（1） Hoa Loc Inam sinh］ o cung thien di, noi c6 duyen tu tai los
+0.212	0.250	0.580	Ia cung thien di. tic la "mang phst dat o dst khach"， tham chifu phai
+0.208	0.227	0.587	hep voi tinh va tinh cia sao de biet tai loe thugc logi nio. Ndi cach
+0.219	0.205	0.565	hac, Hba Lic chitu cung menh, la y tugng: tu lap, tu tim ma duo
+0.219	0.185	0.257	hieu phic, hoic phic troi ban
+0.268	0.158	0.524	（2） Tham Lang Hba Loc Inam sinil o cung mfnh, noi co
+0.212	0.138	0.580	duyin tu la cung menh, luan ve ngubi la nho co duyin voi ngubi
+0.212	0.088	0.033	576
+0.494	0.095	0.301	TRUNG CHAU TE VIDAU SO -TO HOA PHAI

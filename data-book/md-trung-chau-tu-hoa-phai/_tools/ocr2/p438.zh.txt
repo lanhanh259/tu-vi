@@ -1,0 +1,14 @@
+0.664	0.916	0.023	TUAN
+0.667	0.783	0.023	TUAT
+0.582	0.715	0.056	H OUANLO
+0.485	0.645	0.031	H.35
+0.346	0.604	0.346	Con trubng hop Tham Lang o cung tai bech, vi o cung vi doi
+0.308	0.582	0.385	dii, nen khic voi thi phip oimg rin cia ngvii Tham Lang thu
+0.305	0.561	0.387	menh, menh tao ding thd phap khko dua diy, mfm deo dE dat dugs
+0.308	0.539	0.056	muc dich，
+0.354	0.515	0.331	on Tham Lang o cung phic dic, nguoi niy co cing phl
+0.315	0.497	0.369	im duong rat tot vE nghe thust hole nhin vin, cir chi ung. dun
+0.308	0.473	0.049	vin nha.
+0.349	0.449	0.344	Chi c6 mft soo Tham Lang ovi tri khkc nhau md ds co nhifu
+0.308	0.429	0.385	bitin hoa nhur vay. netu themn vio su bitn hda cia t hda, phoi hop voil
+0.308	0.407	0.374	tinh cia cic sao khhc, thi se thinh nhimg 15 hop thien bitih van hba.

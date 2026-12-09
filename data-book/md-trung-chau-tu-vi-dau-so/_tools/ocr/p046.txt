@@ -1,0 +1,20 @@
+0.544	0.844	0.049	Te 1172
+0.487	0.647	0.055	H.3
+0.419	0.623	0.216	Cung vị trên bàn tay
+0.205	0.577	0.485	1.8.1. Khẩu quyết an cung mệnh và cung thân
+0.207	0.552	0.138	Nguyên văn:
+0.209	0.445	0.366	Đấu bính kiến Dân khởi chính nguyệt,
+0.209	0.422	0.340	Số chí sinh nguyệt thuận lưu hành;
+0.209	0.402	0.271	Ti thời khởi số sinh thời chi,
+0.209	0.378	0.339	Nghịch hồi an mệnh thuận an thân.
+0.211	0.354	0.123	Dịch nghĩa:
+0.209	0.335	0.403	Cán Đầu ở kiến Dần khởi tháng giêng,
+0.211	0.309	0.283	Đếm thuận đến tháng sinh;
+0.211	0.287	0.439	Khởi giờ Tí rồi đếm đến giờ sinh thì dừng,
+0.211	0.265	0.423	Đi nghịch thì an mệnh, đi thuận an thân.
+0.214	0.219	0.641	Tức là khởi tháng giêng từ cung Dân, đếm thuận đến tháng sinh
+0.137	0.197	0.717	thi dừng, rối bắt đầu khởi giờ Ti từ cung này, đêm nghịch đến giờ sinh thì
+0.140	0.175	0.717	dùng cung vị này là cung mệnh; khởi giờ Tí từ tháng sinh đếm thuận đến
+0.140	0.152	0.542	giờ sinh thì dừng, cung vị này là cung thân. (Xem hình 4)
+0.133	0.097	0.037	50
+0.476	0.102	0.382	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

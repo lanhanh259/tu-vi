@@ -1,0 +1,37 @@
+0.207	0.938	0.132	（4） Vi Khuc
+0.205	0.894	0.262	•“Vi Khtic, Thien Phi"
+0.207	0.871	0.647	"Vi Khuic, Thien Phi" dong do o hai cung Ti hoac Ngo. con
+0.136	0.847	0.719	cung d cung vuong. Vi Khuc tinh curong, Thien Phu tinh nhu; tuy
+0.136	0.826	0.719	cung la sao chu ve tien bac, nhung Vi Khtic thien ve sing lap su
+0.133	0.803	0.721	nghiep, kiem tien: con Thien Phu thi ve thu thanh va gitr tien; do do
+0.135	0.781	0.719	khi hai sao nay gip nhau, kho tranh xay ra mau thuan, co dieu mic
+0.133	0.760	0.721	do mau thuan xung dot cua ching khong manh bang "Tir Vi, Thien
+0.133	0.735	0.160	Phi gap nhau.
+0.207	0.714	0.647	Cip phai tinh he co ket cau dang nay dcung menh, trudc tien
+0.133	0.691	0.721	phai xem xet cung phic dirc. Cung phic dic co Tham Lang doc toa，
+0.133	0.670	0.723	neu gap Hoa Tinh va Linh Tinh, thi tinh tinh nong nay, hap tap: da
+0.133	0.647	0.723	danh mat wru didm khiem ton, don hau cia Thien Phi & cung menh，
+0.133	0.624	0.721	nhumg lai tang manh tinh curong truc cua Vi Khic. Neu gap cac sao
+0.133	0.602	0.721	Kinh Duong, Da La, Dia Khong. Dia Kiep, Dai Hao, la nguoi thich
+0.131	0.579	0.723	tranh gianh, hay noi gifn, con de nhiem cac sd thich khong lanh
+0.133	0.556	0.721	manh; cing mat di dac tinh so truong cua Thien Phu a cung menh la
+0.131	0.533	0.723	git tien, quan li tai chinh. Gap Dia Khong. Dia Kiep thi chi ve song
+0.131	0.511	0.725	co lap: gap Thien Dieu, la nguoi thi doan, nhieu am muru; gip cat
+0.131	0.488	0.721	tinh hoi hop, nhat la cac sao Ta Phu, Hiru Bat, Van Xuong, Van
+0.131	0.465	0.723	Khic, Thien Phic, Thien Quy, moi chi ve on hoa, khiem cung, va co
+0.131	0.443	0.298	the cong ma cung co the thd.
+0.203	0.422	0.651	Sau do cain xem xet cung phu mau, neu sat tinh cing deh thi
+0.131	0.399	0.725	lic be kho dugc cha me che chd, vifc nubi duong day d6 cd tha
+0.131	0.376	0.721	khong tat; do tinh chat cac sao cia cung menh xung dot, co the bien
+0.131	0.353	0.721	thanh nguoi co phan img sai lam, hanh dong khong mang lai hieu
+0.131	0.332	0.218	qua tot cho ban than：
+0.205	0.308	0.647	Vi Khic va Thien Phi nen gip Hoa Loc, chi ve nguon tieh
+0.131	0.286	0.721	tai dbi dao; nhumg lai khong wa co Loc Tin ding cung, tuy giau co
+0.133	0.264	0.721	nhung cing chi ve bin xin, keo kiet, tham lam, tinh cach e rang hoi
+0.133	0.241	0.721	ich ki. Vu Khic Hoa QuyEn, strc manh cia Vi Khiic se tang Ien；
+0.133	0.219	0.721	nhung sic manh cua Thien Phi se giam bot, do d6 loi ve khai sang.
+0.133	0.196	0.721	kiem tien. Vi Khic Hoa Khoa, tuy chi vE su nghiep thuan Igi toai y，
+0.133	0.174	0.719	nhumg khong nen qua tham vong, chi can gip mot hai sat tinh, deu
+0.133	0.152	0.719	de chudc that bai. Nhumg Thien Phi Hoa Khoa thi chi vE co uy tin
+0.136	0.105	0.033	188
+0.466	0.108	0.388	TRUNG CHAUTU VI DAU SO-TAM HOP PHAI

@@ -1,0 +1,37 @@
+0.275	0.918	0.509	Cung phúc đức còn là cung vị "nhân quả": Trên thửa hưởng
+0.212	0.897	0.576	tổ nghiệp, tổ đức thừa thiếu thế nảo, cũng chủ về mộ tổ; chủ về nhân
+0.216	0.875	0.572	quả đời trước của bản thân; dưới để lại phúc ấm cho con cháu; cho
+0.216	0.853	0.572	nên còn gọi là cung vị "tạo hóa": là tích đức, tích phúc, hành thiện, có
+0.216	0.832	0.264	thể cải sửa và tái tạo mệnh vận.
+0.271	0.810	0.517	Tử hóa [năm sinh] thuộc thùy tượng tiên thiên, Hóa Kị [năm
+0.216	0.787	0.572	sinh] toa ở cung nào, tức là "mắc nợ" cung đó. Mệnh tạo có Hóa Kị
+0.212	0.763	0.576	[năm sinh] tọa cung phúc đức, là ý tượng: người này khá thiệt thà.
+0.212	0.742	0.576	ngại va chạm, sợ chuốc thị phi, sợ phạm sai lầm, phần nhiều là người
+0.216	0.720	0.572	tăm thường, hay lo lắng. tự tim phiên não, dễ có lối suy nghĩ không
+0.216	0.697	0.572	thoáng, hay đầm đầu vào những vấn để không giải quyết được, có
+0.216	0.675	0.572	khuynh hướng mắc chứng ưu uất; hôn nhân không mấy tốt đẹp, vật
+0.216	0.653	0.572	dục mạnh, hay tính toán, so bì, tự tư nhưng không hại người; không
+0.212	0.630	0.576	có phúc ấm của tố tiên, cần phải bố thi tạo phước nhiêu để tiêu trử
+0.216	0.607	0.331	nghiệp chường, cũng thuộc cách vất và.
+0.275	0.585	0.517	Kế đến, cung phúc đức có Cự Môn, Thiên Hình; Cự Môn
+0.216	0.565	0.572	thuộc Quý thủy, thuộc âm, là sao thuộc Bắc Đấu, là thăn cai quản
+0.216	0.542	0.576	miệng lưỡi, hóa khí làm "ám", chủ về thị phí, còn gọi là "Cách Giác|
+0.216	0.518	0.572	sát", chủ về đố kị và đa nghi. Cự Môn cũng chủ về ngàm lo láng. là
+0.216	0.495	0.572	tượng trưng của tranh cãi thị phí, có tính hay nói lâm nhảm. Ngoài
+0.216	0.475	0.572	ra, Cự Môn Hóa Kị chủ về điều tiếng. lại gặp Thiên Hình chủ về dễ
+0.216	0.453	0.193	xảy ra tai ách lao ngục.
+0.271	0.428	0.517	Cung phúc đức có Cự Môn Hóa Kị xung cung tải bạch, chủ
+0.216	0.408	0.572	về tài vận hậu thiên không tốt. Cung phúc đức cũng là cung vị điên
+0.216	0.385	0.572	trạch của cung huynh đệ lệp cực, là "kho tiên" (tài khố) của anh em
+0.216	0.363	0.572	mệnh tạo, nên tinh hình gia vận cũng không tốt; nhập cung vị điên
+0.216	0.343	0.401	trạch còn chủ về anh cả trong nhà không yên ổn.
+0.275	0.320	0.513	Cung phúc đức vốn có Hóa Kị tiên thiên, Hóa Kị hậu thiên lại
+0.216	0.298	0.572	nhập cung tài bạch, gặp Hóa Quyền (năm sinh], Hóa Kị này cùng với
+0.216	0.277	0.572	Hóa Kị [nặm sinh) gộp thành một khí mà phi xuất, sau khi nhập
+0.216	0.255	0.572	cung tài bạch thì thành cục diện "Quyền Kị giao chiến", chủ về phảm
+0.216	0.233	0.572	chuyện gì cũng phải hao tốn sức lực, làm nhiều mà hưởng ít, nhiều
+0.216	0.208	0.572	sóng gió, vất vả mà thu hoạch chăng được bao nhiêu. Vì vậy ý tượng
+0.216	0.189	0.569	là phúc bạc (nên hành thiện tích âm đức nhiều), cơ thể hư nhược.
+0.216	0.167	0.572	không giữ tiên được, xem nặng tiên bạc, tốn phúc, không giữ được
+0.216	0.145	0.569	phúc ấm của tổ tiên, ưa hưởng thụ kiểu "thấu chi" (ăn trước trả sau).
+0.491	0.102	0.297	TRUNG CHÂU TỬ VỊ ĐẦU SỐ - TỪ HÓA PHẢI

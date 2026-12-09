@@ -1,0 +1,27 @@
+0.608	0.891	0.031	nie ser
+0.318	0.825	0.041	TonLiag
+0.321	0.773	0.033	nuke
+0.356	0.620	0.349	Ngoai ra, That Sdt va Thom Lang at phii 6 cung tam phuong
+0.315	0.601	0.387	cia no de ciiu tao thinh cbch cus "Sit Phi Tham'， khong chi bifu
+0.315	0.577	0.387	hien khi cuong minh sic ben, mi sao nbo cing co dic tinh song
+0.315	0.554	0.387	iring cia sao cuong （cimg） va sao ding. do do tien thien ds trinh
+0.315	0.534	0.385	hitn tinh trang khong yin 6n o hin thuc. de xung dong, ua sira d5i
+0.315	0.512	0.387	khai sing va nhifu bitn ding ma it ytn tinih, tich ouc tiehn thi. Can.cu
+0.310	0.490	0.392	qusi vi cia hfu thien bat quki de quan sft Phs Quin o cung Tithufe
+0.328	0.468	0.362	ie Khim, lh thiy （nude）： Tham Lang o cung Thin thufe gue Ton
+0.328	0.449	0.362	ong （gio）： Thit Sit thi o cung Thin thube oue Khen, ta dia （asil）.
+0.313	0.426	0.390	viy ba soo nay co lien quan din im duorg trach trong phong thiy
+0.315	0.402	0.036	4iaH
+0.354	0.382	0.349	KE den, Bic Diu That tinh （tikc Tham Lang, Cur Mon, LAx Ton，
+0.315	0.360	0.387	Vin Khic, Liem Trinh, VO Khiic, Phi Quin） duoc bai b6 nhur sau
+0.315	0.337	0.082	（xem hinh 38）.
+0.354	0.316	0.349	Nhin hinh trin c6 the biet, Phi Quin o cung Ngo. ciing la vil
+0.315	0.295	0.387	tri cin que Li, nap s5 la -9'. cho nin Chu Dich - Thutt Quti trgypa
+0.315	0.274	0.387	noi "Li la hoa, la mit trot, lh gihp try l binh giho'， -gm la s chi
+0.315	0.251	0.387	duomng, la tuong trumg cia quyin luc. cho nin Phh Quin cing ih sao
+0.315	0.229	0.387	quyen Iuc. Vici tinh cia Li hos, duong nhitn phai co tinh tich auc wa
+0.315	0.207	0.387	xung dong cia hba: Nic dhe vico the khai sing thinh cing: Nic that
+0.315	0.187	0.387	vi tha vitinh xung ding pha hoai ma dan den tinh trang vifc gicing
+0.315	0.162	0.077	khong thanh.
+0.315	0.109	0.077	THIEN CO LIAN
+0.677	0.108	0.021	471

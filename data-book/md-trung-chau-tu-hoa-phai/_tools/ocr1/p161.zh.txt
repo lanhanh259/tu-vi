@@ -1,0 +1,37 @@
+0.271	0.918	0.513	（3） Tiep theo tren, menh tao co van the di xa rat manh，
+0.216	0.897	0.572	thuong dugc sai phhi di xa. Ngoai ra, cung thifn di con la cung vi
+0.216	0.873	0.572	xuat ngoai, ding de danh gia tinh hinh titng tm cua menh tao va
+0.216	0.853	0.572	thai do cia ngubi khac & ben ngoai; truong hop nay chi ve & dat la.
+0.216	0.830	0.576	duoi ap Iue cia hoan canh luon thay doi, menh tao co cam giac ganh
+0.216	0.807	0.572	ning hon nguoi binh thuong, ma ning Iuc phan doan cung rat nhay
+0.216	0.785	0.033	ben
+0.271	0.763	0.520	（9） NEu Hoa Quyen ［nam sinh］ va Hoa Ki ［nam sinh］ cing o
+0.216	0.742	0.580	cung thiin di, hoic lic H6a Ki ［dai vin］ nhap cung thien di, se khien
+0.216	0.718	0.576	Hoa Quyin va Hon Ki thanh tinh trang “giao chifn”， khi ra ben
+0.216	0.698	0.576	ngoai phai phong tai nan giao thong, xay ra bat trdc. Lic nay phai
+0.216	0.677	0.576	xem xet tinh hinh cat hung cung phu the （cung vi khi s6 cia cung
+0.216	0.653	0.149	thien di） de dinh.
+0.271	0.630	0.517	（10） Cung thien di dbng theri con Ia cung vi tai bach （cung vi
+0.216	0.608	0.572	bitu hien） cua ngubi phbi nghu, truong hop Hoa Quyin cung thien
+0.216	0.585	0.576	di, lia chi ve ngvoi phoi ngiu co tht monh trong mol trubng lam
+0.216	0.563	0.572	vifc: cing vi Hoa Quyin nen menh tgo oe kitm tfen khd vit vi，
+0.216	0.542	0.576	nhung caing c6 the thdic bich lam cho menh tao c6 lf tuing, co
+0.216	0.517	0.119	nguyen vong
+0.268	0.497	0.520	（1l） Cang cing mot dang, H6a Quyitn & cung vi bieu hifn
+0.216	0.475	0.572	cia ngubi phoi nglu, la chd vit trong cuoc sling chung cia hai ngudi.
+0.219	0.452	0.565	ngubi phoi ngitu se th phia cha dgo, cd tinh cang manh me hon; duot
+0.219	0.432	0.565	sp lic （hioge yeu chu） cia ngubi phdi nglu （c6 bieu hien xuat shc）， si
+0.216	0.408	0.483	khtthn cho menh tqo khong con cich nho khdc, phai n& luc.
+0.271	0.385	0.513	（12） Curg thien di con la cung vi khi s5 cia cung phic dirc，
+0.219	0.365	0.565	muong hiop Hoa Quyin o cung thien di, caing chi ve sd thich, thi
+0.212	0.342	0.576	hitu cua menth tqo khong keo dai va hay thay d5i. Ngohi ra, quan
+0.216	0.320	0.572	niem cia mfnh tao ve nghi ngoi, giai tri cang khic voi nguoi ta: qua
+0.219	0.298	0.565	trinh hhubng thu, nghi ngoi cla menh tao thuring khing dugc nhe
+0.216	0.278	0.543	nhang, thirong 1a boi duong kien thirc, hay hoe tap m6t nghit moi.
+0.271	0.232	0.520	Niu chi cin cir menh ban cia thoi gian sinh ra thi ban co the
+0.212	0.212	0.580	nhin ra dau mdi thurong hang bat bitn, d6 chi la bo phan lich trinh
+0.216	0.188	0.576	cia con diring tam'thirc. Vi dy nhu cing mjt menh ban, cung phu
+0.216	0.165	0.572	the cia dai van phi H6a Ki nhap cung thien di cia thien ban va xung
+0.216	0.143	0.572	cung menh cia thien bin, ma t6 hop sao d cung phu the va cung
+0.216	0.095	0.030	162
+0.491	0.098	0.297	TRLNG CHAU TUNI DAUSO-TU HOA PHAI

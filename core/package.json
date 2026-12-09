@@ -1,0 +1,15 @@
+{
+  "name": "tu-vi-core",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "quan-he": "node scripts/quan-he.ts",
+    "chi-muc": "node scripts/chi-muc.ts",
+    "test": "node --test scripts/quan-he.test.ts",
+    "doi-chieu": "node scripts/doi-chieu.ts",
+    "goi-luan": "node scripts/goi-luan.ts"
+  },
+  "dependencies": {
+    "yaml": "2.9.1"
+  }
+}

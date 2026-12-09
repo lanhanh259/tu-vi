@@ -1,0 +1,37 @@
+0.212	0.918	0.576	tinh ee phai dua vio tir hoa, nhat la nim ving he thong cung c6 Hoa
+0.212	0.893	0.576	Loc va Hoa Ki toa thi, ching co the cung cap cho ching ta nhieu
+0.212	0.872	0.572	thong tin. Lic Hoa Ki va Hoa Quyin ding cung, se tao thanh hien
+0.212	0.852	0.572	tuong mau thuSn: vi Hoa Ki thiy va Hba Quyitn hoa si giao chitn，
+0.212	0.828	0.576	muon bitt tinh hinh thing bai, phai xem sao hoa nio I6m, sao hba
+0.212	0.808	0.576	nao nho ma dinh. Tinh trang "ap suat khi quyen cao" va "ap suait khi
+0.212	0.785	0.576	quytin thap" cing ton tai mot noi, ldic nao do se tao thanh cuong
+0.219	0.765	0.561	shong, co the noi la kho dur doan. "shc ben"， "chi quan"， "khong
+0.219	0.742	0.561	：hiu thuar la kit luan lic Hoa Quyin dong cung voi H6a Ki. vi viy
+0.212	0.722	0.576	ngubi co cach cuc nay se khitn cho-nguoi ta cim thily ho xir su
+0.212	0.698	0.093	khong tot.
+0.271	0.677	0.513	Hoa Ki d cung menh, cung tai bach, cung tat ach, cung quar
+0.216	0.657	0.572	loc, cung ditn trach, hay cung phic dic, la thude "ngi cung”. la 6
+0.216	0.633	0.569	noi co tinh trang "thu vio"； con Jic & "tha cung"， nd se quay lai "nga
+0.219	0.612	0.565	zung". nhat dinh se xung kich "ngi cung"： lic nay Hoa Lie thanl
+0.216	0.588	0.346	ching dugc gi, con xii Hoa Ki ghy ra hoa.
+0.271	0.567	0.517	Nguoi ta rat se thay Hoa Ki, vi cho rang no la ket thdic "hai
+0.212	0.545	0.576	kich" hoic sing too ra "bi kjch”， Nhung xin dimg quen, menh ban
+0.212	0.523	0.576	nho cang phai c Hoa Ki. Niu Hoa Ki bay vho cung khong thich
+0.212	0.502	0.576	ding, thi ding Ia se khong nhury: nhung neu no bay vio cung thich
+0.212	0.478	0.576	dang, thi vin la kat cuc co hfu. Phin nhiteu ldc Hoa Ki rol vao "nga
+0.212	0.457	0.576	cung" thi khong phai la chuyin xfu, con rol vdo "tha cung" thi
+0.212	0.437	0.223	khong phai lh chuyen tot.
+0.268	0.412	0.524	Nhu da biet, cung menh, cung tai bach, cung tat ach, cung
+0.219	0.390	0.561	guan loc, cung dien trach, cung phic dirc lh che "ngi cung"； ma "ng.
+0.219	0.370	0.565	：ung" la chc cung c lien quan mat thiet vbi menh too. Netu ndi Hon
+0.216	0.347	0.576	Ki d cung thien di la khong t5i, vi anh hucmg via luc pha howi cua
+0.216	0.323	0.569	Hoa Ki se bin truc titp sang doil cung. nhung cung no nhip vao la
+0.216	0.305	0.238	"ngi cung". la khi"thu vao"，
+0.271	0.282	0.517	Gia thiet Hba Loc d cung dien trach, con Hoa Kid cung
+0.212	0.260	0.576	menh, neu Jusn doan theo kifu don giin Ia chi vi ngudi co titn, co
+0.212	0.237	0.580	bit dong sin, giau c6; nhung trong cufe stng lai la nguoi kha lao
+0.212	0.213	0.580	tam va lao iyc, nguyen nhin chi yeu la vi de co tien cia, bat dong
+0.212	0.192	0.576	sain, de lam cho ngubi nha vui ve, hoa hop, song sung tic. Trong vi
+0.212	0.170	0.576	du nay, Hba Ki bay vao cung minh （ngai cung）， la chi ve nhimg gi
+0.216	0.148	0.572	cho ra va na luc deu la do minh tao chiu durng. H6a Ki bay vio "ngi
+0.212	0.105	0.156	KHAM THIEN BFNGHI

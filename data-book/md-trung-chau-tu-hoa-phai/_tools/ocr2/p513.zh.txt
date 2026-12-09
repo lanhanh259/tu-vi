@@ -1,0 +1,34 @@
+0.346	0.919	0.346	（2） Duyin dio hoa hin nhin hojc bitu hin phong tinh cia
+0.308	0.897	0.385	Thien Dicu thuing thuing se hifn o cinh ngi gip Thien Hinh, hoil
+0.308	0.877	0.385	tuong tur nhu quan he nihin qua. Bku hikn cia Thitn Dieu va Thien
+0.305	0.855	0.387	Hinh rat ding dE suy nghi Ngogi trir cic sao ti hba c6 quan he nhin
+0.308	0.835	0.385	qui, nhumg "quan he nhin qus" cia ti hos khing co "ding, sair，
+0.305	0.811	0.387	con "quan he nhan qud' cua Thitn Ditu va Thiin Hinh thi co quan
+0.305	0.791	0.213	nifm ding sai vE ton gibo va dao dic
+0.346	0.769	0.346	（3） Thitn Hinh o cung difn trach chi vE hia tai （ding cung
+0.308	0.746	0.385	voi Hla Tinh）， con chi vE gia dpo king yin Gn, hofc bi trom cuGp
+0.305	0.726	0.387	（a6ng cung voi hung tinh）. VE tai ach thi Thiln Dieu chi vE tai nan
+0.308	0.704	0.385	sing nurdc; Ic ding cung voi Dis Klfp, khdng nin diin nhing noi co
+0.305	0.682	0.387	nguy co vE tal nan sing nurbe （cin phli xemn hung tinh nbo ding
+0.305	0.660	0.123	cung mol dinh dupc）.
+0.344	0.638	0.346	（4） Thitn Hinh o cung minh, nfu ghp Vin Xuong Vin Khic
+0.305	0.618	0.387	thi se sinh ra tc dung trung hoe, khufh tinh chit cia no khong con
+0.305	0.598	0.297	khke thuing va co Iip, con co thf gidm bot hung tinh
+0.344	0.576	0.349	（5） Thitn Ditu ngoui trir len quan dtn dio hoa phong hunu.
+0.305	0.554	0.387	cin chi vE hitu hos, thong minh Lanh Iot，. phong thai vin nhi, thich
+0.305	0.532	0.387	hdt xuong. di chot, tiim tinh da nghi, noi nlng co the lim ding long
+0.305	0.510	0.223	ngubi, rat co duyen voi ngubi khic gidt.
+0.344	0.490	0.067	Hinh thii：
+0.344	0.466	0.346	Thitn Hinh: khubn mjt hinh vubng, crong nghi, nghiem
+0.305	0.446	0.385	khde, it cubi chdo d6n ngubt, tim tinh c6 dlc, cao ngio, thich titp
+0.305	0.424	0.259	cin ton giso, triet hoc, huyen hoc, mfnh Ii hoc.
+0.346	0.402	0.351	Thien Ditu: khudn mjt vubng hoi tron, dung mgo duyin.
+0.305	0.379	0.387	dang, thich thoi trang , niu khing phai la mi thanh muc ti thi ciing
+0.305	0.357	0.136	co net nhu mi dang yeu
+0.346	0.316	0.159	4.22.2. Thien Dieu tinh giai
+0.344	0.273	0.346	Thitn Dieu 6 cung menh lim cho dung mgo cia nir minh co
+0.305	0.251	0.387	net duyin ding ding yeu, cing khitin cho din ong ting them ve
+0.305	0.229	0.385	tutin ti. Dinh nghia cia "duyin ding ding yeu va "tulin ti" lh lam
+0.305	0.207	0.387	cho ngubi nhin thay cim thiy xao xuytin trong ling. Di chi dingang
+0.305	0.185	0.385	qua, anh mat cia ho cing se dimg Igi vai ba giay dong ho, bin than
+0.305	0.165	0.385	ho se todt ra cai khi khitn nguii khsc gidi phai nay sinh j niem

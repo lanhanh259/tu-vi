@@ -1,0 +1,56 @@
+0.138	0.939	0.088	PHÚC ĐỨC
+0.300	0.937	0.129	TI ĐIÊN TRẠCH
+0.456	0.936	0.144	NGO SỰ NGHIỆP
+0.647	0.939	0.133	MÙI GIAO HỮU
+0.807	0.940	0.057	THÂN
+0.141	0.926	0.169	Liêm Trinh kởm (Quyền)
+0.329	0.925	0.107	Cr Môn Varng
+0.513	0.924	0.119	Thiêo Tướng nhàn
+0.690	0.927	0.129	Thiên Đồng vượng
+0.139	0.914	0.111	Tham Lang hơm
+0.690	0.914	0.121	Thiên Lương hàm
+0.142	0.871	0.076	PHỤ MÀU
+0.275	0.869	0.039	THIN
+0.144	0.860	0.090	Thái Âm nhân
+0.314	0.868	0.082	Vi du 2:
+0.690	0.871	0.078	THIÊN DI
+0.821	0.871	0.041	DAU
+0.326	0.852	0.207	Nam mệnh sinh năm Giáp
+0.696	0.859	0.142	Va Khúc vurmg (Khoa)
+0.696	0.850	0.082	Thất Sát nhàt
+0.138	0.803	0.055	MỆNH
+0.329	0.809	0.351	Cung tài bạch mượn sao được Hóa Quyền
+0.688	0.804	0.078	TẠT ÁCH
+0.811	0.804	0.052	TUẤT
+0.138	0.790	0.103	Thiêe Phè hinh
+0.690	0.790	0.115	Thái Dương hôm
+0.138	0.778	0.084	Kinh Dương
+0.136	0.734	0.088	HUYNH ĐẸ
+0.275	0.732	0.119	DÂN PHU THẺ
+0.456	0.733	0.105	SƯU TỬ NỮ
+0.659	0.733	0.111	TI TÁI BẠCH
+0.828	0.735	0.039	HOI
+0.320	0.719	0.078	Từ Vi miếu
+0.507	0.720	0.097	Thiên Ca miếu
+0.320	0.706	0.113	Phả Quân vượng
+0.456	0.658	0.082	H. 154
+0.205	0.614	0.160	- Nguyên văn:
+0.209	0.594	0.181	*******.
+0.207	0.569	0.306	Tử Phủ giáp mệnh vi quý cách.
+0.205	0.546	0.144	- Dich nghĩa:
+0.207	0.523	0.437	Từ Vi, Thiên Phủ giáp mệnh là quý cách.
+0.203	0.501	0.121	- Chú giải:
+0.207	0.479	0.637	Đây là nói "Thiên Cơ, Thái Âm" ở hai cung Dần hoặc Thân.
+0.203	0.431	0.160	- Nguyên văn:
+0.205	0.386	0.559	Từ Lộc đồng cung Nhật Nguyệt chiếu, quý bất khả ngôn.
+0.203	0.363	0.146	- Dịch nghĩa:
+0.203	0.339	0.667	Từ Vi và Lộc Tốn đồng cung, có Thái Dương, Thái Âm chiếu,
+0.127	0.317	0.308	quý không thể nói hết được.
+0.203	0.295	0.121	- Chú giải:
+0.203	0.272	0.667	Đây là nói đến vận hạn Thái Dương, Thái Âm chiếu mà đột
+0.127	0.249	0.242	nhiên thành quý cách.
+0.201	0.201	0.165	- Nguyên văn:
+0.207	0.180	0.216	***T
+0.205	0.159	0.355	Từ Vi Xương Khúc, phú quý khả kì.
+0.476	0.099	0.393	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.119	0.087	0.045	502

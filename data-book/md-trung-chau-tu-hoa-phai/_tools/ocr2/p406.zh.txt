@@ -1,0 +1,36 @@
+0.308	0.919	0.382	mfnhd Dai khai, neu cac cung nihu huynh de. phu the, tie nit, n6 bic
+0.308	0.901	0.385	phu miu thay Vi Khiic, se c6 tinh trang cim thay loi noi va vibc lam
+0.308	0.879	0.385	trai ngupc nhau gitra inenh tgo va ngubi ma cung nay dai bieu. Kinh
+0.308	0.857	0.385	Duong Di La se Lam tang them dic tinh cuong bift va "co khbe" cia
+0.310	0.833	0.379	Va Khic o cung menh, nhu vay ve mjt cia ngabti nay se nghien
+0.310	0.811	0.379	nghi. it thay mia xuan. Nhung neu cung tai bach thay VG Khic
+0.308	0.791	0.385	Kinh Duong, Da La thi se Lam ting d6 tich curc va phong cich sic ben
+0.308	0.769	0.385	cia Vi Khic, con c6 ham g: dE dat muc dich se kiing nghi dihn tinh
+0.308	0.749	0.385	cim, neu cung tai bich thiy VG Khis, Hoa Tinh hole Linh Tinh, thi
+0.308	0.726	0.385	c thE phs hong dic tinh cia bin thin Va KhGc, chi vE ngubi nay vfl
+0.308	0.707	0.385	ding cip nghE nghiip bi xi hoi xfp vio hang thip kdm, minh to sa
+0.308	0.682	0.385	chon thi dogn canh tranh khing Linh manh, hole tranh cudp tin
+0.308	0.662	0.385	khde, thAm chi tromn cap, chilim dogt bat hop phip, khong hop li hiop
+0.346	0.618	0.346	Thude tinh nga hinh cia Lfe TOn lh th&， con Hba Loe lh khl
+0.305	0.596	0.387	kimn. Lic Loe Ton va Vi Khdc ding 46 6 cung mfnh, thi chd vE ning
+0.308	0.574	0.385	tur tim, tur duc, chi quan, c chiip, it nghi diin tha nh.ln; con Vi Khdc
+0.308	0.551	0.385	Hoo Loc too menh, thi rat tu tin, tuy be ngoll co we Lanih Jing, Ling ie，
+0.308	0.529	0.385	nhung thuc chit trong ling diy nhiet tinh, Nic binh thuing la cuong
+0.308	0.507	0.385	liet, cimg col, nhung vin co ve mjt tuol cul sing sia, khoding dat
+0.308	0.487	0.385	Iac quan. Bifu hifn cia "Va Khds, LAe TOn" lh "t lo cho minh ma
+0.305	0.463	0.387	kihing rghi dih vife nhd nguii khke'， con co tim li phong ve qus
+0.308	0.443	0.385	do: cdn Va Khic Hba Lie thi c6 "tim sy khing ai biet”， rat trong
+0.308	0.421	0.385	mong co duyin tinh cim phit trifn! Con lic cung tai bach thay "vG
+0.308	0.399	0.385	Khic, LAe TGn"， ngoai trir phong cich hinh sur o5 chaip, con thay
+0.305	0.379	0.387	difu dang titc la chuytn gi cang bi tro ngei, boi vi ldic Va Khie va
+0.308	0.355	0.385	Loc Tin dong cung, tat se bi Kinh Duong, Di La gidp cung, si han
+0.308	0.333	0.385	che rat Ion Iuc hanh vi tao tc cia VG Khac, khuen oia ngo gieo didh
+0.305	0.311	0.336	cia cung tii boch bitin thinh trong ngodi khing thing nhau.
+0.346	0.293	0.346	Nhur da thuat o truic, sic mnanh cia Vi Khac chi kem cic sao
+0.308	0.268	0.385	Ti Vi, Thien Phi, Thal Duong, Thii Am nhung manh hon That Sat.
+0.308	0.247	0.385	Pha Quan, Tham Lang: cho nen Nic Vi Khic H6a Ki hung tinh cia
+0.308	0.227	0.385	no riat Non: vi vay khi cung thsen di thay Va Khic H6a Ki lic 6 ben
+0.308	0.205	0.382	ngoii phii cin thin viin df an toin giso thdng: khi 6 cing n6 bic, thil
+0.308	0.185	0.382	nein trinh cho ban be murgn tifn, cing cin phai cin thin de phong hail
+0.308	0.163	0.382	ach bat ngo; khi o cung phu the, la chi ve kho thinh than, di c
+0.492	0.120	0.197	TRING CHAU T VI DiU SO-TinOA PHG

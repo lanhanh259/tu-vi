@@ -1,0 +1,29 @@
+0.309	0.915	0.245	OIy TI THIEN DI GIAP NOO TAT AC
+0.591	0.915	0.186	AT MUI TAI BACH BINH THAN
+0.219	0.778	0.138	BEN TRACHTAN MAO
+0.643	0.777	0.138	TIN TIE MAU TUAT
+0.223	0.710	0.316	PHUC DEC CANN DANPHU MAU TAN SUU|MENI
+0.736	0.712	0.041	K1H
+0.219	0.685	0.063	Thin Lon
+0.275	0.587	0.283	Xin phan tich menh bin nhu sau：
+0.275	0.565	0.283	（1） Y nghia co bin cia H6a Khoa：
+0.275	0.545	0.230	- Chi vie thi ci, cong danh.
+0.275	0.520	0.208	• Thong minh, hec rong.
+0.286	0.498	0.465	Chi vi danh tieog, danh vong, trong si difn, thanh back
+0.286	0.477	0.494	Binh 6n, thuan lol, nho nha, thifn duyen, chit phdc, s
+0.216	0.453	0.576	truimng vi Ip ke hoach （cong tdc ke hoach）， Loc vh Khoa deu thudc
+0.216	0.430	0.576	ve thien duyin, thich cho ra, vul voi ditu thien, co ham y cal sang
+0.216	0.410	0.576	xua dudi csi toi, trong thujn canh thi minh hay giip ngubil khhe, lic
+0.216	0.387	0.379	gip nghich cinh thi co nguii din gitip minh.
+0.275	0.365	0.472	• Chi vie quy nhin giai nguy, co lien quan din sirc khde.
+0.271	0.343	0.520	• Phong do. phong tinh, quan tim. qug trong. rho chuyen ca.
+0.216	0.322	0.580	hoa muc （phong do: phong thai cia hanih vi, ci chi bicu hien ben
+0.216	0.300	0.576	ngohi cia phai nam: phong tinh: ve phong nha va tinh cim ham sic
+0.216	0.278	0.201	bin trong cia phsinG）.
+0.275	0.255	0.413	（2） Cung menh phi H6a Khoa nhip cung phu the：
+0.275	0.235	0.509	La tinh duyen voi doi tugng hon phoi kha dep, se huong din，
+0.216	0.212	0.572	quan tm chim soc ngubi phoi ngiu, la quy nhan cia ngudi phoi
+0.216	0.190	0.572	ngau. Khoa chi ve guy nhan, nhap cung phu the, de pham dao hoa
+0.216	0.168	0.576	hoic co ngudi thir ba xen vao. Khoa nhap cung phu the chitu cung
+0.216	0.122	0.152	KHAMTHINENGA
+0.751	0.112	0.030	647

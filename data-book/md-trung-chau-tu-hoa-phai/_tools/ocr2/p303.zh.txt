@@ -1,0 +1,37 @@
+0.308	0.919	0.387	nghitp, hoi vE chuyin gi thi xem cung do, diy la phuong phap luin
+0.310	0.899	0.385	dodn co bin nhat, duong nhitn vE trinh do se khing dimg Igi o day，
+0.310	0.877	0.372	mu6n xem nhing viin de phirc tap phli co trinh d6 li hujin siu hon.
+0.349	0.857	0.346	Mot trong nhimg huyin nghis cis cung phu mau la "sinh ta，
+0.310	0.833	0.385	nuoi duong ta, day do ta, coi soe ta, phat ta, thudng ta. Noi mol
+0.310	0.815	0.385	cach don gidn la "nidm quyin sinih sit thuing phat ta". Quan niem
+0.310	0.791	0.385	nay rat thuc dung, neu phs bo gioi han cia mubi hai cung de linh
+0.308	0.771	0.387	hoat vin dung, cic cung afu co the lip thii ouc, cic cung dfu c
+0.308	0.751	0.387	cung vi phu mlbu cia no, nfiu vin dung quan nifm niy dE luln doin，
+0.308	0.726	0.390	thi then chot cht hung cia cung Ip thai oyc thuing thuing se ocung
+0.308	0.707	0.387	viphu mbu, noi ndm dai quyfn sinin sft. Day la g nghia bi mlt va siu
+0.307	0.687	0.126	xa cia cung phu mJu.
+0.349	0.663	0.349	Ngubi moi hoc Diu S5 thuing thuing chi xem clt hung cia
+0.308	0.641	0.387	bin cung hoc them mot thoi gian se khing cin nhur vay. Lic nay sel
+0.308	0.618	0.387	thamn khbo chc cung tam phurong roh di sfu hon se xem cung vi taf
+0.308	0.599	0.387	ach cia no. Xem dln cung vi tse Ach aia bin cung la da "ding dubng
+0.308	0.576	0.390	nhap that Khim Thien mdn Tir Vi Diu S6, vi cung tt ach va cung
+0.308	0.556	0.390	phu mau thinh mot tuyth. Cung mfnh vi cung tit ach, mot im mot
+0.308	0.534	0.390	duong Ia hai mit cia mor thE. Mih va tft xem chung si cho ching
+0.308	0.510	0.387	ta bitt "chi tugng" va “nbi tugng' cia su tinh, thiy ro ring, tinh
+0.308	0.488	0.390	trang chinh the cia su kifn, nhung mfu chbt quyet dinh clt hung
+0.308	0.468	0.387	hoa phic thinh bai chinh lh o cung vi phu mlu cia no. Cho nin xem
+0.308	0.444	0.385	dtin cung vi tit ach cia bin cung Ih di "dlng duing nhip that"， cor
+0.305	0.423	0.390	bitt xem diin cung vi phu mfu cia bin cung la bet duoe chb siu xa
+0.305	0.402	0.121	cin Bbc phi Diu S5.
+0.349	0.377	0.346	Co ngubi dura za thuytt "Nhat khi sinh tie quyet, phuong
+0.308	0.355	0.390	plap lujin dosn nay Lh liy ti hoa cis cung vi "khi so' cia cung phu
+0.305	0.335	0.390	mlu dE xem cit hung, nhung mot s5 danh gia Bac phai Diu S lai
+0.308	0.311	0.387	cho rang phuong phip lujn doin niy c do ing nghifm khong rol
+0.305	0.291	0.023	ret.
+0.346	0.268	0.349	Bay gio xin cir vi du thuytt minh vE b mit slu xa va phuong
+0.305	0.247	0.238	phap vin dung cung viphu mfu nhu sauz
+0.346	0.224	0.349	Noi vE vin de tinh cim cia vo ching, cung vi phu miu cia
+0.303	0.200	0.392	cung phu the chinh la cung huyrh de, tikc lh noil, cung huynh de la
+0.305	0.180	0.390	noi nim quy En sinh sff vE tinh cim cis menh tao; mu6in biet vE tinh
+0.305	0.158	0.387	trang tinh cam, cung vi toi quan trong khing phai la cung phu the，
+0.669	0.111	0.021	3⑤3

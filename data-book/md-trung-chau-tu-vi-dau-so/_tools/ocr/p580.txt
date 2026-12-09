@@ -1,0 +1,58 @@
+0.201	0.930	0.651	Đày lã nơi Thất Sát gặp Kinh Dương và Dà La ( +*11
+0.124	0.908	0.557	* PÈ i #. Thất Sát trùng phùng Dương Đà điệt tinh)
+0.205	0.858	0.115	Phá Quân
+0.201	0.834	0.166	- Nguyên văn:
+0.202	0.816	0.382	**7+**#**#11=*
+0.205	0.791	0.624	Phú Quán Ti Ngọ cung vô sát, quan tư thanh hiển chi tam công
+0.203	0.765	0.150	- Dịch nghĩa:
+0.205	0.743	0.651	Phá Quân ở hai cung Tí hoặc Ngọ, không có sát tanh lac
+0.126	0.717	0.371	quan hiến đạt đến bậc Tam công.
+0.201	0.693	0.127	- Chú giải:
+0.205	0.669	0.344	Cần phải có sao lộc mới đúng.
+0.201	0.621	0.173	- Nguyên văn:
+0.209	0.600	0.381	*F*##*3.73***3*.
+0.205	0.574	0.639	Phá Quân Thơm Lang phùng Lộc Mà, nam da làng đàng mú đa din
+0.203	0.549	0.154	- Dịch nghĩa:
+0.205	0.526	0.651	Phá Quân Tham Lang gặp Lộc Tân, Thiên Mã, nam mệnh
+0.125	0.501	0.729	phần nhiều lãng đăng, nữ mệnh phân nhiều đa dâm. (Xem hinh 220)
+0.129	0.458	0.076	THIEN BI
+0.296	0.457	0.018	TI
+0.324	0.457	0.074	TẬT ACH
+0.464	0.458	0.144	NGO TẢI BẠCH
+0.667	0.459	0.094	MUI TỪ MC
+0.823	0.461	0.035	min
+0.129	0.444	0.123	Thile Tadng bich
+0.324	0.445	0.127	Thiên Lomg mab
+0.522	0.445	0.117	Life Trieh mado
+0.131	0.431	0.064	Lanh Tinh
+0.522	0.430	0.107	Thấi Sẻt supng
+0.131	0.419	0.074	Thiên Diêu
+0.131	0.385	0.084	GIAO MOWI
+0.324	0.382	0.458	Sinh giò Mili, gity 10, Salag 5, niem Ar (Ti ren Tel
+0.825	0.387	0.033	DA:
+0.131	0.371	0.088	Cur lille blash
+0.324	0.363	0.090	Diar, Siru)
+0.129	0.312	0.099	SA' NGHIEP
+0.267	0.312	0.045	MÃO
+0.384	0.312	0.113	Nam da leg
+0.522	0.311	0.133	ng, vê do dâm
+0.715	0.311	0.076	WU/VNE BE
+0.825	0.318	0.033	TLMT
+0.129	0.299	0.138	Tir Wi wong (Khon)
+0.716	0.299	0.094	Th Bing bo
+0.129	0.286	0.117	Thee Lang bieh
+0.131	0.274	0.049	Lạc Tối
+0.131	0.262	0.066	Vin Mey
+0.130	0.241	0.103	BIÊN TRẠCH
+0.279	0.237	0.131	DẢN PHÚC BỨC
+0.472	0.235	0.041	SUU
+0.684	0.235	0.023	TI
+0.140	0.226	0.090	b Ce uem
+0.324	0.224	0.105	Tulo Pod madh
+0.715	0.225	0.082	ve Bale dhd
+0.138	0.215	0.082	Thali des md
+0.717	0.211	0.082	Ro quin
+0.717	0.198	0.053	Va Khe
+0.715	0.185	0.055	Thê Ni
+0.474	0.155	0.080	H. 220
+0.135	0.099	0.238	HÂM THUN GIẢM BÍ CÁP

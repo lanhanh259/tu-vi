@@ -1,0 +1,35 @@
+0.216	0.918	0.572	doi nha, doi den hanh han hau thien tring diep voi cung nay, hojc
+0.216	0.897	0.572	co hoa turong hau thien khoi dong, dan phat moi cflu tao thanh bien
+0.216	0.873	0.572	dong thay doi img o nguoi, sur viec, va vat. Cho khong phai noi mot
+0.216	0.852	0.572	cach don gitn ring "cung ditn trach c6 Tien Co toa thi, chinh la
+0.216	0.830	0.454	trong nha co mot chitc xe mnay" vi"co tuong it co vit”.
+0.275	0.808	0.513	Titp theo ching ta bin den van dfe tuong phi hba "cung quan
+0.212	0.785	0.576	Ioc Ji can Al, can At khifn Thien Co H6a Lfe o cung ditn trach".
+0.212	0.763	0.576	theo nguyin tsc phi cung hba tuong, duong chi ve dong am chi ve
+0.212	0.742	0.126	tinh, cho nen：
+0.275	0.718	0.509	- NEu cung A la cung phat xa, tir hoa tuong cia nd bay dEn
+0.219	0.698	0.212	cung B.goi lh"gino dich"
+0.271	0.675	0.509	- Lky cung A de noi, tuong "giao dich" nay goi la "hoa xuair，
+0.275	0.653	0.509	• Lty cung B dE noi tuong "giao dich" nay goi la "hoa nhap".
+0.271	0.630	0.517	• NEu tuong "gino dich" th Le, Quyin, Khoa, phi hoa den
+0.216	0.608	0.558	cung B mi giy dnh huong din doi cung （cung C）， thi goi la "chieu"，
+0.275	0.585	0.513	• NEu tuong "giao dich Ih Ki phi hoa diin cung B mh giy
+0.216	0.565	0.435	anh huong dtn doi cung （cung C）. thi goi lh "xung".
+0.271	0.518	0.517	Vi vby. cung quan Ioc Ih cung phat xo. phi hda nhap cung
+0.216	0.497	0.572	dien trach, hinh thinh hien tuong hal cung "glao dich"， hal cung niy
+0.212	0.477	0.576	clng se ctu tao thinh Ia am duong cia nhau, hop loi lam thai cuc.
+0.216	0.452	0.572	tirc quan + dien - tuong, cung quan Ioc phi Hoa Loc nhip cung ditn
+0.212	0.430	0.576	trgch, tire cung quan loc + cung ditn trach - LAc, mih cung quan l8c+
+0.212	0.410	0.576	cung dien trach: chi ve ou nghitp co lien quan den diten trach; Thien
+0.216	0.385	0.572	Co Hon Lic: mo tifm, lam cong vifc ngoai vu hole vt bft dong sin.
+0.216	0.363	0.572	cong tic ke hoach thi co lol: tong hop y tuong ha, ve phurong dien su
+0.216	0.342	0.572	nghiep thich hop mb tiem, lam cong vifc ngoni vu holc bit dong
+0.216	0.320	0.193	sin, cong tdc k& hoach.
+0.279	0.298	0.502	Cing mot vi du: tuong "gino dich”" la Loc, phi hoa den cung
+0.223	0.277	0.558	titen trach giy inh huing din dail cung la cung tir niz. goi la
+0.212	0.252	0.576	"chieur. Li d cung dien trach chitu cung tir ni, cung dien trach vi
+0.216	0.230	0.569	cung tir nir cing csu tao thinh am durong, Li chiflu la tuong cat, la
+0.219	0.208	0.565	y tuong: md tifm lim an, hosc kinh doanh bat dong san, cing co
+0.216	0.185	0.572	the hop tsc voi nguoi khhc （o day mdi lusn don thuin ve Lic, chua
+0.216	0.163	0.134	de cap den Ki）.
+0.216	0.098	0.156	KHAM THIEN BI NGHI

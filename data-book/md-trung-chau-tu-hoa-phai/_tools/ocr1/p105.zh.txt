@@ -1,0 +1,36 @@
+0.216	0.920	0.569	Ki nhip vao cing mot cung, thanh “Loc Ki chien khac"， nhumg y
+0.216	0.898	0.569	tugng niy la minh tao ytu ngubi phoi ngau, tien kitim durgc menh
+0.216	0.878	0.569	tao deu giao het cho ngubi phai ngiu. Noi mot cach khic, vi minh
+0.216	0.855	0.569	tao yeu nang （ching） Ia menih tao "mkc no" nang （chang）， day thupe
+0.216	0.833	0.572	vie truing hop ban than menh tqo cam tam tinh nguyin, va lai, vi
+0.216	0.810	0.569	cung bi xung la cung quan J6c, nen chi la, ngubi phoi ngiu khong co
+0.216	0.788	0.569	trg Jue cho minh tao vi sur nghifp ma thoi, chd khong phai logi "Loc
+0.216	0.767	0.230	Ki chitn khae giy ton thit.
+0.275	0.745	0.071	ViduB：
+0.219	0.705	0.056	NIUTHE
+0.468	0.705	0.074	NOOMENH
+0.610	0.705	0.093	MOT PHU SLATI
+0.212	0.637	0.048	TONG
+0.316	0.635	0.037	TIN
+0.643	0.635	0.071	HICCBiC
+0.751	0.637	0.030	DAU
+0.212	0.568	0.071	TATRACH
+0.643	0.568	0.138	DENTRACH TUAT
+0.219	0.498	0.059	TATACI
+0.323	0.502	0.097	OAN PUMAU
+0.606	0.502	0.108	H OULOC
+0.480	0.427	0.041	H.9
+0.275	0.383	0.509	Cung menh phi Hoa Loe nhap cung tai bach, la chi ve menh
+0.216	0.363	0.569	too kitim tfen dE duoc nhur y mudn; nhumg cung no boc phi Hoa Ki
+0.216	0.340	0.572	nhap cung tai bach, thi chi ve ban be lam hao tai cia menh tgo （vi
+0.216	0.318	0.428	cung tai bach Ia cung vi diten trach cia cung no bGc）.
+0.271	0.297	0.509	Cung menh, cung tai bech va cung quan loc la cung tam hop，
+0.216	0.273	0.569	cung menh phi Hoa Loc nhap cung tai bach, la cung tam hop phi hoa
+0.216	0.252	0.569	nhip cung tam hop, cung tam hop thudc ve "ding". la g tuong: tuy
+0.216	0.228	0.572	menh tao rat biet kiem tien, nhung kiem duge tien hay khong, con
+0.216	0.207	0.572	chua dinh. Cung no boc la "tha cung" lai phi Hoa Ki nhap cung tai
+0.216	0.185	0.565	bach, cho nen truing hop nay cing la hai cung khac rhau phi h6a，
+0.216	0.162	0.569	mot cung phi Hba Loc, mot cung phi H6a Ki nhap vio cing mot
+0.216	0.142	0.572	cung, thinh "Loc Ki chitn kihbe"： Loc la "nhin"， con Ki la "qui".
+0.216	0.097	0.030	106
+0.491	0.102	0.294	TRUNG CHAU TU VI DAU SO - TUHOA PHAI

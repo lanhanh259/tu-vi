@@ -1,0 +1,34 @@
+0.140	0.937	0.710	Cur Mon gip Kinh Duong, Hoa Tinh ma con Hoa Ki, thi img nghiem
+0.142	0.917	0.099	nhu tren.
+0.211	0.871	0.154	- Nguyen van：
+0.218	0.850	0.400	擎羊独守，火忌劫空冲破，残疾离祖刑伤.
+0.218	0.828	0.634	Kinh Diong doc thi, hoa ki kitp khong xung pha, tan tat li td hinh
+0.140	0.806	0.077	thuomg•
+0.213	0.785	0.140	-Dich nghia：
+0.218	0.762	0.634	Kinh Duong doc toa, hba ki bi Dia Khong, Dia Kifp xung
+0.142	0.741	0.571	pha, chi vE tan tat, roi xa que huong, bi "hinh thuong”.
+0.214	0.718	0.115	-Chi giai：
+0.216	0.697	0.306	Xau la vi Thien Dong Hba Ki.
+0.213	0.653	0.157	- Nguyen van：
+0.220	0.630	0.205	陀罗独守，二姓延生，
+0.216	0.608	0.304	Di La dbc thii, nhi tinh dien sinh.
+0.214	0.586	0.140	-Dich nghia：
+0.216	0.563	0.634	Da La doc toa, chi vE nguoi co hai ho, lam con thira ty cia
+0.140	0.541	0.129	nguoi khac.
+0.214	0.518	0.113	-Chu giai：
+0.216	0.497	0.427	Co Hba Tinh cing bay din thi cang ning.
+0.213	0.453	0.154	- Nguyen vin：
+0.218	0.432	0.207	陀罗守命，巧艺安身，
+0.216	0.409	0.318	Da La thiu menh, xio nghe an than.
+0.211	0.387	0.142	- Dich nghia：
+0.216	0.366	0.507	Da La thi menh, nho tay nghe kheo ma yen than.
+0.209	0.342	0.119	-Chi gisi：
+0.205	0.322	0.645	Phai khong gap cac sao sat, ki. Cip Vin Xuong, Vin Khic thi
+0.137	0.298	0.095	cang t6t.
+0.209	0.254	0.158	-Nguyen vin：
+0.214	0.233	0.347	陀罗守命同日月，男克美而女刑夫.
+0.214	0.211	0.606	Ei La thi menh dong Nhit Ngusyet, ram khic the nhinit hinh ptu.
+0.209	0.189	0.148	-Dich nghia：
+0.211	0.167	0.637	Da La thi menh cing v6i Thai Duong Thai Am, nam menh
+0.136	0.123	0.234	KGHIAM THIEN GLAM BI CAP
+0.797	0.118	0.043	¢27

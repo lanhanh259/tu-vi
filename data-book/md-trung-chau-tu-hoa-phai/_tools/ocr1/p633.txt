@@ -1,0 +1,33 @@
+0.271	0.920	0.517	- Song tinh tự hóa (6 loại): tự Hóa Lộc còn tự Hóa Quyền, tự
+0.212	0.898	0.576	Hóa Lộc còn tự Hóa Khoa, tự Hóa Lộc còn tự Hóa Kị, tự Hóa Quyền
+0.212	0.878	0.576	còn tự Hóa Khoa, tự Hóa Quyền còn tự Hóa Kị, tự Hóa Khoa còn tự
+0.216	0.855	0.067	Hóa Kị.
+0.268	0.832	0.520	Ví dụ như: "Cự Môn, Thiên Co" đông độ ở cung Đinh Mão,
+0.212	0.812	0.576	cung tự Hóa Khoa (Thiên Cơ tự Hóa Khoa) còn tự Hóa Kị (Cự Môn
+0.216	0.787	0.100	tự Hóa Ki).
+0.264	0.765	0.524	- Tam tinh tự hóa: tự Hóa Lộc còn tự Hóa Quyền và tự Hóa
+0.216	0.745	0.201	Khoa (hoặc tự Hóa Ki).
+0.271	0.632	0.353	7.10.2. Đặc điêm của hiện tượng tự hóa
+0.268	0.587	0.520	(1) Tự hóa có mấy ý nghĩa như sau: Có ý chống lại: biến
+0.216	0.567	0.572	thành không có; quay lại xung đối cung: quyền Chọn lựa không
+0.216	0.545	0.100	thuộc về ta.
+0.268	0.520	0.520	(2) Lấy cái dụng của hai cung tật ách, từ nữ để luận vẽ tự hóa,
+0.216	0.497	0.569	nếu không họp với cái dụng của hai cung tật ách, tử nữ thì căn củ
+0.216	0.477	0.569	nguyên tắc năng lượng không mất đi mà chỉ thay đổi trạng thái. Sao
+0.216	0.452	0.572	lự hóa sẽ mang cái khí mà nó hóa đến đối cung vì vậy nên lấy đổi
+0.212	0.432	0.167	cùng để luận đoán.
+0.264	0.410	0.524	(3) Tự hóa nếu luận về người, là động thái không tùy thuộc ý
+0.216	0.388	0.572	của ta muốn hay không muốn. Nếu luận về sự việc, thi làm việc có
+0.216	0.365	0.569	đầu không đuôi, hữu thủy vô chung, không thế quán triệt đến cùng.
+0.216	0.343	0.572	Nếu luận về vật, thì có ý nghĩa như câu người ta thường nói "giữ
+0.216	0.322	0.375	chặt thì sợ nó chết, buông lòng thì sợ nó bay".
+0.271	0.300	0.513	(4) Bất luận cung nào tự hóa củng loại với tử hóa [năm sinh].
+0.216	0.278	0.569	đều có tác dụng triệt tiêu, tức "Lộc gặp tự Hóa Lộc" là "Lộc xuất".
+0.212	0.257	0.576	biểu thị sự mất đi, nhưng đều là bản thân cam tâm tình nguyện, bất
+0.212	0.233	0.576	kế ra sao đều không oán trách. "Quyền gặp tự Hóa Quyền" là
+0.216	0.212	0.572	"Quyền xuất", biểu thị tranh giành đến cùng vẫn mất đi, uống phí
+0.216	0.190	0.572	tâm cơ. "Khoa gặp tự Hóa Khoa" là "Khoa xuất", là đi theo "người)
+0.216	0.168	0.572	ấy" thôi, mặc kệ mẹ gà cho ai, thấy rồi mới vỡ mộng. "Ki gặp tự Hóa)
+0.216	0.145	0.446	Ki™ là "Kị xuất", là bị tốn thất rồi còn gặp phiên phức.
+0.216	0.095	0.030	634
+0.491	0.100	0.297	TRUNG CHÂU TỪ VI ĐẢI SỐ - TẾ HÒA PHẢI

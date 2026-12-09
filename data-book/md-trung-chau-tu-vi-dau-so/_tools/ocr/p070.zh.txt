@@ -1,0 +1,34 @@
+0.248	0.938	0.117	Dih nghia：
+0.248	0.919	0.491	Ngurn sinh nim Than, Ti, Thin an cung Dan, Tuat.
+0.248	0.899	0.501	Nguin sinh nim Dan. Ngo. Tuat an cung Siru, Mao.
+0.246	0.878	0.481	Ngurei sinh nam Ti. Dau, Siru an cung Mao, Tuat.
+0.244	0.857	0.503	Ngubi sinh ndm Hoi, Mao, Mui an cung Dau, Tuat.
+0.244	0.816	0.606	An hai sao Hba Tinh, Linh Tinh la can cur vao chi cia nim
+0.166	0.794	0.686	sinh, dua vao khau quyet de dinh cung de khdi git Ti, rbi dem thuan
+0.166	0.774	0.187	deh cung git sinh.
+0.240	0.753	0.612	Vi du nhur nguti sinh nam Nham Thin, sinh gio Mao, can cir
+0.164	0.732	0.688	khaiu quyet "Than Ti Thin nhap Dan Tuat duong"， vi vay Hba Tinh
+0.162	0.710	0.690	Khdi git Tid cung Din, sao Linh Tinh khdi gid Tl o cung Tuat,dem
+0.162	0.689	0.665	thuan den git Mao, tuirc Hoa Tinh d cung Ti, Linh Tinh & cung Siru.
+0.232	0.647	0.472	1.8.16. An Thien Quan, Thien Phic Quy Nhan
+0.232	0.625	0.618	Khau quyet an Thien Quan, Thien Phic Quy Nhan theo can
+0.156	0.605	0.144	cia nam sinh.
+0.230	0.582	0.134	Nguyen vin：
+0.232	0.564	0.331	甲喜羊鸡乙龙雅；两年蛇鼠一窝谋.
+0.230	0.540	0.329	丁虎擒豬戊玉兔；己鸡居然与虎眠
+0.228	0.519	0.337	慶稽马辛鸡蛇走；壬火马葵马蛇游.
+0.226	0.497	0.281	CiAp hl deong kl Ar long hau；
+0.226	0.475	0.283	Binh niln xa thir nhat oa micu.
+0.224	0.452	0.294	Dinh hd cAm trur Mfu ngec thdi
+0.224	0.432	0.248	Kikecu mhien dir h6'mien.
+0.223	0.412	0.258	Canh tru md Tankd xd tlu；
+0.222	0.387	0.310	Nhdm khuyfh md Quymd xa du.
+0.222	0.366	0.121	Dich nghia：
+0.220	0.345	0.306	GiAp thich de ga, At rong khl；
+0.219	0.323	0.375	Nam Binh rbn chuet cing mot hang.
+0.218	0.301	0.335	Dinh cop bat heo, M&u thd ngoc；
+0.218	0.277	0.242	Ki thi ga ovoicvp ngu.
+0.218	0.257	0.339	Canh heo ngva, Tan ga ran chay；
+0.220	0.238	0.351	Nham ch6 ngva, Quy ngva rln di.
+0.213	0.190	0.635	Vi du nhu ngubi sinh nim Kl, vi tri ga la Thiln Quan, tic
+0.472	0.145	0.377	TRUNG CHAU TO VI BAU BO -TAM HOP PHAI

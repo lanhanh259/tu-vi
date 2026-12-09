@@ -1,0 +1,38 @@
+0.136	0.936	0.715	vị có lúc là biều hiện của tình trạng tì thổ không vận hóa dẫn đền
+0.136	0.913	0.628	hấp thu không tốt, hoặc vị khí nạp không tốt gây nên vị hàn.
+0.214	0.891	0.637	Từ Vi gặp nhiều sao thuộc thổ như Thiên Phú, Tả Phụ, Lộc
+0.136	0.870	0.715	Tồn, Hóa Lộc, Tam Thai, Bát Tọa, Ân Quang, Thiên Quý, Thiên
+0.136	0.847	0.717	Quan, Thiên Phúc, Đài Phụ, Phong Cáo, thì chủ về bệnh thận, hoặc
+0.136	0.825	0.639	hệ cơ quan sinh dục, cũng chủ về bệnh lao do sắc dục quá độ.
+0.214	0.802	0.639	Từ Vi có Hoa Tinh, Linh Tinh đồng độ hoặc hội chiếu, chủ về
+0.136	0.779	0.715	bệnh thấp hoa, bệnh sởi (thấp chân), bệnh ngoài da, vị nhiệt, rối loạn
+0.135	0.759	0.095	tiêu hóa.
+0.211	0.735	0.641	Từ Vi có Địa Không, Địa Kiếp đồng độ hoặc hội chiếu, chủ vẽ
+0.136	0.714	0.717	mắt hoa, mắt mờ, mắt bị cườm nước (glaucoma), đau dạ dày, vị hàn,
+0.135	0.692	0.235	đau thần kinh dạ dày.
+0.216	0.668	0.637	Từ Vi có Thiên Phủ đồng độ hoặc hội chiếu, cũng chủ về
+0.133	0.645	0.144	bệnh dạ dày.
+0.218	0.624	0.632	Từ Vi, Phá Quân, chủ về bệnh kín của phụ nữ; hội Kinh
+0.136	0.601	0.715	Dương, chủ về bị phầu thuật hoặc phá tướng, cũng chủ về nói cà
+0.133	0.579	0.719	lăm, thần kinh căng thẳng; gặp các sao thuộc hoa nặng, nên để
+0.136	0.557	0.717	phòng bệnh hệ thần kinh; nếu lại thêm tứ sát tinh cùng chiếu, chủ về
+0.136	0.535	0.715	thần kinh quá mẫn cảm, tâm thận bất giao, huyết khí bất hòa. Nếu
+0.136	0.510	0.647	các sao sát, kị, hình trùng trùng, thì chủ về thần kinh phân liệt.
+0.218	0.491	0.632	Từ Vi, Tham Lang, chủ về hiếu sắc; có Thiên Diêu, Hàm Trì
+0.135	0.467	0.715	hội chiếu, chủ về thủ dâm, di tinh, bệnh lao do sắc dục quá độ. Nếu
+0.136	0.445	0.717	gặp Kinh Dương, nam mệnh chủ về bao quy đầu quá dài; nữ chủ về
+0.136	0.423	0.715	âm môi lớn và quá dài, hoặc bệnh kín của phụ nữ. Nếu gặp Hồng
+0.136	0.401	0.717	Loan, Thiên Hi, kinh nguyệt không điều hòa, huyết trăng, rong kinh,
+0.136	0.377	0.205	bệnh kín ở tử cung.
+0.209	0.357	0.639	"Từ Vi, Thất Sát" chủ về táo bón hoặc tiêu cháy, khí hư, âm
+0.136	0.334	0.713	khuy, đau bụng: gặp sát tinh thì chủ về ngoại thương. Nếu gặp Liêm
+0.136	0.311	0.530	Trinh Hóa Kị, nên để phòng bị thương tổn bất ngờ.
+0.209	0.290	0.637	"Tử Vi, Thiên Tướng" chủ về da quá mẫn cảm, hoặc sỏi mật,
+0.133	0.267	0.715	sỏi thận, sói bàng quang; có thêm sát tinh thì chủ về viêm ruột thừa;
+0.133	0.245	0.715	có thêm Hóa Tinh, Linh Tinh thì chủ về hấp thu dinh dưỡng không
+0.133	0.222	0.039	tốt.
+0.211	0.201	0.637	Phàm Tử Vi nhập cung tật ách, gặp sát tinh hội chiếu, lại gặp
+0.133	0.180	0.556	thêm Thiên Hình, chủ về vì bệnh mà phải phẩu thuật.
+0.211	0.156	0.633	Từ Vi gặp các sao đào hoa, còn gặp Liêm Trinh Hóa Kị, chủ
+0.133	0.113	0.232	KHÂM THIÊN GIẢM BÍ CÁP
+0.799	0.109	0.039	305

@@ -1,0 +1,35 @@
+0.349	0.919	0.344	• Cung menh cia nguyin cuc phi Hoa Lc nhjp cung tit ich
+0.308	0.899	0.387	cia nguyen cuc thi thm tinh lgc quan, co the de phat phi. Neu cung
+0.308	0.877	0.387	lit ach cia nguyin cuc phi H6e Lic nhip cung mfnh aia nguyin cus
+0.308	0.857	0.292	la ngubi co tinh tinih ring rai khing khii, ua si difn.
+0.346	0.833	0.349	Neu cung quan Ife cia nguyin cuc phi Hoa Ki nhap cung
+0.308	0.813	0.387	phu mau cia nguyin cuc va xung cung iit ach cia nguyen cuc: cung
+0.308	0.791	0.387	quan I6c la hinh vi （EQ）. xung xa cung it ach lh bin tam, viy nguoil
+0.305	0.768	0.272	nay khong co luong tam nhung co long bao thd.
+0.349	0.747	0.346	Neu cung tat ach lh cung vi"1" （tha nhal, cung phic dirc la
+0.308	0.727	0.387	cung vi dtm nghich dein "6 , viy cung tit ich va cung phic dic theo
+0.308	0.704	0.390	Ha D5 not lh “nhat iuc cing tong , gica hal cung co khi truong
+0.308	0.680	0.064	ruong omg
+0.349	0.660	0.346	Cung tit Ach Lh cung vi"1" （thi nhat）， cung mirh Lh cung vi
+0.308	0.638	0.390	dtim nghich diih "8'， viy cung mfnh lh cung vi "tayft tinh cia cung
+0.308	0.616	0.387	tit dch. Cho nen xem ve tinh hinh chuyen bitn cua tst benh thi phal
+0.308	0.596	0.121	quan sit cung menh.
+0.349	0.574	0.346	Cung tit ach, cung quon Ikc, oung phu miu, cung phu the la
+0.308	0.554	0.297	tir chinh cia cung tit ache t chinh la ~the, h "tinh".
+0.346	0.530	0.351	Cung tht sch, cung difn trpch, cung huyrh de la tam phuong
+0.308	0.510	0.290	cin cung tit Achy; tam phurong la "dung'.h ~4ing".
+0.349	0.488	0.346	Cung vi "khi so cia cung tht ach lh cung huynh de: cung t
+0.308	0.465	0.272	ach cing ia cung vi "khi so cua cung dien trech
+0.349	0.444	0.346	Mubi hai cung chis ra bin cung vi d5i cung, cung tat ach La
+0.308	0.424	0.387	bin cung, thi cung phu miu la doi cung. "phu. tht hop Igi thanh thal
+0.308	0.402	0.241	cvc, tuythn "phu. tir" hh tuytin quang minh
+0.349	0.362	0.210	2.6.2. Huyen nghia cia cung tit ich
+0.349	0.316	0.346	Ntu khing c6 quan nifm chinh xsc va co he thong ve Tur Vi
+0.308	0.296	0.387	Dlu S5, lic lujn giai minh bin bgn se cam thaly rat boi roil, vi khi
+0.308	0.276	0.390	nhin menh ban ban dE thiy diu oe nhu troing ring hafe nhur dung
+0.308	0.253	0.390	phai dinh. Lay cung tit ach thiy H6a Lic ［nlm sinh］ de lam vi du. co
+0.308	0.231	0.387	thve ban se lusn giai lh: lac qumn, tinh cim ds dio, bung da ring rai，
+0.308	0.210	0.387	cho ien ngubi hioi mip, roi them vao vai lofi mieu ta co g nghia bat
+0.308	0.189	0.387	cap nhur dira vao tinh chat cia cic sao tpe thi cung tit ich ma lujn
+0.308	0.167	0.385	giai benh tat （ma chin piin mubi la khing linh nghifm）. Cho nen
+0.669	0.116	0.021	239

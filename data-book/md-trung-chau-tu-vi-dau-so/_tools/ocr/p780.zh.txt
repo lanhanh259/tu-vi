@@ -1,0 +1,34 @@
+0.203	0.934	0.660	Neu dai van hoac Inu nien gap nhom tinh henay. cing.chu
+0.124	0.904	0.301	ve tien thu trong su nghiep.
+0.199	0.866	0.667	*Thien Co, Cu Mon" dong d6.o hai cung Mao holc DAu.
+0.124	0.844	0.741	tecmg hoi Tien Dong，.va muon "Thai Am. Thei Dromg" dE herihop
+0.125	0.821	0.739	Thien Co Hoa Quyen thi Thien Dong at se dong thoi Hoa LixNeu
+0.125	0.798	0.742	Thien Ca o cung Dau thi hoi Thien Dong co Loc Ton dong d6. hnac
+0.123	0.772	0.267	la cach"Loc tring diep".
+0.205	0.753	0.667	Nhumg bat ke Thien Co Hoa QuyEn thuoc loai "Quyan Lor"
+0.125	0.730	0.746	tring diep, hay "Ca Cur Dong lam"， thong thuing deu thieu lgc Sien
+0.125	0.706	0.744	thi, cho nen Hoa QuyEn cing chi co the phat huy muru tri va quya
+0.125	0.682	0.615	bien, tinh co dong, lam ting hieu suat hoat dong cia no.
+0.203	0.660	0.667	Muon Iuan doan, danh gia cach cuc cua nhom sao nay cao
+0.125	0.636	0.746	hay thap, can phai dong thori xem xet Thien Luong cia cung phuc
+0.125	0.613	0.745	durc ma dinh. Neu Thien Luong hoi hop voi cac sao khong tot, thi doi
+0.123	0.589	0.748	nguoi thieu muc tieu. Hon nira, con phai xem xet cung co Thai
+0.125	0.566	0.747	Duong dong do. NEu do la cung unu thi co the vinh than; neu khing.
+0.123	0.543	0.610	tuy chi vE du gia nhumg kha trbi noi, khong thiet thc.
+0.199	0.496	0.674	"Thien Co, Thien Luong” d6ng d6 d hai cung Thin hoac Tua，
+0.123	0.474	0.754	turong hoi "Thien Dong, Thai Am"， va mupn "Thai Duong. Cu Mon"
+0.123	0.450	0.754	de hoi hop. Thien Co Hoa QuyEn thi Thien D6ng at se Hoa Lox，
+0.121	0.426	0.503	nhumng Thien Co cing se hpi hop voi sat tinh.
+0.203	0.402	0.671	Nhom sao co ket cau kieu nay thich Thien Co Hos Quyin.
+0.121	0.379	0.754	thuing thuong co the nho csc quyet dinh chinth xic ma giam bot ip
+0.121	0.355	0.754	Iuc cia nhimg bien dong thay doi trong cudc doi; dong thiri con Lam
+0.121	0.332	0.754	tang ning lurc vach ke' sach va nang hurc Janh dao cia ban thain merth
+0.201	0.285	0.674	Neu co Van Xuromg Hoa Khoa dong thii dehn hoi, thi diy lau la
+0.119	0.261	0.754	cach auc "Co Nguyet Dong Lurong" cd tinh chat toit nhait. Ban diu
+0.119	0.237	0.758	voin co ban chat phi quy khong lau ben, den day thi coi nhu di gua
+0.119	0.214	0.756	quyet "Phii quy khong lau ban" phan nhieu vi co nhimg bifin dmg
+0.121	0.191	0.754	thay doi khong Can thiet. Nhumg lic Thien Ca Hba Quyln ma con
+0.119	0.167	0.758	thanh “Lic QuyEn Khoa hoi"， se khing co nhing bien dong thay d
+0.119	0.144	0.757	khing cin thiet, ma chi co nhirng bith dong thay doi voi biln 的ttm
+0.114	0.126	0.233	dhin den thanh cong.
+0.119	0.080	0.242	BORAN TwedN GuM e CAP

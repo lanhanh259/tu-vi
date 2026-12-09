@@ -1,0 +1,36 @@
+0.211	0.936	0.643	Cự Môn độc tọa ở hai cung Tị hoặc Hợi, cung mệnh tất sẽ hội
+0.136	0.915	0.719	Thải Dương và Thiên Lương, chủ về bất hòa với cha vợ hoặc nhà
+0.136	0.892	0.719	chông. Gặp lục sát, trước hôn nhân và sau kết hôn đều xảy ra chuyện
+0.136	0.870	0.630	tinh cảm thay đổi. Nam mệnh chủ về có vợ tài giỏi xinh đẹp.
+0.211	0.826	0.191	(11) Thiên Tướng
+0.211	0.805	0.645	Chủ về người phối ngẫu là do yêu nhau mà kết hôn, chứ
+0.136	0.781	0.719	không do gia đình sắp đặt, hoặc chủ về gần nhau ít mà xa nhau
+0.135	0.760	0.070	nhiều.
+0.211	0.736	0.645	Nam mệnh hay nữ mệnh đều chủ về thân càng thêm thân,
+0.133	0.714	0.612	hoặc tinh cũ trở lại, hoặc quen biết cũ gặp lại rồi yêu nhau.
+0.211	0.691	0.645	Nữ mệnh nên lấy người lớn tuổi; gặp cát tinh, chủ về được
+0.133	0.669	0.456	chồng quan tâm, chăm sóc, xử sự dịu dàng.
+0.211	0.648	0.616	Có Từ Vi đồng độ, chủ về có vạ chí cao, nên kết hôn muộn.
+0.211	0.624	0.643	Thiên Tướng gặp Vũ Khúc, Phá Quân, chủ về có nạn tai, điều
+0.136	0.602	0.721	tiếng; là mệnh hai lần kết hôn, nếu đã từng hủy hôn ước thì có thể
+0.136	0.581	0.062	miễn.
+0.211	0.557	0.645	Thiên Tướng gặp Hóa Lộc và có Lộc Tôn đồng cung, chú về
+0.135	0.536	0.111	vợ có tiền.
+0.211	0.512	0.645	Thiên Tướng độc tọa ở hai cung Sửu hoặc Mùi, chủ về được
+0.133	0.490	0.721	giúp đỡ ở nhà; nam mệnh hơi bị tình trạng vợ đoạt quyền chồng.
+0.133	0.467	0.721	Nếu cung mệnh có Vũ Khúc Hóa Kị, chủ về chia li; nữ mệnh thì đẹp
+0.133	0.445	0.240	đôi với người lớn tuổi.
+0.211	0.423	0.643	Thiên Tướng độc tọa ở hai cung Mão hoặc Dậu, chủ về kết
+0.133	0.400	0.721	hôn muộn, vợ chồng không cùng xu hướng, sở thích. Vợ thi chủ về
+0.133	0.379	0.721	hiền thục nhưng tính cương cường; chồng thì chủ về hướng nội;
+0.133	0.355	0.575	không có sát tinh thì có thể sống với nhau đến bạc đầu.
+0.211	0.335	0.643	Thiên Tướng độc tọa ở hai cung Tị hoặc Họi, nam mệnh thì
+0.133	0.313	0.719	chủ về có vợ đỡ đần việc nhà, thuận theo ý chồng; nữ mệnh thì
+0.133	0.289	0.682	chồng không mấy tốt, mệnh đào hoa, thường nhìn ngó bên ngoài.
+0.211	0.243	0.187	(12) Thiên Lương
+0.211	0.223	0.641	Nam mệnh, chủ về có vợ xinh đẹp, nhưng nên lớn hơn mệnh
+0.131	0.200	0.197	tạo ba tuổi trở lên.
+0.209	0.180	0.643	Thiên Lương có Thiên Đồng đồng cung mà Hóa Ki, chủ về
+0.131	0.156	0.509	chia li rồi tái hợp nhưng khắc, khắc rồi lại chia li.
+0.133	0.111	0.230	KHÂM THIÊN GIÁM BÍ CÁP
+0.797	0.109	0.045	269

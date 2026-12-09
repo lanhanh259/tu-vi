@@ -1,0 +1,33 @@
+0.349	0.918	0.192	5.1.8. Toi nen lim gi de phat cai？
+0.346	0.874	0.346	Bin co phit la ngvoi giu co khing? Hiin tai khong thu.in loi.
+0.308	0.854	0.385	sau nay se co vin toi dehn khong? Tim co hbi de tro nin giau co e
+0.308	0.832	0.385	dau? Vit gih ngiy cing ting vot, chi dua vio tien luong thi khong
+0.308	0.810	0.382	cach nao thinh nguoi giau col Ban thich hop dsu tu co phieu hay
+0.308	0.790	0.382	mua nha cho thue? Hay la ban c6 van "phs tai" can phai thin trong？
+0.308	0.766	0.385	Tir Vi DSu S6 chi yfu ding cung huynih de va cung difn trach de
+0.308	0.746	0.385	quan sat van the' thi phi, kf dih lh cung quan Ie va cung thi bach
+0.308	0.724	0.385	Cung din trach chi vE gia nghitp va bal dong sin, nhumg "cai kho
+0.308	0.702	0.385	dE kitim tifn （cung vi dien trach cis cung thi bach） lai o cung huynh
+0.308	0.682	0.385	de. cho nin cung huynh df co vitri cuc ki quan trong. Cung quan Ic
+0.308	0.658	0.385	chi vE thai do lam vife cia mndt ngrot, tinh quan trong cia ching J
+0.308	0.636	0.385	nsang nhau. Cung din trach trons Ti Vi Diu Sf cang chutim mot
+0.308	0.616	0.387	dja vi rat quan trong trong vike luin doin ve tai phd, khong nhimg
+0.308	0.598	0.385	c the doin ra tinh hinh bat dlng sin hitn cs, ma con cs thE biei
+0.308	0.572	0.228	durpc gla dinh co an Lac hay khong. v.w...
+0.346	0.551	0.346	Trong Tie Vi Diu S6, y tuong theo nghia hep cia cung tai
+0.308	0.530	0.385	bach lh ding de lufn doin nilng Iuc kitin tufn va tinh hinh tai phi
+0.308	0.508	0.385	nhicu it the nio; cin g tuong theo nghia rong la "giao dich”. "Giao
+0.308	0.487	0.385	dkh" Ia thude vE ding thail, di lh auing vi giao dich, c thu vio it
+0.308	0.463	0.385	phai co cho ra, mufn biet phuong thir cho ra thi xem xet tinh chat
+0.308	0.441	0.177	cia chc sao trong cung tai bgch
+0.349	0.419	0.344	Vi du, cung tai bach Ia Cu Min H6a Ki thing thuing nguot
+0.308	0.399	0.385	ta cho ring, dua vdo khft thi df kitimn titn, nhumg vife kitim tien
+0.308	0.375	0.385	khong duoc thufn Ioi va cing khing Sn dinh, v.v.. Thuc ra, cung tiil
+0.308	0.354	0.385	bach la cung giao dich, duong nhiin do la noi thu vao va cho ra: vi|
+0.308	0.332	0.385	vay phai ding de xem mfnh to ding phuong thirc gi kitim tien
+0.308	0.311	0.385	muu sinh. Dyra vio cung tai bach co the luin doin thai do ding tien
+0.308	0.290	0.385	va phurong thirc kitm tien cia menh taor do la nguyin tic giao dich.
+0.308	0.266	0.277	ma cing phi hop voi nghis goe cia cung tai bach
+0.349	0.200	0.149	Cung tai bach co Hoa Lic
+0.346	0.180	0.346	Miu ngubi niy trbri sinih gioi giao se, mifng mom Lanh loi, rat
+0.308	0.158	0.385	biet noi chuyin, thuing thuing ho khing cin toim nhieu sirc huc

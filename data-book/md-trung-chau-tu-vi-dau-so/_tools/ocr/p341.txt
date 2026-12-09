@@ -1,0 +1,33 @@
+0.138	0.936	0.622	thì rốt cuộc cũng bị đục khoét, chiếm đoạt, hay làm liên lụy.
+0.209	0.894	0.154	(14) Phá Quân
+0.209	0.868	0.647	Phá Quân thủ cung giao hữu, trong tinh huống thông thường
+0.133	0.847	0.721	cũng chủ về vì bạn bè mà phá tán hao tài, hoặc vì người dưới quyền
+0.133	0.826	0.628	phán bội mà dẫn đến sự nghiệp bị tốn thất, tiền bạc phá tán.
+0.209	0.802	0.647	Nếu lại gặp sát tinh hội chiếu, thì tình huống chuốc oán hay
+0.133	0.780	0.723	phản bội càng nặng, có thể gây ra tai họa. Nếu có Kinh Dương, Đà
+0.133	0.759	0.723	La, Hoa Tinh, Linh Tinh, Kiếp Sát, Âm Sát, Thiên Hình, Đại Hao hội
+0.131	0.735	0.725	chiêu, thi chủ về vi bạn bè mà chuốc họa, phạm pháp, hoặc bị người
+0.133	0.713	0.721	dưới quyền âm mưu gây tổn hại, hoặc xâm phạm, trộm cắp, chiếm
+0.133	0.691	0.725	đoạt. Có cát tinh hóa giải, thi bạn bè và người dưới quyền vẫn bất lợi,
+0.131	0.667	0.326	chi bị liên lụy nhẹ hơn mà thôi.
+0.207	0.646	0.649	Phá Quân rất ngại Vũ Khúc đồng độ, chủ về bạn bè và người
+0.131	0.623	0.308	dưới quyền khẩu thị tâm phi.
+0.207	0.600	0.647	Chi có Từ Vi đồng độ là tốt nhất, chủ về có bạn bè hữu ích và
+0.131	0.579	0.608	thẳng thắn, người dưới quyền trung thành và ngay thắng.
+0.207	0.535	0.417	(15) Ảnh hướng của các sao phụ, tá, sát
+0.201	0.488	0.263	- Văn Xương, Văn Khúc
+0.205	0.465	0.651	Thông thường chủ về nhiều bạn bè và nhiều người dưới
+0.131	0.443	0.725	quyền. Nhưng nếu Văn Xương hoặc Văn Khúc Hóa Kị, thì lại chủ về
+0.131	0.420	0.725	người dưới quyền thiếu tài cán làm việc, bạn bè ít có trợ lực, không
+0.131	0.398	0.460	nên trông cậy vào họ để sáng lập sự nghiệp.
+0.207	0.375	0.649	Văn Xương Hóa Kị mà gặp sát tinh, chủ về vì bạn bè hoặc
+0.131	0.355	0.723	người dưới quyền mà dẫn đến sai lầm hoặc sơ sót về văn thư. Văn
+0.133	0.333	0.723	Khúc Hóa Kị gặp sát tinh, thì chủ về vì bị ảnh hưởng của bạn bè mà
+0.133	0.311	0.246	dẫn đến đầu tư sai lấm.
+0.207	0.264	0.185	Tả Phụ, Hữu Bật
+0.207	0.242	0.649	Thông thường chủ về nhiều bạn bè và người dưới quyền, mà
+0.133	0.219	0.616	còn đắc lực, nhưng cần phải gặp sao cát hội hợp mới đúng.
+0.209	0.198	0.645	Nếu có Thiên Hư, Âm Sát, Thiên Nguyệt hội hợp, thì nhiều
+0.133	0.175	0.688	bạn bè hay người dưới quyền cũng vô ích, nên tránh xa tiểu nhân.
+0.131	0.105	0.041	346
+0.470	0.110	0.386	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

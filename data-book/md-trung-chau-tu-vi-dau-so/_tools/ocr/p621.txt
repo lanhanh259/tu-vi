@@ -1,0 +1,58 @@
+0.201	0.937	0.117	- Chú giái:
+0.203	0.911	0.651	Nam mệnh Thái Âm Hóa Ki (xem hinh 249), nữ mệnh Thái
+0.127	0.890	0.158	Dương Hóa Ki.
+0.131	0.850	0.076	PHỤ MÀU
+0.304	0.852	0.097	PHÚC ĐỨC
+0.450	0.850	0.051	NGO
+0.501	0.847	0.094	ĐIÊN TRẠCH
+0.138	0.836	0.088	Liêm Trinh hã
+0.312	0.837	0.111	Cự Món vưng
+0.503	0.836	0.117	Thiên Tướng nhàn
+0.634	0.844	0.136	MÙI SỰ NGHIỆP
+0.789	0.840	0.057	THÂN
+0.144	0.825	0.083	ham Lang ha
+0.680	0.830	0.125	Thiên Đồng vượng
+0.680	0.818	0.117	Thiên Lương hàm
+0.129	0.778	0.051	MỆNH
+0.261	0.780	0.244	THÌN Nam mệnh sinh năm Át
+0.678	0.775	0.086	GIAO HỮU
+0.129	0.766	0.125	Thải Ảm nhân (Ki)
+0.811	0.774	0.039	DAU
+0.129	0.754	0.072	Kinh Dương
+0.687	0.761	0.090	/a Khúc vượng
+0.688	0.751	0.081	Thất Sát nhân
+0.129	0.708	0.084	HUYNH ĐỆ
+0.257	0.711	0.045	MÃO
+0.413	0.715	0.162	Chủ về "khắc thể"
+0.686	0.706	0.064	THIÊN DI
+0.133	0.698	0.097	Thiên Phù bình
+0.795	0.706	0.053	TUAT
+0.688	0.695	0.094	hái Dương hài
+0.129	0.639	0.070	PHU THÊ
+0.261	0.641	0.109	DÂN TỪ NỮ
+0.458	0.639	0.117	SUN TÀI BẠCH
+0.649	0.638	0.105	TI TẠT ÁCH
+0.817	0.637	0.033	HỌI
+0.131	0.627	0.035	Đi La
+0.310	0.628	0.080	Từ Vi miéu
+0.503	0.628	0.090	Thiên Cơ miễu
+0.310	0.616	0.115	Phá Quân vượng
+0.454	0.562	0.078	H. 249
+0.197	0.515	0.162	- Nguyên văn:
+0.201	0.469	0.550	Kinh Dương Xương Khúc Tả Hữu đồng, ban ngân ám chí.
+0.197	0.445	0.146	- Dịch nghĩa:
+0.195	0.423	0.666	Kinh Dương Văn Xương, Văn Khúc Tả Phụ, Hữu Bật tụ tập,
+0.127	0.402	0.584	chủ về trên người có lốm đốm, hoặc nốt ruồi ở chỗ kín.
+0.199	0.375	0.119	- Chú giải:
+0.199	0.354	0.662	Văn Xương, Tả Phụ, Kinh Dương là một nhóm; Văn Khúc,
+0.127	0.332	0.621	Hữu Bật, Đà La là một nhóm. Nếu lẫn lộn thì không đúng.
+0.199	0.283	0.162	- Nguyên văn:
+0.201	0.262	0.363	****E1, 45%**48#
+0.201	0.242	0.637	Kinh Hóa Liêm Trinh Cự Môn đông, thương tàn ám tật thả chiêu hình.
+0.199	0.213	0.148	- Dịch nghĩa:
+0.201	0.194	0.663	Kinh Dương, Hoa Tinh, Liêm Trinh, Cự Môn tụ tập; chủ về
+0.129	0.169	0.501	tổn thương, tàn tật, hay bị ám tật, "hình khắc".
+0.203	0.143	0.117	- Chú giải:
+0.202	0.125	0.661	Liêm Trinh gặp Kình Dương, Hòa Tinh mà còn Hóa Ki; hoặc
+0.475	0.094	0.388	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.129	0.081	0.041	636

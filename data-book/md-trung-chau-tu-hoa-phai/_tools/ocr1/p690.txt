@@ -1,0 +1,5 @@
+0.212	0.918	0.580	vì trong mệnh bàn của người phối ngẫu không nhất định là Từ Vi tọa
+0.212	0.893	0.580	thủ cung mệnh. Đúng là Từ Vi tọa cung phu thê của mệnh tạo, là ý
+0.212	0.873	0.576	tượng: mệnh tạo xem người phối ngẫu là trọng tâm cuộc sống rất
+0.212	0.542	0.580	cơ hội kết hôn, dù mệnh tạo rất phong lưu, có rất nhiều bạn bè khác
+0.212	0.517	0.048	giới!

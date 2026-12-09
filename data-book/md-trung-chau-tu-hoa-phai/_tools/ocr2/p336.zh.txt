@@ -1,0 +1,36 @@
+0.346	0.918	0.223	3.3.3. L.ugn ve chc sao thujc tinh mjc
+0.346	0.874	0.349	Viec luin giai menh bin co chinh xac hay khong, co lien quan
+0.305	0.855	0.390	rat nhifu voi tinh nga hinb cia che sao: trong Dfu S5, cic sao thudc
+0.308	0.833	0.387	moe khong nhitu, chi co Thitn Co （At mix）， Tham Lang （Cihp mic，
+0.305	0.811	0.390	Quy thiy）. va Liem Trinh （At mic, Dinh hba）， Trong s5 d6, Tham
+0.305	0.790	0.390	Lang via Liem Trinh khong dom thusin co mbe khi, dong thoi con phail
+0.305	0.768	0.387	phin biet co kem tinh thiy va tinh hoa. Vi thay se sinh mnoc, con hoa
+0.305	0.746	0.387	Ih do moc sinh, do do Tham Lang va Liim Trinh deu co tinh chal
+0.305	0.726	0.390	rieng cin ching, ngim chira duc vong khic nhau. Cho nen trong
+0.305	0.704	0.390	truyEn thoing Tir Vi Dfu S5, hai sao nay duoc xem Ih hai sao dho hoa
+0.305	0.682	0.390	Ion nhat. Do ban thin Tham Lang c6 kiem tinh chit Quy thiy. nln
+0.305	0.660	0.390	tinh cam rat phong pha, tieh chut dho hoo cia no cang ning hon
+0.305	0.638	0.390	Liem Trinh. Nhung hai sao niy c6 thE hitn tinh chat dio hoa hay
+0.305	0.616	0.387	khong, lh phai xem no o cung nho, trong cung co phu tinh hay）
+0.305	0.596	0.387	khong, cho dtin tinh hinh c6 bi khol ding hay khing o chc cung
+0.305	0.576	0.387	tuong quan khic vE tinbh cim mi dinh. Thifn Co trong DSu S6, lh Al
+0.305	0.554	0.390	moe don thuin, vi vay tri tut, l lofn ning Iupc s6 chirc lien ket.. deu
+0.305	0.530	0.390	hom ngubi. Lifm Trinh cang c6 tinh At mik, cho nin cing ia sao dai
+0.308	0.508	0.385	bieu cho tri tue sieu quin, nhung tri tue thdng minh cia Liem Trinh
+0.308	0.488	0.385	c tinh chuyen mot mai nhon nbo a6 （vi Lifm Trinh Ih moc sinh
+0.305	0.463	0.390	hoa）， co muc dich, con co tinh chat muu lupc, khing ring bing Thien
+0.308	0.443	0.387	Co. Do do Liem Trinh thuing bi hifu Lfim la thong minh vat hofc xbo
+0.349	0.399	0.346	Mic trong the gii tu nhien la phitim chi chc logi thuc vit: tir
+0.308	0.377	0.387	c6 chi kim, van nhan, thi si thuing liy chc logi cay （m6c） dE vi voi
+0.308	0.355	0.387	nhain cich, nhur mai la ci dfc cao ngzo trube suong tuyet, iric lh tiet
+0.305	0.332	0.390	khi cao thuong cic la thanh dam mb co chi Ion. Trong thurc sE, bst ke
+0.308	0.310	0.385	la ciy coi moc thing dimg simng simg, hay lh ding co menh mong.
+0.308	0.288	0.385	deu co dic tinh chung lh "sinh truong，'co sic sing manh'. Vl
+0.308	0.266	0.385	hurong sinh truing cia ching phiin nhitu Bh di ve huing duong.
+0.310	0.244	0.382	huong sing sia; do do che sso thuoc tinh mec co tuong quan voi tinh
+0.308	0.224	0.385	siho dus, khai minh. Ngi hirh cia Tham Lang li thuoc Gisp mic，
+0.308	0.200	0.387	theo Sir ki 史记 cia Tu Mi Thitn, Gifp tupng trung cho hifn tuyng
+0.308	0.178	0.387	manh nha, phat sinh. Vi vay dbc tinh gibo dyc, khai minh cia n6
+0.308	0.157	0.385	cing ri ring. Gisp mfe thuing thuing ls cay ci dimg simg simg，
+0.308	0.109	0.021	336
+0.495	0.113	0.200	TRI NG CHit T WT DAl SO-TimoA PHAs

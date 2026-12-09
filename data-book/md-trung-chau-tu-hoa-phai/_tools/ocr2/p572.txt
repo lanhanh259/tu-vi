@@ -1,0 +1,33 @@
+0.346	0.919	0.349	- Tà thuật, ma quý, thăn đàn, miêu nhỏ, nghĩa trang, gò má,
+0.305	0.899	0.390	ngô hèm, phá nhà, ngà ba đường mạch nước ngấm, đường nước
+0.308	0.877	0.315	dưới đất, bải mạt chược (xưa lãy xương động vật chẽ ra).
+0.346	0.857	0.200	- Gia tộc, gia đình, hộ khẩu, hộ tịch.
+0.346	0.833	0.349	- Công việc không có giấy chứng nhận, bác sĩ gia đình, đông
+0.305	0.813	0.392	bóng, tiên phú (bùa tiên), thây địa lì, thuật sĩ giang hồ, trộm cắp, tập
+0.305	0.793	0.079	đoàn lửa đảo.
+0.346	0.769	0.154	- Tây được, bệnh viện nhỏ.
+0.346	0.747	0.349	- Đồ ăn vặt (ngoài hai bữa chính), thích ăn uống, ân ngon
+0.305	0.727	0.041	miệng.
+0.346	0.705	0.349	- Ứng ở co thế con người: Thực quản, dạ dày; khỏi u, ung thu.
+0.305	0.682	0.390	bệnh mạn tính, người bệnh phải uống thuốc quanh năm, trúng tà,
+0.305	0.662	0.046	âm khí.
+0.346	0.640	0.326	- Đường sắt, vận tái, xe tải, xe ca, xe công (không cao cấp).
+0.349	0.599	0.123	5.2.11. Thiên Tướng
+0.346	0.554	0.349	Ngũ hành thuộc Nhâm thủy; hóa khí làm "In", chủ về
+0.308	0.532	0.331	"quyền", "quan chức ", cai quản "y thục", chủ về "tước vị".
+0.346	0.510	0.349	- Thác nước, suối phin nước (nhân tạo), không phải nước
+0.305	0.488	0.097	dùng để nãu ăn.
+0.346	0.465	0.349	- Chi tay, tướng thuật, thuật xem tướng xưong, tướng nhà.
+0.305	0.441	0.174	tường mỗ má, tưởng động vật.
+0.346	0.421	0.187	- Đồ ăn ngon (chế biến tinh xảo).
+0.346	0.397	0.144	- Người chuyên hòa giải.
+0.349	0.377	0.054	- Sao thọ.
+0.349	0.333	0.123	5.2.12. Thiên Lương
+0.349	0.290	0.346	Ngũ hành thuộc Mậu thố, là "ấm tinh" (sao che chỏ, kéo dài
+0.305	0.268	0.056	tuổi thọ).
+0.349	0.247	0.346	- Còn gọi "phụ mẫu tính, lão đại tinh"; quan viên, cảnh sát,
+0.305	0.222	0.208	cục điều tra, quản nhân, tưởng quản.
+0.349	0.200	0.346	- Thuốc bảo chế từ thực vật, Đông dược, Đông y, bệnh viện
+0.308	0.180	0.174	chuyên khoa (kéo đài tuổi thọ).
+0.349	0.158	0.323	- Đại thụ (che chỏ), nhà lâu lớn, "biệt thự ", nhà ở cao cấp.
+0.495	0.116	0.197	TRỊ NG CHẤU TY ST ĐẢT SỐ - TỪ HÒA PHẢI

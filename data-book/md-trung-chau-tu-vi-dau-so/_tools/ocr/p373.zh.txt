@@ -1,0 +1,37 @@
+0.137	0.935	0.719	kien cua ngvai khac de suy tinh them. Neu khong co cac sao cat hoi
+0.136	0.911	0.304	chieu, thu thanh kien rat nang.
+0.209	0.892	0.645	Neu Ti Vi khong co cac sao cat hoi hop, ma co Dia Khong.
+0.135	0.868	0.722	Dia Kiep dong d6, thi chu ve thich triet li, neu lai gap them Hoa Cai
+0.136	0.843	0.719	dong do, menh tao at thich nghien ctru tn giao. Neu co Dia Khong，
+0.133	0.823	0.719	Dia Kiep dong do, lai gip sat tinh, co the nghien ciru toan li va khoa
+0.133	0.796	0.148	hoc img dung
+0.205	0.778	0.649	Ti Vi thu cung phic dirc, thong thurong chi vE tu turong cao
+0.131	0.754	0.663	thuong, hoac co ham muon lanh dao va wa chi phoi nguoi khac.
+0.203	0.733	0.649	Ti Vi neu co Da La dong do, thi chi ve hay suy nghi tuy lam
+0.131	0.710	0.721	cho minh bat roi kho xir, khong co chuyen gi dang ma cir buon
+0.131	0.682	0.066	phitn.
+0.201	0.664	0.655	Ti Vi neu co tir sat tinh hoi hop, lai gip Dia Khong, Dia Kiep，
+0.131	0.640	0.721	Thien Hinh, Dai Hao, thi phain nhieu tinh than hay buon phien nong
+0.131	0.616	0.589	nay; neu lai co Hoa Kihoi chieu, thi chi ve lo nghi nhieu.
+0.201	0.594	0.651	Tir Vi cd Thien Phi hoac Thien Tuing dong do, deu chi ve
+0.131	0.570	0.719	tinh thain vui ve cdi md; co them sit tinh thi sinh buon phien, tinh
+0.131	0.547	0.165	than biquay roi.
+0.201	0.524	0.649	Tir Vi co Tham Lang ding do, hoi cac sao dao hoa, chi vE co
+0.131	0.500	0.719	so thich huong thu thi tiru, cam ki, hoac trang gio, co bac; neu hoi
+0.131	0.476	0.719	Van Xuong, Van Khic thi thich van nghe, neu co Dia Khong, Dia
+0.131	0.454	0.415	Kiep dong do. thi nhay cam vE van nghe.
+0.201	0.430	0.649	Tir Vi co That Sat dong do, hoi cat tinh thi thich I6ng quyen，
+0.131	0.408	0.719	hGi sao hung sat thi hay buon phien, nong nay, bat an, hoic lam vifc
+0.131	0.387	0.148	thieu suy nghi.
+0.201	0.361	0.647	Ti Vi co Pha Quan dong de hoac hoi chieu, chi va wa dich
+0.131	0.338	0.722	than ra sic, dich than lam, ma con thuong thay doi chi y; neu hpi cat
+0.133	0.315	0.717	tinh thi con durgc, neu hoi cac sao hinh, sat thi chia vE than tam vat
+0.133	0.292	0.720	va, sang ra lenh chieu doi y, nhumng vat va ma lai tu cam thaiy hai
+0.131	0.274	0.053	long.
+0.201	0.228	0.134	（2） Thien Co
+0.202	0.198	0.646	Thien Ca d cung phic dirc, thong thuring chi vE co tu tuong
+0.135	0.174	0.712	nhay ben, nhumg cing chinh vi vay khien tinh thain cua menh tao
+0.136	0.158	0.167	khong dugc yen.
+0.206	0.128	0.643	NEu Thien Co H6a Ki, lai chi va lam vifc lo trubcsg sau, gap
+0.138	0.092	0.037	376
+0.453	0.078	0.394	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI

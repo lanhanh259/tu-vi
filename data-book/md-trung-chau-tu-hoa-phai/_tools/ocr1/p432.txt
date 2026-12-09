@@ -1,0 +1,31 @@
+0.216	0.922	0.160	đình trợ lực nhiều.
+0.271	0.900	0.312	Thu nhập ổn định, ít nhưng đều đặn.
+0.275	0.856	0.261	Cung điên trạch tự Hóa Khoa:
+0.271	0.833	0.513	Gia đình có giáo dục tốt, có bầu không khí thư hương, con cái
+0.212	0.812	0.520	diện mạo thanh tủ, thông tuệ, nhu thuận, có khí chất văn nghệ.
+0.271	0.788	0.513	Có năng lực quản lí tài chính, phần nhiều đêu có kể hoạch rõ
+0.212	0.767	0.576	ràng về tài chính, lúc căn tiết kiệm thì tiết kiệm, lúc cần tiêu xải thì
+0.212	0.743	0.439	tiêu xải, cách hưởng thụ thanh nhã, không lãng phí.
+0.271	0.720	0.513	Có thế có bất động sản, do người khác giúp đỡ mà có được.
+0.219	0.698	0.491	mua nhà không cầu lón hoặc sang trọng, đủ ở là thỏa mãn.
+0.275	0.677	0.283	Nhà ở thoải mái; cuộc sống vui về.
+0.268	0.655	0.520	Rất có duyên với người khác giói, giao du nhiều bạn bè khác
+0.212	0.632	0.572	giói, nhưng không dính dáng nhục dục. (Xin xem thêm mục liên
+0.212	0.610	0.193	quan trong chương 6)
+0.283	0.565	0.428	Cung điên trạch phi Hóa Khoa nhập cung phúc đức
+0.282	0.544	0.491	ó nhiều phúc ấm, phùng hung hóa cát, biết trân quý đôn
+0.212	0.518	0.223	tiên, trân quý hạnh phúc.
+0.275	0.498	0.506	Người phối ngẫu rất có duyên với người chung quanh, sức
+0.219	0.477	0.435	khỏe tốt, chú trọng việc điều chỉnh đời sống tỉnh thăn
+0.268	0.452	0.517	Công việc hay sự nghiệp của người phối ngầu đều bình ổn.
+0.212	0.430	0.368	thuận lợi, nhẹ nhàng: hòa hợp với đồng sự.
+0.275	0.385	0.439	Cung điễn trạch phi Hóa Khoa nhập cung phụ mẫu:
+0.275	0.363	0.506	Cha mẹ là người sáng suốt, có lí lễ, hiên hòa, không so đo tính
+0.212	0.340	0.572	toán với người khác, sinh hoạt gia đình vui vé, rất quan tâm chấm lo
+0.212	0.320	0.138	cho mệnh tạo.
+0.271	0.275	0.275	(4) Cung điễn trạch phí Hóa Kị:
+0.290	0.228	0.361	ung điên trạch phí Hóa Kị nhập cung mệnh
+0.290	0.208	0.480	nh tỉnh bảo thú, quản lí tài chính theo nguyên tắc của mìn!
+0.216	0.183	0.565	bản thân tiết kiệm, cũng không thích chiếm tiện nghi của người khóc.
+0.264	0.153	0.487	Tần khả mum uớn nhung thương phí bòn ba d bên ngost.
+0.212	0.098	0.160	KHẨM THIÊN BÌ NGHI

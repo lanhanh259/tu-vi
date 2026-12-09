@@ -1,0 +1,35 @@
+0.308	0.919	0.213	4.14. HiNH PHG CUA PHA OUAN
+0.346	0.882	0.223	4.14.1. Y tugng co bin cia Pha Quin
+0.346	0.845	0.072	Gi6i thieu：|
+0.349	0.823	0.346	Phi Quin la sao thi biy cia Bic Diu, sit khi ding ding
+0.305	0.800	0.390	trong menh s6 la "hao tinh" （sao hao t5in）： chi ve hoa phic. La sao
+0.305	0.778	0.390	chuyin quin vi vo ching. con chi, no boc, voi him y la nguoi phoi
+0.305	0.758	0.390	ngiu, con chi va bon be lam hao t6in thol gian, tinh th.in, tifn bac, cho
+0.305	0.736	0.390	nen thinh "hao tinh”.N6 la dyi sit tinh, giling nhur doi quyst nir, doi
+0.305	0.712	0.390	tien phong trong quin doi, xung phong phs trin Lly tranh dogt va
+0.305	0.690	0.136	pha hoai lam muc dich
+0.349	0.668	0.062	Tinh chit
+0.346	0.645	0.349	（1） Cuong cuing hifiu thing, thich khal sing, nhumng tinh
+0.305	0.625	0.364	nong niy. thitu nh.ln nai. va mpo hifim dsu co, chi cich, thay doi
+0.346	0.601	0.349	（2） Khong chi trong be ngoai, thich moi ghet ci, bat min voi
+0.305	0.579	0.267	hien trang, ua phd Ie loi, tinh cuong, it hoa hop.
+0.344	0.557	0.351	（3） Uong buing cuSng ngao, da nghil, li ndi thubng co tinh
+0.305	0.537	0.323	kich aong, xui giuc, dim noi dim lim, hoi thin kinth chat.
+0.346	0.515	0.064	Dlcdifm
+0.346	0.490	0.346	（1） Thuong ghet so ring oyc doun, ning tih ching. dai
+0.305	0.468	0.141	khing thich bi troi bubc.
+0.344	0.448	0.351	（2） D6i voi nguoi ho thich se co thii d6 rat gin gal, sot sing：
+0.305	0.424	0.382	con doi voi nguii khing hop f thi ngay ch chio hol cing luoi bieng.
+0.346	0.402	0.346	（3） Pha Quin co y tang bo ci, chi cich,nin bat boi vehon rhin
+0.344	0.384	0.349	（4） Quan sht su vifs rat nhay ben, ning tinh diu co, sau khi
+0.308	0.360	0.385	xem xet se dbe tui dinh mot phen, dhi trong nhiy mit lip tic thay
+0.305	0.338	0.062	thanh bal
+0.344	0.318	0.069	Hinh thii：
+0.344	0.296	0.349	（1） Voc nguii ngi doin, eo lung diy din, khoing cach gita
+0.305	0.274	0.336	hai long may ki& rongs ni minh thi co tinh Hing may tuing.
+0.344	0.254	0.349	（2） Dai bieu cho bo vi co the lh sinh thue khi, tang thin, thin
+0.305	0.231	0.056	kinih nao.
+0.346	0.207	0.075	Viui dia li：
+0.346	0.190	0.346	Ben tau, bai chia container, bo bifn, bo nur6rs, thi truong, bai
+0.305	0.165	0.110	xir li rac, kho hang.
+0.492	0.130	0.200	TRING CLU TO VI DAU SO-TETMOA PILAI

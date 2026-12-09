@@ -1,0 +1,27 @@
+0.275	0.918	0.401	Cung phu the phi Hoa Khoa nhap cung tat ach：
+0.271	0.897	0.520	Nguoi phoi ngau hien hoa, sang suot, co lile, ton trong va
+0.212	0.873	0.580	quan tam cham soc minh tao, hitu thudn woi bjc truong boi, doi dai
+0.212	0.850	0.580	anh em ban be cua minh tao rat tot. Menh tao co himg tha hoat dong
+0.212	0.830	0.141	trong chinh gioi
+0.275	0.785	0.416	Cung phu the phi Hoa Khoa nhap cung thien di：
+0.271	0.763	0.520	Ngubi phoi ngau ra ben ngohi khs thuan Ioi, gip nhitu quy
+0.212	0.742	0.580	nhan, co hinh tuong t6t, co tien rieng. quan tam cham sbc minh tao，
+0.212	0.718	0.238	thai do hien hoa, nha nhin.
+0.271	0.675	0.416	Cung phu the phi H6a Khoa nhap cung no boc
+0.271	0.652	0.517	Ban be cta nguol phoi ngiu phin Jon deu sfng sudt, co Ii le，
+0.219	0.630	0.565	hai di hien hoa l& do, xir sur hoa hop. co the gitip di lin nhou: va
+0.219	0.608	0.565	：ong vifc hay su nghiep. ngubi phoi nglu co the duoc chip tren hay
+0.216	0.583	0.141	dong su trg lyc.
+0.271	0.538	0.428	Cung phu the phi Hoa Khoa nhip cung quan Ioc：
+0.271	0.517	0.520	Nguoi phoi nghu rat co duyen vi nguil chung quanh, co tro
+0.212	0.495	0.580	Iurc cho sur nghiep cong danh cia menh tao: ve phuong difn sur
+0.212	0.475	0.580	nghiep hay cong vifc cia ho, deu c6 thef phat huy tai nang, duoc
+0.212	0.450	0.115	khang dinh.
+0.275	0.405	0.435	Cung phu the phi Hoa Khoa nhap cung diin trach：
+0.271	0.382	0.517	Nguoi phoi ngiu rat co duyen vei.ngudi khhc gist, bet tring
+0.208	0.360	0.550	nom lo lieu cho gia dinh, sinh hoat gin dinh thur thd va thoai mai.
+0.219	0.252	0.569	huong thu co cin dbil thu chi, cing vifc hay sur nghiep deu binh on，
+0.216	0.230	0.572	c6 thE giip menh tgo Jen ke hoach ve tai chinh, tro glip menh tao
+0.212	0.207	0.580	trong su nghifp, did s6ng hon nhin hanh phic, c6 bau khong khi
+0.212	0.183	0.093	langman.
+0.275	0.140	0.424	Cung phu the phi H6a Khoa nhap cung phu miu：

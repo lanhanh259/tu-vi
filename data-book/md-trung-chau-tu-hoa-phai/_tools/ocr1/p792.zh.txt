@@ -1,0 +1,36 @@
+0.279	0.920	0.509	Cung thien di co sao Hoa Ki ［nam sinh］ toa thd, ciing chi ve
+0.216	0.898	0.572	hoan canh o ben ngoai khong duoc tot, phai dua vao ban than
+0.216	0.877	0.572	khong co quy nhan, moi vife de gip tro ngai, khong thuan Ioi. Hom
+0.216	0.853	0.572	nita, cung thien di co sao H6a KiInam sinh］， la y tugng: can phai chi
+0.216	0.832	0.257	y de phong tai nen giao thong.
+0.275	0.810	0.513	Cung thien di co Thien Bing diong cung voi Thai Am Hoa Ki
+0.219	0.787	0.569	Inam sinh］， Thien Ding von la "phdic tinh"， vi bi anh huong cia Thai
+0.216	0.767	0.569	Am Hoa Ki ［nim sinh］ mi mit phiic. Thai Am con la "sao tien tai™，
+0.216	0.742	0.572	Hoa Ki ［nam sinh］ chi ve pha hao, doi voi tai vin se co anh huing
+0.216	0.720	0.572	khong tot, co hien tuong I6n tai, hao tai. Thai Am cing chi ve dien
+0.216	0.698	0.572	trach, vin hon ma gip Thai Am Hoa Ki phin nhieu la trong chuyin
+0.216	0.680	0.569	doi cha o hoie tu stra nhi cira. Thai Am con chi ve dich mi, Hoa Ki
+0.216	0.655	0.572	d cung menh hay cung thien di, la ditm Iang bet tha buong, thiy
+0.216	0.632	0.572	sdt tinh Kinh Duong Di La, thi chi ve nguoi thi chin lL, tfen bac tin
+0.279	0.587	0.506	Cung thiin di co sao Hoa Ki ［nim sinh］， vi cung niy lh can
+0.219	0.568	0.565	M&u, khien Thhi Am loi tu Hoa Quyitn, cho nen thanh Thai Am H6a
+0.216	0.542	0.572	Ki ［nam sinkj cin tu Hoa Quyin b cung thien di, tugng niy chi vt d
+0.216	0.518	0.572	ben ngoii phdi dua vio bin than, khang co quy nhin tuong trg, mol
+0.216	0.497	0.569	vifc deu gip tro ngal, khong thugn Jot, hon nca, o ben ngoai menh
+0.212	0.475	0.576	tao con hay tranh cuong hifu thing. nen gip nhfeu thi phi tranh
+0.216	0.453	0.052	chiip.
+0.271	0.428	0.517	Cung phu the co Thien Co Hoa Lec, Thien Luong Hoa
+0.216	0.408	0.572	Quyin, duong nhur khong te 1im, tuy co Kinh Duong, Dla Kitp dong
+0.212	0.384	0.577	cung, tam phuong thiy Am Sit, nhumg cang c Thien Khot, Thitn
+0.216	0.363	0.572	Vier din hoi hop: lugn ve "cich”， dai tuong phoi nghu la ngudi
+0.212	0.342	0.576	thong minh, co nang luc, con co xung luc, cich suy nghi co the sing
+0.212	0.318	0.572	tao ra cdi moi, rit co duyin voi ngubi, nhung c6 tuong tinh cam thay
+0.216	0.298	0.033	45
+0.279	0.273	0.502	Lujn ve hon nhan, cung phu the cia nguyen cuc phi H6a K/
+0.219	0.252	0.561	xung cung menh, khong phai la khong co hon nhan, ma la tugng ked
+0.212	0.228	0.576	hon muon. Lic vao dai vin 23-32, cung phu the cia dai vin cing
+0.216	0.207	0.569	viy. quay lai xung cung minh cia dai van, trong han nay khong co
+0.216	0.187	0.186	tinh duyen hon nhan.
+0.271	0.163	0.517	Dai vin 33-42 tring diep voi cung tir nir cia nguyen cuc, dgi
+0.216	0.118	0.152	KHAN THIEN BLNGHI
+0.747	0.112	0.033	793

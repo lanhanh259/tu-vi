@@ -1,0 +1,35 @@
+0.275	0.920	0.517	（1） Dai van thir 3 （26-35 tubi）： Nir menh tao la van di nghich，
+0.212	0.897	0.580	o dai van thir 3, cung menh cia dai van trung diep voi cung phu the
+0.212	0.873	0.580	cua nguyen cuc, noi ve tugng, cung menh cua nguyen cuc tic la
+0.212	0.853	0.580	cung phic dire cia dai van co Vi KHic, Tham Lang Hoa Loc ［nam
+0.212	0.832	0.580	sinh］ lai tw H6a Quyen va tu Hoa Loc, Hoa Loc lai tu H6a LOc thi
+0.212	0.808	0.580	triet tieu, Hoa Quyin chifu doi cung thien di cia nguyen cuc （tic
+0.212	0.787	0.580	cung tai bach cua dai han）， chi ve d ben ngoairat vat vi no luc moi
+0.212	0.763	0.580	kitim duoc tien, nhumg khong glir durge tien. Tai sao khong giur duoc
+0.208	0.742	0.584	tien? Vi cung dien trach cia nguyin cuc, can cung la Nham, phi H6a
+0.212	0.718	0.580	Kinhip Vi Khic d cung phic dirc cia dai vin va xung cung tai bach
+0.212	0.698	0.338	cin dai han, la do mua nha ma het titn.
+0.271	0.655	0.520	（2） Dai van thir 4 （36-"4"5" tuGi）： Cung menh cia doi vin
+0.212	0.630	0.580	tring ditp voi cung tie nar ctia nguyin cuc, chd ve diu tur，. hop tic，
+0.212	0.610	0.580	gino tE vi dio hon. Can cung li Binh phi Hoa Lic nhip Thien Ding
+0.212	0.587	0.580	d cung huynh de cia nguyen cuc （tire cung phdc dire cia dgi vin）
+0.212	0.565	0.580	gsp Hoa Quyin Ial tur Hoa Quyin. Hoa Quyin Iai tur Hoa Quyin la
+0.212	0.542	0.580	"Quyin xuar"， lh g tuong: vi tur danh gis minh qus cao ma pham sal
+0.216	0.520	0.576	Thm; Hoa Loc chieu cung no boe cia nguyen cuc （tirc cung tai bech
+0.216	0.497	0.572	cua dai vin）， chi ve trong han nay hop tac voi nguoi khac thi kitm）
+0.216	0.475	0.572	duroc tfen: Hoa Ki nhap Liem Tinh d cung tai bach cda nguyen cuc
+0.208	0.453	0.584	（tuic cung huynh de cia dai van） Ia de xay ra dinh trang tranh chip
+0.208	0.433	0.171	tien bac voi ban be.
+0.271	0.387	0.520	（3） Eai vin thir 5 （46-55 tu6i）： Cung menh cia dai vin tring
+0.212	0.365	0.580	diep voi cung tai bach cin nguyen cuc, clng tie la dai vin tring
+0.212	0.342	0.580	ditp voi cung tam hop cia nguyin cuc, cung mehh cia nguyen cuc
+0.212	0.320	0.580	c6 can la Ki, Va Khic tu Hoa Loc. phi H6o Ki nhap Van Khico cung
+0.212	0.297	0.580	phic dirc cia nguyen cuc （tirc cung thien di cta dal vin） va xung
+0.212	0.277	0.580	cung tai bach ciia nguyen cuc （tic cung menh cia dai van）， hinh
+0.212	0.252	0.580	thanh tinh trang "Phin Cung Ki"， hung tinh ting gip boi, neu khong
+0.212	0.232	0.357	som dimng tay e rang c6 tai hoa lao nguc.
+0.271	0.187	0.520	Lien quan den vin de "Tai sao co ta moi 27 tubi da tu mua
+0.212	0.165	0.580	dugc nha de & rieng？"， oo the ding quan difm cia Tir Hoa phat
+0.211	0.143	0.165	phan tich nhu sau：
+0.212	0.095	0.033	780
+0.494	0.102	0.294	TRUNG CHAU TU VI DAU SO -TUHOA PHAI

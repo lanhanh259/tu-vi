@@ -1,0 +1,36 @@
+0.300	0.932	0.258	3.3.10. Cung dien trach
+0.302	0.890	0.565	Trong Tir Vi Dau Sa， "cung dien trach" co hai ynghia.
+0.304	0.867	0.603	Mot la,quan sat cac sao o cung dien trach cua nguyen ow
+0.224	0.844	0.676	the bvet duoe van the dia san cda cusc doh meinh ao, mhu.the me
+0.226	0.819	0.682	de lai dia san khong, sau khi thira ke di san co pha tan. thit tw
+0.228	0.797	0.680	khong, va van the mua them nha cua dat dai cua menh tao nha se
+0.228	0.770	0.053	nao？
+0.306	0.753	0.605	Hai la, quan sat cac sao d cung dien Irach Cia lnru nimn lek
+0.228	0.729	0.682	dai han, co the biet duoc nam （hoac dai han） nao co the mua ta
+0.228	0.709	0.476	nha cua dat dai khong, cb dbi cha d khong.
+0.308	0.684	0.607	Hai diem via thuat d tren, la y nghia pha bieh cia iny
+0.228	0.659	0.128	dien trach”.
+0.343	0.661	0.485	'，cing hirc la noi dung ma tiet nay gidi thieu.
+0.310	0.637	0.606	Ngoai ra， "cung ditn trach' con co the ding de to gip lik
+0.228	0.613	0.688	doan van gia trach cia luru nien. Luc nay, lien quan den tinh chailrcea
+0.228	0.589	0.688	to hop cac sao d cung dien trach, co the tham khao them d ral Tw
+0.230	0.568	0.688	chat co ban cua cac sao" va tiet "Tinh chat cac. sao d 12 cung/ ma
+0.230	0.543	0.688	chuong 3 nay. Trong tiet nay ching toi bd sung mot soi tu lieu ta
+0.230	0.518	0.230	dugc dE cap d truroc.
+0.310	0.475	0.107	（1） Tir Vi
+0.310	0.448	0.610	Tir Vi nhap cung diEn trach, thong thubng chi ve co thow
+0.230	0.425	0.690	dia san, va ban than menh tao cd mua them dia san. Ua nhat ig
+0.232	0.401	0.688	LGc Ton hoic Hoa Loc hoi chieu, chi va mua them rha cua daild
+0.232	0.379	0.690	Vi vay luic cung dien trach cia dai han hoac luru nien gap Tu Vin
+0.230	0.354	0.692	thd, co Luu Loc hoac Luru Hoa Loc dong d6 hoic hor chieu.cnw
+0.230	0.331	0.692	luan doan sa bo la menh tao co the mua them nha cira dat dal tue
+0.232	0.307	0.692	dai han hoac luru nien nay. C6 the tham khao them van toeh.o
+0.232	0.285	0.694	cung tai bach dE quyet dinh. Day la vi du vE phurong phap luin bow
+0.232	0.260	0.693	Phoi hgp giita thien ban va nhan ban, cac truong hop khik cum
+0.230	0.237	0.121	ma suy Ta.
+0.310	0.214	0.618	Tu Vid cung dien trach gap Hoa QuyEn hoac Hia Kna"
+0.232	0.190	0.696	khong &卻p sao l6c, thi khong chu vE mua then nha cua dat due
+0.232	0.166	0.694	chi chi ve co thira ke dia san. Vi vay. luc cung dien trahcw
+0.232	0.143	0.694	nien Bip Ti Vi co "Lunu Hoa Quyan' hosc "Loru Hoa Khoi be
+0.232	0.122	0.696	hoi, cang can phai dong thoi xem xet tinh hinh cat hung cua cic ed
+0.231	0.077	0.245	KHAM THIEN GIAM BI CAP

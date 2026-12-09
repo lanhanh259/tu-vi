@@ -1,0 +1,35 @@
+0.308	0.919	0.387	imng pho linh hoat mot chut, gat chi tow qua mjt bin thi dio hoa
+0.308	0.897	0.077	moi no dupc.
+0.349	0.857	0.310	Cung minh co Thitn Co H6a Ki hoie Thai Am H6a Ki
+0.349	0.832	0.346	Tinh cua Thnien Luong tuong doi co chup,nghiem tic nguds
+0.308	0.813	0.387	cung menh c6 Thien Co H6a Ki hay Thui Am H6o Ki thuring thuimg
+0.308	0.790	0.387	c bE ngoai van nhs t le, co khi chat dic bift cia van nhin. Nhumg
+0.308	0.769	0.387	mdu ngubi nay phin nhifu nfl timn quh min clmn, dl suy nghi logn
+0.308	0.744	0.387	xo khong c cdin ai, nghi ngo Iung tung khoog nhing thich Lm cho
+0.305	0.726	0.387	ngubi khhe dau khd, mh cbn tu dly wo minh. Thubng thuing vih lal
+0.308	0.702	0.385	trai thi gai shc, mot dol do troi thc hop, nlung ho Lamn cho tan vo rol
+0.308	0.684	0.387	moi noi bain thin ho khbng mufn nhur vay. Vi cke viin dE xdy ra deu
+0.310	0.658	0.382	1o ban than ho suy nghi lung nung khong co cin air va bi cam xic
+0.308	0.640	0.385	dieu khifn qus do: trir phi dpi ng6, nfu khdng thht sur rat kh6 thay
+0.308	0.620	0.069	d0i ach vin
+0.349	0.576	0.144	Hoa Ki o cung phie dic
+0.349	0.554	0.346	Cung phic dirc lh cung vi khi sf cia hbn nhin, lh vitri quyet
+0.308	0.530	0.387	dinh moe cufc tinh co duy tri duyc liu dai hay khing: do do, ngudt
+0.308	0.510	0.385	co Hoa Ki o cung phic dic, ve tinh cim thuing thuong khong duoc
+0.308	0.488	0.385	on, tinh cim trude khi kat hbn rat de lh "ndl chuyen yeu duong
+0.305	0.466	0.390	khong duoe lau'； sau tat ch nhimg kh6 khin, doa dio hoa via mei
+0.308	0.443	0.385	no, thit kho ma li giai tai sao no liEn hfo tin ngay ch trubng hop lic
+0.308	0.421	0.385	diu oarh oanh Biet liet, ve sau lgi thuing ket thdc mot cach qua loal
+0.308	0.399	0.387	cho xong chuyen. Co difu, vi cung phic dic cin lh cung vi tu duing
+0.308	0.379	0.385	tinh than cia mot ngubi, minh tpo it nhifu cing phai kifim thio bin
+0.308	0.357	0.385	thin, xem tai sao minh thittu cim gibc an todn vE tinh cam, dE den
+0.305	0.335	0.228	nbi lic chia tay lai cho la lfduong nhitn
+0.349	0.290	0.169	Hoa Quyen o cung huynh de：
+0.349	0.268	0.344	Cung huynh de lh cfu noil giia cung mfnh va cung phu the，
+0.308	0.246	0.387	cing ia cung vi phu mau cia cung phu the, neu H6a Quyin d cung
+0.305	0.224	0.387	huyrh de, thuring thuing ngubi nay se co me ching hay me wg kho
+0.308	0.200	0.385	khan, chuyen gi cing Iom giong, khong oo li cing noi thanh co ll
+0.308	0.180	0.385	Iu6n phi ninin nhimg sai lSm cia minh trubc mit con cai, doi voil
+0.305	0.160	0.387	ngubi phoi ngiu cia con chi hay khita khich di ditu. Chp phail
+0.308	0.118	0.077	THIEN COLAN
+0.667	0.111	0.023	749

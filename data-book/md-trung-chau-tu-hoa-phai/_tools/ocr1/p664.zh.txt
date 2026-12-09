@@ -1,0 +1,35 @@
+0.219	0.917	0.572	lai khong thich dong cung voi Ta Phu, do la tugng gan vor thi phi,co
+0.219	0.895	0.572	the la "quan phi" （nhung neu Liem Trinh dong cung voi Hihu Bat thi
+0.219	0.873	0.572	Iai la tuong cat turimg）. Luc Liem Trinh khong H6a Ki s khong xay
+0.216	0.852	0.572	ra sur c. Gil thitt mot ngubi sinh nam Binh, trong menh ban Liem
+0.216	0.828	0.569	Trinh Hoa Kiu neu co Ta Phu ding cung thi sao? C6 phai ngubi nam
+0.212	0.805	0.572	sinh Binh se chiu chuyin khong may niy? Thuc ra menh chi nay
+0.212	0.783	0.569	ching co y nghia gi may trong vin de nay. Vi nguii sinl nim Gifp，
+0.212	0.760	0.572	Thai Duong se Hoa Ki: ngubi sinh nam At, Thai Am Hoe Ki: nguoi
+0.212	0.738	0.572	sinh nam Nham, Va Khic se Hoa Ki, deu la cac sao khs ning ki, neu
+0.212	0.717	0.572	cir khu khur nghi dtn chuyen khong may niy. vay lic cfc sno nay
+0.212	0.693	0.349	Hoa Ki bi xung kich thi lam sao chiu noi？！
+0.271	0.673	0.513	Thuc r, lic Hoa Ki d "ngi cung" Ia chii ve "thu Nio"， se giy
+0.212	0.652	0.572	ra ton hai khong Iin Idm, huding h, neu H6a Loc cing o"ngicung".
+0.212	0.627	0.572	Iac do Hoa Ki la ket cuc cua chuyen thi phi, thuong ta tot aep. Nhmg
+0.212	0.607	0.572	du Hoa Ki o "tha cung". ntu can cung niy khithn sao Hon Ki lai tur H6n
+0.212	0.583	0.572	Khoa, thi kit cuc tuy khong vira y nhug vin tep ohin duce. o ditu
+0.212	0.560	0.572	trong qud trinh xiy ro sur c5 se khii menh. chir cin thay ding Nifc.
+0.212	0.540	0.572	dau kh6, mat mdt, cuoi cing van c chch gili quyft hop ti Lic giai
+0.212	0.518	0.572	dodn mot menh ban ban chn phai xem xet moi gde db. Mi.dle lean vi
+0.212	0.495	0.569	that nghifp, khong tv chi ding o goc d0 cung menh hay cung tai
+0.212	0.473	0.569	bach df giai dodn, ma con co the dimg o gde di cunp ti bochi, cung.
+0.212	0.448	0.572	quan Ioc, hoie cung thien di.. vi moe benh nhan sou khl maic Biah
+0.212	0.427	0.476	ning hodc bi trong thuong cang co the se "tit nghiep”...！
+0.271	0.383	0.309	8.1.2. Phin tich mot cach toin dien
+0.271	0.337	0.513	Sau khi hoat ban chuyen dong cung quan I0c cua nguyen cupc
+0.212	0.317	0.572	c the bithn thinh cung tai bach cia dai van hay cung menh cia dei
+0.212	0.293	0.572	vin. Menh bin cua Ong X, cung quan loc thiy Vu Khie H6a Lic
+0.212	0.272	0.572	Tham Lang Hoa Quyin. Lic diin dai vin thir nimy cung quan Ibc cia
+0.212	0.250	0.572	nguyGn cuc thanh cung tai bach cia dai van （xem hinh 41）， can cung
+0.212	0.227	0.572	menh cua dai vin la Ki Ti （tic cung tai bach cua thien ban），cung Ki
+0.212	0.205	0.572	khiEn Va Khic lai Hoa Loc, Tham Lang lai Hba Quyin （@.cung Stru）.
+0.212	0.183	0.572	Lic luru nien din cung niy, theo li se dugc thang quan tain turbe hoic
+0.212	0.160	0.572	tihay tai loi song tihnu; nhat la vao luru nien Ki Sinu, Vu Khiic va Tham
+0.212	0.138	0.572	Lang lai H6o Loc va Hoa Quyen Tan thir ba. Nhung menh chi lei lo
+0.747	0.085	0.030	665

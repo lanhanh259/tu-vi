@@ -1,0 +1,27 @@
+0.308	0.919	0.244	nhumg cing nhieu gip ginh （em hinh 43）
+0.310	0.813	0.038	TATACN
+0.382	0.816	0.021	Te
+0.382	0.749	0.021	wAG
+0.664	0.749	0.028	TUAT
+0.310	0.682	0.031	MO EO
+0.485	0.613	0.031	H4
+0.349	0.571	0.344	Tren la clin ci chinh tinh va t hba o cic cung ma ludn dodn
+0.305	0.551	0.390	ra hifn tuong ngooi trir nhing difu nby. con phli quan sat che cung
+0.308	0.529	0.385	cia nguyin cuc, luu nien, dui vin lien quan vof tinh chm, do 6n dinh
+0.305	0.507	0.387	cia chic sao va tinh trang ti hde khoi ding, moi co the phan tich tinh
+0.305	0.485	0.387	hinh cat hung bitn dong thay doil cia vin dho hoa tinh yeu mot cadh
+0.308	0.466	0.113	tinh te' va chinh xic.
+0.349	0.423	0.228	6.3.24. Ai c "ahi ving giie mi nhin"？
+0.349	0.379	0.344	Menlh cich co mjt holc nhifu hom trong s5 caic dieu kifn lit
+0.308	0.357	0.359	ke dubi day, rat nhifu khi ning se c6 "nha ving chira mi nhin：
+0.346	0.335	0.346	• Trube tien Lay cung mnfnh Liam khoi difm, nhat dinh phai co
+0.308	0.313	0.385	mot trong hai sao Hing Loan hay Thitn Ditu, bol vi hai sao niy
+0.308	0.291	0.385	trong Ti Vi DSu S6 la hai sao dio hoa chinh, cho nin netu khing co
+0.305	0.269	0.331	menh cich dio hoa duong nhitn cing khing co gi de giau.
+0.346	0.249	0.346	• Ntu cung phu the c6 H6e Lfe Bh di chiu tao thanh mit nia
+0.308	0.227	0.385	difu kifn nha vang chira mi nhan, boi vi Hba Li chi ve tang thim，
+0.305	0.205	0.387	bat ke no i cung nio cing deu c6 him nay. Cho nen truong hop
+0.308	0.182	0.385	cung phu the co Hos Lic, la g tumngs oo thim ngubi phai ngitu， （0
+0.308	0.160	0.385	thuyet cho ring, co Li Tin cing wiy, cin manh hon） netu Hoa Loc
+0.305	0.113	0.023	730
+0.495	0.116	0.195	IRAGCHAU TU NIDAL SO-TU HOA PHA

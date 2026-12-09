@@ -1,0 +1,33 @@
+0.101	0.962	0.797	trăng khi chuyẽn đổi thành giò sẽ có sự chênh lệch cổ định. Tinh theo
+0.099	0.937	0.797	chu ki của mặt trăng thi một năm là 10 tháng 21 giờ 12 phút, vi có sự
+0.099	0.913	0.797	chênh lệch này nên phải đặt ra tháng nhuận để bù vào, cử mỗi ba
+0.101	0.889	0.797	năm là nhuận một lăn, và cứ 19 năm thi tỉnh 7 tháng nhuận. Hạ lịch
+0.101	0.864	0.799	của Trung Quốc chia một năm thành 12 tháng, mỗi tháng có một tiết
+0.103	0.839	0.797	và một khi. Tháng nhuận tức là tháng không có trung khí. Khoa Tư
+0.103	0.813	0.797	Bình tinh toán bát tự, là lấy ngày sinh không qua tiết dể định tháng
+0.101	0.788	0.799	trước hoặc thẳng sau, cho nên không xảy ra vấn để tháng nhuận. Vi
+0.103	0.764	0.797	dụ như người nào đó sinh vào ngày Mùi trong tháng giêng năm
+0.103	0.740	0.797	Đinh, nhưng vi ngày Mùi chưa qua tiết Lập Xuân, cho nên tỉnh thuộc
+0.100	0.713	0.799	vẽ tháng 12 (tháng Hợi), năm Binh; nhưng Từ Vi Đầu Số lại lây Ảm
+0.103	0.687	0.795	lịch làm co só, và lại việc bày bố các sao đã bao gồm nhân tố này bên
+0.103	0.664	0.797	trong, cho nên lấy Hạ lịch để trực tiếp tinh toán thi tiện hơn. Vi dụ
+0.103	0.638	0.799	như sinh vào tháng giêng, thì lấy ngay tháng giêng để tỉnh toán, bất
+0.103	0.614	0.797	kể đã giao tiết hay không. Vi vậy mỗi khi gặp tháng nhuận thì xảy ra
+0.103	0.589	0.505	vẫn để phải tinh toán xem thuộc tháng nào.
+0.189	0.563	0.710	Liên quan đến phương pháp tinh toán tháng nhuận, hiện nay
+0.103	0.538	0.154	có ba thuyết:
+0.189	0.514	0.713	Một là, thuyết của Lục Bân Triệu chủ trương trong Từ Vi Đấu
+0.105	0.488	0.795	Số giảng nghĩa, lấy tháng nhuận tính thành tháng sau, như tháng ba
+0.103	0.464	0.797	nhuận thì tính thành tháng tư. Một thuyết khác là, lấy tháng nhuận
+0.103	0.439	0.797	chia thành hai phần, nửa phần đầu tỉnh thuộc về tháng trước, nửa
+0.103	0.413	0.795	phần cuối tinh thuộc vễ tháng sau. Như nhuận tháng ba, từ ngày 1
+0.104	0.389	0.795	đến ngày 15 tinh thuộc vẽ tháng ba; tử ngày 16 đến ngày 29 (hoặc
+0.104	0.364	0.795	ngày 30) tính thuộc về tháng 4. Thuyết thứ ba là, căn cứ vào tiết khi
+0.104	0.339	0.653	để tính thuộc vào tháng nảo (như cách tinh của Tử Bình).
+0.189	0.315	0.709	Thuyết thứ hai là thuyết được nhiều người chấp nhận, phải
+0.102	0.289	0.795	Trung Châu Vương Đình Chi theo thuyết thứ hai. Nhưng Vương
+0.105	0.265	0.793	Dinh Chi còn chủ trương, hễ ngày sinh vào tháng nhuận, thì nên lập
+0.104	0.241	0.793	hai mệnh bản để kiếm tra một số sự kiện thực tế xem mệnh bản nào
+0.105	0.212	0.154	ứng nghiệm.
+0.105	0.041	0.257	KHÂM THIÊN GIẢM BÌ CÁP
+0.852	0.039	0.035	41

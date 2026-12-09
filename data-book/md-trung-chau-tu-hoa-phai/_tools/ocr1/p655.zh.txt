@@ -1,0 +1,36 @@
+0.212	0.920	0.576	nguoi, ban than khong co phic huong thu. Ngodi ra, cung tai bach lia
+0.212	0.898	0.580	can Tan, khien Cyr Mon Hoa Loc o cung phic dirc, con gap tu Hoa
+0.212	0.875	0.580	L.oc, la "Loc xuar, nhung Hda Ki xung cung tai bach, c6 the luin
+0.212	0.853	0.580	khong gitr dugc tfien, con cam tam tinh nguyin mang ra lam vife thiin
+0.212	0.832	0.524	gitip ngubi khis, con bin than thi khong ding da hudng phubc.
+0.268	0.808	0.520	Phan tich o tren Ja lsy cach cuc cia cung, sao, tuong lam
+0.212	0.787	0.576	chinh the de luan doin, co the cho thay & nghia cia Thien Quan，
+0.208	0.763	0.216	Thien Phuc thyc su la gi.
+0.271	0.718	0.338	（2） KE din, lusn phoi hop voi hanh han：
+0.275	0.698	0.506	Do menh tao sinh nam Miu Than （1957）， la duong nam, vir
+0.219	0.677	0.565	1i thuan, hien dtn dai vin 34-43 tu6i d cung dien trach cia nguyer
+0.212	0.655	0.331	cuc. Lfy goc d6 "tai quan" ds xem xet：
+0.268	0.632	0.368	• Quan sht cung menh cta dai vin phi hom：
+0.271	0.610	0.520	Cung menh cia dai vin Ja can Binh, Thien Eing phi Hoa LAc
+0.212	0.585	0.580	nhap cung tat ach cia dai van （cung phu the ciia nguyen cuc）， Liim
+0.212	0.565	0.580	Trinh phi Hoa Ki nhap cung quan loc cia dai vin （cung tat ach cio.
+0.212	0.545	0.580	nguyen cuc）. la y tuong: trong dol van nay bin thin se vi kitim tien
+0.212	0.520	0.108	mi ban ron.
+0.268	0.498	0.394	• Quan sht cung quan Hoc caa dei vin phi hom：
+0.271	0.477	0.517	Cung quan Ioc cie dai van lih can Canh, khiein Hoa Loc nhip
+0.212	0.453	0.576	Thai Duong o cung tir no cua doi vin （tie cung menh cua nguyin
+0.212	0.432	0.576	cuc）， khitin Thien Bing Hoa Ki d cung tat ich cia dai vin （tire cung
+0.212	0.410	0.576	phu the cia nguyen cuc）， la g tuong: diu tur, gino te, hop tic, quan he
+0.212	0.387	0.580	cong cong （PR）， khien menh tao ban ron lam an, phat trien su
+0.212	0.352	0.442	nehdt. Ouan skt cung tai bach oin dai wan phi bos
+0.275	0.320	0.513	Cung tai bach cia dai van Ia can Gidp, khien Liem Trinh Hoa
+0.212	0.298	0.576	Loc d cung quan lfc cia dai van （tirc cung tit ach cia nguyen cuc）.
+0.212	0.277	0.576	khiein Thai Duong Hoa Ki dicung tir nir cia dai van （tic cung menh
+0.212	0.253	0.576	cia nguyin cuc）， cung quan Ioc cia dai vin （tirc cung tit ach cia
+0.216	0.232	0.569	nguyin cuc） co Hoa Loc nhap, con dbi cung la cung phu the cia doi
+0.216	0.210	0.569	van （tic cung phu mfu cia nguyen cuc） co H6a Lic ［nam sinhl toa
+0.212	0.188	0.576	thi, hinh thanh cuc "Loe doi nhau"， la j tuong: tang them cat Igi.
+0.212	0.165	0.576	Cung xung la cung thien di, xem hoa tuong thi biet, nguoi niy
+0.212	0.145	0.576	khong nhiing kitm duge tien, ma con nho lam vifc co higu qua.， co
+0.216	0.095	0.030	656
+0.494	0.102	0.294	TRUNG CHAU TO NI DAUSO-TEMOA PILAI

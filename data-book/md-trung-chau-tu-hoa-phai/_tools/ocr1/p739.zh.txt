@@ -1,0 +1,11 @@
+0.216	0.922	0.576	Neu chi cung cia thien ban hoic cung cia dia ban co "thiy tuong".
+0.216	0.898	0.561	thi tac dong kha nho, lic dfn cung niy se img nghifm cat hung nhe.
+0.271	0.877	0.517	Phoi hop moi quan he cung cia dia ban phi hoa woi thien bin
+0.212	0.855	0.580	via nhan ban, de dinh thoi gian img nghiem, co mot s6 quy tsc nhu
+0.212	0.832	0.138	liet ke sau day：
+0.268	0.808	0.524	• Lay tnuong hop cung bi xung la hung nhat. Liic dia ban
+0.212	0.788	0.580	chuyen dong, den cung han luru nien bi Hoa Ki ldai hanl xung la thoi
+0.216	0.765	0.164	gian xay ra sur kifn.
+0.208	0.697	0.561	bi Hoa Ki xung kich, sur kien nay se ing nghifm trong dai van nay.
+0.212	0.410	0.086	nien niy.
+0.212	0.298	0.290	cich nao khas, cang img nghifm）.

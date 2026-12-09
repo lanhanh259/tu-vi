@@ -1,0 +1,55 @@
+0.211	0.939	0.129	Tham Lang
+0.207	0.917	0.160	- Nguyên văn:
+0.214	0.894	0.353	Đ4X09******
+0.211	0.870	0.591	Tham Lang Linh Hóa tứ mộ cung, hào phú gia tư hâu bả quý.
+0.207	0.850	0.144	- Dịch nghĩa:
+0.209	0.823	0.651	Tham Lang, Linh Tinh, Hóa Tỉnh ở Tứ Mộ cung, chủ về giàu
+0.136	0.804	0.474	sang phú quý, địa vị tôn quý đến bậc hầu bá.
+0.205	0.781	0.117	- Chú giải:
+0.207	0.758	0.654	Tứ Mộ tức bốn cung Thìn, Tuất, Sửu, Mùi. Linh Tinh, có Hóa
+0.133	0.735	0.663	Tinh và Tham Lang đồng độ là tốt; ở đối cung thì hơi kém hơn.
+0.203	0.690	0.163	- Nguyên văn:
+0.207	0.668	0.179	Fer***.
+0.205	0.645	0.419	Tham Lang nhập miếu thọ nguyên trường.
+0.201	0.621	0.144	- Dịch nghĩa:
+0.205	0.598	0.431	Tham Lang nhập miếu, chủ về sống thọ.
+0.201	0.576	0.117	- Chú giải:
+0.205	0.553	0.656	Ở đây nói Tham Lang ở bốn cung Thìn, Tuất, Sửu, Mùi; hai
+0.131	0.531	0.298	cung Sửu, Mùi thì kem hơn.
+0.131	0.467	0.053	MỆNH
+0.285	0.468	0.021	TI
+0.302	0.468	0.090	| PHỤ MÀU
+0.450	0.469	0.136	NGO PHÚC ĐỨC
+0.637	0.469	0.218	MỪI ĐIÊN TRẠCH THÁN
+0.129	0.455	0.109	Liêm Triab hôm
+0.312	0.452	0.107	Cv Môn vượng
+0.499	0.455	0.129	Thiêa Tưởng nhàn
+0.684	0.454	0.119	Thiên Đồng vương
+0.133	0.443	0.136	Tham Lang hãm (Ki)
+0.684	0.443	0.115	Thiên Lương hâm
+0.131	0.398	0.086	HUYNH ĐỆ
+0.263	0.398	0.043	THÌN
+0.304	0.396	0.468	Người sinh giờ Mão, ngày 12, tháng 7, năm SỰ NGHIỆP
+0.813	0.400	0.043	DẠU
+0.133	0.386	0.090	Thai Ăm nhàn
+0.312	0.379	0.080	Quý Mùi
+0.686	0.385	0.097	Vo Khúc vượng
+0.686	0.374	0.086	Thất Sát nhàn
+0.129	0.328	0.074	PHU THẺ
+0.261	0.328	0.043	MÃO
+0.680	0.330	0.086	GIAO HỮU
+0.799	0.331	0.057	TUAT
+0.133	0.315	0.097	Thin Phù binh
+0.682	0.317	0.111	Thái Dương hàm
+0.131	0.248	0.053	TỪ NỮ
+0.263	0.246	0.129	DÂN TÀI BẠCH
+0.310	0.235	0.080	Từ Vi miếu
+0.441	0.240	0.159	SON TATA Mle
+0.651	0.244	0.107	" DHLNDI
+0.819	0.251	0.033	HƠI
+0.310	0.220	0.156	Phá Quâa vượng (Lộc)
+0.312	0.208	0.082	Kinh Dương
+0.312	0.197	0.068	Linh Tinh
+0.454	0.169	0.078	H. 194
+0.127	0.089	0.039	552
+0.467	0.095	0.392	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

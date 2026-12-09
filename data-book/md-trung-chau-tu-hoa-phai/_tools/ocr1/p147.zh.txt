@@ -1,0 +1,36 @@
+0.208	0.918	0.584	menh tao dang i trong giai doan noi chuyin yeu duong thc dong Iin
+0.208	0.897	0.587	nhau don dap, cing khong thitu su tranh chap; cing vi la cung vi
+0.208	0.875	0.584	cau nai, nen con c6 ham y menh tao vi tinh yeu ma phai bon ba
+0.208	0.850	0.112	ngugc xuoi.
+0.268	0.828	0.524	（12） La cung vi cau noi, ma con la cung vi dai bleu cho me.
+0.208	0.808	0.584	nen co the xem la gia dinh chong hay gia dinh vo phat huy sirc anh
+0.208	0.782	0.584	hurbng cia minh, caing co y turong xen vao cuoe song hon rhan cia
+0.208	0.762	0.587	menh tao: hon nGra, lay khai niem so sanh di lufn, cung huynh af co
+0.216	0.738	0.576	H6a Quyien thi gia dinh chong hay gia dinh vo co quyin uy tuygn
+0.216	0.718	0.576	16i, clng co the vi vay ma cufc sing hon nhan cia menh tao khong
+0.212	0.697	0.115	duroc yen 6n.
+0.268	0.675	0.524	（13） Vi cung huynh de la cung vi dai bifu cho me, do do me
+0.212	0.650	0.353	ctia menh tao cang sirc anh huong manh.
+0.283	0.632	0.498	14） Cung huynh de Ia cung vi bifu hitn cia cung dien trad
+0.223	0.610	0.558	S Hoa Quyitn, thi doi voi vifc trang hoing trong nha menh taoc
+0.212	0.585	0.580	yeu cau thue dung, co phong chch; hon ntra, vi Hoa Quyitn chi ve
+0.212	0.563	0.584	bitin dong Jon, nen gin cu trong nha hay thay dsi hofe doi chuytn, va
+0.212	0.542	0.580	thuong co khdch din tham va lai, khong loai trir truong hop chinh
+0.212	0.518	0.420	bin than menh tgo cang thubng hay doi chuyen.
+0.271	0.475	0.520	Cing nhu Hoa LOc, sno Hoa Quyin khdc nhau oe xhy ra luc
+0.212	0.452	0.584	thc dong khde nhau. Lay truing hop Ti Vi Hoa Quyin d cung
+0.212	0.430	0.580	huynh de Lam vi du, vi bin than Tir Vi ds co tinh chat cia Hom
+0.219	0.408	0.572	Juyin, cho nen Jic no Hoa Quyin sa co y nghia la thai qua. Lic
+0.212	0.385	0.584	xem vit quan he luc thin, thi anh em Ia ngudi co the manh, ngang
+0.212	0.362	0.584	ting bgo ngugc, cing co uy de tp menh tao, ndm quyin moi thir
+0.212	0.338	0.580	trong nhi; tring mong vio anh em kifu nay, menh tqo chlic phai
+0.212	0.318	0.580	than thol Lfy goe do cung huynh de lam "kho tien" de xem xet, thi
+0.212	0.297	0.580	chi ve dfeu dong tfen bac din dap lien titp, con cb the biet day la
+0.212	0.273	0.580	dieu dong s6 tien 16m, ntu xay ra tinh trang xuft sieu thi menh tao
+0.212	0.250	0.580	co the phai chiu trach nhiem. Cing cing mot dang, truing hop
+0.216	0.228	0.576	cung huynh.de c6 Hoa Quyin, sao H6a Quyin khac nhau, t6 hop
+0.216	0.205	0.576	sao d trong cung vi （dia chi） khac nhau, si co hien tuong khac nhau.
+0.216	0.185	0.576	Nhat la lic dai van chuyin dong, tat can phai xem xet din tic dong
+0.216	0.160	0.152	cia cung phi hoa.
+0.216	0.092	0.033	148
+0.494	0.097	0.301	TRUNG CHAU TI V DAU SO-TI WOA PHAI

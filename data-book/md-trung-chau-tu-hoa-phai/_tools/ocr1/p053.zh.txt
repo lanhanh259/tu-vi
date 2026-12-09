@@ -1,0 +1,5 @@
+0.271	0.918	0.517	-Nguoi toa menh & cac cung nay, cujc doi di thang tram voi
+0.216	0.897	0.104	bien do l6m.
+0.268	0.873	0.498	• NEu thuGc cich cuc lin co the thinh la anh hing hao kiet.
+0.268	0.852	0.520	-Ngubi tpa minh o cung vinay co ditu kifn thanh ke dai ss
+0.216	0.828	0.494	hay dai thien, doi trung hay dai gian, dai phic hay dai hoa.

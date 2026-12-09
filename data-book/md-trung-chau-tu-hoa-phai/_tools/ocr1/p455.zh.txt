@@ -1,0 +1,4 @@
+0.234	0.918	0.535	khong nen dau co, dau tu, de bi l8 von, hosc bi nguoi ta gi
+0.234	0.895	0.242	cing khong duge choi hui.
+0.290	0.873	0.480	Van the cia cha me kem, sau khi lon len khong o chun
+0.234	0.852	0.457	cha me. （Xin xem them muc lien quan trong churong 6）

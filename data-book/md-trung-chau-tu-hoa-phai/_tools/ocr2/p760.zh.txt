@@ -1,0 +1,33 @@
+0.308	0.919	0.387	a6 chi la ham mudn cia la, cho kiving phai la miu lanh vo tinh, mot
+0.308	0.897	0.385	khi nguoi yeu ca co vife tim dih ho nho giip do, ho vin nhur xua
+0.308	0.874	0.287	trong kha ning Lim dupc ho khing bao gio tie chai.
+0.349	0.832	0.156	Va Khico cung phic dic
+0.349	0.810	0.344	Lic yeu nhau ho rat eskt voi "mgt nira kia".ginh trach nhifm，
+0.308	0.790	0.387	la cha dua cia ngwoi yeu, ao the vi hanh phiic cia nguil yeu mi
+0.308	0.766	0.387	chiu kh5 so ma khing ofn khdng than. Nhumg dsi voi ho tatch chi ll
+0.308	0.746	0.387	dao nghia hay trach nhiim mi thot: sau khi chia tay, di trode kia toe
+0.308	0.724	0.387	non hen bifn, chet di sting Ial nhung qud khd lh qus khdk. Sau khi
+0.308	0.702	0.387	chia tay thil khong cin gi. Ih ngubi xa La khing con chkch nho khic.
+0.308	0.682	0.385	nhifu ihm cing chi lh, mdi khi ghp nhau vin mim avbi vh git dsu
+0.308	0.660	0.108	chio nhau mh thoi
+0.349	0.614	0.164	Thien Pha o cung phic dic）
+0.349	0.594	0.346	Tinh rinh cia ho 6n hoa din hju. doi xir khong ding ho cing
+0.308	0.571	0.387	co the bao dung gidng nhu nguii me doi vdt con chl, pham bao
+0.308	0.552	0.387	nhieu J&i lim vin c the quay tro vE nhi. Xust phst tir long tw ton, ho
+0.308	0.527	0.387	se khong co gil ngubi yeu ci, nhifu Lhm la, thinh tholng gol ditn
+0.305	0.507	0.387	thoai hbi thim ma thoi. C6 difu, mot khi ngubi yeu ci c chuyin gil
+0.308	0.483	0.385	cin giGp do, ho khong bao gib sir choi, khdng tinh todn so do chuytn
+0.308	0.461	0.387	quh khd, nhumg khong c6 nghis lh ho dE cho ke khikc lin at, mot khi
+0.305	0.439	0.336	vuot qus gioi han, c6 thE ho si cho ban thiy khbng phii diy
+0.349	0.396	0.244	That Sat vi Kinh Duong o cung phic dirc
+0.349	0.374	0.344	That Sdt Ia sao trong nghia khil, nhung cing la sao ngoan c6））
+0.308	0.350	0.387	luon tu cho minh la ding: nfu chi co mft minh That Sit o cung phic
+0.308	0.328	0.387	dirc, co thE hvo khong phin bift tring den, cho ring nguyin nhan
+0.308	0.306	0.387	chin tay la do loi cia tinh nhin, chuyin gi cing do doi phuong sail
+0.308	0.285	0.387	sau d6 chfu iy khic va dau buSn, vinh vitn khing gip lai nhau：
+0.308	0.261	0.385	nihung neiu cung phic dirc o6 them Kinh Duong, co the ho noi xiu
+0.308	0.239	0.387	ban, chuyen xiu chi c6 mjt se noi thanih muoi, thjm chi se lam cho
+0.308	0.219	0.387	ban khong the chiu dung noi, cin ho la ngwbi bio vf cing li chinh
+0.305	0.195	0.136	nghia, rat ding sg day！|
+0.305	0.108	0.021	260
+0.495	0.113	0.195	TRINCCLUTMDAUSO.TITROAPRA

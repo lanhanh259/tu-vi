@@ -1,0 +1,46 @@
+0.118	0.959	0.529	1.7. NHẬN THỨC CƠ BẢN VỀ MỆNH BẢN
+0.195	0.915	0.699	Tiết này trinh bày một sõ nội dung co só của Từ Vi Đầu Số,
+0.115	0.890	0.779	liên quan tới ngũ hành can chi, hội cục, hợp cục, phải học thuộc lòng.
+0.114	0.866	0.607	Nếu không sẽ không cách nào thuộc phép "an sao"
+0.710	0.869	0.185	", thậm chi khi
+0.112	0.841	0.586	nghiên cứu phép luận đoàn cũng sẽ gặp phiến phúc.
+0.191	0.793	0.557	1.7.1. Tương quan giữa 10 thiên can và 12 địa chi
+0.191	0.769	0.702	Thiên can và địa chi là phủ hiệu co bản của thuật số, hai hệ
+0.111	0.742	0.783	thống này không tương đống, nhưng nhất định có tương quan. Mỗi
+0.113	0.717	0.470	hệ thống lại có âm dương riêng của chúng.
+0.191	0.693	0.702	Thông thường can chi đi cập với nhau, cũng chính là nói,
+0.111	0.668	0.782	thông thường một thiên can có một địa chi đi kèm. Thiên can có 10
+0.111	0.645	0.780	đơn vị còn địa chi thi có 12 đơn vi: do đó một vòng tuẫn hoàn của
+0.111	0.619	0.782	can chi là 60 đon vị. (10 x 12 - 60), Lục thập Giáp Tí trong thuật số
+0.111	0.593	0.317	Trung Quốc sản sinh từ dây.
+0.183	0.547	0.185	- Mười thiên can
+0.189	0.524	0.405	Mười thiên can theo thứ tự như sau:
+0.187	0.498	0.702	Giáp, Binh, Tuất, Canh, Nhãm thuộc dương. Người có năm
+0.107	0.476	0.782	sinh thuộc nhóm can này gọi là "dương mệnh". Cho nên nam mệnh
+0.109	0.450	0.780	thi gọi là dương nam, nữ mệnh thì gọi là "dương nữ", như sinh vào
+0.109	0.427	0.485	những năm Giáp Tỉ, năm Canh Thìn, v. v...
+0.195	0.402	0.695	Ất, Đinh, Ki, Tân, Quý thuộc âm. Người có năm sinh thuộc
+0.113	0.378	0.777	nhóm can nảy gọi là "âm mệnh". Nam mệnh thì gọi là "âm nam", nữ
+0.114	0.356	0.281	mệnh thi gọi là "âm nữ"
+0.382	0.352	0.510	", như sinh vào những năm Đinh Tị, năm Ất
+0.115	0.331	0.123	Mui, v. ...
+0.261	0.286	0.080	Giáp, Ất
+0.384	0.286	0.105	Binh, Đình
+0.505	0.284	0.082	Mau, KI
+0.634	0.283	0.097	Canh, Tan
+0.756	0.278	0.107	Nhâm, Quy
+0.142	0.262	0.092	Ngh hành
+0.263	0.262	0.039	Mộc
+0.386	0.264	0.039	Hòa
+0.507	0.263	0.043	Thể
+0.634	0.263	0.043	Kim
+0.756	0.257	0.051	Thùy
+0.191	0.219	0.199	- Mười hai địa chi
+0.194	0.196	0.698	Địa chỉ có 12 đơn vị, chia ra thuộc ngũ hành kim, mộc, thủy,
+0.112	0.171	0.777	hỏa, thố. Chỉ có thổ là chiếm 4 đơn vị: Thin, Tuất, Sửu, Mùi; gọi là
+0.111	0.147	0.602	"Tử Mộ Khố", trong đó Thin gọi là gọi là "Thiên La",
+0.700	0.143	0.190	• Tuất gọi là Địa
+0.111	0.122	0.781	Võng. Địa chi còn lãy 12 con giáp làm đại biểu, xin xem bảng liệt kè
+0.111	0.100	0.111	dưới đây:
+0.113	0.051	0.029	42
+0.472	0.052	0.419	TRUNG CHÂU TỪ VI BẨU SỐ - TAM HỢP PHÁI

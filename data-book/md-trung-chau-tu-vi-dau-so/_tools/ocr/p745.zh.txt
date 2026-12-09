@@ -1,0 +1,40 @@
+0.146	0.932	0.725	vw tnh each difu trong senh hoer tinh cam, doi vth su nghifp va
+0.146	0.911	0.727	iein tiwss mi oo. beu Crc. Neu co Kinh Durong kich phat.
+0.146	0.891	0.727	thi su nehiktp co te phat Irien vimg vang, ma nguon tien tai cing
+0.143	0.870	0.727	rho do ma thuain loi toal y. Co dieu, neu cung tai bach la Thai Am
+0.144	0.846	0.727	aing di von Di La, thi kiea dugc bEn ma rat hao tin stirc lurc. ma
+0.142	0.823	0.733	aucn bein thi co hic con bi bri neai, nhifu tranh chaip, bian ba vat va.
+0.140	0.802	0.700	Niu khing co Di Le ddng d6. thi kiEm cien chi hoi vat va ma thai.
+0.203	0.780	0.671	Ban chat cia Thien Ding Thien Lrong” Ioi vE phuc wu.
+0.138	0.756	0.735	cing chi vE danh beng. Neu co Vin Xurong Hoa Khoa hoi hop thi
+0.136	0.733	0.495	phil dhu boi during Sk vinh dur cia bain than.
+0.306	0.691	0.099	BSN TEAC
+0.448	0.690	0.035	N0O
+0.491	0.690	0.094	SNGHP
+0.688	0.688	0.065	GIAOF
+0.821	0.687	0.045	THA
+0.493	0.677	0.158	Tuiea Cr hca FOgls）
+0.688	0.618	0.076	TiutvN
+0.830	0.617	0.041	DAU
+0.688	0.605	0.099	Tei ia ms
+0.246	0.547	0.043	MAO
+0.817	0.545	0.049	TUAT
+0.248	0.473	0.039	DAW
+0.296	0.474	0.072	PaN:THE
+0.441	0.474	0.043	SU
+0.487	0.475	0.060	TENC
+0.653	0.473	0.115	n TAI DACHN
+0.834	0.473	0.035	HO
+0.435	0.393	0.086	H.317
+0.179	0.348	0.696	Thitn Ding dic tpa, Hoa Lfc & hai cung Mao hoac Diu: d6i
+0.119	0.324	0.754	oing la Thai Am; cung tii bach la Cur M6n, oo Lic T6in cing hei hop
+0.121	0.300	0.610	Noi aung minh; cung su nghitp la Thien Co Hba QuyEn
+0.183	0.276	0.692	Quyfn Loc hoi hop. cho nen su nghitp stng sia, nhumg
+0.119	0.251	0.756	Tvin Dirng i cung menh vin khdng nen gAp sao lfc nfng. se chi vE
+0.117	0.226	0.758	Aring thinh timn ti y lai: mi menh thi rrane ditm. chai chuat qua
+0.119	0.204	0.758	Gang nam minh thi thich an nhin; nhur viy di co hoi den nhifu，
+0.117	0.180	0.388	Gurong cing d mat. （Xemn hinh 317）
+0.181	0.156	0.695	Cung tiai bach li Cur Mon od sao Lic, doi chifu voi Thai
+0.115	0.131	0.758	Derang, cho nen d cuing Hei ou hom d oung Ti Thai Duong mik
+0.113	0.107	0.764	rang chi vE dupe neguti ngoal guse （hay ngwti b phocong xa） de
+0.455	0.067	0.418	TRUINNG CRAU TU VI BAU SO-TAN HOP FMA！

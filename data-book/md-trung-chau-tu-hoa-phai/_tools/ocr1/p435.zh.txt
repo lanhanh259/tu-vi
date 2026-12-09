@@ -1,0 +1,29 @@
+0.275	0.920	0.238	Cung dien trach tu H6a Ki：
+0.282	0.898	0.499	inh ra trong gia dinh ban ron lo chuyen sinh kE, ldc con nh
+0.223	0.875	0.487	ia giso khong nghiem, duyen phin bac voi dong ho bia con
+0.264	0.852	0.532	Nha o lon xon ma nho, thuing thay d5i noi cu tri; tur mua
+0.212	0.832	0.156	nha rat kho khan.
+0.268	0.808	0.528	Khong c quan niem quan li tai chinh, rat lang phi, khong
+0.223	0.785	0.294	iet tiet che, thuomg tieu xai het dien.
+0.275	0.765	0.506	Khong mu6n may chuyen Iap gia dinh, co ket hon hay khong
+0.211	0.742	0.206	cing ching quan trong.
+0.260	0.719	0.532	Rit co duyin voi ngubi khac gidi, di co dao hoa nhumg
+0.211	0.696	0.124	khong git loi.
+0.264	0.675	0.346	Co thE lam nghie mua ban bst dong sin.
+0.260	0.654	0.532	Lin diu mua nhia de xiy ro vin de, trubc n8m 35 tu8i khong
+0.208	0.633	0.138	nen mua nha.
+0.264	0.608	0.528	Khong quen d nhi, thuing bon ba d ben ngoal, di vi tai non
+0.212	0.588	0.365	bit ngi ma phstai,caing phsi phongtutoi.
+0.268	0.565	0.520	Sau kit hon vin de c6 tinh nhan d ben ngoil, doi tuong L
+0.212	0.543	0.576	nguii doe than di li hon. （Xin xem themn muc Iien quan trong
+0.208	0.520	0.097	chuong 6）
+0.268	0.475	0.435	Cung diin trach phi Hoa Ki nhip cung phic dire：
+0.268	0.454	0.528	Tal van khong tdt, thu rhap khong on dinh, trong nhh thuing
+0.230	0.432	0.528	ong co tfitn, cuoc sding khong on dinh, khong co phube dE huor
+0.279	0.410	0.494	Dilu tur Jam in, vin kinh doanh khong duroe t5t, se 16 woin: ni
+0.219	0.385	0.167	iilim hubng luong.
+0.271	0.252	0.517	Cia vin khong thusn loi. di phi tai, ban bit ding sin mi tien
+0.208	0.232	0.141	kh6 gitr durgc.
+0.264	0.208	0.212	Se bchung voicha me.
+0.268	0.187	0.342	DE bi pha tuong vi tfn thuong bat ngo.
+0.491	0.122	0.301	TRUNG CHAU TU VI DAUSO -TUHOA PHAI

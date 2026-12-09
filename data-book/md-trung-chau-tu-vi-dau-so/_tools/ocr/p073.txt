@@ -1,0 +1,35 @@
+0.205	0.936	0.374	Dần Thân Tị Hợi là cung Thiên Mã;
+0.205	0.914	0.439	Cung đôi xung tam hợp với Trưởng Sinh.
+0.205	0.868	0.649	Thiên Không ở trước cung có chi của năm sinh một cung, vi
+0.129	0.846	0.583	dụ như người sinh năm Ngọ, Thiên Không ở cung Mùi.
+0.207	0.823	0.647	Thiên Mã lây tam hợp cục làm chuẩn, dùng cung vị tam hợp
+0.129	0.801	0.534	đối xung với cung vị Trưởng Sinh để an Thiên Mã.
+0.207	0.778	0.649	Như người sinh năm Thân Tí Thìn, Trưởng Sinh ở cung Thân,
+0.129	0.754	0.727	Dần xung Thân, cho nên những người sinh năm này, Thiên Mã ở
+0.129	0.731	0.727	cung Dần; người sinh năm Dần, Ngọ, hoặc Tuất, thì Thiên Mã ở cung
+0.129	0.708	0.727	Thân; người sinh năm Hợi, Mão Mùi, thì Thiên Mã ở cung Tỉ; người
+0.129	0.686	0.571	sinh năm Tị, Dậu, hoặc Sửu, thì Thiên Mã ở cung Hợi.
+0.209	0.665	0.099	Ghi chú:
+0.207	0.642	0.653	Có hai thuyết an Thiên Không, hiện nay các phái thường
+0.129	0.618	0.729	dùng phương pháp an vừa kể trên. Phương pháp an thứ hai là "cổ
+0.129	0.595	0.733	pháp", lấy cung đứng trước cung có chi của năm sinh khởi giờ Tí,
+0.131	0.573	0.573	đếm thuận đến cung giờ sinh là vị trí an Thiên Không.
+0.207	0.526	0.362	1.8.21. An Thiên Khốc, Thiên Hư
+0.209	0.504	0.637	Khẩu quyết an Thiên Khốc, Thiên Hư theo chi của năm sinh.
+0.209	0.480	0.144	Nguyên văn:
+0.211	0.458	0.179	*td**:
+0.211	0.435	0.177	$*7
+0.211	0.412	0.177	xi*E5xx*;
+0.211	0.390	0.179	$$751122+.
+0.209	0.367	0.366	Thiên Khốc Thiên Hư khởi Ngọ cung;
+0.211	0.344	0.346	Ngọ cung khởi Tí lưỡng phân tung.
+0.211	0.322	0.331	Khốc nghịch Tị hề Hư thuận Mùi;
+0.211	0.299	0.316	Sinh niên tâm đáo tiện cư trung.
+0.211	0.274	0.127	Dịch nghĩa:
+0.214	0.254	0.425	Thiên Khốc Thiên Hư khởi từ cung Ngọ;
+0.213	0.231	0.362	Cung Ngọ khởi Tí chia ra hai đầu.
+0.209	0.210	0.651	Thiên Khốc thì đi nghịch về Ti, Thiên Hư thì đi thuận tới Mùi.
+0.209	0.185	0.349	Đến cung chi của năm sinh thì ở.
+0.211	0.142	0.647	Tức là khởi năm Tí từ cung Ngọ đi nghịch, đếm đến năm sinh
+0.133	0.093	0.235	KHÂM THIÊN GIẢM BÍ CÁP
+0.819	0.093	0.033	77

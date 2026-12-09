@@ -1,0 +1,37 @@
+0.275	0.918	0.509	Cung phuc duc con la cung vi "nhan qua: Tren thua huong
+0.212	0.897	0.576	t6 nghiep, t6 duc thira thifu the nao, cing chi ve mo t6; chi ve nhan
+0.216	0.875	0.572	qui doi trude cia ban than; durGi de lai phic im cho con chau; cho
+0.216	0.853	0.572	nen con goi la cung vi "tao hoa"： la tich dirc, tich phic, hanh thien, co
+0.216	0.832	0.264	the chi sira va tai tao menh vin.
+0.271	0.810	0.517	Tir hoa ［nam sinh］ thuoe thiy tuong tien thien, H6a Ki Inam
+0.216	0.787	0.572	sinh］ toa d cung nao, tue la "mac no" cung d6. Menh tao co Hba Ki
+0.212	0.763	0.576	［nam sinhj tpa cung phuc durc, la y tugng: nguci nay kha thiet tha，
+0.212	0.742	0.576	ngai va cham, sg chu6e thi phi, sg pham sai Tam, phin nhitu la nguer
+0.216	0.720	0.572	cim thuimg. hay lo lang, tu tim phitn nio, de c6 Jai suy nghi khong
+0.216	0.697	0.572	thoing, hay dim diu vio nhimg van de khong giai quyet dugc, co
+0.216	0.675	0.572	khuynh huong mic chimg uru uat; hot. nhan khong may tot dep, vit
+0.216	0.653	0.572	duc manh, hay tinh todn, so bi, tu tur nhung khong hai ngudi; khong
+0.212	0.630	0.576	co phic im cia t6 tien, can phai b6 thi too phudc nhieu de teu trir
+0.216	0.607	0.331	nghep chuong cung thuoc cach vat va.
+0.275	0.585	0.517	Ki diin, cung phic dirc co Cur Mon, Thien Hinb; Cu Mon
+0.216	0.565	0.572	thudc Qug thiy, thuoe &m, Jh sao thude Blc Dilu, la thian cai quan
+0.216	0.542	0.576	mifng huroi, hoa khi Jam "dm"， chi vt thi phi, con goi lh "Chch Glac
+0.216	0.518	0.572	sAt"， chi ve d6 ki va da nghi. Cu Mon cang chi vi ngim lo Ling, Ia
+0.216	0.495	0.572	tuong trung cia tranh cai thi phi, co tinh hay noi lam nhim. Ngoai
+0.216	0.475	0.572	ra, Cur Mon Hoa Ki chi vi dftu teng lal gip Thien Hinh chd vi di
+0.216	0.453	0.193	xay ra tai ich lao nguc.
+0.271	0.428	0.517	Cung phic dirc c Cy Mon Hoa Ki xung cung tai bech, cha
+0.216	0.408	0.572	ve tai van hau thien khong t0t. Cung phic die clng la cung vi diten
+0.216	0.385	0.572	trach cia cung huynh de I5p crc, Ia “kho tien" （tai kh6） cia anh cm
+0.216	0.363	0.572	menh tao, nen tinh hinh gia van cing khong t6t; nhap cung vi ditn
+0.216	0.343	0.401	trach con chi vi anh ca trong nha khong yen 6n.
+0.275	0.320	0.513	Cung phic dirc v6n c6 Hoa Ki tien thien, Hoa Ki hau thien lai
+0.216	0.298	0.572	nhap cung tai bach, gip Hba Quyin ［nam sinh）， H6a Kinay cing voi
+0.216	0.277	0.572	Hoa Ki ［nam sinh］ g0p thanh mot khi ma phi xuat, sau khi nhip
+0.216	0.255	0.572	cung tai bach thi thanh cuc difn "Quyitn Ki giao chitin"， chi ve pham
+0.216	0.233	0.572	chuyen gi cing phai hao t6n stire luc, Jam nhieu ma huong it, nhieu
+0.216	0.208	0.572	song gld, vit va ma thu hoach chang duoc bao nhieu. Vivay y tuong
+0.216	0.189	0.569	la phiic bac （nen hinh thifn tich am dire nhieu）， co the hu nhuroc，
+0.216	0.167	0.572	khong gitr tien dugc, xem ning tien bac, ton phic, khong gitr dugc
+0.216	0.145	0.569	phic am cia t6 tien, ua huimg thu kifu "thsu chi" （an tru6c tra sau），
+0.491	0.102	0.297	TRIING CHAUTOVI DAU SG-TI HOA PHAI

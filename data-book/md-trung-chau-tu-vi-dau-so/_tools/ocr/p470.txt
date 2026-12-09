@@ -1,0 +1,58 @@
+0.135	0.932	0.088	HUYNH ĐẸ
+0.287	0.932	0.084	TI MỆNH
+0.444	0.932	0.129	NGO PHỤ MÂU
+0.634	0.932	0.129	MUI PHÚC ĐỨC
+0.801	0.932	0.047	THÂN
+0.138	0.919	0.092	Vo Khúc hinh
+0.318	0.919	0.117	Thái Dương miếu
+0.499	0.920	0.103	Thiên Phú miêu
+0.678	0.920	0.097	Thiên Ca hinh
+0.136	0.909	0.105	Phá Quản nhân
+0.678	0.908	0.095	Thái Ảm binh
+0.131	0.866	0.080	PHU THẺ
+0.267	0.864	0.043	THIN
+0.312	0.862	0.070	Vi đụ 2
+0.678	0.863	0.103	ĐIÊN TRẠCH
+0.809	0.866	0.043	DAU
+0.140	0.852	0.109	Thiên Đồng bình
+0.678	0.852	0.078	Từ Vi bình
+0.678	0.839	0.111	Tham Long hinh
+0.138	0.796	0.055	TỪ NỮ
+0.271	0.797	0.043	MÀO
+0.678	0.796	0.092	SỰ NGHIỆP
+0.805	0.797	0.045	TUAT
+0.148	0.785	0.078	/ô chính diệu
+0.680	0.783	0.099	Cy Môn vur/ng
+0.140	0.727	0.080	TẢI BẠCH
+0.273	0.727	0.037	DAN
+0.306	0.728	0.089	TẠT ÁCH
+0.466	0.727	0.099	ỨU THIÊN D
+0.651	0.729	0.113	TÍ GIAO HỮU
+0.815	0.727	0.039	HỢI
+0.142	0.716	0.093	Võ chính diệu
+0.320	0.714	0.123	Liễm Trinh vượng.
+0.513	0.717	0.094	hiên Lương mu
+0.682	0.717	0.115	Thiên Tưởng hình
+0.320	0.704	0.095	Thất Sát miếu
+0.456	0.650	0.078	H. 127
+0.216	0.605	0.641	Nhưng khi chủ tinh nhập miếu, thông thường chi chủ về
+0.138	0.583	0.719	quang minh chính đại, mà chẳng biểu thị người này có thể "Văn vi
+0.136	0.560	0.719	phụ bật y long phụng", "Vũ chưởng binh quyền". Cho nên muốn luận
+0.138	0.539	0.717	đoán mệnh cục, vẫn cần phải xem ý nghĩa của từng sao ở các cung
+0.138	0.516	0.717	mà định, chứ không thể căn cứ hoàn toàn vào cách cục do người đời
+0.137	0.493	0.148	Minh định ra.
+0.213	0.470	0.641	Theo Vương Đình Chi, nghiên cứu Đầu Số cần phải chú ý
+0.138	0.450	0.300	tính toàn thể của "tinh hệ"
+0.425	0.449	0.429	", nhất thiết không được chi li vụn vặt,
+0.137	0.427	0.715	mang từng sao riêng rẽ ra nghiên cứu. "Tứ chính đồng lâm" chính là
+0.137	0.405	0.717	cách cục phạm vào bệnh này. Không như "Cự Nhật đồng cung", "Cơ
+0.138	0.382	0.717	Cự đồng lâm", "Thạch trung ấn ngọc", "Tam hợp Hoa Tham" là các
+0.138	0.358	0.228	cách cục thuần chính.
+0.211	0.318	0.287	- Mệnh vô chính diệu cách
+0.216	0.298	0.639	Cách cục "Mệnh vô chính diệu" tức là cung mệnh không có
+0.140	0.273	0.361	chính diệu tọa thủ (Xem hình 128).
+0.216	0.250	0.105	Cổ ca nói:
+0.216	0.228	0.175	#8112 t
+0.218	0.206	0.172	4******,
+0.218	0.185	0.172	*.*it#*#*.
+0.216	0.163	0.175	1****#***.

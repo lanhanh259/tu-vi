@@ -1,0 +1,39 @@
+0.349	0.918	0.121	Kien lip quan nifm：
+0.346	0.896	0.349	Tham Lang la mot sao rat c6 gih iri nghitn cinu, thupc tinh
+0.305	0.874	0.390	ngi hinh ben ngoai la Ghp mfc, cin ngi hinih ting can la thuor
+0.308	0.854	0.388	thuiy. Moc dai bieu cho tho menh, tai phi, giso duc thiy dai bieu|
+0.308	0.832	0.385	cho duc vong, dio hoa, duyin voi ngubi. Tham Lang thuoe mie la
+0.308	0.810	0.315	Gidp mic, la mo diu "sinh din gibo hia'： cin Tham
+0.623	0.808	0.072	Lang thufd
+0.305	0.786	0.390	thdy la Quy thiy. diy la duc vong va cing lh ngu6n con cia sur sing
+0.308	0.766	0.387	tao ra sinh minh, phim La vit dus, sie duc, tinh duc, long ham mudn
+0.305	0.744	0.390	hifu biet, long ham mudn s6ng, v.w.. dfu thufc pham tri Tham
+0.308	0.722	0.385	Lang lam chu te. Thuc ra, con nguos khong co duc vong. khong oo hl
+0.308	0.704	0.385	vong, thi Lam sao sinh tfn? Vin dE lh phin bilt chinh duc hay th duc，
+0.308	0.680	0.387	doi duc hay tifu duc mh thod Thuam Lang khilin cho nguoi ta cim
+0.305	0.658	0.390	thiy khong phai lh cht tinh, La vi -chuyin tot thi khing ra khbi cira，
+0.308	0.636	0.387	con chuyfn xliu thi d6n xa". Lic mfe ngubi chuyen tim tri chi, hoc
+0.305	0.616	0.390	hanh khkc kh5, vh cai tinh gian kh5 day db cho hoc tro thi khong ai
+0.308	0.593	0.387	biet, cing khing ai co dung tim pho biy: nhung nhat thoi dim duc
+0.308	0.571	0.385	noi len, co sai sot. pham I Liim ti lip tie duos ding Ien trang d5u，
+0.305	0.551	0.390	hay tro thinh dfu dE chu chuyin ngsi le doi mich. Day cing Ih chd
+0.308	0.529	0.146	thift thoi cia Tham Lang.
+0.346	0.507	0.349	Tham Lang o cung Ti goi lh ckch cuc "Phitim thiy dao hoa".
+0.308	0.485	0.387	neiu trong cung c6 Hing Loan holie Thitn Ditu, lh chi ve tinh cim
+0.308	0.463	0.385	roi rdm; neiu trong cung Ti c6 thim Kinh Duong, thi cing phirc tap.
+0.308	0.441	0.385	T6 hop Tham Lang dong cung vi Vin Xuong hole Van Khic, la chol
+0.308	0.419	0.385	ve sr kien dao hoa xuat hen khong ngimg. con chu ve hao nhodng
+0.308	0.396	0.385	ma khong co thuc chat, se xiy ra churyin thuay doi doi tugng dio honl
+0.308	0.374	0.385	mgt caich lien tuc va phuc tp. Du thay"mot nguoi yeu mot nguon，
+0.308	0.354	0.387	hole hinh dung c6 hoi khoa truong Iih Tai ngurii yiu mot nguor.
+0.305	0.332	0.390	cing khong di toi dau; nhung s5 hop Tham Lang ding cung voi Vin
+0.308	0.311	0.385	Xuorg hodc Van Khic lai co nhitu tuing tuyng chii quan, thoil
+0.308	0.288	0.385	phong chuyin yeu duong nhu di trin mdy. uri nuong tuong cuc ki
+0.308	0.269	0.077	thitua thucte
+0.346	0.246	0.349	Thuoe tinh ngi hanh cia Tham Lang viza la mjc viza la thiy.
+0.308	0.226	0.387	cho nen ch tinh cia Tham Lang cing ih6 doin. Thuc ra, a6 cing la
+0.308	0.202	0.385	nhdin tinh phis bitin, dai da si con nguoi thuing mieng day nhan
+0.308	0.180	0.385	nghia dgo dirc, thain thai Nic chi trich nguoi khic, giding nhu minh
+0.308	0.160	0.387	chinh Ia hoa than cia thinh nhin. Nhumg bdin thin Hic long duc phat
+0.308	0.118	0.077	mufx COLUAN
+0.667	0.111	0.023	435

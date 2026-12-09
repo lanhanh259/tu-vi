@@ -1,0 +1,19 @@
+0.207	0.939	0.122	PHỤ LỤC
+0.207	0.895	0.589	PHƯƠNG PHÁP TÍNH TIÊU HẠN CHO TRẺ CON
+0.207	0.846	0.648	Như đã biết, cách tính tuổi để khởi đại hạn là căn cứ vào ngũ
+0.131	0.824	0.724	hành cục số, tối thiểu là thủy nhị cục, hai tuổi mới vào vận, tối đa là
+0.131	0.801	0.724	hoa lục cục, phải sáu tuổi mới vào vận. Vi vậy từ lúc sinh ra cho đến
+0.131	0.778	0.726	khi vào vận có một khoảng trống, chúng ta phải lấy phương pháp
+0.131	0.756	0.724	tinh tiều hạn cho trẻ con đề bổ sung. Tiêu hạn của trẻ con tổng cộng
+0.131	0.733	0.725	có 6 cung, nhưng khi ứng dụng thì căn cứ vào tuổi khởi đại hạn để
+0.129	0.711	0.725	làm chuẩn, ví dụ 3 tuổi khởi vận thì chi đi ba cung. Các cung tiểu hạn
+0.131	0.689	0.093	như sau:
+0.205	0.665	0.651	Một tuôi ở cung mệnh; hai tuổi ở cung tài bạch; ba tuổi ở
+0.131	0.642	0.723	cung tật ách; bốn tuổi ở cung phu thê; năm tuổi ở cung phúc đức; sáu
+0.131	0.619	0.240	tuổi ở cung sự nghiệp.
+0.207	0.596	0.649	Lúc xem tiểu hạn cho trẻ con chi xem "tam phương tứ chính"
+0.131	0.573	0.725	của bản cung, không bày bố thêm 11 cung còn lại. Nói cách khác, chi
+0.129	0.549	0.727	luận đoán cung mệnh (tức bản cung), không luận đoán kèm lục thân
+0.131	0.528	0.725	và hoàn cảnh chung quanh. Đây là chỗ giới hạn của phương pháp
+0.133	0.504	0.263	tính tiểu hạn cho trẻ con.
+0.479	0.117	0.378	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI

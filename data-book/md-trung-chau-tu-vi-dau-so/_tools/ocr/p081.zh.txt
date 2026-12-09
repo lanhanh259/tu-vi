@@ -1,0 +1,50 @@
+0.290	0.932	0.018	TI
+0.454	0.932	0.043	NGO
+0.634	0.932	0.037	MUI
+0.807	0.932	0.043	THAN
+0.142	0.921	0.049	Nain T！
+0.322	0.922	0.070	Nam Thin
+0.503	0.920	0.066	Nam Mao
+0.684	0.920	0.066	Nam Dln
+0.269	0.877	0.045	THIN
+0.815	0.877	0.039	DAU
+0.140	0.863	0.066	Nain Ngo
+0.686	0.863	0.060	Nam Sir
+0.361	0.837	0.275	An Nien Giai theo chi cia nam sinh
+0.271	0.820	0.043	MAO
+0.809	0.818	0.043	TUAT
+0.142	0.806	0.062	NimMu
+0.686	0.807	0.053	Nam Ti
+0.275	0.768	0.039	DAN
+0.456	0.767	0.039	SUU
+0.653	0.767	0.023	Ti
+0.821	0.768	0.035	HOI
+0.142	0.754	0.070	Na Thin
+0.324	0.757	0.066	Nam Diu
+0.507	0.755	0.066	Nam Tuin
+0.686	0.756	0.064	Nam Hon
+0.468	0.704	0.062	H.40
+0.211	0.662	0.647	VE phuong phap an Giai Than, Luc Ban Trifu can cir chi cua
+0.133	0.639	0.725	nam de an, con Man phai va Bac phai deu can cir thang sinh de khdi.
+0.133	0.615	0.723	Theo luru truyen cua phai Trung Chau Vurong Dinh Chi thi ding ca
+0.133	0.594	0.723	hai loai Giai Thain la "Nien Giai Than" va "Nguyet Giai Thain"， 80i
+0.133	0.571	0.563	tat la "Nien Giai, va "Nguyet Giai". （Xem hinh 39, 40）
+0.211	0.529	0.345	1.8.28. An Thien Tai, Thien Tho
+0.211	0.506	0.618	Khau quyet an Thien Tai, Thien Tho theo chi cia nam sinh.
+0.211	0.482	0.142	Nguyen van：
+0.211	0.461	0.179	命宫起子天才顺；
+0.214	0.438	0.177	身宫起子天寿堂.
+0.214	0.414	0.351	Menh cung khbi Ti Thien Tai thuan；
+0.214	0.391	0.355	Than cung khbi Ti Thien Tho duong.
+0.211	0.368	0.129	Dich nghia：
+0.211	0.347	0.592	Cung menh khdi Ti di thuan den nam sinh an Thien Tai：
+0.209	0.325	0.588	Cung than khoi Ti di thuan den nam sinh an Thien Tho.
+0.211	0.278	0.350	1.8.29. An Long Tri, Phurgng Cac
+0.209	0.256	0.632	Khau quyet an Long Tri, Phugng Cac theo chi cia nam sinh.
+0.209	0.231	0.148	Nguyen van：
+0.214	0.211	0.177	龙池辰上子顺行；
+0.214	0.189	0.177	生年到处福元真.
+0.214	0.166	0.177	凤合成宫逆起子；
+0.218	0.143	0.179	遇到生年是此神。
+0.136	0.092	0.234	KHAM THIEN GIAM BI CAP
+0.815	0.092	0.033	85

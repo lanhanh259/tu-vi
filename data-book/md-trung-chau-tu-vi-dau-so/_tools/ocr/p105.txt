@@ -1,0 +1,35 @@
+0.207	0.936	0.645	Phá Quân là người bất nhân, lưng dấy mày rộng, đi ngồi eo
+0.131	0.915	0.144	đều xiêu vẹo.
+0.209	0.892	0.101	Chú giải:
+0.209	0.869	0.643	Phá Quân chủ về người có hình dáng eo tròn, lưng dầy, mày
+0.131	0.847	0.721	rộng, nhưng khi đi đứng thì eo vẹo, không thẳng, khuôn mặt tròn
+0.133	0.826	0.721	dài, màu da hơi trắng xanh, bẩm tính bất nhân, ưa giúp người ác mà
+0.133	0.802	0.719	không giúp người thiện, nhưng phải gặp các sao sát, hình, kị mới
+0.133	0.778	0.066	đúng.
+0.213	0.733	0.142	Nguyên vẫn:
+0.211	0.711	0.257	/*5**,3*42*
+0.214	0.690	0.450	Tính thái như xuân, nãi Lộc Tôn chi thịnh đức.
+0.213	0.666	0.128	Dịch nghĩa:
+0.214	0.645	0.509	Thái độ như mùa xuân là thịnh đức của Lộc Tồn.
+0.213	0.621	0.103	Chú giải:
+0.216	0.600	0.641	Lộc Tôn chủ về người có mặt tròn dài, phần nhiều gầy ốm,
+0.136	0.577	0.704	dáng cô độc; nhưng đối với người khác thì miệng mỗm luôn vui vẻ.
+0.216	0.530	0.142	Nguyên văn:
+0.214	0.508	0.255	#*17-1 K, id st tE z sü te.
+0.216	0.486	0.437	Tình hoài tự hoa, thành phá hao chi uy quyền.
+0.216	0.462	0.127	Dịch nghĩa:
+0.215	0.441	0.621	Tính tình nóng như lửa, thành kẻ uy quyền chuyên phá tán.
+0.215	0.416	0.103	Chú giải:
+0.214	0.398	0.645	"Phá hao" là chỉ Phá Quân, người có Phá Quân thủ mệnh,
+0.137	0.374	0.691	cũng chủ về người có tính tình cứng rắn, gian trá, thích mạo hiếm.
+0.215	0.325	0.144	Nguyên văn:
+0.216	0.305	0.281	*itR#,tezetate1.
+0.218	0.282	0.466	Lộc phùng Lương ấm, bão tư tài ích vu tha nhân.
+0.215	0.258	0.132	Dịch nghĩa:
+0.217	0.239	0.642	Lộc gặp Lương che chở, ôm tiền riêng giúp ích cho người
+0.138	0.211	0.064	khác.
+0.216	0.189	0.103	Chú giải:
+0.215	0.172	0.644	Thiên Lương đồng độ với Lộc Tổn, hoặc Thiên Lương Hóa
+0.139	0.148	0.695	Lộc, cõ nhân cho rằng hay làm chuyện ngược đời, hao tốn tiền bạc.
+0.139	0.101	0.237	KHÂM THIÊN GIÁM BÍ CÁP
+0.807	0.104	0.043	109

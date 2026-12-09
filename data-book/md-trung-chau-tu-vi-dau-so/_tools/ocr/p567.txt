@@ -1,0 +1,60 @@
+0.228	0.938	0.138	- Dịch nghĩa:
+0.228	0.918	0.642	Thiên Lương Văn Xương ở cung miếu vượng, địa vị đến bậc
+0.150	0.896	0.127	Đài Cương.
+0.226	0.874	0.115	- Chú giải:
+0.228	0.853	0.640	Ngoại trừ bốn cung Ti, Thân, Hợi, Dậu, còn lại đều miếu
+0.150	0.835	0.719	vượng. "Đài Cương" tức là ngự sử. Đây là nói có thể sang quỳ thanh
+0.148	0.808	0.320	cao, nhưng không chủ vẽ phú.
+0.220	0.765	0.158	- Nguyên văn:
+0.224	0.743	0.279	*#to**it*,Em**.
+0.222	0.721	0.511	Thiên Lương gia cát tọa thiên di, cự thương cao thực.
+0.217	0.698	0.143	- Dịch nghĩa:
+0.219	0.677	0.649	Thiên Lương tọa thủ cung thiên di, có thêm sao cát, là thương
+0.140	0.652	0.150	nhân giàu có.
+0.214	0.631	0.119	- Chú giải:
+0.217	0.609	0.653	Thiên Lương thú cung mệnh không chủ về phú, nếu thủ cung
+0.140	0.586	0.405	thiên di lại có thế phú. (Xem hình 206)
+0.140	0.543	0.086	SUTN BE
+0.456	0.543	0.041	NOO
+0.520	0.544	0.049	HỤ MÀ
+0.686	0.546	0.090	PHÚC ĐỨC
+0.811	0.547	0.053	THẦN
+0.140	0.531	0.094	Va Khớn binh
+0.324	0.531	0.113	Toll Deung muu
+0.520	0.533	0.080	Wón Pho mn
+0.690	0.534	0.146	Thiên Ca binh (Khoa)
+0.140	0.518	0.103	Pho Quee nhie
+0.324	0.519	0.053	Lậo Tên
+0.688	0.521	0.136	ThH Ảm binh (L.ớc)
+0.324	0.507	0.045	Te Proo
+0.688	0.508	0.068	Linh Tinh
+0.688	0.496	0.057	Hơu bột
+0.140	0.475	0.072	PHI THE
+0.269	0.475	0.043	THOO
+0.322	0.470	0.470	Ham mệnh sinh giờ Tut, ngày 15, thàng 3, PHêN THẠCH
+0.828	0.475	0.037	DAU
+0.138	0.462	0.164	Tala Bong Mah (Ousder)
+0.324	0.456	0.115	nãm Đinh Sữu
+0.690	0.449	0.109	Them Lang hinh
+0.136	0.406	0.057	TỪ NỮ
+0.269	0.406	0.043	MÀO
+0.694	0.404	0.080	SỰ NGHIỆP
+0.819	0.405	0.047	TUẤT
+0.694	0.392	0.078	Cụ Môn hn
+0.131	0.337	0.085	TẢM BẠCH
+0.271	0.336	0.039	DÂN
+0.318	0.334	0.076	TẬT ACN
+0.456	0.334	0.125	SỮU THÊN BI
+0.655	0.334	0.124	TI GIAO HỮU
+0.830	0.334	0.037	HỢI
+0.326	0.322	0.117	Life Trieb wong
+0.505	0.323	0.123	Tulo Long midu
+0.692	0.323	0.121	Thiên Tướng Minh
+0.322	0.310	0.090	Thết sảt muốn
+0.505	0.309	0.076	Vên Xương
+0.454	0.254	0.086	H. 206
+0.203	0.206	0.164	- Nguyên văn:
+0.207	0.183	0.267	REXA. AARNAA
+0.207	0.160	0.546	Thìên Lương Thiên Mã, vi nhân phiêu đăng phong lưu.
+0.476	0.105	0.396	TRUNG CHÂU TỪ VI BÂU BỘ . TAM HỢP PHẢI
+0.119	0.096	0.043	970

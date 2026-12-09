@@ -1,0 +1,34 @@
+0.346	0.918	0.349	- Cung vị phụ mẫu của cung huynh đệ lập thái cực là cung
+0.308	0.897	0.038	mệnh:
+0.346	0.874	0.349	Xem công danh và học lực của anh em; xem quan hệ của anh
+0.308	0.852	0.277	em với cơ quan làm việc; xem cha vợ của anh em.
+0.349	0.811	0.187	1.8.3. Cung phu thê lập thải cực
+0.346	0.768	0.092	- Cung phu thê:
+0.346	0.746	0.349	Xem cá tính, hành vi, hình tượng của người phối ngàu, tức
+0.305	0.722	0.390	xem vẽ đối tượng của tỉnh duyên hôn nhân, và duyên phận với
+0.305	0.704	0.228	người khác giới và tình trạng hôn nhân:.
+0.346	0.680	0.349	- Cung vị huynh đệ của cung phu thê lập thái cực là cung tử
+0.305	0.662	0.023	nữ:
+0.346	0.638	0.349	Dùng để xem cá tính, hành vi và tỉnh hình đối đãi của anh chi
+0.308	0.614	0.387	em chống (hay vợ); cũng có thể xem về mỗi quan hệ giữa những
+0.305	0.594	0.174	người ngang vai với mệnh tạo.
+0.346	0.571	0.349	- Cung vi phu thê của cung phu thê lập thái cực là cung tài
+0.349	0.530	0.346	Xem tinh hình đõi đãi nhau giữa vợ chống, tinh cảm vợ
+0.308	0.507	0.385	chông, tình duyên hậu hay bạc. Vì cung tài bạch là cung vị đổi đãi,
+0.308	0.485	0.385	bất luận cung mệnh hay cung phu thẻ phi Hóa Kị nhập hoặc xung
+0.308	0.465	0.385	cung tài bạch, đều sẽ hình thánh văn để đãi đãi nhau giữa người, sự
+0.305	0.443	0.390	việc, hay vật. Đây gọi là nguyên tắc "tam tam quy nhất", "nhất hàm
+0.308	0.423	0.385	tam, tam đồng ngữ"; nghĩa là: "1" là cung mệnh, người phối ngẫu
+0.308	0.401	0.387	của mệnh tạo là cung phu thê ("3°), cung vị phu thê ("3°) của người
+0.308	0.379	0.385	phối ngàu là cung tài bạch ("5°), cho nên cung tài bạch giống như
+0.308	0.359	0.385	cung mệnh ("1°) của mệnh tạo. Nếu cung tài bạch không được như li
+0.308	0.337	0.385	tưởng, có lúc lực phá hoại của nó đối với tinh cảm hôn nhân còn lớn
+0.305	0.315	0.387	hơn ở cung phu thê. Đây gọi là "vg chông nghèo thì trăm sự đêu
+0.305	0.293	0.387	buỗn"! Cho nên cung này rất ngại bị Hóa Kị của cung mệnh hay
+0.305	0.271	0.338	cung phu thê nhập hoặc xung, đêu chủ vẽ tinh cảm thay đôi.
+0.346	0.247	0.344	- Cung vị tử nữ của cung phu thể lập thái cực là cung tật ách:
+0.349	0.229	0.346	Là đào hoa của người phối ngẫu, nên có thế xem tỉnh hình
+0.305	0.207	0.390	giao tế, thù tạc của người phối ngẫu; xem duyên với người khác giới
+0.308	0.187	0.385	và tỉnh trạng hợp tác đầu tư ở bên ngoài của người phối ngẫu. Nếu
+0.308	0.163	0.385	cung tật ách của nguyên cục phí Hóa Lộc nhập cung mệnh của
+0.495	0.120	0.197	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÒA PHẢI

@@ -1,0 +1,33 @@
+0.346	0.919	0.333	- Cung vị phu thê của cung tật ách lập thái cục là cung nô bộc
+0.349	0.897	0.346	Xem văn để di truyền, khuynh hướng tính đục và tính hình
+0.308	0.875	0.179	sức khỏe tính đục của mệnh tạo.
+0.346	0.854	0.346	- Cung vị từ nữ của cung tật ách lập thái cực là cung quan lộc:
+0.349	0.832	0.346	Xem hành vi của mệnh tạo trong lúc giao tế thủ tạc ở bên
+0.308	0.811	0.279	ngoài (cung từ nữ là cung điên trạch ở bên ngoài).
+0.346	0.790	0.349	- Cung vị tài bạch của cung tật ách lập thái cực là cung điên
+0.308	0.769	0.036	trạch:
+0.349	0.747	0.346	Cung tật ách đại biếu cho sức khỏe và tâm thức của mệnh tạo.
+0.308	0.726	0.387	cung tài bạch là công cụ giao dịch và phương cách kiếm tiên; cung
+0.308	0.704	0.387	điễn trạch là kho tiên, là gia đình; tình trạng sức khỏe cơ thể tiêu hao
+0.308	0.684	0.387	hoặc tâm thức lao tốn thường có liên quan đến tỉnh hình gia đình có
+0.308	0.660	0.387	yên ổn hay không; vì vậy có thể xem năng lực tải chính, tinh trang
+0.308	0.638	0.172	tích lũy tiên bạc của mệnh tạo.
+0.346	0.616	0.344	- Cung vị tật ách của cung tịt ách lập thái cục là cung phúc đức:.
+0.349	0.598	0.346	Xem tâm thức, nhân cách ở tăng sâu thẩm nhất, và nguyên
+0.308	0.574	0.221	nhân gây ra bịnh tiềm ấn nơi mệnh tạo.
+0.346	0.529	0.349	- Cung vị thiên di của cung tật ách lập thái cực là cung phụ
+0.308	0.508	0.033	mẫu:
+0.349	0.485	0.346	Dùng để xem thải độ biểu đạt tâm tư thăm kin và tỉnh cảm
+0.308	0.463	0.079	của mệnh tạo.
+0.349	0.418	0.338	- Cung vị nỗ bộc của cung tật ách lập thái cực là cung mệnh:
+0.351	0.396	0.344	Cung vị nô bộc cũng là cung vị "tuyệt tình", nên có thể dùng
+0.310	0.374	0.385	để xem bệnh tật kín trong co thể, kiếp số tiêm phục trong cuộc đời
+0.310	0.352	0.079	của mệnh tạo.
+0.349	0.308	0.346	- Cung vị quan lộc của cung tật ách lập thái cực là cung
+0.310	0.286	0.059	huynh đệ:
+0.349	0.264	0.346	Dùng để xem khí thế và vận thế của co thế tốt hay xấu, là
+0.310	0.242	0.267	cung vị quan sát kiếp số sức khỏe của mệnh tạo.
+0.349	0.200	0.344	- Cung vị điển trạch của cung tật ách lập thái cực là cung phu thê:
+0.349	0.178	0.349	Xem tình hình sức khỏe thể chất và năng lực tính dục của
+0.310	0.157	0.387	mệnh tạo. Cung tật ách chủ về sức khóe cơ thể và tâm thức, cung
+0.674	0.109	0.018	57

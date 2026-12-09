@@ -1,0 +1,31 @@
+0.199	0.936	0.402	3. THIEN DONG （can Binh Hba Lic）
+0.205	0.889	0.648	Thien Dong thu vE tay trhng Lam nin: Hba Lic thong thusing
+0.123	0.866	0.634	chi ve Lam tang tai loc, ma con thurong oo co duryin ba ngt.
+0.203	0.845	0.651	Nhung neu co cac sao khoa vin dong cung thi 86 hop seo
+0.125	0.822	0.729	thanh qua phong nha, de me dhm trong thanh vin tho ples hote ien
+0.123	0.798	0.556	nhac, ua hurong thu tinh than ma it co y dhi ten thi.
+0.199	0.775	0.659	Tinh hinh nay khong may thich hep vor x hei caret tranth
+0.125	0.754	0.287	khoc liet cia thoni hien das.
+0.203	0.730	0.657	Neu co cac sao dao hoa dong do. phin nhieu cam thay trh
+0.125	0.709	0.563	than trong rong, nien se de chubie rSc roi vE tinh cam.
+0.201	0.684	0.661	Thien Ding khong 6op sat tinkh, nhieu Kiac cin thimh lygc kidh
+0.121	0.662	0.743	phat, cho nen co caich aue "phian bai, va Ti dsu d6i kitm：.Di khdeg
+0.121	0.638	0.739	thanh cach auk, co mit hai sit tinh cing hhing neai sumg phin i
+0.123	0.615	0.628	chi vE trung nien vat va, den vin niin moi co tha houring th.
+0.199	0.592	0.665	Sau khi Hoa Lic, Thien Ding dh dhimn dim tong doc lp, atn
+0.119	0.568	0.745	6 vin han ma Hoa LGc thi bot hon Li Hoa LGc tinh bia ci ngpytn
+0.123	0.546	0.745	auc. Boi vi d dai van hosc hru nikn, bin chatl thim dim dr lec ee
+0.123	0.522	0.634	khong ning （hic niany aing khding cain oo sit tink kich phdt）
+0.205	0.477	0.659	Thien Ding Thhi Am' Hbs Lic o hai oung Ti hoke Nee: boi
+0.121	0.453	0.745	hop vti Thien Co, Thien Long' 6 cung a nehitp. mi Thita Ca
+0.123	0.430	0.740	Hoa QuyEn aing tai bech mupn Thsi Daong, Cur Min' an aig
+0.123	0.408	0.170	（Xem hinh 314）
+0.201	0.386	0.661	0 xi hoi hitin dai, rhies tinth he co kat ciu deng niy, ni
+0.123	0.361	0.737	menh thi df phst, con ream mfsh thi dE dunpc ngubi Liuic piti uem
+0.123	0.339	0.737	rrong, unu ai nhung khdng phhi kfit Linih, do gpah an rthda, tbeke C
+0.121	0.315	0.742	phong phi, rat co ohe vi viy mi inh husing dtn w nebifp. Nf Vi
+0.123	0.292	0.735	Xuong Hoa Khoa 6 cung manh hay cung phisc dic, bokr ob eket If
+0.125	0.269	0.351	kich phit mdi chi vf ehinh aru.
+0.203	0.246	0.653	NnGmn sao niy mufis phit Han, tuiog thesieg nin ht
+0.121	0.223	0.735	rehitp bling csc nehe aehitp co bih phac w （shes bet ec kifes bole
+0.230	0.177	0.131	N GuAnI CAP

@@ -1,0 +1,37 @@
+0.136	0.935	0.719	tru; nhumng neu co cac sao sat, ki tring tring, thi tinh hubng thay doi
+0.133	0.914	0.189	van khong nhuy.
+0.209	0.868	0.446	- Thien Co doc toa d hai cung Ti hoicHgi
+0.211	0.846	0.643	Thien Co d cung Ti hay cung Hoi deu doc toa. Nhug khi o
+0.136	0.824	0.719	cung Ti, Thai Am cia doi cung nhap mieu; khi o cung Hoi, Thai Am
+0.136	0.800	0.719	cua doi cung bi lac ham, cho nen tinh chat cia cung Ti tot hon nhieu
+0.136	0.778	0.177	so vdi cung Hoi.
+0.214	0.757	0.641	Thien Co doi chieu voi Thai Am, bi anh huong cua Thai Am
+0.136	0.733	0.717	rat manh. Vi vay, bat ke nam nt, deu co bieu hien quan tam cham
+0.136	0.711	0.719	soc va diu dang doi voi nguoi khacgidi, trong doi co nhieu tinh cant.
+0.135	0.689	0.719	Nhat la nir menh, rat de nay sinh tinh cam voi nguoi khac gioi. Neu
+0.135	0.668	0.721	Thien Co Hoa Ki hoac Thai Am Hba Ki, cang de xay ra tinh yeu
+0.136	0.645	0.719	khong binh thuriong; nhumg ho lai cho rang vet thuong tinh cam la ki
+0.136	0.621	0.435	niem dep, do d6 hay dia gion voi ai tinh.
+0.213	0.599	0.641	Thien Co va Thai Am doi nhau, lai gap Kinh Duong, la phu
+0.136	0.576	0.532	nir xinh dep kieu ki, cang hap dan nguoi khacgioi.
+0.214	0.555	0.643	Thien Ca Hba L6c, thi Thai Am at se Hba Ki. Neu Thien Ca d
+0.136	0.530	0.721	cung Ti thi Thai Am khong so Hoa Ki, trai lai con lgi ve bien dong
+0.136	0.508	0.721	thay doi. Neu Thien Co d cung Hoi thi Thai Am khong nan H6a Ki，
+0.136	0.485	0.378	bieh dong thay doi chua chac co lgi.
+0.214	0.462	0.643	Thien Co Hba QuyEn se lam tang tinh chi dong khi co bien
+0.135	0.440	0.719	dong thay doi. Neu Thien Co Hoa Khoa, thi Thai Am at se Hba Loc，
+0.136	0.416	0.721	Ipi vE bieh dong thay dbi, tieh bac va danh du deu tang, nhung tat
+0.138	0.393	0.528	nhien phai gian kh6' lam vifc roi moi co thu hoach.
+0.213	0.371	0.641	Thien Co o hai cung Ti hoic Hoi, khong nen gip cac sao sat，
+0.136	0.350	0.721	ki, chi vE hoc nhieu ma khong thanh, con da danh mat co hoi. Thela
+0.135	0.326	0.717	cuoc doi kho tranh phieu bat, bung day loi oan trach, co lic mugn
+0.135	0.304	0.721	rurou giai saiu, den lic nao d6 nhieu khi phai phai ding ke mon de
+0.136	0.284	0.717	lam von muu sinh. Cho nen co nhan noi "Thien Co, Thai Am" gip
+0.135	0.259	0.717	nhau d Ti Hoi, la ngudi thich uong rugu, roi xa que huong, rat gian
+0.137	0.239	0.717	xao.”（天机太阴巳亥達，好饮离宗奸狡重.Thien Co Thai Am Ti Hgi
+0.135	0.213	0.717	phing. hiei am li tong gian gifo trong.） Phep xu cat ti hung la nen tinh
+0.138	0.189	0.312	thong mot nghe de muu sinh.
+0.215	0.169	0.639	Ni menh gip ket cau tinh he kieu nay, cain phai chi j chuyfn
+0.138	0.145	0.162	tinh ai nam nir.
+0.138	0.102	0.230	KHAM THIEN GIAM BI CAP
+0.803	0.099	0.041	17

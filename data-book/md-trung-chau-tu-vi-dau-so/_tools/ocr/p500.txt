@@ -1,0 +1,33 @@
+0.294	0.937	0.148	- Dịch nghĩa:
+0.294	0.916	0.624	Từ Vi, Văn Xương, Văn Khúc, có thể phú quy trong han nay
+0.294	0.890	0.121	- Chú giải:
+0.298	0.868	0.632	Đây là nói được Văn Xương, Văn Khúc cũng bay đên hoa.:
+0.215	0.841	0.258	tam phương hội chiêu.
+0.291	0.796	0.171	- Nguyên văn:
+0.297	0.774	0.279	* #*t *, 1K+2 5 1 *n i.
+0.298	0.752	0.513	Tí Vi Thât Sát, Hóa Quyền phản tác trinh tường.
+0.294	0.725	0.152	- Dịch nghĩa:
+0.298	0.703	0.567	Từ Vi, Thất Sát, Hóa Quyền thì trái lại, sẽ cát tưởng.
+0.296	0.677	0.123	- Chú giải:
+0.298	0.655	0.546	Cần phải có sao lộc, không cần được Hóa Quyền.
+0.296	0.605	0.167	- Nguyên văn:
+0.300	0.583	0.382	*******,-***i**.
+0.297	0.558	0.617	Tíe Phá Thái Âm sát diệu phùng, nhất sinh tào lại trình anh hùng
+0.296	0.534	0.152	- Dịch nghĩa:
+0.297	0.510	0.623	Từ Vi, Phá Quân, Thái Âm gặp sát tinh, một đời làm thư ia
+0.217	0.487	0.154	mà anh hùng.
+0.296	0.461	0.123	- Chú giải:
+0.298	0.438	0.618	Từ Vi, Phá Quân thủ mệnh gặp sát tinh, đến vận hạn Tha
+0.217	0.416	0.262	Âm là làm viên thư lại.
+0.293	0.367	0.171	- Nguyên văn:
+0.298	0.343	0.306	*xM1,4$**2H
+0.297	0.317	0.410	Tử Phá vô phụ tá, hung ác tư lại chi đồ.
+0.292	0.295	0.154	- Dịch nghĩa:
+0.293	0.271	0.617	Tử Vi Phá Quân không có sao phụ tá, là quan lại cắp nho vma
+0.215	0.251	0.099	hung ác.
+0.290	0.225	0.127	- Chú giải:
+0.293	0.198	0.487	Đây ý nói không có "bách quan triều cùng"
+0.291	0.153	0.170	- Nguyên văn:
+0.296	0.128	0.303	***7**M, #x tiL.
+0.293	0.103	0.521	Từ Vũ Phá Quân hội Dương Đà, khi công họa loạn.
+0.210	0.064	0.252	KHÂM THIÊN GIÁM BÍ CẤP

@@ -1,0 +1,35 @@
+0.279	0.920	0.506	Duyen bac voi con cai, it con cai, qua thuong veu va quan
+0.219	0.898	0.569	thic con cai, de xay ra tinh trang de nen khong giantn phat trien cia
+0.216	0.875	0.572	con cai; bat ka c6 thich i nha hay khong, mfnh tgo cing se thuing di
+0.219	0.853	0.569	ra ngoai mot thoi gian, o ben ngoai thoi giun dii. de lang bat tha
+0.216	0.832	0.572	huong kho cs bat dong sin, lic chua mua durgcnhi phai dbi chuyen
+0.216	0.808	0.572	cho o lien tuc: de bi ton that tien bac, hao tai, kho tich hiy:trong cupc
+0.216	0.787	0.572	doi rat de gip dai kiep so; neu hop tac voi nguoi khic phian nhieu se
+0.216	0.765	0.572	gap song gi6 trie tro, ve sau hoi han: sic khbe de co vin dt, nir
+0.216	0.743	0.572	menh de bi chc binh cia phu ni; vt tinh chm voi ngurit khic gici da
+0.216	0.720	0.572	phat trien thanh dao hoa chi dong theo hudmg kong ding dan.
+0.216	0.698	0.528	nhitu bith dong. NEu cung tir nir lai tu Hoa Ki, kho co dio hoa.
+0.275	0.655	0.372	Cung menh phi Hoa Ki nhip cung tli bach：
+0.275	0.633	0.513	Kifm tien vat va kh6 so, no luc kitim tfarv, kbng dinh.teu tien
+0.216	0.612	0.572	trong chuyin hurong thu, nhung vin de bi thfu chl, khibng git dupc
+0.216	0.588	0.572	tiin: thai do ctin menh tao ddi voi tien bec co neiryin tke ring cia
+0.216	0.568	0.572	minh, nhung tinh ch ne tinh ckm, hose Ic bft ale di oong rit hao
+0.216	0.545	0.572	phong nhumng sau khi teu tfin Iai hfi hin Kic diu tur cho.aur nghifp
+0.216	0.522	0.572	thuing khong di vdn, cin de bi hoo hut: thurimg vi tiin bac mnh chufc
+0.216	0.502	0.572	thi phi vitien mh hinh dong moo hiGim vg chidng khong hon hop，. quin
+0.216	0.478	0.539	khong duoc ngubi phoi ngiu: o ben ngoll, thubng tur ghly re thiphi.
+0.275	0.433	0.364	Cung menh phi Hoa Ki nhip cung tit ach：
+0.271	0.412	0.517	Lac con nho co the 6m nho, stc khbe kim the chit yfu, ad
+0.219	0.388	0.565	khong mlc benh ning cang it khi rbi lo thu6e: tinh cam mong manh，
+0.216	0.367	0.572	tim trang hoa, tim dia tot, khong co tam co; bin thin vit va mna vin
+0.216	0.345	0.572	chim lo nguii khic, tha ban than chiu thift cho khong chitim Ioi ich
+0.216	0.322	0.572	cia nguti khac; thuoc fang lop lao dong, c khuynh hubng Lam vifs
+0.216	0.298	0.572	nhur dien, khong sg thit nghiep; neu sang l5p co nghifp se kho.chiing
+0.215	0.277	0.569	do, khong co "tai khi"； khong co duyin voi cha me, fuc con nho de
+0.216	0.255	0.572	gip tai kitp bst ngb; sinh hoat tinh duc co d& hoa hop kean; vin thi
+0.216	0.233	0.223	cir khong tot, kh6 thi dau.
+0.275	0.188	0.372	Cung minh phi H6a Ki nhip cung thien di：
+0.271	0.167	0.517	Tim chi 6 ben ngoai, thuong di ra ngoai: tuy di ra ngoai
+0.212	0.145	0.576	khong dugc thuan lpi, nhung van phai di, hon nira, xa que huong
+0.216	0.102	0.152	KHAM THIEN BINGHI
+0.747	0.093	0.033	337

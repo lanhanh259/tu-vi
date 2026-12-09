@@ -1,0 +1,64 @@
+0.390	0.920	0.037	sinn］
+0.424	0.918	0.056	|o cung
+0.480	0.918	0.041	nir no
+0.394	0.902	0.138	sinh］ o cung ti bgch
+0.390	0.887	0.037	sinh］
+0.428	0.885	0.100	d cung sat ach
+0.390	0.868	0.037	sinh］
+0.424	0.867	0.112	Jo cung shien dil
+0.394	0.853	0.033	sinh］
+0.424	0.852	0.108	Jo cung no boc.
+0.390	0.833	0.037	sinh］
+0.442	0.833	0.100	cung quan I0c
+0.476	0.820	0.086	gditn trach
+0.316	0.800	0.048	Quyen
+0.476	0.800	0.048	g phic
+0.524	0.800	0.030	dirc
+0.591	0.767	0.071	SINH］..
+0.357	0.748	0.033	ams
+0.387	0.747	0.033	siab）
+0.413	0.748	0.059	1ocung
+0.468	0.748	0.048	menh.
+0.383	0.733	0.089	sinhjocung
+0.472	0.733	0.045	huymll
+0.517	0.733	0.022	釦p
+0.472	0.713	0.056	phiu the.
+0.472	0.647	0.056	thitn di.
+0.305	0.628	0.026	Khd
+0.454	0.628	0.071	ngno boe，
+0.506	0.612	0.026	Ioc
+0.442	0.593	0.108	cung dien trach
+0.314	0.578	0.017	KI
+0.398	0.577	0.033	inh）
+0.428	0.577	0.089	ocung phic
+0.398	0.560	0.152	inhj ocung phymdu.，
+0.398	0.545	0.048	CUA！
+0.442	0.543	0.186	HOA KIINAM SINHI-..
+0.327	0.525	0.119	nan sinnocuns
+0.450	0.527	0.045	menh
+0.297	0.505	0.026	KI
+0.327	0.507	0.190	（ndm sinb） o cung huynh de
+0.446	0.492	0.063	ghuthe，
+0.364	0.440	0.033	sinhj
+0.413	0.440	0.089	cung tie ach，
+0.364	0.420	0.149	sinh］ocung thien di.
+0.401	0.407	0.048	6cung
+0.450	0.407	0.052	no boe
+0.413	0.387	0.115	cung qun i0c...
+0.400	0.370	0.062	1ocung
+0.456	0.372	0.081	akn urach，
+0.405	0.353	0.123	o cung phae dic，
+0.401	0.337	0.124	Jocung phymiu
+0.216	0.320	0.100	CHUONG S：
+0.216	0.302	0.134	CUNG PHI HOA.
+0.216	0.287	0.394	5.1. KHAI NIEM CUNG PHI HOA_TTI•IE
+0.219	0.268	0.476	S.2. HIEN TUONG "NGA CUNG" VA "THA CUNG" PHI HOA，
+0.230	0.252	0.249	5.2.1. Ti hoa phi xuat tir "nga cung"
+0.227	0.233	0.249	S.2.2. Ti hoe phi xust tie "ta cung"
+0.227	0.217	0.323	S.2.3, Vidy minh hoa hitn auong.phi hda........
+0.745	0.217	0.041	好双出比W然然双然的3
+0.216	0.200	0.368	S.3. CAC HIEN TUONG PHI HOA DAC BIET...
+0.227	0.182	0.197	S.3.1. Cachi Gikc Sat i gi？..
+0.227	0.167	0.483	5.3.2. Y nghis cia hifn tuong cung huynh de va cung tai bach phi hba.
+0.227	0.147	0.446	S.3.3. Y nghia cia hikn tuong cac cung menh, tai, quan phi hoa-
+0.227	0.133	0.435	S.3.4. Y nghia cia hifn tuong phi Hon Ki nhdp cung phu miu..

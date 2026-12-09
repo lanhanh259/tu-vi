@@ -1,0 +1,36 @@
+0.308	0.919	0.387	Tuat Stinu Mii la nhin duoc the xanh holc di cu. Xem nim nio di ar
+0.308	0.901	0.387	thi xem H6a Ki cia dai vin xung cung nio, iic hunu nitn den cung
+0.310	0.875	0.382	han niay lh nim ra nurbe ngoli Tbm Lai cung thien di cia dai vin
+0.313	0.855	0.374	ung cung hgn Iuru nitn Bh nim ra nudc ngoii. Con phuong phay
+0.315	0.837	0.369	am cua Tam Hop phai thi vin dung tinh oumkao, lic lunu nien mhal
+0.308	0.811	0.382	bon cung Din Thin T, Hoi mi co sao ding （nhu Thiin Co, Thai Am，
+0.310	0.790	0.382	Ihien Dong, Thien Luong, That Sdt, Pha quin, Tham Lang, Thai
+0.308	0.769	0.269	Duong） gip Thitn Mi thi chi vE ra nube ngoli.
+0.349	0.704	0.341	Trong menh ban Ti Vi Diu S6, lac cung thien di co bith hoa，
+0.308	0.685	0.385	Lhm thE nko dE nhin ra d6 lh di doi hay lh di xa? Dly lh mot clu hoi|
+0.308	0.662	0.385	iom. Xet o goe d6 cung t chinh mfnh, di, ti, dien"， ching ta deu
+0.308	0.640	0.385	biet, cung menh va cung thien di la hai cung doi nhau, cung tie nir va
+0.308	0.618	0.385	cung dien trach lh hai cung doi nhau, deu lh cung ding dE lufn dodn
+0.308	0.596	0.385	vE tinh hinh "dich dong , ra bin ngolil, di xa. Nhung tuytn "tir dien"
+0.308	0.576	0.385	ngoai tri tuong trung cho "dich ding'， thong thuing con lien quan
+0.308	0.554	0.385	dein vin dio hoa hubng loc. Lim the nbo dE phin bitt o khic nhau
+0.308	0.532	0.385	giia tuythn "mfnh di^ va tuyth "nir din'， lhm sao biet y tuong cia
+0.308	0.510	0.385	no lh ra ben ngoii, hay lien quan din tinh cm dio hoa? Ngoli ra, xet
+0.308	0.488	0.385	t mbi quan he gida cic cung, Lim the nbo de gili doln phin bift do
+0.308	0.466	0.385	Ia chi vE su cf tai ngn giao thong, hay la hifn tugng di doi, thay dai
+0.308	0.446	0.038	cho 6？
+0.349	0.421	0.341	Truoc tien, trong diem cua s khic nhau gitta tuyen "menh）
+0.308	0.402	0.385	di va tuytin "ti dien' chi ytu lh o khoing cich, vai thoi gian kfo
+0.308	0.380	0.023	dsi
+0.346	0.357	0.346	Xet o goc d5 tuytin "mfnh di, vi cung thien di chi ve cich
+0.308	0.335	0.385	nhin vE wiin cinh tuong Lai, mang tinh mdng huing, inh huing cia
+0.308	0.315	0.385	no nhim din cung ienh, do do Nic nif hba nhip cung thien di, la na
+0.308	0.293	0.382	Iuc tra gis cho li tuing hay tra gis cho nhimg khit vong vE tuong lai，
+0.308	0.273	0.385	Cho nen dl vi lf turbng holc vi tuong Lai mi di xa hodc ra nude ngoal，
+0.308	0.249	0.385	bon ba trong mgt thoi gian dhi. Do d6, phin nhifu deu c6 y nghia:xa
+0.308	0.227	0.156	rof que huong dE muru sinh
+0.346	0.205	0.346	Xet o goe di tuytin "sir dien"， cung dien trach la dai bieu cho
+0.310	0.184	0.382	hoin cainh binh thuong dang o, do d6 co the chi ve gia dinh, noi d，
+0.308	0.163	0.382	noi cing tic. Cho nen Hic ti hos G cung tir ni, thuimg thuing la chil
+0.308	0.109	0.015	82
+0.495	0.116	0.197	TRENG CHiU TU NI DRU SO -TU HOA PHAI

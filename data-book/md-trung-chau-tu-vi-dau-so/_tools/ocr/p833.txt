@@ -1,0 +1,33 @@
+0.139	0.932	0.730	có thể làm những ngành nghé về thủ công nghệ để mưu sinh; ở thơi
+0.139	0.912	0.703	hiện đại cùng có thể làm những nghề nghiệp về khoa học kĩ thuật.
+0.213	0.889	0.656	Nam mệnh và nữ mệnh, hôn nhàn đều bất lợi, nên kết hôn
+0.138	0.870	0.062	muôn
+0.211	0.823	0.658	Thai Ảm Hóa Kị ở cung Tị, cũng nên chủ động rơi khỏi quẻ
+0.133	0.801	0.736	hương để phat triên. Cung thiên di là Thiên Co Hóa Lộc hội Thiên
+0.133	0.778	0.734	Mã là cách cục "Lộc Mã giao trì", xuất ngoại ăt sẽ phát đạt, sáng sủa.
+0.205	0.755	0.666	Bât kế nam mệnh hay nữ mệnh, an mệnh ở cung này đều bất
+0.129	0.733	0.742	lợi đôi với người thân phải nữ. Cho nên nam mệnh hôn nhân không
+0.129	0.710	0.634	tôt đẹp. thương thường phải tái hôn mới sông đến bạc đầu.
+0.201	0.665	0.670	"Thải Âm, Thiên Đồng" đồng độ ở cung Ngọ, Thái Ảm Hoa
+0.127	0.641	0.744	Kị, cần phải xem sát tình hình của tinh hệ hội hợp mà định. Nêu có
+0.127	0.618	0.742	Hòa Tinh, Linh Tinh đồng độ, sẽ chủ về rời xa quê hương, hoặc chủ
+0.125	0.597	0.283	vế "song trùng phụ mẫu".
+0.199	0.572	0.674	Thái Âm Hóa Kị ở bàn cung, thường thường bị ảnh hướng vẽ
+0.123	0.548	0.748	sư nghiệp, chủ về có biên độ lên xuống thất thường rất lớn, vi vậy
+0.121	0.524	0.749	nên làm những công việc có tính thiết thực; cũng chủ về có khuynh
+0.121	0.503	0.544	hướng đồng tinh luyến ái như Thái Âm ở cung Tí.
+0.197	0.455	0.676	"Thái Âm đỗng cung với Thái Dương" ở cung Mùi, mà Thái
+0.121	0.431	0.752	Am Hoa Kị, còn Thái Dương cũng bắt đầu ngã về chiều, cho nên bất
+0.119	0.408	0.752	lợi đối với cha mẹ, bất lợi nhất là người thân phái nữ. Nếu sát tinh
+0.119	0.384	0.499	quả nặng, cũng chú về mẹ sống cảnh góa bụa.
+0.195	0.361	0.678	Người có tinh hệ này thủ mệnh, bất kể nam mệnh hay nữ
+0.119	0.338	0.754	mệnh, thường thường đều có tính bên ngoài cương mà bên trong
+0.119	0.314	0.737	nhu, cho nên phẩn nhiều đều gặp trắc trở về sự nghiệp và tinh cảm.
+0.191	0.268	0.686	"Thái Âm, Thiên Cơ" đồng độ ở cung Thân, Thái Âm Hóa Ki,
+0.117	0.243	0.758	cũng có tình hình "cọp mà ăn thức ăn của mèo". Xin tham khảo thêm
+0.117	0.219	0.304	o đoạn "Thiên Cơ Hóa Lộc"
+0.191	0.172	0.684	Thái Âm Hóa Kị ở cung Dậu, nữ mệnh rất bất lợi về tinh cảm,
+0.117	0.149	0.758	thương thường chủ vẽ làm nhi phòng hay kế thất, nếu không, khô có
+0.117	0.124	0.341	thể sống với nhau đến bạc đầu.
+0.113	0.073	0.043	840
+0.470	0.081	0.401	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

@@ -1,0 +1,33 @@
+0.110	0.960	0.297	1.2.TAM BAI TINH HE
+0.191	0.922	0.700	Tu Vi Dsu s6 co ba Ninh he Iom. gim tinh he Bbe Dsiu. rinh he
+0.111	0.892	0.384	Nam Diu va tinh he Trung Thien.
+0.191	0.872	0.698	Chi tinh cua tinh he Blc Dau la Ti Viu cac chinh dipu la
+0.109	0.845	0.783	Tham Lang, Cu Min, Loe Ton, Van Khic, Liim Trinh, Vi Khic, Pha
+0.106	0.821	0.668	quan; chc tro dieu la Ta Phu, Hiru Bit, Kinh Duong, Da La.
+0.191	0.798	0.701	Chi tinh nia tinh he Nam Diu la Thitn Phd; cac chinh dipu la
+0.109	0.772	0.783	Thien Co. Thitn Tudng, Thien Luong. Thien Ding, That Sat, Vin
+0.109	0.748	0.762	Xuong cac to ditu la Thien Khoi, Thien Viet, Hoa Tinh, Linh Tinh.
+0.191	0.725	0.700	Chi tinh cua tinh he Trung Thien la Thai Am, Thai Duomg：
+0.107	0.699	0.783	car chinh ditu la ttr hoa dieu: Hoa Loc, Hba QuyEn, Hoa Khoa, Hda
+0.109	0.674	0.485	Ki. kiem quan cic ta dieu va tap dieu khac.
+0.191	0.650	0.700	Trong phai Trung Chau, ba tinh he sao nily tong cong la 145
+0.109	0.625	0.780	sa6.， thurbng ding la 115 sao, va 30 sao thuGc cac sao quan trong
+0.109	0.602	0.782	Irong "Ting Thin gi"b供*，nhumg lic luin doan Dau s6,chi khi
+0.109	0.577	0.784	nao cin thiet mdi tim vi tri cia nb. Nhur khi g4p nguy co matniEn，
+0.109	0.553	0.782	mdi tim vi tri cia sao Phi Tai tw, de xem co xay ra tinh hinh bi
+0.109	0.528	0.782	curop cia hay kh6ng: hoic khi gAp nguy co bi tai nan chay mdu, mdi
+0.109	0.505	0.782	fim sao Huyit Nhin 血刃 va Sat Nhan 系刃 de xac dinh tinh chat cua
+0.109	0.478	0.152	5ur kien,v.v.
+0.109	0.411	0.515	13. CHUC PANG CUA CACNHOM SAO
+0.189	0.364	0.703	Theo huru truyEn cia phai Trung Chau Vurong Dinh Chi, cic
+0.107	0.341	0.526	sa0 cia Tir Vi Dlu S6 dupc phan loai nhu sau：
+0.185	0.315	0.706	- Chinh dieu: Tir Vi, Thien Co, Thai Duomg, Va Khic, Thien
+0.107	0.293	0.784	Ding Liem Trinh, Thien Phi, Thai Am, Tham Lang. Cy Mon, Thiin
+0.109	0.269	0.474	Tuang. Thifn Lurong, Thit Sht, Pha Quln.
+0.187	0.244	0.604	-Phu diu: Ta Phu. Hinu Bit Thien Khbi Thien Viet.
+0.189	0.220	0.606	-Ta ditu: VIn Xuong, Van Khic: Loe Ton, Thien Ma.
+0.189	0.195	0.593	• Sat tinh: Kinh Duong, Di La: Hoa Tinh, Linh Tinh，
+0.189	0.171	0.703	• Hda ditu: Hoa khi dya theo thip can, hoa thanh 4 loai: H6a
+0.113	0.149	0.781	Lox, Hda QuyEn, Hda Khoa, Hoa Ki: m&i can co 4 sao, tong cing. 40
+0.111	0.125	0.049	10，
+0.476	0.083	0.416	TRUNG CHAU TO VI DAL SO- TAM HOT FHA！

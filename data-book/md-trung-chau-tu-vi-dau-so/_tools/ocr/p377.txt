@@ -1,0 +1,37 @@
+0.136	0.935	0.717	sao phúc, nhưng không chủ về danh lợi, bất kẽ cảnh ngộ như thể nào
+0.135	0.913	0.557	cũng chi là được hưởng thụ sinh hoạt tình cảm thú vị.
+0.211	0.892	0.641	Do đó người có Thiên Đồng thủ cung phúc đức, nếu nhập
+0.136	0.870	0.715	miếu, trong lòng thường vui vé, tinh tình chất phác. Dủ đang làm
+0.136	0.847	0.719	việc, cũng có niêm vui trong công việc, họ có thể tim thây sự thú vị
+0.136	0.824	0.191	trong lúc làm việc.
+0.209	0.804	0.643	Thiên Đồng thủ cung phúc đức, thường chủ về ưa thích âm
+0.133	0.781	0.719	nhạc. Gặp sao văn, thì ưa thích văn nghệ; gặp các sao đào hoa, thì ưa
+0.133	0.759	0.637	thích trang điểm, chải chuốt, mà lối sống có phẩm vị đặc biệt.
+0.207	0.738	0.647	Thiên Đồng có các sao sát, kị, hình, hao hội hợp, vẫn chủ về
+0.133	0.714	0.719	tinh thần vui vẻ, nhưng sinh hoạt vật chất không dư giả. Cho nên có
+0.133	0.691	0.285	thể là người an bần lạc đạo.
+0.205	0.669	0.647	"Thiên Đồng, Thái Âm" đồng độ, thông thường chủ vê
+0.133	0.648	0.721	hưởng thụ; nhưng nếu Thái Âm Hóa Kị, thì chủ về có bề ngoài
+0.133	0.624	0.583	hưởng thụ mà nội tâm thực ra nhiều buồn phiền, bất an.
+0.205	0.602	0.647	"Thiên Đồng, Cự Môn" đồng độ, cần phải không có sát tinh
+0.133	0.579	0.721	hội chiếu, mới có thê an hưởng. Nếu gặp sát tinh, thì nhiều ảo tưởng,
+0.133	0.557	0.719	không thực tế; sự hưởng thụ tinh thần của mệnh tạo biến thành chìm
+0.133	0.534	0.719	đắm trong giấc mộng giữa ban ngày; có Thiên Hư đồng độ thì càng
+0.133	0.511	0.064	đúng.
+0.205	0.491	0.647	"Thiên Đồng, Thiên Lương" đồng độ, không nên có thêm
+0.133	0.467	0.719	Thiên Mã hội hợp, chủ về phiêu lưu vô định. Nếu lại gặp Địa Không,
+0.133	0.445	0.721	Địa Kiếp, thì rơi vào tinh huống lưu lạc chia li, có điều, mệnh tạo lại
+0.133	0.422	0.719	lấy sự lăng đăng làm niềm vui. Nếu không có Địa Không, Địa Kiếp
+0.136	0.400	0.717	và Thiên Mã, thì chủ về sinh hoạt vật chất an định, sinh hoạt tinh
+0.133	0.377	0.719	thân phong phú; nếu hoàn toàn không gặp sát tinh, thì ưa thích cuộc
+0.133	0.356	0.431	sống của bậc danh sĩ "lạc thiên tri mệnh".
+0.205	0.313	0.158	(6) Liêm Trinh
+0.209	0.288	0.645	Liêm Trinh thủ cung phúc đức, thông thường chủ về bận rộn,
+0.136	0.266	0.717	vất và, hoặc tuy giàu có nhưng vẫn nhiều lo lắng, thích bôn ba bận
+0.135	0.243	0.715	rộn; hoặc chủ về không chú ý cách bài trí nơi mình sinh sống, có cảm
+0.136	0.222	0.497	giác hỗn loạn. Liêm Trinh Hóa Kị thì càng đúng.
+0.211	0.198	0.641	Liêm Trinh được hội sao cát, vẫn chủ về bận rộn, vất vả,
+0.138	0.177	0.255	nhưng nhiều hưởng thụ.
+0.211	0.154	0.641	Liêm Trinh thủ cung phúc đức, chủ về thích cuộc sống căng
+0.138	0.110	0.039	380
+0.470	0.110	0.382	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

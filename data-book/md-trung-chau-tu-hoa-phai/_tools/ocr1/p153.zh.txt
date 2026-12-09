@@ -1,0 +1,35 @@
+0.216	0.918	0.572	nen tinh huong dao hoa cia menh tao khong co tinh lau dai, ma
+0.216	0.895	0.572	thuing chi la tinh mot dem, kha nang Lon nhat la do menh tao d xa
+0.216	0.872	0.264	nha nen xay ra chuyen dao hoa.
+0.271	0.850	0.513	（14） Hoa Quyen o cung tu nu, vi khong co tinh on dinh, nen
+0.216	0.830	0.572	lic nghi din chuyin sinh de va mang thai, cin phai xem cung tir ni
+0.216	0.808	0.569	c hung tinh hay khong. NEu co Hoa Tinh, Linh Tinh, Kinh Duomg，
+0.216	0.785	0.572	Di La, thi can phai cain than, de xay ra truimg hop khd sinh, hosc co
+0.216	0.763	0.201	kha ning phai sinh m6.
+0.275	0.717	0.513	Duong nhien y tugng co bin khong chi co vay. cac ban con co
+0.216	0.695	0.572	the xem xet themn cic moi quan he khac. Vi du nhu ldc cung tie ni la
+0.216	0.675	0.572	cung vi tai bach cia cung phu miu, chc ban co the luan ve hinh vi
+0.216	0.652	0.572	bifu hifn cia cha me, tham chi li cach thic tien vio tay; lic cung tir
+0.216	0.628	0.572	nie lh cung vi huynh de cia cung phu the, ngooi trir ding dE xem ve
+0.216	0.608	0.572	anh chi em cia ngubi phbi ngiu, con co the coi la ciu nbi gita nguoi
+0.219	0.585	0.565	phoi ngiu （cung phu the） vdi menh tgo （cung vi phu the cta cung
+0.219	0.563	0.565	phu the）， do dd neu luin vi moi quan he gita menh tgo va nguol
+0.219	0.542	0.565	plioi ngiu thi cung tir nor co Hoa Quyin cang co the xem la gita hal
+0.216	0.520	0.572	ngubi c6 su tranh chip. Vi vay. t "mot hifn tugng don nhat" cia
+0.219	0.497	0.569	mot cung don nhit, cin phai phdi hop vol "mot hien tuong don
+0.216	0.475	0.572	nhit" khdc, mo rong pham vi d& lufn gidi tong hop, thuing thuong
+0.216	0.453	0.368	c the ning cao mic d0 tinh vi cia luin giai.
+0.275	0.412	0.387	4.3.5. H6a Quyin （nim sinh］ icung tii bach
+0.275	0.365	0.513	Cha doe dho caa Tir Hoa phai Ia ding cung chire va tir de
+0.216	0.345	0.572	diln gihi tinh hinh tam khoi dong nifm cia mot ch nhan xiy ra nhur
+0.216	0.322	0.572	the nao, roi den hanh dong titp thoo sau khi niem khdi, va ket qua
+0.216	0.302	0.572	cudi cing nhur the nao. Cho nen khi ding Dau S6 dEisuy dien mot sur
+0.216	0.278	0.569	kitn nao do, deu phai quan sat xem tai sao no xdy ra, va kit qua la loi
+0.216	0.257	0.569	hay hai. Ngubi hoc Tir Vi Dlu S6 co the dua vio menh ban cia minh
+0.216	0.235	0.572	dE biet dupc cha tham sau nhat trong noi tim cia ban than, hanh wi
+0.216	0.212	0.569	tao thic cia minh co hop li khong, c6 hop vdi le thuong tinh khong，
+0.216	0.188	0.572	dE tu sta bin than. O day can nhin manh mot ditu, menh bian la cia
+0.216	0.167	0.572	menh tao, mu6n lam thay doi menh van thi phai bat dau sira d6i tir
+0.216	0.143	0.569	chinh ban than minh. Do d6 c6 the thay Tir Vi Dau S6 khong don
+0.216	0.095	0.030	15¢
+0.494	0.100	0.294	TRUNG CHAU TU YI DAUSO-TUHOA PHAL

@@ -1,0 +1,57 @@
+0.211	0.938	0.121	- Chú giải:
+0.209	0.916	0.665	"Kiếp, Không" là chỉ Địa Kiếp và Địa Không, "sát tinh" tức tứ
+0.127	0.895	0.099	sát tinh.
+0.135	0.853	0.105	ĐIÊN TRẠCH
+0.292	0.852	0.125	TI SỰ NGHIỆP
+0.454	0.852	0.140	NGO GIAO HOU
+0.643	0.853	0.129	MÚI THIÊN DI
+0.819	0.854	0.045	THÂN
+0.136	0.841	0.097	Cụ Môn hinh
+0.322	0.839	0.154	Liêm Trink binh (Lộc)
+0.509	0.839	0.131	Thiên Lương vưtmg
+0.692	0.842	0.101	Thất Sảt miếu
+0.324	0.826	0.133	Thiên Tưởng vượng
+0.131	0.784	0.090	PHÚC ĐUC
+0.271	0.781	0.041	THIN
+0.308	0.780	0.086	Vi du 2:
+0.692	0.783	0.078	TẠT ÁCH
+0.828	0.783	0.041	DAU
+0.133	0.771	0.117	Tham Lang miên
+0.694	0.772	0.113	Thiên Đồng hình
+0.322	0.763	0.197	Nữ mệnh sinh nâm Giáp
+0.131	0.713	0.078	PHỤ MÀU
+0.267	0.711	0.043	MÀO
+0.376	0.716	0.253	Chủ về suốt đời hưởng phước
+0.690	0.713	0.084	TÀI HẠCH
+0.819	0.713	0.047	THAT
+0.131	0.700	0.092	Thái Ảm hâm
+0.690	0.699	0.146	Vo Khúc miều (Khna)
+0.129	0.642	0.055	MẸNH
+0.271	0.642	0.136	DAN HUYNH ĐỆ
+0.456	0.642	0.123	SUI PHI THẾ
+0.651	0.640	0.099	TÍ TỪ NÚ
+0.830	0.642	0.039	HỢI
+0.129	0.629	0.078	Tớ Vi miến
+0.320	0.629	0.095	Thiên Cơ hôm
+0.503	0.629	0.107	Phi Quần miều
+0.690	0.629	0.115	Thai Dương hàm
+0.129	0.616	0.109	Thiếa Phai miếu
+0.127	0.603	0.060	Lợc Tôn
+0.454	0.564	0.084	H. 150
+0.201	0.517	0.165	- Nguyên văn:
+0.209	0.493	0.261	KKR. 11M4623
+0.207	0.472	0.411	Từ Vi thiên phú, toàn y Phụ Bật chi công.
+0.199	0.448	0.150	- Dịch nghĩa:
+0.201	0.424	0.674	Từ Vi, Thiên Phủ toàn dựa vào công lao của Tá Phụ, Hữu Bật.
+0.201	0.401	0.121	- Chú giải:
+0.203	0.377	0.671	Đây là nói Từ Vi hoặc Thiên Phú, chứ không phải Tử Vi và
+0.123	0.354	0.244	Thiên Phú đồng cung.
+0.199	0.307	0.167	- Nguyên văn:
+0.203	0.286	0.339	*AR*****^****.
+0.201	0.261	0.657	Từ Phú đồng cung vô sát tấu, Giáp nhân hưởng phúc chung thân.
+0.197	0.238	0.152	- Dịch nghĩa:
+0.199	0.214	0.674	Từ Vi và Thiên Phủ đồng cung không gặp sắt tinh, người sinh
+0.119	0.193	0.598	năm Giáp được hướng phước suốt đời. (Xem hình 151)
+0.197	0.169	0.123	- Chú giải:
+0.201	0.146	0.674	Ở đảy cũng lấy trường hợp được Lộc Tổn cùng bay đến là tốt.
+0.476	0.084	0.396	TRUNG CHÂU TỪ VI ĐÂU BÒ - TAM HỢP PHÁI

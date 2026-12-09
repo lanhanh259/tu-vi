@@ -1,0 +1,30 @@
+0.349	0.919	0.154	Cự Môn độc tọa thủ mệnh:
+0.346	0.896	0.346	- Ưu điểm: Cán thận, bình tâm tịnh khí, thu vào trong, tế nhị.
+0.308	0.875	0.205	đủ sức chịu đụng trong nghịch cảnh.
+0.346	0.854	0.349	- Khuyết điểm: Cá tính hay thay đối bất định, đa nghi, ngôn
+0.308	0.832	0.146	từ sắc bén, quá chủ quan.
+0.349	0.786	0.182	Thiên Tưởng độc tọa thủ mệnh:
+0.346	0.766	0.346	- Ưu điểm: Thông minh, mắn tiệp, nhiệt thành, thân thiện.
+0.308	0.744	0.223	hòa nhã, nhỏ chuyện cũ, trọng tinh cảm.
+0.346	0.722	0.349	- Khuyết điễm: Thích khiêu khích, chủ quan, ưa can thiệp vào
+0.308	0.700	0.136	chuyện của người khác.
+0.349	0.660	0.182	Thiên Lương độc tọa thủ mệnh:
+0.349	0.636	0.346	- Ưu điểm: Vũng vàng, khiêm tôn, hòa nhà, giỏi phân tích và
+0.308	0.616	0.177	lập kế hoạch, suy nghĩ chu đão.
+0.349	0.596	0.346	- Khuyết điểm: Cao ngao tự phụ, cố chấip chủ quan, ưa tranh
+0.308	0.572	0.131	quyên, thích biện luận.
+0.349	0.529	0.156	Thất Sát độc tọa thủ mệnh:
+0.349	0.508	0.346	- Ưu điểm: Thông minh, mắn tiệp, nặng lí trí, tính toán cần
+0.308	0.485	0.141	thận, trí đùng song toàn.
+0.346	0.465	0.349	- Khuyết điểm: Hấp tấp, nóng nảy, phản nghịch, hay thay đối
+0.308	0.441	0.069	bất thường.
+0.351	0.399	0.164	Phá Quản độc tọa thủ mệnh:
+0.349	0.377	0.346	- Ưu điểm: Quan niệm tiến bộ, có năng lực khai sáng, khẳng.|
+0.308	0.355	0.310	khái, có tác phong rất quả quyết, can đảm và hiểu biết.
+0.349	0.333	0.346	- Khuyết điểm: Đa nghĩ, hay thay đối, thường bị cảm xúc điêu
+0.308	0.313	0.151	khiến, không có khẩu đức.
+0.349	0.269	0.162	Từ Vì, Phá Quân thủ mệnh:
+0.349	0.246	0.346	- Ưu điểm: Giàu sảng kiến, dũng cảm tạo ra cục điện mới, có
+0.308	0.222	0.154	lực khai sáng và xung kích.
+0.349	0.202	0.346	- Khuyết điểm: Cố chấp, phách lỗi, thích ra oai, tự phụ, ua thế
+0.308	0.182	0.172	hiện mình, dễ trở mặt vô tình.

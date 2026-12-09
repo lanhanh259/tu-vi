@@ -1,0 +1,34 @@
+0.216	0.920	0.576	duyên với người chung quanh. Nếu chuyến phí Hóa Kị nhập cung
+0.212	0.898	0.580	phúc đức, là muốn kết hôn nhưng không được thuận lợi hoặc hôn
+0.212	0.877	0.167	nhân không thành.
+0.275	0.828	0.361	Cung mệnh phi Hóa Lộc nhập cung tử nữ:
+0.271	0.808	0.517	Nặng quan niệm gia đình, phần nhiều sau khi sinh con sẽ dễ
+0.212	0.785	0.580	kiếm tiên hơn; quan hệ với con cái rất tốt, rất thương yêu con cái, có
+0.212	0.763	0.576	thể được quý tử. Có thế mở tiệm hoặc kinh doanh bất động sản,
+0.212	0.742	0.576	cũng có thể hợp tác làm ăn (nhưng vẫn căn phải xem phối hợp với
+0.212	0.718	0.546	cung nô bộc, cung quan lộc ) dể có đào hoa, năng lực tính dục tốt.
+0.271	0.675	0.394	Cung mệnh phi Hóa Lộc nhập cung tài bạch: |
+0.271	0.652	0.517	Thương tiên, xem trọng tiên bạc, thích hưởng thụ, tiên bạc
+0.212	0.630	0.576	vừa ý, dễ kiếm tiên; có thành tựu trong việc sáng lập sự nghiệp, có
+0.212	0.610	0.580	thế kiếm tiên trong ngành giải trí; dễ kiếm tiên, đựa vào nỗ lực của
+0.212	0.585	0.576	bản thân để kiếm tiên, cũng dễ có vận tiên bất ngờ; xem trọng sự
+0.216	0.562	0.569	nghiệp, tay trăng làm nên, kinh doanh quy mô nhỏ; giỏi giao tế.
+0.216	0.542	0.569	chăm sóc, lo lắng cho người phối ngẫu, đa tỉnh, xem trọng hôn nhân
+0.212	0.518	0.115	và tình cảm.
+0.271	0.473	0.375	Cung mệnh phi Hóa Lộc nhập cung tật ách:
+0.268	0.452	0.520	Lạc quan, đễ có tính lười biếng, đễ phát phì; lúc còn nhỏ có
+0.219	0.428	0.561	hế chất yếu, trân quý sức khóe, tiêu xài nhiều tiền cho bản thân
+0.219	0.408	0.561	hích dùng thuốc bỗ, thực phẩm bố dưỡng: hiếu động, có đầu ớc
+0.212	0.383	0.576	duyên với người chung quanh tốt, hiếu thảo với cha mẹ, được bộc
+0.212	0.362	0.580	trường bối yêu thích, đê bạt, nâng đõ; có thể phát triển lớn sự
+0.208	0.338	0.584	nghiệp. Nếu chuyến phi Hóa Kị nhập tuyến "phu quan": nữ mệnh
+0.212	0.318	0.580	chủ về có duyên với người khác giói; nam mệnh chủ về dựa dẫm
+0.212	0.295	0.580	phụ nữ, thích chuyện tính giao, đeo dính người phối ngẫu, có thể
+0.212	0.273	0.219	hưởng lạc thú phòng the.
+0.271	0.230	0.390	Cung mệnh phi Hóa Lộc nhập cung thiên di:
+0.271	0.205	0.520	Hơi lưòi biếng, thích đi đó đi đây, vui chơi, có duyên với
+0.212	0.183	0.576	người chung quanh, được nhiều quý nhân trợ giúp, cho tiên để
+0.216	0.162	0.572	người phối ngẫu tiêu xài; ở bên ngoài, có mỗi quan hệ giao tế rộng.
+0.208	0.142	0.584	có nhiều cơ hội kiếm tiên, được đắc ý nhưng tiêu tốn cũng nhiều; căn
+0.212	0.092	0.033	328
+0.494	0.097	0.294	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHẢI

@@ -1,0 +1,39 @@
+0.450	0.937	0.047	NGO
+0.639	0.937	0.037	MUI
+0.811	0.936	0.049	THAN
+0.138	0.919	0.051	Nim Qu
+0.487	0.924	0.074	Nam Canh
+0.671	0.923	0.060	Nam Ki
+0.138	0.909	0.060	Nam Nhtn
+0.487	0.911	0.070	Nam Mju
+0.675	0.912	0.054	Nam Al
+0.487	0.899	0.072	Nam Gitp
+0.267	0.887	0.045	THIN
+0.821	0.886	0.039	DAU
+0.671	0.866	0.076	弱囂
+0.267	0.836	0.043	MAd
+0.427	0.838	0.123	An Thien Vift
+0.813	0.834	0.045	TUAT
+0.269	0.783	0.039	DAN
+0.450	0.784	0.047	SUUT
+0.651	0.785	0.027	寸
+0.823	0.783	0.039	Hoi
+0.129	0.770	0.062	Nam Tan
+0.456	0.724	0.062	H.31
+0.197	0.680	0.663	Vi du nhu ngudi sinh nam Giap, Thien Khoi & vi tri trau, tic
+0.125	0.657	0.735	cung Siru, Thien Viet d vi tti de nac cung Mui, con Jai ctr nhur vay ma
+0.127	0.633	0.257	suy ra. （Xem hinh 30, 31）
+0.201	0.592	0.427	1.8.14. An Loc Ton, Kinh Durong, Da La
+0.201	0.568	0.657	Khau quyet dinh Loc Ton, Kinh Duong, Da La theo can cua
+0.127	0.546	0.105	nam sinh.
+0.203	0.523	0.140	Nguyen van：
+0.205	0.500	0.255	甲禄到寅宫；乙禄居卵府.
+0.205	0.478	0.255	丙戊禄在巳；丁己禄在午.
+0.205	0.456	0.255	庚禄定居中；辛禄西上补.
+0.209	0.432	0.257	壬禄亥中藏；葵禄居子户.
+0.207	0.410	0.259	禄前擎羊当；禄后陀罗府.
+0.203	0.386	0.433	Gitp Lfc dho Dan cung: At Lpc cur Mio phi.
+0.205	0.362	0.413	Binh Mdw Loc tei Ti Dinh Ki Lfc tgi Nge.
+0.205	0.340	0.474	Canh Lfc dinh cu Than; Tan Lfc Diu thuong bo.
+0.131	0.300	0.025	72
+0.466	0.299	0.392	TRUNG CHAU TU VI BAU SO - TAM HOP PHAI

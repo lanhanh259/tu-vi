@@ -1,0 +1,36 @@
+0.305	0.918	0.390	nhung no Iuc ca nhan iucn la dieu kien tien quyet, no se lam cho xu
+0.305	0.896	0.390	the nay manh them! Vi "tai tinih （sao tiin tii） o cung dien trach la
+0.308	0.874	0.223	aai bifu cho sur giau co va bit ding sin.
+0.349	0.852	0.346	Trong s6 cic sao niy, ngogi tnir Lc Tin bi Kinh Duong vi Da
+0.305	0.830	0.392	La giap cung kiim che, neu cung ditn trach co Thien Phi, Va Khic
+0.308	0.806	0.387	nhung lai bi Hoa Tinh va Linh Tinh giip cung hofc bi Dia Kitp val
+0.305	0.786	0.390	Dia Khong kifm che, d6 la chi ve mfnh ta0 phii n luc kieim tlen，
+0.305	0.766	0.372	moi dot pha duoc. Chc hung tinh niy Ih dai bifu cho sio kh6 khinl
+0.346	0.742	0.349	Vi du. Dia Kitip, Dia Khing giip cung difn trach, trong cung
+0.308	0.722	0.387	lai co -dai tai tinh, tuy tinh hudng siap cung kitm che' nby se lam
+0.308	0.699	0.387	xy ra rat nhifu hifn tuong nhung phiuong phip ing pho vit nhat
+0.308	0.678	0.387	lia, trude tien mua nhia nho, doi khi tich lay ai ten thi doi nhia Jom
+0.308	0.655	0.387	hom mot chit cing nhio vbo phuong thirc liy nhh ddi nhd mh cot
+0.308	0.635	0.387	duoc lf tuong. Difm kh6 khin cia ngubi co chch cuc niy lao cho dut
+0.308	0.613	0.387	ra li tuong qud cao nin kh6 dat toi. Vi vay chi khi nbo holn canh cu
+0.308	0.593	0.385	tri hien tai khong duoc vira y, moi kich thich ho tich cuc gom gop
+0.308	0.569	0.321	tien dinh dum dE sau nay dups sling trong ngbi nhi dep.
+0.349	0.547	0.346	Tinh hinh Dia Kitp va Dia Khing giap cung difn trach Ih khu
+0.308	0.525	0.387	nhd sang trong hoi xa, tikc lh nha kifu biet thu: con tinh hinh Hoa
+0.308	0.503	0.387	Tinb va Linh Tinh giap cung cung difn trach co sao thi lh chi vel
+0.308	0.483	0.387	tnude khi mua nhi se gip di thir phien phic, rbe rsi; hom nia, hoin
+0.308	0.460	0.387	cinh chung quanh nhi khd phdrc tap, hole co the gip Iing giing
+0.308	0.439	0.387	xiu... Di cing Ia Thien Phi dfe toa 6 cung din trach, nhumg se vil
+0.308	0.419	0.387	cuc ngi hanh khbc nhau va Thitn Pha o cung vi khic nhau mna mic
+0.308	0.396	0.362	di gitu co se khic nhau （vi ngubi c6 tifn cing co nhifu mic d6），
+0.349	0.374	0.349	Tai phi cia cung difn trach la luin dinh ve gis tri tai sin. Co
+0.308	0.352	0.387	mot s6i ngubi di rat co tifn, nhung khong c6 nghia la ho se co quan
+0.308	0.330	0.387	nitm Laty bit ding sin Kom nho hay it rthifu dE lim bso dim cho su
+0.308	0.308	0.387	an tim cta minh vE tai phi. Vi vay co nguabt khing mua nhi, ma dil
+0.308	0.285	0.387	thue ngbi nha sang trong dE o （tinh hinh nily thay nhieu o chc nube
+0.308	0.266	0.387	phat trien）. Di nhur vay. cung ditn trach vin la cung chi yeu ding
+0.310	0.244	0.385	de huan doan tai phi, phoi hop wi hai cung lien quan dein tien bac la
+0.308	0.222	0.387	cung tai bach va cung huynh de, co the dura ra phin doin ting gis tri
+0.308	0.199	0.046	baipha.
+0.308	0.111	0.021	580
+0.497	0.116	0.197	TRLNG CHAL TE WI DAUSO-TE HOA PHAI

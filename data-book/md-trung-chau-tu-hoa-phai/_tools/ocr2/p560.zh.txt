@@ -1,0 +1,36 @@
+0.308	0.919	0.387	trong mot Iic nio d6; con Linh Tinh thuing lh co dau kh6 noi tam
+0.308	0.899	0.095	ma rat kho quin
+0.346	0.875	0.349	Bon sao Linh Tinh, Vin Xuong, Da La, Vi Khic o hai cung
+0.308	0.855	0.387	Thin, Tuat, Ih y tuong: khuynh bei. NEu sft tinh cia luru nitn lei
+0.308	0.833	0.390	xung khbi "Linh, Xuong, Di, Vi' cia nguyin cuc thi tai hoa cing
+0.346	0.791	0.349	Liem Trinh H6a Ki c6 Kinh Duong d5ng df, Lai thay them
+0.308	0.771	0.385	Linh Tinh, goi la "Hinh T hbi Linh°， la g tuong: chet vi tai nan, hol
+0.308	0.747	0.385	chet do binh dao. Lic cung "Hinh Tu hoi Lin cia nguyin cuc den
+0.308	0.726	0.387	cung hunu nitn co sft tinh xung khot, thi hos clng kich lift, thuing
+0.308	0.704	0.210	thuong dhy ia cung han umg nghitm
+0.346	0.684	0.346	Linh Tinh khong ua c6 Phi Quln d6ng 45, lh y tuong: budn
+0.308	0.662	0.387	bdn kinih doanh that bet: nhumg thich hop Lam nhing nghe nghitp
+0.305	0.640	0.390	hofc cong vife kinh doanh Iin quan diin niha khoa, y khoa, khoa trat
+0.308	0.620	0.172	dh. thio go thuyfn, thho gb xe
+0.349	0.596	0.346	Pham Hoa Tinh va Linh Tinh cing gihp cung, cung bi gidp
+0.308	0.576	0.387	thuring lh mdc xich yeu nhllt trong doi ngvol, nfu gidp cung thi bech，
+0.308	0.554	0.387	lh y huong: di vit va bon ba, ti khi vin kem, giip cung tir nc, la y
+0.305	0.532	0.149	tupng:con chiu gian nan.
+0.346	0.510	0.349	Hoa Tinh va Linh Tinh chia ra o cung phic die vh cung
+0.308	0.488	0.387	menh, la y tuong: cufe doi gip nhifu sing gio; chia ra o cung menh
+0.308	0.465	0.387	va cung phu the, cing chu ve dol song hin nhin nhieu song gio, dos
+0.308	0.443	0.182	ngwoi kho durpc thusn bot toal g-
+0.346	0.421	0.349	Cac sao Thitn Co, Thiin Ding, Cu Min, Thitn Tuong, Thien
+0.308	0.399	0.387	Luong khong ua bi H6s Tinh va Linh Tinh gidp cung, cing khong ua
+0.308	0.379	0.387	ching ding di, d& bi pha cich Nhu "Thitn Co, Cu Mon' thi menh
+0.305	0.355	0.390	o cung Mio, Cu Min Hoa Lic, la cich auc "Co Cur d6ng 1Sm”， lay
+0.308	0.335	0.387	tugng: phi qug: netu co Hba Tinh va Linh Tinh dong a6 thi chi chi
+0.308	0.315	0.056	vEno im.
+0.349	0.291	0.346	Cung phu the thay Hba Tinh, Linh Tinh turong hgt, lh y
+0.308	0.269	0.387	tuomg: thinh hon wi vang, Hcs Tinh gip Linh Tinh & cung menh, la
+0.305	0.247	0.390	y turong: sip thianh cing thi that bei, triil qua no lupc vin khong dups
+0.308	0.226	0.385	nhnu g muon. Nguoi theo vo nghitp mi gip ching, lai la g tuong: lap
+0.308	0.204	0.095	duoc cong trang.
+0.349	0.184	0.344	Ni minh thay Hba Tinh hay Lini Tinh, c6 nhin cho rang
+0.310	0.163	0.382	mhitp dip chong va khsc con'， duyin voi ngubi kfm, tinh cich
+0.495	0.120	0.197	TRLNG CHAL TE NI DAUSO -TU WOAPHLAI

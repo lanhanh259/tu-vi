@@ -1,0 +1,36 @@
+0.160	0.930	0.699	mệnh phần nhiều ưu tủ nữ mệnh phân nhiều đoan trang. Gặp Văn
+0.158	0.910	0.703	Xưng Vên Khức ắt có sở trường đặc biệt hoặc nghề nghiệp chuyên
+0.156	0.888	0.707	môn. Có Phượng Các và Thiên Thi đồng độ, thì ưa thư pháp, hội họa,
+0.156	0.871	0.704	cẩm ki: được các san đàc hoa hội chiều, thì đa tài, học rộng, quyến
+0.154	0.845	0.707	tuyến trăng gió tửu sắc, nhưng không mất sắc thái phong lưu của
+0.154	0.821	0.072	văn sĩ.
+0.236	0.802	0.627	Thái Ảm chủ về phú, Thái Dương chủ về quý. Phàm Thái
+0.154	0.779	0.709	Ảm thủ mệnh, cần phải xem xét kĩ các sao mà Thái Dương hội hợp,
+0.152	0.757	0.709	xem tnh chất của tinh hệ hội hợp, để định địa vị xã hội của mệnh
+0.150	0.735	0.711	tạo. Ngoài ra, cần phải xem xét kí tinh chất của tinh hệ hội hợp sao
+0.150	0.714	0.715	Thái Ám của cung mệnh để định mức độ giàu có. Thông thường.
+0.148	0.692	0.715	Thái Âm thủ mệnh thì thích hợp công tác giảo dục, hoặc văn hóa văn
+0.148	0.668	0.064	nghệ.
+0.224	0.648	0.641	Thái Âm gặp sát tinh, rơi vào cung hãm thì chủ về rời xa quê
+0.146	0.625	0.717	hương, hoặc theo mẹ làm con người khác. Nếu lạc hãm mà có tử sát,
+0.146	0.603	0.719	Hóa Kị, Thiên Hình, Hàm Trì. Thiên Diêu, Địa Không, Địa Kiếp,
+0.146	0.581	0.717	Thiên Nguyệt cùng chiếu, chủ về ham mê từu sắc, dâm tà, lại nhiều
+0.146	0.559	0.717	âm muu, lòng dẹ thiếu ngay thắng. Nếu gặp thêm Hóa Lộc, Hóa
+0.144	0.535	0.674	Quyền, Hóa Khoa tuy có thế phú quý nhưng cũng chi là phù hư.
+0.220	0.514	0.643	Nữ mệnh nhập miếu gặp cát tinh, chủ về thông minh đoan
+0.142	0.490	0.725	trang trọng tình cảm, ân hòa nhưng nhiều nghĩ ngọi lo toan, có thể
+0.140	0.469	0.725	giáp chồng day con. Đây là cách cục tốt, nếu gặp thêm sao văn và
+0.140	0.448	0.725	các sao đào hoa, thì tình cảm dễ nối sóng gió, trắc trở, thậm chí gia
+0.138	0.423	0.729	đình không yên. Nếu ở hãm địa mà gặp tứ sát, Địa Không, Địa Kiếp,
+0.138	0.403	0.396	các sao hành, ka, thì hình phu khấc từ.
+0.216	0.380	0.573	Dưới đây là đặc điểm của Thái Âm độc toa ở các cung.
+0.207	0.335	0.338	- Thái Âm độc toa ở cung Mão
+0.211	0.311	0.653	Tuổi trẻ bết lợi về cha mẹ, lúc bé đã rời xa quê hương, còn có
+0.133	0.289	0.731	thế bị cho làm con thừa tự người khác. Gặp các sao sát, kị, nam nữ
+0.133	0.268	0.287	đều dễ bị trắc trở tình càm.
+0.205	0.223	0.259	- Thái Âm ở cung Thìn
+0.207	0.199	0.657	Nam mệnh hay nữ mệnh đều bất lợi về người thân phái nữ;
+0.129	0.176	0.735	nếu gấp Kinh Dương đúng độ, người thên phái nữ càng bất lợi. Gip
+0.127	0.154	0.735	Các Bao cát tuy có thế trở nên giàu có, nhưng chỉ din có các sao sát, kị.
+0.476	0.111	0.386	TRUNG CHẤU TỪ VI BÂU SỐ - TAM HỢP PHÁI
+0.121	0.098	0.043	222

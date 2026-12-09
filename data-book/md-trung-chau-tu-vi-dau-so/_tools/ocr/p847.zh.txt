@@ -1,0 +1,35 @@
+0.154	0.935	0.719	hoc ma khong ding" Van Xuong Hoa Ki cing co the bieu trung cho
+0.153	0.912	0.214	"bo hoc nira chimg”
+0.234	0.890	0.470	Thich hop lam cong vifc quang ba, soan thao.
+0.232	0.870	0.641	Ngoai ra, Van Xuong Hoa Ki con la ditm turong hon lE khong
+0.156	0.847	0.717	duoc tron ven; sat inh nang phan nhieu khong co hon le: cing chi
+0.154	0.825	0.720	vE bi quay nhieu, gay kho khan ve tinh cam. Vin Xuong Hoa Ki chi
+0.152	0.802	0.717	ve "lom dom"， cho nen bieu trug cho tan nhang, not ruoi, dau mia.
+0.230	0.779	0.643	Tren la nhimg y vi pha biein va khai quat cia Van Xuong Hoa
+0.152	0.758	0.719	Ki can phai xem xet cac sao hoi hop thyc te ma dinh tinh chat cu the.
+0.228	0.713	0.361	39. VU KHUC （can Nham Hoa Ki）
+0.226	0.668	0.647	Vu Khuc la sao tien tai, luic Hoa Ki se bieu trung cho tinh
+0.150	0.646	0.725	trang xoay chuyin titn bac kho khan, hoac vi nguoi khac ma phai
+0.148	0.622	0.727	regurng nira chimg co lic vi hoan canh khach quan thic day ma phai
+0.146	0.601	0.729	mo ring vifc buon ban den nai khong dur toan duroc, khien tien bac
+0.144	0.578	0.731	ton that. DAy la y nghia co ban cia Vi Khic Hba Ki vi vay co lic
+0.144	0.555	0.731	cing chi vE benh tit,day dura, keo dai; hoac tien hanh mot su kien
+0.142	0.533	0.735	nao d6 vupt quh dur lfu do do anh hurbng den tinh hinh chi tieu.Vi
+0.142	0.509	0.733	du nhu Vii Khic Hba Kj d cung ditn trach, dong d6 voi Tham Lang.
+0.139	0.486	0.737	chi vEev sira sang nihd cina vuot ngoai dy toan, dhn den tinh trang
+0.138	0.464	0.242	tEn bac tring ing
+0.215	0.440	0.662	Vi Khtic chi vE quyet doan, sau khi Hba Ki thurong thuong
+0.133	0.417	0.742	nhuyin hba thanh quyet let, nirc cach giai quyet vin dE rac roi qua
+0.129	0.396	0.748	cimg rin, nen de bi trhc tro. Tnh hinh nhu vay rat da xuat hifn trong
+0.127	0.371	0.748	win dE tinh cam, cho nen bat lgi va hon nhan. C6 nhan cho rang day
+0.127	0.348	0.749	Ia tinh he "khong c lac thu phong the"， & thoi hifn dai thuong
+0.125	0.326	0.429	thuing la diem turomg hin nhan d& wi.
+0.207	0.302	0.671	Vi Khiic Hoa Ki cing bat Ioi vE sic khbe, chi ve phau thuat.
+0.123	0.279	0.754	Lic hpi hpp cac Bao khong tt, thi chi vE khai u, phi thing: hoi hop
+0.119	0.255	0.758	tep diftu chi vE cac tenh co tinh hao ton, neu gAp them cac sao sat，
+0.121	0.233	0.460	hirth, c6 hic biEu trung cho benh ung thur.
+0.203	0.209	0.676	Do VG Khdic Hba Ki cd dhc tinh quyat dodn, do d6 con cd tha
+0.121	0.185	0.400	bifu trung cho rung ring. dau rang.
+0.203	0.163	0.676	Nbi thung, Va Khic Hba Ki d 12 cung dEu cd y vi khong cat
+0.117	0.137	0.080	turdng.
+0.476	0.094	0.400	TRUNG CHAU TU VI BAU BO -TAMAEB PHAI

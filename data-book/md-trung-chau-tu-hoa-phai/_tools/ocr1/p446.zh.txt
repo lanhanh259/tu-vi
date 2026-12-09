@@ -1,0 +1,28 @@
+0.216	0.920	0.074	taining.
+0.271	0.898	0.517	Cha me rat quan tam con cai cia mfnh tgo, tinh ciam gia dinh
+0.216	0.878	0.063	rit tot.
+0.271	0.855	0.517	Cha me thuong di noi khac de kim tfen, thich ra ben ngoail
+0.216	0.833	0.327	giao te thi tac, quan he giao te kha tot.
+0.275	0.788	0.413	Cung phu miu phi Hoa Locnhip cung tai bach：
+0.275	0.767	0.476	Menh tao va ban be thurong tieu xai tien chung voi nhau.
+0.271	0.745	0.520	Cha me co tiai vin tst, kitim tien nhe nhang, co vin kiEm tien
+0.216	0.723	0.264	bit ngo, nlhumg co the hoi yeu.
+0.271	0.678	0.405	Cung phu miu phi Hoa Loc nhap cung tit ich：
+0.271	0.657	0.517	Menh tao bim sinh co the chit rat tdt, co the khde manh
+0.216	0.635	0.190	dong tic nhanh nhoy.
+0.268	0.610	0.524	Cho me rit co duyen vel ngveh chung quanh, quan he toe
+0.216	0.592	0.283	dep. ho rit quan tam menh tgo.
+0.275	0.547	0.416	Cuns phu miu phi Hoa Loc nhap cung thien di：
+0.271	0.525	0.517	Gita menh tgo vh cha me co tinh cam rft toit dep, cha me rit
+0.216	0.502	0.182	quan tim menb too
+0.275	0.482	0.506	Ldic nho menh tgo hoe hanh co thinh tich t0t, tinh hieu dong
+0.223	0.460	0.353	hich ra ngohl, c ben ngcill tim tinh vui ve.
+0.279	0.327	0.409	Cung phu miu phi Hoa Loc nhap cung quan loc：
+0.279	0.305	0.509	Cha me co sur nghitp thinh tuu, minh tgo c the duoc thir
+0.223	0.283	0.431	vi'gia nghitgp. gia nghiep humg thinh, doi phit tai loi.
+0.275	0.263	0.506	Ba con dong ho cta ngvoi phai ngiu co tro luc cho su nghitp
+0.216	0.240	0.126	cia menh too.
+0.271	0.195	0.435	Cung phu miu phi H6a Loc nhap cung dien tradh：
+0.271	0.173	0.517	Su nghiep humg thinh, nguion tfen rong va manih.gia vin tot.
+0.216	0.152	0.327	cuoe soing sang trong, thoii mdli vui ve.
+0.216	0.108	0.156	KHAN THIEN BI NGII

@@ -1,0 +1,34 @@
+0.305	0.919	0.387	nguoi d6 c6 the la ong Troi dic bift tao ra cho menh tao, hao t6m
+0.305	0.897	0.321	chit tam tur va thoi gian tim kitm, co le cing duoe an d？
+0.346	0.857	0.282	6.3.38. Bao mhitu tubi thi tinh ta kft hon mujn？
+0.346	0.813	0.349	Thong thuing ngubi luin dosn mfnh thaty cung phu the
+0.305	0.793	0.390	khong tst thi khuyin ngubi ta nin ket hon nuin, nhumg rst cufe thal
+0.305	0.769	0.390	nio moi tinh la ket hon mufn? Tal sao cfn phli kat hon mudn? Thurc
+0.305	0.747	0.390	ra, mdt lh co lien quan diin vife thim mot tudi thi tfm tri cing trudng
+0.308	0.726	0.356	thinh hon, hai lh dai vin niy khing nin thi doi dtin dai vin sau，
+0.346	0.705	0.346	Ngodi ra, lly cuc s5 vh hanh han df nol. c6 5 tinh huding co
+0.305	0.684	0.387	thE luin kat hon som hay kat hon mufn, phim lh kat hon trurde khi
+0.305	0.663	0.387	dal vin thir 2 ket thdc lh thubc nhom ket bdn som, sau khi dal vin
+0.305	0.643	0.364	thir 3 ket thdic mi vin chura kit hin Ih thube nhom kit hin mu0n.
+0.346	0.618	0.346	Thdy nhi cuc Ket hon Ic o dai vin 12-21 tu6, lh thube nioen
+0.305	0.599	0.387	ket hdn som ket hon Iic o dai vin 22-31 tu5i, lh thwudc nh6m ket hon
+0.305	0.577	0.377	binh thubmg: ket hon hon sau 31 tudil, lh thofe nhim kit hon muon.
+0.346	0.556	0.349	Moc tam cuc. Kit hon Nic o dai vin 13-tu6i, lh thudc nhom
+0.305	0.535	0.387	ket hon som ket hon Iac 0 dal vain 23-32 tu6i, lh thudc nhom ket hon
+0.305	0.512	0.377	binh thuimg: ket hon hon sau 32 tufi. lh thufe nhiim kat hdn mufn.
+0.346	0.490	0.346	Kim tr cuc Kit hon Nic o dai vin 14-23 tu6i, lh thudc nhom
+0.305	0.468	0.387	ket hon som ket hon lic o dai van 24-33 tu6t, lh thube nhom ket hon
+0.305	0.444	0.377	binh thuong: ket hon hon sau 33 tu6i, Ih thube nh6m ket hin muon.
+0.346	0.423	0.346	Th6 ngi cuc. Ket hin Hic o dai vin 15-24 tu6i, la thubc rhom
+0.305	0.401	0.387	ket hon som; ket hin Iic d dai van 25-34 tu6i, la thudc nh6m ket hon
+0.305	0.379	0.377	binh thuing: ket hon hon sau 34 tudi, lh thufe nhom kit hon mudn.
+0.346	0.355	0.346	Hoa Iuc cuc Kit hon Nic o dai vin 16-25 tu6i，. la thupc nh6m
+0.305	0.337	0.387	kit hon som kit hin lic 0 dai vin 26-35 tu6i, la thufc nhom kit hon
+0.305	0.313	0.377	binh thuing: ket hin hin sau 35 tu6i, lh thufe nhom ket hin muon.
+0.349	0.269	0.344	Ket hin som do t6 hop cung phu the khing tot, nguyin nhin
+0.308	0.247	0.385	1a vi co nhitu bai cuc, do tuoi tne chua co du kinh nghiem song nen
+0.308	0.227	0.385	dE co phin doin va quyet dinh sai lEm. Bat lugn cuc st' nao, deu cin
+0.305	0.204	0.387	phai co tiam tri khs truing thinh, hitu biet trich nhifm va nghia w
+0.308	0.180	0.385	trong hon nhin, dong thoi phai bitt cach kinh doanh hon nhin nhu
+0.305	0.160	0.387	thE nao, rSi mang ching vio dof sling hon nhan mft cach thich hop.
+0.667	0.109	0.023	73

@@ -1,0 +1,33 @@
+0.219	0.918	0.550	7.12. PHUONG PHAP LUAN GIAI PHI CUNG HOA TUONG
+0.279	0.873	0.249	7.12.1. NguyEn tac phi phuc
+0.279	0.828	0.513	Truoc tien chn phai nhac lai mor dieu, nhu ban doc da bict, tie
+0.219	0.808	0.569	hoa la dung thin cua Bic phai Dau St, theo Khim Thien mon, tir hoa
+0.216	0.785	0.572	bao gim ba loai chinh: tr hoa cia can nim sinh, ti hoa phi cung tu
+0.212	0.765	0.576	hoa. Ti hia ［nam sinhJ la sinh ra di co, no la "the™ cia tuong, con tir
+0.212	0.742	0.572	hoa phi cung va tr hon, deu la "dung" cia tuong, la bitn s5 cia hgu
+0.212	0.720	0.572	thien. Vi vay trong Khim Thien mon, ngogi trir pham vi "tu hoa".
+0.212	0.698	0.572	cin co thuytt "tir hba phi phuc". Goi ™phi"， chinh la tu hba phi cung
+0.212	0.675	0.572	tie can cung phi hoa, tuong cia no ro rang. co the thay: com "phuc"
+0.212	0.653	0.576	Ih noi vie to hoa ［nam sinhj, vi ching dua theo thien can nim sinh ma
+0.216	0.632	0.569	hoa nhap nguyin cuc, neu khong va cham hifn tuong ti hon giao
+0.216	0.608	0.569	dich （tir hoa phi cung vh tu hoa）， thi dong thai cia ching se fin di，
+0.216	0.587	0.297	khong hithn hifn, nen goi lh "phuc".
+0.275	0.565	0.513	Do do bat lubn xem xet mot cung nio tren menh ban, mu6n
+0.216	0.542	0.572	biet duge tinh trang cht hung hoa phic, ten thodi dae thit ma no
+0.216	0.518	0.569	bifu hien, ve co bin plai dya vio viin de dang duoc hoi lh gh, de
+0.216	0.498	0.569	dinh cung "Iap cuc" （lip thai cuc）， tie dinh ditim ti hon phi cung
+0.216	0.475	0.569	（tic Ih cung phat xo, bao gim cung phi hoa va cung tur hba）， trude
+0.216	0.453	0.569	tien quan sht xem bin cang co td hoa ［ndm sinh］ hay tu hoa khong.
+0.216	0.430	0.569	sau do dua vho can cung phi hon mi xem tuong vt ngubl, su witc，
+0.212	0.410	0.572	vit mi no sin sinh, di tham chifu tSng hop ma luan doan DuGi daiy
+0.212	0.385	0.572	Iiy mdi quan he tdi quan trong cia mot nguii la "tai, quan" de lam
+0.212	0.365	0.167	vidu thuyet minh：
+0.271	0.343	0.160	（1） Cung tai bch：
+0.275	0.322	0.509	Mubn bict minh tgo cb cach cuc "eien bac" tot hay xiu, can
+0.223	0.298	0.554	hai Bty "cung tai bach cia nguyin cuc'" I5p thai cuc, roi phoi hor
+0.219	0.278	0.390	hon tuong cua "cung chic hoan vi" dE quan sat.
+0.271	0.255	0.513	Tic mubn biet thue Iuc kitm tien cua mot ngubi, phurong
+0.212	0.232	0.572	cich kitim tiien hoie lsi ding tien cia ho, thi phai ding cung tai bach，
+0.212	0.210	0.572	bin cung tu la the va dung, Iiy "phi cung hba turong" cia cung tai
+0.216	0.188	0.569	bach lam diem quy chitu, xem ti hba Ican cung） roi vao cung niao
+0.212	0.138	0.160	RIAM THIEN BINGHI

@@ -1,0 +1,50 @@
+0.209	0.938	0.277	- Cơ Nguyệt Đồng Lương
+0.211	0.916	0.647	"Cơ Nguyệt Đồng Lương" tức là bốn sao Thiên Cơ, Thái Ăm,
+0.136	0.892	0.721	Thiên Đông, Thiên Lương chia ra thủ mệnh ở hai cung Dẫn Thân
+0.136	0.871	0.417	(Xem hình 130, 131, 132, 133). Cổ ca nói:
+0.216	0.850	0.175	*2 tr l
+0.216	0.828	0.175	#AA**
+0.215	0.805	0.175	2$İİ
+0.216	0.782	0.175	***BAA1.
+0.213	0.760	0.109	Phiên âm:
+0.214	0.735	0.312	Dần Thân tứ diệu mệnh gia lân,
+0.216	0.714	0.349	Tông tố căn nguyên định hữu thành,
+0.214	0.691	0.304	Đao bút chi trung nghi trác lập,
+0.214	0.669	0.339	Vinh hoa phát vượng tại công môn.
+0.214	0.648	0.127	Dịch nghĩa:
+0.214	0.625	0.366	Dần Thân bốn sao vào cung mệnh,
+0.214	0.602	0.366	Nguồn cơn tông tổ định đạt thành,
+0.214	0.579	0.320	Văn võ hai bế đều nên nghiệp,
+0.214	0.557	0.396	Vinh hoa phát vượng chốn công môn.
+0.294	0.516	0.023	F
+0.456	0.517	0.041	NGO
+0.639	0.517	0.037	MÙI
+0.805	0.517	0.045	THÂN
+0.140	0.504	0.093	Vô chính diệu
+0.320	0.504	0.097	Thiên Cơ miéu
+0.511	0.504	0.053	ü Vi mié
+0.680	0.505	0.095	Vô chính diệ.
+0.513	0.493	0.078	há Quâs mié
+0.271	0.447	0.114	THÍN VI dụ 1
+0.813	0.450	0.039	DẠU
+0.140	0.435	0.121	Thải Dương vượng
+0.678	0.437	0.105	Thiên Phú binh
+0.273	0.379	0.039	MÃO
+0.805	0.380	0.043	TUAT
+0.142	0.366	0.080	Va Khúc hãn
+0.677	0.368	0.103	Thai Âm vương
+0.146	0.355	0.072	Thắt Sát hàn
+0.273	0.311	0.039	DẦN
+0.448	0.312	0.049	SUU
+0.813	0.312	0.037	HOI
+0.154	0.297	0.084	lên Đồng nhỏ
+0.316	0.299	0.126	Thiên Tương miếu
+0.495	0.300	0.103	Cr Môn WAmg
+0.686	0.300	0.088	ikan Triah ha
+0.156	0.286	0.088	iên Lương ma
+0.688	0.289	0.086	bam Lang Ad
+0.454	0.227	0.076	H. 130
+0.201	0.188	0.649	Bài cổ ca này là suy ra từ câu "Cơ Nguyệt Đồng Lương tác lại
+0.131	0.166	0.719	nhân ". Mà "Cơ Nguyệt Đồng Lương" là một cách cục rất nỗi tiếng.
+0.131	0.110	0.234	KHÁM THIÊN GIÁM BÍ CÁP
+0.799	0.107	0.041	47

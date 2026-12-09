@@ -1,0 +1,33 @@
+0.271	0.918	0.517	Gia vin khong phat, rat it khi d nha, can chi y phong sur c6
+0.216	0.898	0.338	giao thong hoic danh nhau voi nguoi ta.
+0.275	0.853	0.357	Cung thien di Hoa Ki nhap cung tai bach：
+0.271	0.832	0.517	it c6 co hpi kitim tien, vi tien mi phai bon ba nhiteu, khd s6ing
+0.216	0.812	0.569	hoa hop voi nguoi khac, khong biet giao tE, su nghiep phat trien
+0.216	0.787	0.141	khong thuan loi.
+0.271	0.765	0.517	Ra ben ngoai khong thuin Ipi, vi hubng thu ma tieu xai tin
+0.215	0.743	0.172	mot cach uong phi.
+0.271	0.722	0.517	Tai vin cia ngubi phoi ngiu khong thuan Joi, ten bac de bi
+0.216	0.700	0.476	hao tSn: ban ron kitm tftn nen khong co phic huong thu.
+0.271	0.655	0.361	Cung thien di H6a Ki nhip cung tit ich：
+0.271	0.635	0.517	Thurong c co hbi di nube ngohi, nhung ra ben ngoai khong
+0.216	0.612	0.572	duoc thufn Igi. thubng khong hop thiy thd, anh huing diin strc
+0.268	0.545	0.520	Ra ben ngoli gip rhitu nan tal, tam trang khong Cn dinh, de
+0.216	0.523	0.442	bi thua thiet, it duge trudmg boi，.qug nhin quan tim.
+0.268	0.480	0.234	Cung thieit di tir H6a Ki：
+0.271	0.458	0.517	Tinh khi bat dinh, tam trang d& bi hodn canh ben ngohi anh
+0.216	0.437	0.197	huong hode kich thich.
+0.271	0.415	0.305	Tinh tinh kiqusi, thing rudtngwa.
+0.275	0.392	0.283	C6 mic camh turti, di bi thiet thoi.
+0.275	0.370	0.457	Ra ben ngolil kheng duoe yin Gn, thuing nhd gia dinh.
+0.275	0.347	0.513	ft ghp guy nthan, duyin voi nguoi chung quanh rit kem, in
+0.219	0.325	0.442	durge tro luc, de pham tifu nhan, chude nhitu thi phi.
+0.279	0.305	0.502	Khong nhin nai. thieu binh tinh, thuing c6 co hai xust ngoa
+0.223	0.282	0.558	hay di xa, ra ben ngoal se bon ba nhfeu, khong duge thu.an lol, ner
+0.216	0.263	0.375	phong nan tai bat ngo, d& co"huyit quang".
+0.268	0.238	0.520	Co the suy nhuroc, tien thien bat tic: lam lung kha vat va.
+0.219	0.217	0.375	gita vo chong thuing hay xay ra tranh chip.
+0.268	0.197	0.520	Van ve gia kha co dbc, mot doi nhieu thing tram, khh gip
+0.216	0.173	0.056	genh.
+0.271	0.150	0.520	Ngubi phoi ngiu tieu xai nhitu tien d ben ngoii. （Xin xem
+0.216	0.102	0.033	402
+0.491	0.107	0.297	TRLNG CHAU TIV DAU SO-TIHOA PHA

@@ -1,0 +1,38 @@
+0.216	0.920	0.572	gap Hba Ki ［nim sinhl, day la Loc hau thien xung phi Ki tien thien，
+0.216	0.898	0.572	khong phai la "Loc di theo Kir. hon nira, do "nga cung" phi nhgp
+0.216	0.875	0.572	"tha cung" cho nen hinh thianh tinh trang "Song Ki" xung cung dien
+0.216	0.853	0.572	trach, lai nhin cung la cung thien di, la y tuong: ngubi nay nen di xa
+0.216	0.830	0.167	hosc ra nuGc ngoai.
+0.279	0.808	0.509	Trong menh bian thuc t khong co dieu kifn "Song Ki tinh
+0.216	0.785	0.576	cung"， nhurng lai co tinh hinh "Song Lfc tinh cung" （xin tham khio
+0.212	0.765	0.268	tiet "Song hoa tinh tinh cung"）.
+0.271	0.743	0.517	Een day ching ta Liy cung quan Loc de lap auc cung quan loc
+0.216	0.722	0.572	phi Hoa Ki nhap cung phu mau, cung quan J6c phi H6a Loc nhip cung
+0.216	0.698	0.572	tii bgch, Ki nhap cung phu miu la cung vi tir nir cia cung quan kic, tire
+0.216	0.678	0.572	cong ti xung thi cia sur nghifp, Ih y tuong: tien kitim duoe la do kinh
+0.216	0.655	0.572	doanh ma co, nhung cung vi tir ni Ia cong ti, co the tinh trang nghitp
+0.216	0.632	0.532	vu khong dugc tot, se anh hucng din Ioi ich ctia toain b sur nghiep.
+0.271	0.612	0.517	Lay cung phiic die Iap cuc dE xem vie li tuing cia ngudi nay
+0.216	0.590	0.572	trong thuc tfn. Cung phdic die phi HGa Ki nhap cung phu milu, cung
+0.216	0.567	0.572	phac dirc phi Hoa Loc nhap cung tai bach, Ih y tuong: ngubi nay
+0.212	0.542	0.554	ctuyen tim muon kifim titn, nhung do qud vat va mi mat sirc khoe.
+0.271	0.522	0.517	LKy cung menh Ifp curc lim the, Ily cung quan I0c va cung
+0.216	0.500	0.572	phic dirc lam dung de xem, sau khi phi hoa phai liy dung quy va
+0.216	0.477	0.572	the de giai thich y turgng. O day, cung quan I0c vi cung phic ddre phi
+0.216	0.457	0.572	Hoa Ki deu nhap cung phu miu, la chia vt hai cung nay diu cflu too
+0.216	0.433	0.572	thanh hifn ttrong khong hay ddi vGi cung phu mau, chd khong Ly
+0.212	0.412	0.164	"Song Ki d8lufn.
+0.271	0.390	0.048	Hoi：
+0.271	0.368	0.517	"Tir hba ［nam sinhj la subt doi khong thay dsi, cung tir na c6
+0.216	0.345	0.572	H6a Ki Inam sinh）， bat Ioi ve hop thc diu tur, co phai la khong thich
+0.212	0.323	0.506	hop sing Lsp ca nghiep? Suot doi khong durgc Jam chi sao？™
+0.271	0.303	0.071	Tri l0i：
+0.271	0.278	0.517	Minh cach nay duong nhiin khong thich hop dhu tur hogc
+0.212	0.257	0.572	hop tfc lam an. Ve nguyin the, di lam huong luong la t6t nhat, neu
+0.212	0.235	0.576	c tam in thi phai phoi hop voi van han, ma nen mot minh kinh
+0.216	0.213	0.569	doanh, nhumg phai biat tifn thoai hop thbi co, cho khong phai la suot
+0.212	0.190	0.212	dii khong duoc lam chi.
+0.271	0.170	0.517	H6a Loe Inam sinh］ o cung huynh de, lai nhan cung la cung
+0.216	0.147	0.569	thien di, La g tuong: anh em trai va chi em gai d ben ngodi rat co duyen
+0.212	0.098	0.033	790
+0.487	0.102	0.297	TRUNG CHAU TE VI DAU SO-TO HOA PHAI

@@ -1,0 +1,34 @@
+0.300	0.918	0.364	6.2. PHUONG PHAP LUAN DOAN VAN HOCTAP THICO
+0.341	0.874	0.133	6.2.1. Xem van agc tap
+0.341	0.832	0.344	Theo Khim thien min, trong dim cia vifc xem van hoc
+0.300	0.810	0.385	hanh la o cung phu mSu va cung huynh de. Tiy theo vin di thuin
+0.297	0.788	0.387	hay vin di nghich, hai cung vi niy lh dai vin thd 2 cia doi nguoi，
+0.300	0.766	0.387	thudc vio han hoc hanh. Con ltn quan diin vike hoe hinh tot xiiu the
+0.297	0.744	0.387	nio thi phai xem phi cung hoa tuong cia cung quan Ifc phoi hop voil
+0.297	0.722	0.387	y tuong tring difp cia chc cung lin quan mh lujn dofn. Cung quan
+0.300	0.702	0.385	Ioe chd vf thing cip hoc, thinh tich hoe tip, thi oi c dju hay
+0.297	0.677	0.041	khong
+0.338	0.657	0.346	Thi Ien cip hoc lay phi cung hoa tuong cia cung quan I0c
+0.300	0.636	0.385	（huru nguyit hay Iuru nien） phai hop tam bin "thiln dia nhan" ma
+0.300	0.614	0.059	Iuin Codn，
+0.338	0.591	0.346	Thi tt nghitp, thi kifm dinh ki ndng thi tuyfn: lliy cung tai
+0.297	0.569	0.387	bach lam dung than, lhy phi cung hoa tuong cia no mh iujn dodn （vi
+0.297	0.547	0.292	cung tai boch lh cung vi quan He cis cung quan Ifc）
+0.338	0.525	0.356	Liy hai sao Van Xiang, Van Khdic Lim "dung tinh' vE hoe /
+0.300	0.507	0.385	hnh xem tinh trang hai soo niy H6a Kihoa, H0 Ki nhip cung nbo
+0.300	0.488	0.395	ma luin doin xem co hitftu hee hayy khong NEu Vin Xuvong Ho KIV
+0.300	0.461	0.385	c6 the dodn Ia khong hitiu hoc, bat ke bin thin mfnh tgo c6 thong
+0.297	0.441	0.387	minh hay khbng. NEu hai sao Vin Xuong, Vin Khic ding cung toa
+0.297	0.419	0.387	thu cung phic dirs, co thE doin la thich doc tifu thuyet ng6n tinh
+0.297	0.397	0.318	hayy tap chi vo van, mi khong thich doc sich chinh khGa.
+0.338	0.375	0.346	Neu Thiin D6ng too cung quan Jfc. lh g tugng ngutt nay
+0.297	0.355	0.387	ham choi hom la hoe hanh, khing of cing hoc tip. Thien Bing la sao
+0.300	0.333	0.382	luoi biting, ua huing thu. Cin Thiin Phi la "tho tinh" （sao tho） cing
+0.300	0.313	0.382	chich doc nhimng sich bio bin ngoii, mi khing chuyin tim voi sich
+0.297	0.291	0.085	vo chinh kh6a.
+0.338	0.264	0.346	Phi cung hoa turong cia cung quan lox chti ve thanh tich hoc
+0.297	0.246	0.144	hanh tot hay xiiu the nic：
+0.338	0.224	0.346	1. Lpc chi vE thanh tkch tik, nhung khing nhat dinh la dimng
+0.297	0.204	0.031	dsu.
+0.336	0.182	0.346	2. Quyen chi ve hitu hoc, nhurg khong nhat dinh la dimg
+0.482	0.133	0.200	TRENNG CRAU TU NI DAU SO - TU HOA PHAI

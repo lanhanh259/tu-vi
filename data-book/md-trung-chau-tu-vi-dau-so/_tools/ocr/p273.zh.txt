@@ -1,0 +1,38 @@
+0.211	0.938	0.643	Do do neu nbi t6 hop tinh he cua cung huynh de la pho bay
+0.138	0.914	0.717	ca mot dai gia toc, ding de quan sat tinh huong the he be ngang cia
+0.137	0.892	0.719	menh tao, thi to hop tinh he cda cung phu mau va cung hir nir la mot
+0.136	0.872	0.721	bieu do theo chieu doc, ding de quan sat tir ong t6 deh cha me, roi tir
+0.136	0.848	0.717	cha me den con cai, ca mot dong he truyen tur doi truoc sang doi sau.
+0.209	0.826	0.647	Ngay nay che do dai gia toc theo kieu phong kien da sup d6，
+0.136	0.805	0.719	ket cau cia tinh he d cung tur nir va tam phuong tir chinh duang
+0.136	0.782	0.721	nhien da mat di mot so y nghia ban dau. Nhat la cung no boc, ngoai
+0.133	0.759	0.721	tri ding de xem moi quan he voi nhan vien lam thue va nguoi duoi
+0.133	0.736	0.721	quyEn, ngay nay con ding de quan sat quan he ban be, durong nhien
+0.133	0.715	0.721	se cam thay qua cach xa cung hir nir. Vi vay trong thuc te img dung.
+0.133	0.692	0.479	cang cain phai dinh ra mot so nguyen tac khac.
+0.205	0.669	0.649	Su tuong quan hop li nhat gitra hai cung, do la lay su quan
+0.133	0.647	0.723	sat"'moi quan he gia toc" nhu truoc kia cai bieh thanh quan sat dia vi
+0.133	0.625	0.721	xa hoi. Boi vi tir cac tinh trang tot xau cia cha me, nhan vien lam
+0.131	0.602	0.723	thue va ban be, cho tdi con cai cia menh tao, co the luan doan ra dia
+0.133	0.580	0.721	vi xa hoi cua ho. Vi du nhu, neu ba cung deu cat, thi menh tao phai la
+0.133	0.556	0.721	ngudi lic nho dugc cha me nubi day kha tot, ban than cing durgc
+0.133	0.533	0.721	ban be gilp do ing ho, dong thoi con durgc nhan vien lam thue tro
+0.131	0.511	0.723	lurc, den trung nien thi phat trien su nghiep, deh vin nien co con cai
+0.133	0.489	0.721	co the ke thira su nghiep cia cha ong. Nguoi nay la mau nguoi difn
+0.133	0.465	0.721	hinh cia loai "luc nho la thieu gia, lic gia durgc goi la lao gia"， co dia
+0.133	0.444	0.502	vi xa hoi nhu the'nao chac la khong can phai noi.
+0.205	0.421	0.649	NEu cung phu mau va cung giao hiru deu khong cat tuong，
+0.133	0.397	0.721	nhumg cung tir nir thi co cat tinh tu tap, nhu vay co the luan doan
+0.133	0.374	0.721	menh tao rat co kha nang phai trai qua gian lao vat va, roi moi tay
+0.133	0.351	0.721	traing tao nen sur nghiep, sau trung nien it nhat cing co dia vi vao
+0.133	0.330	0.160	hang trung luru.
+0.205	0.306	0.649	Dua vao difm suy doan nay, co the tro giup ching ta luan
+0.136	0.284	0.719	doan ra van trinh cia ban than menh tao. Nguoc lai, tir van trinh cia
+0.136	0.262	0.721	ban than menh tao cing co the luan doan ra con cai cua menh tao co
+0.136	0.239	0.218	thanh tyu hay khong.
+0.209	0.215	0.647	Vi du nhu, neu cung phu mau cat, cung menh cing cat, cung
+0.135	0.192	0.719	giao hiru khong xau, nhumg cung tir nir lai rat xau, the thi, co kha
+0.137	0.170	0.718	nang khong co nguti ke thira, cung co the la con cai bat tai, phaim
+0.137	0.151	0.150	hanh qua kem.
+0.140	0.105	0.037	276
+0.464	0.099	0.391	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI

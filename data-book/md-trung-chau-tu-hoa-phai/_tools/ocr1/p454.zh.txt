@@ -1,0 +1,20 @@
+0.212	0.920	0.576	Iuong, se kh6 thang tien; lic con di hoc, thanh tich kem; neu tu
+0.212	0.897	0.550	sang lap co nghiep, khong nen mo rong qua do. dE bimic no.
+0.271	0.877	0.446	Ngubi phoi nghu khong duoe gia dinh cia ho trg luc.
+0.271	0.853	0.494	Cha me cua menh tao lam vife khong chu dho, kha ciu tha.
+0.238	0.805	0.457	•Cung phu miu phi Hoa Ki nhap cung dien trach：
+0.271	0.783	0.517	Lic con rho, gia canh khong duroe tt, hoan canh sinh hoal
+0.216	0.672	0.283	thich hop lam cong vifc ngoai vu.
+0.268	0.652	0.487	Cha me bon ba vat va, ma thu nhap kem, khb dugc dicy.
+0.271	0.600	0.420	Cung phu miu phi H6a Ki nhGp cung phic dic
+0.268	0.577	0.520	Cha me co tha suy nhuoc, nhitu non tai beh tat, quan he von
+0.223	0.558	0.190	ong ba khong duoctot.
+0.275	0.537	0.506	Ban be muon tfen oe khong tra; menh too muon titn ban bu
+0.267	0.426	0.521	Gin dinh ngubi phoi nghu vi huring thu ma Lang phi tien boc.
+0.216	0.403	0.305	tinh trang tai chinh khong duoc tot.
+0.271	0.353	0.230	Cung phu miu tw Hoa Ki：
+0.271	0.332	0.517	Bung da hep hoi, co cai nhin tinh te, da nghi, thuing vi
+0.212	0.232	0.576	huornePKnhang ihich hoc hant, c cbmn di hec cs thanh ikt keimndb
+0.216	0.202	0.156	Juru ban, nghi hoc.
+0.271	0.178	0.513	Lic di lam thuong khong hoa hop voi cip tren hoic ding
+0.219	0.158	0.565	sw vi vay khong thich hop lam chi quan. moi ngubi kh6 phuc；

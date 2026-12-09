@@ -1,0 +1,36 @@
+0.308	0.919	0.390	tai ach cing phhi dua vio vi tri cia cat tinh va sao H6a Khoa, de
+0.308	0.899	0.282	chuyen Ion hba nho, chuyin nho hba thinh khbng！
+0.346	0.857	0.149	4.13.2. Thir Sat tinh giai
+0.346	0.811	0.349	Thong thuing ngubi ta cho rang Thit Sat co tinh khai sang.
+0.308	0.790	0.387	daim lifu va dam xung kich, bat chaip tiin nhan hau qus. Noi nhur wiy
+0.305	0.771	0.390	vin chua duoc chuyin nghitp. Theo ni Vi Diu S5, Thit Sit la am
+0.305	0.746	0.387	kim, xuat hifn trong minh bin co mniy logi 06 hop, nhu That Sat do
+0.308	0.727	0.385	toa， "Tir Vi, That Shr， "Litm Trinh That Sir, va "Va Khac Thall
+0.308	0.702	0.387	Shr'. Gih thiet That Sit lh tudng quin, xin hoi mdt ngubri tim thuing
+0.308	0.682	0.387	so the cfm quin xung tran hay khing? Nilu khing biet tri tinh ke
+0.305	0.662	0.390	hoach thi Lmn sao dJn binh di dinh gikc? Lai gih thitt, Thal Sht lh co
+0.305	0.638	0.390	nghitp vw. nfu khong khko dua diy. phuong phip khong Iinh hogt.
+0.308	0.618	0.387	thi co thinh tich tfe trong su nghitp dupe khdag? That Sht duong
+0.308	0.596	0.387	nhien dim Ieu, dim xung kich, mni cin tinh todn kh6o Ieo, hanh su
+0.305	0.574	0.390	bing li trt: co difu, doi lic vi thing minh thai quh nen kho trdnh tinh
+0.308	0.552	0.385	trang thitiu aon hiu, thitn chi dE dut muc dich se khong tir thi doanl
+0.305	0.530	0.387	nio. Tuy doi voi dich thu thi nhu vay, nhung luc dos vos bon be thi
+0.308	0.508	0.387	lai nghia khi trung can, doi voi "mdt nia kia cia minh cang la "nhat
+0.308	0.485	0.387	phien si tinh'， Duong nihiin nhing difu thult o trin chi la g tuong
+0.308	0.463	0.387	cia Thit Sat dlc toa, nfiu phsi hop voi chc sao khkc hojc them vho ti
+0.305	0.443	0.251	hoa thi se khong lujn giai don gidn nhur vay.
+0.346	0.421	0.349	Vi du nhur That Slt gip Ti Vi do th6 kim tuong sinh, so vGi
+0.308	0.399	0.387	That Sat dfc toa thi ving vang hom, diu oe sdu sic hon, nhumg phin
+0.308	0.379	0.387	nhifu nho hio quang cia df vuong. sh giim khi xung kich. Neu t6
+0.305	0.357	0.385	hop sao nay d cung minh, co kha ning se c6 tinh c6 chiip, long tu tee
+0.305	0.335	0.390	quh manh, ua ra lnh ngvoi khkc, nhung nfu o cung tai bach, la
+0.305	0.315	0.387	nguci tinh todn trube roi mnoi hinh ding, nhumg se ra sie tim chdl
+0.305	0.291	0.387	dimg thich ding: niu o cung quan Ik, do "Tir Vi, That Sar biein
+0.308	0.269	0.385	thinh tinh trim in nin ih ngwii co li tuing va chi huing cao, nhumg
+0.308	0.247	0.172	Lai thieu iuc hanh Gong thuc te
+0.346	0.226	0.349	T6 hop "Litm Trinh, That Sir hoin toin tuong phin voi "Ti
+0.305	0.207	0.387	Vi. That Sar". Ti Vi thube tha oo the khitih That Sat tram lang phan
+0.305	0.184	0.387	tinh; nhung Liem Trinh thope hos, tuong kihke voi That Sit thupe
+0.305	0.162	0.387	kim, se khitin That Sat xiung 4ing bat dinh, hom nira, trong IGc xung
+0.308	0.118	0.077	THIEN CO LILN
+0.669	0.111	0.021	459

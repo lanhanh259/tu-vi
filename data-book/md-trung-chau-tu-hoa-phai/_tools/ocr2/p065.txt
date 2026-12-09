@@ -1,0 +1,31 @@
+0.346	0.918	0.210	1.8.10. Cung điền trạch lập thái cực
+0.346	0.872	0.105	- Cung điễn trạch:
+0.349	0.852	0.346	Xem sinh hoạt nhà ở, kho chứa, sự đõi đãi của lục thân, gia
+0.308	0.828	0.090	vận và gia gião.
+0.349	0.808	0.344	Dùng để xem về sinh hoạt nhà ỏ, kho chứa, tinh trạng đõi đãi
+0.308	0.786	0.305	giữa lục thân, gia vận và gia giáo; xem vẽ dương trạch.
+0.346	0.742	0.346	- Cung vị huynh độ của cung điển trạch lập thái cực là cung
+0.308	0.721	0.059	phúc đức:
+0.346	0.699	0.346	Xem hoàn cảnh sinh hoạt về giả và tinh hình thọ yếu; tinh
+0.308	0.678	0.385	trạng tốt xấu cần phải phối hợp tính của sao với cung vị địa chỉ và
+0.305	0.657	0.162	hiện tượng từ hóa liên quan.
+0.346	0.613	0.349	- Cung vị phu thể của cung điển trạch lập thái cực là cung
+0.308	0.591	0.056	phụ mẫu:
+0.349	0.571	0.344	Dùng để quan sát gia thế và xuất thân của người phối ngàu:
+0.308	0.549	0.385	cũng có thể dùng để xem tình hình thi sản, bất động sản biên can đến
+0.308	0.529	0.100	người phối ngâu.
+0.346	0.483	0.346	- Cung vị tử nữ của cung điên trạch lập thái cực là cung
+0.308	0.463	0.038	mệnh:
+0.349	0.441	0.346	Dùng để xem tinh hình phân nhánh của gia đình. Luận vẽ
+0.308	0.419	0.215	dương trạch thì đây là lới đi trong nhà.
+0.346	0.375	0.349	- Cung vị tài bạch của cung điên trạch lập thái cực là cung
+0.308	0.354	0.059	huynh đệ:
+0.346	0.333	0.346	Xem năng lực tài chính của gia đình, giá trị bất động sản. Xét
+0.308	0.310	0.385	ở góc độ cung điên trạch, cung huynh đệ là tiên mặt. là "động", tức
+0.308	0.288	0.387	là chủ về tiên mặt lưu động; còn nói về nhà ở, là đại biểu cho giường
+0.308	0.266	0.177	của vọ chống, vị trí đặt giường.
+0.346	0.222	0.349	- Cung vị tật ách của cung điên trạch lập thái cực là cung phu
+0.308	0.204	0.026	thê:
+0.349	0.178	0.344	Xem tình trạng gia đình; xem gia đình có hạnh phúc hay
+0.310	0.160	0.382	không, vì người phối ngẫu là chủ thể của gia đình (điên trạch), chấm
+0.672	0.108	0.018	65

@@ -1,0 +1,37 @@
+0.216	0.918	0.572	neu khong ngubi nay rat it khi bi mat chirc, cang hiem thay bi that
+0.216	0.897	0.572	nghitp nim cho G nhi ngiy nay qua ngay khbc. Cung tai bgch con la
+0.216	0.875	0.572	cung vi bitiu hifn Joi noi cir chi: cho nen, nguoi ta co cam gisc ho la
+0.216	0.853	0.309	ngubi on hoa, trung hau, khang khai.
+0.271	0.832	0.517	DurGi day xin tom tit cac y tuong co ban cia truing hop H6a
+0.216	0.808	0.349	Khoa Inam sinh］ o cung tai bach nhur sau：
+0.271	0.787	0.517	（1） H6a Khoa c6 tiic dung "hop li hoa"， "trat tyr hoa"； vi vjy
+0.216	0.763	0.576	tnuing hop cung tai bach co Hoa Khoa la chi vie menh tgo rat chi y
+0.216	0.743	0.576	Ioi noi cir chi cia minh, va mong muSin hanh vi bieu hien cia minho
+0.216	0.718	0.576	cac phuong difn deu tuin thi quy ci. Vi H6a Khoa con tugng tnug
+0.219	0.698	0.569	cho vin minh, nen Iic binh thuong menh tao se kiem che tam trang
+0.219	0.678	0.569	cda minh, muon bitu hifn phong d0 cia mot ngubl co tu duing, cd
+0.216	0.653	0.086	danh dy.
+0.275	0.632	0.513	（2） Hoa Khoa con tuong trung cho hoe thic, tri thie tring
+0.219	0.610	0.565	hop H6a Khoa d cung tai bach, la bieu hien nang Iuc hoc tip. gice
+0.216	0.587	0.576	vin dung t6 chat chuyin nghifp cia minh de muru sinh, tire c6 se
+0.216	0.565	0.572	hoc tinh chuyen, vi hoe dE van dung, menh tgo co trinh d6 cao hom
+0.212	0.542	0.331	ngubi khdc trong mdi tnring lam vifc.
+0.275	0.520	0.517	（3） Ngogi trir co sd hoc tinh chuydn, Hoa Khoa con chi ve co
+0.223	0.498	0.558	lanh tiing danh vong: cho nen truing hop H6a Khon nhap cung tal
+0.223	0.475	0.558	sach, co lic dua vho t6 chit chuyen nghitp mi tao nen danh ting dd
+0.216	0.452	0.572	kiim tien. Hon ntra, vi luc thc dong cia Hda Khoa co tink lien tuc, tcr
+0.212	0.432	0.576	ti, cham: cho nen sau khi trai qua mot thoi gian dai nd Iuc thuromg
+0.212	0.410	0.320	thuiong ho gily dung duc danh tiing.
+0.271	0.385	0.517	（4） Hoa Khoa co Iurc tic dong "bio ve"， vi viy ham nghia mo
+0.216	0.363	0.569	rong Cia truong hop Hon Khoa d cung tai bach la bho dim "quyien
+0.216	0.345	0.569	Iim vife va "con duong kitim tfer'". N6i mot chch khic, ngwoi cd
+0.212	0.320	0.576	Hoa Khoa d cung tai bach it khi bi that nghiep, hoac it khi roi vao
+0.212	0.297	0.576	tinh hubng khong tim duroe vifc lam; lic lic mat viec ho se mau
+0.216	0.275	0.257	chong tim duge cong vifc m6i.
+0.271	0.252	0.517	（5） Nhung xet d goc do khac, luc tac dong cia H6a Khoa la
+0.212	0.230	0.576	tuan thi quy ci, tham chi hoi bao thi nhang gi cia minhy vi vay
+0.212	0.208	0.576	trong moi truimg lim viec, menh tao c6 tinh on dinh cao do, thitu
+0.216	0.185	0.480	chi dong, nen cing rat it khi chi dong thay dbi cong vifc.
+0.271	0.165	0.517	（6） Mot y nghia khac cua Hoa Khoa la tro luc cia quy nhan.
+0.216	0.142	0.572	Truing hop Hoa Khoa xuait hifn & cung tai bach, la chi ve co quy
+0.212	0.098	0.156	KIM THIEN Bi NGHI

@@ -1,0 +1,32 @@
+0.476	0.912	0.030	NGO
+0.610	0.905	0.078	MUT MANI
+0.327	0.855	0.033	THIN
+0.216	0.793	0.063	TẠT ACH
+0.327	0.730	0.037	JANI
+0.625	0.723	0.104	"DEN TRACH
+0.483	0.668	0.045	H. 25
+0.275	0.647	0.517	(5) "Tha cung" phi Hón Lộc nhập "tha cung", phi Hóa Ki
+0.216	0.625	0.153	nhập "ngã cung":
+0.275	0.603	0.513	Nếu cung nô bộc phí Hóa Lộc nhập cung tử nữ, phi Hóa Kị
+0.216	0.580	0.576	nhập cung mệnh, là Lộc xuất. Điếm đặc biệt này căn chủ ý, cung nô
+0.216	0.558	0.576	bộc phi Hóa Lộc nhập cung từ nữ và chiếu cung điên trạch, thoạt
+0.216	0.535	0.572	nhìn là cát lợi, nhưng lúc Hóa Kị nhập cung mệnh, Hóa Lộc này sẽ đi
+0.216	0.512	0.576	mất, là tượng Lộc xuất. Đây là Lộc của ta "xuất" (tượng này là cung
+0.216	0.490	0.572	nô bộc phi Hóa Kị nhập cung mệnh của ta, còn Hóa Lộc chiếu "kho)
+0.216	0.468	0.572	tiên" của ta, tức bạn bè có mục đích nhờ cậy, ý lại vào mệnh tạo, là
+0.216	0.445	0.576	nhin tiên bạc của mệnh tạo muốn cùng hưởng. hay muốn tiên bạc
+0.216	0.423	0.572	của mệnh tạo), chủ về bạn bè đối xử tốt với mệnh tạo là có mục đích.
+0.216	0.400	0.483	mệnh tạo phải đến đáp, chi tiên thay cho họ. (xem hình 26)
+0.216	0.372	0.041	T/NG
+0.472	0.368	0.030	NOO
+0.610	0.358	0.082	MI MENL
+0.639	0.305	0.067	Jon aru
+0.216	0.248	0.063	TAT icH
+0.320	0.248	0.037	(MÀD
+0.219	0.185	0.059	THIÊN DI
+0.323	0.185	0.093	DĂN NÔ BỌC
+0.472	0.185	0.097	QUAN LOC
+0.625	0.185	0.104	TÍ| DIÊN TRACH
+0.480	0.122	0.048	H.26
+0.216	0.088	0.152	KHẢM THIÊN BỈ NGHI
+0.740	0.082	0.041	- 589

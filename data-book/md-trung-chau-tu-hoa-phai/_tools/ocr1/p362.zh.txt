@@ -1,0 +1,30 @@
+0.212	0.920	0.580	nhieu dao hoa, co duyen voi nguoi khac gioi; nir menh phin nhieu
+0.212	0.898	0.580	lam nhi phong, nam menh phir nhieu co doi tuong dio hoa la ngubi
+0.212	0.877	0.175	da timng co gia dinh.
+0.271	0.832	0.275	（2） Cung ti ni phi Hoa Quyen：
+0.275	0.810	0.390	Cung tir nir phi Hoa Quyin nhip cung menh：
+0.275	0.788	0.513	Con cai thong minh, co tai nang, li tuing cao xa, yeu cau cao
+0.216	0.768	0.572	o ban than, tur tubng d& axe doan, thich nim quyin, c5 chiip, wa ra
+0.219	0.745	0.561	oai xem trong su nghifp. co tinih than trach rhiem, se co thanh tuu
+0.219	0.722	0.565	ihumg cang di chude thi phi. Menh tao c nhfeu dao hoa, thuong
+0.212	0.700	0.580	din den tinh trang rhc roi, kho xir ve tinh cam; na menh d& bi khinh
+0.212	0.678	0.450	bac, de bi cuong birc, budi toi ra ngoai phai ctin than.
+0.271	0.635	0.428	Cung tir na phi Hon Quyin nhip cung huynh de：
+0.279	0.612	0.506	Con cai thuong co thhi do ra oai, phach J6i voi ban be, xa giac
+0.219	0.590	0.561	sim pham vi quen biat qua Lai rit hep, cang ua can thiep vas
+0.212	0.568	0.580	chuyen cia anh chi em, anh em thuong xay ra tranh cai, nhung tinb
+0.212	0.545	0.580	chm anh cm khong bi anh hudng: thich hop voil sinh nhai bdng nghe
+0.212	0.523	0.580	thust bitu dien hoie cong vifc co tinh chat tifip xic nhieu vai quan
+0.216	0.502	0.576	ching. 6 noi dong dic, nbo nhift. Cong thc hole cong vifc lam in
+0.212	0.478	0.580	cia minh tgo cin phai tha tac nhitu, kitm duge tfen; cang co the
+0.216	0.455	0.572	hop the voi ngubi khhc, Jic hop tc co thEndm quyin. Ntu menh to
+0.216	0.435	0.483	co dao hoa, de phat triein thinh quan he than mgt nhuc the.
+0.279	0.390	0.398	Cung tir ni phi H6a Quyen nhip cung phu the：
+0.279	0.370	0.506	Con chi ch tinh cuong ciing, ci chip, ia tranh luan, khong
+0.212	0.282	0.580	gip ds yeu, ket hon chip nhoing: sau ket hon, se co ngubi thi ba
+0.212	0.258	0.580	xen vio hon nhan cia hai ngubi, xay ra nhftu thi phi rac roi, co
+0.212	0.237	0.576	ngubi quytin ri hay du ds nguoi phoi ngiu; nam menh cing muin
+0.216	0.212	0.572	co nhi phong: menh tqo co the tur sdng Iap co nghigp, neu di lam
+0.223	0.192	0.558	aring lurong se thing titn da dang: lam co ding, hodc hop tdc vo
+0.219	0.172	0.238	nguroi si d& xay ra tranh chap
+0.212	0.105	0.156	KHAM THIEN BINGHI

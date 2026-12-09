@@ -1,0 +1,31 @@
+0.275	0.920	0.257	(1) Cung phụ mẫu tự Hóa Lộc
+0.271	0.875	0.517	Các bạn có thế mang các ý tượng cơ bản của trường hợp tử
+0.216	0.853	0.572	hóa ở cung phụ mẫu vận dụng trong lãnh vực nghề nghiệp; vi cung
+0.216	0.832	0.294	phụ mẫu còn đại biểu cho cấp trên.
+0.275	0.810	0.509	Cung mệnh là cung vị đại biểu cho một minh mệnh tạo, còn
+0.219	0.788	0.565	cung phụ mẫu là cung vị đại biếu cho song thân (hai người), đương
+0.216	0.767	0.572	nhiên song thân không phải là "nhất thế lưỡng diện", cũng không
+0.216	0.743	0.572	dùng chung một lỗ mũi để thờ, mà cũng không dùng chung một cái
+0.216	0.722	0.572	miệng để ăn, huỗng hỗ họ có thế gặp chuyện đáng tiếc sinh li hay từ
+0.216	0.702	0.572	biệt; bình thường hay cãi vã nhau hoặc chiến tranh lạnh chiến tranh
+0.216	0.677	0.572	nóng đủ thứ hình thức; như vậy làm sao dựa vào tổ hợp sao của
+0.216	0.655	0.572	cung phụ mẫu để luận giải quỹ tích của những hiện tượng xáy ra
+0.216	0.633	0.572	trong cuộc sống hai người? Thực ra vấn đề này có thế ứng dụng
+0.216	0.612	0.572	quan hệ thế dụng của cung phụ mẫu trong mệnh bàn để phân biệt
+0.216	0.588	0.572	vận thế khác nhau của cha và mẹ. Dương nhiên căn cứ mệnh bản của
+0.216	0.567	0.572	mệnh tạo để suy đoán hành hạn và cá tính của song thân sẽ không
+0.219	0.545	0.569	chuấn xác bằng trực tiếp dùng mệnh bàn của từng người để luận
+0.219	0.525	0.569	đoán, nhưng vẫn có thế tính ra được đại khái một số hiện tượng
+0.216	0.500	0.260	trong mệnh vận của hai người.
+0.271	0.478	0.517	Dưới đây là các ý tượng co bản của cung phụ mẫu tự Hóa
+0.214	0.456	0.043	LOC.
+0.212	0.345	0.576	có ý tượng "nhiều cha mẹ", tức là lúc nhỏ mệnh tạo từng có cha nuôi,
+0.216	0.325	0.078	me nuoi.
+0.268	0.302	0.524	(2) Lúc cung phụ mẫu tự Hóa Lộc, là ý tượng: tuy không giảu
+0.216	0.282	0.572	có, nhưng song thân có thể tự sống; dù mệnh tạo hết lòng phụng
+0.219	0.257	0.565	đưỡng, nhưng họ cũng có tiên dưỡng lão riêng. Nhưng lúc xuất hiện
+0.216	0.237	0.569	cách cục này cũng cung cấp cho mệnh tạo ca hội trăm tư phản tinh.
+0.216	0.213	0.331	tự hỏi mình đã hết lòng báo hiếu chưa?
+0.275	0.192	0.509	(3) Trường hợp cung phụ mẫu có Hóa Lộc [năm sinh], song
+0.216	0.172	0.565	thân nói chung sắc mặt vui vẻ dễ găn gũi, rất tự nhiên (có trao đổi
+0.212	0.125	0.152	KHAM THIEN BINGHI

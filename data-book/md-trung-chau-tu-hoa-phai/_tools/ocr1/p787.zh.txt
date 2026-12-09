@@ -1,0 +1,37 @@
+0.212	0.917	0.580	cach suy nghi cua ban than （cung Phuc dtrc thuoc tang tur duy tham
+0.216	0.895	0.576	sau）： dong thoi Hoa Ki lai nhap cung minh （tur hoa）， nbi mot cach di
+0.212	0.875	0.580	nghe thi ngubi phu nir nay kha "ty kir, noi mot cach khd nghe thi
+0.212	0.850	0.580	ngwoi phu nur nay la nguot tu tu. Do do, nhin o goc do menh Le
+0.212	0.830	0.320	ring vin de git mic la do o bin than.
+0.275	0.807	0.517	Bay gto ching ta thur xem xet tir goc do "Hoa Loc chuyen phi
+0.212	0.787	0.580	H6a Ki"， "Hoa Ki chuyen phi H6a Ki" de xem nguyen do va nhan
+0.212	0.763	0.580	qua khith quan he doi dai gita con chi vbi nguoi phu nir nay khong
+0.212	0.742	0.580	duoc tot. Cung tir nir ia can Dinh, khitn Thai Am Hoa Loc & cung
+0.219	0.720	0.565	quan l6c, can cung quan lic Nhim chuyen phi H6a Ki nhap Va Khis
+0.219	0.697	0.565	y cung phu mau: can Dinh, khien Cur MOn Hon Ki d cung thien di
+0.212	0.675	0.580	can cung thien di la Gihp chuyihn phi H6a Ki nhap Thai Duong d
+0.212	0.653	0.580	cung phic dirc, co the thay nguyin nhan la do cha me （tic do menh
+0.216	0.630	0.558	tao）， ket qud cuoi cing la do anh huong cia quan nifm va tinh cach
+0.271	0.612	0.517	Ki dtn, quan sht tinh hinh thc dong lin nhau giira vo ching.
+0.212	0.587	0.580	cing co the do tinh cach cia mfnh tqo mi quan he doil dhi cia hai
+0.212	0.563	0.580	nguoi khong duoc tdt dep: vi vay dimg o gke d0 menh I, trude ten
+0.212	0.543	0.580	menh tao nen tur dieu chinh, sou khi thay dsi guan nifm va hanh v
+0.212	0.520	0.580	cia ban thin moi co the duy tri stre khoe vh hanh phic gia dinh, neu
+0.212	0.498	0.580	khong, khong mGil quan he veil con cdi khong t0t, cubi cing con di
+0.212	0.477	0.216	din diin tinh trang !i hon，
+0.271	0.453	0.517	Ngodi ra, ve menh li, nguoi plu ne niy con c6 met difim khd
+0.212	0.430	0.580	dic bet, do lh cung phu mlu c Va Khic Hoa Ki fnam sinhl mi cung
+0.212	0.408	0.580	menh lai c6 Thien Ding tu Hoa Ki. Y tuong cia Va Khic cing oo the
+0.212	0.385	0.580	giti thich Ia thian minh, ban thi, cung minh oo Thien EXng tr H6a Ki. li
+0.212	0.362	0.561	y tuong: menh tao khing tin chuyen thin thinh, kiong c tin nguing.
+0.271	0.340	0.520	Tong hop nhing luan doin o trin, dimg o goc di menh li.
+0.212	0.318	0.357	phurong phap dieu chinh cai bidn nhu sau：
+0.271	0.295	0.520	Thay doi quan nifm, dftu chinh tam trang vi thui do cia bin
+0.212	0.273	0.580	than, phai c6 mot nhan sinh quan coi mnd hon. Nen tham gia hoat
+0.212	0.250	0.580	dong cong ich nhieu, vira lao "nhan" t6t cia doi trubc cho con cai.
+0.212	0.227	0.580	vira co co hpi mo rong quan he gita nguoi voi nguoi, va cing giup
+0.212	0.207	0.576	cho ban than cai thifn tinh cach cia minh. Thai d6 d5i vdi chong va
+0.212	0.183	0.576	con cai van cir quan tam, nhung khong nen chuyen gi cing nhing
+0.216	0.162	0.572	tay vao can thiep, no khong chi pha hing tinh than, nghicm trong
+0.216	0.140	0.572	hon, se khien cho tinh than tri thanh xa la, dan den su mat mat
+0.212	0.092	0.033	788

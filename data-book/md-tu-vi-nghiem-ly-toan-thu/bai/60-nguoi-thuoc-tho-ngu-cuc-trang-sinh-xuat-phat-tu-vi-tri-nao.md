@@ -1,0 +1,18 @@
+## Người thuộc Thổ Ngũ Cục Tràng Sinh xuất phát từ vị trí nào?
+
+*Tử Vi Nghiệm Lý Toàn Thư — Thiên Lương* — **Sách bổ trợ.** Khi nội dung mâu thuẫn với sách chuẩn *Tử Vi Đẩu Số Tân Biên* (Vân Đằng Thái Thứ Lang) thì **theo sách chuẩn**; sách này chỉ dùng để bổ sung những chỗ sách chuẩn không nói tới.
+
+Số Tử Vi của mỗi cá nhân có thể nói căn bản do chính 3 vòng Lộc Tồn Thái Tuế và Tràng Sinh phác họa được mệnh danh là tam tài hoạch định. Thiên Can ban phát Lộc Tồn, Địa chi nung đúc tự thế nạp âm vạch lối hành động.  
+Biết rằng vòng Tràng Sinh được ấn định vị trí xuất phát tùy cục diện của Mệnh như:  
+Thủy nhị cục thì Trường Sinh bắt đầu hướng đi từ cung Thân, Mộc tam cục lấy cung Hợi, Kim tứ cục nhằm cung Tỵ, Hỏa lục cục chỉ cung Dần nghĩa là 4 hành chính, Kim Mộc Thủy Hỏa do 4 sinh xuất phát. Còn Thổ ngũ cục được cho đứng chung với Thủy mà Thổ cũng đứng đó thành ra đảo ngược Thổ phải sinh xuất cho Thân. Không còn ý nghĩa tam hợp cục sinh đóng vai hậu cần bồi đắp cho chính để đấu tranh trường tồn.  
+Vậy trường hợp thổ ngũ cục nên quyết định Tràng Sinh xuất phát ở vị trí nào?  
+Theo luật ngũ hành sinh khắc cho biết Thủy sinh Mộc, Mộc sinh Hỏa, Hỏa sinh Thổ.  
+Vậy Hỏa cung phải là nơi điều động sinh cho Thổ cục. Hỏa có hai cung Ngọ và Tỵ. Tỵ đã đóng góp phần cho Kim tứ cục. Phải chăng chỉ còn 1 Ngọ. Với sinh lực dồi dào, ngôi vị cửu ngũ cao đẹp nhất trong địa bàn thuộc Thái Dương quang minh, hai chữ Ngọ môn lộng lẫy, chiếu tỏ chánh danh góp cả hai mặt âm dương thuận hay nghịch lý, vừa trúng tư cách của Thổ ở vị trí trung ương theo Hà Đồ.  
+Đối với 4 hành Kim Mộc Thủy Hỏa, Trường hợp thuận lý (Dương nam, Âm nữ) đi xuôi. Trường Sinh ở Tứ sinh, Đế Vượng ở Tứ chính. Trái lại nghịch lý (âm Nam, dương Nữ) Trường Sinh đổi đến Tứ chính, tức là mượn nhờ ý chính thì Sinh và Vượng không được hưởng đầy đủ đúng mức. Chỉ còn Mộ cung đầy đủ ý nghĩa chỉ khi nhắm mắt an nghỉ họa chăng được mãn nguyện nơi mộ địa.  
+Nói chung Thổ cục rất hợp lý cho người tứ mộ, ảnh hưởng nhiều hay ít tùy theo thuận hay nghịch lý.  
+Hán Cao Tổ Lưu Bang tuổi Giáp Ngọ sanh ngày 13 tháng 11 giờ Ngọ.  
+Hàn Tín tuổi Giáp Tuất sinh ngày 5 tháng 11 giờ Ngọ.  
+Hai người Mệnh Thân đều nằm ở Ngọ, cùng tuổi Giáp nên đồng Thổ ngũ cục. Người tuổi Ngọ tứ chính, đắc Thái Tuế nhập mệnh. Người tuổi Tuất tứ mộ, chỉ là vị trí Bạch Hổ, hơn kém thấy ngay ở điểm đó (vòng Thái Tuế). Cùng hưởng Lộc Tồn tuổi Giáp nhưng Giáp Ngọ Can sinh Chi, lấn hơn Giáp Tuất Can khắc Chi quá xa (vòng Lộc Tồn). Điểm thứ ba Trường Sinh, nếu ghi theo Thủy Nhị cục cũng như Thổ Ngũ cục đồng ở thân phải đi thì 2 người cùng Thai nhập Mệnh. Phúc Đức được Trường Sinh nhưng Triệt và Đế Vượng lọt xuống Di. Trái lại lấy Trường Sinh để ở Ngọ tức nhập Mệnh. Tràng Sinh này bồi đắp hai người khác nhau.  
+Với tuổi Ngọ tứ chính, Tràng Sinh tô điểm cho Đế Vượng ở cung Quan (Tuất) khác với tuổi Tuất tứ mộ, Tràng Sinh nhập với Hoa Cái cũng ở cung Quan (Tuất). Một đằng tuổi tứ chính Kim Mệnh đắc Đế Vượng, Tràng Sinh tạo ngôi vị quý báu lâu dài. Một đằng tuổi tứ mộ được Hoa Cái, Tràng Sinh chỉ tô điểm cho đương danh vang nức tiếng, nhưng vì Hỏa Mệnh khắc Hoa Cái nên không lâu dài.  
+Theo sự trình bày 2 lá số cho thấy cách điểm Tràng Sinh của Thổ cục mới vị trí ở cung Thân cùng với Thủy cục đem lại kết quả Thai nhập Mệnh cho 2 nguời không hợp lý trái nghịch hẳn bản thể cá nhân. Đem Thai giáp vào Tử vi cư Ngọ Thái Tuế khác gì đem mực đen bôi lem tờ giấy trắng, vẽ lên một hôn quan ngọa triều. Liêm Tướng vướng Thai còn gì tư cách ngôi vị nguyên nhung chinh đông dẹp bắc, kỷ luật nghiêm minh.  
+Vậy Tràng sinh của người Thổ cục nên an ở đâu cho trúng vị trí?

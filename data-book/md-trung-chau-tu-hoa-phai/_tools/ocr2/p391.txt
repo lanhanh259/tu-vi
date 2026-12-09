@@ -1,0 +1,38 @@
+0.308	0.918	0.390	Có thể dùng để luận đoán về cha, khi cha không còn thì đại biêu cho
+0.308	0.897	0.390	bản thân nam mệnh; nữ mệnh thì lãy Thái Dương làm đại biếu cho
+0.308	0.875	0.292	chống, khi chống không còn thì đại biểu cho con trai.
+0.349	0.854	0.346	(5) Nếu Thái Dương tọa mệnh ở cung vượng, nam mệnh: tính
+0.308	0.832	0.390	tinh hảo sảng, ưa thích thi ân, làm việc thiện, chí khí cao ngạo, thông
+0.308	0.810	0.387	minh lanh lợi, có tâm nhìn về cục thế và tích cục truy cầu sự trác việt.
+0.305	0.788	0.392	kiêu ngao tự tôn. Nếu tọa ở cung hăm thì làm việc có đầu không
+0.308	0.766	0.390	đuôi, sức bên không đủ, trước siêng sau lười, cầu học nhưng học
+0.308	0.744	0.346	không sảu, cũng có hàm ý hảo nhoáng mà không có thực chất.
+0.349	0.722	0.349	Thái Dương tọa mệnh ở cung vượng nữ mệnh: tính cách
+0.308	0.699	0.387	trinh liệt, hảo sảng, có khí khái đàn ông, phần nhiều là người thông
+0.308	0.677	0.387	minh tài trí, có thể tranh cao thấp và có ưu thể trong nghề nghiệp.
+0.308	0.655	0.390	hơn nữa còn mẫn tuệ tốt bụng, phúc lớn, độ lượng. Nếu tọa ở cung
+0.308	0.631	0.390	hăm, tính tinh hấp tấp, lao tâm, thánh công nhiều mà thất bại cũng
+0.308	0.611	0.387	nhiều, vất vả, siêng năng nhưng nhiệt tỉnh sôi nỗi nhất thời, con
+0.308	0.589	0.213	đường tình cảm cũng nhiêu chao đảo.
+0.349	0.567	0.064	Hình thái:
+0.349	0.544	0.269	(1) Dáng người hùng trăng, mặt vuỡng hơi tròn.
+0.349	0.525	0.331	(2) Bộ vị co thế đại biều là tròng mất, tim mạch, đại trường.
+0.349	0.503	0.069	Vị trí địa lí:
+0.346	0.481	0.349	Lâu cao, những vật thế nhỏ ra như tháp bằng sắt (trụ điện
+0.305	0.458	0.231	lớn, trụ thu phát sộng-.), cột điện cao áp.
+0.346	0.436	0.123	Kiến lập quan niệm:
+0.346	0.418	0.349	Lấy giò để nói, giò Tĩ là 11 giờ đèm đến 12 giò 59 phút ngày
+0.308	0.394	0.390	hôm sau, còn giò Sửu là từ 1 giò đến 2 giò 59 phút, còn lại cứ vậy mà
+0.308	0.374	0.387	suy ra thì có thể tưởng tượng ra độ sáng của Thái Dương (mặt trời), cho
+0.308	0.352	0.387	nên Thái Dương ở vào cung ban ngày là vượng (miếu, vượng là các sao
+0.308	0.328	0.387	ở vào trạng thái tốt nhất); còn ở vảo cung ban đêm là hãm địa (lạc hăm)
+0.308	0.308	0.390	là các sao ở vào hoàn cảnh không thích họp, có thế khiến cho cát tinh thì
+0.308	0.288	0.344	vô lực, hung tính thì tăng tính hung, khuyết điểm dễ xuất hiện).
+0.346	0.266	0.351	Lúc Từ Vi ở cung Tỉ, thì Thái Dương nhập cung Dậu, là mô |
+0.308	0.244	0.387	thức tổ hợp "Thái Dương, Thiên Lương" - Lúc Từ Vi ở cung Ngo, thì
+0.308	0.221	0.387	Thái Dương ở cung Mão, cũng là tố hợp "Thái Dương, Thiên
+0.305	0.200	0.390	Lương". Thái Dương ở cung Mão nhiệt lực nhất định mạnh hơn ở
+0.308	0.178	0.387	cung Dậu, cho nên lúc luận giải mệnh bản, các bạn không thế vi đều
+0.308	0.157	0.387	là tố hợp "Thái Dương, Thiên Lương" mà đưa ra luận đoán giống
+0.305	0.113	0.079	THIÊN CƠ LUẬN
+0.669	0.106	0.021	391

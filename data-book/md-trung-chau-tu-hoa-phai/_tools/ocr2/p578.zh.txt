@@ -1,0 +1,38 @@
+0.308	0.919	0.385	dinh duoc hay khong, tirc la co difu kifn thirh nguoi giau c6 hay
+0.308	0.897	0.385	khing Phuong thire Jufn gili rat don giin, liy cung tai bech phi to
+0.308	0.875	0.208	hoa dE xem tifn bac biti hoa thE nbo.
+0.349	0.852	0.346	Lay truong hop cung tai boch phi Hoa Loc nhip cung menh
+0.308	0.830	0.387	iam vi du. boi vi sau khi tin vao thi theo chifu thuin tro vE cung
+0.308	0.808	0.385	menh, la y tuong: minh tao co ding, sau khi huing thu khoin tien
+0.308	0.786	0.385	nay con mang lai difu tot cio ban thin minh tgo, throng ding het
+0.308	0.766	0.385	ma khong dE dhnh. Kit ciu niy co thf col th difn hinh cia mlu
+0.305	0.744	0.387	ngwoi co tien, nhumg khong co nghis dhy Ih cich cuc cia ngwoi gihu
+0.308	0.722	0.385	c6. Duong nihitn lic niy cung tii bach phi xult H6a Quyin, Hoa
+0.308	0.699	0.385	Khoa, va Hoa Ki nhip vio ck cung nio do se bifu thi quan nitm
+0.308	0.677	0.382	ding tien, vi nhing cinh ngs mi menh tao sf glp tiep tuc sau nay，
+0.308	0.655	0.385	NEiu vi tri cin H6a Quyin, Hbs Khoa, va H6a Kj d5i umg voi cung c
+0.308	0.631	0.385	su uoe thdc, thi mfnh to sau khi di hudng thu mgt caich Ling phi, itl
+0.308	0.611	0.385	nhifu vin cin mot s5. Nin nhe, si hba ml khing xem xet moil quan
+0.308	0.589	0.385	he giis nhom “Le Ki" voi nhdm "Quyen Khoa" thi khong thiy
+0.308	0.566	0.382	dupc tinh lien quan nhin qui cin lich trinh minh vin, ding phuong
+0.308	0.545	0.323	thiic nay dE xemn ti hba mnoi c6 thf tim ra dip an chinh xic
+0.346	0.524	0.344	Tir gisi thich o trin cho ehijy. co thf kitimn tifn hay co tien vbo
+0.308	0.502	0.382	vin chua phai lh nguoi co tien, vi sau khi tifn vao, tieu xai chc thcr se
+0.308	0.480	0.382	Iim cho tifn "nhap kho" gitiza duing bi het sach, thjm chi con gay rol
+0.305	0.458	0.387	tinh trang in trude trh sau. Do d6 trong difm quan sit vin "phd" l
+0.305	0.436	0.385	tien phai "nhip kho" mbi dupc. Trong Ti Vi Dfu S5 Ti Hoa phii
+0.308	0.416	0.382	cung difn trach lh "chi kho cull cing cho nen thong thubng hic
+0.308	0.392	0.382	mudn dua ra Juin dinth mdt ca nhin c6 phli thft sur co ten hay）
+0.305	0.372	0.385	khong, phai liy cung dien trach lam tieu dich, xem co dugc tai l0g
+0.305	0.348	0.385	khong, Ngoal ra, do xh hl hifn dpi thuing xay ta bitn ding ratl
+0.308	0.325	0.382	nhitu ing chi cing ti bi phs sin thi sin thjt sur khong con den mot
+0.308	0.306	0.382	ding mi ho vin co thE titu xii l6n, trong trong tinh trang nay，. khong
+0.308	0.285	0.382	the lay cung dien trach dE lujn dinh vin "phi" cia ho, ma phai tim
+0.308	0.263	0.374	cung ki thic vi giao Juu tien byc, moi biet dupe tinh hinh ben trong-
+0.346	0.241	0.341	Trube da timg noi cung tai bach li con duing tifn vao, muGin
+0.308	0.221	0.382	biet con duing niy c6 thing. su6t khing, ngubn tifn c6 d6i dho
+0.305	0.197	0.385	khong, thi phai lay cung phic dirc lam trong ditm dE quan sit. Cung
+0.308	0.177	0.382	phiic dire la khoi niem trudc kini c6 ding thc, con lh bifu trung cho
+0.305	0.153	0.385	nang huc cia moi truing lam vikc, neu nhin 6 goe d6 cia nguoi di
+0.305	0.106	0.021	578
+0.490	0.113	0.200	TRING CRAI TE VI DAN SO-T / HOA PHAI

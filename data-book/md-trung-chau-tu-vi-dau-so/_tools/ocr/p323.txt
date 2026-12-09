@@ -1,0 +1,33 @@
+0.168	0.935	0.341	vỗ, có thể ở nước ngoài lập nghiệp.
+0.240	0.919	0.601	Phá Quản có Kinh Dương, Đà La, Hòa Tinh, Linh Tinh đồng
+0.168	0.899	0.673	độ, chủ vẽ xuất ngoại phần nhiều bị phá tán, thất bại, không bằng
+0.166	0.877	0.677	phát triến ở quê hương: nếu không sẽ mất công vô ích, uống phí
+0.166	0.854	0.230	công sức bôn ba vất và.
+0.236	0.837	0.609	Phầm Phá Quân ở cung thiên di, xuất ngoại đều chủ vẽ ít
+0.164	0.815	0.656	duyên với người, chỉ có trường hợp Từ Vi và Phá Quân là ngoại lệ.
+0.236	0.794	0.607	Phá Quân cũng không ưa có Văn Xương hay Văn Khúc hội
+0.162	0.773	0.680	hợp, là hàn sĩ lang thang. Nếu Phá Quản có Văn Xương và Vũ Khúc
+0.162	0.752	0.680	đồng thời hội chiếu, thì cuộc sống lang bạt giang hố, viễn du trùng
+0.160	0.728	0.205	dương để mưu sinh.
+0.232	0.710	0.610	Nếu Phá Quản có Liêm Trinh và Thiên Tưởng vây chiếu, gặp
+0.160	0.688	0.682	Văn Xương và Văn Khúc, thì ở nơi xa kiếm tiền bằng ẩm nhạc hoặc
+0.158	0.667	0.103	văn nghệ.
+0.228	0.627	0.396	(15) Ảnh hưởng của các sao phụ, tá, sát
+0.226	0.581	0.251	- Vân Xương Vân Khúc
+0.230	0.563	0.544	Gặp sao cát thì phát đạt, thêm sát tinh thì thiếu yên ổn.
+0.230	0.539	0.616	Văn Xương, Văn Khúc Hóa Kị ở cung thiên di, ở nơi xa có
+0.156	0.517	0.326	khả năng mất trộm, hoặc phá tài.
+0.224	0.476	0.191	• Tả Phụ, Hữu Bật
+0.226	0.453	0.390	Gặp sao cát thì chủ vẽ có nhiều trọ lực.
+0.226	0.432	0.620	Thêm các sao sát, hình, kị, thì trái lại, sẽ chủ vẽ có tiểu nhân
+0.152	0.410	0.324	cạnh tranh, bị điều tiếng thị phi.
+0.222	0.368	0.261	- Thiên Khôi, Thiên Việt
+0.224	0.347	0.622	Ở nơi xa chủ vẽ gặp quý nhân phù trợ: hoặc chủ về nhờ thích
+0.148	0.323	0.682	ứng phong tục, tập quán của nơi xa đó nên dẫn đến việc phát phúc.
+0.224	0.300	0.624	Gặp các sao sát, ki hình, hao, trái lại sả chủ vẽ làm việc phí
+0.150	0.281	0.263	sức, nên nhập gia tùy tục.
+0.218	0.239	0.218	- Lạc Tốn, Thiên Mã
+0.224	0.214	0.624	Gập sao cát, thi ở nơi xa có thế kinh doanh và trở nên giàu có.
+0.148	0.193	0.514	Nếu gặp sát tinh, hung tinh thi ít duyên với người.
+0.144	0.146	0.041	336
+0.474	0.148	0.370	TRUNG CHÀI TƯ VI BÂU BỐ - TAM HỘP PHẢI

@@ -1,0 +1,34 @@
+0.223	0.920	0.584	lay tuong, tiic huong len nguyen cuc de lay tuong, vi nguyen cuc la
+0.227	0.898	0.580	"thien"， day goi la "thien nhan hop nhat”. Nfu lic nay mang nguyen
+0.223	0.875	0.584	cuc tien thien de sang mot bin khong ding din, khong nhimg se roi
+0.223	0.855	0.584	loan, ma ve nguyen tac cing se diEn bien thanh cuc dien "vi phip vo
+0.223	0.832	0.063	thien".
+0.283	0.810	0.524	Vi vay, lic lujn doin tam ban nhat dinh phai theo trinh tu va
+0.223	0.787	0.584	phuong phap phan biet the dung. Tren thuc te von khong xay ra tinh
+0.223	0.767	0.487	trang tir hoa tuong Loc, Quyin, Khoa, Ki phi xuat loan xa.
+0.279	0.743	0.528	Tom Iai, lic vin dung lusn dodn, luu nien khong chi phai
+0.223	0.720	0.584	tham khao nguyen cuc tien thien ma thoi, ma con phai dung hop voi
+0.223	0.698	0.584	nguyin cuc, dung phai quy ve the, sau d6 Isy “dja" lam moi gioi，
+0.223	0.678	0.584	moi co the lugn doan hoan chinh ve "tien nhan hju qua" cua tinh
+0.219	0.653	0.580	Ainh xay ra trong menh J. Day la nguyen tac rat quan trong trond
+0.219	0.635	0.149	Kham Thien mor
+0.286	0.590	0.119	Vidu thuete
+0.286	0.565	0.520	Minh tao noi, ndim nay di xdy ra cai vi mly Tan, phian nhieu
+0.227	0.543	0.580	Ia do doi tuong gay go trurdc. Khong biet co phai vi luu nien nam nay
+0.223	0.520	0.584	d cung Sin cd Cu Mon ton thu? Hay la vi Van Xuong Hoa Ki o cung
+0.223	0.498	0.584	no boc cia Juru nien? Hai thang gin day. cil vi dt doi. Khong biet
+0.223	0.477	0.483	nen xem Iuru nguyet ban hay luru nitn ban？ （Xem hinh 45））
+0.717	0.432	0.078	BINHH THAN
+0.375	0.408	0.089	Vin Xoowe Kioe
+0.227	0.295	0.141	OLAN LOC TAN MAO
+0.658	0.297	0.145	PHUYNIDE MAU TUAT
+0.662	0.273	0.063	Tate Pa|
+0.238	0.228	0.197	HEN TRAC CANI DAN PHCC DC！
+0.450	0.228	0.130	TAN SUU PIV MAL
+0.606	0.228	0.097	CANHTI MENI！
+0.758	0.230	0.041	KHOI
+0.234	0.203	0.067	Tite Teieg
+0.491	0.158	0.048	H.45
+0.286	0.137	0.520	Minh tao la durong nam, sinh nam Binh Ngo, lai nhan cung o
+0.227	0.098	0.156	KHAM THIEN BE NGHI
+0.766	0.093	0.033	703

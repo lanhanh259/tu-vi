@@ -1,0 +1,35 @@
+0.115	0.930	0.758	su nghiep cang lon thi tai loc cang aor udu.teu sue wswr ooan tai
+0.116	0.911	0.755	Phu cua ngurdi nay. khong the chi nhin xem anh ta co tich luy hay
+0.116	0.888	0.757	khong ma tai san cua anh tathuong thuongcunga vonhengcu
+0.117	0.853	0.084	cong "
+0.199	0.844	0.674	Vi Khuc Hoa Loc ma co tir sat tinh dong do. chu vi liy lar
+0.116	0.816	0.757	nghe, cong nghe de kiem tien. Lam an tot, nen nguon tien tai khing
+0.117	0.792	0.758	thieu, co dieu neu nghi huru thi khong co thu nhap,do do can phan
+0.117	0.767	0.758	chu y tich Iay. May ma Vi Khdc co ban chalk Bio） quan li ai chnh
+0.118	0.744	0.759	trie phi cung tai bach gud tham te, neu khrong, phan nhieu devu coneh
+0.117	0.712	0.049	liy：
+0.199	0.698	0.678	Vi Khuc Hoa Loc rat ki co Van Khic Hoa Ki hpi hop. se chu
+0.117	0.673	0.760	ve nghe nghiep chinh thirc thi co the kiem tien, nhumng dau tur at sibi
+0.116	0.647	0.521	ton that, do do vifc tich liy se giam di nhieu.
+0.199	0.623	0.676	Nir menh khong ua Vi Khic Hoa Loc, chu vE lam manh
+0.117	0.597	0.246	them ca hpi doc than.
+0.195	0.551	0.680	"Vi Khic, Thien Phi" d hai cung Ti hoac Ngo, ma Vi Khuc
+0.117	0.526	0.760	Hoa Loc, la ket cau tot lanh. Hon nira, con cd Loc Tan dong do hoar
+0.117	0.501	0.678	vay chieu， "Loc tring difp" nen ngu6n tien tai cang vuong.
+0.199	0.475	0.678	Cung tai bach la Liem Trinh dbc tpa, hoi Hba Loc. gibi qguan l
+0.115	0.450	0.764	tai chinh, cing so truong lgi dung cia cai de kiem tien （lay tien de
+0.117	0.427	0.760	kiem tien, rat la an nhan, thurong thurong con durgc nhieu）. 0 oung
+0.117	0.403	0.421	Dain gip "Loc tring diep" la kha tot.
+0.197	0.376	0.680	Cung su nghiep la "Tir Vi, Thien Turdng". chi vE wa hop lai
+0.115	0.353	0.762	voi ngvoi khac, ma ban than menh tao thi o dia vi lanh dao. O oung
+0.115	0.330	0.760	Tuat Bap "Loc tring difp" cing kha tat. （Tom lai， "Vi Khuc. Then
+0.115	0.303	0.752	Phir d cung Ngo la kha tot, nhumg d day chi nbi vE tien bac cua call.
+0.195	0.278	0.680	Tinh he nay cain phai quan sat ki xem Van Khic Hba Kio cung
+0.115	0.257	0.719	de nao, thuring thuing khuyet diem co bancia menhcuc laodo
+0.192	0.205	0.681	"Vi Khic, Tham Lang” dong do o hai cung Siru hohc Mu
+0.112	0.181	0.760	Vi Khic Hoa L6c, Tham Lang Hoa Quyen, nhumg at si o km
+0.112	0.158	0.765	Devms, dong ds hoac bl Kin Davong Ba La chted te Conk x
+0.112	0.132	0.759	nBhiep la "Ti Vi, That sar' dong d6 voi Da La, hoac co Kinh Dmg
+0.112	0.108	0.761	Da La.Biao hoi. Cung tai bach i"Liem Trinh, Pha Quin" br Dale
+0.111	0.086	0.445	hei chieu, hoac Kinh Duong hoi chieu.
+0.112	0.045	0.251	KHAM THIEN GLM BI CAP

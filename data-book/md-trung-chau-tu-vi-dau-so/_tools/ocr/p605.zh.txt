@@ -1,0 +1,69 @@
+0.211	0.935	0.140	• Dich nghia：
+0.215	0.912	0.644	Van Xuong, Vin Khic, ngubi sinh nam Ki, Tan, Nham, den
+0.137	0.891	0.679	van han & cung Thin hay cung Tuat, chi ve co tai nan sing nudc.
+0.209	0.869	0.117	-Chu giai：
+0.211	0.844	0.647	Ding ra day la noi Vi Khic va Vin Khic song Hba Ki, chi
+0.136	0.825	0.226	vE co tai nan bat ngo.
+0.207	0.780	0.158	-Nguyen van：
+0.214	0.758	0.351	昌曲廉贞于已亥，遺刑不善且虚夸，
+0.209	0.735	0.614	Xuomg Khic Liem Trinh wu Ti Hoi, tno hinh bat thien tha hue khoa.
+0.205	0.713	0.144	- Dich nghia：
+0.209	0.690	0.652	Van Xuong, Van Khic, Liem Trinh & hai cung Ti hoic Hoi, bi
+0.133	0.669	0.485	"hinh khac" khong lanh, ma con khoa truong.
+0.205	0.646	0.119	-Chi giai：
+0.207	0.623	0.652	"Liem Trinh, Tham Lang” d hai cung Ti hoac Hoi, gip Van
+0.133	0.601	0.491	Xurong hoic Van Khic Hba Ki. （Xem hinh 239）
+0.136	0.559	0.051	MENH
+0.289	0.560	0.107	T PHU MAU
+0.452	0.559	0.039	NGO
+0.489	0.560	0.099	PHGCDVC
+0.636	0.559	0.150	MUI DIEN TRACH
+0.795	0.560	0.060	THAN
+0.136	0.546	0.109	Lto Trinh ham
+0.329	0.545	0.119	F Mon Murpmg （Lo
+0.499	0.547	0.129	Thita Toong nhdn
+0.682	0.546	0.123	Thien Bdng neomg
+0.136	0.534	0.109	Thai Lasg ham
+0.329	0.536	0.051	hito Kh
+0.682	0.533	0.119	Tbila Luvong ham
+0.138	0.523	0.101	Vin Xuong （Ki）
+0.682	0.523	0.043	DA La
+0.682	0.511	0.064	Hou Tinb
+0.133	0.491	0.088	HUYNHDE
+0.267	0.491	0.043	THIN
+0.310	0.488	0.193	Am nam, sinh nam TAn
+0.677	0.491	0.095	SVNGHIPP
+0.813	0.492	0.045	DAU
+0.136	0.477	0.094	Thdl Am mhdn
+0.318	0.472	0.107	Thiy nhi cuc
+0.688	0.477	0.092	Vo Khicnrms
+0.688	0.467	0.084	Tbli Satnhan
+0.682	0.454	0.062	Loc Tdn
+0.682	0.443	0.113	Van Khdic （Khoa）
+0.133	0.421	0.072	PHU THE
+0.265	0.421	0.041	MAO
+0.682	0.423	0.088	GIAO HOU
+0.801	0.424	0.054	TUAT
+0.133	0.408	0.103	Thita Pha binh
+0.682	0.411	0.168	Thai Duong hem （Quytn）
+0.136	0.396	0.064	Linh Tinh
+0.682	0.398	0.082	Kinh Duomg
+0.131	0.352	0.057	TUNG
+0.269	0.351	0.041	DAN
+0.454	0.353	0.051	stn
+0.499	0.352	0.074	TATACH
+0.651	0.353	0.103	TI THIENDI
+0.819	0.355	0.035	HOI
+0.136	0.339	0.053	Hou Bl
+0.501	0.340	0.097	Thlln Camiku
+0.686	0.341	0.057	Thitn Ma
+0.138	0.326	0.064	Thitn Vier
+0.499	0.328	0.051	TA Phu
+0.454	0.276	0.080	H.239
+0.201	0.233	0.164	-Nguyen vin：
+0.209	0.210	0.214	昌曲禄存，尤力奇将，
+0.205	0.188	0.343	Xuong Khic Lfc Ton, uuruwiki dic.
+0.201	0.166	0.156	- Dich nghia：
+0.205	0.144	0.501	Van Xuong, Van Khic, Loc T6n, rat la dic biet.
+0.474	0.108	0.387	TRUNG CHAU TO VI BAU SO-TAM HOP PHAI
+0.127	0.098	0.045	610

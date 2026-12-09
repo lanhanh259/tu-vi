@@ -1,0 +1,37 @@
+0.216	0.920	0.576	sinh lam y cir: gia thiet ngubi sinh nam Dan, Ngo. Tuat, thi cung
+0.216	0.898	0.572	Thin la nam thu nhat: gia thiet nguoi sinh nam Than, 1i, Thin, thi
+0.212	0.877	0.580	cung Tuat la nam thir nhat gia thiet nguoi sinh nam Hoi, Mao, Mui，
+0.212	0.853	0.580	thi cung Siru la nam thir nhat: gia thiet nguori sinh nim Ti. Dau, Stru.
+0.212	0.830	0.580	thi cung Mui la nim thir nhat; tinc la lay cung vi dja chi M6 Kh6 Iuc
+0.212	0.808	0.580	xung lam nim tieu han dau tien cua mot ngubi. NEu ching ta xem
+0.212	0.785	0.580	xet ki se thaiy co cho miu thuan. Liy nguoi sinh nam Din, Ngo. Tuat
+0.212	0.763	0.580	de lam vi du, nhimg nguoi sinh nam Din, nim Ngo, nim Tuat deu
+0.212	0.742	0.580	phai lay cung Thin Jam nam thir nhit cua vin trinh 10nim; nhug
+0.212	0.720	0.580	bat luin Ia nguoi sinh nim Dan hay nam Ngo, nim sinh ra chinh la
+0.212	0.698	0.576	bit dhu nim thir nhit, deu khong the doi din nim Thin de tinh la
+0.212	0.675	0.580	nam ther nhat, day Ja mot trong nhiing cho khong hop li cia phuong
+0.212	0.653	0.175	phap "lap tifu han".
+0.271	0.632	0.520	Ung dung cua tir hoa trong menh ban Tir Vi Dlu S8 la bat
+0.212	0.608	0.580	nguion tie thien can cia nim sinh; nfu la ngudi sinh nam Gidp Ngo.
+0.216	0.585	0.576	wiy liy to hoa cia can Gisp lim y ak Liem Trinh Hoo Loe, Phd Quin
+0.212	0.563	0.580	Hoa Quyin, Va Khic Hoa Khoa, Thai Duong Hoa Kj. Nhung nam
+0.212	0.542	0.580	Cidp Ngo do chinh Ia nam thi nhit cia van trinh, neu doi din nam
+0.216	0.520	0.576	Thin rbi quay lai ly thien can cia ndm Gifp Ngo dE bifu thi hanh vi
+0.212	0.498	0.580	tgo tac cho nim Thin la nam thir nhat, khong rhang rlt ki qudl, ma
+0.212	0.475	0.580	v'e can ban la khong co Ii Day Ia cho khong hop Ii the hal cia
+0.216	0.452	0.242	Pluong phap "Lip tifu han".
+0.275	0.430	0.513	Xin noi them, tie hoa cia menh bin nguyen cuc, tir hoa cia
+0.216	0.408	0.572	dai vin ban, tir hoa cia Juru nien bin la c tinh lien qudn mot mach；
+0.212	0.385	0.580	nhung neu Iiy tieu han ma sir dung ti hda cia Thai Tue luru nien
+0.212	0.362	0.580	Iim “dung". thi khong cich nao lusn giai duoc mot cach chinh xic
+0.216	0.340	0.576	va tinh tE doi voi vin the cua ban than menh tqo; sir dung phuong
+0.216	0.318	0.572	phap "lap tieu han"， khong nhimg khong caich nao img dung dugc
+0.216	0.297	0.572	tur hoa cua thien ban, ma lic Juan dodn tir hoa cia dai van va tu hba
+0.216	0.275	0.576	cia Thsi Tue luru nien cang se niy sinh mau thuin cuc Jonl Cho nen
+0.216	0.252	0.576	hien nay, cac Iuru phai Dsu S5 thuing ding phuong phap Thai Tue
+0.216	0.228	0.576	Iunu niin de luin doan vin the cia timg nim. Vi du. nam 2012 la nim
+0.216	0.207	0.576	Nham Thin, vfy lay cung Thin lam diem can cir, day cing la cung
+0.216	0.187	0.171	menh cia nhan ban.
+0.271	0.162	0.517	Sur lien quan gitra nguyin cuc, dai van, luru nien, luru nguyet
+0.216	0.142	0.576	Ia do tir hoa xuyen suot, vay moi co the tinh todn duoc qug tich cia
+0.491	0.098	0.301	TRLNG CHAL: TI YI DAU SO -TEHOA PHAI

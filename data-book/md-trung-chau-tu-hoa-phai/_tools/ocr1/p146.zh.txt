@@ -1,0 +1,35 @@
+0.212	0.920	0.454	vi xa hoi cua manh tao cing nho do ma dugc nang len.
+0.271	0.898	0.509	（4） Nhung vi H6a Quyin o cung huynh de, nen menh tac
+0.219	0.878	0.558	hitu nang luc hanh dong, thifu thue tiEn: phin nhieu con trong cay
+0.212	0.857	0.576	vio anh em. Muon biet anh em tro giup co thue chat hay khong thi
+0.212	0.833	0.576	phai xem tinh hinh Hoa L.oc, Hoa Ki va cung huynh de phi hoa nhu
+0.212	0.812	0.078	the nio.
+0.271	0.788	0.513	（5） Vi H6a Quyin d cung huynh de, tft nhien co tuong de fp，
+0.216	0.768	0.569	nen phin nhieu mnenih tao co anh trai hoac chi gai, ma khong phai la
+0.216	0.745	0.502	tnuing nam hay trubng nir （co the lh anh hay chi yfu mang）.
+0.275	0.725	0.509	（6） Ban chit cia Hon Quyin Ia "hoa"， chi vi co bitn dong
+0.212	0.700	0.572	nhark chong, nong bing. Truing hop Hoa Quyien & cung huynh de，
+0.216	0.612	0.572	“kho tfen"， tiep theo ditu （5）， ban than menh tao ditu do tien bac kha
+0.219	0.590	0.561	nhanb, vi vay phai co tin Iuru chuyin & trong "kho"， tit nhien cang
+0.219	0.568	0.561	e cda cai di sir dung. Dic blet Ia ngubi c6 Hoa Loc va Hoa KiInan
+0.216	0.545	0.572	sinh］ nhip "nga cung". phin nhieu khong can lo ling ve tien bac
+0.212	0.523	0.074	cia chi.
+0.260	0.502	0.528	（8） Tiep theo trin, neu thay Dia Khong, Dia Kip va H6a
+0.223	0.478	0.558	Juyin cing d cung huynh de, tinh hinh dieu do titn bac se moi lus
+0.219	0.457	0.561	cang it di, cing khG khin hon. Con thty Kinh Duong, Di La, thl vied
+0.208	0.432	0.580	dfieu do cang Kich Net. co ch chi mien cuing, ging guone, liy ding
+0.212	0.412	0.175	dong dhp dang tiy.
+0.301	0.388	0.457	Cung huynh de la cung vi khi s6 caa cung tat ich, co H
+0.245	0.368	0.513	vien. lh cha ve the chit manh me deo dai, co thE chiu dung su
+0.216	0.345	0.572	kich tir ben ngoii cia H6a Ki thuong thuing con co Iue de khang
+0.216	0.323	0.193	dci voi tai hei bit ngo.
+0.268	0.300	0.520	（10） Cung vi khi si cia cung tat ach cling la cung ding de tim
+0.216	0.278	0.572	heu tam tur siu kin. Hoa Quyin o cung huynh de. chi ve tam tu sfu
+0.219	0.257	0.561	Kin cta menh tao vin tfc mot caich mau le. trong d6 menh tao con a
+0.223	0.235	0.554	ii vong tu lap tu cuong, vay do phain diu di len （nhung nhimg k
+0.216	0.212	0.572	vong va y do cia minh tao se kh6 thue hien, vi Hoa Quyin d "tha
+0.216	0.190	0.401	cung' nen sic tuing tuong Iom hon lyc tao tic）.
+0.268	0.168	0.520	（11） Cung huynh de o giira cung menh va cung phu the, la
+0.216	0.147	0.572	cau noi gia menh tao voi ngwbi phoi ngiu. co Hoa Quyin, la chi ve
+0.212	0.102	0.152	KHAM THIEN BI NGHI
+0.743	0.095	0.037	147

@@ -1,0 +1,34 @@
+0.204	0.932	0.343	Hợp lộc uyên ương nhất thể vinh.
+0.201	0.905	0.154	- Dịch nghĩa:
+0.205	0.884	0.665	Hợp hai sao lộc thành một cắp uyên ương, chủ vẽ mội đa
+0.125	0.855	0.109	vinh hoa.
+0.201	0.833	0.127	- Chú giải:
+0.205	0.812	0.663	Lộc Tổn hoặc Hóa Lộc cùng thủ cung phu thê, hay một seo
+0.121	0.785	0.359	lộc ở tam phương đến hội hợp.
+0.201	0.735	0.175	- Nguyên văn:
+0.205	0.713	0.284	t FE te 11, M*E&#M.
+0.207	0.690	0.413	Lộc cư nô bộc, túng hữu quan dã bôn tri.
+0.203	0.664	0.154	- Dịch nghĩa:
+0.205	0.640	0.581	Sao lộc ở cung nô bộc, dù có làm quan cũng bôn ba.
+0.203	0.613	0.123	- Chú giải:
+0.207	0.592	0.660	Ở đây là nói Lộc Tôn, không phái Hóa Lộc. Hể Lợc Tôn ở
+0.125	0.567	0.739	cung nô bộc tất sẽ bị Kình Dương và Đà la giáp cung ma Kinh
+0.125	0.544	0.737	Dương tất sẽ ở cung thiên Di, còn Đà La tất sẽ ở cung sự nghiệp Ha
+0.123	0.518	0.743	sao này tất cũng sẽ đồng thời chiếu cung mệnh. Chủ vẽ bôn ba là v
+0.125	0.493	0.483	cung mệnh bị Kinh Dương và Đà la chiếu.
+0.207	0.446	0.197	Khoa Lộc Quyền
+0.201	0.422	0.169	- Nguyên văn:
+0.205	0.398	0.308	#tx#**##^+.
+0.205	0.372	0.588	Khoa Lộc Quyền hội thủ thân mệnh, xuất tướng nhập tưởng
+0.201	0.350	0.152	- Dịch nghĩa:
+0.203	0.326	0.651	Gặp "Khoa Lộc Quyền" thú cung thân hay cung mệnh lim
+0.121	0.304	0.256	quan văn lẫn quan võ.
+0.199	0.280	0.126	- Chú giải:
+0.201	0.253	0.566	Dây là nới "gặp Hóa Lộc, Hóa Quyến, Hóa Khoa".
+0.198	0.208	0.171	- Nguyên văn:
+0.201	0.184	0.303	КHMАA#4,7#H*.
+0.202	0.158	0.488	Hóa Lộc Lộc Tôn giáp thân mệnh, bết quý tác phú
+0.197	0.140	0.152	- Dịch nghĩa:
+0.199	0.113	0.647	Hóa Lộc và Lộc Tôn giáp cung thân hay cung ranh lang
+0.118	0.093	0.380	quý thì cũng phú. (Xem hình 244)
+0.120	0.051	0.247	NHÂM THIÊN GIÁM BÍ CÁP

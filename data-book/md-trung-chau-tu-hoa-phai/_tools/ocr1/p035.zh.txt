@@ -1,0 +1,30 @@
+0.212	0.918	0.294	2.1.MENH BAN NGUYEN CUC
+0.271	0.878	0.520	Tir Vi Dau S6 co nhieu luru phai, mbi phai co mot s6 sao cach
+0.208	0.857	0.584	an hoi khic nhau; ngay ca cac chi phai trong he Bic phai Ti Hoa Tir
+0.212	0.835	0.580	Vi Diu S6 cang co nhieu cha dai dong tleu di. Vi vay ching ta phai
+0.212	0.812	0.580	mat mot it thoi gian de tim hitu lai van de nay. Do bo sach nay danh
+0.212	0.790	0.580	cho nguoi it nhitu da bitt ve Tir Vi Dau S6, nen o day chiing toi chi
+0.208	0.768	0.584	trinh bay van tat nhimg diem can chi j va co su khac biet giia cac
+0.212	0.745	0.580	mon phsi. Ban doc nao chua bift gi ve Tir Vi Dfu S6, xin doc them o
+0.212	0.722	0.580	Nghitn cin Tinh mfnh hoc va Trung Chau Tie Vi Dlic S6'- Tam Hop phai
+0.208	0.700	0.126	cua ching toi.
+0.271	0.658	0.212	2.1.1. Menh ban co ban
+0.271	0.620	0.520	Chiing ta ghi 12 dja chi vio cdc cung thuin theo chftu kim
+0.212	0.597	0.580	ding ho （Ti, Siru, Din， ... Tuit, Hoi ）. Khoang trbng o gitra cac ban
+0.212	0.575	0.580	dfen ho ten, cuc nga hanh, Am duong nam nt, nim thing ngay gio
+0.212	0.553	0.223	sinh, tr hoa. （Xem hinh 2）
+0.465	0.513	0.033	NGO
+0.610	0.515	0.033	MGT
+0.743	0.515	0.045	TIAN
+0.320	0.450	0.037	THN
+0.751	0.450	0.033	DAU
+0.320	0.387	0.041	MAOl
+0.747	0.385	0.037	TuAT
+0.323	0.322	0.037	DAN|
+0.465	0.322	0.030	stu
+0.483	0.253	0.041	H.2
+0.275	0.217	0.130	2.1.2. Giir sinh
+0.275	0.178	0.517	Theo Am lich, tir 23 gio （tic 11 gic dem）. phai xem la bat dau
+0.212	0.155	0.580	gio Ti, cing la thoi diem bit dhu mot ngay moi. Vi viy tir
+0.212	0.112	0.026	36
+0.494	0.118	0.297	TRUNG CHAUTE VI DAUSO -TICHOA PHA

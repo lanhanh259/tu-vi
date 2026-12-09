@@ -1,0 +1,39 @@
+0.215	0.938	0.177	贪狼而后巨门临.
+0.216	0.916	0.177	随来天相天梁维.
+0.216	0.893	0.177	七杀空三是破军.
+0.214	0.868	0.296	Tie Vi nghich khi tii Thien Co.
+0.213	0.845	0.344	Cich nhit Thai Duong Vi Khic di.
+0.214	0.823	0.345	Thien Dong caich nhi Liem Trinh wi.
+0.214	0.800	0.300	Khong tam phuc kien Tie Vi tri.
+0.214	0.778	0.359	Thien Phi thuan hanh hire Thai Am.
+0.213	0.754	0.325	Tham Lang nhi hiu Cu Mon lim.
+0.214	0.730	0.363	Tity lai Thien Tuang Thien Luong ke.
+0.214	0.709	0.331	That Sat khong tam thi Pha Quin.
+0.213	0.686	0.123	Dich nghia：
+0.211	0.664	0.324	Ti Vi di nghich den Thien Co.
+0.211	0.642	0.466	Cach mot cung la Thai Duong, rai Vi Khic.
+0.211	0.618	0.487	Den Thien Dong, cach hai cung la Liem Trinh.
+0.211	0.595	0.314	Trong ba cung lai thay Tir Vi.
+0.209	0.575	0.360	Thien Phi di thuan den Thai Am.
+0.209	0.550	0.353	Toi Tham Lang, rai den Cur Mon.
+0.211	0.526	0.398	KE deh la Thien Tuong, Thien Luong.
+0.209	0.503	0.446	Toi That Sat, cach ba cung thaiy Pha Quan.
+0.209	0.481	0.191	（Xem hinh 22, 23）
+0.456	0.443	0.043	NGO
+0.641	0.443	0.039	MUT
+0.811	0.442	0.045	THAN
+0.131	0.429	0.066	「Thitn Ca
+0.316	0.429	0.041	Tir Vi
+0.273	0.380	0.041	THN
+0.819	0.382	0.039	DAU
+0.677	0.368	0.078	LEm Trinh
+0.273	0.318	0.043	MAO
+0.809	0.318	0.045	TUAT
+0.131	0.305	0.084	Thai Duong
+0.275	0.252	0.037	DAN
+0.456	0.254	0.041	SU］
+0.819	0.254	0.037	HOE
+0.129	0.240	0.064	va Khic
+0.308	0.241	0.087	Thien Dbng
+0.456	0.166	0.066	H.22
+0.129	0.095	0.234	KHAM THIEN GLAMBI CAP

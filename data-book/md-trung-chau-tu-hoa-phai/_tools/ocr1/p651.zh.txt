@@ -1,0 +1,37 @@
+0.219	0.918	0.580	Irong sur nghiep cia bin thin. Caic cung khic cir chifu theo can cung
+0.219	0.895	0.580	phitir hoa, hien ra y tuong cing chi la "cich hau thien" cia cac cung.
+0.219	0.873	0.227	"caich" chua tmg cat hung.
+0.279	0.830	0.283	（2） "Lim the vi dung cia nhau”：
+0.279	0.807	0.520	La co chu the va moi quan he phu thugc, cing co the noi, xem
+0.219	0.785	0.580	ai la vai chinh, ai la vai phu. vai chinh Ia"the"， vai phu la"dung". vi
+0.216	0.762	0.580	c6 hai cung dE so sinh wen se hinh thanh tinh trang d6i dai nhau, la
+0.219	0.742	0.580	thude pham vi cia "cich"， chua luin cit hung. Di co tuong at se c
+0.219	0.718	0.580	vat cia no, nhung phai doi din hanh han dai vin va luu nien mbi
+0.219	0.697	0.123	ing car hung.
+0.279	0.673	0.520	Vi du nhur: nam menh, lay cung menh vi cung phu the de
+0.219	0.652	0.580	lugn, mudn xem ngubi phoi ngiiu cia menh too t6t hay xfu, duong
+0.216	0.630	0.584	mhien phai lsy cung menh Jam vai chinh, la "the"， ngubi phoi ngau
+0.219	0.610	0.576	（cung phu the） la vai phw. la "dung". xem ti hon phinhip cung nio
+0.219	0.585	0.580	thi bidt. Cih thiet can cung phu the phi H6a Loc nhip cung minh，. phi
+0.219	0.563	0.580	Hoa Ki nhGp cung phic dic, l y tuong: ngucil phoi nglu yeu menh
+0.219	0.542	0.576	100, quan tim minh tqo, nhung se qudn thic vifc sir dung tien bec
+0.219	0.518	0.580	cia minb tao. Trhi lal, mudn xem minh tgo ddi xir voil ngubl phoi
+0.219	0.495	0.580	ngaiu tdt xiu the nio, thi liy cung phu the lam vai chinh, lh “the".
+0.219	0.475	0.580	cung menh Ia val phu. la"dung".xem tir hoa phi nhap cung nao cia
+0.219	0.452	0.576	nguoi phdi ngiu. Ntu can cung menh phi Hoa Loc nhap cung no boc
+0.219	0.428	0.576	cia nguyen cuc. phi Hon Ki nhip cung tai bach cia nguyin cuc，
+0.219	0.407	0.576	caing tire la phi H6a Loc nhap cung vi tat ach caa cung phu the, phi
+0.216	0.383	0.580	H6a Ki nhap cung vi phu the cua cung phu the, la y tuong: menh tao
+0.219	0.362	0.576	quan taim sire khoe cia nguei phoi ngiu, khong ihich nguii phoil
+0.219	0.340	0.580	ngau qud xem trong cong vifc. Blly la hai cung "lim the va dung cia
+0.219	0.318	0.580	nhau san sinh cich cuc dbi dil nhau, caing vay, khong luin cat
+0.216	0.298	0.584	hung, chi la thiy tuong ma thoi; nhumg lic hinh han din dai vin
+0.219	0.273	0.208	thir 3 si xay ra cat hung.
+0.283	0.252	0.517	Trong truring hop "Song hba tinh tinh cung". ctng khong
+0.223	0.232	0.576	ngoai pham tri "lam the va dung cia nhau"， nhumg hoi dac biet hon
+0.219	0.208	0.576	mi thoi. Ve co bin, o cic cung vi cac ban deu co the biet ro tinh hinh
+0.201	0.187	0.599	•xay ra, chi lic i cic cung Ti Dan, Siru Mio c6 cing can, moi hinh
+0.219	0.163	0.576	chinh tinh trang hai hoa dleu d cing mft cung. Cho nen bat luin
+0.219	0.143	0.576	nam menh hay nir menh, truc tien phai biet menh bian nay la menh
+0.223	0.093	0.030	652
+0.498	0.098	0.297	TRLNG CHALI TE VI DAU SO-TITHOA PHAI

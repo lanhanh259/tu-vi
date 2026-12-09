@@ -1,0 +1,102 @@
+0.156	0.937	0.066	L.Lin Cuan
+0.324	0.940	0.076	IDl Vuong
+0.419	0.941	0.123	TI Dau Oukn | B5y
+0.158	0.918	0.074	TAI BACH
+0.267	0.920	0.057	N THIN
+0.335	0.919	0.080	Phd Nahl
+0.694	0.922	0.068	PHV MAU
+0.156	0.905	0.047	TA Phu
+0.335	0.904	0.351	Sinh glb Nigo.naty 13, thdrg b, ndm Bibrth Ngo
+0.694	0.909	0.099	Thhe Tetag l
+0.694	0.898	0.062	Thikn Vi
+0.158	0.882	0.117	VIn Xuong （Khoa）
+0.333	0.887	0.053	（1906）
+0.694	0.886	0.055	Lith 1w
+0.158	0.871	0.060	Tam Thal
+0.333	0.872	0.097	Duongnam
+0.694	0.873	0.062	Thun Cau
+0.158	0.858	0.060	NidnChtAi
+0.335	0.857	0.095	Hos luc cuc
+0.242	0.846	0.066	Nwuyms
+0.694	0.850	0.064	Thikm Hish
+0.158	0.835	0.074	Phumg Clo
+0.232	0.836	0.082	Piu KhAch
+0.337	0.841	0.164	Menh chi: Pht Qun
+0.169	0.823	0.059	ie Khong
+0.242	0.823	0.064	fJuan Phu
+0.337	0.826	0.158	Thdn chu. Hoa Tinh
+0.175	0.799	0.020	-¥9
+0.160	0.787	0.057	Quenbon
+0.156	0.768	0.070	TATACH
+0.271	0.770	0.055	T MAC
+0.694	0.770	0.078	THOc BUc
+0.776	0.769	0.055	M TUAT
+0.158	0.756	0.140	Llm Trieb ahdn （Kn）.
+0.694	0.757	0.125	TEke Ca ak IOml
+0.160	0.744	0.105	Ph& Qe&a rog
+0.160	0.733	0.055	Thita 30
+0.156	0.720	0.080	Tun Kheng
+0.696	0.722	0.055	Vin Khd
+0.158	0.707	0.066	An QuAns
+0.160	0.697	0.074	Thiln Dic
+0.232	0.697	0.062	Hhm Tr
+0.696	0.698	0.047	Hoa CA
+0.158	0.685	0.054	HAm Tn
+0.236	0.685	0.068	Thien Do
+0.696	0.684	0.051	Los Tr
+0.158	0.672	0.060	ThitnBA
+0.232	0.672	0.070	Phus Binh
+0.694	0.673	0.123	Thukn Nawye Tia Te
+0.158	0.648	0.039	76-$3
+0.696	0.649	0.037	14-33
+0.158	0.636	0.057	Mde Due
+0.158	0.617	0.072	THILN DI
+0.273	0.618	0.053	C DAN
+0.337	0.617	0.082	OIAOHSU
+0.454	0.617	0.053	T. aUU
+0.517	0.617	0.088	BNGNE ®
+0.651	0.617	0.035	cT
+0.696	0.618	0.087	BIEN THACN
+0.158	0.605	0.078	TuhnKhdng
+0.337	0.603	0.091	Thlkn Thuong
+0.517	0.605	0.064	ThhnHu
+0.696	0.605	0.072	TeMmwy
+0.158	0.593	0.064	ThlenTho
+0.337	0.592	0.053	Del Heo
+0.517	0.592	0.074	TallaKhd
+0.158	0.581	0.062	ThitaTal
+0.248	0.582	0.049	Chl Bdi
+0.339	0.581	0.070	Thkdn Didu
+0.517	0.580	0.053	Dl: Fiu
+0.694	0.581	0.066	ThtkaKMBN
+0.158	0.568	0.055	Pad Llm
+0.248	0.569	0.055	Bech HA
+0.433	0.568	0.062	Talea Bes
+0.517	0.568	0.066	Talka Tre
+0.600	0.568	0.045	Te N
+0.158	0.557	0.047	Am Sk
+0.251	0.557	0.053	Del Heo
+0.433	0.555	0.062	LongDd
+0.517	0.556	0.072	Thlln Pds
+0.602	0.557	0.049	HI Tidn
+0.696	0.556	0.066	Ngne Da
+0.435	0.544	0.060	Blnh Phd
+0.600	0.544	0.051	Til Ped
+0.158	0.522	0.039	66-75
+0.337	0.520	0.039	36-63
+0.517	0.520	0.039	44-95
+0.696	0.521	0.035	14-43
+0.156	0.509	0.080	Tnuing Buah
+0.337	0.508	0.045	Duteg
+0.517	0.507	0.033	Tie
+0.694	0.508	0.035	Tot
+0.478	0.483	0.072	H. 278
+0.228	0.440	0.608	Fham cung phu mdu ma ghp Hba Tinh, Linh Tinh con stp
+0.154	0.419	0.680	chc"aao le" trong sd chc sao phu thA （nhur trong baing Liet ke o bin dn
+0.154	0.398	0.682	thhty Thien Viet）， phin nhifu chi v8"luong tring phu mbur （co he
+0.154	0.374	0.682	cha me）. Ph8 Nghi duoc len ngoi hoang df la do Ti Hi nudr duding
+0.152	0.352	0.187	lam chau thira ty.
+0.228	0.332	0.606	NAm KI D&u Len bdin hudi, chura qua dai van, dai han bie .cr
+0.154	0.310	0.682	tho Au d cung Phu the, hei Hinu Bat mh khdng cd TA Phou, ht Ve
+0.154	0.288	0.678	Khic Hba Ki ma khong cd Vin Xuong: s80 muon hed Thai Duos
+0.152	0.246	0.230	KIAM THILN GIAM MI CAP

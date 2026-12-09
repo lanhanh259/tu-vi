@@ -1,0 +1,36 @@
+0.349	0.919	0.346	Nguyin nh.in minh tao lam t6n phdic khi o dau? Mudn xem
+0.308	0.899	0.387	xet thuc ra rat don gitn, liy cung phic dirc cia nguyin cuc phi H6a
+0.308	0.877	0.387	Loc de quan sit. Can Ki khitin Vi Khic H6a Lie nhip cung phu the
+0.308	0.855	0.387	cia nguyin cuc, Vii Khic la "tai tinh （sao tien thi）， cing o6 nghia la
+0.308	0.832	0.387	vi quan be tien bec ma tin phic khi Like nhip Iai gip Tham Lang
+0.308	0.811	0.387	Hoa Quyin （nim sinin）， Va KhGc H6e Lic ［nim sinh）， Loc hju thien
+0.308	0.790	0.387	gip Hoa Lik ten thun l "tring ditp xult LAe "， chi vE hao t6n：
+0.308	0.769	0.387	Tham Lang Ih sao hoa phic, chi vf tham Lam, duc vong, c6 Hoa
+0.308	0.746	0.385	Quyein Infm sinbj） se khithn Ing tham cang ning. Tom Lyi, ngubi nay/
+0.308	0.726	0.387	thamn Lam tien bac, duc vong quh lin, ket quh Lam tn phic khi cia
+0.346	0.680	0.349	Cung mfnh o Mio, co Thin Tudng, Thiin Dieu, menh tao.co
+0.308	0.658	0.385	difn mao ung dung tieu xit: can Dinh khith Hoa LAc nhip Thai Am
+0.308	0.636	0.385	va Hoa Quyen nhip Thitn Ding o cung tir no cia nguyen cuc. la y|
+0.310	0.616	0.382	nuong: mfnh tao nin hop thc vo ngubi khkc de khal sing sv nghitp：
+0.308	0.596	0.385	can Dinh khiehn Hba Khoa nhjp Thitn Co o cung phu mau cia
+0.308	0.572	0.385	nguyin cuc gip Thien Luong Hss Khoa （nim sinh） Iai t H6a Ki
+0.308	0.551	0.385	Thin Co chi ve tri tut, cung phy mdu cia nguyin cuc lh cung vi
+0.308	0.530	0.385	thien di cia cung tit aich, Khoa hju thien gip Khoa tien thien Lh Khoa
+0.308	0.508	0.385	xuat, nie dl co tinh huding vi thang minh ma bi thong minh hai.Can
+0.308	0.487	0.387	Mau chuytn phi Hba Lie nhlp Tham Lang o cung phu the cia
+0.308	0.463	0.385	nguyen cuc, co thf bllt vi qus tham mo rong su nghitp o ben ngoll
+0.308	0.441	0.385	ma bi dieu tra len quan din vu an tham 6, chuyin phi Hoa Ki nhap/
+0.308	0.423	0.385	Cr Min b cung huynh df cia nguyin cus, Cu Mbn chi vE thi phi，
+0.308	0.399	0.318	dsng cung voi Thai Duong ro ring de xiy za "quan phi？
+0.349	0.379	0.344	Minh tao thude vin di nghich, lly cung mirh cia nguyen
+0.308	0.357	0.387	cuc phi hoa thiy tuyng dE xem. Liic cung minh cia dai vin tring
+0.308	0.335	0.385	ditp voi cung phu the cia nguyin cyc （hie dai vin thir 3, 26-35 tuai），
+0.308	0.315	0.385	Ki d cung huynh de cia nguytn auc （tirc cung phu mbu cia dai vin）
+0.308	0.290	0.382	xung cung no boc cia nguyin cuc （tic cung tat ach oua Gal van）/
+0.308	0.269	0.385	Tuytn "huynh n6" va tuytin "phu tr deu lh tuyth tai ich, no rang
+0.308	0.247	0.292	trong han niay co viin de vE tien bec va tai bch co thE
+0.349	0.226	0.344	Cung merh cia dai vin tring diep voi cung phu the cial
+0.308	0.204	0.385	nguyen cyc, tam phuong cia cung phu the （nguyin cuc） lh cung
+0.308	0.184	0.385	thien di va cung phic dir, mjt oung tur Hba Lis, mot cung ty H6a
+0.308	0.160	0.385	Ki. Day cing la cung tam hop cis dai vin chi thuin lay cung tam
+0.495	0.120	0.197	TRING CRAU TO V DAU SO-TE HOA PHAI

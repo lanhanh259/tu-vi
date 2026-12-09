@@ -1,0 +1,32 @@
+0.138	0.938	0.084	the luc.
+0.218	0.924	0.628	Thien Luomg co Dia Khong, Dia Kiep dong d,chi vibpk
+0.140	0.899	0.702	va nguoi durdi quyen khong co trg luc; lai gap them Dai Hao, ka
+0.138	0.876	0.704	Sat, Am Sat, Thien Nguyet, thi nen de Phong bi am muru imka
+0.139	0.853	0.705	hoac vi thuoc cap Pham sai lam ma dan den ban than menh laca
+0.138	0.826	0.094	ton that.
+0.220	0.803	0.626	Nau Thien Luong c Kinh Duong, Thien Hinh Dai Hbo tin
+0.139	0.782	0.690	do, thi chu ve xay ra kien tung voi ban be hoac ngvoi duoi guya
+0.220	0.735	0.150	（13） That Sat
+0.220	0.711	0.626	That Sat nhap cung giao hiru, chu vE ket giao voi ngvo te
+0.140	0.686	0.706	don hau, nguoi dudi quyen cung nhieu canh tranh thi phi Vivib
+0.140	0.661	0.708	gip sao nay, khong nen nghe lai noi bay khich dong phams*：
+0.140	0.639	0.709	cing phai than trong tra xet, ngay thang nghe thi sang, thien io
+0.140	0.612	0.136	nghe thi toi.
+0.220	0.590	0.632	That Sat gap Ta Phu, Hiru Bat, Thien Khoi, Thien Viet ia
+0.140	0.565	0.710	Xurong, Vin Khic, bat qua chi chi ve ket giao rong, huy tirh dr
+0.140	0.542	0.708	tranh chap thi phi dugc cai thien phan nao, nhung van chi vee
+0.140	0.517	0.710	than trong. Neu That Sat va Loc Ton dong d6, thi lai chi ve br nge
+0.140	0.494	0.287	bai xich, chen ep, dau da.
+0.220	0.469	0.634	That Sat co Vi Khic Hba Ki dong d6 hoic hoi chiel. sipga
+0.137	0.445	0.715	tinh di nhe, van nen de phong vi ban be ma lien luy, hoac b eee
+0.140	0.421	0.713	durdi quyen khuynh loat ma dan den pha san, hoaic vi thuok i
+0.140	0.396	0.713	pham sai lim ma dan den su nghiep that bai, hoac nhu co nthinr*
+0.135	0.372	0.629	"Day td manh ep chi nhan"（强奴压主 cuing no ip chi）.
+0.220	0.350	0.632	That Sat thi cung giao hiru, neu khong co sao cat hoagn*
+0.137	0.324	0.717	Khong Bap sat tinh, cing chu vE bi ngvoi do ki, ham hil. hw'
+0.138	0.300	0.715	ngvoi duti quyen phan boi, hoic bi ngnoi duroit quyin tim a
+0.138	0.279	0.127	xam pham.
+0.219	0.251	0.635	Chi rving hop co Tu Vidong di moi co tha hoapee
+0.136	0.227	0.717	chit khing lanh cia That Sat, nguoc lai se chu va co my bn.te
+0.138	0.203	0.715	neu khong co cac sao cat vay chieu, lai gip cac sao sit, ki, hinke l
+0.136	0.162	0.253	KHAM THIEN GIAM BI CAr

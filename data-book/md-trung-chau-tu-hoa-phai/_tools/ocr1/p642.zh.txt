@@ -1,0 +1,33 @@
+0.271	0.918	0.513	Do cung A la cung phat xa. phi hoa tuong den cung B, hinh
+0.212	0.895	0.576	thanh tinh hu6ng hai cung "giao dich"， nen hai cung nay cing thanh
+0.212	0.872	0.576	la hinh thic am duong cia nhau, hop lai la thai cuc, la thanh tuong
+0.212	0.848	0.175	（ticA+B-tuong）.
+0.271	0.827	0.100	Vidu nhu：
+0.271	0.803	0.517	Cung phu the phi Hoa Ki nhap cung thien di, tiec cung phu
+0.212	0.782	0.576	the + cung thien di - tuong Ki. Cung phu the + cung thien di: ngubi
+0.212	0.692	0.580	sinh, nhung hodm canh bin ngoai nhieu bitn dong hoic khong thuin
+0.212	0.672	0.212	loi, kitim tien kha vat va.
+0.268	0.652	0.112	Vidu khdc：
+0.271	0.628	0.517	Tuong "gino dich” Ia Ki. phi hoa din cung B ma gay anh
+0.216	0.605	0.569	hubng toi doi cung （cung C）. goi lh “xung". Cung B xung cung C12
+0.216	0.583	0.572	cung thien di xung cug menh, tic cung phu the phi HGn Ki nhap
+0.212	0.558	0.580	cung thien di va xung cung menh, cung phu the vi cung menh cang
+0.212	0.538	0.580	cflu tao thanh hinh thic am duong, Ki xung Ia chi vi hung: day tuirc
+0.212	0.517	0.580	Ia cung vi tai bach （cung thien dl） cia cung phu the xung cung vi
+0.212	0.493	0.580	phie dte （cung menh） cia cung phu the, hinh thanh tinh trang cat
+0.212	0.472	0.171	hung doi vdi nhau.
+0.268	0.450	0.520	Ti hai vi du tren co the thiy, mudin van dung Bsiu s6 Kham
+0.212	0.427	0.576	Thien mon, truGc ten phai biet chinh xfc dang xem vifc gi dE lay
+0.212	0.405	0.580	cung do lap thai cuc, khong dugc hon loan. Ngoai ra, the va dung
+0.212	0.383	0.580	phai phan biet ro ring, lic nay durong nhien vifc liy tuong dE lugn
+0.212	0.362	0.580	sur tinh se khong sai lech, neiu khong, lic luan dong lic luan tay, roi
+0.212	0.340	0.112	tung ch len.
+0.271	0.295	0.520	Gia thitt cung A phi Hoa Ki nhap cung B, ma cung B co Hoa
+0.216	0.273	0.494	Ki［nam sinh］ toa thi lai tu Hoa Loc phai luSn giai th&nbo？
+0.271	0.250	0.520	Vidu, cung menh phi H6a Ki nhap cung phu the, ma cung
+0.212	0.228	0.580	phu the co H6a Ki Inam sinh］ toa thi, nhumng lai ty Hoa Loc. Day la
+0.212	0.205	0.580	viin de phi cung hoa tuong lien can ca tam dich la "giao dich”， "ban
+0.216	0.187	0.178	djch" va "bien dich".
+0.271	0.162	0.513	Trong vi du nay, cung minh phi Hoa Ki nhip cung phu the，
+0.212	0.140	0.576	ma cung phu the c6 H6a Ki fnim sinh］ ton thi lei tu H6a Loc; H6a Ki
+0.212	0.095	0.156	KHAM THIEN BIAGHL

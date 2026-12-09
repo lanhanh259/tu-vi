@@ -1,0 +1,35 @@
+0.216	0.918	0.572	7.6. QUAN HE GIUA TU HOA INAM SINH］ VA LAI NHAN
+0.216	0.895	0.067	CUNG
+0.268	0.852	0.520	Kham Thien mon lay cung minh cia nguyen cuc dE luan ve
+0.212	0.828	0.576	cich cuc cia mot nguol: lay cung tai bach de xem ve phuong dien
+0.216	0.805	0.572	kitm tien cia nguoi nay: lay cung quan loc de quan sit vin khi cia
+0.212	0.785	0.576	nguii nay, ca ba cung hop li lam mot the, co the can cir lai nhan
+0.216	0.763	0.413	cung o cung nio de luan doan cich cuc tien thien.
+0.271	0.738	0.517	Pham lai nhan cung o cic cung menh, tai, quan, phin nhieu
+0.216	0.718	0.572	deu thude mlu ngubi tu lap, tay trang lam nen; cube doi kha vit va.
+0.212	0.697	0.576	tuy thir cin guy nhin nhung kho thinh ngubi giiu ci, da sf xem
+0.216	0.673	0.572	trong danh tieing hon Ioi loc. Noi mot cach khac, di khong co tfen，
+0.212	0.652	0.576	nhung khong the noi ho khong lim ra titen, tham chi con kitm dugc
+0.216	0.628	0.572	nhieu tien nia la dang khic, nhumg deu khb gitr dugc, vi st c6 nhan
+0.216	0.607	0.576	16 khic Iam cho ra tien hole t6n tai, hao tai, rot cudc co the trd ve s6
+0.216	0.585	0.572	khong, vi du nhu bi gist no. mua nha cim. Nfu cung ditn trach loi
+0.216	0.562	0.572	khong tGt, thi khong mua duoc nhd ma con phai ban nhi; neiu khding.
+0.216	0.540	0.572	di trong ngubl dang co titn, ft cang se xay ra chuyen iam hao tiil
+0.216	0.518	0.104	hay phd tii.
+0.271	0.495	0.517	Phim Iai nhin cung o chc cung minh, tal, quan ma te hoa
+0.216	0.473	0.572	Inam sinbl cang co nhieu trong chc cung menh, tal, quan thi cing
+0.216	0.452	0.572	phai dua vho bain than, cho nen co mor s6i ngubl co dd LAc, Quyin.
+0.216	0.428	0.572	Khoa mh ching thiy tot cho lim. Hien tuong nay chi chi ve doi
+0.216	0.405	0.572	nguai co sur nghitp thanh cong hay khong: con vi vifc kitm tien, day
+0.216	0.383	0.572	I chch cue tur lap, cin phii dun vio bin thin; nfu nguoi.nay co tien，
+0.216	0.362	0.572	phiin limn tftn bge du ding de gainh vie sinh ke gin dinh, thjm chi
+0.219	0.342	0.569	anh chi em con diin nhi va. Mudn xem mlu ngvai nay co gitr duoe
+0.216	0.317	0.572	Iien hay khong, phai xem cich cuc ctia ho. cich cuc cao thi gir dugc
+0.216	0.295	0.357	tien, chch cuc thiip thi khong gitr duge tfen.
+0.275	0.272	0.513	Lai nhan cung ma o bon cung minh, tai, quan,dien, doi vai
+0.216	0.252	0.572	minh tao la khi co loi; lai nhan cung khong i bon cung nay. thi c
+0.219	0.228	0.569	loi cho ngubi khac, nhur anh em. vg chong, con chi, cha me. ban be.
+0.216	0.205	0.576	Ti hoa Inam sinh］ & cung tam hop cia cung manh, thi thube ve
+0.216	0.185	0.576	menh tao; nhumg con phai xem tir hoa nay tir noi nao den."Noi nao"
+0.491	0.135	0.297	TRUNG CHIALTC VI DAUSO-TIHOA PHAI
+0.219	0.125	0.030	606

@@ -1,0 +1,35 @@
+0.346	0.919	0.346	- Mười hai cung chức chia ra thành bản cung và đõi cung
+0.308	0.899	0.385	như cung mệnh là bản cung thì cung thiên di là đõi cung, ngưọc lại
+0.308	0.877	0.385	cũng vậy; bản cung và đối cung hợp lại thành một thái cực hoàn
+0.308	0.854	0.385	chinh. Do 12 cung chia ra thành cặp bản cung và đổi cung, cho nên
+0.308	0.833	0.387	đơn giản hóa thành 6 tuyến. Như tuyến "mệnh di", tuyến "huynh
+0.308	0.811	0.226	nô", tuyển "phu quan", tuyến "từ điên".
+0.346	0.790	0.346	- Mười hai cung chức gồm sáu cung đương và sáu cung ảm,
+0.308	0.769	0.179	đẽ phân biệt động tĩnh, hiện ấn.
+0.346	0.746	0.349	- Mười hai cung chức chia ra: "Lục nội cung" và "lục ngoại
+0.308	0.727	0.387	cung". Sáu cung nội và sâu cung ngoại dùng để luận được mãt, cát
+0.308	0.705	0.385	hung, tụ tán của bản thân và tha nhân. Sâu cung nội là cung mệnh,
+0.305	0.683	0.390	cung thi bạch, cung tật ách, cung quan lộc, cung điên trạch, cung
+0.308	0.662	0.387	phúc đức. Sáu cung ngoại là cung huynh đệ, cung phu thẻ, cung tử
+0.308	0.640	0.259	nữ, cung thiên đị, cung nô bộc, cung phụ mẫu.
+0.349	0.620	0.346	- Mười hai cung chức chía ra: "Lục thân cung" và "luc su
+0.308	0.599	0.387	cung". Lục sự và lục thân dùng đễ phân biệt "người" (nhân) và
+0.308	0.574	0.387	"việc" (su). Lục sự cung là cung tài bạch, cung tật ách, cung thiên di,
+0.308	0.552	0.387	cung quan lộc, cung điển trạch, cung phúc đức; lục thăn cung là cung
+0.308	0.532	0.387	mệnh, cung huynh đệ, cung phu thê, cung từ nữ, cung nô bộc, cung
+0.308	0.512	0.056	phụ mẫu.
+0.346	0.488	0.349	- Mười hai cung chức chia ra: "Lục thể cung" và "lục dụng)
+0.308	0.466	0.385	cung". Lục thế và lục dụng dùng để luận động tĩnh, hư thực, hiện ấn.
+0.315	0.443	0.372	ục thể cung là cung mệnh, cung phu thể, cung tật ách, cung điệt
+0.313	0.423	0.374	rạch, cung phúc đức, cung phụ mẫu; lục dụng cung là cung huyn.
+0.308	0.401	0.390	đệ, cung từ nữ, cung tài bạch, cung thiên dị, cung quan lộc, cung nô |
+0.308	0.380	0.026	bộc.
+0.346	0.357	0.349	- Mười hai cung chức chia ra: "Hôn nhân lục chính vị" và
+0.308	0.337	0.387	"hôn nhân lục bất chính vị*. "Hôn nhân lục chính vị" là hôn nhân đã
+0.308	0.311	0.385	thành cục diện. Hôn nhân lục chính vị là cung mệnh, cung phu thê,
+0.308	0.291	0.387	cung cung tài bạch, cung tật ách, nô bộc, cung điễn trạch; các cung
+0.308	0.269	0.233	còn lại là thuộc hôn nhân lục bất chính vị.
+0.346	0.207	0.349	Đã có tư tưởng và động co (cung phúc đức), mói biêu đạt ở
+0.308	0.185	0.385	hình thế (cung mệnh), rối thể hiện ở lời nói và hành vi (cung tài
+0.308	0.165	0.385	bạch). Nhưng động cơ tư tưởng chấc chấn hay mong manh, trong
+0.308	0.116	0.074	THIES COLL AN

@@ -1,0 +1,38 @@
+0.275	0.920	0.513	(5) Cung diễn trạch cũng có thế xem vẽ băt động sản do mệnh|
+0.212	0.897	0.580	tạo mua tậu được; trường hợp cung điên trạch có Hóa Kị, là chủ về
+0.212	0.877	0.580	mệnh tạo có bất động sản nhưng quyền sở hữu không rõ ràng (hai ba
+0.212	0.853	0.580	người cùng đứng tên...), hoặc có tình trạng chuyển dời bất động sản
+0.212	0.832	0.580	rất phiên phức, mà bất động sản còn dễ bị rò rỉ nước, đường ống
+0.212	0.810	0.580	nước không thông... Nếu có các hung tinh như Hoa Tinh, Linh Tinh,
+0.216	0.787	0.361	Thiên Hình thì dễ bị trộm cướp hay hỏa tai.
+0.271	0.765	0.520	(6) Nó còn là cung vị biểu hiện của cung tật ách, là biểu hiện
+0.212	0.742	0.580	của nơi sâu thẩm nhất trong tâm hồn, và còn dùng để luận giải bệnh
+0.212	0.720	0.580	tật; trường hợp có Hóa Kị, một là chủ về quan hệ giữa bệnh nhân và
+0.212	0.697	0.580	thãy thuốc không được lí tưởng, thường thường tìm không đúng bác
+0.216	0.677	0.576	sĩ hay bệnh viện (do khí vận của mệnh tạo gây ra, ngay cả danh y
+0.216	0.653	0.576	cũng biến thành thãy thuốc tâm thường). Hơn nữa, Hóa Kị còn có ý
+0.212	0.632	0.580	tượng "làm cho rõi rắm", "làm phiên". "thong thá, chậm", nên mệnh
+0.212	0.612	0.580	tạo dễ mắc bệnh mạn tính, cần phải thường xuyên kiếm tra sức khỏc.
+0.216	0.587	0.576	Vi Hóa Kị còn có ý tượng "mở ám", "bất minh", nên về bệnh lí, phần
+0.212	0.565	0.546	nhiều là chi hướng các bệnh không rõ rằng như khối u, ung thu...
+0.271	0.545	0.520	(7) Cung điên trạch vốn là đối cung của cung tử nữ, có quan
+0.212	0.520	0.580	hệ mật thiết với bệnh tật cơ thể; đối với nữ mệnh, trường hợp cung
+0.216	0.498	0.572	điên trạch có Hóa Kị, ngoại trừ chủ về lo lắng vấn đề sức khỏe lúc
+0.216	0.477	0.572	mang thai (cần phải thường xuyên kiếm tra định kì, đặc biệt chú ý
+0.212	0.453	0.461	kiếm tra bệnh phụ khoa nhất là tử cung, buồng trứng).
+0.271	0.430	0.520	(8) Luận cha mẹ, cung điên trạch là cung vi phúc đức của
+0.212	0.410	0.580	cung phụ mẫu, thêm vào đó, cung điên trạch có thế xem là cuộc sống
+0.212	0.385	0.580	gia đình của mệnh tạo; trường hợp cung điên trạch có Hóa Ki, phăn
+0.216	0.363	0.572	nhiều trong đại vận thứ nhất, lúc ấu niên, cuộc sống gia đình của
+0.216	0.342	0.572	mệnh tạo thường xảy ra rất nhiều vấn đê, thông thường là do hôn
+0.212	0.322	0.580	nhân của song thân không được hòa hợp làm cho mệnh tạo có tâm
+0.212	0.297	0.126	trạng bi quan.
+0.271	0.277	0.524	(9) Tiếp theo trên, cung điên trạch cư ở cung vị thiên di của |
+0.212	0.253	0.580	cung tử nữ, là chủ về cảm giác của con cái đối với gia đình; trường
+0.212	0.232	0.580	hợp có Hóa Ki, là con cái của mệnh tạo không lạc quan về tương lai
+0.212	0.208	0.584	của gia đình, trong nhà sẽ thấy tình huống u ám, tuy mệnh tạo muốn
+0.212	0.188	0.580	tích cực lo cho cuộc sống gia đình (Hóa Kị cũng là "ước muốn").
+0.212	0.165	0.457	nhưng đối với con cát, chúng lại thiếu cảm giác ấm áp.
+0.275	0.145	0.517	(10) Cung điên trạch còn tượng trưng cho hoàn cảnh chung
+0.212	0.098	0.033	244
+0.494	0.102	0.297	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHẢI

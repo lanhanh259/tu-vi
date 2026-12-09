@@ -1,0 +1,26 @@
+0.271	0.918	0.145	（3） Sa trung tho：
+0.271	0.895	0.517	Tho ngi cuc a cung Thin va cung Ti la Sa trung th6 ngi cuc，
+0.212	0.875	0.316	can cung menh la Binh Thin, Dinh Ti.
+0.271	0.785	0.520	•Tim tinh hoic chch img xir bitn hoa da doan, lic vin tot thi
+0.212	0.763	0.580	giong nhu rong bay tren troi, Jic gap van xfu thi gi0ng nhur rong。
+0.212	0.742	0.071	bEcan.
+0.271	0.720	0.520	• Ngim bitu thi phai trai qua su phin daiu, sau cing moi thu
+0.216	0.698	0.208	durge kit qui vien min.
+0.271	0.655	0.145	（4） Lo bang tho：
+0.268	0.563	0.524	• Phin nhieu phal tral qua sur da kich cia nghich canh mal
+0.216	0.545	0.135	duroc thuin loi.|
+0.283	0.522	0.502	Ngubi toa menh o che cung niy phian Jom diu co tam tinl
+0.227	0.502	0.554	hat phsc, rit co titm Iuc, bift air dung thoi gian d& bbi dfp cho bin
+0.212	0.478	0.580	than nfu ho biet ndm thoi co thi oe phat dot, con di ngiy thing troi
+0.212	0.457	0.387	qua mot chch vo vi thi cude dol oe hoang phes
+0.271	0.435	0.520	• Ngudi toa menh thuge Lo bang th6 nga cuc thuing co
+0.216	0.413	0.190	thanh tvu khd muon.
+0.271	0.370	0.149	（5） Dai dich th&：
+0.271	0.345	0.517	Th6 nga cuc d cung Than va cung Dau la Dai dich th6 nga
+0.212	0.325	0.357	cuc.can cung menh la Mau Than, Ki Dju.
+0.264	0.303	0.234	Ytuong cia Daidich the：
+0.219	0.215	0.520	hitu tich cye la tu gici han bin than, thanh ngubi tam thuing.
+0.275	0.195	0.153	（6） Oc thurgng tho：
+0.271	0.172	0.517	Tha ngu cuc d cung Tuat va cung Hoi la Oe thugng th6 nga
+0.212	0.128	0.156	KHAM THIEN BiNGHI
+0.758	0.118	0.022	.7

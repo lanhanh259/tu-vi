@@ -1,0 +1,37 @@
+0.133	0.937	0.267	danh, cing sinh tai nghe.
+0.209	0.916	0.123	- Thien Tai
+0.211	0.892	0.515	La sao cua Trung Thien, am moc, chi vE tai nang.
+0.207	0.871	0.136	- Thien Tho
+0.211	0.848	0.647	La sao cua Trung Thien; am tho; chi ve song tho. Mieu d cac
+0.133	0.826	0.226	cung Dau, Tuat, Hoi.
+0.209	0.804	0.134	• An Quang
+0.211	0.781	0.645	La sao cia Trung Thien; duong hba; chi vE nhan dugc vinh
+0.133	0.759	0.723	dur dac biet, cing chi ve phuc vu nguai khac. Mieu d cac cung Siru，
+0.133	0.736	0.363	Thin, Ngo, Tuat; ham a cung Dau.
+0.209	0.714	0.138	-Thien Quy
+0.211	0.690	0.645	La sao cua Trung Thien; duong th6; chi vE quan tudc, cing
+0.133	0.669	0.725	chi ve phuc vu cho ngudi khac. Mieu d cac cung Dan Thin; ham d
+0.133	0.645	0.113	cung Dau.
+0.209	0.624	0.148	•Thien Quan
+0.211	0.601	0.647	La sao cia Trung Thien; duong th6; chi va thuan dat. Mieud
+0.133	0.577	0.207	cac cung Ngo, Mii.
+0.207	0.557	0.148	- Thien Phic
+0.211	0.533	0.645	La sao cia Trung Thien; duong thd; chi vE phiic tho. Mieu d
+0.133	0.509	0.306	cac cung Dan, Than, Ti, Mao.
+0.209	0.487	0.107	•Dai Phu
+0.211	0.467	0.645	La sao cia Trung Thien; duong thd, chi ve quj, la sao dai
+0.133	0.443	0.721	cac, hung thi chi vE hu danh. Ham & cac cung Diu, Tuat, cac cung
+0.133	0.420	0.175	con lai deucat."
+0.209	0.398	0.136	- Phong Cao
+0.211	0.377	0.643	La sao cia Trung Thien; am thd; chi vE khoa ci, ia sao phong
+0.133	0.352	0.721	tang huy churong, hung thi chi vE hu danh. Ham d cac cung Than，
+0.133	0.330	0.480	Hoi; mieu d cac cung Ti, Siru, Dan, Mao, Ngo.
+0.207	0.310	0.113	-C6 Than
+0.209	0.286	0.643	La sao cia Trung Thien; duong hba; chi vE co dpc; ki nh@p
+0.133	0.263	0.331	cung phu mau, cung phic dirc.
+0.209	0.241	0.101	- Qua Ti
+0.211	0.220	0.639	La sao cia Trung Thien; am hba; chi vE "ca don”； ki nhap
+0.131	0.179	0.719	'7 Dai Phu 畫M nghia den la “guan co chie wf vao hang cao cap'； cfc aach Ti Vi Ddu S6
+0.133	0.155	0.331	trude day thurng doe lam la "Thai Phu".
+0.133	0.107	0.234	KHAM THIEN GIAM BI CAP
+0.797	0.103	0.043	153

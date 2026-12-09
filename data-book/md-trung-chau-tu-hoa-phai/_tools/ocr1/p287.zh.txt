@@ -1,0 +1,30 @@
+0.271	0.920	0.520	• NEu Lam cong chirc, van thang chic kem hon cac dong su.
+0.212	0.898	0.580	thieu tinh chi dong ganh vac trong trach, qus ds bio thi. Day la mot
+0.216	0.875	0.524	trong nhing nguyan nhan chi yEu lam can tro vifc thang chirc.
+0.275	0.853	0.513	• Ngubi co ket ciu nay dai da s6 deu co tam dja kha thien
+0.212	0.832	0.580	Iuong, cing thuong thiy ho co ling nhan tir kifiu cia din ba. Ho co
+0.212	0.810	0.580	rat nhiteu hanh vi khong thoa ding la do tam li phong vf qua ning
+0.212	0.787	0.576	hoac thieu long ty tin, cho nen khong co long da xiu cong kich hoic
+0.208	0.765	0.286	biy ki muu him hai nguoi khic.
+0.271	0.743	0.520	• Sic khie khong duroe tot, the chat kem, lic khi suy se d
+0.212	0.720	0.197	sinh ra au siu, wru uat.
+0.283	0.675	0.498	ic cung quan Ioc thinh cung nhugc cia minh bin, ty
+0.227	0.655	0.554	uyen phin vo chong cang se bi anh huomg. Kieng ki la khi hoat bar
+0.212	0.567	0.580	huGng cung quan Ioc cta thien bain, dlmn phat cung quan Joc phi Hoa
+0.212	0.545	0.580	Ki nhap cung phu mlu cda thien ban, nhur viy co kha nang xdy ra
+0.212	0.522	0.271	mot st' su c oong gid trhc trd）.
+0.275	0.477	0.457	（10） Cung din trach phi Hoa Ki nhap cung phy miu：
+0.271	0.453	0.517	• NEu cung dien trech co Hoa Ki ［nam sinh］， Kinh Duong
+0.219	0.432	0.561	Ioa Tinh, Linh Tinh, ma con phi H6a Ki nhap cung phu miu, viy
+0.219	0.412	0.561	uoc dai nguai nay it nhat cang bi hai Tan dong dihn phalu thuat hos
+0.212	0.385	0.201	tai kitp "huydt quang"，
+0.279	0.365	0.383	• C6 nhftu co hoi dich mi, bon ba o ben ngoai.
+0.279	0.342	0.506	• Khong gitr duroe titn bec, nfu co sin nghiep 16 tien cang sf
+0.212	0.320	0.580	bi menh tao bin hosc the chap de vay tien, kh6 giir dugc bat dong
+0.271	0.275	0.520	• De gip ric roi ve bat dong sin, ma gia van cing khong durgc
+0.212	0.255	0.093	thuan loi.
+0.271	0.232	0.520	• Nir menh de mic benh tst phu khoa, nam nir diu de bi benh
+0.215	0.197	0.571	Jkn, ie Aapo ai a tioh rang bit bop phaphate tit sch e bien
+0.216	0.165	0.572	bon,ngon ngang, hoic chit lurong nha khong tot （Xem cac sao trong
+0.212	0.145	0.223	cung dien trach ma dinh）.
+0.491	0.102	0.297	TRUNG CHAU TY VI DAU SO-TUHOA PHAI

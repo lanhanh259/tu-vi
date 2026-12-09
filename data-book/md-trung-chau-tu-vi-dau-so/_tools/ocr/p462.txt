@@ -1,0 +1,62 @@
+0.214	0.938	0.287	- Thạch trung ẩn ngọc cách
+0.216	0.916	0.643	Cách cục "Thạch trung ân ngọc" tức là người sinh năm Đinh
+0.140	0.894	0.628	hoặc Quý, Cự Môn thủ mệnh ở cung Tí hoặc Ngọ. Cổ ca nói:
+0.220	0.871	0.171	E/]774*it
+0.220	0.827	0.170	*****#$.
+0.218	0.804	0.175	***M5*#.
+0.216	0.781	0.107	Phiên âm:
+0.216	0.757	0.318	Cự Môn Tí Ngọ hi tương phùng,
+0.216	0.734	0.353	Cánh trị sinh nhân Đinh Quý trung,
+0.216	0.713	0.314	Giáp tuế định vi phàn quế khách,
+0.216	0.689	0.283	Lão lai tư nhuận phú gia ông.
+0.215	0.669	0.126	Dịch nghĩa:
+0.215	0.645	0.333	Cự Môn thích gặp Tí Ngọ cung,
+0.216	0.622	0.390	Gặp người sinh trong năm Đinh Quý,
+0.214	0.599	0.331	Năm Giáp định là rất sang quý,
+0.214	0.577	0.349	Đến già tươi nhuận làm phú ông.
+0.216	0.536	0.639	Cách cục này, cổ nhân che giấu rất nhiều điều, đến nổi người
+0.138	0.514	0.717	ta chi có thể lấy câu "Người sinh năm Đinh Quý, Cự Môn ở Tí Ngo"
+0.136	0.491	0.719	(T**1, E17*T**, E177 Đinh Quý sinh nhân, Cự
+0.137	0.469	0.407	Môn Tí Ngọ) để làm công thức ghi nhó.
+0.140	0.427	0.084	HUNG ĐẸ
+0.320	0.427	0.052	MẸNH
+0.456	0.427	0.039	NGO
+0.499	0.427	0.072	PHỤ MÁU
+0.634	0.429	0.128	MỪI PHÚC ĐỨC
+0.799	0.428	0.045	THÂN
+0.140	0.414	0.107	Liêm Trinh hâm
+0.320	0.415	0.140	Cy Môn vượng (Lộc)
+0.501	0.415	0.117	Thiêa Tướng nhàn
+0.678	0.415	0.119	Thiên Đồng vượng
+0.140	0.402	0.107	Tham Lang hđm
+0.680	0.403	0.111	Thiên Leroag hdm
+0.680	0.393	0.037	ĐA La
+0.140	0.359	0.070	PHU THÊ
+0.269	0.359	0.039	THÌN
+0.320	0.356	0.068	Vi dụ l:
+0.677	0.360	0.101	ĐIỆN TRẠCH
+0.811	0.361	0.037	DẠU
+0.138	0.347	0.097	Thái Ảm nhân
+0.320	0.342	0.170	Người sinh năm Tân
+0.690	0.346	0.078	• Khúc vn
+0.690	0.336	0.068	hắt Sát nhỏ
+0.320	0.327	0.316	Gặp Vân Khúc Hóa Khoa là thượng cách
+0.140	0.290	0.055	TỪ NỮ
+0.271	0.292	0.043	MÀO
+0.674	0.292	0.090	SỰ NGHIỆP
+0.793	0.293	0.053	TUAT
+0.142	0.280	0.099	Thiên Phù bình
+0.674	0.279	0.166	Thál Derong htm (Quyen)
+0.676	0.267	0.080	Kinh Dương
+0.137	0.223	0.081	TÀI BẠCH
+0.269	0.224	0.121	DẪN TẠT ÁCH
+0.450	0.225	0.123	SỨU THIÊN DI
+0.649	0.225	0.107	TÍ GIAO HỮU
+0.807	0.225	0.035	HƠI
+0.316	0.211	0.076	Từ Vi miếu
+0.497	0.211	0.099	Thiên Cơ miễn
+0.316	0.198	0.113	Phả Quảa nượng
+0.497	0.199	0.112	Văn Khúc (Khoa)
+0.456	0.150	0.072	H. 118
+0.133	0.109	0.232	KHẢM THIÊN GIẢM BÌ CÁP
+0.797	0.104	0.041	465

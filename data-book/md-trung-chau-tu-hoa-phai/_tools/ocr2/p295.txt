@@ -1,0 +1,35 @@
+0.305	0.919	0.390	ở cung mệnh hay ở cung phúc đức, đêu phải có cát tính đông cung
+0.305	0.896	0.390	hay chiếu hội, hoặc cát hóa, mói có thể luận cát. Nhưng, dù thể nào
+0.308	0.874	0.385	thì mệnh tạo cũng là người có lòng nỗ lực chim lo cho cuộc sống hôn
+0.305	0.854	0.033	nhân.
+0.346	0.808	0.179	Thiên Lương ở cung phúc đức:
+0.346	0.788	0.349	Cá tính khá tùy duyên, hơi có ý vị cô độc và tự đánh giá cao
+0.308	0.766	0.387	vẽ bản thân, xem trọng sự công bình và chính nghĩa, đương nhiên
+0.305	0.744	0.390	tiêu chuẩn của công bình và chính nghĩa là ở trong lòng của họ. Vì cá
+0.305	0.722	0.390	tính như vậy nên rất đễ gây ra chuyện thị phí, đa tai đa nạn mà lại it
+0.305	0.699	0.387	bạn bè tri ki: về giả thường thường đều tiếp cận tôn giáo, hoặc làm
+0.305	0.677	0.390	việc công ích, hoạt động từ thiện, hưởng thụ về mặt tính thần, tự vui
+0.305	0.657	0.390	thú trong tâm hỗn, ung dung nhản nhã, mà không theo đuối tiên bạc
+0.308	0.635	0.385	vật chất, cùng không theo đuổi tỉnh nóng ý mặt lằng mạn; nhưng
+0.308	0.616	0.385	nếu quan tâm những điêu kế trên thì tinh thấn nhất định sẽ cảm thấy
+0.308	0.593	0.095	cơ đơn tịch mịch.
+0.346	0.549	0.285	Thất Sát, Phá Quản, Tham Lang ở cung phúc đúc:
+0.346	0.527	0.349	Tinh hệ Sát Phá Tham roi vào cung phúc đức, tất nhiên người
+0.308	0.503	0.387	này không cách nào chịu yên với hiện trạng, mà sẽ đũng cảm khiêu
+0.308	0.483	0.387	chiến với cuộc sống, tính chủ quan, mạnh mè, nhỏ kì niệm cũ, trong
+0.305	0.461	0.387	tinh cảm, nhưng cùng kiêu mạn, không thuẫn tinh, tinh thần độc
+0.308	0.439	0.387	chiếm rất mạnh, rất ghen tuông, không cách nào chậu đụng được sự
+0.308	0.419	0.385	phân bội, thà làm viên ngọc nát chó không chịu làm miếng ngỏi lành.
+0.308	0.396	0.387	Tuy bản thân "Sát Phá Tham" rất trân quý tinh yêu, nhưng lại khỏ
+0.308	0.374	0.385	cưỡng lại sự dẫn dụ của "phong hoa tuyết nguyệt". Họ cùng rất xem
+0.310	0.354	0.380	rọng thành tựu của mình, trong trường hợp sự nghiệp và tình yêu
+0.305	0.330	0.387	không cách nào lưỡng toàn, thông thường họ sẽ hi sinh tinh cảm.
+0.308	0.308	0.385	Nhưng nên biết, đó là đổi tượng hôn nhân của họ chọn cách chia tay.
+0.308	0.288	0.387	chó không phải mệnh tạo. Do đó sẽ có cảnh không cam tâm, yêu hận
+0.308	0.266	0.387	tinh sấu; đầu mỗi ở các sao chiếu hội, xem có thuấn lương không để
+0.305	0.246	0.162	biết phản ứng của mệnh tạo.
+0.346	0.200	0.169	Văn Xương ở cung phúc đức
+0.346	0.178	0.346	Mệnh tạo có cá tính ôn hòa, tao nhã, cử chỉ sang quý. Về co
+0.308	0.160	0.385	bàn, duyên với người khác giới không đến nỗi tệ, nhưng vi vậy mà
+0.308	0.116	0.074	THIÊN CƠ LUẬN
+0.667	0.109	0.023	295

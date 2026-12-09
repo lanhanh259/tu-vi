@@ -1,0 +1,33 @@
+0.349	0.918	0.346	Thai Am, Thien Phi hay Vi Khic d cung dien trach, khong
+0.308	0.896	0.338	c6 Hoa Ki hoic Dia Khing, Dia Kifp, Hoa Tinh, Linh Tinh：
+0.346	0.874	0.346	Thai Am, Thitn Phi hay Vi Khic deu dupc xem la "tai tinh，
+0.313	0.852	0.374	cung dien trach la "tai phi nhip kho"， chi ve tien cia doi dao
+0.313	0.832	0.146	thung gitra ba sao nay va
+0.464	0.832	0.231	c6 su khic bift nhb Thai Am la chi ve
+0.308	0.806	0.385	difn trach, no o cung dien trach Ia chi vE bat ding sin rat cao gif：
+0.308	0.788	0.385	con Thien Phi lh "kho chia"， va Vi Khic la chi vE tai bach, hai sao
+0.308	0.764	0.385	nay o cung difn trach la chi ve tien goi trong ngin hing khong it
+0.308	0.744	0.385	（hofc c6 nhifu tifn cia dE dinh）， Nhung ngubi c6 Thien Phi d cung
+0.308	0.722	0.385	dien trach thi ha titn, bun xin hon. Cic sao nhu Hoa Tinh Linh Tinh
+0.308	0.699	0.385	Dia Khong, Dia Kifp dfu la "hao tinh'， nihip cung diin trach lh cha
+0.308	0.677	0.128	ve tinh trang "pha tai，
+0.349	0.633	0.185	（2） NhGng cich cuc kho phat tat：
+0.346	0.611	0.346	NEu ban co mot trong nhang t6 hop sao nlhur dubi dly, thil
+0.308	0.589	0.221	cin phai thin trong, co the biTphs tar：
+0.349	0.547	0.287	Cung dien trach co Va Khuc nhung Sip Hoa Tink：
+0.349	0.525	0.344	“Tai tinh" （sao tiEn thl） Va Khdc rat thich bay vio cung dien
+0.308	0.503	0.385	trach, cha vE co thE thanh dai phd; nhumg, Vi Khic thubc kim lal cat
+0.308	0.483	0.385	gher dong cung vGi Hb Tinh thade hoa, vi hba se khkc kim, chi ve
+0.308	0.460	0.385	iin hao thi phi, khong nhang de bi "phh tal"， ma bat ding skn va
+0.305	0.439	0.295	tinh cam ngubi trong nha clng dfu de xay ra vin de
+0.349	0.396	0.344	Cung huynh de hay cung dien trach co H6a Lic ［nim sinhl|
+0.308	0.374	0.167	nhung sao nay lai ty Hoa Kj：
+0.346	0.354	0.346	Vi du nhur ngubi sinh nim Ciip, cung huynh de hay cung
+0.308	0.332	0.385	dien trach co Litm Trinh Hba Lix ［nim sinh） （oung difn trach, cung
+0.308	0.308	0.385	huyrh de Hoo Loc vGin Ih chuyin ndt）. Gih thilt cung ditn trach hay
+0.308	0.288	0.382	cung huynh de co can la Binh, thi Litm Trinh tr H6a Ki deu la
+0.308	0.266	0.385	nurong chuyin phic thinh hoa, rilt oo the vi sai liim trong vifc quan li
+0.308	0.246	0.251	bi chinh va kEhoach dsu turmi dai "phs tai，
+0.346	0.200	0.341	Cung difn trach co Hoa Ki, con co Hoa Lok hay Hoa Quyin：
+0.346	0.180	0.344	Hai t6 hop niy deu chi ve trong cufe dof ft nhat se co mot
+0.492	0.138	0.197	TRINC CHAD TU VI DAE SO-T/ MOA MLA：

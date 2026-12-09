@@ -1,0 +1,35 @@
+0.202	0.931	0.628	Trong tinh he nav. Thai Am Hia Khoa ci san loe. ket chu t
+0.122	0.909	0.712	Iinh: neu lai duge Van Xuong. Van Khic hei chieu. thi day la cach
+0.122	0.887	0.716	"LGc van cing menh"， chu ve co vo dep. khna cur cong, danh thuan
+0.123	0.867	0.574	lgi, d thoi hien dal. thi thich hop nghien ciru hoc thuat
+0.207	0.841	0.638	Ngubi co tinh he nay thu menh,nam chu vE phong thai nhn
+0.125	0.819	0.722	nha, nir chi vE thich trang diem. lam dep. Cho nen deu tao duroc hdn
+0.123	0.797	0.633	cam vdi nguii khac, neu co tinh than sung man thl toan mi.
+0.207	0.772	0.644	O dai van hoic luru nien ma Bip tinh he nay, chi ve tai l6c
+0.125	0.750	0.726	thuan Ioi toai y,nhung khong bieu trung cho viec sang lap su
+0.125	0.729	0.090	nghifp.
+0.203	0.681	0.656	"Thai Am, Thai Durong" d6ng d6 d hal cung Siru hoac Mui.
+0.123	0.657	0.736	Thai Am Hba Khoa, at se dong do vdi Da La, hoic hoi Kinh Duong
+0.125	0.635	0.738	Da La; cung tam hop la Thien Luong doc tpa, va mupn "Thien Co，
+0.125	0.610	0.392	Cu Mon"， md Cu Mon Hba Quytn.
+0.207	0.586	0.654	Do Thai Am d6ng d6 voil Thai Durong nen luc cua Hoa Khoa
+0.125	0.563	0.737	bieu hien kem hon, khong hitn hach bang Thai Duong Hba Khow; vi
+0.125	0.539	0.717	vay chl co hu danh vE mat danh nghia, ma khong co lol ich thuc te.
+0.205	0.515	0.659	Thai Duong a cung Siru co sirc anh hurong nho, do do Thail
+0.125	0.492	0.739	Am Hoa Khoa d cung Siru tdt hom d cung Mil, thur te ho. Murgn
+0.123	0.469	0.743	"Thien Co, Cu M6n" de hoi hop. ma Cu Mon Hba Quyen, thich hop
+0.121	0.445	0.747	"ding Iot nbi de kieim tian"， co the phat huy nang Iuc phuc vucia tai
+0.123	0.420	0.134	noi chuyen.
+0.205	0.399	0.664	Nhumg nir menh bat Igi va hon nhan, nam menh thi co the
+0.125	0.376	0.524	muon Iuc cia Thai Am Hba Khoa de ba khuyet.
+0.201	0.330	0.669	"Thien Co, Thai Am" dong de hai cung Din hofc ThAn, Thhi
+0.125	0.306	0.743	Am Hba Khoa （b cung Than con hei Loc T6n）： hol Thien Ddng df
+0.123	0.281	0.310	toa va Thien Lurong doc tpa.
+0.203	0.260	0.668	Trong t6 hop nay, neu Thai Am khdng Hde Khoa, thi dly ia
+0.123	0.235	0.742	mang roi xa que huong, sau khi Hba Khoa se khiein cho bdmn chlt wtin
+0.121	0.215	0.744	hieu dong troi ndi cia hai sao Thien Ca va Thal Am trb thinh dn
+0.121	0.189	0.740	dinh, co the phat trien o ban dla, ma con c tieig tam.Co dwu. nguGn
+0.121	0.166	0.678	HiEn tal van gap nhieu song gid, trdlc tro; d cung Than thi tot hom.
+0.201	0.148	0.665	Thai Am Hba Khoe Lam manh them slc thdi thich hope wf
+0.121	0.121	0.515	cong viec noi vu. vi vay nen lam vE hanh chinh.
+0.121	0.078	0.240	RHAM THILN OLAH NI CAP

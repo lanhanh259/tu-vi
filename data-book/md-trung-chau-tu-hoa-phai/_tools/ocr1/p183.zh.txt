@@ -1,0 +1,24 @@
+0.208	0.920	0.587	chong, trurong hop co Hoa Khoa, co the doan la gitra hai nguoi co tro
+0.208	0.898	0.587	chuyen trao dbi voi nhau, cang co khong it co hoi ket giao ban khac
+0.208	0.875	0.587	gioi, ma con co the duy tri moi lien he vui ve. Hon nira, thuring
+0.208	0.853	0.587	thuong nho gitra vo chong co su hieu biet nhau, vi vay du khong con
+0.208	0.832	0.535	tinh yeu. hai ngubi van co the noi loi chia tay mot cach tot dep.
+0.264	0.808	0.532	（12） Cung huynh de con la cung vi giao dich cia cung dien
+0.208	0.783	0.584	trach, truing hop co Hoa Khoa, liic menh tao mudn diteu phoi lai
+0.216	0.763	0.572	ditn trach'' cia minh, thong thuomg deu co the roil khoi tay minb
+0.216	0.742	0.331	ci gia ca hop li, ma khong biton that.
+0.227	0.675	0.550	n cia menh tao diu c the git dugc nguyin gis tri, khong bi ir
+0.216	0.518	0.569	em luc thc dong cia Khoa, nhung khong phai anh chi cm la quy
+0.216	0.495	0.569	ahan cta menh tao, ma trai lal, menh tqo la quy nhin cia anh chi em
+0.212	0.473	0.580	sau khi tro giip via bao ve anh chi em rbi menh tao mdi c duoe canh
+0.208	0.452	0.208	anh em tro giup nhau.
+0.268	0.405	0.524	Tren Ia thust cac y tugng co bamn cia truing hop cung huynh
+0.212	0.385	0.584	de co Hoa Khoa ［nim sinh）， nhumg vifc sao nio H6a Khoa cing
+0.212	0.360	0.584	dong vai tro ning nhe trong qud trinh chuyen bitn cia sur tinh.Vidu
+0.212	0.337	0.584	nhu Ti Vi Hoa Khoa va Ta Phu Hoa Khoa, tuy diu co y nghia teu
+0.208	0.317	0.584	tai gisi nan, nhumg do hai sao co sur chenh lach Iom nho nen g nghia
+0.208	0.295	0.587	imng nghifm caing khac biet rat Iom, Iuc tfc dong va ket quh cia
+0.212	0.272	0.580	ching cing khac nhau rat xa. Nhat la ve tic d6 va chch giii quyet
+0.208	0.250	0.587	vin de, tiay theo tinh cia chc sao mi co cha khac nhau; neu khong
+0.212	0.228	0.584	phan bift ti mi cach giai guyet van de, thi rat kh6 phat trien kha ning
+0.212	0.205	0.312	lusn giai sur tinh mot cach ding dan.

@@ -1,0 +1,37 @@
+0.216	0.920	0.260	ngay sau phai hoi han su6t doi.
+0.275	0.897	0.513	Duoi day la cac y tugng co bin cua cung ditn trach tur Hoa
+0.216	0.878	0.041	Loc：
+0.275	0.855	0.513	（1） Lic cung dfen trach tur Hoa Loc, thong thuong se lien
+0.216	0.833	0.569	quan din chuyen dao hoa phong nhi, thoi gian xay ra sur kifn
+0.216	0.810	0.572	thurong thuimng la sau khi ket hon, trong xa hoi hien dai. ngoai trir oo
+0.216	0.790	0.390	the la ngoni tinh con co the la tinh cam thir hai.
+0.271	0.767	0.517	（2） Cung tir nir va cung dien trach Ia tuyin hoan lac, chi ve
+0.216	0.745	0.572	chuyin dio hoa phong nhi, nhur da thuat o tnr6c, git thiet thay tur
+0.216	0.722	0.572	hda Inam sink］ o cung tir ni, can cung ditn trach （dbi cung） sinh ra
+0.216	0.702	0.572	tur hda, nhur viy ditu kifn dao hoa da thanh lip. Nhung neu cung
+0.216	0.680	0.569	ditn trach thiy tu hoa ［nam sinh）， con cung tir nir xust hifn tu hoa，
+0.216	0.658	0.572	thi ditu kifn dio hoa cang thinh Iap. Trong hai tinh trang niy, dao
+0.216	0.635	0.572	hoa deu no sum sue, liy truing hop cung diin trach tu hba hudng
+0.216	0.612	0.572	img ti hoa ［nim sinb］ & cung tie nGe thi sur kitn dio hoa thuing xiy
+0.216	0.592	0.572	ra sau khi kat hon, hode doi tuong Ia nguoi da co hon udc. Neiu la tw
+0.216	0.570	0.572	Hoa LAc huring tmg, ahy la diim trieu se xhy ra chuyen "ngosi tinh”.
+0.216	0.548	0.572	vi “Le" 1a "duc tinhmg Do tu Hoa Loc khong co tinh kdo dail, cho nen
+0.215	0.526	0.421	"chuyen xe rao" khong phai la xay ra binh thuing
+0.271	0.503	0.517	（3） Ngubi co kit cflu cung dfen trach tu Hoa Loc, rit co duyen
+0.216	0.482	0.572	voi ngudi khdc gibi （nhung khong c6 nghia lh co duydn vei moi
+0.216	0.458	0.572	ngubi chung quanh）， la vi tu H6a Loc se chifu cung tir ndt, bat luan
+0.216	0.438	0.572	hau y hay vo y. thi day vin Ia mor kieu am thi kin dho, mo hb （gih
+0.216	0.415	0.572	thkt cung tir nt khong c tir hoa fnhm sinh）， nhur vfy co hoi "xe rdo"
+0.216	0.395	0.572	khong I6m Ifm）. NEu can cung phu the, cung tir ni, hay cung no box
+0.216	0.372	0.572	phi hoa nhap cung ditn trach, con khoi dong cung dien trach tu H6a
+0.216	0.352	0.572	Loe, cing co the xhy ra chuyfn dio hon phong nhi. Nhung niu do la
+0.216	0.328	0.572	VG Khic hay Thien Lurong tu Hoa Loc, thi co hol xdy ra sur kien dao
+0.216	0.308	0.186	hoa co the noi lh rat it.
+0.275	0.285	0.513	（4） Gid thiit cung tir ni thay H6a Ki ［nam sinh］ holc tu H6a
+0.216	0.263	0.572	Ki. con cung dien trach la tur H6a Lic, nhu vay can phai tranh ne hop
+0.216	0.242	0.572	thc Bam in, boi vi H6a Ki & "tha cung" nhat dinh se xung pha H6a
+0.216	0.218	0.572	Loc d cung dien trach, ngoii y tuong lim cho gia dao bat an, con lam
+0.216	0.198	0.569	hao ton tfem bac. Ung nghitm trong sinh hoat thue tE la se xiy ra tinb
+0.216	0.175	0.569	trang Lay bat dong sin cam ca hay iang tien de danh ra （thgm chi la
+0.216	0.153	0.572	vay mugn） cheo chong cong vifc Jam an khong may khd quan. Gis
+0.216	0.105	0.033	$50

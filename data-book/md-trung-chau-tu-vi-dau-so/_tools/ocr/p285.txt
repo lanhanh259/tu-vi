@@ -1,0 +1,39 @@
+0.211	0.938	0.097	(1) Tử Vi
+0.211	0.915	0.643	Từ Vi thú cung tài bạch, trong tình hình thông thường, chủ về
+0.136	0.892	0.084	giàu cỏ.
+0.213	0.871	0.641	Hội chiếu Phá Quân, chủ về cần phải trải qua sóng gió, trắc
+0.136	0.850	0.719	trở rồi mới được tiền của, nhưng sau khi có được tiền của vẫn gặp
+0.136	0.826	0.717	sóng gió, trắc trở. Hội sát tinh thì nên đề phòng sau khi được tiền của
+0.136	0.803	0.228	sẽ bị phá tán, thất bại.
+0.211	0.781	0.643	Tinh hình hoạnh phát, phát lên một cách nhanh chóng là Tử
+0.136	0.759	0.719	Vi có Thất Sát hội chiếu, còn có các sao cát hội hợp, rất ưa gặp Tả
+0.136	0.736	0.657	Phụ, Hữu Bật, chủ về nguồn tiền tài đến từ nhiều phương diện.
+0.209	0.714	0.645	Một tình hình khác là, Từ Vi có Kinh Dương hoặc Đà La hội
+0.133	0.693	0.721	chiêu; Từ Vi có Hóa Tinh hoặc Linh Tinh hội chiếu. Nhất là lúc Tử Vi
+0.133	0.670	0.719	hoặc Hoa Tinh, Linh Tinh, Kinh Dương, Đà La nhập miếu, càng chủ
+0.133	0.647	0.721	về hoạnh phát, chi sợ không được lâu. Nhưng nêu gặp thêm các sao
+0.133	0.626	0.721	hình, kị, Địa Không, Địa Kiếp, thì dù có hoạnh phát cũng e rằng sẽ
+0.133	0.602	0.304	phá tán rồi nghèo khố trở lại.
+0.207	0.580	0.647	Tử Vi thủ cung tài bạch, không ưa Địa Không, Địa Kiếp, Đại
+0.133	0.558	0.723	Hao đồng cư hoặc hội chiếu, chủ về bị người ta hiếp đáp, chèn ép,
+0.133	0.536	0.723	bóc lột khiến hao tổn, phá tán. Dù có các sao cát đồng thời hội chiếu,
+0.131	0.513	0.554	cũng chủ về tiền đến rồi tiền đi, không tích lũy được.
+0.207	0.491	0.647	Từ Vi ưa đồng độ hoặc hội chiếu với Lộc Tồn hoặc Hóa Lộc, chủ
+0.131	0.468	0.674	về có thể tích lũy tiền của, cũng chủ về có sở trường quản lí tài chính.
+0.205	0.447	0.651	"Tử Vi, Thiên Phủ", chủ về tiền bạc dồi dào, một đời giàu có,
+0.133	0.424	0.669	nhưng giỏi tích lũy tiền bạc chưa chắc đã giỏi vận dụng tiền bạc.
+0.205	0.402	0.222	"Từ Vi, Tham Lang"
+0.417	0.401	0.435	", nên dùng tài nghệ của bàn thân để cầu
+0.131	0.378	0.723	tài, không gặp các sao sát, kị thì chủ về trải qua gian nan nhưng có
+0.131	0.358	0.721	thể giàu có. Gặp Hoa Tinh, Linh Tinh, vì có Từ Vi khắc chế sức mạnh
+0.131	0.335	0.723	của Hoa Tinh, Linh Tinh, nên không bằng "Hoa Tham cách", "Linh
+0.133	0.312	0.435	Tham cách", có thể phát lên nhanh chóng.
+0.207	0.291	0.240	"Từ Vi, Thiên Tướng"
+0.439	0.289	0.413	", nếu cung mệnh là Thất Sát của cách
+0.133	0.267	0.719	cục "Hùng tú kiền nguyên", không gặp các sao ác, sao sát, thì tiên
+0.133	0.246	0.721	của dồi dào. Nếu gặp sao ác, sao sát, thì tiền của có thành tựu cũng bị
+0.133	0.222	0.721	phá. Cân phải xem kĩ cung tài bạch của từng đại hạn mà định.
+0.133	0.201	0.719	Nhưng trong đời ắt sẽ có nguồn tiền tài bất ngờ, nhờ vậy mà phát lên
+0.133	0.179	0.142	nhanh chóng.
+0.133	0.130	0.039	288
+0.470	0.132	0.384	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHẢI

@@ -1,0 +1,25 @@
+0.346	0.919	0.092	Vi du thue te 2：
+0.346	0.896	0.346	Nam minh, sinh gio Din, ngay 16, thing 10, ndm Ki Stnu
+0.305	0.875	0.387	（1938）. Dtin nam Canh Thin （ic 32 tu6i） di xdy ra tai ach nghitm
+0.305	0.852	0.121	trong- （kem hinh 45）
+0.308	0.724	0.072	整.
+0.379	0.641	0.023	WAO
+0.662	0.641	0.031	TUAT
+0.310	0.551	0.031	MORG
+0.369	0.551	0.023	DAN］
+0.408	0.547	0.036	OUANLS
+0.485	0.458	0.033	H.45
+0.349	0.414	0.346	Bat lusn Ih lufn doin benh tit hay tai bch, vE co bin, truGe
+0.308	0.392	0.387	tien phai c6 "dinh s6'， rfi mbt c6 "ing sf' xiy ra, nic la bat cir vife
+0.308	0.369	0.387	gi cing diu co moi quan he nhin quk, c6 tuyng khong gian rGi morl
+0.308	0.347	0.169	c6 tuong thoi gian tuong img.
+0.349	0.325	0.346	Quan sat tugng o mfnh bin cho thaiy, Vin Khic H6a Ki ［nam
+0.308	0.303	0.387	sinh｝ la sao nghitp chubng o cung tir ni cia nguyen cuc, cung tir ni
+0.308	0.281	0.385	1a o ngoai gia dinh, cing tuyng trung cho tuong ra ngoai di du lich，
+0.308	0.259	0.387	RGi quan sat hien tuong Ki chuytn phi H6a Ki cung tir nGr phi H6a
+0.308	0.237	0.387	Ki nhgp Thien Ding o oung ditn trach, thiy cung dien trach c6 Thail
+0.308	0.217	0.387	Am via Thitn Ding toa thi, ca hai sao deu thube thiy, lai rot vao
+0.305	0.195	0.249	tuyiin "tir dien"， cing thiy tuong c6 tai ach.
+0.349	0.173	0.346	Tiep theo.ching ta quan sat tinih hinh cung no boe cia
+0.305	0.152	0.392	riguyen auc phi hoa, can cung Ia Binh, phi H6a Lic nhip Thien Ding
+0.669	0.106	0.021	795

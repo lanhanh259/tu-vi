@@ -1,0 +1,2005 @@
+# Sinh bởi core/scripts/quan-he.ts từ la-so/h-dan/la-so.yaml + core/quy-tac.yaml
+_ghi_chu:
+  - File sinh tự động bởi core/scripts/quan-he.ts — không sửa tay.
+  - Chỉ có dữ kiện + nguồn. Không luận giải, không nhận định tốt/xấu.
+  - "Cách cục là 'nghi vấn': khớp điều kiện vị trí theo cách chuẩn hóa trong quy-tac.yaml > cach_cuc; 'sáng sủa' = M/V/Đ là giả định."
+tong_quat:
+  ban_menh: Thành Đầu Thổ (Thổ)
+  cuc: Hỏa Lục Cục
+  ban_menh_va_cuc: Cục sinh Bản Mệnh (Hỏa sinh Thổ)
+  nguon_ban_menh_va_cuc: chuong/p2-01-1-nhung-dieu-phai-chu-y-truoc-khi-luan-doan.md > 1.4. Bản Mệnh - Cục
+  nam_sinh_va_cung_menh:
+    nam: Mậu (Dương)
+    cung_menh: Mùi (Âm)
+    cung_am_duong_voi_nam: khác âm dương
+    nguon: chuong/p2-01-1-nhung-dieu-phai-chu-y-truoc-khi-luan-doan.md > 1.5. Năm sinh - Cung Mệnh
+  menh: Mùi (Thiên Tướng)
+  than: Hợi (Quan Lộc, vô chính diệu)
+  tuan: Thân-Dậu
+  triet: Tý-Sửu
+cung:
+  - cung: Nô Bộc
+    dia_chi: Tý
+    dai_han: 76–85
+    chinh_tinh:
+      - Thiên Cơ (Đ)
+    quan_he:
+      doi_cung: Ngọ (Huynh Đệ)
+      tam_hop:
+        - Thân (Phụ Mẫu)
+        - Thìn (Tử Tức)
+      nhi_hop: Sửu (Thiên Di)
+      luc_hai: Mùi (Mệnh)
+      nguon:
+        doi_cung: chuong/p1-09-9-dinh-huong-chieu.md > 9.2. Xung chiếu
+        tam_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.1. Tam chiếu
+        nhi_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.3. Nhị hợp
+        luc_hai: mac-dinh
+    giap:
+      cung_ke:
+        - dia_chi: Hợi
+          ten: Quan Lộc
+          sao:
+            - Tả Phù
+            - Hỏa Tinh
+            - Thiên Đức
+            - Phúc Đức
+            - Ân Quang
+            - Bát Tọa
+            - Kiếp Sát
+            - Phi Liêm
+        - dia_chi: Sửu
+          ten: Thiên Di
+          sao:
+            - Phá Quân
+            - Tử Vi
+            - Thiên Khôi
+            - Địa Kiếp
+            - Quốc Ấn
+            - Hồng Loan
+            - Thiên Thọ
+            - Quả Tú
+            - Trực Phù
+            - Tướng Quân
+      cap_sao_giap: []
+      nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md > Chính không bằng chiếu chiếu không bằng Giáp
+      nguon_loai: bo-tro
+    tam_phuong_tu_chinh:
+      cac_cung:
+        - Tý (Nô Bộc) — bản cung
+        - Thân (Phụ Mẫu) — tam hợp
+        - Thìn (Tử Tức) — tam hợp
+        - Ngọ (Huynh Đệ) — xung chiếu
+      chinh_tinh:
+        - sao: Thiên Cơ
+          do_sang: Đ
+          o: Tý (Nô Bộc)
+        - sao: Thiên Đồng
+          do_sang: M
+          o: Thân (Phụ Mẫu)
+        - sao: Thiên Lương
+          do_sang: V
+          o: Thân (Phụ Mẫu)
+        - sao: Thái Âm
+          do_sang: H
+          o: Thìn (Tử Tức)
+        - sao: Cự Môn
+          do_sang: V
+          o: Ngọ (Huynh Đệ)
+      cat_tinh:
+        - sao: Văn Xương
+          do_sang: H
+          o: Thân (Phụ Mẫu)
+        - sao: Thiên Mã
+          do_sang: H
+          o: Thân (Phụ Mẫu)
+        - sao: Văn Khúc
+          do_sang: H
+          o: Ngọ (Huynh Đệ)
+      sat_tinh:
+        - sao: Đà La
+          do_sang: Đ
+          o: Thìn (Tử Tức)
+        - sao: Kình Dương
+          do_sang: H
+          o: Ngọ (Huynh Đệ)
+      tu_hoa:
+        - sao: Hóa Kỵ
+          o: Tý (Nô Bộc)
+        - sao: Hóa Quyền
+          o: Thìn (Tử Tức)
+      luc_bai:
+        - sao: Thiên Hư
+          do_sang: Đ
+          o: Thân (Phụ Mẫu)
+        - sao: Đại Hao
+          o: Thân (Phụ Mẫu)
+        - sao: Thiên Khốc
+          do_sang: H
+          o: Thìn (Tử Tức)
+        - sao: Tang Môn
+          o: Thìn (Tử Tức)
+      nguon: chuong/p1-09-9-dinh-huong-chieu.md > 9.4. Tóm tắt
+    tuan_triet:
+      an_ngu:
+        - Triệt
+      triet_dam: true
+      ghi_chu_triet_dam: "can năm Mậu (Dương) → Triệt đậm ở cung Dương: Tý"
+      nguon_triet_dam: bai/33-tuan-triet-co-loi-ich-gi-cho-menh-co-chinh-dieu.md > Tuần Triệt có lợi ích gì cho mệnh có chính diệu
+      nguon_loai: bo-tro
+      trong_tam_phuong:
+        - Tuần @Thân (Phụ Mẫu)
+      anh_huong_qua_cung_chieu: cần xét tay — sách không nói (quy-tac.yaml > tuan_triet.khong_co)
+      nguon: chuong/p1-08-8-an-sao.md > 8.37. Bộ sao Nhị Không (Tuần Trung không vong (Tuần), Triệt Lộ không vong (Triệt))
+    ngu_hanh:
+      cung: Dương Thủy
+      ban_menh: Thổ
+      cung_va_ban_menh: Bản Mệnh khắc cung (Thổ khắc Thủy)
+      chinh_tinh:
+        - sao: Thiên Cơ
+          hanh: Âm Mộc
+          voi_cung: cung sinh chính tinh (Thủy sinh Mộc)
+          voi_ban_menh: chính tinh khắc Bản Mệnh (Mộc khắc Thổ)
+      hanh_tam_hop: Thủy
+      nhi_hop_nhin_tu_cung: sinh nhập
+      xung_nhin_tu_cung: khắc xuất
+      nguon:
+        cung: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.4.1. Phối hợp Ngũ Hành, Ngũ Sắc, định Bát Quái và Phương
+        sao: chuong/p2-03-3-dac-tinh-cac-sao.md > (heading của từng sao, ví dụ 3.1. Tử Vi (Nam Bắc Đẩu tinh, Dương Thổ, Đế tinh))
+        sinh_khac: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.1.1. Tương sinh
+        tam_hop_nhi_hop_xung: bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu
+        nguon_loai_tam_hop_nhi_hop_xung: bo-tro
+    vo_chinh_dieu:
+      la: false
+    sao_luu_trong_cung:
+      - L.Thiên Khốc
+      - L.Thiên Hư
+      - L.Hóa Quyền
+    van_han_tai_cung:
+      - tiểu hạn 2026
+    cach_cuc_nghi_van:
+      - id: KY.1
+        ten: Tam ám
+        loai: sao
+        nguon: chuong/p2-03-3-dac-tinh-cac-sao.md > 3.26. Hóa Kỵ (Thủy)
+        ly_do: Hóa Kỵ tại Tý; Đà La @Thìn, Thiên Riêu @Thân trong tam phương tứ chính.
+  - cung: Thiên Di
+    dia_chi: Sửu
+    dai_han: 66–75
+    chinh_tinh:
+      - Phá Quân (V)
+      - Tử Vi (Đ)
+    quan_he:
+      doi_cung: Mùi (Mệnh)
+      tam_hop:
+        - Tỵ (Phu Thê)
+        - Dậu (Phúc Đức)
+      nhi_hop: Tý (Nô Bộc)
+      luc_hai: Ngọ (Huynh Đệ)
+      nguon:
+        doi_cung: chuong/p1-09-9-dinh-huong-chieu.md > 9.2. Xung chiếu
+        tam_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.1. Tam chiếu
+        nhi_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.3. Nhị hợp
+        luc_hai: mac-dinh
+    giap:
+      cung_ke:
+        - dia_chi: Tý
+          ten: Nô Bộc
+          sao:
+            - Thiên Cơ
+            - Hóa Kỵ
+            - Tấu Thư
+            - Điếu Khách
+            - Thiên Thương
+        - dia_chi: Dần
+          ten: Tật Ách
+          sao:
+            - Địa Giải
+            - Thái Tuế
+            - Tiểu Hao
+            - Thiên Sứ
+      cap_sao_giap: []
+      nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md > Chính không bằng chiếu chiếu không bằng Giáp
+      nguon_loai: bo-tro
+    tam_phuong_tu_chinh:
+      cac_cung:
+        - Sửu (Thiên Di) — bản cung
+        - Tỵ (Phu Thê) — tam hợp
+        - Dậu (Phúc Đức) — tam hợp
+        - Mùi (Mệnh) — xung chiếu
+      chinh_tinh:
+        - sao: Phá Quân
+          do_sang: V
+          o: Sửu (Thiên Di)
+        - sao: Tử Vi
+          do_sang: Đ
+          o: Sửu (Thiên Di)
+        - sao: Tham Lang
+          do_sang: H
+          o: Tỵ (Phu Thê)
+        - sao: Liêm Trinh
+          do_sang: H
+          o: Tỵ (Phu Thê)
+        - sao: Thất Sát
+          do_sang: H
+          o: Dậu (Phúc Đức)
+        - sao: Vũ Khúc
+          do_sang: Đ
+          o: Dậu (Phúc Đức)
+        - sao: Thiên Tướng
+          do_sang: Đ
+          o: Mùi (Mệnh)
+      cat_tinh:
+        - sao: Thiên Khôi
+          o: Sửu (Thiên Di)
+        - sao: Lộc Tồn
+          o: Tỵ (Phu Thê)
+        - sao: Thiên Việt
+          o: Mùi (Mệnh)
+      sat_tinh:
+        - sao: Địa Kiếp
+          o: Sửu (Thiên Di)
+        - sao: Linh Tinh
+          do_sang: Đ
+          o: Tỵ (Phu Thê)
+        - sao: Địa Không
+          do_sang: H
+          o: Dậu (Phúc Đức)
+      tu_hoa:
+        - sao: Hóa Lộc
+          o: Tỵ (Phu Thê)
+      luc_bai: []
+      nguon: chuong/p1-09-9-dinh-huong-chieu.md > 9.4. Tóm tắt
+    tuan_triet:
+      an_ngu:
+        - Triệt
+      triet_dam: false
+      ghi_chu_triet_dam: "can năm Mậu (Dương) → Triệt đậm ở cung Dương: Tý"
+      nguon_triet_dam: bai/33-tuan-triet-co-loi-ich-gi-cho-menh-co-chinh-dieu.md > Tuần Triệt có lợi ích gì cho mệnh có chính diệu
+      nguon_loai: bo-tro
+      trong_tam_phuong:
+        - Tuần @Dậu (Phúc Đức)
+      anh_huong_qua_cung_chieu: cần xét tay — sách không nói (quy-tac.yaml > tuan_triet.khong_co)
+      nguon: chuong/p1-08-8-an-sao.md > 8.37. Bộ sao Nhị Không (Tuần Trung không vong (Tuần), Triệt Lộ không vong (Triệt))
+    ngu_hanh:
+      cung: Âm Thổ
+      ban_menh: Thổ
+      cung_va_ban_menh: cùng hành (Thổ)
+      chinh_tinh:
+        - sao: Phá Quân
+          hanh: Âm Thủy
+          voi_cung: cung khắc chính tinh (Thổ khắc Thủy)
+          voi_ban_menh: Bản Mệnh khắc chính tinh (Thổ khắc Thủy)
+        - sao: Tử Vi
+          hanh: Dương Thổ
+          voi_cung: cùng hành (Thổ)
+          voi_ban_menh: cùng hành (Thổ)
+      hanh_tam_hop: Kim
+      nhi_hop_nhin_tu_cung: sinh xuất
+      xung_nhin_tu_cung: khắc xuất
+      nguon:
+        cung: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.4.1. Phối hợp Ngũ Hành, Ngũ Sắc, định Bát Quái và Phương
+        sao: chuong/p2-03-3-dac-tinh-cac-sao.md > (heading của từng sao, ví dụ 3.1. Tử Vi (Nam Bắc Đẩu tinh, Dương Thổ, Đế tinh))
+        sinh_khac: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.1.1. Tương sinh
+        tam_hop_nhi_hop_xung: bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu
+        nguon_loai_tam_hop_nhi_hop_xung: bo-tro
+    vo_chinh_dieu:
+      la: false
+    sao_luu_trong_cung: []
+    van_han_tai_cung: []
+    cach_cuc_nghi_van: []
+  - cung: Tật Ách
+    dia_chi: Dần
+    dai_han: 56–65
+    chinh_tinh: []
+    quan_he:
+      doi_cung: Thân (Phụ Mẫu)
+      tam_hop:
+        - Ngọ (Huynh Đệ)
+        - Tuất (Điền Trạch)
+      nhi_hop: Hợi (Quan Lộc)
+      luc_hai: Tỵ (Phu Thê)
+      nguon:
+        doi_cung: chuong/p1-09-9-dinh-huong-chieu.md > 9.2. Xung chiếu
+        tam_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.1. Tam chiếu
+        nhi_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.3. Nhị hợp
+        luc_hai: mac-dinh
+    giap:
+      cung_ke:
+        - dia_chi: Sửu
+          ten: Thiên Di
+          sao:
+            - Phá Quân
+            - Tử Vi
+            - Thiên Khôi
+            - Địa Kiếp
+            - Quốc Ấn
+            - Hồng Loan
+            - Thiên Thọ
+            - Quả Tú
+            - Trực Phù
+            - Tướng Quân
+        - dia_chi: Mão
+          ten: Tài Bạch
+          sao:
+            - Thiên Phủ
+            - Hóa Khoa
+            - Hữu Bật
+            - Thiên Giải
+            - Thiên Phúc
+            - Thiên Quan
+            - Đào Hoa
+            - Thiếu Dương
+            - Thanh Long
+            - Thiên Quý
+            - Tam Thai
+            - Thiên Không
+      cap_sao_giap:
+        - cap: Tử Vi – Thiên Phủ
+          trai: "Sửu: Tử Vi"
+          phai: "Mão: Thiên Phủ"
+          nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md
+          nguon_loai: bo-tro
+      nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md > Chính không bằng chiếu chiếu không bằng Giáp
+      nguon_loai: bo-tro
+    tam_phuong_tu_chinh:
+      cac_cung:
+        - Dần (Tật Ách) — bản cung
+        - Ngọ (Huynh Đệ) — tam hợp
+        - Tuất (Điền Trạch) — tam hợp
+        - Thân (Phụ Mẫu) — xung chiếu
+      chinh_tinh:
+        - sao: Cự Môn
+          do_sang: V
+          o: Ngọ (Huynh Đệ)
+        - sao: Thái Dương
+          do_sang: H
+          o: Tuất (Điền Trạch)
+        - sao: Thiên Đồng
+          do_sang: M
+          o: Thân (Phụ Mẫu)
+        - sao: Thiên Lương
+          do_sang: V
+          o: Thân (Phụ Mẫu)
+      cat_tinh:
+        - sao: Văn Khúc
+          do_sang: H
+          o: Ngọ (Huynh Đệ)
+        - sao: Văn Xương
+          do_sang: H
+          o: Thân (Phụ Mẫu)
+        - sao: Thiên Mã
+          do_sang: H
+          o: Thân (Phụ Mẫu)
+      sat_tinh:
+        - sao: Kình Dương
+          do_sang: H
+          o: Ngọ (Huynh Đệ)
+      tu_hoa: []
+      luc_bai:
+        - sao: Tiểu Hao
+          o: Dần (Tật Ách)
+        - sao: Bạch Hổ
+          o: Tuất (Điền Trạch)
+        - sao: Thiên Hư
+          do_sang: Đ
+          o: Thân (Phụ Mẫu)
+        - sao: Đại Hao
+          o: Thân (Phụ Mẫu)
+      nguon: chuong/p1-09-9-dinh-huong-chieu.md > 9.4. Tóm tắt
+    tuan_triet:
+      an_ngu: []
+      trong_tam_phuong:
+        - Tuần @Thân (Phụ Mẫu)
+      anh_huong_qua_cung_chieu: cần xét tay — sách không nói (quy-tac.yaml > tuan_triet.khong_co)
+      nguon: chuong/p1-08-8-an-sao.md > 8.37. Bộ sao Nhị Không (Tuần Trung không vong (Tuần), Triệt Lộ không vong (Triệt))
+    ngu_hanh:
+      cung: Dương Mộc
+      ban_menh: Thổ
+      cung_va_ban_menh: cung khắc Bản Mệnh (Mộc khắc Thổ)
+      chinh_tinh: []
+      hanh_tam_hop: Hỏa
+      nhi_hop_nhin_tu_cung: sinh nhập
+      xung_nhin_tu_cung: khắc nhập
+      nguon:
+        cung: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.4.1. Phối hợp Ngũ Hành, Ngũ Sắc, định Bát Quái và Phương
+        sao: chuong/p2-03-3-dac-tinh-cac-sao.md > (heading của từng sao, ví dụ 3.1. Tử Vi (Nam Bắc Đẩu tinh, Dương Thổ, Đế tinh))
+        sinh_khac: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.1.1. Tương sinh
+        tam_hop_nhi_hop_xung: bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu
+        nguon_loai_tam_hop_nhi_hop_xung: bo-tro
+    vo_chinh_dieu:
+      la: true
+      muon_tu_doi_cung:
+        - Thiên Đồng (M) @Thân
+        - Thiên Lương (V) @Thân
+      nguon: chuong/p2-01-1-nhung-dieu-phai-chu-y-truoc-khi-luan-doan.md > 1.6. Chính tinh cung Mệnh
+    sao_luu_trong_cung:
+      - L.Bạch Hổ
+    van_han_tai_cung: []
+    cach_cuc_nghi_van: []
+  - cung: Tài Bạch
+    dia_chi: Mão
+    dai_han: 46–55
+    chinh_tinh:
+      - Thiên Phủ (B)
+    quan_he:
+      doi_cung: Dậu (Phúc Đức)
+      tam_hop:
+        - Hợi (Quan Lộc)
+        - Mùi (Mệnh)
+      nhi_hop: Tuất (Điền Trạch)
+      luc_hai: Thìn (Tử Tức)
+      nguon:
+        doi_cung: chuong/p1-09-9-dinh-huong-chieu.md > 9.2. Xung chiếu
+        tam_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.1. Tam chiếu
+        nhi_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.3. Nhị hợp
+        luc_hai: mac-dinh
+    giap:
+      cung_ke:
+        - dia_chi: Dần
+          ten: Tật Ách
+          sao:
+            - Địa Giải
+            - Thái Tuế
+            - Tiểu Hao
+            - Thiên Sứ
+        - dia_chi: Thìn
+          ten: Tử Tức
+          sao:
+            - Thái Âm
+            - Hóa Quyền
+            - Đà La
+            - Phong Cáo
+            - Lực Sỹ
+            - Thiên Hình
+            - Thiên Khốc
+            - Tang Môn
+            - Thiên La
+      cap_sao_giap: []
+      nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md > Chính không bằng chiếu chiếu không bằng Giáp
+      nguon_loai: bo-tro
+    tam_phuong_tu_chinh:
+      cac_cung:
+        - Mão (Tài Bạch) — bản cung
+        - Hợi (Quan Lộc) — tam hợp
+        - Mùi (Mệnh) — tam hợp
+        - Dậu (Phúc Đức) — xung chiếu
+      chinh_tinh:
+        - sao: Thiên Phủ
+          do_sang: B
+          o: Mão (Tài Bạch)
+        - sao: Thiên Tướng
+          do_sang: Đ
+          o: Mùi (Mệnh)
+        - sao: Thất Sát
+          do_sang: H
+          o: Dậu (Phúc Đức)
+        - sao: Vũ Khúc
+          do_sang: Đ
+          o: Dậu (Phúc Đức)
+      cat_tinh:
+        - sao: Hữu Bật
+          o: Mão (Tài Bạch)
+        - sao: Tả Phù
+          o: Hợi (Quan Lộc)
+        - sao: Thiên Việt
+          o: Mùi (Mệnh)
+      sat_tinh:
+        - sao: Hỏa Tinh
+          do_sang: H
+          o: Hợi (Quan Lộc)
+        - sao: Địa Không
+          do_sang: H
+          o: Dậu (Phúc Đức)
+      tu_hoa:
+        - sao: Hóa Khoa
+          o: Mão (Tài Bạch)
+      luc_bai: []
+      nguon: chuong/p1-09-9-dinh-huong-chieu.md > 9.4. Tóm tắt
+    tuan_triet:
+      an_ngu: []
+      trong_tam_phuong:
+        - Tuần @Dậu (Phúc Đức)
+      anh_huong_qua_cung_chieu: cần xét tay — sách không nói (quy-tac.yaml > tuan_triet.khong_co)
+      nguon: chuong/p1-08-8-an-sao.md > 8.37. Bộ sao Nhị Không (Tuần Trung không vong (Tuần), Triệt Lộ không vong (Triệt))
+    ngu_hanh:
+      cung: Âm Mộc
+      ban_menh: Thổ
+      cung_va_ban_menh: cung khắc Bản Mệnh (Mộc khắc Thổ)
+      chinh_tinh:
+        - sao: Thiên Phủ
+          hanh: Âm Thổ
+          voi_cung: cung khắc chính tinh (Mộc khắc Thổ)
+          voi_ban_menh: cùng hành (Thổ)
+      hanh_tam_hop: Mộc
+      nhi_hop_nhin_tu_cung: sinh xuất
+      xung_nhin_tu_cung: khắc nhập
+      nguon:
+        cung: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.4.1. Phối hợp Ngũ Hành, Ngũ Sắc, định Bát Quái và Phương
+        sao: chuong/p2-03-3-dac-tinh-cac-sao.md > (heading của từng sao, ví dụ 3.1. Tử Vi (Nam Bắc Đẩu tinh, Dương Thổ, Đế tinh))
+        sinh_khac: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.1.1. Tương sinh
+        tam_hop_nhi_hop_xung: bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu
+        nguon_loai_tam_hop_nhi_hop_xung: bo-tro
+    vo_chinh_dieu:
+      la: false
+    sao_luu_trong_cung:
+      - L.Đào Hoa
+      - L.Thiên Đức
+    van_han_tai_cung: []
+    cach_cuc_nghi_van: []
+  - cung: Tử Tức
+    dia_chi: Thìn
+    dai_han: 36–45
+    chinh_tinh:
+      - Thái Âm (H)
+    quan_he:
+      doi_cung: Tuất (Điền Trạch)
+      tam_hop:
+        - Thân (Phụ Mẫu)
+        - Tý (Nô Bộc)
+      nhi_hop: Dậu (Phúc Đức)
+      luc_hai: Mão (Tài Bạch)
+      nguon:
+        doi_cung: chuong/p1-09-9-dinh-huong-chieu.md > 9.2. Xung chiếu
+        tam_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.1. Tam chiếu
+        nhi_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.3. Nhị hợp
+        luc_hai: mac-dinh
+    giap:
+      cung_ke:
+        - dia_chi: Mão
+          ten: Tài Bạch
+          sao:
+            - Thiên Phủ
+            - Hóa Khoa
+            - Hữu Bật
+            - Thiên Giải
+            - Thiên Phúc
+            - Thiên Quan
+            - Đào Hoa
+            - Thiếu Dương
+            - Thanh Long
+            - Thiên Quý
+            - Tam Thai
+            - Thiên Không
+        - dia_chi: Tỵ
+          ten: Phu Thê
+          sao:
+            - Tham Lang
+            - Liêm Trinh
+            - Hóa Lộc
+            - Lộc Tồn
+            - Linh Tinh
+            - Thiếu Âm
+            - Bác Sỹ
+            - Lưu Hà
+            - Cô Thần
+      cap_sao_giap:
+        - cap: Thiếu Dương – Thiếu Âm
+          trai: "Mão: Thiếu Dương"
+          phai: "Tỵ: Thiếu Âm"
+          nguon: chuong/p2-19-19-phan-cuc.md > 19.2.1. Kim Dư Phù Giá
+      nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md > Chính không bằng chiếu chiếu không bằng Giáp
+      nguon_loai: bo-tro
+    tam_phuong_tu_chinh:
+      cac_cung:
+        - Thìn (Tử Tức) — bản cung
+        - Thân (Phụ Mẫu) — tam hợp
+        - Tý (Nô Bộc) — tam hợp
+        - Tuất (Điền Trạch) — xung chiếu
+      chinh_tinh:
+        - sao: Thái Âm
+          do_sang: H
+          o: Thìn (Tử Tức)
+        - sao: Thiên Đồng
+          do_sang: M
+          o: Thân (Phụ Mẫu)
+        - sao: Thiên Lương
+          do_sang: V
+          o: Thân (Phụ Mẫu)
+        - sao: Thiên Cơ
+          do_sang: Đ
+          o: Tý (Nô Bộc)
+        - sao: Thái Dương
+          do_sang: H
+          o: Tuất (Điền Trạch)
+      cat_tinh:
+        - sao: Văn Xương
+          do_sang: H
+          o: Thân (Phụ Mẫu)
+        - sao: Thiên Mã
+          do_sang: H
+          o: Thân (Phụ Mẫu)
+      sat_tinh:
+        - sao: Đà La
+          do_sang: Đ
+          o: Thìn (Tử Tức)
+      tu_hoa:
+        - sao: Hóa Quyền
+          o: Thìn (Tử Tức)
+        - sao: Hóa Kỵ
+          o: Tý (Nô Bộc)
+      luc_bai:
+        - sao: Thiên Khốc
+          do_sang: H
+          o: Thìn (Tử Tức)
+        - sao: Tang Môn
+          o: Thìn (Tử Tức)
+        - sao: Thiên Hư
+          do_sang: Đ
+          o: Thân (Phụ Mẫu)
+        - sao: Đại Hao
+          o: Thân (Phụ Mẫu)
+        - sao: Bạch Hổ
+          o: Tuất (Điền Trạch)
+      nguon: chuong/p1-09-9-dinh-huong-chieu.md > 9.4. Tóm tắt
+    tuan_triet:
+      an_ngu: []
+      trong_tam_phuong:
+        - Tuần @Thân (Phụ Mẫu)
+        - Triệt @Tý (Nô Bộc)
+      anh_huong_qua_cung_chieu: cần xét tay — sách không nói (quy-tac.yaml > tuan_triet.khong_co)
+      nguon: chuong/p1-08-8-an-sao.md > 8.37. Bộ sao Nhị Không (Tuần Trung không vong (Tuần), Triệt Lộ không vong (Triệt))
+    ngu_hanh:
+      cung: Dương Thổ
+      ban_menh: Thổ
+      cung_va_ban_menh: cùng hành (Thổ)
+      chinh_tinh:
+        - sao: Thái Âm
+          hanh: Âm Thủy
+          voi_cung: cung khắc chính tinh (Thổ khắc Thủy)
+          voi_ban_menh: Bản Mệnh khắc chính tinh (Thổ khắc Thủy)
+      hanh_tam_hop: Thủy
+      nhi_hop_nhin_tu_cung: sinh nhập
+      xung_nhin_tu_cung: khắc xuất
+      nguon:
+        cung: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.4.1. Phối hợp Ngũ Hành, Ngũ Sắc, định Bát Quái và Phương
+        sao: chuong/p2-03-3-dac-tinh-cac-sao.md > (heading của từng sao, ví dụ 3.1. Tử Vi (Nam Bắc Đẩu tinh, Dương Thổ, Đế tinh))
+        sinh_khac: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.1.1. Tương sinh
+        tam_hop_nhi_hop_xung: bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu
+        nguon_loai_tam_hop_nhi_hop_xung: bo-tro
+    vo_chinh_dieu:
+      la: false
+    sao_luu_trong_cung:
+      - L.Đà La
+    van_han_tai_cung: []
+    cach_cuc_nghi_van: []
+  - cung: Phu Thê
+    dia_chi: Tỵ
+    dai_han: 26–35
+    chinh_tinh:
+      - Tham Lang (H)
+      - Liêm Trinh (H)
+    quan_he:
+      doi_cung: Hợi (Quan Lộc)
+      tam_hop:
+        - Dậu (Phúc Đức)
+        - Sửu (Thiên Di)
+      nhi_hop: Thân (Phụ Mẫu)
+      luc_hai: Dần (Tật Ách)
+      nguon:
+        doi_cung: chuong/p1-09-9-dinh-huong-chieu.md > 9.2. Xung chiếu
+        tam_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.1. Tam chiếu
+        nhi_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.3. Nhị hợp
+        luc_hai: mac-dinh
+    giap:
+      cung_ke:
+        - dia_chi: Thìn
+          ten: Tử Tức
+          sao:
+            - Thái Âm
+            - Hóa Quyền
+            - Đà La
+            - Phong Cáo
+            - Lực Sỹ
+            - Thiên Hình
+            - Thiên Khốc
+            - Tang Môn
+            - Thiên La
+        - dia_chi: Ngọ
+          ten: Huynh Đệ
+          sao:
+            - Cự Môn
+            - Văn Khúc
+            - Kình Dương
+            - Thiên Trù
+            - Long Trì
+            - Quan Phù
+            - Quan Phủ
+      cap_sao_giap:
+        - cap: Kình Dương – Đà La
+          trai: "Thìn: Đà La"
+          phai: "Ngọ: Kình Dương"
+          nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md
+          nguon_loai: bo-tro
+      nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md > Chính không bằng chiếu chiếu không bằng Giáp
+      nguon_loai: bo-tro
+    tam_phuong_tu_chinh:
+      cac_cung:
+        - Tỵ (Phu Thê) — bản cung
+        - Dậu (Phúc Đức) — tam hợp
+        - Sửu (Thiên Di) — tam hợp
+        - Hợi (Quan Lộc) — xung chiếu
+      chinh_tinh:
+        - sao: Tham Lang
+          do_sang: H
+          o: Tỵ (Phu Thê)
+        - sao: Liêm Trinh
+          do_sang: H
+          o: Tỵ (Phu Thê)
+        - sao: Thất Sát
+          do_sang: H
+          o: Dậu (Phúc Đức)
+        - sao: Vũ Khúc
+          do_sang: Đ
+          o: Dậu (Phúc Đức)
+        - sao: Phá Quân
+          do_sang: V
+          o: Sửu (Thiên Di)
+        - sao: Tử Vi
+          do_sang: Đ
+          o: Sửu (Thiên Di)
+      cat_tinh:
+        - sao: Lộc Tồn
+          o: Tỵ (Phu Thê)
+        - sao: Thiên Khôi
+          o: Sửu (Thiên Di)
+        - sao: Tả Phù
+          o: Hợi (Quan Lộc)
+      sat_tinh:
+        - sao: Linh Tinh
+          do_sang: Đ
+          o: Tỵ (Phu Thê)
+        - sao: Địa Không
+          do_sang: H
+          o: Dậu (Phúc Đức)
+        - sao: Địa Kiếp
+          o: Sửu (Thiên Di)
+        - sao: Hỏa Tinh
+          do_sang: H
+          o: Hợi (Quan Lộc)
+      tu_hoa:
+        - sao: Hóa Lộc
+          o: Tỵ (Phu Thê)
+      luc_bai: []
+      nguon: chuong/p1-09-9-dinh-huong-chieu.md > 9.4. Tóm tắt
+    tuan_triet:
+      an_ngu: []
+      trong_tam_phuong:
+        - Tuần @Dậu (Phúc Đức)
+        - Triệt @Sửu (Thiên Di)
+      anh_huong_qua_cung_chieu: cần xét tay — sách không nói (quy-tac.yaml > tuan_triet.khong_co)
+      nguon: chuong/p1-08-8-an-sao.md > 8.37. Bộ sao Nhị Không (Tuần Trung không vong (Tuần), Triệt Lộ không vong (Triệt))
+    ngu_hanh:
+      cung: Âm Hỏa
+      ban_menh: Thổ
+      cung_va_ban_menh: cung sinh Bản Mệnh (Hỏa sinh Thổ)
+      chinh_tinh:
+        - sao: Tham Lang
+          hanh: Âm Thủy
+          voi_cung: chính tinh khắc cung (Thủy khắc Hỏa)
+          voi_ban_menh: Bản Mệnh khắc chính tinh (Thổ khắc Thủy)
+        - sao: Liêm Trinh
+          hanh: Âm Hỏa
+          voi_cung: cùng hành (Hỏa)
+          voi_ban_menh: chính tinh sinh Bản Mệnh (Hỏa sinh Thổ)
+      hanh_tam_hop: Kim
+      nhi_hop_nhin_tu_cung: sinh xuất
+      xung_nhin_tu_cung: khắc xuất
+      nguon:
+        cung: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.4.1. Phối hợp Ngũ Hành, Ngũ Sắc, định Bát Quái và Phương
+        sao: chuong/p2-03-3-dac-tinh-cac-sao.md > (heading của từng sao, ví dụ 3.1. Tử Vi (Nam Bắc Đẩu tinh, Dương Thổ, Đế tinh))
+        sinh_khac: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.1.1. Tương sinh
+        tam_hop_nhi_hop_xung: bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu
+        nguon_loai_tam_hop_nhi_hop_xung: bo-tro
+    vo_chinh_dieu:
+      la: false
+    sao_luu_trong_cung:
+      - L.Lộc Tồn
+      - L.Hóa Kỵ
+    van_han_tai_cung:
+      - gốc đại hạn 26–35
+    cach_cuc_nghi_van: []
+  - cung: Huynh Đệ
+    dia_chi: Ngọ
+    dai_han: 16–25
+    chinh_tinh:
+      - Cự Môn (V)
+    quan_he:
+      doi_cung: Tý (Nô Bộc)
+      tam_hop:
+        - Dần (Tật Ách)
+        - Tuất (Điền Trạch)
+      nhi_hop: Mùi (Mệnh)
+      luc_hai: Sửu (Thiên Di)
+      nguon:
+        doi_cung: chuong/p1-09-9-dinh-huong-chieu.md > 9.2. Xung chiếu
+        tam_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.1. Tam chiếu
+        nhi_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.3. Nhị hợp
+        luc_hai: mac-dinh
+    giap:
+      cung_ke:
+        - dia_chi: Tỵ
+          ten: Phu Thê
+          sao:
+            - Tham Lang
+            - Liêm Trinh
+            - Hóa Lộc
+            - Lộc Tồn
+            - Linh Tinh
+            - Thiếu Âm
+            - Bác Sỹ
+            - Lưu Hà
+            - Cô Thần
+        - dia_chi: Mùi
+          ten: Mệnh
+          sao:
+            - Thiên Tướng
+            - Thiên Việt
+            - Thiên Hỷ
+            - Nguyệt Đức
+            - Tử Phù
+            - Phục Binh
+      cap_sao_giap: []
+      nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md > Chính không bằng chiếu chiếu không bằng Giáp
+      nguon_loai: bo-tro
+    tam_phuong_tu_chinh:
+      cac_cung:
+        - Ngọ (Huynh Đệ) — bản cung
+        - Dần (Tật Ách) — tam hợp
+        - Tuất (Điền Trạch) — tam hợp
+        - Tý (Nô Bộc) — xung chiếu
+      chinh_tinh:
+        - sao: Cự Môn
+          do_sang: V
+          o: Ngọ (Huynh Đệ)
+        - sao: Thái Dương
+          do_sang: H
+          o: Tuất (Điền Trạch)
+        - sao: Thiên Cơ
+          do_sang: Đ
+          o: Tý (Nô Bộc)
+      cat_tinh:
+        - sao: Văn Khúc
+          do_sang: H
+          o: Ngọ (Huynh Đệ)
+      sat_tinh:
+        - sao: Kình Dương
+          do_sang: H
+          o: Ngọ (Huynh Đệ)
+      tu_hoa:
+        - sao: Hóa Kỵ
+          o: Tý (Nô Bộc)
+      luc_bai:
+        - sao: Tiểu Hao
+          o: Dần (Tật Ách)
+        - sao: Bạch Hổ
+          o: Tuất (Điền Trạch)
+      nguon: chuong/p1-09-9-dinh-huong-chieu.md > 9.4. Tóm tắt
+    tuan_triet:
+      an_ngu: []
+      trong_tam_phuong:
+        - Triệt @Tý (Nô Bộc)
+      anh_huong_qua_cung_chieu: cần xét tay — sách không nói (quy-tac.yaml > tuan_triet.khong_co)
+      nguon: chuong/p1-08-8-an-sao.md > 8.37. Bộ sao Nhị Không (Tuần Trung không vong (Tuần), Triệt Lộ không vong (Triệt))
+    ngu_hanh:
+      cung: Dương Hỏa
+      ban_menh: Thổ
+      cung_va_ban_menh: cung sinh Bản Mệnh (Hỏa sinh Thổ)
+      chinh_tinh:
+        - sao: Cự Môn
+          hanh: Âm Thủy
+          voi_cung: chính tinh khắc cung (Thủy khắc Hỏa)
+          voi_ban_menh: Bản Mệnh khắc chính tinh (Thổ khắc Thủy)
+      hanh_tam_hop: Hỏa
+      nhi_hop_nhin_tu_cung: sinh nhập
+      xung_nhin_tu_cung: khắc nhập
+      nguon:
+        cung: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.4.1. Phối hợp Ngũ Hành, Ngũ Sắc, định Bát Quái và Phương
+        sao: chuong/p2-03-3-dac-tinh-cac-sao.md > (heading của từng sao, ví dụ 3.1. Tử Vi (Nam Bắc Đẩu tinh, Dương Thổ, Đế tinh))
+        sinh_khac: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.1.1. Tương sinh
+        tam_hop_nhi_hop_xung: bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu
+        nguon_loai_tam_hop_nhi_hop_xung: bo-tro
+    vo_chinh_dieu:
+      la: false
+    sao_luu_trong_cung:
+      - L.Thái Tuế
+      - L.Kình Dương
+      - L.Văn Khúc
+    van_han_tai_cung: []
+    cach_cuc_nghi_van: []
+  - cung: Mệnh
+    dia_chi: Mùi
+    dai_han: 6–15
+    chinh_tinh:
+      - Thiên Tướng (Đ)
+    quan_he:
+      doi_cung: Sửu (Thiên Di)
+      tam_hop:
+        - Hợi (Quan Lộc)
+        - Mão (Tài Bạch)
+      nhi_hop: Ngọ (Huynh Đệ)
+      luc_hai: Tý (Nô Bộc)
+      nguon:
+        doi_cung: chuong/p1-09-9-dinh-huong-chieu.md > 9.2. Xung chiếu
+        tam_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.1. Tam chiếu
+        nhi_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.3. Nhị hợp
+        luc_hai: mac-dinh
+    giap:
+      cung_ke:
+        - dia_chi: Ngọ
+          ten: Huynh Đệ
+          sao:
+            - Cự Môn
+            - Văn Khúc
+            - Kình Dương
+            - Thiên Trù
+            - Long Trì
+            - Quan Phù
+            - Quan Phủ
+        - dia_chi: Thân
+          ten: Phụ Mẫu
+          sao:
+            - Thiên Đồng
+            - Thiên Lương
+            - Văn Xương
+            - Thiên Mã
+            - Thai Phụ
+            - Thiên Y
+            - Văn Tinh
+            - Giải Thần
+            - Phượng Các
+            - Thiên Riêu
+            - Thiên Hư
+            - Tuế Phá
+            - Đại Hao
+      cap_sao_giap:
+        - cap: Văn Xương – Văn Khúc
+          trai: "Ngọ: Văn Khúc"
+          phai: "Thân: Văn Xương"
+          nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md
+          nguon_loai: bo-tro
+        - cap: Long Trì – Phượng Các
+          trai: "Ngọ: Long Trì"
+          phai: "Thân: Phượng Các"
+          nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md
+          nguon_loai: bo-tro
+      nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md > Chính không bằng chiếu chiếu không bằng Giáp
+      nguon_loai: bo-tro
+    tam_phuong_tu_chinh:
+      cac_cung:
+        - Mùi (Mệnh) — bản cung
+        - Hợi (Quan Lộc) — tam hợp
+        - Mão (Tài Bạch) — tam hợp
+        - Sửu (Thiên Di) — xung chiếu
+      chinh_tinh:
+        - sao: Thiên Tướng
+          do_sang: Đ
+          o: Mùi (Mệnh)
+        - sao: Thiên Phủ
+          do_sang: B
+          o: Mão (Tài Bạch)
+        - sao: Phá Quân
+          do_sang: V
+          o: Sửu (Thiên Di)
+        - sao: Tử Vi
+          do_sang: Đ
+          o: Sửu (Thiên Di)
+      cat_tinh:
+        - sao: Thiên Việt
+          o: Mùi (Mệnh)
+        - sao: Tả Phù
+          o: Hợi (Quan Lộc)
+        - sao: Hữu Bật
+          o: Mão (Tài Bạch)
+        - sao: Thiên Khôi
+          o: Sửu (Thiên Di)
+      sat_tinh:
+        - sao: Hỏa Tinh
+          do_sang: H
+          o: Hợi (Quan Lộc)
+        - sao: Địa Kiếp
+          o: Sửu (Thiên Di)
+      tu_hoa:
+        - sao: Hóa Khoa
+          o: Mão (Tài Bạch)
+      luc_bai: []
+      nguon: chuong/p1-09-9-dinh-huong-chieu.md > 9.4. Tóm tắt
+    tuan_triet:
+      an_ngu: []
+      trong_tam_phuong:
+        - Triệt @Sửu (Thiên Di)
+      anh_huong_qua_cung_chieu: cần xét tay — sách không nói (quy-tac.yaml > tuan_triet.khong_co)
+      nguon: chuong/p1-08-8-an-sao.md > 8.37. Bộ sao Nhị Không (Tuần Trung không vong (Tuần), Triệt Lộ không vong (Triệt))
+    ngu_hanh:
+      cung: Âm Thổ
+      ban_menh: Thổ
+      cung_va_ban_menh: cùng hành (Thổ)
+      chinh_tinh:
+        - sao: Thiên Tướng
+          hanh: Dương Thủy
+          voi_cung: cung khắc chính tinh (Thổ khắc Thủy)
+          voi_ban_menh: Bản Mệnh khắc chính tinh (Thổ khắc Thủy)
+      hanh_tam_hop: Mộc
+      nhi_hop_nhin_tu_cung: sinh xuất
+      xung_nhin_tu_cung: khắc nhập
+      nguon:
+        cung: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.4.1. Phối hợp Ngũ Hành, Ngũ Sắc, định Bát Quái và Phương
+        sao: chuong/p2-03-3-dac-tinh-cac-sao.md > (heading của từng sao, ví dụ 3.1. Tử Vi (Nam Bắc Đẩu tinh, Dương Thổ, Đế tinh))
+        sinh_khac: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.1.1. Tương sinh
+        tam_hop_nhi_hop_xung: bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu
+        nguon_loai_tam_hop_nhi_hop_xung: bo-tro
+    vo_chinh_dieu:
+      la: false
+    sao_luu_trong_cung: []
+    van_han_tai_cung: []
+    cach_cuc_nghi_van:
+      - do_tin_cay: thap
+        ly_do_tin_cay: điều kiện sách ghi chưa đủ
+        khong_dung_lam_can_cu_chinh: true
+        id: 19.1.1
+        ten: Tài Ấm Giáp Ấn
+        loai: phu
+        nguon: chuong/p2-19-19-phan-cuc.md > 19.1.1. Tài Ấm Giáp Ấn
+        ly_do: Thiên Tướng (Đ) tọa thủ Mùi; Thiên Lương ở cung giáp Thân. Sách chỉ ghi điều kiện 'Lương giáp cung', không nêu sao 'Tài'.
+        gia_dinh: "'sáng sủa' = M/V/Đ (meta.do_sang_3_muc)"
+        ghi_chu_sach: "Sách chỉ ghi 'có Lương giáp cung' và giải nghĩa Ấm = Thiên Lương, Ấn = Thiên Tướng; không nói 'Tài' là sao nào. Đã tìm cả hai sách: chữ 'Tài tinh' sách chuẩn dùng cho Vũ Khúc (chuong/p2-19-19-phan-cuc.md > 19.1.4. Nhật, Nguyệt Giáp Tài: 'Tài tinh là tên riêng của Vũ Khúc') và ghi ở heading Thiên Phủ (chuong/p2-03-3-dac-tinh-cac-sao.md > 3.7. Thiên Phủ (…, Tài tinh, Quyền tinh)); 19.2.27 'Tài Ấn Giáp Lộc' cũng dùng Tài = Vũ. Sách bổ trợ không nhắc cách này. Kiểm bằng phép an sao 8.1/8.2 cho cả 12 vị trí Tử Vi: Thiên Lương luôn ở cung kề sau Thiên Tướng, cung kề trước luôn là Cự Môn; Vũ Khúc / Thiên Phủ không bao giờ đứng ở cung giáp còn lại. Vì vậy đọc theo chữ in thì điều kiện luôn đúng với mọi Tướng sáng, còn đọc 'Tài' = Vũ/Phủ giáp thì không bao giờ xảy ra."
+      - id: 19.2.5
+        ten: Phủ Tướng Triều Viên
+        loai: quy
+        nguon: chuong/p2-19-19-phan-cuc.md > 19.2.5. Phủ Tướng Triều Viên
+        ly_do: Thiên Tướng (Đ) tọa thủ Mùi, Thiên Phủ (B) chiếu từ Mão (tam hợp). Điều kiện 'sáng sủa' sách đặt cho sao tọa thủ; sao chiếu không bị đòi hỏi.
+        gia_dinh: "'sáng sủa' = M/V/Đ (meta.do_sang_3_muc)"
+      - id: 19.2.21
+        ten: Tọa Quý Hưởng Quý
+        loai: quy
+        nguon: chuong/p2-19-19-phan-cuc.md > 19.2.21. Tọa Qúy Hưởng Qúy
+        ly_do: Thiên Việt tọa thủ Mùi, Thiên Khôi chiếu từ Sửu (xung chiếu).
+    cach_cuc_can_xet_tay:
+      - id: 19.3.5
+        ten: Quân Tử Tại Dã
+        nguon: chuong/p2-19-19-phan-cuc.md > 19.3.5. Quân Tử Tại Dã
+        du_kien: "Sát tinh trong tam phương tứ chính: Hỏa Tinh (H) @Hợi; Địa Kiếp @Sửu"
+        ghi_chu: "'nhiều' không định lượng — script chỉ đếm."
+  - cung: Phụ Mẫu
+    dia_chi: Thân
+    dai_han: 116–125
+    chinh_tinh:
+      - Thiên Đồng (M)
+      - Thiên Lương (V)
+    quan_he:
+      doi_cung: Dần (Tật Ách)
+      tam_hop:
+        - Tý (Nô Bộc)
+        - Thìn (Tử Tức)
+      nhi_hop: Tỵ (Phu Thê)
+      luc_hai: Hợi (Quan Lộc)
+      nguon:
+        doi_cung: chuong/p1-09-9-dinh-huong-chieu.md > 9.2. Xung chiếu
+        tam_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.1. Tam chiếu
+        nhi_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.3. Nhị hợp
+        luc_hai: mac-dinh
+    giap:
+      cung_ke:
+        - dia_chi: Mùi
+          ten: Mệnh
+          sao:
+            - Thiên Tướng
+            - Thiên Việt
+            - Thiên Hỷ
+            - Nguyệt Đức
+            - Tử Phù
+            - Phục Binh
+        - dia_chi: Dậu
+          ten: Phúc Đức
+          sao:
+            - Thất Sát
+            - Vũ Khúc
+            - Địa Không
+            - Long Đức
+            - Thiên Tài
+            - Phá Toái
+            - Bệnh Phù
+            - Đẩu Quân
+      cap_sao_giap:
+        - cap: Vũ Khúc – Thiên Tướng
+          trai: "Mùi: Thiên Tướng"
+          phai: "Dậu: Vũ Khúc"
+          nguon: chuong/p2-19-19-phan-cuc.md > 19.2.27. Tài Ấn Giáp Lộc
+      nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md > Chính không bằng chiếu chiếu không bằng Giáp
+      nguon_loai: bo-tro
+    tam_phuong_tu_chinh:
+      cac_cung:
+        - Thân (Phụ Mẫu) — bản cung
+        - Tý (Nô Bộc) — tam hợp
+        - Thìn (Tử Tức) — tam hợp
+        - Dần (Tật Ách) — xung chiếu
+      chinh_tinh:
+        - sao: Thiên Đồng
+          do_sang: M
+          o: Thân (Phụ Mẫu)
+        - sao: Thiên Lương
+          do_sang: V
+          o: Thân (Phụ Mẫu)
+        - sao: Thiên Cơ
+          do_sang: Đ
+          o: Tý (Nô Bộc)
+        - sao: Thái Âm
+          do_sang: H
+          o: Thìn (Tử Tức)
+      cat_tinh:
+        - sao: Văn Xương
+          do_sang: H
+          o: Thân (Phụ Mẫu)
+        - sao: Thiên Mã
+          do_sang: H
+          o: Thân (Phụ Mẫu)
+      sat_tinh:
+        - sao: Đà La
+          do_sang: Đ
+          o: Thìn (Tử Tức)
+      tu_hoa:
+        - sao: Hóa Kỵ
+          o: Tý (Nô Bộc)
+        - sao: Hóa Quyền
+          o: Thìn (Tử Tức)
+      luc_bai:
+        - sao: Thiên Hư
+          do_sang: Đ
+          o: Thân (Phụ Mẫu)
+        - sao: Đại Hao
+          o: Thân (Phụ Mẫu)
+        - sao: Thiên Khốc
+          do_sang: H
+          o: Thìn (Tử Tức)
+        - sao: Tang Môn
+          o: Thìn (Tử Tức)
+        - sao: Tiểu Hao
+          o: Dần (Tật Ách)
+      nguon: chuong/p1-09-9-dinh-huong-chieu.md > 9.4. Tóm tắt
+    tuan_triet:
+      an_ngu:
+        - Tuần
+      trong_tam_phuong:
+        - Triệt @Tý (Nô Bộc)
+      anh_huong_qua_cung_chieu: cần xét tay — sách không nói (quy-tac.yaml > tuan_triet.khong_co)
+      nguon: chuong/p1-08-8-an-sao.md > 8.37. Bộ sao Nhị Không (Tuần Trung không vong (Tuần), Triệt Lộ không vong (Triệt))
+    ngu_hanh:
+      cung: Dương Kim
+      ban_menh: Thổ
+      cung_va_ban_menh: Bản Mệnh sinh cung (Thổ sinh Kim)
+      chinh_tinh:
+        - sao: Thiên Đồng
+          hanh: Dương Thủy
+          voi_cung: cung sinh chính tinh (Kim sinh Thủy)
+          voi_ban_menh: Bản Mệnh khắc chính tinh (Thổ khắc Thủy)
+        - sao: Thiên Lương
+          hanh: Âm Mộc
+          voi_cung: cung khắc chính tinh (Kim khắc Mộc)
+          voi_ban_menh: chính tinh khắc Bản Mệnh (Mộc khắc Thổ)
+      hanh_tam_hop: Thủy
+      nhi_hop_nhin_tu_cung: sinh nhập
+      xung_nhin_tu_cung: khắc xuất
+      nguon:
+        cung: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.4.1. Phối hợp Ngũ Hành, Ngũ Sắc, định Bát Quái và Phương
+        sao: chuong/p2-03-3-dac-tinh-cac-sao.md > (heading của từng sao, ví dụ 3.1. Tử Vi (Nam Bắc Đẩu tinh, Dương Thổ, Đế tinh))
+        sinh_khac: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.1.1. Tương sinh
+        tam_hop_nhi_hop_xung: bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu
+        nguon_loai_tam_hop_nhi_hop_xung: bo-tro
+    vo_chinh_dieu:
+      la: false
+    sao_luu_trong_cung:
+      - L.Tang Môn
+      - L.Thiên Mã
+      - L.Văn Xương
+      - L.Hóa Lộc
+      - L.Hóa Khoa
+    van_han_tai_cung: []
+    cach_cuc_nghi_van:
+      - id: MA.6
+        ten: Tuấn Mã
+        loai: sao
+        nguon: chuong/p2-03-3-dac-tinh-cac-sao.md > 3.30. Thiên Mã (Hỏa)
+        ly_do: Mã tại Thân; Thiên Khốc @Thìn, Điếu Khách @Tý.
+      - id: MA.10
+        ten: Tử Mã
+        loai: sao
+        nguon: chuong/p2-03-3-dac-tinh-cac-sao.md > 3.30. Thiên Mã (Hỏa)
+        ly_do: Thiên Mã tại Thân có Tuần án ngữ.
+  - cung: Phúc Đức
+    dia_chi: Dậu
+    dai_han: 106–115
+    chinh_tinh:
+      - Thất Sát (H)
+      - Vũ Khúc (Đ)
+    quan_he:
+      doi_cung: Mão (Tài Bạch)
+      tam_hop:
+        - Tỵ (Phu Thê)
+        - Sửu (Thiên Di)
+      nhi_hop: Thìn (Tử Tức)
+      luc_hai: Tuất (Điền Trạch)
+      nguon:
+        doi_cung: chuong/p1-09-9-dinh-huong-chieu.md > 9.2. Xung chiếu
+        tam_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.1. Tam chiếu
+        nhi_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.3. Nhị hợp
+        luc_hai: mac-dinh
+    giap:
+      cung_ke:
+        - dia_chi: Thân
+          ten: Phụ Mẫu
+          sao:
+            - Thiên Đồng
+            - Thiên Lương
+            - Văn Xương
+            - Thiên Mã
+            - Thai Phụ
+            - Thiên Y
+            - Văn Tinh
+            - Giải Thần
+            - Phượng Các
+            - Thiên Riêu
+            - Thiên Hư
+            - Tuế Phá
+            - Đại Hao
+        - dia_chi: Tuất
+          ten: Điền Trạch
+          sao:
+            - Thái Dương
+            - Đường Phù
+            - Hoa Cái
+            - Hỷ Thần
+            - Bạch Hổ
+            - Địa Võng
+      cap_sao_giap: []
+      nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md > Chính không bằng chiếu chiếu không bằng Giáp
+      nguon_loai: bo-tro
+    tam_phuong_tu_chinh:
+      cac_cung:
+        - Dậu (Phúc Đức) — bản cung
+        - Tỵ (Phu Thê) — tam hợp
+        - Sửu (Thiên Di) — tam hợp
+        - Mão (Tài Bạch) — xung chiếu
+      chinh_tinh:
+        - sao: Thất Sát
+          do_sang: H
+          o: Dậu (Phúc Đức)
+        - sao: Vũ Khúc
+          do_sang: Đ
+          o: Dậu (Phúc Đức)
+        - sao: Tham Lang
+          do_sang: H
+          o: Tỵ (Phu Thê)
+        - sao: Liêm Trinh
+          do_sang: H
+          o: Tỵ (Phu Thê)
+        - sao: Phá Quân
+          do_sang: V
+          o: Sửu (Thiên Di)
+        - sao: Tử Vi
+          do_sang: Đ
+          o: Sửu (Thiên Di)
+        - sao: Thiên Phủ
+          do_sang: B
+          o: Mão (Tài Bạch)
+      cat_tinh:
+        - sao: Lộc Tồn
+          o: Tỵ (Phu Thê)
+        - sao: Thiên Khôi
+          o: Sửu (Thiên Di)
+        - sao: Hữu Bật
+          o: Mão (Tài Bạch)
+      sat_tinh:
+        - sao: Địa Không
+          do_sang: H
+          o: Dậu (Phúc Đức)
+        - sao: Linh Tinh
+          do_sang: Đ
+          o: Tỵ (Phu Thê)
+        - sao: Địa Kiếp
+          o: Sửu (Thiên Di)
+      tu_hoa:
+        - sao: Hóa Lộc
+          o: Tỵ (Phu Thê)
+        - sao: Hóa Khoa
+          o: Mão (Tài Bạch)
+      luc_bai: []
+      nguon: chuong/p1-09-9-dinh-huong-chieu.md > 9.4. Tóm tắt
+    tuan_triet:
+      an_ngu:
+        - Tuần
+      trong_tam_phuong:
+        - Triệt @Sửu (Thiên Di)
+      anh_huong_qua_cung_chieu: cần xét tay — sách không nói (quy-tac.yaml > tuan_triet.khong_co)
+      nguon: chuong/p1-08-8-an-sao.md > 8.37. Bộ sao Nhị Không (Tuần Trung không vong (Tuần), Triệt Lộ không vong (Triệt))
+    ngu_hanh:
+      cung: Âm Kim
+      ban_menh: Thổ
+      cung_va_ban_menh: Bản Mệnh sinh cung (Thổ sinh Kim)
+      chinh_tinh:
+        - sao: Thất Sát
+          hanh: Dương Kim
+          voi_cung: cùng hành (Kim)
+          voi_ban_menh: Bản Mệnh sinh chính tinh (Thổ sinh Kim)
+        - sao: Vũ Khúc
+          hanh: Âm Kim
+          voi_cung: cùng hành (Kim)
+          voi_ban_menh: Bản Mệnh sinh chính tinh (Thổ sinh Kim)
+      hanh_tam_hop: Kim
+      nhi_hop_nhin_tu_cung: sinh xuất
+      xung_nhin_tu_cung: khắc xuất
+      nguon:
+        cung: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.4.1. Phối hợp Ngũ Hành, Ngũ Sắc, định Bát Quái và Phương
+        sao: chuong/p2-03-3-dac-tinh-cac-sao.md > (heading của từng sao, ví dụ 3.1. Tử Vi (Nam Bắc Đẩu tinh, Dương Thổ, Đế tinh))
+        sinh_khac: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.1.1. Tương sinh
+        tam_hop_nhi_hop_xung: bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu
+        nguon_loai_tam_hop_nhi_hop_xung: bo-tro
+    vo_chinh_dieu:
+      la: false
+    sao_luu_trong_cung:
+      - L.Hồng Loan
+      - L.Thiên Việt
+      - L.Long Đức
+    van_han_tai_cung: []
+    cach_cuc_nghi_van: []
+  - cung: Điền Trạch
+    dia_chi: Tuất
+    dai_han: 96–105
+    chinh_tinh:
+      - Thái Dương (H)
+    quan_he:
+      doi_cung: Thìn (Tử Tức)
+      tam_hop:
+        - Dần (Tật Ách)
+        - Ngọ (Huynh Đệ)
+      nhi_hop: Mão (Tài Bạch)
+      luc_hai: Dậu (Phúc Đức)
+      nguon:
+        doi_cung: chuong/p1-09-9-dinh-huong-chieu.md > 9.2. Xung chiếu
+        tam_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.1. Tam chiếu
+        nhi_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.3. Nhị hợp
+        luc_hai: mac-dinh
+    giap:
+      cung_ke:
+        - dia_chi: Dậu
+          ten: Phúc Đức
+          sao:
+            - Thất Sát
+            - Vũ Khúc
+            - Địa Không
+            - Long Đức
+            - Thiên Tài
+            - Phá Toái
+            - Bệnh Phù
+            - Đẩu Quân
+        - dia_chi: Hợi
+          ten: Quan Lộc
+          sao:
+            - Tả Phù
+            - Hỏa Tinh
+            - Thiên Đức
+            - Phúc Đức
+            - Ân Quang
+            - Bát Tọa
+            - Kiếp Sát
+            - Phi Liêm
+      cap_sao_giap: []
+      nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md > Chính không bằng chiếu chiếu không bằng Giáp
+      nguon_loai: bo-tro
+    tam_phuong_tu_chinh:
+      cac_cung:
+        - Tuất (Điền Trạch) — bản cung
+        - Dần (Tật Ách) — tam hợp
+        - Ngọ (Huynh Đệ) — tam hợp
+        - Thìn (Tử Tức) — xung chiếu
+      chinh_tinh:
+        - sao: Thái Dương
+          do_sang: H
+          o: Tuất (Điền Trạch)
+        - sao: Cự Môn
+          do_sang: V
+          o: Ngọ (Huynh Đệ)
+        - sao: Thái Âm
+          do_sang: H
+          o: Thìn (Tử Tức)
+      cat_tinh:
+        - sao: Văn Khúc
+          do_sang: H
+          o: Ngọ (Huynh Đệ)
+      sat_tinh:
+        - sao: Kình Dương
+          do_sang: H
+          o: Ngọ (Huynh Đệ)
+        - sao: Đà La
+          do_sang: Đ
+          o: Thìn (Tử Tức)
+      tu_hoa:
+        - sao: Hóa Quyền
+          o: Thìn (Tử Tức)
+      luc_bai:
+        - sao: Bạch Hổ
+          o: Tuất (Điền Trạch)
+        - sao: Tiểu Hao
+          o: Dần (Tật Ách)
+        - sao: Thiên Khốc
+          do_sang: H
+          o: Thìn (Tử Tức)
+        - sao: Tang Môn
+          o: Thìn (Tử Tức)
+      nguon: chuong/p1-09-9-dinh-huong-chieu.md > 9.4. Tóm tắt
+    tuan_triet:
+      an_ngu: []
+      trong_tam_phuong: []
+      nguon: chuong/p1-08-8-an-sao.md > 8.37. Bộ sao Nhị Không (Tuần Trung không vong (Tuần), Triệt Lộ không vong (Triệt))
+    ngu_hanh:
+      cung: Dương Thổ
+      ban_menh: Thổ
+      cung_va_ban_menh: cùng hành (Thổ)
+      chinh_tinh:
+        - sao: Thái Dương
+          hanh: Dương Hỏa
+          voi_cung: chính tinh sinh cung (Hỏa sinh Thổ)
+          voi_ban_menh: chính tinh sinh Bản Mệnh (Hỏa sinh Thổ)
+      hanh_tam_hop: Hỏa
+      nhi_hop_nhin_tu_cung: sinh nhập
+      xung_nhin_tu_cung: khắc nhập
+      nguon:
+        cung: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.4.1. Phối hợp Ngũ Hành, Ngũ Sắc, định Bát Quái và Phương
+        sao: chuong/p2-03-3-dac-tinh-cac-sao.md > (heading của từng sao, ví dụ 3.1. Tử Vi (Nam Bắc Đẩu tinh, Dương Thổ, Đế tinh))
+        sinh_khac: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.1.1. Tương sinh
+        tam_hop_nhi_hop_xung: bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu
+        nguon_loai_tam_hop_nhi_hop_xung: bo-tro
+    vo_chinh_dieu:
+      la: false
+    sao_luu_trong_cung: []
+    van_han_tai_cung: []
+    cach_cuc_nghi_van: []
+  - cung: Quan Lộc
+    dia_chi: Hợi
+    than: true
+    dai_han: 86–95
+    chinh_tinh: []
+    quan_he:
+      doi_cung: Tỵ (Phu Thê)
+      tam_hop:
+        - Mão (Tài Bạch)
+        - Mùi (Mệnh)
+      nhi_hop: Dần (Tật Ách)
+      luc_hai: Thân (Phụ Mẫu)
+      nguon:
+        doi_cung: chuong/p1-09-9-dinh-huong-chieu.md > 9.2. Xung chiếu
+        tam_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.1. Tam chiếu
+        nhi_hop: chuong/p1-09-9-dinh-huong-chieu.md > 9.3. Nhị hợp
+        luc_hai: mac-dinh
+    giap:
+      cung_ke:
+        - dia_chi: Tuất
+          ten: Điền Trạch
+          sao:
+            - Thái Dương
+            - Đường Phù
+            - Hoa Cái
+            - Hỷ Thần
+            - Bạch Hổ
+            - Địa Võng
+        - dia_chi: Tý
+          ten: Nô Bộc
+          sao:
+            - Thiên Cơ
+            - Hóa Kỵ
+            - Tấu Thư
+            - Điếu Khách
+            - Thiên Thương
+      cap_sao_giap: []
+      nguon: bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md > Chính không bằng chiếu chiếu không bằng Giáp
+      nguon_loai: bo-tro
+    tam_phuong_tu_chinh:
+      cac_cung:
+        - Hợi (Quan Lộc) — bản cung
+        - Mão (Tài Bạch) — tam hợp
+        - Mùi (Mệnh) — tam hợp
+        - Tỵ (Phu Thê) — xung chiếu
+      chinh_tinh:
+        - sao: Thiên Phủ
+          do_sang: B
+          o: Mão (Tài Bạch)
+        - sao: Thiên Tướng
+          do_sang: Đ
+          o: Mùi (Mệnh)
+        - sao: Tham Lang
+          do_sang: H
+          o: Tỵ (Phu Thê)
+        - sao: Liêm Trinh
+          do_sang: H
+          o: Tỵ (Phu Thê)
+      cat_tinh:
+        - sao: Tả Phù
+          o: Hợi (Quan Lộc)
+        - sao: Hữu Bật
+          o: Mão (Tài Bạch)
+        - sao: Thiên Việt
+          o: Mùi (Mệnh)
+        - sao: Lộc Tồn
+          o: Tỵ (Phu Thê)
+      sat_tinh:
+        - sao: Hỏa Tinh
+          do_sang: H
+          o: Hợi (Quan Lộc)
+        - sao: Linh Tinh
+          do_sang: Đ
+          o: Tỵ (Phu Thê)
+      tu_hoa:
+        - sao: Hóa Khoa
+          o: Mão (Tài Bạch)
+        - sao: Hóa Lộc
+          o: Tỵ (Phu Thê)
+      luc_bai: []
+      nguon: chuong/p1-09-9-dinh-huong-chieu.md > 9.4. Tóm tắt
+    tuan_triet:
+      an_ngu: []
+      trong_tam_phuong: []
+      nguon: chuong/p1-08-8-an-sao.md > 8.37. Bộ sao Nhị Không (Tuần Trung không vong (Tuần), Triệt Lộ không vong (Triệt))
+    ngu_hanh:
+      cung: Âm Thủy
+      ban_menh: Thổ
+      cung_va_ban_menh: Bản Mệnh khắc cung (Thổ khắc Thủy)
+      chinh_tinh: []
+      hanh_tam_hop: Mộc
+      nhi_hop_nhin_tu_cung: sinh xuất
+      xung_nhin_tu_cung: khắc nhập
+      nguon:
+        cung: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.4.1. Phối hợp Ngũ Hành, Ngũ Sắc, định Bát Quái và Phương
+        sao: chuong/p2-03-3-dac-tinh-cac-sao.md > (heading của từng sao, ví dụ 3.1. Tử Vi (Nam Bắc Đẩu tinh, Dương Thổ, Đế tinh))
+        sinh_khac: chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.1.1. Tương sinh
+        tam_hop_nhi_hop_xung: bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu
+        nguon_loai_tam_hop_nhi_hop_xung: bo-tro
+    vo_chinh_dieu:
+      la: true
+      muon_tu_doi_cung:
+        - Tham Lang (H) @Tỵ
+        - Liêm Trinh (H) @Tỵ
+      nguon: chuong/p2-01-1-nhung-dieu-phai-chu-y-truoc-khi-luan-doan.md > 1.6. Chính tinh cung Mệnh
+    sao_luu_trong_cung:
+      - L.Thiên Khôi
+      - L.Kiếp Sát
+      - L.Nguyệt Đức
+      - L.Phúc Đức
+    van_han_tai_cung:
+      - lưu đại hạn 2026
+    cach_cuc_nghi_van:
+      - id: 19.1.2
+        ten: Phủ Ấn Củng Thân
+        loai: phu
+        nguon: chuong/p2-19-19-phan-cuc.md > 19.1.2. Phủ Ấn Củng Thân
+        ly_do: "Cung Thân Hợi: Thiên Phủ ở Mão, Thiên Tướng ở Mùi — cả hai ở cung tam hợp."
+van_han:
+  nam_xem:
+    can_chi: Bính Ngọ
+    nam: 2026
+    tuoi_am: 29
+    gioi_am_duong: Dương Nữ
+    chieu_dai_han: nghịch
+  dai_han_hien_hanh:
+    vai: gốc đại hạn 10 năm
+    cung: Tỵ (Phu Thê)
+    chinh_tinh:
+      - Tham Lang (H)
+      - Liêm Trinh (H)
+    sinh_khac:
+      cung_va_ban_menh: cung hạn sinh Bản Mệnh (Hỏa sinh Thổ)
+      cung_va_chinh_tinh:
+        - "Tham Lang: chính tinh khắc cung hạn (Thủy khắc Hỏa)"
+        - "Liêm Trinh: cùng hành (Hỏa)"
+      chinh_tinh_va_ban_menh:
+        - "Tham Lang: Bản Mệnh khắc chính tinh (Thổ khắc Thủy)"
+        - "Liêm Trinh: chính tinh sinh Bản Mệnh (Hỏa sinh Thổ)"
+      nguon: chuong/p3-01-1-phuong-phap-luan-doan-van-han.md > 1.1 Quan sát
+    nhom_chinh_tinh:
+      menh:
+        - Vũ-Tướng
+      han:
+        - Sát-Phá-Liêm-Tham
+      nguon: chuong/p3-02-2-nhan-dinh-ve-han.md > 2.4.1. Đại cương
+    tuan_triet: []
+    sao_luu_trong_cung:
+      - L.Lộc Tồn
+      - L.Hóa Kỵ
+    tu_tuoi: 26
+    den_tuoi: 35
+    nguon: chuong/p1-10-10-khoi-han.md > 10.1. Đại hạn (10 năm)
+  luu_dai_han:
+    vai: lưu đại hạn 1 năm
+    cung: Hợi (Quan Lộc)
+    chinh_tinh:
+      - Tham Lang (H) — mượn từ đối cung
+      - Liêm Trinh (H) — mượn từ đối cung
+    sinh_khac:
+      cung_va_ban_menh: Bản Mệnh khắc cung hạn (Thổ khắc Thủy)
+      cung_va_chinh_tinh:
+        - "Tham Lang: cùng hành (Thủy)"
+        - "Liêm Trinh: cung hạn khắc chính tinh (Thủy khắc Hỏa)"
+      chinh_tinh_va_ban_menh:
+        - "Tham Lang: Bản Mệnh khắc chính tinh (Thổ khắc Thủy)"
+        - "Liêm Trinh: chính tinh sinh Bản Mệnh (Hỏa sinh Thổ)"
+      nguon: chuong/p3-01-1-phuong-phap-luan-doan-van-han.md > 1.1 Quan sát
+    nhom_chinh_tinh:
+      menh:
+        - Vũ-Tướng
+      han:
+        - Sát-Phá-Liêm-Tham
+      nguon: chuong/p3-02-2-nhan-dinh-ve-han.md > 2.4.1. Đại cương
+    tuan_triet: []
+    sao_luu_trong_cung:
+      - L.Thiên Khôi
+      - L.Kiếp Sát
+      - L.Nguyệt Đức
+      - L.Phúc Đức
+    cach_tinh: gốc Tỵ 26 tuổi → xung Hợi 27 → Tý 28 → Hợi 29 → ...; 29 tuổi ở Hợi
+    nguon: chuong/p1-10-10-khoi-han.md > 10.2. Lưu đại hạn
+  tieu_han:
+    vai: lưu niên tiểu hạn
+    cung: Tý (Nô Bộc)
+    chinh_tinh:
+      - Thiên Cơ (Đ)
+    sinh_khac:
+      cung_va_ban_menh: Bản Mệnh khắc cung hạn (Thổ khắc Thủy)
+      cung_va_chinh_tinh:
+        - "Thiên Cơ: cung hạn sinh chính tinh (Thủy sinh Mộc)"
+      chinh_tinh_va_ban_menh:
+        - "Thiên Cơ: chính tinh khắc Bản Mệnh (Mộc khắc Thổ)"
+      nguon: chuong/p3-01-1-phuong-phap-luan-doan-van-han.md > 1.1 Quan sát
+    nhom_chinh_tinh:
+      menh:
+        - Vũ-Tướng
+      han:
+        - Tử-Phủ-Cự-Nhật-Cơ-Nguyệt-Đồng-Lương
+      nguon: chuong/p3-02-2-nhan-dinh-ve-han.md > 2.4.1. Đại cương
+    tuan_triet:
+      - Triệt
+    sao_luu_trong_cung:
+      - L.Thiên Khốc
+      - L.Thiên Hư
+      - L.Hóa Quyền
+    cach_tinh: năm Dần khởi tại Thìn, nữ đi nghịch, năm Ngọ ở Tý
+    nguon: chuong/p1-10-10-khoi-han.md > 10.3. Lưu niên tiểu hạn
+  sao_luu_doi_chieu:
+    - sao: L.Thái Tuế
+      theo_sach: Ngọ
+      tren_la_so:
+        - Ngọ
+      ket_qua: khớp
+    - sao: L.Tang Môn
+      theo_sach: Thân
+      tren_la_so:
+        - Thân
+      ket_qua: khớp
+    - sao: L.Bạch Hổ
+      theo_sach: Dần
+      tren_la_so:
+        - Dần
+      ket_qua: khớp
+    - sao: L.Thiên Khốc
+      theo_sach: Tý
+      tren_la_so:
+        - Tý
+      ket_qua: khớp
+    - sao: L.Thiên Hư
+      theo_sach: Tý
+      tren_la_so:
+        - Tý
+      ket_qua: khớp
+    - sao: L.Lộc Tồn
+      theo_sach: Tỵ
+      tren_la_so:
+        - Tỵ
+      ket_qua: khớp
+    - sao: L.Kình Dương
+      theo_sach: Ngọ
+      tren_la_so:
+        - Ngọ
+      ket_qua: khớp
+    - sao: L.Đà La
+      theo_sach: Thìn
+      tren_la_so: []
+      ket_qua: lá số không ghi
+    - sao: L.Thiên Mã
+      theo_sach: Thân
+      tren_la_so:
+        - Thân
+      ket_qua: khớp
+  sao_luu_vi_tri:
+    - sao: L.Thái Tuế
+      o: Ngọ (Huynh Đệ)
+      nguon_vi_tri: sách (p3-04)
+      so_voi:
+        gốc đại hạn: kề cung (vị trí giáp)
+        lưu đại hạn: không có quan hệ trong bảng
+        tiểu hạn: xung chiếu
+        Mệnh: nhị hợp
+        Thân: không có quan hệ trong bảng
+    - sao: L.Tang Môn
+      o: Thân (Phụ Mẫu)
+      nguon_vi_tri: sách (p3-04)
+      so_voi:
+        gốc đại hạn: nhị hợp
+        lưu đại hạn: lục hại (mac-dinh)
+        tiểu hạn: tam hợp
+        Mệnh: kề cung (vị trí giáp)
+        Thân: lục hại (mac-dinh)
+    - sao: L.Bạch Hổ
+      o: Dần (Tật Ách)
+      nguon_vi_tri: sách (p3-04)
+      so_voi:
+        gốc đại hạn: lục hại (mac-dinh)
+        lưu đại hạn: nhị hợp
+        tiểu hạn: không có quan hệ trong bảng
+        Mệnh: không có quan hệ trong bảng
+        Thân: nhị hợp
+    - sao: L.Thiên Khốc
+      o: Tý (Nô Bộc)
+      nguon_vi_tri: sách (p3-04)
+      so_voi:
+        gốc đại hạn: không có quan hệ trong bảng
+        lưu đại hạn: kề cung (vị trí giáp)
+        tiểu hạn: trùng
+        Mệnh: lục hại (mac-dinh)
+        Thân: kề cung (vị trí giáp)
+    - sao: L.Thiên Hư
+      o: Tý (Nô Bộc)
+      nguon_vi_tri: sách (p3-04)
+      so_voi:
+        gốc đại hạn: không có quan hệ trong bảng
+        lưu đại hạn: kề cung (vị trí giáp)
+        tiểu hạn: trùng
+        Mệnh: lục hại (mac-dinh)
+        Thân: kề cung (vị trí giáp)
+    - sao: L.Lộc Tồn
+      o: Tỵ (Phu Thê)
+      nguon_vi_tri: sách (p3-04)
+      so_voi:
+        gốc đại hạn: trùng
+        lưu đại hạn: xung chiếu
+        tiểu hạn: không có quan hệ trong bảng
+        Mệnh: không có quan hệ trong bảng
+        Thân: xung chiếu
+    - sao: L.Kình Dương
+      o: Ngọ (Huynh Đệ)
+      nguon_vi_tri: sách (p3-04)
+      so_voi:
+        gốc đại hạn: kề cung (vị trí giáp)
+        lưu đại hạn: không có quan hệ trong bảng
+        tiểu hạn: xung chiếu
+        Mệnh: nhị hợp
+        Thân: không có quan hệ trong bảng
+    - sao: L.Đà La
+      o: Thìn (Tử Tức)
+      nguon_vi_tri: sách (p3-04)
+      so_voi:
+        gốc đại hạn: kề cung (vị trí giáp)
+        lưu đại hạn: không có quan hệ trong bảng
+        tiểu hạn: tam hợp
+        Mệnh: không có quan hệ trong bảng
+        Thân: không có quan hệ trong bảng
+    - sao: L.Thiên Mã
+      o: Thân (Phụ Mẫu)
+      nguon_vi_tri: sách (p3-04)
+      so_voi:
+        gốc đại hạn: nhị hợp
+        lưu đại hạn: lục hại (mac-dinh)
+        tiểu hạn: tam hợp
+        Mệnh: kề cung (vị trí giáp)
+        Thân: lục hại (mac-dinh)
+    - sao: L.Hóa Quyền
+      o: Tý (Nô Bộc)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: không có quan hệ trong bảng
+        lưu đại hạn: kề cung (vị trí giáp)
+        tiểu hạn: trùng
+        Mệnh: lục hại (mac-dinh)
+        Thân: kề cung (vị trí giáp)
+    - sao: L.Đào Hoa
+      o: Mão (Tài Bạch)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: không có quan hệ trong bảng
+        lưu đại hạn: tam hợp
+        tiểu hạn: không có quan hệ trong bảng
+        Mệnh: tam hợp
+        Thân: tam hợp
+    - sao: L.Thiên Đức
+      o: Mão (Tài Bạch)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: không có quan hệ trong bảng
+        lưu đại hạn: tam hợp
+        tiểu hạn: không có quan hệ trong bảng
+        Mệnh: tam hợp
+        Thân: tam hợp
+    - sao: L.Hóa Kỵ
+      o: Tỵ (Phu Thê)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: trùng
+        lưu đại hạn: xung chiếu
+        tiểu hạn: không có quan hệ trong bảng
+        Mệnh: không có quan hệ trong bảng
+        Thân: xung chiếu
+    - sao: L.Văn Khúc
+      o: Ngọ (Huynh Đệ)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: kề cung (vị trí giáp)
+        lưu đại hạn: không có quan hệ trong bảng
+        tiểu hạn: xung chiếu
+        Mệnh: nhị hợp
+        Thân: không có quan hệ trong bảng
+    - sao: L.Văn Xương
+      o: Thân (Phụ Mẫu)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: nhị hợp
+        lưu đại hạn: lục hại (mac-dinh)
+        tiểu hạn: tam hợp
+        Mệnh: kề cung (vị trí giáp)
+        Thân: lục hại (mac-dinh)
+    - sao: L.Hóa Lộc
+      o: Thân (Phụ Mẫu)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: nhị hợp
+        lưu đại hạn: lục hại (mac-dinh)
+        tiểu hạn: tam hợp
+        Mệnh: kề cung (vị trí giáp)
+        Thân: lục hại (mac-dinh)
+    - sao: L.Hóa Khoa
+      o: Thân (Phụ Mẫu)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: nhị hợp
+        lưu đại hạn: lục hại (mac-dinh)
+        tiểu hạn: tam hợp
+        Mệnh: kề cung (vị trí giáp)
+        Thân: lục hại (mac-dinh)
+    - sao: L.Hồng Loan
+      o: Dậu (Phúc Đức)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: tam hợp
+        lưu đại hạn: không có quan hệ trong bảng
+        tiểu hạn: không có quan hệ trong bảng
+        Mệnh: không có quan hệ trong bảng
+        Thân: không có quan hệ trong bảng
+    - sao: L.Thiên Việt
+      o: Dậu (Phúc Đức)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: tam hợp
+        lưu đại hạn: không có quan hệ trong bảng
+        tiểu hạn: không có quan hệ trong bảng
+        Mệnh: không có quan hệ trong bảng
+        Thân: không có quan hệ trong bảng
+    - sao: L.Long Đức
+      o: Dậu (Phúc Đức)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: tam hợp
+        lưu đại hạn: không có quan hệ trong bảng
+        tiểu hạn: không có quan hệ trong bảng
+        Mệnh: không có quan hệ trong bảng
+        Thân: không có quan hệ trong bảng
+    - sao: L.Thiên Khôi
+      o: Hợi (Quan Lộc)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: xung chiếu
+        lưu đại hạn: trùng
+        tiểu hạn: kề cung (vị trí giáp)
+        Mệnh: tam hợp
+        Thân: trùng
+    - sao: L.Kiếp Sát
+      o: Hợi (Quan Lộc)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: xung chiếu
+        lưu đại hạn: trùng
+        tiểu hạn: kề cung (vị trí giáp)
+        Mệnh: tam hợp
+        Thân: trùng
+    - sao: L.Nguyệt Đức
+      o: Hợi (Quan Lộc)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: xung chiếu
+        lưu đại hạn: trùng
+        tiểu hạn: kề cung (vị trí giáp)
+        Mệnh: tam hợp
+        Thân: trùng
+    - sao: L.Phúc Đức
+      o: Hợi (Quan Lộc)
+      nguon_vi_tri: lá số (sách không có cách an)
+      so_voi:
+        gốc đại hạn: xung chiếu
+        lưu đại hạn: trùng
+        tiểu hạn: kề cung (vị trí giáp)
+        Mệnh: tam hợp
+        Thân: trùng
+  sao_luu_trung_sao_goc:
+    - cap: L.Kình Dương gặp Kình Dương (gốc) đồng cung
+      o: Ngọ (Huynh Đệ)
+      nguon: chuong/p3-04-4-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.md > 4.1 – 4.4
+    - cap: L.Đà La gặp Đà La (gốc) đồng cung
+      o: Thìn (Tử Tức)
+      nguon: chuong/p3-04-4-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.md > 4.1 – 4.4
+    - cap: L.Thiên Mã gặp Thiên Mã (gốc) đồng cung
+      o: Thân (Phụ Mẫu)
+      nguon: chuong/p3-04-4-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.md > 4.1 – 4.4
+    - cap: L.Lộc Tồn gặp Lộc Tồn (gốc) đồng cung
+      o: Tỵ (Phu Thê)
+      nguon: chuong/p3-04-4-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.md > 4.1 – 4.4
+  luu_tu_hoa:
+    co_quy_tac_trong_sach: false
+    nguon: la-so (sách không có)
+    ghi_chu: Cả hai sách đều không có quy tắc Lưu Tứ Hóa. Script chỉ chép vị trí L.Hóa từ la-so.yaml.
+    tren_la_so:
+      - sao: L.Hóa Quyền
+        tren_la_so:
+          - Tý
+        bang_8_23_can_nam_xem: "Bính: Hóa Quyền → Thiên Cơ (đang ở Tý)"
+        trung_vi_tri: true
+      - sao: L.Hóa Kỵ
+        tren_la_so:
+          - Tỵ
+        bang_8_23_can_nam_xem: "Bính: Hóa Kỵ → Liêm Trinh (đang ở Tỵ)"
+        trung_vi_tri: true
+      - sao: L.Hóa Lộc
+        tren_la_so:
+          - Thân
+        bang_8_23_can_nam_xem: "Bính: Hóa Lộc → Thiên Đồng (đang ở Thân)"
+        trung_vi_tri: true
+      - sao: L.Hóa Khoa
+        tren_la_so:
+          - Thân
+        bang_8_23_can_nam_xem: "Bính: Hóa Khoa → Văn Xương (đang ở Thân)"
+        trung_vi_tri: true
+  kiem_tra_bang:
+    ban_menh_cung_han:
+      ban_menh: Thổ
+      cung_sach_neu: Mão
+      tieu_han: Tý
+      trung: false
+      nguon: chuong/p3-02-2-nhan-dinh-ve-han.md > 2.3. Liên hệ giữa Bản Mệnh và cung nhập hạn (Tiểu hạn một năm)
+    nam_han_nam_xung:
+      tuoi_chi: Dần
+      nam_han:
+        - Tỵ
+        - Hợi
+      nam_xung:
+        - Dần
+        - Thân
+        - Mão
+        - Dậu
+      nam_xem_chi: Ngọ
+      la_nam_han: false
+      la_nam_xung: false
+      nguon: chuong/p3-02-2-nhan-dinh-ve-han.md > 2.3. Liên hệ giữa năm tuổi và năm hạn, năm xung
+    nam_pha:
+      tuoi_chi: Dần
+      chi_pha: Hợi
+      nam_xem_chi: Ngọ
+      la_nam_pha: false
+      nguon: bai/44-van-han-nen-tinh-the-nao.md > Vận hạn nên tính thế nào?
+      nguon_loai: bo-tro
+    can_nam_han:
+      can_tuoi: Mậu (Thổ)
+      can_nam: Bính (Hỏa)
+      quan_he_nhin_tu_tuoi: sinh nhập
+      nguon: bai/44-van-han-nen-tinh-the-nao.md > Vận hạn nên tính thế nào?
+      nguon_loai: bo-tro
+    nap_am_nam_han:
+      tuoi: Mậu Dần (Thổ)
+      nam: Bính Ngọ (Thủy)
+      quan_he_nhin_tu_tuoi: khắc xuất
+      nguon: bai/44-van-han-nen-tinh-the-nao.md > Vận hạn nên tính thế nào?
+      nguon_loai: bo-tro
+canh_bao:
+  - "Lưu Đà La: sách → Thìn; lá số → không ghi (lá số không ghi)."

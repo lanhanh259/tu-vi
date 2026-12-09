@@ -1,0 +1,35 @@
+0.275	0.917	0.502	5.3.3.Y nghia cia hifn tuong cac cung menh, tai, quan phi h6a
+0.271	0.873	0.141	（1） Cung menh：
+0.271	0.850	0.517	Cung menh la cung vi quan Ife cia cung tai bach, vi vay
+0.212	0.828	0.576	mubn xem menh tao Jam nghie nghiep gi. phai lay lic cung menh phi
+0.212	0.807	0.450	H6a Loc, phi Hoa Quyin, hay phi H6a Khoa lam chi.
+0.271	0.783	0.375	- Cung minh phi H6a Ki nhip cung tai bach：
+0.271	0.762	0.517	Mudn kifm tien phai dura vao bin than, tu saing lip co nghiep
+0.208	0.740	0.375	.tien vin ngin hen, thude menh cach tu lap.
+0.271	0.718	0.383	•Cung minh phi H6a Ki nhap cung quan J6c：
+0.271	0.697	0.520	Khong nen bo vsin ra de sang lap co nghitp, co thE lam in
+0.212	0.675	0.413	von nho bang tien mit, hoic di lam huing lurong.
+0.271	0.652	0.498	•Cung menh phi Hoa Kjnhap cung huynh de hojc aung.no bfe
+0.271	0.632	0.517	Kh6 co the mot minh cang ding cong vifc, vi vay khong thich
+0.212	0.607	0.167	hep lam chi quan.
+0.271	0.587	0.208	-Cung menh ty Hoa Ki：
+0.271	0.565	0.502	Thich hop vdi nhing nghit it ngubi chd y hosc nghit tay trai.
+0.275	0.520	0.156	（2） Cung tai bach：
+0.271	0.497	0.517	Lic xem mfnh tgo Jam nghie gi kitm dugc tien nhu the nao.
+0.216	0.475	0.290	phai liy cung tai bech I6p thdi cuc.
+0.268	0.452	0.398	• Cung tai bach phi Hoa Ki nhap cung thien di：
+0.271	0.432	0.517	Ning Iuc kifin tien kem, vin khi kifm tftn khong t0t, khong
+0.216	0.410	0.420	di no Sim, vat vh ma khong thu hoach duoe nhfteu.
+0.275	0.387	0.401	• Cung tai bach phi Hoa Ki nhap cung quan Ioc：
+0.275	0.365	0.513	Mudin kitim aien phai co vohn litng, nhung khong bao dim si
+0.216	0.343	0.138	kitm dugc tien.
+0.271	0.322	0.394	- Cung tai bach phi Hoa Ki nhap cung phu the：
+0.271	0.300	0.517	Khong nen gitr chire tai vw, con chi ve kitm duge tfen thi
+0.216	0.277	0.283	giao cho ngubi phoi ngaiu quan Hi
+0.271	0.255	0.409	- Cung tai bach phi Hba Ki nhfp cung phic dirc：
+0.271	0.233	0.517	KiEimn duoe bao nhieu thi xai het bay nhieu, khong di no im，
+0.216	0.212	0.572	cing chi vi chura kifimn duoc tien da phai tieu tfen di giao te, co kitm
+0.216	0.190	0.572	duroc tien hay khong con chura biet, day la diem chua kitm duoc tien
+0.216	0.168	0.123	da c6 t6n that.
+0.216	0.115	0.033	278
+0.491	0.122	0.297	TRUNG CHAU TE VI BAU SO-TE HOA PHAI

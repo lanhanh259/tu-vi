@@ -1,0 +1,33 @@
+0.211	0.937	0.152	- Nguyên văn:
+0.220	0.918	0.341	E /1 ***1*4, BS55#2T.
+0.216	0.895	0.624	Cự Môn, Kinh Hóa, Dương Đà phùng ác diệu, phòng ải tử đầu hà.
+0.211	0.871	0.138	- Dịch nghĩa:
+0.216	0.851	0.637	Cự Môn, Kinh Dương, Hòa Tinh, Kinh Dương, Đà La gặp sao
+0.140	0.828	0.326	ác, đề phòng tai nạn sông nước.
+0.211	0.806	0.113	- Chú giải:
+0.216	0.785	0.462	Sao ác là chi Hóa Kị và Thiên Hình, Đại Hao.
+0.213	0.740	0.155	- Nguyên văn:
+0.220	0.718	0.248	EX*2, tam*
+0.216	0.697	0.444	Cự Hoa Linh Tinh, phùng ác hạn tử ngoại đạo.
+0.214	0.674	0.140	- Dịch nghĩa:
+0.214	0.650	0.641	Cự Môn, Hoa Tinh, Linh Tinh, gặp vận hạn xấu là chết ở
+0.140	0.630	0.144	ngoài đường.
+0.213	0.608	0.113	- Chú giải:
+0.216	0.586	0.637	Cự Môn ở các cung có phản ứng khác nhau (xin xem mục liên
+0.140	0.563	0.166	quan ở phần 2).
+0.211	0.518	0.156	- Nguyên văn:
+0.216	0.475	0.273	Cự tú Thiên Cơ vi phả đăng.
+0.211	0.453	0.142	- Dịch nghĩa:
+0.216	0.430	0.470	Cự Môn, Thiên Cơ là chủ về phá sạch gia sản.
+0.213	0.408	0.113	- Chú giải:
+0.216	0.385	0.556	Đây là nói về nữ mệnh, Hóa Ki gặp sát tinh mới đúng.
+0.211	0.341	0.150	Thiên Tướng
+0.209	0.318	0.158	- Nguyên văn:
+0.216	0.296	0.345	**0* **FEA, 3 ta###x
+0.207	0.275	0.641	Thiên Tướng Liêm Trinh Dương Đà giáp, đa chiêu hình trượng
+0.135	0.252	0.128	họa nan đào.
+0.205	0.230	0.146	- Dịch nghĩa:
+0.207	0.207	0.641	Thiên Tướng, Liêm Trinh, có Kinh Dương, Đà La giáp cung
+0.135	0.187	0.633	phần nhiều khó tránh bị hình phạt, họa hoạn. (Xem hình 202)
+0.138	0.119	0.230	KHẨM THIÊN GIẢM BÍ CẢP
+0.799	0.117	0.043	SES

@@ -1,0 +1,24 @@
+0.275	0.920	0.405	Cung tai bach phi Hoa Khoa nhap cung tit ach：
+0.275	0.898	0.509	Thich hop di lam, cing co the mo tifm nho buon bin, Ian
+0.216	0.877	0.569	mau dich; co the dugc truong bai tro luc, kitm tien nhe nhang, bink
+0.212	0.853	0.580	on thuan lgi, nhung khong nhieu, chi vira di ma thoi. Doi xur voi ban
+0.212	0.833	0.167	be binh hoa, vui ve.
+0.271	0.788	0.420	Cung tai bach phi H6a Khoa nhip cung thien di：
+0.271	0.767	0.520	Ra ngoai kiem tien se thuan loi, co the dugc quy nhan giup
+0.212	0.745	0.580	do. Xi giao ban be, hitn hoa lich su: vo chong soing voi nhau hanh
+0.212	0.722	0.268	phic, bau khong khi lang man.
+0.212	0.612	0.580	Tam an voi ban be, tuy khong kifmn duge nhieu tfen, nhung cang it/
+0.212	0.587	0.119	gop nguy co.
+0.279	0.412	0.435	Cung tai bach phi H6a Khoa nhip cung dien trach：
+0.275	0.390	0.513	Tai vin binh on, co kE hoach hop li cin doi thu chi, khong
+0.216	0.368	0.572	ling phi, se dinh dum mot phin nho de phong khi can thiet. Co the
+0.219	0.345	0.569	hop tic lim in voi nguoi khac, co th& lam cac nghie nghifp lien quan
+0.238	0.322	0.528	n bat dong sin. Ldic mua tu nhi cira, se chia ra nhieu ki de tha
+0.238	0.305	0.286	in; lic thieu tien, co thi the chip ni
+0.283	0.258	0.413	cung tai bach phi H6a Khoa nhip cung phic dirc
+0.283	0.237	0.498	siet tinh todin ti mi, Lm an hitm khi bi 16 nhieu, co the thu lo
+0.216	0.213	0.576	binh on Biet huring thu nhumg co tiet che, can doi thu chi, se tieu tien boi
+0.219	0.192	0.569	duong kithn thie cho thj hieu Janh manh. Co thve ditu chuyiin voh lieng
+0.216	0.170	0.520	cho surnghitp cia nguii phsingiu, doi soing hon mhin it sing gib.
+0.216	0.102	0.149	KHAN THIFN I NGHU
+0.751	0.095	0.033	379

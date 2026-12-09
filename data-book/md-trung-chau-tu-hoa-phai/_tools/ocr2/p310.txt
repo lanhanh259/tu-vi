@@ -1,0 +1,36 @@
+0.346	0.919	0.346	Như trong hình trên, Tỉ, Ngo. Mão, Dậu là bốn cung thuộc
+0.308	0.897	0.385	"thiên", là cung "Từ Sinh", các cung thuộc "thiên" chủ về lạc quan trì
+0.308	0.877	0.385	mệnh, không biết phiên não ưu sâu. Thìn, Tuit, Sửu, Mùi là bốn
+0.305	0.854	0.387	cung thuộc "địa", là cung "Tứ Mộ", các cung thuộc "địa" chủ về kho
+0.308	0.832	0.385	tiên. Dẫn, Thân, TL. Hợi là bốn cung thuộc "nhân", là cung "Tứ Mã".
+0.308	0.811	0.277	cung thuộc "nhân" chủ về bôn ba vất và, dịch mã.
+0.346	0.788	0.346	Về phưong diện thiết kể bố cúc lập sao, như chúng ta đã biết,
+0.308	0.768	0.387	căn nguyên của Đấu Số là ở thiên văn học, có liên quan đến địa Ii
+0.308	0.746	0.385	phong thủy, về lập luận là lãy Bắc Đấu Thất tinh làm chủ. Bắc Đấu
+0.308	0.724	0.385	Thất tinh trong thiên văn học là thuộc chóm Đại Hùng tính, cho nên
+0.305	0.702	0.387	Đấu Số lấy Bắc Cực tinh trong Từ Vì viên làm "thế". Bắc Đấu Thát
+0.308	0.678	0.385	tinh theo thứ tự là các sao: Tham Lang, Cụ Môn, Lộc Tôn, Văn Khúc,
+0.305	0.658	0.387	Liêm Trinh, Vũ Khúc, Phá Quân. Từ Vì Đầu Số lấy chúng làm
+0.308	0.636	0.385	"dụng". Nhưng trên thực tế, tinh hệ Bắc Đấu có đến 9 sao (cửu tinh).
+0.308	0.616	0.385	gồm 7 sao hiện và 2 sao ấn. Hai sao ăn là Tà Phụ và Hữu Bật, là hai
+0.308	0.594	0.385	trọ tỉnh. Do hai trợ tinh không có liên quan đến chủ để đang bản nên
+0.308	0.571	0.128	tạm thời không đề cập.
+0.349	0.551	0.344	Các sao trong Bắc Đấu Thật tinh (tức Tham Lang. Cự Môn,
+0.308	0.527	0.387	Lộc Tôn. Văn Khúc, Liêm Trinh, Vũ Khúc, Phá Quân) dựa vào
+0.308	0.507	0.385	nguyên tắc "thiên khai" ở TL, "địa bề" ở Sứu, "nhân sinh" ở Dân, mà
+0.313	0.485	0.374	lóng ở các cung theo thứ tự như sau: cung TT (Tham Lang), cung
+0.313	0.462	0.375	tru (Cự Môn), cung Dẫn (Lộc Tôn), v.v... Xin thuyết minh tóm tả
+0.305	0.441	0.054	như sau:
+0.349	0.417	0.344	Tham Lang ở cung Tỉ là "thiên", cung Tỉ là phương bắc thủy;
+0.310	0.399	0.379	Tham Lang là mộc, tính thuộc thùy, lại ở đãt Tử Sinh, đương nhiên
+0.305	0.374	0.128	goi nó là sao đào hoa.
+0.346	0.355	0.346	Cự Môn ở cung Sữu là "địa", cung Sửu là "kho", là chủ về
+0.308	0.333	0.385	tiên tài. Cự Môn còn là "ảm tỉnh", cho nên lúc "kho" mà kiếm được
+0.308	0.310	0.110	tiên ắt sẽ có thị phí.
+0.346	0.290	0.346	Lộc Tôn ở cung Dần là "nhân", cung Dân là đất Tứ Mã, là chủ
+0.308	0.268	0.387	vẽ bôn ba vất và, dịch mã. Tuy Lộc Tôn chủ về tài lộc, lộc ăn, nhưng
+0.308	0.247	0.385	rơi vào cung "nhân" nên phải dựa vảo sức làm lụng vất vả của bản
+0.308	0.226	0.385	thân mới có được; huỗng hỗ còn có Kinh Dương. Đã La giáp cung.
+0.308	0.204	0.185	xem ra cảng tăng thêm khó nhọc.
+0.305	0.148	0.356	* Xin xem thêm Nghiên của Tình mịnh học của cùng tác giá Nguyễn Anh Va.
+0.495	0.120	0.197	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HỒA PHẢI

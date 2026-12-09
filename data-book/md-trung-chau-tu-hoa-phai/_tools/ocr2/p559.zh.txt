@@ -1,0 +1,36 @@
+0.305	0.919	0.277	hanh dong thuing lai do du, khing cuong quyet
+0.346	0.899	0.349	Neu cung menh co Kinh Duong ding d6, cung phu the at sel
+0.308	0.879	0.333	thay Dh La, lh y tugng: vo ching tinh cach khing hop nhau.
+0.349	0.857	0.346	Nam menh Thai Am H6a Ki o cung minh hojc cung phu the，
+0.308	0.833	0.390	co Kinh Duong va Di La gihp cung, h y tuong: hin nhin that lori, bil
+0.308	0.813	0.087	vo con gay luy.
+0.346	0.791	0.351	Ni menh Thai Duong Hoa Kj o cung minh hojc cung phu
+0.305	0.768	0.392	the，. co Kinh Duong va Dh La gilp cung hy tuyng 8ip ngwei chong
+0.305	0.747	0.228	khong hien Lanh, hole chGng bi berh ait
+0.349	0.705	0.167	5.1.19. Hoa Tinh, L.inh Tiak
+0.346	0.663	0.351	Hoa Tinh thufc duong hoa, Linh Tinh thude am hoa. Tirc
+0.308	0.640	0.390	nhing tai hai do Hoa Tinh mang Isi lh o ngoii sing: con nhimng tai
+0.305	0.618	0.392	hai do Linh Tinh mang Lai thi khs thiim kin, o trong bing toi. Cing
+0.308	0.596	0.387	do tinh chat nay. nfn “Hba Tinh, Kinh Duong' chi ve kich ding，
+0.305	0.574	0.295	con "Linh Tinh, Dh La" chi chi vE trui ren, soi luytn.
+0.344	0.552	0.351	Hoa Tinh hay Linh Tinh o oung mnfnh, hole o cung phu mlu，
+0.308	0.529	0.390	Ia y tuong: t IGic con be da rod khdi gia dinh, holc lam con nudi
+0.305	0.507	0.392	ngubi khsc. Hba Tinh thi cung mfnh hole cung phu miu, thay chc
+0.308	0.485	0.390	sao phu ta nhung chi lh "don tinh, la y tuong: c6 hai cha me. holc
+0.305	0.465	0.162	c6 hai ho, hosc cha mit som
+0.346	0.439	0.351	Hoa Tinh va co Tham Lang d6ng d6. lh y tuong: doi ngvoi
+0.305	0.419	0.095	tich cuc tien thu.
+0.344	0.396	0.354	Hoa Tinh ua ding d6 voi "Ti Vi. That Sil".gip them Kinh
+0.305	0.375	0.392	Duong thi cing tit, Ii y tuong: tich curc tithn thi: nhumg khong bang
+0.305	0.352	0.392	cach "Hoa Tham" Hoa Lix, co the bpo phit, khing nen thay them Da
+0.308	0.330	0.233	La dong do, neu khong caich cuc se bi phs
+0.349	0.310	0.349	Hoa Tinh ding cung vot Ti Vi， "Tir Vi Thien Phir, hofc
+0.308	0.288	0.390	"Thien Phi, Thiin Luong-， hfi hop woi che sao phu ts, thi co the
+0.305	0.266	0.392	khitn t6 hop tinh dieu c6 thien huing phit trien tinh cuong. vi du
+0.305	0.244	0.392	nhur “Thai Duong, Thitn Luong" chi co tinh chi quan, them Hoa
+0.305	0.222	0.141	Tinh thi thanh ngoan co.
+0.341	0.200	0.356	Linh Tinh uy luc yeu hon Hoa Tini, nhung am hoa thi kha
+0.305	0.178	0.392	keo dai, cho nen tai nan do no mang Iai cing c tinh Iau dal, vi du
+0.305	0.158	0.392	nhu Hoo Tinh phin nhifu la t6n thst vat chat nhung chi khong may
+0.305	0.116	0.079	TIEN CO LPSN
+0.669	0.109	0.023	559

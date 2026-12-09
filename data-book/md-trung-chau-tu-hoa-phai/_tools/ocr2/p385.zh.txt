@@ -1,0 +1,34 @@
+0.308	0.919	0.200	4.2. HINH PHC COA THIEN CO
+0.349	0.875	0.210	4.2.1. Y tmgng co bin cia Thitn Co
+0.349	0.833	0.067	Gioi thieu：|
+0.349	0.810	0.346	Thien Co lh sao thi 3 cia Nam Dfu, trong ngi hanh thufe
+0.308	0.790	0.385	am mnbc, hba khi lam "thifn'， cim goi la "thifn ti" （sao thifn）. Thien
+0.308	0.769	0.362	Ce cai qudn "urinang'. "tinh thin'， cing tuvng trumng cho tri tue，
+0.349	0.749	0.062	Tinh chie
+0.349	0.724	0.344	Be ngoli binh hoa, nfi tim nhieu suy nghl, gioi quyin bien，
+0.308	0.702	0.387	thdng minh nhay ben, tim tur ti mi, k cing xir su co I le, sip vike
+0.308	0.682	0.387	phin umg Lanh Ie, nhung cah tinh khdng Sn dinih, thuing thly trim
+0.308	0.660	0.385	busins: troi phi co tinh thin rghitn ciha, ning iuc phin tich dupc thua
+0.308	0.638	0.387	khh manh, nhifu tim kE, tih ning woi, rhung cich noil chuyfn img
+0.308	0.616	0.385	ddi rat vin nhd, nhufu do tuing. khh cao ngao, thin kinh qud man
+0.308	0.598	0.128	chm vi da sfu da cim.
+0.349	0.576	0.064	Hinh thal：
+0.349	0.552	0.287	（1） M&t nho dai hot trbi xoan, voc nguii trung binh.
+0.351	0.530	0.331	（2） B6 vi thin thE dpi bifu l he thiin kinh，. gin coit, tay chin.
+0.349	0.483	0.344	Tang nhin, dgo si, co duyin suy nght, logic, dau dsu kho xi，
+0.310	0.463	0.303	dfiu de git mac, tryc xoay chuyfn, dih mi, bin ding.
+0.349	0.419	0.344	Nha o khu vang vt, yin tinh trong a6 thi ving dlt giin chy
+0.308	0.397	0.387	csi lura thus: gin cong xuing nho hofe tifu mnitu （Iny se ton gibo）.
+0.308	0.374	0.097	holc ven duong.
+0.351	0.352	0.118	KiEn lip quan nifm
+0.351	0.330	0.344	Thien Co lh o giia Ti Vi （thitn） va Thien Phi （dja）， la nii.
+0.310	0.308	0.385	song, bifn, so mac, binh nguyin, la "co tSn tai gica "thien dija"， la
+0.310	0.285	0.382	cainh ngi gap phai cia rit rhifu sinh minh, cing chinh la sinh co
+0.310	0.264	0.382	khet co, co hai, co vin, co duyin, nguy co, chuyin co, goi chung ia
+0.310	0.241	0.382	"Thien Cor! Do cing li hin turyng o trang thll dong cia van vat
+0.310	0.221	0.382	sinin tGn; trong the gidi nhin van, no la ting hop cia vin giso, triet
+0.308	0.199	0.385	hoc, tin nguing, thifn nifm, sirc tuing hungng. tri tue, chuyen ding.
+0.310	0.177	0.379	co dong. dich dong: va cung La sinn ton, sinih hogt, carih ngo gap phal
+0.310	0.157	0.382	trong khung gis ket cau cia Tir Vi （thien） va Thien Phi （dia）. Con
+0.310	0.109	0.077	THIEN COLEAN
+0.667	0.104	0.023	385

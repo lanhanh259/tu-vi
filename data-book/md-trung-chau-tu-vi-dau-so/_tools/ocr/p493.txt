@@ -1,0 +1,35 @@
+0.128	0.927	0.744	quyết có rất nhiều chỗ tương đồng với những cổ quyết mà Vương
+0.129	0.912	0.287	Đình Chi được truyên dạy.
+0.203	0.886	0.661	Toàn bộ cổ quyết chi nói phần chứng nghiệm, mà không nói
+0.127	0.861	0.735	về nguyên tắc luận đoán, cũng không nói về các tinh hệ và sự biến
+0.127	0.841	0.734	hóa của các tinh hệ lúc đến các vận hạn. Nhưng đây cũng là tư liệu
+0.125	0.816	0.738	quý giá, bạn đọc có thể tham khảo đối chiếu với Tíe Vi Đầu Số giảng
+0.125	0.793	0.738	nghĩa của Lục Bân Triệu mà chúng tôi đã trình bày trong bộ sách
+0.127	0.769	0.736	Nghiên cứu Tinh Mệnh học, kết hợp hai thứ gần như là toàn bộ những
+0.125	0.750	0.341	điều cố nhân đã chứng nghiệm.
+0.201	0.724	0.662	Cổ quyết là bộ phận cầu tạo thành những cách cục mà cổ
+0.125	0.702	0.738	nhân đã tổng kết từ thực tiền. Vì vậy nghiên cứu cổ quyết là điều
+0.125	0.677	0.737	không thể thiêu trong việc tìm hiêu Tử Vi Đầu Số. Chứng nghiệm
+0.123	0.655	0.742	của cổ nhân đương nhiên là căn cử vào bối cảnh xã hội đương thời,
+0.125	0.631	0.737	nên khi ứng dụng vào thời hiện đại sẽ có nhiều chỗ khác nhau, bạn
+0.125	0.608	0.740	đọc cần phải hiểu cái li chứng nghiệm của cô nhân để hiện đại hóa,
+0.125	0.586	0.739	mới ứng nghiệm khi luận đoán. Vương Đình Chi sau khi được sư
+0.125	0.562	0.737	phụ truyền thụ toàn bộ bí quyết của phái phái Trung Châu, suốt 10
+0.123	0.539	0.739	năm không bàn luận về Đầu Số, chi đóng cửa nghiên cứu mới sở đắc
+0.123	0.515	0.741	cái lí của Đâu Số, bèn hiện đại hóa những chứng nghiệm cô nhân, rồi
+0.123	0.492	0.739	công bố trong các tác phẩm của ông. Những chú giải theo quan điểm
+0.123	0.469	0.651	của phái Trung Châu dưới đây cũng là của Vương Đình Chi.
+0.199	0.427	0.070	Từ Vi
+0.193	0.401	0.166	- Nguyên văn:
+0.197	0.379	0.370	*AHE PETEL.
+0.199	0.356	0.598	Tử Vi cư Ngọ vô hình kị, Giáp Kỉ đinh nhân chí công khanh.
+0.197	0.331	0.148	- Dịch nghĩa:
+0.199	0.311	0.668	Từ Vi ở Ngọ không có các sao hình, kị, người sinh năm Giáp
+0.125	0.285	0.363	Ki làm quan đến bậc công khanh.
+0.199	0.261	0.119	- Chú giải:
+0.199	0.239	0.314	Sao hình là chi Kinh Dương.
+0.195	0.190	0.169	- Nguyên văn:
+0.203	0.168	0.318	*#/74,#*txn***
+0.199	0.145	0.492	Từ Vi cư Tí Ngọ, Khoa Lộc Quyên chiếu tôi vi kì.
+0.473	0.080	0.395	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.123	0.069	0.043	196

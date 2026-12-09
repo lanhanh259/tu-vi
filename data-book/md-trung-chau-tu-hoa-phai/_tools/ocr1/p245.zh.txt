@@ -1,0 +1,38 @@
+0.216	0.918	0.572	truing lam vifc, kifm ten. Vi vay neu t8 hop sao d cung phic dirc
+0.216	0.897	0.572	tot thi co tha vin dung tri thic mot cach On thoa trong linh vwe kinh
+0.212	0.873	0.576	tE, hay khai sing cupc dien moi; con neu to hop sao o cung phic dirc
+0.216	0.852	0.572	khong tot, trong moi truong lam vife thuing thuing se c6 EQ khong
+0.216	0.828	0.572	cao, hokc co tri thiic ma khong biet van dung nin thuring thay than
+0.216	0.807	0.572	vin minh sinh bat phung thoi. Cung phic dirc va cung phu the co
+0.216	0.785	0.572	moi tuong quan mit thiet, cung phic dic tot hay xau anh hubng den
+0.216	0.765	0.572	EQ, ma clng anh huing den quan he vg ching. Nguii ta thuong
+0.212	0.742	0.576	nbi, quan he hon nhin gia dinh ma thinh cong thurimng thurong se
+0.216	0.720	0.572	lam cho sur nghiep thanh cong: img dung vao cung phic dirc, qua
+0.216	0.698	0.279	nhien la co su Jien quan nhur vay.
+0.271	0.675	0.517	Noi chung, Hoa Ki o cung phiic dirc, li menh tao luon coi gitt
+0.216	0.652	0.572	nu cubi tnudc mit moi nguii, nhung tan day long ho khd co dugc
+0.216	0.628	0.572	nien vui hay hanh phic that su. Menh tao rat de bi da kich bat ngo.
+0.216	0.607	0.572	khitn ho giong nlu bi roi tir trin troi xuong, tam tinh sa sit din tfn
+0.212	0.585	0.576	cing: thurbng co cach suy nghi be tit, uro dam diu vio ngb cut: phin
+0.216	0.563	0.572	nhitu dtu phai bon ba vit vi, mli cho din gia vin khong cich nio
+0.216	0.542	0.413	duge hubng nhimng ngiy thing nhan nhi thye su.
+0.271	0.518	0.517	Dudi dly xin tom tft chc y tuong co bdn cia truing hop Hoa
+0.219	0.495	0.331	Ki ［ndm sink］ o cung phdic dic nhur sau：
+0.271	0.473	0.517	（1） Cung phdic dirc lh cung vi dei bliiu do noi tfm cia mot ch
+0.216	0.452	0.572	nhary xent c duyc an rtsin kwong, c chuylin hda duoe ap luc khong
+0.216	0.428	0.572	Inuinig hop H6u Kj o aung phidic air, lh chi vi co che chuydin hdu ap lurc
+0.216	0.408	0.572	khang duoc hoin hdo, co nen menh tgo h nguin khong bilt tu ditu chinh
+0.216	0.385	0.572	bin thuiny Gp luc cing kio co cich giai tba, ngay ca Nic oo doi sding vit chit
+0.216	0.363	0.416	sung tic he wfin co mgt cufe sing wii chait lusng kem.
+0.268	0.342	0.520	（2） Vi cung phic dirc la cung vi thien di cia cung tai bach, la
+0.216	0.318	0.572	dai bifu cho co hoi kiem tfen, con la vi tri quan trong chi tri cung tai
+0.216	0.298	0.572	bach. Tir cung nay con co thf nhin ra tri thire cia menh tao co di de
+0.216	0.277	0.572	imng pho trong cong vifc hay khong. Truing hop c6 Hoa Ki menh
+0.219	0.252	0.569	tao si cho ring minh khong di ning luc imng pho trong cing vifc, ve
+0.216	0.230	0.572	tien bac va vin de kifm tien, ho co y thic lo lkng rit cao va cam gikc
+0.216	0.208	0.572	bait an nghiem trong: ho se co tur duy teu cue va c6 thai d6 va vip
+0.219	0.187	0.167	trong vifc kiem tien.
+0.271	0.163	0.513	（3） Vi cung phic dirc ia cung vi chu ve tam khoi dong niem，
+0.216	0.145	0.572	phan doan tru6c khi hinh dong: truong hop co H6a Ki. menh tao dE
+0.216	0.093	0.033	246
+0.487	0.100	0.301	TRLNG CHU Ti VI DAUSO-T（HOA PHAI

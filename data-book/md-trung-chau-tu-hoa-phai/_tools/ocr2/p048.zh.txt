@@ -1,0 +1,35 @@
+0.349	0.918	0.346	Co the xem vE phic khi, dao dir, tic phiim chat, dirc tinh.
+0.308	0.897	0.387	quan nifm, li tuing, so thich, thj hifu cis minh to: cing biftu trumg
+0.308	0.875	0.385	cho tinh trang huing phudc, thi tac, huing thu. y thuc tai loc. Neu
+0.305	0.854	0.387	Bh nir minh thi lien can dehn chuy fn sinh de. Cung phic dirc cing dall
+0.308	0.833	0.385	bieu nhan sinh quan, nhu iac quan hay bi quan, tich cuc hay tieu cyc.
+0.308	0.815	0.385	nen co the ding dE xem minh tao c6 l5i suy nghi be tlc khing, trong
+0.308	0.791	0.387	long c6 phitn nio hay khing, xem c6 difu gi khitih tim tur ning ne
+0.308	0.768	0.210	ma khong buong bo duoc hay khong.
+0.346	0.747	0.349	•Cung vi phu mau cia cung menh Iap thai cuc la cung phu
+0.308	0.729	0.033	mlu：
+0.346	0.707	0.349	Xem ldic nho menh tao duoc cha me chim lo thE nbo, cufe dot
+0.308	0.684	0.387	biing phing hay gip ghinh, tihi tri va tinh trang di tnayin the nbcr
+0.308	0.662	0.385	tinh hinh doi dai giia minh tao voi cha me. Cling co the xem vE chl
+0.308	0.640	0.385	tinh vh cach cuc cao thip cia cha me: cha me hay thuong chip voi
+0.308	0.620	0.387	menh tao co duyin phin hfu hay bec. Cung phu mdu con lh cung
+0.308	0.596	0.351	vin thu, co the xem vE cong danh, hoc luc, va IQ cua menh tgo.
+0.349	0.552	0.192	1.8.2. Cung huynh de lip thai cpc
+0.349	0.508	0.103	• Cung huynh de：
+0.349	0.488	0.185	Xem ch tinh, hanh vi cia anh em
+0.346	0.465	0.349	• Cung vi huynh de cia cung huynh de lhp thai cvc ih cung
+0.308	0.444	0.051	phu the：
+0.349	0.423	0.346	Cing c the xem tinh hinh thc ding Lin nhau tst hay xiu
+0.308	0.401	0.382	trong quan he anh em ban be va nhing mbi quan he ngang vai khic.
+0.346	0.379	0.349	•Cung vi phu the cia cung huynh de Lip thai cuc lh cung tir
+0.308	0.359	0.026	nir：
+0.349	0.335	0.346	Co thE xemn vE tinh trang hin nhin cia anh em, va xem nguot
+0.308	0.315	0.387	phoi nghu cia ho co cach cypc cao hay thifp, tinh cich the nao, thai do
+0.308	0.293	0.131	dai nhan xir thera sao.
+0.346	0.269	0.346	•Cung vi ti nir cia cung huynh de lip thai oyc la cung tai
+0.308	0.249	0.036	bach：
+0.349	0.227	0.346	Ding de xem duyin voi ngubi khbc giti va tinh hinh hop tfc
+0.308	0.207	0.177	d.iu tur cia anh chi em holc me.
+0.349	0.185	0.346	• Cung vi tai bach aia cung huynh de lip thai auc la cung f
+0.308	0.165	0.028	ach：
+0.497	0.123	0.192	TRINCCRAU T MBMnSO.TI HOAPHA

@@ -1,0 +1,36 @@
+0.212	0.920	0.580	dong co khoi niem, cing chinh ja tri thnic va cich suy nghi tir cung
+0.212	0.898	0.576	quian lGc truyen din dE tang chira. Vi tri cia cung tat ach trong tam
+0.208	0.877	0.580	hon sau hon cung phic dtirc, cho nen tir cung tat ach phi hoa den
+0.212	0.855	0.576	cung phic dic la tir khu vue biein sfu den khu vue bien can. O day
+0.212	0.832	0.576	ching toi lay truing hop cung tit ich phi hoa nhip cung phiic dic
+0.212	0.812	0.424	de thuyit minh, bao gom nhing y tuong nhur sau：
+0.271	0.767	0.439	（1） Cung st ach phi Hoa Locnhap cung phic dirc：
+0.271	0.743	0.520	Cung menh phi hoa nhap cung phu the ha mo thirc tir "ngi
+0.223	0.722	0.558	ung" phi hoa nhip "tha cung”"， con truing hop cung tit ach phi ho
+0.223	0.700	0.558	hap cung phic dirc la mo thirc tir "ngi cung" phi hoa nhsp "ng
+0.212	0.678	0.234	cung"，coy tugng nhur sau：
+0.271	0.657	0.520	• Co the Iam cho y thic noi tam phat huy diay di, y huing
+0.212	0.633	0.580	cua no la huong ding, nguyen vong ban dihu om iip dly nhiet tinh
+0.216	0.610	0.390	vi cim tinh, cang co thenoi la nhitu duc vong.
+0.275	0.590	0.513	- La ngubi co thE ly thai do lac guan dE thuyen thich thf gioi
+0.212	0.567	0.580	noi tam clia menh tgo. Nhu da thuat o tren, cung phic dirc chi vie
+0.216	0.543	0.580	htmg thd, thi hlfu, so thich, huong thu ve tinh thin: cho nen Nc
+0.216	0.523	0.572	cung tat dch phi H6o Loc nhap cung phic dic, thi ngubi niy co co
+0.216	0.502	0.572	hoi thuc hifn nguyfn vong: con co thE ding chi thm d kinh doanh
+0.219	0.478	0.565	aumg thd, thi lieu cia minh, the loal khd rong. cang thly co truing
+0.219	0.457	0.565	iop da dang hoa, cho nen se khiehn cho menh tao rht bit sbing thir
+0.216	0.433	0.275	chilh biet huong thu cubc sdng.
+0.271	0.410	0.520	• Lh nguoi se mang hig thi, thi hitu cia minh chuyein hGa
+0.212	0.390	0.580	thanh phuong tien kitm tien, cho nen thuing thiy he rit co sing
+0.212	0.365	0.576	kiei, nhieu s tuong moh, ma con co noi him phong phi, duy mi va
+0.212	0.345	0.149	co tinh chu toin.
+0.279	0.322	0.506	• Vi cung iat ich va cung phic dirc la thupc "ngai cung"， cing
+0.223	0.302	0.561	reu la cung co tinh sin, chi la tr sau din can ma thoi. cho nen tu hoe
+0.216	0.278	0.576	tire cung tat ach phi nhip cung phic dirc, thong thuimg khing lien
+0.212	0.257	0.580	can din dio hoa, va cing khong ioi kco quan he giao te. （Nhung natu
+0.216	0.237	0.558	cung thien di phi Hoa Lic nhap cung phic dirc thi phai luan khac）
+0.275	0.212	0.509	• NEu quan he ve chiong gip tric tro hosc lic duyen hor
+0.216	0.190	0.569	nhan gan ki ben bo vuc nguy hieim, menh tao se ding phuong thuss
+0.212	0.168	0.576	cim tinh dE hoa giai nguy co, cing se het long lam cho hon nhan
+0.216	0.147	0.219	durgc hoa hop hanh phiic.
+0.751	0.095	0.030	291

@@ -1,0 +1,68 @@
+0.216	0.938	0.109	-Chu giai：
+0.218	0.917	0.630	Van Xuong, Vin Khic nen gip sao l6c, neu khong chi la hurdank
+0.213	0.873	0.154	- Nguyen vin：
+0.222	0.852	0.316	昌曲破军临虎兔，熟羊冲破奔波。
+0.220	0.833	0.575	Xuomg Khic Pha Quain lim hi tha, sat Dwomg xung pha bon ba.
+0.216	0.807	0.136	- Dich nghia：
+0.218	0.786	0.632	Van Xuong, Van Khic, Pha Quan dh cung Dain hoic cung
+0.144	0.764	0.585	Mao. bi sat tinh va Kinh Durong xung pha, chi ve bon ba.
+0.216	0.741	0.113	-Chu giai：
+0.218	0.719	0.632	Pha Quan, Van Xuong, Vin Khic & hai cung Dain hoac cung
+0.144	0.696	0.320	Mao, ki bi tir sat tinh xung pha.
+0.213	0.653	0.157	- Nguyen van：
+0.220	0.632	0.251	文昌康杀羊陀，为人诈伪。
+0.218	0.612	0.462	Vin Xuomg Liem Sat Dueomg Da, zi nhan trangay.
+0.213	0.586	0.140	-Dich nghia：
+0.218	0.565	0.632	Van Xuong, Liem Trinh, That Sat, Kinh Duong, Da La, la
+0.142	0.543	0.400	ngudi gian tra, gia doi. （Xem hinh 240）
+0.216	0.520	0.113	-Chi glai：
+0.218	0.499	0.630	Day la nbi "Liem Trinh, That Sat' & hai cung Siru hoic Mui，
+0.142	0.476	0.556	co Kinh Duong, Da La dong oung, lai gap Vin Xuong.
+0.150	0.438	0.086	SV NGHIEP
+0.285	0.439	0.023	T
+0.329	0.440	0.078	GIAO HOU
+0.446	0.439	0.041	NGO
+0.505	0.440	0.076	THOENDI
+0.618	0.440	0.043	MUT
+0.680	0.440	0.076	TATACH
+0.784	0.440	0.049	THAN
+0.150	0.425	0.129	Va Khic binh （LOc）
+0.326	0.426	0.115	Thli Durongmidu
+0.505	0.429	0.107	Thltn Phdmifu
+0.680	0.427	0.097	Thin Cor bimh
+0.150	0.414	0.101	Phd Qulnnhon
+0.503	0.414	0.086	KJnh Duong
+0.682	0.417	0.088	TaalAm binh
+0.150	0.403	0.039	Di Ls
+0.505	0.405	0.066	Linh Tinh
+0.150	0.378	0.099	DIEN TRACH
+0.263	0.379	0.041	THIN
+0.326	0.376	0.339	Sinh git Dau, ngay 16. thang 9, nam Ki
+0.675	0.379	0.082	TAT BACH
+0.795	0.379	0.047	DAU
+0.150	0.365	0.109	Thiln Ddng blnh
+0.677	0.367	0.079	Te vi binh
+0.326	0.346	0.185	Chi ve la nguti git dbi
+0.678	0.353	0.162	Ther Long hinh （Quytr）
+0.148	0.318	0.087	PHUC DUC
+0.267	0.319	0.043	MAO
+0.345	0.318	0.014	•
+0.676	0.319	0.062	TUNO
+0.789	0.319	0.045	TUAT
+0.678	0.307	0.088	Cy Mh bdm
+0.148	0.253	0.076	PHV MAU
+0.269	0.254	0.041	DAN
+0.326	0.254	0.053	MENH
+0.446	0.254	0.041	SVT
+0.501	0.254	0.088	HUVNHBE
+0.675	0.254	0.078	PHU THE
+0.795	0.255	0.037	HOi
+0.326	0.241	0.119	Lta Trinb wromg
+0.503	0.241	0.119	Thika Leomg mitu
+0.678	0.242	0.117	Thiha Titreg bink
+0.326	0.229	0.093	ThfrSatmi6u
+0.324	0.217	0.078	Vin Xuong
+0.326	0.206	0.092	Van Khoe （Ki）
+0.456	0.184	0.074	H.240
+0.140	0.125	0.230	KHAM THIEN GLAM BI CAP
+0.795	0.119	0.041	aI

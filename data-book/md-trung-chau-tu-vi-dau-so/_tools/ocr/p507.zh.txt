@@ -1,0 +1,33 @@
+0.216	0.938	0.117	•Chu giai：
+0.218	0.915	0.634	Thien DBng, Thien Luomg toa menh. pap Thien Co. ThaiAm.
+0.211	0.872	0.160	•Nguyen van：
+0.216	0.850	0.285	天机加愚熊問富，約偷鼠窃，
+0.213	0.826	0.479	Thith Co gin dc sdt aomg cung. cfiu thau thic thiet
+0.209	0.805	0.148	•Dich nghia：
+0.211	0.782	0.659	Thien Co co them sao ac, sao sat ddng cung, la cho trom.
+0.131	0.762	0.117	chuot chp.
+0.209	0.737	0.118	•Chi gidi：
+0.209	0.714	0.593	Thien Co cd cac sao hinh, ki. sat, khong, hao d6ng cung.
+0.207	0.669	0.162	- Nguytn van：
+0.209	0.647	0.358	天机巴富卯百造，好饮离东针致重
+0.211	0.623	0.649	Thitn Co Ti cung Mao Dau phing. hieiu am li tong gian gido trong.
+0.207	0.601	0.146	• Dich nghia：
+0.209	0.578	0.659	Thien Co g4p ba cung Ti Mho Dau, ham uong rurgu, roil bo
+0.129	0.555	0.271	que huong rat gian giao.
+0.205	0.533	0.121	•Chi glai：
+0.209	0.510	0.624	Thien Co b ba cung T. Mho, Dau: g#p sao hung mdi ding.
+0.203	0.464	0.165	•Nguytn vAn：
+0.211	0.443	0.177	巨陷天机均破格.
+0.207	0.419	0.298	Cur hdm Thitn Co wi phd cach.
+0.203	0.396	0.148	•Dich nghia：
+0.207	0.373	0.497	Cu Mon d cung hhm vti Thien Ca la phh chch.
+0.203	0.350	0.122	•Chi gidi：
+0.203	0.328	0.667	Day la noi "Thien Co, Cu Men" an menh 6 hai cung Mio
+0.123	0.307	0.542	hote Dlu, nir menh rat ki; chi vE nam ta, nar dam.
+0.201	0.259	0.164	• Nguyen van：
+0.207	0.237	0.265	天机卵丽，必通祖而自头.
+0.205	0.213	0.442	Thitn Co Mio DAu, tal thodi t6' nhi tu humg.
+0.201	0.190	0.150	• Dich nghi：
+0.203	0.170	0.665	Thitn Ca hai cung Mho holc DAu, Ae oe Iun bai 86 nghiep
+0.123	0.144	0.172	ma ty lam nin.
+0.474	0.102	0.394	TRLING CLAU TO N BAU BO•TAN ICR FRAI

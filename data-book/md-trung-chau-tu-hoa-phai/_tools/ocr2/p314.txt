@@ -1,0 +1,36 @@
+0.349	0.918	0.344	- Như Thiên Cơ và Phá Quân luôn ở hai cung vị lục hợp trong
+0.308	0.899	0.372	tịnh bàn, cho nên Thiên Cơ và Phá Quân sẽ có ánh hưởng lẫn nhau.
+0.349	0.854	0.346	Trên là thảo luận phạm vi "các sao ảnh hưởng lẫn nhau", về
+0.308	0.833	0.385	các mỗi quan hệ ảnh hưởng lần nhau giữa các sao, thường được các
+0.305	0.811	0.241	nhà Đầu Số Từ Hóa phải quy nạp nhu sau:
+0.346	0.791	0.146	- Mỗi quan hệ đông cung.
+0.346	0.769	0.233	- Mỗi quan hệ giữa bản cung và đối cung.
+0.346	0.747	0.272	- Môi quan hệ giữa bản phương và tam phương.
+0.344	0.722	0.351	- Mỗi quan hệ giữa hai cung vị "T° xi đ6", như Thái Dưong ở
+0.305	0.704	0.231	cung mệnh, Liêm Trinh ắt ở cung tật ách.
+0.346	0.680	0.346	- Mỗi quan hệ cung vị lực hợp, như Thiên Cơ và Phá Quản ắt
+0.308	0.660	0.205	sẽ có mỗi quan hệ lục hợp ở tịnh bàn.
+0.346	0.638	0.346	- Mỗi quan hệ giáp cung, như Thiên Tướng có Thiên Lương
+0.308	0.616	0.123	và Cự Môn giáp cung
+0.349	0.572	0.318	(5) Phần biệt hàm nghĩa của các sao có tính chất tương tự:
+0.346	0.552	0.346	Đại loại như luận về quý nhân, luận về tài vận, luận về quan
+0.308	0.530	0.385	lộc, v.v... đêu có thể quy nạp các sao tưong quan, rõi căn thận phân
+0.305	0.507	0.387	biệt chỗ khác nhau giữa chúng. Như nói tới các sao chú về quan lộc.
+0.305	0.487	0.387	thì Tứ Vi, Thái Dương, Liêm Trinh đều chủ về quan lộc; những Tử Vì
+0.305	0.463	0.387	thiên về năng lực lành đạo: Thái Dương thiên về trạng thái động, mở
+0.308	0.443	0.385	rộng ra mọi người; Liêm Trính thiên về trạng thái tĩnh, chủ về trình
+0.305	0.421	0.174	tự hành chính trong sự nghiệp.
+0.346	0.399	0.344	Trong tinh diệu có "sao đời" giống như song thai, tức là có
+0.305	0.379	0.385	tính chất giống nhau mà cũng có tính chất khác nhau, cân phải phân
+0.305	0.357	0.118	biệt một cách tinh tế
+0.346	0.333	0.346	Như Tả Phụ và Hữu Bật đêu là sao quý nhân, nhưng Tả Phụ
+0.305	0.313	0.387	hành thiện lệnh, thuộc dương hiển (1ộ ra), còn Hữu Bật thì hành chế
+0.305	0.290	0.179	lệnh, thuộc âm tiêm (biếm tàng).
+0.346	0.271	0.344	Như Văn Xương và Văn Khúc đêu là sao chủ về khoa cử,
+0.305	0.247	0.387	công danh, văn học, nhưng Văn Xương thiên về điển chương học
+0.305	0.227	0.387	thuật (chính thống), còn Văn Khúc thì thiên về tải nghệ, nghệ thuật
+0.305	0.204	0.118	(không chính thống).
+0.346	0.182	0.346	Như Văn Xương và Văn Khúc cũng đều là sao chủ về tinh
+0.305	0.160	0.385	cảm, nhưng Văn Xương kèm Tân kim, kèm " sát khi", xử lí tinh cảm
+0.305	0.114	0.023	314
+0.492	0.120	0.197	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÔA PHẢI

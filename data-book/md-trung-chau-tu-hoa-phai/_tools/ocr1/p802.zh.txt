@@ -1,0 +1,36 @@
+0.208	0.918	0.576	xuat Loc theo tuong Tham Lang Hba Loc ［nim sinh］ o cung lit ach
+0.212	0.897	0.576	cla nguyen cuc, la y tuong: pha cach trong dai van nay la win di o
+0.208	0.877	0.580	co tha. Vin de d co the thiy tuong & Thien Bing tu Hoa Ki. Thien
+0.212	0.852	0.576	Ding chi ve tang than; vat turong & Thai Duong H6a Loc, ma Tha
+0.212	0.832	0.216	Duong chi ve phan dau.
+0.268	0.808	0.520	Dai van thir 3, cung tat ach cia dai vin tring diep voi cung no
+0.212	0.790	0.580	bie ctia nguyin cuc, can cauing li At, phi H6a Loc nhap Thien Co d
+0.219	0.763	0.561	ung phic dirc cua nguyen cuc （tire cung quan Joc cia dai vin） gif
+0.223	0.745	0.554	hien Co Hoa Ki Inam sinh］， Loc hau thien xung phs Ki tien thien ！
+0.212	0.720	0.580	"Song Ki"， la y tuong: trong han nay phiic khi co the co vin the khong
+0.212	0.700	0.580	duoe tSt: phi Hoa Ki nhap Thai Am o cung thien di cia nguyen auc
+0.212	0.677	0.580	（tic cung tai bach cia dai vin）， va xung cung minh （tic cung phic
+0.212	0.655	0.580	dic cia dai vin）， Thai Am thuoc Sm thiy, la g tuong: hao tn. Thong
+0.212	0.633	0.580	thuing, la g tuong: tang than hosc chi vi he thin kinh, mht co the
+0.212	0.612	0.576	thiy la benh bitin do tang than dln din. Thai Am Hon Ki nhip cung.
+0.212	0.588	0.580	can Binh chuyein phi Hoa Ki nhap Liem Trinh cung tat ach cia
+0.212	0.565	0.580	nguyin cuc, caing Ih cung huynh de xung cung no boc cia lunu nguyit
+0.212	0.543	0.561	thing 2 am lich （nam 200）， cho nen benh biein xdy ra vio thing nily.
+0.268	0.523	0.524	Ngoll ra, cung no bec cia nguyen cuc lh can At, khith H6a
+0.216	0.498	0.569	Khoa nhap Tir Vi o cung din trach cia nguyin cyc, Ih nhap cungv/
+0.216	0.477	0.572	st sinh cta menh tao. Ti Vi cang Ia sao teu tal giai nguy, vi vay nen
+0.212	0.455	0.580	som di ve hubng tay bdc cta nha o tim nam bde si dE choa tri. Benh
+0.216	0.432	0.572	cda menh tao ngoal trir vifc phil tufn theo chi dan cia bhe si, han
+0.212	0.410	0.576	niy it nhat cing phii qua khoi luru nien cung Thin （tike sau 25 tuoi）
+0.212	0.388	0.201	moi co chuytin bitn tot.
+0.264	0.365	0.528	Trin Ia thust mot cich lufn dodn cdia Khim Thien mon de ban
+0.212	0.343	0.580	doc tham khho. Con vin de da cia menh tao de bi di ing, thuing nai
+0.212	0.322	0.509	min do, ban doc dimg ngai, xin hay thir tu phan tich xem sao.
+0.208	0.278	0.361	11.10. NO MENH SINH NAM TANHOI
+0.208	0.257	0.316	Xem tinh duyin hon nhan the nio？
+0.264	0.210	0.524	Nir menh, sinh gio Ti, ngay 7, thang 5 nhuan, nam Tan Hoi
+0.212	0.188	0.186	（1971） （Xem hinh 69）
+0.268	0.167	0.524	Nir menh tao tot nghitp thac si, xinh dep thong minh gia the
+0.212	0.145	0.416	cing khong t,nhung din nay van con don chiec.
+0.212	0.100	0.156	KHAM THIEN BINGH！
+0.747	0.092	0.037	803

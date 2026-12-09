@@ -1,0 +1,36 @@
+0.308	0.919	0.385	mot s6 sur tinh: vi co tim li ke ci, vi vin de si difn hay tr cao tu dail
+0.308	0.899	0.387	nen ho thuing c6 thai di ra lenh ngubi khic. Gld thiet co Hba QuyEn
+0.308	0.877	0.385	trong cung, se xust hifn khi tha bic ngubi, kitu ngao, dsc y duong
+0.308	0.857	0.385	duong. NEu lh 55 hop "Ti Vi Hoa Tinh'， co the phat tiet tim trang
+0.308	0.813	0.387	menh co cung phu the La Tir Vi Hba Quyin hay "Tir Vi, That Sar，
+0.308	0.791	0.385	neu vo khong phdi lh “cgp chi' thi cing lh mang kifu di rurbe "bal
+0.308	0.769	0.387	hoing' vio nhh...i nftu co them Di La, thi lly :vo" la de co difu kitn
+0.308	0.747	0.254	tu duing, toi Juyen tiim tinh thinh B5 Tht..D）
+0.349	0.705	0.164	Tinh he Thien Co thi menk
+0.351	0.680	0.338	bat iuan ia nguoi Thuen Co doe toa, hay to hop "Thien Co
+0.308	0.660	0.090	Thien Luong".
+0.400	0.662	0.290	“Thien Co, Thii Am”， Thitn Co, Cu Mon" thi
+0.308	0.638	0.387	menh, tri nbo dfu thufc loal co ding cip. ngubi khac khd md tuong
+0.308	0.618	0.385	tuong ndi nhing difu trong dfu cin ho. Nhat Ih ngwbi "Thitn Co.
+0.308	0.598	0.385	Cu Mon" thi menh, thubng se vi ef nhi thli qua, hay vi c6 loi noi ske
+0.308	0.576	0.382	ben khitin ngwoi khac df hifu Im. Nguoi "Thitn Co, Thien Luong
+0.308	0.554	0.387	thi menh thi d& tao ra bi kich "thong minh quk thinh bi thong minh
+0.308	0.532	0.385	hai”... Nhimg 15 hop Thitn Co niy. neu khing co the ding cia t
+0.308	0.510	0.387	hoa thi anh tai cia ho rit co thf bi mai mee NEu Thitn Co dong cung
+0.308	0.488	0.385	voi Dia Khong, Dia Kitp, ho se rat gihu tri tuing tuong, gidc quan
+0.308	0.468	0.385	thir 6 cuc ki nhay Ben. Thiin Co Hoa Ki thing minh hom Thitn Col
+0.308	0.444	0.385	H6a QuyEn, H6a Khoa, hay H6a LAc hb con thude mdu nguof than
+0.305	0.426	0.387	kinh chit va rat wE nhi. Nguot Thitn Co thi menh thinh thoing tu
+0.308	0.401	0.385	khep kin, nhung c6 khiu til va gioi bifn lujin: ho co cam gidc bin
+0.308	0.380	0.385	thin rat uu viet （vi cuing）， tu cho minh lh ding' （Neu cung phu the
+0.308	0.359	0.385	Ia Thien Co hay 15 hop Thien Co, Ini c6 thimn Van Khic, thi doi song
+0.305	0.337	0.387	hon nhin c6 the se hoi "thin kinh chsi, nhat la Thitn Co H6a Ki
+0.308	0.316	0.244	hojc Vin Khdic Hoa Ki, thi se rit kh6 n6l.）
+0.349	0.273	0.162	Tinh he Va Khic thi menh：
+0.349	0.249	0.344	Nguii co Vi Khic thi merh, ca tinh co chaip, nihung tim dja
+0.308	0.227	0.385	thing than, khong dic; thuing thiuong vi khing biet hoic thieu uyen
+0.308	0.205	0.385	chuyin, air uong buing va chym thing voh ngubi khsc. Bat lujn la
+0.308	0.184	0.385	“Vi Khic, That Sar， "Vi Khic, Phi QuSn'， "Vi Khic, Thien Phi"，
+0.308	0.163	0.385	“Vi Khic, Tham Lang'， dgi da s5 deu la mifng cing ma long mem，
+0.308	0.116	0.021	118
+0.492	0.120	0.200	TRLING CHAE TU M DAU SO -TO HOA PHAI

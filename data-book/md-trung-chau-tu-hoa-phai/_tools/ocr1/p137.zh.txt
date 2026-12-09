@@ -1,0 +1,37 @@
+0.216	0.918	0.569	coi mo, khong tinih toan so do; trong vo hinh se mo ra rat nhieu "tail
+0.219	0.897	0.569	16" cho manh tao: menh tao la nguoi rat biet y vicua cufc song, se no
+0.216	0.877	0.572	Iuxc de ban than huring thu ve vat chat lan tinh thin: menh tao c6 tinh
+0.216	0.853	0.569	iot mhung hoi thieu tch cuc lam viec; sau xhu kes non, au co xay ral
+0.216	0.833	0.572	tranh chi, nhung nguoi phoi ngau vin gitr tinh cim siu dim voi
+0.216	0.812	0.086	minh tao.
+0.275	0.787	0.513	Duoi day xin tom tat cac y tuong co ban cua truong hop Hoa
+0.216	0.767	0.346	Loc Inim sinh］ o cung phic dic nhu sau：
+0.275	0.745	0.517	（1） Hoa Loc c6 the xem la "tinh”， la "cam tinh"； H6a Loc o
+0.216	0.723	0.572	cung phtic dire la ngubil lac quan, cich suy nghi diay cam tinh
+0.216	0.700	0.572	Nhung do Hoa Loc khong o cung tam hop cia cung mfnh, vi vay
+0.216	0.678	0.572	loai chm tinh nay khong vi ban thin minh, ma la vi chin tinh, hon
+0.216	0.655	0.465	nta, phin nhitu menh tgo la ngudi co bung da rong rit.
+0.271	0.633	0.517	（2） Lic Hoa LAc phat huy thc dung. mfnh tao thuing khong
+0.216	0.612	0.572	quh lunu tam dbi voi nhimg sur tinh trdi voil g cia minh, phin nhieu
+0.219	0.590	0.569	diu c6 thi cho qgua, nen lic ghp kho khin vin c csi nhin thoang, di
+0.216	0.568	0.572	gian kh6, bi that bal, trdc trd, vin gitr duoc tam trang lac quan dE doi
+0.216	0.545	0.041	mat.
+0.275	0.522	0.513	（3） Nhug neu Hon LAc va Hon Ki mat quan binh, lic dei vin
+0.219	0.502	0.565	khidin Hoa LAc chuyfin sang Hoa Ki hose dai van khithn Ki pha LAc，
+0.216	0.478	0.572	IGc niy tam trang de thay doi 180 do, t Jac quan bitin thinh bi quan，
+0.216	0.457	0.572	clng df mhe chinng uu uft nghitm trong, tham chi se vi vay ma anh
+0.216	0.435	0.268	hrong dihn cuoe song hon nhan.
+0.275	0.412	0.509	（4） Cung phiic dic Ia cung vi chi ve y thirc hanh sir theo EQ
+0.216	0.392	0.572	do d co tht xem no la sur tu duong ban thin hay thi hitfu so thich，
+0.216	0.370	0.569	trang thai tfm Ii Nic xi the （00 phan mi ban thin nhan biet duroc），
+0.216	0.347	0.572	Truring hop Hoa Loc d cung phic dirc, cong phu tu duong khd tot.
+0.216	0.325	0.532	thi hieu s thich caing co khuynh huGng nhin nhi, thich chi dep.
+0.271	0.305	0.517	（5） Vi cung phic dic Ha cuing vihubng thu. c6 Hoa Loe lh chaa
+0.216	0.282	0.569	ve ura huing thu, thich siing nhimg ngay thang ung dung nhin nhi，
+0.216	0.260	0.387	vi rat de sinh lubi bitng, lam vife hay tri hoin.
+0.271	0.237	0.517	（6） Cung phic dirc la doi cung cia cung tai bach, truong hop
+0.216	0.213	0.572	co Hoa Loc se co hai ham nghia. Mot la, cung phic dic la trang thai
+0.216	0.193	0.572	tam li lic tae nghiep: Hba Loe i cung phic dlrc la chi ve trang thai
+0.216	0.172	0.572	tam hi di dieu kifn te kitim duoc tien; cung phiic dirc con la cung vi
+0.216	0.150	0.572	thien di cia cung tii bark. co Hba Loc, nen co hbi kitm tfen tang
+0.216	0.102	0.030	138

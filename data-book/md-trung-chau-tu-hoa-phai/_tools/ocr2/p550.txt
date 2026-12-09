@@ -1,0 +1,38 @@
+0.351	0.919	0.341	Thất Sát nhập cung mệnh, bề ngoài thì cương cường nhưng
+0.310	0.899	0.382	nội tâm thì yếu đuỗi, là một sao vừa động vừa tỉnh, cũng là sao dịch|
+0.308	0.877	0.023	mã.
+0.349	0.855	0.344	Thất Sát thủ cung mệnh ở Dần, Thân, Tì, hoặc Hợi, trong cuộc
+0.310	0.833	0.382	đời sẽ có động thái dịch mã rất mạnh, hoặc rời khỏi quê hương, xuất
+0.308	0.811	0.095	ngoại mưu sinh.
+0.351	0.790	0.336	Thất Sát gặp Hóa Lộc, là ý tượng: hoạnh phát. Thất Sát Hỏ.
+0.313	0.771	0.374	Lộc nhập cung điên trạch hoặc cung mệnh, ất sẽ bạo phát thành phụ
+0.308	0.747	0.028	ông.
+0.349	0.726	0.344	Thất Sát gặp Hóa Quyên, là ý tượng; tăng thêm uy quyên,
+0.308	0.704	0.387	chủ về sáng lập cơ nghiệp; nhập cung mệnh, cung thiên di, cung
+0.308	0.682	0.385	quan lộc hoặc cung tài bạch, là ý tượng; có tinh thân làm việc, có
+0.308	0.662	0.062	thành tựu.
+0.349	0.638	0.344	Thất Sát Hóa Quyên nhập cung phúc đức, cung tật ách, là ý
+0.308	0.618	0.277	tượng; không có đãt dụng võ, nhiều tai nhiều nạn.
+0.346	0.596	0.346	Thất Sát Hóa Quyền nhập cung phụ mẫu xung cung tật ách là
+0.308	0.574	0.385	cung nhân, là ý tượng: không có nghề nghiệp chính đáng du thủ du
+0.308	0.552	0.113	thực, thích ở không.
+0.356	0.529	0.328	hất Sắt Hóa Quyền nhập cung điển trạch, là ý tượng: phác
+0.315	0.512	0.369	S, thích ra oai, chiếm quyền trong nhà; cũng chủ về không có -khi
+0.308	0.487	0.082	tiến" (tài khô).
+0.346	0.465	0.344	Thất Sát Hóa Quyến còn chủ về dịch mã, cuộc đời nhiều biến
+0.308	0.441	0.038	động
+0.344	0.418	0.349	Thất Sát gặp Hóa Khoa, nhập cung tài bạch, cung quan lộc.
+0.308	0.401	0.156	nên theo sự nghiệp văn hóa.
+0.362	0.379	0.244	ất Sát gặp Hóa Kị nhập cùng phụ mẫu, xur
+0.323	0.367	0.354	tượng: không có nghề nghiệp chính hing và dinhđng và hườ
+0.308	0.335	0.026	thu.
+0.346	0.313	0.346	Thất Sát Hóa Kị nhập cung phúc đức, cung tật ách, là ý
+0.308	0.290	0.151	tượng: co thể dễ bị thương.
+0.359	0.268	0.321	hất Sát Hóa Kị nhập cung lục thân, là ý tượng: bất lợi l
+0.321	0.249	0.359	ân. Nhập cung phụ mẫu, còn chủ về cha mẹ vô phương giáo di
+0.308	0.226	0.059	mệnh tạo.
+0.346	0.205	0.208	Tượng ở người: quân nhân, cảnh sát.
+0.349	0.182	0.328	Tượng ở sự việc: đánh nhau, ngoại thương. "huyết quang"-
+0.349	0.162	0.246	Tượng ở đất: công xưởng công nghiệp nặng.
+0.308	0.114	0.021	550
+0.495	0.120	0.197	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHÁI

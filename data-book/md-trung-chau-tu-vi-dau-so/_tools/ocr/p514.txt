@@ -1,0 +1,34 @@
+0.209	0.937	0.154	- Nguyên văn:
+0.216	0.916	0.275	******,****.
+0.211	0.894	0.444	Nhật thủ phu thê chư cát tụ, nhân thê đắc quý.
+0.209	0.871	0.140	- Dịch nghĩa:
+0.211	0.851	0.641	Thái Dương thú cung phu thê có các sao cát tụ tập, chủ về
+0.136	0.828	0.226	nhờ vọ mà được quý.
+0.209	0.805	0.115	- Chú giải:
+0.214	0.784	0.593	Cần gặp Văn Xương, Văn Khúc, và còn phải miếu vượng.
+0.209	0.739	0.156	- Nguyên văn:
+0.218	0.718	0.279	E #**xe, tro 2k15*
+0.214	0.696	0.462	Nhật thủ phu thê cư hãm địa, gia sát thương thê.
+0.209	0.673	0.144	- Dịch nghĩa:
+0.214	0.652	0.639	Thái Dương thủ cung phu thê ở hãm địa, thêm sát tinh thì tổn
+0.138	0.629	0.119	thương vợ.
+0.211	0.607	0.113	- Chú giải:
+0.216	0.584	0.320	Không cần có Hóa Kị đã đúng.
+0.209	0.540	0.158	- Nguyên văn:
+0.216	0.518	0.347	*FR RE 28 E12,$**1*H
+0.214	0.496	0.626	Thái Dương vượng cung tài trạch vị, nhược vô không sát chủ tích tài.
+0.209	0.472	0.142	- Dịch nghĩa:
+0.214	0.451	0.639	Thái Dương miếu vượng ở cung tài bạch hay điển trạch, nếu
+0.138	0.428	0.645	không có sao không và sao sát là chủ về tích lũy được tiền của.
+0.209	0.406	0.119	- Chú giải:
+0.214	0.385	0.641	Tối kị Địa Không, Địa Kiếp; kế đó là kị Hòa Tinh, Linh Tinh.
+0.138	0.362	0.715	Cung điền trạch mà gặp Thái Dương miếu vượng, chủ về được phúc
+0.136	0.339	0.246	ấm của bậc tôn trường.
+0.209	0.294	0.158	- Nguyên văn:
+0.216	0.272	0.302	tpa/it#,*8iLM฿
+0.211	0.251	0.522	Thái Dương cư thiên di, nan chiêu tổ nghiệp chủ li gia.
+0.207	0.228	0.144	- Dịch nghĩa:
+0.211	0.207	0.639	Thái Dương ở cung thiên di, khó được đất đai nhà cửa của
+0.133	0.185	0.439	ông bà cha mẹ, chủ về chia li với gia đình.
+0.133	0.118	0.236	KHẨM THIÊN GIÁM BÍ CÁP
+0.799	0.114	0.047	S17

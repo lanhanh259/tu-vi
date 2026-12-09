@@ -1,0 +1,38 @@
+0.214	0.938	0.179	唯有寅中同一位，
+0.209	0.916	0.175	其余壬卯互安星，
+0.207	0.892	0.322	Cuc dinh sinh nhat nghich bo Ti.
+0.209	0.870	0.324	Ti doi Thien Phu thuan tuu hamh.
+0.211	0.846	0.321	Duy hiru Dan Than dong nhat zi.
+0.207	0.826	0.251	Ki dur Siru Mao hi an sno.
+0.207	0.800	0.124	Dich nghia：
+0.207	0.778	0.400	Cuc dinh ngay sinh Tir Vi bay nghich；
+0.207	0.757	0.343	Dai cho Thien Phi thi di thuan；
+0.207	0.733	0.347	Chi co Dan Than cing mot cung：
+0.205	0.711	0.316	Con lai Sir Mao an doi nhau.
+0.454	0.673	0.043	NGO|
+0.815	0.674	0.051	THAN］
+0.680	0.646	0.072	Thien Phi
+0.269	0.621	0.039	THIN
+0.825	0.622	0.041	DAU
+0.267	0.572	0.041	MAO
+0.817	0.572	0.047	TUAT
+0.269	0.519	0.037	DAN
+0.454	0.520	0.041	SUU
+0.832	0.520	0.035	HOl
+0.125	0.506	0.043	Tu Mi
+0.123	0.493	0.072	Thien Pha
+0.456	0.461	0.064	H.21
+0.201	0.421	0.664	Vi tri cia hai sao Tir Vi va Thien Phi la bat dau tir cung Dan，
+0.123	0.395	0.741	chia ra hai huong doi nhau,den cung Than thi ty tap trong mot
+0.123	0.373	0.743	cung. Vi du nhu Tir Vi d cung Ti, thi Thien Phi d cung Thin. Ti Vid
+0.125	0.350	0.538	cung Thin, thi Thien Phi d cung Ti. （Xem hinh 21）
+0.201	0.305	0.343	1.8.10.An 12 chinh dieu con lai
+0.201	0.282	0.392	Khau quyet an 12 chinh difu con lai：
+0.201	0.259	0.144	Nguyen van：
+0.203	0.238	0.179	紫做逆去宿天机.
+0.203	0.214	0.179	隔一太阳武曲移.
+0.203	0.191	0.177	天同隔二廉贞位，
+0.205	0.169	0.175	空三复见紫微池。
+0.203	0.145	0.179	天府顺行有太阴，
+0.123	0.090	0.033	∞
+0.468	0.094	0.398	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

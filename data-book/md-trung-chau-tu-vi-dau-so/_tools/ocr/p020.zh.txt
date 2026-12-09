@@ -1,0 +1,38 @@
+0.187	0.963	0.715	ah doi Mih.phai Trung, Chau say ra mot bien c6 lim. Yen
+0.103	0.937	0.801	Yaung: Lo a pluxng ip din ti ti su cua phai Trung Chiu de nhi
+0.103	0.913	0.801	tinh Fiu Si. doan w lam vua. Ve su hlenh Thai To truyen ngoi cho
+0.105	0.889	0.797	Kin Van Pe Yin Yuong la chu cua kun Van, vi ghin Thai To Iruyen
+0.103	0.863	0.801	ngin che chau ma khong truyen ngoucho con. bven xuat binh tiin cong
+0.103	0.837	0.801	Nam Kinh, rot cuec haic Aicn Van De phai bo chay. Yen Vuog Le
+0.101	0.810	0.207	len ngoi hoangd
+0.187	0.787	0.717	YEn Vumg Le ien ngoi rol.nho loi doan cua to sur Phai Trung
+0.101	0.762	0.803	Chau,nghi din viee to su di tung thiet ke phong thiy cho vuong
+0.101	0.737	0.803	phu, ben phai nguoi moi to sur den Nam Kinh, ban cho bong lGc thir
+0.101	0.712	0.801	hau, nhung cim io su khong duor doan menh va xem phong thay
+0.098	0.687	0.805	cho nguoi shac nua. Quy luat mot thay truyen cho mot tro dai khai
+0.096	0.663	0.809	cing bit diu tr thoi gian nay. Cho nen glang ho don dai rang phai
+0.096	0.636	0.551	Trung Chau co bi quyet Diu So va phong thuy.
+0.181	0.612	0.723	Cing theo Joi ke cua Vuromg Dinh Chi. thay cia ong la truyEn
+0.094	0.587	0.809	nhin cia phai Trung Chiu, va cing Ian hau nhin cia Du Chinh Tiep
+0.099	0.563	0.805	命正覺%，mol nha Han hoc doi Thanh. Ho Du nhieu doi hec thien
+0.094	0.536	0.807	van, lam chirc quan nho o Kham Thien Giam nha Thanh.Cing theo
+0.094	0.511	0.807	leri ke cua Vurong Dinh Chi. so hoc Tu Vi Dau So cua Luc Bin Trieu
+0.094	0.487	0.809	cing co nguon goc tu day. Bo sach Tie Vi Diiu So gidng nghin la bien
+0.094	0.461	0.807	tap tur nhimg bai giang cua Luc tien sinh, chinh la noi dung cua
+0.094	0.437	0.809	truyEn bin Kham Thien Gidm bi ctjp. Trong bo sich Nghien cine Tinh
+0.097	0.371	0.809	Cinh Loan la Negs Phap Vuong 类法旺， la qubie sr kham du thot Nam duimg spu dai，
+0.097	0.346	0.807	cha cia Npe Canh Loan ld Ngo Khde Thanh表克城， cam thay so hpc cia minh chus
+0.097	0.323	0.807	tinh. ben lan Bai len hoa som bai Tran Hi Di lam thiy, va duor trugtn tho tuytt nghe. Ve
+0.097	0.298	0.807	sau Nge Canh Loan hoc durc bi quydt ti nhamg di thu cia cha, dbng than dog cang bai
+0.097	0.276	0.805	nhieu wi danh su khar, oong won tu chat va no Lus cia ban than, ong d& tro thanh mdt bac
+0.097	0.254	0.177	tng su phong thiy
+0.099	0.234	0.807	" Du Chinh Thep 會正奖 （1775.184）， her goa ndi teng don Thanh, ten tue Li Sor 理t.
+0.099	0.208	0.803	nguon huytn Y B, thanh ph6 Hoang Son 黃山， tinh An Huy 安f.Sinh vao thon Cas
+0.099	0.183	0.807	Tong. nitn hitu Can Long thu 40, mat vho thon Tuyto Tong nitn bitu Dao Quan tha 20，
+0.098	0.161	0.803	tho 66 tudi Ong nha ngheo, Linh bieu hos, thay sach la dexc hEn, sach da dos quamo ln
+0.099	0.138	0.803	thi khong quen, binh sinh ngoal tru wlec nghien cinu kuch dn Nho pla, cac lanh ryot khac
+0.099	0.116	0.803	shu si hes, bach gia chu ti. thien vhn, kham du, y thuat, tinh turtmg. cho dfn cic thuytt
+0.097	0.094	0.805	cia Phat gido va Deo guan, khong co gi mh ong khdog aghen cinu Dac boel ve thien van
+0.097	0.070	0.503	Iich phap. ong con aghien cuu ca lch phdp phung Thy.
+0.097	0.033	0.031	24
+0.474	0.037	0.427	TRUNG CHLAL TU VI DAU SO.TAM HOR PHAI

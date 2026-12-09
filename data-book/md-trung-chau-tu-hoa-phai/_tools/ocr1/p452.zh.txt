@@ -1,0 +1,26 @@
+0.279	0.920	0.260	（4） Cung phy mau phi H6a Kj：
+0.279	0.898	0.379	Cung phu mau phi H6a Kinhap cung minh：
+0.275	0.873	0.442	Minh tao vGi cha me de co su ngin cach gilka hai doi.
+0.275	0.852	0.283	Menh tao kh6 co con, hojc it con.
+0.275	0.828	0.513	Merih tao phin iing khong dugc nhanh nhay. la ngubi luong
+0.216	0.808	0.312	thien, thiet tha, de bi nguoi ta lira gat.
+0.271	0.785	0.517	Ban be muon tien kho dbi, co tra cing se day dura, chia rai lam
+0.216	0.763	0.093	nhieu dot.
+0.275	0.628	0.416	Cung phu miu phi Hoa Ki nhip cung huynh de：
+0.271	0.607	0.517	Cong vifc hay sur nghifp cia cha me khong thu.gm Iol. kbo
+0.212	0.518	0.383	chm voi cha me khong t0t, thuimg ohn trich.
+0.268	0.497	0.520	Cha me di xly ro chuyen phitn phirc, rdc rsi vt tften boc voi
+0.216	0.473	0.126	ban be cia ho.
+0.268	0.452	0.253	Ban be bi ap luc vt thi chinh.
+0.283	0.405	0.387	Cung phu miu phi H6a Ki ahip cung phu.the：
+0.279	0.385	0.502	Cha me ddi voi anh em menh tao kha nghiem khac, quar
+0.216	0.362	0.572	Ii nhan vien cang khdc khe. Cong viec cin cha me khong thujn
+0.219	0.337	0.561	（ot. khong :ro Iuc cho cong viec hay su nghiep cta menh tgo
+0.219	0.317	0.513	Quan he gitra cha me vfi ngudi phoi nghu khong dugc t6t.
+0.271	0.295	0.450	Cong vifc hay su nghifp cia menh tgo c6 thu nhAp it.
+0.275	0.250	0.390	Cung phu mlu phi H6a Ki nhap cung tt nir
+0.271	0.228	0.517	Con cai phin nhieu co tinh bho thi, tham vong khong 16m，
+0.219	0.205	0.297	khong co holi bao, it gtp quy nhan.
+0.279	0.185	0.413	Cha me thuring bon ba o ben ngoai, dE gap tai ach.
+0.275	0.162	0.320	Cha me khong & chung voi menh tao.
+0.216	0.118	0.149	KHAM THICN RI NGML

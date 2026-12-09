@@ -1,0 +1,38 @@
+0.268	0.918	0.513	• Cung tir nir ngoai viec dai bitu cho nhimng hifn tuong lien
+0.212	0.895	0.572	quan din con chi, con co the dei bieu cho nhting hien tuong ma
+0.212	0.872	0.569	menh tao ting trai trong cubc sding, qua do co the hieu ro hon ve con
+0.212	0.850	0.569	ngubi nay. Vi dy truong hop Hba Loc ［nam sinh） o cung tir nu，
+0.212	0.828	0.572	thong thuong co y tuong la:it trong mong con cai duoc t6t dep, cing
+0.212	0.805	0.572	chi ve co nhieu con; con y turgng cia tu Hda LAc thi khong chu ve
+0.208	0.783	0.572	nhieu hay it con cai, ma la chi xu hudng "sinh hoat tinh duc" cia
+0.208	0.762	0.572	menh too. Lay su kifn dao hoa de noi, Hoa Loc fnim sinhj lachi
+0.208	0.738	0.506	dong "truy chu"， con tu Hoa Lfc Jai la hanh vi "hudng img".
+0.264	0.718	0.517	DuGi day la cac y tuong co bin cia truing hop cung tir nir tu
+0.208	0.695	0.071	Hoa Ki：
+0.264	0.672	0.517	（1） Truong hop cung tir ni co Hda Ki ［nam sinb］ la de xay ra
+0.208	0.650	0.572	hien tuong Iuru sin tur nhien ma khong gitr duoe thai nhi; con ty Hoa
+0.208	0.627	0.572	Ki la luru sin do ding phuong phap trdnh thai khong ddng cach hay/
+0.208	0.605	0.572	khong mu6n mang thal, hosc do diing thu6e khong ding cach khitn
+0.208	0.583	0.572	thai nhi khong khce manh, cang co the vi chim ade khong ding
+0.208	0.562	0.316	chch, din dtin benh tst hay yflu mang.
+0.268	0.538	0.513	（2） Cung tir nir Ki ［nam sinh］ la chi vt co it con, khong phai
+0.208	0.517	0.572	vi han che sinh de; con tur Hoa Ki la it con do han chE sinh de, tham
+0.208	0.493	0.383	chi con co khuynh huGng khong mu6n c6 con.
+0.268	0.470	0.513	（3） Cung tir nG Hoa Ki ［nam sinh］ la bat lgi ve hop tac, neu
+0.208	0.448	0.572	hop tie thuong thuromng si lam cho ngubi nhi luon bft an, clng co the
+0.208	0.423	0.572	Biy tSin that cho gia nghiep; con cung tir ni tu Hoo Ki la tu dong
+0.208	0.403	0.572	khong chiu hin vGn hop fhc lam in, tde cling c6 the tham dur tam thor
+0.208	0.382	0.572	nhurng sau do rit lui, ma din den phh cuc, di di rit lui vin co the giy
+0.208	0.355	0.572	ton that cho gia nghiep. Hoa Ki Inam sinh］ o cung tir nir （tha cung） se
+0.208	0.335	0.572	xung kich cung dien trach, con cung tir nG tur H6a Ki thi xung chieu
+0.208	0.315	0.572	cung dien trach, tuy hai truong hop co su khdc biet, nhung doi voil gia
+0.208	0.292	0.572	dinh hay gia nghitp diu se tao ra anh hubng khong t0t, nhumg H6a Ki
+0.208	0.270	0.572	［nim sinh］ thi c6 tinh lau dai, con tur H6a Ki thi co tinh ngin han （hic
+0.208	0.247	0.364	sao hia trong cung bi khoi dong mGi xiy ra）.
+0.268	0.223	0.513	（4） Trong tinh trang cung tir nir co Hoa Ki ［nam sinhl, lay
+0.208	0.202	0.572	tuong: vi qua thuong con, gisn con hu hong, khong nen ngubi ma
+0.208	0.180	0.572	thank xa cich, hogc c6 the vi nhan t6 khic khien khong the song
+0.204	0.158	0.576	chung vi con cai, hay it gan con cai: tuy be ngoii co ve xa cach，
+0.208	0.135	0.572	nhumng thuc ra trong long rat quan tam cho nhau, kh6 ma bo phe.
+0.208	0.092	0.156	KHLAM THIEN BE NGHI
+0.743	0.085	0.033	$13

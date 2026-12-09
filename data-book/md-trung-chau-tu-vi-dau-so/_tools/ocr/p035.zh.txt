@@ -1,0 +1,37 @@
+0.090	0.961	0.817	theo mGt thur tu nhat dinh se co uu diem la vua an sao vira guan sat
+0.090	0.934	0.818	theo thur nu. Irinh bay tinh ban vira xong la da co mot an turgng dai
+0.092	0.911	0.816	khai. Vi du nhur sau khi an t4 chinh difutrong"He sao Ti Vi"va
+0.090	0.885	0.817	"He sao Thien Phu". lap hirc an 6 sao "Ta Phu Hiru Bat, Van Xurong
+0.092	0.858	0.293	Van Khic Khing Kiep".
+0.370	0.861	0.540	*，sou do lap hirc an "hur hoadieu"， khung ciu
+0.090	0.835	0.820	tao ca tinh ban da thinh hinh. An sao mot loat sau do chi la bieu thi
+0.090	0.809	0.819	su manh them hoac yeu di cia tinh chat co bin. Nhu sau khi an
+0.090	0.785	0.819	Thien Khoi, Thien Viet, litn an Loc Ton va tu sat （hirc Hoa Tinh, Linh
+0.090	0.759	0.819	Tinh, Kinh Duong va Da La）. sau do an Thien Quan, Thien Phdc, la
+0.090	0.734	0.822	co the co an tuong dai khai vE"guan" va "loe" cua nguoi dd.Cho
+0.090	0.707	0.819	nin, thuoc long thur tu an sao cua phai Trung Chau Vuong Dinh Chi
+0.090	0.682	0.618	se to giup kha nhiEu trong viec nhan thuc tinh ban.
+0.092	0.617	0.536	1.6. DINH NGAY GIO SINH CHINH XAC
+0.179	0.570	0.733	Mu6n lusn doan Ti Vi Dau S6, truoc tien phai biet chinh xac
+0.090	0.544	0.819	nam sinh, thang sinh, ngiy sinh, gio sinh; sau do moi co the trinh
+0.090	0.519	0.819	bay ding menh ban. Theo Vuong Dinh Chi, do nguyen nhan lich sir，
+0.090	0.493	0.819	Ti Vi Dau S6 lay thoi gian cia khu vuc Trung Chau Lac Duong c6
+0.090	0.467	0.815	dai lam chuan, Thoi gian Lac Duong chinh xac la noi theo mdi gio
+0.090	0.443	0.817	kinh tuyeh, kh6ng phai cic nuoc tw dinh ra tieu chuan thoi gian, do
+0.090	0.418	0.815	do thoi gian Lac Duong va thoi gian Thuong Hai, theo tieu chuin
+0.090	0.393	0.817	thori gian hien hanh thi khong co phan biet, nhung khi luan dodn Tir
+0.092	0.368	0.811	Vi Dsu S6, thi chenh lech 35 phit. Thong thuomg, bdi vi lich phip
+0.088	0.343	0.815	Trung Qube chia mot ngiy thanh 12 thoi thain （gic thor xua），mot
+0.090	0.319	0.811	thdri than turong duong 2 gio theo lich phap hien hanh, ngoai mrir mot
+0.090	0.293	0.811	s6 it truong hop dac biet, ph.an Ion khu vue Hoa Bing, Hoa Trung
+0.090	0.268	0.813	ngubi ta deu co the dung hieu chudin thiri thSn （gio thoi xua） de tinh.
+0.090	0.243	0.811	Nhug cd rat nhieu tinh huoing, ban doc luan doin minh ban khong
+0.090	0.219	0.813	ding, la tpi vi thoi gian sinh ra vao dsu gio hosc cuoi gio,so voi gio
+0.090	0.194	0.812	Loc Duong co lic bi chenh Iech, vi vay dln dtn bi sai lam, Quan
+0.090	0.169	0.811	diEm lsy gib cia khu ve Trung Chiu Lec Duong lam chusn cia
+0.090	0.144	0.813	Vuong Dinh Chi bi nhieu nha nghien ciru Dsu S6 phan bic, da s6
+0.088	0.119	0.575	dEu chi truong sinh & dau thi tinh theogit o do.
+0.175	0.094	0.727	Phai Trung Chiu co mot phuong phap ding de nhin ra
+0.088	0.068	0.811	hrong mao va hinh dang con nguoi tong minh bin,de xbc dinh
+0.088	0.033	0.261	KHAM THIEN GIAM BI CAP
+0.860	0.025	0.031	J9

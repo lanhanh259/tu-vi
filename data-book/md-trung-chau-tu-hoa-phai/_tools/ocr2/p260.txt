@@ -1,0 +1,35 @@
+0.305	0.918	0.392	lang thang để thưởng thức. Một đời được hưởng rất nhiêu phúc ấm
+0.305	0.899	0.392	của mẹ, nhưng có thế giữa mệnh tạo với mẹ có sự xa cách, thậm chỉ
+0.305	0.875	0.167	thường thấy lời qua tiếng lại.
+0.349	0.833	0.303	Cung thiên di thấy Phá Quân hoặc tổ hợp Phá Quân:
+0.349	0.811	0.349	Người này có năng lực ứng dụng rất mạnh, có thể vận dụng
+0.305	0.790	0.392	hết mức nguồn vốn chung quanh minh, điều kiện để họ vững vàng
+0.308	0.769	0.387	thường là phái dựa vào một đại thụ mới có thẽ phát huy sở trường.
+0.308	0.747	0.387	Phá Quân ở cung thiên đi, là noi theo truyên thống để tìm ra thế giới
+0.308	0.726	0.387	độc đáo do mình tự sáng tạo ra. Đối góc độ khác để nói, để trả giá
+0.308	0.704	0.387	cho việc thực hiện lí tưởng là phải đột phá tỉnh trạng mâu thuẫn
+0.308	0.684	0.387	trước mắt; cho nên, "một ngày nào đó nhất định sẽ thực hiện được
+0.308	0.662	0.387	điều gì đó to tất", đó là tâm chí của người có mệnh cách này đối với
+0.305	0.638	0.103	tiên đỗ tương lai.
+0.349	0.596	0.182	Cung thiên đi thấy Tham Lang:
+0.349	0.572	0.346	Khác với mong muốn gặp được kì tích của Thiên Ca, người
+0.308	0.551	0.387	có Tham Lang ở cung thiên đi hi vọng chính bản thân mình là người
+0.308	0.529	0.387	tạo' ra kì tích. Do người có kết cầu này đa học đa năng, nhưng phong
+0.305	0.507	0.390	cách hành sự vững chắc thực dụng. làm cho mọi chuyện trong cuộc
+0.308	0.487	0.387	sống đêu tuấn tự tiến từng bước hoặc tuân thủ quy củ. Tuy nhiên, lại
+0.308	0.465	0.387	không đến nỗi đơn điệu, nhưng có khoảng cách khá xa với thế giới
+0.308	0.443	0.387	mơ mộng. Cho nên, họ sẽ vút bỏ những thứ trân tực để theo đuối tri
+0.308	0.421	0.387	thức để khai mở tâm trí, linh cảm và năng lực sáng tạo, thậm chí còn
+0.308	0.399	0.387	cảm thấy hừng thú đối với những hiện tượng ki diệu trong tự nhiên.
+0.308	0.377	0.221	và thậm chí là sự tích kì lạ của tôn giéo.
+0.349	0.333	0.167	Cung thiên đi thấy Thất Sát:
+0.351	0.313	0.344	Thông thường sẽ thấy người có mệnh cách này chủ quan,
+0.310	0.291	0.385	hoài bão hùng tâm đại chí, nhưng thường thường là mắt nhìn cao mà
+0.308	0.268	0.385	tay với không tới. Giàu trí tưởng tượng, năng lực lập kể hoạch cực
+0.308	0.251	0.387	mạnh, nhưng lực hành động thực tiễn lại hơi thiếu; tuy là người thực
+0.308	0.227	0.385	dụng, nhưng tích cục tạo tác vẫn không theo kịp trí tưởng tượng, dù
+0.308	0.205	0.387	biết thế sự biến động thay đổi với tốc độ cực nhanh và cũng khá thực
+0.310	0.184	0.385	tế, nhưng mệnh tạo nếu không phải là thiếu lực xung kích, thì có thể
+0.310	0.162	0.154	là thiếu dũng khi mạo hiểm.
+0.308	0.114	0.023	260
+0.497	0.120	0.197	TRING CHÂU TỪ VI ĐÀU SỐ - TỪ HÔA PHÁI

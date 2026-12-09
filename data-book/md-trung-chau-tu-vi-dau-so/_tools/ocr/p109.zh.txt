@@ -1,0 +1,36 @@
+0.205	0.936	0.647	8. Mat duoi tron tren vuong: la tran vuong. ma bo phan ham
+0.129	0.914	0.113	duoi tron.
+0.207	0.871	0.244	2.2.2. Tam loai sac mit
+0.209	0.846	0.645	1. Sac hoa tir dang: mau da do trong. giong nhu den ma
+0.131	0.823	0.579	khong phai den, giong nhu trang ma khong phai trang.
+0.209	0.801	0.614	2. Mau hong vang: mau da vang, nhumng hoi kem sac hong.
+0.209	0.778	0.618	3. Mau vang trang: mau da trang, nhung hoi kem sac vang.
+0.209	0.756	0.618	4. Mau xanh trang: mau da trang, nhung hoi kem sac xanh.
+0.209	0.732	0.610	5. Mau xanh vang: mau da vang, nhug hoi kem sac xanh.
+0.209	0.709	0.561	6. Mau tia den: mau da den, nhung hoi kem sic xanh.
+0.209	0.687	0.585	7. Mau vang den: mau da den, nhumg hoi kem sic vang.
+0.209	0.664	0.622	8. Mau hong trang: mau da tring, nhumng hoi kem sic hong.
+0.209	0.618	0.441	2.2.3. Cac sao chi ve hinh dang, tinh cach
+0.207	0.597	0.084	- Ti Vi
+0.209	0.573	0.647	Sac mat la mau tir dang, tuai gia co the chuyen thanh mau
+0.133	0.550	0.723	hong vang. Cing co the vi chiu anh huong cia cac sao khac mi hien
+0.133	0.528	0.725	thanh mau vang trang. Khu6n mit dai tron, hoic hoi gay; eo lumng no
+0.135	0.504	0.719	nang,day dan; voc nguoi trung binh. Tinh tinh don hau, hao sang.
+0.133	0.480	0.723	thang than, nhumg phan nhieu co tinh cao ngao, chu quan rat manh，
+0.133	0.458	0.723	yeu ghet tiy tam trang, con co phan iig rat manh doi voi dieu yeu
+0.133	0.435	0.723	hay ghet. Nhumg dE bi thieu quyet doan, tuy co tai lanh dao, nhumg
+0.133	0.412	0.142	de tin nguoi.
+0.209	0.391	0.647	"Tir Vi, Pha Quan"dong cung neu co cac sao sat, ki tu hGi，
+0.133	0.367	0.538	thi co the nhan thain hay bifu l6 su do du, bat dinh.
+0.211	0.346	0.649	Ti Vi gip cac sao phu ta, chi quan manh ma thieu chi kieh，
+0.135	0.324	0.709	nhumg hinh dang, tuong mao thi be the, hai mat hien tir ma co than.
+0.211	0.301	0.557	"Tir Vi, Tham Lang" dong cung, khu6ng mit hoi bet.
+0.209	0.280	0.649	"Ti Vi, Loc Tan' dong cung, hinh dang tuy bE the, nhumg
+0.133	0.254	0.183	thain thai co doc.
+0.209	0.232	0.126	- Thien Ca
+0.211	0.210	0.647	Sic mit xanh trang, tudi gia co the chuyEn thanh mau xanh
+0.135	0.187	0.724	vang. Khuon mat dai tron hoi gay, hoic mat dai tron. Thien Ca nhap
+0.133	0.164	0.726	miei thi than dai, map map; lac ham thi hoi gay va than ngudi vira
+0.133	0.137	0.093	hay cao.
+0.136	0.095	0.236	KHAM THIEN GIAM BI CAP
+0.809	0.097	0.045	13

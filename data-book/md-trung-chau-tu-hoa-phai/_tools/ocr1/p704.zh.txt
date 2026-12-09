@@ -1,0 +1,36 @@
+0.216	0.918	0.569	doin da quen mat sur ton tai cua cic sao trong cung munih, chi tap
+0.216	0.898	0.572	trung vao caic sao cua dai vin, nen khong the dinh vi chio tinh chat
+0.212	0.875	0.576	cua cac sao d dai vin, do la chura no: t0: cac sao cua cung han .wu
+0.216	0.853	0.572	nifn. Tir hoa co co che cia ching cac sao cing c6 su phan bift ve thc
+0.216	0.830	0.572	dung. Truroc khi luan giai ve dai vin, xin cac ban ghi nho cac dieu
+0.215	0.810	0.075	sau day：
+0.268	0.785	0.520	（I） Luc tdc dong cia Hoa Ki ［nim sinh］ dugc thu vao “ngi
+0.212	0.763	0.565	cung"， tire la noi, H6a Kiroi vao"ngi cung" se khong thi "phi xuatr.
+0.264	0.742	0.524	（2） Co ttr hoa ［nam sinhj o trong cung moi phai xem xet hifn
+0.212	0.720	0.301	tuong can cung phi hba hay tu hda.
+0.279	0.698	0.502	（3） Can cung dai vin khitn Hoa Ki nhap "ngi cung"， cing
+0.223	0.678	0.409	hude trubng hop "thu vao" mii khong tai phi xust
+0.271	0.655	0.517	（4） Chc sao trong cung dai vin duge xem "hifn tuong". cing
+0.216	0.630	0.572	co the xemn la "hoa khf' trong phin "hinh phir"， cong dung cia
+0.216	0.610	0.572	ching la Jam tang hay giam thc dung cia chc sao trong cung cia
+0.216	0.588	0.572	nguyin cuc, chd khong phai mang tohn bo tinh chat "hinh phi" cia
+0.216	0.565	0.442	cic sao trong cung nguytn cuc dbi sang cung dei vin.
+0.271	0.543	0.517	（5） Neiu Hon Kio "ngi cung". gip can cung dlin phat tg Hon
+0.216	0.518	0.572	Kl cang khong co hien tuong "phi xudr"， ma chi tim hifu hien tuog
+0.223	0.498	0.554	10n Ki lai tur H6a Ki, ma khong.xung kich doi cung: neu ty.Hoa LAK
+0.223	0.477	0.476	v hoa Quyin, hay t Hoa Khoa cang theo nguy@n the nby.
+0.275	0.432	0.509	Ti Hoa phai chia menh ban thinh ba loai: thien ban, dia ban，
+0.216	0.408	0.569	nhin ban: goi la thien bin, tikc menh ban nguyin cuc trong trang thai
+0.216	0.385	0.569	tinh, con dia bin Ia dai vin ban, Iay can cung dE dinh pham vi gioi
+0.216	0.363	0.572	han thoi gian 10 nim d6. Noi mot cich khic, sau khi dst can cung
+0.216	0.342	0.569	cho "dia ban" moi goi la "dai van ban". Xin cir vi du. pham vi "Liem
+0.216	0.318	0.569	Trinh, That Sar" cia can cung Ki Stru nhat dinh la khac voi pham vi
+0.216	0.297	0.572	"Liem Trinh, That Sat" cia can cung, Tin Siru. Lay can cung de dinh
+0.216	0.275	0.572	phom vi gioi han cia dai vin niy. cho nen, lic ong A Thien Bing
+0.216	0.250	0.569	thi menh a cung Diu di thuin theo huong chieu kim dong ho den
+0.216	0.228	0.572	dai van "Liem Trinh, That Sar"， va ong B Thien Ding thi menh o
+0.212	0.208	0.572	cung Thin di nghich chitu kim dong hi dtn dai van "Liem Trinh，
+0.216	0.183	0.569	That Sar, hai nguoi se co cuoc sing hoan toan khac nhau, cat hung
+0.216	0.162	0.569	hoa phic cling khic nhau mot troi mot vuc. Xin dimg thay dia ban
+0.216	0.140	0.572	"Liem Trinh, That Sat" thi Iip tirc dua ra loi doan, ma phai xem xet
+0.747	0.088	0.033	705

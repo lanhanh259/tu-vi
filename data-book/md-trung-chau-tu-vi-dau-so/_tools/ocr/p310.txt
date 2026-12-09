@@ -1,0 +1,37 @@
+0.211	0.937	0.191	(11) Thiên Tướng
+0.211	0.914	0.639	Thiên Tướng ở cung tật ách, chủ về bệnh ở bàng quang, niệu
+0.136	0.892	0.717	đạo, có lúc cũng chủ về bệnh ở túi mật; cũng chủ về các bệnh do thận
+0.136	0.870	0.719	thủy mất điều hòa gây ra, như tiêu đường, sỏi thận, sỏi bàng quang;
+0.136	0.847	0.717	cũng chủ về các bệnh ngoài da, như dị ứng da, bệnh sởi (thấp chân),
+0.136	0.826	0.717	bệnh nấm ngoài da. Nếu gặp Hồng Loan, Thiên Hi, Hàm Trì, Thiên
+0.138	0.804	0.717	Diêu, thì chủ về nước tiểu đục (gonorrhoea), bệnh lậu, giang mai.
+0.136	0.781	0.474	Gặp sát tinh, thì chủ về bệnh tinh dục khó trị.
+0.214	0.758	0.639	Thiên Tưởng ở cung tật ách có Kinh Dương, Đà La, Thiên
+0.138	0.735	0.715	Hình hội chiếu, chủ về phong thấp, đau xương, tim suy nhược, tay
+0.136	0.714	0.285	chân bại liệt, mất cảm giác.
+0.214	0.691	0.639	Thiên Tướng có Hoa Tinh, Linh Tinh, Thiên Nguyệt hội
+0.136	0.669	0.659	chiếu, chủ về cảm mạo, sốt rét, cũng chủ về bệnh nấm ngoài da.
+0.214	0.648	0.641	Thiên Tướng ở cung tật ách, đối cung có "Tử Vi, Phá Quân"
+0.136	0.625	0.717	vây chiếu; nhưng Phá Quân không Hóa Lộc, cũng không được Lộc
+0.136	0.602	0.715	Tổn đồng độ, là tiên thiên bất túc. Nếu vận trung niên, vãn niên mà
+0.136	0.580	0.466	gặp tinh hệ này thì chủ về hậu thiên hao tổn.
+0.214	0.536	0.189	(12) Thiên Lương
+0.214	0.513	0.637	Thiên Lương thủ cung tật ách, phần nhiều có thế khiến bệnh
+0.135	0.491	0.717	tật chuyển nguy thành an. Nhưng nếu có sát tinh hội chiếu, thì mắc
+0.138	0.468	0.715	bệnh nặng rồi mới lành bệnh, nhờ năng lực Thiên Lương tiêu tai giải
+0.138	0.446	0.051	khó.
+0.214	0.424	0.639	Thiên Lương chủ về bệnh dạ dày, ruột, rối loạn tiêu hóa;
+0.135	0.401	0.655	Thiên Lương ở hai cung Dần hoặc Thân, chủ về đau bụng kinh.
+0.213	0.380	0.637	Thiên Lương có Kinh Dương, Đà La, Thiên Hình đồng độ
+0.137	0.357	0.711	hoặc hội chiếu, chủ về ngoại thương ở tay chân, hoặc gân cốt bị tổn
+0.137	0.335	0.713	thương; cũng chủ về ngực, eo, lưng bị thương, hoặc viêm ruột thừa,
+0.138	0.312	0.255	hoặc viêm ruột cấp tinh.
+0.214	0.291	0.637	Thiên Lương có Hoa Tinh, Linh Tinh đồng độ, chủ về nhọt,
+0.138	0.270	0.710	khối u, phù thũng; cũng chủ về ung thu vú, ung thu dạ dày, nếu gặp
+0.138	0.246	0.441	thêm Hóa Kị, Thiên Hình thì càng nghiệm.
+0.213	0.225	0.635	Thiên Lương có Địa Kiếp, Địa Không, Đại Hao đồng độ hoặc
+0.137	0.202	0.651	hội chiếu, chủ về phong thấp, bệnh tê nhức tay chân mình mây.
+0.213	0.181	0.633	Thiên Lương có Thiên Nguyệt, Âm Sát đống độ, thì dễ mắc
+0.136	0.158	0.641	bệnh dịch, cảm cúm, các chứng choáng ngất có tính hư nhược.
+0.138	0.114	0.230	KHÂM THIÊN GIÁM BÍ CẤP
+0.797	0.111	0.043	313

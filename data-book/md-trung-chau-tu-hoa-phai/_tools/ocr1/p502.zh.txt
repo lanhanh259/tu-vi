@@ -1,0 +1,34 @@
+0.275	0.918	0.509	• Lic gip chuyen, ngubi phoi ngau co the tim ra cich giui
+0.216	0.895	0.569	quyet vin de, hoac biy ra dE diy cho nguoi khac, hoic che day lam
+0.216	0.875	0.565	ninur khong co chuyen gi xay ra （day phan img la lic "gap chuyin"
+0.216	0.853	0.572	con Iuic binh thurong thi lay cac sao o cung phu the de luan doan, boi
+0.216	0.832	0.569	vi tinh huong "tr hde" khong co tac dong Iau dat）. Hien tuong xiy ra
+0.216	0.810	0.569	do cung phu the tu Hoa Khoa bifu thi la dat tren nin tang nhin dinh
+0.216	0.788	0.569	chi quan cia menh tao, do co the la cich dinh gis ve hien tuong xay
+0.216	0.767	0.572	ra trong hoin cinh hiru hinh hojc la cim nhan trong pham vi vo
+0.219	0.745	0.565	hinh. Con nguyen nhan tao thanh nhing hanh vi tao tac nhur vay cia
+0.219	0.723	0.565	ngubi phoi nghu va guan diem cua nguoi phoi ngiu Ja the nao? Co
+0.216	0.702	0.572	the nhimg hinh vi tqo tac nay chi la phan img cin tam li phong ve.
+0.216	0.678	0.572	hosc la boi dhp ban than, ding ioi noi va hanh vi cir chi dE mou ciu
+0.216	0.657	0.572	sur sinh ton hay,sur ding tinh trong cuoe sing chung, v.v..Duong
+0.216	0.635	0.572	nhien. phuong thie luin gihi sao tu H6a Khoa si con nhitu y tuong
+0.216	0.612	0.572	khic, o diy chi dua ra nhing y tuong co ban cia cung phu the tu
+0.216	0.592	0.097	H6a Khoa.
+0.275	0.568	0.513	• Lic ty H6a Khoa, lh y tuong: doi tuong hon nhan cia menh
+0.219	0.545	0.569	tao se co tinh nhu nhuroc, thifu quyat dodn, quan he hon nhan cia
+0.227	0.523	0.554	aai ngurci khong than mgt din mic khong the tdich rol, tic lh st glan
+0.227	0.502	0.554	oot sur hoa hop. Lic nguoi phai ngiu bst ding y kih, tuy se khong
+0.219	0.478	0.565	tich cvc phin doi, nhung it nhieu cing co y khong cam tam thoa
+0.219	0.457	0.565	hifp hoin todn, cho rin cude siing hon nhin cia hai ngubi khiong
+0.219	0.437	0.249	duoe hanh phic nheg mudin.
+0.275	0.413	0.513	• Lic cung phu the tur hoa （bait lusin Ia tur Hoa LOc, tur H16a
+0.227	0.392	0.554	Juyin, tu Hoa Khoa hay tu H6a Ki）. deu si thanh "dfu kifn" gio
+0.223	0.370	0.558	non sinh hoat cia v chiong. Trong tinh huding cung phu the tur Hoy
+0.219	0.347	0.569	Khon vi tu H6a Ki （khong co t hoa Jnim sinh］ trong cung）， thira
+0.216	0.325	0.301	de xhy ra tinh hinh ket hon muon.
+0.279	0.282	0.502	Lic trong cung phu the co H6n Khoa ［nbm sinh） lai tur Hoy
+0.227	0.262	0.554	Choa, la y tuong: sau khi thanh vo chiong, trong qus trinh sinh hoal
+0.219	0.237	0.517	se mang "hio quang" cia Hoa Khoa Inim sinh］ ra tieu xai het.
+0.275	0.215	0.513	Vidu, cung phu the cua Ong T c6 Thai Am Hoa Khoa （0 cung
+0.219	0.192	0.565	Thin nen mat sang）. gip can cung khitn Thai Am tu H6a Khoa （xem
+0.216	0.172	0.082	hinh 21）.

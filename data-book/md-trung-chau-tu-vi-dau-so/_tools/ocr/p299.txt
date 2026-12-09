@@ -1,0 +1,38 @@
+0.168	0.937	0.435	tuyên tụy, hệ tiêu hoa, hoặc khoang miệng.
+0.240	0.917	0.627	Kim bị hóa khắc, hỏa quá mạnh, chủ về các bệnh ở phối và
+0.166	0.897	0.470	ruột gia, hệ hô hấp, hoặc xoang mũi, khi quản.
+0.236	0.876	0.633	Thủy bị thổ khắc, thổ quả mạnh, chủ về các bệnh ở thận và
+0.160	0.853	0.575	bàng quang, hệ bài tiết, hoặc khoang tai trong, tai ngoài.
+0.232	0.834	0.639	Ngoài ra còn có thuyết "Mẹ nuông chiều quá thì con hư"
+0.156	0.812	0.715	(# 8*7 mẫu từ diệt từ). Như hoa quá thịnh, hỏa tuy sinh thố,
+0.156	0.789	0.713	nhưng sinh thái quá thi trái lại sẽ làm thổ bệnh. Vi vậy, căn cứ vào
+0.154	0.768	0.579	thuyết này lại có thể định ra một số nguyên tắc như sau.
+0.226	0.746	0.645	Hòa được mộc sinh, sinh thái quá thì hoa bệnh, như bệnh tim.
+0.226	0.723	0.606	Mộc được thuy sinh, sinh thái quá thì mộc bệnh, như bệnh gan.
+0.224	0.701	0.616	Thổ được hoa sinh, sinh thái quá thì thổ bệnh, như bệnh dạ dày.
+0.224	0.680	0.602	Kim được thổ sinh, sinh thái quả thi kim bệnh, như bệnh phối.
+0.222	0.657	0.626	Thủy được kim sinh, sinh thái quá thì thủy bệnh, như bệnh thận.
+0.222	0.635	0.647	Do đó có thể thấy, dựa vào các sao để luận đoán tật bệnh là
+0.148	0.613	0.723	rất khó khăn, đòi hỏi phải có một số kinh nghiệm. Nhưng có một
+0.148	0.589	0.721	nguyên tắc chung là, gặp các sao ở cung tật ách trước tiên phải xét về
+0.148	0.565	0.719	âm dương ngũ hành của nó, như kim yêu, thì trước tiên phải nghi là
+0.146	0.544	0.723	kim bị bệnh; nếu kim mạnh thi phải nghi hành nó khắc là mộc bị
+0.144	0.521	0.586	bệnh; nếu sao kim quá mạnh thì phải nghi thủy bị bệnh.
+0.220	0.498	0.649	Dưới đây xin liệt kê một số chứng bệnh chủ yếu của các sao
+0.144	0.475	0.612	theo nguyên lí âm dương ngũ hành để bạn đọc tham khảo.
+0.218	0.453	0.653	Từ Vi là âm thố, chủ về bệnh tì vị (dạ dày, tuyến tụy), bệnh cơ
+0.142	0.429	0.727	quan tiêu hóa. Thiên Cơ là âm mộc, chủ về bệnh gan mật (can, đảm),
+0.140	0.411	0.172	bệnh hệ nội tiết.
+0.216	0.383	0.651	Thái Dương là dương hóa, chủ về bệnh tim (tâm), mắt, tuần
+0.138	0.364	0.230	hoàn và hệ thân kinh.
+0.213	0.339	0.629	Vũ Khúc là âm kim, chủ về bệnh phối, khí quản, hệ hô hấp.
+0.211	0.315	0.660	Thiên Đống là dương thủy, chủ về bệnh bàng quang, hệ bài
+0.136	0.297	0.043	tiết.
+0.201	0.270	0.668	Liêm Trinh là âm hoa, chủ vẽ bệnh tâm hoa, phụ khoa, hệ
+0.131	0.251	0.117	tuãn hoàn.
+0.207	0.223	0.650	Thiên Phú là dương thổ, chủ về bệnh dạ dày, khoang miệng.
+0.205	0.200	0.664	Thái Âm là âm thủy, chủ vẽ bệnh âm hu, thận, hệ cơ quan
+0.126	0.181	0.129	sinh dục.
+0.205	0.155	0.637	Tham Lang là dương mộc, chủ về bệnh gan mật, hệ nội tiết.
+0.117	0.104	0.045	302
+0.474	0.107	0.393	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHẢI

@@ -1,0 +1,31 @@
+0.275	0.918	0.387	Cung nô bộc phi Hóa Khoa nhập cung mệnh:
+0.271	0.898	0.513	Giao du chân thành, xử sự hiên hòa, có lí tính với bạn bè; là
+0.212	0.875	0.190	quý nhân của bạn bè.
+0.279	0.828	0.413	Cung nô bộc phi Hóa Khoa nhập cung huynh đệ:
+0.275	0.812	0.506	Anh chị em ở bên ngoài làm ăn thuận lợi, có thanh danh
+0.216	0.785	0.572	phần nhiều đêu có quý nhân trợ lực, có thể phùng hung hóa cát, bạn
+0.216	0.763	0.572	bè hành sự quang minh lỗi lạc, hiểu biết lễ nghĩa, không so đo tính
+0.216	0.742	0.186	toán với người khác.
+0.283	0.695	0.394	Cung nô bộc phi Hóa Khoa nhập cung phu thê:
+0.279	0.676	0.502	Bạn bè quan tâm sự nghiệp của mệnh tạo, còn có trợ lực
+0.216	0.652	0.528	trong công việc, cấp trên hoặc đông sự có trọ lực cho mệnh tạo.
+0.279	0.630	0.502	Người phối ngẫu có sức khóe tốt, ít sinh bệnh; cũng rất cc
+0.227	0.608	0.550	luyên với người chung quanh, đối nhân xử thế chân thành, là ngườ
+0.216	0.585	0.086	lạc quan.
+0.275	0.542	0.390	Cung nô bộc phí Hóa Khoa nhập cung tử nữ:
+0.271	0.518	0.517	Bạn bè rất quan tâm lo lắng cho gia đình của mệnh tạo; sinh
+0.216	0.497	0.286	hoại giả đình bình yên, nhãn nhã:
+0.271	0.475	0.517	Con cái có nhu cầu tiên bạc không lớn, dùng tiên có kế hoạch
+0.216	0.452	0.071	to rans.
+0.260	0.408	0.420	-Cung nô bộc phi Hóa Khoa nhập cung tải bạch:
+0.279	0.387	0.506	Mệnh tạo và bạn bè thường dùng tiên chung với nhau; lúc
+0.216	0.365	0.283	cấp bách vẽ có quý nhân giúp đõ.
+0.271	0.345	0.517	Người phối ngẫu dùng tiên có kế hoạch rõ ràng, cân đổi thu
+0.216	0.322	0.037	chi.
+0.279	0.255	0.394	Cung nô bộc phi Hóa Khoa nhập cung tật ách:
+0.271	0.235	0.517	Gene di truyền tốt, không mắc bệnh di truyền, có sức đề
+0.219	0.212	0.201	kháng bệnh rất mạnh.
+0.283	0.168	0.398	Cung nô bộc phi Hóa Khoa nhập cung thiên di:
+0.279	0.148	0.509	Bạn bè xử sự với nhau chân thành, tình bạn lâu bền, có thê
+0.216	0.098	0.033	410
+0.494	0.102	0.297	TRUNG CHÂU TỪ VI ĐÂU SỐ - TỪ HÓA PHẢI

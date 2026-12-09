@@ -1,0 +1,38 @@
+0.308	0.919	0.387	roi vao' cung Ti thiy, tuy co tinh uyin chuyen, co din nhieu hon，
+0.308	0.899	0.385	nhung Ti Vi tho lai kho dinh hinh, trang thai tim li se khbng 6n
+0.308	0.879	0.385	dinh, co tinh chat ket be kit nhbmn nhung Lai thiflu muc tieu, co tham
+0.308	0.857	0.385	vong lom nhumg phin nhieu kh6 thinh hifn thuc, thiy va th5 hba LEn
+0.308	0.833	0.385	voi nhau cing giding nhur dat trin voi nube thinh bian, lam mit dil
+0.308	0.813	0.385	Lip truing cia ban than: lat wi th5 co tinh thuabng hing, nen lic hoi
+0.308	0.791	0.385	vuot ra khol mo thikc nay. no se lien lap Igi tinh trang img nghiem
+0.308	0.773	0.146	cda thube tinh th5 nhur ca.
+0.349	0.751	0.344	So voi Ti Vi che sao thule th5 khic con c6 Thien Phi （lh sao
+0.305	0.727	0.387	Ion aing thi hai sau Tir Vi）， Thitn Luong （lh sao chi vE minh thanh
+0.308	0.705	0.385	cao）， va Ta Phu （la sao difu hop, hoa gili tai ach）， Ba sao niy deu
+0.308	0.685	0.385	thude Miu th6, c6 tinh chit aimg cip, chke chin, Gn dinh, khsic voi
+0.308	0.663	0.385	Ti Vi: vi day lh th6 khs khb rio, co tinh Sn dinh cao, it c6 tinh biei
+0.305	0.640	0.387	hoa, vi viy hoi thieu tinh chi ding. Ly Thitn Phi lim vi du, sic
+0.308	0.620	0.385	manh cia Mau tho cang khi kon, dieg thei con co him y la thd cia
+0.305	0.598	0.387	ndi cao, ths cia tubng thinby; do d6 Thitn Phi Miju th6 rat xem
+0.308	0.576	0.385	trong si ditn, mudn bifu hifn su cimg cip, chkc chin cia tuing lay，
+0.308	0.554	0.387	chding lai che the ding t ben ngoii. Vi Thitn Phi co tinh chit "tuing
+0.308	0.534	0.385	Iiy". cho nen n6 het Jing bio vf nhimg ngubi co thin phin nho be
+0.308	0.510	0.385	dua vho no; khith menh tao phin bift trong ngoti rat ro rang. gica
+0.308	0.488	0.385	nguoi nha va nguii ngoii c6 ranh gidt rat phiin minh. Do d6 cing
+0.308	0.466	0.385	khiein Thifn Pha bao dung durpe cic sit tinh nhu Kinh Duong, Di La，
+0.305	0.443	0.387	HGa Tinh, Linh Tinh, bith ching thinh mdt be phjin cia bin thin
+0.308	0.421	0.385	（cic ban thir hinh dung moe luc lupng trg giip thd thinh bao g6m
+0.308	0.399	0.385	cic sao nhu Kinh Duong, Di La, Hba Tinh, Linh Tinb）. Cing vi/
+0.308	0.375	0.385	Thien Phi co strc manh rat kn, nin no cing co thaim vong va duc
+0.305	0.355	0.387	vong mubn ndm quyen, nhung so vGi Tir Vi, Thien Phi bieu hien
+0.308	0.333	0.385	khong ro ret bang. c6 thai d5 vin nha diu dang hon, lam cho nguii
+0.308	0.311	0.385	ta co ain tuong co tha dua dim vao sur vimg ving cia ho. Do Thien
+0.308	0.291	0.382	Phi la Miu th5 da thinh hinh, tit nihitn se co khi nhifu nguyin tic
+0.308	0.268	0.385	tuy khong gici quyen bithn nhu Tir Vi Duong nhitn, lic Thien Phi o
+0.310	0.246	0.379	chc cung vi khic nhau, ding cung voi cic sao co ngi hanh khis
+0.310	0.226	0.379	nhau, tinh tha cia no si theo d6 ma difu chinh, lam Thitn Pha tiry
+0.308	0.200	0.264	theo truing hop ma co cic tinh chat khic nhau
+0.349	0.180	0.344	Nhur di d cip, trong Tir Vi Diu S5, gits cic sao vi ngi hani
+0.308	0.158	0.385	co moi quan he trong ngoai （bieu 1i）， cic sao c6 thufe tinh ngi hanh
+0.308	0.111	0.021	326
+0.492	0.116	0.200	TRLNG CHAU TIVI DAE SG -TET HGA PHAI

@@ -1,0 +1,49 @@
+0.216	0.918	0.572	Ki". bieu thi nhieu y tuong khac nhau, khac woi tinh hinh da thujt o
+0.212	0.897	0.576	tren. Thong thuong cung oo Hoa Ki ［nam sinh］ toa thi con thay Hda
+0.216	0.875	0.572	Ki hau thien nhap cung, la y turong: vSn da khing oo tien, di ngudi
+0.212	0.853	0.576	khac mu6n mang tien den cho mugn, caing khong co, cho nen ho se
+0.216	0.832	0.572	khong mat tien. Den cung han phi Hba Ki gip H6a Ki ［nam sinh］ la
+0.212	0.808	0.576	tir hba cing loai ding aung, can ci cac cung khic nhau ma sinh ray
+0.216	0.787	0.532	tuong cat hung khac nhau. Xin xem vi du thuyet minh duoi day：
+0.271	0.765	0.517	• Ki cia cung dai vin quy vi thi tien bac phat, co thi giur
+0.216	0.742	0.253	durgc, khong phai la Song Ki：
+0.271	0.720	0.517	Vi du nhu lic cung tai bach cia dai vin phi H6a Ki nhip
+0.216	0.698	0.572	cung tai bach cia nguyen cue. gip Hoa Ki［nam sinhl. la Ki tien thien
+0.216	0.675	0.569	them Ki hau thien, diy goi la “quy vi". la cht tuong, li Hoa Ki"t
+0.216	0.653	0.569	tai". NEu cung khac, khong plai cung tai bach cia dai vin, phi Hog
+0.216	0.632	0.572	Ki nhip cung tai bach cia nguyen cuc thi goi la "bat quy vi". la hung
+0.216	0.610	0.569	tuong. Phim H6a Ki quy vi nhap cung tai bach, deu khong phai la
+0.219	0.587	0.572	"Song Ki"， mi co him g "thu gid, cit chia"， chu ve 10 nim niy tien
+0.219	0.565	0.569	kitim duoe deu co thfi gia duroc, la vin dai phat tai. Cho nen trong 10
+0.216	0.543	0.573	nim nay co the hop tc lhm an voi ngubi nay d6 huong, phude khi
+0.216	0.520	0.067	cua ho.
+0.275	0.498	0.513	• Ki bat quy vi thi ban be lam hao t6n tiien bac cia ta, la
+0.216	0.477	0.082	Song Ki：
+0.595	0.453	0.193	J Hon Ki nhap cung tail
+0.595	0.433	0.197	H6n Ki "t6n hao". Cho
+0.602	0.410	0.186	Ki nhap cung tai bach
+0.599	0.388	0.190	bi 10 nim niy ban bel
+0.331	0.367	0.022	da.
+0.513	0.373	0.019	粥
+0.602	0.367	0.190	henh too, mu6n mugn
+0.279	0.348	0.026	thien 1a
+0.602	0.345	0.186	Gin. Trong dai van nay
+0.309	0.337	0.022	khsc giup
+0.216	0.328	0.074	hien f：
+0.335	0.332	0.022	nang
+0.606	0.323	0.186	：khong pha tai: nfu
+0.216	0.303	0.093	Kidbng 品
+0.610	0.300	0.182	ton. Dai vin chi yeu
+0.215	0.285	0.116	nhan Khisc 溫
+0.402	0.283	0.042	=0a Ki ［nam sinh］ toa thi，
+0.426	0.290	0.043	trong ba cung minh, tii
+0.452	0.290	0.046	tao thinh:Nghich Thiy
+0.610	0.280	0.182	ay ra cat hung, tic la
+0.216	0.237	0.171	tir hoa ［nim sinh］ a.
+0.279	0.215	0.100	（1） Loc Loc
+0.613	0.213	0.086	khac logi
+0.212	0.177	0.260	Loc ldei wanl nhap cung ma
+0.621	0.170	0.167	mng cia tir hoa hau
+0.211	0.152	0.292	Vi tuong Cua no la Hon Locmi.
+0.212	0.112	0.033	S92
+0.625	0.105	0.160	IDAUSO-TITMOA PHA

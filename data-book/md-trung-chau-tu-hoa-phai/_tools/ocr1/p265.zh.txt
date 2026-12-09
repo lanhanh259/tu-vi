@@ -1,0 +1,33 @@
+0.275	0.920	0.487	（4） Phi H6a Licnhip "tha cung". phi Hoa Ki nhip "tha cung"：
+0.275	0.897	0.513	Bit ke la dieu tot hay dieu xau, toan bo deu giao cho nguoi
+0.216	0.875	0.572	khic, la hung tugng. Vi du nhu: cung tai bach phi Hba Lic nhip
+0.216	0.853	0.569	cung phu mau, phi H6a Ki nhap cung no bac, la y tuong: mang tien
+0.216	0.832	0.572	bac cia minh ra cho ban be, ban than chi co thin tai di ngang qua
+0.216	0.808	0.572	duing mi thoi: tham chi trong cube doi toan Ja lam cho ngubi khac
+0.216	0.787	0.572	huimg, ban than ching dugc gi. Mau nguoi nay tot nhat di lam
+0.212	0.765	0.576	huimng luong, dimg tham loi ich khong dang, biet tri tic thi co the
+0.216	0.742	0.156	binh an qua ngay.
+0.271	0.702	0.323	5.2.2. Tir hoa phi xuhr tir "tha cung"
+0.271	0.655	0.517	Tic la "tha cung" phi hda, xem no nhap “ngi cung" hay “tha
+0.212	0.632	0.420	cung" ma luin cat hung, hinh thai co bin g6m co：
+0.275	0.587	0.498	（1） Phi HGa Locnhap "ngi cung". phi Hoa Ki nhip "ngi auing"：
+0.279	0.565	0.506	La tuong cht lol, vi du nhur cung phu mdu phi Hoa Ki nhap
+0.219	0.542	0.565	cung quan J0c, phi Hoa Loc nhgp cung tai bach. Hou Ki nhap cung
+0.216	0.522	0.569	quan loc thoat nhin duong nhur bat lgi vit sur nghifp, nhung Hoa Loc
+0.216	0.498	0.569	nhap cang thi bachi/ cln ctr nguydn tae "Loc di theo KI" de gidi thich，
+0.216	0.478	0.572	Ia tai bdch cia ban be nhap vio surnghitp cia ta, trc c6 himy: ban
+0.219	0.453	0.491	be mang tfen bac dEn gop von, diu tur vio su nghiep cua ta.
+0.275	0.408	0.498	（2） Phi H6e Lec ship "npi cung". phi Hoa Ki xung "ngi cung"：
+0.271	0.387	0.513	La hung tgng. chi ve ton thit, day clng Ia hien tuong "Loc
+0.216	0.365	0.572	di theo Kj". Tuy Hoa Loe nhGp "ngi cung"， nhug Hoa Ki din xung
+0.219	0.343	0.569	"nga cung"， nen Hoa Loc niy khong c6 thurc chit, sau khi dugc roi
+0.216	0.322	0.572	vin se mat di: vi vay, lic gap kifu phit hoa nay khong nen vi thay thu
+0.216	0.300	0.572	dugc loi I0c trude ma ngo nhan day La tinh the tot, roi dhu tu mo
+0.216	0.278	0.572	rong thuing thuring lic cuc thinh Ia thoi khie then chot de bien
+0.216	0.257	0.138	thanh suy vong
+0.275	0.212	0.498	（3） Phi H6a Loc xung"ngi cung". phi H6a Ki nhip"ngi cung'”：
+0.275	0.190	0.513	Can ci nguyen the "Lic di thoo Ki" de giai thich, day ta cat
+0.216	0.168	0.572	tuong vi du nhur cung no boc phi Hba Lic xung cung menh, phi
+0.216	0.145	0.572	Hoa Ki nhap cung. tai bach, la y tuong: ban be se khong dau tur hokc
+0.216	0.095	0.033	266
+0.491	0.102	0.297	TRUNG CHAU TU VI DAU SO-TC HOA PHAI

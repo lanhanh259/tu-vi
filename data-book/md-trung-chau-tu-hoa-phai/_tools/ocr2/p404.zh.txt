@@ -1,0 +1,32 @@
+0.308	0.919	0.197	4.4. HiNH PHO COA VO KHOC
+0.349	0.875	0.208	4.4.1. Y tuong co bin cia Va Khie
+0.349	0.830	0.067	Gio thieu：
+0.349	0.810	0.349	Vi Khic thufc kim, la sao thir 6 cia Blc DSu, trong menh so
+0.305	0.788	0.256	Ia chsp chuong tifn bec, lh chi cung tai bach
+0.346	0.768	0.064	Tinh chit
+0.346	0.744	0.346	（1） Ch tinh cuong nghi，. bdo tha, trong nghis khi, tudn thd quy
+0.308	0.722	0.385	ai, thanh thuc. gitt chcr tin, tim tinh thing thin, ning tinh thuc hitn，
+0.305	0.700	0.282	dang cam, co ning iuc khai sang, co tinh sing to
+0.346	0.678	0.349	（2） Co y tuong c quh, vit va, cing thuing co tim trang co
+0.308	0.660	0.031	4oc.
+0.346	0.636	0.226	（3） La nguii co the sdng tao difu moi la.
+0.349	0.616	0.062	Dicdifm
+0.346	0.594	0.349	（1） Co phin img min chm d5i voi t hoa, bat lujn o cung nio
+0.305	0.569	0.169	cung co sic anh huong so ret
+0.328	0.549	0.367	• （2） La sao bit lgi doi vot luc thin, da nhip cung minh cing
+0.305	0.529	0.377	se bio thi, bang long voi s5 menh, va chm thly co tich vE tinh thin.
+0.346	0.507	0.346	（3） C6 tinh khong chju thua, vi thude tinh chit thu vdo mi
+0.305	0.483	0.313	cuong cuimg, cho nen co the hoc nghe khd chuyin tinh
+0.346	0.463	0.346	（4） La sao kii ning vf xult the, de oo himg tha doi voi ton
+0.305	0.441	0.387	gido, tin nguong, triet hoc, binh thuing cing Ih ngubi c6 gifc quan
+0.305	0.419	0.090	thur 6 nhay ben，
+0.305	0.355	0.387	cung Ti Ngo, Mho, Diu c6 vde ngubi cao homn）， co bip sin chlc，
+0.305	0.328	0.110	gong to sang sang
+0.346	0.308	0.346	（2） B6 vi co the dai bifu la he ho hap nhur mnat, khi qudn, chi
+0.305	0.286	0.149	khi quan va bo phin pha.
+0.349	0.266	0.118	Kien lip quan nifm：
+0.349	0.242	0.341	Bit luan la ngubi co Vi Khic dic toa hay to hop "Vi Khic
+0.305	0.222	0.387	Thien Phi， "Vi Khic, Tham Lang' ， "Vi Khac, That Sar"， "va
+0.305	0.199	0.387	Khuc, Pha Quin" thi mfnh, thuong deu khien cho nguot ta co cam
+0.305	0.178	0.387	gisc ho lh nguoi Ianh Ring. cing ngic, chfm chap, vo tinh; tuy bieu
+0.305	0.126	0.021	44

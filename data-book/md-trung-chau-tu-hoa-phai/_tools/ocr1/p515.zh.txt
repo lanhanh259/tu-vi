@@ -1,0 +1,35 @@
+0.216	0.918	0.576	tinh, xung dong mi tieu xai tien, thuong la ngoai du tinh. Vi du：
+0.216	0.898	0.576	Liem Trinh tur Hoa Loc, se d& vi di chiem cam tinh （cia ngubi khac
+0.216	0.875	0.576	gioi） mi chi tien ra, hoic de mua chuic sur ding tinh cia ngubi khac
+0.216	0.852	0.576	ma thanh toan tien. Thien Co tu Hoa Loc la y tuong: c6 the vi bau
+0.216	0.828	0.576	khong khi tir thien trong hoat dong ton gifo hay hoat dong cong ich
+0.216	0.808	0.576	lim cam dong roi quyen gop: nhumg nhimg tinh hinh nay khong
+0.212	0.785	0.576	phai la chi tieu c6 dinh, ma la hanh vi trong tinh trang ngiu nhien.
+0.219	0.762	0.565	Day la noi ngubi cung tai bach tw H6a Loc thuing tieu xai titr
+0.219	0.742	0.565	xhong theo "ki hoach”， hode thuing tieu xai s6 tien ma chinh bar
+0.212	0.718	0.353	thin menh too sau do cling kho tiep nhan.
+0.268	0.697	0.524	（3） S c tinh trang git tien le mia chi tien ch&n, cat s6 tien rho
+0.212	0.677	0.580	ma tieu s6' tfen J6n. Cho nen tdt nhat la nen tip thoi quen ds danh
+0.212	0.653	0.580	nen de dinh bing tai sin khd doi thanh tien mat （nhu mua bat dong
+0.212	0.632	0.580	sin）， dimg bao gio di nhieu tien trong tui, tot nhat la khong ding the
+0.212	0.608	0.086	tin dung.
+0.271	0.585	0.517	（4） Se vi huing thu, huong lac mi tieu xai tfin. Nhin d g6c do
+0.216	0.563	0.576	Khhc, la xa how, ling phi; trong Joi ndi va hanh vi cir chi se co lic mat
+0.212	0.542	0.357	kitim sodt, hay khoe khoang, khon truong.
+0.271	0.518	0.520	（5） Ngubi cd cach cuc niy so di hay teu tfen thurbng thuing
+0.216	0.497	0.576	l wide co tien, hode tim cong vifc gia tfen mat, co the huy dong titn
+0.212	0.475	0.112	bac de ding.
+0.275	0.452	0.513	（6） Vi vay y tuong co bin cia truing hop cung tai bach tu
+0.219	0.430	0.569	16a Loc la: tur cho minh Ia ding, xa hoa, ling phi, ning ve hubng
+0.212	0.408	0.387	thw, ua si ditn, chd trong than phan va dja vi.
+0.271	0.362	0.290	（2） Cung tai bach tu Hoa Quytn：
+0.271	0.340	0.520	Truing hop Hoa Quyin ［nam sinh］ o cung tai bach Ioi tu Hoa
+0.212	0.318	0.580	Quyin, se xay ra tinh trang gi？ "Chi hoi cong vifc ma khong hii thu
+0.208	0.297	0.587	hoach" th mot nira dap an. Vic6 the lam ma khong durgc huing
+0.208	0.275	0.584	cing, nen su bo sirc ra vi thu nhap khong thanh ti le so sanh dugc.
+0.212	0.252	0.576	chi cin co cong vifc la na luc lam, kit qua cong vife di hoan thanh，
+0.212	0.230	0.580	nhung co the khong lanh duoc tien hofc chi co thi lao it oi, qud trinh
+0.208	0.208	0.587	trung gian kha kho nhoc, vat va. Lai vi cung tai bach tu Hoa Quyin
+0.212	0.185	0.584	se chitu cung phic dirc, nin Iic lam vifc cing khd lao tam, cing co
+0.208	0.163	0.584	the lao tam va lao luc tuong duong nhau. Do Hoa Quyin ［nam sinhj）
+0.212	0.142	0.584	Iai tur Hoa Quyen, se triet tieu iuc tac dong cua H6a Quyin ［nam

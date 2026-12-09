@@ -1,0 +1,31 @@
+0.216	0.920	0.572	Kir. "Song Locr. ma khong co Tam Loc （Ki）. hay Tu Loc （Ki）， khong
+0.216	0.897	0.572	co tir hoa nim sinh, dai vin, luu nien dong thoi phi hoa trong hanh
+0.212	0.877	0.576	han hau thien, vi nhu viy se din diin tinh trang Loc, Quyin, Khoa.
+0.216	0.855	0.260	Ki in in xuat hien, rat roi loan.
+0.275	0.833	0.513	Ve nguyen tac, cin biet rang, chi cin Loc, Quyen, Khoa, Ki
+0.212	0.812	0.576	nhap cung, se san sinh anh huong doi voi cung niy, von khong can
+0.216	0.787	0.572	suy tinh den vin de tir hoa cing mot sao hay khong cung mot sao, li
+0.216	0.767	0.572	do la vi, mot cung cing giong nhur mot gian nha, neu gian nha nay
+0.216	0.745	0.572	phat hoa, khong chi dot chay A mi khong dot chay B.moi ngwbi deu
+0.216	0.720	0.100	si gip non.
+0.275	0.698	0.513	Cic cung cia Blu S6 dieu luin Sm duong, bin cung vi doi
+0.216	0.678	0.572	cung. Liy Hoa Ki denoi, cung co Ki nhap duong nhien se xay ra tinh
+0.216	0.655	0.572	trang boi roi, kh6 xir, khong thuan lot: nhung no con xung doi cung
+0.216	0.633	0.572	xung thi hung hon so vi Ki nhap: cho nen "Song Ki dong cung
+0.212	0.610	0.576	duong ohien li khong tt, doi cung bi xung cang hung ning hon.
+0.216	0.588	0.572	Con vsn de Ki o hai cung chieu nhau, thong thuong, Ki chi lusn
+0.216	0.568	0.572	“xung"： Loc, Quyitn, Khon mdi luan "chitu"； vi vay Ki d hai cung
+0.212	0.543	0.576	chicu nhau, tren thuc tt do la "xung lan nhau"， tirc la "Hd Xung Ki：
+0.216	0.522	0.327	dhy la tuong "luong bai chu thuong".
+0.271	0.477	0.353	7.1.1. Ti tugng trong Kham Thien mon
+0.271	0.435	0.517	Theo Khim Thien mon， "tuong" trong Tir Vi DSiu S5 tdic la
+0.216	0.347	0.572	nay tin tai dong thoi trong thai cuc, khong phin biet trudc sau. Cho
+0.216	0.323	0.569	nen trong Kham Thien mon, ve phuong cach van dung. goi ls "ving
+0.219	0.305	0.565	hai”（往余 qua lai）： noi ve cung, li lugn bin cung va dai cung hop
+0.212	0.282	0.576	nhat: noi ve tinh va tinh cia sao, la lugn v'e sur anh huong lan nhau
+0.216	0.258	0.572	gitka ding cung vi doi cung: noi vt "tuong". la noi "loa"， "chieu"
+0.212	0.237	0.580	hay "xung”.Con luing nghi tie la am duong, at se co "day va trong
+0.212	0.215	0.576	（道處 doanh hur） va "tieu mat va sinh truong”（消長 tieu trudng）. Vi
+0.216	0.192	0.572	vay Chu dich doi truyen noi： "Dich hine thai cuce thi sink hucong nghi.
+0.212	0.172	0.576	Janing nghi sinh tii tugng.." Ti tuong chia thanh hai nhom doi nhau.
+0.216	0.148	0.572	d6 la Lio duong, Lio am, thifu duong, thifu am. Cing mot li, trong

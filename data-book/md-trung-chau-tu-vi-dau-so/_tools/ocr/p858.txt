@@ -1,0 +1,38 @@
+0.172	0.937	0.423	5.4a Loin doan cung sh boch đinh ho
+0.172	0.916	0.413	54" Laàn doan cung sin ach Giln hah
+0.172	0.892	0.423	3.48 Luện Quan cang tàn ch đin boo
+0.172	0.868	0.435	344 Loda desn cong prar hado dudn binl
+0.175	0.846	0.456	5.4.10. Lain dodn cong se nghit billn boh
+0.172	0.823	0.458	54.11 Luận đươn cng Giển moch billn hao
+0.172	0.800	0.388	3412 Luph doan cung poa dar Cl
+0.136	0.779	0.593	S5 M ỘP YẾT ĐOAN MÊNH CỦA VƯƠNG ĐÌNH CHI
+0.214	0.757	0.113	АС Це
+0.214	0.735	0.540	PHENG THAT TINH TIÊI HAN CHO THẾ GON
+0.142	0.712	0.136	CHUONG •
+0.133	0.690	0.446	1 NGHĨA CỦA BỘN MẠ CH HOA DƯỆC
+0.211	0.666	0.376	1 LIÊM TRINH (on cợp Hoo Lêc
+0.211	0.647	0.285	: THIÊN CO KH ÂI Hea
+0.211	0.623	0.285	3 THIÊN ĐỨNG Kan Banh
+0.209	0.601	0.287	4 THAI ÂM (oan Định Họa
+0.214	0.578	0.294	3 THAM 14NG Fan Mộe I
+0.211	0.557	0.318	a VÌ KHLC fan Kì Hea LậN)
+0.209	0.533	0.392	: THAI NEENG (an Canh Hàa Lưc
+0.211	0.512	0.324	&. CL' MON fon Tân Hoa Lậc
+0.207	0.489	0.310	4 THIẾN LING FON Nhàa
+0.209	0.467	0.290	10 PHA QUÂN (OM QT MI
+0.207	0.445	0.292	11. PHẢ QUẦN (om Gio)
+0.207	0.425	0.292	12 THIÊN LƯƠNG POm Ăt
+0.207	0.403	0.290	13. THIÊN CO pon Bac 10
+0.205	0.382	0.283	1. THIÊN ĐÔNG Pom ĐM
+0.209	0.360	0.234	15. THÁI ÂM (OM MỘ
+0.209	0.338	0.297	Mi THAM LANG Pom IS 886
+0.207	0.320	0.294	IT. VÒ KHOC P CA B
+0.205	0.298	0.294	1& TRÁI DƯỢNG tom Tên
+0.211	0.277	0.285	19. TC VI pon Nhim Hh Q
+0.211	0.254	0.286	30 CL' MON fam Quy Hee (
+0.209	0.233	0.289	2. VŨ KHỨC (oun Cig Hn
+0.209	0.214	0.287	22. TỪ VI (omh Ất Hưa 10mn)
+0.207	0.193	0.290	23 VÂN XƯƠNG pom Bah 1
+0.199	0.171	0.304	M THIÊN CO pham Đanh Nie
+0.759	0.173	0.051	"6 •
+0.259	0.133	0.092	Matoe

@@ -1,0 +1,36 @@
+0.305	0.918	0.390	phải chú ý nhiêu về văn để tinh cảm. Thiên Tướng là loại sao có
+0.305	0.897	0.390	duyên với người, nếu thêm Tà Phụ, Hữu Bặt, Văn Xương, Văn Khúc,
+0.305	0.874	0.390	là sao đào hoa quá nhiêu, thì đổi tượng theo đười cũng nhiêu, do đó
+0.305	0.854	0.333	hôn nhân dễ xảy ta sóng gió, nên kết hôn muộn thì tốt hơn.
+0.346	0.833	0.349	Thiên Tướng ở cung thiên di, cung mệnh ắt sẽ thấy Phá
+0.305	0.811	0.282	Quân, là chủ về xuất ngoại có quý nhân tương trọ.
+0.346	0.790	0.349	Thiên Tướng gặp Hóa Lộc nhập cung mệnh, cung phúc đúc.
+0.305	0.766	0.208	là chủ về hưởng thụ y thực sung túc.
+0.346	0.744	0.349	Thiên Tướng Hóa Lộc nhập cung thi bạch, cung quan lộc, là
+0.305	0.722	0.379	thích họp làm những nghề nghiệp liên quan đến y phục hoặc ấm thực.
+0.346	0.700	0.349	Thiên Tướng gặp Hóa Lộc, Hóa Quyền nhập cung tật ách, là
+0.305	0.682	0.264	chủ về bệnh ngoài da hoặc bệnh về huyết dịch.
+0.346	0.658	0.349	Thiên Tướng Hóa Khoa, là có công năng giải nguy, nhập
+0.305	0.636	0.313	cung phụ mẫu, cung tật ách có thể phùng hung hóa cát.
+0.349	0.614	0.349	Thiên Tướng gặp Hóa Kị, là ý tượng: có chuyện thị phí về
+0.305	0.594	0.236	phương diện văn thu, hợp đông, khế ước.
+0.346	0.571	0.349	Thiên Tướng sip Hóa Kị nhập cung điên trạch, là ý tượng:
+0.305	0.551	0.390	mua bán bất động sản đễ có chuyện thị phí; nhập cung tử nữ hoặc
+0.305	0.527	0.210	cung điễn trạch cũng chủ về đảo hoa.
+0.346	0.505	0.349	Thiên Tướng Hóa Kị nhập cung mệnh, là ý tượng: có sại lầm
+0.305	0.485	0.313	trong văn để xử lí văn kiện hoặc thị phi về hành chính.
+0.346	0.463	0.349	Thiên Tướng Hóa Kị nhập cung tài bạch, là ý tượng: chỉ
+0.305	0.443	0.390	phiếu, chứng khoán có giá; nên cần thận vẽ gilly tò, nếu không sẽ đễ
+0.305	0.416	0.118	này sinh tranh chấp.
+0.346	0.396	0.349	Thiên Tướng Hóa Kị nhập cung quan Xịc, là ý tượng: sai lầm
+0.305	0.375	0.305	trong công việc, dẫn đến bị khiến trách về hành chính.
+0.346	0.355	0.349	Thiên Tướng Hóa Kị nhập cung nô bộc, là ý tượng: dễ vi bạn
+0.308	0.333	0.372	bè hay đồng sự phạm sai lãm về văn thư, hợp đông mà bị liên luy.
+0.346	0.310	0.310	Tượng ở người: nhân viên kể toán, nhân viên phục vụ.
+0.346	0.290	0.300	Tượng ở sự việc: hưởng thụ, câu học, thích biểu hiện.
+0.346	0.269	0.349	Tượng ở vật: hồ phun nước, suối nhỏ, con dấu, ăn, chỉ phiếu.
+0.305	0.247	0.056	văn kiện.
+0.346	0.226	0.351	Tượng ở đất: cửa hàng bán áo quản, quản ăn tự chọn (tự phục)
+0.305	0.204	0.144	vụ), tiệm bán nông được.
+0.344	0.182	0.285	Tượng ở bệnh: bằng quang, bệnh ở nửa thân dưới.
+0.346	0.162	0.087	Màu sắc: vàng.

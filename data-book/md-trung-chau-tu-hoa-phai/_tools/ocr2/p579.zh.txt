@@ -1,0 +1,39 @@
+0.308	0.919	0.387	Lim huing luong, neu t5 hop sao 6 cung phic dic （dai vin hay iuru
+0.305	0.897	0.392	nien］ khong tot. phai tri mit quin binh, lh chi vE EQ 6 moi truing
+0.305	0.875	0.390	liam viec co chi s6 thaip, e ring ning luc cing thieiu, ciing c6 the mai
+0.305	0.854	0.390	Iruing lam vifc thittus do in dinh, hokc ngu6in tai chinh thietu Sn
+0.305	0.832	0.390	dinh: neu lujn ve "tair （uifn）， co the su on dinh cia ngudn taf chinh
+0.305	0.810	0.059	bi phs vo.
+0.346	0.788	0.277	Neu muin luin ve ten khong phal do lhm
+0.623	0.790	0.072	vitc mi c
+0.305	0.768	0.390	duoc'"， holc "tien hop thc'， hoanh tai"， thi pham vi luin gidi qua
+0.308	0.746	0.387	Jom, hlu nhu cic oung dfu c6 th thinh khoi nguon! Trong do，
+0.308	0.722	0.387	phuong ph.ip dodn nhanh dom giin nhit lh, xem cung phi Hoa Loc
+0.308	0.700	0.387	va phi Hda Ki co rhip "ngi cung' hay khing: nhumg khong thef chi
+0.305	0.680	0.390	dun vho diy roi lifn dua n doin dinh, mi cin phai dya theo l dem
+0.305	0.657	0.390	theo chifu thuin hay theo chifu nghich xem nhip vio cung nbo de
+0.308	0.633	0.385	dodn dinh huin tuong phi hoa nay co tai iot hay kiong, tai Ioi nhieul
+0.305	0.613	0.387	hay it. Ngodi ra, nfu phi Hba Lfe va phi H6a Ki dfu khong nhip
+0.305	0.591	0.390	“ngh cung"， cing co the co thi boi BSn tal, chi lh co dupc thi loi mai
+0.305	0.567	0.390	hay khong, difu nay phai xem qus trinh phi hoa trung gian va cung
+0.305	0.547	0.390	mring ditp （gica nguyin cuc voi dai vin, hofe gitra dal vin voi lunu
+0.305	0.525	0.033	nitn），
+0.344	0.503	0.351	Vi viy, quan sat tinh hinh ti phi cia mot ca nhin, khing thel
+0.305	0.483	0.387	Liy mot cung don thufin dE dodn dinh, cing khong the don thuin
+0.305	0.461	0.387	ding phi hoa de gili thich, mi con thim vho d6 cic yfu 16 nhu. tholl
+0.305	0.439	0.387	gian thay doi, con duing thi loi diin quan nitm tich Iay va teu xai，
+0.305	0.418	0.390	msi co the mang cac sao, th hoo dE hujin giti thich thinh tirh trang
+0.305	0.396	0.387	thuc te co thi loi hay khong, co thE trto ln ting Lop ngubi gibu col
+0.305	0.375	0.387	hay khdng. NEu chi don thuin Iy "Ti Vi Thitn Phu nhap cung
+0.305	0.354	0.390	din trach liEn nbi lh c6 tifn, hole thiy H6a Lic & cung tai bach thi
+0.305	0.332	0.387	dodn lh ngubi co tien, v.v. thi qus thitu sot, va cing qus don giin，
+0.305	0.308	0.387	khong phi hop sy phirc tp cia doi nguot, mh cin vin dung khong
+0.305	0.290	0.180	hat cing ning cia Tir Vi Diu ss
+0.349	0.266	0.344	Cic seo lien quan dih tai phi la Thien Phi, Va Khic, Thal
+0.308	0.246	0.382	Am, Lic Ton: lic cic sao niy tpa thi cung dien trach la ngim bio si
+0.305	0.224	0.387	giiu co. Neu cung dien trach aia ban co cic sao nay, nhumng hifn tail
+0.305	0.202	0.387	bon van con kh5 so, rit co the wi thoi co chura dein, xu thi cia win
+0.305	0.180	0.387	trinh chua vho giai doon bang phing, nhung vin may nay co dein
+0.305	0.160	0.387	hay khong thi phai xemn xet phai hop vi chc phuong dien khic，
+0.305	0.116	0.077	THE× COLISS
+0.667	0.111	0.023	579

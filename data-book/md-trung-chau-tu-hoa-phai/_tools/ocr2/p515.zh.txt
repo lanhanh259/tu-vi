@@ -1,0 +1,35 @@
+0.349	0.918	0.346	Neu noi cung minh dai bifu "ta'， vay cung phu the la cung
+0.308	0.897	0.387	chi vi ngubi phbi ngiu, nhung xin cho quen, menh bin la cia ca
+0.308	0.877	0.387	nhan "ta"， cho nen "ta" lh chi the cia "ngubi phoi ngiu" trong cung
+0.308	0.854	0.385	phu the, la vai chinh cia cac tinh huuiing xay ra trong cung phu the
+0.308	0.833	0.387	cho nin tinh chat cia chc sao o cung phu the la so sanh va quy chieu
+0.308	0.811	0.387	vE cung minh ma sinh ra. Lay truing hop Thien Dieu roi vio cung
+0.308	0.788	0.387	plu the Lamn vi du, se co tinh chit cin Thitn Ditu hon cung menh，
+0.308	0.768	0.387	nfu chc sao o cung menh lh logi bdo thi, vay nguoi phoi ngau cia ho
+0.308	0.749	0.387	ire dep hon; neiu duong su vin rit phong hunu vay ngubi phoi nglu
+0.308	0.726	0.387	se cing quytin ri hon, tic lh xem cic sao o cung minh mi quyet dinh
+0.308	0.704	0.387	mirc d6 “Thien Ditu"： cho nin Thien Ditu o cung phu the cing co
+0.308	0.682	0.387	thE bifu thi ngubi phsi ngiu rit dop vh quyth ri, duyin voi ngubil
+0.308	0.662	0.387	chung quanh kha tot. NEu che sao 6 cung minh von rat phong Iunu
+0.308	0.638	0.387	vay Thien Ditu d cung piu the co the se dan dih tranh chiip, rkc roil
+0.308	0.618	0.387	trong tinh cam, thong thuing nguoi ta noi diy lh minh cach "nhl
+0.308	0.596	0.387	hon". Vi viy lGc luin gial menh bin cin phli thin trong xem xet.，
+0.308	0.574	0.387	khong duoe he thaly Thien Diku o cung phu the thi lifn phin "nhi
+0.346	0.530	0.349	Lic Thitn Difu o cung phu the, thuing thubng se lh tral tai
+0.308	0.510	0.387	gli sdc kit hop, day lh khii luin suy nguoe tir tinh chat cia Thien
+0.308	0.485	0.387	Dieu d cung phiu the quy chifu vE oung mfnh. Thong thuring, bat
+0.305	0.463	0.387	Iuin Thitn Ditu o cung menh hay cung phu the, trube khi ket hoe
+0.308	0.441	0.387	dfu co kha ning di timg trai qua mdt cufc tinh, nhung "c6 nen cho
+0.308	0.419	0.387	anh iiy （hay co iy） bitt cfu chuyin tinh trube hin nhin cia minh hay
+0.308	0.397	0.385	khong" Ia mot viin de khi trong dpi. Thing thuing phu ni se cho
+0.310	0.377	0.382	ring nin noi thuc qus khi ais mninh mdt la dE tim hin duoc thoall
+0.308	0.355	0.387	mai, hai la de doi tuong thay durpe sur chin thinh cia minih, ring
+0.308	0.332	0.387	minh rat ki vong dugc harh phic trong tuong lai. Nhumg Lam rhur
+0.305	0.310	0.136	vay la dat auroc hoi loml
+0.349	0.288	0.346	Bat lujn chuyen gia tur viin tim li hin nhin phan tich the nio，
+0.308	0.266	0.387	cing bat ke doi tuong tot den diu, thi uyin chuyin che gifiu vGi
+0.308	0.244	0.387	thien j deu la thi doan cain thiet, xin dimg dE vu "dat cupe" nay chiu
+0.305	0.221	0.390	thir thach cia thoi gian! Di doi tuong c bung ds ring riail, cing se bi
+0.305	0.202	0.387	mot cai bong mio amn anh, rat co the sau niy se thanh d5 "mai Nia"
+0.305	0.178	0.387	Hic xay ra chuyen khing vul, vi vay nguil cung mfnh co Thiin Ditu
+0.305	0.157	0.192	cain phai can nhac that thin trong

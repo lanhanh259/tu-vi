@@ -1,0 +1,31 @@
+0.346	0.919	0.244	6.3.32. Diu lh nguy co trong tinh duytn？
+0.346	0.875	0.349	Trong tinh yeu va hon nhin co rat nhieu nguy co, khong
+0.305	0.855	0.390	chuyen nhat trong tinh yiu thuing thuing la nguyin nhin I6m nhat：
+0.305	0.833	0.390	vi bin ron Lam vife ma thitu sot trong vife vun dip tinh cam vo
+0.305	0.811	0.390	chdng cing la khuyet difm nghiem trongs vi ting thieiu tien bac ma
+0.308	0.790	0.382	vo choing tranh cai suot ngiy, cang tranh cail thi cang lam cho ha
+0.305	0.771	0.387	ngubi khong thly duoc vitn cinh tuong Lal. Nhimg hitn tuong, kil
+0.305	0.751	0.390	tren dfu c6 the chn cir vio minh ban df dokn ra dfu mai, som biet
+0.305	0.727	0.390	nguy co trong tinh yeu va hon nhin cia minh dE ding cam doi mit
+0.305	0.707	0.256	nhdm tim ra chon Iua t5i nhat cho ch d0i bin.
+0.349	0.662	0.154	Cung menh vo chinh diru：
+0.349	0.640	0.344	Thuong thay hitn tuong ket hon mufn. Neu chua deh tuol
+0.305	0.620	0.390	trung nien mi gip ngubi via g, vi chua hifu biet ve trdch nhifm, cho
+0.305	0.596	0.390	nen de xay ra su kien thay dos trong tinh cam, day cung khong phas
+0.305	0.576	0.085	la ngiu nhien！|
+0.346	0.532	0.146	Cung thien di c6 Hoa Ki：
+0.346	0.512	0.349	Gidng nhur bi loi nguyin, tinh yfu dsu tien kho mi co kit cuc
+0.305	0.490	0.021	t0t
+0.346	0.446	0.169	Cung phu the vo chinh difu
+0.346	0.423	0.349	Nhin cao qus, nin rit kho gip ngubi thich hop. Minh too
+0.305	0.401	0.390	khong cich nio sing voi mit ngubi cho den cubi cung: nguoi ban
+0.305	0.379	0.390	doi lic menh tgo I6m tuGi thuong thuing khong phai lh ngubi ban
+0.305	0.357	0.144	doi lic menh tgo cin tre！
+0.346	0.313	0.138	Cung phu the co Di Le
+0.346	0.291	0.349	Doi voi menh tao, hon nhin lh mot thir trin tro va phien luy.
+0.305	0.269	0.328	Mau ngubi niy thuong than tho va cim khki ve hin nhin.
+0.346	0.226	0.349	Cung menh co Cu Mon dong cung voi Kinh Duong hay Da
+0.305	0.205	0.282	La, hoic ding cung voi Hoa Tinh hay Linh Tink
+0.344	0.182	0.351	Phai can thin de phong cam bay tinh yeu; co the ban co ngubi
+0.305	0.160	0.369	thtr ba, hofe c6 ngubi thir ba xen vao cufe siing hon nhan cia ban.
+0.305	0.113	0.079	THIEN CO LUAN

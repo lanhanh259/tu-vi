@@ -1,0 +1,32 @@
+0.203	0.937	0.131	• Vin Khtc
+0.209	0.924	0.640	Van Khuc cung ua co Cu Mon dong do.chu ve hao ton nux
+0.132	0.900	0.686	bot thi co tha kiem durgc tien;con lai luan giongnhu Van AuonB
+0.204	0.855	0.285	•Thien Khoi, Thien Viet
+0.209	0.835	0.641	Chu ve co dugc tien bac nho gan gui bac quyen quy; cing
+0.129	0.810	0.724	chi vE nho hoin carh Khnsch quan thay doi hogc cong i thay ds
+0.132	0.785	0.349	nguyen tac ma co dugc tien bac.
+0.209	0.740	0.201	-Ta Phu,Hiru Bat
+0.211	0.720	0.641	Chi ve duoc ngvoi ta giup sirc, hoic dugc de bat, trong dung
+0.133	0.691	0.209	ma kiem dugc tien.
+0.207	0.649	0.240	-Kinh Duong, Da La
+0.211	0.625	0.641	Thong thuong deu chi vE canh tranh. Them Thien Hinh, Hx
+0.133	0.602	0.719	Ki Dai Hao, chii ve vi tranh gianh quyEn lgi ma hao tan tien bac, nen
+0.133	0.578	0.723	rat ngheo. Nhumg neu Kinh Durong gip Hoa Tinh, trai lai se chu ve
+0.133	0.554	0.171	co duroc co mat.
+0.207	0.508	0.257	- Hba Tinh, Linh Tinh
+0.211	0.484	0.645	Thong thurong chi ve thi phi. Hba Tinh, Linh Tinh nhip
+0.136	0.460	0.719	mieu, con chi va hoanh phat hoanh pha; neu lac ham, thi kiem ten
+0.136	0.438	0.273	mot cach vat va, cuc kha.
+0.211	0.414	0.643	Neu co sat tinh hoi hop, lai gap them Dia Khong, Dia Kip
+0.133	0.389	0.721	cac sao hinh, ki, thi chi vE ngheo deh do khong cd manh dat cam
+0.136	0.370	0.043	dii.
+0.209	0.320	0.205	3.3.6.Cung kit ach
+0.209	0.294	0.645	'Tam phurong ti chinh" cia cung tat ach la cung Phumiu.
+0.133	0.270	0.723	Cung huynh de va cung ditn trach. Ta hop tinh he niay la do tor
+0.133	0.249	0.723	chE do dai gia dinh, benh t rat d& lay nhiem, them vao d6, d xim
+0.133	0.223	0.723	Phong kien ca dai thanh vien cia gia toc ma pham vji tuom
+0.133	0.199	0.724	thurong co the lien luy den ngudi than,vivay to hop tam phuongw
+0.132	0.180	0.377	chinh nay co mot y nghia dac thi.
+0.211	0.153	0.643	Hoan canh xa hoi hien dal tuy da bien doi, nhumg cung t
+0.133	0.130	0.722	ach hoi hgp voi cung Phu mau ding de xem benh di troven, vaht
+0.132	0.088	0.241	KHAM THIEN GIAM BI CAP

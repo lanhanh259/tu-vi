@@ -1,0 +1,36 @@
+0.219	0.918	0.565	cing da cim dong: nhumg hanh dong sau khi cim dong Iin gil Diy
+0.219	0.895	0.383	cing la de tai dang tim hieu va cing rat thi vi！
+0.271	0.875	0.517	Tom lai, cung menh ty Hoa Loc la co ham y mubn dung hop
+0.216	0.852	0.572	hai trang thai khdc nhau, nen co tinh nhu, giau cam tinh, thai do than
+0.216	0.830	0.572	thiet hien hoa, hoi co chit gin doi be ngoai va che gifu tinh cam thin
+0.216	0.808	0.149	trong long minb.
+0.279	0.763	0.257	（2） Cung menh tu Hoa Quyin：
+0.279	0.743	0.506	Cung menh t Hoa Quyen Ia chi quan, manh me, cing ran，
+0.216	0.720	0.572	tich cuc hanh dong, bitu hifn the manh cia "chi toi™； con kh6 thoa
+0.219	0.698	0.565	hiep. cho nen khi gip chuyin se de xay ra tranh chiip, cai va ven
+0.219	0.678	0.569	nguoi ta. Co cht t hioa Quyin cang hoi gibing nhu "dia Joi"， khong
+0.216	0.655	0.572	dung phai no thi binh an vo sur, con co the duy tri sur yen 6n, thanh
+0.216	0.632	0.572	tinh, nhung mot khi dung dEn quyin loi ch nhan thi khong xong.
+0.216	0.610	0.572	Hoa Quyitn Inam sinhl o cung menh Ia blim sinh di co, nhin bieu
+0.216	0.588	0.572	hiin b ngoil co cim giic uy nghiim va ton qug: con cung menh tu
+0.216	0.567	0.576	Hoa Quyen, lic gdp chuyen si co khuynh huong loi ki "nguoi khong
+0.216	0.547	0.216	viminh, troi trudstdier，
+0.271	0.522	0.517	Hoa Quyin ［nim sinhj la tich auc, chi dong: con cung menh
+0.219	0.500	0.569	Iur Hoa Quyitn Ia vi lpi ich hay guyin Joi nio do ma daing chm tien
+0.216	0.478	0.572	toi, bait ke an nguy bin than. Doi tuong cu the cia Hoa Quyin Inam
+0.216	0.455	0.572	sink］ Ia loi noi co g vi siu xan: con cung menh tur Hoa Quytn Ia chi
+0.216	0.435	0.576	vie: trong doi vin tha nhit, ldc menh too con tho fu da bieu hien tinh
+0.216	0.412	0.572	phach I6i, thich ra oal, lic vio dal vin thir hai, neu can cung dai vin
+0.216	0.390	0.572	phi t hca khong nhap cung menh cia thien biar, thi khong co luc
+0.216	0.368	0.572	tao tac, nhung ldic cung menh cuia thien ban bitn thinh cung tai bach
+0.216	0.347	0.576	cia dai van, cung quan Ioc cia dai vin, hay cung thien di cia dai
+0.216	0.323	0.576	vin, thi nhat dinh se phat huy tic dung cia tyr H6a Quyient Vivay.
+0.216	0.302	0.576	tit nhien Juc tgo tic tranh cuong hifu thing se phat tac ocung quan
+0.216	0.280	0.387	IGc cia dei vsn hoac cung tai bech cia dai vin.
+0.275	0.258	0.517	“Ngi cung" tu hoa li bifu hign cua "co che phong ve". trong
+0.219	0.237	0.565	d6 tur Hoa Quyin la tich aurc va kich liet nthat, chi can gap mot kich
+0.219	0.215	0.569	thich nho nio d6 diu c phin img manh mi, dtr doi. Vi du cung
+0.216	0.193	0.572	menh co H6a Ki Inam sinh］， ma can cung menh khien sao H6a Ki lai
+0.216	0.172	0.572	tv Hba Quyien. Binh thuing ngubi c6 H6a Ki ［nam sinh］ thu menh
+0.216	0.148	0.569	din gAp hoin cainh kh&e liet cing se an nhan ma khong phin khing
+0.216	0.105	0.156	KHAN THIEN Bi NGHE

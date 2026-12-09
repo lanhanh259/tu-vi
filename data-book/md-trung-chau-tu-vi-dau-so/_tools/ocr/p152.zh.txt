@@ -1,0 +1,33 @@
+0.207	0.937	0.156	-Nguyet Dirc
+0.209	0.915	0.456	Hba giai hung hai, tro cat. Chu vE nhan tir.
+0.207	0.891	0.158	•Truong Sinh
+0.209	0.868	0.637	Chi vE sinh soi phat dat. Rat ua co Thien Cu ding do, chi va
+0.131	0.845	0.304	thi trl. Khong sg cac sat tinh.
+0.207	0.823	0.117	- Moc Duc
+0.209	0.800	0.639	Chi va dao hoa, nhap cung phu the thi chi vE hba hup hanh
+0.133	0.777	0.222	phuc, ki ocung Dau.
+0.207	0.756	0.125	• Quan Ddi
+0.209	0.732	0.641	Chi vE hi khanh （chuyen mimg）. Lol vE quan khanh （chuyen
+0.133	0.711	0.719	mimg thang quan tieh chirc）， Igi vE quan Ibc. Ua d cung menh hay
+0.133	0.687	0.116	cungthan.
+0.207	0.667	0.131	- Lam Quan
+0.209	0.645	0.542	Chi ve hl khanh （chuyen mimg）. d12 cung dEu cAt.
+0.207	0.623	0.134	-DE Vurgng
+0.211	0.602	0.497	Chu ve phAch Iuc va thii chat.diz cung diucat
+0.209	0.576	0.062	• Suy
+0.211	0.556	0.474	Chi vE suy sup, hu hbng vh din dan suy tan.
+0.209	0.534	0.079	-Benh
+0.214	0.510	0.191	Chi va benh yeu.
+0.209	0.488	0.055	- Tir
+0.213	0.465	0.645	Chi va khang co sinh kht; ki nhap cung menh,cing ki nhlp
+0.136	0.442	0.388	trudc hay sau cung menh mot cung.
+0.211	0.419	0.060	•MO
+0.216	0.398	0.641	Chi vE luc ngfm. Ua vao cung tai bech va cung sy nghltp.
+0.136	0.374	0.411	Bat lgi dai voil Hba Khoa, Hba QuyEn.
+0.211	0.350	0.088	-Tuy熱
+0.215	0.328	0.165	Chi vE co dtc.
+0.211	0.306	0.074	•Thai
+0.215	0.282	0.641	Chi vE them vinh du. Ki khbng vong, khong ua var vin
+0.138	0.255	0.080	vugng.
+0.211	0.234	0.103	•During
+0.215	0.213	0.410	Chi vE nubinaing. d 12 cung deu loi.

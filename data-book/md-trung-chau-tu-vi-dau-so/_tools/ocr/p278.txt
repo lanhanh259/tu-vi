@@ -1,0 +1,37 @@
+0.209	0.937	0.548	Thiên Đồng lạc hãm gặp sát tinh, chi có một con trai.
+0.211	0.914	0.643	Thiên Đồng, Cự Môn, chủ về có ba người con; thêm tứ sát,
+0.133	0.892	0.719	Địa Không, Địa Kiếp, chủ về có một người con. Nếu có thêm Hóa Ki.
+0.133	0.870	0.721	Đại Hao, chủ về con cái nhiêu bệnh tật, nạn tai, phá tán, hao tài, vẽ
+0.133	0.849	0.715	sau còn bị hình khắc; nên cho làm con nuôi người khác, hoặc ở riêng.
+0.211	0.826	0.641	Thiên Đồng, Thiên Lương, chủ về sinh con gái trước sinh con
+0.133	0.803	0.368	trai sau là thuận, con cái hai người.
+0.211	0.781	0.645	Thiên Đồng, Thái Âm ở cung Tí, chủ về có năm người con,
+0.136	0.758	0.717	nhiều gái, ít trai là quý; ở cung Ngọ, chủ về có hai người con, cũng
+0.136	0.735	0.719	nên sinh gái trước. Có thêm Thiên Hình đồng cung, chủ về con bị
+0.136	0.713	0.717	phá tướng hoặc xa cha mẹ: gặp thêm sát tinh, nên xin con nuôi, còn
+0.136	0.692	0.271	chủ về con cái hướng nội.
+0.211	0.648	0.160	(6) Liêm Trinh
+0.214	0.624	0.639	Liêm Trinh rất ưa tương hội với Thiên Phú, chủ về sinh quý
+0.136	0.601	0.209	tử, có ba người con.
+0.214	0.579	0.643	Liêm Trinh Hóa Kị, chủ về con cái nhiều nạn tai tật bệnh,
+0.136	0.556	0.199	hoặc bị phá tướng.
+0.214	0.535	0.641	Liêm Trinh hội Thất Sát, Phá Quân, Tham Lang, chủ về con
+0.136	0.512	0.218	cái bị "hình thương"
+0.214	0.490	0.639	Liêm Trinh hội tứ sát, Địa Không, Địa Kiếp, Thiên Hinh, chủ
+0.136	0.469	0.168	về xin con nuôi.
+0.213	0.445	0.639	Liêm Trinh lạc hãm ở cung tử nữ, gặp cát tinh, cũng bị "hình
+0.135	0.423	0.101	thương".
+0.214	0.401	0.641	Liêm Trinh độc tọa ở cung miếu vượng, chủ về một trai một
+0.135	0.379	0.610	gái; ở cung bình, có một trai; ở cung hãm, chủ về có "khắc"'
+0.214	0.356	0.639	Liêm Trinh, Thiên Phú, chủ về có ba người con, còn có quý
+0.137	0.334	0.715	tử, con cái tính tình cấn thận, trung hậu, văn nhã; gặp Văn Xương,
+0.137	0.312	0.715	Văn Khúc, chủ về con cái phát quý, nhưng không chủ về phú. Nếu
+0.135	0.289	0.473	có Văn Khúc đồng độ thì chủ về "hình khắc".
+0.215	0.266	0.635	Liêm Trinh, Tham Lang, chủ về ít con trai; thêm cát tinh cũng
+0.135	0.244	0.715	chi có hai người. Gặp thêm Văn Xương, Văn Khúc, chủ về thông
+0.138	0.222	0.643	minh, nhạy bén. Gặp thêm sát tinh thì chủ về cơ thể hư nhược.
+0.215	0.200	0.635	Liêm Trinh, Thiên Tướng, chủ về có hai con, con cái trung
+0.136	0.176	0.318	hậu, có thê giữ gìn gia nghiệp.
+0.215	0.157	0.635	Liêm Trinh, Thất Sát, chủ về cô độc; Hóa Kị mà thêm cát tinh,
+0.138	0.111	0.232	KHÂM THIÊN GIẢM BÍ CÁP
+0.801	0.110	0.043	281

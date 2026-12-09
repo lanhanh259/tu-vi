@@ -1,0 +1,56 @@
+0.209	0.938	0.140	- Dich nghia：
+0.214	0.917	0.637	Ta Phu, Thai Duomng, Thai Am, Tham Lang, Vi Khic tu hop.
+0.138	0.896	0.483	chi ve suot ddi nhieu lpi loc va cd thanh danh.
+0.211	0.871	0.113	-Chu giai：
+0.214	0.851	0.300	Hoa Ki thi khong ding cach.
+0.211	0.805	0.154	- Nguyen vin：
+0.218	0.785	0.228	左辅守夫妻，人定二婚.
+0.216	0.763	0.357	Ti Phu thi phu the, nhan dinh nhihon.
+0.255	0.739	0.095	hnghia：
+0.218	0.718	0.630	la Phu thi cung phu the, ngudi nay co hai lan ket hon. （Xem
+0.138	0.697	0.103	hinh 227）
+0.211	0.674	0.117	-Chigiai：
+0.218	0.653	0.634	Gip cac sao sat, ki thi chi ve "tir bier"； gip Hba Tinh, Linh
+0.140	0.633	0.183	Tinh thi"sinh li".
+0.150	0.589	0.060	TAT ACH
+0.294	0.589	0.107	TI TAI BACH
+0.444	0.589	0.045	NGO
+0.491	0.589	0.064	TUNG
+0.795	0.589	0.049	THAN
+0.150	0.577	0.076	ThalAm hdm
+0.324	0.577	0.119	Tham Lang vmg
+0.501	0.577	0.105	Thile Bdag ham
+0.501	0.565	0.082	Cy MBa ham
+0.674	0.552	0.049	TA Pau
+0.142	0.522	0.074	THIEN DI
+0.269	0.519	0.380	THh Sinh git Than, ngay 5, thdng 5, nfm Nham
+0.675	0.521	0.085	HUYNH DE
+0.801	0.523	0.045	DAU
+0.144	0.510	0.105	Tlta Phimitu
+0.144	0.497	0.121	Liem Trinh wromg
+0.320	0.504	0.138	（Dln, Ngo, TuAt）
+0.676	0.510	0.113	Tadl Deroog nhan
+0.674	0.498	0.119	Talen Luong hinh
+0.322	0.489	0.265	GAp sat tinh, Hba Ki chi ve rir bier
+0.140	0.453	0.086	GIAO HINU
+0.273	0.454	0.041	MAO
+0.676	0.454	0.051	MBNH
+0.801	0.456	0.045	TUAT
+0.673	0.443	0.095	Thlisa mid
+0.674	0.430	0.045	Ba La
+0.148	0.385	0.074	SUNGHIEE
+0.275	0.387	0.147	DAN DIEN TRACH
+0.452	0.387	0.127	SU|PHGC DUC
+0.647	0.387	0.105	T PHVMAU
+0.148	0.373	0.084	Phd Quln han
+0.499	0.375	0.078	Ta Vi bhh
+0.673	0.376	0.095	ThiaCebinh
+0.452	0.313	0.080	H.227
+0.207	0.267	0.161	-Nguyen vin：
+0.216	0.246	0.232	右弼守夫妻，人定二婚.
+0.224	0.225	0.361	*m Bat thii phu the, rham dinh nhihon.
+0.238	0.201	0.120	jch nghia：
+0.211	0.182	0.634	Hiru Bat thii phu the, mang co hai lfn ket hon. （Xem hirh
+0.136	0.156	0.051	228）
+0.142	0.122	0.226	SHAM THIEN GIAM BICAP
+0.795	0.119	0.043	s9S

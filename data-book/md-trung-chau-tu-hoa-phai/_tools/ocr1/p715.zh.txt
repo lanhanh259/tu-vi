@@ -1,0 +1,32 @@
+0.216	0.920	0.580	menh cua thien ban, hung tinh cia no si ngang voi cung tai bach cia
+0.216	0.898	0.580	dai vin oo Hba Ki xung cung tai bach cia thien ban. Ngoai ra, xin
+0.216	0.873	0.580	dimg bo qua sirc anh hurong cua tam hoa khac. Vi du nhu Hoa
+0.216	0.853	0.580	Quyin cia dai van nhap cung c6 Hba Lic ［nam sinh）， luru nien den
+0.216	0.830	0.416	cung han nay, day la nam thuc hien nguyen vong.
+0.275	0.808	0.520	Vi du, ong A thi menh o cung Hoi, trong cung co "Liem
+0.216	0.785	0.576	Trinh, Tham Lang” toa thi; cung phu the d Diu, co Thien Phi ding
+0.212	0.765	0.580	cung voi Hba Tinh （ong A la sinh vao git Ti, thang Hoi）. Trong cung
+0.212	0.742	0.580	phu the c6 Hoa Tinh Ia turong trung cho si khdng cht khong thoa
+0.212	0.720	0.580	ding cia menh chi doi voi ngubi phai ngau （Thien Phi la dai bieu
+0.212	0.698	0.572	cho nguoi phoi ngiu）. Hoa Tinh co thudc tinh nga hanh la hoa
+0.212	0.677	0.576	Thien Pha thu6c th5, hoa sinh tha, cho nen ngubi phSi ngau can phail
+0.212	0.653	0.580	biet tur lip tur cuong. Xet d gde do khac, dhy Ih ngubi phai ngau co
+0.212	0.630	0.580	tinh thin chiu dung: duong nhien, noi ve moi tuong giao voi "Liem
+0.212	0.610	0.580	Trinh, Tham Lang”， thi Thien Phi co tinh chat "thu vao" kha ving
+0.212	0.587	0.580	ving. d day chua xet din thc dung cia ti hoa vd chc sao o cung
+0.212	0.563	0.387	phac dire （la cung vi khi s6 cia cung phu the）.
+0.740	0.523	0.041	TuAl
+0.297	0.455	0.230	THINOwAsiak nim 1005（AiMte）
+0.751	0.455	0.033	DAD
+0.316	0.387	0.037	MAO
+0.747	0.387	0.037	TUAT
+0.219	0.317	0.082	DIEN TRACI
+0.331	0.318	0.089	MAN ric oe
+0.758	0.318	0.022	won
+0.480	0.248	0.045	H.47
+0.275	0.205	0.513	Vi du, ong A sinh nam 1975 （At Mao）， tir hoa ［nam sinh］ Ia
+0.216	0.183	0.572	Thien Co Hoa Loc, Thien Luong H6a Quyin, Tir Vi H6a Khoa, Thai
+0.216	0.160	0.572	Am Hoa Ki. O cung tat ach （cung Ngo） thiy Thien Co Hoa Lic toa
+0.212	0.137	0.576	thi （xem hinh 47）. Cung tat ach ia cung vi luan doin IQ, dua vao
+0.216	0.092	0.033	716
+0.494	0.098	0.294	TRUNG CHAU TIVI DAU SO .TU HOA PILAI

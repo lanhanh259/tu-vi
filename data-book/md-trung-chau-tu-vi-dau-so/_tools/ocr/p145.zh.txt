@@ -1,0 +1,37 @@
+0.209	0.938	0.431	Ki cac sao hung; ki d cac cung Thin, Tuat.
+0.207	0.916	0.604	Cat thi chi vE quyen uy; hung thi chi ve gay go, kich liet.
+0.205	0.891	0.123	• Pha Quan
+0.207	0.871	0.647	Li sao cua Bic Dau; am thiy; hoa "hao"； chi hoa phic; quan
+0.133	0.846	0.265	ve chong, con cai, no bGc.
+0.207	0.826	0.649	Ua cac sao cat, wa nhat la Tir Vi. Ua d cac cung Thin, Tuat，
+0.133	0.801	0.187	Siru, Mui, Ti, Hoi.
+0.207	0.781	0.520	Kicac sao hung; kib cac cung Ti, Ngo, Mao, Dau.
+0.207	0.758	0.538	Cat thi chi ve cuong nghi, hung thi chui vE hao tan.
+0.205	0.711	0.183	3.2.2.Phy ta dieu
+0.203	0.687	0.140	• Van Xurong
+0.205	0.667	0.653	La sao cia Nam Dau; duong kim; chi khoa cur, cing chi ve
+0.131	0.642	0.094	gibi van.
+0.207	0.621	0.509	Ua cac sao cat. Ua d cac cung Thin, Ti, Dau, Siru.
+0.207	0.599	0.489	Ki cac sao hung. Ki d cac cung Dan, Ngo, Tuat.
+0.205	0.576	0.651	Cat thi chi ve cao thurong. thanh nha; hung thi chi vE thich
+0.131	0.552	0.226	phain son, trang diem.
+0.203	0.532	0.127	-Vin Khiic
+0.205	0.509	0.651	La sao cia Bic Dau; am thiy; chi vE thi ci; cing gioi bien
+0.127	0.485	0.057	luan.
+0.205	0.463	0.287	Ua va ki giong Vin Xuong.
+0.205	0.440	0.643	Cat thi chi vE gibi nbi nang; hung thi chi vE kheo ngwy bifn.
+0.201	0.418	0.097	• Ta Phu
+0.205	0.395	0.651	La sao cia Trung Thien; duong thd; chi tro luc, thi hanh
+0.131	0.374	0.119	menh Ienh.
+0.205	0.350	0.653	Ua cac sao cat, khong ua cac sao hung. Ki d cac cung Mao，
+0.131	0.328	0.306	Dau, cac cung con lai deu cat.
+0.205	0.304	0.651	Cat thi chi vE giip ban; hung thi chi vE xam pham, quay
+0.131	0.285	0.070	nhieu.
+0.201	0.261	0.113	- Hinu Bat
+0.205	0.237	0.651	La sao cia Trung Thien; am thiy; chi tro luc, quan menh
+0.129	0.217	0.057	Ienh.
+0.207	0.193	0.651	Ua cac sao cat, khong wa cac sao hung. Ki d cac cung Mao，
+0.133	0.170	0.304	Dau, cac cung con lai dEu cat.
+0.207	0.148	0.513	Cat thi chi vE trg lurc, hung thi chi vE gianh giat.
+0.129	0.101	0.041	148
+0.466	0.104	0.390	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

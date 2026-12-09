@@ -1,0 +1,37 @@
+0.207	0.933	0.646	Luru nien Mau Than, thang 10 Quy Hoi, cung no boc cua luru
+0.133	0.911	0.724	nguyet dcung Siru, Tham Lang luong tring Hoa Ki. Ha doc giet chet
+0.133	0.887	0.722	Quang Tu chang phai la khong co duyen co, nhom sao nay la muon
+0.133	0.867	0.724	nhap cung Mui, hoi chieu cung tat ach cia luru nguyet, Tir Hi co chet
+0.131	0.845	0.607	vi trung doc hay khong, cung khong the khong hoai nghi，
+0.207	0.821	0.648	Theo truyen thuyet da sur, sau khi than tin cia Tir Hi ha doc
+0.131	0.798	0.723	giet chet Quang Tu xong, thi so Tit Hi bat nhan se tra hbi, ngay hom
+0.131	0.775	0.724	sau ben ha dGc giet luon Tir Hi. Ti Hi trong cung tat ach cia nguyen
+0.131	0.753	0.724	cuc, va cung tat ach trong han Quy Mui, deu gap nhom sao u6ng lam
+0.131	0.730	0.693	thuoc. Khong biet da sir ding hay la lich str duing？ （Xem hinh 294）
+0.207	0.692	0.076	OngG
+0.205	0.665	0.651	Day la vi du dien hinh ve menh cuc ket giao laim ngudi xaiu.
+0.131	0.642	0.725	Ngudi dan ong nay xuat than trong gia dinh cha mat som, nhumg lai
+0.129	0.620	0.725	co di san du de song qua ngay （ban doc thir tu luan doan cung Phu
+0.131	0.598	0.152	mau cia 6ng）.
+0.205	0.573	0.649	Nhung cung giao hiru trong menh ban lai gap tinh he khong
+0.129	0.552	0.727	lanh: Pha Quan toa thi, hoi Van Xuong ma khong co Van Khic, co
+0.129	0.528	0.725	them Kinh Duong, Da La, Linh Tinh cing chieu, con gap Thien
+0.129	0.506	0.725	Hinh Day la diem co van dE ve phuong difn ket giao ban be, do do
+0.129	0.483	0.517	anh huong den canh ngo cia ban than menh tao.
+0.205	0.459	0.651	Dai han Ki Mao tix 24-33 tuoi, cung giao hiru d cung Than，
+0.131	0.437	0.723	Liem Trinh toa thi, Van Khic Hoa Ki, va lai, con la cuc difn "tam
+0.129	0.414	0.725	sat" cing chieu. Gap Luru Khic Hba Ki d cung phic dic cta dai han
+0.131	0.391	0.723	ma thanh luc hop am hoi, cho nen cing co lien quan den tu turong
+0.131	0.366	0.181	chu dao cia ong.
+0.205	0.346	0.649	Xem xet luru nien, nam Tan Dau （1981）， cung giao hiru cua
+0.129	0.322	0.725	Iuru nien d cung Dan, hoi Van Xuong Hba Ki cia luru nien, va Van
+0.131	0.299	0.724	Khic Hoa Ki cua dai han, lai gip dao hoa tring tring, ban than da
+0.131	0.277	0.724	co Da La, Linh Tinh, con cd them Kinh Duong, Da La cia luru nien
+0.131	0.253	0.724	hoi chieu. Dao hoa da ning ma gip cac sao sat, ki tu tap, day lanim
+0.133	0.230	0.641	vi ra vao ch6n phong nguyet, ket giao ban xau ma chudchoa.
+0.207	0.209	0.650	Nam Nham Tuat （1982）， cung mfnh la "Sat Pha Lang" hoi
+0.133	0.187	0.722	hop voi Tir Vi Hba Khoa va Thien Tuong: con gip them Kinh
+0.133	0.164	0.724	Duong, Da La va Linh Tinh cia nguyen cuc hoi nhap Pha Quan, Da
+0.135	0.141	0.722	Lad aung menh cia Junu nien; thanh t8 hop tinh he co tinh chat phan
+0.475	0.097	0.382	TRUNG CHAUTU VI DAU 8O-TAM HOP PHAI
+0.136	0.085	0.035	718

@@ -1,0 +1,35 @@
+0.308	0.919	0.377	dong, tinh tu tin khd manh, tinh dju dang bitt quan tam cham sic.
+0.349	0.897	0.349	• Thitn Phd: ngubi phoi nghu co ning Iuc lanh dao, cing chi
+0.308	0.875	0.390	ve khong git dugc tifn, tikc ben ngoii manh ma ben trong trong
+0.308	0.855	0.031	rong
+0.349	0.833	0.297	• Thai Am: ngwbi phoi ngiu co tai hoa ve nghe thuit.
+0.349	0.810	0.349	• Tham Lang: nguii phoi ngiu khs ning niu, chi trong virl
+0.308	0.790	0.277	chat, chi tin vao nhing gi sb mo dugc, thiy duoc，
+0.354	0.768	0.338	Cu Mon: ngubi phbi ngiu chi quan, kh6 titp nhin y kiei
+0.313	0.744	0.379	ua nguoi khac, hon nia, de xay ra tranh cil voi nguoi khic, do Cy
+0.308	0.724	0.164	Mon chi vE kh.Siu tai, thi phi.
+0.346	0.700	0.351	•Thien Tubng: tusi the cis nguii phei nghlu chenh Iech kha
+0.308	0.680	0.390	Kom （namn Li hom nia, hoje nir Iim hom nam）. goi la "nghich phbi"；
+0.308	0.658	0.285	ngubi phdi ngiu c6 phic khi vE in ubng, xinh dep.
+0.349	0.635	0.349	• Thien Luong: tudi thc cia ngvbi phbi nghiu chenh Ifch kha
+0.308	0.611	0.390	Ion co hifn tuong "nghich phoi. ua duoc nguoi ta tang bfc, khong
+0.305	0.591	0.103	thich bi phe binh
+0.346	0.567	0.351	• Thit Sit ngubi phdi ngiu khbng ua bi ngubi ta clu thic, do
+0.308	0.545	0.390	Thit Sit lh soo tubng quin ngoti bitn cuong chi vE ngubi phoi
+0.308	0.522	0.226	ngiu kha vat va, gioi giang. khdng y lgi.|
+0.346	0.502	0.349	• Phi Quln: ngubi phbi ngiu khong ua bi ngwbi ta cau thic，
+0.308	0.480	0.097	dim tieu xai tifn.
+0.346	0.456	0.326	•Vin Xuong Vin Khic.nguwbi phoi nghu co sie hip dln.
+0.349	0.433	0.269	• Ta Phu, Hinu Blt ngubi phoi ngiu khs vit va.
+0.349	0.389	0.346	Sao d cung phu the chi hujn vE ch tinh cin nguii phoi ngiu，
+0.308	0.367	0.387	khong lujn cat hung. Neu mufn lujn doin ckch cuc vo ching. chi
+0.308	0.347	0.387	cin ding cung phu the Iam the, ding ti hba o tam phuong quy vEl
+0.308	0.323	0.385	cung phu the thi biel dupc cach cuc cia nguil phbi ngau, noi chung
+0.305	0.301	0.392	phep lusn dodn minh cich nhir thE nbo, thi phep luin doin cach cuc
+0.305	0.279	0.390	cung phu the cing nhu vay. Con cat hung cua cung phu the thidung
+0.308	0.259	0.215	tr hda cia cung phu the df luin doin
+0.346	0.215	0.274	Xem cach cyc cia nguii phbi ngiu nhu thenbo？
+0.346	0.194	0.349	Nhur da thuat o tren phii ding cung phu the la the, ding ti
+0.305	0.172	0.390	hda cia tam phurong quy nhip cung phu tie thi biet dugc cach cuc
+0.305	0.152	0.126	cia ngubi phoi ngiu
+0.667	0.103	0.023	159

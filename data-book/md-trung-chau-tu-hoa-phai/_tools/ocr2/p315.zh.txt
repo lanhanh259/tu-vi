@@ -1,0 +1,35 @@
+0.308	0.919	0.267	dirt khoit; con Van Khic Qug thiy thi diy dua
+0.349	0.899	0.349	Trong tinh difu con c6 su ura ghet （hi ki）， inh hubng dein tinh
+0.349	0.857	0.346	Nhur Vi Khdic la ~ai tinh" rat ghet ghp Dia Khong Dia Kitip.
+0.308	0.837	0.390	Hoa Tinh, Linh Tinh, Hoa Ki: gAp thi tai khi bi hao t5n/vi kem tinh
+0.308	0.815	0.087	chat "co khac".
+0.349	0.793	0.285	Neu Thai Am gip Hia Tinh, Linh Tinh thi cupc xiu.
+0.346	0.771	0.351	NEu Tham Lang ghp Hba Tini, Linh Tinh thi thanh quy cich
+0.310	0.751	0.182	"Hoa Tham" hole "Linh Tham".
+0.349	0.726	0.349	Cho nen su ua ghet cia tinh difu cing khien cho chc sao kit
+0.308	0.705	0.197	hop thanh rhimg cich cuc dkc thi.
+0.349	0.662	0.346	（6） Chc nguyen thc thing dung ding dE dinh tinh ditu manh
+0.308	0.640	0.054	hay yeu：
+0.349	0.618	0.346	Chinh tinh roi vao 12 cung vi die chi, se anh huong din tinh
+0.308	0.598	0.390	cia sao vi Lam soo （tinh difu） thinh marh hay yfu. NEu Thai Duong
+0.308	0.576	0.390	bay vio cic cung Din, MJo, Thin, TL Ngo. Mui, luc cia sao manh, d0
+0.308	0.554	0.390	sing cia sao vuong: tinh cia Thai Duong se phit trifn theo hubng
+0.308	0.532	0.390	tich cuc. Neu Thien Ding o clc cung Thin, Tuat, Sinu, Mui, MSo, Dfu
+0.308	0.510	0.390	Ia binh ham, luc yfu, do sing mo: tinh cia Thiln D6ng se phat trien
+0.308	0.490	0.115	theo hudng tieu cuc.
+0.351	0.466	0.344	Nhung cang khong duoc thay so （tinlh dieu） manh vuong
+0.308	0.444	0.387	lEn cho la cht. Nhu nam menh Thitn Ding thi minh o cung T） hay
+0.308	0.423	0.387	cung Hoi Jh manh vuyne, trhi lai, chi vE cang hubi bltng chim dim
+0.308	0.401	0.156	trong chuyen huing phubc.
+0.349	0.380	0.346	Bin cung Ih, dom tinh se bi inh huing cia chinh tinh 6 doi
+0.308	0.357	0.387	cung: ban cung lh song tinh thi bi anh huong cia chinh tinh khac
+0.308	0.335	0.387	dang ding cung. Noi toon Lail, don tinh thi xem dsi cung. song tinh
+0.308	0.315	0.387	thi xem ding cung. Nhu Tir Vi dbc tpa c oung Ti, bi anh hubng cia
+0.308	0.293	0.387	Tham Lang o cung Ngo. Nhu Tir Vi va Phi Quin ding cung o auing
+0.308	0.273	0.267	Siru, thi bi anh huong kha manh cia Phi Quin.
+0.349	0.249	0.346	Bat luan ia don tinh hay song tinh, gip sao manh dong cung
+0.305	0.227	0.390	hojc o doi cung si giy anh huing din tinh cia so nay. Nhu Tir Via
+0.308	0.207	0.387	cung Ti la ytu, Tham Lang o cung Ngo la manh, Ti Vi bi Tham Lang
+0.305	0.185	0.390	giy anh huing kha marh. Hobc nhu Thitn Co va Thitn Luong ding
+0.305	0.163	0.390	cung o Thin hoie Tuat: Thien Co i Thin holc Tuat la binh nihugs, con
+0.667	0.113	0.023	315

@@ -1,0 +1,36 @@
+0.216	0.920	0.572	finh cam ma anh huing nghiem trong den cach suy nghi va cuoc
+0.219	0.897	0.569	song: con vi dinh den cung phdic duc cia dai van （tic cung menh
+0.216	0.873	0.572	cia thien ban）， nen tam trang cia menh chi thuong thubng se ning
+0.219	0.852	0.569	triu, suy nghi khong thong, khong buong bo duoc phien nio trong
+0.216	0.830	0.572	long! Vi ni hoa phat xuat tir can cung menh cia dgi van tfe dong Jen
+0.216	0.808	0.576	cung menh cia thien ban, cho nen Iic cung mfnh cia lun nien din
+0.216	0.785	0.572	cung. co Hoa Ki ldai vinl. thuimg thuimng su. c6 se xay.mo trong luru
+0.216	0.765	0.572	nifn niy, hon nika, c6 the con nguy den tinh menh, host,lic:cung
+0.216	0.740	0.572	guan loc cua luru nien （cung vi khi so cua sinh manh） tring diep voi
+0.216	0.718	0.558	cung co H6a Ki （dai van） cing la thoi difim cin phai cain thain chi y.
+0.271	0.675	0.517	（2） H6a Ki ［dai vinl o cung quan Ioc cia dei van xung Kich
+0.216	0.653	0.249	cung quan Ioc cia thien ban：
+0.275	0.632	0.513	Trube da de cap, cung quan I0e, la cung vi khl e6 cia sinh
+0.216	0.610	0.572	menh. Ching ta thuing noi “ngur d6 khi s6' di t8n"， trong Diu so
+0.216	0.588	0.569	noi "khi sb" lh noi toi cung quan Joc. Lic khi od cia sinh minh bi
+0.216	0.565	0.569	xung kich, hofc khi s6 bi dinh tre. thi trong del vin ndy phin nhftu
+0.219	0.542	0.569	sigap thir thich khd nghiem ngat. Do d6 Nc Hon Ki Idoivin］ ocung
+0.219	0.518	0.569	quan Ioc cia dai vin tring diep voi cung phu the cia thien bin vi
+0.216	0.495	0.569	xung kich cung quan Ioc cia thien bin, ngoei trir chi ve hodn.canh
+0.216	0.473	0.569	Tam viec khong on dinh, hobc xuat hien nguy co trong sur nghitp, con
+0.216	0.450	0.569	cin phai tinl dein nguy co ve tinh menh. Nhit La lic cung menh cia
+0.216	0.428	0.569	dai vin tring ditp voi cung tt ach cia thien bin hay cung din
+0.212	0.407	0.569	trach cia thien bin, tin sust lien quan din tinh minh cing cao，
+0.216	0.383	0.569	Muon biet nim xiy ra su c6 thi phai xem Hoa Ki ［dai vin］ o cung
+0.216	0.360	0.569	quan loc cua dai vin Ja thugc cung vi nao, ltic luru nien nhap vao
+0.216	0.338	0.569	cung co Hoa Ki Idal vinl （tie curg phu the cia thien bin） thi tan
+0.216	0.315	0.569	suit xay ra su kifn khs cao. Trong cing ditu kien, lic cung quan ke
+0.216	0.293	0.569	cia luru niin tring diep voi cung phu the cia thien bin, thi cung
+0.216	0.270	0.569	quan Igc cua lunu nien cing se chiu anh hurong nhu viy. cho nien
+0.216	0.248	0.569	trong nam nay tan sust xay ra vin de hoin toan nhdm vao cung phu
+0.216	0.228	0.149	the cia thien ban.
+0.275	0.182	0.509	（3） Hoa Ki ldgi vinl o cung no bic cia dpi vin xung kich
+0.216	0.160	0.230	cung no bic cia thien bin：
+0.271	0.137	0.513	Nhu di de cip, cung no boc la dai bieu tong hop cia menh
+0.216	0.095	0.156	KHM THIEN Bi NGHI
+0.747	0.088	0.030	729

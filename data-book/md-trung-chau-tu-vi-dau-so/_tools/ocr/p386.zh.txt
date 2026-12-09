@@ -1,0 +1,37 @@
+0.209	0.938	0.099	（1） Tu Vi
+0.209	0.915	0.645	Tir Vi thi cung phu mau, nhap mieu, ma con hoi cac sao cat，
+0.131	0.892	0.563	chu ve cha me giau sang. ma con khong co hinh khac.
+0.211	0.870	0.641	Neu Ti Vi lac ham, thi cha me co chi kien cuc manh, de xay
+0.133	0.847	0.721	ra su bat dong voi menh tao: gap sat tinh thi chu ve bat hoa. Co ket
+0.133	0.824	0.719	cau tinh he nay o dai han hay luru nien thi cha me co nguy ca bi nen
+0.131	0.803	0.127	tai benh tat.
+0.211	0.781	0.643	Pham Ti Vi d cung phu mau co cac sao Tham Lang, H6ng
+0.133	0.757	0.721	Loan, Thien Hi, Thien Dieu dong do, chi ve co me ke, hogc cha co
+0.133	0.734	0.378	nhi phong hay tinh nhan ben ngoai.
+0.211	0.712	0.641	Neu cung menh gip Hoa Tinh, Linh Tinh doc toa, cung phu
+0.133	0.690	0.721	mau lai co ket cau sao thuat d tren thi co the la con nuoi cia chi bac，
+0.133	0.668	0.721	hoic co cha me "luong tring”. Cha me "luong tring” la g6m cha
+0.133	0.645	0.721	ruot cia menh tao va me ke; hay me ruot cua menh tao va cha
+0.133	0.622	0.723	duong, chir khong chi noi ve con thira tu cua nguoi khac. Co dieu，
+0.133	0.600	0.723	trong tinh trang phirc tap nay, cung phu mau phan nhieu co Ta Phu，
+0.133	0.577	0.721	Hiru Bat, Van Xuong, Vin Khicdong do. （Tinh hinh nay co the ap
+0.133	0.555	0.721	dung cho cac sao khac nhap thi cung phu mau, chir khong noi rieng
+0.133	0.533	0.181	Tir Vinhap thi.）
+0.211	0.509	0.643	Tir Vi thi cung phu mau, co Kinh Durong, Ba La, Hoa Ki，
+0.133	0.487	0.721	Thien Hinh dong do hoic hoi chieu, chi vE hinh khac, cha me bi tai
+0.133	0.464	0.719	hoa bat ngo, hay bi benh ning: d cung phu mau cia thien ban thi chi
+0.136	0.442	0.719	vE lic be da co quan he xa cach voi cha me, cufc doi cing it durgc
+0.133	0.419	0.721	cha me che cho. （Duong nhien ching ta co the mang tinh chat nay
+0.136	0.397	0.719	md rong ra, xem la mot thoi ki khong dusc thurong cap xem trong：
+0.133	0.374	0.659	hoic thuong xay ra viec khong hop y kieh voi co cau quan hat.）
+0.209	0.352	0.643	"Ti Vi, Thien Phi"dong do, chu ve cha me giau sang. ma
+0.133	0.331	0.262	con khong co hinh khac.
+0.211	0.309	0.643	Tir Vi co Pha Quan d6ng do hoic hoi chieu; chi vE tir nho da
+0.133	0.286	0.719	chia li voi gia dinh, neu khong, se co hinh khac, hoac co khoang cach
+0.133	0.262	0.265	biet giira hai doi cuc sau.
+0.209	0.241	0.645	"Tir Vi, That Sar dong do, gap cat tinh hoi hgp, chi vE
+0.133	0.218	0.717	khong co hinh khac, nhumg cha me co uy quyEn, hoac tinh cach
+0.133	0.195	0.717	manh me. Gap cac sao sat, hinh va Kiep Sat, C6 Than thi chi va hinh
+0.133	0.175	0.062	khac.
+0.207	0.152	0.645	"'Tir Vi, Thien Tuong”" dong d6, ua g4p Thien Dirc, Giai Than，
+0.133	0.108	0.234	KHAM THIEN GIAM BI CAP

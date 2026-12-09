@@ -1,0 +1,35 @@
+0.216	0.920	0.572	nor ly tuong: phai dua vao ching, sinh mGi kifmn duroe titn, Bay
+0.216	0.897	0.572	gia xem. nguon tien den, cung tai bach cua nguyen cuc la can Tan，
+0.216	0.875	0.572	Phi Hlea Loc.nhap Cu Mon cung thien di ia.j tuong: menh.tpo.ra
+0.216	0.853	0.572	ingoni kha co lgi: roi lay can Ki chuyEn phi Hoa Ki ntklep Van Khic d
+0.216	0.830	0.572	cung dien trach, tuyen "tur dien" la tuyin dao hoa, cho nen Iuin lec
+0.216	0.808	0.572	chin phong trin kieim tien cua ching sinh,vit menh cach da co ditm
+0.212	0.787	0.052	trifu.
+0.271	0.762	0.513	Na menh Thai Duong thi menh, cung tat ach co Liem Trinh，
+0.219	0.742	0.565	Thiin Tuong: cung thien di co Th Phu, Cu Mon H6n Lfc: cung phu
+0.216	0.718	0.569	miu co Vin Xuong, Thien Khoi: t6ng hop tuong cia ching durong
+0.216	0.698	0.561	nhien co di dieu kien Ia ngubi xinh dep, hon naa ve ding cing cao
+0.271	0.678	0.509	KE din, nir menh Ia ngubi thong minh, nhung khong thuoc
+0.212	0.657	0.576	losi ngubi thich hec hanh. Vicung phu mau cang dung de guan sat
+0.216	0.632	0.569	iri tue cia menh tao: Phh Quan, Van Xuong Hia KiInam sinh） nhip
+0.212	0.610	0.572	cung, Vin Xuong Ia sao hoc hink, Hoa Ki xung.cung fat ach cia
+0.212	0.587	0.572	nguyen cuc Ia cha ve khong thich hoc hanh. Ngoli ma, cung quan I0c
+0.212	0.567	0.576	c Thai Am tu Hoa Loe, tw Hoa Loe chuytin pli Hon Kinhap.cung
+0.216	0.542	0.528	thien di vi xung cung minh, cang chi ve khong thich hoc hich.
+0.271	0.520	0.513	Cung no bec cua nguyen cuc co. Tham Lang t Hoa LGc.
+0.216	0.498	0.572	Tham Lang Ia sao tiru sdc, tu Hoa Loc di theo tuong HGe LAc Inhm
+0.216	0.475	0.569	sinlhl o cung thyin di, tat nhien o ben ngoal rit oo duyen voi ngutt，
+0.212	0.453	0.572	ban be kitu nio cang cd; chuytn phi Hoa Kj nhip cung Plic aic va
+0.216	0.430	0.572	xung cung tai boch, la y nuong: xust phat toe bin thin, mhomg deu
+0.212	0.410	0.264	hao cing I6n, kh6 mh con tien.
+0.271	0.387	0.513	Ni menh tao Juin lac chon phong tran lam vife trong qudn
+0.216	0.365	0.569	bar, it nhat phai dih dai vin thi 4 （32-41 tu6i） moi co dftem rol khoi
+0.216	0.342	0.149	chon phong tran.
+0.216	0.297	0.394	11.12. NAM MENH SINH NAM NHAM NGQ
+0.216	0.273	0.178	Sinh phing bai dia？
+0.275	0.230	0.509	Tiii Vi Phii 大微贼 co cau： "sinh gip bai dia, phat cing chi la
+0.212	0.208	0.576	gin tao bi ngoai”（生逢敗地，终也虛花 sinh piing bei dia, piat di hur
+0.212	0.185	0.572	hor）. Noi "sinh phing bai dja"， tuic la n6i nguei c cung menh 6 b6n
+0.212	0.163	0.572	cung vi dio hoa Ti, Nge, Miio, Diu, cha ve di na luc cing chi duos
+0.216	0.142	0.364	cuc difn "phat cing chi la gia tao be ngoai".
+0.747	0.088	0.030	809

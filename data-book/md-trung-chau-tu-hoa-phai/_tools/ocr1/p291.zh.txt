@@ -1,0 +1,35 @@
+0.275	0.918	0.517	Sau khi da hifu day di ve cong ning cia cung fit ach va
+0.212	0.895	0.580	cung phic dic, se khong kho li gii hien tuong se xay ra do tac ding
+0.212	0.873	0.580	cia tur hoa xuat phat ti cung tat ach phi nhap cung phic dire. Nhung
+0.212	0.850	0.580	xin cac ban dimng quen nguyen tac thuc aay khien cung vi kho: dong
+0.212	0.830	0.580	phi hoa, nhu vay moi khong xay ra tinh trang logn phi hoa trong
+0.212	0.807	0.576	menh ban Dau So. Noi mot cich khac, cung phi hoa la co dieu kien，
+0.212	0.787	0.405	cing co tinh thdri gian nhit dinh （thuoc dai vin）.
+0.271	0.742	0.457	（2） Cung tit ich phi Hoa Quyin nhap cung phic dic
+0.271	0.720	0.517	Hoa Quyin Ia lue manh va sbi n6i, phain chiin, gay gat, kich
+0.212	0.697	0.576	Iiet, thien Iech, khong thoa hifp: nhing dieu nay tir trong chb tham
+0.212	0.675	0.576	siu nhat cia cung tst ach truyien din cung phic dirc voi khi the
+0.212	0.655	0.576	minh liet, va ban sang hubng cung tai bach. Nhumg cung tat ach hay
+0.212	0.632	0.580	cung phie die deu thude "nga cung"， tirc la deu phat xust tir "the
+0.212	0.608	0.576	gidi noi tam"， noi mi khong chch nio bitt dugc nfu quian sht tir bifu
+0.212	0.588	0.576	hifn be ngodi. Khong cing mot ch& voi Hoa Quyitn ［nim sinh］ tic
+0.212	0.565	0.580	Hoa Quyin （nim sinh） khong tri dong o cung phic dirc; day Ia Nic
+0.212	0.543	0.576	cung tat ach bi kich thich mh sinh ra phin xa tur nhien, luong sirc
+0.212	0.520	0.580	manh nay kha soi noi va da doi. Cho nen luc Iue tac dong cua no
+0.212	0.497	0.580	phat huy hieu nang, se xust hien tinh trang. suy nghi nhitu. Lic
+0.212	0.477	0.576	duing doi khong thong se 16 ra ve lo Jhng, bit an, tham chi se dnh
+0.212	0.453	0.576	huring den chat luong gifc ngu, hien tuong tmg nghiem trong doi
+0.212	0.433	0.576	sding, hien thuc se gidng nhu bu6i toi trude khi di thi, lic chuin bi
+0.212	0.409	0.577	bin thho dien giang hofc trube ki thi dfu quan quan trong, v.-
+0.212	0.387	0.576	Tinh trang niy cing st khien cho bieu hien cia cung tai bach dugc
+0.212	0.367	0.576	tot hon, sinh ra phin dmg qud do, day caing Ia tinh trang ma lic binh
+0.212	0.343	0.576	thurimg goi la khin tnuong, hoic tam trang cang thing. Cho nen Iic
+0.212	0.323	0.580	cung phde dire dhy dly dong thai cia Hoa Quyin din tir cung fit
+0.212	0.300	0.257	ach, si co hifn tugng nhur sau：
+0.271	0.277	0.517	• Khong cach nio tam binh khi hoa, khien than tam khong
+0.212	0.255	0.576	chch nho yir, se khitin cho tam trang de noi song gt6, khd giai quyet
+0.212	0.233	0.279	vin de gip phai mot cich hop li.
+0.271	0.210	0.517	• Thubc ve y thic chu dao va cho co hoi phat ra, la chi
+0.212	0.188	0.580	trnuong dEn ti noi sau tham nhat trong tam hon ctia menh tao, khi
+0.212	0.168	0.580	the manh liet cuon cuon. Thuyin thich & g6c do tich cuc, day cang la
+0.491	0.125	0.297	TRING CHAU TO' VI DAUSO-TI HOA PHAI

@@ -1,0 +1,36 @@
+0.308	0.919	0.387	khong thoai mai, rat kho thanh thin, mfnh tao co khat vong doi vGi
+0.308	0.897	0.387	hon nhin, nhung mit khi da thianh thin Iai rat mudn "thoat ra".
+0.308	0.874	0.385	Nhung Thien Luong trong 15 hop Thitn Co, Thitn Luong , la thuox
+0.308	0.854	0.385	thanh phan tro iuc doi voi vifc thanh Ip hin nihin, bot vi Idc Thien
+0.308	0.832	0.387	Co doc toa, neu khing co tir hda, cing khing co Vin Xuong, Van
+0.308	0.810	0.387	Khic hosc Ta Phu, Hiru Bit, vEcan ban la khing co duyin hon nhan.
+0.308	0.786	0.385	Trong tinh huding Thitn Co dic toa, di ding oung voi Kinh Duong
+0.308	0.766	0.387	Da La, Hoa Tinh, Linh Tinh, cic hung sit tinh niy cing se la trg luc
+0.308	0.744	0.387	cho vifc thanh Ihp hon nhinl Bat luin cufe sding hin nhin c6 hanh
+0.308	0.722	0.387	phic hay khong cic tinh difu ding cung deu mdi gioi, cfu noi, hay
+0.308	0.702	0.387	tro luc: chi co Dia Kitp, Dia Khong Ia se khith cho Thien Co thanh co
+0.308	0.680	0.028	don.
+0.349	0.636	0.346	Lic l6p xong minh bin, mubn noi thing "sic khbe cia ngubi
+0.308	0.614	0.387	phoi ngiu khong tot. hon nin si phai phdu thulr, dieu nby dsi voi
+0.308	0.593	0.387	mot dai sur mfnh li co thuc huc thim hlu Ih chuytn chang kh6 gi
+0.308	0.569	0.390	Nhung cic ban dimg liy hung tinh d cung phu the ra de luin dodn
+0.305	0.547	0.390	nlu vay: ma bgn co the Lly tinh difu o cung vi tat ach cia cung phu
+0.305	0.524	0.390	the （tdc cung no bie cia thitn ban） dE ludn dodn Phuong thic trpg
+0.308	0.503	0.387	titip nhat Lh thiy: can cung phu the H6a Kj nhip cung phu mau, col
+0.308	0.483	0.385	a6 ung nghifm khi cao, cin co nguy hitm din tirh mang hay khong.
+0.308	0.460	0.238	thi cin phai tim hifu ki phuong difn khic
+0.349	0.436	0.346	Dsi voi vifc phin tith dot siing hin nhin, bun khong the chi
+0.308	0.416	0.387	xem xet cung phu the va cung phic dic, mh cn phii ding cic sao o
+0.308	0.394	0.387	cung tir nir de b6 tro cho vifc lujn dokn. Vi du, tnuing hop can cung
+0.308	0.374	0.387	tie nir khitin cho soo trong cung tu Hia Lok, con phi H6a Ki nhap
+0.308	0.350	0.387	cung phu the va xung cung quan lc, d6 lh chi ve li hon Conl
+0.308	0.328	0.387	nguyin nhin tai sao li hon la: truing hop cung tir nc tu Hoa Lie La
+0.308	0.308	0.387	chi ve menh tao c6 tinh duc manh, con cung phu the tu H6a Ki la
+0.308	0.286	0.387	chi vE minh tgo se lay chuyen tim hoan Iac dE bifu dat hay phat tiet
+0.308	0.264	0.387	tim trang hi ns cia minh. Tom Iai, hanh vi tinh duc cia minh tpo sel
+0.308	0.244	0.203	gay bat loi trong doi sing hin nhin.
+0.349	0.221	0.349	Trong vi du tru6s, can cung phu the phi H6a Ki nhip cung
+0.308	0.200	0.387	phu mlu la thuyet minh trang thai sie khoe cis ngubi phai nghu：
+0.308	0.177	0.390	dong thoi cung phu the lai phi H6a Lix nhap oung menh, ngoai tri
+0.308	0.157	0.390	vin dE sirc khoe, con co sur kitn tinh chmn o ben ngoti, vi Lic Ki phat
+0.305	0.109	0.023	156

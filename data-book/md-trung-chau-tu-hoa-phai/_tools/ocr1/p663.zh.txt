@@ -1,0 +1,38 @@
+0.275	0.920	0.517	Pha Quan doc toa cung menh, la ngubi hitu dong. khong
+0.212	0.897	0.580	chich yan tinh, binh thuong khong thich mo miing noi bat cir dRu gi
+0.212	0.873	0.584	thai do rat nghiem tic, diem tinh, co phong thai cuadai tuong. dim
+0.212	0.853	0.580	noi dam lam. Neu Pha Quin co Van Khic ding cung, Pha Quan
+0.212	0.830	0.580	thuy co khi the manh ma gap, tu tap voi Vin Khic thiy co tinh chat
+0.212	0.808	0.580	am nhu, kin dao vi thanh nha, do do tinh cuong lift qud doan cua
+0.212	0.785	0.580	Pha Quin se bi anh huring cia Vin Khiic ma gidm bot tinh xung
+0.212	0.765	0.580	dong, tham chi co the bien thinh do du. thieu quyet doan, tinh cach
+0.212	0.745	0.580	mau thuin. Vi Vin Khic la Quy thdy （8m thiy）， cho nen se khien
+0.212	0.720	0.580	cho ngubi "Pha Quan, Van Khic" thi minh c6 khi chat thim tram，
+0.212	0.698	0.074	kin dho.
+0.271	0.675	0.520	Cin t6 hop "Pha Quan, Vin Xuong" thi lim Pha Qusn ting
+0.212	0.655	0.580	them phiin li tinh, tri thie va tinh chat "thu vbo"； noi mot cach khic，
+0.212	0.632	0.580	si hinh thanh mot "Pha Quan" co tri tue. Vi Vin Xuong thuoc kim
+0.212	0.612	0.580	（Canh kim）. con Phd Quin Ia Quy thiy: ddi voi Pha Quin, Ih durong
+0.212	0.587	0.580	kim sinh am thiy. im duong dieu hoa. Cho nen tinh cach cia ngudi
+0.212	0.565	0.580	"Phd Quan, Vin Xurong" thd menh se khdc rat nhfeu so voil Pha
+0.216	0.543	0.446	Quin doe toa, hay "Phh Quhn, Vin Khac" thi menh.
+0.271	0.520	0.520	Vi dy trurong hop “Tir Vi. That Sat" d cung tai bach （cung
+0.212	0.497	0.580	menh Ih “Liem Trinh, Fhd Qufn"）， thong thurong s phat huy dugc
+0.212	0.475	0.580	tai nang d cic co cfiu lam vife dang Iin, la nhan vien di Ihm huong
+0.216	0.452	0.576	Iuong quan nhan, chnl sAt, nhin vien y te, holc cic chuytn vien ki
+0.212	0.430	0.580	thubt cia co quan cong. Gia thiet "Tir Vi, That Sat dong cung voi
+0.212	0.408	0.580	Vin Xuong, Ia chi vit gity tb chimg nhan, se lam cho "Ti Vi. That
+0.216	0.385	0.576	Sae duoc thing cip trong nghi nghiep. Gis thiet *Tir Vi. That Shr"
+0.216	0.362	0.576	ding cung voi Hoa Tinh （hoic Linh Tinh）， nhu vay Hoa Tinh se pha
+0.216	0.340	0.576	trinh do cia "Tir Vi, That Sar"， cho nin ding chip trong nghie nghitp
+0.216	0.318	0.576	cing bi ha xubng. Nhu da de cap o tren, vi du "Tir Vi, That Sar" aa
+0.216	0.295	0.576	nhin vien y tE, neu them vio Thien Hinh, hoic Van Xuong, Van
+0.216	0.275	0.576	Khiic va Di La dE phian tich v'i chic nghifp. Thien Hinh la sao y
+0.216	0.252	0.576	duoc, co tinh khep kin, co tich, khi dung hop vGi t6 hop "Tir Vi, That
+0.216	0.228	0.580	Sir"；day li menh cich co t6 chit rat chuyin nghitp. cho nen iuic luin
+0.216	0.207	0.576	doan ve khuynh hurong nghi nghiep, menh chi co the la bac si hay
+0.219	0.185	0.216	chuyen vien ki thuaty te.
+0.271	0.162	0.520	Nhur di thuat, Ta Phu va Hin Bat co cong dung khac nhau.
+0.216	0.140	0.576	tuy tinh chait cia hai phy tinh niy tuong tur nhau, nhung Liem Trinh
+0.216	0.092	0.033	66a
+0.494	0.095	0.297	TRENG CHAL TEM DAU' SO-TUHOA PHAI

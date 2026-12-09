@@ -1,0 +1,38 @@
+0.216	0.920	0.572	cia ong A. Duoi day la can cir cung phic dirc de luan giai：
+0.219	0.897	0.569	Cung tai bach la vo chinh dieu, gip cung vo chinh dieu khong
+0.216	0.875	0.572	phai la muon sao cia doi cung lam "dung". ma ty di co y nghia
+0.216	0.853	0.572	va tugng trung rieng cia bin than no; trong menh ban, huyen
+0.216	0.830	0.572	nghia cua cung tai bach la "cua ngo giao djch"， cung tai bach vo
+0.216	0.810	0.572	chinh dieu la chi v'e loi noi va hanh dong cir chi cia menh tao
+0.216	0.787	0.572	thuong khong t6 ro thai do: con Thien Co va Cu Mon Hoa
+0.216	0.765	0.572	Quyin la chi ve tinh todn ki luing, ro rang, con co sirc thuyet
+0.216	0.742	0.572	phuc va luc tao tac mang tinh quytn uy. Ong A tieu xai tien de
+0.216	0.722	0.572	xen, rat chi trong thuc tiEn: phong cach cia ong A tren thuong
+0.216	0.698	0.572	truing Ia thuoc phai thue dung, khong xuft chieu thi thoi, mot
+0.216	0.678	0.572	khi ra tay deu phai chuyen tam vach ra mot kE hoach tot. Cho
+0.216	0.655	0.572	nin nguyen nhin lam cho ong A c6 khi the rat oai phong tren
+0.216	0.632	0.572	thuong truing, hoin toan nho uy the cia Thien Co va Cur Mon
+0.216	0.610	0.271	Hoa Quyin d cung phic dirc！
+0.271	0.588	0.513	Hoa Loc d cung tir na （cua ong A） Ia "tha cung". Hoa Ki
+0.216	0.567	0.569	d cung phu mbu cang Ia “tha cung". Hoa Loc la duc vong, con
+0.230	0.543	0.543	i6a Ki o "tha cung" thi se quay dau lat, thu ve nhap "ng
+0.230	0.522	0.543	ing"； Hoa Ki d cung phu mlu, the &t phai thu ve doi cun
+0.216	0.500	0.569	（cung tst dch）. Dd Ia noi dong Vai trb then chot de xem c6 thanh
+0.212	0.477	0.572	twu hay khong trong suGt cude doi cia menh tao. Kat thic la
+0.216	0.453	0.569	xung kich ban than, cho nen lac ong A o vho van xfu, tat se co
+0.216	0.432	0.565	thi phi ve vin thu vh quan phi: con xung kich cung tit ach Ja
+0.216	0.412	0.569	chi vi co the cia ong A trong cuoc doi nay &t se bi mot Tinmdc
+0.216	0.388	0.572	benh nghiem trong: H6a Ki 6 cung phu mau con chi ve gita
+0.216	0.363	0.569	ong A vi cha me co sur ngin cach, nhung ong A vin la nguoi
+0.216	0.343	0.112	con co hitu.
+0.271	0.322	0.513	Vi mot s5 nguyin nhan, sau khi thanh gia that 6ng A si
+0.216	0.302	0.569	khong & chung voi cha me. Ong A la ngubi thong minh Janh loi.
+0.216	0.278	0.569	dien trai, rat co sirc quyen ra doi voi phu nir, tinh tinh thay doi
+0.212	0.255	0.572	that thuing, trong long rit tu phu nhung khong bifu 16, co
+0.216	0.233	0.569	phong thai dao mao, hien ngang. Tuy day la do cung menh co
+0.216	0.212	0.569	Thai Am Hoa Khoa va Thai Duong tugng trung, nhumg nhin t6
+0.216	0.188	0.565	toi quan trong la sao H6a Khoa o cung menh, no con la lieu
+0.216	0.168	0.561	thu6e "ciru mang" lic ong A & vio van the xau. Cho nen der
+0.212	0.145	0.569	trung va vin nien, ong A lam in that bai, cong ti cing sup da，
+0.216	0.102	0.156	KHAM THIEN BI NGHI
+0.747	0.095	0.030	697

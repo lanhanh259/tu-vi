@@ -1,0 +1,29 @@
+0.349	0.919	0.218	Cung phu the d cung Thin hoic Tuit
+0.349	0.897	0.344	enh tao ia nguo st on rung cong hosc qua li tr. trong tinh
+0.308	0.875	0.387	yeu ho giong nhu thi min bi tan cing bien tuc, nhung khong cich
+0.308	0.854	0.382	nao lot luor, nhumng kni da lam cho ho rung dong thi lai la tieng our
+0.308	0.832	0.313	than trien miin, gita hai ngubi giong nihu co ging cim！|
+0.349	0.790	0.205	Cung mfnh & cung Thin hojc Tuft
+0.346	0.769	0.349	Hon nhan cia ban cin phai c6 a0i c6 vi, ba maf hay ngubi c
+0.308	0.747	0.385	vlin. C6 ba tnuing hop co thef xiy ra: Mot lh, thinh con cinu non di lac
+0.305	0.726	0.387	tren con duong tinh; hai la, trhi qua nhifu dlng cay ma khdc cot ghi
+0.305	0.704	0.387	taim; ba la, co difu kh6 ndi voi ngvbi ban dot, hay tam hin cia hai
+0.346	0.638	0.141	Hoa Ki ocung quan i6c
+0.346	0.616	0.346	Cin phai dung tam hon nguos thuong, con cin phai diu tu
+0.308	0.594	0.385	nhifu thoi gian, tinh thin cho su nghifp, mdil tgo dug duoc ling tu
+0.305	0.574	0.387	tin. Mudin som c6 tinh clm lh io tubng, con duing tinh se gip nhifu
+0.344	0.508	0.144	Hoa Loc o cung tai bac
+0.346	0.485	0.346	Trir phi di ghh yeu, ntu khong, mfnh too lh nguoi rat da tinh
+0.305	0.465	0.387	vh giau cam tinh: khith ngubi ta lo ling cho ngvbi dhp iing tinh da
+0.305	0.443	0.072	tinh cua hol|
+0.346	0.397	0.254	Thien Tuong thu menh o cung Ti hojc Hot：
+0.344	0.377	0.349	Menh tao la nguii rat oo sirc hiip dinl Thuing dugc cho la
+0.305	0.355	0.387	ngubi "yeu me mub" de nhait thien ha: c mot nguoi ban doi nhu
+0.305	0.333	0.197	viy. "mot nira kia" se rat mft mde
+0.346	0.290	0.251	Thien Luong thi minh o cung Ti holc Hoi：
+0.344	0.269	0.349	Trong tinh yeu ho rat cin nhbc, sp nihat la chon toi chon Iul.
+0.305	0.246	0.244	Iai tring ngubi hoan toin khong thich hop.
+0.346	0.204	0.313	Ti Phu, Hiru Bat chia ra d cung mfnh vi cung phu the：
+0.346	0.182	0.346	Doi ban cin phai giao Iuu voi nhau, difu may man la khing
+0.305	0.160	0.387	co tranh chaip vE tien bac! Hin nhin la su ket hop cia gia dinh hail
+0.492	0.120	0.200	TRING CHAU T VI DAUSO -TUWOA PILI

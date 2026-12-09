@@ -1,0 +1,38 @@
+0.082	0.963	0.659	Ti, vị vậy gọi là "có Tham Lang và Phá Quân hỏi chiếu :
+0.166	0.937	0.723	- Hợp cung (cung hội hợp): là cũng có quan hệ thành tam hợp
+0.080	0.913	0.811	với bán cung. Như bản cung là Tỉ, vi Thân Tỉ Thin là tam hợp, nên
+0.082	0.888	0.534	hai cung Thân, Thin là hợp cung của cung Ti.
+0.166	0.862	0.729	- Kị diệu (sao kị): là chi Hóa Kị và Đả La, là hai sao mang lại
+0.084	0.838	0.704	điêu không may một cách ảm thẩm, không rõ nguyên nhân.
+0.166	0.813	0.731	- Kiên (gặp): các sao hội họp ở tam phương tử chinh, gọi
+0.082	0.789	0.191	chung l "kiền"
+0.168	0.762	0.729	- Khoa danh chư diệu (các sao khoa danh): ngoại trử các văn
+0.082	0.738	0.817	diệu đã kể à trên, thêm tảm sao Tam Thai, Bát Tọa, Ân Quang Thiên
+0.082	0.714	0.616	Quý, Đải Phụ, Phong Cảo, Thiên Quan, Thiên Phúc,
+0.168	0.688	0.733	- Không diệu (sao không): là chi Địa Không và Thiên Không.
+0.082	0.664	0.819	Tiệt Không và Tuấn Không cũng có thể tính là "sao không", nhưng
+0.082	0.637	0.253	có tác động yêu hơn.
+0.168	0.612	0.567	- Không Kiếp: là chi 2 sao Đĩa Không, Địa Kiếp.
+0.166	0.587	0.738	- Lạc hãm: sao ở vào hoàn cảnh rất xấu, dẫn đến sao cát thì vô
+0.082	0.560	0.337	lực, sao hung thi tăng hung.
+0.166	0.537	0.741	- Lân cung (cung kế cận): hai cung giáp bản cung. Như bản
+0.082	0.510	0.620	cung ở cung Ti, thi hai cung Hợi và Sửu là lân cung.
+0.166	0.486	0.532	- Lộc diệu (sao lộc): là chi Lộc Tồn, Hóa Lộc.
+0.166	0.460	0.743	- Nhập miếu: là sao ó vào cung có trạng thái tốt nhất, giống
+0.082	0.435	0.600	như được cung phụng. vì vậy gọi là "nhập miễu".
+0.166	0.410	0.688	- Nhật Nguyệt: là chi 2 chính diệu Thái Dương, Thái Âm.
+0.166	0.384	0.744	- Phụ diệu: là chi 4 sao Tả Phụ, Hữu Bật, Thiên Khôi, Thiên
+0.082	0.359	0.055	Việt
+0.166	0.333	0.743	- Sát diệu (sát tinh): là chi 4 sao Hóa Tinh, Linh Tinh, Kinh
+0.082	0.307	0.828	Dương. Đà La: còn gọi là "từ sát". Có lúc cũng bao gồm cả Địa
+0.082	0.282	0.402	Không. Địa Kiếp, gọi là "lục sát".
+0.164	0.255	0.752	- Sất Phá Lang: là chi 3 sao Thất Sát, Phá Quần, Tham Lang.
+0.082	0.230	0.830	Ba sao này luôn tương hội ở cung tam họp (tức tam phương), trò
+0.082	0.206	0.834	thánh then chốt của sự chuyển biến mệnh vận, vì vậy lúc chúng tụ
+0.082	0.180	0.415	hợp gọi chung là "Sát Phá Lang".
+0.166	0.153	0.749	• Tà diệu: là chi 4 sao Văn Xương. Văn Khúc, Lộc Tổn, Thiên
+0.082	0.129	0.043	Mã
+0.166	0.101	0.754	- Tả tinh (mượn sao): bản cung vô chính diệu, mượn sao ở đổi
+0.080	0.075	0.840	cung cho vào bản cung để luận đoán, gọi là tả tinh. Bất kế luận đoán
+0.080	0.025	0.269	KHÁM THIÊN GIAM BI CÁP
+0.879	0.015	0.035	29

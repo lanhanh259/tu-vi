@@ -1,0 +1,35 @@
+0.219	0.918	0.569	gis tri khong cao vi dia difm khong tot, hoac chit lurgng. thi cong va
+0.216	0.898	0.201	kat cau khong duroc tot.
+0.275	0.875	0.513	（10） Cung tsit ach la cung vi thien di cia cung phy.mau, co
+0.216	0.852	0.572	Hoa Ki, la ngam bio tinh cam gitra cha me khong duoc tit dep. Hon
+0.216	0.830	0.572	nia, vi cung tat ach la cung vi bifu hien ciaa me （cung huynh de）.
+0.216	0.808	0.572	ban than cung tat sch la dai bifu cho cha, cim la cung vi thitn di cia
+0.216	0.785	0.572	hai ngubi, la y tuong: t8 hop tinh cam nay khing phai la mot doi
+0.216	0.763	0.424	mot, hoic Jic tre, sinh cam cia cha me rat phirc tep.
+0.275	0.742	0.513	（11） Cung tat aich Ia cung vi tai bach cia cung huynh de, co
+0.216	0.718	0.572	Hoa Ki in y tuong: co anh em rit thurong tien, nhung khong nhat
+0.216	0.698	0.569	dinh Ia gitr duge tien, con phai xem vi tri Loe Ki c ding hay khong.
+0.216	0.677	0.572	Nitu trong cung con co hung tinh, la g tuong: tinh hinh aad chinh cia
+0.216	0.655	0.572	anh em khong tGt hoie khong ro ring, cong vife khong thufn lol, can
+0.216	0.632	0.238	phai co nguoi khic tro gip.
+0.271	0.610	0.517	（12） Lic cung tfr ach chuyfn dong, tring diep voi cung
+0.216	0.590	0.572	huynh de hay cung phu miu, c H6a Ki lh g tuong the chatcia
+0.216	0.568	0.572	menh tao c6 viin de, cang co thei do di truytn khong toit. Cung tt ach
+0.216	0.543	0.569	con Ih cung vi thien di cia cung phu mfiu, cang dat blfiu cho cha，
+0.216	0.522	0.572	theo nguyin thc di truyitn, co Jic strc khde cia cha cing kem, muGin
+0.216	0.500	0.275	biet ro chi tiet, phai xem dai vin.
+0.275	0.455	0.513	Cung tt ich Hoa Ki ngoei trir phal suy nghi vt sikc khbe cia
+0.216	0.433	0.572	menh tao, con phdi luu y tinh trang sic khbe cia cha me.anh em, gia
+0.216	0.412	0.569	dinh. Lic dai vin khoi dong Hba Ki cia cung tit ach, cin phai quan
+0.216	0.388	0.572	sat cung huynh df cia dai van, xem co vin de gi khong, tinh hinh o
+0.212	0.367	0.335	cung phu mitu cta dai vin nhur the nao.
+0.275	0.323	0.349	4.5.7. H6a Ki ［nam sinb］ o cung thien di
+0.271	0.278	0.513	Y tuong cia cung thien di bao gim mot pham vi rong Iom.
+0.216	0.258	0.572	Gurong giai thich, co thE xem day ia noi titp thu su bifn hoa cia hoin
+0.212	0.235	0.572	cinh bin ngoii, va trinh bay cic lopi npi dung, Ia cai ciu noi menh
+0.216	0.212	0.569	tao vGi the gioi ben ngoai. So voi cung tai bach Ia cung bay ra cac tac
+0.216	0.190	0.569	dong qua lai cia menh tao, thi cung thien di giong nhur noi titp thu
+0.216	0.168	0.569	thong tin, ma con titp nhan don phuong. Do d6, trong qud trinh luan
+0.216	0.147	0.572	dodn mgnh van, phan tich cat hung, chi can thay trong cung thien di
+0.216	0.102	0.156	KHAM THIEN Bi NGHI
+0.747	0.093	0.033	233

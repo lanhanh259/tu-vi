@@ -1,0 +1,33 @@
+0.349	0.919	0.162	Cung quan loc c6 Thien Ce
+0.351	0.896	0.344	Thien Co la sao thong minh, da tri, thin co difu todn, troi
+0.308	0.875	0.385	sinh co duyen vol menh li va ton giso; nfu no o cung quan Iic hoic
+0.308	0.854	0.387	cung iit ach. phin nhieu co tai nang thin phi vE menh l, tur vin
+0.308	0.832	0.385	tam li. Ngoai ra, Thien Co chi vE thay doi mau le, cing thubng hay
+0.310	0.811	0.385	co ning khitiu ve may tinh, truyin thing: nfu trong cung quan Ife c6
+0.310	0.790	0.382	Thien Co, co the tlvir Bam them nghe thiet kf hay mua ban phin mem，
+0.308	0.768	0.259	phin cimg vi tinh. co J se co bifu hin khh ot.
+0.349	0.724	0.159	Cung quan Ioc co VG Khic
+0.349	0.704	0.346	Vi Khic la "thi tinh （sao tifn thi） " （sao tifn tai）. ngubi c6 Va
+0.308	0.680	0.385	Khic o tam phuong, thuing thuing troi sinh ral man cm d5i voil
+0.308	0.658	0.385	tiEn bac, co ning Iuc kinh dounh budn bin hole dfiu tu; ngoli ra, hol
+0.308	0.638	0.385	cang co ning khuitiu bfim sinh vE co gibi Do do, nfi ngvol cung quan
+0.308	0.616	0.385	Iekc co Vi Khic, co the thir dSu tu thi chinh dE kitin chdit tien tieu vit.
+0.308	0.594	0.385	Ngoai ra, tot nhat la boi dubng tri thic chuyin mon vE thiy difn, co
+0.308	0.571	0.385	giotl, mdy tinh, thinh tholng giip ngubl ta sia chia miy mde del
+0.308	0.547	0.287	kitim them, nhung thu nhap chinh van khing thifu.
+0.349	0.505	0.172	Cung quan Ifc c6 Liem Trink
+0.346	0.481	0.346	Liem Trinh tuyy Lh “t tinh （so ti） va la sao dao hoa thi.
+0.308	0.460	0.385	nhurng cling chd vE co thitn phi nghe thuat hay tai ning vE char
+0.305	0.436	0.387	nghia. V nguoi Liem Trinh thi mvinh hol Liem Trinh o cung quan
+0.308	0.416	0.385	l6c lh huing nfi va co cich suy nghi khing thokng ua dim dsu vio
+0.308	0.392	0.385	rhang vitc khong giti quyet dupc, trong nfi tim thuing thuing tich
+0.308	0.372	0.385	chia sinh mfnh lurc cpc Wm chuyin thinh dfng lurc sing tic. Do
+0.308	0.348	0.385	phin nhifu ho khong gibi noi chuyin, cho nin rit co thE ho khong
+0.308	0.328	0.385	mu6n lam them cong vifc phu phai ~ding khsu". ho co the thir lam
+0.308	0.306	0.385	thim cic cong vife nhu vitt lich, thiet kE quing cao, mi thuit cing
+0.308	0.285	0.328	nghitp.nghe thuft. nhktp inh v.v..de cco hfi kitimn tien.
+0.349	0.242	0.156	Cung guan Ifc c Thii Amt
+0.346	0.222	0.346	Thai Am la sao tir ai （c6 tinh cia ngubi ine）. ura chim soc
+0.305	0.200	0.387	nguoi khsc, co long thurong nguii va tinh nihln ngt cho rer tnuing
+0.308	0.178	0.385	hap cung quan loe c6 Thai Am, c6 tihe lamn thir nhing nghe phio can
+0.310	0.157	0.382	phai co long thuorg ngubi va tinh nhin nai, vi du nhu bao mau，

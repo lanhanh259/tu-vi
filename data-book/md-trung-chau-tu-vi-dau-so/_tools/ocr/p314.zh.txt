@@ -1,0 +1,36 @@
+0.136	0.936	0.715	neu gip nhieu sao sat, Hoa Ki, Dia Khong. Dja Kiep, Thien Hinh, thi
+0.133	0.914	0.357	chi va bi trom lay hoac cuop giat.
+0.209	0.892	0.641	"Tir Vi, That Sar" dong do, di xa duoc ngudi kinh ne, hoac di
+0.133	0.869	0.719	xa gap quy nhan. Nhumg neu co sat tinh va Thien Hinh hoi hop, thi
+0.133	0.847	0.593	chi ve d ben ngoai bi nguoi ta lam lien luy hoac ham hai.
+0.211	0.805	0.136	（2） Thien Ca
+0.211	0.780	0.639	Thien Co la sao hieu dong. troi ndi, chi vE hoat dong, thay
+0.136	0.758	0.717	doi. Cho nen pham Thien Ca o cung thien di, trai lai se co Igi neu rai
+0.136	0.735	0.717	khoi que huong de phat trien. Neu d que huong, se chi ve tam chi
+0.136	0.714	0.715	dao dong, khong on dinh, hay dimg nui nay tring nui no, ma con de
+0.136	0.691	0.238	sinh dieu tieng thi phi.
+0.211	0.669	0.641	Nhumg neu Thien Co o cung thien di co Kinh Durong. Da La，
+0.142	0.647	0.530	Hoa Tinh, Linh Tinh, Dia Khong, Dja Kiep hoi chiet
+0.669	0.648	0.172	1, chu ve di xa ba
+0.133	0.624	0.622	loi, co dieu tieng thi phi, pha tai, nan tai hung hiem bat ngo.
+0.211	0.602	0.641	Neu Thien Co d cung thien di cd Thai Am vay chieu, chi va
+0.136	0.580	0.715	di xa co the kiem dugc tien bac: co Lec Ton, Hoa L6c hpi chieu, cing
+0.136	0.557	0.717	chi ve di xa co tai khi; hoi hop vdi Thien Ma cang chi ve phat dat o
+0.136	0.535	0.715	phurong xa. "Loc Ma giao tri" ma gap sat tinh, chi vE cuoc doi bon
+0.136	0.513	0.717	ba ban ron; sat tinh nang tham chi se phieu bat chan troi, tuy co the
+0.136	0.491	0.411	dacloi, nhumg vat va bon ba di thurong.
+0.211	0.469	0.639	Thien Co, Thai Am doi cing hay hurong hpi deu chi vE di xa
+0.136	0.447	0.717	kiem duroc tien bac, them sao cat thi cang t6t. Neu "Loc Ma giao tri".
+0.135	0.424	0.628	cang chi ve di xa hoacdi noi khac d co the tro thanh cv phi.
+0.211	0.401	0.637	Thien Co, Cu Mon, bat ke Thlen Co hei chieu Cu Mon, hay
+0.135	0.379	0.715	dong do voi Cu Mon, deu nen xuat ngoai de sang lap su nghifp，
+0.135	0.357	0.713	nhumg phai ding khau tai. Neu dong thdi co sat tinh hoi chieu, thi
+0.133	0.335	0.719	chi vE d ben ngoai co dieu tieng thi phi, bi xam pham, quay nhieu.
+0.136	0.313	0.715	Neu gip Hba Ki va Thien Hinh, thi chi vE co tai hpa bat ngo hoic
+0.133	0.289	0.131	pham phap.
+0.211	0.268	0.637	Thien Co, Thien Luong, chi vE xuat ngoai gip co duyen，
+0.133	0.246	0.715	phan nhieu la co hoi tro thanh hien thuc, khong lam ma dugc; hoic
+0.133	0.225	0.715	chi ve dugc quy nhan tro luc. Gip mot hai sat tinh, lai gap them Van
+0.136	0.203	0.680	Xuong, Van Khic, thi ngheo nan, that chi, hoic la van si giang hd.
+0.136	0.115	0.232	KHAM THIEN GIAM Bl cAP
+0.797	0.113	0.047	37

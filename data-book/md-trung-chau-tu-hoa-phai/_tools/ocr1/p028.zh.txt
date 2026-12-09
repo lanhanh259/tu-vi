@@ -1,0 +1,35 @@
+0.216	0.918	0.572	cung tai bach, phi H6a Ki nhip. cung phic dirc, day la tuong khong
+0.216	0.895	0.572	hung, kitmn tien de dugc, nhung ding tien ling phi, khong biet tet
+0.216	0.873	0.572	che, thich an nhan ghet vat va. Luin ve quan he vo.chong, la co hung
+0.216	0.852	0.572	tugng, de xay ra song gi6 trong hon mhan. Luan ve sirc khbe, phin
+0.212	0.830	0.572	nhieu the chat khong duroc tat. Luin ve ci tinh, thieu tu duong，
+0.212	0.807	0.572	phong do hoi kem, hep hoi; khong gioi quan li tien bac, thu.nhip
+0.212	0.785	0.572	nhfeu thi tieu xai cang nhieu, cho nan thuing bi tham hut, phai vay
+0.212	0.762	0.368	mugn de xoay sd trong nhimg lic caip bach.
+0.275	0.720	0.145	1.4.7. Nga banh
+0.271	0.675	0.517	Van su van vit trong vi trw, tuin hoin khong ngimg nhumng
+0.216	0.653	0.572	co the quy nop thanh nam loai chinh. Tinh hinh fon tai phat trifn cia
+0.219	0.632	0.561	sur vst co quan he tuong hd, trong do c mot loai bitn dong lien doi
+0.219	0.610	0.565	Theo quan nifm cta c5 nhan, phuomg ble aim thinh din ouc thi sinh
+0.216	0.588	0.572	"hin" （lonh）， “han" thi sinh "thdy" （nurbe）. Phuong nam duong
+0.216	0.565	0.569	thinh din cue thi sinh “nhier" （ndng）， “nhiee" thi sink “hda" （hire）.
+0.212	0.542	0.572	Phuong dong duong tin mi sinh ra “phong”（gio） “phong” sinh
+0.216	0.518	0.569	"moc" （chy）. Phuong tay am dimg loi, dE thu vio ma sinh ra "tdo”
+0.216	0.497	0.569	（kh6 rdio）， "to" sinh “kim" （kim loal）. Trung uong am duong Iin Jon
+0.216	0.475	0.569	mi sinh ra "thdp" （Sm thap）. "thip" sinh "tho” （ast）. Dudi day l
+0.216	0.452	0.335	tom tdt y tuong cta nga hanh, nhu sau：
+0.271	0.430	0.517	• Mbc: Chi vi "nhin"， ahe tinh. ve khai nitm triet hoc, no
+0.216	0.408	0.569	bktiu thi cho hien turong sinh soi phat trifn, diu hitn, cong va thlng
+0.216	0.385	0.572	Iia thuc the hay dong thsi Jan toa ra bGn phuong tdm huimng. Cong ti
+0.216	0.362	0.572	chi nhanh, Isp cac difm phuc vu deu thuoe dong thai cia mic; mo
+0.216	0.340	0.569	rong quan he gino t cang thuoe moc; ban hing tnuc tiep thuoe moc
+0.216	0.318	0.572	mua them co phieu la thuGc moe va hoa; mia xuan thu6c moe, dong
+0.216	0.295	0.483	phuong thubc mos, intemet duong nhien clng thufc mbc.
+0.271	0.277	0.517	•Hon: Chu ve "I&"， mniu do. Ve khai niem triet hoc, bieu thi
+0.216	0.250	0.569	cho hien turgng ani sang niiet, hur ao, khong thuc; la mia ha, vi mia
+0.216	0.228	0.572	ia ning. Hba c dong thai huong Ien, cing co dong thai khuEch tan
+0.216	0.207	0.572	ra bon phia. Lic noi gian, mau huyet xung len nao. goi la "b6c hoa"：
+0.216	0.185	0.569	lic mio hoi chiy ia dong thai thubc hoa, con ban than nubc ma hoi la
+0.216	0.162	0.572	thubc thdy. Hoa thusc nam phuong: thong thuong cong xuing sin
+0.216	0.140	0.178	xuat cing thuic hoa.
+0.216	0.095	0.156	KHAM THIEN BI NGHI

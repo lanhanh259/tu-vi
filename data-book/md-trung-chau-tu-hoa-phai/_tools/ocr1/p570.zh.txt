@@ -1,0 +1,7 @@
+0.271	0.902	0.517	（6） Khong nen hop tac lam an, khong nen lam ngubi bao
+0.216	0.882	0.572	dam, co co hoi lien can den "quan phi" hosc sinh chuyfn thi phi vi
+0.216	0.860	0.074	iien bac.
+0.271	0.835	0.520	（7） Rit co the vi thin tam chiu ap luc qua ning, nen danh
+0.216	0.815	0.572	dong gene di truyin benh tit, vi vay ngubi co ket ciu nay nen
+0.216	0.792	0.572	thuing xuyEn vin ding, va c6 bung da coi mo hon; neu khong, c
+0.216	0.772	0.465	kha nang rit cao vi lo ling, phien muon ma thanh benh.

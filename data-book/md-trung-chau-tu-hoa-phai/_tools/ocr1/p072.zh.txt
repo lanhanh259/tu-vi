@@ -1,0 +1,37 @@
+0.216	0.920	0.494	cung". thi cing giong nhu ngubi khac an, ma minh la nong！
+0.275	0.898	0.513	Noi ve y tuong co ban, Hba Quyin co the bao ve Hba Lic, la
+0.216	0.877	0.569	nhan t6 thuc hien j mu8n cia Hoa LAc, vi H6a Likc mi phin dau，
+0.216	0.853	0.572	cung Ia than phi h6 cia Hoa Lic. Trong li luan ngu hanh, kim cia
+0.216	0.832	0.572	Hoa Loc gap thiy cua Hoa Ki dua vao nguyin li “kim sinh thiy”.
+0.216	0.808	0.572	nguyen vong cia kim se biein thanh hu ao （Hoa Ki la ket thic, ket
+0.216	0.785	0.572	cuc）， cho nen y mu6n cia Hoa Loc phai co Hoa Quyin thue hifn. Vi
+0.216	0.762	0.572	Hoa Quyin va H6a Ki o the doi lp nau, nen lic ocing mot cung se
+0.216	0.742	0.572	thanh cuc difn "thiy Woa giao chitn"： nhumg "thiy" khong nhat
+0.216	0.718	0.572	dinh se danh thang"hoa"， vifc phan thang bai phai cn air thufe tinh
+0.216	0.697	0.572	ngi hanh cia cung vi, va phan biet cac sao Iom nho manth ytu ma
+0.216	0.677	0.572	Iuan thinh bai. Thi tv phin biet sirc manh Jom hay nho cia chc sao
+0.216	0.653	0.082	nhur sau：
+0.279	0.632	0.498	Tir Vi, Thien Pha > Thai Duong, Thai Am > Va Khic >
+0.223	0.610	0.558	That Sat, Phd Quan, Tham Lang， > Thifn Co, Liem Trinh, Thier
+0.216	0.585	0.572	Luong, Thifn Bing, Thien Tuomg, Cu Min > Vin Xurong, Van
+0.216	0.565	0.208	Khic, TaPhu.Hau Bat
+0.271	0.542	0.517	Vi ckc sno c sw phan biet Iom nho, nen ldic su kifn xdy ra co
+0.216	0.518	0.572	the biet duoc cat hung hon phiic ning nhe thf naol Ngudl co Hoa
+0.216	0.497	0.572	Quyin vi Hoa Ki cing b cug menh, thuing se tu mnau thuln, cing
+0.216	0.473	0.572	khong ua bi ai gay su. Ther nghi, nguii ma trong long lic nao cang
+0.216	0.452	0.572	mlu thudn, tinh khif cia ho duong nhien Ia nong niy vi khong Gn
+0.219	0.428	0.569	dinh, co the gay su dugc khing？！ Ai di gay sy voi ngubi nay, thi
+0.216	0.405	0.245	cang giSng nhu dia vot lira！
+0.275	0.383	0.513	Nga hanh cia Hoa Loc thuoc kim, ma luc tac dong cia kim la
+0.216	0.362	0.572	ngug tw, tir dich the ngung tu thinh the rdn, hay mang linh kifn t6
+0.216	0.338	0.572	hop thinh phim caing Ia luc the dong cia kim. Vi vay. nhia mby sdn
+0.216	0.317	0.572	xuat sin phtim t6 hop cing thude ve tinh "kim"； lic ching ta tap
+0.216	0.295	0.572	trung tinh thian nhin cham chi vit gi do, cing la trang thai co tinh
+0.219	0.272	0.569	"'kim"； lic cac ban Ieo Jen dinh nii, loai bo moi tap nifm, gitr tam
+0.216	0.250	0.572	tinh thodi mhi, trong long khoan khofi nhe nhang do cing La y canh
+0.216	0.228	0.569	cia "kim”. Trong sinh hoat cubc song, tigy tien, ching c6 nie ntp.
+0.216	0.205	0.572	trong rha roi loan, khong gon ging, thuong c6 thE la do khi "kim"
+0.216	0.185	0.572	bat tic hojc & vio nhimg vin han mat khi "kim". Rat nhftu ban nhc
+0.216	0.162	0.572	Iuic hoe hanh khong cach nao tap trung, hosc co mot st ngubi mat
+0.216	0.140	0.572	nhin vit khong cach nao chuyen chi, d6 deu thubc ve khi "kim" cia
+0.758	0.088	0.022	73

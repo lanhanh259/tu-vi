@@ -1,0 +1,38 @@
+0.215	0.917	0.573	cia ho: phan nhieu la o cip chi quan trong co quan, xi nghifp, neu
+0.216	0.895	0.420	khong durge vay thi cing la co mot nghie so trurong.
+0.275	0.875	0.513	（3） Truing hop Hba Quyin o cung phu the, la chi vt ban
+0.216	0.853	0.572	thin menh tao rit mong c6 dbi tuong hon phoi, va theo duoi cuoc
+0.216	0.833	0.572	siing hon nhan, vi vay mau nguoi nay bat luan the nao cing se di tim
+0.216	0.810	0.569	“'mot nira kia" de chung song. Nhung vi hoi nong long, them vao do，
+0.216	0.787	0.572	Hoa Quyen con co tugng "mau le"， cho nen thuong thuong menh
+0.216	0.767	0.572	tqo din voi hon nhan rat nhanh chong, de xay ra kieu kat hon chop
+0.216	0.743	0.071	nhodng
+0.275	0.722	0.513	（4） Trong trubng hop niy, Hba Quyin khong phai d “nga
+0.216	0.700	0.572	cung" cia menh tao, chi ve menh tqo it co Juc hanh dong, thifu tinh
+0.216	0.678	0.569	thue tien: clng vi Hoa Quyin o cung phu the, nen menh tgo se ki
+0.216	0.658	0.572	vong vho su tro ghip ctia ngubi phdi ngiu. Hda Quyin thudc hba, vi
+0.216	0.635	0.572	viy co tinh khong yen dinh, kiflu ki vong khong thich ding nay cang
+0.216	0.612	0.572	se tnh huimg diin tinh cam vo ching. Mu6n biet ngubi phdil ngiu co
+0.216	0.592	0.572	nang menh tao len hay khiong, thi phai xem.cung phu the phi hoa the
+0.216	0.568	0.041	nao.
+0.275	0.545	0.513	（5） TEp theo tren, menh too v6n khong co stic manh cia Hoa
+0.219	0.522	0.569	Quyin, vi Hoa Quyin o cung phu the, day cang co the xem la sau
+0.219	0.500	0.569	khi ket hon moi dugc Hoa Quyin, ngam bdo hon nhin co the mang
+0.219	0.477	0.565	lai dja vi xa hoi hay dinh vi cho cuoe doi cua menh tao.O day khong
+0.215	0.457	0.569	noi ngubi phoi ngiu c giip duocgi cho menh too, nhung cube hon
+0.216	0.435	0.572	nhan nily vin khien menh tao c nhin sinh quan ding din hon va
+0.216	0.412	0.572	nang bin thain Jen. hoic menh tao bi bucc phai doi mat voil hien thuc.
+0.216	0.390	0.175	bat budc phai no luc.
+0.271	0.368	0.517	（6） Vi ban chlit cia Hoa Quyitn La hda, nen co y tugng "hudng
+0.216	0.347	0.572	Ien"， "nang Len”. Hba Quyin & cung phu the, trudc khi ket hon bat
+0.216	0.325	0.572	kE "mot nira kia" la ai, mot khi ds ket hon voi menh tgo duong nhien
+0.219	0.302	0.569	se phat sinh Jurc dao huing Jen, ning Ien, ho st co nhin sinh quan di
+0.216	0.278	0.572	ding huong, dia vi xi hoi cing dugc naing len, co the noi menh tao
+0.216	0.258	0.279	Ia phic Sm cia ngubi phbi ngiu.
+0.275	0.237	0.509	（7） Vi ngubi phoi ngiu mudn nang nang Iuc cia bain than Jen，
+0.216	0.213	0.572	khieu chitn voi gidi han cia chinh minh, nen caing se thay tinh
+0.216	0.190	0.569	huong do cong vifc ban ron ma hai nguoi gin nhau it ma xa nhau
+0.216	0.168	0.569	nhieu, nhimg cufc tro chuyen trao ddi gitra vo chiong vi viy ma gidm
+0.216	0.148	0.164	dan, tro nen xau di.
+0.216	0.098	0.033	150
+0.491	0.102	0.290	TRUNG CHAUTU YIDAU SO-TU HOA PHAL

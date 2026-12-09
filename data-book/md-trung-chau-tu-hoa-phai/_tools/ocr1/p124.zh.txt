@@ -1,0 +1,38 @@
+0.212	0.917	0.569	noi tam, nen inenn to phan nhieu la nguo co tam non ang wan
+0.212	0.898	0.572	nhurng vi phuong thic bieu dat bi giiu kin, nen khong gioi bte 16
+0.212	0.873	0.576	tinh cam, hanh vi khong du ling man, chi biet tuong tuong, lam dho
+0.212	0.850	0.576	gitra nhing gi chat chira trong long va cich bieu dat co mot khoang
+0.212	0.830	0.104	cach kha xa.
+0.268	0.807	0.520	（5） Hon nira, Hoa Loc bi cit gifu trong cung tat ich, nen ve
+0.212	0.783	0.576	tinh caim rat la bi dong. ho se khong chu dong boc 16 va lpi dung
+0.212	0.762	0.576	nhung ho la mau ngubi co be ngoai-lanh nhat, tram tinh, it noi
+0.212	0.738	0.580	nhung noi tam rit phong phi, de bi dai tuong tinh yeu cia minh xo
+0.212	0.718	0.097	mai dht di.
+0.271	0.695	0.517	（6） Hon Lac （nim sinhj tuy bi cat gitu o cung tst ach, nhung
+0.216	0.672	0.572	vin co the nho siic manh cia dai van khoi ding, lic ti hoa fdai vinl
+0.212	0.650	0.576	holc can cung khoi dong Hoa Loc Inam sinh）. thuing thurbng muc
+0.212	0.627	0.580	tieu cua cuoc song se dot nhien hien ra, li tuing cua menh tao cing
+0.212	0.607	0.156	theo do ma ro net.
+0.271	0.582	0.517	（7 Ding dong voi ditu （6）， lic sirc. manh cia dai vin ding
+0.212	0.560	0.576	thoi khoi dong Hoa LOc Inim sinh］， lh cha ve tam trang cia ngubi
+0.212	0.538	0.576	niy vGin Iau nay bi de men, nay duroe khoi dong, tikc li vin dao hoa.
+0.212	0.517	0.576	tinh yiu dtu se xudt hfen. Noli moe caich khdc, khol ding H6a Loe
+0.216	0.492	0.483	Indm sinij caing co nghia la ting them hitn turong dao hoa.
+0.271	0.470	0.517	（5） Ti hoa d cung tit dds Ia bi chon giiu tac dung. Nguyen
+0.216	0.448	0.572	tic nay cing vin dung & dai van, lic Hoa Loc ［dai vin］ nhap cung
+0.216	0.425	0.572	tit ach cin dai vin, cang chi ve trong dai vin nay se tom thei mit
+0.212	0.403	0.219	muc tieu trong cuocs6ng.
+0.271	0.380	0.517	（9） TOng hop cac ditu （1）. （6）， va （8）， truong hop Hoa LAc
+0.212	0.358	0.576	Inam sinh］ o cung tat ach, trong dai vin thir nhat bat kE co tir hoa
+0.212	0.335	0.576	Idai vanl nhap cung tat ach khoi dong Hoa Loc ［nim sinh］ hay
+0.212	0.315	0.576	khong, vi li tuong va muc tieu deu bi chon gifiu, nen trong Qpi vin
+0.219	0.292	0.565	hir nhat thuong thuong minh tao sbig ngu ngu ngo ngo, thanh tich
+0.216	0.270	0.387	hoc tap cang di bi tinh trang Jc Jen lic xuding.
+0.271	0.248	0.517	（10） Hoa Loc d curg iat ach, cing co nghia la H6a Loc d cung
+0.216	0.225	0.572	vitir nir cia ngubi phoi nghu, do la chi ve ngubi phoi ngau rat quan
+0.212	0.203	0.160	tam chuyin an ai.
+0.268	0.180	0.520	（II） Vi cung tit ach con la cung vi phic dirc cia cung no bic.
+0.216	0.157	0.572	tSng hop voi dieu （10）， la chi ve trubc hon nhan co thef ngubi phoi
+0.216	0.135	0.576	ngiu da c mit chuyfn tinh Jang man. Vi cung tit ich co ham nghia
+0.216	0.092	0.152	KHAM THIEY HNGHI
+0.747	0.085	0.037	125

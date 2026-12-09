@@ -1,0 +1,33 @@
+0.308	0.918	0.279	4.17. HiNH PHG CUA TA PHV VA HOU BAT
+0.349	0.874	0.205	4.17.1. Y tugng co bin cia Ta Phy
+0.349	0.830	0.067	Gio thiew：
+0.349	0.806	0.346	Ta Phu va Hinu Bat ia sao pho th cia Tir Vi Ngi hanh cia Ta
+0.305	0.786	0.390	Phu thufe tho; tinh th6 la vimng ving, hitn hoa, khong cfi chaip.
+0.305	0.764	0.390	khodng dot. Th Phu la th tuong cia Tir Vi can phhi dong cung voi Tir
+0.308	0.744	0.387	Vi hofc chinh tinh khic moi o6 the phit huy luc pho th. NEiu Ta Phu
+0.308	0.722	0.387	doc toa o cung mfnh ma khong c6 ckc sao khkc ding cung thi giong
+0.308	0.699	0.387	nhu mot 6ng Lho, kh6 phat huy luc dE khing dS vof hung tinh, sat
+0.305	0.678	0.031	tinh.
+0.346	0.658	0.064	Tinh chit
+0.346	0.635	0.349	La nguoi khing khii, khodng dat tinh tinh on hoa, bifu hifn
+0.308	0.611	0.387	doan trang: nik menh co phong thki vin nh&， fam menh phong Iu
+0.308	0.589	0.064	hio phing，
+0.346	0.569	0.064	Dicdifm
+0.346	0.545	0.349	（1） Ta Fhu chi vE lec quan. Di chinh tinh o cung minh lh Cur
+0.308	0.524	0.385	Min chd vE tieu cuc, holc H6s Kj chi vE mke caim tu tl, cing se bi
+0.308	0.502	0.292	anh huong cia Ta Phu mi gikm yfu tu duy tieu apc.
+0.349	0.481	0.241	（2） Luc dao cia Th Phu manh hon Hiu Bit
+0.346	0.458	0.346	（3） Tinh chat co bin Th Phu va Hinu Bit la tro iuc vE nhin su
+0.308	0.436	0.344	Ia ngubi bling vai, ban hoc，. ding su, thufc chp. nguoi hop thc.
+0.346	0.414	0.346	（4） Neu mot minh Ta Phu o cung menh, co nhin nol， "c6 con
+0.308	0.392	0.385	dong thir xa Tia ding ho（禽宗度出li tsing thif znll）. Nitu noi theo chich
+0.308	0.372	0.387	hifn dai, co khh ning la -song tring phu mndu"， nirc la cha me khong
+0.308	0.352	0.382	don thuin "mdt doi mbr"， holc quan he cia cha me chi lh "o chung".
+0.346	0.330	0.346	（5） Nguoi c6 Ta Phu hole Hinu Bat thi mfnh, se khong giy ra
+0.308	0.308	0.385	chuyin thi phil, tinh chin thinh. Nhung nffiu tinh he ding cung co
+0.308	0.286	0.385	tinh chat khing tuong ding voi tinh chit cia Ta Phu, thi chi vE noi
+0.308	0.266	0.385	tim cia menh tao thuing tu miu thuin: cing co g tuong lh cufc doi
+0.308	0.242	0.387	se gip song gio trhc tro, cin phai dua vho su trg luc cia Ta Phu de
+0.308	0.224	0.159	hoa giai tinh hinh khon don
+0.346	0.199	0.346	（6） Uy Iuc cia Ta Phu va Hinu Bat theo thi tu manh yeu la: Ta
+0.308	0.178	0.269	Phu va Hinu Bft giap cung, tam hop, ding cung.

@@ -1,0 +1,33 @@
+0.349	0.918	0.269	6.3.41. Lam sao nim bit vin may hgnh phic？
+0.349	0.872	0.344	Ban di khim pha tc dung cia hanh phic chua? Ban di tim
+0.308	0.852	0.387	dupc dap in cho csu hbi "lam the nio dE dio nguoc s5 phin"？ Tinh
+0.308	0.830	0.387	yeu, sur nghitp, ti phi, nhin sinh dfu c6 vo vin co hfi. Canh kh6
+0.308	0.806	0.387	khin cia cufe doi dfu co duing ta, rhumng Phii xem ban co tri menh
+0.308	0.786	0.385	va ndm duoc vin hay khongl Ding Tir Vi Diu S6 c6 the tinh ra thien
+0.308	0.766	0.385	co tao hoa cin menh vinc trong d6 tG hde lh then chot quan trong da
+0.308	0.744	0.385	Iuin gibi minh ban NEu chi dua vlo cic sao dE Juan menih thi kho
+0.308	0.721	0.385	md luan gial dupc van trinh cufe dot cia con nguol mot caich tinh te，
+0.308	0.700	0.387	vi doi nguot vGin bith hoa da doun, mi con ngubl thi cing vo cing
+0.308	0.678	0.385	phic tap. Ti hoa chinh Ia dai bifu cho luc khoi ding hifn tuong sinh
+0.308	0.657	0.241	menh, quyet dinh xu huong cia menh vin.
+0.349	0.614	0.138	Cung menh c6 Hoa Loc
+0.349	0.593	0.346	Bit kE la H6a LAc, Hba Quyen, H6s Kihoa hay Hoa Ki 6 cung
+0.308	0.569	0.387	menh, menh tgo deu co phuong thikc bfu dut ihic nhau ve trang
+0.308	0.547	0.385	thai tam I "yeu chinh minh'. Ho dfu la ngubi ning y thdc vE bin
+0.308	0.525	0.385	thin, cho nen sirc cim nhjn va mdc d6 phin dng ddi vol cic sur kitn
+0.308	0.460	0.387	chinh minh rat manh, khong bao gib ngapc dsi bon thin. Ho kha
+0.310	0.436	0.382	ac quan, lic gip tric tro se co phin img khkc woi ngubi c6 H6a Kj o
+0.308	0.414	0.385	cung menh, se khong sinh ra trang thsi tim li kh'p kin, chch lf vof
+0.308	0.391	0.385	nguoi dot; mh se chuyen doi su chu g sang muc tieu moi, hofc thay/
+0.308	0.369	0.385	doi hanh vi thanh mgt kifu Joi ki khic, dE chiro tri chc Nin thuong.
+0.308	0.348	0.385	menh tao se suy nghi thong sust sau mie thoi gian ngin, se khong del
+0.305	0.325	0.387	ban thin i trong biu khing khi u am Ibu dai. Vi g tugng cia H6o
+0.308	0.301	0.385	Loc la duc vong, cho nen nguih co Hoa Lic o cung menh kha nhiet
+0.308	0.281	0.385	tinh. Lic H6a Lic i cung minh se lam cho cing dung ci hinu cia sao
+0.308	0.259	0.328	hanh hoa trien khai hinh ding theo duoi"tin va"duc'.
+0.349	0.215	0.156	Cung minh c6 Hba Quyfn：
+0.346	0.192	0.344	Cong dung cia cic sao o cung minh la chi ve "hinh tugng"
+0.308	0.172	0.385	cia minh tao, ma hinh tupng nhin ben ngoai la do rat nhitu noi
+0.308	0.150	0.382	dung ben trong kit cfiu mh thinh. Lic H6a Quyin & cung minh
+0.305	0.106	0.079	THIEK CO LUAN
+0.664	0.099	0.023	785

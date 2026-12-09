@@ -1,0 +1,33 @@
+0.208	0.920	0.569	cua nga hanh Ia thdy_"1" （nhat）， hoa “2" （nhi）. mgc “3" （tam）， kim
+0.208	0.898	0.569	“4” （tirc）， th6 "5" （ngi）. con goi la s6 tifu dien. Cac s6"1". “3". “5"la
+0.208	0.877	0.572	st durong, cong lai la "g"， cho nen -g" la sd cuc duong. Cac sa "2".
+0.208	0.855	0.572	"4 la s6 am, cong lai la "6"， cho nen la s6 cuc am. S6 am duong cong
+0.204	0.832	0.572	Ipi la “15"， lic no hoa thanh Lac Thur thi hang ngang va hang doc
+0.204	0.810	0.420	cong lpi deu la"15"， la s6 aia am duong ngi hanh，
+0.268	0.788	0.509	Nhur di thuat o tren, Bliu s6 bat nguon tir hoc thuyit Ha Lac，
+0.208	0.767	0.572	"'Dich" tirc la van dung am duong, duong nhifn tuong quan vdi lao
+0.208	0.743	0.569	duong, thieu am, lao am, thieu durong. Lio duong, thieu am, 1so am，
+0.208	0.722	0.572	thitu duong trong Datu S6 chinh la tue hoa tugng! Hoa Loc la thieu
+0.208	0.700	0.569	am （"4"， "g"）， Hoa Quyin lan lio duong （~2"， "7"）. Hoa Khoa la thitu
+0.208	0.678	0.569	duong （"3"， "8"） Hoa Ki la l5o Am （"1"， "6"）， day Ia the, thuoc Ha Do
+0.208	0.655	0.584	ten thifn. Tien thifn chuy En thanh hfu thien Ia dung, thuGc Lac Thu/l
+0.208	0.635	0.572	tire la thitiu am （”4"， "g". lo durong （"2"， "7"） thay doi vi tri, cho
+0.204	0.615	0.591	nen Hoo Lae va HH6o Ki trong Disu St la csi dung cia Lio duong vaV
+0.208	0.588	0.569	1.50 am: con Hoa Quyin vh Hoa Khoa la chi dung cia thifu duong.
+0.208	0.567	0.569	thieu 6m; diy Ja phdp vin dung im duong. ma cang Ih chi dung cia
+0.208	0.543	0.082	tuong 86.
+0.264	0.522	0.513	Mang cic ad chln va le noi Iien nhau （Xem hinh 1）.
+0.204	0.477	0.572	cung）. liy s6 "20" chia cho "5" （nga hanhs） thi duoc "4"， s6 cia van
+0.208	0.455	0.201	vat lhy "a"Ba trung tim.
+0.268	0.433	0.078	Cho nin：
+0.264	0.410	0.230	• S6 “4" trong ngd hanh
+0.208	0.388	0.227	thuoc kim, Ja vi tri Hoa Loc.
+0.264	0.367	0.230	- S6 "4" trong chir s6 thude
+0.208	0.343	0.290	thiy. la vi tri Hoa Ki. Vi vay Diu S5
+0.208	0.320	0.286	Godn menh Jay Hoa Loc va Hoa Ki
+0.208	0.300	0.312	laum chi, do kim va thiy & phuomg.
+0.204	0.277	0.227	bac ma ki thed phuong tay.
+0.268	0.257	0.227	- Cidp Ti, Xe Sicu la hil
+0.208	0.232	0.286	trung kim - kim t cuc-ding li nay
+0.208	0.210	0.275	de dinh cai khbi dau cia ngu hanh，
+0.454	0.188	0.041	H.1

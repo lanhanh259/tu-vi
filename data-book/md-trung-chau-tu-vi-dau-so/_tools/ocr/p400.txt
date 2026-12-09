@@ -1,0 +1,52 @@
+0.480	0.931	0.031	400
+0.721	0.926	0.057	PAT eu
+0.160	0.906	0.080	To W veRem
+0.162	0.895	0.084	Pil Sie Binh
+0.164	0.882	0.055	/odo Net
+0.162	0.850	0.101	BAÊN TRACH
+0.279	0.854	0.037	THON
+0.355	0.857	0.322	Binh giès Thin, ngày 34, ding 4. năm Ta
+0.162	0.839	0.097	Rade Cooés
+0.355	0.840	0.184	Wai. Tän Melo Tan Ro
+0.162	0.826	0.125	Pello Lang vane
+0.725	0.831	0.072	Liêe Theeu
+0.725	0.818	0.043	La Ta
+0.349	0.805	0.148	vB Rhi The
+0.495	0.802	0.210	La ad ie Tise de
+0.162	0.782	0.082	PHÚC BỚC
+0.285	0.784	0.039	MÃO
+0.359	0.791	0.138	ang moll Sie
+0.723	0.786	0.043	T0 Vệ
+0.164	0.769	0.113	Thiêe Todog/sn
+0.160	0.712	0.076	PRU MÃU
+0.290	0.714	0.035	DAN
+0.483	0.716	0.035	SU3
+0.544	0.717	0.084	ww B4
+0.733	0.714	0.047	HG TWE
+0.162	0.699	0.129	Thad Boroug rusng
+0.353	0.704	0.090	n lMe md
+0.160	0.687	0.088	Cor Vião mil
+0.353	0.691	0.113	Pae Bagés
+0.351	0.677	0.060	Fibe Tiah
+0.501	0.639	0.066	H. 69
+0.224	0.595	0.255	- Vàn linh chung mệnh
+0.228	0.570	0.614	"Văn tinh càng minh cách" rére sao văn o cung mise inh
+0.148	0.545	0.696	cũng thân, mà cung mệnh hoặc cang thân ở mộc trong ba cang Ha
+0.150	0.524	0.201	Ti, Siru. Cổ ca nóic
+0.232	0.501	0.186	*X***%A.
+0.232	0.476	0.185	*RE**E*.
+0.230	0.453	0.189	RENDAR1.
+0.232	0.430	0.185	*8**L**
+0.230	0.408	0.113	Phiên 3o:
+0.225	0.381	0.370	Vän tinie cineg rebele lesnog mam li,
+0.230	0.358	0.309	Hang sit úng vế lội ngộ thời,
+0.224	0.333	0.398	Hàme makk tring hocch nhin ichat trorog
+0.225	0.310	0.356	Thai phaam don quet theneg cine thie.
+0.227	0.290	0.129	Dịch nghia:
+0.225	0.263	0.406	Văn tinh cing mệnh hudang vể nam.
+0.223	0.240	0.379	Không nên hội ngỏ hong sát dia,
+0.225	0.216	0.435	Bát wae lung hoanh ngasi kinh trong,
+0.223	0.193	0.390	Tay vin canh quat bode thang mady.
+0.224	0.149	0.614	Cả nhân cho ràng Vin Xeng trie lin, che mis at
+0.146	0.130	0.700	cong meech loa che cong pheng bic Hod Tl See e te
+0.150	0.089	0.240	NHÀN THỚN CHẢM ĐCÃA

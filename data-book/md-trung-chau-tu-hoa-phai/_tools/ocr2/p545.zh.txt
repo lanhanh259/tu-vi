@@ -1,0 +1,38 @@
+0.318	0.918	0.382	thi, ma khong c6 Li Tin ding cung, se de co chuyin phifn mujn，
+0.318	0.896	0.154	co die va tim thin roi logn
+0.356	0.874	0.344	Cu Min cing Ia mit sao dish.pi, neu thi cung minh o cac
+0.315	0.852	0.387	cung Din, Thin, Ti Hoi ma gip Thii Duong, lh y tuong: rol xa que
+0.315	0.830	0.385	huong, la caich tur lip, hobe doi nhi, roi khoi not stnih ra, holc duyin
+0.318	0.810	0.382	hin nhin va con cai rat kem, df co tranh chip, cin co ding thai djdh
+0.318	0.788	0.100	ma bon ba vat va.
+0.356	0.766	0.344	Cu Mon nhip cung loc thin lh y tuapng: tinh bai xich khal
+0.315	0.744	0.385	manh, tuong trung cho sy bo rot, lh y tupng: bin than va luc than
+0.315	0.722	0.385	duyin phSn bac befo. Neiu 6 cung phu mlu thi nin nhin cha me nubil
+0.318	0.700	0.382	hofc tir nho ds cho lam con nudi cia thin thinh: 6 cung phu the thil
+0.315	0.678	0.108	nen ket hon muon
+0.356	0.655	0.344	Cu Min Hoa Lik nhip cung minh, lh g tuyng: c khbu phdc，
+0.297	0.643	0.374	T co khsu tai, nhieunghe ma khng inh ntiung gai kiow truong.
+0.356	0.613	0.344	Cur Min khdng phii lA "thi tinh- （0a0 HEn thi）， nfiu H6o LA
+0.315	0.591	0.385	chi vE dya vio mifng huoi dE kitimn tfn, nhu nghi st, din bifa, Call
+0.315	0.569	0.385	bitu qu6c hoi, dai bifu hi ding nhin din, ngubi moi gioi. gido su，
+0.315	0.549	0.031	ca si.
+0.356	0.525	0.344	Cung can Tan khilh Hoa Lc nhip Cu Min o cung phic duc
+0.315	0.505	0.387	Ih y tuong: cufe dol c6 khlu phic, vi cung phic dire lh cung vi
+0.315	0.481	0.385	huong thu: toa cung quan Ic, la y tuong: co khiu phuc trong su/
+0.315	0.458	0.387	nghitp hofc cong vifs, v du nhur thuing giao wf thi tac, lam cong
+0.315	0.439	0.090	viee vE im thuc.
+0.351	0.416	0.349	Ni minh khing ua Cu Min, toa cung minh kh6 tranh rhieu
+0.315	0.396	0.385	thi phi; neu gip Vin Xuong hole Vin Khdic d5ng cung, bait ke ti hoa
+0.315	0.374	0.303	cia no the nao, at chi vetinh chim khing chuyen nhat.
+0.354	0.352	0.346	Cu Min H6a Ki chi ve difu ting thi pht; nhip cung dien
+0.315	0.330	0.387	trach thi trong nha khing yin Gnv gip them Thien Hinh hojc Duong
+0.315	0.310	0.182	Nhin, e rang c6 hoa tai lao nguc
+0.354	0.288	0.346	Cu Min H6a Ki nhip cung sit ich, curg phu mlu, la g tugng：
+0.315	0.264	0.385	thich nhieu chuyin, ni menh la nguti ding mitng lubi dE kitimn tien
+0.354	0.242	0.346	Cr Min H6a Ki nhip cung mfnh, cufx doi de chuse liy thi
+0.315	0.221	0.264	phi, thuring gip phai cinh ngo khing thufn Joi.
+0.354	0.199	0.346	Cu Min H6a Ki nhip cung thi bach, lh y tuong: thi phi tranh
+0.315	0.177	0.385	chiip vE titn bac; nhip cung quan lic, Ba y tuyng: thi phi trong su
+0.315	0.155	0.385	nghiep, trong cing vifc. Cu Min H6a QuyEn nhip cung tai bach，
+0.313	0.113	0.079	THIEN COLAN
+0.674	0.106	0.021	545

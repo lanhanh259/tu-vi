@@ -1,0 +1,32 @@
+0.279	0.918	0.249	Ý tượng của Trường lưu thùy:
+0.275	0.895	0.509	- Người tọa mệnh thuộc Trường lưu thủy có tượng phiêu bạc,
+0.212	0.872	0.160	xa rời quê hương.
+0.271	0.850	0.517	- Về tình cảm phần nhiều khó tránh trường hợp vì tình thể
+0.212	0.828	0.242	bức bách mà phải đút đoạn.
+0.275	0.805	0.506	- Thường có hành động không thiết thực, đáng tiếc là hay vị
+0.219	0.785	0.498	lương lai mà hi sinh hiện tại, hoặc nhìn cao mà thiếu thực tế.
+0.271	0.760	0.517	- Vi phong cách hành sự hoặc vì hoàn cảnh biến thiên, thường
+0.223	0.738	0.558	hưởng sẽ cắt đứt đường đi của bản thân, khiến cho trong lòng chỉ
+0.219	0.718	0.468	toàn là lời oán than, mà không cách nào quay đầu trở lại.
+0.271	0.672	0.171	(4) Thiên hả thủy:
+0.271	0.650	0.509	Thủy nhị cục ở cung Ngọ và cung Mùi là Thiên hà thủy nhị cục.
+0.271	0.628	0.242	Ý tượng của Thiên hà thủy:
+0.268	0.602	0.520	- Người toa mệnh ở cung vị này phần nhiều đêu có lòng bác
+0.216	0.585	0.119	ái công bình.
+0.271	0.562	0.517	- Thường hay cho người khác mà không cần biết đối tượng có
+0.212	0.537	0.141	cản hay không.
+0.271	0.517	0.513	- Trong sinh hoạt thực tế, thường sẽ khéo quá mà thành vụng.
+0.216	0.493	0.260	tuy rất nỗ lực nhưng lại vô bố.
+0.279	0.472	0.502	- Chi chủ trọng hình thức, mà không suy nghĩ đến việc càn
+0.223	0.450	0.401	›hải điều chinh phương pháp khi tình thế đòi hỏi
+0.275	0.405	0.182	(5) Tinh tuyền thủy:
+0.271	0.382	0.517	Thủy nhị cục ở cung Thân và cung Dậu là Tinh tuyền thủy
+0.216	0.360	0.387	nhị cục, can cung mệnh là Giáp Thân, Ất Dậu.
+0.283	0.337	0.249	Ý tượng của Tỉnh tuyên thủy:
+0.275	0.315	0.167	- Tâm tư khó đoán.
+0.279	0.293	0.405	- Phần nhiều có phong cách hành sự khá bị động.
+0.216	0.257	0.572	nhiệt cắm giánh ng nhận xứ th bị kh ti, có thể nói người này rất có
+0.275	0.192	0.506	Ló Dy hái thi có cung Tuất và cung Hội là Đại hi thúy nh
+0.223	0.160	0.368	-ực, can cung mệnh là Nhâm Tuất, Quý Hợi.
+0.268	0.135	0.234	Ý tượng của Đại hải thủy:
+0.216	0.095	0.160	KHÂM THIẾN RI NGHI

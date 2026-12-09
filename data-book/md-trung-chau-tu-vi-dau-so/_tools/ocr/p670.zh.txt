@@ -1,0 +1,37 @@
+0.211	0.937	0.339	Sau do moi xem den luru nguyet.
+0.214	0.914	0.634	Nam Mao Dau Quan a cung Hoi,hirc thang gieng khoi tu
+0.138	0.892	0.710	cung Hoi, den thang nam, cung menh cua Iuru nguyet d cung Mao.
+0.138	0.871	0.713	tikc tring vbi cung menh cua luru nien. Tinh phep don can, nam At
+0.138	0.847	0.710	Mao khoi Mau Dan （thang gieng）， thang 5 can chi cua cung menh la
+0.138	0.826	0.713	Nham Ngo, vi vay cung thien di co Vi Khic Hoa Ki: cung menh lai
+0.138	0.803	0.710	co Kinh Duong va Da La cua luru nien giap cung: hon nira Kirh
+0.140	0.781	0.710	Duong va Da La cua luru nguyet con xung khoi Da La cua luu nien，
+0.140	0.759	0.710	Kinh Duong cia luru nien, Da La cia dai van, Kinh Duong cza dai
+0.140	0.737	0.710	van, toan bo ding loat bin vao cung tat ach （Tuat） cia luru nguyet.
+0.140	0.714	0.710	Cung Tuat con bi Da La cia luru nguyet doi nhau vai Thier Hinh，
+0.139	0.693	0.709	hon nira con bi chinh dieu Thai Am hoa ki vay chieu. Do to luan
+0.140	0.669	0.710	doan vao thang nam ma xuat hanh se co hung hiem. Vi Khuc Hoa Ki
+0.140	0.648	0.710	va That Sat dong do d cung thien di, da hien thi tinh chat bi thuong
+0.138	0.625	0.156	ton thuoc kim.
+0.216	0.602	0.632	Tir vi du tren co the biet, muon luan doan Iuru nguyet, can
+0.140	0.580	0.708	phai bat dau tim tir dai han, sau do tim luru nien, roi tim lunu nguyel，
+0.140	0.557	0.706	moi co y nghia img dung thuc te. Boi vi, muc dich luan doan lunu
+0.137	0.534	0.711	nguyet chi la tro giup trong viec xu cat ti hung. Neu cir tim loan xa
+0.140	0.512	0.708	mot thang de luan doan, do khong co muc dich nan qua mong lung.
+0.138	0.490	0.236	se de lac vao me cung.
+0.215	0.446	0.395	Bay gio ching lai xem mot vi dy khtc.
+0.215	0.424	0.635	Trong hinh 273, be gai sinh nam Nham Tuat （1982）， nam kei
+0.140	0.401	0.706	tiep mac benh khong thuyen giam, cha me cia be gai da moi Vuong
+0.140	0.381	0.706	Dinh Chi luan doan. Vuong Dinh Chi cho rang co the duong ha hap
+0.139	0.357	0.707	co khoi u, khuyen nen moi bac si chuyen khoa kiem tra that ki lurong.
+0.140	0.335	0.708	Cha me lien mang be gai nhap vien kitim tra, da chimg thuc la khi
+0.139	0.311	0.563	quan co khai u, may la chura ac hoa, co hi vong tri khoi.
+0.215	0.291	0.629	Cung tat ach cia menh ban nay la Thai Am toa thi, nhumg co
+0.141	0.268	0.705	tir sat tinh Hoa Tinh, Linh Tinh, Kinh Duror.g, Da La cung chieu, mac
+0.139	0.246	0.705	benh la dieu khong con nghi ngo, van dE la mac benh gi. Thai Am
+0.140	0.224	0.705	von chi vE benh am phain hao ton, nhumg cung tat ach cua menh ban
+0.141	0.202	0.703	nhieu lic chang hien thi benh tat lic con be, trai lai, co the thay o
+0.138	0.174	0.126	cung menh.
+0.215	0.158	0.627	Mot tuoi chua vao han cung Dau trong tinh ban, luru nien
+0.141	0.112	0.227	KHAM THIEN GIAM BI CAP
+0.795	0.112	0.043	675

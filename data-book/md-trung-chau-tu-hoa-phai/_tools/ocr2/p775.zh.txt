@@ -1,0 +1,37 @@
+0.305	0.919	0.392	nhing tinh trang ke tren; truing hop Ta Phu, Hiru Bst xuat hifn o
+0.305	0.899	0.390	cung phu the, nfu d6 la ngiim bdo menh tao se co hai lin hin nhan
+0.305	0.879	0.392	hose ngoai tinh, vay hon nhin Iin thir hai la vi "di li hon" hosca
+0.305	0.855	0.390	trong tinh trang kihing con cbch nio khic moi dln den thanh lip
+0.305	0.833	0.390	cuoc tinh thir hai. Truing hop nay cin phai nghien cinu tim hifu tinh
+0.305	0.813	0.390	cia cic sao ding cung va tinh hinh ti hoa o trong cung, moi co the
+0.308	0.791	0.385	ohin biet ro duoc. Clng c6 khi ning do ngubi phbi ngiu giy ra tinl
+0.305	0.771	0.387	trang bitin dong, thay d5i trong hon nhin: huding, h6, co tinh cim
+0.305	0.747	0.392	phong ting o bin ngoli nhumg khong nhat dih Ih se li than hay Ei
+0.305	0.727	0.390	hon. Vi vby cin phli c6 thii do nghitm nic, cin thin dE nghitn ciru
+0.305	0.704	0.390	tim hifu vin dE, khong duoc lujn dodn theo kifu chup ma chung
+0.305	0.682	0.041	chung
+0.346	0.662	0.346	Truong hop Ta Fhu holc Hon Bat xuat hien o cung phu the
+0.308	0.641	0.387	thuong thuimg chi vE ngubi phoi nghu la ben c6 the manh, timg.
+0.308	0.618	0.385	16ng vai tro tro luc trong cufe dol cia minh tga, hai ngubi dh giur
+0.308	0.599	0.387	10 nhau vuot qua mot doan dubng bin Ly: nhumng vE tinh cim
+0.305	0.576	0.390	menh tao c6 the la nguoi yfu, cin phai lim cho tim trang duoc binh
+0.305	0.554	0.390	6n, cin phai ding ch l tinh vi clm tinh de duy tri cube sling chung.
+0.305	0.530	0.390	netu khong se de rol vio tim trang co tih. Do khing phai lh menh
+0.305	0.510	0.390	cich co the manh, cho nin trong cufe sfing cin phai dya vio sy tro
+0.305	0.488	0.390	gidp cia ngubi phbi ngiu, cing vi c dho yeu dubi, co cho kh6 khin
+0.305	0.465	0.387	muon dot ph& lai hay Bip tro nsai. moi cin nho quy nhan tro giup
+0.308	0.443	0.387	Cho cin nho quy nhan tro giip khdng phai l giai quyet canh kho
+0.305	0.424	0.387	khdn trong su nghitp hay logf tnir tinh trang khihn d6n vE tii chinih，
+0.305	0.399	0.390	ma lh vin de trong tam hn, tim trang cim gihc uf ohl, met mol
+0.305	0.377	0.390	hodc vi tinh cam trin lany do thuing thuing lh nguyin nhin Ti Phu
+0.303	0.357	0.392	hage Hinu Bft xust hifn o cung phu tha. Fuong nhien, nguci phoi
+0.305	0.335	0.390	ngiu khong cich nio thba min nhu cau ve mat tim hon va tinh thain
+0.305	0.311	0.390	cia mfnh tpo, co the vi nguti phoi ngau qud ban ron voi chuyin
+0.305	0.290	0.390	kihic, hose ngubi phoi ngiu vo tam vot gia dinh, do la co hoi de
+0.305	0.268	0.126	nguot thur ba xen vao.
+0.346	0.246	0.126	Phuong phap chi vin
+0.344	0.224	0.351	• Tim doi tuong hon nihin biet giso lunu thing cim， "mgt nica
+0.305	0.202	0.390	kig' cia ngubi. co Ta Phu hoso Hinu Bit o cung phu the phii la nguoi
+0.305	0.180	0.390	hifu bit va hba hop. Giso Iuru v6i nhau de ting them hifu biet lin
+0.303	0.160	0.338	nhau, la phuong cach tot de ngin chin ngubi ngoti xen vao
+0.305	0.116	0.077	THIEN CO LUI&N

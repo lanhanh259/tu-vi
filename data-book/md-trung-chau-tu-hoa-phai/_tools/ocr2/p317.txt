@@ -1,0 +1,37 @@
+0.308	0.921	0.385	cung tam hợp hội chiêu, kẽ đó nửa là một ở bản cung và một ở đối
+0.308	0.899	0.387	cung, rôi đến đông cung, cuỡi cùng là một ở đổi cung và một ở cung
+0.308	0.877	0.387	tam họp. (Giáp cung; như cung mệnh ở Mùi, Tà Phụ và Hữu Bật ỏ
+0.308	0.855	0.385	cung Ngo và cung Thân giúp cung Mùi: ở cung tam hợp hội chiếu:
+0.308	0.833	0.387	như cung mệnh ở Sửu, Tà Phụ và Hữu Bặt chia ta ở cung Tì và cung
+0.308	0.813	0.387	Dậu hội chiếu; một ở bản cung và một ở đối cung, như cung mệnh ở
+0.310	0.791	0.382	Thìn, Tả Phụ và Hữu Bật một ở cung Thìn một ở cung Tuất chiếu
+0.308	0.771	0.387	nhau; đông cung: như cung mệnh ở Mùi. Tà Phụ và Hữu Bật đồng
+0.308	0.749	0.385	cung ở Mùi; một ở đối cung và một ở cung tam họp: như cung mệnh
+0.308	0.727	0.385	ó Tì, Tà Phụ và Hữu Bật chia ra một ở cung Thân và một ở cung Ngo.
+0.349	0.705	0.344	Như: Vin Xương và Văn Khúc, đông cung là mạnh nhất, kẽ
+0.310	0.685	0.379	đó là giáp cung, kế đó nữa là ở cung tam hợp hội chiếu, rồi đến một
+0.308	0.663	0.385	ở bản cung và một ở đối cung, cuối cùng là một ở đối cung và một ở
+0.308	0.638	0.082	cung tam hợp.
+0.349	0.618	0.344	Như: Thiên Khôi và Thiên Việt, một ó bản cung và một ở đối
+0.308	0.596	0.385	cung là mạnh nhất, kế đó giáp cung, rồi đến ở cung tam hợp hội
+0.308	0.574	0.385	chiếu, cuối cùng là một ở đổi cung và một ở cung tam hợp. Thiên
+0.308	0.551	0.251	Khôi và Thiên Việt không bao giò đông cung.
+0.349	0.530	0.346	Như: Lộc Tôn và Thiên Mã, rất ưa đông cung, kế đó là một ở
+0.308	0.508	0.387	bản cung và một ở đỗi cung, kẽ đó nữa là giáp cung, rồi đến ở cung
+0.310	0.483	0.338	tam hợp, cuối cùng là một ở đổi cung và một ở cung tam hợp.
+0.349	0.465	0.344	Lộc Tôn và Thiên Mã có khá nhiêu biến số, vì có một số nhà
+0.308	0.441	0.387	Đấu Số tính cả Hóa Lộc, lấy nó làm "hoạt Lộc". Lộc Tôn + Hóa Lộc +|
+0.310	0.419	0.382	Thiên Mã là mạnh nhất, kẽ đỏ là Lộc Tôn + Hóa Lộc (không có Thiên)
+0.308	0.396	0.387	Mã cũng cát), rõi đến Lộc Tôn + Thiên Mã, kế đó nữa là Hóa Lộc +
+0.310	0.375	0.385	Thiên Mã (Hóa Lộc là hoạt Lộc, thấy Thiên Mã thì càng tăng động
+0.308	0.354	0.341	thái), rôi đến chi thấy Hóa Lộc, cuối cùng là chi thấy Lộc Tôn.
+0.349	0.330	0.346	Nếu chính tinh gặp các sao nó ghét như bị lục sát tinh xung
+0.308	0.310	0.385	chiếu, sẽ làm tăng hung ách và tác dụng tiêu cực, làm giảm thiếu cát
+0.308	0.288	0.385	tường và tác dụng tích cục. (Kinh Dương, Đã La, Hòa Tình, Linh
+0.310	0.268	0.382	Tinh là tứ sát; thêm Địa Không, Địa Kiếp là lục sát. Như Liêm Trinh
+0.310	0.241	0.382	và Phá Quản đồng cung ở Mảo hoặc Dậu, gập tứ sát (sao tủ và sao)
+0.308	0.224	0.328	hao giao nhau xâm phạm) thì tình hình càng nghiêm trọng.
+0.349	0.200	0.346	Nếu chính tinh gặp các sao nó va như được lục sát tinh xung
+0.308	0.180	0.387	chiếu, thì sẽ giảm thiểu hung ách và tác dụng tiêu cực, còn làm tăng
+0.310	0.158	0.172	cát tường và tắc dụng tích cực.
+0.310	0.116	0.077	THIÊN CO LEÂN

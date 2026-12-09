@@ -1,0 +1,35 @@
+0.212	0.919	0.558	tit st co viin de ve tien bac trong sur nghiep, kho khan ve von lieng.
+0.271	0.895	0.520	Phan tich tren chi thio luan rieng vt tinh huong H6a Ki ［dei
+0.212	0.873	0.580	vanl, chua tinh den tac dung cia cac ti hoa khac, tinh nga hinh cua
+0.212	0.852	0.580	cac sao va sur bitn hoa gitra cac cung. Tuy phurong thdsc phan tich
+0.212	0.828	0.580	kicu nay co hoi han hep, nhung day lh phhuong phap giai doan co
+0.212	0.808	0.576	ban, di khong thiy duge toin cinh, rhumg cing bitt durge dai khai
+0.212	0.787	0.323	IGic nao bat loi, va bat loi ve chuyen gi.
+0.271	0.740	0.520	Trong tinh huong cin gian tien, cac ban co the chi dya vao
+0.212	0.718	0.580	Hoa Ki de dodn so lurge vit cit hung hoa phic. Trrbe da di cap, lic
+0.212	0.697	0.580	gidi dodn dai vin va luu nien, ban c6 the xem xet H6a Ki ldai vin］o
+0.212	0.675	0.576	cung chie nao d& bitt so luroe vie tinh hinh cit hung: trong tiet nay
+0.212	0.652	0.576	ching toi xin gidi thieu mot vai tinh huong nghiem trong hon trong
+0.212	0.630	0.576	do, ding thoi thuyet minh trang thai dac thi co lien quan, va thoil
+0.212	0.610	0.413	ditim co thii su kifn de xiy ra. Xin liet ke nhu sau：
+0.271	0.563	0.520	（1） Hoa Ki Idsi vin） nhip cung menh cua thien bin, nhung
+0.212	0.542	0.576	trong cung menh cia thien ban Iai c twr Hoa Ki, Hba Lec ［nim
+0.212	0.520	0.223	sinhl, Hba Ki ［nam sinhl：
+0.271	0.495	0.517	Ditu kien nay mu6n thanh Iip, duong nhien trrde ten phai
+0.212	0.473	0.576	xem xet vi tri Loc Hoa Ki ［dai vanj, va vi tri Loe Ki Inam sinh］. NEu
+0.212	0.448	0.576	vi tri cia ca hal deu o cung khong hop IL, ldc nay Hoa Ki ［dal vanl se
+0.212	0.428	0.576	thanh luc phd hogi nghiem trong, vi bat Jufn 1a gip tur Hoa Ki, H6a
+0.212	0.407	0.576	Loc ［nim sinh］， hay Ia H6a Ki Inam sinhj, thi tac ding cia Hoa Ki
+0.212	0.383	0.576	［dai vin］ deu se thanh “song Hoa Kj" o cung menh cia thien ban！
+0.212	0.362	0.576	Nhat la luc Hoa Loc ［nam sinhj o cung menh cta thien ban, khi d6
+0.212	0.337	0.576	Hoa Ki ［dai vinl se phs Hon Loe Inim sinh）， lam teu tan moi ki
+0.212	0.315	0.576	vong, moi hi vong se hoa thanh io inh. Ngoii ra, thuing thuing con
+0.216	0.293	0.572	de ton that ve tai san; nhumg thc dong cia no khong chi nhu viy, vi
+0.212	0.272	0.576	trang thai "song Hoa Ki" se lam cho moi sur tinh deu bi ngimg hoat
+0.212	0.248	0.576	ding, mh tinh hu6ng ngimg hoat ding nay lai xay ra o cung minh，
+0.223	0.228	0.565	• vay rat co the vi khong con hi vong, hoac vi khong con tring
+0.309	0.207	0.480	•.dugc mi minh chi nguy dtin tinh mang. Vi du, lic
+0.420	0.183	0.364	tiing diep voi cuang phu the cia thien ban，
+0.513	0.160	0.271	mia thien ban lai gip ty Hoa Ki.
+0.606	0.140	0.182	ui xay ra vin de ve
+0.216	0.088	0.033	726

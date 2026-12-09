@@ -1,0 +1,35 @@
+0.203	0.935	0.659	Cach cuc nay cing co mot dieu kien, hirc la khi Quyen Loc
+0.131	0.913	0.582	cung thi cung menh phai khong gip sit dieu moi quy.
+0.209	0.889	0.653	Neu gap cac sat tinh Hoa Tinh, Linh Tinh, Kinh Duong, Da
+0.131	0.866	0.733	La, ca nhan cho rang chi chi ve "hur danh"， hirc la hiru danh va thuc，
+0.129	0.846	0.549	cang kh6 co the noi" Thien thi cing danh phii guj gia"
+0.201	0.821	0.661	Theo kinh nghiem cua Vuong Dinh Chi, ngubi co Loc QuyEn
+0.129	0.796	0.731	thi menh Chich hop Lam cong vifc ke toan, nhat la truong hop Thien
+0.129	0.776	0.368	Co Hba Loc, Vi Khuc Hoa Quyen.
+0.197	0.734	0.298	- Cuc hurong Li minh cach
+0.199	0.709	0.662	Cach cuc "Cuc huong Li minh” la Tu Vi thi menh & cung
+0.127	0.684	0.704	Ng9, khong gap tir sat, cac sao hinh, ki dong cung （Xem hinh 103）.
+0.199	0.665	0.109	Co ca noi：
+0.201	0.642	0.181	乘骢司谏肃威风，
+0.201	0.621	0.179	气象堂堂立殿中，
+0.201	0.598	0.179	几转王庭分内事，
+0.199	0.576	0.179	终身富贵位王公
+0.197	0.552	0.109	Phien am：
+0.197	0.526	0.331	Thira thing ti gian tic wy phong，
+0.199	0.503	0.396	Khi tuong duong duong Lop dien trung，
+0.197	0.480	0.351	Ki chuyen vuong dinh phan noi su，
+0.197	0.456	0.361	Chung than phii quy vi vuong cong.
+0.197	0.432	0.125	Dich nghia：
+0.197	0.408	0.388	Curoi ngva can ngin that oai phong
+0.197	0.385	0.411	Khi the duong durong giira dien rong，
+0.197	0.361	0.390	Vuong dinh may phen tau phan xir，
+0.197	0.338	0.361	Subt doi phi quy vi vuong cong.
+0.197	0.296	0.666	Trong Dau S6, co vai sao rat ua cu cung Ngo, do la Ti Vi，
+0.125	0.271	0.283	Thai Duong, Thien Luong.
+0.197	0.249	0.664	Trong so do chi co Tir Vi cu Ngo la it khuyet diem, Thai
+0.125	0.226	0.736	Duong cu Ngo thi te o cha qua lo tai nang, Thien Luong cu Ng9 thi
+0.125	0.204	0.736	绝d chd nhin sur viec qua ro; va lai Tir Vila de tinh, cho nen co nhin
+0.127	0.178	0.476	khi doan menh rat xem trong Tir Vi toa Ngo.
+0.199	0.157	0.662	Pham Tir Vio cung Ngo. Thien Phi at se d cung Tuat, Thien
+0.127	0.134	0.738	Tudng at se d cung Dain, tam phuong Dain, Nge, Tuat deu cat lgi.
+0.469	0.081	0.390	TRUNG CHAU TO VI BAU SO -TAM HOP PHAI

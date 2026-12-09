@@ -1,0 +1,31 @@
+0.308	0.918	0.387	hay khing: cing ding de xem hoian canih, noi d, nhi tro, khach san
+0.308	0.896	0.195	lic ra bin ngodi, di xa, xuit ngogi.|
+0.346	0.854	0.349	• Cung vi phic dire aia cung thien di LSp thai cuc la cung tai
+0.308	0.832	0.036	bach：
+0.349	0.808	0.346	Co the xem vi phic khi xust ngoai, xem c6 co hoi dot phad
+0.308	0.786	0.190	hedc co huing di moi hay khing.
+0.346	0.742	0.349	•Cung vi phu miu cia cung then di lip thai cuc la cung tit
+0.308	0.722	0.026	Ach：
+0.349	0.702	0.346	Cung phu mlu chi vf cong danh, danh vong, cho nen co the
+0.308	0.678	0.387	xemn tinh hinh cong danh lic o bein ngodi, Idic xult ngoal, nhu tinh
+0.308	0.657	0.218	hinh di du hoc, di tu nghitp... the nio.
+0.349	0.609	0.182	1.8.8. Cung no boc lip tbai cys
+0.349	0.572	0.085	•Cung nb bc
+0.349	0.551	0.344	Xem mdi quan bf giao vE, ben be, d5ng su, khich hing, tinh
+0.308	0.525	0.095	hinh uu hay liet.
+0.346	0.483	0.346	•Cung vi huynh de cia cung no box lip thai cpc lh cung quan
+0.308	0.460	0.023	loc
+0.349	0.438	0.346	Ding de xem thhi d6 xir su cia ban be, ban ding su. ding
+0.308	0.418	0.236	nghitp co loi hay c6 hpi dsi wfi mfnh ipo
+0.346	0.374	0.349	•Cung vi phu the aia cung no bfe lhip thai ayc la cung dien
+0.308	0.352	0.036	trach：|
+0.349	0.330	0.346	Ding dE xem gia the cia ban khkc gioi. Cing co the ding de
+0.308	0.310	0.387	xemn vi nguoi phioi ngiu cia ban be, nix xem tinh duyin hon nihan
+0.308	0.286	0.174	cia ban be, xem gia thecia ho.
+0.346	0.244	0.349	• Cung vi tir ni cia cung ni boc lip thai cuc la cung phiic
+0.308	0.224	0.028	dirc
+0.349	0.200	0.344	Xemn ve hogt dong giso I thi tpc, gibi tri voi ban be NEtu
+0.308	0.180	0.385	cung ti nir phi H6a Loe nhap cung huyrh de, chi ve menh tgo thich
+0.308	0.160	0.385	giao tE, ura vui choi co dio hoe; ni minh d& roi vo chbn phong trin
+0.308	0.109	0.015	62
+0.497	0.116	0.195	TRLNG CHAl TI N1 BAUSO-TTHOA PHAI

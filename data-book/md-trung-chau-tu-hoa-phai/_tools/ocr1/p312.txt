@@ -1,0 +1,34 @@
+0.216	0.920	0.572	cung mệnh của nguyên cục, xung tất nguy hiểm. Lúc cung quan lộc
+0.216	0.898	0.572	có sao Hóa Kị [năm sinh] tọa thủ, cung thiên di hoặc cung diễn trạch
+0.219	0.875	0.509	phi Hóa Kị không được tái nhập cung quan lộc, nhập ắt hung.
+0.275	0.853	0.513	(10) Đoán lưu niên, đại vận có thể trực tiếp lấy cung hạn phi
+0.216	0.832	0.572	Hóa Kị nhập cung mệnh của nguyên cục để đoán. Nếu cung hạn là
+0.216	0.808	0.572	cung tài bạch của đại vận (hoặc lưu niên), thì chi tốn tải mà thôi. Trái
+0.216	0.787	0.572	lại, nếu là cung mệnh của nguyên cục xung cung tử nữ hoặc cung
+0.216	0.765	0.572	điên trạch của đại vận (hoặc lưu niên), thì tai ách ắt nghiêm trọng.
+0.216	0.743	0.576	Nhưng cung thiên di của lưu niên phí Hóa Kị và xung cung mệnh
+0.216	0.720	0.572	của nguyên cục, hoặc xung cung quan lộc của nguyên cục đêu ứng
+0.219	0.698	0.565	tai ách, vì cung mệnh và cung quan lộc là "nhất cửu đồng cung", đây
+0.219	0.678	0.182	là "Tuyệt Mệnh Ki". |
+0.275	0.635	0.383	5.4.12. Tiến Ma Lộc Kị và Thoái Ma Lộc Kị
+0.279	0.588	0.502	Tiến Thoái Mã Lộc Kị chi xảy ra ở bốn cung Tỉ, Siru, Dăn
+0.223	0.570	0.561	Vão. Trước tiên xin giải thích danh từ "Tiến Thoái Mã". Định một
+0.216	0.545	0.572	cung nào đó làm khỏi điểm của phí hóa (thái cục điếm), lúc cung này
+0.216	0.523	0.572	phí Hóa Lộc hay phí Hóa Kị đến hai cung ở phía trước hay hai cung
+0.216	0.502	0.572	ở phía sau, mà cung có tứ hóa nhộp này lại có tự hóa cùng loại, như
+0.216	0.478	0.498	vậy, Lộc hay Kị phi nhập sẽ bắn theo chiêu nghịch hai cung.
+0.271	0.455	0.517	Can cung trong mệnh bản, can cung Tỉ và can cung Dân nhất
+0.216	0.433	0.572	định tương đồng, can cung Sửu và can cung Mão nhất định tương
+0.212	0.410	0.063	đông.
+0.268	0.388	0.520	Nếu sinh năm Nhâm, tất cung Tỉ là cung Nhâm Tỉ và cung
+0.216	0.367	0.546	Dăn là cung Nhâm Dân, những năm sinh khác thì không phải vậy.
+0.275	0.345	0.506	Trong 12 cung sẽ có tình huống can cung tương đồng, vì cơ
+0.223	0.323	0.558	luyết Ngũ Hồ độn bìy bố mười cung can theo chiêu thuận trên 12
+0.216	0.302	0.572	cung vị, nhất định sẽ có 2 cung vị xuất hiện trùng can. Hệ thống
+0.216	0.278	0.572	mười thiên can này không cách nào đủ 12 cung vị địa chỉ! Do Ngũ hồ
+0.216	0.258	0.572	độn khởi từ Dăn, Dân đến Hợi vừa đủ một vòng 10 thiên can. Khi
+0.216	0.235	0.572	đến cung Tỉ, cung Sừu lại trở về đâu, cho nên cung Tỉ và cung Sửu sẽ
+0.216	0.212	0.572	trùng can vói cung Dần và cung Mão. Vì dương can đối với dương
+0.216	0.190	0.572	chi, cho nên Tí và Dân nhất định sẽ cùng can. Và vi âm can đối với
+0.216	0.167	0.424	âm chi, cho nên Sửu và Mão nhất định sẽ cùng can.
+0.275	0.145	0.513	Bất kể là Tiến Mã hay Thoái Mã, đều có Tiến Mã Kị hay Thoái

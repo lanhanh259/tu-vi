@@ -1,0 +1,5 @@
+0.313	0.919	0.385	Ie lim cho doi tuong chin ghet, hojc giy nin chuyin thi phi: nguyin
+0.313	0.899	0.385	nhan la do qus dE tamn, nin co the noi dung cham dtin bi mit ma dai
+0.310	0.877	0.387	tuong c5y trinh ne, gitiu kin: hosc ndi nhing chuyin Lam cho ngubi
+0.300	0.855	0.400	. ta khong vuil cham vio ndi dsu cia ngubi khik. Diy deu la vi Ce
+0.310	0.835	0.246	Mon thiy vi Phi Quin thiry hop lai giy ral

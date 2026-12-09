@@ -1,0 +1,37 @@
+0.308	0.919	0.159	nguyin nhan se khong li di-
+0.349	0.899	0.344	（3） Cung phu the thay Thai Am H6a Khoa （nim sinb］ o Thin，
+0.308	0.875	0.385	mi can cung Thin la Canh, khilin Thai Am lai tu H6a Khoa. Thai Am
+0.308	0.854	0.385	o cung Thin cung giong nhu mnit trang moc giia ban ngay, nhung
+0.308	0.833	0.385	Thai Am Hoa Khoa so vi cung menh thi gia the thanh bach, co
+0.308	0.810	0.385	danh vongi neu xet o goe d6 khkc, thi ngubi phai ngiu se nhb quan
+0.308	0.791	0.385	he hon nhin mi c6 danh vong, xem xet o goe d5 thir ba thi: menh tao
+0.308	0.766	0.387	sau khi ke hon moi tao Lip dupc dia vi xa hol. Con luain giai thir tu
+0.308	0.746	0.385	Ihn: menh tao chuin bi ra khbi "Thin La Dia Ving"， dE ngubi phoil
+0.305	0.724	0.387	ngau "bi giam long'trong nha. Nhung phin tich tinh vi nhat la
+0.305	0.702	0.387	khong dupc bo qua Thai Am H6a Khoa, vi can cung t H6a Khoa, sel
+0.308	0.680	0.385	Iam tieu hao tic dung cia H6a Khoa, tic lh nguoi vo se mang toin
+0.308	0.658	0.385	bo danh du ma mfnh tpo d5 trao cho Lim tifu ma khong cn gi. cuail
+0.308	0.635	0.385	cing chi con Iai Thai Am mat anh sing, mjt tring moc vao ban ngiy
+0.308	0.614	0.118	thi khong thiy duod
+0.349	0.593	0.344	Cung v6 chinh ditfu in chia nhifu sing gi6, trhc tro, khong
+0.308	0.571	0.387	thufn Ioi, cing ton toi nhifu bith s6 kh6 du doin. NEiu lly cung visd
+0.308	0.547	0.385	tai cia phu nhan X （cung phu thet） Lip thai cuc Lam cung minh, mhil
+0.308	0.525	0.387	cung Hoi lh cung vi tit ach cia nd, khing muay Iai lh "cung vo chinh
+0.305	0.503	0.390	diftu". Cic ban dimg cho ring nhur viy lih ching ta se lly tinh trang
+0.308	0.480	0.385	sikc khoe cia phu nhin X hitn gio ing vi cung vo chinh difu, thuc
+0.308	0.458	0.387	ra, menh Ii hh vin dE ki bi, khing biel ban nghi thef nbo chc vin de
+0.305	0.434	0.051	sau day：
+0.346	0.414	0.167	- Minh ban nay La cia ing X
+0.346	0.392	0.290	• Sirc khde cia phu nhin X trude khi ket hon rat toe.
+0.346	0.370	0.346	• Phu nhin X sau khi ket hon moi bi sur c5 tai nan giao thing，
+0.308	0.348	0.095	phai ngot xe lin.
+0.346	0.327	0.349	• Cih thiet cufc hon nhin nay king thinh ISp, vay phu nhin
+0.308	0.305	0.177	X.c6 bi kh6 sd nhur vay khong？
+0.346	0.263	0.349	Vi du thue tE, nir mfnh tao sinh nim 1957 （Dinh Diu）， toa
+0.305	0.241	0.390	menh o cung Ti, co Thai Am H6e LAc vi Di La tpa thi （xem hinh 10）.
+0.349	0.219	0.144	Thuyet minh cung menh
+0.346	0.197	0.349	Thai Am Hoa Loc （nlm sinh］ toa thiz lai tur H6a Ki. Chi don
+0.308	0.173	0.387	thuin phan tich tinh husing H6a Lic Inkm sinh） Iai tu Hoa Ki cing
+0.308	0.153	0.387	da khien nguoi ta cam thity "ding tiee" cho mfnh tao. Ngubi c6 H6a
+0.308	0.106	0.021	1S2
+0.497	0.113	0.195	TRINCCT MBAESO-TU HOA PHAI

@@ -1,0 +1,32 @@
+0.346	0.918	0.351	- Đồ gia dụng, giuờng, xe hơi nhập khẩấu loại nồi tiếng. (ở
+0.305	0.897	0.300	cung điên trạch) chủ về nhà ở cao cấp, hóa học phẩm.
+0.346	0.875	0.141	- Chủ về mẹ, vọ, con gái.
+0.346	0.835	0.110	5.2.9. Tham Lang
+0.346	0.791	0.349	Ngũ hành thuộc Giáp mộc (khí thuộc Giáp mộc, thể thuộc
+0.305	0.769	0.390	Quý thủy). là sao đảo hoa (Quý thủy). Chủ vẽ tu luyện (Giáp mộc).
+0.305	0.746	0.249	hóa khi làm "tu hành", "công phu Đạo gia ".
+0.346	0.728	0.349	- Chủ vẽ tỉnh cảm, tửu, sắc; sinh hoạt cá nhân không tiết chế.
+0.305	0.704	0.162	đào hoa, nam nữ vụng trộm.
+0.344	0.684	0.351	- Là sao "thiên tài" (tiên thu nhập không thường xuyên);
+0.305	0.662	0.390	Tham Lang Hóa Lậc hay Hóa Quyên, chủ về tham dục, cờ bạc, đầu
+0.344	0.616	0.351	- Công việc giáo hóa thời viên cố là đùng thể tre làm sách
+0.308	0.598	0.382	(Giúp mộc), ngày nay là ứng với "thấy giáo", "giáo dục", "văn hóa".
+0.346	0.574	0.349	- Tài nghệ, văn học, nghệ thuật, tác phẩm nghệ thuật, nấu ăn.
+0.305	0.552	0.141	nghề đòi hỏi sự tinh xảo.
+0.344	0.530	0.351	- Ngũ thuật (phong thủy, y dược, mệnh li, tướng thuật, bốc
+0.305	0.510	0.379	phệ), võ nghệ, thuật dưỡng sinh, thuật thân tiên, tu hành theo Đạo gia.
+0.346	0.487	0.349	- Cây đại thụ rẻ cẩm sâu vào đất, vi với "căn cơ", "căn băn")
+0.305	0.466	0.390	của vạn vật (căn bản của con người: "giáo dục"; căn bán của nhà của:
+0.308	0.444	0.315	"vật liệu xây dựng "; căn bản của đỗ vật: "nguyên liệu").
+0.346	0.423	0.287	- Giấy, gỏ, vật biệu xây dựng, nguyên bệu, quan tài.
+0.346	0.401	0.346	- "Sao thọ", ưa nhập "thọ vị": bỗn cung Tỉ, Ngo. Thìn, Tuất.
+0.308	0.380	0.362	(Tỉ, Ngo là "thiên địa định vị": Thìn, Tuất là "thiên la địa võng").
+0.346	0.357	0.338	- Ứng ở cơ thể con người Chú về can (gan), thận, chân cing
+0.346	0.335	0.305	- Chủ về "tinh, khí, thân" động thi thấy, nhìn, nhin xa.
+0.346	0.295	0.097	5.2.10. Cy Môn
+0.346	0.253	0.351	Ngũ hành thuộc Quý thủy; nhanh môm nhanh miệng "sao
+0.305	0.229	0.236	ảm" (ám diệu), nghi kị, nghi hoặc, thị phi.
+0.344	0.207	0.351	- Cự Môn Hóa Kỳ, chủ về tiếu nhân, thị phi, miệng lưởi, điêu
+0.308	0.189	0.387	tiếng, nghi kị, nghi hoặc, đa nghị, tà niệm, tai nạn bất ngờ, tai nạn
+0.305	0.165	0.067	giao thông.
+0.305	0.120	0.079	THIÊN CƠ LUẬN

@@ -1,0 +1,37 @@
+0.131	0.936	0.723	chi em phi quy, co luc chi chu vE nhieu anh chi em. Nhumg trong so'
+0.133	0.914	0.719	anh chi em at se co nguoi co canh ngo kha hon menh tao; hoac chu
+0.133	0.892	0.692	vE dong su co cing mot xuat than thang tien nhanh hon menh tao.
+0.211	0.869	0.643	Cac sao phu, ta, sat, hoa cung den cung huynh de, cat hung
+0.133	0.848	0.719	lan lon: chi va hoa hop nhumg co "hinh thurong"； hoac chi vE hba
+0.133	0.826	0.721	hop ma khong giuip do lan nhau duoc; hoac chi ve anh chi em d6ng
+0.133	0.803	0.721	nhumg hinh khac, a rieng, tranh chap （gitra ding sy tuy co tro luc，
+0.133	0.780	0.639	nhumg lai co khuynh huong ket be ket dang chong doi nhau.）
+0.211	0.757	0.643	Khi luan doan ve tinh hinh gitra dong su vdi nhau, can phai
+0.136	0.735	0.612	van dung mot cach linh hoat nhimg dieu thuat o duoi day.
+0.209	0.692	0.103	（1） Tir Vi
+0.211	0.667	0.643	Co anh lom co the nho va, nurong tra （hoac chu ve dugcdong
+0.133	0.645	0.719	su de bat）； hoac anh Ion rat giau co. Them tir sat va Dia Khong, Dia
+0.136	0.624	0.719	Kiep, thi khac hai hoac thieu hoa hop, neu khong, anh chi em se pha
+0.133	0.600	0.230	tan, that bai, suy sup.
+0.211	0.578	0.643	Anh chi em gan gui bac quyn quy. Gap Thien Khai, Thien
+0.136	0.555	0.719	Viet, Van Xuong, Vin Khic, Ta Phu, Hiru Bat thi cang quy. Nhumg
+0.135	0.533	0.723	neu gip tir sat, Dia Khong, Dia Kiep, Hinh Ki thi chi ve hinh khac，
+0.136	0.510	0.717	hoac trong anh chi em co nguoi bi suy bai su nghiep. Luru sat va Luru
+0.135	0.488	0.719	Ki nhap cung cing nen de phong trong dai han hoac luru nien anh
+0.136	0.466	0.552	chi em bi hinh khac ton thurong hay pha tan, that bai.
+0.211	0.443	0.641	Gap tir sat, neu cung phu mau co Hong Loan, Thien Hi, thi co
+0.136	0.420	0.505	tha la anh em khac me, ma con khong d6ng tam.
+0.211	0.400	0.624	Thien Ma hoi chieu, anh chi em hir tan, mai ngudi mot noi.
+0.211	0.375	0.322	Cip Thien Phi, ba anh chi em.
+0.211	0.352	0.439	Gip Thien Tuong, ba den bon anh chi em.
+0.211	0.331	0.641	Pha Quan hoi chieu, cing chi ve ba anh chi em; nhumng co
+0.136	0.309	0.715	hinh khac, hoic chia tai san ra d rieng, hoic anh chi em khac me sinh
+0.136	0.286	0.715	ra. Neu cung phu mau ty tap cac sao dao hoa, lai gap Hinu Bat thi
+0.135	0.262	0.477	cang co the luan doan co anh chi em khac me.
+0.213	0.240	0.481	Gip Ta Phu, Hiru Bat, nam anh chi em tro len.
+0.213	0.218	0.639	Hoi hop Vin Xuong Van Khic, thi nam hoac bay ngudi.
+0.137	0.196	0.715	Them Kinh Duong. Da La, Hoa Tinh, Linh Tinh, That Sat, thi anh dhi
+0.136	0.174	0.480	em nen la s6 chan, neu khong se co hinh khac.
+0.211	0.152	0.643	"Ti Vi, Pha Quan"， ba ngubi, bat hba hoac khong giip do
+0.138	0.105	0.232	KHAM THIEN GIAM BI CAP
+0.803	0.103	0.041	249

@@ -1,0 +1,33 @@
+0.131	0.934	0.731	Dậu; người sinh năm Ất Canh, an Tiệt Không ở cung Ngọ, Mùi;
+0.131	0.912	0.729	người sinh năm Bính Tân, an Tiệt Không ở cung Thìn, Tị; người sinh
+0.131	0.889	0.727	năm Đinh Nhâm, an Tiệt Không ở cung Dần, Mão; người sinh năm
+0.131	0.865	0.425	Mậu Quý, an Tiệt Không ở cung Ti, Sữu.
+0.207	0.820	0.655	Tiệt Không là một sao mà chiếm hai cung vi, khi ứng dụng,
+0.131	0.798	0.729	chia ra làm một chính một phó, sao chính gọi là "Chính Không", sao
+0.131	0.773	0.729	phó gọi là "Bàng Không", để phân biệt nặng nhẹ. Chính Không nặng,
+0.131	0.750	0.729	Bàng Không nhẹ. Nếu can năm sinh thuộc dương, thì cung dương là
+0.131	0.728	0.729	Chính Không, cung âm là Bàng Không; ngược lại, nếu người sinh
+0.131	0.705	0.731	năm âm, thì cung âm là Chính Không, cung dương là Bàng Không.
+0.129	0.682	0.407	Sao này không ở hai cung Tuất và Hợi.
+0.203	0.637	0.246	1.8.19. An Tuần Không
+0.203	0.613	0.657	Dựa vào can chi của năm sinh đêm thuận đến cung Quý, hai
+0.125	0.589	0.735	cung kế tiếp an Tuần Không. Ví dụ sinh năm Mậu Ngọ, khởi Mậu ở
+0.125	0.567	0.735	cung Ngọ, khởi Ki ở cung Mùi, khởi Canh ở cung Thân, khởi Tân ở
+0.125	0.544	0.735	cung Dậu, khởi Nhâm ở cung Tuất, khởi Quý ở cung Hợi, thiên can
+0.125	0.521	0.735	đến Quý là dừng. Vì vậy Tuần Không ở hai cung Tí và Sửu, cũng
+0.125	0.498	0.616	chia ra Chính Không, Bàng Không, giống như Tiệt Không.
+0.199	0.451	0.376	1.8.20. An Thiên Mã, Thiên Không
+0.199	0.429	0.657	Khẩu quyết an Thiên Mã Thiên Không theo chi của năm sinh.
+0.199	0.406	0.140	Nguyên văn:
+0.203	0.362	0.172	*#R**T
+0.203	0.338	0.173	*Фе**1;
+0.203	0.315	0.175	=A***+.
+0.199	0.290	0.140	Nguyên văn:
+0.201	0.267	0.322	Giá tiên nhất vị thị Thiên Không;
+0.201	0.243	0.370	Thân mệnh nguyên lai bất khả phùng.
+0.201	0.222	0.302	Dần Thân Tị Hợi Thiên Mã vị;
+0.201	0.198	0.370	Tam hợp Trưởng Sinh kháp đôi xung.
+0.203	0.176	0.123	Dịch nghĩa:
+0.201	0.152	0.348	Trước một cung là Thiên Không;
+0.203	0.129	0.356	Thân mệnh vốn không được gặp.
+0.466	0.084	0.396	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

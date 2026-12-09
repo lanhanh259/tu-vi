@@ -1,0 +1,38 @@
+0.308	0.919	0.387	khong day dua, cing khong thich liin quan din dhuyin khing rol
+0.308	0.897	0.387	ring. Nhamg dieu thuit o tren lh khii luin ve y tugng cia Vin
+0.308	0.875	0.387	Xurong, ph.Sin nhifu vin dung o cung menh, nhung nguoi co Van
+0.308	0.854	0.387	Xuong thi menh khong nhat dinh la hoc nlifu, hoe gioi, nhumg ho
+0.308	0.833	0.387	c6 the bifu l6 khi chat cia sich vo, hoe vain: ft nihieu thi ho cang co
+0.308	0.811	0.223	cing phu him duing noi tai va tri thdc
+0.349	0.790	0.344	Jruong hop Van Xuong toa lac o cung quan Joc thi khong
+0.308	0.771	0.385	duoc xem trong, nhur 6 cung mfnh, bi vi lie Vin Xuong 6 cing.
+0.305	0.747	0.390	quan Ic, nhat dinh Ih se chi vE hoc hinh, hitim ki tiep xiic voi cac
+0.308	0.726	0.385	sich bso khong phai chinh thiing, cho nin thuing thuing hoc tip
+0.305	0.704	0.390	tinh thong chuyin khoa o nhi tning, co tinh thin nghien cinu, coy
+0.308	0.684	0.387	chi, co nang Iuc quan trift dung thing. NEu khdng bl chc hung tinh
+0.305	0.662	0.390	khic ding cung gay tSn hai tinh holn chinh cia nd, thi truing hop
+0.305	0.638	0.390	cung quan He thlly Vin Xuong co the not lh ngwoi hoc nhifu, nhung
+0.305	0.618	0.387	tinh chuyin ma khong ring. Mbu ngobi nly rat co thf tu chm thay
+0.305	0.596	0.387	himg thi va thoa man, boi vi ho doc sich c6 tlm dlc hon nguol, co
+0.305	0.572	0.387	the duoc khai thi chi moi trong chi ci, cho nin se c6 tinh trang "miu
+0.305	0.551	0.279	xanh xuat phat sir mniu Lam niung hon mlu lam”.
+0.349	0.529	0.344	Nhung difu ding nghitn ciru tim hifu lh truing hop Van
+0.305	0.507	0.387	Xuong toa thi cung phu the. Chi vE ngubi phei ngiu la mot ngubi
+0.305	0.485	0.387	c6 hoc, hay goi lh nguii vin minh nhdeu Nic no lh thinh ph.in Lam
+0.308	0.463	0.385	nang cip tinh chat voin c cia chinh tinh, nhumg viin de cing do do
+0.308	0.441	0.385	ma sinh ra, se lam cho minh tao kh6 thinh thin. Chc sao thube kim
+0.305	0.419	0.387	（Va Khic Ih dien hinb） it nutu cang c6 tinh chit "c6 dis, hinh
+0.305	0.396	0.387	khdc"， cho nen, cing co the ndi nguoi phbi ngiu phin nhieu la ngubt
+0.305	0.375	0.387	bat cin nhain tinh, tie it dinh vho chuyin phong hura, thielu ling man，
+0.305	0.352	0.387	cing co the rat kho thodt chi khu6n truyin thding cia "06 nhin ngiy
+0.305	0.328	0.387	nay”. May ma Van Xuong khing pihi lh chinh tinh, cho nen nefius
+0.308	0.308	0.385	chinh tinh thufc loai nhin vit Ling man piong tinh, thi cong dung
+0.305	0.286	0.387	cia Vin Xuong trong tnuing hop niy lih khstn cho menh tgo khing
+0.305	0.264	0.149	thuoc nhom nguos ha luu.
+0.346	0.244	0.346	Ngoii ra, Van Xuong i cung phu the t5i kj thay Vin Xuong
+0.305	0.222	0.387	Hoa Ki. Lic xay ra tranh chip cai va trong hin nhin, dimg bao gio
+0.305	0.200	0.385	noi den chuyen chia tay. li hin, nieiu khing, hic tranh chip dir doi，
+0.305	0.178	0.385	mot ben l6 lori de xuat li hon, chia tay. do thuing thuimg se thinh loi
+0.305	0.155	0.100	tien tri dang tiec
+0.305	0.111	0.023	480
+0.492	0.116	0.197	TRING CHAL T VI DAE SO-TE HOA PHAI

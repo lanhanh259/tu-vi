@@ -1,0 +1,36 @@
+0.349	0.921	0.131	Cung tir nir co Hoa Kt：
+0.349	0.899	0.346	Cung dien trach Ih noi Lam vifc cia mgt nguoi, co the doan ra
+0.308	0.879	0.387	quy ma cing ti lon hay nho, s5 cing nhin vitn chic nhifu hay it: con
+0.308	0.857	0.387	cung tir nir cung vi chi vE hop tbe, lic cung ti nir xust hifn H6a Kl
+0.308	0.837	0.387	cung difn trach rat df bi doi cung xung kich ma c6 phin img khong
+0.308	0.813	0.387	Lianh. Ung nghiem trong thuc tE thuing thuing ih cing ti de xiy ral
+0.308	0.791	0.387	viin de. Gih sir cong ti cin ngubi ta c6 viin de, tbi da chi la sa thai bot
+0.308	0.769	0.390	ngubi de giim chi phi: nhumg nttu cong ti cia mfnh tao co viin de thi
+0.308	0.747	0.387	co the phai ginh mot ding no. Do do, nfu H6a Kj o cung tir ni thi
+0.308	0.724	0.385	khong nen hop tac, ban thin cing khong nin ty kinh doanh Lam in，
+0.308	0.704	0.251	nfu khong, erang se ghp rat nhifu kho khin
+0.349	0.658	0.287	Hoa Loc & cung ti bach, Hoa Ki6 cung phic dic
+0.349	0.638	0.346	Trong Tir Vi Diu St, cung thi bech khing chi chi vE cong
+0.308	0.614	0.387	vifc kiein tien, con chi vE bifu hifn ben ngoll cia cong vifc va nang
+0.308	0.591	0.387	Iuvc nghitp vu. Hoo Loe ocung tai bach vGn lh nguoi rat chu dio, marl
+0.305	0.571	0.387	nbo cang co the quin xuylin, dn thba ch doi bf, co bifiu hifn kift xuai，
+0.305	0.549	0.390	ngu6n tifn cu6n cuon nhung mdt khi bi H6a Ki cia doi cung （cung
+0.308	0.527	0.387	phic duc） din dht, thi se churytin cit thinh hung, khdo qua hoa vung.
+0.308	0.503	0.387	img nghifm trong thuc w thuing thuring la Nic vira moil kitim duos
+0.308	0.483	0.387	tten thi dly tham vong, tic tfe mo ring pham vi hogt ding, saiu do
+0.308	0.461	0.387	Iai lam khing noi, cubi cing, thit ding bufn, phai dong cira. Ngvoi
+0.308	0.441	0.387	c6 15.hop sao nay khbng nhimg khing nin sing Ihp co nghitp, mal
+0.308	0.419	0.387	con phai cin thin trong vifc quin li tien bac; ngoai ra, cing thuing
+0.308	0.396	0.387	xdy ra tinh huGing sou khi kikim dupr tin Iai khong co phiic huing
+0.308	0.375	0.387	thu. Tin thu6e men hay phi chip duing sau khi li hon co the la
+0.308	0.354	0.203	khodng tien tieu xai Ion nhat cia ho
+0.349	0.310	0.154	Cung phuc dirc tu Hoa KF
+0.349	0.288	0.346	Cung phiic dirc la dsi cung cis cung tai bach, trong tinh trang
+0.308	0.268	0.387	no co "tu hoa"， hai cung se di anh hubng iin nhau. Cung tii bach la
+0.308	0.246	0.387	chi ve thu nhjp cia mft nguoi, thjm chi cbn chi ve tinh trang cong
+0.305	0.224	0.390	vife, hic no bi xung kich rit c6 thE vi thst nghitp ma "phs tair: con
+0.308	0.202	0.387	cung phic dic la ding dE xem EQ cis mft nguct, cho nen nguil.co
+0.308	0.180	0.387	"thiy tuong" niy nhat dinh phii cin thin dimg vi kifm soat khong
+0.308	0.158	0.333	tot carn xuc cua minh ma too thanih nguy co trong su nghitp.
+0.305	0.118	0.079	THIEN CO LIAN
+0.669	0.109	0.021	603

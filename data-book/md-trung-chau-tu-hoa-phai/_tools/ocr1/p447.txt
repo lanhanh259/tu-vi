@@ -1,0 +1,32 @@
+0.271	0.918	0.320	Sau kết hôn, sống vui vẻ, dễ phát phì.
+0.275	0.875	0.428	Cung phụ mẫu phí Hóa Lộc nhập cung phúc đức:
+0.271	0.852	0.520	Cha mẹ tính tinh cói mở, thích giao tế, xem trọng chuyện
+0.212	0.830	0.584	hưởng thụ, ta thể diện, vì muốn chiếm cảm tinh mà tiêu xài tiên rất
+0.212	0.807	0.078	rộng rãi.
+0.204	0.772	0.587	thế dược hư ơng ấi quan tâm mệnh tạo, giúp dã nhiều, mệnh tạo có
+0.271	0.720	0.242	Cung phụ mẫu tự Hóa Lộc:
+0.271	0.698	0.498	Là người có khí độ lỏn, có thế làm chủ hoặc ở cấp chủ quản.
+0.275	0.677	0.513	Thông minh, thành tích tốt; lúc còn đi học được thây cổ
+0.208	0.652	0.383	thương yêu; lúc đi làm được mỗi người mến.
+0.275	0.630	0.401	Có phúc ấm của tố tiên, nhưng không giữ được.
+0.271	0.610	0.517	Cha mẹ là người khiêm tốn, có tính độc lập, có duyên với
+0.208	0.585	0.502	người chung quanh, còn có khẩu tải, rộng rãi mà nhiệt tình.
+0.268	0.565	0.524	Người phối ngẫu xuất thân tử gia đình giảu có. (Xin xem|
+0.208	0.542	0.316	thêm mục liên quan trong chương 6)
+0.268	0.497	0.309	(2) Cung phụ mẫu phí Hóa Quyền:
+0.271	0.475	0.428	Cung phụ mẫu phí Hóa Quyền nhập cung mệnh:
+0.268	0.452	0.524	Mệnh tạo nỗ lực làm việc, có thế được cha mẹ, trưởng bối
+0.212	0.430	0.457	quan tâm và hỗ trợ, quá trình trưởng thành rất đác ý.
+0.264	0.408	0.309	Là người tra cải lí, không chịu thua.
+0.264	0.383	0.528	Lúc mệnh tạo đi đòi nọ, phải làm mặt "ngàu", nhưng cũng
+0.208	0.362	0.309	không nhất định người ta sẽ trả đủ.
+0.275	0.317	0.454	Cung phụ mẫu phí Hóa Quyền nhập cung huynh đệ:
+0.275	0.295	0.517	Anh chị em phần nhiều là người có tài năng, tính tình cương
+0.208	0.272	0.331	nghị, có tác phong làm việc quả quyết.
+0.264	0.250	0.532	Cha mẹ dạy đỗ anh chị em mệnh tạo khá nghiêm khắc, phăn
+0.208	0.227	0.361	nhiều phải cạnh tranh với bạn bè đồng sự.
+0.279	0.205	0.364	Cha mẹ có thế chu cắp cho sinh kẽ gia đình.
+0.275	0.183	0.394	Giữa cha mẹ thường xảy ra tranh chấp ý kiến.
+0.275	0.138	0.442	Cung phụ mẫu phi Hóa Quyền nhập cung phu thê:
+0.212	0.092	0.030	448฿
+0.491	0.095	0.305	TRUNG CHÂU TỪ VI ĐẦU SÔ - TỪ HÒA PHẢI

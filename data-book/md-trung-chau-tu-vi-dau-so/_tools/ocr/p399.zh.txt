@@ -1,0 +1,26 @@
+0.220	0.937	0.639	Vi KOvdec i sao tien pan, bai cien cauk we wo nghifp. gip Thom
+0.144	0.916	0.717	L die a ii cbt f ptin, cin con the Bam Bhng thuetk thei cho Vi
+0.218	0.874	0.643	Mung negub tuike menis cich "Vi Tham torg hink" trong
+0.136	0.851	0.725	xi hit heke ds phia nlkice lan khdeg Lm gpamn. Viong Dinh Chi co
+0.138	0.829	0.723	mde geot bae E bie si nepei kthos, tic La, ong thuse loai merh cach
+0.133	0.806	0.729	nay, Bic si mgoei kboa co sat khi lom, nguon theo nghe nay phai dung
+0.138	0.785	0.725	dao beo, Knih chit co bin duong nhien co cha bsong tong vori thuyet
+0.133	0.762	0.727	cia cf nkin. Nhung Vung Dinh Chi con gap mot menk tso khac.
+0.136	0.740	0.727	ngooi nay la giao s vat I vat li thusc nghiem thi phai dung dung cu
+0.133	0.717	0.731	ma moc, cho nen Vurong Binth Chi cing cho rang hop von tinh chat
+0.131	0.696	0.733	cue mhanb cach non. Do di co the thaiy, kbong nen cau ne ca quyet
+0.129	0.675	0.532	ail c6 whin, ma chi men LEnh hdi linbn than cia no.
+0.205	0.650	0.659	Mevii thuosc cach auc niy, cung meh rait nen gap sao lic.
+0.127	0.629	0.735	Ngmet sids ndon MEle,Thar Lang Foa Loc; nguoi sinh nam Tan. gap
+0.127	0.607	0.651	Lac Tia cbe amg Dia, cboo nea &fu co te thaek "phi cach".
+0.203	0.583	0.661	Cas tik un Toae Lang tip Hite Tith hoile Linh Tinh, humg
+0.125	0.561	0.739	wte lop Hbe Tiube bofc Linde Tinke o as aang （cung thien di）
+0.127	0.538	0.739	Ba towg cdles hlsk 6a, 6） bet wh omng Stu dit woi Vi Khiic
+0.121	0.515	0.743	Li b ob let Hbe Lind Lai kbdoeg duer dfeg Cug wtil Kad Dasong.
+0.127	0.493	0.653	mfe Mng last shir tiod rine se lr trifr teu sic mvoeed cica nluask
+0.448	0.452	0.037	460
+0.688	0.450	0.074	TAWACR
+0.813	0.381	0.035	BAU
+0.690	0.344	0.062	Lat Tial
+0.807	0.312	0.045	TUAT
+0.456	0.169	0.070	H綠

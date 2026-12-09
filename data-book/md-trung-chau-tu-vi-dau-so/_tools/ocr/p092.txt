@@ -1,0 +1,51 @@
+0.131	0.938	0.731	Quản, Tấu Thư, Phi Liêm, Hì Thân, Bệnh Phú, Đại Hao, Phục Binh,
+0.131	0.914	0.115	Quan Phú.
+0.207	0.870	0.349	1.8.44. An Lưu Xương Lưu Khúc
+0.209	0.847	0.409	Khẩu quyết an Lưu Xương, Lưu Khúc:
+0.207	0.823	0.140	Nguyên văn:
+0.207	0.704	0.456	Lưu Xương khởi Tị vị; Giáp Ất thuận lưu khứ.
+0.207	0.680	0.501	Bất dụng Từ Mộ cung; Nhật Nguyệt đồng niên tuế.
+0.205	0.660	0.489	Lưn Khúc khởi Dậu vị; Giáp Ất nghịch hành tung.
+0.207	0.633	0.520	Diệc bất dụng tứ Mộ; Niên Nhật Nguyệt tương đông.
+0.205	0.610	0.125	Dịch nghĩa:
+0.205	0.589	0.483	Lưu Xương khởi ở cung Ti, Giáp Ất đi thuận.
+0.205	0.564	0.657	Không dùng Tứ Mộ cung, lưu niên, lưu nhật, lưu nguyệt
+0.127	0.541	0.185	cũng an như vậy.
+0.205	0.522	0.501	Lưu Khúc khởi ở cung Dậu, Giáp Ất đi nghịch.
+0.203	0.496	0.659	Cũng không dùng Tứ Mộ cung, lưu niên, lưu nhật lưu nguyệt
+0.127	0.472	0.187	cũng an như vậy.
+0.203	0.427	0.657	Hai câu khẩu quyết cuối cùng nói, khi an Lưu Xương, Lưu
+0.127	0.405	0.733	Khúc của lưu niên, lưu nguyệt, lưu nhật, lưu thời, đều lấy theo thiên
+0.125	0.380	0.049	can.
+0.203	0.359	0.661	Các phái khác vốn không có Niên Giái và Lưu Khúc, đây là bí
+0.127	0.336	0.493	truyền của phái Trung Châu Vương Đình Chi.
+0.142	0.296	0.072	Lưu niên
+0.240	0.298	0.088	Giáp Át
+0.349	0.297	0.121	Bính Đinh
+0.485	0.297	0.088	Mậu KI
+0.608	0.298	0.236	Canh Tan Nhàm | Quy
+0.141	0.275	0.122	Lưu Xương T
+0.298	0.275	0.043	Ngọ
+0.357	0.276	0.057	Thân
+0.415	0.276	0.047	| DẬu
+0.485	0.273	0.064	Thân
+0.542	0.276	0.045	Dậu
+0.606	0.274	0.043	Hợi
+0.674	0.276	0.025	Ti
+0.733	0.277	0.041	Dần
+0.801	0.276	0.045	Mão
+0.142	0.257	0.084	Lưu Khúc
+0.240	0.257	0.043	Dậu
+0.281	0.257	0.124	Thân | Ngọ
+0.411	0.257	0.037	Ti
+0.487	0.256	0.086	Ngọ i Ti
+0.606	0.257	0.045	Mão
+0.667	0.259	0.045	Dần
+0.733	0.258	0.027	Ti
+0.803	0.258	0.037	Hợi
+0.205	0.217	0.175	1.8.45. Lưu diệu
+0.207	0.192	0.653	Phái Trung Châu dùng các sao trong đại hạn, lưu niên, lưu
+0.129	0.171	0.370	nguyệt, lưu nhật, lưu thời, gồm có:
+0.207	0.148	0.655	Lưu Khôi, Lưu Việt, Lưu Lộc, Lưu Dương (Kinh Dương), Lưu
+0.125	0.091	0.035	96
+0.472	0.096	0.393	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

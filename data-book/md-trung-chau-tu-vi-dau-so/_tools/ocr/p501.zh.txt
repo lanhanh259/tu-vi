@@ -1,0 +1,61 @@
+0.209	0.938	0.140	• Dich nghia：
+0.209	0.916	0.649	Tir Vi, Vi Khic, Pha Quan hoi Kinh Duong, Da La, la hoa
+0.131	0.894	0.164	loan lan at chu.
+0.207	0.871	0.115	-Chi giai：
+0.209	0.850	0.487	Day cing la noi Tir Vi va Pha Quan thu menh.
+0.205	0.804	0.158	- Nguyen vin：
+0.211	0.783	0.326	紫撤权忌会羊陀，虽获吉而无道.
+0.207	0.760	0.528	Tir Vi quyEn kihpi duong ai, tuy hoach cat nhi wo deo.
+0.203	0.737	0.146	- Dich nghia：
+0.207	0.714	0.651	Ti Vi Hba Quyen Hoa Ki hoi Kinh Duong, Da La, tuy dugc
+0.131	0.693	0.405	cat nhumg va dao. （Xem hinh 155, 156）
+0.203	0.670	0.119	-Chi giai：
+0.205	0.646	0.536	Day la noi Tir Vi Hoa Quyen, hoi Vi Khic Hoa Ki.
+0.133	0.602	0.086	HUYNH DE
+0.283	0.602	0.086	TIMENH
+0.448	0.602	0.128	NGOPHU MAU
+0.641	0.603	0.121	MUI PHUC DUC
+0.799	0.602	0.051	THAN
+0.136	0.590	0.094	Thlle Ce binh
+0.316	0.590	0.129	Ti Vimibu （Quytn）
+0.684	0.591	0.091	Phh Quinham
+0.133	0.534	0.072	PHUTHE
+0.265	0.533	0.039	THIN
+0.314	0.531	0.072	Vidu 1：
+0.678	0.533	0.105	DIEN TRACH
+0.809	0.533	0.045	DAU
+0.135	0.522	0.101	Tblr Sdt vamg
+0.316	0.516	0.216	Nam menh sinh nam Nham
+0.318	0.503	0.224	Tu Vitpi cung Ngo （hay TI）
+0.131	0.467	0.058	TUNG
+0.265	0.465	0.045	MAO
+0.678	0.465	0.093	SVNGHIEP
+0.803	0.467	0.051	TUAT
+0.133	0.453	0.115	Taai Devsg mitu
+0.678	0.452	0.125	Likm Triob vuomg
+0.133	0.440	0.123	Thitn Lwvag midu
+0.680	0.441	0.154	Thitn Phi midu （Khos）
+0.682	0.429	0.041	Dt La
+0.131	0.396	0.082	TAI BACH
+0.261	0.395	0.043	DAN
+0.306	0.397	0.084	TATACH
+0.450	0.397	0.125	SUU THIEN DI
+0.651	0.396	0.115	TI CIAO HOU
+0.817	0.397	0.039	HOI
+0.138	0.382	0.119	Va Khfc rhtn （Kj）
+0.316	0.382	0.109	Taltn Ddaz hdm
+0.501	0.382	0.115	Than Laog vrpmB
+0.678	0.384	0.099	ThaiAmmitu
+0.137	0.371	0.119	Taitn Tadmg mier
+0.316	0.371	0.090	Cy M6n ble
+0.501	0.371	0.078	Kinh Duomg
+0.456	0.321	0.076	H.155
+0.205	0.278	0.160	- Nguyen vin：
+0.211	0.257	0.175	紫徽贪狼为至淫.
+0.209	0.235	0.285	Tie Vi Tham Lang wi chi dim.
+0.203	0.211	0.150	- Dich nghia：
+0.203	0.189	0.343	"Tir Vi, Tham Lang"la rat dam.
+0.203	0.166	0.121	-Chi gii：
+0.205	0.145	0.653	Day la chi cach "Phit. thiy dao hoa" （xem hinh 157）； cing
+0.129	0.102	0.043	s04
+0.470	0.109	0.388	TRUNG CHAU TU V BAUSO-TAM HOP PHAI

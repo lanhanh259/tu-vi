@@ -1,0 +1,35 @@
+0.310	0.919	0.382	suy nghi mudn di xa dE tim hudng phit trien. Con truing hop
+0.308	0.899	0.385	H6a Lic ［dai vin］ nhap cung thitn di hay cung tir nir cia nguyen
+0.308	0.875	0.387	cuc, thuing thuong chi la cich suy nghi diy mong tuong, ma
+0.308	0.854	0.387	thieu hanh ding quyet dinh. Truing hop Hoa Ki ［dai vinl nhip
+0.308	0.833	0.387	cung thitn di hay cung tir nir cia nguyen cuc, la chi vE bst bube
+0.308	0.811	0.387	phai di vi H6a Ki se xung kich "ngi cung'， thong thuing trong
+0.308	0.788	0.387	rinh trang niy. phbi "dich dong'. cin kim theo mit s6 t6n that. Vi
+0.308	0.766	0.387	vay: lic Tusn dodn, ngoli vife xem xet chc szo cin phai quan sdt
+0.308	0.746	0.385	hien tuong, tir hoa, truoc tien phai dinh vi hien tuong t hoa （ndm/
+0.308	0.724	0.385	sinh］ o menh ban mguyin cuc, roi phin tich anh huing cia dei
+0.308	0.704	0.387	vin bin doi voi menh bin nguyin cvc, cufi cing mol ding Iuu
+0.308	0.684	0.387	nien bin df tufn tu tim chc su kitn se xdy ra. Tuy tdn nhifu thoi
+0.308	0.662	0.387	gian, nhung dsy la phuong thec phin tich mfnh ban chinh xic
+0.349	0.614	0.344	O tren ching tn ds tim hifu mdi quan he cia tuytn menh dil
+0.308	0.598	0.385	va tuyen tir dien, hai tuyin cung niy dfu c6 thf xem vE vin di xa va
+0.308	0.574	0.387	"dich ding".Nhumg 65 hop so nio phi hda thi df xay ra tai nan giao
+0.308	0.552	0.385	thong? Thoi diem nbo cin phai cha y de phing? DE trdnh xdy ra tail
+0.305	0.529	0.390	nan giao thong, co cach nho °xu cit t hung" khong? Dudi day xin
+0.308	0.508	0.387	gibi thifu mot s5 kat cliu minh bin c6 nguy co cao xdy ra tai nan giao
+0.308	0.485	0.090	thong, nhu sau：
+0.349	0.443	0.346	Cung difn trach cia thien ban phi H6a Ki nhip cung tir na.
+0.308	0.421	0.279	cung tie nir tw H6a Ki holc c6 H6a Ki ［nim sinhl：
+0.349	0.399	0.346	Lic cung difn trach cia thitn bin phi Hba Ki nhip cung tir
+0.308	0.375	0.387	na, tuy co the xdy ro quan be dio hoo phic tap, roi rdm trifn mitn，
+0.308	0.355	0.385	nhung doi voi cung dien trach cin thitn bin, vh dang bi H6a Ki
+0.308	0.335	0.385	quay Lei xung kich cing co y tuong df xiy ra uai nan giao thong.
+0.308	0.313	0.387	Cho men cing mot hifn tuong phi hoa thuc ra ngSm chia hai y
+0.308	0.291	0.387	nurong, ch hai deu co thbi difm ing nghifm cia ching/ Lic cung tie
+0.308	0.268	0.387	nte lai tu H6o Ki hoac co HCa Ki ［nim sinhl, thd cang phai cin thin
+0.308	0.247	0.387	hon, boi vi tinh trang niy se lim ting iuc xung kich cung dien trach，
+0.308	0.227	0.387	chi ve tin thuong co thE. Dic bift la Nic dai van tring difp voi cung
+0.308	0.205	0.387	dien trach hay cung tir nir cia thitn bin, Nic ra ben ngodi hay di xa
+0.308	0.185	0.387	cang phai chi g: xet o gie di khic, tinh trang niy cing c6 the xay ra
+0.305	0.165	0.215	quan he dio hoa thube loai nguy hier
+0.497	0.121	0.195	TRLNG CHit ri wDlt SO .TiHOA PHLAI

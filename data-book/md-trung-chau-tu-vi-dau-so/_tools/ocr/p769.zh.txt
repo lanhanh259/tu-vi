@@ -1,0 +1,35 @@
+0.201	0.934	0.667	*Tu V.Pha Quan" a hai cung Siru hoac Mii, Pha Quan Hoa
+0.131	0.910	0.738	Loc: hai "L.iem Trinh. Tham Lang" s cung su nghiep, ma Tham Lang
+0.129	0.892	0.474	Hoa Ki: cung tai bach la "Vu Khic That Sar"
+0.201	0.866	0.669	Do ban chat cua cung su nghiep nen tinh he nay chi va
+0.127	0.843	0.742	khufch trromg su nghiep mot cach qua dang, dkc biet la lam an
+0.127	0.819	0.744	trong lanh vuc kinh doanh tieu ding, thurong Iap nhieu chi nhanh，
+0.125	0.798	0.743	lam tang them tinh hudng rai ram. Ngoai ra, lei vi qus mai me kiem
+0.125	0.775	0.744	rien, thay Ioi quen nghia, khien de xay ra su thay ddi trong quan he
+0.123	0.751	0.573	Riao te, thieu tre lurc,doi nguoi kh6 tranh qua vatva.
+0.195	0.729	0.674	Cung tai bach la "Vi Khic, That Sar"， cing chi ve tinh toan
+0.121	0.705	0.749	cin than, dong thoi lei co hao khi dam mao hiem, can phai xem xel ki
+0.121	0.682	0.419	van han de dinh nen lam hay dirng lei.
+0.193	0.635	0.678	Pha Quan doc tpa, Hba Loc d hai cung Dan hoac Than: d6i
+0.119	0.610	0.752	cung la "Vi Khic, Thien Tuong"； cung tai bach la That Sat; cung su
+0.119	0.589	0.600	nphiep la Tham Lang Hba Ki: At se co Loc Ton hpi hop.
+0.191	0.564	0.680	Luc phat dong cia tinh he nay la d Tham Lang Hba Ki, hai
+0.119	0.540	0.749	Loc Ton va Pha Quan Hoa Loc, vi vay thurbng sira dbi muc tieu tien
+0.117	0.516	0.754	thui ma khong biet dimg lai. ThAt Sat thi cung tai bach, d tinh he nay
+0.117	0.493	0.756	co dac tinh la gibi tinh todn, khto ding tien dE teo giao tinh, l6i keo
+0.117	0.468	0.756	nguti ing ho, do do tinh chat cia Pha Qufn Hoa LGc se phat l6
+0.117	0.442	0.207	khong sot chit nao.
+0.187	0.421	0.686	Cung tat ach la "Thai Durong, Thifn Luomg". g4p sat tinh, la
+0.115	0.396	0.756	cho tn thurong chi mang cia tinh he nay, vi vay can phai lunu y van
+0.117	0.372	0.128	de sirc khoe.
+0.185	0.325	0.690	"Liem Trinh, Pha Quan" d6ng ao & hai cung Mio hoac Dau，
+0.117	0.300	0.534	Pha Quan Hoa Loe, hoi Kinh Durong holc Da La.
+0.187	0.276	0.685	Tinh he nay ciing la t6 hop sao cd tham vong kha lon, cho nen
+0.115	0.252	0.756	su nghifp cua ho cing la cuc ditn I6m, va phain nhieu deu co lien
+0.117	0.228	0.754	quan den lanh vuc giai tri, vui choi, nghe thuat hoac tieu dung
+0.117	0.203	0.113	huring thu.
+0.186	0.180	0.687	Do tinh chat cua cung tai bach, nen khi van dung ten bac
+0.117	0.157	0.757	thurong c tinh hubing nhur "Han Tin difm binh”， cang nhifu cang
+0.115	0.133	0.666	tGt, cin phai luu y dai han hohc Iunu nien de"xu cat ti hung".
+0.461	0.090	0.413	TRUNG CHAU TU VI BAU RO - TAM HP PAI
+0.117	0.081	0.035	724

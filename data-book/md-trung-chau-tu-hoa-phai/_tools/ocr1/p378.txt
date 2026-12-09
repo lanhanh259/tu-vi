@@ -1,0 +1,24 @@
+0.275	0.920	0.405	Cung tài bạch phi Hóa Khoa nhập cung tật ách:
+0.275	0.898	0.509	Thích hợp đi làm, cũng có thể mở tiệm nhỏ buôn bán, làm
+0.216	0.877	0.569	mậu dịch; có thế được trưởng bối trợ lực, kiếm tiên nhẹ nhàng, bình
+0.212	0.853	0.580	ón thuận lợi, nhưng không nhiêu, chi vừa đủ mà thôi. Đối xử với bạn
+0.212	0.833	0.167	bè bình hòa, vui vẻ.
+0.271	0.788	0.420	Cung tài bạch phí Hóa Khoa nhập cung thiên di:
+0.271	0.767	0.520	Ra ngoài kiếm tiền sẽ thuận lợi, có thế được quý nhân giúp
+0.212	0.745	0.580	đỡ. Xã giao bạn bè, hiền hòa lịch sự; vợ chồng sống với nhau hạnh
+0.212	0.722	0.268	phúc, bầu không khi lãng mạn.
+0.212	0.612	0.580	làm ăn với bạn bè, tuy không kiếm được nhiều tiền, nhưng cũng ít
+0.212	0.587	0.119	góp nguy co.
+0.279	0.412	0.435	Cung tài bạch phi Hóa Khoa nhập cung điền trạch:
+0.275	0.390	0.513	Tài vận bình ốn, có kế hoạch hợp lí, cân đối thu chi, không)
+0.216	0.368	0.572	lăng phí, sẽ dành dụm một phần nhỏ để phòng khi căn thiết. Có thể
+0.219	0.345	0.569	họp tác làm ăn với người khác, có thể làm các nghề nghiệp liên quan
+0.238	0.322	0.528	n bất động sản. Lúc mua tậu nhà cửa, sẽ chía ra nhiều kì để tha
+0.238	0.305	0.286	in; lúc thiếu tiên, có thế thế chấp nì
+0.283	0.258	0.413	Cung tải bạch phí Hóa Khoa nhập cung phúc đức
+0.283	0.237	0.498	Biết tính toán tỉ mi, làm ăn hiếm khi bị lỗ nhiều, có thể thu lo
+0.216	0.213	0.576	bình ốn. Biết hưởng thụ, nhưng có tiết chế, cân đổi thu chi, sẽ tiêu tiên bỏi
+0.219	0.192	0.569	dưỡng kiến thức cho thị hiếu lành mạnh. Có thể điêu chuyển vốn liếng
+0.216	0.170	0.520	cho sự nghiệp của người phối ngẫu, đòi sống hôn nhân ít sóng gió.
+0.216	0.102	0.149	KHAM THIÊN BI NGHI
+0.751	0.095	0.033	379

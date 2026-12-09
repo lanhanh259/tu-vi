@@ -1,0 +1,37 @@
+0.310	0.919	0.382	sing hay o troc, cao quy hay xiu xa, co ling tu tin hay chan nin that
+0.310	0.901	0.379	chi, nghiem tic hay pho dien, v.v-. h do 16 hop sao d cung quan 5og
+0.308	0.877	0.387	quyet dinh. Dong co tur husbng tnude khi that hifn & loi nbi va hinh wil
+0.313	0.855	0.377	a do cic sao d cung phic dirc bifu thi, cin hanh vi bieu hien thi tio
+0.313	0.835	0.377	wieu i cung tai bach. Liy mit hoc sinh de lim vi du. tri thie aia tri
+0.308	0.813	0.385	Ia tich chira trong cung tit ach, khi chat vin nha diu dang cia tre la
+0.308	0.791	0.385	do cic sao cia cung mfnh bifu thi, cin ding Iurc hoc hinh la do cac
+0.308	0.771	0.385	sa0 trong cung quan Ifc phit dfng, nhung thinh tich t6t hay xsiu thi
+0.305	0.749	0.249	cin ci che sao d cung tai bpch dE lufn doin
+0.349	0.727	0.344	Mbi moe cung trong Ti Vi Dsu St dfu co chire ning dic biet
+0.308	0.707	0.385	cia no, nic ll, mbi mot cung tiu cing dung riing. Lic sao nio do
+0.305	0.689	0.387	Hoa Quytn, co thE doa vilo tinh d hinu cia sao dE trith khai hoat
+0.308	0.663	0.385	dong tich cuc, vi H6a Quyin Ih thufe hoa, ma tinh hoa la thieu dot
+0.305	0.641	0.387	boke lin, cho nen Iuc tic ding cin Hbe Quyfn co thE noi lh dong luc
+0.308	0.620	0.385	ning Ien. Hitn Lay Thien Bins H6a Quyfn toe thi cung minh ds
+0.305	0.598	0.390	Lam vi du, se thay d5i mot s6 thp tinh luoi biting chi noi mh khong
+0.308	0.576	0.382	Iam cua Thien DSng: cing se cai thien thm trang da siu da cam, do
+0.308	0.556	0.382	du. thitu quyet doin cia no. Vi viy. ngubi o6 Thitn Ding Ho
+0.308	0.534	0.385	Quyin toa thi cung menh tuy vin da sfu da cim, nhumng c6 the nhd
+0.305	0.510	0.387	hanh aing tao thc thuc sE dE thodt khoi tinh "huor biling" ， con co thal
+0.305	0.490	0.387	vin dung cim xic mot chch hifu qui dE ning cao hinh tuong va vi
+0.308	0.468	0.385	tri xs hoi cia ho, c6 thE Lim chuythn bithn tinh tieu arc nhur do du，
+0.305	0.443	0.387	thieu quyet dodn, thinh ning iuc phin doin co tim nhin hudng toil
+0.308	0.424	0.056	tuonglai.
+0.349	0.402	0.344	Tir hoa, bat luSn Ih H6a Lie, Hoa Quyen, H6a Khoa hay Hoa
+0.308	0.379	0.385	Ki idic nhip cung minh, deu se khitin quan nifm "ngi chip' cia
+0.308	0.355	0.385	minh tpo cang ning them. Ngay ch Hoa Ki, cing vi ciu duoc "boi
+0.308	0.337	0.385	“ngi" ma " thu vho" bin thin. Lai liy Thien D6ng H6a Ki thi menh
+0.308	0.315	0.385	de lam vi du, ngi hanh aia Thitn Ding thufe thiy, ve bin chat la
+0.308	0.295	0.382	chi vE "uri"， vi Nham thiy I duong thiy. l "quang minh Joi lacr）
+0.308	0.273	0.382	nhumg Hoa Ki lai khith Thien DSng thiy tro thinh im hin, khiei
+0.305	0.251	0.390	tinh chat ~da sfu da cam thinh tieu cuc hon, u dm bat minh, cing
+0.308	0.227	0.385	se khitin tinh "do du, thifu quyet doin' din bith thinh tinh hay lo
+0.308	0.209	0.256	Lsing, thim chi li tinh hay buon rau, tu diy vo.
+0.349	0.185	0.344	Gid thiet lic Thiten Ding H6a Quyin roi vao cung tit ach, col
+0.305	0.165	0.387	the dua vio chirc nang cia cung tit ach de giti thich Thien Ding
+0.495	0.123	0.197	TRNG CHit:Tiv DitsO-rC noA PHiI

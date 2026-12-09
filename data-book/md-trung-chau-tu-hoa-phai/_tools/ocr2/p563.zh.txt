@@ -1,0 +1,38 @@
+0.346	0.919	0.346	Thien Hinh ua ci Vin Xuong va Vin Khic thinh cip hoi
+0.305	0.897	0.390	chitu hose dong do, la g tuyng: tp kifm che nhumg khong mang khi
+0.305	0.877	0.390	Lanh Jeo teu dieu. Neu Thitn Hinh o cke cung Din, Mio, Dju, Tuat
+0.305	0.854	0.390	nhap mieu, ma thiy Vin Xuong, Van Khis, c5 rhan cho la "chic vi
+0.305	0.832	0.390	cai quin bien cuong"， nhung khong phat la vo tudng, phin nhieu
+0.305	0.811	0.390	chi vE chirc vio ma lam cing vife wan ging nhu nhan vien hai quan
+0.305	0.788	0.208	va co quan xuat nhap canh ngiy nay，
+0.346	0.768	0.349	Thai Duong, Cu Min, Thitn Hinh cing hoi hop, la chirc vi
+0.308	0.747	0.385	cai quin vE hinh phip. Thii Duong, Thiln Long, Thitn Hinh cing.
+0.305	0.726	0.374	hoi hop, thliy chic sao sat ki la g tuong: quan cai qodn vE kifn tung.
+0.346	0.704	0.349	Ti Vi gip Tham Lang o hai cung Ti holc Ngo. holc d6ng ao
+0.305	0.684	0.390	voi Tham Lang 6 hal cung Mho holc Dlu, thi ua thly Thifn Hinh，
+0.305	0.660	0.390	khong phai Ih "Dio hoa pham chd , co the t kiem che. "VG Khic
+0.305	0.638	0.390	Thit Sar ding cung vdi Kinh Duong, co Thitn Hinh d6ng a6, c6
+0.305	0.618	0.390	nhan noi la "cfim khi cy ben dE kitimn tien'， nhur th clt t6c, d5 te; img
+0.305	0.596	0.315	o thoi hien dai con co the lh bic si ngogi khos, nha khoa.
+0.346	0.574	0.351	Thitn Hinh o hai cung Sinu hole Mii c6 sle thli "co khbe" （c6
+0.305	0.552	0.210	doc va hinh kh&c）， bat loi vE luc thin
+0.346	0.529	0.349	Cung Iat ach co Thiin Hinh, lai co them cac sao sdt ki xung
+0.305	0.510	0.390	hoi La g tuong: Nic nhb dl bi thuong t5n hobe di tit bim sinh. Cung
+0.305	0.487	0.390	tit aich cia Iunu nien, dai vin mnh thiy Thien Hinh, Kinh Duong xung
+0.305	0.465	0.215	hei, chi ve phai dong din phiu thujt
+0.346	0.443	0.349	Thien Dieu la y tuyng: dho hoa, c6 co hpi ghp doi tupng hon
+0.305	0.421	0.390	phoi, hodc chi ve moi gip di yeu. Cic sao nhu Him Tri, Dai Hao，
+0.305	0.399	0.390	Mic Duc, o6 thE Lam mnanh them thbi xfiu cia Thien Dieu, nhua hieu
+0.308	0.375	0.387	shc, tring hon, benh ve tinh duc. Hing Loan, Thien Hi thi co thel
+0.305	0.354	0.390	gidm nhe st xiiu cia Thien Dieu, co ldc chi chi vE dupc nguil khic
+0.305	0.330	0.156	gidi ua thich hay theo dual
+0.346	0.310	0.349	Thien Dieu khing ua thii minh o hai cung Siru hojc Mui, lay|
+0.305	0.288	0.359	hurgng: ngubi nay de quyin huytin chiin phong hos tuyet.nguyet.
+0.346	0.268	0.349	Van Xuong, Vin Khie ding 46 vi Thitn Dieu, ngubi nay ar
+0.308	0.244	0.387	c6 tinh phong Iuu; Van Xuong, Van Khic ding di voi Thitn Hinh
+0.305	0.224	0.118	thi c6 tinh thiet thuc.
+0.344	0.200	0.351	Thien Dieu gip cac sao sat ki se lam manh them tinh dhiat vi
+0.308	0.178	0.387	saic ma chude hoa, cfn phli xem tinh chat cia t5 hop chinh dieu va d
+0.305	0.157	0.390	cung nbo ma dinh. Netu 6 cung tai bach, lh y tugng: vi tinu sdc ma
+0.305	0.114	0.079	THIEN CO LIIAN|
+0.669	0.109	0.021	563

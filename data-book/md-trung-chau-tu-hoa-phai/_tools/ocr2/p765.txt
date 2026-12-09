@@ -1,0 +1,36 @@
+0.349	0.916	0.315	6.3.37. Ai là người kết hôn muộn? Ai một đời lẻ bóng?
+0.349	0.872	0.346	Trong giới mệnh lí học, một để tải được nghiên cứu tìm hiểu
+0.308	0.850	0.387	đã lâu nhưng đến nay vẫn còn tranh luận không ngừng, đó là, tại sao
+0.308	0.828	0.387	phụ nữ xinh đẹp lại giỏi giang, chỉ cần qua khỏi tuổi thích hợp kết
+0.308	0.808	0.385	hôn thì sẽ thành phụ nữ lớn tuổi có thế đơn thân suốt đời? Trong khi
+0.308	0.785	0.385	người phụ nữ bình thường, không có tải năng gì, thì thường lại dẻ
+0.305	0.764	0.390	kết hôn sinh con. Thực ra, có kết hôn hay không là một chọn lựa
+0.308	0.741	0.387	trong cuộc đời, nhưng cuộc sống không chỉ là một sự lựa chọn, mà là
+0.308	0.721	0.387	làm thế nào để bản thân được tự do tự tại, vui vẻ, hạnh phúc mới là
+0.308	0.697	0.387	điều tối quan trọng. Rốt cuộc, người đã kết hôn thì có nỗi khố không
+0.308	0.677	0.387	thể nói ra, còn người chưa kết hôn thì lại loay hoay tim mái nhà để
+0.308	0.655	0.387	quay vẽ; nhưng văn đề tôn tại là,bộ mặt của hạnh phúc là điều mà
+0.308	0.631	0.208	người ngoài đều không thể biết được.
+0.346	0.611	0.349	Có một số phụ nữ mặt mũi trắng trẻo, xinh đẹp, vớc người
+0.308	0.589	0.387	cũng không xấu, trình độ học lực, giáo dục không thấp, trong nghề
+0.308	0.566	0.385	nghiệp cũng có biểu hiện khá tố, thái độ đối nhân xử thế của họ tuy
+0.308	0.544	0.385	không đặc biệt thân thiết, nhưng cũng tốt, thường được bạn học, bạn
+0.308	0.522	0.385	bè, đông sự khen ngoi, nhưng sự thực là đã qua tuổi thích hợp kết
+0.305	0.498	0.387	hỗn! Chung quanh số phụ nữ có nhiều điều kiện tốt này không phải
+0.308	0.476	0.385	là không có người thích họp để chọn, nhưng hai bên đêu không bị
+0.308	0.456	0.385	"điện giật"1 "Đàn ông tốt không phải đã chết hết rối, mà là họ đêu đã
+0.308	0.434	0.387	kết hôn", "Phụ nữ ở độ tuổi như tôi đã không còn hí vọng chuyện
+0.308	0.412	0.387	hôn nhân", đó thường là những lòi than đây u cán của số phụ nữ
+0.349	0.372	0.346	Cô ấy đã được làm mai khá nhiêu lần, nói cô ấy là cao thủ
+0.308	0.347	0.387	trong chuyện này cũng không phải là quá, cô ấy đã có đủ kinh
+0.308	0.325	0.387	nghiệm để xác định đối tượng có bị "out" ngay lãn đầu tiên gặp mặt
+0.308	0.303	0.387	hay không! Bạn bè xung quanh đêu nói rằng cô ấy quá kén chọn.
+0.308	0.281	0.387	nhưng cô ta cảm thấy cân phải trung thành với nguyên tắc, vì chông
+0.308	0.259	0.387	là người mà mình phải sống chung suốt cuộc đời, nếu không chọn ki
+0.308	0.239	0.197	lưỡng thì tương lai sẽ như thế nào?
+0.349	0.217	0.346	Có nhiều phụ nữ rõ ràng bản thân có điêu kiện khá tốt, cũng
+0.308	0.197	0.387	không phải là người vi đại gì đế người ta sợ "với không tỏi", nhưng
+0.308	0.172	0.385	tại sao cứ mải lang thang trên con đường tỉnh đuyên hòn nhân mà
+0.308	0.153	0.387	không bước vào cửa? Tại sao họ toàn là gặp những đối tượng không
+0.308	0.109	0.077	THIÊN CƠ LUẬN
+0.667	0.103	0.023	765

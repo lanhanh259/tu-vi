@@ -1,0 +1,77 @@
+0.197	0.938	0.400	Thanh danh hifn dat phong van buroc，
+0.197	0.914	0.355	Hai han thong dong phi quy yen.
+0.199	0.871	0.645	Liem Trinh gpi la "hing ti" do tinh chat uy vi cia no, nhumg
+0.121	0.849	0.725	lai khong mang tinh pha hoai giong nhu Pha Quan, cho nen sat khi
+0.121	0.826	0.723	cia Pha Quan lon hon Liem Trinh. Vi vay ngubi Liem Trinh thu
+0.121	0.805	0.573	menh cing kha binh hoa, cuoc doi it song gi6, trac tro.
+0.125	0.761	0.070	PHU THE
+0.296	0.759	0.095	HUYNH DE
+0.448	0.760	0.084	NGOMENR
+0.626	0.760	0.117	MUIPHV MAU
+0.793	0.761	0.045	THAN
+0.125	0.748	0.119	Thitn Tubmg binh
+0.310	0.748	0.119	Thitn Lurong mifu
+0.493	0.749	0.101	Liem Trish miki
+0.489	0.735	0.099	Thhit Stt seog
+0.125	0.692	0.051	TUNO
+0.257	0.691	0.039	THIN
+0.308	0.689	0.068	Vidyl：
+0.669	0.691	0.070	PHU THE
+0.803	0.694	0.039	DAU
+0.125	0.678	0.088	Cu Mbn hink
+0.308	0.674	0.306	Phai trai qua gian nan mdi co thanh t
+0.119	0.622	0.086	ITAI BACH
+0.257	0.624	0.043	MAO
+0.676	0.624	0.088	DIEN TRACH
+0.786	0.623	0.053	TUAT
+0.125	0.610	0.089	TirVimg
+0.678	0.612	0.095	Thitn Dbng hin
+0.125	0.598	0.113	Tham Lang binh
+0.125	0.555	0.076	TAT ACH
+0.255	0.555	0.127	DAN THIEN DI
+0.446	0.555	0.117	SUUGIAO HO
+0.639	0.555	0.121	TI SUNCHIEP
+0.805	0.555	0.037	HOI
+0.125	0.541	0.109	Thitn, Ce nxmg
+0.308	0.543	0.107	Thien Phi mudu
+0.497	0.543	0.094	Thdi Duroeg han
+0.669	0.544	0.095	Va Khic bih
+0.125	0.530	0.099	ThaiAmrhan
+0.669	0.531	0.101	Ph& Quln binh
+0.450	0.481	0.072	H.113
+0.125	0.437	0.087	HUYNH DE
+0.279	0.438	0.083	TIMENH
+0.441	0.440	0.124	NGOPHUMAU
+0.626	0.441	0.129	MUIPHUC DUiC
+0.784	0.441	0.053	THAN
+0.127	0.425	0.117	Thila Luong hdm
+0.308	0.427	0.103	Thlr Sai nrmR
+0.669	0.429	0.113	Litm Trinh midk
+0.123	0.369	0.078	PHU THE
+0.251	0.369	0.045	THIN
+0.298	0.368	0.074	vidu2
+0.669	0.373	0.099	DIEN TRACH
+0.799	0.374	0.043	DAU
+0.125	0.357	0.076	Ti Vi binh
+0.125	0.344	0.134	Thien Toing wmsg
+0.125	0.301	0.058	TUNG
+0.257	0.302	0.041	MAO
+0.678	0.305	0.066	VNGHI&
+0.791	0.307	0.051	TUAT
+0.127	0.288	0.107	Thltn Ce mnnmk
+0.678	0.292	0.090	hd Qula wrm
+0.127	0.277	0.091	CyMinmiteu
+0.125	0.244	0.083	TAI BACH
+0.253	0.246	0.045	DAN
+0.296	0.247	0.086	TATACH
+0.441	0.249	0.121	SiTHIEN DI
+0.636	0.249	0.111	HCuOHON
+0.801	0.250	0.041	HOH
+0.129	0.233	0.109	Tham Lang binh
+0.310	0.234	0.109	Thki Puroeg ham
+0.499	0.235	0.080	a Khdc nurpm
+0.669	0.238	0.109	Thlta Bleg mids
+0.310	0.223	0.092	Thai Am mita
+0.497	0.225	0.082	Ta Phi mik
+0.444	0.174	0.076	H.114
+0.123	0.111	0.235	KHAM THIEN GLM BI CAP

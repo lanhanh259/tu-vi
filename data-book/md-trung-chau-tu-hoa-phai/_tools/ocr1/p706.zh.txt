@@ -1,0 +1,33 @@
+0.208	0.920	0.584	sinh］ va Hoa Ki ［dai van））， doi voi luu nien ma noi, day la ap luc tir
+0.212	0.897	0.580	“the" sinh ra （thien ban la the, dai vin la dung. doi voi luu nien thi
+0.212	0.875	0.580	dai van Ja thE, luru nien ia dung）. Cho nen di tiep xic true tep vin
+0.212	0.853	0.580	khong den noi nao, vi "the tac dong den "dung" oo stic anh huong
+0.212	0.832	0.580	nho hon "dung" tsc dong din "ther. Noi mot cach khkc, hung that
+0.208	0.810	0.584	str la lic Htba Ki inunian） xung pbs.Hi6a Loc ldoi vanl, tinh huong
+0.208	0.787	0.201	nay mdi nghiem trong！
+0.268	0.765	0.524	Vidu. can cung tai bach cia dai vin.khisn Hia Ki xung.cuns
+0.212	0.743	0.584	ti bach cia.shicn bian ve li thuyet, ia nghiem trong, vi "dung xung
+0.208	0.720	0.584	the". Cho nin lic luu nien nhip cung co Hoa Ki phan nhieu se xay
+0.208	0.700	0.584	ra ton that ve tai chinh （lic luan menh, cin phai thin trong. phai xem
+0.208	0.678	0.584	xet can cung tai bach cia dai vin phi Hoa Loc nhip cung nao, de biet
+0.208	0.655	0.587	nguyen nhin cia tinh trang tien bac durgc mit, tot xlflu; con phai
+0.208	0.632	0.584	mang cung dai van so tai quy ve thien bin de tra xet sur vifc lien
+0.208	0.610	0.584	quan, viy moi la trinh tur luan giai ding chchl） Trong Ti Vi Diu so
+0.208	0.590	0.584	Ti Hon phai, tnuong hop "dung xung thev dou xem lh su c5i nghiem
+0.208	0.563	0.063	trong.
+0.264	0.543	0.528	Lic Iuu nien shap cung co Hoa Ki fdai vinl, thuimg thuong
+0.208	0.433	0.584	（vi du, Hoa Ki ［dai vin］ o cung menh cia dai vin xung cung menh
+0.212	0.412	0.580	cia thien bin, Hoa Ki ［dai van］ o cung quan Ife cin dai vin xung
+0.208	0.390	0.584	cung quan Ioe cia thien bin. Lic Juru nien mhap cung e6 Hoa Ki［dai
+0.212	0.367	0.580	van］. Ja nam xdy ra sur c6, luru nien nhap cung bi H6a Ki ［dai van］
+0.208	0.345	0.584	xung, day la nam tir thinh da thanh suy）. Nhung, gid thiet khong
+0.212	0.322	0.580	phai lia cing logi tuong xung, thong thuing cung bi H6a Ki［dai vin］
+0.212	0.300	0.576	xung （vi du Hoa Ki ［dai van］ nhip cung Dsu, cung bi Hoa Ki xung la
+0.212	0.278	0.576	cung Mao, lic Iunu nien nhip cung Mio, d6 la nim bi xung kich），
+0.208	0.257	0.580	cing la nim xiy ra sur co （cung bi xung sinh ra tur hoa la chuyin tot，
+0.212	0.235	0.580	it nhat day cing la luc de khang thuc hifn duoc chirc trach, tham chi
+0.212	0.212	0.576	la tu Hoa Ki cang khong phai la hoan toan xau, ma thurong thuing
+0.212	0.190	0.245	chi ve da trir dugc hoa can）."
+0.268	0.137	0.520	Lay cung minh （nguyen cuc） lam "chi the" de luan giai, tac
+0.212	0.102	0.156	KHAM THIEN BI NGHI
+0.751	0.095	0.030	707

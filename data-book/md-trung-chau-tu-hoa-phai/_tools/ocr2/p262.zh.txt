@@ -1,0 +1,34 @@
+0.308	0.919	0.387	Ngubfi oo menh cach niy hitimn khi c6 hinh ding mao hifm, ma muc
+0.305	0.897	0.374	tieu rot rho cia ho lh theo dubi cufe siing ling man, hop y, de chju
+0.346	0.860	0.169	Cung thien di thay Vi Khic
+0.346	0.838	0.346	La nguoi khs co dinn kith, mit khi da xac dinh chi hurong vi
+0.308	0.818	0.387	muc tieu cia tien d6, ho se kh6 thay d6i hoic bo phe. Di gip tro luc
+0.308	0.796	0.385	do inh hurbng cia ben ngoii, mfnh tao vin nhdm diin li tuing cia
+0.308	0.773	0.385	minh bang caich truc tiep holc di duing ving Mkc di ho khong roil
+0.308	0.754	0.385	muc tieu li tuing nhumg vin dsi mjt voi thue vf de Sn dinh til
+0.308	0.729	0.385	chinh. Ho cing rat to md, mudn hifu so vE th gioi sieu linh, vel
+0.305	0.707	0.164	nhang ki nhan dugs don Cat
+0.346	0.672	0.164	Cung thien di thay Cu Mom
+0.346	0.650	0.346	VE nhin sinh quan, mfnh tao lubn nhin doi qua Iing kinh
+0.308	0.626	0.385	mlu xdm, cdm thly ban thin dang dsi dln voil thf gich u Am. hon
+0.308	0.604	0.385	a0n. Vi viy. minh tao neu khoeg phai lh nguct gibu cim tinh, thi
+0.308	0.584	0.385	clng co hing thd doi voi non giko, triet hpe. Do hp mong mudin thay
+0.308	0.562	0.387	doi the gioi, nen co the tihinh thi nhin hay nha vin biti trich the
+0.305	0.540	0.387	tuc: clc nghe nhu chuyin viin tur phip, bc st y ts, v.v... cing co tha
+0.305	0.520	0.387	Ih hudng di cia cufe doi ngubi nly: hp cin oo the thinh nhlin sfl
+0.308	0.497	0.385	trong gidi ton gido, vi ngubi co mfnh cich nly phin nhifu dfu co
+0.305	0.475	0.108	long tir bi Lanman.
+0.346	0.433	0.282	2.7.4. Xem sy agblfp cia choog tir cung thitn di
+0.346	0.397	0.346	Trong Tir Vi Diu S6 cia Tir H6a phai, Nic lujn doan dai vin
+0.308	0.375	0.385	thir hai hay thir ba （hoic lic hufn doln Iunu nitn）， do cuing thien di la
+0.305	0.355	0.387	cung vi tai bach cia cung phu the, cho nen quan sit cung thien di
+0.308	0.332	0.385	cia dai vin （hosc hnu nitn） khing nhing co the hifu ro tinh hinh hai
+0.305	0.310	0.387	nguii xir sy voi nhau, mi con oo the xem xet ve tinh hinh nghe
+0.305	0.290	0.387	nghitp cia "ngubi aiy. Duti day ching wi se phan tich mot s6 t6
+0.305	0.266	0.154	hop de ban doc tham khio.
+0.346	0.222	0.154	Cung thien di co Vi Khic
+0.346	0.204	0.346	Vi Khic la "thi tinh （sao tien tiil, cin la soo tuong trung ve
+0.305	0.180	0.387	quin sur. thong thuing "ngubl Ey* lh nguii trong gioi tai chinh, tien
+0.308	0.160	0.385	te, thuong nghiep hoic quin nhin. Trong d6 nfu VE Khic H6a Lic，
+0.305	0.113	0.023	262
+0.492	0.120	0.200	TRLNG CHAU TU VI DAU SO-TU HOA PHLAE|

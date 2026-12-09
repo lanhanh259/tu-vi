@@ -1,0 +1,82 @@
+0.207	0.939	0.119	-Chugiai：
+0.209	0.913	0.653	That Sat d cung Ti thi khong ding: That Sat a cung Ngo thi
+0.133	0.891	0.730	dugc Liem Trinh thi cung phic dirc & Than, co the kem che nhau; d
+0.133	0.869	0.728	haicung Dan hoac Than la cach "Trieu dau, duoc cat hoa mdi ding.
+0.205	0.830	0.160	-Nguyen van：
+0.209	0.807	0.287	七杀临身命，流年刑忌灾伤.
+0.207	0.782	0.516	That Sat lim thin menh, licu nien hinh ki tai thuong.
+0.136	0.743	0.082	CIAO HGU
+0.285	0.743	0.109	TI THIEN DI
+0.454	0.741	0.041	NGO
+0.491	0.741	0.091	TAT ACH
+0.634	0.738	0.129	MUI TA! BACH
+0.136	0.728	0.088	Cer Mbn binh
+0.316	0.730	0.111	Lifm Trinh binh
+0.807	0.736	0.049	THAN
+0.503	0.727	0.129	ThiEn Luong wrome
+0.686	0.725	0.094	Thht Sir midu
+0.316	0.717	0.131	Thien Tubmg vuemg
+0.131	0.672	0.090	SV'NCHIEP
+0.262	0.670	0.256	THIN （I） Ngudi sinh nam Giap
+0.681	0.669	0.058	TUNG
+0.133	0.661	0.113	Tham Lang mwiu
+0.811	0.668	0.043	DAU
+0.684	0.657	0.109	Thien Dbng hinh
+0.131	0.602	0.101	DIENTRACH
+0.257	0.603	0.049	MAo
+0.398	0.605	0.193	Merh ban nguyen cuc
+0.692	0.600	0.053	HU TH
+0.809	0.600	0.045	TUAT
+0.131	0.590	0.091	Thai Amhdm
+0.692	0.588	0.078	/a Khdcmrd
+0.131	0.576	0.082	Kinh Duong
+0.131	0.533	0.085	PHiC DUC
+0.261	0.533	0.133	DAN PHU MAU
+0.454	0.532	0.099	SUUMENH
+0.653	0.531	0.115	Ti HUVNH DE
+0.819	0.530	0.035	HOI
+0.131	0.520	0.076	Tir vi mid
+0.312	0.520	0.099	Thits Ce hdm
+0.499	0.520	0.105	Pha Quln mitu
+0.682	0.518	0.113	Thai Durong ham
+0.131	0.507	0.105	Titn Pbi mitu
+0.312	0.507	0.045	BaLa
+0.452	0.455	0.082	H.213
+0.129	0.413	0.055	TUNO
+0.281	0.414	0.107	TI PHUTHE
+0.444	0.414	0.144	NGO HUYNH DE
+0.634	0.414	0.103	MUTMENH
+0.805	0.415	0.049	THAN
+0.129	0.400	0.093	Cy Mba bimh
+0.312	0.400	0.117	Litm Trinb binh
+0.499	0.400	0.134	Thitn Luong nrmg
+0.682	0.402	0.099	Thir sat mifu
+0.312	0.387	0.136	Thito Turbng vemg
+0.499	0.388	0.058	Lou Pi
+0.255	0.341	0.366	THIN （2） Lou nien Canh Than. Bap That Sar
+0.680	0.344	0.080	PHU MAU
+0.811	0.346	0.045	DAU
+0.682	0.333	0.111	Thien Dbng hinh
+0.682	0.320	0.078	Luu Duong
+0.413	0.286	0.164	MGmh ban Iuru nien
+0.127	0.272	0.078	TAT ACH
+0.257	0.271	0.045	MAO
+0.680	0.276	0.086	PHUCDUC
+0.807	0.277	0.047	TUAT
+0.129	0.260	0.090	TiuAmham
+0.684	0.264	0.095	Va Khicmieu
+0.129	0.246	0.083	Kinh Duong
+0.129	0.209	0.072	THIENDI
+0.261	0.208	0.138	DAN GIAO HGU
+0.454	0.209	0.133	siuSU NGHIEP
+0.651	0.211	0.134	TI DIEN TRACH.
+0.815	0.214	0.039	HOI
+0.129	0.196	0.076	TeVimite
+0.312	0.194	0.099	Tbits Co hdm
+0.501	0.198	0.101	Phd Quin mitu
+0.682	0.201	0.111	ThAi Duong hdm
+0.129	0.185	0.105	Tlea Phi midu
+0.312	0.182	0.043	aLa
+0.456	0.132	0.078	H.214
+0.469	0.097	0.390	TRUNG CHAU TI VI DAUSO-TAM HOP PHAI
+0.125	0.086	0.041	576

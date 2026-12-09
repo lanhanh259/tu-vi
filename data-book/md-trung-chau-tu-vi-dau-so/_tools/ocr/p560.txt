@@ -1,0 +1,61 @@
+0.209	0.938	0.150	- Dịch nghĩa:
+0.213	0.917	0.640	Cự Môn, Thiên Đồng, Thiên Lương, xung mà còn hội hợp 4
+0.137	0.887	0.196	người có tài năng.
+0.211	0.866	0.121	- Chú giải:
+0.216	0.845	0.634	Cần phải an mệnh ở cung Thân vô chinh diệu, đổi cung •*
+0.137	0.824	0.713	"Thái Dương, Cự Môn", cung Tí có "Thái Âm, Thiên Đông", cung
+0.138	0.798	0.710	Thìn có "Thiên Cơ, Thiên Lương" đên hội hợp, còn phải la người
+0.138	0.775	0.610	sinh năm Đinh, được cát hóa mới đúng. (Xem hình 200)
+0.140	0.728	0.053	TỪ NỮ
+0.299	0.732	0.108	TỊ PHU THẺ
+0.474	0.733	0.041	NGỌ
+0.522	0.734	0.097	HUY ĐỆ
+0.671	0.734	0.035	MUI
+0.719	0.732	0.047	MỆNH
+0.138	0.714	0.088	Từ Vi vung
+0.719	0.719	0.060	Vin Khuc
+0.819	0.727	0.027	THAN
+0.139	0.703	0.093	Thất Sát bình
+0.137	0.657	0.087	TÀI BẠCH
+0.279	0.653	0.528	THIN Sinh giờ Thìn, ngày 20, tháng 11, nâm Đình PH Guin hàn
+0.819	0.655	0.029	Di:
+0.138	0.643	0.156	Thiên Cơ miều (Khoa)
+0.329	0.641	0.156	(Hợi, Mão, Mùi)
+0.138	0.631	0.138	Thiên Lương vượng
+0.719	0.634	0.094	Liêm Trish Aish
+0.331	0.625	0.384	Chủ về có tài năng, có thể dương danh ở
+0.330	0.607	0.103	nước ngoài
+0.138	0.584	0.082	TẠT ÁCH
+0.267	0.586	0.055	MÀO
+0.719	0.586	0.078	PHÚC ĐỨC
+0.819	0.586	0.031	nAt
+0.138	0.572	0.125	Thiên Tưởng hăm
+0.138	0.513	0.080	THIÊN DI
+0.281	0.513	0.142	DẪN GIAO HOU
+0.480	0.512	0.144	SỨU SỰ NGHIỆP
+0.690	0.512	0.119	TỈ ĐIỆN TRẠCH
+0.828	0.513	0.023	на
+0.138	0.499	0.132	Thái Dương vượng
+0.333	0.500	0.103	Vo Khỏc miễu
+0.522	0.498	0.181	Thiên Đồng hượng (Quyn)
+0.719	0.499	0.099	Thiền Phủ nung
+0.138	0.487	0.132	Cụ Môn miều (Ki)
+0.331	0.486	0.123	Tham Lang miếu
+0.522	0.487	0.152	Thai Ăm miếu (Lộc)
+0.138	0.473	0.068	Linh Tinh
+0.522	0.472	0.070	Hou Bat
+0.138	0.460	0.051	Tà Phụ
+0.483	0.429	0.082	Н. 200
+0.209	0.383	0.173	- Nguyên vặn:
+0.218	0.360	0.329	E/*#=4****c
+0.213	0.334	0.524	Cự Môn thủ mệnh, tam hợp sát tấu tất tao hóa ách.
+0.209	0.312	0.154	- Dịch nghĩa:
+0.214	0.286	0.604	Cự Môn thú mệnh, tam hợp có sát tinh ắt sẽ bị hóa hoạn.
+0.209	0.265	0.126	- Chú giái:
+0.211	0.239	0.628	Gặp Kinh Dương, Linh Tỉnh hoặc gặp Hóa Tình, Đà La mới ding
+0.209	0.194	0.169	- Nguyên văn:
+0.216	0.169	0.253	E/$.#*
+0.211	0.142	0.482	Cự Môn thủ huynh đệ, cớt nhục tham thương.
+0.207	0.122	0.153	- Dịch nghĩa:
+0.209	0.095	0.523	Cự Môn thủ cung huynh đệ, cốt nhục bất hòa.
+0.141	0.064	0.238	HÂM THIÊN GIẢM BÍ CẤP

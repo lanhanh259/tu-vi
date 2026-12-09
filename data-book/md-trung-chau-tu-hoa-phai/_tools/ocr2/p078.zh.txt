@@ -1,0 +1,26 @@
+0.349	0.919	0.228	Dia Khing vi Dia Kifp giip cung thin：
+0.349	0.894	0.346	Cube doi gip nhitu trac tro, duong doil gip ghenh, hofc co
+0.308	0.875	0.385	the co khuyeht diem, hojc xem nhe coi hing trin Thich hop nghien
+0.308	0.854	0.169	ciru cac mon hoc it nguii bitt
+0.349	0.810	0.223	Hoa Tinh va Linh Tinh giap cung than：
+0.349	0.788	0.346	Chi vE co the co khuyet tit, dod nguil nhifu song gid, trd
+0.305	0.766	0.387	n8il. kho phit trifn. Chc so nihu Thien Co, Cu Min, Thitn Tudng
+0.308	0.746	0.385	Thien Luong rit ki bi Hoa Tinh, Linh Tinh giip cung. Hba Tinh, Linh
+0.308	0.724	0.274	Tinh giap cung than, thing thuing chi veE vit va
+0.346	0.680	0.123	（2） Luc giap thin cit
+0.346	0.658	0.195	Ti Vi, Thien Phi giip cung thim：
+0.346	0.636	0.177	Thuong thin cin voi quy nhin
+0.346	0.591	0.190	Ta Phu, Hinu Bit giAp cung thin
+0.349	0.572	0.274	C6 dia vicao trong xh hol doi ngubi khi 6n dinh.
+0.349	0.527	0.221	Vin Xuong Van Khac giap cung thin：
+0.346	0.505	0.346	Duoc tro luc, khong pha thi cung quy. phal xem ban thin co
+0.308	0.487	0.151	nd lue hay khong mi dinh
+0.346	0.441	0.228	Thien Khoi, Thien Viet giAp cung thim：
+0.346	0.419	0.346	Cufe doi thuing dupc qug nhin tro luc, thuing nho phep
+0.305	0.399	0.226	tdie difn chuong che d6 mi dupe Ipi ich.
+0.346	0.354	0.169	Nhat Nguyit giap cung thin
+0.346	0.333	0.346	Khong quyin the thi cing giau c6. Truing hop sinh ngiy
+0.308	0.311	0.385	Din, thing Ti, gifp Vi Khic, Tham Lang o cung tai bach la cht loi
+0.349	0.247	0.187	Khoa Loc Quyen gihp cung thim：
+0.346	0.226	0.346	Hoa Lic va Lfe Ton gifp cung thin, lag tugng: phi quy: H6a
+0.308	0.202	0.279	Quyen, Hoa Khoa giap cung than, la y tuong: quy-

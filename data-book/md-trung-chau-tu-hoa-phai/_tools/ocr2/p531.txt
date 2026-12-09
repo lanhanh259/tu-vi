@@ -1,0 +1,36 @@
+0.305	0.919	0.387	thường hay tiêu pha phung phí, hưởng thụ phủ hoa, hơi chuộng hu
+0.303	0.899	0.390	vinh. Thái Dương không nên thủ nữ mệnh, là sao đoạt quyên chông.
+0.305	0.877	0.390	cần phải lao lực nhiêu, có chỉ nam nhi, cung tam họp nếu gặp Thái
+0.305	0.855	0.390	Âm sẽ dễ bị phiên phúc về tỉnh cảm. Bản thân Thái Dương đã có
+0.317	0.820	0.379	vống sà nhiêu vất về "Nhệ Nguyệt phần bến tuy khống phẩi tà
+0.308	0.788	0.385	cách cục xấu, nhưng sợ nhất là người sinh vào ban đêm, là ý tượng:
+0.305	0.768	0.387	cuộc đời phát triến không thuận lợi, phần lớn đêu bôn ba vất và, vận
+0.305	0.746	0.392	lúc trẻ không tốt, làm việc thường có tâm lí lúc đâu siêng năng về sau
+0.305	0.722	0.390	lười biếng, có tập quán làm việc vào ban đêm, lao tâm nhiều, khá
+0.305	0.702	0.390	trọng tinh cảm, tình cảm thường thắng li trí, không nhờ cây lục thân.
+0.305	0.680	0.159	phân nhiều tự lực cánh sinh.
+0.346	0.657	0.349	Thái Dương có thiên hướng ở phương điện chính trị, hoặc
+0.305	0.636	0.390	công ích, phát triển sự nghiệp văn giáo, là một sao động thái, cũng là
+0.349	0.591	0.346	Thái Dương Hóa Lộc nhập cung mệnh, cung tài bạch, cung
+0.308	0.572	0.321	quan lộc đều chú về có thực quyền, là mệnh cách ông chủ.
+0.346	0.549	0.351	Thái Dương Hóa Lộc nhập cung huynh đệ cung nô bộc, cung
+0.305	0.527	0.392	từ nữ, hay cung điên trạch, cũng có thể làm ông chú, nhưng không
+0.305	0.505	0.259	có thực quyền, phần nhiều là hợp tác có đông.
+0.346	0.483	0.349	Thái Dương Hóa Lộc nhập cung phụ mẫu, là làm ăn về
+0.305	0.460	0.390	phương diện văn thu, nhưng chủ quyền không phải của bản thân.
+0.305	0.441	0.333	tức là làm giảm đốc nhưng không phải là phụ trách thật sự.
+0.346	0.419	0.349	Thái Dương Hóa Lậc nhập cung tật ách, là cung duy nhất
+0.305	0.397	0.315	không có mạng làm ông chủ, nên làm việc hường lương.
+0.346	0.377	0.349	Nếu làm thuê, lúc Thái Dương Hóa Lộc nhập cung mệnh.
+0.305	0.350	0.390	cung thiên di, cung quan lộc, hay cung tải bạch, là có mạng làm chủ
+0.305	0.332	0.149	quán nằm giữ thực quyên.
+0.346	0.310	0.349	Lúc Thái Dương Hóa Quyền, ở nam mệnh là chủ về sáng lp
+0.305	0.288	0.390	cơ nghiệp, ở cung quan lộc tất sẽ làm chủ quản. Nhập cung tử nữ.
+0.305	0.268	0.267	cung điên trạch, là ý tượng; sáng lập co nghiệp.
+0.346	0.244	0.349	Thái Dường Hóa Quyền, nam mệnh không được nhập cung
+0.305	0.224	0.390	phu thê, nữ mệnh không nên nhập cung mệnh, là ý tượng: phái nữ
+0.305	0.202	0.390	quả giỏi giang, thích tranh quyền, nhiều vất và, hôn nhân không mĩ
+0.305	0.182	0.031	mãn.
+0.346	0.160	0.349	Thái Dương Hóa Quyên không nên nhập cung phụ mẫu của
+0.305	0.116	0.077	THIÊN CƠ LUẬN
+0.669	0.109	0.021	531

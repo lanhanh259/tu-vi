@@ -1,0 +1,62 @@
+0.152	0.933	0.706	diệu hỗ thiệp": "Kiến tinh tầm ngầu". là ông được sư phụ bi truyền.
+0.150	0.911	0.710	đây là ba kĩ thuật trọng yếu dùng để luận đoán tinh bàn của phải
+0.150	0.891	0.708	Trung Châu Vương Đinh Chi. Tiên bối của phải Trung Châu là Lục
+0.148	0.869	0.713	Bản Triệu khi soạn bộ Từ Vi Đầu Số giảng nghĩa, cùng không chịu tiêt
+0.144	0.785	0.474	5.2. KỈ THUẬT LUẬN ĐOÁN NHÂN BÀN
+0.220	0.740	0.589	5.21. Cung phi động và tác dụng giao thoa của lưu diệu
+0.220	0.696	0.641	Nghiên cứu Từ Vi Đấu Số, nếu chi quan sát các sao ở 12 cung
+0.140	0.675	0.723	của thiên bàn thì chỉ có thể luận đoán cách cục cơ bản của mệnh tạo
+0.136	0.652	0.727	(tức khuynh hướng tiên thiên). Nhưng người có cách cục tốt, chưa
+0.140	0.630	0.721	chắc niên hạn nào cũng tốt người có cách cục xấu, chưa chắc niên
+0.140	0.608	0.723	hạn nào cũng xấu do đó cần phải mang tinh bàn "phi động" ra để
+0.138	0.585	0.725	nghiên cứu ti mi, xem vận thế của mệnh tạo trong mỗi một niên hạn,
+0.138	0.563	0.394	đây mới là chỗ tinh hoa của Đấu Sỡn.
+0.144	0.517	0.094	BIÊN TRẠCH
+0.294	0.517	0.016	TI
+0.322	0.517	0.088	SU'NCHI$P
+0.456	0.516	0.039	NGO
+0.503	0.517	0.082	GIAO HỮU
+0.641	0.517	0.033	MUI
+0.684	0.518	0.074	THIẾN DI
+0.811	0.518	0.045	THÁN
+0.140	0.493	0.144	C pho udo con dor lon
+0.322	0.490	0.148	C pltc dec caa den hem
+0.503	0.492	0.150	C duba araca cie der hem
+0.684	0.491	0.152	C su eghuto caie dai haa
+0.138	0.468	0.039	33-42
+0.320	0.468	0.039	43-52
+0.501	0.467	0.045	53-62
+0.684	0.469	0.043	63-72
+0.142	0.448	0.080	PHÚC BỘC
+0.273	0.448	0.039	THIN
+0.684	0.449	0.078	TẬT ÁCH
+0.821	0.448	0.035	DÂU
+0.322	0.432	0.142	Sinh năm Giáp Ti
+0.138	0.423	0.125	C mpeh cie dar hen
+0.322	0.417	0.094	Dưong nam
+0.684	0.422	0.146	C pao hew caie dei han
+0.138	0.398	0.039	23-32
+0.322	0.402	0.103	Mộc tam cục
+0.138	0.379	0.076	PHỤ MÁU
+0.271	0.379	0.037	MÃO
+0.322	0.386	0.238	Hiện đang ở đại vận Mậu Thin
+0.684	0.379	0.080	TÀI BẠCH
+0.811	0.379	0.045	TUẤT
+0.136	0.354	0.150	C baysh dt cas de len
+0.684	0.354	0.140	C doila de cin dei hen
+0.136	0.330	0.043	13-22
+0.136	0.310	0.053	прен
+0.275	0.310	0.127	DÂN HUYNH ĐỆ
+0.454	0.310	0.121	SỮU PHU THẺ
+0.653	0.310	0.088	TI TỪ NG
+0.821	0.310	0.037	HON
+0.133	0.283	0.140	C phee del can der lop
+0.320	0.285	0.121	C tử nê cảm đen lo
+0.501	0.286	0.142	C de bech cin dei ban
+0.684	0.286	0.136	C tee ach caia des hea
+0.136	0.260	0.033	7-12
+0.454	0.236	0.084	H.264
+0.123	0.162	0.743	*Thuyét cang phi God' ngaời đáu tiêa nói đác là Quan Vên Chủ Nhân trong Từ Vi
+0.127	0.139	0.140	Đầu Số tuyên vi.
+0.491	0.112	0.376	LUNG CHÂU TỪ VI BẨU SỐ - TAM RỢP PHẢI
+0.125	0.101	0.039	660

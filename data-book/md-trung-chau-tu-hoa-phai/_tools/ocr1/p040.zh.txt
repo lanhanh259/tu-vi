@@ -1,0 +1,33 @@
+0.275	0.917	0.513	Hju thien bat quai: Cho "g" dap"1"， trai "3" phai 7， "2" wa
+0.216	0.895	0.569	'4"1a vai， “6" va "g" la chan， "5" 6 gitra（救九股一，左三右七，
+0.219	0.873	0.569	二四為房，六八為足，五居中 Dii cicue li nhat, ta tam'hics thit, mti tie wi
+0.216	0.852	0.572	kifen, luc Bat wi hic, ngi cue trung）， （xem hinh 6）. Tic Lid= （nam），
+0.216	0.828	0.572	Kham次出 （bhc）， Chan发士（dong）， Dodi以1 （tay）， CSn&=（dong
+0.216	0.808	0.550	bac）， Kien机三（tay bac）， Khon冲=（tay nam）. T6n 4= （dong nam）.
+0.279	0.785	0.509	Do tien thien bat qusi va hau thien.bat quai dibn h6a hai que
+0.219	0.762	0.565	Kien, Khon co vi tri khac nhau, dit tren nien tang "li khi tuong
+0.219	0.740	0.565	thong" cia Ha Do va Lac Thu. Vi viy, tien thien thi que Kien o
+0.219	0.717	0.565	phurong vi hoa, hgu thien thi que Kien la s6 "6"： que Khon cing viy.
+0.219	0.697	0.565	tien thien thi que Khon & phuong vi thdy. hfu thien thi que Khon la
+0.216	0.660	0.572	•2"Ch.aud con lenl wi ngo. hinh va es diu Khimg thay ds, che
+0.216	0.630	0.572	nen trong Diu S6, nguyen tde "cuc nga hanh nap am" chon phuong
+0.216	0.605	0.375	Ihikc vin dung thiy nhi cuc den hoa luc cuc.
+0.271	0.555	0.517	Cuc nga hinh la bo phan rat quan trong, vi no la dfeu kien de
+0.216	0.533	0.572	dinh vi sri Ti Vi. va dinh dal van bG tri theo chitu thuan hay nghich
+0.216	0.512	0.197	va st tusi dikhoi van.
+0.271	0.487	0.517	Cuc nga hinh la cin cir can cung menh dc dinh. Bi quyet tinh
+0.216	0.465	0.572	tren ban tay chia Jam hai giai doan, glai dogn 1 la tinh thien can, gial
+0.216	0.443	0.190	doan 2 la tinh dia chi.
+0.271	0.418	0.517	Cuc s6 cia kim moc thiy hoa th6 doi dmg nhur sau （day la doi
+0.215	0.398	0.127	imng c5 dinh）：
+0.271	0.375	0.517	•Kim: Kim tir cuc （dai vin thir nhat &-13 tudi, dai van thit hai
+0.219	0.352	0.078	14-23...）.
+0.271	0.332	0.517	• Moc: Mic tam cuc （dai vin thir nhait 3-12 tuai, dgi vin thi
+0.215	0.308	0.146	hai 13-22 tu6i.）
+0.271	0.285	0.517	•Thiy: Thay nhi cuc （dai van thi nhat 2-11 tuoi, dai vin thir
+0.216	0.263	0.145	hai 12-21 tuoi..）
+0.271	0.240	0.517	• Hoa: Hoa nga cuc（dai vin thir nhat 6~15 tu6i, dai vin thir
+0.223	0.220	0.130	1ai 16-25 tu6i..）
+0.279	0.198	0.502	- Tho: Tha luc cuc （dai van thir nhat 5-14 tudi, dai vin thir ha
+0.215	0.173	0.116	15-24 tuoi..）
+0.216	0.095	0.156	KHAM THIEN BI NGHI

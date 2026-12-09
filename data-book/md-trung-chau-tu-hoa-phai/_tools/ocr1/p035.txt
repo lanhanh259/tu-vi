@@ -1,0 +1,30 @@
+0.212	0.918	0.294	2.1. MỆNH BẢN NGUYÊN CỤC
+0.271	0.878	0.520	Từ Vi Đấu Số có nhiều lưu phái, mỗi phái có một số sao cách
+0.208	0.857	0.584	an hơi khác nhau; ngay cả các chi phái trong hệ Bắc phái Từ Hóa Tử
+0.212	0.835	0.580	Vi Đầu Số cũng có nhiều chỗ đại đông tiểu dị. Vì vậy chúng ta phải
+0.212	0.812	0.580	mắt một ít thời gian đế tìm hiểu lại vẫn đề này. Do bộ sách này dành
+0.212	0.790	0.580	cho người ít nhiều đã biết về Tử Vi Đấu Số, nên ở đây chúng tôi chi
+0.208	0.768	0.584	trình bày vắn tắt những điểm căn chú ý và có sự khác biệt giữa các
+0.212	0.745	0.580	môn phái. Bạn đọc nào chưa biết gì vẽ Từ Vi Đầu Số, xin đọc thêm ở
+0.212	0.722	0.580	Nghiên cứu Tỉnh mệnh học và Trung Châu Tử Vi Đấu Số - Tam Hợp phái
+0.208	0.700	0.126	của chúng tôi.
+0.271	0.658	0.212	2.1.1. Mệnh bàn cơ bán |
+0.271	0.620	0.520	Chúng ta ghi 12 địa chỉ vào các cung thuận theo chiêu kim
+0.212	0.597	0.580	đồng hò ( Tí, Sửu, Dăn, ... Tuất, Hợi ). Khoảng trống ở giữa các bạn
+0.212	0.575	0.580	điên họ tên, cục ngũ hành, âm dương nam nữ, năm tháng ngày giò
+0.212	0.553	0.223	sinh, tứ hóa. (Xem hình 2)
+0.465	0.513	0.033	NGO
+0.610	0.515	0.033	MUT
+0.743	0.515	0.045	THÂN
+0.320	0.450	0.037	THIN
+0.751	0.450	0.033	ĐẦU
+0.320	0.387	0.041	MAO
+0.747	0.385	0.037	TUẤT
+0.323	0.322	0.037	DĂN|
+0.465	0.322	0.030	SỮU
+0.483	0.253	0.041	H.2
+0.275	0.217	0.130	2.1.2. Giờ sinh
+0.275	0.178	0.517	Theo Âm lịch, từ 23 giờ (tức 11 giờ đêm), phải xem là bắt đầu
+0.212	0.155	0.580	giờ Tỉ, cũng là thời điểm bắt đầu một ngày mói. Vì vậy từ
+0.212	0.112	0.026	36
+0.494	0.118	0.297	TRUNG CHÂU TỬ VỊ ĐÂU SỐ - TẾ HÓA PHẢI

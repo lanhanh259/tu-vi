@@ -1,0 +1,37 @@
+0.275	0.920	0.509	• Luc cung phu the cua dai van phi Hoa Loc, Hoa Ouven, Hoa
+0.216	0.897	0.572	Khoa chia ra nhap cac cung tam phuong menh, tai, quan cia nguyen
+0.216	0.873	0.572	cuc, con phi Hoa Ki nhap cung dien trach cua luru nien trong dai van
+0.216	0.853	0.294	d6, thi bitt luru nien niy se ket hon.
+0.275	0.830	0.513	• Ldic cung phu the cua dai vin phi Hoa Loc, Hoa Quyen, Hoa
+0.216	0.807	0.572	Khoa nhap cac cung tam phuong menh, tal, quan cua dai van, con
+0.216	0.785	0.572	phi Hoa Ki nlap cung dien trach cla luu nien trong dal vanniy，
+0.212	0.765	0.175	cing co the kit hon.
+0.275	0.742	0.513	• Lic tur hoa cia luru nien khithn Hoa Lic nhip cung tam hop
+0.216	0.720	0.572	cia cung phu the （nguyin cuc）， con Hoa Ki nhip cung tat ach cia
+0.216	0.698	0.572	nguyen cuc hofc aung ditn trach cia nguyin cuc, deu co the luan
+0.216	0.677	0.190	dodn la "han kat hon"，
+0.275	0.653	0.513	（22） Cung minh cda nguyin cuc phi Hoa Loc nhip cung nio
+0.216	0.630	0.576	a6 roi chuyin phi Hoa Ki nhap cung phu the, holc chuytin phi H6a
+0.216	0.610	0.472	Ki nhap cung tir nG, la g tuong: c6 tinh nhan G ben ngoii.
+0.275	0.587	0.509	Cung minh cia nguyin cuc phi Hon Loc nhap cung phu the，
+0.216	0.565	0.572	chuyen phi Hoa Ki nhap cung phic dic, la y tuong: mubh ket hon.
+0.216	0.543	0.409	Iuru nien dfn cung phic die sl tmg difim kit hon.
+0.275	0.520	0.513	Cung menh cua nguyen cuc phi Hoa Loc nhap cung dien
+0.216	0.498	0.572	trach, chuy din phi Hoo Ki nhap cung tir nat, la y tuong: ddi tugng dio
+0.216	0.477	0.572	hoa hay dsi tuomg ket hon la nguoi Ion tudi hon menh tgo nhieu，
+0.216	0.455	0.216	hodc l ngubl da ket hon.
+0.275	0.433	0.509	Cung menh cia nguyin cuc phi Hoa Loc nhap cung tir na，
+0.216	0.412	0.572	chuytin phi Hoa Ki nhap curg din trach, dbi tuong Ia ngudi nho
+0.216	0.390	0.212	tu6i hon minh tgo nhfeu.
+0.275	0.367	0.513	Cung minh cia nguyin cuc phi Hoa Loc nhip cung tir ni.
+0.216	0.343	0.572	ma cung tir nie ty Hoa Ki xuat, la y tuong: chua ket hon ma da o
+0.216	0.323	0.572	chung nhur vo chiong. Hba turong loai nay neu kat hon chinh thic
+0.216	0.300	0.175	phin nhieu se li hon.
+0.275	0.280	0.513	（23） Cung menh cia nguyen cuc phi H6a Ki nhap cung tir ni.
+0.216	0.258	0.572	la y tuong: nir menh de mdc benh phu khoa, nam menh di c6 tinh
+0.216	0.233	0.152	nhin o bin ngoii.
+0.275	0.212	0.513	Cung menh cia nguyen cuc phi H6a Ki nhip cung tie ni, ma
+0.216	0.192	0.572	cung tir nix lai tu H6a Ki xuat, la y tuong: khong c6 tinh nhan d ben
+0.212	0.167	0.059	ngoai.
+0.275	0.147	0.509	（24） Cung phu the phi Hoa Ki nhap cung tir nit, la y tugng：
+0.216	0.098	0.033	770

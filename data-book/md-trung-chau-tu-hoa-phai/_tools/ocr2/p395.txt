@@ -1,0 +1,29 @@
+0.377	0.850	0.021	TiêN
+0.672	0.850	0.018	DAL
+0.379	0.785	0.021	MAO
+0.667	0.785	0.026	TUẤT
+0.482	0.657	0.031	H. 28
+0.344	0.614	0.349	Hóa Lộc [nãm sinh| của ông X là ở "ngà cung". Hóa Ki [nãm)
+0.305	0.591	0.387	sinh] cũng ở "ngã cung" (cung phúc đức), về lí luận, có thế đoán
+0.305	0.571	0.387	định cuộc đời có thành tựu là nhờ bản thân nỗ lực. Nói một cách
+0.305	0.549	0.387	khác, "dục vọng" của ông X bất luận có đoan chính hay không, mọi
+0.305	0.524	0.387	mưu cầu của ông đều thu được kết quả tốt: cũng vi "hảo nhoáng mà
+0.305	0.503	0.387	không có thực chất", cho nên công phu chăm chút bề ngoài của ông
+0.305	0.481	0.387	rất ra dáng là "ông lớn". (Nếu Hóa Kị là nhập "tha cung", thì những)
+0.305	0.460	0.387	câu hình dung như "chi sôi nôi nhất thời", v.v... mới ứng trên người
+0.305	0.436	0.387	mệnh tạo! Cũng cùng một lí, lúc một cô gái đến tuổi thành niên có
+0.303	0.416	0.390	thế kết hỗn, thì Thái Dương là tượng trưng cho "chủ rế", việc có tử
+0.303	0.394	0.390	hóa hay không ở trong cung nó tọa lạc, sẽ có rất nhiều vấn để để đảo.
+0.303	0.370	0.100	sâu nghiên cứu!)
+0.344	0.348	0.349	Mệnh bản của ông X là Cự Môn toa mệnh ở cung Ngo, cung
+0.303	0.328	0.390	quan lộc ở Tuất, trong cung có Thái Dương Hóa Lộc tọa thủ, còn
+0.305	0.305	0.387	cung phu thê thì có Thái Âm Hóa Khoa, Nhật và Nguyệt tọa cung
+0.305	0.285	0.387	đêu mất sáng. Thái Dương là chủ quan lộc lại không đắc vị, một sự
+0.305	0.263	0.382	thực khác là Nhật. Nguyệt chia ra nhập cung Thiên La Địa Võng
+0.305	0.242	0.385	thấy Thái Ăm Hóa Khoa, còn Thái Dương Hóa Lộc. Lúc ông Trân
+0.303	0.221	0.390	Thủy Biển còn chưa thành niên, "Nhật. Nguyệt" là biểu trưng của
+0.303	0.197	0.390	cha mẹ. "Nhật. Nguyệt" mất sáng cho nên đối với ông Trân Thủy
+0.305	0.177	0.385	Biến, cha mẹ trợ lực không nhiều, không cung cấp đủ nguồn tấi
+0.305	0.157	0.385	chính cho ông. Nhưng trong cung thãy Nhật Nguyệt Hóa Khoa và
+0.303	0.113	0.079	THIÊN CƠ LUẬN
+0.664	0.106	0.023	395

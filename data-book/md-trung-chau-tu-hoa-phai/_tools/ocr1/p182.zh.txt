@@ -1,0 +1,37 @@
+0.275	0.920	0.517	（2） Truong hop Hoa Khoa a cung huynh de, vi co tinh so
+0.212	0.898	0.576	sanh nen phian nhfeu anh chi em trong ci khi chat va hoc van hom
+0.212	0.877	0.576	menh tao: thong thuong ho co so hoc tinh chuyen, hay hoc lurc cao
+0.212	0.855	0.126	hon menh tao.
+0.271	0.832	0.517	（3） H6a Khoa chi ve bao ve, trit tur hoa: truong hop c6 H6a
+0.216	0.810	0.572	Khoa dcung huynh de la ngim bao ong Troi che cho anh chi em cia
+0.212	0.787	0.390	menh tgo, bio ve sinh menh hay tai sin cia ho.
+0.271	0.765	0.517	（4） Do co tic dung Irat tu hoa, lam cho thong su0t, hoa hop.
+0.212	0.742	0.580	nen thuomng thuing anh chi em rat thuong yeu nhau: di co xay ra
+0.216	0.720	0.569	chuyin tranh chaip chi va voi anh chi em, rot cude van co the van hai.
+0.271	0.697	0.520	（5） Cung huynh de con c y tuong la "kho tien bac"， liic xem
+0.216	0.677	0.572	xet b gbc do "kho tien boc"， duong nhien yfu cilu cung nay nen tinh，
+0.216	0.655	0.576	khong nen dong. Ma Jue thc dong cia Hda Khoa la "bdo ve"， "bao
+0.216	0.630	0.576	dim"， nen trong tnuong hop d cung huynh de Ia chi ve lic tuoi tre
+0.216	0.610	0.576	tfen tui va tien de dinh cta menh tao di hon ngubi; ngoli ra, com
+0.216	0.585	0.442	chi vi menh to guan li tien bac khd cin than, hop li.
+0.271	0.563	0.520	（60） Cung huynh de con Ia cung vi dai bifu cho me, truomg
+0.212	0.543	0.580	hop cd Hoa Khoa, xft o gbc di so sdnh, me la ngubi thong tinh dat li.
+0.216	0.518	0.323	xir li vic nha caing co Iop lang ro ring.
+0.279	0.495	0.506	7） Cung huynh de con lh ciu noi gita cung menh va cung
+0.219	0.477	0.561	phu the, co the ding de xem vie che me chong hay cha me vo
+0.212	0.452	0.580	Truing hop c Hoa Khoa, thong thuing song than cia “mot nia
+0.212	0.430	0.580	kla" ti nguoi thong tinh dot Li, khong thi cuu, se khong Lam kho
+0.212	0.408	0.093	menh tao.
+0.268	0.385	0.524	（8） Nhung Iuc te ding cia H6a Khoa phian nhieu se khitn
+0.212	0.365	0.580	cho bfc truring bdi chi tro lurc cho menh tao ve tinh cam,cho khong
+0.212	0.343	0.580	phai ve titen bac: lic bac truong boi giup do titen bac thi hilu het da lia
+0.212	0.320	0.227	Iuc menh tao rat nguy cap.
+0.271	0.298	0.517	（9） Cung huynh de la cung vi khi sd cia cung tft ich, tnuing
+0.216	0.278	0.572	hop c6 Hoa Khoa, phin nhitu la chi vi menh tao c6 stc khbe tot, the
+0.212	0.255	0.420	chit khong te,it khi bi cac benh vit nhur cam mgo.
+0.275	0.232	0.509	（10） Vi Hoa Khoa d doi cung cia cung n6 boc, nin se khicr
+0.219	0.212	0.565	：ho "no boc" cia menh tao it co y niem bat chinh trong diu. Cing do
+0.212	0.188	0.576	Hoa Khoa o tuyen "huynh nor la chi ve bio vE. giai ach, nen si
+0.212	0.167	0.494	khitn menh tao it khi gap bat trac, va co bi ton hai, ton that.
+0.264	0.145	0.524	（11） Cung huynh de la cau noi giua menh tao vGi vo hokc
+0.212	0.102	0.156	KHAN TIIEN BENGHI

@@ -1,0 +1,33 @@
+0.209	0.937	0.140	- Dich nghia：
+0.213	0.916	0.641	Cu Mon, Thien Co d cung Mao, nguori sinh nam At, Tan, Ki
+0.138	0.894	0.368	Binh lam quan den bac cong khanh.
+0.211	0.871	0.113	- Chu giai：
+0.214	0.851	0.639	G day truong hop co sao loc la tot, co sat tinh dong cung thi
+0.140	0.827	0.134	khong ding.
+0.211	0.783	0.154	-Nguyen vin：
+0.218	0.762	0.343	巨机酉上化吉者，纵有财官不善终，
+0.214	0.740	0.632	Cu Co Diu thuong hba cit gin, ting hiru tai quan bat thifn chung.
+0.209	0.716	0.140	• Dich nghia：
+0.216	0.695	0.637	Cu Mon, Thien Co d cung Dau dugc hba cat, di co tin tai
+0.138	0.672	0.378	danh vong ciing khong thifn chung.
+0.211	0.650	0.115	-Chigiai：
+0.211	0.629	0.641	"Thien Co, Cu Mon" & cung Dau, chi ve giau thi khong song
+0.138	0.605	0.246	tho, ngheo lai song tho.
+0.211	0.560	0.154	-Nguyen van：
+0.218	0.540	0.320	巨机辰宫化忌，辛人命遇反奇.
+0.214	0.517	0.528	Cu Co Thin cung hoaki, tan nhan menh ngo phin wiki.
+0.209	0.493	0.140	- Dich nghia：
+0.214	0.472	0.639	Cyr Mon, Thien Co d cung Thin Hba Ki, ngudi sinh nam Tan
+0.136	0.448	0.359	la menh phan thanh cach dac biet.
+0.209	0.427	0.117	- Chi giai：
+0.214	0.406	0.637	b day duong nhu co syr Iam Jan. Nen la Cu Mon & cung Thin
+0.138	0.384	0.713	Hba Ki, Thien D6ng cia doi cung Hba QuyEn, thanh cach dac biet，
+0.138	0.361	0.388	nhumg tat se la ngudi sinh nam Binh.
+0.209	0.316	0.160	-Nguyen van：
+0.218	0.295	0.388	巨门羊陀于身命疾厄，赢黄困弱盗而娼，
+0.214	0.273	0.637	Cu Mon Duong Da ou than menh tft ach, luy hoang hhahn nhugc
+0.137	0.249	0.146	dao nhi xuong.
+0.209	0.227	0.142	- Dich nghia：
+0.211	0.205	0.637	Cur M6n, Kinh Duong, Da La b cung than, cung menh, cung
+0.133	0.183	0.688	tat ach， （than the） vang vot gay yetu, khan khd,tom cap hay ki nir.
+0.138	0.118	0.230	KHAM THIEN GIAM BI CAP

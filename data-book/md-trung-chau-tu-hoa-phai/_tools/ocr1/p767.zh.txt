@@ -1,0 +1,38 @@
+0.212	0.918	0.580	aich lai la cung vi tir nir cia ngubi phoi ngaiu, neu cung tat ach phil
+0.212	0.895	0.580	Hoa Ki nhap cung menh, cung menh la cung vi phic dic cia nguoi
+0.212	0.875	0.580	phai ngau; cho nin chi vi ngubi phoi ngau yeu, hay ghen, lo ling，
+0.212	0.850	0.580	va quan thiic dao hoa cia menh tao. Truong hop trubc nguoi phai
+0.212	0.828	0.584	ngau khong c long mu6n kieim tien: truong hop sau thi co tinh do
+0.212	0.807	0.580	ki. Xet o goc de khac, neu cung tat ach phi Hoa Loc nhap cung tir no.
+0.212	0.783	0.584	la g tuong: co dio hon; con phi H6a Ki nhap cung phu the, do cung
+0.212	0.762	0.584	phu the la cung vi dien trach cia cung tat ach, nen chi vit co the cia
+0.212	0.740	0.580	doi turong hon phoi khong dugc khoe; cin phai co su phan biet moi
+0.212	0.718	0.216	khong din den hon logn.
+0.271	0.695	0.520	（19） Ntr menh chura ket hon, neu cung tat ach cia nguyen cuc
+0.216	0.675	0.572	phi Hon Ki nhap cung phu the. gip cung phu the t Hoa Loc, lA "Lo
+0.216	0.652	0.576	Ki chitn khbc"， la y tuong: sau khi ket hon, ching de mat sim, img
+0.212	0.628	0.580	ki la lic luru nien den cung bi cung phu the xung. Cang viy. neu la
+0.212	0.608	0.472	nam menh, cang chd ve sau khi ket hon, vo d& mit som.
+0.271	0.585	0.520	（20） Quan sft d gbe do khdc vit quan he ddi dai gitra vo
+0.212	0.563	0.063	chong：
+0.271	0.540	0.520	• Lic cung thien di khong tot, la y tugng: vg chong doi dai
+0.212	0.518	0.580	voi nhau khong tot; do do nfu cung thien di tu Hoa Ki, at vg chiong
+0.212	0.493	0.212	thuong hay cai va nhau.
+0.271	0.473	0.520	• Sau khi kat hon, mudn xem cd tinh nhan d ben ngodi hay
+0.216	0.452	0.576	khong, hotc co giao du voi ban khdc gioi hay khong, co the ding
+0.212	0.427	0.580	cung dien trach de quan sft, vi cung dien trach la cung vi phu the
+0.212	0.405	0.580	cta cung no boe, cho nen chi ve ban khic gioi. Ldic cung ditn trach
+0.212	0.382	0.580	tur Hoa Ki thi co the biet doi tuong menh too giao du la nguori chua
+0.212	0.358	0.580	ket hon. Neu cung dien trach tu Hoa Lde la g tugng: doi tuong menh
+0.212	0.338	0.543	tgo giao du c6 qua lai voinguoi khac giti, hosc co ban khic gioi.
+0.271	0.315	0.524	• Cung dftn trach phi Hoa Ki nhap cung minh, la y tuong: c6
+0.212	0.292	0.584	the giao du lau dai, con chi ve doi turong khong co con cai. Nhung
+0.212	0.270	0.580	neu cung ditn trach phi H6a Ki nhip cung thien di va xung curg
+0.216	0.248	0.576	menh, thi giao du khong duge lau, con biet duroe ddi tuong rit lo cho
+0.216	0.225	0.576	gin dinh, nhung tinh cam vo chiong cia ho khong dugc hoa muc. Gia
+0.212	0.202	0.580	du cung dien trach phi Hoa Ki nhip cung thien di va xung cung
+0.216	0.182	0.576	menh, con phi H6a Lic nhap cung tir ni, lay tugng: ddi tuong di co
+0.216	0.160	0.204	con, va co the da li hon.
+0.275	0.137	0.520	• Cung diien trach phi Hoa Loc nhap cung minh hogc chitu
+0.216	0.088	0.030	768
+0.494	0.092	0.294	TKUNG CHAUTU YDAU SO-TU HOA PHAI

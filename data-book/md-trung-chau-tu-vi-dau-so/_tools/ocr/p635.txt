@@ -1,0 +1,61 @@
+0.207	0.938	0.119	- Chú giải:
+0.207	0.914	0.665	Theo bí truyền của phái Trung Châu, trường hợp này chi là
+0.125	0.897	0.197	tiên thiên bất túc.
+0.201	0.850	0.164	- Nguyên văn:
+0.205	0.825	0.293	*#x***E,3***
+0.203	0.802	0.561	Thiên Diêu Hồng Loan thủ mệnh cung, nam nữ tham dâm.
+0.199	0.782	0.153	- Dịch nghĩa:
+0.201	0.758	0.671	Thiên Diêu và Hồng Loan thủ cung mệnh, nam mệnh hay nữ
+0.119	0.735	0.409	mệnh đếu tham dâm. (Xem hình 255)
+0.197	0.712	0.123	- Chú giải:
+0.199	0.688	0.676	Kị nhất là có Hoa Tinh, Linh Tinh, Văn Xương, Văn Khúc
+0.117	0.667	0.111	xung hội.
+0.119	0.626	0.091	PHÚC ĐỨC
+0.279	0.624	0.023	F
+0.304	0.623	0.115	ĐIÊN TRẠCH
+0.454	0.623	0.138	NGO SỰ NGHIỆP
+0.643	0.622	0.132	MUI GIAO HỮU
+0.809	0.624	0.060	THÂN
+0.119	0.611	0.115	Life Triab Adn
+0.312	0.610	0.113	Cụ Môn vương
+0.501	0.609	0.129	Thiêe Tưởng nhân
+0.688	0.610	0.131	Thiên Đông vương
+0.119	0.599	0.158	Thao Long hôm (Lốc)
+0.688	0.597	0.124	Thiên Lương hầm
+0.115	0.575	0.074	Va Ta
+0.119	0.552	0.082	PHỤ MÁU
+0.121	0.542	0.092	Thll Ảa nhàn
+0.256	0.549	0.418	THÌN Sinh giờ Sưu, ngày 24, tháng 3, năm Mậu Tỉ
+0.678	0.552	0.088	THIÊN DI
+0.823	0.555	0.045	DAU
+0.686	0.539	0.113	Vº Khóc vượng
+0.688	0.527	0.099	Thất Sảt nhần
+0.686	0.513	0.078	Vận Xương
+0.413	0.502	0.164	Nam nữ tham dâm
+0.686	0.502	0.062	Thiên Hi
+0.117	0.483	0.060	MẸNH
+0.259	0.483	0.043	MÀO
+0.684	0.481	0.083	TẠT ÁCH
+0.817	0.481	0.047	TUẤT
+0.117	0.471	0.105	Thile Pae blad
+0.686	0.468	0.117	Thải Dương hãm
+0.115	0.456	0.064	Hòo tanh
+0.119	0.443	0.070	Hóng Lom
+0.123	0.431	0.068	Tita Diêe
+0.261	0.411	0.123	DẪN PHU THẾ
+0.452	0.411	0.107	SỮU TỪ NỮ
+0.657	0.411	0.113	TI TÀI BẠCH
+0.832	0.411	0.037	HƠI
+0.310	0.399	0.078	Te Vi mitu
+0.497	0.398	0.105	Tolle Co miéu
+0.686	0.398	0.072	Linh Tinh
+0.308	0.383	0.119	Phi Quên nượng
+0.454	0.333	0.078	H. 255
+0.191	0.284	0.164	- Nguyên văn:
+0.197	0.263	0.247	*****.*###.
+0.195	0.241	0.413	Thiên Diêu thủ phu thê, trùng hôn thâu kì.
+0.191	0.215	0.152	- Dịch nghĩa:
+0.193	0.194	0.382	Thiên Diêu thủ phu thê, * *-# #h.
+0.191	0.167	0.123	- Chú giải:
+0.191	0.147	0.610	Chi gấp một mình Tả Phụ hoặc Hữu Bật thì càng đúng.
+0.470	0.086	0.402	TRUNG CHÂU TỪ VI BÂU BÒ - TAM HỢP PHÁI

@@ -1,0 +1,25 @@
+0.216	0.917	0.294	nguoi nha ve sau khong can lo lang.
+0.275	0.895	0.320	Cha me song vGi nhau rat tot, hoa hop.
+0.271	0.870	0.439	Cha me rst quan tim chim soc anh chi em menth tao.
+0.290	0.828	0.394	ung phu mau phi Hoa Khoa nhip cung phu thda
+0.286	0.810	0.487	ong viec hay sur nghiep cia menh tao dugc cha me hoa
+0.275	0.675	0.405	Cung phu miu phi Hoa Khoa nhip cung tir nt：
+0.271	0.652	0.517	Con cai phin nhitu diu dugc quy nhin de bat, nang do: vitc
+0.223	0.631	0.450	voc hanh vh su nghitp deu thuin loi, d& co thanh danh.
+0.282	0.610	0.495	Cho me rit quan tim chim soe gin dinh, co tinh cim tot dey
+0.216	0.585	0.219	voi con chi cia menh tgo.
+0.275	0.565	0.513	Cha me 6 ben ngoli rft co duyin vfi ngubl chung quanh
+0.219	0.543	0.372	sng hoa hop vi moi nguoi, co thanh danh.
+0.283	0.497	0.431	Cung phu miu phi H6a Khoa nhip cung tai bach：
+0.279	0.477	0.346	Cha me rit quan tam chim ade menh tao.
+0.271	0.453	0.517	Menb too qua lai titen bec vGi ban be rst co uy tin, xir li ran
+0.216	0.432	0.059	mach.
+0.275	0.409	0.513	Menh tgo vGi ben be cang thuing teu xai tfen chung voi
+0.219	0.388	0.569	nhau, doi ben giip do Iin nhau, titn bac ro rang, it xdy ra chuyin
+0.216	0.367	0.175	phien phirc, ric roi.
+0.279	0.322	0.409	Cung phu miu phi Hoa Khoa nhip cung tit ich：
+0.275	0.302	0.509	Menh tao c6 co the khoe manh, it benh dau: lam cong viex
+0.275	0.170	0.428	Cung phu miu phi H6a Khoa nhip cung thien di：
+0.275	0.147	0.513	Menh tao ra bin ngodi duge trurong bai quy nhan trg Iuc.
+0.216	0.105	0.156	KHAM THIEN BI NGRI
+0.751	0.095	0.030	45

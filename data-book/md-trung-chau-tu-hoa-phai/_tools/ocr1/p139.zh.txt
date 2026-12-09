@@ -1,0 +1,36 @@
+0.208	0.918	0.584	hay cung phic dirc phi Hoa Ki nhap cung tai bach, deu co anh
+0.208	0.898	0.584	huong voi mie do khac nhau doi voi quan he hon nhan cia menh
+0.208	0.875	0.584	tao, thuong se dan din tinh trang hai ngudi dan dan xa cach, hoac
+0.208	0.852	0.584	moi nguoi tu lam theo cach cia minh, con c6 truing hop mang hon
+0.208	0.828	0.584	nhan ra lam thi doan han che hanh wi, hosc han che su nghiep cia
+0.208	0.807	0.584	menh tao. Vi vay luc xem ve hon nhan, cung phic dic co vai tro
+0.208	0.785	0.316	quan trong khong kem cung phu the.
+0.268	0.742	0.394	4.2.12. H6a Loc ［nim sinhl o cung phy miu
+0.268	0.697	0.524	Tam hop ciia cung phu miu la cung no boe va cung tir na, ba
+0.208	0.675	0.584	cung nay deu thudc ve "tha cung". Bit ke t6 hop sao nio hay tir hba
+0.208	0.652	0.584	nio d chc cung tam hop niy, bin thin menh tao caing se thifu cac
+0.208	0.632	0.584	tinh chit ma ba cung nay co. Vidu nhur tinh chit nio d6 roi vio cung
+0.212	0.608	0.580	tir na, menh tao se co hanh dong ddie thic, hi vong con chi si dat
+0.212	0.587	0.584	duroe ditu do （dieu ma bin than menh too thitiu）； nfu tinh chat nio
+0.212	0.562	0.580	do rol vio cung no boe, thuing thuong menh tgo se ki vong ban be
+0.208	0.542	0.584	cia minh co tinh chiit do. Vi du nhur Tir Vi o cung no boe, lh mudn
+0.212	0.517	0.584	Iam quen voi ngwbi co dlia vi xi hoi cao lon minh: con chc sao bcung
+0.212	0.495	0.580	phu miu thi Jen quan dein vifc day db cin cha me, cho din hodn
+0.212	0.472	0.580	canh trudmng thinh, v.v... Menh too khong cach nio chon Iura cung
+0.212	0.452	0.580	phu mau, caing kho lam thay doi no, ma chi co the tidyp nhant Vi viy
+0.212	0.428	0.580	thuong thuong cung phu mau la noi quyet dinh vifc duong thanh
+0.212	0.403	0.361	hoc thirc, ning luc, tu tuong cua minh too.
+0.271	0.383	0.520	Noi chung, Hoa Lie & cung phu miu la chi ve menh tzo
+0.212	0.358	0.580	nguyen si bio dap cong on duing duc va tinh thuong vo han cia
+0.212	0.338	0.580	cha me, la nguoi con rit co hitu: phin nhieu song than cia menh tao
+0.212	0.315	0.580	khong phai la t6 hop mot doi mot, mi co tht se co them "cha" hosc
+0.212	0.293	0.580	“me". Neu trong cung phu miu co Ta Phu, Hin Bat hoic Thien
+0.216	0.270	0.572	Dieu, thi cing ing nghiem. Tuy Hoa Loc o cung phy mau, nhumg
+0.216	0.248	0.572	cling co y tuong gita menh tao va con cail co tinh thin sau dam；
+0.212	0.225	0.584	trong nghie nghifp dugc truong boi hay cap trin thuong yiu va quan
+0.212	0.205	0.048	hm.
+0.264	0.182	0.532	Dubi day xin tom tit cic y tupng co bin cia truring hop H6a
+0.212	0.160	0.349	Loc ［nam sinhj o cung phu mau nhur sau：
+0.271	0.138	0.524	（1） Hoa Lic d cung phu mlu la chi ve menh tao muon phung
+0.212	0.085	0.033	140
+0.491	0.092	0.301	TRUNG CHAU TU NI DAU SO - TUHGA PHAI

@@ -1,0 +1,38 @@
+0.216	0.918	0.572	nhan" la so "g"， day la cai dung cia Lac Thu, yi vay wan wt vin
+0.216	0.898	0.108	dung s6"9".
+0.271	0.875	0.517	Nhu da thuat o tren, thien "1"+dja ~3"+ nhan "5"-vin dung
+0.216	0.853	0.572	la "g". Ma Khon la dia, Khon chi ve van vat, vi vay dia "3" la then
+0.216	0.833	0.572	chot cia van vat. Lao Tir noi： "Dao sinh nhit, nhat sinh nhi, nhi sinh
+0.216	0.808	0.572	tam, tam sinh van vat"， cho nen co li luan "thien nhan hop nhar"， do
+0.216	0.787	0.572	dgo sinh nhit, nhat khong thE vin dung, vi co duong bat sinh, co am
+0.216	0.763	0.572	bat truring, cho nen likc co nhat, truoc tien phai sinh nhi, nbhi la hai
+0.216	0.742	0.572	don vi am va duong. co am co durong kit hop ma thanh tam, din Nic
+0.219	0.720	0.569	co tam thi quay tro ve nhat, day goi la "tam tam quy nhat". Tai sao
+0.219	0.702	0.565	con phai quy vi nhat? La vi nhat sinh nhi. nhi sinh tam, tam sinh ver
+0.216	0.677	0.572	vit, dein tam la dimg. Hon nira ~s8 bing durong ma cong am"， vilic
+0.216	0.655	0.572	van vat co duong thi phai c am din hop mdi co the sinh, van vit
+0.216	0.632	0.572	moi duoe sinh ra, cho nen dein tam la dimg d vi tri "nhan”"， tie tam
+0.216	0.610	0.572	tai thianh I5p, nhu trong menbh ban Diiu S6， "tam hop nhit duos
+0.216	0.588	0.576	dinh 1i "thien dia nhan"， tam tai thinh lip moil cs tht luan dosn
+0.216	0.565	0.063	menh.
+0.278	0.544	0.506	vi" •3a"4，"4 w khoi thdy cia ti tuong van val
+0.219	0.523	0.565	nhung do "1" khong thE vjn dung. nen phai thinh "4"， tdc~a lh boy
+0.219	0.500	0.569	s6 ca "2". 18 "2"4"2"-"4". 58 m2" trong thir tr cia Dlu St lh cung
+0.216	0.477	0.572	huynh de, cho nen lic dodn menh, cung huynh de cuc ki quan trong.
+0.216	0.453	0.572	Cung huynh de con Ih cung vi dien trach cia cung tai bach, tic kho
+0.216	0.432	0.572	cia "5" la d"2"： do d6 tinh hinh cat hung cia cung huynh de se dnh
+0.216	0.410	0.379	hung din sur bitn dong thay dsi cie til van.
+0.275	0.388	0.513	Dsu 55 vin dung s5 "2" vi s6 "5"， trong d6 "5" la cung tai
+0.216	0.365	0.572	bach: cung tai bach Ia cung vi chi vie nguin tien tial, phuong thire
+0.216	0.343	0.572	kitim tien, vi cach tom that, tieu hao titn bac, cing c y nghia la tien
+0.216	0.322	0.572	bac: con s6 "2" la cung huynh de, la cung vi chi ve tai khoin hosc
+0.219	0.298	0.569	the tien te, the tin dung trong ngan hing hay btru cuc, cing c6 y
+0.216	0.278	0.572	nghia la "kho tien"， Y tuong kitm tien cta cung tai bach vi cung
+0.216	0.255	0.230	huynh de phi hoa nhur sau：
+0.275	0.232	0.513	• Cung tai bach phi Hon Kiu chi nen nhap cung menly cung
+0.216	0.212	0.572	huynh de, cung dien trach moi tat, la y tuong: giir dugc tien bac, co
+0.216	0.188	0.242	ham nghia thu git, cat china.
+0.275	0.167	0.513	• Cung huynh de phi Hoa Ki. chi co the nhap cung minh，
+0.216	0.145	0.394	cung dien trech, ciing chi ve giir dupc tien bac.
+0.219	0.095	0.033	274
+0.491	0.102	0.294	TRENC CHAU YITM DAUISO-TTROA M

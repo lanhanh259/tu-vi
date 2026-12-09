@@ -1,0 +1,35 @@
+0.310	0.918	0.336	tượng: vất vả bôn ba, nhưng cũng chủ về sảng lập co nghiệp.
+0.349	0.899	0.346	Bát kẽ nam mệnh hay nữ mệnh. Thái Âm Hóa Quyền (là)
+0.310	0.879	0.379	người sáng lập cơ nghiệp) nhập cung huynh đệ thì chủ về chị em gái.
+0.310	0.859	0.382	nhập cung phụ mẫu thì chủ về me, nhập cung phu thể thì chủ về vợ.
+0.310	0.835	0.244	nhập cung nô bộc thì chủ về bạn bè phái nữ.
+0.349	0.813	0.346	Thái Âm Hóa Khoa, là ý tượng; có tiên bí mật, vì Thái Âm là
+0.310	0.791	0.177	"ám tinh", lại là sao "kho tiên".
+0.349	0.771	0.346	Thái Âm Hóa Khoa nhập cung thiên di chiếu cung mệnh, là ý
+0.313	0.749	0.308	tượng: thích giữ tiễn bí mặt, cũng chủ về luôn có tiên xải.
+0.354	0.729	0.333	Thái Ẩm Hóa Khoa nhập cung quan lộc chiếu cung phu thế
+0.315	0.704	0.246	à ý tượng: người phối ngàu có giảu tiên riêng
+0.354	0.687	0.336	Thải Âm Hóa Khoa nhập cung từ nữ, là ý tượng; lên cho cor
+0.308	0.663	0.223	cái tiền xải, mà con cái cũng có đề dình.
+0.349	0.641	0.346	Thái Âm Hóa Kị, là ý tượng; bãt lợi vẽ phải nữ, nhập cung tật
+0.308	0.620	0.387	ách, cung phúc đức chủ về bệnh tật, nữ mệnh thì chủ về bệnh kín của
+0.310	0.596	0.044	phụ nữ.
+0.349	0.576	0.344	Thái Âm Hóa Kị nhập cung tài bạch, cung điên trạch, là ý
+0.308	0.554	0.387	tượng: "kho tiên" (tài khố) bi phá hao, phần nhiều chủ về hao tốn mà
+0.308	0.532	0.118	không giữ tiên được.
+0.349	0.508	0.346	Tượng ở người: mẹ, vợ, con gái, y tá, hộ lí, nhằn viên về văn
+0.308	0.488	0.172	giáo, nhân viên về nghệ thuật.
+0.346	0.465	0.346	Tượng ở sự việc: bết động sản, mì phẩm, vật dụng của phái
+0.308	0.443	0.051	nữ, sofa.
+0.346	0.421	0.149	Tượng ở vật: đầu tóc, taxi.
+0.346	0.401	0.123	Tượng ở đãi: tiệm ăn.
+0.349	0.377	0.279	Tượng ó bệnh: âm thủy hao tốn, thận, bằng quang.
+0.348	0.357	0.118	Màu sắc: trắng ngọc.
+0.349	0.313	0.108	5.1.9. Tham Lang
+0.349	0.271	0.344	Ngũ hành Giáp mộc, tính thuộc thủy, là sao của Bắc Đầu, hóa
+0.308	0.249	0.385	khí làm "đào hoa", chủ vẽ họa phúc, cũng gọi là "tài tinh" (sao tiên
+0.308	0.227	0.387	tài), còn là "thọ tinh" (sao thọ). là thân giải nguy, là người hiếu động
+0.308	0.202	0.387	hướng ngoại, không chịu yên tính, nhiều dục rọng, tính cương, hung
+0.308	0.184	0.385	đữ, cơ mưu thâm viên, hi nộ bất thường, làm việc gắp gáp, nhanh
+0.308	0.162	0.159	nhẹn, nhưng thiếu nhản nại.
+0.308	0.120	0.077	THIÊN CƠ LUẬN

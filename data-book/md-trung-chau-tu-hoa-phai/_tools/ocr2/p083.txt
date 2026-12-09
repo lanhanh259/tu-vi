@@ -1,0 +1,39 @@
+0.305	0.918	0.390	về hoàn cảnh gia đình, nơi ở có sự thay đãi, hoặc hoàn cảnh làm việc
+0.305	0.897	0.390	có biến động thay đổi. Ngoài ra, nó còn ngâm có một hàm ý khác, đó
+0.305	0.874	0.390	là rời khỏi nơi cư trú. Cho nên cung thiên di có biến hóa là vi mộng
+0.305	0.852	0.208	tường mả xảy ra biến động thay đôi.
+0.515	0.852	0.179	thường thường "dịch động" với
+0.305	0.830	0.387	thời gian dài và khoảng cách không gian khá xa; ví dụ như du học.
+0.305	0.810	0.390	hoặc di dân, v.v... Còn tuyến "tử điên" có biến hóa thông thường là
+0.305	0.786	0.390	chớp nhoáng. "dịch động" với khoảng cách gân, thời gian ngắn, cho
+0.305	0.764	0.390	nên phần nhiêu là xuất ngoại du lịch, tu nghiệp trong thời ngắn, di
+0.305	0.742	0.187	đời nơi ở, hoặc thay đôi công tác.
+0.346	0.719	0.349	Còn về trạng thái sẽ xảy ra lúc đi động, đi ra ngoài; trước tiên
+0.305	0.699	0.390	phải so sánh các sao ở hai cung mệnh đi hay tử điễn, xem sao ở cung
+0.305	0.677	0.390	nào lớn và ở cung nào nhỏ, đễ quyết định bên nặng bên nhẹ, bên nhẹ
+0.305	0.657	0.254	đương nhiên sẽ bị bên nặng lỗi kéo, kiêm chẽ.
+0.346	0.631	0.346	Như đã thuật, các sao có sự phân biệt sức mạnh lớn nhỏ,
+0.305	0.611	0.390	thường thường sức mạnh lớn nhỏ của nó sẽ inh hưởng đến lực lôi
+0.305	0.591	0.390	kéo, kiêm chế của nó. Cho nên lúc sao ở cung thiên di lớn hơn sao ở
+0.305	0.569	0.390	cung mệnh, hoặc sao ở cung tử nữ lớn hơn sao ở cung điên trạch, thì
+0.305	0.547	0.390	"tha cung" (cung thiên đi, cung tử nữ) sẽ lôi kéo, kiêm chế "ngà
+0.305	0.524	0.390	cung" (cung mệnh, cung điển trạch); thường thường mệnh tạo sẽ bị
+0.308	0.505	0.385	"tha cung" lôi kéo, phần nhiêu sẽ đi xa đề phát triển. Vi dụ, cung)
+0.308	0.483	0.385	thiên đi là "Từ Vi, Thiên Phủ" đồng cung với Lộc Tổn, là chủ về
+0.305	0.460	0.390	mệnh tạo sẽ xa ròi quê hương đề phát triển. Hiện tượng này cũng
+0.305	0.438	0.387	giống như thuyết trong có phú, "người cung mệnh vô chính diệu,
+0.305	0.416	0.387	phân nhiều li hương, xa rời đãt tố"; vì cung mệnh vô chính diệu, nên
+0.305	0.397	0.390	ở cung thiên đi bất kể sao nho tọa thủ cũng đều lớn hơn, lí tướng của
+0.308	0.375	0.385	họ là ở ngoài quê hương, hơn nữa, bên ngoài có sức lối kéo rất mạnh,
+0.308	0.352	0.387	vì vậy mệnh tạo thường xa quê hương để lập nghiệp! Chúng tôi cũng
+0.308	0.332	0.387	từng nói, cung điên trạch của thiên bản vô chính diệu, rất dễ mua bát
+0.308	0.310	0.274	động sản ở nơi khác hoặc di dân, cũng là li lẽ này.
+0.346	0.288	0.346	Đông dạng, dựa vào nguyên tắc "lôi kéo, kiêm chế" này.
+0.308	0.266	0.385	căn cứ sao tứ hóa ở trong cung, chúng ta có thể biết được trạng
+0.305	0.244	0.387	thái quản bình ban đầu của hai cung có xảy ra biến động hay
+0.305	0.222	0.387	không. Thường thường tứ hóa (đại vận) là nguyên nhận gây ra
+0.305	0.200	0.387	biến động thay đối, trong đó trường hợp Hóa Quyên hay Hóa
+0.308	0.180	0.385	Khoa [đại vận) nhập cung thiên di hay cung từ nữ của nguyên cục
+0.305	0.158	0.387	là có sức lôi kéo, kiếm chế rất mạnh. Nó sẽ khiến mệnh tạo có cách
+0.305	0.116	0.077	THIÊN CƠ LUẬN
+0.672	0.109	0.015	83

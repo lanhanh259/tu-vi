@@ -1,0 +1,30 @@
+0.349	0.919	0.154	Cu Min doc toa thi menh：
+0.346	0.896	0.346	•Uu dim: Cin thin, binh tam tinh khil, thu vao trong, IE nhi
+0.308	0.875	0.205	di strc chiu dung trong nghich cinh
+0.346	0.854	0.349	• Khuyft difn: Ch tinh hay thay doi bat dinh, da nghi, ngon
+0.308	0.832	0.146	tir sic ben, qus chii quan
+0.349	0.786	0.182	Thien Tuing dic toa thi minh：
+0.346	0.766	0.346	• Uu difm: Thong minh, min tifp, nhift thanh, thin thifn，
+0.308	0.744	0.223	hoa nhi, nho chuytn ca, trong tinh cim.
+0.346	0.722	0.349	• Khuyet difm: Thih khifu khich, chi quan, ua can thitp vio
+0.308	0.700	0.136	chuytn cua ngwoi khkc.
+0.349	0.660	0.182	Thien Luong doc toa thi mink：
+0.349	0.636	0.346	• Uu difm: Ving ving. khitm ton, hoa nihd, gioi phin tich va
+0.308	0.616	0.177	IGp kE' hoach, suy nghi chu dlo
+0.349	0.596	0.346	• Khiuyet difm: Cao ngio t phu. c5 chlip cha quan, ua tranh
+0.308	0.572	0.131	quyEn, thich bifn lufn
+0.349	0.529	0.156	That Sat doc toa thi mfnk
+0.349	0.508	0.346	• Uu difm: Thong minh, min titp, ning li tri, tinh todn cin
+0.308	0.485	0.141	than, trl dang song toin
+0.346	0.465	0.349	•Khuyet difm Hip tip, ndng niy. phin nghich, hay thay doi
+0.308	0.441	0.069	bat thuong
+0.351	0.399	0.164	Pha Quan doc toa thu menk：
+0.349	0.377	0.346	•Uu diem: Quan nifm tien bo, c6 ning luc khai sing, khing
+0.308	0.355	0.310	khai, co taic phong rit quh quyet, can dim va hieubit.
+0.349	0.333	0.346	- Khuyet ditm: Da nghi, hay thay dai, thuing bi cim xic dieu
+0.308	0.313	0.151	khien, khbng c6 khau dic.
+0.349	0.269	0.162	Tir Vi, Phi Quin thi menk
+0.349	0.246	0.346	• Uu diem: Gllu sing kitn, ding cim tao ra ayc dien mol, co
+0.308	0.222	0.154	Iuc khai sang va xung kich
+0.349	0.202	0.346	- Khuyet diem: Cochsp. phich kst, thich ra oai, tu phu, ua the
+0.308	0.182	0.172	hien minh, de tro mat vo tinh

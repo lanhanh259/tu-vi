@@ -1,0 +1,33 @@
+0.216	0.907	0.546	7.4. QUAN HỆ CỦA TỨ HÓA (NĂM SINH) VỚI CÁC CUNG
+0.275	0.863	0.502	7.4.1. Tứ hỏa (năm sinh) nhập cung mệnh hoặc cung lục thân
+0.271	0.823	0.517	Hóa Lộc: Không có chuyện gì là không bản tới, nói khỏe, mà toàn
+0.216	0.803	0.164	là chuyện kiếm tiên.
+0.271	0.778	0.468	Hóa Quyền: Ưa tranh luận với người khác, thích ra mặt.
+0.271	0.757	0.517	Hóa Khoa: Nói khỏe, thuộc về văn, nói tỏi nói lui đều là công
+0.216	0.733	0.546	danh sự nghiệp; sợ mềm không sợ cứng, phân biệt thị phi rõ ràng.
+0.268	0.712	0.520	Hóa Kị: Không thích nói nhiều, nói năng chậm chạp, ấp úng.
+0.216	0.692	0.572	dễ có hiện tượng trở mặt, thích nghe lời nịnh hót, tính hấp tấp, nóng
+0.216	0.668	0.041	này.
+0.271	0.645	0.520	Lộc Quyền: Nói khóe, lời nói có sức thuyết phục, lúc có tiền
+0.216	0.623	0.572	càng ưà ra mặt, lộ diện, hoi chuộng hư vinh, quan hệ giáo du với
+0.216	0.600	0.186	người ở tăng lớp cao.
+0.275	0.578	0.509	Lộc Khoa: Không có chuyên gì là không bàn tới, văn võ đều
+0.219	0.558	0.565	có, biết nói đùa. Khi nói chuyện từ tốn, nhà ra từng chữ, làm việc dây
+0.216	0.535	0.245	dưa kéo dài, tính khinh mạn.
+0.268	0.512	0.520	Lộc Kị: Tinh khí bốt định, lúc xấu lúc tốt, chuyện qua rõi
+0.212	0.488	0.546	không để bụng, cũng thuộc mẫu người có tính hấp tấp, nóng nảy.
+0.275	0.468	0.517	Quyền Khoa: Ưa tranh luận, tính kì lạ, lúc có lí cũng khiến
+0.216	0.443	0.164	người ta tâm phục.
+0.271	0.423	0.520	Quyền Kị: Dễ trở mặt, nói có lí nhưng biếu đạt không rõ
+0.216	0.398	0.572	ràng: ngang ngược, không chính trực, ưa tranh giành với người,
+0.216	0.377	0.572	không chịu thua, không chịu phục, đõ vật đã ưa thích thi nhất định
+0.216	0.355	0.394	phải có cho bằng được, tính hấp tấp, nóng nảy.
+0.268	0.332	0.520	Khoa Kị: Có lí mới nói chuyện, thuộc mẫu người thích yên
+0.216	0.310	0.249	tỉnh, sợ mềm không sợ cứng.
+0.216	0.263	0.572	hội chi242. Mệnh cách của tứ hóa (năm sinh) ở cung tam hợp
+0.275	0.210	0.509	Lộc Quyền: Là người làm ăn, xem trọng việc kiếm tiên, thiên
+0.219	0.188	0.565	nặng phương diện vật chất, muốn kiếm nhiều tiên nên phải chú ý
+0.219	0.163	0.543	bày ra sản chơi, không có hưng thú nói những chuyện về tinh thăn
+0.279	0.145	0.502	Lộc Khoa: Là người dùng tri thức để kiếm tiên, luận về mệnh
+0.216	0.100	0.156	KHẢM THIỂN BI NGH!
+0.751	0.092	0.033	597

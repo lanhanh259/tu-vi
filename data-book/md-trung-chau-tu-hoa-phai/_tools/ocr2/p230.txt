@@ -1,0 +1,37 @@
+0.349	0.919	0.346	(1) Văn Xương. Văn Khúc ở cung tài bạch là chủ về công việc
+0.308	0.899	0.387	theo kiếu lâu dài, cho nên thông thường là chi nghề nghiệp mang
+0.308	0.879	0.077	tính văn giáo.
+0.349	0.855	0.346	(2) Văn Xương, Văn Khúc chủ về có phương pháp, cho nên
+0.308	0.833	0.387	cũng có tinh trường kị, thích hợp với công việc nghiên cứu hoặc làm
+0.308	0.813	0.387	theo dự tính, pháp quy, kể hoạch; thông thường thích hợp với nhóm
+0.308	0.791	0.387	làm việc hướng lương; nếu là sự nghiệp tự kinh doanh thì có thể mở
+0.305	0.768	0.354	văn phòng làm việc cá nhân, hoặc thành lập đoanh nghiệp nhỏ.
+0.349	0.749	0.346	(3) Văn Xương. Văn Khúc cũng theo hướng công việc có tính
+0.308	0.726	0.387	chất giấy tờ chứng nhận, cho nên không thích họp làm công việc
+0.305	0.705	0.390	ngắn hạn, cũng không thích hợp với công việc cần phải lao động
+0.305	0.684	0.390	bằng thể lực. Nếu Văn Xương và Văn Khúc đông cung thì sẽ là nhân
+0.305	0.662	0.295	vật đặc biệt trong nghề nghiệp, có năng lực lành đạo.
+0.349	0.620	0.197	Cung tài bạch có Hữu Bặt, Tà Phụ:
+0.346	0.596	0.349	Là biểu thị có trọ lực ở cửa ngõ giao dịch, làm tăng thêm độ
+0.308	0.576	0.133	đễ trong việc kiếm tiên.
+0.346	0.552	0.346	Hai sao Tả Phụ. Hữu Bặt thường được gọi là "sao quý nhân".
+0.308	0.529	0.385	suy nghĩ về ý nghĩa của tên gọi là đã có hàm ý: trợ giúp, phụ trợ, phù
+0.308	0.508	0.385	trì; còn có hàm ý: thiếu nỗ lực, làm lại để sửa chữa sai lãm. Giả thiết
+0.308	0.483	0.387	Tà Phụ hoặc Hữu Bặt nhập cung mệnh, là biểu thị trong đại vận thứ
+0.308	0.461	0.385	nhất mệnh tạo được song thăn hoặc nhiều người nhà châm sóc, sở đi
+0.308	0.443	0.385	có hiện tượng chiếu cố đặc biệt như vậy có thể là vi thể chất không.
+0.308	0.418	0.385	được tốt, hay được cha mẹ quá thường yêu, hoặc từ nhỏ đã học thêm
+0.308	0.397	0.382	học bú vô cùng tận. Dến đại vận thứ hai thấy nó (đại vận thứ hại
+0.308	0.377	0.382	nhất định là cung huynh đệ hoặc cung phụ mẫu), có khả năng là thì
+0.308	0.354	0.385	cử liên tiếp, hay thi rôi phải thi lại một lần nữa, hoặc trong đại vận
+0.308	0.332	0.385	thứ hai việc học hành có khả năng phảt học lại. Cũng vì Tà Phụ, Hữu
+0.305	0.308	0.387	Bật có hàm ý lúc làm lại một lãn nữa thi có thể thành công, vì phâm
+0.305	0.288	0.387	việc đã thuận lợi thì không cân phải có "quý nhân" xuất hiện trọ
+0.305	0.266	0.387	giúp; nhưng nếu không có quý nhân xuất hiện trợ giúp thì sẽ thể
+0.308	0.244	0.387	thâm tận cùng! Cho nên có Tà Phụ, Hữu Bật thì quý nhân (vận may)
+0.308	0.224	0.133	có thế phát huy trợ lục!
+0.346	0.200	0.349	(1) Trong nghề nghiệp, có chúc trách và công việc khá nặng
+0.308	0.180	0.387	nễ, cho nên thường thường sẽ có trọ IL, trợ thú, thậm chí là tập thể trợ
+0.308	0.158	0.092	giúp tác nghiệp.
+0.305	0.111	0.023	230
+0.495	0.116	0.197	TRENG CHÂU TỪ VI ĐẢU SỐ - TỪ HÓA PHẢI

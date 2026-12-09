@@ -1,0 +1,32 @@
+0.349	0.921	0.138	Cung menh c6 H6a L6c
+0.349	0.899	0.346	Bat luin nam mfrh hay ni menh deu lh ngubi da tinh da
+0.308	0.879	0.387	cim mi cing rat "si ki".Di tinh yeu rat b5e Nira, nhift tinh cia merh
+0.310	0.854	0.385	tao se khitn cho ddi tuong rat cam ding, nhung neu giao du siu hon
+0.310	0.835	0.385	va phan tich ti mi, dai tuong o6 the se phit gibe minh tao yeu bin
+0.308	0.813	0.241	thin minh hon yeu nguoi khie rit rhifo...
+0.349	0.771	0.159	Cung menh co Hoa Quyfn：
+0.349	0.749	0.346	Xem chc phim thi liu vE ding vit ching ta dfu biet, dong vit
+0.308	0.726	0.387	8iing duc trong thor kl ding duc, se oo y pio baly phuong din hinb
+0.308	0.705	0.387	din nhlt cia no de hip din con chi cha g. no bilh chi aing thinh bf
+0.308	0.682	0.387	dong, tirc lh phong ra tin hitu dE durpe thveo dufi Ngutl cung minh co
+0.308	0.662	0.382	Hoa Quyen lic dimg trude tinh yfu cing se co aing thsi rhu vira kE.
+0.349	0.620	0.149	Cung menh c6 H6a Khor：
+0.349	0.596	0.346	Luc nguoi nay gip do tuyng cua iong minh, se than trong.
+0.308	0.576	0.387	khong Lam gi so xult, cho dimg noi lh xung ding: ho se nghiem tic
+0.308	0.554	0.387	hom binh thubng, mlt cin khbng dim nhin thing "ngubi ajy”， Vi
+0.308	0.530	0.387	Hoa Khoa chi trong hinh tuong, nin nfu la dan ong thi ho se to ra
+0.308	0.510	0.387	rit trang trong, con niftu li phy nir thi ho se do mljt via hoi cii diu
+0.305	0.488	0.367	budc nhanh di, d6 lh dsu hitu cho thiy vi thin Ai Tinh xuat hien.
+0.349	0.444	0.133	Cung menh c6 Hoa Ki
+0.346	0.423	0.349	Co the noi mot khi ho ds dinh rSi thi khieg thay dsl: giting
+0.308	0.401	0.387	nhu ngon nth dang ty dot chiy no, vi tinh yiu mi bi bdm thanh
+0.305	0.380	0.390	ngin minh cing cam tim tinh nguyen. Liy truing hop nam minh
+0.308	0.359	0.387	Tham Lang Vin Xuong thi minh Lam vi du, ho si noi vin hoa rang.
+0.308	0.335	0.387	muSn hai sao trin trofi de ting cho nguif yiu: nhung dan ong c6 Hoa
+0.308	0.315	0.387	Ki bcung minh thi se bat kf bin thin ma het long phung sur cho tinh
+0.305	0.295	0.390	yeu. Trong Nic tinh yeu diln ra, ho co the se mang bo dang kh6 st
+0.305	0.273	0.236	aia minh ra de lam cho "nguoi ay dhiy.
+0.346	0.229	0.226	Nir menh cung menh co tinh he Tir Vi：
+0.346	0.207	0.346	Lic noi chuyen yeu duong ho giong nhu nir hoang, thich
+0.305	0.187	0.387	“ngurii ay to ra sot sang va nghe Ioi, ntu "nguii ay co nhieu tien
+0.305	0.145	0.079	THIEN CO LIAN

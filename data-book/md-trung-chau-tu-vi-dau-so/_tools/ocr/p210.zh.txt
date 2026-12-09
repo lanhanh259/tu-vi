@@ -1,0 +1,37 @@
+0.211	0.936	0.641	Nhumg Liem Trinh Hoa Loc cing co mot khuyt difm, do la
+0.133	0.915	0.719	luc co Thien Phi dong do, se bien thanh than trong qua dang, vi viy
+0.136	0.892	0.719	ma stirc khai sang se khong du, sur nghiep phat trien cing kha cham.
+0.135	0.870	0.719	Rat ua That Sat cia doi cung mang mot chit sat khi den hpi chieu，
+0.136	0.848	0.717	trai lai se san sinh Iuc kich phat, khien cho menh tao co thanh tuu
+0.133	0.825	0.721	som. Eurong nhien cing phai tra gia, do la hao ton tinh thain trong
+0.133	0.802	0.616	nhimg cuoc thu tac giao te, dong thoi than tam phai vat va.
+0.214	0.781	0.643	Neu gap Van Xurong, Van Khic dong cung voi "Liem Trinh，
+0.135	0.758	0.719	Thien Phi" thu menh, menh tao cing co the tro thanh ngudi co hoc
+0.136	0.735	0.717	vi, nhung du lam cong viec day hoc o truong cing de phai kiem
+0.133	0.712	0.721	nhiem chirc vu hanh chinh,nhu hieu truong, truong khoa, hoic giao
+0.136	0.691	0.232	vien chi nhiem, v.v.•
+0.211	0.667	0.643	Neu Thien Phu Hoa Khoa,ve phuong dien van nghe, nguoi
+0.133	0.646	0.723	nay nhat dinh kha hieu biet, dong thoi cing dE thanh danh. Trong
+0.133	0.623	0.721	truong hop cac sao khoa vin tu tap, menh tao nen theo duoi su
+0.133	0.600	0.511	nghifp van hoa vin nghe, chi vE danh Igi co di.
+0.209	0.579	0.645	"'Liem Trinh, Thien Phi" an menh d cung Tuat, neu cac sao
+0.131	0.555	0.723	I6c, van cing tu tap thi khong chi vE theo duoi su nghiep van hoa
+0.133	0.533	0.721	van nghe, ma trai lai nen dat nen tang d li tuong va hoai bao thanh
+0.133	0.510	0.721	dai su nghiep, tuy co thanh bai, nhumg rot cufc cing da dam thuc
+0.133	0.489	0.719	hien hoai bao. Neu ding thoi gip sat tinh, thi van chi ve sy nghifp
+0.133	0.466	0.719	phat trien trong qua trinh co song gid, trac tro. Tinh chat nay neu la
+0.133	0.443	0.719	doat cung de an menh thi khong ding: day la do cung Truong Sinh
+0.133	0.420	0.721	hoi hop voi Tir Vicia cung Ti, roi vao sinh dia; con cung Tuat thi hoi
+0.133	0.397	0.719	hop voi Ti Vi cia cung Ngo, lai la nhap mieu. Ket cau tinh he dang
+0.133	0.374	0.719	nay co sy phan biet la do anh huong cia cac sao mieu, vuong, lgi，
+0.133	0.352	0.113	hoacham.
+0.211	0.331	0.641	Nir menh "Liem Trinh, Thien Phi"， chi ve nen ket hon
+0.133	0.309	0.434	muon, ket hon som dE bi dau kha vi tinh.
+0.211	0.286	0.639	Cung menh cia dai han hoic luu nien gAp "Liem Trinh，
+0.133	0.263	0.719	Thien Phir, chi vE thu nhap co du, su nghifp co burbc tifn b6 dai，
+0.131	0.241	0.719	hoi chieu Thien Vu thi chi ve co thang tieh. Neu gip cac sao sat, ki
+0.133	0.218	0.715	cing den, thi dE co hung su nan tai tat benh, hoic chu6c thi phi，
+0.131	0.196	0.717	pham phap, nhumg rot cupc cd the chuyen hpa thanh phic. D6 la do
+0.131	0.172	0.409	luc hba giai cia Tir Vi va Thien Tuong.
+0.133	0.107	0.230	KHAM THIEN GIAM BI CAP
+0.799	0.105	0.043	23

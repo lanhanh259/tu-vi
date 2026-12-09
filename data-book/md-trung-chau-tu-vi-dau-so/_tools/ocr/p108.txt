@@ -1,0 +1,34 @@
+0.129	0.936	0.503	sao hao, sát, Kinh Dương thì thân thế bị thương.
+0.203	0.915	0.659	"Phá Quân, Kình Dương" đồng cung, chủ về thân thể bị
+0.129	0.890	0.367	thương, bao gồm cả bị phẫu thuật.
+0.205	0.842	0.138	Nguyên vàn:
+0.205	0.823	0.251	*8***
+0.205	0.800	0.392	Nhược ngộ Đà La Cự ám, tất sinh dị chí.
+0.203	0.775	0.125	Dịch nghĩa:
+0.203	0.755	0.444	Nếu gặp Đà La, Cự Môn, ắt có nốt ruồi lạ.
+0.203	0.729	0.101	Chú giải:
+0.201	0.708	0.659	"Cự ám" tức là Cự Môn. Cự Môn và Đà La đồng cung, chủ về
+0.127	0.685	0.729	trên người có nốt ruồi lạ. Gọi là "nốt ruồi lạ", tức là nốt ruồi có lông
+0.127	0.661	0.333	hoặc nốt ruồi nhô cao lên rõ rệt.
+0.127	0.603	0.733	2.2. ĐẶC TRƯNG HÌNH DÁNG VÀ TÍNH CÁCH THEO PHÁI
+0.127	0.581	0.177	TRUNG CHÂU
+0.203	0.538	0.657	Để tiện cho bạn đọc tham khảo, chúng tôi phân loại khuôn
+0.127	0.515	0.618	mặt, sắc mặt thành tám loại như dưới đây để thuyết minh.
+0.201	0.469	0.207	2.2.1. Tám loại mặt
+0.203	0.447	0.659	1. Mặt tròn: là mặt ngắn, phần trán và bộ phận hàm dưới (kể
+0.127	0.423	0.522	cả phần dưới của hai bên má) đều hiện hình tròn.
+0.203	0.400	0.657	2. Mặt vuông: là phần trán và bộ phận hàm dưới (kể cả phần
+0.127	0.376	0.452	dưới của hai bên má) đều hiện hình vuông.
+0.203	0.354	0.657	3. Mặt tròn dài: là phần trán và bộ phận hàm dưới (kể cả
+0.127	0.331	0.618	phần dưới của hai bên má) tuy tròn nhưng khuôn mặt dài.
+0.199	0.307	0.659	4. Mặt vuông dài: là phần trán và bộ phận hàm dưới (kê cả
+0.127	0.285	0.647	phần dưới của hai bên má) tuy vuông, nhưng khuôn mặt dài.
+0.201	0.262	0.659	5. Mặt tròn mà vuông: là phần trán và bộ phận hàm dưới (kể
+0.127	0.240	0.731	cả phần dưới của hai bên má) tuy tròn, nhưng hai gò má cao, khuôn
+0.127	0.218	0.175	mặt có góc cạnh.
+0.201	0.193	0.659	6. Mặt vuông mà tròn: là phần trán và bộ phận hàm dưới (kẽ
+0.127	0.171	0.676	cả phần dưới của hai bên má) tuy vuông, nhưng hai gò má tròn.
+0.201	0.147	0.655	7. Mặt trên tròn dưới vuông: là trán tròn, mà bộ phận hàm
+0.127	0.128	0.131	dưới vuông.
+0.127	0.089	0.037	112
+0.466	0.090	0.392	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

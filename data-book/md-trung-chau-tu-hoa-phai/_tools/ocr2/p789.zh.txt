@@ -1,0 +1,33 @@
+0.308	0.918	0.236	6.4. LUAN DOANTAI ACH BAT NGO
+0.349	0.874	0.195	6.4.1. Dicm tuyng tai ach bit agi
+0.349	0.830	0.344	Theo Ti Hba phai, cung quan trong ding de xem su cii tail
+0.308	0.806	0.385	ach bat ngo, duong nhien phai liy bin cung mnfnih, di, nih, dien iam
+0.308	0.786	0.387	chi: bot vi bdin cung nay lh cung ti chinh. Cung ti chinh la chi ve
+0.308	0.764	0.385	chc su tinh nhu di ding, doi chuyEn, dich mi, bit ngb, tai ach; do do
+0.308	0.742	0.385	musin lujin dodn tinh trang co y thic thay dsi vh tai 6ch bat ngo hay
+0.308	0.721	0.241	khing, thi phai ding bin cung niy dfxem
+0.349	0.699	0.344	Con co mot phuong phip Con giin khsc dung de luan doan
+0.308	0.677	0.387	“tai dch bat ngd, d6 lh lly cung vi quan Ife （tdc cung phu the） cia
+0.308	0.655	0.385	cung thien di, nfiu no phi Ho Ki nhlp chc cung nhu huynh de, nol
+0.308	0.631	0.385	boc, mninh, thi co the dokn dinh l co tai bch bat ngo: neu no phi Hoal
+0.308	0.611	0.385	Ki nhip cung tai bych, cung phic dic thi khdng sao; nlftu no phi Hoa
+0.308	0.591	0.385	Ki nhip cung phu mlu vi xung cung tit aich nhjp cung quan Iie vil
+0.308	0.566	0.385	xung cung phu the thi cal bch a se ning Xem cung phiu the phi H6a
+0.308	0.544	0.292	Ki roi vho cung nio, d6 lh nguyet lenh cis s5 tai bch
+0.346	0.522	0.349	Ngoli ra, cung thien di cia hunu niin phi 1 l6a Ki xung cung
+0.308	0.500	0.385	menh cia nguytn cuc, cung quan ike cis nguyer uc hay auing din
+0.308	0.478	0.385	trach cia nguyin cuc, dfu co tai sch Fhip lulin ray at mli mubt hl
+0.308	0.456	0.385	nam thi co mot Iin, cho nen phii Lily dai vin de pnan bift. Xem IGc
+0.308	0.434	0.385	cung thien di cia luu nien phi H6a Ki xung cung menh, cung quan
+0.308	0.412	0.385	I6c, hay cung diin trach cis nguyin cuc, sao H6s Ki nay dong thoi
+0.308	0.391	0.385	cing phai o mdt trong clc cung minh di tir difn cia dai vin, hay
+0.308	0.369	0.385	dong thoi xung mft trong chc cung mfsh di tir difn aia dai vin. So
+0.308	0.347	0.387	sinh cic truing hop trin, thi xung cung menh ning hon xung cung
+0.308	0.325	0.385	ditn trach; truing hop xung cung quan lfc tuy sf xay ra, rhung tai
+0.308	0.303	0.156	ach se khong nghitm trong-
+0.349	0.261	0.344	Tom lani, nhing tn hpi bat ngt deu c6 lten quan din che
+0.308	0.239	0.387	cung: menh, thien di, ditn trach va nir ni, con binh tat phat dot ngit
+0.308	0.217	0.387	hosc benih ngim dit nhien tro ning va thim chi nguy hitim diin tinh
+0.305	0.195	0.387	mang thi phai xem xet tuyin "n6 huynih'.Con can cung tit ach khien
+0.308	0.175	0.387	H6a Ki nhip cung minh, thuimg thuing chi ve benh tiht blim sinh
+0.667	0.123	0.023	789

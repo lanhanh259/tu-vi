@@ -1,0 +1,60 @@
+0.211	0.938	0.140	- Dịch nghĩa:
+0.211	0.914	0.483	Tà Phụ, Hữu Bật, suốt đời hưởng nhiều phúc.
+0.209	0.895	0.115	- Chú giải:
+0.209	0.872	0.517	Trên chi là trợ duyên, không phải nhân tố chính.
+0.205	0.828	0.160	- Nguyên văn:
+0.211	0.807	0.205	*t08****
+0.209	0.783	0.287	Tả Hữu đông cung, phi la y tử
+0.205	0.759	0.144	- Dịch nghĩa:
+0.207	0.736	0.543	Tả Phụ, Hữu Bật đồng cung, chủ về áo lụa quần là.
+0.203	0.714	0.117	- Chú giải:
+0.207	0.692	0.477	Cung mệnh là "Từ Vi, Phá Quân" mới đúng.
+0.203	0.647	0.162	- Nguyên văn:
+0.205	0.601	0.483	Tả Hữu đơn thủ chiếu mệnh cung, li tông thứ xuât.
+0.201	0.578	0.148	- Dịch nghĩa:
+0.205	0.555	0.657	Một mình Tả Phụ hoặc Hữu Bật thủ cung mệnh, có con dòng
+0.129	0.533	0.201	thứ xa lia dòng họ.
+0.201	0.509	0.119	- Chú giải:
+0.203	0.487	0.657	Hữu Bật là đúng, nhưng phải gặp Hoa Tinh, Linh Tinh. (Xem
+0.127	0.466	0.103	hình 224)
+0.129	0.423	0.103	ĐIỆN TRẠCH
+0.304	0.422	0.101	SỰ NGHIỆP
+0.452	0.425	0.131	NGOGIAO HỮU
+0.637	0.423	0.123	MÙI THIÊN DI
+0.803	0.424	0.051	THÂN
+0.131	0.411	0.095	Vº Khúc bình
+0.312	0.410	0.121	Thái Dương miếu
+0.501	0.411	0.103	Thiên Phủ miều
+0.682	0.411	0.097	Thiên Cơ bình
+0.131	0.398	0.103	Phá Quản nhàn
+0.314	0.398	0.068	Linh Tinh
+0.682	0.398	0.094	Thải Âm binh
+0.133	0.354	0.084	PHÚC ĐÚC
+0.300	0.350	0.368	Sinh giờ Thân, ngày 22, tháng 9, năm Nhâm
+0.673	0.354	0.082	TẠT ÁCH
+0.815	0.355	0.041	ĐẬU
+0.131	0.341	0.111	Tbiên Đồng bình
+0.310	0.335	0.138	(Thân, Tỉ, Thìn)
+0.682	0.343	0.078	Từ Vi bình
+0.682	0.330	0.113	Tham Lang bình
+0.131	0.284	0.074	PHỤ MÀU
+0.259	0.284	0.043	MÃO
+0.680	0.286	0.084	TÀI BẠCH
+0.803	0.287	0.051	TUAT
+0.682	0.273	0.091	Cự Môo hêm
+0.688	0.260	0.051	Hòa Tint
+0.688	0.249	0.033	Da La
+0.129	0.215	0.053	MỆNH
+0.261	0.214	0.041	DẪN
+0.302	0.214	0.103	HUYNH ĐỆ
+0.444	0.215	0.131	SỮU PHU THẺ
+0.645	0.217	0.092	TÍ TỬ NỮ
+0.815	0.218	0.039	HỢI
+0.129	0.203	0.055	Hou Bại
+0.312	0.201	0.125	Liêm Trính vượng
+0.499	0.204	0.123	Thiên Lương miều
+0.682	0.206	0.121	Thiên Tướng binh
+0.312	0.190	0.099	Thất Sảt miễu
+0.454	0.140	0.078	H. 224
+0.470	0.106	0.389	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.123	0.097	0.041	590

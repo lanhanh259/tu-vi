@@ -1,0 +1,36 @@
+0.216	0.920	0.572	buoc. Truing hop H6a Loc ［nam sinh］ 6 "tha cung"， din dai vin lam
+0.216	0.895	0.572	cho cung quan loc cia dai van co Hoa Ki ldei vanl, hofc cung quan
+0.216	0.875	0.572	Ioc cia dai van tur H6a Ki, la y tuong: strc sdng bi dinh don, de gip
+0.216	0.852	0.212	nguy hiem ve sinh menh.
+0.279	0.830	0.509	（7） Cung quan Iic chi vit lanh vuc tinh thin ma menh tgo.co
+0.216	0.808	0.572	the y thic duroc, Hba Ki d cung quan Ioc cing giong nhu met chi ha
+0.216	0.787	0.569	khong co day: trong lanh vuc tinh than, hoc thuat, se khitn cho menh
+0.216	0.765	0.572	tao luon cam thay khong di, cang wi inh hubng ve tinh thir, nen bat
+0.216	0.742	0.569	kE Hoa Lic ［nam sinh］ o “nga cung" hay "the cung"， diu se khitn
+0.216	0.720	0.572	menh tao cim thiy thicu tu tin, se bd ra rat nhieu thoi gian de khong
+0.216	0.697	0.572	ngimg boi dip bin thin: ngopi trir tinh trang. thifu long t tin，
+0.216	0.677	0.572	durong sur con d& co cim gisc that loi, tro ngai. Thuing thurbng ngubi
+0.216	0.653	0.572	ngoai nhin thi thay duong su di lam rat kha, nhung bin than menh
+0.216	0.630	0.234	tao van cho ring con qua te.
+0.271	0.608	0.517	（8） TEp theo tren, vi viin de tim li di thuat o tren, menh too
+0.216	0.587	0.569	se luon lo Iang khong bift su tinh co duoe xir I tdt hay khong. Tuy
+0.216	0.565	0.572	huong chinh di duge xic dinh, nhung menh tao vin ci chi trong
+0.216	0.542	0.569	nhing chuyen Jst vit, clng hay kifm tra toi kifim tra Jui chc tfu tet，
+0.216	0.518	0.554	co lic lam cho nhimg nguoi chung quanh khong chch nio chiu nGi.
+0.271	0.495	0.517	（9） Tong hop nhimg diu ds thubt o tren, menh too Ih nguol
+0.216	0.475	0.569	khong chi dong tranh thd, bat ke do Ia tfen bac, chire vi, thgm chi ll
+0.216	0.452	0.561	tinh yfu. Luon c tim Ii cho rang chuyfn tot se khOng din voil minh.
+0.271	0.432	0.517	（10） Ntu Hoa Loc & "tha cung". la chi ve kha nang lam vife
+0.216	0.408	0.569	co hifu quh kem, di bi tinh trang tim khong ra muc tieu & vien canh
+0.216	0.385	0.572	tuong lai. Ngoai ra, cung quan Ioc con Ia cung vi bifu hien cia cung
+0.216	0.363	0.572	tai bach, la chi ve menh tao thitu sirc bat trong cong vifc, su nghitp：
+0.216	0.340	0.572	vi cam giic thieu an toin, nen thuomng thay. menh tgo se tir thi d
+0.216	0.318	0.572	curong vi cia minh. Tuy vi ch tinh, mau nguoil nay rat thich hop lam
+0.216	0.295	0.569	cong chire de cau yen on, nhung cing vi cung quan Ioc d Hba Ki，
+0.212	0.273	0.301	nen mu6n vao cong mon Ia hoi khd.
+0.271	0.230	0.517	Xet d gbe do cung tam hop minh, tai, quan, vi vai tro cia
+0.212	0.207	0.572	cung quan Ioc hoi tuong tu dja vi hau can cung cap, neu can phai
+0.216	0.185	0.569	truong ki khing chien, xir li sur vifc, dea phal co cung quan Ioc t6t
+0.216	0.162	0.569	dep Lam chi tri. Va co bin, trong ket chu cung tam hop, bat cir cung
+0.212	0.142	0.576	nao co vin de cing deu khitn cho day chuyin tam phuong kh6 noi
+0.747	0.090	0.030	241

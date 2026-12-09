@@ -1,0 +1,24 @@
+0.271	0.920	0.442	Se mua tSu nhieu bat dong san, co nhitu sin nghiep.
+0.271	0.785	0.428	Cung dien Irach phi Hoa Loc nhgp cung ti bach：
+0.271	0.675	0.416	Cung dien trach phi Hoa Loc nhip cung tit ach：
+0.268	0.653	0.524	Hoan cinh sding Khd tost, bung de rong rai, co the de phat phi.
+0.223	0.632	0.558	hung caing se vi viec nha nhieu ma met moi, cain than phing ben
+0.223	0.612	0.126	Iuong tieu hda.
+0.283	0.563	0.405	ung diien trach phi H6a Loc nhap cung thien di
+0.282	0.542	0.499	s6 the khong co t5 nghitp, se xa que huong dE tim hudmy
+0.212	0.518	0.305	phat tridn, vh tur mua bit dong sdn.
+0.271	0.497	0.513	Rlt co duyen voi ngurbil khhc gtdi, ddi tuong dho hoa la ngurd
+0.219	0.477	0.178	1i timng co hon nhan.
+0.283	0.428	0.394	ung dien trach phi H6a Loc nhip cung no boc
+0.283	0.407	0.498	so duyen voi nguoi chung quanh, giao du rong, ban be co tr
+0.212	0.385	0.041	Iuc.
+0.268	0.360	0.520	Vo ching tinh thim y trong, ngudi phdi ngiu co the duos
+0.219	0.340	0.565	long ho ba con quan tam chim lo, cuoc soing dugc huing thu nhitu
+0.208	0.318	0.375	di phat phi, de mdc benh duong tieu hoa.
+0.271	0.274	0.439	Cung dien trach phi Hoa Locnhip cung quan 1oc
+0.267	0.250	0.384	Co the mo tifem tai nhi, lam an humg vuong.
+0.268	0.230	0.528	Menh tgo dau tur sing Iip co nghitp, gia dinh co the giip
+0.212	0.207	0.041	von.
+0.271	0.162	0.249	Cung ditn trach tu Hoa Loc：
+0.271	0.140	0.524	Hoin cinh gia dinh kha tot, co ta nghifp, rat co tien, cing ral
+0.494	0.095	0.301	TRUNG CHAU TU V DAU SO-TUHOAPHAI

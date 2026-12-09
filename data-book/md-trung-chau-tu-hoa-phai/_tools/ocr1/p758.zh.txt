@@ -1,0 +1,37 @@
+0.212	0.920	0.576	ma cung co the nguon con cua niem ac; doi voi menh tao no co the
+0.212	0.897	0.576	gitip ich, ma clng co the dan den hoa hoan. Dieu nay cho thiy Hoa
+0.212	0.875	0.580	Loc khong nhat dinh cht loi: Hoa Ki cing nhat dinh Ia hung hiem：
+0.212	0.853	0.580	Hoa Quyen co the lam tang do tich cuc cia hanh dong, mi cing co
+0.212	0.832	0.580	the lam cho hanh dong thanh mit on dinh, thien Iech （lic no nhip
+0.212	0.810	0.580	cung minh, cung phu the, hay cung no boc, tham chi cang co the xiy
+0.216	0.787	0.353	ra hien tuong co mdi noi ci, hay thay d6i）.
+0.271	0.765	0.520	Can cung khitn cho cung nay xay ra hien tupng tur hoa, coi the
+0.212	0.743	0.580	xem la yeu cau ditu chinh. Lic cung menh thay ty hda, co the dinh
+0.212	0.720	0.580	nghia la "can phai vugt qua gioi han"； lic o tha cung thiy tu hoa, xet
+0.212	0.698	0.580	d gbc di cia minh tgo, la "doi hoi vugt qus gioi han"， nhung dimg 。
+0.212	0.675	0.580	IGp truing cia nguoi kia thi bitn thanh "tra gid vugt qua gidi hanr.
+0.212	0.653	0.580	Lay cung menh Jam vi du. luc cung menh tu Hoa Loc, do la minh tgo
+0.212	0.632	0.576	cin phai vuot qud gidi han, chua tinh din y tuong cia sao toa thi，
+0.212	0.610	0.580	menh tao se theo duoi duc tinh nhieu hon, lam cho hinh tuong bin
+0.212	0.587	0.506	thin hoin mi hon, holc cim gidc thoa min ve ban thin hon.
+0.268	0.565	0.524	Lic cung phu the tu Hoa Loc, dimng o I6p truing cia menh
+0.212	0.545	0.580	tgc, d6 la yeu chu ngubi phoi nglu phai co thc dung "Loe" vuot qua
+0.212	0.520	0.576	gioi han； "Loc" o day co the la tien bac, tinh cam, duc tinh, vui ve，
+0.212	0.497	0.580	hanh phac, hai hoa, hoic co tinh than am ap hon doi voi nguii nha
+0.212	0.478	0.576	cia ho, duoc vay mdi c6 thE thanh nguol phdi nghu cia menh too.
+0.212	0.453	0.580	Cic sao o cung phu the Ia dai bieu cho sinh menh the khac cia
+0.212	0.430	0.580	menh tqo, neu co Hon Quyen Ja nguoi ay co su tu chu trong cich
+0.212	0.408	0.580	bifiu dat tinh chm, hay tur chi dbi voi su chi phoi tien bac va g thich
+0.212	0.387	0.580	sir dung: nhung nfu. phai thoa min yeu ciu cia menh tqo, d6 la hoi
+0.212	0.365	0.580	bi "mat mar. cho nen sau khi hon nhan thanh Iap nguoi phoi ngiu
+0.212	0.342	0.580	se co cim giic giong nhu "thien duong di mar. Vi du nhu, neu
+0.212	0.322	0.580	nguoi phoi ngiu khong chiu thoa hiep. vay menh tao rit co the se
+0.212	0.300	0.580	tim nguii khac, nhait la lic nhu cau tam sinh li tinh duc bi "bien
+0.212	0.277	0.580	turong". co the hon nhan se roi vho nguy co. Nhung khong phai he
+0.212	0.253	0.580	thay cung phu the tu Hoa Loc thi se li di, ma cin phai truy ciru can
+0.212	0.232	0.580	cung phu the phi Hba Ki nhap cung nao, va tinh toan ket csu cia
+0.212	0.210	0.576	cic bo phan lien quan trong menh bin moi co the dua ra dinh luan.
+0.212	0.188	0.580	Con mubn biet menh tao dbi hoi dieu gi vugt qua gioi han, thi can
+0.212	0.167	0.576	phai xem sao nao tu H6a Loc ma dinh; tir d6 moi co the phan bier
+0.212	0.143	0.576	d6 la doi hoi tinh than, tinh dyc, tien bac, hay doi hbi su quan tam，
+0.212	0.100	0.153	KHAMTHIEN BINGHI

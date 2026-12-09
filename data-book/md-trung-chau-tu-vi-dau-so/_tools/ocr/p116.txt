@@ -1,0 +1,8 @@
+0.144	0.936	0.374	nghiêng thì thấy trán lệch, cằm lẹm.
+0.218	0.914	0.431	Thiên Khốc, Thiên Hư: chủ về cắm nhọn.
+0.218	0.892	0.285	Cô Thấn, Quả Tú: đầu nhỏ.
+0.215	0.867	0.539	Kiếp Sát: chủ về thiên đình và cằm không đầy đặn.
+0.216	0.843	0.653	Các sao đào hoa: cắm nhọn vuông, hoặc nhọn tròn; nhãn thân
+0.138	0.824	0.091	diễm lệ.
+0.214	0.800	0.368	Phá Toái: chủ về hình dáng cô độc.
+0.211	0.775	0.298	Phi Liêm: chủ vẽ miệng xấu.

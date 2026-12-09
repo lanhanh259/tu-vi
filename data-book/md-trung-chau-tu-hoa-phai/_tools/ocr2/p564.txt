@@ -1,0 +1,35 @@
+0.308	0.919	0.387	phả tải; ở cung điên trạch, là ý tượng: tổ nghiệp phá tán; ở cung phu
+0.305	0.897	0.392	thê, là ý tượng: trùng hôn hay tái giá; ở cung phúc đức, là ý tượng: tư
+0.305	0.877	0.154	tưởng thường hay rồi loạn.
+0.349	0.855	0.344	Thiên Diêu thủ cung thiên đi, có cát tinh đông độ, tố hợp
+0.308	0.835	0.385	chính diệu cũng đẹp, là ý tượng: lúc thiên di gặp nhiêu cơ hội và
+0.305	0.813	0.185	được người ở tha hương trợ lực.
+0.349	0.791	0.346	Thiên Diêu có Mộc Dục, Hàm Trì, Đại Hao đồng độ, lưu niên
+0.305	0.769	0.328	mà gặp chúng. là ý tượng: có tính chất khố lụy vì đảo hoa.
+0.349	0.729	0.103	5.1.22. Thiên Ma
+0.349	0.685	0.346	Thiên Mã thuộc dương hỏa (Binh hỏa), cai quản "lộc", là ý
+0.305	0.663	0.390	lượng: "dịch động". Có hai loại Thiên Mã, một là "Sinh Mã", hai là
+0.305	0.641	0.390	"Lưu Ml", các thuyết còn nhiêu tranh cải, có phái chủ trương Thiên
+0.308	0.618	0.387	Mã chi có một loại đựa vào tháng sinh và năm sinh để định cung nó
+0.305	0.598	0.056	trủ đóng.
+0.346	0.576	0.349	Thiên Mã cai quản "lộc" , cho nên chủ về "tiên tài", cũng chủ
+0.305	0.556	0.390	vẽ thăng tiến, càng động càng có tiên, mà "dịch động" thì có hai thái
+0.305	0.532	0.390	đội chủ động và bị động. Lúc Thiên Mã có các sao khác đồng cung, sẽ
+0.305	0.512	0.195	có các tên gọi khác nhau, như sau:
+0.346	0.488	0.244	- Có Lộc Tổn đồng cung: "Lộc Mì giao tri".
+0.346	0.468	0.346	- Có "Từ Vì, Thiên Phú" đông cung: "Phù du mã" (4*%
+0.305	0.444	0.080	ngưa kéo xe).
+0.346	0.423	0.221	- Có Hòa Tinh đông cung; "Chiến mi".
+0.346	0.402	0.349	- Có Kinh Dương đông cung; "Phụ thi mã" (R A, 5h ngựa chở
+0.305	0.379	0.059	thấy ma).
+0.346	0.357	0.349	- Có Đà La đồng cung: "Chiết túc mã" (bt X9, ngựa gãy
+0.305	0.337	0.041	chân).
+0.349	0.315	0.344	- Có Địa Không, Địa Kiếp đông cung: "Mã thất tiên để
+0.305	0.293	0.192	(5 X RH ngưa mất móng trước).
+0.349	0.249	0.344	Trên là những tên gọi mở rộng chức năng của Thiên Mã,
+0.308	0.229	0.385	trong đó Lộc Tôn, Từ Vì, Thiên Phủ gặp Thiên Mã là khá có ý nghĩa.
+0.308	0.207	0.387	Vì Lộc Tôn bị Kinh Dương, Đã La giáp cung, liy Thiên Mã để dẫn
+0.308	0.184	0.387	động thì Lộc Tôn không đến nỗi bị khống chế hoàn toàn, cũng chủ vẽ
+0.308	0.163	0.387	có cơ hội "dịch động": còn Từ Vì, Thiên Phủ là tinh diệu rất có trọng
+0.305	0.116	0.023	364
+0.495	0.120	0.197	TRENG CHẶC TẾ VỊ ĐẦU SỐ - TỪ HÒA PHẢI

@@ -1,0 +1,37 @@
+0.305	0.919	0.390	tam hop cia cung menh, minh tao thuing thuing co tinh deo dai rat
+0.308	0.899	0.387	dac biet, nhing sur tinh tring khing thuin mit se rat kh6 quen, tuy
+0.305	0.877	0.390	khong phat tsc lip tic, rhung dE bung cho dip phat tsd So voi Hoa
+0.305	0.855	0.390	Tinh, tinh cach cia Linh Tinh ngu mupi vo tri hon, kho tro chuyen
+0.305	0.833	0.387	trao doi, bori vi sur chiu dung vi nhugng b cia no co the chi la tam
+0.305	0.811	0.390	thoi! Nhumg noi mot cach tong d5i, nfa n6 o ding vi trf, thii nghi
+0.308	0.791	0.387	luc via tinh ain nhan cia n6, nguii binh thuing khong bi kip. Chu
+0.305	0.768	0.390	chuyin nim gai ndimn mit sait phi hop voi bifu hukn cia ngubil Linh
+0.308	0.747	0.385	Tinh doc toa d cung menl ngoli ra, truing hop Linh Tinh va Tham
+0.308	0.726	0.385	Lang dong cung lh "Linh Tham cich”， co bifa hifn tuong ty nhu
+0.308	0.704	0.385	“Hoa Tham cich”， tuy mic d6 beo phit khing bing "Hoa Tham
+0.308	0.684	0.385	cich"， nhumng c6 sire keo dhi hon. Ntu d5ng thoi tinh ch anh hubng.
+0.305	0.662	0.390	do cung vi mang lai, thi Hia Tham, Linh Tham & cung Din moi la
+0.308	0.638	0.226	cich cuc beo phit thft su rat co tiem Iuc
+0.349	0.616	0.344	Ngoli ra, Hoa Tih, Linh Tinh khing nin nhap cung phu the，
+0.308	0.596	0.385	truing hop nhip cung phu the. Do dfc tinh mau ching, byo phit，
+0.308	0.574	0.387	nen viE tinh chm, cich menh ta0 d5i dai, cho ra, df thitu suy nghi, se
+0.308	0.551	0.387	IEu Tinh yeu duong, thinh hon, them vbo d6 la, cich phin img trong
+0.308	0.529	0.387	tim trang xung ding cia Hba Tinh, Linh Tinh khing phai la phuong
+0.308	0.508	0.387	thie d5i dii hai hba, diu dang: Nic tinh cim tot dep thi gan bo keo
+0.308	0.487	0.387	son, con luic tinh cim khbng duoe em iim thi nhur nube voi lira: Vi
+0.305	0.463	0.387	vay. cinh yeu dang ndy den rat nhanh nhung di cing rat mau. Ngodil
+0.305	0.443	0.387	ra, Hoo Tinh, Linh Tinh chi vf phs hoai， "hinh kkc"， rat co the vira
+0.308	0.421	0.385	ket hon mot duvc hai ngiy, tuin trang mjt chua het, di doi li hinl|
+0.308	0.397	0.387	Nhung khong phai ai bi truong hop Hoa Tinh, Linh Tinh nhap cung
+0.308	0.377	0.385	pliu the deu se xay ro hitn tuong nhur vay: day chi la thuytt minh
+0.308	0.355	0.387	soing voi nhau nhung y kitih khong hop nihar, hojc la, trong vin
+0.308	0.335	0.385	irinh cube doi mfnh tao di c6 mot cufe tinh nhur vay. Mudin tim hieu
+0.308	0.313	0.226	chi tiet, cin phii xem xet cung phic dirc
+0.346	0.293	0.346	Trong s6 cic sao thafe hoa thdr cip, Thitn Hinh la sao kha kil
+0.308	0.271	0.385	di. Thien Hinh thube duong hoa （Binh hoa）， nhung khong phai la
+0.305	0.249	0.387	hoa g6m tu co chst luong mi bifu thj tinh trang ning luong g6m tu
+0.305	0.227	0.390	thst thuimg con co thc dung lam cho thli quh hay bat cap: thong
+0.308	0.207	0.387	thuing Thien Hinh chi ve im duong khong phai nghu, co dic, hinh
+0.305	0.185	0.387	kihic, kh6 titp cin. Lic Thien Hinh hoa phit huy tic dung, phain
+0.305	0.162	0.387	nhieu co cich suy nghi khing thodng, ua dim dsu vio nhimg vifs
+0.495	0.120	0.197	TRING Ckit ri s nit sO -rffmoa Puan

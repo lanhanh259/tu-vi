@@ -1,0 +1,25 @@
+0.212	0.920	0.309	thân mà gây tổn hại cho người khác.
+0.271	0.897	0.383	Vợ chông sinh hoạt tính giao không hòa điệu.
+0.271	0.878	0.517	Khả vất và, đừng để mắc nợ ai, sẽ không cách nào trà được.
+0.212	0.853	0.398	(Xin xem thêm mục liên quan trong chương 6) |
+0.275	0.808	0.379	Cung tật ách phi Hóa Kị nhập cung thiên di:
+0.271	0.787	0.520	Ra ngoài thường không hợp thủy thổ, dễ gặp tai ách bất ngờ;
+0.212	0.765	0.580	ở bên ngoài phăn nhiều không thuận lợi, sẽ vì xung đột mà bị
+0.212	0.742	0.149	thương bất ngò.
+0.283	0.632	0.353	Cung tật ách phí Hóa Kị nhập cung nô bộc
+0.283	0.610	0.494	úc trẻ dễ giao du bạn xấu, dẫn đến nhiều thị phi, để xảy r
+0.212	0.587	0.104	tranh chấp.
+0.275	0.565	0.513	Lúc còn nhỏ, thế chất kém, dễ mắc bệnh lây nhiễm qua
+0.219	0.545	0.569	tường tính dục, cũng đễ mắc bệnh tiêm ăn bấm sinh, di truyền, khỏ
+0.216	0.520	0.078	chữa trị.
+0.275	0.407	0.387	Cung tật ách phí Hóa Kị nhập cung quan lộc:
+0.271	0.383	0.517	Có tinh thần trách nhiệm, xem trọng sự nghiệp; làm việc hết
+0.216	0.363	0.546	lòng với chức trách của mình, phảm chuyên gì cũng đích thân làm
+0.271	0.342	0.513	Công việc hay sự nghiệp không thuận lợi, không ổn định,
+0.216	0.320	0.242	không hòa hợp với đồng sự.
+0.271	0.297	0.368	Công việc rất vất vả khổ sở, lao tâm lao lực.
+0.271	0.277	0.524	Lõi suy nghĩ, tính tính đều không hợp với người phối ngẫu;
+0.216	0.253	0.576	sau kết hôn, người phối ngẫu bị sụt cân, sinh hoạt tính giao bị trở
+0.216	0.232	0.052	ngọi.
+0.268	0.208	0.524	Tài vận của anh chị em không tốt, đầu tư không kiếm được
+0.216	0.188	0.045	tiền.

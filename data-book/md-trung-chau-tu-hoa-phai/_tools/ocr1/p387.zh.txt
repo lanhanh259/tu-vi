@@ -1,0 +1,20 @@
+0.212	0.920	0.208	hoat khong co quy luat.
+0.271	0.898	0.420	Rit co nang luc; kha lao tam lao luc, de co tai ach.
+0.271	0.790	0.520	Se khoa truong, phong dai va ban than; c6 the durpe truing
+0.212	0.765	0.130	boi tro giup.
+0.271	0.722	0.279	（3） Cung tat ach phi H6a Khom：
+0.275	0.675	0.234	Cung tat ach tu Hoa Khoa：
+0.271	0.653	0.520	Tim tinh trung hau, cir chi co phong do, khi nang tu kitm
+0.216	0.633	0.468	cht rst tot, khong hia theo nguoi khdc l chuyen xiu.
+0.212	0.543	0.197	quan trong chuong 6）
+0.216	0.455	0.569	voil nguii chung quanh: voc ngubi minh mai, cao gily, it khi mas
+0.212	0.420	0.580	bih mtpah tinh Bbio oo, San toreg ain dinth.cuec stimpg vol e, pthien
+0.212	0.387	0.033	ha.
+0.279	0.342	0.420	Cung tat ach phi Hba Khoa nhip cung huynh de：
+0.279	0.320	0.513	Xir sur woi anh chi cm kha binh hoa, sang su6t, co li le, co tiet
+0.212	0.298	0.037	che
+0.275	0.275	0.428	Stre khbe binh 6n; de dugc quj nhan tro lure nhieu.
+0.216	0.165	0.167	thi phi phien phirc.
+0.275	0.143	0.416	Cing vifc hay su nghifp phat tritn binh thuan.
+0.216	0.095	0.033	388
+0.494	0.098	0.297	TRUNG CHAU TUYI DAU SO-TU HOA PHAI

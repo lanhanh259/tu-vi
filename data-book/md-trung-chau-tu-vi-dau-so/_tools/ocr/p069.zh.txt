@@ -1,0 +1,44 @@
+0.207	0.938	0.439	Nham Loc Hoi trung tang: Quy Loc cur Tiho.
+0.207	0.916	0.470	Loc tien Kinh Diong duang, Loc hiu Di La phii
+0.207	0.893	0.127	Dich nghia：
+0.207	0.872	0.471	Giap Loc den cung Dan; At Loc d cung Mao.
+0.207	0.847	0.554	Binh Mau Loc tai cung Ti; Dinh Ki Loc tai cung Ngo.
+0.207	0.824	0.470	Canh Loc O cung Than; Tan Loc d cung Dau.
+0.209	0.802	0.448	Nham Loc o cung Hoi Quy Locd cung Ti.
+0.207	0.779	0.579	Trudc cung Loc la Kinh Duong: sau cung Loc la Da La.
+0.207	0.733	0.653	Truroc tien dua vao khau quyet de dinh Loc Tin d cung nao，
+0.129	0.710	0.729	sau do an Kinh Duong truoc Loc Ton mot cung, an Da La sau Loc
+0.129	0.688	0.312	Ton mot cung. （Xem hinh 32）
+0.456	0.651	0.041	NGO
+0.813	0.650	0.049	THAN
+0.138	0.638	0.057	vam Mau
+0.312	0.637	0.062	Nam Ki
+0.137	0.626	0.056	4am Biml
+0.310	0.626	0.076	Nam Dinh
+0.271	0.602	0.047	THIN！
+0.817	0.600	0.045	DAU
+0.677	0.586	0.066	Nam Tan
+0.446	0.565	0.103	An Lic Tan
+0.273	0.550	0.043	MAO
+0.815	0.549	0.046	TUAT
+0.125	0.535	0.060	amA！
+0.378	0.533	0.240	Loc Tbn khong d cung Tir Mo
+0.275	0.498	0.041	DAN
+0.129	0.486	0.070	Nam Gisp
+0.456	0.491	0.107	Sty Nam Gey
+0.825	0.498	0.037	HOI
+0.667	0.486	0.086	Nam NhEmr
+0.456	0.437	0.072	H.32
+0.205	0.393	0.343	1.8.15. An Hoa Tinh, Linh Tinh
+0.205	0.371	0.653	Khau quyet an Hba Tinh, Linh Tinh, can ci chi cia nam sinh
+0.127	0.348	0.164	dE khdigid Ti：
+0.207	0.326	0.145	Nguyen van：
+0.211	0.304	0.199	中子辰人入寅成场；
+0.211	0.281	0.177	寅午成人壬卯方.
+0.211	0.258	0.175	已酉丑人卵成位；
+0.209	0.235	0.177	亥卯未人西成方.
+0.207	0.212	0.361	Than Ti Thin nhin Din Tuat duongi
+0.207	0.188	0.382	Din Ngo Tuat nhin Sinu Mao phuromg.
+0.207	0.168	0.306	Ti Dau Sin nhan Mao Tuat wi：
+0.207	0.144	0.361	Hoi Mao Mui nhin Dau Tuat phong.
+0.129	0.095	0.236	KHAM THIEN GIAM BI CAP

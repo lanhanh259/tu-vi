@@ -1,0 +1,38 @@
+0.216	0.918	0.569	menh li, la cach cuc "lam nhi phong"， nhung khong co nghia la ail
+0.216	0.898	0.572	cing thude cach cuc nhur vay, bol vi con ngubi moi la nhin t6 quyet
+0.216	0.873	0.271	dinh bin than phai nhu the nao！，
+0.275	0.853	0.513	Nghien ciru cach cuc va tinh cach cia nir menh tao, trube tien
+0.216	0.830	0.576	phai quan sat tir tue hoa Inim sinh）， vi tir hoa ［nim sinh］ la ding de
+0.216	0.808	0.569	xem cach cuc tien thien cia mot ngudi, cach cuc co tot hay khong，
+0.216	0.785	0.528	durong nhien se anh huring den quan niem va hanh vi hfu thien.
+0.275	0.763	0.509	Xem tir hda ［nim sinhl 6 cung nio de dinh turong nit menh
+0.212	0.742	0.576	tgo sinh nim Tin Hoi, can Tan co hai cung Ia cung phic ditc va cung
+0.216	0.718	0.569	minh. Noi cach khac, cung ding de dinh turong ia cung phic dirc va
+0.216	0.698	0.569	cung menh. Cung menh chi ve ca tinh va hanh vi, cung phic dic
+0.216	0.677	0.569	chi ve thi hitu, quan nifm va tur duy cua menh tao: tdre mech cach
+0.212	0.653	0.572	tot hay xau diu do cach nhin cubc dii va hinb vi cia ban. than，
+0.212	0.632	0.279	khong lien quan din ngubi khdc.
+0.271	0.608	0.513	Na menh tao co Cu Mon H6a Loc ［ndm sinkj o cung.then dil
+0.216	0.588	0.572	cla nguyen cuc, lh y tuong: o ben ngoai rft co duyen voi ngubi, hom
+0.212	0.565	0.572	nika, ra ngoli dupc nhitu qug nhan tuong tro: Thdi Duong H6a
+0.216	0.543	0.569	Quyin ［nfm sinh］， Vin Khdc H6a Khoa ［nam sinh］ o cung tai bech
+0.216	0.520	0.569	cua nguyen cuc, la y tuong: nguol niy kifm tfen trong lanh vuc
+0.212	0.497	0.572	chuyen nghiep vit khoa vin; Vin Xuong Hoa Ki ［nim otnhl ocung
+0.212	0.475	0.572	qquan Ioc cla nguyin cuc, Ih g tuong： "mdc no" sy nghiep holc cong
+0.216	0.452	0.569	vifc, rit co chip cong vifc, pham vifc gl cang khong yen tam, phal
+0.216	0.432	0.569	dich than Jam; ngoai ra, Kio cung quan Ioc cing chi vi khong c6 boi
+0.212	0.408	0.572	canh nhin su trong su nghifp, ma phai dua vho no luc cia ban than，
+0.216	0.385	0.569	nhumng khd thing tieh, vi vay nen di lam huing lurong, khong nen tr
+0.216	0.363	0.167	sing Iip co nghitp.
+0.271	0.342	0.517	Xem xet hien tuong ba cung minh, tat phdc phi hba; minh vi
+0.216	0.318	0.569	phic deu la can Tan, Cu Mon Hba Lac o cung thien di cia nguyin cuc.
+0.216	0.297	0.569	cung thien di ctia nguyen cuc lh cung vi tai bach ctia cung phu the, la y
+0.216	0.275	0.565	turong: doi xir t8t voi ngubi ph6i ngiu va co trg giip cho sur nghifp cia
+0.216	0.255	0.569	ngubi phai ngiu, chuyin phi Hoa Ki nhap Thai Am & aumg qumn loc
+0.216	0.232	0.569	aia nguyin cuc va xung aung phu the aia nguyin cuc, la chi ve wo
+0.216	0.208	0.569	chiong khong co danh phan chinh thire. Cung tat ach aia nguyin cuc la
+0.216	0.185	0.569	can Binh, phi Hoa Loc nhip Thien Ding cung thien di cia nguyen
+0.216	0.165	0.569	cuc, chuythn phi H6a Ki nhap Thai Am, cing la rhap cung quan Ifc cia
+0.216	0.142	0.550	nguyin cuc va xung cung phu the cia nguyEn cuc, y tuong nhu nhau.
+0.216	0.098	0.156	KHAM TIIIEN BI NGHI
+0.747	0.092	0.030	805

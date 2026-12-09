@@ -1,0 +1,29 @@
+0.310	0.919	0.382	phúc đức; vì vậy cung này không được bị phá, phá thì có tai ách.
+0.310	0.899	0.382	thậm chỉ gặp hung hiểm. Cung phúc đức chủ về "âm tài" (tiên do
+0.310	0.877	0.382	may mắn mà có). lúc cung nô bộc bị xung, tức là kho "âm tài" bị
+0.310	0.857	0.382	khắc, đương nhiên tốn tài: cho nên cung tải bạch phí Hóa Kị nhập
+0.310	0.833	0.382	cung huynh đệ xung cung nô bộc là tôn thất lớn, còn lại không bao
+0.346	0.769	0.349	- Cung vị phúc đức của cung phúc đức lịp thái cực là cung
+0.308	0.747	0.054	quan lộc:
+0.349	0.726	0.344	Có thể dùng để xem tuổi thọ và ý nguyện về sự nghiệp của
+0.308	0.705	0.385	mệnh tạo. Cung quan lộc đại biểu cho hành vi, EQ: có nghĩa là hành
+0.308	0.684	0.385	vi tạo tác sẽ gây ra phản ứng nhân quả có ảnh hưởng đến phúc phận
+0.308	0.663	0.387	của bản thân, cho nên muốn tích phúc phải bắt đầu từ hành vi của
+0.308	0.641	0.054	bản thân.
+0.346	0.598	0.349	- Cung vị phụ mẫu của cung phúc đức lập thái cực là cung
+0.308	0.577	0.062	điển trạch:
+0.349	0.554	0.346	Cung phúc đức chủ về phúc phận, phẩm chất của mệnh tạo;
+0.308	0.530	0.385	còn cung phụ mẫu là sinh ra "ta", nuới đạy "tá", cung vi phụ mẫu
+0.308	0.510	0.385	của cung phúc đức là cung điên trạch, biểu thị phúc phận, phẩm chất
+0.308	0.490	0.385	của mệnh tạo đêu có liên quan đến tinh trạng nuôi dạy của "phụ
+0.308	0.466	0.385	mẫu". Đây là gia phong inh hưởng đến phúc đức, cho nên có thể
+0.308	0.446	0.287	dùng để xem phúc phận của mệnh tạo hậu hay bạc.
+0.346	0.401	0.349	- Cung vị huynh đệ của cung phúc đức lập thái cực là cung
+0.308	0.380	0.056	phụ mẫu:
+0.349	0.359	0.341	Dùng đề xem tính thực tiền và thành tựu thực tế của lí tưởng.
+0.349	0.316	0.203	1.8.12. Cung phụ mẫu lập thải cực
+0.346	0.274	0.100	- Cung phụ mẫu:
+0.349	0.251	0.346	Dùng để xem cá tính, hành vi và mệnh cách của cha mẹ; cùng
+0.308	0.229	0.359	dùng để xem duyên phận của mệnh tạo với cha mẹ hậu hay bạc.
+0.346	0.187	0.349	- Cung vị huynh đệ của cung phụ mẫu lập thái cực là cung
+0.308	0.167	0.038	mệnh:

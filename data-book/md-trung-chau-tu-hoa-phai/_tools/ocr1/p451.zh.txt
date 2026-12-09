@@ -1,0 +1,26 @@
+0.212	0.920	0.190	thinh tich hgc tip tot.
+0.271	0.898	0.517	Cha me cia menh tao rat co duyin voi ngubi chung quanh，
+0.212	0.877	0.576	giao du ban be phin nhieu la ngubi hien hoa, le d6, co tha gitp do
+0.208	0.853	0.089	Ian nhau.
+0.271	0.808	0.420	Cung phu mau phi Hoa Khoa nhip cung no boc：
+0.271	0.787	0.520	Cha me liic con tre rit chuyin tam hoc hanh va lam vifc, hoa
+0.208	0.763	0.584	hop voi ban hoc, ding su, dong nghitp: cong vifc thuan loi, co thanh
+0.208	0.740	0.067	danh.
+0.271	0.718	0.509	Ban be ciia minh tao phian nhieu Ia nguori Ianh nhat voi ta
+0.216	0.698	0.424	loi, ding tien ci kE houch ro rang, khong lang phi.
+0.271	0.653	0.439	Cung phu miu phi H6a Khoa nhap cung quan 16c：
+0.283	0.632	0.494	：ong vifc hay sur nghitp cia menh tqo dugc chp tren ha
+0.223	0.608	0.554	nuing boi trg gitip. hoic nhb quan he giao tf cia cha me trg lus
+0.212	0.587	0.569	khieh cong vifc thuan Jei. khong co oong gid trlic tro, thi loi binh 6n.
+0.275	0.542	0.446	Cung phu miu phi Hoa Khoa nhap cung dien trach：
+0.275	0.518	0.442	Cha me rit quan tam gia dinh, gioi chdm lo vifc nha.
+0.275	0.497	0.387	Quan he gia dinh hai ben cta ve chiong rit t6t.
+0.275	0.478	0.509	Sau ket hon, menh tao c6 sic khide t0t, tam tinh vul ve, it sink
+0.271	0.408	0.446	Cung phu miu phi Hoa Khoa nhap cung phic dirc：
+0.286	0.230	0.230	ung phu mau ty H6a Khoa
+0.286	0.210	0.491	aing ve hien hoa lE ds, thanth ti doan trang, tam tinh bin
+0.216	0.185	0.572	hoa, xir sur hoa muc than thitt, la nguoi an phan thi thuing lic di
+0.212	0.163	0.580	hoc co thanh tich tot, de co thanh danh. （Xin xem them muc lien
+0.212	0.142	0.186	quan trong chuong 6）
+0.212	0.092	0.033	452
+0.494	0.098	0.301	TRENG CHAU TY VI DAU SO-TI'HOA MIAI

@@ -1,0 +1,36 @@
+0.456	0.939	0.084	H. 274
+0.207	0.894	0.658	Như trong hình 275, nếu tháng 10 cung mệnh ở Dậu, tức từ
+0.133	0.871	0.731	cung này khởi ngày 1, đếm thuận đến ngày 25 thì trở về cung Dậu,
+0.133	0.849	0.727	đến cung Dần là ngày 30, vẫn đếm tiếp theo chiều thuận đến ngày 1
+0.131	0.824	0.729	của tháng 10 nhuận, lấy cung Mão làm cung mệnh. Muốn an lưu
+0.133	0.802	0.729	diệu thi phải tra vạn niên lịch để biết đó là ngày Tân Dậu, vì vậy lấy
+0.131	0.781	0.376	can chi "Tân Dậu" để tìm lưu diệu.
+0.207	0.756	0.653	Còn ngày 16 của tháng 10 nhuận, thì khởi từ cung mệnh của
+0.133	0.733	0.727	tháng 11 (tức cung Tuất) đi theo chiều thuận. Lưu nguyệt dùng can
+0.131	0.710	0.731	chi của tháng 11 (tức tháng Bính Ti), lưu nhật đương nhiên vẫn dùng
+0.131	0.685	0.218	can chi của ngày đó.
+0.290	0.645	0.023	TI
+0.456	0.645	0.045	NGỌ
+0.647	0.646	0.035	MÚI
+0.813	0.648	0.045	THÂN
+0.269	0.586	0.415	THiN Ngày 1 (Tân Dậu), tháng 10 nhuận, năm
+0.686	0.584	0.173	Cung mệnh của thàng DAU
+0.318	0.568	0.066	Giáp Ti
+0.690	0.566	0.053	Ngày 25
+0.318	0.552	0.281	Cung mệnh của ngày tại cung Mão
+0.267	0.528	0.045	MÃO
+0.815	0.536	0.045	TUAT
+0.148	0.514	0.148	ung mệnh của ngây
+0.688	0.520	0.057	Ngày 26
+0.148	0.504	0.140	Tân Dâu), tháng 10 nhu
+0.271	0.470	0.041	DÁN
+0.456	0.472	0.041	SUU
+0.659	0.476	0.025	Ti
+0.825	0.479	0.037	HƠI
+0.138	0.459	0.055	Ngày 30
+0.316	0.456	0.062	Ngày 29
+0.505	0.459	0.057	Ngày 28
+0.686	0.464	0.060	Ngày 27
+0.456	0.410	0.084	H.275
+0.477	0.347	0.386	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI
+0.133	0.337	0.039	678

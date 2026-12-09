@@ -1,0 +1,37 @@
+0.205	0.939	0.144	- Thiên Khôi
+0.207	0.914	0.649	Là sao của Nam Đầu; dương hoa; hóa dương quý, quản tài
+0.131	0.894	0.057	danh
+0.209	0.871	0.645	Ưa các sao cát, không ưa các sao hung; 12 cung đều miếu. Ua
+0.129	0.847	0.177	người học hành.
+0.209	0.825	0.589	Cát thì chủ về được trợ giúp, hung thì chủ vê bị trở ngại.
+0.205	0.804	0.142	- Thiên Việt
+0.209	0.781	0.628	Là sao của Nam Đầu; âm hoa; hóa "âm quý", quản tài danh.
+0.209	0.757	0.649	Ưa các sao cát, không ưa các sao hung; ở 12 cung đều miếu.
+0.133	0.735	0.302	Ưa người sinh vào ban đêm.
+0.209	0.712	0.614	Cát thì chủ về được trợ giúp, hung thì chủ về bị phiền não.
+0.207	0.691	0.107	- Lộc Tồn
+0.207	0.669	0.590	Là sao của Bắc Đầu; âm thổ; chủ tước lộc, quản quý thọ.
+0.211	0.645	0.645	Ưa các sao cát, rất ưa "Lộc Mã giao trì". Không kị các sao
+0.131	0.621	0.269	hung, chi kị không vong.
+0.211	0.600	0.647	Ưa ở các cung Tí, Ngọ, Mão, Dậu, Dần, Thân, Ti, Hợi. Không
+0.133	0.575	0.152	ở cung tứ Mộ.
+0.211	0.555	0.491	Cát thì chủ về tài lộc, hung thì chủ về tật bệnh.
+0.207	0.532	0.130	- Thiên Mã
+0.211	0.509	0.649	Là "phù diệu" (sao trôi nối); dương hòa; chủ "dịch mã" (ngựa
+0.133	0.487	0.729	trạm để đưa thư từ, công văn thời xưa), quản lộc, chủ về động, di
+0.133	0.463	0.091	chuyển.
+0.214	0.442	0.573	Ưa các sao cát, ưa nhất là Lộc Tốn và cung sinh vượng.
+0.211	0.419	0.651	Kị các sao hung, kị nhất là không vong và các cung Bệnh,
+0.133	0.394	0.111	Từ, Tuyệt.
+0.211	0.373	0.507	Cát thì chủ về linh động, hung thì chủ về vất và.
+0.211	0.328	0.152	3.2.3. Sát tinh
+0.211	0.306	0.160	- Kinh Dương
+0.211	0.285	0.526	Là sao của Bắc Đầu; dương kim; chủ hình thương.
+0.213	0.262	0.646	Ưa các sao cát; ưa người sinh ở hướng tây bắc; ưa ở các cung
+0.135	0.238	0.084	Tứ Mộ.
+0.213	0.216	0.518	Kị các sao hung; kị ở các cung Tí, Ngọ, Mão, Dậu.
+0.211	0.194	0.598	Cát thì chủ về quyền uy, hung thì chủ về "hình, thương".
+0.211	0.171	0.084	- Đà La
+0.211	0.151	0.632	Là sao của Bắc Đầu; âm kim; Hóa Kị chủ về trì hoăn, kéo dài.
+0.136	0.105	0.238	KHÁM THIÊN GIÁM BÍ CÁP
+0.805	0.103	0.045	149

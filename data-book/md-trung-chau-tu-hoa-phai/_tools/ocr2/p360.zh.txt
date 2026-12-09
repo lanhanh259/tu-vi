@@ -1,0 +1,36 @@
+0.305	0.919	0.390	doi voi nguoi co kit ciu dang nay, ding la o6 the nhu vay. Di co
+0.305	0.897	0.310	them Ta Phu HOu Bit cang kho xoay chuyin tinh the.
+0.346	0.875	0.349	Trudc khi ludn gill ve tinh trang tinh cim hin nhin, ching
+0.305	0.854	0.390	ri phai nhbc nhd ban doc mit difu, cfin chii g y nghis quan hi gita
+0.308	0.830	0.385	“ngi cung' via "tha cung" trong Bhc phai Tir Vi Dau S6, pham la cix
+0.308	0.811	0.385	sa0 cia "tha cung" deu phii liy che sao cia cung minh la true chinh，
+0.305	0.790	0.390	dua vio phurong thire so stnh dE phin tich, cho khing phai lay y
+0.305	0.769	0.390	tuong cia That Sit de hufn gibi. Xin ci mot vi du khic de thuyet
+0.315	0.744	0.369	inh: Nguon co Va Khuc toa menh o cung ual cung Phu the ci
+0.315	0.727	0.367	enh tao cing Ih That Sit, Liy sao Vi Khic ph&i voi That Sht va l
+0.305	0.704	0.390	sao Ti Vi phoi voi Thal Sit s co dinh nghia hoin todn khic nhau.
+0.305	0.685	0.390	tuyet doi khong the xemn lin In nhur Lam mbt. Quay lai cha de phan
+0.307	0.660	0.098	tich truong hop
+0.403	0.662	0.292	Ti Vi phoi vi That Stt o cung phu the, doi voi
+0.308	0.636	0.385	ngvoi phoi ngiu day la thulc van de hal nguol co ch tinh hoin toin/
+0.308	0.618	0.385	khaic nihau, tinh Gn dinh cia hen nhin khbng di. Ngubi co Tir Vi toa
+0.308	0.596	0.387	menh, doi tuong hon nhin rat it. Ngoal trir vi "yfu" mh ket hop. ho
+0.308	0.576	0.382	con xemn xet mot s5 difu kitn phu khAc. Nhifu lic do g loan tinh me
+0.308	0.554	0.385	hay vi nhuc duc xung aing mh kit hop thinh vg ching, khi d5 ket
+0.308	0.530	0.387	hon, ho se cai nhau ca ngiy, nhung mu6n li di cing rit khd, neu
+0.305	0.508	0.390	khong phai vi "diu la ngo y con vuong to long' . thi clng vi nguyen
+0.305	0.483	0.390	nhan khdc ma dly dura, se co hutn tuong li li horp hop holc ding
+0.308	0.463	0.385	sing di mong, truing hop niy cen ki di hon truing hop Vi Khdic
+0.305	0.441	0.105	phoi voi That Sat
+0.349	0.380	0.346	Nhu ban doc di biet, minh bin Tir Vi Dfu S5 Ti Hoa phai
+0.308	0.359	0.385	duoc chia thanh hai nhom cung, d6 lh "ngi cung" va "tha cung"，
+0.308	0.335	0.385	Cung menh, cung tai bach, cung tit ach, oung quan lfs, cung dien
+0.308	0.311	0.385	Irach, cung phic dir （vin dE niy con co su bat ding gina cac chi lunu
+0.308	0.288	0.387	thuoe Ti Hoo phai, xin xemn bet "Phin biet ngi cung va tha cung）
+0.310	0.268	0.382	durpc quy vio nhom "ngi cung" ： cac cung khkc duoe quy vio nhom
+0.310	0.246	0.382	"tha cung".Cich phin logi niy dua trin nguyin co nhu sau, vi "tha
+0.308	0.224	0.387	cung" lha "sinh menh the" khic, nga' chi co thf giy anh hubng cho
+0.308	0.204	0.385	khong the nfm gii, khding che, kitm soit Him nghia cia che "ngil
+0.310	0.180	0.382	cung" la phong thai, ca tinh, tinh thin, tur tuimg f thikc, loi noi va
+0.310	0.162	0.274	hanh vi, cho dein tai sin thube ch nhin cia "ngar.
+0.497	0.113	0.195	TRLNG CHAU TU MI DAL SO-TE HOA PII

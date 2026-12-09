@@ -1,0 +1,36 @@
+0.351	0.918	0.344	Thien Lurong Hoa Ki rhap cung menh, xung Thai Duong, lay
+0.310	0.897	0.385	trong: khing durps cha che cho, xung Thai Am thi chi vE khong
+0.310	0.875	0.097	duoc me che cho.
+0.349	0.854	0.346	Thien Lurong H6o Ki phi xuat lh mat luc thin truing b6i.
+0.310	0.833	0.385	nhung Thiin Luong thufe sao duong, nin chi vE mat truing bsi
+0.310	0.811	0.056	phsinam.
+0.349	0.786	0.344	Tuong o nguot: thay thuoc, nha thuit so, nhan vien cong ich
+0.310	0.768	0.105	nhin vitn ton gibo
+0.349	0.746	0.256	Tupng d su vife ti thifn su nghifp. giso duc
+0.349	0.724	0.182	Tuong o dit: benh vifn, biet dhu.
+0.349	0.704	0.228	Tuong o benhe: ti （huythn tuvy）. vi （da day）.
+0.349	0.682	0.118	Miu sde: ving trang
+0.349	0.640	0.097	5.1.13.Thit Sat
+0.349	0.596	0.344	Canh kim, thude duong lh sao thude tinh he Nam Diu, La
+0.310	0.576	0.385	"huing thin"， chi ve "o6 khke" （c6 dfe va hinh khhc）， hoa khi lam
+0.308	0.554	0.387	“shr （giet）， cai qudn vife sing chit, cing la tuing tinh, tugng tmg
+0.310	0.530	0.382	cho sur khing b6, den t6i, thin ki una ghp Tir Vi vi co the hoa "sit
+0.310	0.508	0.382	thanih "quyin luc , kitm sodt no, lh nguos thing mninh, giot giang, aa
+0.308	0.487	0.385	hoa, ch tinh nong voi, hi no dfu de W ra ngoll mit hifu thing，
+0.308	0.465	0.385	khding ua noi nhifu, co tinh thin chinh nghis, do do thich hop lam
+0.308	0.441	0.115	quin nhan, canh sdt
+0.349	0.419	0.344	That Sat nhip cung minh, nuoi tre duing doi gip ghinh，
+0.308	0.399	0.387	khdng thufn Iot, nihieu vat vi, boe ba bit dinh, bdn tinh chiu dumg
+0.308	0.375	0.085	duoc gian kh6.
+0.349	0.354	0.344	Thit Sat nihip cung minh, ket ion mnufn th tot hon, ket hon
+0.308	0.332	0.385	sorn khong cht lot: do lh sao chi vf thi can gibi giang, ket hon s6m thil
+0.308	0.308	0.385	phai vi doi tuoong mi tra gis rit nihieu, khith bin thin cing vit val
+0.308	0.288	0.046	bin ba.
+0.349	0.266	0.344	That Sat la sao chi ve "huyet quang". ocung tst ach la bat loi，
+0.308	0.244	0.254	gip Duong Nhin hosc Da La thi dE bi tanit
+0.349	0.221	0.344	That Sat co Thitn Ditu ding cung, nin chi y nhitu vin de
+0.308	0.199	0.385	tranh chap dio hoa; nhip cung mninh, cung phu the hofc cung phic
+0.308	0.178	0.385	dic, la y turong: vi dao hoa ma chuSe hoa, nhat la nir menin, c6 diem
+0.308	0.158	0.313	hon nhan khong mi min, hofe luin lsc chiih phong tran.
+0.308	0.113	0.077	THIEN CO LNAN
+0.667	0.106	0.021	549

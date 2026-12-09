@@ -1,0 +1,23 @@
+## Lời tựa
+
+*Trung Châu Tử Vi Đẩu Số — Tam Hợp phái (Vương Đình Chi; Nguyễn Anh Vũ dịch)* — **Sách bổ trợ, bản OCR.** Chuyển từ bản scan bằng OCR nên còn lỗi chính tả/dấu; chỗ quan trọng cần đối chiếu sách gốc. Khi mâu thuẫn với sách chuẩn *Tử Vi Đẩu Số Tân Biên* (Vân Đằng Thái Thứ Lang) thì **theo sách chuẩn**. Sách này theo phái Tam Hợp/Trung Châu, nhiều quy tắc (Tứ Hóa, an sao, tên sao) khác sách chuẩn.
+
+Theo lời kế của Vương Đình Chi, ban đầu Tử Vi Đẩu Số và Huyền Không phong thủy vốn là hai trao lưu riêng biệt, đến đời Tống thi hợp nhất thành một phái, tên phái Trung Châu đại khải được thành lập vào lúc đó. Tương truyền, Bạch Ngọc Thiềm", Ngô Cảnh Loan" đều là những vị tố sư của phái Trung Châu. " Bạch Ngọc Thiềm & 1 t (1194~12297), Đạo sĩ Nam Tổng, văn tên họ là Cát Tratg Canh K *.đ, tử là Nhu Hội to 84, còn có tử khác là Bạch Tấu éo *C, hiệu là Hai Quýnh Từ 海味子， 47, hiệu khác là Hai Nam Ông :4 th đi. 海内箱 Sơn Dao Nhân ÍT 山连人， A, Va Di Tân Nhân X,A #^, quê hương tổ tiên ở Phúc Kiến, sinh ra ở Quỳnh Cháu (nuy là Quynh Sơn, đảo Hai Nami. Lúc nhỏ đã ndi tiếng thân đóng, theo thấy là Trán Nam 15 M học "nội dần" và văn du các nơi. Sau khi Trần Nam mát, ông an cứ ở các núi Là Phù, Va di, Long họ, Thiên Thai. Bạch Ngọc Thiềm là tổ đối thứ năm trong ngã tổ của Nam Lược Toàn Chân đạo. Ông giỏi phương thuật của các phúi Đeo giáo, còn nghiên cứu cả Thấu học, nên lì luận nội dẫn của ông hàm súc ý vị thiên học. Ông trước thuật rất nhiu, aa đều được thu vào Chính Thống đeo tang. Nam mút của ông còn nhiều nghi vóa, vở a được phong hiệu là Từ Thanh Minh Dao chân nhân *: / 41 LL A.1, đời gọi tag là Tiừ Thanh tiên sinh.
+
+* Ngọ Cánh Loan ** 7, (không rõ năm sinh năm mất), tử là Trong Taed
+
+nên đòi Minh, Phai Trung, Châu say ra một biển có lớn. Yên Vượng Lẽ o phong áp. đến tồn th sự của phải Trung Châu đề nhỏ tanh Đẩu Số, đoán sẽ lam vua. Về sau Minh Thải Tô truyền ngôi cho Kiện Vân Đe, Yên Vương la chu cua kiên Văn, vi giản Thai Tô truyền ngôi cho cháu mà không truyền ngôi cho con, bên xuất binh tân công Nam Kinh, rốt cuộc bức Kiện Văn Đe phai bò chạy, Yên Virong Le lên ngôi hoàng đè
+
+Yên Vương Lệ lên ngôi rồi, nhỏ lời đoản của tổ sư phải Trung Châu, nghĩ đến việt tố sự đã tùng thiết kể phong thủy cho vương phủ, bên phải người mới tổ sư đến Nam Kinh, ban cho bỏng lộc thật hậu, nhưng cảm tố sư không được đoán mệnh và xem phong thủy cho người khác nữa. Quy luật một thay truyền cho một trở đại khải cũng bất đấu tử thời gian này. Cho nên giang hồ đôn đại rằng. phải Trung Châu co bi quyết Đẩu Số và phong thủy.
+
+Cũng theo lời kể của Vương Đinh Chi, thấy của ông là truyền nhân của phải Trung Châu, và cũng là hậu nhân của Du Chinh Tiếp 命正覺, một nhà Hán học đời Thanh. Họ Du nhiều đời học thiên văn, làm chức quan nhỏ ở Khâm Thiên Giảm nhà Thanh. Cũng theo lời kể của Vương Đinh Chi, số học Tử Vi Đẩu Số của Lục Bản Triệu cũng có nguồn gốc từ đây. Bộ sách Tử Vi Đẩu Số giảng nghĩn là biến tập từ những bại giảng của Lục tiên sinh, chính là nội dung của truyền bản Khảm Thiên Giám bi cấp. Trong bộ sách Nghiên cứ Tinh Cảnh Loan là Ngó Pháp Vượng 类法旺， XE, là quốc sự khảm du thời Nam dương ngũ đại, cha của Ngô Cảnh Loan là Ngó Khác Thành 表克城，, cảm thấy số học của minh chưa tinh, bên lận lội lên hoa sơn bái Trán Hi Di làm thầy, và được truyền cho tuyệt nghệ. Về sau Ngó Canh Loan học được bi quyết tủ những di thu của cha, đồng thời óng cũng bái nhiêu vị danh sư khác, cộng vốn tu chất và nô lực của bản thân, ông đã trở thành một bậc tông sư phong thủy ' Du Chính Tiếp 會正奖 （ (1775-1840), học giả nối 理 đơn Thanh, tên tự Lì So SE để, người huyền Y T5, thành phố Hoang Son # c, tinh An Huy # H. Sinh vào thời Cao Tông, niên hiệu Can Long thủ 40, mắt vào thời Tuyền Tông niên hiểu Đạo Quan thú 20, thọ 66 tuổi Ông nhà nghéo, tinh hiếu học, thấy sách là đọc liên, sách đã đọc qua một lần thì không quên, binh sinh ngoài trừ việc nghiên cứu kịch diễn Nho gia, các lành vực khác nhu sử học, bạch gia chư từ, thiên văn, khảm du, y thuật, tinh tướng, cho đến các thuyết của Phật giảo và Dạo giao, không có gì mà óng không nghiêo cửu. Đặc biệt về thiên văn rênh lực chúng tôi đã dịch toàn bộ phần hai luận về 14 chim theo • 12 cung. kém chủ giải của Lục Tại Điện. Về nội dung của bộ sách trong Tử Vi Đẩu Số giảng nghĩa của Lục Bản Triệu), kèm lời thuyết minh của Vương Đinh Chi về những điều ông đã được bi truyền từ sur phụ cua minh.
+
+Phần 2: là nội dung của Tử Vi tinh quyết và những số đắc của Vượng Đình Chi trong hệ thống luận đoán phối hợp dần xen giữa mệnh bàn (thiên bản hoặc địa bản) với đại vận, lưu niên (nhăn bàn).
+
+Viết xong tại Bình Triệu, vào những ngày cuối năm Tân Mão
+
+NGUYỄN ANH VŨ
+
+Bạch Ngọc Thiềm
+
+PHẦN 1

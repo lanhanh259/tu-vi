@@ -1,0 +1,30 @@
+0.308	0.919	0.387	ông B, lãy Thiên Lương làm quan điểm chủ yếu mà thành hình là
+0.308	0.901	0.233	Thái Dương, Thái Âm tọa thú cung mệnh.
+0.664	0.859	0.026	THEN
+0.669	0.793	0.023	DAU
+0.608	0.781	0.031	Ichias al
+0.466	0.747	0.072	Mệnh bin A
+0.308	0.726	0.044	TÀI BẠCH
+0.382	0.727	0.023	MÃO
+0.605	0.727	0.049	IÊN TRẠCH
+0.662	0.726	0.031	TUAT
+0.587	0.658	0.049	" OEANLO
+0.315	0.646	0.033	S Lene
+0.605	0.646	0.028	Win Di
+0.487	0.591	0.028	H.2
+0.459	0.552	0.036	100
+0.605	0.485	0.031	AIRAC
+0.672	0.487	0.018	DAU
+0.467	0.439	0.067	Mệnh bản B
+0.318	0.418	0.028	BUC Dt
+0.379	0.419	0.023	MÃO
+0.667	0.419	0.026	TUAT
+0.321	0.343	0.026	-e La
+0.487	0.285	0.026	H.3
+0.346	0.241	0.346	Cung thiên di của ông A thấy "Thái Dương, Thái Âm", có lực
+0.308	0.221	0.385	dịch động khá mạnh; còn cũng thiên di của ông B là cung vô chính
+0.305	0.197	0.387	diệu, đã thiếu lực dịch động, cốn thiếu cả phương hướng và mục tiêu
+0.310	0.173	0.379	cụ thế để phấn đấu. Ngoài ra, phương thức biểu hiện của hai cung tà
+0.310	0.155	0.382	bạch (cung vị giao dịch) cũng khác nhau. Ông A là "Thiên Cơ, Cự
+0.305	0.120	0.079	THIÊN CƠ LUẬN
+0.672	0.111	0.018	95

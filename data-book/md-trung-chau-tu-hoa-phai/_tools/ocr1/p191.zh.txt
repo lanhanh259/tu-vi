@@ -1,0 +1,37 @@
+0.208	0.918	0.584	nhan giuip do trong lic tim vifc lam, duy tri moi rang bubc trong
+0.208	0.897	0.584	cong viec. Mot y nghia khac tham sau hon, quy nhan chinh la ban
+0.208	0.875	0.587	than menh tao. Vi menh tao qud tuan thi che de trong mbi truomg
+0.208	0.853	0.587	Iam vifc, khitn nguoi ta co cam giac ho hoi cau ne nguyen tac：
+0.204	0.832	0.591	nhumng lic Iam vife ho luon c6 thai d6 nghitm tic, co tinh thin trach
+0.208	0.808	0.587	nhiem, rat tan tam voi chic trich cia minh, thuing thuing chinh
+0.208	0.785	0.442	thai d6 nay moi la "quy nhan bao dam co viec lam".
+0.268	0.765	0.528	（7） Vi sirc anh huong cia Hoa Khoa, nguoi nay thau hitu
+0.208	0.742	0.587	nhan tinh tht thai, tifn thoai tmg dsi hop caich, cing khong ket be
+0.208	0.718	0.587	kit phai de muu Ioi rieng tu, nen trong ho giong nhu don dic. Phiin
+0.208	0.697	0.587	Ion ho lia ngubi khong bao gio be cong phep thc, khong tieu xai tien
+0.208	0.675	0.561	loan xa, cing khing dhu co, khong mqo hitim, cang khong tham 6.
+0.264	0.652	0.532	（8） Truong hop Hoa Khoa d cung tai bach, nfu chc sao d cung
+0.208	0.630	0.587	quan loc khong manh, Hoa Khoa Nic nay co the la chi trong bie
+0.208	0.608	0.584	ngoal; nhat la truong hop c6 cic sao Ta Phu, Hiu Bat, Van Xuong.
+0.208	0.585	0.587	Vin Khiic ding cung vGi sao Hon Khoa, phin nhitu oe co thai do
+0.208	0.563	0.186	"minh triet bio than"
+0.268	0.542	0.528	（9） DSi goc do khic df xem xet, co tht noi kith IAp Hba Khoa
+0.208	0.518	0.587	d cung tai bach, do do nguoi niy co durgc cim gidc vinh duy va cim
+0.212	0.495	0.472	gidc thinh tu la deu nho cung cich lim vife cia minh.
+0.264	0.473	0.532	（10） Hoa Khoa la "che che"， them vho chc tinh hudig di thust
+0.208	0.450	0.584	o tren, phian nhieu menh tao thich hop voi nghit vin, nghie day hoc，
+0.208	0.428	0.584	hode lam vifc trong co cflu thuoc loai kim, tic lh cong vifc co tinh On
+0.212	0.405	0.082	dinh cao.
+0.264	0.383	0.532	（11） Cung tai bach Ia dai bitu cho hinh anh menh tao trong
+0.212	0.362	0.584	long cia nguoi phbi ngiu; cho nen, ngubi cung tai bach thay Hoa
+0.208	0.338	0.565	Khoa thuong thuring dugc ngubi phdi ngiu tin nhiem, kinh trong.
+0.268	0.295	0.524	Vi luc tsc dong cia H6a Khoa la quy pham hoa, hop li hba，
+0.212	0.272	0.584	do do tinh huding tfin vio cta ngudi niy la co li 1e, hop voi the che
+0.212	0.250	0.584	phap li, con taic dung cia Hba Loe thi lai nhsin manh Joi ich. Lic co
+0.212	0.227	0.584	hai phuong huong, hai muc tieu khac nhau, o cung tai bach thay Iurc
+0.212	0.205	0.584	tac dong cia Hoa Khoa va Hoa Loc giao thoa, thurbng thurong la chi
+0.212	0.183	0.580	ve vi cau loi ma bat buoc phai da pha su woc thiic aia Hoa Khoa，
+0.212	0.160	0.584	hoic muron Iuc bio ve va tac dung tao ra danh titng cua Hoa Khoa
+0.212	0.138	0.584	dt dat duec loi loc ma menh tao theo dudi. Cho nen lic nay tac dong
+0.216	0.088	0.030	192
+0.498	0.095	0.297	TRUNG CHAU TU VI DAUSO .TEHOA PHAI

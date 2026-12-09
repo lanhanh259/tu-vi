@@ -1,0 +1,29 @@
+0.275	0.920	0.368	Cung thien di Hoa Locnhap cung tai bach：
+0.271	0.897	0.323	Tai van tot, co nhitu co hoi kieim tien.
+0.268	0.875	0.290	Sing kha tho. co tha tren go tuai.
+0.271	0.857	0.435	Nguoi phdi nghu se gitip von cho menh tao lam an.
+0.275	0.810	0.357	Cung thien di Hoa Loc nhip cung tit ach：
+0.271	0.788	0.517	La ngubi lac quan, tam trang binh hoa, co duyen voi nguoi
+0.208	0.762	0.584	chung quanh, co quan he t5t, ra ngoai thuing duoc nhury, than tam
+0.212	0.730	0.580	vil o ban ngcti ehp nhiftu dio hoo, cing cin phati cha y win de
+0.212	0.697	0.089	an uong.
+0.271	0.655	0.230	Cung thien di ty Hoa Loc：
+0.275	0.632	0.513	Rst co duyen voi nguoi chung quanh, co tinh doc lap va tu
+0.216	0.610	0.450	chd: co the ganh vac cong viec mot minh & ben ngoii.
+0.268	0.587	0.524	Thuing bon ba d ben ngoit, thoi gian d ben ngoii nhfeu va
+0.208	0.563	0.584	Iau dai, nhumg Iic d ngohl se nhd nhi, cho nen thuong cang khong
+0.212	0.545	0.093	dixa16m.
+0.271	0.520	0.405	Di xa de kitim ten hon, cang co phAt tritn hon.
+0.268	0.495	0.390	Kim tfen nhe shing tw kCin tien tu tieu xhl.
+0.271	0.477	0.520	Co tfen caing khong mnua nhia cira, cam thay thon min voil gia
+0.216	0.453	0.517	sdn cia t6 tien. （Xin xem them muc lien quan trong chuong 6）
+0.271	0.408	0.368	Cung thien di Hoa Loc nhip cung no boc：
+0.271	0.322	0.294	Cong vifc hay sunghifp6n dinh.
+0.275	0.277	0.379	Cung thien di H6a Locnhsp cung quan 16c：
+0.271	0.255	0.520	Cong vifc hay su nghifp kha bon ba vat vi, nhumng c6 nhitu
+0.212	0.232	0.245	co hoi kifm tien, tai van t6t.
+0.268	0.208	0.413	Co the duroc cip tren xem trong, ding su vuive.
+0.271	0.190	0.316	Sing rat tho, co tha tho tren 90 tuai.
+0.275	0.145	0.387	Cung thien di Hoa Loe nhip cung dien trach：
+0.216	0.102	0.156	KHAMTHISN BI NGHT
+0.751	0.092	0.030	395

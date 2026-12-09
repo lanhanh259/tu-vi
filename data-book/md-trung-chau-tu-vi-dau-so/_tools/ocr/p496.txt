@@ -1,0 +1,19 @@
+0.216	0.938	0.168	- Nguyên văn:
+0.220	0.916	0.386	***:6*i2.4*+1=4.
+0.218	0.890	0.639	Từ Phủ triểu viên hoạt lộc phùng, chung thân phúc hậu chi tam còng
+0.214	0.864	0.154	- Dịch nghĩa:
+0.216	0.842	0.647	Tử Phủ triểu viên "hoạt lộc" (nai sống) gặp, suốt đời hướng
+0.136	0.815	0.316	phúc lớn đến bậc tam công.
+0.214	0.791	0.127	- Chú giái:
+0.216	0.767	0.645	"Hoạt lộc" là chi Hóa Lộc. Ở đây cũng chỉ Từ Vi và Thuên Phu
+0.136	0.743	0.129	đồng cung.
+0.213	0.695	0.171	- Nguyên văn:
+0.220	0.670	0.333	**m4.-****
+0.217	0.644	0.571	Từ Phú đông triêu Tị Hợi, nhất triều phú quý song toàn
+0.213	0.622	0.157	- Dich nghĩa:
+0.212	0.598	0.647	Từ Vi và Thiên Phú cùng chấu ở hai cung Tỉ hoạc Hợn, pau
+0.135	0.574	0.289	quý song toàn nhất triều.
+0.213	0.550	0.126	- Chú giài:
+0.215	0.524	0.642	Dây là nói hai sao "Từ Vi, Thất Sát" cùng thù mệnh 6 a
+0.133	0.501	0.722	cung Tị hoặc Hợi, có Thiên Phú ở đối cung đứng chấu. (Xem ha
+0.132	0.379	0.253	KHÁM THIÊN GIẢM BÍ CÁP

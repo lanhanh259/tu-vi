@@ -1,0 +1,35 @@
+0.216	0.918	0.554	7.2. KHAI NIEM KI NHAP VA XUAT, LOC NHAP VA-XUAT
+0.275	0.882	0.513	Kham Thien mon luic luan doan rat chi y moi quan he “LocKi
+0.216	0.858	0.572	nhip xuat”， ho cho rang tie hda phai bay vio cung tam hop cia
+0.216	0.835	0.572	nguyEn cye moi dupc goi la "nhip"， nfu khong nhap cung tam hop
+0.216	0.815	0.572	cia nguyin cuc mi nhip cac cung khic, deu chi ve trSing ring, khong
+0.216	0.792	0.572	c thurc chiit. Tire la, cung tam hop cia dai vin phi hba Loc Quyien
+0.216	0.770	0.572	Khoa, cin phai nhap cung tam hop cua nguyen cuc, mbi duge goi la
+0.216	0.748	0.576	"nhap". Ntu cung tam hop cia dai van phi hba "tam car" nhip cung
+0.216	0.725	0.572	tam hop cin dai vin. ma khong nihip cung tam hop cia nguyen cuc，
+0.216	0.703	0.572	Ihi cang viy. chi vet troing ring, khong co thure chst, la "hur Lfe"， tire
+0.216	0.682	0.476	chi vi co kifimn dirge tien, cong teu xai het, cbn bi ton that.
+0.275	0.640	0.301	7.2.1. Phin bift “nhap" va “xuhr”
+0.271	0.602	0.517	Lic cung menh cin doi van phi Hoo Ki nhdp cung menh cua
+0.216	0.582	0.572	nguyan cuc, hodc cung tai bach cin doi vin phi Hoa Ki nhap cung tai
+0.216	0.558	0.572	bach cia nguyin cuc, hole cung quan J0c cia dol vin phi Hon Ki
+0.216	0.535	0.572	nhip cung quan loc cia nguyin cuc, tic la cung tam hop cia doi vin
+0.216	0.515	0.572	phi Hoa Ki nhap cung tam hop cia nguyen cuc thi goi lh "Ki nhap".
+0.216	0.490	0.572	cli ve khong gip tro ngoi gi lon, khong gly ra tin hpl nghiem trong.
+0.216	0.468	0.572	NGu cung tai bach cin dai vin phi Hon Ki nhap cung phdc dic cia
+0.216	0.447	0.572	nguyin cve vi xung cung tai bach cia nguyin cuc, tinh hinh xung
+0.216	0.425	0.572	cung tam hop cia nguyin cuc niy goi la "Ki xuhte. "Ki xuae chi ve
+0.216	0.402	0.398	tGin thst, se ghy ra tn hai & mot mic do nbo do.
+0.275	0.378	0.513	Nhur di noi o Iren, tir hoa can phai phi nhip cung tam hop
+0.216	0.358	0.572	cia nguyin cuc moi goi lh "nhip"， neu khong nhap cung tam hop
+0.216	0.335	0.572	cia nguyin cuc ma nhap chc cung khic, diu chi ve tring rong.
+0.216	0.312	0.572	khing co thue chait. Vidu nhur cung tai bach cia dai vin phi Hba Loc
+0.216	0.288	0.572	khong nhip chc cung minh, tai, quan cia nguyen cuc ma nhap cung
+0.212	0.267	0.576	thien di cua nguyen cuc, mi cung thien di con tring difp voi cung
+0.216	0.245	0.572	tii bach cia dai vin hoie liru nien, day goi la "Loc nhip khong".chi
+0.212	0.225	0.576	ve "hur tair （tien khong gitr duoc）， tire se kitm duroc tien nhung tieu
+0.216	0.200	0.572	xai het. Noi cach khic, cung tam hop cia dai vin phi Loc, Quyen，
+0.219	0.178	0.565	Khoa cin phai nhip cung targ hop cia nguyen quc moi "car"； neu
+0.216	0.157	0.569	nhap cung tam hop cia dai van ma khong nhap cung tam hop cia
+0.212	0.112	0.156	KHANITHIEY BIGH
+0.747	0.105	0.033	385

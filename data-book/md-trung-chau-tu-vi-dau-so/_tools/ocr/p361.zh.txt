@@ -1,0 +1,38 @@
+0.133	0.935	0.723	cung phu mau de luan dinh xem nam do co chii ve cha me qua doi
+0.133	0.912	0.723	hay khong. Day la vi du ve phuong phap luan doan phoi hop giia
+0.133	0.891	0.649	thien ban va nhan ban, cac trurong hgp khac cur vay ma suy ra.
+0.207	0.869	0.651	Ti Vithu cung dien trach, co nhan cho rang nen mua dat dai，
+0.133	0.845	0.725	hay dat d ving cao nguyen, boi vi Tir Vi la de tinh, co tinh chat d
+0.131	0.823	0.725	tren cao, d thanh pho' thi nen mua nha cao taing. hoac nha lau d ving
+0.131	0.802	0.084	dat cao.
+0.207	0.778	0.651	Ti Vi hoi dao hoa, co them Ham Tri, Thien Dieu, Moc Duc，
+0.131	0.756	0.725	Hong Loan, Thien Hi, chi va nha & am thinh duong suy, tirc trong
+0.131	0.733	0.725	nha nir nhieu, nam it, hoic chi vE nha cia menh tao d khu vurc phan
+0.131	0.710	0.725	hoa. Neu co Tham Lang dong d6 hoic hoi chieu, thi nha o co the gan
+0.131	0.688	0.725	khu vuc vin minh, hoac nai tap trung cac diem vui choi, giai tri, am
+0.131	0.665	0.532	thuc; neu khong thi chung quanh co nhieu nir gioi.
+0.205	0.642	0.653	Tir Vi co Loc Ton hoac Hoa Loc hoi chieu, gip Thien Ma thi
+0.131	0.619	0.725	thich hop mua them nha cura dat dai o noi xa hoic o nuoc ngoai; co
+0.129	0.597	0.727	Thien Phi hoi hop thi nen mua them nha cira dat dai d noi sinh ra
+0.131	0.576	0.187	hoac noi da o lau.
+0.205	0.552	0.651	Tir Vi co Thien Phi dong do, khong gip cac sao sat, hao, chi ve
+0.129	0.530	0.710	co dat dai nha cira cua ing ba cha me, cing co dat dai nha cira tu mua.
+0.205	0.508	0.651	Tir Vico That Sat hoac Pha Quan dong do, thong thurong chi
+0.131	0.484	0.725	vE khong gitr dugc dat dai nha cira cia ong ba cha me; neu hoi cac
+0.129	0.461	0.727	sao sat, hao thi cang dung: muon biet co the tuy mua durgc dat dai nha
+0.131	0.439	0.723	cira hay khong, can phai xem cung dien trach cia van han hay luru
+0.131	0.416	0.725	nien ma dinh; tinh he co ket cau dang nay cing chu ve sau khi mua
+0.129	0.394	0.727	lai phai ban di, tri phi co cac sao phu ta cat hoi hop （sau khi mua
+0.131	0.371	0.725	them nha cura dat dai roi ban di khong nhat dinh la xau, co the la ban
+0.131	0.349	0.645	nha ci mua nha moi tot hon, vi vay khi luan doan cain chi y）.
+0.205	0.326	0.653	Tir Vi co Tham Lang dong do hoic hoi chieu, gap Vin Xuong，
+0.131	0.304	0.723	Van Khic, Long Tri, Phurong Cac, Hong Loan, Thien Hi, lai gap them
+0.131	0.281	0.723	cat tinh, thi chu ve nha o dep: neu gap sao hung, thi chi ve am thinh
+0.132	0.258	0.122	duong suy
+0.207	0.236	0.649	Tir Vi co Thien Tuong dong do, chi va hien dang co dia san，
+0.133	0.214	0.721	va chu ve trung nien moi co the mua nha cira dat dai 6n dinh. Co
+0.133	0.191	0.721	dieu, van phai co sao phu ta cat hoi hop mdi co thE gitr dugc, neu
+0.133	0.169	0.725	khong se dE pha tan. Cip Dia Khong, Dia Kitp, Dai Hao thi chi ve
+0.133	0.147	0.175	pha tan, that bai.
+0.133	0.100	0.039	364
+0.470	0.103	0.384	TRUNG CHAU TU VI DAU SO -TAM HOP PHAI

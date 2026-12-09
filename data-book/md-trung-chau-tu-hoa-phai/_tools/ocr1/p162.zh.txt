@@ -1,0 +1,35 @@
+0.212	0.920	0.576	phic dire cia dai vin khong tat, chura xet den tinh hu6ng cia ngudi
+0.212	0.898	0.572	phoi ngiu, thoi diem tinh cam hon nhan xay ra da vo co kha nang la：
+0.268	0.873	0.520	1. Nam cung han luu nien tring diep voi cung mvenh cua
+0.216	0.853	0.089	thien ban.
+0.271	0.828	0.517	2. Nam cung han Juru nien phi Hoa Ki huong ing cung Phu
+0.212	0.807	0.230	the cia dai van phi H6a Ki
+0.271	0.785	0.520	3. Nim cung phu the cta lunu nien phi Hoa Ki cong kich cung
+0.212	0.765	0.178	phu the cia daivin.
+0.271	0.718	0.520	Thim chi con o6 khd ning 4, 5, 6... trong nhimg luu nien co
+0.216	0.698	0.572	kiha ning xay ra sur c6, menh tao diu si cam thiy khong dugc vui ve
+0.216	0.677	0.569	ve tinh cam. Thuing thuing nguoi luan menh Iai khb doin duros
+0.216	0.652	0.572	thoi diem truc tiep xay ra su cd, nfu bitt duge boi canh cia nguoi
+0.216	0.630	0.569	phoi ngiu, nim hai ngubi quen nhau, co ding ki kit hon hay khong.
+0.212	0.608	0.576	thuing thuong co thve gtip cho ngubi lujn doan ap dung nguyen tic
+0.212	0.585	0.576	logi trir dE chon ra mot kit quh duy nhat, day la cach suy dien quan
+0.212	0.563	0.182	trong khi luin dodn.
+0.275	0.522	0.375	4.3.8. Hon Quyin Inam sinb］ o cung no boe
+0.271	0.475	0.517	Xet tir goc df cia menh too, trong luc thdn chi co cung no boc
+0.212	0.453	0.576	Ia khong co quan he huyet thong. ma con co kat cliu theo tieu chusin
+0.212	0.432	0.576	cia "tha cung”. Nhur di thuat, cung no boe c6 the xem la ban be，
+0.212	0.410	0.580	nhaing nguci hroin canh sding, caing c6 the xem ta t6ng hop nhing
+0.212	0.387	0.576	nguoi khong c6 quan he huyet thong trong dieu kifn dang niy.
+0.216	0.365	0.576	cung no boe mi phi Hoa Ki thi ro rang la khd quan trong. Nfu cung
+0.212	0.343	0.576	no boc phi Hda Kinhap"tha cung" vi quay lei xung "ngi cung"， thi
+0.212	0.322	0.576	cung vi bi xung tat nhien se bi t6n thuong. Vi du nhur phi Hoa Ki
+0.216	0.300	0.576	nhap cung tir nir, thong thuring se chi huong bat Jgi ve viec hop tac
+0.216	0.278	0.572	lam an; con phi Hba Ki nhap cung phu the, thi hubng bi t6n thuong
+0.212	0.255	0.576	la su nghiep, dong thoi con chi ve vo chong bat hoa. Do dd, cung no
+0.212	0.233	0.580	boc phi h6a co the coi la lpi khi toi quan trong de xem moi quan he
+0.212	0.210	0.257	cia cung no bac voi menh tgo.
+0.271	0.190	0.520	Noi chung, lien tuytn "no huyni" co sire anh huong khh Iom
+0.216	0.168	0.572	dsi voi menh tao, tham chi con c6 quan he dtn vifc luan doin tai ich
+0.212	0.143	0.576	bat ngo va sirc song manh hay yeu. Trvong hop Hoa Quyen xuat
+0.212	0.098	0.152	KHAITHIE BINGHI
+0.747	0.092	0.033	163

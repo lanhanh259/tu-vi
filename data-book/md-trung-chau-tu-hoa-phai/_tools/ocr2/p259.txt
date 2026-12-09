@@ -1,0 +1,34 @@
+0.349	0.906	0.349	Là người có lí tưởng, có chí hướng, có tham vọng, tinh thân
+0.310	0.884	0.387	toan tính cho tương lai của họ cũng khá mạnh. Họ không phải là loại
+0.308	0.862	0.390	người nóng lòng muốn thành công hay chỉ thấy cái lợi trước mắt; cho
+0.308	0.840	0.390	nên người có mệnh cách này nếu chịu đụng được gian khố, sẽ có co
+0.308	0.818	0.144	hội thành tựu hơn người.
+0.349	0.776	0.310	Cung thiên di thấy Thiên Phú hoặc tố họp Thiên Phú:
+0.349	0.753	0.346	Y tượng của Thiên Phù là đất đai, người có mệnh cách này sẽ
+0.308	0.732	0.390	tranh thủ tài phú đề giảu có và cuộc sống an nhàn, cũng sẽ bối
+0.308	0.712	0.390	dưỡng bản thân có tâm nhìn rộng lớn và lòng bao dung. Do Thiên
+0.308	0.690	0.387	Phủ thuộc thố, đó là tính chất vũng văng trẩm tĩnh, cho nên người
+0.308	0.668	0.390	cung thiên đi toa Thiên Phủ hoặc tinh hệ Thiên Phủ, một khi đã hạ |
+0.308	0.646	0.390	quyết tâm sẽ không nuốt lời. Nói một cách khác, một đời ít có thời |
+0.308	0.625	0.097	gian thanh nhân.
+0.349	0.582	0.295	Cung thiên di thấy Thiên Cơ hoặc tố hợp Thiên Cơ:
+0.351	0.564	0.344	'Trí tuệ và biểu hiện bản thân" là mục tiêu theo đuối của
+0.308	0.537	0.387	người này. Nhưng trong quả trình theo đuối thưởng có khả năng gặp
+0.308	0.517	0.387	trò ngại, thất lợi, hoặc thấtt bạt: mỗi bước đi trên con đường cuộc đòi,
+0.308	0.497	0.387	đêu là một sự lựa chọn theo niệm thiện hay đầu co lợi lộc trước mắt.
+0.308	0.473	0.387	Do Thiên Co không phải hể đưa tay ra là nằm cơ hội, cho nên nếu
+0.305	0.451	0.392	người có mệnh cách này muốn thành công, thường thường phải trài
+0.305	0.431	0.210	qua một thời gian đài chịu thứ thách.
+0.349	0.387	0.331	Cung thiên đi thấy Thái Dương hoặc tố hợp Thái Dương:
+0.346	0.365	0.349	Là một người suốt đời theo đuối sự nghiệp, theo đuối tiên đồ.
+0.305	0.345	0.390	cũng theo đuối ánh dương quang, có cái nhìn lạc quan hướng đến
+0.305	0.322	0.390	viễn cảnh tương lai. Dù cá tính của đương sự là khiêm tốn, trấm ốn.
+0.308	0.300	0.387	thậm chí là hướng nội, nhưng luôn tận tăm tận lực theo đuới li
+0.308	0.278	0.387	tưởng. Người có mệnh cách này, một đời được hưởng rất nhiều phúc
+0.305	0.256	0.310	ấm của cha, nhưng quan hệ giữa cha con có sự xa cách.
+0.346	0.214	0.292	Cung thiên di thấy Thái Âm hoặc tố họp Thái Âm:
+0.346	0.190	0.349	Người có mệnh cách này rất có húng thú và thích học hỏi
+0.305	0.168	0.390	nghiên cứu được lịch sử văn vật, thi thu họa, giống như cảnh sông
+0.305	0.150	0.387	núi tươi đẹp đã có trong đâu, không nhất thiết phải bò ra thời gian đi
+0.305	0.103	0.079	THIÊN CƠ LEẬN
+0.669	0.096	0.021	259

@@ -1,0 +1,35 @@
+0.207	0.932	0.645	Tiet nay se ban ve diem sau cung, muc dich la de tao himg
+0.137	0.912	0.714	thi cho ban doc. Boi vi co rat nhieu ngudi sau khi doc rat nhieu sach
+0.137	0.893	0.460	Dau S6 van khong luan doan durgc tinh ban.
+0.205	0.845	0.621	（1） Truoc tien xem cung phu mau, rai xem cung difn trach
+0.205	0.822	0.648	Tir cung phu mau va dien trach, ban co the luan doan xuat
+0.133	0.799	0.720	than cia nguai do, va mirc do durgc hurong su che chd cia cha me.
+0.135	0.775	0.717	Nhur vay, den khi quan sat cung menh moi co the quyet dinh ngubi
+0.133	0.753	0.713	nay thich nghi voi van the sang lap su nghifp， "tay trang lam nen"
+0.133	0.732	0.571	hay la thich nghi voi van the gitr gin, bao thi cai da co.
+0.203	0.707	0.650	Difm nay rat trong yeu, boi vi, gia du mot ngudi co cung phy
+0.133	0.685	0.719	mau va cung dien trach deu rat tot, nhumng khi trong tinh ban lai hien
+0.131	0.663	0.721	ro van trinh "tay trang lam nen"， dieu nay chimg minh gia dinh cia
+0.131	0.639	0.721	ngudi nay rat co the xay ra mot lan suy sup. Nguac lai, neu cung phy
+0.133	0.617	0.719	mau va cung dien trach cua nguoi do deu xau, lien tiep hai ba van
+0.133	0.594	0.719	trinh deu co tinh bao thu, khong co su dot pha, thi rat khd luan doan
+0.131	0.570	0.532	nguoi nay co co hoi tot de xoay chuyen hoan canh.
+0.201	0.526	0.569	（2） Ding thdi quan sat cung menh va cung phic dirc
+0.201	0.502	0.651	Thong thurong, sao hien thi 6 "tam phurong tir chinh"cia
+0.131	0.480	0.723	cung menh, la van trinh kha thuc chat, nhu huomg thu vat chat, tai
+0.131	0.457	0.723	phi nhieu it, su nghiep thuan Ioi hay tro ngai. Con su hien thi d
+0.129	0.435	0.725	"tam phurong tir chinh" cia cung phiic dirc la huong thu vE hoat
+0.131	0.411	0.452	dong tinh thain va tur tuomg cia mot nguoi.
+0.203	0.389	0.649	Neu tinh chat cia hai cung vi deu t6t, ngudi nay durong nhien
+0.131	0.366	0.721	chang co gi bat loi, hon nira con co the luan, nhat dinh he co mat gia
+0.131	0.343	0.725	dinh tot; trai lai, neu cung menh rat tot, nhumg cung phic ditc Lai kha
+0.129	0.320	0.727	t,nhurvay cain phai chi j,hon nhan cia he co the khong nhury;hay
+0.131	0.297	0.721	co kha nang ho chi dua vao may man ma giau co, nen su huong thu
+0.131	0.274	0.721	finh thain cia ho chang cao thurong; hoac canh ng6 cia ngvoi do tuy
+0.131	0.250	0.384	kha tot, nhumg bi benh fat deo ding.
+0.203	0.206	0.652	（3） Cin cir vao sy quan sat hai hang muc tren de tim ra cung
+0.131	0.181	0.363	nio co diem dic biet dang chij
+0.205	0.161	0.648	Neu nghi ngo ngubi d6 hon nhan bat Ipi, thi cain phai kiem
+0.133	0.138	0.724	Fra cung phu the; nghi ngo nguoi d6 mic benh man tinh kho khdi, thi
+0.473	0.098	0.382	TRUNG CHAU TU VI BAU SO -TAM HOP PHAI
+0.133	0.089	0.035	650

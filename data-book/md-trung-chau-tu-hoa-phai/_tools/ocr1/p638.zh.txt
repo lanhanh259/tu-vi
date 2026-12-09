@@ -1,0 +1,28 @@
+0.212	0.920	0.576	nhiem va rat quan tam gia dinh. Hoa Loc ［nam sinh］ o cung dien
+0.219	0.897	0.558	roch, ma cung dien trach Jai tur Hoa Lo, lh tuong se mang Loc diee
+0.219	0.877	0.561	ung tir ni; cd nghia la, tieu xai, cam tien trong nha ra ben ngoai tien
+0.212	0.853	0.141	pha, huing thy.
+0.271	0.810	0.502	b/ Cung dien trach co H6a Loc （nam sinh］ lai tu H6a Quyten：
+0.271	0.788	0.268	Nha it nhat co hai gian tro len.
+0.271	0.743	0.491	e Cung dien trach co Hoa Loc ［nam sinh］ loi tu H6a Khon：
+0.271	0.718	0.520	Cim tien ra ben ngohi teu pho, nhumng biet tet che, cai nao
+0.212	0.698	0.253	tiet giam duoe thi tiet giim.
+0.271	0.563	0.509	7.11.3. HGn Quyin ［nam sinbl ocung A, cung A Igi ter hoa
+0.271	0.520	0.520	（1） H6a Quyin Inim sinkl o cung phu the, md cung phu the
+0.212	0.498	0.093	co tur hoa：
+0.268	0.475	0.524	a/ Hon Quyin ［ndm sinh） o cung phu the, ma cung phu the tu
+0.216	0.453	0.082	Hoa Loc
+0.268	0.430	0.524	Hoo Quyin Inim sinhl o cung phu the Ih menh too khing
+0.212	0.410	0.580	nhuong nhin nguol phoi nghu, ngvil pidi nglu so menh too.Cung
+0.212	0.387	0.580	phu the co tu Hon Loc la nguci phoi ngiu co tro giip menb too: lic
+0.219	0.365	0.565	vo chiong tranh chip, su vic qua roi, ngubi phdi ngiu khing ai
+0.223	0.345	0.245	oung: di co co hoi thang tith.
+0.268	0.298	0.520	b/ Hoa Quyin （nim sinh］ o cung phu the, cung phu the lai tu
+0.212	0.277	0.115	Hda Quyen：
+0.271	0.253	0.520	Lic menh tao mu6n quan nguoi phoi ngiu, nguoi phoi ngiu
+0.212	0.232	0.580	khing chiu de cho menh tao quan, hai ben khong nhuing nhin nhau.
+0.268	0.188	0.524	e Hoa Quyin ［nim sinh］ o cung phu the, cung phu the li tu
+0.216	0.167	0.100	Hia Khoa：
+0.268	0.143	0.520	Nguoi phoi ngiu co cong phu him duong, phong do, lic
+0.216	0.098	0.160	KHAM THIEN BE NGHI
+0.747	0.092	0.033	639

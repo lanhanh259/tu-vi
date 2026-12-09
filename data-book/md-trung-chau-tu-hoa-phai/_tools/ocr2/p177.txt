@@ -1,0 +1,30 @@
+0.313	0.918	0.382	đối với mệnh tạo, họ rất tôn trọng; nhưng trong thế giới của hai
+0.310	0.897	0.385	người sẽ có sự kiếm chế nhau, tức là sẽ ngâm giữ nguyên tắc của
+0.310	0.875	0.385	cuộc hôn nhân, cho dù hai người đêu có ý nghĩ xa xôi, nhưng sẽ
+0.310	0.855	0.190	không ai "xé rào"... (Xem hình 14)
+0.662	0.820	0.023	TRUST
+0.321	0.806	0.054	•Dene (
+0.664	0.759	0.023	BAU
+0.426	0.731	0.151	Tham Lang tọa thủ cung phu thề
+0.472	0.712	0.059	0 cung Tull
+0.597	0.700	0.038	PHU THI
+0.659	0.699	0.028	HAT
+0.605	0.689	0.033	han Lan
+0.485	0.571	0.033	H. 14
+0.349	0.527	0.282	(3) Kiếu tình yêu khó sống với nhau đến bạc đầu:
+0.349	0.503	0.344	Hóa Lộc ở cung mệnh, Hóa Kị ở cung phu thẻ, Hóa Kị ở
+0.308	0.483	0.210	cung mệnh, Hóa Lộc ở cung phu thê:
+0.349	0.460	0.344	Do lực tác động của các sao hóa làm cho các sao ở cung mệnh
+0.308	0.438	0.382	và cung phu thẻ của bạn xảy ra biến động mà mãt quản bình. Vì vậy|
+0.308	0.418	0.385	quan niệm và góc độ nhìn của bạn vẽ tinh yêu sẽ khác với người
+0.308	0.394	0.385	bình thường trở thành mãnh liệt hơn, chấp trước hơn, thậm chí có
+0.308	0.372	0.382	khuynh hướng theo ý muốn chủ quan bất chấp tinh trạng thực tế, dể
+0.308	0.352	0.382	xây ra tinh huống nhìn không rõ sự thực, hoặc biển thành người luân
+0.305	0.330	0.108	lạc trong biến tinh.
+0.349	0.286	0.167	Cung phu thê vô chính diệu:
+0.346	0.264	0.344	Rất có thế là bạn sẽ không lấy được vợ, hoặc không lấy được
+0.308	0.242	0.385	chống. Cung vô chính diệu đõi với một số người là chủ vẽ khỏ có
+0.308	0.221	0.385	một tinh yêu vĩnh hằng, có thế họ chỉ có tinh yêu ngắn ngủi. Điều
+0.305	0.199	0.387	đáng tiếc nhất của người cung phu thể vô chính diệu có lễ lả: danh
+0.305	0.178	0.277	phận "chông" hay "vợ" sẽ mãi mãi treo ở đâu đớ!
+0.664	0.108	0.021	177

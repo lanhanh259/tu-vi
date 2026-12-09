@@ -1,0 +1,37 @@
+0.242	0.934	0.629	That Drong ham ma Hoa Ki. chu vE vo thi da nghi, chong thi
+0.164	0.913	0.388	nhieu nan tai tat benh, hoac dE chia li.
+0.240	0.892	0.602	Thai Duong gap cat tinh, nam chi vE nho vo ma duroc quy.
+0.238	0.872	0.633	Thai Drong gap Pha Quan thi thanh hon ma khong co nghi le
+0.160	0.850	0.119	chinh thuc.
+0.234	0.828	0.635	Thai Duong G hai cung Ti hoac Ngo. nen ket hon muon; nam
+0.158	0.808	0.713	mnenh thi durpc vo kien trinh, biet cham lo gia dinh; nir menh co
+0.156	0.787	0.717	chong Iom tuoi, lanh nhat ma tuy cam chiju Di tinh cam co song gio，
+0.154	0.765	0.719	trac mro, roit cuoc cing duoc hoa giai. Gip nhieu sao trong luc cat
+0.154	0.744	0.717	tinh. lai gap them sat tinh va sao dao hoa, thi vo chong deu co tinh
+0.152	0.720	0.170	nhan ben ngoai.
+0.230	0.699	0.641	Than Durong o hai cung Siru hoac Miui ma co Thai Am dong
+0.150	0.677	0.723	do. co su thay doi truric hon nhan hoaic sau ket hon. Gap Iuc sat tinh，
+0.148	0.656	0.725	Hoa Ki Ta Phu. Hiru Bat thi cang ning: chi vE nguoi phoi ngau ich
+0.148	0.633	0.725	ki, thain gia bat hoa. Nir menh thi nang hon nhieu, chu vE lam ke that
+0.146	0.610	0.175	haic nhi phong.
+0.224	0.588	0.649	Thai Durong, Cur Mon d cung Dan rat co lgi, khong co Hoa Ki
+0.144	0.567	0.616	va Hiru Bat thi dep doi, cing chi ve Lay ngudi ngoai quoc.
+0.220	0.544	0.651	Thai Durong Thien Lurong d hai cung Mao hoac Dau, chi vE li
+0.142	0.523	0.729	tan roi xum hop, hoac truric hon nhan co tro lurc, nguoi phoi ngau
+0.140	0.499	0.733	Bap hiem nan, rot augc co the hoa giai. Nir menh chong khong nen
+0.140	0.477	0.207	kinh doanh Lam an.
+0.224	0.453	0.649	Thai Durong doc tpa G hai cung Thin hoac Tuat, gap cat tinh，
+0.138	0.432	0.737	chi vE nguoi phoi ngau nhuong nhin: gap sat tinh nen lay chong Ion
+0.136	0.408	0.429	tudi, Lay va nho tuoi, nen ket hon muon.
+0.214	0.385	0.659	Thai Durong doc tpa d hai cung Ti hoic Hgi, 6 cung Ti thi wu
+0.133	0.363	0.739	hon cung Hoi. O cung Ti chi chi ve hon nhan khong co nghi lE chinh
+0.131	0.340	0.743	thirc; 6 cung Hoi, kat hon som phan nhieu chi vE li di, la mot doi
+0.129	0.317	0.530	khong hoan mi, con chi ve vg tinh curong cuong.
+0.205	0.273	0.142	（4） Vi Khiic
+0.207	0.251	0.668	Vi Khuc chui vE co doc va hirh khac. Gap That Sat, Pha
+0.123	0.225	0.752	Quan, chi ve ba Lan nhan duyen; Vi Khic nhap mieu thi kh6 tranh
+0.121	0.201	0.164	ket hon muon
+0.203	0.178	0.671	Vi Khic gap Van Xuong, Van Khic, Hioa Khoa, chi vE vo
+0.115	0.154	0.760	hitn nang （c6 dicc, c6 tai）. Gap Loc Ton, Thien Ma thi nho vg ma
+0.476	0.112	0.399	TRUNG CHAU TU VIBAU BO -TAM HOR PHAI
+0.113	0.097	0.043	242

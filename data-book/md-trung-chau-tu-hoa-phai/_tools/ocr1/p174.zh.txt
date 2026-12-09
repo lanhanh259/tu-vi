@@ -1,0 +1,34 @@
+0.216	0.918	0.576	cia menh tao manh Ien, tu duy nhay ben hon, ma khong chd vt
+0.216	0.897	0.576	kifm tien thuan Joi, lien quan din vin de nay can phai xem xet cac
+0.212	0.875	0.580	sao va tinh hu6ng phi hda d cung tai bach. Hon nira, vi cung phiic
+0.216	0.853	0.576	dirc co Hoa Quyen, nen trang thai tam li luc kiem tien phan nhicu la
+0.216	0.833	0.230	phien muon, lo lang bat an.
+0.271	0.810	0.520	（10） Cung phic dirc la cung vi giao dich （cung vi bieu hien）
+0.216	0.788	0.576	cia cung thien di, vi vay trong moi trubng Iam vifc menh tao cing
+0.216	0.767	0.576	de co "dich dong"， thuring duoc cir di xa, ma phan nhitu lic cir di xa
+0.219	0.743	0.565	ia dim durong nhiem v quan trong. Vi "dich dong" se kich thicl
+0.219	0.722	0.565	menh tgo phai bidu hifn va doi hoi cao o ban than, do d6 thuong
+0.212	0.698	0.524	thuimg o ben ngodi st co bifu hin tot hon ngubi binh thuong.
+0.268	0.655	0.524	Do tren co/the biet, cung phic dirc la then chot de xem doi
+0.212	0.635	0.580	ngubi co yen on, thich y hay khong: truing hop c6 Hoa Quyitn, tuy
+0.216	0.612	0.576	c hanh vi tich cuc, nhumg vi arh hurbng cia Hoa Quyin nen bin
+0.212	0.590	0.580	thin cang si co tim lilo lfng, bion chion khong yin. Them vio dd, vi
+0.212	0.568	0.580	cung niy la cira ai cubi cing trube khi hainh dong. vi vay neu t6 hop
+0.216	0.545	0.576	sao d cung phic dic mh binh On thi ngubi nay kh6 co hanh vi hkp
+0.212	0.523	0.580	cp. thitu Je do: trong doi nguoi, vt tinh cim it gip oong gi6, tam
+0.212	0.502	0.580	tinh caing khd on dinh. Dsi voi ngubi khdc, ho l nguoi hop tic co
+0.212	0.478	0.580	EQ khd tdt; nhung nfu cung phiie die qud ur tram on （vi du nhur Va
+0.216	0.457	0.572	Khdic dfc toa）， hode trong cung c Dia Kihong, Dla Kitp la t5 hop sao
+0.212	0.437	0.576	cb lue hit, thi trsi lai, si vi cuoe song ch nhan qud vo vi khlen menh
+0.212	0.412	0.576	tgo khong gibi giti bay trong sinh hoat tinh caml! Vi vay khi quan sat，
+0.219	0.388	0.565	phain tich cung vi va t6 hop sao, phai xem xet hai mat tich cve va tiey
+0.219	0.370	0.379	vc, mdi khong din noi sai mot li di mot dimt
+0.271	0.325	0.413	4.3.12. H6a Quyen ［nam sinhj o cung phu miu
+0.275	0.282	0.509	Trong Ti Vi Daiu st, cung phu miu la cung vi co the dint
+0.212	0.262	0.572	nghia mo rong la nguoi bao ve "ta"， ngubi d tren "ta"， con co thE liy
+0.212	0.237	0.580	lam cung vi chi ve "guang minh”， "vin thu"； cho nen co the ding
+0.212	0.215	0.580	dE luan giai van cha me tot hay xiu, nhirng su vifc co tac dung han
+0.216	0.192	0.572	che hay quy pham duge "ta"， nen duong nhien oo the mo rong thanh
+0.212	0.172	0.576	phap lust. Vi vay, thuong thuing nhimg vifc lien quan den hop tac，
+0.212	0.148	0.576	uy tin ca nhan, quan ti hinh sw.. co duroc thuan Ipi hay khong deu
+0.747	0.095	0.033	175

@@ -1,0 +1,31 @@
+0.349	0.919	0.133	Cung từ nữ có Hóa Kị:
+0.346	0.899	0.349	Dù có nhà cũng ít khi ở nhà, dù tự mua nhà cũng sẽ không ở
+0.308	0.877	0.387	lâu trong căn nhà minh đứng tên. Người có kết cấu mệnh bàn kiểu
+0.308	0.855	0.385	này thường không có liên quan trực tiếp với chuyện đi xa làm ăn hay
+0.305	0.837	0.390	học hành; mà phần nhiều là cơn cái của họ sau khi lớn lên có thế sẽ đi
+0.308	0.811	0.233	xa, ở bên ngoài để học hành hay làm việc.
+0.349	0.771	0.151	Cung thiên đi có Hóa Lộc:
+0.346	0.749	0.346	Nguyên nhân "dịch động" thường thường là vì đi du lịch,
+0.305	0.727	0.387	nghi hè, cho nên tâm tinh lúc đi xa, xuất ngoại thường là rất vui vè.
+0.305	0.705	0.372	Vẽ tinh yêu nam nữ, sẽ có khuynh hướng yêu người ở phương xa.
+0.349	0.663	0.151	Cung thiện di có Lộc Tồn:
+0.349	0.641	0.346	Nguyên nhân "dịch động" thường thường là di dân, cho nên
+0.305	0.620	0.369	phần nhiều lúc đến niên hạn thích đáng sẽ ra nước ngoài định cu!
+0.349	0.577	0.169	Cung thiên di có Hóa Quyền:
+0.349	0.554	0.346	Hiện tượng "dịch động" khá dỗn đập, nguyên nhân xuất
+0.308	0.532	0.387	ngoọi hay đi xa là vì nhiệm vụ. Người có cách cục này đủ cùng với
+0.308	0.512	0.387	người nhà ra nước ngoài hay đến nơi khác cu trú, thì thời gian cũng|
+0.308	0.488	0.062	không dài.
+0.349	0.444	0.154	Cung mệnh vô chính diệu
+0.349	0.424	0.346	Người có kết cấu mệnh bản kiếu này phân nhiêu sẽ thường
+0.308	0.401	0.387	xuyên ở bên ngoài, xa quê hương, bất kế là xuất ngoại du học hoặc vi
+0.308	0.380	0.387	công việc làm ăn. Do cung mệnh vô chính diệu, cho nên người này sẽ
+0.308	0.355	0.387	bị các sao của cung thiên di dẫn dắt, gày ảnh hưởng, cho nên thường
+0.308	0.337	0.385	ở nhà không lâu, đù làm ăn ở trong nước cũng đễ vì nghề nghiệp hay
+0.308	0.313	0.274	nhản tố hoàn cảnh mà thuê nhà ở bên ngoài để ớề
+0.349	0.271	0.131	Cung mệnh có Hóa Kị
+0.349	0.249	0.346	Thuở ấu niên có nhiêu khả năng đi học ở nơi khác, vào đại |
+0.308	0.226	0.387	vận thứ hai phần nhiêu đi học ở xa hoặc xuất ngoại du học, nhưng
+0.308	0.205	0.387	chi đi một thời gian rồi cũng quay về. Tuy họ có nhiêu co hội "dịch
+0.308	0.182	0.364	động". đi xa, nhưng mệnh tạo có khuynh hướng "lá rụng vé cội".
+0.308	0.118	0.021	608

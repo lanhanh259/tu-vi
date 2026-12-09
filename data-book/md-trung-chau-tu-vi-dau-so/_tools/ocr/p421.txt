@@ -1,0 +1,37 @@
+0.195	0.935	0.660	"Lộc hợp uyên ương", là người có vàng bạc đầy nhà và có
+0.127	0.911	0.727	tước vị cao, tức phú quý song toàn. Trong xã hội cổ đại, cách luận
+0.127	0.887	0.728	đoán như vậy là rất đúng, nhưng trong xã hội thương nghiệp hiện
+0.127	0.864	0.730	đại, như đã thuật ở trên, địa vị xã hội của người giàu có cũng cao, vì
+0.127	0.842	0.727	vậy cách cục này có thể định thăng là mệnh giàu có. Người làm quan
+0.125	0.817	0.731	có thể quý mà không phú, nêu làm quan mà giàu có một phương thì
+0.125	0.794	0.694	phần nhiều thuộc quan tham, do đó không phù hợp với cách này.
+0.195	0.771	0.662	Dùng Đầu Số để luận mệnh; thường thường cần phải căn cứ
+0.125	0.749	0.731	bối cảnh xã hội để luận đoán, không thể câu nệ thuyết xưa, cách này
+0.123	0.727	0.532	là thuộc loại như vậy. Bài cổ ca ở trên cần sửa đổi.
+0.190	0.680	0.289	- Song Lộc triều viên cách
+0.195	0.656	0.663	Cách cục "Song Lộc triều viên" có chỗ khác với "Lộc hợp
+0.125	0.632	0.122	uyên ương"
+0.238	0.633	0.620	', trong "Lộc hợp uyên ương" là sao lộc thủ mệnh, và sao
+0.121	0.610	0.737	lộc khác đến hợp; còn "Song Lộc triều viên" thì cung mệnh không có
+0.123	0.586	0.735	sao lộc, nhưng Lộc Tồn và Hóa Lộc chia ra ở cung tam phương của
+0.125	0.562	0.733	cung mệnh. Như cung mệnh ở cung Tí, Lộc Tồn ở cung Thân, Hóa
+0.125	0.539	0.735	Lộc ở cung Thìn; ba cung Thân, Tỉ, Thìn tương hợp; hoặc sao lộc ở
+0.125	0.515	0.439	đối cung cũng có thể hợp cách. Cổ ca nói:
+0.195	0.492	0.181	## =*.5it*.
+0.195	0.469	0.181	w##z*Hi
+0.195	0.445	0.181	#*K*^**.
+0.195	0.423	0.181	*• *****.
+0.195	0.398	0.109	Phiên âm:
+0.195	0.374	0.292	Tài Quan nhị xứ dữ thiên di,
+0.195	0.350	0.331	Song lộc phùng chi tối hữu nghi,
+0.195	0.328	0.364	Đức hợp kiên khôn nhân kính trọng,
+0.197	0.304	0.279	Thao thao phú quý thế hi kì.
+0.197	0.280	0.128	Dịch nghĩa:
+0.197	0.257	0.353	Hai cung tài quan cùng thiên di,
+0.197	0.234	0.320	Gặp được song lộc là rất nên,
+0.197	0.212	0.409	Đức hợp kiền khôn người kính trọng,
+0.199	0.188	0.349	Giàu sang phú quý thời rất hên.
+0.199	0.144	0.667	Cách cục này nếu song lộc cùng thủ một cung thì không hợp
+0.129	0.121	0.736	cách. Mà cần phải một sao thủ cung tài bạch, một sao thủ cung quan
+0.471	0.080	0.394	TRUNG CHÂU TỪ VI ĐÁU SỐ - TAM HỢP PHÁI
+0.129	0.070	0.037	424

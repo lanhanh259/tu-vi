@@ -1,0 +1,33 @@
+0.215	0.934	0.404	(15) Ảnh hưởng của các sao phụ, tả, sát
+0.211	0.885	0.101	- Lộc Tổn
+0.216	0.867	0.641	Nữ mệnh cung phu thê có thêm tứ sát, chủ về làm nhị phòng
+0.143	0.843	0.713	hay làm kế thất; có thêm Hòa Tinh, Linh Tinh, Địa Khóng, Địa Kiếp,
+0.143	0.820	0.711	gặp Tiệt Không, là có độc. Ưa tam phương có Hóa Lộc, hoặc hội hợp
+0.139	0.798	0.715	Thiên Mã, chủ về có thể giải cô độc, còn nhờ người phối ngẫu mà có
+0.141	0.776	0.711	tiến; vợ chồng ân ái, nhưng dễ bị người phối ngẫu hiếp đáp; cùng
+0.141	0.752	0.457	chủ vế người phối ngẫu giỏi quản lí tài chính.
+0.211	0.729	0.641	Lộc Tôn gặp lục sát, Tả Phụ, Hữu Bật, Phá Toái, Kiếp Sát, sao
+0.141	0.705	0.383	không, sao kị, chủ về tình cảm bất hòa.
+0.205	0.659	0.117	- Thiên Mã
+0.209	0.638	0.643	Nam mệnh chủ về được vợ giúp đỡ, nhờ vợ mà có tiền, hoặc
+0.138	0.613	0.216	vợ có vận giúp chồng.
+0.207	0.591	0.552	Thiên Mã gặp sao lộc, tài khí vượng, giàu có sung túc.
+0.207	0.568	0.643	Thiên Mã ưa Tử Vi, Thất Sát, Thiên Phù, Thiên Tướng, Tham Lang,
+0.136	0.545	0.647	Thái Dương, Cự Môn, Vũ Khúc; ưa nhất là Thiên Phú, Thiên Tướng.
+0.203	0.498	0.088	- Tá Phụ
+0.207	0.475	0.641	Chủ vẽ người phối ngẫu đã từng trắc trở trong hôn nhân,
+0.137	0.452	0.707	hoặc lấy nhau mà không có hôn lễ chính thức. Nhưng nếu không gặp
+0.135	0.427	0.711	sát tinh thì chủ về vợ chồng ân ái. Gặp "tam hóa cát" thi người phối
+0.137	0.405	0.707	ngẫu có thành tựu. Có thêm Thái Dương, Thái Âm, Cự Môn, Thiên
+0.137	0.381	0.709	Ca, Hoa Tinh, Linh Tinh, Vũ Khúc, Thất Sát, chủ về sinh li. Hữu Bật
+0.136	0.361	0.203	cũng giống như vậy.
+0.205	0.317	0.103	- Hữu Bật
+0.206	0.287	0.638	Có tinh đào hoa, chủ về người thứ ba xen vào; độc tọa thì
+0.135	0.271	0.109	càng đúng.
+0.204	0.240	0.640	Chủ về hai người phụ nữ có chung một chồng; gặp "Thiên
+0.134	0.224	0.285	Cơ, Thái Âm" thì càng đúng.
+0.204	0.194	0.578	Hữu Bật gặp sao kị, Địa Không, Địa Kiếp, chủ về sinh li.
+0.201	0.155	0.131	- Văn Xương
+0.200	0.127	0.416	Chú về người phối ngẫu bụng dạ tinh tế.
+0.129	0.089	0.039	272
+0.446	0.072	0.395	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

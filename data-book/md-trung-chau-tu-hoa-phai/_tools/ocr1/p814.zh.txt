@@ -1,0 +1,37 @@
+0.204	0.918	0.584	nir cia nguyin cuc） va chieu cung phu the cia dai vin （tuic cung
+0.204	0.895	0.584	dien trach-cua nguyen cuc）， la y tuong: trong van nay khong
+0.204	0.873	0.584	nhimng bin ron vit va, dong thoi con co tugng thing titn them
+0.204	0.853	0.584	mot bac. Cung minh cia dai van la can Nham, Hoa Ki ［nam sinh］
+0.204	0.828	0.584	Jai tu Hoa Ki chuyen phi Hoa Loc nhap Thien Luong cung thien
+0.208	0.808	0.580	di cia nguyen cuc va chieu cung menh, tire ban ron o ben ngoai
+0.204	0.787	0.245	nhung de dugc thing quan.
+0.268	0.763	0.520	Ching nghiem: 58 tuoi dim nhiem chirc vu d cap bi truong
+0.204	0.742	0.558	hanh chinh, ding thoi lam tong gidm dbc cia mot cong ti tur nhan.
+0.264	0.698	0.178	• Dai van 65-74 tu6i：
+0.268	0.675	0.520	Pai vin 65-74 tu6i din cung thien di cta nguyen cuc, cung
+0.204	0.652	0.584	menh cia dai vin la can Quy. phi Hoa Loc nhap Pha Quin o cung no
+0.204	0.632	0.580	boc cua dai vin （tic cung huynh de cia nguyen cuc）. phi H6a Ki
+0.204	0.612	0.584	nhap Tham Lang o cung ti nir cia doi vin （nirc cung ditn trach cia
+0.204	0.587	0.584	nguyin cuc） va xung cung dien trach cia dai vin （tire cung tir nir cia
+0.204	0.565	0.580	nguyin cuc）， Ii g tuong: khong con ban ron chuyfn cia ching sinh.
+0.204	0.543	0.584	Hoa Ki nhap cung dien trach cia nguyen cuc vh xung cung tir nar cia
+0.204	0.520	0.580	nguyen cuc, cang chi ve khong con hoat dong giao t6 6 ben ngodl.
+0.204	0.498	0.368	titc trong han nay vi que quy fin duing gia.
+0.264	0.475	0.520	Duong nhien, chi dua ra mot truing hop menh o dat “T
+0.204	0.453	0.580	Bai" la khong du de nhan dinh tinh xac thuce cia phi van trong Tie Wi
+0.208	0.432	0.576	Dliu S6 toin thc, nhung trin thue tE, ngoal trir ch tinh kid chip nga，
+0.204	0.412	0.580	thi nang luc va tai can coa menh too deu rat tot, ra Jam quan rat duoe
+0.204	0.387	0.580	long dan, cip trin cang xem trong, roi dam nhifm chic vu Ien din
+0.208	0.365	0.576	cip trung wong, ve nguyin tic e ring khiong the noi "phat caing chi
+0.204	0.345	0.171	I gia too bie ngoai™.
+0.264	0.322	0.520	Vi du trin day khong co y che bai phi vin cia c6 nhan, vi
+0.208	0.300	0.576	day la nhamng tinh tiy truyin doi cia nguoi xura. Nhung cac phi
+0.204	0.278	0.580	vin co thurong chi neu ra nhing cich cuc mang tinh khai quat rat
+0.204	0.255	0.580	cao, trong do khong liet ke di cac ditu kien phai co, nhat la
+0.204	0.233	0.580	phuong dien phi cung hoa tugng. von bi co nhan giau kin: them
+0.204	0.210	0.580	vio do, di sao thi nhang phu van nay ciing la san vit cia mpt
+0.204	0.188	0.576	hoan canh thoi gian va khong gian nhat dinh, vi thoi gian vil
+0.204	0.167	0.576	khong gian khac nhau, cuoc sing thi luon thay doi, nhat la o xil
+0.204	0.147	0.576	hoi hien dai, moi thir da thay doi rat lon so voi thoi c6 dai, cho
+0.204	0.102	0.152	KHAM THIEN BINGHI
+0.740	0.095	0.033	815

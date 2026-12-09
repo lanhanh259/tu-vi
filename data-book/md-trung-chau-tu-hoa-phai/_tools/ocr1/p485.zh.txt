@@ -1,0 +1,34 @@
+0.216	0.920	0.465	6.4. Y TUONG CO BAN CUA CAC CUNG TU HOA
+0.279	0.873	0.216	6.4.1. Cung mgnh tur hoa
+0.275	0.830	0.513	Tu hoa la hang muc rit quan trong day la dteu kien lien he
+0.216	0.808	0.572	gita cung vi va tinh difg. Cin nhic lai mot ditu, b6 cuc ciia cic sao，
+0.219	0.788	0.569	su phan b tir hoa ［nam sinh］ va cung vi co tinh hubing sao tu hba
+0.216	0.765	0.572	hay khong. deu do nam, thang, ngiy. gio sinh dinh ra ket csiu. Cho
+0.216	0.743	0.572	nen dong thai cung tu hoa cing tuong quan mat thiet voi menh 1ao.
+0.216	0.722	0.572	la bo phan bat kha phin cia hien tuong cuoc doi menh tao. Tinh tiy
+0.216	0.700	0.576	cia Tir Vi Dfiu S6 Ia tir hoa, ma hien tuong co kha ning xdy ra trong
+0.216	0.678	0.572	cudc doi la do dong thdi cung tur hoa bieu thi, day chinh Ia tinh tdy
+0.216	0.657	0.572	cia menh ban. Neu ndm ving duoc mfe xich siu kin niy cdia Tir Vi
+0.216	0.635	0.502	Diu S6, thi cong Iuc dodn minh cia ban se cao hon mot bjc.
+0.275	0.590	0.234	（1） Cung menh tu Hoa Loc：
+0.279	0.570	0.509	Cung menh tu H6a Loe Ja bleu thi our da tinh, cim tinh （co the
+0.216	0.545	0.572	khien nguoi di timg uep xic cam nhin dugc y vi tinh nguot）， ho
+0.216	0.525	0.572	khong phai la ngubi "ba phai"， ma chi vi khong mu6n xic pham hay
+0.216	0.503	0.572	Iam phien long ngui khdc. Co chf phin img （co chi phong ve） la
+0.216	0.478	0.572	diung "tinh cam" dE loi kdo nguoi khdc vet phia minh, ngudi nhu vfy
+0.216	0.458	0.572	kic Iam phien Jong ngvoi khhs, nhung cang thuing thdy he khong
+0.216	0.438	0.572	chiu noi su moi goi hole dln du cia slc tinh. Ngodl ra, mot trong
+0.216	0.415	0.572	nhimg cong dung cia "tur hoa" ta "ban" ve hubng abi cung （cung
+0.216	0.392	0.572	thien di）， nen caing se lien can din cung thien di, vi viy ho ratl co
+0.216	0.368	0.152	duyen voi ngudl.
+0.271	0.348	0.517	Hoa Loc la bictu hifn "tu tim tur duc"， vi vay tur Hoa Loc la
+0.219	0.328	0.569	bifu hien su nhift tinh da tim su iing ho （tranh bi ngudi khkc ching
+0.219	0.305	0.569	doi hay giy khd khin）， vi viy thuong thuing ho khong bao gio cu
+0.216	0.283	0.572	tuyet nguoi den voi minh, luon Iiy "thinh tinh" de dai nguoi. Nguoi
+0.216	0.263	0.572	cuing menh tue H6a Loc khong phai la loai ngubi co tinh kich liet: neu
+0.216	0.240	0.572	mudin biet Iue keo dai va bifu hien cu the cia tur Hoa L6c thi phai
+0.219	0.218	0.569	xem sao nao tur hba ma dinh. Cho nen khong logi trir se c6 tinh trang
+0.216	0.197	0.572	hira hao hoic chi cho bing cai mieng ma khing co hanh ding thuc
+0.219	0.173	0.572	te. Ngubi cung minh tu Hoa Loc nhieu cim tinh va da finh, cho nen
+0.219	0.118	0.033	486
+0.491	0.125	0.297	TRUNG CHAU TI MI DAU SO-TEHOA PHAI

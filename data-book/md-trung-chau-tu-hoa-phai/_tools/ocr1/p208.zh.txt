@@ -1,0 +1,37 @@
+0.279	0.918	0.398	4.4.12. H6a Khoa ［nam sinb］ o cung phy mau
+0.279	0.868	0.513	Cha me la nhing nguoi sinh ra menh tao, tic thubc ve Iugc
+0.219	0.850	0.569	than, do d6 truong hop Hoa Khoa G cung phy mau, tuy bin than
+0.216	0.827	0.576	menh tao khong kitim soat duoc, khing nim duoc Iuc tac dong cia
+0.216	0.805	0.572	H6a Khoa, nhumg vin cam nhan duroc sy chieu c6 cia no. Hom nira，
+0.216	0.782	0.572	H6a Khoa da o cung phu miu, tat nhien song than co the cham lo，
+0.216	0.760	0.572	boi duing cho menh tqo mot cach hoan thien, On thoa. Vi vay, tuy
+0.216	0.738	0.576	Hoa Khon d "tha cung". nhung lei co him y la quy nhan cia nhau
+0.219	0.715	0.569	（ning di nhau）. Trving hop H6a Khoa & cung phu miu, ngoei ti
+0.216	0.693	0.572	lien quan din cha me, dong thoi con khitn cho cung.tat ach cia
+0.216	0.672	0.576	menh tgo co ki vong hop li, day la mot logi. Iurc tnuyien dong trong
+0.216	0.650	0.572	cho tham sau nhat cia tam hon. Do ban chat cia Hon Khoa la luc
+0.216	0.627	0.576	dan dao,theo hurdng tich cyc, tinh thin ham hieu bitt: trong do
+0.216	0.607	0.576	khong bao gbm trang thai tam Ii tham duc, thuc dung. Cang do Hoa
+0.216	0.585	0.572	Khoa khol dong nen thuong thromg co thanbh syu vit hec,wiin; tinh
+0.216	0.562	0.576	thin ham hifiu biet phat xust tir noi tam cia menh tqo, thong thaimg
+0.216	0.538	0.379	vifc hoc caing dugc len tuc, khong gifn dogn，
+0.271	0.518	0.517	Noi chung, Hoa Khoa d cung phu mlu la cha ve van thi c
+0.216	0.495	0.572	cuc t0t, phuong difn "quang minh khdc la khong de hinh phat, kien
+0.216	0.472	0.572	tung quan ti bam vho ngubl: ngay ch ltic gip phal ckc tinh trang
+0.216	0.452	0.572	tren, cang co the "phang hung hoa cat"， Menh tao la ngueil c6 hifu.
+0.216	0.428	0.572	quan he voi song thin rit dung thong. Ntiu ding phuong phap so
+0.216	0.405	0.572	sdnh, thi song thin Ja nguoi thong tinh dat l, thifn tri thic; menh tao
+0.212	0.382	0.457	ril co duyin voi chp tren, cap tren thuring la ngui tot.
+0.271	0.360	0.517	Duoi day xin tom tat cic y tugng co ban cia truing hop Hoa
+0.216	0.338	0.331	Khoa Inam sinh］ cung tir nar nhur sau：
+0.268	0.318	0.520	（1） Hoa Khoa c6 ham nghia binh hoa, tri thirc, khi chat, giso
+0.216	0.297	0.572	duc, v.v.. Trrong hop H6a Khoa b cung phu miu, chi vt cha me la
+0.212	0.272	0.576	nguoi hitiu biet hoic co gito duc, it nhit nhin be ngoai cling. co khi
+0.212	0.252	0.576	chit, co cong phu ham duong, hoic la c6 t6 chat hoe thuat, c6 nang
+0.208	0.227	0.152	luc chuyen mon.
+0.271	0.207	0.517	（2） Trong Tir Vi Dau S6, cung Iuc than deu c6 tinh so sanh，
+0.216	0.183	0.565	truing hop H6a Khoa.d cung phuy mfu, la chi ve cha me van nha
+0.216	0.162	0.569	hiru le hon minh tao. c6 t6' chat hoc hanh va cong phu ham duing so
+0.212	0.138	0.576	hoc deu hon menh tao. Suy dien rong ra la, dubi su day do cia cha
+0.212	0.092	0.152	KHAM THILY BIAGHD
+0.747	0.085	0.033	209

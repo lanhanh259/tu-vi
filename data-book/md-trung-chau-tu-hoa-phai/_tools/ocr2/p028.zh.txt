@@ -1,0 +1,25 @@
+0.308	0.919	0.387	co lien quan nhifu den su nghiep va hin nhan. Lic lujn giai
+0.308	0.899	0.387	cung phu the va cung quan Ic la biiu trung cho duyin d bin ngoit：
+0.308	0.879	0.387	con lic luin giti cung quan lfc vi cung phu the la bifu trumg cho
+0.308	0.855	0.110	viec lam o co quan
+0.349	0.815	0.131	（4） Tuyen "ti dien"：
+0.349	0.791	0.344	Lh tuyEn dao hos, tuyin giai tri, tuyfnt "kho tiEn" （tail
+0.308	0.769	0.387	kho）. co lien quan nhieu din xu hudng tiew khifn, giat tri va
+0.308	0.749	0.385	tinh hinh tich tu cia “kho tien". Luin gili cung tih na lh bieu
+0.308	0.727	0.385	trung cho su nghitp hop tkc, con luln gihi cung difn trach lh bieu
+0.308	0.704	0.387	tnumg cho noi hop thc Lhm an, not Lam vifc hole cong xuong: lujn ve
+0.308	0.684	0.385	aung ditn trach vh cung tir nG lh bifu trumg cho tinh trang sau khi
+0.308	0.662	0.141	Ihann gia that coconc
+0.349	0.620	0.133	（5） Tuyen~tai phac：
+0.346	0.598	0.346	La tuytn tifn bac, tuyin so thich, co lien quan nhieu
+0.308	0.577	0.385	dtin tinh hinh tifn boc va tinh trang hubng thi nhing difu yeu
+0.308	0.554	0.385	thich. Lujn vE cung phic airc, lh bifu trung co quh bho cia kiefp
+0.308	0.534	0.374	niy. con cung tai bach la bifa trung cho hinh wi tao the cia doi niy，
+0.346	0.488	0.131	（6） Tuyen "phu car：
+0.346	0.466	0.346	La tuytn danh tfng, tuyein diu nlo, co lien quan nhieu
+0.308	0.444	0.385	din vin thu, hoc luc, di truyin, tai tri, titng tim, benh tst.Cha
+0.310	0.424	0.379	me la co so cia mot nguit, vi vay ciing Ih nen tang cia phi
+0.310	0.406	0.379	quy. sinh hoat lic tuoi con nho c6 quan he rit lom voi cha me.
+0.308	0.382	0.387	Lusn vE cung phu miu, thi curg tit ich bifu thi cho co the cia "ta".
+0.308	0.359	0.387	Ih sur keo dai sinh menh cia cha me: lujn v cung tit ach, thi cung
+0.308	0.337	0.321	phu miu bieu thi cho ditn mgo duge di truyin tir cha me.

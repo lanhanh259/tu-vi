@@ -1,0 +1,33 @@
+0.308	0.919	0.390	ciing se lam cho ngubi ta biel dupc thuc luc cia minh, roi co nhitu
+0.305	0.897	0.121	co hot phat huy hon.
+0.349	0.855	0.262	Cung huynh de c6 Hoa Lic hojc Hba Quyen：
+0.349	0.832	0.346	Co tihe ban co anh chi em sing subt. gibi giang: difu quan
+0.305	0.810	0.392	trong hom la, trong cufe doi niy ban co co hpi thch Iay dupc khong it
+0.305	0.788	0.390	tiEn cia hojc co nhieu tien goi trong ngin hang: mfc di hien tai bon
+0.308	0.768	0.387	dang nghto khs, rhumng su niy ban se tro niih githu col Ngoli ra，
+0.305	0.746	0.392	Hoa Lic hay Hba Quyin o cung huynh de cin quyet dinh me vo
+0.305	0.724	0.390	hodc me chong la nguoi tot bung, thin thuet hay lh nguol hung hin
+0.305	0.700	0.390	sili giang: dlfu ndy cin pial xemn sao hdinh hoa lh sao nho mnoil dinh
+0.305	0.682	0.187	duge cinh ngt ghp phai cia ban.
+0.349	0.638	0.262	Cung difn trach co Hoa Lic holc Hba Quyfn
+0.349	0.616	0.346	“Moe tic dat lh mot tfc ving'， sau nay bon sf co nhia, thim
+0.308	0.596	0.390	chi co thE nho dSu tur bat dong sin md thinh gilu co. Ngodi ra. co
+0.308	0.574	0.387	mot khoing thoi gian trong dol df chufe vin dlo hoa, nhumg doi
+0.305	0.551	0.392	tugng dbo hoa co thE Iom tudi hhon ban. NEu ban lh din ong, nghi ve
+0.308	0.529	0.390	mgt tot thi co mft "mdt ba chi rat thuong yiu minh, con nghi ve
+0.305	0.507	0.362	mit xiu thi ban phai cin thjin dimg de"ulu gih gim co non"1.
+0.349	0.465	0.249	Cung tai bach c6 Hoa Loc holc H6a Quyfn：
+0.349	0.443	0.346	Khong nhat dinh ban la ngupt o6 rat nhieu tfn, nhug
+0.308	0.421	0.387	thuing thubng ban lh ngvbd rat bet kitin tieh. Chil cin dinh dein
+0.313	0.397	0.377	huyen kiem tien thi y tuong kd le gi ban cing nghi na dupc, ma cor
+0.313	0.379	0.374	6 dong thc gon ging sing subt, gibi giang. Ong chi nbo ding ber
+0.308	0.355	0.385	1h co them mft cinh tay die luc. Ngoli ra, ban rat c duyin vi
+0.305	0.333	0.387	nguoi chung quanh, xir su kheo leo, khing xic pham hay Lam phien
+0.308	0.311	0.387	Iong ai bao gio, ai ghp cing mih. Nhung vico nhifu ban be nen phi
+0.308	0.290	0.385	thi tac giao IE cing se hao tfn nihifu: them vio d6, ban thin ban lail
+0.308	0.268	0.385	biet huring thu, tuy thu nhip rat kid nhung chi tieu cing nhieu.
+0.308	0.247	0.387	Ngoai ra, ngubi c6 Hbs Quytn o cung thi bach thuing se lam cho
+0.305	0.226	0.249	nguoi ta c6 cim gibc ho la ngubi thuc dung.
+0.349	0.184	0.236	Cuing tir ni c6 Hoa Loc hole Hba Quytm
+0.349	0.162	0.344	Ban la nguoi tieu tien nhu nuoc, nhung s6 tien nay thuing
+0.667	0.113	0.021	787

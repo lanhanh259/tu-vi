@@ -1,0 +1,33 @@
+0.218	0.938	0.111	- Chu giản
+0.220	0.916	0.641	O các xung Dán, Thân. Tị Họi là đi buán xa; cản ở các cung Tì,
+0.140	0.895	0.690	Ngo. Mão, Dậu là mở cửa hiệu bưán bán tại chỗ. (Xem hanh 175, 176)
+0.211	0.851	0.160	- Nguyên văn:
+0.217	0.828	0.260	****T*,*ER.
+0.214	0.806	0.499	Vũ Khác Liên Trinh tham sát, tiện tác kinh thương.
+0.209	0.785	0.142	- Dịch nghĩa:
+0.214	0.762	0.649	Vũ Khúc, Liêm Trinh, Tham Lang Thất Sát, là làm ăn kinh
+0.133	0.742	0.078	doanh.
+0.209	0.718	0.117	- Chủ giài:
+0.211	0.695	0.651	Đây là nói trường hợp "Vũ Khúc, Thất Sát" ở hai cung Mão
+0.133	0.674	0.113	hoặc Dậu.
+0.205	0.627	0.161	- Nguyên văn:
+0.209	0.605	0.287	**Te*ME HZZ
+0.211	0.583	0.464	Vũ Khuic Tham Long gia sit kị, kì nghệ cu nhân
+0.205	0.560	0.142	- Dịch nghĩa:
+0.207	0.537	0.657	Vũ Khúc, Tham Lang thêm các sao sát, ki, là người có nghé
+0.131	0.515	0.140	chuyên môn
+0.199	0.492	0.125	- Chú gilé:
+0.205	0.469	0.657	Gặp Hỏa Tinh, Linh Tinh thi không đúng, Sát tinh ở đây là
+0.127	0.446	0.491	dal Kinh Dưong Đà La, Địa Không, Địa Kiếp.
+0.203	0.402	0.161	- Nguyên văn:
+0.209	0.380	0.275	KATENEEMTH
+0.205	0.356	0.495	Vũ Khúc Then Long tài trạch sị hoonle phét tur tài
+0.201	0.334	0.146	- Dịch nghĩa:
+0.207	0.312	0.657	Vũ Khúc, Tham Lang ở cung tài bạch hay điên trạch, chú vẽ
+0.125	0.289	0.251	có tiến của hoạnh phát.
+0.199	0.265	0.123	- Chú giái:
+0.205	0.243	0.657	Cán phải gặp Hòa Tinh, Linh Tinh, mới là chánh cách "Hóa
+0.127	0.221	0.088	Tham".
+0.201	0.197	0.163	- Nguyên văn:
+0.205	0.176	0.267	x0dF,daut808
+0.207	0.156	0.416	VG Kháce Plat Quete, plad t5 , a gia kao lasc.

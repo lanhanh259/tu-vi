@@ -1,0 +1,37 @@
+0.215	0.938	0.639	Pham cung hir nir co "Vi Khic, That Sat" hoi chieu, deu chu
+0.140	0.914	0.294	ve sinh con phai phau thuat.
+0.215	0.893	0.641	Vi Khic nhap cung nir nircon chi ve co con re dac lurc, hoac
+0.138	0.871	0.107	con re tot.
+0.216	0.848	0.639	Vu Khic ma gap du tir sat, cac sao hinh, ki, Dia Khong. Dia
+0.138	0.826	0.257	Kiep, thi chi vE tuyet tu.
+0.211	0.803	0.643	Vi Khuc doc toa, gap Ta Phu, Huru Bat, Van Xuong, Van
+0.138	0.781	0.717	Khiic, chu ve con cai thong minh, con chu ve it con. Neu gip Hong
+0.138	0.759	0.474	Loan, Thien Hi, Dai Hao thi chu ve co con gai.
+0.211	0.737	0.643	Vu Khic, Thien Phi, chi vE hai ngudi: them sat tinh, chu ve
+0.136	0.715	0.092	mot con.
+0.211	0.693	0.643	Vi Khic, Tham lang, chi vE sau bon muoi mdi co con trai, co
+0.136	0.670	0.218	the co hai nguoi con.
+0.207	0.648	0.647	Vi Khiic, Thien Tuong, chi vE cd con re trudc roi mdi sinh
+0.133	0.626	0.087	con trai.
+0.209	0.603	0.645	Vi Khic, That Sat, chi vE khong co con trai, co con trai cing
+0.133	0.580	0.723	phai de phong ton thuong, tan tat gip sat tinh thi cang dingi ke that
+0.133	0.558	0.719	hoac nhi phong sinh con trai thi khong sao; gap cat tinh thi co con
+0.133	0.536	0.218	trai nhung rat muon.
+0.207	0.513	0.645	Vi Khic, Pha Quan, chi vE con trai co pha tuong: cing chi
+0.133	0.491	0.719	va "hinh"， "hinh" den mot hai ngudri. Neu co them Van Xuong, Van
+0.133	0.468	0.476	Khiic,Ta Phu, Hiru Bat thi chi ve co ba nguoi.
+0.205	0.425	0.169	（5） Thien Ding
+0.207	0.401	0.556	Pham Thien Dong d cung tir nir, co con gai dau la tot.
+0.207	0.379	0.645	Thien Dong doc toa d cung Ti, doi cung co Thien Luong, chi
+0.131	0.356	0.723	vE con trai co kha nang bi nhurgc tri, nhumg phai gip cac sao sat, ki
+0.133	0.335	0.111	mdi ding：
+0.207	0.312	0.647	Thien Dong chi ve con cai nhu nhurgc, lurai bieng, thich
+0.131	0.290	0.723	hubng thu, khong co chi phain dau, kh6 chiu dung nai song gi6 tren
+0.133	0.267	0.283	durong dtri, tinh tinh iy mi.
+0.207	0.246	0.647	Thien Dong d cung tir nir, hoi Thien Co, chi vE co hai con，
+0.131	0.222	0.185	nhung hoi muon.
+0.207	0.200	0.647	Thien Ddng Hoa L6c, khong nen gip sat tinh, neu khong con
+0.131	0.178	0.723	cai se pha gia, day la do con cai chim dam trong thi hubng lac gay
+0.133	0.156	0.033	ra.
+0.131	0.108	0.041	280
+0.468	0.112	0.382	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

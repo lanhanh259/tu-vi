@@ -1,0 +1,33 @@
+0.131	0.935	0.452	la ton quy nhat pham. （Xem hinh 187,188）
+0.205	0.914	0.115	-Chu giai：
+0.207	0.888	0.622	Thien Phi cain phai cd sao l6c, Thien Turing duac Hba QuyEn.
+0.203	0.850	0.162	- Nguyen van：
+0.209	0.827	0.287	天府天相天禄同，君臣庆会.
+0.205	0.801	0.595	Thien Phi Thien Tueing thien l6c domg, quan than khinh hoi.
+0.201	0.781	0.146	-Dich nghia：
+0.205	0.756	0.634	Thien Phi, Thien Tubng, Thien Loctu hoi, la vua toi hpi mimg.
+0.203	0.735	0.117	- Chi giai：
+0.205	0.710	0.658	d day Thien Phi la vua, Thien Turomg la ba toi, Thien Loc la
+0.127	0.690	0.136	chi Loc Ton.
+0.199	0.642	0.162	- Nguyen vin：
+0.205	0.621	0.179	天府天姚多奸险.
+0.203	0.597	0.359	Thien Phi Thien Dieu da gian hitm.
+0.199	0.574	0.146	•Dich nghia：
+0.201	0.552	0.585	Thien Phi, Thien Dieu phan nhieu la ngubi gian hiem.
+0.199	0.528	0.119	-Chi giai：
+0.201	0.506	0.653	Khong c Hba Loc mdi ding; Hba Khoa cing co the hoa giai.
+0.199	0.459	0.162	-Nguyen vin：
+0.205	0.437	0.292	天府禄存加昌曲，巨万之资。
+0.203	0.414	0.505	Thiln Phi Loc Ton gia Xuong Khiic, cu wan chi tu.
+0.199	0.390	0.146	- Dich nghia：
+0.201	0.370	0.649	Thien Phi, Loc Tan them Van Xuong, Vin Khiic, rat giau co.
+0.199	0.344	0.121	-Chi giai：
+0.199	0.324	0.664	Thien Phi co sao cat, phi nhieu hon quy. Ti Vi co sao cat，
+0.123	0.298	0.218	quy nhieu hon phi.
+0.197	0.251	0.167	-Nguyen Vin：
+0.203	0.229	0.268	天府昌曲左右，高第思荣，
+0.203	0.209	0.480	Thien Phi Xuong Khic Ta Hiru, cao de an uinh.
+0.199	0.184	0.150	• Dich nghia：
+0.199	0.164	0.666	Thien Phi, Van Xuong, Van Khiic, Ta Phu, Hiru B, chi ve
+0.125	0.138	0.115	vinh hien.
+0.474	0.098	0.390	TRUNG CHAUTU VI BAU SO-TAM HOP PHAI

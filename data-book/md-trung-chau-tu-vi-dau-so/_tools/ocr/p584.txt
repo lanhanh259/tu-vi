@@ -1,0 +1,33 @@
+0.216	0.936	0.166	- Nguyên văn:
+0.218	0.918	0.297	*FR.*
+0.218	0.895	0.552	Phá Quêe V Khác nhip tải kong Sn khenh tay bon
+0.216	0.868	0.154	- Dich nghia:
+0.220	0.847	0.622	Phả Quẩn và V& Kec ở cung thi bạch, lim ở điu cig tai,
+0.218	0.821	0.125	- Chú giải:
+0.218	0.802	0.318	Vũ Khúc Húa Ki mới đúng.
+0.218	0.751	0.172	- Nguyên văn:
+0.221	0.731	0.258	/*M13
+0.221	0.706	0.486	Phá Quên Xương Khúc phùng, hình khắc đa lao.
+0.219	0.682	0.155	- Dịch nghĩa:
+0.220	0.658	0.630	Phá Quán đập Văn Xuang Văn Khúc, chu vé hanh lau
+0.146	0.634	0.146	nhiều vất và.
+0.220	0.609	0.127	- Chú giải:
+0.222	0.586	0.470	Văn Xưrong, Văn Khúc Hóa Ki mới đúng.
+0.219	0.537	0.173	- Nguyên vân:
+0.224	0.514	0.339	**6**46*1LE4
+0.222	0.488	0.602	Phá Quân Xương Khác Diu mpch cung, quaý kiết dei tamu ding
+0.218	0.464	0.154	- Dich sghia:
+0.220	0.440	0.634	Phá Quần, Vàn Xuong Văn Khác, mệnh ở cung Dêu ạ
+0.143	0.415	0.266	biếm đến bậc Tam oông
+0.216	0.391	0.133	- Chiế giảo:
+0.222	0.365	0.509	Đây là nói Văn Xưong, Văn Khúc Háa Khoa.
+0.217	0.318	0.173	- Nguyên văn:
+0.224	0.294	0.232	**6*,-1**.
+0.222	0.269	0.419	Plei Quie Xerng Kúc, nit sic bals ii.
+0.216	0.244	0.156	- Dich ngoãa:
+0.220	0.220	0.600	Phá Quản SÁp Vàn Xung, Vàn Khúc, mưt đai li bin ni
+0.216	0.197	0.127	- Chú giai:
+0.217	0.170	0.482	Văn Xưong Vảa Khúc Hóa Ki mới đúng
+0.214	0.125	0.177	- Nguyén vãa
+0.219	0.098	0.306	*E*R.#+ALLAA
+0.248	0.052	0.140	• Chấm si cáo

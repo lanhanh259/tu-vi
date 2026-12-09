@@ -1,0 +1,22 @@
+0.341	0.918	0.354	• Cung vi quan Ife cia cung phy mnSu Iip thai cyc la cung no
+0.305	0.897	0.026	bac
+0.344	0.874	0.349	Co the xemn vE vin khi cis cha me, tham chifu ph6i hop voll
+0.305	0.852	0.390	cung thiin di co tine xem vE tudi tho cia cha me. "Ta" la do cha me
+0.305	0.832	0.390	sinh ra, cung no bic la "nhin" trube kia cis "ta cho nin cing chi vel
+0.308	0.810	0.387	tai kitp cia menh tao. Cung phy miu la chi ve danh vong, nen cing
+0.308	0.788	0.387	c6 the ding de xem danh vong, dja vi xi hoi cia menh tao se bitin
+0.305	0.766	0.390	hoa cht hung the nio trong tuong lal. Li nay rat ro, dia vi xi hol cia
+0.308	0.744	0.387	menh tgo thanh hay bal, duong nhitn phai do "dgi ching trong x
+0.305	0.724	0.200	hoi" （cung no boc） cing nhin dinh
+0.346	0.680	0.349	• Cung vi diin trach cia cung phu mau lhp thai cuce la cung
+0.344	0.635	0.351	Co the xem vf holn cinh （urubng hoc） hioc tp tot hay xhiu.
+0.308	0.614	0.387	Cung phu miu Ih danh vong cung vi dkin trech lh nol danh vong
+0.308	0.593	0.387	quy ve, la not tang chua danh vong. cho nin cung dung de xem mirc
+0.308	0.571	0.354	do su nghitp phat trith do danh vong va dia vi xs hoi mang loi.
+0.344	0.529	0.351	•Cung vi phic die cia cung phy mau Ip thai cuc lh cung
+0.308	0.507	0.059	dien trach：
+0.344	0.485	0.349	Xem thi hitu, so thich, l tuing, himg tha va phic phin hos
+0.305	0.463	0.103	hanh cua cha me.
+0.346	0.421	0.349	• Cung vi phu miu cia cung phu miu IBp thai cue la cung
+0.308	0.397	0.056	phicdic
+0.344	0.377	0.149	Xem phic im cia t6 phu

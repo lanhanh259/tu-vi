@@ -1,0 +1,35 @@
+0.346	0.918	0.349	Cung phic dic c6 Hoa Ki, nhit la Thii Duong hosc Thail
+0.305	0.897	0.141	Am lac ham mi Hoa Ki：
+0.344	0.872	0.351	Ten ding dau bang nam nir si tinh, di tinh yeu hay hon nhin
+0.305	0.852	0.392	chi mang lgi dau kh6, ho cing kh6 tie bo moi tinh ma ho da timg trao
+0.346	0.808	0.285	Cung menh co Tir Vi, Va KhGc hoie H6a Quyen
+0.346	0.788	0.349	Ch tinh thnufe loai chi quan, the manh, thim chi cuc ki phich
+0.305	0.764	0.390	Ioi, thich ra oal. Muon lam 'mot nira kis cia ho, co the phai chju
+0.305	0.744	0.390	dung khi the uy hitp nguol cia blc vua chia. Binh thuing ho co tim
+0.305	0.722	0.390	trang c6 tich, di lubn co nguoi ban doi bin canh cing viy. So voil
+0.303	0.700	0.392	tinh he Stt Phd Tham, ho xemn trong thanh turu cd nhan hom, tinh c
+0.305	0.678	0.390	si difn cing khdng chiu kem al duc vong mufin kim sodt ngwoil
+0.305	0.658	0.390	khdc rit manh. Dii sding tinh cim rat co the chi l ngoli ldic ho bfn
+0.305	0.636	0.390	ron, lh cho dua tam thoi Nic tim hin cin v6 vE, mu6in ho subt ngiy
+0.305	0.616	0.390	noi chuyin yfu duong thi ding Ih cue hinh, se lam cho ho mit to
+0.305	0.594	0.390	nhien. Ho co tinh cich auong cubng o5 chip, nen kho rol slu vho
+0.305	0.571	0.387	canh kho khin trong tinh yeu, nhing mbe khi ho da xfc dinh dail
+0.303	0.549	0.392	tuong, thi se xem d6i tuong la "cia ritng'， mudn dbc chitim, hoi|
+0.305	0.529	0.390	dong mot chdt thoi ho cing rat de nfi din, nhung sau khi dieu
+0.305	0.507	0.390	chinh tam trang, nfu tinh the khong thf vin hoi, ho se cho raing
+0.305	0.487	0.192	“nguoi Ey" khong ximg voi mink
+0.344	0.441	0.300	Cung minh vo chinh difu c6 Dia Kifp, Dia Khong
+0.346	0.419	0.349	Thong thuing dfu khing xem trong co sirc tuing tuong
+0.305	0.396	0.390	phong phi, tuy ki vong khd cao o doi tuong tinh cam, nhung troil
+0.303	0.375	0.392	sinh tinh khing tich cuc, cing khing bitt kinh doanh tinh cam, co
+0.305	0.355	0.390	Nic chi diu nong dung chl 16 mnai Lanh, co Nic lai giing nhur lio tang
+0.305	0.332	0.390	nhhp dinh, Nia tinh ds tt. VE vife hinh dung hai sao nay. c5 nhin co
+0.308	0.310	0.387	thuyet "Thuyen trol trong sing nudc, chim bay gida trbi gay canh
+0.305	0.290	0.387	（濃裡竹升，半空折期 Ling ll hinh chu, bie khbng chitl sl. do d6 dol
+0.308	0.266	0.390	sding tinh cim hofc la thuing gip sing gi6 trbc tro, hosc la khing c6
+0.308	0.246	0.390	unu ditm.gi de noi, bat ke the nio roi cing quen ma thay binh
+0.305	0.224	0.305	thuimg, burbc ra khoi tinh truing dau kh5 khong kho.
+0.349	0.182	0.328	Cung phic dic co Tir Vi hoie Thien Phi, khong H6a Ki：
+0.346	0.160	0.351	Tu Vi va Thien Phi deu lh sao rat manh, roi vao cung phic
+0.308	0.116	0.077	TEN CO LIAN|
+0.669	0.109	0.023	763

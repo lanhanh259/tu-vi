@@ -1,0 +1,35 @@
+0.203	0.935	0.645	Neu Tham Lang Hoa Lic, thi chi ve giao & thiu tac rtut
+0.125	0.911	0.727	thien ning ve ham mucn vit chait, nhurng lai oo tai vin hanh thieg
+0.121	0.888	0.731	Tham Lang Hoa QuyEn, ham mudin vit chat cing ning nhuang phts
+0.123	0.864	0.731	trai qua canh tranh moi thinh tnu; Tham Lang Hoa Ki bry gite ikr
+0.125	0.843	0.733	thai dao hoa, nhumng ti nghe aia nguoi nay aing kho phit trif, 8o
+0.125	0.819	0.569	ham mudn vit chat nhung lai kho duapc nhurnguyin.
+0.203	0.795	0.653	Tinh he Tir Vi, Tham Lang' ua Ta Phuu, Hinu Bat ding aung
+0.123	0.773	0.735	ma khong ua Vin Xurong, Vin Khic Neu Vin Xunong Vin Khir
+0.123	0.749	0.735	dong cung, thi khuynh huring hip din nguoi khic giti ciang ki ms
+0.121	0.727	0.739	con chi tong trang dim, chi dauck va bifu hitn bE negoti boimn mi，
+0.123	0.704	0.737	cho nen hanh su gis nhieu ma thupc it Nhumng nfu Ta Phuy si Via
+0.125	0.679	0.737	Xuong hoic Hinu Bat va Vin Khic giip aug mrh, di tcai lp, d
+0.123	0.657	0.737	phat huy tai dhi, su nghisp oi thinb tp Co ahia mfl TTih Hin
+0.121	0.634	0.743	Xuong Khic giAp the"左右品曲失制，theo bi truygt okn phii Tog
+0.125	0.611	0.735	Chau, day la noi"gis0 thoa nhau mi pip oumg mfnkC, btil od 微V，
+0.125	0.589	0.731	Tham Lang* vinh vin khing oi Lti ning dupc Ta Hiu si
+0.125	0.565	0.419	menh"， hay *Xuong Khic giip menh".
+0.205	0.543	0.659	*Ti Vi, Tham Lang" gip sat tinh, dhi nin hoat ding trong
+0.123	0.520	0.741	Linh vuc kinh doanh thuong mail, nhumg sit tinh nang thi cing ci ta
+0.123	0.496	0.737	phi tranh chaip. Neu Lai gip sao kting via Hoa Cai, trai Lni se sad
+0.125	0.474	0.324	nhai barg hoat ding tin giso.
+0.203	0.450	0.662	Nit menh Ti Vi. Tham Lang'，gip diso hoa via sat tink di
+0.121	0.427	0.745	roi viao chin phong trian，； ki hait ip Kinh Darog, eu oo ci
+0.123	0.403	0.741	dio hoa ty tp, nguy 0 roi vio chin plhong tin cing kim, ding Mha
+0.123	0.380	0.739	cing vi viy ma ham muin vit chat oo khnryoh huuing trug k
+0.125	0.356	0.735	Nhamg Deu ang minh G Din, mugn Tir Vi, Tham Lang ain oy
+0.125	0.334	0.556	MGio dE mn oung, tti cing nin chui . Oem hinh 51）
+0.199	0.310	0.657	Cung minh cin hru raen hay dpi han mi gip Ta V, Ta
+0.125	0.287	0.733	Lang'， tinh chit dio hoa se nhe hon Lhi gip o ang misk o
+0.125	0.262	0.731	nguyin aic Thong thuring, nei hGi huogp nitl sao Cait, thi dhei wi it 1e
+0.125	0.239	0.735	dii, ktho tien bir nhurng neu cic sit tinh cing tu tip. ma btoing w
+0.127	0.217	0.735	cic sao hinh ki thi oi the tiein bor dim Neiu cic sit tinih cing tu tip i
+0.125	0.191	0.731	Bip thimn Cic sao hinth ki, thi oo the nisikc mi phui tia, dhese bp b
+0.123	0.168	0.422	vi thri tac mai chucic dieu tiing thi phril.
+0.129	0.075	0.241	mtinl Taty Cls nl Cie

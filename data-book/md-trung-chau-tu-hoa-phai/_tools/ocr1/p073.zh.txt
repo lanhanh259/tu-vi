@@ -1,0 +1,37 @@
+0.219	0.918	0.565	ngi hanh; nguyen nhan giy ra lo nghi, au siu cing co quan he vGil
+0.219	0.897	0.569	khi "kim". Trong sinh hoat thuing ngay, co nhieu hifn tugng co the
+0.219	0.875	0.565	quy nap vao tinh "kim"， vi du nhur: bien tsp sach bao, lam hoan
+0.219	0.853	0.569	chinh kich bin truyEn hinh, v.v...deu thubc ve y tuong cua khi
+0.219	0.833	0.565	"'kim". Rat nhitu nguoi thaly hanh "kim" lien lien tuimg din ving
+0.219	0.810	0.565	kim loai: nhung xin luru y, nghie nghiep lien quan den lanh vuc tai
+0.219	0.787	0.565	chinh, tien te, la nghe nghiep thupc mgc, khong phai thugc kim, nghe
+0.216	0.765	0.569	ci phitu chimg khodn cing thufc mic. Khong phai thay tien te
+0.219	0.743	0.565	thudc "kim" thi cho rang d6 la nghie nghiep thuoc kim, day cing la
+0.219	0.722	0.201	cha thuong bi hieu Tim！
+0.275	0.697	0.513	Hoa Loc thuoc kim, do ia tugng y niem va duc niem ngung
+0.216	0.678	0.569	tw: tie "dong tam khoi nifm'" cho din ngumg tu thanh duc vong.
+0.216	0.653	0.569	nguyen vong, long tham, hi vong, v.v.. deu thudc pham tri cia Hoa
+0.223	0.632	0.558	Loe kim. Vi du mong mudn giu co, mong mubn c6 quyin Iuc，
+0.223	0.610	0.558	mong mudn hoc hanh gioi, mong mu6n co ching gioi vo dep, deu di
+0.219	0.587	0.565	thini Hinh trong dau; sur trong mong, nguyfn vong Geu thudc ve luc
+0.219	0.565	0.565	ngung ty cia khi “kim". Cho nen "kim" la khoi dalu cia su kifn.
+0.219	0.543	0.565	NhGmg & niem nay neu khong co hanh dong tao tdc thue te, thi chi la
+0.219	0.520	0.368	vong tuong hay chi la khit vong cua noi tam.
+0.275	0.498	0.509	Kim cia H6a Loc phai trai qua su rin luy fn cia Hoa Quyin
+0.216	0.477	0.569	hoa moi "thinh khi cu"； nfu khong, y niem cia kim chi lh hu do，
+0.219	0.453	0.565	khong chch nho thanh hign thuc. Vi vay co the xem Hoa Quyen Ia luc
+0.219	0.432	0.565	thuc hifn, luc hanh dong. Lurc tc dong cua Hvoa la b6ic Jen, tic la
+0.216	0.410	0.569	hurbng Ien, leo Ien. Pham duoc thing chirc la thube vie pham tri cia
+0.219	0.387	0.565	"hoa"， Trong sinh hogt thuing ngay, co khing it hien tugng thugc ve
+0.216	0.367	0.569	hoa, vi du nhur: chitin tranh, cai va, vi mubn co thanh tich tot ma no
+0.216	0.343	0.569	Iuc hoc tap, thanh thieu nien con dang phat trien, v.v...diu thufc
+0.219	0.322	0.565	"Thoa"： cong xuong sdn xult linh kien La nghie nghifp thuoc hda. Kich
+0.216	0.302	0.569	liet, quyin uy. khong ngimg rghi, v.w... la nhing hifn tuong cua
+0.216	0.278	0.569	Hoa Quyin. CAc ban co the xem Hoa Quyin Ia hanh dong thure hifn
+0.216	0.255	0.569	yniemn cia Hon Loc. Hoa Loc duoc ngudi ta thich chi vi co udc mo，
+0.216	0.235	0.569	ude mo tt hay xiu la can ctr tinh cia sao durgc H6a LAc nhap vao va
+0.216	0.213	0.569	cung no tga thi de phan biet con Hoa Quyin Ia Iuc thuc hien, Iuc
+0.216	0.190	0.569	hanh dong, iuc doc thiic. Cho nen truing hop Hba Quyin cung
+0.216	0.168	0.569	menh thuing la nguoi chi trong cay vao chinh minh, tu danh gis
+0.216	0.147	0.565	minh qua cao, mong ho khiem ton e rang rat kho, mu6n nguoi khac
+0.487	0.105	0.294	TRUNG CHAU TU VI DAU SO• TOHOA PHAI

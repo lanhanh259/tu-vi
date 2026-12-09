@@ -1,0 +1,56 @@
+0.213	0.938	0.136	- Dịch nghĩa:
+0.218	0.916	0.392	Lộc bị xung phá, cát cũng thành hung.
+0.214	0.895	0.113	- Chú giải:
+0.216	0.874	0.634	Tối kị Văn Xương, Văn Khúc Hóa Kị xung phá sao lộc, chủ về
+0.141	0.853	0.262	vì tiền của mà chuốc họa.
+0.213	0.807	0.152	- Nguyên văn:
+0.220	0.787	0.294	*дю**.*****.
+0.218	0.764	0.559	Thiên Mã Tứ Sinh thê cung, phú quý hoàn đương phong tặng.
+0.213	0.741	0.138	- Dịch nghĩa:
+0.216	0.719	0.634	Thiên Mã ở cung phu thê là cung vị Tứ Sinh, chủ về có vợ
+0.142	0.698	0.386	giàu sang còn được phong danh hiệu.
+0.226	0.678	0.088	Chú gia
+0.216	0.654	0.433	Câu "Thiên Mã Tứ Sinh thê cung" là vô lí.
+0.213	0.610	0.156	- Nguyên văn:
+0.220	0.589	0.205	3i8**,****
+0.218	0.566	0.372	Mã ngộ không vơng, chung thân bôn tẩu.
+0.213	0.544	0.140	- Dịch nghĩa:
+0.216	0.522	0.458	Thiên Mã gặp không vong, suốt đời bôn tâu.
+0.213	0.500	0.115	- Chú giải:
+0.218	0.478	0.632	Đây là nói Địa Không, Địa Kiếp, và Chính Tiệt Không; không
+0.140	0.456	0.366	luận về Thiên Không, Tuần Không.
+0.144	0.397	0.080	TÀI BẠCH
+0.292	0.396	0.023	TI
+0.308	0.398	0.066	H TỪ NỮ
+0.452	0.398	0.119	NGO PHU THẺ
+0.144	0.383	0.117	Thiên Tưởng bình
+0.322	0.384	0.118	Thiên Lương miếu
+0.497	0.385	0.113	Liên Trính miếu
+0.626	0.390	0.134	MỞT HANN ĐE
+0.797	0.398	0.045	THẦN
+0.497	0.373	0.103	Thất Sát vượng
+0.144	0.342	0.074	TẠT ÁCH
+0.797	0.343	0.045	DẠU
+0.144	0.329	0.090	Cự Môn bình
+0.276	0.331	0.453	THIN Sinh biờ, Thìn, ngày 2, tháng 12, nhêm Tân Cệ ôn
+0.142	0.286	0.078	THIÊN DI
+0.273	0.287	0.041	MÃO
+0.335	0.293	0.314	Không cát hóa, chỉ làm đày tớ giờ tiền
+0.671	0.286	0.076	PHỤ MẬU
+0.795	0.287	0.047	TUẤT
+0.144	0.273	0.085	Từ Vi vượng
+0.676	0.275	0.105	Thiếa Đồng binh
+0.144	0.262	0.113	Them Lang bình
+0.143	0.230	0.085	GIAO HỮU
+0.144	0.218	0.105	Thiên Cơ vượng
+0.271	0.225	0.154	DẢN SUN Hi miếu
+0.450	0.231	0.148	SỨU ĐIÊN TRẠCH
+0.645	0.232	0.111	TÍ PHÚC ĐỨC
+0.807	0.231	0.035	HỢI
+0.499	0.220	0.105	Thái Dương hăm
+0.671	0.220	0.092	Vo Khúc hinh
+0.146	0.206	0.090	Thải Ăm nhân
+0.671	0.207	0.101	Phá Quâa binh
+0.454	0.170	0.074	H. 242
+0.138	0.126	0.230	KHÁM THIÊN GIÁM BÍ CÁP
+0.795	0.121	0.041	615

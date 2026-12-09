@@ -1,0 +1,32 @@
+0.308	0.919	0.292	1.7. PHÂN BIỆT CUNG ÂM VÀ CUNG DƯƠNG
+0.349	0.874	0.285	1.7.1. Ý nghĩa vận dụng các cung âm (cung số lé)
+0.349	0.832	0.346	(1) Hai tuyến cung phụ mẫu và cung tật ách, cung huynh đệ
+0.308	0.808	0.385	và cung nô bộc là bộ phận quan trọng của mệnh bản Đấu Số. Cung
+0.308	0.788	0.385	phụ mẫu của nguyên cục là cung vị tài bạch của cung nô bộc; cung
+0.308	0.766	0.387	tật ách là cung vị tài bạch của cung huynh đệ, và cũng là cung vị
+0.308	0.744	0.385	huynh đệ của cung tài bạch; cho nên cung phụ mẫu, cung tật ách.
+0.308	0.724	0.387	cung huynh đệ, cung nô bộc đều là kiếm tiên của người khác. Nếu
+0.308	0.702	0.387	cung mệnh của lưu niên phí Hóa Lộc và phi Hóa Quyên nhập cung
+0.308	0.680	0.385	âm (như cung phụ mẫu, cung tật ách, cung huynh đệ, cung nô bộc)
+0.308	0.660	0.387	là chủ về năm đô có thu hoạch; nếu lại chuyên phí Hóa Kị cũng nhập
+0.308	0.636	0.385	cung âm, là sau khi mệnh tạo thu hoạch lại mang cho người khác, trữ
+0.308	0.614	0.387	phi chuyến phí Hóa Kị nhập cung điên trạch hoặc cung tam hợp của
+0.308	0.593	0.192	cung mệnh thì bản thăn tiêu dùng.
+0.346	0.549	0.346	(2) Nếu phí Hóa Lộc và phí Hóa Quyền nhập cung tử nữ
+0.308	0.527	0.382	(cũng là cung âm), thì cũng vậy, theo thì kiếm được tiên không lầm,
+0.308	0.505	0.382	nhưng chỗ khác nhau là, cấm tiên chỉ ra nhiều mà tiến thu vào ít, tức
+0.308	0.481	0.385	có tượng "nhà ra", hoặc muốn kiếm tiên thì phảichi ra trước. Cho
+0.308	0.460	0.385	nên thực tế phí Hóa Lậc và phí Hóa Quyền nhập cung từ nükhông
+0.308	0.438	0.385	phải là cát thực sự, mà chỉ là cát giá: nhưng nếu lại chuyến phí Hóa
+0.308	0.416	0.315	Kị nhập cung điên trạch, thì mới tinh là lọi thực, cát thực.
+0.349	0.374	0.344	(3) Cung tật ách là thế của mệnh; cung tật ách là kho của cung
+0.310	0.350	0.379	quan lộc; cung tật ách là tinh trạng quản lí tiên bạc của cung tài bạch.
+0.308	0.330	0.385	Cung huynh đệ là mẹ của cung mệnh: cung huynh đệ là thể của cung
+0.308	0.306	0.385	quan lộc, cung huynh đệ là kho của cung tải bạch. Cung nô bộc là
+0.308	0.286	0.385	tiên thiên tạo hóa của cung mệnh, là cung vị "nhất khí tử"; cung nô
+0.308	0.263	0.385	bộc là tinh trạng tăng giảm của cung quan lộc; cung nô bộc là tinh
+0.308	0.242	0.172	hình thu chi của cung tài bạch.
+0.349	0.197	0.344	(4) Cung phụ mẫu là cụng vị điển trạch của cung phu thể;
+0.310	0.178	0.090	cung tật ách là c
+0.400	0.178	0.292	ung vị điển trạch của cung quan lộc; cho nên, cung
+0.495	0.133	0.197	TRUNG CHÂU TỪ VI ĐẦU SỐ - TẾ HÓA PHẢI

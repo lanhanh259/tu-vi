@@ -1,0 +1,33 @@
+0.208	0.918	0.580	Iam an buon bin co tinh Juan chuyin rhanh, bang tien mit, quy mo
+0.208	0.895	0.342	khong cin Ion, thi co the kitm dugc tien.
+0.264	0.873	0.524	Niu cung phu the co Hoa Ki ［nam sinh］， la hinh thanh
+0.208	0.852	0.580	Nghich Thiy Ki, co the theo su nghifp san xust theo kifu day
+0.208	0.830	0.375	chuyien: ma khong co tinh nhan G ben ngoai.
+0.264	0.808	0.524	NEu khong phai Nghich Thiy Ki. la y tugng: hon nhan duyen
+0.208	0.785	0.539	bac, kho ket hon, hon nira de c6 ngubi thi ba xen vao hon nhin.
+0.264	0.763	0.528	Se vi tinh cam hon nhan khong duroe thuan loi ma anh huing
+0.212	0.738	0.301	din tinh hinh phat trith su nghitp.
+0.275	0.695	0.379	Cung quan 1oc phi Hoa Ki nhip cung tir nt.
+0.275	0.675	0.517	Cong, vifc hay sur nghiep khong thuan loi, nen roi que huong
+0.216	0.650	0.342	di xa de tim huGng phat trien se tot hon.
+0.268	0.630	0.528	Khong nen dhu tur bat dong sin, khong nen mo tiem holc mo
+0.212	0.607	0.580	cong xuing: neu co hop tic Jam an, se gdp nhieu phitn phirc, ric roil.
+0.212	0.587	0.093	d1 von.
+0.283	0.562	0.498	du6n diu tur sur nghiep phai ban bot hole the chip bat don
+0.230	0.542	0.186	mn dii xoay sd viin liing
+0.279	0.517	0.506	Vi cong vifc Iim in, nen thuring d ben ngoal giao E thi tac
+0.219	0.495	0.316	Je chude dio hoa phftn phic, rdc roi.
+0.286	0.448	0.375	ung quan Joc phi Hoa Ki nhap cung tai bac
+0.286	0.428	0.491	Shu tur sing I6p co nghitp. se thitu von, thu hai von chir
+0.216	0.405	0.353	vong voin xoay chuytn thurong bi trd ngai.
+0.271	0.383	0.520	Khong nen mo rong su nghitp thsi qud, se gip nguy co ve tai
+0.216	0.360	0.059	chinh.|
+0.279	0.335	0.506	Di lam hurong luong, lam cong chirc, vi mu6n gip rit kien
+0.223	0.315	0.487	ien ma di vao con duong hung hitim, di co hinh vi tham 6
+0.271	0.292	0.524	Quan he va ching khong dugc hoa hop, thich hurong thu, ua
+0.212	0.272	0.294	tieu xai tien, khong bitt tiet kiem.
+0.279	0.225	0.390	Cung quan lGc phi H6a Ki nhap cung tat ach：
+0.275	0.203	0.517	Cong viec hay sur nghitp dieu khong thusn Ipi, co hifn tuong
+0.212	0.182	0.584	tuot d5c; nghie nghiep dang lam de roi vao tinh trang suy thosi, 16i
+0.268	0.135	0.528	Nang tinh thin trach nhiem, khong biet cach tir choi nguoi
+0.494	0.092	0.297	TRENGCHAL: TITVI BAT SO-TI HOA PHAI

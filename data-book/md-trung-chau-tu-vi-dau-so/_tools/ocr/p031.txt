@@ -1,0 +1,32 @@
+0.153	0.912	0.732	• Tạp diệu: Tức các sao Địa Không. Dia Kiếp, Tam Thai. Bat
+0.071	0.886	0.813	Toa, Thiên Hình, Thiên Diêu, Có Thấn, Quả Tú, Hồng Loan, Thiên
+0.072	0.849	0.109	Hi, v.V...
+0.155	0.834	0.730	- Lưu diệu: Lưu Lộc, Liu Mã; Lưu Dương (Luu Kinh
+0.073	0.808	0.816	Dương). Lưu Đà; Lưu Xưong. Lưu Khúc (Lưu Vẫn Khúc); Luru Khải,
+0.073	0.781	0.812	Lưu Việt; Lưu từ hóa; và 36 sao trong ba nhóm "Tướng tiên chu
+0.073	0.755	0.581	tinh", "Tuế tiến chư tinh", "Bác Sĩ tiến chư tinh"
+0.075	0.688	0.351	1.4. CÁC SAO MIÊU HÃM
+0.162	0.641	0.730	Đối với 12 cung độ, các sao của Đầu Số có sự ta ghét khác
+0.076	0.614	0.818	nhau, vì mỗi cung đều có hoàn cảnh khác nhau. Khi các sao hay đến,
+0.076	0.588	0.818	hoàn cảnh của cung độ có thich họp hay không, sẽ ảnh hướng đến sự
+0.078	0.560	0.327	phát huy sức mạnh của nó.
+0.164	0.537	0.732	Vẽ hoàn cảnh của các cung, phải Trung Châu Vương Đình
+0.078	0.511	0.536	Chi thường dùng "miễu", "vượng", "binh",
+0.600	0.514	0.296	", "nhàn", " hãm" để đại
+0.078	0.485	0.064	biếu.
+0.166	0.460	0.729	Nói "nhập miếu", tức các sao 3 vào cung độ thích họp nhất
+0.078	0.434	0.817	đổi với nó. Nhờ đó cát tinh có thể phát huy sức mạnh một cách lớn
+0.078	0.408	0.818	nhất, còn hung sát tinh cũng sẽ giảm bát tinh hung bạo. Điều này
+0.080	0.383	0.817	cũng giống như quân tử ở miếu điện thì có thể thi thổ tải năng ở đời;
+0.080	0.357	0.815	còn tiếu nhân thi được rượu thịt, cũng không rành rỗi để gày chuyện
+0.080	0.332	0.092	thị phi.
+0.168	0.306	0.729	Nói "lạc hãm", tức các sao ở vào cung độ cực kì không thích
+0.082	0.279	0.815	hợp. Vì vậy cát tinh không thế phát huy sức mạnh của nó, còn sao
+0.082	0.253	0.815	hung thì lại phát huy tính hung bạo của nó. Điều này cũng giống
+0.082	0.228	0.815	như quần tử ở chốn hoang dã, bị tiểu nhân ức hiếp, làm nhục, không
+0.082	0.204	0.815	thể phát huy thông minh tài trí của mình; còn tiểu nhân thỉ khốn
+0.082	0.177	0.816	cùng, đương nhiên sẽ xông vào chốn hung hiếm, gây ra chuyện thi
+0.168	0.128	0.727	"Thừa vượng" chi kếm hơn "nhập miếu" một bặc. "Binh
+0.082	0.103	0.816	cung" và "nhàn địa" có ảnh hưởng không lớn đổi với các sao, nhưng
+0.081	0.085	0.279	"bình" tốt hơn "nhàn".
+0.170	0.050	0.700	Dưới đây là các bảng liệt kê cung "miếu, hãm" của các sao.

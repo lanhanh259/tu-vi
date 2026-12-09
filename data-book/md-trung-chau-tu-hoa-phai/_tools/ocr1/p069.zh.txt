@@ -1,0 +1,37 @@
+0.219	0.918	0.569	thaiy Hoa Loc la nguti mang ki vong Lon nhat cia cufe dori dat vao
+0.219	0.897	0.569	gia dinh, ho se miet mai lam cho gifc mong dep cia minh thanh hifn
+0.216	0.875	0.572	thuc, co thuc hien duoc nguyin vong hay khong, thi phhi xem xet
+0.219	0.853	0.569	toin bo ket caiu minh ban, cho nen Hoa Loc a cung dien trach cing
+0.219	0.830	0.279	khong nhat dinh Ja ngubi giau co.
+0.271	0.810	0.517	Nhu da thuat, Hoa Loc can phai co Hoa Quyin dE thue hien
+0.219	0.787	0.569	tam nguyen. Vi vay Hia Loe via Hoa Quyin dong cung, hoic H6a
+0.219	0.765	0.569	Quyin d cung tam hop hay o dsi cung cia Hoa LGc la thurc hifn
+0.219	0.745	0.249	auroe ube mmuon cia H6a Loc.
+0.279	0.698	0.294	（3） Phu Iuc ve y tugng cia Hoa Loc
+0.275	0.678	0.509	H6a Loc cal quin phiic dirc, chi tai loc, nhumng khong chi ve
+0.216	0.655	0.572	kiem duoc tien hole tich Jay durgc tai phd, ma chi hien thi nguon tfen
+0.216	0.633	0.572	bac din. Hoa Lic la "nhan"， khong chi va "qui"； haru duyin khong
+0.216	0.612	0.572	nhat dinh Ia hiru phan. Hoa Loe chi ve duyen phan, ra ngoai c
+0.219	0.588	0.368	duydn voil ngubi，. chnh ngo gip phai khd tot.
+0.275	0.568	0.513	Tal tinh va gip Hoa LOc, chi vi tal loi dl dih, hon nira
+0.216	0.545	0.569	nguibn tfin bac din bit ngd. Sno Hoa LAc ura nhip clc cung menh
+0.219	0.522	0.197	thin, tai, quan, di, dien.
+0.271	0.498	0.513	Sao Hoa Loc nhap cung mfnh, cung thin, chi ve thifn lurong
+0.216	0.477	0.569	hirg thd, co nhfeu so thich, gip chuyen phiin nhftu co thet giai quyit
+0.216	0.455	0.569	thufn Jol. Niu ducc cAt tinh & tam phuong tr chinh vay chieu, phin
+0.216	0.433	0.569	nhitu tam quan hitin dat, dam nhiem chirc vu quan trong ni menh
+0.219	0.412	0.561	ma cd menh chch nay, ching da phin co dia vi cao, ma con sinh quy）
+0.219	0.390	0.561	tir. Nhung nfu cung menh o cung Ti MO Thin, Tuat, Sina, Micl, dio
+0.219	0.370	0.290	hoa cit van co tic dung khong I6n.
+0.271	0.345	0.513	Suo Hoa Loc nhap cung phu mau, cung tit ach, lia ngubi khd
+0.216	0.323	0.335	thong minh, lac quan, nhung luoi bifng：
+0.271	0.302	0.513	Sao Hba Loc nhap cung phu the, chi vit nguoi phbi ngiu
+0.216	0.282	0.569	thong minh, rat c6 duyen voi ngubi dhung quanh, c the tro giip
+0.216	0.258	0.569	ching nhug khong chi vie co tien: gip them Lic TOn la co tfin lan
+0.216	0.238	0.290	tinh, dugc ngudi phbi nghu tro luc.
+0.271	0.215	0.513	Sao H6a Loc nhap cung tat ach, chi ve lao tam nhung khong
+0.216	0.195	0.063	lao Juc
+0.275	0.172	0.506	Sao Hba Loc nhap cung tai bach, cung dien trach, la tuong tail
+0.219	0.150	0.561	xust tai nhap, nhung khong chi ve co tien. Can phai xem ci tai tinh
+0.216	0.102	0.022	70
+0.487	0.107	0.297	TRUNG CHAU TI VI DAUSO -TUHOA PHAI

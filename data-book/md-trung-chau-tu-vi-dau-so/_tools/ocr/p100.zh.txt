@@ -1,0 +1,35 @@
+0.211	0.938	0.138	Nguyen van：
+0.211	0.919	0.320	武曲乃至刚至毅之操，心性果决.
+0.209	0.896	0.583	Vi Khic nai chi curong chi nghi chi thao, tm tinh qua quyet
+0.209	0.871	0.123	Dich nghia：
+0.207	0.851	0.431	Vi Khic tinh rat cuong nghi, qua quyet.
+0.207	0.826	0.103	Chi giai：
+0.207	0.805	0.657	Vi Khic chi vE nguoi cd tinh tinh cuong nghi, xir sur quyet
+0.129	0.782	0.571	doan, nhung co lic nhan than khong dugc tham vien.
+0.207	0.735	0.140	Nguyen van：
+0.209	0.713	0.204	天同肥满，目秀清奇.
+0.207	0.690	0.372	Thien Dong phi man, muc ti thanh ki.
+0.207	0.666	0.125	Dich nghia：
+0.205	0.644	0.387	Thien D6ng mat map, mar dep la ki.
+0.205	0.620	0.099	Chi giai：
+0.203	0.597	0.659	Thien Ding chi ve nguoi co khuon mat vuong dai ma hoi
+0.127	0.574	0.733	tron, thong thuong deu kha no nang day dan. Tuy no nang. day dan
+0.127	0.553	0.528	ma van mi thanh muc ti, day la dac trung cia no.
+0.203	0.507	0.142	Nguyen vin：
+0.203	0.484	0.429	康贞眉宽口阔而面横，为人性暴，好忿好争.
+0.201	0.462	0.664	Liem Trinh mi khoan khatu khoat nhi dien hoanh, vi nhin tinh bao，
+0.125	0.438	0.212	hieiu phan hiei tranh.
+0.203	0.414	0.127	Dich nghia：
+0.203	0.392	0.659	Liem Trinh may rong, mieng rong va khuon mat banh rong，
+0.125	0.370	0.515	la ngubi tinh bao, dE noi gian, thich tranh gianh.
+0.203	0.347	0.103	Chi giai：
+0.203	0.323	0.659	Liem Trinh chi ve nguoi co hinh dang tho cimg, may rong，
+0.127	0.300	0.735	mieng rong. g0 ma 16, vai l6 xuong, khuon mit tron banh ma co goc
+0.127	0.277	0.735	canh. Thong thiuong tinh cach deu hoi thay doi bat thurong, Bip sao
+0.127	0.256	0.311	van thi mdi nhu mi hifn hoa.
+0.205	0.209	0.142	Nguyen vin：
+0.205	0.186	0.474	贪狼沟善悉之星，入庙必应长耸，出垣必定顽蠶
+0.205	0.163	0.657	Tham Lang oi thifn aic chi tinh, nhap miei tat img truong ting.
+0.127	0.142	0.294	xuat vin tat dinh ngoan hieu.
+0.123	0.091	0.041	104
+0.468	0.096	0.394	TRUNG CHAU TU VIDAU SO-TAM HOP PHAI

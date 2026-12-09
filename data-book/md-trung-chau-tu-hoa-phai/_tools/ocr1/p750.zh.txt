@@ -1,0 +1,37 @@
+0.208	0.920	0.580	thuoc tir hoa hau thien. Cung phu the phi hoa nhap cac cung khac，
+0.208	0.898	0.584	ngoai trir ding de giai thich ve ngubi phoi ngiu, ching con hitn thi
+0.212	0.878	0.476	moi quan he dsi dai gita nguoi phoi ngau voi menh tao.
+0.271	0.857	0.520	Bat ke nam hay ni, ai cung mubn co mot tinh duyen hon
+0.212	0.833	0.580	nhan tot dep, nhung cing co nguoi bat man cufc sbng hon nhin cia
+0.212	0.810	0.580	minh, thim chi ve sau phai li hon de giai quyet van de, nhimg
+0.212	0.788	0.580	truong hop nay thuing khitn cho ngubi ta cam thay neu biet s6m
+0.208	0.767	0.584	nhu vay, thi ban dau can gi phai... than tho! Doi nguoi von yeu nhau
+0.212	0.743	0.580	thi de, song voi nhau moi kho. Cho nen nghitn cinu menh li, chinh la
+0.208	0.724	0.584	hi vong biet duge tinh duyin hon nhan cia minh c6 "dinh sa nhu
+0.212	0.702	0.580	the nao? Ndm duoc diem tuong, roi theo nhimng ditu kifn trong
+0.212	0.680	0.580	diem tuong mi cai thien tinh trang tot xfu cia tinh duyen, lam cho
+0.212	0.658	0.580	cudc hon rhan di theo huong tot, dat den muc dich cing ton trong
+0.212	0.635	0.312	Iin nhau, sGing voi nhau din bac diu.
+0.271	0.613	0.520	Khuydn Hoc Trai Chd, mot cao thi Bhc phai Tir Vi Dliu S5, co
+0.212	0.592	0.580	viet mot doan vin lien quan den "tinh duyen hon nhan tot hay xiu"
+0.212	0.570	0.390	rst co gls tri tham khdo. Xin trich luc nhur sau：
+0.271	0.547	0.520	• Cung phu the thich oo chinh difu, khong thich cung vo
+0.212	0.525	0.100	chinh dieu.
+0.268	0.502	0.524	•Cung phu the thich sno tinh, khong thich sao dong vh sao
+0.212	0.480	0.520	chi vi tu turong, cang khong thich Va Khic la sao hoa qud td.
+0.271	0.457	0.520	•Cung Phu the khong thich tuyfin "phu guan” co gud nhieu
+0.212	0.437	0.580	t hoa ［nam sinhl, su hoa va phi hoa, c nhitu thi d& co blen ding
+0.212	0.413	0.078	thay d6i.
+0.271	0.392	0.517	• Cung phu the, cung quan Ioc, cung phic dde c Hoa Ki
+0.216	0.372	0.572	Inam sinhl, hon nhan d& c6 viin de. Hon nhan co vin de khong ngoal
+0.212	0.350	0.580	hai loai: mot la kat hon som roi li hon som, hojc ket hon s6m rai li
+0.212	0.327	0.442	hon muon, hai la khong ket hon hole ket hon mufn.
+0.268	0.305	0.524	•Cung phu the, cung quan Ioec co Thai Am hojc Thai Duong
+0.212	0.283	0.472	Ion thi, khong thich cung menh la can Gisp hay can At.
+0.268	0.262	0.524	•Cung menh cia dai vin, cung phu the cia dai van khong
+0.212	0.238	0.580	thich co can Gitp va can At, ma thich co can Dinh hoic can Canh，
+0.212	0.218	0.301	nhurng van co cha khong duoc hay.
+0.271	0.195	0.517	• Thich cung phu the phi Hba Loc nhip “nga cung" va cung
+0.212	0.173	0.576	tgt ach. khong ihich cung phu the phi H6a Ki xung cung menh hay
+0.212	0.150	0.115	cung tat jch.
+0.212	0.105	0.152	KHAM THIEN BIAGH！

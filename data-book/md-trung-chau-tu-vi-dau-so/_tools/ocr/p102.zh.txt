@@ -1,0 +1,35 @@
+0.234	0.938	0.123	Nguyen van
+0.236	0.921	0.207	七骨干路暴虎统河.
+0.234	0.901	0.316	Thit Sdt nhue Ti LA bao hG bng hd
+0.234	0.877	0.117	Dich nghia：
+0.232	0.860	0.609	ThAt SAt nhu Tir Lo "tay khong ma dhnh h6, khong thuyin
+0.162	0.834	0.136	mh que aing"
+0.232	0.812	0.092	Chu gir：
+0.230	0.795	0.611	“Tay khdng mh dhrh hd, khbng thuyEn ma qua song' la
+0.158	0.774	0.683	khong gin mh uy, chi yeu la noi nhan than va cir chi cia ngutrdl co
+0.158	0.756	0.682	Thit Sat thu menh. Tir Lo la hec tro cia Khong Tir, tinh thin va
+0.156	0.729	0.343	phong thai cia bng rit uy nghiem.
+0.228	0.686	0.134	Nguyen vin：
+0.230	0.667	0.209	火鈴似弹让委廣沙哑，
+0.228	0.646	0.361	Hod Linh tue Du Nhumng thon than wis
+0.226	0.623	0.121	Dich nghle：
+0.226	0.603	0.616	Hba Tih, Uinh Tinh thi giong nhr Dy Nhugng nutt than
+0.154	0.581	0.113	thanh cam.
+0.226	0.560	0.097	Chi gihi：
+0.224	0.538	0.618	Du Nhugng am muru hanh thdch Ng6 Virong Lifu, ben hda
+0.152	0.518	0.692	trang thay dbi ditn mao, nhurng vin ug ngubi ta nhan ra glong nbi
+0.152	0.495	0.690	cia minh, nen di nudt than nong khiehn ting nbi thhnh aim Gr. Neu
+0.150	0.472	0.692	cung menh hay cung than ma gfp hai sao Hba Tinh, Linh Tinh thi
+0.150	0.451	0.690	Bong noi am ir kh6 nghe, va co nhieu Iong toc, tham chi long t6c
+0.148	0.432	0.060	xoln.
+0.224	0.387	0.131	Nguyen van
+0.226	0.366	0.415	區康娩河今冒大幽服；香膜均哑分暗翠产讯，
+0.224	0.343	0.619	Bgo hO baing hd hE Huc do Buung ngan, thon thdn wid hf amngan
+0.150	0.323	0.113	tharh trim.
+0.224	0.302	0.122	Dich nghie：
+0.224	0.276	0.618	Ngr Can dhmn tay kndng mna danh hd, khdng thuryfn mnh qun
+0.150	0.258	0.692	aoog tthi mlt to va co tnh mit hung dG；"nus than thhnh chm La
+0.148	0.237	0.384	nguebd hung dir ngim,giong nbi trim.
+0.222	0.216	0.099	Chi gik：
+0.221	0.192	0.621	Tir Lo vh Dy Nhupng dfu khong duoc thien chung cho nen
+0.474	0.148	0.365	TEUING CHLU TU VI SAU IO - TAAN WOY FMAI

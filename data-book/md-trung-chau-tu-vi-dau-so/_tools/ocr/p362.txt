@@ -1,0 +1,37 @@
+0.207	0.938	0.647	Từ Vi có Hóa Tinh đồng độ, lại hội Kinh Dương, Đà La, Địa
+0.131	0.915	0.725	Không, Địa Kiếp, Đại Hao, chủ về dề xảy ra hỏa tai. Vì vậy lúc cung
+0.131	0.892	0.723	điển trạch của lưu niên gặp Từ Vi và Hóa Tinh đồng độ, lại hội Lưu
+0.131	0.871	0.725	Dương hay Lưu Đà thì càng phải cấn thận về nhà ở hoặc nơi làm
+0.131	0.847	0.727	việc, hoặc nhà cửa đất đai của bản thân có nguy cơ xảy ra hòa hoạn.
+0.131	0.824	0.725	Đây là vi dụ về phương pháp luận đoán phối hợp giữa thiên bàn và
+0.131	0.802	0.517	nhân bàn, các trường hợp khác cứ vậy mà suy ra.
+0.205	0.780	0.653	"Tử Vi, Phá Quân" đồng độ, gặp Kinh Dương, Đà La, Hóa Kị,
+0.129	0.757	0.501	chủ về vì địa sản mà xày ra bất hòa, tranh chấp.
+0.207	0.714	0.138	(2) Thiên Cơ
+0.207	0.689	0.649	Thiên Cơ thủ cung điên trạch, chủ về không giữ được đất đai
+0.131	0.666	0.727	nhà cửa của ông bà cha mẹ, nhưng có thể tự mua, Thiên Cơ Hóa Kị
+0.131	0.644	0.725	thì càng đúng (lúc đất đai nhà cửa của ông bà cha mẹ tiêu tan, tính
+0.129	0.621	0.727	chất tự mua nhà cửa hơi thay đổi, tức là địa sản cũ không còn, mới tự
+0.131	0.599	0.725	mua địa sản mới, vì vậy khi cung điển trạch của lưu niên gặp Thiên
+0.131	0.576	0.727	Cơ Hóa Kị thì phải lưu ý, có thế mệnh tạo chuyển dời nhà ở hoặc nơi
+0.129	0.554	0.107	làm việc).
+0.207	0.531	0.649	Thiên Cơ Hóa Kị ở cung điên trạch, tự mua nhà cửa cũng
+0.131	0.509	0.727	không giữ được lâu; không có Hóa Kị, thì chủ về hay thay đối,
+0.129	0.487	0.195	chuyển dời chỗ ở.
+0.205	0.464	0.653	"Thiên Cơ, Thái Âm" thủ cung điền trạch, tính chất của tố
+0.129	0.440	0.727	hợp tinh hệ này không được ổn định, vì vậy cũng chủ về nhà cửa lúc
+0.129	0.417	0.727	tăng lúc giảm, hoặc lúc mua lúc bán. Gặp các sao phụ tá cát thì tuy
+0.129	0.396	0.727	nhiều thay đổi nhưng bản thân mệnh tạo vẫn có nhà cửa; nếu gặp
+0.129	0.373	0.622	các sao sát, hao, Địa Không. Địa Kiếp thì không có nhà cửa.
+0.205	0.352	0.651	"Thiên Cơ, Cự Môn" đồng độ, gặp sát tinh, Thiên Hinh, Địa
+0.131	0.328	0.723	Không, Địa Kiếp, Đại Hao, thì vì nhà cửa mà xảy ra bất hòa, tranh
+0.129	0.305	0.725	chấp. Trường hợp ở cung Mão thì cha mẹ có địa sản, ở cung Dậu thi
+0.131	0.282	0.107	không có.
+0.205	0.261	0.649	"Thiên Cơ, Thiên Lương" đồng độ, chủ về đến văn niên mới
+0.129	0.239	0.723	có thể mua thêm nhà cửa. Trước vận vãn niên không nên mua nhà
+0.129	0.216	0.723	cửa đất đai. Nhưng nếu có Lộc Tồn, Thiên Mã đồng độ với Thiên
+0.131	0.194	0.721	Lương, và xung chiếu Thiên Cơ, thì nên mua thêm nhà cửa đất đai ở
+0.129	0.170	0.435	nước ngoài (hoặc ở nơi xa), có thể lời lớn.
+0.207	0.149	0.645	Thiên Cơ lạc hãm, thủ cung điền trạch, nhà ở không yên tịnh,
+0.129	0.105	0.234	KHÂM THIÊN GIÁM BÍ CẤP
+0.801	0.100	0.043	365

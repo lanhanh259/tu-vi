@@ -1,0 +1,7 @@
+0.275	0.920	0.517	Cung ti nir phi Hoa Ki nhap cung no boc, ma cung no bec la
+0.212	0.898	0.580	cung vi tit ich cia cung phu the, vi vay biet durgc nhat dinh se co
+0.279	0.698	0.509	Tren chi la thuat ve y tuong phi hoa, ngoai ra, con co the can
+0.219	0.677	0.565	i tinh via tinh cua chc sao dio hoa dii xem co thinh phin shlc tinl
+0.212	0.655	0.580	nam nir hay khong. Lic luan doin menh, cin phai quan sat tinh
+0.219	0.632	0.561	rang cia toin bo menh bin, khong duoe chi don thutn can a
+0.223	0.612	0.390	homng dfeu di thust o tren ma dura ra kitt lugn.

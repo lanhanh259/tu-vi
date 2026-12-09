@@ -1,0 +1,63 @@
+0.207	0.933	0.649	Hóa Quyền thủ mệnh, thông thường là chủ về nắm quyền
+0.133	0.911	0.725	bính, nhưng nêu gặp sát diệu, trái lại sẽ có chức mà không có quyền.
+0.133	0.890	0.723	Hóa Khoa thú mệnh, thông thường là chủ về có danh tiếng một cách
+0.131	0.866	0.727	thực chất, nhưng nêu gặp sát diệu, trái lại sẽ chủ về người này chi
+0.131	0.846	0.671	trộm hư danh. Cho nên "Tam kì gia hội cách" chẳng dễ toàn mĩ.
+0.203	0.823	0.654	Thời xưa xem trọng sĩ hoạn, coi thường nông thương, cho nên
+0.129	0.801	0.727	"Tam ki gia hội cách" đều vì lí do có thể ra làm quan mà được vinh hoa
+0.131	0.777	0.727	phú quý, còn trong xã hội hiện đại thì "Tam kì gia hội cách" cũng có thể
+0.129	0.754	0.630	là đầu não tập đoàn tải chính, không nhất định phải làm quan.
+0.137	0.713	0.083	HUỲN ĐẸ
+0.273	0.715	0.023	TI
+0.316	0.714	0.052	MẸNH
+0.439	0.714	0.037	NGỌ
+0.501	0.713	0.078	PHỤ MÀU
+0.628	0.714	0.037	MUI
+0.686	0.713	0.084	PHÚC DỨC
+0.799	0.712	0.045	THAN
+0.137	0.701	0.084	Cự Môn bình
+0.316	0.701	0.150	Liêm Trinh bình (Lộc)
+0.503	0.701	0.129	Thiên Lương vượng
+0.686	0.701	0.092	Thất Sát miếu
+0.318	0.690	0.130	Thiên Tưởng vượng
+0.144	0.645	0.060	PHU THÊ
+0.253	0.647	0.043	THÌN
+0.314	0.643	0.179	Người sinh năm Giáp
+0.684	0.644	0.107	ĐIÊN TRẠCH
+0.795	0.642	0.049	DAU
+0.144	0.634	0.099	Tham Lang miều
+0.684	0.632	0.115	Thiên Đồng bình
+0.316	0.615	0.349	"Tam kì gia hội cách" rất ưa cung mệnh
+0.316	0.599	0.277	có Hóa Lộc, lại hội Quyền, Khoa
+0.135	0.576	0.056	TỪ NỘ
+0.253	0.576	0.041	MÃO
+0.690	0.574	0.080	SỰ NGHIỆP
+0.789	0.575	0.057	TUAT
+0.140	0.563	0.084	Thải Âm hđm
+0.692	0.563	0.131	Và Khúc miều (Khoa
+0.135	0.507	0.078	TÀI BẠCH
+0.253	0.506	0.039	DÀN
+0.314	0.506	0.076	TẠT ÁCH
+0.441	0.507	0.037	SỮU
+0.501	0.507	0.072	THIÊN DI
+0.137	0.494	0.072	Từ Vì miéu
+0.314	0.493	0.097	Thiên Cơ hăm
+0.505	0.499	0.152	Phi Quân miếu (Quyến)
+0.684	0.506	0.091	GIAO HỮU
+0.686	0.500	0.160	Chá ng hàn H
+0.142	0.481	0.092	Thiên Phú miều
+0.142	0.469	0.047	Lộc Tôn
+0.454	0.430	0.068	H.73
+0.197	0.387	0.308	- Phủ Tướng triểu viên cách
+0.199	0.365	0.659	"Phủ Tướng triều viên cách", tức hai sao Thiên Phủ, Thiên
+0.127	0.342	0.733	Tướng hội chiếu cung mệnh. Thêm vào đó, cung mệnh cư Ngọ,
+0.131	0.320	0.727	Thiên Phú cư Tuất, Thiên Tướng cư Dần, là lấy kết cấu "Phủ Tướng
+0.129	0.296	0.382	triều viên" (Xem hình 74). Cổ ca nói:
+0.205	0.251	0.173	*M*#138.
+0.205	0.229	0.173	$*22^*f
+0.203	0.207	0.164	*KLI*#*
+0.201	0.184	0.109	Phiên âm:
+0.201	0.160	0.384	Mệnh cung Phú Tướng đắc câu phùng,
+0.203	0.137	0.335	Vô sát thân đương thị thánh quân,
+0.131	0.094	0.035	408
+0.468	0.098	0.391	TRUNG CHÂU TỪ VI BÂU SỐ - TAM HỢP PHÁI

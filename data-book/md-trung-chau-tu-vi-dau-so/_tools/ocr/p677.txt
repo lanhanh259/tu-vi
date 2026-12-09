@@ -1,0 +1,36 @@
+0.129	0.936	0.456	5.3. KĨ THUẬT LUẬN ĐOÁN ĐỊA BÀN
+0.205	0.890	0.655	Địa bàn tổng cộng có 14 chính diệu, về cách an, toàn bộ giống
+0.129	0.868	0.728	như thiên bàn, nhưng phép an sao Tử Vi hơi khác. Từ Vi của thiên
+0.129	0.844	0.728	bàn là lấy thiên can của năm sinh và ngũ hành Dần thủ để tìm nạp
+0.127	0.822	0.732	âm của cung mệnh, rồi lấy nạp âm ngũ hành để tra cục số, thì biết
+0.129	0.802	0.195	cung vị của Từ Vi.
+0.203	0.777	0.654	Ở địa bàn cũng vậy, chúng ta lấy thiên can của năm sinh và
+0.127	0.753	0.732	ngũ hành Dần thủ, nhưng không phải để tìm nạp âm của cung
+0.127	0.731	0.730	mệnh, mà là tìm nạp âm của cung thân. Do đó địa bàn lấy cung thân
+0.127	0.708	0.732	làm chủ. Sau khi tra được nạp âm của cung thân, chiếu theo phương
+0.129	0.685	0.690	pháp của thiên bản, căn cứ ngũ hành cục số để tìm cung vị Tử Vi.
+0.201	0.664	0.656	Sau khi đã biết địa bàn, bạn rất dễ xem xét được căn nguyên
+0.127	0.638	0.731	của thiên tính và bàn chất tiên thiên của mệnh tạo. Nhờ vậy chúng ta
+0.127	0.617	0.731	sẽ hiều tại sao rất nhiều người có địa vị cao quý trong xã hội nhưng
+0.127	0.593	0.731	họ lại có những hành vi nhỏ rất là hạ lưu. Đây là vì các sao của cung
+0.127	0.571	0.729	mệnh ở thiên bàn rất tốt, nhưng các sao của cung mệnh ở địa bàn
+0.127	0.549	0.731	tiên thiên lại không cao quý cho lắm. Trái lại, có rất nhiều người
+0.127	0.525	0.731	nghèo nàn hoặc không được hưởng một sự giáo dục tốt, nhưng họ lại
+0.127	0.501	0.733	có tư tường rất thanh cao và những hành vi rất đáng khâm phục.
+0.127	0.478	0.731	Đây là do các sao của cung mệnh ở thiên bàn phần nhiều là sao xấu,
+0.127	0.455	0.731	nhưng ở địa bàn lại có nhiều sao rất tốt cùng hội chiếu. Các sao ở địa
+0.127	0.432	0.733	bàn ũng vậy, cần phải chú ý xem chúng nhập miêu hay lạc hãm,
+0.127	0.408	0.623	sinh vượng hay tử mộ để phân biệt sự cao thấp của chúng.
+0.203	0.386	0.655	Xin đơn cử ví dụ, một người sinh vào giờ Ti, ngày 17, tháng 5,
+0.127	0.363	0.729	năm Quý Sứu, các sao ở địa bàn được bài bố như sau. (Xem hình 277)
+0.201	0.341	0.660	Trong sách Tử Vi Đấu Số giảng nghĩa bổ chú, Vương Đình Chi
+0.129	0.315	0.183	chú giải như sau:
+0.203	0.295	0.654	Lục tiên sinh chủ trương dùng "địa bàn" để tìm " căn nguyên
+0.129	0.272	0.728	tiên thiên", đây là điểm rất đáng chú ý, không phải là phát biểu của
+0.131	0.249	0.730	một người hiểu biết nửa vời, nhưng dùng "địa bàn" để tính "giao thể
+0.131	0.226	0.728	thời" thì Lục tiên sinh hoàn toàn không nhắc đến. Theo Vương Đình
+0.131	0.203	0.728	Chi, mỗi giờ sinh của một người có thể chia ra thành "tam bàn"
+0.133	0.180	0.728	thiên, địa, nhân; điều này cần phải căn cứ vào tổ đức để phân biệt,
+0.131	0.156	0.551	chứ không nhất định giới hạn trong "giao thế thời".
+0.475	0.089	0.384	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.133	0.078	0.035	682

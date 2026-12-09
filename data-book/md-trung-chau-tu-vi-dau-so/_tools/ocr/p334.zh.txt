@@ -1,0 +1,37 @@
+0.209	0.938	0.643	"Thien Dong, Thien Luong" d6ng d6, chi ve co nhieu ban be
+0.136	0.914	0.717	chinh truc, hoac nguoi dudi quyen trung thanh thi phan. Neu gap
+0.136	0.893	0.719	du tir sat tinh, hinh, hao, lai gap them Am Sat, Phi Liem, thi de bi
+0.136	0.871	0.719	thuoc cap ham hai, dan den kien tung: Bip Dia Khong, Dia Kiep thi
+0.136	0.848	0.238	chu ve pha tan hao tai.
+0.214	0.826	0.641	Thien Ding va Cur Mon, chi ve co nhieu hiEu Iam voi ban be
+0.136	0.802	0.719	hoac nguoi duoi quyen, hoac tro mat thanh thu. Thien Ding va Cy
+0.136	0.781	0.717	Mon hoi chieu voi Kinh Durong, Da Lathi cang nhieu thi phi tranh
+0.133	0.758	0.721	chap, kien tung. Thien Ding va Cu Mon gip Dia Khong. Dia Kiep，
+0.137	0.736	0.715	Am Sat, thi vi ban be hoac ngudi dudi quyen ma pha tai. Neu gp du
+0.136	0.713	0.719	tir sat tinh, cac sao hinh, ki, hao, chi ve giao du thi nhieu, nhumg chi
+0.133	0.690	0.719	la ban be qua duongi nguoi dudi quyen tuy nhieu, nhumg chi la tren
+0.136	0.668	0.507	danh nghia, doi nguoi khong tranh durgc co tich.
+0.209	0.626	0.160	（6） Liem Trinh
+0.211	0.601	0.643	Liem Trinh o cung giao hiru, chu ve nhieu ban be hoac nguoi
+0.133	0.580	0.719	duroi quyen, nhung chura chac co tro luc, can phai xem la nhap mifu
+0.133	0.557	0.476	hay lac ham va cac sao nao hoi chieu de dinh.
+0.211	0.534	0.643	Liem Trinh o cung giao hiru rat wa gip sao loc, bat ke la Loc
+0.133	0.512	0.721	Ton hay Hoa Loc, deu chi vE nho ban be tro luc ma kiem dugc tien，
+0.133	0.490	0.721	hoac nhd ngudi dudi quyen ma kitm tien. Du Liem Trinh lac ham，
+0.133	0.467	0.283	ciing chi giam bdt ma thai.
+0.211	0.445	0.641	Nhumg neu Liem Trinh Hoa Ki ma lac ham, con gip sat tinh，
+0.133	0.423	0.719	thi trai lai se chi ve vi ban ma pha tai. Neu Liem Trinh hoi Van Khic
+0.133	0.400	0.717	Hoa Ki, chi vE muon tien khong tra; hoi Tham Lang, chu vE bi ban
+0.133	0.379	0.717	be hoic ngudi dudi quyan du do, tham gia dau co, co bacma dan
+0.133	0.354	0.717	den pha tai; neu gip them Ham Tri, Dai Hao, Thien Dieu, thi bi du
+0.133	0.334	0.226	dd, vi sac ma pha tai.
+0.211	0.312	0.637	Neu Liem Trinh co Pha Quan, That Sat hoi chieu, lai gap Kinh
+0.135	0.288	0.715	Duong, Da La, Hoa Tinh, Linh Tinh, Thien Hinh, Dai Hao, Dia Kiep，
+0.133	0.266	0.715	Dia Khong, chi vE bi ban be hoac nguoi dudi quyEn lam lien luy ma
+0.133	0.245	0.717	pham phap. NEu Liem Trinh lai Hoa Ki, de xay ra tai hoa lao nguc.
+0.133	0.222	0.598	Gip Am Sat thi nen df phong ngudi dudi quyen ham hai.
+0.207	0.200	0.639	"Liem Trinh, Thien Tuong"dong d6, nEu Liem Trinh Hoa
+0.133	0.178	0.715	Loc, hoic co Loc Ton dong cung, lai dugc cat tinh & tam phurong hir
+0.133	0.155	0.713	chinh nang do, chi vE nho dugc ban be tro luc ma kha gis, holc
+0.133	0.111	0.232	KHAM THIEN GIAM BI CAP
+0.801	0.109	0.039	337

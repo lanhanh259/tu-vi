@@ -1,0 +1,28 @@
+0.346	0.919	0.346	• Cung vi tie nir cia cung thien di lap thai cuc la cung dien
+0.346	0.875	0.349	Xem hoat ding gizo te, cing co the xem lic o ben ngodi co
+0.308	0.855	0.385	hanh vi dao hoa hay khong （Lic lujn vE dao hoa thi cung tir ni Gal
+0.308	0.832	0.385	bieu cho nguoi tu6i tre, cung diin trach dpi bifu cho ngubi khs IGml
+0.305	0.810	0.033	tuon）.
+0.346	0.768	0.349	- Cung vi thi boch cia cung thitn di lfp thii cypc l cung phic
+0.305	0.746	0.031	dirc
+0.356	0.724	0.328	em mfnh tao thi vin Nic o ben ngoli hay Nic di xa, xem tir
+0.315	0.704	0.354	inh phSin diiu kitin tifn Iic 6 ben ngoli duoc mnit, tot xfiu thE'nal
+0.344	0.658	0.351	•Cung vi tht ach cia cung thitn di lip thai cyc la cung phu
+0.305	0.638	0.033	miu：
+0.349	0.616	0.346	Xem lic & ben ngoli hay 6 nol xa, iin tuong va cim nhin cia
+0.308	0.596	0.182	ngubi khic vE menh to th nia
+0.346	0.551	0.349	• Cung vi thien di cia cung thien di Lfp thai oyc la cung
+0.305	0.530	0.038	menk
+0.346	0.508	0.347	Xemn vifn cinbh nuong Lai va co hi cia mfnh to lic d ben
+0.305	0.485	0.042	ngoii..
+0.344	0.441	0.351	•Cung vi no boc cis cung thiln di lip thii cuc Bh cung huynh
+0.351	0.397	0.338	Ding de xem tinh trang giao s cis mfnh tao Iic o bin ngoal
+0.313	0.377	0.377	hay d noi xa）； xem trong quan hef giao tE o noi xa co cat hung hoi
+0.308	0.354	0.085	phuc gi khong
+0.333	0.311	0.362	-Cung vi quan lic aia cung thien di lip thai cvc la cung phu
+0.305	0.291	0.026	the：
+0.346	0.266	0.346	Xem vin thE xuat ngoal, cin ding dE xean Iic xuat ngoai co
+0.305	0.247	0.303	kitp s5igi khong, vicung vi quan lfe ha cung vikhi s5.
+0.344	0.204	0.349	- Cung vi ditn trach aia cung thitn di lip thli cpe la cung tir
+0.346	0.160	0.346	Xemn & ben ngoai c6 xiy ra su kifn "nhd ving gifiu mi nhan
+0.672	0.113	0.015	s9

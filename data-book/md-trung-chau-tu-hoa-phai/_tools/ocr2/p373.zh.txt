@@ -1,0 +1,34 @@
+0.305	0.918	0.387	（常從七級加空亡，成名愛隆 Tir Vi Thl Stt gin Khong Vong, i donh
+0.308	0.896	0.387	tau din）， y noi di nhat thoi co dups danh loi, e ring riit cufc cing chi
+0.308	0.874	0.385	con chit hu danl: nhung neu Ti Vi, That Sar gip cac hung tinh
+0.308	0.852	0.387	Kinh Duong, Di La, H6o Tinh, Linh Tinh, thi tini cia Thit Sht cing
+0.308	0.832	0.385	noi len, co the thanh ba chi dim nguvbi tim thuimg, dugc roi thi bil
+0.308	0.810	0.026	phs
+0.349	0.788	0.346	Cho nen "Tir Vi. That Str thi minh nttu duoc cht tinh phi
+0.308	0.766	0.385	tro, thuing thuing Ia ngubi thdog quyin dot bili, tinh todn ti ml，
+0.308	0.747	0.385	chib nio tot thi deh chb do, nhong giiu tinh abe ip. hittu cuimg.
+0.308	0.724	0.385	Nguii thude cach cuc nay Ioi ve khai sing mi khvo giir thanh qus，
+0.308	0.704	0.385	ing nghitm trong cufc sding thuc I thuong sh bl tinh trang truds
+0.308	0.680	0.082	siing sau luot
+0.346	0.641	0.346	4.1.4. Anh huing cia Ti Vi o cung quan He vh cung tai bech
+0.349	0.596	0.346	Trong 12 cung vi dia chi, chi hai cung Ti va Ngo la Tu Vi doc
+0.308	0.576	0.387	toa, chc cung vi con Iai Tir Vi dfu ding cung wil chinh tinh khic. Lic
+0.308	0.554	0.385	Tir Vi dong cung voi chinh tinh khkc, sike manh cia no di dE thay
+0.308	0.530	0.387	d5i menh cuc. Cho nin Iic Tir Vi roi vio cung quan lix tuong trung
+0.308	0.510	0.385	cho menh cuc cao thhp rit lh haru dung, oo the kifm che sft tinh vi/
+0.310	0.488	0.382	hoa gidi sao hung, chi dpo toln cuc, co sy trg gidp rat Ion ddi voi
+0.310	0.468	0.379	menh tao. Vi Tir Vi la chi vE quan We, nin ngubi c6 Tir Vinhip cuny
+0.308	0.444	0.305	quan ioc phin nhieu deu co chi lon, khi do hiin ngang.
+0.349	0.423	0.344	Ngubi moi hoe Ti Vi Diiu S5 thuing chi chi trong tinh chat
+0.308	0.401	0.387	cic sao toa thi cung minh, ma khing tim hifu thiu dho tinh chat cia
+0.308	0.379	0.387	chc sao d cung quan lfk va cung tai bech. Liy tnuing hop Tir Vi d
+0.308	0.357	0.385	cung Ti lh cung quan Iixc hay cung tai bgch Him vi du. Ngwti cung
+0.310	0.335	0.382	minh co Tie Vi va ngubi cung thi bech hay cung quan Ife co Tir Vi
+0.310	0.313	0.382	nhat dinh se co sin khsu cufc doi va nghe nghitp hoin toin khkc
+0.308	0.291	0.387	nhau, thai di lim vifc va tinh chuyin nghitp cia ngubi nay trong
+0.308	0.269	0.223	nghe nghiep cing se khing gi6ng nhau.
+0.349	0.247	0.344	Nguti cung quan iic o cung Ti la Ti Vi boa thi se khning phai
+0.308	0.227	0.385	Iih ngubi thitu lap truing, di nghe Ioi ngubi khis, cing khing ua
+0.308	0.205	0.387	chuyen dupc xu ninh, ma co yeu cfu apc cao dbi vdi bin thin. Cung
+0.310	0.185	0.385	quan Iie la thube Lanh vue tinh thin noi tai, cho nin Tir Vi o cung
+0.310	0.162	0.382	quan I6c la ngubi co tu tuing tinh cim cao thugng: day cing la tieu

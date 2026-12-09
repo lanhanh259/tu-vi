@@ -1,0 +1,35 @@
+0.216	0.920	0.572	van nay, hai nguoi ho se gip hifn tuong giong nhau. Pay Ia hai
+0.216	0.897	0.572	menh ban co that, nhimng su kien xay ra vao nam Mau Ti trong dgi
+0.216	0.875	0.572	vin 25-34 tu6i la rat co y nghia Hai ngudi ho khong quen biet nhau，
+0.216	0.853	0.494	hien tai deu o nuGe ngoai, va d hai nubc khacnhau, taisao？
+0.279	0.830	0.509	Menh bin la qug tich bieu thi tor luc sinh manh,bat diu cho
+0.216	0.808	0.572	din luic sinh menh.kit thuic, do la hifn tuyng cuoc doi cia mie
+0.216	0.787	0.569	nguoi. "Lai nhan cung" la tugng trung cho "tir cung" cia ngubi me，
+0.216	0.765	0.572	nai mot ngubi thanh hinh, thai.giso d cung phie dic, c cha me roi
+0.216	0.745	0.572	（cung phu mau） moi co cung menh. Nhumg nhat dinit la, khi cha me
+0.216	0.722	0.572	sinh ra "ban" roi thi cung menh va cung phu mu moi thinh lip, ldic
+0.216	0.700	0.572	chua c6 "ban" thi cung phu miu,va cung menh cang khong fon tai：
+0.216	0.678	0.569	diy Ih mot chi de tur turong trft hos, truy ain “lai nhan"，cia sinh
+0.216	0.657	0.572	menh. Con trong Ti Vi Diu S6 Ti Hoa phai, la chuyin githi thich
+0.216	0.633	0.572	hifn tuong tu hoa ［nam sinh］ va,tir hoa ［can cungl sinh ra song H6a
+0.216	0.612	0.569	Loc, song Hba Quyin, song Hida Khoa, Song Ki. O che cung khac
+0.216	0.592	0.572	nhau, sao A Hoa Loc Inim sinb］ lol tu Hoa Loc, Hoa Quyin （nim
+0.216	0.570	0.572	sinh］ lat tu Hoa Quytn, Hon Khoa ［nim sinh］ loi tu H6a Khoa, va
+0.216	0.547	0.569	Hoa Ki Inhm sinh］ Iai tur Hoa Ki, we xiy ra chc hien turong khfic nhau，
+0.216	0.525	0.569	vh do chinh Ih menh ban cua "ban"， mi khong phai cia ai khdc, vay
+0.216	0.502	0.327	khong phai l truy ctru "lai nhfn" sao？
+0.275	0.457	0.264	5.3.7. Song hoa tinh tinh cung
+0.275	0.415	0.509	Trong Bhc phair Ii Tinh Ti Hoa Tir Vi Dliu S6, co mot ka
+0.216	0.392	0.572	thuat goi la "Song hda tinh tinh cung” （hal sao hoa nlip vho cing
+0.216	0.372	0.572	mGt cung） （1% "tinh” Ia "cang Jic"）. Trong menh ban, chi o chc cung
+0.219	0.347	0.569	Ti Dan va Stru Mio moi co the cung can, cac cung vi con lpi deu co
+0.219	0.325	0.569	thien can khic nhau. Hai cung co cing thien can cac shau mot
+0.216	0.303	0.572	cung, phi Hoa Ki dong thoi nhap vho mot cung. goi la "Song Ki tinh
+0.216	0.282	0.572	cung". Neu khong phai H6a Ki ma la Hoa Loc, thi goi la "Song Lic
+0.216	0.260	0.413	tinh cung".Liy Hda Ki dg lam vi du thuyet minh：
+0.271	0.235	0.517	•NEu cung phu the phi Hoa Ki nhap cung phic dinc, cung tai
+0.216	0.213	0.572	bach cing phi Hoa Ki nhip cung phic dirc, day la Song Kj tinh cung
+0.216	0.190	0.572	phic dirc xung cung tihi bach. La y tuong： "nho nguoi. phoi ngiu mi
+0.216	0.170	0.572	duge tien"， thudc diem cat, ngubi phoi ngau co su tro giup menh tao
+0.219	0.147	0.208	ve phuong difn tfen bac.
+0.219	0.098	0.149	KHA3 THIEN BIAGH

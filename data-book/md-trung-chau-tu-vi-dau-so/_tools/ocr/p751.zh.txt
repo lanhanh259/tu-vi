@@ -1,0 +1,48 @@
+0.224	0.935	0.643	Cung sy nghitep Ii Thitn Luromng cung tai bach Ia Thien E6ng
+0.148	0.913	0.719	Hoa Quyfn Nhom hinh he nay, Thai Am H6a Loc thi toit hon Thien
+0.146	0.893	0.723	Co Hoa LAke, ket cfiu khh duong durimg chinh chinh. Cung tai bach la
+0.144	0.871	0.727	Thien D8ng Hoa Quyin, cing chi vE nguon tien tai 6n dinh: tay
+0.144	0.848	0.394	rring bm nen,vin nien &t de giau co.
+0.219	0.826	0.647	Cung su nghiep la Thien Lurong Rap Hda Loc. hodc "La
+0.142	0.803	0.729	tring diep"， rat thich hop vti nganh bao hifm. cong chim& v.v....
+0.142	0.781	0.727	neu lamn vifc trong chinh gidi thi de bi hai lo. vi vhy nen lam churcvu
+0.139	0.759	0.729	nho vE giam sat tai vu. ke hoach. Co dieu. cung phic durc la Cur Mon
+0.140	0.735	0.302	ham o "Thien La. Dia Vong"
+0.431	0.737	0.391	'，vi vay nbi tam khong durgc yen 6n.
+0.326	0.694	0.097	REN TRACH
+0.456	0.695	0.039	NOO
+0.505	0.695	0.088	S NGHIEP
+0.645	0.697	0.035	MLI！
+0.688	0.697	0.084	CIAO HET！
+0.819	0.698	0.043	THAN
+0.324	0.682	0.107	IAfe Trink Nink
+0.505	0.682	0.129	Thta Lawed nrmr
+0.324	0.669	0.125	Tette TatgMe
+0.140	0.626	0.074	PHL MAE'
+0.269	0.626	0.037	TH
+0.140	0.613	0.113	Ten Leaadt.
+0.138	0.557	0.051	MEAH
+0.271	0.557	0.039	MAO
+0.688	0.559	0.074	TATACH
+0.819	0.560	0.047	TAT
+0.136	0.545	0.131	Tae Aa hfe （LAc）
+0.688	0.546	0.094	ve shtr aiho
+0.136	0.493	0.084	NELPYHH DE
+0.273	0.494	0.037	DAN
+0.320	0.494	0.070	mtu Tiet
+0.454	0.496	0.105	S0U|TUNO
+0.834	0.495	0.033	HO1
+0.501	0.481	0.105	PuA Qrda mnks
+0.454	0.417	0.080	H.323
+0.207	0.375	0.668	Thki Am dbc toa, Hba Lic hai cung Mao hotc Dau, hbi
+0.129	0.350	0.745	Kinh Durong hay Di Lai cung su nghiep la Thifn Luong dec toa，
+0.127	0.328	0.747	d6ng d3 vdi Kinh Duong, hotc bi Kinh Durong va Da La hoi chitu；
+0.127	0.305	0.746	cung tai bach la Thhi Duong doc toa, dbi cung la Cu Mon Hba Ki.
+0.125	0.282	0.745	dbng de vof Eh La, hofc bi Kinh Duong va Da La hoi chieu. （Xem
+0.125	0.261	0.107	hinh 323）
+0.205	0.236	0.670	Do Thai Am Ha LAe va Thitn Ddng Hoa Quyin doi nhau，
+0.121	0.213	0.754	goi la "doc toa tmng hoi"， la ket cahiu khh tdt, tuy bon ba vat va，
+0.121	0.188	0.752	khbng caich nho c tsd glan hubng thu trong dbi ngubi, nhung
+0.119	0.166	0.754	menh tpo Lai chmn thlily vish diur va thda man，； lic van nien thuimng cho
+0.115	0.142	0.522	ring minkh dih sdng khdng utng phi kiep ngurdi.
+0.476	0.094	0.394	TRLNIG CHAU TU VI &AU BO •TAM HOR PHAI

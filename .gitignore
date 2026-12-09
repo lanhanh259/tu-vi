@@ -1,0 +1,10 @@
+.DS_Store
+# PDF >100MB, GitHub từ chối
+data-book/Tứ Hoá Phái - 1.pdf
+data-book/Tứ Hoá Phái - 2.pdf
+# Chỉ giữ lá h-dan
+ket-qua/*
+!ket-qua/h-dan/
+la-so/*
+!la-so/h-dan/
+node_modules/

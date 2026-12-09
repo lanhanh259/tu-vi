@@ -1,0 +1,35 @@
+0.207	0.936	0.657	*Tinh" cja sao la noi vE dic tinh rieng san co cia nd， "tinh”
+0.127	0.909	0.730	cua sao khi va cham voi hoan canh ben ngoai se nay sinh ra "tinh”
+0.129	0.886	0.734	Noi cach khac， "tinh" cia sao la noi ve su "ua gher" cia no dai voi
+0.127	0.863	0.736	Cung vi ma no bay deh, hay doi vti cac sao khac ma no gip. VE "tinh
+0.127	0.839	0.421	tinh cua cac sao" co hai diem can chi y：
+0.205	0.819	0.658	Thur nhat, hai tiet "Tinh chat co ban cua cac sao" va "Tom tit
+0.127	0.794	0.736	ve am durong ngi hanh hi ki" la can cir hai tai lieu khac nhau, cho
+0.127	0.772	0.735	nen trong do co vai cha khac nhau, nhumg khong nhieu. Ban doc
+0.125	0.748	0.740	dimg ngai, cir de do, cho khi img nghiem roi hay quyet dinh chon y
+0.125	0.724	0.047	nao
+0.201	0.702	0.664	Thir hai, hai tiet nay co mot diem then chot can phai hieu ro.
+0.123	0.679	0.739	Tuc la, gia thiet noi ve chinh dieu cia cung menh, sau do khi hanh
+0.121	0.656	0.745	vEa gap phai sao gi. se xuat hien tinh hinh the nao.Nhu nguoi co Tir
+0.123	0.633	0.737	Vi dong o cung menh, trong cung menh von co cac sao sat, khong.
+0.121	0.611	0.743	ldic van trinh di den cung vi Thai Am tpa menh, nhur vay khong the
+0.121	0.586	0.743	doan la tur tuong sieu thoat, ma phai doan la hay gio tro thu doan.
+0.123	0.563	0.742	Thai Am dong d cung menh cia dai han, thuong la dai han thir hai
+0.121	0.541	0.743	（hirc dai han tir mubi may tudi den hai muroi may tuoi）， la lic tu
+0.123	0.518	0.739	turong vE cuoc doi bat dau thanh hinh, vi vay can phai xem day la
+0.123	0.494	0.384	diem then chot trong lic luan doan.
+0.201	0.474	0.661	Tiet "tinh chat co ban aia cac sao" van tuan thi theo thoi
+0.125	0.448	0.737	quen cua ca nhan, do la lic hanh van co cha map mo. khong ro rang
+0.125	0.425	0.737	de gitr bi mat, xin ban doc lanh hoi mot cach tinh te ditm nay. Chi
+0.125	0.403	0.735	cain luru y cac nguyen tac vira thuat o tren, ban doc se biet durgc chan
+0.125	0.378	0.735	turong. Tom lai, day la phan co ban vE tinh tinh cia cac sao, di sau
+0.125	0.357	0.548	hon, ching ta se tim hieu d phan 2 cia bo sach nay.
+0.125	0.293	0.491	3.1.TiNH CHAT CO BAN CUA CAC SAO
+0.203	0.244	0.659	Trong Tir Vi Dau S6, co 14 sao t6i quan trong deu la cac chinh
+0.125	0.221	0.736	dieu cia tinh he Bac Dau hoic tinh he Nam Dau, cong them hai sao
+0.125	0.198	0.736	Thai Duong va Thai Am la chi tinh cia tinh he Trung Thien, cau tao
+0.125	0.174	0.735	thanh cac"ti hop tinh he" trong tinh ban. Do do goi la 14 chinh dieu.
+0.203	0.153	0.532	Ten goi cia 14 chinh dieu va phan thuoc nhur sau：
+0.285	0.132	0.435	Tir Vi la tinh chi cia Bac Dau, thuoctha.
+0.119	0.076	0.047	122
+0.474	0.083	0.386	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

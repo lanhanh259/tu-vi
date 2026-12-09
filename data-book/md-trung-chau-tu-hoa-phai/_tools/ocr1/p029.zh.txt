@@ -1,0 +1,37 @@
+0.275	0.920	0.513	• Tho: Chi ve "tin"， mau vang. Ve khai niem triet hoc, bitu
+0.219	0.898	0.572	thi cho hien tuong hba duc, sinh ra, dat am thap, la me nubi duong
+0.219	0.875	0.569	van vat, co tinh bao dung. Sau khi hoa thieu dot xong, ha nhiet.
+0.219	0.855	0.569	nguoi thanh tro, tirc la thanh tha, kim chon sfu trong tha （mo
+0.219	0.832	0.569	khoang sin）， moe can co th6 moi sinh tnuing dugc. Bat luin ban Jam
+0.219	0.812	0.569	visc gi lim nghe gi, trube tien cing phai tim cha dimg. d6 la dong
+0.219	0.788	0.565	thai thuoc tho. Bieu hien cua tho la khong cach nao phat tic. Trong
+0.216	0.767	0.572	nga hinh, th6 c6 tinh bi dong, can phai bi kich thich, n6 moi 16 ra
+0.219	0.745	0.569	bain tinh. Hat giong cin phai co thd, moi co the dam chti nay mim.
+0.219	0.722	0.450	Th6 dai bieu cho dong thai trung dung, cing la o gitra.
+0.275	0.700	0.513	Nguyen li nga hanh tuong sinh la thiy sinh moc, moc sinh
+0.219	0.678	0.569	hda, hoa sinh th6, th6 sinh kim, kim sinh thdy; con nguyen li nga
+0.215	0.657	0.573	hinh tuong khdc Ih thiiy khic hoa, hoa khsc kim, kim khse moc, moe
+0.219	0.635	0.201	khdeth6,th6 khhc thdy.
+0.275	0.610	0.509	• Kim: Chd ve "nghiad"， miu tring. Ve khai nifm triet hoc，
+0.219	0.588	0.569	bitha thi cho hien turong Ianh lio tieu dftu, cirong cuimg, bith dsi.Co
+0.216	0.568	0.569	tinh sfc ben, cuong arong, thu vho. Mang nhimg Jinh kifn roi rac
+0.219	0.545	0.569	rhp Lai thiinh phtim hoan chinh, Ia thuce kim; nurde blfhn thinh bang
+0.219	0.522	0.569	la dong thai thuoc kim; dich the nham thach gdp lanh cing Ial. caing
+0.219	0.502	0.565	Ih dong thaht thaoc kim lam phln chiin Ien tinh trang dang ludi
+0.219	0.478	0.565	biting, Iim vifc hay tri hodn, tinh thin ue ohl, cling Ia thc dong thuoc
+0.219	0.458	0.569	kimn; kim cing rdn co tde dong chl chch, mia thu thue vjt tiep rh.an
+0.219	0.437	0.569	khi-kim "sat phar teu ditu" mi din din kho heo, thu hoach nong
+0.219	0.412	0.167	san cing thufc kim！
+0.271	0.390	0.513	•Thdy: Chi ve "tri™， miu den. Ve khai niem triet hoc, bifu thi
+0.216	0.368	0.569	cho hitn tuong lanh lao, thanh quy, huGng xudng. Lic leo nai, dong
+0.216	0.347	0.569	thc len nii la thude hoa, con dong tac xuGng nai la thude thiy. Thiy
+0.216	0.325	0.569	cang tuong trung cho dong thai tur do va lue thaim vdo, co dinh
+0.216	0.303	0.569	huog ma khong co dinh tinh. Nube chily xift ra hurbng dong, mi
+0.216	0.282	0.572	chiy chim cham xudng hurbng nam, vi nude nhat dinh chay ve phia
+0.216	0.260	0.569	ha luru la thude dong thai cia thiy: nhumg Lsic nude phun Jen la
+0.219	0.238	0.565	thufc ding thdi ctia hda, lic nude roi tur do （thac nude） la dong thail
+0.216	0.218	0.565	thuoe thiy. Thiy dai bitu mia dong, cing doi bitu cho phuong bac.
+0.271	0.172	0.517	Quan he bitn hoa cia ngi hanh co hien turong sinh khic che
+0.216	0.152	0.115	h6a, nhu sau：
+0.216	0.102	0.022	30
+0.487	0.108	0.294	TRENG CHAUTU MDALSO-TTHOAPA

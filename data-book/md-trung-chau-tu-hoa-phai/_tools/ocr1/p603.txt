@@ -1,0 +1,28 @@
+0.212	0.918	0.405	tuyến, tuyển cử, dễ được bàu chọn, trúng tuyến.
+0.275	0.897	0.182	Thái Dương Hóa Kị:
+0.275	0.872	0.395	- Bất lợi đối với phải nam, phải nữ không hung.
+0.275	0.850	0.513	- Lúc Thái Dương Hóa Kị, cần phải chú ý "quan phi". Nẽu
+0.212	0.828	0.576	lưu niên đến cung phụ mẫu của đại vận có Thái Dương Hóa Kị [năm)
+0.216	0.805	0.569	sinh hay đại vận], trong lưu niên này căn phải chú ý họa "quan phi".
+0.212	0.785	0.119	(xem hình 33)
+0.297	0.675	0.037	THEN
+0.658	0.673	0.037	HI TH
+0.743	0.675	0.041	DAU
+0.428	0.633	0.152	Người sinh năm Gáp
+0.212	0.602	0.141	PLANTON MAO
+0.305	0.537	0.119	DẢN PHÚC DỨC
+0.755	0.538	0.026	101
+0.509	0.513	0.045	Thi Ảne
+0.219	0.505	0.056	TAU NICH
+0.357	0.505	0.067	DAI VAN"
+0.361	0.488	0.033	22-31
+0.643	0.488	0.033	2-11
+0.424	0.312	0.156	Người sinh năm Giáp
+0.651	0.282	0.059	HUANH DE
+0.651	0.260	0.052	rile Phi
+0.223	0.215	0.067	DIEN TRACI
+0.312	0.215	0.108	DAN PHEC DU
+0.223	0.203	0.063	6 Khic Kh
+0.364	0.203	0.056	SHa IP38
+0.476	0.157	0.063	1.350
+0.212	0.085	0.033	404

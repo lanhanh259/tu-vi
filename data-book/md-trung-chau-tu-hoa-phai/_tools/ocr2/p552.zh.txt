@@ -1,0 +1,35 @@
+0.349	0.918	0.349	Pha Quan Hoa Loc ahip curg guan Bk va chieu cung phu
+0.308	0.896	0.390	the nihip cung diin trach va chifu cung nir ni, nhip cung huynh de
+0.305	0.875	0.390	va chieu cung no bic, la y tugng: vo ching doi xur voi nhau y hop
+0.305	0.855	0.379	tim diu, tinh y hop nhau: con chi de thin cin, ban be tro luc nhitu.
+0.346	0.833	0.351	Pha Quin Hba Lic nhip cung menh, thich hop buin ban
+0.305	0.813	0.069	kinh doanh，
+0.346	0.790	0.351	Pha Quin Hoa Lic nhip oung quan lfc, cung tai bach, lag
+0.305	0.768	0.192	tuong: phat lao luc mot kiem tien.
+0.346	0.746	0.351	Phs Qusn Hbo Quyin, lh c6 turpng dich mi, nhip dst Ti Ms
+0.305	0.724	0.295	Din, Thin, Ti. Hot, thi tac dung dkh mi cing so ret.
+0.346	0.702	0.349	Phd Quin Hoa Quyfn rhip cung thin di xung cung menh，
+0.305	0.680	0.231	Ia y tuong: cufe doi vat va bin ba nhkfu.
+0.346	0.660	0.351	Phd Quan Hoa Ki lh sao chi vE tfn hao, nhip cung luc thin
+0.305	0.636	0.203	chu vE trong Iuc than co ngubi mat.
+0.346	0.614	0.349	Phd Quan H6a Ki nhip cung quan Ifc, xung cung phu the, la
+0.305	0.594	0.390	y turong: vg chong khong hop nhau, bat loi doi voi ngubi phoi nghiu，
+0.305	0.572	0.185	kh6 s5ng voi nhau dein bec dfu
+0.346	0.549	0.351	Phs Quan Hos Kj nhip cung tit ach, xung cung phu mlu, do
+0.308	0.527	0.390	Phs Quin khong chi vE tnuing boi, cho nin khbng Ien quan din
+0.308	0.505	0.208	cha me, chi xdy ra viin dE ve vin thu.
+0.346	0.483	0.351	Phd Quin H6a Ki nhip cung no bfc, lh g tuong: khong c6 trg
+0.305	0.460	0.321	thi dkc lurc, bon bee hay ding su khong cach nio try ghip.
+0.346	0.436	0.349	Tuong o nguot: nhin vien thic diy tieu thu. quin nhin, cinh
+0.308	0.418	0.128	sdt, vin thi. miu dich.
+0.346	0.392	0.185	Tuvng o sur vife bin ding Ion.
+0.349	0.374	0.164	Tuong o vit ti ke hing hoa.
+0.349	0.350	0.256	Tugng o dat: thi tnuing thirc an, tifm tap hda.
+0.349	0.330	0.231	Tugng o benh: tai nan c6 "huyet quang".
+0.349	0.308	0.082	Mau sic: den|
+0.349	0.266	0.146	5.1.15. Ta Phy, Hiru Bit
+0.349	0.222	0.346	Ta Phu la Miu tha, thubc duong, la tro tinh cia BSc Diu, la
+0.305	0.199	0.392	than phi ho, giup do, hda khi Lam "Venh"， la ngubi 6n hda, thong
+0.308	0.178	0.387	minh, gibi giang, linh hoat, kheo Vo, con Hinu Bjt la Qug thiy, thudc
+0.305	0.158	0.390	Sm, la trg tinh cia Bhc Diu, lh thiin phi ho. gidp do, hoa khi lam
+0.305	0.109	0.023	$52

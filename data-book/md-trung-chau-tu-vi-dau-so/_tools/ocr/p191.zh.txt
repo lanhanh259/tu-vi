@@ -1,0 +1,38 @@
+0.242	0.932	0.642	NFu "Vi Khuic, That Sat" cua cung menh hGi hop voi Hba
+0.166	0.908	0.720	Tinh, Linh Tinh, Kinh Duong, Da La, Dia Khong, Dia Kiep, sao hinh，
+0.164	0.886	0.720	thi nen gia nhap quan doi hay canh sat hoic la cong tac bao an. NEu
+0.162	0.864	0.722	sat tinh qua nhieu, chi vE lam do te. Neu co van tinh, hoac gap Hba
+0.164	0.840	0.722	Loc, Hoa Quyen, Hoa Khoa, th thich hop lam bacsi ngoai khoa: gip
+0.162	0.820	0.542	Liem Trinh Hoa Ki, thi thich hop theo khoa phu san.
+0.238	0.797	0.647	Neu "Vi Khic, That Sar" co cac sao sat, hinh ma gip Loc
+0.158	0.774	0.524	Ton, Thien Ma, thi trai lai, nen lam an kinh doanh.
+0.236	0.752	0.318	Ni menh "Vi Khuic, That Sar"
+0.539	0.755	0.348	"，nen lay chong I6m hom minh it
+0.158	0.728	0.119	nhat 8 tudi.
+0.230	0.706	0.657	"Vi Khic, That Sar d cung menh cia dai han hoic lununien，
+0.154	0.683	0.731	chu ve co bieh dong thay ddi lon, cat hay hung can phai xem cac sao
+0.154	0.661	0.731	hoi hop de dinh. Neu Hoa Ki thi bi dinh chirc vu, co nguy co va ng
+0.154	0.638	0.706	hay sap tiem: BAp sat tinh thi gap trac tro, hoac sirc khbe khong tot.
+0.226	0.593	0.489	•Vi Khic doc tpa d hai cung Thin hoac Tuat
+0.228	0.569	0.659	"Vi Khiic, Tham Lang" hbi chieu 6 hai cung Thin hoic Tuat，
+0.146	0.547	0.741	chc nao hei hop chi yiu tuy giong nhu"Vi Khic,Tham Lang” dong
+0.150	0.525	0.737	ae d hai aung Siru hotc Mi; nhug do khong gip Pha Quan, nen
+0.150	0.502	0.737	tinh chat co chd augc chi thitn. VE phurong difn tinh cach cing Ban
+0.150	0.478	0.737	gidng nheu, tic tniy tinh clng thang thAn ma hao sang, con co tai
+0.148	0.455	0.739	nghe; nhung vE phurong difn canh ngo thi lai chi trai qua mot it song
+0.148	0.432	0.741	glb, trhc tro roi dugc thuan Ioi toai y, dong thoi tai nang da durgc
+0.146	0.409	0.550	ngubi ta trong dung, vi vay thanh tyu cing kha tot.
+0.224	0.385	0.663	Nhumg khd Va Khic gip Lic Ton, thi giong vbi ngudi an
+0.146	0.363	0.743	menh & hal cung Siru hoac Mii, ee da bitn thanh tuy tu ty loi, chi nghi
+0.141	0.342	0.154	dEn ban than.
+0.218	0.314	0.669	Va Khic d hai cung Thin hogc Tuat la nhap "Thien La, Dia
+0.139	0.292	0.748	Vong"， thong thubng chi vE cham phat. Ca nhan ndi： "Vi Khiic Bp
+0.138	0.268	0.749	Tham Lang tubi tre bat lpi.”（或曲金贪狼，少年不利Vi Khiic hpi Tham
+0.131	0.243	0.756	Lang, thitt nien blt Lo）； con noi： "Vi Khic cu cung M6.30 tudi mti
+0.129	0.220	0.758	phat phic."”（或曲基中屬，三十才发福 Vi Khic me trung cu, tam thap
+0.127	0.197	0.760	tdi phat phic）； tirc Ih chfmn phat. O xa hai hien dai, su nghiep thuong
+0.123	0.173	0.766	phat trf hon thdi xua, tuBi oo thf phat dat cing co kha nang keo dai
+0.117	0.148	0.770	cham hon. Theo kinh nghiem cia Vurong Dinh Chi, co tha keo dai
+0.113	0.125	0.462	ten A0 ndi moi co thanh tnu vimg vang.
+0.103	0.072	0.041	I9
+0.476	0.074	0.409	TRUNG CHAU TU VI DAU BO-TAM HOT PHAI

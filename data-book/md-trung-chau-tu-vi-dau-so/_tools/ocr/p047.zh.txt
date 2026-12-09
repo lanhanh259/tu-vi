@@ -1,0 +1,53 @@
+0.199	0.897	0.056	Thang 4
+0.388	0.904	0.057	Thangs
+0.579	0.910	0.055	Thang6
+0.772	0.914	0.056	Thang7
+0.329	0.851	0.043	THIN
+0.774	0.847	0.055	Thing 8
+0.201	0.833	0.055	Thing 3
+0.331	0.786	0.041	MAO
+0.885	0.792	0.033	TUR
+0.776	0.781	0.055	Thang9
+0.203	0.768	0.056	Thang2
+0.335	0.721	0.039	DAN
+0.522	0.724	0.041	SUU
+0.737	0.728	0.023	Ti
+0.895	0.725	0.023	10
+0.203	0.703	0.055	Thang1
+0.392	0.707	0.064	Thang 12
+0.583	0.711	0.064	Thiang ！！
+0.778	0.714	0.062	Thuang 10
+0.550	0.634	0.051	H.4
+0.277	0.589	0.651	Vi du nhu thang ba, gio Ti. Thang gieng o cung Dan, thang
+0.199	0.563	0.422	hai d cung Mao, thang ba d cung Thin.
+0.277	0.541	0.657	Dem nghich: Gio Ti & cung Thin, gio Siru d cung Mio. gio
+0.199	0.517	0.734	Dan & cung Dan, gio Mao d cung Siru, gio Thin & cung Ti, gio Tio
+0.199	0.492	0.419	cung Hoi; vay cung menh d cung Hoi.
+0.279	0.469	0.651	Dem thuan: Gio Ti o cung Thin, gid Siru d cung Ti gio Dino
+0.199	0.446	0.733	cung Ngo. gio Mao d cung Mui, gid Thin & cung Than, gio Ti b cung
+0.201	0.422	0.528	Dau; vay cung than den cung Dau. （Xem hinh 5）
+0.357	0.379	0.025	TI
+0.526	0.379	0.041	NGO
+0.725	0.378	0.037	MUI
+0.891	0.382	0.037	THAN
+0.209	0.366	0.055	Thang 4
+0.398	0.366	0.055	Thang S
+0.587	0.364	0.055	Thang 6
+0.780	0.365	0.057	Thang 7
+0.337	0.318	0.045	THIN
+0.778	0.314	0.145	CUNG THAN DAU
+0.209	0.303	0.055	Thang 3
+0.780	0.299	0.060	Thdng 8
+0.339	0.251	0.041	MAO
+0.893	0.253	0.039	TUAT
+0.211	0.238	0.055	Thang2
+0.780	0.234	0.057	Thang9
+0.343	0.188	0.037	DAN
+0.530	0.185	0.041	SUT
+0.211	0.175	0.056	Thang！
+0.772	0.182	0.109	CUNG MENH
+0.396	0.173	0.066	Thing 12
+0.587	0.169	0.064	Thang 1I
+0.780	0.168	0.066	Thing 10
+0.552	0.110	0.051	H.5
+0.203	0.064	0.243	KHAM THIEN GIAM BICAP

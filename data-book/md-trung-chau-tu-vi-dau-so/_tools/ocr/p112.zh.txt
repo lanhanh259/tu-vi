@@ -1,0 +1,38 @@
+0.205	0.935	0.651	Liem Trinh dong do voi That Sat, gip cac sao sat, ki, hinh, thi
+0.129	0.913	0.473	nhan than l6 hung quang, hoic mat co tia do.
+0.205	0.891	0.653	Liem Trinh co Pha Quan ding do, chi ve thieu tinh nhan nai，
+0.129	0.866	0.205	nhan thain bat dinh.
+0.201	0.845	0.131	- Thien Phi
+0.203	0.823	0.653	Sac mat vang trang. Thien Phi dong do voi Liem Trinh, chi
+0.129	0.799	0.729	vE da tha den. Khuon mat phan nhieu hinh vuong hoac vuong dai，
+0.129	0.775	0.727	co khi mat vuong ma hoi kem tron; than nguoi hoi map, tuoi gia se
+0.129	0.751	0.727	phat phi; than nguoi vira hoac cao; ngu quan doan chinh, tam tinh 6n
+0.129	0.729	0.727	hoa trung hau, co nghi Iuc,nhumg thieu luc xung kich, la nguoi co
+0.129	0.708	0.396	the hoc hanh nhieu, bao thi, cain than.
+0.205	0.685	0.653	Anh mat dep trong, nhumng khong diem le. Neu hoi hop voi
+0.127	0.664	0.437	cac sao sat, ki, hung, thi anh mat bat dinh.
+0.203	0.639	0.540	Nir menh Thien Phi, mui phan nhieu hinh tii mat.
+0.201	0.618	0.111	-Thai Am
+0.203	0.595	0.655	Saic mat xanh trang, hoac hoi kem xanh vang; neu Thai Am o
+0.129	0.570	0.370	cung lac ham, thi sic mat xanh den.
+0.203	0.547	0.653	Khuon mat phan nhieu hinh tron, hoac dai tron ma hoi kem
+0.129	0.523	0.076	vuong.
+0.203	0.501	0.653	Tinh phain nhifu tinh hudng noi, nhung thong minh nhay
+0.129	0.478	0.727	ben, ua tinh toan, nhieu lo nghi. Ve be ngoai doan trang, on hba, than
+0.129	0.458	0.150	sac thanh nha.
+0.203	0.432	0.657	NEu Thai Am gip cac sao dao hoa, thi nhan thain say dam，
+0.129	0.411	0.686	hoic co anh mat difm Ie, tuc goi la "dao hoa nhan" （mat da tinh）.
+0.203	0.386	0.653	Thai Am hoi hop vai Van Xuong, Van Khic, chi ve ngi quan
+0.131	0.365	0.667	tuain ti thanh ki, nhung nhan than de thanh hoi hot, hieu dong.
+0.200	0.343	0.144	-Tham Lang
+0.205	0.318	0.656	Sic mat xanh trang, hoic xanh vang. Khuon mat dai tron，
+0.131	0.296	0.273	hoic tron vuong l6 xuong.
+0.205	0.273	0.651	Tham Lang nhap mieu thi than ngudi day din, cao to; neu
+0.131	0.250	0.729	Tham Lang d cung ham, thi than ngudi nho, giong nbi cao ma to，
+0.131	0.227	0.290	nhumg tinh tinh bat thurong.
+0.207	0.204	0.651	VE phuong din tinh cach, thong thuong deu chi vE co miu
+0.131	0.180	0.729	sau xa, yeu ghet vo dinh, lam vifc nong voi, khong chiu yen tinh，
+0.131	0.160	0.312	thich ding tieu xao, thi doan.
+0.207	0.137	0.653	Nguoi cd Tham Lang thi menh, phain nhieu deu co so thich
+0.129	0.091	0.041	116
+0.466	0.090	0.392	TRUING CHAU TU VI BAU SO- TAM HOP PHAI

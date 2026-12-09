@@ -1,0 +1,36 @@
+0.305	0.919	0.387	gip nguoi sinh nim Nhim hojc Quj. H6a Ki nhip cung menh, la y
+0.305	0.897	0.387	turgng: thich hop Lam an bing tin mnat. lamn an bing nghE tay trai，
+0.305	0.877	0.382	hofc lsy nghe thust, triet hoe, vin chuong lam con duing phit trien
+0.346	0.855	0.344	Tham Lang nhap cung tai bpch, kitin ten bing nghe tay tra
+0.308	0.833	0.385	trong Lanh vuc nghe thuat: truoc 30 fuos tien den tien di, sau 30 tuoll
+0.305	0.811	0.079	mdi gite duge.
+0.346	0.790	0.346	Tham Lang nhap cung quan ioc. phan dau gian kho, trude 30
+0.305	0.771	0.387	tu6i van trinh khong tok sau 30 tusi din din chuytn bith theo
+0.346	0.726	0.346	Tham Lang nhap cung cung difn trach hay cung tir na, trube
+0.305	0.704	0.387	30 tuoi, difn trach vai "kh5 wi （kho） khong the phat som, phat som
+0.305	0.682	0.387	at se phid tain, sau 30 tu6i tudi din din chuyfn bitihn wot， “khG vi
+0.305	0.662	0.110	（kho） moi git duoc
+0.346	0.640	0.346	Thuam Lang Hoo Lc nhip cung menh, chi ve tien tli, tuail
+0.305	0.618	0.087	tho va dao hoa.
+0.346	0.596	0.346	Tham Lang Hoa Lc nhip cung phic dirc hay cung tat ich, la
+0.305	0.576	0.387	夕 tuong: keo dai tudi tho gili nguy, nhung cing chi vE tinh duc kha
+0.305	0.554	0.036	manh
+0.344	0.530	0.349	Tham Lang Hoa Lc nhip cung quan If, cung tai bgch, lh y|
+0.305	0.510	0.128	turong: kitim dupe tien
+0.346	0.487	0.349	Tham Lang Hoa LAc cing cho ve "thuen tal" （Nic tEn thu
+0.305	0.465	0.387	niap khang thuriog xuytr）， ho co tinh dsiu co （con Vi Khic E
+0.305	0.443	0.387	“chinh tai" （tien thu nhip chinh thi. phai dua vao cong vifc Lam anl
+0.305	0.423	0.141	chinth ding dE kiim ten
+0.346	0.402	0.349	Tham Lang thude thiy. cho nin khi Hba Lic nhip cung
+0.305	0.380	0.387	menh, cung thien di, cung tir ni, hay cung ditn trach, la g tuong: l
+0.305	0.359	0.387	ngubi thong minh, thong dot nhin tinh, giau kinh nghitm xir the）
+0.305	0.337	0.390	nirip cung no boc, la y tung: khing khit hitu khich, vi tuomng la
+0.305	0.315	0.129	mang tien cho ban be：
+0.354	0.293	0.331	ham Lang Hba QuyEn nhip cung menih, la nguoi co chag
+0.313	0.274	0.374	hong ua bi ngubi khhc chi huy hay difu khith cing thich chitl
+0.307	0.250	0.111	quyen via lim keci
+0.346	0.226	0.349	Tham Lang H6a Quyin nhip cung quan loe hojc cung aai
+0.308	0.204	0.387	bech, la y turpng: sang lip co nghitp, co xung Ipc manh va y thic
+0.308	0.182	0.056	phan diu
+0.346	0.160	0.349	Tham Lang Hba Quyin nhip cung iit ach hobc cung phic
+0.669	0.113	0.021	$43

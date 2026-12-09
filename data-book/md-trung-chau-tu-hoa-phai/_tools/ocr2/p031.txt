@@ -1,0 +1,32 @@
+0.300	0.919	0.279	1.6. PHÂN BIỆT NGÃ CUNG VÀ THA CUNG
+0.341	0.875	0.346	Liên quan đến văn đẽ phân biệt "ngã cung" và "tha cung", có
+0.300	0.854	0.118	mãy thuyết như sau:
+0.341	0.832	0.349	- Các cung mệnh, tài bạch, tật ách, quạnh lộc, điên trạch, phúc
+0.300	0.810	0.226	đức, là "ngà cung", còn lại là "tha cung".
+0.341	0.785	0.349	- Các cung mềnh, huynh đệ, tài bạch, tật ách, quan lộc, điện
+0.300	0.766	0.233	trạch, là "ngà cung" , còn lại là "tha cung".
+0.338	0.746	0.351	- Các cung mệnh, thi bạch, tật ách, quan lộc, điên .trạch, là
+0.300	0.724	0.190	"ngã cung", còn lại là "tha cung".
+0.341	0.702	0.349	- Các cung mệnh, tài bạch, quan lộc, điên trạch, là "ngà)
+0.300	0.680	0.156	cung", còn lại là "tha cung".
+0.341	0.636	0.349	Các thuyết trên đều lí lễ riêng, nhưng trong thực tế khiến cho
+0.300	0.616	0.238	người mới học không biết theo thuyết nảo.
+0.341	0.594	0.349	"Ngà cung" và "tha cung" có liên quan đến việc vận dụng
+0.300	0.571	0.387	quan hệ đối đải nhau, cho nên mới chia ra "ngà cung" và "tha cung".
+0.300	0.551	0.387	về nguyên tắc, lúc dùng để luận đoán tải quan, lục thân mới dùng.
+0.300	0.529	0.131	còn lại thì không dùng.
+0.341	0.507	0.349	Lấy cung đễ nói, đại khái chía ra "sáu cung nội" và "sáu cung
+0.300	0.485	0.390	ngoại", "sáu cung nội" là các cung mệnh, tải, quan, tật, điên, phúc, 15
+0.300	0.463	0.387	"ngã cung": "sáu cung ngoại" là huynh, phu, tử, di, nô, phụ, là "tha)
+0.341	0.421	0.349	Nhưng có đặc biệt cân chú ý là, luận về bán thân mệnh tạo.
+0.300	0.399	0.390	thì các cung mệnh, tài, quan, điên (tức "1", "5", "9", "10°) là cung số
+0.297	0.375	0.408	sinh; ngoài ra, luận về lục thân thì các cung mệnh, huynh, phu, tử •
+0.297	0.355	0.203	(tức "1", "Z".3, "4") là cung số sinh.
+0.341	0.333	0.290	Tại sao các cung "1", "5". "9*. "10" là cung số sinh?)
+0.341	0.311	0.349	Muốn bản về văn để này, trước tiên chúng ta phải biết phân
+0.297	0.291	0.392	biệt các cung chức, thông thường các cung chức được phân loại như
+0.338	0.247	0.349	- Các cung lục thận: cung mệnh, cung huynh đệ, cung phu
+0.300	0.229	0.249	thể, cung từ nữ, cung nó bộc, cùng phụ mẫu.
+0.338	0.205	0.349	- Sầu cung dương: cung mệnh, cung phụ thê, cung tài bạch,
+0.300	0.184	0.249	cung thiên di, cung quan lộc, cung phúc đúc.
+0.297	0.140	0.079	THIÊN CƠ LEỆN

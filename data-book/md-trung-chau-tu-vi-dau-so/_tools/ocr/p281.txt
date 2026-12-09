@@ -1,0 +1,36 @@
+0.214	0.937	0.641	Thiên Tưởng hội tứ sát, còn gặp Tả Phụ, Hữu Bạt, chủ về ba
+0.138	0.916	0.717	đứa con đầu dễ bị mất, nhị phòng hay kế thất sinh con trai thì đõ
+0.137	0.893	0.411	hơn, nhưng con đầu vẫn dễ bị sinh non.
+0.211	0.871	0.643	Thiên Tướng gặp tam cát hóa Quyền Lộc Khoa, có Thiên
+0.138	0.847	0.717	Khôi, Thiên Việt, Tả Phụ, Hữu Bật, Thiên Phú hội chiêu, chủ vẽ có
+0.136	0.826	0.458	năm con trở lên, con cái nhân từ hiểu thuận.
+0.211	0.804	0.643	Thiên Tướng rất sợ gặp sát tinh, chủ về xin con nuôi, hoặc có
+0.136	0.781	0.312	con dòng thứ, có con rê trước.
+0.209	0.738	0.187	(12) Thiên Lương
+0.209	0.715	0.645	Thiên Lương nhập miếu ở cung tử nữ, hội chiếu các sao Tả
+0.133	0.694	0.721	Phụ, Hữu Bật, tam cát hóa, Thiên Vu, Ân Quang, Văn Xương, Văn
+0.133	0.670	0.721	Khúc, Thiên Khôi, Thiên Việt, chủ về con cái thông minh, đa tài, làm
+0.133	0.649	0.667	việc có nguyên tắc, tính tình thẳng thắn, tâm từ, có thể phú quý.
+0.207	0.625	0.649	Thiên Lương miếu vượng, chủ về có hai con; hãm địa, chủ về
+0.131	0.603	0.123	có một con.
+0.207	0.581	0.585	Thiên Lương ở cung tử nữ, phần nhiều có con gái trước.
+0.207	0.558	0.649	Thiên Lương gặp Tả Phụ, Hữu Bật, Văn Xương, Văn Khúc,
+0.133	0.536	0.444	Thiên Đồng, có một đứa con trai dòng thứ.
+0.207	0.513	0.647	Thiên Lương thủ cung tử nữ không nên gặp sát tinh, chủ về
+0.131	0.492	0.723	có con trai sớm thì khắc. Lại gặp Địa Không, Địa Kiếp, chủ về mất
+0.131	0.468	0.721	hết con, có nguy cơ tuyệt tự. Thiên Lương có Hóa Kị hội chiếu, chủ
+0.131	0.447	0.343	về con cái nhiều nạn tai tật bệnh.
+0.205	0.423	0.517	Thiên Lương, Thiên Cơ, chủ về sinh non, hai con.
+0.205	0.382	0.142	(13) Thất Sát
+0.205	0.356	0.647	Thất Sát thủ cung tử nữ, nhập miếu hoặc thừa vượng, gặp Tả
+0.131	0.334	0.725	Phụ, Hữu Bật, Thiên Khôi, Thiên Việt, Văn Xương, Văn Khúc, chủ về
+0.131	0.312	0.267	con cái có thể hưng thịnh.
+0.207	0.290	0.649	Thất Sát thủ cung tử nữ chủ về cô độc, nên sinh gái trước,
+0.131	0.267	0.136	sinh trai sau.
+0.205	0.246	0.649	Thất Sát miếu vượng hội cát tinh, chủ về có một con trai; ở
+0.131	0.223	0.723	cung bình nhàn, có một con trai nhưng là phá gia chi tử; ở hãm địa
+0.133	0.201	0.335	mà gặp sát tinh, chủ về tuyệt tự.
+0.201	0.179	0.651	Thất Sát chi ưa đồng độ với Từ Vi, chủ về có ba con, mà còn
+0.133	0.158	0.109	hiếu thảo.
+0.129	0.108	0.043	284
+0.468	0.113	0.384	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

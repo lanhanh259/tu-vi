@@ -1,0 +1,31 @@
+0.216	0.920	0.390	thu cung menh o cung Nham Dan （im tur cuc）
+0.275	0.898	0.517	Ti hoa cua nim Nham la: Thien Luong Hba Lic （d cung no
+0.216	0.877	0.576	boe, la cung Dinh Mui）， Tir Vi Hoa Quyin （6 cung menh, la cung
+0.216	0.853	0.572	Nham Din）， Ta Phu Hoa Khoa （0 cung tai bach, la cung Canh Tuat），
+0.216	0.833	0.550	Va Khic H6a Ki （cung tai bach, la cung Canh Tuat）. （Xem hinh 42）
+0.372	0.770	0.052	WiaTuoe
+0.320	0.725	0.097	THIN| Kim ah cu
+0.747	0.725	0.033	DAL
+0.647	0.655	0.134	WBE TUAT
+0.216	0.595	0.045	MENI
+0.316	0.595	0.112	DAN HUYNH DE
+0.625	0.595	0.059	TI TUN
+0.751	0.595	0.030	HOT
+0.651	0.582	0.059	nutues
+0.275	0.482	0.513	Etn doi vin thir hai： （14-23）， Iky Thai Am d cung Quy Mio
+0.216	0.458	0.572	Lim "dung"， tic Ih menh tqo mo rong pham vi cta cung menh, tiep
+0.216	0.437	0.572	nhin nhing hifin tugng do cic sao trong cung Quy Mio sinh ra （do
+0.216	0.413	0.572	la tinb hinh truong thanb va nhing gi phai tra gid）. Trong cung Quy
+0.216	0.393	0.572	Mio thay Thai Am tw H6a Khoa, Thien Hink nhung cung Quy M5o
+0.216	0.372	0.572	h cung phu mlu ciarthien bin, cling Ia cung chi vie khoa cir cong
+0.216	0.348	0.572	danh. Cung phu mndu thly Thai Am tu H6a Khoa va Thien Hinh, la
+0.216	0.327	0.572	chu vi loc hinh khong tinbh chuyin, ma con de pham phap （vi tien
+0.216	0.305	0.572	mna chu6e hoa）. Vi"tha cung" tu hoa la"thieu"， "khitm khuyee"， cho
+0.216	0.283	0.572	nen lucicung phu mau tur H6a Khoa, la thieu vin hoc hanh sang sua
+0.216	0.260	0.572	（cung phu mau la cung vi quang minh）， do la g tuong: thanh tich hoc
+0.216	0.238	0.572	tsp khong t6t, vin thi cir kem, qud trinh di hoc cang c the bi dir
+0.216	0.217	0.572	doan roi tiep tuc, khong dugc thujn lpi toai g. hojc phai thi lai, nghi
+0.216	0.195	0.569	hoc... tuong lai cing co the hoc ma khong vin dung dugc. Cho nen
+0.216	0.173	0.442	menh tao vao dai van thu hai viec hoc hanh khong tot
+0.271	0.150	0.513	Ngoii ra, can cung Quy Mio khien Pha Quan Hoa Loc 6 cung
+0.216	0.098	0.030	686

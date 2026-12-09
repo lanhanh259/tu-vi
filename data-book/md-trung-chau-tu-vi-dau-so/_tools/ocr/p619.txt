@@ -1,0 +1,32 @@
+0.205	0.937	0.160	- Nguyên văn:
+0.209	0.916	0.310	**7*97*x*Rp#1
+0.209	0.896	0.565	Kĩnh Dươg Ti Ngo mào dậu, phi yếu chiết hic hình thiamg.
+0.203	0.870	0.146	- Dịch nghĩa:
+0.207	0.850	0.660	Kinh Dương ở các cung Ti, Ngọ, Mão, Dậu, không yếu mạng
+0.125	0.825	0.232	cũng bị hình thương.
+0.203	0.802	0.119	- Chủ giai:
+0.205	0.781	0.664	Kinh Dương ở bốn cung Tí, Ngọ, Mão, Dậu là hãm địa;
+0.125	0.759	0.441	nhưng khẩu quyết này nói hơi quá đáng.
+0.199	0.711	0.163	- Nguyên văn:
+0.205	0.690	0.240	**i**+,*r*#.
+0.201	0.666	0.466	Kinh Dương phùng Lực Sĩ, Li Quảng nan phong.
+0.199	0.642	0.148	- Dịch nghĩa:
+0.203	0.621	0.491	Kinh Dương gặp Lực Sĩ, Li Quảng khó phong.
+0.201	0.595	0.119	- Chủ giải:
+0.205	0.575	0.662	Câu này hơi vô lí, vì phàm là dương nam, âm nữ thủ mệnh ở
+0.125	0.552	0.376	cung Tứ Vượng ắt sẽ gặp cách này.
+0.199	0.504	0.164	- Nguyên văn:
+0.205	0.483	0.179	*FE*.5**m.
+0.203	0.459	0.279	Dương Đà giáp Kị vi bại cục.
+0.199	0.435	0.146	- Dịch nghĩa:
+0.203	0.414	0.561	Kinh Dương, Đà La giáp Hóa Kị là cách cục thất bại.
+0.199	0.390	0.119	- Chú giài:
+0.201	0.367	0.489	Không chi cung mệnh, mà vận hạn cũng vậy.
+0.199	0.320	0.162	- Nguyên văn:
+0.203	0.299	0.265	***#.#*6x*1
+0.201	0.275	0.503	Dương Linh tọa mệnh, lưu niên Bạch Hồ tai thương.
+0.197	0.251	0.150	- Dịch nghĩa:
+0.201	0.228	0.669	Kinh Dương, Linh Tinh tọa mệnh, lưu niên có Bạch Hồ, chủ
+0.119	0.205	0.267	về nạn tai, hình thương.
+0.197	0.182	0.123	- Chú giải:
+0.199	0.161	0.667	Lưu niên đến cung mệnh của nguyên cục, có cá Bạch Hồ đến.

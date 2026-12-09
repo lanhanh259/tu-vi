@@ -1,0 +1,36 @@
+0.303	0.918	0.387	phai "trim" thien ha, khitn cho chit luyng cufc sing khong dups
+0.303	0.897	0.367	sot, thjm chi con co the lam cho ca gin dinh chiu ap luc xung kich！
+0.344	0.877	0.346	Xin cir mot vi du khke dE thuyet minh Nguoi Ti Vi thi
+0.303	0.854	0.387	minh o cung Ti thude th6 ngi cuc, se bay ra moi thuir hoin mi nhat.
+0.303	0.833	0.390	vi muc dich kieim tien ma mat nhifu thoi gian vi tinh thin, thim chi
+0.303	0.811	0.390	c6 lic cam thay vo luyc, luc bat tong tim, vin dl het kha ning: c6
+0.303	0.788	0.387	sirc tuong tugng Phong phu, cing co khieu sang tao, va co ch tinh
+0.302	0.769	0.388	phin biet trong ngoli no rine, se vi thin hira hay nguci than cia
+0.303	0.747	0.387	minh ma the hien tinh thin trich nhifm mfe cich manh me, hao t5n
+0.303	0.724	0.387	nhieu tim tu cho chuyin kinh doanh cia anbh em hay than hinu: d6i
+0.303	0.704	0.387	voi the gioi bin ngohi ho c6 nhifu io huaing: d5i voi tinh cim cing co
+0.303	0.682	0.387	phin mo ming Ling man rhung doi tuyng hin phoi cia ho thuing
+0.303	0.662	0.387	Lai lh ngubi khong ndhur li tuong, cho nen the gioi tinh cam cia ngudi
+0.300	0.640	0.131	nay cing kha da doan
+0.341	0.618	0.349	Ai cing biet Tir Vi chi vE tn quj. ving ving, khitm cung.
+0.303	0.594	0.390	Ihing thain; thuc ra nhifu lic qus khikm cung ma thitu trung hju,tw
+0.303	0.574	0.390	phu, ua nghe Joi xifm ninh, da nghi: Nic thufe cuc nga hanh khic thi
+0.303	0.551	0.387	tam tinh cing khong ring rai gi Noi tn qug, nhung gi6ing nhu cao
+0.303	0.529	0.387	ng0o, ua lam chu te cia moi nguoi, hanh xi igi nhieu tinh cam.
+0.303	0.508	0.387	Nhing tinh chat ndy se vi cuc ngu hanh khic nhau ma khita cho
+0.300	0.487	0.390	ngubi Tir Vi tpa menh o cung Tico ch tinh khic nhau, dsi voi su truy
+0.303	0.463	0.387	cfiu trong cufc sting cing holn toin khkc nhau. Tir vf du ngubi col
+0.300	0.443	0.387	Ti Vi tga minh o cung Ti thufe thdy nhi cuc va th6 ngi cuc da thay
+0.303	0.421	0.387	c6 nhieu cho khic nhau, cic cuc nga hinh khiic nhu mnfe tam cuc.
+0.300	0.399	0.390	kim ti cuc, hba luc cuc, cing co ch tinh khic nhau rat ro rft, canh
+0.303	0.375	0.297	ngi gip phhi trong cufc doi cing khikc nhau it nhifu.
+0.344	0.337	0.285	4.1.3. Dic tinh cia Tir Vi thi minh i chc cung vi
+0.344	0.293	0.213	Tir Vi thi menh o cung Ti hoicNgo
+0.341	0.269	0.349	Tir Vi. thi menh o cung Ti hofe Ngo. o cung Nge uu hon
+0.303	0.247	0.387	cung Ti Tie Vi d cung Ti hosc Ngo la dic tos, nhung cung Ti la thupc
+0.300	0.227	0.390	thiy, Ti Vi thube th6 se di khkc thiy cia cung Ti chi cin co "chinh
+0.303	0.205	0.385	chien" at co thuong tin nguyen khi. Vi Tir Vi thi menh & cung Ti lGc
+0.300	0.184	0.390	nho cing Phai doi khing vGi Ti thiy, cho rin phia sau loi nol va
+0.300	0.163	0.387	hanh vi cia nguoi nay it se c6 ding co mufin thay dsi truyEn thing，
+0.300	0.120	0.079	THIENCO LEAN
+0.662	0.113	0.023	363

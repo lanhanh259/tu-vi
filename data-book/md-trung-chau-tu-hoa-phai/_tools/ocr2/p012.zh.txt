@@ -1,0 +1,35 @@
+0.308	0.899	0.387	Nhu vay vin hin nhin cia mnenh tao di co bo phin tring coi. Lic
+0.310	0.875	0.382	luin doin thi cung phic dic cia nguyin cuc lh cung vi quan Ioc cia
+0.310	0.855	0.379	cung phu the, do d6 tinh trang su nghitp, hinh vi, vin the cia ngudl
+0.310	0.832	0.382	pho ngau co the quan sat tir cung phiac duc cua nguyen cuc de tim
+0.310	0.811	0.382	manh moi. Dang cung phic dirc cia nguyin cuc bitin thinh cung vi
+0.308	0.790	0.385	quan loc cia cung phu the. goi lh cung chirc hoin vi, truc titp chuyEin
+0.308	0.768	0.385	hoin, thude tinbh tuong. d5i, vi theo su thay d5i chi de dang luinl
+0.308	0.747	0.100	Join mi hoin vi
+0.354	0.704	0.328	2） Ham nghia c6 tinh tuyft dfi vi tinh tuong doi cia cung vi
+0.354	0.682	0.333	.Gc tinh bin chia dfu thinh 12 phuong vi tic 12 phurong y
+0.305	0.660	0.387	dia chi, thi Ngo chinh Ih Ngo, lh phuong Nam thude hoa, Isy tinh
+0.308	0.638	0.385	bin dE noi, tam phuong cia cung Ngo lubn Ih Din vi Tuit. Dly lal
+0.305	0.616	0.082	tinh tuyit doi
+0.349	0.594	0.344	Nhung vi du ngubi sinh ndm Nhim Ti, theo thoi gian Iuru
+0.308	0.574	0.382	chuyen, cung Ti co thE lh lic ngwoi niy 1 tudl, 13 tuoi, 25 tuai.. cha
+0.308	0.551	0.382	nen ham nghia cua cung Ti o diy thuc ra ds chuytn thanh tink
+0.305	0.529	0.062	tuong d5
+0.346	0.505	0.346	Con mbt loai tinh tuong a5i khic la, d6 la do su anh chitu
+0.305	0.483	0.387	githa phuong vi voi phuong vi sin sih. Vi khing gian lh mot su sol
+0.308	0.461	0.385	sinh md ra, khong c6 bin trdi thi dhu la ben phil? Su anh chitiu giia
+0.308	0.439	0.382	phuong vi voi phuong vi c6 lien quan mjt thuet voi Ha D5 Lac Thu
+0.308	0.418	0.382	Nhung logi tinh tuong d5i nay liy cung vi dE noi thi kha siu kin，
+0.308	0.394	0.385	Neu ly cung vi lam chat, lic cung chirc nihip vio, thi gita phuong
+0.308	0.374	0.385	vi voi phuong vi xdy ra su inh chifu. DE cho ro ring hom, vi du cung
+0.308	0.352	0.385	menh o cung Ti la "1"， bai b5 nghich chifu kim dong h6 thi cung
+0.308	0.328	0.385	huynh de la ~2". cung phu the lh "3"， cung tih ni l "4"， cung tai bach
+0.308	0.306	0.382	la “5. theo nguyin thc "tam tam guy nhat （3. 3 quy vE 1）， "nhay
+0.308	0.286	0.385	hom tam, tam d5ng ngi" （1 g6m 3, 3 nhu 5）， "t cinu chi dung" （4.9
+0.308	0.266	0.385	lim dung）. c6 nghia lh "1" B cung minh, ngubi phoi ngau cia minh
+0.308	0.242	0.385	tao la cung phu the ~3". oung phu the cis ngubi phoi ngiu l cung
+0.308	0.221	0.385	ihi bach "5". vi vay cung ti bach giting nhur cung menh cia menh
+0.308	0.200	0.318	ig0.Cho nen cung tai bach la cung vi dsi dii cia phu the.
+0.349	0.178	0.341	Noi "tam tam quy nhal cing lh noi cing mot su kifn, vi th
+0.308	0.158	0.382	cung minh （1） dEim dein 3 li cung phu the, ti cung phu the （3） dem
+0.308	0.136	0.382	diin 3 la cung tai boch （5）， cho nin cung tai bech cing quy nhat （1）， l2a

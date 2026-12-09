@@ -1,0 +1,34 @@
+0.279	0.920	0.509	Nếu cung mệnh của đại vận trùng điệp với cung quan lộc của
+0.216	0.897	0.572	nguyên cục, phi Hóa Kị và xung cung tài bạch của nguyên cục, là ý
+0.216	0.875	0.572	tượng: trong 10 năm của đại vận này sự nghiệp kinh tế sẽ gặp sóng
+0.219	0.853	0.565	gió trắc trở nghiêm trọng: nhưng nếu cung tài bạch có sao Hóa Ki
+0.216	0.830	0.572	(năm sinh] tọa thủ, thì có thể ngăn trở Hóa Kị tiết xuất, là ý tượng:
+0.216	0.808	0.357	vất vả, nhiêu sóng gió nhưng có thành tựu.
+0.279	0.767	0.257	5.4.7. Thị Phi Kị (Lộc Lai Ki)
+0.275	0.722	0.513	"Thi" (đúng) là Lộc (đức), "phi" (sai) là Kị (oán), đây là chi
+0.219	0.700	0.569	mỗi quan hệ giữa Hóa Lộc và Hóa Kị của hai cung. Giá thiết hai cung
+0.219	0.678	0.565	A và B không phải là đối cung của nhau, mà cung A phí Hóa Lộc
+0.216	0.657	0.572	nhập cung B, đồng thời cung B cũng phi Hóa Kị nhập cung A, hình
+0.216	0.635	0.572	thái Lộc đi Kị đến nảy gọi là "Thị Phi Kị". Nếu hai cung A, B là đối
+0.216	0.612	0.569	cung của nhau, thì đây là loại "Lộc Kị xung", không phải là "Thị Phi
+0.216	0.590	0.569	Kị™. Giữa người với người mới có thị phi, cho nên "Thị Phi Ki" là
+0.216	0.568	0.569	hiện tượng biếu hiện ở cung lục thân, có tinh trạng "lấy đức báo oán")
+0.216	0.545	0.569	hay "lấy oán báo đức", tức sẽ có một bên tình nguyện đối xử tốt với
+0.216	0.522	0.569	bên kia, nhưng không được bên kía báo đáp, còn chuốc thị phi, oán
+0.216	0.498	0.569	trách. Vi dụ cung mệnh phí Hóa Lộc nhập cung phu thê, cung phu
+0.216	0.478	0.569	thê phi Hóa Kị quay lại nhập cung mệnh, biếu thị mệnh tạo rất yêu
+0.216	0.455	0.569	thương người phối ngầu, nhưng người phối ngầu lại cho rằng mệnh
+0.212	0.435	0.572	tạo quá lo láng, quan tâm quá độ, tạo ra áp lực nộng nè, khiến họ
+0.216	0.412	0.569	cảm thấy mất tự do. Nếu cung mệnh phí Hóa Lộc nhập cung nô bộc.
+0.216	0.388	0.569	và cung nô bộc phi Hóa Kị nhập cung mệnh, chủ về tiên của mệnh
+0.212	0.365	0.390	tạo bị mượn hoặc bị giật, là người "mắc nợ" ta.
+0.275	0.325	0.286	5.4.8. Củ Triền Kị (Hỗ Xung Ki)
+0.271	0.278	0.513	Tức hai cung khác nhau phí Hóa Kị nhập hai cung khác
+0.212	0.257	0.572	thành trạng thái đối cung xung nhau. Ví dụ: cung mệnh phi Hóa Ki
+0.212	0.235	0.572	nhập cung phúc đức, còn cung nô bộc phi Hóa Kị nhập cung tài
+0.212	0.212	0.572	bạch, hai Hóa Kị ở tuyến tài phúc thành trạng thái đổi cung xung
+0.212	0.190	0.569	nhau, gọi là "Cù Triên Ki", là ý tượng: giữa bạn bè và mệnh tạo xảy
+0.212	0.168	0.572	ra tinh trạng rối rắm, không rõ ràng về tiên bạc, dễ có tranh chấp
+0.212	0.147	0.572	phiên phức, vì vậy lúc qua lại tiên bạc với bạn bè cần phải cấn thận.
+0.216	0.102	0.149	KHÁM THIỂN BINGHI
+0.747	0.092	0.030	309

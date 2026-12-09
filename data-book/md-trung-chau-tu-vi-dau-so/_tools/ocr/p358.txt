@@ -1,0 +1,36 @@
+0.129	0.936	0.727	chính giới, có thể dựa vào nghề chuyên môn để phát triển. Gặp Long
+0.131	0.914	0.441	Trì, Phượng Các, Thiên Tài thì càng có lợi.
+0.209	0.891	0.647	Thiên Tướng có tử sát tinh hội chiêu, chủ về sự nghiệp gặp
+0.131	0.869	0.727	nhiều tình huống rối bời, dù đang ở trong thuận cảnh cũng có lúc g5
+0.131	0.846	0.727	bị trờ ngại; nếu gặp thêm các sao hình, kị, hao, chủ về làm việc trong
+0.131	0.824	0.725	chính giới sẽ có nguy cơ bị bãi chức, trong thương trường thì bị phá
+0.131	0.801	0.663	tán, thất bại, hoặc thậm chí ngừng kinh doanh, vỡ nợ, sập tiệm.
+0.209	0.757	0.191	(12) Thiên Lương
+0.209	0.733	0.647	Thiên Lương thủ cung sự nghiệp, trường hợp độc tọa ở cung
+0.131	0.711	0.729	Ngọ là cách cục lớn nhất, không gặp các sao sát, kị, được Thiên Khôi,
+0.131	0.689	0.725	Thiên Việt, Văn Xương, Văn Khúc, Tả Phụ, Hữu Bật, Hóa Lộc, Hóa
+0.131	0.666	0.727	Quyền, Hóa Khoa, Lộc Tồn vây chiếu hoặc đồng độ, chủ về theo
+0.131	0.643	0.725	ngành kinh doanh buôn bán hay làm việc trong chính giới đều là
+0.131	0.621	0.201	nhân vật lãnh đạo.
+0.209	0.598	0.647	Thiên Lương hội Lộc Tồn, Thiên Mã, đại lợi làm ăn kinh
+0.131	0.576	0.725	doanh, chủ về được người ngoại quốc (hoặc người ở nơi khác) tín
+0.131	0.554	0.078	nhiệm.
+0.209	0.531	0.647	Thiên Lương có Thái Dương đồng độ, chủ về nhờ tài nghệ mà
+0.131	0.507	0.727	nổi tiếng, gặp Lộc Tôn, Thiên Mã, thì tên tuổi truyền ra nước ngoài;
+0.131	0.484	0.659	gặp sát tinh thì thích hợp làm công việc có tính phục vụ xã hội.
+0.209	0.462	0.647	Thiên Lương thủ cung sự nghiệp, thông thường nên đảm
+0.131	0.440	0.723	nhiệm các chức vị giám sát, cũng có thể làm chuyên viên về máy
+0.131	0.417	0.723	tính, kiểm toán, thiết kế, v.v... Nếu có Thiên Đồng hội chiếu, là nhân
+0.129	0.395	0.530	tài tham mưu, cố vấn, hoặc làm công tác kể hoạch.
+0.209	0.373	0.647	Thiên Lương thủ cung sự nghiệp, gặp các sao sát, hình, có thể
+0.131	0.350	0.725	theo ngành y; nếu gặp nhiều sát tinh, lại gặp thêm Địa Không, Địa
+0.131	0.329	0.723	Kiếp, Thiên Hình, Đại Hao, thì nên làm những công việc có tính
+0.131	0.306	0.723	nguy hiểm, nếu không dễ sinh tai họa, hoặc phạm pháp mà dẫn đến
+0.131	0.284	0.169	phá tán hao tài.
+0.207	0.260	0.647	Thiên Lương ở cung Tị, phần nhiều làm những nghề nghiệp
+0.131	0.238	0.093	đặc biệt.
+0.205	0.194	0.144	(13) Thất Sát
+0.207	0.171	0.647	Thất Sát thủ cung sự nghiệp, thích hợp theo ngành công
+0.129	0.149	0.723	nghiệp, nên lấy sức người làm nguồn vốn là chính, tuyệt đối không
+0.131	0.105	0.234	KHÂM THIÊN GIÁM BÍ CÁP
+0.801	0.098	0.041	361

@@ -1,0 +1,41 @@
+0.211	0.937	0.287	Ki phiên hiếm địa đô kinh quá,
+0.211	0.916	0.343	Lẫm lẫm uy quyền chúng hãn đông.
+0.211	0.892	0.123	Dịch nghĩa:
+0.211	0.871	0.351	Tam sát đến cung miếu vượng là,
+0.211	0.847	0.405	Tính tinh cương mãnh anh hùng phục,
+0.211	0.826	0.355	Mấy phen hiểm địa đều kinh qua,
+0.211	0.805	0.341	Lẫm lẫm uy quyền thật hiếm có.
+0.294	0.762	0.018	TỊ
+0.456	0.764	0.099	NGO MẸNH
+0.634	0.765	0.039	MÙI
+0.803	0.765	0.049	THÂN
+0.499	0.751	0.066	Hòa Tinh
+0.499	0.739	0.080	Kính Dương
+0.271	0.706	0.041	THIN
+0.318	0.703	0.341	Sinh giờ Thin, ngày 11, tháng 10, năm Đinh
+0.813	0.706	0.037	DAU
+0.320	0.688	0.115	(Tị. Dậu, Sưu)
+0.271	0.650	0.041	MÃO
+0.805	0.650	0.043	TUAT
+0.275	0.600	0.037	DÂN
+0.456	0.600	0.039	SỨU
+0.817	0.600	0.033	HOI
+0.456	0.537	0.076	H. 108
+0.211	0.496	0.639	Theo Vương Đình Chi, thuyết "Tam sát" trong bài cổ ca hơi
+0.136	0.472	0.713	mơ hồ, bởi vì Kinh Dương với Đà La luôn luôn cách nhau một cung
+0.136	0.450	0.715	về căn bản không có khả năng cùng ở một cung..Cổ nhân chi nói
+0.136	0.427	0.390	chung chung theo thể lệ của ca quyết.
+0.211	0.406	0.637	Kinh Dương và Đà La đều nhập miếu ở bốn cung Thìn, Tuất,
+0.135	0.383	0.715	Sửu, Mùi. Trong bốn cung độ này, Hòa Tinh chi lạc hãm ở cung
+0.135	0.361	0.686	Thìn, do đó gặp Hóa Tinh ở ba cung Tuất, Sưu, Mùi đều hợp cách.
+0.211	0.339	0.639	Nguyên nhân thành cách là Kinh Dương và Đà La đều thuộc
+0.135	0.316	0.711	kim, chi phân biệt một dương một âm, gặp Hóa Tinh ở cung vị miếu
+0.136	0.293	0.710	vượng, hỏa luyện kim thành tinh thuẫn; như vậy mà thành cách cục,
+0.135	0.272	0.711	cũng tức là tính cương của Hoa Tinh sẽ làm giảm sức "hình kị" của
+0.136	0.249	0.710	Kinh Dương, Đà La; còn Kinh Dương, Đà La cũng sẽ làm giảm tính
+0.135	0.227	0.711	cương liệt của Hóa Tinh. Kinh Dương, Đà La gặp Hóa Tinh tuy
+0.136	0.205	0.710	thành cách, nhưng vẫn khó tránh đời người lao khổ. Hóa luyện kim
+0.133	0.183	0.713	thành tinh thuần, tất nhiên phải trải qua một phen tôi luyện, vì vậy
+0.133	0.160	0.469	chủ về đời người trước khổ sau có thành tựu.
+0.135	0.111	0.229	KHÂM THIÊN GIÁM BÍ CÁP
+0.799	0.109	0.039	453

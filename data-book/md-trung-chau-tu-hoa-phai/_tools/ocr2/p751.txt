@@ -1,0 +1,32 @@
+0.346	0.919	0.244	6.3.32. Đâu là nguy cơ trong tình duyên?
+0.346	0.875	0.349	Trong tinh yêu và hôn nhân có rất nhiều nguy cơ, không
+0.305	0.855	0.390	chuyên nhất trong tình yêu thường thường là nguyên nhân lớn nhất:
+0.305	0.833	0.390	vì bận rộn làm việc mà thiếu sót trong việc vun đắp tinh cảm vợ
+0.305	0.811	0.390	chống cũng là khuyết điểm nghiêm trọng; vì túng thiếu tiên bạc mà
+0.308	0.790	0.382	vọ chông tranh cải suốt ngày, càng tranh cải thì càng làm cho ha.
+0.305	0.771	0.387	người không thấy được viễn cảnh tương lai. Những hiện tượng kế
+0.305	0.751	0.390	trên đêu có thế căn cứ vào mệnh bản để đoán ra đấu mỗi, sớm biết
+0.305	0.727	0.390	nguy cơ trong tinh yêu và hôn nhân của mình đề đũng cảm đõi mặt.
+0.305	0.707	0.256	nhằm tìm ra chọn lựa tốt nhit cho cả đối bên.
+0.349	0.662	0.154	Cung mệnh võ chính diệu:
+0.349	0.640	0.344	Thường thấy hiện tượng kết hỗn muộn. Nếu chưa đến tuổi
+0.305	0.620	0.390	trung niên mà gặp người vừa ý, vì chưa hiểu biết về trách nhiệm, cho
+0.305	0.596	0.390	nên dễ xảy ra sự kiện thay đổi trong tinh cảm, đảy cùng không phải
+0.305	0.576	0.085	là ngẫu nhiên!
+0.346	0.532	0.146	Cung thiên đi có Hóa Kị:
+0.346	0.512	0.349	Giống như bị lời nguyên, tỉnh yêu đâu tiên khó mà có kết cục
+0.305	0.490	0.021	tốt.
+0.346	0.446	0.169	Cung phu thê vô chính diệu:
+0.346	0.423	0.349	Nhìn cao quả, nên rất khó gặp người thích hợp. Mệnh tạo
+0.305	0.401	0.390	không cách nào sống với một người cho đến cuối cùng; người bạn
+0.305	0.379	0.390	đời lúc mệnh tạo lớn tuổi thường thường không phải là người bạn
+0.305	0.357	0.144	đời lúc mệnh tạo còn trẻ!
+0.346	0.313	0.138	Cung phu thê có Đã Lạ:
+0.346	0.291	0.349	Đối với mệnh tạo, hôn nhân là một thứ trăn trở và phiến lụy.
+0.305	0.269	0.328	Mẫu người này thường than thở và cảm khái về hôn nhân.
+0.346	0.226	0.349	Cung mệnh có Cự Môn đồng cung với Kinh Dương hay Đả
+0.305	0.205	0.282	La, hoặc đồng cung với Hòa Tình hay Linh Tinh:
+0.344	0.182	0.351	Phải cần thận để phòng cạm bảy tình yêu; có thế bạn có người
+0.305	0.160	0.369	thứ ba, hoặc có người thứ ba xen vào cuộc sống hôn nhân của bạn.
+0.305	0.113	0.079	THIÊN CƠ LUẬN
+0.667	0.104	0.023	752

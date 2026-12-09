@@ -1,0 +1,38 @@
+0.205	0.935	0.651	Liêm Trinh đông độ với Thất Sát, gặp các sao sát, kị, hình, thì
+0.129	0.913	0.473	nhãn thần lộ hung quang, hoặc mắt có tia đỏ.
+0.205	0.891	0.653	Liêm Trinh có Phá Quân đồng độ, chủ về thiếu tính nhẫn nại,
+0.129	0.866	0.205	nhãn thần bất định.
+0.201	0.845	0.131	- Thiên Phủ
+0.203	0.823	0.653	Sắc mặt vàng trắng. Thiên Phủ đồng độ với Liêm Trinh, chủ
+0.129	0.799	0.729	về da thô đen. Khuôn mặt phần nhiều hình vuông hoặc vuông dài,
+0.129	0.775	0.727	có khi mặt vuông mà hơi kèm tròn; thân người hơi mập, tuổi già sẽ
+0.129	0.751	0.727	phát phi; thân người vừa hoặc cao; ngũ quan đoan chính, tâm tính ôn
+0.129	0.729	0.727	hòa trung hậu, có nghị lực, nhưng thiêu lực xung kích, là người có
+0.129	0.708	0.396	thể học hành nhiều, bảo thủ, cần thận.
+0.205	0.685	0.653	Ánh mắt đẹp trong, nhưng không diễm lệ. Nếu hội hợp với
+0.127	0.664	0.437	các sao sát, kị, hung, thì ánh mắt bất định.
+0.203	0.639	0.540	Nữ mệnh Thiên Phú, mũi phần nhiều hình túi mật.
+0.201	0.618	0.111	- Thái Âm
+0.203	0.595	0.655	Sắc mặt xanh trắng, hoặc hơi kèm xanh vàng; nếu Thái Âm ở
+0.129	0.570	0.370	cung lạc hãm, thì sắc mặt xanh đen.
+0.203	0.547	0.653	Khuôn mặt phần nhiều hình tròn, hoặc dài tròn mà hơi kèm
+0.129	0.523	0.076	vuông.
+0.203	0.501	0.653	Tính phần nhiều tính hướng nội, nhưng thông minh nhạy
+0.129	0.478	0.727	bén, ưa tính toán, nhiều lo nghĩ. Vẻ bề ngoài đoan trang, ôn hòa, thần
+0.129	0.458	0.150	sắc thanh nhã.
+0.203	0.432	0.657	Nếu Thái Âm gặp các sao đào hoa, thì nhãn thần say đắm,
+0.129	0.411	0.686	hoặc có ánh mắt diễm lệ, tục gọi là "đào hoa nhãn" (mắt đa tình).
+0.203	0.386	0.653	Thái Âm hội hợp với Văn Xương, Văn Khúc, chủ về ngũ quan
+0.131	0.365	0.667	tuấn tú thanh kì, nhưng nhãn thần dễ thành hời hợt, hiếu động.
+0.200	0.343	0.144	- Tham Lang
+0.205	0.318	0.656	Sắc mặt xanh trắng, hoặc xanh vàng. Khuôn mặt dài tròn,
+0.131	0.296	0.273	hoặc tròn vuống lộ xương.
+0.205	0.273	0.651	Tham Lang nhập miếu thì thân người đầy đặn, cao to; nếu
+0.131	0.250	0.729	Tham Lang ở cung hãm, thì thân người nhỏ, giọng nói cao mà to,
+0.131	0.227	0.290	nhưng tính tình bất thường.
+0.207	0.204	0.651	Về phương diện tính cách, thông thường đều chủ về cơ mưu
+0.131	0.180	0.729	sâu xa, yêu ghét vô định, làm việc nóng vội, không chịu yên tịnh,
+0.131	0.160	0.312	thích dùng tiểu xáo, thủ đoạn.
+0.207	0.137	0.653	Người có Tham Lang thủ mệnh, phần nhiều đều có sở thích
+0.129	0.091	0.041	116
+0.466	0.090	0.392	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

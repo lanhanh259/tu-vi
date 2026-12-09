@@ -1,0 +1,37 @@
+0.216	0.920	0.572	cung quan Ioc khong phai ding de luan doan huong chon nghe
+0.212	0.898	0.576	nghiep, ma la luan doan hanh vi tgo tac trong nghie nghifp, chic vi
+0.216	0.877	0.532	cao hay thap va co the dam nhiem mot cach "vui ve" hay khong.
+0.275	0.855	0.513	Lic giai doan cung tai bach, can phai xem phoi hop vfi cung
+0.216	0.833	0.572	quan Ioc la cung vi khi s8, vi du nhu: chc sao d cung tai bach la Liem
+0.216	0.810	0.572	Trinh, Thien Phi, Kinh Duong: vay cung quan Joc at la Tir Vi Hoa
+0.216	0.788	0.572	Khoa, phim vi cao cia Ti Vi Hoa Khoanay co thE khiehn Liem Trinh，
+0.212	0.767	0.576	Thien Phd dang roi vio Thifn La Dia Vong co the dua vao Iuc phan
+0.212	0.743	0.576	chin cia Kinh Duong de nang cao caip bic cia nghe nghiep, vi Kinh
+0.212	0.722	0.576	Duong Ia sao diy di khi duong cuong. Luin dodn t6ng hop cac sao
+0.212	0.702	0.576	d cung menh, khi the cda cac sao d cung quan loc va the manh hiru
+0.212	0.678	0.576	Iue aia cic sao d cung tai bach nhu tren, co kha nang rat Ion menh
+0.212	0.657	0.576	tao la bac si （ngoai khoa） （Vi du nay Iay tir mot menh ban thuc te，
+0.216	0.635	0.572	menh tao ding ta bac si chi nhifm Khoa Ngoal d mot benh vien
+0.216	0.612	0.041	lom）.
+0.271	0.558	0.517	Ai caing biet y nghia cia ten gol cia 12 cung chirc, vi du nhu
+0.212	0.535	0.576	cung phu the, cung huynh de, cung dien trach, v.v... Nhung ckc
+0.212	0.515	0.524	huyin nghia & ting tham sAu cia 12 cung chic lal it nguoi biet.
+0.271	0.492	0.517	Lky cung tir no lam vi du. d6 la cung doi tl gida menh tgo va
+0.212	0.468	0.576	con chl, cic sao trong cung ti na clng gidng nhur chc sao trong chc
+0.216	0.450	0.572	"tha cung”" khhc, deu lay cung menh Iam chusin the df so sanh va
+0.212	0.423	0.576	quy chitu. Vi dw, cung tie na la Tham Lang toa thd, do la noi no co
+0.212	0.405	0.576	khicia Tham Lang so voi menh tao, tic la khai nifm "hba khi" trong
+0.212	0.382	0.576	phin "hinh phd" cia chc sao, chd khong phai mang toin bo "hinih
+0.212	0.358	0.576	pha" cia Tham Lang ra luan gial trin Ian. Day Ia mot nguyin tic rit
+0.212	0.337	0.576	quan trong, neiu khong Iunu y se din din nhitu.ngo nhgn trong lic
+0.212	0.315	0.097	Juan dokn.
+0.271	0.295	0.513	DSi voi cac sao & "tha cung" feu phbi lfy nguyen tfe "doi tim
+0.212	0.272	0.572	dE luan giai, tic la so sanh va quy chitu vi cac sao cung minh
+0.212	0.248	0.576	（"tha cung"： cung phu mau, cung huynh de, cung phu the, cung ti
+0.212	0.226	0.577	nir, cung n6 boe）. Cung tir nir doi voi menh tpo, ngoai trir ding de
+0.212	0.203	0.576	Iuan doan ca tinh con cai, so con cai, va quan he duyen phin voi con
+0.212	0.182	0.572	cai （vingubi hifn dai ding cac phuong phap tranh thai nen viec tinh
+0.212	0.160	0.506	s6 con khb chinh xac）， n6 con la cung chi ve tieu xai chi xuat.
+0.271	0.138	0.517	Trong menh ban Dau S6, co rat nhieu "tuong doi Iujn"：
+0.216	0.098	0.030	682
+0.487	0.105	0.297	TRUNG CHAU TE VI BAU SO-TUWOA PHAI

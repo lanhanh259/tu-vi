@@ -1,0 +1,34 @@
+0.308	0.918	0.387	Lin "pha tai cuc lom, thjm dhi phbi dai mit voi vife ban nha o.
+0.305	0.894	0.390	Nhung, hai t5 hop nay co hitn tuong va mir d6 phi tai khic nhau.
+0.305	0.874	0.390	Truong hop Hoa Lic themn Hoa Ki la chi vE vi mo rong pham vil
+0.308	0.850	0.387	hogt ding qus ds lam cho ving vin khong xoay chuyEn kip, rotl
+0.305	0.827	0.390	cude, khong chi quay vEs6 khong mi con bitn thinh s6 am. Truing
+0.305	0.808	0.390	hop Hoa QuyEn them H6a Ki la chi vE tinh hinh tien bac lic diu tok
+0.305	0.785	0.390	lic sau xiu, trong cu6c doi se co mjt ISn doi mit voi nguy co nghiem
+0.305	0.766	0.390	rrong, phai ding di moi cich dE xoay so va ving vay （nhumg co thel
+0.305	0.742	0.390	chding do va vupt qua dups）， Tom lai, nfiu cung dien trach c6 Hoa Ki
+0.308	0.717	0.387	thi khong duxs &Ap Hioa Quyin Hos LAc va Htos Khoa, vi se lamcho
+0.305	0.699	0.300	Hoa Ki khong cich nio phit hay thc dung "thu vbo".
+0.346	0.657	0.290	Cung difn trach c6 Hoa Ki con c6 them Hba Khoa：
+0.346	0.633	0.349	Hoa Ki o cung diin trach la cich cuc gilu co, vi Hoa Ki la
+0.308	0.611	0.387	"thu vao"： chi noi rieng vE cung difn trach. do lh "khong bao gio cim
+0.305	0.589	0.390	thay thoa miin"： Neu trong cung diin trach co Hoa Ki con c6 Hoa
+0.305	0.567	0.390	Los, Hoa Quyfn, hay Hbs Khoa ding cung thi se thinh phd cach.
+0.305	0.547	0.387	Neu co them Dia Kitip, Din Khong, thfm chi lh Kinh Duong, Di La，
+0.305	0.524	0.390	Hoa Tinh, Linh Tinh, thi se khkin cho H/e KI bi bith chat. Hoa Ki o
+0.305	0.503	0.390	cung difn trach vdh la phi cich, nftu co thim Hba Khoa ding cung.
+0.308	0.483	0.387	thong thuong ngubi ta cho ring Hoa Khoa Ih t0t, Hoa Ki lh xFiu，
+0.305	0.460	0.390	nhung trong ket. cliu nay thi Hbe Khoa Lim hong "cit su" cia H6o
+0.308	0.438	0.387	Ki lam cho Hce Ki khong phit huy dupc thic dung "thu vio" （H6a Ki
+0.305	0.418	0.390	thuoc thay, thiry se sinh mfc, ma H6a Khoa thube moc）， vi vfy lic
+0.305	0.396	0.390	tinh trang nay xay ra, tai sin hay bit ding sin cia minh tao se co
+0.305	0.374	0.215	tinh hinh ding tide "duoc roi Lai mal.
+0.349	0.330	0.138	Cung no boc c6 H6a Kj：
+0.346	0.308	0.349	Ngubi nay phai thin trong, de vi ban be ma "pha tai"， do
+0.308	0.286	0.387	cung no boc la doi cung cia cung huynh de. Cung no boe c6 H6a Ki|
+0.308	0.264	0.387	se xung pha cung huynih de, la chi ve ban be o cung no boc xung
+0.305	0.242	0.390	Phs “kho tien o cung huynh de. Hon nia, neu cung huynh de co
+0.305	0.221	0.390	H6o Loc thi hien tuong phi tai cang hung hon, nhumg cing chi vel
+0.305	0.200	0.390	meni tao co tien de ban be pha Neu cung huynh de cin co sao Hoa
+0.308	0.178	0.387	Quyen, vi H6a QuyEn co the ngin cin H6s Li, nin mic do "phi
+0.308	0.158	0.128	tai co the gidm nhieu.

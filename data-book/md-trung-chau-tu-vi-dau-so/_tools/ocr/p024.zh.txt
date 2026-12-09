@@ -1,0 +1,34 @@
+0.187	0.961	0.460	Thoit npi co han dong trong sich niy：
+0.181	0.912	0.725	- Han cung tcung goic） tin cung chu ve viec dangsen.Nlur
+0.101	0.887	0.678	wn tien tai la cung tai lh, sung tai bach turc la bancung
+0.179	0.863	0.577	• Binh nhn: sao a vao cuny thug loai tnug tinh.
+0.181	0.837	0.725	•Caing chieu rviy chiuy sno pap o dii cung. Nhu That Sail
+0.099	0.812	0.803	Ig thu.doi cung la *Tir Vi Thien Phur"： goi la "Tu Vi. Thien Bhu
+0.096	0.786	0.631	cEng, chu That Sil. Con gwila "teucing" （hju ve）.
+0.179	0.764	0.727	• Chinh dicu: la chi 14 sao Tir Vi. Thiin Co, Thai Duony. Vi
+0.097	0.740	0.809	Khde. Thien Eoing. Liem Trinh. Thitn Pha, Thai Am, Thom L.mng. Cu
+0.094	0.712	0.628	Akin. Thien Tuomg. Thien Luomg That Sit, Phi Quin.
+0.177	0.687	0.729	• Frao hoa chur tinh （cac sao dao hea）： la chi 6 sao H6ng, Loan，
+0.094	0.661	0.809	Thicn Hi Ham Tri （eon goi la Dio Hoa Sat, Dai Hao, Thien Dieu，
+0.094	0.636	0.809	Mtw Dur. Liem Trinh va Tham Lang cung co tinh chat dao hoa，
+0.094	0.610	0.345	nhurng da xep vao chinh dieu
+0.177	0.586	0.727	- Doi cung tcung doi ditn）： la cung doi nhau voi bincung. co
+0.094	0.560	0.809	quan he "iuc xung". Nhu Ti Ngo xung nhau.cung Ti va cung Ngo la
+0.094	0.535	0.216	dui cungcuanhau
+0.179	0.509	0.725	- Dong do （cung den mot cungl: cac sao cung bay vao mor
+0.097	0.486	0.809	cung Nhur ngoai Thit Sat Ioa thd, lrong cung con gip Loc Tin.gpi la
+0.097	0.461	0.811	"Ihai Sil ci La Ton dong do".hay goi la "Thit Sat dong de voi Loe
+0.101	0.439	0.062	Tiin"
+0.181	0.410	0.725	• Giip cung: hai sao o lin cung cia bin cunge goi lh glap
+0.099	0.385	0.809	culg Nhur cuns Din co Va Khic Hoa Ki. Kinh Duong G cung Mio，
+0.101	0.360	0.700	Di La ocung Stni. nire la Kinh Duong va Da Lagiap Hoa Ki.
+0.181	0.335	0.542	• Hao diu （sao hao）： la chi Dui Hao, Tieu Hao.
+0.180	0.311	0.723	• Hinh ditu （sao hinh）： la chi Kinh Duong Thien Hinh, Quan
+0.099	0.284	0.809	Fhi, Bach Hi, la cac sao mang lpi diiu khong may tur chinh dien，
+0.097	0.262	0.121	cing khai.
+0.178	0.234	0.727	•Hina dieu ［sao hoa）： li chi bdn sao Hoa Lor, Hoa Quyen, Hoa
+0.100	0.211	0.158	Kloa.1loa Ki
+0.178	0.183	0.728	• Hoi chieu （hoi hgp）： cic sao gip o cung tam hop, nhur That
+0.096	0.158	0.808	Sal toa thu cung Thin, Tham Lang toa cung Thin, Pha Quin tpa cung
+0.092	0.118	0.035	25
+0.455	0.118	0.446	TRUNG CHAU TU VI DAU SO- TAM HOY PHAI

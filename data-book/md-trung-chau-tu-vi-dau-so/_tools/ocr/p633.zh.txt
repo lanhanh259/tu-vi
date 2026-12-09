@@ -1,0 +1,34 @@
+0.211	0.938	0.117	•Chi giai：
+0.215	0.914	0.642	Thien Hinh cia nguyen cuc tring diep voi Kinh Duong cua
+0.140	0.895	0.209	dai han va luru nien.
+0.211	0.852	0.130	Thien Dieu
+0.209	0.828	0.158	-Nguyen van：
+0.214	0.805	0.421	天姚庙旺，富贵多奴，天姚庙旺，好学能精.
+0.211	0.782	0.648	Thien Dieu miei ouong. phii quyj da no. Thien Dieu miiu vueng, hiti
+0.135	0.761	0.127	hoc nang tinh
+0.209	0.738	0.140	- Dich nghia：
+0.211	0.715	0.647	Thien Dieu mieu vuong, chi vE phi quy va co nhieu day td.
+0.136	0.693	0.542	Thien Dieu mieu vuong, chi vE hieu hoc gibi giang.
+0.207	0.672	0.117	-Chi giai：
+0.209	0.649	0.405	Ba cung Mao, Dau, Tuat la nhap mieu.
+0.205	0.604	0.158	- Nguyen van：
+0.211	0.584	0.209	天姚庙旺，贪花恋酒.
+0.209	0.560	0.421	Thitn Dieu mieiuvuong, tham hoa luyen tina.
+0.205	0.538	0.144	- Dich nghia：
+0.207	0.515	0.514	Thien Dieu mieu vurong, chi vE dam me tinu shc.
+0.203	0.493	0.347	-Chi giai: Giong chi giai trudc.
+0.203	0.448	0.160	-Nguyen vin：
+0.209	0.426	0.423	天姚陷地，心术不正，天姚陷地，风流好淫.
+0.209	0.405	0.645	Thien Dieu haim dia, tam thuat bat chinh. Thien Dieu ham dia. phong
+0.131	0.383	0.131	lunu hitu dam.
+0.205	0.358	0.140	- Dich nghia：
+0.199	0.339	0.657	Thien Dieu J ham dia, chi vE co loi suy nghi bat chinh. Thien
+0.133	0.316	0.470	Dieu dham dia, chi ve phong luru hieu dam.
+0.205	0.293	0.117	-Chi giai：
+0.207	0.270	0.347	Ba cung Ti, Hoi, Thin la lacham.
+0.205	0.225	0.160	- Nguyan van：
+0.211	0.202	0.352	天姚陷地见诸凶，因色犯刑家业破.
+0.207	0.181	0.648	Thien Dieu him dia kieh chir hung, nhan sic phamn hinh gia nghifp
+0.131	0.159	0.045	pha.
+0.131	0.113	0.041	638
+0.472	0.118	0.382	TRUNG CHAU TO VI BAU SO-TAM HOP PHAI

@@ -1,0 +1,33 @@
+0.109	0.938	0.101	tinh cam.
+0.184	0.929	0.648	Vi Khic gap Thien Dieu, neu nho ba mai at se hinh khs
+0.106	0.901	0.509	hoac chia li, chi ve vi yeu durong ma lay nhau.
+0.186	0.884	0.652	Nir menh Vi Khic hoi That Sat, Pha Quan, Hoa Ki, chu ve la
+0.108	0.859	0.732	hon, hoac lam nhi phong, hoic chong khong the thuc hien dur
+0.108	0.836	0.732	nghia vu lam chong o phong the. Neu Vi Khic Hoa Ki Bap Thit sar
+0.108	0.811	0.494	Pha Quan thi cing chi ve hiru danh vo thuc.
+0.188	0.792	0.658	Vi Khuc gap Hoa Tinh, chi vE nira cuec doi co doc; BAp Hoa
+0.109	0.761	0.150	Ki cang nang
+0.189	0.746	0.661	Vi Khic Hoa Loc, chi ve chong la nhan tai trong giot lam in
+0.109	0.723	0.741	kinh doanh. Vi Khic Hoa QuyEn thi chia vE chang la nguoi co guyi
+0.108	0.699	0.744	the, vinh hien. Vi Khiic Hoa Khoa la chong co du danh lgi, 8ip sa
+0.108	0.671	0.191	tinh thi giam sac.
+0.186	0.654	0.668	“Vi Khic, Thien Phi"，nir menh dE yeu ngubi da co gia dinh
+0.187	0.630	0.672	"Vi Khic, Tham lang" chi vE vo doat quyan chong, con （o
+0.110	0.605	0.748	tinh dao hoa: vi vay nen lay vo lon tuoi, hoac lay chong lim hon
+0.111	0.582	0.750	mudi tuoi; nguoi phoi ngau nen lam viec trong nganh gisi mi, nu
+0.109	0.557	0.335	choi, hay su nghiep van nghe.
+0.187	0.537	0.678	"Vi Khic, Thien Tuong" chi vE song gi6, trac trd; nam menh
+0.109	0.510	0.758	lay vo dep nen nhieu tranh gianh; nir menh neu tuoi turong duong
+0.111	0.487	0.493	voi chong thi gan nhau it ma xa nhau nhieu.
+0.189	0.464	0.682	"Vi Khic, That Sat" gap Ta Phu, Hinu Bat, Van Khic, Thien
+0.111	0.441	0.762	Viet, chi ve dE nay sinh tinh yeu ki la, hoac tranh doat tinh yeu. "vi
+0.111	0.416	0.760	Khic, That Sat" ma gap Da La, chi vE truoc hon nhan xay ra song
+0.109	0.393	0.766	gi6, trac tro. Nir menh chi vE doat quyen chong. Neu cac sao sat, k
+0.109	0.367	0.764	ma nang thi chi vE ngvoi phoi ngau gap chuyen thuong tam bin
+0.189	0.320	0.688	"Vi Khic, Pha Quan" chi vE se vo. Nir menh thi chi ve gAp
+0.109	0.295	0.769	nhau it ma xa nhau nhieu. Neu Hoa Ki hoac gip Dia Khong, Dp
+0.110	0.272	0.771	Kiep. Hba Tinh, Linh Tinh, Ta Phu, Hiru Bat chi va vg ngoai tin，
+0.108	0.248	0.773	hoac chi va chong mac chimng benh bat tri, hoac khong the thuc hien
+0.108	0.222	0.775	duoc nghia vu lam chong o phong the; chi ve tai hon, hoic lam ki
+0.109	0.207	0.055	that.
+0.108	0.135	0.250	KHAM THIEN GIAM BI CAP

@@ -1,0 +1,31 @@
+0.108	0.936	0.773	tien thu cing khong te. Neu tinh he"Vi Khuc, Tham LanyIa..
+0.109	0.914	0.768	Hba Tinh, L.inh Tinh dong do, at se chu ve phat dit ngot. va kho sup
+0.106	0.889	0.656	suP mot cach nhanh chong, day la do Thien Phu Hoa Khoa
+0.191	0.867	0.690	0 dai van hoac Iuru nien ma gip rinh henay, cing la co hor
+0.109	0.841	0.312	thu nhap tien bac tang tien.
+0.189	0.796	0.421	28. VAN KHUC （can Tan H6a Khoa）
+0.191	0.749	0.692	Can Tan la Van Khic Hba Khoa va Van Xuong Hoa Ki, hai
+0.109	0.723	0.772	sao nay thurong Bip nhau trong menh ban, do do can phai luru y ban
+0.109	0.700	0.772	chat dac biet luc ching tuong hoi. Thong thurong co the bieu trung
+0.107	0.676	0.778	cho hoc hanh thong minh, nhumg luic xir su hay y vao su thong minh
+0.109	0.654	0.776	cia minh ma thuong tu cho minh la ding. O giai doan con di hoc, thi
+0.109	0.628	0.598	chi vE co nhitu himg thi vbi toan li, hoac ngoai ngi.
+0.189	0.603	0.694	Tinh chat co ban cua Van Khic Hoa Khoa hoi giong Van
+0.109	0.580	0.774	Xuong,da gap thuat d trubc. Lam tang nang Iyc bien luan,ngon tir
+0.109	0.557	0.626	dE lam vui long ngubi khac va hap dan ngubi khac gidi.
+0.187	0.509	0.696	"'Thai Duong. Cy Mon" d hai cung Dan hoac Than, chia ra
+0.109	0.484	0.772	mot sao Hoa QuyEn va mot sao Hba Loc, cd Van Khic Hoa Khoa
+0.109	0.462	0.776	dong do. la ket cau rot nhat, dai lgi ve "ding Lbi nbi de kiem tien"，
+0.107	0.437	0.776	xem xet ki cac sao phu, ta, sat tinh va tap ditu, dE dinh thich hop vbi
+0.109	0.414	0.700	nganh ngha vE phap luat, ngoai giao hay nghe thuat bieu dien.
+0.189	0.388	0.692	Van Khic b ba cung Dan, Ngo. Tuat la cac cung ham nhuoc，
+0.107	0.365	0.612	diu Hoa Khoa cing chi vE co mam ma khong tra bong.
+0.189	0.343	0.690	Cac tinh chat con lai xin tham khao d muc "Van Khic Hda
+0.107	0.320	0.082	Khoa".
+0.187	0.275	0.446	29. THIEN PHU （can Nham H6a Khoa）
+0.187	0.227	0.688	VE l le va dac tnh cia Thien Phi Hba Khoa, ching toi ds
+0.106	0.202	0.766	thuat d muc "Thien Phi （can Canh Hba Khoa）".dubi day chi thult
+0.107	0.178	0.540	vE phan img cua Thien Phu Hoa Khoa d 12 cung.
+0.184	0.156	0.682	"Vi Khic, Thien Phu" dong do d hai cung Ti hotc Ngo.
+0.107	0.135	0.758	Thien Phi Hba Khoa, Va Khiic At se Hoa Kin con dong 40 vol Kkinh
+0.107	0.110	0.756	Duong hoac co Da La hoi chitu; doi cung Ia That Sal; cung tao hop

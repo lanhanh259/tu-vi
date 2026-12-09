@@ -1,0 +1,59 @@
+0.140	0.934	0.058	TỪ NỮ
+0.287	0.933	0.107	TI PHU THẺ
+0.444	0.934	0.140	NGO HUYNH ĐẸ
+0.632	0.934	0.097	MŨI MỆNH
+0.799	0.934	0.048	THÁN
+0.142	0.921	0.092	Cụ Môn binh
+0.320	0.922	0.111	Liêm Trính binh
+0.497	0.920	0.131	Thiên Lương vượng
+0.675	0.922	0.099	Thốt Sải miếu
+0.320	0.908	0.129	Thiên Tướng vượng
+0.142	0.866	0.076	TÁI BẠCH
+0.271	0.863	0.480	THÌN (3) Lưu niên Giáp Thần, Dương Đà trùng PHỤ MÂU
+0.803	0.866	0.045	DAU
+0.144	0.855	0.109	Tham Lang miều
+0.320	0.847	0.039	điệp
+0.678	0.853	0.109	Thiên Đồng bình
+0.675	0.840	0.078	Lưu Dương
+0.417	0.808	0.158	Mệnh bàn lưu niên
+0.142	0.799	0.072	TẠT ÁCH
+0.269	0.799	0.043	MÃO
+0.684	0.798	0.070	HÚC ĐỨC
+0.799	0.797	0.047	TUẤT
+0.142	0.786	0.088	Thái Ảm hđm
+0.686	0.786	0.078	/4 Khúc mili
+0.148	0.773	0.070	Cinh Dương
+0.146	0.762	0.066	Lưu Dương
+0.140	0.730	0.078	THIÊN DI
+0.275	0.730	0.127	ĐÂN GIAO HỮU
+0.452	0.730	0.037	SỮU
+0.645	0.730	0.023	TI
+0.667	0.730	0.109	ĐIÊN TRẠCH
+0.811	0.729	0.035	HƠI
+0.140	0.719	0.078	Từ Vi miễu
+0.322	0.719	0.090	Thiên Cơ hơm
+0.678	0.718	0.109	Thái Dương hãm
+0.139	0.706	0.107	Thiên Phú miều
+0.320	0.704	0.043	Đà La
+0.320	0.694	0.053	Lưu Da
+0.454	0.655	0.078	H. 215
+0.211	0.614	0.138	- Dịch nghĩa:
+0.214	0.592	0.639	Thất Sát đến cung thân hay cung mệnh, lưu niên có các sao
+0.138	0.570	0.363	hình kị, chủ về tai họa, tổn thương.
+0.211	0.548	0.115	- Chú giải:
+0.216	0.526	0.634	Nguyên cục có Thất Sát ở cung mệnh. Lưu niên lại đến cung
+0.138	0.504	0.713	Thất Sát, gặp các sao hung hình, kị, lưu sát; hội hợp với sao lộc thì có
+0.138	0.481	0.384	thể hóa giải. (Xem hình 213, 214, 215)
+0.209	0.439	0.156	- Nguyên văn:
+0.216	0.418	0.277	*Lê**RE, M0*
+0.214	0.396	0.503	Sát lâm tuyệt địa hội Dương Đà, Nhan Hồi yếu chiết.
+0.209	0.374	0.142	- Dịch nghĩa:
+0.214	0.352	0.634	Thất Sát đến Tuyệt địa hội hợp với Kinh Dương, Đà La, thì
+0.135	0.331	0.255	chết yếu như Nhan Hồi.
+0.207	0.307	0.119	- Chú giải:
+0.207	0.287	0.639	Nguyên cục có Thất Sát ở cung Tuyệt, nếu lưu niên lại là
+0.135	0.265	0.713	cung Thất Sát, bị Kình Dương và Đà La của nguyên cục hội chiếu, bị
+0.138	0.243	0.708	Lưu Dương và Lưu Đà xung khởi. Nhưng nếu gặp sao lộc thì có thể
+0.138	0.218	0.092	hoa giải.
+0.136	0.151	0.230	KHÁM THIÊN GIÁM BÍ CÁP
+0.793	0.147	0.047	571

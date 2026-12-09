@@ -1,0 +1,35 @@
+0.346	0.919	0.346	• Co duc woag quyin Iunc va mudn lam Linh dao, vi vay co
+0.308	0.897	0.385	quyet tam phain dsiu, doi voi bin thin co doi hoi rat cao va thuing
+0.308	0.875	0.215	xuyin ddke thic dE dat thanh muc tieu！
+0.349	0.854	0.344	- Theo dudi quyin uy. cho nin oo cing phu mang tinh chuyin
+0.308	0.833	0.385	nghitp de vugt len: c6 khit vong trong nghe nghitp, cho nen bieu
+0.308	0.811	0.385	hitn rat manh me tinh thin trich nhifm, tinh thin chuong vinh du
+0.308	0.790	0.154	vi tic phong rit qua quyet
+0.346	0.768	0.346	•Long tu tin, tinh thin titn thi, tim trang theo dusi thinh
+0.308	0.747	0.385	turu. thay se caiu tric thinh tinh chit cia H6a Quyin. H6a Lic la li
+0.308	0.722	0.385	tuong la khat vong, rhung khing nhat dinh se co hanh ding cing
+0.308	0.702	0.385	khong nhat dinh se co tinh thin thuc titn. Cin Hoa Quyin Ih quyet
+0.308	0.680	0.385	tm thue hiktn, cho nen se co hinh ding thuc tE, cing nhio viy.
+0.308	0.660	0.385	thuing thuong ho noi bft trong doin the, cing nho co chi nhin
+0.308	0.638	0.385	hudng toi tuong Lai va nlng Iuc Linh dyo chi huy, nen duoc nhifu
+0.308	0.616	0.385	ngubi tin nhifm, duoe khing dinh va ton trong. Vi vay. Hba Quyin
+0.308	0.594	0.385	o cung quan Ifc thuing Ih nguoi co khd ning Lim vifc o caip Lanh
+0.346	0.552	0.346	• Bin than giG ki luft rat nghitm, nhung c6 doi dai khoan
+0.308	0.529	0.310	dung voi nguoi khic hay kdng thi cin phas lufn theml
+0.346	0.507	0.346	• NEu trong cung quan lx ngoli Hbs Quyfn, con co chc sao
+0.308	0.487	0.385	khdc nhu Kinh Duong, Di La, Hoa Tinh, Linh Tinh, lh chi ve phach
+0.308	0.463	0.385	16i, thich ra oal. co khuynh hudng khing khing mot muc va dfc tal
+0.308	0.441	0.385	co tinh hay ep budc nguol khic, giim tinh hop quin, vi se ning tinh
+0.308	0.421	0.103	anh hiing ca nhin，
+0.346	0.397	0.344	• NEu cung quan lic o6 H6a Quytn va Hba Lic ding aung.
+0.308	0.375	0.385	trong nghe nghitp minh tpo cing hic vira chim chit hinh tugng bin
+0.308	0.354	0.385	thin vin cham lo sur nghitp thinh tyu, cin du sic lip ke hoach cho
+0.308	0.332	0.385	tuong lai holc lam thim cing vifc nguabinghe chinh. Vi du nhu, vira
+0.308	0.310	0.385	di lim vira di hoe them, mi mon hoc themn niy co the tro gip cho
+0.308	0.286	0.190	viee thang tiEn trong nghe nghitp
+0.346	0.242	0.187	Cung quan loc co sao Hoa Khoz：
+0.346	0.222	0.344	Hoa Khoa chi ve phong thai van nha, thanh cao, hitn dat，
+0.308	0.202	0.385	hexe thdic, hoe vin, khi chit, him duing, Ii trfi, lim vifc co phuong.
+0.308	0.177	0.385	phap, co khuyah huong xemn trong hinh tipng phim durs, gic chi
+0.308	0.155	0.154	huing, danh vong, chircvi
+0.492	0.113	0.200	TRLNG CHAU TE VI DiU SO -TU HOA PHAI

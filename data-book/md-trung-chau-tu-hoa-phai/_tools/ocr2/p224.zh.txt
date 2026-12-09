@@ -1,0 +1,35 @@
+0.308	0.919	0.387	biet, mdy moc thiet biy te. Nhung neu gip Dia Khong, Dia Kitp, thi|
+0.308	0.897	0.308	cung c6 the chuyen sang huong ton giao de phat trien|
+0.349	0.855	0.162	Cung tai bach co Phi Quin：
+0.349	0.832	0.346	Trong bo ba "Sat Ia Tham"， Pha Quin La sao co luc pha hoal
+0.308	0.811	0.387	manh nhat, chi ve phh hiy tat ch rGi tao dung Iai chi moi. Pha Quan
+0.305	0.790	0.390	• cung thi bach thi That Sit tat nhitn se o cung quan I6c, so voil
+0.305	0.768	0.390	truing hop That Sat o cung tai bach thi Phd Quin xung ding va
+0.305	0.746	0.390	thitu suy nghi hon, cing dim hinh ding hon. Ckc t5 hop Phis Quin
+0.305	0.724	0.118	o cung tai bach nhur/
+0.346	0.702	0.349	• Phd Qukn doc toa, vi That Slt afc toa o cung quan Ifc nin
+0.305	0.680	0.390	nghe nghitp thich hop nhat la vin ding vien, holc quin nhin, cinh
+0.308	0.658	0.387	sht, cing co the tw kinh doanh hay phu trdch bo phgn kinh doanh
+0.305	0.636	0.082	cia xi nghitp.
+0.346	0.614	0.349	•T6 hop :Ti Vi Pha Quin' ding cung vi ting them tinh
+0.308	0.594	0.387	ving ving nen ngoli vo nghitp, cing o6 thf lim ngubi chiu trach
+0.305	0.572	0.213	nhifm nghifp vu cho mbt cong ti kn
+0.349	0.551	0.346	- T6 hop "VG Khic Pha Quln" tuong t nhur truing hop Pha
+0.308	0.527	0.387	Qudn doe toa, caing dfu co tinh cich kich Iiet thich hop vi nhing
+0.308	0.505	0.387	chirc vu vat va va doi hoi tinh xung kicy nhug vi VG Khic thufe
+0.308	0.483	0.387	kim, con Pha Quin thufe thiy, cho nin noi dung nghitp wu co the co
+0.305	0.461	0.262	Ien quan dEn difn tG, kim thufe hofe hda hoc
+0.346	0.439	0.349	• T6 hop "Litm Trinh, Fhi Quln'， ve nghif nghitp kho trdnh
+0.308	0.416	0.387	co y vi giao chith, canih tranh trong do, nhung vi cung quan Ic la Tir
+0.308	0.396	0.387	Vi. Thit Sar"， cho nin tuong d5i 6n dinh, co khi ning Lam vifc trong
+0.308	0.374	0.372	mit co ciu dang Ion, dim nhifm cing vifc quing cho hay thuet ke...
+0.351	0.333	0.279	2） Anh huong cia hung tinh, phg tinh vi tir hoa：
+0.349	0.310	0.346	Cung thi bach Ia oira ngo giso dich, ging nhu hai cing dE
+0.308	0.288	0.387	thuyEn be ra vao. Chc sao trong cung thi boch lh bifu thi phuong
+0.308	0.266	0.385	cich kitim tien muu sinh cia minh tao, vi du nhur cong vife chuyen
+0.308	0.246	0.385	min hay mit nghe rieng nio d6: lay mft goe di khac de noi, con bao
+0.308	0.224	0.385	gom ca ning luc bifu hitn trong ngha nghitp. Lurc the ding cia cac
+0.308	0.202	0.385	hurg tinh, phu tinh, ti hda xust hifn trong cung thi bach khing phai
+0.308	0.180	0.385	la nho, ching co the lam thay dsi xu huing cia chic chinh tinh, cing
+0.308	0.160	0.385	co the phs hoai tinh hoan chinh cia chinh tinh, lam cho no bi gidm
+0.305	0.113	0.023	224

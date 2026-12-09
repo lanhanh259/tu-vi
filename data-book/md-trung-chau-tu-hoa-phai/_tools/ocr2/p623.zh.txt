@@ -1,0 +1,33 @@
+0.305	0.918	0.390	Cing vi "qus thuong tien'， cho nin Hic noi dih chuyin tien bec, hiu
+0.305	0.896	0.390	nhu ho khing bao gio cho muon, tinh khi vira cing coi, via xitu net.
+0.305	0.875	0.390	khitin ho c6 duoe tifn mi de mat ngubi, coi nhu c6 dupe mit dieu loi
+0.305	0.852	0.133	thi phai co mot dieu le
+0.346	0.808	0.146	Cung tai bach co Hoa KF
+0.346	0.788	0.349	D5i voi minh tao tifn la mai quan tim hing diu, chi vio ma
+0.305	0.766	0.390	khing ra, cang nhifu cing tok, chi cin tifn vho tii thi kh6 ma Liy ra.
+0.305	0.742	0.390	khd ha tien，. Nic nbo cing than ting thikiz. Nhung co Ie vi ho thuong
+0.308	0.722	0.388	tien, nen tien cing thuong ho: ho thuong co nheu co hoi tiep can|
+0.305	0.700	0.387	ngvoi giau c6 tifnl Ho co bin Inh Lch phap lust de kitim tien，
+0.305	0.678	0.390	thuing kifim duoc tifn trong tinh thf hon koan, nhumg trong long bat
+0.305	0.657	0.179	an, iic nao cang phai canh glic.
+0.346	0.614	0.138	Cung tal bach co DALa
+0.346	0.594	0.349	Vi cong cu dE kitimn tifn khong duoe sse ben cho lim, nen se
+0.305	0.571	0.390	tith toi theo duing ving. Tuy ho thufu quytt dodn, nhumg Iai la
+0.305	0.549	0.103	ngvoi rat kien tn
+0.346	0.507	0.167	Cung tai bach vo chinh dieu：
+0.346	0.485	0.349	Tuy rat kh6 tim ra duong li kitin tien, nlhung tinh thich ing
+0.305	0.461	0.390	hoan canh rat cao. Ho iudn tinh todn ki luing tnudc khi thuc hien bat
+0.305	0.441	0.390	kj quyit dinh nio, nhung cing c6 kha ning tinh todn ki luong roi
+0.305	0.421	0.390	mi lai khong hanh ding, Neu ho ihing phai lh cao thi trong trin
+0.305	0.399	0.390	chithn tranh ginh tien bec, thi s thobe nhim ngubi the yttu, cho
+0.305	0.375	0.205	khing thufc thanh phin ding gite！
+0.346	0.333	0.344	Ta Phu va Hinu Bat giip cung dien trach hoic cung tai bach：
+0.346	0.310	0.349	Menh tao la ngubi giau co, tnuong hop trubs phin nhieu dya
+0.305	0.288	0.390	vio sin nghitp 15 tien, truing hop sau phin nhifu dua vao ban thin.
+0.305	0.266	0.390	Ta Phu va Hiru Bat deu co y tupng: nhitu: trube khi phat tai，
+0.308	0.246	0.387	truing hop Ti Phu via Hin Bjt gihp cung tai bach la lam vifc nhieu
+0.308	0.224	0.387	va co ninieu co hoi thanih cong hon nguot khhc, con truong hop Ta
+0.305	0.200	0.390	Phu va Hinu Bat giap cung difn trach, khdng co nghis la hoan tokn
+0.305	0.182	0.390	dua vao cha me. ma cin nhb na luc liam vifc, tgo ra difu kien de
+0.305	0.158	0.169	trong tuong Iai nam dem tien
+0.667	0.109	0.023	623

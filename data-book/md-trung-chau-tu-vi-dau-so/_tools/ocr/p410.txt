@@ -1,0 +1,58 @@
+0.144	0.939	0.035	UNI
+0.300	0.940	0.092	] PHU THẺ
+0.439	0.940	0.140	NGO | HUYNH ĐẸ
+0.616	0.940	0.049	MUI
+0.789	0.940	0.053	THẢN
+0.144	0.927	0.072	ự Môn hìn
+0.316	0.927	0.113	Liêm Trinh bình
+0.503	0.929	0.121	Thiên Lương vượm
+0.316	0.914	0.134	Thiên Tưởng vượng
+0.135	0.873	0.081	TÀI BẠCH
+0.248	0.871	0.045	THiN
+0.688	0.871	0.064	PHỤ MÁI
+0.797	0.871	0.049	DAU
+0.136	0.859	0.115	Tham Lang miếu
+0.690	0.860	0.099	Thiên Đồng bình
+0.326	0.820	0.324	Thất sát triều đầu" có tính chất ph
+0.133	0.803	0.076	TẠT ẠCH
+0.255	0.804	0.043	MÃO
+0.324	0.807	0.105	quý quyền lự
+0.686	0.803	0.078	PHÚC ĐỨC
+0.788	0.803	0.056	TUAT
+0.133	0.791	0.095	Thải Ảm hãm
+0.686	0.791	0.090	Vo Khúc miều
+0.135	0.735	0.076	THIÊN DI
+0.261	0.735	0.039	DÂN
+0.312	0.735	0.091	GIAO HỮU
+0.437	0.735	0.041	SỮU
+0.493	0.733	0.094	SỰ NGHIỆP
+0.639	0.734	0.025	Ti
+0.680	0.735	0.107	ĐIÊN TRẠCH
+0.801	0.734	0.045	HỢI
+0.133	0.722	0.080	Từ Vi miếu
+0.316	0.722	0.097	Thiên Cơ hầm
+0.499	0.722	0.103	Phá Quân miếu
+0.682	0.721	0.115	Thái Dương hãm
+0.136	0.710	0.107	Thiên Phú miếu
+0.456	0.661	0.064	H. 76
+0.199	0.619	0.376	- Từ Vi Thiên Phủ đồng cung cách
+0.199	0.596	0.656	"Từ Vi Thiên Phủ đồng cung cách" tức an mệnh ở cung Dân
+0.136	0.573	0.719	oặc Thân, trong cung có Tử Vi và Thiên Phủ đồng tọa (Xem hình
+0.135	0.551	0.142	7). Cổ ca nói:
+0.205	0.529	0.175	F3****
+0.205	0.506	0.175	*2iA58*
+0.201	0.462	0.179	*%615i**
+0.199	0.440	0.113	Phiên âm:
+0.201	0.416	0.341	Đông cung Tử Phủ quý sinh nhân,
+0.201	0.393	0.359	Thiên địa thanh minh vạn tượng tân,
+0.201	0.372	0.306	Hi ngộ Dần Thân đông đắc địa,
+0.201	0.350	0.337	Thanh danh lỗi lạc động kiên khôn.
+0.201	0.327	0.125	Dịch nghĩa:
+0.199	0.305	0.361	Từ Phủ đồng cung sinh quý nhân,
+0.199	0.282	0.320	Trời đất tươi sáng vạn vật tân,
+0.199	0.260	0.335	Ưa gặp Dần Thân cùng đắc địa,
+0.199	0.240	0.353	Tiếng tăm lỗi lạc động khôn kiền.
+0.199	0.195	0.647	Đây là cách cục này rất đáng thảo luận. Từ Vi là chủ tinh Bắc
+0.140	0.172	0.706	ầu; hơn nữa Từ Vi còn chủ về quý, Thiên Phú chủ vẽ phú, xem ra
+0.140	0.132	0.216	HÃM THIÊN GIÁM BÍ CẤP
+0.795	0.125	0.045	413

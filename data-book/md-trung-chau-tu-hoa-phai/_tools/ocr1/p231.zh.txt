@@ -1,0 +1,38 @@
+0.212	0.918	0.520	nen tam tu cua menh tao thugc loai nong nay, khong yen dinh.
+0.271	0.898	0.520	（3） Tiep theo y tren, vi tam tu kh6 yin dinh lai phai chiu dumg
+0.216	0.875	0.576	Ap lus, nen minh tao thubng thuong kh6 vui ve that sur. Cing do
+0.212	0.852	0.580	H6a Ki la hau qua ctia H6a Lic, Hoa Khoa va Hoa Quyin, nen cling
+0.212	0.830	0.580	chi ve thu gifiu moi dy khuat, niem vui, va nbi buon trong cung 13t
+0.212	0.810	0.580	Ach. Menh chi la miu nguoi dien hinh cia truing hop nuot nuGc
+0.212	0.787	0.204	mit ma phai mim curbi.
+0.268	0.762	0.524	（4） Cung tit ich ding vai tro then chot trong vifc khoi dong
+0.212	0.742	0.580	the chat, stic khbe, Xem xet tir cung tat ach co the biet duroe benh tat
+0.212	0.718	0.576	co nay sinh hay khong. Cung tat ach co dic tinh chira d bin trong.
+0.212	0.698	0.580	con H6a Ki co thc dung gay phitn phirc, rdc roil rit kh6 trt truing
+0.212	0.678	0.580	hop cung tit ach co H6a Kila di mic benh man tinh, hosc benh tat
+0.212	0.653	0.420	khong ro ring. co nguy co cao mhc benh ung thu.
+0.268	0.630	0.520	（5） Do cung tft ich la cung tiem thdire, c Hoo Ki, la g tuong：
+0.212	0.610	0.580	tiem thic cia menh tao khong duroc sang sia, noi tamn caing thuring
+0.212	0.588	0.576	u am, ding thoi co mot s5 bi mat khong the cho nguoi khdc bitt.
+0.212	0.565	0.461	Phoi hop voil y （4）， menh tgo co the mic benh tinh thin.
+0.268	0.545	0.524	（6） Vi H6a Ki d cung tst ach Ih & cung vi tong hoa cia "nga
+0.212	0.523	0.580	cung"， so sdnh voi chc "tha cung"， vi vay. menh too di nang mic
+0.212	0.498	0.576	cam tu t, hanh vi co thien huong bho thd. V long tu trong khicn
+0.212	0.478	0.576	menh tao kho bitu hien tinh cim caia minh, co ldc hoi thiin kinh chil.
+0.212	0.455	0.223	hay nghi ngb ngubi khdc.
+0.271	0.432	0.517	（7） Cung tat ach Ia cung vi tir ntr cu cung phu the, c H6a KI，
+0.212	0.410	0.580	thuing thuring chi ve trurce khi kitt hon, ngubi phoi ngiu da timg
+0.212	0.388	0.580	that bai trong tinh yfu, ma con Ia moi tinh khhc cot ghi tam: thong
+0.212	0.365	0.580	thuing Ia menh tao khong biet cau chuytn qus khir nay, nEu ngudi
+0.212	0.345	0.580	phoi ngfu khong cin than, de menh tao biet diroc, co thi ho si phin
+0.212	0.323	0.141	timng rat kich liet.
+0.268	0.298	0.524	（8） Cung tat ach la vi tri cta cha, c6 H6a Ki. la y tugng: cha co
+0.212	0.277	0.580	cSus chuyen tinh cam khG th8 l6 voi ai, nhung vi se tao ra am anh o
+0.212	0.255	0.576	cung phu mau, nen chi ve chuyin tinh niy khong duge hoa hop.
+0.212	0.232	0.580	Phain tich tong hop, la y tuong: menh tao doi vGi cha vira thuong vira
+0.212	0.212	0.327	han, tinh cam vira than thiet vira xa lo.
+0.275	0.188	0.509	（9） Cung tat ich la cung vi khi st cia cung ditn trach, cs H6s
+0.223	0.168	0.561	si la g tuong: menh tao kho gilr diten trach, dtn dai vin Hiba Ki b
+0.212	0.145	0.580	xung kich, thuong thuong phai ban di hoic oo bat dong san nhumg
+0.212	0.097	0.033	232
+0.494	0.102	0.297	TRUNG CHAU TI VI DAUSO-Ti HOA PHAI

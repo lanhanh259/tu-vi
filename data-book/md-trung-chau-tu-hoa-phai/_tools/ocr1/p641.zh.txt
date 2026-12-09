@@ -1,0 +1,37 @@
+0.216	0.922	0.115	dE luan doan，
+0.271	0.900	0.517	Gia thiet muon biet tai van va tinh hinh quan li tien bac cua
+0.212	0.878	0.576	mot ngubi, thi can phai ding "phi cung hoa tuong" cia cung vi
+0.216	0.855	0.572	quan loc （tirc cung menh） cia cung tai bach lam difm quy chifu, xem
+0.212	0.833	0.416	tir hba ［can cungl roi vao cung nao de luin doan.
+0.271	0.812	0.520	Mubn biet tinh hinh vsn liting tien bas, thi phai ding "phi
+0.216	0.788	0.576	cung hba tuong" cia cung vi tai bach （tirc cung quan I6c） cia cung
+0.212	0.767	0.580	tai bach lam difm quy chieu, xem tir hoa roi vao cung nao de luin
+0.216	0.745	0.059	dodn.
+0.286	0.722	0.138	2） Cung quan Iox
+0.286	0.702	0.487	Auon biet cach cuc sur nghifp cia menh tao t6t hay xifiu, t
+0.216	0.678	0.572	phai lsy cung quan Ioc cia nguyen cuc I5p thhi cuc, roi phoi hop voi
+0.216	0.657	0.572	Ivoa tuong cin "cung chikc hodin vi" xem ti hoa Ican cung/ roi vao
+0.216	0.635	0.368	cung nio, thiy tuong the nao dE luin doan.
+0.275	0.612	0.509	Muon biet nang Iuc Lam vifc cia menh too, hoin canh hiru
+0.219	0.592	0.569	ninh va bai canh va hinh cia su nghitp uru hay liet, thi phai ding
+0.216	0.570	0.572	cung quan Ioc tur Lam thft va dung, ily te hon Ican cungl cta no lam
+0.216	0.545	0.576	dim quy chifu, xem ti hoa Ican cungl rol vho cung vi nbo cia cung
+0.216	0.525	0.197	quan Ioe delugn dodn.
+0.268	0.503	0.524	Neiu mudin bitt tinh trang qua loi giio menh too voi diong sur
+0.216	0.478	0.576	hode gica manh tgo voil ngan hang, thi phai diang tt hoa ［can cung）
+0.216	0.457	0.576	cla cung vi huynh di （tic cung diten track） cia cung quan Ifc lam
+0.216	0.437	0.576	ditim quy chifu, xem ta hoa ［can cung］ cia n6 roi vio cung vinio de
+0.216	0.412	0.576	Iuin dodn, vi cung vi huynh de cia cung quan Ibc la su nghitp cia
+0.215	0.392	0.134	nguoi hop thc.
+0.279	0.347	0.502	Ke dtn, nguyin thc phi hoa cia "tir hoa phi cung". Dfu Si
+0.223	0.325	0.558	ihin manh sur bitn hba cia "Djch"， Dich la am duong vay. duong
+0.216	0.303	0.245	chi ve dong am chi ve tinh
+0.271	0.280	0.517	Lay "tir hoa phi cung" de noi, neu cung A Ia cung phat xa.
+0.219	0.258	0.565	phi hoa tuong diin cung B, goi la "giao dich". Doi voi cung A, tuong
+0.219	0.237	0.565	"giao dich" nay goi la "hoa xuar; dsi voi cung B, tuong "giao dich"
+0.216	0.215	0.572	niy goi la "hoa nhap". NEu tuong "giao dich" la Loc, Quytn, Khoa，
+0.219	0.192	0.565	phi din cung B mi giy anh huing ti doi cung （cung C） thi goi la
+0.223	0.172	0.561	chitur. Ntu turong "giao dich" Ii Ki phi den cung B ma gay anb
+0.216	0.148	0.390	hurbng tGi dti cung （cung C） thi goi la "xung".
+0.216	0.098	0.033	642
+0.491	0.105	0.294	TRIING CHAUTUMDAISO- TT HOA PMA

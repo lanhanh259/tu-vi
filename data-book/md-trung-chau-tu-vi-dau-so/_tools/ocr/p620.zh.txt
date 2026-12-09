@@ -1,0 +1,35 @@
+0.197	0.937	0.171	-Nguyen van：
+0.201	0.916	0.380	擎单对守在面宫，岁进早陀慶命凶，
+0.201	0.894	0.671	Kinh Dirong dsi thi tai Dau cung, tue dier Dreong Ed Canh men
+0.119	0.865	0.057	hung
+0.199	0.844	0.150	- Dich nghia：
+0.203	0.823	0.670	Kinh Duong thu b cung dai la Dau, lunu nien co Kinh Duomg
+0.121	0.799	0.600	Da La tring diep, ngubi sinh nam Canh, menh hung.
+0.199	0.772	0.125	-Chi giai：
+0.203	0.749	0.669	Day la nbi vE mrong hop Kinh Duong va Da La cia nguyen
+0.119	0.725	0.606	cuc tring diep vdi Kinh Duong va Da La cua van han
+0.199	0.676	0.171	- Nguyen van：
+0.203	0.654	0.281	羊陀流年鈴，破面宇斑痕
+0.203	0.629	0.476	Dirmg Dilunu nien linh, pha dien tu banngan.
+0.199	0.603	0.152	- Dich nghia：
+0.203	0.580	0.669	Kinh Duong va Da La, Linh Tinh cia luru nien, chi vE mat bi
+0.119	0.557	0.116	10m d6m.
+0.199	0.531	0.124	-Chu giai：
+0.203	0.508	0.667	Linh Tinh cia nguyen cuc bi Kinh Durong va Da La cia ln
+0.121	0.484	0.456	nien den giap cung, chi ve "hinh khac".
+0.197	0.435	0.169	-Nguyen van：
+0.201	0.412	0.332	擎羊童造流羊，西施倾命顾身.
+0.201	0.387	0.659	Kinh Dueomg Iring phing Linu Ducong, Tay Thi khurgh menh utin than
+0.197	0.363	0.152	-Dich nghia：
+0.199	0.339	0.628	Kinh Duong Bip Lru Duomng, giong nhur Tay Thitevin.
+0.197	0.316	0.124	-Chu giai：
+0.201	0.292	0.665	O day cing ndi vE truong hop Kinh Duong va Da La cin
+0.119	0.267	0.693	nguyen auc tring diep voi Kinh Durong va Da La cia van han.
+0.195	0.223	0.171	-Nguyen vin：
+0.201	0.198	0.355	擎羊日月同宫，男克妻而女刑夫，
+0.199	0.173	0.653	Kinh Duong Nhat Nguyet doing cung,nam khdic the nhi nie hinh phe
+0.195	0.152	0.155	-Dich nghia：
+0.199	0.126	0.659	Kinh Durong, Thai Duong, Thai Am dong cung, chi vE ne
+0.116	0.106	0.417	menh khac vo, nir menh khac ch6ng.
+0.116	0.064	0.250	KHAM THIEN GIAM BI CAP
+0.821	0.057	0.033	必

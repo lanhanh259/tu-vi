@@ -1,0 +1,35 @@
+0.123	0.934	0.754	Mon'cing chu ve vat va thi phi: gap cac sao sat, hinh, ki hoi chieu
+0.121	0.911	0.758	thu cang te. Co cac sao phu ta cait pho tro, neu gap "Minh chau xuat
+0.121	0.888	0.756	hait at se xay ra tinh hinh don doi co Igi. hoac phic lo hi khanh
+0.119	0.863	0.290	tchuyen mimg） cing den.
+0.197	0.818	0.345	•Thien Ding, Thien Lurong*
+0.203	0.794	0.676	*Thien Dong, Thien Luong*dong do a hai cung Din hoic
+0.119	0.770	0.758	Than, cing thuoc cadh cuc "Ca Nguyet Dong Luong". Nhumg "vien
+0.117	0.749	0.762	thu lair trong *Co Nguyet Dong Luong lam vien thur lair
+0.115	0.725	0.766	（机月周梁作交人 Ca Nguyft Dong Luong taic lai nhan）phai thu6c ngwdi
+0.117	0.701	0.760	rot chir khong phai ngudi xau. Boi vi hai sao nay dong cung deu chi
+0.117	0.678	0.762	vE phaim duic cao thupng, tam tinh on hoa thien lurong, di co sat tinh
+0.115	0.654	0.764	ciing chi chi vE cuoe doi nhieu kho khan cain phai hba giai ma thoi，
+0.115	0.632	0.405	chir chang chi ve phaim cach xau xa.
+0.197	0.607	0.682	*Thien Bong, Thien Luong" vra gap sao phu ta cat, nhumg lai
+0.117	0.584	0.764	khong ua Lac Ton, Hoa Loc va Thien Ma. Ngubi khong co Loc T6n，
+0.115	0.560	0.762	Thien Ma co the theo nginh van hoa, quang ba, quang cao. cing
+0.117	0.537	0.762	thich hop cong taic phuc vu xa hoi. Nguoi co Loc Ton, Thien Ma thich
+0.115	0.514	0.764	hop theo nganh giai tri: co dieu da xay ra tinh canh ghi long tac da
+0.115	0.490	0.608	nguii khac gidi, nhung lai khong the ket hop tinh yeu.
+0.197	0.467	0.682	Thien Ding Hoa Lic hoic Thien Luong Hba Loc, dE lam tang
+0.117	0.443	0.762	tinh huding boi roi kh6 xir va va vi ve tinh cam, bat Ipi nhat la nir
+0.115	0.420	0.764	minh, se de biein thanh dau kho vi tinh. Nhumg lai chi ve sy nghiep
+0.115	0.396	0.764	tien trien, kinh qua mot phen toi luyan, se phat dat dot ngot. Thien
+0.115	0.373	0.764	Ding Hba QuyEn hoic Thien Luong Hoa Quyen cung chi vE tinh
+0.115	0.351	0.764	cam roi ram, ma con ban ron, vat va ma chang co chuyen gi dang: vE
+0.115	0.326	0.764	nganh nghe thich hop, thich hop cong viec mang tinh phuc vu. Thien
+0.115	0.302	0.762	Luong Hoa Khoa, thi nen theo nganh vin hoa, hoac dien vien, minh
+0.115	0.281	0.764	tinh difn anh, vi de duoc biet ten tuoi va thich hop l6 dien: nhung
+0.113	0.257	0.561	Hoa Khoa con chi vE Lam tang rac roi vE tinh cam.
+0.199	0.233	0.678	Neu Thien Dong Hoa Ki, lai gip sao hinh,nen theo nganh
+0.112	0.210	0.765	nghe giam sat, ki luat nhumg lai chi vE nam nir deu hon nhan bat
+0.111	0.183	0.045	Igi.
+0.197	0.166	0.682	Dai han hay luru nien gap "Thien Ding, Thien Luong” co Dia
+0.110	0.141	0.769	Khong Dia Kip cing tu tiap voi caic sao sat, hinh, hao thi chi vE tai
+0.108	0.119	0.771	nan, bfnh ist, dinh dang den phap luait, hoic thAm chi cd hinh khic

@@ -1,0 +1,27 @@
+0.310	0.919	0.344	3.1.BO CUC THAT TINH VA CUNG THIEN DIA NHAN
+0.349	0.875	0.346	Tir xua, thanh hith sing tpo ra khoa mfnh I Diu S5, ve
+0.310	0.854	0.382	phuong difn thiet ke bo oyc lip sao nguyin thiy, dic tinh cia tinh
+0.308	0.832	0.385	difu va tinh hinh ching bay vho cie cung, dfu c6 liin qumn diin Dich
+0.308	0.810	0.387	Ii Ha Lac. Tir d6 ching ta c6 the phit hifn mbt loai logic tinh vi mia
+0.308	0.788	0.385	Hi Di t6 sur di dura vio Diiu S5, ching trach khoa menh li nay duos
+0.308	0.766	0.190	Iunu truyen msi cho diin ngily nay.
+0.349	0.746	0.223	Trubc tien ching ta bdt dsu sir lf thuyft
+0.349	0.724	0.344	Vho doi Tong, nhd Ii hoc Thitu Ung 疾 （Khang Tat 康節）
+0.308	0.702	0.385	trong thc phim Hoing Cur Kinh Tf 全極維合 co not： "Troi mo o Ti
+0.308	0.678	0.385	md mat o Tult, dht dong o Sinu ma mat o Diu nguol sinh ra o Din
+0.310	0.660	0.382	md mit & Thin, Hoi thi hon aon, Ti lai khai mb, dgo khbng ngimg
+0.308	0.638	0.385	nghil, vinh vien tuln hodn”（天陽务予而渡奶成，地關於且而沒粉面，
+0.310	0.616	0.110	人生於實而没补中。
+0.585	0.616	0.108	水園晚。Thitn khal
+0.308	0.594	0.385	I T nhi mge ue Tudt, dje tich ur Sinu nhi mnfe ur Dfu, whan sinlh w Din whl
+0.310	0.572	0.338	myt wr Thdn, Hoi hdn afn, TI edi Bhal, Aso bll dink, stah chu todn.）
+0.349	0.551	0.344	Thien dia co thiy c6 chung, sau khi thuen khi thai cvc sinb
+0.310	0.529	0.382	thanh, tral qua mot khodng thori gian nhat dinh, at se hiy dift, sau do
+0.310	0.508	0.382	theo lujt cia Dao ma thil hinh thinh mbt thien dia moi. Li ludn nay
+0.308	0.485	0.385	dugc vin dung trong I thuyelt cung "thien dja nhin' cia Diu S6，
+0.308	0.463	0.136	nhu sau： （XKemn hinh 21）
+0.405	0.399	0.028	matx
+0.672	0.369	0.018	MAL
+0.597	0.345	0.026	nebv
+0.485	0.200	0.031	H.21
+0.667	0.128	0.021	309

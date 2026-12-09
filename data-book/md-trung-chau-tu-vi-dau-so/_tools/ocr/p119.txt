@@ -1,0 +1,36 @@
+0.234	0.931	0.618	• Tham Lang là sao thứ nhất của Bắc Đấu, thuộc mộc.
+0.234	0.907	0.569	• Cự Môn là sao thứ hai của Bắc Đầu, thuộc thổ.
+0.234	0.884	0.612	• Liêm Trinh là sao thứ năm của Bắc Đầu, thuộc hòa.
+0.236	0.860	0.584	• Vũ Khúc là sao thứ sáu của Bắc Đầu, thuộc kim.
+0.234	0.835	0.606	• Phá Quân là sao thứ bảy của Bắc Đấu, thuộc thùy.
+0.195	0.809	0.678	(Sao thứ ba của Bắc Đấu là Lộc Tốn, thuộc thổ; sao thứ tư la
+0.115	0.781	0.759	Văn Khúc, thuộc thủy. Do điều kiện đặc thù của nhóm hợp thành
+0.117	0.759	0.501	tinh hệ nên không liệt vào hàng chính diệu).
+0.236	0.737	0.550	• Thiên Phủ tinh chủ của Nam Đầu, thuộc thổ.
+0.236	0.712	0.614	• Thiên Cơ là sao thứ nhất của Nam Đâu, thuộc mộc.
+0.236	0.686	0.634	• Thiên Tướng là sao thứ hai của Nam Đấu, thuộc thủy
+0.236	0.662	0.616	• Thiên Lương là sao thứ ba của Nam Đầu, thuộc thổ
+0.236	0.637	0.620	• Thiên Đồng là sao thứ tư của Nam Đầu, thuộc thủy.
+0.234	0.614	0.598	• Thất Sát là sao thứ năm của Nam Đầu, thuộc kim.
+0.195	0.589	0.680	(Ngoài ra còn có sao thứ sáu của Nam Đẩu là Văn Xương
+0.113	0.565	0.766	thuộc kim; cũng do điều kiện đặc thù của nhóm hợp thành tinh hệ
+0.113	0.541	0.421	nên không liệt vào hàng chính diệu).
+0.234	0.516	0.622	• Thái Dương là tinh chủ của Trung Thiên, thuộc hòa.
+0.234	0.493	0.604	• Thái Âm là tinh chủ của Trung Thiên, thuộc thủy.
+0.197	0.443	0.676	Mười bốn chính diệu bày bố trong tinh bàn, do quan hệ đồng
+0.115	0.419	0.754	cung mà cấu tạo thành một số tố hợp cơ bản, như "Tử Vi, Tham
+0.115	0.394	0.758	Lang", "Tử Vi, Thiên Phù", "Thiên Co, Cự Môn", "Liêm Trinh, Thất
+0.115	0.374	0.047	Sát"
+0.156	0.370	0.711	, mỗi tổ hợp đều có tính chất cơ bản riêng, do đó thành các "tinh
+0.111	0.347	0.219	hệ" đơn giản nhất.
+0.195	0.321	0.671	Từ trong các mối quan hệ hội chiếu của những tinh hệ đơn
+0.115	0.297	0.752	giản, liên lạc hỗ tương mà thành những tinh hệ phức tạp, như tố hộp
+0.115	0.272	0.750	bỗn sao Thiên Cơ, Thái Âm, Thiên Đống, Thiên Lương là cách cục
+0.113	0.249	0.754	nỗi tiếng "Cơ Nguyệt Đồng Lương"; tổ hợp bốn sao Thất Sát, Phá
+0.113	0.225	0.745	Quân, Liêm Trinh, Tham Lang là cách cục "Sát Phá Liêm Tham
+0.115	0.201	0.750	Nhưng trên thực tế, khi dùng Đấu Số để luận mệnh, võn cẫn phải
+0.113	0.174	0.749	xem xét sự biến hóa khi các tinh hệ đơn giản hội hợp với nhau. De
+0.115	0.151	0.746	đó không cần phải ghi nhớ các tinh hệ phức tạp. Tức là, khi nghin
+0.113	0.129	0.747	cứu Đấu Số, trước tiên bạn cần phải hiểu rõ tính chất cơ bản của cx
+0.113	0.109	0.197	tinh hệ đơn giản.
+0.195	0.077	0.664	Những tinh hệ này sẽ hội hợp hoặc đồng cung với các sả

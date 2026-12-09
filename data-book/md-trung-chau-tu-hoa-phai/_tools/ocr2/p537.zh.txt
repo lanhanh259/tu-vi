@@ -1,0 +1,39 @@
+0.349	0.916	0.344	Liemn Trinh nhip cung menh phin Ion khding nhio luc than
+0.310	0.894	0.382	Liem Trinh & cung minh, cung thin hoke cung tie nit, cung dien
+0.308	0.874	0.385	trach Ih sao dao hoa thii, nfu co Hoa Ki ding cung thi co the nay
+0.310	0.852	0.133	sinh thc dung kifm sost
+0.349	0.832	0.344	Liem Trinh o cic oung Din, Thin, T Hol, co iien quan dEn
+0.308	0.810	0.351	dich ma Neu cung minh c6 tuong dkh mi dong manh.
+0.656	0.811	0.038	thong
+0.308	0.786	0.385	thuing deu di xa phst trien, thSm chi di du hoc mubc ngoai hay lam
+0.308	0.768	0.387	vE mfu dich xuat nhAp khfu, v.v.. Nu lh cung diin trach thi chi ve
+0.308	0.742	0.359	Idic con be di roi xa que huong. o dht khbch mmuu sinh phat trien，
+0.349	0.724	0.344	Thi phi cia Litm Trinh thufc ve phuong difn hint chinhy，
+0.308	0.704	0.385	khing chi vE nhin su. o cung, tit ach thuby tai nan bat ngo hols
+0.308	0.680	0.069	benh nan y.
+0.364	0.655	0.313	m Trinh nhup cung ment luc than Phan kon deu knd
+0.326	0.640	0.351	> ciy. c6 tinh hifu cuine. khbng chiu thua, dl thinh "khbo c
+0.308	0.616	0.097	ma thanh vung"，
+0.349	0.593	0.341	Liem Trinh Hoe Loc ntap cung menh, la nguos kha bao thu
+0.308	0.574	0.333	thifu xung lunc, cho nen thich hop Lim che cing vike an phin
+0.346	0.551	0.346	Liem Trinh Hoa LAc nhip cung mfnh, cung quan ifc, cung iai
+0.308	0.529	0.387	bach, lh g tugng: cing vifc thujn lot; nhip cung cung ditn trach, lay
+0.308	0.507	0.279	tuong gia dinh binh an, ngubd trong nhia hoa hop
+0.349	0.487	0.344	Liem Trinh H6a Lic nhip cung menh, cung difn trach, la y
+0.308	0.468	0.174	tuong: c6 thi l&c va c6 dho hoe
+0.346	0.441	0.346	Liem Trinh Hoa Lc nhip cung luc thin, la y tugng: trong luc
+0.308	0.419	0.313	thin co duyen voi nguoi khkc giot, thufe dbo hoa ngim.
+0.346	0.399	0.349	Liem Trinh HGa Ki chi vf bnh nan y, hole c6 khuynh hubng
+0.308	0.377	0.108	mhc benh ung thu.
+0.346	0.352	0.346	Liem Trinh Hoa Ki niip cung lit ach, cung phic dic, la y
+0.308	0.333	0.185	turong: tai ach, Ih tai hoa bat ngo.
+0.346	0.310	0.346	Liem Trinh H6a Kj cin la sao chi vE thi phi, nhip cung tie ni
+0.308	0.290	0.382	hosc cung difn trach, dfu chi vi trong niha nhieu thi phi, nhin vien
+0.308	0.266	0.251	cong vu thi pham "quan phi" ve hanh chinh.
+0.346	0.246	0.349	Liem Trinh H6a Ki nhip cung thien di xung cung minh, cing
+0.308	0.222	0.128	chi vE tai hoa bat ngo.
+0.346	0.200	0.346	Liem Trinh H6a Ki nhgp cung phu the cung ditn trach, la y
+0.310	0.178	0.379	nong: thi phi trong su nghitp, vi du nhur bi khitn trach, bi dieu
+0.310	0.160	0.105	sang cong tac khic
+0.308	0.116	0.077	THIEN CO LIAN
+0.667	0.109	0.021	$37

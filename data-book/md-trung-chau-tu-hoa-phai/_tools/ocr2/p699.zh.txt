@@ -1,0 +1,32 @@
+0.305	0.918	0.390	bao git dia giin tinh chm cia ngubi ta; netu khing, dba hoa h6ng co
+0.305	0.896	0.256	gal nay se lam cho ban chet mft cach kh6 coll
+0.346	0.854	0.349	Cung menh co Lifm Trinh, Thien Tuing d6ng cung voi
+0.305	0.832	0.079	Kinh Duong：
+0.344	0.810	0.349	Truoing hop Liem Trinh Hoo Ki ngubi nay rat de di sail
+0.305	0.788	0.390	duing, thuing thi phi bat phin va Lay loi ich cia ban thin Lam diem
+0.305	0.768	0.390	xolt phit. Neu la 15 hop Litm Trinh, Thin Tudng ding cung voi
+0.305	0.746	0.390	Kinh Duong, trong c6 thur goi lh cich cuc "Hinh ti gihp in"， sat de vil
+0.305	0.722	0.390	tur duc ch nhan, hay vi sic tinh mh xing vho noi hung hifm （duong
+0.305	0.700	0.336	nhien, L.iem Trinh H6a Kj moi thinh Ilp "Hinh ti gidp Sin"）
+0.346	0.657	0.136	Cung menh co Hba Ki：
+0.346	0.635	0.349	Miu nguoi nay troi sinh khs tu ti phim chuyfn gi cling suy
+0.305	0.611	0.390	nghi rit nhifu, cho nen Iic gip phai vin de tinh cim, thuing thuing
+0.305	0.589	0.390	co khuynh huong suy nghi khong thoang （nhit la cung menh co
+0.305	0.569	0.392	Liem Trinh H6a Ki. vi Liem Trinh hoa khi lam "nu"）， toln suy nghi
+0.305	0.544	0.390	theo huong xaiu, tu tim phien pharc, nhat la se tu hap thu hung tinh，
+0.305	0.524	0.390	Iic khong cach nio nult dups giin rat co thf o nhimg loi noi vil
+0.305	0.502	0.231	hanh vi di dbi khith khong ai ngo dupd
+0.346	0.458	0.146	Cung phu the Phi Quin
+0.346	0.434	0.349	Pha Quin lh mot sao dsy nhing bieh s6, dpi bieu cho nitm
+0.305	0.414	0.390	sin troi sinh cia con nguol Nguii cung phu the c6 Pha Quin
+0.305	0.392	0.390	thuong thuring se doi mit voi mbi tinh chi cho ra ma khong cfu bio
+0.305	0.370	0.390	dap, ho se vi nguii minh yeu ma cho tat ch. Truing hop cung phu
+0.305	0.348	0.390	the lh Pha Qusn ding cung voi Hba Tinh hole Linh Tinh, su bdo dip
+0.305	0.327	0.392	cia mot nira kin" co the lh su phin boi va da kich. Truong hop cung
+0.305	0.306	0.390	phu the la Pha Quin dong cung voi Dia Kitp holc Dia Khong， “mot
+0.305	0.283	0.390	nira kia" cing c6 the lay di moi thir cia ho. Do d6, ngubi co cach cuc
+0.305	0.263	0.390	loai nay, se vi yeu ma thinh hjn, dau kh5 tuyet vong, tam trang
+0.305	0.239	0.121	khing dugc on dinh
+0.349	0.199	0.246	Cung phu mdu hay cung tit ach co Hba Kj：
+0.346	0.177	0.349	Tuytn "phu tie" lh cung phu mSu vi cung tit ich doi xung.
+0.305	0.153	0.390	Vi cung tit ach chi vE binh tit, cing chi vE noi siu thim nhat trong

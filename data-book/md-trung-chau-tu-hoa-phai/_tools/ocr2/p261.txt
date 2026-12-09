@@ -1,0 +1,34 @@
+0.349	0.919	0.182	Cung thiên đi thấy Liêm Trinh:
+0.349	0.899	0.344	Là người theo chủ nghĩa duy mĩ, mệnh tạo thường chú ý đên
+0.308	0.879	0.385	nhân tõ thực tế của hoàn cảnh và hình tượng, vì vậy, cách hành sự
+0.308	0.857	0.385	khác rất nhiều so với niêm tin trong tâm hôn. Mặc dù thông minh và
+0.308	0.835	0.385	có năng lực, thậm chí còn có thế tạo tác những chuyện lớn lao và có
+0.308	0.813	0.385	địa vị xã hội khá tốt, nhưng lại còn cách khá xa với những ham muốn
+0.308	0.791	0.172	tốt đẹp từ đáy lòng lúc ban so.
+0.349	0.749	0.192	Cung thiên đi thấy Thiên Tướng
+0.349	0.727	0.344	Tuy lực tạo tác cực mạnh, thường xuyên có những thành tựu
+0.310	0.705	0.382	và lợi ích tạm thời, nhưng thường gặp phải những tỉnh huống găng
+0.308	0.684	0.385	gượng làm, gặp trở lực mà vẫn tiến tới. Thường thấy thiếu sự thuận
+0.308	0.663	0.385	lợi toại ý, ngoài ra, còn bị mải đũa để trở nên hoàn hảo, cho nên nếu
+0.308	0.641	0.385	không cần phải sửa chữa sau khi chuyện xảy ra, thì cũng để lại hậu
+0.308	0.620	0.385	di chứng, vì vậy người có mệnh cách nãy luôn trông mong dung hợp
+0.308	0.598	0.197	được hai trạng thái mẫu thuẫn này.
+0.349	0.552	0.190	Cung thiên đi thấy Thiên Lương:
+0.349	0.532	0.344	Là người có biểu hiện xuất sắc, còn có thể tĩnh tâm học hành.
+0.308	0.510	0.385	thông minh, cơ trí, lanh lợi, có sức thuyết phục. Nhưng đo tư duy
+0.308	0.488	0.385	hay thay đổi, nên trong quả trình thành việc. thường suy nghĩ quả
+0.310	0.465	0.379	nhiêu hoặc cổ găng cầu toàn mà thành tự trói buộc tay chân. Vì vậy.
+0.310	0.444	0.382	người có mệnh cách này thường mong mỗi hành vi của họ được
+0.310	0.423	0.382	công nhận, khẳng định, thậm chỉ là được bảo vệ. Có điều phải lo là
+0.308	0.401	0.385	mệnh tạo làm việc thiếu nguyên tắc, cho nên sẽ trông mong được ổn
+0.308	0.380	0.215	định bình hòa, và bảo vệ được tiên đồ.
+0.349	0.337	0.185	Cung thiên đi thấy Thiên Đồng:
+0.349	0.315	0.344	Cuộc đời gặp nhiêu phiên toái hoặc không được như ý; rất
+0.308	0.293	0.385	nhiều lúc phiên muộn, suy nghĩ nhiêu về hoàn cảnh của mình. Do cá
+0.308	0.273	0.385	tính hướng nội nên thiểu hùng tâm tráng chỉ làm nên chuyện oanh
+0.310	0.251	0.382	canh liệt liệt: vi vậy, đói với tiên đô tương lai, nếu không phải là thái
+0.310	0.231	0.382	độ ôm giữ tinh trạng yên bình, thì cũng nhấm đến cuộc sống an
+0.308	0.207	0.385	nhàn. Cho nên phần nhiều sẽ đi nghiên cứu hoặc bồi dưỡng văn học
+0.308	0.185	0.385	nghệ thuật; hứng thú hoặc sở thích, thị hiểu thường có tinh chất tính.
+0.310	0.143	0.074	THIÊN CƠ LEẬN
+0.667	0.136	0.021	267

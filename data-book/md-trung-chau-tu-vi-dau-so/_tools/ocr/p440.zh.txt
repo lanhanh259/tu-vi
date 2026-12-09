@@ -1,0 +1,79 @@
+0.242	0.932	0.593	Va lai, trong ba cach cuc, khuyer diem nhifu nhat larant，
+0.162	0.908	0.671	"Quyen LAc tuan phing". Bol v hal sao hoa Cat tu （Bp hrmgs
+0.164	0.889	0.672	cung, cac cung con lai kh6 trarh giam shc, w vay toan oudte
+0.164	0.866	0.589	quan binh, do do khong the col la cach cucrat tdt duoc.
+0.168	0.821	0.092	SVNGIIIEP
+0.322	0.823	0.025	引I
+0.347	0.823	0.097	GIAOHON
+0.495	0.823	0.039	NnO
+0.544	0.825	0.076	THI&N DI
+0.680	0.823	0.033	MUI
+0.723	0.820	0.060	TAT ACH
+0.168	0.808	0.086	Te Vi niong
+0.544	0.810	0.083	KInh Duung
+0.168	0.796	0.092	Thai 8at bimh
+0.168	0.783	0.045	DA La
+0.168	0.750	0.103	DIEN TRACI！
+0.306	0.751	0.041	THIN
+0.347	0.751	0.076	vidu1
+0.721	0.750	0.064	TAI BACH
+0.168	0.738	0.101	Thiln Cemidu
+0.357	0.733	0.160	Ngubi sinh nam K！
+0.721	0.738	0.076	Ps CukeA
+0.168	0.725	0.133	Thiln 1.comg winyk
+0.721	0.725	0.082	Lifm Tiell
+0.355	0.717	0.189	Giep sAl linh is hu danh
+0.168	0.681	0.086	PHOC DUC
+0.306	0.682	0.041	MAO
+0.719	0.681	0.047	TITNG
+0.162	0.669	0.127	Thien Tutng hdm
+0.164	0.610	0.084	PHV MAU
+0.306	0.610	0.039	DAN
+0.355	0.610	0.053	MENH
+0.497	0.610	0.035	S U
+0.540	0.609	0.087	HUYNH DE
+0.692	0.611	0.014	™I
+0.716	0.611	0.060	PHU TH！
+0.168	0.596	0.125	Thal Duomg vugg
+0.357	0.597	0.138	Va KhGr mifu （LOe）
+0.542	0.597	0.119	Talfa Bden rucng
+0.719	0.597	0.082	Tie Pbe
+0.170	0.586	0.090	Cu Mtn mida
+0.357	0.584	0.171	Thar Leog mifu （Cuytn）
+0.542	0.585	0.092	That Amwide
+0.501	0.533	0.072	H. 101
+0.175	0.493	0.045	TUNO
+0.324	0.495	0.105	T PHU TIE
+0.487	0.491	0.039	NOO
+0.538	0.491	0.084	HUYMH D！
+0.671	0.492	0.033	MOI
+0.715	0.493	0.041	M鼻NH
+0.174	0.481	0.078	ThaiAmhan
+0.353	0.478	0.123	Tham Lama rwmk
+0.540	0.478	0.105	Thlo D&aghgm
+0.538	0.465	0.086	Cr Mbe Adi
+0.538	0.453	0.041	DA Le
+0.710	0.456	0.047	Lon Thm
+0.166	0.426	0.083	TAI BACH
+0.304	0.421	0.113	TWINVidy2
+0.710	0.426	0.060	PHU MAI
+0.166	0.412	0.105	Thila Phe midu
+0.710	0.414	0.082	Thai Dered
+0.166	0.400	0.123	Lifm Trish vees
+0.351	0.405	0.179	Ngubi sinh nam Canh
+0.351	0.389	0.264	Thich hop lam cong viec ke tosn
+0.175	0.357	0.060	TAT ACH
+0.298	0.355	0.041	MAO
+0.706	0.358	0.068	THLKT DUC
+0.170	0.345	0.082	V& chlak aif！
+0.701	0.347	0.077	Thl wiadh
+0.177	0.291	0.053	HILN D
+0.302	0.288	0.129	DAN GIAD HIN
+0.702	0.292	0.080	DIEN TBACN
+0.532	0.283	0.086	BNOHI事P
+0.530	0.273	0.076	Te wiaimh
+0.485	0.212	0.076	H.102
+0.230	0.177	0.552	Conhan ruy cb thuylt"Quyen LOc Tuan phine. ue
+0.160	0.156	0.630	mT. rhung lal ching nol How Loe vh Hide Quyen au llg set
+0.160	0.133	0.602	sung ma chi ndi hgl hop Ler Quytn d tam phuong rie chtrh
+0.159	0.106	0.232	KHAM THIEN GIAM BI CAP

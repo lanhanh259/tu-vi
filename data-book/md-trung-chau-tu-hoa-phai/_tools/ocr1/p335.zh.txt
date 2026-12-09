@@ -1,0 +1,34 @@
+0.212	0.920	0.572	nhiem ngwoi Khac, nang tami nghi ki: thieu tu tin, hanh su tru tru.
+0.212	0.898	0.576	bat dinh, khong gibi nam bat co hoi: de bi hoin canh bin ngoii giy
+0.212	0.875	0.580	anh huong den tam trang, duyen voi ngubi chung quanh hoi kem.
+0.212	0.853	0.580	bon ba ben ngoai khong duge thuan loi, hanh han nhieu song gio
+0.212	0.832	0.576	trac tro; tinh tinh thang than, quy trgng tinh nguoi, khong chiem igi
+0.212	0.810	0.580	ich cia nguoi khac, khong thich mac no in tinb; ban than vat va ma
+0.212	0.788	0.580	vian cham lo nguoi khac, chuyen gi da cho la ding thi kien tri chip
+0.208	0.765	0.584	hanh, kho thay doi: ra ngoai di gip tai hoa hojc su co giao thong：
+0.212	0.743	0.580	doi sing tinh cam khong duoc em im, vo chiong duyen bac. （Xin xem
+0.212	0.720	0.312	them muc lien quan trong chuong 6）
+0.271	0.677	0.394	Cung menh phi Hoa Ki nhip cung huynh de：
+0.271	0.655	0.517	Duyen phan bac voi anh chi em, co tinh nghia vfi anh chi em，
+0.216	0.633	0.576	nhumng anh chi em khong c6 tro luc tro luc, co tftn thi din, di xdy ra
+0.219	0.612	0.565	phitn phirc, cur xir khong t6t; it co ban be tri ki, thuong xiy ra tranl
+0.219	0.592	0.565	：hiip thi phi voi nguoi khac, tien bac qua lai si c6 phien phic; tinh
+0.212	0.570	0.580	chm vo chiong kh6 glao luru thong chm, de xdy ro chuyin li hon; tinh
+0.212	0.545	0.580	trang sic khoe khong duge t6t; chil tieu gla dinh that chat nhap
+0.212	0.523	0.580	khong bing xuat: cta hifu, cong ti nbb ma 10m xon, thifiu t6 chirc.
+0.212	0.500	0.238	phat trien khong thuGn lpl.
+0.271	0.453	0.375	Cung menh phi H6a KinhGp cung phu the：
+0.271	0.435	0.517	La"mdc no"' ngudi phai ngiu hose "mdc no" hon nhan, nhat
+0.212	0.410	0.580	dinh se co cufc sding hon nhin, se rat yeu thuong nguci phdi nghu，
+0.212	0.388	0.576	nhung caing c nhitu loi than odn, vo chong y kitin kh6 hoa hop.
+0.212	0.367	0.580	khong duoc ngubi phoi ngau tro luc, neu ket hon sdm, kh6 sding vGi
+0.212	0.345	0.580	nhau diin diu bac, thuing hay cam ram, yiu ma rit dau kh& khong
+0.212	0.322	0.580	ning tinh thian sur nghiep, khong the lam an, gia dinh vi su nghifp
+0.212	0.300	0.580	kho lurong toin; sur nghiep khong thuan loi, tuimg hay thay d6i vifc
+0.219	0.278	0.565	am, nen di lam huong luong, khong muon sang Iip co nghifp: t6
+0.216	0.258	0.572	nhat la nen co cong viec on dinh roi hay kit hon, de vi viin de tinh
+0.212	0.233	0.580	cim hosc gia dinh ma din den tinh trang cong vifc khong duos
+0.212	0.212	0.580	thuin loi: ning benh nghi ngo, hay ghen tuong. NEu Jai chuyen phi
+0.212	0.188	0.468	Hoa LGc nhap cung menh, la y tuong: va ching orieng.
+0.275	0.143	0.357	Cung menh phi Hoa Ki nhap cung tir nir：
+0.494	0.102	0.297	TRENG CHAL TIM DAUSO -THOA PHAI

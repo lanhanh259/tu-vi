@@ -1,0 +1,36 @@
+0.211	0.937	0.565	"Tir Vi, Thien Tuong" cing a cung sur.ghiep. gap cat
+0.129	0.914	0.678	dugc "bach quan trieu cing"， cing thich hop tieh than trong、
+0.129	0.891	0.686	gidi. Neu gip Dia Khong Dia Kiep, thi nen thco nganh cong ngh
+0.129	0.869	0.713	gip sat tinh, thi lam nhan vien nganh khoa hoc in.z dung, chu ve.
+0.131	0.847	0.727	ki nang chuyen mon, neu lam viec trong chinh gidi at st ro dien dac，
+0.129	0.824	0.255	cang khong nen dau co.
+0.207	0.801	0.649	Tir Vi va That Sat cing o cung su nghiep, neu gip sat tih，
+0.129	0.779	0.727	hoic Liem Trinh Hoa Ki thi nen gia nhap quan doi hay canh sat, theo
+0.131	0.756	0.725	vo nghiep thi hon, hoac co the theo nganh cong nghiep, nghe nghiep
+0.131	0.733	0.723	dac biet; gap Long Tri, Phurong Cac thi cang ding, khong nen lam
+0.131	0.711	0.725	viec trong chinh gioi va theo nganh kinh doanh buon ban, e rang se
+0.129	0.688	0.140	co phong ba.
+0.207	0.645	0.140	（2 Thien Ca
+0.207	0.621	0.649	Thien Co thi cung su nghiep, cuoc doi se lam nhieu nghe
+0.129	0.597	0.507	nghiep khac nhau, khong git chuyen mot nghe.
+0.207	0.575	0.649	Neu co cac sao cat Ta Phu, Hiru Bat, Thien Khoi, Thien Viet，
+0.129	0.552	0.727	Tam Thai, Bat Toa hoi chieu, cang chi ve su nghiep phat trien d
+0.129	0.529	0.727	nhieu phuong dien, hoic lam kiem nhieu nghe nhieu chirc. Gip Van
+0.131	0.508	0.727	Xuong, Van Khic, Hba Khoa hoi chieu, nen theo su nghiep van hba，
+0.129	0.485	0.684	hoac theo sy nghiep co lien quan den cong ching, se thanh danh.
+0.209	0.461	0.645	Neu Thien Co d cung mieu, co Hoa Loc, Hba Quyin, Hba
+0.131	0.439	0.725	Khoa hoi chieu, lai gip them Ta Phu, Hinu Bat, Van Xuong, Van
+0.131	0.416	0.725	Khic, Thien Khoi, Thien Viet, thi nen lam viec trong chinh gioi.
+0.131	0.394	0.723	Nhung net Thien Ca lac ham, hoac dong thoi gip sat tinh thi chi nen
+0.129	0.371	0.725	lam viec trong cong ti lon, lam nhimg cong viec co tnh phuc vu cong
+0.129	0.348	0.063	cong
+0.207	0.327	0.649	Thien Co Hoa Loc hay Hoa Khoa d cung su nghiep, 8ip
+0.131	0.305	0.725	Thien Vu, Thien Luong, Cy Mon, co the khoi nghiep bang khoa tinh
+0.131	0.282	0.600	tuong; neu lai gip Hoa Cai thi co the hanh nghe ton giao.
+0.207	0.259	0.645	Co tir sat tinh hoi chieu se lam tang tinh bien dong, tinh
+0.131	0.236	0.721	khong on dinh cia Thien Co, chi ve thurong thay doi cong vifc hoic
+0.129	0.214	0.723	nghe nghifp, hoac lam nhimg nghe nghiep co tinh luu dong curomg
+0.131	0.190	0.312	vi cong tac luon bi dieu dong.
+0.207	0.169	0.647	Thien Co d cung su nghifp co Dia Khong, Dia Kiep, Dai Hao
+0.129	0.148	0.676	hoi hop, thich hop theo nganh cong nghiep, dau co &t se that bai.
+0.131	0.102	0.232	KHAM THIEN GIAM BI CAP

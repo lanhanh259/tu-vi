@@ -1,0 +1,30 @@
+0.480	0.931	0.031	$G0
+0.721	0.926	0.057	PaT arw
+0.355	0.857	0.322	Sinb pt Thin, ngdy 24, ddng 4,nen Ta
+0.162	0.839	0.097	Rafe Ce ah
+0.355	0.840	0.184	Vi. Tant Man, Ta Plo
+0.162	0.782	0.082	FC 附dC
+0.285	0.784	0.039	MAO
+0.723	0.786	0.043	財糖
+0.164	0.769	0.113	Patle Thbeg/usn
+0.160	0.712	0.076	PRt whe
+0.290	0.714	0.035	DAN
+0.483	0.716	0.035	$00
+0.501	0.639	0.066	H6
+0.224	0.595	0.255	- Vin tiaal cng mah
+0.228	0.570	0.614	*Van tinb cng mfrds cach' Nic soo sin o curg misth in
+0.148	0.545	0.696	cung tin, mi amg menks hotk cung ies b afl bong b omn it
+0.150	0.524	0.201	Ti stra C3 ca mdk
+0.232	0.501	0.186	文亚換命向满离，
+0.232	0.476	0.185	西將庄无金過时，
+0.230	0.453	0.189	輸塞以授人袭查，
+0.232	0.430	0.185	予翠骨橙上云梯.
+0.225	0.381	0.370	Vihn tantle chong wefhhk lsinog memn k，
+0.230	0.358	0.309	Hengg sft in oe lofi ngd loi.
+0.224	0.333	0.398	Hie mohe tineg hoioeh wiedle Efuk bnng.
+0.225	0.310	0.356	Thaui ploon don ouf thcobeg oihe ths.
+0.227	0.290	0.129	Dich nphis
+0.225	0.263	0.406	Vin tnlh cinng efn hodeg we mam，
+0.223	0.240	0.379	Khong nen hen ngs heng sit dita，
+0.225	0.216	0.435	Bde muke nung oinh ngadd kink bomg
+0.223	0.193	0.390	Tay vin cant qpof borbec toong mdy.

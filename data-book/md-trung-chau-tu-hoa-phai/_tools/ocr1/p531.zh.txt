@@ -1,0 +1,37 @@
+0.216	0.918	0.576	tinh dien anh mbi lin ra nudc ngoai tuyen truyen quang cao cho san
+0.216	0.895	0.576	phaim moi, deu co the thuoe ve y tuong cia cung thien di ty Hda
+0.212	0.872	0.539	Khow; nhitu ngubi di du hoc cing do tac dong cia ty H6a Khoa！
+0.271	0.827	0.245	（4） Cung thien di ty Hoa Ki：
+0.271	0.807	0.517	Cung thien di tu H6a Ki la can cung thien di phi xuat H6a Ki
+0.212	0.782	0.576	nhung lai nhip vao sao d ngay trong cung thien di. Vidu nhu. cung
+0.212	0.762	0.580	thien di co Thai Duong, Thai Am, ma can cung la At Siru, can At
+0.212	0.738	0.580	khitn Thai Am Hoa Ki, goi tat Ia cung thien di tu Hoa Ki. Duong
+0.212	0.717	0.580	nhien, hifn tugng xiy ra do Thai Am tyr Hoa Ki o cung thifn di se
+0.212	0.695	0.580	Khac voi sao khdc tu Hoa Ki. O day xin nhhe lai, nhimg dieu trinh
+0.212	0.673	0.580	bay trong chuong nay chi la nhimg y tuong co ban, muc dich Ih gidp
+0.212	0.648	0.580	ban doc kitn Iip quan niem. Nhu chc ban deu biet, trong toin bo
+0.212	0.628	0.584	menh bin Dlu S6 chira rit nhitu "mat mi"， chn phai dimng tir nhieu
+0.212	0.605	0.409	goc do khdc nhau de lay do lam cong cu giai mi.
+0.268	0.585	0.524	Durbi day la chc y tuong co ban cia trrong hop cung thien di
+0.212	0.562	0.093	tw Hoa Ki：
+0.268	0.540	0.524	（1） Bst luSn Ia tu Hoa LOc, tw Hoa Quytn, tu Hon Khoa, hay
+0.208	0.515	0.580	tw Hoa Ki, deu ching phai la ch tinh Idic binh thuong, vi thain d xir le，
+0.212	0.492	0.580	chiu dnh hudng chc nhin t6 cia nol do nhu holin canh, vin hda, che
+0.212	0.470	0.580	d6. tip tuc, v.v.. se Jam ra nhGmg chuyin ma JGc binh thuing khong
+0.208	0.448	0.584	co thoi quen nay. Trring hop cung thien di co Hoa Ki ［nam sinh）， 1a
+0.212	0.425	0.580	y tuong: menh tao la ngubi bi quan, trong tam thuimg kh6 trit bo
+0.208	0.405	0.587	ganh ning, hifn tuong nay binh thurong di cb; con ngudi cung thien
+0.212	0.382	0.580	di tr Hoa Ki. la y tugng: vi "dich dong" dtn xir la, nen sinh ra nhimg
+0.212	0.358	0.580	cd tinh va hinh vi ki la, khong hop voi le thuing tinh. So di goi la "ki
+0.212	0.335	0.580	Ie". "khong hop voi le thuring tinh"， la vi loi noi va hanh vi co bieu
+0.212	0.315	0.580	hien thieu li tri, rat lon xon, khong co phep tfc gi. Hanh vi cia ho
+0.212	0.292	0.580	thuing gay ton that cho bin thin ma cang khong thty c6 Iei cho
+0.208	0.270	0.584	nguroi khac. Vi tu H6a Ki se chieu dai cung （la cung menh）， nin se
+0.208	0.247	0.584	khien ban tian menh tgo phai ganh chiu hau qua do loi noi va hanh
+0.212	0.225	0.197	vi cua chinh ho gay ra！
+0.268	0.202	0.528	（2） Cung thien di tr Hon Ki con co y tuong: khong cich nio
+0.212	0.183	0.580	chiu o yen voi canh ngi gap phai; liic & ben ngoii co thE gap chuyin
+0.212	0.158	0.580	khong vui: hay dot nhien phat benh ma bi dau don day vo; hoic vi
+0.212	0.138	0.580	qua vit va nen tinh thin khong duoc sang subt, co nhimg hanh dong
+0.212	0.088	0.033	$32
+0.491	0.095	0.297	TRIINC CR TMDASO-TTRO

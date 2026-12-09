@@ -1,0 +1,44 @@
+0.236	0.931	0.601	Vuong Dinh Chi cho rang, thuyet 1 thi qua de. Pham nguoi
+0.162	0.910	0.672	Sinh nam Binh Dinh thi Khoi Vier se giap cung Tuat, co hGi xuat hien
+0.162	0.888	0.084	qua lon.
+0.236	0.870	0.600	Thuyet 2 hurong di khd, dugc Nhat Nguyet giap menh, con
+0.160	0.848	0.676	cin phai co Ta Phu, Hiru Bat giap menh, co hoi xuat hien khong
+0.160	0.828	0.676	nhieu nhumng hop Ii, boi v, khong phai mpi con duong deu co thE la
+0.158	0.805	0.421	"'van churong chir nghia"， "y thuc du day".
+0.232	0.786	0.604	Thuyet 3 ro rang la khong the, duoc Tir Vi va Thien Phi giap
+0.158	0.766	0.680	menh, tat nhien khang the dugc"Thai Duong, Thai Am" giap menh.
+0.158	0.743	0.400	Thuyet nay nhat dinh co sy ngoa truyEn.
+0.230	0.723	0.606	Theo su truyEn day cia su phu, Vuong Dinh Chi noi cach nay
+0.156	0.702	0.681	Phai la Thien Khoi va Thien Vift giap menh, cung menh Bip An
+0.156	0.681	0.621	Quang va Thien Quy （Xem hinh 83）， chi ve thi d6 ra lam quan.
+0.456	0.643	0.041	NGO
+0.630	0.645	0.039	MUI
+0.793	0.646	0.041	THAN
+0.283	0.588	0.279	THIN Sinh git MBo, ngty S, ihang 12.
+0.801	0.591	0.035	DAU
+0.669	0.579	0.064	Thitn viti
+0.326	0.571	0.072	hay Dinh
+0.283	0.537	0.041	MAO
+0.392	0.542	0.205	Chi v thi db ra lam quan
+0.667	0.538	0.057	MENH
+0.795	0.539	0.043	TUAT
+0.669	0.523	0.068	Thien Quy
+0.669	0.513	0.060	An Quan
+0.285	0.483	0.039	DAN
+0.456	0.483	0.045	stu|
+0.647	0.483	0.021	™I
+0.805	0.483	0.039	Hol
+0.667	0.470	0.072	Thitn Khan
+0.456	0.422	0.068	H.83
+0.220	0.382	0.275	• L6c hop uyen uomg cach
+0.223	0.360	0.619	Cach cuc "Loc hop uyen uong"， tirc la Lic Ton thi menh, co
+0.150	0.339	0.693	Hba Loc d cung hoi hop: hoac Hba Lec thi menh, co Loc Ton dcung
+0.148	0.317	0.694	hoi hop. Nhung khang co tir sat, hinh, ki xung pha thi mdi hop cach
+0.146	0.297	0.156	（Xem hinh 84）.
+0.222	0.275	0.103	C6 ca nbi：
+0.222	0.253	0.170	棵合鴛費橘气高，
+0.224	0.232	0.169	激人文式必英豪，
+0.224	0.210	0.169	堆金积玉身蒙貴，
+0.224	0.190	0.168	爵位高迁衣紫袍.
+0.142	0.140	0.041	423
+0.472	0.142	0.370	TRUNG CHAU TU VI BAU SO- TAM HOP PHAI

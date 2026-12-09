@@ -1,0 +1,35 @@
+0.308	0.919	0.387	tnyc gikc nhgy ben, phin inng nhanh. Nhumg Linh Tinh va Hoa Tinh
+0.308	0.901	0.387	deu co tinh chat phs hoai sur hoin mi cia chinh tinh trong cung tail
+0.308	0.874	0.390	bach, Thong thuing trang thai am u cia Linh Tinh khong keo dai lau
+0.308	0.854	0.390	va de thay dai, khing gidng Kinh Duong va Di La la khing chiu
+0.308	0.832	0.051	thay doi.
+0.349	0.811	0.349	（1） Linh Tinh 6 cung thi bach, chi ve menh tao c6 the dura ra
+0.308	0.788	0.390	phan dmng diu tien trong cic tinh huing, nin co du nirg iuc ding o
+0.308	0.768	0.390	tuytin diu trong clng vitc, vi du: vE nghitp vu quing bi, md ring
+0.308	0.746	0.387	thi truong bin hing, quan he cong oing. phuc vu o quay tiep tin
+0.349	0.700	0.346	（2） Vi Linh Tinh cang co tinh pha hogt, nen se co hifn tuong
+0.308	0.682	0.387	•xlu' xiy ra gibing nhur ba sao Kinh Duong, Di La vi Hoa Tinh, nhu
+0.346	0.635	0.351	• Vin trinh su nghifp cis menh to khong hodn todn thugn
+0.305	0.613	0.056	Igi toai y.
+0.346	0.591	0.351	• Do ch tinh khikin menh tao co thai df xir sy kh& hhip saip, mat
+0.308	0.569	0.179	binh finh lic dsi mat voi ap luc
+0.346	0.545	0.351	• Khac vot Hoa Tinh sau kni phat tket tam trang thi binlh tinh
+0.308	0.525	0.390	tro lai, con Linh Tinh thi nhe chuytn khing vui va de bung cho co
+0.305	0.502	0.069	hoi dop trd
+0.349	0.461	0.167	Cung tai bach c6 Dia Khong
+0.349	0.438	0.346	Dia Khong va Dia Kip l cip sao dot cing thuoc hung tinh，
+0.308	0.416	0.387	nhung Dia Khong khong thufc nhbm sao co tinh cong kich, ma chil
+0.305	0.396	0.390	vE vtin de tur tuong cia minh teo. Dja Khing thitn vE mjt tinh thEn，
+0.308	0.375	0.182	cbn Dia KHtfp lh thien vE vit chit
+0.346	0.354	0.349	（1） Trong cung tai bach thajy Dia Khing, khing chi vE tien
+0.305	0.330	0.390	bac se bi curbp pha, ma la cha ve quan niem kiem tien khic voi ngvoi
+0.305	0.308	0.390	binh thuong cing khing gioi nimn bit thoi co hay tgo ra co hOt: se vil
+0.308	0.288	0.310	thieiu tur tin, do nhay ben, mi giam bot co hpi kitim tien.
+0.346	0.266	0.351	（2） D6i woi vifc kitim tien hole su nghiep, ho co loi suy nghi
+0.305	0.246	0.390	qus li tuong hoa, hofc thitiu long ty tin va himg thd, thjm chi ve
+0.305	0.222	0.390	Phurong dien phat huy ning iuc cing khong dat Gupc minc li tuong，
+0.308	0.202	0.387	cho nen khong cich nio tin tim voi cing wifc.Ngubi nhur vay khong
+0.305	0.180	0.390	di stire dim nhifm cing vife o tuytin diu, ciing khing thich hop v6il
+0.305	0.160	0.387	cong vifc cain phai co su img bithn va tirh toan kheo leo ngay tin
+0.305	0.116	0.077	THENCOLIAN
+0.667	0.109	0.023	227

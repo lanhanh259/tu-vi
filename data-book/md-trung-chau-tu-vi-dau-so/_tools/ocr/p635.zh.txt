@@ -1,0 +1,60 @@
+0.207	0.938	0.119	•Chu gii：
+0.207	0.914	0.665	Theo bf truytn cua phai Trung Chau, truong hop nay chi la
+0.125	0.897	0.197	tien thien bat tic.
+0.201	0.850	0.164	• Nguyen van：
+0.205	0.825	0.293	天城红鸾守命官，男女贪淫.
+0.203	0.802	0.561	Thien Dieu Hong Loan thii menh cung. nam nie tham dim.
+0.199	0.782	0.153	-Dich nghia：
+0.201	0.758	0.671	Thien Dieu va Hang Loan thu cung menh, nam menh hay nir
+0.119	0.735	0.409	menh deu tham dam. （Xem hinh 255）
+0.197	0.712	0.123	•Chu giai：
+0.199	0.688	0.676	Ki nhat la co Hba Tinh, Linh Tinh, Van Xuong. Van Khic
+0.117	0.667	0.111	xung hoi.
+0.119	0.626	0.091	PHOC BUC
+0.279	0.624	0.023	T1
+0.304	0.623	0.115	DIEN TRACH
+0.454	0.623	0.138	NGO SV NCHIEP
+0.643	0.622	0.132	MUI CIAO HCU
+0.809	0.624	0.060	THAN
+0.119	0.611	0.115	Lita Trlat hdm
+0.312	0.610	0.113	Ce Mda wmg
+0.501	0.609	0.129	Thita Tebag nhdm
+0.688	0.610	0.131	Thiee Dbag nromR
+0.119	0.599	0.158	Thea Leng hom （LO）
+0.688	0.597	0.124	Thlkn Loong ham
+0.119	0.552	0.082	PRV MAU！
+0.121	0.542	0.092	Tael Aa Nhlr
+0.256	0.549	0.418	THiv Sinh git Sir. ngty 24, thding 3, nkm Mau TI
+0.678	0.552	0.088	THIENDI
+0.823	0.555	0.045	DAU
+0.686	0.539	0.113	Va Khde nromR
+0.688	0.527	0.099	Tal: satmhdn
+0.686	0.513	0.078	Yan Xuons
+0.413	0.502	0.164	Nam ner ttam dlm
+0.686	0.502	0.062	Thifn Hi
+0.117	0.482	0.060	MENH
+0.259	0.483	0.043	MAO
+0.684	0.481	0.083	TATACH
+0.817	0.481	0.047	TUAT
+0.117	0.471	0.105	Tii Ni biek
+0.686	0.468	0.117	TiAi Drvag ham
+0.115	0.456	0.064	Hba task
+0.119	0.443	0.070	Hbes Le
+0.123	0.431	0.068	Tit Dllo
+0.261	0.411	0.123	DAN PHU THL
+0.452	0.411	0.107	SUU TUNG
+0.657	0.411	0.113	T TAI BACH
+0.832	0.411	0.037	HOI
+0.310	0.399	0.078	Te Vimihu
+0.497	0.398	0.105	Tlle Cemlku
+0.686	0.398	0.072	Linh Tinh
+0.308	0.383	0.119	Pa Osdn nens
+0.454	0.333	0.078	H.255
+0.191	0.284	0.164	- Nguyen van：
+0.197	0.263	0.247	天燒守失委，重婚偷期.
+0.195	0.241	0.413	Thin Dieu thi phu the, tring hon thau ki.
+0.191	0.215	0.152	- Dich nghia：
+0.193	0.194	0.382	Thien Ditu thi phu the， 重婚偷期.
+0.191	0.167	0.123	- Chu gihi：
+0.191	0.147	0.610	Chi gip met minh TA Phu holic Hiru B和t thi cang ding.
+0.470	0.086	0.402	TRUNG CHAU TU VI SAU BO -TAM HGP PHA！

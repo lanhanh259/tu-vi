@@ -1,0 +1,32 @@
+0.349	0.919	0.236	Cung tir nir c6 Hba Lic hole Hoa Quyfn：
+0.349	0.896	0.346	Thuc ra truing hop niy khing phal lh bi "phd tai™， ma la
+0.308	0.874	0.387	chinh tay minh tieu xai tien rat lom, nhung khing phai chi dung hang
+0.308	0.854	0.385	ngiy trong gia dinh, dic bift rat di mang tiin ra cho nguoi khic gioi.
+0.308	0.832	0.387	Neu co H6a Ki bay vho cung nay. thi d6 ding la chuyen "phong hoa
+0.308	0.808	0.387	tuyet nguyit"， nin than trong, vi rat co khd ning se giy ra su tinh
+0.308	0.788	0.374	dai "phi tai" （vi H6a Ki o cung tir nir se xung phs cung difn trach）.
+0.349	0.744	0.133	Cung tir ni co Hoa Ki：
+0.349	0.722	0.344	Vi cung tir ni lh tha cung'， lGic Hde Ki 6 "tha cung” thi
+0.308	0.700	0.385	khong cach nbo "thu vao, ma sf xung kich "ngh cung"， Lam tn hall
+0.308	0.682	0.387	cung dien trach. Mlu nguoi ndy phin nhifu tieu xli tien rit phung
+0.308	0.657	0.385	phi, khong buet tet che, cuoi cung iam hut vonc ngodi ra, con nin can
+0.308	0.636	0.254	thin de phing vi tai kitp dio hoa mi hao tai
+0.349	0.593	0.333	Cung tir nG co Dia Khong, Dia Kifp, Moa Tinh, Linh Tinh：
+0.346	0.571	0.349	Bin sao Din Khong, Dia Kifp, His Tinh, Linh Tinh dfu dugs
+0.305	0.551	0.390	goi la "hao tinh'， chi vE tfn that ten bec tong nha. Nhumg Dia
+0.308	0.529	0.385	Khong, Dia Kitp lh "dinh mat， "rot tifn"： con Hba Tinh, Linh Tinh
+0.308	0.505	0.387	I ph& tair: truing hop trude la im hot llng ting, truing hop sau la
+0.308	0.485	0.387	c6 hitn tuong "pha" va -kon thit, mi con khing vul ve. Nhumg
+0.308	0.461	0.385	thuong thi cing khong nghitm trong （nfu khdng co tic ding cia ty
+0.349	0.397	0.164	Pha Quin o cung dien trch
+0.346	0.377	0.346	Pha Quin chi ve bitin ding cung ditn trach c6 Pha Quin la
+0.308	0.354	0.385	chu ve trong cufc doi se co mft Iin phd sin. Pha Quin H6a Ki
+0.308	0.332	0.385	duong nhiin la dai hung con Pha Quin Hia LAe hay Hba Quyin thi
+0.308	0.311	0.385	cing phii trude bai sau moi thinh, nhung trube khi "thinh"， nhimg
+0.308	0.288	0.338	ngiy thing khong tien cing khong phsi la da ding vuot qua.
+0.346	0.246	0.162	6.1.9. Ai la ngvbi phi tien？
+0.346	0.200	0.346	Ding the tin dung la mjt thoi quen vot. rat tin igi, nhung doi
+0.308	0.178	0.385	voinguoi khong ching noi stre quyin du, thi no se thanh cing cy de
+0.308	0.158	0.385	nguoi ta "an trubc trd sau"， co the din diin tinh trang vugt ngoai t5m
+0.308	0.109	0.021	616
+0.495	0.113	0.197	TRLNG CHAE TE/VI DAISO -TUHOA PHLAI

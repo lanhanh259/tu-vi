@@ -1,0 +1,36 @@
+0.207	0.936	0.144	（10）Cu Mon
+0.207	0.922	0.652	Cu Mon la am tinh, thi cung phu mau thi bat Igi. co the wem
+0.127	0.897	0.732	la sao ac. Trong tinh hinh thong thuong, deu chu ve lam con therat
+0.129	0.874	0.732	ciia bac hay chu, lam con nuoi nguoi khac.neu khong secmuw
+0.128	0.844	0.271	"'hinh thurong khac hai".
+0.212	0.831	0.647	PTRTE Co, Cu Min" dong d3, Hinh chat "knic Nn le
+0.129	0.804	0.732	thuong” cang ning. Cur Mon Hoa Ki, thi giura cha con co nhitu fa
+0.129	0.781	0.712	Feng thi phi: Thien Co oa Ki. thi gita hai doi deu co su timh oe
+0.207	0.759	0.655	"C4Mon, Thai Duong” ding d6, gira hai doi co nhifu rah
+0.129	0.730	0.276	cai 6n ao mot cach vo vi.
+0.207	0.715	0.659	PCu Mon, Thien Dong” dong d6.chi ve gia sin ala dtu o
+0.129	0.686	0.736	ong ba dain dan tieu ma, hoic dat dai nha cira cia ong bia cha re
+0.129	0.662	0.735	khong gitr duoc vi bi ngvoi khac doat, cing chi ve bat lori cho ats
+0.131	0.637	0.406	me, lic nho cha me kho luong toan.
+0.211	0.617	0.655	Cu Mon thi cung phu mau, ua gap Hoa Loc, Hoa Quyin Li
+0.129	0.591	0.738	Ton dong do hoic hoi chieu, khong co caic sao sat, hinh, chui vet
+0.131	0.567	0.735	me giau co. Neu lai gip Thien Vu dong do hoac hoi chieu, chi ve te
+0.129	0.541	0.185	me de lai di san.
+0.211	0.519	0.655	Neu hoi Hba Tinh, Linh Tinh, Kinh Durong, Dia La. Ba
+0.129	0.494	0.737	Khang, Dia Kiep, Thien Hinh, Hoa Ki, thi chi va cha me co "heeh
+0.129	0.472	0.544	thuong khac hai"， hoac nhieu thi phi kien tung.
+0.209	0.422	0.209	（11） ThienTuing
+0.209	0.397	0.657	Thien Tuing thi cung phu mau, neu gap "Tai aim gap i
+0.129	0.373	0.737	thi chu vE cha me giau sang sing tho. Neu gip "Hinh Ki giap at
+0.127	0.350	0.427	chi vE cha me bi hinh khac, benh tat.
+0.209	0.323	0.657	Trong cac tinh hinh thong thurong, Thien Tuing rhip eh
+0.129	0.300	0.737	thi cung phu mau, chi ve khong co hinh khac. Neu Lac ham Bpa
+0.127	0.277	0.739	tinh thi khong co khac; gip cac sao ic sat thi co hinh thuong. m"
+0.127	0.257	0.103	banh tat.
+0.209	0.225	0.657	Thien Tuong rat ki Vi Khic dong d6, chi ve co hinh teel
+0.127	0.203	0.740	khac hair : Vi Khic Hoa Ki thi cang nang. NEu Vi Khic Hoe Kiee
+0.127	0.179	0.740	vE cha me bi nan tai, benh tit; neu cac sao sat, hinh nang te pt
+0.123	0.159	0.141	benh nan y.
+0.209	0.129	0.655	*Thien Turing Liem Trinh~ ding ds, cing tui et ce te
+0.125	0.105	0.740	chuong"， nan tai benh tat; Thien Tudng Hoa Ki thi tinh cim gew
+0.124	0.064	0.253	KHAM THIAN GIAM B CAP

@@ -1,0 +1,31 @@
+0.211	0.938	0.643	Văn Xương gặp Kình Dương, Đà La thì giữa anh chị em có sự
+0.131	0.916	0.124	tranh chấp.
+0.211	0.894	0.645	Văn Xương ở hãm địa gặp Địa Không, Địa Kiếp, Hóa Kị, thì ít
+0.133	0.871	0.292	anh chị em, mà còn bất hòa.
+0.207	0.829	0.129	- Văn Khúc
+0.211	0.805	0.643	Văn Khúc gặp Thất Sát, lại gặp thêm sát tinh thì anh chị em
+0.133	0.783	0.087	bất hòa.
+0.211	0.760	0.645	Văn Khúc ở hãm địa, gặp Địa Không, Địa Kiếp thì ít anh em,
+0.133	0.738	0.723	mà còn có điều tiếng thị phi. Nếu có Kinh Dương, Thiên Hình hội
+0.133	0.715	0.363	hợp, chủ về tranh chấp, kiện tụng.
+0.209	0.671	0.146	- Thiên Khôi
+0.211	0.648	0.398	Chủ về quý mà không chủ về giàu có.
+0.211	0.626	0.561	Gặp các sao cát, chủ về anh em nâng đỡ ùng hộ nhau.
+0.211	0.581	0.124	Thiên Việt
+0.213	0.558	0.643	Giống Thiên Khôi, nhưng lực để kháng sát tinh không bằng
+0.133	0.536	0.134	Thiên Khôi.
+0.214	0.491	0.228	Hoa Tinh, Linh Tinh
+0.213	0.470	0.633	Không ưa gặp Liêm Trinh, Thất Sát, Phá Quân, chủ về ít anh em.
+0.213	0.447	0.575	Nếu gặp Địa Không, Địa Kiếp, Hóa Kị thì có hình khắc.
+0.214	0.424	0.645	Gặp Tham Lang thì chủ về anh chị em có tiền của bất ngờ;
+0.135	0.401	0.584	nếu gặp thêm Hóa Kị, Đại Hao, sát tinh, thì không phải.
+0.211	0.355	0.160	- Kinh Dương
+0.213	0.334	0.641	Gặp Hóa Ki, Thiên Hình, chủ về tranh chấp, kiện tụng; gặp
+0.136	0.310	0.300	Thiên Lương thì càng đúng.
+0.215	0.290	0.641	Gặp Địa Không, Địa Kiếp, Đại Hao, Hoa Tinh, Linh Tinh,
+0.137	0.267	0.713	trong anh chị em có thể có người thất bại, không nên hợp tác làm ăn.
+0.211	0.220	0.086	- Đà La
+0.216	0.201	0.532	Chủ về anh chị em ít qua lại, nhưng không bất hòa.
+0.216	0.177	0.540	Gặp Thiên Mã, chủ về anh chị em rời xa quê hương:
+0.140	0.109	0.234	KHÂM THIÊN GIÁM BÍ CÁP
+0.803	0.110	0.041	357

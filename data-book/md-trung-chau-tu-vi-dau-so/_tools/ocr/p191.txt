@@ -1,0 +1,38 @@
+0.242	0.932	0.642	Nêu "Vũ Khúc, Thất Sát" của cung mệnh hội hợp với Hoa
+0.166	0.908	0.720	Tinh, Linh Tinh, Kinh Dương, Đà La, Địa Không Địa Kiếp, sao hình,
+0.164	0.886	0.720	thì nén gia nhập quân đội hay cảnh sát hoặc là công tác bảo an. Nếu
+0.162	0.864	0.722	sát tinh quá nhiễu, chủ vẽ làm đồ tế. Nếu có văn tinh, hoặc gặp Hóa
+0.164	0.840	0.722	Lộc, Hoa Quyến, Hóa Khoa, thi thích hợp làm bác sĩ ngoại khoa; gặp
+0.162	0.820	0.542	Liêm Trinh Hóa Kị, thi thích hợp theo khoa phụ sản.
+0.238	0.797	0.647	Nếu "Vũ Khúc, Thất Sát" có các sao sát, hình má gặp Lộc
+0.158	0.774	0.524	Tôn, Thiên Mã, thi trái lại, nên làm ăn kinh doanh.
+0.236	0.752	0.318	Nữ mệnh "Vũ Khúc, Thất Sát",
+0.539	0.755	0.348	", nên lấy chồng lớn hơn mình ít
+0.158	0.728	0.119	nhất 8 tuổi.
+0.230	0.706	0.657	"Vũ Khúc, Thất Sát" ở cung mệnh của đại hạn hoặc lưu niên,
+0.154	0.683	0.731	chủ vẽ có biến động thay đối lớn, cát hay hung cần phải xem các sao
+0.154	0.661	0.731	hội hợp đề định. Nếu Hóa Kị thì bị đình chức vụ, có nguy cơ vỡ nọ
+0.154	0.638	0.706	hay sập tiệm; gặp sát tinh thì gặp trắc trở, hoặc sức khỏe không tốt.
+0.226	0.593	0.489	- Vũ Khúc độc tọa ở hai cung Thìn hoặc Tuất
+0.228	0.569	0.659	"Vũ Khúc, Tham Lang" hội chiếu ở hai cung Thìn hoặc Tuất,
+0.146	0.547	0.741	các sao hội hợp chủ yếu tuy giống như "Vũ Khúc, Tham Lang" đồng
+0.150	0.525	0.737	độ ở hai cung Siu hoặc Mùi; nhưng do không gặp Phá Quân, nên
+0.150	0.502	0.737	tính chất có chỗ được cái thiện. Về phương diện tính cách cũng gần
+0.150	0.478	0.737	giống nhau, tức tínp tinh cũng thẳng thắn mà hào sảng, còn có tài
+0.148	0.455	0.739	nghệ; nhưng vẽ phượng diện cảnh ngộ thì lại chỉ trải qua một ít sóng
+0.148	0.432	0.741	gió, trắc trở rôi được thuận lợi toại ý, đồng thời tài năng dễ được
+0.146	0.409	0.550	người ta trọng dụng, vì vậy thành tựu cũng khá tốt.
+0.224	0.385	0.663	Nhưng khi Vũ Khúc găp Lộc Tổn, thì giống với người an
+0.146	0.363	0.743	mệnh ở hai cung Sửu hoặc Mùi, sẽ dễ biến thành tự tư tự lợi, chỉ nghĩ
+0.141	0.342	0.154	đến bản thân.
+0.218	0.314	0.669	Vũ Khúc ở hai cung Thìn hoặc Tuất là nhập "Thiên La, Địa
+0.139	0.292	0.748	Võng", thông thường chủ về chậm phát. Cỡ nhân nói: "Vũ Khúc gặp
+0.138	0.268	0.749	Tham Lang, tuổi trẻ bất lợi." (*# # đ Ik, y * 7* Vũ Khúc hội Tham
+0.131	0.243	0.756	Lang, thiếu niên bất lợi); còn nói: "Vũ Khúc cư cung Mộ, 30 tuổi mới
+0.129	0.220	0.758	phát phúc." (* * I +&, =+ * * i4 Vũ Khúc mộ trung cư, tam thập
+0.127	0.197	0.760	tài phát phúc); tức là chan phát. Ở xã hội hiện đại, sự nghiệp thường
+0.123	0.173	0.766	phát trễ hơn thời xưa, tuổi có thế phát đạt cũng có khả năng kéo dài
+0.117	0.148	0.770	chậm hơn. Theo kinh nghiệm của Vương Đình Chi, có thể kéo dài
+0.113	0.125	0.462	đến 40 tuổi mới có thành tựu vững vàng.
+0.103	0.072	0.041	19
+0.476	0.074	0.409	TRUNG CHÂU TỬ VI ĐÂU BỐ - TAM HỢP PHÁI

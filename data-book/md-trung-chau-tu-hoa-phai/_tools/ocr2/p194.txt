@@ -1,0 +1,39 @@
+0.349	0.919	0.344	- Cung từ nữ của nguyên cục tự Hóa Kị, (như can Ất khiên)
+0.308	0.899	0.385	Thái Âm Hóa Ki), còn cung tử nữ của đại vận tự Hóa Quyền, tự Hóa
+0.308	0.875	0.385	Kị (như can Đinh khiến Thiên Đông Hóa Quyên, Cự Môn Hóa Ki), là
+0.305	0.854	0.387	ý tượng: duyên bạc với con gái, con gái dễ xảy ra chuyện không may.
+0.346	0.832	0.346	- Nếu Phá Quản đông cung với sát tinh ở cung từ nữ, là chủ
+0.308	0.813	0.385	vẽ không có con trai, hoặc có nhưng là "phá gia chi tử" . Sao này rất
+0.308	0.790	0.387	thích đông cung với Từ Vì, Lộc Tôn; trước tiên phải xem Phá Quân ở
+0.308	0.768	0.338	cung vị nảo, Mão Dâu là lạc hãm, các cung vị còn lại đều cát.
+0.349	0.746	0.346	- Nữ mệnh cúng mệnh có Phá Quản, Văn Xương là chủ vẽ
+0.305	0.726	0.387	hinh khắc con cái, không thương yêu con cái; nếu cung mệnh thêm
+0.308	0.702	0.385	Bạch Hã, cung từ nữ lại gặp Hóa Kị và sát tinh, là chủ về duyên con
+0.305	0.680	0.080	cái không tốt.
+0.346	0.658	0.346	- "Sát Phá Tham" nhập cung từ nữ, đặc biệt là trường họp
+0.308	0.640	0.387	một trong ba sao này độc tọa, trước tiên phải xem cung mệnh thế
+0.308	0.616	0.385	nào. Nếu các sao ở cung mệnh bình bình, các sao ở cung từ nữ
+0.305	0.594	0.387	nhập miễu, phân nhiều là con hơn cha; nếu các sao ở cung mệnh
+0.308	0.571	0.385	miếu vượng, còn các sao ở cung tử nữ hăm nhược, phần nhiều là
+0.308	0.551	0.385	"phá gia chi tứ"; nếu cung mệnh mạnh mà cung tử nữ cũng mạnh.
+0.308	0.529	0.182	là cha con đêu cát lợi. Nhưng
+0.487	0.529	0.205	"Sát Phá Tham" mà nhập cung tử
+0.305	0.507	0.387	nữ, phần nhiều cuộc đời của con cái sẽ nhiều thăng trấm; nếu gip
+0.308	0.487	0.385	nhược cung còn gặp sát tinh, phần nhiêu dễ yếu mạng hoặc cuộc
+0.308	0.463	0.090	đời chẵng ra gì.
+0.346	0.441	0.346	- Nữ mệnh thuộc mệnh cách "Nhật Nguyệt phản bối", Thiên)
+0.305	0.421	0.315	Khôi, Thiên Việt ở cung tứ nữ, chủ về có con chậm là tốt.
+0.346	0.397	0.346	- Thái Dương ở vượng địa, đồng cung với Kinh Dương. Địa
+0.305	0.375	0.321	Không. Địa Kiếp ở cung từ nữ, là chủ về có nhiêu con cái.
+0.346	0.355	0.346	- Thái Dương ở miễu địa tọa thủ cung tử nữ, là chủ về có
+0.305	0.333	0.185	nhiêu con, duyên con cái khá tốt.
+0.344	0.311	0.349	- Thiên Tướng nhập cung tử nữ ó Mão hoặc Dậu, là chú về dễ
+0.305	0.290	0.174	có con khác cha (hay khác mẹ).
+0.346	0.268	0.346	- Tham Lang đồng cung với Văn Xương Hóa Kị nhập cung tử
+0.305	0.246	0.185	nữ, phần nhiều không có con cái.
+0.346	0.226	0.346	- Thiên Khôi, Thiên Việt ở cung từ nữ, là con cái ưu tú, duyên
+0.305	0.202	0.118	con cái cũng tốt đẹp.
+0.349	0.184	0.341	- Cung từ nữ có Thái Dương (hỏa) đông cung với Kinh
+0.308	0.163	0.385	Dương (kim) (hoặc Thái Dương cát hóa ở hãm địa gặp Kinh Dương).
+0.305	0.114	0.023	194
+0.492	0.120	0.197	TRUNG CHÂU TỬ VI ĐẦU SỐ - TỪ HÓA PHẢI

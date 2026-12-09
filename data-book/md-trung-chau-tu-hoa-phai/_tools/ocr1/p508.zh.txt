@@ -1,0 +1,36 @@
+0.223	0.920	0.565	aong hojc vi giao te tha tac ma khong biet tiet kiem, se tieu xai tien
+0.219	0.898	0.569	mot caich v6 I6i. Tu Hoa Loc se chieu cung dien trach, la lam ma
+0.219	0.873	0.569	Khong tur luong sic, mua sim va trang hoiang nhi ctra trong rat xa
+0.219	0.853	0.145	hoa, pho truong！
+0.279	0.808	0.257	（2） Cung tir nir ty H6a Quyen：
+0.283	0.785	0.506	Cung tir nir la cung vi tft ach cia cung phic dirc, cic sao d
+0.219	0.762	0.569	cung tir nir co the giai thich Ia chat luong huong thu thir mi chc sao d
+0.219	0.743	0.569	cung phic dirc bitu thi. Cha y eir cia thuyet nay cing giting nhu
+0.219	0.718	0.569	nguyen Ii: Cung menh Ia "bifu" （ben ngoai）， con cung tat ach la "wm
+0.223	0.695	0.558	ben trong） cung phic duc la "I"， con cung ti no la "bidur, v.v..
+0.227	0.677	0.554	Jguyin Inay bat nguin tir thuyet "Nhat luc cing tong"！ Cung phu
+0.216	0.652	0.572	the la cung vi tai bach cta cung phic dirc, do Ta liy chit luong
+0.219	0.630	0.565	hubng thu （vE mat tinh thin va vat chat） trong cung phic dirc doi
+0.219	0.610	0.565	thanh "gid tri tien bac" thuc t, Ja cung vi tieu xhi tien: cho nenicung
+0.216	0.585	0.572	ti na vi cung phu the tuy tuong quan mat thet, nhung o cing
+0.216	0.563	0.572	dung khdc nhau. O day cin nhlc lai, neiu cung phde dirc la mot trong
+0.216	0.542	0.569	nhimng "ngi cung"； viy cung phu the vi cung tir nir cting Ia hal "ngai
+0.216	0.518	0.327	cung" Iay cung phic dic Jam "chusn".
+0.271	0.495	0.517	Duci day la cac y tuong co bin cia cung ti no tu H6a
+0.219	0.473	0.067	Quydn：
+0.275	0.450	0.509	（1） Cung tir nar tur Hoa Loc, doi voi viec cam nhin dao hoa ta
+0.212	0.428	0.572	Iang men mang tinh do tuong, Ih truy cfilu thoa min chir "tinh"； con
+0.216	0.405	0.569	tu Hoa Quyin Ia truy cfiu thoa min "tinh duc"， cho nen khd de xdy
+0.216	0.383	0.309	ra co hoi xung dong "tinh qua dem".
+0.275	0.360	0.509	（2） Tu Hoa Loc la mang tinh "mem"， con tur Hoa Quyen thi
+0.216	0.337	0.565	co tinh ep budc, mot khi tinh tur dio hoa durgc khioi day. co kha ning
+0.216	0.317	0.565	bieh bi dong thinh chi dong, vi lien tuc "no hoar nhumg thdi gian
+0.212	0.292	0.572	hoa no khong dai, nen se c6 hifn tuong thay doi doi tuong tinh yeu
+0.212	0.270	0.260	voi tiin suat cao hon rat nhieu！
+0.275	0.248	0.509	（3） Lic chia tay, se dan den phien phirc, rac rai, vi dsi turong
+0.219	0.225	0.520	tio hoa cta menh tao thuing thuong la ngubi co tinh cimg ran.
+0.275	0.202	0.509	（4） Day la mau nguoi chin mii som vE tam sinh li, cho nen
+0.216	0.182	0.558	con co kha ning ket hon sim, hoic cb hien turong "sim an trai caim".
+0.271	0.158	0.513	（5） Con cai aimg dau, lic quan thic hay day di khong ding
+0.212	0.135	0.569	cach ching se phan img rat manh, khien menh tao cim thiy lo lang.
+0.216	0.098	0.156	KILM TIIIEN B NGI

@@ -1,0 +1,57 @@
+0.135	0.935	0.724	Hba QuyEn， 紅 se co Loe TSn hei hop: cung ti bach mun " Than
+0.137	0.911	0.507	Duong, Thien Luong" an cung. （Xem hinh 315）
+0.216	0.890	0.645	Gap sao loc nang chua chac la hgp voi"Thien Bong Cu
+0.137	0.868	0.723	Mon'， chu vE ua thich an nhan. Neu lai gap daohoa, hoac san le phu
+0.136	0.846	0.727	ta （rhat la Van Xuong, Van Khic）， thi se chi vE rai ram tinh cam，
+0.137	0.820	0.317	thuong de bi dau kh6 vi tinh.
+0.216	0.801	0.647	Nau cung menh co sao I6c nhe, moi chu ve tai loe doi dao，
+0.135	0.777	0.481	nhung cuoc doi van co mot thdi ki gian khd.
+0.214	0.756	0.649	Cung su nghifp la Thien Co"Loc tring diep"， thich hop wi
+0.136	0.731	0.727	cong tac ke hoach tai vw, tai chinh va Kinh te, vach ke sach, nhumg
+0.135	0.709	0.535	cing phai hao phi nhieu tam luc trong cong viec.
+0.214	0.685	0.649	Khuyet diem cia nhom tinh he nay la cung hir nir khong rot.，
+0.136	0.665	0.513	chi ve dE bingudi do minh de bat doat quyin.
+0.139	0.617	0.101	DIEN TRACH
+0.296	0.618	0.125	TISUNGHIPP
+0.456	0.620	0.148	NGO CIAO HI
+0.659	0.620	0.043	MUI
+0.704	0.619	0.076	THILN DI
+0.821	0.616	0.039	mAN
+0.140	0.605	0.095	v&chlah ditu
+0.324	0.606	0.168	Thien Ce midu （Quytn）
+0.513	0.607	0.084	Ti Vimidu
+0.705	0.605	0.093	va chiah dlfw
+0.513	0.594	0.111	Pha Quln mitu
+0.146	0.547	0.070	HUC DUrC
+0.269	0.549	0.047	THIN
+0.706	0.547	0.072	TAT ACH
+0.830	0.545	0.033	UAE！
+0.146	0.535	0.113	TAt Drong vrimtp
+0.706	0.534	0.099	Thlle Pad hink
+0.135	0.478	0.080	PHy MAU
+0.271	0.477	0.043	MAO
+0.717	0.475	0.060	AI BACP
+0.815	0.474	0.043	TiAI
+0.138	0.464	0.088	Ve K&ic hdm
+0.716	0.464	0.080	hal Amnnm
+0.136	0.453	0.092	Taki Sar hde
+0.136	0.406	0.051	MCNH
+0.273	0.406	0.142	DAN HUYNH DE
+0.460	0.403	0.131	SUUPHU THE
+0.675	0.403	0.082	TI TUNG
+0.136	0.394	0.156	Thite Dlag nhin （Loc）
+0.322	0.392	0.133	Tita Tutng mdu
+0.517	0.391	0.103	Cy M&m mucmgk
+0.136	0.381	0.125	Thite Lerog midu
+0.706	0.389	0.101	Lilas Trueb Ade
+0.706	0.376	0.101	Them Lesg iulm
+0.472	0.326	0.076	H.316
+0.205	0.279	0.658	"Thien Ding, Thien Lurong” ding di d hai cung Dan hotk
+0.129	0.257	0.734	Than, ma Thien Ding Hoa Lic, at se bi Kinh Duong hose Da L
+0.129	0.234	0.734	chieu xai cung su nghiep la Thien Co Hoa Quytn; cung tai bach b
+0.129	0.210	0.735	Thai Am doe tos, co Kinh Doomg Da La cing chitu, hnoke Do L
+0.126	0.191	0.275	ding do. （Xem hinh 316）
+0.207	0.163	0.652	Tinh he co ket caiu dang nay ua Kinh Duong mi ghet Di l
+0.127	0.141	0.736	Cap Da La hei chitu se da thanh nguti thich tan giu, hi bing, e
+0.127	0.118	0.732	oti ntlu BAp them cbc sao khoa van va d20 hoe, thl coid rromg w tw
+0.129	0.090	0.240	NONAMA TWRN GUM I CAP

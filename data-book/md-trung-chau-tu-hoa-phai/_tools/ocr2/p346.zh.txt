@@ -1,0 +1,35 @@
+0.308	0.916	0.174	3.4. LUAN VE CHINH TINE
+0.349	0.872	0.177	3.4.1. Tac dyng cia chiah tinb|
+0.349	0.828	0.344	Chc sao lon niho trong Tir Vi Diu S6, sirc anh huimg Ion nhat
+0.308	0.808	0.385	la cac sao cap 1, ting cing c6 14 chinh tinh, theo thir tu nhu
+0.305	0.788	0.387	sau: Tir Vi, Thien Co, Thai Duong, Vi Khic, Thien Ding.
+0.305	0.766	0.387	Liem Trinh, Thien Phi, Thai Am, Tham Lang, Cu Mon，
+0.308	0.744	0.387	Thien Tuong. Thien Luong, That Sat, Pha Qusn. Ngoii 14
+0.308	0.721	0.385	Chinh tinh cua nhom sao cip 1, con co chc sao Kinh Duong, Di La，
+0.305	0.697	0.387	Lok Ton, Vin Xuong, Vin Khds, Ta Fu, Hdnu Bit, Hco Tinh, Lini
+0.308	0.677	0.385	Tinh, Dia Kktp, Thien Khong, Thien Khdi, Thitn Viet, Thien Hinh，
+0.308	0.655	0.385	Thien Ditu, HGng Loan, Thitn Hl, v.w... c6 the anh huing dih sic
+0.305	0.633	0.159	thdi cia cich cuc minh vin
+0.349	0.611	0.344	Trong cung menh co thf Lh mdk haje hai chinh tinh toa thi，
+0.308	0.589	0.387	hay la cung vo chinh difu. DS manh yfu cia cic sao trong cung
+0.308	0.564	0.387	menh l diem y oi quan trong Nic huin dokn minh ban, nhung
+0.308	0.544	0.385	khong the Lay cic sao toa lyc o cung minh de lufn giti mot cich
+0.308	0.522	0.385	khong co gioi han. Lam nhu viy lh xa roi tinh thin cia khoa Tir Vi
+0.308	0.502	0.385	Diu S5, cin khitin cho muc dich aia thult doin menh bi sai lac. CEn
+0.305	0.478	0.387	phai mang cic chinh tinh, hung tinh, cht tinh, phu tinh, ti hoa trong
+0.305	0.456	0.387	cung minh kit hop thinh mnfe chubil, va dung hop voi thude tinh cuc
+0.308	0.434	0.385	ngi hanh （Thay nhi cuc, Mic tam cuc, Kim ti cuc, Th6 ngi cuc, Hoa
+0.305	0.412	0.346	Ivc cuc） cia menh ban, moi c6 the dura ra lujn dodn chinh xic.
+0.346	0.389	0.346	Trong mfnh ban Ti Vi Dis S5 t5ng cing c6 12 cung, cung
+0.308	0.367	0.385	menh la truc chinh cuc ki quan trong, c6 the xem day la cinh cira
+0.308	0.347	0.385	chinh dE burbe vio Tir ViDia S5hoc. Nhung, chinh tinh o cung minh
+0.308	0.325	0.385	chi la mot trong nhinig hang muc phai tham khbo lic doan men，
+0.308	0.301	0.385	kihong dupc din dung qus di mi khing chi g dih tinh quan trong
+0.308	0.281	0.385	cta chic cung khbc, boi vi qug tich menh vin ciamdi mot ca nhin deu
+0.305	0.259	0.387	khkc nhau, chi xean chinh tinh khdng thai thi khing cich nibo ca
+0.305	0.239	0.208	mhin hia" minh vin cia ting ngubil
+0.346	0.217	0.346	Lay Tir Vi o cung Ti lam vi du cung vinbo cing co the thanh
+0.305	0.194	0.387	cung menh, do cing la noi, Tie Vi too lac o cung Ti trong minh bin
+0.308	0.173	0.385	co the hinh thinh 12 cung menh khbc nhau, ma Ti Vi o cung Siru
+0.308	0.152	0.385	cing ci tihe hinh thanh 12 cung minh khic nhau; vi vay. tir tnuvong
+0.492	0.106	0.200	TRING CHATI TU NI DAE SO -TUT HOA PHAI

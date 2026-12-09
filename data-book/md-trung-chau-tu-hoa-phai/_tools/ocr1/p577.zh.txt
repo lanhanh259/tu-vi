@@ -1,0 +1,36 @@
+0.275	0.920	0.178	Tom lai, Hoa OuyEn：
+0.275	0.898	0.509	• Noi ve nguoi la: gioi giang tai hoa, phach I5i, thich ra oai，
+0.216	0.878	0.572	tranh chap, rat chi quan, ua nam quyien, ua tranh luan, tranh bitn，
+0.216	0.853	0.572	tranh chap, can du, can thiep, khong chiu o yen, trong si dien, hap
+0.216	0.832	0.572	tsp nong voi, nghi la Lam lien, co xung luc, lam theo chi truong cia
+0.216	0.808	0.572	minh, tur phu, khong ua bi ngubi khac chi huy, ditu khien hay quan
+0.216	0.788	0.528	thic, tinh thin phan khang khs manh, co tinh thin irach mhifm.
+0.275	0.767	0.513	- Noi ve viec （sur tinh） Ia: co luc xung kich, sdng Iip co nghifp
+0.216	0.745	0.572	. vat va, tai hoa, tai can, gay ra thuong ton, dong tac, khang dinh phai
+0.216	0.722	0.171	lam cho bing duoc.
+0.271	0.702	0.517	• Noi v'e vat la: chu ve lom, hay thay doi, thuoc ve phuong
+0.216	0.678	0.119	dien vat chit.
+0.271	0.655	0.275	• Nbi vt s6 lurong ls: tang them.
+0.275	0.613	0.123	（3） H6a Khoa：
+0.271	0.588	0.517	La sur noil tidp keo dai mol nhin duyen trong va tru van hou：
+0.216	0.568	0.572	khhc vai H6a LOc, Hon Loe li cha ve trien vong moi, con Hia Khon
+0.216	0.543	0.572	cha ve su quay Ial ctia chi co. "Loc, Khoa la tuong cia va tru khi
+0.216	0.522	0.572	hda, tuong trumg cho sur sinh soi khong ngimg. Vi vfy. dic trug cia
+0.216	0.500	0.572	Khoa Ih nguoi quen biet ca, nhd qud khi （bao gom nguei, su viec
+0.216	0.478	0.572	vat. chnh）， IAp Iai, Tan thi hai.... truy ciu chuyfn co tie lh nhd
+0.216	0.455	0.572	nhung, khong buong bo durge phitn nio trong long va c6 tam sur
+0.216	0.435	0.572	thim kin kho th6 I6. Cho nen noi vie nguol, la tinh cam rat nho
+0.216	0.410	0.572	chuytn trong qus khi, cling tuong trung cho nguei che cho hogc
+0.216	0.388	0.572	phic Sm cia ngudi. Luan ve vat. ngooi trir doi bifu cho cong viifc, tri
+0.216	0.368	0.569	tue 15p kE hoach, holc hinh vi kitm tfan, con chi v'e tinh thich d8 cd，
+0.216	0.345	0.572	di tich vin vit... ndi cach khhc Ia, dhc biet yiu thich do co. Lujn vit
+0.216	0.323	0.572	sur vifc, co khuynh huong ve tri tue, vin bit, tai hoa, thich hioc thirc，
+0.216	0.302	0.572	chuyan mon, nghien cinu, tot nhat la thbi quen "on c6 tri tan"， tirc la
+0.216	0.280	0.290	bin nang hoe lai cai ca de dot pha.
+0.271	0.258	0.178	Tom lai, Hoa Khoa：
+0.275	0.237	0.509	- Noi vE ngubi la: quy nhan, vin nhi, diem tinh, phong d6，
+0.219	0.212	0.565	Irong si dien, khong tinh todn so bi, hoa ding, vui ve, khong gip gip
+0.219	0.190	0.197	clng khong chgm chap.
+0.275	0.172	0.509	- Noi ve viec （su tinh） la: 6n dinh, try li，. cong tic kE hoach，
+0.216	0.148	0.572	harh dong ci tinh kE hoach, tich lay, cit gicr, hec thuse, li luin, tri
+0.491	0.105	0.294	TRING CRALTVIDASO-TTHOAPRAI

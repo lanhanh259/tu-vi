@@ -1,0 +1,31 @@
+0.268	0.917	0.394	Cung tat ich phi Hoa Ki nhip cung dien trach：
+0.268	0.895	0.509	Tai van khong thuan Ipi, de pha tai，： nhung rat biet lam an，
+0.204	0.873	0.572	thuing hay suy nghi Lam the nao de kitm tfen, rat thfch mua bat
+0.204	0.850	0.349	dong san, nhat dinh se co co hoi mua nha.
+0.264	0.828	0.513	Stic khoe kem, thE chat khong duge t6t, co nang sinh thuc khi
+0.204	0.807	0.305	kiong duge tot, co the co khuyet tat.
+0.264	0.785	0.513	Cuoc song kha vit vi, gip nhfeu tai kiep bat ngo, cfn thin
+0.212	0.763	0.558	shong sur c giao thong: nir menh de bi luru san, hoic phai sinh mo
+0.212	0.742	0.286	Jhin nhiteu da mic benh phu khoa.
+0.268	0.718	0.502	Khong thich ra ngoai, o nha thuing khong yin 6n, khong o
+0.212	0.698	0.413	luyen voi con cai, d& co su ngin cach giia hai do.
+0.264	0.652	0.394	Cung tst ach phi Hoa Ki nhip cung phic dic：
+0.268	0.630	0.509	Mang vit vh, phic trach kem, duyin voi nguei chung quanh
+0.208	0.610	0.591	khong duoc tot, tam trang khong yen on, de co sur thien Hech, tur 。
+0.204	0.585	0.141	tuong cyc doan.
+0.260	0.565	0.517	Stc khoe kem, di mhc benh, choa tri gian nan, se kdo dui
+0.204	0.542	0.100	nhieu nam.|
+0.264	0.518	0.468	Cong vifc hay su nghitp khong thujn Jot, kho kifim tfen.
+0.264	0.498	0.513	Ning chi quan, kien trl voi y kith cia bain than, dl thinh
+0.201	0.477	0.130	ngwbi c5i chip.
+0.271	0.428	0.372	cung tit ach phi Hoa Kinhip cung phu mdu
+0.268	0.410	0.502	Ldc con nho sirc khoe kem, de bf khuyet tst bfm sinh, phs
+0.204	0.383	0.056	uOny
+0.264	0.362	0.509	Quan he voi truing bsi khong dugc tot, phin nhieu rori xa
+0.204	0.342	0.572	cha me rit som, caing d& bi nan tai benh tst nghiem trong. nguy den
+0.204	0.317	0.100	tinh mang-
+0.268	0.297	0.442	Ra ngoai khong thuin loi, thuong khong hvop thiy tho
+0.268	0.277	0.494	Cong vifc hay su nghitp khong thuan Ioi. de gip nguy cv
+0.208	0.252	0.498	tai chinh va tinh trang van thur thi phi kien tung, kh6 xoay so.
+0.260	0.232	0.513	Tai vin cia anh chi em khong thuan Ioi, de pha tal, khong
+0.204	0.208	0.119	giir tfen duoc.

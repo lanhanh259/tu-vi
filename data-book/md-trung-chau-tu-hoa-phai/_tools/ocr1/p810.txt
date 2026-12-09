@@ -1,0 +1,36 @@
+0.335	0.915	0.063	TI ITUNE
+0.465	0.915	0.093	NGO 1 PHU THẾ
+0.361	0.902	0.067	Te Vi Quyen
+0.216	0.878	0.052	Thiêe Việt
+0.361	0.880	0.056	Tae His
+0.651	0.877	0.037	Ara Sal
+0.316	0.825	0.033	THIN
+0.651	0.823	0.037	MENH
+0.651	0.805	0.056	Đa Khong
+0.212	0.735	0.059	THIEN DI
+0.316	0.735	0.037	MÃO
+0.654	0.735	0.045	HU MÃ
+0.747	0.735	0.033	TUA!
+0.219	0.695	0.045	iée IA
+0.654	0.698	0.048	biển Điê
+0.468	0.642	0.257	SUU PHÊN TRACH NHÂM TI PHUC DÚC
+0.651	0.627	0.048	Tx Tên
+0.480	0.552	0.045	H. 71
+0.271	0.508	0.442	Luận giải theo lí luận của Khâm Thiên môn như sau:
+0.271	0.465	0.130	(1) Mệnh cách:
+0.271	0.442	0.520	Nam mệnh tạo thuộc thổ ngũ cục, cung mệnh ở Dậu, như Tử
+0.212	0.422	0.580	Vi Đấu Số toàn tập và Từ Vi Đầu Số toàn thư nói, là rơi vào đất Từ Bại.
+0.212	0.400	0.580	mệnh vô chính diệu, chi có Địa Không, Hồng Loan; đối cung có Thái
+0.212	0.377	0.580	Dương, Thiên Lương Hóa Lộc (năm sinh), Hòa Tinh, Thiên Khôi;
+0.212	0.357	0.580	tam phương có Thiên Ca, Cự Môn, Thiên Đồng, Tả Phụ, Hữu Bật
+0.212	0.333	0.580	Hóa Khoa [năm sinh], Địa Kiếp, Linh Tinh, Thiên Việt (như Từ Vi
+0.212	0.312	0.580	Đấu Số toàn tập nói, các sao chủ về biến động đến hội hợp, mà cát
+0.212	0.290	0.335	tinh và sát tinh đại khái là ngang nhau.
+0.271	0.268	0.520	Can năm sinh là Nhâm, lãy cung có can Nhâm để định tượng.
+0.216	0.245	0.576	là lai nhân cung ở cung nô bộc gặp Hóa Kị [năm sinh] lại tự Hóa Ki.
+0.212	0.225	0.580	Can Nhâm là nhân (người) của nhân (người), là ý tượng: người này
+0.216	0.202	0.576	rất tự phụ. Hóa Kị [năm sinh] ở cung Dăn là "Sách Mã Ki", ngoại trừ
+0.212	0.180	0.580	chủ về "mắc nợ" bạn bè, chúng sinh, vì Hóa Kị lại tự Hóa Kị, nên
+0.212	0.157	0.580	mệnh cách tiên thiên là tận tâm tận lực vì bạn bè. Tóm lại, cho ra thì
+0.212	0.133	0.346	nhiêu, nhưng được bạn bè trợ giúp thì it.
+0.216	0.098	0.156	KHẨM THIÊN BÍ NGHI

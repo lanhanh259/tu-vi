@@ -1,0 +1,37 @@
+0.136	0.936	0.509	dể mắc bệnh sởi (thấp chấn), nối mề đay do dị ứng.
+0.209	0.914	0.643	Thái Dương độc tọa ở cung tật ách, gặp Thiên Hình, cũng chủ
+0.133	0.892	0.203	về sử dụng ma túy.
+0.207	0.850	0.136	(4) Vũ Khúc
+0.209	0.824	0.647	Vũ Khúc thủ tật ách, thông thường đều chủ về bệnh phối,
+0.133	0.802	0.214	bệnh đường hô hấp.
+0.209	0.781	0.647	Nếu gặp các sao thuộc hòa như Thiên Mã, Hoa Tinh, Linh
+0.133	0.759	0.723	Tinh, sẽ "thương khắc" Vũ Khúc âm kim, chủ về ho, thổ huyết, là các
+0.133	0.737	0.725	triệu chứng của lao phổi (phối kết hạch). Nếu gặp thêm Thiên Hình,
+0.133	0.713	0.382	Hóa Kị, thì có nguy cơ ung thư phối.
+0.207	0.691	0.649	Vũ Khúc cũng chủ về chảy máu mũi, tắt tiếng, hoặc viêm khi
+0.131	0.667	0.062	quản.
+0.207	0.646	0.649	Do Vũ Khúc cũng chủ về bệnh ở tiểu trường, vì vậy có thể có
+0.131	0.622	0.363	biểu hiện táo báo, hoặc đau họng.
+0.207	0.600	0.649	Vũ Khúc và Văn Khúc đồng độ, gặp Hóa Tinh, Linh Tinh,
+0.131	0.578	0.359	chủ về bệnh bạch hầu, viêm họng.
+0.207	0.555	0.649	Vũ Khúc thủ cung tật ách, nếu gặp đủ Hoa Tinh, Linh Tinh,
+0.131	0.533	0.725	Kinh Dương, Đà La, Địa Không, Địa Kiếp, Thiên Hình, thì chủ về
+0.131	0.512	0.618	cuộc đời nhiều nạn tai tật bệnh, hơn nữa còn bị phẫu thuật.
+0.207	0.488	0.647	Vũ Khúc và Thiên Phủ đồng độ, trong các tình hình thông
+0.131	0.467	0.725	thường thì chủ về nạn tai tật bệnh nhẹ; nhưng nếu Vũ Khúc Hóa Kị,
+0.129	0.444	0.725	lại gặp thêm sát tinh, thì chủ về mắc bệnh dạ dày, nên đề phòng ung
+0.131	0.421	0.324	thu dạ dày, hoặc ung thư phổi.
+0.207	0.398	0.647	Vũ Khúc và Tham Lang đồng độ, hoặc hội chiếu, chủ về tay
+0.131	0.376	0.725	chân dễ bị thương. Nếu có các sao sát, kị, hình hội chiếu, Vũ Khúc lại
+0.131	0.354	0.470	Hóa Kị, thì chủ về dễ bị ung thư gan, xơ gan.
+0.207	0.331	0.649	Vũ Khúc và Thiên Tướng đồng cung, có Phá Quân vây chiếu,
+0.131	0.310	0.723	chủ về dễ bị phá tướng, hoặc trên mặt có sẹo; nếu Phá Quân Hóa Lộc
+0.131	0.287	0.723	vây chiếu, chủ về giải phẩu thầm mĩ. Nếu gặp các sao sát, hình nặng,
+0.133	0.265	0.598	thì mắc bệnh kín, hoặc chủ về bị thương phải phẩu thuật.
+0.209	0.243	0.645	Vũ Khúc, Thất Sát, thông thường đều chủ về bị thương; nếu
+0.133	0.220	0.723	gặp Đà La thì tay chân bị thương: gặp Địa Không, Địa Kiếp, là kim bị
+0.133	0.198	0.480	hoa khắc, chủ về đường hô hấp quá mẫn cảm.
+0.209	0.177	0.645	Vũ Khúc, Phá Quân, trong các tình hình thông thường đều
+0.133	0.154	0.721	chủ về đau răng, nhổ răng, trám răng, trồng răng, bệnh nha chu. Nếu
+0.136	0.107	0.037	308
+0.472	0.111	0.382	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

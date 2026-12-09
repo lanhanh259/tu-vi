@@ -1,0 +1,33 @@
+0.349	0.916	0.226	Thien Dong va Thien Luong thu menh：
+0.346	0.896	0.349	Trong Tir Vi Dau S5, Thien Ding Ih phic tinh, tinh khi hoi tre
+0.305	0.875	0.390	con; con Thien Lurong la "sim tinh°. NEu din ong c6 Thien Ding o
+0.308	0.854	0.387	cung menh, ve co ban, kha giau cim xuic, cin phai duoc ngubi ta yeu
+0.308	0.832	0.387	thuong ch.Jm soc, tim mot phu nir gibi giang I6m tuoi hon minh lam
+0.305	0.808	0.392	nguoi ban doi la rat thich hop: Con nguoi cung phu the co Thien
+0.305	0.790	0.392	Lurong, bat kE lh nam menh hay ni menh deu rat dl sinh doi voil
+0.305	0.766	0.392	nguei IGm tudi hon minh nhifu; ho thuing dinh gih cao ngubi khdc
+0.305	0.744	0.392	gioi co khi chat ving ving gih din. NO minh co Thien Luong toa
+0.305	0.724	0.392	thd cung mfnh phin nhifu dfu la nguil co ch tinh vi nguyen tac: ho
+0.305	0.700	0.390	1a nguoi phu na manh me, hol co tam li cia "chi hai"， rat biet ch.am
+0.305	0.678	0.318	soc nguoi, rat co khd ning ly chong nho tudi hom minh.
+0.349	0.636	0.151	Din ong Ti Vithi menke
+0.346	0.614	0.349	Mbu ngubi ndy co tinh rat phich It, thich ra oal, thich duos
+0.305	0.594	0.390	ngubi ta chifu chuong, clng co khd ning liy vo Jin tusi hom minh，
+0.308	0.571	0.390	vi nhing phu ni Kin tudi co the vo ve chifu chudng ho, chi cin
+0.305	0.549	0.392	ngudi phu nir niy difn mgo khd tot, nhin khong thiy git, thi ho co
+0.305	0.525	0.082	the tep nihin
+0.349	0.483	0.167	Din ong Thii Am thi menk
+0.349	0.461	0.346	Din ong /Thii Am thi menh c6 tinh cich kha diu ding, biel
+0.305	0.438	0.390	quan tim chim sde nguii khic, ho kh6 cy tuyft phu ni chi ding t6
+0.305	0.416	0.336	tinh, nen cing co nhifu khi nding Lity vg iGm tudi hon minh！
+0.346	0.372	0.192	Phu nir Sit Pha Tham thi menk：
+0.346	0.350	0.349	Mau phu nir nay phiin nhifu deu rit manh me, gioi giang
+0.305	0.327	0.390	ding cim dot phs truyin thong, khing sg chi nhin cia the tuc, thjm
+0.305	0.305	0.392	chi trong cfc cuf tranh luin ho co the chikim thupng phong nin rat
+0.305	0.283	0.238	co khd ning liy chong nho tudi hon minh
+0.346	0.242	0.197	Phu nir c6 Thai Duong thi menh：
+0.346	0.217	0.349	Day la miu nigubi hikiu thujn, chim lo cho gia dinih, gioi
+0.305	0.195	0.392	giang- Vi Thai Duong la "phu tini cia phy ni, nen phu nie co Thai
+0.305	0.173	0.390	Durong thi minh thuing thiing deu la ngubi cpt try trong nha. Tuy
+0.305	0.153	0.390	duyen voi ngubi khic gi6i khs tft, nhumg we tinh cam thi chua chsc
+0.669	0.103	0.021	679

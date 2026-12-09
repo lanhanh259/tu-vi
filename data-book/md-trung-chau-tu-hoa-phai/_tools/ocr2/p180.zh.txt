@@ -1,0 +1,35 @@
+0.308	0.919	0.192	2.4. CUNG TU NC BIET LUAN
+0.349	0.875	0.236	2.4.1. Him nghia co ban cia cung tir nir
+0.349	0.832	0.346	Tir t5 hop tinh difu o cung tir ni, co the luin doin ra mai
+0.305	0.810	0.390	quan he tinh than voi con chi con oo the giin tiefp biet durgc tinh hinh
+0.308	0.788	0.185	sinh hoat tinh duc cia minh tao.
+0.349	0.766	0.346	Cung tir ni lufn ve ngubt, nghia hep la noi vE con chl cia
+0.308	0.746	0.387	menh tao; nghin ring Lh noi vE kip vin b5i, hoe sinh, die tia, thude ha.
+0.308	0.722	0.359	thube cip. nhin vien tuytin dudi （nhur trong he thding ban hang）.
+0.349	0.700	0.346	Cung tir ni lufn vE su tinh, lh dai bifu ch tinh va cich cuc cao
+0.308	0.678	0.387	thiip cia con chi, duyin phin giia minh tao voi con chi vh Lirp vin
+0.305	0.657	0.108	boi la hau hay bac
+0.349	0.635	0.346	Cung tir nct co the xem tinh trang sinh de cia nir menh, cin
+0.305	0.613	0.390	phai tham chitu cung tit ach, vh tiin sulit sinih con tral va con ghl, cin
+0.308	0.593	0.264	phai tham chifu cung phu the cia ch hai ngwbi
+0.349	0.571	0.346	Cung tir nir o gita cung phu the va cuing tai bech, cho nen
+0.305	0.549	0.390	hon nhan va tinh trang tien bec t5t hay xfiu cis minh tao se ani
+0.305	0.529	0.246	hudng rit sbu dlin su thinh twu cia con chl
+0.349	0.505	0.346	Cung ti na la cung luc thin ttp theo sau cung phu the, ia
+0.305	0.483	0.390	xust hifn tir menh tao, cho nin cing Ia dai bifu cho ti hoa cia ban
+0.305	0.461	0.203	than menh tao hien l6 ra bin ngodi.
+0.346	0.443	0.351	Lic cung tir ni lh cung vi dho hoe: Y nghia cia "dio hoa"o
+0.308	0.419	0.387	dhy la bao gom: thing minh phong luna, nsi tiins nghe thuit. duyin
+0.310	0.399	0.379	r01 nguii, giao t thi tac, duc nitm, nhuc duc. Cung tir nir co thi
+0.310	0.377	0.379	tung de xemn co vin dio hoa hay khing, thufc logi dao hoa g）， bar
+0.305	0.357	0.390	chat the nio. Trurde hin nhin c6 dho hoa lh nbi vE duyin voil nguoi
+0.305	0.333	0.387	kh.c giot, sau khi ket hon co dio hoa thi cin phai chi y: dio hoa
+0.305	0.313	0.390	khong nhat dinh la co tinh nhin 6 ben ngodil, nhug c6 tinh nhin o
+0.305	0.291	0.390	ben ngoii la dho hoa. Dio hoa La bitn s6 trong dinh s6i, dinh st la co
+0.305	0.268	0.390	trong menh, bieh s6 Ia not vE hokn chnih, rhing difu gap phii, sa
+0.305	0.247	0.390	dnh huing cia tinh cam, tm trang. Lufn minh kiong the cho rang
+0.305	0.226	0.390	dao hoa chi co ham y nam nir cau tha ve nhuc duc. Noi mot cach auy
+0.305	0.205	0.390	tihe hon, dao hoa la bao gim duyin v6i ngubt khic gioi, quan he
+0.305	0.184	0.164	nhuc duc, tai nghe bifu dien
+0.305	0.133	0.023	780
+0.497	0.136	0.197	TRLNG CHAU TE W BAU SO-TC ROA PHLAI

@@ -1,0 +1,36 @@
+0.308	0.919	0.387	thic khong cach nio hifu ro trong nihat thof, se tich tu o cung tit ach
+0.308	0.899	0.387	（aay la quy tich thing thuing）： con tir cung thitn di bay qua cung tat
+0.308	0.877	0.387	ich nhip vio cung tai bach, do khong phai lh l6 tuyin cia ding tri
+0.308	0.854	0.387	thirc thong thuing Cung thiin di va cung tai boch deu khong phai la
+0.308	0.833	0.387	cung chi ve ngubi, cho nin kifu difu tet hinh vi nay khong dinh
+0.308	0.811	0.387	dang din duc tinh cia con nguoi. Cung thien di la kitin vin va tri
+0.308	0.790	0.387	thdre tie co chi kim, cing la ding chiy truyEn thira cia lich si vin
+0.308	0.769	0.387	hda, tuy lh cung co si minh trang trong, nhung netu khing c6 con
+0.308	0.746	0.387	nguoi Lam nhin s6 ding luc thdc diy, thi khbng the -chi ding" bay
+0.308	0.724	0.387	vE huong cung tai bach. Cho nin liy cung thitn di phoi doi im
+0.308	0.702	0.387	duong vGi cung tai bech lim goe di quan sit la hop logic suy dien，
+0.308	0.680	0.385	nic lh noil, cung thitn di co quan hf doi img voi cung tai bach. Di
+0.308	0.658	0.387	nhur vay. no van chi ve huong mdt sic manh bat minh, giong nhu co
+0.308	0.636	0.387	thin tien phu the. Noi mfe cach khkc, tire lh Wi noi cir chi cia menh
+0.308	0.614	0.387	to giding nhu dugc tfp nhjn mbt sic manh khong bilt sen tir va trv
+0.308	0.593	0.387	init vio. Do cung ti bach la cira ngi d5i ngoui cin mdinh tgo, cing la
+0.308	0.571	0.387	cino ngi cia vifc kitim tfn muru sinh, cho nkn, ngu6n sic manh niy
+0.308	0.549	0.387	se thic diy bay vE hudng cung tai bach, khith cic sao trong cung sin
+0.308	0.527	0.387	sinh thc dung va khoi ding nlng Iuc hinh ding. Cln cir che sao
+0.308	0.503	0.387	trong cung ma lufn, nfiu cung thin di lh vo chinh difu holc.cung
+0.308	0.485	0.387	thien di thiiy Tham Lang, Thitn Co, Vi Khdc, lh chi vE co linh ding
+0.305	0.461	0.387	iuc nay （cing mot li, cung thien di phi hoa nhip cung quan I0c, la
+0.305	0.441	0.390	khai mo linh dong luc dtin tir dai ty nhien, khitin menh tao chuyen
+0.308	0.418	0.097	tim nghien ciru）-
+0.351	0.397	0.344	Cung thien di la tim nguyin, chi hudng, li tuing cia minh
+0.308	0.375	0.387	tao （nftu trong cung c6 soo HGa Ki hofe hung tinh, d6 la tro luc cing
+0.305	0.354	0.390	ton tai voi chinh tinh）. NEu cung tat ach lh cung tang chira tiem y
+0.308	0.333	0.387	thirc, viy cung thien di lh cung chi vE "hifn y thirc"， lic quan sit tir
+0.305	0.311	0.390	gbe d6 nay, co the giti thich duye hitn tuyng cung thien di phi hoa
+0.308	0.290	0.387	nhap cung tai bach, d6 la Lam cho "tim nguyin bitn thinh luc hanh
+0.308	0.268	0.385	dong". Dsi goe di de ndi, day lh g thirc hay j chi khithn menh tao co
+0.308	0.246	0.385	hanh ding thuc tE, dya vao xu huing sirc manh cia minh tgo vil
+0.308	0.226	0.308	"thiy turong" cia cung phi hba dE phin tich, cho nen：
+0.346	0.204	0.349	（1） Cung thieni di phi Hia Lic nhip cung tai bach, la con
+0.308	0.182	0.156	duing kiem tien ting them
+0.346	0.160	0.272	- Phuong dien tiep xic v6i hoin cinh ben ngoai.

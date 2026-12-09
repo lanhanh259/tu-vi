@@ -1,0 +1,52 @@
+0.131	0.933	0.723	anh sang cia Thai Duong moi l6, ten trinh nuy.sao xa, nhung a
+0.127	0.912	0.730	sang va nhier dfu co han.nen ngvthi cb menh "Thas Darme, Thuh
+0.131	0.889	0.726	Luvng" b cung vinay tat se phai trai qua gian nan va hifm trb tnoe
+0.131	0.867	0.725	rai moi cd thanh turu vE su nghiep. Nhumg cac seo cua ban cung l
+0.131	0.842	0.730	chi ve quy ma khong chu ve phi, vi vly cang nen theo chc npanh
+0.131	0.819	0.730	nght phuc v cong ching gid du co Bap van tinh, thl thich hup
+0.131	0.797	0.459	nghien ciru hoc thuft, hokc lam gibo chirc.
+0.209	0.775	0.653	NEu cung menh co LAc T6n va Van Xuomg d6ng d6. thi gow
+0.131	0.753	0.733	cach cur "Duong Luong Xuong Loc*. C6 nhan noi： "Dunmg Lnomg，
+0.131	0.730	0.732	Xuromg Lic, ten truyEn dimg dlu bang”，（阳藥晶樣，作配第-
+0.131	0.705	0.733	Dunong Lirong Xurong Lfc,Iruyfn lu df mhal dank）： nen nguin co cung
+0.133	0.682	0.729	menh thufe cach cuc nay rat co Ioi vE viec tham du chc ki thi qui
+0.131	0.659	0.733	gin, hotc tham gia cAc cube thi tuyEn quan trong. Neu tham gla thic
+0.131	0.637	0.737	dE c0 hoc vi thi cang de thanh cong. Bat kE tham dur loel thi cir na
+0.131	0.613	0.733	cing deu c thanh tich cao. Theo bi truyfn cia phal Trung Chi
+0.133	0.590	0.729	Vuong Dinh Chi, Thai Durong thu menh & cung Mlo, chi vfda w
+0.131	0.567	0.300	da nghe, hiEn danh giau co.
+0.140	0.528	0.080	TAI BACH
+0.285	0.528	0.016	n
+0.329	0.530	0.055	TUNO
+0.454	0.530	0.041	NGO
+0.515	0.531	0.072	PHU THL
+0.647	0.529	0.035	MUl
+0.704	0.529	0.088	HIVMHB
+0.817	0.531	0.047	Taa
+0.142	0.516	0.094	Taka Ce hn
+0.140	0.467	0.076	TXTKCT
+0.263	0.467	0.041	THN
+0.706	0.466	0.055	WiTNNT
+0.140	0.453	0.103	Tde Sdr wgnd
+0.140	0.403	0.074	THIRN DI
+0.265	0.402	0.039	MO
+0.140	0.390	0.117	TAl Demg aih
+0.140	0.341	0.090	GIAOHD
+0.265	0.339	0.039	DAN
+0.324	0.341	0.127	到NGHEPY
+0.456	0.338	0.045	SUU
+0.507	0.336	0.117	「BIEN TAaCW
+0.140	0.327	0.097	Ve Kier mht
+0.665	0.335	0.027	T
+0.326	0.324	0.109	Taie Pdng Mim
+0.140	0.314	0.121	Talle Tinteg mth
+0.517	0.322	0.126	Tam Laet whn
+0.713	0.322	0.084	Ta Am ah
+0.324	0.311	0.093	Cy M&a bAm
+0.472	0.262	0.066	H. 54
+0.207	0.215	0.648	Gih du an menh d cung Deu, cung menh v6 chinh dktu. pte
+0.129	0.193	0.726	mugn "Thai Duong Thifn Lurong" cia cung Mio d& an sao, sk.w
+0.129	0.170	0.724	hoi hop ee lh Thin Ddng, Cu Mon vi Thien Co; nhur vay khdng ban
+0.129	0.146	0.738	b cung Mao dupc hel hop vti "Thien Ddng, Cur Man" v Tal N.
+0.129	0.123	0.724	cla cung Hiol. （Xern hinh S3） Bot W Thal Duong Cln Cung Mlo ten
+0.126	0.087	0.244	KHUAM THIRN GIAM M CAP

@@ -1,0 +1,35 @@
+0.349	0.919	0.346	⑦） Ta Phu cing khong thich ding d6 voi Liem Trinh, vi chi
+0.308	0.897	0.346	vE dinh vio thi phi ric rsi hoic gip nan "quan phi" kifn tung.
+0.349	0.877	0.062	Hinh thil！
+0.346	0.854	0.349	Tuong mao din hju, ving vang, khko leo, khieh ngubi tin
+0.308	0.832	0.028	ciy.
+0.346	0.811	0.074	Vitri dja li：
+0.349	0.788	0.346	Khu thuong nghitp, nha khd cao trong cing khu vuc, nha
+0.305	0.769	0.162	choc troi （building）， dbendi.
+0.349	0.726	0.213	4.18.2. Y tugng co bin cia Hiru Bjt
+0.349	0.682	0.067	Giot thieu：
+0.349	0.658	0.346	Ti Phu va Hin Bat dfu lh sao pho th cia Tir Vi. Nga hinh
+0.308	0.636	0.387	cia Hin BSt thude thiy. tinh thdy so truing tri tue, cho neh chi vel
+0.308	0.614	0.387	co tri, dich mi, la hou tuonig cia Ti Vi cin phli dong cung voi Tur
+0.308	0.591	0.387	Vi hoke chinh tinh khic moil co th phat huy iuc pho ta. Neiu chi co
+0.308	0.571	0.387	Hin Blt dfc tga d cung mifnh md khdng c6 ckc seo khbc dong cung.
+0.308	0.549	0.387	thi gibing nhu mot 6ng gih, kh6 phit huy iuc dE khiing aoi voi hung
+0.308	0.527	0.074	tinh, sdt tinh，
+0.346	0.507	0.064	Tinh chie
+0.349	0.483	0.346	Ci tinh on hoa, thing thln, dl diic tin cly. c6 d6 luong, con
+0.308	0.458	0.085	giol chir nghia.
+0.346	0.439	0.064	Dicdifm
+0.344	0.416	0.349	（1） Gidng nhu Ta Phu thich o oung tam hop cia cung menh
+0.308	0.397	0.387	iam cho menh tao di difu kith thinh cich cuc cao: Nelu cung minh
+0.308	0.374	0.279	duoe Ta Phu. Hiru BSt vay chifu, la di luc tao thc.
+0.349	0.350	0.346	（2） Hiru Bat cing chi vE lac quan, co th lim thay doi tinh he
+0.308	0.330	0.387	khic bi quan, tieu cyc, da nghi o trong cing mnft cung. Nhu gip Cy
+0.308	0.308	0.385	Min via cic sao H6a Ki. khiseh tu tring tieu auc. that vong, bi quan
+0.308	0.288	0.385	gidm bot: nhumg menbh tao cing co the sinh ra hifn tuong "tam y batl
+0.308	0.268	0.385	nhatr, tu miu thuin trong idi tiim f nuong I trong cube doi menh
+0.308	0.244	0.387	tgo se c6 song gi6 trbic tro, cin phai dua vio sy tro lurc Cia Hinu Bit
+0.308	0.222	0.197	dEhba giai khin don hofe nguy co.
+0.349	0.200	0.344	（3） Uy lurc cia Ta Phu va Hinu Bit theo thir tur manh yeu la: Ta
+0.308	0.177	0.269	Phu va Hinu Bit gihp cung tam hop, ding cung
+0.346	0.157	0.346	（4） Cung phu the va cung ti nit khing thich thay Ta Phu hojic
+0.495	0.114	0.197	TRLNG CHAD TU VI BAU SO :TUHOA PHAI

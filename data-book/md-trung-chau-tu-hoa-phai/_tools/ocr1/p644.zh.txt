@@ -1,0 +1,38 @@
+0.219	0.920	0.569	dinh s6 6 trong "dja". cho nen "dja" la then chot de "nhan" imng
+0.216	0.897	0.572	nghiem cat hung, day la thi phap Dau S6 tam dich thien dia nhan
+0.216	0.875	0.275	hop nhat cia Kham Thien mon.
+0.271	0.852	0.517	Ki din， "thi tuong, img sa" ciing la mot loai thi phap “tu
+0.219	0.832	0.565	hoa tam dich"， vi hanh han viin la ban ve thoi gian va khong gian c
+0.219	0.810	0.565	the xiy ra cat hung hoa phic, cho nen ve thii phap co nguyen tic
+0.216	0.785	0.572	huong Ien de tim khong glan （thi tuong）， hudng xu6ng de tim thoi
+0.219	0.765	0.119	gian （img s6）.
+0.275	0.745	0.509	Nguyin tic thuat o trin can phai dua vao cac phip thic nhu
+0.216	0.722	0.572	"tam dich hop nhat"， "cung chirc hodn vi"， "cung tring difp"， va
+0.216	0.698	0.572	“Loc Ki truy tung" （truy tim dsiu vet cia Loc Ki）. ti do nit ra dE dien
+0.216	0.678	0.130	dich phan tich.
+0.271	0.653	0.517	Luu nien （dinh thoi gian） den （tring diep voi） cung aia dal
+0.216	0.632	0.572	vin, xem cung cia dai vin Ia cung nio cia nguyin cuc dE dinh sw
+0.216	0.612	0.572	kifn （tirc khong gian hay pham vi xhy ra sur kien）， day vin la hal
+0.216	0.588	0.572	“mi" cia su kien. Lic vin dung t hoa phat dua vio mot Cap df
+0.216	0.565	0.572	quin cip con Ial'nguyin thc trinh tu rlt ro rang, khong duoc phi hon
+0.216	0.545	0.569	loan xa. ma tao thanh tinh hinh LOe Quytn Khoa Ki iin iin phi xat.
+0.216	0.522	0.572	Luu nien phi hoa nhap dai van. phai hudng vt dal vin dE "thd
+0.216	0.498	0.572	tuong" mi "img so" o luru nguygt: lic niy dal vin dong vai tro trung
+0.216	0.477	0.572	gian, cho nen Iuu nien vi doi vin dinh vi tri khac nhau, khong duoc
+0.216	0.455	0.234	Iugn giai Jn Ion thinh mot.
+0.271	0.432	0.048	Hoi：
+0.268	0.408	0.520	Tr hon cia nguyen cuc co the xung Juru nien khing, vi ngues
+0.216	0.387	0.037	loi？
+0.271	0.363	0.078	Tra loi：
+0.271	0.340	0.517	Tu hoa cia nguyin cuc Ja "tir hba ［n.im sinh］" hoic "cac cung
+0.212	0.318	0.576	cia nguyen cuc phi hda". Do "u hoa ［nim sinh］" la cai voin co, thuoe
+0.223	0.298	0.558	i bat bitn, tien thien, nen goi la "phuc tuong"： con "chc cung cin
+0.219	0.275	0.561	nguyen cuc phi hba" la tuong hau thien, nen goi la "phi tuong"； ha
+0.216	0.253	0.227	thir co ban chat khac nhau.|
+0.271	0.230	0.517	Bat ke nam menh hay nir menh， "tu hoa ［nam sinh］" roi
+0.216	0.208	0.572	vio cung nio, chi ding de quan sat "cach" tien thien cia menh
+0.219	0.183	0.565	sgo: con "cac cung Cia nguyen cuc phi hoa" thi phai phan chia ro
+0.219	0.165	0.565	rang la xem "chch" hay xem "hanh han"： xem "cach'" thi lay cung
+0.216	0.142	0.572	A tu lam the vi dung, lay cung B noi tur hoa quy nhap de xem
+0.216	0.098	0.152	KHAM THICN BINGHI
+0.751	0.090	0.030	645

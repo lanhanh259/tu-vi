@@ -1,0 +1,37 @@
+0.305	0.918	0.390	Hóa Kị ở cung điên trạch sẽ thấy không cách nào ở lại nơi cu trú của
+0.308	0.897	0.387	cha mẹ ông bà, mà thích thuê nhà để ở. Người cung điên trạch thấy
+0.308	0.875	0.387	Kinh Dương. Đà La, Hòa Tinh, Linh Tình, thường thường hay có
+0.308	0.854	0.387	những xung động hoặc hành động nóng náy làm người ta phải kinh
+0.308	0.832	0.385	ngạc, nguyên nhân xuất phát tử cung vị tài bạch của cung tật ách.
+0.308	0.810	0.387	Người có Kinh Dương. Đã La ở cung điên trạch cũng có cơ hội bị
+0.308	0.788	0.231	phẩu thuật nhiều hơn người bình thường
+0.492	0.764	0.015	*
+0.349	0.729	0.346	Trước đã đề cập, có thế liy các sao ở cung huynh đệ (tức là)
+0.305	0.705	0.390	cung vị giao dịch của cung điễn trạch) đùng để đánh giá bất động
+0.308	0.685	0.387	sản của cung điên trạch. Nhưng giá thiết cung huynh đệ không có
+0.308	0.663	0.387	chính tinh, thì làm sao giải đoán? Chẵng lê bất động sản không có giá
+0.305	0.641	0.390	trị? Hay không có bất động sản? Trường hợp cung tài bạch vô chính
+0.308	0.620	0.382	diệu, bạn sẽ đoán là người này thit nghiệp, không có thu nhập? Hay
+0.308	0.599	0.382	không có năng lực kiếm tiên? Cung vô chính diệu là có biến số
+0.308	0.576	0.387	Trường hợp cung tài bạch vô chính diệu, thường thường có ý tượng
+0.308	0.554	0.387	là: nghề nghiệp biến động thay đối với biên độ cục lớn, cũng có thể
+0.308	0.530	0.385	là thất nghiệp. Cung tải bạch và đổi cung của nó là cung phúc đức
+0.308	0.512	0.385	đêu là "ngà cung", cho nên có thế mượn sao của nhau làm "dụng".
+0.305	0.488	0.390	tiện trong việc suy đoán hiện tượng. Cung huynh đệ và cung nô bộc
+0.308	0.466	0.385	đều là "tha cung". cho nên cũng tiện mượn sao của nhau làm
+0.310	0.444	0.379	"dụng". Nhưng cung huynh đệ vô chính diệu là có hàm ý: có thể sau
+0.308	0.426	0.385	khi bản bất động sản sẽ có rất nhiều tiên, hoặc sau khi mua bất động
+0.308	0.402	0.385	sản sẽ túng tiên. Cũng có thế giải đoán mở rộng thành kiếm tiên ở
+0.305	0.380	0.387	cung tài bạch, sau khi khấu trừ tiên chi tiêu thì khó còn tiên, thậm chỉ
+0.305	0.359	0.387	giống như thân tài chi đi ngang qua, tay trái thu tiên vào còn tay phải
+0.308	0.337	0.069	xuất tiên ra.
+0.349	0.315	0.344	Trước đã đề cập phương pháp lãy cung huynh đệ để luận
+0.308	0.295	0.387	đoán bệnh tật phát đột ngót. Công thức của chúng ta là, lãy can cung
+0.308	0.273	0.382	nô bộc của đại vận phí Hóa Kị nhập cung huynh đệ của thiên bàn
+0.308	0.253	0.382	Hóa Kị và xung cung nô bộc của thiên bàn. Giả thiết cung huynh đệ
+0.308	0.229	0.385	của thiên bàn là vô chính diệu, thì lấy can cung nô bộc của đại vận
+0.308	0.207	0.385	phí Hóa Kị nhập cung phu thể của thiên bàn và xung cung quan lộc
+0.308	0.187	0.385	để thay. (Nhưng, nếu Hóa Khoa (đại vận) nhập các cung mệnh.
+0.305	0.163	0.385	quan, điên, phúc của thiên bản, hoặc đại vận, thì thường thấy nhờ
+0.305	0.113	0.023	286
+0.492	0.120	0.200	TRUNG CHÂU TỪ VI ĐẢU SỐ - TỪ HÓA PHÁI

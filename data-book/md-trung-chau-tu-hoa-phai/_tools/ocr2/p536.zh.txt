@@ -1,0 +1,33 @@
+0.349	0.919	0.349	Neu Thien Ding Hoa Ki nhip cung no boc, la g tuong: khong
+0.346	0.875	0.169	Tupng o nguoi: thay day hoc.
+0.346	0.855	0.272	Tuong o sur vife: aim thusc, binh trai （45 an v.it）.
+0.346	0.833	0.349	Tuong o vit d5 choi, dng nurbs, rinh nubc, y phuc, giai tri，
+0.305	0.811	0.208	va nhimg thir co lien quan den nubc，
+0.349	0.790	0.203	Tuong o dat: hoa viin, mitu th6 dia
+0.346	0.766	0.267	Tuong o benh: bing quang benh thost vi ben.
+0.346	0.747	0.090	Mau slc: trdng.
+0.349	0.705	0.105	5.1.6. L.itm Trinh
+0.349	0.663	0.346	Nga hanh Dinh hoa, Ih sao BAc Dfu, Ih sao "tinh hdn" （tic
+0.305	0.640	0.390	Iinh hon）， hoa khi lam "nu, cai quin phfm trlt vh quyEn Jenh cang
+0.305	0.618	0.390	Ih chi quan Ie （hic o cung quan Ic）， tuong tnung cho “niP,ly
+0.305	0.598	0.387	tuong: tinh trang kinh doanh lam an khbng due tot, kh6 phat trien.
+0.308	0.576	0.387	O cung tht ich de co tai nan bilt ngb vh benh nan y. Lifm Trinh o
+0.308	0.554	0.387	cung minh, cung thin, cung ti ni, cung difn trach lh sao dio hoa
+0.308	0.530	0.385	thdi, nefiu co Hoa Ki ding cung thi trhi Ial se co thc dung kifm sodt.
+0.308	0.510	0.385	Liem Trinh o cung mfnh lh ngubi co tinh chch khd aimg rin, phitu
+0.308	0.490	0.387	ding hitu dong, c6 khuyet dkim la king chu ne tifu tiet nen df
+0.308	0.466	0.387	thanh ta dpo, tinh thlng miing nhanh va rat hifu thlng dsu co stng
+0.308	0.446	0.095	su6t va khbo lo.
+0.346	0.423	0.349	Liem Trinh khbc voi Thi Duong, Thsi Duong thufe ding.
+0.308	0.401	0.387	cin phai lao Iuc moi co thu hogc cin Liem Trinh thufe tinh, tinh
+0.308	0.379	0.387	trang kinh doanih lam in chi ve ct bec, dsu co, dao hoa bat chinh
+0.305	0.357	0.390	（nhuc duc）， ban tinh thien sc c6 di. Phiin Iim Iic iu tho rat wat va, co
+0.308	0.335	0.387	khi ning chiu dung durge kh6 so, vat vi; nhung sau khi Iim len co
+0.308	0.311	0.387	thanh tuu roi, thi xem trong hurting thu vat chat, thim chi khi kitm
+0.308	0.291	0.385	tiEn se bat chip thi dogn, vi vay de bi lgi lfc du do, dan diin co boc，
+0.308	0.269	0.267	meo hifm, dsu co, v.v...thiy dfu do ling tham，
+0.349	0.247	0.341	Liem Trinh gibing Tham Lang, sau khi durpc "cuing hdo" th）
+0.308	0.227	0.385	chni vE tham lam va tranh giinh, df bi khuyet diem vi thong minh
+0.308	0.204	0.387	qus nin pham sai lim, do d6 ma de bith thanh ngubi xfiu. Co thel
+0.308	0.182	0.385	ding ciu "gin muc thi den, gin din thi sing" de hinh dung ve Liem
+0.308	0.114	0.021	＄36

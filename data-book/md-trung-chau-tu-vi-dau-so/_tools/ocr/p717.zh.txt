@@ -1,0 +1,36 @@
+0.209	0.931	0.651	Khi ong dam nhiem churc vu chuyen trach & Giam sat vien thi
+0.135	0.909	0.725	da sau su kien 1954. Luc nay dai han a cung Dinh Mao, Thai Duong
+0.133	0.887	0.724	cing voi Thien Luong Hoa Khoa dong do. hoi hop Thai Am Hoa
+0.133	0.864	0.724	Loc, Thien Ding Hoa Quyen, Cu Mon Hoa Ki. Thai Duomg, Thien
+0.133	0.842	0.724	Luong la sao vE hinh phap ki luat, dung vai chirc giam sat. Cu Man
+0.133	0.819	0.726	Hoa Ki ua hoi Thien Luong, cing dong thoi chuyEn bien thanh sao
+0.131	0.796	0.728	"noi loi trach phat"：con Thai Duong va Cu Mon gap nhau la danh
+0.131	0.774	0.726	Ion hon loi； "Thien Dong. Thien Luong" g4p nhau la nhan tai lam
+0.131	0.749	0.728	quan pho ta, Vu Hinu Nham mot doi theo Tuong Gidi Thach cing
+0.131	0.730	0.283	phi hop vai tinh chat nay.
+0.205	0.704	0.652	Su nghiep quan loc uua mot nguoi co the hien thi d cung
+0.131	0.682	0.728	menh, nhat la giai doan thay doi. Thuong co the thay giai doan nay d
+0.131	0.658	0.725	cung menh, vi vay sao cua dai van Dinh Mao la diem trieu, cho thay
+0.133	0.635	0.725	Vu Hinu Nham chuyen lam viec o Vien giam sat. Ban doc thir tu
+0.131	0.613	0.727	kifm tra them anh huong cia cung thien di doi vai cuoc doi cia ng.
+0.127	0.592	0.164	（Xem hinh 296）
+0.203	0.551	0.078	OngH
+0.203	0.525	0.653	Menh tao nay la co y chon ra de so sanh vbi menh ban cia Vu
+0.129	0.501	0.729	Hiu Nham. Cung la Tham Lang thu cung su nghiep, nhung Hoa Ki：
+0.129	0.480	0.729	tam phurong co Pha Quan Hoa Loc va Loc Ton; cing voi That Sat hoi
+0.129	0.456	0.433	chieu; doi cung la Vi Khic va Hoa Tinh.
+0.203	0.435	0.643	So voi cung sy nghifp cia Vu Hiru Nham thico ch6 di dong.
+0.203	0.412	0.653	Gip sao hoa cat va sao l6c, chi co mot sat tinh. Bay la chd
+0.129	0.388	0.727	giong nhau. Khong co sao phu ta cat hoi hop, tap dieu cing khong
+0.129	0.365	0.729	gip sao doi dai bieu cho quy hien hoi chieu. Day la cho khac nhau.
+0.127	0.342	0.729	Tham Lang hda lam sao Ki, vi cho khac nhau nay nen cung su
+0.129	0.319	0.730	nghiep cua nguoi nay tuy la Tham Lang, nhumg lai khong gioi ve
+0.129	0.296	0.727	dam phan ngoai giao, ma chi thanh mot thuong nhan hoat dong
+0.129	0.274	0.728	manh. Trong dai han Nham Tuat tir 24-33 tu6i, Vi Khic Hoa Ki
+0.129	0.251	0.726	xung hoi Tham Lang Hoa Ki, la da ngam chon dia loi. Nam Canh
+0.129	0.228	0.725	Than （1980）， cung tai bach cia luru nien lai tring hop la Tham Lang
+0.131	0.208	0.724	Hoa Ki xung hoi Vu Khic Hoa Ki. Con bi Kinh Duong va Ba Lacia
+0.131	0.184	0.726	dai van chiu xa, cho nen Jiw .a su nghifp that bai, khi ay 6ng 28
+0.131	0.160	0.050	tuoi.
+0.473	0.095	0.384	TRUING CHAU TU VI BAU SO-TAM HOP PHAI
+0.131	0.085	0.035	722

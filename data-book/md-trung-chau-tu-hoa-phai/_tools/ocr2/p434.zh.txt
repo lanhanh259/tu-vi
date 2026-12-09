@@ -1,0 +1,30 @@
+0.308	0.919	0.215	4.9. HiNH PHG CUA THAM LANG
+0.349	0.874	0.223	4.9.1.Y twgng co bin cia Tham Lang
+0.349	0.830	0.067	Gioi tieu：
+0.349	0.806	0.346	Tham Lang la sao thi nhat cia Bbc Diu, thube duong mic.
+0.308	0.788	0.387	hoa khi lam dio hoa. “Tham" l cach giai thich tst nhat vE Tham
+0.308	0.764	0.387	Lang, ham muon theo duoi rhitu thc, nhu tri thirc, tinh, tien, huyEn
+0.308	0.744	0.213	hoc, triet li, tai nghe, hay huing thu.
+0.346	0.724	0.064	Tinh chat
+0.349	0.700	0.346	Ngubi c6 Tham Lang nhjp cung menh xi su kheo Ieo, khong
+0.308	0.678	0.385	xic pham hay Lam phitn Iing ai bao gib, hifu ding, kheo dua diy，
+0.308	0.657	0.387	nhiEu duc vong, sing suoi, linh hogt, co ning Iuc img bith, tinh cm
+0.308	0.635	0.387	de xung ding, khong ngimg truy cfu tini duc thich dfu co, mgo
+0.308	0.611	0.387	hkim, su vat moi ls de gay kich thich co dim luoc va kitih thic hon
+0.308	0.591	0.387	ngubi, tim hon giding nhu tre con chi bift difu minh thich ma khong
+0.308	0.569	0.097	phin biet thi phi
+0.346	0.549	0.064	Dic difm
+0.349	0.527	0.346	（1） Da tai da nght, tii nghe boo gSm nhieu Linh vyc, thich
+0.308	0.505	0.385	cim ki thu hoa, thust thiin titn, huyen hoc, co the noi vE le dao, dieu
+0.308	0.481	0.387	thien, lo cao tha trong vifc giao te thu tac. quan he voi nguol chung
+0.308	0.461	0.100	quanh rit t6t dep，
+0.349	0.439	0.344	（2） Co mou thim vitn yfu ghet kho phin dinh，. giao du voil
+0.308	0.418	0.385	ngwbi thaiy hju ma Lai la bec, thiiy bpc mi Lai nghi la hju, tinh cich
+0.308	0.396	0.287	bat dn, phin nhifu lh ngubi diy tim kE va tifu xio.
+0.346	0.350	0.349	（I） Nhap mitu thi thin the mip map: lac ham th voc ngwos
+0.308	0.330	0.387	nho ma giong cao; khuong mjt hinh trai xoan, anh mit Linh hogt mi
+0.308	0.308	0.385	nhur phong difn, ni minh ve nguth trung binkh, nhumg ditn mao
+0.308	0.288	0.141	difm ie, co sire quyen ni.
+0.349	0.266	0.321	（2） Dai bieu cho bi vi co the la gan, mjt, co quan tinh duc.
+0.346	0.222	0.346	Nhimg khuu vuc nio nhift, nhimng noi thanh sic, vi truing
+0.308	0.199	0.256	chg dem, hojc nghia trang, hip dung linh cot

@@ -1,0 +1,34 @@
+0.212	0.920	0.572	vong, nhat dinh se co 4 cung tring thien can. Hien tugng niy goi la
+0.212	0.898	0.572	"cung thien can tring difp"， thoat nhin thay khong o6 gi dsc biet，
+0.212	0.877	0.572	nhung, vi thien can co y nghia rat quan trong, cho nen 4 cung thien
+0.212	0.855	0.572	can tring diep thuing thuong co anh huing rat lom doi woi menh vin.
+0.271	0.767	0.517	Sau khi cic cung di co thien can vi dia chi, bay gio chung
+0.216	0.747	0.569	dinh vi tri cho cung minh. Tir cung Dan ching ta tinh la thang gieng.
+0.216	0.725	0.572	dem cic cung theo chieu thuan den thang sinh, dinh la gio Ti, roi
+0.216	0.702	0.572	dtim chc cung theo chitu nghich din gib sinh, d6 la vi tri cia cung
+0.216	0.680	0.572	menh. Vi du sinh vio thang 5, gio Ti, bube thir nhat la dem tir cung
+0.216	0.658	0.572	Din Ia 1, din din cung thir S; sau do dim theo chitu nghich tie Ti
+0.216	0.635	0.572	diin Ti. do la vi tri cung menh; vi deim theo chitu thufn tir Ti din Ti.
+0.216	0.612	0.572	d6 la vi tri cung thin （cung thin tait se ding cung voi mot trong sfu
+0.215	0.590	0.573	cung sau: cung minh, cung phic dic, cung quan loc, cung thien di
+0.216	0.568	0.242	cung tai bach, cung phu the）.
+0.275	0.543	0.513	Tp thoo, bat diu te cung menh, mang chc cung chirc bd tri
+0.212	0.525	0.576	theo chftu nghich vho 11 curg vi con Joi，. thir tu nhur sau: cung menh，
+0.216	0.502	0.572	cung huynh de, cung phu the, cung tir na, cung tai bach, cung st
+0.219	0.478	0.565	ich, cung thien di, cung nd boc, cung quan l0c, cung ditn trach, cung
+0.219	0.455	0.212	phsic dikc, cung phu miu.
+0.279	0.417	0.056	LuruS：
+0.279	0.398	0.361	Am lich, thang sinh co the gip thang, nhuin：
+0.271	0.373	0.513	Co phai gip thdng nhuin Am lichy sinh trong khoang 15 ngiy
+0.212	0.352	0.576	truoe cia thang nhuin, dugc xem Ia thube thang do; sinh trong
+0.212	0.328	0.576	khoing 15 ngiy sau cia thang nhuan, duge xem Ja thuoe thing sau.
+0.216	0.307	0.572	Vi du sinh trong khoang 15 ngiy trude thang 8 nhusn, dugc xem la
+0.216	0.285	0.572	thang &； sinh trong khoing 15 ngay sau cia thang nhuan, duoc xem
+0.216	0.263	0.145	la thuoe thang 9.
+0.271	0.242	0.517	Co phai gwp thang nhuan Am lich, xem nhu thang do lip lai.
+0.216	0.217	0.498	Vi du, sinh trong thang 8 nhuan, duoc xem la thubc thang 8.
+0.271	0.197	0.520	NEu ban sinh vao thing nhuan, nen Iap hai menh bin theo
+0.212	0.173	0.413	hai kieu, xem minh ban nao img nghifm vGi ban.
+0.271	0.152	0.517	Dtn day minh ban cia ba sinh nam Canh Tuat, thang 9, ngiy
+0.212	0.098	0.152	KHAM THIEN BIGHI
+0.758	0.092	0.026	39

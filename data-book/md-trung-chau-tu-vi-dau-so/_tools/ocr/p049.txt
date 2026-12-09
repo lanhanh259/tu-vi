@@ -1,0 +1,37 @@
+0.131	0.938	0.732	của tháng giêng năm đó (nên gọi là "Dần thủ", bởi vì tháng giêng là
+0.133	0.916	0.665	kiến Dần), phương pháp tìm ra "Dân thủ" gọi là "Ngũ hồ độn"
+0.211	0.892	0.265	Khẩu quyết Ngũ hồ độn:
+0.216	0.852	0.164	z*<5N*f
+0.214	0.831	0.166	#7NkLA
+0.214	0.808	0.166	TIRA*TE
+0.214	0.786	0.166	**z**ié Ф
+0.211	0.765	0.168	#+1*xt*
+0.211	0.741	0.310	Giáp Ki chi niên Bính độn Dân,
+0.211	0.719	0.310	Ất Canh chi tuế Mậu tiên hành;
+0.211	0.693	0.376	Binh Tân tuân tòng Canh thượng độn,
+0.209	0.672	0.368	Đinh Nhâm nguyên tự khởi ư Nhâm;
+0.209	0.649	0.339	Mậu Quý chi niên Dân bách Giáp,
+0.211	0.625	0.310	Độn can hóa khi tất phùng sinh.
+0.211	0.602	0.125	Dịch nghĩa:
+0.211	0.580	0.300	Năm Giáp Ki Bính độn Dần,
+0.211	0.559	0.301	Năm Ất Canh Mậu đi trước;
+0.209	0.535	0.363	Bính Tân vòng theo Canh mà độn,
+0.209	0.512	0.355	Đinh Nhâm vốn tự khởi ở Nhâm;
+0.209	0.488	0.326	Năm Mậu Quý Dần độn Giáp,
+0.209	0.467	0.304	Độn can hóa khí ắt gặp sinh.
+0.209	0.445	0.113	Giài thích:
+0.209	0.420	0.649	Giáp Ki hóa thổ, chi Dần độn Bính, Bính thuộc hoa, hỏa sinh
+0.129	0.398	0.727	thổ; Ất Canh hóa kim, chi Dần độn Mậu, Mậu thuộc thổ, thổ sinh
+0.131	0.375	0.725	kim; Bính Tân hóa thủy, chi Dần độn Canh, Canh thuộc kim, kim
+0.129	0.352	0.727	sinh thủy; Đinh Nhâm hóa mộc, chi Dần độn Nhâm, Nhâm thuộc
+0.129	0.330	0.729	thủy, thủy sinh mộc; Mậu Quý hóa hóa, chi Dần độn Giáp, Giáp
+0.129	0.307	0.727	thuộc mộc, mộc sinh hỏa; xem trên có thể biết nghĩa của câu "độn
+0.129	0.285	0.267	can hóa khí ắt gặp sinh".
+0.207	0.262	0.076	Tức là:
+0.207	0.241	0.651	Năm Giáp hay năm Ki, tháng giêng là Bính Dần; năm Ất hay
+0.129	0.216	0.727	năm Canh, tháng giêng là Mậu Dần; năm Bính hay năm Tân, tháng
+0.129	0.193	0.725	giêng là Canh Dần; năm Đinh hay năm Nhâm, tháng giêng là Nhâm
+0.129	0.171	0.583	Dần; năm Mậu hay năm Quý, tháng giêng là Giáp Dần.
+0.207	0.149	0.651	Ví dụ năm Giáp khởi Bính ở cung Dần, là Bính Dần; bài bố
+0.127	0.100	0.236	KHÂM THIÊN GIẢM BÍ CÁP
+0.815	0.092	0.033	53

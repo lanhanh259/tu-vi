@@ -1,0 +1,40 @@
+0.144	0.936	0.698	cua doi cung de dura vao, chir khong chi murgn chinh dieu de an cung
+0.144	0.915	0.351	ma thoi, day la then chot thir nhat.
+0.224	0.893	0.618	Vi du, hinh 261 la tinh ban cia mot nam menh, cung phu the
+0.142	0.872	0.700	d Thin, vi vo chinh dieu, nen phai muon tinh he cua doi cung sau
+0.143	0.852	0.268	khi "muon sao an cung”
+0.402	0.850	0.439	，kEt cau cia cung phu the bieh thanh la
+0.144	0.828	0.676	Thien Luong, Thien Co Hoa Ki, Hoa Tinh, Da La, Ta Phu, Hiru Bat.
+0.220	0.807	0.622	Nhumng ditm nay co quan he khong lom, bdi vi tinh chait tinh
+0.144	0.785	0.698	he cia doi cung von da di gay anh huomg den ban cung. Tirc di
+0.144	0.763	0.698	khong 'muon sao an cung"， tinh chat tinh he aia ban cung va doi
+0.144	0.741	0.694	cung hop dai khai cing giong tinh chat sau khi "mugn sao an cung"
+0.146	0.719	0.698	Nhumg co mot then chot khac, do la khien toan bo cung phu the phat
+0.144	0.698	0.146	sinh bien hoa.
+0.220	0.676	0.624	Khi tim "tam phuong tir chinh"cia mot cung vi. neu cung vi
+0.144	0.655	0.698	nao do khong c6 chinh dieu toa thi, thi cung vinay van phai"muon
+0.146	0.632	0.136	sao an cung"
+0.271	0.632	0.573	'，sau do mdi hoi hop voi ban cung. Day la then chot thir
+0.146	0.611	0.698	hai. Nhieu ngudi sau khi doc rat nhieu sach Bau S6, van khing cach
+0.146	0.588	0.575	nao luan doan chuan xac, la do khong biet then chot nay.
+0.220	0.567	0.624	Van lay hinh 261 lam vi du. Cung phu the d cung Thin, hoi
+0.146	0.544	0.698	hop voi hai cung Than, Ti: lai xung hop voi doi cung （Tuat）， cau tgo
+0.146	0.523	0.696	thanh "tam phuong tir chinh”. Hai cung Than, Tuat deu co chinh
+0.146	0.501	0.696	dieu, khong xay ra van de gi. Nhumg cung Ti chi co mot sao Van
+0.148	0.478	0.697	Khic, khong thuGc nhom chinh dieu, do dd cain phai nham doi cung
+0.145	0.457	0.697	（Ng9） da "'muon sao an cung"， mupn Thien Dong, Thai Am, Linh
+0.146	0.434	0.195	Tinh, Kinh Duong.
+0.220	0.413	0.625	Toi day, toan bo tinh he cia cung phu the bitn thanh cuc"tir
+0.146	0.391	0.694	sat kem sat^ la Hba Tinh, Linh Tinh, Kinh Durong, Da La, lai co them
+0.146	0.369	0.696	t6 hgp chinh dieu Thien Ca（Hoa Ki）， Thien Luong: Thien Ding，
+0.146	0.348	0.696	Thai Am; Thai Duong （Hoa Khoa）， Cu Mon. Co the luan doan sinh
+0.146	0.326	0.696	hoat hon nhan khong dugc tot dep, tuy khong nhat dinh la phai li
+0.146	0.304	0.696	han, nhumng co kha nang di mong dong sang. Thai Durong Hoa Khoa
+0.146	0.284	0.696	con co them Cu Mon, chi ve vg chong gitr gin the dien, cho nen di
+0.148	0.260	0.556	oan trach chong, nhat dinh cing khong noi loi chia tay.
+0.220	0.241	0.622	Tir vi du tran co thE thay， "mugn sao an cung" la mot dai
+0.147	0.217	0.695	phap mon trong phep luan doan Dau S6. Nhat la hai then chot ke
+0.147	0.195	0.695	tren, ditu ma xra nay ca nhan xem La "bi phap"， khbng dE gi truyin
+0.146	0.171	0.092	ra ngoai.
+0.147	0.131	0.225	KHAM THIEN GIAM BI CAP
+0.797	0.129	0.037	65$

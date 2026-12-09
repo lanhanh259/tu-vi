@@ -1,0 +1,38 @@
+0.215	0.933	0.664	Nhung neu dong thai co Kinh Duong ding do, la dai cach
+0.131	0.911	0.749	"Ma dau doi tian"， chi ve nam gitr binh quyEn, lap chien cong noi
+0.133	0.888	0.748	bien ai. Nhung can phai trai qua gian nan hiem trd mdi phi quy.O
+0.131	0.865	0.750	thoi hien dai, kho co ca hoi lap chien cong, neu theo nganh cong
+0.131	0.843	0.750	nghiep, cing co the tay trang lam nen; nhumg khong durgc hoi hop
+0.131	0.819	0.750	them sat tinh khac moi hgp cach. Neu gap cac sao sat, ki, thi duong
+0.129	0.799	0.754	doi nhieu gap genh, bat dic chi, ma thanh turu cing khong Ion bang
+0.129	0.773	0.179	ngudi hop cach.
+0.205	0.751	0.676	"Thien Ding, Thai Am" an menh, at se hoi hop vai "Thien
+0.125	0.727	0.647	Co, Thien Lurong". la cach cuc "Co Nguyet Dong Luong"
+0.763	0.726	0.119	'.Do cung
+0.125	0.704	0.756	tai bach mugn "Thai Durong, Cu Mon" hoi hop, nen thich hop voi
+0.123	0.680	0.758	nhimg cong viec mang tinh phuc vu, nhu cong chirc,hoic lam vieco
+0.121	0.658	0.760	cong ti lon, dac biet con loi ve nhimg cong vifc co lien quan vGi
+0.121	0.634	0.760	nguoi ngoai quoc, hoac dugc ngudi ngoai quoc de bat. Neu "Loc
+0.121	0.612	0.760	Quyin Khoa" hoi hop cung menh, con "Thai Duong, Cu Mon" Hoa
+0.119	0.587	0.762	Ki gap sao hinh, thi co the thanh luat su, hoac lam vifc d nganh tur
+0.119	0.564	0.181	phap,lap phap.
+0.201	0.541	0.682	Thien Ding Hba L6c, chi v ddi song dung di, sinh hoat day
+0.119	0.517	0.764	tinh y.nhumg cing lam tang tinh huong boi r6i, kh6 xir. Neu Thai
+0.121	0.493	0.762	Am Hoa Loc, thi Thien Ding tat cing se Hoa QuyEn, Thien Co ciing
+0.121	0.470	0.764	dong thoi Hba Khoa, la dai cach "Co Nguyet Dong Luong”， c6 tha
+0.121	0.445	0.565	thanh nhan vat chinh yeu hoic dau nao cia cong ti.
+0.205	0.422	0.678	Thien Ding Hoa Quyen thi tot hom Hoa Loc, se khieh Thien
+0.119	0.399	0.764	D6ng va Thai Am chiu sur kich phat, su nghiep cang dE phat trien，
+0.119	0.375	0.764	duong doi cing bang phang hon. Nhumg neu Thai Am Hoa Quyin，
+0.117	0.351	0.766	tuy khien cho menh tao cd nhieu noi tai, gibi quyen bieh, nhung su
+0.117	0.327	0.768	nghiep mot dbi cing nhieu bien dong. Nir menh gap nd, can phai
+0.115	0.303	0.355	chi dong xir li van de tinh cam.
+0.197	0.281	0.686	Thien Ding Hoa Ki, tot nhat la d hai cung Tihoac Ngo. Thai
+0.113	0.255	0.770	Am cing khong sq Hoa Ki d cung Ti; chi khi Hoa Ki o cung Ng9 thi
+0.113	0.232	0.770	nam nir deu bat Ipi vE nguoi than phai nir, nhung lai co thien tai dac
+0.111	0.207	0.370	biet ve toan li, khoa hoc ki thuat.
+0.193	0.184	0.690	Thien D8ng khong wa gip Hoa Khoa, neu gap them sao van，
+0.109	0.161	0.775	thi de bi dau kh6 vi tinh. Nhung xet d phuong dien khac, lai rat thich
+0.107	0.133	0.776	hop theo nganh giso duc, sur nghiep van hoa, nghien ciru hec thuat，
+0.105	0.109	0.218	at se co thanh tyu.
+0.476	0.068	0.405	TRUNG CHAU TU VI DAU SO - TAM HOP PHAI

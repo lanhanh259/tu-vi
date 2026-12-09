@@ -1,0 +1,62 @@
+0.140	0.938	0.715	Thai Am hoi hop, chi ve vira phu lai vira quy: con nguoi muon sao
+0.140	0.914	0.717	nhap cung Dau thi vi co Thien Luong, Thien Co hoi hgp, nen ngoai
+0.140	0.892	0.713	vifc lien quan den tai noi nang co li le, con dac biet thich hop nghien
+0.140	0.871	0.715	ciru hoc thuat, cing nen lam viec co lien quan den cong tac phap
+0.137	0.848	0.719	luat,nhumg di dia vi xa hoi cao, giau co, thi cing khong bang nguoi
+0.140	0.826	0.222	an menh a cung Mao.
+0.209	0.805	0.645	"Thai Duong, Thien Luong" thi menh d cung Dau, tuy to
+0.138	0.781	0.717	hop cac sao turong ding voi d cung Mao, nhumg do Thai Durong cua
+0.138	0.758	0.717	cung Dau la mat troi da lan ve tay, canh xe chieu tuy dep, chi dang
+0.138	0.736	0.717	tiec la hoang hon da gain ke. Nen nguoi an menh o bin cung, menh
+0.138	0.715	0.715	van thuong khong bang ngudi an menh d cung Mao: du cung la cach
+0.136	0.693	0.719	cuc "Duong Luong Xuong Loc"， nhung thanh tyu cing co cha
+0.136	0.670	0.721	khong bang. VE dai the, do canh xe chieu kha co doc, nen lic trung
+0.136	0.646	0.717	nien sang lap su nghiep va co thanh danh roi, can chi y tich liy: sau
+0.138	0.624	0.559	trung nien, nen nghien ciru triet li de ki thac than tam.
+0.209	0.601	0.645	Gia du cung Mao vo chinh dieu, phai muon "Thai Duong.
+0.136	0.578	0.719	Thien Luong" cia cung Dau de an sao, thi cing nen lam cong viec
+0.136	0.555	0.719	nghien ciru hoc thuat hay cong tac phap luat, hoac cac nganh nghe co
+0.136	0.533	0.355	tinh phuc vu xa hoi. （Xem hinh 55）
+0.144	0.496	0.080	PHUC DUC
+0.318	0.495	0.097	DIEN TRACH
+0.437	0.495	0.037	NGO
+0.497	0.496	0.088	SV NGHIEP
+0.626	0.496	0.035	MUI
+0.682	0.496	0.082	GIAOHOU
+0.795	0.496	0.043	THAN
+0.144	0.484	0.084	ThAi Am hdm
+0.320	0.483	0.117	Tham Lang wuong
+0.497	0.483	0.109	Thitn Dbng ham
+0.682	0.483	0.092	Vo Khic binh
+0.497	0.471	0.086	Cr Man hdm
+0.682	0.471	0.123	Thien Tudng mida
+0.142	0.434	0.072	PHUMAU
+0.257	0.434	0.039	THIN
+0.680	0.434	0.078	THIEN DI
+0.807	0.435	0.039	DAU
+0.144	0.422	0.099	Thitn Pbd mudu
+0.682	0.420	0.117	Thai Duong nhin
+0.143	0.410	0.116	Lilm Triah vmg
+0.682	0.408	0.119	Thien Luong blnh
+0.142	0.373	0.049	MENH
+0.259	0.373	0.039	MAO
+0.680	0.371	0.074	TATACH
+0.797	0.371	0.047	TUAT
+0.680	0.358	0.094	Thit Sft mitu
+0.142	0.321	0.080	HUYNHDS
+0.263	0.322	0.035	DAN
+0.316	0.321	0.072	PHU THE
+0.441	0.321	0.039	sUU
+0.493	0.322	0.060	TUNG
+0.679	0.321	0.085	TAT BACH
+0.811	0.320	0.033	HO！
+0.143	0.310	0.093	Phd Qulnham
+0.499	0.309	0.072	Ti Vi bimh
+0.680	0.308	0.099	Thitn Ce binh
+0.456	0.248	0.062	H. 55
+0.205	0.206	0.647	Thai Duong co Thien Luong dong cung, nen khong ua Hoa
+0.137	0.184	0.717	LGc. Neu Thai Duong Hoa Loc, bat luan an menh d cung Mao hay
+0.135	0.162	0.719	cung Dau, deu da chude vao ngubi nhimg tinh hu6ng phai bai roi
+0.135	0.140	0.719	kho xir, cing dE bi ngudi ta chi trich, hoac ha duoc tai lpi thi bi guay
+0.136	0.106	0.037	184
+0.466	0.104	0.386	TRUNG CHAU TU VI BAU SO - TAM HOP PHAI

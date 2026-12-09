@@ -1,0 +1,36 @@
+0.121	0.934	0.734	nen Cur Mon Hoa QuyEn uu hon Cu Mon Hoa Lic. Hoa Lou bat qua
+0.121	0.911	0.732	chi lam cho lon ngon bang ngot, ngon tir de nghe ma thoi. Cu Min
+0.121	0.891	0.736	khong Hba Khoa cing vi li ke nay, boi vi boi noi bien luan truoc sau
+0.121	0.872	0.175	ching tin dupc
+0.201	0.842	0.658	Cr Min Hoa Quyin, thich hop voi nhing nehe negtip cin den
+0.123	0.820	0.736	tihi noi dhuyen nhur buat su, ngpai giao, giso duc bin hing chao hang
+0.121	0.797	0.743	dai li bin ke: aing nin suy tinkh din rhing nehe bu trung cho trag
+0.119	0.774	0.713	thai xi hoi nhu nguor dieu ktuin dhuong tirth, aa si, din vien. v.v...
+0.205	0.750	0.658	Nir menh viin khiding ua Cu Mon, vi dE xay ra sing gio, tric
+0.121	0.725	0.743	tro rrong Cnh cam. Foa Lic khing thE Cai thien dic tinh niy. ntomg
+0.123	0.703	0.743	sau khi hoa Lam sao quyin thi Lai co the giaim bot song gi, trhic tro，
+0.123	0.682	0.510	bori vi ci the tur khoing che tim trang cia minh.
+0.201	0.656	0.669	Cu Mon la am tinh, thuring o khuryrh huring bieu hien "cai
+0.123	0.635	0.747	toi"，nhurng sau khi Hoa Quyin thi Loi bieu hifn "cai toir s de khien
+0.121	0.611	0.749	cho nguori ta chaip nhin hon; hofc oi the noi, da Lam cho ngvoi ta
+0.123	0.586	0.747	biep nhin su ve vang cia mifnh tapo. Do duyin coi niy, Cur Min Hba
+0.123	0.563	0.749	QuyEn co the Lam ting sirc anh huring doi vai nguori chung quanh va
+0.123	0.539	0.749	dia vi xa hoi aia nguoi nay. Tizy theo miec d6 cia tfm anh houbng ma
+0.123	0.514	0.749	thu vao tai phi nhieu hay it dia vi xa hpi cing theo d6 mia dupc
+0.123	0.488	0.112	nang cao.
+0.205	0.468	0.668	Cur Mon Hoa QuyEn hpi Thai Durong, chura chbic chi ve duoc
+0.121	0.444	0.752	nguii ngoai gudc （hay nguti 6 phurong xa） phiu tro, chi chi vE lam
+0.123	0.420	0.752	tang mirc d titp nhjn aia moi nguriri ve bieu hien cia menh 1a0，
+0.123	0.397	0.608	khic voi Thai Durong Hoa Quyin hai Cu Mon Hba LGc.
+0.203	0.351	0.668	Cu Mon dic tpa, Hba Quyan d hai cung Ti hosc Ngo. at se co
+0.119	0.326	0.750	Loc Ton dong do hosc vay chiclu; doi cung la Thien Co, huong hoi
+0.119	0.305	0.749	Thai Durong dfc tpa va muon "Thien Ding, Thien Lrong" deE hfi
+0.121	0.281	0.057	hgp.
+0.203	0.257	0.662	Nhomn tinh he nay di cau tpo thanh cach auc"Thech trung in
+0.121	0.233	0.744	ngec,nhait la Cu Mon d aung Ti dupc Lic Ton d6ng 06. c Thai
+0.123	0.212	0.740	Duong d oung vupng hei hop. Vi vay ss hon Cur Min b cung Nge.0
+0.121	0.189	0.742	cung Ngo tthunong thuing chui vE nen rti xa que hunong phat phic d
+0.119	0.167	0.742	tha huong, Lien quan diin tinh chat cia tinh he niy, di thujt nthifud
+0.117	0.146	0.743	circ muc ni vE csth apr Thedh trung in neec'， xin tham khato •
+0.117	0.122	0.738	phan 1.O day cin phai nhin manh theaen mnot Lin mic, phien la cbch
+0.121	0.078	0.243	ICNAM THLN CAAN NI CAP

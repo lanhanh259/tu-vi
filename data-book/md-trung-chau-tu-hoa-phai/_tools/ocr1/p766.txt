@@ -1,0 +1,38 @@
+0.208	0.920	0.584	Lộc nhập hay Kị nhập có tự hóa hay không sẽ có ý nghĩa khác nhau.
+0.208	0.898	0.305	có tự hóa thì có biến động thay đổi.
+0.268	0.875	0.524	(14) Nói rộng ra, cung phúc đức phí Hóa Lộc nhập cung điên
+0.208	0.855	0.584	trạch, phi Hóa Kị nhập cung tử nữ, là ý tượng: tranh chấp giữa vợ
+0.212	0.832	0.580	chồng có liên quan đến con cái. Khoan bàn đến phí Hóa Lộc, chi xét
+0.212	0.808	0.584	cung phúc đức phí Hóa Kị nhập cung từ nữ xung cung điên trạch, thì
+0.208	0.788	0.587	đã biết gia đình có tranh chấp, muốn biết tranh chấp thế nào? Thì
+0.208	0.767	0.257	xem Hóa Lộc nhập cung nào?
+0.271	0.743	0.520	(15) Nữ mệnh, nếu cung phúc đức phi Hóa Kị nhập cung
+0.216	0.722	0.576	thiên di xung cung mệnh, là ý tượng: chồng đối xử với nàng không
+0.208	0.702	0.584	tốt; nếu là cung phúc đức phi Hóa Kị nhập cung tài bạch quay lại
+0.208	0.678	0.587	xung cung phúc đức, là ý tượng: chồng không yêu mà kết hôn với
+0.208	0.657	0.587	năng, chồng không cho nàng tiên tiêu xài; nếu là cung phúc đức phi
+0.219	0.633	0.569	lóa Kị nhập cung quan lộc xung cung phu thê, là ý tượng: vợ chồng.
+0.219	0.612	0.565	chông giúp đõ lẫn nhau; nếu là cung phúc đức phi Hóa Kị nhập
+0.208	0.588	0.580	cung phu thê xung cung quan lộc, là ý tượng: chồng tính ích ki,
+0.212	0.568	0.472	không quan tâm đến nàng. nàng tự kiếm tiên tự tiêu xài.
+0.264	0.545	0.528	(16) Cung mệnh phí Hóa Lộc nhập cung phu thê, một là chủ
+0.212	0.525	0.580	về mệnh tạo đổi xử tốt với người phối ngẫu; hai là chủ về có duyện
+0.208	0.502	0.584	với người khác giới. Nếu cung tử nữ cũng Hóa Kị phi nhập cung phu
+0.212	0.478	0.580	thê, thì Lộc Kị ở cung phu thê thành "chiến khắc", tượng này ắt sẽ
+0.212	0.455	0.580	xảy ra vấn đê giữa hai vợ chồng và vấn đê đào hoa, khó sống với
+0.212	0.435	0.580	nhau đến bạc đầu; vì lúc can cung khác nhau mà đông cấp đồng thời
+0.212	0.412	0.580	phí Hóa Lộc và phi Hóa Kị nhập vào cùng một cung, sẽ chủ về
+0.212	0.393	0.115	"chiến khắc".
+0.264	0.368	0.528	(17) Nữ mệnh, muốn xem vấn đê đổi đãi giữa vạ chồng. phải
+0.212	0.345	0.584	xem cung phúc đức, vì cung phúc đức là cung vị quan lộc của cung
+0.216	0.325	0.572	phu thê, vợ xem sự nghiệp của chồng là quý, cho nên cung phúc đức
+0.216	0.303	0.572	là cung vị chồng. Nếu cung phúc đức phí Hóa Kị nhập cung mệnh
+0.208	0.278	0.584	hay xung cung mệnh, là ý tượng: chồng hay can thiệp vào chuyện
+0.219	0.258	0.565	ủa nàng, nàng bị quản thúc. Nếu cung mệnh phi Hóa Kị phi nhập
+0.219	0.235	0.561	ung tài bạch xung cung phúc đức, sẽ chủ về mệnh tạo hay can thiệp
+0.212	0.213	0.152	quản thúc chồng.
+0.271	0.190	0.517	(18) Cung nô bộc là cung vị từ nữ của cung tài bạch, nếu cung
+0.216	0.170	0.569	nô bộc phí Hóa Kị nhập cung phu thê, là ý tượng: mệnh tạo hay
+0.212	0.148	0.576	ghen, muốn quản thúc đào hoa của người phối ngẫu. Mà cung lật
+0.212	0.105	0.152	KHẢM THIỂN BI NGHI
+0.751	0.095	0.030	767

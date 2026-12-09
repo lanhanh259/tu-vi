@@ -1,0 +1,36 @@
+0.349	0.919	0.100	Tir Vi thi menh：
+0.349	0.896	0.346	Ti Vi la sao "lio dair, oo phong cich vimg ving, doi vGi sur
+0.313	0.874	0.377	nghitp. cing vifc ho luon tim cach tiein thi. Vi vay phin nhieu hg
+0.313	0.852	0.379	Khong de mat toi chuyin diu tu nho, hay Lam vifc cho cac cing el
+0.310	0.832	0.385	nho. Vi rat da nghi thich huing thu, cho nin thuing thuing phail
+0.310	0.808	0.385	ton nhueu thoi gian va tinh thin moi dinh doi dupc chit it loi loc. St
+0.310	0.788	0.336	khong tinh nguyen tham gia hay hitim khi diu tu mgo hifm.
+0.351	0.746	0.187	（2） Tinh he Thien Pho tha menk：
+0.349	0.724	0.346	Thich hop Lam vifc trong mnbi truing nghf nghifp di co danh
+0.308	0.699	0.387	teng, Luc too thc cia minh to raet vimg ving va thin trong, khong
+0.310	0.678	0.385	phai la khong biet irng bifh, ma trai lat, ho rit giiu g tudng vd sdrc
+0.308	0.657	0.387	tuong tuong. Doi vol cicnghe nghitp ngoli ngh chinh, ho deu co the
+0.310	0.636	0.385	phin tich dinh gis blng li tinh dE xie dinh tinh hinh loi nhufn roi moi
+0.310	0.614	0.385	dsiu tu. Cho nin nguori c6 tinh he Thitn Phi thii menh, rat hitim khi
+0.310	0.593	0.323	dsu tu mgo hiEm hay kitin lo bling nhing vife phgm phap.
+0.349	0.572	0.344	Ti Vi Thien Phi, Va Khic, Thitn Tudng, Lifm Trinh, nim
+0.310	0.549	0.382	sao nhy chi cin thiy mft sao o cung mfnh, cfc sao cin Igi se chin ra
+0.310	0.527	0.382	xult hitn o tam phuong （cung mfnh, cung thi bech, cung quan I0c），
+0.310	0.507	0.385	Cho nen co the coi nam sonay la mit nhom, ching deu co y thirc vi
+0.308	0.483	0.387	nguy co rit cao, khing bao gio dfe nii dinh mot phen, cing khong
+0.308	0.461	0.387	bao gio bo tit ch trimg vio chung mft chi ro, mnd se diu tu phin tin
+0.308	0.441	0.387	di trinh song gi6 hung hifm. Ho thich hop diu tur dit dai va c6
+0.308	0.418	0.385	Phltiu: khang thich hop Lam nhing cing vifc co tinh ngan han, ma
+0.308	0.396	0.387	Ihich hop logi cong vifc thu Ioi lau dai Neu diu tu vho dat dai hokc
+0.308	0.375	0.385	bat ding sdn, thi rat thich hop dfu tu vho chc khu dat cao chp, cao &e
+0.308	0.355	0.387	vin phong holc chc du an khai phs dat dai: con vf c5 phitiu thi thich
+0.308	0.332	0.387	hop chon loal c6 phitu blue-chip trin thi tnuing ching khodn, thong
+0.308	0.311	0.387	thuong ho thube nhom ngubi dsu tur rthco haing gis Jen" cho
+0.308	0.290	0.277	khong phai thuge nhom "thieo hudng gih xudng"-
+0.349	0.247	0.221	（3） Tinh he “Sat Phi Tham" thi minh：
+0.346	0.226	0.349	La ngubi c6 nang Iuc khai pha linh vue m6i, tao ra thanh tich
+0.305	0.204	0.387	trong sr nghitp: c6 tinh thin ding cim xung phong pha trjn
+0.308	0.182	0.387	thuing doi mjt truc tiep voi tinh hinh thinth bat gioi dmng bien, oo
+0.308	0.160	0.385	dam lupc, thc phong rit qui quyet. Cho nen thich diu co hay dau tu
+0.305	0.114	0.023	122
+0.495	0.120	0.197	TRLNG CHAU TUVI DAU SO-TC MOA PHLAI

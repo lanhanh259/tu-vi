@@ -1,0 +1,35 @@
+0.308	0.919	0.385	phan ti; lay Loc Ton va Thien Ma lam cai quan tuoc vi: iay Thien Phd
+0.308	0.899	0.385	lim kho tien: gip dupc ching thi khing cin gi cht loi bing. Lai gfp
+0.308	0.879	0.385	them chc sao doi nhur Long Tri Phuong Chc, Tam Thai Bat Toa, An
+0.308	0.859	0.385	Quang Thien Quy, Dii Phu Fhong Cho, Thitn Quan Thitn Phiic thi
+0.308	0.837	0.385	cang them tot dep （cac seo dbi phii ghp di chp, siic manh mGi to
+0.346	0.771	0.349	（4） Xem anh hubng cia Thli Duong va Thai Am doi vGi Tir
+0.308	0.753	0.021	Vi
+0.349	0.729	0.346	Cach cuc cia Tir Vi mutin cao, nhit dinh Thai Duong va Thai
+0.308	0.707	0.387	Am phai toa d cung sinh vuong cin vi Thii Duomg sinh vuong thi
+0.308	0.687	0.387	Thai Am cang se sinh vusng, cho nen co thE tom tit lh: Cach ayc cin
+0.313	0.662	0.374	Tu Vi muon cao, nhait dinh Thui Duong phdi toa o cung sinh vuong
+0.313	0.643	0.377	Ion nia, ThAi Duong thufc nam, Thai Am thufe nG, cho nin c thl
+0.308	0.620	0.387	mo rong la, Tu Vi toa mfnh cia phai nam thi phii xem Thai Duong
+0.308	0.598	0.385	co o cung sinh vuong khdng va co cht tinh cing chifu khong: Tir Vil
+0.308	0.579	0.385	toa minh cia phai ni thi phii xem Thii Am c6 o cung sinh vuong
+0.308	0.556	0.223	khong. vi co cat tinh cing chifu khing
+0.349	0.534	0.346	Tir Vi doc toa o hai cung Ti holc Ngo. o cung Ngo tt hon, vi
+0.308	0.510	0.387	Thai Duong se o cung Mbo, Thai Am sE o cung Hol, Thai Duong va
+0.310	0.490	0.105	Thai Am deu sing.
+0.349	0.468	0.344	Ti Vi va Phs Quin d5ng cung o Sinu hole Mul, o cung Mul
+0.308	0.444	0.385	tot hon, vi Thai Duong se o cung Thin, Thai Am se o cung Tuat, Thall
+0.308	0.423	0.167	Duong va Thai Am dfu sing
+0.349	0.401	0.346	Tir Vi va Thien Phi ding cung o Din holc Thin, o cung
+0.310	0.380	0.385	Than tot hon, vi Thai Duong se o cung TL Thii Am se o cung Diu.
+0.310	0.359	0.179	Thsi Duong, Thai Am deu sing.
+0.349	0.337	0.346	Ti Vi va Tham Lang d5ng cung o Mio hojc Dju, o cung Dju
+0.308	0.315	0.387	t6t hon, vi Thii Duong se o cung Ngo.， Thai Am se d cung Thin, Thai
+0.308	0.295	0.167	Duong va Thai Am dfu sing
+0.349	0.271	0.346	Tir Vi va Thien Tuing ding cung o Thin hofe Tuat, nam
+0.310	0.251	0.382	menh o cung Thin tot hom, vi Thii Duong vi Thai Am se o cung Siru.
+0.310	0.229	0.382	Thai Duong i cung Stiru tuy ytu, nhumg c6 khi titn lin. Tir Vi va
+0.310	0.205	0.382	Thien Tuong dong cung o Thin hobc Tust, ni minh o cung Tubt to
+0.308	0.187	0.385	hom, vi Thai Duong va Thai Am se o oung Mii, Thai Am o aung Mul
+0.308	0.165	0.174	tuy yeu, nhumg co khi tien len
+0.308	0.123	0.079	THEx COLY

@@ -1,0 +1,39 @@
+0.199	0.957	0.691	Do dothuoc long phep an sao laco so cia viecnghien cuu Tu
+0.117	0.933	0.773	Vi Dau St, dong thot cing la su hieu biet can phdi co de nhin thurc
+0.115	0.909	0.773	cac to hpp tinh he. vi viy nguoi xua khi Iruoc tic sach Dau 56, deu
+0.115	0.884	0.535	ralt chdg viec Iruyen thu "phuong phap an sao"
+0.197	0.862	0.693	Danh gia Bac phai Diu S6 Truong Khai Quyen khi bien soan
+0.115	0.837	0.777	Ti Vi Dhi So' menk li nghien cinu,da ding gin nira thien de bain vE
+0.115	0.812	0.773	phep an sao: danh gha Luc Bin Trieu bien soan Tie Vi Dii S6 giang
+0.115	0.788	0.775	nghia,toain bo quytn thuong cing thdo luin ve "phuong phip an
+0.115	0.764	0.772	sao"， quyfn ha moi luin toi tinh chait cia 12 cung, do d6 co the thay
+0.113	0.739	0.511	sy Irong yfu cia vife truyEn thu phep an sao.
+0.195	0.716	0.692	Truong Khai QuyEn la ngubi diu tien lap ra bang tra phep an
+0.113	0.690	0.774	sa0 bang cach liet ki cac sao thanh cac he nhu nien can,nien chi，
+0.113	0.666	0.776	thing. ngay. gio, durong nhien voi muc dich giip nguoi hpc tien Ipi
+0.113	0.641	0.772	trong vifc tra cinu. Nhumg cing vi viy da giy ra tac dung phu, dieu
+0.113	0.617	0.614	nay khong nam trong du litu cia Truong Khai Quyin.
+0.193	0.592	0.692	Quan diem cua phai Trung Chaula khong nen le thupc vao
+0.113	0.568	0.774	bang tra phep an sao,vi ngoai trir khuyet ditm khong cach nao thuor
+0.111	0.544	0.774	Ieng cac t& hop tinh he. con bi mot te hai khac, d6 la d& bi su phin
+0.111	0.520	0.774	loai "Gihp csp tinh" （5ao cip 1）. "At cap tinh （sao cap 2）.. cho din
+0.110	0.495	0.775	"Miu cip tinh （sao caip 5）. tao an hurong Biy anh hurbng den cich
+0.113	0.471	0.773	luin doin. Boi vi cd lic ca mot tinh he, thurimg se vi hei hep mot sao
+0.110	0.446	0.777	thube "Mju cip tinh*ma thay doi tinh chat cua toan bo tinh hie.
+0.113	0.423	0.773	trong khi ngubi hoe de bi cap s6i qus thap cia sao ma din din ngo
+0.111	0.399	0.775	nhan, nhu khing xem trong "Mju cap tinh"， Luc Ban Trifu truyen
+0.109	0.377	0.218	thu phtp "an sao"
+0.312	0.372	0.574	"，khing phan chip s5. la thugc truyEn thong phai
+0.108	0.350	0.635	Trung Chau, duong nhitn khac vot Truong Khai Quyen，
+0.188	0.324	0.697	"Phurog phap an sao" cia phsi Trung Chau Vuong Dinh Chi
+0.108	0.300	0.775	co su khic biet so vdi cac phai. cing hoi khic wti "phurong phap an
+0.108	0.276	0.775	sao" cia Luc Bin Trieu gicri thieu Irong Ti Vi Ddiu So gidng nghia.Vi
+0.110	0.252	0.767	viy ngubi hoc cin chii g. Nhat la ve phuong dien "nien can Ti Hoa".
+0.110	0.228	0.774	ba can M和u, Canh, Nham cia"Tir Hoa" dEu khac voi cac phai, ngoai
+0.110	0.205	0.648	r. "Gihi Thin" chia thanb "Nien Gibi" va "Nguyat Ciai"
+0.745	0.196	0.136	•Y.v.. deu
+0.110	0.180	0.763	thudc phhi Trung Chau Vuong Dinh Chi, ban doc can chi y so s&rh.
+0.192	0.155	0.692	Nhur di thuat & Iruoc, phai Trung Chiu Vuong Dinh Chi
+0.112	0.131	0.772	khbng phin chia thanh cac chp sao, lic an sao cing kh6ng theo thd
+0.110	0.107	0.774	t he ndm.he thing- Thoat nhin cd ve lon x6n,nhung khi an sao
+0.469	0.056	0.413	TRUNG CHAU TO VI DAU SO -TAM HOE PHAI

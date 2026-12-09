@@ -1,0 +1,34 @@
+0.308	0.918	0.387	din dich Vi vay, ngubi c6 "Tir Vi, Thien Phir 6 cung no boc, khong
+0.305	0.896	0.390	han nhur c6 nhan da noi, di co nhu vay. neu doi voi bin than duoc
+0.308	0.874	0.195	ting themn phain loi ich thi ngai gi？
+0.349	0.833	0.149	4.7.2.Thien Phi tinh giai
+0.349	0.790	0.346	Xet o goe di nghe nghitp, troing hop Thien Phi 6 cung tail
+0.305	0.768	0.390	bech lh "ly nguoi trin dsi vol ngubi duncr, aifm khse nhou ro rtt
+0.308	0.746	0.387	SO voi Ti Vi lh "liy mft ngubi d6i voi nhifu ngubi". Xet o huing
+0.308	0.726	0.387	khdc, day lh -dai bifu quan trong" cia co chiu lamn vife hose cong ti，
+0.308	0.704	0.387	cira hifu, cao d6 co the dat toi chirc v nhin vitn ngogi giao, lam doil
+0.305	0.682	0.390	bifu ding o ben ngoil, cing co the lh ngubil phit ngbn, dai bifu
+0.308	0.660	0.387	phap nhin cia cong ti trin th truing c6 phittu, chi tich hoi dong
+0.305	0.638	0.390	qudn tri cia cong ti hay xi nghitp kifu Kn, holc tuong tu, da bifu
+0.305	0.618	0.390	toln quyfn cia vifc thuong luong mua bin thoong phiim, ten se
+0.305	0.596	0.390	gila ngin hing voi ngin hing hofc l ngubi chi dao thurong vu
+0.308	0.572	0.387	mua ban, v.w.. CEp bbe cie ho thong thuing cao hon rhan vien lip
+0.305	0.551	0.390	kE hoach, marketing. Thitn Phi rat co nlng Iuc difu hoa, chc chi vet
+0.308	0.530	0.387	IGm nho trong Linih vuc chuyin nghitp dfu co thef xir li chu dio moil
+0.346	0.485	0.349	Lic cung tai boch thily Thien Phi, cung minh nhat dinh se
+0.305	0.463	0.390	thay Thitn Tudng, NEu Thitn Tudng bi hung tinh pha hogl, hokc
+0.305	0.441	0.390	cung quan Ioc co chc hung tinh va tap difu ty tap, thi Thien Phi co
+0.305	0.419	0.387	the bf kfo xuding thinh tnuing hay ph6 o cip chi quin thaip hon.
+0.305	0.399	0.390	Nhumg bat luan Lam nghie nghitp gi, vE chuyin nghitp ho deu ving
+0.305	0.375	0.313	ving va thu nhap co thE duy uri o mirc tren trung binh.
+0.346	0.352	0.349	Trong tnuong hop Thin Fhu doc toa o cung quan iic, cung
+0.308	0.333	0.385	menh nhat dinh la vo chinh difu, day lh cach cuc "Phi Tuong trieu
+0.305	0.308	0.387	vien".Nguoi thube cach cuc niy co nihan cach thanh cao ton quy; chi
+0.305	0.290	0.387	huding, tet thio hajc nghi nghitp cia ho deu khs chinh tao. Ho co
+0.308	0.266	0.385	the la giho su, thy giio holc nguii trong gidi vin hoa, tac gial
+0.308	0.246	0.382	chuyen muc truyin thong tin tic, w.v... Thien Phi trong tinh he ciz
+0.308	0.224	0.382	Tir Vi Diu S5 duoc xtp dimng thi hai sau Ti Vi cho nin nguoi nay
+0.308	0.199	0.382	khong nhimg co chi huong va tet thho cao, khong hen mon ma cung
+0.308	0.178	0.382	khong chong doi, co bin linh xit li su vife theo thir ty Jp lang phir
+0.308	0.158	0.385	minh, khong nhimg c6 thii d5 "gidm mic 46 phing ting: thu vao"
+0.667	0.106	0.023	①23

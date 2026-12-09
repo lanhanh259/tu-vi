@@ -1,0 +1,34 @@
+0.305	0.919	0.387	người đó có thể là ông Trời đặc biệt tạo ra cho mệnh tạo, hao tốn
+0.305	0.897	0.321	chút tâm tư và thời gian tìm kiếm, có lẽ cũng được an ủi?
+0.346	0.857	0.282	6.3.38. Bao nhiêu tuổi thi tính là kết hôn muộn?
+0.346	0.813	0.349	Thông thường người luận đoán mệnh thấy cung phu thê
+0.305	0.793	0.390	không tốt thì khuyên người ta nên kết hôn muộn, nhưng rốt cuộc thể
+0.305	0.769	0.390	nào mới tính là kết hôn muộn? Tại sao cân phải kết hôn muộn? Thực
+0.305	0.747	0.390	ra, một là có liên quan đến việc thêm một tuổi thì tâm trí càng trưởng
+0.308	0.726	0.356	thành hơn, hai là đại vận nảy không nên thì đợi đến đại vận sau.
+0.346	0.705	0.346	Ngoài ra, lấy cục số và hành hạn để nói, có 5 tinh huống có
+0.305	0.684	0.387	thế luận kết hôn sớm hay kết hôn muộn, phảm là kết hôn trước khi
+0.305	0.663	0.387	đại vận thứ 2 kết thúc là thuộc nhóm kết bôn sóm, sau khi đại vận
+0.305	0.643	0.364	thứ 3 kết thúc mà vẫn chưa kết hôn là thuộc nhóm kết hôn muộn.
+0.346	0.618	0.346	Thủy nhị cục: Kết hôn lúc ở đại vận 12-21 tuồi, là thuộc nhóm
+0.305	0.599	0.387	kết hôn sởm: kết hôn lúc ở đại vận 22-31 tuổi, là thuộc nhóm kết hôn
+0.305	0.577	0.377	bình thường: kết hôn hôn sau 31 tuổi, là thuộc nhóm kết hôn muộn.
+0.346	0.556	0.349	Mộc tam cục: Kết hôn lúc ở đại vận 13-tuổi, là thuộc nhóm
+0.305	0.535	0.387	kết hôn sớm; kết hôn lúc ở đại vận 23-32 tuổi, là thuộc nhóm kết hôn
+0.305	0.512	0.377	bình thường: kết hôn hôn sau 32 tuổi, là thuộc nhóm kết hôn muộn.
+0.346	0.490	0.346	Kim tứ cục: Kết hôn lúc ở đại vận 14-23 tuổi, là thuộc nhóm
+0.305	0.468	0.387	kết hôn sớm; kết hôn lúc ở đại vận 24-33 tuổi, là thuộc nhóm kết hôn
+0.305	0.444	0.377	bình thường: kết hôn hôn sau 33 tuổi, là thuộc nhóm kết hôn muộn.
+0.346	0.423	0.346	Thổ ngũ cục: Kết hôn lúc ở đại vận 15-24 tuổi, là thuộc nhóm
+0.305	0.401	0.387	kết hôn sớm; kết hôn lúc ở đại vận 25-34 tuổi, là thuộc nhóm kết hôn
+0.305	0.379	0.377	bình thường; kết hôn hôn sau 34 tuổi, là thuộc nhóm kết hôn muộn.
+0.346	0.355	0.346	Hòa lục cục: Kết hôn lúc ở đại vận 16-25 tuổi, là thuộc nhóm
+0.305	0.337	0.387	kết hôn sớm; kết hôn lúc ở đại vận 26-35 tuổi, là thuộc nhóm kết hôn
+0.305	0.313	0.377	bình thường: kết hôn hôn sau 35 tuổi, là thuộc nhóm kết hôn muộn.
+0.349	0.269	0.344	Kết hôn sớm do tổ hợp cung phu thê không tốt, nguyên nhân
+0.308	0.247	0.385	là vì có nhiều bại cục, do tuổi trẻ chưa có đủ kinh nghiệm sống nên
+0.308	0.227	0.385	dễ có phán đoán và quyết định sai lêm. Bất luận cục số nào, đếu cân
+0.305	0.204	0.387	phải có tâm trí khá trưởng thành, hiểu biết trách nhiệm và nghĩa vụ
+0.308	0.180	0.385	trong hôn nhân, đông thời phải biết cách kinh doanh hôn nhân như
+0.305	0.160	0.387	thế nào, rồi mang chúng vào đời sống hôn nhân một cách thích hợp.
+0.667	0.109	0.023	773 |

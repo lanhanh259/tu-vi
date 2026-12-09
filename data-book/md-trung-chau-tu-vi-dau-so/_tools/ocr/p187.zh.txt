@@ -1,0 +1,53 @@
+0.232	0.937	0.267	"Yi khuc, Tham Lang”
+0.226	0.914	0.659	V'i Khtic, Tham Lang" d6ng d6 i hai cung Siru hoac Mui；
+0.138	0.893	0.745	neu cung phuc dirc co cac.sao cat, chii vE sing tho. Do hai cung nay
+0.138	0.870	0.745	deu ding thoi hei hgp voi "Liem Trinh, Pha Quan"cua cung tai bach
+0.136	0.847	0.747	（Xemn hinh 56）， nen rat wa chc sao cat lgi cua cung tai bach; neu gop
+0.137	0.825	0.748	Hoa Loc. Hia Quytn, thi cung menh se nhi do ma khdi sac, chi ve
+0.136	0.802	0.747	sinh hoat tinh th ain va vat chat deu phong phi. Neu Liem Trinh Hoa
+0.135	0.779	0.750	Ki. thi khong nen ging gugng xuat dau 16 dien, neu khong, e rang se
+0.133	0.756	0.205	chuoc bucin phifn.
+0.213	0.732	0.670	D6i voi "va Khic, Tham Lang". c6 nhan cho ring "tubi tre
+0.131	0.709	0.752	bat lgi, trudc ngheo sau giau". Thuc ra cau nay chuyen chi tinh
+0.129	0.686	0.589	hu6ng "Vi Khiic, Tham Lang, Hba Tinh d6ng cung"
+0.706	0.687	0.179	'.Neu khong co
+0.129	0.665	0.756	Hoa Tinh hoac Linh Tinh, thi trai lai, se chi ve tuoi tre durgc thira
+0.129	0.640	0.754	hurong tai san cia gia dinh, sau tuoi thanh nien cain phai n6 luc tieh
+0.127	0.616	0.378	thu, moi co the gitr duroc phiic am.
+0.133	0.576	0.093	SU NGHIEP
+0.281	0.577	0.018	TI
+0.326	0.578	0.086	GIAOHOU
+0.454	0.579	0.041	NGO
+0.513	0.579	0.076	THIENDI
+0.649	0.579	0.037	MUT
+0.706	0.579	0.078	TAT ACH
+0.823	0.579	0.045	THAN
+0.133	0.563	0.088	Te Vimwoy
+0.133	0.553	0.095	ThAe Bht hinh
+0.150	0.512	0.092	NTRACH
+0.255	0.513	0.047	THIN
+0.704	0.513	0.088	TAI BACH
+0.838	0.513	0.041	DAU
+0.704	0.499	0.103	Phi Quinham
+0.704	0.487	0.113	Lifm Trinh blnh
+0.131	0.448	0.088	TUCESC
+0.259	0.448	0.041	MAO
+0.704	0.448	0.060	FTNU
+0.825	0.448	0.049	TUAT
+0.452	0.383	0.045	KT
+0.509	0.382	0.094	NUVNHGE
+0.704	0.382	0.074	PHUTHE
+0.840	0.382	0.037	HOT
+0.511	0.367	0.127	Thtla Deagruumg
+0.704	0.366	0.119	Thiee Phd rug
+0.127	0.355	0.097	Cr Mta adle
+0.511	0.356	0.101	Thai Aen midu
+0.468	0.306	0.069	H.56
+0.193	0.263	0.694	"Vi Khic, Tham Lang" 8ip Hba Tinh, Linh Tinh, di khong
+0.105	0.237	0.782	ding cung cing chi vi phat tln mndt cach nhanh chong, nhung
+0.105	0.214	0.782	khong nen gAp them Hoa Ki hoic Kirth Duong, Da La, neu khong se
+0.100	0.190	0.787	phat len mot cach dot ngot roi eury mup cing rit nhanh chong, can
+0.098	0.166	0.611	biet lui lai kip thoi de giir gin thanh quh da dat duge.
+0.183	0.142	0.704	"Vi Khuc, Tham Lang' d5ng cung, o truong va giao te, tirh
+0.097	0.116	0.791	ach thing thin, hao sang, dE vi ban be. Nhurng nfu ghp sat tinh Hoa
+0.472	0.072	0.413	TRLNG CHAU TU VI BAU SO- TAM HOP PWA！

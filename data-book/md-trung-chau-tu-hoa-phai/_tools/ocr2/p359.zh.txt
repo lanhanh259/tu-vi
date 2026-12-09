@@ -1,0 +1,36 @@
+0.308	0.918	0.390	“khi chat linh tu" mjt cach ty nhitn, cho khong phai ging guong
+0.308	0.894	0.390	mi co. Ngoti ra, ngubi co Ti Vi thi minh c6 huc tao thic manh trong
+0.308	0.874	0.390	"thvf thufn lo"， khong giing nhu ngubi co sao Hbe QuyEn co thE tgo
+0.308	0.852	0.387	tic manh trong "the bat loi". Thong thuing nguii co sao Hoa Quyen
+0.308	0.832	0.387	thi menh c6 the "tay tring lam nin"， nhung ngubri c6 Tir Vi thi
+0.308	0.808	0.387	menh thi khong thay co tinh chiu duyng gian kho lau dai （trir phi la
+0.308	0.786	0.387	cach auc dic bift, hobc dai vin xust hifn kat caiu cuc ki knong thuin
+0.308	0.766	0.026	loi）
+0.349	0.704	0.346	Thong thuing chi gili cia Tir Vi toa mfnh o cung Ti hofc
+0.308	0.682	0.387	Ngo. la c quin' （vua co dic） va khing co chii kitin, cin phai co Tal
+0.308	0.660	0.387	Phiu holc Hinu Bat pho th, mot khoog dein ndi thinh tim thubng, ma
+0.308	0.638	0.387	con co tao thc: neiu co Vin Xiuong, Vin KhGic Hiam bfu ban, thi tang
+0.308	0.616	0.295	thvem khi chit hoa le, cin co thiin pha vEnghe thujt.
+0.349	0.596	0.346	Minh bin nho clng c6 hai sao Ti Phu, Hinu BSt, nfu xem xet
+0.308	0.574	0.390	Ki cung co Th Phu, Hin Bilt tpe lac, co thf dokn dinh Iuc tao the cia
+0.308	0.552	0.387	Ti Vi la trod giip? Tu gidp? Hay lh nho tha nhin tro luc ma thanh
+0.308	0.530	0.387	tu? Vi tri cia Ta Phu, Hiu Bit phai nhu the nbo moi co the khien
+0.308	0.508	0.387	Tir Vi thanh "thien ha vo dich"7 Mh nguyin nhin thinh "thien ha vo
+0.308	0.487	0.387	dich' lh do quyin muu, xbo trd hay nho nb luc phin dsiu timng bubc
+0.308	0.463	0.387	mi co thinh qud? Difu niy co lien quan din cung co Hoa Tinh, Linh
+0.308	0.443	0.387	Tinh, Kinh Duong, Da La toa lac. C6 the thinh bic quin vuong vinh
+0.308	0.423	0.387	vien khong? Difu nay lai cain phii xem xet cung oo tir hoa. Nhin s5
+0.308	0.401	0.385	ndo khitin ngubi co Ti Vi toa minh o cung, Ti bitin thinh hu nguy，
+0.308	0.377	0.385	gih dsi, t6. ve be ngoui Difu nily co len guan dih cung co Vin
+0.305	0.355	0.146	Xuong, Vin KhGic toa lac
+0.346	0.335	0.349	Kit ciu dang niao c the khitih ngubi c6 Ti Vi toa minh d
+0.308	0.313	0.385	cung Ti tri thanh giiu co mdt cich chin chinh? Do khung gis ket chiu
+0.308	0.293	0.387	doc toa di tao co hoi cho thin tai di qua minh ban khic, ma cang co
+0.305	0.271	0.390	theha, vio thoi diemn quyet dinh, lai khitin cho ni Aurc so hinu mot lich
+0.308	0.247	0.387	str huy hodng bifh thanh so hiru mnot nim dat Bot vi Tir Vi toa minh
+0.305	0.227	0.387	G cung Ti， “kho titn' lh Thitn Co toa thii （cung huynih de）. Thien Co
+0.305	0.205	0.390	khong chi ve tien bac, cing khing chi ve giau oo. Cung dien trach o
+0.305	0.185	0.387	Mio 1a "khing cung" （cung trong）. khing c6 chinih tinih toa thi, rat
+0.305	0.163	0.387	cufs cing khong st hiru dupe gi, tury da timg oo ten, ting gtu co，
+0.305	0.116	0.079	THIEN CO LUIEN
+0.667	0.109	0.023	359

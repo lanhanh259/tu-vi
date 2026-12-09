@@ -1,0 +1,37 @@
+0.209	0.936	0.183	"Tir Vi, That Sat
+0.386	0.935	0.466	ngudi phoi ngau co thuat gitr chong, co Iurc
+0.133	0.913	0.257	khai sing. gioi noi ning.
+0.211	0.871	0.136	（2） Thien Ca
+0.211	0.847	0.641	Chi vE nguoi phoi ngau de thich img hoan canh, tinh cam de
+0.133	0.824	0.719	thay doi. Khong nen gip Ta Phu, Hiru Bat, Hoa Tinh, Linh Tinh; chi
+0.136	0.802	0.717	ve tinh cam thay doi thuong do tinh tu do phong khoang, thich sao
+0.133	0.778	0.721	lam vay ma ra: gap cat tinh trong nien han tot co the hoa hop lai：
+0.133	0.758	0.719	nguoi phoi ngau co nhiEu tai, nam menh nen lay vg nho tuoi hon
+0.136	0.734	0.717	minh, can phai chenh Jech tir ba tuoi tro len, vg tinh tinh kheo leo, co
+0.136	0.713	0.719	tri va biet cham lo gia dinh, de bat hoa voi than gia; gip cac sao sat，
+0.136	0.690	0.717	ki thi cang ding. Thuong co hon le mot cach khong chinh thirc, hoac
+0.133	0.668	0.394	chi vE nguoi phoi ngau thich dau co.
+0.211	0.647	0.641	Thien Ca doc toa d cung Siru thi chi ve nguoi phoi ngau de
+0.136	0.624	0.717	di xa, li biet; d cung Mui thi chong dE bi dy dd, truoc hon nhan de
+0.136	0.601	0.255	xay ra song gid, trac tro.
+0.209	0.579	0.645	"Thien Co, Thai Am"， at phai co mot thdi ki song gi6, trac tro；
+0.136	0.555	0.717	gap Ta Phu, Hiru Bat, Hoa Tinh, Da La, Vin Xurong, Hoa Ki thi cang
+0.136	0.533	0.717	ning. Cap Hoa Loc, Hoa QuyEn va luc cat tinh thi van nha phong
+0.133	0.511	0.715	luru, duoc va la nguoi thong minh, nen lay nguoi nho tuoi hon minh.
+0.209	0.490	0.643	"Thien Co, Cur Mon"， trubc hon nhan dE xay ra song gio, trhc
+0.136	0.467	0.717	tro; cung chi ve nira cuoc doi phieu bat, hoac som thanh co qua, nhe
+0.136	0.445	0.717	thi bang mat ma khong bing long, ngudi phai ngau me co bac hoic
+0.136	0.421	0.246	co tinh nhan ben ngoai.
+0.209	0.400	0.643	"Thien Co, Thien Luong"， trudc hon nhan timg li hon, hoic
+0.135	0.377	0.715	bi gia dinh phan doi; sau ket hon de co song gid, trac tro, hoaic ngubi
+0.131	0.354	0.632	phoi ngau bi nan tai tat benh, nhung rot cuGc co the hoa giai.
+0.211	0.334	0.641	Thien Co dfc toa & hai cung Ti hoac Hpi, chi ve tinh cam de
+0.136	0.311	0.717	thay doi, yeu duong hay bi trd ngai. Nir menh doan trang 8ap nguroi
+0.136	0.287	0.205	khong dang hoing.
+0.211	0.242	0.168	（3） Thai Durong
+0.211	0.222	0.637	Thai Duong Bap Kinh Duong, Ba La, lic dau nong am vE sau
+0.135	0.200	0.715	nguoi lanh, chi ve ket hon khong chinh thirc; nir chi vE ngubi ph6i
+0.135	0.178	0.713	ngau quy hitn Thai Duong lac ham thi ngubi phoil ngfu binh
+0.136	0.153	0.331	thurong, nhung cing nhiet tinh.
+0.136	0.110	0.232	KHAM THIEN GIAM BI CAP
+0.799	0.109	0.039	261

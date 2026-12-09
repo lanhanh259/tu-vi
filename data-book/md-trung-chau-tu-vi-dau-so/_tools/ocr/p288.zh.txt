@@ -1,0 +1,31 @@
+0.202	0.900	0.151	（4） Vi Khiic
+0.205	0.881	0.667	vi khde li soo csi gubn tai bactl nhdp mieu thl chi re
+0.121	0.823	0.117	Itidn bac.
+0.205	0.806	0.668	Niw nhap miei cin ap loe lo Tin. Thien Ma lbcaw
+0.119	0.778	0.754	curew phwu. Nhurg neu khang co sao cAr Mnic hel hwp.machiden
+0.121	0.754	0.752	11a l.ck, l.oe T6n, thi l.o tam lao lure mdi kiem dunn tien, hoke &
+0.119	0.724	0.242	Ii trong cenh tranh.
+0.205	0.703	0.667	Vi Khiie khong ura hal chieu Phd Ouin: dit c pap sna
+0.119	0.677	0.754	cing chi vi ticin deh roi tien dfi, trai sut thi thurinyp, nhumg w.
+0.119	0.652	0.756	cing cing vo the tich luy; neu co sao hung sao ac cingty hdi.chuw
+0.121	0.625	0.479	khOng cd hi vong tich Iay durge tifn ctia.
+0.205	0.600	0.667	Vi Khic wa Tir Vi, Thien Tunhg d6ng thoi hdi chifu, thuw
+0.121	0.575	0.269	ngu6n ten tai dbi dao.
+0.205	0.550	0.667	Gap cach cue "Hba Tham"hay "Linh Tham" hdi chitu. tw
+0.121	0.524	0.723	ve co tien cia bat ngo; neu ddng cung thi khdng bang vay chitu
+0.205	0.498	0.668	Vi Khuc rait ghet Kinh Durong vA DA La ddng do. chi rdr
+0.121	0.476	0.287	tifn bac ma sinh tai hea.
+0.205	0.448	0.661	Vi Khic gAp Hba Ki, chu ve tien bac xoay chuyti kho lte
+0.121	0.424	0.747	neu ban than Vi Khic Hba Ki thi ten bec xoay chuyfn dng l
+0.121	0.404	0.123	khan hom.
+0.205	0.373	0.663	Yd Khic Bop Dia Khong, Dia Kiep, chi ve ban rhn itn
+0.120	0.348	0.495	kifm tien, thanh turu it ma pha hao nhifu.
+0.205	0.323	0.659	Ya Khic d6ng do voi Thien Pha, va Khac lh sao len ites
+0.119	0.299	0.745	Thuen Thi. lhA kho tifh, neu co Ta Phu, Hiru Bat, Lo Tan. Hoalae
+0.119	0.275	0.743	cheu la caeh sw dai pha. Neu Bap cAc sao sat. ki Cang ohu vd imm
+0.118	0.247	0.590	Cach cuc binh thurimg thi chi ve giau co sungtuc.
+0.203	0.225	0.657	Vi Khiie dbng do vdi Tham lang. co Hoa Tinh hole Lurh Ta
+0.117	0.200	0.741	hail chieu, gAp L.Gc TOn, Hoa Ldc. chu ve phar len mndtcat we
+0.117	0.175	0.741	chdngi neu khong &ep Hba Tinh md gp che sao dho hos.t wa
+0.117	0.152	0.741	md phd tai; neu gep Kinh Durag, Da La, Dla Khong, Due K
+0.116	0.126	0.718	Hao thi vi co bec hole dllu co meo hiffm ma phd sen.Chi N

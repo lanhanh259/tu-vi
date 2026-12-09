@@ -1,0 +1,36 @@
+0.216	0.912	0.082	DIENTRACH
+0.483	0.912	0.063	0ONong
+0.747	0.913	0.037	THAN
+0.520	0.900	0.048	We Tefr
+0.227	0.887	0.045	umL.am
+0.758	0.842	0.026	DAL
+0.320	0.772	0.037	MNO
+0.658	0.768	0.045	AIEAC
+0.751	0.772	0.037	TUAT
+0.316	0.702	0.115	DAN HUYNHI DE
+0.625	0.702	0.067	HTNG
+0.758	0.702	0.026	-0
+0.364	0.690	0.030	Tisi
+0.651	0.688	0.074	va aieh dita
+0.480	0.632	0.051	H. 43.
+0.271	0.585	0.520	Minh tqo Ii ngubi khd huong noi, nhung phan tich ra tinh
+0.208	0.562	0.584	hudng noi niy Ih cd nguon gfe cia no, cho khing phai thay cung
+0.212	0.540	0.580	thien di Ih “Thien Luong, Thien Ding" toa thd. Dhy Ia vi cung tai
+0.212	0.517	0.580	bach （doi bieu cho cur chi Joi noi va hinh dong cua menh tao） thay
+0.212	0.495	0.580	Thai Duong Ioi bi nhot d cung Dia Vong, con Thai Am I dai bieu
+0.216	0.473	0.580	cho ngubn sudi tinh cim Jai bi an bal d cung Thien La, con Iuc hanb
+0.212	0.452	0.584	aong cua "Sdt Pha Tham" khong phai d"tha cung". mi o cung dftn
+0.212	0.428	0.580	trach, cung tat ich... Ih chc cung kho thiy ro. Ngohi ra, cung menh
+0.216	0.408	0.576	duoc Tir Vi va Thien Phi gisp cung, chi "duoc" cia no la the cia Ti
+0.216	0.383	0.576	Vi va Thien Phi, la hoin canh chung quanh & ben ngohi, day cang la
+0.216	0.360	0.431	cira ngo dE qua lai, giao te voi hoan canh ben ngodi.
+0.275	0.340	0.517	NGu cung thifn di khong c6 tir hba Indm sinhl. vay menh tao
+0.216	0.317	0.576	se tuong tuong nhitu hon Ia hanh dong thue te. Cung thien di la
+0.212	0.295	0.580	bieu thi tam nhin cua menh tao, lsy "Thien Ding, Thien Lurong" lam
+0.216	0.272	0.576	dung: mot la, y tuong cia "Thien Ding Thien Luong” la tam nhin
+0.212	0.250	0.580	co thien huong ham hifu biet; hai la, cam thu trong diu de cia menh
+0.212	0.227	0.342	tao khong vurgt khoi pham vicua y thirc.
+0.271	0.205	0.524	Dinh nghia cung v6 chinh dieu la co the bi anh hubng cia cac
+0.216	0.185	0.580	sao nio d6, hoie khong bi anh huong cia cac sao nao do; ma nguyen
+0.216	0.162	0.576	nhan khong bi anh huong Ia vi kho lam thay doil Sn tuong va quan
+0.494	0.128	0.297	TRUNG CHAU TUVI DAU SO -TET HOA PHAI

@@ -1,0 +1,28 @@
+0.220	0.937	0.119	- Chú giái:
+0.222	0.914	0.567	Nếu ở hãm địa, chia li với gia đình cũng không phát.
+0.216	0.870	0.162	- Nguyên văn:
+0.219	0.847	0.362	*→* JE *P01, 7 MC# * 1* T*.
+0.218	0.825	0.649	Nữ mệnh đoan chính thái dương tinh, tảo phôi hiên phu tín khả bàng
+0.213	0.802	0.146	- Dịch nghĩa:
+0.214	0.781	0.671	Thái Dương ở cung mệnh là nữ mệnh đoan chính, lây chồng
+0.131	0.757	0.366	sớm có thể tin và trông cậy được.
+0.209	0.734	0.123	- Chú giải:
+0.211	0.710	0.329	Cần phải ở cung miếu vượng.
+0.205	0.665	0.168	- Nguyên văn:
+0.207	0.618	0.538	Nhật Tị Nguyệt Dậu, Sửu cung mệnh bộ thiêm cung.
+0.203	0.594	0.152	- Dịch nghĩa:
+0.205	0.571	0.682	Thái dương ở cung Tị, Thái Âm ở cung Dậu, mệnh ở cung
+0.123	0.548	0.312	Sửu là bước lên cung Hằng.
+0.201	0.524	0.125	- Chú giải:
+0.205	0.500	0.680	Cục này Thiên Lương thủ mệnh ở cung Sừu, cho nên chỉ chủ
+0.121	0.477	0.265	về sang quý, thanh cao.
+0.199	0.430	0.169	- Nguyên văn:
+0.199	0.382	0.542	Nhật Mão Nguyệt Hợi, Mùi cung mệnh đa chiết quẽ.
+0.197	0.358	0.152	- Dịch nghĩa:
+0.197	0.335	0.690	Thái Dương ở cung Mão, Thái Ảm ở cung Hợi, mệnh ở cung
+0.115	0.311	0.485	Mùi phần nhiều đỗ đạt cao. (xem hình 166)
+0.195	0.287	0.128	- Chú giải:
+0.199	0.264	0.690	Cục này cung Mùi vô chính diệu; có Hóa Lộc, Hóa Quyền,
+0.111	0.239	0.349	Hóa Khoa là cách cục đặc biệt.
+0.478	0.078	0.411	TRUNG CHÂU TỪ VI BẦU BÔ - TAM HỢP PHÁI
+0.103	0.060	0.045	318

@@ -1,0 +1,48 @@
+0.211	0.938	0.097	Ghi chú:
+0.211	0.914	0.651	Hiện nay về việc an cung mệnh có hai thuyết, một thuyết dựa
+0.133	0.892	0.731	vào tháng như vừa thuật ở trên (phải Trung Châu Vương Đình Chi
+0.131	0.869	0.667	theo thuyết này), một thuyết khác dựa vào chi của tháng để an.
+0.211	0.847	0.571	Ví dụ có một đứa bé sinh vào ngày 1, tháng tháng hai.
+0.211	0.825	0.653	Dựa vào chi của tháng để an, vi dụ năm đó ngày 3, tháng hai
+0.131	0.802	0.733	mới giao tiết Kinh Trập, sau khi giao tiết Kinh Trập mới tính tháng
+0.129	0.779	0.733	hai là Mão, cho nên trường hợp này phải tinh là thảng Dần (tháng
+0.129	0.757	0.735	giêng), như vậy tinh bàn bày ra hoàn toàn khác với phương pháp
+0.129	0.735	0.735	dựa theo tháng Ảm lịch. Đây là phương pháp của phái Thấu Thiên,
+0.129	0.713	0.520	gọi là "Thấu phái Từ Vi đại pháp" * * *#* *.
+0.205	0.671	0.437	1.8.2. Phương pháp định 11 cung còn lại
+0.205	0.647	0.659	Từ cung mệnh đếm nghịch để định 11 cung còn lại theo thứ
+0.127	0.624	0.737	tự như sau: huynh đệ, phu thê, tử nữ, tài bạch, tật ách, thiên di, giao
+0.125	0.601	0.739	hữu (nô bộc), sự nghiệp (quan lộc), điền trạch, phúc đức, phụ mẫu
+0.123	0.578	0.281	(tướng mạo). (xem hình 6)
+0.133	0.540	0.084	GIAO HƯU
+0.275	0.539	0.025	TI
+0.316	0.539	0.076	TIỂN DI
+0.444	0.539	0.037	NGO
+0.501	0.541	0.078	TẠT ÁCH
+0.632	0.539	0.035	MUI
+0.688	0.539	0.082	TÁI BẠCH
+0.807	0.540	0.045	THÂN
+0.131	0.488	0.090	SỰ NGHIỆP
+0.253	0.489	0.041	THIN
+0.688	0.490	0.060	TỪ NỐ
+0.815	0.490	0.039	DÂU
+0.133	0.438	0.101	ĐIÊN TRẠCH
+0.257	0.438	0.037	MÃO
+0.686	0.440	0.078	PHU THẺ
+0.807	0.438	0.045	TUẤT
+0.131	0.387	0.088	PHÚC ĐỨC
+0.255	0.387	0.037	DAN
+0.316	0.387	0.076	PHỤ MÀU
+0.441	0.386	0.035	SUU
+0.501	0.387	0.051	MỆNH
+0.688	0.387	0.088	HUYNH ĐẸ
+0.815	0.389	0.035	HƠI
+0.458	0.326	0.060	H. 6
+0.203	0.284	0.268	1.8.3. Ngũ hành Dần thủ
+0.205	0.262	0.657	Như chúng ta đã biết, nguyệt kiến (địa chi) của mỗi tháng là
+0.125	0.239	0.737	cố định, không thay đổi, lúc nào tháng giêng cũng là kiến Dần, còn
+0.125	0.214	0.737	thiên can thì khác nhau tùy theo năm, tháng. Nhưng chúng ta chi cần
+0.127	0.192	0.737	tìm ra thiên can của tháng giêng, những tháng kế tiếp có thể căn cứ
+0.127	0.168	0.737	vào thiên can của tháng giêng mà bày ra lần lượt theo thứ tự. Trong
+0.127	0.146	0.735	Từ Vi Đầu Số, người ta lấy thiên can của năm sinh để tìm ra thiên can
+0.470	0.096	0.392	TRUNG CHÂU TỬ VI ĐÂU SỐ - TAM HỢP PHÁI

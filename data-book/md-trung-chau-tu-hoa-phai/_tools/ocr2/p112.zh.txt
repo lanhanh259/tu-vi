@@ -1,0 +1,30 @@
+0.349	0.918	0.305	- Khuytt dieon: Ci tinh xung ding, thittu tinh nhin nai
+0.349	0.872	0.162	Vi KhGc dic toa thi mink：
+0.349	0.850	0.346	• Uu diem: Cuong nghi, thuc dung xem trong sir thinh tin.
+0.308	0.828	0.056	do luong
+0.349	0.808	0.346	- Khuyit diem: Cau ne, khing tu nhien, hip tiip, nong nity, de
+0.308	0.785	0.051	noi giin
+0.349	0.739	0.177	Thien Dong dbc toa thi mfnh：
+0.349	0.722	0.346	• Uu dim: On hoa, hoe hop, khing khil, nhan tit, co long
+0.308	0.700	0.064	cim thing.
+0.349	0.678	0.346	• Khuyet difm: Thifu chi kifn, nfng tinh y lal, de xir su blng
+0.308	0.658	0.054	tinh cim.
+0.349	0.613	0.172	Liem Trinh doc toa tha menh：
+0.349	0.591	0.344	• Uu difm: Thong minh, hay dia gin, than thifn, hoa nha，
+0.305	0.569	0.072	8i0 qian he，
+0.346	0.549	0.290	• Khuyet difm: Da nghi, hay d5 ki bung dy hep hoi.
+0.349	0.505	0.169	Thien Phi doc toa tha menk：
+0.349	0.483	0.295	• Uu difm: Tinh todn thin trong gih din, vimg ving.
+0.349	0.463	0.346	• Khuyft difm Tu phu. phach Wi, thich ra oai, hip ttp. nong
+0.308	0.441	0.113	nay. ua khoe manh.
+0.349	0.397	0.156	Thai Am dic toa thi menh：
+0.346	0.377	0.346	• Uu difm: Khiem t5n, hia nhi, binh tam tinh khi, tE nhi
+0.305	0.352	0.090	trong tinh cam.
+0.346	0.330	0.346	• Khuyet diem: Thc phong lam vifc thitu qus quyet, hay bi
+0.305	0.310	0.133	cim xic lam dao ding
+0.349	0.264	0.172	Tham Lang doc toa thi menk
+0.349	0.244	0.344	• Uu difm: Thong minih, nho chi ci, da tai da nghie, thin
+0.308	0.224	0.085	thien, hoa nha.
+0.349	0.200	0.344	- Khuyet difm: Duc vong chikimn hinu manh, thich chuyen cao
+0.308	0.178	0.077	xo, hay doki.
+0.492	0.116	0.200	TRING CRALIT VI DAESO -TI HOA PHAI

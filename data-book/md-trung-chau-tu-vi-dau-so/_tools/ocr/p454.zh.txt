@@ -1,0 +1,34 @@
+0.125	0.937	0.715	them, tham chi roi vao tinh trang ua soi b6i, bdi moc, cho nen dori nguoi
+0.125	0.915	0.715	tat nhien se gap nhieu tinh huong kho xir vE tinh than. Ciing do dac tinh
+0.127	0.893	0.715	cua Thien Luong la thich su thain bi, hoac thien nang vE ton giao tin
+0.129	0.871	0.713	nguong vi vay nguoi co ket cau menh cuc nay, khi canh tranh trong su
+0.129	0.848	0.713	nghiep bi that bai, se de tro thanh phan chi ma tron doi. Co le ngvoi co
+0.131	0.827	0.713	quan nifm "tron doi thi khong sau, khong g4p thi khong buon"， la do
+0.131	0.804	0.713	anh hubng cia sao Thien Luong. Cho nen "Tho tinh rhap mieu cadh"
+0.133	0.782	0.711	khong nhat dinh la "mot doi vinh hien"， chi yeu con phai xem no hoi
+0.133	0.760	0.711	hop voi cac sao nao de djnh. T6i ki Kinh Duong, Da La: rat ua Van
+0.135	0.737	0.500	Xuong, Van Khic; do la dac tinh cia cach cucnay.
+0.209	0.696	0.285	•Anh tinh nhip mieu cach
+0.213	0.674	0.635	Cach cuc "Anh tinh nhip mieu" hirc la Pha Quan thi menh a
+0.140	0.651	0.509	cung Ti hoac cung Ngo （Xem hinh 111）. Ca ca noi：
+0.220	0.629	0.172	北斗英星最有权，
+0.220	0.607	0.173	坎离之上福绵绵，
+0.222	0.584	0.173	黃金建节超庙旺，
+0.222	0.562	0.172	统帅英雄镇四边.
+0.220	0.539	0.109	Phien am：
+0.222	0.515	0.310	Bic Dau anh tinh toi hiru quyen，
+0.224	0.491	0.349	Khim Li chi thugng phic mien mien，
+0.224	0.468	0.351	Hoing kim kien tiet sieu mieu vugng.
+0.226	0.445	0.322	Thong sodi anh hing tran tic bien.
+0.226	0.421	0.123	Dich nghta：
+0.226	0.400	0.316	Bac Dau anh tinh rat co quyen，
+0.228	0.375	0.317	Kham Li d do phic trien mien，
+0.229	0.352	0.385	Hoang kim kien tiet hon mieu vuong，
+0.232	0.330	0.349	Anh hung thong soai train ti bien.
+0.232	0.289	0.627	Pha Quan goi la"anh tinh"， do khi no gAp cat tinh thi dei ve
+0.155	0.264	0.704	uy quyEn. Nhung Pha Quan con co mit dic tinh khac, biec Lh khi
+0.157	0.241	0.700	hung thi chi vE pha tan hao tai. Thurc ra bat kE cat hung no dfu
+0.157	0.218	0.704	mang tinh pha hoai; c6 dieu, khi hung thi thun tiy thuGc phd tin
+0.157	0.192	0.523	hao tai, khi cat thi sau khi pha hoai co sy kien thiet
+0.235	0.172	0.626	Do Pha Quan c mang tinh chat quyin uy, cho nin do rthin
+0.161	0.149	0.704	cho rang rat thich hop Lam vo burbng nhat ia khi Phh Qu wtip

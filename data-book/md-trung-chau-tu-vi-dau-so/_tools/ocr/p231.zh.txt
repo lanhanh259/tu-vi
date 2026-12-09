@@ -1,0 +1,34 @@
+0.164	0.927	0.689	Tuomng o cung menh hay d cung than at phai dong d6 voi Kinh
+0.164	0.902	0.382	Duong hosc Da La, se gitm cat huong.
+0.234	0.861	0.280	•"Thien Tubng, Vi Khic"
+0.234	0.843	0.621	"Thien Tuong, Vi Khuc" an menh d cung hai cung Dan hoac
+0.160	0.819	0.539	Than, xin tham khao & muc"Vi Khic, Thien Tuong”.
+0.230	0.777	0.502	-Thien Tubng afc tpa thai cung Mao hosc Dau
+0.234	0.756	0.623	Thien Tuong doc tpa 6 hai cung Mao hosc Dau, doi cung la
+0.156	0.733	0.701	Liem Trinh va Pha Quan, Thien Tuong deu d cung lac ham, hoi hop
+0.156	0.712	0.698	vti Thien Phu cua cung tai bach chi la binh cung; cho nen khong
+0.154	0.691	0.705	bang cach cuc an menh & hai cung Siru hoic Mui, chu vE qua bao
+0.154	0.666	0.361	thu, cain than, ma con nhiEu lo nghi.
+0.228	0.645	0.627	Tinh he co ket cau dang nay, cung menh rat va gap Loc Ton
+0.152	0.623	0.702	hosc Hoa Loc, neu hoi chieu Liem Trinh Hba Loc, thi tang curong
+0.152	0.601	0.702	nang luc quan li tai chinh cia Thien Tuong: neu gip Pha Quan Hoa
+0.152	0.578	0.704	Loc, thi tang cuong nang Iuc quan li va khai sang cua Thien Tuong.
+0.150	0.557	0.704	thay dEu co the tro giip su nghifp phat tritn. Nhumg Thien Tuong la
+0.150	0.535	0.704	sao phd, nen tuy co phat trien, vin khang nen dam trach cong visc
+0.150	0.513	0.107	mot minh.
+0.224	0.490	0.630	Ket cau cia tinh he o ban cung cing co the cau tao thanh
+0.148	0.468	0.706	cach cuc "Tai am giap an"， nhung do Thien Tudng lac ham, nen
+0.148	0.448	0.203	thanh tyu kem hon.
+0.216	0.403	0.259	•"Thien Turbng Tir Vir
+0.217	0.379	0.635	"Thien Tuomg Tir Vi dong do 6 hai cung Thin hoic Tuat, xin
+0.144	0.358	0.411	tham khao d muc "Tir Vi, Thien Tuong”
+0.216	0.313	0.485	- Thien Tubng dic toa b hai cung Ti hoac Hoi
+0.217	0.289	0.635	Thien Tudng doc toa o hai cung Ti hoac Hoi, doi cung la "Vi
+0.142	0.267	0.713	Khic, Pha Quan". Do "vi Khic, Pha Quan" co luc khai sang, cho
+0.140	0.243	0.713	nen nguti an menh ban cung se co tinh kien nhan khong lay
+0.139	0.223	0.713	chuyEn, va giau tinh khai sang co the md ra cuc difn mdi khien cho
+0.138	0.202	0.224	sv nghitp thanh tyu.
+0.215	0.178	0.642	d phuong dien khhc, Thien Tubmg co Thien Phi b cung tai
+0.136	0.155	0.717	bach hbi chifu, va cung su nghiep muom "Ti Vi, Tham Lang” den
+0.131	0.107	0.041	27
+0.472	0.110	0.380	TRLNG CHAU TUVI BAU SO- TAM HOP PHAI

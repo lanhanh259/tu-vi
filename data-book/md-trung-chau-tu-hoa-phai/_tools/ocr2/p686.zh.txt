@@ -1,0 +1,31 @@
+0.308	0.919	0.387	Neu "mot nira kia" cia ban la ngwoi c6 tim co thim trfm, thi ban
+0.308	0.896	0.387	phai tot hon ho mot chit, de tim co cia ho ding o cho khac. NEu
+0.308	0.875	0.269	khong, vo cong dsu nihau thi dau kh6 wo cing！
+0.349	0.833	0.277	6.3.13. Bgn gai cin cich gihc logi din ing nio？
+0.346	0.790	0.349	Losi din Ong xiiu nbo nhat dinh khing durpc yeu？ "Mot nira
+0.308	0.768	0.387	kia' cia ban ih tinih nhin nguy hifmn? Ngubl xua ndl, dan ong so
+0.308	0.746	0.385	nhat la di sai duing con phu nit sg nhat lh llty ISm ngubi xiu
+0.308	0.724	0.385	Khong chi lh vin de kinh tf mni thdi, co vo be vo mon khing noi, neu
+0.308	0.702	0.385	chong di lim duing cin phli di thkm nubi, d6 moi la khde khong ra
+0.308	0.682	0.387	nube mnit. Trong difm quan sit din ong xiiu lh o cung menh, cung
+0.308	0.658	0.387	phic di, cung tir na, cung phu the va cung quan Ic. Xem cung
+0.308	0.636	0.385	menh co the dodn ra ch tinky; cung phuc duc lh khi s6 cia vg chong，
+0.308	0.614	0.387	cing l thai do xir sw voi Tmdt nie kiaT: cung quan I0c lh dsi cung
+0.308	0.549	0.385	xemn co the thur "cam giac la" dupc kthong- Nhimg dan ong c6 mnfnh
+0.308	0.529	0.274	cich nhur dubi day thi chc ben ghi phai col ching：
+0.346	0.483	0.200	（1） Miu din ong co tinh cong kich
+0.349	0.461	0.326	Cung phic dirc c6 Phi Quin Hoa Quyin vi Kinh Duong
+0.346	0.441	0.346	Miu ngubi niy c6 tinh nbng nhu Nira, thuong hay "thuong
+0.308	0.419	0.385	cling chan ha cing tay". mbe khd khd xong Jen nbo la bdt diu c6 hanh
+0.308	0.397	0.385	vi bao lurc, cho dtih khi ngudi giin thi ds giy ra ton hai. NEu "mot
+0.308	0.377	0.385	nira kia" cia ban lh mlu ngwbi niy thi xin ban phbi rat cin than, lic
+0.305	0.354	0.262	nguii iy phat cu6ng thi choy cing xa cing t8et
+0.349	0.310	0.221	Cung quan Ioc co Hoa Ki va Hoa Tink
+0.346	0.290	0.344	Miu ngubi nay dsi voi "mbt mira kia" thuing lai nhbi raic roi，
+0.305	0.268	0.387	Juon mieng chi chielt, co y boi mnbe khuyet difm dE giai tri. Ntu bgn
+0.305	0.246	0.387	1o chon mau ngubi nay Lam ching, thi phai chufin bi nudt giin nin
+0.305	0.224	0.256	nhin, Nic “nguoi aiy noil thi nhi bit hai tai lgil
+0.349	0.182	0.341	Cung minh & Thitn La Dia Vong （cung Thin hojc cung
+0.308	0.162	0.382	Tuit）， chc sao chifu hoi li Cu Mon, Hia Tinh, Kinh Durong, hoac
+0.308	0.109	0.021	686
+0.490	0.116	0.197	TRINGCHAUTI SDAUSO-TI HOAPHA

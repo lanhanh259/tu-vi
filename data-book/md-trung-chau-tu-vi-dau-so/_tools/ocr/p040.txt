@@ -1,0 +1,35 @@
+0.103	0.962	0.803	luàn đoản lưu niêm hay đại vận, khỏng xung thì bất động, húc cát tinh
+0.103	0.937	0.803	không thành cát, hung tinh cung không thành hung. Vì vậy lục xung
+0.103	0.914	0.756	không quan hệ đền văn đề cát hung, mà chi mang ý nghĩa "kich hoat",
+0.846	0.911	0.060	. con
+0.101	0.889	0.552	ý nghĩa cát hung là do linh chất của sao quyét định.
+0.183	0.845	0.234	- Địa chi tam hội cục
+0.187	0.822	0.719	Mười hai địa chi hội hợp ở cách nau 3 cung vị, tố hợp thành
+0.101	0.797	0.803	một cục, cả mệnh bàn tổng cộng có 4 cục, mỗi cục cũng là "tam
+0.101	0.773	0.805	phương" trong "tam phương tử chinh". "Tam phương" tã họp thành
+0.101	0.747	0.807	một cục, cũng tức là tố hợp "Sinh Vượng Mộ", vi dụ như thủy cục:
+0.099	0.722	0.637	Thân là Trưởng Sinh, Tỉ là Đế Vượng, Thin là Mộ Khỏ.
+0.185	0.698	0.333	Thân, Tỉ, Thin hợp thủy cục.
+0.185	0.672	0.335	Dân, Ngo. Tuất họp hóa cục.
+0.181	0.647	0.324	Hợi Mão Mùi hợp mộc cục.
+0.183	0.622	0.306	Tỉ. Dậu, Sửu họp kim cục.
+0.180	0.571	0.274	1.7.2. Lục thập Giáp Ti
+0.181	0.546	0.723	Mười thiên can lấy Giáp làm đứng đầu, mười hai địa chi lãy
+0.094	0.521	0.809	Tỉ làm đứng đầu, một thiên can phối với một địa chi, mà thành 60
+0.094	0.496	0.811	cặp can chi, theo thứ tự đi giáp một vòng thành Lục thập Giáp Tỉ.
+0.094	0.472	0.111	Như sau:
+0.179	0.448	0.725	Giáp Ti, Ất Sửu, Bính Dẫn, Đinh Mão, Mậu Thìn, Ki Tỉ, Canh
+0.094	0.420	0.448	Ngọ, Tân Mùi, Nhãm Thần, Quý Dậu.
+0.185	0.397	0.723	Giáp Tuất, Ất Hợi, Bính Tỉ, Đinh Sứu, Mậu Dần, Ki Mão,
+0.094	0.371	0.485	Canh Thìn, Tân Tỉ, Nhãm Ngọ, Quý Mùi.
+0.187	0.347	0.719	Giáp Thân, Ất Dậu, Bính Tuất, Đinh Hợi, Tuất Tỉ, Ki Siu,
+0.097	0.320	0.485	Canh Dẫn, Tân Mão, Nhãm Thin, Quý Tị.
+0.187	0.297	0.721	Giáp Ngọ, Ất Mùi, Bính Thân, Đinh Dậu, Mậu Tuất, Ki Hại,
+0.096	0.271	0.479	Canh Tỉ, Tân Sửu, Nhâm Dần, Quý Mão.
+0.189	0.246	0.715	Giáp Thìn, Ất Tị, Binh Ngọ, Đình Mùi, Mậu Thân, Ki Dậu,
+0.096	0.221	0.475	Canh Tuất, Tân Họi, Nhâm Ti, Quý Sừu.
+0.189	0.197	0.715	Giáp Dân, Ất Mão, Bính Thìn, Đinh Tị, Mậu Ngo, Ki Mùi,
+0.097	0.171	0.513	Canh Thăn, Tân Dậu, Nhãm Tuất, Quý Hợi.
+0.185	0.121	0.719	Vì Giáp là đứng đầu thiên can, Tí là đứng đầu địa chi, nên gọi
+0.090	0.097	0.665	là "Lục thập Hoa Giáp Từ", gọi tất là "Lục thập Giáp T1".
+0.474	0.043	0.429	TRƯNG CHÂU TỬ VI ĐÂU SỐ - TAM HỌP PHẢI

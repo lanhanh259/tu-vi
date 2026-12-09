@@ -1,0 +1,32 @@
+0.308	0.918	0.387	hien hoa, net co H6a Quyin ［ndm sinb） holc iie diin dai vin trong
+0.308	0.896	0.387	cung co Hda Quyin ［dai vinl, tinh ludi va 6e turing tugng phong
+0.308	0.875	0.387	phu ban diu se tro nin tich cuc, se co hanh ding thuc tE de dat thanh
+0.308	0.854	0.387	If tuing cia minh. NEu cung mfnh thly H6s Quyin, o cung thi bach
+0.308	0.832	0.387	thay Hba Ki. holc o cung quan Ifc thiy Kinh Duong, d6 la luc hanh
+0.308	0.811	0.387	ding ding tri de thi thang, se khith cho nguoi chung quanh khen lia
+0.308	0.790	0.067	tuvet ditu！
+0.349	0.747	0.292	Cung menh vo chinh difu c6 Dia Kifp, Dia Khong：
+0.349	0.724	0.346	Se khitn cho chuyin t5e glp nhifu tro ngai, khitn chuyen xiu
+0.308	0.704	0.387	gip nguy hitm, ting them thoi gian do du, chin chir, mo h6. Dia
+0.308	0.682	0.331	Khong va Dia Kitp con chi vE"kinh troi dat. sq qug thin".
+0.349	0.638	0.149	Cung menh c6 H6a Khow
+0.349	0.616	0.346	Luc H6a Khoa 6 cung menh, lh phi tro cho hinh turong va
+0.308	0.594	0.385	thanh danh cia minh tgo. Ngubi nhu viy se of lim moi thi vi vin
+0.308	0.572	0.387	de si dien, bao g6m hoc hinh, In mlc, xem trong le nghi vi co hinh
+0.305	0.549	0.141	Vi che day chi xiu, v.v.m
+0.349	0.507	0.133	Cung menh co Hoa KE：
+0.349	0.487	0.344	Ngubi cung menh oo Hba Ki de bi mbe cim ty ti, thuong la
+0.305	0.463	0.387	nguii huing nfi. khong tin vin te se din woi minh, long nghi kj
+0.308	0.441	0.385	cing khs ning: nhumg tim li phong vf nay chi lh de git cho ban than
+0.308	0.421	0.385	khong bi ton hai ma thoi, nen ngubi cung menh c6 H6a Ki chi than
+0.308	0.399	0.385	thiim, ngim oin giin, hofe Nic tranth cail Joi le chi hoi khde bac, vil
+0.308	0.377	0.385	Hoa Ki se "ngin' minh tao lim chuyin xiiu （diu c6 mudn）. Trir phi
+0.308	0.357	0.385	trong cung mfnh ci them Kinh Duong, Di La, Hiba Tinh, Linh Tinh
+0.305	0.333	0.387	hoic Hoa QuyEn, neu khong, ho phin kich chi lh de bdo ve ban than，
+0.308	0.313	0.385	cho khing c6y chi ding muon hai ngubi khic, ma ngugc lai, ho con
+0.305	0.293	0.387	thai do nhin tir cia phu nit. Cho nin ngubi cung minh c6 Hba K
+0.305	0.269	0.387	thuing cin diin voi tin gilo tin nguing, nin vin ding nihieu va tiep
+0.308	0.249	0.385	xic nhifu voi hoin canh ben ngoii de tim cho minh nitim vui, cufc
+0.308	0.226	0.121	song mdi co y nghia.
+0.349	0.182	0.231	Cung menh co Thien Hinh, Thien Dieu
+0.349	0.162	0.344	Thien Dieu chi ve phong luru, dho hoa, c6 thai d6 dia giom

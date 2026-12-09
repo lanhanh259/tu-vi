@@ -1,0 +1,34 @@
+0.349	0.919	0.333	Cung tir nir toa Thitn Tuing cin cung ti bach thay H6a Ki：
+0.349	0.897	0.346	Truing hop co kit ciu "Hinh ki gihp in' o cung ti ni, lay
+0.308	0.877	0.385	nuong: vi tieu xi tifn khong hop li din dein tinh trang hing ting, kho
+0.308	0.854	0.385	xi, thaim chi lh phap luit thi phi. Lic cung tir nir co binh tieu xail
+0.308	0.833	0.385	tien, rait co the la chi vE tifu xai tifn logn xa hoikc ban thin phung phi
+0.308	0.811	0.387	tEn bac, khong biet tiet dhe. Do Thien Tuing la truc chinh, tuyng
+0.308	0.790	0.385	trung cho danh titing cao quj. lai co bith, cho hen, ngubi co ket caiu
+0.308	0.769	0.385	nay thuong thuing se kho thling Iai su din du cia chie thuong hitu
+0.308	0.746	0.385	ndi titing. md hju qud cis no rit co thE lh Nin sdu vdo trinh trang no
+0.349	0.682	0.321	Cung phic dic thiy Hbe Lic vi Hoa Quyfn Inim sinhl：
+0.349	0.658	0.344	Lic cung Phic dac thiy Hoe Ki ［nm sinhl, vi co y thirc nguy
+0.308	0.638	0.387	co, cho nen thai do tieu thfn khh cin th.in. Niu thly Hoa Lec dong
+0.308	0.616	0.385	cung voi Hoa Quyin 6 cung phic dic, thuing thuing se vi thich
+0.308	0.594	0.385	hubng thu ma tieu xai tifn bec, mh cin co dic difm khdng dE 1o thoi
+0.308	0.571	0.385	co tin huong loc thi tnube mndt. Cho nin, nguoi co ket cliu niay tieu
+0.308	0.549	0.385	xai nhieu tien, vay mucn ngan hang cing khong gi la lo. nhung co
+0.308	0.530	0.318	tien dE chi tra Nic dbo han hay khdng, thi phii luin them.
+0.349	0.485	0.156	Cung tii bach thiy Hoa Lid
+0.349	0.465	0.341	Ngwbi c6 ket caiu niy, dl Lim cho ngubi ta Lfim tubng la
+0.308	0.441	0.385	nguii giau c6, bdn thin minh tao thuing co hinh vi khoa trrong, rait
+0.308	0.419	0.385	chi y hinh tuong va vo boe be ngoii vE phuong difn tien bac, tha
+0.308	0.399	0.382	thoi phong Ien, cho khoeg chiu dE ngubi khse bft cha yetu kem cial
+0.308	0.375	0.382	mninh Ho la nguvbi khong chju dupe cinh ving ve hiu quanh, thich
+0.305	0.354	0.387	hoat dong giao du nio nihift trong mjt s5 truing hop dlc thi, w si
+0.308	0.332	0.385	dien, ho c6 th mang mit s5 tlen I6m tieu vho chuyin khong cin thitt
+0.305	0.308	0.385	hoie khong ginh noi. Cho nin, nguoi cung tai bach thay Hoa LAc，
+0.308	0.290	0.246	cing thufe nh6m c6 nguy co mic ng rat cao.
+0.349	0.246	0.256	Hoa Tinh hojc Linh Tinh dpc tpa cung tie nir.
+0.346	0.224	0.344	Truing hop H6s Tinh hoic Linh Tinh dse toa cung tit nir ma
+0.308	0.204	0.382	khong thay 16 hop sao khic. iag tuong: duong sy hay teu xai mot
+0.308	0.180	0.382	khodng tien tien Ion gay ia anh huong nehuem arong thuong Phas
+0.308	0.160	0.382	mat mot thori gian dai can kitm va raht no lupc moi bia dap dupe.
+0.308	0.113	0.021	518
+0.492	0.120	0.197	TRLNG CHiD Ti/V DAE SO -Ti ROA PHLAI

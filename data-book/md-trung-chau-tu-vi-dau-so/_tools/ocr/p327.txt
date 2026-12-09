@@ -1,0 +1,38 @@
+0.156	0.929	0.718	lai không thân tinh: cũng chủ về có nhiều người dưới quyền, nhưng
+0.156	0.903	0.261	họ đều có chủ kiên riêng.
+0.231	0.887	0.642	Tư Vi rất ghét co Phá Quân hội chiếu ở cung giao hữu; nếu có
+0.153	0.864	0.720	Phả Quân hội chiêu, lại gặp thêm Địa Không và Địa Kiếp, thì chủ về
+0.154	0.840	0.535	bị thuộc cáp làm liên lụy, hoặc vì bạn bè mà phá tài.
+0.227	0.821	0.646	Nêu Từ Vi đã gặp Phá Quân, còn gặp thêm Đà La, thì chủ về
+0.149	0.797	0.724	mênh tạo vì thuộc cấp mà ra mặt nên dẫn đến bất hòa, tranh chấp thị
+0.150	0.770	0.043	phi.
+0.223	0.754	0.650	Nêu Tí Vi có tứ sát tinh hội chiếu, chủ về thuộc cấp dễ làm lỡ
+0.145	0.731	0.728	việc. Về phương diện giao du, khó có bạn bè hữu ích, dễ gần với tiểu
+0.145	0.705	0.399	nhân, hoặc bị người có địa vị hãm hại.
+0.221	0.686	0.652	Từ Vi nêu tương hội với Hóa Kị và Kinh Dương, thì thuộc
+0.141	0.663	0.732	cấp bạc tinh vô nghĩa, được mệnh tạo diu dắt giúp đỡ nhưng quay
+0.141	0.639	0.734	lại bảo nán, hoặc bị họ bán đứng. Về phương diện giao du, chủ về cổ
+0.140	0.615	0.388	sức giúp người nhưng lại bị bảo oản.
+0.213	0.594	0.660	"Tứ Vi, Phá Quân" đồng độ, chủ về người dưới quyền vô
+0.137	0.570	0.736	tình vô nghĩa, làm cho mệnh tạo bị tổn thương, sự nghiệp bị đá kích,
+0.138	0.550	0.735	tiền tài tổn thất, hoặc địa vị bị dao động. Về phương diện bạn bè, chủ
+0.138	0.525	0.735	về được hạn bè nói lời ngay thắng khuyên can, nhưng nếu có sát tinh
+0.138	0.501	0.737	hội chiếu thì chủ về vì bạn mà phá tài. Nếu có các sao sát, kị, hình,
+0.136	0.477	0.737	hao cùng chiếu, thì vì bạn bè hoặc người dưới quyền làm liên lụy mà
+0.136	0.454	0.737	dinh vào họa phạm pháp. Nhưng nếu có cát tinh hội hợp, thì nhỏ
+0.133	0.430	0.741	bạn bè tốt mà được lợi ích; người dưới quyền tuy vô tình vô nghĩa,
+0.131	0.407	0.743	nhưng vì có nhiều người dưới quyền nên cũng có một thời kì trở
+0.129	0.384	0.745	thành trợ lực; hoặc chủ về gặp cơ hội được người có địa vị xã hội
+0.127	0.361	0.528	chiều cố, nhưng mối quan hệ dễ trở thành lạt lẽo.
+0.205	0.337	0.670	"Tử Vi, Thiên Phú" đồng độ, trong tinh huống thông thường
+0.125	0.312	0.748	chủ về có thể kết giao với người có địa vị xã hội; người dưới quyền
+0.123	0.290	0.754	nhiều, nhưng ý kiến bất nhất. Nếu Từ Vi Hóa Quyền, Hóa Khoa, thì
+0.123	0.266	0.752	người dưới quyền phần nhiều có chủ kiến riêng, có thể trở thành trợ
+0.121	0.242	0.754	thủ đắc lực, nếu tiến hành diu dắt, giúp đỡ, thì tương lai có thể trò
+0.119	0.219	0.756	thành bạn bè hữu ích. Nếu Thiên Phú Hóa Khoa thì không nên gặp
+0.119	0.195	0.756	thêm Lộc Tổn đồng cung, chủ về người dưới quyền tuy có thể giữ
+0.117	0.171	0.758	tiển, nhưng lại không giỏi kinh doanh, chi có thể thủ thành. Nếu có
+0.115	0.146	0.762	thêm sát tinh tự tập thì chủ về oán hận; hoặc chủ về người dưới
+0.113	0.121	0.764	quyền có âm mưu. Nếu gặp thêm Địa Không, Địa Kiếp, Đại Hao, thì
+0.111	0.070	0.041	330
+0.476	0.075	0.398	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHẢI

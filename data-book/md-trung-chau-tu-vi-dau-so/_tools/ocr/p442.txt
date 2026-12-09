@@ -1,0 +1,58 @@
+0.136	0.937	0.721	Hơn nữa còn là cách cục "Phú Tướng triều viên", do đó về phương
+0.136	0.915	0.721	diện kết cấu đã chiếm nhiều tiện nghị. Cho nên cổ nhân nói: "Từ Vi
+0.133	0.893	0.723	cư Tí Ngọ, Khoa Quyền Lộc chiếu thì rất đặc biệt.": "Tử Vi cư Ngọ,
+0.136	0.870	0.719	không có Kinh Dương, Đà La, người sinh năm Giáp Đinh Ki làm đến
+0.135	0.849	0.183	bậc công khanh."
+0.144	0.810	0.084	HUYNH ĐẸ
+0.324	0.809	0.051	MẸNH
+0.396	0.810	0.037	NGO
+0.505	0.811	0.076	PHỤ MAU
+0.600	0.810	0.035	MUI
+0.683	0.812	0.087	PHÚC ĐỨC
+0.774	0.812	0.053	THAN
+0.144	0.798	0.094	Thiên Cơ bình
+0.326	0.799	0.072	Từ Vi miêu
+0.684	0.797	0.099	Phá Quản hăm
+0.324	0.786	0.055	Lóc Tôn
+0.144	0.749	0.111	PHU THẺ THÌN
+0.324	0.747	0.154	Người sinh năm Ki
+0.686	0.749	0.144	ĐIỂN TRẠCH DẬU
+0.146	0.737	0.099	Thất Sát vượng
+0.144	0.688	0.113	TỪ NỮ MAO
+0.678	0.688	0.154	SỰ NGHIỆP TUAT
+0.144	0.674	0.115	Thái Dương miếu
+0.694	0.673	0.101	.iêm Trinh vượn
+0.144	0.663	0.121	Thiên Lương miều
+0.694	0.663	0.086	'hiên Phù mié
+0.144	0.625	0.084	TÁI BẠCH
+0.242	0.626	0.037	DÂN
+0.324	0.625	0.125	TẬT CH SUU
+0.505	0.626	0.080	THIÊN DI
+0.589	0.626	0.029	TI
+0.684	0.626	0.084	GIAO HƯU
+0.786	0.626	0.033	HỢI
+0.146	0.613	0.131	Và Khúc nhàn (Lộc)
+0.324	0.612	0.109	Thiên Đồng hđm
+0.507	0.612	0.117	Tham Lang vượng
+0.684	0.613	0.095	Thải Ảm miéu
+0.144	0.600	0.121	Thiên Tướng miếu
+0.324	0.600	0.088	Cự Môn hàm
+0.456	0.555	0.076	H. 103
+0.211	0.512	0.645	Nói người sinh năm Giáp Đinh Ki, thực ra có ý nói Tử Vi hội
+0.136	0.491	0.719	sao lộc. Bởi vì năm Giáp Liêm Trính Hóa Lộc ở cung Tuất, Lộc Tốn
+0.135	0.467	0.717	lại ở cung Dần; năm Đinh và năm Ki thì cung Ngọ có Lộc Tốn, và Tử
+0.135	0.444	0.125	Vi đồng cư.
+0.211	0.424	0.641	Cho nên đối với cách cục "Cực hướng Li minh cách", Vương
+0.136	0.401	0.717	Đình Chi đề nghị bổ sung một điểm, đó là lấy trường hợp "Tử Vi
+0.136	0.378	0.715	gặp sao lộc ở tam phương tử chính" làm điều kiện, chứ không đơn
+0.136	0.356	0.614	thuần chi có điều kiện không gặp các sao sát, kị đồng cung.
+0.211	0.335	0.641	Cung sự nghiệp cư Ngọ, nếu hoàn toàn không gặp Văn
+0.135	0.312	0.717	Xương, Văn Khúc, Tả Phụ, Hữu Bật, Thiên Khôi, Thiên Việt, lại
+0.137	0.290	0.713	không gặp sao lộc, thì chỉ là "tại dã cô quân" (vua đơn độc ở nơi
+0.136	0.267	0.464	hoang dã), chẳng thấy quý khí của nó ở đâu.
+0.209	0.227	0.292	- Thiên Phủ triểu viên cách
+0.209	0.207	0.643	"Thiên Phủ triểu viên cách" tức là Thiên Phủ thủ mệnh ở
+0.136	0.182	0.715	cung Tuất, không có các sao sát, kị đồng cung (Xem hình 104). Cổ ca
+0.136	0.156	0.043	nói:
+0.135	0.112	0.231	KHÂM THIÊN GIÁM BÍ CÁP
+0.801	0.110	0.041	145

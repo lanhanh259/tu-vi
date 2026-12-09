@@ -1,0 +1,35 @@
+0.207	0.936	0.645	Pha Quan la nguoi bat nhan, lung day may rong,di ngoi eo
+0.131	0.915	0.144	deu xieu veo.
+0.209	0.892	0.101	Chi giai：
+0.209	0.869	0.643	Pha Quan chi vE nguoi co hinh dang eo tron, lung day, may
+0.131	0.847	0.721	rong, nhumg khi di dimg thi eo veo, khong thang, khuon mat tron
+0.133	0.826	0.721	dai, mau da hoi trang xanh, bam tinh bat nhan, ua giup ngudi ac ma
+0.133	0.802	0.719	khong giup nguoi thien, nhung phai gip cac sao sat, hinh, ki moi
+0.133	0.778	0.066	dung：
+0.213	0.733	0.142	Nguyen van：
+0.211	0.711	0.257	性态如春，乃禄存之盛德.
+0.214	0.690	0.450	Tinh thai nhu xuan, nai Loc Ton chi thinh dhic.
+0.213	0.666	0.128	Dich nghia：
+0.214	0.645	0.509	Thai do nhu mia xuan la thinh dirc cia Loc Ton.
+0.213	0.621	0.103	Chi giai：
+0.216	0.600	0.641	Loc Ton chi vE ngudi cd mit tron dai, phan nhieu gay 6m，
+0.136	0.577	0.704	dang ca dfc; nhung doi voi ngudi khac thi mieng mom luon vui ve.
+0.216	0.530	0.142	Nguyen vin：
+0.214	0.508	0.255	情怀似火，诚破耗之威权.
+0.216	0.486	0.437	Tinh hoai tue hod, thanh phi hao chi wy quyen.
+0.216	0.462	0.127	Dich nghia：
+0.215	0.441	0.621	Tinh tinh nong nhu lita, thanh ke uy quyEn chuyen pha tan.
+0.215	0.416	0.103	Chi giai：
+0.214	0.398	0.645	"Pha hao" la chi Pha Quan,ngudi co Pha Quan thi menh，
+0.137	0.374	0.691	cing chii vE nguti co tinh tinh cimg rAn, gian tra, thich mao hifm.
+0.215	0.325	0.144	Nguyen vin：
+0.216	0.305	0.281	禄逢梁荫，抱私财益于他人.
+0.218	0.282	0.466	Lpcphing Lucong im, bio tue tat ich on tha nhan.
+0.215	0.258	0.132	Dich nghia：
+0.217	0.239	0.642	Loc gip Luong che chd, 6m tifn rieng gi4p ich cho ngubi
+0.138	0.211	0.064	khac.
+0.216	0.189	0.103	Chi giai：
+0.215	0.172	0.644	Thien Luong d6ng d6 voi Lac Ton, hoic Thien Luong H6a
+0.139	0.148	0.695	L6c, ca nhan cho rang hay lam chuyan ngugc dbi, hao ton tifhn bac.
+0.139	0.101	0.237	KHAM THIEN GLAM BI CAP
+0.807	0.104	0.043	109

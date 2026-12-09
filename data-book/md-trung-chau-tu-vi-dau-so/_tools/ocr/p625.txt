@@ -1,0 +1,34 @@
+0.201	0.937	0.234	Hòa Tinh, Linh Tinh
+0.199	0.915	0.161	- Nguyên văn:
+0.203	0.892	0.214	** *iđ, 84i**.
+0.201	0.867	0.396	Hóa Linh tương ngộ, danh chấn chư bang.
+0.197	0.847	0.146	- Dịch nghĩa:
+0.195	0.821	0.662	Hòa Tinh, Linh Tinh gặp nhau, chủ về danh tiếng vang dội
+0.129	0.798	0.100	khắp nơi.
+0.199	0.777	0.117	- Chú giải:
+0.199	0.753	0.656	Không đúng. Hễ người sinh năm Thân, Tí, Thìn ắt sẽ tương
+0.129	0.732	0.304	hội với Hoa Tinh, Linh Tinh.
+0.195	0.684	0.165	- Nguyên văn:
+0.203	0.664	0.179	******h.
+0.199	0.639	0.298	Hỏa Linh giáp mệnh vi bại cục.
+0.197	0.615	0.144	- Dịch nghĩa:
+0.199	0.592	0.610	Hoa Tinh, Linh Tinh giáp cung mệnh là cách cục thất bại.
+0.197	0.568	0.117	- Chú giải:
+0.199	0.546	0.394	Chi không nên giáp cung có Hóa Kị.
+0.197	0.498	0.158	- Nguyên văn:
+0.203	0.477	0.179	*****x.
+0.199	0.452	0.324	Hóa Linh vượng phú diệc vi phúc.
+0.197	0.429	0.144	- Dịch nghĩa:
+0.199	0.408	0.499	Hòa Tinh, Linh Tinh vượng phú cũng là phúc.
+0.197	0.382	0.119	- Chú giải:
+0.199	0.360	0.492	Vượng phú là nói ở các cung Dần, Ngọ, Tuất.
+0.199	0.313	0.160	- Nguyên văn:
+0.205	0.291	0.362	*/E#**T*,#*#**15*.
+0.199	0.269	0.590	Hóa Đà Linh Dương vi hạ cách, cô đơn khí tổ hoặc thương tàn.
+0.197	0.243	0.148	- Dịch nghĩa:
+0.203	0.224	0.660	Hóa Tinh, Đà La, Linh Tinh, Kình Dương tụ tập là hạ cách,
+0.131	0.200	0.633	chủ về cô độc, rời xa quê hương, hoặc bị tổn thương, tàn tật.
+0.201	0.174	0.117	- Chú giải:
+0.201	0.154	0.562	Đà La thì kị Hòa Tinh; Kinh Dương thì kị Linh Tinh.
+0.473	0.115	0.388	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHẢI
+0.129	0.104	0.041	630

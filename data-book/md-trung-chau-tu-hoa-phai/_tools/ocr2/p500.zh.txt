@@ -1,0 +1,35 @@
+0.310	0.918	0.385	nhung chuyen qua roi thi khong niho thu han, thuong thuong de xuc
+0.310	0.896	0.385	pham hofc laim phitn ling nguii khkc ms khing bitt: con Linh Tinh
+0.308	0.874	0.315	thi nho thi 6m hjn, ca tinh co chiip, kh6 hoa gihi in oin.
+0.351	0.852	0.346	（2） Bifu hifn cia Hoa Tinh ic gip chuyen chip bach la voi
+0.308	0.832	0.390	ving. hap thip: con Linh Tinh thi kinh ngac, hit hii, Ning ting khong
+0.308	0.810	0.064	biet lam gi！
+0.351	0.788	0.344	（3） Linh Tinh chi ve da nghi, hay d5 ki. can dim xuat ching
+0.308	0.766	0.187	phan img lanh be, co thi noi xing-
+0.349	0.744	0.346	（4） Liic bdin sao Linh Tinh, Vin Xuong, Di La, VG Khic gip
+0.308	0.724	0.387	nhau & cung Thin hodc Tuat, chi vE sa sit, that bei, thuing thubng
+0.308	0.704	0.387	Ioa la do ban thin, thoi ki xiy ra tai ach lh dai vin hofc Iunu nitn Van
+0.308	0.680	0.210	Xuong Hoa Ki hofc Va Khic Hoa Ki
+0.351	0.658	0.344	（5） Litm Trinh va Kinh Duong dong ao, nfiu thlly them Linh
+0.308	0.638	0.387	Tinh lh chu vE hung ich, difu nily o6 thu di co ghi chip: nhumg nfu
+0.308	0.616	0.387	dong cung voi Thifn Hinh thi tai hoa moi Jm （goi lh “Hinh ti hoi
+0.308	0.594	0.379	Linh"）， lic img nghifm lh dei vin hode hnu niln Lifm Trinh Hda Ki.
+0.351	0.571	0.341	（6） Cung bi Hoa Tinh va Linh Tinh gidp, khi cia no se khdng
+0.310	0.552	0.382	ohiin chtin, du vat va. khin asin, bon ba, vin kho hifh 16 sire manh
+0.308	0.529	0.254	mang y nghia tich cuc cla che sao trong cung！
+0.349	0.508	0.344	（7） Truing hop trong cung phu the c6 Hba Tinh hofc Linh
+0.308	0.487	0.385	Tink, vE chuytn chinh than, nkiu khong phai lh thanh hon voi ving
+0.305	0.463	0.269	thi cing Ia thifu suy nghi ki huing vE hin nhin
+0.346	0.443	0.064	Hinh that
+0.349	0.419	0.344	Co thi noi xing phin iing Lanh ke, tinh chat tham trSm, co
+0.305	0.397	0.262	difn mgo be ngodi di thuing hofc xult ching.
+0.346	0.374	0.074	Vitndiall：
+0.349	0.354	0.344	Chia mifu, cung, thip, duing riy, khe nudc, rinh nubc，
+0.305	0.330	0.172	hoic noi gin rinh thodt nubc.
+0.349	0.288	0.215	4.19.4. Y tuyng co bin cia Hoa Tinb
+0.349	0.244	0.064	Gioi thieu：
+0.346	0.224	0.346	Hoa Tinh khing "in dinh gifeg nihu Kinh Duong, Da La：
+0.308	0.200	0.385	ma la thufe tinh hoa bao, bat dinh, phst tsc rat gip nhung tieu tan
+0.308	0.178	0.385	cing rat nhanh. Thupc tinih ngi hanh cia Hba Tinh la duong hoa，
+0.308	0.158	0.192	cho nin co ve be ngoai cucng bgot
+0.305	0.108	0.023	500

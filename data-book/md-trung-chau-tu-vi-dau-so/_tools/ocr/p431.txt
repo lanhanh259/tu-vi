@@ -1,0 +1,80 @@
+0.160	0.936	0.580	mọc. mà bò qua đặc tinh của Thiên Lương đang đồng cung.
+0.158	0.898	0.078	PHÚC ĐÚC
+0.300	0.898	0.125	TI ĐIỆN TRẠCH
+0.456	0.900	0.119	NGO SỰ NGHIỆP
+0.786	0.908	0.043	THÂN
+0.624	0.899	0.138	MU PA0
+0.158	0.886	0.089	Thiêe Co hinh
+0.328	0.886	0.072	Từ Vi midu
+0.503	0.888	0.066	Kinh Dương
+0.158	0.874	0.037	De La
+0.154	0.829	0.099	TaI SAUnE
+0.279	0.836	0.460	THIN Sinh giờ Hợi, ngày 10, tháng 1, nâm Binh Tnh Tn Di
+0.795	0.844	0.035	DAU
+0.324	0.819	0.132	(Hợi, Mão, Mùi)
+0.152	0.771	0.051	MẸNH
+0.277	0.773	0.039	MÃO
+0.665	0.776	0.074	TẠT ÁCH
+0.786	0.778	0.043	TUAT
+0.152	0.760	0.109	Thái Dương miếu
+0.665	0.765	0.117	Liêm Trinh vượng
+0.156	0.749	0.109	Tailo Lương mitu
+0.665	0.755	0.103	Tbiên Phù miếu
+0.156	0.738	0.051	Van Khüs
+0.148	0.708	0.082	HUYNH ĐỆ
+0.279	0.707	0.113	DÂN PHU THÊ
+0.452	0.709	0.097	SỮU TỪ NỮ
+0.639	0.712	0.107	TỈ TÀI BẠCH
+0.801	0.714	0.033	HỢI
+0.148	0.697	0.094	Vo Khúc nhớn
+0.322	0.696	0.285	Thiên Đồng hđm (Quyền) Tham Lang vưng
+0.669	0.700	0.121	Thái Ấm miếu (Lộc)
+0.148	0.685	0.119	Thia Turớng mitu
+0.322	0.685	0.115	Cr Môn hắm (Ki)
+0.669	0.690	0.068	Vàn Xương
+0.456	0.639	0.064	H. 93
+0.144	0.598	0.056	MẸNH
+0.289	0.598	0.107	TI PHỤ MÀU
+0.448	0.598	0.127	NGO PHÚC ĐỨC
+0.624	0.601	0.154	MÚI ĐIỆN TRẠCH
+0.780	0.602	0.052	THÂN
+0.144	0.586	0.121	Thái Dương rượng
+0.318	0.586	0.101	Pat Quên mitu
+0.493	0.588	0.088	Thiêa Cơ hăm
+0.665	0.588	0.082	Từ Vì vượng
+0.144	0.573	0.053	Lớc Tôn
+0.318	0.575	0.080	Kính Dương
+0.669	0.578	0.094	Thiên Phũ bình
+0.148	0.533	0.076	HUYNH ĐẸ
+0.793	0.536	0.045	DẠU
+0.150	0.520	0.082	Va Khác milu
+0.271	0.523	0.494	THỚM Sin, Ngo: Ti ngây 14, tháng 3, nâm Binh 3 m rm,
+0.144	0.509	0.041	ĐA LA
+0.144	0.466	0.072	PHU THẾ
+0.271	0.467	0.041	MÃO
+0.665	0.467	0.082	GIAO HỮU
+0.778	0.467	0.057	TUAT
+0.146	0.454	0.105	Thiên Đồng miễu
+0.669	0.455	0.111	Tham Lang miéu
+0.142	0.401	0.053	TỪ NỮ
+0.271	0.400	0.125	DÂN TÀI BẠCH
+0.441	0.400	0.121	SỮU TẠT ÁCH
+0.638	0.400	0.105	TI THIÊN DI
+0.801	0.400	0.037	HOI
+0.140	0.390	0.093	Thấi Sảt miếu
+0.316	0.388	0.127	Thiên Lương nương
+0.497	0.388	0.125	Liêm Trinh binh (Ki)
+0.677	0.387	0.087	v Môa vượng
+0.140	0.376	0.064	Linh Tinh
+0.495	0.376	0.107	Thiêe Tưởng miế
+0.677	0.376	0.099	ân Xương (Khoi
+0.489	0.364	0.064	Hòa Tinh
+0.456	0.328	0.064	H. 94
+0.209	0.285	0.630	Thiên Lương không ưa gặp sao lộc, nhưng cổ nhân lại cho
+0.133	0.262	0.709	rằng can Nhâm Thiên Lương Hóa Lộc là cách cục tốt. Về điểm này,
+0.136	0.240	0.706	Vương Đình Chi đã từng luận đoán cho một người, khuyên người
+0.131	0.219	0.710	này phải cần thận kéo bị mất việc một cách oan uống, kết quả y như
+0.131	0.196	0.710	vậy vẫn không tránh được, trước đó còn bị ông chủ vô vớ mắng cho
+0.129	0.175	0.713	một trận mà bản thân chẳng phạm lỗi gì. Do đó có thế thấy Thiên
+0.123	0.135	0.045	434
+0.456	0.142	0.386	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHẢI

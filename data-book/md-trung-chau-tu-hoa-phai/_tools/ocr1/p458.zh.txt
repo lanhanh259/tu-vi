@@ -1,0 +1,37 @@
+0.216	0.915	0.569	Phien phirc, hay thai do phi li cua nguoi phoi ngiu. Nhung muon
+0.216	0.897	0.569	biet cu the ve thai do ke tren hode van de lien quan den tien bac, thi
+0.212	0.873	0.576	phai truy ciru cung phu the xem no phi Hoa Lic nhip cung nio moi
+0.216	0.853	0.141	c the dinh doat.
+0.271	0.830	0.513	Lic Iuan menh, vin de xay ra se lien quan den thien ban
+0.216	0.810	0.572	（nguyen cuc）. dia bin （dai van ban）， nhin ban （luru nifn ban）， thim
+0.216	0.787	0.572	chi la Juru nguyet ban. Nhung bat luan the niao, y tuong cia ty hda
+0.212	0.767	0.572	dieu c dflu tich & thitn ban. Cho nen phai dic biet xem trong tinh
+0.212	0.742	0.572	quan trong cua no va can hhin manh ring, cung tur hda se lam matl
+0.212	0.722	0.576	tinh dong chit cia Hoa Loe, Hoa Quyin, Hoa Khoa, Hoa Ki, trong
+0.216	0.698	0.572	d6 bao gim tir hoa ［nim sinh］ va ti hoa （dai vanl （phat xult tir cung
+0.216	0.678	0.572	menh cia dai van）. Liy truing hop cung tai bach cia dai vin c6 H6a
+0.216	0.655	0.572	Loc gip tu H6a Loc lam vidu, Iruong hop nay co y tuong la "c qua
+0.216	0.632	0.572	co lai"， giGng nhu ban be tang qua cho ban, ban dap Ie bang cich moi
+0.216	0.610	0.569	Ino in com, tuy la "khing mfc no gi"， nhumng vin co qud trinh cia no.
+0.216	0.588	0.572	Cin luna y.thiy Hoa Loc khong nhst dinh Ia chi ve "tien bec"， ma
+0.216	0.567	0.572	cing co the la "tinh duc"， holc chi lh "hdo g"， hay "ly tien dbi tinh".
+0.216	0.545	0.572	hodc Ih "hoanh tair, v.v... co kha ning xdy ra rit nhftu hifn tuong
+0.216	0.522	0.572	khac nhau. Ldic niy ngoal vifc phai tim hifu dja ban, vi bat ke
+0.212	0.500	0.576	chuyen thi phi nao caing diu de Ioi d Su tich o thien ban, cho nen nhat
+0.212	0.477	0.576	dinh phdi quay lai thien ban df tim hifu; nhumg trong dai vin niy.y
+0.212	0.455	0.576	tuong cia Hon Loc gip tur Hoa Loc se ing nghiem & luru nien nho, do
+0.216	0.433	0.390	Ia muc tieu phai truy tim caa ngvoi luan menh.
+0.275	0.412	0.509	Lic img dung Ti Vi Dliu S6 ds luan dofn menh vin, nhatl
+0.216	0.390	0.572	dinh se co sur lien quan xuyen suot tir menh bin nguyen cuc （thien
+0.216	0.345	0.572	thuong lic luin menh co the lay thien ban lam nien tang de huing ve
+0.216	0.325	0.572	dia ban va nhan ban ma tim hleu: cang co the lsy dia bian lam chusn
+0.216	0.302	0.572	aE tim hieu stre anh huing cia no dsi vGi thien bin, roi ding Iunu
+0.216	0.280	0.572	niin bin dE suy doan thoi ditm imng nghiem. Duong nhien, cang co
+0.216	0.258	0.572	the ding nhan ban （luru nien ban） truy nguoc ve dia ban va thien
+0.216	0.235	0.572	bin. Trin Ja ba phuong thirc lusn doan khac nhau, tuy cich tiep cin
+0.216	0.213	0.569	khac nhau, nhung thuc ra la nhat quan. （C6 nhan goi “menh bin
+0.216	0.193	0.572	nguyen cuc" Ia "thien ban"， "dgi vin ban" la "dia ban"， con "lu/
+0.216	0.170	0.216	nifn ban" la "nhan ban".）
+0.275	0.147	0.509	Lai lay truing hop cung tai bach tu Hoa Loc, cung phu the
+0.216	0.105	0.156	KHAM THIEN Bi NGHI
+0.747	0.098	0.033	459

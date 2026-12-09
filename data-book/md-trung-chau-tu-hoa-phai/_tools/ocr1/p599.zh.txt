@@ -1,0 +1,32 @@
+0.212	0.918	0.506	7.5. SU BIEN HOA CUA TINH DIEU LUC HANH HOA
+0.271	0.872	0.520	Nhur ban doc da biet, cac sao （tinh dieu） trong Tir Vi Dau Sa
+0.216	0.852	0.576	deu la "hur tinh"， hon nira, chc "hur tinh" nay von khong "phi" （bay），
+0.216	0.828	0.580	phai muon can cung hoa khi moi “phi"， mbi mgt sao diu se vitac
+0.216	0.808	0.576	tong cia tir hba ma nay sinh su thay doi tinh chat, va cing se vi t
+0.208	0.783	0.587	hda mi sinh ra “turong”. Ti Vi Ditu S6 c6 10 thien can phi hoa t
+0.208	0.762	0.587	tuong, xay ra moi quan he voi cac tinh difu, sinh ra cic "thiy tugng"
+0.268	0.672	0.528	Vidy nhur Tham Lang Hoa Loc hoje Tham Lang Hoa Quyin
+0.216	0.650	0.576	se niy sinh sur thay doi tinh chat, duong nhien o cung khie nhau se
+0.212	0.630	0.580	co cich giai thich khsc mhau. Nelu Tham Lang H6a Loc, dai khail c
+0.208	0.607	0.201	the phan biet nhu sau：
+0.268	0.585	0.528	• Chi vit kitin titn: Tham Lang H6n Loc d cung tai bech, cha
+0.212	0.563	0.112	vi"tien tai".
+0.264	0.542	0.528	• Chd vit dho hoa: Tham Lang Hoa Loec b cung menh hay
+0.208	0.518	0.112	cung tu no.
+0.268	0.475	0.528	Mbi sao diu co rit nhfeu chch giai thich, cin cir vho tir hoo
+0.212	0.452	0.580	khac nhau ma co cach giai thich khde nhau. Theo Kham Thien mon，
+0.212	0.430	0.580	dsi voi chc sano, chi lugn vie tinh tinh cia ching ma khong lujn cht
+0.212	0.407	0.472	hung, sau khi co tur hdba, moi xdy ra tinh hinh cathung.
+0.268	0.362	0.524	Dubi day lay trubng hop can Gidp khitn Liem Trinh H6a
+0.212	0.338	0.580	Loc, Phs Quin Hoa Quyin, Va Khic Hon Khoa, Thai Duong Hon Ki，
+0.212	0.318	0.584	as thuyet minh ve "Sur bien hoa cla tinh difu lic hanh hoa" va
+0.216	0.295	0.461	phurong phip luin dodn ti hoa cia Kham Thien mon.
+0.275	0.275	0.238	Vi du Liem Trinh H6a Loc：
+0.268	0.250	0.528	• Chi ve quan loc: Lic cung ti bach hay cung quan loc co
+0.208	0.230	0.587	Hoa Lie, la chi ve tien bae vi dia vi. Ntu cung quan loc cia nguyen
+0.212	0.207	0.584	cuc hoic cung quan Loc cla dai van co Liem Trinh Hoa Lic （nim
+0.212	0.183	0.584	sinh）， deu chi ve quan 16c, co the thang quan phat taiy d cung quan
+0.212	0.162	0.584	Ioc cua nguyen cuc, cung quan Ioc cua dai vin, cung quan Ibc cia
+0.212	0.138	0.584	Iuru nien deu thuoc truong hop nay. Vidu nhu Liem Trinh H6a Loc
+0.208	0.088	0.037	600
+0.494	0.095	0.301	TRUNG CHAU TIVI DAE SO-TIT HOA PHAI

@@ -1,0 +1,35 @@
+0.207	0.936	0.657	"Tinh" c ủa sao là nói vẽ đặc tính riêng sẵn có của nó, "tính"
+0.127	0.909	0.730	của sao khi va chạm với hoàn cảnh bên ngoài sẽ này sinh ra "tình"
+0.129	0.886	0.734	Nói cách khác, "tình" của sao là nói về sự "ưa ghét" của nó đối với
+0.127	0.863	0.736	cung vị mà nó bay đến, hay đổi với các sao khác mà nó gặp. Về "tính
+0.127	0.839	0.421	tinh của các sao" có hai điểm cần chú ý:
+0.205	0.819	0.658	Thứ nhất, hai tiết "Tính chất cơ bản của các sao" và "Tóm tắt
+0.127	0.794	0.736	vé âm dương ngũ hành hi kị" là căn cử hai tài liệu khác nhau, cho
+0.127	0.772	0.735	nên trong đó có vài chỗ khác nhau, nhưng không nhiều. Bạn đọc
+0.125	0.748	0.740	đừng ngại, cứ đề đó, chờ khi ứng nghiệm rồi hãy quyết định chọn ý
+0.125	0.724	0.047	nao.
+0.201	0.702	0.664	Thứ hai, hai tiết này có một điểm then chốt cần phải hiểu rõ.
+0.123	0.679	0.739	Tực là, giả thiết nói về chính diệu của cung mệnh, sau đó khi hành
+0.121	0.656	0.745	vện gặp phải sao gì, sẽ xuất hiện tình hình thế nào. Như người có Tử
+0.123	0.633	0.737	Vi đóng ở cung mệnh, trong cung mệnh vốn có các sao sát, không
+0.121	0.611	0.743	lúc vận trình đi đến cung vị Thái Âm tọa mệnh, như vậy không thể
+0.121	0.586	0.743	đoán là tư tường siêu thoát, mà phải đoán là hay giò trò thủ đoạn.
+0.123	0.563	0.742	Thái Âm đóng ở cung mệnh của đại hạn, thường là đại hạn thứ hai
+0.121	0.541	0.743	(tức đại hạn từ mười mấy tuổi đến hai mươi mấy tuổi), là lúc tư
+0.123	0.518	0.739	tưởng về cuộc đời bắt đầu thành hình, vì vậy cần phải xem đây là
+0.123	0.494	0.384	điểm then chốt trong lúc luận đoán.
+0.201	0.474	0.661	Tiết "tính chất cơ bản của các sao" vẫn tuân thủ theo thói
+0.125	0.448	0.737	quen của cổ nhân, đó là lúc hành văn có chỗ mập mờ, không rõ ràng
+0.125	0.425	0.737	để giữ bí mật, xin bạn đọc lãnh hội một cách tinh tế điểm này. Chi
+0.125	0.403	0.735	cần lưu ý các nguyên tắc vừa thuật ở trên, bạn đọc sẽ biết được chân
+0.125	0.378	0.735	tướng. Tóm lại, đây là phần cơ bản vẽ tính tình của các sao, đi sâu
+0.125	0.357	0.548	hơn, chúng ta sẽ tim hiểu ở phần 2 của bộ sách này.
+0.125	0.293	0.491	3.1. TÍNH CHÂT CƠ BẢN CỦA CÁC SAO
+0.203	0.244	0.659	Trong Từ Vi Đấu Số, có 14 sao tối quan trọng đều là các chính
+0.125	0.221	0.736	diệu của tinh hệ Bắc Đẩu hoặc tinh hệ Nam Đấu, cộng thêm hai sao
+0.125	0.198	0.736	Thái Dương và Thái Âm là chủ tinh của tinh hệ Trung Thiên, cấu tạo
+0.125	0.174	0.735	thành các "tổ hợp tinh hệ" trong tinh bàn. Do đó gọi là 14 chính diệu.
+0.203	0.153	0.532	Tên gọi của 14 chính diệu và phân thuộc như sau:
+0.285	0.132	0.435	Từ Vi là tinh chủ của Bắc Đấu, thuộc thố.
+0.119	0.076	0.047	122
+0.474	0.083	0.386	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI

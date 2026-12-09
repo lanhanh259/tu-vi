@@ -1,0 +1,36 @@
+0.216	0.937	0.639	Neu Thien Luong hoi chieu voi Hba Ki, thi vi tien ma sinh
+0.138	0.916	0.669	dieu rieng thi phi, tranh chap: hoac vi tien ma tinh than dau kho.
+0.215	0.893	0.639	Neu Thien Luong co Kinh Duong. Da La, Hoa Tinh, Linh
+0.138	0.871	0.717	Tinh, Dia Khong, Dia Kiep, Dai Hao, Thien Hinh hoi chieu, thi co
+0.138	0.848	0.717	nguy co pha san, hoac vi tien ma xay ra su c6 lom, hoac dinh den kien
+0.138	0.826	0.719	tung ma hao ton rat nhieu tien bac. Dugc cac sao cat nhu Thien Khai，
+0.138	0.802	0.717	Thien Viet, Van Xuong, Van Khdc, Ta Phu, Hiru Bat hoa giai, chu ve
+0.138	0.780	0.717	trai qua het moi gian kh6 mdi co dugc tien bac, nhumg van khong
+0.138	0.762	0.322	tranh durgc nai kha thieu thon.
+0.216	0.736	0.641	Thien Luong o cung tai bach, neu gip cac sao sat, ki. hinh，
+0.138	0.714	0.717	hao, cing chi vE co dugc tien bac roi xay ra phien phirc doi giai
+0.138	0.693	0.072	quyet.
+0.213	0.650	0.142	（13） That Sit
+0.216	0.625	0.639	That Sat nhap mieu, co Hoa L6c, Hba Quyen, Hoa Khoa, Loc
+0.138	0.603	0.719	Ton hoi chieu, chu ve nguon tien tai dai dao va co the dugc cua bat
+0.138	0.579	0.053	ng0
+0.216	0.557	0.639	That Sat ua a cung Thin hoac Tuat, la nhap "Thien La, Dia
+0.140	0.536	0.715	Vong"， co the phat dat, trd nen giau co. Con "Vi Khic, That Sat"6
+0.138	0.513	0.715	hai cung Mao hoac Dau thi khac， "Vi Khic, That Sat” kho phat Ien
+0.140	0.491	0.577	mot cach nhanh chong, nhumg co the that bai rat nhanh.
+0.216	0.468	0.639	That Sat o cung tai bach, neu co sat tinh, Thien Hinh hoi
+0.138	0.448	0.706	chieu, chi ve vi tien bac ma sinh nan tai, hoic bi trom cap, cuop boc.
+0.216	0.424	0.637	That Sat co Dia Khong, Dia Kiep, Dai Hao hoi chieu, chi ve
+0.138	0.402	0.717	thuong cam thay hing thieu, phai lao luc de kiem tien ma khong di：
+0.138	0.379	0.444	hon ntra, co hoi pha tan, hur hao cuc nhieu.
+0.216	0.358	0.637	That Sat d cung tai bach, bat ke d cung do nao, deu chu ve
+0.137	0.336	0.715	cuGc doi phai trai qua mot lan nguy co, nhe thi tien bac xoay chuyen
+0.137	0.313	0.713	kho khan, ning thi that bai; nhung neu gip Hoa Loc, Lfc Ton va cac
+0.137	0.291	0.713	sao cat thi co the tro minh trong mot thbi gian ngan. Neu That Sat lac
+0.138	0.269	0.715	ham, lai co sat tinh, Dia Khong, Dia Kiep, Dai Hao hbi chieu, ma
+0.137	0.246	0.711	khong co sao cat nao, thi thurong cam thay vat va, kho khan. Neu gip
+0.138	0.224	0.466	them cac sao hinh, ki, thi mot doi ngheo kh6.
+0.214	0.181	0.154	（14） Pha Quan
+0.214	0.160	0.634	Pha Quan doc tpa d hai cung Ti hoac Ngo. g4p Hoa Lic, Hoa
+0.138	0.114	0.230	KHAM THIEN GIAM BI CAP
+0.801	0.113	0.049	297

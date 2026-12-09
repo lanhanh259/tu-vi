@@ -1,0 +1,36 @@
+0.216	0.918	0.572	"dung" xung kich "the" thi tinh huong xau co the xay ra se mang
+0.216	0.897	0.565	tinh nghiem trong. DuGi day la mot s6 truong hop "dung xung the"：
+0.271	0.853	0.513	（1） H6a Ki ［dai vin］ o cung A cia dai van xung kich cung A
+0.216	0.830	0.138	cia nguyin cyc
+0.271	0.808	0.517	Trving hop "dung xung ther ro rang nhait la cung cia dai
+0.216	0.787	0.572	vin xung kich cung chire cing loai cia nguyen cuc. Vi du nhu Hoa
+0.216	0.765	0.572	Ki ［dai vin］ o cung menh cia dai vin （tring difp vdi cung thien di
+0.216	0.745	0.572	cia thien bin） xung cung menh cia thien ban. Vi cung menh cia
+0.216	0.720	0.569	“dung" xung cung menh cia "the"， nin se anh hudng truc tiep den
+0.216	0.698	0.569	ban thin menh chd. Thong thuong, trrong hop "dung xung the"
+0.216	0.677	0.572	thude lai menh xung menh, la tSn that ve.vat chat bith thianh sur da
+0.216	0.655	0.572	kich nghiem trong doil voi tinh thin. Vi du nhu, Hoa Ki ［dei vin］ o
+0.216	0.632	0.569	cung diin trach cia dal vin （tring diep voi cung tir na cia thien
+0.216	0.610	0.569	ban） xung cung dien trach cia thien bin. Truing hop "dung xung
+0.216	0.588	0.572	the nay de xdy ra tSn thit ve bat dong san, tn that vi dilu tu. NEu
+0.216	0.567	0.569	16 hop sao d cung ditn troch cia thifn ban khong t6t, thi de cd viin
+0.216	0.543	0.569	de ve sirc khoe, Mot vi du khac, neu Hoa Ki ［dai vin］ o cung no boc
+0.216	0.522	0.572	cia doi van tring difp vol cung huynh de ctia thiein ban, nhu viy no
+0.216	0.500	0.569	se xung kich cung no boc cia thien ban. Vi tuyEn "huynh no" o thien
+0.216	0.478	0.569	bin deu Ih cung khong cach nio "thu vho” （deu la "tha cung"）. nen
+0.216	0.455	0.569	Iure xung kich nay se thinh Juc phan kich qua Lgi gica hal cung, vi
+0.216	0.435	0.569	vay tinh trang "dung xung the" khong chch nio dimng lai, lam cho ca
+0.216	0.412	0.565	hal cung huynh vh no deu bi t6n hal. Tinh trang "dung xung the
+0.216	0.388	0.569	kifu nay gby nguy hifm cho menh chi, cin phai de phong hoa hoan
+0.216	0.368	0.572	tir bein ngoai din, vi vin de stre khoe, benh tat c the phat tac dot
+0.216	0.345	0.569	ngot. Cho nen Iic H6a Ki ［dai vin］ o cung A cia dai vin xung kich
+0.216	0.322	0.569	cung A cla thitn ban, neu khong co t hoa khdc tro gidp lam hoin
+0.216	0.302	0.572	Iurc xung kich, thi trong dai vin nay, tat se xiy ra viin die cuc Ion theo
+0.216	0.278	0.405	y nghia tugng trung cia hai cung chirc ciung loai.
+0.271	0.258	0.517	（2） Cung A cia dai vin khitn Hoa Ki nhip cung A cia thien
+0.216	0.237	0.152	ban lai tu H6aki：
+0.271	0.213	0.517	Lic xay ra truing hop Hoa Ki ［dai van］ xung nguyin cuc, tat
+0.216	0.192	0.569	nhien phai tinh la Loc Hoa Ki ［dai van］ o khong ding vi tri. Mot tinh
+0.216	0.168	0.569	hudng "dung xung the" khic la, khong nhat dinh la do Loc Hoa Ki
+0.212	0.147	0.572	Idai van］ o khong diing vi tri, ma la do tu H6a Ki khoi dong su xung
+0.216	0.098	0.030	726

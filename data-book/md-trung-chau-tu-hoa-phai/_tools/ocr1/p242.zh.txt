@@ -1,0 +1,37 @@
+0.212	0.920	0.472	long, duong nhien se cam thay rat dau kh6 va trong trai.
+0.271	0.897	0.517	Duoi day xin tom tat cac y tugng co ban cia truong hop H6a
+0.216	0.875	0.342	Ki ［nam sinhj cung dfen trach rhu sau：
+0.271	0.852	0.517	（1） Cung ditn trach la cung vi tat ach cia cung tai bach, lien
+0.212	0.832	0.576	quan dn y niem & ting sau tham nhat trong tam hion vie phuong
+0.212	0.810	0.576	cich kitim tfen, ding thoi con co y tuong la "kho tai bach". Trrong
+0.212	0.785	0.580	hop cung din trac co Hoa Ki Ia y thic ve nguy co co kifm dugc
+0.212	0.765	0.580	tien lien tye hay khong, bin than thitu cam gidc an toin vi tai phu; la
+0.212	0.742	0.576	ngubi ning tur duy thue dung. Vi cung ditn trach Ja "nga cung". co
+0.212	0.720	0.580	Hoa Ki la chi ve khong m ngoai, bifu hien trong cufc song thuing
+0.212	0.698	0.539	nhat la menh tao se gifu tien rieng dE chi dung trong lic cin kip.
+0.271	0.675	0.517	（2） Tifp theo trin, tuy menh tao liic nio cling c6 cam gidc
+0.216	0.653	0.576	khong an toin ve tien bac, nhung vi quan he nhin qua ddi img cua
+0.216	0.632	0.576	Hoa Loc va Hoa Ki nfu Hoa Loc ［nam sinh］ & "ngi cung"， menh tgo
+0.216	0.612	0.572	se vi cim gidc khong an toan nay ma lftu mang kitm tien, quyit tam
+0.212	0.587	0.580	tich Iay tien bac, co tiem Iuc lam cho gia san trd nin to tht. Neu Hoa
+0.212	0.565	0.580	Loc ［nam sink］ o "tha cung"， tuy mudn co nhieu thi phd, nhung
+0.216	0.543	0.572	thuing thuong la trai voi y nguyen, se vi dhu tu sai Dam ma hao t6n
+0.212	0.522	0.580	"kho ten". Cho nen c6 Hoa Loc Inim sinbl o "tha aung"， Ia ngudi
+0.212	0.498	0.390	me tfin cia nhug khong gloi qudn Ii tfen cia.
+0.271	0.477	0.517	（3） Ntu doi goc d0 xem xet, thi cung dftn trach Ia dei bicu
+0.219	0.455	0.569	nien cho nol sfu thhm nhat trong tam hbn; trubng hop cung ditn
+0.212	0.433	0.580	trach co Hon Ki, Ih nol siu thhm nhit trong, tam hon cd bifu hitn
+0.212	0.412	0.580	khong durge tot, tinh hubng thue t la menh tao thuong ding muu ke
+0.212	0.388	0.576	vi ticiu xdo, lic gip sur co xay ra dot ngot se c phin iimng sai Iim，
+0.216	0.367	0.182	tham chi di noi gian.
+0.279	0.343	0.502	（4） Cung dien trach con tugng trung cho hoan canh nha o
+0.223	0.325	0.558	ruong hop cung ditn trach co H6a Ki. vi H6a Ki cb y tuong la "th
+0.216	0.303	0.572	vao"， con c y tuong "bira bon, ngon ngang"， nen trong nha di thay
+0.216	0.280	0.572	bira bon, ngon ngang: truy ciru nguyen nhan, phian nhieu la vi menh
+0.216	0.255	0.576	tao mua hay suru tap rit nhieu do dac, gla cu vat phim, ma xep dat
+0.216	0.235	0.572	bai tri rat Ion xon: con co thdi quen thanh Ii do linh tinh theo kieu bo
+0.216	0.212	0.572	ma khong vit di, ngay ca phong khach dugc sira sang sach se nhung
+0.212	0.192	0.576	lai gibng nhu gian phong chira dt vat linh tinh, neu khong c6 su
+0.216	0.170	0.572	chuain bi tam li de mo cira bubc vio, ban si co cam gikc o day timg ia
+0.216	0.147	0.145	bai chitin truing.
+0.747	0.097	0.033	243

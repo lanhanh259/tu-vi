@@ -1,0 +1,34 @@
+0.344	0.916	0.349	-Cung ti nir phi Hba Ki nhap cung it ach va xung phu miu，
+0.305	0.894	0.313	Ia y turpng: khong cach nbo durs con cfi phung duing.
+0.344	0.874	0.349	- Cung tie ni phi H6a Ki nhap tuytin "phu tat"， ma cung phis
+0.305	0.852	0.390	durc cung phi H6a Ki nhjp tuyEin "phu tit, la y turgng: kh6 c6 con
+0.305	0.830	0.046	noidai
+0.344	0.808	0.349	• Cung tir nir phi Hoa Lic hay phi H6a Kj nhap tuyin "phu
+0.305	0.786	0.390	tit"，doin con chi co anh em hay khing, H6s Lic lh c6, H6a Ki cing
+0.305	0.766	0.390	c nhumng co khitin khuyet ding tits （sao Hbe Lic thufe duong la
+0.305	0.744	0.390	con tral, thude Am l con gft; sao Hba Ki thoufe duong la khong co
+0.305	0.722	0.223	con trai, thube Sm la khong c6 con gil）.
+0.344	0.700	0.351	•NG minh, lGc cung ti ni phi Hoa Ki nhip cung to chinh
+0.305	0.680	0.387	cia cung tat ach, lh y tuong: chuytn sinh de thuing khong duoc
+0.305	0.658	0.203	thuin Joi, de bi luu sin, phlu thost
+0.346	0.636	0.349	• Cung tir ni phi H6a Ki nhip cung phic dic, lh g tuong
+0.305	0.614	0.351	trong cude doi，. duyin phin voi con chi dl co chayin ding tifc.
+0.344	0.594	0.351	- Cung tir nir phi H6e Ki nhip cung phic die （xung thi bech），
+0.305	0.571	0.251	Iy tuong: con chi se pha tifn cia menh tpo.
+0.346	0.549	0.349	• Cung tih nir phi H6e Ki nhfp mfnh, la g tuong: kho duge
+0.305	0.525	0.126	coni cai phung duing
+0.305	0.463	0.087	khb cs con gii.
+0.346	0.439	0.349	•Cung tir nir phi H6e Ki nhip cung menh hay cung phu the.
+0.305	0.419	0.151	En y tuong: ki6 c con chl.
+0.346	0.399	0.349	• Cung vi quan Ife cis cung tir nir （rie cung phu mbu） phi
+0.305	0.375	0.328	H6a Ki xung cung mfnh, lh g tugng: v6 duyin voi con chi.
+0.346	0.355	0.351	• Cung phu the cia minh tpo c6 H6s Ki ［nim sinh］， tring
+0.305	0.332	0.390	diep voi cung tir ni cia ngvbi phoi ngiu, ma cung ti na cia ngrdt
+0.305	0.311	0.387	phoi ngau lai c6 H6a Ki dong cung voi sat tinh, l chi vE kh6 c6 con.
+0.346	0.288	0.349	- Cung tir nir cia minh tao thay sat tinih, con tuytin “tir dien
+0.305	0.268	0.390	cia ngubi phoi ngiu lai c H6a Ki Inam sinh）， lhg huong: kh6 c6 con
+0.346	0.222	0.349	- Cung tir nir c6 H6a Ki （nam sinihl, Iai tu H6a Ki, tring difp
+0.305	0.200	0.390	voi cung c6 H6a Ki Inam sinhl cia nguii phai ngau, la g tuyng
+0.305	0.180	0.103	khong co con chi
+0.349	0.158	0.349	- Cung tir nir phi Hia Ki nhip cung phu the va xung quan lic
+0.497	0.116	0.197	TRING CHAE TO N DiU SO -TO HOA PHAI

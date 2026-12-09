@@ -1,0 +1,36 @@
+0.308	0.919	0.387	toa"； neu la hai chinh tinh thi goi la song tinh dong cung"， ntu vol
+0.308	0.897	0.390	chinh difu thi goi la "oung minh wo chinh difu". c6 the mugn chinh
+0.308	0.875	0.359	tinh cia doi cung （cung thnien di） lam chinh tinh cia cung menh.
+0.349	0.854	0.346	Nhu ching ta ds bit, Ti Vi Dfu S5 vin dung rhing nguyen
+0.308	0.832	0.387	taic cia Dich li Ha Lac, cho nin 14 chinih tinh nay, moi chinh tinh se
+0.308	0.811	0.390	trinh hien tinh chat cua no, va co the chia thanh hai logi la Sm va
+0.349	0.769	0.346	Chc chinh tinh thube duong tinh bao gSa Ti Vi, Thien Pho，
+0.308	0.746	0.387	Vi Khic, Thitn Tuing, Litm Trinh, That Sit, Phi Quin, Tham Lang.
+0.308	0.724	0.387	nirc thuoc loai hinh ma c6 thur thuong gol lh “Sit Phs Tham'. Chc
+0.308	0.704	0.387	chinh tinh thude &m tinh thi gim c6 Thitn Co, Thai Duong, Thien
+0.308	0.684	0.390	DSng, Thai Am, Cv Min, Thien Luong, tic thube logi hinh mb c6
+0.305	0.660	0.256	thu thuing goi la "Co Nguyet DSng Luong
+0.346	0.640	0.349	Ngubi thubc nhom duong tinh khd chd ding, tich cuc.
+0.308	0.618	0.387	thubng hanh dong truode khi suy nghit. tam vife mau le. hanh dong
+0.305	0.596	0.390	gan da, de lay "chi toi Lam trung tam, co duc vong Ianh dgo nguoi
+0.308	0.576	0.185	khac, dh thinh "chin tifu nhin".
+0.349	0.552	0.346	Nguoi thufe nhomn am tinh, khd yen tinh, tieu cuc, suy nghi
+0.308	0.530	0.387	nhanh hon hinh ding. de ty thoa min, khing o tham vong quyin
+0.308	0.508	0.387	luc, so ghnh vic trich nhifm, thich nghitn cinu chuyin siu, de thanh
+0.308	0.488	0.092	"nguy qubn tir，
+0.349	0.465	0.346	Ngogi trir cach phin logi am duong. n gbc 40 phin logi cua
+0.308	0.444	0.385	tam li hoc va qudn li hoc hifn dai, cin cir tinh chit cia 14 chinh tinh，
+0.308	0.421	0.144	co the phin logi nhu sau：
+0.349	0.401	0.182	（1） Miu ngubi co tinh khai sdng
+0.349	0.379	0.344	Bao gom chc sao Tham Lang, Thit Sit, Liem Trinh, Phi Quan
+0.308	0.357	0.387	Miu nguoi nay co tinh chit Lh lam vife mau le, truc tefp, khing
+0.308	0.335	0.387	quanh co, thifu tinh chiu dung, cufe doi nhifu bitin ding thay doi
+0.305	0.313	0.313	Ion, bfim sinh co tinh ua mgo hifm va thich mo duimg.
+0.351	0.293	0.177	（2） Miu ngubi c6 tinh Ianh dyor
+0.349	0.268	0.344	Bao gGen chc sao Tir Vi. Thitn Phai, Vi Khic, Thitn Tuong
+0.308	0.247	0.387	Miu ngudi nay co hinh vi dong tinh ding phip, rat co ning luc Linh
+0.308	0.226	0.351	dao, cing co the ding dsu hinh dong, bim sinh B nha quin Li.
+0.351	0.205	0.174	（3） Mau ngubi co tinh chi vitn
+0.349	0.182	0.346	Bao gim cic sao Thai Duong, Cu Min, Thien Co. Miu ngubi
+0.308	0.162	0.387	nay phan nhieu la nhift tinh, hio sing, coi mo, rat thich giy inh
+0.495	0.120	0.197	TRLNG CHAN TE WI DAt SO -TIT HOA PILI

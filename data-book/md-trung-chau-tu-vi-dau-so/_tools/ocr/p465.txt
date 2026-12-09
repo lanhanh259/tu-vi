@@ -1,0 +1,62 @@
+0.201	0.931	0.663	- Thứ năm, người sinh năm Bính, Kinh Dương và Cự Môn
+0.129	0.912	0.545	đồng độ hoặc vây chiếu, là hạ cách. (Xem hình 122)
+0.199	0.886	0.665	- Thứ sáu, người sinh năm Mậu, không những Kinh Dương
+0.127	0.864	0.736	và Cự Môn đồng độ, mà còn Thiên Cơ Hóa Kị ở đối cung cũng vây
+0.127	0.842	0.736	chiếu, dù hội Thái Dương Hóa Khoa, vẫn là phá cách. (Xem hình 123)
+0.201	0.818	0.663	Kết cấu cách cục của "Thạch trung ấn ngọc" thoạt nhìn thấy
+0.127	0.794	0.736	phức tạp, nhưng nói một cách khái quát là "nó ưa gặp Lộc, Quyền,
+0.125	0.772	0.738	Khoa, rất sợ gặp các sao hình, kị", không cần phải nhớ nhiều vẫn có
+0.125	0.751	0.168	thể lí giải được.
+0.127	0.704	0.082	HUYNH ĐẸ
+0.277	0.705	0.021	TỊ
+0.310	0.705	0.053	MẸNH
+0.448	0.704	0.037	NGO
+0.499	0.703	0.076	PHỤ MÂU
+0.643	0.701	0.033	MÜI
+0.686	0.700	0.088	PHÚC ĐỨC
+0.129	0.690	0.103	Liêm Trinh hôm
+0.310	0.692	0.107	Cy Môn vượmg
+0.811	0.698	0.045	THÂN
+0.499	0.690	0.125	Thiên Tưởng nhàn
+0.131	0.679	0.103	Tham Lang hđm
+0.311	0.680	0.081	Kinh Dương
+0.688	0.687	0.119	Tbiên Đồng vượng
+0.686	0.674	0.119	Thiên Lương hđm
+0.125	0.633	0.074	PHU THÊ
+0.255	0.634	0.129	THÌN Vi dụ 6:
+0.686	0.632	0.103	ĐIÊN TRẠCH
+0.127	0.622	0.092	Thái Ảm nhàn
+0.811	0.629	0.047	DAU
+0.310	0.615	0.271	Người sinh năm Mậu là phá cách
+0.688	0.617	0.103	Va Khúc vượmg
+0.688	0.605	0.094	Thắt Sát nhàn
+0.123	0.562	0.058	TỪ NỮ
+0.259	0.563	0.043	MÃO
+0.686	0.562	0.090	SỰ NGHIỆP
+0.809	0.560	0.051	TUAT
+0.127	0.551	0.099	Thiên Phù bình
+0.686	0.547	0.162	Thái Dương hăm (Khoa)
+0.123	0.490	0.080	TÀI BẠCH
+0.255	0.490	0.043	DÀN
+0.306	0.491	0.080	TẠT ÁCH
+0.448	0.492	0.129	SỮU THIÊN DI
+0.657	0.491	0.113	TÍ GIAO HOU
+0.825	0.491	0.037	HỢI
+0.308	0.478	0.083	Từ Vi miếu
+0.501	0.478	0.129	Thiên Cơ miếu (Ki)
+0.308	0.464	0.118	Phá Quản vưng
+0.452	0.411	0.080	H. 123
+0.191	0.368	0.277	- Từ Phủ triều viên cách
+0.195	0.347	0.671	Cách cục "Tử Phủ triều viên" tức là "Từ Vi, Thiên Phù" ở tam
+0.123	0.323	0.743	phương hội chiếu cung mệnh (Xem hình 124). Như Liêm Trinh thủ
+0.125	0.299	0.742	mệnh ở cung Thân, "Từ Vi, Thiên Tướng" ở cung Thìn hội chiếu,
+0.123	0.275	0.575	"Thiên Phú, Vũ Khúc" ở cung Ti hội chiếu. Cổ ca nói:
+0.197	0.252	0.183	=+*1#*.
+0.199	0.228	0.181	***5**
+0.201	0.203	0.179	*to**.
+0.199	0.181	0.181	*#2***
+0.197	0.157	0.120	Phiêm âm:
+0.199	0.134	0.317	Nhị đầu tôn tinh mệnh nội lâm,
+0.199	0.109	0.331	Thanh cao họa hoạn vĩnh vô xâm,
+0.471	0.080	0.396	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI
+0.125	0.068	0.035	468

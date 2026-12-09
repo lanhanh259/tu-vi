@@ -1,0 +1,27 @@
+0.351	0.918	0.341	Kem anh em cia cha （tirc tinh hinh chii bac）， cing co thE xem
+0.310	0.897	0.369	v co csu cong （noi lam vik...） mi mfnh tao thubng lui tofi qua lai.
+0.346	0.854	0.349	• Cung vi phu the cia oung phu mfu lip thai cre la cung
+0.308	0.832	0.059	huynh de：
+0.349	0.811	0.346	Cung huynh de luin ve ngubi la dai bieu cho me, d6i voi
+0.308	0.788	0.385	nam menh la cha vo. doi voi ni menh la cha ching. Nen co the xem
+0.305	0.768	0.387	nguoi phoi ngiu cia cha va tinh hinh hon nhin cia ho: cing xem
+0.308	0.746	0.344	tinh trang gin ket gita cha me，. cha me sing voi nhau thenbo
+0.346	0.705	0.349	- Cung vi ti na cin cung phu mdu Ibp thsi cve lh cung phu
+0.308	0.682	0.023	the：
+0.346	0.658	0.333	Xem tinh hinh giao du dho hoa, hay dfu tu hop thc cta cha.
+0.346	0.618	0.349	• Cung vi tli bach cis cung phu mlu llp thai cvc lh cung tir
+0.349	0.574	0.346	Co the xem nguSn tien cia cha, va cha cha yfu ding tien vio
+0.308	0.551	0.387	chuyfn gi. Cung phu miu hifu theo nghie rGng Lh dai bifu cho dong
+0.308	0.529	0.385	ho, cho nen cung tir nir o dhy lh Cai bifu cho tai sin chung cia t0
+0.313	0.456	0.379	-Cung vi tlr ach cle curg phu mllu llp thal oue l cung ti
+0.308	0.443	0.031	bach：
+0.349	0.421	0.251	Xem tiam tinh va tinh trang sikc khbe cia dha.
+0.346	0.379	0.349	- Cung vi thien di cia cung phu mbu Lip thsi cuc la cung tit
+0.308	0.359	0.026	sch：
+0.349	0.335	0.346	Xem sirc hoat ding va cinh ngi ghp phli 6 ben ngoii cia
+0.308	0.315	0.026	cha
+0.344	0.271	0.351	•Cung vino boe cia cung phu miu lip thai cpc la cung thien
+0.308	0.247	0.023	di：
+0.349	0.226	0.344	Cung thiin di la cung vi no boc cin la cung vi "tuygt tinh
+0.308	0.204	0.385	cia cung phu mnfu, nen co the xen tu6i tho cia cha me, hoic quan h
+0.308	0.182	0.087	xiao tE cia cha.

@@ -1,0 +1,26 @@
+0.113	0.934	0.347	san chung ma xay ra kien tung
+0.190	0.889	0.146	（4） Vi Khic
+0.193	0.868	0.659	Vi Khic nen thi cung dien trach, vi trong Cac tinh huing
+0.112	0.843	0.674	thong thuong co the xem la diem tang them nha cira dat dai.
+0.195	0.821	0.663	Vi Khic rat ua co Hoa Tinh dong do hoac hoi chieu, chi ve
+0.111	0.795	0.686	lam tang dia san; truong hop co Linh Tinh hoi chieu la ke do.
+0.195	0.771	0.663	Vi Khuc rat ngai Hoa Ki, chi ve vi dia san ma sinh ra pha lan
+0.113	0.747	0.745	hao tai; hoac vi kinh doanh nha cira dat dai ma xay ra tinh hinh xoay
+0.113	0.723	0.748	chuyen tien bac kho khan; cing chi vE cuoc dori menh tao phin
+0.113	0.698	0.203	nhieu la d nha ci.
+0.193	0.674	0.669	Noi vE van gia trach, Vi Khic Hba Ki ma gip Kinh Duong
+0.113	0.650	0.752	Da La thi chi vE thay doi nha cira, ma nha cii hon nha mdi. NElu Vi
+0.113	0.626	0.754	Khic Hoa Ki ma gip Dia Khong. Dia Kiep, Dai Hao, lai co Pha Quin
+0.113	0.600	0.548	hoi chieu, thi chi vE co nguy co gia san pha tan.
+0.195	0.576	0.671	Vi Khic va Thien Phi d6ng do, chi ve hifn da co nha cia
+0.113	0.552	0.647	hoac dat dai cia ong ba cha me, con cd the tyr mua them.
+0.191	0.528	0.678	"Vi Khic, Tham Lang”" dong d6, chi vE sau trung nien tang
+0.113	0.502	0.756	them dia san; BAp Hoa Ki, co nha cira pham phap; neu hoi dao hoa.
+0.113	0.480	0.758	nha d hao nhoang rhumg khong co thuc chat, tirc bE ngoai tong.o
+0.115	0.452	0.756	ve mi quan, nhung ben trong ngaim hur hoai. Cung difn trach cialo
+0.113	0.431	0.758	nien gip tinh he nay, chi vE nen can than khi mua them nha cira dit
+0.190	0.379	0.685	"Vi Khic, Pha Quan" dong do, chi vE pha sach dia sin, ding
+0.110	0.362	0.265	chia ve dbi ve a nha ci.
+0.190	0.331	0.687	"Vi Khic, That sar" dong d6, chi ve lam tieu tan dat dai N
+0.113	0.310	0.760	cira cia 6ng ba cha me trudc,roi ve sau den vin nien moi ty mu
+0.112	0.267	0.251	KHAM THIEN GIM BI CAP

@@ -1,0 +1,34 @@
+0.216	0.920	0.572	bon ba o bin ngoai, gip nhieu canh tranh, trai gio dam suong, cing
+0.216	0.898	0.532	thuong phai doi chuy iin cho o, thich hop voi cong vifcngoai vu.
+0.275	0.853	0.398	Cung tu nir phi Hoa Quyen nhip cung no bgc
+0.271	0.833	0.513	Con cai doi dai voi nguoi khac se 6 the manh, tich cuc, thich
+0.216	0.810	0.572	canh tranh voi nguoi khac, cung wa Janh dao ngrdi khac, giao du
+0.216	0.788	0.572	ban be co chon Iura, thich ban be co nang luc, o tiang lop cao, co the
+0.216	0.767	0.572	ning dia vi cia minh Ien, doi voi ban be rat trung thanh, thich kitim
+0.216	0.743	0.572	tien, co tien se sing lip co nghiep ma khong tinh din hiu qud, thidh
+0.216	0.722	0.572	hop voi nhing nghie nghiep & noi ding dic, ndo nhiet, vi du cira
+0.216	0.700	0.572	hang bach hoa, khu resort, khu vui choi gial trl, nghe thust bieu
+0.216	0.678	0.572	dlen... Neu menh too lam in, mu6n kitim titn thubng phal giao t6
+0.216	0.655	0.569	thi tac: co nang tinh duc khd manh, doi hoi nhieu chuyen tinh giao，
+0.216	0.635	0.123	kha chi dong.
+0.275	0.588	0.416	Cung tir nir phi Hoa Quyin nhap cung quan l0c
+0.275	0.568	0.513	Con chi ua canh tranh, khong chfu thuan phin img Lanh le, co
+0.216	0.547	0.569	nhng Iuc, hoc gioi. lam viec tich cve vh cd no Iuc, yau clu cao d ban
+0.216	0.525	0.569	than, di liam d& thing tih, cing co the lam chi shng ip co nghitp.
+0.216	0.502	0.572	Minh tgo nin chi y otre khde con cai; thich vui choi dbo hoa & bin
+0.216	0.478	0.569	ngohi, khong mang vi nha; nhian vien cia menh tqo phin nhieu l
+0.216	0.455	0.569	ngubi co tal: menh tgo cang co the hop tic Jm an, thue nguoi lam，
+0.216	0.433	0.201	sur nghiep se thanh tuu.
+0.275	0.388	0.424	Cung tir nir phi Hoa Quyin nhap cung diin trach：
+0.271	0.367	0.517	Con cai nha ua phich I0i, hitu dong: se c6 quyin the, tuong
+0.212	0.345	0.576	Iai caing se mua tSu duoc bat dong san, caing co the kinh doanh lim
+0.216	0.322	0.572	in lien quan den bat dong san. Minh tao rit co duyin vGi ngudi
+0.216	0.302	0.572	khic gidi, neu co dio hoa se kha chi dong: menh tao ddi xir tot voi
+0.216	0.278	0.569	ngubi phoi ngiu, nhumng bi ap lurc. Menh tao ra ngoai na luc lam vifc，
+0.212	0.255	0.576	dugc khing dinh; neu hop tac lam an, se gip canh tranh nhumg c
+0.212	0.233	0.346	thanh qua; co the xuait ngoai tung hoanh.
+0.275	0.188	0.420	Cung tir nir phi Hoa Quyin nhap cung phic dic：
+0.271	0.167	0.513	Con chi co tai quan li tai chinh, biet kitm tien, ua su nghiep
+0.216	0.145	0.569	dau co, co si hoe chuyen sau; xem trong hurbng thu, kha pho truong.
+0.216	0.098	0.156	KHAM THIEN BI NGHE
+0.747	0.092	0.033	365

@@ -1,0 +1,34 @@
+0.305	0.919	0.390	Hoa Tinh, Linh Tinh, trong nghe nghitp oo the gip nhnifu tro luc. Cac
+0.308	0.897	0.213	15 hop Thien Phi o cung tai bech rhu
+0.344	0.877	0.351	• T6 hop “Tir Vi, Thitn Phi do bi inh habng cia Va Khic
+0.305	0.855	0.390	doc tga o cung quan lic, nin thich hop Lam vife trong linh vuc tail
+0.308	0.833	0.387	chirh, ttfn te hoie bsch ha, hoic lin quan voi nginh sieu thi bich
+0.305	0.813	0.026	hoa.
+0.344	0.791	0.351	•T6 hop "Thien Phi, Liem Trinh" co the lam vifc trong Iinh
+0.308	0.769	0.387	vc vin hoa gifo duc dia 6, mi thust thiet kE, hojc ih ngubi chiu
+0.305	0.747	0.223	trich nhitm thuc wE bo phin marketing
+0.346	0.727	0.349	• Thien Phi dbc toa thi vi cung quan Iic wo chinh difu, c6 thg
+0.305	0.704	0.390	trong cufc doi se co mot khoing thor gian Lm nghe tr do holc moil
+0.305	0.682	0.390	gloi bat ding sdns tuy se vi tinh chit cia t hde mnh thay doi logi cing
+0.305	0.662	0.390	vifc. nhumng vin gic lai dic tinh "pho ti va "ngwbi chiu trach nhitm
+0.346	0.596	0.156	Cung tai bach co Thii Am
+0.346	0.574	0.349	Thong thubng ngubi ta cho rang Thai Am Jasao chi ve nhan
+0.305	0.552	0.390	vien cing vu. c6 ioi trong chuyin thi ci: thuc ra d6 lh noi vE truing
+0.305	0.530	0.390	hop Thai Am tga cung mfnh, hon nia, trong tinh trang "Thien Co.
+0.308	0.510	0.387	Thien Luong" o cung tai bach, thuc ra Thai Am khong chi lh sao chi
+0.305	0.485	0.390	ve khoa cu, mi con doi bueu cho phut nu, trong mot so tinh trang
+0.305	0.463	0.390	cing dai bifu cho tin bec co lunu ding Chc t5 hop Thien Phi d cung
+0.344	0.421	0.351	•Thai Am dfc toa cung tiai bach, nflu o cung Hoi thi co the
+0.305	0.399	0.390	Iim nhing nghe nghitp nhur thay giho, lujt su, hofc lam vifc cho .co
+0.305	0.375	0.387	quan cong hay lan nhing cong vic ln quan den phip lust （nhu bo
+0.305	0.355	0.354	phin phu trach cac vin dE phip luit cia cing ti hay tip doin）.
+0.346	0.335	0.346	NEu Thai Am o cung Ti vi -Nhit, Nguyet phin boi" nen batl
+0.305	0.313	0.387	Joi ve cong chirc, nhung co co hoi khi Iin hogt ding trong lanh vuc
+0.305	0.291	0.390	Bidi ari hojc nghe thuat bifu dien nghe thujt len quan dein chir
+0.305	0.269	0.036	nghia.
+0.341	0.249	0.349	• Neu dic toa 6 hai cung Mio hofc Diu, trving hop Thai Am
+0.305	0.229	0.385	o cung, Diu nho Nhat, Nguyet dsc vi nen thich hop lam cing chirc，
+0.305	0.207	0.390	Joi ve thi cir, truing hop Thai Am o cung Mio thi vi "Nhit, Nguyet
+0.305	0.185	0.387	phin boi" nen thich hop lam cing vife vin thur va lhp ki hoach; neu
+0.305	0.163	0.387	them Van Xuong, Van Khic, thi co the thich hop voi nganh giai tri，
+0.667	0.113	0.021	219

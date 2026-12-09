@@ -1,0 +1,35 @@
+0.216	0.922	0.576	chit cia "sao" Hoa Loc, dE dura ra giai thich hop li nhat dong thai
+0.216	0.898	0.576	phin img cia tu Hoa Lic. Cac ban can phai biet, hien tuong tu hba
+0.216	0.878	0.576	ha dong thai phan img trong qui trinh cubc s6ing, do cing la tap tinh
+0.216	0.853	0.576	hoic goi la tao tac, nhung khong phai la khong co bieu hien nao truc
+0.212	0.832	0.212	titp quy va"s6 khong".
+0.271	0.788	0.387	6.2.2. H6a LOc Inim sinh］ Igi ty H6a Quyen
+0.271	0.745	0.520	Lic cung thi bach co sao Hba Loc Inim sinh］ Iai tu Hoa
+0.216	0.722	0.576	QuyEn, tinh trang nay co y tugng khdc voi truong hop cung tai bach
+0.212	0.702	0.584	c hai sao, mot sao Hoa Loc ［nim sinh）， mot sao khac Hda Quyin
+0.212	0.680	0.580	Inim sinhl: cang co y nghia khac voi truong hop c6 mot sao Hoa Loc
+0.212	0.658	0.576	Inim sinh）. con can cung khien cho mot sao khkc tu Hoa Quyin，
+0.216	0.637	0.576	Khong duoc vi thiy Hoa Loc va Hoa Quyin thi xem cac tinh hu6ng
+0.212	0.612	0.580	diu nhur nhau, hofc khong chi y dei "hinh pho" khdc nhau cia hal
+0.212	0.592	0.580	“sao" hoa, ma chi domn thulin tim hifu y tuong cia H6a Loc va Hon
+0.212	0.568	0.580	Quyitn, hode Hoa Loe vh tu Hoa Quyitn, dly caing Ia chch lufn dodn
+0.212	0.547	0.071	sai fam.
+0.268	0.523	0.528	Nguoi co Hon Loc ［n.&m sinh］ va Hoa Quyin ［n.am sinh］ o
+0.212	0.502	0.580	cung tai bach, co the noi la co ditu kifn tien thien rit tot. Ho dugc
+0.212	0.478	0.580	trol phi cho bin Linh kifim tfen, cho nen co the phat huy nghie
+0.212	0.455	0.580	chuyen mon, so truing dbc biet mot cach co hifu qud, con mo rong
+0.212	0.435	0.580	durgc pham vi hoat dong kieim tien: la vira co tinh chft ctia Hba Lfc
+0.212	0.412	0.580	vi vira co tinh chfit cia Hoa Quyiten, lly do dE phat huy trong Lanh
+0.212	0.388	0.584	vuc kieim tfen va doi nhin xir the. Con truing hop cinng mot sao Hda
+0.212	0.365	0.584	Loc Inim sinh） loi tu Hon Quyitn, la mang ning Iuc ra thuc hicn
+0.212	0.345	0.580	nguyfn vong. cang c ham y la, co nhieu con duing kitim tien. Diy
+0.212	0.322	0.580	Ia troi phi cho ditu kifn tot de thuc hien "gisic mong dep" cia minh.
+0.212	0.300	0.584	Menh tao biet tran quy va vin dung dugc nhing dieu kien ma ong
+0.212	0.278	0.584	Troi da hau dai ding phurong thirc bo ra tam Iuc de kinh doanh Iei
+0.212	0.255	0.584	the cia minh, cing c6 the chi co mot con duing kitm tien d6 la nghie
+0.208	0.232	0.587	co tinh chuyen nghiep nhung se phat huy het mi Nhumg dong thai
+0.208	0.212	0.587	tu hba se ban sang huong doi cung, cho nen menh tao vira biet kiem
+0.208	0.188	0.587	tin vio rit biet huong thu mui vi tieu xai tien （mang tinh chat cua
+0.208	0.167	0.587	H6a Loc Inam sinh］ ban sang hudng d8i cung）. Cin truring hop H6a
+0.208	0.145	0.584	Loc Inim sinh］ va Hoa Quyien ［nim sinh］ cing o cung tai bach, ho la
+0.494	0.098	0.301	TRUNG CHU TE VI DAU SO-TUCHOA PHAI

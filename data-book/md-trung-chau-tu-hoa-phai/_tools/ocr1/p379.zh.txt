@@ -1,0 +1,23 @@
+0.275	0.918	0.428	Cung tai bach phi H6a Khoa nhap cung phu mau：
+0.271	0.895	0.520	Thuonhap binh on, on dink, thich hop di lam huing luong, co
+0.212	0.873	0.580	the lam vife trong co ciu Jon, lam cong chirc hoic trong lanh vuc vin
+0.212	0.852	0.580	hoa gio duc. Hitu thio voi cha me, di dugc trubng b6i, caip tren
+0.212	0.828	0.580	xem trong: cing quan tam chim lo cho gia dinh cia nguoi phai
+0.212	0.807	0.052	ngiu，
+0.275	0.763	0.257	（4） Cung tai bach phi H6a Ki：
+0.212	0.588	0.580	thong. Si chidim Jot ich cia nguoi khhc, khong chiu thua thiet. tai vgn
+0.219	0.565	0.569	khong phai luc nho cang thujn buim xubi gid, de vi tien bac ma xay
+0.216	0.545	0.572	ra song gid. Cuoe sding gida vg chiong khong duoc hoa hop, ngudi
+0.216	0.520	0.190	phoi ngiu hay ghen.
+0.275	0.475	0.409	Cung tai bach phi Hoa Ki nhap cung huynh de：
+0.275	0.452	0.517	Anh chi em khong ro ring ve viin dfe tfen bac, de vi anh chui
+0.216	0.430	0.572	cm. mi pha tai: bon be vay muomn se khong tra. Sinh kf gia dinh d& bi
+0.216	0.410	0.572	Ihieu hut: Lm an dau tur kho thu lot: cong vifc hay su nghiep phat
+0.212	0.385	0.580	trien khong thufn lot: kho dugc cip Irin trong dung de bot, ning
+0.216	0.363	0.576	do: nen dua vio nghit nghitp chuyen mon mi muu sinh hay kinh
+0.216	0.343	0.364	doanh, khong nen hop tic voi nguoi khic.
+0.279	0.298	0.383	Cung tai bach phi H6a Ki nhip cung phu the：
+0.275	0.275	0.513	Thich hop di tam hubng luong, liam an diu tur kh6 thanh，
+0.216	0.185	0.576	quan he hon nhan khong duoc hanh phic, gitra vo chong hay oin
+0.216	0.165	0.105	Irich nhau.|
+0.494	0.098	0.297	TRUNG CHAU TE Y DAE SO-TI HOA PHAI

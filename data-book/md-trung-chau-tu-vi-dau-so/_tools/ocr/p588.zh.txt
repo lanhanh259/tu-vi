@@ -1,0 +1,27 @@
+0.290	0.932	0.016	n
+0.324	0.878	0.383	Nesti ioh dng 7, dsi mefah cung Thes.
+0.325	0.859	0.088	Aoe Tede
+0.326	0.844	0.363	Nedi fh hdng 1Q, tn mdah ous fte
+0.267	0.815	0.043	MAG
+0.721	0.806	0.043	TeP
+0.271	0.720	0.041	DAN
+0.476	0.657	0.082	H 226
+0.201	0.606	0.170	•Nguyen vin
+0.207	0.583	0.231	墓造左右，八座之尊.
+0.203	0.560	0.372	Mi phing Ta Hinu, Bat Toa chi ko.
+0.201	0.533	0.154	•Dich nghia：
+0.203	0.509	0.637	Cung MA gAp Ta Phu, HEnu BA, Bat Toa La chd vE b eey
+0.201	0.484	0.128	-Chigiki：
+0.201	0.459	0.665	Ta Phu, HGru Bat nhhp mieu b chc cung Thin, Tua, Se, l
+0.119	0.434	0.441	La cung "Ti MgY'.（Xem hinh 225.226）
+0.197	0.385	0.175	•Nguyen vin：
+0.205	0.361	0.433	在抽繁膺相，右码乘會，一坐富貴跟金，
+0.201	0.335	0.665	Ta Phy Tke Phi Tueomg Hicu Bt Lei hfi, mhat a pi p
+0.197	0.312	0.160	- Didh nghia：
+0.199	0.286	0.670	Ta Phu, TG Vi. Thitn Phod, Thitn Tudng os Hinw B k6
+0.118	0.261	0.470	hop: chd ve mot din phi quy song kokn.
+0.197	0.239	0.131	•Chi gili：
+0.197	0.211	0.624	CAp Hbe Tireh, H6o Ki soung phs, thi ket cuc Lhdeg a
+0.195	0.166	0.175	•Nguyea Vin：
+0.202	0.139	0.291	右弼常膺丽富，财富双费
+0.198	0.110	0.483	Hnu BAt Tie Pali afng auong, tii uon sowg id

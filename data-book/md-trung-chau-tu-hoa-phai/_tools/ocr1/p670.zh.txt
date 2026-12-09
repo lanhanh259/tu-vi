@@ -1,0 +1,36 @@
+0.212	0.918	0.576	dinh luan ngubi phoi ngau co thinh tru, co nang Iuc hon menh chi：
+0.212	0.893	0.576	du them vao cac sao khac trong cung. cung khong cich nao dura ra
+0.212	0.873	0.576	kit lusn nguoi phoi ngau lia tro luc hay tra luc dos vGi menh chi. Cic
+0.212	0.853	0.576	ban deu biet, co tur hoa ［nam sinh］ o ba cung menh, tai, quan la ngudi
+0.212	0.830	0.576	c cich cuc cao va cing co the vit va nhieu; nhumng co mot dieu ma
+0.212	0.808	0.576	cac ban co the khong biet, do la can cung phu the phi ti hba nhap ba
+0.212	0.785	0.576	cung menh, tai, quan cia thien ban, la nguoi phoi ngau co ban lanh，
+0.212	0.765	0.580	cach cuc kha uru tui va cao hon menh chi. Khong the chi chn cir cung
+0.212	0.742	0.580	phu the co Tir Vi thi co the dua ra dinh luan, vi Tir Vi co the chi la
+0.212	0.718	0.580	"thiy tuong"， tic chi la "trong giong nhur vay" ma thoil Cing cing
+0.212	0.697	0.576	Ia cung phu the co Tir Vi, nhung cich vg chong xir sur vsi rhau, ca
+0.212	0.677	0.576	rinh va ban Linh caa nguoi phoi ngiu, v.v..， deu co the khdc nhau
+0.216	0.652	0.576	tay theo minh bin; hai ngubi soing voi nhau hoa hop hay thuimg
+0.216	0.632	0.572	tranh chi nhau, v.v.. lh nhing ditu khong the chi chin cir vho Tir Vi
+0.216	0.608	0.576	ma dura ra dirh lujn khai quat toin bo dugc. Cho nen d5i voi chc
+0.216	0.585	0.572	cung luc thin khdc, phuong thirc lusn dodn cang tuong tur nhu
+0.219	0.563	0.569	phuong phap nily, nhat dinh phai xem xet hien tuong tG hoa Jcan
+0.216	0.542	0.576	cungl nhap chc cung minh, tai, quan cia thien bin, moi co the dua ra
+0.216	0.522	0.093	dinh luan！
+0.275	0.478	0.435	8.1.5. Mot s6 vin at khac cin chi & lic lugn doin
+0.275	0.432	0.513	Chc cung tam phuong th chinh cia cung menh （tic cung
+0.216	0.412	0.572	menh, cung tai bach, cung quan loc, cung thien di） img nghifm trong
+0.216	0.388	0.572	cuoc sing thuc tt, la nhimg sur tinh ma mbi ca nhan se phai dsi difn，
+0.216	0.365	0.576	co tinh quy lust cia ching, nhug khong nhit thiet se thu hit sur chi
+0.216	0.345	0.572	y die biet cia bon, caing khong nhit thiet oe sinh ra anh huimng 16m
+0.216	0.322	0.290	gi neu khong c tir hoa khoi dong.
+0.271	0.302	0.517	Menh bin si theo su thay doi cia thoi gian ma luru chuyin，
+0.216	0.280	0.572	ldc 10 nim cia dai van thir nhat kat thic thi bubc vao dai vin thir
+0.216	0.258	0.576	hai, luru nien caing la het mot nim roi loi den mot nim khac cir the
+0.216	0.235	0.572	ma chuyen dong theo su vin hanh cua trbi dhl. Lay nam, thang
+0.216	0.212	0.576	ngay, gic sinh r di dinh menh ban, la thubc ve “hitin turong"c6
+0.216	0.190	0.572	dinh, khong thay dsi, c6 nhan goi la "thiy tuong”. Cac nhi Dsu st
+0.212	0.168	0.576	Tam Hop phai khi luan gisi menh van phan nhieu thuong tip trung
+0.212	0.147	0.572	vao phian "thiy turong" nay. dieu tam dac ciing kha nhieu, va cing la
+0.216	0.102	0.152	KHAM THIEN BINGHI
+0.747	0.093	0.030	672

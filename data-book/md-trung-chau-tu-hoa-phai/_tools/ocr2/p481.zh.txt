@@ -1,0 +1,33 @@
+0.308	0.919	0.210	4.16. HINH PHO CUA VAN KHGC
+0.346	0.877	0.223	4.16.1.Y tugng ci bin cia Vin Khic
+0.349	0.833	0.064	GiGi thieu：|
+0.346	0.811	0.346	Van Khiic la sao tai nghe, thufc tinh nga hanih la am thiy.
+0.308	0.791	0.385	cho nin bao gom tai nghe, khitu tai, tifn bac, tinh cim deu c6 tinh
+0.305	0.769	0.390	chit nhu va co tinh chat Iru thing, Truong hop Van Khic tpa thi
+0.305	0.747	0.390	cung minh, menh tao rat co duyin voi nguil chung quanh, tim tur te
+0.305	0.726	0.387	nht ngoai trir tinh chat da sfiu ds cim, con nhu nhurps, thitiu quyet
+0.308	0.704	0.387	dodn. Vin Khic c6 thien huing khbog theo con duing khoa ci, ma
+0.308	0.682	0.387	ding thl nghe de tim cing dank cing co khfu tal, so tnubng hit
+0.308	0.660	0.069	xudng. w.w-.
+0.346	0.616	0.346	Rit co khifu thiim mi, nghe thuft, co khiu thi, van chuong
+0.308	0.594	0.385	khud tok, co thien hudng o Inh vuc vin hoc. vin nght phi chinh
+0.305	0.572	0.387	thong, bao gom ch thin hos, triet hos, huyin hos, son gito, minh li
+0.305	0.551	0.318	hoc. Nhumg vi tinh chat nhu. nen tim trang hay thay doi.
+0.346	0.505	0.346	Vin Khuc va Vin Xuong cung la sao thuyc he gio: thong
+0.308	0.485	0.385	thuing tinh chlt cia sao he gib lh bifu hifn v6i tfe 40 nhanh. Cho
+0.308	0.463	0.385	nen ngubi co Vin Khic o cung mfnh khh min clm vE phuong difn
+0.308	0.439	0.385	tinh cimn, da tinh nlhung khong chuyen nhat, thich nghien ctru cic
+0.305	0.418	0.387	viin de hoe bia, nhumg Lyi bi cfc viin de niy dinh vio, cho nen cufc
+0.308	0.397	0.292	doi thur bi nhifu chuyin bim chst khong b6 ra dupc.
+0.344	0.375	0.067	Hinh thai：
+0.346	0.354	0.346	Nam menh tusih t6, hoi co chat mii phiin son; nir menh thi
+0.305	0.330	0.313	mi thanh muc tu, voe nguoi thon thi, co khi chit mi ni.
+0.344	0.308	0.074	Vitn dia ii：
+0.346	0.288	0.346	Nha hit, san khiu bifu diln nghe thuit. phing trien lim, hi
+0.308	0.266	0.385	vien, tnuyEn thong, toa soan, tap chi, nih xust bin, d6 co, vit phim
+0.308	0.242	0.385	tinh xio, cura hang so quin via d6 trang sikc, thoi trang , tham mi
+0.305	0.221	0.100	vien, truong hoc.
+0.346	0.199	0.121	Kien lip quan niem：
+0.346	0.178	0.346	Van Khic va Van Xuong Ih chp sao dol, nihung Van Xuong
+0.305	0.133	0.079	THIEN COLIAN
+0.664	0.128	0.023	481

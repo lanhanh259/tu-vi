@@ -1,0 +1,37 @@
+0.125	0.933	0.741	shump noan bi cAc tinh he deu la ket chiu lao tAm,phai vat va ndi
+0.125	0.910	0.505	nAnp kinh doanh IAm an pap nhifu tranh chaip.
+0.189	0.889	0.681	（ung su nghitp &ap"Thien D6ng, Thai Am"， ma Thien D6ng
+0.123	0.862	0.743	Hon ki chu vi vui ve ma lai khong vui ve, co phdc ma khdng hudng
+0.123	0.839	0.743	ann difiu nay caing hurong img vti tinh chat cua cfc sao d cunp
+0.123	0.814	0.053	menh
+0.189	0.793	0.676	Ccung DAn unu hom t cung Than, vl Thai Durong d cung vurmg.
+0.187	0.747	0.684	“Thai Durong, Thien Luromg" d6ng d6 & hai cung Mio hokc
+0.119	0.722	0.750	DAu. Thdi Durmg Hda l.fc At se Bep Kinh Duong hokc Kinh Duong.
+0.121	0.700	0.746	Pa la hoi chieu; cung tai bach la Thai Am dbc tpa; cung su nphltp
+0.119	0.677	0.448	munm "Thien B6ng. Cy M6n" nhap cung.
+0.185	0.653	0.686	S voi "Thai Am, Thien Luong" dong do d hai cuny Mio
+0.119	0.627	0.749	hokc Dau, cung la Hoa Loc ma khac nhau rat xa. Chi yeu la do Thai
+0.121	0.604	0.745	Am d cung tai bach, Thai Am lac ham thi tai kho tu. cho nen d cung
+0.119	0.581	0.306	Mio khang bang tcung Hoi.
+0.185	0.555	0.682	Nhumg toan bo cac tinh he co sAc thai phuc vu.ma con co
+0.119	0.532	0.749	danh lom, vi vay rat nen dya vao "phic Bm" de nang cao ten tu6i.
+0.119	0.506	0.748	Bao 8om danh hieu hoc vi, dugc nhieu ngubi biet tiehg d noi lam
+0.119	0.482	0.748	viec, cho den viec duoc nhieu ngubi co tieng tam nang do, neu
+0.119	0.460	0.257	khong se d& chudc d6' ki.
+0.185	0.435	0.684	Neu thanh cach "Duong Luong Xuong Loc"， thi rat thich hop
+0.119	0.410	0.747	nghien ctru hoc thuat, cuoc dbi se co ngubn tin tal vao khang
+0.119	0.387	0.374	ngimg nhu nubc nhb ma chay dai.
+0.185	0.340	0.686	Thai Duong doc toa, Hba L6c d hal cung Thin hoic Tuat；
+0.119	0.316	0.747	cung tai bach la Cu Mon, co the hbi Loe TEn, thanh cach "Loc tring
+0.119	0.292	0.752	ditep"： cung sur nghiep muon "Thien Ddng, Thien Luong" nhap cung，
+0.121	0.269	0.478	ma Thien D6ng Hoa Ki. co L6c T8n d6ng d6.
+0.187	0.243	0.682	Toan bo cac tinh he rat vuong tai l6c, nhumg Thai Duomg.。
+0.118	0.220	0.232	“Thien La, Dia Vong"
+0.338	0.220	0.529	• tuy dbi ngubi tien trien 8n dinh, nhung van
+0.120	0.197	0.266	Nio tranh lao tam lao lurc.
+0.187	0.174	0.682	Cu Mon d cung tai bach cd "Bao IOc tring diep"， ruy chi ve
+0.121	0.150	0.747	Phu va duor nguroi ngowi qubic （hay ngubl d phurong xa） &lup da hay
+0.121	0.127	0.746	ung ho.nhumg vin khd tranh phai lao thm, va vat va nol nang. Dieu
+0.121	0.105	0.737	nay ctn hep vti ttnh chat cia Thien D6ng Hoa Ki b cung au nghiep.
+0.121	0.059	0.035	76
+0.455	0.059	0.414	TRUNG CHAU TU VI BAU BO - TAM HOR PHAI

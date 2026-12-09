@@ -1,0 +1,57 @@
+0.211	0.938	0.121	-Chugiai：
+0.209	0.916	0.665	"Kiep. Khong" la chi Dia Kiep va Dia Kh6ng，"sat tinh" tirc tir
+0.127	0.895	0.099	sat tinh.
+0.135	0.853	0.105	DIEN TRACH
+0.292	0.852	0.125	TI BUNGHIEP
+0.454	0.852	0.140	NGO GIAO HON
+0.643	0.853	0.129	MUI THIEN DI
+0.819	0.854	0.045	TIIAN
+0.136	0.841	0.097	Cy Mbnhinh
+0.322	0.839	0.154	Litn Triak hinh （Loe）
+0.509	0.839	0.131	Thiln Luromg wremy
+0.692	0.842	0.101	Thlr sat midi
+0.324	0.826	0.133	Thitn Tuteg wuomg
+0.131	0.784	0.090	PHIC DIC
+0.271	0.781	0.041	THIN
+0.308	0.780	0.086	vidu2：
+0.692	0.783	0.078	TATACH
+0.828	0.783	0.041	DAI/
+0.133	0.771	0.117	Tham Lg mitu
+0.694	0.772	0.113	Thien pdna blok
+0.322	0.763	0.197	No menh sinh nam Gitp
+0.131	0.713	0.078	PHU MAL
+0.267	0.711	0.043	MAO
+0.376	0.716	0.253	Chi ve aube ao hutmg phuroe
+0.690	0.713	0.084	TAI BACH
+0.819	0.713	0.047	THIAI
+0.131	0.700	0.092	Thdi Am hdm
+0.690	0.699	0.146	vo Khic male （Kha）
+0.129	0.642	0.055	MPNH
+0.271	0.642	0.136	DAN HUYNH DE
+0.456	0.642	0.123	SUU PHU THI
+0.651	0.640	0.099	TI TGNE
+0.830	0.642	0.039	HOI
+0.129	0.629	0.078	TeVimd
+0.320	0.629	0.095	Thifn Ce ham
+0.503	0.629	0.107	Pal Oulnmitu
+0.690	0.629	0.115	Thai Duong ham
+0.129	0.616	0.109	Thile Phs mifu
+0.127	0.603	0.060	LAe Tbn
+0.454	0.564	0.084	H. 150
+0.201	0.517	0.165	- Nguyin van：
+0.209	0.493	0.261	紫微天用，全依辅弼之功.
+0.207	0.472	0.411	Tue Vi thien phii, todn y Phy Bat chi cong.
+0.199	0.448	0.150	- Dich nghia：
+0.201	0.424	0.674	Tir Vi, Thien Phi toan dua vao cong lao cia Ta Phu, Hiru Bat.
+0.201	0.401	0.121	- Chi giai：
+0.203	0.377	0.671	Day la nbi Tir Vi hoac Thien Phi, chir khong phai Ti Vi va
+0.123	0.354	0.244	Thien Phi dbng cung.
+0.199	0.307	0.167	-Nguyen van：
+0.203	0.286	0.339	紫府网富无养婆，甲人車福蜂身.
+0.201	0.261	0.657	Tit Phii ding cung wd sAt tdu, Giap nhan hudng phiic chung than.
+0.197	0.238	0.152	- Dich nghia：
+0.199	0.214	0.674	Tir Vi va Thien Phi dong cung khbng BAp sat tinh, ngubi sinh
+0.119	0.193	0.598	nam CiAp dugc hurbng phubc eu6t dbi. （Xem hinh 151）
+0.197	0.169	0.123	- Chi giki：
+0.201	0.146	0.674	O aby cing lly trrbng hop dupc LAc TOn cung bay den la tol.
+0.476	0.084	0.396	TRUNG CHAU TO MI BAU BO-TAM HOP PHAI

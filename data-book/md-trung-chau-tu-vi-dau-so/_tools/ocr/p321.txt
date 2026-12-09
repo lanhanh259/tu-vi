@@ -1,0 +1,35 @@
+0.138	0.937	0.577	trọng và ùng hộ, có thể trở nên giàu có, hoặc phát phúc.
+0.214	0.914	0.643	Thiên Tướng có Tử Vi đồng độ, càng chủ về có địa vị cao,
+0.138	0.892	0.255	được người ngưỡng mộ.
+0.211	0.871	0.643	Thiên Tưởng có Vũ Khúc đồng độ, chủ về ở nước ngoài được
+0.136	0.849	0.236	nguồn tiền tài bất ngờ.
+0.211	0.826	0.643	Thiên Tướng có Vũ Khúc và Phá Quân vây chiếu, chủ về ít
+0.136	0.804	0.717	duyên với người dẫn đến thành bại bất nhất, nên nhẫn nại sáng lập
+0.136	0.782	0.253	sự nghiệp hay giữ nghề.
+0.209	0.759	0.647	Thiên Tướng không nên có Địa Không, Địa Kiếp, Đại Hao,
+0.136	0.738	0.719	Kiếp Sát hội chiếu; nếu không sẽ chủ về gặp nhiều sóng gió, trắc trở
+0.133	0.715	0.719	ở nơi xa. Nếu có Kinh Dương, Đà La, Hoa Tinh, Linh Tinh, Thiên
+0.136	0.694	0.717	Hình hội chiếu, thì chủ về ở nơi xa dễ bị họa, bị tiểu nhân hãm hại; có
+0.133	0.670	0.505	sao cát hóa giải, cũng chủ về ít duyên với người.
+0.209	0.626	0.187	(12) Thiên Lương
+0.209	0.604	0.633	Thiên Lương thủ cung thiên di, ở nơi xa được người kính nễ.
+0.209	0.581	0.645	Nếu độc tọa ở hai cung Tị hoặc Hợi, hoặc ở cung Thân có
+0.136	0.559	0.719	Thiên Đồng đồng độ, chủ về ở nơi sinh ra chi chủ về bôn ba vất vả,
+0.136	0.537	0.719	không bằng đi xa ở tha hương, thì trái lại, sẽ phát phúc. Rất ưa được
+0.136	0.515	0.719	Hóa Lộc, Hóa Quyền, Hóa Khoa hội chiếu, chủ về ở nước ngoài có
+0.136	0.492	0.283	thể thành danh lập nghiệp.
+0.209	0.469	0.645	Thiên Lương thủ cung thiên di ở Ngọ, cũng ưa đi xa, nhưng
+0.133	0.448	0.719	Thiên Lương mà ở cung độ này thì dê bị tiểu nhân đố kị; không nên
+0.133	0.424	0.721	cố xuất đầu lộ diện, cũng không nên phê bình sai lâm của người
+0.133	0.404	0.062	khác.
+0.209	0.381	0.645	Thiên Cơ và Thiên Lương cùng thủ cung thiên di, chủ về có
+0.136	0.358	0.717	nhiều cơ hội đi xa, nhưng ở bên ngoài sẽ gặp nhiều biến động, khiến
+0.136	0.337	0.419	mệnh tạo bất an, không bằng ở quê nhà.
+0.209	0.315	0.647	Thái Dương và Thiên Lương đồng độ, chủ về thành danh ở
+0.136	0.292	0.721	quê người; thích hợp theo ngành y dược, pháp luật, kế toán, hoặc
+0.136	0.270	0.222	nghiên cứu khoa học.
+0.211	0.249	0.645	Nếu Thiên Lương và Hóa Kị đồng độ, chủ về xuất ngoại sẽ bị
+0.136	0.225	0.721	nhiều điều tiếng thị phi; nếu lại gặp tứ sát tinh hội chiếu, xuất ngoại
+0.136	0.202	0.526	sẽ có tai họa, còn chủ về bị tiểu nhân ngầm tổn hại.
+0.133	0.112	0.043	324
+0.472	0.117	0.384	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

@@ -1,0 +1,37 @@
+0.207	0.938	0.647	Ti Vi co Hoa Tinh dong do, lai hoi Kinh Duong, Da La, Dia
+0.131	0.915	0.725	Khong. Dia Kiep, Dai Hao, chi va de xiy ra hba tai. Vi vay lic cung
+0.131	0.892	0.723	dien trach cua luru nien gap Ti Vi va Hoa Tinh dong do, lai hoi Luu
+0.131	0.871	0.725	Duong hay Luu Da thi cang phai can than ve nha & hoac noi lam
+0.131	0.847	0.727	viec, hoic nha cira dat dai cia ban than co nguy co xay ra hoa hoan.
+0.131	0.824	0.725	Day la vi du ve phuong phap luan doan phoi hop gita thien ban va
+0.131	0.802	0.517	nhan ban, cac truong hop khac cir vay ma suy ra.
+0.205	0.780	0.653	"Tir Vi, Pha Quan" dong do. gap Kinh Durong, Da La, H6a Ki，
+0.129	0.757	0.501	chu ve vi dia san ma xay ra bat hoa, tranh chap.
+0.207	0.714	0.138	（2） Thien Co
+0.207	0.689	0.649	Thien Co thu cung dien trach, chi ve khong gitr duoc dat dai
+0.131	0.666	0.727	nha cura cua ong ba cha me, nhung co the tu mua, Thien Co Hoa Ki
+0.131	0.644	0.725	thi cang ding （luc dat dai nha cira cia ing ba cha me tieu tan, tinh
+0.129	0.621	0.727	chat tu mua nha cira hoi thay doi, tirc la dia san cu khong con, moi ty
+0.131	0.599	0.725	mua dia san moi, vi vay khi cung didn trach cia luru nien gip Thien
+0.131	0.576	0.727	Co Hba Ki thi phai luru y, co the menh tao chuyen doi nha & hoac noi
+0.129	0.554	0.107	lam viec）.
+0.207	0.531	0.649	Thien Co Hoa Ki d cung dien trach, tu mua nha cira cing
+0.131	0.509	0.727	khong gitr dugc lau; khong co Hoa Ki, thi chi ve hay thay doi，
+0.129	0.487	0.195	chuyen doi cha d.
+0.205	0.464	0.653	"'Thien Co, Thai Am" thu cung dien trach, tinh chat cia t6
+0.129	0.440	0.727	hop tinh he nay khong dugc on dinh,vi vay cing chu vE nha cira lic
+0.129	0.417	0.727	tang lic giam, hoac lic mua liic ban. Gap cac sao phu ta cat thi tuy
+0.129	0.396	0.727	nhieu thay dbi nhumg ban than menh tao van co nha cira; neu gip
+0.129	0.373	0.622	cac sao sat, hao, Dia Khong. Dia Kiep thi khong co nha cira.
+0.205	0.352	0.651	"Thien Co, Cu Mon" dong do.gip sat tinh, Thien Hinh, Dia
+0.131	0.328	0.723	Khong. Dia Kiep. Dai Hao, thi vi nha cira ma xay ra bat hoa, tranh
+0.129	0.305	0.725	chaip. Truong hop d cung Mao thi cha me co dia san, d cung Dau thi
+0.131	0.282	0.107	khong co.
+0.205	0.261	0.649	"'Thien Co, Thien Luong" dong d6, chi vE den vin nien moi
+0.129	0.239	0.723	co the mua them nha cira. Truoc van vin nien khong nen mua nha
+0.129	0.216	0.723	cira dat dai. Nhumg neu co Loc Ton, Thien Ma dong d6 voi Thien
+0.131	0.194	0.721	Luong, va xung chieu Thien Co, thi nen mua them nha cira dat dai d
+0.129	0.170	0.435	nubc ngoai （hoic o noi xa）， co the loi lon.
+0.207	0.149	0.645	Thien Ca lac ham, thi cung dien trach, nha d khong yen tinh，
+0.129	0.105	0.234	KHAM THIEN GIAM BI CAP
+0.801	0.100	0.043	365

@@ -1,0 +1,29 @@
+0.216	0.920	0.576	di nghich, thi cung menh cia dai vin hay cung tai bach cia dai vin
+0.212	0.897	0.576	cing deu tiep nhan Hoa Loc ［nam sinh］ o aai van thir ba, Hoa Loc
+0.212	0.875	0.580	Inam sinhl phit dong o cung phu the cia thien ban, day thuing Ia
+0.212	0.853	0.208	hien turong ket hon s6m，
+0.271	0.830	0.520	（6） Nhung vi Hoa L8e d cung phu the ching phai la “nga
+0.212	0.808	0.580	cung"， nen khi bi Hoa Ki dEn xung hay c6 Hoa Ki nhap oung, se de
+0.212	0.785	0.580	bi truing hop song tring da kich, cho nin ngwii co kit cau dang nay
+0.212	0.765	0.580	da co cau chuyen tinh oanh oanh lift liet, day nu cubi va mude mh.
+0.212	0.743	0.182	vi cing se d iihon.
+0.219	0.583	0.569	iri cio Hoa LAc vh Hoo Ki khong thich dang. nen khi mang cudc doi
+0.219	0.563	0.528	minh ki thdcd ngubi phdi nghu, thuimg thuing he oe thit vong.
+0.271	0.542	0.520	（2） Hoa Loc chi vt tinh, cho nen thong thurbng oe rlt iran quy
+0.216	0.518	0.576	nguoi phbi ngiu: nhung khong nhit dinh nguei.phbi ngiu se doi xir
+0.216	0.495	0.580	tot voi menh too, cang khong co nghia la se khong Ii hon: 16 hop sao
+0.216	0.472	0.576	o cung phic dirc phai di cht tuing thi moi c the "dlu gluing cai
+0.216	0.450	0.238	nhau cudi giuing hoa hop".
+0.275	0.427	0.517	（10） Cung phu the lh cung vi khi sti cia cung thien di, khong
+0.216	0.403	0.576	nhug co nhitu co hoi xuat ngooi, dong thoi con chi ve cinh ngo
+0.216	0.383	0.576	gip phai c bin ngoii rft da dang, hon nia lic & ben ngoai, cach suy
+0.216	0.358	0.297	nghi cua nguoi nay rit phong phi.
+0.271	0.335	0.520	（I） Cung phu the caing Ia cung vi bitu hifn cia cung phic
+0.216	0.315	0.576	djrc, thuring thuong nguai c Hon Loc d cung phu the, ho c6 cach
+0.216	0.292	0.576	tieu Khitn gisi tri rit tinh tt, c6 himg thi va so thich da dang, ma
+0.216	0.268	0.517	nhirng st thich niy thuing thuong phai tieu xai khong it tien.
+0.275	0.248	0.517	（12） Vi bin than Hon Loc （nim sinhl co nhimg lurc tic dong
+0.216	0.225	0.576	ki tren, nen ldic cung phu the lai tr hoa, thi ho cang ra stic truy tim
+0.216	0.202	0.416	tinh yfu, thuing thurimg se co nhfeu chuyen tinh.
+0.275	0.157	0.513	Ngubi ta thuing noi "say roi moi biet ruou la nang, yeu roi
+0.223	0.135	0.565	moi bict tinh ia trong". c6 the noi ngubi cung phu the co H6a Loc

@@ -1,0 +1,35 @@
+0.275	0.920	0.513	Vo chong menh tao vi nguyen nhnan sinh li hoic tam li ma
+0.216	0.898	0.569	khong sinh con, cung co hien tuong co sinh nhung kho duong. Con
+0.216	0.877	0.569	chi co tinh y lai, lic nho deo dinh cha me, sur nghitp phat tritin khong
+0.216	0.853	0.572	thuan loi, thanh tich hoc tap knong dugc tot, tinh cam khong thuan
+0.216	0.832	0.572	Ioi, nen kit hon muon. Menh tao sau ket hon, de co dao hoa phien
+0.216	0.812	0.569	phic, de co hai Din hon nhan; ban thin co tinh nhan & ben ngoai，
+0.216	0.787	0.572	nhung cuoi cung ching co kit qua; doi tuong dao hoa thuong da ket
+0.216	0.765	0.572	hon, doi tuong giao du o thang Iop khong cao; kh6 kit hon; ben ngoai
+0.212	0.742	0.576	co quian he i chung rhu vg ching, hose va ching khing co dani
+0.216	0.720	0.572	phan chinh thirc; khong the hop tac. Nam menh thuimg co quan he
+0.216	0.698	0.572	dio hoa voi phu nir di co ching hoje ding su: con chi kho nuoi. Neu
+0.216	0.677	0.572	cung phu the chuyin phi Hoa Ki nh@p cung tir nd, doi tuong lam nhi
+0.216	0.653	0.572	phong la nguoi da ket hon; sinh hoat tinh duc khong hoa hop. Menh
+0.216	0.632	0.368	tao khong nen hop tac lam an, se co nguy co.
+0.275	0.587	0.197	Cung tir nGr tur H6a Ki：
+0.275	0.565	0.513	ft con chl, con chi khb nubi duong, sinh de khong duroe thuin
+0.216	0.542	0.569	Ioi, di bi luu sin, hoke phai sinh md; tam trang cia con cai khong Gn
+0.216	0.518	0.569	dinh, thicu tur tin, tinh thang than nen lot ndi de Jam nguor khdc bi
+0.216	0.495	0.569	ton thuong, nhung c tinh therong ngubl, cang quan tam lo lang cho
+0.216	0.475	0.572	ngudi khkc. Minh tao it co dho hoa, hoi kh6 ket hon, clng khd co
+0.216	0.452	0.572	nguti yeu; neu giao du voi ngudi khdc gidi thuing se bi pha tal：
+0.216	0.428	0.572	cudc song gia dinh khing dugc yen Gn; sau ket hon neu co tinh nhan
+0.216	0.407	0.569	o ben ngoai, thuing khong Iau, khong gio dugc, md con bi pha tai，
+0.216	0.385	0.572	8Mp phien phirc, rdc rSi. （Xin xem them muc lien quan trong chuong
+0.212	0.363	0.030	⑥
+0.279	0.320	0.364	Cung tir nir phi Hoa Ki nhap cung tai bach：
+0.279	0.297	0.509	Con cai it ban be, khong gioi giao luru voi nguoi khac, tinh
+0.216	0.277	0.572	thang than, noi khong Iua loi nen de gay ro tranh cai, it ban be, tinh
+0.216	0.253	0.572	cam khong thusn loi, ma thurong theo duGi tien bac, vi tien ma bon
+0.216	0.232	0.572	ba, it hurong phubc, tam thian khong yin 6n. Con cai se phung duing
+0.216	0.208	0.572	menh tao. Menh tao khong nen hop tac lam an voi ngubi khac, kiem
+0.219	0.187	0.569	khong dugc tfen, de bi pha san, sip tiem; dau tu 16 v6n ma con gip
+0.216	0.167	0.572	chuyen khong vui, pham tai ach tieu nhan, t6n tai, hao tai vi ban be
+0.216	0.143	0.572	thuing co quan he dio hoa trao doi bang tien bac; nir mgnh de lam
+0.216	0.095	0.033	370

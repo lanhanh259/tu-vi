@@ -1,0 +1,36 @@
+0.209	0.938	0.255	-"Vi Khic, Pha Quan"
+0.209	0.916	0.645	"Vi Khic, Pha Quan" dong do d hai cung Ti hoic Hoi, co
+0.135	0.894	0.721	nhan doi vai ket cau nay chang df cao, ma con co thuyet "Vi Khic，
+0.136	0.872	0.721	Pha Quan kho quy hien”（武曲破军难贵显Vii Khiic Pha Quin nan quyj
+0.136	0.849	0.719	hien）， quan diem nay co quan he vai thuyet "Vi Khiic d cung nhan
+0.136	0.826	0.719	phan nhieu lam nghe thu cong”（武曲闲宫多手艺 Vii Khic nhin cung
+0.133	0.804	0.130	Aa thii nghe）.
+0.207	0.781	0.647	Pham nguoi "Vi Khic, Pha Quan" dong d cung menh, phan
+0.133	0.759	0.723	nhieu wa nghien ciru ki nang chuyen mon, di hoi hop vai Loc Ton，
+0.133	0.735	0.719	Hba Loc, Vin Xuong, Vin Khic, cing it luru y tri thirc chuyen mon
+0.133	0.714	0.719	ve lanh vuc tai chinh kinh te, quyet khong theo con duong Iom ma
+0.133	0.692	0.721	chi lam nhimg cong viec thong thuomg. Neu cung menh co sat tinh
+0.133	0.669	0.474	dong d6, thi nen co tay nghe kheo dE an than.
+0.207	0.646	0.647	Trong xa hoi c6 dai, nhat la trong thoi dai khoa cir, nguori co
+0.133	0.624	0.721	tri thuc chuyen mon va tay nghe kheo, thong thuong dia vi xa hoi
+0.131	0.601	0.723	khong cao. Vi vay co thuyet "kh6 quy hien". Ngay nay, neu cung
+0.131	0.578	0.723	menh hoi hop voi cac sao phu ta, hoac gip Hoa Loc, Hba QuyEn，
+0.131	0.555	0.723	Hba Khoa, thi co kha nang la nhan tai chuyen nghiep dat toi dinh
+0.133	0.533	0.719	cao, nhur ki su, giao su khoa ki thuat, giao sur tai chinh kinh te, chi
+0.133	0.511	0.721	quan bo mon tai chinh kinh te,v.v... Di gap sat tinh, cing cd the
+0.131	0.488	0.370	dya vao nghe nghiep ma muu sinh，
+0.205	0.468	0.651	Thong thuong, ngudi "Vi Khic, Pha Quan' thi menh khong
+0.131	0.443	0.723	nen kinh doanh lam an, nhumg neu Ti Vi Tham Lang cia cung su
+0.131	0.422	0.725	nghifp BAp Loc Ton, Thien Ma, hoac gip Hba Tinh, Linh Tinh, thi da
+0.131	0.398	0.246	co co hoi phat dot ngot.
+0.207	0.377	0.649	Nir menh "Vi Khic, Pha Quan"， chi vE c6 khi khai dan 6ngi
+0.131	0.355	0.721	neu gep cac sao cat lai gip them Thien Hinh, at la bac nir si dugc xa
+0.131	0.332	0.411	hoi biet ten, nhung bat loi va hon rhan.
+0.207	0.309	0.563	Ni menh trong han Iuru nien "Vi Khic, Pha Quan"
+0.762	0.309	0.094	，chiva
+0.131	0.286	0.725	co co hoi thay doi Thay ddi co tot hay khong, cain phai xem Bap cac
+0.131	0.264	0.725	sao cat hung the nao ma dinh. Rat sp Hba Ki, co nguy co bi dinh
+0.133	0.241	0.723	chirc vu, hoic that nghiep: gip Kinh Duong, Thien Hinh thi co the
+0.133	0.222	0.175	phai phau thuat.
+0.133	0.107	0.039	196
+0.468	0.110	0.386	TRUNG CHAU TU VI DAU SO -TAM HOP PHAI

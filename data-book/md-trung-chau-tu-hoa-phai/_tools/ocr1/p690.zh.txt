@@ -1,0 +1,5 @@
+0.212	0.918	0.580	vi trong menh ban cia nguoi phoi ngau khong nhat dinh la Tir Vitpa
+0.212	0.893	0.580	thi cung menh. Ding la Tir Vi toa cung phu the cia menh tgo, lay
+0.212	0.873	0.576	tuong: menh tao xem ngubi phoi ngiu la trong tam cuoc sing, rat
+0.212	0.542	0.580	co hoi kit hon, di menh teo rlt phong luru, co rat nhfeu ban be khac
+0.212	0.517	0.048	8101

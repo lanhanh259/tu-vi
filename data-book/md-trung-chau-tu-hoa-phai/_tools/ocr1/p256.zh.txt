@@ -1,0 +1,38 @@
+0.216	0.920	0.569	cia dai van van chuyin trong menh ban, duong nhien se 16 ra vEt
+0.216	0.897	0.569	tich cia tam thirc, khien cho y thic thiam kin bitn thinh hanh vi doi
+0.216	0.873	0.572	dai thue te. H6a Loc, Hba Quyen, Hba Khoa, Hoa Ki la bin dang
+0.216	0.852	0.569	dong thai, khac voi "thiy tuong" cia cac sao, ching kha triru tugng
+0.216	0.830	0.569	tac dong cia chiing cing khing.nhu "totem" cia chc sao. Lay VG
+0.216	0.810	0.565	Khic Jam vi du. thude tinh ngu hanh la kim, Hoa Loc la "khi kim"，
+0.216	0.787	0.569	tuy deu Ja "kim"， nhung “kim" cia Vi Khic la co "tuong"， con H6a
+0.216	0.765	0.572	Loc la khi kim triru turong, vi n6 la dong thai, cho nen moi co the
+0.212	0.742	0.572	nhap vao the cia sao （lam bifn doi tugng cia sao）， lam cho tinh chat
+0.216	0.720	0.528	cia sao img nghifm trong hien fhc theo tac dong cia Hda Loc.
+0.271	0.700	0.513	Phi hoa la nhan t6 do con ngubi tao thc, con tit. hba Inim
+0.216	0.677	0.565	sinh］ la do troi sinh. Lay tnring hop cung menh phi H6a Loe nhap
+0.212	0.655	0.569	cung phu the Lam vi du, Lh y thire cua menh tao duons sur kich thidl
+0.216	0.633	0.569	cia hoin canh sdng vio thoi difm nao d6 （hoic theil ki nao do） da
+0.216	0.610	0.569	sinh ra phan xo tu nhien, nfu noi d6 Ia thc dong hau thien do con
+0.212	0.587	0.572	nguoi tao tac cung dugc. Cho nen ldc cung menh phi Hoa Loc nhap
+0.216	0.567	0.569	cung phu the, tay theo tinh cia sao nio hoa ma sinh ra ra cac hien
+0.212	0.542	0.572	suong nhur tinh yeu quan tam chim soc, mong mudn nguodl phoi
+0.216	0.523	0.569	ngiu duoc vuil ve vi hanh phaic, hole cho tfen bac vit chilt d ngwir
+0.212	0.500	0.569	phoi ngau hudng thu. kf thde hi vong noi nguol phoi ngau, v.v...
+0.216	0.478	0.569	tham chi co the lh co y do khong tdt voi ngudil phdi nghu. Cung
+0.212	0.455	0.572	menh phi Hoa Loe nhap cung phu the la g tuong: trude khi ket hon
+0.212	0.433	0.572	co uoc mudin liy mot nguii hoin mi （xinh dep. giau co, v.v..）. mong
+0.212	0.410	0.572	muon som co ngay thanh than, hoic som tim dugc nguoi yeu, v.v..•
+0.216	0.388	0.569	day la uoe mu6n mot chfeu, khong phai hai chftu （trir phi cung phu
+0.212	0.365	0.572	the tu hoa hoie co tir hoa （nam sinhj o cung phu the）. Cung menh
+0.216	0.343	0.569	phi Hoa Loc nhap cung phu the, trong truing hop nay khong the
+0.216	0.322	0.569	lusn doin nguoi phoi ngiu la da tinh gidu co, co phat map hay
+0.212	0.300	0.569	khong, hoic nguoi phoi ngiu co tro gitip menh tqo trong su nghiep
+0.216	0.278	0.509	hay khong. v.v.. boi vi chang hien quan gi den cac vin de nay，
+0.271	0.255	0.513	Cing khong duroe cho rang, cung menh phi H6a Lic nhip
+0.212	0.233	0.572	cung phu the thi mot tram phin trim la menh tao doi xir tot voi
+0.212	0.212	0.572	ngubi phoi ngau. Gis thiet cung menh phi H6a Ki nhap "tha cung".
+0.212	0.188	0.572	bit ke la “Loe di theo Ki"， hay la Hoa Ki xung kich "nga cung"， cic
+0.216	0.167	0.569	truing hop Hoa Loc nhap cung phu the nay deu Ja "hu Lie"， co the
+0.216	0.145	0.569	gay ra di chimg ve sau. Vi dy nhu, ong A mua nhan kim cuong cho
+0.216	0.102	0.152	KHAM THIEN BiNGHI
+0.743	0.095	0.033	257

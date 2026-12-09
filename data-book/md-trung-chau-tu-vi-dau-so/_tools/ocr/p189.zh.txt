@@ -1,0 +1,38 @@
+0.140	0.936	0.717	ham muon vat chat tuy nang nhing biet tiet che. Vi viy "Vi Khic，
+0.140	0.914	0.717	Thien Turong" khong kheo an kheo o bang "Vi Khic, Tham Lang".
+0.138	0.892	0.719	nhumg co long cuinh nghia chang ai hon. "Vi Khic, Thien Tuong"
+0.137	0.870	0.637	khong biet dieu hoa cuong nhu nhur "Vi Khuc, Thien Phi"
+0.766	0.868	0.090	，nhumg
+0.136	0.847	0.721	lai vui ve phuc vu nguai khac. Tren la tinh cach cua Vi Khiic khi
+0.136	0.825	0.632	durac cac sao khac nhau dicu hoa ma co bieu hien khac nhau.
+0.211	0.802	0.647	Nhumg doi cung cia "Vi Khic, Thien Tuong" la Pha Quan，
+0.136	0.779	0.719	vi vay cing co anh hurong manh doi vai tinh he "Vi Khic, Thien
+0.133	0.757	0.723	Tuomg". Gia du nhu co sat tinh d cung menh hoic dong cung vdi
+0.133	0.734	0.721	Pha Quan, dac biet la trong tinh huong Kinh Duong. Da La giap
+0.133	0.712	0.723	cung menh, chi ve tinh chi quan manh, tinh chat hoa theo ngudi
+0.133	0.689	0.723	khac se thanh rat yeu, chi con ve hoa dong be ngoai nhung trong noi
+0.133	0.667	0.721	tam thi rat kich liet, tinh chat vui ve phuc vu cing se bien thanh tang
+0.133	0.645	0.721	manh duc vong thong tri nguai khac. Day la nhirng diem quan trong
+0.133	0.623	0.503	can luru y khi luan dinh ket cau tinh he kieu nay.
+0.207	0.600	0.647	Neu khong gap cac sao sat, ki, thi "Vi Khic, Thien Tuong" se
+0.133	0.577	0.721	ua hoi hap vdi Van Xuong Vin Khiic, co the lam vifc trong chinh
+0.133	0.554	0.723	gidi, hoac gioi kinh doanh tai chinh. Gap sat tinh thi chi thong minh，
+0.133	0.531	0.721	tay nghe kheo. Rat ki gip Kinh Durong, neu gip Thien Hinh, Hoa Ki，
+0.133	0.511	0.323	thi de co tranh chap, kien tung.
+0.207	0.487	0.647	Lien quan den tinh chat cia nir menh va dai han hoac luru
+0.133	0.464	0.721	nien, ban doc co the tham khao d hai tinh he vira thuat & tren de suy
+0.133	0.442	0.721	ra. Co dieu, ve phuong dien hon nhan,nir menh chi ve chong da
+0.133	0.419	0.721	ngoai tinh, neu khong, se de sinh li. Day la sac thai dac bift cua tinh
+0.131	0.397	0.082	he nay.
+0.203	0.352	0.242	•"Vi Khic, That Sat"
+0.205	0.330	0.651	"Vi Khic, That Sar dong do d hai cung Mao, Dau; ket cau
+0.131	0.306	0.725	cac sao cuc ki manh me, cain phai duoc Ta Phu, Hiru Bat vay chieu，
+0.133	0.284	0.721	neu lai durgc gip Hoa Loc hoac Loc Ton, thi nhirng t ngo trong cuoc
+0.133	0.261	0.721	doi moi dugc thuan lgi toai y; neu khong se de sbng co lap, khong co
+0.133	0.238	0.285	cinu vien, ma con bi pha tai.
+0.207	0.215	0.645	Dic tinh cua kEt cau tinh he kieu nay la nhay ben nhumg tinh
+0.133	0.193	0.721	nong voi, co muu tinh nhung khong nhin xa: tinh tE, sang su6t, co
+0.133	0.170	0.721	nang luc lam vifc, nhung hay sat phat; can duoc Ta Phu, Hiru Bat，
+0.135	0.148	0.717	Van Xurong. Vin Khic dieu hoa, moi bieh thanh thong minh, lao
+0.136	0.103	0.035	192
+0.468	0.105	0.386	TRUNG CHAUTU VI DAU SO -TAM HOP PHAI

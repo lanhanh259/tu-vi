@@ -1,0 +1,38 @@
+0.208	0.918	0.587	phai tham khao cung phu mau. Them vao do cung phu mau la dai
+0.208	0.893	0.587	cung cua cung tat ach, la cung vi anh huong din sinh minh Iuc cua
+0.208	0.872	0.587	menh tao （Hoa Ki nhap "tha cung" se xung kich cung tat ach），vi vay
+0.208	0.850	0.587	t6 hpp sao dcung phu miu va su phan phoi ti hoa cia no se co anh
+0.208	0.827	0.587	huing rit nghiem trong doi voi menh tao. Ngoai ra, vi lic cung phy
+0.208	0.805	0.587	mau xay ra Iuc tac dong cia tir hoa, thoi didm phat huy stre anh
+0.208	0.782	0.587	huing Ia rst sdm va Lau dai, nin khing the xem thuong tinh quan
+0.208	0.762	0.219	trong cia cung phu mau.
+0.271	0.737	0.520	Noi chung. Hon Quyien o cung phu miu la chia ve gita menh
+0.212	0.718	0.580	tao vi song than d& co su ngan cach gitra hai doi, nguyin nhin khitn
+0.208	0.695	0.587	hai ben kh6 tro chuyen trao doi voi nhau Ja do song than nang tinh
+0.208	0.670	0.587	gia trving chi biet ra Jenl va buoc con cai phai.nghe theo. Phin tich
+0.208	0.652	0.587	hien tuong nay 6 goc do khac, co the phat hien menh tgo cing. la
+0.208	0.627	0.587	nguoi rit co chip kien giai cua minh, nhung thai d6 c6 ch.ip nay lai
+0.208	0.605	0.587	khong thiy doi voi ngubi ngoai hay ban be, ma thuong Ia phin img
+0.208	0.582	0.587	chding Iol ap luc cin "phy quyitn". Hon Quyin o cung phu miu se
+0.212	0.562	0.584	phat huy sire manh chbing Iai Ap Iuc, Ih mlu ngvbi khong chiu cai
+0.212	0.538	0.584	dhu trudc nhamg trhic tro that bai. MOt tinh chaft khic la, con chi cia
+0.212	0.518	0.257	menh too se co the khs monh.
+0.275	0.493	0.517	Duroi day xin tom tat cac y tuong co bin cin trurbng hop H6a
+0.219	0.470	0.368	Juyin ［nam sinhl ocung phu mbu nhu snu：
+0.268	0.448	0.524	（1） Nhu di thuat o trube, Hoa Quyitn Ia Iue hanh dong，
+0.216	0.425	0.576	Inring hop Hoa Quyitn & "tha cung". thong thuong bin thin menh
+0.216	0.403	0.576	tgo se thifiu dong lwc, thiftu hanh dong thc tin de dat thinh mong
+0.212	0.378	0.580	tuong cin phai dua vio su tro gitip cia ngubi nhi, cha me. Honl
+0.212	0.358	0.584	nia, vi Hoa Quyin nhip cung phu mlu, nen dia vi cia menh tao d
+0.216	0.333	0.193	trong nha la o thE yEu.
+0.271	0.312	0.524	（2） Hoa Quyin Ia qus trinh dat thanh ube vong cia Hoa Loc.
+0.216	0.290	0.580	co the xem day la cach hoin thinh muc dich dbi ngubi cia menh tgo，
+0.216	0.267	0.584	cho nen uoc vong cia menh tgo se phu thube, dura vao, hay gino
+0.223	0.245	0.561	suyien cho cha me. ngubi nha thuc hien mong tuing cia minh: thir
+0.227	0.225	0.558	hi st mang boli canh cta cha me dura vio kE hoach ve nguin von m.
+0.216	0.200	0.197	minh co the nam dugc.
+0.275	0.177	0.517	（3） Hoa Quyien con co thE dai bieu cho danh vong va uy the，
+0.219	0.157	0.576	rruong hop Hoa Quyin ［nam sinh］ i cung phu mau, neu cac saod
+0.216	0.132	0.580	trong cung hiru luc, thi mot trong,song thin cia menh tao la nguoi
+0.216	0.082	0.033	176
+0.494	0.088	0.301	TRUNG CHAL TEYI DAI SO -TICHOA PHAI

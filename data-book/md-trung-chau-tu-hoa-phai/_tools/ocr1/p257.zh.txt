@@ -1,0 +1,37 @@
+0.212	0.918	0.576	vo, d6 la m6 thirc hanh vi cia truing hop cung minh phi Hoa Loc
+0.212	0.895	0.580	nhap cung phu the, nhung neu tien cia ong A la do trom cip hay do
+0.212	0.875	0.580	nhan hol 16, hon nia con bi bat dfeu tra, thf thi vo cia ong ta rat co
+0.216	0.853	0.572	the vi vay ma gip hoa, cho nen lic xem xet tinh hinh cung menh phi
+0.216	0.830	0.572	Hoa Loc nhip cung phu the, dong thoi phai biet cung menh phi H6a
+0.216	0.808	0.416	Kinhap cung nao, moi co the lugn doin chinh xic.
+0.275	0.787	0.513	Cung tur hoa va phi hoa ngoai trir truing hop goi la "phan xa
+0.216	0.765	0.572	theo quan tinh"， con c6 the ndi day la co chi phong ve cia cung.
+0.216	0.742	0.572	chinh vi vay ma sinh ra hieu iing thai qud hay bat cap, phoi hop voi
+0.216	0.720	0.576	cic hifn tuong khac （nhu tinh chat cia cac sao trong cung） mi chu
+0.212	0.698	0.283	tao thanh qug tich cia menh vin.
+0.275	0.645	0.517	Cung Phu the co Hba Khoa ［nam sinh］， la y tuong: gia the cia
+0.216	0.625	0.572	nguoi phoi nghu hon menh tao, bat ke vi dung mao, tai nang, hay
+0.216	0.600	0.572	hoc thirc, cing phu ham duong, thay deu kha tot. Bbi vi H6a Khoa
+0.216	0.577	0.576	con Ia lop vo phong he, cho nen HGa Khoa ［nim sinh］ o cung phu
+0.216	0.557	0.576	the Ja di thuydt minh rang, ngubi phoi ngau cham lo cho menh tao
+0.216	0.533	0.576	（sau khi quan he vg ching thinh I9p）. Noi mot chch khic, nguoi phGi
+0.216	0.512	0.576	ngiu hifu biat vh co If tri hon manh tgo （wo vbi cung minh）： dua tren
+0.216	0.488	0.572	quan difm niy, clng co the cho riing ngvoi phoi ngau Ia quy nhan
+0.216	0.467	0.572	cia menh tao. Vi cung phu the co Hoa Khoa ［nam sinhJ, cho nen col
+0.216	0.447	0.572	the dodn ring menh too nhat dinh se thanh than, khong phai la
+0.216	0.423	0.572	nguel se song mot minh, con ve voe dang cua ngubi phoi ngau thi
+0.216	0.400	0.483	phai nhin menh tao ma dinh, tuong doi gay hon menh too.
+0.275	0.378	0.517	Cung menh phi Hoa Khoa nhap cung phu the se sinh ra hien
+0.216	0.357	0.572	tugng khfc voi truing hop Hoa Khoa ［nam sinh］ o cung phu the, bos
+0.216	0.335	0.576	vi do la quan he dbi ing xdy ra sau khi di thinh vg ching, cang
+0.216	0.315	0.572	chinh la thai do doi dai voi nguoi phoi ngiu khi gip chuyin. Day la
+0.216	0.292	0.572	phan xa theo qusn tinh, vi vay khong lien quan din gia the hay xust
+0.216	0.268	0.572	than cia nguti phoi ngiu, cang ching lien quan den viic ngudi phoi
+0.216	0.248	0.572	ngiu co tai cao hoc ring hay khong, co khi chat vin nha hay khong.
+0.216	0.225	0.572	cang khong the luan doin cin la co dao hoa d ben ngoui se bi nguoi
+0.219	0.202	0.242	phoi ngau bat duroc gud tang.
+0.275	0.180	0.513	Cung menh phi Hoa Khoa nhap cung phu the, la co hanh vi
+0.215	0.158	0.576	quan tam cham soe va che cho, hoic che gifu ngubi phoi ngiu, dE
+0.216	0.135	0.572	ngubi phoi ngau yen tam, tikc la gitip nguoi phoi ngiu giai quydt van
+0.216	0.097	0.030	258
+0.494	0.102	0.294	TRUNG CHAU TU VI DAU SO-TOTHOA PIAI

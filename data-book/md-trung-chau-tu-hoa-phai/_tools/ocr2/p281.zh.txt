@@ -1,0 +1,35 @@
+0.308	0.919	0.385	Xuong. Van Khic, Kinh Duong, Di La, Le Ton, Hoa Tinh, Linh
+0.308	0.899	0.385	Tinh, Dia Kitp. Dia Khong nhst lh co ti hba, dfu c6 the thay dai tinh
+0.308	0.877	0.385	chat cia cic chinh tinh, khitn cho toin bi cung nay chuytn hudng.
+0.308	0.855	0.187	phst huy tac dung rat khibc nhau.
+0.346	0.833	0.346	Tai sao cung dien trach cing la cung co thE luin dodn nhan
+0.308	0.810	0.385	tinh? Ngoai trie y nghia "Ning kho tai phdr, cung dien trach con la
+0.305	0.791	0.387	cung vi tai bach cia cung tit ich Dua vio cic sao o cung dien trach
+0.308	0.771	0.385	c6 the luin gili ra phin nfi tai khbng ai bift cia minh tao. N6i den
+0.308	0.747	0.387	dsy, co le chic ban se t hol, cung mfnh l "bifu （bn.ngobil, cuns
+0.308	0.727	0.385	tit ich Ia ~H （ben trong）， chi cin mang cung vi bifu li de tim hifu tti
+0.308	0.705	0.387	co.thf bit duos tit ch? Thuc ra, che sao 6 cung tht Aich con tuong
+0.308	0.684	0.387	trung cho nhang thi ma menh tao kdng mu6n ai biet. Co kha nang
+0.308	0.663	0.385	d6 lh tur duy rat do biin, rit thip hen, mh cong co the lh y nifm tir al
+0.308	0.641	0.387	cao thuong trong Jing khdng mu6n ai biet.. Nhing thir nay khong
+0.305	0.618	0.387	cach nbo thay duoc tir cung mfnh va cing khdng cach nio thay
+0.308	0.598	0.121	duroc ti cung st Ach！
+0.346	0.576	0.349	Vay xem xet tinh chuit cia cic seo o oung difn trach co the
+0.308	0.554	0.385	doin ra true chinh cia y thic vi trong dfiu cia ngubi niy rot cufe
+0.308	0.530	0.385	dang nghi gill Xin cic ban luru g. Nic cung difn trach xult hitn Kinl
+0.308	0.512	0.385	Duong DA La, thi menh tao rit co thE se bi phiu thust，. con Idic cd
+0.308	0.487	0.385	Hou Quyen thi c nguy co phii ding thuf muanh holc lieu phap
+0.308	0.466	0.385	manh de tri lieu! Xet o goc do nay, cong ning cua cung dien trach co
+0.308	0.444	0.331	phai lh cung vi quan trong dE tim hifu vE nhin tinh khong？
+0.349	0.382	0.346	Cung menh la hinh tuyng va ch tinh cis mfnh to, con cung
+0.308	0.362	0.385	dien trach la nihimg net phic phin aing ben ngodi va so lurgc vE ket
+0.308	0.340	0.387	ciiu nbi bo. Duong nhitn, chc sao 6 cung difn trach cing c6 the lujn
+0.308	0.315	0.385	giai vE noi bo nhur mdc d5 hoa hop sia nihing nguoi trong ngudi
+0.308	0.295	0.385	nhi, nhung lai khong the chi ding cke sao d cung difn trach dE Juin
+0.308	0.274	0.385	dodn gih tri bat ding sn （ma cin phai vem xet phai hop vi cung vi
+0.308	0.253	0.385	gino dich cia n6, tire lh cic sao o cung huynh de）： cin viin de chat
+0.308	0.229	0.385	Iurong Cin bat ding sin thi phai phei boop wf cung vi quan ike cia mo
+0.308	0.209	0.385	（tic cung tit ach）. Cic cung tam phuong "mnfnh, tihi, quan' la "nhat
+0.308	0.187	0.385	the tam dien"， vay hic huin gibi ve bat dimg sin cing phii xem xet cac
+0.308	0.163	0.103	cung tam phurong
+0.408	0.165	0.264	"dien, huynh, thr lh "nihil the tan difn" cia no.

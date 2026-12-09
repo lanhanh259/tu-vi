@@ -1,0 +1,35 @@
+0.279	0.920	0.506	Duyen bạc với con cái, it con cải, quả thương yêu và quán
+0.219	0.898	0.569	thúc con cái, dễ xáy ra tình trạng đè nén không gian tự phát triển của
+0.216	0.875	0.572	con cái; bất kể có thích ở nhà hay không, mệnh tạo cũng sẽ thường đi
+0.219	0.853	0.569	ra ngoài một thời gian, ở bên ngoài thời gian dài, dễ lang bạt tha
+0.216	0.832	0.572	hương, khó có bất động sản, lúc chưa mua được nhà phải dòi chuyễn
+0.216	0.808	0.572	chỗ ở liên tực; dễ bị tốn thất tiên bạc, hao tài, khó tích lũy; trong cuộc
+0.216	0.787	0.572	đời rất dê gặp đại kiếp số; nếu hợp tác với người khác phần nhiêu sẽ
+0.216	0.765	0.572	gặp sóng gió trắc trở, về sau hồi hận; sức khỏe dễ có vấn đê, nữ
+0.216	0.743	0.572	mệnh dễ bị các bệnh của phụ nũ; về tình cảm với người khác giới dễ
+0.216	0.720	0.572	phát triển thành đào hoa chủ động theo hướng không đúng đẫn,
+0.216	0.698	0.528	nhiều biến động. Nếu cung tử nữ lại tự Hóa Kị, khó có đào hoa.
+0.275	0.655	0.372	Cung mệnh phi Hóa Kị nhập cung tài bạch:
+0.275	0.633	0.513	Kiếm tiên vất và khõ sở, nỗ lực kiếm tiên, không đảnh tiêu tiên
+0.216	0.612	0.572	trong chuyện hưởng thụ, nhưng vẫn dễ bị thấu chi, không giữ được
+0.216	0.588	0.572	tiên; thái độ của mệnh tạo đối với tiên bạc có nghyên tắc riêng của
+0.216	0.568	0.572	mình, nhưng tính cả nế tinh cảm, hoặc lúc biết: đắc đi cũng rất hào
+0.216	0.545	0.572	phóng, nhưng sau khi tiêu tiên lại hỗi hận; lúc đầu tư cho sự nghiệp
+0.216	0.522	0.572	thường không đủ vốn, còn dễ bị hao hụt; thưởng vì tiên bạc mà chuốc
+0.216	0.502	0.572	thị phí, vì tiên mì hành động mạo hiểm; vợ chồng không hồn hợp, quản
+0.216	0.478	0.539	không được người phối ngẫu; ở bên ngoài, thường tự gây ra thị phí.
+0.275	0.433	0.364	Cung mệnh phi Hóa Kị nhập cung tật ách:.
+0.271	0.412	0.517	Lúc còn nhỏ cơ thể ốm nhỏ, sức khỏe kém, thể chất yếu, dù
+0.219	0.388	0.565	không mắc bệnh nặng cũng ít khi rời lọ thuốc; tình cảm mong manh,
+0.216	0.367	0.572	tâm trọng hón, tâm địa tốt, không có tâm cơ; bản thân vất và mà vẫn
+0.216	0.345	0.572	chăm lo người khác, thà bản thân chịu thiệt chó không chiếm lợi ích
+0.216	0.322	0.572	của người khác; thuộc lăng lớp lao động, có khuynh hướng làm việc
+0.216	0.298	0.572	như điên, không sợ thất nghiệp; nếu sáng lập cơ nghiệp sẽ khó chống
+0.215	0.277	0.569	đò, không có "tài khí"; không có duyên với cha mẹ, lúc còn nhỏ dễ
+0.216	0.255	0.572	gặp tai kiếp bất ngờ; sinh hoạt tính dục có độ hòa hợp kém; vận thi
+0.216	0.233	0.223	cử không tốt, khó thi đậu.
+0.275	0.188	0.372	Cung mệnh phi Hóa Kị nhập cung thiên di:
+0.271	0.167	0.517	Tâm chí ở bên ngoài, thường đi ra ngoài; tuy đi ra ngoài
+0.212	0.145	0.576	không được thuận lọi, nhưng vẫn phải đi, hơn nữa, xa quê hương
+0.216	0.102	0.152	KHAM THIÊN BI NGH!
+0.747	0.093	0.033	337

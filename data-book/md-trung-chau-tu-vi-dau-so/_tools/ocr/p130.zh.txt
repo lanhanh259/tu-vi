@@ -1,0 +1,37 @@
+0.209	0.938	0.175	3.1.7. Thien Phi
+0.209	0.913	0.647	Thien Phu mieu o sau cung Ti, Siru, Dan, Thin, Mui, Tuat；
+0.131	0.892	0.185	ham a cung Dau.
+0.209	0.868	0.647	Thien Phu la chu tinh cua Nam Dau, thudc duong tha, chi ve
+0.131	0.846	0.368	hien nang. la tien bac cia kho phi.
+0.211	0.823	0.645	Do la chu tinh nen Thien Phi cing co nang luc lanh dao，
+0.131	0.800	0.723	nhumg tai lanh dao nay lai theo khuynh huong thi thanh, thieu tinh
+0.133	0.777	0.721	khai sang. Day giong nhu nguoi gitr kho bac, chirc trach cia 6ng ta la
+0.129	0.756	0.723	"'quan li tai chinh chir khong phai "kiem tien"， cho nen phai lam
+0.131	0.732	0.723	viec can than, khi lam viec thuong co bieu hien ti mi; cho khong rong
+0.131	0.709	0.723	rai nhu Ti Vi, cing khong Phong khoang nhu Thai Duong. Cing la
+0.131	0.688	0.534	chi tinh nhumg co su phan biet, ban doc cain chi y.
+0.209	0.665	0.647	Vi vay, nguoi c6 Thien Phi thi menh, chi thich hop phat
+0.131	0.644	0.723	trien d cuc dien ta co san, thieu cai nhin bao quat, cing khong :o
+0.131	0.619	0.723	kien giai rieng, khong co lap truong rieng co bifu hien la mot chi
+0.131	0.597	0.723	quan ximg dang voi chirc vu. Do c6 tinh chat "kho phi"， nen nguori
+0.131	0.575	0.723	co Thien Phi thi menh kha "thuong tiEn"， cain than, vimg vang，
+0.131	0.552	0.723	luon co tim su on dinh. "Kho phi" khong co nang luc kiem tien, chi
+0.131	0.529	0.725	co the git tien va sir dung tien bac, do do Thien Phi rat va gap Loc.
+0.133	0.506	0.721	Bat ke la hoi hop voi Loc Ton hay Hoa Loc, deu co the lam tang cach
+0.131	0.483	0.339	cuc chiem loi, tro thanh giau co.
+0.216	0.461	0.637	Thien Phi cing ua hoi hop vdi Thien Khoi, Thien Viet, Ta
+0.131	0.438	0.721	Phu, Hiru Bat, Vin Xuong, Van Khic, nhu vay co the khien cho
+0.131	0.415	0.721	ngubi nay co kien giai rieng. dong thoi cing lam tang khi the lanh
+0.133	0.393	0.123	dao cia ho.
+0.209	0.371	0.643	Thien Phi cing ua Ta Phu, Hiru Bat giap cung; Long Tri，
+0.129	0.348	0.723	Phuong Cac giap cung: chi vE nguoi hien hau, vimg vang gibi
+0.131	0.325	0.653	giang, cain than, gibi tinh toan, di strc dam nhiem chirc vu cao.
+0.209	0.303	0.641	Ngudi co Thien Phi thi menh khong ua gip tir sat. Neu
+0.131	0.280	0.721	khong gap Loc ma chi gap tir sat, thi khong thich hop voi tinh chat
+0.129	0.258	0.600	"kho tien"， kh6 tranh git thi doan gian xao de kiem tien.
+0.209	0.235	0.639	Gia du Thien Phi gip hir sat, dong thoi con hoi hop voi Van
+0.131	0.213	0.717	Xuong, Vin Khic, c6 the la ngubi giau co thanh nha; bdi vi Van
+0.131	0.190	0.717	Xuong va Vin Khic chi ve gibi van but, kiem gibi bifn luan, tuy hoi
+0.131	0.168	0.717	xao quyet nhumg cing khong mat phong thai la van nhan nho si.
+0.131	0.124	0.232	KHAM THIEN GIM Bf cAP
+0.801	0.121	0.039	133

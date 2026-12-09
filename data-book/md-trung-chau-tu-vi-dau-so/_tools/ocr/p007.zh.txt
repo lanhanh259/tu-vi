@@ -1,0 +1,37 @@
+0.098	0.957	0.802	im nam duong nir thi tur sou cung mcnh mel cuig fhuic cung huynh
+0.096	0.932	0.806	de）.di nghich. Com trong Tir Wi Pie Soi huin Lin, khei dhui han tu eung
+0.098	0.903	0.443	minh, roi mo di thuan hay di nghich.
+0.178	0.881	0.361	（6） Luru niin Thai Tue than sit
+0.180	0.857	0.724	Trong Ti Vi Piiu So toue thnr, lunu nien Thai Tue thin sat chico
+0.096	0.830	0.806	"Tir phi tinh quyeh Tang Mon, Bach Hi, Dieu Khaich, Quan Phi".tr
+0.096	0.806	0.807	li chi an nam than sat cua "luu nien Thai Tue thip nhi thin sir.
+0.098	0.780	0.806	Trong Tir Vi Ehir So tou hip. hunu nien Thai Tue th.Sn sit thi an 11 cit
+0.098	0.751	0.471	thin, 47 hung sit, tong cing 58.thain sit.
+0.183	0.730	0.721	Ti Vi Edir So tn thur va Tir Vi Dii Sd tei tip deu co ghi
+0.102	0.701	0.799	phuromg phap an luru niin tam cat thin 'Thiin Din, Nguyet Di.
+0.100	0.677	0.791	Ciai thSn"，va phi thicn am sat "Tau Thu. Tuong Ouin. Trn Bur.
+0.181	0.652	0.363	（7） Thien Khong va Eia Khong
+0.183	0.625	0.721	Trong Tir Vi Efr Si loin thir lay dia chi cia gic sinh di nghich
+0.103	0.601	0.801	vadi thuan de an Thien Khing. Dia Kicp. Con Tir Wi Di St loim iijy
+0.103	0.575	0.799	thi lay Thien Khong cua Tie Vi Daie So' toin thur goi thanh Dia Khong.
+0.103	0.549	0.799	con lay dja chi cua nam sinh an mot sao khac truoc Thiin Khing mw
+0.103	0.525	0.801	cung.Do dd cd the biet Thien Khong va Dia Kiep cua Tir Vi Piu si
+0.101	0.499	0.801	tondn thue chinh la Dia Khong va Dia Kiep cia Tie Vi Eai Sf toielp.
+0.103	0.475	0.799	cn Thiin Khong cia Tir Vi Dliu Sa' toin tAp khac voi ThiEn Khing
+0.103	0.451	0.302	cia Tir Vi Ddi So tod thu.
+0.187	0.424	0.713	Co mgt sti sao va thin sat trong hai cubn deu co cach an va co
+0.101	0.398	0.799	Blai thich （nihnu Thitn Ma, Hoa Lox, Hoa Quyin, Hoa Khoa, Hing
+0.102	0.373	0.799	Loan, Thien Khing Dia Kitp, Hoa Ki, Thien Thurong, Thien Su.
+0.100	0.349	0.800	Thien Hinh. Thien Dieu, Thien Khor, Thien Hu）； co mit s6 saowi
+0.100	0.324	0.802	thain sat trong hai cuon deu co phurong phap an nhung khing co gwi
+0.100	0.298	0.800	thich （nhu Thian Hl, Tam Thai, Bat Toa, Dai Phu, Phong Cio, Long.
+0.102	0.275	0.798	Tri, Phugng Chc, Tiet Khong Tuin Kh6ng）： c6 mot s6 sao trong Tu
+0.103	0.250	0.797	V Die St Roim thu khing co, nhumg trong Tie Vi Dlid Sf tant iep co
+0.102	0.225	0.796	phuong phap an （nhu Thien Tai, Thien Tho, Thien Quan, Thien
+0.102	0.199	0.796	Phuc, An Quang Thien Ouy, Co Than. Qua Ti, Kiep Sal, Hoa Ca.
+0.102	0.181	0.526	Dho Hoa Sat, Dai Hao, Ph& Tohi, Dia Khong）.
+0.186	0.152	0.712	DlEu ding ngac nhien la, co mot s6 sao nhu Citi Than, Thien
+0.102	0.128	0.796	Yu. Phi Lem, Thien Nguyet. Am Sal, trong Tie Vi Piue Si toam hue lin
+0.103	0.103	0.793	Ti Vi Diu Soi todin tsp deu khong co, rhumg hifn nay sach Tit Vi Ds
+0.103	0.087	0.211	S6 nao cing thay.
+0.105	0.041	0.148	LOI GIG THIEU

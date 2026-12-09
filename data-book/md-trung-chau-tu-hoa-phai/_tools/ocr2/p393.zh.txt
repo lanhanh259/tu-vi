@@ -1,0 +1,35 @@
+0.346	0.918	0.349	VE li luin, nguoi bi Nhgt Nguyit phin boi （tro mat） rat kh6
+0.308	0.896	0.387	c6 thanh tuu. "Nhgt Nguyft phin boi? lh vi tri cia Thai Duong o tir
+0.308	0.874	0.385	cung Thin din cung Ti, con vi tri cia Thai Am o tir cung Din din
+0.308	0.854	0.387	cung Ngo. Csc tnong horp niy so woi cic tnuing hop Thii Duong va
+0.308	0.830	0.387	That Am o dung vi tri, khic nhau the nio? Dly cing ia huing
+0.308	0.811	0.287	nghien airu tim hieu kha thii vi trong Tir Vi Diu S5.
+0.349	0.788	0.346	Tren thuc tE, nguol thube cich.cuc "Nhat Nguyet phin
+0.308	0.766	0.387	bdi" khong nhat dinh se co thanh tuu trong xa hoi kem hon ngwbr
+0.308	0.744	0.387	thubc chch cuc "Nhit Nguyft o ding vi tri: tuy co the lic nho
+0.308	0.722	0.387	ngu6n viin vin dung cia ho khbng bing nguol khdc, nhumg neu
+0.308	0.702	0.385	ho khong ngimg chim chi, cin mln trong hokn cinh gian nan, thi
+0.310	0.678	0.382	co lic cing se nay sinh co hfi chuyin biin, bao nhieu vat va rail
+0.310	0.660	0.382	cude cang c6 thanh tuu. Mot ngwbl chi cin cf g nb lue thi se c6 co
+0.308	0.636	0.387	hoi dat duoc chnh gioi nhu li tudng, co the co co hoi "nhan dinh
+0.308	0.616	0.080	thang thien"！
+0.349	0.572	0.159	4.3.2. Thai Durog tinh cili
+0.349	0.529	0.346	Hudng theo duing di cia mjt troi, se de lai chi bong phia
+0.308	0.507	0.387	sau: quay Jurg Iai voi duing di cin anh duong quang, chi bong se d
+0.308	0.487	0.387	phia trubc chkc ban! Trong Tir Vi Dfu S5, Thli Duong cung Ngo soi
+0.308	0.465	0.387	1a “Nhat ie trung thuen"， lic do bing rim rit it md con bi cac ben
+0.310	0.443	0.385	dop duti chan: phan nghia cis "dhe giliu chi do bin" la bay ra dudi
+0.310	0.421	0.385	anh duong quang , cing chinh la nol, dudi anh duong quang moi
+0.310	0.401	0.210	thir do bain, 6 ut deu kh6 c6 cho trinl
+0.349	0.377	0.346	Mit troi phat tan anh sing ih phong xa chu ding. con anth
+0.310	0.357	0.382	sang cia mit tring la phin chitu anh duong quang, lh mot loai phin
+0.310	0.335	0.382	xa bi dong. Cho nen do sang, nhiet do cua hai sao nay khong tuong
+0.310	0.313	0.385	ding. Thong thuing ngubi ts di tim nkne chi co nhing cip tinin
+0.310	0.293	0.385	nhan va thi nhan co nhi himg mdi di "tim tring" . Ban dem mdi co
+0.310	0.269	0.385	khong khi Lang man, moi co nha himg, thich hop cho cac doi tinh
+0.310	0.249	0.075	nhin tim sp-
+0.349	0.227	0.346	Trong minh bin Ti Vi Diu S5, Hic vi tri Thsi Duong va Thai
+0.310	0.204	0.382	Am toa Lac duroe Bot la TNhgt Neuyft phin boi-， titc la wi ti cia Thail
+0.310	0.184	0.385	Duong o tir cung Thin dihn cung Ti, cin vi tri cia Thii Am o tir cung
+0.310	0.162	0.385	Thin den aung Ngo. nhing nguii oo minh ban nhu viy khac voi
+0.667	0.111	0.023	393

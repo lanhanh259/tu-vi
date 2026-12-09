@@ -1,0 +1,35 @@
+0.212	0.918	0.428	7.7. QUAN HE GIOA HOA KI VA MENH VAN
+0.271	0.875	0.517	Tir Vi Dau Sa lay tar hoa lam dung thin, dung thin la dua vao
+0.212	0.850	0.509	cac cung co tir hoa phi phuc di luan doin cht hung hoa phiic.
+0.275	0.828	0.506	Tai sao tir hoa phai phi cung? Bori vi nhu vay moi phi hoy
+0.219	0.808	0.561	tgo ciia "tam dich". "Tam dich” ia "bin dich"， "bien dich”， "gias
+0.212	0.783	0.580	dich"： cho nen phurong phap vin dung ti hoa, dau ten can phai phi
+0.208	0.763	0.584	hop li luan va nguyen tie cia "tam dich"moil co the van dung de
+0.212	0.742	0.576	luan doan chinh xhc, ding mot cach vo ngai, neu khong. phi tinh day
+0.212	0.718	0.580	menh bin, ca minh ban toin la tir hoa, khong hoa mit cang khd, lam
+0.216	0.695	0.249	sao cim nhin dugc huyin co.
+0.275	0.678	0.509	Ti hoa cia Diiu S6 lh Hoa Loc, Quyin, Hoa Khoa, Hoa Ki
+0.212	0.652	0.580	Noi vi phuong phap van dung su hoa, thi Hba Ki la thuing ding
+0.212	0.630	0.576	nhit; ve lusn dodn, cing co the nhanh chong nhin za vin de o dau，
+0.212	0.608	0.576	Diy la vi tinh chat cia Hoa Ki c dic tinh niem dinh, do d6 H6o Ki
+0.212	0.587	0.394	dtin cha nho thi dinh cho ao, d& hitn ra viin dt.
+0.271	0.563	0.520	Lic lugn dodn, nfu luan H6a Ki thil phat xem H6a LAc, ch
+0.216	0.542	0.576	xem xet Hda Ki thi khong chch nio phan dodn chinh xic tinh hinh
+0.212	0.518	0.580	ngon nguin cia cat hung hoa phic. Hoa Ki la vin dung s6 thanh "6
+0.212	0.497	0.576	cin HL BO （thdy）： Hoa Loe la van dung s6 thanh "g" cin Ha D
+0.212	0.475	0.580	（kim）， "6" Ih thai am， "g" Ia thai durong. am duong giao nhau mdi c
+0.212	0.453	0.580	bien hoa sinh thanh; Hoa Quyin Ja vin dung s6 thanh "7" cda Ha D
+0.212	0.432	0.580	（hoa）： Hon Khoa la vin dung s6 thinh "8" cia Ha D6 （moc）： "7" la
+0.212	0.408	0.580	thitu duong. "8" la thitu am. s6 thinh ~g”. "6"， "7". "8" cia Ha Do
+0.212	0.387	0.572	Ia thai durong, thai am, thifu duong. thifu am, tic la "tir tuong"
+0.216	0.365	0.580	Cong s6i "g" vdi "6" 18"15". cong s6 "g" voi "g" cang ia "15". cho
+0.212	0.342	0.580	nen Hoa Loc va H6a Ki la mot nhom nin phai xem xet cing lic, con
+0.212	0.320	0.580	Hon Quyin va Hoa Khoa la mot nhom nen phai xem xet cing lic.
+0.212	0.297	0.190	mdi khong thien lech.
+0.271	0.277	0.520	Y tuong cia HGa Ki la thu vio. dao nghia, it, khong thugn
+0.212	0.253	0.580	thu nap cat chira, vat vi, dich ma, bitn dong, tai ach, pha hao. Dic
+0.212	0.230	0.576	tinh cia n6 durpe xem la noi "kit khi"， do d6 cung co Hoa Ki dxay
+0.212	0.210	0.104	ra viin de.
+0.271	0.188	0.520	HGa Ki trong tam tai cia ti hoa la thufe "nhain"， cho nen linh
+0.212	0.163	0.580	dong turong quan mit thiet voil menh cia con ngubi. H6a Ki khong
+0.751	0.108	0.030	61

@@ -1,0 +1,33 @@
+0.212	0.918	0.416	5.3. CAC HIEN TUONG PHI HOA DAC BIET
+0.271	0.873	0.238	5.3.1. Cach Gisc Sat la gi？
+0.271	0.828	0.517	Lien quan din thuat ngi "Cach Gisc Sar” 隔角熊 （Cach giac
+0.216	0.808	0.572	c6 nghia la “goc nhon ngin cach"）， dai khai co ba lanh vuc: Mot la
+0.212	0.785	0.457	phong thiy: hai la Bat Tu Tie Binh; ba la Tie Vi Diu S6.
+0.271	0.763	0.517	Dubi day xin tuan tu giai thich thuat ngir nay trong ba lanh
+0.216	0.743	0.494	vuc phong thiy. Bat Tu Ti Binh, va Ti Vi Dau S6, nhu sau：
+0.268	0.718	0.290	- Cach Gisc Sat trong phong thiy：
+0.271	0.698	0.517	Bat lusn nha & hay cira tiem, neu cira chinh doi dien thing
+0.216	0.677	0.572	voi mor goc hinh tam gisic hose mot vit thE nhon, nhin giong nhu
+0.216	0.655	0.572	diu mai ten bdn dan. goi la "Tien Sat"； nfu huomg goc cda nha khic
+0.212	0.632	0.580	dam thing vao cira chinh, tic co y xim pham, goi la "Tiem Gidc Sat"
+0.212	0.610	0.186	holc "Gisc Sht cic".
+0.271	0.587	0.297	• Gifc Sat cach cia Bat Tu Tir Binh：
+0.275	0.563	0.513	Ntu nguel sinh vio nghy T, gio Tust: ngay Stna, git Mio
+0.216	0.542	0.572	ngiy Thin, gid Ngo: ngiy Midl. gio Dau; la chi ve thi phil, dfeu tifng
+0.212	0.518	0.580	tranh chip， “quan phi™ kien tung. Nfu gap hinh xung, it se co "quan
+0.216	0.495	0.572	phi" deo bfm vho ngubi, tai hoa kien tung. lao nguc （t6i ki co nguyet
+0.219	0.475	0.569	：hi va thoi chi nhu tren, nhe nhat cang Ia tranh cai thi phi）. Ngubi c
+0.212	0.452	0.546	mang Cich Gidc Sat, cugc doi de bi dinlh dein kien tung, lao nguc.
+0.271	0.432	0.234	• Cach Gifc Sat cia Dliu So：
+0.271	0.408	0.517	Cur Mon Ia sao thir 2 cla Bic Dliu, thuoc am thiy. tai s6 thi
+0.216	0.385	0.576	quain ve thi phi, h6a khi lam "Nhat Duc" （fnh nang mit troi）， con goi
+0.212	0.365	0.580	Iia "Cach Gidc Sat". Cur Mon la "am tinb" （tinh tiy cia am khi）.o
+0.212	0.343	0.580	cung than chi vt cudc doi d& chudc thi phi, khong hop voi luc thin
+0.212	0.320	0.580	（can phai dac biet chi y hoa khi cia moi sao, vi no co y nghia rat suic
+0.212	0.298	0.580	tich, vi du nhu Cur Mon hoa khi lam "am"， biet danh la "Cach Gisc
+0.216	0.275	0.576	Sat"， la y tuong: sinh li tir bies o hai noi, duyen bac）. Vidu nhur cung
+0.216	0.253	0.576	phu the rat so c6 Cur Mon, c6 Cur Mon thi goi la Cach Giac Sat, Cur
+0.212	0.230	0.580	Mon la sao chi ve mieng luoi dieu tieng, xuat hien cung phu the
+0.216	0.210	0.576	philn nhitu chia ve tranh cail, neua co them Hoa Tinh hia vao, mhi
+0.216	0.187	0.223	giong nhu d6 dau vao lira.
+0.271	0.165	0.517	Tren thuc t, Tam Hop phai lay tinh cua sao de quan sat，

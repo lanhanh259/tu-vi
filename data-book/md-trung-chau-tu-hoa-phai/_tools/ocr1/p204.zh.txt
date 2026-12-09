@@ -1,0 +1,37 @@
+0.253	0.920	0.513	（7） Do co Iuc tac dong cia Hoa Khoa ［nam sinhj o trong cung
+0.193	0.900	0.572	diien trach, neu gap lic khong thuan loi, c6 the loi dung thoi gian d
+0.193	0.877	0.572	nha de tam tinh duoc tram Iing, co the nho tir truong va stre anh
+0.193	0.855	0.572	huong cua gia dinh ma ng6 ra cach giai quyit vin de （cling c6 the
+0.193	0.833	0.532	dua vao vifc chinh d6n vite nha ma nghi ra dugc bifn phap tot）.
+0.249	0.812	0.517	（S） Xet o goc d6 benh tat tai ach, cung ditn trach Ia chi ve
+0.193	0.788	0.572	phu khoa, co quan trong co the phu nir nhur tir cung va buong trimg：
+0.190	0.765	0.576	thay Hba Khoa, la chi ve it khi gip cic vin de ve benh phu khoa，
+0.193	0.745	0.067	sinh de.
+0.245	0.722	0.520	（9） Cang vi cung dien trach la cung vi bifu hien cia cung ft
+0.193	0.698	0.572	ach, truong hop c Hon Khoa nhip cung dien trach, lh chi ve lic
+0.190	0.678	0.576	menh tao bi tai nan hay benh tat, thuing thuing feu dugc thily gioil
+0.190	0.655	0.238	thuGe hay chika tri kip thoi.
+0.249	0.635	0.517	（10） Xet tir goc do con chi, cung ditn trach la cung vi thien di
+0.193	0.612	0.572	cia cung tir nat, truong hop c H6a Khoa, lh con cai rit hubmg vt gin
+0.193	0.590	0.595	dinh, cho rang gian dinh li noi bio ve ching, Ih noi con cai dit ki
+0.193	0.568	0.494	vong, nen luon duy tri mdi ring budc hoa hop voi gia dinh.
+0.249	0.545	0.517	（11） Xet o goc do cha me, cung ditn trach l cung vi phdic dirc
+0.193	0.522	0.572	cia cung phu mlu, trring hop co Hoa Khoa, la chi ve quan he hon
+0.193	0.498	0.572	nhan cia cha me rft hoa hop. gin dinh cia menh tgo cd cudc sdng
+0.190	0.477	0.134	yen 6n vui ve.
+0.249	0.455	0.513	（12） Cung ditn trach con dai bifu cho moi trubmg lam vifc.，
+0.193	0.432	0.572	cho nein truong hop Hoa Khoa d cung diin trach, Ih chi ve moi
+0.190	0.412	0.576	truing lam viec rst vimg chde, lh co cflu noi titng hobc c hinh tuong
+0.186	0.387	0.182	tot dep trong xa hoi.
+0.249	0.342	0.517	Nhang dftu da thust d tren deu la gtuong co ban cia truing
+0.190	0.320	0.576	hop trong cung ditin trach c6 sao Hoa Khoa, ma luc tac dong cia
+0.190	0.298	0.576	Hoa Khoa la mang lai diem Lanh, giti ach, truong hop nhap cung
+0.190	0.275	0.576	dien trach, ding Ja co the bao ve menh tao o hai phuong difn sinh
+0.193	0.253	0.572	menh vi tai sin. Neu la dai vin co tai ach, ma duoc Hoa Khoa ［dai
+0.190	0.232	0.576	vin］ nhap cung dien trach cia thitn ban hoac cung ditn trach cia
+0.193	0.208	0.572	dai vin, thi menh tao van co the nho tfc dong cia H6n Khoa hda giti
+0.190	0.187	0.576	tai hoa uy hitp sinh menh hay tai san, di co ton that cing dugc hoa
+0.190	0.165	0.576	hung hitim thinh yin lanh. Tir quan diem nay c6 the lusn doan mo
+0.190	0.145	0.576	riong, neu phan biet ti mi thufc tinh anh huong do sao Hoa Khoa
+0.190	0.102	0.156	KHAM THIEN BI NGH！
+0.725	0.092	0.033	205

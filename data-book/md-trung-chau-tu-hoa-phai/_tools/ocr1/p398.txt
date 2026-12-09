@@ -1,0 +1,22 @@
+0.212	0.920	0.271	hiên hòa, không tính toán so đo.
+0.268	0.898	0.524	Nên đi xa để học tập, rời xa gia đình tim hướng phát triển sẽ
+0.212	0.878	0.160	dễ có thanh danh.
+0.268	0.853	0.524	Ở bên ngoài cát lợi, làm việc sẽ có quý nhân giúp đõ, giới
+0.212	0.832	0.580	thiệu, đê bạt, nâng đỡ; thích họp làm công việc về văn. (Xin xem
+0.212	0.810	0.312	thêm mục liên quan trong chương 6)
+0.279	0.655	0.401	Cung thiên di Hóa Khoa nhập cung huynh đệ:
+0.279	0.635	0.357	Trợ lực cho anh chị em, là quý nhân của họ.
+0.268	0.610	0.524	Xã giao hòa hợp với bạn bè, bạn bè phần nhiều là người hiên
+0.216	0.588	0.554	hòa, lễ độ, "quân từ chi giao", bạn bè thường là người có tiếng tăm.
+0.271	0.567	0.372	Bọn bè phần nhiều có thể giúp đỡ lẫn nhau.
+0.212	0.433	0.093	mệnh tạo.
+0.264	0.412	0.524	Vợ chồng sống với nhau bình yên, hòa hợp, ít xáy ra tranh
+0.212	0.387	0.052	chấp.
+0.268	0.342	0.375	Cung thiên di Hóa Khoa nhập cung tử nữ:
+0.208	0.257	0.182	ngoài có tiếng tăm.
+0.271	0.210	0.390	Cung thiên di Hóa Khoa nhập cung tài bạch:
+0.271	0.188	0.520	Dùng tiên có kế hoạch rõ ràng, cân đổi thu chỉ, thu nhập ốn
+0.212	0.165	0.420	định, tài vận bình ốn, thuận lợi, ít nhưng đều đặn.
+0.264	0.143	0.524	Ở bên ngoài có quý nhân giúp đỡ, xử sự với mọi người một
+0.212	0.100	0.152	KHÁM THIÊN BÍ NGHI
+0.747	0.092	0.033	399

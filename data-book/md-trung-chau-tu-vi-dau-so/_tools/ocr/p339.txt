@@ -1,0 +1,37 @@
+0.152	0.934	0.723	chủ về bạn bè và người dưới quyền có thể trợ giúp mệnh tạo rất
+0.150	0.913	0.725	nhiều; gặp thêm Từ Vi hội chiếu, thì chủ về có bạn bè tốt, có người
+0.150	0.890	0.723	dưới quyền giỏi giang, trung thành và ngay thẳng. Gặp Thiên Phú
+0.150	0.869	0.725	kèm sao cát hội chiếu, chủ về bạn bè hoặc người dưới quyền chất
+0.148	0.847	0.702	phác, có trọ lực, lúc mệnh tạo bị khốn khó họ có thể ra tay giúp đỡ.
+0.224	0.825	0.653	Thiên Tưởng không nên đồng độ hoặc hội chiếu với Vũ Khúc,
+0.144	0.802	0.729	chủ về có bạn bất tin bất nghĩa, cũng chủ về có người dưới quyên
+0.144	0.781	0.103	phản bội.
+0.220	0.758	0.655	Thiên Tưởng có Liêm Trinh hội chiếu hoặc đồng độ, gặp các
+0.140	0.736	0.735	sao sát, hình, kị thì dễ giao du với bạn xấu, hoặc bị người dưới quyền
+0.140	0.713	0.355	thân tin làm liên lụy, gây tổn hại.
+0.218	0.691	0.659	Thiên Tướng có Vũ Khúc và Phá Quân đồng thời vây chiều,
+0.136	0.669	0.259	chủ về làm ơn mắc oán.
+0.216	0.646	0.659	Thiên Tướng có Địa Không, Địa Kiếp, Đại Hao hội chiếu, chủ
+0.133	0.623	0.741	vẽ giao du rộng nhưng không có tri ki, người dưới quyền tuy nhiều
+0.131	0.600	0.743	nhưng không đăc lực. Nếu lại gặp thêm các sao sát, hình, thì chủ về
+0.129	0.577	0.466	bản thân mệnh tạo chịu lồi thay cho người.
+0.209	0.554	0.665	Thiên Tướng nếu có nhiều sao ác, sát, hình, kị, hao đến hội
+0.127	0.530	0.747	chiêu, thi bạn bè hoặc người dưới quyền phần nhiều đều bất lương;:
+0.125	0.507	0.750	hoặc vi bạn bè hay người dưới quyền mà bản thân mệnh tạo tôn hao
+0.125	0.486	0.109	rất nhiều.
+0.203	0.438	0.199	(12) Thiên Lương
+0.203	0.414	0.671	Thiên Lương thủ cung giao hữu, trong tinh huống thông
+0.121	0.391	0.756	thường chủ vẽ bạn bè không nhiều, người dưới quyền cũng không
+0.119	0.368	0.758	nhiều. Nếu có Thiên Ca đồng độ mới chủ về có nhiều bạn bè hoặc
+0.119	0.347	0.760	nhiều người dưới quyền, nhưng vẫn luôn thay đổi người dưới
+0.119	0.321	0.265	quyền, thay đổi bạn bè.
+0.199	0.299	0.678	Thiên Lương nếu được Tả Phụ, Hữu Bật, Thiên Khôi, Thiên Việt,
+0.117	0.275	0.762	hay Hóa Lộc Hóa Quyền, Hóa Khoa hội chiếu hoặc đồng độ, mới chủ về
+0.117	0.251	0.760	được người dưới quyền ùng hộ, trung thành, và kết giao được bạn tốt có
+0.117	0.228	0.760	trợ lực. Nếu lại được Thiên Đống đồng độ, thì giao du rộng, có nhiều bạn
+0.117	0.205	0.542	bè hữu ích, người dưới quyền cũng có nhiều trợ lực.
+0.199	0.181	0.678	Thiên Lương nếu có cát tinh hội hợp, mà Thái Dương đồng
+0.115	0.158	0.764	độ, thì chủ về giao du được bạn quý, còn chủ về được bạn bè đề bạt,
+0.113	0.132	0.472	người dưới quyền phần nhiều có tài năng.
+0.476	0.089	0.400	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.111	0.079	0.039	342

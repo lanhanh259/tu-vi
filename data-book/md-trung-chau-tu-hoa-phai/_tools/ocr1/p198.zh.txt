@@ -1,0 +1,34 @@
+0.216	0.918	0.572	cung no bic la co j tuong so sanh, menh tao se cho rang than hiru
+0.216	0.895	0.450	qua lai voi minh deu co ten tuoi, danh vong va uy the.
+0.271	0.875	0.517	（3） Luc tac dong cia Hoa Khoa la khong vugt ra ngoai quy
+0.216	0.852	0.572	ci, con co ham nghia tiem tien, binh hoa; lic luan giai vi ben be，
+0.216	0.830	0.576	thong，.thuing ho se khong co ube muon hay y do doi hoi vuot qua
+0.216	0.808	0.572	gioi han; hon nira, trong qus trinh giao du cing se khiong co y tranh
+0.216	0.785	0.294	gianh, hay Iranh cuing hifu thang.
+0.268	0.763	0.520	（4） Niu luan vi muc dich giao du gitra ban be, hay luin ve
+0.216	0.742	0.576	phuong thic giao du, phin nhieu la tro chuyin trao doi voi nhau
+0.216	0.718	0.572	tam dic ve phuong difn hoc vin, tri thirc, hose tham du hiep hoi
+0.216	0.698	0.572	doin the lien quan din viec hoc hinh. Hoa Khoa den bao ve tuyiin
+0.216	0.677	0.572	"huynh no" cang turong tur nhur the dung cia Hoa Khoa d cung no
+0.216	0.653	0.572	boc, la chu vie su/ trao doi tri thirc va kitin giai vi chch gitr gin sirc
+0.216	0.632	0.572	khde, thjm chi la giao Iuru thong tin y hoc, caing nim trong phem vi
+0.216	0.608	0.041	nay.
+0.271	0.585	0.520	（5） Luc tc dong cia Hoa Khoa phin nhitu Ia so dhic vit
+0.216	0.565	0.572	phuong dien thm hon, tinh thian; do ao cung no boc co Hoa Khoa, la
+0.212	0.543	0.580	cha ve su tre gttip ctia bon be, phin nhieu la de nghi hay chi din co
+0.216	0.518	0.572	thien y. mi rat it khi tre gldp ve tal chinh. Noi mot chch tuong ddi.
+0.216	0.498	0.379	gica ban be cang rat it co su qua lai vit loi ich.
+0.268	0.477	0.524	（6） Do HGa Khon （nim sinh］ duy nhat cia menh tao thudc vit
+0.212	0.453	0.580	"tha cung" （ttc cung no bac）， Ih menh too thitu thai do doi dmg thin
+0.212	0.365	0.576	"huynb no"， tire co thei chding lai mot caich hiru hitu cic nguy co xiy
+0.212	0.345	0.576	ra dot ngot, trinh duoe cic tai nan tfem sin kieu "cong nghiep" （nhu
+0.212	0.320	0.383	tal nan may bay, tau thuyen ion, dong dat...）.
+0.271	0.302	0.517	（8） Cung n6 boc ih cung vi khi s6 cia cung phu mau, co Hba
+0.212	0.278	0.576	Khoa, chi ve cha me la nguoi phic hiu, tam tinh binh hoa, hoie la
+0.208	0.255	0.580	nguoi hieu biet, co hoc thirc; con chi ve cufe soing cia song than on
+0.212	0.233	0.056	dinh.
+0.268	0.210	0.513	（9） Cung no boc la cung vi bieu hien cia cung tir ni, trudmng
+0.216	0.190	0.565	hop Hia Khoa nhap cung no boc: Mot la, bieiu hitn cia con cai a
+0.212	0.168	0.576	ngan nap, lop lang, quyin Jam viec duoc bio dam: hai la. menh tgo
+0.212	0.145	0.572	hop tac dhiu tur lam an. phin nhieu Ja sur nghifp ving chac vi hop
+0.212	0.102	0.156	KHAN TIEN Bi NGH

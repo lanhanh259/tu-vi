@@ -1,0 +1,35 @@
+0.212	0.917	0.320	9.2. TAM BẢN THIÊN ĐỊA NHÂN
+0.271	0.873	0.353	9.2.1. Nguyên tắc tài tam thiên địa nhân
+0.271	0.828	0.520	Thiên bàn là tượng không gian (giới hạn phạm vi sự việc); địa
+0.212	0.807	0.580	bàn là tượng thời gian (giới hạn khoảng thời gian xảy ra sự việc):
+0.212	0.783	0.580	nhân bàn là ứng số (định thời gian ứng nghiệm sự việc). Vận dụng
+0.208	0.762	0.584	tam tài thiên địa nhân bàn tức là vận dụng tam bàn ba cấp trùng
+0.212	0.740	0.580	điệp, nguyên tắc là "thiên nhân hợp nhất, địa trung tàng tượng", và
+0.212	0.717	0.580	"một cấp quản một cấp", quyền hạn và trách nhiệm phân công rỡ
+0.212	0.693	0.048	răng:
+0.264	0.670	0.528	- Muốn xem đại vận tốt hay xấu thì dùng phi cung hón tương
+0.212	0.652	0.126	của thiên bàn.
+0.268	0.628	0.524	- Muốn xem lưu niên tốt hay xấu thì dùng phi cung hóa
+0.212	0.608	0.164	tượng của địa bàn.
+0.268	0.583	0.524	- Muốn xem lưu nguyệt tốt hay xấu thì dùng tứ hóa [luu
+0.212	0.563	0.052	niên].
+0.268	0.518	0.520	Nguyên tắc "nguyên cục quản đại vận mà ứng ở lưu niên".
+0.212	0.497	0.580	tức là nguyên cục và lưu niên là thiên nhân họp nhất, đại vận là "địa )
+0.212	0.473	0.580	trung tăng tượng" (trong "địa" có chứa tượng). Rôi theo thứ tự mà
+0.212	0.450	0.576	loại suy, "đọi vận quản lưu niên mà ứng ở lưu nguyệt", "lưu niên)
+0.216	0.428	0.569	quản lưu nguyệt mà ứng ở lưu nhật", "lưu nguyệt quản lưu nhật mà
+0.216	0.407	0.546	ứng ở lưu thời", phương pháp dùng "thiên địa nhân" tương đồng
+0.268	0.383	0.520	Phi cung hóa tượng của mệnh bàn ngúyên cục chỉ là thùy
+0.212	0.362	0.576	tượng. "thùy tượng" thì chưa ứng cát hung. Nói một cách khác, nếu
+0.212	0.340	0.580	không có hành hạn đại vận, lưu niên đi thuận và đi nghịch khơi
+0.212	0.317	0.576	động, thì làm sao lấy tượng để luận việc ở tam bàn ba cấp? Làm sao
+0.212	0.297	0.442	biết được định số và ứng số của mệnh tạo ở chỗ nào?
+0.268	0.275	0.524	Ví dụ, thông thường nguyên tắc luận đoán tình cảm và hôn
+0.212	0.252	0.576	nhân là lấy cung phu thê làm chủ, đại khái cung phu thê có ba loại
+0.212	0.228	0.580	(cung phu thẻ của nguyên cục, cung phu thê của đại vận, cung phu
+0.212	0.208	0.405	thê của lưu niên), rốt cuộc cung nào làm chuẩn?
+0.271	0.182	0.520	Cung phu thể của nguyên cục, cung phu thê của đại vận, và
+0.212	0.163	0.576	cung phu thê của lưu niên, một là thiên bản, hai là địa bản, ba là
+0.212	0.140	0.580	nhân bàn. Thiên bàn là giới hạn phạm vi sự việc; địa bàn là giới hạn
+0.212	0.090	0.030	700
+0.494	0.095	0.294	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHÁI

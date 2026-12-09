@@ -1,0 +1,34 @@
+0.308	0.916	0.385	khoang cich voi nguoi phoi ngiu. Di nhieu luc turong minh hieu tall
+0.308	0.896	0.387	ro doi phuong, bat kE lha ve ch tinh hofe co nfi tinh, nhung thuc ra
+0.305	0.874	0.390	khong phai vay, cho nin Nic tinh gikic, cim thay giding nhu co ngutr
+0.305	0.854	0.390	ip ndm kE ben, duong nhiin khing cuing difu den nai nghi ngd
+0.305	0.828	0.228	nguoi ban doi la nguoi ngoat hanih tinh
+0.346	0.788	0.318	6.3.29.Truic vi sau kit hin ai c6 thai di khic nhau？
+0.346	0.742	0.349	Lic moi yeu nhau， "mft niza kis cis ban quan tam cham sox
+0.305	0.721	0.390	va doi xi rat diu ding mol chuyin dfu dE ban quytt dinh, khong
+0.305	0.699	0.390	ngb sau khi ket hon, tinh chch va thai d6 dfu thay d0i 180 d6, s0 vail
+0.305	0.677	0.277	IGc moi yiu nhau gibng nh mnft nguoi khkc way，
+0.346	0.655	0.349	The gioi cia hai ngubt trube khi kat hda va sau khi ket hin
+0.305	0.633	0.390	khdc nhau rat nhifu? Rot cufc, sau khi ket hdn la niem hanh phic
+0.305	0.611	0.390	noi tiffp, hay lh giling nihu ngubi ta noi "hon rhain lh nim mG cia
+0.305	0.589	0.064	tinh yeu~？
+0.349	0.545	0.226	Liem Trinh, Tham Lang tai cung menh：
+0.346	0.524	0.349	Hai sao dho hoa dfu o cung mnfnh, nam thl tudin ti nho nha，
+0.305	0.503	0.390	nar thi yeu kifu ding yeu, bat lufn nam hay ni diu rat dugc ngudr
+0.305	0.481	0.390	khhc gidi df mit, rat co difu kifn trd thanh cao thi trong tinh
+0.305	0.461	0.390	tnuing, Do tlfp xdic hole giao du nhifu nguoi khae gioi, rat de lam
+0.308	0.438	0.385	cho nguoi ta khong chuyin nhit trong tinh yeu: nhug tren thuc te
+0.308	0.418	0.387	tir noi thim siu nhat trong tim hin, ho thaing thifu chm gifc an
+0.305	0.394	0.392	todn, cho nen khong ngimg di tim kitm tinh yiu. Nhung chi cin trai|
+0.308	0.374	0.390	qua mit cuic tinh ho se tnuing thinh, sau khi ket hon phin nhitu
+0.308	0.352	0.390	deu co the an tim lam ching tot, iam vo tok, xem trong bau khong
+0.308	0.328	0.387	khi hanh phic cis gia dinh, cing xem trong chit lurng cufe sding.
+0.308	0.306	0.390	Do khi gip phai nhimg doi tugng yeu thich, ho se luon xem xet tir
+0.308	0.286	0.387	nhifu phuong dien, cin thin chon lua, cho nin ngubi ma ho chon
+0.308	0.263	0.387	Phin nihieu deu co dieu kitn vjt chit va dja vixa hoi kha tot, co ning
+0.308	0.241	0.387	Iurc. Trong cufc s6ing gia dinh, tinh da tinh truke khi ket hon cing sel
+0.308	0.221	0.274	chuyen thanh tinh lo ling chJim sbc cho gia dink|
+0.349	0.175	0.226	Cu Mon thu menh o cung Ti hojc Ngo：
+0.349	0.153	0.346	Cu Mon la sao c6 tinh chat tur lo cho minh, co tai quan sit tinh
+0.308	0.113	0.074	HSNGOLS
+0.667	0.099	0.023	743

@@ -1,0 +1,32 @@
+0.305	0.916	0.390	Cu Min, thi khoing the theo phuomg chimn "iom Ling la vang" duros，
+0.305	0.896	0.390	mh phai noi khoa truong ning iuc va thin the dia vi cua ban len gip
+0.305	0.879	0.292	mubi lin, mbi c6 the lot vio mit xanh cia ngubi iy.，
+0.346	0.835	0.351	Tren la cic khuynh huing chon nguoi phoi ngau khic nhau
+0.305	0.811	0.392	cin air cac sao o cung phu the, nhung tiay theo su bitin hoa cia tir
+0.305	0.791	0.392	hoa ma vin tinh cim si bitn ding thay dsi rat 1om, c6 lic khic mit
+0.305	0.771	0.313	troi mot vue so woi li tuong thit su cia "mbt nira kia"！
+0.346	0.729	0.308	6.3.7. Miu ngwii nio bip din ngwii ban dang yfu？
+0.346	0.685	0.351	Mbi ngubi dfu co so thich khkc nhau, c6 ngubi thich "mot
+0.305	0.663	0.392	nira kia" Lh “nguoi yiu be bong：. c6 ngubi thich "mot nira kia" c ca
+0.305	0.640	0.392	tinh manh me, buong binh, gan da, hung hin. Nhing ngubi dang
+0.305	0.618	0.392	yeu di tren con duimg tinh, phin Iom thin hGn dfu bi dho dien; nfu
+0.305	0.596	0.392	di sal huong, du ban ds to lo rat nhieu tinh cam, thi cing nhu mang
+0.305	0.574	0.392	mi nhan cho nguoi mi nhin, chi uding phi cong phu mb thoi. Trong
+0.305	0.551	0.390	menh ban, can cung phu the phi Ho Loc nhip cung tai bach la chi
+0.305	0.530	0.387	ve chi tieu chon lua nguos phoi ngau hay ban tinh cua mot nguo
+0.308	0.510	0.387	Neu ban la nguot dang yeu doi tuong thi xem trong menh ban cia
+0.305	0.488	0.390	he, can cung phu the phi hoa nhip cung thi bach khith sao ribo H6a
+0.305	0.465	0.390	Loc do chinh la tinh chat cua nguoi ban dang thich. Hoa Loc nhip
+0.305	0.443	0.254	vho cung nbo, d6 lh boi cinh tinh yfu cia ho.
+0.349	0.401	0.349	Neu can cung phu the cia nguoi ay lh Gifp. phi H6a Loc
+0.305	0.379	0.244	nhip cung tai bach （Liem Trinh H6a Lock：
+0.346	0.357	0.349	Ngubi Sy thich ban tinh tring o6 chut Su sau, con c6 khi chat
+0.305	0.335	0.390	nghe si, tok nhat Ih dimg noi nhieu, cir chi binh thuing doan trang
+0.305	0.313	0.390	tao nhi, nhung tinh cim dinh cho ho phhi tuyet doi trung thanh va
+0.305	0.291	0.390	manh liet Neu d5i tugng cia ban la mau ngubi nay. co le ben phai
+0.308	0.271	0.387	4p minh hoi thain kinh chit mot chit, va bin thin ban cang phai co
+0.305	0.247	0.295	chit thiin phii vE nghe thuit hay vin hoc moi duoc.
+0.346	0.207	0.349	Neu can cung phu the cia ngubi iy li At. phi Hoa Loc nhip
+0.305	0.185	0.200	cung, tai bach （Thien Co H6a Lic：
+0.346	0.162	0.349	Nguoi ay thich nguoi co tinh tinh nhu thujn, chuyen gi cing
+0.667	0.109	0.021	67

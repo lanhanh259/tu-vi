@@ -1,0 +1,36 @@
+0.349	0.919	0.192	Nữ mệnh cung phu thê có Đã La:
+0.346	0.897	0.349	Nếu nói ra có thế sẽ có người phân đãi, nhưng cá tính của
+0.308	0.874	0.385	chống bạn đúng là giống một loại tính cách của phụ nữ, tự khép kín.
+0.305	0.854	0.387	hay hoài nghi, có vấn đề cũng không lên tiếng, tự than oán tự dẫn
+0.305	0.833	0.387	vặt. lại ưa nhớ thù xưa, có cái nhìn thiển cận, hẹp hời... (chúng tôi
+0.308	0.810	0.387	vừa mới hình dung nhân vật Lâm Đại Ngọc trong tác phẩm Hông
+0.305	0.790	0.390	Lâu Mộng của Tào tuyết Cân), nghe có vẻ rất đáng so phải không
+0.305	0.769	0.390	bạn? Nhưng thực ra họ là mẫu tỉnh nhân điến hình của rất nhiêu nữ
+0.308	0.747	0.387	sinh; viì họ rất dịu dàng. lăng mạn, chu đáo, tinh cảm êm di như
+0.305	0.726	0.390	nước. Nhưng nói cho cùng thì chống và tỉnh nhân là hai chuyện khác
+0.305	0.705	0.390	nhau, một tỉnh nhân cực kà lằng mạn chưa chắc là một người chông
+0.305	0.682	0.387	hoàn mĩ. Đối với rất nhiêu phụ nữ thì được "ăn kẹo ngọt" còn quan
+0.305	0.662	0.390	trọng hơn là được "ân bính mì trét bơ"; còn những phụ nữ thành đạt
+0.305	0.640	0.387	ngày nay, trông thấy các ông chủ lớn hay những đần ông nỗ lực bình
+0.305	0.618	0.387	thường, họ đều chế: trong nhà có vị hoàng tử này thì lãng mạn gì
+0.305	0.598	0.387	chứ? Huỗng hỗ đa sâu đa cảm chỉ là cá tính của "người ly", tuy
+0.305	0.574	0.390	không có nghĩa là họ sống đựa vào đản bà, có điêu, tâm hỗn của vị
+0.305	0.556	0.387	hoàng tử này có thể rất mẫn cảm, mà còn rãt thù dai. Vì vậy lúc bạn
+0.305	0.530	0.390	nói chuyện với "người ấy" cần phải thận trọng, đừng làm họ bị tốn
+0.305	0.510	0.049	thương (
+0.349	0.465	0.223	Nữ mệnh cung phu thẻ có Vân Xương:
+0.349	0.444	0.344	"Một nửa kia" của bạn có khí chất ôn hòa, thanh nhã, là mẫu
+0.305	0.421	0.390	đàn ông điến trai, cách ăn mặc sang trọng và có phẩm vị, phong thái
+0.305	0.399	0.390	ung dung, có khí chất; họ có thế lên đõi ngôi ngấm sao với bạn, đúng
+0.305	0.375	0.387	là một tinh nhân tuyệt vời. Nhưng nếu bạn là người phụ nữ tài giỏi,
+0.305	0.355	0.390	có thế sẽ phát điên vì "người ấy", người gì mà chẳng quan tâm gì
+0.305	0.332	0.390	đến sự nghiệp, chi biết vui choi, còn là một chuyên gia yêu đương
+0.305	0.310	0.387	nửa chú! Lúc đã quyết định không muốn yêu nữa, "người ấy" có thể
+0.305	0.290	0.297	lập tức phúi tay, khiến bạn phải cảm thấy "ởn lạnh".
+0.349	0.246	0.210	Nữ mệnh Văn Khúc ở cung phu thê:
+0.349	0.224	0.346	"Một nửa kia" của bạn có thể là một người đàn ông đáng yêu
+0.305	0.200	0.387	hoặc điển trai; "người ấy" lúc nào cũng có nụ cười ngọt ngào trên
+0.305	0.178	0.390	môi, nếu bạn muốn làm một tình nhân theo kiểu "chị" hay "mẹ" của
+0.305	0.158	0.390	"người ấy" thì họ sẽ là "một nửa kia" tốt nhất của bạn. Nữu không.
+0.305	0.113	0.023	172
+0.495	0.116	0.200	TRUNG CHÂU TẾ V1 DẦU SỐ - TỪ HÔA PHẢI

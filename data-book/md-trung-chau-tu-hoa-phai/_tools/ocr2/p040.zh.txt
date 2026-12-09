@@ -1,0 +1,35 @@
+0.308	0.919	0.385	vin tot. Vi Hba Lic ［nam sinin） gip H6a Ki （dai vanj c6 thE bitn
+0.308	0.897	0.385	thanh “Song Ki" rat xaiu, nhung H6a Ki ［nim sinh） gip Hoa Lix （dai
+0.305	0.874	0.226	vinl thi Lai khing bitn thinh "Song Ki.
+0.349	0.854	0.344	Duong nhitn, nhing difu thujt o trin vE tnuing hop H6a Ki
+0.308	0.832	0.385	［nim sinh） gip Hoa Loc Idai vin） hoje H6a Lic （nim sinhl gip H6a
+0.308	0.810	0.385	Ki ［dai vin）， cin phii tnuy cinu che cung Hba Lic va Hba Ki ［nim
+0.308	0.788	0.385	sinhl toa thd xem co thich ding hay khing, mol co the dua ra giail
+0.308	0.768	0.146	dodn tinh tE vh chinh xid|
+0.346	0.705	0.346	Nhur da blet, goi 'ngi cung'， tie lh cung minh, cung tli boch，
+0.305	0.684	0.387	cung tat ach, cung quan Ifc, cung phac dic cle cung cin Iai la “tha
+0.308	0.663	0.385	cung". Xet o goc di nhil phin phip, lc cung thien di lien can den
+0.308	0.640	0.385	vin ra bin ngoll, di xa, xull ngogl va duyin voi ngvbl o bin ngoal，
+0.308	0.618	0.385	thi no lh "ngi cung"， neu khong, nb cing duoc xem lh "tha cung"
+0.308	0.598	0.385	（xin xem tet "Cung thitn di bift hufn'） Dimg o goc do g nghia cia
+0.308	0.577	0.387	mit cha de gisi thich "tha curtg'. d6 lh che cung phu miu, cung
+0.305	0.556	0.387	huynh de, cung phu the, cung sir na, cung no bo, lh chi nhing sinh
+0.305	0.532	0.164	menh thE khong phai Lh "ta，
+0.349	0.510	0.344	Thing thuing, ngubs hoe Ti Vi Dfiu S5 c6 kinh nghitm, d6i
+0.305	0.490	0.387	voi tinh chit cia chc sao dfu c6 khli nifm co bin, nhung lc phin
+0.308	0.468	0.387	tich lujn gidi chc sao o "tha cung' thi khong thuyet minh ro rang
+0.308	0.446	0.385	duroc. Vidu, ngvbi c6 Thai Duong, Thii Am" o cung mfnh （khoan
+0.308	0.426	0.385	noi dein cuc ngi hinb）， cung huynh de la -Vi Khic, Thien Phi"， ben
+0.308	0.404	0.385	khong tihe lay tinh chat cia "Vi Khdc, Thitn Phi" de lubn gibi cal
+0.308	0.382	0.385	tinh cia anh em menh tao, hudng h5 anh em khing chi c6 mot
+0.305	0.360	0.387	nguoi; mh ciin phai dimg o g6e do so sinh va turong giao de phan
+0.308	0.338	0.387	tich dsc tinin cia "Thai Duong, Thhi Am'. Co nghia La, ket caiu minh
+0.308	0.316	0.385	I “VG Khic, Thien Phi" cia anh em la difu ma ban thin menh tao
+0.308	0.295	0.385	khong c6 hose do la difu dang so sinh voi minh tao. Vi anh em deu
+0.308	0.273	0.385	co menh bin cia rieng mninh, nen lic lujn doin thien ban, vE anh em
+0.308	0.251	0.385	chi co the ding phuong phip so stnh de suy dini Lic luin doin dia
+0.305	0.227	0.387	ban, cing co the noi trong tay cia minh tao hic nio cing c ratl
+0.308	0.209	0.387	nhieu tien hoke co tien nhifu gir cf dinh, bof vi cung huynh de con
+0.308	0.187	0.387	1a “kho tien"， mna "Va Khic, Thien Phir ro ring ia bieu thi mot s6
+0.305	0.160	0.387	Hten IGn. Di nhur vay. niu khing hifu no j nghin TEs Dag binh cia
+0.495	0.120	0.197	TRUNG CHAN TE WI DAU SO -TE HOA PHLAI

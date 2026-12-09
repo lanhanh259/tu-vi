@@ -1,0 +1,38 @@
+0.212	0.917	0.580	co the bat dhiu tur chinh tinh o cung minh, day la so lugc ve ca tinh，
+0.212	0.897	0.580	nhung phurong thirc nay chua phai la doan menh, d6i voi viec dy
+0.212	0.875	0.580	doan tuong lai ching co j nghia gi. Dinh nghia "chuain" cia vifc
+0.212	0.852	0.580	dodn menh co rat nhitu mic d6 khac nhau, mai mot ca nhan cing si
+0.216	0.828	0.576	co dinh nghia "chuain" khic nhau. Trong Ti Hoa phai, dinh nghia
+0.212	0.807	0.580	"chuan" cia viec dodn menh la kha phirc tap, cac ban cin phai tim
+0.212	0.783	0.580	hleu tuan tur cac vin de theo nhimg cich rieng re, sau do tong hop
+0.212	0.762	0.580	ching lai thi moi co the "dung hoi quan thong"， bude vio canh gidi
+0.212	0.742	0.238	tham siu cia Tir Vi Dfu S5.
+0.271	0.718	0.520	Duci dy la cac y tuong co bin cia truing hop cung tai bach
+0.212	0.697	0.093	tu Hoa Ki：
+0.271	0.673	0.520	（1） Cac ban co the dinh cung tai bach tur H6a Ki la "dieu kien
+0.212	0.652	0.580	tieu cue cia viec kifim tftn"， hofe la "khong gibi nim bit co hoi™， va
+0.212	0.628	0.580	con co tinh chit "khto qud ma thinh vung". Hanh vi cia cung tal
+0.212	0.608	0.580	bach tur Hoa Ki la phin xa phat xust tir cung tai bach, day lh thai do
+0.212	0.585	0.576	phin img duyin khoi tir lic minh tao gip vin de trong nghie nghitp.
+0.212	0.563	0.580	D6 la vi"phuong phap hop I" hay "ing dung hop li tri thic chuyin
+0.212	0.542	0.580	nghiep cd htru" de "kitim nhitu tfen" duoc van dung khong thoa
+0.212	0.518	0.580	ding, dain dfin hut haing. Nhur vay khic rit nhftu so vdi bifu hien cia
+0.212	0.497	0.580	H6a Ki ［ndm sinh］ o cung tai bech: vi H6a Ki Inam sinh］ cung tai
+0.212	0.475	0.580	bach la g tuong： "a& dat muc dich se bit chip thi doan"， nen cang
+0.212	0.453	0.580	de c6 tinh trang, kitim tfen vuot qus gioi han cho phep, hosc c6 bin
+0.208	0.428	0.584	Iinh kitim tien trong hoin canh phirc tap thi phi: con cung tai bach tur
+0.212	0.407	0.580	Hoa Ki la y turong: co co hoi kifm tien nhumg xir tri khong thoa ding
+0.212	0.385	0.580	nen dsnh mait thii co tot, do anh huring cia tam Ii cilu an （tur H6a Ki
+0.212	0.362	0.216	se chieu cung phiic dirc）.
+0.268	0.340	0.524	（2） Mot doi vi tien ma phai bon ba, lao tam lao luc, khong co
+0.212	0.318	0.580	cam giac an toan ve tien bac, trong cach xir sur doi dai ngam c long
+0.212	0.298	0.580	nghi ki, khong tin nhifm ngubi khac; cho nen ldc gip chuyin, di
+0.208	0.275	0.584	tthanh "kheo qud ma thanh vung"， xay ra tinh trang ton hai ngudi ma
+0.208	0.253	0.245	ciing khong co loi cho minh.
+0.268	0.230	0.524	（3） Ve lap truong kitm tien va gitr tien, thuimg thay tinh
+0.208	0.207	0.584	trang tieu xai tien thieu thoa dang: di nguoi co cach cuc nay rat xem
+0.208	0.185	0.584	trong tien bac, nhung lai khong gibi xir li tien bac, cho nen de xay ra
+0.212	0.162	0.580	canh ting quan, kho gitr dugc tien. Xet o goe do khac, co nguy ca bi
+0.208	0.142	0.584	“trir titn" de den biu thiet hai do sai pham trong nghiep vu. Gia thiet
+0.212	0.093	0.030	$20
+0.494	0.098	0.297	TRIING CHAL TIY VI DAU SO -TETHOA PHIAI

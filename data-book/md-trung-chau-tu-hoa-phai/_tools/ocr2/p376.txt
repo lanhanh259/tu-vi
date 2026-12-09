@@ -1,0 +1,32 @@
+0.349	0.919	0.349	Cho nên Từ Vi ở bốn cung Tí Ngo Mão Dậu, sẽ chịu sự ảnh
+0.305	0.899	0.392	hưởng rất lớn của Tham Lang, đo Tham Lang ở đổi cung hoặc đỗng |
+0.341	0.855	0.315	Rối lại phân biệt Từ Vi ở cung Tỉ và Từ Vi ở cung Ngo.
+0.346	0.835	0.349	Từ Vi độc tọa ở hai cung Tỉ hoặc Ngo. Tham Lang ắt sẽ ở đối
+0.305	0.811	0.390	cung: Từ Vi và Tham Lang đông cung ở hai cung Mão hoặc Dậu; cho
+0.305	0.791	0.392	nên Từ Vi ở các cung Tỉ, Ngo. Mão, Dậu sẽ bị ảnh hưởng rất lớn của |
+0.346	0.747	0.349	Từ Vi và Phá Quản đông cung ở hai cung Sửu hoặc Mùi.
+0.305	0.729	0.390	Thiên Tưởng ắt sẽ ở đổi cung; Từ Vì và Thiên Tướng đồng cung ở hai
+0.305	0.705	0.390	cung Thin hoặc Tuất, Phí Quân ắt sẽ ở đối cung; cho nên Từ Vì ở các
+0.305	0.685	0.392	cung Thìn, Tuit, Sửu, Mùi sẽ bị ảnh hưởng rất lớn của Thiên Tướng
+0.305	0.663	0.092	hoặc Phá Quân.
+0.346	0.640	0.351	Từ Vì và Thiên Phủ đồng cung ở hai cung Dẫn hoặc Thân,
+0.308	0.620	0.387	Thất Sát ắt sẽ ở đối cung: Từ Vi và Thất Sắt đông cung ở hai cung Tì
+0.305	0.598	0.390	hoặc Hợi. Thiên Phú ắt sẽ ở đối cung; cho nên Từ Vì ở các cung Dẫn.
+0.308	0.577	0.374	Thân, Tì. Hợi sẽ bị ảnh hưởng rất lớn của Thiên Phú hoặc Thất Sát.
+0.349	0.532	0.246	Mục tiêu quan sát sự thành bại của Tử Vi:
+0.346	0.512	0.274	(1) Xem Tứ Vi rơi vào cung mạnh hay cung yếu:
+0.346	0.488	0.349	Cung mạnh là các cung mệnh, tải, quan, điên; cung yếu là các
+0.305	0.465	0.149	cung phụ, tật, huynh, nó.
+0.346	0.443	0.349	Nếu Để tính ở cung yếu, là ý tượng: người này vất và, dù có
+0.308	0.423	0.387	sự trọ giúp, cũng không phải là phúc. Cho nên nam mệnh thì Từ Vi
+0.308	0.401	0.367	không ưa ở cung phúc đức; nữ mệnh thì Từ Vi ưa ở cung phu thê.
+0.346	0.357	0.131	(2) Xem hai cung giáp:
+0.346	0.335	0.349	Có nghĩa là, muốn luận sao Tử Vì thì phải xem Tà Phụ và
+0.308	0.313	0.387	Hữu Bật có ở hai cung lân cận hay không? Hai cung lần cận có cát
+0.308	0.291	0.387	tính nào giáp không, có sát tinh giáp không, và chính tinh của hai
+0.308	0.269	0.190	cung này có mạnh vượng không?
+0.346	0.227	0.244	(3) Xem có "bách quan triều cùng" không?
+0.349	0.204	0.346	Từ Vi Để tọa cần phải lấy Tà Phụ và Hữu Bặt làm tướng; lấy
+0.310	0.184	0.385	Thiên Tướng, Vẫn Xương, Văn Khúc làm tủy tùng; lãy Thiên Khôi.
+0.310	0.163	0.385	Thiên Việt làm quan truyền lệnh; lấy Thái Dương và Thái Âm làm
+0.308	0.116	0.023	376

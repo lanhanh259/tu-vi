@@ -1,0 +1,35 @@
+0.349	0.918	0.346	Vì cung nỗ bộc là cung vị "tuyệt tinh", nên có thể xem về
+0.308	0.897	0.387	mệnh cách của con cái thành bại thay đổi thế nào. Xem tỉnh hình con
+0.308	0.875	0.385	cái giao du bạn bè, quan hệ với người tốt hay xấu. Cũng có thế xem
+0.308	0.854	0.385	vận đảo hoa, duyền với người khác giới của mệnh tạo; vi sự phát
+0.308	0.832	0.387	triển tinh duyên với người khác giới có liên quan trực tiếp đến tâm
+0.308	0.811	0.221	sự, tâm trạng, quan niệm của mệnh tạo.
+0.346	0.788	0.349	- Cung vị quan lộc của cung từ nữ lập thái cục là cung phụ
+0.308	0.771	0.031	mẫu:
+0.349	0.746	0.346	Có thế xem vẽ học lục, vận thể sự nghiệp, và hành vi của con
+0.308	0.726	0.387	cái. Cung tử nữ là cung vị "họp tác", nên còn có thế xem tinh hình
+0.308	0.702	0.231	hợp tác của mệnh tạo thể nho, lợi hay hại.
+0.346	0.680	0.349	- Cung vị điến trạch của cung tử nữ lập thái cực là cung
+0.308	0.658	0.038	mệnh:
+0.346	0.638	0.349	Xem tỉnh trạng gia đình, gia vận. "kho tiên" và tinh trạng sản
+0.308	0.616	0.108	nghiệp của con cái.
+0.346	0.594	0.349	- Cung vị phúc đúc của cung tử nữ lập thái cực là cung
+0.308	0.572	0.059	huynh đệ:
+0.349	0.551	0.346	Xem tư tưởng, thị hiểu, sở thích, quan niệm hưởng thụ, phúc
+0.308	0.529	0.387	phận, nguồn tiên tải và tuổi thọ của con cái. Cũng có thể dùng để
+0.308	0.507	0.387	xem tinh hình hưởng thụ đào hoa sắc đục của mệnh tạo; nếu cung
+0.308	0.485	0.387	huynh đệ có Hóa Kị, chủ về sinh hoạt tính đục của vợ chồng không
+0.308	0.461	0.082	được hòa hợp.
+0.346	0.441	0.349	- Cung vị phụ mẫu của cung tử nữ lập thái cục là cung phu
+0.308	0.423	0.023	thê:
+0.349	0.399	0.346	Xem công danh, học lực của con cái. Cung vị phụ mẫu của
+0.308	0.377	0.387	cung từ nữ tức là người phối ngàu của mệnh tạo, cho nên cung phu
+0.308	0.355	0.387	thẻ trong trường hợp này còn có thể xem vẽ gene di truyên mà con
+0.310	0.333	0.087	cải thứa hưởng.
+0.349	0.298	0.190	1.8.5. Cung tài bạch lập thái cyc
+0.349	0.249	0.092	- Cung tài bạch:
+0.349	0.227	0.336	Dùng để xem cách thức và năng lạc kiếm tiên của mệnh tạo.
+0.349	0.207	0.346	- Cung vị huynh đệ của cung tài bạch lập thái cực là cung tật
+0.349	0.165	0.344	Xem tiên bạc có thành tựu hay không, tình trạng quản lí tài
+0.308	0.116	0.018	54
+0.495	0.123	0.197	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHẢI

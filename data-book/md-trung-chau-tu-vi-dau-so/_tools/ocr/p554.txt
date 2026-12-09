@@ -1,0 +1,67 @@
+0.211	0.937	0.591	Tham Lang Liêm Trinh đồng độ, nam đa lãng đăng nữ đa dâm.
+0.207	0.915	0.140	- Dịch nghĩa:
+0.209	0.894	0.639	Tham Lang và Liêm Trinh đồng độ, nam mệnh phần nhiều
+0.138	0.871	0.441	phóng đãng, nữ mệnh phần nhiều đa dâm.
+0.209	0.849	0.113	- Chú giải:
+0.211	0.828	0.639	Gặp sát tinh và sao đào hoa, còn gặp Thiên Mã mà không có
+0.136	0.805	0.715	sao lộc; hoặc gặp Hoa Tinh mà không có sao lộc mới đúng. (Xem
+0.137	0.783	0.146	nình 196, 197)
+0.140	0.742	0.047	MẸNH
+0.285	0.743	0.025	TI
+0.318	0.743	0.074	PHỤ MÂU
+0.450	0.742	0.045	NGỌ
+0.497	0.743	0.080	PHÚC ĐỨC
+0.634	0.744	0.146	MÙI ĐIÊN TRẠCH
+0.793	0.743	0.051	THÂN
+0.138	0.731	0.107	Liêm Trinh hôm
+0.320	0.731	0.099	Cự Môn vượng
+0.499	0.730	0.119	Thiên Tưởng nhân
+0.679	0.730	0.113	Thiên Đồng vượng
+0.142	0.719	0.103	Tham Lang hđm
+0.680	0.719	0.109	Thiên Lương hđm
+0.138	0.706	0.039	Đã La
+0.138	0.695	0.064	Thiện Ma
+0.226	0.695	0.055	Cô Thần
+0.139	0.682	0.068	Vin Khúc
+0.226	0.682	0.070	Thiên Diêu
+0.140	0.664	0.086	HUYNH ĐỆ
+0.269	0.664	0.043	THÌN
+0.318	0.661	0.072	Vi dụ 1:
+0.682	0.662	0.066	Ự Nghiệ:
+0.807	0.664	0.043	DẬU
+0.140	0.652	0.095	Thải Âm nhàn
+0.318	0.644	0.355	Sinh giờ Siu, ngày 5, tháng 5, năm Đinh
+0.682	0.651	0.095	Va Khóc Vượn
+0.675	0.640	0.099	Thất Sat Nhân
+0.676	0.627	0.074	Thiên Việt
+0.318	0.616	0.285	Chủ về nam lãng đăng, nữ tham dâm
+0.676	0.615	0.156	Văn Xương Thiên Hư
+0.137	0.584	0.077	PHU THÊ
+0.267	0.584	0.045	MÃO
+0.676	0.584	0.086	GIAO HOU
+0.676	0.580	0.172	Tha Dương ham TUAT
+0.138	0.571	0.105	Thiêa Phú bình
+0.136	0.504	0.057	TỪ NỮ
+0.269	0.504	0.130	DẪN TÀI BẠCH
+0.454	0.504	0.119	SỮU TẬT ÁCH
+0.647	0.504	0.103	Tỉ THIÊN DI
+0.813	0.504	0.035	HƠI
+0.316	0.492	0.080	Từ Vi miếu
+0.497	0.491	0.099	Thiên Cơ miếu
+0.675	0.493	0.070	Linh Tinh
+0.316	0.478	0.113	Phi Quâa vượng
+0.676	0.479	0.076	Thiên Khôi
+0.318	0.467	0.053	Quá Tü
+0.318	0.455	0.076	Thiên Hinh
+0.456	0.418	0.074	H. 196
+0.205	0.375	0.160	- Nguyên văn:
+0.214	0.354	0.324	*iE*RZ*7,8****#
+0.209	0.333	0.581	Tham ngộ Dương Đà cư Hợi Tỉ, danh vi Phiếm thủy đào hoa.
+0.207	0.310	0.143	- Dịch nghĩa:
+0.207	0.286	0.643	Tham Lang gặp Kinh Dương, Đà La ở cung Hợi và Tí, gọi là
+0.136	0.264	0.240	"Phiếm thủy đào hoa".
+0.205	0.241	0.119	- Chú giải:
+0.201	0.221	0.649	Xem các mục liên quan đến cách cục "Phiếm thủy đào hoa"
+0.137	0.198	0.159	rong sách này.
+0.137	0.118	0.229	KHĂM THIÊN GIÁM BÍ CÁP
+0.797	0.113	0.043	557

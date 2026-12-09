@@ -1,0 +1,33 @@
+0.305	0.919	0.390	của mệnh tạo ở nơi làm việc, nếu có thái độ mềm mỏng uyên chuyến
+0.305	0.899	0.128	hơn thì càng thuận lợi.
+0.346	0.859	0.238	6.1.3. Ai có thể thuyết phục người khác?
+0.346	0.815	0.333	Thiên Cơ, Thiên Lương thủ mệnh ở cung Thìn hoặc Tuất:
+0.346	0.791	0.349	Thiên Cơ được xếp vào hàng cao thủ về cơ tri, ứng biến lanh
+0.305	0.769	0.390	lẹ và có tài nói chuyện có sức thuyết phục: còn Thiên Lương tướng
+0.305	0.749	0.390	mạo đôn hậu làm cho người tin phục kiếu phối họp này có điều kiện
+0.305	0.726	0.390	tiên thiên khá thuận lợi; còn cung tài bạch có Thiên Đồng. Thái Ảm là
+0.305	0.705	0.390	biếu hiện lời nói, cử chỉ thân thiết, ôn hòa, làm cho người ta phải
+0.305	0.685	0.203	lông bản tay đang nấm chặt tái tiên.
+0.346	0.640	0.144	Cự Môn ở cung tài bạch:
+0.346	0.620	0.349	Vận dụng tài nói chuyện đề mưu sinh là đặc sắc của mệnh
+0.305	0.596	0.392	cách này. Người có Cự Môn ở cung tài bạch không nói thao thao bất
+0.305	0.574	0.390	tuyệt, không nói xấu hay nói giềm pha như hạng người tấm thường.
+0.308	0.552	0.387	Kĩ thuật nói chuyện là, nễu tránh nói những vẫn để nghiêm trọng mà
+0.305	0.530	0.390	chỉ nói những vấn thứ yếu, sẽ càng làm cho người ta này sinh tâm li
+0.308	0.508	0.390	đễ phòng bị lửa gạt; còn người có Cự Môn ở cung tài bạch, lời nói sắc
+0.308	0.487	0.390	bén, chỉ trong vòng hai ba câu là họ đã công phá được tâm li phòng
+0.308	0.468	0.387	vệ của người nghe, thậm chí còn tải hơn, chỉ trong thời gian ngắn họ
+0.305	0.444	0.390	có thể làm cho người khác tăm phục khẩu phục, kết quả là làm cho
+0.305	0.424	0.390	túi tiên của người ta không cánh mà bay. Cho nên người có kết cầu
+0.305	0.401	0.305	này thường thường là người tiêu tiến không tinh toán.
+0.346	0.357	0.351	Cung tải bạch ngoại trử chính tinh, còn có Địa Không hoặc
+0.305	0.335	0.123	Địa Kiếp đồng cung:
+0.344	0.316	0.354	Phương cách biểu đạt của người có Địa Không. Địa Kiếp ở
+0.305	0.293	0.392	cung tài bạch là khoa trưong, phóng đại những chuyên khó kiễm
+0.308	0.271	0.390	chứng. làm cho người ta có cảm giác họ không khoa trương, phóng
+0.308	0.249	0.387	đại; mả thực ra họ không nói thật, mà phần khoa trương phóng đại
+0.305	0.229	0.390	thường thường dẫn dụ người ta rơi vào bẫy, đây cũng là một loại
+0.308	0.207	0.387	mánh khóe: Do người có Địa Không, Địa Kiếp ở cung tài bạch
+0.305	0.185	0.390	thường thường lúc lâm sự có thể phát huy sức tưởng tượng một cách
+0.305	0.165	0.392	vô hạn, nên trừ phi tâm bình khí tịnh, thực sự câu thị, mới nhìn sự
+0.669	0.113	0.021	591

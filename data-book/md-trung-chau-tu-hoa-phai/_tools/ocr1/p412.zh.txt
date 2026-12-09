@@ -1,0 +1,27 @@
+0.279	0.920	0.316	Ban be khong thich den nha menh tao.
+0.275	0.898	0.513	Nha & khong duroc yin On d& xiy ra chuyen phien phirs, ric
+0.216	0.875	0.033	r6i.
+0.279	0.855	0.461	C6 duyen voinguoi khicgioi, se co dao hoagay rAcroi.
+0.279	0.808	0.379	Cung no bic phi Hoa Ki nhap cung tai bach：
+0.275	0.787	0.513	Ban be se lam hao ton tien bac cia menh tao, dimg qua lai tien
+0.215	0.763	0.554	bac voi ban be, cting dimg cho ngubi ta vay tien dE lsy lai, de bi gist
+0.271	0.742	0.454	Liic con nh6, cubc song gia dinh khong dugc sung tic.
+0.294	0.695	0.342	ung no boc phi Hba Ki nhap cuug tat ach
+0.290	0.677	0.454	iene di truyitn khong tot, d& bi benh tat tfemn Sin bim sinl
+0.271	0.653	0.517	Khong bift Jong da cia ban be, d& bi ben be gay lwy ma din
+0.219	0.630	0.178	den thi phi kien tug.
+0.275	0.608	0.506	Khong nen Jam nguoi bho lanh, de co phien phirc, ric roi vi
+0.219	0.585	0.156	vin thu hop dong.
+0.271	0.563	0.513	Rlt co duyen voi nguol khic giei，. se c dio hou deo bim, co
+0.216	0.543	0.483	quan he than mat, cing se gip phien phdic, rhc rSi, khb xit.
+0.286	0.495	0.364	ung no boc phi H6a Ki nhap cung thien di
+0.283	0.475	0.494	（ ban be tri ki, ban be oo duyen phan bec .voi menh tgo, sey
+0.216	0.452	0.327	ban be ma bi t6n thurong hode t6n thit.
+0.268	0.430	0.520	Vo ching gin nhau it mi xa nhau nhitu, de xdy za tinh trang
+0.216	0.405	0.063	iihon.
+0.271	0.385	0.517	Ntu c dio hoa se khong gitr Ial, chi 1h duyen nhiit thoi，
+0.212	0.365	0.134	khong lau dhi.
+0.279	0.317	0.197	Cung n6 boc tur H6a Ki
+0.279	0.295	0.498	Gino du ban be khong Sn dinh, hay thay dat: it co ban tri k
+0.212	0.140	0.320	vi, lic di doi thi tinh ban cang se mat.
+0.751	0.088	0.030	413

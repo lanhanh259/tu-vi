@@ -1,0 +1,33 @@
+0.207	0.935	0.164	- Nguyên vàn:
+0.214	0.917	0.298	*0 ^****. 14 d *st.
+0.213	0.896	0.580	Liêm Trinh nhập miếu hội tưởng quân, Trọng Do uy mành
+0.209	0.868	0.148	- Dịch nghĩa:
+0.214	0.850	0.628	Liêm Trinh nhập miếu gặp tướng quân, uy mãnh như Trọng Do
+0.211	0.821	0.121	- Chú giải:
+0.216	0.800	0.630	Đây là chi trường hợp Liêm Trinh độc toa ở cung Thán. Trọng
+0.135	0.778	0.713	Do là một trong 12 học trò giỏi của Khống Từ, là người rất oai phong
+0.135	0.751	0.314	dũng mãnh. (Xem hình 183)
+0.211	0.703	0.166	- Nguyên vàn:
+0.218	0.684	0.187	* Ă 29 M i#B.
+0.215	0.660	0.321	Liêm Trinh từ sát tao hình lục.
+0.214	0.634	0.150	- Dịch nghĩa:
+0.218	0.613	0.593	Liêm Trinh gặp tứ sát tinh, chủ vẽ hình phạt, chết chóc.
+0.214	0.587	0.123	- Chú giải:
+0.216	0.565	0.556	Phải Hóa Kị, hoặc gặp Vũ Khúc Hóa Kị mới đúng.
+0.214	0.515	0.170	- Nguyên văn:
+0.220	0.493	0.216	*Ã é x, Alt*ie
+0.218	0.468	0.446	Liêm Trinh Bạch Hồ, hình trượng nan đào.
+0.216	0.445	0.150	- Dịch nghĩa:
+0.218	0.421	0.478	Liêm Trinh, Bạch Hỗ, khó thoát hình phạt.
+0.216	0.398	0.123	- Chú giải:
+0.220	0.376	0.634	Nguyên cục có Liêm Trinh và Bạch Hỗ đông cung lưu màn
+0.133	0.348	0.499	lại có Bạch Hỗ đến, mà còn gặp lưu sát tinh.
+0.213	0.303	0.171	- Nguyên văn:
+0.220	0.278	0.302	*Ă *****.77*it.
+0.218	0.253	0.503	Liêm Trinh Phá Sát hội thiên di, tử vu ngoại đạo.
+0.216	0.232	0.150	- Dịch nghĩa:
+0.220	0.212	0.637	Liêm Trinh, Phá Quân, Thất Sát tụ hội ở cung thiên di chi vớ
+0.138	0.185	0.224	chết ở ngoài đường.
+0.215	0.160	0.120	- Chủ giải:
+0.212	0.140	0.647	Cung thiên di gặp Liêm Trinh, Phá Quản, Thât Sát, mó ca
+0.138	0.116	0.205	gặp các sao sát, kị.

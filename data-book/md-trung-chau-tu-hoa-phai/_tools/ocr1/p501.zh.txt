@@ -1,0 +1,36 @@
+0.216	0.920	0.565	menh mot ong hay mot ba nao do, ma do la cach nhin cua menh tac
+0.216	0.897	0.569	ve sinh menh the nay. Dat tren nen tang kien giai nay, sao tu hoa d
+0.216	0.877	0.569	"tha cung" la tha nhan nhan su "ban an" cia menh tao.Lay hien
+0.216	0.853	0.572	turong cung phu the ty hoa de luan giai, cic sao cung phu the la do
+0.216	0.833	0.569	cac sao i cung menh dinh vi. cho hen lic xay ra dong thai tu hia se
+0.216	0.812	0.569	co y tuong: nguoi phoi ngiu sau khi nhip vao cung phu the （khi
+0.216	0.788	0.569	trving hon nhan） cta menh tao, se xuat hifn mot s6 hifn tuong de
+0.216	0.767	0.569	thich iimng voi hoan canh thay doi va su tac dong qua lai trong cufc
+0.216	0.743	0.569	song chung. Nhumg nhimg hitn tuong nay la do chu quan cua menh
+0.216	0.725	0.569	tao nhan dinh, nhan dinh nay so voi thiue te si co cha khac biet. Boi
+0.216	0.702	0.569	vi ngubi phoi ngiu tu se co cam thu vi minh tao, kitn gihi cia ho va
+0.216	0.678	0.569	kith giti cia mehh tqpo khiong the nao nhat tri hoin toan. Xin lunu g.
+0.216	0.657	0.569	hai nguci ds kat hon, menh tgo durong nhien caing se nhip vio cung
+0.216	0.635	0.379	phu the （khi tnrong hon nh.an） cia doi tuong！
+0.275	0.613	0.509	LGic cung phu the xuat hien Hoa Khoa ［nam sinhl, so voi
+0.216	0.592	0.569	cung menh thi nguoi phsi ngiu co ti khf, co tri thic, c khi chat：
+0.216	0.568	0.572	cang co y tuong ne lky ching tal giol, nam lly vo nhi giau hole co
+0.216	0.547	0.569	gia the tot: nguoi phoi hg.iu la qug nhan cia menh tao. Nhug hifn
+0.216	0.525	0.572	tuong cung phu the ty Hoa Khoa thi khong phai la vin de gia the
+0.216	0.502	0.569	cin doi tuong, ma Ih tim hifu hifn tuong xudit hifn sau khi doi tuong
+0.216	0.480	0.364	nhip vao tr tnuring hon nhin cia menh tao.
+0.271	0.458	0.513	Dudi diy th cic y tuong co bin cia cung phu the tr Hoa
+0.271	0.415	0.513	-Nguii phoi ngiu se doi hoi cam gise durge vinh du, dugc de
+0.216	0.392	0.569	cao thanh danh, ho cang se chi trong y phuc bi ngohi. Di trubc khi
+0.216	0.372	0.572	kit hon la nguoi moc mac, nhumng sau khi kat hon, he si chuong hu
+0.216	0.348	0.572	danh, hur vinh: ho se chi y vifc tao tifng tim tt, cho nen, cing se b6
+0.215	0.327	0.119	sung tri thirc.
+0.271	0.305	0.513	• Di b cung phu the la hung tinh tu tip, nhung chi can xay ra
+0.216	0.285	0.569	aong thai tw Hoa Khoa, thi ngudi phoi ngau van co the tu tim ro
+0.216	0.262	0.435	nitem vui cia minh va ly do lim phurong cach s6ng.
+0.271	0.238	0.513	• Trong y thirc cia menh tao, luic nhin ngubi phoi ngiu "o
+0.216	0.217	0.569	trong khi truong cia minh"， se thay dsi tuong co the phat huy tri
+0.216	0.195	0.569	tue, thong minh, co the giup ich minh trong su nghifp （shung khong
+0.216	0.172	0.569	c nghia La tro giuip ve phuong difn tiin bac）. Tren thuc te, hon nhin
+0.216	0.152	0.565	cing ci the lam cho su nghitp cia menh tao ting them phian lot dep.
+0.491	0.108	0.290	TRINCCHTTIMDAESO-TTAOA PA

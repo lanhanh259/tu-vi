@@ -1,0 +1,34 @@
+0.349	0.912	0.254	Cung quan I6c c6 Dia Kifp hoic Dia Khong：
+0.349	0.889	0.344	Thuing Ia nguoi co chi Ion mi ti khing ai, cho nen phin
+0.308	0.869	0.385	nhieu phai bo cai nghe mi bin thin ho tu niin lh si truing chuyen
+0.308	0.847	0.385	mon, he minh Lam nghe if ph bln Numg ngubi dang nay co cail
+0.308	0.825	0.387	hay ia, ho co loi suy nghi khing thuc te, rat ki di, thuring bat ngo
+0.308	0.806	0.387	xuat chifu gianh thing Iot co difu co hpi niy khong c ninieul NEu
+0.308	0.785	0.387	duoe lam vife trong hoin cinh cin phil c6 sing tao thi ho la ngubi
+0.308	0.764	0.131	co nang khitu trbi cho.
+0.349	0.721	0.144	Cung quan I6c c6 Di La
+0.349	0.697	0.344	Su mghiep phat trifn tGe ta, bdn thin Lal co tinh xdiu lh hay
+0.308	0.675	0.385	chip trundc, khong chiu ngdi yin hutng vi tri dang c6 trong hifn toil
+0.308	0.653	0.385	Lim vifc hay thay doi bat dini: o not lam vifc co the xdy ra cam gidc
+0.308	0.631	0.385	bi mat quyin Iuc, bi lam bia nhind Vin th o not lam vife phin nhieu
+0.308	0.609	0.385	khing dupe thujn lot, nhung ho c6 li suy nghi chu dho va ki luing，
+0.308	0.589	0.385	aay chinh Ih uu difm cia ho o not liam vifc. Neu menh tgo co duoc
+0.308	0.566	0.385	tinh than coi mo, tam trang binh hoa va dimng ty tror minh vaol
+0.308	0.544	0.385	nhing su vifc khing Bihi quyet duoc, din din se tim ro dupe conl
+0.308	0.524	0.295	duing cia rieng minh, vin co thf thinh tpu ve vangl
+0.349	0.478	0.179	Cung quan loc co Kinh Duong
+0.349	0.456	0.344	Co the Ihm quin nhin, cinh st: habng nghe nghitp tt rhat
+0.308	0.434	0.385	Ii Lam nhin vien ki thujit cing trinh hay nghien ciu khoa hoc. Lim
+0.308	0.412	0.385	viec ho ghet nhat la khong no ring. VEnghe nghitp, ban than menh
+0.308	0.389	0.385	ta0 phin nihieu deu co nang luc chuytn mbo, co thc phong rat qual
+0.310	0.369	0.379	quyet, diy la nhing uu difm rit giip ich cho vin tht su nghitp cis
+0.310	0.348	0.382	ho. Nhung doi voi nhing tieu tiet menh tao nen chu y cang nhicu
+0.308	0.327	0.054	cing so
+0.349	0.283	0.226	Cung quan l6c c6 Hos Tinh, Linh Tink
+0.349	0.263	0.346	Vi Hoa Tinh va Linh Tinh Ih sao thubc he gid, cho min trong
+0.308	0.239	0.385	quh trinh phit trien sunghitp. co thf se co mnit khoing thoi gian ngin
+0.308	0.217	0.385	gip gian nan khiin kho, tro ngat nlhurg thinh thoing mbi gip. cho
+0.308	0.195	0.385	khing phii thuring xuyin Lamn vike co ning hu: beo phat lh unu ditm
+0.308	0.175	0.385	cia ho, cin phbi vin dung cho todl Tuy se ghp tric trd, nhumg d6 cing
+0.310	0.153	0.382	la tich lay kinh nghim dimg bo cuic. Trong cing viec phai chis y
+0.667	0.106	0.021	589

@@ -1,0 +1,35 @@
+0.344	0.918	0.346	Thien Khoi va Thien Vigt tu hGi, Kinh Duong via Da La cing
+0.303	0.896	0.387	tu hoi. lai thiem Dia Khing va Dia Kitfp tu hbi, nfu o cung minh hoic
+0.300	0.874	0.254	cung tait ach, deu chi ve mkc binh kho chira
+0.344	0.852	0.346	Thien Khoi va Thien Vift tu hoi, Vin Xuong va Vin Khic
+0.303	0.832	0.385	cing tu hoi, lai thay sao l6e （LAe TOn hole H6a Lie deu dupc）， lay
+0.300	0.808	0.221	tugng: cufe doi co ai quyEn the loi We
+0.344	0.786	0.346	Thien Khoi toa cung minh, Thiin Vife toa cung thin, tuong
+0.303	0.764	0.387	hoi o tam phurong t chinh, nfu cung mtnh va cung thin co chinh
+0.300	0.742	0.390	dieu cat, mh sdt tinh khing ning, lh g tuong: tuGi tre duoc vo dep：
+0.300	0.722	0.390	bit ke nam hay ni, dfu chi ve cufe doi mbi khi ghp nan se co ngubi
+0.300	0.699	0.044	tro luc
+0.344	0.677	0.346	Thien Khol, Thien Vift chia ra toa cung menh vh cung thien
+0.303	0.655	0.387	di lh toa quy huring quy, bat lufn nam hay nir dfu chi vE nho chi
+0.303	0.631	0.387	sina che do thi cir, tuyin chon md ghp canh ngo nt. Ritng na minh
+0.300	0.611	0.390	thi lai co cho khong nen, l chd vE tinh cim thay dai. Netu lal duoc Ta
+0.300	0.591	0.390	Phu, Hin Bat cing hoi hop, thi tinh chm khd Gn dinh, thaly dom tinh
+0.300	0.569	0.379	Ta Phu hofc Hiu Bit, th chd vE thay doi tinh camv yfu nguol khic.
+0.344	0.547	0.346	Thien Khoi, Thien Viet chia ra toa cung mfnh vh cung thin
+0.300	0.525	0.387	tuong hoi o cung tam hop, lh y tuong: su nghitp dlc y. NEu kitm
+0.303	0.503	0.385	gip Tir Vi, Thiin Phi, Thai Duong （ngubi sinh vho ban ngiy）， Thal
+0.303	0.481	0.385	Am （ngubi sinh vho ban dem） toa cung mfnih, khing co chc sao sit）
+0.300	0.461	0.387	ki. thi de thanh nhin vit dfu nlo trong su nghitp. Vin Xuong, Vin
+0.300	0.436	0.390	Khdic hoi hop, con chi vE nho phait dat soen mh duoc Iot mnlt xanh
+0.300	0.418	0.390	cia ngubi khic giot: them Lie T6n hay sao H6a Lic, con dugc gia
+0.303	0.394	0.097	dinh vo ning do.
+0.341	0.374	0.346	Thien Khbi va Thien Viet giip cung, nitu gidp cung menh, la y
+0.300	0.352	0.387	turong: cufc doi duoe nhifu qug nh.an tro luc, c6 Ioi nhifu vE chei do
+0.300	0.328	0.390	thi cir, tuyin chors nfu gihp cung phu the, l g tuong: dupc gia dinh
+0.300	0.308	0.390	vo giup do. Thien Khoi va Thitn Viet dhis ra o cung menh va cung
+0.300	0.288	0.390	phu the, cing chi vE nho hon nhin mi durpe tro lpc, nir menh chi ve
+0.300	0.266	0.133	lsy duoc chong tai gioi.
+0.344	0.224	0.162	5.1.18. Kinh Duong. DA La
+0.344	0.180	0.344	Kinh Duong thufe duong kim, mang tinh duong hia. Di La
+0.300	0.158	0.387	thi thu6c am kim, mang tinh am hoa. Kinh Duong goi la sao "hinh"
+0.490	0.116	0.197	TRENG CHAU TO VI DAU SO -TO MOA PLAI

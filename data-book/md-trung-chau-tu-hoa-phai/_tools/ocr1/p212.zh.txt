@@ -1,0 +1,37 @@
+0.216	0.920	0.572	con lai, bat luan ket qua tot hay xiu, deu can phai nhip tuyin Hoa Ki
+0.216	0.897	0.572	dE tiep nhan. Do do Ti Hoa phai nhan manh tinh quan trong cua
+0.216	0.875	0.572	“ngi cung" va "tha cung"， bif vi.mot khi H6a Kiroi vao "tha cung".
+0.216	0.853	0.572	vitc ginh vic se khong chi xiy ra d "tha cung". ma con khitn cho
+0.216	0.832	0.572	"'ngi cung" cia menh tao bi xung kich va chiu t6n that, bori vi cuai
+0.212	0.808	0.576	cing se khong co ai khac ganh vac cai kit qua nay ngoail. ban thin
+0.215	0.785	0.086	menh tao.
+0.271	0.763	0.517	Noi chung, Hoa Ki o cung minh co nghia la menh tao chi/
+0.216	0.743	0.572	trong ciy vio chinh minh, ma bat chip ngubi khic nghi the nao; ca
+0.216	0.720	0.572	tinh co hoi ki la, bat can nhin tinh, cing khong thich mac no an tinh
+0.216	0.700	0.572	cia ai. yeu cau cao & bin than, nghiem khac vdi ban than va cling
+0.212	0.678	0.576	nghiem khhe voi nguoi khac, nguyin nhan khith minh tgo khong
+0.216	0.655	0.572	vui ve, hanh phdc clng chinh la o day, qus u ciu toin, khong bao
+0.212	0.633	0.580	glo de nguoi ta xem minh Ia tre aua, clng khong thich mo.miing
+0.216	0.612	0.572	chlu xin ai gidp do, trong cufe sding dily cim gifc.nguy co,giGing nhu
+0.216	0.590	0.572	the ai cing co the kto menh tao Jat lai phia sau, dE tao ap lurc sit Iom
+0.216	0.568	0.572	ddi voi bin than, nen rit khd vul ve, henh phic; duong nhien, rit co
+0.212	0.545	0.465	the menh tao o& chiu gian kh6 di ngudi khdc hudng bd.
+0.268	0.523	0.520	Dudi day xin t6m tit cac y tuong co bdn cia trurimg hop Hoa
+0.216	0.502	0.305	Ki Inam sinhl d cung menh nhu.sau：
+0.268	0.478	0.520	（1） Vi Hoa Ki la dieim cuSi cing cia tr hoa, Ih Iure tic dong
+0.212	0.457	0.576	mang tinh “ganh vhc"， cho nen trong truing hop Hon Ki cuns
+0.212	0.435	0.576	menh, cho nen, bit luGn tam hoa con lai tgo ra chuyfn vui mimg. ofn
+0.212	0.412	0.576	han, than tho, buon rau... thay dlu do ban thin menh tao im tham
+0.212	0.388	0.576	nhan chiu; cang vi ap Iurc qud Ion nhu vay, nen tam tinh cia menh
+0.212	0.368	0.394	tgo cling thay doi Jen xubing voil blen do rat Jon.
+0.268	0.345	0.524	（2） Titp theo tren. bei vi suong kh6 diu do bain thin nhin
+0.212	0.322	0.576	chiu, it chia se voi ngubi khdc, nen cang khong chiu mang chch suy
+0.212	0.302	0.576	nghi cua minh th6 10 voi nguoi khac. Ca tinh cia menh tao kha ~thu
+0.212	0.278	0.569	vio" （khong gibi bifu dat tinh cam）， do do ho se co tam trang co dbc.
+0.271	0.255	0.517	（3） Vi co tam trang c dic kh6 din th nhur viy, nen thuing
+0.212	0.235	0.576	thuong se khien menh tao co trang thai tam li da nghi, cang khong
+0.212	0.212	0.576	gioi （ma that ra cing khong ua） giao tE. Cho nen rat kh6 thay ngudi
+0.212	0.188	0.580	nay co net mat tuoi cubi. Di Hoa Lic va Hoa Ki ditu d "nga cung".
+0.216	0.168	0.572	cuig chi khi nio menh tgo co dugc cam giac thanh tyu thi mbi thay
+0.216	0.147	0.175	durgc ve mat rang ro.
+0.216	0.102	0.156	KHAM THIEN BI NGH

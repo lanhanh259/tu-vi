@@ -1,0 +1,34 @@
+0.308	0.919	0.387	thi menh, menh cach nay cing co tinh dbc chitm rat manh trong
+0.308	0.897	0.387	tinh cim, neu khong mu6n c6 mit tinh yeu thjt sut, thi dimg bao gio
+0.308	0.876	0.387	choe diin hol Neu Litm Trinh dupe toe hda khol ding, hodc dong
+0.308	0.854	0.387	cung voi Vin Xuong hojc Vin Khic, khing phai ho de dang kh6 sd
+0.308	0.832	0.385	vi tinh, ma thuing thuing ia khong biet ro ban thin minh rot cufe
+0.308	0.811	0.387	dang mubn gi o tinh cim, ma roi siu vao tuyet l6 aia tinh yeu, kh6
+0.305	0.790	0.049	thoat ra.
+0.346	0.746	0.179	Cung menh co Tir Vi, Thit Sit
+0.346	0.722	0.349	Ho la ngvii co dlu chi rat manh me, lic gip khdn dln cing
+0.308	0.699	0.385	cin rang chiu dung mnft chch kitn cuing Nhung ban dimg thly bel
+0.308	0.678	0.387	ngoai nhur viy mni ISm tubng: thjt ra Nic dsi mjt woi ngubi yeu thi he
+0.308	0.657	0.387	lai diu daing van phiin. Tuy se mung hit tlim tu ra Lim cho ngubl yeu
+0.308	0.635	0.387	duroc idt, ngvbi yeu mudin gi cing dups, nhung vi ho lh ngubi co tinh
+0.308	0.611	0.385	da nehi va duc vong chitm hin rit munh nin thutog hay hoal nghi
+0.308	0.593	0.385	tinh cim aia ngubi jeu dinh cho minh mh ty chufk phien nlo. Nhat
+0.308	0.569	0.385	la luc c6 Di La dong cung, ding lh dau diu chet di dupc. Neu nol tinh
+0.308	0.549	0.385	yeu Ia mot hinh thdre chim o5, diy vo vE tinh thin, thi co the ngubi ta
+0.308	0.525	0.382	dang noi vE mau nguii niy. Bin thin ho yeu ma khong duoc vul ve，
+0.308	0.505	0.318	hanh phic ngubi duoc yfu clng se chiu dung khing noil
+0.349	0.463	0.249	Din ong cung minh co Thitn Co, Thai Am：
+0.346	0.439	0.346	Din ong cung minh co Thii Am phiin nhifu ch tinh on hba，
+0.310	0.418	0.379	iur tuing ling man. Thien Co thi diu 6e thing minh lanh Iofi, ning
+0.308	0.394	0.382	luc quan sit cuc ki nhay ben. Lic ho muon theo duoi nguoi phu nal
+0.305	0.374	0.387	niho d6, nhat dinh se dung tim nghiin cinu thoi quen, so thich cia
+0.308	0.352	0.385	doi tugng that ro rang, doi lic nguoi phu nir can nhat thi ho xuat
+0.305	0.330	0.387	hien, lic ning bi mat mat thi khich le: lc ning dau kh6 buon ba thi
+0.308	0.308	0.385	an ii, de ngubi phu nir cim nhjn duroc tinh yeu va sur quan tam
+0.308	0.288	0.385	chamn soe cia ho, roi khing bitt roi vao huGfi tinh Nic nao. Tuy din
+0.308	0.266	0.385	ong "Thien Co, Thii Am" cing c6 "khuynh huing "n& nang' nguds
+0.308	0.244	0.385	ban doi, nhung phan nhieu ho cing rat co duyen voi nguoi khac
+0.305	0.221	0.387	giGi. Hai sao Thien Co, Thii Am deu co tinh "urbi nsi, bitn djng" ma
+0.308	0.199	0.385	thieu tinh on dinh, nhat truing hop roi vao dat Ti Ma"， tinh khong
+0.308	0.175	0.385	on dinh cing ning Yeu nguti din ong co minh cach nay, that sue
+0.308	0.155	0.233	khong biet se hanh phic hay la phien nio.

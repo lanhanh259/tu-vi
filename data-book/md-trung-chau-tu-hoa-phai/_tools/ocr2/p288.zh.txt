@@ -1,0 +1,33 @@
+0.308	0.919	0.231	2.11.CUNG PHOC DUC BIET LUAN
+0.349	0.875	0.269	2.11.1. Him nghia co bin cia cung phde dire
+0.349	0.832	0.346	Cung phic dic la cin nguyin cua minh vin, la cung vi nhin
+0.305	0.811	0.390	qua, cho nen con goi la cung "tao hoar. Co thuyat cho rang, day la
+0.305	0.791	0.390	cai nhin tich ton thien ac bao doi mi kitip niy nhin chiu, phim nhin
+0.305	0.769	0.390	quh vi t6 dirc cia ban thin mfnh tao dfu thube cung nay, tren la
+0.305	0.747	0.390	thia ke s5 dic.， 16 nghitp. gica la rhin guh nghiktp bdo cia kitp
+0.305	0.727	0.244	trude, dubi lh phic iim df lai cho con chiu
+0.349	0.705	0.346	Cung phic dirc bifu thi phdc khi, dao dirc, b6 thi, tie bao
+0.305	0.682	0.285	gom phic phin. phiim dirc cia bin thin menh to.
+0.349	0.658	0.346	Giong nhu cung quan Ik, cung phac duc cing thude linh
+0.305	0.638	0.387	vuc tinh thin, lh cung vi chd vE tinh trang cim thu vd sinh hoat tinh
+0.305	0.618	0.387	thin, dong thoi canig c6 thE tir i5 hop tinh difu o cung phic dic ma
+0.308	0.596	0.385	dodn VE EQ. Chi vE quan nifmn, li tubng, sb thich cia ngubl nay：
+0.308	0.572	0.385	Pham cac trong huong nhu lac quan, bi quan, theh cuc, teu cuc, chol
+0.308	0.552	0.277	dtin tu sft, tu ki deu lien quan din cung phis dic
+0.349	0.532	0.346	Cung phic duc vi cung tit ach ofng Lai cliu tao thanh thit
+0.308	0.510	0.382	tinh luc duc ain con ngvot; cung tit ach thude vE "tim"， cung phis
+0.308	0.488	0.382	dirc thufe ve "duc' nin co lien quan din khuynh hudng tieu xai tien，
+0.349	0.466	0.344	Cung phic dire bifu trung cho sur huing phurbs, thi tac, nhur
+0.305	0.443	0.387	huing thu y thuc, thi loc, vat chat sung tic hay thifu thdn, nhifu hay
+0.349	0.399	0.346	Cung phic dic cin dai bifu cho cho tieu hao ma thin the
+0.308	0.377	0.387	mot doi cho ra （huing thu mft phiin, sirc khde tieu hao met phain）：
+0.308	0.355	0.277	doi voi nir mfnh thi co lien quan din vifc sinh de.
+0.349	0.333	0.344	Cung phic dirc thuimg chi vE tin cia thubc logi may nii，
+0.308	0.310	0.331	tein thuix vin may, khong doi ma duoc.ngiu nhitn mi co.
+0.349	0.288	0.344	Cung phic dir cing chi vE hinh vi cis ngwbi phoi ngiu, vil
+0.308	0.268	0.385	sinh hoat hon nhin cit hung the nio, sau khi ket hon tinh trang buon
+0.308	0.246	0.113	vui hop tan the nbo，
+0.349	0.221	0.344	Neu cung phic dirc la cung vi "I' thi cung tir nir la cung vi
+0.308	0.200	0.387	diim nghich diin ~6'， viy cung phic dic va cung hir nir theo Ha Do
+0.308	0.178	0.374	noi la "nhat iuc cing ting .giia hai cung co khi tnring tuong img.
+0.495	0.133	0.197	TRLNG CHAL TE VI DAU SO-T/HOA PHAI

@@ -1,0 +1,37 @@
+0.216	0.920	0.572	them. Hai la, trudc khi menh tao c6 hanh vi gi deu chiu anh huimng
+0.212	0.897	0.576	cia Hoa Loc i cung phic dirc, vi vay phong cach hanh su luon co
+0.216	0.875	0.223	tinh nguoi, nang cam tinh.
+0.275	0.853	0.513	（8） Cung phic dire con la cung vi bieu hien cia cung thien di.
+0.216	0.832	0.572	c6 Hoa Lie nen Jic ben ngoai khd hoa hop voil moi nguoi; hanh vi
+0.212	0.810	0.576	bifiu hifn rat t6t, khien nguoi khic co ain tuong sau dam, quan he
+0.212	0.787	0.480	giao te cing rit tol, menh tao rat de lam quen ban be moi.
+0.271	0.765	0.517	（9） Vi cung phic dirc la cung vi khi s6 cia cung phu the, co
+0.212	0.745	0.576	HGa Loc, nin la nguoi da tinh, co the se trai qua nhieu cudc tinh roi
+0.216	0.722	0.108	moi kit hon.
+0.271	0.700	0.517	（10） Cung phic aic con cd the ding de xem tinh trang doi xi
+0.216	0.678	0.572	voi nhau sau khi ket hon, cing chi ve menh tao mu6n c cufc sing
+0.216	0.655	0.572	Iing man sau khi ket hon, mudn keo dai cam gidc tinh yeu. NEu Hoa
+0.216	0.633	0.572	LAc, Hoa Ki o vi tri doi nhau, du vo chong thinh thodng co tranh cai
+0.216	0.608	0.268	caing van hoa hop lai nlu tnuroc.
+0.271	0.588	0.517	（11） Co the noi cung phie dic Ia cai "hhi cing de trinh gio
+0.216	0.568	0.572	bao" cia hon nhan. Tririmg hop Hoa LOc, H6a Ki o vi tri khong thich
+0.216	0.545	0.572	ding, mi hinh han khoi dong khulth Hoa LAc bifn chlt, thi can phai
+0.216	0.522	0.572	quan sft tinh hinh o cung phiic ditc aia dei vin. Ntu cung phic dir
+0.216	0.500	0.572	cia doi vin caing co dio hoa tinh chat, hodc ti hoa in an xuit hifn.
+0.216	0.480	0.331	thi se rft d& co mbt cubc hon nhan khic.
+0.271	0.457	0.517	（12） Cung phie dic con M cung vi phu mlu cia cung phu
+0.216	0.435	0.572	milu, Hoa L.oc d cung phic dic caing eo thei cha vt cha cong ti dsi xir
+0.216	0.412	0.149	tot voi menh tao.
+0.271	0.368	0.517	Lic ding cung phic dirc de xemm ve hon nhan, can cung nay
+0.216	0.347	0.572	phi Hoa Ki nhap cung nio thi cung do se thanh vi tri quan trong inh
+0.216	0.323	0.572	hucng dtn tinh hinh hon nhan. Vidw lic cung phdc dirc phi H6n Ki
+0.216	0.302	0.572	nhap cung thien di va quay lai xung cung menh. Neu ching ta chi
+0.216	0.280	0.572	Iuan rieng ve hien turong xay ra do Hoa Ki tac dong. la chi ve menh
+0.216	0.258	0.572	tao bi Ap luc do quan he hon nhain trbi buoc, ma cuoe hin nhan nay
+0.216	0.235	0.572	thanh lap cing la mien cuong. Vi H6a Ki xung cung vi phic dir cia
+0.216	0.213	0.572	cung phu the, nen cang se anh huimg din cich suy nghi cia "mot
+0.216	0.192	0.572	nica kia"， khitn "mgt nia kia" caing chiu nhitu bp luc, cubi cing dan
+0.216	0.172	0.572	den,tinh trang quan he hon rhan cia hai ngubi kh6 tep tuc. Cang
+0.216	0.148	0.569	cing mot dang, ldic cung phic dic phi H6a Ki nhap cung quan Ipc，
+0.216	0.105	0.156	KHAM THIEN BI NGHI
+0.747	0.098	0.037	139

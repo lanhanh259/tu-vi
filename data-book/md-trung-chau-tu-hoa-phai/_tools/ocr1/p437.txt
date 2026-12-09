@@ -1,0 +1,20 @@
+0.275	0.920	0.498	Kiếm tiên nhẹ nhàng, vui vẻ, vọ chồng có phúc cùng hưởng.
+0.279	0.875	0.398	Cung phúc đức phi Hóa Lộc nhập cung tật ách:
+0.279	0.855	0.510	Được hưởng gene di truyền tốt, co thể khỏe mạnh, không có
+0.212	0.830	0.101	bệnh nặng.
+0.271	0.810	0.498	Tổ nghiệp hưng thịnh, nhưng không nhất định sẽ giữ được.
+0.275	0.787	0.245	Vợ chồng vui vé, hạnh phúc.
+0.279	0.745	0.413	Cung phúc đức phi Hóa Lộc nhập cung thiên di:
+0.271	0.723	0.368	Có thế có tổ nghiệp, có phúc ấm của tố tiên.
+0.275	0.612	0.405	Cung phúc đức phi Hòa Lộc nhập cung nô bộc:
+0.279	0.589	0.435	Là người độ lượng, không tính toán só đo với bạn bè.
+0.279	0.569	0.488	Thích giao du thủ tạc với bạn bè có chung thị hiếu, sở thích.
+0.286	0.523	0.405	Cung phúc đức phí Hóa Lộc nhập cung quan lộc:
+0.279	0.502	0.502	Có tổ nghiệp, có phúc ấm, sự nghiệp có căn cơ vững chấc
+0.216	0.478	0.468	càng ngày càng mạnh hơn, phát triến theo nhiều hướng.
+0.216	0.445	0.569	với miêu bạn duynh với người khác giới, rau hết hôn vẫn giao du
+0.286	0.325	0.487	Người phối ngẫu kinh doanh tại nhà, có thể kinh doanh làn
+0.230	0.305	0.439	n liên quan đến bất động sản, kiếm đủ tiên sẽ mua nhà
+0.271	0.148	0.517	Người phối ngẫu có quan hệ xã hội rất tốt, công việc thuận
+0.216	0.102	0.030	430
+0.491	0.105	0.297	TRUNG CHÂU TỬ VI ĐÁU SỐ - TỶ HÓA PHẢI

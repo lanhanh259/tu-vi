@@ -1,0 +1,37 @@
+0.136	0.936	0.717	gap them Dia Khong. Dia Kiep, Dai Hao, thi vi bi lien luy hoac pham
+0.136	0.914	0.719	phap ma pha tai. Nhumg neu co sao cat hoi hap thi chi la mil phen
+0.135	0.893	0.076	hu via.
+0.211	0.848	0.168	（3） Thai Duong
+0.211	0.825	0.643	Thai Duong o cung giao hiru, trong tinh hinh thong thuong
+0.135	0.803	0.719	deu chu ve bi ban be hoac nguoi duroi quyen oin trach. Neu cac sao
+0.135	0.780	0.719	cua cung phu mau khong cat turomg, lai chi ve co lic bi thurong cap
+0.136	0.757	0.721	doi hoi, trach phat. Day la vi Thai Durong mang anh sang va nhiet
+0.136	0.737	0.719	cong hieh khap noi, muon vat nha vay ma duoc ich loi, nhumng muon
+0.136	0.713	0.721	vat khong nhimg khong bao dap Thai Duong, ma thuong thuong lai
+0.136	0.691	0.238	oan trach Thai Duong.
+0.211	0.669	0.643	Neu Thai Duong Hoa Ki, thi tinh hinh thuat o tren cang nang.
+0.133	0.648	0.441	thuog phai chiu lai thay cho ngudi khac.
+0.211	0.624	0.643	Neu Thai Duong co Cu Mon hoi chieu, Cu Mon Hoa Ki, thi
+0.133	0.601	0.721	cang nhieu tranh chap oan uong, tham chi vi nguoi duoi quyin ma
+0.133	0.579	0.721	ra mat, roi bi ca thuong cap lan nhimg nguoi duoi quyen khac oan
+0.133	0.557	0.719	trach. Vi vay, neu cung giao hiru co ta hop cac sao nay, menh tao can
+0.136	0.535	0.719	phai thanh that cong bo, tuyet dbi khong ding ve phe nao hoac
+0.136	0.512	0.719	khong de bi cuon vao vong tranh chap Vi du nhu dai dien cho nguori
+0.133	0.489	0.719	thuoc cap doi hoi phdc loi, hoic dai dien cho ong chi de hoa giai yeu
+0.133	0.467	0.423	sach cia thupc cap, thay deu khong nen.
+0.209	0.445	0.643	Thai Duong hoi Van Xuong. Van Khiic, Thien Khdi, Thien
+0.133	0.423	0.719	Vift, Ta Phy, Hiru Bat, neu Thai Duong nhap mieu, thi co the dugc
+0.133	0.400	0.719	ban be tro luc, ma ban be con hao sing. nguoi duoi quyen cing co
+0.133	0.379	0.719	nhieu tro luc, nhumg tinh chat bi oan trach, doi hoi van khong thay
+0.133	0.356	0.717	doi; neu hoi nir sat tinh, Dia Khong, Dia Kiep, ngudi dudi quyEn at se
+0.131	0.334	0.719	lay oan bao an. Dao hoa giai la kien tri nguyen tac,dat dinh truoe cac
+0.133	0.312	0.717	nguyen tac che do rbi giao cho mot nguoi phu trach chaip hanh, con
+0.133	0.290	0.357	ban than co gang dirng ben ngoai.
+0.207	0.268	0.643	"Thai Duong, Thai Am" la t6 hop cat Ioi nhat cia Thai
+0.133	0.245	0.717	Duong d cung giao hiru, chi va duyen voi ngudi kha tot, co lic duoc
+0.133	0.223	0.715	ban be hiru ich hay ngudi duoi quyen tro luc kha nhieu. Chi truong
+0.133	0.200	0.715	hop hoi cac sao sat, hinh, moi co tinh chat bi ngudi dudi quyEn hay
+0.131	0.178	0.717	ban be oin trach, hoac bi thugng cap trach phat, nhumg duyen voi
+0.131	0.156	0.715	nguai van tot. Thai Durong Hoa Ki chi ve thi phi. Thai Durong Hoa
+0.133	0.113	0.230	KHAM THIEN GIAM BI CAP
+0.801	0.110	0.039	33

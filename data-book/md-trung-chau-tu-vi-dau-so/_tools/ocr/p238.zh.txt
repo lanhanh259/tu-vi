@@ -1,0 +1,36 @@
+0.133	0.936	0.626	gap nien van khong tot, cing khong nen nguoi lenh tam chi.
+0.209	0.915	0.641	That Sat "trieu dau" hay "nguong dau"， thong thuong deu
+0.133	0.892	0.721	nen lam viec cho chinh phu,hoac lam nhan vien quan li nhansu.
+0.133	0.871	0.721	quan li hanh chinh cho cong ti Iom, cing co the quan li cong xubngi
+0.133	0.847	0.719	nhung neu co Van Xuong ,Van Khic hoi chieu, hoac gap Tir Vi Hba
+0.136	0.826	0.717	Khoa d doi cung, thi cing co the lam cong tac nghien ctru khoa hoc
+0.133	0.804	0.723	ki thuat: neu gip Thien Phi Hba Khoa, thi co the nghien ciru kinh te
+0.133	0.781	0.680	hoic quan li cong thuong. Chi gip sao van, la nha giao mau muc.
+0.211	0.758	0.641	Neu sat tinh nang. lai gap Hoa Ki, Thien Hinh, Thien Ma, Loc
+0.133	0.735	0.719	Ton, lai co them Ta Phu, Hiru Bat, Tam Thai, Bat Toa iing ho, thi co
+0.133	0.714	0.719	the gia nhap quan doi hay canh sat, neu khong, co tha lam lanh deo
+0.133	0.691	0.179	trong chinh gioi.
+0.211	0.669	0.641	That Sat rat ura gap sao l0c, vi sao l6c co the hoa giai tinh cimg
+0.133	0.649	0.723	ran cia That Sat. Neu khong gap sao lfc ma co tir sat cing chieu, lai
+0.133	0.624	0.721	gip them Dia Khong. Dia Kiep, Thien Hinh, Dai Hao, thi cuGc doi bi
+0.133	0.602	0.723	hinh khac rat nang. con chi ve tinh tinh khang khang mot muc，
+0.133	0.580	0.721	ngoan co, uong nganh, pham xir sy deu co thai de kich liet, vi vay
+0.133	0.557	0.723	tuy phi quy nhumg van bi pha tan, that bai; con chi vi nhin qua cao，
+0.133	0.535	0.721	tur sing bai minh, do d6 cuocdori khd tranh co tich. Tinh chat nay co
+0.133	0.512	0.388	the ding n6 luc hau thien de bd ciru.
+0.207	0.468	0.244	• "That Sat, Vi Khic"
+0.209	0.445	0.643	"That Sat, Vi Khic" dong do d hai cung Mao hoac Dau, xin
+0.133	0.423	0.411	tham khao d muc "Vi Khic, That Sarr.
+0.209	0.379	0.474	- That Sat doc toa d hai cung Thin hoic Tuat
+0.211	0.357	0.641	That Sat doc toa d hai cung Thin hoic Tuat, la nhap "Thien
+0.135	0.333	0.719	La, Dia Vong"，doi cung la cac sao nhu hoa "Thien Phi, Liem Trinh”，
+0.133	0.311	0.719	khong the tro gitip That Sat thoat khbi "Thien La, Dia Vong"， That
+0.133	0.289	0.719	Sat phai mot minh gang gugng. Vi vay ket cau tinh he kieu nay，
+0.133	0.266	0.717	khien menh tao can phai trai qua gian kho, cubcdoi phai lay phain
+0.133	0.244	0.552	dau lam muc tieu, vi vay ma co song gi6 tring tring.
+0.211	0.222	0.639	Tuy sang lap duoc sy nghiep trong gian kho, nhumg nguoi
+0.133	0.199	0.719	nay khong bao gid hai long vdi nhimg thanh turu ma minh da dat
+0.133	0.177	0.717	durgc, khong ngimg theo dubi li tuong, ma li turong lai cang lic cang
+0.133	0.155	0.717	cao, ke'hoach moi cing cang lic cang nhieu, cho nen subt doi khong
+0.133	0.112	0.232	KHAM THIEN GIAM BI CAP
+0.801	0.106	0.041	241

@@ -1,0 +1,29 @@
+0.305	0.916	0.390	quin ve dio hoa sdc duc ma ral Cho nin lic can cung tie nir phi H6a
+0.305	0.892	0.390	Ki thu khong ua Hoa Kj xung chc cung vi 1, 6, 9, 10 cia nguyen cuc
+0.305	0.872	0.390	（nire cac cung minh, it quan, ditn）， thiy deu chi ve tai kietp bat
+0.305	0.850	0.028	ngc.
+0.341	0.806	0.354	• Cung vi dien trach cia cung no bfe lip thai cpc la cung tai
+0.305	0.786	0.033	bach：
+0.346	0.758	0.349	Co te ain& de xemn cong suong， “kho ten' va tinh hinh tas
+0.305	0.741	0.149	chinh cia gia dinh bgn be.
+0.344	0.695	0.351	• Cung vi phdic dire cia cung no bfe Lip thi cpc lh cung sit
+0.344	0.652	0.349	Xem quan nitm, chch suy nghi, thj hifu, sb thich cia ban be，
+0.305	0.631	0.221	dong su, dong nghifp. hay khich hing
+0.344	0.588	0.349	•Cung vi phu mlu ca cung no bie Lip thii cpc lh cung thien
+0.305	0.566	0.018	dE
+0.346	0.542	0.349	Cung phu mau cin chi vE cing danh, danh vong, nen co the
+0.305	0.519	0.351	dung de xem ve cha me cun ban be, xem cong danh cia ban be.
+0.344	0.476	0.197	1.8.9. Cung quan He lip thai cge
+0.344	0.434	0.100	•Cung quan I0c
+0.344	0.412	0.349	Xem cong danh su nghitp, vin thi ci cia menh tao, va ning
+0.305	0.392	0.231	Iue va thai cia menh tyo trong cing vifc.
+0.344	0.348	0.349	• Cung vi huynh de cia cung quan lfe Lip thai cvc la cung
+0.305	0.328	0.062	diEn trach：
+0.344	0.306	0.349	C6 thE xemn vE ding su trong s nghifp, xem vE ngin hang
+0.305	0.283	0.387	menh tao thuing hay giao dich, holc tinh hinh thinh tuu trong su
+0.305	0.261	0.387	nghitp cia minh tpo. Su nghitp phit tritn tsk， "kho titn" ting lin，
+0.305	0.239	0.190	durong nhien gia dinh hanh phic.
+0.346	0.197	0.344	•Cung vi phu the cin cung guan Me lp thai oyc la cung phic dirc
+0.346	0.175	0.346	Xem titing tim va thuc Iue cia doi tfhe hoie cia cong ti ma
+0.308	0.153	0.385	minh tao dang lam vifs, tinh trang hitp luc trong cing vifc lam in，
+0.492	0.113	0.197	TRICCRETMBAESO.TROAPRAI

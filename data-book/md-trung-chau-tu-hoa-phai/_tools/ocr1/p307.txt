@@ -1,0 +1,36 @@
+0.212	0.918	0.580	họp của bản mệnh thì thượng cấp không trọng dụng, cũng không đề
+0.212	0.898	0.037	bat.
+0.271	0.875	0.520	Cung vị huynh đệ của cung quan lộc là người đồng hành.
+0.223	0.852	0.558	ung vị tử nữ của cung quan lộc là thuộc cấp. Tuần Hoàn Kị ở cung
+0.223	0.832	0.558	i lục thân, không có hàm ý "mắc nợ", mà thuộc về cảm giác so sánh
+0.212	0.810	0.576	của hai bên, lúc một bên xáy ra tinh trạng mất thăng bằng thì phân li,
+0.212	0.785	0.398	thay đổi rất nhanh. Đại vận, lưu niên cũng vậy.
+0.275	0.742	0.186	5.4.6. Phân Cung Kị
+0.275	0.695	0.513	Lúc hành hạn đại vận đến cung tam hợp của bản mệnh, mà
+0.212	0.677	0.576	cung mệnh của đại vận phí Hóa Kị nhập cung phu thê, cung thiên di.
+0.212	0.653	0.580	hay cung phúc đức của nguyên cục, và xung cung quan lộc, cung
+0.212	0.632	0.576	mệnh, hay cung tài bạch của nguyên cục, Hóa Kị này được gọi là
+0.212	0.610	0.576	"Phản Cung Kị". Lúc nó bay trở lại, nếu không cấn thận hoặc tiếp
+0.212	0.588	0.576	nhận không tốt, sẽ tổn thương bản thân. Lúc hành hạn gặp phải tinh
+0.212	0.565	0.580	huỗng này, phải phòng thủ, giữ gin cần thận; nếu không, ra sức cảng
+0.212	0.545	0.576	lớn thì lực đàn hồi (phần chấn) càng mạnh. Thông thường một khi bị
+0.212	0.520	0.576	tốn hại, phải dưỡng sức ba năm trở lên mới có thế hỗi phục nguyên
+0.212	0.498	0.576	khí. Ví dụ đại vận đến cung tài bạch của nguyên cục (cung A), phí
+0.212	0.475	0.576	xuất Hóa Kị nhập cung phu thê của nguyên cục (cung B), Hóa Kị này
+0.212	0.452	0.576	xung cung quan lộc của nguyên cục (cung C), như vậy lúc lưu niên
+0.212	0.432	0.576	đến cung B sẽ xảy ra tỉnh hình không thuận lợi, còn lúc lưu niên đến
+0.212	0.408	0.320	cung C, thì cần phải cực kì thận trọng.
+0.275	0.387	0.513	Nói cách khác, lúc ba cung mệnh, tài bạch, quan lộc của đại
+0.212	0.363	0.576	vận trùng điệp với ba cung mệnh, tài bạch, quan lộc của nguyên cục.
+0.212	0.342	0.576	hình thành tỉnh huống tam phương của đại vận trùng điệp với tam
+0.212	0.318	0.576	phương của nguyên cục, mà mệnh, tài, quan của đại vận phi Hóa Kị
+0.219	0.298	0.565	cung mệnh, tài, quan của nguyên cục, bất kế có cùng loại tương xung
+0.219	0.275	0.561	tay không, chi cần xung một cung trong tam phương thì gọi là Phản
+0.216	0.253	0.576	Cung Kị. Sức mạnh của Phản Cung Kị vô cùng to lớn, tương đương
+0.212	0.230	0.439	với sức mạnh của Song Kị, không được xem thường.
+0.271	0.210	0.517	Lúc đại vận nhập cung tam hợp của nguyên cực, cung đại
+0.212	0.187	0.580	vận phi Hóa Kị nhập đối cung của cung tam hợp của nguyên cục và
+0.212	0.165	0.580	xung bản cung. lực sát thương của nó đối với thiên bàn rất lớn, ắt có
+0.212	0.143	0.160	tốn thất trọng đại.
+0.216	0.092	0.030	3U8
+0.491	0.098	0.297	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHẢI

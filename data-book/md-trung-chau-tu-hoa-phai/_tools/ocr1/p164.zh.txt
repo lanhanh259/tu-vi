@@ -1,0 +1,36 @@
+0.208	0.920	0.494	nguoi co quyen the nang do, va co the gip dugc quy nhan.
+0.271	0.898	0.520	（6） Hba Quyin khitn cho cung co thf menbh, co the chuyin
+0.212	0.875	0.576	doi nguy co hay trit trach nhiem cho ai d6, con co ham y thay dai
+0.212	0.852	0.580	nhanh chong. Thuong hop Hba Quyin d cung no bGc, vt phuong
+0.212	0.830	0.580	difn ban be, minh tao lam quen kha nhanh, va to ra gin gui, nhiet
+0.212	0.808	0.580	tinh: vi menh tao ki vong vao su tro gilip cia ban be, cho nen thuring
+0.212	0.787	0.268	hay thay doi doi turong giao du.
+0.271	0.765	0.520	（7） Nhung duGi lue tac dong cia Hoa Quyitn, vifc giao du
+0.212	0.742	0.580	gitra ban be khong hoa hop giong nhur H6a Loc, thuing chi lh co qua
+0.212	0.720	0.580	c6 lai; hon nira, ban be o the manh, nen tinh cam gitra menh tao vGi
+0.212	0.697	0.580	ban be rat de mit hoa khi, tham chi se anh hudng den cung huynh
+0.216	0.675	0.026	de.
+0.271	0.652	0.520	（8） Trurbe da luin Hoa Loc chi vie tinh cim, con Hoa Quyin
+0.212	0.628	0.580	thi chi ve vit chat va tien bac, kha thuc tes do do gita menh tgo vi
+0.212	0.607	0.580	ban be clng khong loai trir co su tro giip ve mat thuc chit, tuy nhan
+0.216	0.585	0.576	sur ghip do cia ban be, vi tam Ii menh tgo vin bi fp lurc d mirc do
+0.275	0.540	0.517	（2） Cac tinh hudng xay ra o tuyEn huynh no, thuing thuing
+0.216	0.518	0.572	c lien quan dfn sirc khbe, trving hop c H6a Quytn cung.no boc
+0.216	0.495	0.576	co thet ngin chin syr xung kich, troi bue cta H6a Ki d0ivol tuyin
+0.216	0.475	0.576	"huynh no"； do do ve thf chit phin nhieu la co sie fe khing iot, du
+0.216	0.452	0.506	ghp tai hai blt ngb, thuong vin co the' chong do vi vuot qua.
+0.271	0.428	0.520	（10） Cung no boe la cung vi khi s6 cia cung phu mau, trueing
+0.216	0.405	0.576	hop co Hoa Quyin, phin nhitu cha me Ia nguoi co' dja vi xa hol.
+0.216	0.382	0.572	hole la nguoi co hoc thirc hay co bol duong ki ning. Nhung Hoa
+0.216	0.362	0.576	Quyin d cung vi khi s5 cia cung phu mlu. gih sir t6 hop sao d cung
+0.216	0.338	0.572	phu mau loi khong tot, thi quan hf gira cha me khong durgc t5t，
+0.216	0.317	0.242	thuong hay xay ra tranh cai.
+0.275	0.293	0.517	（11） Cung no boc Ja cung vi tai bach cua cung tir nt, truong
+0.216	0.272	0.576	hop co Hoa Quyien, vi menh tgo mong mudn nen co hei hop thc se
+0.216	0.250	0.576	nhitu hon: phin nhitu Ia doanh nghiep Lam an theo phuong thic
+0.216	0.227	0.576	chuyen nghiep hay doc quyen, nhung quyin dieu khien lam an lai
+0.216	0.205	0.576	nim trong tay nguoi khhc, con vifc co kitm tien duoc hay khong thi
+0.216	0.182	0.383	phai xem moi quan he cia no woi cung menh.
+0.275	0.160	0.517	（12） Xem xet o goc di con chi, con cai cia menh tao thuing la
+0.216	0.138	0.576	ngubi c6 si hoe tinh chuyen, con co bieu hien kiet xuat. Nhung vi
+0.216	0.095	0.152	KHAM THIEN BI NGHI

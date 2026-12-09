@@ -1,0 +1,33 @@
+0.308	0.918	0.387	Thai Am cia ho d vao vi tri ban ngiy. thi cing gibng nhu nudc thiy
+0.308	0.896	0.387	urifu ban dem, ching thiy dau nhumg nhing dot song ngim cuon
+0.308	0.872	0.387	cuon khong biet se boo phat lic nbo, se lam cho ban luin bi cang
+0.308	0.852	0.274	thing vi viy aimg bao gib ding chb dau cia hol
+0.349	0.808	0.228	Cung thien di c6 Ti Vi hoic Thien Phis
+0.349	0.786	0.346	“Mot nira kia' aia minh tpo la ngubi rait so co dbc, ua nghe
+0.308	0.766	0.387	Ioi xdi giuc, de vi loi noi cin nguoil khic ma thay doi y nghi ban diu，
+0.308	0.744	0.385	cd tinh duy ngi doc tbn"， khbng gibi giao tf （gih thiet khbng c6 catl
+0.308	0.722	0.385	tinh phu th ding cung holc chitiu hot）， ua bo tuing, thifiu thure te，
+0.308	0.700	0.385	thich nehe Ioi ngon ting neot. df mim lone, duc wong chitim hau
+0.308	0.635	0.385	me khsc nhau, ging nhur rhimg dia tre dang bit min, phin doi chi
+0.308	0.613	0.387	de phin doil Neu menh tao to ra hol deo bim ho nhung Iai khong
+0.308	0.591	0.387	deo bdm qus, thinh thokng Lgi tang bGe ho vai chu, thi ho se tfm phuc
+0.308	0.571	0.146	khsiu phuc va de bio hon
+0.349	0.529	0.241	Cung thien di c6 tinh he "Sit Phi Tham"：
+0.349	0.505	0.346	“St Pha Tham" la t5 hop tam gikc sit, nfu cung thien di xuat
+0.308	0.483	0.385	hitn mot sao trong s6 d6, thi hai sao con Iyi at se o tam phuong, diy
+0.308	0.461	0.387	1h $5 hop c6 the manh， "mft nira kis" lh ngubi hitiu ding. thuong
+0.308	0.436	0.385	hay bon chon, khong yin: ho xem troog hinh tuong cia bin thin, col
+0.308	0.418	0.385	tinh thin canh tranh, dim mgo hitin, trod sinh tinh diy nhift tinh，
+0.308	0.394	0.385	nhung tinh camn lGic nong Iic lanbh. Ho day tham vong aoi woi tien d6
+0.308	0.372	0.385	sur nghitp, tuy mong ube va theo dudi mft cufx sing nihieu miu sic，
+0.308	0.350	0.385	nhumg khong phai la mnbu ngubi suot ngly chi noi chuyin yeu
+0.308	0.328	0.385	duong, khong thubc nhom ngubi ling man, bi kich "mit giang son
+0.308	0.305	0.385	vi mi nhin" se khing xay ra trong cufe doi ho. Ho rat nghia khi voil
+0.308	0.285	0.385	ban be, thich giso du voi di logi ngubt neu mfnh tgo Lim kho ho.
+0.308	0.261	0.385	cho ring ho xem trong ban be hom xem trong mninh, ho c6 thE se cho
+0.308	0.237	0.385	ring mhenh too gay 8i vo li nhung ho cing khing phiilh g5 ds vo
+0.308	0.217	0.385	tinh, netu minh tao gidng nhu ho chi xem trong su nghifp va ban be，
+0.305	0.194	0.387	khing co thoi gian noi chuyin ngot ngio woi ho ho si ghen tuing
+0.308	0.173	0.385	tot nhat la minh tao phai giding nhur mjt cao thi tha difu, vira nim
+0.308	0.152	0.182	day bupc ho, vira cho ho bay len
+0.305	0.109	0.079	THIEN CO LEN

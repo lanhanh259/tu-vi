@@ -1,0 +1,33 @@
+0.305	0.919	0.390	cia menh tgo i noi lim vifc, nfu co thii do mim mong uyin chuyin
+0.305	0.899	0.128	hon thi cang thujn loi
+0.346	0.859	0.238	6.1.3. Ai c6 thi thuyft phuc ngwif khac？
+0.346	0.815	0.333	Thien Co, Thien Luong thi minh o cung Thin hoic Tust：
+0.346	0.791	0.349	Thien Co dupc xep vio hang cao thi ve co tri, umg biein lanh
+0.305	0.769	0.390	Ie va co ti noi chuytn co sdc thuyet phuc cin Thien Luong tuing
+0.305	0.749	0.390	mgo don hju lam cho ngubi tin phuc kifu phai hop nay co difu kitn
+0.305	0.726	0.390	tien thien khd thuin Iot: con cung thi bech co Thitn Ding, Thai Am la
+0.305	0.705	0.390	blEu hitn Joi noi, cir chil thin thet, on hoa, Lam cho ngubri ta phai
+0.305	0.685	0.203	Iong bin tay dang nim chft ssi tifn
+0.346	0.640	0.144	Cu Min d cung tai back
+0.346	0.620	0.349	Van dung thi noi chuyen df muru sinh lh dic slc cia menh
+0.305	0.596	0.392	cich nay. Nguoi co Cu Min o cung thi bach khing noi thao thao bat
+0.305	0.574	0.390	tuyet. khong noi xiu hay noi gitm pha nhu hang ngubi tfm thuong.
+0.308	0.552	0.387	KT thust noi chuyen la, neu trini noi nhimg vin de nghiem trong mi
+0.305	0.530	0.390	chi noi nhing viin thi ytu, se cang lam cho nguot ta ndy sinh tsm li
+0.308	0.508	0.390	de phong bi Iira gat: con ngubi co Cu Min o cung tai bach, loi noi sic
+0.308	0.487	0.390	ben, chi trong vong hai ba chu la ho ds cong phh duoc tim li phong
+0.308	0.468	0.387	ve cia ngubi nghe, thim chi con thi hon, chi trong thoi gian ngin hol
+0.305	0.444	0.390	c6 the lam cho nguoi khic tim phuc khiu phiuc, ket qua la Lam cho
+0.305	0.424	0.390	ni tiEn cia nguoi ta khong cirh mi bay. Cho nin nguol co ket chiu
+0.305	0.401	0.305	nay thurong thuing la nguoi tieu tien khong tinih todn.
+0.346	0.357	0.351	Cung tai bach ngosi trir chinh tinh, con co Dia Khong hojc
+0.305	0.335	0.123	Dia Kitp dong cung
+0.344	0.316	0.354	Phuong cach bifu dat cia nguoi c6 Dia Khong, Dia Kiep o
+0.305	0.293	0.392	cung tai bach lh khoa truong. phing dai nhing chuyin kh6 kiem
+0.308	0.271	0.390	chimg, lam cho nguii ta co cam gikc ho khing khon truong phong
+0.308	0.249	0.387	dai: ma thuc ra ho khGng noi that. m phin khoa truong phong Cail
+0.305	0.229	0.390	thuing thuong dan du ngubi ta roi vao bay, diy cing la mot logi
+0.308	0.207	0.387	manh khbe. Do ngvoi co Dia Khing, Dia Kutp o cung tal bach
+0.305	0.185	0.390	thuong thuong IGc lam sy c6 the phit huy sirc tuing tuong mot cich
+0.305	0.165	0.392	vo han, nen trir phi tam binh khi tinh, thuc sur cau thi, moi nhin su
+0.669	0.113	0.021	59】

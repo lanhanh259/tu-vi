@@ -1,0 +1,38 @@
+0.119	0.933	0.548	biến thành trơn phẳng, chú vẽ mắc bệnh ung thư.
+0.195	0.908	0.160	- Thiên Đồng
+0.199	0.887	0.674	Sắc mặt vàng trắng; khuôn mặt vuồng dài, hoặc khuôn một
+0.119	0.860	0.255	vuồng dài mà hơi tròn.
+0.199	0.839	0.671	Thiên Đồng ở cung mệnh, đều chủ về hình dáng nở nang
+0.119	0.815	0.756	đãy đặn, mi thanh mục tú, nhãn thần nhân tứ; tính khiêm tốn ôn hòa,
+0.119	0.791	0.752	thắng thấn, hay sợ việc; nhưng tư tưởng cao siêu, có thế học hành
+0.119	0.766	0.111	thành tài.
+0.201	0.744	0.674	Nếu Thiên Đồng Hóa Kị, thì nhãn thần nhu nhược, mềm yếu;
+0.121	0.719	0.450	nếu lại gặp sát tinh, sẽ chủ về phá tướng.
+0.197	0.698	0.676	"Thiên Đồng, Cụ Môn" đồng độ, gặp Hòa Tinh hoặc Linh
+0.119	0.673	0.515	Tinh, chú vẽ có nốt ruối lạ hoặc bớt trên người.
+0.199	0.651	0.676	"Thiên Đồng, Thái Ảm" đống độ ở cung Ngo, gặp sát tinh,
+0.119	0.626	0.248	chi thể dài lòng thòng.
+0.197	0.605	0.678	"Thiên Đồng, Đà La" đồng độ, mập mạp nhưng chột mắt,
+0.121	0.580	0.156	hoặc mắt nhỏ.
+0.201	0.557	0.671	Nữ mệnh "Thiên Đồng, Thái Ảm" đỗng độ ở cung TI, ánh
+0.121	0.534	0.143	mát diễm lệ.
+0.197	0.510	0.150	- Liêm Trính
+0.199	0.486	0.674	Sắc mặt vàng, hoặc hơi kèm sắc vàng đen. Liêm Trinh đồng
+0.121	0.462	0.747	độ với Tham Lang, thì sắc mặt vàng trắng, khuôn mặt dài trờn mà
+0.121	0.438	0.749	gầy. Gặp các sao sát, kị thì mặt dài mà cảm nhọn; mày rộng, miệng
+0.121	0.416	0.160	rộng, trán cao.
+0.201	0.392	0.667	Liêm Trinh đồng độ với Thiên Phú, chú về mập mạp, nhưng
+0.121	0.370	0.125	da thô đen.
+0.201	0.345	0.665	Liêm Trính ở cung mệnh, đều chủ về nói nhiều; nhân thần lộ
+0.121	0.321	0.744	quang, lông mày lộ cốt, hai gò má lộ góc cạnh. Nếu gặp các sao sát,
+0.121	0.299	0.744	kị, hình, thì mũi lộ lỗ trống, hai má lộ xương ngang. Tính không câu
+0.121	0.275	0.744	nệ lễ tiết, nóng này, hời hợt, hiếu động, dễ nối giận, tranh chấp.
+0.121	0.251	0.561	Nhưng nếu gấp các sao khoa văn thì thích lễ nghĩa.
+0.201	0.228	0.660	Liêm Trinh đồng độ với Thiên Phú, chú vẽ nội tâm khoan
+0.121	0.208	0.169	dung, đôn hậu.
+0.199	0.181	0.659	Liêm Trính đồng độ với Tham Lang, vé bẽ ngoài khéu dn
+0.121	0.164	0.085	khéo ở.
+0.199	0.134	0.658	Liêm Trinh đồng độ với Thiên Tướng, nhãn thấn sáng, nhưng
+0.118	0.117	0.359	để thành hời hợt, hoặc trơn tuột.
+0.119	0.073	0.241	KHÂM THIÊN GIẢM BÍ CẤP
+0.815	0.062	0.033	113

@@ -1,0 +1,28 @@
+0.305	0.918	0.392	nhi: diem yeu （ma cing la dim mank） that su cia ho la, ich ki, tur
+0.305	0.897	0.390	dinh gih minh qus cao, hay tinh tokn so do, c6 thf vi tifu tiet ma
+0.308	0.875	0.387	khong chiu buong, tham chi vi vay ma mat phuong huing, mat
+0.305	0.857	0.390	nguyen thc. Tir hoa c6 thE cuong hba tinh chat cia Thitn Co. NEu
+0.305	0.833	0.392	khong co tir hoa nihap Thitn Co toa mfnh, thi mnenh tao se lam cho
+0.305	0.811	0.392	nguoi ta co cam giac ho la nguii tham trim xio tra, khong biet trong
+0.305	0.790	0.392	bung ho nghi gi. Thuc ra, ngubi Thien Co tge menih phin nhifu deu
+0.305	0.769	0.390	c6 long trie in cing de tifp cin tin gibo, rhing c6 mot s6 ngubi se
+0.308	0.747	0.385	vi cong vifc, su nghitp, tii boi va tu duc mh me mufil Cach cuc niay
+0.308	0.724	0.387	10i ki hung tinh, sat tinh den pihd cach, se khth cho nguii Thin Col
+0.305	0.704	0.259	toa menh mang tri tue van dung trong nko til
+0.349	0.684	0.346	O day xin nhsc lai mbt difu, Nic nghitn ciu mot menh ban，
+0.305	0.660	0.390	ban doc cin phai co chi nhin toin cuc，. 06 moi lh cach phin tich hiru
+0.305	0.640	0.392	hieu. Lai ly cich cuc Thitn Co dle toa thi mfnh o cung Ti lam.wi
+0.308	0.616	0.387	du, gia thiet menh tao nim sinl Binh, viy Thidn Co Hba Quyin，
+0.308	0.594	0.390	trong cung at se thiy LAx TOn ding cung, cuc ngi hinh Ia Truing
+0.308	0.572	0.177	Iuru thiy nhi cuc （xem hinh 27）.
+0.605	0.465	0.079	TANLOC DINHDA
+0.315	0.397	0.036	MI TME
+0.356	0.397	0.046	TAN MAO
+0.662	0.332	0.028	WHQ
+0.315	0.306	0.044	Niie Toing
+0.487	0.263	0.031	HL.27
+0.351	0.221	0.344	MuGin Iuin doan quan he hin nhin cia ngubi nay phai guan
+0.308	0.200	0.387	sit cung phic dirc （wo chinh difu）； xem Hic thinh wg chong c6 bi tro
+0.308	0.178	0.387	Iurc hay khong, hoic bic tnuing boi co chis phic cho hin nhin cia
+0.310	0.158	0.385	ho hay khong? Day la luin doin tir cung huynh de. Cac ban co the
+0.310	0.111	0.021	38

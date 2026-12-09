@@ -1,0 +1,37 @@
+0.610	0.894	0.079	dinh vi". Dd
+0.308	0.872	0.387	fupng ro rang lah "chim se'， nhung mit khi thinh vo cia menh tao
+0.310	0.850	0.382	thi co the bien thinh "phuyng hoing：， d5 lh vi se duoc minh tao
+0.310	0.830	0.385	xem la “phugng hoing'. Gii du con chim se trai qua mit hodn cinh
+0.310	0.808	0.382	thoi gian va khong gian sira d5i, thuc su khing cai bitn ma van chi la
+0.308	0.785	0.385	con chum se, the thi rac roi to se xay ra; mnot truing hop khac, ro ring
+0.308	0.766	0.387	hin la moe sen ching ra gi nhumg che sao o cung phu the cia naing la
+0.308	0.744	0.385	tinh tuong cia anh hing, diy cing li nbil "anh ta' sau khi ket hon sal
+0.308	0.721	0.385	duoc nang xem lh “anh hing'， nhung anth ta c6 phic phin nay
+0.308	0.699	0.321	khang? Day Ih chi de minh li ma ching ta dang tim hieu.
+0.349	0.677	0.344	Lai ly cung phu the o cung Thin hofe Tuat la hai cung Thitn
+0.308	0.655	0.385	La, Dia Vong dE lam vi du D6 lh nol, mfe khi hon nhin thinh IAp.
+0.308	0.631	0.387	minh too se mang ngubi. phai ngau dlt vbo trong nha bffp （tic cung
+0.308	0.611	0.387	Thien La, Dia Ving）. NEu cke sao d cung phu the la tinh he oo the
+0.305	0.591	0.387	yeu （so voi tinh hf co thf manh cia minh tao）， thf thi, se chia vE kho
+0.308	0.569	0.385	thanh than, con ngim ngu y mndt khi hon nhin thinh Lhp, nguoi pholl
+0.308	0.547	0.385	ngiu se kh6 thost khbi bn bie tuing cfim of, rat co thf nguol phoil
+0.308	0.524	0.385	ngau se d mai trong do, nhung o trong chi Lao ti ndy khong co nghia
+0.308	0.502	0.387	lh ho se than troi odn dat, mh co khi cin cim thlly thoa man. Muon
+0.305	0.480	0.390	bitt tinh hinh se nhur the nio, cin phii quan sit cle sao o cung phic
+0.305	0.458	0.313	dic （tic cung vi khi s6 cia cung phu the） de luin dodn
+0.346	0.436	0.346	Lic cung phu the xust hifn H6a Quyfn, lh trd thanh tieu
+0.305	0.416	0.387	difim cia toin menh bin, tire mfnh tpo se mang "lpc thc dung" cia
+0.305	0.394	0.387	H6a Quyin trao cho ngubi phbi ngiu, diy la tuyng trung cho quyEn
+0.305	0.374	0.387	uy. khitin tinh he c6 thE yfu o cung phu the se c6 sic manh tuong
+0.308	0.350	0.385	duong vol chc sao o cung mfnh, cing co him g mong mudn ngudil
+0.308	0.328	0.385	phoi ngiu tro thinh ngudti quyfn ay; ngohi ra, cin co y tuong trao
+0.305	0.308	0.387	quyin cho doi tuvng tim "cha cia gia dinh. Cho nen, nflu doil
+0.305	0.288	0.387	trong khong phai la ngubi c6 sie thu hit. thi kho mi dimg trong
+0.305	0.266	0.387	cung phu the cia menh tao. Diy cing la him y, ngobi t5 chat chuyen
+0.305	0.244	0.387	nghitp, vE ch tinh nguoi phsi ngiu cing thufe the manh （hirc tnubc
+0.305	0.224	0.387	khi ket hon c6 the bitin minh thinh con meo, nimng sau khi thanh
+0.305	0.200	0.387	thin se bitin Lgi thanh con cop: v d trong mijt sf hoin canh ho vin co
+0.305	0.180	0.223	tihve bien thinh con meo nhur tna6c diy）
+0.346	0.157	0.346	Din day ching ta liy truing hop cung phu the co Ta Phy vil
+0.305	0.111	0.021	146
+0.495	0.116	0.197	TRLNG CHAL TI NI DAT SO -TOWOA PHAI

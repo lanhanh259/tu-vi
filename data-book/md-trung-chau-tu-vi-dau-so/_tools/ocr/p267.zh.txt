@@ -1,0 +1,37 @@
+0.228	0.936	0.606	Thien Luong co Thai Am va Thien dong vay chietu, chi ve v9
+0.154	0.915	0.682	xinh dep, sinh li nhumg tinh cam con vudng vit, chura dirt khoat.
+0.154	0.895	0.680	Nam menh hay nir menh deu chi vE trubc hon nhan hay sau ket hon
+0.152	0.873	0.684	de xay ra tinh huoing thay d6i, hoaic himg hiy bo hon uoc, hoicgap
+0.152	0.852	0.684	tro luc cua nguoi lon, hoac vi hoan canh ma dan den ket hon sai lam，
+0.152	0.831	0.682	chi co nguoi yeu cuoi cing moi thanh ngubi than thuoc thuc sui sau
+0.152	0.811	0.684	ket hon de gap tro ngai, hoac hieu Iam ma chia li, neu khong Bap sat
+0.152	0.789	0.181	tinh thi se tai hop.
+0.224	0.768	0.614	Thien Lurong doc toa d hai cung Ti hoac Ngo, chi vE vg doat
+0.152	0.747	0.684	quyen chong. hoac vg Ion tuoi coi chong nhur em. Nir menh chi vE
+0.150	0.726	0.686	nguoi phoi ngau co phong do cia mot danh si. Niu gap Da La, Dia
+0.152	0.704	0.684	Khong, Dia Kiep. cung menh co Ta Phu, Hiru Bat doc tpa, hoic Thien
+0.152	0.682	0.528	Lurong va Ta Phu, Hinu Bat dong cung chi ve sinh li.
+0.224	0.662	0.612	Thien Luong dpc toa d hai cung Siru hoac Mii, chi ve vg lon
+0.152	0.641	0.684	tuoi, co phong d6 cia mot danh si; nir menh, chi ve co chong sang
+0.152	0.620	0.454	quy thanh cao. O cung Siru wu hon cung Mii.
+0.224	0.598	0.612	Thien Luong doc tpa G hai cung Ti hoac Hoi, nam menh hay
+0.152	0.577	0.686	nir menh deu chi vE thuong gap nhimg tinh huong bai roi, kh6 xir
+0.152	0.555	0.686	tring tring: truoc hon nhan timg yeu don phurong hoac that tinh，
+0.150	0.533	0.686	hoac bi nguoi lom phan doi hon nhan, sau ket hon gap nhau it ma xa
+0.150	0.513	0.688	nhau nhieu. Nir menh thi chive me chong nang dau bat hba, hoic
+0.150	0.491	0.688	chong benh hoan. Nam menh thi chi vE vo co the hu nhuoc. GAp sat
+0.150	0.471	0.612	tinh thi phan nhieu chia li, trong han cat thi chia li roi tai hop.
+0.224	0.430	0.134	（13） That Sat
+0.224	0.407	0.614	Chi vE Lay nguti ngoai qudc, That Sat gap Thhi Durong va Cu
+0.150	0.385	0.345	Mon d cung menh thi cang ding.
+0.224	0.366	0.616	That Sat gip tir sat, Dia Khong, Dia Kitjp, la khic ba lan.
+0.150	0.344	0.524	Khong co sat tinh, chi vE ca don nhumg khong khdc.
+0.224	0.323	0.612	Nam menh va nir menh deu be ngoai thi hoa hop hanh phic，
+0.150	0.301	0.686	nhung ben trong thi bat man, co no ma khong duyen. Nir menh, chi
+0.152	0.280	0.510	vE co chong thanh dat, co trach nhiem vbi gia dinh.
+0.226	0.260	0.613	That Sat doc tpa d hai cung Ti hoic Ngo. chu vE trudc ket hon
+0.150	0.239	0.689	Bap nhieu song gio, trhc tro, sau ket hon thi hoa hop hanh phic. Gip
+0.149	0.217	0.689	Juc sat, vg chong d hai noi, holc vo chong co xu hudng, sb thich
+0.152	0.192	0.177	khong hop nhau.
+0.476	0.158	0.361	TRUNG CHAU TO VI BAU BO-TAM IOR FHLAI
+0.150	0.146	0.039	270

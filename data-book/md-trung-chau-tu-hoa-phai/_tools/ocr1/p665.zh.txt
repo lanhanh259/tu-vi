@@ -1,0 +1,24 @@
+0.212	0.918	0.401	Iing nam nay khong gitr durc cong vifc,vi sao？
+0.223	0.748	0.123	THIEN DI. DINM MA
+0.480	0.615	0.041	H.41
+0.271	0.568	0.517	（1） Menh tai quan Ii "nhat the tam dien"， cho nen Can phal
+0.216	0.547	0.572	tim bifu tinh huGng can caa ba cung nay phi hoa. Nhat Ja tinh hinh
+0.216	0.523	0.572	t hoa o oung quan loc cua dai van doi voi cung quan loc caa thien
+0.216	0.503	0.572	ban （cung dong chit）， sinh ra strc anh hurong rat Jon. Cung menh cia
+0.216	0.480	0.572	doi van.l Ki T. khien Tham Lang Hoa Quyin ［nim sinh） gfp Tham
+0.216	0.458	0.572	Lang H6a Ki ［dal vgn］ o cung quan Ioc cta dai vin Qug Dfu, tgo
+0.216	0.437	0.572	thanh cyc dien Tham Lang "Quyin Ki giao chitn"， lim phuong hei
+0.216	0.415	0.572	din kha ndng thing chic cia Tham Lang, va lam yfu Juc he tri doi
+0.216	0.393	0.569	voi Va Khic Hoa Loc （Hoa Quyin co the bio ve, duy tri va thuc hien
+0.216	0.370	0.572	duc vong cua Hoa Loc）. Hien tugng "Quyin Ki giao chien"， cang
+0.216	0.347	0.572	giong nhur trong cuoc song thuc te, nhieu Idic thay co the thuan buom
+0.216	0.327	0.572	xuoi gid, nhung vi chch suy nghi va hanh vi tao tac nhat thoi khong
+0.216	0.303	0.572	thoa dang phan dodn sai tinh the, lam cho co hoi tot bien mat, su/
+0.216	0.283	0.193	tinh bifhn thanh xau dit
+0.271	0.260	0.517	（2） Xem xet tinh hinh tir hoa cua dai vin Ki Ti bay vao cac
+0.216	0.238	0.569	cung se dodn duoe Vi Khie Hoa Loe Inim sinh］ co that thi. Vi Van
+0.216	0.217	0.572	Khic H6a Ki Inam sinh］ o cung tir nir cia dai vin （tic cung no bic
+0.216	0.195	0.572	cia thien bar）， la Hoa Loe Inim sinhj］ nhap "nga cung"， con Hba Ki
+0.216	0.173	0.234	Inam sinh］ nhip "tha cung”.
+0.279	0.150	0.509	（3） Can cung tai bach cia dai vin la Dinh Siru, phi H6a Lic
+0.491	0.102	0.294	TAING CHALITI NI DAUSO- TITHOA PHAI

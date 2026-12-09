@@ -1,0 +1,34 @@
+0.313	0.918	0.377	the: phi Hoa Ki nhip cung dien trach, la Hbe Ki nhip cung vin6 box
+0.310	0.897	0.379	cia cung phu the: tuong niy lh bin thin nguol phsi ngau rat thien
+0.310	0.875	0.379	Juong: phi H6a Lic nhip cung vi phic dic cia cung phu the thl
+0.313	0.854	0.379	chieu cung vi tal bach cia nguoi phoi ngau, vi vay dong thoi cung
+0.310	0.833	0.382	chi vE ngvbi phai ngiu lim ma tifn dam huing phubc: phi H6a Ki
+0.310	0.811	0.382	nhip cung vi no boe cia cung phu the, lh chi vE ngubi phbi ngiu co
+0.310	0.790	0.382	duyin vGi ngubri, thube vE cach quc ket hin som, nhung H6a Ki xung
+0.310	0.769	0.382	cung vi huynh de cta cung phu the, co the vo duyin voi me va anh
+0.349	0.726	0.344	Tieip theo, xem cich cuc "thl quan' cia ngubi phbi ngiu, ly
+0.310	0.704	0.382	cung phu the Lam thi, cung thien di vi cung phic die lim dung, sau
+0.310	0.682	0.382	khi phi t hba phai quy ve cung phu the dE quan sft, tdc Lh dung quy
+0.310	0.662	0.382	vEthe, thi co the luin dodn cich cuc "thi quan" cia nguoi phoi ngiu
+0.310	0.638	0.382	Ih cao hay thip. Ngohi ra, nfiu mu.Sn tim hifu tinh khi，. chch suy nghi
+0.310	0.620	0.382	cla nguoi phoi nghu. clng c6 thE chifu theo phuong phip di thult o
+0.308	0.598	0.385	tren, lly hifn tuong phi hia cia cung no bie va cung menh dE dien
+0.310	0.576	0.159	dich thi biet duoc manh moi
+0.349	0.534	0.249	2.3.5. Y ngbia cia Hoa Lfc & cung pbu the
+0.349	0.488	0.344	Rit nhieu nguoi Ic ing dung li luin ti hoa, thuong thuong
+0.308	0.468	0.385	he thiy H6a Ki thi nhat dinh cho lh khbng tsk, mi it ngwoi biet H6a
+0.310	0.446	0.382	Ki caing co the la ket quh not dep. Nhumng hic H6a Ki thinih va khi
+0.308	0.423	0.385	cing kich, dugc H6a Quyin nhip vio sao ding cung hofc 6 dai
+0.308	0.402	0.385	cung thi co the phit huy thie dung che chin, vi viy no khong con la
+0.308	0.379	0.385	vi khi cong kich. Gil thiet sao H6o QuyEin Kin hon sao H6a Ki, d6 la
+0.308	0.357	0.385	the dung de nen hay phong ching anh huing xiu lan ring. Nitu sao
+0.308	0.337	0.385	Hoa Khoa o cung vi thich ding, c6 the phit huy thc dung hoa gidl
+0.308	0.315	0.385	nguy co. Ldic H6a Khoa vh H6a Ki d5ng cung, thuing thuing con co
+0.308	0.293	0.349	the phat huy tac dung biein tinh hinh xiiu thinih chuyen thin ki.
+0.346	0.273	0.346	Lic sao H6a Lic （nim sinh］ o "tha cung' ， la chi vE mang
+0.308	0.249	0.385	niem hi vong, ki vong cia minh ki thic vao cung chirc d6, ngoai ra.
+0.308	0.227	0.385	con co ham y so sanih va quy chitiu vE cung minh. Vi du nhu Hoa
+0.308	0.207	0.385	Loc Inam sinh］ o cung phu the, nie Bh noi, ngubi phai ngsu da tinh
+0.308	0.184	0.385	hom menh tao: lic xet o gbe d6 minh tgo, d6 li mong musn co mit
+0.308	0.163	0.385	ngubi phoi ngiu thit hoan mi. Vi la noi chi ve mong musn va duc
+0.664	0.113	0.023	16

@@ -1,0 +1,61 @@
+0.138	0.938	0.717	Min" va "Thien Co, Thien Luong" deu chu ve tai an noi, vi du nhu
+0.138	0.914	0.600	rat thich hop trong viec dan dung dieu luat. （Xem hinh 53）
+0.144	0.876	0.076	PHLNAT
+0.318	0.876	0.080	PHLC DUC
+0.439	0.879	0.039	HGO
+0.499	0.879	0.099	DIENTRACH
+0.680	0.877	0.089	SU NGHIEP
+0.797	0.878	0.045	THAN
+0.146	0.863	0.078	Tu Sirwtimng
+0.146	0.851	0.084	Thlt Sdt hih
+0.144	0.812	0.049	MENH
+0.259	0.814	0.039	1HIN
+0.679	0.817	0.087	GIAOHCE
+0.805	0.815	0.035	DAU
+0.146	0.802	0.091	Thitn Ce muta
+0.680	0.803	0.099	Pha Quin hdni
+0.146	0.789	0.121	Thitn Luong wmng
+0.680	0.791	0.109	Lifm Trinh binl
+0.142	0.751	0.080	HUYNH DE
+0.257	0.754	0.039	MAO
+0.680	0.754	0.074	THIENDI
+0.797	0.754	0.046	TUAT
+0.142	0.738	0.113	Thien Tuonzhdn
+0.140	0.690	0.070	PHUTHE
+0.259	0.691	0.035	DAN
+0.316	0.693	0.051	TU NE
+0.441	0.692	0.035	SUU
+0.493	0.693	0.085	TAI BACH
+0.632	0.691	0.029	™I
+0.676	0.692	0.078	TAT ACH
+0.809	0.691	0.029	HOI
+0.142	0.677	0.117	Thai Duong wugnu
+0.316	0.680	0.092	Va Khic mnriu
+0.503	0.679	0.109	Thitn Dong vmm，
+0.678	0.679	0.115	Thien Phi wrey
+0.142	0.666	0.084	Cy Mbn inifu
+0.316	0.666	0.111	Tham Lang oueu
+0.501	0.669	0.084	ThdiAmmite
+0.456	0.620	0.062	H.53
+0.205	0.573	0.647	Thien Co chi ve thay doi, hieu dong, trbi noi, phan img nhay
+0.131	0.552	0.721	ben; Thien Luong thi giur nguyen tac, thee luat Ie; hai sao ket hop，
+0.129	0.528	0.723	sirc phan tich se rat cao cuong. Dac diem cua tinh he a ban cung la，
+0.131	0.505	0.719	neu gap cac sao sat, hinh, ki, thi Thien Luong se 16 ra tinh chat co doc
+0.131	0.483	0.719	va hinh khac, bat ke menh nam hay nir menh, deu it co duyen phan
+0.131	0.461	0.127	voi luc than.
+0.201	0.437	0.649	"Thien Co, Thien Luong' se rat cat neu gip Ta Phu, Hinu Bat，
+0.131	0.414	0.721	Van Xurong, Vin Khic; se khien cho tai nang di de van dung. co the
+0.129	0.392	0.423	tro thanh nhan vat co dia vi trong xa hoi.
+0.203	0.370	0.647	So sanh hai cung Thin va Tuat, cung Thin co "Thien Ding，
+0.131	0.350	0.721	Thai Am" va "Thai Duong, Cu Mon" hai hop, deu nhap mieu, thira
+0.129	0.324	0.721	vuong: con d cung Tuat cac sao hoi hop dfu lac ham, cho nen cung
+0.129	0.302	0.495	Thin t6t hon cung Tuat nhieu, cach cuc kha cao.
+0.203	0.279	0.649	Nir menh rat ngai Thien Co Hoa Ki Cu Mon Hoa Ki, hoac
+0.129	0.258	0.721	Thai Am Hba Ki: neu gap sao ki hoi hop, con gip them Dia Khong，
+0.131	0.235	0.719	Dia Kiep va cac sao hinh, sat, thi "luc hinh khac chong con cang
+0.131	0.211	0.719	nang. Tuy chi vE soing tho, nhung ddi ngudi kh6 tranh ca doc, vi vay
+0.131	0.189	0.440	nen ket hon muon, cing nen co con muon.
+0.205	0.166	0.647	Dai han hay luru nien gap "Thien Co, Thien Luong"， chi ve
+0.131	0.144	0.719	trai qua phien phirc, bat hoa, tranh chap mndi co thay dbi de thanh
+0.131	0.104	0.039	176
+0.456	0.104	0.394	TRUNG CHAU TU VI DAU SO- TAM HOP PHAI

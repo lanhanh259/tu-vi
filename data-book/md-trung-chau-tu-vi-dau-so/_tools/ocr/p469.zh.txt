@@ -1,0 +1,53 @@
+0.207	0.940	0.109	Phien am：
+0.207	0.914	0.306	Tir chinh lai lam cu virong dia，
+0.207	0.893	0.357	Nhat sinh tubc l6c dinh phi thurong.
+0.207	0.869	0.294	Vin wi Phu Bat y long phung，
+0.205	0.846	0.358	Vi chuong binh quyen ta de wrong.
+0.205	0.823	0.125	Dich nghia：
+0.203	0.797	0.331	Tir chinh den noi d dat vuong.
+0.203	0.775	0.361	Mot doi tuoc loc that phi thuromng，
+0.203	0.752	0.343	Van la pho ta bay rong phurgng，
+0.201	0.730	0.371	Vo nam binh quyen tro de vuong.
+0.201	0.682	0.665	Cach cuc nay pham vao benh "g9p chung". Bon sao Tir Vi，
+0.127	0.661	0.739	Thien Phi, Thai Duong, Thai Am trong Ti Vi Dau Sa neu d vao
+0.125	0.635	0.740	cung mieu vurong, thong thurong se co tinh chat tot lanh, cho nen goi
+0.123	0.614	0.742	ia "tt chinh”（khac nghia vdi "tir chinh” cia "tam phuong tur
+0.125	0.591	0.740	chinh"）. Thurc ra day la do suy difn tir tinh chat ton quy cia bon sao
+0.125	0.568	0.737	nay, nhu sau: Tir Vi la chi tinh Bac Dau tinh he; Thien Phi la chi
+0.125	0.545	0.738	tinh Nam Dau tinh he；"Thai Duong, Thai Am" la chi tinh Trung
+0.125	0.520	0.737	Thien tinh he （Thai Duong chi ve ban ngay, Thai Am chi ve ban
+0.125	0.497	0.064	dem）.
+0.127	0.454	0.097	DIEN TRACH
+0.281	0.453	0.018	TI
+0.308	0.453	0.092	SV NGHIEP
+0.499	0.454	0.084	GIAO HGU
+0.641	0.454	0.035	MUI
+0.686	0.455	0.074	THIENDI
+0.809	0.454	0.047	THAN
+0.127	0.440	0.084	Cr Mes bimh
+0.310	0.440	0.113	LHm Trinh binh
+0.501	0.440	0.133	Tbitn Luoog wuong
+0.686	0.442	0.093	Thdr Stt mid
+0.308	0.427	0.138	ThHn Turtmg vugmig
+0.127	0.383	0.080	PHUC DUC
+0.310	0.379	0.070	Vidy 1：
+0.686	0.384	0.072	TATACH
+0.821	0.384	0.035	DAU
+0.127	0.369	0.109	Tham Laeg mitw
+0.308	0.363	0.370	"Ti chinh dbng Iam"， chi ve lam ngudi
+0.686	0.371	0.109	Thiin Dbng hinh
+0.308	0.345	0.187	quang minh chinh dai.
+0.257	0.311	0.041	MAO
+0.686	0.314	0.080	TAI BACH
+0.805	0.317	0.053	TUAT
+0.686	0.302	0.097	Va KhGc mi&u
+0.127	0.236	0.051	MINH
+0.261	0.234	0.140	DAN HUYNH DE
+0.819	0.241	0.037	HdI
+0.127	0.223	0.074	TiViaibu
+0.308	0.221	0.101	Thlla Ce ham
+0.686	0.227	0.111	Thai Duong hdm
+0.127	0.210	0.103	Talte Pad mvde
+0.454	0.157	0.080	H. 126
+0.471	0.082	0.392	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI
+0.121	0.072	0.041	m72

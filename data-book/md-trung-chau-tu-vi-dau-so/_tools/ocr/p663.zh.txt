@@ -1,0 +1,93 @@
+0.226	0.934	0.641	Nam Gisp Ti （1984）， "Vi Khic, Thien Turong" d cung Phuc
+0.146	0.911	0.721	dirc （Canh Dain） bi Thai Duong Hoa Ki d cung Mao va Kinh Duong
+0.146	0.891	0.719	cua Iuu nien, cung vai Cy Mon Hoa Ki d cung Sinu va Da La cua luru
+0.144	0.869	0.723	nien giap cung. Day la ta hop tam tring "Hinh Kigiap an"， "Song Ki
+0.142	0.846	0.725	giap"， "Drong Da giap"， ma con la cuc xau "Linh Xuong Da Vi".Vi
+0.141	0.824	0.725	vay nam do da timg co y khong con muon song, nhung may min
+0.140	0.802	0.729	dugc LGc Ton cia lru nien dong d6, hpi chieu Loc T6n cia dai han 6
+0.138	0.779	0.290	cung Nge, nen khong chet.
+0.215	0.736	0.653	Tir phan tich & tren, thiet nghi ban doc da co cai nhin nhat
+0.136	0.713	0.585	dinh vE phurong phap luan doan cac sao cia menh ban.
+0.136	0.672	0.086	GIAO HOU
+0.275	0.672	0.037	DT
+0.318	0.672	0.078	THIENDI
+0.437	0.671	0.060	M NGO
+0.499	0.671	0.081	TATACH
+0.622	0.672	0.057	K. MU！
+0.686	0.672	0.082	TAI BACH
+0.791	0.674	0.070	C THAN
+0.138	0.660	0.097	Talea Ce bink
+0.322	0.659	0.068	C.THAN
+0.505	0.659	0.107	Van Xuong（Ki）
+0.688	0.661	0.103	Phs Quln hdm
+0.136	0.648	0.057	LA Tbn
+0.322	0.648	0.074	Ti Vimb
+0.505	0.648	0.119	Van KHuc （Khon）
+0.690	0.650	0.140	DisKhong（VinDa）
+0.137	0.636	0.062	Hde Tinh
+0.322	0.634	0.080	Kinh Duonk
+0.503	0.634	0.072	Thitn Yatr
+0.136	0.623	0.049	Ta Pbu
+0.320	0.622	0.064	Thien Hu
+0.503	0.623	0.064	Thitn Sir
+0.136	0.610	0.088	Thdn Mpuyt
+0.320	0.610	0.074	Thitn Khbc
+0.135	0.597	0.093	Thile Thuons
+0.135	0.585	0.070	Phons Cbo
+0.320	0.573	0.039	64-73
+0.501	0.573	0.045	54-63
+0.686	0.574	0.043	44-53
+0.133	0.560	0.082	Tnudng Sush
+0.320	0.560	0.048	Duatmg
+0.501	0.560	0.037	Tui
+0.686	0.563	0.041	Tuyt！
+0.133	0.540	0.088	SUNGHIEP
+0.248	0.541	0.057	B THIN
+0.686	0.542	0.057	TUNG
+0.133	0.529	0.103	Talt Ser wst
+0.320	0.527	0.057	Am nt
+0.131	0.516	0.041	D4 La
+0.318	0.510	0.091	Kim tir cuc
+0.686	0.516	0.060	Dui Phu
+0.131	0.503	0.060	Long Tn
+0.686	0.504	0.064	Thitn Hi
+0.318	0.493	0.181	Menh chi Tham Lang
+0.316	0.479	0.160	Thin chi Hoa Tinh
+0.129	0.429	0.064	MA Duc
+0.127	0.408	0.103	DICN TEACH
+0.238	0.409	0.066	A MAD
+0.686	0.408	0.078	PHU THE
+0.788	0.408	0.076	N. TUAT
+0.685	0.395	0.131	Lem Trinh vng
+0.125	0.384	0.101	（Koe NQuyta］
+0.686	0.383	0.113	Thaita Pad midu
+0.127	0.371	0.123	Tela Lreg akh
+0.686	0.369	0.168	Phucoas Cer （Vin Duong）
+0.125	0.358	0.074	Hbng Losn
+0.686	0.358	0.136	Cu Tu （itn Da）
+0.125	0.346	0.064	TamTha
+0.682	0.345	0.082	Thitn Hinh
+0.123	0.295	0.068	Qus Don
+0.123	0.275	0.090	PHUC Bic
+0.244	0.275	0.148	G DAN PHV MAU
+0.431	0.274	0.121	A SU MENH
+0.634	0.273	0.142	G T HUYNH DE.
+0.803	0.272	0.064	Q HOI
+0.125	0.261	0.095	Va Khac ahae
+0.312	0.261	0.109	TaIle Ddng Ad-
+0.499	0.260	0.168	Tasm Laeg nwrmg（Loc）
+0.677	0.260	0.167	Tu Am miku （Quytn）
+0.123	0.248	0.125	Thifa Tuteg mide
+0.312	0.248	0.092	Cer Mta bla
+0.497	0.248	0.097	（Nitn Dwong）
+0.686	0.247	0.055	B4I Toe
+0.121	0.235	0.064	Thute Ml
+0.312	0.236	0.070	Liak Tinb
+0.123	0.222	0.062	Dua Kakp
+0.312	0.224	0.074	Thin Kho
+0.123	0.211	0.070	Thauea Dits
+0.684	0.172	0.045	14-23
+0.119	0.155	0.078	11
+0.310	0.160	0.072	BA VINs
+0.454	0.134	0.080	H.270
+0.472	0.092	0.398	TRUNG CHLAU TU VI BAU BO -TAM HOP PHAI

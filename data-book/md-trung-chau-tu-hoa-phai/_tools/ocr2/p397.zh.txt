@@ -1,0 +1,36 @@
+0.308	0.918	0.385	no, ai, lac, kinh nghiem doi, thau hieu nhin tinh the thai tinih tE, xgt
+0.308	0.901	0.385	sur phan mninh, Nic gioo titp vef ngutf khic lubn git khoing chch l
+0.308	0.874	0.385	do binh dam, nihumg trong noi tam thi rat co ngro khi va tinh xung
+0.310	0.854	0.379	ding NiEu Thai Duong co Hba Ki va sat tinh ding cung. ca tinh voin
+0.310	0.835	0.379	hoa hop, khong nong voi Lal bilhn thanh thitiu rhin nai va gioi phk
+0.308	0.811	0.385	bink, co Iic vo y hinu g noi thing khing kieng de, thanh l do chol
+0.313	0.788	0.374	ngwoi phuc thi son menh tao Lam dai ca, nguos khong phuc thi ngin
+0.313	0.771	0.374	hong d5i. Do d6, Thai Duong 6 Ti hole Ngo nuy dl noi bit trony
+0.308	0.747	0.385	nhing nghe nghitp co mo hinh kin nhung cing d& roi vdo cinh bi
+0.308	0.726	0.385	chdng doi ngim, tfu nhin xim Iai de 4p, nhal lh tnoing hop Thal
+0.308	0.705	0.385	Durong o cung TL I thiy dia khbe hoo khi cia bin thin, tinh chat
+0.308	0.685	0.387	nhiet tinh vh tichr ovc se suy kem din, dln dihn tinh trang thifu dang
+0.308	0.662	0.385	khi d5i mjt voi erhc tro v ntng Iuc xung phong vho chin ching gal.
+0.308	0.640	0.385	Nitu Lai gip 15 horp sao khong v. dl thanh ngurb hay tinh toin，
+0.308	0.620	0.385	biting nhdc, tho o, lam vifc it thanh, nfi tam cing de cim thay c6 lp.
+0.308	0.596	0.095	long lo dau dau.
+0.351	0.556	0.323	*Thii Duong, Thai Am" thi mfnh o cung Stu holcMdi：
+0.351	0.532	0.341	Ihai Am tha minh o cung Sinu hole Mit, it d5ng cung voi
+0.310	0.508	0.379	Ihal Duong, ia nguos sing suot, t mni, ki cang. giot quan sht, co mun
+0.310	0.492	0.379	luroe, c6 ning luc l luin, Lhp kE hoach va 15 chdc, con co tinh kifu
+0.308	0.466	0.385	ngao, t phu. Thii Duong c6 tinh cuong, tu thi c6 tim nhin cao xa，
+0.310	0.444	0.382	khi the duong duong se khing vi gip Thii Am mnd gidm bot cac tinh
+0.310	0.423	0.379	chat nay. ma se thiy cung xuat hien voi tinh chat cua Jhat Am. NeL
+0.308	0.402	0.385	hai logi ch tinh niy khong cich rio dung hop hop IL, tinh caich se hay
+0.310	0.380	0.382	thay doi, lic thi nhift tinh, Nic thi Linh dam, thubng khitn nguoi ta
+0.308	0.359	0.385	khong cich nbo dodn dupc. Nam minih thi coi mo, sing khofi，
+0.310	0.337	0.379	nhung khong dugc thuin tiy. hay miu thuan, do du, nir minh th
+0.310	0.315	0.382	doan trang nhu mi nhung thieu tao nha binh hoa, cim xic de lam
+0.310	0.293	0.385	bitn doi sic mat C6 thoi quen muu ciu tu lpi trong su nghitp, danh
+0.308	0.271	0.385	Ioi: tim trang, tinh cam va cing vifc cing di thay doi. Nam minh
+0.308	0.247	0.385	net Thai Duong gip sit tinh con oo him y bat li trong nina; do do.
+0.308	0.227	0.385	cich auc nay ua sft tinh hpi chitu mh khing ua sift tinh tga cung
+0.310	0.207	0.036	menh
+0.349	0.184	0.344	Thsi Am la amn thiy, tim tu tinh lE, min cam, giau sirc tuing
+0.310	0.162	0.382	turgng, nhu nhupc bi ding, hol tihin kinin chit, tim trang lin xuing
+0.308	0.120	0.077	THIEN CO LFAN

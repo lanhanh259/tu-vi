@@ -1,0 +1,37 @@
+0.308	0.919	0.385	tinh, cho nin thuong thuing se c6 co hpi som yeu duong hay ket
+0.308	0.897	0.385	hon som. Nhumng tinh cach con ngubi oupc ki phie tap, mbi mgt c
+0.308	0.875	0.385	nhin deu co dinh nghia khac nhau vE tinh hodn mi. Lic H6a Lfd
+0.308	0.854	0.385	xuat hifn o cung phu the, lh co ham muin thin mjt kifu trai gai.
+0.308	0.833	0.385	Trin nin ting nay, tinh yiu phin nhifu cing ha mot kifu thoa min
+0.308	0.811	0.385	ham mudn, doi tuong phil da tinh mndi yiu duong som hay ket hin
+0.310	0.790	0.385	som. Duong nhien, tien cia va su giau co cing ih mit phin khing
+0.308	0.769	0.385	the thitu, cho nen trube va sau khi tinh yiu thinh Lhp, menh tao
+0.308	0.749	0.385	cing se sury nghi deh nhin t5 tien bec... Nhumg satu khi thinh than
+0.310	0.726	0.382	menh to moi hifu duos tinh quan trong cia tlfn bac, nlhumg biel
+0.308	0.704	0.385	dupc sy quan trong cia ten bec, khdng co nghia la biet kitm tien
+0.308	0.682	0.385	hay co tlfn, va nguoi phdi ngau cing khing nhit dinh Ih ngubi c
+0.349	0.638	0.344	Nhung mot s5 ngubi co Hoe Lik o cung phu the, ngubl phai
+0.308	0.618	0.385	ngiu cia ho thuing thubng se phit phi sau khi ket hon. Vi H6a Lo
+0.308	0.593	0.385	con co y tuong lsc quan, huoi bitng, Nguoi ta thuong nol, yeu som
+0.308	0.574	0.385	thi kh6 som. Cung phu the la "tha cung'， lh cung bin than khong the
+0.308	0.552	0.385	kitim sodt hoin toin, bitin s5 thuing thuing xiy ra o noi ngudi ta ki
+0.308	0.530	0.385	thhic nguyin vong hay co duc cful Yeu duong nhit dinh phai co hal
+0.308	0.508	0.385	nguoi, cho nin luin ring ra nhit dinh se chi huong hai ch nhin：
+0.308	0.487	0.385	ngoli ra, cung phu the la cung vi cha vE thuc hifn （cung vi ti bach）
+0.308	0.466	0.385	cta cung phic dic, do cing Li cung vi bifu hifn quan diem vE gis er
+0.308	0.443	0.385	vi EQ cia minh tyo: trin nin ting niy. co thf hujn giai menh tpo la
+0.308	0.419	0.385	ngubi kha khoe khoang phi phitm, hofc la nhin vit phong lunu, chol
+0.308	0.396	0.203	nen 'ndi nho Gp vung niy' la ding
+0.349	0.375	0.346	Ti hba lh thube ve ding thhi se tiy thube vho sao ching
+0.308	0.355	0.387	nhap vao ma co bifu hifn khic nhau, vi du ngubi Vi Khdc Hba Li
+0.308	0.333	0.387	Iic noi chuyin yeu duong, dimg mong doi ho c6 thai d6 duyin
+0.308	0.311	0.387	dang, em ai diu dang, ma co the la cir chi va loi nbi rat vung ve, neu
+0.308	0.290	0.385	khong phli lh qus ur thing thin, Vi ngi hinh cia Vi Khic thuoe
+0.308	0.268	0.385	kim, ma kim la khi -thu vio'， cin Hia Lie la duc tinh; cho nen
+0.308	0.246	0.385	nguoi Vu Khic H6a Lic, trong tinh yiu se co thhi d0 cimg ngic, kho
+0.308	0.222	0.385	khan, va ning tur tuing ch nhin. Con ngubi Thii Duong H6a Lic，
+0.308	0.202	0.385	trong tinh truing ho se ci ging bifu hifn, in cin hith ting, Cing
+0.310	0.178	0.382	cing la thinh phiin “ai duc , nhumg ngudi Vi Khic H6a Lc lai
+0.308	0.155	0.123	Khong"lang nihang
+0.308	0.109	0.023	162
+0.495	0.116	0.197	TRLNG CHAD TINI DAU SO-TE HOA PHAI

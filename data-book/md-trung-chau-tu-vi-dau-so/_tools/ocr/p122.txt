@@ -1,0 +1,37 @@
+0.156	0.930	0.685	rằng trường hợp này thích hợp làm tăng nhân, đạo sĩ. Nhưng ở thời
+0.154	0.909	0.687	hiện đại, có thế phát triển thành nhân vật có tư tưởng đặc biệt. Nếu
+0.154	0.889	0.691	gặp được Tham Lang, Thiên Tài, hoặc Liêm Trinh, thì có khả năng là
+0.154	0.863	0.339	nghệ thuật gia hoặc nhà thiết kẻ.
+0.227	0.846	0.615	Nhưng nếu "tại dã cô quân" gấp các sao sát, không, còn
+0.154	0.824	0.693	tương hội với Thái Âm, thì trái lại, tư tưởng siêu thoát sẽ không phát
+0.154	0.802	0.691	huy. Do ảnh hưởng của Thái Ăm, sẽ biến thành người hí lộng thủ
+0.152	0.778	0.277	đoạn, thích giò mánh khóe.
+0.228	0.759	0.617	Ngoại trừ "tam phương tứ chính", Tử Vi còn chịu ảnh hướng
+0.154	0.737	0.690	của hai cung ở bên trái và bên phải. Nó rất ưa Tả Phụ, Hữu Bật giáp
+0.152	0.714	0.491	cung, kế đến là Văn Khúc, Văn Xương giáp cung.
+0.226	0.695	0.618	Nếu gặp phải Hòa Tinh, Linh Tinh giáp cung; hoặc Kinh
+0.152	0.671	0.692	Dương, Đà La giáp cung: thì Từ Vi có khả năng trở thành bạo chúa,
+0.152	0.650	0.501	cũng tức là phát huy toàn bộ tính chất xấu của nó.
+0.224	0.608	0.158	3.1.2. Thiên Cơ
+0.224	0.586	0.608	Thiên Cơ miếu ở hai cung Tỉ, Ngọ: hãm ở hai cung Siru, Mùi.
+0.222	0.564	0.620	Thiên Cơ là sao thứ nhất của Nam Đầu, ngũ hành thuộc ảm
+0.150	0.544	0.347	mộc, hóa khí là "thiện" (khéo kéo).
+0.224	0.520	0.618	Tính chit co bản của Thiên Cơ là mưu trí, quyền biến và linh
+0.150	0.500	0.400	hoạt, có thế ví với mưu sĩ hoặc quân su.
+0.224	0.476	0.620	Nới vẽ phương diện tốt, Thiên Cơ chủ vẽ thông minh, nhạy
+0.150	0.454	0.694	bén, xử sự có mạch lạc, lớp lang, cho nên học hành giỏi giang, có thể
+0.148	0.432	0.694	trở thành người đa tài đa nghệ. Và lại, nhờ đặc tính thông minh,
+0.146	0.409	0.698	nhạy bén, người này lảm sự phản ứng khá lanh lẹ, đối với người thi
+0.148	0.390	0.165	khéo ăn khéo ở.
+0.221	0.369	0.623	Do các đặc tinh trên, nên Thiên Cơ có phẩm cách về trí tuệ,
+0.146	0.346	0.696	giỏi động não, cũng sở trường về phân tích và vạch kế sách, kiêm có
+0.146	0.323	0.680	kĩ năng chuyên môn, đây đều là đặc tinh của mưu thần và quân sư.
+0.222	0.301	0.620	Nói về phương diện khuyết điểm, Thiên Cơ có đặc tính hay lo
+0.146	0.280	0.697	nghĩ quá đáng, thường lao tâm khổ tứ. Cho nên có biểu hiện không
+0.148	0.259	0.696	thể kiên trì trong một kế hoạch. Bởi vì khi tiến hành kế hoạch tới một
+0.146	0.237	0.696	giai đoạn nào đó, người này sẽ vì suy nghĩ tính toán quá nhiêu nên
+0.148	0.215	0.697	muốn thay đối kế hoạch. Nói cụ thể hơn, người có Thiên Cơ thú cung
+0.147	0.195	0.697	mệnh dễ có tính đứng núi này trông núi nọ, học nhiều mà không
+0.146	0.174	0.271	thực tế, dục vọng quá cao.
+0.144	0.125	0.039	126
+0.476	0.129	0.365	TRUNG CHÂU TỪ VI RẢU SỐ - TAM HỢP PHÁS

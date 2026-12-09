@@ -1,0 +1,36 @@
+0.349	0.918	0.121	Kifn lip quan nifm
+0.349	0.894	0.346	Thien Lurong la "Sim tinh'， thing thuing g tuong la: dupc bgc
+0.308	0.874	0.387	Iruong boi che cho tro gitip, cing c phong thai truing gid, tsc
+0.308	0.854	0.387	phong gis din: nhumg hic lh -hinh tinh'， thi c tuong "phing hung
+0.308	0.832	0.387	hoa car, hodc thc dung "gip nan hoa lanh'， g tugng Ia: se gip tai ach
+0.308	0.811	0.387	khon don hoie kifn tung thi phi, sau d6 moi phit huy the dung hoa
+0.305	0.788	0.377	giai tai ach. Thien Luong cing chi vey dupc phap lujt, hinh khac.
+0.349	0.766	0.346	Thien Luong clng chi vE thanh cao, hkfh dat: cho nen nftu gip
+0.305	0.746	0.390	Hoa Lic, thing thuring se vi chuyin tifn bc hole sau khi duroe tifn，
+0.308	0.724	0.387	su c6 thi phi se deh thveo, nhung "ti khf' cia Thitn Luong Hda Lc co
+0.305	0.702	0.387	kim ngach kha Km. Neiu Lam lult sa, bke st, di co y nghis hda gili tal
+0.305	0.682	0.346	dch mi co tien, co thf trinh duoe hos, nhumg phii kha Lano tml
+0.346	0.658	0.346	Ngubi Thifn Luong thd mfnh co so thich himg thd voi pham
+0.308	0.636	0.385	vi rong, thich tiep cin tin giko, cir chi trang trong. co phong thhi ke ca.
+0.305	0.616	0.387	thich duoc ton kinh. Dly cing Ih tinh chit cia Thiin Luong, ho clng
+0.305	0.593	0.387	gidi noi ning bifu dot. Lic H6o Lix, se hur cfiu tinh wet, ma cin co lop
+0.308	0.571	0.385	Iang thich hop vit tifu thuyet vo hkp holkc kjch ban difn inh huay
+0.305	0.551	0.387	truyin hinh. Thien Lurong Hbe Quyfn ia ngubi ndi ning c6 lt c dln
+0.305	0.527	0.387	chimg kinh ditn, co strc thuyet phuc va ning huac phin tich. Cin Thiln
+0.305	0.507	0.387	Luomg Hoa Khoa thi merh lh nguol thich nghi voi holn cinli; nho
+0.305	0.483	0.387	danh vong tieng tim, hoc ring mnd ndi tihng hinh xir co ngin nap so
+0.305	0.463	0.251	rang, noi chuyin hay bin lufin rat co kT thufit
+0.346	0.439	0.346	Thiin Luong o cung Ti holc Ngo ua ding cung voi Vin
+0.305	0.418	0.387	Xuong, Van Khic, hofe tuong hoi Lfc Ton o tam phuong, chd vE co
+0.305	0.396	0.385	hoc vin cao, Ioi vE thi ci. Trong thoi dai khoa cir xua, sau khi diin
+0.305	0.375	0.387	thi, ldic dugc hoang dE urifu kitin se lh nguii ding dau, goi la "lur
+0.305	0.354	0.385	truyen de nhat danh”感傳第一名；nir minh c6 Thien Luong thd
+0.305	0.332	0.387	minh o cung Ti hofe Hoi, rit nhift thinh, co duyin vi ngvoi chung
+0.305	0.310	0.387	quanh: vE tinh cim, gir phii cinh ngo bat in, thing thuing se co
+0.305	0.291	0.385	thien tinh sir ling man khing tim thuing, tuy cam len duoc thi bo
+0.305	0.268	0.259	xuding dups, nhumg di bi "dau thit rugt gan'.
+0.346	0.229	0.172	4.12.2. Thien Luong tinh giai
+0.346	0.194	0.344	Truing hop "Thitn Ding, Thitn Luong' thi menh & cung
+0.305	0.172	0.385	Din hosc Than, quan ie gita minh tgo va ngubt phoi ngau （holc
+0.305	0.150	0.385	ngubi yfu） rat lh thi vi ding dE nghien cinu tim hifu. Do menh tgo
+0.492	0.116	0.197	TRENG CHAL TC VI DAC SO -TC HOA PIAI

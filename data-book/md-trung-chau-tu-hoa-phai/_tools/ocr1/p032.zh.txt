@@ -1,0 +1,26 @@
+0.212	0.917	0.576	am phoi am: phoi hop theo thnir tu ma thanh 60 t6 hop can chi khac
+0.212	0.897	0.576	nhau. Tuong truyin "can chi" dugc sing tqo vio thoi dei Hoang DE.
+0.212	0.873	0.580	Ngubi xua cho rang Hoang De khai quoc vao nim Giap Ti, thang
+0.216	0.852	0.572	Gisp Ti ngiy Giap Ti, gio Gisp Ti Am lich ngay nay van con ghi
+0.212	0.830	0.331	tiep noi ngay thang nam theo kitu nay.
+0.275	0.787	0.171	（1） Mubi thifn can：
+0.275	0.763	0.509	Gisp Ar thube phuong dong mos, Gisp thube durong, Ai
+0.219	0.742	0.476	thuoc am.Gisp Ia moc cia thay cay: At la moc cia hoa co.
+0.216	0.652	0.446	am. Mau la th6 cia dit dat: Ki la th6 cia muong vwin.
+0.286	0.630	0.491	Sanh Tin thuoc phuong thy kim, Canh thuoc duong, Tae
+0.234	0.608	0.468	uoc am. Canh la kim cia dai dao; Tan la kim do trang sirs
+0.271	0.585	0.517	Nhim Quy thuoc phuong bic thiy, Nhim thube duong, Quy
+0.216	0.565	0.576	thuoe am. Nham Ia thiy cia bith Iom: Quy Ia thiy cia surong va
+0.216	0.542	0.097	nudc mua.
+0.275	0.497	0.190	（2） Murbi hai dia chi：
+0.275	0.475	0.513	Din Mio thubc phuong dong moc, Dan thube durong, Mio
+0.216	0.452	0.305	thuoc am. （Thin co dur khi cta moc）.
+0.271	0.430	0.517	T Ngo thuoc phuong nam hoa, Ti thuoe durong Nge thuor
+0.216	0.408	0.245	Sm. （Miui co dur khi cia hoa）.］
+0.271	0.385	0.520	Than Dau thuoc phuong tay kim, Than thuoe duong, Dju
+0.216	0.362	0.305	thudc am. （Tuat co dur khi cua kim）..
+0.268	0.340	0.524	Hol Ti thuoc phuong blice thaiy, Hol thuoe duong, Ti thuoe
+0.216	0.318	0.257	am. （Siru c6 dur khi cia thiy）.
+0.271	0.297	0.517	Thin Tuat Stnu Midi thuoc trung wong th6, Thin Tuit thubc
+0.216	0.270	0.249	duong, Sinu Mii thube am
+0.268	0.230	0.476	1.4.12. Muii hai cung vi dgi bieu cho b@ vi cia co the

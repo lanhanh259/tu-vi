@@ -1,0 +1,38 @@
+0.216	0.918	0.572	vit tuong phin nihau hoin toin; khi huong nghi hop lai thanh mgt su
+0.216	0.897	0.572	vit hoin chinh. goi lia "thai cuc". Nghia cia am duong la doi nhau，
+0.216	0.873	0.572	cuc ki ham sic, nhu nhat nguyet, nam nir, ngay dem, sang toi, truoc
+0.216	0.853	0.572	sau, trai phai, tren dudi, Iom nho, den trang. v.v... Trong Bic phai Tir
+0.216	0.830	0.572	Vi Dau S6 lay no Lam co sd cho luan chimg tuong doi ve dugc hay
+0.212	0.808	0.297	mit, humng thinh hay suy sup. v.v..
+0.275	0.787	0.513	Vidu nhur lay menh cach lam goe do luin dodn, duong nhien
+0.216	0.762	0.572	phai xem cung menh Ia duong cung thien di la am, de doan menh
+0.212	0.742	0.576	cich cao hay thap. L.ay vin khi lam goe do luan dodn, duong nhien
+0.216	0.718	0.569	phai xem cung quan loe Ia durong cung menh Ih im, dE doin vin
+0.216	0.698	0.572	trinh phat trien thf nio. Sao am durong, Juing nghi thi Iy Thai
+0.212	0.675	0.576	Duong va Thai Am Jam dai bieu: cac sao khac nhur Thien Hinh la
+0.216	0.653	0.532	durong, Thien Difu Ja am; Hoa Tinh Ia duong, Linh Tinh la am..•
+0.271	0.632	0.517	Lien quan dtn cung am duong doi nhau, duong nhien Liy tur
+0.216	0.608	0.572	hoa phi tinh de luSn dodn. Niu cung menh phi H6a Ki nhip cung
+0.216	0.585	0.572	quan I6c, luin ve vin trinh, cung menh vh cung quan Joc th hai
+0.216	0.565	0.569	cung co quan he im duong, chi vt vin khf dinh trf, co trd ngal，
+0.216	0.542	0.569	khong phdt tritin, vifc gi cang nen thodi lul phong thd thl yfn Cn，
+0.216	0.518	0.572	Luan vt hon nhan, Hoa Ki xung cung phu the: cung phu the va
+0.216	0.498	0.572	cung menh Ia hal cung c6 quan he im durong cia hon nhan, chd ve
+0.216	0.475	0.572	vin tinh duyin hon nhan phat muon. Neu cung tat ach phi H6a KI
+0.212	0.452	0.576	nhap cung tai bach vh xung cung phic dikc; cung sat ach va cung
+0.212	0.430	0.572	phdic dicc la hal cung co quan he am durong cia sirc khbe co the，
+0.216	0.408	0.572	chi ve khong duoc khbe manh, di mde benh ma kho chiin doan
+0.216	0.385	0.135	duoc cin benh.|
+0.271	0.362	0.517	Trong Bic phai Tir Vi Diu Sd, co the lay hai cung giao djch
+0.216	0.338	0.572	lim Am duiong. Nhu cung menh phi Hoa Loe nhap cung phic dic.
+0.216	0.318	0.572	neu lsy cung minh Ia duong, thi dsi tugng gino dich la cung phic
+0.216	0.295	0.572	dic se la am. Chc cung o ben ngoai, dong Ia duromg, tire hanh han dai
+0.216	0.273	0.572	vin, luru nien la dong tuong, la duong: tinh la am, menh ban nguyen
+0.212	0.252	0.576	cuc la tinh, la am. Neu lay am duong dai bitu cho nhan vat, thi sao
+0.216	0.227	0.572	durong chi ve nam, sao am chi ve nir. Luan ve benh chimg, sao am
+0.216	0.205	0.572	chi ve nga tang, sao duong chi ve luc phi. Luan vt ch tinh, sao
+0.216	0.182	0.572	dirong chi ve cuong, gip: sno am chi ve nhu, hoan, Luan ve tinh
+0.216	0.160	0.572	cim, sao duong li ngubi nghia khi, sao am la nguoi thuc te. Luin ve
+0.216	0.138	0.572	tai hoa, sao duong thi bieu hifn ra ben ngoai, sao am thi iin gisu ben
+0.216	0.095	0.156	KHAM THIEN BI NGHI
+0.758	0.088	0.022	25

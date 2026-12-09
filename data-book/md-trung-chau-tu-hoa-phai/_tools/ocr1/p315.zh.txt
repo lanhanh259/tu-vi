@@ -1,0 +1,30 @@
+0.216	0.918	0.576	Khoa） xuat phat tir cung At Mao, do gap tyr Hoa Ki cia At Sinu ma
+0.216	0.895	0.327	chuyen phi Hoa Ki din cung ha xu6ng.
+0.279	0.850	0.379	Co the lay t6 hop nay chia thanh ba giai doan：
+0.279	0.827	0.431	• Gial doan dau li cung phat xa. vidu la cung menh.
+0.275	0.807	0.465	• Ciai doan gitra lhn cung moi gioi, o day la cung phu the，
+0.275	0.783	0.472	• Giai doan cuoi la cung ha xubng, o day la cung tai bach，
+0.271	0.740	0.517	Tuing tuong thinh cung menh murgn Juc cia cung phu the
+0.212	0.718	0.576	phi H6a Ki den cung tai bach. O day cung phu the dong vai tro trung
+0.212	0.695	0.576	gian cho Hon Ki phi xusit tir cung menh nhap cung tai bach, va co
+0.212	0.673	0.580	ham nghia la, kiem tien vit va, khong git duoc tien, ma con thurimg
+0.212	0.653	0.130	gip bitn dong.
+0.275	0.608	0.145	（4） Thoai Ma Ki：
+0.279	0.587	0.506	Neu cung menh o cung At Siu phi Hoa Ki nhip Thai Amd
+0.216	0.565	0.569	cung phaic dic Ih At Mio, cung phic die caing li can At, nen Thay
+0.212	0.543	0.576	Am tu H6a Ki. thi H6a Ki niy at phai lui lai hai cung trd vie cung
+0.212	0.520	0.576	menh （Siru = Mio =2 Siru）， day goi Jh Thodi Mi Ki. Cung At Mho la
+0.212	0.498	0.576	Thai Am, cung At Siu Ia Thien Co, la ding, Lic Thodi Mi Ki6 lai
+0.212	0.475	0.576	nhan cung, at se co ditu ding tife, ngoli ra thi dodn la co t6n thit.
+0.212	0.453	0.126	（Xem hinh 16）
+0.335	0.408	0.078	"INOBOG
+0.472	0.408	0.089	NGO THIEY P
+0.617	0.410	0.082	JUT TAT AQ
+0.372	0.397	0.048	wmTuie
+0.368	0.387	0.059	miteTuse
+0.212	0.337	0.089	限暖"
+0.747	0.278	0.037	TUAT
+0.323	0.212	0.086	OAN MEMII
+0.483	0.142	0.045	H.16
+0.212	0.097	0.033	21×
+0.494	0.098	0.294	TRUNG CHAU TI VI DAUSO .TE HOA PHAI

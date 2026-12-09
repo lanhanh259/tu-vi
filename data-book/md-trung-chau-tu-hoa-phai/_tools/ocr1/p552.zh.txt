@@ -1,0 +1,34 @@
+0.275	0.917	0.286	（3） Cung dien trach ty H6a Khoa：
+0.275	0.895	0.513	Duoi day la cac y tuong. co ban cta.cung dien trach tu H6a
+0.275	0.850	0.509	（L） Duy tri bao duong chat luong rha d, chinh Ii vifc nhi
+0.219	0.830	0.565	Aling lic, de khach din nhi khong den nbi cam thay lom xin, roi
+0.216	0.807	0.576	loan. Rat nhfeu hoc sinh lsp chi hoc hanh chim chi, tnnde khi.hoc
+0.216	0.783	0.576	hinh luon don dep sach se phong hoc, ban hoc, ngin keo; day cing
+0.216	0.760	0.394	Ia hien tupng cua cung dien trach tu Hoa Khoa.
+0.275	0.738	0.513	（2） Bio dim gilr gin quyin so hiru bat dong san, cling la hanh
+0.219	0.717	0.569	vi tu ciu trong vifc quan li tai chinh. Vi du nhu mang nha cim c6.0
+0.219	0.695	0.569	ngain hang de dap imng nhu cip ding tin chp bach hosc mang bat
+0.216	0.673	0.576	dong sin ra iy quyin cho nguoi khac, cang la phuong thdc tur cin
+0.216	0.652	0.279	Kic cung dien trach ty H6a Khoa.
+0.271	0.628	0.517	（3） Du phong thuy tai, hoa tai hoie trom cudp cing thufc
+0.216	0.605	0.361	pham tri cia cung dien trach tw H6a Khoa.
+0.271	0.583	0.520	（4） Lic bi benh dau se chia dong tra ciu tur lifu lien quan din
+0.212	0.562	0.576	benh trang vh cich tri lieu, con oo thi hoc chch lim gidm con dau，
+0.216	0.538	0.572	diy cang Ia hinh vi thuoc pham tri cia cung ditn trach tu Hoa
+0.216	0.517	0.572	Khoa. Tim danh y, thay thude gidi cang ia mio thie hanh vi cin tu
+0.216	0.492	0.572	Hoa Khoa, tuy khong thiy co su gidip ich truc tifp doi voi benh tinh，
+0.212	0.470	0.368	nhung c tic dung ve tam If la yin tam hon.
+0.268	0.448	0.520	（5） Git gin hinh tuong gin dinh bang cach kheo che diy. holc
+0.216	0.425	0.238	16 ve, tao ra mot lop bio ve.
+0.271	0.402	0.517	（6） Lic cung tir nir c6 Hon Loc, Hoa Quytn, Hda Khoa, hay
+0.212	0.382	0.580	Hon Ki Inim sinhl, con cung aien trach tue Hoa Khoa, 1a "huimg
+0.216	0.357	0.572	img" ditu kien thainh Lsp dio hoa. Nhumg g'tuong ctia tu Hda Khoa
+0.212	0.337	0.576	Ia "lica nho hihm tir sir"， khong nhurg tuong cin tur Hoa Loc la nthitet
+0.212	0.315	0.580	tinh sbi suc. caing khong nhur g tuong cia tur Hoa Quyin la gip rit
+0.212	0.292	0.576	cho xong. Do tur H6a Khoa khong c6 tinh keo dai, cho nen dao hoa c6
+0.212	0.268	0.576	thE chura kip no da kho heo, hosc tur nhien chiim dirt, thong thuing
+0.212	0.248	0.576	day la "dio hoa v'e tinh thin". Nhumg nfu sao tr H6a Khoa ning khi
+0.212	0.225	0.569	4ho hoa, nhur vay tdke do dao hoa thanh lsp khong phai la cham Jfm！
+0.271	0.180	0.268	（a） Cung dien trach ty Hda Ki：
+0.275	0.158	0.513	Gia thiet H6a Loc Inim sinh］ & "ngi aung". con H6a Ki ［nam
+0.751	0.105	0.030	553

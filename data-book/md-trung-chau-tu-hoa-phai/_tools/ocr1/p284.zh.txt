@@ -1,0 +1,36 @@
+0.219	0.920	0.234	dinh vo hay gia dinh chong.
+0.286	0.898	0.491	Cip dau vui do, mbo mi ga dong, ngoai trir muu d6 bi ba
+0.227	0.877	0.550	• va bi "pha tai"， ban than con c6 the bi t6n throng, ciing de ma
+0.216	0.857	0.309	binh lay nhiem gua duong tinhduc.
+0.271	0.810	0.420	（6） Cung tit ach phi Hba Ki nhap cung phu miu：
+0.271	0.788	0.517	- Sirc khbe kem, thE chat tien thien bat tic, d& bi benh tat bim
+0.216	0.765	0.052	sinh.
+0.271	0.743	0.517	- Menh tao c duyin phin bac voi song than （bao gim sinh Ii
+0.216	0.722	0.572	tir biet）， caing c6 the quan he khong duoc hoa hop. giira hai ben
+0.216	0.698	0.353	thuring co tinh trang git mac, khd coi mo.
+0.275	0.677	0.509	• Tinh tinh thst thuring, khong nhing ngzbi ngohi kho dotn
+0.219	0.655	0.565	Auroc, co Iic ngay ca ban thin mfnh tqo cling cam thay kh6 ma II
+0.216	0.633	0.045	gibil
+0.283	0.612	0.286	Di mdc ching hoang tuong bi hei
+0.286	0.592	0.491	Khong thich hop t kinh doanh, nguoi co menh caich niy
+0.216	0.568	0.572	can phai tinh todn mot cach col mo. Lic chp bach can phai xoay so
+0.219	0.543	0.565	tim ctru vien lai rit kho gip qug nhan ra tay tuong tro, tham chi co
+0.219	0.522	0.565	co the bi rit von hode ban xfiu "thia nurbe duc tha caur. Hobe thiy
+0.216	0.498	0.572	tinh trang co nguoi du dinh tro gidp thi cing ldc tinh trang tai chinh
+0.216	0.478	0.268	cia ho cang xult hifn nguy co.
+0.260	0.433	0.442	（7） Cung thien di phi Hoa Kinhip cung phu miu：
+0.275	0.410	0.513	• Tirc la ndi cung thien dt lh cung nhuroe, nhung cic ben dimg
+0.216	0.388	0.569	bao gid cho ring "nhuoc” la menh tgo it co co hoi ra ben ngoai, di xa，
+0.223	0.365	0.554	suit ngoai （theo kit luin cia thGng ke thi ngugc lei）. Cho yfu cia nd
+0.223	0.345	0.554	a, viec npudi khsc co thtt lam duroc, trong khi menh tao lam hai b
+0.216	0.320	0.569	ban van chua thay hoin thanh nhu du kith. Noi mot cach khdc, day
+0.216	0.298	0.569	Ia g tugng: hanh sur khong thuin Io: do cung thien di dai bieu cho
+0.219	0.277	0.561	khoang cach xa, nhur xuat ngoai hosc din tinh hay thanh ph6 khac
+0.212	0.253	0.572	cho nen vi thuing hay xuat ngoai, di cong tac xa, khiEn cha me lo
+0.212	0.232	0.059	Iing.
+0.268	0.210	0.520	•Chi ve vin & ben ngodi, xuat ngowi, di cong thc xa, deu
+0.216	0.188	0.569	khong thuan Ioi: nhimg chuyin dur kith se khong durgc nhury. DE bi
+0.223	0.167	0.554	inh trang khong thich img dugc voi hoan canh ben ngohi, d ber
+0.223	0.147	0.554	goai co thE bi mic benh, hoic xay ra chuyen lo lang ngoai du kitr
+0.216	0.100	0.156	KHAM THIEN BiNGII
+0.747	0.092	0.033	285

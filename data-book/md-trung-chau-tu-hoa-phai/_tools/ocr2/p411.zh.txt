@@ -1,0 +1,34 @@
+0.305	0.919	0.390	Mon, hay Thdi Am thi minh VE cs tinih se co nhin sinih quan theo
+0.305	0.899	0.390	huing kha ding din; noi mgt cich khkc, rit kh6 bi thien lech. Liy
+0.305	0.877	0.390	nguoi Thien Ding toa menh o cung Dinh Mso, kim tir cuc, lam vi du
+0.305	0.855	0.082	（xem hinh 30），
+0.346	0.835	0.349	Day la Thien Ding H6a QuyEn, Hoa QuyEa se khith nguol
+0.305	0.811	0.390	Thien Ding toa minh c6 tinh tich cuc, nhung vi Thien Ding c6 tinh
+0.308	0.790	0.387	chat in hoa, vin niha, cho nen se khing thiy ve mit nghiem nghi d
+0.305	0.769	0.390	ngubi c6 Thien Dong H6a Quyin toe minh; nhumng khuyet diem rhu
+0.305	0.747	0.387	nhuroc, thitu quyit dodn cia ngwoi Thitn BGng toa menh se chuyEr
+0.305	0.726	0.390	bitin thinth tinh xung aing vi quyet dodn. Kim t cuc la “Kim bec
+0.305	0.705	0.390	kim" nr cuc, la ngubi ua giso du voi chc be danh si de s6 ra minh la
+0.305	0.682	0.390	nguoi phong nhd, giding nhur Nic tuong Phbt dupc dat vang thi rol
+0.305	0.662	0.390	ring se trang nghitm hon Dly cang lh noi tinh huding vi xu phu
+0.305	0.638	0.390	ngwoi gihu sang, holc vi chuyin xfiu cia ngubi ta ma rol vao cinh
+0.305	0.618	0.390	khd kin. Chc ban c thf quan sft tuytin sao toe thi cung no boc li
+0.305	0.596	0.390	“Ti Vi, Thien Phi" de hinh dung, Thitn Ding trcng truing hop nay
+0.305	0.574	0.231	it nhifu co Iien quan diin ngubi quy hitn.
+0.346	0.554	0.349	Sich xua noi mot s5 ngwoi Thitn Ding toa minh dein gid vin
+0.308	0.530	0.387	co the con bieu hien tinh thich dua gion cua tre con. Thuc ra, khong
+0.308	0.510	0.385	ohai ngubi nao c6 Thitn D6ng thu minh cing thich dia piom, hii
+0.305	0.487	0.390	hubc; nhumng vE phuong difn niy thi nguoi Thitn D6ng toa menh o
+0.305	0.466	0.390	cung Mio hofe Dfu lai c6 hing thi rat cao, d6 lh vi Tham Lang o
+0.305	0.443	0.390	cung tit ach khitin nhur viy: cin phiin Jim nguil c6 Thien DGng o
+0.305	0.421	0.267	cung Ki Hoi Iai khong thich din gion, hai hube
+0.344	0.401	0.351	Lai lly vi du niy dE tim hifu vE tinh trang hon nhan. Gih thiet
+0.305	0.379	0.390	menh tgo 1a Thien Ding tga minh o cunng Mio, sinh gio Diu, the' thi
+0.305	0.355	0.390	cung phu the 6 Sinu tat se thly Thitn Luong Vin Xuong, Van Khic
+0.305	0.335	0.390	ding cung, vay la co the nghitm ching mpt s6 sur tinh xiy ra nhur
+0.346	0.293	0.346	（1） Menh tao co difen trifu hai lin hin nhin, trubc khi c6 hin
+0.305	0.271	0.321	nhan chinh thic, it da bi d5 vo tinh cim mje Lfn, tpi. sao？
+0.346	0.247	0.346	（2） Lai gis thiet Vin Xiuong hobc Van Khic thay Hoa Ki, day
+0.305	0.226	0.241	Ian y tugng c6 ti hon sau d6 tiil iin, tai sao？
+0.346	0.205	0.346	（3） Lai gia tniet minh tao la sinh nim Binh vao gio Diu, viy
+0.305	0.185	0.331	tinh trang hon nhin cia minh tpo se co ngopi tinh, tgi sao？

@@ -1,0 +1,35 @@
+0.308	0.919	0.387	ứng phó linh hoạt một chút, gạt "cải tôi" qua một bên thì đào hoa
+0.308	0.897	0.077	mới nở được.
+0.349	0.857	0.310	Cung mệnh có Thiên Co Hóa Kị hoặc Thái Âm Hóa Ki
+0.349	0.832	0.346	Tỉnh của Thiên Lương tương đổi có chấp, nghiêm túc; người
+0.308	0.813	0.387	cung mệnh có Thiên Cơ Hóa Kị hay Thái Âm Hóa Kị, thường thường
+0.308	0.790	0.387	có bế ngoài văn nhã tú lệ, có khi chất đặc biệt của văn nhân. Nhưng
+0.308	0.769	0.387	mẫu người này phần nhiều nội tâm quả mẫn cảm, đễ suy nghĩ loạn
+0.308	0.744	0.387	xa không có căn cứ, nghi ngò lung tung, không những thích làm cho
+0.305	0.726	0.387	người khác đau khố, mả còn tự dày vò minh. Thường thường vốn là
+0.308	0.702	0.385	trai tài gái sắc, một đôi đo trời tác hợp, nhưng họ làm cho tan võ rôi
+0.308	0.684	0.387	mới nói bản thân họ không muốn như vậy. Vì các văn để xảy ra đêu
+0.310	0.658	0.382	to bản thân họ suy nghĩ lung tung không có cân cứ và bị cảm xúc
+0.308	0.640	0.385	điều khiến quả độ: trử phí đại ngô, nếu không thật sực rất khó thay
+0.308	0.620	0.069	đối ách vận.
+0.349	0.576	0.144	Hóa Kị ở cung phúc đức
+0.349	0.554	0.346	Cung phúc đức là cung vị khí số của hôn nhân, là vị trí quyết
+0.308	0.530	0.387	định một cuộc tỉnh có duy trì được lâu dải hay không; đo đó, người
+0.308	0.510	0.385	có Hóa Kị ở cung phúc đức, về tỉnh cảm thường thường không được
+0.308	0.488	0.385	ốn, tình cảm trước khi kết hôn rất dễ là "nói chuyện yêu đương
+0.305	0.466	0.390	không được lâu"; sau tất cả những khó khăn, đóa đảo hoa vừa mới
+0.308	0.443	0.385	nở, thật khó mà lí giải tại sao nó liên héo tăn; ngay cả trường hợp lúc
+0.308	0.421	0.385	đầu oanh canh liệt liệt, về sau lại thường kết thúc một cách qua loa
+0.308	0.399	0.387	cho xong chuyện. Có điều, vi cung phúc đức còn là cung vị tu đưỡng
+0.308	0.379	0.385	tinh thân của một người, mệnh tạo ít nhiều cũng phải kiếm thảo bản
+0.308	0.357	0.385	thân, xem tại sao mình thiếu cảm giác an toàn về tình cảm, để đến
+0.305	0.335	0.228	nỗi lúc chia tay lại cho là lí đương nhiên.
+0.349	0.290	0.169	Hóa Quyền ở cung huynh đệ:
+0.349	0.268	0.344	Cung huynh đệ là câu nỗi giữa cung mệnh và cung phu thê.
+0.308	0.246	0.387	cũng là cung vị phụ mẫu của cung phu thê; nếu Hóa Quyền ở cung
+0.305	0.224	0.387	huynh đệ, thường thường người này sẽ có mẹ chông hay mẹ vọ khó
+0.308	0.200	0.385	khăn, chuyện gì cũng lớn giọng, không có lí cũng nói thành có li.
+0.308	0.180	0.385	luôn phú nhận những sai lâm của mình trước mặt con cái, đối với
+0.305	0.160	0.387	người phối ngẫu của con cái hay khiêu khích đủ điêu. Gặp phải
+0.308	0.118	0.077	THIÊN CƠ LUẬN
+0.667	0.111	0.023	749

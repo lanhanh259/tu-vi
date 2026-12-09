@@ -1,0 +1,36 @@
+0.160	0.930	0.699	menh PhEin nhifu wnu ri nir menh phin nhifu down trang. Cap Van
+0.158	0.910	0.703	Nurmg Van Khic At cd st truimg dic bhft haic nghe nghifp chuyen
+0.156	0.888	0.707	Tdin.Co Fhurmg CAc va Thitn Tai dfng af, thi ua thur phap, hfi hoa，
+0.156	0.871	0.704	cSim ki duree Chke sao dbe hoe hat chieui, thi da tai, hor rong. quyen
+0.154	0.845	0.707	huy tin trhng gid riu shc, nhumg khong mit shc thai phong Iunu nia
+0.154	0.821	0.072	whn si.
+0.236	0.802	0.627	Thai Am dhi vE phi, Thai Dumg chi ve quy. Pham Thai
+0.154	0.779	0.709	Am thi minh, ciin phai xem xet ki cac sao ma Thai Dumg hoi hop.
+0.152	0.757	0.709	xem anh chat cin tindh he hei hop, de dinh dia vi xi hbi cia menh
+0.150	0.735	0.711	teo Ngoai ra, cain phai vem xet ki tinh chat cda tinh he hoi hor sao
+0.150	0.714	0.715	Thti Am aia cung menh de dinh mic do giau co. Thing thurimg.
+0.148	0.692	0.715	Thii Am thi menh thi thich hop cong tac giao duc, hokc van hoa van
+0.148	0.668	0.064	nghe.
+0.224	0.648	0.641	Thai Am gap sst tinh, roi vao cung ham thi chi vE roi xa que
+0.146	0.625	0.717	huong, holc theo me lam con ngubi khac. NEu lec ham ma co nr sat，
+0.146	0.603	0.719	Hoa Ki Thitn Hinh, Ham Tri, Thifn Dieu, Dia Khong, Dia Kiep，
+0.146	0.581	0.717	Thitn Nguyft cing chitlu, dni vE ham me tinu slc, dbim ta, lai nhifu
+0.146	0.559	0.717	Am muru, long de thiflu ngay thhng. Neu gap them Hbe L6c, Hda
+0.144	0.535	0.674	QuyEn, Hoa Khoa tuy co thf phd quy nhumg cing chi lh phi hur.
+0.220	0.514	0.643	Nir mfnh nhfp mifiu gtp cat tinh, chi ve thong minh doan
+0.142	0.490	0.725	trang trong ttnh chm, 6n hoa nhung nhifu nghi ngoi lo toar, co thf
+0.140	0.469	0.725	gibp dvdng dey con. Dily la caich cuc dft, nfu gap them sao vin va
+0.140	0.448	0.725	chic soo dho hou, thi tinh cam dE ndi song gid,trac trd, thfm chi gia
+0.138	0.423	0.729	dir khdng yen. NEu o ham dia ma ghp t sat, Eia Khong. Dia Kifp，
+0.138	0.403	0.396	okc sao hinh, ki, thi hirih phu khdic tik.
+0.216	0.380	0.573	Dubi dhy la dic difm cia Thai Am doc toa b chc cung.
+0.207	0.335	0.338	- ThAi Am afc tpa d cung MAo
+0.211	0.311	0.653	Tudi tre but Iod vE cua me. lic be dh rt xa qul huromng. con cd
+0.133	0.289	0.731	thf bi cho Lam con thira tur ngutri khic. Ghp calc seo sht, ki, nam nir
+0.133	0.268	0.287	dfu df bi trhic trd tinh chm.
+0.205	0.223	0.259	•Thhi Am dcang Thin
+0.207	0.199	0.657	Nam arerh hay ntr mnfnh afu balt Iod vE ngubi than phai no，
+0.129	0.176	0.735	neu ghp Kinh Drong dfng de, nguoi tthAn phrail nd cang bat Iod. Gip
+0.127	0.154	0.735	caic Bao Cait bury od thf arb nen glhu co, nihurng chil cfin c chic sao sAt, ki，
+0.476	0.111	0.386	TRLNG CHLAU TU M BAU 3O-TAM NOE PLAI
+0.121	0.098	0.043	222

@@ -1,0 +1,32 @@
+0.351	0.918	0.236	Thai Duong holc Thii Am ocung iit ich
+0.349	0.894	0.346	Trong qus trinh ngdy thing Iunu chuyfn, iic Thai Duong o
+0.313	0.872	0.382	trong curg tat ach duoc khoi ding se khitn menh tao xem trong
+0.310	0.852	0.382	cing danh, su nghitp, ding thoi cing se khoi dsy nhigt tinh tham
+0.310	0.830	0.382	gia che vife cing ich. Vi Thai Duong da 15 mit. thinh turu vE hoc vin，
+0.310	0.808	0.382	su nghitp va tim tinh, thiy deu din din tro nen sing sia. Lic Thail
+0.310	0.790	0.382	Am nhay ra khbi cung tst sch cia nguyin cuc, vin bat ding sin sa
+0.310	0.766	0.382	manh nha, cing Lam cho tam tri chin chdn hon, gidm bot tiah thien
+0.310	0.744	0.385	lech, va khol dly ning Iuc suy nghi phin tinh cia menh tao. Hai sao
+0.308	0.724	0.385	nay con liam manh vin tinh chm, khitin mfnh tao xem trong tinh
+0.308	0.702	0.136	thin, tinh yeu, tinh ban.
+0.351	0.658	0.197	Kinh Duong, Da La d cung iit ach：
+0.349	0.638	0.344	Hai sao ndy c6 thf lam cho tinh cia chc sao trong cung biein
+0.308	0.616	0.385	chat. Kinh Duong se khitih tinh cia sao o trong tinh trang khong 6n
+0.310	0.591	0.382	dinh, tich cuvc mot chch qus khich cin Di La thi phat huy tinh phan
+0.310	0.571	0.382	kich mot cach kich Liet Hic bi de fp. Cho nin Hic hai sao ndy dugs
+0.310	0.549	0.382	khoi ding se xuit hifn su of bat anc nfu kat cfiu minh bin khong tot.
+0.308	0.527	0.385	Ih chi vE benh tit. phdu thujt, cic benh man tinh cing theo d6 mil
+0.349	0.461	0.205	Hoa Tinh, Linh Tinh & cung tit ic
+0.346	0.438	0.346	Lic Hoa Tinh, Linh Tinh bi gifiu o cung it ach, di menh tao
+0.308	0.416	0.385	dang tikc gifn cing se khing phit the. Nhumg Iic ching dupc khot
+0.308	0.394	0.385	ding, menh tao se khong nust giin, nin nhin: khi gip chuyen bat
+0.308	0.370	0.385	Dinh, rat co the se lam im Ien. Hba Tinh, Linh Tinh si phd cic sao
+0.308	0.348	0.385	ding cung khitih cho tinh cia chc sao bi gim thaip chat luryng. Do
+0.308	0.328	0.385	Hba Tinh, Linh Tinh cing la sao chi vE gip thit byi, tro ngpi hojc tro
+0.308	0.305	0.385	hurc, trunde khi su vifc tiein hanih, hofe trube khi det dupc thinh cing.
+0.308	0.283	0.385	thijm chi cin mang lai difu that Iot, tro ngai vE phurong dien nhan su
+0.308	0.263	0.149	va vin tinh cim hon nhan.
+0.346	0.219	0.208	Ta Phu hoic Hiu Bit o cung tit ach
+0.346	0.195	0.346	Lic Ta Phu hoic Hinu Bat dupc khoi ding tir cung tat ach cua
+0.308	0.175	0.385	nguyin cuc xuat hitn & dai vin bin, thsi de doi niin xir the aia
+0.308	0.153	0.385	minh tao se bith thinh hai hos, con ting them tri tue va d5 vimg

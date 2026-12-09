@@ -1,0 +1,36 @@
+0.344	0.919	0.349	• Co tinh hop quin, se khing dot ngit Lamn bin than noi bat，
+0.308	0.897	0.387	ma la an phin thi thuing, khing vuot ra khbi quy pham phap li, co
+0.305	0.875	0.174	tihe song thuin theo hoin canh
+0.344	0.855	0.349	• Xem trong danh du, uy tin, tEng tam, se lly chuyen min, sol
+0.305	0.833	0.387	Inuing dic bift, ning Iurc hon ngubi dE tao hinh tuong ban than，
+0.305	0.811	0.390	hitm khi tham du vao chuyen phe phai tai noi lam viec, la "minh
+0.305	0.791	0.390	triet bio than". gin bin mi ching hoi tanh mii bin, khong tranh
+0.305	0.769	0.390	cong khong mang Ri lim d5 thira ngubi khic, se Lam thgt tot boin
+0.308	0.747	0.387	phin cia minh, khong dly dua thitu ro rang, mi dit khodt, khong
+0.305	0.726	0.287	Lim lo vifc, cing khong thich Ekn quan din thi phi.
+0.346	0.704	0.349	• Luc tai chic, du hifn dang an nihin, ho cing se ning trinh
+0.308	0.682	0.387	46 hoc thic Jen, Llam cho bin thin co nfl dung phong phi hon, la
+0.308	0.662	0.385	mlu nguoi li tri, vin nhi, it co tinh xung dong vh luc xung kich，
+0.308	0.638	0.387	chifu theo quy ci ma lam, tufn tu titmn tein, co tinh I tuing va tinh
+0.305	0.618	0.315	thfin toan tinh cho tuong Iai mi khing vuot quh tfm tay，
+0.344	0.598	0.351	• Hoa Khoa c6 tic dung "phing hung hba cht'， do bin than
+0.308	0.574	0.387	co tinh bao thi, giir quy ci, cho nen trong nghi nghitp rat it khi dot
+0.305	0.554	0.390	nhien bi xung kich; vi Lam thge efke chde traich cho nin rait it khi bi
+0.305	0.530	0.390	nhang chuyin khing nhuy nhur dinh chi cong ths, sa thal，. gidm biin
+0.305	0.510	0.056	che, v.w...
+0.305	0.488	0.387	•Hoa Khoa cang lh xem trong vinh du, cho nin khong logi trir hien
+0.305	0.468	0.387	twong thich hu vinh va qud cha trong, hinh tuong, tuy khbng, trani
+0.305	0.444	0.390	cng khong mang li lim d5 thia nguci khsc, ahug che gitiu chi
+0.308	0.423	0.387	xsiu vi so gay ra chuyin thi phi. Vi viy, vE tinh ngubi va quan hel
+0.305	0.401	0.390	giao tE, tuy lh ngubi hop quin, nhung khong qus than thiet, qua
+0.305	0.379	0.390	nhier tin, cing thitu nghia khi va tinh thin ding cam benh vuc lel
+0.305	0.355	0.033	phar
+0.346	0.315	0.241	6.1.2. Co hpi chifn thing cia ban & diu？|
+0.346	0.269	0.349	Khi nao la thoi co t5t dE thay doi huing di, bo cong vifc cu？
+0.308	0.247	0.390	Sou khi thay doi coing vifs, tinh trang cit hung hoa phic the' nao？
+0.305	0.226	0.390	Lim the nao dE tu bdo.ve minh khi bi roi vao thoi vin xiiu? Lic co
+0.305	0.204	0.390	hoi dein lam seo ndm bal? C6 nhifu ngubi Iam mk cing vifc mai cho
+0.305	0.180	0.390	dihn khi nghi hunu, oo mit s6 ngwbi lai thuing hay thay dai cong vite
+0.308	0.160	0.387	co mot so ngubi thich hop lim vifc trong co ciiu Ln; c6 mjt s6 ngubil
+0.305	0.116	0.077	THIEN CO LISK
+0.669	0.109	0.021	587

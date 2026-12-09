@@ -1,0 +1,51 @@
+0.205	0.940	0.111	Phiên âm:
+0.207	0.914	0.409	Trinh phùng Thất Sát Dần kham thương.
+0.205	0.892	0.302	Thập tái yêm lưu hà họa ương,
+0.205	0.871	0.279	Vận chi kinh cầu đa bất toại,
+0.205	0.848	0.344	Tiên tài thắng tự tuyết kiêu thang.
+0.203	0.826	0.109	Phiên âm:
+0.203	0.802	0.341	Liêm Trinh Thất Sát gặp ở Dần,
+0.201	0.778	0.400	Mười năm ngụp lặn trong họa ương,
+0.201	0.756	0.390	Vận đến câu mong chẳng được toại,
+0.201	0.731	0.331	Tiền tài như gió thôi vào song.
+0.131	0.687	0.047	MẸNH
+0.279	0.690	0.021	TI
+0.310	0.689	0.078	PHỤ MÁU
+0.450	0.690	0.138	NGO PHÚC ĐỨC
+0.131	0.675	0.101	Liêm Trinh hàm
+0.310	0.674	0.103	Cự Môn vư/mg
+0.499	0.676	0.129	Thiên Tướng nhàn
+0.803	0.682	0.053	THÂN
+0.129	0.665	0.105	Tham Lang hàm
+0.125	0.618	0.088	HUYNH ĐỆ
+0.259	0.619	0.043	THÌN
+0.310	0.615	0.339	Vi dụ 1: Cách cục "Sát cùng Liêm Trinh"
+0.131	0.605	0.090	Thải Ảm nhàn
+0.819	0.613	0.037	DẬU
+0.129	0.546	0.068	PHU THÊ
+0.261	0.549	0.041	MÃO
+0.694	0.545	0.068	GIAO HỮI
+0.801	0.544	0.057	TUAT
+0.131	0.535	0.097	Thiên Phù binh
+0.696	0.533	0.094	hải Dương hộn
+0.129	0.475	0.051	TỪ NỮ
+0.259	0.475	0.131	DÂN TÀI BẠCH
+0.452	0.476	0.123	SỨU TẬT ÁCH
+0.655	0.475	0.107	TÍ THIỂN DI
+0.821	0.475	0.037	HƠI
+0.308	0.464	0.080	Từ Vì miếu
+0.499	0.463	0.101	Thiên Cơ miếu
+0.308	0.448	0.117	Phá Quân vượng
+0.454	0.398	0.078	H. 134
+0.193	0.355	0.671	Cách cục này này rất nổi tiếng, theo Vương Đình Chi, có hai
+0.125	0.331	0.127	loại kết cấu:
+0.199	0.307	0.662	Một là "Liêm Trinh, Tham Lang" thủ mệnh ở cung Ti, "Vũ
+0.127	0.283	0.733	Khúc, Thất Sát" ở cung Dậu hội chiếu; hai là "Liêm Trinh, Tham
+0.129	0.260	0.733	Lang" thú mệnh ở cung Hợi, "Vũ Khúc, Thất Sát" ở cung Mão hội
+0.129	0.236	0.731	chiều. Cũng tức là tổ hợp tinh hệ của bốn sao Liêm Trinh, Tham
+0.129	0.212	0.265	Lang, Vũ Khúc, Thất Sát.
+0.199	0.190	0.664	Cô nhân cho rằng "Liêm Trinh, Tham Lang" là sao đào hoa,
+0.129	0.168	0.732	"Vũ Khúc, Thất Sát" là sao "hình thương", cho nên bốn sao này mà
+0.129	0.144	0.736	phối họp thì phá hết tổ nghiệp, phóng đăng, lưu lạc, rời xa người
+0.131	0.121	0.732	thân. Đại hạn mà gắp nó, tuy không chủ về tính cách phóng đăng,
+0.471	0.081	0.392	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI

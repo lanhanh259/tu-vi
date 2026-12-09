@@ -1,0 +1,32 @@
+0.192	0.923	0.659	"Thuên Co, Thiên Lương đông độ v hai cung Thia bok Tuat
+0.115	0.901	0.744	ma Thiên Co Hóa Kị đông độ vau Đà La hoặc bị Kinh Dương. Đa La
+0.115	0.878	0.743	hội chiêu, cung tam hợp là "Thiên Đông Thai Ảm", mà Thai Ảm
+0.113	0.855	0.748	Hoa Quyền và mượn "Thái Dương, Cy Màn", mà Thai Dương Hku
+0.117	0.834	0.070	Khoa.
+0.197	0.808	0.668	Do có Thái Âm và Thái Dương hóa cát hội chiếu các sao hội
+0.115	0.783	0.752	hợp không phải là vô hạc ("Thiên Co, Thiên Lương" ở cung Thàn thì
+0.115	0.760	0.752	càng tđt); cho nên tinh hệ này chú về Thiên Lương thường phải hao
+0.115	0.736	0.752	tốn sức lực để hóa giải những gì Thiên Cơ Hóa Ki gây ra Biểu trung
+0.115	0.713	0.752	cụ thể là có sắc thái ròi xa người thân, hru lạc, tinh hiếu động, trởi
+0.113	0.690	0.754	nỗi, do dự, không quyết đoán, xử sự sai làm gày nên sáng gió, trác
+0.117	0.668	0.043	trờ.
+0.197	0.644	0.671	"Thiên Co, Thiên Lương" vấn có năng lực dự cảm, nhưng sau
+0.115	0.618	0.756	khi Thiên Cơ Hóa Kị sẽ dễ vì dự càun mà quá lo lằng, dẫn dến quyềt
+0.117	0.595	0.534	đoán sai lãm, nhất là ở cung Tuất thì càng dúng.
+0.197	0.548	0.678	Thiên Co độc tạa Hóa Kị ở hai cung Tị hoặc Họi, ất sẽ cá Lộc
+0.115	0.524	0.760	Tôn đồng độ hoặc vây chiếu; đối cung là Thái Âm Hóa Quyền; cung
+0.115	0.501	0.760	tam họp là "Thiên Đồng Cụ Môn" và mượn "Thái Dương Thiên
+0.117	0.477	0.396	Lương", mà Thái Dương Hóa Khoa
+0.195	0.453	0.680	Tinh hộ này thường chủ về "ca quan dùng lilm", bao gomn sự
+0.113	0.429	0.760	nghiệp và tình cảm. Cho nên hể tâm hình thường mà xử sự thì không
+0.113	0.406	0.760	xảy ra sóng gió, trắc trờ; nếu không, sẽ nỗi sóng gió ngoài dự liệu của
+0.115	0.382	0.127	mọi người.
+0.197	0.358	0.674	Thiên Cơ đặc tọa ở cung Họi còn chủ về hư danh về tình càm
+0.113	0.334	0.392	rất dễ bi quảy nhiều gày khó khăn.
+0.197	0.312	0.674	Ngoài ra tinh hệ này còn chủ về dễ bị uy hiếp, và bị áp lực vô
+0.115	0.287	0.754	hình Nếu Hòa Tinh, Linh Tình đồng độ với Thiên Cơ Hóa Ki thì nên
+0.113	0.262	0.425	để phòng húc văn niên bị trúng phang.
+0.189	0.220	0.368	Sá VĂN KHÚC (can KI Hóa K$)
+0.193	0.174	0.668	Văn Khúc Hóa Ki, ý nghĩa co bản là thiếu vàn hóa: bản chất
+0.115	0.152	0.421	của Văn Khúc vì Hóa Kị mà bị trắc trà.
+0.195	0.127	0.662	Văn Khúc là biểu trưng cho tài ăn nói; Hóa Kị thì nói ning an

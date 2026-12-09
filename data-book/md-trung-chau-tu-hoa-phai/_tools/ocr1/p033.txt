@@ -1,0 +1,6 @@
+0.271	0.918	0.420	1.4.13. Mười hai cung vị đại biểu cho vị trí địa lí
+0.271	0.870	0.513	- Dần, Mão, Thìn: Phương đông mộc. Hoàn cánh địa lí thuộc
+0.219	0.850	0.264	ịa thể khá cao, đất cao, đất gò.
+0.264	0.828	0.524	- Tị. Ngo, Mùi: Phương nam hòa. Hoàn cảnh địa lí thuộc loại
+0.212	0.717	0.305	đất bằng, hoặc đất dễ bị ngập nước.
+0.264	0.697	0.335	- Thìn, Tuất, Sửu Mùi: trung ương thế.

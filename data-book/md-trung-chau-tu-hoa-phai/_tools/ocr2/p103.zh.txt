@@ -1,0 +1,30 @@
+0.308	0.919	0.190	2.1. CUNG MENH BIET LUAN
+0.349	0.875	0.233	2.1.1. Him nghia co bin cia cung mfoh
+0.349	0.833	0.346	Cung minh ta hinh anh thu nho"mfnh' cia mot ngudi trong
+0.308	0.811	0.387	minh vin, la chi dao sur cao thip va van the tien thien cia menh
+0.305	0.790	0.390	cich, dai bieu cho moi thur menh tao so huu, bao gom ca tinh, dign
+0.308	0.768	0.082	mao, thi ning
+0.346	0.746	0.349	Tu hGa cia can cung mfnh dai bifu cho s thanh bai va vin
+0.308	0.724	0.387	the cao thap cia cich cuc hiu thien, cing quan trong nhur tr hca
+0.305	0.704	0.390	［nim sinh］ thude cich cuc tien thitn. Cung mfnh ty Hoa Ki. mot dod
+0.308	0.682	0.387	ckr omn phifn nio trong Iong, Ih ngubt da nghil, hay thaip thom, bGn
+0.308	0.660	0.321	chin, thuing mic no. phbi trd gik cho nhimg dhuyen nay.
+0.346	0.638	0.349	Cung menh chi ve nhing difu then chat cis tinh chch, cung
+0.308	0.614	0.387	menh Ia “tinh'， cung tit ach la"thm'， cung quan Ie la chu ve hanh
+0.308	0.596	0.387	vi". cung phic dic lh chi vE "tim trang". hop lai lh phiin hinh nhi
+0.308	0.572	0.131	thugng cia con ngudi！
+0.349	0.551	0.346	Cung menlh deim nghich dihn cung thd 6 lh cung tit ach, cung
+0.308	0.530	0.387	menh va cung tit ich, theo Ha DS Il nhat Iuc ojng tong'， gita hail
+0.308	0.505	0.172	cung co khi tnrong tuong img
+0.349	0.487	0.346	Cung menh Ia "1'， oung no bie lh auing vi deim rghidh den
+0.308	0.463	0.387	“8"， l cung vi "tuyet tinh cin cung mfnh. Tic lh menh cia mot
+0.305	0.441	0.362	ngubi thinh bai phin nhifu do tuyet tinb trong chc su c6 giao te.
+0.346	0.421	0.349	Cung menh, cung titr ni, cung thitn di, cung diin trach la tir
+0.308	0.401	0.274	chinh cia cung menk; t chinh la Pthe, la "tinh，
+0.346	0.375	0.349	Cung menh, cung thi bech, cung guan kke la tam phuong cia
+0.308	0.355	0.262	cung menh: tam phuong la "dung'.h -ding：
+0.349	0.333	0.346	Cung vi "khi so" cia cung mfnh la cung quan loc; cung menh
+0.308	0.311	0.236	cing la cung vi "khi str cia cung tiai bach
+0.346	0.290	0.349	Mubi hai cung chis thanh ban cung va doi cung cung menin
+0.308	0.268	0.385	la ban cung thi cung thitn di ha doi cung cung menh va cung thien
+0.308	0.247	0.362	di hop lai thinh thai cyc, tuythn "mnfnh di' Ih tuytn "hogt ding

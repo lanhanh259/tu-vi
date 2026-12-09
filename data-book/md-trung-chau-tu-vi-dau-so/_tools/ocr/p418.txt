@@ -1,0 +1,36 @@
+0.292	0.932	0.023	TI
+0.454	0.933	0.093	NGO MỆNH
+0.628	0.935	0.039	MUI
+0.805	0.934	0.047	THÂN
+0.314	0.921	0.068	Vẫn Khúc
+0.675	0.920	0.075	Vân Xương
+0.271	0.874	0.224	THÌN Sinh giờ Dần, tháng 8
+0.815	0.879	0.041	DAU
+0.273	0.822	0.041	MÃO
+0.809	0.821	0.043	TUAT
+0.273	0.767	0.043	DẢN
+0.456	0.765	0.043	SỮU
+0.819	0.765	0.035	HƠI
+0.456	0.703	0.068	H. 82
+0.205	0.660	0.292	- Quý tinh giáp mệnh cách
+0.209	0.637	0.645	Liên quan đến kết cấu của cách cục "Quý tinh giáp mệnh", có
+0.133	0.615	0.721	nhiều cách giải thích khác nhau, dưới đây sẽ thảo luận ti mi, nhưng
+0.131	0.593	0.669	trước tiên chúng ta hãy xem bài cổ ca về cách cục này. Cổ ca nói:
+0.209	0.506	0.175	LA+****.
+0.209	0.480	0.310	Mệnh lí vô hung thiên quý giáp,
+0.207	0.459	0.298	Cát tinh đắc ngộ hảo sinh nhai,
+0.209	0.436	0.333	Nhược phi hàn mặc văn chương sĩ,
+0.209	0.413	0.271	Dã thị phong y túc thực gia.
+0.207	0.392	0.125	Dịch nghĩa:
+0.207	0.370	0.361	Mệnh lí không hung sao quý giáp,
+0.207	0.347	0.312	Gặp sao cát sinh nhai tốt đẹp,
+0.207	0.325	0.390	Nếu không là văn chương chữ nghĩa,
+0.207	0.303	0.277	Thì cũng là y thực đủ đầy.
+0.628	0.287	0.016	•
+0.207	0.258	0.645	Bài cổ ca nói cách cục này khá đơn giản, nhưng không dễ đáp
+0.131	0.237	0.643	ứng. Vì cách cục này có ba thuyết kết cấu khác nhau, như sau:
+0.203	0.214	0.634	- Thuyết 1, cho rằng Thiên Khôi, Thiên Việt giáp cung mệnh.
+0.203	0.193	0.626	- Thuyết 2, cho rằng Nhật Nguyệt và Tả Hữu giáp cung mệnh.
+0.203	0.170	0.647	- Thuyết 3, cho rằng "Từ Vi, Thiên Phủ", Nhật Nguyệt và Tá
+0.129	0.146	0.230	Hữu giáp cung mệnh.
+0.129	0.108	0.232	KHÁM THIÊN GIẢM BÍ CÁP

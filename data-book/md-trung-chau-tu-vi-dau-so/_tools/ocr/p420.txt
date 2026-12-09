@@ -1,0 +1,56 @@
+0.222	0.937	0.112	Phiên âm:
+0.224	0.920	0.325	Lộc hợp uyên ương phúc khi cao,
+0.225	0.898	0.287	Khi nhân văn vũ tất anh hào,
+0.225	0.875	0.327	Đôi kim tích ngọc thân vinh quý,
+0.225	0.851	0.267	Tước vị cao thiên y tử bào.
+0.228	0.827	0.123	Dich nghĩa:
+0.227	0.809	0.404	Lộc họp uyên ương phước khí nhiều,
+0.225	0.785	0.328	Hơn người văn vũ là anh hào,
+0.227	0.764	0.380	Vàng ngọc đầy nhà thân vinh quý,
+0.226	0.741	0.337	Tước vị áo bào thăng chức cao.
+0.228	0.696	0.614	Cách cục này còn có thuyết khác, tức Lộc Tốn hoặc Hóa Lộ
+0.152	0.671	0.690	không thủ cung mệnh, nhưng thủ cung phu thê, có sao lộc đến hợp
+0.152	0.648	0.692	Nhưng kết cấu cách cục như vậy thì chỉ chủ về nhờ lấy vợ mà được
+0.150	0.625	0.692	tiền của vợ, không hợp với nguyên ý của bài cổ ca đã dần ở trên. Cho
+0.150	0.602	0.637	nên Vương Đình Chi chọn thuyết "Sao lộc thủ cung mệnh".
+0.154	0.557	0.084	HUYNH DẸ
+0.339	0.559	0.053	MỆNH
+0.474	0.559	0.041	NGO
+0.528	0.560	0.084	PHỤ MÂU
+0.671	0.560	0.119	MUI PHÚC DỨC
+0.815	0.557	0.025	Than
+0.154	0.544	0.088	Cụ Môn bình
+0.339	0.546	0.156	Liêm Trinh hình (Lộc)
+0.530	0.546	0.136	Thiên Lương vương
+0.716	0.547	0.080	Thắt Sát miêu
+0.337	0.532	0.138	Thiên Tưởng ving
+0.154	0.488	0.070	PHU THÊ
+0.283	0.487	0.041	THIN
+0.156	0.475	0.111	Tham Lang miếu
+0.339	0.483	0.179	Người sinh nâm Giấp
+0.712	0.487	0.088	ĐIỆN TRẠCH
+0.717	0.474	0.090	Thiêe Đồng linh
+0.152	0.419	0.055	TỬ NỮ
+0.290	0.417	0.039	MÃO
+0.713	0.415	0.082	SỰ NGHIỆP
+0.154	0.406	0.091	Thái Ảm hôm
+0.717	0.403	0.080	Va Kadc mh
+0.152	0.348	0.078	TÀI BẠCH
+0.287	0.347	0.039	DÂN
+0.335	0.345	0.082	TẠT ÁCH
+0.152	0.336	0.076	Tü Vi midu
+0.478	0.344	0.039	SỮU
+0.524	0.343	0.084	THIÊN DI
+0.686	0.344	0.103	TT GIAO HƠU
+0.339	0.331	0.097	Thiêa Cơ hđm
+0.152	0.323	0.105	Thiên Phú miếu
+0.528	0.328	0.109	Phá Quản miếu
+0.715	0.331	0.092	Thai Dưrng tio
+0.152	0.312	0.055	Lộc Tôn
+0.495	0.265	0.064	H. 84
+0.226	0.225	0.614	Cõ nhân luận mệnh số, lấy "lộc" làm chủ, cho nên còn g à
+0.145	0.201	0.691	"lộc mệnh". "Lộc" thực ra chăng tương đương với "tài bạch" (tiẻn
+0.148	0.178	0.688	bạc của cải); ví dụ như "lộc" của "quan lộc", "lộc" của "tước lộc" nục
+0.148	0.154	0.686	có liên quan với thăn phận địa vị của người đô, người có địa vị đaa
+0.145	0.131	0.568	chắc đã làm quan, cho nên mới xem lộc là "tài bạch"
+0.146	0.096	0.242	KHẨM THIÊN GIÁM BÌ CÁP

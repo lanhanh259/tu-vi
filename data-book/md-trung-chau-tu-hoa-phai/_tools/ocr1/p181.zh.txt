@@ -1,0 +1,35 @@
+0.216	0.920	0.572	manh cia sao H6a Khoa mot cach hiru hifu, ban co the lam thay doi
+0.216	0.897	0.569	huong di cta van trinh! Do do bat luan la Hoa Khoa ［nam sinh］， hay
+0.212	0.877	0.576	Ia Hda Khoa ［dai van］， thubng thuong deu la cho y cir toi quan trong
+0.216	0.853	0.572	de luin doan cit hung. Neu nim vimng duoc phuong thtrc van dung
+0.216	0.833	0.572	thuc tE sao H6a Khoa, thi con duing tri.mfnh cai vin cach chc ban
+0.212	0.810	0.123	khong oon xa！
+0.275	0.767	0.390	4.4.2. H6a Khoa ［nim sinh］ o cung huynh df
+0.268	0.722	0.520	Lukc tac dong ctia Hoa Khoa trong Dllu S6 la mot khau rat can
+0.216	0.700	0.572	phai chi y. bdi vi pham cac vin de r6i ram, phien phirc nhu tri benh.
+0.216	0.675	0.572	cat hung bit ngo. gi0 gim tal san, duy tri moi rang buoc trong quan
+0.212	0.655	0.572	he tinh yeu, vin hec hanh tot hay xiu, thgm chi quan ti kifn tung
+0.216	0.635	0.572	deu cin phai xem dilu moi o Iue thc dong cia H6a Khoa, de dinh
+0.212	0.612	0.576	huong phGt triein vi bitn hoa ctia vsn de. Do do bft luan H6a Khoa d
+0.212	0.588	0.576	aung nio cing fiu co the xem nd li thin hG ve. viin de lh hudng
+0.216	0.568	0.260	duroc hb ve kihdc nhau mh thoi.
+0.271	0.545	0.513	Noi thung, H6a Khoa cung huynh de Ia chi vi bdo ve anh
+0.219	0.523	0.565	em cla menh tqo, nhurng Iic gihi thich hifn tung niy cin phai ding
+0.216	0.502	0.431	quan niem"ktp" de phan bift menh tao vh anh em：
+0.268	0.478	0.520	• Mend tgo che cho anhi em, cho nen vinh du, danh tieng ta
+0.216	0.457	0.104	cia anh em.
+0.253	0.433	0.539	•• Ban thin menh tao d ngodi phem vi tfc dung bdo ve, tire co
+0.219	0.412	0.428	y turong: gip nhieu song gi6 hung hifm hon anh em.
+0.271	0.388	0.513	- RSt cu6e, H6a Khoa la d cung huynh de. ding phuong phap
+0.216	0.367	0.572	so sanh, thi anh em c6 hinh tuong nGi bst hon menh tao, th&m chi tri
+0.216	0.345	0.517	thire va kifin giai cing phong phi va ving chiic hon menh tao.
+0.268	0.323	0.520	- Mnl teo nhit dinh la quy nhan cia anh em, tro gitp anh
+0.216	0.302	0.572	emn; con anh em co phai la quy nhin cia menh tao hay khong, thi
+0.212	0.280	0.442	phai xem tinh trang cung huynh de phi hba ma dinh.
+0.268	0.257	0.520	Durbi day xin tom tat cac y tuong co bin ctia truring hop Hoa
+0.216	0.237	0.372	Khoa ［nam sinh］ cung huynh de nhu sau：
+0.268	0.213	0.520	（1） Truong hop Hoa Khoa d cung huynh de. vi co luc tac
+0.212	0.190	0.576	dong cia ttr hoa Khien cung huynh de co bitn dong thay dai, thong
+0.212	0.168	0.576	thuring chi ve menh tao khong phai la con doc nhat, ma co anh chi
+0.212	0.098	0.033	182
+0.491	0.102	0.297	TRUNG CHAU TU'VI BAU SO -TE HOA PIA

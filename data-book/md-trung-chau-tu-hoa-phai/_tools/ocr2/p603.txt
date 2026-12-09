@@ -1,0 +1,36 @@
+0.349	0.921	0.131	Cung từ nữ có Hóa Kị
+0.349	0.899	0.346	Cung điễn trạch là nơi làm việc của một người, có thế đoán ra
+0.308	0.879	0.387	quy mô công ti lớn hay nhỏ, số công nhân viên chức nhiêu hay ít; còn
+0.308	0.857	0.387	cung tử nữ cung vị chủ về họp tác, lúc cung tử nữ xuất hiện Hóa K1
+0.308	0.837	0.387	cung điên trạch rát dễ bị đõi cung xung kích mà có phản ứng không
+0.308	0.813	0.387	lành. Ứng nghiệm trong thực tế thường thường là công ti dễ xáy ra
+0.308	0.791	0.387	vẫn đề. Giả sử công ti của người ta có vẫn đề, tối đa chỉ là sa thải bót
+0.308	0.769	0.390	người đề giảm chỉ phí; nhưng nếu công tỉ của mệnh tạo có văn để thì
+0.308	0.747	0.387	có thế phải gánh một đồng nọ. Do đó, nễu Hóa Kị ở cung tử nữ thì
+0.308	0.724	0.385	không nên họp tác, bản thản cùng không nên tự kinh đoanh làm ăn,
+0.308	0.704	0.251	nếu không, e rằng sẽ gặp rit nhiêu khó khăn.
+0.349	0.658	0.287	Hóa Lộc ở cung tải bạch, Hóa Kị ở cung phúc đức:
+0.349	0.638	0.346	Trong Từ Vi Đầu Số, cung tài bạch không chỉ chủ vẽ công
+0.308	0.614	0.387	việc kiếm tiên, còn chủ về biêu hiện bên ngoài của công việc và năng
+0.308	0.591	0.387	lực nghiệp vụ. Hóa Lộc ở cung tải bạch vốn là người rất chu đáo, mặt
+0.305	0.571	0.387	nào cũng có thế quản xuyến, ổn thóa cả đỏi bẽ, có biểu hiện kiệt xuấit.
+0.305	0.549	0.390	nguồn tiên cuốn cuộn; nhưng một khi bị Hóa Kị của đõi cung (cung|
+0.308	0.527	0.387	phúc đức) dẫn đất, thì sẽ chuyến cát thành hung, khéo quá hóa vụng:
+0.308	0.503	0.387	ứng nghiệm trong thực tế thường thường là lúc vừa mới kiếm được
+0.308	0.483	0.387	tiên thì đây tham vọng, túc tốc mở rộng phạm vi hoạt động, sau đó
+0.308	0.461	0.387	lại làm không nồi, cuối cùng, thật đảng buỗn, phải đóng cửa. Người
+0.308	0.441	0.387	có tố hợp sao này không những không nên sáng lập co nghiệp, mà
+0.308	0.419	0.387	còn phải cần thận trong việc quản lí tiên bạc; ngoài ra, cũng thường
+0.308	0.396	0.387	xảy ra tinh huỗng sau khi kiếm được tiên lại không có phúc hưởng
+0.308	0.375	0.387	thụ. Tiên thuốc men hay phí cấp dưỡng sau khi lí hôn có thế là
+0.308	0.354	0.203	khoảng tiền tiêu xải lớn nhất của họ.
+0.349	0.310	0.154	Cung phúc đức tự Hóa Kị:
+0.349	0.288	0.346	Cung phúc đức là đổi cung của cung tài bạch, trong tỉnh trạng
+0.308	0.268	0.387	nó có "tự hóa", hai cung sẽ dễ ảnh hưởng lẫn nhau. Cung tài bạch là
+0.308	0.246	0.387	chủ về thu nhập của một người, thậm chỉ còn chủ về tinh trạng công
+0.305	0.224	0.390	việc, lúc nó bị xung kích rất có thể vì thất nghiệp mà "phá tài"; còn
+0.308	0.202	0.387	cung phúc đức là dùng để xem EQ của một người, cho nên người có
+0.308	0.180	0.387	"thùy tượng" này nhất định phải cín thận đùng vì kiểm soát không
+0.308	0.158	0.333	tốt cảm xúc của mình mà tạo thành nguy co trong sự nghiệp.
+0.305	0.118	0.079	THIÊN CƠ LIẬN
+0.669	0.109	0.021	603

@@ -1,0 +1,37 @@
+0.209	0.938	0.105	Phien am：
+0.209	0.914	0.304	Vin tinh giap menh sat zo xim，
+0.207	0.892	0.287	Dic thie da ui can phan nhan，
+0.207	0.870	0.324	Ta dic phong vin trong trieh xie，
+0.207	0.847	0.353	Thiei nien long duoc xuat thien tan.
+0.207	0.825	0.121	Dich nghia：
+0.205	0.802	0.355	Sao van giap menh sat nao pham，
+0.205	0.779	0.382	Dugc no nguoi sieng nang hieu biet，
+0.205	0.757	0.417	Rong burdc phong van vin theng thang，
+0.203	0.734	0.337	Tuoi tre hoa rong vurot beh trdi.
+0.203	0.688	0.651	Nhu da biet, xa hoi co dai trong van si, ma thi cir lai la con
+0.131	0.666	0.727	duong duy nhat de van nhan phat trien, cho nen Dau Sd' cia hai doi
+0.131	0.642	0.419	Minh Thanh deu dac biet chi y sao van.
+0.201	0.619	0.655	Trong thu tich Dau So cia doi Nguyen da xuat hifn cach cuc
+0.127	0.597	0.727	"'LGc Van cing menh". Tic la Loc Ton thi menh, tam hop voi Van
+0.129	0.574	0.727	Xuong va Van Khic,ngudi xua cho rang cach cuc nay co the nho thi
+0.129	0.552	0.725	cir ma duroc L6c an, la thupc loai suy dien mo ho, phat trien den "Vin
+0.129	0.529	0.727	tinh am cing"，duong nhien la theo ket luan cia gifi giang h6 thuat
+0.129	0.505	0.727	si, van co the nhin ra boi canh cong danh Ioi l6c cia van hoa xa hoi
+0.129	0.483	0.132	thdi bay gio.
+0.201	0.460	0.653	Y nghia that su cia Vin Xuong va Van Khic chi la phong luru
+0.129	0.438	0.725	nho nha, la nguoi co khi chat dep, co strc thu hit, doi voi nir menh
+0.129	0.415	0.727	thi co the giai thich la strc hap dan, quyeh ri; chiing cing chi vE
+0.129	0.392	0.725	thong minh. Cac giang ha thuat si mang tinh chat nay suy dien mo
+0.127	0.369	0.727	h6, giti thich la "dugc no la ngudi sieng ning hifu biet"， cho ring de
+0.127	0.346	0.727	thi dau cao, duing la them that khien cuong. Di nhien nguoi thong
+0.129	0.324	0.725	minh tuain ti ma thi cir thi cing dE thi dau, cho nen cach cucnay co
+0.129	0.301	0.725	the la nguy cach nhung trong d6 cing co li cia no, khing den nai
+0.129	0.277	0.725	nhu"Thien At cing menh”， "Ta Hiru thi vien" la hoan toan suy
+0.129	0.256	0.125	dien mo ho.
+0.201	0.232	0.653	Van Xuong va Van Khic lay truong hop dong cung la co sirc
+0.129	0.209	0.723	manh lon nhat; turong hgp doi nhau la ke do; truong hop hoi hop la
+0.129	0.188	0.725	kE do nia; giap cung thi sirc manh kha yeu. O day lay "giap cung"
+0.129	0.164	0.725	80i la " am cing"， e rang hoi mifn cuong, cho nen khi thay cach cuc
+0.129	0.142	0.618	nay cfin phai van dung mot cach than trong dE doan menh.
+0.129	0.094	0.037	420
+0.466	0.099	0.389	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI

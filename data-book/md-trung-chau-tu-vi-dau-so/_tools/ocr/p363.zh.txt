@@ -1,0 +1,37 @@
+0.166	0.932	0.699	rhung quanh rat on ao; neu Thien Co lai Hoa Ki thi gia trach khong
+0.166	0.910	0.699	yen, suot ngiy cai va （thay gia trach cai va. thi nen quan sat cung
+0.166	0.887	0.467	Phu the, xem vg chong co bat hoa hay khong）.
+0.240	0.869	0.625	Thien Co o cung ditn trach, co tir sat tinh, Dia Khong. Dia
+0.164	0.847	0.703	Kiep. Dai Hao d6ng do hoac hoi chieu, chi vE nha cira co bat hoa，
+0.162	0.822	0.117	tranh chap.
+0.234	0.780	0.162	（3） Thai Durog
+0.234	0.762	0.633	Thai Duong la sao hieu dong, trai noi, khong nen thu cung
+0.156	0.739	0.711	dien trach, chu ve dia san lic tang luic giam, con chi vE kho gitr dat
+0.154	0.716	0.324	dai nha cira cua ong ba cha me.
+0.228	0.695	0.639	Thai Durong nhap mieu, co cac sao phu ta cat dong do hoic
+0.150	0.673	0.719	hoi chieu, hoic dugc "bach quan trieu cing"， thi nhieu dia san，
+0.150	0.651	0.719	nhumg van chii vE hay thay d6i. Van dung tinh chat nay, thi biet
+0.150	0.629	0.483	menh tao co nen kinh doanh dia 6c hay khong.
+0.222	0.607	0.645	Thai Durong lac ham, di gip cat tinh cing khong nen kinh doanh
+0.144	0.585	0.653	dia san, e rang co t6n that; gap cac sao sat, hao thi cang khong nen.
+0.218	0.563	0.651	Thai Duong Hoa Ki d cung difn trach, thong thurong nen de
+0.141	0.540	0.727	phong nam gioi trong nha bi ton thurong. Neu cac cung phy mau，
+0.142	0.517	0.727	huynh de va tir nir （nir menh thi xem them cung phu the） deu khong
+0.140	0.494	0.729	co cac sao ac hung hoi chieu, chinh dieu thi cung vien cing cat, thi
+0.138	0.472	0.731	co the bac ton truong nam gidi （nhu 6ng ngoai, cha va hoac cha, 6ng
+0.138	0.450	0.134	noi） bi benh.
+0.211	0.426	0.657	Thai Duong co Thai Am dong do; hoac "Thai Duong, Cu
+0.137	0.403	0.733	Mon" dang de, neu khong co sat tinh, Thien Hinh, Dai Hao, Dia
+0.136	0.379	0.735	Khong Dia Kiep hoi chieu, lai gap cac sao phu ta cat nang da, thi chi
+0.131	0.356	0.737	vE t mua them nhieu nha cira, nhung van kho tranh thi phi tranh
+0.129	0.334	0.372	chaip vi mua them nha cira dat dai.
+0.203	0.310	0.665	“Thai Duong, Thdi Am" thi ditn trach, nen mua them nha
+0.127	0.287	0.746	Cira dat dai d noi sinh ra hoac noi da & lau； "Thai Duong, Cu Mon"
+0.127	0.262	0.741	thu dien trach thi nen mua tham nha cira dat dai dnudc ngoai: gip
+0.127	0.241	0.173	Loc thi cang tot.
+0.199	0.217	0.669	"Thai Duong Thien Luomg" d6ng d6, chi vE co tranh chaip
+0.123	0.194	0.747	thi san chung. Nhu anh em tranh chap dat dai nha cira cia cha me de
+0.121	0.172	0.749	lai, cd dong tranh chap dat dai nha cira cia cong ti, vg chong tranh
+0.121	0.147	0.450	chAip dat dai nha cira trong tai san chung.
+0.119	0.095	0.041	366
+0.474	0.100	0.396	TRUNG CHAU TU VI DAU 8O -TAM HQP PHAI

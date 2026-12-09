@@ -1,0 +1,37 @@
+0.229	0.940	0.617	La các sao cát; ưa người sinh vào năm Tú Mộ; ưa ở các cung
+0.158	0.910	0.210	Thin, Tuất, Siu, Mui.
+0.229	0.895	0.494	Ky các sao hung; kị ó các cung Dẫn, Thân, Ti, Hợi.
+0.229	0.874	0.617	Cát thi chủ vê ngâm sinh quyền lực, hung thi chủ vẽ ngẫm
+0.160	0.846	0.211	chậu chèn ép, xô đãy.
+0.225	0.828	0.118	- Hóa Tình
+0.232	0.811	0.550	Là seo của Nam Đấu; dương hòa; hóa "sất"; chú cương.
+0.232	0.789	0.619	Ua các sao cát; ưa người sinh ở hướng đông nam; ưa người
+0.160	0.763	0.420	vinh vào các năm Dần, Mão, TL Ngọ ,Tuất.
+0.229	0.742	0.303	Ưa ó các cung Dẫn, Ngo, Tuất.
+0.229	0.722	0.451	Kị các sao hưng, kị ở các cung Thân, Tí, Thin.
+0.228	0.701	0.623	Cát thi chủ vẽ phát tải năng hơn người; hung thi chủ vê gấp
+0.158	0.677	0.136	nhiều tai ách.
+0.219	0.656	0.128	- Linh Tinh
+0.228	0.638	0.624	Là sao của Nam Đấu; âm hóa; hóa "sát"; chủ vẽ "liệt" (cứng
+0.154	0.612	0.047	cói).
+0.226	0.592	0.255	Ưa và ki giống Hòa Tính.
+0.224	0.571	0.626	Cát thi chú về ngăm phát phúc, hung thi chủ vẽ ngãm bị xảm
+0.152	0.548	0.041	hại
+0.222	0.507	0.189	3.24. Tứ Hóa diệu
+0.220	0.484	0.105	- Héa Lộc
+0.224	0.461	0.441	Là seo của Trung Thiên; âm thố, chú tài lộc.
+0.220	0.439	0.632	Ua các sao cát, ưa nhất là gip Lộc Tến, Thiên Mã. Ưa ở các
+0.150	0.417	0.167	cung Dẫn, Thân.
+0.222	0.395	0.630	Kị Địa Không, Địa Kiếp; không ký các sao hung: kị ở các cung
+0.148	0.375	0.195	TL Ngọ, Mão, Dậu.
+0.217	0.352	0.140	- Hóa Quyền
+0.220	0.328	0.493	Là sao của Trung Thiên; km mộc; chú quyền thể.
+0.220	0.306	0.632	Ưa các sao cát, ưa nhit là Cụ Môn và Vũ Khúc. Rất ưa ở cung
+0.144	0.288	0.051	SónA
+0.215	0.262	0.639	Không kị các sao hung nhưng ở ngoài ba cung Siu, Mão,
+0.144	0.243	0.175	Tuất thì ký tá nót.
+0.211	0.220	0.127	- Hảo Khea
+0.218	0.195	0.575	Là sao của Trung Thiên, dương thúy, chú về thanh danh
+0.217	0.173	0.637	Ưa gặp Thiên Khôi, Thiêm Việt; rit ưa ở ba cung Sứu, Ngo,
+0.138	0.126	0.041	150
+0.472	0.128	0.379	TRƯNG CHÂU TỪ VI ĐẦU BỐ - TAM HỢP PHUÁI

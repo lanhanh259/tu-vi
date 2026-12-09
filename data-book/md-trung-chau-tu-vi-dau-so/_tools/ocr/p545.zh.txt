@@ -1,0 +1,35 @@
+0.211	0.938	0.099	Thai Am
+0.207	0.911	0.158	-Nguyen van：
+0.211	0.890	0.261	太阴居子，丙丁富责忠良.
+0.209	0.864	0.471	Thai am cir Ti, Binh Dinh phi quy trung hong.
+0.205	0.844	0.144	- Dich nghia：
+0.207	0.818	0.658	Thai Am d cung Ti, ngudi sinh nam Binh hoac Dinh chi ve
+0.131	0.797	0.232	phi quy trung luong.
+0.203	0.775	0.117	•Chu giai：
+0.207	0.752	0.426	Ngudi sbi nai, hoat bat thi khong ding.
+0.201	0.706	0.160	-Nguyen van：
+0.207	0.683	0.311	太阴同文曲于美宫，蟾宫折桂，
+0.205	0.659	0.586	Thai Am dong Vin Khic wu the cung, thitm cung chitt que：.
+0.201	0.637	0.144	-Dich nghia：
+0.203	0.614	0.635	Thai Am cing Van Khic d cung phu the, chi ve thicir dd dat.
+0.201	0.592	0.117	- Chi giai：
+0.203	0.568	0.439	Cing chi vE thong, minh, tay nghe kheo.
+0.199	0.523	0.092	-Nguyi
+0.203	0.500	0.361	太阴武曲标付同，左右相逢富贵翁.
+0.201	0.477	0.645	Thai Am Vi Khic Loc Ton Dong, ta hiu tromg phing phi quyj ong.
+0.199	0.453	0.144	- Dich nghia：
+0.199	0.431	0.661	Thai Am Vi Khic Loc Ton tu hoi gap Ta Phu, Hiru Bat, chia
+0.125	0.407	0.209	vE langubi giau co.
+0.197	0.383	0.117	-Chi giai：
+0.201	0.363	0.659	Ngubi sinh vao ban dem, Thai Am d cung menh mieu vuong.
+0.123	0.339	0.739	den van han Vi Khic, gap Loc Ton chi vE phat dat, Ta Phu, Hiru Bat
+0.123	0.316	0.118	chi tp luc.
+0.197	0.267	0.160	- Nguyen vin：
+0.203	0.246	0.263	太阴羊陀，必主人离财散，
+0.199	0.223	0.435	Thai Am Duong Ei, tit chi nhan li tai tan.
+0.197	0.200	0.148	- Dich nghia：
+0.199	0.180	0.610	Thai Am Kinh Duong, Da La, a chi vE li tan ngudi than.
+0.197	0.153	0.123	-Chi giai：
+0.199	0.134	0.662	Chi gip Kinh Duong, Da La thi khong ding: cain phai gep
+0.468	0.092	0.393	TRUNG CHAU TU VI BAU 8O-TAM HOP PHAI
+0.121	0.082	0.043	$48

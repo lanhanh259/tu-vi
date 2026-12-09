@@ -1,0 +1,63 @@
+0.123	0.916	0.086	PHÚC BỨC
+0.316	0.922	0.117	CHÊN TRACH
+0.320	0.913	0.060	те V -
+0.119	0.902	0.100	Thai Car khul
+0.127	0.842	0.076	PAR: MAU
+0.263	0.848	0.043	THAN
+0.320	0.847	0.074	Vi de 1:
+0.123	0.829	0.101	TH SảI CUP
+0.322	0.834	0.390	Sint god Thia, redey 11, detng 10, nem Mie
+0.318	0.814	0.152	(Tala, TL, Thia)
+0.265	0.773	0.041	MÃO
+0.725	0.773	0.055	147 00
+0.123	0.756	0.172	Thal Bawng rande (Khoa)
+0.123	0.743	0.125	Thêo Loong mda
+0.121	0.727	0.072	Dis Kling
+0.123	0.694	0.086	HUYNH BE
+0.271	0.697	0.037	DAN
+0.324	0.698	0.072	PEU THE
+0.476	0.701	0.111	SỨU TỪ NỮ
+0.121	0.681	0.099	vo Khée wd
+0.320	0.685	0.123	Thiên Bing kàn
+0.530	0.687	0.138	Theo Long -ong
+0.121	0.668	0.127	Thafa Tuong mod
+0.320	0.670	0.094	Ca Mio kin
+0.491	0.618	0.066	H. 97
+0.123	0.568	0.086	MIUC ĐỰC
+0.285	0.568	0.018	TI
+0.339	0.568	0.078	IÊN TRẠC
+0.476	0.569	0.150	NOO SỰ NGANGT
+0.680	0.568	0.107	M CHe uN
+0.121	0.555	0.097	Thala Co biel
+0.725	0.555	0.074	Poo qata un
+0.127	0.493	0.078	PHỤ MÁU
+0.265	0.493	0.041	THAI
+0.320	0.490	0.072	Vi do 2
+0.725	0.493	0.060	TH BI
+0.122	0.479	0.102	Tule Sas vom
+0.329	0.468	0.376	Suah gid TL, agpty 10, tang 2, edes Ma
+0.329	0.454	0.138	Thin, Tí, Thàm)
+0.261	0.417	0.047	MÃO
+0.721	0.416	0.057	TẠT NC
+0.138	0.403	0.144	M Dog da Cl
+0.721	0.403	0.084	La Bee
+0.142	0.391	0.088	Me Langa
+0.723	0.390	0.074	Tho Rie
+0.123	0.343	0.086	BM De
+0.269	0.340	0.127	DẦN PHU TH
+0.121	0.330	0.097	Ve Kole nd
+0.474	0.336	0.109	SUU TỪ NỮ
+0.320	0.326	0.121	Thee Bing tan
+0.121	0.315	0.127	Telle Tofng anh
+0.524	0.320	0.125	Thee Lang
+0.318	0.311	0.097	Cy Melo Ado
+0.719	0.313	0.055	ho Bt
+0.719	0.300	0.047	Bo lake
+0.483	0.254	0.074	H. 98
+0.194	0.215	0.629	Nhưng trong xã hội hiện dại, cách cục này chua ch hth
+0.115	0.187	0.678	nghĩa tương đỏng, Con người ngày nay tuy cũng xem tnh
+0.113	0.163	0.688	nhưng người học hành lại không nhất định phải dựn vào tn 5
+0.115	0.138	0.682	Làm quan, xuất thân theo con đường chính như thòi uas du
+0.112	0.115	0.600	nghĩa của "Ciáp để đàng dung" càng nhỏ han nhu
+0.193	0.087	0.580	Hóa Khoa và Hóa Quyền tương hội, còn phái xạp,
+0.114	0.067	0.640	nào được "Hóa". Ví dụ nhu Tứ Vì Hóa Khoa, là seo sanh

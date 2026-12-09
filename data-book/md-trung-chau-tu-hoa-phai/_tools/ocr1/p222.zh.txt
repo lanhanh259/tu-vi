@@ -1,0 +1,35 @@
+0.212	0.918	0.576	minh mang long tot di danh doi "thir chang ra gir: tom lai, se bi ton
+0.212	0.895	0.576	thuong rat ning, con vi vay ma anh hubng den tam trang lam vifc.
+0.216	0.873	0.338	duing la khong thoat khoi duge lubi tinh.
+0.271	0.852	0.517	Dubi day xin tom tit cicy tuong co bin cia truing hop Hoa
+0.216	0.830	0.320	Ki ［nam sinhl o cung phu the nhur sau：
+0.271	0.807	0.517	（1） Moi tao tac cia Hon Quyan, Hoa Loc, Hoa Khoa trong
+0.212	0.785	0.576	toan minh ban feu do H6a Ki ginh chju; truong hop H6a Kj ocung
+0.212	0.762	0.576	phu the, la co y trong doi ngubi phai ngiu ganh vac trach nhiem
+0.212	0.742	0.576	thuay cho menh tao. Luin o goe do nguoi phai nghu, la phai chiu
+0.212	0.717	0.576	dung qud ning. con doi voi minh tao thi cing se vi qua ki vong ma
+0.212	0.695	0.539	cam thiy rat hut hing, c the tir yeu thurong bitn thinh ofn han.
+0.275	0.673	0.513	（2） Truimg hop c6 Hoa Ki dong trong cung phu the, tat nhien
+0.216	0.652	0.572	se co ngubi doi img. tikc trong doi menh tgo nhat dinh se co kit hon
+0.212	0.630	0.576	hotc co mot giai doan trong cude sGing sf tuong tu nhu quan he hon
+0.212	0.608	0.580	nhan. Nhung vi luc tdc dong cia Hoa Ki la thudc loai phirc top. cin
+0.212	0.587	0.576	phai chinh li: ndu menh tao ktt hon som holc yeu duong qud som
+0.212	0.565	0.576	ihi tam li chura duoe chin chdn, di chia tay hoje sf co bien ding
+0.212	0.542	0.580	trong hon nhan （chn phai trai qua su diiu chinh ve trang thdi tam I0：
+0.216	0.518	0.398	day cang Ia ngim bdo ket hon mu0n thi tdt hon.
+0.268	0.497	0.520	（3） Nhu di thuat o trubc, cac cung Iuc than deu co y nghia so
+0.216	0.475	0.572	sanh voi menh tao, trvrong hop cung phu the c6 Hoa Ki. luin vit val
+0.212	0.452	0.576	tro cia ngubl phoi ngiu, nguoi phdi ngiu se huong nol, trim mjc.
+0.212	0.430	0.576	hay da nghi hon menh tao; nhung khong co nghia la ngueri phoi
+0.212	0.408	0.483	ngliu vin nhur viy. ma day la menh tao cam thiy nhurvay.
+0.271	0.387	0.517	（4） Lujn ve vai trb cia ngubi phoi ngiu trong kich bin cufc
+0.212	0.365	0.576	doi cia menh tgo, sau khi hon nhan thanh lap se khitn ngubi phoi
+0.212	0.342	0.576	ngiu bit buoc phhi dong vai mot nguoi hudng noi, triam milc, da
+0.212	0.320	0.576	nghi hay d5 ki: nhung mudn phi hop voi vai cia minh trong kich
+0.212	0.298	0.576	ban, thi nguoi phoi ngiu se kho cim thay hanh phic: truong hop
+0.212	0.278	0.576	nghiem trong hon la, cubc sting hon nhan la buion kh8, kh6 chiu
+0.268	0.232	0.520	（5） Luc tac dong cia Hoa Ki c tinh chiem hinu, kh6 hifu va
+0.212	0.210	0.576	bat minh. Dubi anh huing cua H6a Ki, cach bieu dat tinh yeu cia
+0.212	0.188	0.576	menh tao se rat do. Vi du nhur menh tao Tam lin rang "danh la tinh
+0.212	0.167	0.572	mang la yeu" ma "danh that" "mang thar; ngoai ra, menh tao con
+0.212	0.145	0.572	khong yin tam ve nguii phoi ngdu, hay ghen tuong. Nhung neu so

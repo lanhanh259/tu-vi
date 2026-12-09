@@ -1,0 +1,31 @@
+0.308	0.919	0.387	cua dai vin, cung tai bach cin dat van, hofc cung quan loc cia Gai
+0.308	0.899	0.387	vin: hai la, Nic dupe can cung mnfnh cia dai vin kich hogt, khitin sie
+0.305	0.877	0.328	hoa nhap cung tit ach cia nguyin ayc, mdi chiu xuat hifn.
+0.349	0.855	0.346	Vidu nhu, trong cung tit ach la cait tinh nhu vay menh tao se
+0.305	0.837	0.390	duroc chic sao nay tro luc rat nhifu, burce tren con duing sr nghitp.
+0.308	0.813	0.387	tai phi mot cach thufn Iot. Nhung nttu trong cung tat ach la hung
+0.308	0.791	0.387	tinh, Iic ching dupc kich hogt, hay xuat hifn, ngogi tri se mang lai
+0.305	0.771	0.390	benh tit, con xuit hifn Iuc pha hoal va tro luc doi vof toin menh
+0.349	0.705	0.213	Tir Vi hoje Thien Phi ocung tit bch
+0.346	0.685	0.349	Hai sao c6 nlng Iuc Lnb dgo chi huy o cung iiht ich, trong
+0.305	0.663	0.390	quh trinh thoi gian luru chuyfn nhat dinh sf co Iic duoe ta hoa khoi
+0.305	0.641	0.390	aong. Lic nay, bat lufin I bifu hitn khi phich ISi, thich ra oai hofc
+0.305	0.620	0.390	Iamn cho ngubi ta tin phuc bing bung da boo dune, thdy deu se hifn
+0.305	0.598	0.387	ra trong vin trinh, ma cin c6 thf phit huy sikc thu hit rat manh
+0.305	0.579	0.390	khse hoin todn voi hinh tuong va tudng mgo mi :5 hop soo dcung
+0.305	0.554	0.387	minh di bifu thi. Noi mdt cich khac, Nic hal sao kim niy tinh dly，
+0.308	0.532	0.382	thuong thuing se dbe thiic mfnh tao di toi difm cao nhat trong vir
+0.305	0.513	0.387	trinh; trong do, Ti Vi lh sao quan quy khong dinh dein thi Iotl, con
+0.305	0.488	0.274	Thien Phi thi co thc dung tu til, tich Ny tai pho.
+0.349	0.443	0.190	“Sit Pha Tham" toa cung tit Ach
+0.349	0.421	0.346	Mot khi durpc khoi ding, ching lh Qgi bifu cho Iuc xung kich.
+0.305	0.397	0.390	Iurc hanh ding, tic phong rat qus quyee. quyet dodr, thjm chi lh mpo
+0.305	0.375	0.390	hifm, khieu chith va chtng dst bifu hifn cia mfnh tao lip tic khic
+0.308	0.354	0.387	di, qua khir va hifn tai giong nhu lh hai ngubi khic nhau, di minh
+0.308	0.332	0.387	tao ia nguoi van nhs diu ding cing se vi tifm nang cia "Sht Pha
+0.308	0.310	0.387	Thamn' duroe kich phat mi tinh diy, di binh thuing Iurbi biting chi
+0.308	0.288	0.385	thich ngoi suy nghi, cing bikih thinh day sire sing va tran trE luc
+0.305	0.268	0.390	xung kich, se tro nin phin chin, nl luc phin diu. Di nhien, cs the
+0.308	0.244	0.385	thanh eru hay khing, thi phbi luin thimn; nhung su tich cuc cia
+0.308	0.222	0.387	menh tao thi ai cing thay, neu cufc doi co thinh tpu co le la nho
+0.308	0.200	0.185	“Sit Phi Tham" dugc khoi ding

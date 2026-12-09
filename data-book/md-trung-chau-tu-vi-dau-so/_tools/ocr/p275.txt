@@ -1,0 +1,36 @@
+0.160	0.939	0.236	nhang còn sông thì it.
+0.242	0.916	0.657	"Từ Vi. Tham Lang", chủ về có hai người con nhưng chậm có;
+0.162	0.893	0.735	nếu Tham Lang Hoa Ki thi nên để phòng con cái làm khuynh gia bại
+0.166	0.869	0.727	sớn: nếu thêm từ sát, các sao hình, kị thi chủ về có một hai người con,
+0.166	0.847	0.402	mà còn chủ vé kho sinh hoặc sinh non.
+0.244	0.824	0.649	"Từ Vi Thiên Tương", chủ vẽ hai người con; có thêm Văn
+0.166	0.802	0.727	Xương, Văn Khúc, Tả Phụ, Hữu Bật, chủ về có ba bốn người con, mà
+0.170	0.778	0.723	còm quý hiến, tình cảm cha con lúc đầu tốt, về sau xấu đi; hoặc gặp
+0.170	0.755	0.725	các sao sát, kị, chủ về có một con, nhưng tính khí quật cường, chi cao,
+0.168	0.733	0.723	phả gia chi từ. Gặp cát tinh, chủ về con cái được hưởng phúc ấm của
+0.170	0.711	0.045	cha.
+0.244	0.687	0.643	"Từ Vi, Thất Sát", chủ về có một hai con; thêm cát tinh, chủ
+0.170	0.665	0.721	về có ba người con: gặp sát tinh thì chủ về con cái cứng đầu cứng cổ;
+0.170	0.640	0.717	thiêm cát tinh thi có thể trở thành hữu dụng, nhưng cũng phải vất và
+0.170	0.620	0.234	trước mới an nhàn sau.
+0.244	0.596	0.643	"Từ Vi, Phá Quân", chủ về hai người; thêm cát tinh, chủ về có
+0.170	0.571	0.715	ba người con; gặp thêm sao lộc thi con cái có thành tựu; gặp thêm tử
+0.170	0.550	0.717	sắt, các sao hinh, ki. Địa Không, Địa Kiếp, chủ về nhiều khắc hại,
+0.168	0.526	0.717	hoặc trụy thai, sinh non, hoặc con cả có hình khắc, phá tướng, sinh
+0.166	0.508	0.123	thiếu tháng.
+0.234	0.463	0.136	(2) Thiên Cơ
+0.233	0.434	0.650	Thiên Cơ nhập miếu, chủ về con cái con cái thông minh cơ trí,
+0.153	0.421	0.100	khéo léo.
+0.225	0.388	0.657	Thiên Cơ nhập cung từ nữ, chủ về ít con cái, hoặc chậm sinh
+0.146	0.373	0.047	con.
+0.219	0.341	0.661	Thiên Cơ lạc hãm, rất kị gặp các sao sát, kị, Địa Không, Địa
+0.139	0.320	0.741	Kiếp, chủ vẽ không con, có cũng bất hòa, hoặc con cái phẩm cách
+0.135	0.299	0.505	không tốt, nhiễu tâm co, xào trá, hoặc khắc hại.
+0.209	0.270	0.667	Thiên Cơ thú cung từ nữ, cũng chủ về có con dòng thứ, hoặc
+0.125	0.259	0.112	có con rế.
+0.204	0.223	0.674	Thiên Co độc toa, miếu vượng chủ về có hai người con, hoặc
+0.118	0.201	0.757	có nhiều con dòng thứ. Nếu độc toa ở cung Dậu, hội Hồng Loan
+0.116	0.179	0.587	Thiên Hi và Đại Hao, chủ về nhiều con gái, ít con trai.
+0.194	0.153	0.679	"Thiên Ca, Thái Âm", chủ vẽ hai gái, một trai; nếu Thái Âm
+0.102	0.133	0.441	Lạc hầm, thì nên xin con trai nuôi trước.
+0.455	0.077	0.414	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

@@ -1,0 +1,18 @@
+0.212	0.920	0.152	nhieu canh tranh.
+0.271	0.875	0.428	Cung quan loc phi H6a Quyin nhip cung tit ach：
+0.271	0.855	0.517	Rit co tinh than trach nhifm, cing rat vat va, du sic chiu
+0.212	0.830	0.572	aumg, co the vi lam vifc qua sirc mi anh huong din sikc khde, db
+0.214	0.811	0.089	dau lung.
+0.268	0.788	0.517	Ra ben ngoii de co hanh vi dio hoa, hay xung dong duc tinh.
+0.264	0.762	0.320	Co sb doanh nghifp c quy mo ion.
+0.290	0.588	0.390	ung quan loc phi Hoa Quyin nhip cung no bo
+0.290	0.568	0.480	rong cong vies, chp tren nghiem khdc ma lai hay thay dol
+0.216	0.545	0.379	kitin, rit kho phuc ting, dd xdy ra tranh chip.
+0.268	0.523	0.520	Nho nguoi quen biet gioi thieu de co vifc lam holc duos
+0.216	0.500	0.097	thang tien.
+0.268	0.478	0.520	Diu tu vho sur nghiep do ban be ndm quyin, se kitim duoc
+0.214	0.435	0.568	Hin Cong Vlfc hay se nsghitp se co thinh w.cno hon anh atil omo.
+0.286	0.192	0.491	Iay tranh chiip y kitn voi ngubi phoi ngiu, nguoi phbi nga
+0.230	0.170	0.543	can dur vho cong vifc hay su nghiep cia menh tao. （Xin xem ther
+0.216	0.147	0.257	muc lien quan trong chuong 6）|
+0.216	0.105	0.156	KHAN THIEN BI NGHI

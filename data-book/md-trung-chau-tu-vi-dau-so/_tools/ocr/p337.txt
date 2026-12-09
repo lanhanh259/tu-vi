@@ -1,0 +1,37 @@
+0.211	0.935	0.643	Thái Ảm gặp Kinh Dương, Đà La, dễ vi bản thân mệnh tạo
+0.136	0.911	0.719	coi là tri ki nên bị hại, hoặc ban ân huệ cho người dưới quyền nhưng
+0.133	0.891	0.148	lại bị báo oán.
+0.209	0.868	0.645	Thái Ảm gặp Hòa Tinh, Linh Tinh, chủ về vì người mà vất vả.
+0.209	0.847	0.647	Thái Âm gặp Thiên Hình đồng độ, chủ về bị bạn bè hoặc
+0.133	0.823	0.282	người dưới quyền uy hiếp.
+0.209	0.801	0.647	Thái Âm gặp Âm Sát, Thiên Vu, chủ về bị bạn bè hoặc người
+0.133	0.778	0.723	dưới quyền ngâm gây tồn hại, xâm phạm tiền bạc, hoặc người dưới
+0.133	0.756	0.499	quyền gièm xiêm với thượng cấp của mệnh tạo.
+0.207	0.711	0.158	(9) Tham Lang
+0.207	0.689	0.647	Tham Lang thủ cung giao hữu, nhập miếu, gặp Tà Phụ, Hữu
+0.131	0.668	0.729	Bật, Thiên Khôi, Thiên Việt, Thiên Phúc, Ân Quang, Thiên Vu hội
+0.131	0.645	0.725	chiếu, chủ về giao du rộng, quan hệ với mọi người rất sôi nổi, được
+0.131	0.622	0.725	bạn bè hoan nghênh, khéo xã giao với bạn bè, nhưng động lực thực
+0.131	0.600	0.725	tế thì không đủ. Nếu có thêm Hóa Lộc, Hóa Quyền, Hóa Khoa hội
+0.131	0.576	0.725	chiếu, là nhân vật nổi bật trong giới xã giao, được mọi người tôn
+0.131	0.552	0.064	trọng.
+0.207	0.532	0.651	Trong các tình hình nói ở trên, lại chủ về ít có người dưới
+0.131	0.509	0.725	quyền làm việc thực sự, mà bản thân cũng hay xem thường những
+0.131	0.487	0.725	thuộc cấp làm việc thực sự. Mệnh tạo cần phải chú ý cải thiện điểm
+0.131	0.464	0.659	này, nếu không sẽ gặp trở ngại đối với sự nghiệp của bản thân.
+0.205	0.443	0.653	Thông thường, Tham Lang thủ cung giao hữu, ắt thích kết
+0.131	0.420	0.725	giao, hoặc có sở thích thư pháp, hội họa, cầm kì, y bốc, tinh tướng,
+0.131	0.398	0.725	ham mê từu sắc, phong hoa tuyết nguyệt, hoặc tôn giáo tín ngưỡng,
+0.131	0.374	0.476	phải xem tinh chất các sao hội chiếu mà định.
+0.207	0.352	0.649	Tham Lang rất ưa có Thiên Hình đồng độ, chủ về có nhiều sở
+0.131	0.331	0.366	thích, nhưng lại có thể tự kềm chế.
+0.207	0.307	0.649	Tham Lang cũng ưa có Hoa Cái đồng độ, chủ về ưa nghiên
+0.131	0.284	0.207	cứu triết li tôn giáo.
+0.207	0.262	0.649	Tham Lang không nên gặp Hàm Trì, Đại Hao, Hồng Loan,
+0.133	0.241	0.723	Thiên Hi, Thiên Diêu, Đà La, Kiếp Sát, Thiên Nguyệt, gặp thì có
+0.133	0.219	0.723	nhiều bạn bè từu sắc; nếu gặp thêm sát tinh, thì vì giao du bừa bãi
+0.133	0.195	0.723	mà sinh tai họa, hoặc nghe lời xiếm nịnh của người dưới quyền mà
+0.133	0.174	0.725	chuốc chuyện thị phi, thậm chí vì vậy mà phá tán, thất bại, hoặc bị
+0.133	0.152	0.179	âm mưu, ám hại.
+0.129	0.103	0.043	340
+0.472	0.109	0.384	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

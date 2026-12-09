@@ -1,0 +1,60 @@
+0.142	0.932	0.088	SVNGHIEP
+0.287	0.932	0.115	T CUOHOU
+0.446	0.933	0.125	NGOTHEN DI
+0.632	0.934	0.113	Min TATACH
+0.795	0.935	0.051	THAN
+0.142	0.920	0.144	Tu6i Am ham （Quydn）
+0.320	0.919	0.119	Tam Lang nrmg
+0.497	0.921	0.105	Talta Dlug him
+0.674	0.921	0.090	Va Nhadke bnh
+0.142	0.909	0.057	Loe Tbn
+0.497	0.909	0.087	CrM&eAdm
+0.673	0.908	0.119	Thiea Tebrg ash
+0.497	0.897	0.068	Thin Vien
+0.144	0.866	0.101	DIEN TRACH
+0.265	0.863	0.121	THN VIdu2：
+0.674	0.866	0.080	TAI BACH
+0.799	0.868	0.045	DAU
+0.144	0.854	0.099	Tia Phi mitu
+0.673	0.854	0.115	Tli Doowg mhitn
+0.146	0.842	0.119	Litm Triob rurmg
+0.320	0.845	0.472	Sinh Bit Tl, ngay 5, ihang 12, nim MAu Foke LFe Go，
+0.314	0.833	0.136	（Than. Ti. Thin）
+0.143	0.799	0.083	PHUC DUC
+0.271	0.800	0.041	MAO
+0.366	0.806	0.259	Chi vhtubi tre lhy duge vg dep
+0.676	0.800	0.053	TU NO
+0.793	0.799	0.051	TUAT
+0.678	0.788	0.092	Tln Sin midu
+0.142	0.726	0.076	PHV MAU
+0.273	0.727	0.099	DANMENH
+0.464	0.727	0.107	UU HUVNHD
+0.649	0.727	0.101	TI| PHUTHE
+0.809	0.727	0.037	HOI
+0.146	0.716	0.092	Phi Qule ham
+0.320	0.714	0.066	C. THAN
+0.509	0.716	0.051	a vibln
+0.673	0.715	0.101	Tita Cebinh
+0.320	0.702	0.074	Thitn Khoi
+0.454	0.654	0.076	H.231
+0.211	0.613	0.156	-Nguyen vin：
+0.215	0.590	0.208	魁钱身命，盖世文章.
+0.214	0.568	0.376	Khoi Viet than menh, cai the win chicomg.
+0.211	0.547	0.142	- Dich nghia：
+0.215	0.524	0.635	Thien Khoi va Thien Vift den cung than va cung manh, la van
+0.139	0.501	0.163	chuong cai the.
+0.213	0.480	0.113	-Chigiai：
+0.216	0.458	0.503	Khong gp H6a Ki, ma gip H6a Khoa mti ding.
+0.211	0.413	0.156	- NguyEn vin：
+0.216	0.392	0.207	魁钺同行，位至台辅.
+0.216	0.370	0.333	Khai Vift dong hinh, vi chi Dai Phu.
+0.209	0.345	0.144	-Dich nghia：
+0.214	0.325	0.634	C6 Thien Kh6i, Thien Viet dong hanh, dia viden bacDai Phu.
+0.209	0.303	0.119	-Chigiai：
+0.214	0.281	0.634	Neu Thien Kh6i, Thien Viet chi & tam phuong den hbi hop thi
+0.137	0.257	0.138	khong ding.
+0.209	0.214	0.158	-Nguyin van：
+0.214	0.192	0.175	魁钺命身多折桂，
+0.211	0.171	0.306	Khai Vift merh than da chitt guE.
+0.138	0.116	0.230	KHAM THIEN GLAM BI CAP
+0.795	0.111	0.043	59

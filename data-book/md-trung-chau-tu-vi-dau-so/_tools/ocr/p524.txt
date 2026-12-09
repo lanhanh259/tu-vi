@@ -1,0 +1,29 @@
+0.207	0.937	0.113	Vũ Khúc
+0.203	0.912	0.179	- Nguyên văn:
+0.209	0.889	0.238	s* t ta tă, s, s #* *.
+0.209	0.868	0.425	Vũ Khúc miếu viên, uy danh hách dịch.
+0.205	0.839	0.160	- Dịch nghĩa:
+0.209	0.819	0.454	Vũ Khúc miếu viên, uy danh lẫy lừng.
+0.205	0.789	0.134	- Chú giải:
+0.205	0.766	0.664	Vũ Khúc ở các cung Tứ Mộ Thìn, Tuất, Sữu, Mùi La nhặc,
+0.125	0.740	0.134	cung miếu.
+0.205	0.689	0.179	- Nguyên văn:
+0.209	0.641	0.662	Vũ Khúc tương /tướng ngộ xương khúc phùng, thông minh za
+0.125	0.615	0.207	nghệ định vô cùng.
+0.207	0.589	0.158	- Dịch nghĩa:
+0.209	0.565	0.659	Vũ Khúc, Thiên Tướng gặp Văn Xương, Văn Khúc, chu vi
+0.125	0.539	0.355	thông minh, tay nghề rất giỏi.
+0.207	0.515	0.131	- Chú giải:
+0.209	0.490	0.657	Đây là nói Vũ Khúc, Thiên Tướng ở hai cung Dẫn hoặc Thán.
+0.123	0.464	0.359	Lại hội Văn Xương, Văn Khúc.
+0.205	0.415	0.179	- Nguyên văn:
+0.211	0.390	0.292	**д*м, хліт.
+0.209	0.363	0.483	Vũ Khúc Lộc Mã giao trì, phát tài viễn quận.
+0.205	0.340	0.160	- Dịch nghĩa:
+0.209	0.316	0.656	Vũ Khúc, Lộc Tôn, Thiên Mã thành cách giao trì, chủ về phá
+0.123	0.289	0.357	tài nơi xa. (Xem hình 173, 174)
+0.205	0.266	0.130	- Chú giải:
+0.207	0.241	0.654	Đây là nói Vũ Khúc, Thiên Tướng ở hai cung Dẫn hoặc Thin
+0.123	0.217	0.742	hoặc Vũ Khúc, Phá Quân ở hai cung Tì hoặc Hợi, thú mánh hak
+0.123	0.191	0.740	thân, gặp Lộc Tổn, Thiên Mã. Đại vận mà gáp chúng cũng tinh
+0.121	0.166	0.588	nhưng không tốt bằng ở cung mệnh và cung thân.

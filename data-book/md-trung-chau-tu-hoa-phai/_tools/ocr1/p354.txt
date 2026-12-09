@@ -1,0 +1,27 @@
+0.275	0.918	0.401	Cung phu thẻ phi Hóa Khoa nhập cung tật ách:
+0.271	0.897	0.520	Người phối ngẫu hiên hòa, sáng suốt, có lí lẽ , tôn trọng và
+0.212	0.873	0.580	quan tâm chăm sóc mệnh tạo, hiếu thuận với bậc trưởng bối, đối đãi
+0.212	0.850	0.580	anh em bạn bè của mệnh tạo rất tốt. Mệnh tạo có hứng thủ hoạt động
+0.212	0.830	0.141	trong chính giới
+0.275	0.785	0.416	Cung phu thê phi Hóa Khoa nhập cung thiên di:
+0.271	0.763	0.520	Người phối ngẫu ra bên ngoài khá thuận lợi, gặp nhiêu quý
+0.212	0.742	0.580	nhân, có hình tượng tốt, có tiên riêng, quan tâm chăm sóc mệnh tạo,
+0.212	0.718	0.238	thái độ hiên hòa, nhã nhặn.
+0.271	0.675	0.416	Cung phu thê phi Hóa Khoa nhập cung nô bộc:
+0.271	0.652	0.517	Bạn bè của người phối ngầu phần lớn đều sáng suốt, có lí lẽ.
+0.219	0.630	0.565	hái độ hiên hòa lễ độ, xử sự hòa hợp, có thế giúp đỡ lẫn nhau; vũ
+0.219	0.608	0.565	công việc hay sự nghiệp, người phối ngẫu có thể được cấp trên hay
+0.216	0.583	0.141	đông sự trợ lực.
+0.271	0.538	0.428	Cung phu thê phi Hóa Khoa nhập cung quan lộc:
+0.271	0.517	0.520	Người phối ngẫu rất có duyên với người chung quanh, có trọ
+0.212	0.495	0.580	lực cho sự nghiệp công danh của mệnh tạo; về phương diện sự
+0.212	0.475	0.580	nghiệp hay công việc của họ, đêu có thế phát huy tài năng, được
+0.212	0.450	0.115	khăng định.
+0.275	0.405	0.435	Cung phu thê phi Hóa Khoa nhập cung điền trạch:
+0.271	0.382	0.517	Người phối ngẫu rất có duyên với người khác giái, biết trông
+0.208	0.360	0.550	nom lo liệu cho gia đình, sinh hoạt gia đinh thư thá và thoải mái.
+0.219	0.252	0.569	hưởng thụ có cân đối thu chi, công việc hay sự nghiệp đều bình ổn,
+0.216	0.230	0.572	có thể giúp mệnh tạo lên kẽ hoạch về tài chính, trọ giúp mệnh tạo
+0.212	0.207	0.580	trong sự nghiệp, đời sống hôn nhân hạnh phúc, có bầu không khí
+0.212	0.183	0.093	lãng mạn.
+0.275	0.140	0.424	Cung phu thê phi Hóa Khoa nhập cung phụ mẫu:

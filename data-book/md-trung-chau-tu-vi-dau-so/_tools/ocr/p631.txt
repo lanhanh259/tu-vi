@@ -1,0 +1,34 @@
+0.216	0.938	0.158	- Nguyên văn:
+0.220	0.917	0.179	*****h.
+0.218	0.894	0.312	Kiếp Không giáp mệnh ti bại cục.
+0.214	0.871	0.144	- Dịch nghĩa:
+0.216	0.850	0.614	Địa Không, Địa Kiếp giáp cung mệnh là cách cục thất bại.
+0.211	0.826	0.119	- Chủ giái:
+0.214	0.805	0.480	Đây là nói Địa Kiếp, Địa Không giáp Hóa Ki.
+0.207	0.759	0.162	- Nguyên văn:
+0.211	0.739	0.290	#E41****
+0.211	0.715	0.544	Kiếp Không Lâm hạn, Sở Vương táng quốc Lục Châu vong
+0.205	0.691	0.146	- Dịch nghĩa:
+0.207	0.671	0.669	Địa Kiếp, Địa Không lâm cung hạn, giống như Sở Vương mất
+0.125	0.645	0.312	nước, Lục Châu". mất mạng.
+0.203	0.623	0.123	- Chú giải:
+0.207	0.601	0.667	Đây là nói đến vận hạn có Địa Kiếp, Địa Không; nhưng nói
+0.125	0.577	0.183	hơi quá sự thực.
+0.201	0.531	0.164	- Nguyên văn:
+0.203	0.507	0.376	***2,#+**#X*1AA.
+0.203	0.484	0.628	Sinh xú Kiếp Không, do như bán thiên chiết dực, Lãng lí hành chu.
+0.201	0.461	0.150	- Dịch nghĩa:
+0.203	0.439	0.674	Sinh ở xứ Địa Không, Địa Kiếp, giống như gãy cánh giữa trời,
+0.125	0.415	0.251	thuyền bơi trong sóng.
+0.201	0.392	0.121	- Chú giải:
+0.205	0.369	0.669	Đây là nói Địa Không, Địa Kiếp ở cung mệnh, lại gặp các sao
+0.123	0.344	0.078	sát, kị.
+0.201	0.298	0.164	- Nguyên văn:
+0.205	0.275	0.292	*2***23.***R
+0.203	0.251	0.505	Kiếp Không lâm tài phúc chi hương, sinh lai bấn tiện.
+0.117	0.206	0.758	* Lục Chiu 44* (? ~ 300) ngời thôn Lực La 18 ỹ, trến Song Phụng st &, huyện
+0.119	0.182	0.756	Bắc Bạch 14 ca, nay thuộc tinh Quảng Tây. Năng là người thiếp được Thạch 8ùng 5 *
+0.117	0.161	0.760	(agodt thai Tly Tía) vóng ái nhất, công là một trong những mì nhân nổi tiếng thời cổ
+0.119	0.137	0.031	dei
+0.478	0.092	0.398	TRUNG CHÂU TỪ VI ĐẦU SÔ - TAM HỢP PHẢI
+0.113	0.079	0.043	636

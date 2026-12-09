@@ -1,0 +1,29 @@
+0.308	0.919	0.208	4.7. HÌNH PHÚ CỦA THIÊN PHÚ
+0.346	0.875	0.218	4.7.1. Y tượng cơ bản của Thiên Phủ
+0.349	0.833	0.067	Giới thiệu:
+0.349	0.811	0.346	Thiên Phú là sao thứ nhất của Nam Đấu, là chủ cung tài bạch
+0.308	0.790	0.387	và cung điên trạch, còn gọi là "Lộc khô" (Kho lộc), giỏi tích lũy tiên
+0.305	0.769	0.390	bạc mà thành danh, cai quản việc ra lệnh, quản hạt bảy sao khác của
+0.308	0.747	0.387	Nam Đấu, có tài năng linh đạo, thống ngv, còn coi sóc về "phúc" và
+0.308	0.726	0.195	"quyền", cho nên rất có "quý khi".
+0.346	0.684	0.346	Biểu hiện bẽ ngoài vững vàng, có tính chất bảo thủ ổn định,
+0.308	0.662	0.385	thuộc mẫu người ngoài nhu trong cương, thông minh, có nghị lực.
+0.308	0.638	0.385	rất mẫn cảm, còn có khả năng thích ứng với hoàn cảnh, giỏi hòa giải
+0.308	0.618	0.385	tranh chấp, rắc rõi. Thiên Phú là sao chủ về "y thực", cho nên y thực
+0.308	0.596	0.387	không thiếu, thích ra lệnh người khác, nhưng lại không ưa bị chỉ
+0.305	0.574	0.346	huy, là mẫu người an phận giữ quy củ, có thiên phú thấm mĩ.
+0.346	0.556	0.064	Đặc điểm:
+0.344	0.530	0.349	(1) Năng lực "tụ tài" mạnh, ưa sĩ diện, xem trọng thân phận
+0.308	0.508	0.054	và địa vị.
+0.346	0.487	0.346	(2) Thiên Phủ và Thiên Tướng đêu là sao duy mì, yêu cải đẹp.
+0.308	0.465	0.385	Thiên Phú có khuynh hướng thanh nhã trang trong, đoan trang; cổn
+0.308	0.441	0.149	Thiên Tưởng thì tra hoa lệ.
+0.346	0.421	0.349	(3) Người có Thiên Phủ thủ mệnh xem trọng thực tế, có lòng
+0.308	0.397	0.385	tự tin và tự phụ; tuy bụng dạ rộng rải, nhưng đổi với thứ mà mình
+0.308	0.379	0.385	chấp trước thì khư khu có chấp, cho nên ít nhiều cũng là người tính
+0.346	0.335	0.064	Hình thái:
+0.346	0.311	0.346	(1) Mặt vuông hoi tròn, sắc mặt vàng kèm đỏ, nam mệnh
+0.305	0.291	0.387	tướng mạo thanh tú; nữ mệnh cũng chủ về thanh tú, thùy mị, dịu
+0.346	0.246	0.346	(2) Người có Thiên Phủ thủ mệnh ở các cung Tỉ, Ngo, Mão,
+0.308	0.224	0.385	Dậu, Sửu, Mùi thì vóc người khá cao, hơi đây đặn; ở hai cung Tì, Họi
+0.305	0.204	0.367	thì cao lêu nghêu; ở các cung khác thì thuộc vóc người trung bình.

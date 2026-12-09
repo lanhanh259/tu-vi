@@ -1,0 +1,35 @@
+0.218	0.933	0.630	Nam 42 tudi cia dai vin oung Phu ihe Jai la Vin Khur mg
+0.141	0.910	0.707	Hoa Ki giap cung, thanh cach ouc "Hinh Ki Blhp an'. Xem vel nti
+0.141	0.888	0.707	mach thi thay hon nhan cia nguoi phu nit nay ding Ia khith do
+0.141	0.864	0.417	ngubri ta phai dau long. （Xem hinh 285）
+0.217	0.825	0.416	5.4.5. Lufn doan cung tir ntr difn hinh
+0.217	0.779	0.204	Turimg Gidi Thach
+0.219	0.757	0.631	Ngvoi biet Daiu S6 phai Trung Chau, se thay meinh biemn cts
+0.141	0.735	0.707	ho Turong rat dang nghien cinu, neu xem xet ti mi, co the viet hhere
+0.141	0.712	0.707	mot cuon sich, o day Vuong Dinh Chi chi bin ve cung tir min cue
+0.142	0.687	0.049	6ng
+0.216	0.666	0.637	Cac sao trong cung tir nir cia he Tudng kha manh me. Ta
+0.139	0.646	0.709	Vi, Pha Quan* tpa thi, hoi "Vi Khic, That Sar va "Litm Trid，
+0.142	0.622	0.708	Tham Lang"， con co Kinh Durong, Di La chieu xa. Doi cung li Thit
+0.142	0.600	0.706	Tuing thuoc loai "Tai am giap cung". cimng h "Hinh Ki giAp cung'
+0.141	0.577	0.458	Cach ouc nay co the noi la cat hung Lan kon.
+0.224	0.556	0.628	Tir Vi. Pha Quan' & cung tir nir, chi vE con cai ni phit Ht
+0.140	0.531	0.710	Thien Vu, nen con cai duroc thira hurbmg san nghitp cia menh tpo.
+0.142	0.508	0.706	Cap sao le Thien Viet, con cai khdng ciung mit me sinh ra. Bing de
+0.140	0.487	0.708	y nhat La, anh hurdng cia Thifn Turdrg thuic Tai Kim giAp in'， di
+0.140	0.464	0.708	vE con c the thira kE su nghiep cia cha, nhung Li gap "Hinh Ki
+0.138	0.443	0.710	giap an^， giira anh em co sy bat hoa, va ban than mnh tao vih com
+0.140	0.421	0.682	cai co hinh khac'，nhimg difu nay dfu co the thaiy rrong th ban
+0.216	0.398	0.630	Dieu khien nguti ta cam thiy dang nghitn ainu rhait la nhee
+0.140	0.375	0.706	sao *Tir Vi, Pha Quin" dti chifu Thien Tuing, dupc Vuong Drk
+0.140	0.352	0.706	Chi dinh la tinh he chi vE bfnth tifu during dhing ia Tudng Kndh
+0.137	0.329	0.709	Qucc bi benh tieu duing moi quan he gina hai difu nily rst tog
+0.140	0.310	0.128	nghien ciru.
+0.214	0.286	0.628	Tuing Gioni Thach mat nam Ae Mio （1975）. hudrg thp 8o nuet
+0.140	0.263	0.702	Dal van cung hir nir b cung Ti. Tham Lang Hoa Lie va Liktm Trek
+0.137	0.242	0.705	a6ng d6. lai gap Thien Vu. Con chi thira kE sur neghitp cie bin tbin
+0.140	0.220	0.704	menh too la hifn turong rat ri rang. Nim Gilp Din （1974）.cge
+0.136	0.198	0.706	nir aia hnu nitn BAp Lieon Trinh Hoa LAc, xung Tham Lang Hos Le
+0.138	0.177	0.702	b dai vin co Thitn Vu d8ng df. Tren thurc NEf vao nden Y9XA Ttre
+0.139	0.157	0.398	Kinh Qu6c thira ke su nghitp cie cha.
+0.139	0.113	0.229	BOLAD THIN GIN BI CAP

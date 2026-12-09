@@ -1,0 +1,24 @@
+0.212	0.918	0.338	giúp đỡ lẫn nhau, không tính toán so đo.
+0.271	0.875	0.238	Cung nô bộc tự Hóa Khoa:
+0.283	0.852	0.491	Kử sự hòa mục với bạn bè, bạn bè có tài năng có tu dưỡng
+0.223	0.830	0.554	ịch sự nhã nhặn, thường trợ lực mệnh tạo, không hay so đo tinh
+0.275	0.672	0.413	Cung nô bộc phi Hóa Khoa nhập cung quan lộc:
+0.271	0.650	0.517	Công việc hay sự nghiệp được nhiều trợ lực, hòa mục với
+0.216	0.627	0.082	đồng sự.
+0.271	0.605	0.230	Sự nghiệp có thanh danh.
+0.275	0.562	0.424	Cung nô bộc phí Hóa Khoa nhập cung điền trạch:
+0.279	0.538	0.461	Gia vận tốt, nếu gặp khó khăn sẽ có quý nhân tương trọ.
+0.275	0.517	0.509	Người phối ngẫu biết quản lí gia đình, mọi việc đêu ngăn
+0.216	0.493	0.045	nắp.
+0.279	0.448	0.416	Cung nô bộc phi Hóa Khoa nhập cung phúc đức:
+0.279	0.428	0.506	Tổ tiên có đức, nhiều phúc ấm, có thể phùng hung hóa cát,
+0.271	0.342	0.517	Công việc hay sự nghiệp của người phối ngẫu khá bình ổn
+0.216	0.318	0.249	thuận lợi, đồng sự hòa hợp.
+0.283	0.252	0.409	Cung nô bộc phi Hóa Khoa nhập cung phụ mẫu:
+0.279	0.232	0.506	Cha mẹ là người sáng suốt, có lí lẽ, hiên hòa lễ độ, đối xử với
+0.223	0.212	0.193	mọi người rất hiên hòa.
+0.275	0.187	0.513	Công việc của mệnh tạo khá thuận lợi, có quý nhân giúp đõ.
+0.219	0.165	0.572	trưởng bối quan tâm, có thể cùng nhau giúp cho sự nghiệp của cha
+0.216	0.142	0.041	me.
+0.216	0.100	0.156	KHẨM THIÊN BI NGHI
+0.751	0.092	0.030	417

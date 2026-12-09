@@ -1,0 +1,34 @@
+0.308	0.919	0.200	4.2. HÌNH PHÚ CỦA THIÊN CƠ
+0.349	0.875	0.210	4.2.1. Ý tượng cơ bản của Thiên Cơ
+0.349	0.833	0.067	Giới thiệu:
+0.349	0.810	0.346	Thiên Cơ là sao thứ 3 của Nam Đấu, trong ngũ hành thuộc
+0.308	0.790	0.385	âm mộc, hóa khi làm "thiện", còn gọi là "thiện tú" (sao thiện). Thiên
+0.308	0.769	0.362	Cơ cai quản "trí năng", "tinh thân", cũng tượng trung cho trí tuệ.
+0.349	0.749	0.062	Tính chất:
+0.349	0.724	0.344	Bề ngoài bình hòa, nội tâm nhiêu suy nghĩ, giòi quyền biến,
+0.308	0.702	0.387	thông minh nhay bén, tâm tư tỉ mi, kì càng, xử sự có lí lẽ, gặp việc
+0.308	0.682	0.387	phản ứng lạnh lẹ, nhưng cá tính không ổn định, thường thấy trâm
+0.308	0.660	0.385	buốn; trời phú có tính thân nghiên cứn, năng lục phân tích được thua
+0.308	0.638	0.387	khá mạnh, nhiêu tâm kế, tính nóng vội, nhưng cách nói chuyện ứng
+0.308	0.616	0.385	đôi rất văn nhã, nhiêu áo tưởng. khá cao ngao, thần kinh quả mẫn
+0.308	0.598	0.128	cảm và đa sấu đa cảm.
+0.349	0.576	0.064	Hình thái:
+0.349	0.552	0.287	(1) Mặt nhỏ dài hoi trái xoan, vớc người trung bình.
+0.351	0.530	0.331	(2) Bộ vị thân thế đại biểu là hệ thân kinh, gân cốt, tay chân.
+0.349	0.483	0.344	Tăng nhân, đạo sĩ, co duyên, suy nghĩ, logic, đau đầu khó xử,
+0.310	0.463	0.303	đầu óc gút mắc, trục xoay chuyến, dịch mã, biến động.
+0.349	0.419	0.344	Nhà ở khu vằng vé, yên tình trong đỗ thị vùng đất gãn cây
+0.308	0.397	0.387	cối lưa thưa; gần công xưởng nhỏ hoặc tiều miếu (trụ sở tôn giáo).
+0.308	0.374	0.097	hoặc ven đường.
+0.351	0.352	0.118	Kiến lập quan niệm:
+0.351	0.330	0.344	Thiên Cơ là ở giữa Tứ Vì (thiên) và Thiên Phú (địa), là núi,
+0.310	0.308	0.385	sông, biên, sa mạc, bình nguyên, là "co" tôn tại giữa "thiên địa", là)
+0.310	0.285	0.382	cảnh ngô gặp phải của rất nhiều sinh mệnh, cũng chính là sinh cơ,
+0.310	0.264	0.382	khế cơ, cơ hội, co vận, cơ duyên, nguy co, chuyến co, gọi chung là
+0.310	0.241	0.382	"Thiên Cơ"! Đó cũng là hiện tượng ở trạng thái động của vạn vật
+0.310	0.221	0.382	sinh tôn; trong thế giới nhân văn, nó là tổng hợp của tôn giáo, triết
+0.308	0.199	0.385	học, tín ngưỡng. thiện niệm, súc tưởng tượng, trí tuệ, chuyến động.
+0.310	0.177	0.379	cơ động. dịch động; và cũng là sinh tốn, sinh hoạt, cảnh ngô gắp phả.
+0.310	0.157	0.382	trong khung giá kết cầu của Từ Vì (thiên) và Thiên Phú (địa). Con
+0.310	0.109	0.077	THIÊN CƠ LEẬN
+0.667	0.104	0.023	385

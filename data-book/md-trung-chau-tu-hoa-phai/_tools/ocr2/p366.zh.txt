@@ -1,0 +1,17 @@
+0.310	0.919	0.274	ho la nguoi tinh cim lanih nhat. （em hinh 23, 24）
+0.672	0.811	0.018	DAU
+0.446	0.773	0.108	TU VI, PHA QUAN
+0.421	0.756	0.159	THO MENH TAI CUNG sinU
+0.667	0.746	0.023	TUAT
+0.485	0.606	0.031	12
+0.310	0.414	0.044	TAIEACIE
+0.379	0.416	0.023	MAO
+0.664	0.416	0.026	TUAT
+0.482	0.281	0.035	H.24.
+0.346	0.241	0.344	Nhumg cich cyc Ti Vi. Phi Quin' trong Tir Vi Diu St, c
+0.310	0.221	0.379	he noi lh cich cuc dio hos Iin nhit, cin thufe tihh iin, boi vi cung
+0.305	0.197	0.387	quan loc （cung wi khi so） lh hai sao dio hoa Litm Trinh, Tham Lang
+0.308	0.177	0.382	toa thi, con cung thitn di co khst vong cia Thien Tuing, khith
+0.305	0.155	0.385	ngubi niay xem trong bieu hifn be ngoai va huing thu cufe song co
+0.305	0.108	0.021	366
+0.492	0.113	0.197	TRUNG CHAU TE VIDAU SO -TUCHOA PRAI

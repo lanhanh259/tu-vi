@@ -1,0 +1,34 @@
+0.308	0.919	0.387	khong thay Hoa Tinh, Linh Tinh, Kinh Duong, thi co the theo nghitp
+0.305	0.899	0.390	bu6n bin kinh doanh. Neu Va Kihic Hba Quyin hoic ding cung vGs
+0.308	0.879	0.387	Kinh Duong, thi nhieu khi ning lan quin nhin, cinh sit, nhin vien
+0.305	0.857	0.390	kitimn tra, nhumg cing co mjt s5 it tnuing hop ngoai le.Neu Va Khic
+0.308	0.833	0.387	co Dia Khong, Dia Kitp dorg d6, co khi ning rit cao day la ngubil
+0.305	0.813	0.141	himg thi voi huyen hoc.
+0.346	0.771	0.179	Cung thien di co Thitn Luong
+0.349	0.747	0.346	Thien Luong la sao co dic, chi ve tin gibo, cin lh sao chu ve
+0.305	0.726	0.390	y duoc nfu cung thien di l Thifn Luong toa thi, co thE "nguol ly"
+0.308	0.704	0.387	Lh bac si, y th, nhin viin y N, chuyin viin thuet bi y se, hay nhan vien
+0.308	0.684	0.387	phin phai dung cu y khos, v.v.. Tom Lal, nghe nghitp cia "nguoil
+0.308	0.662	0.387	ay" c6 lien quan diin nganh y dupc. Ngoii ra, Thien Luong cang co
+0.308	0.640	0.385	tte la rhin vien cong vw，.nhit la Lam nhing cong vifc len quan din
+0.308	0.618	0.387	phap lust （nhur bo phin phu trich cic viin dE phip li cia cing ti hay
+0.308	0.596	0.387	tip doin）. Ngoai ra, liic Thien Luong 4ing cung voi Dia Khing, Dia
+0.308	0.574	0.387	Kitp, do dnh hubng cia hai sao niy, Thien Luong se phat huy vel
+0.308	0.552	0.387	phuong diin ton gibo, huyen hoc, Lim nhimg cing vifc co lien quan
+0.308	0.530	0.385	dtin tn gibo hay minh ll o thoi c5 dsi ngubl co minh cich nay phin
+0.308	0.508	0.287	nhieu Lh nguos hanhh nghe ton gido kiean thay thube.
+0.349	0.465	0.156	Cung thien di co Thien Co
+0.349	0.443	0.346	Thica kE thuyet "Co, Nguytt Ding, Luong lh rhin vien thu
+0.308	0.423	0.387	Lai（總月网染作更人 Co Ngugi Ding Lnong tic igi whin）， cung thiin
+0.308	0.401	0.385	di Lh mot trong ba sao Thien Co, Thien Lurong, hay Thai Am toa thi，
+0.308	0.380	0.387	nho tinh cin thin, ua yin tinh, vin trong truyin thong （hoic thifiu
+0.308	0.360	0.387	ding khi canh tan）， "mit nina kis' cia ban c6 co hpi rat lon lam cong
+0.308	0.337	0.382	chire. Trong xi hoi hitn dgi, Thitn Co c6 co hji rat cao trong cin
+0.308	0.316	0.382	nghe nhu l3p kE hoach, thiet kE quing cao, thiet kf kitin tric, I5：
+0.308	0.293	0.387	trinh phin mem mdy tinh, ki sur phin cimng mdy tinh nha van, nghe
+0.308	0.271	0.387	thuft gia, diin vin, v.v... Vi Thitn Co trol sinh rait min cim va tinh
+0.308	0.251	0.387	te cho nen ti le Jam cing vife ve vin cao homn rat nihieu so voi kinh
+0.308	0.227	0.385	doanh buin bsn. Neu trong cung thitn di la Thien Co d5ng cung voil
+0.308	0.205	0.387	Dia Khong, Dia Kiep: thi "nguoi ay co the la nha menh li hoc hay
+0.308	0.185	0.149	nguoi hanh nghe ton giho.
+0.349	0.165	0.154	Cung thien di co Thii Am

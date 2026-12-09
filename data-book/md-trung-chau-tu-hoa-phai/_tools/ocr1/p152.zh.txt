@@ -1,0 +1,37 @@
+0.212	0.918	0.572	cach thai gud, di co trang thai tam l lic nao cing cho minh ia ding.
+0.216	0.898	0.572	Ting hop vai dieu （1）， menh tao se cam thaly con cai ngd nghich, kh6
+0.216	0.873	0.379	day do, va cing co sur ngan cach gitra hai doi.
+0.271	0.852	0.517	（5） Doi voi ban than menh teo, Hba Quyin d cung tir nir la
+0.216	0.828	0.572	khoi ding cung vi thien di cia cung ditn trach, binh thuimng menh
+0.212	0.808	0.576	tao d nha khong di dau, cing se thanh thuing hay ra bin ngoai，
+0.216	0.785	0.572	phin nhieu nguyen nhin ra ben ngoal la vi cong vifc, hojc vi giao te
+0.212	0.763	0.483	thiu tac, hoi khac vdi "dich dong" cua chinh cung thien di
+0.268	0.740	0.524	（6） Cung tir na clng la cung vi chi ve hop tac, tnuring hop co
+0.216	0.718	0.572	Hoa Quyin, La chi vie menh tao mubn dau tu va hop tsc iam in，
+0.212	0.697	0.576	tham gia nhieu cong vifc Jam in, dong thoi caing c tugng hop tac
+0.216	0.675	0.249	nhanh mi tan ri caing nhanh.
+0.271	0.650	0.520	（ NEu xem vie tinh hinh hop tc, thi nguel hop thc se chuyin
+0.223	0.630	0.561	ishigp va co nang iuc hon menh tqo, nhumg trong qud trinh hop ts
+0.223	0.608	0.558	1e xay ra tinh trang tranh chifp trong che c dong, blu khong khf hor
+0.212	0.585	0.171	tic khong durge t6t.
+0.283	0.562	0.498	8） Truing hop niy con co the xem Ia Hda Quyien d cung v
+0.223	0.542	0.558	wuan Ioc cia cung no boc, trong Iic su nghifp hoyp tic tifn trien, bar
+0.216	0.518	0.576	thain menh tao tham dyr voi mic do thlp. cang co y tuong giao
+0.212	0.495	0.216	quyin cho c dong khdc.
+0.271	0.472	0.517	（9） Cung ti na la cung vi teu xhl, truing hop co Hoa Quyin
+0.216	0.452	0.572	Ih menh tqo rit dam tieu xhi tien. Tuytn "tir dfen"' con co ham y teu
+0.216	0.428	0.572	t6n vi gidi tri va huong thu, cho nen cing se la kifu tieu xai mang
+0.216	0.407	0.368	tinh tam trang. va t6e do tiea xai khd nhanh.
+0.268	0.382	0.520	（10） Cung tir na con chi ve ve quan be tinh duc, hinh vi tinh
+0.216	0.362	0.572	duc, truong hop co Hoa Quyitn, menh tao se co nhu cau nhieu ve
+0.216	0.338	0.576	phuong difn sinh hogt tinh duc. Ntu cung phu the vi cung phiic dic
+0.216	0.317	0.572	bi anh huing cia Hoa Quytn & cung tir ni, thi mic d6 hoa hop Sin ai
+0.216	0.293	0.301	trong doi song tinh cam se cao hon.
+0.275	0.272	0.509	（I1） Cung tir nir con Ia cung vi giao te, thi tac cia menh tao，
+0.216	0.252	0.569	truong hop co H6a Quytn se chi ve co nhitu co hoi giao tE thi tac，
+0.216	0.225	0.558	quen ban be cing nhieu, mi co hoi gip go dio hoa cing nhitu hon.
+0.271	0.205	0.517	（12） Tong hop dieu （9）. （10）. （11） la chi ve quan he dho hoa va
+0.216	0.182	0.576	sur tieu xai huong thu cia menh tao thuing lien quan den vifc giao
+0.216	0.158	0.383	te thiu tac, vui choi "phong hoa tuyet nguyer".
+0.271	0.138	0.517	（13） Xem xet tuytin "ti ditn"， do tic dung cia Hoa Quytn，
+0.747	0.085	0.037	153

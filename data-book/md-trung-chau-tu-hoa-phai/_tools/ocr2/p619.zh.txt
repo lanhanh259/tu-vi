@@ -1,0 +1,34 @@
+0.308	0.919	0.387	Nhung Hoa Tinh hojc Linh Tinh toa cung tir ni, con chu ve chc
+0.305	0.899	0.390	khoan tieu xai bat buis hobc cic khoin tieu xai chinh ding khbc, cho
+0.305	0.879	0.390	khin hoin toin do xung ding ma tieu xii tifn Vi dy nhu, trong
+0.308	0.859	0.385	cung ti nir la t5 hop chinh tinh ding cung vGi Hba Tinh hose Linh
+0.308	0.835	0.387	Tinh, viy, t6 hop chinh tinih la dai bifu cho khoin chi tieu trong du
+0.305	0.813	0.390	kitin: con Hoa Tinh, Linh Tinh la chi tieu do xung ding va do nhin t6l
+0.305	0.791	0.387	ngoai du kith, cing oo the la ling phi, khong co y nghia. Cho nin，
+0.305	0.771	0.390	nguoi co ket cliu nay neiu co so tii chinh khong ai thim hfu, thi
+0.305	0.749	0.326	cing co khh ning di vio con duing cing quln do no nin
+0.349	0.709	0.282	6.1.10. Kir chu mfoh bin ngwis Him an cin bifs
+0.346	0.663	0.169	Lic Hoa Ki nhip cung tir nir
+0.349	0.641	0.346	Cung ti nG l cung chi sulit va tifu xai tifn, ciing la cung hop
+0.308	0.620	0.387	thc trong sr nghitp, Iuc Hoa Ki （cua dai van holc luu nien） xuit hien
+0.305	0.599	0.387	o cung tir ni, se xung kich doi cung lh cung din trach, tic co tis
+0.308	0.577	0.387	aong pha hogl "tdng kho tli sin' cia bin than. Ngoai ra, con co y
+0.308	0.554	0.390	tuong: nhu cfiu wGn ling cia cufc hop tic Liam an nay se vugt du
+0.305	0.530	0.390	kith, nguol co ket cfiu nly nfu mudn thu lot. tir chuyen hop thc lam
+0.305	0.512	0.390	in nby. hiu niher Ja khong dups; nhit Ia NGc Thai Am hay Va Khic
+0.305	0.490	0.392	Hoa Ki hojc cung nay ciu tao thinh tinh huding "Hinh ki gidp iin'.
+0.305	0.468	0.297	chi vE "tai loe di, con c6 thE Tam cho gia dgo bit an.
+0.346	0.424	0.251	Lic cung tir ni thay Hoa Quyfn va H6a Ki：
+0.346	0.401	0.349	Luc cung ti na thay Hoa Quytn va Hoe Ki （cia dai vin hojc
+0.305	0.379	0.390	Iuru nien） la y tuong: diu ban hao Nin tinh thih va thoi gian nghi cich
+0.305	0.359	0.390	hoje mudin tham du hin vn Lam an, nihung din phit cuoi thuing
+0.305	0.335	0.390	thuong Iai do du mi chin bube, hole nguoi khkc ban diu v6in mudn
+0.308	0.315	0.387	bong dot nhien rut lui, khith kE hopch hin vh keo dai, thgm chil
+0.305	0.293	0.149	khing chch nio tiehn hanh.
+0.346	0.253	0.185	Lic cung phy miu thay H6a Kj：
+0.346	0.231	0.349	Lic cung tir ni bit diu tien hinh hop tse lim in, gip lic Hoa
+0.308	0.207	0.387	Ki o cung phu matu dupr khoi ding vi cung phu miu la cung vi khi
+0.305	0.185	0.387	$6 cia cung ti ni. ging l cung vi chi ve cong danh cia menh tao，
+0.305	0.165	0.390	nen ciang co the xung kich truc tiep doi cung la cung tiat ach, cho nien
+0.305	0.125	0.079	THIEN CO LEAN|
+0.667	0.116	0.023	619

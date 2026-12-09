@@ -1,0 +1,31 @@
+0.308	0.914	0.387	Tham Lang thi mẫu phụ nữ mà họ yêu thích sẽ là người đẹp quyến
+0.305	0.889	0.362	rũ, giỏi làm dáng. Cùng là Liêm Trinh, nhưng khác nhau rất lớn.
+0.346	0.845	0.246	Cung phu thẻ của người ấỷ có Tham Lang:
+0.346	0.825	0.349	Bất kế là "Từ Vi, Tham Lang" hay "Liêm Trinh, Tham Lang".
+0.305	0.803	0.390	người cung phu thê có Tham Lang sẽ không bao giò yêu những
+0.305	0.779	0.390	người nhạt nhẽo bình thường qua lại trên đường phố, cũng không
+0.305	0.761	0.390	yếu mấu phụ nữ có bẽ ngoài mì lệ mà bên trong trống rổng; người
+0.305	0.737	0.387	phụ nữ mà họ yêu phải có đâu óc thông minh, miệng môm lanh lọi.
+0.308	0.717	0.387	rất biết nói chuyện, có chủ kiến, tốt nhất là có bế ngoài thời thượng|
+0.308	0.694	0.387	một chút, khiến người ấy hãnh diện. Nếu đối tượng của bạn thuộc
+0.315	0.673	0.372	ệnh cách này thì bạn đừng bao giò giả thành thôn nữ hay tran
+0.315	0.652	0.369	iễm so sài, bảo đảm sẽ thất bại, vi mẫu người họ yêu không ph.
+0.346	0.589	0.318	Cung phu thẻ của người ấy có Thất Sát hoặc Phá Quân:
+0.346	0.566	0.346	Dạng đàn ông này thích các cô gái thời thượng toàn thân lấp
+0.308	0.542	0.385	lánh, y phục goi cảm, thậm chỉ thình thoảng tỏ ra chống đổi nễ nếp
+0.308	0.522	0.387	cũ, tính cách tự nhiên cởi mỏ, sảng khoái. Đương nhiên phải là các cô
+0.308	0.500	0.385	gái trẻ, nữi bạn đã hơi lớn thì hoàn toàn không đáp ứng yêu câu,
+0.305	0.478	0.095	cũng khó thành.
+0.346	0.434	0.308	Cung phu thẻ của người ấy có Từ Vi hoặc Thiên Phú:
+0.346	0.414	0.346	Tuy tinh chất của Từ Vì và Thiên Phù khác nhau rất nhiêu,
+0.308	0.389	0.385	nhưng điểm chung thực ra cũng không it. Có lễ họ thiếu hay khao
+0.305	0.369	0.390	khát tinh mẫu tử, họ mong "một nửa kia" là người mạnh mẽ, ánh
+0.308	0.345	0.385	mắt sắc bén, có thể cho họ lòng bao dung và sự ấm áp. Nếu cung phu
+0.308	0.322	0.385	thẻ của họ là Từ Vì, bạn nên nói it một chút nhưng phải có khẩu khi
+0.308	0.298	0.385	tự nhiên, không gò bó, y phục phải gon gàng mà chọn lọc và thoải
+0.308	0.278	0.385	mái. Nếu trong cung phu thể là Thiên Phú, có thế bạn phải hơi lài
+0.308	0.254	0.387	nhài một chút, ăn mặc đoan trang, ngọt ngào, hơi thô và lùn một
+0.308	0.234	0.274	chút, thì có thể chiếm được trải tim của người ấy.
+0.349	0.190	0.249	Cung phu thê của người ấy có Thiên Đồng:
+0.346	0.167	0.346	Vẽ co bản, "một nửa kia" giống như con gái bé bỏng của họ.
+0.308	0.146	0.385	Nếu đôi tượng của bạn cung phu thể có Thiên Đông, tốt nhất là cố ra

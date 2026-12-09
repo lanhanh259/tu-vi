@@ -1,0 +1,36 @@
+0.346	0.919	0.346	Nhur trong hinh trin, Ti, Ngo. Mio, Dju la bdn cung thubd
+0.308	0.897	0.385	“thien"， ha cung "Ti Sinh' ， che cung thube "thien' chi vE lac quan tri
+0.308	0.877	0.385	menh, khong biet phien nbo uu siu. Thin, Tust, Siru, Mui lh bon
+0.305	0.854	0.387	cung thube "dia"， la cung "Ti Mf. cic cung thufe "dja" chi vE kho
+0.308	0.832	0.385	tien. Din, Thin, Ti Hoi la bin cung thube "nhin'， la cung "Ti Ma"，
+0.308	0.811	0.277	cung thude "nhin" chi vE bin ba vat vi, djch mi.
+0.346	0.788	0.346	VE phuong dien thiet ke b6 cuc Lip sao, nhu ching ta da biet，
+0.308	0.768	0.387	cin nguyin cia Diiu St l o thitn vin hoc, co lien quan dein dia Ei
+0.308	0.746	0.385	phong thdy. vE lhp luin lh liy Blc Dlu Thilt tinh Lam chdi. Bic Dau
+0.308	0.724	0.385	That tinh trong thitn vin hec lh thufe chbm Dyi Hing tinh, cho nen
+0.305	0.702	0.387	DSu S6 lay Bdc Cuc tinh trong Ti Vi vien Lam "the"， Bdc Diu Thatl
+0.308	0.678	0.385	tinh theo thir tu lh chc sao: Tham Lang, Cu Min, LAc Tin, Van Khdc
+0.305	0.658	0.387	Liem Trinh, VG Khdic, Phs Quln. Tir Vi Dfu S6 lly ching Iim
+0.308	0.636	0.385	"dung".Nhung trin thuc tE, tinh he BSc Dlu co den 9 sao （ciru tinh），
+0.308	0.616	0.385	Rom 7 sa0 hitn vi 2 sno Iin. Hai sao Jn Ih Ti Phu va HGu Bat, Ih hal
+0.308	0.594	0.385	tro tinh. Do hai tro tinh khdng co litn quan din chi df dang bin nen
+0.308	0.571	0.128	tam thoi khong dE cp
+0.349	0.551	0.344	Cic sao trong BAc Diiu That tinh （hie Tham Lang, Ci Mon，
+0.308	0.527	0.387	Woc Ton, Vin Khic, Litm Trinh, Va Khic, Pis Qudn） dua vao
+0.308	0.507	0.385	nguyen the "thien khai" o TL "dj be" o Sinu， "nhin sinh' o Din, mad
+0.313	0.485	0.374	long o chc cung theo thir ty nhu sau: cung Ti （Tham Lang）， cung
+0.313	0.462	0.375	unu （Cu Min）， cung Din （Le T6n）， v.v... Xin thuyet minh tom ta
+0.305	0.441	0.054	nhu sau：
+0.349	0.417	0.344	Thamn Lang o cung Ti l "thien'， cung Ti lh phurong bic thiy：
+0.310	0.399	0.379	Thamn Lang ia mox, tinh thufe thiy. lai o dit Ti Sinh, duong nhier
+0.305	0.374	0.128	goi n6 la sao dho hoa.
+0.346	0.355	0.346	Cur Mon i cung Siru l -dia"， cung Sinu la "kho'， la chi ve
+0.308	0.333	0.385	tien tai. Cu Mon con lh -dm tinh”， cho nin Iic "kho" ma kitim duos
+0.308	0.310	0.110	tien it se co thi phi.
+0.346	0.290	0.346	Loc Ton d cung Din la "nhin"， cung Din lh dat Tu Ma, la chi
+0.308	0.268	0.387	vE bon ba vat va, dich mi. Tuy Lie T6n chi vE tai lfc, lc an, nhung
+0.308	0.247	0.385	roi vio cung "nhan' nen phii dpa vio sie Lam lung vat va cia bain
+0.308	0.226	0.385	thin moi c6 dupc huing h5 con c6 Kinh Duong, Da La gisp cung.
+0.308	0.204	0.185	xem ra cang ting thim kho nhoc.
+0.305	0.148	0.356	* Xin xee thim Nighite cihu Tioh mduh he cia cing tie gh Ngujto Aeh Vi
+0.495	0.120	0.197	TRLNG CRAU TEV DAUSO-TE HOA PHLAI

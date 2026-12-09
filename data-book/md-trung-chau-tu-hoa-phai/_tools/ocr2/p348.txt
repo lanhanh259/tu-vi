@@ -1,0 +1,36 @@
+0.308	0.919	0.387	tọa"; nếu là hai chinh tinh thì gọi là -"song tinh đông cung", nẽu vô
+0.308	0.897	0.390	chính diệu thì gọi là "cung mệnh vô chính diệu", có thế mượn chính
+0.308	0.875	0.359	tinh của đối cung (cung thiên di) làm chính tinh của cung mệnh.
+0.349	0.854	0.346	Như chúng ta đã biết, Tử Vị Đấu Số vận dụng những nguyên
+0.308	0.832	0.387	tắc của Dịch lí Hà Lạc, cho nên 14 chỉnh tinh này, mỗi chính tinh sẽ
+0.308	0.811	0.390	trình hiện tính chất của nó, và có thể chia thành hai loại là âm và
+0.349	0.769	0.346	Các chính tinh thuộc dương tính bao gồm Từ Vì, Thiên Phú,
+0.308	0.746	0.387	Vũ Khúc. Thiên Tướng, Liêm Trính, Thi: Sát, Phá Quản, Tham Lang.
+0.308	0.724	0.387	tức thuộc loại hình mà có thư thường gọi là "Sát Phá Tham". Các
+0.308	0.704	0.387	chính tinh thuộc âm tỉnh thì gôm có Thiên Ca, Thái Dương, Thiên
+0.308	0.684	0.390	Đồng. Thái Ảm, Cự Môn, Thiên Lương, tức thuộc loại hình mà cố
+0.305	0.660	0.256	thư thường gọi là "Co Nguyệt Đồng Lương".
+0.346	0.640	0.349	Người thuộc nhóm dương tỉnh khá chủ động tích cực.
+0.308	0.618	0.387	thường hành động trước khi suy nghĩ, làm việc mau lẹ, hành động
+0.305	0.596	0.390	gan đạ, dễ lấy "cái tôi" làm trung tâm, có đục vọng lãnh đạo người
+0.308	0.576	0.185	khác, đễ thành "chân tiếu nhân".
+0.349	0.552	0.346	Người thuộc nhóm âm tinh, khả yên tình, tiêu cực, suy nghĩ
+0.308	0.530	0.387	nhanh hơn hành động, để tự thỏa măn, không có tham vọng quyền
+0.308	0.508	0.387	lực, sọ ginh vác trích nhiệm, thích nghiên cứu chuyên sâu, dễ thành
+0.308	0.488	0.092	"nguy quân tử".
+0.349	0.465	0.346	Ngoại trừ cách phần loại âm đương, từ góc độ phân loại của
+0.308	0.444	0.385	tâm lí học và quản lí học hiện đại, cản cứ tính chất của 14 chính tinh,
+0.308	0.421	0.144	có thể phân loại như sau:
+0.349	0.401	0.182	(1) Mẫu người có tinh khai sáng:
+0.349	0.379	0.344	Bao gôm các sao Tham Lang, Thát Sát, Liêm Trinh, Phá Quân.
+0.308	0.357	0.387	Mẫu người này có tính chất là làm việc mau lẹ, trực tiếp, không
+0.308	0.335	0.387	quanh co, thiếu tính chịu đựng, cuộc đời nhiều biến động thay đôi
+0.305	0.313	0.313	lớn, bấm sinh có tính ưa mạo hiểm và thích mở đường.
+0.351	0.293	0.177	(2) Mẫu người có tỉnh lánh đạo:
+0.349	0.268	0.344	Bao gôm các sao Từ Vì, Thiên Phù, Vũ Khúc, Thiên Tướng
+0.308	0.247	0.387	Mẫu người này có hành vi động tinh đúng phép, rất có năng lực lĩnh
+0.308	0.226	0.351	đạo, cũng có thể đứng đầu hành động, bẩm sinh là nhà quản lÊ.
+0.351	0.205	0.174	(3) Mẫu người có tính chỉ viện:
+0.349	0.182	0.346	Bao gồm các sao Thái Dương, Cự Môn, Thiên Ca. Mẫu người
+0.308	0.162	0.387	này phần nhiêu là nhiệt tinh, hảo sảng, cời mỏ, rất thích gây ảnh
+0.495	0.120	0.197	TRUNG CHÂU TỪ VI ĐÃU SỐ - TỪ HỒA PHẢI

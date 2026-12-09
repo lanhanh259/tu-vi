@@ -1,0 +1,32 @@
+0.168	0.935	0.341	vo.c thednubc ngoai lep nghiep.
+0.240	0.919	0.601	Fha Quan od Kinh Durong, Da La, Hoa Tinh, Linh Tinh d6ng
+0.168	0.899	0.673	d6. chu vE xult ngoai phan nhieu bi pha tan, thait bai, khong bang
+0.166	0.877	0.677	phat trien o que huong nEu khang se mat cong vo ich, uang phi
+0.166	0.854	0.230	cdng sirc bon ba vat va.
+0.236	0.837	0.609	Pham Pha Quan d cung thien di, xuat ngoai deu chi ve it
+0.164	0.815	0.656	duyen vti ngudi, chi co mruong hop Tir Viva Pha Quan la ngoai le.
+0.236	0.794	0.607	Pha Quan cing khong wa co Van Xuong hay Van Khic hoi
+0.162	0.773	0.680	hop. Ia han si lang thang. Neu Pha Quan co Van Xuong va Vi Khic
+0.162	0.752	0.680	dong thoi hoi chieu, thi cuac song lang bal giang hd, vien du mring
+0.160	0.728	0.205	duong de muru sinh.
+0.232	0.710	0.610	Neu Pha Quan co Liem Trinh via Thien Tuong vay chieu,Bip
+0.160	0.688	0.682	Van Xuong va Van Khiic, thl o noi xa kitim tien bang am nhac hoic
+0.158	0.667	0.103	vin nghe.
+0.228	0.627	0.396	（15） Anh hubng cia chc sao phu, th, aat
+0.226	0.581	0.251	- Vin Xurong, Van Khic
+0.230	0.563	0.544	Gap sao cat thi phat dat, them sat tinh thi thitiu yen on.
+0.230	0.539	0.616	Van Xuong, Van Khic Hba Ki b cung thien di, d noi xa co
+0.156	0.517	0.326	khd nang mat trom, hoac pha tai.
+0.224	0.476	0.191	•TA Phy, Htru BAt
+0.226	0.453	0.390	Ghp seo cht thi chi vE co nhifu tro luyc.
+0.226	0.432	0.620	Them caic sao sAl, hinh, ki. thi trai Lal. se chi ve co tieu nhan
+0.152	0.410	0.324	canh tranh,bi difu titng thi phi.
+0.222	0.368	0.261	•Thien Khoi, Thien Viet
+0.224	0.347	0.622	O noi xa chi vi gap quy nhan phi trg, holc chi vE nhio thich
+0.148	0.323	0.682	iing phang tur. thp qudn cia not xa do nen dln den vitc phat phic.
+0.224	0.300	0.624	Cap cic seo aht, ki, hinh, hao, trai lai sa chi va lam vilc phl
+0.150	0.281	0.263	airc, ndn nhap gia tiuy tuc.
+0.218	0.239	0.218	• U: Ton, Thikn Ma
+0.224	0.214	0.624	GAp aeo cAl, thi b noi xa co the kinh doanh vh tro nen giau co.
+0.148	0.193	0.514	Niu ghp aet tinh, hung tinh thi it duyen vti ngudi.
+0.474	0.148	0.370	TRLFIG CHAA TU VI BAL RO- TAM BOR PHMAI

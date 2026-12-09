@@ -1,0 +1,29 @@
+0.216	0.920	0.565	menh tao, nhat la hoat dong giao te o ben ngoai. Menh tao thuong v.
+0.216	0.895	0.569	di lam vifc o ben ngoai ma phai bon ba vat va, thich hop.cong tsc
+0.216	0.872	0.082	ngoai VU.
+0.279	0.828	0.405	Cung phu the phi Hoa Quyen nhap cung no boc
+0.275	0.807	0.506	Newoi phoi ngau khong tuy tien giao du ban be, ma co chor
+0.216	0.782	0.572	Iura, railt trung thanh voi ban be; nhung cing co canh tranh, co nhieu
+0.216	0.765	0.572	g kien tranh luan voi ban be: dai voi vain die sinh ki gia dinh thi
+0.216	0.742	0.572	khong dupc vira y, nhumng cang c6 thei gainh vic; doi voil anh em ben
+0.216	0.718	0.491	be cta menh tao cing co nhieuy kitn, nhumng van xir su tot.
+0.275	0.673	0.431	Cung phu the phi Hoa Quyin shap cung quan loc：
+0.275	0.652	0.513	Nguoi phdi ngaiu hinh s tich cyc, co hing tfm trdng chi, co
+0.216	0.628	0.572	Irg luc cho su nghitp cia menh too. phim chuyin gi cang wa chiem
+0.216	0.608	0.572	thugng phong, gi0a vo chong thuing xay ra tranh chffp: thich sing
+0.216	0.585	0.572	I6p co nghitp, co the nfm quyitn, tai nang vi ning luc diu co the
+0.216	0.563	0.201	duroc khing dinb..^
+0.275	0.520	0.442	Cung phu the phi Hoa Quyen nhap cung diin trach：
+0.275	0.498	0.509	Ngvol phoi ngiu & nha hay ra oal, ndm quyin, co oke anh
+0.216	0.477	0.569	hucng, ua ra Ienh, nghiem kidc voi con chi. Menh too c thit nho
+0.216	0.453	0.569	ngudl phoi ngau tro gidip mo tiem Lam an, kitm tfen mua tau nha
+0.275	0.387	0.439	Cung phu the phi H6a Quyin nhap cung phic dirc
+0.271	0.363	0.513	Ngubi phoi ngiu co vin su nghitp t0k, cang co the giip
+0.216	0.342	0.569	menh tao phat trien, cha trong hubng thu, vi thf difn co tha tieu xai
+0.216	0.320	0.561	mot khoan tien lon, nhung cing co nang Iuc quan li tai chinh rat sot.
+0.275	0.275	0.435	Cung phu the phi Hoa Quyen nhap cung phu mau：
+0.271	0.253	0.513	Nguoi phoi ngiu co stre anh hubng trong gia dinh cua hai
+0.212	0.232	0.572	ngubi, c nhieu y kitin khong hop voi cha me ctia menh tao, nhung
+0.216	0.212	0.491	vin cur xir phai dao, lai rat quan tam cham lo cho minh tao.
+0.275	0.143	0.275	（3） Cung phu the phi H6a Khoa：
+0.216	0.098	0.152	KHAM THHISN BINGI

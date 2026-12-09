@@ -1,0 +1,33 @@
+0.199	0.938	0.115	-Chu giai：
+0.201	0.916	0.341	Rat ki gip Hoa Tinh, Linh Tinh.
+0.201	0.872	0.234	H6ng Loan, Thien Hi
+0.197	0.848	0.158	- Nguyen vin：
+0.203	0.825	0.608	红鸾守身命，聪明秀丽性温良，天喜命身宫，婚姻早发美姿容.
+0.203	0.803	0.647	Hong Loan thi than menh, thong minh ti le tinh on lueong. Thien Hi
+0.127	0.780	0.444	menh than cung, hon nhan tto phitmi hedung.
+0.199	0.758	0.142	-Dich nghia：
+0.203	0.736	0.649	H6ng Loan thi cung than hay cung menh, chi vE thong
+0.127	0.714	0.725	minh, xinh dep, tinh tinh hien hoa. Thien Hi d cung menh va cung
+0.127	0.691	0.435	than, hon nhan som, dung mao xinh dep.
+0.199	0.669	0.119	-Chi giai：
+0.201	0.648	0.370	Khong co cac sao sat, ki mdi ding.
+0.201	0.600	0.156	-Nguyen vin：
+0.205	0.579	0.261	红鸾六亲位，六亲主有情.
+0.203	0.556	0.432	Hong Loan luc thin wi, luc than chi hiru tinh.
+0.201	0.531	0.142	-Dich nghia：
+0.203	0.511	0.596	Hong Loan d cung luc than, luc than co tinh cam t6t vbi.
+0.201	0.485	0.119	• Chi giai：
+0.205	0.466	0.559	Cac cung phu mau, huynh de la thupc cung luc than.
+0.203	0.416	0.159	- Nguyen van：
+0.207	0.396	0.238	红鸾守迁移，主有外财.
+0.207	0.374	0.400	Hong Loan thi thien di, chi hinu ngoai kai.
+0.203	0.349	0.146	-Dich nghia：
+0.205	0.329	0.504	Hong Loan thi thien di, chi vE co tifn bat ngd.
+0.203	0.305	0.123	- Chi giai：
+0.207	0.284	0.566	Cip Hoa Ki la khong ding: BAp sat tinh thi giam bot.
+0.207	0.237	0.248	Thien Khde Thien Hu
+0.205	0.211	0.165	-Nguyan van：
+0.211	0.190	0.218	哭虚庙旺，遇禄名扬.
+0.211	0.169	0.407	Khat Hee mitu. cuong. ngf l6c danh dieong.
+0.477	0.111	0.388	TRUNG CHAU TO VIBAU SO-TAM HOF PHAI
+0.138	0.096	0.043	62

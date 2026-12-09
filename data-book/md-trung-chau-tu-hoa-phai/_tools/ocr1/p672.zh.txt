@@ -1,0 +1,35 @@
+0.216	0.920	0.572	cia dai van chi ve se co benh tat, nhung muon biet hic nao xay ra
+0.216	0.898	0.572	vin de ve co the hay tam li, thi phai tra cac cung han Iuru nien （win
+0.216	0.877	0.275	de nay ching ta se tim hicu sau）.
+0.275	0.823	0.513	Vin dyng tuir hoa ding phep, moi phat huy that sy cing dyng
+0.216	0.802	0.569	cia Tir Vi Diu St. Nam virmng co che ti hba d menh ban nguyen cuc，
+0.216	0.778	0.572	dai van, va luru nien moi goi la "thin toan". Thuing thubng tt hda
+0.212	0.757	0.576	nhap cac cung tam phuong ta chinh cia nguyen cuc, dai van, va luu
+0.212	0.733	0.572	nien, thi menh bin moi c6 "4ong co". NEu tir hoa khong o trong cac
+0.216	0.712	0.569	cung tam phuong tir chinh, thi chn phai co su va cham v6i ti hoa，
+0.216	0.690	0.572	nirec ia tt hoa ［nam sinh］ gip tir hon idai vinj hotec tur h6a Thunu nienl
+0.216	0.667	0.569	trong cang mot cung, holc d ddi cung hay giap cung, v.v..， mdi oo
+0.216	0.645	0.305	imng nghifm trong cudc sding thue te.
+0.271	0.623	0.513	Vi du. Liem Trinh Hon Loe Inam sinh） cia nguyin cuc sip
+0.216	0.602	0.569	Tham Lang H6a Ki ［dai van］ o cung Ti hode Hol: holc Lsem Trinh
+0.212	0.580	0.572	Hon Ki ［nam sinh］ cla nguyen cuc gap Iuu nien khsen Liem Trinh lei
+0.216	0.558	0.569	Hoa Loc Tluru nifn）； nhomg hifn taong nay si tmg nghifm trong cufc
+0.216	0.537	0.572	sding thuc t. Lal vidu. neu phi Hoa Ki nhgp cung phu mlu va xung
+0.216	0.512	0.569	cung tat ach, tim xem phi Hoa Khoa nhGp cung ndo, thi co thve doin
+0.212	0.490	0.572	c gip duoe luong y quy nhan hay khong. Nhung nfu sao HGa Ki
+0.216	0.467	0.361	IGn hon sao Hoa Khoa, thi vin de se xfu di.
+0.271	0.443	0.513	Hung tinh cang tuong tw, trong tinh hudng khong. c su kich
+0.216	0.423	0.569	thich tir ben ngoai, hung tinh khong the sinh ra Iuc pha hoai gibing
+0.212	0.400	0.494	nhur min dst duoi dat, khong dung phai thi khong phat no.
+0.487	0.380	0.026	水
+0.271	0.348	0.513	Trong Tir Vi DSu St, chc sao c dong co manh me la That Sit.
+0.216	0.325	0.569	Phd Qusn, Tham Lang, Kinh Duong, Da La. Cin H6a Loc l ding co
+0.212	0.305	0.572	vi duc vong nay sinh tu nhien tir g niem trong long. Vi viy: dimg tir
+0.212	0.282	0.572	quan diem triet hoc ve gis tri nhan sinh de xem xet, khong cach nao
+0.212	0.258	0.572	ding Hoa Loc de phan doan cat, hung: tinh hinh tGt hay x fu cia no
+0.212	0.235	0.361	toin bo quy kit o cung c6 H6a Ki bay vio.
+0.271	0.215	0.513	Vi tien, cho men ching ta phai lam vifc. Tien chinh la nguyen
+0.216	0.192	0.569	dong Jurc cia duc vong, trong T Vi Dsu s6, do chinh la H6a Lic. Vi
+0.212	0.170	0.572	mudn co ban khac gibi de giao du, cho nen ching ta se nghi ckch de
+0.212	0.148	0.572	liam quen, ding co khitn ching ta nghi cich Iam quen ban khbc gioi
+0.216	0.100	0.152	KHAM THIEN BI NGI

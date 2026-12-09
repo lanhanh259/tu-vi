@@ -1,0 +1,38 @@
+0.216	0.918	0.572	nguyin cuc: con y nghia cia cufc tuong giao gita Ti Vi voi Pha
+0.216	0.897	0.572	Quan la chi ra nhing nhan 16 nao ma Tir Vi trb thanh nguoi phoi
+0.216	0.877	0.572	ngiu cia Pha Quan? Vi bieu hien be ngoai. hinh tuong, ca tinh, hay
+0.216	0.853	0.572	phong cach lam viec? Thuc ra nhing nhan t6 nay deu ding. NGu
+0.216	0.832	0.572	ching ta mang y tuong "hinh phu" cia Tir Vi gin cho nguoi phoi
+0.216	0.808	0.572	ngati thi se khong diing voi thuc tt, vi rot cufc nhimg mieu ta ve
+0.216	0.787	0.572	ngubi phoi ngiu nhu vay la dimg tir goc d6 cia menh tgo ma dua ra
+0.216	0.765	0.576	nhan dinh, no chi co y nghia so sdnh va tuong doi ma thoi. Du cung
+0.216	0.742	0.572	phu the co Hoa Quyien, Vin Xuong, thi menh tao vin co tac phong
+0.216	0.720	0.572	rat qua quyat, co nghe chuyen mon, co khi chat; va tinh cam cia hai
+0.216	0.698	0.572	ngubi si phat tridhn rit nhanh chong nhumg neu ching ta khong xet
+0.216	0.675	0.572	din hifn tugng ti hoa Ican cungl, thi khong cach nio lujn giai sau
+0.216	0.653	0.494	hon dugc, ma chi co the dura ra phan doin so luoe be ngoai.
+0.275	0.630	0.513	Vi du nhu can cung phu the phi Hoa Ki nhap cung menh，
+0.216	0.608	0.572	holc cung phu the tu H6a Ki hay tu Hba Quyitn... "Tieu chuin”
+0.216	0.587	0.572	dofn menh. co thd dimg lai trurde hic Jufn vi anh hurdng cia tie hoa
+0.216	0.565	0.572	［can gungl adi vdi menh tao, nhung "tieu chudin" dodn menh cang co
+0.219	0.543	0.569	the tinh tE hon aau kii phoi.hop voi hitn tuong t hon （can cungi.
+0.219	0.522	0.569	"Tieu. chudin" ae tim hifu menh bin cang c6 the dirng lal d "thdy
+0.216	0.498	0.572	suong hinh phu" mang tinh khai quat cia 14 chinh tinh d cung
+0.216	0.477	0.572	menh. Vi du nhu chi can ci cung phu the co Tir Vi lh co the dodn ra
+0.216	0.455	0.572	menh chi ton trong vh dbi xir tst voi ngubi phoi nghu, chuyfn gi
+0.216	0.432	0.572	cing t6n vinh “ngubi ay"： nhung khong the chi can cir vio Tir Vima
+0.216	0.408	0.572	suy dodn dugc "nguoi iy" xem "mfnh chur la no bic, li ngubi phuc
+0.216	0.387	0.572	dich cua minh, la "menh chi" cho "nguii ay" dja vi giong nhur de
+0.216	0.365	0.572	tinh Tir Vi. Do "ngubi ty" cang c menh ban cia rieng ho （bao giom
+0.216	0.342	0.572	ch tinh, muc dich mhan sinh, nghie nghitp. so tnvong v.v..），cho nen
+0.219	0.323	0.569	"'nguoi sy"' khong nhat dinh se tep nhan dia vi ma "menh chir da
+0.219	0.300	0.569	cho "nguoi Sy". Cho nen ciin phal xem xet phoi hop voi cung phic
+0.219	0.278	0.569	dtke dE dura ra lusn dodn cuoi cing ve tinh hinh hai ngudi sding vfi
+0.216	0.255	0.572	nhau. Con moi thir ma "ngudl ay" doi xir voi "menh chur, bao gom
+0.219	0.235	0.565	thai do gay anh hurong dEn cuoc doi gia dinh, sur nghiep, suirc khbe，
+0.216	0.213	0.572	v.v..cia menh chi, tat ca diu phai nghien ciru tim hiftu tir hifn
+0.219	0.190	0.569	tuong can cung phu the dan phat tie hoa. Neu khong, ban chi co the
+0.219	0.167	0.312	luan doan mot cach khai quat ma thoi.
+0.275	0.147	0.513	NEu chi can cir cung phu the co Tir Vi, thi khong cich nao
+0.216	0.098	0.033	670
+0.487	0.102	0.301	TRUNG CHAU TE VI DAU SO-TU HOA PHAI

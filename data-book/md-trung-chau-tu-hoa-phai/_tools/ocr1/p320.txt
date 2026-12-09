@@ -1,0 +1,41 @@
+0.279	0.920	0.509	Nếu cung phụ mấu không có sao Hóa Kị [năm sinh], là tự
+0.216	0.897	0.361	xung cơ thể, là ý tượng: sức khỏe không tốt.
+0.279	0.877	0.506	Cung phụ mẫu phi Hóa Kị nhập cung tật ách có sao Hóa Kị
+0.216	0.853	0.572	[năm sinh] tọa thủ, chủ về cha dễ phát đạt. Cung tật ách là cung vi
+0.216	0.828	0.572	phúc đức của cung nô bộc, là ý tượng: không được hợp tác với người
+0.216	0.808	0.572	khác, chi thích hợp công việc mang tinh kĩ thuật cơ thể (kĩ năng thể
+0.216	0.787	0.052	thao).
+0.275	0.765	0.513	Nếu cung tật ách không có sao Hóa Kị [năm sinh], chủ vẽ dễ
+0.216	0.740	0.405	thừa hưởng gene di truyền không tốt của cha mẹ.
+0.275	0.698	0.498	(4) Ý nghĩa của Nghịch Thủy Kị nhập cung thiên địa nhân:
+0.275	0.677	0.513	Nghịch Thủy Kị là một hình thái phi hóa trong Phi tinh kì phố.
+0.216	0.655	0.572	Phi hóa tượng của cung số "2" và "5", về cơ bản là liên quan đến
+0.216	0.623	0.572	*hác (nhên b, nh), chách chố a gh ích Thùy Kỹ ản ghư nhấc , nhưn đ cung
+0.216	0.612	0.509	khác nhau, nên ấn chứa ý tượng cũng có chỗ khác nhau.
+0.216	0.588	0.550	chúng ta lấy nguyên tắc thiên địa nhân để thảo luận (xem hình 17).
+0.219	0.537	0.033	NHIse
+0.361	0.535	0.045	THIÊN
+0.468	0.542	0.067	NOO DIA
+0.602	0.544	0.090	M0я NHUN
+0.740	0.548	0.041	THÂN
+0.327	0.492	0.033	THIN
+0.751	0.492	0.030	DAU
+0.323	0.437	0.037	MÃO
+0.743	0.437	0.037	TUẤT
+0.219	0.425	0.037	THIẾN
+0.651	0.423	0.026	DIA
+0.331	0.378	0.030	DẢN
+0.219	0.367	0.037	NHÂN
+0.364	0.367	0.030	DIA
+0.468	0.373	0.082	sw TatN
+0.651	0.367	0.037	NHAN
+0.480	0.322	0.048	H. 17
+0.279	0.277	0.509	Nghịch Thủy Kị lấy "tài" (tiên bạc) làm chủ, cho nên phải lấy|
+0.212	0.252	0.572	bốn cung Thin, Tuất, Sửu, Mùi làm tu, nó phát cũng sẽ lâu dài.
+0.216	0.232	0.506	Nhưng đất "Tứ Khố" là cung vị "mắc nợ", vì vậy phải vất và.
+0.275	0.207	0.513	Nghịch Thủy Kị ở cung vị "nhân", là cát lợi, nhưng phải vất
+0.216	0.185	0.572	vả bôn ba. Nếu ở Dân, Thân, Tị. Hợi, mà là cung mệnh, cung vị
+0.216	0.163	0.572	"nhân" nháy cách ba ô, nhập cung phu thê, là rơi vào cung vị
+0.216	0.142	0.572	"thiên", là chủ về hưởng thụ; nhưng "nhất chứa tam", tức một bên
+0.216	0.098	0.152	KHÂM THIÊN BỈ NGHI
+0.751	0.090	0.030	321

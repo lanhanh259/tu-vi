@@ -1,0 +1,34 @@
+0.305	0.919	0.169	diu, ma cing khing qus kim，
+0.346	0.897	0.287	3. Lic va Quyen ding cung &t xip hang dimg diu，
+0.346	0.875	0.333	4. Khoa chi vE thanh tich binh dn, chc min deu trung binh.
+0.346	0.833	0.351	Cung quan lic phi Hia Lic nhap cung phu miu hoic nhip
+0.305	0.810	0.392	cung tam phuong tir chinh cia no, la g tuyng: thong minh, thanh tich
+0.305	0.790	0.231	tot, nhumng khong nhst dinh la ding diu
+0.346	0.768	0.351	Cung guan Wic phi Hba Quyin nhip cung phu miu hofs
+0.305	0.744	0.392	nhup cung tam phuong tu chinh cua no, la y tuong: rat co cong hoc
+0.308	0.724	0.272	hanh, nhung cing khing nhit dinh l aimg diu，
+0.346	0.702	0.351	Cung quan I/c phi Hoa Lie va phi H6a Quyin dong thoi phi
+0.308	0.682	0.390	nhap cung phu mbu hoke cung tam phuong n chinh cia no, nihat
+0.305	0.658	0.103	dinh l ding dsu
+0.346	0.638	0.351	Cung quan Ic phi H6e Khoa nhAp cung phy mbu hole cung
+0.305	0.614	0.392	tam phuong tu chinh cua no, la y tuong: thong minh nhung khong
+0.308	0.593	0.390	c6 cong hoc tap, thanh tich trung binh, chc mon deu tren diem trung
+0.305	0.574	0.031	binh.
+0.346	0.551	0.351	Cung quan Ic phi Hoa Ki nhip cung phu mlu hojc cung
+0.305	0.529	0.392	tam phuong th chinh cia n6, lh y tuong: khbng thich hoc hanh, bi
+0.305	0.505	0.123	dong, thanh tich kem.
+0.344	0.487	0.354	Neu cung phu mlu hole cung tam phuong tir chinh cia no
+0.305	0.463	0.138	co t hoa, thi luan rieng.
+0.346	0.421	0.210	6.2.2. Xem thi cir c6 dju hay khong
+0.346	0.379	0.351	Xem thi cir co diu khing, phai xem phi cung hoo turgng cia
+0.308	0.357	0.390	cung quan Ic （dei vin）， ngoii ra xem thim cung quan ioc cia lunu
+0.305	0.337	0.031	nien，
+0.346	0.313	0.351	Trude tien xem cung quan loc cua Cai vin phi Hoa Loc, phi
+0.305	0.293	0.392	Hoa Quyen, phi H6a Khoa co nihip tuyEn "minh di™ hay tuyen "phu
+0.305	0.273	0.323	tat"cia nam thi air hay khing, co nhjp thi co the thi dju.
+0.346	0.249	0.349	Roi xem cung quan Ifc cia luru nien phi Hoa Loc, phi H6a
+0.308	0.229	0.387	Quyen phi Hba Khoa co chitu cung menh cia nguyin cuc hay cung
+0.308	0.205	0.297	dien trach cia nguyin cuc hay khong co thi thi Cju.
+0.346	0.185	0.349	Cung quan Ioc cia luru nitn phi H6a Lic. phi H6a QuyEn, phi
+0.308	0.165	0.387	Hoa Khoa nhip cung tit ach va chits cung phu mau, cing c6 the se
+0.669	0.113	0.021	639

@@ -1,0 +1,38 @@
+0.268	0.920	0.520	- "Nội nhân" (nhân tố bên trong): tức nội tạng của cơ thế bị
+0.208	0.895	0.580	thương tốn do những nguyên nhân nào đó, khiến khí huyết âm
+0.208	0.873	0.580	dương mất điều hòa, chức năng mất bình thường mà sinh ra bệnh
+0.208	0.852	0.033	tật.
+0.268	0.830	0.524	- "Ngoại cảm" (cảm nhiễm các nhân tố gây bệnh ở bên ngoài):
+0.208	0.808	0.584	tức từ bên ngoài vào, theo cơ nhục hoặc miệng mũi mà xâm nhập cơ
+0.208	0.783	0.204	thể, mà gây ra bệnh tật.
+0.268	0.762	0.524	- Không phải do nhân tố bên trong lẫn bên ngoài: tức do đao
+0.208	0.740	0.580	thương, máy móc, côn trùng (rắn), tai nạn nghề nghiệp gây ra bệnh
+0.208	0.717	0.584	tật; ngoài ra, con do hành vi cá nhân mà gây ra nguy hại như hút
+0.212	0.695	0.524	thuốc, sử dụng ma túy, tập quán sống không lành mạnh, v.v...
+0.268	0.675	0.524	Mệnh tạo bấm sinh đã có dị tật tiên thiên, rõ ràng chắng
+0.212	0.652	0.580	thuộc ba nhóm bệnh kể trên; đã như vậy, đứng ở lệp trường mệnh lí.
+0.212	0.628	0.580	đương nhiên phải xem xét về phương diện "di truyền đột biến" hoặc
+0.212	0.608	0.580	"bản chất cơ thể tiên thiên", mới có thể tìm ra lời giải đáp chính xác
+0.212	0.587	0.115	theo mệnh li.
+0.268	0.562	0.524	Luận đoán về bệnh tật, thủ pháp của các phái không thống
+0.212	0.542	0.580	nhất, không có phép tắc nhất định, nhưng nói chung đêu phải dùng
+0.212	0.517	0.580	cung tật ách. Theo Khâm Thiên môn, khi cung tật ách xem không ra
+0.212	0.495	0.580	bệnh chứng thì phải xem kèm cung nô bộc. Ngoài ra, phảm là bệnh
+0.212	0.473	0.580	tật có liên quan đến thể chất tiên thiên, một số học giá Tam Hợp phái
+0.212	0.450	0.580	cho răng, cung thân là cung quan sát quan trọng. Nhưng theo Khâm
+0.216	0.427	0.576	Thiên môn, bất luận là quan sát cung nào, các tinh-diệu chi là thủy
+0.216	0.405	0.576	tượng của bệnh nguyên, vẫn cần phải có chìa khóa mở một mã, khỏi
+0.216	0.382	0.550	động thủy tượng của bệnh nguyên mới là mấu chốt của căn bệnh.
+0.275	0.360	0.517	Luận đoán bệnh tật, về nguyên tắc, trước tiên nên quan sát
+0.216	0.337	0.580	tượng rồi xem lí khí như thế nào. Trong trường hợp này, cung mệnh
+0.216	0.315	0.580	ở Tỉ là cung vị "thiên", cung phụ mẫu ở Sửu là cung vị "dịa", cung
+0.216	0.295	0.580	phúc đức ở Dăn là cung vị "nhân". Theo Khâm Thiên môn, trong
+0.219	0.272	0.572	mệnh bàn có ba cung, đó là cung phúc đức, cung phụ mẫu, và cung
+0.219	0.250	0.572	mệnh, được gọi là "cung vị nhân quả ba đời", có liên quan đến các
+0.216	0.227	0.230	loại quả báo của đời trước.
+0.275	0.205	0.520	Cung phúc đức phi Hóa Kị nhập cung phụ mẫu hoặc nhập
+0.216	0.182	0.580	cung mệnh; hoặc cung phụ mẫu phi Hóa Kị nhập cung mệnh, đêu
+0.219	0.162	0.572	xem là có "tai ương đời trước để lại" (nói theo ngôn ngữ hiện đại là
+0.219	0.138	0.576	bị dị tật hay mắc bệnh bấm sinh do di truyền), vì cung phúc đức là
+0.219	0.092	0.030	500
+0.498	0.095	0.297	TRUNG CHÂU TỪ VI ĐẦU SỐ - TẾ HÓA PHẢI

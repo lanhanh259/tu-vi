@@ -1,0 +1,37 @@
+0.305	0.919	0.387	hitu ki ban se thay chi li cia no. Thuc ra, day la tri tue cia bac tien
+0.308	0.897	0.385	thanh thoi ci dai duoe truyin thira di gin ngin nim, la nihing kitin
+0.305	0.877	0.085	vin d& xua ca
+0.349	0.854	0.344	NEu cung diin trach Bh duong, viy cung no boe la am （di
+0.305	0.833	0.387	nghich chifu kim d6ng h6 la habng duong tinh, am nam duong ni
+0.308	0.811	0.385	ia hurbng duong tinh, cin duong nom im ni Bh huong am tinh）.
+0.308	0.790	0.385	Nhumg di thufn chifu kim d5ng ho thing thuing duoc xem la ving
+0.308	0.766	0.385	ruin hoin duong tinh, vi no lh thong l no ring, la thc nghitp o phin
+0.308	0.746	0.385	ngoti co the （tir ngoii vho trong）， cin di nghich chifu kim dong ho
+0.308	0.726	0.385	vong tufin hotn &m tinh, thuing thubng the nghitp o phin trong co
+0.308	0.704	0.382	the （ti trong ra ngoki）. Cin duong nam &m ni hop thhi cvc, IEy
+0.308	0.682	0.385	durong Lamr chi dpo cho nin co hudng im tinh, im nam duong no
+0.308	0.658	0.354	hop thAi cuc, Liy am Him chi dao chio nkn co hubrg duong tinh.
+0.349	0.638	0.344	Cung no boe lh am, lly gbe d6 kitin vin tri thire de nol, d6 la
+0.308	0.614	0.385	chura trail qua su tiu hoa hip tha, tic lh cin chura trai qua su suy
+0.308	0.594	0.385	nghi chon Ioe dE dua ra vin dung. Cin cic sao o cung dien trach li
+0.308	0.571	0.382	ds tral qua qus trinh hoc tip, tieu hoa hiip thu o cung quan Ic mal
+0.308	0.551	0.382	dih cung difn trach. Tic la tnd tuf" ds tral qun qud trinh toi ren，
+0.308	0.527	0.385	cung no bfc Ih tri thdkc co tinh iin, con cung diin trach lh crf tut co
+0.308	0.505	0.385	tinh hien, do lh li le phoi doi im duong cia cung no boc va cung diin
+0.349	0.461	0.341	Con Nic cung ditn trach phbi doi vol cung phu miu thi no lal
+0.308	0.439	0.385	1h am, tai sao？ （Viin de niy ching ta se tim o sau）. Trong Bsc phai Tir
+0.308	0.416	0.382	Vi DSu S6, thuyet cung dai ing cing khd quan trong: Lay thuyet amy
+0.308	0.396	0.385	duong trong ngoli, the dung, hole doi img dE lufn gisi chc cung la
+0.308	0.372	0.385	rit hop Ii. Liy cung huynh de va cung ns bfe lim vi du, cung huynh
+0.308	0.350	0.382	de la anh em co quan he huyet thding voi minh tpo, cin cung no bex
+0.308	0.328	0.382	ha dai ching noi chung: cung huynih de lh thin nihin da biet ra, con
+0.308	0.308	0.385	cung ni bGx ih thay. la ban, la ngubi lim cing cho minh, nbi chung
+0.308	0.286	0.382	deu khong bitt ri. Theo thuyet im duong, nhimg gi ming lung
+0.310	0.268	0.379	khong ro rang thigoi la"am'.con nhimg gi l6 no va de thiy thi goi l
+0.308	0.242	0.382	"duong". Nhumng lic phin bift o gbe d5 binh tit co tinh hiten, cung
+0.308	0.221	0.385	no bic la beinh tst mna minh tzo cim nhjn dups, da bitt hay 16 ri, cho
+0.308	0.199	0.385	ren la "duong : con cung huynh de lia cung vi quan Iic （cung vi khi
+0.310	0.178	0.382	s5） cia cung tit ich cho nin lh "am"， d5 la vi no chi huing "the
+0.308	0.155	0.382	chat cia menh tao. Da bin vE im duong, vay ching ta cing phal
+0.308	0.114	0.077	THIE×COLEAN
+0.664	0.108	0.023	269

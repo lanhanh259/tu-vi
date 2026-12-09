@@ -1,0 +1,38 @@
+0.216	0.920	0.576	duong kien thic t6t hon truong hop sao Hoa Khoa toa thi cung
+0.216	0.898	0.056	menh.
+0.271	0.875	0.517	（3） Vi H6a Khoa chi ve binh hoa, vimg chic; trwong hop H6a
+0.216	0.855	0.572	Khoa d cung tiat ach la dai bieu cho noi sau tham nhat trong tam hon，
+0.216	0.833	0.572	Ia chi ve tam trang mimg gisn buin vui cia menh tao co bien d6
+0.216	0.812	0.576	khong qua lom, it nhat ve bieu hifn Ja nhur vay: cing khong di dang
+0.216	0.787	0.576	noi gian hay vui mimg qua dang, so voi nguoi binh thuong La thicn
+0.216	0.767	0.104	ning li tinh.
+0.271	0.745	0.520	（4） NEu trong cung tat ach thay Hoa Khoa, la noi sau thim
+0.216	0.722	0.576	nhat trong tam hon khong chira dieu gi do bain, cach suy nghi khong
+0.216	0.700	0.572	hop trao luu, thifu thiet thuc. Cang vi luc tac dong cia H6a Khoa la
+0.216	0.677	0.576	hop li noa nen menh too lam viec co lop lang ro rang, la nihan vat
+0.216	0.657	0.204	thuoc loal chan quan tit.
+0.271	0.635	0.517	（5） Cung tat ach tuong tu nhu "nha kho lom" chia dug su
+0.216	0.612	0.572	vit, do d6 nfu mang H6a Khoa dit vho d6 thi binh thuong menh teo
+0.216	0.588	0.572	khd thiiy duge lurc tac ding cia Hoa Khoa, vi viy khd phat huy mot
+0.216	0.568	0.572	chch hiu hieu tri thire cia ho. Nhung rot cuoc Hoa Khoa vin Ia cha
+0.216	0.543	0.576	ve "tng lye"， luc cung menh cia dai van trang dhep voi cung tot ach
+0.216	0.522	0.572	cla nguyin cuc. hode tr hoa ［del vin/ khol dong H6a Khoa ［nam
+0.216	0.500	0.494	sinh｝， thuong thuimg la ldc menh tao cong thanh danh toai.
+0.271	0.478	0.520	（6） Cang cing mot li, cung tat ich tuy la "ngi cung". nhug
+0.216	0.455	0.572	Hoa Khoa d cung chi vt "ting chto"， cho nen, neu gip chuyin se
+0.216	0.433	0.576	kho thiy quy nhan va tro luc, cach hoa giai hung ach la o tri tue cia
+0.216	0.412	0.576	menh tao: ngubi nay hinh dong theo li tinh （menh tao co I0i suy nghi
+0.216	0.388	0.513	rait logic, nhumng thanh tuu vit hoc vin lai khong dugc t6t ldm），
+0.268	0.367	0.520	（7） Tep theo y cia dietu （5） va （6）. vi Hoa Khoa khong chu ve
+0.212	0.345	0.580	mau le, khong yen dinh, bit an, cho nen diy, lic Iue tdc dong cia
+0.212	0.323	0.576	H6a Khoa dugc khoi dong se khong giong nhu Hoa Loc hay H6a
+0.216	0.302	0.572	Quyin & cung tat ach la lam thay dsi nhanh chong, mi cufe doi cia
+0.216	0.280	0.383	menh tao se ngam chuytn bitin, tir tir thay doi.
+0.271	0.258	0.517	（8） Luan ve tha chat, vi cung tit ach con chi ve toan bo co tht，
+0.212	0.235	0.576	nen truing hop co Hoa Khoa co the luan giai: sirc khde it khi.c6 van
+0.216	0.213	0.572	de. Cing trong dieu kien nay, menh tao co voc dang khong qud gay
+0.212	0.190	0.294	hoic qua map, than hinh vira phai.
+0.268	0.168	0.520	（9） Cung tst ach la cung vi khi s6 （cung vi quan I6c） cia cung
+0.216	0.147	0.572	dien trach, nguori co H6a Khoa o cung tat ach, thuong thuong sau
+0.212	0.098	0.033	194
+0.491	0.102	0.297	TRLNG CHAU TUMI DAL SO-TU HOA PHAT

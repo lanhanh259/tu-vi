@@ -1,0 +1,28 @@
+0.275	0.918	0.517	Lic lap menh ban nay （39 tuoi） vin con nhieu dan ong theo
+0.212	0.895	0.584	duoi nang, nhung nang chi yeu ong chi, ma ong chu lai khong co
+0.212	0.873	0.580	nhieu tien, dien mao cang khong dep, hon nira di ket hon. Theo
+0.212	0.850	0.335	menh Ii Diu S6 phai giai thich the nao？
+0.216	0.808	0.071	OUAYLOC
+0.468	0.810	0.100	NOO THIEN OA
+0.747	0.812	0.037	THAN
+0.368	0.753	0.052	nieekie
+0.219	0.628	0.063	HCCDUG
+0.320	0.632	0.041	MAO
+0.651	0.628	0.037	TUN
+0.747	0.632	0.037	TUAT
+0.216	0.542	0.063	HIUMAU
+0.625	0.535	0.082	"78
+0.480	0.448	0.048	H.69
+0.275	0.403	0.517	Menh bin cia nir minh tgo co mot s6 dlc tinh nhu liet ke
+0.212	0.380	0.089	durdi day：
+0.271	0.357	0.520	• Ba cung minh, tat, phuc deu xung cung phu the cua nguyen
+0.212	0.335	0.539	cuc, tuong trung cho tinh cach vSn khong xem trong danh phin.
+0.275	0.313	0.517	• NGr minh tao khong bai xich chuyin nam nir giao du, tuy
+0.212	0.290	0.580	trinh do hoc vin khong thap, nhung nang khong bi quan niem xi hoi
+0.216	0.268	0.576	hosc Je giso troi bupc, chi can hanh phtic trong chuyen g6i chan, con
+0.216	0.247	0.156	Iai deu la thir yeu.
+0.275	0.223	0.517	• Ban than khong lo lang chuyen tien bac, co nang luc lam
+0.219	0.203	0.569	vifc, cube sting tur lap tu tac, khong dua vao dan ong chp duing，
+0.223	0.185	0.264	thubc mlu phu nir thoi dai mGi.
+0.286	0.137	0.506	Vin cs vit bo quan niem xi hoi va lE giso, phan tich o gbc do
+0.227	0.098	0.033	804

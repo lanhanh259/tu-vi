@@ -1,0 +1,53 @@
+0.228	0.938	0.138	• Dich nghia：
+0.228	0.918	0.642	Thien Lurong Vin Xurong d cung mieu nuong, dia vi den bae
+0.150	0.896	0.127	DaiCuog.
+0.226	0.874	0.115	- Chi gisi：
+0.228	0.853	0.640	Ngoai trir ben cung Ti, Than, Hoi. Dau, con lai deu mieu
+0.150	0.835	0.719	vrong， "Dai Curong" nic langr su. Day la noi ch the sang quy thanh
+0.148	0.808	0.320	cao.nhumg khong chi vE phi.
+0.220	0.765	0.158	•Nguyen van：
+0.224	0.743	0.279	天粱加吉业迁穆，巨商高实。
+0.222	0.721	0.511	Thien Lumg gin cat toa thiln di. cu thirong cao thuc.
+0.217	0.698	0.143	• Dich nghia：
+0.219	0.677	0.649	Thien Lurong tpa thi cung thien di, co them sao cat, la thuong
+0.140	0.652	0.150	hin gtau co.
+0.214	0.631	0.119	•Chi gisi：
+0.217	0.609	0.653	Thien Luong thi cung menh khong chi ve phi, neu thi cung
+0.140	0.586	0.405	thden di Lai co thf phrd. （Xem hinh 206）
+0.140	0.543	0.086	防閘認
+0.294	0.544	0.018	n
+0.456	0.543	0.041	NQ0
+0.520	0.544	0.049	HUMA
+0.645	0.546	0.037	Mu
+0.686	0.546	0.090	THUc DUC
+0.811	0.547	0.053	THAN
+0.690	0.534	0.146	TAkR Ce bimh （Khoa）
+0.324	0.519	0.053	Lo Tir
+0.688	0.521	0.136	TaA Am Binh （L.de）
+0.324	0.507	0.045	Ta Po
+0.688	0.508	0.068	Linh Tinh
+0.688	0.496	0.057	How bet
+0.269	0.475	0.043	TMTN
+0.322	0.470	0.470	Nen mtinh sinh ait Tuf, nety 16. thang 3. PBegcn
+0.828	0.475	0.037	DAU
+0.324	0.456	0.115	mmn Dinh Sdu
+0.690	0.449	0.109	Them Laeg hinh
+0.136	0.406	0.057	電爾
+0.269	0.405	0.043	MAO
+0.694	0.404	0.080	AVNGHISP
+0.819	0.405	0.047	TUAT
+0.694	0.392	0.078	Ce M&mhtm
+0.271	0.336	0.039	DAN
+0.318	0.334	0.076	TAT ACH
+0.456	0.334	0.125	SOU THLRB
+0.655	0.334	0.124	T CIAO HON
+0.830	0.334	0.037	HOI
+0.505	0.323	0.123	Tll Lewg mnide
+0.692	0.323	0.121	Titte Tetay Aink
+0.505	0.309	0.076	VinXusong
+0.454	0.254	0.086	H.206
+0.203	0.206	0.164	•Nguytn vin：
+0.207	0.183	0.267	天最天马，均人飄蕙風決。
+0.207	0.160	0.546	Thattn Laeong Thikn MA, wi nhln phitu ding phong lirs.
+0.476	0.105	0.396	TRUNAG CHAU TO N BAU BG•TAM NOT PRAI
+0.119	0.096	0.043	$70

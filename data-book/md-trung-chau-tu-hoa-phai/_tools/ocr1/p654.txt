@@ -1,0 +1,37 @@
+0.212	0.922	0.071	mà thôi.
+0.268	0.900	0.520	(2) Kẽ đến, vận dụng Khâm Thiên môn để luận đoán bất cử
+0.212	0.878	0.576	vấn đề gì, vẽ nguyên tắc, căn phải căn cứ ba yếu tố "cung, sao, tứ
+0.208	0.857	0.580	hóa" hợp thành nhất thế để giải mệnh bàn. Đây là khái niệm tối cơ
+0.212	0.835	0.041	bán.
+0.271	0.812	0.517	Dưới đây xin dùng mệnh bàn kể trên để thuyết minh nguyên
+0.212	0.792	0.457	tắc vận dụng "cung, sao, tử hóa" trong việc luận đoán:
+0.271	0.745	0.290	(1) Trước tiên luận về mệnh cách: |
+0.271	0.723	0.517	Cung mệnh có Thái Dương. Thái Âm Hóa Quyền (năm sinh]
+0.216	0.702	0.572	đông độ với Thiên Khôi, Linh Tinh; can cung là Ất khiến Thái Âm tự
+0.212	0.678	0.572	Hóa Kị; đối cung (thiên di) có Văn Xương. Văn Khúc và Thiên Việt.
+0.212	0.657	0.580	Vì Thái Dương. Thái Âm là sao động, lại ở cung Sữu là Mộ địa, là ý
+0.212	0.635	0.580	tượng: cuộc đời khó được thanh nhàn, thường vì cuộc sống hoặc li
+0.212	0.610	0.576	tưởng mà phải vất và. Còn bản cung và đổi cung có Thiên Khỏi.
+0.216	0.588	0.572	Thiên Việt là tọa có quý nhân, hướng có quý nhân, có thế được quý
+0.216	0.567	0.572	nhân tương trợ, nhất là được phái nữ trợ giúp; hơn nữa, Văn Xương.
+0.216	0.545	0.572	Văn Khúc là sao tài hoa, là ý tượng: đễ được người khác trọng dụng.
+0.216	0.522	0.572	Ngoài ra, cung mệnh có Thái Ảm Hóa Quyền [năm sinh] còn tự Hóa)
+0.216	0.498	0.572	Ki, là ý tượng: người này cá tính nóng vội, ý thức chủ quan khá
+0.212	0.477	0.576	nặng. nhưng may mà ở cung tật ách của nguyên cục có Hữu Bật Hóa
+0.216	0.455	0.569	Khoa (năm sinh] điều chỉnh, vi vậy không đến nỗi bất chấp lí lẻ.
+0.216	0.433	0.572	nhưng có Linh Tinh chủ về tính cứng cói, cổ chấp, nên căn chủ ý có
+0.216	0.412	0.569	lúc hành động hoặc cách suy nghĩ dễ dẫn đến thị phí mà tốn thương.
+0.275	0.388	0.513	Cung quan lộc ở Tị, có Thiên Lương, Hòa Tỉnh, Lộc Tôn; vì
+0.216	0.367	0.576	sinh năm Mậu nên có Kinh Dương, Đà La giáp cung. Thiên Lương là
+0.216	0.345	0.576	sao "người già" nên xử sự không được chủ động, nhưng nhờ có Hỏa
+0.216	0.322	0.576	Tình khích lệ, nên có biểu hiện khá tích cực; huỗng hồ Lộc Tôn chủ
+0.216	0.300	0.572	về tài lộc, nhập cung sự nghiệp là dục vọng kiếm tiên khá mạnh.
+0.212	0.278	0.580	nhưng vì có Kinh Dương. Đà La giáp cung nên sẽ không xung động
+0.212	0.257	0.086	thái quá.
+0.271	0.233	0.517	Cung tài bạch ở Dậu là vô chính diệu, cung vô chính diệu chủ
+0.216	0.212	0.572	về có thiếu sót gì đó, nhưng không chủ về người này không có tiên.
+0.212	0.190	0.576	Đối cung của cung tài bạch là cung phúc đức có Thiên Có Hóa Ki
+0.212	0.168	0.576	(năm sinh] còn tự Hóa Lộc và Cự Môn; cung phúc đức có Thiên Cơ
+0.216	0.145	0.572	Hóa Kị chủ về là người thành thực, cũng chủ về che chở khá nhiều
+0.216	0.102	0.156	KHÂM THIÊN BÍ NGHI
+0.747	0.095	0.033	655

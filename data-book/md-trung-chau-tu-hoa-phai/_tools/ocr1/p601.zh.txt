@@ -1,0 +1,32 @@
+0.275	0.922	0.517	- Chu ve dao hoa: Luc Liem Trinh Hoa Loc ［nim sinh］ toa
+0.212	0.898	0.576	cung cia dai vin, Liem Trinh niy chi ve dio hoa, khong phai chi ve
+0.216	0.877	0.572	dia vi. NGu Liem Trinh Hoa Lie la tu hoa, thi dho hoa nay khong
+0.216	0.853	0.569	nhiet tinh Jam, se chong chia tay. Vi du nhu nguoi sinh nam Giap，
+0.216	0.833	0.572	Liem Trinh Hoa Loc ［nam sinh］ a cung huru nien hay doi van, thi
+0.216	0.810	0.572	trong han nay se co vin dao hon, xay ra vin de tinh cim. （xem hinh
+0.216	0.788	0.030	30）
+0.275	0.765	0.509	• nu ve ten Dac Luc Liem Lrinn :oa Loc nam sinn toa tu
+0.216	0.743	0.572	cung quan loc cua dai van, cung tai bach cia dai van, do cung quan
+0.212	0.720	0.576	Ioc cua Iuu nien hay cung tai bach cua luu nien deu lien quan den
+0.212	0.698	0.576	tien bac, co sao chi ve quan Joe va kitm tfen toa thi, nen trong han
+0.212	0.677	0.193	nay se kitim duoe titn.
+0.279	0.633	0.245	Vi du Pha Quin Hoa Quyin：
+0.275	0.608	0.513	Chi ve vit va: Ngubi sinh nim Gifp, dai vin o cung Sinu, 10
+0.212	0.587	0.316	nim niy chi vi vit vd. （xem hinh 30）
+0.480	0.542	0.074	nOTAIBAC
+0.736	0.542	0.045	THAN
+0.223	0.517	0.052	ThamLaa
+0.212	0.462	0.056	332
+0.420	0.442	0.152	Ngwoi sinh nam Gibp
+0.651	0.447	0.045	nisai
+0.320	0.398	0.037	MMn
+0.732	0.398	0.048	TIAT
+0.230	0.328	0.059	IENTRSO
+0.316	0.328	0.115	DAK micc mic
+0.364	0.302	0.086	nA Soin Oots
+0.372	0.290	0.045	MVAN
+0.476	0.258	0.048	H.30
+0.275	0.212	0.513	• Pha Quan Hoa Quyen ［nim sinh］ tpa cung dai vin, trong
+0.216	0.190	0.572	dai vin nay chi ve vat va. Luru nien din cung doi vin co Pha Quan
+0.216	0.167	0.569	Hoa Quyen ［nam sinh］ tpa thu, luru nien nay chu ve vat va.（xem
+0.216	0.145	0.074	hinh.31）

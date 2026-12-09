@@ -1,0 +1,61 @@
+0.209	0.937	0.476	-Thien Phi doc tpa d hai cung Stru hay Mui
+0.214	0.916	0.645	Thien Phi an menh d hai cung Siru hoac Mui, at se co Thai
+0.138	0.892	0.719	Duong. Thai Am giap cung. Khi Thien Phi d cung Siru, Thai Durong
+0.133	0.871	0.725	lac ham a cung Ti; khong bang lic Thien Phi d cung Mui, Thai
+0.136	0.847	0.723	Duomg thira vuong d cung Nge. Cho nen Iuc an menh o cung Siru co
+0.133	0.825	0.725	the pha bo tinh bao thu, tim su dot pha, tuy doi nguoi do do ma troi
+0.133	0.802	0.725	sut that thuong nhieu hon, nhumg lai co the thanh tuu kha lon, va lai，
+0.133	0.779	0.556	nang luc van dung tien bac cung nho do ma tang len.
+0.209	0.758	0.649	Thien Phi d cung Siru hay Mui, gip "Liem Trinh, That Sar
+0.133	0.734	0.723	cia cung thien di, hoi hop voi Thien Tuong cua cung su nghiep. va
+0.133	0.713	0.723	muon "Tir Vi, Tham Lang" nhap cung tai bach de hoi hop. （Xem
+0.131	0.690	0.727	hinh 64）. Neu so sanh thi cac sao cua su nghiep kha yeu, con cac sao
+0.131	0.667	0.725	cia cung tai bach thi an dinh, cho nen tinh he nay rat khd cau tao
+0.133	0.645	0.725	thanh cach thuong thuong. Di co cac sao phu ta ty tap, cing chi moi
+0.131	0.622	0.725	co tha lam cong chirc cap cao, hoic ding dau d cuong vi hanh chinh
+0.133	0.599	0.725	trong gibi lam an kinh doanh hay mot cong ti. Tinh he nay can phai
+0.131	0.576	0.727	co Hba LGc, Hoa Quyin, Hba Khoa hoi chieu; ma khong co sat tinh，
+0.131	0.555	0.727	Dia Khong, Dia Kiep, mdi co the phi quy song toan. Neu gap them
+0.133	0.531	0.723	Loc Ton, Thien Ma, thi nen kinh doanh lam an, co the tro nen giau
+0.131	0.507	0.585	co, va nho su giau co mang lai danh du va dia vi xa hoi.
+0.140	0.470	0.086	SVNGHIEP
+0.318	0.471	0.082	GIAO HIU
+0.441	0.470	0.037	NGO
+0.499	0.472	0.076	THIEN DI
+0.684	0.470	0.072	TAT ACH
+0.801	0.469	0.046	THAN
+0.140	0.457	0.117	Thien Turbng binh
+0.318	0.458	0.121	Thife Leong midi
+0.499	0.456	0.115	LiEm Trinb midu
+0.499	0.445	0.105	Thir Stt vrgR
+0.140	0.408	0.099	DIEN TRACH
+0.259	0.408	0.039	THIN
+0.684	0.407	0.078	TAIBACH
+0.811	0.408	0.037	DAU
+0.140	0.395	0.086	Cur M&a blnh
+0.137	0.346	0.087	PHUC EIC
+0.259	0.346	0.039	MAO
+0.681	0.347	0.060	TUNG
+0.799	0.345	0.047	TUAT
+0.140	0.334	0.084	Tir Vi vwpmg
+0.682	0.336	0.115	Tita Diog bimh
+0.140	0.322	0.109	Tham Laeg binh
+0.135	0.284	0.084	PHV MAU
+0.259	0.285	0.043	DAN
+0.316	0.285	0.060	MENH
+0.435	0.284	0.049	sin
+0.483	0.285	0.107	T HUYNH DE
+0.641	0.284	0.031	T
+0.675	0.285	0.085	PHU THE
+0.815	0.284	0.035	HOr
+0.140	0.271	0.107	Tle Ce mng
+0.316	0.273	0.111	Thite Phi mtfw
+0.501	0.272	0.111	Thsi Duong hdm
+0.684	0.271	0.099	Va Kbde binh
+0.140	0.260	0.094	Thsi Aa nhdm
+0.684	0.259	0.103	Phh Quan binh
+0.454	0.210	0.070	H.64
+0.197	0.168	0.661	NEu gap Dia Khong. Dia Kiep, di co cac sao cat tu tap di，
+0.129	0.146	0.729	cing chi vE nguoi nay song c6 lap: tuy van ton trong ngudi khac，
+0.127	0.099	0.045	216
+0.466	0.103	0.392	TRUNG CHAU TU VI DAU SO -TAM HOP PHAI

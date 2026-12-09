@@ -1,0 +1,35 @@
+0.212	0.917	0.572	phan chinh thiic, nhumg doi xu tot voi ngubi phoi ngau; chi y sirc
+0.216	0.895	0.565	khoe cua con cai; Neu dong thoi cung tur nur tu Hoa Ki thi vo chong
+0.212	0.873	0.572	hay cai va, nhung khong li hon. Neu dongthoi cung tie nir phi H6a Ki
+0.212	0.852	0.576	nhap cung thien di, la y tuong: vg chong khong hop nhau, trube khi
+0.212	0.830	0.576	kat hon di d chung nhu vo chong voi nguoi khic; cing chi ve
+0.212	0.807	0.164	khong nen hop tic.
+0.275	0.763	0.398	Cung tir nir phi Hoa Loc nhip cung dien trach：
+0.275	0.742	0.513	Con chi se lo cho gin dinh, sinh hoat gia dinh vui ve, xem
+0.212	0.718	0.572	trong tien bac, se danh dum tiin vi gia dinh, mua bat dong sin.
+0.212	0.697	0.572	Menh tao thich hop cong vic lien quan dein bit dong sin, nen hop
+0.212	0.677	0.572	thc hole di xa lim an; sau khi c6 con, gia van se tot hon; menh 1a0
+0.216	0.652	0.569	tnuing thinh sdm, co duyen voi nguoi khhc gidi, xem chi trong sinh
+0.212	0.632	0.576	hoat tinh giao hon tien bac: nhieu dio hoa, dsi xir t5t voi ngudi phai
+0.212	0.608	0.576	ngiu. Neu ding thoi cung tir nir phi Hoa Ki nhap cung phu the, la y
+0.216	0.587	0.572	tromg: c6 nhitu quan he o chung nhur vg chonig o ben ngodi, hon nia
+0.216	0.565	0.569	phin nhitu dsi tuong Ih nhirg ngiri di c gia dinh: thuing xuat
+0.216	0.543	0.323	ngoai di cong thc, hodc hop tdc lam in.
+0.283	0.495	0.375	Sung ti na phi Hoa Loc nhap cung phic dirc
+0.279	0.475	0.502	Con chi co phie khi df hudng. do lurong, xem trong hubng
+0.216	0.453	0.569	thu. thich dong nfo, khong thich lao dong chan tay, kitm tien kha de.
+0.216	0.432	0.569	NEu menh tao hop tfc co the kifim duoc tien; rit co uyen voi ngudi
+0.216	0.410	0.572	khdie gidi. d& co tinh nhan o ben ngohl, thuimng tieu xhi tien vto
+0.216	0.385	0.569	chuyfn huong thu dio hoa. Neu chuyEn phi Hon Ki nhap cung phu
+0.216	0.365	0.572	miu, nir menh co the btn than de kitim tien, sinh hoat tinh duc qus
+0.212	0.343	0.331	d6 khien co the cing khong duoc khbe.
+0.275	0.300	0.387	Cung tir nir phi H6a Locnhap cung phu mau：
+0.271	0.278	0.513	Con chi hieu thuin, quan he t6t voi bac truing b6i, cip tren.
+0.216	0.253	0.569	co the dupc ho yeu quy, quan tam; ldc con di hoc co thanh tich tot; la
+0.212	0.232	0.572	cich cuc lam doanh nhan, nhin vat thubc cap chi quan. Menh tpo rat
+0.212	0.210	0.572	co duyen vGi ngubi khac gioi， & ben ngoai giao du nhitu ban be khic
+0.216	0.188	0.569	gibi. Thich hop md tietn lam, lam misu dich, cing c6 thi hop tac
+0.216	0.165	0.569	nhimg phai cin than. Neu ding thiri cung tir nir phi Hoa Ki nhap
+0.216	0.145	0.569	cung dien trach, la j tuong: cha me da tai: menh tao d ben ngoai co
+0.216	0.095	0.026	＄02
+0.491	0.102	0.294	TRUNG CHAU TE VI DAU SO -TIHOA PHAI

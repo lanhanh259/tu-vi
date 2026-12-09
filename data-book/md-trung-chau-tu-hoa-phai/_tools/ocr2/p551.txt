@@ -1,0 +1,34 @@
+0.346	0.919	0.177	Tượng ở bệnh: phối (tạng phé).
+0.346	0.897	0.118	Màu sắc: vàng trắng.
+0.346	0.855	0.105	5.1.14. Phá Quân
+0.349	0.811	0.346	Quý thủy, thuộc âm, là sao thuộc Bắc Đấu; cai quản chống.
+0.305	0.791	0.390	con trai, nô bộc; ở số là sát khí, còn gọi là "hao tinh", cũng là một sao
+0.305	0.769	0.390	"cô khic" (cô độc và hình khác), tính nóng vội, nhiêu tư dục, cá tính
+0.305	0.746	0.390	mạnh, không chịu thua, có tâm lí ưa đáp trả, không thích nhàn rồi,
+0.308	0.726	0.387	lời nói đễ mích lòng người khác, làm việc rất thiết thực, không làm
+0.308	0.704	0.185	thi thôi, đã làm thì làm đến cùng.
+0.346	0.684	0.349	Phá Quân nhập cung mệnh, trước gấp khó khăn sau mới dễ
+0.308	0.662	0.387	dàng, có điêm đại thành hoặc đại bại. Phí Quân nhập cung mệnh, ưa
+0.308	0.638	0.382	ở cung Tỉ, hoặc Ngọ, là ý tượng quyên quý, phát đạt, thành tru
+0.305	0.620	0.387	nhưng vận lúc trẻ không tốt; ở các cung khác thì bôn ba nhiêu, lac.
+0.305	0.598	0.028	tâm.
+0.346	0.574	0.349	Phá Quân ở các cung Tì, Ngo, Mão, hoặc Dậu, duyên với
+0.305	0.552	0.390	người khá tốt, nhiều thủ tạc; nhưng nữ mệnh rất sợ Phá Quân thủ
+0.308	0.530	0.387	cung mệnh, có thêm Địa Kiếp đông cung, hôn nhân không tốt đẹp.
+0.308	0.510	0.387	cần phải tu tâm dưỡng tính nhiêu, nếu không sẽ dễ bước vào chồn
+0.308	0.487	0.064	phong trần.
+0.346	0.465	0.346	Phá Quản nhập cung phụ mẫu, bất lợi vẽ cha mẹ, nên nhận
+0.308	0.446	0.385	cha mẹ nuôi thì tốt hơn. Phá Quân cũng là sao "huyết quang", đõi
+0.305	0.423	0.303	với bán thân mà nói, phân nhiêu chú về ngoại thương.
+0.346	0.401	0.349	Phá Quân ở cung tải bạch, như thân tải đi qua đường tiên
+0.308	0.379	0.387	đến rồi tiên đi, không giỏi quản lí tiên bạc, không đủ sức kiểm soát
+0.305	0.355	0.390	tiên bạc, tốt nhất nên gời tiên vào ngân hàng, không nên giữ tiên mặt
+0.308	0.335	0.387	quá nhiêu, để tránh bị ảnh hưởng của Phá Quân là "hao tinh" làm
+0.305	0.315	0.085	tốn tái, hao tài.
+0.346	0.291	0.349	Phá Quân ở cung phu thể, cung tử nữ, dễ bị mất một bên, tức
+0.308	0.271	0.241	có ý vị giữ không được, hiện tượng hao tồn.
+0.346	0.247	0.349	Phá Quân ở cung nô bộc, muốn tìm trí âm rất khó, cách cục
+0.308	0.226	0.236	vẽ bạn bè không cao, không được trợ giúp.
+0.346	0.205	0.346	Phá Quân ở cung quan lộc, sự nghiệp gặp nhiều biến động.
+0.305	0.184	0.085	trối sụt rất lớn.
+0.346	0.162	0.315	Phá Quân ở cung phúc đức, lao tâm nhiều, thanh tĩnh ít.

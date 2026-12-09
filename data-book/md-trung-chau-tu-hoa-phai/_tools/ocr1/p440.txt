@@ -1,0 +1,30 @@
+0.219	0.922	0.082	kẻ mạnh.
+0.279	0.877	0.457	Cung phúc đức phi Hóa Quyền nhập cung điền trạch:
+0.279	0.855	0.509	Có thể được hưởng tổ nghiệp, nhưng vẫn không thỏa măn, sẽ
+0.216	0.830	0.204	tự tậu thêm sản nghiệp.
+0.271	0.808	0.517	Người phối ngẫu có tham vọng lớn trong sự nghiệp, trạnh
+0.216	0.787	0.227	quyền đoạt lợi tại quê nhà.
+0.279	0.742	0.264	Cung phúc đức tự Hóa Quyền:
+0.271	0.720	0.517	Là người ưa ra oai, thích biếu hiện cái tôi, hay tranh địa vị chủ
+0.219	0.697	0.569	đạo, nhưng không cố ý họi ai, mà chỉ mưu đô làm cho bản thân được an
+0.223	0.677	0.498	thân, có thành tựu, mà không để ý đến cảm thụ của nguời khác.
+0.279	0.655	0.502	Xem mình là trung tâm, không chịu nghe ý kiến của người
+0.216	0.632	0.509	khác, cố chấp kiến giải của bản thân, cũng không tin số mệnh.
+0.268	0.610	0.520	Cuộc sống hôn nhân có nhiều xung đột, không được ổn định.
+0.216	0.588	0.387	(Xin xem thêm mục liên quan trong chương 6)
+0.279	0.543	0.442	Cung phúc đức phí Hóa Quyền nhập cung phụ mẫu:
+0.275	0.522	0.509	Cha mẹ rất chủ quan, ưa cãi lí, được tổ nghiệp trợ lực, không)
+0.223	0.498	0.405	hịu nghe ý kiến của người khác, thích hưởng thụ.
+0.271	0.478	0.509	Mệnh tạo cũng thích hưởng thụ, đễ vì thị hiểu mà quên ngi
+0.216	0.455	0.327	quên ăn, khiến sức khỏe bị tốn thương.
+0.271	0.432	0.257	Hôn nhân không hạnh phúc.
+0.275	0.387	0.294	(3) Cung phúc đức phí Hóa Khoa:
+0.275	0.342	0.413	Cung phúc đức phi Hóa Khoa nhập cung mệnh:
+0.271	0.320	0.517	Là người có tu dưỡng tính tình, lịch sự nhã nhận, có phong
+0.219	0.298	0.424	độ, có khi chất, hiên hòa, không hay so đo tính toán.
+0.279	0.275	0.439	Có phúc ấm của tố tiên, có thể được hưởng tố nghiệp.
+0.290	0.232	0.413	ung phúc đức phi Hóa Khoa nhập cung huynh để
+0.286	0.210	0.487	ùng tiên có kế hoạch rõ ràng, sinh kế gia đình ổn định, nẽ
+0.212	0.185	0.413	Sip lúc cản tiền gấp cũng sẽ an nhên vượt gua.
+0.275	0.142	0.428	Cung phúc đức phí Hóa Khoa nhập cung phu thê:
+0.212	0.098	0.160	KHÂM THIÊN BI NGHI

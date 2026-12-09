@@ -1,0 +1,36 @@
+0.219	0.934	0.625	Cung menh cia dai han hoac huru nien gip Thien Co doc toa 0
+0.143	0.912	0.701	hai cung Ti hoac Hoi, lic thay doi phai that can than. Can xem xet ki
+0.143	0.891	0.701	cac sao hoi hop de dinh cat hung. Neu cac sao khong cat hurong thi
+0.144	0.866	0.321	khong nen vong dong thay d6i.
+0.219	0.847	0.627	Theo phai Trung Chau, pham Thien Co dong 6 cung menh，
+0.143	0.825	0.703	bat luan d cung do nao cing deu khong nen gap Tham Lang. vi se
+0.141	0.804	0.705	chu ve vo su ma ngay dem ci bon ba ban ron, co nhieu cupc thi tac
+0.142	0.781	0.703	vo vi. con de nhiem nhirng s thich khong lanh manh. Neu Tham
+0.141	0.760	0.705	Lang gap cac sao sat, ki, hoac cung menh tu hoi sat tinh, thi moi sinh
+0.142	0.739	0.704	ra da di noi khac, hoic lam con nubi nguari khac, neu khong. thuo
+0.141	0.716	0.705	nho bi nhieu phen hi via. Neu That Sat va Pha Quan hoi hop vai
+0.142	0.694	0.705	Tham Lang o ba cung Dan, Mao, Thin. lai gap sat tinh,chu ve xiy ra
+0.140	0.672	0.706	nan tai bat ngo: gip Dia Khong, Dia Kiep va cac sao hinh, ki ma
+0.140	0.649	0.363	khong co cat hoa, chi vE yeu mang.
+0.214	0.605	0.164	（3） Thai Durong
+0.211	0.561	0.472	- Thai Durong doc tpa d hai cung Ti hoicNgo
+0.216	0.539	0.630	Thai Durongio cung Ti hay cung Ngp deu la doc toa; nhumg 。
+0.140	0.514	0.708	cung Ti thi lac han mat sang: b cung NBg thi "Nhat le trung thien"，
+0.142	0.495	0.427	cho nen tinh chat cua hai cung khac nhau.
+0.215	0.474	0.633	Thai Dirong o cung Ti, sirc khoan dung nhan nhin kha l6m；
+0.142	0.451	0.706	nhumg vi mat sang nen anh sang va nhiet deu khong di de hda giai
+0.142	0.430	0.707	tinh chat co doc va hinh khac cia Thien Luong 6 dbi cung: cing
+0.142	0.409	0.706	khong du dE hba giai anh huong cia am tinh Cu Mon & cung sy
+0.142	0.385	0.704	nghitp: do do noi tam nhiEu dau kho, lic con be cang kh6 dugc cha
+0.142	0.364	0.705	che cho. Nhumg da co the khoan dung nhan nhin, nen lic hoi chieu
+0.142	0.341	0.707	sa0 cat, van chi vE sy nghiep co thanh tuu, co the dya vao su nang
+0.142	0.320	0.706	do cia moi nguoi ma dugc danh Igi. Dac biet la lic Thai Duong H6a
+0.144	0.297	0.704	L6c, Hba QuyEn, hay Hoa Khoa, se tang thu nhap, hoac co the phat
+0.144	0.276	0.704	huy quyEn Lanh dqo; hoic nhb phuc vu cong ching ma dugc danh
+0.142	0.253	0.706	dwr; neu Bhp them cac sao phu ta thi co thE lay su nghiep de bi dip
+0.143	0.234	0.352	cho ndi dau thim kin trong long.
+0.220	0.211	0.631	Nhumg neu! Thai Durong Hoa Ki b cung Ti, lai Bap them sat
+0.144	0.191	0.267	tinh, thi mnft d& bi tfin hai.
+0.219	0.169	0.629	Ni menh Thhi Durong o cung Ti, tinh cam chat chira trong
+0.142	0.118	0.039	178
+0.476	0.126	0.374	TRUING CHAU TU VI BAU BO -TAM HOF PHAI

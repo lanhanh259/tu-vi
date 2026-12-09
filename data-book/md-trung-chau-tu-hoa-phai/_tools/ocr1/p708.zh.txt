@@ -1,0 +1,33 @@
+0.472	0.915	0.089	10O JHIEN D1
+0.747	0.917	0.033	THAN
+0.216	0.775	0.071	B8g
+0.323	0.782	0.033	MAO
+0.740	0.782	0.041	TUAT
+0.219	0.758	0.071	Toiee Lon
+0.647	0.757	0.059	TuePIG
+0.751	0.712	0.026	mO
+0.227	0.690	0.056	site Tosa
+0.480	0.638	0.045	H.46
+0.275	0.593	0.513	Lic ngubi c6 "Thien Ding, Cur Mon" thi menh dtn hanh han
+0.219	0.572	0.565	"Thai Am, Vin Khic"， cung quan loe cua dal van co can chi lh Ki
+0.216	0.547	0.569	Mio, khien Van Khuc Hoa Ki xung pha Thien Co o cung quan Ioc
+0.216	0.525	0.569	cda thien bin, do la g tugng: Trong doi van nay, vin su nghitp se bi
+0.216	0.502	0.569	pha hao tGn thit. Trong doi vin nay, cung tai bach cia doi van lh vo
+0.216	0.478	0.569	chinh dieu, nhur viy sv nghiep cia ni minh chi khong dupe thuin
+0.216	0.455	0.569	loi, co the.xay ra tinh trang thit nghitp. Vicung quan loc cta dai vin
+0.216	0.435	0.569	phi Hoa Ki xung cung quan Ioe cia thien ban （Vin Khdic Hoa Ki
+0.234	0.410	0.532	ing cung quan loc cua thien ban）， nhu vay cung quan loc cua thie
+0.234	0.393	0.532	n ds bi pha hoal. Npobi ra， "Thai Am, Vin Khde" toa thd cur
+0.216	0.367	0.569	Dinh Hoi, tir hoa ［dai van） khien Thien Dong Hda Quyin va Cur Mon
+0.216	0.345	0.569	Hoa Ki trong cung mfnh cia thien bin, con khien Thai Am Hoa Loe
+0.216	0.323	0.569	trong cung phu the cia thien ban, Thien Co Hoa Khoa trong cung
+0.216	0.300	0.435	quan loc cia thien ban: tOng hop luSn dodn nhur sau：
+0.275	0.278	0.509	"Thai Am, Van Khic" trong cung han, nir menh chi se vi hon
+0.216	0.255	0.569	nhin ma tir bo cong vife dang lam, nhumg hinh dong niy lam cho
+0.216	0.233	0.569	nguoi phu nir nay c6 tam trang mau thuan kha lau. Vi cung tai bach
+0.216	0.212	0.569	cia dai van co can chi la Quy Mdi, khien Tham Lang Hba Ki day la
+0.216	0.190	0.305	turong “kho tien" tam thoi thifu tfen！
+0.275	0.167	0.506	Thong thuong nguoi c6 "Thien Dong. Cur Mon" thi menh，
+0.216	0.145	0.565	hanh han den cung Hoi la Thai Am toa thi, cube dbi cia ho la them
+0.216	0.092	0.149	KHAMTHISN BI NGHI
+0.747	0.083	0.030	709

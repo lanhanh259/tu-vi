@@ -1,0 +1,32 @@
+0.342	0.915	0.093	TI PHÚC ĐẾC
+0.606	0.915	0.030	MÙI
+0.743	0.913	0.033	THAN
+0.747	0.845	0.033	DẦU
+0.743	0.792	0.037	TUAT
+0.216	0.735	0.059	PHU THÊ
+0.323	0.735	0.033	DAN
+0.461	0.730	0.119	SUU TAIRACH Y
+0.476	0.675	0.048	H. 60
+0.275	0.632	0.513	Thông thường bất luận cung nào có tự hóa đều chủ về tốn
+0.216	0.608	0.572	thất, chi là mức độ và trạng thái tâm lí khác nhau mà thôi. Thông
+0.216	0.587	0.569	thường, tự Hóa Lộc là mất đi, đêu do bản thân cam tâm tình nguyên,
+0.212	0.565	0.572	không oán trách; tự Hóa Quyền là tranh đến cùng mà vẫn bị mất.
+0.212	0.542	0.576	uống phí tâm cơ; tự Hóa Khoa là theo cái khác mà đi, là thấy phá rõi
+0.212	0.518	0.576	thấy tinh hình mở ra; tự Hóa Kị là sau khi tốn thất còn gặp phiên
+0.212	0.497	0.052	phức.
+0.275	0.453	0.283	Ý tượng của cung phu thê tự hóa:
+0.271	0.428	0.230	- Cung phu thê tự Hóa Lộc:
+0.271	0.408	0.513	Cung phu thê tự Hóa Lộc, là Lộc xuất, tuy duyên với người
+0.212	0.385	0.572	khác giới rất sâu, nhưng tình duyên hôn nhân lại bạc, dủ kết hôn
+0.212	0.365	0.572	cũng rất dễ li hôn. Nhìn từ góc độ khác, sau khi kết hôn, người phổi
+0.212	0.342	0.572	ngàu sẽ trợ giúp mệnh tạo trong sự nghiệp kinh doanh (trợ giúp vẽ
+0.216	0.320	0.569	sự nghiệp chẵng liên quan gì đến việc li hôn hay không). Cung phu
+0.212	0.298	0.572	thê là cung vị thiên di của cung quan lộc, lúc tự Hóa Lộc sẽ chủ vẽ
+0.212	0.275	0.572	xuất ngoại, sáng lập co nghiệp hoặc công việc đêu thuận lợi; nhưng
+0.212	0.253	0.572	là cát hay hung, vẫn cần phải xem kèm cung phu thê phi Hóa Ki
+0.212	0.230	0.134	nhập cung nào.
+0.271	0.187	0.257	- Cung phu thê tự Hóa Quyền:
+0.275	0.167	0.509	Cung phu thê tự Hóa Quyền, tự hóa tức là "bản dịch", là ý
+0.212	0.143	0.572	tượng: người phối ngắu sẽ tranh quyền, cho nên vợ chồng nhiêu
+0.212	0.088	0.033	754
+0.487	0.093	0.294	TRIN CHA BANSHOA PA

@@ -1,0 +1,35 @@
+0.268	0.920	0.279	- Noi ve vit la: do cu, vit xiu te.
+0.268	0.898	0.208	- Noi ve s6 luong la:it.
+0.271	0.855	0.230	7.2.3. Luin ve hoa trgng
+0.268	0.808	0.524	Gin thiet cung dien trach co Thien Co toa thii, cung quan Ioe
+0.208	0.790	0.584	Ia can Al, can A: khien Thien Co Hon Lac d cung ditn trach, phai
+0.208	0.767	0.164	Iuan gisi the nao？
+0.264	0.743	0.528	Trude tien ching ta ban ve "tuong". "turong” Nikc la hien
+0.208	0.723	0.587	tuong hoie diem tuong. Muoi hai cung trong menh ban Bfu S6, mbi
+0.208	0.700	0.584	mot cung dai khai bao gim cung chirc, can cung, chi cung. tinh difu.
+0.212	0.678	0.580	hoa difu, qusi vi, v.v..， khong co gi khong phai la "tuong". Vidu：
+0.212	0.655	0.584	Cung dien trach co Thien Co ton thai, liy tir ngir thuing ding cia
+0.208	0.635	0.584	Kham Thien mon Ia "c6 tuong at co vit" dt van dung, d day Ii.
+0.212	0.610	0.584	Thien Co tuong Ii xe mhy. Thien Co d cung dien trach chinh Ja trong
+0.208	0.588	0.584	nhi co mot chite xe may: hoke cung quan.Ioc Ia can At, can At khitin
+0.212	0.567	0.584	Thien Co Hoa Loc o cung diin trach, cung diten trach co hien tuong
+0.212	0.545	0.379	bi cung quan Ioc thic dfy hon tugng khong？
+0.268	0.523	0.528	Mubi hai cung trong menh bin Dliu S6, ve co ban， "tuong"
+0.212	0.502	0.584	cin mbi fot cung deu Ia thiy tuong, tire bho ditm sf xdy ra, chura
+0.212	0.478	0.580	img cat hung, phai cho dtin lic tir hoa cia dai van vh luru nien khoil
+0.212	0.455	0.584	dong vi din phat moi img hien cht hung. Ngohi ra, trong cung con
+0.208	0.433	0.587	co su phin biet co chinh difu hay khong co chinh dicu; co chinh dieu
+0.208	0.412	0.584	Iai con co sur phan biet Ih co hoa difu hay khong c hba difu. NEu
+0.208	0.388	0.587	"cung dien trach c6 Thien Co toa thur Ia thuge logi co chinh difu ma
+0.208	0.368	0.584	khong co hba difu, vi chinh difu co "tinh cia sao"， co hoa dieu （tic
+0.208	0.343	0.584	tir hoa） se khitn cho tinh dieu nay sinh su thay dbi tinh chit, neu
+0.208	0.323	0.587	phan tich ham nghia duong nhien phai khdc nhau. "Cung dien trach
+0.208	0.302	0.587	c Thien Co toa tha" la co chinh difu ma khong co hoa dieu, cung
+0.208	0.278	0.587	diin trach chi ve gia dinh cia menh tao, la cung vi chi ve "kho
+0.208	0.255	0.587	tien"， gia vin, bat dong sin; trong cung ci Thien Co ton thi, Thien
+0.208	0.233	0.584	Co la sno dong, sao dich ma chi ve bitn dong. muGn phan tichy
+0.208	0.212	0.587	turong cia no, ve nguyin tic phii xem co img dfem menh tao thuing
+0.208	0.190	0.171	hay doi nha khong.
+0.271	0.168	0.524	Ki den, nhur di bict "co tuong it co vat"， tien thien cia minh
+0.208	0.145	0.584	tao la "cung dien trach co Thien Co toa thi"， la tuong thuong hay
+0.494	0.100	0.301	TRUNG CHALI TIY VI DATSO -TIHOA PHAI

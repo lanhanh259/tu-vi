@@ -1,0 +1,35 @@
+0.216	0.918	0.457	10.2. LUAN DOAN SU NGHIEP VA SAN NGHIEP
+0.279	0.873	0.409	10.2.1. Phi cung hoa turgag cia cung aida trgch
+0.279	0.828	0.509	DuGi day la mot so y nghia cia phi cung hda tugng xay ra 6
+0.216	0.807	0.327	cung dien trach theo Khim Thien mon：
+0.275	0.783	0.513	• Cung ditn trach phi Hoa LOc, Hoa Quyin, Hoa Khoa, chieu
+0.216	0.763	0.569	cung minh, cung tai bech, cung quan kc, ln y tuong: c6 the thire
+0.216	0.742	0.494	hurbng sin nghiep cia t6 tien, nhung khong dugc oo tur hoa.
+0.271	0.718	0.517	• Cung dien trach tu hoa hose phi Hoa Ki nhap cung tir nir
+0.212	0.695	0.576	quny loi xung holc phi Hoa Kinhap cung thien di xung cung menh
+0.216	0.675	0.572	khG dugc thira huong sin nghifp cia t6 tien, di co thica hutng clng
+0.216	0.652	0.572	giong nhu khong co; phai dua vio no Juc cta ban than moi o bit
+0.215	0.630	0.573	dong sdn. Eiy Ih menh ckch tu Iap: tu Hba Lx clng phti duya viono
+0.216	0.608	0.149	Iuc cua bin than.
+0.275	0.585	0.513	• Cung ditin trach phi Hda Ki xung cung huynh df, cing chi
+0.216	0.563	0.357	ve khong co t6 nghiep, di co cang kho giir.
+0.275	0.540	0.513	• Cung diin trach phi Hoa Lec nhbp cung phic dirc, la y
+0.216	0.518	0.476	tuong: t6 tien co tftn, vi viy bitt duoc c6 t6 nghifp di lai.
+0.275	0.495	0.513	• Cung diin trach co sao Hoa Ki ［n.im sinh）， caing chd vt co 16
+0.216	0.472	0.572	nghitp. nhung khong nhfeu holc c nhftu nguti cing hubng, hogc
+0.216	0.450	0.569	menh tgo bo khong nhan; luc tu mua bat dong san, Tin dau tien sel
+0.216	0.427	0.342	khong thuan loi hode gip chuytn thi phi.
+0.279	0.407	0.509	• Liic c6 sno Hon Ki Inim sinh］ toa cung tir nir, la y tuong: ldc
+0.216	0.383	0.572	con tre thuong phai doi cho o, khong di sire mua nha; mu6n mua
+0.216	0.360	0.572	nha, nguii thuoc vin di thusn thi phai sau dai vin thdr 4; ngudi
+0.216	0.340	0.569	thude vin di nghich thi phhi sau doi vin thir 5, nfu khong se da cd
+0.216	0.317	0.271	hifn tuong bi ton that, thiet thoi.
+0.275	0.293	0.513	• Ngubi sinh nim Dinh, Cur Mon Hoa Ki ［nam sinhj toa cung
+0.216	0.272	0.572	dien trach, la y tugng: trong nha da bi trfm cap: thoi gian tmg
+0.216	0.248	0.572	nghiem la lic cung dien trach cia nguyin cuc thinh cung tam hop
+0.216	0.227	0.572	cia cung han luu nien; nhat Ja khi cung quan Ioc la cung han Iuru
+0.216	0.205	0.290	niin, dhy la dim tuong cuc manh.
+0.271	0.183	0.513	• Cung dien trach cia dai van phi Hoa Ki nhap cung dien
+0.216	0.160	0.572	trach cia nguyen cuc la "quy vi". neu dong thoi phi H6a Loc chieu
+0.216	0.113	0.156	KHAM THIEN BI NGHI
+0.751	0.105	0.030	773

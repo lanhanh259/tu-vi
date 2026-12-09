@@ -1,0 +1,37 @@
+0.197	0.936	0.669	Sau khi ching ta tim ra nap am cua cung menh, ghi vao menh
+0.117	0.912	0.750	ban. Vi du ngudi sinh gid Ti, ngay 17, thang 5, nam Quy Stru, lap
+0.117	0.888	0.749	menh d cung Siru, tra "Ngi hanh Dain thu" dugc ngi hanh nap am
+0.117	0.865	0.749	cia cung menh la Hai trung kim, kim trong ngi hanh cuc la "Kim ti
+0.117	0.841	0.752	cuc”.Can ci hinh Kim tir cuc, tim ra ngay 17 la d cung Mao, nen an
+0.117	0.817	0.378	Tir Vio cung Mao. （Xem hinh 20）
+0.197	0.794	0.298	（2） Chuong quyet an Tir Vi
+0.197	0.769	0.674	Phurong phap nay lay ngay sinh va ngu hanh cuc s6' de dinh，
+0.119	0.745	0.752	turc la lay so ngay sinh chia cho ngu hanh so cuc （tirc thiy nhi cuc thi
+0.117	0.722	0.754	chia cho 2, moc tam cuc thi chia cho 3, kim tir cuc thi chia cho 4, tha
+0.117	0.698	0.752	ngi cuc thi chia cho 5, hoa luc cuc thi chia cho 6）， durgc so' du va
+0.117	0.674	0.752	thurong so. Truroc tien can cir vao khau quyet da thuat d tren, xac
+0.117	0.651	0.749	dinh cung vi ngi hanh cuc de tim so du, trudc cung vinay mot cung，
+0.117	0.628	0.363	dem thuan toi thurong so la dugc.
+0.199	0.605	0.667	Neu so ngay sinh nho hom so cuc, truc tiep dinh vi tri sao Ti
+0.117	0.582	0.339	Vid cung so du （so ngay sinh）.
+0.199	0.559	0.665	Khi so ngay sinh chia cho so cuc khong co s6' du, cir khdi tir
+0.117	0.535	0.497	cung Dan dem thuan den thuong so thi dimg.
+0.197	0.512	0.667	Vi du 1: Sinh ngay 22, moc tam cuc（s6 ngay sinh chia cho so'
+0.117	0.490	0.731	cuc, dem tdi cung co thurong s6） Tirc 22 chia cho 3, bang 7, con dur 1.
+0.197	0.467	0.665	MGc tam cuc dur 1, d cung Thin, thurong st la 7, vi vay di toi 1
+0.117	0.443	0.749	cung, tirc cung Ti, roi Ngo, Mui, Than, Dau, Tuat, deh cung Hoi la 7
+0.117	0.419	0.345	cung Vay Tir Vi an d cung Hoi.
+0.197	0.395	0.669	Vidu 2: Sinh ngay 20, tho ngi cuc （Neu khong co so du, thi
+0.117	0.373	0.752	phai khoi khau quyet Ngi ho）， vi khong co so du, khdi tir cung Dain，
+0.117	0.350	0.752	thuong s6' la 4, cho nen di 4 budc, Dan, Mao, Thin, Ti Vay Tir Vian d
+0.117	0.325	0.093	cung Ti.
+0.197	0.304	0.674	Vi du 3: Sinh ngay ming 3, hba luc cuc （so' ngay nho hom sa
+0.115	0.280	0.754	cuC, truc tiep lay cung co so dur） lay hba cuc dur 3 dE tirh, vi vay Tir
+0.117	0.259	0.569	Vian d cung Hoi. Tic la cung vi co sa 3 cia hba cuc.
+0.195	0.212	0.224	1.8.9.An Thien Phi
+0.191	0.188	0.306	- Khau quyet an Thien Phi：
+0.195	0.164	0.150	Nguyen van：
+0.197	0.143	0.181	局定生日追布紫.
+0.197	0.119	0.181	斜对天府顺流行.
+0.115	0.074	0.242	KHAM THIEN GIAM BI CAP
+0.825	0.064	0.031	63

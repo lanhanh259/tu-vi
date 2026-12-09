@@ -1,0 +1,32 @@
+0.209	0.937	0.140	- Dịch nghĩa:
+0.211	0.911	0.650	Hữu Bật, Từ Vi, Thiên Phủ đồng cung, chủ về tiền tài quan
+0.135	0.892	0.148	chức song mi.
+0.207	0.870	0.117	- Chú giải:
+0.209	0.845	0.539	Gặp Linh Tinh xung phá, chủ về kết cục không tốt.
+0.205	0.802	0.160	- Nguyên văn:
+0.209	0.778	0.415	*#**.****=4*R,****.
+0.207	0.754	0.637	Tả Phụ thủ mệnh, Tử Phủ Lộc Tôn tam hợp củng chiếu, văn vũ đại quý.
+0.203	0.735	0.146	- Dịch nghĩa:
+0.207	0.709	0.656	Tá Phụ thủ mệnh; Tử Vi, Thiên Phủ, Lộc Tồn tam hợp vây
+0.131	0.689	0.312	chiếu, chủ về văn võ đại quý.
+0.203	0.666	0.119	- Chú giải:
+0.205	0.641	0.331	Có các sao sát, kị thì giảm quý.
+0.201	0.596	0.162	- Nguyên văn:
+0.207	0.574	0.345	**+*#*3,***A
+0.205	0.550	0.639	Hữu Bật thủ mệnh, hội Phú Tướng Xương Khúc, chung thân phúc hậu.
+0.201	0.528	0.146	- Dịch nghĩa:
+0.205	0.505	0.653	Hữu Bật thủ mệnh, hội Thiên Phù, Thiên Tướng, Văn Xương,
+0.129	0.482	0.491	Văn Khúc, chủ về suốt đời hưởng nhiều phúc.
+0.201	0.458	0.117	- Chú giải:
+0.203	0.435	0.232	Giống chú giải trước.
+0.201	0.389	0.160	- Nguyên văn:
+0.203	0.344	0.302	Tả Phụ Cơ xương diệc chủ quý.
+0.201	0.320	0.146	- Dịch nghĩa:
+0.203	0.299	0.512	Tả Phụ, Thiên Cơ, Văn Xương cũng chủ về quý.
+0.201	0.274	0.121	- Chú giải:
+0.205	0.253	0.331	Có các sao sát, kị thì giảm quý.
+0.201	0.206	0.162	- Nguyên văn:
+0.207	0.184	0.372	*MHA,5*4,4*****%
+0.203	0.163	0.646	Tả Phụ Nhật Nguyệt, Tham Vũ hợp, chung thân lợi lộc hữu thanh danh.
+0.473	0.099	0.388	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHẢI
+0.127	0.088	0.041	594

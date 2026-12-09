@@ -1,0 +1,32 @@
+0.275	0.920	0.398	Cung tài bạch phi Hóa Lộc nhập cung phu thê:
+0.271	0.898	0.517	Đa tình với người phối ngẫu, rất quan tâm chăm sóc, cho
+0.212	0.875	0.576	người phối ngẫu tiên tiêu xài; có thế người phối ngẫu cũng trợ giúp
+0.212	0.853	0.550	mệnh tạo kiếm tiền. Sự nghiệp thuận lợi, tài phú không đến nỗi tệ.
+0.271	0.810	0.383	Cung tài bạch phi Hóa Lộc nhập cung tử nữ:
+0.271	0.788	0.517	Sẽ ra ngoài kiếm tiền, lo lắng cho gia đình, có thế nhờ hợp tác
+0.212	0.767	0.576	làm ăn mà kiếm được tiền, có điều kiện thành người giàu có, có thể
+0.216	0.745	0.572	cho con cái (đã lớn) tiên đẽ tiêu xải. Mệnh tạo rất có duyên với người
+0.212	0.722	0.323	khác giới, dễ xảy ra chuyện ngoại tình.
+0.271	0.677	0.230	Cung tài bạch tự Hóa Lộc:
+0.271	0.655	0.517	Mệnh tạo là người không quá xem trọng tiên bạc, rất biết tiêu
+0.216	0.632	0.569	xài tiền, chú trọng hưởng thụ, có thể vì tinh người mà tiêu tốn một số
+0.216	0.610	0.569	tiên lớn. Về tiên bạc, mệnh tạo sẽ không tiết giảm, nhưng cũng rất
+0.212	0.587	0.576	biết kiếm tiên, tiên đi liên có tiên đến, trong người không bao giờ
+0.216	0.565	0.572	thiếu tiên tiêu xài, tự kiếm tiên tự tiêu xài. Mẫu người này không biết
+0.216	0.543	0.569	cái gì gọi là "tiết kiệm", cho nên tốt nhất là đừng để họ giữ tiên.
+0.216	0.518	0.572	Mệnh tạo là người rất đa tỉnh, có nhiều bạn bè, bạn bè khác giới cũng
+0.212	0.498	0.576	nhiều, giao du với người khá nhiệt tình, vui vẻ. (Xin xem thêm mục
+0.212	0.475	0.223	liên quan trong chương 6)
+0.275	0.430	0.387	Cung tải bạch phi Hóa Lộc nhập cung tật ách:
+0.271	0.408	0.513	Mệnh tạo thích kiếm tiên, dùng trí tuệ kiếm tiên rất nhẹ
+0.212	0.385	0.572	nhàng sẽ đầu tư vào cửa tiệm, công xưởng hoặc mậu dịch, cũng có
+0.223	0.363	0.550	hế làm công chức hưởng lương nhà nước; thường tiêu xải cho bải
+0.223	0.342	0.554	hân số tiên lớn, ăn mặc đều dùng loại cao cấp; hay dùng đồ bố, thự
+0.216	0.320	0.480	phẩm bố dưỡng, nếu không cũng tốn tiên cho thuốc men.
+0.271	0.275	0.405	Cung tài bạch phi Hóa Lộc nhập cung thiên di:
+0.271	0.252	0.513	Kiếm tiên phải đi xa, nên đi nơi khác để tìm hướng phát triển,
+0.216	0.232	0.569	có thế rà nước ngoài để khai phá thị trường mới; dựa vào bản thân để
+0.219	0.210	0.565	kiếm tiền, là cách cục tự lập, ở bên ngoài rất có duyên với người chung
+0.216	0.188	0.528	quanh, bụng dạ rộng rãi, có thể cho người phối ngẫu tiên tiêu xài.
+0.216	0.115	0.030	374
+0.491	0.122	0.297	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHẢI

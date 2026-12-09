@@ -1,0 +1,36 @@
+0.275	0.920	0.357	6.2.1. Hoa Lfc ［nim sinh］ lgi ty Hoa Lic
+0.271	0.875	0.517	Nhu cac ban da bitt, trong menh bin Tu Vi Diu S6 c su
+0.212	0.857	0.576	phan bift gicra "nga cung" va"tha cung"， nhung du la "tha cung” thi
+0.212	0.835	0.576	vin thudc ve menh ban cia menh tao, d6 tirc la noi, phai liy gbc do
+0.212	0.812	0.576	cia menh tao lam ban vi. de xem vi cat hung hga phic cia nhing
+0.212	0.788	0.576	ngwoi. khac trong menh ban. Nhung lay goc do cia menh tao de
+0.208	0.768	0.580	phan tich co phai la chan tuing sur thuc hay khong, cang la mgt van
+0.216	0.747	0.572	fe ding dE thao luan. Vi noi cho cing thi nhimg ngubri khac deu co
+0.212	0.725	0.576	menh ban rieng cia minh, va cang co lap truong va sur cam thu cia
+0.212	0.702	0.576	reng:ho. vi vay khong the lay gbe do cia menh tao de dinh lujn
+0.212	0.680	0.576	ngurdi khac ma ding voichan tuong su thuc dugc. Neu cac ban hieu
+0.216	0.660	0.572	duoe khai nifm nay, khi doc dtn viin de "tur hda" si tranh dugc su
+0.212	0.637	0.086	hieu 為m.
+0.271	0.615	0.517	Ty hoa la dong thai huong img （hay phin dng） tir hoa （nim
+0.216	0.593	0.572	sinh］ vi tr hoa （dai vin）， di co tu hoa thi phai co cic dong thai phi
+0.212	0.570	0.576	hoa nhap cac cung khdc （chdng ta se tim hicu vin de nay d chuong
+0.212	0.548	0.576	tidt）. Liy truing hop Hon Loc Iai tur Hoa Loc d "ngi cung" vh "tha
+0.216	0.525	0.572	cung" dE giai thich, cung menh co Hon Loc Indm sinh）， can cung
+0.216	0.505	0.572	menh khien sno Hoa L.oc ［nam sinh） nay Iai tu Hoa LAc, tir hba cing
+0.216	0.482	0.572	loai lal tur hoe se triet tieu Iuc tc dong vin co cia no. Diy la nguyen
+0.212	0.460	0.576	Ii co bin, nhung dong tdc friee tieu phai co qud trinh cia n6, khong
+0.212	0.438	0.576	phai he thay Hoa Loc lai tur Hoa Loc la mang y tugng cia no gach bo：
+0.216	0.417	0.476	ma se tieu hao din din tac dung cia H6a Loc （ndm sinh］.
+0.275	0.395	0.506	Vidu nhu, cung menh co Hoa Loc Inim sinhl loi tur Hoa Loe：
+0.271	0.372	0.517	H6a Loc Indm sinkh］ khien menh too giau cam xic, da tink
+0.216	0.352	0.572	nhung phin nhfeu deu la ngubi co "khliu phic" （c6 phic vt in
+0.216	0.328	0.576	uding）， njng tur tam tur duc, chuyen gi caing Iiy bin than minh lam
+0.216	0.307	0.572	trong, khong bao gto de ban than chiu thiet. Cang c6 the noi ho la
+0.216	0.285	0.572	ngubi ai ki, duroc ong Troi ban cho nhitu thir. Durbi phin img cia tu
+0.216	0.262	0.572	Hoa Loc, manh tao se nhin tit ca. Do la, se nhin het nhing gi "s6t
+0.216	0.242	0.572	dep"' do HGa Loc ［nam sinh］ mang lai, nhu gip co hoi khaiu phic thi
+0.216	0.218	0.572	nhat dinh si an, khitn bin than nhieu kha ning se phat phil, co the la
+0.216	0.197	0.569	ngubi da tinh da cam, v.v... Menh tao nhat dinh se kinh lich tat cal
+0.216	0.173	0.569	nhimg chuyen nay: nguoi khac danh gis the nio d6 la chuyen cia
+0.216	0.152	0.572	ngwai khic. Menh tao cho ring song the nao thi lam the ay. cho den
+0.219	0.105	0.030	462

@@ -1,0 +1,37 @@
+0.129	0.936	0.530	an lurong, thich hop lao tam hay thich hop lao luc.
+0.203	0.914	0.657	- Cung dien trach: Luan doan van the mua nha cira dat dai, co
+0.127	0.892	0.591	thira ke di san hay khong, hoan canh cu tri tot hay xau.
+0.201	0.868	0.659	- Cung phic dirc: Luan doan tinh hinh huomg thu tinh than
+0.127	0.846	0.735	va hoat dong tur tuong cia menh tao, do do co the biet dugc sd thich，
+0.127	0.823	0.733	nhan pham cao hay thap, cing co the luan doan menh tao thuoc mau
+0.127	0.801	0.733	nguoi hieu dong hay hieu tinh,hay thuoc mau nguoi be ngoai thi ua
+0.127	0.778	0.495	nao nhiet, nhumg noi tam lai wa yen tinh, v.v...
+0.201	0.756	0.661	- Cung phu mau: Xua goi la "cung tuong mao"， luan doan ve
+0.127	0.731	0.735	turong mao cia menh tao: vi co dia tien thien cia mot nguoi la thu
+0.125	0.709	0.737	huromg tir cha me （trong do co ca tuong mao）， nen ve sau co nhan doi
+0.125	0.687	0.737	thanh "cung phu mau"， ding de luan doan tinh cam gitra menh tao
+0.125	0.663	0.737	voi cha me, tinh trang hon nhan cua cha me, hoan canh cia cha me
+0.123	0.639	0.708	ldic menh tao con be; co duroc cha me giao duc, che cho hay khong.
+0.201	0.595	0.661	Thoi co dai, phu nir khong co "'quan loc"， nen cung quan I6c
+0.123	0.570	0.741	goi la "cung y loc". Ddi vdi nguoi xuat gia lam tang nhan hay dao si，
+0.123	0.548	0.739	ngubi xua cing dat ten goi 12 cung khac voi nguoi binh thuong, nhu
+0.123	0.525	0.739	sau: Cung menh, cung huynh de, cung dao tinh, cung do de, cung tai
+0.123	0.501	0.739	bach, cung tat ach, cung thien di, cung no boc, cung su hieu, cung
+0.123	0.480	0.641	dien trach, cung phiic dic, cung tuong mao （hay phu mau）.
+0.199	0.456	0.665	Tren la 12 cung, chura noi den cung than, bdi vi cung than phai ki
+0.123	0.432	0.739	thac vao mot trong sau cung sau: phic durc, phu the, su nghiep, tai bach，
+0.123	0.408	0.739	thien di, va cung menh. Tinh chat cua cung than, thong thuong dugc xem
+0.123	0.387	0.741	la khuyrh hudng n6 Iuc hau thien, tirc menh tao co tha lam duoc gi, do
+0.125	0.363	0.737	xoay chuyen xu the cia menh van duoc khong. D6ng thoi cing co the xem
+0.125	0.341	0.741	menh tao doi voi duc vong va sur hurong thu vat chat nhu the nao, khac voi
+0.127	0.318	0.735	cung phtc dirc chi yeu chi hien thi ve phuong huong, xu the tinh than cia
+0.127	0.295	0.735	menh tao, tuong phan voi tinh vat chat cia cung than. Cung menh tot ma
+0.127	0.273	0.737	cung than khong tot, menh tao hudng thu vat chat chua chic duoc doi dao；
+0.127	0.249	0.737	cung than tot ma cung menh khong tot, menh tao kho phat trien duroc toan
+0.127	0.227	0.041	luc.
+0.205	0.206	0.659	Cach bay bo 12 cung cia Tir Vi Dau s6, mai cung deu d "tam
+0.129	0.181	0.723	phurong tir chinh" cta n6, do d6 12 cung la co 12 t6 hop quan he. nhur sau：
+0.203	0.157	0.441	- Cung menh: thien di, tai bach, quan loc.
+0.203	0.134	0.478	- Cung huynh de: no boc, dien trach, tat ach.
+0.129	0.087	0.029	48
+0.474	0.092	0.390	TRUNG CHAU TU VI DAU SO -TAM HOP PHAI

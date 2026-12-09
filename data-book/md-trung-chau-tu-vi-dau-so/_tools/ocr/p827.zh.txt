@@ -1,0 +1,35 @@
+0.221	0.933	0.650	Bat ke nam menh hay nir menh. Thai Am sau khi Hoa Khoa
+0.144	0.911	0.589	deu co the cai thien tanh chat voin bat Ioi o cung phu the.
+0.222	0.890	0.649	O dai van hoac Iunu nien ma gap tinh he nay, chi chi ve durps
+0.142	0.866	0.729	nguo: ta tan thuing bieu hifn cia ban than menh tao, quan trong
+0.142	0.843	0.331	nhait la co hoi de phat vupt len.
+0.220	0.801	0.653	Thai Am doc toa, Hoa Khoa 6 hai cung Mio hoac Dau; doi
+0.139	0.776	0.734	nhau voi Thin Ding: cung tam hop la Thai Durong dic tpa va Thien
+0.140	0.754	0.575	Lurong dfic toa; tam phurong hir chinh deu gap sat tinh.
+0.218	0.731	0.653	Thai Am Hoa Khoa i cung Mao khong bang rung Dau, vio
+0.137	0.707	0.734	cung Mao thi lac ham, va khong thanh cuc"phan boi~ （khong gip
+0.135	0.684	0.738	seo koc, Thai Durong o cung Hoi lai dong do voi Da La）. Cho nen Thai
+0.138	0.663	0.733	Am Hoa Khoa o cung Diu dE durpc nguti ta trong dung, con o cung
+0.136	0.639	0.458	Mio thi ral co the dhi vE ty sing bai minh.
+0.213	0.616	0.657	Tinh he nay co mot uru diem, bat ke o cung Mao hay d cung
+0.136	0.595	0.737	Diu, deu chi ve Lam ting phong thai cia menh tao.co phong cach ca
+0.133	0.570	0.740	nihin dhc biet. Nhung thori hin dai, nhom sao nay. lai thuring co
+0.133	0.548	0.739	khuyrh hurGng dong tinh Luy n aii Thai Am Hoa Khoa lam Iurc haip
+0.133	0.525	0.174	din cang manh
+0.211	0.501	0.664	O dai vin hoic lunu nien ma gap nhom tinh he nay, chi chii ve
+0.131	0.479	0.177	thmn tinh vui ve.
+0.211	0.432	0.662	Thai Am doc toa, Hba Khoa 6 hai cung Thin hoac Tuat （0
+0.131	0.409	0.741	cung Thin cbn gAp LGc T6n）； Thai Durong ria doi cung doc tpa; cung
+0.131	0.386	0.645	tamn hop la Thifn Co dfc tpa va Thifn Ding, Thifn Lurong”.
+0.209	0.363	0.664	Thii Am neu khong Hoa Khoa, thi 6 cung Tuat uu hon 6
+0.129	0.340	0.745	cung Thin, nhumg sau khi Hoa Khoa c6 the chi vE nim quyen va
+0.125	0.316	0.639	hindh pitsp, quin di hay canh slt; d cung Tuat van tot hom.
+0.209	0.294	0.665	Hba Khoa 6 cung Tuat thi cung thitn di la Thai Durong 6
+0.129	0.270	0.743	cun0g Thin, hoi LAc Tdan, va dhia ra mft sao Hoa QuyEn, mot sao H6a
+0.125	0.247	0.749	Khoa, vin trinh stng sia, hon xa Thhi Am d cung Thin. Vi vay nen
+0.123	0.224	0.752	roi xa que hurong df phat trifn, chi vE quy hiEn. Day La su khic biet
+0.125	0.201	0.747	rat quan trong giiea hai cung Thin vh Tuat. Nhumg bat ke trong tinh
+0.123	0.180	0.752	hinh nio, Thai Am 6 Thitn La, Dia Vang" deu ura Hba Khoa, c the
+0.121	0.156	0.754	a0 phes Thitn La, Dia Ving' mni tba Ankh sdng cho nen dbi nguti he
+0.121	0.132	0.667	sE co bifu hitn tft, abn co tthuf ckil thitn ap bait Ioi vE homn nhin.
+0.476	0.089	0.396	TRURG CRAL TO W BAU BO- TAN BOR PIAI

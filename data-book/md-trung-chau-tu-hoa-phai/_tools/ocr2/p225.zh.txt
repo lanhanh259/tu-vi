@@ -1,0 +1,36 @@
+0.310	0.919	0.274	cip, khitin cira ngo giao dich ting thim "bitn sor.
+0.346	0.897	0.179	Cung tai bach co Kinh Duong
+0.349	0.877	0.346	Trong Tir Vi Dau S5, Kinh Duong thuing duoe coi la hung
+0.310	0.854	0.382	tinh, nhung lic no toa lac o cung thi bach thi khing phai hodn toin la
+0.308	0.832	0.056	hung ach.
+0.346	0.811	0.346	（1） Lic xung phong him trin, Kinih Duong c6 luc tao tac cuc
+0.310	0.790	0.385	manh. Neu cung thi bach co sao niy, bait husn la dfc toa hay c6 sao
+0.310	0.768	0.349	khbc ding cung, dfu chi veco ding khi dim rhifm cong vikfc.
+0.349	0.746	0.344	（2） Kinh Durong o cung thi boch khh co Iot cho chc cong vitc
+0.310	0.724	0.382	mang tinh chat nghitp vw. thdi d6 Lam vifc nhanih chong va co hieu
+0.310	0.702	0.382	sult, nhung Igi co cho khong hop voi le thubng tinh cia con nguot，
+0.310	0.680	0.149	day lh khuyet dim cia no）
+0.349	0.658	0.346	（3） Cim thanh dpl dao hudng ra "aia ngi giao dich'"， cing
+0.310	0.635	0.382	giing nhur cfm "dao" dE 'cunp thi, vi viy co him y la khong thdal
+0.308	0.614	0.385	hitp hale kho dung thong. Do Kinh Duong c6 sdre manh khs I，
+0.310	0.593	0.382	nen khi d cung thl bach cing co thE lh dpi luns manh, hodc l bac al
+0.308	0.571	0.385	ngooi khoa, bdc si stn khoa, cing thich hop Lam qudn nhin chnlh sit
+0.308	0.549	0.385	neu lh nguoi o trong gioi thuong nhin, di chinh tinih thude tinh chai
+0.308	0.527	0.385	vin. ho caing dam roi xa gia dinh, que hong dE muu sinh holc mao
+0.346	0.483	0.346	（4） Lic o trong vin xSiu, Kinh Duong se bitin thinh "thin pha
+0.308	0.460	0.272	bair, do tinh xung ding mi chufe tai hoa thi phi
+0.349	0.418	0.138	Cung tai bach co Di La：
+0.349	0.394	0.344	Da La trong Tir Vi Diu S6 cing thufe ve hung tinh nhu Kinh
+0.308	0.375	0.385	Duong, nhung Da La hoi "cin" chir khong "shc ben" nhur Kinh
+0.308	0.352	0.385	Duong. Vi vay hifu suat Lam vife khbng cao, ngoan c6, c6 chaip kiti
+0.308	0.330	0.385	gidi cia bin than，： thieu uyEn chuyin trong hc ing xir; di lam roi thi
+0.308	0.308	0.385	dinh cimg, khong buing, day lh unu dim mi cing la khuyet diim
+0.308	0.286	0.069	cia sao nay，
+0.346	0.266	0.346	（1） Lic Da La xuit hifn o cung thi bach, trong nghe nghitp
+0.308	0.244	0.385	khong phai moi chuyin deu thufn boi togi g, thuing thubng he thay
+0.308	0.224	0.385	chuyen sdp tot thi gip nhifu va cham, cing chi ve se vi "thgn" ma
+0.308	0.202	0.133	giy ra tinh hinh bat lpi.
+0.349	0.180	0.344	（2） Gidng nhu Kinh Duomg, lic vin xii di gily ra phien
+0.310	0.160	0.382	phirc, cha khac nhau li: Kinh Duong co ihf giil quyet rac rai mot
+0.308	0.116	0.077	THIEN CO LUAN
+0.667	0.109	0.021	225

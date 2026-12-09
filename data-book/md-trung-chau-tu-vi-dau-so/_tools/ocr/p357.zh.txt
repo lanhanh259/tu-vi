@@ -1,0 +1,37 @@
+0.133	0.936	0.721	thirc chuyen mon lam cho gla van humg thinh, nhu lam viec trong
+0.133	0.916	0.723	cac nganh nghe y khoa, phap luat, nghe thuat bifu dien, ngoai giao，
+0.133	0.892	0.721	quan he cong cong. quang ba. Gap Thien Co, thi chu ve chuyen vien
+0.133	0.871	0.721	may tinh, ke toan: gap Van Xuomg. Van Khic. co the theo nganh
+0.133	0.847	0.441	nghe thuat, hoac khoa thuat so tinh tuong.
+0.207	0.826	0.647	Cur Mon gap Hoa LOc, Hba Quyen, Hoa Khoa, va dugc cac sao
+0.133	0.803	0.721	phu ta hpi chieu, chi ve nha dung tai an noi hoac tri thic chuyen mon
+0.133	0.781	0.721	ma thanh danh. Neu dong thoi gap sat tinh, Thien Hinh, thi lam lanh
+0.131	0.759	0.725	dao bang hoi. Neu gip Hoa Cai, la nhan tai truyen ba ton giao. Khong
+0.131	0.736	0.725	co caic sao sat, ki, hinh, la nhan vat trong yeu trong chinh gioi hay trong
+0.131	0.714	0.632	quan doi, hoac la ngvoi co tieng tam trong gioi thurong nghiep.
+0.205	0.692	0.632	Cyr Mon neu co Thai Duong dong do, chi ve danh lom hon loi.
+0.205	0.669	0.653	Cu Mon neu co Thien Co doing do, thi su nghiep thuong co
+0.129	0.646	0.727	bieh dong, khong gitr mot nghe hay mot chirc vu, la nguoi nang ve
+0.131	0.624	0.419	ham mu6n vat chat, nhieu khong tuomg.
+0.205	0.600	0.649	Cu Mon neu co Thien Dong dong do, chu ve lam viec co dau
+0.131	0.578	0.166	ma khong duoi.
+0.205	0.555	0.651	Cu Mon thi cung su nghiep, neu cac sao sat, ki ma ning. lai
+0.131	0.533	0.725	gap Thien Ma, la khach giang hd phieu bat. Neu gip sao vin, thi
+0.131	0.510	0.390	cing ngheo nan, la van nhan that chi.
+0.205	0.466	0.191	（11） Thien Tuong
+0.205	0.443	0.651	Thien Tuong thi cung su nghiep, ua hoi chieu voi Hoa Loc，
+0.131	0.420	0.723	Hba Quyen, Hoa Khoa, LGc Ton, va cac sao phu ta, chu ve la nhan
+0.131	0.398	0.723	viat trong yeu trong chinh gibi, hay nhan vat lon trong gidi cong
+0.131	0.374	0.163	thurong nghiep.
+0.205	0.352	0.630	Thien Tuong co Tir Vi hoi chiet, nen lap than trong chinh gidi.
+0.205	0.331	0.651	Thien Tuong co cac sao cat hoi chieu, ma khong co sat tinh，
+0.131	0.307	0.723	chi vE lap than trong chinh gioi cing tot, nhung khong nen muru
+0.133	0.286	0.723	rinh gianh vi tri tdi cao, neu khong se thanh bia cho ngudi ta nham，
+0.131	0.262	0.581	lic deh nien han co van trinh khong tat se de nga ngwa.
+0.207	0.240	0.647	Thien Turong co Vi Khiic hoac Liem Trinh d6ng do, thich hop
+0.133	0.217	0.721	gia nhap quan doi hay canh sat, hai quan, cing co the theo nganh
+0.133	0.196	0.138	cong nghiep.
+0.207	0.174	0.649	Thien Tuing neu co "Vu Khic, Pha Quan" vay chieu, chu va
+0.131	0.150	0.723	su nghiep len xuong v6 thuong, khong thich hgp lam vifc trong
+0.129	0.103	0.043	360
+0.468	0.107	0.386	TRUNG CHAUTU VI DAU 3O -TAM HOP PHAI

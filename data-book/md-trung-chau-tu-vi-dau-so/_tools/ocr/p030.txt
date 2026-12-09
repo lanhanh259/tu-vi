@@ -1,0 +1,33 @@
+0.110	0.960	0.297	1.2. TAM ĐẠI TINH HỆ
+0.191	0.922	0.700	Từ Vi Đầu Số có ba tinh hệ lớn, gồm tinh hệ Bắc Đấu, tinh hệ
+0.111	0.892	0.384	Nam Dầu và tinh hệ Trung Thiên.
+0.191	0.872	0.698	Chủ tinh của tinh hệ Bắc Đầu là Từ Vi: các chỉnh diệu là
+0.109	0.845	0.783	Tham Lang, Cự Môn, Lộc Tân, Vẫn Khúc, Liêm Trinh, Vũ Khúc, Phá
+0.106	0.821	0.668	quản; các trọ diệu là Tả Phụ, Hữu Bật, Kinh Dương, Đà La.
+0.191	0.798	0.701	Chủ tinh của tinh hệ Nam Đầu là Thiên Phú; các chinh diệu là
+0.109	0.772	0.783	Thiên Co. Thiên Tưởng Thiên Lương. Thiên Đỗng, Thất Sát, Văn
+0.109	0.748	0.762	Xương: các trọ diệu là Thiên Khôi, Thiên Việt, Hóa Tinh, Linh Tinh.
+0.191	0.725	0.700	Chủ tinh của tinh hệ Trung Thiến là Thái Âm, Thái Dương:
+0.107	0.699	0.783	các chính diệu là từ hóa diệu: Hóa Lộc, Hóa Quyền, Hóa Khoa, Hóa
+0.109	0.674	0.485	Kị, kiêm quản các tá diệu và tạp diệu khác.
+0.191	0.650	0.700	Trong phái Trung Châu, ba tinh hệ sao này tổng cộng là 145
+0.109	0.625	0.780	sao, thưởng dùng là 115 sao, và 30 sao thuộc các sao quan trọng
+0.109	0.602	0.782	trong "Tùng Thân gia" L #. #, nhưng lúc luận đoán Đầu Số, chi khi
+0.109	0.577	0.784	nảo cẫn thiết mới tim vị trí của nó. Như khi gặp nguy co mất tiền,
+0.109	0.553	0.782	mới tim vị trí của sao Phi Tài tRt, để xem có xày ra tinh hình bị
+0.109	0.528	0.782	cướp của hay không; hoặc khi gặp nguy co bị tai nạn chảy máu, mới
+0.109	0.505	0.782	tim sao Huyết Nhận # 7 và Sát Nhận # 77 để xác định tính chất của
+0.109	0.478	0.152	sự kiện, v.v...
+0.109	0.411	0.515	13. CHỨC NĂNG CỦA CÁC NHÓM SAO
+0.189	0.364	0.703	Theo lưu truyển của phải Trung Châu Vương Đình Chi, các
+0.107	0.341	0.526	sao của Từ Vi Đấu Số được phân loại như sau:
+0.185	0.315	0.706	- Chinh diệu: Tứ Vì, Thiên Cơ, Thái Dương, Vũ Khúc, Thiên
+0.107	0.293	0.784	Đồng, Liêm Trinh, Thiên Phú, Thái Ẩm, Tham Lang, Cự Môn, Thiên
+0.109	0.269	0.474	Tưởng. Thiên Lương, Thất Sát, Phá Quân.
+0.187	0.244	0.604	- Phụ diệu: Tả Phụ, Hữu Bật: Thiên Khôi, Thiên Việt.
+0.189	0.220	0.606	- Tả diệu: Vẫn Xương, Văn Khúc, Lộc Tốn, Thiên Mã.
+0.189	0.195	0.593	- Sát tinh: Kinh Dương. Đã La; Hoa Tinh, Linh Tinh.
+0.189	0.171	0.703	- Hóa diệu: Hóa khi dựa theo thập can, hỏa thành 4 loại: Hóa
+0.113	0.149	0.781	Lộc, Hóa Quyến, Hóa Khoa, Hóa Kị: mỗi can có 4 sao, tổng cộng 40
+0.111	0.125	0.049	S0.
+0.476	0.083	0.416	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHẢI

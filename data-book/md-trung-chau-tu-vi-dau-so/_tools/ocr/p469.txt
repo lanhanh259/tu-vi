@@ -1,0 +1,54 @@
+0.207	0.940	0.109	Phiên âm:
+0.207	0.914	0.306	Tứ chính lai lâm cư vượng địa,
+0.207	0.893	0.357	Nhất sinh tước lộc định phi thường,
+0.207	0.869	0.294	Văn vi Phụ Bật y long phụng,
+0.205	0.846	0.358	Vũ chường binh quyền tả để vương.
+0.205	0.823	0.125	Dịch nghĩa:
+0.203	0.797	0.331	Tứ chính đên nơi ở đất vượng,
+0.203	0.775	0.361	Một đời tước lộc thật phi thường,
+0.203	0.752	0.343	Văn là phò tá bay rổng phượng.
+0.201	0.730	0.371	Võ nắm binh quyền trợ để vương.
+0.201	0.682	0.665	Cách cục này phạm vào bệnh "gộp chung". Bốn sao Tử Vì,
+0.127	0.661	0.739	Thiên Phủ, Thái Dương, Thái Âm trong Từ Vi Đâu Số nếu ở vào
+0.125	0.635	0.740	cung miếu vượng, thông thường sẽ có tính chất tốt lành, cho nên gọi
+0.123	0.614	0.742	là "tứ chính" (khác nghĩa với "tử chính" của "tam phương tứ
+0.125	0.591	0.740	chính"). Thực ra đây là do suy diễn từ tính chất tôn quý của bốn sao
+0.125	0.568	0.737	này, như sau: Từ Vi là chủ tinh Bắc Đầu tinh hệ; Thiên Phủ là chủ
+0.125	0.545	0.738	tinh Nam Đầu tinh hệ; "Thái Dương, Thái Âm" là chủ tinh Trung
+0.125	0.520	0.737	Thiên tinh hệ (Thái Dương chủ về ban ngày, Thái Âm chủ về ban
+0.125	0.497	0.064	đêm).
+0.127	0.454	0.097	ĐIÊN TRẠCH
+0.281	0.453	0.018	TI
+0.308	0.453	0.092	SỰ NGHIỆP
+0.499	0.454	0.084	GIAO HỮU
+0.641	0.454	0.035	MÙI
+0.686	0.455	0.074	THIÊN DI
+0.809	0.454	0.047	THÂN
+0.127	0.440	0.084	Cự Môa bình
+0.310	0.440	0.113	Liêm Trinh binh
+0.501	0.440	0.133	Thiên Lương vượng
+0.686	0.442	0.093	Thất Sát miếu
+0.308	0.427	0.138	Thiên Tưởng vuợng
+0.127	0.383	0.080	PHÚC ĐỨC
+0.310	0.379	0.070	Vi dụ 1:
+0.686	0.384	0.072	TẠT ÁCH
+0.821	0.384	0.035	DẬU
+0.127	0.369	0.109	Tham Lang miễu
+0.308	0.363	0.370	"Tử chính đồng lâm", chủ về làm người
+0.686	0.371	0.109	Thiên Đồng hinh
+0.308	0.345	0.187	quang minh chính đại.
+0.257	0.311	0.041	MÃO
+0.686	0.314	0.080	TÀI BẠCH
+0.805	0.317	0.053	TUAT
+0.686	0.302	0.097	Vo Khúc miều
+0.127	0.236	0.051	MỆNH
+0.261	0.234	0.140	DÂN HUYNH ĐẸ
+0.651	0.236	0.092	TI TỪ NƠ"
+0.819	0.241	0.037	HỢI
+0.127	0.223	0.074	Từ Vi miêu
+0.308	0.221	0.101	Thiên Ca hâm
+0.686	0.227	0.111	Thái Dương hồm
+0.127	0.210	0.103	Thia Phú miều
+0.454	0.157	0.080	H. 126
+0.471	0.082	0.392	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.121	0.072	0.041	472

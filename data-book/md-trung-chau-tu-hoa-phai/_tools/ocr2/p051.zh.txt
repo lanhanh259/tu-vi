@@ -1,0 +1,37 @@
+0.303	0.921	0.390	nguyen cuc, bitu thi ngubi phoi nghu yeu minh tao, hom nira tinh
+0.303	0.899	0.108	yiu rat nong bong
+0.344	0.877	0.349	- Cung vi thi bach cis cung phu the ISp thai cpc lh cung thiten
+0.305	0.857	0.018	di
+0.344	0.832	0.349	Lac Thur nol， "ta tam hiru that, tikc "3° lh cung phu the val
+0.305	0.810	0.387	"7 la cung thien di, vi vay cung thitn di tuong duong voi cung phu
+0.305	0.788	0.387	the thir hai. Lic lufin vE tirh camn wg chong, cung thitn di co the xem
+0.305	0.766	0.390	duyin hin nhin siu hay can, tinh huding doi dai nhau cht hung thfl
+0.305	0.747	0.387	nlo Lic ludn vE thi bech ois ngwoi phoi nghu, co thf xem vi nguon
+0.305	0.724	0.387	tEn cia, phuong hudng vin dung tien bac, va tinh trang tai chinh
+0.303	0.704	0.123	cia ngubi phoi ngiu
+0.344	0.682	0.349	• Cung vi tit ach cia cung phu the Ihp thai ave la cung nol
+0.305	0.662	0.026	boc
+0.344	0.638	0.349	Cung no bde lh cung vi tit ach vh cing la cung vi bdn the ldic
+0.303	0.616	0.390	cung phu the Lip thai cvc, la tuong trung cho dho hoa vh duyen voi
+0.305	0.594	0.387	ngubi khsc gidi cia ngubi phoi ngiu, ntn o the ding de xem
+0.305	0.571	0.387	khuynh huing tinh duc cing chi vE tinh trang sirc khde sinh de.
+0.308	0.552	0.385	tim tinh cia ngubi phbi rgiu. Ha D5 ndl "tam bit vi mdc'.， cung.
+0.308	0.529	0.385	phu the “3' lh chinh phail cung no boc "8' lh ngoai dini, trong
+0.305	0.508	0.385	truong hop niy neu cung phu the cia nguyin cuc khong c6 e hoi
+0.305	0.488	0.387	［nim sinhl. ml cung n6 boe cda nguyin cuc co nir hoa （nim sinh）， thi
+0.305	0.466	0.374	Iiy sir hba o cung nd boe cia nguyen cuc Lam "dung" aE lubn dodn，
+0.344	0.444	0.349	• Cung vi thien di cia cung phu the Ihp thi cre lh cung quan
+0.344	0.402	0.349	Xem quan hf giao vE'6 ben ngoli cia ngubi phbi nghu. Con
+0.305	0.380	0.387	dai bifu cho tinh cam ngoli hin nhin va finh duyen thir hai cia
+0.305	0.359	0.387	minh tgo; dai bifu cho duyin voi nguoi khkc gibi ngoli quan he vg
+0.305	0.337	0.385	chong Vi vay, nfu cung quan le co tih hdo （nim sinh］ thi kha di
+0.305	0.315	0.387	ngoai tinh. Niu cufe hin nhin voi nguyin phoi da thay doi thi cung.
+0.305	0.295	0.387	quan Ioc dai bieu cho tinh duyin thir hai, cho nin cing co the xem
+0.303	0.273	0.249	sau khi tai hon tinh duyin cit hung the nbo.
+0.344	0.251	0.349	• Cung vi no boe cia cung phu the lap thsi cuc la cung dien
+0.305	0.231	0.036	trach：
+0.344	0.207	0.349	Cung difn trach la cung vino bos, cin lh cung vi "tuyit tinh"
+0.305	0.187	0.387	lic cung phu the lip thai cyc, tirc hon rhin thanh hay bai co the nhin
+0.305	0.165	0.385	tir vite gia dinh oo hoa thuin hay khong. Cung vi no bfe cing la
+0.305	0.123	0.077	THIEN CO LEAN
+0.672	0.116	0.015	S1

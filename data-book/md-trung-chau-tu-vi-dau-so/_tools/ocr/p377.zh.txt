@@ -1,0 +1,37 @@
+0.136	0.935	0.717	sa0 phic, nhumng khong chu ve danh loi, bat ke canh ngo nhu the nao
+0.135	0.913	0.557	cing chi la dugc huong thu sinh hoat tinh cam thu vi.
+0.211	0.892	0.641	Do do nguai co Thien Dong thi cung phicdurc,neu nhap
+0.136	0.870	0.715	mieu, trong long thurong vui ve, tinh tinh chat phac. Du dang lam
+0.136	0.847	0.719	vifc, cing co niem vui trong cong viec, he co the tim thay su thu vi
+0.136	0.824	0.191	trong lic lam viec.
+0.209	0.804	0.643	Thien Dong thi cung phic dirc, thurong chi ve ua thich am
+0.133	0.781	0.719	nhac. Cip sao van, thi wa thich van nghe: gip cac sao dao hoa, thi wa
+0.133	0.759	0.637	thich trang diem, chai chuot, ma loi song co pham vi dac biet.
+0.207	0.738	0.647	Thien Dong cd cac sao sat, ki, hinh, hao hoi hgp, van chi ve
+0.133	0.714	0.719	tinh than vui ve, nhumg sinh hoat vat chat khong dugia. Cho nen co
+0.133	0.691	0.285	the la nguoi an ban lac dao.
+0.205	0.669	0.647	"'Thien Dong, Thai Am" d6ng d6, thong thurong chi ve
+0.133	0.648	0.721	huong thu; nhung neu Thai Am Hoa Ki, thi chi ve co be ngoai
+0.133	0.624	0.583	huong thu ma noi tam thuc ra nhieu buon phien, bat an.
+0.205	0.602	0.647	"Thien Ding, Cu Mon" dong d6, can phai khong co sat tinh
+0.133	0.579	0.721	hoi chieu, moi co the an huong. Neu gip sat tinh, thi nhieu ao turong，
+0.133	0.557	0.719	khong thurc te; sur hurong thu tinh than cua menh tao bien thanh chim
+0.133	0.534	0.719	dam trong giaic mong giira ban ngay; co Thien Hu dong do thi cang
+0.133	0.511	0.064	dung
+0.205	0.491	0.647	"Thien Ding, Thien Luong" dong do, khong nen co them
+0.133	0.467	0.719	Thien Ma hoi hop, chi ve phieu luru vo dinh. Neu lai gap Dia Khong.
+0.133	0.445	0.721	Dia Kiep, thi roi vao tinh huong Iuru lac chia li, co difu, menh tao lai
+0.133	0.422	0.719	lay su lang dang lam niEm vui. Neu khong co Dia Khong, Dia Kiep
+0.136	0.400	0.717	va Thien Ma, thi chi va sinh hoat vat chat an dinh, sinh hoat tinh
+0.133	0.377	0.719	than phong phi; neu hoan toan khong gap sat tinh, thi wa thich cuc
+0.133	0.356	0.431	song cua bac danh si "lac thien tri menh".
+0.205	0.313	0.158	（6） Liem Trinh
+0.209	0.288	0.645	Liem Trinh thu cung phic dirc, thong thuong chi va ban ron，
+0.136	0.266	0.717	vat va, hoac tuy giau co nhumg van nhieu lo lang, thich bon ba ban
+0.135	0.243	0.715	ron; hoac chi ve khong chi y cach bai tri noi minh sinh song. co cam
+0.136	0.222	0.497	giac h6n loan. Liem Trinh Hba Ki thi cang ding.
+0.211	0.198	0.641	Liem Trinh durgc hoi sao cat, van chi vE ban ron, vat va，
+0.138	0.177	0.255	nhumg nhieu hurbmg thy.
+0.211	0.154	0.641	Liem Trinh thi cung phic dirc, chi vE thich cuGc song cang
+0.138	0.110	0.039	380
+0.470	0.110	0.382	TRUNG CHAUTU VI DAU SO-TAM HOP PHAI

@@ -1,0 +1,37 @@
+0.212	0.920	0.576	hay a cung tai bach, chuyen ho lam, loi ho noi, khong phai la khong
+0.216	0.898	0.572	cd muc dich. Khong giong nhu nguoi H6a Quyitn va Hbu Ki cing o
+0.212	0.875	0.576	cung menh se vi gioi bien Iuan ma cay the hiep ngubi, tham chi noi
+0.216	0.853	0.119	khong Iya loi！
+0.271	0.830	0.517	Nhu da thuat o tnuroc, cung minh thay Hoa Ki, thuong thay-
+0.216	0.810	0.569	"djch dong"din dap lien tiep, nhung gia thiet trong cung menh con
+0.212	0.787	0.572	co tam hda khac hoic Dia Kiep hay Dia Khong, thi se co.iuc kiem
+0.212	0.767	0.576	che, lam kh6 "dich ding". Nguol co Hoa Loc, H6a Quytn, hay H6a
+0.216	0.745	0.572	Khoa thi menh deu co tam li loi ki: duong nhien, nguoil co Hba Ki
+0.212	0.722	0.576	thu minh cang khong ngoai le. Nhung Hioa Ki la "thu vio" va caing
+0.212	0.700	0.572	Ia ginh vic hau qud cia Hoa Khoa, Hoa Quyien va Hoa Loc, nen
+0.212	0.677	0.572	thong thuing nguoi co Hoa Ki tha menh, co the co mot nghe sol
+0.212	0.655	0.502	tnvong khi unu. Bo cling li cong hieu cia tinh chit "thu vho”
+0.271	0.633	0.517	Gid thiet trong cung con c cic sao khic, ching （tu c6 the
+0.212	0.612	0.576	anh huong den sao c6 tir hoa nhap vho; cho nen khong co lidogi chi
+0.212	0.588	0.572	xem xft tier hoa mi khong tinh din cong dung va atc anh.hudng cia
+0.212	0.568	0.572	chc sao khdc. Theo thuydt thong thuing, ngubil co Hoa Ki thd menh
+0.212	0.545	0.572	ra ngohi di gip chuyen thi phi, kh6 duge nhur y. Tren thuc tE, khong
+0.216	0.522	0.569	chic se nhu vay: vi tuy ngubi co H6a Kio cung mfnh khong sioi ma
+0.216	0.500	0.569	cang khong thich giao tE, se khong chi dong tranh thd quan he giao
+0.212	0.478	0.576	t, nhug khong c nghta l quan he giao sf cio ho kem. Hon ngra, w'
+0.212	0.455	0.572	n6 la "dich dong"， luc d ben ngoll se ghy nhitu chuyen thi phi, van
+0.212	0.433	0.572	co the co gang nghi cach de khong di ra ngohi, nhung cang dau phai
+0.212	0.410	0.182	la thuong di ra ngoai.
+0.271	0.388	0.513	Cung menh la "ngi cung"， cin Hoa Ki la "thu vio"， d6 lh ganh
+0.212	0.367	0.572	vhc hfu qud ctia H6o LAc, Hin Quyitn, Hoa Khow; ma khong phati la
+0.212	0.343	0.572	ngay nguioi ro Tin Jira bat dong: hudng hib, nguti cung menh thiy Hoa
+0.212	0.322	0.572	Ki thuong thuong luic gap chuyen lo Lng kho giai quyet, van co the di
+0.212	0.300	0.576	xa de giai toa ap luc；： con lic gap chuyen t6t ciing co thE di du lich da
+0.212	0.277	0.572	tur thuing cho minh. Cho nen khong c li do noi nguti cung menh co
+0.212	0.255	0.572	H6a Kivan o ben ngoii, xuat ngoai khong t6t. Xin dimg quen, H6a Ki
+0.212	0.232	0.576	Inam sinhl o“nga cung" la "thu vao"， nen khong mang luc tac dong
+0.212	0.212	0.576	cia Hoa Ki "bin quar doi cung. Nhung lic cung menh tur H6a Ki. thi
+0.212	0.188	0.576	ding la van & ben ngoai, xuait ngoai khing dupc tot; d ben ngoai di
+0.212	0.165	0.572	8Ap chuyen khong thuan loi hon. Co dfeu, nguti co Hoa Ki thi menh
+0.212	0.142	0.498	lic ra ben ngoii, di xa, xuat ngoai de nho nha, day la sur thurc.
+0.212	0.095	0.156	KHAN THIEN BI NGHI

@@ -1,0 +1,35 @@
+0.209	0.937	0.154	- Nguyên văn:
+0.217	0.917	0.146	EA**я*.
+0.213	0.895	0.298	Nhật Nguyệt tôi hiềm phản bôi.
+0.211	0.871	0.138	- Dịch nghĩa:
+0.214	0.851	0.417	Thái Dương, Thái Âm rất ngại phản bối.
+0.211	0.826	0.113	- Chú giải:
+0.214	0.807	0.639	Thái Dương ở cung Tỉ, Thái Âm ở cung Ngọ; Thái Dương ở
+0.138	0.784	0.713	cung Tuất, Thái Âm ở cung Thìn; Thái Dương ở cung Hợi, Thái Âm
+0.138	0.762	0.392	ở cung Ti, gọi là "phản bối" (trở mặt).
+0.211	0.716	0.154	- Nguyên văn:
+0.218	0.695	0.172	#Fatt5*1t
+0.214	0.673	0.294	Âm Dương tả hữu hợp vi giai.
+0.213	0.650	0.140	- Dịch nghĩa:
+0.215	0.628	0.551	Thái Dương, Thái Âm, Tả Phụ, Hữu Bật tụ hợp là tốt.
+0.211	0.604	0.115	- Chú giải:
+0.216	0.585	0.637	Lấy trường hợp Thái Dương đồng độ với Tả Phụ; Thái Âm
+0.140	0.561	0.715	đồng độ với Hữu Bật; là chính cách. Kế đó là trường hợp Thái
+0.140	0.540	0.616	Dương đồng độ với Hữu Bật; Thái Âm đồng độ với Tả Phụ.
+0.211	0.494	0.158	- Nguyên văn:
+0.220	0.472	0.172	E*23**
+0.216	0.450	0.419	Nhật Nguyệt Dương Đà đa khắc thân /thấn.
+0.211	0.426	0.142	- Dịch nghĩa:
+0.216	0.406	0.637	Thái Dương, Thái Âm, Kinh Dương, Đà La phân nhiều khắc
+0.138	0.381	0.125	người thân.
+0.213	0.359	0.111	- Chú giải:
+0.214	0.339	0.341	Miếu vượng thì chưa chắc đúng.
+0.209	0.292	0.160	- Nguyên văn:
+0.219	0.272	0.278	E AN8*8*,***.
+0.213	0.249	0.495	Nhật Nguyệt hãm cung phùng ác sát, lao lục bôn ba.
+0.209	0.226	0.150	- Dịch nghĩa:
+0.209	0.206	0.641	Thái Dương, Thái Âm ở cung hãm gặp ác sát tinh, chủ về vất
+0.135	0.183	0.117	vả bôn ba.
+0.211	0.161	0.117	- Chú giải:
+0.136	0.117	0.236	KHÁM THIÊN GIÁM BÌ CÁP
+0.799	0.114	0.041	sas

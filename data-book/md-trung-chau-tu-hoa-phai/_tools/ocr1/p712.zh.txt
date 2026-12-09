@@ -1,0 +1,33 @@
+0.219	0.918	0.569	ach cua thien ban, hoac Hoa Quyen ［dai vin］ nhap cung dien trach
+0.219	0.895	0.569	ciia thien bin, Do y tuong cia hai cung tring diep. va y turong cia
+0.219	0.873	0.569	Hoa Quyen nhap cung dien trach, nen imng.nghigm thuong thuong
+0.219	0.852	0.569	xuit hifn d cung tring difp niy.c6 the dodn dinh sur kifn xiy.ra si
+0.216	0.830	0.416	co lien quan dtn viin de sic khde va cach chira tri.
+0.275	0.775	0.513	Ba phuong phap luin doin o trein la cach vin dung co bin
+0.216	0.755	0.572	cua tir hoa ［dai vinl. Cac ban can biet, anh hubng do tir hoa fdei
+0.216	0.732	0.569	vinl giy ra deu co y nghia "dung xung the". Phai ndm vimg cac
+0.216	0.708	0.572	phep tic thust o tren moi co the phan tich anh huing cia dai vin
+0.216	0.688	0.569	doi voi menh ban nguyen cuc. Vi du nhur Hoa Ki ［dai van］ nhip
+0.216	0.665	0.569	cung thien di cia thien bin va xung kich cung mfnh cta thien ban；
+0.216	0.643	0.569	vi xung kich cung menh cta thien ban, nen bat luan Hoa Loc （dai
+0.216	0.620	0.569	vin］ nhip cung nio, d6i voi menh tao, sur xung kich niy nthat dinh
+0.219	0.597	0.561	phai manh Jet hon Hoa Ki xung kich cung menh cua dia ban; hor
+0.219	0.578	0.561	ntra, St se gay ton hol mang tinh vinh vien: Lal vi du nhur, cung
+0.216	0.555	0.569	menh cia doi vjn nay tring difp:voi cung phiic dic cda thien ban，
+0.216	0.532	0.569	vin dung tinh chat cia hal cung trig difp. c6 the dofn dinh trong
+0.216	0.508	0.569	dai vin niy, vi tinh cam, se xhy ra vin de, doi voi minh tgo se gay
+0.216	0.488	0.572	ra that loi rat lom, vi ton hai nay mang tinh vinh vien, tqo thianh vet
+0.216	0.465	0.569	thuong trong tim Hon vinh vien khong cach nio lanh. Tuong tnmg
+0.216	0.442	0.569	trong cudc sding thuc t la, mot khi chia tay. dfn gia din chet cang
+0.216	0.418	0.569	khong gip Iai nhaul Do do ngohi y nghia rong co bin cia chc cung.
+0.212	0.398	0.572	cic ban con chn suy nghi them ve tinh chat cia hai cung tring difp.
+0.216	0.373	0.572	nhu trong cach phan tich tir hoa trin day, thi moi c6 the lusn dodn
+0.212	0.352	0.093	chinh xic.
+0.271	0.308	0.506	9.3.2. Truring hop Lfc va Ki |dgi vgn］ phat xuft tir tha cung
+0.271	0.263	0.513	Gia thiet ong A hien tei hanh han din cung no bac （la "tha
+0.216	0.242	0.565	cung" cua thien ban）， can cung dai vin si dan phat tir hoa rhip "ngil
+0.216	0.222	0.569	cung" hoic "tha cung" cia thien ban, ching ta se can cir vao day del
+0.212	0.198	0.572	luan doan ve tinh hinh cat hung hoa phic cia 6ng A trong dai vin
+0.212	0.175	0.576	nay. Truong hop nay bao gom mot s6 tinh huoing, xin phan tich nhu
+0.216	0.153	0.037	Sau：
+0.216	0.095	0.152	KHAM THIEN BENGHI

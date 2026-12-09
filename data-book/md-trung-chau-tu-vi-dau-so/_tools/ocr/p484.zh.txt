@@ -1,0 +1,54 @@
+0.120	0.932	0.714	thuoc cach cuc"Ma dau doi kiem" tuy phi quy nhurng khong hin
+0.200	0.906	0.653	Neay nay it nguoi co khanang"wy tran bien cuxmg" nhony
+0.122	0.878	0.366	cing co the la giang ha hao han.
+0.202	0.834	0.340	- Menh li phing khong cach
+0.207	0.814	0.650	Cach cuc "Menh li phing khong” nirc la Dia Kiep va Da
+0.124	0.785	0.735	Khong ihu menh, cung menh lai khang cb sa0 cat （Xem hinh 14）（a
+0.127	0.756	0.074	ca noi：
+0.211	0.737	0.187	空曜来临吉曜无，
+0.211	0.714	0.189	求名求利总成虚，
+0.211	0.689	0.189	济闲孤独方延寿，
+0.211	0.664	0.191	富貴荣华过隙驹，
+0.209	0.640	0.117	Phien am：
+0.211	0.615	0.323	Khong difu Iai lam cat difu vo.
+0.211	0.593	0.339	Cau danh catu Igi tong thanh hu，
+0.214	0.568	0.380	Thanh nhan co doc phuong diin tho，
+0.214	0.543	0.337	Phii quy vinh hoa qua khich cau.
+0.214	0.518	0.134	Dich nghia：
+0.214	0.496	0.396	Sao khong den ma cat dieu khong，
+0.214	0.472	0.341	Cau danh cau lgi moi viec hu，
+0.214	0.448	0.382	Thanh nhan co doc song mbi tho.
+0.216	0.423	0.368	Vinh hoa phi quy se chong qua.
+0.302	0.379	0.021	TI
+0.330	0.379	0.078	TATACH
+0.474	0.379	0.043	NOO
+0.519	0.380	0.095	TAIBACH
+0.674	0.385	0.103	MunTiNG
+0.825	0.392	0.031	Tui
+0.140	0.381	0.076	THIEN DI
+0.140	0.366	0.111	Lle Trink ham
+0.333	0.366	0.109	Cy MBa wuynk
+0.528	0.367	0.132	Tltn Tirg nhdn
+0.719	0.371	0.105	Taufe Dheg Po
+0.142	0.353	0.142	Tham Lang hdm（Ki）
+0.139	0.308	0.089	GIAO HDU
+0.273	0.309	0.049	THIN
+0.332	0.305	0.458	ZBuoi sinh git Tl, neay 1. ihAng 10, nam u.Tl.
+0.144	0.297	0.097	Thal Am nhdn
+0.719	0.299	0.092	va Kads ned
+0.140	0.237	0.095	SVNGHIEP
+0.273	0.237	0.049	MAo
+0.717	0.241	0.082	HUYNH 8.
+0.144	0.227	0.105	Thltn Phd binh
+0.142	0.167	0.105	DIEN TRACH
+0.281	0.166	0.144	DAN PHGCDUC
+0.478	0.162	0.045	5UU
+0.521	0.161	0.086	PHUMAU
+0.690	0.167	0.078	TI MCNM
+0.333	0.152	0.082	Ti Vimidu
+0.522	0.151	0.111	Thla Ce mid
+0.719	0.154	0.039	Peu
+0.333	0.138	0.119	Phe Qula roymg
+0.717	0.131	0.057	Du k
+0.483	0.085	0.080	H. 143
+0.138	0.052	0.248	KHAM THIEN GIAM BI CAP

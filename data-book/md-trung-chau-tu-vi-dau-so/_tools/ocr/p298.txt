@@ -1,0 +1,38 @@
+0.136	0.937	0.491	Thiên Hình, thì trong đại hạn này sẽ phát bệnh.
+0.214	0.916	0.612	Lấy trường hợp trên làm ví dụ, bạn đọ: có thể thấy đi
+0.136	0.895	0.398	phần nào phép tắc luận đoán tật bệnh.
+0.214	0.871	0.641	Dùng Đầu Số luận đoán tật bệnh, hoàn toàn iấ; nguyên li
+0.136	0.849	0.717	ngũ hành âm dương của Đông y làm căn cứ, cho nên rất khỏ iuân
+0.136	0.826	0.717	đoán kết hợp với tên gọi các bệnh theo y học hiện đại. Dưới đây xin
+0.136	0.804	0.620	trình bày một số nghiên cứu đối chiếu của Vương Đình Chi.
+0.213	0.781	0.639	Liên quan đến tri thức về nguyên lí ngũ hành sinh khắc và
+0.136	0.758	0.425	ngũ tạng lục phú, xin giới thiệu như sau:
+0.211	0.737	0.641	"Tâm" (tim) thuộc hoa, "tiểu trường" (ruột non) cũng thuộc
+0.138	0.714	0.682	hòa; hoa cũng là hệ tuần hoàn và hệ thần kinh; ở ngũ quan là lưỡi.
+0.211	0.693	0.641	"Can" (gan) thuộc mộc, "đảm" (mật) cũng thuộc mộc; mộc
+0.136	0.669	0.394	cũng là hệ nội tiết; ở ngũ quan là mắt.
+0.211	0.648	0.643	"Ti" (tuyến tụy, lá lách) thuộc thổ, "vị" (dạ dày) cũng thuộc
+0.138	0.625	0.513	thổ; thổ cũng là hệ tiêu hóa; ở ngũ quan là miệng.
+0.211	0.604	0.643	"Phế" (phối) thuộc kim, "đại trường" (ruột già) cũng thuộc
+0.138	0.580	0.491	kim; kim cũng là hệ hô hấp; ở ngũ quan là mũi.
+0.211	0.558	0.641	"Thận" thuộc thủy, bàng quang cũng thuộc thủy; thủy cũng
+0.136	0.535	0.598	là hệ thống bài tiết và cơ quan sinh dục; ở ngũ cung là tai.
+0.214	0.513	0.639	Căn cứ ngũ hành sở thuộc này, đương nhiên có thể biết bệnh
+0.138	0.490	0.715	-àn tấn tà thàn cà cig chả cung tật ch, co sát tinh, vi vũ Khúc thuộc
+0.137	0.468	0.715	âm kim, chủ về âm kim bị tổn thương, cho nên bệnh ở phế hoặc đại
+0.138	0.446	0.715	trường; nhưng vi có kim khắc mộc, nếu Vũ Khúc hội hợp với các sao
+0.138	0.424	0.715	quá mạnh, như Hóa Lộc, Hóa Quyền, Hóa Khoa và các sao cát, thì
+0.137	0.402	0.715	kim thịnh sẽ làm tổn thương mộc, có khả năng gan, mật, mắt sẽ mắc
+0.138	0.379	0.713	bệnh, do đó cũng có thể hị mắt vàng, viêm gan, v.v... Nếu cung
+0.137	0.357	0.715	mệnh gặp các sao sát, hình, kị thì có thể căn cứ vào đây mà suy ra để
+0.138	0.334	0.060	định.
+0.215	0.314	0.639	Căn cứ nguyên lí ngũ hành tương khắc, có thể biết một số
+0.138	0.289	0.368	quy luật cơ bản đề xem về tật bệnh:
+0.213	0.270	0.639	Hóa bị thủy khắc, thủy quá mạnh, chủ về các bệnh ở tim và
+0.137	0.247	0.715	ruột non, hệ tuần hoàn và hệ thân kinh, hoặc đầu lưỡi và khoang
+0.138	0.220	0.076	miệng.
+0.216	0.204	0.634	Mộc bị kim khắc, kim quá mạnh, chủ về các bệnh ở gan mật,
+0.138	0.180	0.218	hệ nội tiết, hoặc mắt.
+0.214	0.159	0.639	Thổ bị mộc khắc, mộc quá mạnh, chủ về các bệnh ở dạ dày.
+0.138	0.113	0.230	KHÂM THIÊN GIẢM BÍ CẤP
+0.803	0.112	0.039	301

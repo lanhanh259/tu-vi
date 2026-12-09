@@ -1,0 +1,38 @@
+0.308	0.919	0.387	tat nhien Ih rat cing quln, nhumg dhing ta thubmg thaiy hoie tail
+0.308	0.897	0.387	nghe co mgt s5i ong chi lom vin rat co tifn, sau khi pha san tien cia
+0.308	0.875	0.387	ho chi giam di ma thoi. Tir minh ban co the luSn dodn ra kifu pha
+0.308	0.854	0.387	san ac tinh, duc khoft thi sin chung bo vho niil rilng hay khong?Dip
+0.308	0.832	0.346	in la duoc. Nhung co phai luin doin tir cung tai bach khong？
+0.349	0.811	0.346	Mot cong ti l6m trube khi pha sin, nhat dinh phai co dhiu hieu，
+0.308	0.790	0.387	nhu vay trong mfnh bin Diu S5 cing sf co hitn thi tuong img. Mit
+0.308	0.766	0.323	sur kien Ion, cin phai gihi dodn tir che chinh tinh va nr hoa.
+0.349	0.747	0.344	Dong co diu tu oo the doin ra tir cung tai bech, nhung tinl
+0.308	0.726	0.387	huding tt hay xfiu sau khi dSu tu, lh chuytn cia hai ba nim sau, cho
+0.308	0.704	0.387	nen lGc gidi dodn khong the chi ding chc sao o cung tai bach cia luu
+0.308	0.684	0.108	niin dE luin doin.
+0.349	0.662	0.346	Gili dodn menih bin Diu S5 cfin phli co tinh xuyin sudt.
+0.308	0.638	0.387	Biding nhur Iic gial dodn tinh cim hon nhin, d5i vol su c li hon, col
+0.308	0.618	0.385	rit nhieu vin de ds lufn dokn, khing phil tit ch dfu vi ngoai tinh
+0.308	0.598	0.387	mi con co nining nhin t5 kbe the ding nihur tifn bac, ch tinh gia
+0.308	0.576	0.387	dinh, benh tit, v.v... NEu mufn gili doin mot cich tuong tin vfl
+0.305	0.554	0.390	nhing bithn of thay dsi trong hon nhin, chc sao d cung tai boch cing
+0.308	0.532	0.387	c sic dnh huing khi quan trong. Nhumg xin cc ban dimg hifu I6m
+0.308	0.510	0.387	Ih lly cung tai bach de giai doin inh huing cia tien bac dsi voi hon
+0.305	0.488	0.290	nhan, ma la vino cin co mdey nghia khic siu hom！
+0.346	0.466	0.349	Tao thank "phs cuc' oung thi bech thuing thuing la vi Hoa
+0.308	0.443	0.385	Ki thc qusi. Nhumg chi mdt sao H6e Ki thi kang tao thinh tin hal
+0.308	0.423	0.388	duoc, nhat la Hoa Ki ［nim sinhl, do chi ia bieu thi quan niem vel
+0.305	0.401	0.390	phuong phap kitim tien via cich li tai, khong c6 inh huing truc titp
+0.308	0.380	0.385	dein tinh hinh “c6 tifn" hay "khbng c6 tifn' vh ning hurc kitim tien，
+0.305	0.359	0.390	Day la nihgn thirc t5i co bin vE cung tii bache; cin qui can chi tri su
+0.305	0.335	0.387	thang bing cia cung thi bach Ih cung quan lfc. Phuong phap luin
+0.308	0.313	0.387	doin cung tai bach c6 the xem la bifu tnung cia "ngubi sbng trong
+0.305	0.291	0.387	giang ho" cin chic sao d cung quan Ie la ding dE lujn dokn thai do，
+0.305	0.269	0.387	Hinh thin "lic o trong giang ho : l ngpo man, co tich, phin the ghet
+0.305	0.247	0.387	doi, hay hop quan, ham hai nguoi thitn luong, c6 tham vong lam
+0.305	0.226	0.292	"vo lim minh chi"， hay chi ia con t6k thi ma thoi...！
+0.344	0.204	0.349	Muoin kieim tien den toi ma khing co la gan cia ke co ling da
+0.305	0.184	0.387	den Li thi mat thang bing mit khi mat thing bing thi se rot logn.
+0.305	0.160	0.387	Neu cung quan Ioc la Hoa Quyin Iai co them Hba Tinh hoic Kinh
+0.305	0.118	0.077	THIEN COLELAS
+0.667	0.109	0.021	21

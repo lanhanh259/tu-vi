@@ -1,0 +1,20 @@
+0.216	0.922	0.401	whoa.enh ban uete nhu sauem ainn
+0.275	0.898	0.506	Cam mot menh ban trong tay, duong niien phai quan sat va
+0.216	0.875	0.565	phan tich theo mot trinh ty nhabdinh, nhung hign khong phuai ta chu
+0.216	0.853	0.572	de chinh, nen xin lurgc bot, ban doc cd the thir tur minh guan sat
+0.212	0.832	0.569	tugng trong menh ban theo trinh tu. Bay gio chung toi xin phin tid
+0.212	0.810	0.431	nhung diem chinh yeu cua van de neu tren nhu sau：
+0.271	0.787	0.509	Truoc tten quan sat thay menh tao la nguo sinh nam pinh
+0.216	0.763	0.569	Mio, lai nhin cung o cung huynh de, tam hop cua cung huynh de la
+0.212	0.743	0.572	cung tst ach va cung dien trach co anh huong lan nhau, deu co lien
+0.212	0.720	0.297	quan din tai bach, co the, hon nhan.
+0.729	0.578	0.048	ME DAL
+0.216	0.475	0.138	TATAEIE OUY SEA
+0.643	0.475	0.134	PHIENC DECCANITIIA
+0.361	0.288	0.037	15-84
+0.480	0.268	0.045	H. 38
+0.275	0.223	0.301	Hoa Ki ［nim sini］ o cung phic dirc
+0.275	0.202	0.509	Cung phic die chi ve phic khi, la cung vi dao dirc （xem
+0.216	0.178	0.569	phiim tinh, dikc tinh, tam tinh）： la cung vi chi ve huing phude va
+0.216	0.157	0.565	thi tac: chi vi nhan sini quan tich cuc, tieu cuxc, lgc quan, bi quan，
+0.216	0.135	0.476	yeimn the, tur ki, v.v..deu co lien quan den cung phicdic.

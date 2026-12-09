@@ -1,0 +1,35 @@
+0.308	0.918	0.387	phai dua vao Thien Co thr phic, nhung rit co thg se xay ra cac tinh
+0.308	0.897	0.146	husing vi duyen nhur sau
+0.346	0.874	0.254	• Khing tim duoec co hdi tro chuyin trao dsi
+0.349	0.854	0.346	• Lic tro chuyin trao dsi di bi la de sang hubng nbi nhimg
+0.308	0.832	0.387	chuyin linh tinh v6 b5, Sau tait ca nhing kh6 khin moi tim duge co
+0.308	0.808	0.385	hoi thich hop de tro chuyin, lyi tranh cai nhimng chuyin ching ien
+0.308	0.786	0.387	quan gi din hai nguit, thdo buin cing nihu khing: nihumg neu la s6
+0.308	0.766	0.387	hop “Thitn Co, Thitn Larong' thi phli chufin bi moe dim tra, vi mot
+0.308	0.742	0.385	khi di mo mitng thi se kh6 mi nbi cho xong chuyin, nhit dinh phil
+0.308	0.721	0.233	chim tvim vai dim tra de khoi kh6 miing'|
+0.349	0.675	0.331	Luc cung huynh de o Thin hodc Juat （Jhien La Dia Vong）
+0.349	0.655	0.341	Trude khi kit hon bing dio Wi sudi deu khong ngai kh6 so，
+0.308	0.631	0.385	tren duing vE co khh ning io tai khdng rol difn thogi di ding：
+0.308	0.609	0.385	nhung tai sau khi ket hon, mdt ki xiy ra va cham, du ndm chung
+0.308	0.588	0.385	mgt goi mi gibng nhu nguit o chdn trod kt o goe bE. gica hai ngudi
+0.305	0.567	0.387	nhu cich nhau mot h5 sdu, hai bn duing nhu khio ma vuot qua
+0.308	0.545	0.385	duoc. Cho nen, gip Iic bal hoa, thuing thuing phai nho thoi gian
+0.308	0.524	0.385	Iam mo rhat noi giin honc vi mufn co cube trb chuytn trao doi iot
+0.308	0.502	0.113	dep Ih rat kho khin
+0.346	0.456	0.177	Lic Hoa Lic o cung huyah de：
+0.346	0.436	0.346	Luc gita vo ching o6 sy va chgm, nfiu mudin vin hoi hay hba
+0.305	0.416	0.387	giai phuong cich tske nhit l diln Iai chitu ci. D6 lh mang nhimg
+0.308	0.392	0.385	chieu ci da ding Iic mdi yeu rhau ra phat huy het mdr. Thal d0 in
+0.308	0.370	0.385	ciin tran diy tinh y lwin t6 ra c6 hifu quk, tuy la chieu ci nhumg hic
+0.305	0.348	0.387	nao cing thinh hanh: netu them vao do lh ting qui de t6 thanh y, thel
+0.305	0.327	0.215	Ia ban se co nhifu nguii thing tot dep.
+0.346	0.285	0.169	Lic Hoa Ki o cung huynh der
+0.346	0.263	0.346	Sau mit trjn cii va, nguii phbi ngiu dot nhien bith mit hafc
+0.305	0.241	0.387	khong chiu noi chuytn: the li, theo chc chuyin gia nghien ciru, rat co
+0.305	0.219	0.387	the d nha cia hai nguiri se xuat hifn mjt khu6n mat kho coi, nhin
+0.305	0.197	0.387	nhau ma Lam ngo nhua khing thay hosc khing muSn noi chuyins xin
+0.305	0.177	0.387	ban dimg cho lh sau vai ngay thi diu se vao diy, vi "nguoi ay" atoo
+0.305	0.155	0.387	tihe dot nhien dura ra de nghi chia tay hay li hon. Neu khong phai la
+0.305	0.106	0.023	778
+0.492	0.113	0.200	TRLING CRiN TE VI DAU SO -TU BOA PHLAI

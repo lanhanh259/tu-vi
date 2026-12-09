@@ -1,0 +1,32 @@
+0.216	0.920	0.572	thir ba xen vio, co the se co hon nhan Lan thir hai, quan he giao te
+0.216	0.900	0.138	khang duroc tat.
+0.279	0.853	0.390	Cung phu the phi Hoa Ki nhip cung tal bach：
+0.275	0.833	0.513	Menh tao xir li vin de tinh cam voi ban khic gidi khong thoa
+0.219	0.810	0.565	dang, nen danh mit tinh yeu. Nguoi phoi ngau xem.trong tien bac，
+0.216	0.787	0.572	nhumg Khong gioi quan li tai chinh, thuong khong giur duoc tien; tinh
+0.216	0.765	0.487	cim vg chong khong duge tot dep, se vi tien bac ma cai va.
+0.279	0.720	0.375	Cung phu the phi Hoa Ki nhap cung ttach：
+0.275	0.702	0.513	Nguol phoi ngilu ca tinh thang thdn, thf chat yfiu hay ghen
+0.219	0.678	0.569	ruong, se deo dinh menh tao, 8ay 4p lurc I6n cho menh tao, de danh
+0.216	0.655	0.572	mft tinh yeu. Menh tgo thitu duyen vo chong di co. timh hinh sfing
+0.216	0.635	0.572	chung nbur vg chibng ma khong ket hon chinh thie, ntteng.nfu co ket
+0.216	0.613	0.572	hon chinh thie thi kh6 li hon; sinh hoat tinh gtao cia vg ching
+0.216	0.592	0.572	khong hoa dieu: sau kit hon se ra rieng, nhug cuoc sSing. de xiy ra
+0.216	0.567	0.082	s0ng 810.
+0.279	0.522	0.390	Cung phu the phi Hoa Ki mhap cung thien di：
+0.275	0.502	0.513	Ngudi phdi ngaiu khong gil duoe tien, thuing bon ba d ben
+0.216	0.478	0.572	ngohi, ra ngoil de c tai dch: trude khi ket hon phin nhftu ngudi
+0.216	0.455	0.572	phoi ngiu ds timg co tinh yeu. Menh tpo nin kat hon muon, vo
+0.216	0.435	0.572	chiong duyen phan bac, de bt tinh trong gip nhau it mi xa nhau
+0.216	0.412	0.572	nhieu, hoic sinh li ti biet: neu ph6i ngiu La ngwoi xir khaic holc Im
+0.216	0.388	0.572	hom trin biy tuGi, thi co the sfng voi nhau Lau dai. Hon nhan kho
+0.216	0.367	0.572	hanh phic, trudc khi ket hon tuy co dio hoa, nhumng cang kho ket
+0.279	0.300	0.375	Cung phu the phi Hoa Ki nhap cung no boc
+0.279	0.280	0.506	Ngurbi phoi ngau co the chat kem, khd map; it ban be, doi vGi
+0.216	0.255	0.569	ban be rat trong tinh nghia, nhung thuomg gip thi phi. phien phic.
+0.216	0.235	0.569	neu co qua lai tfen bac thi de bi thua thiet. Sau ket hon sinh ke gia
+0.219	0.212	0.569	dinh de bi khing hoing tfen giinh dum cang de bi ben be gist: su
+0.216	0.190	0.401	nghifp gip song gi6, phat tritn khong thujn loi.
+0.283	0.147	0.390	Cung phu the phi Hoa Ki nhap cung quan l6c：
+0.216	0.102	0.156	KHAM THIEN BI NGHI
+0.747	0.095	0.033	357

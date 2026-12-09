@@ -1,0 +1,37 @@
+0.152	0.934	0.723	chu ve ban be va ngvdi durti quyin cd the tro giup menh tao rat
+0.150	0.913	0.725	nhieu: gap them Tir Vi hoi chieu, thi chi ve co ban be tol, co ngvoi
+0.150	0.890	0.723	duroi quyen gioi giang, trung thanh va ngay thang. Gip Thien Phi
+0.150	0.869	0.725	kem sao cat hoi chieu, chu vE ban be hoic nguai dudi quyen chit
+0.148	0.847	0.702	Phac, co tro lurc, luc menh tao bi khon kho ho co the ra tay giup do.
+0.224	0.825	0.653	Thien Turomg khong nen dong d6 hoachpi chieu voi Vi Khic，
+0.144	0.802	0.729	chu ve co ban bat tin bat nghia, cing chi va co ngvoi dudi quyen
+0.144	0.781	0.103	phan boi.
+0.220	0.758	0.655	Thien Turog co Liem Trinh hbi chifu hoac dong do. gap cac
+0.140	0.736	0.735	sao sat, hinh, ki thi dE giao du voi ban xau, hoac bi ngudi duoi quyen
+0.140	0.713	0.355	than tin lam lien luy. gay ton hai.
+0.218	0.691	0.659	Thien Turdng cd Vii Khic va Pha Quan dong thori vay chieu，
+0.136	0.669	0.259	chi va lam on mac oan.
+0.216	0.646	0.659	Thien Tuing co Dia Khong. Dja Kiep, Dai Hao hoi chieu, chu
+0.133	0.623	0.741	vE giao du rong nhumg khong co tri ki, ngudi dudi quyen tuy nhieu
+0.131	0.600	0.743	nhurng khong dic Iuc. Neu lai gap them cac sao sat, hinh, thi chi ve
+0.129	0.577	0.466	ban than menh tao chiu l6i thay cho ngudi.
+0.209	0.554	0.665	Thien Tuong neu co nhieu sao ac, sat, hinh, ki, hao den hoi
+0.127	0.530	0.747	Chieu, thi ban be hoac nguoi duoi quyen phain nhieu deu bat lurong；
+0.125	0.507	0.750	hoic vi ban be.hay ngubi duoi quyEn ma bin than menh tao ton hao
+0.125	0.486	0.109	rat nhieu.
+0.203	0.438	0.199	（12） Thien Lurong
+0.203	0.414	0.671	Thien Luong thu cung giao hiru, trong tinh huong thong
+0.121	0.391	0.756	thuing chi vE ban be kh6ng nhieu, ngubi dudi quyen cing khong
+0.119	0.368	0.758	nhieu. Neu co Thien Co dong d6 mdi chi vE co nhieu ban be hoac
+0.119	0.347	0.760	nhieu nguai durdi quyEn, nhumg van luon thay dai ngudi dudi
+0.119	0.321	0.265	quyen, thay doi ban be.
+0.199	0.299	0.678	Thien Lurong neu durpc Ta Phu, Hiru Bat, Thien Khoi, Thien Viet，
+0.117	0.275	0.762	hay Hoa L6c, Hba Quytn, Hba Khoa hoi chieu hoicdoing do. mdi chi ve
+0.117	0.251	0.760	dupc ngubi durbi quyfn ing h6, trung thanh, va ket giao durpc ban t6t co
+0.117	0.228	0.760	trg luc. Neu lai durpc Thifn Ddng dding do. thi giao du rong co nhieu ban
+0.117	0.205	0.542	be hiru ich nguti duti quyen aing co nhifu trp luc.
+0.199	0.181	0.678	Thien Luong neu co cat tinh hdi hop, ma Thai Duong dang
+0.115	0.158	0.764	do, thi chu ve giao du durgc ban quy, can chi vE durpc ban be de bat，
+0.113	0.132	0.472	nguti durdi quyEn phin nhieu co tai nang.
+0.476	0.089	0.400	TRURVG CHAU TIT VI BAU SO• TAM HOP PHAI
+0.111	0.079	0.039	10

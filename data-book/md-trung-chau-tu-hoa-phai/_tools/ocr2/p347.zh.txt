@@ -1,0 +1,35 @@
+0.305	0.919	0.390	hop Tir Vi G cung Ti dtn truing hop Ti Vi o cung Hoi, tong ke co
+0.305	0.899	0.390	the quy nap thinh 144 cung menh, tic la 144 minh bin co bin, va
+0.305	0.877	0.326	cing la khung gis kat caiu co so cia 144 15 hop chinh tinh
+0.346	0.855	0.351	Ti Tir Vi o cung Ti dEn Ti Vi 6 cung Hoi, trong d6, 144 t6
+0.305	0.833	0.390	hop chinh tinh se xust hitn mbt trong ba tinh hubng: dom tinh, song
+0.305	0.811	0.390	tinh, holc vo chinh difu. Nhur vay ching ta oo the chi cin ai 144
+0.305	0.791	0.390	khung gis ket caiu co bin va tho so nay dE dua ra loi luin minh toi
+0.305	0.769	0.390	chung hay khong? Chu tra Voi durong nhitn li khing thE duge! Boi vil
+0.305	0.747	0.390	dhy chi moi trinh bay chi "phbi tho" cia mfnh vin. Neu mudn luin
+0.305	0.727	0.390	menh mot cach chinh xic va tinh sE cin phhi them vho chc sao nhu
+0.305	0.704	0.390	Kinh Duong, Dh La, LAe T6n, Ta Phu, Hinu BSt, Vin Xuong, Vin
+0.305	0.682	0.392	Khic, v.w... Muc dich lh "thu nho pham vi.， ch nhin hoa xuu the
+0.305	0.658	0.390	meinh vin cia timg ngubi. Vi muc dich dodn menh la tim ra hurdng
+0.305	0.636	0.390	di cia menh vin cia ting ch nhin, cho khbng phal mang "nguyen
+0.308	0.614	0.387	tikc chung" ra hi doa ngubl ta. Cho nin, Iic phu tinh, th tinh, hung
+0.305	0.593	0.390	tinh, cit tinh, tap difu, va tr hda cin chua dinh vi. thi chua the ding
+0.305	0.571	0.228	Iam cin cir de dua ra lujn giai ssi chung
+0.346	0.549	0.349	Lay Tir Vi tha minh o cung Ti lam vi du, lh di c6 10 tinh
+0.305	0.525	0.390	huding khkc nhau, boi vi.co nguoi sinh nim Cip, co nguon sinh nim
+0.308	0.505	0.387	At, v.v... D6 chinh la noi, se c6 10 Joei "mfnh vin" Tir Vi thi menh o
+0.305	0.483	0.390	cung Ti. Cho nen liy 10 x 144 minh bin co bin, tng cong Ia 1440
+0.305	0.460	0.390	menh bin, day cling La ndi, kel cfiu phiin cimg cia Tir Vi Dfu S6 co
+0.305	0.436	0.390	1440 logl, cho khing phbi 144 logl Lay 1440 loai minh bin nay lm
+0.305	0.414	0.292	cin cir so bo de luin minh moi phi hop teu chuin.
+0.346	0.374	0.333	3.4.2. Phan loai tinh chch cia 14 chinh tinh i cung mfah
+0.346	0.330	0.349	Trong menh bin Tir Vi Diu S5 c6 108 sao, nhung toi quan
+0.305	0.310	0.387	trong chi c6 14 chinh tinih la, Tir Vi, Thien Co, Thii Duong, Va Khic，
+0.305	0.290	0.390	Thien Ding, Liem Trinh, Thitn Phi, Thai Am, Tham Lang, Cy M6n.
+0.305	0.266	0.272	Thien Tuing, Thien Luong, That Sit, Phi Quin
+0.346	0.244	0.349	Cac chinh tinh nay chis ra toa lac 12 cung trong menh ban
+0.305	0.222	0.390	tien thien, o cung minh xuak hitn mgt hofe hai sao nio trong s6 14
+0.305	0.200	0.390	sano niay, thi goi la chinh tinh cis cung mfnh, se chii vE tinh chat chi
+0.305	0.178	0.390	yeu cia menh ban tien thien, anih huing din hianh vi va minh vin
+0.305	0.158	0.390	cia menh tao. NEu chi oo mit chinh tinh thil goi la "don tinh dbc
+0.305	0.113	0.079	THIENCULIAY

@@ -1,0 +1,34 @@
+0.207	0.938	0.140	Nguyen van：
+0.207	0.917	0.230	擎羊陀罗，有矫诈体态，
+0.207	0.894	0.401	Kinh Duong Da La, hir kiei tra the'thai.
+0.207	0.870	0.123	Dich nghia：
+0.207	0.849	0.415	Kinh Duong Da La, co than thai gia tra.
+0.207	0.824	0.097	Chu giai：
+0.207	0.803	0.655	Ngudi co Da La d cung menh, chi vE nguoi co ring khap
+0.129	0.781	0.735	khEnh, khong bang phang. Nguoi co Kinh Durong & cung menh，
+0.129	0.757	0.731	phain nhieu chi ve bi ton thuong, tan tat, ngi quan deu thieu doan
+0.127	0.734	0.735	chinh. Da La tuy hinh dang hoi tho manh, nhung cing co thain thai
+0.126	0.712	0.081	gia tra.
+0.205	0.666	0.140	Nguyen van：
+0.205	0.645	0.228	若逢魁钺，必具足威仪，
+0.205	0.621	0.423	Nhuoc phing Khoi Viet, tat cu tic uy nghi.
+0.203	0.597	0.125	Dich nghia：
+0.203	0.575	0.544	Neu gap Thien Khoi, Thien Vift, tat co di oai nghi.
+0.203	0.552	0.101	Chi giai：
+0.201	0.530	0.643	Thien Khoi mt tron, Thien Viet mat vuong, deu co oai nghi.
+0.203	0.483	0.142	Nguyen vin：
+0.203	0.461	0.230	命会三台，則十全模范.
+0.203	0.437	0.431	MEnh hpi Tam Thai, tic thtp toan m6 pham.
+0.203	0.414	0.127	Dich nghia：
+0.203	0.392	0.478	Menh gip Tam Thai, thi mau muc thap toan.
+0.203	0.368	0.101	Chi giai：
+0.205	0.346	0.659	Lien quan den "Tam Thai" co nhieu thuyet khac nhau, dang
+0.127	0.323	0.735	tin hon ca la, cung menh phai c6"Ta Phu, Hir Bat gip Tir vi"， hogc
+0.125	0.299	0.737	"Ta Phu, Hiru Bat giap cung Thien Phi"， thay deu chi vE ngudi co
+0.127	0.277	0.329	turong mao hinh dang oai nghi.
+0.203	0.232	0.144	Nguyen van：
+0.203	0.209	0.308	破軍不仁，背厚眉宽，行坐腰斜.
+0.203	0.186	0.534	Phd Quan bat nhan, boi hau mi khoan, hanh toa yeu ta.
+0.203	0.164	0.127	Dich nghia：
+0.121	0.114	0.043	108
+0.468	0.119	0.394	TRUNG CHAU TIY VIBAU SO-TAM HOF PHAI

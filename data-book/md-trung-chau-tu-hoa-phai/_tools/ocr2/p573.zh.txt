@@ -1,0 +1,30 @@
+0.349	0.919	0.346	• Thanh coo, cich difu, tre triic （thanh cao tiet thio）， la tra
+0.310	0.899	0.154	（phaim vi）. hoa Lan, hoa sen.
+0.349	0.877	0.346	• Noi qud sur thuc. C6 thur not "Thitn Luong Hba Lic d cung
+0.308	0.857	0.149	thien di. la nha bu6n lom"！
+0.346	0.833	0.349	• C6 phitius, chimg khodn, bang khen, nghe bio hifm （che
+0.308	0.813	0.031	cho）.
+0.349	0.791	0.056	• Sao tho.
+0.349	0.751	0.097	5.2.13. Thit Sat
+0.349	0.705	0.346	Nga hanh thude Canh kim, hda sdt khi Lm "quyfn'， l sao
+0.308	0.685	0.387	"Lanh Wo teu dieu"， o6 len quan diin "ti vong'， chi ve "ding
+0.308	0.663	0.105	minh, qud quyer，
+0.349	0.641	0.297	•Chc loai giy kinh so, rin, bo cap. con rft, lobi bo sfit.
+0.349	0.620	0.182	• Quln rhan, cinh sht, quin dfL
+0.308	0.579	0.028	khiu
+0.349	0.554	0.346	•Co gidi njng, kim logi logi I6m, cbng nghifp ning （vi du nhu
+0.308	0.530	0.162	Iuyin thep. ddng thuyfn.）-
+0.349	0.510	0.200	•Co ciu kinh doanh tien te boai lon
+0.349	0.466	0.105	S.2.14. Pha Quan
+0.349	0.423	0.256	Ngi hinh thufe Qug thiy: chi vE"phs hao".
+0.349	0.401	0.308	• Dai hai thiy （nu6e bitin lom）， chi vE thdy sin, hhi sin.
+0.349	0.377	0.321	• Vin tai, vin tai duing bin, kho, container, xe container
+0.349	0.355	0.344	- D5 choi cia tre con, hing tieu ding miy dio dat （phi hao）.
+0.308	0.333	0.085	nghe kien tric
+0.349	0.310	0.231	• Tni truong, ban rong, cho dem, khu dho.
+0.346	0.290	0.346	• Nha ting tri, ding phe lifu （do bin va In xon）； noi thi
+0.308	0.266	0.090	cong xay dumg-
+0.349	0.226	0.113	5.2.15. Vin Xuog
+0.349	0.180	0.290	Ngi hanh thufc Tin kim, chi vE thi cir, danh tiing
+0.346	0.160	0.249	- Vin hoc chinh thong, vin chuorg, thu tich.
+0.308	0.114	0.077	THIEN COLAN

@@ -1,0 +1,28 @@
+0.213	0.937	0.175	（9） Tham Lang
+0.211	0.918	0.657	Tham Lang thi cung tai bach, rat ua co Hba Tinh huae La
+0.133	0.892	0.692	Tinh dong di, chu vE hoanh phat, hoacdugc tien cia bit ngo
+0.216	0.868	0.653	Tham Lang thi cung tai bach cung va Loc Ton, H6a Liut
+0.131	0.840	0.332	chieu, chi vatai loe dbi dao.
+0.216	0.819	0.653	Neu gap sat tinh va co Hiam Tri, Dai Hao, Thien Hinh, The
+0.133	0.794	0.735	Dieu, Hong Loan, Thien Hi, An Sat hpi hyp, thi vi tranh Wanhe
+0.133	0.767	0.201	nhan ma that bai.
+0.216	0.743	0.653	Tham Lang co Liem Trinh hoi chieu, thl khong nen 8ip e
+0.133	0.719	0.645	tinh, neu khong, cing chu va vi sac ma hao t6n tien cia.
+0.216	0.693	0.651	Tham Lang cd tir sat hbi chieu, lai gip them Dia Khong D
+0.133	0.669	0.733	Kifjp, thi vi co bac, dau ca mao hidm ma pha gia; hoac chui ve mhea
+0.131	0.643	0.554	sd thich khong lanh manh ma pha tan, that bal.
+0.213	0.594	0.152	（10） Cy Min
+0.216	0.568	0.649	Cu Mon thi cung tai bach, chi vE lao tam, phi strc, kifmn b
+0.131	0.542	0.733	trong canh tranh, nhd dong nao, tinh toan, howc nhd tai an nal.l
+0.129	0.519	0.396	ton nude bot ma co duge titn bac.
+0.213	0.492	0.621	Cu Mon b cung tai bach, cing chi vE tay trdng lam nen
+0.214	0.468	0.647	Cur Mon co sao cat hoi chieu, hoac co Hoa L. be, Hba （ors
+0.129	0.443	0.729	Loc T6n ding do, dEu chi vE dur gis. Co dieu nen de phiong sww
+0.129	0.418	0.731	phat tai thi kieu ngao, ep nguoi, hoac lf tuong qud cao, khomglwn
+0.127	0.392	0.587	sirc minh ma lam, nen bi nguai ta bai xich. gat bo.
+0.211	0.368	0.651	Pham Cy Mon thu cung tai bach, deu ed ngim phys ngrn
+0.127	0.344	0.729	Pha tan, that bal. NEu ban thain biet khiem cung, khong saynp
+0.125	0.323	0.737	tan, that bai, con phai giao duc con cAi,dE phong con cai phagm
+0.209	0.268	0.650	Neu co Kinh Duong, Da La dong a6, chi vt vi tien twe
+0.123	0.246	0.365	bat hba, tanh chap, kien tung.
+0.200	0.221	0.659	NEt coFioa Tiah, Cih Tunh, Dle Kheng。 Dio Kip m

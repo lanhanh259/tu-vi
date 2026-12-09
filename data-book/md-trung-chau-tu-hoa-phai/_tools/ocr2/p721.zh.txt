@@ -1,0 +1,31 @@
+0.349	0.918	0.215	Cung phu miu c6 H6a Ki ［nam sinhl
+0.346	0.894	0.346	Dio hoa, gap dau vui do ngoli hin nhin, la phai xem xet
+0.308	0.872	0.385	cung tir nit, cin cung phu miu la cung vi khi s6 cia cung tir ni.
+0.308	0.850	0.387	Ngubi cung phu mau co H6e Ki, tnuGe khi ket hin, chuyen tinh cam
+0.308	0.827	0.387	thuong phai trai qua gian k6, nhung sou khi kat hon cing khong
+0.308	0.805	0.385	nhat cinh se khong xay ra chuyen tinih cam phong nha, tuy rat trung
+0.308	0.785	0.385	thanh trong quan he vo ching, nhung nhimg chuyen quang xien ben
+0.308	0.764	0.385	ngoli nhifu Nic cing khith ho say mt. Gll thiet cung phu the co cic
+0.308	0.741	0.385	sao xiu, rat co the sy kitn dho hoa se khong rang bugc duoc ho, du
+0.308	0.719	0.385	me dim cing kho co ket quh. Ngoli ra, cung tie nit cin ding dE xem
+0.308	0.699	0.385	vE con cai. gip Hoa Ki Inim sinh） thi ding thoi phli cin thin vin dil
+0.308	0.675	0.385	day do con chi, hole co the vi qus thuong con nin cich giho duc vil
+0.308	0.653	0.138	d0i xir sai phuong phap.
+0.349	0.611	0.200	Cung phic dirc la That Sit doe toz
+0.349	0.589	0.346	Trong Sit Pha Tham, Thit Sit Qai bieu cho tinh "si". Truong
+0.308	0.567	0.387	hop That Stt o cung phic dic, ngubi niy rat si tinh va chuyin nhat：
+0.308	0.544	0.387	chi cin ho di xic dinh d5i turpng thi se chung thay triet dE, khong
+0.308	0.524	0.385	con de y din ai khic. Nhung ngai c6 Thit Sit o cung phie dirc sel
+0.308	0.502	0.385	rit kh6 trao doi cim thing voi ngubl phsi ngiu, Lam cho ngubi ta
+0.308	0.480	0.385	kho "uitip nhjn' tinh yfu cia ho. cho nin v rinh cim thuing thuing
+0.308	0.458	0.313	se xiy ra va chgm hay thit bpi vai ISn mndi c6 ket qud not.
+0.349	0.414	0.262	Cung phGc dic la Tham Lang H6a Ki dbc toa：
+0.349	0.394	0.344	Tham Lang v6n lh sao dio hoa, nhung vi tic dung cia H6a Kj
+0.308	0.372	0.387	nen tinh tham hoa hitu sfc se thinh quy tu vE"chi soi"， bieu hitn cia
+0.308	0.350	0.385	no la thich huyin hoc hodc vin ding cic chuyen khic kha yin tinh，
+0.308	0.328	0.385	khong con hitiu sic. Nfiu "mit nin kis" Bh Tham Lang Hba Ki toa
+0.308	0.306	0.387	cung phiic dic, di chura chic ho yiu ban diin chet, nhung cing kho
+0.308	0.285	0.387	c6 tinh trang "urit duing ray'. Duong nhitn, day la trong tinh hinh
+0.310	0.263	0.385	Tham Lang H6a Kj dbc toa d cung phic dirc, con cung phu the, cung
+0.308	0.241	0.387	thien di, cung tir nie deu khong o6 th hba hofc chc sao dio hoa nihu
+0.308	0.219	0.385	Vin Xuong Van Khuc niu co diu kien dho hoa khac thanh ap. shi

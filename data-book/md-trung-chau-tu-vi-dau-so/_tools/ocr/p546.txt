@@ -1,0 +1,33 @@
+0.138	0.937	0.637	Kinh Dương, Linh Tinh, hoặc gặp Hoa Tinh, Đà La mới đúng.
+0.211	0.894	0.157	- Nguyên văn:
+0.216	0.853	0.622	Nguyệt lăng thiên môn vu Hợi địa, đăng vân chức chương đại quyền.
+0.211	0.828	0.142	- Dịch nghĩa:
+0.216	0.806	0.637	Thái Âm ở cung Hợi, gọi là "Nguyệt lãng thiên môn", hoạn lộ
+0.138	0.783	0.337	hanh thông, nắm giữ đại quyền.
+0.211	0.762	0.115	- Chú giải:
+0.216	0.739	0.639	Người sinh vào ban đêm, Thái Âm ở cung Hợi, là cung mệnh,
+0.136	0.718	0.283	lại được cát hóa và sao lộc.
+0.211	0.672	0.158	- Nguyên văn:
+0.216	0.651	0.175	AE* **i5.
+0.214	0.628	0.372	Nguyệt diệu Thiên Lương nữ dâm bần.
+0.211	0.606	0.142	- Dịch nghĩa:
+0.214	0.584	0.550	Thái Âm, Thiên Lương, chủ về nữ mệnh dâm, nghèo.
+0.211	0.561	0.115	- Chú giái:
+0.216	0.539	0.637	Người sinh ban ngày, Thái Âm lạc hãm ở cung Ti, lại gặp sát
+0.138	0.518	0.540	tinh, hoặc cung phúc đức gặp sát tinh, thì không tốt.
+0.209	0.471	0.158	- Nguyên văn:
+0.216	0.449	0.277	*Đh 18 Nà, Đ*115##*
+0.214	0.428	0.507	Thái Âm lạc hãm, dạ sinh nhân thương mẫu hình thê.
+0.211	0.404	0.140	- Dịch nghĩa:
+0.214	0.384	0.637	Thái Âm lạc hãm, người sinh vào ban đêm, chủ về bất lợi cho
+0.137	0.360	0.105	mẹ và vợ.
+0.209	0.338	0.118	- Chú giải:
+0.214	0.317	0.634	Người sinh vào ban đêm lấy Thái Âm làm chủ tinh, vì vậy
+0.137	0.294	0.183	không thích hợp.
+0.209	0.249	0.158	- Nguyên văn:
+0.216	0.227	0.345	*.I #N0.1K.8,E*M
+0.211	0.206	0.587	Thái Âm lạc hãm thả hóa kị, nhật sinh nhân tùy nương quá kẽ.
+0.207	0.182	0.144	- Dịch nghĩa:
+0.211	0.161	0.634	Thái Âm lạc hãm mà còn Hóa Kị, người sinh ban ngày theo
+0.133	0.117	0.234	KHÂM THIÊN GIÁM BÍ CÁP
+0.797	0.113	0.041	349

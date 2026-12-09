@@ -1,0 +1,32 @@
+0.216	0.920	0.327	nhau den bac dau, an ai het kiep nguoi.
+0.275	0.898	0.513	- Niu lai tu Hba Quyin, la y tupng: menh tao dsi xir rat dju
+0.216	0.877	0.572	dang quan tam chim soc, nhurg ngubi phai nghu khing nhimg
+0.216	0.852	0.572	khong biet trin quy. ma con trbi buGc menh tao, chang lo gi cho
+0.216	0.832	0.086	menh tao.
+0.271	0.808	0.517	• NEu Lai tur H6a Khoa, la y tuong: nguii phoi ngiu khong
+0.216	0.785	0.572	bitt tran quy tinh cam, tro tro ra, khong phan biet tot hay xiu, khong
+0.216	0.763	0.569	xem trong menh tao, menh tao doi xi tot voil ngubi phai ngau，
+0.216	0.742	0.372	nhung chang （nang） loi cho Ia phai nhur viy.
+0.271	0.630	0.517	（4） Cung phu the v6n da c Hoa Ki ［nam sinhj］， ma con ty
+0.216	0.608	0.045	hoa：
+0.271	0.585	0.517	• NGu lai tur Hon LGc, tinh hinh niy la menh tao d6i xir khong
+0.219	0.563	0.561	：t voi nguci phoi ngiu, thuimg kiem c gly sw mi ching （nang.
+0.219	0.542	0.561	ching nhdng khong gin, mh con ddi xir tdt voi menh tgo, khier
+0.223	0.520	0.260	nanh tao cam thiy c6 Jbi voi ho.
+0.279	0.497	0.502	• Neiu lai tu H6a Quyin, ta g tuong：. menth tao lim mit lonk
+0.216	0.475	0.569	voi ngubi phdi nghu, nhung ve （hay chiong） Iai mu6n qudn thic
+0.216	0.452	0.569	menh tgo, do do khong nhubng nhin nhau, chl vi khong ngimg.
+0.216	0.428	0.253	thim chi dong tay dong chan.
+0.271	0.407	0.517	•NCu Tai tur Hon Khoa, vi sic manh cie Khoa khong bing sirc
+0.216	0.385	0.569	manh cia Ki, nen vin xay ra tinh hinh tranh cal, holc nguioi phoi
+0.216	0.362	0.572	ngiu co y giip menh tqo, noi ngon noi ngot khuyen.can, nhug
+0.216	0.338	0.305	menh tao khong tin, khong ngddtn.
+0.275	0.317	0.506	• Neu lai tu Hoa Ki, la hinh tharh hien tuong "Song Ki'. ca
+0.219	0.297	0.561	hai ben deu khong tot; menh tao dsi voi.ngubi phoi ngiu hung han，
+0.216	0.275	0.572	ngubi phai ngiu cang khong chiu kem, thurimg kh6 s6ng v6i nhau
+0.216	0.252	0.112	dfn bac dau.
+0.271	0.207	0.513	Nhirng dieu ban o tren deu thuoc ve thiy tuong, cin phai doi
+0.216	0.185	0.569	den luic tir hoa cia cung han （dai van va lunu nien） khoi ding, m6i
+0.212	0.163	0.487	hinh thanh cuc dien imng nghiem trong thuc te. vidunhur
+0.279	0.142	0.082	Vi du 1：
+0.216	0.098	0.156	KHAM THIEN BI NGHI

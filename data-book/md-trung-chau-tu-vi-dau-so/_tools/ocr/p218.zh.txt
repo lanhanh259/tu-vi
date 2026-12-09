@@ -1,0 +1,37 @@
+0.131	0.937	0.181	chu ve phuc lon.
+0.211	0.916	0.643	Thien Y 天衣 la Thai Am d cung Ngo, con cd ten la "Han
+0.133	0.893	0.723	Nguye”寒月，chi ve giau tinh cam, nhieu ao huromg, hoac da tinh；
+0.133	0.871	0.674	bat loi ve ket hon lan dau, hoac vi ket hon lan dau ma bi da kich.
+0.211	0.849	0.646	Thien khue 天圭 la Thai Am & cung Mui. Tuy chot am chot
+0.133	0.825	0.723	durong, luc nong ldic lanh, nhumg tinh tinh hao sang. Co dieu nguoi
+0.131	0.802	0.343	sinh vao cung nay bat lgi ve me.
+0.211	0.781	0.645	Thien hoang 天渍 la Thai Am d cung Than, chu vE la phic
+0.133	0.757	0.723	day l6c trong, gioi img bien, co thu doan, nhieu ao turing, co hing
+0.131	0.735	0.423	tam, su nghiep co the phat trien Ion lao.
+0.211	0.713	0.645	Thien hurong天祥 la Thai Am d cung Dau, c6 the phi quy, chi
+0.133	0.690	0.214	bat loi ve hon nhan.
+0.209	0.668	0.649	Thien tro天助 la Thai Am d cung Tuat, con goi la "Nguyet
+0.133	0.645	0.723	chieu han dam" （Trang chieu dam nubc lanh）， chi vE nguai thong
+0.133	0.622	0.723	minh co tri, giau tinh cam nen gain nhu mem yeu, nhumg co the phi
+0.133	0.599	0.053	quy
+0.211	0.578	0.649	Thien trieu天朝 la Thai Am d cung Hpi, con goi la"Nguyft
+0.131	0.555	0.725	lang thien mon'， chi vE nhieu mou luoc, gibi ke hoach; neu Hoa Ki
+0.133	0.532	0.357	thi trai lai, se co nhieu thanh tich.
+0.209	0.488	0.649	Tren la khai quat cac dac tinh cua Thai Am d 12 cung do.
+0.133	0.463	0.723	Dudi day la the le thich hgp ap dung cho tinh hinh chung cua 12
+0.133	0.440	0.095	cung do.
+0.209	0.420	0.645	Pham Thai Am nhap menh, thanh Thai Am doc tpa, nam
+0.133	0.396	0.723	menh hay nir menh deu bat lgi ve nguoi than phai nir. Nam menh thi
+0.133	0.374	0.723	nen luru chi y me, me mat thi luru y vo, vo mat thi luru y con gai; nir
+0.131	0.351	0.725	menh thi luru y me,me mat thi luru y ban than （thurc ra la bat lgi va
+0.131	0.329	0.725	ngudi phai ngau）， d tudi van nien thi nen luru j con gai. Nguoi sinh
+0.133	0.305	0.594	ban ngay thi cang te, nguoi sinh vao ban dem thi kha tot.
+0.211	0.285	0.641	Thai Am thi menh, nam nir deu dE dugc ngudi khac gidi yeu
+0.133	0.261	0.719	thich, nhap cung mieu thi cang nghiem; cung ham thi chura chac
+0.133	0.239	0.719	ding: nguoi sinh vao ban dem thi xir su bang tinh cam, ngudi sinh
+0.133	0.217	0.719	ban ngay thi khong de gi xir su bang tinh cam.Thong thuong, trong
+0.131	0.195	0.565	hon nhan hoac tinh yeu deu dE sinh song gid, trac trd.
+0.209	0.172	0.643	Thai Am d cung menh, chi vE hudng noi, nhung gioi ding
+0.131	0.149	0.719	tam ke, 6n hba thang than, thong minh rhanh tri, thao vatnam
+0.131	0.104	0.234	KHAM THIEN GIAM BI CAP
+0.803	0.102	0.039	23/

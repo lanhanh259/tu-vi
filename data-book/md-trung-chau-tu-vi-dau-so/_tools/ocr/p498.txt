@@ -1,0 +1,49 @@
+0.207	0.938	0.156	- Nguyên văn:
+0.211	0.894	0.585	Tử Vi Phụ Bật đông cung, nhất hô bách nặc cư thượng phẩm.
+0.209	0.871	0.140	- Dịch nghĩa:
+0.211	0.848	0.643	Tử Vi, Tà Phụ, Hữu Bật đồng cung, làm quan đến thượng
+0.136	0.827	0.257	phẩm nhất hô bách ứng.
+0.211	0.804	0.113	- Chú giải:
+0.214	0.782	0.639	Đây là nói Từ Vi và Phá Quân cùng ở hai cung Sửu hoặc Mùi.
+0.209	0.737	0.156	- Nguyên văn:
+0.216	0.716	0.172	*#**ŁEM.
+0.214	0.693	0.353	Tử Phù Kinh Dương chủ cự thương.
+0.209	0.670	0.144	- Dịch nghĩa:
+0.211	0.647	0.643	Từ Vi, Thiên Phủ, Kinh Dương chủ về là nhà buôn lớn. (Xem
+0.133	0.624	0.152	hình 153, 154)
+0.209	0.602	0.117	- Chú giải:
+0.214	0.581	0.608	Cũng cần phải gặp sao lộc, cung thiên di Hóa Lộc càng tốt.
+0.138	0.539	0.090	HUYNH ĐẸ
+0.287	0.539	0.088	TI MẸNH
+0.452	0.540	0.126	NGO PHỤ MÀU
+0.637	0.540	0.133	MÙI PHÚC ĐỨC
+0.793	0.540	0.055	THÂN
+0.140	0.528	0.097	Thiên Cơ binh
+0.326	0.528	0.066	Từ Vi miéu
+0.678	0.529	0.097	Phả Quân hàm
+0.326	0.515	0.070	Kinh Dương
+0.140	0.470	0.074	PHU THÊ
+0.257	0.471	0.047	THİN
+0.314	0.468	0.078	Vi dụ l:
+0.678	0.471	0.101	ĐIÊN TRẠCH
+0.801	0.472	0.045	DẠU
+0.142	0.459	0.101	Thất Sát vượng
+0.320	0.454	0.203	Nam mệnh sinh năm Mậu
+0.140	0.402	0.057	TỬ NỮ
+0.269	0.402	0.041	MÃO
+0.335	0.406	0.322	Cung thiên di mà Hóa Lộc thì càng đẹp
+0.669	0.404	0.097	SỰ NGHIỆP
+0.786	0.403	0.055	TUAT
+0.678	0.390	0.119	Liêm Trinh vmx
+0.677	0.379	0.103	Thiên Phà midu
+0.131	0.333	0.087	TÀI BẠCH
+0.273	0.334	0.119	DÂN TẠT ÁCH
+0.452	0.335	0.121	SỨU THIÊN DI
+0.809	0.336	0.035	HOI
+0.142	0.320	0.094	Vo Khúc nhàn
+0.320	0.322	0.107	Thiên Đồng hơm
+0.142	0.309	0.121	Thiên Tướng miếu
+0.320	0.308	0.088	Cụ Môn hàm
+0.454	0.261	0.078	H. 153
+0.136	0.110	0.232	KHÁM THIÊN GIẢM BÍ CÁP
+0.797	0.108	0.041	301

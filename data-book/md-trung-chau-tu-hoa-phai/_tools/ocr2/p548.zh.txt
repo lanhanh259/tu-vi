@@ -1,0 +1,35 @@
+0.351	0.918	0.123	5.1.12.Thien L.mong
+0.351	0.875	0.346	Miu th6, thute duong, lh sao thofe tinh he Nam Diu, hoa
+0.308	0.854	0.390	khi Lam “am"， la y tupng: diem lianh, Ia thin kko dai tudi tho, c6 tha
+0.308	0.832	0.390	che hoa giai nguy. con la sao cha me. cog vi din anh, la nguii co tam
+0.308	0.811	0.390	tinh thing than, ci mo, khing orc doan, thing minh ma khing ty
+0.308	0.788	0.387	tur, thich lo lang cho ngubi khic, Lam vikc gi cing nghi den nguol
+0.310	0.769	0.387	khac, Lam vifc thsn trong, vimg ving, tinh ty kem cherst manh, kh6
+0.308	0.744	0.295	bi mat phuong huong, tuong mao diy din thuanh td.
+0.351	0.724	0.346	Thien Luong cin duoc gol la "Trung Khang tinh"， co lien
+0.308	0.704	0.390	quan din y thuft, con lh sao chi vE cha me, bic trudng boi: vE ban
+0.308	0.680	0.390	tinh, von thich chim soc nguot khuc, cho nin thich hop theo nganhy
+0.308	0.662	0.036	duoc.
+0.351	0.635	0.346	Neu Thien Luons &hp Thal Duong, thich hop voi nghe
+0.308	0.616	0.341	nghiep co tinh phuc vu nhu ve vin gifo hofe cong ich xi hot）
+0.351	0.594	0.346	Thien Luong Ih sao chi vE che me. Bhp Iic co H6e Ki ding
+0.308	0.572	0.390	cung hofc doi xung, can phai chi g surc khoe cia luc than truong boi，
+0.303	0.551	0.395	•lh diem c6 tang trong huyet thing tnuc he v du nhu Nic Thien
+0.308	0.529	0.369	Luong c6 Thitn Ding ding cung, mh glp Mie Thitn Ding H6a KI.
+0.351	0.505	0.346	Thien Luong Lh sao tir thien, co lien quan den ton gibo, chua
+0.308	0.485	0.133	mitu thude chinh phat.
+0.349	0.461	0.349	Thien Luong Hoa Lc cing khdng chi ve tien tai, mh chi ve
+0.308	0.441	0.228	che chd, gibi nguy. lh y tuong: phic tho.
+0.308	0.375	0.026	tho.
+0.351	0.352	0.346	Thien Luong H6a Lic nhip cung phu mSa, la g tuong: c tha
+0.310	0.328	0.167	huong phube sim cia cha me
+0.351	0.306	0.346	Thien Luong H6a Lc nhip cung dien trach, ia y tugng: cufc
+0.310	0.285	0.344	doi nhat dinh si co nhia cia, va co the gii durps nhia cia minh.
+0.351	0.261	0.346	Thien Luong HHou Khoa, lh y tuong: cha me kihde manh, sing
+0.310	0.241	0.167	tho. doi xir voi nhau hoa hop.
+0.351	0.219	0.346	Thien Luong H6a Ki, la "aim tini Hoa Ki chi ve mat luc
+0.310	0.199	0.292	thain truing boi, vi vay nhgp cung luc thin la bat loi.
+0.351	0.175	0.344	Thien Luong Hoa Ki nhip cung thien di, xung cung menh, la
+0.310	0.155	0.328	Chu ve khong dupc luc thin che cho, hole cha me mit sfm.
+0.308	0.108	0.023	＄48
+0.500	0.113	0.192	TRINCCR T MBAESO-TTHOAPRA

@@ -1,0 +1,35 @@
+0.216	0.918	0.457	9.5. PHUONG PHAP LUAN POAN LUU NGUYET
+0.279	0.875	0.472	9.5.1. Vin dyng Dau Qufn trong Iugn dofn Iru nguyft
+0.275	0.830	0.513	Nhur da thuat d tren, Diu Quan la noi khi ket aia mot nam，
+0.216	0.807	0.572	bit ke luru nien nao trong dei vin cing can cir cung chirc d cung Din
+0.216	0.785	0.572	dE tim ra cung so tai cia Diiu Quan, dinh duoc cung nay cing la
+0.216	0.762	0.245	dinh duoc cung thang gieng.
+0.271	0.742	0.517	Luru nitn bin la tinh, Diiu Quan la dong: ti hoa cia.cung Dau
+0.219	0.718	0.569	Quin Ia diang de xem thiy tuong con ti hon cia ln nien ia hiten cht
+0.216	0.698	0.572	hung. Xem cung Dilu Quan tring difp voil cung chic nho cia
+0.216	0.675	0.576	nguyen cuc, la xem chuyen gl xay ra; xem tu hda cia no rol vao cung
+0.216	0.653	0.323	nao, do la nguyin nhin xay ra chuyfn.
+0.275	0.632	0.513	Ve y nghia vin dung Diu Quan trong Ti Vi Diu S6, luin
+0.216	0.608	0.572	thuat khong co nhftu, di c caing khong noi ro, do d6 khong duge
+0.216	0.585	0.572	gidi nghien ctru Diu S6 xem trong. Hien xin cuep ra day pluong
+0.216	0.563	0.297	phap vin dung Diu Quan nhur sau：
+0.271	0.542	0.517	Duyen khoi cia Kham Thifn mon Ja d Dich hoc, Dic co phan
+0.216	0.518	0.572	biet Sm durong c im duong sau mdi co li khi tuong se, lly Loc
+0.219	0.498	0.569	Quyin Khoa Ki lam chd. Trong d6, Loe Ki thuoe duong, Quyitn
+0.216	0.475	0.142	Khoa thuoc am.|
+0.275	0.452	0.513	Khi cia mbi nim luru chuyfin d cung Dlu Quln, ma cung Dau
+0.216	0.430	0.569	Quin cang ta noi khi hnu hianh cia mbi nim hdin hifn thiy tuomg.
+0.216	0.407	0.572	Do do xem Dlu Quin nhip cung nao cia iuu nitn, thi ndm do co
+0.216	0.385	0.572	m6i quan he riit shu voi khi lunu hianh cia cung nay, day cang la noi
+0.216	0.362	0.572	khi ket cia mot nim, duong nhien caing Ia cira ai hoa phic cat hung
+0.216	0.340	0.572	cia menh tao: do do co the thiy dugc vai tro cia Diu Quin trong
+0.216	0.318	0.572	menh ban Dsu S6, ching phai chi de tim ra nguyet Ienh ma thoi, ma
+0.216	0.298	0.234	c y nghia quan trong khic.
+0.271	0.275	0.517	Do Diu Quin la noi khi ket cia mot nim, kat qua thiny tuong
+0.216	0.252	0.572	vh khi hon cia cung n6 toa lac durong nhien c lien quan dehn su tot
+0.216	0.232	0.572	hay xiu cia hanh han Juru nien nay. Vin de la xem n6 co bi tir hoa
+0.216	0.207	0.257	khoi dong hay khong ma thoi.
+0.271	0.185	0.517	Thue ra, van dung Dlu Quin trong doan menh cing khong
+0.216	0.165	0.572	phai la li thuyat kho hitu gi, bi quyet la, xem can cung c Dlu Quan
+0.216	0.115	0.156	KHAM THIEN BI NGHI
+0.747	0.108	0.033	741

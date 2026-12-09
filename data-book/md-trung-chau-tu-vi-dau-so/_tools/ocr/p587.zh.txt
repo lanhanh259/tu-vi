@@ -1,0 +1,27 @@
+0.214	0.937	0.121	•Chi gihi：
+0.211	0.913	0.668	"Vin Xuong Ta Fhou, Kinh Duoong" Ih mot nhbm； "Vin Khde，
+0.129	0.890	0.638	HGnu BSt, DA Lo" la mot nhbom: neu Lin Ln thi khbng dling
+0.209	0.847	0.167	- NguyEn vln：
+0.215	0.824	0.221	左右魁鎖，橄铁物奇、
+0.209	0.799	0.312	Ta Hinu Knhi Vif, Lfc phi oi ki.
+0.207	0.778	0.150	-Dich nghia：
+0.207	0.754	0.671	Ta Phu. Hiru Bst, Thien Khai, Thian Viet, co Lic Tin phu tro
+0.127	0.733	0.225	Li chch cuc dsc biet.
+0.203	0.709	0.128	- Chu giki：
+0.207	0.687	0.452	Trong b6in phu difu, Loc TOn la quy nhit.
+0.201	0.641	0.169	-Nguytn van：
+0.207	0.620	0.183	左右费单遞剧盗.
+0.205	0.595	0.343	Ta Hinu Trinek Duong Lao hinh dgo.
+0.199	0.572	0.150	• Dich nghia：
+0.199	0.549	0.680	TA Phu, Hirnu BA, LAfmn Trinh, Kinh Durong duta v& bi hinh
+0.120	0.525	0.207	khhc,trfm andp.
+0.197	0.501	0.124	•Chu giki：
+0.201	0.477	0.306	LAmn Trint H6a Ki la ding
+0.456	0.385	0.041	160
+0.828	0.386	0.047	THAM
+0.312	0.323	0.374	Meoi an foeeg I, td mfah cung Thla，
+0.834	0.327	0.043	DAN
+0.828	0.267	0.045	TUAT
+0.700	0.254	0.057	小𩶛
+0.842	0.206	0.031	M0
+0.456	0.145	0.082	H. 22

@@ -1,0 +1,37 @@
+0.349	0.921	0.349	• Luu nien den cung o6 Hing Loan, Thien Ht: Hoa Loc ［luru
+0.308	0.899	0.336	nien nhip cung ti nir aia dpi vin, co khi nang sinih con trai.
+0.346	0.879	0.349	• Luu nien co sao cit hoa thufc tinh he Nam Diu nhip tuyin
+0.308	0.859	0.390	"tir ditn" cia luru nien, cin sao Hba Ki ［hunu nitn］ thube tinh he Bsc
+0.305	0.835	0.313	Dsu nhap cung tir nir cia Cai vin, lay tupng: sinh nam，
+0.346	0.813	0.349	• Luu nien diin cung c6 seo thabe tinh he Nam Biu too thi.
+0.308	0.793	0.390	sao Hoe Ki ［luru nien］ thube tinh he Bic Diu nhip cung tir na cia
+0.305	0.769	0.390	Iunu nien, lh g tuong: sinh nam. Luu nien dihn cung co sao thufe tinh
+0.308	0.751	0.390	he Bsc Dfu toa thii sao H6a Ki （lunu nitn］ thube tinh he Nam DSu
+0.305	0.727	0.282	nhap cung ti na cia luu niin, lh y tuong: sinh no.
+0.346	0.707	0.351	• Cung tir ni cia luru nien co Thii Duong, Hing Loan, chi ve
+0.308	0.684	0.085	sinh nir lh quy.
+0.346	0.663	0.351	• Cung tir na cia Junu nitn co Thii Duong, Hing Loan, khing
+0.308	0.643	0.328	c6 sat tinh la chi vE sinb nam, co sit tinh l chi ve sinh ni.
+0.346	0.620	0.349	•Hoa Lic ［dai vin） nhip tuyin "tir din' cia dai vin sip
+0.305	0.599	0.392	Hong Loan. Cung ti ndr cia lunu ritn dln cung co sao thube tinh he
+0.305	0.579	0.154	Bsc Dfu, lh chi vE sinh na.
+0.346	0.554	0.351	•Lunu nitn dein cung c Kinh Duong Di La, HGng Loan: con
+0.308	0.532	0.390	Hoa Ki ［luu nien） nhip cung tit ach cia lunu ritn, co khd nang sinh
+0.308	0.513	0.023	m6.
+0.346	0.490	0.349	• Lou nitn co hifn tuong sinh de, mi cung tir nir va cung tit
+0.305	0.468	0.392	ich cia luru nien deu ghp Hoa Ki va sit tinh, lh g tuong: de bi luu
+0.305	0.446	0.026	son
+0.346	0.421	0.349	•Cung tir nir cie dai vin, hoke cung tit nie cia lunu nitn too
+0.305	0.402	0.390	H6a Ki ［nim sinhj hodc ty H6a Ki la y tuong: de c6 hifn tuong Iuru
+0.305	0.382	0.026	sin
+0.346	0.359	0.349	• Cung tir nir cia dai vin phi H6a Ki xung cung ti nir cia luru
+0.305	0.338	0.238	nien, la y tuong: d& co hitn tuong hunu sin
+0.346	0.315	0.349	- Cung tir nir cia dei vin phi Hba Ki nhip cung huynh df cia
+0.305	0.293	0.251	Iuru nien, ni menin de c6 hifn tuong huru sin.
+0.346	0.269	0.349	• Cung tir nir cia dai vin phi H6a Kj nhip cung no boc cua
+0.305	0.247	0.251	Iuru nien, nir menh di co hifn tuong lunu sin.
+0.346	0.227	0.349	- Cung tir nir cia hnu nien phi H6a Ki xung cung tir nir cia
+0.305	0.207	0.374	nguyin auc hosc cia dai vin，. lag nuong: dh co hitn tuong luru sin.
+0.349	0.182	0.344	• Cung tit nir cia dai vin phi Hba Kinhip hofc xung cung ti
+0.308	0.162	0.385	nir cia nguyen ayc, hojc cung tir nir cia nguyen cyc phi H6a Ki
+0.667	0.113	0.023	187

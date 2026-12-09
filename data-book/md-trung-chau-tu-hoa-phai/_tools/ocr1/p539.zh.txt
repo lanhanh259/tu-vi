@@ -1,0 +1,37 @@
+0.268	0.920	0.524	L.ac cung no bac tu Hoa Ki. cing giong nhu co Hoa Ki Inim
+0.212	0.900	0.580	sinh］， se mang Iuc tac dong cia Hba Ki bin sang dbi cung （cung
+0.212	0.877	0.580	huynh de）， pha hopi va gay thuong ton cho cung huynh de; muon
+0.212	0.853	0.580	biet nguyin do nao tao thanh thuong ton, thi phai truy ciru can cung
+0.212	0.832	0.580	no boe phi Hoa Loc nhap vio cung nio, hoic ti hoa tir cung nao phi
+0.212	0.812	0.580	nhip cung no boc, dE cung huynh de "kit so" （van de nay ching ta
+0.212	0.787	0.580	se tim hieu sau）. Hifn ching ta chi nghien ciru cac y tugng co ban
+0.208	0.765	0.242	cua cung no boctu H6a Ki.
+0.268	0.743	0.524	Trong menh li thuing ding thuat ngir ~phom tieu nhan"， co
+0.212	0.723	0.584	nghia la "ngwoi gay bat Ioi cho menh too”"， ~Tieu nhan” bao gom
+0.212	0.700	0.584	“ngim gay hai" hoic"cong khai gay hoir, co the tuing tuong ra mot
+0.212	0.678	0.584	s6 tieu nhan la khong dang so. Binh thuing moi lo lang duing nhu
+0.212	0.655	0.580	chinh Ja ban be, mifng day loi nhan nghia dao dirc, t6 ra than thifn
+0.212	0.633	0.584	sot sing, thfm chi dugc goi lh ban be "thong tinh dat If"， nhung lic
+0.212	0.612	0.580	menh tao xay ra vain de hodc xuat hien su tinh lien can dih vin de loi
+0.212	0.588	0.584	ich, ho se so din nbi chay trdn con khong kip. di minh tao c6 thE
+0.208	0.565	0.584	nudt nudc mht chiu dug, vin phai lo Iang ho "thia nude duc tha
+0.212	0.545	0.584	chu" hoke "Jen dam boi cho mot nhae"， nhu vay nhat dinh se khien
+0.212	0.523	0.230	menh tgo om hbn sudt doi.
+0.271	0.498	0.524	Cung no boc tur H6a Ki lh chi vi quan he giao tE khong duroe
+0.212	0.477	0.584	10t, con bi lien Iuy holc bitin tha tien bac. Cho nen, ntu trong menh
+0.212	0.455	0.584	ban xuit hifn cung no boc tu Hoa Kl xin che xem thuimg, mh can
+0.212	0.432	0.580	phdi chon ban de giao du, moi khong diin noi bi nguoi luon miing t
+0.208	0.412	0.331	nhan la ban be than ma ham hai minh.
+0.271	0.388	0.498	Dubi day la cacy tuong co ban cia cung no boc tur H6a Ki：
+0.268	0.365	0.524	（L） Y tuong cia tur Hoa Ki la "Iim thoi ndy ra g"， lic binh
+0.208	0.345	0.584	thuong khong lin can den vin de loi ich, thi rat kho thay ban be co
+0.208	0.322	0.584	Ioi noi hodc hanh vi khong hay. hai ben doi dai lin nhau rst le do
+0.208	0.300	0.584	hoic anh anh em em rit than thiet, din lic gip chuyen tien nong
+0.208	0.277	0.584	hosc lien can den van de lpi ich, thi c6 the tro mit. Cho nen, thay
+0.208	0.253	0.513	cung no bec tu Hoa Ki thi cin phai cain thin chon Iura ban be.
+0.264	0.232	0.532	（2） Lic cung no bge tur H6a Ki, nhit dinh se xung kich cung
+0.208	0.210	0.584	huynh de, khitin menh too bi hao ton tien bac, umg nghifm trong sinh
+0.208	0.188	0.587	hoat thuc te, la y tuong: khong nen cho ban be mugn titn, cho mugn
+0.208	0.167	0.584	s6 tien nho thi cb tle con dugc tra lai. neu la s6 tien Ion thi se mot di
+0.208	0.143	0.349	khong tro lai, ma tat nhien La se mit ban.
+0.212	0.095	0.030	5④0

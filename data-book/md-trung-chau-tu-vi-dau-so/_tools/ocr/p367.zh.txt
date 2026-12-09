@@ -1,0 +1,36 @@
+0.250	0.935	0.617	Neu cung dien trech cia luru nien gap Liem Trinh Hoa Ki. can
+0.174	0.913	0.695	Nenl vet cac sao cia cung hit ach,de phong bi nan tai tat benh,hoac
+0.172	0.893	0.242	nsuoi twgnha bat an.
+0.242	0.853	0.146	（7） ThienPhi
+0.242	0.831	0.627	Thien Phu thi cung dien trach. thong thurimg deu chu ve co
+0.168	0.810	0.703	nha cira cia ong ba cha me de lai. na cbn co the gitr dupc va cing t
+0.168	0.788	0.111	mua duoc.
+0.240	0.767	0.631	Thien Phu Bap Van Xuong, Van Khiic hbi chieu hoac d6ng
+0.166	0.746	0.705	d6. Boi la "Van hinh nhap trach"： lai gap sao l6c, chi ve kinh doanh
+0.164	0.723	0.707	nha oira co Hori: khong Bap sao l6c. thi chi vE trong nha co nguoi hoc
+0.164	0.701	0.296	cao.co the vinh tong difu t6.
+0.238	0.680	0.635	Thien Phi hoi H6ng Loan, Thien Hi, Long Tri, Phupng Cac，
+0.162	0.658	0.444	chi vE menh tao d niha Ion ci ma xinh dep.
+0.236	0.637	0.637	Thien Phi hoi Kinh Durong, Da La, chi ve tranh chap dia sin，
+0.160	0.615	0.653	hoac chi vE mua nha cira dat dai nhumg giao dich khong thanh.
+0.232	0.593	0.641	Thien Phi gwp Hoa Tinh, Linh Tinh, nha d kh6ng yen tinh：
+0.158	0.572	0.713	neu gip them sat tinh, Dia Khong, Dia Kiep. Dai Hao, chi ve hoa
+0.158	0.549	0.271	hoan, hoac sp bdng sg gio.
+0.232	0.527	0.641	Thien Phi gAp Dia Khong, Dia Kiep, Dai Hao, chi vE nha cira
+0.156	0.505	0.715	pha tan: cung dien trach cia lunu nifn ma gip ket cau tinh he dang
+0.154	0.482	0.622	nay thi nen de phong ngudi trong nha mic benh ma pha tai.
+0.228	0.440	0.129	（S） Thai Am
+0.228	0.416	0.645	Thdi Am thd cung ditn trach, nhap mieiu thi nen d lang que，
+0.150	0.393	0.520	cing chil vE nha d yen tinh, co canh cay co hoa la.
+0.224	0.371	0.649	Thai Am rhAp mifu chu vE co dat dai nha cira cia 6ng ba cha
+0.146	0.347	0.729	me de lai: ham dia thi hoi it neu lai gap cac sao sat, hao, chi va 6ng
+0.142	0.326	0.733	ba cha me khbng co dat dai nhh cira dE let hoic dat dai nha cira cia
+0.144	0.303	0.273	6ng ba cha me bi phh tn.
+0.222	0.280	0.653	Thai Am, Thien Ddng" dbng df, chu vE khbng c dat dai
+0.138	0.256	0.737	nha cira cie ong ba cha me. hokc tuy co ma bi pha tn, vf sau mdi
+0.136	0.233	0.314	tay trang lam nen rbi ty mua.
+0.214	0.210	0.659	Thai Am. Thien Co dbng d6, dia san thuong hay thay ddi.
+0.127	0.187	0.749	hokc chi vE luic nhifu Nic it. Cung difn trach cuia luru nien ma gap hai
+0.125	0.163	0.729	sao niy nhAp thi, chii ve co tinh huong chuyan dbi hohc di chol xa.
+0.119	0.111	0.041	J7
+0.474	0.118	0.398	TRUIG CNAUI TU VI BAUSO - TAM HOP PILAI

@@ -1,0 +1,32 @@
+0.140	0.937	0.337	met nguai nhumg thieu hoa muc.
+0.214	0.918	0.538	Liem Trinh va Pha Quan ding do thi chi motnguai.
+0.211	0.874	0.411	（15） Anh hurong cia cac sao phu, ta, sat
+0.207	0.829	0.105	- Loc Ton
+0.209	0.807	0.647	Loc Ton nen d cung vuong, khong gip tir sat, Dia Khong, Dia
+0.136	0.782	0.507	Kiep, chi vE trong anh chi em co ngvoi quy hien.
+0.209	0.763	0.643	Neu co Truomg Sinh dong do thi co duyen toit vai anh chi em.
+0.209	0.741	0.647	C6 Thien Ma hoi hop thi trong anh chi em co nguoi phat dat
+0.135	0.716	0.113	a noi khac.
+0.203	0.674	0.125	- Thien Ma
+0.207	0.650	0.647	Thien Ma co sao phu ta cat hoi hop, anh chi em tuy & tir tan
+0.133	0.628	0.285	nhumg co giup da lan nhau.
+0.209	0.605	0.643	NEu cac sao cat va hung cing tu hoi thi chi ve co anh em
+0.136	0.582	0.719	khac me, hoac anh chi em chia thanh hai phe. Sao cat ma hiru luc, thi
+0.136	0.560	0.702	chi chi vE co mot s6 thi xa cach, mot s6 thi thurong qua lai voi nhau.
+0.203	0.515	0.097	•Ta Phu
+0.207	0.491	0.645	Ta Phu gip cat tinh, thi chi ve duoc anh em trq giup: neu gip
+0.133	0.469	0.534	tir sat, hinh, ki thi chi ve bi anh chi em lam lien luy.
+0.205	0.446	0.647	Ta Phu gip Dia Khong, Dia Kiep, lai gip cac sao sat, ki, chi
+0.133	0.425	0.719	vE tinh cam von tot dep nhung bong nhien xay ra thay d6i; hoac anh
+0.133	0.402	0.275	chi em gip tai nan bat ngo.
+0.203	0.358	0.109	• Hiru Bat
+0.197	0.334	0.660	Hiru Bat gap "Vi Khic, That Sar"， gip them sat tinh, chi ve
+0.133	0.313	0.721	co hinh khac. NEu cung phu mau gap cac sao dao hoa, thi chu vE anh
+0.131	0.292	0.134	em khacme.
+0.207	0.266	0.649	Hiru Bat gAp Dia Khong, Dia Kiep, Hba Ki, nhieu sat tinh thi
+0.135	0.248	0.185	khong c6 anhem.
+0.203	0.202	0.142	-Vin Xurong
+0.209	0.179	0.647	Van Xuong Bip Thien Phi, Ta Phu, Hinu Bat thi duoc anh chi
+0.135	0.159	0.130	em giip do.
+0.131	0.111	0.043	256
+0.458	0.109	0.396	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

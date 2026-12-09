@@ -1,0 +1,35 @@
+0.310	0.919	0.200	4.18. HÌNH PHỦ CỦA LỘC TÔN
+0.351	0.874	0.210	4.18.1. Ý tượng cơ bản của Lậc Tồn
+0.351	0.832	0.067	Giới thiệu:
+0.349	0.811	0.303	Lộc Tôn thuộc thố, chủ về cô độc, chức tước và tài lộc.
+0.351	0.790	0.062	Tính chất:
+0.349	0.764	0.346	(1) Có một quan niệm quan trọng các bạn nhất định phải biết:
+0.310	0.746	0.385	Thuộc tính ngũ hành của Lộc Tốn là thố, còn thuộc tỉnh của Hóa Lộc
+0.308	0.724	0.387	là kim. Thố là tĩnh, bát động, là vững văng, trấm ốn; còn Hóa Lộc là
+0.308	0.702	0.387	dục vọng. lí tưởng, khát vọng, nhiệt tỉnh và tham lam. Hai khái niệm
+0.308	0.680	0.387	này tuyệt không thế gộp làm một. Trong các trước tác của có nhân
+0.308	0.658	0.387	thường thấy câu "thấy Lộc thì như vây như vãy...", ở đây cần phân
+0.308	0.636	0.210	biệt "Lộc" đó là Lộc Tôn hay Hóa Lộc
+0.351	0.616	0.341	(2) Lộc Tôn luôn luôn có Kinh Dương và Đà La giáp cung.
+0.308	0.594	0.385	giống nhu người ở trong thành trì, sẽ xa cách hoận cảnh bên ngoài.
+0.308	0.574	0.385	Đây là xa cách, chó không phải là cách li tuyệt đõi với bên ngoài.
+0.308	0.551	0.385	Hoàn cảnh gió yên sóng lặng cũng là tính chất của thố, vì "xa cách"
+0.308	0.530	0.382	nên có tính chất "cô độc", vì vậy Lộc Tôn ở cung lục thân là bãt lợi.
+0.308	0.507	0.385	Nhưng ở cung tài bạch, cung điên trạch, cung thiên di, cung quan lộc
+0.305	0.487	0.341	thì chủ vẽ giảu có, bởi vì Lộc Tôn chủ về lợi lộc và chức tước.
+0.349	0.465	0.121	Kiến lập quan niệm:
+0.349	0.443	0.344	Lộc Tôn là sao thứ ba của Bác Đấu, còn gọi là Thiên Lộc tinh,
+0.308	0.421	0.385	chủ về tài lộc, chức tước, phúc thọ. Lộc Tôn là đại cát tỉnh, nhưng bất
+0.305	0.399	0.387	lợi vẽ nhân sự, vì đã lấy hai hung tinh Kinh Dương và Đả La làm hộ
+0.308	0.375	0.387	vệ, cho nên trường họp ở cung lục thân sẽ có tượng "cô độc", thường
+0.313	0.355	0.374	hường còn có tỉnh huỗng không chịu giao tiếp với người khác. Hình
+0.313	0.335	0.374	ưrọng của Lộc Tôn là sắc mặt vui vẻ, để thân cận, là người nhân hậu
+0.308	0.311	0.385	nhưng nặng tâm lí phòng vệ. cho nên còn chú vẽ tâm tính bảo thủ.
+0.308	0.290	0.385	Nếu độc tọa ở cung mệnh là có khuynh hướng "hẹp hòi"; nam mệnh
+0.305	0.268	0.387	cung phu thê có Lộc Tôn, thông thường bị luận giải là "sọ vợ", thực
+0.308	0.246	0.385	ra là có hàm ý "trân quý" trong đó, nhưng ít nhiêu cũng có quan
+0.305	0.226	0.133	niệm xem vợ là tải sản.
+0.349	0.202	0.344	Ba sao Kinh Dương, Lộc Tôn, Đã La là một nhóm sao ở ba
+0.308	0.184	0.385	cung liên nhau, nếu chía thành ba phân riêng biệt để luận giải, thì có
+0.305	0.133	0.023	488
+0.495	0.136	0.195	TRENG CHẶC TỪ VI ĐẢU SÔ - TỪ HÓA PHÁI

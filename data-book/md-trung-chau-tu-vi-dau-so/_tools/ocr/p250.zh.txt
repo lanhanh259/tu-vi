@@ -1,0 +1,35 @@
+0.209	0.936	0.643	Thien Phi co That Sat, Pha Quan hoi hop thi de chubc oan
+0.133	0.913	0.719	gian. Gip them tur sit, Dia Khong, Dia Kiep thi anh em chi hai nguai.
+0.209	0.873	0.134	（8） Thai Am
+0.211	0.847	0.489	Thai Am nhip mieu thi anh chi em nam ngudi.
+0.211	0.824	0.641	Thai Am o ham dia thi ba nguoi, khong dong tam. Co Thien
+0.133	0.802	0.273	Co dong do thi hai nguoi.
+0.211	0.779	0.641	Thai Am gip Hoa Loc, Hoa Quyen, hoac Hoa Khoa thi anh
+0.133	0.757	0.201	em phu quy da tai.
+0.211	0.736	0.645	Thai Am gip tir sat, Dia Khong, Dia Kiep, chi vE hinh khic
+0.133	0.711	0.341	bat hoa, hoic o rieng va bat hoa.
+0.211	0.691	0.645	Thai Am Hoa Ki, hoi hop Thien Luong, gip sat tinh, chi ve
+0.133	0.668	0.214	anh em co am muu.
+0.211	0.646	0.643	Thai Am va Thien Ding d6i nhau, trong anh chi em cd chi ca
+0.133	0.623	0.382	thi tot, neu khong dE gip hinh khac.
+0.209	0.577	0.160	（9） Tham Lang
+0.211	0.555	0.645	Tham Lang gAp Ta Phu, Hiru Bat, Thien Khoi, Thien Viet, thi
+0.133	0.533	0.719	anh em hba muc, tro gitip lan nhau, co the gitr sinh hoat qua lai tren
+0.133	0.510	0.480	mirc binh thuong: chi vE co anh em ba ngudi.
+0.211	0.488	0.452	Tham Lang co Tir Vi dong de thi hai nguoi.
+0.211	0.465	0.634	Tham Lang co Liem Trinh dong do thi mot nguoi, hoic bat hoa.
+0.211	0.443	0.641	Tham Lang hoi chieu Vi Khiic thi khong co anh em, hokc co
+0.133	0.421	0.181	anh em khac me.
+0.209	0.399	0.641	Tham Lang lec ham thi cung huynh de, ciing chi vE co anh
+0.133	0.376	0.136	em khac me.
+0.209	0.354	0.645	Tham Lang co Hba Tinh, Linh Tinh, Kinh Durong, Da La，
+0.133	0.333	0.721	Thien Hinh hoi chieu thi co anh em khac me, hoic hinh kh&c bat hba；
+0.133	0.310	0.556	chi ve gitra anh em co chuyin tranh doat va vit chat.
+0.209	0.266	0.140	（10）Cu Mon
+0.211	0.243	0.349	Cu Mon nhap mieu thi hai nguoi.
+0.211	0.222	0.641	Cu Mon co Thai Durong ding do thi anh chi em ba nguori. C6
+0.133	0.199	0.715	them cac sao Ta Phu, Hiru Bat, Thien Khoi, Thien Viet, Vin Xirong
+0.133	0.177	0.717	Van Khic, An Quang, Thien Quy, Thien Phic hoi hop, va co Hba
+0.133	0.155	0.717	Loc, Hba QuyEn, Hba Khoa cing den thi chi ve trong anh em co
+0.133	0.110	0.232	KHAM THIEN GIM BI CAP
+0.799	0.107	0.043	253

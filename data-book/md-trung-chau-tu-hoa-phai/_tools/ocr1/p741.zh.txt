@@ -1,0 +1,30 @@
+0.216	0.920	0.572	toa lac phi tir hba co nhap hojc xung cung menh cia luru nien hay
+0.216	0.898	0.572	khbng: hoac lay can cung menh cia luru nien phi ti hoa xem c6
+0.216	0.875	0.572	nhap hoile xung cung co Biu Quin tpa lac hay khong, thi co the
+0.216	0.853	0.572	biet dugc trong hanh han Iuu nien nay dugc mat the nao. Can Iuu
+0.216	0.832	0.576	y, hien tuong phi hoa nay la phat xuat tir cung cia dai han tring
+0.219	0.810	0.569	diep voi cung cia luu nitn hose tring diep voi cung co Dliu Quan
+0.216	0.787	0.063	tpa lac.
+0.275	0.765	0.517	Vi du: Nam menh sinh nam Quy Mao, thang 11, ngay 5, gio
+0.216	0.743	0.167	Diu. （Xem hinh 54）
+0.219	0.702	0.349	HIOCBic OINfT DIEN TRACH MAU NOO OUANLOG
+0.368	0.690	0.063	Tle Lor
+0.368	0.642	0.056	Ten Oumn
+0.647	0.643	0.041	Duiller
+0.509	0.607	0.037	ta Cul
+0.361	0.572	0.059	Amram
+0.714	0.575	0.071	TAN DAU
+0.361	0.555	0.086	Thdy nhi cuc
+0.305	0.482	0.056	ATMAO|
+0.654	0.482	0.115	ATACI NIUM TU
+0.216	0.390	0.201	HUVNH DE GLAF DAN PHU THC
+0.446	0.390	0.100	AT SOU TONG
+0.509	0.318	0.037	mm
+0.472	0.272	0.052	H.S4
+0.271	0.228	0.513	Hanh han dai van din cung tai bach cia nguyin cuc & Hoi，
+0.212	0.205	0.576	nam 1996, cung menh cua luru nien tring ditp voi cung menh cia
+0.216	0.182	0.569	dai vin, Dllu Quin roi vao cung Tuat, la cung tat ach cia nguyin cuc
+0.212	0.162	0.279	（tic cung huynh df cia dai van）.
+0.275	0.138	0.509	Quan sat cung c6 Daui Quin toa lac, cung tat ach cia nguyin
+0.208	0.097	0.037	742
+0.491	0.102	0.294	TRUNG CHAU TU VI BAU SO-TOHOA PHAI

@@ -1,0 +1,35 @@
+0.208	0.918	0.587	ching ta co the thay dugc, cung ditn trach dai bieu cho nhieu dang
+0.212	0.897	0.584	chirc, lic hanh han khien cung dien trach cia thien ban hojlc cung
+0.208	0.875	0.587	ditn trach cia dai vin c6 Hoa Quyin, cing de xiy ra cac tinh huong
+0.208	0.852	0.587	nhur da thuat trong y tuong co ban, nhumg lam sao biet duge tinh
+0.208	0.832	0.587	huoing nao co kha nang xay ra cao nhat? N6i mot cach don gian, do
+0.208	0.807	0.587	la chi trong chimg cir theo caich da dang hoal Vi du nhu cung dien
+0.208	0.783	0.587	trach cua dai van co Hoa Quyen, con cung dien trach cua thien ban
+0.204	0.765	0.591	c chc sao Hoa Tinh, Linh Tinh, Kinh Duong, Di La; ntu them cung
+0.208	0.742	0.587	han luru nien phi H6a Ki nhap cung dien trach cia dai vin, vay phian
+0.208	0.720	0.587	nhitu truring hop cung ditn trach oo Hoa Quyin ［nim sinh］ nay se
+0.208	0.698	0.587	chi theo huong vin de sirc khde; con neu chinh tinh d cung ditn
+0.208	0.675	0.587	trach cia thien bin co tinh bat dinh qud lom, con cung thien di hay
+0.208	0.652	0.587	cung tir nir cia dai vin lai co sao hoa khoi dong, rat co the se lien
+0.212	0.630	0.584	quan din tinh hinh "dich dong" cia menh tgo vi su thay ddi cia moi
+0.208	0.608	0.587	truong Iam viee, mi khong lien quan din vin de sirc khoe. NEu cung
+0.212	0.585	0.584	dien trach phi hoa lien quan den cung tai bach, hon nia, tuytin “tir
+0.212	0.565	0.584	ditn" co ckc sao dio hon ro rft, thi truing hop cung ditn trach co
+0.212	0.543	0.584	Hoa Quyien nay phin nhitu se lien quan din dho hoa vh din den
+0.212	0.518	0.584	phai chi ra bit dong sin vi titn bac. Phim lic img dung deu liy y
+0.208	0.495	0.587	turong co bin Iam co so, con Iiy menh bin nguyen cuc, dai vin ban，
+0.212	0.475	0.584	va luru nien bin Jam vin tang cho nhang chimg cir co durgc. NEu chc
+0.212	0.452	0.584	ban nim duroe lile nay, thi cac y tugng co ban se thinh cong cu quan
+0.212	0.428	0.160	trong delujn gisi.
+0.275	0.387	0.416	4.3.11. H6a Quyen ［nim sinh］ o cung phie dirc
+0.271	0.342	0.524	"Tri menh lac thien" Ia cau nbi cia cac bic hien triet thoi ca
+0.212	0.320	0.584	dai ding di khuyen ngubi hoc menh l tot nhat nin co thai do binh
+0.212	0.297	0.584	thin, bung da coi mo, kitn gidi thong dat dsi vGi cac hien tuong mhur
+0.212	0.272	0.584	giiu sang, nghio hen, sinh ti, v.v... Neu khong, khi nghien ainu
+0.212	0.252	0.584	menh ban cia minh ca nira ngay troi, luic phit hien vin trinh cia ban
+0.212	0.228	0.584	than be tic, dai chi kho thanh, rot cugc chi lam ting them kho khan
+0.212	0.205	0.584	cho ban than. Tir Vi Diu S6 cho ring, cac hien tuong bitn ding thay
+0.216	0.185	0.580	doi trong cude doi mot ngudi phian Iom deu do chinh bin than he tgo
+0.216	0.162	0.580	ra. Vi du nhu ki vong vio tien bac mot cach qua dang qus mong cau
+0.216	0.140	0.580	tinh yeu, hoac tham chi la phin doan tinh the sai fam,v.v..deu se vi
+0.491	0.095	0.305	TRUNG CHAU TU VI DAUSO -T MOA PIAE

@@ -1,0 +1,43 @@
+0.115	0.937	0.752	mà Thiên Phủ Hóa Khoa; "Nhâm Lương Tử Phú Vũ", Tả Phụ không
+0.115	0.910	0.403	Hóa Khoa, mà Thiên Phú Hóa Khoa.
+0.197	0.890	0.674	Khác với Lục Bân Triệu, điều chủ yếu nhất là Tả Phụ Hữu Bật
+0.117	0.865	0.754	không Hóa Khoa. Khác với Mân phái (phái Thấu Thiên), Canh can tứ
+0.117	0.841	0.754	hóa là "Canh Dương Vũ Đồng Âm", Thiên Đồng không Hóa Kị.
+0.117	0.818	0.754	Trong Bắc phái có thuyết "Canh Dương Vũ Đồng Tướng", lấy Thiên
+0.117	0.791	0.166	Tướng Hóa Kị.
+0.197	0.747	0.381	1.8.13. An Thiên Khôi, Thiên Việt
+0.197	0.724	0.622	Khẩu quyết an Thiên Khôi, Thiên Việt theo can của năm sinh.
+0.197	0.698	0.146	Nguyên văn:
+0.199	0.630	0.265	*7#3*;****1*.
+0.197	0.609	0.524	Giá Mậu Canh ngưu dương; Ất Ki thử hâu hương.
+0.199	0.586	0.444	Bính Đinh trư kê vị; Nhâm Quý thố xà tàng.
+0.199	0.561	0.528	Canh Tân phùng mã hổ; Khôi Việt quý nhân phương.
+0.199	0.536	0.130	Dịch nghĩa:
+0.197	0.514	0.460	Sinh năm Giáp, Mậu: an ở cung Sửu, Mùi.
+0.197	0.492	0.398	Sinh năm Ất, Ki: an ở cung Tỉ, Thân.
+0.197	0.468	0.462	Sinh năm Bính, Đinh: an ở cung Hợi, Dậu.
+0.197	0.445	0.456	Sinh năm Nhâm, Quý: an ở cung Mão, Tị.
+0.197	0.424	0.464	Sinh năm Canh, Tân: an ở cung Ngọ, Dần.
+0.199	0.398	0.423	Đó là phương của quý nhân Khôi Việt.
+0.287	0.342	0.029	TIT
+0.454	0.344	0.047	NGOT
+0.645	0.344	0.043	MUI
+0.825	0.344	0.053	THAN
+0.304	0.330	0.068	Năm Tân
+0.263	0.293	0.045	THIN
+0.832	0.290	0.043	DẬU
+0.265	0.241	0.045	MÃO
+0.431	0.243	0.132	An Thiên Khôi
+0.823	0.238	0.049	TUAT
+0.125	0.225	0.060	Năm Quý
+0.127	0.214	0.060	văm Nhản
+0.265	0.189	0.047	DĂN
+0.454	0.185	0.049	SỮU
+0.308	0.175	0.068	Năm Canh
+0.501	0.173	0.045	Năm Ki
+0.684	0.173	0.076	Năm Đinh
+0.312	0.163	0.060	Năm Mệu
+0.501	0.161	0.043	Năm A
+0.686	0.160	0.070	Năm Binh
+0.300	0.149	0.080	Nam Giap
+0.456	0.126	0.072	H. 30

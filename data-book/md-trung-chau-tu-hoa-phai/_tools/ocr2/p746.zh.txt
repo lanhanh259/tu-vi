@@ -1,0 +1,32 @@
+0.308	0.918	0.387	tim. Ching ta thir tim hifu xem vin dE niy dupc bitu thi nhur tha
+0.308	0.896	0.118	nao trong menh ban.
+0.349	0.855	0.213	Nam mfnh cung tai bach c6 Hba Lic
+0.349	0.833	0.346	Co khuynh hung da tinhl Trir phi ho di gia yitu, netu khing.
+0.308	0.811	0.387	ngwoi khdc gibi luon thay o ho su da tinh diy cam tinh, khitin ngudr
+0.305	0.788	0.292	ta lo ling se co nguot cam ding cai tinh da tinih niy-
+0.349	0.747	0.177	Cung phu the c6 Thien Luong
+0.346	0.726	0.349	Trude khi ket hon gip rat nhuifu phifn phikc, sau khi ket hon
+0.308	0.704	0.387	cang c6 nhifu trdkc trd. Lic di nghi ra ai lh d5i tuong cia minh, thi
+0.305	0.682	0.344	hai cha "kit hon" Lam cho menh tao chm thiy boi rdil, kh6 xir.
+0.349	0.636	0.233	Cung phu the co Thit Sit hay Phi Quim
+0.349	0.616	0.346	Tinh cich cia minh tao dai da s5 lh co thf manh mi con chi
+0.308	0.593	0.387	quan, se bit chip phin abi cia moi ngwbi dE theo dudi dieu trong
+0.313	0.569	0.377	ong cho lh toe dep: co khd ning sip nguoi khdng iot giia ho vi
+0.313	0.549	0.374	sguoi phoi ngau be ngodi co ve hoa hop nhumng nbi tim thi bat min
+0.308	0.525	0.387	Co the noi la "Tiu tinh mi vo duyin" hay "hinu duyin ma vo tinh：
+0.308	0.503	0.385	quan nitm cia hai ngvbrl c6 sur khke bift rat Kin, nfu khong phai do
+0.308	0.481	0.387	"tieng set ai tinh' hofc vi tien cia thi ho rat kho thin thin, nhung
+0.308	0.458	0.385	sau khi ket hon cang kho harh phuc Lu dai. Cing co khd ning rit
+0.305	0.438	0.326	cao nguii phsi nghu la nguoi nude ngoli （hay d xit khhc）.
+0.349	0.392	0.221	Nir menh cung phu the co Thien Dieu
+0.346	0.369	0.349	C6 thu cho ring nhu viy ha nguoi thi cnu co chip, khong the
+0.308	0.350	0.385	thich nghi voi trao Iunu thol dpi dE tifip thu chil m6t, va se co hai IGn
+0.308	0.328	0.385	hon nhan. Theo kinh nghitm cia cic nhi Diu S5 hitn dai, vo chong
+0.308	0.306	0.385	hai ngubi la trai thi gli sic, hai ben deu dh co mgt moi tinh roil moil
+0.305	0.285	0.390	kit lam vo chong: va cing ngim bbo hai wg ching nay "ke thm lang
+0.308	0.263	0.387	nguoi nin can'， nftu chong ci gan di tim mi nhin dE om sp, thi vo
+0.308	0.241	0.213	clng se di tim ngudi.khbc de thay thel
+0.349	0.199	0.238	Cung phu the c6 Tir Vi hay tinh he Tir Vi：
+0.346	0.175	0.346	Truing hop cung Phu thet co Te Vi hay tinh he Tu Vi nhu
+0.310	0.155	0.382	Ti Vi. Phs Quan， "Tir Vi, That Sar, Ti Vi, Thien Tuong".Ti Vi
+0.492	0.113	0.200	TRENG CHAU TU VI DAU SO-TU HOA PHLAI

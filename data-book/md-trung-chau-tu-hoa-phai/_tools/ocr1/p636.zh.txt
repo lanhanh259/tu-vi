@@ -1,0 +1,30 @@
+0.268	0.920	0.517	• H6a Ki Inam sinh］ gip tu H6a Lfc la hung tuong, Loc mat
+0.216	0.898	0.368	di tac dung. cing chi va vifc Jam bat thanh.
+0.268	0.875	0.520	• Hoa Ki Inam sinh］ gap tu Hoa Quyin la phai hao t8n rat
+0.212	0.852	0.279	nhieu no lyc moi ap chEdurgcKi-
+0.268	0.830	0.517	•Hba Ki ［nim sinh） gip tu Hoa Khoa la Iuc cia Khoa bac
+0.212	0.810	0.572	nhuoe, khong hoa giai duoc Ki. co nguoi muon giip menh tao, menh
+0.216	0.785	0.190	tao caing khong mu6n.
+0.268	0.763	0.513	• H6n Ki ［nam sinh） gip tu Hoa Ki la vin da khong co, con ty
+0.212	0.740	0.208	Iam cho cang khong co.
+0.268	0.698	0.483	7.11.2. H6a Lgc Inim sinb］ ecung A, cung A lel ty hba
+0.271	0.655	0.509	（1） Hoa Loc Inim sinh］ ocung phu the, cung phu the tu hom
+0.271	0.632	0.513	a/ Hoa Loc ［nam sinh） o cung phu the, ma cung phu the tur
+0.216	0.610	0.086	Hoa Loc：
+0.219	0.498	0.561	ngiu cho Ja duong nhien phai nhur viy. mi khong blet tran quy. Hor
+0.219	0.477	0.561	Loc Inim sinh］ loi gdp tur H6n LAc, tur hoa se mang din "Loc" din doi
+0.216	0.453	0.572	cung （lh cung quan J0c）， cho nen tSt nhit Ia mang het tam Juc dE vio
+0.216	0.430	0.230	vifc phat triin sy nghitp.
+0.271	0.385	0.517	b/ Hoa Lac ［nam sinh］ o cung phu the, cung phu the lai tur
+0.216	0.363	0.112	Hoa Quytn：
+0.275	0.343	0.509	Menh tao dsi voi ngubi phoi nghu co tinh j va su quan tim，
+0.219	0.320	0.565	ma nguol phoi ngau cang gioi giang nguoi phoi ngiu c thf tro
+0.216	0.298	0.572	gitp menh too phat triin sur nghitp （nhe tu hba mang Quytn din
+0.216	0.275	0.138	cung quan l6c）.
+0.271	0.232	0.517	& Hoa Lic ［nam sinhj o cung phu the, cung phu the lai tu
+0.216	0.210	0.104	Hoa Khoa：|
+0.279	0.188	0.502	Menh tao doi voi ngubi phoi ngau o6 tinh y va quan tam，
+0.223	0.165	0.558	nguoi phoil ngiu la quy nhan cia menh tao: sau khi ket hon su
+0.216	0.143	0.476	nghifp via cong vifc cia menh tao deu phat trin ondinh.
+0.216	0.100	0.156	KHAN THIEN BiNGHI
+0.751	0.092	0.030	637

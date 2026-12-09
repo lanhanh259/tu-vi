@@ -1,0 +1,38 @@
+0.216	0.920	0.572	Loc la ta niem, viy Hoa Khoa va Hba Quyin se 6 the hop hxe lam
+0.219	0.898	0.569	chuyen ac, co the noi la "khi the manh me, khong cach nao can trir.
+0.216	0.873	0.572	vi vay moi co ket qua xau cua Hba Ki. Nhumg vi Hoa Khoa con co sir
+0.216	0.852	0.572	menh thien phi la hoa giai tai ach, hoa giai nguy co, cho nen Hoa
+0.216	0.830	0.454	Khoa cing si co dong tfc ciru vin hiu qud cia H6a Ki.
+0.275	0.807	0.513	Hoa Ki thupc thuy, con Hoa Khoa thugc mgc, thuy se sinh
+0.216	0.785	0.572	moc, chi c6 mic mdi co the lam thong sudt su kh6 khan cia thiy: tirc
+0.216	0.763	0.572	Ia noi, Hoa Khoa c6 the giai tai dch cia H6a Ki. H6a Khoa dong hai
+0.216	0.740	0.572	vai tro rit ro rang, mot la ha minh trong ding tuyen "Lfc Quyin" de
+0.216	0.720	0.572	lam tang thanh the Hoa Loc va Hoa Quyin; hai la, bat luan la ding
+0.216	0.695	0.572	hay sai, diy dfeu la"eik menh”， sau khi trai qua cac tac dong cia Hoa
+0.216	0.675	0.572	Loc, Hoa Quyin, Hoa Khoa, thi Hoa Ki la ket qud cia chifn truing：
+0.216	0.653	0.572	nEu ket qua Ih xifu, thi Hoa Khoa se phat huy lue cinu vin hay bi
+0.216	0.632	0.572	dip: neu kit qud cia Hoa Ki la tot, vay Hba Khoa dugc hubng sur
+0.216	0.610	0.152	vinh difu va han！
+0.275	0.585	0.513	Nhu di dt cip, lic lusn giti g tuong cia tir hoa, ching ta cin
+0.216	0.563	0.572	chi y sao mi ti hoa nhip vao la Jon hay nho de tinh todn tinh trang
+0.216	0.542	0.572	dugc mft, tot xfu. Day Ia cin cr rit quan trong. Gih thift Hoa Ki［dei
+0.216	0.518	0.572	vanl rhap cung no boe cia dai vin vh xung cung huynh de cia dei
+0.216	0.495	0.572	van, nhur vfy trong dui vfn nay c the se xdy ra tai nan bit nges
+0.216	0.475	0.569	nhung nftu trong cung huynh df cia dal vin co Hoa Khoa （dei vinl，
+0.216	0.452	0.572	neu sno Hoa Khoa Iin hon sao Hoa Ki thi chi kinh sg ma khong
+0.216	0.430	0.572	nguy hiem; gid thiet F6a Khoa ［dal vin］ o cung huynh df cia dai
+0.216	0.408	0.572	vin, con Hoa Ki ［dai vinj o cung menh cta dgi van, d6 la chi ve
+0.216	0.385	0.572	menh tgo se bi thuong, nhung khong nguy hieim din tinh mang：
+0.216	0.363	0.572	hose chi ve menh tgo vo sw，. nhung than hinu cta menh tao se xay ra
+0.216	0.340	0.078	chuyen.
+0.275	0.318	0.513	Nga hinh H6a Khoa thupe moc, pham la khoa danh, giso
+0.216	0.297	0.569	hoa, noi ham. phong di, darh tieng, li tinh, hiten hoa, khong ci chip.
+0.216	0.275	0.572	che day, tinh binh thuong. quy nhan tro gidp. phing hung hba cait.
+0.216	0.253	0.294	feu thudc pham tri cia H6a Khoa.
+0.271	0.228	0.517	H6a Khoa li mot khiu.quan trong trong tir hoa, toin b6 ding
+0.212	0.208	0.576	tuy iin cia tir hoa la Hba Loe （dong tam khbi niem） - Hoa Quytn
+0.216	0.185	0.569	（thuc hien, thuc tien） - Hoa Khoa（tuyin duong, chinh danh, giso
+0.216	0.163	0.572	hoa） - Hoa Ki （kit cuc）. Trong dong tuyin niy, Iuc tac dong cia
+0.216	0.142	0.572	Hon Khoa la lam ro net luc tac dong cia Hba Lic va H6a Quyitn, vi
+0.216	0.098	0.156	KHAN THIEN B NGHI
+0.758	0.092	0.022	77

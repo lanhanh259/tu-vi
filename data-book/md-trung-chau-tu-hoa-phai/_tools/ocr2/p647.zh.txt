@@ -1,0 +1,34 @@
+0.305	0.919	0.390	the tgo thanh nguyin nhin hin nhin d6 vi. Nhing hien tuong cia
+0.305	0.899	0.390	kit caiu lift ke dubi day chi la g tuomg co bin, cim co difu kitn "phi
+0.305	0.875	0.390	quyer, cho nen dimg voi ving chi trich hay holi nghi doi tugng hin
+0.305	0.854	0.203	phoi cia minh da "trait duing :ay--
+0.349	0.811	0.346	（1） Cic sao i cung menh c6 thudc tinh ngi hanh la thiy, nhu
+0.308	0.788	0.387	Thien Ding, Cu Min, Thitn Tuing, Thai Am, Hinu Bat, Pha Quin，
+0.305	0.768	0.390	Vin Khac, do co tinh chat da tinh va hinih xir theo cam tinh, cho nen，
+0.305	0.746	0.390	co nhieu co hoi roi vlo vong xody cia tinh yea. Nga hinh thiy cing
+0.305	0.722	0.390	co sur phin bift im diuong trong d6, Fhi Quln, Cu Min, Thhi Am，
+0.305	0.700	0.390	HGu BSt, Van Khic lh chc sao thufe Qug thay （am thiy）. doi voi
+0.305	0.680	0.390	churytn tinh yfu thurimg thuing ho se gisiu kin tam sr: con Thilen
+0.305	0.658	0.390	Ding Thitn Tuong Ih che sao thufe duong thaiy, cho nen khodng.
+0.305	0.636	0.390	dat hon, nhat lh din ong Iic chay theo dho hoa thi ch thien hp deu
+0.305	0.616	0.390	biet, vg cia ho se lh ngubi sau cing, thim chi co the ching hay biet
+0.305	0.594	0.390	8i. Ngubi co sao thuadc thiy thi mfnih phin nhufu deu co ditn mao
+0.305	0.574	0.390	dl nhin, tic trl, suy nghi cin thin, ning hue chm thu caing cao; trong
+0.305	0.551	0.390	tinh yeu ho dinh hoi rit nhay: nfu sao d6 H6a LAc, co kha ning rat
+0.305	0.529	0.162	cao la o chon an choi nao do
+0.346	0.485	0.349	（2） Chc sao tu tfp nhifu trong cung din trach, di la sit tinh
+0.305	0.463	0.390	nhu Hoa Tinh/ Linh Tinh, hole Ia cht tinh nhu Vin Xuong, Vin
+0.305	0.441	0.390	Khdic, Ta Pha, HGu Bit, LAe T6n, thjim chi la Nie H6a LAc, H6a Khoa，
+0.308	0.421	0.385	hay Hba QuyEn dfu bay vio, ngoil y tuong Ih nha ral giau c6, corl
+0.308	0.399	0.385	bieu thi co nhieu dho hoa. Gil thiet ban trai hay chong cia ban co ket
+0.308	0.374	0.385	cau menh ban dang nay, thi mimg ia, chong cia ban giau co, con ld
+0.308	0.355	0.385	la, kha ning co nguoi thir ba xen vao gia dinh ban tang ten. Dieu bal
+0.305	0.333	0.390	kha tur nghi la, ke xim nhip thuing thuing la nguiri trong qua kha
+0.308	0.311	0.387	da timng c6 hon nhin hoje da timg c6 tinh yeu. Vi vay. neu ban trai
+0.305	0.291	0.390	hay chong cia ban la nguol co nhieu ngubi me thi cin phai dE cao
+0.349	0.222	0.346	（3） Tnrong hop cung tir niz co nhieu sao iu tip, ma con col
+0.305	0.200	0.390	Hoa Loc, Hoa Khoa, hay Hoa QuyEn, nhu vay se lam ting vin dio
+0.305	0.180	0.390	hoa cia minh tao. Nhumg gii thuet trong cung niy c6 Lie Ton, se tsc
+0.305	0.160	0.390	dung phong tba hifn turong dio hoa, vi c6 Li tin 6 d6 se khitin
+0.305	0.118	0.077	THIEN CO LEAN
+0.669	0.109	0.021	6

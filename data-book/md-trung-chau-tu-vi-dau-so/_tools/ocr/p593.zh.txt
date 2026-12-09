@@ -1,0 +1,58 @@
+0.209	0.938	0.259	Thien Kh6i, Thien Viet
+0.203	0.916	0.163	- Nguyen vin：
+0.209	0.893	0.287	坐贵向费，左右吉聚富而贵，
+0.207	0.868	0.452	Toa quy huong quy, Ta Hiru cal tu phi nhi guay.
+0.205	0.848	0.142	-Dich nghia：
+0.205	0.822	0.654	Tga quy hubng quy, Ta Phu, Hiu Bat va sao cat tu tap, chu
+0.133	0.803	0.165	vE phi lin quy.
+0.203	0.778	0.117	-Chu giai：
+0.205	0.754	0.656	Cung menh va doi cung co Thien Kh6i, Thien Viet, lai dugc
+0.131	0.733	0.353	sao cat vay chieu. （Xem hinh 229）
+0.201	0.692	0.161	- Nguyen van：
+0.205	0.669	0.322	魁临命，钺临身，少年必娶美要.
+0.203	0.645	0.520	Khai limn mfnh,vrift Lam than, thitiu nien tat thi mi the.
+0.201	0.622	0.144	-Dich nghia：
+0.203	0.597	0.657	Thien Khoi den cung menh, Thien Viet deh cung than, tuai
+0.131	0.576	0.246	tre tat lay durgc vg dep.
+0.199	0.553	0.119	-Chigii：
+0.201	0.530	0.522	Khong cd sft tinh moi ding. （Xem hinh 230, 231）
+0.131	0.488	0.070	THILN DI
+0.283	0.486	0.018	T！
+0.310	0.488	0.074	TAT ACH
+0.450	0.486	0.045	NGO
+0.503	0.487	0.072	TAI BACH
+0.634	0.488	0.103	MinTiNG
+0.807	0.488	0.045	THAN
+0.131	0.474	0.121	TaA Deeg mog
+0.310	0.475	0.107	Phd Qala mifu
+0.503	0.475	0.087	Thita Ce ham
+0.686	0.475	0.080	Ti Vi npmg
+0.131	0.462	0.051	LAe TOn
+0.686	0.463	0.095	Thlfa Phi binh
+0.131	0.448	0.119	Van Xuong （Khoa）
+0.131	0.405	0.078	GIAO HOU
+0.259	0.404	0.039	THIN
+0.310	0.401	0.072	Vidy1：
+0.813	0.407	0.041	DAU
+0.131	0.392	0.090	Va Bhdc mifh
+0.312	0.388	0.439	Sinh git Ti, ngay 13, thang 3, nam BInh C.THAN
+0.682	0.382	0.101	Thhi Am wag
+0.310	0.369	0.142	（DAn, Ngo, Tuat）
+0.682	0.370	0.068	Thitn Viet
+0.682	0.357	0.066	Van Khdis
+0.255	0.334	0.047	MAO
+0.359	0.339	0.269	Chi ve tudi tre lly dugc ve dep
+0.680	0.336	0.088	HUVNH DE
+0.801	0.341	0.055	TUAT
+0.684	0.326	0.111	Tham Lang miku
+0.265	0.264	0.136	DANPHOC DIC
+0.441	0.264	0.136	SUU|PHV MAU
+0.651	0.267	0.082	TI MENH
+0.817	0.270	0.037	HOI
+0.312	0.251	0.133	ThHa Laoog wpg
+0.497	0.252	0.113	Liem Triak oinh
+0.676	0.255	0.107	Cy M6e nrpmg
+0.497	0.240	0.130	Talka Twbag mitu
+0.680	0.243	0.078	Thitn Khdi
+0.454	0.181	0.078	H.230
+0.467	0.095	0.392	TRUNG CHAU TU VI BAU SO-TAM HCP PHAI

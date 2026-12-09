@@ -1,0 +1,37 @@
+0.209	0.937	0.516	Cát thì chủ về sáng súa, hung thì chủ về âm mưu.
+0.207	0.914	0.142	- Tham Lang
+0.211	0.892	0.625	Là sao của Bắc Đầu, dương mộc, hóa đào hoa, là chủ họa
+0.133	0.868	0.062	phúc.
+0.211	0.847	0.628	Ưa các sao cát, ưa nhất là các sao hình, không, và cung Mộ;
+0.133	0.824	0.571	ưa ở các cung Tí, Ngọ, Mão, Dậu, Thìn, Tuất, Sửu, Mùi.
+0.211	0.802	0.628	Kị các sao hung, kị nhất là Liêm Trinh, Mộc Dục; kị ở các
+0.133	0.780	0.140	cung Ti, Hợi.
+0.209	0.759	0.478	Cát thì chủ về thực tế, hung thì chủ về đa dục.
+0.207	0.738	0.109	- Cự Môn
+0.209	0.714	0.550	Là sao của Bắc Đầu, âm thổ, hóa "ám", chủ vẽ thị phi.
+0.211	0.691	0.632	Ưa các sao cát, ưa nhất là sao lộc. Ưa ở các cung Tí, Ngọ, Mão,
+0.133	0.671	0.259	Dậu, Dân, Thân, Ti, Hợi.
+0.209	0.648	0.632	Ki các sao hung, kị nhất là Kinh Dương, Đà La. Kị ở các cung
+0.133	0.626	0.224	Thìn, Tuất, Sửu, Mùi.
+0.209	0.603	0.616	Cát thì chủ về ti mi, cần thận; hung thì chủ về lần lữa, do dự.
+0.205	0.582	0.162	- Thiên Tướng
+0.209	0.560	0.622	Là sao của Nam Đâu, dương thủy, hóa "án", là chủ quan lộc.
+0.211	0.539	0.634	Ưa các sao cát, nhất là Tử Vi; ưa ở các cung Tí, Ngọ, Dần,
+0.133	0.515	0.292	Thân, Thìn, Tuất, Sưu, Mùi.
+0.211	0.495	0.639	Kị Hoa Tinh, Linh Tinh; không kị các sao hung khác; nhất là
+0.133	0.472	0.631	có thể giải tính xấu của Liêm Trinh. Kị ở các cung Mão, Dậu.
+0.211	0.449	0.491	Cát thì chủ về giúp người, hung thì trống rổng.
+0.207	0.427	0.162	Thiên Lương
+0.211	0.405	0.641	Là sao của Nam Đấu, dương thổ, hóa "ấm", chủ về thọ, hóa
+0.133	0.381	0.125	giải tai ách.
+0.211	0.360	0.645	Ưa các sao cát; ưa ở các cung Tí, Ngọ, Mão, Dậu, Thìn, Sứu,
+0.136	0.338	0.053	Mùi.
+0.211	0.315	0.645	Kị các sao hung, kị nhất là Kinh Dương, Đà La. Kị ở các cung
+0.133	0.291	0.209	Thân, Dần, Ti, Hợi.
+0.214	0.269	0.606	Cát thì chủ về tinh tế, sáng suốt; hung chủ về chuyên chế.
+0.209	0.246	0.115	- Thất Sát
+0.214	0.223	0.645	Là sao của Nam Đầu; âm kim, hoa; chủ về "túc sát": gặp Tư
+0.136	0.199	0.232	Vi thì hóa làm quyền.
+0.214	0.177	0.641	Ưa các sao cát, ưa nhất là Từ Vi. Ưa ở các cung Ti, Ngọ, Mão.
+0.136	0.153	0.378	Dậu, Dần, Thân, Ti, Hợi, Sửu, Mùi.
+0.133	0.108	0.243	KHẨM THIÊN GIẢM BÍ CÁP

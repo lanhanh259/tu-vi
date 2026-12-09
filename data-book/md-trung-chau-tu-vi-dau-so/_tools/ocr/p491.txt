@@ -1,0 +1,45 @@
+0.203	0.936	0.304	- Khỏi Việt hung xung cách
+0.203	0.914	0.661	"Khỏi Việt hung xung" tức là Thiên Khôi thủ mệnh, hội Thiên
+0.123	0.893	0.747	Việt: hoạc Thiên Việt thủ mệnh, hội Thiên Khôi; mà đồng thời gặp tứ
+0.123	0.868	0.663	sát. Địa Không, Địa Kiếp xung phá (Xem hình 148). Cổ ca nói:
+0.207	0.847	0.179	#*X1**
+0.205	0.823	0.181	51NT48
+0.203	0.802	0.181	#MLAELA,
+0.201	0.755	0.114	Phiên âm:
+0.201	0.731	0.320	Khỏt Viết văn tinh thủ quy rinh.
+0.201	0.707	0.294	Hà sấu kim hàng bất để danh.
+0.201	0.685	0.370	Nhược nhiên tinh chúng vô tinh cứu,
+0.201	0.661	0.253	Cô tật yên hà nhĩ tự ninh
+0.201	0.640	0.129	Dịch nghĩa:
+0.201	0.617	0.351	Khôi Việt thú mệnh là quý vinh,
+0.199	0.594	0.382	Sao buỗn kim bảng chẳng để danh,
+0.201	0.570	0.398	Nếu như nhiều sao không được cứu,
+0.201	0.549	0.347	Bệnh khó khói mây tự khỏi thôi.
+0.458	0.505	0.090	NGO MỆNH
+0.641	0.507	0.039	MÙI
+0.817	0.507	0.052	THÂN
+0.503	0.493	0.062	Thiên Vit
+0.263	0.445	0.411	THÍN Người sinh giờ TI, ngày 25, tháng 6, năm
+0.823	0.448	0.045	DẠU
+0.314	0.430	0.181	Giáp (Dần, Ngọ, Tuất)
+0.265	0.390	0.037	MÃO
+0.817	0.391	0.049	TUÁT
+0.125	0.376	0.080	Kinh Duong
+0.125	0.363	0.066	Linh Tush
+0.267	0.327	0.037	DÂN
+0.454	0.328	0.047	SỮU
+0.657	0.328	0.025	Tl
+0.832	0.327	0.035	HƠI
+0.312	0.315	0.074	Thiên Khỏi
+0.686	0.314	0.074	Địa Không
+0.312	0.302	0.041	Đe La
+0.686	0.302	0.062	Địa Kiếp
+0.312	0.289	0.062	Hòa Tinh
+0.456	0.263	0.076	H. 148
+0.201	0.220	0.667	Thiên Khôi, Thiên Việt lợi về thi cử, nhưng tính chất khác với Văn
+0.121	0.197	0.749	Xương, Văn Khúc. Văn Xương, Văn Khúc là bản thân có học vấn, có thể
+0.121	0.175	0.749	dựa vào thực học để thi cử, thuộc về "tự lực". Còn Thiên Khôi, Thiên Việt
+0.121	0.151	0.749	Là "quan thi đỗ", không nhất định phải có học vấn, chỉ cần đủ vận may,
+0.121	0.132	0.747	thì lúc thi cử sẽ được thuận lợi bất ngờ. Cổ nhân nói: "Thiên Khôi, Thiên
+0.474	0.092	0.396	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHẢI
+0.115	0.078	0.045	454

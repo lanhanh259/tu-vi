@@ -1,0 +1,36 @@
+0.212	0.920	0.554	tue, quy nhan, lao tam, giai nguy, co tac dung phing hung hoa cat.
+0.271	0.898	0.520	• Noi ve vat: thuong hifu noi tieng, dep nha, thuc dung, c
+0.216	0.875	0.361	phaim chat, thupc ve phuong dien tinh thian.
+0.271	0.853	0.271	• Noi ve so lurong la: trung binh.
+0.271	0.810	0.100	（4） H6a Ki：
+0.271	0.787	0.517	La chung difm cia moi nhin duyen trong vi tru van hiru.
+0.212	0.765	0.580	tuong duong voi mot su kit thic, nhumg noi "ket thic" o day khong
+0.212	0.745	0.576	c nghia la van vat hoan toin chim dit, ma diy la co bitn s6 cia van
+0.216	0.720	0.572	hiru van tugng （Hoa Quyen la tu bien so, Hoa Ki la co bien so）， la tac
+0.216	0.698	0.572	dung sinh sinh Hoa, la nguyin li vjt hoa. Cho nin neu H6a Ki la mot
+0.216	0.677	0.572	logi qua bao, at no phai trai qua qua trinh Loe, Quyin, Khoa ma sinh/
+0.212	0.655	0.576	ra chi "qus phai co"； tuong duong voi chung ditim cia mot logi khi
+0.216	0.632	0.572	tur nhien Juu chuyEn, giong nhur trai qua xuan, ha, thu ma co dong
+0.216	0.612	0.572	diy la "qua" cia mot he tuian hoin. Do d6 Hoa Ki la qua bao tuong
+0.216	0.587	0.572	imng cia nguoi, sur vitc, va vjt mi: cho nen bit lusn la chicm hon thir
+0.216	0.565	0.572	hinu hinh hay om git thir va hinh, cang diu co su bitn hoa ding
+0.216	0.543	0.572	dong y noi ban ning cua Hoa Ki la co bitn sd, trong do bao giom co
+0.216	0.522	0.572	“co" holc khong co "co"； ndi ro hon, ttic lh sau khi duyfn ket thic, la
+0.212	0.498	0.576	co sinh co dE chuydin titip, hole khong co sinh co de chuyein tifp. Neu
+0.212	0.478	0.576	thude truing, hop co sinh co di chuytihn tip （cude doi co co hei
+0.212	0.453	0.576	chuyfn bien）， tic sur ket thac chi xdy ra trong nhdy mat, dong thoi lei
+0.212	0.433	0.327	ain chira sinh co cia mot cufc doi khic.
+0.271	0.410	0.145	Tom Jai, H6a Ki：
+0.271	0.388	0.517	• Noi vi nguoi la: tam dia khong xfu, khong xu phu, nhier
+0.216	0.367	0.572	tinh thang tinh, co hieu, csi chip. Lp di, it noi （khong thich noi ning.
+0.219	0.345	0.561	nhat la gip sao thiuge am thi cing it noi）， rat chip tnudc hoic noi tan
+0.219	0.323	0.561	rat nong nay, nhung khong bitiu 10 ra ngoil, thuoc mau ngubi "ta d
+0.216	0.300	0.093	duong ta".
+0.268	0.278	0.520	• Noi vie vifc （sur tinh） la: vo duyen, mac no, khong thugn
+0.208	0.255	0.580	Igi, tro ngai, dinh don, khing thuc hifn dugc, xay ra thay dai.
+0.212	0.235	0.576	thuong ton, t6n that. pha sin, sap tiem, khong thuan loi, khing
+0.212	0.212	0.576	nhur y, khong chiu o yin, bat min voi hien trang, chi nhitu hon
+0.212	0.192	0.576	thu, tieu hao, vay muon, tieu nhan, thi phi, lao luc, lo tam ma con
+0.212	0.168	0.576	phi strc, ditu chuyen, hieu dong, tai ach, thubc phuong difn vat
+0.212	0.147	0.138	chat va thue tE.
+0.212	0.102	0.152	KHAM TIIISN IN NGILD

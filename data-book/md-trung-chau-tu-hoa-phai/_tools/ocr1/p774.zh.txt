@@ -1,0 +1,9 @@
+0.268	0.917	0.520	• Cung quan Io cia dai van phi Hoa Ki nhap cung thien di
+0.208	0.892	0.584	va xung cung menh, ldic cung han Jurunien tring diep voi cung quan
+0.238	0.870	0.301	thi nim do su nghitp st co bitn dor
+0.290	0.852	0.476	Cung quan loc cia dai vin tr Hoa Loc, Hoa Quyien, H
+0.212	0.827	0.580	Khoa la bitn dong theo chieu huong tot: cung quan I6c cia dai vin
+0.268	0.762	0.528	• Cung quan loc cia Juru nien phi H6a Ki nhap cung nio do
+0.208	0.735	0.487	va xung cung tat ich ctin dai vin, nim do d& that nghitp.
+0.264	0.715	0.532	•Cung quan Hoc cia nguyin cuc. cung quan Hoe cta dai vin.
+0.212	0.538	0.167	dung lai su nghifp.

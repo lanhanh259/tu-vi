@@ -1,0 +1,37 @@
+0.275	0.917	0.513	（8） H6a Quyen co tinh chat bien dong mot cich mau le, tiep
+0.216	0.893	0.572	theo y cia dieu （3）， mot khi menh tao phat hien doi tugng hon phos
+0.212	0.872	0.576	cia minh khong nhur trong tuing tuong, kh6 thanh nhan tai, thi
+0.216	0.852	0.572	menh tao at phai than tho. Lic nay neu cung phic dic cang khong
+0.216	0.828	0.572	6n dinh, thi minh tao se theo nguyin tic bo yfu phi manh de xem
+0.216	0.807	0.572	xet lai cuoc hon nhan, se rat de lam cho cudc song hon nhan mat 6n
+0.216	0.785	0.045	cnl.
+0.271	0.760	0.517	（9） Ngoai ra, Hoa Quyin con co the lam thay doi toc do phan
+0.216	0.738	0.572	ing, lam tang do linh hoat hay do khong c6' dinh, va rit ngin thori
+0.216	0.717	0.572	gian, trring hop Hba Quyin d cung phu the la chi vi manh tao de
+0.216	0.693	0.572	co chuyen tinh mot dem, tinh qua duing, co hoi ngoai tinh. Hoa
+0.216	0.672	0.572	Quyin cing chi ve "nhitu"， nau cung phic die va cung tir nir co
+0.212	0.652	0.576	ditm trifu dio hoa, thi menh tao se co nhieu tinh nhan, hobc co
+0.216	0.630	0.197	khuynh hudng da hon.
+0.271	0.607	0.517	（10） Cung phu the Ia cung vi khi s6 cia cung thien di, truing
+0.216	0.583	0.572	hop Hoa Quyitn & cung phu the, duong nhien khi s6 ciie vin di xa
+0.216	0.562	0.572	hode ra ben ngoai la rit manh, thuing co co hoi di xa. Cung phu the
+0.216	0.540	0.572	con la cung vi thien di cia cung quan 10c, la phitn Ion chuyin di ra
+0.216	0.518	0.572	ben ngoil l& vi cong vife Lim an. Van di xa cda menh chch nay lh rat
+0.216	0.495	0.074	an toan.
+0.271	0.472	0.517	（I1） Cung phu the Ia cung vi bieiu hifn cia cung phic dirc
+0.219	0.448	0.565	snuvong hop Hoa Quyien nhap cung phu the, thi hieu huong rhan caa
+0.219	0.428	0.565	menh tgo cd xu the da dang vi di thay dsi. Cung phu the con la
+0.216	0.405	0.572	cung vi bieu hien EQ, trring hop co Hoa Quyien ［nim sinh）， menh
+0.216	0.385	0.572	tao se thay cang thang trong moi truing Lam vifc. Ndu lai co hung
+0.216	0.362	0.572	tinh cing nhap cung phu the, chi tam trang vi EQ cia menh tao se
+0.216	0.340	0.138	khong on dinh.
+0.275	0.295	0.513	Duong nhien, cac sao Hoa Quyin khac nhau se phat sinh bien
+0.216	0.273	0.572	hoa va luc tac dong khaic nhau. Trurong hop Hoa Quyen o cung phu
+0.216	0.252	0.572	the, vi luc ~cau thay ddi" cua ni rat manh me, nfu sao Hba Quyin
+0.216	0.228	0.572	Iai la sao manh, tat nhien se anh hurong dein tinh on dinh cia cung
+0.216	0.207	0.572	phu the （la cung Juc than）. Liic nay can phai luan phai hop vGi cung
+0.216	0.183	0.572	Phic dirc, xem co phai vi nguoi phoi ngiu lam cho cude doi cia
+0.216	0.162	0.572	menh tao phai chiu ap luc qua lon hay khong. Con vin de hon nhan
+0.212	0.138	0.576	xay ra bicn c6 thi phai ding cung tir nir phu tro, xem menh tgo co
+0.212	0.095	0.152	KHAM THIEN BI AGHI
+0.747	0.088	0.033	151

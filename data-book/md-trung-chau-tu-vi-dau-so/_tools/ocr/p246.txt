@@ -1,0 +1,37 @@
+0.131	0.936	0.723	chị em phú quý, có lúc chi chủ về nhiều anh chị em. Nhưng trong số
+0.133	0.914	0.719	anh chị em ắt sẽ có người có cánh ngô khá hơn mệnh tạo; hoặc chủ
+0.133	0.892	0.692	về đồng sự có cùng một xuất thân thăng tiến nhanh hơn mệnh tạo.
+0.211	0.869	0.643	Các sao phụ, tá, sát, hóa cùng đến cung huynh đệ, cát hung
+0.133	0.848	0.719	lẫn lộn; chủ về hòa hợp nhưng có "hình thương"; hoặc chủ về hòa
+0.133	0.826	0.721	hợp mà không giúp đỡ lẫn nhau được; hoặc chủ về anh chị em đông
+0.133	0.803	0.721	nhưng hình khắc, ở riêng, tranh chấp (giữa đồng sự tuy có trợ lực,
+0.133	0.780	0.639	nhưng lại có khuynh hướng kết bè kết đảng chống đổi nhau.)
+0.211	0.757	0.643	Khi luận đoán về tình hình giữa đồng sự với nhau, cần phải
+0.136	0.735	0.612	vận dụng một cách linh hoạt những điều thuật ở dưới đây.
+0.209	0.692	0.103	(1) Từ Vi
+0.211	0.667	0.643	Có anh lớn có thể nhờ và, nương tựa (hoặc chủ về được đồng
+0.133	0.645	0.719	sự để bạt); hoặc anh lớn rất giàu có. Thêm tứ sát và Địa Không, Địa
+0.136	0.624	0.719	Kiếp, thì khắc hại hoặc thiếu hòa hợp, nếu không, anh chị em sẽ phá
+0.133	0.600	0.230	tán, thất bại, suy sụp.
+0.211	0.578	0.643	Anh chị em gần gũi bậc quyền quý. Gặp Thiên Khôi, Thiên
+0.136	0.555	0.719	Việt, Văn Xương, Văn Khúc, Tả Phụ, Hữu Bật thì càng quý. Nhưng
+0.135	0.533	0.723	nếu gặp tứ sát, Địa Không, Địa Kiếp, Hình Kị thì chủ về hình khắc,
+0.136	0.510	0.717	hoặc trong anh chị em có người bị suy bại sự nghiệp. Lưu sát và Lưu
+0.135	0.488	0.719	Kị nhập cung cũng nên đề phòng trong đại hạn hoặc lưu niên anh
+0.136	0.466	0.552	chị em bị hình khắc tổn thương hay phá tán, thất bại.
+0.211	0.443	0.641	Gặp tứ sát, nếu cung phụ mẫu có Hồng Loan, Thiên Hi, thì có
+0.136	0.420	0.505	thể là anh em khác mẹ, mà còn không đồng tâm.
+0.211	0.400	0.624	Thiên Mã hội chiếu, anh chị em ở tứ tán, mỗi người một nơi.
+0.211	0.375	0.322	Gặp Thiên Phú, ba anh chị em.
+0.211	0.352	0.439	Gặp Thiên Tướng, ba đến bốn anh chị em.
+0.211	0.331	0.641	Phá Quân hội chiếu, cũng chủ về ba anh chị em; nhưng có
+0.136	0.309	0.715	hình khắc, hoặc chia tài sản ra ở riêng, hoặc anh chị em khác mẹ sinh
+0.136	0.286	0.715	ra. Nếu cung phụ mẫu tụ tập các sao đào hoa, lại gặp Hữu Bật thi
+0.135	0.262	0.477	càng có thể luận đoán có anh chị em khác mẹ.
+0.213	0.240	0.481	Gặp Tả Phụ, Hữu Bật, năm anh chị em trở lên.
+0.213	0.218	0.639	Hội hợp Văn Xương Văn Khúc, thì năm hoặc bảy người.
+0.137	0.196	0.715	Thêm Kinh Dương, Đà La, Hoa Tinh, Linh Tinh, Thất Sát, thì anh chị
+0.136	0.174	0.480	em nên là số chẵn, nếu không sẽ có hình khắc.
+0.211	0.152	0.643	"Tử Vi, Phá Quân", ba người, bất hòa hoặc không giúp đỡ
+0.138	0.105	0.232	KHÂM THIÊN GIẢM BÍ CÁP
+0.803	0.103	0.041	349

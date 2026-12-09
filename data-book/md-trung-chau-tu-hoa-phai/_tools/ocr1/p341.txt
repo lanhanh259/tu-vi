@@ -1,0 +1,29 @@
+0.275	0.920	0.268	Cung huynh đệ tự Hóa Quyền:
+0.275	0.895	0.513	Có địa vị nắm quyền trong nhà, thường hay xáy ra tranh
+0.216	0.873	0.576	chấp với anh chị em; anh chị em có tinh tình bướng binh, có năng
+0.216	0.852	0.572	lực; giao du với bạn bè có cá tính mạnh, sáng suốt, tinh tế, tài cán, ưra
+0.216	0.830	0.572	tạo sự chú ý; lúc ra bên ngoài tốt nhất không nên tranh quyền với
+0.216	0.808	0.572	bạn bè, nếu không sẽ có nhiêu thị phi; thường phái chi một khoản
+0.216	0.785	0.572	tiên lớn cho chi tiêu trong gia đình; cơ thể dễ bị tổn thương bất ngờ.
+0.216	0.765	0.387	(Xin xem thêm mục liên quan trong chương 6)
+0.216	0.655	0.506	cấp nhiêu ý kiến cho sự nghiệp của mệnh tạo, sẽ có trợ giúp.
+0.271	0.608	0.431	Cung huynh đệ phi Hóa Quyền nhập cung tử nữ:
+0.275	0.588	0.513	Chị em dâu có nhiều ý kiến khó hợp nhau, anh chị em trong
+0.219	0.567	0.565	nhà cũng khá phích 1ối, hay ra oai, lúc cha mẹ phần chía tài sản sẽ cổ
+0.219	0.545	0.565	tình trạng so bị; có năng lực sáng lập co nghiệp, tiên mệnh tạo kiếm
+0.216	0.522	0.572	được thường phải tiêu một khoán tiên lớn, tuy không bị thấu chỉ.
+0.216	0.498	0.238	nhưng cũng khó dành dụm.
+0.275	0.453	0.442	Cung huynh đệ phi Hóa Quyền nhập cung tải bạch:
+0.249	0.432	0.539	Vẫn dụng đông vốn rất linh hoạt, lấy tiên đẻ ra tiên, lấy tiên
+0.216	0.408	0.572	dành dụm rà đầu tư, sáng lập cơ nghiệp; hợp tác với anh chị em sẽ
+0.216	0.388	0.572	xuất nhiều vốn hơn, là cỗ đông lớn; lúc giao du sẽ có tác phong ở thế
+0.216	0.365	0.056	mạnh.
+0.275	0.322	0.431	Cung huynh đệ phi Hóa Quyền nhập cung tật ách:
+0.275	0.300	0.513	Anh chị em phần nhiều đều có cá tính mạnh, thế lực tốt, sức
+0.216	0.277	0.572	hoạt động khá mạnh, cũng đễ bị ngoại thương; đối xử với người
+0.219	0.257	0.565	khác bằng thế mạnh, hiếu thảo với cha mẹ, nhưng cũng có mâu
+0.219	0.235	0.565	thuẫn; mệnh tạo thường mang tiên kiếm được tiêu xải cho việc giữ
+0.216	0.212	0.338	gin sức khỏe, mùa thực phẩm bổ dưỡng.
+0.275	0.168	0.442	Cung huynh đệ phi Hóa Quyền nhập cung thiên di:
+0.275	0.145	0.513	Anh chị em đối xử với mệnh tạo bằng thế mạnh, có nhiêu áp
+0.487	0.102	0.301	TRUNG CHÂU TỪ VỊ ĐÂU SÔ - TẾ HÓA PHẢI

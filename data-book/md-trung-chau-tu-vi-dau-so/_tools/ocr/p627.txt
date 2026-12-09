@@ -1,0 +1,35 @@
+0.205	0.937	0.162	- Nguyên văn:
+0.211	0.915	0.290	**4**A7***
+0.207	0.892	0.489	Hóa Tình thủ mệnh triểu Tứ Phủ, bảt quý diệc phú.
+0.203	0.868	0.146	- Dịch nghĩa:
+0.205	0.847	0.676	Hóa Tinh thủ mệnh, Từ Vi và Thiên Phủ được châu, không
+0.123	0.823	0.201	quý thi cũng phú.
+0.201	0.800	0.121	- Chú giái:
+0.203	0.778	0.641	Từ Vi và Thiên Phủ phải có "bách quan triểu cùng" mới đúng.
+0.197	0.730	0.166	- Nguyên văn:
+0.201	0.708	0.296	* 1+****,L**.
+0.201	0.685	0.565	Linh Tinh thủ mệnh triêu Từ Phú, trận thượng vong thân.
+0.197	0.661	0.150	- Dịch nghĩa:
+0.199	0.638	0.682	Linh Tinh thủ mệnh, Từ Vi và Thiên Phủ được chấu, chủ về
+0.117	0.614	0.189	chết ở sa trường.
+0.195	0.589	0.123	- Chú giải:
+0.199	0.567	0.682	Hóa Tinh có thế kếm chế Thất Sát, còn Linh Tinh thì không
+0.117	0.544	0.167	kếm chế được.
+0.193	0.495	0.169	- Nguyên văn:
+0.197	0.472	0.372	******,*****++.
+0.197	0.448	0.684	Hóa Linh đông cung cộng Kinh Dương, Liêm Trinh Thát Sát trận
+0.117	0.424	0.119	trung vong.
+0.193	0.400	0.152	- Dịch nghĩa:
+0.197	0.377	0.684	Hoa Tinh, Linh Tinh đồng cung với Kinh Dương, Liêm Trinh
+0.115	0.353	0.324	Thất Sát chết trong trận mạc.
+0.193	0.331	0.127	- Chú giải:
+0.195	0.305	0.686	Đây là nói "Linh Tinh, Kinh Dương": hoặc "Hòa tinh, Kinh
+0.117	0.281	0.088	Dương.
+0.193	0.235	0.169	- Nguyên văn:
+0.197	0.212	0.224	#EREA, RERPT.
+0.197	0.189	0.351	Linh Xương Đà Vũ, hạn chi đấu hà.
+0.191	0.164	0.156	- Dịch nghĩa:
+0.195	0.140	0.688	Linh Tinh, Văn Xương, Đà La, Vũ Khúc mà đến cung hạn,
+0.109	0.118	0.296	chủ về tai nạn rông nước.
+0.472	0.071	0.411	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.109	0.063	0.045	632

@@ -1,0 +1,60 @@
+0.195	0.914	0.072	sata Fk hroet
+0.117	0.852	0.105	HIỆN THAI HI
+0.255	0.855	0.045	BIATI
+0.710	0.862	0.078	PHE: THE
+0.117	0.839	0.118	(hiBn nồng ".*
+0.712	0.844	0.111	Tham I sog enhe
+0.117	0.779	0.082	PHIT PE
+0.310	0.781	0.078	PHỤ MÁI
+0.511	0.783	0.058	MỆNH
+0.684	0.785	0.018	tl
+0.710	0.783	0.086	HIYNH of
+0.117	0.766	0.094	Ther ser mnde
+0.314	0.769	0.140	thien I twng meme
+0.513	0.769	0.160	1 lêm T Hnh hhua (1 6e)
+0.710	0.769	0.101	Co Mên nue,
+0.513	0.757	0.129	Thiêm tướng miếu
+0.460	0.701	0.086	H. 302
+0.115	0.653	0.092	SỊ NUHIỆP
+0.281	0.656	0.121	11 GIAO HỆN:
+0.456	0.656	0.138	NGỌ: THIÊN DI
+0.665	0.655	0.121	MÍN TẠT ACH
+0.834	0.656	0.037	THÀN
+0.119	0.641	0.146	Va Khge kinh (k hea)
+0.312	0.641	0.158	Thai heeng midu (Kh)
+0.511	0.641	0.115	Thiên Phê miêu
+0.710	0.640	0.092	Thiee Ce kish
+0.115	0.627	0.168	Phá Quân nhân (Quyền)
+0.710	0.628	0.090	Thêt Ảo kình
+0.115	0.581	0.105	ĐIỆN THẠCH
+0.257	0.581	0.041	THIN
+0.710	0.579	0.076	TAI BACH
+0.115	0.567	0.117	Thiên Dông binh
+0.708	0.566	0.075	Te vi hinh
+0.710	0.552	0.105	Thom Leng Aih
+0.115	0.509	0.086	PHOC BET
+0.257	0.507	0.041	MAO
+0.706	0.504	0.054	TU' NỆT
+0.830	0.507	0.035	TUẤT
+0.115	0.494	0.099	Vo chinh difu
+0.704	0.490	0.087	Co Môe Me
+0.115	0.436	0.078	PHỤ MÂU
+0.308	0.433	0.053	MENH
+0.115	0.422	0.097	Vo chiah diệe
+0.310	0.424	0.187	Lio Trah Tumg (184)"
+0.505	0.430	0.094	HUYNH B$
+0.678	0.430	0.016	TI
+0.704	0.431	0.070	PHU THE
+0.838	0.436	0.025	HOR
+0.310	0.408	0.094	Thầu Bêt miếu
+0.505	0.415	0.132	Thiên Laung mitu
+0.704	0.418	0.113	Thude Tubag hinh
+0.306	0.394	0.045	Đô La
+0.456	0.351	0.084	H. 303
+0.187	0.308	0.674	"Liêm Trinh, Than Sát" Hón Lộc nếu thủ mệnh ở hai cung Sứu
+0.113	0.282	0.749	oặc Múi (xem hình 303), có Đà La đồng độ, hoặc có Kinh Dương, Đa
+0.115	0.260	0.746	a vây chiếu, ắt câng sề đông thời có Hóa Lộc, Hán Quyln, Hóe
+0.117	0.237	0.744	Choa hội hợp; cung sự nghiệp là Phá Quân Hóa Quyền, VĐ Khác
+0.117	0.213	0.742	tôn Khoa, thanh thể câng cực hiến hách, quyền lực và nhiệm vu lon
+0.114	0.190	0.744	iơn "Liêm Trinh, Thiên Tưởng": đối cung là Thiên Phú, có bản chất
+0.114	0.167	0.742	In định; cung tải bạch là "Tử VI, Tham Lang" chú vế têu xà, cha

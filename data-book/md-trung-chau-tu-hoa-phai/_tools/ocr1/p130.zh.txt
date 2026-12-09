@@ -1,0 +1,36 @@
+0.216	0.918	0.572	tiy theo tinh cia sao hba, ve tinh cam co the gika ban be d& xay ra
+0.216	0.895	0.572	chuyen tranh chap kho giai quyet, hojc ban be duge nang caip thanh
+0.212	0.873	0.442	"ban be t6t"， nhumg "ban be in nhju" cang khong it.
+0.271	0.852	0.517	（9） Vi cung no boc la cung vi khi s6 cia cung phu miu, ma
+0.215	0.830	0.573	cung phu mlu c6 the xem ve hoc hanh, mot khi cung no bic c6 H6a
+0.212	0.808	0.576	Lic, cong them cic lugn thust o tren ve ca tinh cia menh tao, thi vikc
+0.216	0.785	0.572	hoc hanh thuong khong durgc chuyEn tam, rit de co hanh vi va
+0.212	0.763	0.576	thuomg hay suy nghi ve chuyen “phong hoa tuyet nguyet"， anh
+0.212	0.742	0.227	hubng diin vifc hoc hanh.
+0.271	0.720	0.517	（10） Cung no bic la cung vi khi st cia cung phu miu, Hoa
+0.219	0.698	0.561	Loc d cung n6 boc, c6 the luan cha me co nhiet tam va da tinh, che
+0.219	0.677	0.561	me sding vGi nhau hoa hop: nhumg cung phu mniu con co tht ding da
+0.212	0.655	0.576	lusn vt ctp tren trong moi truing Jam viec, truring hop niy co the
+0.216	0.632	0.509	lusn ch tinh cua chp tren khong te, hojc co chitu c6 menh tgo.
+0.268	0.610	0.517	（11） Tuyin "huynh no" co the la diem bao tai hai bit ngo.
+0.216	0.587	0.572	Trrimg hop Hoa Loc o cung no boc, c6 the se bi Hoa Ki pha hogl, luc
+0.219	0.563	0.561	dai vin hinh thanh tinh hu6ng Hon LAc chuyin sang Hoa Ki, thiank
+0.219	0.542	0.558	'Song KI" xung cung huynh de, thuong thuong co tin chira nguy co.
+0.271	0.520	0.517	（12） Lic cung no boc Jam cung vi bifu hifn cia cung tir nG, co
+0.216	0.498	0.572	the luan Ia con cai hoa hop voi menh tgo. Ngohl ra, con co the dodn
+0.216	0.477	0.572	vie bieiu hifn hop tdc. Hon Loc d cang no boe chi cha vt hifn tuong
+0.216	0.453	0.572	bin ngodl cia vifc hop tdc lam &n, mu6n xem tinh hinh thu Joi the
+0.216	0.430	0.572	ninc, cin phai xem phoi hop cung no boc va tam phuong ciai no moi
+0.212	0.410	0.446	c the dinh duoc tinh hinh cat hung cia vifc hop tdc.
+0.279	0.365	0.498	Ti Vi Dlu S6 Ti Hoa phsi gibng Ti Tru Tir Binh, diu xen
+0.223	0.342	0.554	rong tinh bith hoa va lunu dong cia ning lugng. Trong Tir Hon phay
+0.216	0.322	0.572	nguoi ta lsy cung chic de dien td nguon con tir dhu den cudi cia su
+0.216	0.300	0.572	bien hoa. Do cung no boc vSn la "tha cung"， khong phal chi vi"ta"，
+0.212	0.278	0.572	nen truing hop Hoa Loc & cung no boc con chi ve menh to de danh
+0.212	0.255	0.572	mit muc tieu tuong lai. Tuong tur tinh hudng H6a Lic d cung tit ach，
+0.212	0.233	0.572	c lic cing ngu ngu nga ngo sting qua ngay: cho khac nhau la，
+0.216	0.210	0.569	tnvimg hop Hoa Loc d cung tat ach, tiy thco thoi gian va khong gian
+0.216	0.190	0.569	con co thE dura vio na luc ctia bin than dE dat dein thanh cong: con
+0.216	0.165	0.569	tnurong hop Hoa Loc d cung no boc, thi ca hpi thanh cong cia menh
+0.212	0.143	0.572	tao la do ban be quyet dinh, nhur cau tuc ngir "gan muc thi den, gin
+0.212	0.098	0.152	KHAM THIEY BI AGHI

@@ -1,0 +1,37 @@
+0.131	0.936	0.725	thương nghiệp, làm người bán hàng, chảo hàng. Nếu có Văn Xương,
+0.133	0.914	0.723	Văn Khúc hội hợp, là nhân tài trong ngành quảng bá, công tác văn
+0.131	0.893	0.725	hoa. Thái Dương và Cự Môn đồng cung không ưa có sát tinh mà gặp
+0.131	0.871	0.725	đủ Hóa Lộc, Hóa Quyên, Hóa Khoa, là nhân vật cao cấp trong chính
+0.131	0.847	0.725	giới; nếu đồng thời gặp sát tinh, làm kinh doanh buôn bán cũng là
+0.129	0.825	0.727	lãnh đạo một phương, hoặc là nhân sĩ mà xã hội biết tên; trường hợp
+0.129	0.802	0.310	ở cung Thân thi hơi kém hơn.
+0.203	0.781	0.655	"Thái Dương, Thiên Lương" cùng ở cung sự nghiệp, gặp sao
+0.129	0.759	0.729	cát, thích hợp làm công việc giám sát, kiểm toán. Nếu có sát tinh, thì
+0.129	0.736	0.727	nên khởi nghiệp băng nghề nghiệp hưởng lương, nghiên cứu khoa
+0.129	0.712	0.729	học. Gặp Kinh Dương, Thiên Hình, có thể là nhân tài trong lãnh vực
+0.129	0.690	0.729	y dược, trị liệu. Có điều, nếu Thái Dương và Thiên Lương gặp Lộc
+0.127	0.668	0.729	Tồn hoặc Hóa Lộc, có Văn Xương hoặc Văn Khúc hội hợp, thì nên
+0.129	0.645	0.727	tham gia các cuộc thi tuyền, trở thành nhân tài chuyên nghiệp. Nếu
+0.129	0.623	0.729	gặp sao văn, hoặc Thiên Lương Hóa Quyền, Hóa Khoa, thì thích hợp
+0.129	0.600	0.729	theo ngành xã hội, làm công việc liên quan đến công chúng; nhưng
+0.129	0.578	0.723	bất kế thế nào, đều không nên tự minh bỏ vốn ra làm ăn kinh doanh.
+0.203	0.535	0.134	(4) Vũ Khúc
+0.205	0.509	0.653	Vũ Khúc nhập cung sự nghiệp, cổ nhân cho rằng thích hợp
+0.127	0.488	0.729	"võ nghiệp vinh thân", thực ra ở xã hội hiện đại, lấy Vũ Khúc làm
+0.129	0.465	0.729	chủ tinh của cung tài bạch, nên cũng có thể theo ngành tài chính tiền
+0.127	0.441	0.731	tệ, ngân hàng, kinh doanh làm ăn cũng có lợi, những công việc thuộc
+0.129	0.419	0.366	tinh chất của "hành kim" đều hợp.
+0.203	0.395	0.655	Vũ Khúc nhập miếu, lại có Hóa Lộc, Hóa Quyền, Hóa Khoa
+0.129	0.374	0.731	hội hợp, hoặc gặp Lộc Tồn, Thiên Mã, nếu làm việc trong chính giới
+0.129	0.350	0.729	có thê là nhân vật trọng yếu về tài chính kinh tế, làm ăn trong giới
+0.129	0.328	0.731	kinh doanh thì sự nghiệp cũng phát triển. Nếu gặp thêm Văn Xương,
+0.129	0.305	0.729	Văn Khúc, Long Trì, Phượng Các, thì có thể trở thành nhân tài phân
+0.129	0.286	0.125	tích kinh tế.
+0.205	0.260	0.653	Trường hợp Vũ Khúc có Phá Quân hội chiếu, lại gặp thêm
+0.129	0.238	0.729	Thiên Hình, thì thích hợp gia nhập quân đội, cảnh sát hay công tác
+0.129	0.217	0.731	bảo an, mới tránh được sóng gió, trắc trở, thị phi. Nếu có thêm Thất
+0.131	0.193	0.727	Sát hội chiếu, có Tả Phụ, Hữu Bật, Thiên Khôi, Thiên Việt, Văn
+0.131	0.171	0.727	Xương. Văn Khúc cùng hội hợp, ắt sẽ là nhân vật trọng yếu tài kiêm
+0.131	0.148	0.727	văn võ. Cổ nhân cho rằng đây là cách cục "Thống lãnh trăm vạn
+0.131	0.102	0.037	352
+0.470	0.105	0.390	TRUNG CHÂU TỨ VI ĐÂU SỐ - TAM HỢP PHẢI

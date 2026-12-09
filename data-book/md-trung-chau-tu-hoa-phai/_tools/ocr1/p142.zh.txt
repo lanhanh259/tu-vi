@@ -1,0 +1,32 @@
+0.216	0.918	0.517	4.3.Y TUONG CO BAN CUA HOA QUYEN INAMSINH］
+0.271	0.875	0.513	Lic lusn menh, chinh tinh la can cir quan trong, nhung anh
+0.212	0.852	0.576	huong cla tir hda va cac sao khic cing la nhing then chot dE dua ra
+0.212	0.830	0.576	Iuan doan tinh te. Co Hoa LAs, Hon Quyin, Hoa Khoa, H6a Ki o
+0.216	0.807	0.572	trong menh ban, mbi co the "cd bift hoar chc menh cach. Nhu da
+0.212	0.785	0.572	thuat, H6a Loc la duc vong. nguyen vong, ia khoi diau cia su kien，
+0.216	0.762	0.569	cing la nguyin nhan giy ra su kifn: c6 nhan at co qua; H6a Ki la
+0.216	0.740	0.569	"qguar, la ket thic su kien. Hoa Quyin Ba luc thuc hien; H6a Khoa La
+0.223	0.717	0.554	inh tuong thanh danb, va la luc hoa gisi tai ach giai nguy ctru nan
+0.223	0.698	0.554	oin bo ti hoa diu c6 vai tro tir lic khoi dau cho dfn liic ket thic su
+0.216	0.672	0.048	kien.
+0.268	0.648	0.520	Tir hoa la dong thai, la tac nhin tao ra trang thai mit quan
+0.216	0.627	0.572	binh. Truing hop ti hoa d cac cung se khien cho sao hoa trong cung
+0.212	0.605	0.576	niay nay sinh sur bifn hoa. Bat lugn sao hda nio d cung minh cing
+0.216	0.583	0.572	dtu khitin cho cung minh noi bat, vi vay menh too khid xem trong
+0.216	0.563	0.572	bin than. Dic biet Hon Quyitn Ia rit tich cuc, kich dong, thuing lam
+0.216	0.540	0.357	cho menh tao liy bin than Jam trung tam.
+0.275	0.495	0.368	4.3.1. H6a Quyen ［nim sinhl ocung mfnh
+0.271	0.450	0.517	Nol chung, Hon Quyitn o cung menh la chd ve tich cyc, cha
+0.219	0.428	0.565	quan, truing thinh khd sdm, ki vong vio chinh minh; vi mong
+0.219	0.408	0.565	muon nang cao ning Iuc va dia vi xa hoi cia ban than, ma nb luc d
+0.227	0.385	0.550	ic phurong dien: bifu hien be ngoai trang nghiem, liy thai d
+0.227	0.365	0.550	ghiem tic de doi mat voi cuoe doi; vi n6 Iure vit va dE dat duo
+0.216	0.342	0.572	muc dich, nen tur tuong va quan niem se thay doi nhitu theo thor
+0.219	0.318	0.561	gian: lac quan, ua ctnu gitp, theo duoi quyin lurc, vat duc, thinh turu
+0.219	0.298	0.565	Ngubi H6a Quyin & cung menh co nhin sinh quan tich ouc, nen co）
+0.216	0.275	0.361	nhitu co hoithang titn trong nghie nghitp.
+0.271	0.252	0.517	Durdi day xin tom tat cac y tuong co ban cia truing hop Hoa
+0.219	0.230	0.338	Quyin ［nim sinh］ ocung mfnh nhur sau：
+0.275	0.208	0.509	（1） Vi HGa Quyin thuoc hoa, co y tuong "nang Ien"， "bieu
+0.216	0.185	0.572	hien mot cach ro rang".. Truing hop H6a Quyin o cung menh, se
+0.212	0.165	0.576	lam cho bin than co tinh thian traich nhiem va chiu duge Ap luc, ma

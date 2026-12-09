@@ -1,0 +1,36 @@
+0.216	0.920	0.569	cia "ta"， duong nhien phai lay menh tao lam chu, cing chinh la noi，
+0.216	0.898	0.572	"ta" la vai chinh, la "the"； xem ai la vai phu, tic cung nao xay ra moi
+0.216	0.875	0.572	quan he phu thu6c, la "dung"： vin dung nguyen tdc "lam the va
+0.216	0.853	0.528	dung cia nhau"， phoi hop thiy tuong cia ching mi luin doin.
+0.275	0.832	0.513	Vidu nhur Neu cung menh & Thin, cung phu the o Din, cung
+0.216	0.810	0.572	tai bach & Ti: do menh ban la cia "ta"， "ta" chinh la "the"，cung phu
+0.216	0.787	0.572	the va cung tai bach la "dung".Ve nguyen tac, truoc tien lay "ta"
+0.212	0.765	0.576	（cung menh） lam "the"， cung phu the lam "dung". neu cung phu the
+0.216	0.743	0.572	phi Hoa Loc nhap cung tir ni, phi Hoa Ki nhap cung phic dic, lay
+0.216	0.722	0.572	tuong la ngubi phoi nghu kha thuong yeu. quan tam con cai, co quan
+0.216	0.698	0.572	nifm khong hop voi "ta" （xung cung tai bach Ih co the khong nhat tri
+0.216	0.677	0.572	ve quan nifm quin Ii tien bac） kE din, Iay "t" （cung menh） Tam
+0.216	0.655	0.572	"the"， cung tai bach lam "dung". nfu cung tai bach phi Hba Loc
+0.216	0.632	0.572	nhap cung thien di, phi Hoa Ki nhip cung phic dirc, lay turgng： "5o"
+0.216	0.612	0.576	ra ngohi kitim duoe tien Ia nhi h duyen voi nguoi, nhumng cing vi
+0.216	0.588	0.576	viy ma thich hubng thu, teu xhi.het tfen. Hai su kifn （hai tuomg H6n
+0.216	0.567	0.572	Ki） khdc nhau cing tu tap cung phic dirc, sau khi t6ng hop se la y
+0.216	0.545	0.572	tuong： "ta" phai ra ngoll kifm tfen, roi chm tien di thd toc, hubng
+0.216	0.522	0.572	thu, nhung nguoi phoi ngdiu （la quan he cia cung tir na） se can thitp
+0.216	0.500	0.572	holle qudn thic hanh vi tieu xai tien cua "ta"， nho vay ma con tfen.
+0.216	0.475	0.572	Lic lugn doin, thiay tuong chi ra moi quan he nhin quh truc tiep hay
+0.216	0.455	0.572	khong truc tldp, che ban phal ding tam de bit. Dly Ia nthang thiy
+0.216	0.432	0.572	tuong tu Iai thinh "cdch"， caing khong lugn cht hung, nhumg co
+0.216	0.410	0.572	tuong dt phai co vat cta no, ldic hanh han din cic cung phi hoa
+0.216	0.387	0.223	tuong niy se img nghifm.
+0.283	0.365	0.498	Tren deu Ja bin ve thiy tuong cach cuc co ban cia nguyer
+0.223	0.343	0.558	uc ma thoi, duong nhien neu co tir hoa ［nim sinh）， hofc co tur hoa. s
+0.216	0.322	0.572	tuong cia n6 phai lujn khhc, con them vio tuong dan xen cia hanh
+0.216	0.298	0.569	han （hoa tugng cia doi vin va Iunu nien tring ditp）， e ring rit la
+0.216	0.277	0.569	phic tap. Tom lai, moi quan he the dung, co sb guan trong cio n6 1a
+0.216	0.255	0.572	"lsy tuong de luin viec"， "the" ma nhan khong ro, thi co hei luan
+0.216	0.232	0.197	doan sai cing ting Ien.
+0.271	0.188	0.442	7.12.3. Nguyen tc phoi hop cung, sao vi hba turgng
+0.275	0.143	0.513	Co mot nguoi hoi van de co lien quan dEn "Thien Quan, Thien
+0.219	0.102	0.149	KHAM THISN RI NGHI
+0.747	0.092	0.030	035

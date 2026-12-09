@@ -1,0 +1,32 @@
+0.101	0.962	0.797	irang khi chuyin dai thanh gio se co su chenh lich ca dinh. Tinh theo
+0.099	0.937	0.797	chu ki cua mat trang thi mot nim la 10 thang 21gi612 phit. vi co su
+0.099	0.913	0.797	chinh lech nay nen phai dat ra thang nhuin de bi vao, ci moi ba
+0.101	0.889	0.797	nam la nhuin mot lsn, va cu 19 nam thi tinh 7 thang nhuan. Hz lich
+0.101	0.864	0.799	cia Trung Qubc chia mot nam thanh 12 thang moi thing co mot tiet
+0.103	0.839	0.797	va mit khi. Thang nhuin hire la thang khong co trung khi. Khoa Tir
+0.103	0.813	0.797	Binh tinh toan bat tur, la lay ngay sinh khing qua tiet de dinh thang
+0.101	0.788	0.799	Iruic hoic thing sau, cho nin khong xay ra vin dE thang nhuin, Vi
+0.103	0.764	0.797	du nhur nguai nao do sinh vio ngay Mui trong thang gieng. nam
+0.103	0.740	0.797	Dinh,nhumg vi ngiy Mui chua qua tiet LAp Xuan, cho nen tinh thuc
+0.100	0.713	0.799	ve thang 12 （thang Hoi），nam Binh; nhug Tir Vi Dau st lai lay Am
+0.103	0.687	0.795	lich lam co so, va lai viec bay bo cac sao da bao gom nhin to nay bin
+0.103	0.664	0.797	trong cho nen lay Ha lich de Inue tiep tinh todn thi tien hom. Vi du
+0.103	0.638	0.799	nhu sinh vao thang gieng, thi lay ngay thang gieng de hinh toan, bait
+0.103	0.614	0.797	kE di glao tiet hay khong. Viviy mai khi gap thang nhuin thi xay ra
+0.103	0.589	0.505	vin dE phai tinh toan xem thuGc thing nao.
+0.189	0.563	0.710	Lien quan den phuong phap tinh todn thing nhuin, hien nay
+0.103	0.538	0.154	co ba thuyet
+0.189	0.514	0.713	MGt la, thuyit cia Luc Ban Trieu chui truong tong Ti Vi Dain
+0.105	0.488	0.795	SU gidng nghia, lay thang nhuan tinh thinh thang sau, nhur thing ba
+0.103	0.464	0.797	nhuan thi tinh thanh thang hur. Mot thuyet khac la, liy thang nhuin
+0.103	0.439	0.797	chia thanh hai phain, nira phSn dsu tinh thupc vE thang mudc, nira
+0.103	0.413	0.795	phan cuoi tinh thugc vE thang sau. Nhur nhuan thang ba, nir ngay 1
+0.104	0.389	0.795	dein ngiy 15 tinh thuGc vE thing ba; tir ngay 16 deh ngiy 29 （hoic
+0.104	0.364	0.795	ngay 30） tinh thuGc vE thang 4. Thuyet thir ba la, can cir vao titt khi
+0.104	0.339	0.653	dE rinh thuGc vao thang nao （nhu cach tinh cia Ti Binh）.
+0.189	0.315	0.709	Thuyei thtr hai la thuyat dugc nhiEu nguoi chaip nhin, phai
+0.102	0.289	0.795	Trung Chiu Vurong Dinh Chi theo thuyet thir hai. Nhumg Vuong
+0.105	0.265	0.793	Dinh Chi con chi truong, hE ngiy sinh vio thang nhhuin,thi nen lap
+0.104	0.241	0.793	hai minh ban de kiEm tra mot s6' su kitn thuc lE xem menh ban nho
+0.105	0.212	0.154	ingnghiem.
+0.105	0.041	0.257	KHAM THIEN GIAMIICAP

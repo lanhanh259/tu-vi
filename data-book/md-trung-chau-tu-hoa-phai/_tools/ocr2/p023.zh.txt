@@ -1,0 +1,34 @@
+0.346	0.919	0.346	• Muii hai cung chire chia ra thinh bin cung va dbi cung
+0.308	0.899	0.385	nhu cung menh la ban cung thi cung thien di lih doi cung, nguoc lai
+0.308	0.877	0.385	cing viy: bin cung via dsi cung hop lai thanh mot thai cuc hoain
+0.308	0.854	0.385	chinh. Do 12 cung chis ra thinh cip bin cung va doi cung, cho nin
+0.308	0.833	0.387	domn gian hoa thanh 6 tuythn Nhur tuythn "mfnh di"， tuyen "huynh
+0.308	0.811	0.226	no"， tuyeh "phu quan"， tuytin "tir dien'.
+0.346	0.790	0.346	- Mubi hai cung chic gim sfu cung duong va sfu cung im
+0.308	0.769	0.179	de phin bift dong tinh, hifn in
+0.346	0.746	0.349	• Mubi hai cung chike chis ra： "Luc noi cung" va "luc ngoni
+0.308	0.727	0.387	cung'. Stu cung nbi vh sbu cung ngogi ding df lubn duoc mat. cht
+0.308	0.705	0.385	hung tu tan cia bdn thin vi tha nhin. Sdu cung noi lh cung menh，
+0.305	0.683	0.390	cung thi bach, cung tit ach, cung quan We, cung difn trach, cung
+0.308	0.662	0.387	phic dic. Stu cung ngoei lh cung huynh de. cung phu the, cung tir
+0.308	0.640	0.259	nG, cung thien di, cung no be, cung phu mau.
+0.349	0.620	0.346	• Mubi hal cung chie chia ra： "Loc thin cung" vh "luc su
+0.308	0.599	0.387	cung'. Luc su va luc thin ding dE phin bilt "ngwoi" （nhan） va
+0.308	0.574	0.387	“vife" （su） Luc su cung lh cung tai bech, cung tit ach, cung thien di.
+0.308	0.552	0.387	cung quan lc, cung dien trach, cung phuc duc luc than cung la cung
+0.308	0.532	0.387	menh, cung huynh de, cung phu the, cung tir ni, cung n6 boc, cung
+0.308	0.512	0.056	phu mlu
+0.346	0.488	0.349	• Mubl hai cung chir chia ra： “Luc the cung' va "luc dung
+0.308	0.466	0.385	cung'. Luc thE va luc dung ding dE huin ding tinh, hur thuc, hifn in.
+0.315	0.443	0.372	ue the cung Ih cung minh, cung phu the, cung tst ach, cung die
+0.313	0.423	0.374	rach, cung phuc durc, cung phu miu; luc dung cung la cung huyn
+0.308	0.401	0.390	de. cung tir nG, cung thi bach, cung thitn di cung quan loc, cung no
+0.308	0.380	0.026	boc
+0.346	0.357	0.349	• Muii hai cung chirc chis ra： "Hin nhin luc chinh vi" va
+0.308	0.337	0.387	"hon nhan luc bat chinh vi'. "Hon nhin luc chinh vi" la hon nhin di
+0.308	0.311	0.385	thanh cuc difn. Hin nhin luc chinh vi l cung mfnh, cung phu the
+0.308	0.291	0.387	cung cung tai bach, cung tit ich, no bik, cung ditn trach; cic cung
+0.308	0.269	0.233	con lai la thuic hin nhin luc bat chinh vi/
+0.346	0.207	0.349	Di co tur tuing va ding c （cung phic dirc）， moi bifu dat o
+0.308	0.185	0.385	hinh the （cung menh）， roi the hitn 6 loi noi va hanh vi （cung tail
+0.308	0.165	0.385	bach）. Nhung ding.co tur turing chkc chin hay mong manh, trong

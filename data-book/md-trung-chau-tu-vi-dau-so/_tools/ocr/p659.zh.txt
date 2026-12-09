@@ -1,0 +1,24 @@
+0.458	0.939	0.082	H. 267
+0.216	0.898	0.653	Nhumg nhu tinh huding trong hinh 268, Lic Ton d cung Ti.
+0.135	0.876	0.733	ruy khdng hthi chitu vGi Loe TBn cia dai han b cung Ti, nhumg lai
+0.133	0.854	0.735	xung hei voi LAe TBn cia hnu nien b cung Hoi, do do van co the phan
+0.133	0.829	0.168	sinh sic manh.
+0.296	0.788	0.018	n
+0.456	0.787	0.041	M00
+0.643	0.789	0.037	MUN
+0.815	0.789	0.047	THAN
+0.133	0.775	0.060	Lee Tba
+0.823	0.730	0.041	DAU
+0.686	0.717	0.131	Ler Tbn ote er lon
+0.271	0.674	0.043	MAD
+0.817	0.672	0.049	TUAT
+0.273	0.614	0.037	DA
+0.661	0.613	0.016	T！
+0.832	0.612	0.033	HO1
+0.686	0.600	0.138	LAa Tbe ads borwpetn
+0.456	0.551	0.082	H. 268
+0.205	0.505	0.667	C6 difu, gih du LAc TOn Cua del han b cung Dlu, nhu vay lei
+0.125	0.482	0.747	tueong hoi vbi LAc TOn b cung T thi seo LAc TBn nay do dong thoi cd
+0.125	0.459	0.747	Luru LAc cte dei hen va Lru Lic caa huru nikn o tam phuong xung
+0.123	0.437	0.659	hoi, nin adec marth cbis no tuyet dol khong duec xem thubng.
+0.476	0.371	0.394	TRUINC CHAU TO VI BAU BO -TAM IOP FILAI

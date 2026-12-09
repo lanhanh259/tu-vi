@@ -1,0 +1,25 @@
+0.216	0.920	0.572	khong aing co. Tim cho minh mot cong viec ma bin,thin oo himg
+0.216	0.897	0.572	thi, khong nhat dinh la de kiem tien, ma de ban th an ki thac tim hon
+0.216	0.875	0.572	vio do, moi ngay mo rong long ra de don nhan.niem vui.va Fong tin.
+0.216	0.853	0.312	ma bo di tat ca noi that vong varu uat.，
+0.279	0.830	0.509	Tom Lai, t6t xau cach nhau chi mot niem, chumg quy deu phai
+0.216	0.810	0.268	xem bin than da lam gi ma thbi.
+0.216	0.768	0.390	11.4. NAM MENH SINH NAM CANH TUAT
+0.216	0.742	0.390	Khong thich hop dau tu hoichop tac lim an？
+0.279	0.705	0.509	Cung tir nir c Cur Mon, Thien Bing Hoa Ki ［nam sinh） tpa
+0.216	0.683	0.569	thi, luan ve nguii. la y turong： "mic no" con ghi, con cai it hodc co
+0.216	0.662	0.569	con mu6n, vh co khuynh hudng day db con cfi nghiem Khac: luin vel
+0.216	0.638	0.572	sur vifc thi khong nen hop tfc diu tur, con che vi tuong hay dot nha
+0.216	0.617	0.572	hodc kh6 mua nha cia, c6 nhftu co hoi ra nudc ngodi: lufn ve vit, 16
+0.216	0.595	0.572	tien khong co sin nghiep dE lai. tien khong ai tieu xii, de bi thim
+0.216	0.570	0.242	hut, mang no. （Xem hinh 64）
+0.468	0.535	0.078	NOO TUNO
+0.539	0.525	0.045	ofea Ba
+0.309	0.355	0.033	MAD
+0.643	0.355	0.045	MIENH
+0.710	0.355	0.071	NETUAT
+0.651	0.343	0.045	nie sat
+0.480	0.172	0.045	H.64
+0.275	0.132	0.513	Cung menh cia nguyen cuc phi Hoa Lic nhap cung tir nir
+0.212	0.095	0.160	KHAM THIEN BI NGH！
+0.747	0.088	0.033	789

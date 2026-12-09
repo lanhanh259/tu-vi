@@ -1,0 +1,35 @@
+0.216	0.918	0.572	bia dap bang caich tu bs, trang sirc, mi hoa..； H6a Ki dua vao tinh
+0.216	0.895	0.572	cta sao hda via tinh chit cia cung vi n6 bay vio, de luan doan tinh
+0.212	0.873	0.580	trang thinh bai cong toi va danh gia tinh trang dugc mat, tot xiu do
+0.216	0.850	0.572	Hoa Loc dong tam Khoi niem. Lay menh ban cua ong A lam vi du.
+0.212	0.830	0.190	nhur sau （xem hinh 7）：
+0.234	0.783	0.030	ANL
+0.234	0.773	0.037	VeL.a
+0.327	0.778	0.082	"B3驾
+0.450	0.785	0.030	NOO
+0.747	0.785	0.037	THAN
+0.506	0.773	0.067	vachie aiN
+0.216	0.717	0.086	DENTRAC
+0.216	0.652	0.071	miccmic
+0.316	0.652	0.037	MAO
+0.223	0.627	0.067	v Min Oot
+0.316	0.583	0.086	DAN|MENIT
+0.468	0.582	0.100	STMIUYNI DE
+0.383	0.560	0.033	AmH
+0.483	0.515	0.033	H.7
+0.275	0.468	0.513	Ong A sinh nim Qug, cung menh o Stnu, trong cung co Thai
+0.212	0.447	0.576	Durong vi Thdi Am Hoa Khoa, cung tir nir co Pha Quin Hoa Lc d
+0.212	0.423	0.576	cung Tuat, cung phuc dic co Thien Co, Cu Mon Hoa Quyen d cung
+0.212	0.403	0.361	Mso, cung phu mliu co Tham Lang Hoa Ki.
+0.275	0.380	0.513	Can luu y, trong menh ban cia ong A, Hoa Loc o "tha cung"
+0.212	0.358	0.576	（cung tir nG）， Hoa Ki caing o "tha cung" （cung phu mau）， giai thich
+0.216	0.337	0.572	durdi day la noi ve y tugng co bin （thiy turgng）， turc la y tugng truGc
+0.212	0.317	0.576	khi hoat ban chuyen dong. Day tuy la menh ban lic sa sinh, nhumg
+0.216	0.293	0.572	cac cung co tir hoa caing co the noi het tinh trang cong toi duoc mat.
+0.212	0.272	0.576	tot xau cia ong A trong subt cujc doi nay, do cing la ket qua cia
+0.212	0.250	0.178	Iugn dinh cuoi cing！
+0.271	0.228	0.517	Cung tir nir thuoe ve "tha cung". n6 bieu thf: moi quan he voi
+0.212	0.207	0.576	con chi, hop tac lam in, giao tE thi tac, tinh giao, ldic roi nha ra d ben
+0.212	0.183	0.576	ngoai: con la cung vi quan trong ding de xem ve tinh trang "tin tai
+0.216	0.160	0.572	va cho ra". Minh ban cua ong A co Pha Quan Hoa Loc o cung Tuat
+0.212	0.140	0.576	la cung tir nir: Ong A doi dai voi con chi rat tot, ong rat ki vong vio

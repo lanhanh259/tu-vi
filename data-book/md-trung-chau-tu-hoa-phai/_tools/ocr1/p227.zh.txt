@@ -1,0 +1,38 @@
+0.275	0.920	0.513	（10） Cing vi Hba Ki 6 cung tir nir, xung kich cung dien trach，
+0.216	0.898	0.576	thuong thuong menh tao rat kho gitr bat dong san, nhat la nha mua
+0.216	0.875	0.331	Thn dfu thi cang khd sting Iau trong do.
+0.275	0.853	0.517	（11） Vi tuydn "tir dien" lien quan din duc tinh, truing hop
+0.216	0.832	0.576	cung tir nir thay tu hoa, deu de xuat hien co hbi ngoai tinh, co dieu
+0.216	0.808	0.576	durbi stie anh huong cia Hoa Ki hay H6a Quyin, tinh hu6ng ngoai
+0.212	0.785	0.580	tinh thuing si rit in io, hojc khong duoc vui ve, thim chi thanh
+0.212	0.763	0.156	chuyen dang tiec
+0.275	0.718	0.517	Cung tir nir cing la cung vi chi ve tieu xai, chi xuat; t6ng
+0.212	0.697	0.580	hop chc tinh hu6ng kt tren, la ngim b6o binh thuong menh too co
+0.212	0.678	0.580	tieu xai, hay khong tieu xai, cang deu lam cho ngudi ta phhi kinh
+0.212	0.655	0.580	ngac. Hon nira, vi anh huong din cung ditn trach, nen d& bi tinh
+0.216	0.632	0.572	trang in trudc tra sau, hoic vay mugn de tieu xai. Ding thoi. cung
+0.216	0.612	0.572	tir ni c6 Hoa Ki cing lien quan dtn dio hoa; day li nhic nha
+0.216	0.587	0.576	menh tao, theo duoi dho hoa thi vife tieu xai, chi xuft se ting Iin
+0.212	0.565	0.580	rit nhieul Ngoai ra, cung tir no co lien quan voi vifc glao tf thi
+0.212	0.542	0.576	tac, lic menh tao tham gia hop tic Jam in, thuing thuong cang se
+0.216	0.520	0.576	xay ra hanh vi dio hoa khong hop li. Hon nta, nhimng cudc hop
+0.216	0.498	0.572	tc lam an oe khitn menh tqo phai tieu xai 16m, th.am chi con lam
+0.212	0.475	0.580	cho duong su that vong. Do dd, cung tir nGr c6 Hoa Ki thuing
+0.212	0.453	0.580	thuong se tgo ra hieu dmg day chuytn, cho nen su bitn hoa d cung
+0.216	0.432	0.576	tir na khong chi chi vi con chi, ma con co mdi tuong quan mat
+0.212	0.410	0.580	thidt voi chc logi hanh vi cia menh too. Ngodi ra, cing voi chcy
+0.216	0.387	0.576	tuong cia Hoa Ki ［nam sinh］ d cung tir nd, ching ta con phai xem
+0.216	0.365	0.576	xet can than chc tinh hu6ng can cung tir nir phi ti hda. Bei vi lic
+0.212	0.345	0.580	nay, cung tir nir phi hoa Ia chi vt cac loai hanh vi tao tac cia
+0.216	0.320	0.576	menh tao do tac donn sda Hoa Ki Inim sinh］ sinh ra, ching khong
+0.216	0.303	0.093	chi chis.m
+0.416	0.300	0.375	n li cia menh tao duGi anh huong cia H6a
+0.416	0.277	0.375	in dong thay doi cia menh van do chiu tac
+0.428	0.233	0.364	ich theo cach da thuat & tren, ph6i hop voi
+0.327	0.213	0.022	2N
+0.431	0.210	0.357	：ban da budc vio canh gidi thim sbu hon
+0.216	0.188	0.062	d0.9
+0.219	0.168	0.067	thuom
+0.219	0.147	0.093	thay co st-
+0.450	0.147	0.182	inhl o cung tai bach
+0.498	0.102	0.294	TRLNG CHAU TU VI DAU SO -TO HOA PHAI

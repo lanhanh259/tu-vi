@@ -1,0 +1,38 @@
+0.308	0.918	0.390	Co the ding dE luin dosn vE cha, khi cha khing cin thi dai bitu cho
+0.308	0.897	0.390	bain than nam menby nit menih thi Lay Thii Duong Lam dai bitiu cho
+0.308	0.875	0.292	chong, khi chong khong cin thi dgi bifu cho con trai/
+0.349	0.854	0.346	（5） NEu Thai Duong toa minh o cung vuong, nam menh: tinh
+0.308	0.832	0.390	tinh hao sang, ua thich thi in, lam vifc thien, chi khi cao ngao, thong
+0.308	0.810	0.387	minh lanh Ioi, co tSim nhin vE cuc thE va tich ouc tnuy cfu su trac viet，
+0.305	0.788	0.392	kieu ngao ty ton. Neu toa o cung him thi Lam vifc co dsu khing
+0.308	0.766	0.390	dubi, sirc bein khong di, tnude sitng sau haii, cfu hoc nhung hoc
+0.308	0.744	0.346	khong siu, cing co ham y hio nhoing ina khong co thuc chat，
+0.349	0.722	0.349	Thai Duong toa minh o cung vugng, nit menh: tinh cach
+0.308	0.699	0.387	trinh liet, hio sang, co khi khai din dng. phin nihiiu l nguoi thong
+0.308	0.677	0.387	minh tai tri, co the tranh cao thap va co uu the trong nghe nghitp，
+0.308	0.655	0.390	hom nGa cin mdn tuf soit bung, phic km, d6 lugng. Nfu toa d cung
+0.308	0.631	0.390	ham, tinh tinh hiip tip, Loo tim, thinh cong nhifu oni that bal cing
+0.308	0.611	0.387	nhiEu, vit vd, sling ning nhumg nhift tinh soi nGi nhat thei, conl
+0.308	0.589	0.213	duing tinh cam cing nhifu chao dbo.
+0.349	0.567	0.064	Hinh that：
+0.349	0.544	0.269	（1） Dang ngvot hing trang, mlt vudng hot tron.
+0.349	0.525	0.331	（2） Bo vi co the dai bifu lh tring mlt, tim mach, dai truing.
+0.349	0.503	0.069	Vi tr dia li：
+0.346	0.481	0.349	Liu cao, nhimg vit the nho ra nhu thap bing sit （tru Gkn
+0.305	0.458	0.231	Ion, tru thu phar song-）， cot diin cao ap.
+0.346	0.436	0.123	Kien Lip quan niem：
+0.346	0.418	0.349	Liy gib dE not gib Ti Lh 11 gio dim dih 12 gib 59 phat nghy
+0.308	0.394	0.390	hom sau, con git Sinu lh tir 1 gib din 2 gi0 59 phit, cin lai air viy ma
+0.308	0.374	0.387	suy ra thi c6 tihe tuing tuyng ra di sing cia Thhi Duong （mjt trof）， cho
+0.308	0.352	0.387	nen Thai Duong o vio cung ban rgiy Ba vuyng （mitid, vuong lh cie saol
+0.308	0.328	0.387	o vao trang thai tsk nhal）； cin o vio cung ban dimn ia hamn dia （lac him
+0.308	0.308	0.390	la cfic sao d vao hoin cinh khing thich hop, co the khitn cho cat tinh thi
+0.308	0.288	0.344	vo lyrc, hurg tinh thi ting tinh hung, khuyit ditmn d& xust hitn）.
+0.346	0.266	0.351	LGc Ti Vi d cung Ti thi Thii Duong nhip cung Diu, la ma
+0.308	0.244	0.387	thic t6 hop "Thai Duong, Thien Luong'. Lic Ti Vid cung Ngo. thi
+0.308	0.221	0.387	Thai Durong o cung Mio, cing lh 06 hop "Thai Duong, Thien
+0.305	0.200	0.390	Luong". Thai Duong 6 cung Mio nhift Iuc nhat dinh manh hon o
+0.308	0.178	0.387	cung Dju, cho nen Iaic lujn giki menh bin, chc bgn khong the vi deu
+0.308	0.157	0.387	la t5 hop "Thai Duong, Thien Luong' mi dura ra lufn doan giing
+0.305	0.113	0.079	THIEN CO LIAN
+0.669	0.106	0.021	39！

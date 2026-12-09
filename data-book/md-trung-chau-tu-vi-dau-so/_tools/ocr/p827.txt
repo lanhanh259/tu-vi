@@ -1,0 +1,35 @@
+0.221	0.933	0.650	Bát kẽ nam mệnh hay nữ mệnh, Thái Âm sau khi Hóa Khoa
+0.144	0.911	0.589	đều co thể cải thiện tinh chất võn bất lợi ở cung phu thê.
+0.222	0.890	0.649	Ô đại vận hoặc lưu niên mà gặp tinh hệ này, chỉ chủ về được
+0.142	0.866	0.729	người ta tan thưởng biểu hiện của bản thân mệnh tạo, quan trọng
+0.142	0.843	0.331	nhất là co hội để phát vượt lên.
+0.220	0.801	0.653	Thái Âm độc tọa, Hóa Khoa ở hai cung Mão hoặc Dậu; đôi
+0.139	0.776	0.734	nhau với Thiên Đồng; cung tam hợp là Thái Dương độc tọa và Thiên
+0.140	0.754	0.575	Lương độc tọa: tam phương tứ chính đếu gặp sát tinh.
+0.218	0.731	0.653	Thái Âm Hóa Khoa ở cung Mão không bằng ở cung Dậu, vì ở
+0.137	0.707	0.734	cung Mão thì lạc hãm, và không thành cục "phản bồi" (không gặp
+0.135	0.684	0.738	sao lộc, Thái Dương ở cung Hợi lại đồng độ với Đà La). Cho nên Thái
+0.138	0.663	0.733	Âm Hóa Khoa ở cung Dậu dễ được người ta trọng dụng, còn ở cung
+0.136	0.639	0.458	Mão thì rất có thể chủ về tự sùng bải minh.
+0.213	0.616	0.657	Tinh hệ này có một ưu điểm, bất kế ở cung Mão hay ở cung
+0.136	0.595	0.737	Dậu đều chủ vẽ làm tăng phong thái của mệnh tạo, có phong cách cả
+0.133	0.570	0.740	nhân đặc biệt. Nhưng ở thời hiện đại, nhóm sao này, lại thường có
+0.133	0.548	0.739	khuynh hướng đồng tính luyến ái; Thái Âm Hóa Khoa làm lực hấp
+0.133	0.525	0.174	dẫn càng mạnh.
+0.211	0.501	0.664	Ở đại vận hoặc lưu niên mà gặp nhóm tinh hệ này, chi chủ vẽ
+0.131	0.479	0.177	tâm tình vui vé.
+0.211	0.432	0.662	Thái Âm độc tọa, Hóa Khoa ở hai cung Thìn hoặc Tuất (ó
+0.131	0.409	0.741	cung Thìn còn gặp Lộc Tần); Thái Dương của đối cung độc tọa; cung
+0.131	0.386	0.645	tam hợp là Thiên Ca độc tọa và "Thiên Đồng, Thiên Lương".
+0.209	0.363	0.664	Thái Ấm nẽu không Hóa Khoa, thì ở cung Tuất ưu hơn ở
+0.129	0.340	0.745	cung Thin; nhưng sau khi Hóa Khoa có thể chủ về nắm quyền vẽ
+0.125	0.316	0.639	hành pháp, quản đội hay cảnh sát; ở cung Tuất vẫn tốt hơn.
+0.209	0.294	0.665	Hóa Khoa ở cung Tuất thì cung thiên di là Thái Dương ở
+0.129	0.270	0.743	cưng Thin, hội Lộc Tần, và chia ra một sao Hóa Quyền, một sao Hóa
+0.125	0.247	0.749	Khoa, vận trình sáng sua, hơn xa Thái Âm ở cung Thin. Vì vậy nên
+0.123	0.224	0.752	rời xa quê hương để phát triến, chủ về quý hiễn. Đây là sự khác biệt
+0.125	0.201	0.747	rất quan trọng giữa hai cung Thìn và Tuất. Nhưng bất kể trong tình
+0.123	0.180	0.752	hình nào, Thái Âm ở "Thiên La, Địa Võng" đêu ưa Hóa Khoa, có thế
+0.121	0.156	0.754	đột phúi "Thiên La, Địa Văng" mà tóa ánh sáng, cho nên đời người ắt
+0.121	0.132	0.667	sẽ có biếu hiện tốt, còn có thế chi thiện sự bất lợi về hôn nhân.
+0.476	0.089	0.396	TRUNG CHÂU TỪ VI MÀU SỐ - TAM HỢP PHẢI

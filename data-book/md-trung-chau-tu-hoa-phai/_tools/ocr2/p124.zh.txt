@@ -1,0 +1,33 @@
+0.308	0.919	0.387	gioi nghien cinu phan tich: cich phin doin hay quan diem doi voi
+0.308	0.897	0.387	cufe dit, ho thuing nhin tir gbe do bi quan, khing bing liong voi
+0.308	0.877	0.385	hien trang cho nen nguii nay co nang luc phoi bay nhimng dieu tg
+0.310	0.855	0.382	hai, con gidi lhp nhimg ke hogch doi hbi su tinh tE. Thuing thuing
+0.310	0.833	0.385	tic dsu, ho umg bitin thieu linh hoat， "chjm mi chbc' la cich ho
+0.308	0.811	0.387	gianh chitin thang, lim in hay dfu tu theo kifu lau dai. Neu diu tur o
+0.310	0.791	0.385	thi trbng mua bin c5 phitlu thi nin chon cing ty nitm yit c5 phitu
+0.310	0.769	0.382	olue-chip, dlc biet rat thich hop vot c6 phieu khoa hoc ki thuat，
+0.308	0.749	0.385	mnyfn thong. Ngoli ra, che cng vife nhur diu co bit ding san, cho
+0.308	0.726	0.385	thue chn hio hay van phong, Lam nhin viln tu vin thil chinh cho csc
+0.308	0.704	0.387	cong ty tur viin diu tu, ho dfu o6 thf kiti dupe Ioi nhufn hay tien
+0.308	0.682	0.387	thubng khong ie. Neu tham gia cong vife bin hang truc tiffp, ho
+0.308	0.660	0.090	cang lh cao tho！
+0.349	0.618	0.346	Nhung chc viin dE nhu, mit ngubi c6 thf kitim duoe nhitu
+0.308	0.596	0.387	hay khong, lic nbo kitimn duoc nhifu tien o6 thoil co dE diu tur tai
+0.308	0.574	0.387	chinh hay khing, v.v..ngowi trir chc sao o oung menh co strc inh
+0.308	0.554	0.387	hubng tuyet doi, thi sor hoa cia thien ban, ti hoa cia dai vin va tG
+0.308	0.530	0.387	hoa-cio Iunu nien dfu Ih nhing then chot quyet dinh cin phai xem
+0.308	0.510	0.387	xet. Lunu nien tot, con phii phoi hop voi dai vin, nhung ding thoil
+0.308	0.487	0.387	ban than （nguyin cuc） phai co di tri thir chuyin mon vE qudn li tai
+0.308	0.466	0.095	chinh moi duod
+0.349	0.421	0.215	2.1.8. Xem tinh duyin tir cung mfah
+0.349	0.377	0.346	Duyin tinh cam va hin nhin lah viin dE rat durgc nhifu nguoi
+0.308	0.355	0.387	quan tam. Co nguii hi vong minh co nhifu dio hoa dE chimg minh
+0.305	0.335	0.390	bin thin rat co sire quytin rit c6 ngubi lpi ding ai muru kE dE loai bo
+0.308	0.311	0.387	dbo hoa roi rim. Thurc ra cinh ngi tinh cim cia mjt ngubi co quan
+0.308	0.288	0.387	he mat thiet voi tinh cich! Trong Ti Vi Diu S5, chinh tinh o cung
+0.305	0.268	0.259	menh se chi ra nhan t6 dio hoa cia minh tao.
+0.349	0.222	0.131	Tham Lang thi menk
+0.346	0.200	0.349	Li sao dho hoa chinh, doi siing tinh cam rit phong phi, thitn
+0.305	0.180	0.390	bitin van hoa. Tuy chura chbe luon lubn tihing trong tinh traimg.
+0.308	0.158	0.387	nhung trong cuie doi khing lo thitu kinh nghifm yeu durong. Menh
+0.305	0.109	0.023	124

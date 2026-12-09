@@ -1,0 +1,36 @@
+0.212	0.918	0.576	thuan la Hoa Loc Inam sinh］ lai ty H6a Khoa: kim si khic moc, ve l
+0.212	0.893	0.572	IuSn la giam Iyc tac dong cia Hoa Khoa. Nhung xin dimg coi day la
+0.216	0.872	0.572	su "phd hoai" quan be gitra Hoa Lic va Hoa Khoa, ma tinh hu6ng
+0.216	0.850	0.569	nay cing giong nhu ding dao （kim） de dieu khac go （m6c） thanh
+0.216	0.827	0.569	pho tugng unn xao, cho nen trong unh wang nay noa tc knongg
+0.216	0.807	0.572	con cai khi sung mfn klEu con buon, ma ty Hoa Khoa cing thanh vat
+0.216	0.783	0.249	phim dugcnguoi ta wa thich.
+0.275	0.763	0.513	（3） Cho nen truong hop Hba Loc ［nim sinh］ cung tai bech
+0.216	0.742	0.572	lai tur Hoa Khoa phai gidi thich la: nho vao danh titng de kiem tien，
+0.216	0.718	0.572	mang nhamng diu duoc thien phi bbi duing thanh mot nghi chuyen
+0.216	0.698	0.572	mon khde; cho nen ngubi nhu vay. phuomg thirc kitim tfen khong
+0.216	0.675	0.572	phai la thifu thuc tf, day la he co bin Janh chuyin mon, se truing
+0.216	0.652	0.572	dic bift ma ngubi khdc khong co, cho nen de kiem tfen, co dieu, vi
+0.216	0.632	0.535	kim khde moc, tdec la phai trai qua mot qus trinh toi luyfn vat va.
+0.271	0.608	0.517	（4） Duaci lue tr dong cia Hoa Loc lel tur Hoa Khoa, ho la
+0.216	0.587	0.569	ngudi lam vffe cd thhi tu Iop lang, dig thai d0 ding din, on hon，
+0.216	0.565	0.572	chain thinh df glao du vGi moi ngubi, khifn cho ngudi ta ne phuc：
+0.216	0.542	0.572	tieu xhl tien khiong Iing phi, khong logn xa. Do Juc the dong cia Hoa
+0.216	0.518	0.572	Khoa se dliy sang hurong ddi cung, cho nen menh too tuy la ngudi co
+0.216	0.498	0.572	tin nhung bitt dflu khilin than tam, khong xa hoa lang phi, nen co
+0.216	0.475	0.286	cuoc a6ng vdi chfitluong khd cno.
+0.275	0.433	0.346	6.2.4. H6a L6c Inamn sinh］ lei ty H6a Ki
+0.275	0.388	0.513	Cih thift H6a Loc In&m sink］ o cung tai bach, Nic can cung
+0.216	0.368	0.572	nay khien sao H6a LGc Lai tu Hoa Ki: Hoa Loc ［nam sinh］ bi tu H6a
+0.216	0.345	0.569	Ki thdie day, se chuy dn sang Hoa Ki, ticc Ia hinh thanh cue "Song Ki"
+0.216	0.325	0.572	xung kich ddi cung （I lugn: nga hanh cia Hoa Loe thubc kim, H6a
+0.216	0.303	0.572	Ki thuoe thdy, trong Ii luan nga hinh Ia "kim sinh thiy："， cho nen sie
+0.216	0.280	0.439	hinh thinh cuc "Song Ki™）. Xin thuyat minh nhu sau：
+0.271	0.258	0.517	（1） Hien tugng cia Hoa Loc Inim sinh］ lai tur Hoa Ki se img
+0.216	0.235	0.572	nghifm trong cufc soing thuc tE, nhumg phai trai qua qud trinh bien
+0.215	0.215	0.149	thinh "Song Ki.
+0.271	0.193	0.513	（2） Vidu. can cung dai van nio do khitn sao Hoa Loc （nim
+0.216	0.170	0.572	sinh］ bitn thanh sao H6n Quyin, lic do n6 voi ty Hba Ki se hinh
+0.216	0.148	0.572	thinh cuc difn "thiy hba giao chitn"， nhung luxc tac dong cia H6a
+0.216	0.098	0.033	466
+0.491	0.102	0.294	TKUNGCHAU TUSTBAUSO-TU HOA PHA

@@ -1,0 +1,36 @@
+0.216	0.920	0.572	vui ve giao du v6i menh chi; rat himg thddoi voi viec goi tien trong
+0.216	0.898	0.572	ngan hang, tich luy cia cai. quan li tien bac; nhung cing dE vi qua u
+0.216	0.875	0.572	lac quan mi din din tin thit: co long tu tin d6i voi tinh trang strc
+0.216	0.853	0.572	khoe cia minh, tham chi hoi xem thurimng nhimg dsu hieu canh bao
+0.216	0.830	0.572	phat ra tir co the; thich trang hoang nha cira, cling rat mong duy tri
+0.216	0.808	0.572	sur hoa hop trong nha, doi voi cha me vo. nha vg cing c6 ki vong：
+0.216	0.785	0.572	thjm chi trong mot s6 tinh huong, minh chi se gip su kifn dio hoa
+0.216	0.767	0.190	Foi titn den hon nhan.
+0.268	0.742	0.520	Nhung vi cung minh phi Hoa Loc, nen chaing phai lam chi
+0.216	0.720	0.572	"nga cung". bat luin Hon Ki nhap cung nio, deu la nhing ki vong
+0.219	0.698	0.565	hay mong muGn theo kitiu "lay dang dong dfp cho dang thy". Trong
+0.219	0.678	0.561	tinh huoing nay, dsi voi menh chi, day chinh la "bat nde". Tint'hint
+0.216	0.653	0.572	bat tic the niy cang giong nhu, Loc o phia trude la dogn de vo, met
+0.216	0.632	0.572	khi nude trin qua ditim de vo, Ki 0 phia sau gi6ing nhu ving he luu
+0.216	0.610	0.208	Iam vho cinh bi tan phd.
+0.275	0.588	0.509	Vi viy. vi nguyin the lusn thong thuing, ching ta thiy
+0.216	0.565	0.569	nhing ki vong hay mong muGn thuat d tren tit nhien chi tk do mong
+0.216	0.543	0.572	thom chi con giy tbn hai cho "ngi cung" cia minh cha. MuGn bitt
+0.216	0.518	0.569	de vo ghy ro tin hai Iom hay nho, cin phai xem Hoa Ki o cung nio，
+0.216	0.497	0.572	sno bi xung kich Iom hay nho, tinh hinh mat quan binh cd khodng
+0.216	0.475	0.569	caich chenh Iich nhftu hay it. de tong hop lufn dodn. Tham chil con
+0.216	0.453	0.569	co the vin dung Khon Indm sinh］ dE lam thay doi sire tfe dong cia
+0.216	0.432	0.569	cung menh phi Hoa Ki, dua vho su chuytn bifn cia tir hba de ba
+0.216	0.408	0.569	dip cho bit tic nay. Nhumg phuong phap img dung nay rit phire
+0.212	0.387	0.249	top. ching ta se tim hitu sau.
+0.275	0.342	0.242	8.1.4. Dinh vi cung Juc than
+0.275	0.297	0.509	Trong mbi mot menh ban deu ton tai hinh anh cia nhing
+0.212	0.275	0.572	nhan vat khac trong d6. Liy cung phu the Jam vi du, nguii phoi
+0.212	0.253	0.572	ngiu cing c menh ban cia rieng minh, neu Iay menh tgo Jam bin vi
+0.219	0.232	0.558	1e luan doan, cac sao d cung phu the la de so sinh hay quy chieu vo
+0.219	0.212	0.558	sung menh, tic la "san phiim" sau khi tuong giao voi cung menh
+0.216	0.187	0.569	NEu sao d cung phu the la Tir Vi, cung menh Ia Pha Quan, lic luan
+0.219	0.163	0.561	menh nhat dinh phai luan ca tac dung va anh huong cua tir hda cing
+0.216	0.143	0.565	vdi cic phu tinh, hung rinh. Day la thuong thirc cia menh ban
+0.212	0.098	0.156	KHAN THIEN Bi NGHI
+0.747	0.090	0.030	669

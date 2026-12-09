@@ -1,0 +1,63 @@
+0.142	0.936	0.700	với "Thiên Co, Thái Âm", chủ về lạnh lùng, hà khắc. (Xem hinh 208)
+0.211	0.891	0.159	- Nguyên văn:
+0.220	0.870	0.253	*FEF44,t2#***<*
+0.216	0.847	0.489	Lương Đà Âm Linh, nghĩ tác đống lương chi khách.
+0.214	0.826	0.140	- Dịch nghĩa:
+0.216	0.803	0.637	Thiên Lương, Đà La, Thái Âm, Linh Tinh, giống như bậc
+0.140	0.781	0.130	lương đống.
+0.213	0.759	0.115	- Chú giải:
+0.216	0.736	0.628	Bốn này sao hội hợp, là trộm cướp, hoặc người tham lam ti tiện.
+0.211	0.692	0.158	- Nguyên văn:
+0.218	0.670	0.279	* # RăNR *PE, 15 D0, BC 15.
+0.216	0.648	0.575	Thiên Lương hãm địa kiến Dương Đà, thương phong bại tục.
+0.213	0.626	0.140	- Dịch nghĩa:
+0.216	0.602	0.634	Thiên Lương hãm địa gặp Kinh Dương, Đà La, chủ về làm
+0.140	0.581	0.413	chuyện trái với thuần phong tục mĩ tục.
+0.214	0.560	0.115	- Chú giải:
+0.216	0.536	0.483	Thiên Lương lạc hãm ở các cung Tị, Thân, Hợi.
+0.144	0.493	0.074	TẠT ÁCH
+0.296	0.493	0.101	TI TÀI BẠCH
+0.452	0.494	0.103	NGO TỪ NỮ
+0.630	0.493	0.119	MÙI PHU THẺ
+0.795	0.493	0.047	THÂN
+0.144	0.481	0.086	Từ Vi vượng
+0.326	0.480	0.057	C. THÂN
+0.144	0.470	0.090	Thất Sát hinh
+0.320	0.468	0.103	Văn Xương (Ki)
+0.320	0.456	0.074	Thiên Khôi
+0.144	0.413	0.072	THIÊN DI
+0.322	0.412	0.439	Người sinh giờ Thin, ngây 4, tháng I, năm HUYNH ĐẸ
+0.803	0.414	0.041	DẠU
+0.144	0.400	0.097	Thiên Cơ miếu
+0.322	0.395	0.068	Tân Dậu
+0.676	0.401	0.097	Phá Quân hôm
+0.144	0.387	0.127	Thiên Lượng vượng
+0.675	0.390	0.109	Liêm Trinh binh
+0.144	0.376	0.047	Tả Phụ
+0.322	0.381	0.238	Thiên về làm tăng nhân, đạo sĩ
+0.144	0.364	0.072	Tiệt Không
+0.144	0.334	0.082	GIAO HỮU
+0.273	0.334	0.045	MÃO
+0.671	0.334	0.053	MỆNH
+0.799	0.335	0.045	TUAT
+0.146	0.322	0.115	Thiên Tưởng hăm
+0.673	0.323	0.080	Kính Dương
+0.673	0.310	0.058	Hữu Bật
+0.673	0.298	0.085	Thiên Không
+0.142	0.254	0.089	SỰ NGHIỆP
+0.275	0.254	0.144	DÂN ĐIÊN TRẠCH
+0.450	0.254	0.131	SỮU PHÚC ĐỨC
+0.647	0.255	0.103	TI PHỤ MÂU
+0.807	0.255	0.037	HOI
+0.144	0.243	0.273	Thải Dương vượng (Quyền) Vo Khúc miều
+0.505	0.241	0.103	blêa Đồng vượn
+0.676	0.243	0.107	Thiêa Plù vrợng
+0.133	0.230	0.142	: Cụ Mền miếu (Lốc)
+0.320	0.230	0.111	Tham Loog miếu
+0.505	0.232	0.080	Thal Am miu
+0.142	0.217	0.068	Linh Tinh
+0.142	0.205	0.072	Thiên Việt
+0.140	0.193	0.082	Nguyệi Đức
+0.454	0.169	0.076	H. 209
+0.136	0.118	0.232	KHÁM THIÊN GIÁM BÍ CÁP
+0.795	0.113	0.043	573

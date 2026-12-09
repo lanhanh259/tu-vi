@@ -1,0 +1,35 @@
+0.310	0.919	0.200	4.18. HiNH PHU CUA LOC TON
+0.351	0.874	0.210	4.18.1. Y tugog co ban cia LAe Ton
+0.351	0.832	0.067	Gioi thifu：
+0.349	0.811	0.303	Loc Tin thube tha, chi vf co dbe, chire turde va tai lfe.
+0.351	0.790	0.062	Tinh chit：
+0.349	0.764	0.346	（1） Co mot quan nitm quan trong cac ben nhat dinh phai biet：
+0.310	0.746	0.385	Thuoc tinh nga hanh cia Le TOn lh thd, con thudc tinh cia Hba Lie
+0.308	0.724	0.387	Ia kim. Th6 ta tinh, bat dong, lh ving ving, trfm On; con Hoa LAc la
+0.308	0.702	0.387	duc vong, li tudng, khit vong, rhift tinh va tham Lam. Hai khai nifm
+0.308	0.680	0.387	ndy tuyet khong th gip lam mo. Trong chc tnoce thc cta ci nihin
+0.308	0.658	0.387	thuing thiy clu -thay Loc thi nhuo vay nhu vay.". o dly cfn phan
+0.308	0.636	0.210	biet "Loe" do lh Loe TOn hay H6a Lo
+0.351	0.616	0.341	（2） Lc Toh luon lubn c6 Kinh Duong vi Di La gibp cung
+0.308	0.594	0.385	gidng nhu ngubi o trong thinh tri, se xa cich hojn cinh ben ngoai，
+0.308	0.574	0.385	Day Ih xa cich, co khong phai lh cich li tuyft doi voi ben ngoui.
+0.308	0.551	0.385	Hoin cinh gid yin song Ing cing la tinh chit cia thd, vi "xa cich"
+0.308	0.530	0.382	nen co tinh chat "c6 dle"， vi vay LAc TOn o cung Iuc thain la bat lot
+0.308	0.507	0.385	Nhung o cung tai bach, cung diin trach, cung thitn di cung quan Ik
+0.305	0.487	0.341	thichd vE gibu co, boi vi LAe Ton chi vE lpi Wfe va chie tudc.
+0.349	0.465	0.121	Kifn lip quan nifm：
+0.349	0.443	0.344	LAc Ton la sao tha ba cia Bic Dsu, con goi lh Thien Loe tinh，
+0.308	0.421	0.385	chi ve tai loc, chire tudc, phiic tho. Lfc TOn la dai cht tinh, nhumng bat
+0.305	0.399	0.387	Ioi vE nhan su, vi di liy hai hung tinh Kinh Duong va Da La lam hol
+0.308	0.375	0.387	ve.cho nin truing hop o cung luc thin se co tuong "06 djc'， thuing
+0.313	0.355	0.374	huong con co tinh huong khing chiu giao titp voi nguoi khac. Hinl
+0.313	0.335	0.374	vrong cia Loc Ton Ih sle mlt vui ve, de thin cin, lh ngubi nhan hau
+0.308	0.311	0.385	nhung ning tim li phong ve. cho nin cin chi vE tim tinh bio thi.
+0.308	0.290	0.385	Neu doc toa d cung menh th co khuynh hudng Tep hoi; nam menh
+0.305	0.268	0.387	cung phu the co Lie Ton, thing thudng bi fuin gial la “sp vo"， thuc
+0.308	0.246	0.385	ra la co ham y "trin quyr trong do, nhumg it nhieu cing co quan
+0.305	0.226	0.133	nifm xem vo lh thi sin
+0.349	0.202	0.344	Ba sao Kinh Duong, Lic Tin, Di La la mgt nhim sao G ba
+0.308	0.184	0.385	cung lien nhau, neu chia thirh ba phin ritng bift dE lugn giai, thico
+0.305	0.133	0.023	4R8
+0.495	0.136	0.195	TRING CHAC T VIDAt SO-TU HOA PHAI

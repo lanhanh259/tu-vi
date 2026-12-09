@@ -1,0 +1,31 @@
+0.216	0.918	0.294	7.10. LUAN VE CUNG TU HOA
+0.275	0.873	0.219	7.10.1.Khai nigm ty h6a
+0.271	0.832	0.517	TruGc da bin ve khai niem "tr hoa" trong Bic phai Tir Vi
+0.212	0.808	0.576	Diu S&， trong tiet nay ching ta se tim hifu khai niem "ty hoa" trong
+0.216	0.785	0.572	Kham Thien mon, de nim vimg hon ve mot li thuyet quan trong
+0.212	0.762	0.257	trong Ti Hoa phai noi chung.
+0.271	0.742	0.520	"Tu hoa" la tur minh chuyein hoa; noi "tur minh chuyEn hda"，
+0.275	0.652	0.513	Noi dung co ban cia tur hoa lan: bitin hoa, bitin thien, chuyEn
+0.212	0.630	0.576	hoa, thay d6i, bao gom y thuire "kit thic cai ca, bat diu chi morr.vi
+0.212	0.608	0.576	vay. tur hoa tat phal co quan nifm thoi gian, trong tam cla tu hba la d
+0.212	0.585	0.576	thoi gian. Tirc la noi, trong diim cia tu hoa la "ding". do d6 moi co
+0.212	0.565	0.572	hien turong, co cht hung. Vi vay mun gihi thich y nghia cia tur hoa，
+0.212	0.542	0.576	phai biet trong tam cia no Ia o cung dai van, hay cung Iuru nien
+0.212	0.518	0.576	tuong imng. Tom Igi, lufn ve Iuc than （nguol）， “tr hoo" chi ve nhin
+0.216	0.495	0.569	duyen tu tin, d duyen phin hay khong. Lujn ve su vifc， "t h6o"
+0.216	0.473	0.572	cha ve vit hoa sinh diet, trong chi khong sinh ra cai co, trong chi co
+0.216	0.452	0.175	hoa thanh cai khong.
+0.283	0.432	0.498	Theo Kham Thien mon, tur hoa （nim sinh］ trong menh ban ld
+0.212	0.408	0.572	hkin thi hien tuong sinh ra vdn co, bit luan cach cuc cao hay thiip，
+0.216	0.385	0.572	deu d trong trang thdi quan binh cia no, tur hoa si lam cho ti hoa
+0.212	0.362	0.576	［nam sinhj vdin co se xay ra tinh hudng thay doi chit lurong, khit
+0.212	0.342	0.576	hien tuong cia sao hinh hoa tro nen thai qus hoic bat cap. lam mat
+0.216	0.318	0.572	di tinh quan binh vin c cia no. Lay “so" di quan sat, su thay d6i
+0.212	0.297	0.576	cia chst luong chinh ha tinh hubing dugc mst cia mot sur kien, la hien
+0.212	0.275	0.457	tuong cat hung cia ditu mi ching ta dang mubn xem.
+0.279	0.252	0.502	Nhur vay "tur hoa" la mot logi "dung". khong thugc vie "the
+0.223	0.232	0.558	hong gioing tir hoa ［nam sinh］ la co tinh chat khong thay dai, ma ~ty
+0.212	0.208	0.576	hia" cing gicing niur "phi hoa" （thnue ra， “uur hba"' la mot phian cia "phi
+0.216	0.185	0.572	hoam）， la mot ding thai hieu img cia thoi gian. Bay chinh la trong tim
+0.212	0.165	0.517	tam phip cia phuong phap doan menh trong Khim Thien mon.
+0.491	0.115	0.297	TRUNG CHAU TU VI DAL SO-TITHOA PHAE

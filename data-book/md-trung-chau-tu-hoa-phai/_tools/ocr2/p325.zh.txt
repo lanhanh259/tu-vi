@@ -1,0 +1,38 @@
+0.308	0.919	0.272	vio hien tuong phi hoa de huin dodn tinh tE hon.
+0.346	0.897	0.346	Lay chc sao thufe th5 de thuyeh minh, tinh tha la vimg chic，
+0.308	0.874	0.387	c6 the cho van vat, Lam nin ting dE van vat sinh trubng. Vi no dai
+0.308	0.855	0.387	bieu cho "dal dai" （dia）， do nin chi vi pham vi rong I6m: do chat
+0.308	0.832	0.387	Iurong lom, tinh 6n dinh cao, cho nin chiu dung dupc Iuc pha hogi va
+0.308	0.811	0.387	c6 thE hoa giai tai ich: vi o6 tinh thuing hing, nen tim tinh ving
+0.308	0.790	0.387	ving via thue tE. Trong do c6 nhifu hirh tupng tho khac nhau, nhur
+0.308	0.769	0.385	th6 o nai cano, th5 o thinh uri, ths o mai ngdt v.v. Lic no thanh
+0.308	0.746	0.387	hinhy huyng, se co nguyin the cia no. Tinh chit cia th6 cing ging
+0.308	0.726	0.385	nhur xi ming c6 the tram chc khe ho, lam ting curbng tinh dn dinh
+0.308	0.702	0.385	hon nia, nga hinh th5 o che difim chuy lin tiffp kim moe thiy hoa, vil
+0.308	0.682	0.387	thuc chat co the nhgn chiu ckc Ap luc kise rhau. Do d6 nga hanh tha
+0.308	0.660	0.385	bit kE trong Bst Tu Ti Binh hay Tir Vi Dfu S5 deu la nhan 15 lim
+0.308	0.638	0.385	hodin xung Iuc rit quan trong, Tuy khing bing Hba Khoa c6 the lam
+0.308	0.616	0.385	thay d5i tic dung cia Hoa Kl. nhung cing lh Cai bifu cho Iuc luong
+0.308	0.594	0.385	chding Iai the ding cia H6s KL hole co thf tu hop sire manh trong
+0.308	0.571	0.385	cung de kiem chE Hou Ki. Vi viy hikc guan sft toin bo menh ban, sur
+0.308	0.551	0.385	phin. b5' chc soo thufe th6 se co sikc inh huaing nhat dinh. Sau day
+0.308	0.527	0.310	ching ta se tuin tv huin chc sao chi yeu thuofc tini tho.
+0.349	0.508	0.346	Tu Vi lh KI th6, Ki th6 lh th5 nhuong hot Sm wot, c6 the sinh
+0.308	0.483	0.385	stin nudi Ion van vit. co g tuvng bit diu sinh tnong. do do ngim
+0.308	0.463	0.385	chia dong luzc hudng lin. Vi viy. truing hop Ti Vi nhap cung quan
+0.308	0.441	0.385	Ik, co the khitin cho ngubi niy co ding iuc hudng Ien. Vi tinh th6 la
+0.308	0.419	0.385	"thuing hang'， nin Ti Vi cing co sie chiu dung va tinh Ien tuc：
+0.308	0.399	0.385	nhumng tinh chat cia th5 iim uot lh hinh the de udn nin, dl lam bitin
+0.308	0.379	0.385	dsi, de bi sur vat ben ngoli lim thay 45i hinh thst do d6 bi dirh gis
+0.308	0.355	0.385	Ia thieu chi kitn, d& tin Joi ngubi kihkc. Nhumg stc manh cia Tir Vi
+0.308	0.333	0.385	lan lon nhat, pham vi bao trim la ring nhat. do d6 tham vong vi duc
+0.308	0.311	0.385	vong mu6n kitm sodt ngubi khie cia ni cing la manh nhat, no
+0.308	0.288	0.385	mudin biin phuong deu thin phuc. cho nin lic o cung vi thich ding
+0.308	0.268	0.385	no se co khi do lam thiin ha phai khuat phuc Nhur Tir Vi 6 cung
+0.308	0.246	0.382	Ngo. th5 Sim uot oo sire manh Jom nhur vay duye Ngo hda hong kha，
+0.308	0.226	0.382	lam cho tinh th5 tn dinh hon, con lim quin binh do sim va d5 iim，
+0.308	0.202	0.385	Tir Vi se co chch suy nghi va cich nhin vin dE trung dung hon, de
+0.308	0.180	0.385	sira doi, tinh chat thiftu chi kieh sf giim di, hinh vi cir chi cing
+0.308	0.160	0.385	vinng vang hon, tinh kien tri wot lf tuing cing ber bi hon. NEu Tir Vi
+0.308	0.116	0.077	THIEN COLEAN
+0.667	0.109	0.021	325

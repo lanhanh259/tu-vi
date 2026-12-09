@@ -1,0 +1,33 @@
+0.212	0.920	0.357	nhan; vin ve gia kha tol, nhieu phic trach.
+0.275	0.875	0.394	Cung minh phi Hoa Locnhip cungphu mau：
+0.271	0.853	0.517	Hieu thao voi cha me, song chung vui ve voi cha me, dugc
+0.216	0.832	0.572	truong boi yeu thich, de bat, nang do; co cich auc lim doanh nhan，
+0.212	0.812	0.480	cong chirc, thang titn nhanh; van thi cir tot, thanh tich tot.
+0.283	0.765	0.260	2） Cung menh phi H6a Quyin：
+0.283	0.743	0.227	cung menh tu Hon Quyin：
+0.271	0.718	0.517	Trong ngohi phan biet rit ro rang vi bin thin hoic dE bio ve
+0.216	0.697	0.572	ban than: ch tinh manh, thich nim quyien, thong minb tai can, nguci
+0.212	0.677	0.580	co the lam duoc nhftu vifc: khong tin nhitm ngubi khic, chuyin
+0.216	0.653	0.572	quyin, sg quyin Iurc roi who tay nguci khic; thong minh, tai can.
+0.216	0.630	0.572	phan img min tiep. tur turing ngoan cd, buGng binh, ra oai, phich J6i.
+0.216	0.610	0.572	iranh cuong hifu thdng thuong tur cho minh lh diing. nen d& xiy ra
+0.216	0.585	0.572	phitn phirc: thich lanh dao nguii khdc, lim vife thuing vuot qus
+0.212	0.563	0.576	gidi han cte minh, hay ntding tay vao chuytn ngubi khic; co quyin
+0.212	0.543	0.576	nhung khong coi thuc chit, co cap dusi nhung khing r Ienh duroe，
+0.216	0.518	0.572	hole nhing nguoi duoi quyitn chi lh 1am thot, ua tao sur chi g. co luc
+0.212	0.495	0.576	khoa tnrong qud sur that. （Xin xem them muc lien quan trong chuong
+0.216	0.473	0.022	①g
+0.271	0.430	0.428	Cung menh phi H6a Quyin nhip cung huynh de：
+0.271	0.408	0.517	Thich can thiep vio chuyfn aia anh chi cm，. co nhitu y kitn.
+0.216	0.385	0.572	di xhy rartranl chap, ttanh cal, tranh quyin, nhumg gita anh chi cm
+0.216	0.363	0.572	vin cinic chio de ban bac: d6i voi ban be thuing c thai d6 lam cao.
+0.216	0.342	0.572	ra oai. phach loi, quan he xa giao rit nho hep: ntu giao quyitn luc cho
+0.216	0.318	0.572	anh chi em, ban than se khong co Igt: tinh hinh chi teu trong gia
+0.219	0.297	0.565	dinh Gn dinh sung tic, co quyin quyet dinh. Lic hinh hgn, lunu nien
+0.219	0.277	0.483	den, sur nghifp se c6 thanh tuu, on dinh, co co hoi mo rong.
+0.271	0.230	0.416	Cung menh phi Hba Quyien nhap cung phu the：
+0.271	0.210	0.513	Thich quin thic phoi ngiu, nhurg aing nghe loi nguoi phoi
+0.216	0.188	0.572	ngaut giao quytn cho ngubi phoi ngiu, ban than vin c6 quyin，
+0.219	0.165	0.565	nhumng gitra vo chong de xiy ra tranh chip: di co tinh yeu theo kitu
+0.219	0.145	0.565	tiEng set ai tinh, mdi gap da yeu; cing co thE vi gia dinh hosc nhan
+0.491	0.098	0.297	TRLING CHAD TU VI DAU SO -TUHOA PHAI

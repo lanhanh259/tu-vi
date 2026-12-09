@@ -1,0 +1,34 @@
+0.305	0.919	0.387	cá tinh mạnh mẽ, phần nhiều đêu là người có năng lực, hay chủ động
+0.305	0.901	0.387	lo lắng cho người khác, khiến người ta đễ này sinh lòng kính nễ.
+0.305	0.874	0.387	hoặc có cảm giác họ là người cao ngạo. Thể giới tỉnh cảm của người
+0.305	0.854	0.387	này, dủ giữa vợ chống không được vui vẻ, hạnh phúc, họ vẫn giữ nét
+0.305	0.833	0.387	mặt bình thường, không đề người ngoài biết chuyện. Vẽ nghề nghiệp
+0.303	0.811	0.390	thường thấy họ là bác sĩ, đạo diễn điện ảnh, giáo su, thây giáo, chủ
+0.303	0.790	0.390	nhiệm giáo vụ, tướng quân, kí giả, nghi sĩ dân biểu, ủy viên lập
+0.303	0.769	0.172	pháp, nhà tư vấn tâm lí, v.v....
+0.346	0.724	0.167	Người tọa mệnh ở cung Mùi:
+0.346	0.702	0.346	Phân nhiều có tính tinh quái dị, bảo thủ, thâm trấm, ý thức vẽ
+0.303	0.680	0.390	"cái tôi" khá mạnh, khô giao lưu, cũng khó tiếp nhận ý kiến của
+0.303	0.658	0.387	người khác, hay khoa trương để che gilu khuyết điểm của mình,
+0.303	0.636	0.400	hoặc trái tính trái nết. Về nghề nghiệp, thường thấy họ là chính trị -
+0.303	0.614	0.390	gia, nhân viên công vụ, nhà kinh tế học, thương nhân, chủ công ti
+0.303	0.591	0.210	hay cửa hiệu, chủ tiệm tạp hóa, v.v....
+0.346	0.549	0.172	Người tọa mệnh ở cung Thân:
+0.346	0.529	0.344	Phần lớn thuộc mẫu người rất tự tin, tự giữ ki luật, năng lực li
+0.303	0.503	0.387	luận cũng tốt, làm việc vững vàng, có tinh thần trách nhiệm, nhưng
+0.303	0.483	0.387	thường hay buôn rấu lo nghĩ, quả nửa trong số người mệnh ở cung
+0.303	0.461	0.387	vị này đều thuộc loại duy mì hoặc có tính cầu toàn. Về nghề nghiệp.
+0.303	0.441	0.387	thường thấy họ là nhà khoa học, chuyên viên nghiên cứu, thấm
+0.303	0.419	0.387	phán, luật sư, giáo su, tài xẽ, nhân viên y tế, nhân viên bảo hiểm, tác
+0.303	0.397	0.174	gia, nhà thầu công trình, v.v.....
+0.346	0.354	0.167	Người tọa mệnh ở cung Dậu:
+0.346	0.333	0.344	Dậu là thuộc kim, kim có tính "thu vào", cũng có tính quyết
+0.303	0.310	0.387	đoán, cho nên người lập mệnh ở cung vị này phần nhiều khá lạnh
+0.303	0.290	0.387	nhạt với danh lợi, bản thân rất biết tự tiết chế, khá khách quan, tâm
+0.303	0.268	0.387	cảnh bình tinh nhin đời với thái độ bằng quan, là người xem trọng
+0.303	0.246	0.387	kiên thực và chủ trọng nên tảng. Về nghề nghiệp, thường thấy họ là
+0.364	0.226	0.326	- giới tư pháp, nhân viên giáo chức, tổng biên tập, tác gia
+0.408	0.204	0.238	x gia, kẽ toán, nhân viên kiểm toán, v.v...
+0.408	0.162	0.108	mệnh ở cung Tuất:
+0.492	0.120	0.195	TRING CHÁU TỪ NT ĐẢU SỐ - TỪ HỘA PHẢI
+0.297	0.109	0.026	106

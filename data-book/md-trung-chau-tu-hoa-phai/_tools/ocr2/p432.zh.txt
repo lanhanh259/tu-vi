@@ -1,0 +1,37 @@
+0.310	0.916	0.382	bang Thai Am Hoa Quyin, cing khong gi0ng Thai Am Hoa Lic, hg
+0.313	0.894	0.377	o nhiet tinh ma khing muon ai biet. Nhung "tuong mao se hien ni
+0.313	0.875	0.374	hi chat thu sinh va co noi ham. Do Thai Am thay c6 duoc lurc t
+0.308	0.850	0.387	ding cia H6s Khoa mfk, khith thiy co ding chly hop li, nien Thai
+0.308	0.830	0.249	Am H6a Khoa la ngubi co tri tuf ving vang
+0.349	0.810	0.346	Bin chit "thien phi" cia Thui Am Bh on hoa, thuain tinh
+0.308	0.786	0.387	nhumg neu ban triu chox ngubi co Thai Am H6a Ki lai tur H6a QuyEn
+0.305	0.766	0.390	thi menh, thi co thf khong phai viy. phai col chimg du ho la no
+0.308	0.742	0.387	menh, ban cing khing chiu nGil Neu co thim bit ai sao ndo d6ng
+0.305	0.722	0.387	cung trong sfi chc sao nhur Kinh Duong, Di La, Hba Tinh, Linh Tinh，
+0.308	0.700	0.382	thi hung tinh se ndi lin. giling nhu set dinh, chi bi ming chiri m/
+0.313	0.678	0.154	ihong bi danh la may Lamn
+0.354	0.660	0.331	Vgubi Thai Am Hia KL c6 khi ning roi vio vue slu cias
+0.308	0.638	0.385	“thien Iich”. “Hoa Ki" La luc the ding "hoa thdy"： nfiu ban chit "thien
+0.308	0.614	0.385	pha" cia Thai Am Lh yin tinh, xem trong hinh tuong, thich thanih
+0.308	0.594	0.387	khiet; thi Thai Am H6a Ki cing gii cie tinh chit niy, cho nen thuing
+0.305	0.571	0.387	thiy ngubi nay An mlc chinh sE, phong thii doan trang, thodt tpc
+0.308	0.549	0.385	Nhung IGc Thhi Am H6a Ki thi minh o ckc cung Dfin, MSo, Thin, TL
+0.305	0.527	0.387	Ngo. neiu ban dft nhien dein viling nhi, hole noi Lam vife cia ho, ho sel
+0.305	0.503	0.344	holi nghi khong biet ban co mang dihn tai hoa gi cho ho khing！
+0.349	0.483	0.344	Thai Am thdry Lai H6e Ki Ih tuong Im triim va Lanh ling.
+0.305	0.460	0.387	Ngubi nhu viy di thi mfnh o cke cung TI, Hot, Tuat, Dfu, Thin，
+0.308	0.436	0.385	cing chi tlng them tinh khi difm tinh, than nhitn, ma khing chch
+0.305	0.416	0.387	nbo ting themn sur sau sic trong tim hin Cho nin ngoal trir chcy
+0.305	0.392	0.387	tuong co bin cia traing hop H6a Ki ［nim sinh） o cung minh, ngubi
+0.308	0.372	0.382	co Thai Am Hoa Ki thi minh phin nhitu cin c6 tam tinh Su siu，
+0.305	0.348	0.387	tinh khi khing khodng dat khing lac quan, bat cin nhin tinh, njng
+0.305	0.328	0.387	ling nghi ki nhieu mic cam tue ei, tinh nong niy, de xay ra tinh trang
+0.308	0.306	0.382	mau thuin tim li, con dh vi dinh kitih thitn Ich mi nhin cufe doi，
+0.305	0.283	0.387	nhin ngubi chung quanh bing miu ssc u am. Bat lujn nam menh
+0.305	0.261	0.387	hay ni menh, van tinh cam cia ho diu khong thuin loi toai g, khong
+0.305	0.241	0.387	binh yin hoa hop. Do rat cin su nhift tinh, nen thurong cam thay
+0.308	0.217	0.385	"thieu"， thjm chi lh cimn gike co don. Nhung ho lai de thanh nguot
+0.305	0.195	0.385	c6 khaiu tai gat ngubi, pham sai Lfm v tinh cim, hobc do phin dodn
+0.308	0.175	0.382	sai ISmn ma dau tur that bai, cho nin de co kitih giai tieu cuc, roi roi
+0.305	0.153	0.226	vio chi vong tuiin hoan ac tinh lin quin
+0.305	0.106	0.023	.2

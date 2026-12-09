@@ -1,0 +1,38 @@
+0.216	0.920	0.572	phiic, hotc dbi tuong Ia nguoi khong the noi li le, rat co chap..
+0.219	0.898	0.569	Nhimg loi oan traich nay nhat dinh se c6. Do dimg & lap truong khac
+0.216	0.875	0.572	nhau, cac tinh hudng ofn trach nhau li khong trdnh,durgc. O day,chi
+0.219	0.852	0.569	khuyen ngubi （nam hoiic nir） co gung phu the tp Hoa Ki trurde khi
+0.216	0.830	0.572	thanh than, truGc khi chon ban trai （hay ban gAi）， phai xem Jai tinh
+0.216	0.808	0.572	tinh cia minh, con phai binh tam tinh khi suy nghi ve dieu kien cia
+0.216	0.787	0.572	ban than trong chuyin thanh than:cang can phai quan sat tinh khi
+0.216	0.765	0.572	cia dsi tuong. Ntu khong. di tur tim phien phirc, ma con co.the vi
+0.216	0.742	0.572	hon nhan ma xay ra chuyen dang.tie, t6n hai ngubi mi bat Igi cho
+0.219	0.720	0.569	minh. NEu dieu chinh dugc cd tinh cia ban than, thuc hien moi no
+0.216	0.698	0.357	Iuc, nghy sau tit nhien se dupc hanh phic！
+0.271	0.677	0.498	Duti day la chcg tuong co bin cia cung phu the twr Hoa Ki：
+0.271	0.653	0.517	（1） Thurde khi thanh than, cinh ngo gip phai ve tinh cim.cia
+0.216	0.632	0.569	menh tgo khong duge thuin loi，. clng co the xdy ra tinh trang ben be
+0.216	0.612	0.569	trai gii gino du rat lau, nhumg chee kip noi den chuy en hon nhan thi
+0.216	0.587	0.561	di chia tay. Cho nin hon nhin cia.menh tgo rit co the se din muyon.
+0.275	0.565	0.513	（2） Lic hon nhin xdy ra xung dit, tqo thinh nhimg chuyfn
+0.216	0.545	0.569	khong vui gitra hai nguoi, nhst dinh khong phai do mot minh nguol
+0.216	0.520	0.569	phoi ngau giy ra. Boi vi trong cung phu the caa menh too da ton tai
+0.216	0.498	0.569	hoin canh "bit loi" doi voi nguoi phdi ngihu, cho nen trude khi trdich
+0.216	0.475	0.572	ddi phuong, mfnh tao phai tur kiim thdo ban thin xem c6.phgm sal
+0.216	0.452	0.375	Im gi khong viy moi la phurong thic hop Ii.
+0.271	0.430	0.513	（3） Ngubi phoi ngiu la ngubi hay ghen, se co tam li phong ve
+0.216	0.408	0.572	qus dang, hojc reu roo bin than phai chiu dy khic, di menh tao chi
+0.216	0.385	0.572	vo tinh pham sai Fam, hofc to ra co thien y nhung thitfu khdo leo, diu
+0.216	0.363	0.569	c the khien ngubi phoi ngiu hieu Jam thinh ac g nen co phin img
+0.216	0.340	0.112	khong ddng.
+0.271	0.318	0.517	（4） Vi hoan canh khien nhu viy, se tim cho nguori phoi nghu
+0.212	0.297	0.572	nay sinh nghi ngo, cing kh6 mi c hanh phic that su, ma nhing
+0.212	0.275	0.572	tinh hudng niy cing co the la do khi truong cia hon nhin tgo ra.
+0.212	0.250	0.572	Duong nhien, neu muon quy trach nhiem, thi menh tao phai xem lai
+0.212	0.228	0.572	bin than minh trudc, ma khong nen mang het loi fam d6 len dau doi
+0.212	0.207	0.082	phuong.
+0.264	0.185	0.524	（5） Cung phu the Hoa Ki ［nam sinh］ la chu ve "yeu cang sau
+0.212	0.162	0.572	dam thi trach moe cang nhieu"， cing chi ve gia the cia ngubi phoi
+0.212	0.142	0.572	ngiu khong tot bing menh tao. con co diem kit hon muon. Nhumg
+0.212	0.095	0.152	KHAN THJEN BI AGHI
+0.747	0.088	0.030	S05

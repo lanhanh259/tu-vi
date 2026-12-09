@@ -1,0 +1,38 @@
+0.138	0.936	0.717	ban be tuy nhieu, nhumg ket oan cung nhieu; s6 nguoi duoi quyen
+0.136	0.915	0.608	Iuru dong kha lim, va thurong mang trong long su bat man.
+0.214	0.892	0.641	Lay tinh chat cua sat tinh de phan biet. Kinh Duong va Ba La
+0.136	0.871	0.719	ding do, thong thuong chi ve bi ban be hoac nguai dudi quyen lam
+0.133	0.847	0.721	lien luy: gap them Thien Hinh, chu ve bi ham hai. Hoa Tinl va Linh
+0.136	0.826	0.721	Tinh dong do, chu ve co nhieu tranh doat; neu Thien Co Hoa Loc thi
+0.136	0.803	0.719	vi tien ma xay ra tranh doat. Gap Dia Khong. Dia Kiep, Dai Hao, chi
+0.133	0.781	0.723	vE vi theo ban ma pha tai, hoic vi thay doi ngudi duroi quyen ma hao
+0.133	0.759	0.532	ton tien bac, hoac vi tranh chap ma pha tan hao tai.
+0.207	0.736	0.647	Thien Co Hoa Loc gip sat tinh, chu ve vi ban ma hao tan tien
+0.133	0.714	0.721	bac; co them Hoa Ki, Thien Hinh hoi hop, chu va co tranh chap, kien
+0.133	0.692	0.419	tung voi ban be hoac nguoi duoi quyan.
+0.205	0.669	0.649	"'Thien Co, Thai Am" dong do, nEu nhap mieu thi giao du
+0.133	0.646	0.721	rong; neu lac ham thi de phong ban be hoac nguoi dudi quyen am
+0.133	0.624	0.723	muru. Neu gap Thien Dong Hoa Loc, chu ve co nhieu nguoi durdi
+0.133	0.602	0.723	quyEn. Cung giao hiru dong thoi gip them sat tinh thi nen de phong
+0.133	0.578	0.723	ngudi duai quyen xam pham: gip them Thien Hinh, chi vE bi thuoc
+0.131	0.556	0.175	cap lam lien luy.
+0.205	0.534	0.649	"'Thien Co, Cu Mon"ding do, trong cac tinh hinh thong
+0.131	0.512	0.723	thuomg chi ve co dieu tieng thi phi voi ban be mot cach va vi, hoac
+0.133	0.489	0.723	di co long khoan hau nhung van bi nguoi dudi quyan oan trach，
+0.131	0.465	0.723	cing chu ve giao du voi nhirng nguoi soc noi, khong thiet thuc.Cu
+0.131	0.443	0.723	Mon Hoa Ki, cang khong nen gip Thien Hinh, neu gip thi vi tranh
+0.131	0.421	0.723	chap ma dan den dieu tieng hay pham phap; gip sat tinh Kinh
+0.133	0.398	0.721	Duong. Da La chi ve bi lien luy, tranh cai 6n ao: gip Hba Tinh, Linh
+0.133	0.376	0.721	Tinh chi ve bi ham hai: gip Dia Khong. Pia Kiep, chi ve vi tranh
+0.133	0.353	0.261	hon thua hao ma pha tai.
+0.205	0.331	0.651	"'Thien Co, Thien Luong" dong do, chi vE co the ket giao voi
+0.133	0.309	0.721	ban be hiru ich, ban be t6t, nhumg quan he hiru nghi khong lau dai.
+0.133	0.286	0.723	Neu gip sao cat thi dugc ban be tro luc, hoac chi ve nguoi duoi
+0.133	0.264	0.721	quyEn co tinh thang than, nhumg van luon thay dbi thupc cap. Vi vay
+0.133	0.241	0.721	neu cung giao hiru gap Thien Co va Thien Luong dong do, can phai
+0.133	0.219	0.721	kheo leo xir sur voi ngudi dudi quyan, moi co the xoay chuyen van
+0.135	0.196	0.717	the tien thien. Neu menh co Loc T6n d6ng do thi nen chi y dieu
+0.133	0.174	0.721	chinh cach dai ngo thupc caip. Cap cac sao sat, ki, hinh, thi vi ban be
+0.136	0.152	0.717	hoac nguoi dubi quyEn ma bi lien luy, hoac dan deh pham phap; neu
+0.136	0.103	0.035	332
+0.472	0.111	0.382	TRUNG CHAL TU VI DAUI SO-TAM HOP PHAI

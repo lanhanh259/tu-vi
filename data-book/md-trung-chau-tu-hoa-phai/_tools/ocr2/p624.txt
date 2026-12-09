@@ -1,0 +1,34 @@
+0.349	0.919	0.167	Cung điên trạch có Hóa Lộc:
+0.349	0.896	0.346	Phân nhiều người này sinh ra trong gia đình giảu có, sống
+0.308	0.874	0.131	cuộc sông sung sướng.
+0.349	0.832	0.185	Cung điền trạch có Hóa Quyền:
+0.349	0.808	0.346	Phần nhiều người nảy xuất thân từ gia đình giảu có, nhưng
+0.308	0.788	0.387	không có số tốt tối ngày đi chơi, mà phải lo liệu việc kinh doanh làm
+0.308	0.764	0.387	ăn của gia đình dưới sự giảm sát của cha mẹ, còn vất vả hơn đi làm ở
+0.308	0.742	0.387	bên ngoài, thậm chí ngay cả quyền lọi nghi phép cũng không có.
+0.308	0.722	0.387	điều tốt duy nhất là không phải lo miễng in. Ngoài ra, còn một khả
+0.308	0.700	0.346	năng khác là mệnh tạo có mạng nhỏ bãt động sản mà phát tài.
+0.349	0.657	0.162	Cung huynh đệ có Hóa Lộc:
+0.349	0.635	0.346	Cung huynh đệ được coi là "kho tiên", cùng là cung chủ vẽ
+0.308	0.611	0.387	giá trị bất động sản và giữ gin tiên. Vì vậy, người cung huynh đệ có
+0.308	0.591	0.387	Hóa Lộc trời sinh có nhiều co hội phát tải hơn người khác, bit kẽ ở
+0.308	0.569	0.387	trong tinh hình rõi ren thể nảo họ cũng có tải vận cực tốt. Vì cung
+0.308	0.545	0.387	huynh để là cung chủ về anh em, bạn bè, nên nó cũng ngâm bảo có
+0.308	0.524	0.387	thể nhỏ có anh em hoặc bạn bè trọ giúp mà phát tài, ít nhất thì lúc ở
+0.308	0.502	0.387	trong nghịch cảnh cũng sẽ có người ra mặt trọ giúp, làm tiêu tai giải
+0.308	0.480	0.028	nạn.
+0.349	0.436	0.179	Cung huynh độ có Hóa Quyền:
+0.349	0.416	0.346	Đây là một loại cách cục "hoạnh phát", một thời kì nào đó
+0.308	0.391	0.387	trong cuộc đời bỏng nhiên vận xấu chạy mữt, chỉ trong một đêm họ
+0.308	0.370	0.387	đột ngột có giá hơn gấp trăm lân, mà loại hoạnh phát này thường
+0.308	0.350	0.387	thường xuất phát từ "loạn thể xuất anh hùng", nhất là trường hợp
+0.308	0.328	0.387	đông cung với "Sát Phá Tham" thì càng ứng. Đương nhiên, đông
+0.308	0.306	0.387	thời cũng ngâm báo mệnh tạo có anh em bạn bè trợ giúp, chó không
+0.308	0.285	0.205	phải chỉ dựa vào sức của một người.
+0.349	0.242	0.346	Đương nhiên, các tố hợp phát tải không chỉ có mãy loại kế
+0.308	0.221	0.387	trên. Nếu xem xét hiện tượng phí hóa để luận đoán thì cảng chính
+0.308	0.199	0.385	xác hơn, cũng có thể vi từ hóa khác mà bị phá cách, hoặc vì chính
+0.308	0.178	0.385	tinh khác nhau trong cung mà có sự khác biệt. Nhưng bất kẽ thế nào.
+0.308	0.158	0.385	có mạng phát tài còn phải có sự nỗ lực tương đương mới được (ví dụ
+0.308	0.111	0.023	624
+0.497	0.116	0.192	TRENG CHẶT TỊ VỊ ĐẢN SỐ . TẾ HÒA PHẢI

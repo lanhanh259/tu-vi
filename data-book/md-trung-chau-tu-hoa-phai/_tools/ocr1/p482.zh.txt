@@ -1,0 +1,37 @@
+0.212	0.918	0.572	nnieu luan thuat thanh hai dang, hoac noi khong dau vao dau. Luc
+0.212	0.897	0.576	luan giai truong hop hai sao nay toa lac tai cung thien di. phai hieu
+0.216	0.873	0.572	ro hai sao "Vu Khic, Thien Tuong"， ngoai ra con phai nho dinh
+0.216	0.852	0.572	nghia cia cung thien di la muc tieu doi nguoi, la cai nhin ve turong
+0.216	0.830	0.569	lai cia menh tao: cho nen， “va Khic, Thien Tuomg" la hai muc tieu，
+0.216	0.807	0.572	hay noi ding hon, day Ia muc tieu phic hop "Vi Khic, Thien
+0.216	0.783	0.071	Tuong
+0.275	0.762	0.513	Trong vi du nay, cung minh Ia Pha Quin toa thi, ngi hanh
+0.216	0.742	0.572	cia no thudc thiy. la da co yfu t5 khong on dinh trong d6. Lly Pha
+0.216	0.717	0.572	Quin thiy de noi, d doi cung la Vi Khiic kim, la co tinh on dinh dai
+0.216	0.697	0.572	nhau voi Pha Quan Quy thdy: Thien Tuing Ia Nham thiy thude
+0.216	0.675	0.572	durong Va Khdc kim lal c the sinh Thien Tuong thiy （Va Khie Tan
+0.219	0.652	0.565	kim sinh Thien Tuing Nham thiy. la am duong htu tinh tuong
+0.219	0.630	0.565	sinh）， cho nen, quy hoach cta menh tgo d5i vbil tien do la ning cao
+0.216	0.608	0.539	tinh cach vi hoin canh sinh truong nhdm muc tieu ma tien toi...
+0.279	0.585	0.506	Lai vi du neu cung thien di thfy Tir Vi, thong thuing ngudl
+0.219	0.563	0.565	ta si doin ring "xust ngoai se gip quy nhan"， thuc ro phai luan gitl
+0.216	0.542	0.572	Ia "menh tao cb chi Ion" moi ding. Lie Tir Vi doc thd cung thien di
+0.216	0.517	0.572	• Ti hokc Nge, se y theo thudc tinh nga hanh cia cung vi mh sin
+0.216	0.497	0.572	sinh do kho d& khsc nthau Jic thuc hien tam nguyen （nga hanh cia
+0.216	0.475	0.572	Ti Vi thude tho）. Lal vi du. Dia Kitp hole Dla Khong dong cung voi
+0.216	0.452	0.572	Tir Vi. do lh co tam chi gud In mni thanh mo Ho, Cung thien di gip
+0.216	0.430	0.572	Cht tinh khong phai li gip quy nhan: vi neu cung niy co guy nhan
+0.216	0.408	0.572	ttEu nhin: viy, nhan vit trong cung no bde Ia ai? Dudi day ta luin
+0.216	0.385	0.572	thiust trvong hop cung Ihien di co sao A H6a Khon ［nim sinh］ tu
+0.216	0.365	0.275	Hoa Lo, df ban doc thiam khio.
+0.271	0.322	0.517	（1） Cung thien di co Hoa Khoa Inam sinh］ tur Hoa Loc, truong
+0.216	0.298	0.506	hop Hoa Loc va Hoa Ki Inam sinh］ o vi tri khong thich ding：
+0.271	0.277	0.517	•Nguyen vong c tinh li tuing va bn dinh, se khong bi tfen
+0.216	0.257	0.572	bac, duc tinh, xa howa, phi hoa gis tao.. dimn du ma tieu ma chi
+0.216	0.232	0.071	hurong
+0.268	0.210	0.520	• Hoa Khoa la luc tic dong bio v8, la danh vong danh vi.
+0.219	0.188	0.565	thinh turu... thim chi con ln co hoi hay nguydn vong hoc tap; vitu
+0.219	0.168	0.565	H6a Loc khong thich dang mi bi pha hong, cho nen, danh vong cia
+0.216	0.147	0.361	minh tao co the bi mat sach, hoje se bo hoc.
+0.216	0.102	0.152	KHAN THIEN BI SGIT
+0.747	0.095	0.033	483

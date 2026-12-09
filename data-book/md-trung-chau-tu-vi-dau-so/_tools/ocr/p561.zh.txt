@@ -1,0 +1,54 @@
+0.197	0.939	0.117	-Chi giai：
+0.199	0.913	0.653	Hoa Ki BAp sat tnh moi ding. NEu hoi Thai Am Hoa Ki, chi
+0.125	0.894	0.476	em dau nhieu chuyen thi phi. （Xem hinh 201）
+0.127	0.852	0.084	PHUC DUC
+0.275	0.855	0.136	TI DIEN TRACH
+0.446	0.853	0.140	NGO SVNGHIEP
+0.626	0.850	0.131	MUI GIAO HCU
+0.127	0.839	0.101	Thitn Phi hinh
+0.308	0.841	0.111	Thitn Ddng hdm
+0.493	0.841	0.099	Vo Khdcmitu
+0.793	0.847	0.055	THAN
+0.308	0.830	0.123	Thai Am ham （Ki）
+0.493	0.828	0.115	Tham Lang mifu
+0.308	0.819	0.064	Hoa Tinh
+0.125	0.783	0.078	FHUMAU
+0.292	0.781	0.464	'Sinh gid MiBo, ngay 25, thdng S, nam AL （Ti. THIEN DI
+0.805	0.781	0.045	DAU
+0.127	0.770	0.080	Kinh Duemg
+0.308	0.766	0.089	Dau, Sinu）
+0.676	0.770	0.121	Thitn Tutng ham
+0.308	0.749	0.361	Thai Duomg. Cu Mon Bap sat tinh, hdi hop
+0.308	0.735	0.177	vdi Thai Am Hba Ki
+0.300	0.720	0.325	1Chi ve chi cm dau nhieu chuyen thi phi
+0.129	0.711	0.051	MENH
+0.676	0.714	0.076	TAT ACH
+0.795	0.712	0.055	TUAT
+0.127	0.699	0.111	Lem Trink nhon
+0.678	0.701	0.105	Thien Cemiku
+0.127	0.686	0.107	PaA Quln wnmg
+0.678	0.688	0.131	Thien Luong nemkR
+0.127	0.676	0.055	Loe Tbn
+0.127	0.642	0.082	HUYNH DE
+0.261	0.645	0.119	DAN PHU THE
+0.450	0.648	0.101	SU|TUNG
+0.649	0.645	0.111	TI TAI BACH
+0.813	0.644	0.035	HOI
+0.452	0.568	0.076	H.201
+0.195	0.519	0.162	-Nguyen van：
+0.203	0.496	0.214	巨门子女，损后方招.
+0.197	0.474	0.384	Cu Mon tie nin, ton hau phuromg chieu.
+0.195	0.450	0.148	-Dich nghia：
+0.199	0.429	0.582	Cu Man d cung tir ni, het ton thuong thi lai chu6c va.
+0.197	0.403	0.119	-Chigiai：
+0.201	0.383	0.660	GAp cac sao sat, ki moi ding: neu khong, tuy c6 con ma nhur
+0.129	0.357	0.144	khong co con.
+0.197	0.309	0.160	-Nguyen vin：
+0.207	0.288	0.175	巨门四煞陷而凶.
+0.203	0.265	0.300	Cy Mon tir sat ham nhi hung.
+0.201	0.241	0.144	- Dich nghia：
+0.203	0.219	0.379	Cu M6n, tir sat tinh ham ma hung.
+0.201	0.193	0.117	-Chi giai：
+0.205	0.174	0.498	Cu Mon & hai cung Thin hoic Tuat la lac ham.
+0.475	0.097	0.393	TRUNG CHAU TU VI BAU SO -TAM HOP PHAI
+0.131	0.085	0.045	sa

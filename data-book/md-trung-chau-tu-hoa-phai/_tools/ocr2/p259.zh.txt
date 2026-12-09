@@ -1,0 +1,34 @@
+0.349	0.906	0.349	La ngubi c6 li tuing, c6 chi huing, c6 tham vong, tinh than
+0.310	0.884	0.387	toan tinh cho tuong lai cia ho cing khs mgnh. Ho khong phsi la loai
+0.308	0.862	0.390	ngubi nong long mudn thinh cing hay chi thiy chi loi trudc mat; cho
+0.308	0.840	0.390	nen ngubi co minh cach niy nifu chiu dumg duye gian kh6, si so co
+0.308	0.818	0.144	hoi thanh tuu hon ngubi
+0.349	0.776	0.310	Cung thien di thiy Thien Phi holc s6 hop Thien Phi：
+0.349	0.753	0.346	Ytuong cia Thitn Pha lh dat dai, ngvbl co mnenh cach niy se
+0.308	0.732	0.390	tranh thd tai phd de gilu co va cufe sling an nhin, cang se boi
+0.308	0.712	0.390	duong bdin thin co tiim nhin ring Kim vi long bao dung. Do Thien
+0.308	0.690	0.387	Phi thuoc th6, d6 Ih tinh chat ving ving trim tinh, cho nen ngvotl
+0.308	0.668	0.390	cung thien di toa Thitn Ihu hofc tinh he Thien Phd, mot khi d5 ha
+0.308	0.646	0.390	quyet tam se khong nubt Ioi. Nol mdt cach khkc, mot doi it co thoi
+0.308	0.625	0.097	gian thanh nhan.
+0.349	0.582	0.295	Cung thien di thay Thien Co holc t6 hop Thien Co
+0.351	0.564	0.344	*Tri tue vi bifu hien bin thin" lh muc tieu theo du&i cia
+0.308	0.537	0.387	nguol nay. Nhumng trong qud trinh theo dudi thuring co khd ning &bpl
+0.308	0.517	0.387	iro ngal, that Iot, hosc thit bat mol bubr di tren con duing cufe dot.
+0.308	0.497	0.387	deu la moe su Iua chon theo nitm thifn hay diu co Jpi ifc trubc mfe.
+0.308	0.473	0.387	Do Thien Co kong phai he dua tay ra lh ndm co hol, cho nen niu
+0.305	0.451	0.392	nguoi co menh cich ndy mucn thanh cong, thuing thuong phai tras
+0.305	0.431	0.210	qua mot thoi gian dai chiu thir thich
+0.349	0.387	0.331	Cung thien di thay Thai Duong holc t6 hop Thai Duong：
+0.346	0.365	0.349	La mft ngubi subt doi theo dudi sur nghitp, theo duoi ten d6.
+0.305	0.345	0.390	cing theo dusi anh duong quang, co cai nhin lac quan huring den
+0.305	0.322	0.390	viin canh turong lai. Di ch tinh cia duong sur li khiem t6in, trsim Gn，
+0.308	0.300	0.387	tham chi la huing noi nhung luon tin tam tin luc theo duoi li
+0.308	0.278	0.387	uong: Nguo: co menh cach nay. mot doi dupc huong rat nhifu phuc
+0.305	0.256	0.310	Sim cia cha, nhumg quan he giira cha con co su xa cich
+0.346	0.214	0.292	Cung thien di thay Thai Am hosc t6 hop Thai Am：
+0.346	0.190	0.349	Nguoi co minh cach nay rat co hing thi va thich hoc hoil
+0.305	0.168	0.390	nighien cinu duoe lich sir vin vat. thi thu hoa giting nhu cinh sing
+0.305	0.150	0.387	nii tuoi dep di co trong diu, khong nhat thiet phai bo ra thoi gian ai
+0.305	0.103	0.079	THIEN COLEAN
+0.669	0.096	0.021	259

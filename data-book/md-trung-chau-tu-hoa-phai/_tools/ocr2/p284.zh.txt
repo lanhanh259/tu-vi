@@ -1,0 +1,35 @@
+0.305	0.919	0.392	va mot s6 tai sin oo gia tri: con dang o trong vin suy, nha co the bi
+0.305	0.897	0.390	nitm phong nhung se keo dai, ngubi cing khing bi dusi ra, vin
+0.305	0.875	0.387	duroc d trong nha, vi nha ching ai hoi mua hoke chura phat mai dupc.
+0.346	0.854	0.349	Can cung dien trach phi hoa nhip cung tie na, mh cung tir nc
+0.308	0.832	0.385	lai co ti hoa ［nim sinhl, diy la chi ve co dao hoa. Lai gia thiet carl
+0.305	0.811	0.387	cung tir nir phi hoa nhip cung din trech, ma cung difn trgch lai c
+0.305	0.788	0.390	t hoa Inam sinh］， cing la chi vE co dio hoa; nhung trong do c6 the
+0.305	0.766	0.390	phan biet doi tuong Cho hoa Lh nguoi ds ket hie hay chura ket hon.
+0.305	0.747	0.392	Con phi tir hoa khic nhau se chi vE hinh thirc 4bo hoa khic nhau
+0.305	0.726	0.233	（ching ta se tro lai dE thi niy onoti khkc）.
+0.346	0.665	0.349	Cung tit ach giing nhur chli hG rit sau, sdu khing the do
+0.305	0.643	0.390	duoc. Nhung xem xet tir cung difn trach lai c6 thf mo ra nhimg difu
+0.305	0.620	0.390	thain bi in chira trong cung tat Ach. Nfu chc ban vi cai ten "tit ach
+0.305	0.599	0.390	roi ding clc sao toa thi trong cung chi de lufn dodn vE benh tit, th
+0.305	0.577	0.390	qus don gidn, day khong phii lh cinh gioil cao cia Ti Vi Diiu S5. Vi
+0.305	0.554	0.390	chc sao trong cung nly kidng chil bifu trung cho benh tat trong.co
+0.305	0.534	0.390	the, ma con ding de xem IQ va nhimg gi chit chia o noi siu thim
+0.308	0.513	0.387	nhat trong tam hon）. nhung di c6 tin ll "tit ach'， thi nhat dinh cung
+0.308	0.492	0.162	nay c6 lien quan toi benh aie
+0.308	0.446	0.387	qun ndo trong co the, thjm chi xem co phii ding diin phiu thuft
+0.305	0.423	0.390	hayy khing: nhumng ding thoi cing co the cln ci mit s6 sao toa thi
+0.308	0.402	0.387	cung ditn trach dE gisi doin ding tu duy chinh trong dsu cia menh
+0.308	0.380	0.385	too, th.am chi phin biet menh tao lh “nguoi toe hay “ngubi xsu
+0.308	0.360	0.387	Tuy long ngwbi kh6 doin, nhumg 15 su Hi Di Trin Doan di de Iai cho
+0.308	0.337	0.387	ching ta mot phuong phip phin tich nhin tam rat tinh le, do la
+0.308	0.315	0.387	phin tich tie gbe di cung difn trach. Vi cung dien trach la cung vi tal
+0.308	0.295	0.387	bach cia cung tst ich, nie la cia ngo cia tit ach Neu ding nir hba del
+0.308	0.273	0.387	luin giai benh tit vay truing hop xust hitn "H6a Ki" la chi vE mdc
+0.308	0.253	0.387	benh man tinh, nguyen nhin giy ra benh rat mi mb, vi nhan 15lim
+0.308	0.231	0.387	cho co the khong khbe manh lunu chuyin trong co the. H6a Ki thubs
+0.308	0.205	0.387	thdiy. con chi vE miu mo khing ri, nhur beinh u xo, ung thur, benh he
+0.308	0.187	0.387	mien dich hodc cac benh hitm thiy khsc...thim chi la benh tinh
+0.308	0.165	0.223	than, dEu co the tim hieu tir sao H6a Ki
+0.308	0.113	0.021	284
+0.497	0.120	0.195	TRINC CHAUTU MTDANSO.TTHOAPRAH

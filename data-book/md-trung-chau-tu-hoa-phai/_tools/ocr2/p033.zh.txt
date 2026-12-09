@@ -1,0 +1,37 @@
+0.305	0.918	0.387	chi the cia menh tao, roi ap dung nguyin thc "nhat luc cing ting：，
+0.308	0.897	0.385	sau khi nhip vio 12 cung de chis ra "ngi cung' va "tha cung'， Iiy
+0.308	0.875	0.385	cung menh la cung "1". cung "6" cia n6 la cung tit ach, roi lsy cung
+0.308	0.854	0.385	tsit sich la "J"'， cung "6' cis no lh cung phic dirc （tike cung "117）： ka
+0.310	0.832	0.382	1eh, lsy cung tai bach （"57） Bh "1'.cung "6' cia n6 la cung difn trach
+0.308	0.811	0.385	（nic cung "10r）： sau cing cung quan Ife la "9'. Neu Iay "nhat luc
+0.308	0.788	0.382	cong ting" dE suy ra chc cung thi ds vupt qud 12 cung. cho nir
+0.308	0.768	0.385	khong lift ke ra day. Tom Iai dua vho nguyin the "nhit luc ofng
+0.308	0.746	0.385	tong' dE tinh ra cic cung tam phuong mfnh, thi, quan thi g5m cor
+0.308	0.724	0.385	cung menh, cung tit ich, cung phic dic, cung tli bach, cung dien
+0.305	0.702	0.387	trach, cung quan Ioc, trong Bkc phai Diu S goi lh "ngi cung" hose
+0.308	0.680	0.087	"sdu cung ndi，
+0.346	0.658	0.344	Fhuong Ngogi Nhin （Ting Qufk Hing） cia Ha Lyc phai ly
+0.305	0.638	0.387	cung minh, cung huynh de, cung thi bach, cung tt ach, cung quan
+0.308	0.616	0.385	Ioc, cung difn trach （tire "1'. 2， "5.6 3. "107 dinh lh "ngi
+0.308	0.596	0.385	cung". Trong d6 c6 cho khic bift voi ngwbi khic, ri mang chc cung
+0.305	0.572	0.387	tam phuong mfnh, tai, quan dya vbo nguytn thkc “nhat luc ong
+0.308	0.551	0.385	tong"， diu chia ra liy cung thi "6, hikc minh -2你t,thi - difn, quan
+0.323	0.529	0.041	huynh.
+0.346	0.507	0.341	Bay gio ching ta bin din viin de "tai sao cdc cung vi"1”"， “5"
+0.308	0.487	0.385	“9"， “10 1h cung s5 sinh Y, cing khong phai nhur tic gis cia Cin
+0.308	0.463	0.382	Thien phi tinh liy "tu thin cung' goi la -cung s6 sinh"， VE lf luin）
+0.308	0.439	0.385	ching ta phii xem Iai “s6 cia Ha D5 , skch Dich hpe khll mong
+0.308	0.419	0.385	易榮存業 noi： "Thien nhat sinh thuj. dia luc duoc thinh, dia nhi sinh
+0.308	0.396	0.385	hod, thien that duoc thinh, thitn tam sinh mnbe, dja bat dupc thinh.，
+0.308	0.374	0.385	dija td sinh kim, thien airu duoc thinh, thitn ngii sinh th6, dia thbp
+0.308	0.350	0.385	duroc thanh. S6 cia Ha D6 liy s6 sinh Lam chi, s6 sinh la 1,2,3, 4, 5，
+0.305	0.328	0.387	thGing Linh s6 thanh 1a 6, 7, 8. 9, 10, s6 sinh o trong （noi）. s5 thanh d
+0.305	0.306	0.387	ngodi （ngopi）， trong Ia chi, ngoai la khach, Ie va chin hop Iai sinh ra
+0.305	0.286	0.387	ngi hinh vay."（天一生水，地六成之地二生火天七成之 天三生木
+0.308	0.264	0.385	地八成之，地四全会，天九成之，天五金业，地十咸之，河圃之數以生歡商主
+0.308	0.244	0.385	以生數一二三四五，競奉成數六七八九十，立數居於肉，成數成於外，中才為三
+0.308	0.221	0.385	外老药家，奇與偶合，五行生择.Thim nhll sinh taj, din ige thinh chi, din
+0.308	0.199	0.385	mhi sinh hod, thien thll thinb chi, thibn tam sinh mfe, din bdt thanh chi, dio
+0.308	0.177	0.385	tir sinh kim, thitn cinu thinh ci, thitn ngit sioh ths, din thip thanh chi. Ha
+0.308	0.157	0.385	DS chi so ai sinh sff sr chil, ar sinh s5 mhit nif beme ti ngit, thting sull
+0.305	0.113	0.077	THIENCOLFSN

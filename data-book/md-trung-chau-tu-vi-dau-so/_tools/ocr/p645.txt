@@ -1,0 +1,35 @@
+0.207	0.932	0.645	Tiết này sẽ bàn về điêm sau cùng, mục đích là để tạo hứng
+0.137	0.912	0.714	thú cho bạn đọc. Bởi vì có rất nhiều người sau khi đọc rất nhiều sách
+0.137	0.893	0.460	Đầu Số vẫn không luận đoán được tinh bàn.
+0.205	0.845	0.621	(1) Trước tiên xem cung phụ mẫu, rồi xem cung điển trạch
+0.205	0.822	0.648	Từ cung phụ mẫu và điền trạch, bạn có thể luận đoán xuất
+0.133	0.799	0.720	thân của người đó, và mức độ được hưởng sự che chở của cha mẹ.
+0.135	0.775	0.717	Như vậy, đến khi quan sát cung mệnh mới có thể quyết định người
+0.133	0.753	0.713	này thích nghi với vận thế sáng lập sự nghiệp, "tay trắng làm nên"
+0.133	0.732	0.571	hay là thích nghi với vận thế giữ gìn, bảo thú cái đã có.
+0.203	0.707	0.650	Điểm này rất trọng yếu, bởi vì, giả dụ một người có cung phụ
+0.133	0.685	0.719	mẫu và cung điền trạch đều rất tốt, nhưng khi trong tinh bàn lại hiện
+0.131	0.663	0.721	rô vận trình "tay trắng làm nên", điều này chứng minh gia đình của
+0.131	0.639	0.721	người này rất có thể xảy ra một lần suy sụp. Ngược lại, nếu cung phụ
+0.133	0.617	0.719	mẫu và cung điền trạch của người đó đều xấu, liên tiếp hai ba vận
+0.133	0.594	0.719	trình đều có tính bảo thủ, không có sự đột phá, thì rất khó luận đoán
+0.131	0.570	0.532	người này có cơ hội tốt để xoay chuyển hoàn cảnh.
+0.201	0.526	0.569	(2) Đồng thời quan sát cung mệnh và cung phúc đức
+0.201	0.502	0.651	Thông thường, sao hiển thị ở "tam phương tứ chính" của
+0.131	0.480	0.723	cung mệnh, là vận trình khá thực chất, như hưởng thụ vật chất, tài
+0.131	0.457	0.723	phú nhiều ít, sự nghiệp thuận lợi hay trở ngại. Còn sự hiển thị ở
+0.129	0.435	0.725	"tam phương tử chính" của cung phúc đức là hưởng thụ về hoạt
+0.131	0.411	0.452	động tinh thần và tư tưởng của một người.
+0.203	0.389	0.649	Nếu tính chất của hai cung vị đều tốt, người này đương nhiên
+0.131	0.366	0.721	chẳng có gì bất lợi, hơn nữa còn có thể luận, nhất định họ có một gia
+0.131	0.343	0.725	đình tốt; trái lại, nếu cung mệnh rất tốt, nhưng cung phúc đức lại khá
+0.129	0.320	0.727	tệ, như vậy cần phải chú ý, hôn nhân của họ có thể không như ý; hay
+0.131	0.297	0.721	có khả năng họ chỉ dựa vào may mắn mà giàu có, nên sự hưởng thụ
+0.131	0.274	0.721	tinh thần của họ chẳng cao thượng; hoặc cảnh ngộ của người đó tuy
+0.131	0.250	0.384	khá tốt, nhưng bị bệnh tật đeo đằng.
+0.203	0.206	0.652	(3) Căn cứ vào sự quan sát hai hạng mục trên để tìm ra cung
+0.131	0.181	0.363	nào có điểm đặc biệt đáng chú ý
+0.205	0.161	0.648	Nếu nghi ngờ người đó hôn nhân bất lợi, thì cần phải kiểm
+0.133	0.138	0.724	tra cung phu thê; nghi ngờ người đó mắc bệnh mạn tính khó khỏi, thì
+0.473	0.098	0.382	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.133	0.089	0.035	650

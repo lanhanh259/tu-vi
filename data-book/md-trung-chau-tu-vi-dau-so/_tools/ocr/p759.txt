@@ -1,0 +1,48 @@
+0.160	0.932	0.045	MANA
+0.659	0.932	0.035	MUX
+0.694	0.932	0.105	HÊN TRACH
+0.828	0.934	0.043	THẤN
+0.522	0.919	0.092	Thede Masi an
+0.702	0.921	0.090	T (V AA
+0.702	0.909	0.086	TAM Áa ANd
+0.172	0.864	0.057	+ 1 9 8
+0.696	0.866	0.092	S' NGHIỆP
+0.836	0.866	0.037	DAL
+0.168	0.853	0.083	s Mag L
+0.698	0.853	0.070	Te li Adel
+0.698	0.841	0.166	Them Lang tone rOento:
+0.285	0.799	0.047	MA.S!
+0.694	0.799	0.087	GIAO NỘI
+0.825	0.799	0.043	TI:4T
+0.694	0.785	0.090	Cy Min bam
+0.146	0.732	0.053	MI'NE
+0.283	0.729	0.031	DÂN
+0.328	0.729	0.076	TÁI BẠCH
+0.507	0.728	0.070	TAT ACT
+0.665	0.730	0.021	T1
+0.686	0.730	0.080	THIỆN ĐẠ
+0.146	0.717	0.090	M dbtd pe
+0.513	0.717	0.111	Thete Loong wn
+0.694	0.716	0.125	Thin Toong Aas
+0.456	0.654	0.084	H. 324
+0.211	0.609	0.415	7. THÁI DƯƠNG (can Canh Hóa Lộc)
+0.209	0.560	0.665	Thải Dương chủ về phát tán, khi Hóa Lộc cũng chẳng làm
+0.131	0.538	0.742	tăng danh vọng, mà ngược lại, nhà danh vọng mới có tiên bạc, vi dụ
+0.129	0.516	0.524	như nhỏ nghe danh tiếng mà được mời làm việc.
+0.207	0.491	0.668	Co lưc vũng chủ về được tài lộc không nhiều, chủ yêu thuộc
+0.129	0.471	0.486	về vinh dự: Vi dụ như được bằng khen, v.v...
+0.205	0.444	0.669	Do bàn thân Thái Dương có tính chất "quy" mà không "phú".
+0.125	0.421	0.746	năn được tiếng tim nhitu hơn tiên tài. Lúc Thái Dương lạc hảm mà
+0.121	0.399	0.752	Hóa Lạc, có lúc còn chủ về tản tài. Vi dụ như được vinh dự nhận
+0.123	0.375	0.748	bằng khea, vi vậy mà tỡ chức tiệc mừng, mời bạn bè thân hữu đến
+0.121	0.352	0.752	thung vui nên tiêu tấn làn. Xết ở góc độ tinh toán toàn tiên bạc, có
+0.119	0.332	0.299	thế nói thu không bằng chi.
+0.197	0.304	0.676	Lúc Thái Dương miêu vượng mà Hóa Lộc cùng có thế quản li
+0.117	0.282	0.754	được chất thi sản, nhờ vậy mà làm tăng thân phận địa vị của mệnh
+0.117	0.259	0.037	про.
+0.190	0.234	0.683	Các nguyêễn tác thuật ở trên tàm lụi là "Thái Dương chu về
+0.113	0.214	0.310	quý mà không chủ về phủ .
+0.191	0.163	0.678	Thứi Dương độc tạa, Hóa Lộc ở hai cung Tỉ hoặc Ngọ: cung
+0.105	0.141	0.766	Đt nghiệp là Cv Mân: cung thí bạch muon "Thiên Ca. Thái Am" để
+0.100	0.118	0.504	hộa hợp với cung mệnh, có Lậc Tốn đông độ.
+0.454	0.081	0.415	TRANG CHÁU TỪ VI BẢU SÔ . TAM NỢP HOÁI

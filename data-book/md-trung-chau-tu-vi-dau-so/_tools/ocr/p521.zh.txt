@@ -1,0 +1,73 @@
+0.136	0.937	0.721	Kinh Duong, Da La khieh cho no cam thay phai bi dap cha thieu
+0.135	0.916	0.643	hut, the la tram muu ngan ke, bien thanh ke thi doan xao tra.
+0.133	0.876	0.092	SVNGIIEP
+0.287	0.876	0.118	TI CIAO HGU
+0.444	0.876	0.131	NGO THIEN DI
+0.637	0.874	0.119	MUI TATACH
+0.136	0.864	0.119	Thitn Tubng hinh
+0.807	0.871	0.047	THAN
+0.316	0.863	0.125	Thitn Luogmitu
+0.499	0.863	0.113	Litm Trinb midu
+0.501	0.851	0.101	Thli Sut vumR
+0.133	0.808	0.103	DIEN TRACH
+0.259	0.808	0.049	THIN
+0.680	0.805	0.080	TAI BACH
+0.137	0.797	0.089	Cy Mbn hinh
+0.811	0.804	0.041	DAU
+0.131	0.740	0.089	PHUCDUC
+0.261	0.740	0.043	MAO
+0.680	0.738	0.057	TUNO
+0.807	0.736	0.043	TUAT
+0.133	0.726	0.087	Tu Vinmmy
+0.682	0.727	0.109	Thitn Dbng hinh
+0.136	0.716	0.109	Tham Lang hinh
+0.140	0.670	0.068	PHUMAU
+0.267	0.672	0.101	DANMENH
+0.446	0.671	0.138	SUUHUYNH DE
+0.819	0.669	0.041	HOI
+0.140	0.659	0.094	Thiep Ca wurmy
+0.316	0.660	0.105	Thitn Phi mitu
+0.499	0.660	0.109	Thal Duong han
+0.136	0.647	0.092	Thai Am nhim
+0.678	0.645	0.105	Pha Quia binh
+0.454	0.597	0.076	H.170
+0.131	0.555	0.074	PHU THE
+0.283	0.556	0.119	TI HUYNH DE
+0.445	0.555	0.105	NGO MENH
+0.637	0.555	0.121	MUIPHUMAU
+0.799	0.555	0.049	THAN
+0.131	0.542	0.097	va Khde binh
+0.314	0.542	0.117	Thdl Droog mifu
+0.499	0.543	0.103	Thite Phi mitu
+0.680	0.542	0.099	Thitn Ce binh
+0.131	0.530	0.105	PhdQuln mhin
+0.680	0.530	0.095	Thal Ambinh
+0.135	0.487	0.054	TU NG
+0.257	0.486	0.047	THI
+0.678	0.486	0.086	PHUC DiC
+0.815	0.486	0.040	DAU
+0.133	0.475	0.111	Thitn Ddng binh
+0.682	0.475	0.074	Ti vibinh
+0.680	0.461	0.113	Tam Laogbinh
+0.131	0.416	0.080	TAI BACH
+0.261	0.418	0.045	MAO
+0.688	0.419	0.084	JIEN TRACI
+0.801	0.419	0.053	TUAT
+0.688	0.407	0.076	-e M6a hln
+0.131	0.348	0.074	TATACH
+0.267	0.349	0.126	DAN THIEN DI
+0.446	0.349	0.136	SUUGIAOHU
+0.647	0.348	0.121	TI SUNGHIEP
+0.813	0.350	0.041	HOI
+0.329	0.334	0.092	eo Trinh yry
+0.497	0.337	0.121	Thite Luoag mitu
+0.680	0.338	0.119	Thita Turtg binh
+0.329	0.326	0.064	biSttmi
+0.456	0.274	0.074	H.171
+0.197	0.233	0.661	NEu so sanh thi d cung Siru tat hon & cung Miui, bdi vi Thai
+0.127	0.209	0.731	Duong, Thai Am dong thdi d cung vuong, cuc dien kha I6n. Nhimg
+0.129	0.187	0.729	neu khang co cat tinh vay chieu, ma lai co tir sat tinh hoi hgp, thi cuc
+0.129	0.164	0.526	difn cang lon, co muru thi doan cing se cang Iom.
+0.205	0.142	0.651	Vi vay "Thai Duong, Thai Am giap menb" chuza chhc la dai quy.
+0.468	0.111	0.391	TRUNG CHAUTU VI BAU BO-TAM HOP PHA！
+0.125	0.102	0.043	524

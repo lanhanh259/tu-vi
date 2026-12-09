@@ -1,0 +1,36 @@
+0.216	0.920	0.401	cung Iat ach （cung am） vio viec luan giai tat ach.
+0.271	0.900	0.513	Vi li thuyet, luc nghien ciru tim hifu dong thai cung tu hoa，
+0.216	0.877	0.569	chiing ta phai truy tim tung tich xem cung phi xuit H6a LGc, H6a Ki
+0.216	0.855	0.569	nhip "ngi cung" hay "tha cung"， mbi co the dura ra giai thich hop li.
+0.216	0.833	0.572	Nhumg mubn giai thich toan be nhimg hifn tuong nay, can phai mat
+0.216	0.812	0.572	nhieu thoi gian, cho nen d day chi thust cacy tuong co bin cia dong
+0.216	0.788	0.572	thai cung tu hoa （ma it de cip tic dung cia sao niao "hon"）， cing
+0.216	0.767	0.576	giong nhu luc thuat so lurgc ve y tuong co bin cua chc sao, khong
+0.212	0.747	0.264	cich nio thust het moi chuyen.
+0.271	0.723	0.517	Dudi day la che y tuong co ban cia cung phu miu tu H6a
+0.216	0.702	0.056	Khon：
+0.271	0.678	0.517	（I） Cung phu mau Ih cung chu ve "quang minh” va cong
+0.216	0.658	0.576	danh, khoa cir: cho nen Jdc tw H6a Khoa la y tuong: menh tao sau khi
+0.216	0.635	0.576	roi khoi nha trring si tur boi duing kitin thac, Laim cho minh c6 ban
+0.216	0.612	0.572	Iinh, thuring thuing se tur hoc mgt nghie chuyen mon de kifim tien：
+0.216	0.590	0.572	cho nen ngudi co cich cuc niy, binh thuong se no luc co them cong
+0.216	0.570	0.316	viec chuyen mon thir hai df muu sinh.
+0.279	0.547	0.513	（2） Song thin bat lusn Ih giau co hay ngheo kh6, deu se co
+0.216	0.523	0.572	thai do on hoa doi voi cich phung duong bao hitu caa menh tao，
+0.216	0.502	0.572	ding thai do nhu hon de hoa giai hay titp nhan cuge sding hitn thuc
+0.216	0.480	0.576	co the gitka cha me vi con cdi co noi kh6 tam khd noi, day la long bao
+0.216	0.458	0.572	dung cia cha me. Lic tu Hoa Khoa khbng phat huy tac dung, si
+0.216	0.438	0.572	quay lai tinh trang co bin. Cich cha me doi dsi voi menh tao phai
+0.216	0.415	0.416	xem xet tinh cua che sao o cung phu mlu ma dinh.
+0.271	0.392	0.517	（3） Menh tao se ding phuong thie khoa truong hay phong
+0.216	0.370	0.576	doi hinh tuomg cia bin than de thoa man tinh chuong hur vinh, vi
+0.212	0.348	0.576	viy thuring chi co ba phin thuc Jurc ma khien cho ngubi ta c6 cim
+0.212	0.327	0.580	giic Ia cao tham khon lurong. Trong cac tuong y cia Hoa Khoa co
+0.216	0.305	0.572	hinh vi kheo t6 ve, che diy, cho nen Iic tur H6a Khoa c the co tinh
+0.212	0.285	0.576	chat "them mim them muoi"， lic tinh chat niy xay ra d song than，
+0.212	0.263	0.576	muc dich thuriong la de cho mienh tzo an tam. Nhung cung phu miu
+0.208	0.238	0.580	la noi tang chira ADN, cho nin menh too cing se thira huing tip
+0.212	0.217	0.375	tinh nay （tur Hon Khoa se chifu cung tst ach）.
+0.271	0.197	0.517	（4） Hien tuong tur hoa b cung phu miu, cang chi ve guan he
+0.212	0.173	0.576	xir su gita song than. O day tic la, di co tranh cai dEn troi nghieng
+0.212	0.148	0.576	dit lo, tac dong cia tu Hba Khoa cimng si lim cho hai nguti khong

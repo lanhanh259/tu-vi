@@ -1,0 +1,44 @@
+0.222	0.935	0.113	•Chu gui
+0.224	0.918	0.649	Chp chc soo Bht, ki thi coid vE "pir bifr'： Bhp Hibe Tinh, Linh
+0.144	0.895	0.193	Tinh thi “sinh Hi”.
+0.150	0.854	0.070	FH MAL
+0.304	0.852	0.016	n
+0.333	0.852	0.082	PHRUC BUC
+0.468	0.851	0.035	MCO
+0.513	0.851	0.097	DRETIyCH
+0.819	0.858	0.043	THAN
+0.513	0.839	0.121	Thite Teing aho
+0.694	0.831	0.156	Tste Lseeg hsm /！ Sk）
+0.694	0.818	0.057	Hoa Tat
+0.279	0.785	0.037	T常
+0.694	0.787	0.078	GIAO HCL
+0.830	0.791	0.025	DA
+0.329	0.781	0.355	Sesh po Nipo.ngky 15. chdng 9. nhm Nhsm
+0.694	0.775	0.103	Va Kar nomE
+0.329	0.765	0.131	（Then. Ti, Theim）
+0.328	0.752	0.310	Gthp Hda Tink, Lenh Timh chu ve sinh h
+0.279	0.717	0.037	MAO
+0.817	0.720	0.045	TLAT
+0.275	0.647	0.037	DAN
+0.468	0.646	0.119	SU TAI BACM
+0.692	0.648	0.076	TATACH
+0.834	0.650	0.031	HOM
+0.324	0.634	0.072	Te別mk
+0.511	0.636	0.094	Tsle Cemh
+0.456	0.571	0.084	H.228
+0.207	0.528	0.162	-Nguyin vin：
+0.211	0.505	0.359	左锢守命草的婆，巨格七番为下局.
+0.207	0.481	0.598	Ta Phau Bhi meinsh Duoong Linh tlu, Cer Mn That Sht wi hg ac.
+0.205	0.458	0.148	-Dich nghis：
+0.205	0.434	0.669	Th Phou thi mnenh, Kinh Durong Linh Tinh hei hop, menh"Cy
+0.129	0.413	0.273	Mbn. Tha Sar la he apc.
+0.203	0.389	0.121	-Chigii：
+0.207	0.366	0.624	Chirh ditu La That Sa hofc "Cur Mion, Thitn Cor la ding.
+0.203	0.319	0.163	• NguyEn vin：
+0.207	0.296	0.290	左辅門合熊宣置，有站无峰.
+0.205	0.273	0.511	Ti Phy dfing hupi sft Iring triang, hiru thigy wi dhong.
+0.201	0.250	0.150	•Dich nghia：
+0.205	0.226	0.671	Ti Phu hei hop vGi sht tinh tring tring. o6 trube ma khong
+0.199	0.180	0.122	•Chti piti：
+0.201	0.156	0.577	R敏 bi KOah Duong, Linh Tinh, Din Khong Dia wep.
+0.478	0.094	0.398	TRLING CHAU TO VT BAU SO-TAM HOE PRLAI

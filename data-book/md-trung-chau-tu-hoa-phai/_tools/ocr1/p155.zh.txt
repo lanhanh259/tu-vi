@@ -1,0 +1,36 @@
+0.208	0.917	0.580	rat tot nang uc cua munt who vey nguo nay Gugc cap tren xem
+0.208	0.895	0.483	trong. co nhieu co hoi thang tien hon nguoi binh thuong.
+0.268	0.873	0.528	（6） Xem xet cung tai bach o goc do tien bac, nguoi co Hda
+0.212	0.853	0.584	Quvin & cung tai bach se vi kiem tien mia rat tich cuc, rat mu6n kitm
+0.208	0.828	0.587	tien va cung kitm dugc tfen. Nhumg vi tac dung cia H6a Quyin nin
+0.212	0.805	0.584	cong vifc kiem tien khong dugc nhe nhang, thuong thuing la hal
+0.208	0.785	0.454	phin sire thi dugc mot phin tien, va.phai luon no luc.
+0.268	0.762	0.528	（7） Quan sit cung tai bach o goc do la cung vi thien di cia
+0.208	0.738	0.587	cung phiic dirc, tuy menh tao lam vifc cuc khd, kitim tien khong
+0.212	0.718	0.584	duoc nhe nhang, rhung ban than ho lai co cam thily manh me va
+0.212	0.695	0.394	thoa min, do la mot kieu sing trong cong vifc.
+0.268	0.673	0.524	（8） Xem xet cung tai bach o goc dp tieu xai tien, truong hop co
+0.212	0.652	0.580	Hoa Quyin, thai do dung tiin cln ngvbi nay Ia hay suy di tinh lai.
+0.212	0.630	0.580	tieu xai titn de xin, thuong co kE hoach sir dung titn rit ra rang
+0.212	0.607	0.286	tuyet doi khong lang phi mot xu.
+0.268	0.583	0.524	（9） Nguei c6 Hon Quytn Inim sinhj o cung tai bach, tuy thail
+0.216	0.562	0.576	d0 xir sur cia ho rft than thien, nhung duyin voil nguei chung quanh
+0.216	0.542	0.576	loi khong durge t6t, vi ho lsy uy tin da kien I8p quan he, pham
+0.212	0.517	0.580	chuyfn gi cang Jam cho nguoi ta cd cam gidc ho qua tinh todn, con
+0.212	0.495	0.301	thai do lam viee thi qud nguyen thc.
+0.268	0.472	0.528	（10） Xem xet ve thuoe tinh nghit nghiep, tnrong hep Hoa
+0.216	0.448	0.580	Quyin o cung tai bach, la co tinh khai sang, chuyen nghitp, luon tur
+0.216	0.425	0.580	d6c thic ban than; menh to rit thich hop cong tic nghitp vw. mo
+0.216	0.405	0.212	rong pham vi hoat dong.
+0.268	0.382	0.528	（11） Tuy Hoa Quyin co tinh khong on dinh, nhung d cung tai
+0.216	0.358	0.576	bach thi lai khong hay thay dbi cong vifc: Iein quan diin viin de nay
+0.216	0.337	0.580	cin phai xem xet cung vi khi s6 cuia cung tai bach （sirc cung menh），
+0.216	0.315	0.543	va can phai xem xet tinh Gn dinh cia chc sao trong cung tai bach.
+0.271	0.292	0.520	（12） Cung tai bach la cung vi phu the cia ngubi phoi ngau，
+0.216	0.268	0.580	con la cung vi thien di cia cung phic dir, truring hop co Hoa Quyin
+0.216	0.248	0.580	la chi ve Nic binh thuing ngwoi phoi nglu se cho rang menh tao lam
+0.216	0.225	0.580	vife vit va, luon c ghng kitim tien; nhumg neu cac sao trong cung tai
+0.212	0.202	0.584	bach phirc tap, them vao do la hanh hen c6 tie hoa phi nhap, thi
+0.216	0.180	0.580	ngubi phoi nghu se de cho ring menh tao Jim dao hoa, ma trong
+0.216	0.157	0.160	long sinh bat man.
+0.494	0.092	0.297	TRUNG CHALITL VIDALSO-TI HOA PRA

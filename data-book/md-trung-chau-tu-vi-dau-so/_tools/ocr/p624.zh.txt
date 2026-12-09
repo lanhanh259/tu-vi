@@ -1,0 +1,32 @@
+0.193	0.937	0.168	-Nguytn vin
+0.198	0.918	0.302	陀罗實雜同身命，酒色成癆.
+0.198	0.895	0.536	Di La Tham Lang Aing tha merh, hinu sdfc tharoh Loo.
+0.195	0.868	0.152	-Didh nghia：
+0.199	0.850	0.674	Da La Tham Lang cing d aung thin hay cung mead, da re
+0.118	0.822	0.293	vi tiru sic ma thanh benh.
+0.197	0.797	0.123	-Chi giai
+0.200	0.775	0.357	Cap cac sao dio hoa moi ding.
+0.197	0.725	0.168	-Nguyen vin：
+0.203	0.703	0.278	陀罗火铃同宫，蘋瘟而死.
+0.203	0.681	0.431	Da La Hoa Linh dong aung, dich on nhi tic.
+0.199	0.654	0.152	- Dich nghia：
+0.203	0.634	0.671	Da La, Hoa Tirh, Linh Tinh dong cung chi ve bi berb i
+0.121	0.606	0.150	dich ma chet.
+0.201	0.581	0.123	- Chi giai：
+0.203	0.559	0.381	Day la noi vE benh truyin nhiem.
+0.199	0.509	0.168	-Nguyan van
+0.205	0.486	0.228	陀罗守命，齿舌遺伤.
+0.203	0.461	0.370	Di La thi menh, xi thitt tao thaamng.
+0.199	0.437	0.154	- Dich nghia：
+0.203	0.414	0.561	Da La thi menh, chui va mitng huroi bi thuong （
+0.201	0.390	0.124	-Chi giai
+0.205	0.365	0.296	Hoac rang bi khap khanh
+0.201	0.318	0.170	-Nguuyin van：
+0.207	0.292	0.329	陀罗已变寅中，春天新即别伤.
+0.205	0.267	0.551	Di La TT Hpi Din Thin, phi yiu diet birc hinsh bhuog
+0.201	0.246	0.150	-Dich nghia：
+0.201	0.222	0.667	Da La d bon cung TL Hoi, Din, Thin, khdng yfu mps dn
+0.123	0.199	0.177	bi hinh thuong
+0.199	0.175	0.125	•Chi gii
+0.203	0.151	0.671	Da Lo t bin aumg TL Hoi, Dan, Thiln （tier cung T ieely
+0.121	0.124	0.619	auing him Chu khi quyit nay cing nbi hoi qus ding

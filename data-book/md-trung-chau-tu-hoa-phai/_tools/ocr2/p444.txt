@@ -1,0 +1,35 @@
+0.349	0.919	0.346	(6) Nhờ có biểu hiện ưu tú, nên người có Thiên Tướng thủ
+0.308	0.896	0.344	mệnh dễ được cấp trên tín nhiệm, còn được thuộc cấp ùng hộ.
+0.346	0.875	0.067	Hình thái:
+0.346	0.854	0.349	(1) Nữ mệnh thông thường có dáng mập mạp, ung dung sang
+0.308	0.832	0.210	quý; nam mệnh thì gây cao, thanh tú.
+0.346	0.810	0.349	(2) Đại biểu cho bộ vị co thể là khuôn mặt, dung mạo; chủ vẽ
+0.305	0.790	0.085	bệnh ở hạ thể.
+0.346	0.769	0.072	Vị tri địa lí:
+0.346	0.746	0.346	Nhà hàng, tiệm ăn lớn, cửa hàng áo quản và đỗ trang sức,
+0.308	0.726	0.387	thác nước, suối nước nóng. bở hỗ, ngôi nhà sang trọng hoặc công
+0.305	0.704	0.087	trình kiến trúc.
+0.349	0.680	0.121	Kiến lập quan niệm:
+0.349	0.662	0.344	Thiên Tướng là "ăn tinh", "thọ tinh", "quý tinh". "phúc tinh";
+0.305	0.640	0.387	là sao chủ về "y thực", Thiên Phủ cũng là sao chủ về "y thực". Hai
+0.308	0.616	0.385	sao này tuy đêu khá chủ trọng phương điện ăn mặc, nhưng cách ẩn
+0.308	0.596	0.385	mặc của Thiên Phú có khuynh hướng đoan trang, thanh nhã; còn
+0.305	0.574	0.387	cách ăn mặc của Thiên Tướng thì hoa lệ sặc sò. Thiên Phú giống như
+0.308	0.551	0.382	quý phu nhân, còn Thiên Tướng thì giống như minh tinh điện ảnh,
+0.305	0.530	0.141	khác nhau vẽ phẩm cách.
+0.346	0.510	0.346	Trong Từ Vi Đầu Số, Thiên Tướng là "ần tỉnh", ở trước và sau
+0.308	0.487	0.382	Thiên Tướng nhất định là Cự Môn và Thiên Lương. Cự Môn Hóa
+0.308	0.466	0.382	Lộc hay Hóa Kị sẽ làm cho Thiên Lương thay đối sắc thái. Giả thiết
+0.308	0.443	0.385	Cự Môn Hóa Lộc [năm sinh], hoặc can cung đại vận khiến Cự Môn
+0.308	0.421	0.385	Hóa Lộc, thì Thiên Lương là "ấm tinh" (sao che chở), thành cách cục
+0.308	0.399	0.385	cát tường "Lộc ấm giáp ấn". Giá thiết Cụ Môn Hóa Kị [năm sinh).
+0.305	0.377	0.387	hoặc can cung đại vận khiến Cự Môn Hóa Kị, vậy Thiên Lương sẽ
+0.305	0.355	0.385	hóa thành "hình tinh" (sao hình phạt), đây là cách cục "Hình kị giáp
+0.308	0.335	0.385	Jin", lúc này Thiên Tướng sẽ gặp khăn khó, tai ách hoặc xảy ra sự có
+0.305	0.311	0.385	không cát tường khác. Nếu Cự Môn Hóa Quyên hoặc Hóa Khoa thì
+0.305	0.290	0.385	không xảy ra biến động. Ngoài ra, tố hợp Cự Môn cũng có thế có
+0.305	0.269	0.387	Hóa Kị, như "Thiên Đồng Hóa Kị, Cự Môn", "Cự Môn, Thái Dương
+0.305	0.247	0.385	Hóa Kị" hoặc "Cự Môn, Thiên Cơ Hóa Kị", cũng cấu tạo thành tình
+0.305	0.226	0.385	hưỗng "Hình kị giáp ấn", nhưng mức độ xấu không nghiêm trọng
+0.305	0.204	0.126	bằng Cự Môn Hóa Kị.
+0.492	0.120	0.197	TRENG CHÂU TẾ VI ĐẦU SỐ - TỪ HÓA PHÁI

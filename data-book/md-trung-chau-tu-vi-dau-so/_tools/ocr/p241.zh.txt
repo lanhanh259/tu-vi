@@ -1,0 +1,36 @@
+0.138	0.935	0.715	khing durgc, thi su bien dong thay doi cua ho se rat kich liet khien
+0.138	0.912	0.242	cho nguoi ta kinh ngac.
+0.211	0.892	0.643	Neu khong co cac sao sat, ki hoi chieu, Pha Quan Hoa Loc
+0.135	0.869	0.719	hay Hoa Quyin a cung menh, hoac co Loc Ton d6ng d6 （Loc Ton d
+0.136	0.847	0.719	cung phic dirc dong d6 vori "Tir Vi, Thien Phur cung dugc, ngvai
+0.136	0.824	0.719	nay at se rat do luong, khi phach anh hing, rat thich hgp theo vo
+0.136	0.802	0.719	nghifp. ngay nay ngoai trir gia nhap quan doi hay canh sat ra, con co
+0.133	0.779	0.721	the phuc vu trong nganh cong thurong nghiep, va nen lam cong viec
+0.136	0.756	0.216	mang tinh khai sang.
+0.214	0.735	0.639	Pha Quan khong wa Van Xuong, Van Khuc, chi wa gap Thien
+0.136	0.712	0.719	Khbi, Thien Vift, va rat ura Ta Phu, Hiru Bat dong do hay hoi chieu，
+0.133	0.690	0.721	chi vE duroc ban be giup do, iing ho. Neu gap Vin Xuong, Vin Khic
+0.133	0.667	0.721	ma khong gap sao l6c, trai lai se chi ve tinh khong tot khong xau，
+0.133	0.644	0.719	nhurng nhieu khong turong va thieu hanh dong thuc te. Nen lay na
+0.131	0.623	0.723	Iurc hau thien de bo ciru, phai xem trong ban than, mot khi co y nghi
+0.133	0.600	0.464	trong dau thi lap rirc len kE hoach thuc hanh.
+0.207	0.577	0.645	Khong ua gap sat tinh den hoi hop hoic dong do, vi se khien
+0.133	0.555	0.719	ho cam thay rat co tich; neu lai gip Thien Hu, thi cang chi ve tinh
+0.133	0.533	0.710	thain trong rong; neu lai gap Thien Nguyet, at se mac benh man tirh.
+0.207	0.509	0.647	Ni menh Pha Quan nhap menh d hai cung Ti hoac Ngo, rat
+0.133	0.487	0.719	ngei gap Dia Khong, Dia Kiep, Co Than, Qua Ti, chi vE nira cupc
+0.133	0.465	0.723	doi co tich, tinh than dau kho. Neu cung phu the co Vi Khic Hba Ki，
+0.133	0.443	0.585	BAp Thien Hinh, thi rat co the khong co vo （hoac chong）.
+0.201	0.398	0.226	- "Pha Quan, Tir Vi"
+0.205	0.375	0.647	Pha Quan va Tir Vi dong do d hai cung Siru hoic Mui, xin
+0.131	0.354	0.391	tham khao d muc"Tir Vi, Pha Quan".
+0.203	0.308	0.491	•Pha Quan dGc toa d hai cung Din hoic Than
+0.205	0.286	0.647	Pha Quan doc tpa d hai cung Dain hoic Than,doi cung la "Vi
+0.133	0.265	0.719	Khic, Thien Tudng". Vi Khiic la sao tinh chat ca doc va hinh khic，
+0.133	0.241	0.719	vi vay nen chi trong tinh hinh cat hung cia cung phu mau. Neu
+0.133	0.219	0.719	cung phu mau co cac sao sat, ki tring tring, hoac cung menh co "L6c
+0.135	0.196	0.717	Ma giao tr' ma gop sat tinh, deu chi vE tir nho da roi xa gia dinh, la
+0.133	0.175	0.310	menh luru Lac chan trori goc be.
+0.207	0.152	0.645	Co dieu, bi Thien Tudng anh huong, nen con chi vE la ngudi
+0.129	0.106	0.043	244
+0.468	0.108	0.384	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

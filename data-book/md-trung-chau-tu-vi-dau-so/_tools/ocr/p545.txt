@@ -1,0 +1,35 @@
+0.211	0.938	0.099	Thái Âm
+0.207	0.911	0.158	- Nguyên văn:
+0.211	0.890	0.261	tHA7AT**R
+0.209	0.864	0.471	Thái âm cư Tí, Bính Đinh phú quý trung lương.
+0.205	0.844	0.144	- Dịch nghĩa:
+0.207	0.818	0.658	Thái Âm ở cung Tí, người sinh năm Bính hoặc Đinh chủ về
+0.131	0.797	0.232	phú quý trung lương.
+0.203	0.775	0.117	- Chú giải:
+0.207	0.752	0.426	Người sôi nổi, hoạt bát thì không đúng.
+0.201	0.706	0.160	- Nguyên văn:
+0.207	0.683	0.311	*m*#t*,***#.
+0.205	0.659	0.586	Thái Âm đông Văn Khúc vu thê cung, thiêm cung chiết quề.
+0.201	0.637	0.144	- Dịch nghĩa:
+0.203	0.614	0.635	Thái Âm cùng Văn Khúc ở cung phu thê, chủ về thi cử đỗ đạt.
+0.201	0.592	0.117	- Chú giải:
+0.203	0.568	0.439	Cũng chủ về thông minh, tay nghề khéo.
+0.199	0.523	0.092	- Nguyi
+0.203	0.500	0.361	*Ph st#ar7, ******
+0.201	0.477	0.645	Thái Âm Vũ Khúc Lộc Tôn Đồng, tả hữu tương phùng phú quý ông.
+0.199	0.453	0.144	- Dịch nghĩa:
+0.199	0.431	0.661	Thái Âm Vũ Khúc Lộc Tồn tụ hội, gặp Tả Phụ, Hữu Bật, chủ
+0.125	0.407	0.209	về là người giàu có.
+0.197	0.383	0.117	- Chú giải:
+0.201	0.363	0.659	Người sinh vào ban đêm, Thái Âm ở cung mệnh miếu vượng,
+0.123	0.339	0.739	đến vận hạn Vũ Khúc, gặp Lộc Tổn chủ về phát đạt, Tả Phụ, Hữu Bật
+0.123	0.316	0.118	chi trợ lực.
+0.197	0.267	0.160	- Nguyên văn:
+0.203	0.246	0.263	*F * PE, *31*#.
+0.199	0.223	0.435	Thái Ẩm Dương Đà, tất chủ nhân li tài tán.
+0.197	0.200	0.148	- Dịch nghĩa:
+0.199	0.180	0.610	Thái Âm Kinh Dương, Đà La, ắt chủ về li tán người thân.
+0.197	0.153	0.123	- Chú giải:
+0.199	0.134	0.662	Chi gặp Kinh Dương, Đà La thì không đúng; cần phải gặp
+0.468	0.092	0.393	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.121	0.082	0.043	548

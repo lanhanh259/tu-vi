@@ -1,0 +1,14 @@
+0.305	0.918	0.300	nhan ma phbi bitin thanh con nhjng tim trong t5 kin，
+0.346	0.897	0.316	- Quan he nhin quh gita cung ift ach va cung phu mau：
+0.346	0.875	0.346	Sire khbe la di truyEn tir the chat cia cha me, tai jch la nghitp
+0.308	0.855	0.387	bso cia hinh dong se va hinh ding thitn cia so tien. Cung phu miu
+0.308	0.832	0.385	vi cung tir nir ih cung tam hop, cho nin se anh huong dein doi sau.
+0.308	0.811	0.387	Ngoii ra, cung tit ach va cung ditn trach, cung huynh de la cung
+0.308	0.788	0.387	tam hop, cho nen neu co the khing khbe, oo the xem xet cac phuong
+0.310	0.766	0.379	dien o cung difn trach （hokn clnh ve sinh, binh vifn）， v ound
+0.308	0.747	0.382	huynh de （ban be chia nhiau dim trich cong vife, dE nghi hose pid
+0.308	0.724	0.292	thieu thay thu6e gidi tri bfnh） dE tieh hanh chi thifn.
+0.346	0.680	0.346	Ti Vi Dlu S5 tuy lh mdt logl thujt s5 c6 xua, nhung theo di
+0.305	0.658	0.387	tiein bo cia xi hoi da khing nging phit trifn va holn thitn conl
+0.308	0.571	0.385	than mi Ip kE hoach mdt chch co lli tinh cho cufe doi cia minh, day
+0.308	0.552	0.336	mdi lh yeu chi chin chinh cia vife nghitn cinu Tir Vi Diu S5，

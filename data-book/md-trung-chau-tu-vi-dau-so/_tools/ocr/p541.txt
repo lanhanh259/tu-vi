@@ -1,0 +1,33 @@
+0.131	0.935	0.452	là tôn quý nhất phẩm. (Xem hinh 187, 188)
+0.205	0.914	0.115	- Chủ giải:
+0.207	0.888	0.622	Thiên Phủ cần phải có sao lộc, Thiên Tướng được Hóa Quyền.
+0.203	0.850	0.162	- Nguyên văn:
+0.209	0.827	0.287	*#****F, #E**.
+0.205	0.801	0.595	Thiên Phú Thiên Tướng thiên lộc đông, quân thân khánh hội.
+0.201	0.781	0.146	- Dịch nghĩa:
+0.205	0.756	0.634	Thiên Phú, Thiên Tướng, Thiên Lộc tụ hội, là vua tôi hội mừng.
+0.203	0.735	0.117	- Chú giải:
+0.205	0.710	0.658	Ở đây Thiên Phú là vua, Thiên Tướng là bề tôi, Thiên Lộc là
+0.127	0.690	0.136	chi Lộc Tồn.
+0.199	0.642	0.162	- Nguyên văn:
+0.205	0.621	0.179	*#*#3*7.
+0.203	0.597	0.359	Thiên Phủ Thiên Diêu đa gian hiểm.
+0.199	0.574	0.146	- Dịch nghĩa:
+0.201	0.552	0.585	Thiên Phủ, Thiên Diêu phần nhiều là người gian hiểm.
+0.199	0.528	0.119	- Chú giải:
+0.201	0.506	0.653	Không có Hóa Lộc mới đúng; Hóa Khoa cũng có thể hóa giải.
+0.199	0.459	0.162	- Nguyên văn:
+0.203	0.414	0.505	Thiên Phủ Lộc Tôn gia Xương Khúc, cự vạn chi tr.
+0.199	0.390	0.146	- Dịch nghĩa:
+0.201	0.370	0.649	Thiên Phủ, Lộc Tồn thêm Văn Xương, Văn Khúc, rất giàu có.
+0.199	0.344	0.121	- Chú giải:
+0.199	0.324	0.664	Thiên Phú có sao cát, phú nhiều hơn quý. Từ Vi có sao cát,
+0.123	0.298	0.218	quý nhiều hơn phú.
+0.197	0.251	0.167	- Nguyên văn:
+0.203	0.229	0.268	*#3h&*,*78*
+0.203	0.209	0.480	Thiên Phú Xương Khúc Tả Hữu, cao đệ ân vinh.
+0.199	0.184	0.150	- Dịch nghĩa:
+0.199	0.164	0.666	Thiên Phủ, Văn Xương, Văn Khúc, Tả Phụ, Hữu Bật, chủ về
+0.125	0.138	0.115	vinh hiến.
+0.474	0.098	0.390	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI
+0.125	0.087	0.045	34

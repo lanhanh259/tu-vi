@@ -1,0 +1,37 @@
+0.208	0.920	0.580	thuộc tử hóa hậu thiên. Cung phu thẻ phi hóa nhập các cung khác,
+0.208	0.898	0.584	ngoại trừ dùng để giải thích về người phối ngẫu, chúng còn hiển thị
+0.212	0.878	0.476	mỗi quan hệ đổi đãi giữa người phối ngẫu với mệnh tạo.
+0.271	0.857	0.520	Bất kể nam hay nữ, ai cũng muốn có một tình duyên hôn
+0.212	0.833	0.580	nhân tốt đẹp, nhưng cũng có người bất mãn cuộc sống hôn nhân của
+0.212	0.810	0.580	mình, thậm chí về sau phải li hôn để giải quyết văn đê, những
+0.212	0.788	0.580	trường hợp này thường khiến cho người ta cảm thấy nếu biết sóm
+0.208	0.767	0.584	như vậy, thì ban đâu cản gì phải... than thỏ! Đòi người vốn yêu nhau
+0.212	0.743	0.580	thì dê, sống với nhau mới khó. Cho nên nghiên cứu mệnh lí, chính là
+0.208	0.724	0.584	hi vọng biết được tinh duyên hôn nhân của mình có "định số" như
+0.212	0.702	0.580	thế nào? Nấm được điềm tượng rồi theo những điều kiện trong
+0.212	0.680	0.580	điêm tượng mà cải thiện tình trạng tốt xấu của tinh duyên, làm cho
+0.212	0.658	0.580	cuộc hôn nhận đi theo hướng tốt, đạt đến mục đích cùng tôn trọng
+0.212	0.635	0.312	lẫn nhau, sống với nhau đến bạc đầu.
+0.271	0.613	0.520	Khuyến Học Trai Chủ, một cao thủ Bắc phái Từ Vi Đấu Số, có
+0.212	0.592	0.580	viết một đoạn văn liên quan đến "tinh duyên hôn nhân tốt hay xấu"
+0.212	0.570	0.390	rất có giá trị tham kháo. Xin trích lục như sau:
+0.271	0.547	0.520	- Cung phu thẻ thích có chính diệu, không thích cung vô
+0.212	0.525	0.100	chính diệu.
+0.268	0.502	0.524	• Cung phu thê thích sao tĩnh, không thích sao động và sao
+0.212	0.480	0.520	chủ về tư tường, cũng không thích Vũ Khúc là sao hóa quả tú.
+0.271	0.457	0.520	- Cung phu thê không thích tuyến "phu quan" có quá nhiều
+0.212	0.437	0.580	tứ hóa (năm sinh], tự hóa và phi hóa, có nhiều thì dễ có biến động
+0.212	0.413	0.078	thay đối.
+0.271	0.392	0.517	- Cung phu thê, cung quan lộc, cung phúc đức có Hóa Kị
+0.216	0.372	0.572	(năm sinh], hôn nhân dễ có vấn đê. Hôn nhân có văn đề không ngoài
+0.212	0.350	0.580	hai loại: một là kết hôn sớm rồi li hôn sớm, hoặc kết hôn sóm rồi li|
+0.212	0.327	0.442	hôn muộn, hai là không kết hôn hoặc kết hôn muộn.
+0.268	0.305	0.524	- Cung phu thê, cung quan lộc có Thái Ấm hoặc Thái Dương
+0.212	0.283	0.472	tọa thủ, không thích cung mệnh là can Giáp hay can Ất.
+0.268	0.262	0.524	- Cung mệnh của đại vận, cung phu thê của đại vận không
+0.212	0.238	0.580	thích có can Giáp và can Ất, mà thích có can Đinh hoặc can Canh,
+0.212	0.218	0.301	nhưng vẫn có chỗ không được hay.
+0.271	0.195	0.517	- Thích cung phu thê phi Hóa Lộc nhập "ngã cung" và cung
+0.212	0.173	0.576	tật ách, không thích cung phu thê phi Hóa Kị xung cung mệnh hay
+0.212	0.150	0.115	cung tật ách.
+0.212	0.105	0.152	KHAM THIEN BI NGHI

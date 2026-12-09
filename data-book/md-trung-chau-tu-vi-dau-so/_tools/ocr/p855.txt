@@ -1,0 +1,52 @@
+0.127	0.935	0.169	1A5 An Tu Vi
+0.129	0.911	0.216	189 An Thiên Phù
+0.131	0.889	0.338	1.8 10 An 12 chính diệu cún lai
+0.131	0.867	0.489	1 8 11 An Phu Bậl Xương Khúc, Không Kiếp
+0.136	0.841	0.195	1 8 12 An Từ Hôa
+0.799	0.828	0.027	71
+0.133	0.818	0.365	1 A 1.8 An Thiên Khôi, Thiên Việt
+0.133	0.796	0.423	1N 14 An LAr Tän Kinh Duong Da la
+0.799	0.781	0.014	7
+0.135	0.772	0.336	1 F 15 An Hóa Tinh Linh Tinh
+0.799	0.758	0.014	7
+0.135	0.749	0.494	1 N 16 An Thên Quan Thiên Phúc Quy Nhân
+0.801	0.733	0.025	7.
+0.136	0.724	0.220	1 5 17 An Thiên Trù
+0.801	0.711	0.029	75
+0.138	0.701	0.236	1 N 1K An Tiệt Không
+0.138	0.677	0.248	1 8 19 An Tuấn Không
+0.138	0.655	0.370	1 8 20 An Thiên Md Thiên Không
+0.139	0.631	0.352	18.21 An Thiên Kháa: Thiện Hư
+0.141	0.607	0.340	1.822 An Hông Loan, Thiên Hi
+0.140	0.584	0.298	1.A.23. An Cô Thân, Quá Tù
+0.144	0.560	0.203	18.34. An Kilp Sit
+0.803	0.566	0.029	79
+0.146	0.539	0.193	1.828 An Del Heo
+0.803	0.542	0.029	80
+0.146	0.515	0.517	1.8.26. An Pel Lilm, Phá Toll, Hoa CAl, Hàm Tri.
+0.148	0.490	0.246	Long Đếc, Nguyệt Đéc
+0.803	0.493	0.031	80
+0.146	0.468	0.396	1.828. An Thiên Đắc, Niên Giai Thiên
+0.803	0.470	0.031	R4
+0.145	0.445	0.327	18.30. An Thân TM Thiên Thọ
+0.803	0.446	0.033	85
+0.144	0.420	0.355	1.8.29. An Long Th Phoong Ckc
+0.148	0.398	0.324	1.8.30 An Đềi Phụ, Pheng Cho
+0.148	0.376	0.359	1.831 An Thin Hình: Thiên Diêu
+0.805	0.374	0.029	87
+0.148	0.350	0.351	1.8.32 An Nguyệt Giai. Thên Vu
+0.148	0.328	0.263	1 8.33. An Thiên Nguyệt
+0.150	0.307	0.191	1.8.34. An Am Set
+0.150	0.281	0.370	14.38. An Thiên Thương Thiên Số
+0.152	0.259	0.304	1.8.36 An Teen Thai, Bt Tọa
+0.807	0.259	0.029	91
+0.150	0.237	0.349	1.AS7. An An Quang Thiên Quy
+0.807	0.235	0.029	91
+0.154	0.215	0.209	1.836 An trộnk đn)
+0.807	0.211	0.033	92
+0.158	0.194	0.201	1.8.30. An thản chô
+0.809	0.188	0.031	92
+0.158	0.168	0.395	1.8.00. An Tretng Binln Thip rin thin
+0.162	0.147	0.348	1.8.41. An Thái Tul Thập nh tnn
+0.809	0.142	0.031	383
+0.163	0.126	0.318	18.62 An Tướng tiên chau thiền

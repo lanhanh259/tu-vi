@@ -1,0 +1,34 @@
+0.275	0.920	0.375	Cung phu thê phi Hóa Lộc nhập cung tử nữ:
+0.275	0.898	0.513	Người phối ngẫu rất yêu thương và quan tâm chăm lo cho
+0.212	0.875	0.576	con cái, ra ngoài phải thù tạc nhiêu, mà tiêu xài cũng nhiều; sau kết
+0.216	0.853	0.576	hôn, vi công việc hay sự nghiệp, mệnh tạo cũng sẽ hưởng thụ và giao
+0.216	0.832	0.572	tế thù tạc nhiều; vợ lẫn chồng đêu rất có duyên với người khác giới.
+0.216	0.810	0.572	sau kết hôn vẫn giao du với bạn bè khác giới, dễ phát triển thành
+0.216	0.788	0.572	tinh nhân ở bên ngoài hoặc ngoại tinh; người phối ngẫu đổi xử vui
+0.212	0.767	0.305	vẻ với anh em bạn bè của mệnh tạo.
+0.275	0.720	0.401	Cung phu thê phi Hóa Lộc nhập cung tài bạch:
+0.275	0.698	0.517	Người phối ngẫu có tải vận tốt, có tiên nhiều hơn mệnh tạo;
+0.216	0.678	0.572	sau kết hôn có thể nhờ người phối ngẫu trợ lực mà tăng thêm tài
+0.216	0.655	0.576	phú; tình cảm vợ chồng tốt đẹp, người phối ngẫu giỏi giao tế, có trợ
+0.216	0.632	0.572	lực cho mệnh tạo phát triển sự nghiệp; người phối ngẫu kiếm tiên
+0.216	0.608	0.572	thuận lọi toại ý, có khuynh hưởng sáng lập cơ nghiệp, dễ kiếm tiền.
+0.216	0.587	0.141	thích hướng thụ.
+0.279	0.542	0.383	Cung phu thê phi Hóa Lộc nhập cung tật ách:
+0.275	0.518	0.517	Người phối ngu tính tình lạc quan, dễ phát phi, năng lực
+0.212	0.495	0.580	tính dục mạnh, sẽ đeo dính mệnh tạo, nhưng không tạo áp lực cho
+0.216	0.477	0.576	mệnh tạo, con cái khá nhiều, cũng khá lao tâm. Mệnh tạo có húng
+0.216	0.453	0.576	thủ với chính giới, rất có duyên với người khác giới, dễ có cơ hội đào
+0.216	0.432	0.572	hoa, tình cảm vợ chồng tốt đẹp, có lòng thương người, quan tâm
+0.216	0.410	0.242	nhiều về sức khỏe của mình.
+0.268	0.365	0.409	Cung phu thế phi Hóa Lộc nhập cung thiên di:
+0.275	0.343	0.513	Người phốt ngấu có tính hướng ngoại, duyên ở bên ngoài
+0.216	0.320	0.576	khá tốt, đi xa vui vé, có nhiêu quý nhân trợ giúp, thường hay viên
+0.216	0.298	0.576	du. Mệnh tạo rất có duyên với người khác giới, duyên hôn nhân đến
+0.216	0.277	0.572	sớm, tỉnh cảm thuận lợi, được người phối ngẫu quan tâm, chăm lo,
+0.216	0.253	0.468	trợ giúp kiếm tiền, có điều kiện để hôn nhân hạnh phúc.
+0.279	0.208	0.387	Cung phu thể phi Hóa Lộc nhập cung nô bộc:
+0.275	0.187	0.513	Người phối ngầu xử sự với bạn bè của mệnh tạo rất tốt đẹp.
+0.219	0.165	0.572	tính cách hướng ngoại, nhiều bạn bè, biết giao tế, lạc quan, dễ phát
+0.219	0.145	0.572	phì, có duyên với trưởng bối. Mệnh tạo biết kiếm tiền, nhưng cũng
+0.216	0.095	0.037	350
+0.494	0.102	0.294	TRUNG CHÂU TỬ VỊ ĐẦU SỐ - TỬ HÓA PHẢI

@@ -1,0 +1,29 @@
+0.275	0.920	0.368	Cung thiên di Hóa Lộc nhập cung tải bạch:
+0.271	0.897	0.323	Tài vận tốt, có nhiêu cơ hội kiếm tiên.
+0.268	0.875	0.290	Sống khá thọ, có thế trên 90 tuổi.
+0.271	0.857	0.435	Người phối ngẫu sẽ giúp vốn cho mệnh tạo làm ăn.
+0.275	0.810	0.357	Cung thiên di Hóa Lộc nhập cung tật ách:
+0.271	0.788	0.517	Là người lạc quan, tâm trạng bình hòa, có duyên với người
+0.208	0.762	0.584	chung quanh, có quan hệ tốt, ra ngoài thường được như ý, thân tâm
+0.212	0.730	0.580	vui ve Ở bên ngoài sáp nhiều đào hoa; cũng cân phải chú ý văn đề
+0.212	0.697	0.089	ăn uống.
+0.271	0.655	0.230	Cung thiên di tự Hóa Lộc:
+0.275	0.632	0.513	Rất có duyên với người chung quanh, có tính độc lập và tự
+0.216	0.610	0.450	chủ; có thế gánh vác công việc một mình ở bên ngoài.
+0.268	0.587	0.524	Thường bôn ba ở bên ngoài, thời gian ở bên ngoài nhiều và
+0.208	0.563	0.584	lâu đài, nhưng lúc ở ngoài sẽ nhỏ nhà, cho nên thường cũng không
+0.212	0.545	0.093	đi xa lắm.
+0.271	0.520	0.405	Đi xa dễ kiếm tiên hơn, cũng có phát triến hơn.
+0.268	0.495	0.390	Kiếm tiên nhẹ nhàng. tự kiếm tiên tự tiêu xài.
+0.271	0.477	0.520	Có tiên cũng không mua nhà cửa, cảm thấy thỏa mãn với gia
+0.216	0.453	0.517	sản của tổ tiên. (Xin xem thêm mục liên quan trong chương 6)
+0.271	0.408	0.368	Cung thiên đi Hóa Lộc nhập cung nô bộc:
+0.271	0.322	0.294	Công việc hay sự nghiệpốn định.
+0.275	0.277	0.379	Cung thiên đi Hóa Lộc nhập cung quan lộc:
+0.271	0.255	0.520	Công việc hay sự nghiệp khá bôn ba vất và, nhưng có nhiêu
+0.212	0.232	0.245	cơ hội kiếm tiên, tài vận tốt.
+0.268	0.208	0.413	Có thể được cấp trên xem trọng đông sự vui vè.
+0.271	0.190	0.316	Sống rất thọ, có thể thọ trên 90 tuổi.
+0.275	0.145	0.387	Cung thiên di Hóa Lộc nhập cung điễn trạch:
+0.216	0.102	0.156	KHÂM THIỂN BÌ NGHI
+0.751	0.092	0.030	395

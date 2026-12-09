@@ -1,0 +1,36 @@
+0.212	0.920	0.572	sinh］ tic dong. can cung nay se phi xuat tir hoa de phan img lai anh
+0.212	0.898	0.576	hurbng cia tie hba ［nim sinh］. Ntu noi ti hoa Inim sinh］ la luc tac
+0.212	0.877	0.572	dong, viy cung bi tir hba ［nim sinh］ tac dong nhat dinh se sinh ra
+0.208	0.855	0.580	Iuc phan img. Luc phan img nay se phat xuat tir cung co can phi
+0.212	0.835	0.576	xuat ti hoa. Nghien ciru tim hieu co che"lue tac dong" va "luc phan
+0.212	0.812	0.572	imng" Ia mot bo phan rst kho va rat tham sau ctia Tir Vi Dau S6, hieu
+0.212	0.788	0.576	ro nhing ditu ao dieu trong d6 ban moi co the van dung Tir Vi Dau
+0.212	0.768	0.416	S6 mot cach tinh te trong lic luan doin menh vin.
+0.264	0.715	0.528	Mbi mot ch nhan tiy theo nim sinh ra ma co tir hda cia thien
+0.212	0.693	0.580	ban; H6a Loc, Hoa Quyin, Hoa Khoa, Hoa Ki se theo d6 ma nhap
+0.216	0.672	0.569	vio chc sao i cic cung. Nhumng mbi mot cung con c6 "can cung” （car
+0.216	0.650	0.569	cung Ia ding "Nga hs don de xac dinb）. lic ti dai van ther nhat
+0.212	0.628	0.580	sang doi vin thir hai, can cung menh cia dai van thir hai se dln phat
+0.212	0.607	0.145	tr hda Idai vin］.
+0.268	0.585	0.520	Sire anh hubng cia tir hoa ［nim sinh］ （thien ban） Ia chuyen
+0.212	0.562	0.576	nhdm dtin doi vgn, con tir hoa ［dai vin） thi chuyen nhdm din hanh
+0.212	0.540	0.580	han luru nien, con t hoa （luu nien］ thi dmg nghifm & luu nguyet. Gia
+0.212	0.518	0.576	thiet menh tgo sinh nim Gidp, tir hoa Inim sink］ la Liem Trinh H6a
+0.212	0.493	0.576	Loc, Phd Quan Hoa Quyen, Vu Khuc Hoa Khoa, Thai Duong Hoa Ki.
+0.216	0.472	0.572	Lic hinh han diin doi vin thar hai, can cung dei vin thir hai la Binh，
+0.212	0.452	0.576	tir hoa cia Binh Ia Thien Dong Hon Loc, Thien Co Hoa Quytn, Vin
+0.212	0.427	0.580	Xuong Hoa Khoa, Liem Trinh Hon Ki. Vi can cua dgi vin thir hal
+0.212	0.407	0.576	khien Liem Trinh Hoa Loc ［niim sinh］ chuyin thanh Hoa Ki ［dai
+0.212	0.382	0.580	vinl nhur vay can phai dic biet chi y sao Liem Trinh nay, no se co
+0.212	0.362	0.580	stic anh huing rat Iom doi vol dai vin xay ra hifn tuong nay. Nhumg
+0.212	0.342	0.580	Iuve tdc dong cia tam hba ［nim sinh］ khdc cang si chuyin nhdm den
+0.212	0.318	0.580	cac cung cia dai van thi hai niy: tic la noi, cac sao tir hoa ［nim
+0.216	0.298	0.576	sinly se co anh huong din dai van nay. Lic dai van nay dbn phat tur
+0.212	0.275	0.580	hoa, neu tir hoa ［dai vinj khong va cham tir hoa ［nam sinh）. thi tur
+0.216	0.252	0.260	hoa cia lunu nien se hurong img.
+0.275	0.230	0.513	Con tu hoa la gi? Tir hoa ［nim sinhj］ nhap vao chc sao d cic
+0.216	0.208	0.580	cung khic nhau, nhimg cung co sao tir hoa ［nam sinh］ dong si co
+0.216	0.185	0.580	phan imng. Sic manh cia tir hoa ［nam sinhl cing gi6ng nhu gi6 bio
+0.216	0.163	0.580	ap toi, nguoi d khu vuc bi xam pham se lam cong vifc phong choing
+0.212	0.142	0.580	bio. Luc tac dong chirh la tir hoa ［nim sinhj, lic cung c6 tir hoa
+0.216	0.108	0.152	KHAM THIEN BI NGHI

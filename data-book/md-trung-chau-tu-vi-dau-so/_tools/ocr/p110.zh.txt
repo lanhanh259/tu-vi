@@ -1,0 +1,37 @@
+0.201	0.938	0.517	"Thifn Co, Cu MBn" ding do, cang chi vE gay.
+0.205	0.914	0.661	Thin Co hoi hop vGi sao cat thi tam nhan tir; hoi hop vot
+0.125	0.892	0.741	hung sat tinh thi nubc da tron dfu; chi vE tnh nong vol,nhleuco
+0.125	0.870	0.725	miu, hay thay aoi, hifu aong hieu hoc, nhumg d& rot vho bo tudmg，
+0.203	0.846	0.665	Thien Co gAp nhifu sao st, ki, nflu wu nubl dubng glbo duc
+0.123	0.823	0.470	hau thitn khbng tdt, se dl theo dhm ha luru.
+0.199	0.800	0.667	"Thitn Co, Thai Am" dong do, anh mlt ltnh dong mb sAu
+0.121	0.778	0.057	Lng.
+0.195	0.755	0.671	"Thlen Co, Thien Luong” dbng a6, Anh mdt Lanh lung
+0.121	0.732	0.478	nghlem khkc ma khong uy hlep ngubi khbc.
+0.197	0.709	0.559	"Thien Co, Cu Mon" dong do, anh mbt phu philm.
+0.195	0.685	0.161	• Thei Durong
+0.199	0.662	0.671	SAc mat hng trhng, hong vang, holic kem sfc tia hong.
+0.119	0.638	0.431	Khubn mat dly tron, hofc met dbi tron.
+0.199	0.615	0.669	Thai Durong b cung Ngo, chi vE than ngubd cao to; d cung lac
+0.119	0.591	0.749	ham, than ngubi vire holc lin: d cung vugng thl thin ngubd vira
+0.119	0.569	0.749	hose cao. Tinh tinh rong ral, dl dlt, de lurong trung thanh md thong
+0.121	0.547	0.068	minh.
+0.199	0.524	0.626	Thai Duong Hbe Kl, chi vE mlt cb tat, holie mft c tia db.
+0.199	0.499	0.669	Thai Durong d cung mifu vugng anh mlt co thfn. Nhumg
+0.121	0.477	0.540	cung Nge qud nuong chi vE dl bl benh istombt.
+0.199	0.453	0.670	That Dirong Hoa Ki lai gAp sat tnh, mfr Iom mit nh6, hoic
+0.121	0.430	0.201	met cao mft thhip.
+0.197	0.409	0.121	• V& KhGc
+0.199	0.384	0.665	SAlc mat xanh trhng, xanh den, holc xankh vang, t6m lal hori
+0.121	0.363	0.663	difm chit shc xanh. Khubn mht dhl tron, phan nhieu hol gly.
+0.201	0.340	0.665	VG KhGc d hal cung Thin hosc Tuht, la nhep "Thien La, Dja
+0.123	0.315	0.357	Vong'"， chi vE than hinh glly dhl.
+0.201	0.294	0.665	"VG Khdc, That Sar' dong cung 6 Mho, la chia vE thAn hinh
+0.123	0.269	0.741	map mep: 0 cung Dau, clng co thAn hinh cao to. Ngoal tri nhimg
+0.121	0.246	0.748	cung 40 via thuat o tren, dkc trung cia Va Khic L"than hinh rhb，
+0.121	0.225	0.744	Bong noi cac mh to"； tinh quh cam, cuong nghl, Long de ngay thhng.
+0.121	0.203	0.746	khbng hifm doc. co adic quyet dofn, rhumg phin nhifu dfu cd tm
+0.119	0.179	0.747	nhin ngln; da a6 deu co nhln thiin chinh truc; nhhumng neu Va Khdic
+0.121	0.157	0.745	H6e Ki thi thlin akc se chuy &en thinh tham hed, ptln nhulfu knong the.
+0.203	0.136	0.663	Va KhGc Hba Ki mh cbn BAp eat tinh, neiu csc dubng chl tay
+0.476	0.093	0.390	TRURG CHAU TU VI BAU BO - TAM MOT FHAI

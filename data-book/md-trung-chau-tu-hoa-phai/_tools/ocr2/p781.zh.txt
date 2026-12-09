@@ -1,0 +1,33 @@
+0.308	0.919	0.385	sur tro chuyen giao lunu giiea hai ben la kha tot: cin Cu Min la sao co
+0.308	0.899	0.385	tinh thi phi, di khing o6 chc sao sit ki chitlu hfi, vin chi vE c6 con
+0.308	0.875	0.385	rat muin, hoic co con gai trubc, con cai phin nhieu mieng mom landh
+0.310	0.854	0.382	ioi, gioi bien Iuin, ua tra lof, ua cail lai: netu khing phai la so sot trong
+0.308	0.833	0.256	vife day da thi cing day d khong ding cich
+0.349	0.786	0.344	Doi cung cia cung tir nitr la cung dien trach, co sao Hoa Ki
+0.308	0.769	0.244	holc sao H6a Ki dong cung voi tir sit tinh
+0.346	0.746	0.346	Con cll sinh truing trong holin chnh khing dupe I0t. Holn
+0.308	0.724	0.385	cinh hofic biu khong khi nha o khong toe. khdng an ninh holc day
+0.308	0.704	0.385	khi-6 ue, kh6 nubi duing duoc con chi khbe manh. Minh tao cin
+0.310	0.680	0.385	phai lay tinh yiu thuong kom nhat de chlm sbc con chi, qus nuong
+0.310	0.660	0.385	chifu chi lam cho ching Iim duing Lec Wt. Mic di menh tao khing
+0.308	0.636	0.385	co dur tien bec de cho ching phung phi, thuing thuing ching cing
+0.308	0.616	0.149	se Lim bai hogi gia phong！|
+0.349	0.572	0.344	Cung tir nir bi Kinh Duong vi Di La giip cung, con c6 H6a
+0.308	0.551	0.085	Kio doi cung
+0.346	0.529	0.349	Vin con chi rit kem, nfu di ket hon nhieu nim mi van chua
+0.308	0.508	0.210	c6 con. thi phii lam kifim tra w6 sinh！
+0.346	0.465	0.346	Cung tir ni c6 Hoa Loe, H6a Quyfn hoic tur Hba Quyfn, tu
+0.346	0.419	0.349	Neu khong phai tuot thc ds cao （nhur nJm, shu muoi tuot）， chi|
+0.308	0.397	0.387	cin ti hoa khoi ding. thong thuing dfu co the co con, nhat lh cung
+0.308	0.375	0.387	tie na cia nguyen cuc tring difp voi cung han iuu nifn. NEu trong
+0.308	0.354	0.385	cung tur nur co Hoa Loc, oo the se co hon hai nguoi con; niu la Hoal
+0.310	0.333	0.382	Quyin thi phai ciin thin trong qus trinh mang thai sinh de, ph.ain
+0.308	0.311	0.387	nhieu khong duoc thuin Iot Ngoli ra, cung tir nir c6 Hda Loe lhy
+0.308	0.288	0.387	tugng: con cli de thinh rong, thinh phugng menh tzo lo cho ching
+0.308	0.266	0.385	cufe sing vit chat rit dur gii, tuy tuong Iai con cli khing diin noil
+0.308	0.244	0.385	thanh rguori xiiu, nhumng toi giai doan trudmg thinh, viin de tinh yeu，
+0.308	0.221	0.387	tinh cam, hon nhin aia ching co the khitn minh tpo phai dau diu：
+0.308	0.199	0.387	day cim tinh va da tinh la tinh cach cia ching diy cing ia dieu
+0.310	0.178	0.385	menh tpo lo ling nhat. Ngubi cung ti nir c6 H6a Lic, gia dinh
+0.308	0.157	0.387	thubng thuong thanh bati chith tnulng cis cha me va con cal; menh
+0.667	0.106	0.023	781

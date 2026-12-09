@@ -1,0 +1,38 @@
+0.151	0.935	0.303	cung phu thê, cung phúc đức.
+0.224	0.918	0.637	Hai sao Cô Thần Quá Tú kị nhập cung phu thê, cung phúc
+0.150	0.893	0.710	đức, và cung mệnh. Ở cung phu thê, chúng hội hợp với Vũ Khúc, Cự
+0.152	0.872	0.709	Môn, Thất Sát, Thiên Cơ, Phá Quân, tứ sát và Địa Không Địa Kiếp,
+0.150	0.850	0.614	chủ vẽ nên kết hôn muộn, nếu không thì sinh li hay bất hòa.
+0.220	0.827	0.111	- Phí Liêm
+0.224	0.805	0.635	Là sao của Trung Thiên; dương hóa; chủ về cô độc và hình
+0.150	0.781	0.324	khắc, tiếu nhân, còn có đào hoa.
+0.218	0.761	0.113	- Phá Toái
+0.222	0.739	0.639	Là sao của Trung Thiên; âm hóa; chủ về hao tốn tiền bạc,
+0.144	0.715	0.317	cũng chủ vẽ việc không như ý.
+0.216	0.696	0.125	- Giái Thấn
+0.218	0.673	0.645	Chủ về hóa giải. Rất ưa cùng với Long Trì, Phượng Các giáp
+0.142	0.651	0.721	cung "Thiên Phú, Thiên Tướng". Miếu ở các cung Tỉ, Dần, Mão,
+0.142	0.628	0.172	Thin, Ngọ, Tuất.
+0.216	0.606	0.645	Lưu niên thấy Giài Thần, gặp Thiên Mã ở cung phu thê và
+0.140	0.584	0.509	cung phúc đức là không cát tường, chủ vẽ li hôn.
+0.211	0.563	0.121	- Thiên Vu
+0.214	0.539	0.411	Chú về thắng chức, cũng chủ vế di sản.
+0.209	0.517	0.171	- Thiên Nguyệt
+0.214	0.494	0.647	Chủ vẽ bệnh tật; kị nhập cung tật ách; gặp sát, chủ về mắc
+0.138	0.472	0.322	bệnh mạn tính hoặc bệnh dịch.
+0.209	0.452	0.101	- Ăm Sát
+0.213	0.427	0.594	Chủ vẽ tiếu nhân, kị nhập cung mệnh và cung phúc đức.
+0.209	0.405	0.142	- Tiệt Không
+0.211	0.381	0.649	Chủ về trở ngọi, trì trệ. Kị nhập cung mệnh hay thân, ưa nhập
+0.135	0.360	0.138	cung tật ách.
+0.205	0.337	0.160	- Tuần Không
+0.211	0.315	0.314	Chủ về tiêu tán, không còn gì.
+0.207	0.295	0.111	- Hoa Cái
+0.209	0.267	0.653	Cô độc, cao ngạo. Chủ vẽ thông minh tài nghệ, cũng chủ vẽ
+0.133	0.249	0.084	thin bí.
+0.205	0.227	0.113	- Hàm Trì
+0.209	0.201	0.488	Hiếu sắc; ưa Thiên Đức và sao không hóa giái.
+0.201	0.181	0.142	- Thiên Đức
+0.205	0.156	0.462	Hóa giải hung hại, nhất là hóa giải đào hoa.
+0.123	0.108	0.043	154
+0.470	0.110	0.389	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

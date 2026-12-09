@@ -1,0 +1,36 @@
+0.211	0.936	0.643	Cu Mon doc toa o hai cung Ti hoac Hoi, cung menh tat se hoi
+0.136	0.915	0.719	Thai Durong va Thien Luong, chi ve bat hoa voi cha vo hoac nha
+0.136	0.892	0.719	chong. Gip Iuc sat, truoc hon nhan va sau ket hon deu xay ra chuyen
+0.136	0.870	0.630	tinh cam thay doi. Nam menh chi vE co vo tai gioi xinh dep.
+0.211	0.826	0.191	（11） Thien Tuong
+0.211	0.805	0.645	Chi ve ngudi phoi ngau la do yeu nhau ma ket hon, chir
+0.136	0.781	0.719	khong do gia dinh sip dat, hoac chi ve gain nhau it ma xa nhau
+0.135	0.760	0.070	nhieu.
+0.211	0.736	0.645	Nam menh hay nir menh deu chu ve than cang them thian，
+0.133	0.714	0.612	hoac tinh ci tro lai, hoac quen biet ci gap lai roi yeu nhau.
+0.211	0.691	0.645	Nir menh nen lay ngvoi Ion tuoi; gap cat tinh, chi va dugc
+0.133	0.669	0.456	chong quan tam, cham soc, xi su diu dang.
+0.211	0.648	0.616	Co Tir Vidong d6, chi ve co vo chi cao, nen ket hon muon.
+0.211	0.624	0.643	Thien Tuong gip Vi Khuc, Pha Quan, chi ve co nan tai, dieu
+0.136	0.602	0.721	tieng: la menh hai lan ket hon, neu da timg hiy hon udc thi co the
+0.136	0.581	0.062	mien.
+0.211	0.557	0.645	Thien Tuong gap Hoa Loc va co Loc Ton dong cung, chi ve
+0.135	0.536	0.111	vg co tien.
+0.211	0.512	0.645	Thien Tuong doc toa d hai cung Siru hoac Mii, chi va dugc
+0.133	0.490	0.721	giup da o nha nam menh hoi bi tinh trang vg doat quyen chong.
+0.133	0.467	0.721	Neu cung menh co Vu Khic Hoa Ki, chi ve chia li; nir menh thi dep
+0.133	0.445	0.240	doi vdi nguoi Ion tuoi.
+0.211	0.423	0.643	Thien Tuong doc toa d hai cung Mao hoac Dau, chi ve ket
+0.133	0.400	0.721	hon muon, va chong khong cing xu huromg. st thich. Vo thi chi ve
+0.133	0.379	0.721	hien thuc nhung tinh cuong cuong: chong thi chi va huong noi；
+0.133	0.355	0.575	khong co sat tinh thi co the song vdi nhau den bac dau.
+0.211	0.335	0.643	Thien Tuong dfc tpa d hai cung Ti hoic Hoi, nam menh thi
+0.133	0.313	0.719	chi vE co ve da dain vifc nha, thuan theo j chang: nir menh thi
+0.133	0.289	0.682	chong khong may tot, menh dao hoa, thuong nhin ngo ben ngoii.
+0.211	0.243	0.187	（12） Thien Luong
+0.211	0.223	0.641	Nam menh, chi vE co va xinh dep, nhumg nen lon hon menh
+0.131	0.200	0.197	tao ba tubi tro len.
+0.209	0.180	0.643	Thien Luong co Thien Dong dong cung ma Hoa Ki, chi ve
+0.131	0.156	0.509	chia li rai tai hop nhung kh&c, khic r6i lai chia li.
+0.133	0.111	0.230	KHAM THIEN GIAM BI CAP
+0.797	0.109	0.045	269

@@ -1,0 +1,36 @@
+0.137	0.934	0.715	bạc, đáu co thất bại; nếu gặp Hàm Tri, Thiên Diêu, thì vì sắc mà xảy
+0.137	0.913	0.715	ra nạn tai. Nhưng nếu có vợ sinh con thì điểm nạn tai hóa thành
+0.137	0.890	0.113	điểm lành.
+0.209	0.847	0.138	(10) Cự Môn
+0.205	0.802	0.444	- Cự Môn độc tọa ở hai cung Tí hoặc Ngo
+0.209	0.779	0.645	Cự Môn độc tọa ở hai cung Tí hoặc Ngọ, đối cung là Thiên
+0.136	0.757	0.444	Cơ, đây gọi là cách "Thạch trung ấn ngọc".
+0.207	0.735	0.649	"Thạch trung ân ngọc" là nói người tài năng mà không lộ ra,
+0.136	0.714	0.719	nhưng lại có thể biểu hiện vào những thời khắc quan trọng. Nếu là
+0.133	0.690	0.721	nữ mệnh, mới nhìn thì không đẹp lắm, nhưng nhìn lâu sẽ cảm thấy
+0.136	0.668	0.719	đẹp không thể tà. Cổ nhân xem trọng "trai tài gái sắc", ý nghĩa của
+0.133	0.645	0.361	"Thạch trung ần ngọc" là như vậy.
+0.209	0.623	0.645	Cách cục "Thạch trung ấn ngọc" cũng phân biệt cao thấp. Lấy
+0.136	0.600	0.721	trường hợp Cự Môn Hóa Lộc hoặc Hóa Quyền làm thượng cách;
+0.133	0.578	0.721	trường hợp Lộc Tôn đồng cung là kế đó; trường hợp không có Hóa
+0.136	0.555	0.719	Lộc, Hóa Quyền, Lộc Tồn, nhưng có Tả Phụ, Hữu Bật, Văn Xương,
+0.136	0.533	0.581	Văn Khúc, Thiên Khôi, Thiên Việt hội hợp, là kế đó nữa.
+0.211	0.511	0.643	Nếu không gặp cát hóa, Lộc Tổn, và sao cát, mà lại gặp Kinh
+0.136	0.488	0.719	Dương, Đà La, Hóa Tinh, Linh Tinh, Địa Không, Địa Kiếp là phá
+0.133	0.467	0.055	cách.
+0.207	0.444	0.647	Được thượng cách "Thạch trung ẩn ngọc ", nên theo ngành
+0.133	0.421	0.721	pháp luật, ngoại giao, quảng bá, có thể dùng tài ăn nói để đạt được
+0.133	0.398	0.721	phú quý. Thứ cách và cách cục kế đó nữa, cũng lợi về các công việc
+0.133	0.377	0.723	phát huy tài ăn nói, có thể nhờ nó mà thành tựu; nếu có lẫn lộn sát
+0.133	0.355	0.723	tinh cũng chẳng ảnh hưởng đến sự thành công trong sự nghiệp, bất
+0.133	0.332	0.721	quá trong lúc phát triển sẽ tốn công giải quyết những rắc rối, khó
+0.133	0.309	0.530	khăn, mà thành tựu cũng chỉ hơi kém hơn mà thôi.
+0.209	0.286	0.645	Người gặp phá cách, chủ về cuộc đời khốn khó, dù phú quý
+0.133	0.263	0.721	cũng không được lâu. Gặp thêm Cự Môn Hóa Kị, thủ mệnh ở cung
+0.133	0.242	0.721	Ti thì không kị, chủ về lúc phát triển sẽ gặp phải rắc rối, khó khăn,
+0.136	0.219	0.719	sau khi giải quyết xong có thể tăng thêm vẻ vang, rực rõ; nhưng thủ
+0.136	0.197	0.614	mệnh ở cung Ngọ thì cuộc đời gặp nhiều điều tiếng thị phi.
+0.216	0.175	0.639	Phàm là người thuộc cách "Thạch trung ẩn ngọc", bất kể phú
+0.138	0.153	0.719	quý như thế nào, trong cuộc đời đều không nên lên đến đinh tối cao.
+0.138	0.107	0.037	228
+0.470	0.109	0.384	TRUNG CHÂU TỪ VI ĐÂU SỐ- TAM HỢP PHÁI

@@ -1,0 +1,37 @@
+0.271	0.918	0.517	（2） Tuy Hba Quyin co ham y bithn dong thay doi, nhung do
+0.212	0.897	0.576	tinh hoa la boc len, diem chung cia ho la luon Iuon tifn toi. Sur bien
+0.212	0.875	0.580	dong thay doi nay chi la thay doi phuong thirc, nhung muc tieu tien
+0.212	0.852	0.580	toi van nhu ban dau, vi vay trong qud trinh hoc tap minh tao co the
+0.212	0.832	0.357	hoc nhieu thir, nhumg muc dich chi c6 mgt.
+0.268	0.808	0.524	（3） Cung quan loc cing c lien quan den ning luc hoc tap cao
+0.212	0.785	0.576	hay thaip, truong hop Hba Quyin o cung quan loc, thuimng thuong
+0.216	0.763	0.572	menh tao la nguoi chuyin tam hoe tap, khong giong nhur Hoa LAc
+0.212	0.742	0.576	thuing la kh6 chuyen tam. Dubi tac dung cia Hoa Quyin, doi voi
+0.212	0.718	0.576	nhimg sr vifc ma ho cim thay himg thd, ho se nghien ciu tim hieu
+0.212	0.697	0.071	rit siu.
+0.271	0.675	0.517	（4） Cung quan loe ding dE xem vi nang Iuc cao hay thap,con
+0.216	0.652	0.572	co the ding de xem nguoi nay t6t hay xfiu. Vi Hoa Quyien co tinh
+0.212	0.630	0.576	dinh huong, nen co tdc dung tit che. H6a Quyin o cung quan loc.
+0.212	0.608	0.576	tuy noi tam co tinh voi vang, trong long hay lo ling, khong yen，
+0.216	0.585	0.572	nlumg nguoi dang nay phin nhitu diu sding theo nguyen tic, tuan
+0.212	0.562	0.105	thd quy ci.
+0.271	0.540	0.517	（5） Trring hop Hoa Quyin d cung quan 10c, ngubi nay con
+0.212	0.518	0.576	c tinh dp bude, tinh chlu toin; hon nira, Hoa Quytn co ning Iuc tiet
+0.219	0.495	0.565	she, nen ngubi nay co th laim diin chie vu cao trong cong ti IGn，
+0.216	0.475	0.569	Phin nhitu se vi tinh chu toin mi Lam vifc vit va, 1h dol bifu cho
+0.212	0.452	0.576	mlu bao gan, Lam viee qud stc, cang nhb vay mi phian nhieu ho la
+0.212	0.428	0.312	ngubi d cip chi qudn trung hogc cao，
+0.271	0.405	0.517	（6） Thdp theo tren, neu co Hba Tinh, Linh Tinh dong cung voi
+0.212	0.385	0.576	sao H6a Quytn, se khith cho tinh dinh huomng cia Hoa Quyitn bi anh
+0.212	0.362	0.576	huong, mit di nang luc tiet che, se khitn cho ngubi ta cam thiy ho
+0.212	0.338	0.576	thich ra oai. phach Ioi va day toan tinh, nhumg dong thoi cling nho
+0.212	0.318	0.335	do ma ho c6 the tu sang lip co nghifp.
+0.279	0.295	0.502	7） Titp theo tren, cung quan loc con tugng trumng cho trang
+0.219	0.275	0.565	hai tam li liic gidi quyet sy vitc, dbi mat voi viin de. Truing hop
+0.212	0.252	0.580	cung quan loc c6 sao Hoa Quyin dong cung vei Hoa Tinh, Linh Tinh
+0.212	0.228	0.580	thi minh tao co tinh hap thp, de bi kich dong, ditng thi doan de xir li
+0.212	0.205	0.576	su vifc. Nhat la truing hop t6 hop sao d cung dien trach khong tot.
+0.216	0.185	0.572	tam tinh dot nhien thay doi kieu nay si lam cho nguoi ta kho ma
+0.216	0.163	0.074	chju noi.
+0.268	0.140	0.520	（8） Truong hop Hba Quyin i cung quan Iic, neu Hba Lic va
+0.747	0.088	0.033	167

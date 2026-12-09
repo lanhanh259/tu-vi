@@ -1,0 +1,30 @@
+0.349	0.918	0.346	• Chi phittu, khe uok, vin kifn chimg nhjn, le vat. giay, but
+0.308	0.897	0.072	viet, van cu.
+0.346	0.875	0.226	•Cong tic he li, tiem thubc, phiu thujt
+0.346	0.854	0.349	• Ung o co the con ngubt: chi khi quin, thanh doi, l6m dom：
+0.308	0.833	0.131	tinh than, he than kinh.
+0.346	0.808	0.282	- Sao dich mi （sao he thoi gian）， chi ve bien ding.
+0.349	0.769	0.105	5.2.16. Vin Khic
+0.349	0.724	0.233	Nga hinh thudc Qug thiy: chi vE ti hoa
+0.349	0.702	0.318	• Vin hoc loai phi chinh thdng, di si, tfu thuyet, top chi.
+0.349	0.682	0.346	• Cich cuc tot thil co khfu tAL, Hoe Ki thi noi Lan man khong
+0.308	0.658	0.031	ngot.
+0.346	0.636	0.349	• Co duyin voi ngwot chung quanh, giao du ring, tinh cam|
+0.308	0.618	0.108	khs nhifu miu slc
+0.346	0.596	0.210	•He tiet nifu, tinh thiin, be thin kinh.
+0.346	0.572	0.182	• Sao dich mi, chi vf bitn ding.
+0.349	0.529	0.087	5.2.17.Ta Phy
+0.349	0.487	0.341	Ngi hinh thufe Miu thd, lh sao "tno thifn" （giip difu thifn）.
+0.349	0.466	0.203	• Thur ki, tham muu, nhin vitn tro lL
+0.346	0.443	0.287	• Xoay chuyin, difu dinh difu gili chu tolin, tai xE.
+0.349	0.401	0.095	5.2.18. Hiu Bjt
+0.346	0.357	0.346	Ngi hinh thude Qug thdiy: lh sao giip dieu thien, sao quy
+0.308	0.335	0.036	nhan.
+0.346	0.313	0.213	- Kheo leo hoa giai, co tri, truyen lenh
+0.346	0.293	0.346	• Trir nan bai tai hoa, hoa gihi roi ren, xoay chuytn, difu dinh，
+0.308	0.269	0.141	difu giti chu todn: ti xe
+0.349	0.229	0.177	5.2.19. B6 sung ve tinh cia sao
+0.346	0.186	0.347	Ti Vi. Thitn Tubng Thitn Ding, Thitn Lurong Tham Lang
+0.308	0.163	0.382	deu la -soo tho'； chi vE sing lhiu. Nhumng nftu nhgp cung menh thi
+0.305	0.109	0.023	574
+0.492	0.116	0.200	TRLNG CHAU TO VI DAU SO- TOHOA PHAI

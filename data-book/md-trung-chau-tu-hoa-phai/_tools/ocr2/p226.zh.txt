@@ -1,0 +1,35 @@
+0.308	0.919	0.387	cach nhanh chong, con Di La thi treo lin phai doi thdo ra; cho nin ve
+0.308	0.899	0.387	nghe nghitp.， trong cich dinh gih cia ngubi khse ho la ke kh6 doi
+0.308	0.875	0.100	pho, kho giao du.
+0.346	0.854	0.349	（3） Con duing tai vin gip nhitu sing gio trac tro, hosc ban
+0.308	0.832	0.387	thin ding bien khong lanh ie. Diy la dic trung cia Da La 6 cung tai
+0.308	0.811	0.387	bach, gis thiet chi co Di La dbe toa, thi c6 the se gip thi phi trong
+0.308	0.790	0.387	nghe nghitp, nhung voi thoi gian thi mpi chuytn roi cing co the giai
+0.308	0.768	0.080	quyet 6n thoa，
+0.346	0.746	0.349	（4） Lic Dh La d5ng cung voi Thien Hink, nhumng o cuing quan
+0.308	0.724	0.387	Vc co cit tinh diy khi the, lh chi ve co kf ning 4ic biet, vi du nhu
+0.305	0.702	0.351	bac si.. hay nhing nghE dle dio thube nhom co thu nhip cao.
+0.349	0.657	0.156	Cung tai bach co Hoa Tink：
+0.349	0.635	0.346	Hoa Tinh trong Ti Vi Dfu S cing bi coi lh hung tinh nfu no
+0.308	0.613	0.385	dcung tii boch thi nhieu lic vi kong kifon sokt duoc cim xic ml co
+0.308	0.591	0.385	thai ds xi sur khong iok trong nghe nghitp, vi vay chuyen xiiu La
+0.308	0.569	0.072	chiem da so.
+0.346	0.545	0.346	（1） Khong thich hop voi cong vifc phli chieu theo ke hogch
+0.308	0.525	0.090	Iu dai ma lam.
+0.346	0.502	0.346	（2） Ban than thieu sac chiu dung ap luc va khong co tinb
+0.308	0.483	0.051	nhin nai
+0.346	0.460	0.346	（3） Thich hop voi coag vikc co tinh chit thoi vw, khong thich
+0.308	0.440	0.385	hop cong vikc c6 tinb thoi gian dhi vh hinh thie Lim vife c5 dinh
+0.308	0.418	0.090	khong thay doi.
+0.346	0.394	0.346	（4） Trong nghe nghitp thuong khong duoc suon.se. Luic Hoa
+0.308	0.375	0.385	Tinh phit tic （bi ti hda cia dai vin hay luu nien khos dong）. lh chu
+0.308	0.354	0.387	vE xay ra sur cf khong thuin lo toai y. lic n6 khing, phat tac thi con
+0.308	0.332	0.090	co the thinhsu.
+0.346	0.310	0.346	（5） Khi hing huc lim viec, thuing chi lh phat tiet tim trang：
+0.308	0.288	0.385	con lic no phat thc thi di la ngoe thych cing khing tiEs, di sau do se
+0.308	0.266	0.385	cam thay phitn phirc va hai hjn, nhumg thuing thuing hoi difc la da
+0.349	0.200	0.162	Cung tai bach co Linh Tinh
+0.346	0.180	0.346	Linh Tinh cing ia hung tinih, chd khke wi Hbs Tinh la durong
+0.308	0.159	0.387	cuong hoa bao, con Linh Tinh thi im-trim hon Linh Tinh chi vie
+0.305	0.109	0.023	226
+0.492	0.116	0.200	TRING CHAL TE NI DAE SO-TEHOA PEAI

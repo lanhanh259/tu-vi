@@ -1,0 +1,35 @@
+0.346	0.918	0.349	Cung phúc đúc có Hóa Kị, nhất là Thái Dương hoặc Thái
+0.305	0.897	0.141	Âm lạc hãm mà Hóa Kị:
+0.344	0.872	0.351	Tên đứng đầu bảng nam nữ si tinh, dù tinh yêu hay hôn nhân
+0.305	0.852	0.392	chỉ mang lại đau khố, họ cũng khó từ bò mỗi tình mà họ đã từng trao
+0.346	0.808	0.285	Cung mệnh có Từ Vị, Vũ Khúc hoặc Hóa Quyền:
+0.346	0.788	0.349	Cá tính thuộc loại chủ quan, thế mạnh, thậm chí cực kì phách
+0.305	0.764	0.390	lối, thích ra cai. Muốn làm "một nửa kia" của họ, có thế phải chịu
+0.305	0.744	0.390	đựng khí thế uy hiếp người của bộc vua chúa. Bình thường họ có tâm
+0.305	0.722	0.390	trạng cô tịch, dủ luôn có người bạn đời bên cạnh cũng vậy. So với
+0.303	0.700	0.392	tinh hệ Sát Phá Tham, họ xem trọng thành tựu có nhân hơn, tính ưa
+0.305	0.678	0.390	sĩ diện cũng không chịu kém ai, dục vọng muốn kiếm soát người
+0.305	0.658	0.390	khác rất mạnh. Đời sống tinh cảm rất có thể chỉ là ngoài lúc họ bận
+0.305	0.636	0.390	rộn, là chỗ dựa tạm thời lúc tâm hỗn cần vố về, muốn họ suốt ngày
+0.305	0.616	0.390	nói chuyên yêu đương thì đúng là cực hình, sẽ làm cho họ mất tự
+0.305	0.594	0.390	nhiên. Họ có tính cách cương cường cố chấp, nên khó rơi sâu vào
+0.305	0.571	0.387	cảnh khó khăn trong tinh yêu, nhưng một khi họ đã xác định đổi
+0.303	0.549	0.392	tượng. thì sẽ xem đối tượng là "của riêng", muốn độc chiếm, hơi
+0.305	0.529	0.390	động một chút thời họ cũng rất dễ nỗi điên, nhưng sau khi điều
+0.305	0.507	0.390	chính tâm trạng, nếu tinh thế không thế văn hỗi, họ sẽ cho rằng
+0.305	0.487	0.192	"người Sy" không xứng với minh!
+0.344	0.441	0.300	Cung mệnh vô chính điệu có Địa Kiếp, Địa Không:
+0.346	0.419	0.349	Thông thường đêu không xem trọng, có sức tưởng tượng
+0.305	0.396	0.390	phong phú, tuy kì vọng khá cao ở đổi tượng tinh cảm, nhưng trời
+0.303	0.375	0.392	sinh tính không tích cực, cũng không biết kinh doanh tinh cảm, có
+0.305	0.355	0.390	lúc cái đầu nóng dụng cái lỗ mãi lạnh, có lúc lại giống như lão tăng
+0.305	0.332	0.390	nhập định, lửa tinh đã tắt. Về việc hình dung hai sao này, cổ nhân có
+0.308	0.310	0.387	thuyết "Thuyên trôi trong sóng nước, chim bay giữa trời gãy cánh
+0.305	0.290	0.387	(RiHtA, + 9 H M Lăng lí hành chu, bán không chiế? si), do đó đời
+0.308	0.266	0.390	sống tinh cảm hoặc là thường gặp sóng gió trắc trở, hoặc là không có
+0.308	0.246	0.390	ưu điểm gì để nói, bất kẽ thế nào rôi cũng quen mà thấy bình
+0.305	0.224	0.305	thường, bước ra khỏi tinh trường đau khố không khó.
+0.349	0.182	0.328	Cung phúc đức có Từ Vi hoặc Thiên Phú, không Hóa Kị:
+0.346	0.160	0.351	Từ Vì và Thiên Phù đêu là sao rất mạnh, rơi vào cung phúc
+0.308	0.116	0.077	THIÊN CƠ LUẬN
+0.669	0.109	0.023	763

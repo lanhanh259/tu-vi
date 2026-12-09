@@ -1,0 +1,23 @@
+0.308	0.919	0.387	xem xet tir can nam Binh, thay Liem Trinh H6a Ki va Thien Phi toa
+0.308	0.899	0.387	cung nb bic, xung kich cung huyrh de. thim vho a6 lh tinh hudng
+0.308	0.879	0.387	cung huynh da thaity That Sit, Di La toa thi, tao thinh "d6 kha
+0.308	0.857	0.385	khan" cho hon nhin cia menh tao. Bay gio Iai gid thiet menh tac
+0.310	0.833	0.382	sinh gio Ti the thi Thien Co Hoa Quyin ding cung veh Lic Tin va
+0.308	0.811	0.385	Vin Xuong: va nhat dinh la Thal Duong, Thitn Luong”toa thil
+0.308	0.791	0.385	cung phu the. NEu chi phin eich nir su phin b5 cia chc sao, it se ndil
+0.308	0.769	0.387	hon nhin cia minh tpo lh vien min, rhumg thurc sf thi khong phai
+0.308	0.747	0.385	vay! Cung mfnh cia menh tao khing nhimg b Kinh Duong va Dil
+0.308	0.726	0.385	La gihp cung ma con bi Dia Khong, Dia Kip giip cung （sinh gio TD.
+0.308	0.704	0.385	LGc ban doc luin dodn ch tinh va minh the tit phai xem xet luc phal
+0.308	0.684	0.385	hoai cia clc sao nby: hom noa, cung tir nit lh "VG Khic, Thien
+0.308	0.660	0.387	Tudng" toa thd, mi can cung lh Canh Din, phi Hoa Lc nhip Thai
+0.308	0.638	0.387	Duong o cung phu the, dly la hin tugng dbo hoa.： Con can cia cung
+0.308	0.616	0.385	phu the lh Tin Mio, se phi H6a Ki nhip Vin Xuong o cung minh
+0.310	0.594	0.382	day cing la hifn tuyng finh cim khdng hbu hop. Neu xem t6ing hop
+0.308	0.574	0.385	voi cung phic dire vo chinh ditu, themn vio d6 can cung Ih At Mil
+0.310	0.552	0.382	phi Hoa Ki nhbp Thai Am o cung thien di vi xung cung minh, it cks
+0.308	0.529	0.387	ban chi co the noi diy lh cufe hin nhin diy ai odn tinh siu. Trong
+0.310	0.507	0.385	thue sE, mfnh tao vdin la mit vi tuong quin, ngubi vo diu tien cia
+0.310	0.483	0.382	ong ta mit som, nguyen nhin chet khing ro, ing ta co diu 6e cuc t6t
+0.310	0.463	0.382	phin img Ianh be min titp, khong nhirg co khitu khoi hai thi vi
+0.310	0.438	0.367	ma con co chit tao nhi, thim vho do lh tinh phong luu hao phong.

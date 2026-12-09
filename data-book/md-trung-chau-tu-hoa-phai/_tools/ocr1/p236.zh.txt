@@ -1,0 +1,38 @@
+0.216	0.917	0.572	long nhat. Ho rit di bi chiu thiet thay cho ban be, tham chi bi lien
+0.216	0.895	0.572	Juy, vo co bi ton thait ve tinh thian hay cia cai. Giao du khip thien ha
+0.216	0.873	0.572	ma khong co ai la tri ki, day la dieu lam cho menh tao khong the chju
+0.212	0.852	0.041	noi.
+0.271	0.828	0.517	Dubi day xin tom tht caic y tuong co ban cia truing hop Hba
+0.216	0.808	0.316	Ki ［nam sinh］ 6 cung no boe nhu sau：
+0.271	0.783	0.517	（1） Xet o goc do luc than,cung no bac cing la cung vi dai bieu
+0.216	0.763	0.572	cho nhin su: truing hop Hoa Kjb cung no boc, thubng thurimg la ket
+0.216	0.742	0.572	giao ban be co dia vi xa hoi khong cao; hoac la ngubi cb cach xir the.
+0.216	0.718	0.569	cach suy nghi co vin de, khdc voi quan niem thong thuing cia the
+0.219	0.698	0.565	uc. Bong thoi do anh hubng cia Hoa Ki, nen da sd ban be si mang
+0.216	0.675	0.245	Iai phien phie cho menh tgo.
+0.271	0.652	0.517	（2） Vi chc cung Iuc thin deu co ham y so sanh, do do trong
+0.219	0.630	0.565	Iruong hop Hoa Ki b cung no boc, nhing ngvitl menh to giao du
+0.219	0.610	0.565	qun lai thuing thuing deu co dia vi xa hoi hay bueu hifn naing luc
+0.216	0.587	0.572	kem hon menh tgo. Nhumng do cung ne bfe con la tong hop cia "dai
+0.216	0.565	0.569	nga"， nen co thf thiy ding cfp holc.thai d0 xir our cia bin than
+0.216	0.543	0.204	menh too hoi cd v.iin de.
+0.271	0.520	0.517	（3） Vi luc tdc dong caa Hoa Ki la "thu vao". ganh vac cic hifn
+0.216	0.498	0.569	tuong do Loc, Quyin, Khoa tqo thinb: do do, d mot mic d0 nao do，
+0.216	0.475	0.569	menh tgo se ki vong o sur trg gtip, hop tic cia than hfru, hofe k
+0.216	0.453	0.569	vong ho mang lai dieu tot cho minh. Nhung vi Hoa Ki khong cich
+0.223	0.430	0.554	ido "thu vio"， nen minh tao sE vi sur ki vong khong thich dang hog
+0.223	0.410	0.554	Iuh do cia minh mi cam thiy bi hut hang. O day con co y trong l
+0.212	0.385	0.572	minh tao tra giid qud nhitu cho ki vong dugc ban be quan tam，
+0.212	0.362	0.320	nhumg lai khong duoc bio dip hop Ii.
+0.268	0.340	0.520	（4） TiGp theo tren, Hoa Ki con co tie dung quin vao, dinh
+0.216	0.317	0.572	vao; tuy doi tuong qua lai khong tro gitip menh tao, nhung menh tao
+0.212	0.298	0.572	Iai co cha kh6 xir, bat buoc phai kit giao, phai quan tam; con co y
+0.216	0.275	0.565	turong la, hanh vi cia menh tao bi chinh ki vong. cia mninh urGe thic
+0.212	0.252	0.572	nhung rit cufc van khing c6 cho nao t6t, ngubi dbi xir voi ban be
+0.212	0.230	0.387	nhur vay nen chon thai do lanh nhat mdi ding.
+0.264	0.207	0.520	（5） Vi cung no boc la "tha cung"， truing hop co Hoa Ki, la
+0.216	0.185	0.572	khong caich nio dinh chi va "thu vao"， ma con quay lai xung cung
+0.216	0.163	0.565	huynh de. Nhung cung huynh de la cung vi dien trach cia cung tas
+0.216	0.142	0.569	bach, co ham nghia la "kho gitr tien”， bi H6a Ki xung, la chi ve tinh
+0.212	0.098	0.164	KHAM THIEN BINGHI
+0.747	0.090	0.033	237

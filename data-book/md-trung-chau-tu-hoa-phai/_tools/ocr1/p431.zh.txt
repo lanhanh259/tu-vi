@@ -1,0 +1,18 @@
+0.271	0.918	0.521	Ngubi phoi ngiu rat co duyen voi nguoi chung quanh, lo lieu
+0.208	0.895	0.584	vifc nha co bai ban, quan he gia dinh rat t6t, tai vy do ngubi phoi
+0.212	0.872	0.480	ngau quan li, thuong co ka hoach ro rang, khong Iang phi.
+0.268	0.852	0.520	Cong viic hay su nghitp dieu duoc gia dinh vh ngubi phoi
+0.208	0.830	0.119	ngiu tre lurc.
+0.271	0.785	0.416	Cung dien trach phi H6a Khoa nhap cung tir ni：
+0.268	0.760	0.525	Cia dinh kha gia, gia phong tot dep, cufe sdng binh yen, it
+0.212	0.738	0.431	song gio.gap nan tai co the duoc quy nhin giip do.
+0.268	0.717	0.520	Con csi thong minh, di thuong, co khi chat, co thanh danh o
+0.208	0.693	0.097	ben ngoii.
+0.271	0.650	0.442	Cung dien trach phi Hoa Khoa nhip cung tai bach：
+0.264	0.628	0.528	Tai chinh cua gia dinh menh too c6 nhitu tro luc, se co tinh
+0.216	0.562	0.431	khhc gioi hitn hoa, rong rii，. nhung khong tiy tifn.
+0.271	0.517	0.431	Cung diin trach phi Hoa Khoa nhap cung tat Ach：
+0.267	0.492	0.525	Sinh hoat gla dinh co quy lust. co the khie manh binh ane neu
+0.212	0.470	0.361	sp non tai, de dugc guy nhan tuong trg.
+0.208	0.225	0.364	goi email.."ton do" ca ngiy voi ban be.
+0.491	0.095	0.305	TRUNG （HAITE NI DATISO -TEHOA PILI

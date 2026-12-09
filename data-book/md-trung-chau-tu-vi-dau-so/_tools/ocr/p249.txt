@@ -1,0 +1,36 @@
+0.211	0.935	0.641	Thiên Đồng gặp tứ sát, Thiên Phú, Địa Không, Địa Kiếp, thi
+0.136	0.914	0.435	anh chị em hình khắc bất hoa, nên ở riêng.
+0.211	0.892	0.643	Thiên Đồng độc tọa ở cung Thin hoặc Tuất, có anh em khác mẹ;
+0.136	0.868	0.665	gặp Tà Phụ, Hữu Bật, Văn Xương, Văn Khúc, thì sáu người trở lên.
+0.207	0.848	0.637	"Thiên Đồng Cự Môn" anh chị em ba người, có điều tiếng thị phi.
+0.207	0.826	0.645	"Thiên Đồng, Thiên Lương" thì ba người, có ngâm tranh
+0.133	0.804	0.719	chấp. Nếu "Thiên Đồng, Thiên Lương" ở hai cung Dân hoặc Thân
+0.133	0.780	0.478	mà gặp sát tinh, phần nhiều không có anh em.
+0.205	0.759	0.413	"Thiên Đồng, Thái Âm" thì năm người.
+0.207	0.716	0.156	(6) Liêm Trinh
+0.207	0.692	0.645	Liêm Trinh nhập miếu, anh chị em hai người, thông thường
+0.131	0.669	0.265	chủ về tình cảm hòa hợp.
+0.205	0.648	0.649	Liêm Trinh hội các sao cát Tả Phụ, Hữu Bật, Văn Xương, Văn
+0.133	0.626	0.721	Khúc, Thiên Khôi, Thiên Việt, Thiên Quý, Thiên Phú, anh chị em
+0.133	0.602	0.298	năm người, còn lại ba người.
+0.207	0.581	0.649	Liêm Trinh gặp tứ sát, Địa Không, Địa Kiếp, Thiên Hình, chủ về
+0.133	0.560	0.676	hình khắc, nạn tai, tật bệnh, hoặc bất hòa, nên ở riêng hay ở nơi khác.
+0.205	0.536	0.435	"Liêm Trinh, Thiên Tướng" thi hai người.
+0.205	0.514	0.647	"Liêm Trinh, Thiên Phủ" thì hai đến ba người; gặp Văn
+0.133	0.491	0.509	Xương, Văn Khúc, Tả Phụ, Hữu Bật thì ba người.
+0.205	0.469	0.647	"Liêm Trinh, Tham Lang" thì hơi ít, có anh em cũng dễ gây
+0.131	0.445	0.536	oán giận; thêm sát tinh thì chủ về không có anh em.
+0.205	0.425	0.396	"Liêm Trinh, Thất Sát" thì một người.
+0.205	0.403	0.649	"Liêm Trinh, Phá Quân" thì một người, nhưng tình cảm dễ
+0.133	0.379	0.152	xảy ra bất hòa.
+0.205	0.337	0.152	(7) Thiên Phủ
+0.207	0.312	0.643	Thiên Phú thủ cung huynh đệ, chủ về nhiều anh em, năm
+0.133	0.290	0.144	người trở lên.
+0.209	0.268	0.645	Thiên Phủ gặp Văn Xương, Văn Khúc, Thiên Khôi, Thiên Việt,
+0.133	0.246	0.669	Tả Phụ, Hữu Bật, anh em nhiều tài năng, mà còn giúp đỡ lẫn nhau.
+0.209	0.223	0.643	Thiên Phú có Vũ Khúc, Liêm Trinh hội hợp thì có hình khắc.
+0.135	0.200	0.717	Gặp thêm Văn Khúc thì chủ về anh chị em phần nhiều giả dối. Gặp
+0.136	0.179	0.717	thêm tứ sát, Hóa Ki, Thiên Hình, Địa Không, Địa Kiếp, Đại Hao thì hình
+0.135	0.157	0.699	khắc bất hòa, hoặc anh chị em chi có hai người, cần mệnh tạo giúp đõ.
+0.136	0.111	0.037	252
+0.470	0.113	0.382	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

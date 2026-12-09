@@ -1,0 +1,37 @@
+0.129	0.936	0.729	thang dau 6c cung khong dugc binh tinh, hon nira, tu turimg thi nhu
+0.131	0.914	0.727	ngva phi vuron nhay, khong the chuyen chi suy nghi vao mot van
+0.131	0.892	0.039	de.
+0.209	0.869	0.649	Liem Trinh co Hba Tinh va Linh Tinh ding do, chiu vE tinh
+0.131	0.846	0.729	tinh hai hot nong nay. Liem Trinh cd Kinh Duong va Da La dong do.
+0.129	0.824	0.729	thuong khong the nhan nhin nguoi khac, de xay ra tranh chap, hay
+0.129	0.800	0.310	co tinh huong boi roi kho xur.
+0.209	0.778	0.649	Liem Trinh Hoa Ki thi cung phic dirc, thi thurong thay cap
+0.129	0.756	0.729	rap suot ngay, lo nghi nhieu nhung phan nhieu lai khong co can
+0.131	0.733	0.727	nguyen, khong co y niem kiem soat. Neu lai co Dia Khong. Dia Kiep
+0.131	0.711	0.727	dong do, thi sinh hoat vat chat hing thieu, con tinh th ain thi cam thay
+0.129	0.688	0.731	trong rong. Gip cac sao sat, hinh, ki nang thi doi ngubi khong co lac
+0.131	0.667	0.047	thu.
+0.209	0.642	0.651	Liem Trinh ua co Thien Phi hoac Thien Tuong dong do hay
+0.129	0.621	0.731	hoi chieu, khong co sao hung, chi ve tinh tinh khoan dung don hau，
+0.129	0.597	0.729	virng vang. Gip them cat tinh, thi cuoc doi huong thu vui ve; co dieu
+0.129	0.576	0.458	cufc song van nao nhift va bon ba ban ron.
+0.205	0.553	0.655	"Liem Trinh, Tham Lang" d6ng d6, chi ve hifu dong, trbi
+0.129	0.530	0.731	noi, bon ba ban ron, tinh than co khuynh huong hurong thu vat chat.
+0.131	0.507	0.727	Neu lai co cac sao dao hoa hoi hgp, thi cupcdoi phong luru, ty danh
+0.129	0.485	0.487	gia minh cao; neu sat tinh nang thi bac phurdc.
+0.205	0.463	0.655	"'Liem Trinh, That Sar" d6ng d6, chi va cuocdoi ban ron, vat
+0.129	0.441	0.729	va, di co them sao cat hoi chieu, than tam van bat an, hom nira, menh
+0.129	0.417	0.602	tao con kh6ng gibi suy nghi, thurong hay co tinh vo doan.
+0.205	0.395	0.651	"Liem Trinh, Pha Quan"dong do, chi vE khong chiu yen
+0.129	0.373	0.727	tinh, hay do du, thieu qua quyet, vi vay khi hanh dong dE xay ra
+0.129	0.350	0.731	thay doi, lam tang ban ron vat va va lo nghi. Neu Hoa Ki thi su6t doi
+0.129	0.328	0.729	khong co ngiy nao huong thu an nhan; chi biet mang het tam tur tinh
+0.129	0.306	0.731	cam goi vao trong cong vifc, dat duoc thanh cong trong sy gian khd，
+0.129	0.283	0.388	do la lac thi lon nhat cua nguoi nay.
+0.205	0.240	0.154	（7） Thien Phi
+0.207	0.216	0.649	Thien Phi rhap cung phic dirc, chi vE tu tuong vimg vang，
+0.129	0.193	0.727	khoan dung, don hau, neu nguoi khac pham sai lam, thuong c6 long
+0.129	0.172	0.087	tha thir.
+0.205	0.149	0.649	"Thien Phi, Loc Ton" dong do. phan nhieu mang het tinh
+0.129	0.105	0.232	KHAM THIEN GIAM BI CAP
+0.803	0.098	0.043	381

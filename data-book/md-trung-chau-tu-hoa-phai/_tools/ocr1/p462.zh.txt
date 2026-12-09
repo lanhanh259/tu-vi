@@ -1,0 +1,35 @@
+0.216	0.920	0.572	khi nhirng gi cia Hoa Loc ［nam sinh］ khong con gi thi dimg lai, tirc
+0.212	0.898	0.472	la chap nhan hau gua cta qus trinh tieu xai het sach nay.
+0.275	0.875	0.513	Ve truing hop Hoa Loc lai tu H6a Lic ocung minh.co nhan
+0.216	0.855	0.572	cho rang "khong biet tran quy nhing gi minh cor”. "co phiic khong
+0.216	0.835	0.572	bitt huong"， day la do boi canh thbi dai va quan niem lE nghi duong
+0.275	0.790	0.480	Liic cung phu the thiy Hoa Lec ［nhm sinh］ lai ty Hoa LOc：
+0.275	0.768	0.513	Tu Hoa Loc ric la, phuong thirc huing "H6a Loc" cia ngudi
+0.216	0.747	0.572	phoi ngiu la "tifu xai cho het cai thinh y" cia menh tao, lam cho
+0.216	0.725	0.572	menh tao phai "oan than" la ngubi phoi ngiu khong biet tran ticc cai
+0.216	0.702	0.572	phic ma “ngubi ay" co. Loi oan than niy la phat xust tir goe di cia
+0.216	0.682	0.569	menh tgo, duong nhicn ngubi phoi ngiu cia ho se cho rang vi c "hi
+0.216	0.660	0.572	su" d6 li durong nhien, di tieu xai het tien khong phai la du tinh cia
+0.216	0.637	0.572	menh tao, nhung augc yeu La phai nhur viy. co dap ing hay khong la
+0.216	0.615	0.572	mot chuyin khhc, xa hoa la "phai nhur viy"：d6 la tra gid cho vifc ket
+0.216	0.593	0.572	hon, mifc di menh tao di chay khap noi de vay tien. Hoa Loc lai tu/
+0.216	0.572	0.569	Hoa Loc o day Ia y tuong: trong cudc sdng hon nhan ngubi phail
+0.216	0.552	0.572	nglu tan tinh Heu xas "khi Hoa Loc"， co thf lam cho menh tao oan
+0.216	0.527	0.572	gian, luc nghiem trong tham chi con Lam cho ban be thin hiru bin
+0.216	0.503	0.572	San, con chch tieu xai nhur the nio thi phai xem sao nao Hoa Loc ［nim
+0.216	0.483	0.390	sinh］ vh tur Hoa Loe moi co the duo ra luin giai，
+0.275	0.462	0.509	Cung tai bach Ia "ngi cung"， luic cung tai bach co H6a Loc
+0.212	0.438	0.572	［nam sinh］ Lai tu Hoa Loc, chc ban si giai dodn nhur thf nio? Hoa Loc
+0.216	0.417	0.572	d cung tai bach, doi khai la y tuong: co nhfeu cdch kitm tien, rat thids
+0.216	0.397	0.572	kitim tfen, bitt kitim tfen, thich bitu hien bin than, co tinh ngubi, lim
+0.216	0.372	0.572	cho ngubi ta co cam giic minh co nhftu tien va rst biet kifm tien.Vi
+0.216	0.350	0.572	viy lic Hon Loc Iai tu Hoa Loc, la g tugng: do co tinh xa hoa, thid
+0.212	0.328	0.576	huing thu mi menh tao mang tien kitm duoc ra tieu xai hat mor
+0.216	0.307	0.572	cach ling phi: ai thay cang choang ngop truoc cach tieu xai cua
+0.216	0.283	0.572	menh tao, co rat nhieu co hoi kiem tien bi cai tinh thich nhan ghet vat
+0.216	0.262	0.572	va cia menh tao chin mit: t6 ra da tinh vi co so cau, nhumng bi nhin
+0.216	0.240	0.375	thfu hoac khong duoc danh gid la co thanh y.
+0.275	0.218	0.513	Chi xem xet tir hoa ［nim sinhl. ma khong tim hitu dong thail
+0.216	0.195	0.569	tur hoa, ching ta se khong nhin thay durge mit thim sau hon cia
+0.216	0.173	0.572	nhan tinh. Giai thich o tren chura phai la mo ta toin dien ve hien
+0.216	0.153	0.569	turong Hoa Loc Igi tu Hoa Loc, hi vong ban doc co the dua vao tinh

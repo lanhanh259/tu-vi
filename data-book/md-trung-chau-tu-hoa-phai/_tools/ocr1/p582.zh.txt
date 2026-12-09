@@ -1,0 +1,37 @@
+0.275	0.920	0.513	Pham tinh hinh phi Hoa Loc, H6a Quyin, Hoa Khoa, hoic
+0.216	0.898	0.572	H6a Ki nhip cung "2"， "8"， deu thuong chi ve tinh thich hur vinh，
+0.216	0.877	0.572	huong lac, tam thian bat dinh, lac quan, phong Iuru tao nhi. Hai cung
+0.216	0.855	0.572	“4" va "10" lhn cung vi gini tri, cung vi dao hoa; cho nen ldc phi hoa
+0.216	0.833	0.572	nhap cung am huynh de va no bec, la vui choi, tieu xai tien voi ban
+0.216	0.810	0.572	be. Con phi Hoa Loc, Hoa Quyen, Hoa Khoa, Hba Ki nhip cung sit
+0.216	0.788	0.572	ach, la vui choi co sic thai nhuc duc, chi ve tinh duc manh.Cung ti
+0.216	0.765	0.572	nir chi ve dio hoa, vi viy khong dupc phi Hon Loc hay Hoa Kinhjp
+0.216	0.745	0.572	cung phu the. NEu cung tir nir phi H6a Los, Hoa Quytn, hay H6a
+0.216	0.722	0.572	Khoa nhap cung phu the, thi chi ve mu6n co nhi phong: phi Hoa Ki
+0.216	0.702	0.572	nhap cung phu the, li vung trom G ben ngoai （khong co danh phan）.
+0.219	0.678	0.569	Cung tir nir phi/ H6a LAc, Hda Quyitn, hay Hon Khoa nhip cung
+0.216	0.655	0.572	quan lac vh xung cung phu the, chi ve dao hoa vui choi 6 ben ngoai
+0.216	0.635	0.178	khong mang ve nha.
+0.275	0.612	0.513	Cung tir nt la cung ding de dodn cich cuc dio hoa, neu
+0.216	0.588	0.572	khong co cich cuc dio hoa, di mutn dio hon caing khong dupc.
+0.216	0.568	0.572	Cung tir nor phi Hon Ki nhgp cung phu the, Ia dio hon cia menh t0o.
+0.219	0.545	0.569	Cung tai bach phi Hoa Loc, Hoa Quyin, Hoa Khow, hay Hoa Ki nhap
+0.216	0.522	0.572	cung tir na, Ih dio hoa cin ngueil phoi ngiu. Cug tir no phi Hoa
+0.216	0.500	0.572	Loc nhip cung tai bachs, lh menh tao c6 duyin voi nguoi，. c6 the kitm
+0.216	0.478	0.576	tfen trong nginh giai tri （Loc, Quyin, Khos, Ki deu gidng nhau, o
+0.216	0.455	0.554	diy la tr hoa phht xuat tir cung tir nir true titp nhap cung tai boch，
+0.275	0.433	0.513	Cung menh phi Hon Lec nhap cung phu the, nam menh at
+0.216	0.412	0.572	anh tudin, noe menh thi mi le （ndi ve phitn mat. Cung thi bach phi
+0.216	0.390	0.572	Hoa Ki nhap cung tat dch, mudn kitm tfen at phai lao tfm lao luc：
+0.216	0.368	0.572	cung tai bach phi Hoa Loc, Hba Khoa caing chi vi lao tam. Cung tai
+0.216	0.345	0.572	bach phi H6a Quyin chi ve lao tim lao luc: nhung cung tai bach phi
+0.216	0.323	0.572	Hoa Quyin nhap cung &t ach, thi khong mu6n Jam nhing cong vifc
+0.216	0.303	0.483	vit va, khong ura lao luc, thich kiemn tien mot cach di ding.
+0.275	0.280	0.513	Cung tat ich plvi Hoa Loc, Hoa Quyen, hay H6a Khoa nhip
+0.216	0.258	0.572	cung tai bach, chi ve phsi nam phai kieim tien tir phai nir, nhu lam
+0.216	0.235	0.572	Sn trong nginh gini tr, kinh doanh mi phaim, nhing sin phim tieu
+0.216	0.213	0.572	ding cia phai ni. NCu la nir menh thi nin sinh nhai bing nghe
+0.216	0.192	0.572	thust, nhur ca si, dien vien hoic chuyin vien thim mi. Cung sit ach
+0.216	0.170	0.572	phi H6a Ki nhap cung tai bach, nir menh nen muu sinh bang nganh
+0.216	0.130	0.152	KHLAM THIENEINGH
+0.747	0.118	0.033	583

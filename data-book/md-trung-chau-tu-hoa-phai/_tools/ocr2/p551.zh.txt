@@ -1,0 +1,34 @@
+0.346	0.919	0.177	Tuong o benh: ph6i （tang phe）
+0.346	0.897	0.118	Mau sde: ving tring，
+0.346	0.855	0.105	5.1.14. Pha Quin
+0.349	0.811	0.346	Quy thiy, thufc am, la sao thufc Bac Dlu; cai quin chong
+0.305	0.791	0.390	con trai, no boc; o s6 lh sft khi, con goi lh "hao tinh"， cing la mit sao
+0.305	0.769	0.390	“c khhe" （c6 dfc va hinh khkc）， tinh ndng voi nhifu tur duc, ca tinh
+0.305	0.746	0.390	manh, khdng chiu thua, co thm li ua dhp ira, khong thich nhan rot.
+0.308	0.726	0.387	loi noi de mich Iong nguei khke, Lim vife rat thutt thuc, khong lam
+0.308	0.704	0.185	thi thoi, da Lam thi lam din cing
+0.346	0.684	0.349	Pha Quin nhip cung mfnh, tnude glp kh6 khin sau moi de
+0.308	0.662	0.387	dang, co difm dai thinh hole dai bai. Phi Quln nhip cung menh, so
+0.308	0.638	0.382	o cung Ti, holc Ngo, ln y tupng: quytn quy. phat dat, thanh tyl
+0.305	0.620	0.387	nhung vin IGc tre khong tSt: o ckc cung khic thi bon ba nhifu, lac
+0.305	0.598	0.028	tam
+0.346	0.574	0.349	Pha Quln o cic cung Ti Nigo, Mho, holc Diu, duyin voil
+0.305	0.552	0.390	nguoi kha tot, nhifu tha tac nhung ni menh rait sg Pha Quin tha
+0.308	0.530	0.387	cung menh, co them Dia Kitp d6ng cung, hon rhin khong t6t dep.
+0.308	0.510	0.387	cin phai tu tim duong tinh nhifu, nfu khing se dl burbe vio choin
+0.308	0.487	0.064	plong trfin
+0.346	0.465	0.346	Pha Quin nhip cung phu miu, bat loi ve cha me. nin nhin
+0.308	0.446	0.385	cha me nubi thi tot hon. Ph Quan cing Ih sao "huyet quang , dail
+0.305	0.423	0.303	voi bin thin mna noiu phiin rhieu chi vE ngogi thuong.
+0.346	0.401	0.349	Pha QuSn o cung tii bach, nhu thiin tai di qua duing, tien
+0.308	0.379	0.387	den roi ten di, khong gibi quin I ten bac, khong ai sirc kifim sost
+0.305	0.355	0.390	tien bac, tot nhait nin gbi tlfn vio ngin hing khing nin git tifn mat
+0.308	0.335	0.387	qus nhieu, de tranh bi anh hubng cia Phi Quin la "hao tini" lam
+0.305	0.315	0.085	t5n thi, hao tai，
+0.346	0.291	0.349	Pha Quin o cung phu the, cung ti ni, de bi mat mot bin, tic
+0.308	0.271	0.241	co j vi giu khong dups, hitn tugmg hao n5n.
+0.346	0.247	0.349	Pha Quan o cung no bok, mu6in tim tri am rat kho, cach cuc
+0.308	0.226	0.236	ve ban be khong cao, khong dugc trg giup.
+0.346	0.205	0.346	Phs Quin o cung quan lic, sf nghitp ghp nhifu bitn ding.
+0.305	0.184	0.085	trSi sut rat lon
+0.346	0.162	0.315	Pha Quan cung phic dic, lao tam nhieu, thanh tinh it.

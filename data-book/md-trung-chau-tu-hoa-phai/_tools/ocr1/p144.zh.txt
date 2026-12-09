@@ -1,0 +1,36 @@
+0.275	0.920	0.513	（7） H6a Quyin chi ve bitn dong, sbi noi: Hda Quyin d cung
+0.216	0.897	0.572	menh thi van trinh cudc doi tat nhien se nhieu thang tram. Neu ban
+0.216	0.873	0.572	than sao Hoa Quyen co tinh bien dong khong yen, hoic cac sao d
+0.216	0.852	0.572	cung vi co dia chi xung dot voi tinh cia sao, gip Hoa Quyin cung
+0.216	0.830	0.572	menh, se kho tranh mot doi bon ba, gip nhieu song gi6 trac trb, nim
+0.216	0.807	0.219	trai du thoi doi nong lanh，
+0.279	0.783	0.498	o Luc cung menh Jam cung vi phuc auc cua cung phu the
+0.223	0.763	0.554	hi menh tao co tinh vot vang, hap tap, de bi.kich dong, se anh furon
+0.216	0.740	0.572	din trang thai tam Ii cia "mot nia kia"； ho luon mu6n ding thoi
+0.216	0.717	0.572	gian ngan nhat de tao ra hieu qua Ion nhat: sau khi ket hon, cudc
+0.216	0.695	0.572	sdng chung cia hai ngubi se thty cang thang. cing khong logi tnir
+0.216	0.673	0.572	truing hop vi menh tao co tinh cim ben ngoai khifn cho ngubi phoi
+0.216	0.650	0.193	ngau phat buon phien.
+0.275	0.630	0.513	（9） Cung menh la cau noi gira cung phu mllu va cung huynh
+0.216	0.607	0.572	de, Hoa Quyin d cung menh, bin thin menh too Ja nguei chi chot
+0.216	0.582	0.572	trong gia dinh; noi mot cach tuong doi, Idc quan he gita che me va
+0.216	0.562	0.572	anh em hoi cing thing thi menh tqo thuimg la ngudi dimg ra hca
+0.271	0.517	0.517	（10） TIp theo tren, ntu lly cung huynh de dai bifu cho me：
+0.216	0.497	0.572	tnring hop cung phu mlu hay cung tat ich co chc sao dio hoa, hosc
+0.216	0.472	0.572	16 hop sno d cung huynh de vh cung no boe khong t6it, thl c the
+0.216	0.448	0.572	quan he gitra cha vi me khong dugc hoa hop, mi menh tao Ih chlu
+0.216	0.428	0.037	noi.
+0.275	0.405	0.513	（11） Cung mfnh Ia cung vi dien trach cia cung tir ni, tnring
+0.216	0.382	0.572	hop co Hoa Quyin, menh tao co the la nguoi rat uy nghiem, khien
+0.219	0.358	0.569	con cai o trong nha bi ap luc rit ning, tuy con chi huong ve gia dinh，
+0.216	0.338	0.413	nhumg clng co phin so trong d6, nen it khi onha.
+0.275	0.292	0.513	Hoa Quyin ［nam sinh］ o cung menh co thc dung nang ban
+0.216	0.270	0.572	thain Ien, nhumg tinh cia sao hda cing se co tfc dong khdc nhau. Vi|
+0.216	0.250	0.572	du nhu Thifn Co thuoc moe, con Hba Quytn Iai thude hba: ldc Thien
+0.219	0.227	0.569	Co Hoa Quyin, hoa tinh se thira the noi Jen, co the bieu hien tri tue
+0.219	0.203	0.569	cia Thien Co mot cach ro ret, vi vay tai nang se hon nguoi mot bac.
+0.219	0.182	0.569	cing nho vay. co hbi trong cubc doi cing theo do ma nhan len. Thien
+0.219	0.158	0.569	Co con co tinh chait bien dong, chuy ein bifin, mot khi H6a Quyitn, neu
+0.219	0.138	0.569	G cung ha tre cho tinh chat bitn dong, chuyin bith cia Thien Co
+0.219	0.092	0.149	KHAN THIEN BIAGHI
+0.751	0.085	0.033	145

@@ -1,0 +1,38 @@
+0.308	0.919	0.385	kich, la cach auc "Ki pha Loc'： nhe thi chi va tranh chap, ch cuoc dol
+0.308	0.899	0.385	nay vira la tinh, vira la yfnu, vira la oin, vira lh hin, keo dai trien
+0.308	0.877	0.385	mitn, truing hop nghiem trong o6 the se li hhin. Mutin biet day la
+0.308	0.855	0.382	truing hop nhe hay nghitin trong, thil phli xem sao H6a Ki c6 I6r
+0.308	0.835	0.382	hon sao H6a Lic khing ntiu Iin hom thi diy la truing hop nghien
+0.308	0.813	0.385	trong, Ngoli ra, cin phai xem t5 hop sao b cung phic die dE doan
+0.310	0.791	0.382	cht hung. Trong tinh trang cung phu the phi H6a Lic nhap cung
+0.308	0.769	0.385	menh phi HGa Ki nhfp cung thiln di, thuing thiy kho thinh thin
+0.308	0.747	0.385	hode thiy kat hin mufn. Tim hifu kft cfiu cia cung phdc dirc thi co
+0.308	0.727	0.118	thE biet duoc dip in
+0.349	0.707	0.344	Nhieu ngwoi b cung minh va o cung pinu the deu lh cht tich，
+0.310	0.685	0.382	neu chi cin ci vaoy tupng cia che sao, thi kho ma doin ra li do tai
+0.310	0.663	0.380	so duyin phin khing dEn? Tai seo hai nguol yfu nhau se phii chio
+0.310	0.640	0.379	tay? Tai sao...7 Lai lhy goc df cia nguit phoi ngiu de phan tich tirly
+0.308	0.620	0.382	cinh niy. Hoa Loc vi H6a KI deu nhip "ngl cung" cia nguoi pho）
+0.308	0.598	0.385	ngiu, a6 la hop tinh hop li, khbng co gi sai nhumg H6e Ki lai dap Jen
+0.308	0.576	0.385	cli chin dau cia minh tao, hom niza, Hoa Lic cia menh tao tuy vio
+0.308	0.551	0.385	cung phu the, nhung con Hoa KI? Co l no se dth xung kich cung
+0.308	0.530	0.385	phu the. Sau khi xean xet 6 gbe 45 cin mfnh tao ro rang menh tgo
+0.308	0.508	0.385	phai trd gis toln bo cho tinh yeu, nhung oo the lai chude odn giin.
+0.308	0.487	0.385	Logi cich cuc niy c thi nhin ra tpi sao tinh ytu nam nir trong cufc
+0.308	0.463	0.385	sing hifn thuc thuimng co tinh trang phir tap xum hop roi chis li ail
+0.308	0.441	0.382	oin tinh siu. Duong nhien, trai gaf giao du voi nhau, yeu nhau, yeu
+0.308	0.421	0.382	don phuong, thit tinh, chia tay.v.v.. c6 rat nhifu tinh huding, trong
+0.308	0.397	0.292	tiet nay ching toi chi phin tich mnot goe nihd mi thoil
+0.349	0.375	0.344	Nhur chc ban da bitt, mun phit huy diy di cong dung cis
+0.308	0.354	0.382	Ti Vi DSu S5, nhat dinh phai xem xet chc cung c6 tir h6a toa lac, vi
+0.308	0.333	0.382	bat ai mot sur kifn trong Gai nio xiy ra tir diu cho dtih cubi deu c
+0.308	0.310	0.382	Iien quan mat thiet voi ti hoa Nhung vai tro cia chc sao khic ngoil
+0.308	0.288	0.382	chinh tinh va tir hoa cing khing duroc xemn thuing. Gia thiet trong
+0.308	0.266	0.382	cung phu the thay c6 Kinh Duong, lh hhung tini; vay menh tao aa
+0.308	0.247	0.382	mang tic dung phs hoai dit o cung phu tha, chs chang phai ngudr
+0.308	0.221	0.385	phoi ngiu mang "dgi dao' din phs hoei Diy la nhin thirc co bin，
+0.308	0.200	0.385	bgn doc cin ghi rhb de bube vho cinh gibi thim siu homn cia Tir Vi
+0.308	0.180	0.046	Diu S5.
+0.349	0.158	0.344	Cung phu the bi Dia Khong va Dia Kitp' giip （trong cung
+0.308	0.116	0.077	THENCO LUAN
+0.667	0.109	0.021	6s

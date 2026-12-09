@@ -1,0 +1,38 @@
+0.448	0.918	0.088	MỤC LỤC
+0.297	0.855	0.144	PHẦN 2: THIÊN CƠ LUẬN
+0.297	0.837	0.069	CHƯƠNG 1*
+0.297	0.818	0.162	LUẬN VỀ CUNG VỊ VÀ CUNG
+0.297	0.803	0.241	I.I. ĐỊNH NGHĨA CUNG VỊ VÀ CUNG CHỨC
+0.313	0.786	0.223	1.1.1. Phân biệt hảm nghĩa có tính chuyên thuộc
+0.341	0.766	0.123	she sung chus va cung se
+0.313	0.751	0.179	1.1.2. Tỉnh tuyết đổi và tính tưong đổi
+0.310	0.715	0.282	1a g ia ie ong l ae ca coe vi a cong he
+0.297	0.689	0.144	1.2. CUNG VỊ TÔNG LUÂN
+0.297	0.670	0.167	1.3. CỤNG CHỨC TÔNG LUẬN
+0.297	0.652	0.205	L.4. SAU TUYỀN CỦA 12 CUNG CHÚC
+0.297	0.636	0.244	1.5. QUẠN HỆ NHÂN QUẢ CỦA CUNG CHỨC
+0.297	0.618	0.236	1.6. PHẬN BIỆT NGÀ CỤNG VÀ THA CUNG
+0.297	0.603	0.246	1.7. PHÂN BIỆT CUNG ẢM VÀ CUNG DƯƠNG
+0.315	0.582	0.228	1.7.1. Y nghìa vận đụng các cung âm (cung sở lế)
+0.313	0.569	0.200	1.72. Khải niệm cung phối đôi ăm dương.
+0.297	0.551	0.323	1.8. KHẢI NIỆM LẬP THẢI CỰC VÀ CUNG CHỨC HOÀN VỊ
+0.315	0.513	0.077	1.3.2. Cung huyn
+0.403	0.515	0.069	đệ lp thải cực
+0.315	0.498	0.149	1.83. Cung phu thể lập thải cục
+0.408	0.448	0.054	lp thái cục
+0.410	0.431	0.054	Hập thải cục
+0.387	0.412	0.077	bộc lp thải cực
+0.385	0.396	0.090	an lộc lập thai cục .
+0.318	0.380	0.067	1.8.10. Cung d
+0.382	0.380	0.100	tiền trạch lịp thải cục
+0.315	0.362	0.164	1.8.11. Cung phúc đức lập thải cực
+0.315	0.347	0.164	1.8.12. Cung phụ mẫu lập thái cục .
+0.300	0.332	0.264	1.9. LẬP CỰC VÀ VẬN DỤNG CUNG VỊ "KHÍ SỐ
+0.300	0.313	0.187	1.1Q. Ý NGHĨA CỦA CUNG THẢN -
+0.315	0.295	0.110	1.10.1. Vị trí cung thân
+0.315	0.278	0.162	1.10.2. Công dụng của cung thân -
+0.321	0.261	0.172	.10.3. Nguyên tác luận đoán cung thấi
+0.308	0.244	0.303	H1. KHAI NIỆM TAM PHƯƠNG NHẤT THE TAM DIỆN -.
+0.300	0.227	0.267	1.12. KHAI NIỆM TƯ CHINH MỆNH DI TỪ ĐIÊN -
+0.297	0.212	0.241	1.13. LUẬN ĐOÀN CUNG VÕ CHÍNH DIỆU .-.
+0.313	0.194	0.238	1.13.1. Phương pháp luận đoán cung vô chỉnh điệu.

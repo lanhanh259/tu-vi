@@ -1,0 +1,34 @@
+0.308	0.918	0.387	Van Khic rat giding nhur logi keo dinh, di wg ching co cai va dir doi
+0.308	0.896	0.387	tham chi ia dung den tay chin va nudc mnlt, nhung sau khi cam
+0.308	0.875	0.182	thong thi lai dinh nhau nihu keo.
+0.349	0.832	0.169	Cung huynh de co H6a Khoa：
+0.349	0.811	0.346	Cung huynh de co H6a Khoa c6 tac dung hba giai xung dot
+0.308	0.788	0.387	gita vo chong rat hinu hifu: cin tuong trung cho bic truing boi
+0.308	0.766	0.387	dong vai tro nguii hoa gitli cho hai ben. H6a Khoa co tc dung Iam
+0.308	0.746	0.387	cho hai ben dua vio li tih dE phin doin su tinh ding sai va thim
+0.308	0.724	0.387	chi lh thoa hitp nhau; du cudi cing hai nguit van khong cich nho
+0.308	0.702	0.387	sding voi nhau diin bac dfu, cing khong din nol noi xiiu hay tha
+0.305	0.680	0.079	nghich nhau！
+0.349	0.636	0.154	Cung huynh de co Hoa Kt：|
+0.349	0.616	0.346	Y tuong Ih, bat kE trude hay sau khi ket hon, truong boi cia
+0.308	0.592	0.387	'mot nia kia" deu thubc phe phin dst, bit k minh tao chiu dy khic
+0.308	0.571	0.387	the nio, va luon co ging Limr cho mnoi chuy in duoc t0t dep, cing khd
+0.308	0.551	0.387	Lam cho ho vul long, tao thinb tro luc K giling nhu chi h5 sdu chin
+0.308	0.530	0.387	o duing di. Trir phi cic sao d cung phic dic cht turing, vi chc sao d
+0.308	0.508	0.385	cung thien di co thc dung t6 dep: ntu khong, di tinh nhan wu N，
+0.308	0.488	0.295	cu6i cing cang phai chiu thua sic manh cia H6a Ki
+0.349	0.444	0.231	Cung huynh de co Hoa Tinh, Linh Tink
+0.349	0.421	0.346	Nhing Nic hai vo chong "dam pham'， cin chuin bi "nuoc
+0.308	0.401	0.387	da" dE ha nihiet bau khong khi dang boe lina, hole chusin bi binh ciru
+0.308	0.377	0.387	hoa di chiro chay... vi til nhitn hai ben se tranh cai Non tieng. imi.
+0.308	0.355	0.387	Nhumng "gting bai bing nhing ion le kho nghe cing la mot "phap
+0.308	0.335	0.385	mon phuong tifn'. co the "xi" rhing Sim ike chit chira trong ling.
+0.308	0.313	0.387	Chi cin cic sao o cung phu the thufe logi li tri, con cic sao d cung
+0.308	0.291	0.387	phic dirc khong bi hung tinh xim pham, thi hai nguoi co the ding
+0.308	0.269	0.387	phuong thirc “dim r hin' bing nhimg loi le kho nghe de hoa giai|
+0.308	0.246	0.144	"chuong khi trong long-
+0.349	0.205	0.233	Cung huynh de co Dia Kiep, Dia Khong
+0.349	0.182	0.346	Con duing gino iuru diy chuong ngai hai ben giong nhu bi
+0.308	0.162	0.387	mot chi bifn lon ngln cich, du khing muin nhung khong chiu noi
+0.308	0.113	0.021	142
+0.495	0.120	0.197	TRING CHAt TO VI DAE SO-TIHOA PHAI

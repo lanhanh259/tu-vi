@@ -1,0 +1,32 @@
+0.349	0.918	0.346	（2） Chc sao d cing mft cung se thc ding Lin nihau, cai bien
+0.308	0.897	0.097	tinh tinh cia sao：
+0.346	0.874	0.349	Hai chinh tinh dong cung goi la "song tinh"， hai sao se taic
+0.308	0.852	0.387	ding Ian nhau, nhu Lam mgnh them, kitm che Lin nhuau, phan tac
+0.308	0.830	0.387	dung, Nhur "Ti Vi, That Sar dong cung Iai thity H6a Lo, thi de tinh
+0.308	0.810	0.387	se "hoa sait lamn quytn'， Tir Vi do inh hurig cia Thit Sit va H6a Li
+0.308	0.724	0.387	deu thc dong Lin nhau, va am manh them hay Lam yeu di sirc manh
+0.308	0.700	0.215	cia chinh tinh, khong the xem thucng
+0.349	0.680	0.344	Lien quan din truing hop dom tinh hay song tinh, cling cin
+0.310	0.662	0.244	phan bift chl khhc nhau cia ching nhu sou
+0.349	0.638	0.344	• Nhu noi ve dho hoa thi Tham Lang, Litm Trinh, Thal
+0.310	0.614	0.382	Duong, Thdi Am, Thien Ding, Thin Luong, Vin Xuong, Van Khdc，
+0.310	0.591	0.385	Ta Phu, Hin Bat, Thitn Khal, Thukn Vift, HGng Loan, Thitn Hi, va
+0.310	0.571	0.385	Thitn Difu, song tinh hay dom tinh dfu duys. nhung chi vE ckc loai
+0.310	0.551	0.113	aho hoa khbc nhau
+0.356	0.529	0.328	Cic 15 hop song tinh dio hoa nhu "Tir Vi, Tham Lang
+0.318	0.508	0.369	Tham Lang, Lifm Trinh'， "Tham Lang, Dh La'， v.v...cing co sl
+0.310	0.487	0.054	khic biet.
+0.349	0.439	0.346	（3） Cic sao o cing mjt cung bi inh hubng cia clc sao o doi
+0.310	0.418	0.290	cung va tam phuong se cai bifh tinh va tinih cia saor
+0.349	0.394	0.346	Nhu Ti Vi doc toa o cung Ti se bi anh huing cia Tham Lang
+0.310	0.372	0.385	o cung Ngo: hole "Tir Vi, Thitn Tuong" d6ng cung se bi anh hurbng
+0.310	0.350	0.144	cia Pha Quin o doi cung.
+0.349	0.305	0.346	（4） Ngoai trir chc tnuing hop ding cung va tam phuong ta
+0.310	0.285	0.382	chinh, vi nghia ring, sao A se bi sao B giy anih hurbng, lam cai bien
+0.310	0.263	0.146	tinh tinh cia sao, nhur sau！
+0.349	0.239	0.344	• Nhu gip Thien Phu thi cin phai xem kem Thien Tuong, day
+0.310	0.219	0.385	Ia nguyin thc “phing Phi khin Tuing" （gip Thitn Phii thi phai xem
+0.310	0.195	0.085	Thien Tuing）.
+0.349	0.175	0.344	• Nhu Liem Trinh o cung minih va Thai Duong 6 cung vi sat
+0.310	0.155	0.287	ich, hai sao c6 quan he bifu li "nhat luc cing ting".
+0.310	0.109	0.077	THIEN CO LIIAN

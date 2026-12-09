@@ -1,0 +1,35 @@
+0.209	0.937	0.154	-Nguyen van：
+0.217	0.917	0.146	日月最嫌反背.
+0.213	0.895	0.298	Nhat Nguyet toi hiem phin bai.
+0.211	0.871	0.138	- Dich nghia：
+0.214	0.851	0.417	Thai Duong, Thai Am rat ngai phan bail.
+0.211	0.826	0.113	-Chu giai：
+0.214	0.807	0.639	Thai Duong d cung Ti, Thai Am & cung Nge; Thai Duong 6
+0.138	0.784	0.713	cung Tuat, Thai Am d cung Thin; Thai Duong cung Hoi, Thai Am
+0.138	0.762	0.392	d cung Ti, goi la "phan boi" （tro mat）.
+0.211	0.716	0.154	-Nguyen vin：
+0.218	0.695	0.172	阴阳左右合为佳.
+0.214	0.673	0.294	Am Duong ta hiru hop vigini.
+0.213	0.650	0.140	- Dich nghia：
+0.215	0.628	0.551	Thai Duong, Thai Am, Ta Phu, Hinu Bat tu hop la tat.
+0.211	0.604	0.115	- Chu giai：
+0.216	0.585	0.637	Laiy truong hop Thai Duong dong df voi Ta Phu; Thai Am
+0.140	0.561	0.715	dong do voi Hinu Bati la chinh cach. KE d6 la truong hop Thai
+0.140	0.540	0.616	Duong dong d6 vbi Hiru Bat; Thai Am dong d6 vdi Ta Phu.
+0.211	0.494	0.158	- Nguyen van：
+0.220	0.472	0.172	日月羊陀多克亲，
+0.216	0.450	0.419	Nhat Nguyft Duong Di da khdc than /tham.
+0.211	0.426	0.142	- Dich nghia：
+0.216	0.406	0.637	Thai Duong, Thai Am, Kinh Duong, Da La phain nhieu khac
+0.138	0.381	0.125	ngudi than.
+0.213	0.359	0.111	- Chi giai：
+0.214	0.339	0.341	Mieu vuong thi chua chac ding.
+0.209	0.292	0.160	•Nguyen vin：
+0.219	0.272	0.278	日月陷宫逢恶煞，劳碌奔波.
+0.213	0.249	0.495	Nhit Nguyft ham cung phing ac sat, lao luc bin ba.
+0.209	0.226	0.150	- Dich nghia：
+0.209	0.206	0.641	Thai Duong, Thai Am d cung ham gip ac sat tinh, chi vE vat
+0.135	0.183	0.117	va bonba.
+0.211	0.161	0.117	-Chi giai：
+0.136	0.117	0.236	KGHAM THIEN GIAM BICAP
+0.799	0.114	0.041	$25

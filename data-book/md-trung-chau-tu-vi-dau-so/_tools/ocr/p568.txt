@@ -1,0 +1,57 @@
+0.209	0.937	0.148	- Dịch nghĩa:
+0.209	0.921	0.614	Thiên Lương và Thiên Mã, là người phong hưu phiêu bạt
+0.207	0.891	0.123	- Chú giài:
+0.212	0.873	0.641	Ở hai cung Ti hoặc Thân thi khá nặng ở hai cung Dản hạt
+0.132	0.847	0.366	Hợi thì nhẹ hơn. (Xem hình 297)
+0.136	0.798	0.055	MẸNH
+0.298	0.803	0.023	TI
+0.326	0.805	0.084	PHỤ MÃU
+0.472	0.811	0.142	NGO PHÚC BỨC
+0.674	0.809	0.033	MUI
+0.713	0.806	0.096	BIÊN TRẠCH
+0.136	0.786	0.121	Thiên Lương hôm
+0.326	0.793	0.111	Thất Sốt vương
+0.715	0.793	0.102	Lim Triak ane
+0.823	0.798	0.031	Thia
+0.136	0.773	0.068	Thiên MB
+0.135	0.728	0.091	HUYNH ĐẸ
+0.328	0.732	0.272	Người sinh năm Hợi, Mão, Môi
+0.717	0.733	0.082	SỰ NGHIỆP
+0.830	0.727	0.027	DAL.
+0.138	0.715	0.072	Từ Vi bình
+0.329	0.715	0.384	Thiên Đồng gập Thiên Mã càng thêm phiều
+0.140	0.702	0.131	Thiin Turdag vurowg
+0.326	0.697	0.035	bạt
+0.135	0.658	0.080	PHU THÊ
+0.277	0.659	0.043	MÃO
+0.719	0.660	0.080	GIAO HƠU
+0.136	0.643	0.111	Thiên Co vuợng
+0.723	0.648	0.097	Mat Qude resey
+0.815	0.656	0.041	TUAT
+0.136	0.630	0.099	Cụ Môn miều
+0.136	0.586	0.062	TỪ NẾ
+0.277	0.587	0.138	DÂN TÀI BẠCH
+0.476	0.588	0.131	SỮU TẠT ÁCH
+0.694	0.587	0.099	TI THIÊN DI
+0.138	0.573	0.113	Tham Lang hình
+0.328	0.573	0.121	Thai Derng him
+0.532	0.573	0.099	Ve Kide mum
+0.721	0.573	0.103	Thin Diag ande
+0.328	0.562	0.103	Thai Âse midh
+0.532	0.563	0.099	Thidn Phe mid
+0.480	0.505	0.082	H. 207
+0.209	0.458	0.168	- Nguyên văn:
+0.216	0.433	0.277	*1*M9,*#5Z2*.
+0.211	0.408	0.536	Lương tú Thái Âm, khước tác phiêu bông chi khách.
+0.207	0.386	0.154	- Dịch nghĩa:
+0.211	0.361	0.511	Thiên Lương, Thái Âm, là người phiêu bồng.
+0.209	0.338	0.125	- Chú giải:
+0.211	0.312	0.653	Đây là nói Thái Dương, Thiên Lương ở cung Dậu, hội họp với
+0.129	0.292	0.223	Thái Âm ở cung Ti.
+0.205	0.243	0.171	- Nguyên văn:
+0.211	0.216	0.308	*Me*.s5A**3a.
+0.207	0.189	0.533	Lương Đồng Tị Hợi, nam đa lãng đảng nữ đa dâm.
+0.205	0.170	0.152	- Dịch nghĩa:
+0.207	0.142	0.651	Thiên Lương, Thiên Đống ở hai cung Ti hoặc Hội, nam nih
+0.126	0.118	0.622	phần nhiều phóng đăng, nữ mệnh phần nhiều đa dâm.
+0.124	0.062	0.251	KHÂM THIÊN GIẢM BÌ CÁP

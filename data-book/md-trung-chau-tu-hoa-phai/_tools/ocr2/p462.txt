@@ -1,0 +1,35 @@
+0.308	0.919	0.213	4.14. HÌNH PHÚ CỦA PHÁ QUÂN
+0.346	0.882	0.223	4.14.1. Ý tượng cơ bản của Phá Quân
+0.346	0.845	0.072	Giới thiệu:
+0.349	0.823	0.346	Phá Quân là sao thứ bảy của Bắc Đấu, sát khi đằng đằng
+0.305	0.800	0.390	trong mệnh số là "hao tinh" (sao hao tốn); chủ về họa phúc. Là sao
+0.305	0.778	0.390	chuyên quản về vợ chóng, con cải, nỗ bộc; với hàm ý là người phối
+0.305	0.758	0.390	ngẫu, con cái và bạn bè làm hao tốn thời gian, tinh thần, tiên bạc, cho
+0.305	0.736	0.390	nên thành "hao tinh". Nó là đại sát tinh, giống như đội quyết tử, đội
+0.305	0.712	0.390	tiên phong trong quân đội, xung phong phá trận lấy tranh đoạt và
+0.305	0.690	0.136	phá hoại làm mục đich.
+0.349	0.668	0.062	Tính chất:
+0.346	0.645	0.349	(1) Cưong cường hiếu tháng, thích khai sáng, nhưng tính
+0.305	0.625	0.364	nóng nảy, thiếu nhẫn nại, ưa mạo hiểm đầu co, cải cách, thay đối.
+0.346	0.601	0.349	(2) Không chú trọng bẽ ngoài, thích mới ghét cũ, bất mãn với
+0.305	0.579	0.267	hiện trạng, ưa phá lễ lối, tỉnh cương, it hòa hợp.
+0.344	0.557	0.351	(3) Ương bướng, cuống ngạo, đa nghỉ, lời nói thường có tính
+0.305	0.537	0.323	kích động, xúi giục, dám nói dám làm, hơi thấn kinh chất.
+0.346	0.515	0.064	Đặc điểm:
+0.346	0.490	0.346	(1) Thương ghét rõ răng, cực đoan, nặng tính chống đôi,
+0.305	0.468	0.141	không thích bị trói buộc.
+0.344	0.448	0.351	(2) Đối với người họ thích sẽ có thái độ rất gần gũi, sốt sẵng:
+0.305	0.424	0.382	còn đôi với người không hợp ý thi ngay cả chảo hỏi cũng lười biếng.
+0.346	0.402	0.346	(3) Phá Quản có ý tượng "bỏ cũ, cải cách", nên bất lọi về hôn nhân.
+0.344	0.384	0.349	(4) Quan sát sự việc rất nhạy bén, nặng tính đầu co, sau khi
+0.308	0.360	0.385	xem xét sẽ dốc túi đánh một phen, chỉ trong nháy mắt lập tức thấy
+0.305	0.338	0.062	thành bại.
+0.344	0.318	0.069	Hình thái:
+0.344	0.296	0.349	(1) Vớc người ngũ đoán, eo lưng đây đận, khoảng cách giữa
+0.305	0.274	0.336	hai lông mày khá rộng: nữ mệnh thì có tính lông mày tướng.
+0.344	0.254	0.349	(2) Đại biểu cho bộ vị co thể là sinh thực khí, tạng thận, thân
+0.305	0.231	0.056	kinh não.
+0.346	0.207	0.075	Vị tri địa li:
+0.346	0.190	0.346	Bến tàu, bải chứa container, bò biến, bò nước, thị trường, bãi
+0.305	0.165	0.110	xử li rác, kho hàng.
+0.492	0.130	0.200	TRING CHÂU TỪ VI ĐÀU SỐ - TẾ HÓA PHẢI

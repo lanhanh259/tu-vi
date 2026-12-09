@@ -1,0 +1,25 @@
+0.308	0.919	0.387	Pha Quan va Tham Lang, nin co tinh chat song tring dac biet: Bieu
+0.308	0.896	0.385	hitn be ngoii lanh dam, ha khkc cia That Sit: ding thoi con c6 "hund
+0.308	0.875	0.387	xung kich"， ding minh cia Phi Quin, va duc vong lom, cach xir su
+0.308	0.852	0.138	hoa hop cia Tham Lang
+0.346	0.832	0.349	• Nang Iuc thich img auxc manh, bat ci su vit gi ho da nhiic
+0.310	0.810	0.385	Jn duroe thi deu co the buong xusng duos. Co tinh than chinh nghia.
+0.308	0.786	0.387	khong co am muru xaiu voi ai, chin thinh d5i dai ngabi khac, nhmmg
+0.308	0.766	0.387	cing mudn ngubi khhc dsi dai minh chin thanh nhur viy: la mhu
+0.308	0.742	0.341	ngubi co long trung mi cin thufc loai mdt mac trung thanh.
+0.349	0.700	0.262	Khuyft difm cia ngvbi c6 Thit Sit tpa mfnk
+0.346	0.678	0.349	• Tinh haip tap, long de thing thin, mnau mitng: hil, no, al, lec
+0.308	0.657	0.387	dfu hifn ra o sde mat hinle khbng phuc nguos khic, khong chiu dE ail
+0.308	0.635	0.385	quan thuc, khong co thol quen day dua, thuong hay chi trich cip
+0.308	0.616	0.385	tren Idic con di hoe thuing khing kinh trong thiy, thuomg c6 tim il
+0.308	0.591	0.062	ching dai
+0.346	0.569	0.349	• Phan nhieu deu co quan nitm"nguit khing phu ta, thi ta
+0.308	0.545	0.387	khong phu nguoi, neu nguot phu ta, thd ta dhp tr gip boT: anc ki
+0.308	0.524	0.379	thi ghet nguti ban dimg ho nfu bi bin ding tit se tim cach dhp tra
+0.346	0.503	0.346	• Cube doi thuins sip song gi trbe tro, thing tram, bitin
+0.308	0.481	0.385	dong thay doi rat Ion: sy nghitp bi canh tranh kich liet, thinh ball
+0.308	0.460	0.385	thuong thuing rat dit nhien, khing thl ngii yin trong nihd, cin tre
+0.308	0.438	0.387	phin nhifu di phai gian khG, tin cimn nam ni cing hay gip song
+0.305	0.416	0.387	gt6 tric tro; ch tinh xung ding, hinh vi kich liet nhumng trong nghia
+0.305	0.394	0.387	khi, kha c5 chap, khing noi I l, co tinih phich loil, thich ra oai, kho）
+0.308	0.370	0.056	thca hiep

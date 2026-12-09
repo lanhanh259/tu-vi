@@ -1,0 +1,34 @@
+0.219	0.918	0.565	el wuc teo au nuoas aen su ueh we cua u can twncu o
+0.216	0.900	0.572	thanh nguy co dai voi hon nhan. Duyen khoi cia hien tuong nay la
+0.219	0.873	0.572	do long hoai nghi, bi mic cam tuy ti tac qudi, hoic vi thitu Jong t tin
+0.216	0.852	0.576	nen de bi hoan canh ben ngoat anh huing ma sinh ra phan iig
+0.216	0.832	0.576	khong thoa dang. Cho nen, ngubi nhu vay trong nghie nghiep, co the
+0.216	0.808	0.576	vi tinh co doc hose tam li phong vf qua ning, nen rat kh6 hoa hop
+0.216	0.787	0.130	voi nguoi khad
+0.275	0.763	0.513	（5） Can cung quan Ioc Khith Hoa LAc nhip “ngi cung". con
+0.216	0.742	0.576	cung quan Ioc lei tur H6a Ki. ngubi co minh csch nay trong gial dogn
+0.216	0.720	0.572	con di hoc, co the noi la "s6 mor. Nhung gis thiet can cung quan l6c
+0.219	0.698	0.565	khitin Hoa Loc nhap "tha cung"， con cung quan Ioc lai tur H6a Ki. thi
+0.219	0.678	0.565	st de bi tinh trang khong chuyen tam hoc hinh, tham chi li phai hos
+0.216	0.653	0.268	phu dao, hoc lei, hoic nghi hoc.
+0.279	0.612	0.264	6.4.10.Cung dien trgch te hoa
+0.275	0.567	0.513	Cic cung chire cia Tir Vi Diu S6 co nhitu cong dung khic
+0.216	0.545	0.572	nhau, trong dd con vi moi quan he "the" wh "dung" ma bln dsi tinh
+0.216	0.522	0.572	chit de vife tinh todn duge chinh xdc va tinh t6 hon. Trube khi tim
+0.216	0.500	0.572	hidu hien tuong cung ditn trach tv hoa, xin nhdc Iai, cung tir nir va
+0.216	0.478	0.572	cung ditn trach Ia hai cung doi nthau. Cung tie mie Ia "tha cung". con
+0.216	0.453	0.572	cung dien trach Ia "nga cung"； ve quan he tien bac, cung tie no la
+0.216	0.432	0.572	cung vi tilu xal, chi ra: cin cung diin trach Ia cung vi tich tni, chtra
+0.216	0.412	0.572	gic, ttke la "kho gitr tai pha"， nguyen the cia no lh chi nhap cho
+0.216	0.388	0.572	khong xuat, lh chi ve giau co. Cho nen Juc cung aitn trach Ay hoa, la
+0.216	0.365	0.513	cb y tuong： "t6ng kho titen bac" nbi con song ngim cuibn cuGn.
+0.275	0.322	0.271	（1） Cung dien trach tr H6a Loc
+0.271	0.298	0.517	Luic cung dien trach tu H6a Lis, cin phai truy tim xem can
+0.212	0.275	0.576	cung diten trach phi H6a Ki nhip cung nao. Can ci nguyen li "Lie di
+0.212	0.255	0.576	theo Ki" va "Hoa Ki la chung ditm cia H6a Loc" de xem xit, ve tiien
+0.212	0.232	0.576	bac se co hai y tuong khac nhau: Mot la, chuyen dau tur sang phuong
+0.212	0.210	0.572	difn hay pham vi ung dung co g nghio khac: hat la bi "pha tair，
+0.216	0.188	0.572	Cung dien trach tr Hoa Loc la "Loc xuat"， do co y "cam tam tinh
+0.212	0.165	0.576	nguyfn" trong do, nen moi phai dic biet cain than, neu menh tgo vi
+0.212	0.143	0.576	xung dong ma co phan tmg tirc thoi c6 the se gay ra tinh trang ma
+0.212	0.098	0.156	KHAMTHINPINGHI

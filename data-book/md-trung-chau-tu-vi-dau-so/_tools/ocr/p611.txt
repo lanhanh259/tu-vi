@@ -1,0 +1,55 @@
+0.205	0.938	0.162	- Nguyên văn:
+0.207	0.916	0.312	#AB$#.***#*Mt.
+0.207	0.893	0.446	Lộc Tôn độc thủ mệnh, vỏ cát hóa tác thủ tài nô.
+0.203	0.871	0.146	- Dịch nghĩa:
+0.205	0.849	0.661	Lộc Tôn độc tọa thủ mệnh, không có cát hóa chi làm đãy tớ
+0.125	0.826	0.263	giữ tiên. (Xem hình 242)
+0.201	0.802	0.122	- Chú giải:
+0.203	0.780	0.612	Gặp sát tinh thì khó giữ tiên, chỉ chủ về keo kiệt, bùn xin.
+0.201	0.733	0.160	- Nguyên văn:
+0.203	0.711	0.361	*48*t2*,****2**.
+0.203	0.690	0.598	Lợc Tôn Lạc không tong chi địa, tấu Hỏa Linh xảo nghệ an thân.
+0.199	0.665	0.148	- Dịch nghĩa:
+0.203	0.642	0.666	Lộc Tôn rơi vào cung không vong, gặp Hoa Tinh, Linh Tinh,
+0.125	0.620	0.626	chủ về nhờ tay nghề tinh xảo mà yên thân. (Xem hình 243)
+0.201	0.596	0.121	- Chú giái:
+0.203	0.573	0.460	Không vong là nới Địa Kiếp và Địa Không.
+0.285	0.531	0.018	TI
+0.316	0.531	0.072	PHy MÀu
+0.448	0.531	0.049	NGO
+0.505	0.531	0.072	NÚC ĐỨC
+0.641	0.531	0.144	MÚI ĐIÊN TRẠCH
+0.813	0.532	0.046	THÀN
+0.129	0.518	0.090	PS Bode Minh
+0.314	0.518	0.043	THI S
+0.353	0.520	0.076	ong odo
+0.505	0.520	0.090	Theo Phe and
+0.684	0.518	0.094	Thiên Ca keh
+0.129	0.505	0.101	Pal Code ade
+0.682	0.507	0.094	Thit Ae bich
+0.127	0.493	0.055	Lêc Tân
+0.127	0.480	0.068	Đen Kiểng
+0.127	0.469	0.062	Bo Kilo
+0.265	0.450	0.037	THỀN
+0.316	0.446	0.460	Sine giè Ngo, rgly 16, tháng 10, nêm Binh Bu MCIP
+0.823	0.450	0.039	DAU
+0.314	0.430	0.140	(Dila, Ngo, Tuéc)
+0.682	0.435	0.076	To Vi Wiel
+0.688	0.422	0.103	Them Long bin
+0.686	0.411	0.060	Linh Tel
+0.347	0.382	0.298	Moir ley agol woe she and you shin
+0.129	0.368	0.070	PIO TH
+0.265	0.367	0.041	MÃO
+0.684	0.366	0.086	GIAO HÔU
+0.815	0.364	0.045	TUẤT
+0.686	0.353	0.084	Co ble bee
+0.127	0.284	0.055	TỪ NỂ
+0.267	0.283	0.035	DÀN
+0.312	0.283	0.078	TAI BẠCH
+0.636	0.283	0.122	TI THIÊN DI
+0.825	0.281	0.037	HON
+0.686	0.270	0.121	Thete Terheg bios
+0.320	0.259	0.080	Tiấn sát aud
+0.454	0.195	0.084	H. 243
+0.199	0.149	0.160	- Nguyên vàn:
+0.205	0.128	0.181	4044-18.

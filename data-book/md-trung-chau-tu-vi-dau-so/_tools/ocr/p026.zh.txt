@@ -1,0 +1,17 @@
+0.113	0.956	0.775	12 cung menh ban, hay 12 cung dai han,cho din luru nien, luru
+0.111	0.931	0.563	nguyet, lunu nhit, lunu thoi, deu ding phep ta tinh.
+0.191	0.908	0.699	- Tam phuong （ba phurong）： ban cung va hop cung （hal cung
+0.111	0.883	0.419	hsi hgp）.goi chung la "tam phuong"
+0.191	0.860	0.701	- Toa thi （ngoi giir）： chinh ditu nhap ban cung goi la tpa thi.
+0.113	0.835	0.777	Nhur cung menh co chinh diteu That Sat, goi la That Sat toa thi cung
+0.113	0.810	0.454	menh, hoe goi tat la That Sht thi menh.
+0.189	0.786	0.698	• Ton vuong （thira vugng）： lic sao o vao trang thai tot, huy
+0.111	0.763	0.729	khong bang nhip mieu, nhung toa cung vuong, sno vin hiru luc.
+0.189	0.738	0.699	• Tir chinh （b6n mbi quan he chinh）： tam phuong cong them
+0.111	0.713	0.310	dbi cung.goi la "bir chinh".
+0.189	0.690	0.696	• Van ditu （sao vin）： la chi 6 sao Hoa Khoa, Van Xuong. Van
+0.111	0.665	0.446	Khic, Thien Tai. Long Tri, Phuong Cic.
+0.189	0.640	0.696	-Xung: co lic cing g9i la xung pha. Chc sao sit, ki ghp & uam
+0.111	0.616	0.776	phuong ni chinh, goi la xung xung trong Diu So khic wei luc xung
+0.109	0.592	0.175	cia "Tir Binh”.
+0.476	0.059	0.415	TRUNG CHAU TU VI DAU SO-TAM HOE PHIAI

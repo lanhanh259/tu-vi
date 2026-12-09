@@ -1,0 +1,38 @@
+0.138	0.937	0.585	khắc, lại còn chủ về hình phạt; cát thì chủ về tự kêm chế.
+0.211	0.916	0.647	Ưa các sao cát, ưa nhất là Văn Xương, Văn Khúc. Ưa ở các
+0.137	0.891	0.378	cung Dần, Ngọ, Tuất, Thân, Tí, Thin.
+0.209	0.871	0.499	Kị các sao hung; kị nhất là ở hai cung Sửu, Mùi.
+0.207	0.847	0.140	- Thiên Diêu
+0.209	0.826	0.649	Là sao của Trung Thiên; âm thùy; chủ về phong lưu; hung thì
+0.136	0.804	0.203	chủ về họa sắc tình.
+0.209	0.781	0.649	Ưa các sao cát; ưa ở các cung Dần, Ngọ, Tuất, Thân, Tí, Thìn.
+0.133	0.758	0.409	Rất ưa ở các cung Mão, Dậu, Tuất, Hợi.
+0.207	0.736	0.423	Kị các sao hung; kị ở hai cung Sửu, Mùi.
+0.205	0.714	0.142	- Thiên Khốc
+0.207	0.690	0.651	Là sao của Trung Thiên; dương kim; chủ về hình khắc, bị
+0.133	0.666	0.121	thương tồn.
+0.207	0.643	0.314	Chi miêu ở ba cung Sữu, Mão.
+0.203	0.623	0.123	- Thiên Hư
+0.207	0.599	0.563	Là sao của Trung Thiên; âm thổ; chủ về lo nghĩ vu vơ.
+0.207	0.576	0.380	Chi miếu ở ba cung Sửu, Mão, Thân.
+0.203	0.554	0.136	- Hồng Loan
+0.207	0.531	0.649	Là sao của Trung Thiên; âm thủy; chủ về hôn nhân, hội hợp
+0.131	0.508	0.343	với hung tinh thì chủ về đào hoa.
+0.207	0.487	0.556	Chi miếu ở các cung Sửu, Dần, Mão, Thìn, Tuất, Hợi.
+0.201	0.464	0.117	- Thiên Hi
+0.205	0.440	0.651	Là sao của Trung Thiên; dương thủy; chủ về hi khánh
+0.129	0.418	0.610	(chuyện mừng), hội hợp với hung tinh thì chủ về đào hoa.
+0.205	0.396	0.557	Chi miếu ở các cung Sưu, Dân, Mão, Thìn, Tuất, Hợi.
+0.201	0.374	0.121	- Tam Thai
+0.207	0.350	0.649	Là sao của Trung Thiên; dương thổ; chủ về quý. Là tùy tùng
+0.129	0.330	0.138	của chủ tinh.
+0.201	0.306	0.103	- Bát Tọa
+0.197	0.282	0.659	Là sao của Trung Thiên; âm thổ; chủ về quý. Là tùy tùng của
+0.129	0.263	0.099	chủ tinh.
+0.197	0.238	0.121	- Long Trì
+0.199	0.215	0.658	Là sao của Trung Thiên; dương thủy; chủ về khoa cử, cũng
+0.129	0.193	0.146	sinh tài nghệ.
+0.201	0.171	0.156	- Phượng Các
+0.205	0.146	0.651	Là sao của Trung Thiên; dương thổ; chủ về khoa cử công
+0.127	0.101	0.045	152
+0.462	0.103	0.394	TRUNG CHÂU TỪ VI ĐÂU SÔ - TAM HỢP PHÁI

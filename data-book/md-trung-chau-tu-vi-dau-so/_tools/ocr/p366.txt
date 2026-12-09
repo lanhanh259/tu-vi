@@ -1,0 +1,37 @@
+0.207	0.936	0.651	Thiên Đông nhập cung điên trạch, gặp Kinh Dương, Đà La,
+0.131	0.914	0.725	Hoa Tinh, Linh Tinh, Địa Không, Địa Kiếp, Đại Hao thì không có địa
+0.129	0.892	0.727	sản. Nhưng nếu Thiên Đồng Hóa Lộc, có thể là môi giới hay kinh
+0.131	0.870	0.146	doanh địa ốc.
+0.207	0.847	0.649	Cung điền trạch của lưu niên gặp Thiên Đồng độc tọa, có
+0.127	0.826	0.729	"tam hóa cát" và các sao phụ tá, chủ về gia trạch ắt sẽ có hi khánh
+0.127	0.802	0.729	(chuyện mừng). Nếu Thiên Đồng Hóa Kị, chủ về sửa sang, hoặc mua
+0.129	0.779	0.154	thêm nhà cửa.
+0.207	0.735	0.160	(6) Liêm Trinh
+0.209	0.711	0.647	Liêm Trinh ở cung điển trạch là sao ác, chủ về đất đai nhà cửa
+0.129	0.688	0.729	của ông bà cha mẹ bị phá sạch, hoặc ông bà cha mẹ không đê lại đất
+0.129	0.666	0.729	đai nhà cửa. Trường hợp Liêm Trinh có Thiên Phủ đồng độ mới chủ
+0.129	0.643	0.686	về có đất đai nhà cửa của ông bà cha mẹ, mà còn có thể giữ được.
+0.205	0.621	0.653	"Liêm Trinh, Thất Sát" đồng độ, có đất đai nhà cửa của ông
+0.129	0.597	0.729	bà cha mẹ để lại, nhưng sẽ vì nguyên nhân khách quan mà phá tán,
+0.131	0.575	0.725	về sau đến tuổi trung niên mới tự mua; gặp cát tinh hội hợp, nhà cửa
+0.129	0.552	0.117	tăng thêm.
+0.205	0.531	0.653	"Liêm Trinh, Tham Lang" đồng độ, phần lớn chủ về địa sản
+0.129	0.507	0.727	hao tán; chi trong tình hình có Hoa Tinh, Linh Tinh đồng độ mới cỏ
+0.129	0.484	0.729	thể mua thêm nhà cửa đất đai. Nếu có sát tinh, Địa Không, Địa Kiếp,
+0.131	0.462	0.725	Hàm Trì, Thiên Diều, Đại Hao hội chiếu, thì vì ham mê tửu sắc hoặc
+0.129	0.439	0.727	sở thích không lành mạnh mà đất đai nhà cửa tiêu tan. Nếu gặp sao
+0.129	0.416	0.727	cát nâng đỡ mà không có sát tinh, lại gặp Hồng Loan, Thiên Hi, thì
+0.129	0.394	0.191	chủ về ở nhà đẹp.
+0.205	0.371	0.649	"Liêm Trinh, Thiên Tướng" đồng độ, chủ về địa sản bị phá
+0.129	0.349	0.727	sạch; nếu gặp tam cát hóa, sao phụ tá cát, thì trung niên hay văn niên
+0.129	0.326	0.236	tự mua được nhà cửa.
+0.205	0.305	0.649	"Liêm Trinh, Phá Quân" đồng độ, cũng bị tình trạng phá sạch
+0.129	0.282	0.725	đất đai nhà cửa của ông bà cha mẹ; có thể tự mua đất đai nhà cửa
+0.129	0.259	0.723	được hay không, cần phải xem xét kĩ cung điển trạch của đại hạn
+0.129	0.235	0.341	trung niên và văn niên mà định.
+0.207	0.214	0.645	Liêm Trinh Hóa Kị nhập cung điển trạch, lại gặp sát tinh,
+0.129	0.193	0.723	cuộc đời ắt có tình hình vì nhà cửa mà chuốc họa; cần phải xem ki
+0.129	0.170	0.725	cung điền trạch của lưu niên và đại hạn mà định năm nào có thế xảy
+0.129	0.147	0.086	ra sự cố.
+0.129	0.103	0.232	KHÂM THIÊN GIÁM BÍ CÁP
+0.801	0.097	0.043	369

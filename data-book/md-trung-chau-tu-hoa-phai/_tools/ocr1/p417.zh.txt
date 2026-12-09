@@ -1,0 +1,22 @@
+0.279	0.918	0.290	（2） Cung quan loc phi Hoa Quyen：
+0.275	0.898	0.416	Cung quan loc phi Hba Quyien nhip cung menh：
+0.271	0.877	0.517	Sang suat, tai can, phan img Lanh le, co the phat trien su
+0.212	0.853	0.216	nghiGp tir nho thanh I6m.
+0.275	0.832	0.509	Xem trong sur nghifp, lao tim Jao luc, co the sang l5p c
+0.219	0.812	0.491	nghitp.nim quyin, duroe nguii ta kinh trong. co thanh tu.
+0.271	0.788	0.517	C6 ning Iuc lam vifs, khong ngimg tien bo, ban ron vi su
+0.212	0.765	0.074	nghiep.
+0.275	0.722	0.446	Cung quan l0c phi Hoa Quyin nhap cung huynh de：
+0.268	0.700	0.520	•Anh chi em giao du voi nguoi ben ngoii gip nhieu canh
+0.216	0.678	0.167	tranh, d& co thi phi.
+0.271	0.655	0.513	Cong vifc hay sur nghiep c6 Iuc canh tranh khd manh, co co
+0.219	0.635	0.249	hoi mo rong holc thing qumn.
+0.275	0.612	0.506	Tai nang duoc khang dinh, nho nguoi trung gian gioi thieu
+0.271	0.522	0.506	Diu tur hop tc vdi ngubi khdc co the dugc nam thuc quyin.
+0.268	0.412	0.520	Nguei phol ngiu co tro luc cho su nghiep cia menh tao, se
+0.212	0.390	0.461	can durvio su nghitp cin menh tao, ndm thurc quyin.
+0.271	0.235	0.446	Cung quan 16c phi Hoa Quyin nhip cung ti bach：
+0.271	0.215	0.517	Cong vifc hay su nghitp o the kiem duoe tien, tham vong
+0.216	0.192	0.513	kiem tien.rat-lon, dau tur kifm dupc tien se mang ra tai dhu tu.
+0.271	0.170	0.517	La ngubi ginh trich rhiem trong cng vfe, kha ban rfn. gip
+0.491	0.127	0.297	TRUNG CHAtTiv DAtSO.Ti noA PHAI

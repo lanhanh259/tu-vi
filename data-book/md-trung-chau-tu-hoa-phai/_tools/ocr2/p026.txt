@@ -1,0 +1,33 @@
+0.308	0.919	0.244	1.4. SẢU TUYỀN CỦA 12 CUNG CHỨC|
+0.349	0.874	0.344	Âm dương nhất thể, bản cung và đôi cung hợp thành một
+0.308	0.852	0.385	tuyến. Trong Bắc phái Tử Vi Đầu Số, mệnh bàn lấy bản cung và
+0.308	0.828	0.385	đối cung xem thành một tuyến, mười hai cung có thể tạo thành
+0.308	0.808	0.385	sảu tuyến, gọi là: tuyến "mệnh di"; tuyến "huynh nô"; tuyến
+0.308	0.786	0.385	"phu quan"; tuyến "từ điên"; tuyến "tài phúc"; tuyến "phụ
+0.305	0.766	0.031	tật".
+0.346	0.742	0.346	Mỗi một tuyến của hai cung đều là quan hệ đối chiếu
+0.308	0.721	0.362	âm dưong. còn là quan hệ đối ứng "nội" (gần) "ngoai" (xa).
+0.346	0.700	0.346	Cung mệnh là nhân tố nội bộ, bản nhân, hiện tại và tình
+0.308	0.677	0.385	huỗng bản địa; cung thiên đi là không gian xã hội của hoạt
+0.308	0.657	0.385	động ngoại bộ, tương lai và tình huống ngoại địa. Cung mệnh
+0.308	0.636	0.385	mạnh hơn cung thiên đi thì nên phát triến ở bản địa; cung
+0.308	0.616	0.367	thiên di mạnh hơn cung mệnh thì nên phát triển ở ngoại địa.
+0.349	0.591	0.344	Cung huynh đệ chủ yếu là quan hệ anh em của nội bộ
+0.308	0.569	0.385	gia đình, quan hệ giữa người với người thời kì còn trẻ. Cung
+0.308	0.551	0.385	nô bộc là quan hệ bạn bè của ngoại bộ, quan hệ giữa người với
+0.308	0.527	0.385	người hoặc kết quả khai triến trong tương lai. Cung phu thẻ là
+0.308	0.505	0.179	sự nghiệp gân đây của nội bộ.
+0.349	0.485	0.341	Cung quan lộc là sự nghiệp tương lai của ngoại bộ.
+0.308	0.463	0.385	cung phu thể không tốt cũng sẽ ảnh hưởng đến sự nghiệp của
+0.346	0.421	0.346	Cung từ nữ à thân cận của con cái, cung điên trạch là
+0.305	0.399	0.387	lương lai của con cái (cũng là con cháu), cung điên trạch
+0.305	0.375	0.387	không tốt thì khó được con cháu tốt (dương trạch chủ yếu
+0.308	0.355	0.385	quyết định tình hình tốt hay xấu và thành hay bại của con
+0.308	0.335	0.385	cháu, âm trạch chủ yếu quyết định tính cách và địa vị của con
+0.308	0.311	0.038	chầu).
+0.346	0.290	0.346	Cung tài bạch là "tình trạng tiên bạc hiện tại", "tinh)
+0.305	0.269	0.387	trạng tiên bạc ở gần"; cung phúc đức là "tình trạng tiên bạc ở
+0.308	0.246	0.382	xa, tinh trạng sử dụng nguồn tiên tài và sau khi được tài lộc.
+0.308	0.226	0.385	Cung tài bạch không tốt thì không có co sở để hưởng thụ vật
+0.308	0.204	0.385	chất; cung phúc đức không tốt thì ảnh Hưởng đến nguồn tiên
+0.495	0.136	0.197	TRENG CHÂU TẾ VI ĐẦU SỐ - TỪ HÓA PHẢI

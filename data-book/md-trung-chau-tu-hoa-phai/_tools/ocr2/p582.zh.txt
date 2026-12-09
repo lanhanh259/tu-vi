@@ -1,0 +1,38 @@
+0.308	0.919	0.387	dich"， se tin tiam tin luc kiem ten, lic Kinh Duong o cung tir nit, thi
+0.310	0.899	0.385	thuing vi xung dong mi tieu xai titn （nhung md thde hinh vi nay
+0.308	0.877	0.387	khkc voi trubng hop Hbe Quyen & cung ti ni, vi Hba Quyin ocung
+0.308	0.855	0.387	tie nir la chi ve menh tao rat biet tieu xai tien）： con lic Kinh Duong o
+0.308	0.833	0.385	cung minh thi lai khing ci quan hie truc tifp vbi vin dE tieu xai tien，
+0.308	0.811	0.387	ma sie pha hogi tinh hoan chinh ban diu cia chinh tinh, khitn cho
+0.308	0.790	0.385	chinh tinh mit di trang thii thang bing vin co, duong nhien cing sel
+0.308	0.771	0.387	Bim cho hinh tuong cia menh tpo b anh huring. se cd Nic ho bi xung
+0.308	0.747	0.385	ding, nhumg khong nhat dinh xung 4ing trong chuyin titu xai tien
+0.310	0.726	0.385	（tinh trang bi phs hoai khing hin Lh chuytn xiiu, c6 lic no kich ding
+0.308	0.704	0.341	chinh tinh mi sinh ra sirc maniy Lim giim bot tinh yeiu dudi）.
+0.349	0.662	0.251	6.1.1. Thai df quyit djab tim cao cia bgn：
+0.349	0.618	0.344	Nhin thi df rhlt lh ngubi c6 IQ va EQY dfu cao; nhin tai de
+0.308	0.598	0.385	nhi la ngubi c6 IQ khong cao lim, nhung EQ caor nihin tai de tam la
+0.308	0.574	0.385	ngubi c IQ cao, nhung EQ thip. Then chbt quan trong df gianh
+0.308	0.551	0.385	chitn thing trong mdi truing Eim vife h EQ cao. Ngubi ta thuing
+0.308	0.527	0.385	noi "Voi IQ cao, nguoi ta se tuyfn Ipa banc nihung voi EQ cao, nguit
+0.308	0.507	0.385	ta se dE bat ban."， hofc "Nhing ngwli thinh dat khong phai lh ngubi
+0.308	0.485	0.200	c6 IQ cao nhat, ma co EQ aonhit.
+0.349	0.461	0.344	Trong Tu Vi Dau S5 Ti Hoa phai, cung quan Ioc con goi la
+0.308	0.439	0.385	“cung vi khi go, day cing lh noi chi vE BQ Ltn quan din vitc
+0.308	0.419	0.385	ding ki thuit, tai ning, chiie nlng.chuyin min. de kitmn tien, la
+0.308	0.396	0.382	deu cin ch chic sao o cung tai boch mnh lujn dokn, hikc lh tir cung tail
+0.308	0.374	0.374	bach co the doin ra nghi nghitp thich hop cho minh tgo phat tritn.
+0.305	0.311	0.385	•IQ Ii chi s6 tbine minh （Ieeligeace Quosene）， ai th ning i bi tuf cin met
+0.318	0.278	0.372	EQ i chi sd ari tuf cim xic （Eiociceal Intellience Quoricat）， mb ta khd nang.
+0.318	0.258	0.362	2s los, k cans （rong mo hinl tih Che t wd aof kon ac） or ahfe hoc oe s
+0.474	0.246	0.218	ia mlt ngott Thi nuf ctmn xic co pikn do ning
+0.308	0.226	0.167	Kaitu bdro sinh, ehung phie ioe 2a
+0.513	0.227	0.177	c, chi so oi nf cin xic gom 4 cap
+0.308	0.212	0.172	06： （D） Ntfe bdr ding cim xie cia
+0.503	0.212	0.187	in minh va chrn xse cis ngubi khic. （2））
+0.308	0.192	0.146	Hseu dup: nguyin ehin vi biu
+0.459	0.194	0.223	ed cin cie logi cim xbe noi minh vi agvei khi
+0.310	0.178	0.377	D） Bidu Gut cim xic dl dip Ipi che xfe cto ngabi Ehc, mong que a6, bife Ling
+0.308	0.160	0.379	rghe, thong cim vi chin se vi ngabi khic. （4） Ty kotm sck: cim xic cia minh
+0.308	0.148	0.218	BMimn co ct ki Bop lf of oe hoa Cieg wi tp le
+0.492	0.116	0.200	TRING CHiU TO VIDAU SO -TI/ HOA PHAD

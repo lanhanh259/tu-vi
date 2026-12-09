@@ -1,0 +1,31 @@
+0.308	0.919	0.326	tinh hinh hop thc qua lgi trong su nghitp, trong cing vifc
+0.346	0.875	0.349	• Cung vi tir ni cia cung quan i6c lap thai cvc la cung phu
+0.349	0.832	0.346	Co the xem ve co ciu chi nhinh, tinh trang cing ti con, tach
+0.308	0.810	0.387	cong ti, tinh hinh mo ring su nghitp tot hay xsiu, cing co the quan
+0.308	0.790	0.387	sat tinh trang khach hang. Cung vi ti na cing la cung vi hop tic, nen
+0.308	0.768	0.387	trong truing hop niy. phim tinh hinh su nghifp phat trifn the' niao
+0.308	0.744	0.126	deu co the xem o day.
+0.346	0.700	0.349	• Cung vi thi bech cia cung quan Ifc Ihp thai cuc lh cung
+0.308	0.678	0.038	menh：
+0.346	0.657	0.349	Co the xem luong bing, tinh trang thi vw. vdin liing, hay tinb
+0.308	0.633	0.387	tinh thu Ioi trong cing vifc lam anv ciing co the xem so dlc trong
+0.308	0.611	0.344	cong vifc hay trong su nghitp, ning huxc thu loi cia menh tao
+0.349	0.567	0.346	• Cung vi tht ach cia cung quan We Ilp thai cuc lh cung
+0.307	0.545	0.059	huynh de
+0.346	0.524	0.349	Xem tinh hinh t6t xfiu cia sur nghitfp hole cong vifc. xem t5
+0.308	0.502	0.387	chire noi bo cia sur nghitp, thuc chit Ia manh hay yfu va nhugc difm
+0.308	0.480	0.387	cta sur nghitp nam o diu. Lic cung quan Ife la cung vi "1"，thi cung
+0.308	0.458	0.387	huynh de l cung vi "6' cia cung quan ic "6" bl xung thi nghieng
+0.308	0.438	0.387	ngil Tic Iic cung huynh de bi xung khic, thi nguy co nim o cung
+0.308	0.414	0.054	quan loc.
+0.344	0.372	0.351	•Cung vi thien di cia cung quan lfc Lip thai cvc la cung phu
+0.308	0.352	0.026	the：
+0.349	0.330	0.344	Xem tiem luc va huing di cia su nghifp: xem vE cuc difn o
+0.310	0.311	0.382	ben ngoai cia su nghitp nihu thE nbo, vi du tinh hinh hoat dong mo
+0.308	0.286	0.128	rong thi truing ra sao
+0.346	0.242	0.346	• Cung vi no bik aia cung quan loc Hp thai cuc la cung tir ni：
+0.349	0.221	0.344	Xem nguoi hop thic trong cing vifs hoic su nghitp t6t hay
+0.308	0.200	0.387	xiu, co trg lurc hay khong, tic la xem tinh trang nhan vien. Lujn vel
+0.308	0.178	0.385	ngubi, cung tir ni lh ngubi hop tkc voi minh tao trong su nghiep，
+0.308	0.158	0.387	cho nen co the xem ve tinh hinh co ding, Lujn ve su tinh, Nic aung
+0.308	0.116	0.074	THISNCOLAN

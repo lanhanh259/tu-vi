@@ -1,0 +1,36 @@
+0.216	0.935	0.237	- Liem Trinh Van Vi
+0.222	0.916	0.618	"Liem Trinh Van Vi cach" nirc. la Liem Trinh nhgp meu t
+0.145	0.892	0.693	menh （tirc cung menh & Dan hoic Than）， Bap Van Xurong Vi k.
+0.145	0.866	0.380	vay chieiu （Xem hinh 78）.C6 ca noi：
+0.224	0.844	0.181	命中文武喜網垣，
+0.226	0.822	0.181	入庙平生福气全，
+0.226	0.800	0.179	纯粹文能高折桂，
+0.228	0.778	0.166	战征武定镇三边
+0.224	0.754	0.109	Phien am：
+0.226	0.732	0.337	Menh trung Vin Viz hi trieu vien，
+0.225	0.709	0.354	Nhap mieu binh sinh phiic khi toan，
+0.225	0.687	0.342	Thuan tuy vin nang cao chiel que，
+0.226	0.666	0.351	Chien chinh wa dinh tran tam bien.
+0.226	0.639	0.125	Dich nghia：
+0.226	0.617	0.398	Trong menh Vin vi thich trieu vien，
+0.226	0.595	0.378	Nhap mieu binh sinh phic khi di，
+0.226	0.572	0.372	Van chuong thuan tiy cao be que，
+0.226	0.550	0.378	Vo dinh chien chinh train tam bien.
+0.226	0.503	0.616	Liem Trinh la mot sao rat kho luan doan, no co the curc Nit m
+0.148	0.480	0.694	cing co the auc xau, bien hba da doan. Cho nen gap phai truong M
+0.150	0.458	0.663	Liem Trinh doc thi cung menh, khi luan doan phai rat cin thain
+0.226	0.434	0.619	Co nhan rat trong vin si ma khong trong nguoi lam geri
+0.148	0.412	0.692	khac, tham chi ngay ca vi hurong ho cing xem thuong. Ma Le
+0.148	0.390	0.694	Trinh thi co tinh chat "vo bien"， vi vay ca nhan luan Liem Trinh be
+0.148	0.367	0.697	menh, thong thuing danh gia khong cao. Nhumg mgt khi Lien Teh
+0.148	0.345	0.696	Bap phai "sao van"，cach nhin aia ca nhain Lap hic thay doi, chole
+0.148	0.322	0.694	day la tai kiem vin vi. Cach nhin naly, ding nhan quang xi hei kee
+0.148	0.299	0.692	dai dE xer thi thaiy, thuc ra cing hoi thien lech, boi vi ngcoh m
+0.148	0.278	0.694	Bidi lam an kinh doanh & xi hoi hien dai khong phai la khing cl
+0.148	0.259	0.072	vi cao.
+0.232	0.234	0.611	Lem Trinh thi menh b cung Din hosc Thin, cung ibede
+0.148	0.211	0.694	sE l "T& Vi, Thien Tuong”； cung si nghitpash-Thin Phe.y
+0.148	0.189	0.692	Khic neu lai hoi chieu Van Xuong, Vin Khic thi co the nai be
+0.148	0.167	0.690	cat tu hoi. hon nira, cac sao vin vo deu co du. VE co ban dhy h w
+0.146	0.148	0.207	se ph6i hop rat tot.
+0.147	0.104	0.234	KHAM THIEN GIAM BI CAP

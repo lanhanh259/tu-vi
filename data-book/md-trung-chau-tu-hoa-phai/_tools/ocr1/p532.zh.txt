@@ -1,0 +1,36 @@
+0.216	0.920	0.572	mat li tri; lic tam tri binh thuong cing co the vi nhan 16 hoin canh
+0.216	0.897	0.401	hay vi nguoi khac ma co hanh wi lira gat sai trai！
+0.271	0.875	0.517	（3） Lay vifc hoc hianh Iam vi du lico trong nube thni co thanh
+0.216	0.853	0.572	tich wu viet, den khi ra nubc ngoai thi hoe luc thay d6i, khong inhimg
+0.216	0.830	0.572	tyanh tich kem di, tihjm chi con nghi hoc, day cing Ia hifn tugng
+0.216	0.808	0.257	thuoc pham tru cua tu Hoa Ki
+0.275	0.787	0.513	（4） Cung thien di khong phai la cung luc than, nhung neu d
+0.216	0.763	0.572	nurbc ngoai hay & xit lo mot thoi gian ngdn, thi se thinh "ngusi"o
+0.216	0.742	0.572	trong cung thien di, neu ly cung thien di tom xem la cung mfnh, thi
+0.216	0.718	0.572	tw Hoa Ki cing co the xuat hien tinh trang "o6 don, hi himg"， tha
+0.216	0.698	0.572	chiu thiet cho khong c tranh gianh loi ich, mot khi ghp chuyfn thi
+0.216	0.675	0.572	nudit gifn, khong dam noi ra, tur nhan chlu sur khong may, thgm chi
+0.216	0.652	0.572	Ih chiu dung mi khong chiu giti quyet viin de; tuy thai do mau le, ro
+0.216	0.632	0.506	ring nhumg day la hinh vi rut dau rut c6, nhu nhugc, bat tri.
+0.271	0.608	0.517	（5） Cung thien di la cung vi giao dich cia cung phu the, tdrc la
+0.216	0.587	0.572	cira ngo bifu hifn hinh vi vh chch kitm tftn muu sinh cia ngubi
+0.216	0.563	0.569	phoi ngaiu. Gid thidt can cung phu the phi to hda nhap cung thien di，
+0.216	0.542	0.572	khitn cung thien di khoi dong phan tmg tu Hoa Ki. la y tuong: din
+0.216	0.520	0.569	phai phong nan ngubi phoi ngiu co hanh wipham phap nhur co boc，
+0.216	0.495	0.572	diu co... gay blit Ioi cho quyin Iol cua menh taol Netu nghiem trong
+0.216	0.473	0.572	co the lam cho hon nhan d6 vo... （luan dodn nay cang co the ing
+0.216	0.450	0.461	dung o ban trai （gAl） than mat, co the dan den chia tay.）
+0.275	0.407	0.227	6.4.8. Cung no boe tyr hoa
+0.275	0.362	0.513	Theo nguyen Ii “Nhst luc cong tong"，nfu cung mfnh la "1”，
+0.216	0.342	0.572	dtim nghich din "6" la. cung tat ach, cung menh va cung tat ich la
+0.216	0.318	0.569	"bitu Ir （trong ngoai） ctia nhau. NEu lay cung no bGc la "1"， dim
+0.216	0.297	0.569	nghich dein "6" la cung menh, chc ban sE 1Sp tic nghi din moi quan
+0.216	0.273	0.572	he cia cung n6 boe vi cung minh. Nhur cic ban da biet, cic sao trong
+0.216	0.252	0.572	cung no bac co mai quan he"vat di loai ty" （vat tu tap theo loai, tirc
+0.216	0.228	0.569	“'nguru tam nguu, ma tam ma"） rat vi dieu vGi menh tao. Xin nhac lei，
+0.216	0.208	0.572	cung huynh de la cung vi khi s6 cia cung tit ach gira cung no boc
+0.216	0.185	0.572	va cung menh co moi quan he "bieu ii （trong ngoai）， ma dai cung
+0.216	0.162	0.572	cia cung n6 bae la cung huynh de, lai la cung vi khi s6 cia cung tat
+0.216	0.142	0.572	Ach vay lien tuyEn "huynh nor ro rang la rat quan trong. Cac cung
+0.216	0.095	0.156	KHAM THIEN BI NGHI
+0.747	0.088	0.033	533

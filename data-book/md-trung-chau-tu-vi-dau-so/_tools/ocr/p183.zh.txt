@@ -1,0 +1,37 @@
+0.155	0.932	0.706	am cing toc phap luit. hob dam nhin chin: v giam sat, cing co the
+0.154	0.911	0.709	lam cong vift quang ba. Neu co sao vin dong thoi nhap cung menh，
+0.154	0.886	0.475	thi nen theo nganh giao duc. cong tac van hoa.
+0.228	0.868	0.634	"Nhat Nguyet phan boir, co nhan cho rang khong co duyen
+0.153	0.846	0.710	nii cha me. Nhumg xi hpi hien dai xem trong gia dinh nho,viec roi
+0.153	0.824	0.708	na que hurong da khong con la van de, nen bieu hien au the cia
+0.152	0.802	0.712	“khing co duyin vii cha me' chang con nghiem trpng nhu thoi co
+0.151	0.780	0.711	dai VE phuong difn su nghiep, thi chi vE thanh danh kh6 hien dat，
+0.151	0.759	0.712	nhumng luc co sao cat hoi chieu, dac biet la Thai Durong Hoa Loc, thi
+0.149	0.737	0.714	c the thanh cy phi, nhumg phai trai qua mot phen gian kho va gang
+0.149	0.716	0.716	gupng. Tinh chat “khong co duyen voi cha me" cing se thanh "phai
+0.148	0.692	0.715	tay tring lap nen su nghiep. kho duros cha che cho". Thich hop co
+0.147	0.670	0.526	nghe chuyin min trong tay. d cung Thin cing vay.
+0.221	0.649	0.643	Thai Darng Hoa Loc & hai cung Thin hoac Tuat, deu co tien
+0.127	0.625	0.740	•ber di dho: neu Hoa Quyin o cung Thin thi chi ve ting quyEn Iuc；
+0.144	0.603	0.721	Hoa Quyfn o cung Tust, tuy co quyen Iuc nhumg lai manh them tinh
+0.146	0.581	0.721	chi quan. Niu ghp sht tinh, trai lai se chubc ti hiem, d6 ki, thi phi，
+0.146	0.557	0.304	nen chu y tu duing bin thin.
+0.220	0.535	0.645	Thhi Duong Hde KOhoa o hai cung Thin hoac Tuat, ca hai
+0.144	0.513	0.723	trudng hop danh hitng dfu hith dat, nhumg o cung Tuat thi khong
+0.144	0.491	0.561	nen cau danh, vi danh cing hin thi thi phi cang nhieu.
+0.218	0.468	0.649	NEu Thai Duong Hba Ki b cung Thin thi nen chi y moi quan
+0.140	0.445	0.727	he voi bfc tfn trubng phai nam, bao g6m thupng caip, ong chi. Neu
+0.140	0.422	0.727	Thai Darong Hba Ki o cung Tuat, ngoai trir phai chi j moi quan he
+0.137	0.398	0.729	gino e vdi nhinng ngubi chung quanh, con phai phing benh tit o
+0.137	0.376	0.719	mhit. Neu gAp them Kinh Durong, Thien Hinh thi chi vE pham phap.
+0.215	0.354	0.654	Nit menh "Nhat Nguyet tinh minh”， ca nhan cho rang co the
+0.133	0.331	0.735	*kiet hon sim, gAp ching hien”（早配雙夫 tao phoi hin phu）. Day la vi
+0.133	0.307	0.733	6 thoi co dai phu nir won khong co su nghiep rieng neu d thoi hifen
+0.133	0.283	0.733	dpi, thi ciang chi vE bdn thAn co the phat trien su nghiep. Nhumg neu
+0.131	0.262	0.735	Bip 'Nhit Nguyet phian b6i" thi nen ket hon mufn. Cung menh ma
+0.133	0.239	0.736	c them Hoa Tird, Linh Tinh ding do. ket hon sorn se sai lSm, khong
+0.129	0.215	0.637	nhing l6 buobc se chhn, ma con vit vi. quan he giao tkem.
+0.209	0.192	0.657	Cung mnenh cia dai han holc hru nien d cung Thin hoic Tuat，
+0.127	0.169	0.741	Bhp sao cht Ih chi vf hi kthdink （chuytin mimg）： nElu cac sao salt, ki
+0.125	0.146	0.577	cing bfi bop, ti min phdng tin tthat. phs tai bail ngo.
+0.478	0.101	0.389	TRUG CHAV TO VI BAU BO -TAN HOE PILAI

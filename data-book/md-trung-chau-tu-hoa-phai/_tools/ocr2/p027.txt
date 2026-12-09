@@ -1,0 +1,32 @@
+0.346	0.919	0.349	Cung tật ách là tố chất co thể của mệnh tạo, tõ chất cơ
+0.305	0.897	0.300	thể chịu ảnh hưởng di truyền của cung phụ mẫu.
+0.344	0.877	0.349	Hai cung đối nhau cùng tuyến có quan hệ khá mật thiết.
+0.313	0.855	0.377	ổ thể chiếu ứng nhau, ảnh hướng lăn nhau, rằng buộc lân
+0.310	0.833	0.377	nhau. Kiêm chẽ làn nhau, như hinh với bong. ban cung khôn
+0.305	0.811	0.387	tốt, mà đỏi cung tốt, có thẽ được bỗ cứu. Nếu bán cung và đời
+0.308	0.779	0.383	cuốc ưu nhông tốt cc c hể hạn kấy nảo tho của kể nhà rất đã
+0.308	0.744	0.092	xay ra hung sự.
+0.346	0.724	0.349	Bản cung và đối cung có thế là quan hệ nhân quả của
+0.305	0.702	0.390	nhau, vi dụ như cung tử nữ không tốt sẽ có liên quan đến vấn
+0.308	0.680	0.387	đề điên trạch, còn cung điên trạch không tốt thì sẽ có ảnh
+0.305	0.660	0.390	hưởng xấu đến con cháu. Cho nên người có cung từ nữ không |
+0.305	0.638	0.390	tốt, nên sửa đối phong thủy của nhà ở và của mộ tố để cải
+0.313	0.616	0.369	hiện. Cung phụ màu không tốt sẽ tạo thành đi truyền khôn
+0.313	0.598	0.372	ốt đên co the của mênh tao: neu cung tịt ách không tot thì d
+0.305	0.574	0.390	sinh bệnh, làm cho cha mẹ lo lăng, hao tài. Cung tài bạch
+0.308	0.554	0.387	không tốt thì không có tiên bạc để hưởng thụ, tinh thần sẽ khố
+0.305	0.530	0.390	não; nếu cung phúc đức không tốt thì nguồn tiền tài ít, ảnh
+0.305	0.510	0.387	hưởng đến mức thu nhập tiên bạc. Cho nên lúc xem bản cung.
+0.308	0.488	0.210	cần phải chú ý xem thêm đổi cung.
+0.351	0.468	0.344	Ý nghĩa chủ yếu và tác dụng của mỗi một tuyến cung
+0.305	0.446	0.054	nhi sau
+0.346	0.404	0.136	(1) Tuyến "mệnh di":
+0.344	0.380	0.351	Là tuyến sinh mệnh, tuyến hoạt động: phần nhiều có
+0.305	0.359	0.390	liên quan đến hình tượng và hoạt động của bản thân. Cung
+0.305	0.338	0.367	mệnh là "ta", cung thiên di biểu thị hoàn cảnh bên ngoài của "ta".
+0.346	0.295	0.146	(2) Tuyến "huynh nó":
+0.344	0.273	0.349	Là tuyến thành tựu, tuyến tiêu xải, tuyến trợ lực, tuyến
+0.305	0.253	0.390	tình cảm; phần nhiều có liên quan đến tình hình trợ lực và tinh
+0.305	0.231	0.279	huống tiêu xài chi xuất; là tứ hải giai huynh đệ.
+0.346	0.185	0.146	(3) Tuyến "phu quan":
+0.349	0.165	0.346	Là tuyến sự nghiệp, tuyến yêu đương, tuyến hôn nhân,

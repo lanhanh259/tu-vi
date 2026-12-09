@@ -1,0 +1,30 @@
+0.275	0.918	0.387	Cung no boc phi H6a Khoa nhap cung menh：
+0.271	0.898	0.513	Giao du chan thanh, xir su hitn hoa, co li tinh vfi ban be; la
+0.212	0.875	0.190	quy nhan cia ban be.
+0.279	0.828	0.413	Cung no boc phi Hoa Khoa nhap cung huynh de：
+0.275	0.812	0.506	Anh chi em 6 ben ngoai lam an thuan loi, co tharih danh
+0.216	0.785	0.572	phin nhieu diu co quy nhan trg luc, c the phing hung hda cat, ban
+0.216	0.763	0.572	be hinh sur quang minh J&i lac, hifu biet Je nghia, khong so do tirh
+0.216	0.742	0.186	toin vfi ngubi khdc.
+0.283	0.695	0.394	Cung no boc phi Hoa Khoa mhip cung phu the：
+0.279	0.676	0.502	Ban be quan tam su nghitp cia menh tao, con c6 tro luc
+0.216	0.652	0.528	trong cong vifc, cap tren hate ding su cd tro luc cho menh tgo.
+0.279	0.630	0.502	Ngubi phoi nghiu co stirc khbe tot, it sinh benh cang rat co
+0.227	0.608	0.550	luyen voi ngubi chung quanh, doi nhan xir tht chan thanh, la ngui
+0.216	0.585	0.086	loc quan.|
+0.275	0.542	0.390	Cung no boc phi H6a Khoa ship cung tir ndn
+0.271	0.518	0.517	Ban be rit quan tam lo Ling cho gia dinh cia minh tgo: sinh
+0.216	0.497	0.286	hogt gli dinh binh yen, nhan nhs
+0.271	0.475	0.517	Con chi co nhu chu tfen bac khong iim, ding tfen co kE hogdh
+0.260	0.408	0.420	Cung no boc phi H6a Khoa nhip cung tai bach：
+0.279	0.387	0.506	Menh tgo vi ban be thuing ding titn chung voi nhau; 1Gc
+0.216	0.365	0.283	ciip bach ve c quy nhan gitip do.
+0.271	0.345	0.517	Ngwoi phai ngiu ding tien co kE hoach ra rang, can doi thu
+0.216	0.322	0.037	chi.
+0.279	0.255	0.394	Cung no b6c phi Hoa Khoa nhap cung tit ach：
+0.271	0.235	0.517	Gene di truyin tot, khong mhc benh di truytn, cd sirc de
+0.219	0.212	0.201	khang benh rait manh.
+0.283	0.168	0.398	Cung n6 bic phi H6a Khoa nhap cung thien di：
+0.279	0.148	0.509	Ban be xir su voi nhau chan thinb, tinh ban lau bien, co the
+0.216	0.098	0.033	410
+0.494	0.102	0.297	TRIING CHLAU TO NI DAUISO - TO HOA PLE

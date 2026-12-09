@@ -1,0 +1,30 @@
+0.308	0.916	0.387	tim hon cuin mot nguot: con cung phu mniu la da cung cia cung i
+0.308	0.897	0.387	sch nen si co siks inh huing trus titfp, Lic hai cung niy xay ra
+0.308	0.874	0.387	chuyin, thuong thuing st co dimn tuong chi ve chimng iu sfiu, mot
+0.308	0.854	0.387	khi khong cin thin, phin rhiei se vi khing chiu dung noi noi dau
+0.308	0.832	0.387	mat rinh yeu ma co xu hudng "tu hiy minh va khong quay td lai.
+0.308	0.811	0.387	Ngubi cung phu mau thay H6a Ki, lic tinh yeu khong thuin loi, xay
+0.308	0.788	0.387	ra va cham, se kho kifim chet durox tim trang cia minh, d buong ra
+0.305	0.766	0.221	Iot le mding rhike dfe dia va la Wi imi
+0.349	0.724	0.154	Cung phic dirc c6 Hoa Ki：
+0.349	0.704	0.346	Cung phic die dui bifu cho tinh thin vi su tu duing cia
+0.308	0.682	0.387	mot ngubi, con dai bifu cho ning huc hos giti tai ach，； con Hin Ki la
+0.308	0.660	0.387	dai bifu cho sur tin khuyit va bal toan; vi viy Nic cung nay bi cong
+0.305	0.640	0.390	kich, thuing thuing de co khuynh huing t sit nhat ia trong tinh
+0.305	0.616	0.387	hinh cung nay tu Hoa Ki cing lam cho tim trang cia ho u dm hon，
+0.308	0.594	0.385	cr dhm diu vho vin de khdng gill quyet duroc, hay quay lal tur day
+0.346	0.529	0.195	Cung Ti hay cung Suu co Hoa Kf：
+0.346	0.508	0.346	Cung Nge va cung Mul dai bilu cho phin dfu c6 cia moe
+0.305	0.487	0.387	nguit；： ldc trong cung mfnh va cung phu mniu d cung Ti va cung Sinu
+0.308	0.463	0.385	xuait hifn Hoa Ki mau ngwoi nby thuing thubng se co khuynh
+0.305	0.443	0.387	huong au sau dir dot, thim dhi bi benh ve tinh thin （vi Hoa Ki se
+0.308	0.421	0.277	wung kich cung Ngo va cung Mil, ma phat binh）.
+0.346	0.377	0.346	Tuy mbc benh vE tinh thin va tur sit vi tinh chm la hai chuyen
+0.305	0.355	0.387	khc nhau, nhung khong the khing cing nhjn co mGt s6 ngubri lic
+0.305	0.333	0.387	tinb yiu co viin de, thuing thuong thupc nhom c6 nguy co cao se
+0.305	0.311	0.387	Iim ta nhimg chuyin ngu ngik. Cho nin khi phit hifn bin minh co
+0.305	0.291	0.387	miu ngubi niy. nhit lh Hic ho vira moi mit ngubi yeu, nen quan tim
+0.305	0.268	0.387	ho mit chuit, khuyen ho nhimng lic co tim trang tieu cypc nin ra ngodil
+0.305	0.246	0.377	chay bo, day la phuong phip hiru hiu de giai trir tur tuing doc hgil
+0.346	0.204	0.269	6.3.17. Bgn co mjt tinh yeu im ap nggt ngio？
+0.344	0.160	0.349	Trong long cua "mot nua kia , bpn la mot co ghi co tinh cim

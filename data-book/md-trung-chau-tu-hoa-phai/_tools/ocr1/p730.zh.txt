@@ -1,0 +1,31 @@
+0.212	0.918	0.424	9.4. PHUONG PHAP LUAN DOAN LUU NIEN
+0.271	0.875	0.413	9.4.1. Mbi trong quan giira dgi van va luu nien
+0.268	0.830	0.524	Laiy vi tri cia cung tai bach Jam vi du, la vi tri tir cung menh
+0.212	0.807	0.576	di nghich chieu kim dong ho den cung thir 5. Theo tuoi tac tang len，
+0.212	0.783	0.576	chic chin so tuoi cua ban hien gio khong the dumg oi o cung menh.
+0.208	0.765	0.543	co the tubi tic cia ban da o vio dal vin thir hal, dai van thir ba...
+0.268	0.742	0.524	"Dai van" la van trinh 10 nam, neu menh tao d trong 10nam
+0.212	0.720	0.580	cua dai vin thir hai thi co the cung menh cia dai van da tring diep
+0.208	0.698	0.584	voi cung huynh de hay cung phu mlu cia thien ban. Neu la cung
+0.212	0.675	0.580	huynh de, thi cung tai bach cia dai vin phai liy cung huynh de cia
+0.212	0.653	0.580	thien ban lam "1"， di nghich chitu kim dong ho den cung tat ach cua
+0.212	0.630	0.580	thien bin la “5"， viy cung tat ach cua thien ban tire la cung tai bach
+0.212	0.608	0.580	cia dai vin thir hai. Neu cung menh cia dal van thir hal cia menh
+0.212	0.587	0.580	too Ih cung phu miu cia thien ban, thi tir cung phu mau cia thien
+0.212	0.565	0.576	ban dtim "1"， cang di nghich chitu kim ding hi diin cung s6 "5"，
+0.212	0.542	0.580	vay cung tir nt cia thien ban Ia cung tai bach cia dai vfn thir hai.
+0.212	0.520	0.580	Neu tuoi tfe cia menh tao dh vao dgi vin thir ba, thi cung tai bad
+0.212	0.498	0.580	cia doi vin niy se lh cung phu the hole cung thien di trong menh
+0.212	0.477	0.584	bin nguyin cuc. Tren l giang giai ve "dinh oo cia hih thai co
+0.216	0.453	0.576	dinh, vh theo thoi gian Iuru chuyen, nhamg "djnh so" niy se doi sang
+0.216	0.432	0.576	cung khac. Boi vi chi cin cung di dong thi se sinh ra "bifin so™， "bien
+0.216	0.412	0.576	so' nhy chinh Ia "van"， tinh hoa cia menh li，. con "dinh so" chinh la
+0.212	0.388	0.074	"menh"
+0.268	0.335	0.524	Lic Gmg dung Ti Vi Dliu so de lusn gisi vin the, then chot
+0.216	0.312	0.576	guan trong nhat la lic lusn dodn vin the luu nien, co hai chu truong.
+0.212	0.292	0.580	Mot la, ding Thai Tue luru nien, tic la Lay tue van de luin dodn; hai
+0.212	0.268	0.309	la, ding phuong thire "1ap tieiu han"
+0.271	0.248	0.520	Phuong thire ding tieu han kha dic bift, va co kha nhitu cha
+0.212	0.225	0.580	mau thuin. Phuong thic vin dung "teu han" la lay dia chi cia nim
+0.212	0.178	0.152	KHAM THISN I NGHI
+0.751	0.172	0.033	731

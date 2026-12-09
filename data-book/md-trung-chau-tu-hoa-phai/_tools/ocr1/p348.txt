@@ -1,0 +1,32 @@
+0.279	0.916	0.409	Cung huynh đệ phi Hóa Kị nhập cung phụ mẫu:
+0.275	0.895	0.513	Sức khỏe của anh chị em phần nhiều đều không được tốt, có
+0.216	0.873	0.565	thẻ có người yêu mạng, có sự ngàn cách với cha me, sau khi lạp gia
+0.216	0.852	0.569	đinh có the van ở chung với cha me, hay oân tràch cha me. v kien it
+0.216	0.828	0.572	hợp nhau; thu nhập của mệnh tạo không được ổn định, công việc
+0.216	0.807	0.572	hay sự nghiệp dễ có nguy co; mệnh tạo qua lại tiền bạc với bạn bè sẽ
+0.216	0.783	0.569	không được như ý, lúc muốn mượn tiên của bạn bè để xoay sở sẽ
+0.216	0.762	0.416	không được, mà cho bạn bè mượn tiên thì khó đòi.
+0.275	0.717	0.245	5.5.3. Cung phu thê phi hóa
+0.275	0.673	0.264	(1) Cung phu thê phi Hóa Lộc:
+0.275	0.628	0.379	Cung phu thê phi Hóa Lộc nhập cung mệnh:
+0.275	0.608	0.513	Mệnh tạo rất có duyên với người khác giới, có duyên vợ
+0.216	0.585	0.572	chông với người phối ngẫu: người phối ngấu có tình yêu sâu đậm
+0.216	0.563	0.572	với mệnh tạo, trợ giúp mệnh tạo về sự nghiệp, làm việc không ngại
+0.216	0.543	0.572	gian khô, không oần không trách, tình cảm vợ chồng rất tốt đẹp, có
+0.216	0.518	0.572	thể sống với nhau đến đầu bạc; sau khi kết hôn mệnh tạo có tài vận
+0.216	0.495	0.353	tốt, công việc hay sự nghiệp có phát triển.
+0.283	0.452	0.398	Cung phu thê phí Hóa Lộc nhập cung huynh đệ
+0.283	0.428	0.498	Người phối ngẫu rất hiếu thuận, có duyên với trưởng bối, có
+0.216	0.405	0.572	thể được để bạt, nâng đõ, sự nghiệp có thành tựu, có thế gánh vác
+0.216	0.383	0.572	sinh kế gia đình; người phối ngẫu có thế xử sự vui vé với anh em bạn
+0.216	0.362	0.572	bè của mệnh tạo; sau kết hôn, công việc hay sự nghiệp của mệnh tạo
+0.216	0.340	0.193	sẽ phát triển thuận lợi.
+0.275	0.295	0.223	Cung phu thê tự Hóa Lộc:
+0.271	0.275	0.517	Người phối ngẫu có tính tình hiên hòa, có duyên với người
+0.212	0.250	0.576	chung quanh, duyên vọ chông tình thâm, ân ái hạnh phúc, trông
+0.216	0.228	0.572	nom cho nhau, có trọ lực; sau khi kết hôn sự nghiệp của mệnh tạo
+0.216	0.207	0.572	khá thuận lợi, kiếm được nhiều tiên; nếu mệnh tạo tự sáng lập cơ
+0.216	0.182	0.572	nghiệp, người phối ngẫu sẽ giúp vốn; hôn nhân của mệnh tạo là do
+0.216	0.158	0.565	yêu nhau mà kết họp. (Xin xem thêm mục liên quan trong chương 6)
+0.211	0.083	0.158	KHẨM THIÊN BỈ NGHI
+0.747	0.085	0.033	349

@@ -1,0 +1,35 @@
+0.212	0.920	0.580	tranh chap. Cia thitt cung phu the cia nguyen cuc co sao H6a Khoa
+0.208	0.898	0.580	Inam sinhl toa thii, vin chi ve ngubi phoi ngfu co phong d6 t6t, la
+0.212	0.875	0.580	quy nhan cia minh tpo, nhumg neu cung phu the lai co tur Hoa
+0.212	0.853	0.580	Quyin, la y turong: ngubi phoi ngau tuy doi xir tot, nhung lai mudn
+0.212	0.832	0.580	quan thic menh tao. NEu cung phu the cia nguyen cuc ci sao Hoa
+0.212	0.808	0.580	Ki Inam sinh］ toa thi, ma con tu H6a Quyin, thi gita vg chiong se
+0.212	0.785	0.580	tranh chip khong ngimg giai thich khong dugc, ding Ii le cing
+0.212	0.765	0.576	khong xong, mirc di co nghiem trong hay khong, phai xem sao nio
+0.216	0.745	0.331	H6a Kiva sao nao Hoa Quyin de dinh.
+0.268	0.698	0.253	- Cung phu the tu Hoa Khoa：
+0.271	0.677	0.517	Cung phu the tw Hoa Khoa, la y tuong: vg chiong hanh phic，
+0.212	0.655	0.580	doi xir voi nhau hoa hop， "tuong kinh nher tan"， clng chi vie nguoi
+0.212	0.630	0.580	phoi ngiu gia the thanh bach, bin than quy hitin va co danh tieng. vi
+0.212	0.610	0.580	ruytin "phu quan” la tuytn chi ve danh loi, cung quan J0c tih leil ich
+0.212	0.585	0.580	thue chat, cung phu the la tieng tfm su nghitp & ben ngoai, danh
+0.212	0.563	0.580	Hing chi Ia gla tuong md thoi. Cung phu the va cung quan Ic co
+0.212	0.543	0.580	quan he mgt thiet vdi nhau, nftu Jiy tinh cam vo chiong ma noi la mor
+0.216	0.520	0.572	chuyen, con nfu liy su nghiep de noi thl cang la vin de doi dsi gida
+0.219	0.498	0.561	1o ching. Cung phu the tu Hoa Khoa, la y tuong: bit lugn lam g
+0.219	0.475	0.561	ong binh 6n ma thoi, nhung nfu cung phu the tu H6a Quyin, thy
+0.212	0.455	0.405	nguol phoi nghu duoe mot tfic se Iin mot thudc.
+0.271	0.410	0.227	•Cung phu the tu Hoa Ki：
+0.279	0.387	0.502	Cung phu the tu Hoa Ki. la g tugng: gita vg chong hay cal
+0.219	0.367	0.565	o. nhitu nghi ki, khong quan tim ian mhau, vg chiong gin nhau i
+0.216	0.343	0.572	ma xa nhau nhitu. Con do nguyen nhan gi. thi phai xem cung phu
+0.216	0.323	0.572	the phi Hoa Loc nhap cung nio, ds bitt nguyin nhan toi sao gin
+0.212	0.300	0.227	nhau it mi xa nhau nhieu.
+0.271	0.257	0.398	Cung phu the co ti hoa ［nam sinh） lai tu hoa：
+0.268	0.237	0.520	（1） Cung phu the vih di co H6a Loe Inim sinh］， ma con tur
+0.212	0.212	0.045	hoa：
+0.290	0.188	0.480	NEu lai tw Hoa Loc, la y tuong: minh tao doi xir tot w
+0.234	0.168	0.532	woi phoi ngau, nhung nguoi phoi ngau cho d6 la chuyen phai nl
+0.212	0.145	0.379	viy, khong cim on ma cing khong tran quy.
+0.212	0.102	0.156	KHAM THIEN BI NGHI
+0.751	0.095	0.030	755

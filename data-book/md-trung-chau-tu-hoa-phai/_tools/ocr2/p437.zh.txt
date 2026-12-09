@@ -1,0 +1,37 @@
+0.308	0.919	0.385	vira “lang soi"， bao Iuc hung hin, thuc ra khing phai vay. Tham
+0.310	0.899	0.382	Lang trong vin hoa s6 thuit cis Trung Qude thuring thuing duos
+0.308	0.875	0.385	coi Bh cat tinh, nhur trong Huytn Khing phong thiy. Nhat Bach
+0.308	0.855	0.195	Tham Lang thiy la chi ve cong
+0.500	0.854	0.192	danth khoa ci, vin churong day
+0.308	0.832	0.385	bung: trong Bat Trach minh kink 入宅明鏡，cing chi ve con chau day
+0.308	0.808	0.385	din, vin chuong hoa mi. Co ditu, Tham Lang c6 thufc tinh thiy vil
+0.308	0.786	0.385	moc, ve phong thsi la rat van nihi, diem le, buing tha, de thanh
+0.305	0.766	0.387	ngwoi phong Juru hitu slc, va thich chuyin huyin bi, thuyit than
+0.308	0.744	0.385	tien, khinh thuing i6i hoe khoa cir, cho nin moi oo y nghia tifu cuc
+0.305	0.722	0.054	nhurvay.
+0.346	0.700	0.346	Lien quan dein li do tai sao Tir Vi Dlu S5 cho Tham Lang la
+0.305	0.678	0.387	hung tinh, ao Lh vi tam phuong cia Tham Lang tit se lh That Sft vil
+0.308	0.657	0.385	Pha Quin. Tham Lang co tham vong, Thit Sit va Pha Quin c6 quyel
+0.308	0.635	0.385	tm va cing thien vE hinh dfng, mot ki khing cfin thfn thi se giy
+0.308	0.611	0.387	ro chuyin phien phirc. Thuc ra neuih co Tham Lang thi menh o
+0.308	0.591	0.387	trong gidi vin hoe nghe thuit rat nhifu, bot vi bin thin ho thing
+0.308	0.569	0.385	minh Lanb Iol, da thi da nghe. Glh thift Tham Lang thi menh, dong
+0.308	0.547	0.385	cung voi Vi Khic thi tinh cin thin cia Vi Khic se han che Tham
+0.308	0.524	0.385	Lang mudin hinh ding kich lift cing khong duoc! Lic nay Tham
+0.305	0.502	0.387	Lang se tuin tha quy ci, vin nhi diu ding. Vi du Tham Lang H6a
+0.308	0.480	0.385	Ki tinh chat hinh dong va c6 se bf lurc the dfng "thu vho" cia H6a
+0.310	0.456	0.382	Ki gay anh hudmg Tham Lang co cin "lang sol" khong? Duong
+0.308	0.438	0.241	nhien se thien nhieu ve tinh chat "thu.wao.
+0.349	0.414	0.344	Mang no dht vio ckc cung khic nhau, vi du, nfu Tham Lang
+0.308	0.394	0.382	thi mfnh, That Sdt va Phi Quin o cung thi bach （cung vi bifu hifn）
+0.308	0.370	0.385	va cung quan lic （oung vi khi s5）. Bin thin Tham Lang di da ducvi
+0.308	0.350	0.382	da tai da nghe, nen se lih ngwoi hinh ding tich cuc, dsu dc tinh quail）
+0.310	0.328	0.169	ohin nhieu lai thitu trung hju
+0.349	0.306	0.344	Neu Tham Lang o cung st sch, do o tai cung chi vE noi sau
+0.308	0.285	0.385	thim nhat trong tim hfn, nin da s5 ho di hitu sbc ti trong xuong
+0.308	0.261	0.385	tiy: nhumg nftu cung menh khong co chinh tinh, miu ngubi nay
+0.308	0.242	0.385	khong co khi tram ling, se mang cach suy nghi va duc vong trong
+0.308	0.221	0.385	long bifu hifn ra ben ngobi, ma giim di tinh vin c6 la kheo dura dsy
+0.308	0.199	0.385	vi gis doi be ngoai cia Tham Lang, do cung mfnh va cung sat ach la
+0.308	0.178	0.331	"nhat luc ding tong'. ci the vay muon nihau （xem hinh 35）
+0.308	0.114	0.077	THIEN CO LEAN

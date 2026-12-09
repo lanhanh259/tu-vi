@@ -1,0 +1,32 @@
+0.290	0.917	0.201	THAY LOITUA
+0.290	0.867	0.513	Lay nim, thang. ngiy. gic sinh ra de dinh menh ban va an
+0.230	0.843	0.572	sao, la thugc ve "hien tugng" co dinh, khong thay ddi, co niin goi la
+0.230	0.822	0.572	"thiy tuong".Caic nha Biu S6 Tam Hop phai khi luan giai menh wan
+0.234	0.800	0.569	thuing tp trung vao phian “thiy tuong" nay, nhimg difeu tam dic
+0.230	0.778	0.572	caing kha nhieu, la co sd rit quan trong cua Ti Vi Dau St; nhung
+0.230	0.755	0.572	theo cac danh gia thuGe Tie Hoa phai, do chi la phin ndi cia tang nii
+0.230	0.733	0.572	bang Tir Vi Diu 56, con noi dung "Phi cung hoa tuong" la phin
+0.230	0.712	0.572	chim cia ting nii bang Tir Vi Dfu S6, cang 1a li thuyet apc ki quan
+0.230	0.690	0.572	trong de bube vio cinh gibi siu kin cia Ti Vi Diu S6, ma theo cac
+0.230	0.667	0.572	tien boi cao thi Ti Hoa phai, day la phin li thuyEt bi truyin ngin
+0.230	0.645	0.572	nim trong Dao giho, caing Ia noi dung cia bo shch Thung Chiu Tie yi
+0.230	0.622	0.428	Dtie S6'.Ti Hoa pudi mi ban doc dang cim trin tay.
+0.290	0.602	0.513	Ban ve Tu Hoa phai, ching ta khong thet khong nhdc den mot
+0.234	0.577	0.569	bo sach cuc ki giy tranh cai, goi la Hos Son Kham Thaen Tie Hea Tie Vi
+0.230	0.555	0.572	Dliu S6' pii tinh bi nghi 茶山飲天四化紫报子數飛星秘係，gol tat la
+0.234	0.532	0.569	Kim thien bi nghi. Khodng ba muol nim trudc, lic Kham thien bi nghi
+0.230	0.510	0.572	Tn diu tien xuat hien, Sdi Minh Hoanh 蔡明素 dlng bio rao ban，
+0.230	0.487	0.572	khien nguoi trong gioi thuat so d Dai Loan cuc ki xon xao. Trieu
+0.230	0.465	0.572	Kinh Hien 超收発 trong cu6n Duy tm thuyet Ti Vi 中心說禁後 da
+0.230	0.442	0.572	trich lai Joi kE ctia mot vi tien boi trong gidi Dliu S6 thoi do, d mirc
+0.230	0.420	0.572	d0 nio do co the lam doi bieu cho y kitn cia chc dai sur DSu S6 & Dai
+0.230	0.395	0.572	Loan thoi biy gio, hien ching tOi trich mot dogn de ben doc tham
+0.230	0.373	0.572	khdo, nhur sau: Vito khodng ihing ba ndmr 1985, Irong gi0i Biu S6 Trung
+0.201	0.357	0.606	* Oust xiy ra must sue kien ion. Eo la su xudt hiftn cia mot b bi kip thien co
+0.230	0.330	0.572	soi li Klim thien bi nghi, do mot ngui ddng bo cing khai rao ban ooi mpi
+0.230	0.307	0.569	dung: Todn b Kham then Bi nghi gom 8 quyin. Quyin 1: Thap bat piti b
+0.230	0.285	0.569	qutyin 2: Tir hda pii cungi qugyeh 3: Tie hoa bith djich si tue chi imng dumg.
+0.230	0.263	0.572	guueh d: Kham due phi oan Tie Vi Dli SG, quthn S: Thueng thiea duy tam
+0.230	0.240	0.572	phap dir Tie Vi dgi phdy: quyfin 6: Tien thien t hoa phi tinh ki phb, quyin
+0.230	0.218	0.572	7: Tiny kinh thitn soi quyehr 8: Tie Vi kinh tomg. Sdu qurydn trnie thufe
+0.230	0.197	0.572	“Nhan"， qucveh 7 ui 8 in thufe "Din" ui "Thien"， mol qucyiin deu ham chin

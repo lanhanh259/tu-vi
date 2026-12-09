@@ -1,0 +1,53 @@
+0.166	0.937	0.380	thông, chủ về làm tăng nhân, đạo sĩ.
+0.168	0.915	0.115	- Chú giải:
+0.168	0.894	0.643	"Thiên Cơ, Thiên Lương" thủ cung mệnh, Thiên Đồng thủ
+0.166	0.873	0.148	iem hình 161)
+0.242	0.830	0.029	TI
+0.269	0.831	0.088	TÁI BẠCH
+0.411	0.832	0.103	NGO TỬ NỮ
+0.593	0.833	0.117	MỪ PHU THÊ
+0.758	0.832	0.049	THÂN
+0.279	0.819	0.070	C. THẦN
+0.294	0.806	0.076	an Xương (K
+0.292	0.796	0.049	hiên Khi
+0.226	0.749	0.499	THÌN Người sinh giờ Thin, ngày 4, tháng 1, năm HUYNH DẸ
+0.770	0.751	0.039	DAU
+0.166	0.739	0.033	nếu
+0.168	0.727	0.060	1g vượng
+0.279	0.735	0.072	Tân Dậu
+0.636	0.739	0.101	Phá Quân hăm
+0.637	0.727	0.111	Liêm Trinh bình
+0.335	0.686	0.244	Chủ về làm tăng nhân, đạo sĩ
+0.218	0.671	0.051	MÃO
+0.637	0.672	0.057	MỆNH
+0.762	0.671	0.048	TUẤT
+0.166	0.659	0.051	ig hơm
+0.639	0.659	0.080	Kinh Dương
+0.636	0.648	0.060	Hơu Bột
+0.641	0.636	0.082	Thiên Không
+0.228	0.591	0.148	DÂN ĐIÊN TRẠCH
+0.415	0.592	0.130	SỮU PHÚC ĐỨC
+0.614	0.591	0.095	TI PHỤ MÁI
+0.772	0.591	0.041	HOI
+0.168	0.573	0.205	: e (ng (Quyên) Vaam Lang lu
+0.468	0.578	0.101	Thiêa Đồng nưp
+0.647	0.580	0.097	Thiêa Phủ vượn
+0.281	0.567	0.109	Tham Lang miếu
+0.468	0.567	0.072	hái Ảm mi
+0.417	0.504	0.080	H. 161
+0.168	0.461	0.159	- Nguyên văn:
+0.172	0.440	0.351	tr#t#*#*,2*1AF*
+0.172	0.419	0.620	Cơ lương Thật Sát Phá Quân xung, vũ khách tăng lưu mệnh sở phùng.
+0.168	0.397	0.142	- Dịch nghĩa:
+0.168	0.374	0.645	Thiên Cơ, Thiên Lương, Thất Sát, Phá Quân xung, mệnh làm
+0.164	0.350	0.224	lân, thuật sĩ cửu lưu.
+0.168	0.329	0.119	- Chú giải:
+0.168	0.309	0.645	Thiên Cơ, Thiên Lương thủ mệnh, đến niên hạn Thất Sát, Phá
+0.168	0.286	0.643	:hủ về xuất gia. Nhưng phải gặp sao sát, sao không mới đúng.
+0.168	0.239	0.158	- Nguyên văn:
+0.170	0.219	0.179	tr/F***^
+0.170	0.196	0.341	Cơ nguyệt đồng lương tác lại nhân.
+0.168	0.173	0.142	- Dịch nghĩa:
+0.170	0.153	0.431	Cơ Nguyệt Đồng Lương làm viên thư lại.
+0.168	0.116	0.160	HIÊN GIÁM BÍ CẤP
+0.760	0.113	0.043	509

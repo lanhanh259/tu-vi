@@ -1,0 +1,25 @@
+0.216	0.917	0.294	người nhà về sau không cản lo lẫng
+0.275	0.895	0.320	Cha mẹ sống với nhau rất tốt, hòa họp.
+0.271	0.870	0.439	Cha mẹ rất quan tâm chăm sóc anh chị em mệnh tạo.
+0.290	0.828	0.394	ung phụ mẫu phi Hóa Khoa nhập cung phu thể
+0.286	0.810	0.487	ông việc hay sự nghiệp của mệnh tạo được cha mẹ hoa
+0.275	0.675	0.405	Cung phụ mẫu phi Hóa Khoa nhập cung tử nữ:
+0.271	0.652	0.517	Con cái phân nhiều đêu được quý nhân đề bạt, nâng đỡ; việc
+0.223	0.631	0.450	ọc hành và sự nghiệp đêu thuận lợi, đễ có thanh danh.
+0.282	0.610	0.495	Cha mẹ rất quan tâm chấm sóc gia đình, có tinh cảm tốt đei
+0.216	0.585	0.219	với con cái của mệnh tạo.
+0.275	0.565	0.513	Cha mẹ ở bên ngoài rất có duyên với người chung quanh.
+0.219	0.543	0.372	sống hòa hợp với mọi người, có thanh danh.
+0.283	0.497	0.431	Cung phụ mẫu phi Hóa Khoa nhập cung tải bạch:
+0.279	0.477	0.346	Cha mẹ rất quan tâm chăm sóc mệnh tạo.
+0.271	0.453	0.517	Mệnh tạo qua lại tiên bạc với bạn bè rất có uy tín, xử lí rành
+0.216	0.432	0.059	mạch.
+0.275	0.409	0.513	Mệnh tạo với bạn bè cũng thường tiêu xài tiên chung với
+0.219	0.388	0.569	nhau, đôi bên giúp đỡ lẫn nhau, tiên bạc rõ ràng, ít xảy ra chuyện
+0.216	0.367	0.175	phiên phức, rắc rồi.|
+0.279	0.322	0.409	Cung phụ mẫu phi Hóa Khoa nhập cung tật ách:
+0.275	0.302	0.509	Mệnh tạo có cơ thể khỏe mạnh, ít bệnh đau; làm công việc
+0.275	0.170	0.428	Cung phụ mẫu phi Hóa Khoa nhập cung thiên di:
+0.275	0.147	0.513	Mệnh tạo ra bên ngoài được trưởng bối quý nhân trợ lực:
+0.216	0.105	0.156	KHÂM THIÊN BÍ NGH!
+0.751	0.095	0.030	451

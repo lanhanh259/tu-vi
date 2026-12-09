@@ -1,0 +1,35 @@
+0.308	0.919	0.192	2.4. CUNG TỬ NỮ BIỆT LUẬN
+0.349	0.875	0.236	2.4.1. Hàm nghĩa cơ bản của cung từ nữ
+0.349	0.832	0.346	Từ tố hợp tinh diệu ở cung từ nữ, có thể luận đoán ra mỗi
+0.305	0.810	0.390	quan hệ tinh thân với con cải; còn có thế gián tiếp biết được tinh hình
+0.308	0.788	0.185	sinh hoạt tinh dục của mệnh tạo.
+0.349	0.766	0.346	Cung tử nữ luận vẽ người, nghĩa hẹp là nói về con cái của
+0.308	0.746	0.387	mệnh tạo; nghĩa rộng là nói về lớp văn bối, học sinh, đệ từ, thuộc hạ.
+0.308	0.722	0.359	thuộc cấp, nhân viên tuyến dưới (như trong hệ thống bán hàng).
+0.349	0.700	0.346	Cung từ nữ luận về sự tình, là đại biêu cá tỉnh và cách cục cao
+0.308	0.678	0.387	thấp của con cái, duyên phận giữa mệnh tạo với con cái và lớp văn
+0.305	0.657	0.108	bỗi là hậu hay bạc.
+0.349	0.635	0.346	Cung từ nữ có thể xem tinh trạng sinh để của nữ mệnh, cân
+0.305	0.613	0.390	phải tham chiếu cung tật ách, và tần suất sinh con trai và con gải, cân
+0.308	0.593	0.264	phải tham chiếu cung phu thê của cả hai người.
+0.349	0.571	0.346	Cung tứ nữ ở giữa cung phu thể và cung tài bạch, cho nên
+0.305	0.549	0.390	hôn nhân và tình trạng tiên bạc tốt hay xấu của mệnh tạo sẽ ảnh
+0.305	0.529	0.246	hưởng rất sâu đến sự thành tựu của con cái.
+0.349	0.505	0.346	Cung từ nữ là cung lục thăn tiếp theo sau cung phu thê, là
+0.305	0.483	0.390	xuất hiện từ mệnh tạo, cho nên cũng là đại biểu cho tài hoa của bản
+0.305	0.461	0.203	thăn mệnh tạo hiễn lộ ra bên ngoài.
+0.346	0.443	0.351	Lúc cung từ nữ là cung vị đảo hoa: Ý nghĩa của "đào hoa" ở
+0.308	0.419	0.387	đây là bao gồm: thông minh, phong lưu, nỗi tiếng, nghệ thuật, duyên
+0.310	0.399	0.379	với người, giao tế thù tạc, dục niệm, nhục dục. Cung tử nữ có thể
+0.310	0.377	0.379	tùng để xem có vận đào hoa hay không, thuộc loại đào hoa gì, bản
+0.305	0.357	0.390	chất thế nào. Trước hôn nhân có đào hoa là nói về duyên với người
+0.305	0.333	0.387	khác giới, sau khi kết hôn có đào hoa thì cần phải chú ý; đào hoa
+0.305	0.313	0.390	không nhất định là có tinh nhân ở bên ngoài, nhưng có tinh nhân ở
+0.305	0.291	0.390	bên ngoài là đào hoa. Đào hoa là biến số trong định số; định số là có
+0.305	0.268	0.390	trong mệnh, biến số là nói về hoàn cinh, những điều gặp phải, và
+0.305	0.247	0.390	ảnh hưởng của tinh cảm, tâm trạng. Luận mệnh không thế cho rằng
+0.305	0.226	0.390	đào hoa chi có hàm ý nam nữ cẩu thả về nhục dục. Nói một cách cụ
+0.305	0.205	0.390	thể hơn, đào hoa là bao gôm: duyên với người khác giới, quan hệ
+0.305	0.184	0.164	nhục dục, tài nghệ biểu diễn.
+0.305	0.133	0.023	180
+0.497	0.136	0.197	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHẢI

@@ -1,0 +1,34 @@
+0.300	0.919	0.387	khdc nhau tat nhitn cing se bi ngi hinh cia cung vi ma n6 bay vao
+0.308	0.897	0.379	ay anh huong, khitn cho tinh chat cia sao se bitn doi. Do do, mor
+0.308	0.875	0.379	vot sao o cac cung vi khic nhau se co tinh trang mieu, vuong, Igi.
+0.300	0.854	0.387	him khic nhau. Nhung ngoli thuic tinh ngi hanh cia cung vi, chc
+0.305	0.833	0.236	ao con bi nhin t6 phuong vi gay anh hucr
+0.300	0.791	0.390	Chc sao dura vao thupe tinh ngi hinh co bin phbi hop voi phuong vi
+0.300	0.771	0.387	ma sinh ra cac tinh chht khic nhau. Lly chc sao thofe th6 lam vi du.
+0.300	0.747	0.390	bon sao Tir Vi, Thien Pha, Thien Luong va Ta Phu deu thubc tinh
+0.300	0.709	0.400	thi. Chn ci nguyen li ngi hanh sinh khl, th5 oo the khle thay.A
+0.300	0.682	0.392	hodin thic ding cia Hoa Ki. Do do thuing thhy hai sao Tir Vi. Thien
+0.300	0.660	0.179	Phu co ning Iuc hoa gisi tai adh
+0.341	0.640	0.349	Thien Luong Ih Mhu th6, Ih logi th5 kha kh6 rio, Thien Luong
+0.300	0.618	0.390	o ckc cung vi khhc nhau se co cke hinh thsi th& khkc nhau. Trude tien
+0.300	0.598	0.387	chung ta xet ve surc manh, so voi Ti Vi vi Thitn Phi thi Thien
+0.300	0.576	0.387	Luong khong manh bang, Vi co sic manh khing lom, nen phom vi
+0.300	0.551	0.390	quan hat cua no la hir han, do do ngvoi Thitn Luong thi menh
+0.300	0.530	0.387	thubng hay xen vao nhimg chuyin khing thube phgm vi cia ho：
+0.300	0.508	0.390	ngodi ra, tinh chat th6 cia Thien Luong tifp cin voi nhiet d6 cao
+0.300	0.487	0.390	Iuyin thinh khbi, nen ning tinh nguyin thc, cing rat njng tim Ii
+0.300	0.463	0.387	phong ve. thudng thuing cin huay c5 chip, mdt khi bin than Thitn
+0.300	0.443	0.387	Luong da co nhjn dinh sGi thi ngwoi khic kh6 thuyet phuc thay doi.
+0.300	0.421	0.390	Vi viy thuing thay nguoi Thien Luong thi menh lam nhimg nghe
+0.300	0.396	0.390	nghitp cin phai co sirc chiu dung te, hokc nihang cong viec phai c
+0.300	0.375	0.387	iong trung thinh tuyet dsit: vi ho di nhin npi de tiefp nhdn sy boil
+0.303	0.355	0.380	duong Hu dai va kh6 hoe nhing hang muc chuyin nghitp cin thiet
+0.341	0.330	0.346	Vi Thien Luong tuong t nhu vin gach dupc nung thanh，
+0.300	0.308	0.390	nen mit khi gip hung tinh bic hai, co the tuing tuong giing nhu
+0.300	0.288	0.390	vien gach bi nut vo, hur hogl, thjm chi la vo vun thinh bui dat, bui
+0.300	0.266	0.387	dat vun dang nay thi kh6 iam cho thuc vit sinh truing dugc. Chol
+0.300	0.246	0.387	nen se lam cho Thien Lurong bi "liet hoar （tnd nin kem di）， thuong
+0.300	0.224	0.387	thuring se phi bo tinh nguyin the cia bin thin, cing si thitu tinh
+0.300	0.200	0.387	kien nhan chju dung von ci, ma in chira loi suy nghi "mudin thanh
+0.300	0.178	0.387	cong trong mngt som met chifu. Cho nen thubng thiiy trong nhieu
+0.300	0.157	0.387	truing hop,ngubi Thitn Luong tpa thi cung minh co ca tinh manh

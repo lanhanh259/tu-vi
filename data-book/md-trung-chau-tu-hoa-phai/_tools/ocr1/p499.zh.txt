@@ -1,0 +1,38 @@
+0.271	0.920	0.283	（2） Cung phu the ty Hoa Quyen：
+0.271	0.898	0.517	Truing hop sao tu hoa & "ngi cung" la kha don thuian, do la
+0.212	0.878	0.576	phan iimg cia minh tao duoi tac dong din dit va xung kich cia
+0.212	0.853	0.576	ngogi luc; menh tao se nhan chiu cac tinh huong cat hung, hga phic
+0.212	0.833	0.576	cia no. Con tinh hinh sao t hoa o "tha cung" la thuoc pham viy
+0.212	0.810	0.576	thirc va nhan thic khach quan cia menh tao, nguii khac co the col
+0.212	0.787	0.580	phan img trong do. Phan tich tir goc do khac， "tha cung"trong menh
+0.208	0.765	0.584	bin chiang phai la sinh menh the cia tha nhan thuc sur, mi la mot bo
+0.212	0.743	0.580	phan khong the tach rori trong ket cfu menh bin cua menh tao. L.ic
+0.208	0.722	0.584	ching ta nghien cinu tim hieu dong thai tu hoa d "tha cung"， ngogi
+0.212	0.700	0.580	irir phai luan thust tinh trang c6 the xiy ra cia nguii khdc & "tha
+0.208	0.677	0.584	cung". con phai luSn dodn anh huing cia no d6i voi menh tpo.Cho
+0.212	0.655	0.580	nen luin thuit truong hop "tha cung" tu hoa se phirc top hon truing
+0.212	0.633	0.197	hop “ngi cung" tur hda.
+0.268	0.610	0.524	Dubi diy la cac y tuong co ban cua cung phu the tw Hoa
+0.212	0.590	0.067	Quyitn：
+0.268	0.568	0.524	• Lic Hon Quyin Inam sinkj o cung phu the, Ih nguoi phoi
+0.208	0.545	0.584	ngiu manh hon menh tao; du trude lic thanh thAn menh tgo cd ning
+0.208	0.522	0.584	Iurc, co t6 chft chuyen nghiep nio do, hay la quyin uy manh tuong
+0.212	0.502	0.580	duong, Con dong thhi cung phu the tu Hoa Quyien Ih menh tao
+0.212	0.478	0.580	nhuing cho ngvdl phdi ngiu vio cung vi xdy ra tu Hoa Quytn, khai
+0.208	0.455	0.580	nitm niy gidng shu rol vho Thien La Dia Vong （hal cung Thin，
+0.212	0.433	0.580	Tuft）. Cho nen tinh hu6ng cung phu the ty Hoa Quyen la co mot
+0.212	0.412	0.580	nguci nio do sau khi thinh ngubi phoi ngiu cia menh tao, lic gop
+0.212	0.388	0.580	chuyin （vi hoin cinh hay nhan t6 khac tgo thank） se khong nhuing
+0.212	0.367	0.580	nhin menh too. mi xiy ra tranh chip: dimg ndi co the quan thic
+0.212	0.343	0.576	nguoi phoi ngiu, mi Ia ngudi phoi ngau se den trong the manh，
+0.212	0.322	0.327	menh tao khong the lam chi tinh hinh.
+0.271	0.300	0.520	• Lic Hoa Quyin ［nim sinbj o cung phu the, chi ve ngudi
+0.212	0.278	0.580	phoi ngiu la ngubi co nang luc: con tinh hubng cung phu the tur H6a
+0.212	0.257	0.580	Quyin thi nguoi phsi ngiu chua chfe di co nang Iuc cao, ma la co
+0.212	0.235	0.580	tinh uong buGng, d& xung dong. Lic hai vo chong co y kien trai nguoc
+0.212	0.212	0.580	nhau, ho se co thai do tu cho minh Ia dting （nhumg chi. doi voi menh
+0.212	0.188	0.539	tao ma thoi, con lic dbi xir voi nguoi khac ho cing kha diu dang）.
+0.271	0.170	0.520	- Tuy nguoi phai ngiu se xay ra tranh cai, va cham voi menh
+0.212	0.147	0.580	tao. nhurng nhimg tinh hudng nay khong xay ra thuong xuyen, ma co
+0.212	0.098	0.033	500
+0.491	0.102	0.301	TRI NG CHAU TIVI DAE: SO-TIHOA PHAT

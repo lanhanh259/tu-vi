@@ -1,0 +1,38 @@
+0.207	0.936	0.647	Thông thường bát kể nam hay nữ mệnh mà gặp Thái Ảm.
+0.129	0.913	0.723	đêu bất lợi cho lục thân phái nữ. Có thể căn cứ cung vị Thái Ảm bay
+0.129	0.892	0.725	đến, và tổ hợp tinh hệ của tam phương tứ chính để luận đoán mệnh
+0.129	0.869	0.727	vận của người bị bất lợi. Nói chung, thường chủ về lúc nhỏ mẹ bắt
+0.129	0.846	0.729	lợi; nếu là nữ mệnh, thì lúc nhỏ bản thản bất lợi; nếu là nam mệnh.
+0.131	0.825	0.487	Thái Âm lạc hãm là bất lợi cho vợ hay con gái.
+0.207	0.802	0.647	Nam mệnh cung thần gặp Thái Âm, dễ tiếp cận người khác
+0.129	0.778	0.725	giới, cũng chủ vẽ người này tính tinh dịu dàng, nhiều nữ tính. Nêu
+0.129	0.756	0.727	cung phúc đức và cung phu thẻ khởng tốt, có thể có khuynh hướng
+0.131	0.733	0.111	đồng tính.
+0.207	0.711	0.649	Nữ mệnh cung thân gặp Thái Âm, không hội sát tinh, chủ về
+0.127	0.687	0.727	là người đoan trang, thông minh. Nếu gặp các sao sát, hình, thì có
+0.127	0.666	0.725	khuynh hướng khắc chồng hình con. Nếu gặp các sao đào hoa, mà
+0.127	0.642	0.723	cung phúc đức và cung phu thể không tết, thì cũng có thế phát triễn
+0.129	0.621	0.267	thành đông tính luyến ái.
+0.205	0.598	0.641	Thái Âm hội họp Văn Xương, Văn Khúc, chủ về có tài ning
+0.129	0.576	0.721	học rộng, có thể phát về văn chương. Rất ưa hội hợp với Lộc Tôn.
+0.127	0.555	0.723	Hóa Lộc, bởi vì Thái Ảm chủ vé cát giấu, phú, tinh, khi vị hợp vơi
+0.129	0.531	0.725	Lộc Tôn và Hóa Lộc. Hội hợp với Hóa Quyền, Hóa Khoa, thi có thể
+0.129	0.507	0.220	cương nhu tương tê.
+0.211	0.486	0.647	Thái Âm và Thái Dương hội hợp, nếu hai sao đều nhập cung
+0.127	0.462	0.731	miếu vượng cũng cương nhu tương tế, người này có nội tài, nhưng
+0.127	0.439	0.501	cao thượng độ lượng, phóng khoáng bất phàm.
+0.214	0.419	0.645	Thái Ảm ở cung hăm không ngại Hóa Ki vi Thái Ảm của
+0.129	0.395	0.731	cung hăm vấn không sáng, đương nhiên không sọ mảy mà che kin.
+0.127	0.374	0.733	Ở cung vị miếu vượng thì lại sọ Hóa Ki, vì có mày mà che tràng
+0.127	0.350	0.733	sáng Nhưng Hóa Kị ở cung Họi, thì gọi là "biến cảnh", trù phi có các
+0.127	0.326	0.733	sao sát, hành cùng chiếu, nếu không "biến cảnh" chi làm tàng vé rọc
+0.129	0.304	0.185	rõ của ánh trăng
+0.207	0.281	0.653	Theo kinh nghiệm của Vương Đinh Chi, phảm là Thái Ảm
+0.129	0.257	0.731	thủ mệnh, hic luận đoán rất nên xem kèm cung phúc đức. Bởi vi Thái
+0.131	0.235	0.731	Ảm chủ về phú, xã hội cổ đại khá đơn thuân, tuy có cạnh tranh
+0.129	0.211	0.731	nhưng không kịch biệt, do đó việc chả về sự hưởng thụ tinh thần của
+0.127	0.187	0.733	cung phúc đức có ảnh hưởng khởng lón. Còn trong xả hội hiện đại
+0.129	0.164	0.731	thà cạnh tranh kịch biệt, thủ đoạn cạnh tranh cũng nhiều ẩm man
+0.127	0.139	0.729	hơn, nếu cũng phóc đúc mà không tất, do Thái Ảm chá về pha
+0.129	0.097	0.240	KHÂM TIÊN CIÁM SÍ CÁP
+0.821	0.090	0.033	130

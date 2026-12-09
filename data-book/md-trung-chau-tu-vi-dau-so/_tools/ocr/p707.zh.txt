@@ -1,0 +1,36 @@
+0.236	0.935	0.631	Tieu han cia be gai luic hai tubi o cung tai bach. day la nam
+0.160	0.914	0.709	Quy Hoi, Kinh Durong va Da La cia luru nien & tam phurong hai
+0.158	0.891	0.711	Chieu tieu han. Trong cung Tham Lang lai Hoa Ki. hoi them cac tap
+0.158	0.871	0.711	dieu Thien Lurong, Kiep Sat, Dai Hao; chi ve mac cac benh co tinh
+0.156	0.850	0.713	chait hao t6n. Trong thurc te, nam ao be gai phai chiu tri lifu phong
+0.156	0.826	0.398	xa, the chat durong nhien phai hao t6n.
+0.232	0.806	0.637	Tieu han ba tubi d cung tat ach, luru nien la Giap Ti, trong han
+0.154	0.784	0.717	Thai Ao toa thi bi Thai Duong Hba Ki vay chieu, hon nira con co tur
+0.152	0.763	0.719	sat cing chieu, benh tinh tro di tro lai, sau may ma co the vugt qua.
+0.152	0.740	0.717	dc ia : tha luc cia Thien Luong va Hoa Cai hoi chicu, va lai Kinh
+0.150	0.719	0.719	Diuron, Da La cua thien ban chura bi Kinh Duong, Da L.a cua luru nicn
+0.148	0.697	0.723	xang khdi, sirc manh chura Iom ma thoi. Den nam 4 tudi dan dan khdi
+0.146	0.675	0.682	shc, Aupe Thien Tho vay chieu, chang phai la khong co lien quan.
+0.224	0.651	0.647	Menh tao nay rat khd xac dinh co chet yeu hay khong. bdi vi
+0.144	0.629	0.725	Q Hen quan dehn phic dirc cia t6 tien. Cha me cia be gai deu hien
+0.144	0.606	0.727	lanh don hau, nen nam ba tuoi an nhien vuot qua, co the noi la may
+0.141	0.584	0.311	min troi ban. （Xem hinh 291）
+0.218	0.538	0.437	5.4.8. Luan doan cung thien di dien hinh
+0.218	0.496	0.093	Tan Coi
+0.218	0.470	0.653	Tan Coi la mot gian than duroc nhieu nguoi biet. Nhimg nam
+0.138	0.448	0.733	giin day ci mot sd sir gia thich Iat lai cac vu an cia ca nhan, cho rang
+0.138	0.424	0.733	Nhec Fhi trong thuc t la mot quan phiet dbc doan, hong hach: va
+0.138	0.401	0.737	tinh the cia Nam Toing lic bay gio nen hoa ma khong nen chifn, vi
+0.136	0.379	0.737	vay Tin Coi giet Nhac Phi chua han la su kien xau. Dang tiec la viec
+0.133	0.356	0.740	LGt lai v an nay chi la cau chuyen vui dita nhat thoi， "vai ac" cia Tan
+0.133	0.334	0.275	Coi vin ding ha "vai ac'.
+0.211	0.310	0.661	Thuc ra can benh cuoc dori cua Tan Coi la thdi gian bon nam
+0.129	0.286	0.745	di sir o dat Kim. Thoi ki do Tan Coi vao dai han cung Binh Tuat，
+0.127	0.263	0.746	cung thien di la Liem Trinh Hoa Ki dong d6 vti Thien Phi Hoa
+0.125	0.241	0.749	Khoa, hoi Vin Xuong, Van Khic, lam tang sac thai "mat chi hurbng”
+0.125	0.216	0.261	cia Liem Trinh Hba Ki.
+0.203	0.193	0.671	Cung menh aia Gng vin ka Cur Min dong d6 voi Thien Ding Hoa
+0.121	0.169	0.754	Ki tm dhi thip kem nheu nthurgr, cho nan hic Liem Trinh Hoa Ki b amg
+0.119	0.146	0.736	thuin di, ing qua lai woi nguoi Kim, kho tranh chuyin mai qubc Cfu vih
+0.478	0.102	0.395	TRUING CHAL TIU VI BAU SO-TAM BOP PiLA！
+0.113	0.089	0.041	72

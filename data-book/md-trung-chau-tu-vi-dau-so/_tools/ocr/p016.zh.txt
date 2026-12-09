@@ -1,0 +1,38 @@
+0.191	0.962	0.713	Tu vi Diu So cua Bac phan Phi Tinh （hay con goi la Tu Hoa
+0.105	0.938	0.801	phar） co nhieu huyen thira khic nhau. li luan cua cac chi he deu dai
+0.105	0.913	0.801	ding lieu di. Chromg nhien, trong do cung co xuat hien tu duy moi.
+0.104	0.889	0.803	Nhu "Eong be doin quyar'ia Phurong Ngoai Nhin chinh la phat
+0.104	0.865	0.801	hien doc dao （se trinh bay trong Trung Chiu Tr Vi Dii S6 -Ti Han
+0.103	0.840	0.805	phat cia cing tic gia Nguyin Anh Vi）.nhumg neu nghien cinu ti mi
+0.103	0.814	0.805	noi dung cia no, chuing ta se phat hien kit luan cia Phuong Ngoai
+0.103	0.790	0.801	Nhin khong thich roi li luan co ban cia Bic phai Phi Tinh, Phuomg
+0.103	0.765	0.803	Ngoai Nhan cing noi thang. "Dong bo dodn quyet" chi la suy luan ra
+0.103	0.740	0.776	nir nen tang truyEn thdng, chor khong phai la phat minh nguyen ligi.
+0.185	0.714	0.719	Ti Vi Diu So dang trong glai doan humg khoi.su xuat hien
+0.103	0.689	0.799	mol nguon tu lieu moi da gay them himg thu cho gioi nghiEn ciru
+0.101	0.666	0.805	Dau s6 Truyen thong Bic phai Phi Tinh dhe biet o ch& vin dung ti
+0.101	0.640	0.803	hoa khic voi truyen thang cia Tam Hop phai. Phai nay cho rang sau
+0.099	0.613	0.803	khi lap xong mendh ban tien thien. trong 12 cung deu co thiin can
+0.097	0.588	0.805	rieng thien can cua cung menh ngoai tra dung de huang phoi voi dia
+0.094	0.565	0.815	chi Cnap am） de tinh toan bay b6 14 chinh tinh,no con dugc ding de
+0.097	0.539	0.809	bay ra mot bo nir hoa, nhu viy menh ban tien thien se thim mot ting
+0.097	0.514	0.807	bien hoa, viec luan doan cing theo do ma tham siu hon. Cang tinh vi
+0.097	0.488	0.807	hon la, kh6ng phai chi co cung menh phi xuat mor bo tir hoa, ma 11
+0.097	0.463	0.261	cung con lai cing viy.
+0.183	0.440	0.723	Truroc tic cia cac cao thi noi tieng trong Bic phai Phi Tinh gom co
+0.098	0.414	0.809	Sti Minh Hoanh 感明左，Ti Durong 子陽，Ti Tang Sinh 你曾生，Phuomg
+0.101	0.390	0.805	Ngoai Nhan 方外人，Khuytin Hoc Trai Chi 點学腐主， Luong Nhupc D
+0.101	0.364	0.805	染法，v.v...deu co cong hith da kE. Phuong phap luan minh cia hp kha
+0.101	0.339	0.805	phuirc tap. ching ta se tim huetu trong Tneg ChiuTi Vi Ddin s6-Ti Hoa
+0.099	0.313	0.419	phai cia cing tic ga Nguytn Anh Va
+0.185	0.289	0.719	Cing trong khoang thoi gian nay Vuong Dinh Chi xuat hien
+0.103	0.264	0.805	va tu xumg minh la truyEn nhan cia phai Trung Chau.cong nhin Ti
+0.103	0.240	0.803	Vi Dhir St giing nyhin cua Luc Bin Trieu la truyEn ban cua Khdm Thiem
+0.103	0.213	0.801	Citm bi cp, va hiet lo ngi dung bi mruyan Tie Wi tinh quyet cia mon
+0.102	0.189	0.803	phai Trung Chau. Anh hurong cua Vuong Dinh Chi kha lim a Huang
+0.101	0.164	0.803	Cang vE sau lan rong qua Dai Loan, Singapore, Bac Mi, v.v.. keo dai
+0.101	0.138	0.803	cho den ngiy nay. Phuomg phap luin menh cia Bng la nai dung chi
+0.101	0.114	0.805	yeu cia bo Tning Chaw Tii Vi Dau S6 - Tam Hop phdi ma ching toi
+0.103	0.089	0.480	bien soan de glori thifu vti ban doc o day.
+0.101	0.037	0.031	20
+0.474	0.041	0.429	TRLNG CHAU TU V DAU SO -TAM HOP PHAI

@@ -1,0 +1,33 @@
+0.275	0.918	0.513	Người phối ngẫu có tính hướng ngoại, thường bôn ba ở bên
+0.212	0.893	0.576	ngoài, không trọ lực cho sự nghiệp của mệnh tạo. Mệnh tạo sẽ sống
+0.212	0.872	0.576	với người phối ngẫu đến già, và cũng cãi nhau đến giả. Người phối
+0.212	0.850	0.572	ngẫu dốc toàn bộ tinh thăn vào công việc, có tính chuyên nghiện.
+0.216	0.827	0.572	nhưng công việc hay sự nghiệp không ổn định, thường có tinh trạng
+0.216	0.805	0.572	bò dở nửa chừng. Lúc ra ngoài mệnh tạo nên căn thận, phòng sự cố
+0.216	0.783	0.257	giao thông: nên kết hôn muộn.
+0.275	0.740	0.413	Cung phu thê phi Hóa Kị nhập cung điên trạch:
+0.271	0.717	0.517	Mệnh tạo thường kết hôn muộn, muộn thì có con trai. Người
+0.216	0.697	0.572	phối ngẫu tuy chăm lo cho gia đình, nhưng thường bôn ba ở bên
+0.212	0.675	0.580	ngoài. Tình cảm vợ chồng không được hoa hợp, hôn nhân dễ có
+0.216	0.652	0.572	người thứ ba xen vào, nhưng dủ có tinh nhân ở bên ngoài vẫn khó li
+0.216	0.628	0.509	hôn; mệnh tạo ra ngoài phải cấn thận phòng sự cố giao thông.
+0.275	0.583	0.405	Cung phu thê phí Hóa Kị nhập cung phúc đú:
+0.275	0.563	0.513	Tâm thăn của nguời phối ngàu không được yên ổn, hay đâm
+0.216	0.542	0.572	đầu vào những chuyện không giải quyết được, tư tưởng dễ bị xung
+0.216	0.518	0.572	động, đòi sống hôn nhân của hai người không được hạnh phúc, vọ
+0.216	0.497	0.572	chồng đễ vì tiên bạc mà cãi và; người phối ngẫu không giữ được tiên.
+0.216	0.472	0.480	thường vì tâm trọng không tốt mà tiêu tiên để giái khuây.
+0.275	0.428	0.401	Cung phu thê phi Hóa Kị nhập cung phụ mẫu:
+0.275	0.408	0.513	Người phối ngẫu có gia thể không tốt, thế chất yếu, xử sự
+0.216	0.385	0.572	không hòa hợp với cha mẹ của mệnh tạo. Vợ chồng duyên bạc, găn
+0.216	0.363	0.572	nhau ít mà xa nhau nhiều, dễ xáy ra tình trạng li hồn. Công việc hay
+0.216	0.342	0.572	sự nghiệp của người phối ngẫu không thuận lợi, khó được đề bạt.
+0.216	0.318	0.424	nâng đỡ; sau kết hôn sự nghiệp thường xuống dốc.
+0.275	0.275	0.230	5.5.4. Cung từ nữ phi hóa
+0.283	0.230	0.227	(1) Cung tử nữ phi Hóa Lộc
+0.283	0.212	0.349	Cũng tử nữ phí Hóa Lộc nhập cung mệnh:
+0.275	0.187	0.513	Đào hoa nhiều, có duyên với người khác giới, nhiệt tình, có
+0.216	0.165	0.572	tinh thăn đào hoa, ưa phong hoa tuyết nguyệt; nhất định có con.
+0.219	0.143	0.569	quan hiệ đối đãi giữa mệnh tạo với con cái rất tốt, tinh cảm thân mật;
+0.216	0.092	0.037	358
+0.491	0.098	0.297	TRUNG CHÂU TỪ VỊ ĐÁU SỐ - TỨ HÓA PHẢT

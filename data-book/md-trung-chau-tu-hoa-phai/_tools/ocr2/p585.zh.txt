@@ -1,0 +1,28 @@
+0.310	0.919	0.382	dong, thi tinh hudng nay mdi thanh lap, moi chi vE co igi trong cic
+0.308	0.897	0.136	nghe nghitp bith ding
+0.346	0.877	0.349	•EQ cia Lic Ton o cung quan ifk, lh se kho thay ddi cing
+0.308	0.855	0.385	vifc, mot khi roi bo nghe nghitp ci dE tim vifc mol, se kho khin hon
+0.308	0.833	0.385	ngubi binh thubng nthung chi cin tim dupc nghi moi thi sf Lam lau
+0.351	0.771	0.154	Cung quan l6c c6 H6s Loc
+0.351	0.747	0.344	Nhiet tinh va co thai do duy mi, se hien hien EQ cao trong
+0.308	0.727	0.385	moi truong Lam vikc: ve tim trang, co khit vong va trong mong t6i
+0.310	0.704	0.382	dep: ngogi trir mong muin chl dep ra, con co hi vong duoc dam
+0.310	0.684	0.385	nhiem mot chch vui ve, co blfu hitn tot, con dups dil ngt trang
+0.310	0.662	0.382	trong tuong tuong chi quan minh duoc khing dinh va von trong
+0.310	0.641	0.382	HGa Loe la duc vong khbi dfiu, lh tuyng trung cho nhiet tim va nhiel
+0.310	0.621	0.382	thinh, con co y tuong "nihifu'， Cho nin cung ouan Ie cd sao Hoa
+0.310	0.599	0.382	Los. phiin nhieu deu co thai di lpc gusn rhiy sso moi truing lim
+0.308	0.576	0.223	viec. Duoi day la nhumg y tuong chindt
+0.310	0.512	0.069	thi, EQcao，
+0.310	0.424	0.382	thay dai, mna thich biu khbng khi hoa hop, vui ve, cho nin bin than
+0.310	0.401	0.369	cing co tinh thain hop quin va doe toin bo tinh thin vio cing vitc.，
+0.349	0.380	0.346	• H6a Lic cing Ih "mu5n nhifu"， cho nin se c6 y d5 kiem
+0.310	0.357	0.382	nhiem, lam them bin thoi gian, holc mudn lim nhifu cong vifc, lam
+0.310	0.335	0.308	nhicu nghe, mi tim nguyin niy co Nie thupc hifn duge.
+0.351	0.293	0.190	Cung quan lfc c6 sao H6a Quyen
+0.351	0.269	0.341	Cung quan lc co Hoa Quyin se cuing hoa tinh chat aua cic
+0.310	0.249	0.382	sao trong cung, cin sinh ta rat nhifu hifu ning, nhug nhimg hifu
+0.310	0.227	0.385	ning niy tSen tai trong Lnh vuc tinh thain cia minh tao, tic la EQo
+0.310	0.207	0.072	noi lam vitc
+0.349	0.182	0.346	- Chu trong hieu suat va tinih tich cuc, mms con co tinh than
+0.310	0.162	0.274	thuc tien khd manh, hanh ding mau le dit khoft.

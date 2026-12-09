@@ -1,0 +1,37 @@
+0.346	0.921	0.346	• T6 hop “Vi Khic, Thitn Phir co the se kinh doanh bubn
+0.308	0.899	0.295	bin hofe lamn vife trong nginh tien se hofe bio hitm.
+0.346	0.877	0.346	•T6 hop “Vi Khic, Thitn Tuing' thi thien ve nhin vien
+0.308	0.855	0.385	cing v hofc chuyen vien quin I tai chinh; nir minh con c6 the lam
+0.308	0.833	0.026	yta.
+0.346	0.811	0.346	• Vi Khic dfe toa thi thich hop kinh doanh buin bin hofe va
+0.308	0.790	0.385	nghitp: neiu gip Dia Khong, Dia Kifp, cin co thf lam nghe tom giho，
+0.308	0.769	0.333	holc nhing cong vifc co liin quan voi tin nguing din gian
+0.349	0.726	0.172	Cung tai bach co Thitn D6ng/
+0.349	0.704	0.344	Thong thubng ngubi t cho ring Thitn DSng Ih sao diy tim
+0.308	0.682	0.385	hGin tre tho, hdn nhiin, thifn luong, rhung Lai hot mem yeiu. Thuc ral
+0.308	0.660	0.382	dieu nay chi ding mot nira, Thitn D6ng lh logt sao gip manh th
+0.310	0.640	0.382	manh theo, sip yeu thi yeu theo; n6 hoi hop voi Thai Am holc Cu
+0.308	0.618	0.385	Min, durong nhien trong co ve hien Inb nfu ghp Thien Larong thi se
+0.308	0.596	0.385	ting phiin cf chip: sip Kih Duomg, thi thinh vo cich. Chc 15 hop
+0.310	0.574	0.182	Thien Ding o cung tai bech nhu
+0.346	0.552	0.346	- Trong tinh hinh khong tinh dein Kih Duong, Di La, Hoa
+0.308	0.530	0.385	Tinh, Linh Tinh; gid sir Thiin ESng afc tpa o cung Mso holc Dfu, vi
+0.308	0.508	0.385	tam phuong Ia Thien Co, Cu Mon, nin t5 hop nay se tuong tu nhur to
+0.308	0.487	0.385	hop “Thien DSng, Cu Min'， thich hop lam cing vife co tinh chatl
+0.308	0.465	0.385	Iinh hoot, nthifu bieh ding cin phii vin dung khiiu tal, co khi ning
+0.308	0.443	0.385	Ia gito sur hode chuyin vien nghitp v.cing co th lam ngubi chi tri
+0.308	0.423	0.203	kenh mnua sfrm tren dai truyin hinh
+0.346	0.401	0.346	• NEu Thien D5ng dic toa d cung Thin hofc Tuat: do tam
+0.308	0.379	0.385	phurong thay Thien Luong, Thitn Co, cho nin cong vife se co tinh
+0.308	0.355	0.385	chat tuong tu nhu t5 hop "Thitn Ding, Thitn Long'， lam cong vifs
+0.308	0.335	0.385	c lien quan lujt phap holc y lifu, co kha ning la bac si hay luit sur，
+0.308	0.311	0.331	cing co thE lh nihin vitn cing vy trong nginh y IE, tur phap.
+0.346	0.290	0.346	•Cach cuc Thitn Ding cung Ti holc Hol do cung quan lc
+0.308	0.268	0.387	vo chinh ditu, hpi hop vi -Thitn Co, Cur Mon-， c6 thf lam nhing
+0.308	0.247	0.385	cong vifs tur do, khong bi go bo nhu quing cio, sing tsc, thi ning
+0.308	0.224	0.385	vitt lsch co tha hon ngubi, hojc lip trinh phin mim may tinh: neu
+0.308	0.202	0.385	tG hoa phoi hop khong hop cach cing co ih bith thinh ngubi lam
+0.308	0.180	0.318	cing i cira tem, hoic bin hing lunu ding, bin hing rong.
+0.346	0.160	0.346	- Con "Thien Ding, That Am' vi hoi hop "Thien Co, Thien
+0.308	0.116	0.077	THIEN CO LIAY
+0.667	0.109	0.023	217

@@ -1,0 +1,37 @@
+0.308	0.919	0.387	con co the bi nguid yeu sir dung. Lic cung no bic phi hoa, khing
+0.308	0.899	0.385	the giai thich la nguoi yeu to thifn y woi minh tao, ma la, trong hanh
+0.305	0.874	0.390	han menh tao tai rat kho chiu noi the manh cia nguoi yeu, con co the
+0.308	0.854	0.385	chuse lsy toin hai （tinh yeu gip sing gi6 trkc tro hojc that bai, v.w..）
+0.308	0.832	0.385	vi cung no boc la "dai tha cung" aia menh tao, nhumg cung no boe
+0.308	0.811	0.318	lai la cung vi tat aich cia nguoi phbi ngiu （cia mfnh tao）.
+0.346	0.790	0.346	VE li thuyet, tinh chat cia t5 hop sao roi vio "tha cung"， ut
+0.305	0.768	0.387	nhitn do la difu mb menh to thifiu，. cin phii dua vdo qus trinh hanh
+0.305	0.747	0.387	han di chieu nap: nhung ihi qua ki hun rat co the se lh 'nguy thien
+0.308	0.726	0.385	cho qua chuyin". Ntu 15 hop sao trong cung huynh af co the manh
+0.308	0.704	0.385	md cin rat dep, ban lim thE nbo moi c6 thf nap no thinh cia minh？
+0.305	0.680	0.387	Lic vo chong that su dong Rng ket hop thinh mft. menh tao se col
+0.308	0.658	0.310	dugc cung huynh df cia cung minh va cung phu the？！
+0.346	0.636	0.346	Lai lly lip truing cis minh tao dE n6i d6 lh menh to rat
+0.305	0.613	0.387	yiu "kho tiEn" （cung huynh de lh cung vi thi bach cia cung diin
+0.308	0.591	0.385	trach）， Tuy co phin bift quan difim "hinh nhi thugng' vi "hinh nhi
+0.308	0.569	0.385	ha"， nhung day lh “khi traong" lim cho minh tao c6 thu hoach ve
+0.308	0.545	0.385	thuc chat: vE li ludn, giita minh tao va nguti phoi ngiu oe thay
+0.305	0.524	0.387	khong co gi tro ngai trong cinh anh em ton trong rhau. Lic xem
+0.308	0.503	0.385	cung huynh de la cung vi khi s6 cia cung tit ich，. a6 la thi ma minh
+0.305	0.481	0.387	tao thu hoach dupc sau khi ds lo cho anh em, co khi con quy gis hon
+0.305	0.458	0.046	tiphu
+0.346	0.416	0.346	Ti cung quan Ie diim theo chifu nghich din 6" la hio
+0.308	0.394	0.118	thuong （tirc hao luc）.
+0.346	0.370	0.346	（1） VE li thuyit thutu hao luc thi khing thanh que, cho nin
+0.305	0.348	0.385	tuy la Linh dia cia cung quan Wfc, nhumg hho luc nay la not butn hoa
+0.305	0.328	0.313	Ih noi ma cung quan Iic khing the kikim soit holin todn.
+0.346	0.308	0.346	（2） NEu cung quan Ife Iip thii apc （la "17 vay cung huyih
+0.308	0.286	0.385	de la cung vi tit ach, nic la noi tang chira tri thde va ning Iuc tinh
+0.305	0.266	0.387	thin. Noi mit cich khic, no phii bi kich thich the ding mbi c thel
+0.305	0.242	0.387	phat huy tie dung. Liy lip Inuing cis minh tao dE noi, no d wi tri
+0.305	0.224	0.385	cung huynih de cia menh tyo, lh dii bifu cho anh ean cia mnfnh tao，
+0.305	0.199	0.141	vi vay goi la "tha cung
+0.346	0.178	0.346	（3） Tir cung minh dih cung huynh de lh di theo hubng
+0.305	0.157	0.359	nghich chifu kim ding ho, cing la cung di theo huing tinh cam.
+0.305	0.109	0.023	134
+0.495	0.116	0.197	TRING CRAU TU NI DAI SO-TO HOA PHAT

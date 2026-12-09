@@ -1,0 +1,87 @@
+0.150	0.944	0.055	TUNG
+0.261	0.940	0.140	G THIN |Am nam
+0.678	0.939	0.076	PHGC DUK
+0.793	0.938	0.051	K DAU
+0.152	0.929	0.099	Thit Sar vwmng
+0.152	0.919	0.057	Hiru Bar
+0.328	0.924	0.105	Thay nhicuc
+0.686	0.927	0.045	C.THAR
+0.152	0.905	0.070	Thitn Dus
+0.329	0.908	0.154	Menh chi: Cu Mon
+0.678	0.914	0.078	Yan Xuog.
+0.678	0.903	0.072	Thitn Viet
+0.150	0.894	0.060	Eau Hao
+0.329	0.893	0.156	Than chu: Thien Ca
+0.678	0.891	0.062	Pha Totr
+0.756	0.890	0.064	Dai Hao
+0.152	0.882	0.072	H&ng Loan
+0.236	0.869	0.078	Thanh Long
+0.764	0.877	0.049	Ta Sur
+0.766	0.867	0.076	Ditu Khsch
+0.234	0.858	0.060	Phan An
+0.234	0.847	0.062	Titu Hao
+0.150	0.811	0.041	32441
+0.152	0.799	0.068	De Vuomg
+0.678	0.794	0.049	Durtng
+0.150	0.781	0.080	TAI BACH
+0.255	0.778	0.064	Q MAO
+0.678	0.777	0.166	DIEN TRACH C TUAT
+0.152	0.766	0.111	Thhi Duong mMeu
+0.677	0.763	0.118	Litm Trinh vms
+0.152	0.754	0.115	Thitn Luog mrtw
+0.675	0.752	0.103	Thite Phi mrdu
+0.150	0.743	0.070	Thin Hinh
+0.676	0.741	0.049	Ta Phu
+0.150	0.730	0.072	Phong Cha
+0.676	0.730	0.062	Hoa Tinh
+0.148	0.717	0.060	Long Tr
+0.676	0.717	0.053	Quh Ti
+0.150	0.707	0.072	TienKhong
+0.676	0.706	0.062	Thien HI
+0.234	0.695	0.062	Tidu Hao
+0.675	0.694	0.070	Pa Khong
+0.232	0.683	0.078	Tubmg Tinh
+0.764	0.682	0.055	Btnh Phi
+0.232	0.671	0.068	Quan Phi
+0.764	0.670	0.056	ThEn Strl
+0.760	0.659	0.064	Benh Phia
+0.148	0.647	0.039	42-51
+0.150	0.634	0.025	Suy
+0.674	0.634	0.033	Thai
+0.148	0.616	0.072	TATACH
+0.499	0.616	0.078	GIAO HOU
+0.152	0.605	0.092	Vi Khiic Mhan
+0.324	0.603	0.158	Thitn Ddng hdm （Quydn）
+0.503	0.603	0.113	Tham Lang vuryng
+0.674	0.603	0.127	Thai Am mrdu （Loc）
+0.150	0.591	0.121	Thitn Tubng Mifu
+0.326	0.591	0.111	Cy M6n hdm（Ki）
+0.150	0.581	0.047	Am Sar
+0.148	0.568	0.060	Thitn Vu
+0.148	0.556	0.062	GidiThan
+0.148	0.544	0.054	Co ThAn
+0.234	0.544	0.078	Tubng Quin
+0.148	0.531	0.072	Tiei Khdng
+0.234	0.532	0.068	Vong Than
+0.150	0.520	0.072	Thien Quan
+0.234	0.520	0.068	Qutn Ssch
+0.583	0.521	0.051	Hdi Khi
+0.758	0.520	0.051	Hi Thin
+0.150	0.508	0.086	Thien Thuong
+0.758	0.509	0.049	Chl Bli
+0.756	0.496	0.060	Tuk Kitn
+0.148	0.484	0.037	$2-61
+0.322	0.485	0.039	62-71
+0.497	0.484	0.037	72-81
+0.671	0.485	0.037	82-91
+0.148	0.472	0.035	Benh
+0.322	0.473	0.021	Ti
+0.497	0.472	0.025	M6
+0.669	0.472	0.039	Tuyet
+0.456	0.444	0.072	H. 301
+0.218	0.400	0.622	Neu chi y den tinh hinh Tham Lang va Hoa Tinh dong thoi
+0.146	0.378	0.692	n6i hop cung phic dic, Lac Ton d cung phiicdic hoi tring diep vGi
+0.146	0.357	0.692	Luru Loc cia dai van, thi co the luan doan, giai doan sau 32 tuoi, ngudi
+0.146	0.336	0.694	ray trong dau day ham muon kifim tien, con rat chaip trurdc. Mbi mot
+0.146	0.293	0.220	CHAM THIEN GIAM BI CAP
+0.791	0.287	0.037	73/

@@ -1,0 +1,37 @@
+0.305	0.918	0.390	dinh toa lac o cung Hot: phan mhifu day la nguit co tinh thin thien，
+0.305	0.897	0.390	hoa nha, xir su tu nhitn con rit nihift tinh khing hen ma cing khong
+0.305	0.874	0.392	kieu, quan he giao tErat tot. co duyin voi nguadi chung quanh, co khi
+0.305	0.854	0.392	chat cao nha, khong thich day dua, ding ding mi rat mnau le. thing
+0.305	0.833	0.390	than, ro rang, cho nen ngubi thufe cich cuc niy tait se duoc nhieu
+0.305	0.811	0.390	ngubi tin nhiem, c6 danh tiling vk. Nguol sinh ban ngay la thugng
+0.305	0.790	0.390	caich, boi vi Thai Duong tai Mio lh Nic mlt troi moc len & phuong
+0.305	0.769	0.390	dong, cn Thai Am nhap cung Hoi cing h vi tri mgt tring rit thich，
+0.305	0.749	0.196	cho men cach cuc niy khs cao guy.
+0.346	0.726	0.349	Nhung trubng hop "Thii Duong, Thitn Luong" thi menh o
+0.305	0.705	0.390	cung Dfu thi khong phi hop voi chc difu kifn cia cich ayc vira ke
+0.305	0.682	0.390	boi vi Thai Duong o cung Dlu di mat sing, mlt troi da Lin vE tay.
+0.305	0.660	0.390	C6nhan dsnh gis mlu ngabi ndy quy ma khong hitn, dep ma kang
+0.305	0.638	0.390	co thuc chlt. Thli Duong o cung Mko lh dlt vuog tudng, rhiet luc
+0.305	0.618	0.390	cia no nhit dinh manh hon o cung Dlu, co thE hoa gisi khi "c dlc
+0.305	0.596	0.390	hinh khhc"cia Thien Luong, khitin Thitn Luorig giim yeiu tinh chit
+0.305	0.574	0.390	“hinh khde" mia 16 ro tinh chit "phie iim". Lic buin gitli minh bin，
+0.305	0.551	0.390	khong duoc vi deu la Thai Duong, Thitn Luong" md dua ro loil
+0.305	0.530	0.390	dodn gibng nhau; bei vi cung Mio thube mbs, cung Diu thude kim，
+0.305	0.508	0.333	se co dnh huing manh yfu khic nhau d&i voi Thifn Luong，
+0.346	0.487	0.349	Bin thin Thien Laong c6 tinh chat thi phi phan minh va
+0.305	0.463	0.390	thuing tu cho minh Ih ding, khing gii giao du ning tinh nguyin
+0.308	0.443	0.385	thc, trong long tu co thuoc do de dinh l le phat tral, dung sai, vi vay）
+0.308	0.421	0.385	ho lih nguii kh6 thoa hitp, khong thich b uoc thic. Lic dugc Thal
+0.305	0.399	0.390	Duong o cung Mio chitlu sing, Bam cho Iim ap, se thay dsi tinh co
+0.305	0.377	0.390	die, ngoan cf. Cung Mio thufx mix. Thsi Duorg thuke hoa, Thien
+0.305	0.355	0.390	Luong thufe tha, lh cich aye sinh phi, mfe sinh hoa, hia sinh th6：
+0.305	0.335	0.390	Thai Duong Ia sao Iin hon Thitn Luong, i trong tinh trang hba sinh
+0.305	0.311	0.390	th6 se lim cho Thien Luong thG ting them sire manki; cho nen ngubil
+0.305	0.291	0.390	nayy se tu dong tv phit va co nhift tim doi voi vife cing ich, nhumg
+0.305	0.268	0.390	cing lim tang thim y thic chi quan. Co nhin cho ring ngubi thuox
+0.305	0.247	0.390	cich "Nhat xuat phi tang'， nfu khing, phsi sinh ra trong gia dinh
+0.305	0.227	0.390	phi quy. thi cing la ngubi tusi tre ds die chi, tic la hic con tre da co
+0.305	0.205	0.390	the tao ra thanh tuu, thim chi thanh danh con truyein xa. Duong
+0.305	0.184	0.315	nhien, neu gip pha cich thi phai nem trai nhieu trhe tro.
+0.305	0.116	0.021	400
+0.497	0.121	0.198	TRLNG CHAt T I DU SO -TnOA PLs

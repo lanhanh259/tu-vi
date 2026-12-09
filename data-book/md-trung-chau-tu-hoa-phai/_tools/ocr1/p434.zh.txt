@@ -1,0 +1,22 @@
+0.212	0.920	0.171	ban nha de xoay so.
+0.268	0.898	0.320	Tien bac thuring bi thifu hut, ton thak.
+0.286	0.855	0.368	ung dien trach phi Hoa Ki nhip cung tit ich
+0.286	0.835	0.323	& roi xa c5 huong, dinh ar o tha huong.
+0.216	0.768	0.223	khong o chung voi cha me.
+0.264	0.745	0.524	Nir menh co the bi ke xiu xim pham, khifh than tam bi tGn
+0.212	0.723	0.082	thuong.
+0.271	0.678	0.416	Cung dien trach phi Hoa Ki nhap cung thien di：
+0.294	0.655	0.468	auing hay doi nha, se roi xa c6 huong. dinh cur o tha huo
+0.242	0.635	0.520	miu sinh； & ben ngosi dE co tai ach, nen luru y phong sur c g
+0.260	0.547	0.532	Khong c duyin voi bat dong san; mua nha Ian dau bi thieu
+0.271	0.348	0.275	Lon Ien anh chi em diu & rieng.
+0.282	0.304	0.406	Cung dien trach phi Hoa Ki nhip cung quan l6c
+0.279	0.282	0.502	Cong viec hay sur nghisp diu khing thuan loi, sang lgp c
+0.212	0.256	0.577	nghiep se bi thitu won.ngudinha se chivitn.shungdavi thual5ma
+0.223	0.235	0.201	sinh phitn phirc, ric roi.
+0.279	0.215	0.506	Neu mua nhi, khong nen liy danh nghia cia ngubi phai
+0.216	0.195	0.145	ngau dE ding ki.
+0.268	0.172	0.524	Ngubi phoi ngau co mai quan he xa cach vGi gia dinh cia
+0.216	0.150	0.089	menh tao.
+0.215	0.107	0.153	KHAM THICN RI SCH
+0.751	0.098	0.033	435

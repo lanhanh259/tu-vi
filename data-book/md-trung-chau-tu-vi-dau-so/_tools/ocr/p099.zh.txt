@@ -1,0 +1,34 @@
+0.201	0.935	0.654	Tir Vi von ngoi b ghe vua, sinh ra di co khubn mat diy don
+0.127	0.905	0.123	vimg vang.
+0.203	0.885	0.101	Chi giai：
+0.203	0.867	0.653	Ti Vi chi vE than hinh, eo humg map dby, mat trbn dhi, di
+0.129	0.843	0.730	map cing khong beu phe, di gay cing khdng 16 xuong cho nen ndn
+0.127	0.818	0.387	la "khuon mat day dan vimg vang".
+0.205	0.771	0.140	Nguyin vin：
+0.207	0.752	0.253	天府尊星也，作纯和之体，
+0.205	0.729	0.434	Thien Phii tdn tinh dA, tdc thufn hod chimhd.
+0.205	0.704	0.127	Dich nghia：
+0.205	0.684	0.507	Thien Phi la sao ton quj. co dang ve thuan hoa.
+0.207	0.659	0.099	Chi giai：
+0.207	0.639	0.653	Thien Phi chi vE ngubi co khuon mat vuong hay nuong dan，
+0.129	0.616	0.734	nhan thain co khi thanh cao, hon nira phan nhieu deu rang rrang mbi
+0.129	0.593	0.452	ab, cho nen noi la "c ding ve thuin hber.
+0.207	0.546	0.140	Nguyen van：
+0.209	0.525	0.205	金島國湯，玉免清奇.
+0.209	0.503	0.368	Kim dithu wiin min, ngoc thd thank kd.
+0.207	0.480	0.128	Dich nghia：
+0.207	0.457	0.425	Chim Vang tron day, tho ngoc dep le ki.
+0.207	0.435	0.101	Chi giai：
+0.205	0.413	0.655	“Kim dieu la chi Thai Durong, chi vE ngubi co khudn mes
+0.131	0.390	0.731	hoi trom：“ngoe tho” la chi Thhi Am, nuy cing L mnat trom hokc wk
+0.131	0.367	0.708	trbn ma hoi dhi, nhung mtu da khdng ab nhuan bing Thhi Duong
+0.207	0.322	0.142	Nguyfn vin：
+0.211	0.299	0.324	天枫为不长不姐之資，情怀好备.
+0.209	0.276	0.585	Thien Co ni bet Inoing bul dodn chi tk, tinh hodi hitu thi.
+0.207	0.254	0.128	Dich nghia：
+0.207	0.229	0.633	Thibn Co oo hinkh ding khing dai kthong ngdn, tirh irh khto kto
+0.207	0.211	0.103	Chi pidi：
+0.205	0.183	0.648	Thitn Co nhiEu chi vE than hinh trung binh, da mim log
+0.129	0.161	0.721	nhurng tinh nong vei, khubon mal phin rhifu gay va dhi nhip mebo
+0.131	0.144	0.252	thi mat dki mi hoi trbn.
+0.136	0.099	0.230	SORAN TEdN GLAN M CAP

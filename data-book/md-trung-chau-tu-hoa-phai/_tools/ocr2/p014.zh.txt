@@ -1,0 +1,35 @@
+0.305	0.919	0.390	Nhu vay vin hon nhin cia menh tao da co bo phin trong coi. Lic
+0.305	0.899	0.390	Iugn dohn thi cung phic dic cia nguyin cuc la cung vi quan 16c
+0.305	0.875	0.390	cua cung phu the, do do tinh trang su nghitp, hanh vi, van the cia
+0.305	0.855	0.390	ngubi phsi ngiu co the quan sit iir cung phic dic cia nguyin cuc
+0.305	0.833	0.390	dE tim manh msi. Dang cung phic dirc cia nguyin cuc bitn thanh
+0.305	0.811	0.390	cung vi quan Ioc cia cung phu the, goi la cung chic hoin vi. truc
+0.305	0.788	0.392	tiep chuyen hodn, thuoc tinh tuong doi, vi theo su thay doi chi de
+0.305	0.769	0.164	dang luin doin ma hoin vi
+0.326	0.721	0.356	（2） Him nghia co tinh tuyft doi va tinh tuong doi cia cung vi：
+0.326	0.694	0.369	Luc tinh ban chis deu thinh 12 phuong vi. tac 12 phuong vidia
+0.305	0.672	0.390	chi, thi Ngo chinh IA Ngo. Ih phuong Nam thude hoa, lly tinh ban
+0.305	0.650	0.390	de noi, tam phuong cua cung Ngo lubn lh Din va Tuat. Dly lia tinh
+0.305	0.628	0.056	ruyet doi
+0.326	0.601	0.367	Nhumg vi du nguoi sinh nim NhAm TL, theo thori gian Iunu chuyin，
+0.305	0.581	0.387	cung Ti c6 thf lh lic ngubi niy 1 tu6l, 13 tu6.， 25 tu6i... cho nen ham
+0.305	0.556	0.359	nghu cua cung Tio day thuc ra dh chuyen thanl tinh tuong dos.
+0.328	0.532	0.364	Con mot logi tinh tuong d5i khic lh, d6 lh do su inh chitiu giia
+0.305	0.510	0.387	phuong vi voi phuong visin sinh. Vi khong gian li mot su so sdnh mal
+0.305	0.488	0.387	ra, khong c6 ben tral thi dbu la bin phai? Sy anh chitu giia phuong vi
+0.305	0.468	0.387	voi phuong vi co lien quan mjt thiet voi Ha D6 Lac Thu. Nhung loal
+0.305	0.446	0.387	tinh tuong dbi nay lly cung vi dE noi thi khi sfu kin. Neu lly cung vi
+0.305	0.424	0.387	Iam chat, lGic cung chirc nhip vao, thi giia phuong vi voi phuong vi
+0.305	0.404	0.387	xiy ra su dnh chitiu. DE cho ro ring hon, vi du cung menh o cung Tila
+0.308	0.382	0.387	“1". bai b6 nghich chifu kim ding h5 thi cung huynh de la ~2"， cung
+0.305	0.360	0.387	phu the lh ~3°， cung tir nir la "4, cung tai bach lh "3"...theo nguyen
+0.308	0.338	0.385	tic"tam tam quy nihst" （3, 3 quy vf1）. "nhat.him tam，. tam ding nga"
+0.305	0.318	0.387	（1.gim 3,3nhur5）. "ni cinu chidung （4.9limdung）. c nghia la： "1"la
+0.305	0.296	0.387	cung menh, ngubi phbi ngiu cia minh tao lh cung phu the "3".cung
+0.305	0.274	0.387	phu the cia ngubi phoi ngiu la cung tai bach -5'，vi viy cung tai bgch
+0.305	0.253	0.387	giong nhur cung menh cia mfnh tpo. Cho nen cung tai bach lh cung wi
+0.305	0.231	0.113	doi dai cia phu the.
+0.328	0.204	0.367	Noi "tam tam quy nhat' cing la noi cing mft sy kitn,vi nor cung
+0.308	0.184	0.382	menh （1） deim den 3 la cung phu the, tir cung phu the （3） diim dir
+0.305	0.163	0.387	3 la cung tai bach （5）. cho nen cung tiai bach cing quy nhat （1）. la
+0.495	0.120	0.197	TRING CHLAE TE VI DAE SO-TOG HIOA PIL

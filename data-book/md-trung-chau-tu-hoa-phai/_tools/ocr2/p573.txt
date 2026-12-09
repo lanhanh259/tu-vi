@@ -1,0 +1,30 @@
+0.349	0.919	0.346	- Thanh cao, cách điệu, tre trúc (thanh cao tiết tháo), lá trà
+0.310	0.899	0.154	(phẩm vi), hoa lan, hoa sen.
+0.349	0.877	0.346	- Nói quả sự thực. Cổ thư nói: "Thiên Lương Hóa Lộc ở cung)
+0.308	0.857	0.149	thiên di, là nhà buôn lớn".
+0.346	0.833	0.349	- Có phiếu, chứng khoán, bằng khen, nghé bảo hiêm (che
+0.308	0.813	0.031	chở).
+0.349	0.791	0.056	- Sao thọ.
+0.349	0.751	0.097	5.2.13. Thất Sát
+0.349	0.705	0.346	Ngũ hành thuộc Canh kim: hóa sát khí làm "quyên", là sao
+0.308	0.685	0.387	"lạnh lẽo tiêu điều", có liên quan đến "tử vong", chủ về "dũng
+0.308	0.663	0.105	mãnh, quả quyêt".
+0.349	0.641	0.297	- Các loại gây kinh sọ, rắn, bò cap, con rêt, loài bò sát.
+0.349	0.620	0.182	- Quân nhân, cảnh sất, quản đội.
+0.308	0.579	0.028	khiu.
+0.349	0.554	0.346	- Cơ giới nặng, kim loại loại lớn, công nghiệp nặng (vi dụ như
+0.308	0.530	0.162	luyện thép, đóng thuyên....).
+0.349	0.510	0.200	- Cơ cầu kinh doanh tiến tệ loại lớn.
+0.349	0.466	0.105	5.2.14. Phá Quần
+0.349	0.423	0.256	Ngũ hành thuộc Quý thủy; chủ về "phá hao".
+0.349	0.401	0.308	- Đại hải thủy (nước biến lớn), chủ về thủy sản, hải sản.
+0.349	0.377	0.321	- Vận tải, vận tải đường biến, kho, container, xe container.
+0.349	0.355	0.344	- Đỗ chơi của trẻ con, hàng tiêu dùng; máy đảo đất (phá hao).
+0.308	0.333	0.085	nghề kiến trúc.
+0.349	0.310	0.231	- Thị trường, bản rong, chợ đèm, khu chọ.
+0.346	0.290	0.346	- Nhà tăng trữ, đống phế liệu (đo bấn và lộn xộn); nơi thi
+0.308	0.266	0.090	công xây dựng.
+0.349	0.226	0.113	5.2.15. Văn Xương
+0.349	0.180	0.290	Ngũ hành thuộc Tân kim; chủ về thi cử, danh tiếng.
+0.346	0.160	0.249	- Văn học chính thống, văn chương, thư tịch.
+0.308	0.114	0.077	THIÊN CƠ LUẬN

@@ -1,0 +1,37 @@
+0.146	0.935	0.686	phải nỗ lựi khóng ngừng, lưu y làm cách nào để duy tri thành quá.
+0.224	0.913	0.633	Xết ở phương diện tính cách, người có "Thải Dương, Cự
+0.148	0.891	0.707	Món" an mệnh ở cung Dân là người có phách lực, xi sự vừng vàng.
+0.146	0.871	0.710	co-li tưởng, hơn nừa có thể vì li tưởng mà nổ lực; người có "Thải
+0.146	0.848	0.711	Dương, Cự Môn" an mệnh ở cung Thân thi có đầu mà không đuôi,
+0.146	0.826	0.709	thiêu nghị lực, nhưng dễ vi người khác mà hòa theo, về tinh cảm
+0.144	0.804	0.711	cũng kha chân thật. Vì vậy người có "Thái Dương, Cự Môn" an
+0.144	0.782	0.713	mệnh ở cung Dẫn thích hợp theo các ngành nghẽ liên quan đến pháp
+0.142	0.761	0.715	luật, chính trị, hoặc nghiên cứu học thuật; còn người có "Thái
+0.144	0.739	0.713	Dương. Cự Món" an mệnh ở cung Thân thi thích hợp theo các ngành
+0.142	0.717	0.715	nghẽ về quan hệ công cộng, quảng bá, bán hàng, chào hàng, và công
+0.142	0.694	0.136	tác giáo dục.
+0.218	0.672	0.639	Bất kẽ ở cung Dân hay cung Thân, đếu ưa Thái Dương Hóa
+0.140	0.650	0.717	Lộc; ở cung Thân thi tuy khá vất và, nhưng vẫn chủ về tiến bạc hạnh
+0.142	0.628	0.448	thông, lợi nhất là dùng tài ăn nói đẻ cầu tài.
+0.216	0.606	0.641	Thái Dương Hóa Khoa thi chủ về tiếng tăm rõ ràng, ở cung
+0.142	0.584	0.715	Dẫn có lợi hơn so với ở cung Thân. Cự Môn Hóa Quyền có thể làm
+0.140	0.561	0.318	tăng tính quyến uy của lời nói.
+0.216	0.540	0.641	Thái Dương Hóa Kị và Cự Môn Hóa Kị thì lại chủ về người
+0.140	0.517	0.719	ưa phạm thượng, bất hòa với người thân phái nam hoặc thượng cấp.
+0.140	0.495	0.719	Nếu có thêm tứ sát, lại chủ vẽ điểu tiếng thị phi; nhất là lúc hội hợp
+0.138	0.474	0.649	với Thiên Hình, Kinh Dương, c rằng dính dáng đến kiện tụng.
+0.216	0.450	0.641	Nữ mệnh có "Thái Dương, Cự Môn" ở hai cung Dẫn hoặc
+0.137	0.428	0.719	Thân đều dễ bị trở ngại vẽ tình cảm, nhất là khi tọa cung Thân có khả
+0.138	0.406	0.497	năng sa chân lõ bước, kết hôn muộn thì tốt hơn.
+0.214	0.384	0.641	"Thái Dương, Cự Môn" ở cung mệnh của đại hạn hoặc lưu
+0.138	0.360	0.719	niên, gặp sao cát thì sự nghiệp phát triên, gặp sao hung thi li tưởng
+0.136	0.340	0.251	không thành hiện thực.
+0.209	0.296	0.329	• "Thái Dương Thiên Lương"
+0.216	0.274	0.641	"Thái Dương, Thiên Lương" đống độ ở hai cung Mão hoặc
+0.136	0.250	0.663	Dậu, tính chất co bản của hai cung lại có sự khác biệt vẽ tên gọi.
+0.214	0.230	0.645	Ở cung Mão, goi là "Nhật chiếu lôi môn". Dây là lúc mặt trời
+0.135	0.207	0.723	mọc, kinh sáng mới lộ. Gọi "Lôi Môn", là chỉ cung Chân ở phương
+0.133	0.183	0.725	Đông. Nhưng Thái Dương của cung này, ánh sáng và nhiệt lại chưa
+0.133	0.163	0.725	dủ để giải trừ tính chất cô độc và hình khắc của Thiên Lương, bởi vì
+0.478	0.120	0.378	TRƯNG CHÂU TỪ VI BÀU BÒ - TAM HỢP PHÁI
+0.131	0.109	0.039	182

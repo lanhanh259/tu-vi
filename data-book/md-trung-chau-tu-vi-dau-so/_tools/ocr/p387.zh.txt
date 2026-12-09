@@ -1,0 +1,28 @@
+0.230	0.939	0.136	（2） Thien Cn
+0.228	0.920	0.637	ThiAn C'o la sao hial het. hifidonp. nhap thi cunp ply miu.
+0.150	0.897	0.646	chi vf rii xn cha me.neiu khong, se eo "hinh thong khae har
+0.226	0.876	0.641	Thien Co thi cung phu mhu, ri Thien Ma dinp d16, hwird
+0.148	0.854	0.719	ddi cung vAy chlfi, chii vE lic be dn chiln ll vil gin dinh: lim lin thio
+0.146	0.831	0.721	re. Trong xh hoi hlen dal, y nghin lal co the chuyPh thinh phuns
+0.144	0.808	0.546	duong cha me vg. nhug chn me ruot th lai xachth.
+0.222	0.786	0.645	Thlen Ca thi cung phy mfu, cs cAc xno Kinh Puronp. Dila，
+0.143	0.764	0.723	Hoa Tinh, I.Inh Tinh, Dla Khong, Pla Kiep, Thien Hinh, Hin Ki Am
+0.142	0.741	0.725	Sht, Kiep SAl, C6 Thfn d6ng d6 hobc hol chifu, chi ve lic be cha m
+0.142	0.718	0.651	bal tokn, lam con nudl ngutd khhc, ch cha duyng hay ci me ke
+0.216	0.695	0.651	"Thifn Co, Cu M6n" d6ng d6, lic nhd bat Ioi ve cha me
+0.136	0.675	0.735	（cung menh gAp Hba Tinh, Linh Tinh, cang chu vf rha mng "luriny
+0.138	0.651	0.090	trung"）.
+0.222	0.629	0.651	Thien Co co Thal Am hay Thien Lurog d6ng d0 holc hol
+0.136	0.604	0.735	chleu, khdng chi ve hinh khbc; ghp tam hon cht, sno phu tA cAl thl
+0.133	0.581	0.735	con chu v dugc cha me che chd Bp cac suo sAt, ki, hinh,co nhur da
+0.131	0.559	0.528	thult tren thi chi vE cha me bi nen tal, benh t8t.
+0.211	0.535	0.661	Nhung Thlen Co vh Thlen Lurong md Bap nhieu wao sft, kl，
+0.129	0.511	0.741	hinh, co, Cang chu vE cha me co chu kieh cuc nang. cAn than trong
+0.129	0.489	0.423	dlfu hba khoang cach blet gicta hal dinl.
+0.203	0.443	0.177	（3） ThAl Dirong
+0.205	0.419	0.667	Thal Duong thi cung phu mdu,nhap mieu, che mg kh6ng co
+0.123	0.395	0.752	hinh khhc; neu lel gep tam cat h6a, sao phu. tb cAr hOl chieu hay d6mg
+0.121	0.371	0.752	d6. thl chi vf dugr cha me thuong yfu, cbn chu ve cha mg xlAu cii，
+0.119	0.347	0.251	ndmn quyin oy nghifp.
+0.199	0.325	0.676	Neu Thai Duong lec ham, thi cha bAt Igt. Neu lae him Hba
+0.117	0.300	0.758	Kl, mnh gAp tir aat tinh, Dia Khong Dla Klep, Thien Hinh shl cAn phal

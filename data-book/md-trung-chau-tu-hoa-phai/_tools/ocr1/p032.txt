@@ -1,0 +1,26 @@
+0.212	0.917	0.576	âm phối âm; phối hợp theo thứ tự mà thành 60 tố hợp can chi khác
+0.212	0.897	0.576	nhau. Tương truyền "can chi" được sáng tạo vào thời đại Hoàng Đề.
+0.212	0.873	0.580	Người xưa cho răng Hoàng Để khai quốc vào năm Giấp Tỉ, tháng
+0.216	0.852	0.572	Giáp Tí, ngày Giáp Tỉ, giờ Giáp Tí. Âm lịch ngày nay vẫn còn ghi
+0.212	0.830	0.331	tiếp nối ngày tháng năm theo kiếu này.
+0.275	0.787	0.171	(1) Mười thiên can:
+0.275	0.763	0.509	Giáp Ất thuộc phương đông mộc, Giáp thuộc dương, Ất
+0.219	0.742	0.476	thuộc âm. Giáp là mộc của thây cây; Ất là mộc của hoa có.
+0.216	0.652	0.446	âm. Mậu là thổ của đất đai; Ki là thổ của ruộng vườn.
+0.286	0.630	0.491	Canh Tân thuộc phương tây kim, Canh thuộc dương. Tã
+0.234	0.608	0.468	uộc âm. Canh là kim của đại đao; Tân là kim đồ trang sức
+0.271	0.585	0.517	Nhâm Quý thuộc phương bắc thủy, Nhâm thuộc dương. Quý
+0.216	0.565	0.576	thuộc âm. Nhâm là thủy của biến lớn; Quý là thủy của sương và
+0.216	0.542	0.097	nước mưa.
+0.275	0.497	0.190	(2) Mười hai địa chỉ:
+0.275	0.475	0.513	Dẫn Mão thuộc phương đông mộc, Dăn thuộc dương. Mão
+0.216	0.452	0.305	thuộc âm. (Thìn có dư khí của mộc).
+0.271	0.430	0.517	Tị Ngo thuộc phương nam hỏa, Tị thuộc dương. Ngo thuộc
+0.216	0.408	0.245	âm. (Mùi có dư khí của hỏa).
+0.271	0.385	0.520	Thân Dậu thuộc phương tây kim, Thân thuộc dương. Dậu
+0.216	0.362	0.305	thuộc âm. (Tuất có dư khí của kim)..
+0.268	0.340	0.524	Họi Tỉ thuộc phương bắc thủy, Họi thuộc dương. Tỉ thuộc
+0.216	0.318	0.257	âm. (Siu có dư khí của thủy).
+0.271	0.297	0.517	Thìn Tuất Sưu Mùi thuộc trung ương thổ, Thìn Tuất thuộc
+0.216	0.270	0.249	dương. Sửu Mùi thuộc âm.
+0.268	0.230	0.476	1.4.12. Mười hai cung vị đại biểu cho bộ vị của cơ thể

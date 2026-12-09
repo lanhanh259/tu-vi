@@ -1,0 +1,37 @@
+0.310	0.916	0.382	Thai Am ma khing nhac din hiin tugng H6a Khoa, thi lam sao luin
+0.310	0.896	0.382	menh? Hon nira, khong the chi dya vao Thhi Am Hba Khoa ma noi
+0.308	0.874	0.385	nguii phbi ngiu cia ho se lh mit thanh danh cis ho? Thali Am Hoa
+0.310	0.852	0.382	Khoa o cung phu the la chi ve nguoi phoi ngau sinh ra trong gia
+0.308	0.830	0.387	dinh danh mon vong tic khing thE laty Thai Am H6a Khoa lai tu
+0.308	0.810	0.385	Hoa Khoa de doin dinh cit hung trong hin nhin, boi vi difu nay
+0.308	0.788	0.321	phai cin cir cung vi khi s6 cia cung phu the dE luin dofn.
+0.346	0.766	0.349	Lic cung phu the vo chinh difu, thi lofn dodn the ndo? Gil
+0.308	0.744	0.233	thlet chi co Van Khic dfc toa thi the nbo？
+0.349	0.724	0.344	Neu cung phu the vo chinh difu, chi c6 Thitn Dieu toa tho，
+0.308	0.704	0.387	the thi hon nhin cia menh tao c6 nhifu sle thil, mbi mot ngubi dihn
+0.308	0.680	0.387	cung phu the chi lh IG khich, nfu ho khong phil lh nguoi rat xinh
+0.308	0.660	0.385	dep, tulin ti. thi dlu co duoc minh tao nghinh don, it nhat thi hol
+0.308	0.636	0.387	cing phai co cir ch: Iing mnan thanh nhl mof co the vao o, nhung hon
+0.308	0.614	0.387	nhan khong ben la co the xic dinh. Mudin bitt thoi gian duy tri dugs
+0.308	0.593	0.259	bao Lau, cin phsi xem toln mfnh bin mi dinh，
+0.349	0.571	0.346	Lic chi c6 Thien Hinh dic tou cung phu th se co cdc g tuong
+0.308	0.551	0.387	nhu sau: Hon nhan kho thinh Lp: modin thinh Lp hon nh.an thi phai
+0.308	0.529	0.385	doi difen voi thi phi rac roi hofe phin phire tring tring, thim chi
+0.308	0.507	0.387	phbi dsi mlt voi vin de phap lujt Thithn Hinh l sao "06 khle" （chi
+0.308	0.485	0.385	chlip nhin mot cho khing chip nhjin hal）， cho nin cing c6 the xay ra
+0.308	0.463	0.385	rinh huSing "c6 ket hon mi cing niha khong co kEt hon"， holc la hon
+0.308	0.441	0.272	nhin kieu dong gidi （nam ni dfu luin nhu viy）.
+0.349	0.419	0.344	Neu chi c6 Hba Tinh hofe Linh Tinh dfe tpa cung phu the thi
+0.308	0.396	0.385	hon nhin khong cach nbo Ibu dai, vf sau thi hin cing khong Liu dail
+0.308	0.375	0.387	duoc. Nhumg Hfba Tinh va Linh Tinh se tgo thinh hai tinh huding
+0.305	0.354	0.313	khdc nhau （xin xem them muc Hoa Tinh va Linh Tinh）.
+0.349	0.310	0.346	Khong the chi liy cic soo a cung phu the dE luin dodn vE hon
+0.308	0.290	0.385	nhan, ma con phai tinh todn cin nhic chc sao d cung phic dirc, bofi vil
+0.308	0.268	0.387	cung phic dir la cung vi khi s6 cia cung phu the. NEu cac bon mang
+0.308	0.247	0.385	nguyen tic nay de luin giti vf quan he hon nhan, thi co the biet
+0.308	0.226	0.387	duge tai sao c6 mot s5 cfp vo ching ti diu cho den cuoi cir cai va
+0.308	0.202	0.385	nhau khong nging rhumg khing li hon, co mgt s6 ngubi trong cung
+0.308	0.182	0.385	phu tha co cic sao rit cit tuing va hoin mi vay mi chi "ketmi
+0.308	0.160	0.203	khing "hon"， hofc phai li hon, v.w-
+0.308	0.114	0.021	150
+0.495	0.120	0.200	TRING CHAU TIV BAUSO-TE HOA PHAI

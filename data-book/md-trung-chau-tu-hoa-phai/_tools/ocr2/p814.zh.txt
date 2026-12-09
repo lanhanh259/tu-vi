@@ -1,0 +1,70 @@
+0.326	0.921	0.115	4.4.2. VD Khdc tinh giai
+0.310	0.906	0.185	4.S HINH PHO CUA THIEN DONG
+0.328	0.887	0.174	4.S.l. Y tuong co bin cin Thien Dteg
+0.328	0.872	0.118	45.2. Thitn Bing tich gi
+0.310	0.855	0.179	4.6. HINH PHD CUA LIEM TRINH
+0.326	0.835	0.172	4.6.1.Y twong co bin cis Lin Tiet
+0.669	0.837	0.021	413
+0.326	0.820	0.121	4.62 Litm Trinh tieh gi
+0.669	0.820	0.021	416
+0.310	0.803	0.174	4.7. HINH PHU CUA THIEN PHO
+0.326	0.785	0.169	4.7.1. Y tong co bin cin Titn Pe
+0.669	0.785	0.021	42！
+0.326	0.769	0.121	4.7.2. Thitn Phi tinh pili
+0.669	0.769	0.021	423
+0.310	0.753	0.162	4.S. HINH PHO CUA THAIAM|
+0.669	0.751	0.021	428
+0.331	0.736	0.154	I8.I. Y twong co bin cie Thll Ae
+0.331	0.719	0.105	182. Thai Am tinh pil|
+0.669	0.717	0.021	429
+0.323	0.700	0.367	4.B3. Tinh di abns cia Thsi Am HSa Kioa cia can Canh va cia can Quy.. 433
+0.310	0.684	0.192	49.HINH PHO COA THAM LANG-
+0.667	0.682	0.023	-434
+0.326	0.663	0.177	4.9.l. Y twpng co ban cin Thae Lang
+0.667	0.665	0.023	434
+0.326	0.650	0.126	4.9.2 Tham Lang tioh gli
+0.667	0.648	0.023	436
+0.310	0.633	0.164	4.10. HINH PHO CUA CU MON
+0.323	0.616	0.169	4.10.1. Y wong co bin cha Cy Mle
+0.669	0.614	0.021	439
+0.326	0.598	0.118	4.102.Cu MSe tinh piai
+0.669	0.596	0.018	44
+0.310	0.581	0.197	4.II. HINH PHO COA THIEN TUONG
+0.669	0.581	0.018	44
+0.323	0.562	0.190	4.IL.1. Y aoes co bin cta Thitn Tudrg
+0.310	0.530	0.195	4.12. HINH PHD COA THIEN LUONG
+0.323	0.513	0.190	4.12.1. Y moag co bin cis Thitn Laong
+0.323	0.495	0.138	4.I22 Thien Loos iis e
+0.310	0.480	0.172	4.13. HINH PHO CUA THAT SAT
+0.326	0.461	0.167	4.I3.1. Y wong co bin cie Thlt Sa
+0.669	0.463	0.018	434
+0.323	0.446	0.121	4.132 Thlt Su tinh pili，
+0.669	0.446	0.018	459
+0.310	0.428	0.177	4I4 HINH PHO CUA PHA QUAN，
+0.323	0.414	0.174	4.I4.1.Y toyag co bin cia Pd Quln
+0.326	0.396	0.121	4.142. Pha Quin tinh siul
+0.326	0.379	0.149	4.14.3. Tric la tam han chha pih
+0.400	0.362	0.079	yen cta Pad Qule
+0.667	0.359	0.021	479
+0.310	0.348	0.185	4IS HINH PHU COA VAN XUONG
+0.667	0.345	0.021	478
+0.323	0.327	0.185	4.15.1. Y wuyg co bin cin Vle Xucng
+0.667	0.328	0.021	478
+0.323	0.311	0.136	4.152. VSn Xuong tinh pili.
+0.667	0.311	0.021	479
+0.310	0.293	0.177	4.16. HINH PHU CUA VAN KHUC
+0.323	0.278	0.174	4.16.1. Y oupeg co ban cin Vaa Khac
+0.323	0.259	0.126	4.162 Van Khic tin ei
+0.669	0.261	0.018	482
+0.310	0.246	0.228	4I7. HINH PHO COA TA PHU VA HOU BAT
+0.669	0.244	0.018	485
+0.323	0.226	0.159	4.17.1. Y tuong co ben cis TaPt
+0.667	0.227	0.021	485
+0.323	0.212	0.167	4.182 Ynuvmg co bin cis Hi0o Ba
+0.669	0.212	0.018	486
+0.308	0.194	0.172	4.18.HINH PHU CUA LOC TON
+0.323	0.178	0.169	4.18.1. Ycovg co bin cha LAe Tin
+0.669	0.178	0.018	488
+0.323	0.162	0.126	4.182 Lbc T6a tinh pils.
+0.326	0.145	0.177	4.183.Gip Lie Tde co bfr bgi kbngt
+0.667	0.146	0.021	491

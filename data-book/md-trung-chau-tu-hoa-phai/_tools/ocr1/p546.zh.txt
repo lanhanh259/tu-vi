@@ -1,0 +1,36 @@
+0.216	0.920	0.572	phong phi d cac Janh vue tinh than. Vi co sw hieu biet, on hoa, hanh
+0.212	0.898	0.576	sur c6 phuong phip ro rang cho nen hoa loan rat kh6 din gan. Con
+0.212	0.877	0.576	cung quan Joc tu Hba Khoa la Hic bi xung kich, kich phat se phit huy
+0.216	0.855	0.572	"tri thong minh phat bat ngo"， "binh dein tuing ngan"， "nubc den de
+0.216	0.832	0.572	chin"， la thuge dang phat huy tem ning, lic Lam nguy khong bi roi
+0.212	0.812	0.576	loan. Duong nhien, nfu Jic khong xiy ra sur tinh nguy nan, si quay
+0.216	0.787	0.204	tro ve dang nguyen bin.
+0.275	0.765	0.509	（2） Tu Hoa Khoa con co y tuong "khoa truong phi phiem"，
+0.219	0.743	0.569	'hu giar， "khong co thuc chae"； muc dich cia menh tao khong phal
+0.212	0.722	0.580	co y xiu, xim pham nguoi khas, ma chi la dE tr phong ve, Ia mugn
+0.212	0.702	0.580	Iuc va sir dung lue de bain than khong din nbi bi ton thuong hay pha
+0.216	0.678	0.576	hoai nghiem trong, la hi vong giai quyit sur tinh duge tft dep. Tuy it
+0.216	0.657	0.572	nhieu co chit gi tao hosc hu truong thanh the, nhumg khong phai
+0.216	0.635	0.576	de hai nguoi. Cling vi ty Hoa Khoa chi co Iuc tgo tae trong thoi gian
+0.216	0.613	0.528	ngin, cho nen cic hifn tuong ki' trin se khong keo dii dugc lau.
+0.271	0.592	0.517	（3） Lic tur Hoa Khoa phat huy thc dung cling la mot kifu bieu
+0.216	0.570	0.572	hien "phong do"， menh tao khong thE cong khal phin dsi, holc ket
+0.216	0.545	0.572	be ket dang de phin kich ddi phuong: cho nen phai ding "wri tue"，
+0.216	0.525	0.572	"cach bifu hien" de hoa giai nhamg hinh vi thai do khong binh
+0.216	0.502	0.572	thurbng, hay nhamg nguy co gip phal. Tham chi trong lic nguy cip.
+0.216	0.482	0.572	con co the de ra phuong phap mh menh tgo cho la "hop Ii de phong
+0.216	0.458	0.572	sur cd se khudch dol ma con co the Iam cho chuyfn Iin hda thinh
+0.216	0.435	0.572	nho, chuyin nho hba thinh khong. cho nen thuimg thay luc tac dong
+0.212	0.413	0.450	cua cung quan Ioc ty Hoa Khoa la rat dang kinh ngac.
+0.271	0.392	0.517	（4） Ngubi cung quan Ioc tu Hoa Khoa lic bi khuyin day, din
+0.216	0.370	0.576	dit, hay kich thich, se tur bi dip hoe vin, tri thitc, nhung khing co
+0.216	0.348	0.572	sirc bien giong nhu Hoa Khoa ［nam sinh］. Lic ty H6a Khoa phit huy
+0.212	0.325	0.576	tic dung se bieu hien "rit c hoc thic". Do cung quan Ifc la cung vi
+0.216	0.305	0.572	eit ich cia cung tir nir （cung vi hop tac）， nen lic cung quan loc tu
+0.212	0.283	0.576	Hoa Khoa phat huy thc dung, caing co thi se nay sinh tri xao, dE ciru
+0.212	0.262	0.346	vin thuc trang trong vife hop tac lim an.
+0.271	0.215	0.253	（4） Cung quan I6ctu Hoa Ki：
+0.271	0.195	0.506	Dubi day la cacy tugng co ban cia cung quan Joc tu Hoa Ki：
+0.268	0.172	0.520	（1） Cung tai bach tur Hoa Ki la rst muon kifim tien nhumg lai
+0.212	0.150	0.576	khong gioi nim bat co hpi；： con cung quan Jic tu Hoa Ki la rat musn
+0.216	0.108	0.152	KHAM THIEN Bi NGHI

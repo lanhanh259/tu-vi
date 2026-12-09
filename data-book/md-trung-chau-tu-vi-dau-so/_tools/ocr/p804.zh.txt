@@ -1,0 +1,33 @@
+0.111	0.930	0.764	thuat bieu dien: gap cac sao khoa van thi thich hop lam viet mronp
+0.110	0.901	0.167	gidi quang ba.
+0.193	0.859	0.682	'Thien Co, Cu Mon"dong do d hai cung Mao hoic Diu.Cu
+0.113	0.834	0.762	Mon Hoa QuyEn art se Bap Kinh Duong hoac Da La: cung tam hop la
+0.113	0.812	0.762	muon "Thai Duong, Thai Am"， ma Thai Am Hoa Khoa, va Thien
+0.113	0.781	0.162	Ding doc toa.
+0.197	0.763	0.678	Nhom tinh he nay dac biet Ioi ve thang chirc va canh trianh
+0.111	0.738	0.767	Sau khi Hoa Quyan, tham chi co the lay cach cuc "Duong Lomg
+0.113	0.711	0.764	Xuong Loc" de so sanh, hoan toan thieu ban chat nghien ciru tham
+0.110	0.688	0.625	traim, vi vay cing khong co y vi canh tranh hoc thuat.
+0.197	0.663	0.682	Cu Mon Hoa Quyen d cung di nay, doi voi nir menh cingso
+0.113	0.639	0.766	the khien cho hon nhan bien thanh on dinh, nhumg van bat Ioi neu
+0.113	0.613	0.152	ket hon som.
+0.197	0.589	0.682	0 dai van hoic luru nien ma gip tinh he nay, thuong thuong
+0.113	0.563	0.766	nha "am luc" （Iucngam） ma chuyan bien theo hurong tot lanh, vi vay
+0.113	0.538	0.735	khong nen truy cau dia vi cao, neu khong se khong dugc lau dai.
+0.197	0.488	0.682	Cu Min doc toa, lac ham & hai cung Thin hoac Tuat （CuMon
+0.111	0.462	0.768	d cung Thin gip Loc Ton）； Thien Dong & doi cung: tam phuong L
+0.113	0.438	0.767	Thai Duong dGc tpa, va muon "Thien Co, Thai Am"， ma Thai Am
+0.113	0.415	0.126	Hoa Khoa.
+0.197	0.388	0.680	Cu Mon rat ki d hai cung Thin hoac Tuat, thurong thuong ban
+0.113	0.363	0.762	than vat va ma it co ngudi tro luc. Sau khi Hba Quyen, co the cal
+0.113	0.339	0.764	thien tinh chat lac ham & "Thien La, Dia Vong". Vi vay sau khi m）
+0.113	0.314	0.764	qua gian kha thi co thanh tyu, ma con cain phai nd lyc. Neu chi ting
+0.111	0.289	0.749	cho gap cohoi phat dot ngot, thi canh tot cing khong durgc lau dal
+0.195	0.265	0.680	Ditu dang chi y ha "Thien Co,Thai Am" dong do ocungph
+0.113	0.241	0.748	the, ma Thai Am Hoa Khoa, co the thanh cach cuc "Dan tri que ir
+0.111	0.215	0.760	nuc trong cung Bap Van Xuong, Vin Khic, chi vE duoc nhex gn
+0.111	0.197	0.105	nang do.
+0.193	0.141	0.678	Cu Mon doc toa o hai cung Ti hoac Hgi: doi nhau vo Tha
+0.110	0.117	0.760	Duong: co Thien Co doc toa va Thien Dong doc toa hoi hop.an
+0.110	0.095	0.722	minh al se Bip Kinh Duong Da La hosc co Da La cing bay din
+0.193	0.069	0.678	Ket cau sao dang nay cing chi va phat huy tai an non, ntmw

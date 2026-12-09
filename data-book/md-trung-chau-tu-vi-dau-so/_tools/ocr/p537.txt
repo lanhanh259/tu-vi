@@ -1,0 +1,33 @@
+0.205	0.938	0.158	- Nguyên văn:
+0.209	0.916	0.287	****/B*t0Ani
+0.207	0.892	0.526	Liêm Trinh Dương Sát cư quan lộc, già nhận nan đào.
+0.205	0.872	0.144	- Dịch nghĩa:
+0.207	0.846	0.655	Liêm Trinh, Kinh Dương và sát tinh ở cung quan lộc, chủ về
+0.131	0.825	0.218	khó thoát gông cùm.
+0.203	0.802	0.117	- Chú giải:
+0.205	0.778	0.657	Cung sự nghiệp gặp Liêm Trinh, Kinh Dương, bị lưu sát kị
+0.129	0.757	0.117	xung khởi.
+0.203	0.711	0.160	- Nguyên văn:
+0.203	0.666	0.394	Liêm Trinh thanh bạch năng tương thú.
+0.201	0.644	0.146	- Dịch nghĩa:
+0.205	0.621	0.466	Liêm Trinh có thể giữ thanh bạch cho nhau.
+0.201	0.597	0.117	- Chú giải:
+0.203	0.576	0.659	Đây là nói về nữ mệnh, có sao lộc mà không có sao sát, là
+0.127	0.549	0.195	người thanh bạch.
+0.201	0.504	0.158	- Nguyên văn:
+0.205	0.483	0.216	*A*8#ÄA
+0.203	0.461	0.415	Liêm Trinh đồng văn xương, hiếu lễ nhạc.
+0.201	0.436	0.146	- Dịch nghĩa:
+0.205	0.415	0.543	Liêm Trinh, Thiên đồng, Văn Xương, thích lễ nhạc.
+0.201	0.390	0.119	- Chú giải:
+0.203	0.369	0.374	Không có các sao sát, kị mới đúng.
+0.201	0.322	0.163	- Nguyên văn:
+0.205	0.301	0.181	****İ**
+0.205	0.279	0.333	Liêm Trinh triên lộc chú phú quý.
+0.201	0.254	0.146	- Dịch nghĩa:
+0.205	0.233	0.504	Liêm Trinh ở cùng với sao lộc, chủ về phú quý.
+0.201	0.207	0.121	- Chú giải:
+0.205	0.189	0.657	Nếu Liêm Trinh Hóa Lộc mà còn gặp Hóa Lộc của lưu niên,
+0.131	0.163	0.296	thì càng tốt. (Xem hình 184)
+0.474	0.103	0.390	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI
+0.127	0.091	0.041	540

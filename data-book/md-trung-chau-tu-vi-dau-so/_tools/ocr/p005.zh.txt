@@ -1,0 +1,35 @@
+0.185	0.962	0.721	Den doi Minh, giai doan cubi thori ki chaip chinh nia Chu Nguyin
+0.099	0.935	0.809	Chuomg, vi vua khaigudiec trieu Minh nily dai ha Weinh cam din gan khong
+0.101	0.911	0.807	dunee hec thien van, cho nin Tinh tong menh li hec din d Sn bi chim trong
+0.101	0.884	0.807	bing Noi, mai den noen huiu Cia Tinh thur 26 （CN.nim 1547） mohi giti trir
+0.099	0.859	0.242	luit cam hoc thitn vin.
+0.189	0.836	0.719	Tinh tang minh ti hoc thoit khoi Knh cim nay. din din himg
+0.099	0.812	0.807	buree haam thien he thdng Ten goi "Tur Vi Diu se" som nhat dupc thay
+0.099	0.785	0.809	rrong Tuc Dso tang 情通液 do Truomg Quot Tuing 旅图择.Chinh
+0.099	0.762	0.809	Nhat thien su doi tht 50 cia Dao giao. tip thanh vao thoi Minh Than
+0.097	0.735	0.811	Tong nien hieu Van Lich thir 35 （1607）， trong do co 3 quyin Tu Vi
+0.096	0.710	0.816	Diiu S6, khong ro lhc gid.cin ci noi dung cua 3quyen Ti Vi Dsus6
+0.096	0.685	0.811	nay thi ding :a thuat "Thap Bat Phi Tinh" +八果，Diu doi Thanh，
+0.094	0.659	0.813	trong Tir bi Phucit si 于部術數 cuia Ti Khi toin thur 四庫全書，tding
+0.092	0.633	0.816	cong ghi nhan dugu: 50 loai thujt so. bao gom ca "Thap Bat Phi Tinh"
+0.094	0.610	0.813	va "Ti Vi Diu so".Cing chinh vi way ma mot sd hoc gia cho rang
+0.092	0.584	0.813	Tir Vi Dau s6 la hinh thic cai cach cua "Thap Bat Phi Tinh" dugc thu
+0.092	0.556	0.290	thap trong Tuc Dao tang
+0.177	0.533	0.731	Tuy triEu Minh cim din gian hoc thien van, nhung co citu tneu
+0.092	0.509	0.815	dinh vin co mot co quan chuyen trach ve khi hurong va thien vin, goi la
+0.090	0.482	0.817	"'Kham Thuien Cidm"，cho nen mon hpc thuat nay van phat trien trong cung
+0.094	0.456	0.813	dinh hoang gia. Vi nhin t6 hoian canh thoi dai, Daiu 56 bi khodc len mot
+0.094	0.431	0.811	bir man che, Lam tang we thin bi cia no. Tir Vi Diu s6 bit nguan tir Ngi
+0.097	0.406	0.811	tinh thuat, do muat phat tir Khim Thien Ciam doi Burbng o Lac Durong，
+0.097	0.380	0.653	Trung Chiu, nen con dupsc goi la "Khim Thien Giam bicap"
+0.178	0.357	0.728	Sich Ti Vi Dftu Sa toin thur va Tie Vi Dlir St toin tip dEu dE do
+0.094	0.330	0.811	Trin Doan cuoi doi Ngi Dai sang thc, trong dan gian thi Iunu truyen
+0.094	0.305	0.813	thuy et Li Ding Tin truyin Ti Vi Dlu S6cho Tran Hi Di. Tran Hi Di
+0.096	0.277	0.811	Ini mang Ti Vi Dau 56 truyen cho cac d6 de cua minh,trong su6t
+0.098	0.253	0.807	may tram nam, Ti Vi Diu s6 mang hinh thic bi truyEn tir doi niy
+0.096	0.227	0.811	sang doi sau. day la mot trong nhing nguyen nhin khien sach Tir Vi
+0.098	0.205	0.349	Diu St xuat hien rat hiEm hoi.
+0.181	0.177	0.727	Khoing nien hifu Gis Tinh doi Minh, La H6ng Tien 羅洪光，
+0.100	0.151	0.805	mat nhi kham dur gia a Cat Thiy. Giang Tay. khdc in va lunu truyEn
+0.094	0.103	0.812	'Her gi dor Mish, to la Dat Phu, anh wie alen hitu Hosng Tri ther 70 thox Minh Heu
+0.098	0.080	0.687	Tong （1504l, aft vho nien hitu Gia Tiah thit 43 tho Minh The Tbog （1564）.

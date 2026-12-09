@@ -1,0 +1,30 @@
+0.349	0.918	0.344	Cung menh co Thii Am dong cung sff Ti Phy hojc Hiu
+0.310	0.897	0.026	Bse
+0.349	0.874	0.346	Di Thai Am co ch tinh diu dang, khing thich gay su chi y
+0.308	0.852	0.385	cia moi nguii, nhung bin thin no cing ih mit "ehi tinh （sao tien
+0.310	0.830	0.382	tal, gidi vin dung ten bac. Tning hop co Ta Phu hoic Hinu Bat
+0.308	0.808	0.385	ding cung, co the ding phuong thirc hop thc de to dumg co nghitp.
+0.310	0.788	0.382	Nhumg doi voi ho. piira cing danh va tsEn bac, tien bac moi la tho
+0.308	0.768	0.385	nhin thay duoc, c6 con s5 cu the ding dE cho theo dufi, cin nhimg
+0.308	0.744	0.341	thire khke dfu lh hur dani, c6 cing duoc khing c6 ciing xong.
+0.349	0.700	0.164	Cung menh co Kinh Duong
+0.349	0.678	0.344	Co thc phong rit qus quyet vh c6 Iuc xung kich. Dly la mor
+0.308	0.657	0.297	trong nhamg dieu kifn phai co de sing lip co nghitp.
+0.349	0.613	0.179	Cung quan I6c c6 Kinh Duong：
+0.349	0.591	0.344	Co ding khi va khi chat cia dai tuong, dh tao ra uy tin cia
+0.308	0.569	0.169	niguoi lam cing vifc linh dao
+0.351	0.524	0.174	Cung ti bach co Kinh Durong
+0.349	0.502	0.344	Co ning luc xung phh va khai phd inh vik moi, du phai nieu
+0.310	0.481	0.149	xhi tien thi cing se de xen.
+0.349	0.436	0.159	Cung menh co HoaQuyfn：
+0.349	0.414	0.344	Rht tr phu va co long tu tin, co hing tim trdng chi de trai qua
+0.349	0.350	0.174	Cung quan lic c6 H6a Quyin：
+0.349	0.328	0.344	Khong xemn trong hinh thire & nghi phitn todi, rat co tinh
+0.310	0.306	0.385	thin trich nhifm, lu6n lam vife theo nguyin thc thuc sur ciu thi. co
+0.310	0.283	0.100	khi the quyEn uy-
+0.351	0.242	0.167	Cung tii bach c6 H6a Quyfn：
+0.349	0.219	0.344	Co tinh chuyin nghitp. co tinh thin trbch nhiem, co tie ginh
+0.310	0.199	0.382	vaic moi thir dE hoin thanh sii menih, la ngubi thuc hien vifc khai
+0.310	0.175	0.251	pha Linh vuc moi, co ding khi, dsm Lam thil
+0.308	0.113	0.079	THIEN COLIAN
+0.667	0.106	0.021	607

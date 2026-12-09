@@ -1,0 +1,37 @@
+0.208	0.918	0.305	kho tranh co rhc roi voi ban lam in.
+0.268	0.895	0.416	Tom taty tuong co ban cia H6a Quytn nhu sau：
+0.264	0.873	0.528	• Thuc tien, quyen Iuc, danh vong va uy the, chuyen nghifp，
+0.208	0.852	0.175	nang luc, hifu suit.
+0.271	0.825	0.361	• Nghia khi, bien dong cai cach, thucdung
+0.271	0.805	0.513	- Cimg, Iin, manh, ki thuat, hao t5n tinh thian va hinh the
+0.208	0.783	0.130	dich than lam.
+0.268	0.760	0.528	• Chi quan, thich ra oai, phach loi, suy di tinh lai, chiem hinu，
+0.208	0.738	0.167	can du, can thifp.
+0.268	0.695	0.223	（2） Hoa Quyin tinh giai：
+0.271	0.672	0.520	H6a Quyin thuoc hoa, hoa co tinh nong va hurdng Ien; sao co
+0.208	0.652	0.587	Hoa Quyin nhap vio si co mot hoat luc dic biet. Lic Hoa Loc dong
+0.212	0.627	0.580	tam khoi niem cho mot nguyen vong, I tuong. duc vong, long tham，
+0.216	0.605	0.576	se dimg lai o "g dinh"， do chi Ja bat diu, moi thanh hinh & trong
+0.216	0.585	0.576	fiu. Cin Hoa Quyin Ja thue hifn, Ia dua ra hanh dong thue iE, su
+0.212	0.558	0.580	thuc hifn niy la tich cuc, cam gisc co str menh, nghiem tic, khong
+0.212	0.538	0.584	ngimg nghi; vi df dat thinh nguyen vong cia Hoa LAc mh siing
+0.212	0.515	0.234	nang. cham chil, cin man...
+0.271	0.492	0.520	Gid thiet sao d trong cung menh co Hoa Quy in nhip vho, viy
+0.212	0.472	0.580	menh tgo Ia nguoi khd chi quan （vi luc tc dong cia Hoa Quyitn se
+0.212	0.448	0.580	khicn nang Iuc va hinh tugng cia menh tgo dugc nang Jen）， vi viy
+0.212	0.425	0.580	ngubi niy se co khuyet dicim Ia huay tu cho minh Ia ding, di minh
+0.212	0.403	0.580	to biet rat ro khuyet ditm cua minh, van khong thE ha minh nhgn
+0.212	0.382	0.584	sal. La nguoi tur tin, tw phu, con luon nhim din dia vi quyin uy: vi
+0.216	0.357	0.576	cim thay minh co sir minh, nen cho rang minh Ja trung tam cua moi
+0.216	0.337	0.576	nguoi, vi vay trong mot nhom ngudi ho khd noi bat. Vi nhift ning
+0.212	0.315	0.584	cia "lio" （hoa） co the "phat sing"， dua tren nguyin Ii nay. ching ta
+0.212	0.292	0.487	co the lien tuing dtn chc hifu ning Khdc cia Hoa Quyin.
+0.271	0.270	0.520	Luc tic dong cia H6a Loc la & turing turong, Iurc taic dong cia
+0.212	0.248	0.584	Hoa Quyin la 6 thue hien. Ngu hanh aia Hoa LAc thude kim, H6a
+0.216	0.227	0.580	Quyen thuoc hoa; kim cia Hoa Loc duroc hba ren luyen moi thanh
+0.212	0.203	0.584	dung cu, vi vay nfu khong c6 Hoa Quyin tgo thc, thi khong cach nao
+0.212	0.182	0.584	thanh tuu nguyen vong cia Hoa Lic. Trong menh ban, thong
+0.212	0.158	0.584	thuing kha vui khi thily Hoa Lic via Hoa Quyin cing & mot noi.
+0.212	0.138	0.584	nhung chi tap trung & "ngi cung" moi co y nghia. Neu feu o "tha
+0.216	0.088	0.022	72
+0.494	0.095	0.297	TRING CHAUTI VIBAUSO-TI MOA PHAT

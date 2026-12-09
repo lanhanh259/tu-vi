@@ -1,0 +1,37 @@
+0.349	0.919	0.346	Con nguii cung thitn di oo Hoa Lic, tinh yeu the gioi cia ho
+0.308	0.897	0.387	cing se co tric tri, nhumg cufc doi cis hai ngubi sau khi gip trbc tro
+0.308	0.875	0.300	trong tinh cim, lai co the khic nhau mit troi mgt vuc.
+0.346	0.854	0.349	Lic cung phu the co Hba Ki do cing la difm trifu khing
+0.308	0.835	0.310	phai tiim thuing, se vi chuyin khic mna hi sinh tinh yeu
+0.346	0.813	0.346	Trong Tir Vi Dau S6, tir hba c6 vai tro tbi quan trong, khing.
+0.308	0.790	0.387	co tih hoa cia nguyin auc （thiin ban）， tie hoa （dai van） （dia bin）， va
+0.308	0.769	0.387	tGh hoa （luru nien］ （nh.in ban） Lam can ot de hufn giai thi do moi chi la
+0.308	0.746	0.385	"thiy tuong" ma thoil Niu trong menh bin, cung ti nir va cung difn
+0.308	0.726	0.385	trach co t hoa, do lh cinh ngb gip phii trong tinh yeu co mot huong.
+0.308	0.705	0.385	vi va su cim thu dst bift: dai vin thi hai c6 Hoa KL lal co tinh ytu
+0.308	0.684	0.387	xuit hitn, tat nhien se co mft cau chuyin tinh yiu Lang man ma xot
+0.308	0.660	0.385	xa, cang co thE lh tinh yfu dom phuong theo y mudn chd quan bat
+0.308	0.640	0.387	chiip tinh trang thuc vE, trong dsi vin nily se hunu Jai mnot vet thuong
+0.305	0.618	0.093	Iong rit sfu sle
+0.346	0.596	0.349	Hoa LAc Ih tinh lh duc, lh nguyen vong, cing Ih l tudng
+0.308	0.574	0.385	menh tao dang hurong dih Lic no roi vio cing co lien quan dtin tien
+0.308	0.551	0.385	tai, thi co the giai thich Lh: duc vong vE tiEn thi （di nhien con co）
+0.308	0.529	0.387	nhing him nghia khic） Truing hop cung mfnh phi Hba LAc nhap
+0.308	0.507	0.385	cung phu the, cung phu the cing phi Hbs Lic nhip cung minh，
+0.308	0.487	0.385	thogt nhin dhy Ih cach ayc vo ching an ai hanh phdc. Nhimg neu
+0.308	0.463	0.385	ching ta nghien ciru ti mi thi se phit hien oo difm khd nghil, boi wi
+0.308	0.441	0.387	hai nguoi yiu nhau nhur vay khong c6 nghia lh ho nhat dinh se sing
+0.308	0.419	0.385	voi nhau deh boc diu, tai sao viy? Xet o gbe do minh tpo, sau khi
+0.305	0.396	0.387	Hoa Loc nhgp cung phu the （tha cung）. bat lujn H6a Ki nhip “ngil
+0.308	0.375	0.385	cung" hay "tha cung'"， deu se xiy ra mfe sf vin de trong tinh yeu ma
+0.308	0.352	0.387	minh tao phbi ginh vic, nhat lh NGc H6a Ki nhap "tha cung"， se
+0.308	0.330	0.385	khitn Loc theo Ki ma di, thim chi cin xiy ra tinh trang "Song Ki"
+0.308	0.308	0.128	xung kich 'ngi cung"
+0.349	0.288	0.346	Xet o goe di nguoi phsi ngiu, aung phu the phi H6a Loe
+0.308	0.266	0.387	nhap cung menh （tic la nhip cung vi phic dic cia n6, cing la "nga
+0.308	0.242	0.387	cung" cia nguii phoi ngiu）， gih thiet Hoa Kj nhip cung thien di
+0.308	0.221	0.387	（cung vi tai bach cia cung phu the, cing la tha cung' cia cung
+0.308	0.200	0.387	menh）， nhur vay doi voi nguoi phti ngbu mi noi, day lh H6a Lic
+0.308	0.177	0.385	nhip "ngi cung"， H6s Ki nhip "ngi cung'， ha hop li cing la chuyin
+0.308	0.157	0.387	cb g nghia. Nhumg d5i voi mfnh to mna nbi, day lh bi H6e Ki xung
+0.497	0.116	0.195	TRENG CKAE TE VI DAU SO-TO HOA PHLAI

@@ -1,0 +1,31 @@
+0.308	0.918	0.387	trong ho tre con. Ngoai ra, Thii Am cing li moe "tai tinh" （sa0 tien
+0.308	0.894	0.387	tai）" （sao tai）： ngubi co Thai Am i tam phuong thuing thuing co
+0.305	0.875	0.392	gibi diu tu, quin li tai chinh, nin cing co thf thit Lam bin thoi gian
+0.308	0.852	0.387	cic cing vifc nihur diu tur hofe kinh doanh nho trin internet, v.v...
+0.308	0.830	0.179	cing co the co bifu hien khs ssi.
+0.349	0.786	0.221	Cung quan Loc co Cu Mon va Hoa Loc
+0.346	0.764	0.349	Cu Mon Ia sao dicu tieng thi phi; nguoi Cu Mon o cung minh
+0.308	0.746	0.390	thuong thuong c6 bieu hitn chit phic, sitng ning, nb luc, rat nhieu
+0.308	0.721	0.387	su tinh tha nuot vao bung cho khong chiu nol n. Truong hop Hoal
+0.305	0.700	0.390	Le ding cung vei Cu Mon d cuns quan Wk, thing thuong minh
+0.308	0.680	0.387	tao rat c6 tai noi chuyin vi ning Iurc bifu dat, co nhifu chu y mi con
+0.308	0.657	0.390	co tinh thuc hitn cao, tinh todn ti mi, co difu Nic binh thuong it khi
+0.305	0.636	0.390	bifu hifn ra ma thoi, ho c6 thE thir lam them cic nghe phu nhur phan
+0.308	0.614	0.387	phoi, hode nghe cin c6 tii nol chuyin, co thf kitm them khong it
+0.305	0.593	0.028	tien
+0.346	0.551	0.279	6.1.7. Ban co the phit Oat i nodc agoai khong？
+0.346	0.503	0.349	Hitu ing toln ciu hoa khilin cing ngly cing co nhifu ngubi
+0.308	0.483	0.387	mubn ra nube ngoli phit trifn rit nhifu cong ti b6i duong cin bo
+0.305	0.460	0.390	hole tuyiin ngubi moi de ci di nube ngoti lam vifc. Co difu, vel
+0.305	0.438	0.390	ngin ngi, hodn cinh cing vifc, tip qudn sinh hogt deu khic hin.
+0.308	0.416	0.387	ban co the thich img dE phit huy so truing khing? Hai noi do sel
+0.308	0.394	0.387	khong dung nap ban? Kit chiu menh bin the nio mdi phi hop phat
+0.305	0.372	0.113	trien o nube ngoai？
+0.346	0.328	0.349	Cung dien trach vo chinh difu, cung tir nir co nhieu sao tu
+0.308	0.306	0.026	tp：
+0.344	0.283	0.349	Se khong mua bit ding san o ti que huong neu mua bat
+0.308	0.263	0.385	ding sin o que hurong, rat co the duGi tn cia ngubi phoi ngiu hay
+0.305	0.241	0.390	con cai. Co khis nang ouc cao thue nhi o ben ngodi dE 6, hojc se sing
+0.305	0.221	0.387	trong nha cia nguoi phoi ngiu hoie nhi do thin nhan dimg ten.
+0.305	0.199	0.390	Ngubi c6 ket ciiu minh bin kifu niy co mua bat ding sin o noi khic
+0.308	0.175	0.328	hay khong, thi phai xem cic sao trong cung tir ni ma dinh

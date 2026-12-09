@@ -1,0 +1,33 @@
+0.195	0.935	0.667	Thien Cn der toa hai cung Ti holc Hoi,d6i nhau voi Thai
+0.125	0.913	0.738	TrmR, rcmg hon "Thien Pling, Cy Men" vh muon "Thhi Durmg.
+0.127	0.891	0.736	Thin L.ong" de hoi hop. Thifn Co Hoa Quyen Ar se c6 1.be Tin
+0.125	0.866	0.738	ding d6 holr vay chifu; cung tai bech In Thien DOng se afng thin
+0.124	0.837	0.083	Hbalo
+0.189	0.819	0.674	Nhumg nhom sao nay, do ban thAn Thien Co o hal cungTi
+0.125	0.794	0.737	hoake Hoi la hai cunp thieu Ic tieh thi, cho nen tuy QuyEn Loc glno
+0.125	0.771	0.737	rhau. cung khGng the tch cuc rien thu, bar quh dol ngucl chl khd Sn
+0.123	0.749	0.740	dinh.dfng thtni co die vi ma th6i. Hon nGra, khidat toi met din vinho
+0.123	0.725	0.741	ab menh tao cb the chim dim trong su thanh twu: neu co Hon Tinh，
+0.123	0.700	0.739	Lnh Tinh. Dia Khing, Pia Kiep d6ng d6 viii Thien Co, RAp hai sao
+0.121	0.677	0.742	mnutr co thei phar trien thanh I6ng quyen. gap hal snu snu thi de xay
+0.121	0.653	0.257	ra rrhic trt mbt cach v6co.
+0.185	0.630	0.680	Nhumng dai vAn va luru nien ma gAp nhom sao nay, thi khGng c6
+0.123	0.606	0.721	inh chat thuat o tren, vAn chi vEblein dong thay dbi theo hurdng cat lo.
+0.183	0.560	0.466	14. THIEN DONG （can Dinh Hba Quyln）
+0.181	0.509	0.684	RAt kh6 xhc dtnh trh chlt co bin cia Thlen Dong Hba
+0.123	0.486	0.741	Quyfn, cln phal quan oat chc aao n6 hei hop: xem a6 Ia phu dllu, t
+0.121	0.461	0.743	diu,adt rinh,hay tep difu df luan doln cu thl. Durdl dly Ih trinh
+0.121	0.438	0.345	bay cac nguyen tlic thong thuomng.
+0.185	0.414	0.680	Ban than Thien Dong thifu ning Iuc khal sang. Hba Quyfn co
+0.123	0.390	0.743	mhe lam tlng siec menh cua nd; nhung tinh hinh "pha t6 thanh gin"
+0.121	0.366	0.743	（ph6 r6 nghitp. phai ty IAP）."11 16 ty humg" （rol que huong, tw lam
+0.122	0.346	0.230	neny thi vin kh6 trhnh.
+0.187	0.318	0.678	Thien EBng co slc thai huong lac, lc Hoa Quyen co thE bien
+0.125	0.294	0.740	Ihanh ning Iyc theo dudi av hubng lec, su6t ngay chim dim trong
+0.125	0.274	0.372	dyclac,khong, nghi aeh ou tlhn tho.
+0.187	0.245	0.678	Thitn DBng Hba QuyEn, c6 lac cang ee phat trifn thanh tinh
+0.124	0.223	0.593	hich due vao quyln the, al dubng tht df c u thanh twu.
+0.191	0.198	0.676	Ni menh Thifn DSng Hba Quyln cong kh6 luln dofn, bol wi
+0.126	0.175	0.741	hic co chc Beo Ac ast gieo hGi, tu thp, Hba QuyEn se dl khiin menh
+0.127	0.154	0.739	Po bi catn vlo cudc aeng hurtng thw, trwy lc, hon naa, day kihong
+0.129	0.131	0.741	Phaila br hobn ckmh khach guen gAy annh hueng, mh thoong thueng

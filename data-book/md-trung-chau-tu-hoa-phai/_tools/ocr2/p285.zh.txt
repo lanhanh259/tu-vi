@@ -1,0 +1,34 @@
+0.349	0.921	0.344	Cung ditn trach thiy Hia Ki thuing thuing chui ve menih tao
+0.308	0.899	0.385	de co tur tubng bi quan, cung ditn trach Ia t6ng cung vi thu vao, thu
+0.308	0.877	0.385	nap, thu chira cia mbi ch nhin, bao gim ci bat ding sin thubc hir
+0.308	0.855	0.385	Ninh. Cho nin ngubd cung dien trach thiy H6a Ki thich ten cia
+0.308	0.833	0.385	nhung lai khong gibi quin Ii tfn cia, cing vi vay ma ho thubng cd
+0.308	0.813	0.385	hanh vi gitiu tien rieng, Rit nhifu le H6s Ki cin chi ve bat an, dal
+0.308	0.793	0.385	nghi, so do cong lot: nin ngwbi dang niy cing dh mhc benh tinh thain
+0.308	0.769	0.385	（vi noi siu thim nhat trong tim hGn ting chir nhimg noi bat an, wu
+0.308	0.751	0.385	phien）. Ngvei H6o Ki xolt hiktn & cung thi bach rat de bi doin ra la
+0.308	0.726	0.385	nguoi thich tien thuong ten, cing de thiy tinh hay so do cing lot：
+0.308	0.705	0.385	nhung cung difn trach Ia “kho chGat， "H6a KI" o day lh chi vey ds
+0.308	0.684	0.326	trong the gioi noi tim, cho nen ngubf ngoii kho nhin thiiy！|
+0.349	0.662	0.344	Ngubi Hba Quyfn o cung difn trach. y thdic chuyEn ding rat
+0.308	0.640	0.385	nhanbh, phan ing mdn uep: thuing thoing rit tkh ouc. hd nghi den
+0.308	0.618	0.385	Ia Tam ngay: dir lic yin tinh, b6 nbo vin hogt ding khong ngimg, Xet
+0.308	0.598	0.385	o gbe do benh tiat, phiin nhifu la bfnh chimg cap tinh, boe phat
+0.308	0.574	0.382	khing kip tro tay, nhu tning phong, thkc ngin co tim, viem gan clfp
+0.308	0.554	0.382	tinh, thgn suy cAip tinh, hofe cic ching vitm khic. bao gom slt cao
+0.310	0.532	0.379	Nhung xin che ban dimg hifu IEm vi thiy H6a Quyin & cung dier
+0.308	0.510	0.382	trach thi lien cho rang menh tao mlc ckc benh ching ke trin. Vi phal
+0.308	0.488	0.385	co them mot s6 difu kitn mol dupc Jufn doin nhu viy. Vi du nhu.
+0.308	0.465	0.385	H6a Ki （dgi vin） rhip cung phu miu cis dai vin xung kich cung st
+0.308	0.443	0.385	ach cia dai vin, holc H6a Ki ［aai vin/ nhip cung no boe cia dai vin
+0.308	0.421	0.385	tring ditp vot cung huynh de cia nguyin cuc, cin H6a Quyin nhip
+0.308	0.401	0.385	cung difn trach cia dai vin: hofe H6a Ki （dai vanj nhap cung tit ich
+0.308	0.379	0.385	cia dai vin xung kich cung tit ach cia nguyin apc, con Hoa Quyin
+0.308	0.357	0.385	nhip cung ditn trach cia dai vin, v.v. nhu viy moi c6 the liy thuoe
+0.308	0.335	0.385	tinh ngi hanh cia sao H6a Quyen de lujn doin chimg benh caip
+0.308	0.315	0.028	tinh
+0.349	0.253	0.344	Ngubi cung ditn trach cia nguyin auc thay Hba Quyin rat
+0.308	0.232	0.385	c6 thE thude nhom co nguy co mke benh cap tinh ning, thubng
+0.308	0.209	0.385	thuing ho kho i yin trong rhia Con nguci mfnh ban co Hba Lic a
+0.310	0.187	0.382	'ngi cung' cin cung dien trach thay H6a Ki lgi co khuyrh huing
+0.308	0.165	0.385	thich o nhia. Nhung trir phi H6a Loc & 'ngi cung'. neu khong, ngudi

@@ -1,0 +1,35 @@
+0.344	0.916	0.349	- Cung từ nữ phi Hóa Kị nhập cung tật ách và xung phụ mẫu,
+0.305	0.894	0.313	là ý tượng: không cách nào được con cái phụng dưỡng.
+0.344	0.874	0.349	- Cung từ nữ phí Hóa Kị nhập tuyến "phụ tật", mà cung phúc
+0.305	0.852	0.390	đức cũng phí Hóa Kị nhập tuyến "phụ tặt", là ý tượng; khó có con
+0.305	0.830	0.046	nỗi dõi.
+0.344	0.808	0.349	- Cung tử nữ phí Hóa Lộc hay phí Hóa Kị nhập tuyến "phụ
+0.305	0.786	0.390	tật". đoán con cái có anh em hay không. Hóa Lộc là có, Hóa Kị cũng
+0.305	0.766	0.390	có nhưng có khiếm khuyết đáng tiếc (sao Hóa Lộc thuộc dương là
+0.305	0.744	0.390	con trai, thuộc âm là con gái; sao Hóa Kị thuộc dương là không có
+0.305	0.722	0.223	con trai, thuộc âm là không có con gái).
+0.344	0.700	0.351	- Nữ mệnh, lúc cung tử nữ phí Hóa Kị nhập cung tử chính
+0.305	0.680	0.387	của cung tật ách, là ý tượng; chuyện sinh đề thường không được
+0.305	0.658	0.203	thuận lợi, dễ bị lưu sản, phẩu thuật.
+0.346	0.636	0.349	- Cung từ nữ phí Hóa Kị nhập cung phúc đức, là ý tượng:
+0.305	0.614	0.351	trong cuộc đời, duyên phận với con cái dễ có chuyện đáng tiếc.
+0.344	0.594	0.351	- Cung tử nữ phí Hóa Kị nhập cung phúc đức (xung tài bạch).
+0.305	0.571	0.251	là ý tượng: con cái sẽ phá tiên của mệnh tạo.
+0.346	0.549	0.349	- Cung từ nữ phí Hóa Kị nhập mệnh, là ý tượng; khó được
+0.305	0.525	0.126	con cái phụng dưỡng
+0.303	0.495	0.395	con trại Cung đi mà ph hn K ca g sung nành thy tư n g khó có
+0.305	0.463	0.087	khô có con gãi.
+0.346	0.439	0.349	- Cung tử nữ phí Hóa Kị nhập cung mệnh hay cung phu thê.
+0.305	0.419	0.151	là ý tượng; khó có con cái.
+0.346	0.399	0.349	- Cung vị quan lộc của cung từ nữ (tức cung phụ mẫu) phi
+0.305	0.375	0.328	Hóa Kị xung cung mệnh, là ý tượng; vô duyên với con cái.
+0.346	0.355	0.351	- Cung phu thê của mệnh tạo có Hóa Kị [năm sinh], trùng
+0.305	0.332	0.390	điệp với cung từ nữ của người phối ngẫu, mà cung từ nữ của người
+0.305	0.311	0.387	phối ngẫu lại có Hóa Kị đồng cung với sát tinh, là chủ về khó có con.
+0.346	0.288	0.349	- Cung tử nữ của mệnh tạo thấy sắt tinh, còn tuyến "từ điên"
+0.305	0.268	0.390	của người phối ngẫu lại có Hóa Ki [năm sinh], là ý tượng: khó có con
+0.346	0.222	0.349	- Cung từ nữ có Hóa Ki (năm sinh], lại tự Hóa Kị, trùng điệp
+0.305	0.200	0.390	với cung có Hóa Kị [năm sinh] của người phối ngẫu, là ý tượng:
+0.305	0.180	0.103	không có con cát.
+0.349	0.158	0.349	- Cung từ nữ phi Hóa Kị nhập cung phu thê và xung quan lộc
+0.497	0.116	0.197	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÔA PHÁI

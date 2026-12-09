@@ -1,0 +1,37 @@
+0.133	0.938	0.723	Cung điên trạch của lưu niên gặp "Vũ Khúc, Thất Sát", chủ về dời
+0.133	0.916	0.158	đến à nhà mới.
+0.207	0.893	0.647	"Vũ Khúc, Thiên Tướng" đồng độ, trước trung niên không
+0.133	0.871	0.721	thể giữ được nhà cửa, sau trung niên thì có thê mua thêm nhà cửa
+0.133	0.849	0.248	đất đai và giữ được lâu.
+0.209	0.826	0.647	Vũ Khúc có Thiên Tướng thủ cung điển trạch, cung kế cận có
+0.133	0.805	0.723	Cự Môn Hóa Lộc, hoặc Thiên Đồng Hóa Lộc, là cách "Tài ấm giáp ân".
+0.133	0.781	0.723	Cung điển trạch của nguyên cục (thiên bàn) gặp kết câu sao dạng này,
+0.131	0.759	0.725	ắt có rất nhiều bất động sản; cung điển trạch của lưu niên (nhân bàn)
+0.133	0.736	0.723	mà gặp kết cấu sao dạng này thì chủ về gia trạch hưng vượng. Nhưng
+0.131	0.714	0.723	nếu cung kế cận vừa có Kinh Dương, vừa gặp Hóa Kị, là cách "Hình
+0.133	0.692	0.723	Ki giáp ấn", chủ về vi nhà cửa đất đai mà khởi kiện dẫn đến thất bại.
+0.131	0.669	0.725	Cung điển trạch của lưu niên mà gặp kết cấu sao dạng này thì chủ về
+0.131	0.647	0.534	gia trạch có chuyện kiện tụng hoặc hung sự, phá tài.
+0.205	0.602	0.168	(5) Thiên Đồng
+0.205	0.580	0.649	Thiên Đồng là sao tay trắng làm nên, thú cung điền trạch, chủ
+0.131	0.557	0.723	về không có phận hướng đất đai nhà cửa của ông bà cha mẹ. Thiên
+0.131	0.533	0.725	Đồng Hóa Lộc, tuy có đất đai nhà cửa của ông bà cha mẹ, cũng sẽ vì
+0.131	0.512	0.723	nhiều nguyên nhân mà phá tán. Thiên Đồng Hóa Kị thì ông bà cha
+0.131	0.490	0.372	mẹ không có đất đai nhà cửa để lại.
+0.205	0.467	0.651	Thiên Đồng rất ghét có Thiên Lương đồng độ hoặc đối củng
+0.129	0.444	0.727	(vây chiếu), chủ về cuộc đời trôi dạt, không tự mua được nhà cửa, có
+0.131	0.422	0.232	cũng không giữ được.
+0.205	0.400	0.653	Trường hợp "Thiên Đồng, Thiên Lương" đồng độ ở cung
+0.133	0.378	0.723	Dần, gặp sao phụ tá cát và Lộc Tổn, Hóa Lộc thì chủ về có địa sản;
+0.131	0.356	0.296	nhưng vẫn thường thay đổi.
+0.205	0.333	0.651	"Thiên Đồng, Cự Môn" đồng độ, không nên mua thêm nhà
+0.131	0.309	0.723	cửa đất đai, để phòng vì vậy mà phá tán hao tài, hoặc sinh điều tiếng
+0.131	0.289	0.080	thị phi.
+0.205	0.264	0.649	"Thiên Đồng, Thái Âm" đồng độ, nên mua nhà ở có vườn
+0.131	0.243	0.725	tược mương ao. Cổ nhân cho rằng gặp "Thiên Đống, Thái Âm" ở
+0.133	0.220	0.723	cung điển trạch thì nên nuôi cá trồng hoa, trồng cây ăn trái, có thể
+0.133	0.198	0.499	đại phú; ngày nay thì nên kinh doanh nông trại.
+0.207	0.176	0.652	"Thiên Đỗng, Thái Âm" ở cung điển trạch cũng chủ về nhà ở
+0.133	0.156	0.097	yên tịnh.
+0.133	0.108	0.039	368
+0.470	0.109	0.384	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

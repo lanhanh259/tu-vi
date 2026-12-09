@@ -1,0 +1,35 @@
+0.219	0.930	0.640	Thất Sát có Liêm Trinh đồng độ, cũng có thế mua thêm địa sản.
+0.219	0.908	0.648	Thất Sát lạc hãm thú cung điến trạch, chủ vẽ địa sản bị phá
+0.139	0.885	0.732	tán, thất bại. Nếu có Hóa Kị hội hợp, thì chủ vẽ gia trạch bát an,
+0.139	0.862	0.325	nhiều nạn tai tật bệnh, thị phi.
+0.217	0.841	0.652	Thất Sắt có Hoa Tinh và Đà La đỗng độ, chủ vẽ xày ra tinh
+0.138	0.817	0.287	huống bị một phen hú vía.
+0.216	0.799	0.653	Thất Sát có Linh Tinh và Kinh Dương đồng độ, chủ về trong
+0.138	0.772	0.279	nhà nhiều tranh cãi ổn ào.
+0.215	0.750	0.656	Thất Sát có Địa Kiếp và Địa Không đồng độ, gia nghiệp bị
+0.138	0.725	0.181	phá tán, thất bại.
+0.211	0.682	0.160	(14) Phá Quân
+0.211	0.661	0.660	Phá Quân thú cung điên trạch ở hai cung Thin hoặc Tuát, la
+0.131	0.636	0.738	tố họp tinh diệu khá lí tưởng, chủ vẽ đã có sẵn nhà cửa đất đai mà
+0.131	0.613	0.409	còn có thể tự mua thêm nhiều địa sản.
+0.209	0.590	0.664	Phá Quân thú cung điển trạch ở hai cung Tí hoặc Ngọ, thi chi
+0.131	0.567	0.312	chủ vẽ tự mua nhiều địa sản.
+0.207	0.544	0.665	"Phá Quản, Tử Vi" đồng độ, tuy vận thế địa sản không tốt,
+0.129	0.521	0.520	nhưng lại chủ vẽ được địa sản một cách bất ngờ.
+0.207	0.498	0.608	Phá Quân lạc hăm, thì chủ vẽ mệnh tạo phá dỡ nhà ở cũ.
+0.205	0.475	0.668	Phá Quân có Kinh Dương, Đà La, Hóa Tinh, Linh Tinh, Địa
+0.127	0.452	0.745	Không, Địa Kiếp hội chiếu, chủ vẽ đất đai nhà cửa của ông bà cha mẹ
+0.127	0.429	0.222	bị tiêu tán điêu linh.
+0.205	0.403	0.667	Cung điễn trạch của lưu niên có Phá Quân nhập miếu, gặp
+0.123	0.380	0.747	cát tinh, chủ vẽ đời vẽ nhà mới; lạc hãm, gặp sát tinh, thì chủ vẽ gia
+0.125	0.358	0.271	trạch bi phá tán, thất bại.
+0.201	0.312	0.251	3.3.11. Cung phúc đức
+0.199	0.265	0.674	Tác dụng của cung phúc đức trong Đấu Số là dùng để luận
+0.119	0.241	0.754	đoán hoạt động tư tưởng và sự hưởng thụ tinh thăn của một người.
+0.119	0.218	0.754	Nếu so với cung mệnh và cung thân, có thế nói cung mệnh và cung
+0.119	0.195	0.754	thân là chủ vẽ hướng thụ vật chất, vận trình thực tế, còn cung phúc
+0.117	0.173	0.468	đức thì chủ về những thứ trưu tượng hơn.
+0.199	0.149	0.678	Có một số người nhìn bẽ ngoài thì thấy danh thành công toại,
+0.117	0.127	0.756	khiến người ta phái ngưỡng mộ, nhưng có thế nội tâm của anh ta
+0.113	0.073	0.045	374
+0.476	0.078	0.396	TRUNG CHÂU TỪ VI BÂU SỐ - TAM HỢP PHẢI

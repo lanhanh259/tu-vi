@@ -1,0 +1,34 @@
+0.271	0.920	0.517	- NEu cung phu the phi H6a Ki nhap cung dien trach, cung tai
+0.212	0.898	0.576	bach cing phi Hoa Ki nhap cung dien trach, Song Ki nhap cung ditn
+0.212	0.875	0.576	trach vi xung cung tir nir, Idic niy la hung turong, chi ve minh tao vi
+0.212	0.853	0.242	ngubi phoi ngau ma pha tai.
+0.275	0.830	0.509	- Neu cung phu the phi H6a Ki nhap cung quan l6c, cung tai
+0.219	0.810	0.565	bach cing phi Hoa Ki nhap cung guan Ioc, lag tuong: nho tien ciaa
+0.216	0.787	0.204	ma lay duoc vo （ching）.
+0.271	0.763	0.517	Do tren co the biet， “Song Ki tinh cung" can phai cfu tgo
+0.212	0.742	0.576	thanh ~ddil cung" d gbe di truc tuyEn, mdl nay sinh tac dung kiem
+0.216	0.720	0.572	sodt. Ldc do se co tac dung kifim sodt tinh hung cia H6a Ki, tinh
+0.212	0.698	0.576	hinh se chuyein thanh cat, khiin cho no khong cich nio ndy sinh tac
+0.216	0.677	0.100	dung hung.
+0.271	0.653	0.517	Lay Hon Loc Jam vi du, la chii ve co chung. huong chung. khi
+0.223	0.630	0.558	hong co tien di kitm tien se co, co kiem tien thi moi nguoi deu d
+0.223	0.612	0.558	ien dung, NEu hai cung vi phi tir hba khong c6 quan he ddi cung vol
+0.216	0.588	0.572	cung t hoa nhap vio, thi khong c y nghia"Nghich Thiy Ki"， ma
+0.216	0.565	0.424	c y nghia gi6ng nhu "Loc Ki xung"， la diem hung.
+0.268	0.543	0.520	Cho nen trong tinh hubng "Song, hda tinhi tinh cung". neu
+0.216	0.520	0.572	mot trong hai cung phi hoa thanh quan he ddi cung voi song tinh
+0.216	0.498	0.569	cung, moi co tinh hinh dao nguryc, bit kE la LAc, Quyitn, Khoa, hay
+0.216	0.477	0.572	Ki deu la tuomg cAt Iol. Day Ia bi quyet cdia Bhc phai Phi TinhTi
+0.212	0.455	0.167	Hoa Tir Vi Dfu S6.
+0.275	0.413	0.346	5.3.8. Tir hoa xuht phat tir cung tai bach
+0.271	0.368	0.517	Cung tai bach Ia bifu hifn cia 1oi noi va hanh vi cir chl, va
+0.212	0.345	0.576	cling Ia cira ngo cia vifc giao dich kifimn tien o bin ngoai. Lic cung
+0.216	0.323	0.572	tai bach phi Hoe Ki nhap cung merh, la tuong "thu vao”； vi bdn than
+0.216	0.302	0.572	Hoa Ki li da co cong ning "thu vdo”， con cung menh Ia cung vi khi
+0.216	0.280	0.572	s6 cia cung tai bach, ma ban thin cung vi khi s6 cing c6 tinh chat
+0.216	0.258	0.572	"thu vao". Cho nen hifn tuong can cia cung tai bach phi H6a Ki
+0.212	0.235	0.572	nhap aung menh, la co ham y cat gitr tai vat. Noi mot cach khac, la
+0.216	0.213	0.572	thuc sy titp nhin tinh trang "thu vao". Vain de la. gih thiet cung tiai
+0.216	0.190	0.572	bach phi Hba Loc nhap cung dien trach, day la bieu thi vi mua bat
+0.216	0.168	0.569	dong sain nen cung minh phai gap rit tGp nhan tai chinh; vi vay
+0.216	0.145	0.572	minh tao se co bieu hien khong tieu tfin rong rai dugc, khien ngudi

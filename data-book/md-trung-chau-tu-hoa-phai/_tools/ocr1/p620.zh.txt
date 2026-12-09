@@ -1,0 +1,32 @@
+0.216	0.920	0.275	the xerh vin ve gia cia menh tao.
+0.275	0.897	0.513	（37） Cung thien di phi Hoa Ki nhap cung huynh de, cung no
+0.216	0.875	0.572	bo, cung phy mu, hay cung tat ach, chi ve co hpi xuat ngoai kha
+0.279	0.828	0.502	（38） Cung quan Ioc phi Hoa Ki nhap cung phiic dire, chi vi
+0.223	0.810	0.171	nuron tien dE lam in，
+0.271	0.785	0.517	（39） Cung tir nir phi H6a Ki nhip cung thien di va xung cung
+0.219	0.763	0.565	menh, khong co dio hoa, cang chi vie khong c con trai, con chi vi
+0.219	0.742	0.342	khong nen hop tic lam in voi nguii khac.
+0.271	0.698	0.513	7.8.2. Hifn tugng cung phi hoa nhap cung gip ti h6a
+0.212	0.680	0.115	Inim sinh］|
+0.271	0.633	0.517	Hien tuong cung phi hon nhip cung gip ti hoa Inam sinhl
+0.216	0.613	0.338	（bao gim dii cung）， co y nghia nhur sau：
+0.271	0.568	0.517	（1） Cung A phi Hoa Loc nhip cung B, gip ti hoa Inam sinh）
+0.216	0.547	0.089	d cung B：
+0.271	0.522	0.517	•Cung A phi Hon LAc nhap cung B, gip Hon Loe ［nim sinh］
+0.216	0.500	0.089	d cung B：
+0.271	0.478	0.268	La tring dicp xust Loc, I 10 ra.
+0.275	0.457	0.509	• Cung A phi Hba Loc nhap cung B, Bhp Hba Quyitn Inam
+0.219	0.435	0.565	sinh］ cung B： "Quyin" ndm gia "Loc"， la tot, co the quay lai chieu
+0.212	0.412	0.033	X0.
+0.283	0.390	0.494	Cung A phi Hoa Loc nhip cung B, gip Hon Khoa Inan
+0.227	0.370	0.550	inh］ d cung B: La cht, vin vo diu duroc, khong c6 gi ma khong bar
+0.271	0.322	0.517	• Cung A phi Hon Lec nhap cung B, gdp Hoa Ki （nim sinh］ 。
+0.216	0.302	0.372	cung B: La hung, san sinh stic manh gip doi.
+0.271	0.258	0.513	（2） Cung A phi H6a Quyin nhap cung B, gip ti hoa ［nam
+0.216	0.237	0.138	sinh］ & cung B：
+0.279	0.210	0.502	• Cung A phi Hoa Quyin nhap cung B, gip Hoa LAc Inim
+0.219	0.192	0.561	sinh］ & cung B: La cat， "Quyen" nim gitr "Loc"， cho nen vifc dups
+0.216	0.170	0.056	thanh.
+0.268	0.147	0.520	• Cung A phi Hoa Quyen nhap cung B. gip Hoa Quyin Inam
+0.216	0.102	0.152	KHAMTHIRN RINGHI
+0.747	0.092	0.030	621

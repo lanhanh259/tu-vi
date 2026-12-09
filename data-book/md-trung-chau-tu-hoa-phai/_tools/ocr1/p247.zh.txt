@@ -1,0 +1,35 @@
+0.212	0.918	0.580	trang hon nhan khong durgc t8t. Thurong thuing menh tgo de co hai
+0.216	0.895	0.543	Gan hon nhan, tinh cam diu tien se ket thic mot cach thuong tam.
+0.268	0.873	0.524	（10） Hoa Ki d cung phic dire Ia chi ve hon nhan co nhieu
+0.212	0.852	0.580	bitn st, de li hon. To hop nay caing chu ve hien turong cham ket hon
+0.212	0.828	0.580	hay khong ket hon. Thong thuong ngubi phoi ngiu cing Ih nguoi co
+0.212	0.807	0.558	y thiec lo lang rat ning, menh tao sing voi voi ho cing se bi ap luc.
+0.271	0.783	0.517	（11） Cung phdc dirc thay Hoa Ki la chu ve menh teo co y thdrc
+0.212	0.763	0.580	lo ling chiu ap Iuxc rat ning, da vi trang thai tam li nay ma anh
+0.212	0.742	0.576	huing den sic khoe, khitin ho co sire de khang yelu dbi voi benh tit.
+0.212	0.717	0.576	Do do nguei cung phic dic thay Hda Ki nen boi duong so thich, thi
+0.216	0.697	0.572	hieu cho thich dang, vi thay doi rhan sinh quan theo hudng lec quan
+0.216	0.677	0.572	hon, moi co the ditu chinh duoc trang thai tam li tieu cuc, nhvi d6 ma
+0.212	0.653	0.108	khoe manb.
+0.271	0.612	0.520	Cung phic dirc co Hoa Ki la kho co trang thai tfm li yen Gn
+0.212	0.592	0.580	binh hoa, nen menh tao thuong hay lo Ifng chuyen khong dau, phin
+0.212	0.570	0.576	nhitu vi trong long lo ldng, khong yen, mi anh hurbng dfin thoi quen
+0.212	0.548	0.580	iim thue va vfin de hffp thu dinh duing. Tir do co thd suy ra, phin
+0.212	0.525	0.580	nhitu menh tao rit khd map Jen, hode sau khi An bao uGing bgo mot
+0.212	0.503	0.580	thol gian roi loi co gidm beo: khi ning de khing benh tst caing khong
+0.216	0.480	0.572	dugc t0t, 10 nihu hoan canh ben ngoal xdy ra sur c5 da kich tam IL
+0.212	0.458	0.576	thuing thubng cd hai phuong difn than va tfm deu bi tGn thuong.
+0.212	0.435	0.580	Ngoll ra, cung phic dikc co Hoa Ki, bit lugn Hoa Loc ［ndm sinh］ o
+0.212	0.413	0.576	cung nio, menh tao cang deu kh6 co duge nhimg ngiy thang ung
+0.212	0.392	0.580	dung nhan nhai; nhat la luc dai vin khitin cung phu mau cang Hoa
+0.212	0.370	0.580	Ki hote cung phde dirc c Song Ki Hoa Ki loi ty Hoa Ki, thi menh
+0.212	0.348	0.580	tao rat di nay sinh y nghi xem nhe mang siing. Do dd, nguoi co Hoa
+0.212	0.325	0.580	Ki o cung phic dirc, thuing thuong phai chiu dumg nhitu ap luc va
+0.212	0.303	0.580	chuyin khong vui hon ngudi binh thuong: boi vi sau lung cung phic
+0.212	0.280	0.580	dirc co Hoa Ki ding Ia nhitu gian nan, trd ngai va nghich canh kho
+0.212	0.258	0.130	ma titp nhan.
+0.271	0.217	0.379	4.5.12. H6a Ki fnim sinhl ocung phy mfu
+0.271	0.177	0.517	Vi cung phu miu & kE cung menh, theo ca nhin, cung nay la
+0.216	0.157	0.572	quan ai dau tien anh huong ten su sinh ra va trudng thanh cia
+0.212	0.133	0.580	menh tao, cang la noi anh hubng din sur suy nghi tu chi cia he：
+0.494	0.098	0.297	TRUING CHAUTIVI DAU SO -TE HOA PHA：

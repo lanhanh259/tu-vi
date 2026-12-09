@@ -1,0 +1,30 @@
+0.308	0.921	0.269	menh bin duoc ca nhan hoa hon. （em hinh 41）
+0.669	0.811	0.021	DAU
+0.310	0.778	0.041	KiDomg
+0.310	0.746	0.038	TATACM
+0.667	0.749	0.026	TUAT
+0.382	0.684	0.059	DuNNOn0d
+0.590	0.680	0.054	PEETRAG
+0.485	0.614	0.031	H.4I
+0.349	0.571	0.346	Kinh Duong ding 40 Lam cho "Thien Phil/ Liem Trinh"ting
+0.308	0.547	0.387	chem as hoat bdt, cing lim cho hutng chion nghe nghifp thu nho
+0.308	0.527	0.385	phamn vi. va lim Thitn Phi, Litm Trinh' thng them stre marh，
+0.308	0.503	0.385	duong nhien khong phs hogi tinh nGt Lanih hba hop cia "Thien Phi，
+0.308	0.480	0.387	Liem Trinh'； nhung difu si quan trong lh o cung quan Ifc la Tir Vi
+0.308	0.460	0.387	Hoa Khoa, co thf Lam cho tinh chit cia Kinh Duong c tfe ding o
+0.308	0.436	0.385	phuong difn hop I vh co tinh tikch ouc. Cing nhb cung quan Ie c
+0.308	0.416	0.385	Sa0 Hoa Khoa mi phh vo tinh chit Ni mfnh cung phie dirc c6 That
+0.308	0.392	0.387	Sit bi c6 nhin lufn la "dim ding'. "khing phii lh no ti thi cing Ba
+0.308	0.370	0.059	xuongkT
+0.349	0.347	0.300	Ti nhing difu da thujt o trin, co the dua ra ket lufn：
+0.346	0.325	0.349	•Xu huing moi truing lim vife cia ngubi phu nit nay la co
+0.308	0.301	0.182	cliu dang Ion holc co quan cong，
+0.346	0.281	0.346	• Mbi truving Lam vife aia ngubi phu niz nay co tinh &n dinh
+0.308	0.261	0.387	cao, nhio tinh chuyin min ma oi cha dimg trong mbi tnuong lim
+0.308	0.237	0.028	vigc
+0.349	0.214	0.344	- Nguoi phu nir nay phat trien rat thuan loi toai g trong mai
+0.308	0.197	0.385	tnuing lam vifc, co nang Iuc linh Cao chi huy. cin co san khiu da
+0.308	0.173	0.385	phit huy mit cach thich ding （nhifu ngubi co ning iuc Iinh dao
+0.308	0.153	0.241	nhumg Lai khong co sin khiu de diln xuat）.
+0.308	0.111	0.023	596
+0.495	0.116	0.195	TRINC CRADTTMEADSO.THOA PRA

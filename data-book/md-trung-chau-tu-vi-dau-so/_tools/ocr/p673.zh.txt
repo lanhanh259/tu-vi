@@ -1,0 +1,35 @@
+0.456	0.939	0.084	H.274
+0.207	0.894	0.658	Nhu trong hinh 275, neu thang 10 cung menh d Dau, tirc tir
+0.133	0.871	0.731	cung nay khoi ngay 1, dem thuan den ngay 25 thi tro vE cung Dau，
+0.133	0.849	0.727	den cung Dan la ngay 30, van dem tiep theo chieu thuan deh ngay 1
+0.131	0.824	0.729	cia thang 10 nhuan, lay cung Mao lam cung menh. Muon an luru
+0.133	0.802	0.729	dieu thi phai tra van nien lich de biet do la ngay Tan Dau, vi vay lay
+0.131	0.781	0.376	can chi "Tan Dau" de tim luru dieu.
+0.207	0.756	0.653	Con ngay 16 cia thang 10 nhuan, thi khoi tir cung menh cia
+0.133	0.733	0.727	thang 11 （tirc cung Tuat） di theo chieu thuan. Luu nguyet ding can
+0.131	0.710	0.731	chi cia thang 11 （tic thang Binh Ti）， luru nhat duong nhien van ding
+0.131	0.685	0.218	can chi cua ngay do.
+0.456	0.645	0.045	NGO
+0.647	0.646	0.035	MUI
+0.813	0.648	0.045	THAN
+0.269	0.586	0.415	THIN Ngay 1 （Tan DAu）.thang 10nhuan,nam
+0.686	0.584	0.173	Congemrtiah et ihns PaU
+0.318	0.568	0.066	Gisp Ti
+0.690	0.566	0.053	Ngay 25
+0.318	0.552	0.281	Cung menh cia ngay tai cung Mao
+0.267	0.528	0.045	MAO
+0.815	0.536	0.045	TUAT
+0.148	0.514	0.148	unsmtnh cin ngay
+0.688	0.520	0.057	Ngiy 26
+0.148	0.504	0.140	TAn Dlu）.thing 10 nhul
+0.271	0.470	0.041	DAN
+0.456	0.472	0.041	suU
+0.659	0.476	0.025	Ti
+0.825	0.479	0.037	HOI
+0.138	0.459	0.055	Naty 30
+0.316	0.456	0.062	Neiy29
+0.505	0.459	0.057	Ngay 28
+0.686	0.464	0.060	Naly 27
+0.456	0.410	0.084	H.275
+0.477	0.347	0.386	TRUNG CHAUTU VI BAU SO - TAM HOP PHAI
+0.133	0.337	0.039	678

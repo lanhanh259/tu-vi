@@ -1,0 +1,37 @@
+0.211	0.935	0.643	Thai Am gap Kinh Duong. Da La, de vi ban than menh tao
+0.136	0.911	0.719	coi la Iri ki nen bi hai, hoac ban an hue cho nguai duoi quyen nhung
+0.133	0.891	0.148	lai bi bao oan.
+0.209	0.868	0.645	Thai Am gip Hoa Tinh, Linh Tinh, chi ve vi nguai ma vat va.
+0.209	0.847	0.647	Thai Am gip Thien Hinh dong do, chu ve bi ban be hoac
+0.133	0.823	0.282	nguoi dudi quyen uy hiep.
+0.209	0.801	0.647	Thai Am gip Am Sat, Thien Vu, chi vE bi ban be hoac ngvoi
+0.133	0.778	0.723	dudi quyen ngam gay t6n hai, xam pham tien bac, hoacnguoi duoi
+0.133	0.756	0.499	quyEn giem xiem voi thuong cap cua menh tao.
+0.207	0.711	0.158	（9） Tham Lang
+0.207	0.689	0.647	Tham Lang thi cung giao hiru, nhap mieu, gip Ta Phu, Hiru
+0.131	0.668	0.729	Bat, Thien Khoi, Thien Viet, Thien Phuc, An Quang, Thien Vu hoi
+0.131	0.645	0.725	chieu, chi vE giao du rong, quan he vai moi nguoi rat soi nai, dugc
+0.131	0.622	0.725	ban be hoan nghenh, kheo xa giao voi ban be, nhung dong Iuc thuc
+0.131	0.600	0.725	te thi khong di. Neu co them Hoa L6c, Hoa Quyan, Hba Khoa hoi
+0.131	0.576	0.725	chieu, la nhan vat noi bat trong gidi xa giao, duroc moi ngudi ton
+0.131	0.552	0.064	trong
+0.207	0.532	0.651	Trong cac tinh hinh noi & tren, lai chi ve it co ngudi dudi
+0.131	0.509	0.725	quyen lam viec thuc su, ma bin than cing hay xem thuong nhimg
+0.131	0.487	0.725	thuGc cap lam viec thuc su. Menh tao can phai chu y cai thien diem
+0.131	0.464	0.659	nay, neu khong se gip tro ngai doi voi su nghiep cua ban than.
+0.205	0.443	0.653	Thong thuong, Tham Lang thi cung giao hiru, at thich ket
+0.131	0.420	0.725	giao, hoic co sd thich thu phap, hoi hoa, cam ki, y bdic, tinh tuong，
+0.131	0.398	0.725	ham me tiru sac, phong hoa tuyet nguyet, hoac ton giao tin nguong.
+0.131	0.374	0.476	phai xem tinh chat cac sao hoi chieu ma dinh.
+0.207	0.352	0.649	Tham Lang rat ua co Thien Hinh dong do, chi ve co nhieu so
+0.131	0.331	0.366	thich, nhumg lai co the tu kem che.
+0.207	0.307	0.649	Tham Lang cung ua cd Hoa Cai dong do, chi vE wa nghien
+0.131	0.284	0.207	ciru triet li ton giao.
+0.207	0.262	0.649	Tham Lang khang nen gip Ham Tri, Dai Hao, Hong Loan，
+0.133	0.241	0.723	Thien Hi, Thien Dieu, Da La, Kieip Sat, Thien Nguyft, gip thi co
+0.133	0.219	0.723	nhiEu ban be tiru sac; neu gip them sat tinh, thi vi giao du bira bai
+0.133	0.195	0.723	ma sinh tai hoa, hoac nghe loi xieim ninh cia nguoi dudi quyen ma
+0.133	0.174	0.725	chubic chuyen thi phi, tham chi vi vay ma pha tan, that bai, hoac bi
+0.133	0.152	0.179	am muru, am hai.
+0.129	0.103	0.043	340
+0.472	0.109	0.384	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

@@ -1,0 +1,37 @@
+0.140	0.936	0.715	Khong. Dia Kiep, sao hao thi chu ve kinh te kho khan hoac pha tai; co
+0.138	0.914	0.717	sat tinh hurong hoi thi chi ve bat hoa, tranh chap, trong lam an co the
+0.138	0.892	0.717	dan den dinh tre, trong chirc vu co the bi giang chirc hoac bi truat
+0.138	0.869	0.049	phe
+0.207	0.825	0.223	•"Tir Vi, Pha Quan"
+0.207	0.802	0.647	Tir Vi d hai cung Siru hoac Mui, luon luon co Pha Quan dong
+0.135	0.780	0.717	do. Day la ket cau tinh he rat co luc khai sang. Pha Quan von la chien
+0.136	0.757	0.719	tuong tien phong, dugc Tur Vi cam curong dieu khien, luc pha hoai
+0.136	0.735	0.719	cia nd se nho vay ma giam thieu, strc sang tao trai lai se tang. Tuy
+0.136	0.712	0.719	doi nguoi khong tranh durgc vat va,nhumg nho co tai lanh dao, c
+0.136	0.690	0.684	tinh quyet doan, nen cing chi ve trai qua vat va ma co thanh tyu.
+0.207	0.667	0.645	Nhumg lic Pha Quan Hoa Quyen se lam tang tinh chat bien
+0.133	0.645	0.721	dong cia Pha Quan, vi vay ma doi nguoi cang them thay doi. NEu co
+0.133	0.623	0.721	Ta Phy, Hiru Bat hoi hop. co the giam thieu vat va; neu gap tir sat, thi
+0.133	0.599	0.719	chi thich hop lam viec trong lanh vuc kinh doanh thuong mai, va can
+0.133	0.577	0.575	phai chi y tinh chat sang tao cai moi trong kinh doanh.
+0.205	0.555	0.649	Neu Pha Quan Hoa Loc, dong thoi vGi su khai sang la ca hoi
+0.133	0.532	0.721	kiem tien, khieh cho sinh hoat vat chat cia nguori nay dugc sung tic，
+0.133	0.509	0.721	de bi dap nhimg vat va da trai qua. Nhumng nhur vay, dong thdi cing
+0.131	0.488	0.721	se chi ve tinh cam gip nhieu tinh huong rac roi kho xir, hom nira, se
+0.133	0.464	0.719	khien menh tao thien vE hurong thu nhuc duc. Bbi vi lic nay se gip
+0.131	0.441	0.721	"Liem Trinh, Tham Lang" d cung Ti, do hoi hop vdi Pha Quan Hoa
+0.133	0.419	0.273	Loc ma phat huy tac dung.
+0.205	0.396	0.649	Bat ke Pha Quan Hoa Quyin hay Hba Loc, cing deu co the
+0.133	0.374	0.721	Khien menh tao thanh phiquy. Nhung ndudong thoi hoi hop voi
+0.131	0.352	0.721	cac sao sat, hinh, ki, thi tuy giau co sung hic nhung lai dE chubc dieu
+0.133	0.329	0.721	tieng thi phi. Gap Kinh Duong, Thien Hinh, Hba Ki, con da vuong
+0.133	0.306	0.719	vao tranh chap kien tung: thich hgp theo binh nghiep hoac nganh
+0.133	0.286	0.107	phap luat.
+0.205	0.261	0.647	Tinh he "Tir Vi, Pha Quan" chi ve bieh dong, cho nen trong
+0.133	0.238	0.719	kinh doanh lam an cain phai chi y co hoi den bat ngo, hon nira, co
+0.133	0.217	0.719	kha nang se d6ng thdi kinh doanh hai ba lanh vuc cd lien quan voi
+0.133	0.194	0.721	nhau. Neu la nhan vien lam thue, thi chi ve kiem nganh, kiem chirc，
+0.133	0.171	0.717	hoic lam tang ca, nhung nhat dinh se mot minh dam trach cong viec.
+0.205	0.149	0.649	"Tir Vi, Pha Quan" dong d cung manh, la nguoi thang thin.
+0.136	0.105	0.035	1
+0.456	0.104	0.396	TRUNG CHAU TU VI DAU SO- TAM HOP PHAI

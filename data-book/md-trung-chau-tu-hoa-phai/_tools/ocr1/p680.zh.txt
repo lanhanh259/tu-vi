@@ -1,0 +1,36 @@
+0.216	0.920	0.506	ban con doan duoc thai d6 tieu xai tien thuc su aia menh tao.
+0.275	0.897	0.513	Hifn Iay Kinh Durong lam vi du. nhu.di biet, cing mft sao
+0.216	0.873	0.572	ma o cung khic nhau se sinh ra tac dong khic nhau. Ldc Kinh
+0.216	0.853	0.569	Duong o cung tai bach, lh chi vi menh tao giao.dich trong thE manh，
+0.216	0.830	0.572	hanh vi kiem tien rit tich cuc. Lic Kinh Duong o cung tir mi, la chi
+0.216	0.808	0.572	ve hanh vi tieu xai tien phin nhiteu do xung dong （nhung m6 thirc
+0.216	0.785	0.572	hinh vi nay khic voi truong hop H6a Quyien cung tieng. vi Hoa
+0.216	0.763	0.572	Quyen o cung tir nir la chi ve rat thich tieu xai tien）. Con kic Kinh
+0.216	0.742	0.572	Duong o cung minh thi lai khong c6 quan he true titp voi hanh vi
+0.216	0.720	0.569	tieu xai tien, ma n6 se phs hoai tinh chat cta chinh tinlv ehinh tinh se
+0.216	0.698	0.569	bi phh va su thang bing va luc "thu vio"， duong nhilen clng anh
+0.216	0.677	0.569	huing din hinh tuong cta menh to. Lic Iurc "thu vior aia mot
+0.216	0.655	0.569	ngubi bi phi, he si di xung dong, nhumg khong nhi dih se xung
+0.216	0.633	0.569	ding trong chch tieu xai tfen. （Chi y: xin dimg cho ring "pha hoei™
+0.216	0.612	0.569	In chuyin xifu, nhftu Jdc "pha hogi” co the kich phat tih yfu duoi
+0.212	0.590	0.331	cia chinh tinh, khitn cho n6 manh Ien.）
+0.271	0.535	0.517	Cung mfnh, cung thi bach, cung tat ach, cung.quan Joc, cung
+0.216	0.512	0.569	dien trach, cung phic dic la "ngi cung". Trong do cung menh, cung
+0.216	0.490	0.569	tst ich, cung quan Ioc vi cung phic dirc la cung tuonng quan wei tinh
+0.219	0.468	0.558	Ihian va g thie; con cung tai bech vi cung diin trach Mh cung tuony
+0.219	0.448	0.558	guan voi tsi phi. Vi mat bitu thil, cung dien trach Ia chi vt phurong
+0.216	0.425	0.569	difn vat chit, nhung lic luan dokn ve tinh trang an nguy khi mlc
+0.212	0.402	0.572	benh, cung diin trach cing la cung vi quan trong ding dE luin doin
+0.216	0.377	0.082	phoi hop.
+0.271	0.355	0.513	Nhieu nguoi khong ro y nghia thuc sur cia cung tid boch val
+0.216	0.335	0.569	cung quan 1oc. Thuc ra, cung tal bech Ia cia ngo giao dich cia vifc
+0.216	0.312	0.569	lim an kifim tfen. Phan tich cung tai bach co the biet duoe cach muu
+0.216	0.292	0.569	sinh cia menh tao, tirc nghit nghiep va so truing cia ho: ben cing co
+0.216	0.267	0.569	the dodn ra thai do xir sur cia ho （nhur thain thien, hoa nha, chuyen
+0.216	0.247	0.569	che, kho giao Iuru, v.v..）. Con cung quan l6c la chi tri tinh thin va
+0.212	0.223	0.572	strce manh cia cung tai bach, bao gom Juc chip tru6ce, khi the, nang
+0.212	0.202	0.572	luc, v.v.. Cho nen goi cung quan Ifc la cung vi khi s6 cing khi thich
+0.216	0.180	0.569	dang. Theo Tir Hoa phai, luan dodn tinih trang ct hung hoa phiic cia
+0.216	0.158	0.569	bat cir sur kien gi cang deu phai tham khao phoi hop voi cung vi khi
+0.216	0.138	0.569	s6 cia no, dE biet duoc tinh trang sau khi su kien da xay ra. Cho nin
+0.216	0.102	0.156	KHAM THIEN BI NGHI

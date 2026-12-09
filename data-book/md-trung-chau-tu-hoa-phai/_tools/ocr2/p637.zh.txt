@@ -1,0 +1,19 @@
+0.346	0.916	0.346	Neu Loe QuyEn nhfp cung no bos, cung phu mlau, la chia ve
+0.308	0.897	0.385	nim nay se dl kitimn tien hose thi vin thuan loi, nhumg neu Loe
+0.308	0.874	0.385	chuyin phi H6a Ki nhip cung huynh de, neu chuyin phi H6a Ki
+0.308	0.852	0.185	nhip cung am, la chi vE t6n that
+0.346	0.830	0.346	Ngubi Lam an, cung mfnh cia bunu nitn phi xust Lie Quyin
+0.308	0.808	0.385	nhgp cung am, la g tuong nim nay Lamn an tot, kieim nhsfu en; netu
+0.308	0.786	0.382	chuyEn phi H6s Ki nhip cung im, lh y tryng: hao tdin het. NEu
+0.308	0.766	0.385	chuyin phi Hoa Ki nhip cung dien trach chi vE tieu het vho chuyfn
+0.308	0.746	0.385	mua nha cia dit dal: phi H6s Ki nhip cung phu mlu chi vE "nudi
+0.308	0.724	0.385	hul"， dfu tu, phi H6a Ki nhip cung nb boc hay cung huynh de thi
+0.308	0.702	0.385	chi vE chia cho ngubi khic. Nhumg nftu chuytn phi H6a Ki nhap
+0.308	0.678	0.233	cung duong, lh y tuong: bin thin tifu xai.
+0.349	0.658	0.344	Chi y, lic chuyEn phi hoa lh cin c can cung mi Lie Quyin
+0.310	0.635	0.382	nhap. phi Hoa LAc nhip thi tim nol chuyin phi Hda Ki phi H6a
+0.310	0.614	0.382	Quyen nhap thi tim chuylfn phi H6e Khoa. Vi du rhur Li nhap cung
+0.308	0.593	0.385	Thn Mio, Ih khitih Vin Xuong H6a KL nfu H6a Ki nky chuyEn nhap
+0.308	0.571	0.385	tuytin "huynh no"， thi phii c6 tSn that it nhifur nfu chuyfin rhip
+0.308	0.551	0.385	tuytin "phu tat-， thi c the tieu tifhn vio chuyfn mua xe c （vi Vin
+0.308	0.527	0.303	Xuong, Vin Khic va Thitn Co co lien quan diin xe c）.

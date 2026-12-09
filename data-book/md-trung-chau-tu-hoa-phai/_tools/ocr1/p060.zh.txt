@@ -1,0 +1,35 @@
+0.216	0.917	0.264	3.1. TU HOA VA DICH HOC
+0.275	0.868	0.509	Tinh thong Dich li, nhat dinh phai biet boe que, nhung nguoi
+0.216	0.848	0.569	gioi boe que chua chac da dat toi canh gioi uyen ao cia Dich hoc. Rat
+0.216	0.825	0.569	nhieu nguoi mang Ti Tru Bat Ty va Ti Vi Dau S6 nhap chung vio
+0.216	0.805	0.569	Dich li, thuc ra hai mon nay chi van dung mot phin cia Dich lf va tu
+0.212	0.782	0.572	ruing Dich hoc, cho khong phai Dich li true tiep.dien thinh TieTru
+0.212	0.760	0.576	Bat Tu va Tir Vi Dau So. Mot dai sur tinh thong Dich li khong nhat
+0.216	0.740	0.509	dinh phai biet Tir Try Bat Tu hose Tir Vi Dau s6, va nguoc lai.
+0.271	0.717	0.513	Triet hoc phuong ty cho rang， "tinh duc va tinh yeu la
+0.216	0.695	0.572	nguyin dong luc cia sinh minh, vi la khbi nguiin cta cuoe s6ng"；
+0.216	0.673	0.569	ho con cho ring， "cube song la mot qus tih lien tyc dhp doil gioa
+0.216	0.650	0.569	msc cim-tur ti va tinh trang tim cich trir bo no". Con uydn nguyen
+0.216	0.628	0.569	cda tur tuing tritt hoc Trung Qu6c c dai la do sach Chu Dich goi
+0.216	0.607	0.572	md, ho kinh trong vh bat chude hifn turong tu nhien. Lao Dam va
+0.216	0.583	0.572	Trang Chu （Lio Tir, Trang Tir） durpc cho la hai nha tur tubng thdy 16
+0.216	0.562	0.572	cia Dao gia, con Dao gito Ih ton gido tin nguong bdt nguibn tir tur
+0.216	0.538	0.216	duy Iriet hoc cia Dao gia.
+0.275	0.517	0.513	Trong Tir Vi Dau S6, t hoa Ia mot hinh thirc tmg dung tur
+0.216	0.493	0.572	tuong Dich hoc, trong do dung hop vol tur duy cua Dgo gia, tir hoa
+0.216	0.473	0.569	chinh Ia tinh tuy Tir Vi Dlu S6. Co tor hoa, menh bin Dfu S6 moi
+0.216	0.452	0.572	diin th duroe het mol trang thai cudc sding cia con ngudt，. Khet dau
+0.216	0.428	0.572	bit cir sur tinh nio nhit dinh phti co dong co cia no, tie la dong tam
+0.219	0.408	0.569	khoi nifm. Vidu nhur Hoa Loe cung phu mlu, la mong muon cha
+0.216	0.383	0.572	me khde manh, mong muGn dugc cha me thuong yeu, hay hi vong
+0.219	0.362	0.569	durge thira huong tai san cia cha me: nhimg dilu nay phit cfn ci
+0.216	0.340	0.572	vio y tuong cia cac sao trong cung de dinh tinl chat chi tiet cia su/
+0.216	0.317	0.572	vifc. Hoa Quyin Ia thuc hifn nhiem v do Hoa Loc khoi xuong: Hoa
+0.216	0.295	0.576	Khoa la tu sira, trang sirc, logi tri kh6 khan, la nang luc"h6 phap".
+0.216	0.273	0.572	"tuyen durong" va "mi hoa"， la b6 ciu hoic airu gitp sau khi viec
+0.216	0.252	0.572	thuc hien bi bat luc; con Hon Ki la ket this, cang la ket qua. Day lay
+0.216	0.228	0.576	nghia co bin cia ti hda. Cac hitn tuong xiy ra trong cubc sing
+0.219	0.207	0.569	thuing ngay cia ching ta deu tuong quan mat thiet voi dien bitn
+0.216	0.185	0.401	cta tir hoa, la khong ngimg bat dhu va ket thic！
+0.216	0.138	0.160	KHAM THIEN BI NGHI
+0.758	0.132	0.026	6

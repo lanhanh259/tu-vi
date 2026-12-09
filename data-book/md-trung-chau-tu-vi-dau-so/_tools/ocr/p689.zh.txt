@@ -1,0 +1,37 @@
+0.135	0.935	0.724	di tham hoi Truong Luong Co 张亮基 lam Boan luyen o tinh nha, tir
+0.136	0.916	0.318	do bat dau lap nen vo nghifp.
+0.211	0.889	0.648	Nam Tan Hoi, Tang Quoc Phien 41 tuoi, cung phy mau gip
+0.135	0.868	0.726	Hoa Tinh, Da La cua menh ban, lai co Da La cia luru nien hpi chieu，
+0.133	0.845	0.725	cunB menh co Thien Dong, Van Xuong song Hoa Ki hoi Van Khic
+0.133	0.823	0.724	Hoa Khoa, bi Hoa Ki cua dai van xung khoi con bi Hoa Khoa cua lunu
+0.133	0.800	0.726	nien tuong xung. Day la chu vE dau buon, nen img co tang ma hai
+0.133	0.777	0.724	huong. Nhumg trong dai van nay, cung nd boc gip Vi Khic Hoa
+0.133	0.754	0.724	Loc, mdi bat dau ing nghiem tir quan van chuyen thanh lap nen
+0.131	0.734	0.119	quan cong.
+0.207	0.711	0.649	Sau 43 tuoi, chuyin vao dai han Mau Tuat, cac sao khoa vin
+0.131	0.687	0.727	tu tap quanh cung huynh de, Thien Co Hoa Ki bat qua chi chi ve
+0.131	0.666	0.238	nhieu lo nghi ma thoi.
+0.207	0.640	0.651	Tham chi sau 53 tudi, cung huynh de co "Sat Pha Lang" hoi
+0.131	0.618	0.727	Khai Viet. Cung menh co Thien Co, Vin Khic Hoa Khoa hoi Thai
+0.131	0.596	0.725	Am Hoa Loc, Thai Duong Hoa Quyan, duong nhien cong danh hien
+0.131	0.572	0.725	hach. Con hao quang cua cung huynh de bin menh cing khong nen
+0.131	0.550	0.136	xem thurong.
+0.205	0.528	0.653	Liic 62 tuoi nam Nham Than, co Vi Khic Hba Ki chieu menh，
+0.131	0.504	0.727	Luu Xuong Luu Khic hoi chieu; cung tat ach Cur Mon Ki xung L6c，
+0.129	0.480	0.729	con gap them Van Xuong. Kinh Duong, Da La giap Ki hoi chieu，
+0.131	0.456	0.511	xung Van Khic Hoa Khoa, tho mang cao chung.
+0.205	0.435	0.651	Cung huynh de ngoai trir chi ve anh em, con chi ve dong
+0.131	0.412	0.725	mon dong su, nhat la menh tao co cung no bac vo chinh dieu, phai
+0.131	0.389	0.727	muon sao cia cung huynh de nhap vao, cac sao khoa vin tu tap.
+0.129	0.366	0.727	“'Khoa Loc QuyEn" cing hoi, la dong mon dong lieu va thubc cap
+0.131	0.344	0.632	deu thinh, phia hop vbi cuGc doi thuc cia Tang Qudc Phien.
+0.205	0.321	0.654	Cung tir nir cing hoi tinh he dong dang, cho nen mon sinh de
+0.131	0.298	0.725	tir cing cong danh khoa cir cuc thinh. Tiec la Van Xurong Hba Ki nen
+0.131	0.274	0.552	tai cao ma lai khd quy hien nhu vay. （Xem hinh 282）
+0.205	0.230	0.167	Tran Cing Bac
+0.205	0.210	0.652	Tran Cong Bac la nhan viat chi yeu cia chinh quyEn U6ng
+0.133	0.188	0.726	Tinh Ve trong thdi ki chien tranh khang Nhat & Trung Qu6c. Sau khi
+0.133	0.165	0.726	Uong Tinh Ve chet, ong da ke nhiem chirc vu chi tich nuoc, sau khi
+0.133	0.141	0.586	xoay chuyEn tinh the' that bai, bi xir bin vi toi Han gian.
+0.475	0.098	0.382	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI
+0.133	0.087	0.037	684

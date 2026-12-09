@@ -1,0 +1,33 @@
+0.212	0.918	0.580	Inam sinh］ o cung phu the chi ve "mac np' nguoi phoi ngiu, truoc
+0.212	0.895	0.580	khi ket hon thi sinh hoat tinh cam da co nhieu song gid, nen ket hon
+0.212	0.872	0.580	muon; Hoa Ki ［nam sinh］ o cung phu the con la y tuong: trong su
+0.212	0.852	0.576	nghifp ngubi phol nghu khbng tre luc cho menh tgo; hon nia, r
+0.212	0.828	0.580	ngoai lam vife cing khong dugc thuin Joi, con gap nhitu bitn ding.
+0.212	0.807	0.301	nen di lam huong Iuong la tot nhit.
+0.268	0.783	0.524	Ngoai ra, cung minh phi Hoa Ki nhip cung phu the, lay
+0.212	0.762	0.580	tuong: menh tgo quin thic ngubi phoi ngiu, gitre vo chong de xay
+0.212	0.740	0.580	ra tranh chip cai vi. Neu gap cung phu the c Hoa Ki ［nam sinh］ lai
+0.212	0.650	0.576	nhung do nguci phdi ngiu Iiy nhu （tu Hon Lac） khac cuong （Ki.
+0.212	0.628	0.580	vin doi xir tdt voi menh tao, khitin ban thin menh tgo tur cam thiy co
+0.212	0.607	0.212	Ii voi nguci phoi nghu.
+0.271	0.587	0.052	Hoi：
+0.271	0.563	0.517	Xem tr hba ［nim sinh］ thi lty cung n6 ton tha lam trong tam，
+0.212	0.542	0.580	con tir hoa phi cung （phi hon） vh tir hoa van han thi lly cung no
+0.212	0.517	0.442	chifu hay xung lim chi, khong biet co ding khong？
+0.271	0.498	0.082	Tra 10i：
+0.268	0.473	0.524	Khim Thien mon nhiin menh vifc ding "t hoe tam dich" de
+0.208	0.450	0.584	Iusn dodn mot cach chinh the; dieim quan trong I xem "chch” vi
+0.212	0.428	0.580	xem hinh han, phai phan biet ro rang, moi co the lujn dodn dugc cat
+0.212	0.405	0.580	hung hoa phic. Cho khong phai chi la "xem ti h6a ［nam sinh） tbi
+0.212	0.382	0.576	Isy cung no ton thi lam trong tim, con tur hda phi cung vi t hoa vin
+0.212	0.358	0.387	han thi lay cung no chifu hay xung lim chi".
+0.271	0.337	0.517	Nguyin the luan dodn cia Khim Thien mon khong c gi
+0.212	0.317	0.584	huytn bi kh6 hieu, ma trong tim la nim & cha tom ban "thien dja
+0.219	0.293	0.569	ahain" hop nhat, nguyen cuc thubc "thien"， doi van ban thuoc
+0.216	0.272	0.572	"dia"， luru nien ban thuoc "nhan". Dai van, luru nien, luu nguyet.
+0.212	0.250	0.580	lus nien, luru nguyft, luu nhat caing diu la tam bin "thien dio
+0.212	0.228	0.580	nhan" hop nhat. "Thien" va "dia" Ia cau tao thanh t nhitn, doi
+0.216	0.203	0.569	ngubi song trong "thien dio”. "thien dio" co the ing nghiem & bar
+0.219	0.182	0.569	menh, neu chi c6 mot minh "thien" cung khing duroc, cho nen
+0.216	0.158	0.576	"thien" phai hop nhiit vdi "nhan"， tirc la tim su visc & trong vit
+0.216	0.138	0.576	（tim thoi gian ing nghifm cat hung）： cn "dia" thi chia van suz.

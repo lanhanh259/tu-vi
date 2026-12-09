@@ -1,0 +1,37 @@
+0.209	0.937	0.641	Thien Luong an menh & hai cung Ti hoac Ngo, rat ki qua 10
+0.131	0.915	0.717	tai nang, tu cao tur dai, tiay y phe binh hay chi trich nguoi khac; neu
+0.133	0.892	0.717	gap sat tinh hoac gip to hap tinh he cia sao loc, thi nhat dinh se gay
+0.133	0.870	0.717	nhieu oan han ma bi bao thi, tinh huong kha nhat cing chi ve quan
+0.133	0.847	0.717	he voi moi nguoi rat kem. Chi co tnurong hop, neu co cac sao cat tu
+0.133	0.826	0.717	hoi d cung menh nhu Vin Xuong hoac Van Khic, va Thien Tai dong
+0.133	0.803	0.717	do: lai gip them cac sao cat nhu Ta Phu, Hiru Bat, Thien Khoi, Thien
+0.133	0.781	0.717	Viet, Tam Thai, Bat Toa, An Quang, Thien Quy, Thien Phic, Thien
+0.133	0.758	0.717	Quan o tam phuong ti chinh, thi chu ve lam quan thanh liem, kinh
+0.136	0.735	0.717	doanh lam an thanh that,ma con dugc nguoi trong vong. lic phe
+0.133	0.714	0.464	binh chi trich moi khong bi oan han bao thi.
+0.207	0.669	0.501	•Thien Luong dfc toa d hai cung Siru hay Mii
+0.211	0.647	0.641	Thien Lurong doc toa d hai cung Siru hay Mui, doi cung la Thien
+0.133	0.624	0.719	Co, con co Thai Am, Thai Duong hoi hop. Ket cau tinh he kieu nay, nen
+0.133	0.602	0.719	la "Nhat Nguyet tinh minh”（Nhat Nguyet deu sang）， ma khong nen la
+0.131	0.580	0.725	"Nhat Nguyet vo quang" （Nhat Nguyet deu khong co anh sang）， Ngudri
+0.133	0.558	0.719	an menh & cung Siru, gap Thai Duong cia cung Ti va Thai Am cia
+0.133	0.535	0.719	cung DAu, Nhat Nguyet deu d cung vugng la "Nhat Nguyet tinh
+0.133	0.512	0.719	minh, neu lai gap Thai Am va Thai Durong Hoa L6c, Hba Quyin, Hoa
+0.133	0.490	0.719	Khoa thi chi va nguoi nay co dia vi xa hoi rat cao; nhumg cing khong
+0.133	0.467	0.721	nen gip cac sao sal, ki dong do hoic xung chieu, chi vE thurong va co
+0.133	0.445	0.544	xay ra chuyen thi phi, gay oan han va ngam bi ton hai.
+0.214	0.423	0.641	An menh d cung Muti, gip Thai Durong cia cung Hai, va Thai
+0.136	0.400	0.710	Am cia cung Mao, deu la cung lac ham, la "Nhat Nguyet vo quang"
+0.136	0.378	0.717	tuy gap Hoa Loc, Hoa Quyen, Hoa Khoa, va sao cat, nhumg dia vi
+0.133	0.355	0.719	cing khong bang nguori an menh o cung Siru. Gip them cac sao sat，
+0.133	0.334	0.717	ki va sao ac, cing khong the co guong xuat dau lo dien, hoac phe
+0.133	0.311	0.719	binh chi trich ngudi khac qua mirc, neu khong se kh6 tranh thi phi，
+0.133	0.289	0.632	va ngam bi ton hei, roi lai phai hao phi tam luc de giai quyet.
+0.211	0.266	0.639	Cho nen nguoi an menh d cung Siru, neu gip Van Xuong
+0.135	0.244	0.715	Van Khic, Thien Khoi, Thien Vift, Ta Phu, Hiru Bat, co the lam cong
+0.133	0.222	0.717	tac tur phap, kifm toan, giam sat; neu an menh G cung Mui, thi nen
+0.133	0.199	0.536	lam cong tac van hoa giao duc hoac cong tac xa hoi.
+0.211	0.178	0.639	Neu Thien Lurong co Kinh Duong, Thien Hinh cing den, thi
+0.133	0.156	0.616	co the tro thanh bac si ngoai khoa, phy khoa hoic nhi khoa.
+0.136	0.112	0.230	KHAM THIEN GIAM BI CAP
+0.803	0.108	0.041	237

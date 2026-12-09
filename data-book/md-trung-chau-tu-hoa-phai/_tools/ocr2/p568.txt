@@ -1,0 +1,33 @@
+0.305	0.919	0.162	bảo trì xe hơi, máy móc nhỏ.
+0.346	0.897	0.349	- Ứng ở cơ thể con người: Gần cốt, tinh thân, hệ thần kinh,
+0.308	0.875	0.387	tay, ngón chân, lông tóc; bệnh đau nhức, mất ngủ, thân kinh suy
+0.305	0.854	0.144	nhược, hao tốn tinh thân.
+0.349	0.832	0.177	- Hoa có, cây kiếng lùn, bonsai.
+0.349	0.788	0.108	5.2.3. Thái Dương
+0.346	0.746	0.346	Ngũ hành thuộc Binh hỏa, quang minh lỗi lạc, độ lượng, bao
+0.308	0.724	0.075	dung, bác di.
+0.346	0.702	0.349	- Mặt trời chiếu khắp noi, chủ về quang mính, bác ái, không
+0.305	0.682	0.151	có tư tâm, chủ về chính trị.
+0.346	0.638	0.346	- Mậu dịch, điện thoại, fax, tin tức, video, tivi, máy vi tính,
+0.308	0.614	0.079	mons unerner
+0.346	0.596	0.346	- Đại biểu cho nguồn năng lượng, điện lực, trạm biến điện,
+0.305	0.574	0.274	thiết bị điện khí loại lón, dâu khí, môto, động co.
+0.344	0.551	0.351	- Ứng ở co thể con người: Chủ về đâu, tạng tâm "chú tế trong
+0.308	0.527	0.385	cơ thể, mắt "quang minh", đau đâu, hoa mắt, choáng, bệnh tim,
+0.305	0.505	0.295	huyết áp, trùng phong, nghên mạch, bệnh tim mạch.
+0.346	0.485	0.141	- Chủ về cha, chông. con.
+0.349	0.443	0.090	5.2.4. Vũ Khúe
+0.349	0.399	0.344	Ngũ hành thuộc Tân kim, sao "chính tài", chủ về "tài bạch".
+0.308	0.376	0.387	cương nghị, chỉnh trục, chủ quan, sao cô quả (cương thì cô quả)
+0.308	0.359	0.146	MS N 2 đ cương tắc cô qua).
+0.346	0.335	0.349	- Thích gặp Tham Lang là sao "thiên tài" (tiên thu nhập
+0.308	0.313	0.385	không thường xuyên), ở đỡi cung Thin hoặc Tuất ưu hơn là đông
+0.308	0.291	0.385	cung ở Sửu hoặc Mùi. Vũ Khúc. Tham Lang nhập cung mệnh thích
+0.308	0.268	0.187	hợp với người làm ăn siêng năng.
+0.349	0.244	0.344	- Đại biếu cho ngăn hàng, nghề kinh đoanh tiên tệ, chế phẩm
+0.308	0.224	0.385	văng bạc, tiên giấy, tiên kim loại, tố thu mua, kể toán, nhân viên thu
+0.305	0.200	0.195	ngân, nơi thu thuế hay quyên góp.
+0.346	0.180	0.346	- Có thể kinh doanh ngành công nghiệp kim loại nhẹ và nặng
+0.307	0.160	0.051	hỗn hợp
+0.308	0.109	0.021	568
+0.495	0.113	0.197	TRUNG CHÂU TỪ VI ĐẢU SỐ - TỪ HÓA PHẢI

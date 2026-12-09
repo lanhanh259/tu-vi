@@ -1,0 +1,58 @@
+0.207	0.938	0.142	-Dich nghia：
+0.211	0.915	0.585	Vi Khuic, That Sat hoi Kinh Duong,vi tiEn ma cam dao.
+0.207	0.894	0.118	-Chi giai：
+0.209	0.871	0.649	"Vi Khic, That Sar" & hai cung Mao hoac Dau, cd Hoa Tinh，
+0.131	0.848	0.704	Linh Tinh dong d6, cung tam phurong la Kinh Durong. （Xem hinh 177）
+0.135	0.808	0.078	TAI BACH
+0.287	0.809	0.088	T TENG
+0.452	0.808	0.123	NGOPHU THE
+0.634	0.806	0.140	MU HUYNH DE
+0.797	0.807	0.057	THAN
+0.133	0.794	0.146	Liem Trinh hdm （L6c）
+0.316	0.796	0.111	Cr MEn vmg
+0.501	0.796	0.125	Thitn Tubng nhan
+0.682	0.794	0.127	Thien Bbng nug
+0.135	0.783	0.109	Tham Lang hdm
+0.684	0.783	0.117	ThiEn Luong ham
+0.136	0.773	0.074	Di Khong
+0.265	0.737	0.400	THIN Sinh git Ngo.ngay 9. thang, nam Giap NBo
+0.680	0.738	0.060	MENH
+0.815	0.737	0.039	DAU
+0.133	0.727	0.099	ThaiAm mhin
+0.682	0.726	0.152	Yo Khdc namg （Khoa）
+0.682	0.714	0.097	Thht Sat nhan
+0.682	0.703	0.072	Linh Tinh
+0.384	0.679	0.226	Chi ve vi tien macim dao
+0.133	0.671	0.076	THIEN DI
+0.263	0.671	0.043	MAO
+0.688	0.670	0.068	PHV MAU
+0.801	0.669	0.051	TUAT
+0.133	0.659	0.103	Thite Phi binh
+0.690	0.659	0.099	Thli Duong han
+0.133	0.644	0.080	Kinh Duomg
+0.133	0.601	0.085	GIAO HO
+0.269	0.601	0.041	DAN
+0.306	0.600	0.099	SVNGHIEP
+0.651	0.602	0.119	TIPHUCDUC
+0.817	0.602	0.039	HOI
+0.316	0.589	0.076	Ti Vimieu
+0.316	0.576	0.166	Pba Quls raomg （Quyen）
+0.316	0.563	0.041	pt La
+0.452	0.526	0.082	H.177
+0.205	0.483	0.161	- Nguyen vin：
+0.209	0.461	0.287	武破贪狼居子位，投河溺水，
+0.207	0.439	0.456	Vi Pha Tham Lang cu Tiwi, dau hi nich thily.
+0.203	0.415	0.146	-Dich nghia：
+0.207	0.396	0.643	Vi Khic, Pha Quan, Tham Lang cung Ti, nhay song traim minh.
+0.203	0.369	0.121	-Chi giai：
+0.205	0.349	0.657	“Vi Khic, Thien Phi" & cung Ti den vin han Pha Quan
+0.129	0.326	0.732	Tham Lang tuong hfi, nguyin cuc da co cac sao sat, ki, con Bip ther
+0.131	0.302	0.337	cac sao sat, ki mdi umg nghiem.
+0.205	0.256	0.162	-Nguyen van：
+0.211	0.235	0.285	武曲 煞会擎羊，因财持刀、
+0.209	0.212	0.510	Vi Khic Kiep Sat hoi Kinh Diong, nhan tai tri dao.
+0.203	0.187	0.150	- Dich nghia：
+0.207	0.167	0.596	Vi Khic, Kiep Sat hoi Kinh Duong, vi titn ma cim dao.
+0.202	0.143	0.128	-Chi giai：
+0.476	0.109	0.384	TRUNG CHAU TU VI BAU SO -TAM HOP PHA
+0.131	0.097	0.041	532

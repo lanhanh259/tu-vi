@@ -1,0 +1,31 @@
+0.346	0.918	0.210	Liem Trinh, Thien Tuong tho menk：
+0.346	0.897	0.349	- Uu ditm: Hai hudc, ua dis gion, da thi da nghe, gioi lip kf
+0.305	0.874	0.041	hoach.
+0.346	0.854	0.349	• Khuyet difm: HVu thing, da nghi, ua mgo hieim, khong
+0.308	0.832	0.062	thuc dung.
+0.349	0.790	0.182	Liem Trinh, That Sit thi menh：
+0.346	0.769	0.346	• Uu dim: The manb gibi giang. co khd nang laim vits dbc
+0.305	0.747	0.182	15p. gibi phan tich, Ihp kE'hoech
+0.346	0.726	0.346	• Khuytt difm: Hay thay dsi bat thuong, c6 chiip, da nghi，
+0.308	0.704	0.146	qud ning tam E phong ve.
+0.346	0.660	0.192	Liem Trinh, Ph& Quin tha menk|
+0.346	0.638	0.349	• Uu difm: Co sAng kifh, co tinh thiin canh tranh, co nang luc
+0.308	0.618	0.049	chu dao.
+0.346	0.596	0.346	• Khuyet difim: Thitu tinh dto dail, phich W5i, thich ra oal, hay
+0.308	0.572	0.187	thay dot, qud xem trong "chi tor.
+0.346	0.530	0.197	2.1.6. Xem tinh khi tir cung mreh
+0.349	0.488	0.344	Ai se co quan he hon nhin clng thing? Ai nhiy vio tinh yeu
+0.308	0.466	0.385	bst chaip hju qud? Bann hifu vf bin thin minh duye bao nhieu? Lim
+0.308	0.443	0.385	so0 biet duoe ch tinh cia ngubi yeu, ngubi nhd, dong su. ben be？
+0.305	0.423	0.387	Tinh difu khic rhau se c6 himy khbc nhau. Trong minh vin, mbi
+0.305	0.401	0.387	mft sao cia Tir Vi DSu S5 dfu c6 bin sle ritng cia no, ngodi ra, cic
+0.305	0.377	0.390	nhin t6 nhur th hda, cit tinh, hung tinh se anh huing din tinh trang
+0.305	0.357	0.387	toe xfiu, va tinh chat cie cung vi cing se lam cho tinh difu ting manh
+0.305	0.335	0.387	hose giam yeu. Tri minh mbi co thf nim vimg van, trong tiet nay
+0.308	0.313	0.385	ching toi ding phuong thic gian di de gibi thich tinh chat cia cic
+0.308	0.291	0.385	sa0 trong cung menh, de ban co the bitt duryx ch tinh cia bin thin，
+0.308	0.269	0.097	nguii yeu, v.w...
+0.349	0.226	0.200	Tir Vi hay tinh he Tie Vi thi meni
+0.349	0.205	0.344	Rit chu quan, ning chi nghia anh hing ci nhan; ho se t6 ro
+0.308	0.182	0.387	thai do khong chiu dung, khing nhin nai dai voi nguoi ho khing
+0.308	0.160	0.385	thich hay su vikc ho khing muGn iam. Ho con co the manh chi dpo

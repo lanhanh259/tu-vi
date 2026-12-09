@@ -1,0 +1,31 @@
+0.222	0.939	0.136	（2） Thien Ca
+0.221	0.920	0.637	Thien Co thi cung tet Ach, thong thudmng chi ve henh Ran.
+0.145	0.899	0.711	benh tui mat: hofc lic nhi hl nhifu nan Iat tat benh. de mdc benh
+0.143	0.876	0.715	kinh phong （"phong” thuoc mOc, nen Thien Ca con chi ve kinh
+0.142	0.850	0.086	Phong）.
+0.217	0.832	0.642	Cian mat mdc benh, bifu hien Ih can khl vugng lam dau da
+0.139	0.808	0.719	day: ran vuong ni hu lam chn co nang hAp thu dinh duing hoat dong
+0.139	0.786	0.717	kem; hofc chi ve can durong thuong khang, xuat hien chimg dAu
+0.137	0.764	0.721	choang mat hoe; no menh thi chu ve khinh nguyet kh6 lt, day la vi
+0.138	0.740	0.187	am phan hao t6n.
+0.215	0.719	0.643	Na menh co Thien Co thi cung tat Ach, Iai cd Thai Am, Hing
+0.139	0.696	0.721	Loan Thien Hl, Ham Tri, Thien Dieu d6ng d6, chi ve kinh nguyer
+0.137	0.674	0.725	khfng difu hts, dau bung kinh, holc benh kin d tir cung nhu tir
+0.138	0.650	0.138	cung, bi lech.
+0.213	0.629	0.647	Thien Co co Kinh Duong. Thien Hinh, Dal Hao d6ng do, chu
+0.138	0.608	0.251	vE clin phai phlu thuht.
+0.214	0.584	0.649	Thien Co neu hoi hgp vdi cac sao thuoc thiy nhu Thai Am.
+0.136	0.560	0.727	Thien Dong Van Khic, HOu BAt, Hda Kl, Thlen Dleu, HOng Lomn，
+0.135	0.539	0.729	Thien Hl thi goi la "Me nuong chieu que thi con hu" （mlu tir digt hir）.
+0.136	0.514	0.727	mGc duoc thiy ainh thhl qus, tral lal se chu ve mGc bi benh, co the
+0.136	0.493	0.727	brh hubng den rGi loan he noi tet, hoac nhier d6c, thaip hba, benh ve
+0.133	0.469	0.470	Man cOl ve mit benh lI deu do am hu galy ra.
+0.209	0.447	0.655	Thien Ca vk Cu Mon ddng do. la berh can moc khdc tithd，
+0.133	0.424	0.731	bilfu hien Ia can khl uat thdng, holc trurong vi day hol: Bep sat tinh，
+0.131	0.402	0.734	Thlen Hu, Am Sht tinh, thi chi ve berih &m thu". Neu cac eno sAt, ki，
+0.131	0.378	0.719	hinh, hao cung chiei hokc dong de. thlco kha nang ung thu de day.
+0.213	0.358	0.654	Thien Co va Thien Luomg dong do, cong Ia moc khdc ti thd，
+0.129	0.335	0.736	chu ve vi thu nep khong difu hba, rol len tleu hde: Bep Kinh
+0.129	0.310	0.735	Duong Da La. thi thaip hba thwong cAn （thhip hba lam hel 8an）： lei
+0.127	0.252	0.271	19Mol bogl benh nhet rkt.kho wri
+0.476	0.220	0.388	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

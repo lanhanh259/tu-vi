@@ -1,0 +1,63 @@
+0.207	0.933	0.649	Hoa Quyen thu menh, thong thuong la chi vE nam quyen
+0.133	0.911	0.725	binh, nhumg neu gap sat dieu, trai lai se co chirc ma khong cd quyen.
+0.133	0.890	0.723	Hoa Khoa thu menh, thong thurong la chi vE co danh tieng mot cach
+0.131	0.866	0.727	thuc chat, nhung neu gap sat dieu, trai lei se chi vE nguoi nay chi
+0.131	0.846	0.671	trom hur danh. Chonen "Tam ki gia hoi cach" chang dE toan mi.
+0.203	0.823	0.654	Thoi xura xem trong si hoan, coi thuong nong thuong cho nen
+0.129	0.801	0.727	"Tam ki gia hoi cach" deu vi li do co the ra lam quan ma duroc vinh hoa
+0.131	0.777	0.727	phii quy, con trong xi hoi hien dai thi"Tam ki gia hoi cach" cing co the
+0.129	0.754	0.630	la dau nao tap doan tai chinh, khong nhat dinh phai lam quan.
+0.137	0.713	0.083	HUYNH DE
+0.273	0.715	0.023	TI
+0.316	0.714	0.052	MENH！
+0.439	0.714	0.037	NGO
+0.501	0.713	0.078	PHU MAU
+0.628	0.714	0.037	MUI
+0.686	0.713	0.084	PHUC DUC
+0.799	0.712	0.045	THAN
+0.137	0.701	0.084	Cy Mln bimh
+0.316	0.701	0.150	LIem Trinh blnh （Loc）
+0.503	0.701	0.129	Thitn Luomg vuong
+0.686	0.701	0.092	Thlt Sit mieu
+0.318	0.690	0.130	Thiln Tutng wrmg
+0.144	0.645	0.060	PHUTHE
+0.253	0.647	0.043	THIN
+0.314	0.643	0.179	Ngudi sinh nam Giap
+0.684	0.644	0.107	DIEN TRACH
+0.795	0.642	0.049	DAU
+0.144	0.634	0.099	Tham Lang mifu
+0.684	0.632	0.115	ThiEn Ding binh
+0.316	0.615	0.349	“Tam ki gia hoi cach" rat ua cung mfnh
+0.316	0.599	0.277	c6 H6a Lfc, lgi hpi Quyen, Khoa
+0.135	0.576	0.056	TUNG
+0.253	0.576	0.041	MAO
+0.690	0.574	0.080	SU NGHIEP
+0.789	0.575	0.057	TUAT
+0.140	0.563	0.084	ThAl Am ham
+0.692	0.563	0.131	Va Khie mieu （Khoa
+0.135	0.507	0.078	TAIBACH
+0.253	0.506	0.039	DAN
+0.314	0.506	0.076	TAT ACH
+0.441	0.507	0.037	sU
+0.501	0.507	0.072	THIEN DI
+0.137	0.494	0.072	Ti Vimbu
+0.314	0.493	0.097	Thien Ce hdm
+0.505	0.499	0.152	Ph Outg mreu（Ouyen
+0.684	0.506	0.091	GIAO HGU
+0.142	0.481	0.092	Thita Pai mieu
+0.142	0.469	0.047	Loe Tbn
+0.454	0.430	0.068	H.73
+0.197	0.387	0.308	-Phi Tuong trieu vien cach
+0.199	0.365	0.659	"Phi Tuong trifu vien cach"， hirc hai sao Thien Phi, Thien
+0.127	0.342	0.733	Tuong hoi chieu cung menh. Them vao do, cung menh cu Ngo.
+0.131	0.320	0.727	Thien Phi cu Tuat, Thien Tuong cur Dain, la lay ket cau "Phi Tuong
+0.129	0.296	0.382	trieu vien" （Xem hinh 74）. C6 ca noi：
+0.203	0.275	0.175	命宫府相得俱送，
+0.205	0.251	0.173	无煞身当侍圣君，
+0.205	0.229	0.173	富貴双全人景仰，
+0.203	0.207	0.164	巍巍显业滿乾坤
+0.201	0.184	0.109	Phien am：
+0.201	0.160	0.384	MEnh cung Phi Tubng aic cau phing，
+0.203	0.137	0.335	Va sdt than duong thi thinh quin，
+0.131	0.094	0.035	408
+0.468	0.098	0.391	TRUNG CHAU TU VI BAU SO -TAM HOP PHAI

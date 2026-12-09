@@ -1,0 +1,34 @@
+0.213	0.939	0.154	-Nguyen vin：
+0.220	0.916	0.226	昌曲玻军同宫，主水厄.
+0.218	0.895	0.446	Xurong Khiic Phi Quan dong cung, chi thiy ach.
+0.214	0.874	0.140	- Dich nghia：
+0.218	0.851	0.634	Van Xuong, Van Khic, Pha Quan d6ng cung, chi vE tai nan
+0.142	0.829	0.115	song nurdc.
+0.215	0.809	0.114	- Chi giai：
+0.218	0.786	0.240	Gip sat tinh moi ding：
+0.213	0.741	0.154	- Nguyen vin：
+0.220	0.720	0.205	文昌贪狼，政事颠倒.
+0.218	0.698	0.396	Vin Xucong, Tham Lang, chinh sue dien dio.
+0.213	0.677	0.142	- Dich nghia：
+0.216	0.653	0.450	Vin Xuong, Tham Lang, lam vifc dien dao.
+0.214	0.631	0.113	• Chu giai：
+0.216	0.609	0.534	Van Khiic Hoa Khoa, Van Xuong Hba Ki moi ding.
+0.213	0.565	0.156	- Nguyen vin：
+0.220	0.544	0.170	文昌巨门多丧志.
+0.218	0.520	0.300	Vin Xuong Cu Mon da ting chi.
+0.214	0.499	0.140	- Dich nghia：
+0.216	0.477	0.427	Van Xuong, Cur M6n phan nhieu that chi.
+0.214	0.454	0.113	- Chi giai：
+0.216	0.432	0.224	Gidng chi giai trudc.
+0.211	0.388	0.156	-Nguyan vian：
+0.218	0.368	0.320	昌曲临于丑未.时逢卯面近天颜.
+0.214	0.345	0.598	Xuong Khic lam wu Sinu ui, thoi phing Mio Dau can thifn nhan.
+0.211	0.323	0.140	- Dich nghia：
+0.216	0.301	0.634	Van Xuong, Vin Khic den hai cung Siru hoic Mui. Lic gip
+0.140	0.278	0.501	cung han Mao hay Dau, chi vE than can voi vua.
+0.211	0.257	0.115	-Chi giai：
+0.211	0.235	0.637	Menh d cung Sinu, van han la cung Dau; menh & cung Mii，
+0.136	0.214	0.713	van han la cung Mao. Nguyen cyc va van han dfu cin duroc cat hoa.
+0.140	0.190	0.345	Chi ve c6 the than can guy nhan.
+0.138	0.148	0.230	KHAM THIEN GIAM Bl CAP
+0.797	0.142	0.047	∞7

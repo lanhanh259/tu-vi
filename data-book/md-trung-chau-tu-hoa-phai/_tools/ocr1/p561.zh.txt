@@ -1,0 +1,30 @@
+0.275	0.918	0.509	（7） Nguoi cung phic dirc thay Hba Ki ［nam sinh］ thuong se
+0.212	0.898	0.576	c het sure thuc hien li turong: con ngudi "tu Hoa Ki" thi hay dit
+0.216	0.875	0.405	doan, co lic thay dinh d6n, dimg lai gita ching.
+0.268	0.853	0.520	（8） Khong the lay cich phan chia nguoi tot va nguci xiiu de
+0.212	0.832	0.576	Iuan giai truong hop cung phic dic thiy Hoa Ki ［nim sinhj, ma ho
+0.212	0.808	0.576	Ia nguoi hay lo, lao tam, nang tam li phong ve, thuing lo lang minh
+0.212	0.787	0.576	tao tic khong thoa dang khitn bin than chiu thiet, cho nen hanh vi
+0.216	0.763	0.569	bicu hien thuring thurong chi cau duocyin an, it thiy co khi chat phi
+0.216	0.743	0.565	thuring. Con ngubi "tu Hoa Ki" lic gip chuyin thi hay triin trainh
+0.216	0.720	0.193	thieu tinh phan khing.
+0.275	0.698	0.509	（9） Lic cung phic dirc o6 Hoa Ki［nam sinh］ loi thay Hoa K
+0.216	0.678	0.569	（dai vanl bay vio, si co y niim yim the, chan song, thim chi c the
+0.216	0.655	0.569	tu sit （theo thoing ke cua cac nhi Dllu S5 hien dai, hifn tuong niy
+0.216	0.632	0.569	xiy ra o sd nguoi nghien logi mo tdy toing hop voi tan suit khh cao）.，
+0.216	0.612	0.572	Lic Hoa Ki ［nam sinhl loi tu H6a Ki, Ia rat di nay sinh g niem ytm
+0.216	0.588	0.572	the, chin sding, thuong si thi hifn bing hanh dong thuc tt, cho nin
+0.216	0.565	0.572	nguci cd cach cuc niy, lic xult hien khuynh hurdng au silu, can phai
+0.216	0.545	0.572	din benh vian khoa tam thin df chaa tri kip thoi, tranh xay ro
+0.216	0.520	0.156	chuyen dang tied
+0.275	0.478	0.257	6.4.12. Cung phy miu tyr hoa
+0.271	0.433	0.517	Truong hop Hoa Loc （nim sink） o cung phu miu la g tuong
+0.216	0.410	0.572	cha me sding vsi nhau hoa hop, cing chi vit cha me la ngui giau
+0.219	0.323	0.569	cia ment tao cb chi hubng （cung vi khi s6 cia cung tie na）； cung phu
+0.216	0.303	0.576	mhu c Hoa Khoa ［nam sinh］ la co gia gito, song than ta nguoi van
+0.216	0.282	0.572	nhai. co hoc, menh tao co hoc Juc cao, vi cung phu mlu lh cung vi
+0.219	0.258	0.565	quang mninh, chi vi cong danbh: truong hop cung phu miu c6 Hba Ki
+0.219	0.237	0.565	Inam sinhl, ta g tuong: trong tinh thin gian dinh da co su va cham，
+0.216	0.213	0.572	quan he cia song thin yeu thuong oin han rat roi rim, phitn phirc.
+0.216	0.192	0.572	ma menh tao cing duoc di truyen the chat kem, luic gisn dir hay
+0.216	0.172	0.178	buong loi kh&cbac.

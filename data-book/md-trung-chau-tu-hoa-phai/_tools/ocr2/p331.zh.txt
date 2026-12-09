@@ -1,0 +1,36 @@
+0.308	0.919	0.387	thuing cung cap cho nhing ngubi xung quanh su aim ap va do sing
+0.308	0.899	0.387	do d6 mau nguii nay co quan hf giao lE rait tst. Thai Duong la tu
+0.305	0.879	0.390	phat saing, nen hinh vi bifu hifn cia ho phin nhieu co thE phat tin
+0.308	0.857	0.390	ve tur tin mot cach tu nhien, ho cin bitt cach phai bieu hifn nhur the
+0.305	0.835	0.390	nbo de chitim sy tin nhifm noi ngubi khic. Vi vay, duong nhien
+0.305	0.813	0.279	trong tinh cim, ngubi theo dusi hp cing khong it
+0.346	0.791	0.349	Thai Duong Ih hos trin trotl, cin Litm Trinh la hoa o nhin
+0.305	0.771	0.390	gian. Thai Duong Ia chinh tinh thube hoa duong cuong （ttire Binh
+0.305	0.751	0.390	hoa）， Litm Trinh Ia chinh tinh thube hba Sm nhu （tire Dinh hoa）， vi
+0.308	0.727	0.385	bin thin Lifm Trinh cin c6 tinh mos （At mbe）， do do hoa cia Litm
+0.308	0.705	0.387	Frinh la nhien lieu, co ning iuong dot chiy mot thos gian dal, dong
+0.305	0.685	0.390	thoi vi co moe ma hoa titfp tuc sinh ra. Tuy khong choi loi nhu Thal
+0.305	0.663	0.390	Duong, nhung nho viy mi no bifu hitn duoc sw thay d5i vE tu
+0.305	0.641	0.390	tubng, nhin tlm, vi co li suy nghi sing tao chi moi. Vi vay. ngvbil
+0.308	0.620	0.387	c6 Litm Trinh toa thd cung menh, ve dinh nghia, tire doi voi clc
+0.305	0.598	0.387	hanh vi tao taic, caich suy nghi, thao the chinh tri, khi chat vin nghe，
+0.305	0.577	0.390	khi naing thien phd.. cia cbe logi ngubi tren doi, bin thin ho deu del
+0.308	0.556	0.385	co su hifu biet hodn chinh. Vi la hoa, c6 dlc tinh bdie len, vi vay Liem
+0.308	0.534	0.387	Trinh co thien phd dlc biet. co the vuon len trong bat cur quin the
+0.305	0.512	0.387	nbo. cho dein ning Iuc xir li ckc tinh huding giao sE. Do do c6 thur noi，
+0.305	0.490	0.387	Liem Trinh co tinh chit cia ngwbi trong chinh giot, co the siep cin
+0.305	0.468	0.387	quan truing, lh vi li nay. Mibc va hia tuong sinh, do d6 Lifm Trinh
+0.305	0.446	0.387	thich dic toa trong cung, dE dinh hinh tinh cach va nang Iuc thuin
+0.305	0.424	0.387	ady cia no. Thong thubne, Likm Trinh dbe toa co thien phi ve vin
+0.305	0.402	0.387	hoc, triet hoc, co lic cing thich ofp xic nhing su vat len quan din
+0.303	0.382	0.390	nghe thust, mi hoc. Nho doe toa, mfi co tinh chst cia cach cuc "Litm
+0.305	0.360	0.387	Trinh thanh bach"， tirc chuyin tam ning bin than len, holc sing to
+0.303	0.340	0.390	ra difu c6 ich cho vin trinh cule dot. NEs them vio cac phu tinh
+0.305	0.318	0.387	khac, bat ke la thube tinh kim nhu Vin Xuong, thufe tinh thiy nhu
+0.303	0.296	0.390	Van Khic, Hiru Bat, hole thupe tinh th6 nhu Ta Phu, deu se anh
+0.303	0.274	0.390	huing den tinh chat mf hba tuong sinh vin co. Nbi mot cich
+0.305	0.253	0.387	nghiem khac, chc truing hop Liem Trinh bi anh hurong deu hgi nhieu
+0.303	0.231	0.390	hom Iot: nhat la bi anh hiuring aia Ta Phu thufe tinh tha, doi voi mix
+0.303	0.207	0.390	va hoa deu khong co Ioi, con phs hogi strc chuyen chd cia hoa. Vil
+0.303	0.187	0.390	viay Liem Trinh khing nin thay Ta Phu: nhumg nttu ding cung vGil
+0.305	0.167	0.385	cac phu tinh nhu Hoa Tinh, Linh Tinh, thi the cia hoa cang kich ligt，

@@ -1,0 +1,31 @@
+0.346	0.918	0.210	1.8.10. Cung dien trach lip thai cye
+0.346	0.872	0.105	•Cung din trach
+0.349	0.852	0.346	Xem sinh hoet nha o, kho chira, su doi dai cia luc thin, gia
+0.308	0.828	0.090	van va gia ghho.
+0.349	0.808	0.344	Ding de xem vE sinh hogt nha 6, kho chira, tinh trang d6i dai
+0.308	0.786	0.305	giia luc thin. gia vin va gin gibor xem vE duong tradh.
+0.346	0.742	0.346	• Cung vi huynh df cia cung din trach Ibp thai cvc lh cung
+0.308	0.721	0.059	phuc auc
+0.346	0.699	0.346	Xemn hodn cinh sinh hoot vE gih va tinh hinh tho yeu: tinh
+0.308	0.678	0.385	trang tot xiu cin phli phei hop tinh cia sao vi cung vi dija chi val
+0.305	0.657	0.162	hien tuong tr hoe lien quan
+0.346	0.613	0.349	• Cung vi phu the cia cung dkn trach Lap thai cuc la cung
+0.308	0.591	0.056	phu mau
+0.349	0.571	0.344	Ding dE quan sft gia the vi. xult thin cia ngubi phdi ngiu，
+0.308	0.549	0.385	cang co the ding de xem tinh hinh tai odn, bat ding sin Ben can dEn
+0.308	0.529	0.100	nguoi phainghu.
+0.346	0.483	0.346	•Cung vi tie nir cia cuing din trach Ihp thai ovc la cung
+0.308	0.463	0.038	menk
+0.349	0.441	0.346	Ding df xem tinh hinh phin nhinh cia gia dinh. Luin vE
+0.308	0.419	0.215	duong trach thi day la loi di trong rhi
+0.346	0.375	0.349	• Cung vi thi bach cia cung ditn trach Iip thai apc ih aung
+0.308	0.354	0.059	huynh de：
+0.346	0.333	0.346	Xemn ning Iue thi chinh cia gia dinh, gid tri bat dong sin. Xet
+0.308	0.310	0.385	o goe do cung ditn trach, cung huynh de la tifn mat. la "dong"， nirc
+0.308	0.288	0.387	la chi vE tien mat lunu ding: cin ndi vE nhi o, lh dgi bifu cho giuring
+0.308	0.266	0.177	cia vo chong, vi trf dst giuing
+0.346	0.222	0.349	• Cung vi tiat ach cia cung ditn trach Iip thai aurc la cung phu
+0.308	0.204	0.026	the：
+0.349	0.178	0.344	Xem tinh trang gia dinhy xem gia dinh co hanih phic hay
+0.310	0.160	0.382	khong. vi ngubi phbi npau lh chi the cia gia dinh （ditn trach）， chim
+0.672	0.108	0.018	65

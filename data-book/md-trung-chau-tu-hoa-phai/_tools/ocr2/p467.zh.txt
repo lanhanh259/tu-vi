@@ -1,0 +1,41 @@
+0.305	0.919	0.390	minh, khong duoe lujn chung chung, ma cin phai ciin thin quan sat
+0.305	0.899	0.300	cich phoi tri cia chc cung va anh huring cia van han.
+0.346	0.877	0.113	Lai luin giai tir phl
+0.492	0.877	0.203	thirc bai ban, ba sao That Sat, Pha
+0.308	0.855	0.154	Quan, Tham Lang trong tin
+0.487	0.855	0.208	n Ti Vi DEu S5, luon luon trang thai
+0.308	0.835	0.151	phoi tri la hinh tam gikc，
+0.485	0.835	0.208	：• phuong tam hop cia nhau. NEu
+0.305	0.813	0.318	ching ta ding o g6c d6 cung vi khi s5 de xem xet, thi ba
+0.308	0.791	0.144	cung vi khi s5 cia nhau，
+0.449	0.791	0.169	ding thoi anh huing Lin nha
+0.305	0.769	0.390	（trong ngobl） cia nhau. Trong tinh trang khong c nir hoa, hoie
+0.305	0.747	0.390	khong o cung mfnh. phbi nci lh ching o trong trang thhi thing bing：
+0.305	0.726	0.387	nhung khi mot trong ba sao ndy nhip cung mfnh, se khitin hinh tam
+0.305	0.705	0.387	gife nay huong gbe nhon vho cung menl Nic che dai vin co tir hou
+0.305	0.684	0.390	din ding. menh bin chuyfn ding thi trong tm cia tinh bin ba goc
+0.305	0.662	0.390	nay tst se theo do mni thay dsl, cing se tpo thinh bith dong trong
+0.308	0.640	0.387	menh vin, vi vay c5 nhin gol vin han gip ching Ih "Tric la tam
+0.308	0.618	0.387	han'"， nhung cat hung bifn ding vin cin phai quan sdt sdt tinh val
+0.308	0.598	0.387	cac cung tuong quan, co difu lujn gili diy la bude ngosc cia cufc
+0.308	0.576	0.156	doi cang khong phai la qus.
+0.346	0.552	0.349	Laiy tinh cia sao de phin tich, so di ba sao Sit Pha Tham co
+0.308	0.530	0.387	Iue xung kich manh nihur viy. thuce ra c6 lien quan nhin s5 tim li cia
+0.308	0.508	0.385	moi ch nhin. Tir Vi Diu S5 tren thuc vE lh mde loal triet hoc vin tas
+0.308	0.487	0.385	nhan sinh cia Doo gia. Ba sao Sit Phia Tham thpc ra la dai bifu cho
+0.305	0.465	0.387	tham sin si cia, nhin tinh liy Tham Lang Ih dai blfu cho "tham"，
+0.308	0.443	0.385	Phs Quin la dai bifu cho rsin'， con Thit Sit l dai bifu cho "si™； do
+0.308	0.421	0.385	46 Nic ba sao nay trong mfnh bin duoc khoi dlng, nhimg gi chc sac
+0.305	0.396	0.387	niy dai bitu duong nhin se xaly ra. Difu kien khoi ding ba sao nay
+0.308	0.375	0.387	la tir hoa, trong s5i ti hoa cia 10 thiin can, bdn than That Sht khong
+0.308	0.355	0.387	co tir hoa; Pha Quan chi ci H6a Loe, Hba Quyin: Tham Lang khing
+0.308	0.332	0.387	c6 Hoa Khos; nhung ba seo nily lh bifu li （trong ngoll） cia nhau，
+0.308	0.308	0.385	bat ctr ti hia cia mit sao nao cing se anh hubnig diin hai sao cin lal
+0.305	0.288	0.387	o cac cung tam hop, lam ching xay ra bitn ding, do d6 lam cho biein
+0.308	0.266	0.387	dong thay doi c6 tinh lien kat cia ba sao niy cang manh hom. Nhung
+0.308	0.244	0.385	tai sao ba sao nay khong co H6a Khoa? Neu cic ban nim vimng tac
+0.308	0.222	0.385	ding cia H6a Khoa thi co the bitt, H6a Khoa c6 g tupng b6 cinu sau
+0.308	0.200	0.387	khi su tinh xiy ra, hofc lh che giliu hay co hinh vi trang diem ba
+0.308	0.180	0.385	ngoii. Lay dic tinh cia bin thin ba sao niy de noil, chi vE gip
+0.308	0.160	0.387	chuyen se khiong quay dfu lpi b6 chu, mni la phii giui quyet ngay a
+0.667	0.111	0.021	467

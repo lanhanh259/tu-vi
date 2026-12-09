@@ -1,0 +1,33 @@
+0.203	0.937	0.649	Pha Quan doc toa, Hoa Loc o hai cung Thin hoac Tuat, ddi
+0.125	0.914	0.729	cung la "Ti Vi, Thien Tuong"： cung tai bach la That Sat gap sao lor.
+0.125	0.892	0.405	cung sy nghiep la Tham Lang Hoa Ki.
+0.203	0.871	0.651	Pha Quan & "Thien La, Dia Vong"，nen Iuc bieh dong thay
+0.127	0.849	0.727	doi hai it, cho nen cuoc doi turong doi 6n dinh, nhumg thuromg co bieu
+0.127	0.826	0.729	hien ganh vac cong vifc qua mirc, hoic kiem nhieu chirc vi. ding voi
+0.127	0.804	0.400	hien turong "ngudi gibi thi lam nhieu"
+0.205	0.781	0.653	Cung tai bach la That Sat gap sao l6c （b cung Ti con la "Lo
+0.127	0.759	0.400	tring diep"）， thu nhap tat phai nhieu.
+0.207	0.735	0.649	Khuyet difm cia tinh he nay la sau trung nien, phan nhieu
+0.127	0.712	0.731	deu thich hop tac voi nguoi khac de lam an, nhumg thuong thurong
+0.125	0.690	0.197	lai co ket qua xau.
+0.203	0.647	0.659	"Vi Khic, Pha Quan" dong do d hai cung Ti hoic Hpi. Pha
+0.127	0.623	0.735	Quan Hoa Loc, at se gap sat tinh; cung tai bach la " Liem Trinh, That
+0.127	0.600	0.733	Sar"，cing gap sat tinh; cung su nghiep Ia "Tir Vi, Tham Lang".ma
+0.127	0.576	0.437	Tham Lang Hoa Ki, lai cung gip sat tinh.
+0.205	0.555	0.657	Ba cung chi yeu deu gip sat tinh, tro thanh dieu ton thuong
+0.127	0.531	0.733	chi mang cia tinh he nay. do d6 cuic dbi gap nhieu trac tro. bien
+0.127	0.507	0.733	dong thay doi khong nhu li turimg. ma con thieu tro luc, khien vat va
+0.125	0.485	0.093	tham t.
+0.205	0.462	0.655	Cung tai bach qua khong on dinh, von lieng tien bac kh6ng
+0.127	0.439	0.733	di de chong do su nghiep. do do tang them ap Iuc va mat tinh than，
+0.127	0.415	0.733	hon nira, sau trung nien con xay ra nhieu tinh hubing roi ram, trkc
+0.127	0.394	0.517	tro, khieh cho doi ngudi co nhieu difu dang tiec.
+0.205	0.371	0.653	Nhumg Pha Quan Hoa Lac, di su nghiep trhc tro, van co the
+0.125	0.349	0.526	duy tri thu nhap, day la uru ditm aia tinh he nay.
+0.203	0.306	0.425	11. PHA QUAN （can Gihp Hba Quyfn）
+0.203	0.260	0.653	Pha Quan Hba Quytn khong bang Hoa Loc. Hoa LAc ob th@
+0.125	0.236	0.727	khien qus trinh thay dbi thufn lpri, co ket qud toi dep: nhumg hic Hbm
+0.127	0.212	0.554	QuyEn thi kh6ng the bao dim se tranh dugc thht bei.
+0.203	0.193	0.647	Sic thai dlc biet cia Pha Quan Hda Quyfn la d phuong din
+0.125	0.169	0.721	thanh the. Nhung thanh the lom cd luic chi cd the khith cho ngucn
+0.125	0.124	0.233	KHAM THIEN GIAN BI CAP

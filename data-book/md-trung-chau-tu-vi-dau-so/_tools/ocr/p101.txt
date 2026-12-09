@@ -1,0 +1,35 @@
+0.207	0.937	0.125	Dịch nghĩa:
+0.209	0.914	0.639	Tham Lang là sao thiện ác, nhập miếu tất cao to, ra khỏi
+0.131	0.894	0.323	khuôn viên nhất định làm càn.
+0.209	0.870	0.099	Chú giài:
+0.209	0.846	0.637	Tham Lang là người có tinh tình bất thường, yêu ghét vô
+0.133	0.825	0.717	định, có khi hay dùng kế đắc nhân tâm, có khi thì tính tình nóng vội
+0.133	0.802	0.715	mà xử sự khéo léo, khéo ăn khéo ở, có thể ban ơn huệ cho người
+0.136	0.780	0.359	khác, cho nên gọi là "sao thiện ác"
+0.485	0.780	0.363	. Khi Tham Lang ở cung hãm, hình
+0.133	0.757	0.717	dáng nhỏ mà giọng cao, lộ nhiều xương; nếu nhập miếu, thì cao to,
+0.133	0.735	0.306	hình dáng nở nang, đây đặn.
+0.213	0.690	0.142	Nguyên văn:
+0.218	0.668	0.318	E113*+ZW#A*4iåk
+0.214	0.645	0.528	Cự Môn nãi thị phi chi diệu, tại miếu đôn hậu ôn lương.
+0.215	0.620	0.124	Dịch nghĩa:
+0.213	0.599	0.641	Cự Môn là sao thị phi, ở cung miếu vượng thì đôn hậu hiền
+0.136	0.575	0.057	lành.
+0.216	0.552	0.099	Chú giải:
+0.215	0.531	0.641	Cự Môn nhập miếu, hình dáng mập mạp, thân người hơi cao;
+0.137	0.508	0.717	nếu ở cung lạc hãm, sẽ chủ về người gầy nhỏ. Người có Cự Môn thủ
+0.137	0.486	0.717	mệnh, lạc hãm, chủ về hay gây chuyện thị phi sau lưng, mà còn có
+0.139	0.464	0.716	tính đa nghi. Nhưng bất kể là nhập miếu hay lạc hãm, phần nhiều
+0.140	0.438	0.310	đều có khuôn mặt vuông dài.
+0.218	0.392	0.140	Nguyên văn:
+0.220	0.372	0.205	*****,***t.
+0.217	0.349	0.449	Thiên Tướng tinh thân, Thiên Lương ổn trọng.
+0.218	0.325	0.129	Dịch nghĩa:
+0.217	0.304	0.508	Thiên Tướng thân tinh, Thiên Lương vững vàng.
+0.220	0.279	0.099	Chú giải:
+0.217	0.261	0.639	Thiên Tướng chủ về người có tính tình vững vàng ôn hòa,
+0.141	0.238	0.718	nhãn thần ngay thắng mà hiền hòa thanh cao. Thiên Lương chủ về
+0.141	0.215	0.716	hình dáng tuy không phải tròn trịa cầy đặn, nhưng hành động cử chi
+0.139	0.189	0.352	lại có khí độ vững vàng, rộng rãi.
+0.143	0.099	0.235	KHÂM THIÊN GIÁM BÍ CÁP
+0.807	0.103	0.043	105

@@ -1,0 +1,57 @@
+0.209	0.938	0.156	- Nguyên văn:
+0.211	0.894	0.515	Nhật Nguyệt thủ mệnh, bất như chiếu hợp tịnh minh.
+0.209	0.872	0.142	- Dịch nghĩa:
+0.209	0.849	0.649	Thái Dương, Thái Âm thú mệnh, không bằng hợp nhau chiếu
+0.136	0.826	0.144	và cùng sáng.
+0.207	0.805	0.115	- Chú giái:
+0.209	0.783	0.322	Đây là tổng hợp hai câu trước.
+0.205	0.736	0.158	- Nguyên văn:
+0.214	0.714	0.279	ERA** **,*2Ak#ix.
+0.207	0.691	0.581	Nhật Thin Nguyệt Tuất tịnh tranh huy, quyền lộc phi thiển.
+0.203	0.669	0.146	- Dịch nghĩa:
+0.203	0.647	0.657	Thái Dương ở cung Thìn, Thái Âm ở cung Tuất đều tranh
+0.129	0.623	0.616	nhau sáng, quyền hành và lợi lộc không ít. (Xem hình 167)
+0.203	0.601	0.119	- Chú giải:
+0.207	0.578	0.628	Cần không có các sao sát, kị; ưa gặp Văn Xương, Văn Khúc.
+0.133	0.537	0.076	PHỤ MÀU
+0.285	0.539	0.117	TI PHÚC ĐỨC
+0.452	0.539	0.148	NGO ĐIÊN TRẠCH
+0.636	0.537	0.136	MÙI SỰ NGHIỆP
+0.801	0.537	0.054	THÂN
+0.316	0.525	0.105	Thiên Cơ miều
+0.499	0.525	0.078	Từ Vi miếu
+0.499	0.514	0.103	Phá Quân miếu
+0.136	0.469	0.055	MẸNH
+0.265	0.468	0.047	THÌN
+0.308	0.467	0.460	Sinh giờ Thân, ngày 18, tháng I1, năm Quý GIAO HƠU
+0.813	0.468	0.041	DẦU
+0.135	0.455	0.121	Thái Dương vượng
+0.682	0.457	0.105	Thiên Phù bình
+0.127	0.400	0.093	HUYNH ĐẸ
+0.265	0.399	0.041	MÀO
+0.337	0.403	0.316	Chú về có nhiều quyền bính và tài lộc
+0.680	0.400	0.082	THIÊN DI
+0.801	0.400	0.053	TUAT
+0.131	0.387	0.092	Vo Khóc hđm
+0.688	0.387	0.142	Thái Ảm vượng (Khoa)
+0.135	0.374	0.086	Thốt Sát hăm
+0.688	0.377	0.062	Phong Cáo
+0.129	0.330	0.078	PHU THÊ
+0.261	0.330	0.113	DẪN TỬ NỮ
+0.441	0.330	0.140	SỨU TÀI BẠCH
+0.651	0.331	0.107	TI TẬT ÁCH
+0.819	0.331	0.035	HƠI
+0.133	0.318	0.117	Thiêe Đồng nhàn
+0.314	0.318	0.129	Thiên Tướng miếu
+0.499	0.318	0.156	Cụ Mỗn vượng (Quyền)
+0.680	0.318	0.111	Liêm Trinh hđm
+0.131	0.305	0.123	Thiên Lưng miếu
+0.682	0.307	0.109	Tham Lang hãm
+0.131	0.293	0.122	Vên xương Tà Phụ
+0.497	0.287	0.070	Hơu Khúc
+0.454	0.254	0.080	H. 167
+0.201	0.210	0.164	- Nguyên văn:
+0.205	0.189	0.335	E **t*, t-te5.
+0.205	0.167	0.618	Nhật Nguyệt giáp mệnh giáp tài gia cát diệu, bất quyền tắc phú.
+0.127	0.098	0.043	520
+0.472	0.106	0.389	TRUNG CHÂU TỨ VI ĐÂU SỐ - TAM HỢP PHÁI

@@ -1,0 +1,20 @@
+0.275	0.918	0.472	Gino du vGi ban be khacgioi, de xiy ra quan he tinh duc.
+0.271	0.897	0.517	Ban be se liy tai nang, nghe chuyen mon ra hop taic voi minh
+0.268	0.852	0.524	Ngubi phoi ngau co ning luc tinh duc khd manh, ham muon
+0.212	0.830	0.164	nhieu, kh6 tiet che.
+0.268	0.808	0.520	Ban be o ben ngoai hay canh tranh voi ngubi khis, de co thi
+0.212	0.783	0.037	phi.
+0.271	0.740	0.424	Cung no bic phi Hoa Quyin nhip cung tai bach：
+0.212	0.652	0.131	giy sur chuy.
+0.275	0.608	0.409	Cung no boc phi Hoa Quyin nhap cung tat ich：
+0.271	0.585	0.513	Bon be thi manh hon, rit chi dong: nfu gino du vei ban bi
+0.208	0.563	0.428	khdc giei se biho deo bam, di co hinh vi bgo luc.
+0.264	0.538	0.316	Nen cSin than phiong tai ho bit ngo.
+0.264	0.518	0.528	Di xhy ra tranh cll thi phi vai dong, su hose ong chi trong
+0.208	0.493	0.074	congti.
+0.271	0.450	0.431	Cung no boc phi Hoa Quyin nhip cung thien di：
+0.271	0.427	0.520	Menh tao d ben ngobi thuong hay tranh vti ngubl khbc tgo
+0.216	0.405	0.450	sur chi y, de pham tieu nhan, chu6ie thi phi tranh chap.
+0.275	0.383	0.509	Ban be co tht manh, hay can thitp viao chuyfn cia mienh t0
+0.208	0.358	0.320	lim menh tao co caim gidc bi ap bic.
+0.491	0.095	0.305	TRUNG CHAU TOVI DAU SO-TE MOA PHAI

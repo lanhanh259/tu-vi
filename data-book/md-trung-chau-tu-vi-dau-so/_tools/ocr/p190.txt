@@ -1,0 +1,64 @@
+0.133	0.936	0.725	luyện, mà không rơi vào tệ suy nghĩ thiển cận, bạc tình. Nếu lại được
+0.136	0.911	0.682	Hóa Lộc, Hóa Khoa, Thiên Mã hội chiêu, thì phúc trạch càng dầy.
+0.209	0.892	0.647	"Vũ Khúc, Thất Sát" an mệnh ở cung Mão, Hóa Kị hoặc gặp
+0.133	0.868	0.723	sát tinh, cổ nhân nói có tai họa cây đè sét đánh; ở xã hội hiện đại, là
+0.136	0.845	0.721	đề phòng cây đá đẻ hay bị điện giật. "Vũ Khúc, Thất Sát" an mệnh ở
+0.136	0.823	0.721	cung Dậu, Hóa Kị hoặc gặp sát tinh, chủ về tai họa bất trắc, dễ mắc
+0.136	0.800	0.335	bệnh ung thư, hoặc bệnh ở đầu.
+0.209	0.778	0.647	"Vũ Khúc, Thất Sát" an mệnh ở hai cung Mão hoặc Dậu, có
+0.136	0.756	0.721	Hòa Tinh, Linh Tinh đồng độ, chủ về vì lợi lộc mà xảy ra bất trắc; lại
+0.136	0.733	0.721	gặp Vũ Khúc Hóa Kị và Kiếp Sát, Âm Sát, hoặc có Đại Hao đồng độ,
+0.133	0.711	0.721	thì có nạn trộm cướp; có Kinh Dương đồng độ thì chủ về vì tài lợi mà
+0.136	0.688	0.721	gây gồ; nếu gặp Liêm Trinh Hóa Ki, thì nên đề phòng tai nạn chảy
+0.136	0.667	0.398	máu, hoặc mắc bệnh phải phẫu thuật.
+0.214	0.642	0.643	Do các sao quá mạnh mẽ, nên người này làm việc có phách
+0.133	0.621	0.721	lực, nghị lực; nhưng cũng chủ về lúc tuổi trẻ bất lợi, cần phải phấn
+0.136	0.599	0.721	đấu mới có thành tựu, nhất là không được đầu cơ, làm ăn mạo hiểm,
+0.133	0.576	0.721	mà nên làm công chức, hoặc làm việc trong ngành công thương
+0.133	0.554	0.721	nghiệp, cũng thích hợp làm việc trong giới làm ăn kinh doanh. "Vũ
+0.133	0.531	0.723	Khúc, Thất Sát" an mệnh ở hai cung Mão hoặc Dậu, "Liêm Trinh,
+0.133	0.509	0.723	Tham Lang" của cung tài bạch có Lộc Tổn đồng độ hoặc ở đối cung
+0.133	0.485	0.721	xung chiếu, và có Thiên Mã cùng với sao cát hội hợp, là điểm tượng
+0.133	0.463	0.721	anh hùng mạt lộ gặp quý nhân, chủ về đột nhiên phát đạt trong cảnh
+0.133	0.442	0.263	khốn khó. (Xem hình 57)
+0.142	0.403	0.086	PHÚC ĐỨC
+0.324	0.403	0.101	ĐIỂN TRẠCH
+0.450	0.403	0.037	NGỌ
+0.505	0.403	0.088	SỰ NGHIỆP
+0.632	0.403	0.035	MUI
+0.686	0.405	0.082	GIAO HOU
+0.801	0.404	0.041	THAN
+0.142	0.390	0.055	Lộc Tôn
+0.326	0.391	0.097	Thiên Cơ miếu
+0.507	0.392	0.074	Từ Vi miễu
+0.505	0.379	0.101	Phá Quân miếu
+0.140	0.342	0.082	PHỤ MAU
+0.257	0.342	0.049	THIN
+0.686	0.344	0.074	THIÊN DI
+0.807	0.344	0.041	DẬU
+0.142	0.328	0.127	Thái Dương vượmg
+0.686	0.330	0.101	Thiên Phù bình
+0.142	0.280	0.053	MỆNH
+0.263	0.281	0.045	MÃO
+0.682	0.281	0.078	TẬT ÁCH
+0.795	0.283	0.052	TUAT
+0.142	0.267	0.095	Vô Khúc hàm
+0.684	0.269	0.105	Thái Ăm vương
+0.142	0.256	0.092	Thất Sat hãm
+0.142	0.218	0.088	HUYNH ĐẸ
+0.263	0.219	0.045	DĂN
+0.324	0.219	0.074	PHU THẺ
+0.444	0.220	0.049	SỮU
+0.501	0.221	0.060	TỪ NỮ
+0.677	0.220	0.087	TAI BẠCH
+0.807	0.221	0.037	HƠI
+0.140	0.205	0.121	Thiên Đồng nhàn
+0.324	0.206	0.123	Thiên Tường miễu
+0.501	0.206	0.103	Cụ Môn vượng
+0.682	0.207	0.107	Lifen Triah Adm
+0.142	0.193	0.126	Thiên Lương miếu
+0.684	0.195	0.103	Tham Lang hin
+0.682	0.184	0.064	Thiên Ma
+0.454	0.149	0.068	H.57
+0.133	0.106	0.234	KHẨM THIÊN GIÁM BÍ CÁP
+0.799	0.103	0.041	193

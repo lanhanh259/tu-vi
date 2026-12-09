@@ -1,0 +1,37 @@
+0.346	0.919	0.331	Tinh chat cia Dia Kifp vi Dia Khing trong nghe nghifp：
+0.346	0.896	0.349	Nhu cac ban da biet, bat oi cung nho trong minh ban co sao
+0.305	0.877	0.390	ti hoa （nim sinh］ dong cung vfi Vin Xuong hay Van Khis, hose cis
+0.308	0.854	0.385	s0 nhu Kinh Duong, Di La, Hos Tinh, Linh Tinh, dfu se thay d5il
+0.305	0.832	0.390	tinh chit ma xay ra hifn tugng khic. Liy Thitn Luong o cung phu
+0.305	0.811	0.390	the liam vi du. ntu Thien Luong c6 Vin Xuong ding cung, vay nghe
+0.305	0.786	0.387	nghitp cia nguoi phoi ngau rat co the la nhin vien tur phap holc cac
+0.305	0.766	0.390	nghe co lien quan dih phip luit nhu luit su. gido sur nghnh luit
+0.305	0.746	0.390	v.v.. NEu Thien Luong ding cung voi Thitn Hinh, viy nghe nghitp
+0.305	0.724	0.390	cia nguii phoi ngau co the la bic si... duong nhien cin phai xem cic
+0.308	0.702	0.387	sao d cung menh co bi hung tinh pha hoai hay khong, holc c6 duros
+0.305	0.678	0.390	clt tinh phi tro hay khong, difu ndy se khitn cho 16 hop Thien
+0.305	0.658	0.390	Luong va Thien Hinh thay doi xu hudng nghE nghitp, co the ti bac
+0.305	0.638	0.390	si dsi thanh nhan vien tu phip, hole tir giho sur dai hoc bitin thinh
+0.305	0.616	0.390	gilo viln tro giing. v.v... Co rit nhifu cing thic dE luin dodn nghe
+0.305	0.594	0.390	nghitp cia ngubi phoi ngiu, bgn cang co thf can cir chc sao 0 cung
+0.308	0.571	0.387	thien di cia menh tpo dE suy dokn vE nghf nghitp cia ngubi phail
+0.305	0.551	0.262	nghiu, nhumg cin phii imng dung co che tg hoel
+0.346	0.529	0.349	Nhu da thujt. nguot c6 Dia Kip, Dia Khong o cung tai boch
+0.305	0.505	0.390	khong co so truong Lam nhin vitn nghitp vy o tuyen dsu, sirc la
+0.305	0.483	0.387	khong thich hop voi.nhimg nghe nghitp doi hoi phai co kinh nghiem
+0.308	0.461	0.385	img bith, thdu hieu nhin tinh the thai, nhung neu lam cong vifs
+0.308	0.441	0.385	qudng ba hay md ring thi truing bin nhing sin phiim lien quan
+0.308	0.421	0.385	dein ton giso, mfnh Ii, va sin phiim vE sie khbe, hoje nghe bso hifm，
+0.308	0.397	0.387	thi lei c6 the tao duge thinh tich noi bat. Ngubi c6 Dia Kitp, Dia
+0.308	0.375	0.387	Khing o cung tai boch se khitin cho ngubi ta tin tuing, ma khong
+0.308	0.354	0.385	cin ding loi le kheo leo, tuy nghe nghitp cin dua vao thi noi chuyen，
+0.305	0.332	0.390	nhung tgo duge Sin tuyng "6n dinh, ving ving' noi nguil khdc moi
+0.308	0.310	0.385	chitm dugc su tin nhifm. Phuong phip bifu dat cia ngubi co Dia
+0.308	0.288	0.385	Kitip. Dia Khing o cung tai bach khic voi ngwoi binh thuing, cin
+0.308	0.268	0.385	phai co cong. phu ~re ra, chjm rai"， co thf noi la rat hop, vi sau khi
+0.308	0.246	0.387	he chon dugc muc tieu, se rat kitn tri. NEu Thien Luong d6ng cung
+0.305	0.224	0.387	voi Dja Kitp hay Dia Khong, lam nhing cing vifc kE tren se co khal
+0.305	0.204	0.213	nang thanh cong voi tan suat apc col
+0.346	0.180	0.210	Luc hit cia Dia Kiep vi Dia Khong
+0.346	0.160	0.349	Luc taic dong cin Dia Kip vi Dia Khong trong minh bian Ti
+0.667	0.111	0.023	S03

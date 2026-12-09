@@ -1,0 +1,33 @@
+0.209	0.938	0.138	- Dich nghia：
+0.216	0.918	0.630	Hoa QuyEn Hba Khoa giap cung than hay cung menh, chu ve
+0.140	0.896	0.382	phi quy va nai tieng. （Xem hinh 245）
+0.213	0.873	0.111	-Chugiai：
+0.216	0.851	0.224	Giong chi giai o tren.
+0.211	0.808	0.154	- Nguyen van：
+0.214	0.787	0.277	权禄查逄逮煞凑，虚誉之隆.
+0.216	0.765	0.497	Quyen Lpc tring phing phing sat taiu, hue dur chi long.
+0.211	0.742	0.140	-Dich nghia：
+0.216	0.721	0.634	Hoa Loc va Hoa Quyen gap gap sat hinh, chi vE co danh du
+0.140	0.699	0.271	Iom nhung chi la hu danh.
+0.213	0.677	0.115	-Chi giai：
+0.214	0.653	0.552	Hoa Loc va Hoa QuyEn cing hoi hop. gip tir sat tinh.
+0.211	0.610	0.156	- Nguyen van：
+0.218	0.591	0.343	权禄吉星奴仆位，纵然富贵也奔驰.
+0.218	0.567	0.540	Quyen Lpc cat tinh no bocui, ting nhien phi quj da bon tri.
+0.213	0.543	0.140	- Dich nghia：
+0.218	0.523	0.616	QuyEn Loc va cat tinh d cung no bpc, di phi quy cing bon ba.
+0.216	0.499	0.109	-Chu giai：
+0.218	0.477	0.238	Giong chi giai o truoc.
+0.213	0.433	0.154	- Nguyen van：
+0.217	0.413	0.368	化权遇羊陀空劫，见天使主因谗受浦.
+0.218	0.391	0.632	Hoa Quyen ngi Dirong Da Khong Kitp, kitn Thien Sir chi nhin sim
+0.142	0.367	0.090	thu trich.
+0.214	0.346	0.144	-Dich nghia：
+0.209	0.324	0.643	Hoa Quyin Bip Kinh Duong, Da La, Dia Khong, Dia Kip，
+0.140	0.302	0.497	con gip them Thien Si, vi bi sam tau ma bi day.
+0.214	0.280	0.117	•Chi giai：
+0.216	0.257	0.294	Thien Str la img lori sam taiu.
+0.213	0.212	0.156	-Nguyen Vin：
+0.218	0.192	0.300	化科守身命，逯恶曜亦为文士，
+0.218	0.170	0.487	Hoa Khoa thi than menh, phing aic dieu difec oi oan si.
+0.142	0.125	0.232	KGHAM THIEN GLAM BI CAP

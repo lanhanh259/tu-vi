@@ -1,0 +1,34 @@
+0.349	0.919	0.346	Cung dien trach hojc cung huynh de co H6a Loc, H6a
+0.308	0.899	0.131	Quyin hay H6a Khoa：
+0.349	0.872	0.341	Day la diemn trieu co tien, nhu di thuit nhieu Lin o truds
+0.308	0.855	0.385	cung huynh de con dai bifu cho "kho tifn"， mot nguoi c6 tien hay
+0.308	0.833	0.387	khong thubng thuing then chot nim o cung nay: n6 con la cung vil
+0.308	0.811	0.387	tai bach cia cung difn trach, lh cung vi ding de dinh gis bat dong
+0.308	0.791	0.387	sin. Do d6 truong hop cung ditn trach c6 H6a Lic, H6a QuyEn, hay
+0.308	0.769	0.387	Hoa Khoa （nim sinh）， Ia chi vE co nhifu bat dong sdn, hofe c6 ~thGr
+0.308	0.747	0.385	gi do' co the doi thinh tiin. Nhing truing hop cung huyrh ae co
+0.308	0.727	0.385	Hoa Loc, Hoa Quyfn, hay H6a Khoa （nim sinhl phin nhifu lai chul
+0.308	0.705	0.105	vEnha rat dht tien，
+0.349	0.660	0.346	Cung dien trach co Hoa Ki. khong co Hoa Khoa, Hoa
+0.308	0.638	0.349	Quyfn, nhung Hoa Loc d mit trong ba cung mfnh, ali, quan：
+0.346	0.618	0.346	Miu ngubi nby phin nhifu timg trli qus moe thoi gian kh6 so），
+0.308	0.594	0.387	wi du nhur Iic con nho gie cinh khdng sk. gin cinh khong hoa hop
+0.308	0.574	0.387	hanh phic, nihung sau khi trai qua mie thoi gian phin diu Lu dhi, su
+0.308	0.551	0.341	nghitp va tfn cia co thinh tru to tit. tro thinh nguaoi giau co.
+0.349	0.508	0.346	Cung difn trach co Loc Ton, hay duoc Ta Phu va Hiu Bit
+0.308	0.485	0.151	gtap cung holc vay chieu：
+0.346	0.463	0.346	Loc Ton o cung difn trach Ih chi ve quin lf ten rat chgt che，
+0.308	0.443	0.387	chi cho phep vao ma khing cho phlp ra; c6 the nho cin kifm ma tro
+0.308	0.421	0.387	nin giau co. Nhumg, ntu ndi "tien ninh tien" thi phai ding tien de
+0.308	0.401	0.385	kitim tien, netu tiet kifm toin bo titn kitim duoe thi co hic se vi loil
+0.308	0.379	0.110	nho mi mat loi 16m.
+0.349	0.355	0.346	Ngoai tri tnuing hop vira kE o trin, curg dien trach c Ta
+0.308	0.333	0.387	Phu hay Hiru Bit, holc Th Phu va Hinu Bjt chia ra o cung huynh oe
+0.308	0.311	0.385	va cung tat ach, hokc chis ra d cung quan Iic va cung phic dirc （gihp
+0.308	0.291	0.387	cung dien trach）， neftu trong cung ditn trach con oo thim Lie Tin, e
+0.308	0.268	0.387	ring ngubi nay khing phai chi co mit can nha, netu khong thi ngoi
+0.308	0.246	0.146	nhi rat lon va sang trong
+0.349	0.204	0.346	Ta Phu hay Hiru Bit 6 cung difn trach, hojc Ta Phy vi Hiu
+0.308	0.182	0.385	Bit chia ra o cung huynh de va cung tit ach, hoic Th Phu vi Hiu
+0.308	0.162	0.385	Bit chia ra o cung phic dic vi cung quan lo giip cung dien trach，
+0.308	0.116	0.023	612

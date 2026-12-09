@@ -1,0 +1,59 @@
+0.207	0.938	0.142	- Dịch nghĩa:
+0.211	0.915	0.585	Vũ Khúc, Thất Sát hội Kinh Dương, vì tiền mà cầm đao.
+0.207	0.894	0.118	- Chú giải:
+0.209	0.871	0.649	"Vũ Khúc, Thất Sát" ở hai cung Mão hoặc Dậu, có Hòa Tinh,
+0.131	0.848	0.704	Linh Tinh đồng độ, cung tam phương là Kinh Dương. (Xem hình 177)
+0.135	0.808	0.078	TÀI BẠCH
+0.287	0.809	0.088	TI TỪ NỮ
+0.452	0.808	0.123	NGO PHU THÊ
+0.634	0.806	0.140	MÙI HUYNH ĐỆ
+0.797	0.807	0.057	THÂN
+0.133	0.794	0.146	Liêm Trinh hđm (Lóc)
+0.316	0.796	0.111	Cụ Môn vumg
+0.501	0.796	0.125	Thiên Tưởng nhàn
+0.682	0.794	0.127	Thiên Đồng vượng
+0.135	0.783	0.109	Tham Lang hôm
+0.684	0.783	0.117	Thiên Lương hđm
+0.136	0.773	0.074	Địa Không
+0.265	0.737	0.400	THÌN Sinh giờ Ngo, ngày 9, tháng, năm Giáp Ngọ
+0.680	0.738	0.060	MỆNH
+0.815	0.737	0.039	DÀU
+0.133	0.727	0.099	Thái Âm nhân
+0.682	0.726	0.152	Va Khúc vượng (Khoa)
+0.682	0.714	0.097	Thất Sát nhàn
+0.682	0.703	0.072	Linh Tính
+0.384	0.679	0.226	Chủ về vì tiền mà cầm đao
+0.133	0.671	0.076	THIÊN DI
+0.263	0.671	0.043	MÃO
+0.688	0.670	0.068	PHỤ MÂU
+0.801	0.669	0.051	TUAT
+0.133	0.659	0.103	Thiên Phù bình
+0.690	0.659	0.099	Thải Dương hãn
+0.133	0.644	0.080	Kinh Dương
+0.133	0.601	0.085	GIAO HỮU
+0.269	0.601	0.041	DÂN
+0.306	0.600	0.099	SỰ NGHIỆP
+0.316	0.589	0.076	Từ Vi miếu
+0.453	0.597	0.153	SOn BiEN Te ntL
+0.651	0.602	0.119	TỈ PHÚC ĐỨC
+0.817	0.602	0.039	HƠI
+0.316	0.576	0.166	Phá Quân vương (Quyền)
+0.316	0.563	0.041	Đả La
+0.452	0.526	0.082	H. 177
+0.205	0.483	0.161	- Nguyên văn:
+0.209	0.461	0.287	**71t**
+0.207	0.439	0.456	Vũ Phá Tham Lang cư Tí vị, đầu hà nịch thủy.
+0.203	0.415	0.146	- Dịch nghĩa:
+0.207	0.396	0.643	Vũ Khúc, Phá Quân, Tham Lang ở cung Tí, nhảy sông trầm minh.
+0.203	0.369	0.121	- Chú giải:
+0.205	0.349	0.657	"Vũ Khúc, Thiên Phủ" ở cung Tí đến vận hạn Phá Quân
+0.129	0.326	0.732	Tham Lang tương hội, nguyên cục đã có các sao sát, kị, còn gặp thêm
+0.131	0.302	0.337	các sao sát, kị mới ứng nghiệm.
+0.205	0.256	0.162	- Nguyên văn:
+0.211	0.235	0.285	*******,**л.
+0.209	0.212	0.510	Vũ Khúc Kiếp Sát hội Kinh Dương, nhân tài trì đao.
+0.203	0.187	0.150	- Dịch nghĩa:
+0.207	0.167	0.596	Vũ Khúc, Kiếp Sát hội Kinh Dương, vì tiền mà cầm đao.
+0.202	0.143	0.128	- Chú giải:
+0.476	0.109	0.384	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHẢ
+0.131	0.097	0.041	532

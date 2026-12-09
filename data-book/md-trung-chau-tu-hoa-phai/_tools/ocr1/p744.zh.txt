@@ -1,0 +1,39 @@
+0.357	0.915	0.052	NO B0
+0.613	0.915	0.097	NCT TATACE
+0.747	0.915	0.033	Tuy
+0.509	0.903	0.052	Vin Xammi
+0.223	0.837	0.082	DIExTRAC
+0.323	0.835	0.294	Tuix| Sinh nim Quy Hai （1983） tidng 3.npdy
+0.647	0.837	0.063	TAI RACH
+0.751	0.837	0.030	DAU
+0.364	0.818	0.086	XX,gic Mlo
+0.216	0.770	0.071	mitc oic
+0.320	0.768	0.037	MAO
+0.643	0.768	0.048	TiTNE
+0.743	0.768	0.037	TUAT
+0.643	0.755	0.071	Lte Ties
+0.651	0.743	0.056	TitePaa
+0.636	0.687	0.056	PHUTN
+0.372	0.665	0.063	woteood
+0.480	0.597	0.045	H.S6
+0.275	0.550	0.513	Dua vio phan tich o tren thi menh ban gio Mao c6 tuong t0n
+0.216	0.528	0.093	tai, hao tai.
+0.275	0.503	0.509	Menh tgo noi, ban dem xe hoi bi trom vao pha hoal gay ton
+0.216	0.482	0.569	thait tai vit, bay gio ching ta lly hien tuong "bi tnom Iay chp ma ton
+0.216	0.460	0.569	tai, hao tai" Jam trong difm ds tim tong tich. Vi co bin, thurde tiin
+0.216	0.435	0.569	phai tim xem "am tinh" o cung nao. Trong Diu S6， “am tinh" trc ia
+0.216	0.415	0.390	Cu Mon,vino chi ve mo dm, thi phi,trom cip.
+0.271	0.393	0.513	Ki dtn, di tao thanh tuong bi trom tat phai co dieu kifn la
+0.216	0.370	0.569	Cu MOn toa d 4 cung Thin, Tuit, Stru, Mal. Ldc din Juu nitn tring
+0.216	0.348	0.528	diep voi cung no bec cia lunu nguyet, thi se xdy ra su cd bi trom.
+0.275	0.327	0.513	Quay lai xem menh bin gid Mao. menh tao hanh han huu
+0.212	0.303	0.576	nien vio cung Sina la dat Ti Kh6, tring diep voi cung menh cia
+0.212	0.282	0.576	nguyin cuc, trong cung c Thien Ding, Cur Mon Hoa Quyin Inam
+0.216	0.260	0.569	sinh］. Quyin chu ve khai sang, tranh chap, ton thuong. Luu nien
+0.212	0.237	0.572	n.im 2009, Diu QuSn khoi thang 1 o Din, dim thuan den cung Than
+0.212	0.215	0.576	la thang 7 Am lich; theo nguyin thc vin dung, cung no boc cia luru
+0.212	0.192	0.576	nguyet （thang 7） tring voi cung Siru, vi vay img s6 thang nay co
+0.212	0.170	0.130	tugng bi trom.
+0.271	0.147	0.517	Tai sao la ngay 5, thing 7, nim 2009, quan sft cung tai bach
+0.216	0.095	0.156	KHAM THIEN Bi NGHI
+0.747	0.088	0.033	745

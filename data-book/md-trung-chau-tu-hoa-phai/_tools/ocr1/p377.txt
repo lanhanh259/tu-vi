@@ -1,0 +1,28 @@
+0.275	0.920	0.279	(3) Cung tài bạch phi Hóa Khoa:
+0.275	0.875	0.398	Cung tài bạch phi Hóa Khoa nhập cung mệnh:
+0.271	0.852	0.517	Tiên bạc bình ổn, thuận lợi, không có sóng gió, có kế hoạch rõ
+0.219	0.830	0.565	ràng, ít nhưng đều đặn, không lo thiếu; nếu cần dùng tiên cấp bách.
+0.219	0.810	0.565	luôn luôn có người trợ giúp để vượt qua khó khăn. Không mấy chú ý
+0.216	0.785	0.572	tiên bạc lại có cái hay, có thể dùng tài năng và danh tiếng để kiếm
+0.219	0.765	0.565	tiên; nên đi làm hưởng lương nếu hợp tác với người khác sẽ xuất
+0.219	0.743	0.506	võn ít hơn. Đối xử hiên hòa với mọi người, vợ chồng hòa hợp.
+0.279	0.698	0.424	Cung tải bạch phi Hóa Khoa nhập cung huynh đệ:
+0.275	0.678	0.506	Tài vận bình ổn, có kế hoạch hợp li đối với số tiên kiẽm được
+0.216	0.653	0.572	có thể lo cho sinh kế gia đình, cũng có thể trợ giúp anh chị em, anh
+0.212	0.632	0.569	chị em cũng có thế trợ lực cho mệnh tạo; đối đãi hòa mục với bạn bè.
+0.268	0.585	0.424	Cung tải bạch phí Hóa Khoa nhập cung phu thê:
+0.283	0.565	0.498	Thích hợp đi làm hưởng lương; tiên bạc bình thuận; sự
+0.223	0.543	0.558	nghiệp hoặc công việc đều thuận lợi, làm ăn tính toán tỉ mi, khó xuấ
+0.216	0.520	0.572	hiện nguy cơ. Người phối ngữu là quý nhân của mệnh tạo, có thể
+0.216	0.497	0.442	xoay sở tiên bạc cho mệnh tạo; vợ chồng hạnh phúc.
+0.275	0.452	0.398	Cung tải bạch phí Hóa Khoa nhập cung tử nữ:
+0.279	0.432	0.502	Sinh hoạt gia đình bình ổn, hưởng thụ nhưng không lãng
+0.223	0.410	0.558	nạn. Hợp tác với người khác bình thuận, không có sóng gió, tiên
+0.216	0.387	0.572	không nhiều nhưng đêu đặn; quan bệ giao tế rất tốt, có thể làm các
+0.208	0.362	0.524	nghè liên quan đến ngành giải tri, resort, hoặc có tính phục vụ.
+0.271	0.308	0.513	Cung thò bách tràng Khôn bạc không tiêu xải loạn xa thiếu
+0.219	0.277	0.565	tiết chế, không cố truy cầu thứ gì, mà luôn có thái độ xử sự đây li
+0.216	0.253	0.576	tính; người khác có cảm giác mệnh tạo là người rất có tiên. Đối xử
+0.219	0.232	0.565	với mọi người hiên hòa, sáng suốt, có. lí lẽ; sống với người phối ngẫu
+0.219	0.212	0.565	cũng lấy lễ đãi nhau, quan hệ vui vẻ. (Xin xem thêm mục liên quan
+0.216	0.187	0.138	trong chương 6)

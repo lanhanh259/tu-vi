@@ -1,0 +1,35 @@
+0.212	0.918	0.428	7.7. QUAN HỆ GIỮA HÓA KỊ VÀ MỆNH VẬN
+0.271	0.875	0.517	Từ Vi Đầu Số lấy tứ hóa làm dụng thăn, dụng thăn là dựa vào
+0.212	0.850	0.509	các cung có tử hóa phi phục để luận đoán cát hung họa phúc.
+0.275	0.828	0.506	Tại sao tứ hóa phải phi cung? Bởi vì như vậy mới phủ họp
+0.219	0.808	0.561	tạo của "tam dịch". "Tam dịch" là "bản dịch", "biến dịch", "giad
+0.212	0.783	0.580	dịch"; cho nên phương pháp vận dụng tứ hóa, đầu tiên căn phải phù
+0.208	0.763	0.584	hợp lí luận và nguyên tắc của "tam dịch"mới có thể vận dụng để
+0.212	0.742	0.576	luận đoán chính xác, dùng một cách vô ngại, nếu không, phi tinh đầy
+0.212	0.718	0.580	mệnh bàn, cả mệnh bàn toàn là tử hóa, không hoa mắt cũng khó, làm
+0.216	0.695	0.249	sao cảm nhận được huyên co.
+0.275	0.678	0.509	Tứ hóa của Đấu Số là Hóa Lộc, Quyền, Hóa Khoa, Hóa Ki
+0.212	0.652	0.580	Nói về phương pháp vận dụng tứ hóa, thì Hóa Kị là thường dùng
+0.212	0.630	0.576	nhất; về luận đoán, cũng có thể nhanh chóng nhìn ra vấn đề ở đâu.
+0.212	0.608	0.576	Đây là vì tính chất của Hóa Kị có đặc tính niêm dính, do đó Hóa Kị
+0.212	0.587	0.394	đến chỗ nào thì dinh chỗ đó, dễ hiện ra vấn đê.
+0.271	0.563	0.520	Lúc luận đoán, nếu luận Hóa Kị thị phái xem Hóa Lộc, chỉ
+0.216	0.542	0.576	xem xét Hóa Kị thì không cách nào phần đoán chính xác tình hình
+0.212	0.518	0.580	ngọn nguồn của cát hung họa phúc. Hóa Kị là vận dụng số thành "6")
+0.212	0.497	0.576	của Hà Dô (thủy): Hóa Lộc là vận dụng số thành "9" của Hà Đồ
+0.212	0.475	0.580	(kim), "6" là thái âm, "9" là thái dương, Am dương giao nhau mới có
+0.212	0.453	0.580	biến hóa sinh thành; Hóa Quyền là vận dụng số thành "7" của Hà Đô
+0.212	0.432	0.580	(hòa): Hóa Khoa là vận dụng số thành "8" của Hà Đỗ (mộc); "7" là )
+0.212	0.408	0.580	thiếu dương. "g" là thiếu âm. Số thành "9", "6", "J", "8" của Hà Đô
+0.212	0.387	0.572	là thái dương. thái âm, thiếu dương, thiếu âm, tức là "tử tượng"
+0.216	0.365	0.580	Cộng số "g" với "6" là "15", cộng số "7" với "8" cũng là "15", cho |
+0.212	0.342	0.580	nên Hóa Lộc và Hóa Kị là một nhóm nên phải xem xét cùng lúc, còn
+0.212	0.320	0.580	Hóa Quyền và Hóa Khoa là một nhóm nên phải xem xét cùng lúc.
+0.212	0.297	0.190	mới không thiên lệch.
+0.271	0.277	0.520	Ý tượng của Hóa Kị là thu vào, đạo nghĩa, ít, không thuận.
+0.212	0.253	0.580	thu nạp cất chứa, vất và, dịch mã, biến động, tai ách, phá hao. Đặc
+0.212	0.230	0.576	tính của nó được xem là noi "kết khi", do đó cung có Hóa Kị dễ xảy
+0.212	0.210	0.104	ra vấn đẻ.
+0.271	0.188	0.520	Hóa Kị trong tam tài của tứ hóa là thuộc "nhân", cho nên linh
+0.212	0.163	0.580	động tương quan mật thiết với mệnh của con người. Hóa Kị không
+0.751	0.108	0.030	671

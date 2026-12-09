@@ -1,0 +1,53 @@
+0.214	0.935	0.168	- Nguyên vàn:
+0.218	0.921	0.423	**M*.******4.5Z*4
+0.218	0.891	0.634	Thiên Tướng hãm dịa, Tham Liêm Vũ Phá Dương Đu :ón La nu
+0.138	0.862	0.086	an thân.
+0.216	0.844	0.152	- Dịch nghĩa:
+0.218	0.820	0.634	Thiên Tướng hãm địa, gặp Tham Lang Liêm Tranh lvi tha
+0.138	0.796	0.719	Phá Quản, Kinh Dương Đà La, chủ về nhờ tay nghẽ kheo sử ra
+0.137	0.770	0.240	thân. (Xem hinh 203)
+0.218	0.747	0.125	- Chú giải:
+0.219	0.725	0.561	Đây là nói Thiên Tướng ở hai cung Mão hoặc Dậu.
+0.141	0.676	0.089	TÁI BẠCH (
+0.333	0.680	0.062	TỪ NỮ
+0.485	0.681	0.041	NGO
+0.540	0.683	0.076	PHU THÊ
+0.688	0.681	0.033	MR1
+0.142	0.664	0.107	Thiba Pli Binh
+0.538	0.669	0.146	Ve Khác meốs (Lộc)
+0.731	0.664	0.090	This Dang aa
+0.142	0.650	0.045	Đe La
+0.538	0.656	0.181	Theme Leag mada /Qeyde.
+0.725	0.653	0.055	1 Co Mt
+0.540	0.642	0.086	Kinh Dooer
+0.142	0.602	0.078	TẠT ÁCH
+0.283	0.603	0.226	THN Người sinh năm Ki
+0.733	0.590	0.090	Tado Temp se
+0.415	0.552	0.240	Chủ về nghề giỏi yẻa thâo
+0.142	0.530	0.078	THẾN DI
+0.279	0.531	0.049	MÃO
+0.733	0.530	0.062	MH MAT
+0.156	0.516	0.092	ibm Trish nhe
+0.731	0.516	0.082	Thiêe Ce md
+0.156	0.504	0.090	di Qeda noco
+0.731	0.503	0.099	Toe Leng -
+0.142	0.456	0.086	GIAO HÓU
+0.285	0.456	0.150	DÂN SỰ NGHIỆP
+0.489	0.455	0.041	SỬU
+0.542	0.455	0.109	ĐIÊN TRẠCH
+0.702	0.454	0.101	TI PHEC MY
+0.834	0.454	0.025	*j
+0.731	0.441	0.070	Ter ti we
+0.731	0.429	0.074	Thale Sar san
+0.495	0.373	0.082	H. 203
+0.213	0.331	0.177	- Nguyên văn:
+0.220	0.305	0.312	**3******.
+0.220	0.281	0.620	Thiên Tướng Xương Khúc, phùng xung phả chủ tác thim phan
+0.216	0.259	0.156	- Dịch nghĩa:
+0.217	0.234	0.640	Thiên Tướng Văn Xương, Văn Khúc, gặp xung phe da •
+0.133	0.212	0.178	làm nhị phòng.
+0.216	0.187	0.125	- Chú giải:
+0.218	0.163	0.637	Đây là nói vẽ nữ mệnh, Văn Xương Văn Khuc khảng, m
+0.135	0.137	0.717	Hóa Ki; nếu Hóa Kị là phá cách; cũng không nên gặp Hòa Tich, La
+0.133	0.117	0.170	Tỉnh xung hội.
+0.134	0.072	0.255	KHÂM THIÊN GIẢM BÍ CÁP

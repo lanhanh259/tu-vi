@@ -1,0 +1,29 @@
+0.216	0.920	0.446	dum tfin bac theo ke hoach, cung hoi so do tinh toan.
+0.275	0.877	0.446	Cung huynh de phi H6a Khoa nhip cung phu miu：
+0.271	0.853	0.520	Anh chi em phan nhieu deu quan tam va hifu thio voi cha
+0.212	0.832	0.576	me, c6 thi hieu thanh nha, co tai nghe: tinh cam cia cha me rat tot；
+0.216	0.810	0.576	menh tao voi ban be c6 tinh nghia qua lai tien bac, tien chi dung cho
+0.212	0.785	0.167	cuoc song binh on.
+0.271	0.743	0.271	（4） Cung huynh de phi H6a Ki：
+0.279	0.697	0.379	Cung huynh de phi Hba Ki nhip cung menh
+0.275	0.677	0.509	Anh chi cm thuing bon ba vat va, lam in khong duoc thuar
+0.216	0.652	0.576	Ioi. phai dya vio menh tao, hoic menh tao khing co duyen voi anh
+0.219	0.630	0.569	chi em, it sum hop: quan he giao tE cia menh tao khong duoc t0i
+0.219	0.610	0.569	tep; di xa, ra ben ngoai oe gAp nhitu soing gi6, lam nhfeu ma huimg
+0.216	0.587	0.576	it, tien khio tw, dimg cho ai mugn tieh de kitim lori, trong cude doi rat
+0.216	0.565	0.483	di gop tai ich, kifp sd; khong gian Jam vifc kh6 phat huy.
+0.275	0.520	0.234	Cung huynh de tu Hoa Ki：
+0.279	0.497	0.506	Trong s6 anth chi em cia menh tgo co the co ngudil yfu mang
+0.219	0.477	0.565	vi me sinh bi luu sdn hole vi tht chlt tien thien cin ngui nay qul
+0.216	0.452	0.576	kem; trong s6 anh chi em co ngubl tinh tinh ki di, thifu tu tin, vin
+0.212	0.430	0.580	trinh khong thusn koi, thuong gip thi phi tai ich; tien menh tao kiem
+0.216	0.410	0.572	durge thuong khong gitr duoc, kiem duoc bao nhieu tieu xhi het bity
+0.216	0.388	0.572	nhieu, bin than menh tgo tieu xai tien cia minh, tot nhat la dimg qua
+0.212	0.298	0.353	xem them muc lien quan trong churong 6）
+0.271	0.255	0.413	Cung huynh de phi Hoa Ki nhip cung phu the：
+0.271	0.235	0.517	Duyen hon nhan cua anh chi em phin nhieu deu hoi muon，
+0.216	0.210	0.576	hokc hon nhan khong hanh phic: ngubi phoi ngiu ctia menh tgo xir
+0.216	0.190	0.576	sur khong:t6t, klionlg tro luxc cho sur nghifp cia menh tgo: menh to
+0.216	0.168	0.576	khong nen hop tic hosc dau tur, caing khong nen tur sing lap co
+0.212	0.145	0.435	nghiep,sur nghiep nhieu thing tram, di co nguy co.
+0.491	0.102	0.297	TRUING CHALITEVI DAISO - TETHOA PIAI

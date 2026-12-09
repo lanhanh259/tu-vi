@@ -1,0 +1,39 @@
+0.308	0.919	0.387	c6 nhieu co hoi lay mot ngubi co gibc quan thd 6 nhay bin hoic mac
+0.308	0.897	0.387	benh da nghi rat ning （hoic ting hop ch hai tinh chat tren）， thuong
+0.305	0.875	0.390	thubng se bi ngubi yeu hifu Im thini nguid bi dong, thin kinh
+0.305	0.855	0.328	chat, khing c6 chi kitin hay nhu nhuoc khing the chiu nail
+0.346	0.833	0.349	Truoc khi bin juin titp ve Thien Luong, xin nhdc cac ban
+0.308	0.811	0.162	mit difu quan trong: Truor
+0.513	0.810	0.182	ung Phu the thay Kinh Duong
+0.308	0.791	0.156	aing cung woi chinh tinh k
+0.479	0.791	0.213	：co thE nbi "vi nguoi phoi ngfu cim
+0.308	0.769	0.382	dao nhay vio cung phu the, nin tinh cim vg ching kihong duoc hoy
+0.308	0.747	0.387	hop" khong? Thuc ra, mfnh tao moi la nguil cim dao gid o cung
+0.308	0.726	0.385	phiu the, khitin chc sao o cung phua the bi bde hal Lic vo choing bail
+0.305	0.704	0.351	hoa, menh tao lh ngubi gia hai hay bi hai? Xin cho quin，
+0.308	0.682	0.310	Duong, LA Ton, Di La Lh 05 hop quan he bat kd phan，
+0.308	0.660	0.310	the （ntiu cung phu the thiy Kinh Duong, viy cung
+0.308	0.638	0.310	dinh Ia Da La）， cho nein lic lufin hinh khkc, mfnh tgo l
+0.305	0.616	0.313	che nguoi phoi ngiu, cho kdng phli ngvoi phoi ngiu
+0.305	0.596	0.313	“sir minh tao. Nhumg, ding "hinh khke' hole "sat
+0.308	0.574	0.315	duroc Gn thoa, noi mot chch cy the va df hifu hon, mfnh
+0.308	0.551	0.326	*cim dao" pha hoai biu khing khi hia hop o cung phu th
+0.305	0.529	0.318	khitin cho vg chGing bi bsu khing khi khbng vui bao phi）
+0.305	0.507	0.313	vi tranh chiip, Chinh menh to la ngubi "mai phuc
+0.305	0.487	0.313	tinh holin mi trong cung phu the. Minh tao mdi la nguid
+0.305	0.466	0.313	nom hi doa, netu bi "phin kich, da s6 la Wi do bin thar
+0.346	0.441	0.272	Truring hop Thien Luong thi menh o cung Ti！
+0.305	0.419	0.313	cung &t lh Thien Ding toa thi, tikc chi vE nguabi nay sel
+0.305	0.397	0.321	phieu dst ling man cia Thien Ding mi sinh ra bitn d9
+0.305	0.377	0.349	mot cich vi difu, khith long bi dao ding. Cin biet rang.
+0.305	0.355	0.385	Luong o trong 12 cung vih bat luin Lh dom tinh hay 15 hop song tinh，
+0.308	0.333	0.385	deu se phit huy dsy ai tinh gia din ving ving cia Mlu th& （duong
+0.305	0.310	0.387	tho）， nhumg tnuing hop o cung Ti hoic Hoi, Thien, Luong khong mat
+0.308	0.288	0.385	di tinh chst thitn phi, se bi cha"tinh' Lam cho cam thiy nghi nan.
+0.305	0.268	0.385	khong biet phai lam sao. Cin nho, Nic Thitn Luong toa cung minh，
+0.308	0.247	0.385	aung tit aich huin la Thitn Phi toa thi do lh g tupng tiem phue tinh
+0.308	0.226	0.385	chat traim on. Chi & cung Ti hole Hoi, trong cung thien di o doi difn
+0.305	0.204	0.387	chi vE khat vong mdi co Thien Ding ia sao "tai nghe' duy nhat chi
+0.305	0.180	0.387	vE cam tinh ling man, cho nin, ngubi co Thien Lurong thi menh a
+0.305	0.160	0.385	hai cung nay se vi "tinh' ma bitn sfc, cing khing phai la bat ngo！
+0.305	0.118	0.077	THIEN CO LEAN

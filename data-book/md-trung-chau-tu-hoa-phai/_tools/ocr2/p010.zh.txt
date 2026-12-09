@@ -1,0 +1,36 @@
+0.308	0.918	0.387	huong, dua vio vong chu thitn 360 di, chis deu iim 12 phjin （mbil
+0.308	0.897	0.387	phin la 30 d6）. tic la 12 phuong vj dia chi Nhu cung vi Ngo luon d
+0.308	0.875	0.128	phia trin aia tinh bin.
+0.349	0.852	0.346	Vin de “xung" va tm hop" cia dja chi tire la moi quan he
+0.308	0.828	0.387	goc do giura hai cung Vi: co cung vi moi ciu tao thanh goc d6. NEu
+0.308	0.806	0.387	cung vi Tila odo, thi cung vi Nge la 180 do. cho nin dia chi luc xung
+0.308	0.786	0.387	theo Tir Birh mfnh li ho la moi quan he gira cung viA - cung viB
+0.310	0.764	0.385	= 180 d6. Nhung trong Blc phdi Ti Vi Dlu S5; thi mdi quan he gila
+0.308	0.741	0.387	sung v Ti vo cung vi Nso con lh mai guan hf gita "bin cung” va
+0.308	0.722	0.385	*doi cung'.O day oo mft difu cin lunu g, ro rang moi quan he gica
+0.308	0.700	0.385	Ti va Ngo lh mbi quan he cin cung ii. nhuag ngvbi ta loi goi la -ban
+0.308	0.678	0.385	cung' vh "ddi cung'， vi nhur ds thujt o trin, cung vi lh bat ding，
+0.308	0.657	0.385	nhung 12 cung chirc thi co the ding Tin cung" vh"d0i cung" o day
+0.308	0.636	0.192	cin bao g6m nghia cia cung chirc
+0.349	0.614	0.344	Mubi hai cung vi co thE chia ra nhur saur Ti Ngo Mio Dfu 2
+0.308	0.593	0.385	tir chinh dia hay "Tir Tuyet dia"， hole "Tu Bei dia"： Din, Thin, Ti
+0.308	0.572	0.387	Hoi lh "Ti Sinh dia" hofe "Tir M dja'； Thin Tust Sin Miui lh Tu
+0.308	0.549	0.385	KhG die". Ti Ngo Mho Dfu thude "thien"， vi "thitn" md ra 6 Ti. Thin
+0.308	0.529	0.385	Tuat Sinu Mui thude "diar, vi "dja" ding Ial 0 Sina. Din, Thin, TL
+0.308	0.507	0.259	Hoi thude "nhan'， vi doi ngubi bdt dSu oDin
+0.349	0.483	0.344	Cung Diin trong Ti Vi Diu S5, co rit nhifu chch an deu Liy
+0.308	0.463	0.385	cung Din ta difmn xust phit, nhu an cung mfnh thi lly cung Din
+0.308	0.441	0.385	diimn thuin diin thaing sinh r6i dtim nghich diin gio sinh. Day la vi doi
+0.308	0.419	0.385	ngubi blt dsu o Din. Neu oung minh o Din, cung tii bgch & Tuat，
+0.313	0.396	0.374	ung quan Ifc 6 Ngo. gke d6 Din Ngo Tult goi lh tam hop, con goi l
+0.313	0.377	0.374	am phuong mh bat cir nhom tam hop nho cing dEu c6 "thien, dio
+0.349	0.333	0.344	-Thien, dia, nhin' tam thi hoin bi thi c6 the lufn cit hung.
+0.310	0.310	0.382	Cho nen Hoi Mio Mii cing ciiu tao thanh tamn tii "thitn, dja, nhin".
+0.308	0.288	0.385	Neu cung minh o cung Miui thufe dia'. thi cuns menh chiu anh
+0.308	0.268	0.385	huimg cia khi truong dia chil， "dia thi vir （dat cho van vit） ngudi
+0.308	0.244	0.133	nay kis vat va, bao tha
+0.349	0.224	0.344	“Ti chinh' vin la cic cung "mfnh di ti difn'， nhung lic goil
+0.310	0.200	0.382	"tam phuong tir chinh"， tie la ckc cung tam hop cing thim doi cung.
+0.308	0.180	0.387	Nhug khai nifm "tam phuong ti chinih khing gioi han o bon cung
+0.310	0.158	0.382	'menih tai quan di". Lay cung tir nir o Hoi lam v du, tam phuong tr
+0.497	0.120	0.195	TRING CHU TU VI DkU SO-T HOAPHAI

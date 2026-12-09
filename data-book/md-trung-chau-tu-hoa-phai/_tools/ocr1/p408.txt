@@ -1,0 +1,31 @@
+0.279	0.918	0.509	Người phối ngẫu cá tính mạnh, dễ kích động, không cam tâm
+0.219	0.895	0.569	bị người khác lửa gạt, không thích bị thua thiệt, hay so đo với người
+0.216	0.875	0.572	khác; ông chủ, cấp trên có thế mạnh hơn, người phối ngẫu cũng sẽ so
+0.216	0.850	0.472	đo thi phi. (Xin xem thêm mục liên quan trong chương 6)
+0.279	0.807	0.420	Cung nô bộc phi Hóa Quyền nhập cung quan lộc:
+0.275	0.785	0.513	Bạn bè có tài năng, cá tính mạnh, không chịu thua, có thể
+0.216	0.762	0.416	giúp mệnh tạo phát triển công việc hay sự nghiệp.
+0.275	0.740	0.513	Công việc hay sự nghiệp có thể phát triến; nếu nhậm chức sẽ
+0.216	0.718	0.309	dễ thăng tiến, quyền cao chức trọng.
+0.271	0.695	0.517	Người phối ngẫu bận rộn làm việc, dễ tốn hại sức khỏe, có
+0.216	0.672	0.554	duyên với người chung quanh, nhưng cũng dễ gặp nạn tai bất ngờ.
+0.279	0.628	0.439	Cung nô bộc phi Hóa Quyền nhập cung điên trạch:
+0.275	0.607	0.513	Giao du bạn bè ốn định, có thế duy trì lâu dải, càng lâu càng
+0.216	0.585	0.086	thân tinh.
+0.275	0.562	0.446	Chiêu đãi bạn bè ở nhà quá sang trọng và phô trương.
+0.275	0.542	0.509	Người phối ngẫu nắm quyền trong nhà, có nghè chuyên môn
+0.216	0.518	0.361	để mưu sinh, có tham vọng cao vẽ tiên bạc.
+0.271	0.495	0.517	Người phối ngẫu có năng lực tính dục khá mạnh, dễ có đào
+0.216	0.472	0.045	hoa.
+0.275	0.427	0.428	Cung nô bộc phi Hóa Quyền nhập cung phúc đức:
+0.271	0.403	0.517	Bạn bè ưa tạo sự chủ ý, thích phô trương, có năng lực kiễm
+0.216	0.382	0.420	tiên, lúc thủ tạc bạn bè thường xuất tiên nhiều hơn.
+0.268	0.358	0.520	Mệnh tạo có thế được thừa kế tổ nghiệp mà phát dương quan
+0.216	0.338	0.037	đại.
+0.275	0.293	0.428	Cung nô bộc phi Hóa Quyền nhập cung phụ mẫu:
+0.271	0.270	0.517	Sự nghiệp của cha mẹ gặp nhiều cạnh tranh, có phát triên tử
+0.216	0.248	0.123	nhỏ thành lớn.
+0.271	0.225	0.517	Bạn bè ưa sai bảo mệnh tạo, gây áp lực cho mệnh tạo; nếu là
+0.212	0.203	0.346	nữ mệnh, dễ bị bạn bè khác giới xâm hại.
+0.268	0.157	0.275	(3) Cung nô bộc phi Hóa Khoa:
+0.747	0.085	0.033	409

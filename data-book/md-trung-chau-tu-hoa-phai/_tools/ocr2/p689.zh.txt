@@ -1,0 +1,33 @@
+0.349	0.919	0.346	Cung phic dirc co "Liem Trinh, Tham Lang"， cung tir nir co
+0.308	0.899	0.069	tur H6a L6c
+0.346	0.874	0.349	Cung phiic dic la cung vi khi s6 cia hin nhan, cing la cung
+0.308	0.854	0.387	chi ve tu tuing npi tai cis mgt ngubty cin cung tit nie la cung chi vel
+0.308	0.832	0.387	dao hoa: tuing hop cung phic dic c6 "Liem Trinh, Tham Lang".
+0.308	0.811	0.387	thuing thuing ngim chi ngubi nay c6 nhifu duc vong. Cung tir nir
+0.308	0.788	0.387	tur Hoa Loc la mang "duc vong nay ra thuc hin, mang dao hoa gieo
+0.308	0.769	0.387	rdke diy thien ha, co dit lh co no. NEu "mbt nia kis" cia ban thufe
+0.308	0.747	0.387	menh cich niy. md ben Lai Jhong thf bo nguoi iy, ldic nay dimg hoi
+0.308	0.726	0.387	vin de "ngubi iiy co ngubi khic & ben ngoli hay khong'， vi khong
+0.308	0.704	0.387	chi co mit nguoi, md cang Nic cing nhifu, difu ban phai lo ling la
+0.305	0.682	0.223	ngubi ay co con o ben ngoii hay khing！
+0.349	0.636	0.213	Cung phu the co Hoa Loc Inim sinhl：
+0.349	0.616	0.346	Noi nguii iy khing chuyin nhat trong tinh yiu e ring khing
+0.308	0.594	0.387	duoe cing binh, nhung bat lujn thf nibo, chuyin aia ho lam cing
+0.308	0.572	0.387	khong khic bao nhieu. Vi nguit iy co co hoi "bit ch hai tay" nhifu
+0.305	0.551	0.390	hon ngubi binh thuing rat nhifu, trong hdn nhin ho cang khongchi
+0.308	0.529	0.387	co mot nguoi den cudi cing Vi curg phu the la vi tri vg chong giao
+0.308	0.508	0.387	dich, doi tuong cia ho tuyit doi khdng chi hiru tinh qua dem, thjm
+0.308	0.488	0.387	chico thE co hai vo tro Win. Co difu, xem xet tir minh bin cia ho, ban
+0.305	0.465	0.249	cing khing vira, muon phi thi phk, ai so al
+0.349	0.419	0.346	Cung ti ni phi Hba Loc nhip cung phu the, cung phu the
+0.308	0.397	0.226	tur H6a Loc, Hoa Quyen, hay H6a Khoa
+0.346	0.375	0.349	Gid thiet can cung ti ni lh At, trong cung phu the co Thien
+0.308	0.352	0.387	Co tu Hoa QuyEn, truing hop gitng t5 hop niy khong nhifu, ngoii
+0.308	0.330	0.387	tinh trang se "bat ch hai tay , cin neu ro, di lau nay ngubi vp di lam
+0.308	0.308	0.387	trau lam ngwa cho ho tir hie cin nghio kh6 cho soi lic tgo dung dugc
+0.308	0.286	0.169	su nghifp, van co the chia tay！|
+0.349	0.242	0.164	（3） Mau din ong lam kh6 wgs
+0.349	0.219	0.144	Hoa Ki o cung phic dirc
+0.346	0.197	0.346	Nigubi de co tinh cach tu hiy hoai la o cung phic dirc thiy
+0.308	0.173	0.385	Hoa Ki. NEu trong cung menh va cung phdic dir co cac sao lac ham
+0.305	0.153	0.387	vo lurc, Lpi gap H6s Ki minh tao hay suy hon tinh thiet, thieiu tu tin

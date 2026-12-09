@@ -1,0 +1,32 @@
+0.213	0.939	0.154	- Nguyên văn:
+0.218	0.895	0.446	Xương Khúc Phá Quân đông cung, chủ thủy ách.
+0.214	0.874	0.140	- Dịch nghĩa:
+0.218	0.851	0.634	Văn Xương, Văn Khúc, Phá Quân đồng cung, chủ về tai nạn
+0.142	0.829	0.115	sông nước.
+0.215	0.809	0.114	- Chú giải:
+0.218	0.786	0.240	Gặp sát tinh mới đúng.
+0.213	0.741	0.154	- Nguyên văn:
+0.218	0.698	0.396	Văn Xương, Tham Lang, chính sự điên đảo.
+0.213	0.677	0.142	- Dịch nghĩa:
+0.216	0.653	0.450	Văn Xương, Tham Lang, làm việc điên đảo.
+0.214	0.631	0.113	- Chú giải:
+0.216	0.609	0.534	Văn Khúc Hóa Khoa, Văn Xương Hóa Kị mới đúng.
+0.213	0.565	0.156	- Nguyên văn:
+0.220	0.544	0.170	*BE**
+0.218	0.520	0.300	Văn Xương Cự Môn đa táng chi.
+0.214	0.499	0.140	- Dịch nghĩa:
+0.216	0.477	0.427	Văn Xương, Cự Môn phần nhiều thất chí.
+0.214	0.454	0.113	- Chú giải:
+0.216	0.432	0.224	Giống chú giải trước.
+0.211	0.388	0.156	- Nguyên văn:
+0.218	0.368	0.320	t***ic*đ
+0.214	0.345	0.598	Xương Khúc lâm vu Sửu vị, thời phùng Mão Dậu cận thiên nhan.
+0.211	0.323	0.140	- Dịch nghĩa:
+0.216	0.301	0.634	Văn Xương, Văn Khúc đến hai cung Sừu hoặc Mùi. Lúc gặp
+0.140	0.278	0.501	cung hạn Mão hay Dậu, chủ về thân cận với vua.
+0.211	0.257	0.115	- Chú giải:
+0.211	0.235	0.637	Mệnh ở cung Sửu, vận hạn là cung Dậu; mệnh ở cung Mùi,
+0.136	0.214	0.713	vận hạn là cung Mão. Nguyên cục và vận hạn đều cần được cát hóa.
+0.140	0.190	0.345	Chủ về có thể thân cận quý nhân.
+0.138	0.148	0.230	KHÂM THIÊN GIÁM BÍ CÁP
+0.797	0.142	0.047	687

@@ -1,0 +1,18 @@
+0.275	0.920	0.498	Kidm tien nhe nhang, vui ve, vg ching co phiic cung huing.
+0.279	0.875	0.398	Cung phic dirc phi H6a Lic nhip cung tit ich：
+0.279	0.855	0.510	Dugc huing gene di trunyin t6t, co the khoe manh, khong c
+0.212	0.830	0.101	benh nang.
+0.271	0.810	0.498	T6 nghiep humg thinh, nhung khong nhat dinh se gitr dugc.
+0.275	0.787	0.245	Vo chong vui ve, hanh phic.
+0.279	0.745	0.413	Cung phic dirc phi H6a Locnhip cung thien di：
+0.271	0.723	0.368	Co the c6 t6 nghiep, co phic Hm cia t6 tien.
+0.275	0.612	0.405	Cung phic dirc phi Hoa Loc nhip cung no bfc
+0.279	0.589	0.435	LA nguii do luong khong tinh todn so do vGi ban be.
+0.279	0.569	0.488	Thich giao du tha tac voi ban be co chung thi hEu, so thich
+0.286	0.523	0.405	2ung phic dicc phi Hoa Loc nhfp cung quan 10c
+0.279	0.502	0.502	C6 16 nghiep. co phie iim, sir nghiep co chn co ving chdc
+0.216	0.478	0.468	cing ngiy cing manh hon, phdt trin theo nhftu huonig.
+0.286	0.325	0.487	Nguoi phoi ngiu kinh doanh tai nha, co the kinh doanh Ian
+0.230	0.305	0.439	n lien quan dein bat dong sin, kitim du tfen se mua nha
+0.271	0.148	0.517	Ngudi phoi ngiu co quan he xi hoi rat tot, cong vifc thuan
+0.491	0.105	0.297	TRUNG CHAU TIVI BAUSO-TIHOA PHAI

@@ -1,0 +1,21 @@
+0.308	0.919	0.385	he dio hoa, trong tim cia cufe sing dit het vio gia dinh. Nhumng
+0.305	0.897	0.387	neu cung thien di thay tu H6e KI, thi vin khing durps xem thubmng
+0.305	0.874	0.387	vin de sur co tai nan giao thing, nhat la lic cung dai van tring ditp
+0.308	0.855	0.385	voi cung tir nir cia thitn ban, o cung tir nir aia dai van （hie cung
+0.305	0.832	0.387	thien di cua thien ban） lai khoi ding tu Hba Ki cing phai thin trong
+0.346	0.768	0.346	Tren lh luin vE nhing tinh huadng c the xay ra o bdin cung
+0.305	0.746	0.387	menh, di ti, dien, cin phii luru g. Neu cung diin trach hay cung
+0.305	0.726	0.387	thien di cia thitn bin phi H6e Ki nhip cung phu mlu cia thien ban，
+0.308	0.702	0.385	do cing la "thiy tuyng' chi ve de co vin de"dich aing". Lic cung
+0.305	0.680	0.387	dien trach va cung thien di cia dai vin co hifn tuong nhu da thuit o
+0.308	0.658	0.385	trern, thi menh too cing khbng cin phli qua lo Ling. Vi con phai xem
+0.308	0.636	0.385	sa0 H6a Ki lh sao xung kich, I6n hay nho; va sao bi xung kich Ih sao
+0.308	0.614	0.387	Iom hay nho, moi co the dinh duoc mdc do nghiem trong cia nd, var
+0.308	0.593	0.385	con phai quan sft thon ditm xiy ra, d tim vi bri sao Hoa Khoa cia
+0.308	0.569	0.382	dai vin, xem co tic dung "phing hung hoe cit hay khong. T6m lai/
+0.305	0.549	0.387	hien tuong ti hba se tiy thule vio sao iin hay nho ma sinh ra inh
+0.305	0.525	0.387	huing ning hay nhe. Lic phin tich minh bin, ngubi doin phai tinh
+0.308	0.503	0.385	tim xem xet cic khi nilng co thf xiy ra kit qud phin tich chinh xic
+0.308	0.481	0.385	nhat la phai co tinh lien quan y tuong cia chc cung phi hba cing
+0.305	0.460	0.385	khong phai lh domn nhit, vi cing khing phii chi co mot ket quh duy
+0.305	0.439	0.033	nhsH

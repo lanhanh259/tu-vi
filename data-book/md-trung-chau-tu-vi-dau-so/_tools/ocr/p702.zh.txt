@@ -1,0 +1,37 @@
+0.142	0.935	0.706	qua khir deu het sach. Ong timg ding khoa Tir Binh de luan menh.
+0.142	0.913	0.156	ti tru nhu sau：
+0.216	0.892	0.347	Quy Mui, At Hoi, At Sinu, KiMao
+0.216	0.868	0.632	Trong tir try khong thay can "Nham"， doi vdi nguoi nay rot
+0.142	0.847	0.702	cuoc da co anh huong gi dac biet? Do la vao hai nam 30, 40 tuoi deu
+0.142	0.825	0.117	dai pha tai.
+0.218	0.802	0.626	Vi vay Vuong Dinh Chi lap tinh bian Dau So, de luan doan
+0.142	0.783	0.150	them xem sao.
+0.218	0.759	0.626	Cung tai bach co Thien Luong kem Thien Ma, Thien Viet toa
+0.142	0.737	0.704	thd, ta hoi Thien Co,Cu Mon Hoa Quyen, Thien Ding, Da La, Thai
+0.144	0.716	0.400	Duong, Thai Am Hoa Khoa, Linh Tinh.
+0.218	0.695	0.626	Pham Thien Luong & cung tai bach, at phai hoi hop Thai Am
+0.142	0.672	0.704	mdi co the phat phiic, giau co, nhumg lai khong wa gip cac sao co
+0.142	0.650	0.704	tinh chat bien dong. khong on dinh, cang khong wa gip sat tinh, neu
+0.142	0.627	0.702	khong se chu ve co nguy co pha san. Hien cung tai bach cua nguyen
+0.142	0.605	0.704	cuC lai co ca hai tinh hinh tren, do do co the tich liy tien cua, sau khi
+0.144	0.583	0.565	tich liy duoc mot so tien cia thi bi dai pha tan, that bai.
+0.218	0.561	0.628	Lic 30 tudi, vao dai han Ki Mui, cung tai bach cia dai han hoi
+0.144	0.539	0.700	Van Khic Hoa Ki. Nam Nham Ti （1972）， cung tai bach cia luru nien
+0.142	0.517	0.700	la Liem Trinh, bi Vi Khic Hoa Ki co Hba Tinh va Kinh Duong cia
+0.142	0.496	0.700	luru nien chieiu xa. Nhu vay, hirc hai sao Vin Khic Hba Kicia dai van
+0.144	0.474	0.700	va Vi Khic Hoa Ki cia luru nien von d hai cung do khong dinh dang
+0.144	0.451	0.698	deh nhau, cing khong cd tinh huong muon sao an cung, nhumg neu
+0.142	0.430	0.700	luru y se thay nam Nham Ti co Luru Khic bay vao cung Ti, tao thanh
+0.144	0.408	0.698	Luru Khic va Vii Khiic song Hba Ki. Hon nita con kem sat dieu den
+0.144	0.386	0.551	hoi Liem Trinh,vi vay ma xuat hien tinh trang pha tai.
+0.218	0.364	0.624	Den nam 1982, ngubi nay 40 tudi, trong dai han Mau Ng9.
+0.144	0.343	0.698	cung tai bach cia dai han la Tham Lang H6a Ki Day la nam Nham
+0.144	0.322	0.700	Tuat, cung tai bach cia huru nien la That Sat, xung hoi Tham Lang
+0.144	0.300	0.698	H6a Ki cia nguyen cuc va Vi Khic Hba Ki cia lunu nien, va lai Kinh
+0.144	0.276	0.696	Duong cia luru van va luru nien tring diep hoi d cung tai bach, nen
+0.142	0.253	0.187	lai xay ra pha san.
+0.218	0.233	0.622	Tuong lai deh nam 1992, 50 tubi, luru nien Nham Than, cung
+0.142	0.212	0.700	tai bach cb "Tir Vi, Thien Tubng"， hoi Vi Khic Hoa Ki: Thien Tuong
+0.139	0.190	0.701	lai bi Cu Mon Hoa Ki cia dai vin giap cung. e rang them mot Lan
+0.143	0.166	0.218	nira pha tan, that bai.
+0.143	0.125	0.225	KHAM THIEN GIM BI CAP

@@ -1,0 +1,35 @@
+0.219	0.918	0.543	3.2. CAC LOAI TU HOA TRONG BAC PHAI TU VI DAU SO
+0.275	0.873	0.513	Trong Tu Hoa phai, co may loai tir hoa nhur: tir hoa ［nam
+0.216	0.852	0.572	sinhl, tic tir hoa cia nguyen cuc; tr hoa ［dai vanl, tikc tir hba cia dja
+0.216	0.832	0.569	ban：； tir hoa ［lunu nien］， tic tur hoa cia nhan bin; va tir hba （can cung］.
+0.216	0.808	0.572	tie tir hba do can cung phi xuat va nhap cung niao do. （Dai da si cac
+0.219	0.787	0.565	chi luu thuoc Ti H6a phai deu khing ding phuong phap lusn doin
+0.216	0.765	0.572	"titu han%， vi n6 co cha mau thuin vGi Thai Tue luru nien va khong
+0.216	0.742	0.431	gan kit diroc voi he thdng tu hoa trong minh ban.）
+0.275	0.720	0.513	Ngutri co nam sinh khac nhau se co thien tugng tur hoa khic
+0.216	0.700	0.572	nhau de thanh tir hbn cia thien ban. Vi du nhur. Ngubi sinh nim
+0.219	0.678	0.569	Gidp Dir, ti hoa cia can Gisp Ia Liem Trinh Hoa Loc, Pha Quan
+0.216	0.655	0.446	HGa Quyin, Va Khac H6a Khoa, Thai Duong Hoa Ki.
+0.275	0.633	0.509	Cac ban feu bitt, chc sao d cac cung vi khac nhau （Ti, Siru，
+0.219	0.612	0.569	Dan, v.v..） se vi anh hurong cia cung vi ma ditu chinh tac dung cia
+0.219	0.588	0.565	ching. Lic cde sno nhap chc cung chire （menh, huynh de. v.w..）.
+0.219	0.568	0.565	ching se duroc pidi han sir menh do cung chic d6 giao cho, vi viy si
+0.216	0.542	0.569	Phat huy cong dung khdc nhau; vi vay tir hoa cang se tiay theo thc
+0.216	0.522	0.572	dung cia sao d timg cung chire mh ditu chinh thc dung. va bi cung
+0.216	0.498	0.572	chie do chi huy mi phat huy cong dung theo chire nang cla cung
+0.219	0.477	0.569	chic do, Vi vay. du tir hoa ［nam sinh］ gidng nhau, nhung moi mot
+0.216	0.453	0.353	menh bin deu se co anh huong khdc nhau.
+0.275	0.433	0.513	Lic tor hoa ［ndm sinh］ （tir hoa cia thien ban） theo cdc sao
+0.219	0.410	0.569	phin b6 trong che cung. dong thoi se hinh thinh co che tr hon cia
+0.216	0.388	0.569	can cung tir cung nay phi nhip cung khdc. Cac can cung nay la ton
+0.216	0.368	0.569	tai nhit dinh, nhumg khong c nghia la lic nio cing duroe vin dung.
+0.219	0.347	0.327	Thoi diEm ma ching duge ding din la：
+0.275	0.325	0.509	• Lic din dai vin khic, can cung minh cla dai vin si sinh ra
+0.219	0.302	0.565	t hoa. Gia thiet ban la menh thiy nhi cuc, nam nay 22 tu6i, viy sel
+0.219	0.280	0.565	sang dai vin （22-31）， nire la hanh trinh cuoc doi cia ban dtn giai
+0.216	0.257	0.569	doan 22-31 tuoi se tu dong bubc vao hanh han khac, luc nay can
+0.216	0.235	0.569	cung minh cia dai vin 22-31 tu6i se sinh ra tie hoa, day la tir hoa
+0.219	0.213	0.078	［dai vin］.
+0.275	0.190	0.509	• Ldic bi sao tr hoa ［nim sinh］ tac dong. Cung bi tir hoa ［nim
+0.216	0.142	0.022	62
+0.491	0.148	0.294	TRUNG CHAUTU VI DAU SO-TOHOA PHAI

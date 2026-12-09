@@ -1,0 +1,104 @@
+0.146	0.938	0.698	Duomg va Thien Hinh d6ng d6, cho nen khong nhimg chii vE cha
+0.148	0.916	0.696	nat trong han nay, hon nira, luru nien den hai cung Mao va Dau con
+0.143	0.894	0.319	；0 rang se cd su co pham phap.
+0.146	0.856	0.072	THIEN DI
+0.277	0.855	0.113	D TI TAT ACH
+0.431	0.853	0.053	M NGO
+0.489	0.855	0.084	TAI BACH
+0.610	0.856	0.117	K MUTTUNO
+0.768	0.856	0.072	C THAN
+0.146	0.844	0.064	C. THAN
+0.324	0.842	0.150	Tham Lang nupg （Loc）
+0.497	0.843	0.105	Titn Dbeg hdm
+0.671	0.844	0.095	Va Khdc hinh
+0.148	0.833	0.123	Thal Am hdm （Loc）
+0.324	0.830	0.074	KInh Duong
+0.497	0.831	0.086	Cy M6n hom
+0.674	0.831	0.115	Thita Tatmg mibu
+0.146	0.820	0.054	Loc Ton
+0.497	0.819	0.066	Linh Tinh
+0.671	0.820	0.060	Diu Kitp
+0.148	0.809	0.064	Thitn Tho
+0.320	0.806	0.078	Tuin Khong
+0.497	0.807	0.068	Thien Vitr
+0.671	0.807	0.064	Tam Thai
+0.146	0.796	0.056	Kitp Sur
+0.322	0.795	0.072	Thitn Khoe
+0.497	0.796	0.060	Dia Kitp
+0.671	0.796	0.060	PhiLitm
+0.148	0.785	0.053	Phi Toli
+0.322	0.783	0.060	Thitn Hu
+0.497	0.784	0.064	Tam Thai
+0.146	0.771	0.076	Nguye Dic
+0.499	0.771	0.062	Long Dirc
+0.320	0.760	0.039	72-81
+0.146	0.750	0.037	62-71
+0.320	0.748	0.033	Thai
+0.499	0.748	0.045	Dutng
+0.671	0.748	0.082	Trubng Sinh
+0.146	0.736	0.039	Tuyei
+0.146	0.718	0.080	GIAO HIU
+0.242	0.717	0.068	B THIN
+0.146	0.706	0.101	Thita Phi midu
+0.312	0.714	0.103	Duong nam
+0.146	0.693	0.117	Litm Trinh mgg
+0.320	0.699	0.105	Thuy nhicuc
+0.329	0.682	0.160	venh chu Tham Lang
+0.326	0.670	0.142	Than chi Hoa Tinh
+0.150	0.657	0.045	Hon CAi
+0.150	0.646	0.047	Long Tr
+0.144	0.623	0.045	52-61
+0.146	0.611	0.027	M8
+0.671	0.610	0.062	MGe Due
+0.144	0.591	0.088	SVNGHIEP
+0.253	0.592	0.060	A MAO
+0.677	0.591	0.074	HUYNHO
+0.770	0.591	0.072	N TUAT
+0.146	0.580	0.066	Thitn Qmn
+0.677	0.581	0.080	Tli Sutmit
+0.148	0.568	0.060	Thitn Phic
+0.671	0.568	0.051	Ta Phu
+0.152	0.555	0.051	teng Lotr
+0.671	0.555	0.080	PhurongCtc
+0.152	0.544	0.051	Thitn Hint
+0.674	0.544	0.068	An Quang
+0.669	0.531	0.072	Thitn Quy
+0.676	0.518	0.051	Quk Ti
+0.676	0.507	0.055	Gili Thln
+0.144	0.482	0.039	42.51
+0.148	0.472	0.018	Ti
+0.671	0.472	0.066	Quan Der
+0.144	0.453	0.103	DIEN TRACH
+0.248	0.453	0.156	G. DANPHUC DUC
+0.433	0.453	0.138	A SUU PHUMAU
+0.628	0.453	0.097	G.TIMENH
+0.671	0.448	0.166	ASXCa bneh（ke） Q.Hol
+0.144	0.440	0.099	PhA Qubnhom
+0.322	0.441	0.074	Vin Xuomg
+0.497	0.442	0.076	TeVibinh
+0.143	0.428	0.066	ThiEn Ms
+0.322	0.430	0.064	Van Khuc
+0.497	0.429	0.072	Tiet Khong
+0.671	0.430	0.060	Hbe Tinh
+0.146	0.416	0.070	Dia Kh6ng
+0.320	0.417	0.076	Thitn Khdi
+0.671	0.417	0.066	Thitn Tai
+0.146	0.406	0.056	Co Thln
+0.320	0.405	0.084	Thien Khong
+0.669	0.406	0.088	Thitn Ngrytt
+0.144	0.392	0.080	Nguytl Gili
+0.320	0.393	0.076	Tiet Khong
+0.144	0.381	0.064	Thitn Vu
+0.146	0.368	0.047	Am Sdt
+0.144	0.345	0.041	32441
+0.320	0.346	0.039	22-31
+0.146	0.335	0.035	Benh
+0.320	0.335	0.029	Suy
+0.454	0.310	0.074	H.271
+0.216	0.270	0.626	Nam Canh Than （1980）， cung menh la Vi Khiic （dai han thi
+0.146	0.248	0.696	Hba Khoa, luru nien thi Hoa QuyEn） c6 Thien Tudng va Loc T6n cia
+0.144	0.226	0.699	wnu nien ding do, them vao dd, cung thien di cia linu nien lai co
+0.144	0.205	0.698	Thien Ma cia huru nien bay vao, thanh cach luomg tring "L6c Ma
+0.143	0.182	0.502	giao tri"， vi vay chi vE nam do thu hoach rat kha.
+0.146	0.131	0.222	（HAM THIEN GIAM BI CAP
+0.791	0.128	0.043	61

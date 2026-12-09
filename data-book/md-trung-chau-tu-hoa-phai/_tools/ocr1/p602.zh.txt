@@ -1,0 +1,33 @@
+0.216	0.915	0.056	TuIEN DI
+0.346	0.917	0.063	TTATAC
+0.468	0.915	0.100	NOO TAI RACII
+0.743	0.915	0.041	THiN
+0.502	0.903	0.071	Thite Tefme
+0.320	0.845	0.033	THIIN
+0.747	0.845	0.037	DAL
+0.420	0.817	0.152	Nguoi sinh nim Citp
+0.316	0.775	0.041	MA）
+0.647	0.775	0.067	IMInE
+0.743	0.775	0.048	TUAT！
+0.651	0.763	0.078	Thai Dever ki
+0.316	0.705	0.112	DAN PHCC mic
+0.375	0.682	0.063	10unon
+0.372	0.670	0.093	AI VAN,LUUNIf
+0.480	0.635	0.045	H.3T
+0.275	0.588	0.517	Trong doi van （32-41）， luru nien 37 tudi din cung co Pha Quin
+0.212	0.567	0.532	Hoa Quyin （n.im sinh］. la nam nay chi vie vit va. （xem hinh 32）
+0.747	0.522	0.037	TIAN
+0.216	0.472	0.104	LU MIEN SI TLA
+0.297	0.452	0.037	TIN
+0.424	0.430	0.152	Ngueil sinh nsm Gitp
+0.747	0.385	0.041	TUAT
+0.216	0.315	0.082	IEN TISCII
+0.323	0.313	0.104	DAy RICCmG
+0.636	0.315	0.045	MEN
+0.658	0.305	0.048	Mw Tood
+0.476	0.245	0.048	H.32
+0.271	0.202	0.178	Vi Khic Hoa Khoa：
+0.271	0.177	0.249	- Chu ve danh vong tang cao.
+0.275	0.155	0.513	• Vi Khic H6e Khoa ［nam sinh） toa cung minh, thich hop thi
+0.212	0.112	0.152	KILEN TIIEN BE NGEI
+0.751	0.105	0.030	603

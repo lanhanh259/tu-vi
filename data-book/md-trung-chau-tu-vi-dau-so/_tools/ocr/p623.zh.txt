@@ -1,0 +1,41 @@
+0.136	0.937	0.497	khac vo.nir menh kh&c chong. （Xem hinh 250）
+0.211	0.915	0.128	-Chigii：
+0.214	0.894	0.637	Nam mnnh Thai Am Hda Ki ni menh Thai Durong Hoa Ki.
+0.296	0.852	0.025	n
+0.316	0.851	0.097	ICUAD HOU
+0.456	0.850	0.045	N00
+0.651	0.851	0.117	MU TAT ACH
+0.823	0.855	0.049	THAN
+0.694	0.840	0.113	Thaa Lang hbnk
+0.133	0.783	0.103	DOLN TRACN
+0.271	0.779	0.247	THibd| Nie motah sint nfeos Gitp
+0.692	0.783	0.084	TAI ByCM
+0.830	0.784	0.037	DAU
+0.694	0.770	0.111	TAba Ce nwet
+0.131	0.713	0.086	PRUCBUC
+0.269	0.713	0.041	MAO
+0.692	0.714	0.060	TiM
+0.823	0.714	0.045	TUAT
+0.690	0.700	0.078	Ti Vi non
+0.692	0.687	0.127	Tala Tetgwar
+0.269	0.642	0.045	DAw
+0.464	0.642	0.122	SUUT HELYYT P
+0.688	0.642	0.081	PTHE
+0.454	0.565	0.084	H. 250
+0.201	0.517	0.164	-Nguyen van
+0.205	0.495	0.363	陀罗腦書造景巨，伤痘帶疾且利伤.
+0.203	0.470	0.651	Ed La hin aong plaiong Sat Cu, thuamg tim di tift thi hinh thcomg.
+0.199	0.449	0.148	-Didh nghia：
+0.201	0.424	0.676	Da La b aung him ghp Thit Sat, Cu Min, dhi vE bi ton
+0.123	0.399	0.431	thwrong, tin tit, mni cion bi hinh thusong
+0.195	0.377	0.129	-Ch pi
+0.199	0.354	0.460	Ely lia noi t bon aung Dan, Thin, Ti Hoi.
+0.199	0.307	0.164	- Nguyen van：
+0.205	0.285	0.292	院罗會雅堂命支，什例风流。
+0.201	0.260	0.495	Di Le Then Long bgm maesh Dirn, Linh liphong hins.
+0.197	0.238	0.152	- Did nghia：
+0.197	0.213	0.682	Da La Tham Lang koa mknh & aung Din, dhai vE Lanih bpi.
+0.117	0.189	0.131	plaonghms.
+0.193	0.166	0.125	-Chi pi
+0.197	0.142	0.678	Xean chc mtuc Iitn quan den cach auc 'Phong hnu thhi trupng*
+0.119	0.118	0.175	tnong sfich niy.

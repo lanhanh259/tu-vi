@@ -1,0 +1,37 @@
+0.346	0.919	0.346	• Cung tuing mec xem hinh dang ngi quan, difn mgo, la
+0.308	0.901	0.385	nhing bo phin thE hitn ro tinh di truytn （vin6 la cung vi thien di
+0.308	0.877	0.098	cua cung tat ach），，
+0.346	0.855	0.349	• Chi vE dong ho, noi sinh ra, mbi gidi, hoje ding tri tue de
+0.308	0.833	0.387	kitin tifn （lic lusn ve "tai quan'， lujn ve "thien tai" （Nie tien thu
+0.308	0.813	0.310	nhip khdng thuong xuyen） cing ding cung phu mlu.
+0.349	0.769	0.344	（2） Ham nghia dlc dinh cia cung vi phu miu sau khi chuyin
+0.308	0.749	0.033	hodn：
+0.346	0.727	0.346	• Cung phy mlu lh cung vi phu mfu khi cung menh Iip that
+0.305	0.705	0.387	ot ding de xem ch tinh va chch cuc cao thhip cia cha me; dhi val
+0.305	0.682	0.387	duyin phjn gica mfnh tpo vot chua me holc clijp tren, xem diy mong
+0.308	0.660	0.382	the nio. Cung phu mau cing l cung vin thu, xem vE cong danh hor
+0.310	0.640	0.382	Iuc cia menh tao; xcm hinh dang nga quan, difn mao bE ngoli va
+0.308	0.618	0.126	chi s8'IQ cao hay thip）
+0.346	0.598	0.346	• Cung phu mlu la cung vi phie die khi cung huynh de l6p
+0.308	0.574	0.385	thsi cuc ding dE xemn phdc phin, aic tinh quan nifm, I tuing, thi
+0.305	0.556	0.156	hieiu, tam trang cia anh em
+0.346	0.532	0.346	• Cung phu mau li cung vi difn trach khi cung phu the lip
+0.305	0.512	0.387	thai cuc ding de xemn "kho ten" cia ngubi phai ngiu, va boil cinh
+0.305	0.488	0.387	gia dinh cia nguor phsi ngiu. Cing cha vE hon nhain tinh duyin，
+0.305	0.466	0.387	cung phu miu la noi hon nhin qury vE, cho nen chi vE danh phin
+0.305	0.446	0.374	cia hon nhin va giliy ding ki kif hin, sinh hogt hon nhin gia dinh.
+0.344	0.423	0.349	• Cung phu inlu la cung vi quan lfc, cing lh cung vi "khi so™
+0.305	0.397	0.387	khi cung nir na Lbp thui coc. Laic xem cung tt ni thi no la cung vi
+0.305	0.377	0.387	hop thc pham hop thic iSt hay xfiu difu co thi thily o diy cung phu
+0.305	0.359	0.387	mau; con ding dE xemn hioe luc cia con cali, vin the su nghitp va bieu
+0.305	0.337	0.092	hifn cia con cht
+0.344	0.315	0.349	• Cung phu mlu la cung vi n6 boe khi cung tai bech Lip thai
+0.305	0.293	0.387	cuc: ding dE xem tinh hinh tien bac cia ching sinh giao dich, bitn di|
+0.305	0.271	0.387	the' nao; cung phu miu trong truing hop niy chi ve tinh hinh tien
+0.305	0.251	0.387	bac cat hung ting gidm tha nho, co litn quan deh chi phitiu, khe unbe，
+0.305	0.227	0.385	thuing thaty tien bac that bai 6 oung phu mSu lh co lien quan der
+0.305	0.204	0.177	vin thur kha uoe, giaiy bio dim
+0.346	0.184	0.346	•Cung phy miu l cung vi thien.di khi cung ht ach lip thai
+0.308	0.163	0.385	axt. Cung phu milu con la tuong mgo cung, chi ve tit ach cia tim
+0.308	0.113	0.021	306
+0.495	0.116	0.195	IRLNG CHAL TE NTBAU SO•TLL HOAPHA

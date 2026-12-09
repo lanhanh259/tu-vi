@@ -1,0 +1,31 @@
+0.308	0.918	0.387	chi y. C6 lic "phat khing' kn, deo dinh "ching" nhur sam, danh
+0.308	0.894	0.387	chet caing khong rot. Liic yeu cudng nhift tinh cach nby duong nhitn
+0.310	0.874	0.385	se dbi nguoi yeu thuong Ini, mit khi yeu qud cuing nhift，. co the lam
+0.308	0.852	0.185	cho “nguoi aynuot khong trod
+0.349	0.811	0.146	Thai Am cung tai bach
+0.349	0.790	0.344	Thai Am la sao ding tifu chuin cia "bi me'， va "quy ba"，
+0.308	0.769	0.387	Nhug ngubi co Thai Am o cung thi bpch, di trong thupc lf chua chle
+0.308	0.746	0.387	di nhur vay. trong Iing "mdt nia kis' ban lh ngwoi phu nir day nir
+0.308	0.724	0.387	tinh, diu dang nhu mi, ci chi giing nhu nuoc hoa lam cho nguoi ta
+0.308	0.702	0.387	me man, dfu chodng mdt hoa Difu quan trong hon lA, ban co ving
+0.308	0.682	0.387	tay diu dang, co the de ching tua vho, ban lh bh cing df chang
+0.308	0.662	0.385	trinh comn gio blo, lh nol cusi cing ching quay vE ldc mft mol..
+0.308	0.638	0.385	Duong nhitn, nhing difu ndy dfu do ching tudng tuyng qus nhifu
+0.308	0.618	0.387	Ngubi co Thai Am o cung tli bch, c6 2/3 tnoing hop Ih cung minh
+0.308	0.594	0.387	vo chinh difu hole Thien Co toe thi. Tua vho u? Khing lam hong
+0.305	0.572	0.349	viec hay gay ra chuyen thi "nguoi ay phli cam ta trot dat roi！
+0.346	0.529	0.154	Vin Khic o cung tai bach：
+0.349	0.507	0.344	Di khong phai lh chinh tinh, sike manh cing khong Iom Im
+0.305	0.485	0.387	nhung trong Tir Vi Diu S6, Vin KhGc lh sao dao hoa mot trim ph.in
+0.305	0.461	0.387	triim. Gid thiet cung tai bach cus ban co no, trong long "mot nira kia™
+0.308	0.441	0.385	ban la mot co gai 'ngot ngio, thdng minh khi al hay ning niu, lGc
+0.308	0.421	0.385	sing chung voi ban se khoi dly oai phong cia nguol din ong mudn
+0.305	0.399	0.387	bio ve ngubi yeu be bong cia minh, lam ls chdn cho ban, Lam mai
+0.308	0.377	0.385	che ning che mua.. Duong nhitn, do dfu lh "cim gibc" cia "ngudt
+0.308	0.354	0.385	ay.con tren thuc te thi the nao? Noi khing chimg ban con che cho
+0.308	0.333	0.151	cho “nguoi Sy nhieu honl
+0.346	0.288	0.346	Trin la nhimg sao turyng trung cho hinh tuyng cis nhimg
+0.305	0.266	0.387	ngvoi vo hay nguoi yeu trong ling nguoi din 6ng cia minh, thuc ra
+0.308	0.246	0.385	day deu Ih lujn gibi cich nghi cia "nguii sy". con thuc te nihu the
+0.305	0.222	0.387	nao Lat L chuyin khac, cin phai xem xet tinh hinh o nhitu cung
+0.305	0.204	0.036	khic！

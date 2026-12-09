@@ -1,0 +1,37 @@
+0.308	0.919	0.221	tinh, nên cũng thích họp với võ nghiệp.
+0.346	0.897	0.349	- Tố họp "Liêm Trinh, Thiên Tướng", vì "Từ Vì, Thiên Phú"
+0.308	0.875	0.387	cùng tọa thủ cung quan lộc, nên có thế đảm nhiệm chức vụ cỡ văn
+0.308	0.854	0.200	hoặc lập kế hoạch trong công ti lớn.
+0.349	0.832	0.346	- Tổ hợp "Từ Vì, Thiên Tướng", vì "Vũ Khúc, Thiên Phú" ở
+0.308	0.810	0.387	cung quan lộc, là tiếp cận vị trí trung tâm quyên lực, nên có thể làm
+0.308	0.788	0.387	thư kí cao cấp hay chuyên viên cố văn, hoặc làm việc cho co quan
+0.308	0.766	0.156	công hay xí nghiệp loại lớn.
+0.349	0.724	0.177	Cung tải bạch có Thiên Lương:
+0.349	0.702	0.344	Thiên Lương tượng trưng cho y liêu, pháp luật là "ấim tinh"
+0.308	0.682	0.387	(sao che chỏ), tuy bản thân là sao rất trấm ổn, nhưng vì Thái Âm
+0.308	0.658	0.385	luôn luôn tam hợp với nó, do đó Thải Âm ở cung vượng hay hãm sẽ
+0.308	0.638	0.385	có ảnh hưởng cực lớn. Nếu Thái Âm ở cung vượng, thì công việc của
+0.308	0.616	0.385	Thiên Lương sẽ có xu hướng ổn định và bảo thứ; nếu ngưọc lại, thì
+0.308	0.594	0.385	nghề nghiệp sẽ nhiều biến động và thiên về tính chất nghiệp vụ hơn.
+0.308	0.572	0.254	Các tố hợp Thiên Lương ở cung tải bạch như:
+0.349	0.551	0.344	- Thiên Lương độc tọa ở cung Tì thì cung quan lộc là Nhật
+0.308	0.529	0.385	Nguyệt đông cung, nội dung công việc có liên quan đến y liệu hay
+0.308	0.507	0.387	tôn giáo. Nếu Thiên Lương đặc tọa ở Hợi, thì thích họp làm công
+0.308	0.485	0.310	chức hoặc công việc có liên quan với lãnh vực pháp luật.
+0.349	0.466	0.344	- Thiên Lương ở cung Mùi thì Thái Âm độc tọa ở cung Mão.
+0.307	0.443	0.385	là lạc hăm, có thế làm những nghề nghiệp có tính phục vụ. Nếu
+0.308	0.419	0.385	Thiên Lương ở cung Sửu, vi Thái Âm ở cung vượng, nên có thể làm
+0.305	0.399	0.290	những công việc liên quan đến y học hoặc xuất bản.
+0.349	0.375	0.344	- Thiên Lương ở cung Tỉ hoặc Ngo, thì cung quan lộc có Thái
+0.308	0.357	0.387	Ảm và Thiên Cơ. Trường hợp Thiên Lương ở cung Ngo, có khả năng
+0.308	0.335	0.385	làm những công việc như chuyên viên thiết bị y tế, hành chính bệnh
+0.305	0.313	0.387	viện; nếu Thiên Lương ở cung Tỉ, có thể làm những công việc liên
+0.305	0.291	0.387	quan đến pháp luật (như bộ phận phụ trách các văn để pháp luật của
+0.308	0.269	0.377	công ti hay tập đoàn) hoặc nhân viên công chức, thậm chí là luật su.
+0.346	0.247	0.346	- Tố hợp "Thái Dương, Thiên Lương" là thiên nặng khuynh
+0.308	0.226	0.385	hướng làm những công việc liên quan đến pháp luật (như bộ phận
+0.308	0.204	0.385	phụ trách các văn đề pháp luật của công ti hay tập đoàn) hoặc nhân
+0.305	0.184	0.387	viên công chúc, nếu cách cục cao, có thể thành bác sĩ; nhưng trường
+0.305	0.160	0.387	hợp Thái Âm ở cung Tị thì thiên về nhũng nghề nghiệp có tính phục
+0.305	0.114	0.023	222
+0.495	0.120	0.197	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHẢI

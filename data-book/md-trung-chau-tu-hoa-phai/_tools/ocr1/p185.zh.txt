@@ -1,0 +1,38 @@
+0.216	0.917	0.576	phsi nghu, cho nen ngudi phoi nghfu duoc phiic am, khien tharb
+0.219	0.893	0.175	danh dugc nang len.
+0.275	0.873	0.517	（2） Nhu da thuat, cac truong hop tir hoa o cung Juc than deu
+0.219	0.850	0.572	co dic tinh so sanh, hay binh pham uu khuyet diem. Do do truong
+0.216	0.828	0.576	hop Hoa Khoa d cung phu the la chi ve ngubi phoi ngiu co hoc vain，
+0.216	0.808	0.576	hosc hoc lurc cao hon menh tao; khi chat va dien mao be ngoai, hoic
+0.216	0.783	0.535	tham chi ke ca cach noi nang cua ho, deu vin nha hon menh tao.
+0.275	0.762	0.517	（3） Nhumg vi H6a Khoa co khi chat noi bat, danh tieng be
+0.216	0.742	0.580	ngoii duyc naing Ien, cho nen lugn ve tien bac thi ngubi phoi nghu
+0.216	0.717	0.580	khong hon menh tao dupc, mire d6 giau co cia gia dinh cing khing
+0.216	0.695	0.569	tSt hon menh tao, nhung co the dofn dinh Ja co gia canh thanh bach.
+0.271	0.673	0.520	（4） Hoa Khoa co tdc dung "che cho"， xet d phurong dien khic，
+0.216	0.652	0.580	mot khi hon nhan thinh Isp. khong chi chi ve menh tao che cho, bao
+0.216	0.628	0.580	vf ngubi phoi ngiu, mh doi voi bin thin menh tao cling se nho hon
+0.208	0.607	0.587	'nhan thinh Iap ma tac aong cia Hoa Khoa bat dilu the hifn, nen
+0.216	0.585	0.576	duge su tro gidp cia nguoi phbi ngliu, lim cho hinh tuong, danh
+0.216	0.562	0.506	vong cho din dia vi xi hoi cia hai nguoi diu duroe naing Iin.
+0.279	0.538	0.517	（5） Do Hoa Khoa d cung phu the, thuring thuing sau khi hon
+0.216	0.515	0.580	nhin thanh Iop menh tqo moi duoc sur trg Juc cia Hoa Khoa, tic nhi
+0.216	0.493	0.576	cd ngubi phdi nglu ma dio vi xi hoi hay danh teing duoc ning Len，
+0.216	0.470	0.576	ngudl phoi ngiu lei tro thainh quy nhin ctia menh tao, luin cho din
+0.216	0.450	0.569	ngon nguion thi nguoi phoi ngau vi menh tao Ja qgug nhan caa nhau.
+0.271	0.428	0.524	（6） H6a Khon d cung phu the la chi vi menh tgo ft se co doi
+0.216	0.405	0.576	tuong tinh cam, khong phai la ngubi don than; nhung mubn biet co
+0.216	0.382	0.517	sGng voi nhau Iau dai hay khong, thi phai xem cung phiic dirc
+0.275	0.362	0.520	（7） Nhung vi luc tac dong cia H6a Khoa khong phai la"mau
+0.216	0.338	0.580	Ie. khong yin dink bit Cn"， nen cufe hon nhan cia minh tao khing
+0.216	0.315	0.580	phaila "tieng set ai tinh"， phin nhieu la Jam quen theo phuong thirc
+0.216	0.293	0.580	tnuyin thong hay co tinh yeu theo kieu Jira chay am i, nhung do tinh
+0.204	0.270	0.580	.chlt cia H6a Khoa, nen cang co y tuong “nurdc chay thinh muong”.
+0.275	0.250	0.517	（8） H6a Khoa co tac dung trat tur hoa, luru thong, hoa hop，
+0.216	0.228	0.580	nhung Hba Khoa & cung phiu the lai khong phai la luc bao ve hon
+0.216	0.205	0.580	nhan, tire khong chi ve se khong li hon, boi vi lam quy nhin cua
+0.216	0.185	0.405	ngubi phoi ngfu ding Ia chuyin Lao tam lao luc.
+0.271	0.162	0.520	（9） Hoa Khoa co tac dung dan dao kieu Lanh manh, tich cuc；
+0.216	0.140	0.576	doi voi cung quan l6c, trrong hop cung phu the co Hoa Khoa （nam
+0.216	0.092	0.033	186
+0.494	0.095	0.297	TRENG CHAU TE YT DAUSO -TOHOA PLAI

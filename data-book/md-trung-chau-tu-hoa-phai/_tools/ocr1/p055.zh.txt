@@ -1,0 +1,26 @@
+0.271	0.917	0.520	Ngoai ra, lai nhan cung con la diem chuyen hubng cia vin
+0.212	0.892	0.580	trinh, Lic dai van nhap lai nhan cung c6 tht xem day la su kich phat
+0.212	0.870	0.580	co che khoi dong, hoac lam ditm dirmng cuoi cing. Xin t6m tit ve lai
+0.208	0.848	0.190	nhan cung nhur sau：
+0.208	0.760	0.368	hon Inam sinh］， truc titp nhip vio "dung".
+0.264	0.738	0.428	• Lai nhan cung c6 12 logi nhin duyin khic nhau.
+0.264	0.717	0.528	• Lai nhan cung la noi im duong hoa khi, tao thinh dong
+0.208	0.693	0.197	hudng cho menh vin.
+0.264	0.652	0.416	2.3.2. Muii hai nhin duyen cia Jai nhin cung
+0.271	0.605	0.513	Lai nhan cung d sdu cung duong （cich tur Iap cach）， thuos
+0.216	0.585	0.569	sung vi d trang thdi tinh: tam hop cia cung phic dic + tam hop cin
+0.208	0.563	0.112	cung menh.
+0.264	0.540	0.528	Lal nhin cung o sdu cung im （chch tha 1Ap）， thudc cung vjo
+0.204	0.515	0.587	rrang thai dong: tom hop cia cung dfen trach + tam hop ctn plhiu
+0.212	0.495	0.056	miu.
+0.268	0.385	0.379	• Tam hop cia cung din trach, ba cung am.
+0.271	0.342	0.520	"'Lai nhin cung" chia ra thinh hai nhom chinh, co g nghia
+0.212	0.318	0.082	nhu sau：
+0.268	0.275	0.294	（1） Tam phuong cia cung menh：
+0.268	0.250	0.528	"Lai nhin cung” d tam phuong cia cung menh （menh, tai，
+0.227	0.228	0.550	uan） va "lai nhan cung" d tam phuong cia cung phic dirc （phi
+0.230	0.208	0.349	w the） la thuGc cach tur lap, tur lap canh sinh
+0.268	0.185	0.528	•Ocung menh: la ch tinh, tam trang anh huing din cubc doi
+0.216	0.163	0.123	cia minh tao.
+0.271	0.142	0.520	- O cung tai bach: la phuong thic kitm tfen anh huing den
+0.487	0.095	0.305	TRUNG CHAU TIVI DAU SO - TITHOA PHAT

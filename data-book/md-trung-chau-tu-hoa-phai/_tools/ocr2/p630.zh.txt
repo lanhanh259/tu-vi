@@ -1,0 +1,32 @@
+0.310	0.919	0.382	co thve co nhieu ngdi nha sang trong, holc dua vio mua bin bat dihg
+0.308	0.901	0.385	sin mni kiem Wi holc cho thue mni tro nin giau co: phan nhifu c6 thal
+0.310	0.877	0.382	giao du voi nguti quyin quy. niho do biet dupc rit nhifu thong tin，
+0.308	0.857	0.387	gidip danh gia chinh xie trong vife diu tur bat ding sin Duong
+0.308	0.833	0.385	nhiin co Vi Khic H6a Lie （Vi Khic nhip mitu） hojc Tham Lang
+0.308	0.813	0.387	Hba Lic （Tham Lang mifi, vuyng） ding cung hay chitiu hoi, nha d
+0.308	0.791	0.385	cing iat sang trong, khs xa hoa Thitn Phi, Litm Trinh~o cung dien
+0.308	0.769	0.385	trach nfu khong gip sat tirh thi co the giir dupc sin nghitp 16 tien，
+0.308	0.749	0.385	nhung Litm Trinh dfe tpe Iai thily Dia Knong Dia Kitp hofc H6a Ki
+0.308	0.726	0.385	thi khong cich nbo duoc thia k sin nghitp 15 tiln. Liem Trinh Hoa
+0.308	0.704	0.338	Kio cung difn trach phin nheu chi vE nhd o thitu anh sing.
+0.349	0.660	0.331	Cung dien trach hay cung tat ach co TA Phu hoic HGu Bat
+0.349	0.640	0.344	Cung tit ach la cung vi khi s6 cia cung difn trach, cin Ta
+0.308	0.618	0.385	Phuy va Hinu Bat la chi vE"nhifu"， do do lic cung tit Ach holc cung
+0.308	0.598	0.385	ditn trach （cia dai vin hoje Iuinu nitn） xust hifn Ti Phu hoic Hinu
+0.308	0.572	0.385	Bit thuring thuriong ngim bdo se co nhifu but ding sln, co nhuieu
+0.308	0.551	0.385	nhi. Nhumg "nhifu" khong co nghia lh co gis urj lon: o day con co y
+0.308	0.529	0.385	tuong khic la nha o di timg tu b5 nhifu, thjm chi co the lh xay dung
+0.349	0.461	0.159	Cung difn trach co Lie Ton：
+0.349	0.439	0.344	Nha chc ban di bift, cung co Loe TOn tit nhitn se bi Kinh
+0.308	0.416	0.385	Duong va Dh La ghp cung thing thuing nguii ta cho rang bi hai
+0.308	0.396	0.385	hung tinh nay gidp cung Ih rat hing. Thuc ta, trir phi trong cung la
+0.308	0.374	0.382	vo chinh difu ma co Lic T6n, hol trong cung c6 sho Hoa Ki toa thi，
+0.308	0.352	0.382	neu khong cung niy se c hifn tayng duroe bdo v tring tring
+0.308	0.328	0.385	khong hung chit nio, Nhurg dupc bho ve tring tring tic co y
+0.308	0.308	0.385	turong day Bh toa rha Nin. Do d6, cung diin trach o6 Lic Ton, thong
+0.308	0.286	0.385	thuing deu se o trong nha niy rat lau, nhia co chit huryng rat cao，
+0.308	0.264	0.385	thich hop ding dE o, khing nen miua bin: nftu mubin mua nha de
+0.308	0.244	0.218	diu co, rat co tihe se "bi ker- a trong do
+0.349	0.200	0.318	Cung dien trach c6 Thit Sit, Phi Quin, hay Tham Lang
+0.349	0.178	0.344	Chi vE thuong hay mua ban, dot aoinhi 6, nhat ia thay Pha
+0.308	0.157	0.385	Quin, lh ngim bso gie nghitp gAp nhieu thang trim Duong nhitn o

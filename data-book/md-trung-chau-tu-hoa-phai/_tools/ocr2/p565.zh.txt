@@ -1,0 +1,32 @@
+0.308	0.918	0.387	Iuong co luc hanh ding Thuing thiy Ti Vi Thien Pha hinh dong
+0.308	0.899	0.385	chjm chap, netu c6 Thitn Ma ding cung thi tang nhani Juc hianh
+0.308	0.875	0.387	dong: Con lien quan den "Phu thi mi'， v.w.. phan nhifu. la co y
+0.308	0.855	0.385	nghia: vat va bon ba, hoic lam nhifu ma ching huring dupc baol
+0.308	0.833	0.385	nhieul Thoi xua giao thong khong tifn Iot xuat hinh di xa la mot dai
+0.308	0.811	0.385	sU, di bo hay di xe, thuyin thoi gian deu kko dii, phai tinh todn, lol
+0.308	0.791	0.387	nghi nhieu ve vain de an nguy. cho nin d5i vol vain de hung cat cia
+0.308	0.769	0.387	Thien M&， mic do thufn Joi rat lh quan trong: o thoi hifn dgi giao
+0.308	0.746	0.387	thong tien Iot. "dich ding' cia npiy nedy di lam la chuyen binih
+0.308	0.726	0.385	thuing, cho nen hifu nang cia Thiin M khGng con quan trong nhu
+0.349	0.663	0.095	5.1.23. Lfc Ton
+0.349	0.620	0.344	Lc TOn Ki th6, thofe &im, Ih sao thufe tinh he Bac Dfu, hoa
+0.308	0.596	0.385	khi Lam "phu, la than bong loc, la sao cai quan Igt loc, co the che hoa
+0.308	0.577	0.385	gisi nguy. cing Ih mot sao qug nhin, la ngwbi tim tinh thing thin，
+0.308	0.552	0.385	thong minh, hoc rong da ning, tuong mgo diy din, vimg vang
+0.308	0.532	0.287	thanh ti, co bin tinh chiu kh6 chiu cue dE lim gilu.
+0.346	0.510	0.346	LAc TOn lh sao "chinh tii"， nin nhip cung mfnh hafe cung tii
+0.308	0.488	0.151	bach, laytuong: co tien al
+0.346	0.466	0.344	Lie Tin nhip cung difn trach, lh g taong sing Lip co nghitp
+0.346	0.444	0.346	Lix TSn nhjp cung phu mfu chi ve sing tho, vin nien co
+0.308	0.424	0.223	tien. cha me ph.Sn rhifu lh nguoi vat va
+0.344	0.401	0.349	Loc TOn khing nen nhjp cic cung luc thin, la y tuong: kha
+0.308	0.379	0.262	vo duyin vbi ngvoi thin, di xdy ra tranh chip.
+0.346	0.357	0.346	Lix Tin nhip cung tit ach, lh g tuayngs tusi tre co the hur
+0.308	0.337	0.110	nhuoc, nhieu benh.
+0.346	0.311	0.279	Loc Ton gap Hoa Loc, la y tuong: tien din tir diu，
+0.346	0.291	0.310	Lic Ton gip H6a Ki la g tuong: tin ding vao cho nio.
+0.349	0.253	0.087	5.1.24. Am Sat
+0.349	0.207	0.344	Am Sit trong t6n gibo la ma quj. & van s5 thi chi vE pham
+0.308	0.185	0.385	hoa tifu nhin, bi hoa tifu nhin tiem phuc; n6 chi o 6 cung duong Ti
+0.308	0.163	0.385	Din, Thin, Ngo. Thin, Tust. Am Sit nhip cung minh hay cung than
+0.667	0.113	0.021	565

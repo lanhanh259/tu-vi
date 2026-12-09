@@ -1,0 +1,29 @@
+0.308	0.919	0.208	4.7. HINH PHG COA THIEN PHC
+0.346	0.875	0.218	4.7.1. Y tugng co ban cia Thitn Phi
+0.349	0.833	0.067	Gioi thieu：|
+0.349	0.811	0.346	Thien Phi Ia sao thi nhit cia Nam Diu, lh chi cung tal bach
+0.308	0.790	0.387	va cung ditn trach, cin goi lha "Lie khG" （Kho l6x）. gibi tich liy tien
+0.305	0.769	0.390	bac md thinh danh, cal quin vife ra Venh, quin hat bay sno khic cia
+0.308	0.747	0.387	Nam Dliu, c6 thi ning Uinh dao, thiing ngv. con coi sde vE "phde" va
+0.308	0.726	0.195	"quyEn"， cho nen rlt co "quy k.
+0.346	0.684	0.346	Bifu hifn be ngodi ving ving. co tinh chit bdo tha 6n dinh，
+0.308	0.662	0.385	thudc mlu ngvbi ngoli nhu trong crong, thdng minh, co nghi luc，
+0.308	0.638	0.385	rit man chm, con co kihh ning thich imng voi holn canh, gibi hoa giull
+0.308	0.618	0.385	tranh chlip, rhc roi. Thien Fha lh sao chi vE 'y thupc'"， cho nen y thuc
+0.308	0.596	0.387	khong thieiu, thich ra Jenh ngubi khic, nhung Ial khdng wa bi di
+0.305	0.574	0.346	huy, la miu ngubi an phin gi quy ci, co thien phi thim mi.
+0.346	0.556	0.064	Dicdifm
+0.344	0.530	0.349	（1） Nang Iuc “tu thi" manh, ua si difn, xem trong thin phin
+0.308	0.508	0.054	va djavi
+0.346	0.487	0.346	（2） Thitn Fhi va Thitn Tudng dfu lh sao duy ml, yeu chi dep.
+0.308	0.465	0.385	Thien Phi co khuynh hudng thanh nhs trang trong, doan trangs con
+0.308	0.441	0.149	Then Tuong thu ua hoa le.
+0.346	0.421	0.349	（3） Nguii c6 Thien Phi thi minh xem trong thuc tE, c6 long
+0.308	0.397	0.385	ty tin va tu phu: tuy bung da ring rai, nhung doi voi thie ma minh
+0.308	0.379	0.385	chiip tnurde thi khur khur c chaip, cho nen ft nhifu cing Ia ngubi tinh
+0.346	0.335	0.064	Hinh thii：
+0.346	0.311	0.346	（1） Mit vuong hoi tron, sic mjt vang kem do, nam minh
+0.305	0.291	0.387	turong mgo thanh ni; nir menh cing chi ve tharh ti, thiry mi. diu
+0.346	0.246	0.346	（2） Ngubi co Thien Phd thd minh o cac cung Ti, Ngo, Mao，
+0.308	0.224	0.385	Dau, Sinu, Miui thi voc ngubi khd cao, hoi diy din o hai cung Ti, Hoi
+0.305	0.204	0.367	thi cao leu ngheu; d cac cung khbc thi thube vbe ngubi trung binh

@@ -1,0 +1,76 @@
+0.129	0.937	0.715	mang cach cuc nay stra doi lai, do la lay Loc Ton hoac Hda Loc thu
+0.129	0.914	0.715	cung menh, gap Hoa Khoa la hop cach. Vi vay ten goi cia cach cuc
+0.129	0.892	0.715	phai la "Loc hoi khoa danh cach". Boi vi xa hoi hien dai xem trong
+0.127	0.870	0.671	loi loc, co tien tai roi moi co thanh danh, vay moi la thugng cach.
+0.131	0.831	0.054	TUNG
+0.277	0.828	0.105	T PHUTHE
+0.446	0.829	0.037	NGO
+0.485	0.830	0.090	HUYNH DE
+0.630	0.831	0.097	MUIMENH
+0.786	0.830	0.051	THAN
+0.131	0.818	0.091	Thai Am hdo
+0.316	0.818	0.117	Tham Lang iumig
+0.493	0.817	0.105	Thitn Dong hdm
+0.671	0.818	0.140	Vo Khie binh （Khos）
+0.493	0.805	0.085	Cu MBn hdmi
+0.669	0.805	0.123	Thitn Tumg mdu
+0.131	0.762	0.081	TAI BACH
+0.265	0.762	0.053	THIN
+0.314	0.760	0.068	Vidu1：
+0.673	0.762	0.072	PHV MAU
+0.803	0.762	0.037	DAU
+0.133	0.749	0.103	Thien Phu mueu
+0.136	0.738	0.154	Litm Trinh vtrony （Loc）
+0.314	0.743	0.117	Sinh nam Giap
+0.673	0.750	0.112	Thai Duong nhdn
+0.669	0.738	0.119	Thien Lurong binh
+0.314	0.729	0.308	Co tieng tam trong giti kinh te tai chinh
+0.133	0.694	0.074	TAT ACH
+0.265	0.694	0.037	MAO
+0.669	0.693	0.084	PHUC DUC
+0.797	0.694	0.043	TUAT
+0.673	0.683	0.088	Thin Sat midu
+0.133	0.626	0.076	THIEN DI
+0.655	0.624	0.103	1 DIEN TRAG
+0.805	0.626	0.037	HOI
+0.682	0.615	0.074	hiEn Ce hin
+0.133	0.601	0.058	Loc Ton
+0.454	0.551	0.066	H.99
+0.136	0.511	0.074	THIENDI
+0.287	0.512	0.101	TT TATACH
+0.445	0.512	0.128	NGO TAIBACH
+0.626	0.513	0.101	MUITUNG
+0.786	0.512	0.051	THAN
+0.135	0.498	0.101	Thitn Phi binh
+0.314	0.498	0.109	Thito,Dbag ham
+0.493	0.499	0.095	Va Khde mitu
+0.314	0.486	0.092	ThtiAm hdm
+0.493	0.487	0.111	Tham Leng mitu
+0.133	0.440	0.084	GIAO HGU
+0.263	0.443	0.043	THiN
+0.314	0.440	0.072	Vidu2：
+0.669	0.444	0.075	PHU THE
+0.793	0.443	0.047	DAU
+0.314	0.425	0.103	Sinh namAt
+0.669	0.430	0.117	Thiln Tutrg hdm
+0.314	0.408	0.246	Lam nght gi cing deu nbi tifng
+0.131	0.373	0.092	SUNGHIEP
+0.255	0.374	0.051	MAO
+0.669	0.376	0.088	HUYNHDE
+0.782	0.377	0.055	TUAT
+0.133	0.361	0.113	Litm Trinb nhan
+0.669	0.365	0.101	TitaCemifu
+0.669	0.351	0.129	Thite Lung nomR
+0.133	0.304	0.103	DIEN TRACH
+0.267	0.307	0.132	DAN PHUCDUC
+0.448	0.308	0.119	SUnPHV MAU
+0.639	0.308	0.086	TMENH
+0.803	0.309	0.035	HOI
+0.669	0.296	0.125	Ti Vi ng （Khoas）
+0.669	0.286	0.087	Thlt sat binh
+0.452	0.233	0.074	H.100
+0.203	0.191	0.641	Nhumng Cing Phai xem chinh difu nao Hba Lic. Neu la sao mang
+0.129	0.170	0.713	tinh hieu dong, troi ndi nhu "Thien Co, Cur M6n". ci ke khoing nen H6a
+0.131	0.147	0.696	LGc. Con neu Thien Luong Hoa Loc thi cach cuc nay phai co khuyetdin.
+0.129	0.113	0.234	KHAM THIEN GIAM BI CAP
+0.791	0.111	0.041	4I

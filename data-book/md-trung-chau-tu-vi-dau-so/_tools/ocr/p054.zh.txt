@@ -1,0 +1,38 @@
+0.211	0.937	0.161	1.8.8. An Tir Vi
+0.211	0.916	0.523	Co hai phuong phap an Tu Vi kiiac nhau, nhu sau：
+0.209	0.892	0.253	（1） Khau quyet an Tur Vi
+0.211	0.869	0.136	Nguyen van：
+0.214	0.850	0.244	六五四三二西午亥辰丑，
+0.218	0.828	0.246	局数除日数商数宫前走，
+0.218	0.806	0.248	若见数无余 便要起虎口.
+0.216	0.783	0.242	日数小于局 径直宫中守，
+0.211	0.759	0.421	Lucngii tie tam nhi Dau Nge Hoi Thin Str.
+0.211	0.737	0.411	Cuc so trir nhat so'throng st'cung tien tiu.
+0.211	0.715	0.413	Nhugc kith so'vo dir tien yeu khdi HOkhau.
+0.211	0.693	0.433	Nhat sa tiei vu cuc kinh truec cung trung thi.
+0.211	0.668	0.121	Dich nghia：
+0.211	0.647	0.454	Luc ngu tir tam nhi Dau Nge Hoi Thin Siru；
+0.209	0.624	0.435	S6 cuc chia so' ngay thurong s6 cung di toi；
+0.211	0.602	0.600	Neu gap so'khong du phai khoi theo khaiu quyet Ngu Ho；
+0.209	0.578	0.474	S6 ngay nho b cuc duong hep giu trong cung.
+0.209	0.541	0.641	Turc la cung Dau khdi hba luc cuc: cung Ngo khbi thd ngi
+0.136	0.517	0.717	cuc; cung Hoi khbi kim tir cuc; cung Thin khai moc tam cuc; cung
+0.136	0.496	0.595	Siru khai thiy nhi cuc. （Xem cac hinh 9, 10, 11, 12, 13, 14）.
+0.456	0.441	0.039	NGO
+0.637	0.441	0.039	MuT
+0.805	0.440	0.049	THAN
+0.273	0.392	0.043	THIN
+0.815	0.389	0.039	DAU
+0.136	0.376	0.041	Kim 2
+0.273	0.342	0.045	MAO
+0.431	0.345	0.126	KIM TU CUC
+0.807	0.339	0.047	TUAT
+0.277	0.291	0.037	DAN
+0.456	0.292	0.045	SWUT
+0.821	0.287	0.035	HOr
+0.136	0.278	0.043	Ki O
+0.316	0.278	0.041	Kim3
+0.667	0.276	0.049	Kim1
+0.466	0.230	0.055	H.9
+0.138	0.108	0.029	58
+0.472	0.109	0.385	TRUNG CHAUTU VI DAU SO -TAM HOP PHAI

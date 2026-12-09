@@ -1,0 +1,38 @@
+0.420	0.919	0.080	-ee 200
+0.308	0.892	0.390	Thien Luong thi manh vugng, cho nin Thien Co bi Thien Luong gay
+0.305	0.870	0.126	anh huong kia manh，
+0.349	0.848	0.346	Bat lujn la don tinh hay song tinh, gip sao dong cung hojc d
+0.308	0.828	0.387	dsi cung. dfu phii xem sao nay ua ghet thE nio. Nhu Ti Vi thi
+0.308	0.806	0.387	menh o cung 1i, doi cung la Jham Lang o cung Ngo, da la dao hoa：
+0.308	0.785	0.387	neu o cung Ngo co them Thien Ditu, thi Tir Vi cing ning dho hoa！
+0.305	0.764	0.390	Holc nihu Thien Co va Thitn Luong dong cung o Thin hofe Tuat, di
+0.305	0.742	0.392	1 “c hinh” （c dlc va hinh khkc）： net co them Kinh Duong ding
+0.305	0.719	0.372	cung, thi Thien Co va Thitn Luong cang nling tinh chat "co hinh"！
+0.346	0.699	0.349	Neu chinh tinh gip tam soo cht mh no ua hol hop, thi lam
+0.305	0.677	0.387	ting cht tuing vh thc dung tich cuc, lim giim thifu hung ach va tis
+0.308	0.657	0.385	dung tieu cuc. （Ta Phu, Hir Bit, Thien Khol, Thifn Viet, VSn Xuong.
+0.305	0.636	0.390	Vin KhGc lh sfu chit tinh, them vio Loe T6n, Thitn Mi lh bat cht tink：
+0.308	0.613	0.387	chc sao nhy se lam ting sic manh cia chinh tinh）. Nhu Ti Vi dE toa
+0.305	0.591	0.356	rat una Ta Phu, Hinu Bft, gip ching thi khdng phit lh"co quin'，
+0.349	0.566	0.346	NEu hdi hop voi bit cht tinh ma thinh clp, thi te dung tich
+0.308	0.545	0.172	cuc cia chinh tinh cang cat lot./
+0.349	0.522	0.346	Neu song tinh TA Fhu va Hiu Bat gihp cung De tpa, o tam
+0.308	0.502	0.318	phuong viy chitu, hay d6ng cung, thi Tir Vi cing cit loi
+0.349	0.478	0.346	Neu chi gip mot sao le trong s5 bat cat tinh thi sirc manh
+0.308	0.456	0.172	khdng bing song tinh hoi hop
+0.349	0.434	0.346	Chinh tinh hoi hop bat cat tinh thinih cip, nhung vE cin ban
+0.308	0.412	0.387	chinh tinh Lai khong ura nhing cht tinh nay, nhu vay cing gily luy
+0.308	0.389	0.387	cho chinh tinh. Nhu Van Xuong va Van Khic Lh cht tinh, nhumg Pha
+0.308	0.369	0.387	Quin Jai khong ua gip Vin Xuong va Vin Khic Phi Quin ma ding
+0.308	0.347	0.387	cung voi Van Xuong va Vin Rhic, cing lim Phd Quin ting them
+0.308	0.325	0.387	song gio bitin ding. Nhu Vin Xuong va Vin Khic lh cit tinh, nhung
+0.308	0.303	0.387	Thamn Lang Lai khong ua Bip Vin Xuong vi Van Khic, Tham Lang
+0.308	0.281	0.387	ma ding cung vbi Vin Xuong va Vin Khic, thi trai Lgi, se git nihieu
+0.310	0.259	0.172	ma thuc it, dio hoa phi phitm
+0.354	0.239	0.339	Slp cit tinh thanh chp cin phai phin bift thir tr manh yeiu
+0.308	0.215	0.387	nhu: ding cung, mjt o bin cung va mit o doi cung. giap cung. d
+0.308	0.194	0.387	cung tam hop, mjt d doi cung va mjt i cung tam hop （day la truong
+0.308	0.172	0.387	hop yeu nhat）. Ngodi ra, thie tr phin bift cao thip cia cic hinh thirc
+0.310	0.148	0.264	Bap cat tinh con tiay thuie vao tinh cia cht tinh
+0.349	0.130	0.346	Nhur: Ta Phu va Hinu Bit gihp cung hh manh rhat, ke d6 lh d
+0.497	0.089	0.195	TRINCCRADTU MDAUSO.TY HOAPMAI

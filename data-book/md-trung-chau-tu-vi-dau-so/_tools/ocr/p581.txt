@@ -1,0 +1,56 @@
+0.207	0.940	0.115	- Chú giải:
+0.207	0.914	0.653	Phá Quân gặp Tham Lang, và Lộc Tôn, Thiên Mã; trường hợp
+0.133	0.892	0.726	ở hai cung Tị hoặc Hợi là nặng. Nhưng phải gặp Hóa Tinh, Linh Tinh
+0.131	0.871	0.730	và các sao đào hoa mới ứng nghiệm. Nếu cung phúc đức có Thiên
+0.131	0.849	0.448	Phủ gặp Thiên Diêu thì càng ứng nghiệm.
+0.201	0.807	0.160	- Nguyên văn:
+0.203	0.786	0.265	**7H B#*3,*****
+0.205	0.760	0.502	Phá Quân ám diệu cộng hương, thủy trung tác trúng.
+0.201	0.739	0.144	- Dịch nghĩa:
+0.205	0.714	0.652	Phá Quân và ám tinh ở cùng một cung, là làm mộ trong nước.
+0.201	0.693	0.118	- Chú giải:
+0.201	0.668	0.659	Phá Quân và Văn Khúc cùng bay đến ba cung Hợi, Tí hoặc
+0.127	0.645	0.733	Sửu, gặp Vũ Khúc Hóa Kị mới đúng. Văn Khúc Hóa Kị cũng không
+0.129	0.625	0.731	thích hợp. Ở hai cung Tí hoặc Ngọ chủ về gặp họa ở quê người, là vì
+0.129	0.601	0.622	Vũ Khúc Hóa Kị hội hợp với cung thiên di. (Xem hình 221)
+0.129	0.560	0.076	THIẾN DI
+0.283	0.560	0.109	TI TẠT ÁCH
+0.446	0.560	0.136	NGO TÀI BẠCH
+0.630	0.560	0.109	MÚI TỬ NỮ
+0.809	0.558	0.047	THÂN
+0.131	0.547	0.119	Thiêo Tưởng bình
+0.312	0.547	0.127	Thiên Lương miếu
+0.131	0.488	0.082	GIAO HỘU
+0.259	0.489	0.043	THÌN
+0.296	0.487	0.460	Nam mệnh, sinh giờ Hợi, ngày 8, tháng 9, PHU THÊ
+0.813	0.488	0.041	DẠU
+0.131	0.475	0.089	Cụ Môn binh
+0.312	0.472	0.117	nậm Nhâm TI
+0.125	0.418	0.094	SỰ NGHIỆP
+0.255	0.418	0.047	MÃO
+0.680	0.420	0.088	HUYNH ĐẸ
+0.807	0.421	0.049	TUẤT
+0.127	0.406	0.088	Từ Vi vượng
+0.682	0.407	0.113	Thiên Đồng bình
+0.127	0.392	0.117	Tham Lang binh
+0.681	0.395	0.052	Đà La
+0.131	0.379	0.068	Vin Xuong
+0.129	0.353	0.099	ĐIÊN TRẠCH
+0.265	0.352	0.039	DÂN
+0.302	0.354	0.097	PHÚC ĐỨC
+0.458	0.355	0.111	SỮU PHỤ MÀI
+0.653	0.355	0.085	TÍ MẸNH
+0.817	0.356	0.039	HƠI
+0.312	0.341	0.107	Thiên Phú miếu
+0.505	0.337	0.099	Knh Duong hn -
+0.682	0.343	0.125	Va Khốc bình (Ki)
+0.682	0.331	0.103	Phá Quân bình
+0.682	0.318	0.070	Vân Khúc
+0.682	0.305	0.060	Lớc Tôn
+0.454	0.276	0.078	H. 221
+0.199	0.227	0.161	- Nguyên văn:
+0.203	0.206	0.216	xF*4,#***
+0.203	0.182	0.337	Phá Quân Hỏa Linh, bôn ba lao lục.
+0.197	0.158	0.148	- Dịch nghĩa:
+0.201	0.139	0.571	Phá Quân Hóa Tinh, Linh Tinh, chủ về bôn ba vất và.
+0.469	0.095	0.392	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

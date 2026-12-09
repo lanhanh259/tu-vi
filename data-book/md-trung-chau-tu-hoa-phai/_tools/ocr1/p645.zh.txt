@@ -1,0 +1,26 @@
+0.212	0.920	0.576	"cach" hau thien cia cung A; con xem "hanh han" thi theo nguyen
+0.216	0.898	0.569	kclay nguyen cuc quan dai van va img d luru nien. Duong nhien
+0.212	0.878	0.572	IGc xemn "hanh han" co tha xung, nhung chi mot s6 it ngoai le, luru
+0.212	0.853	0.576	nien xung nguyen cuc thi goi la "nho xung I6n"， thuong tSn kha
+0.212	0.830	0.576	nghiem trong: con nguyen cuc xung Iuru nien thi goi la"lon xung
+0.212	0.810	0.230	nho"，thi thuong ton nhe.
+0.268	0.788	0.056	Hoi：
+0.268	0.765	0.520	Ti hba ［can cung］ chuyEn phi hda cing lopi, kifu chuyen phi
+0.212	0.743	0.576	hoa nay la ding trong bin mot ting, hay ding trong ban ba tang?Vi
+0.216	0.722	0.572	du nhu Iuru nien co Ki ［can cungl chuyen phi hoa den dai van ban，
+0.212	0.698	0.576	roi tr doi vin bin chuyEn den nguyin cuc: hoic tir nguyin cuc
+0.212	0.678	0.576	chuytin din dai vin, dai vin lai chuyiin ve luu nien; xin hoi co quy
+0.212	0.653	0.119	tac gi khong？
+0.271	0.633	0.078	Tra loi：
+0.268	0.610	0.520	Ti hba Ican cung） chuytin phi hoa cing loai, tic Loc Ican
+0.212	0.588	0.576	cungl chuyiin phi Hoa Loc, Quyin chuytin phi Hoa Quytn, Khoa
+0.212	0.565	0.576	chuytin phi H6a Khow, Ki chuyin phi. Hoa Ki. Tinh huding nay chi
+0.230	0.542	0.208	ang o nguyen cuc ma tho
+0.283	0.520	0.130	D） Vidu thuctg
+0.223	0.411	0.554	a la quy nhan trong tuong Iai cia menh too khong? Nhung cuny
+0.223	0.390	0.554	shu the Iai co Thai Am tu Hoa Quyin va Vin Xuong H6a Ki. t
+0.216	0.368	0.089	thenio？|
+0.216	0.260	0.576	Ki thi menh tao sinh nim Tan; cung menh la can Canh o cung Ti co
+0.216	0.237	0.569	Cr Mon, Hinu Bat: cung phu the la can Mau b cung Tuit co Thai Am，
+0.216	0.213	0.569	Van Xuong: cung. tai bach Ia can Binh o cung Than, vo chinh dieu.
+0.215	0.193	0.123	（Xem hinh 37）

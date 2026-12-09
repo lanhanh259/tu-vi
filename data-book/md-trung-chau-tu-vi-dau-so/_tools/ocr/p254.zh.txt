@@ -1,0 +1,31 @@
+0.211	0.938	0.643	Van Xuong gap Kinh Duong, Da La thi giira anh chiem co su
+0.131	0.916	0.124	tranh chap.
+0.211	0.894	0.645	Van Xuong d ham dia gip Dia Khong, Dia Kiep, Hba Ki, thi it
+0.133	0.871	0.292	anh chi em, ma con bat hoa.
+0.207	0.829	0.129	• Vin Khic
+0.211	0.805	0.643	Van Khic gap That Sat, lai gip tham sat tinh thi anh clij emn
+0.133	0.783	0.087	bat hoa.
+0.211	0.760	0.645	Vin Khic & ham dia, gAp Dia Khong, Dia Kiep thi it anh em.
+0.133	0.738	0.723	ma con co dieu tieng thi phi. Neu co Kinh Duong, Thien Hinh hoi
+0.133	0.715	0.363	hop, chi ve tranh chaip, kien tung.
+0.209	0.671	0.146	-Thien Khoi
+0.211	0.648	0.398	Chi vE quy ma khong chi vE giauco.
+0.211	0.626	0.561	Gip cac sao cat, chi vE anh em nang do ing ho nhau.
+0.211	0.581	0.124	Thien Viet
+0.213	0.558	0.643	Giong Thien Khoi, nhumg Iuc de khang sat tinh khong bang
+0.133	0.536	0.134	Thien Kh6i.
+0.214	0.491	0.228	Hoa Tinh, Linh Tinh
+0.213	0.470	0.633	Khong ua gip Liem Trinh, That Sat, Pha Quan, chi ve it anh em.
+0.213	0.447	0.575	Neu gap Dia Khong, Dia Kiep, Hba Ki thi co hinh khac.
+0.214	0.424	0.645	Gap Tham Lang thi chi vE anh chi em co tieh cia bat ngo；
+0.135	0.401	0.584	neu gip them Hoa Ki, Dai Hao, sat tinh, thi khong phai.
+0.211	0.355	0.160	- Kinh Durong
+0.213	0.334	0.641	Gip Hba Ki, Thien Hinh, chi vE tranh chaip, kien tungi Bip
+0.136	0.310	0.300	Thien Luong thi cang ding.
+0.215	0.290	0.641	Gip Dia Khong, Dia Kiep, Dai Hao, Hoa Tinh, Linh Tinh，
+0.137	0.267	0.713	trong anh chi em co tha co ngudi that bai, khong nen hop tac lam an.
+0.211	0.220	0.086	- Di La
+0.216	0.201	0.532	Chi vE anh chi em it qua lai, nhung khong bat hba.
+0.216	0.177	0.540	Gip Thien Ma, chi vE anh chi em roi xa que hurong.
+0.140	0.109	0.234	KHAM THIEN GIAM B! CAP
+0.803	0.110	0.041	25

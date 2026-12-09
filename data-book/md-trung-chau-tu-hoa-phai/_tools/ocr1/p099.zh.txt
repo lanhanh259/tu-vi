@@ -1,0 +1,36 @@
+0.208	0.918	0.584	ngubi va ce thai do than thien, hoa nha, nen se mang lai cho nguoi ta
+0.207	0.896	0.176	cam giacco hoa khi.
+0.264	0.875	0.528	（2） Y tuong cua sao B Hba Khoa i cung tai bach la nhio tinh
+0.208	0.852	0.584	chuyin nghiep hay sd truong dic bift da co cho ding trong nghi
+0.208	0.828	0.584	nghiep, cho nin se thay ho tuin thi guy ci; kho doi nghie, doi hoil
+0.208	0.808	0.587	nghie nghiep phai on dinh. Trong nghe nghiep, ho xir su nang ve li
+0.208	0.785	0.587	tinh ma it cam tinh, cho nen it thay. co chuyen batngo, caing se khong
+0.208	0.762	0.587	Isp di dura ra cai moi. Hoa Khoa trong nglie nghigp la tse dung bio
+0.208	0.740	0.584	ve. loi ve gia thinh qui ma khong loi ve ridn cong, md rong pham vi.
+0.268	0.695	0.524	Hoa Loc la "mudin kitm duoc nhieu tfen"， Hoa Khoa In doi
+0.208	0.673	0.584	hoi phai giar gin sur on dinh; lic c6 dung hop hai luc tac dong nay, se
+0.212	0.652	0.584	thay hien tuong mhu thuin: Hon Lac vi Hoa Khoa diu co "phong
+0.212	0.628	0.584	do" rieng, cho nen co the bd tic cho nhau, nhung cang co the miu
+0.208	0.607	0.584	thuan nhau Jam ton hao sirc manh cua nhau. Nga hanh cia Hoa Loc
+0.212	0.585	0.584	Iih "kim"， Hon Khoa la "moc"， "kim khdc moe" lh dimnh lust cia nga
+0.208	0.563	0.584	hanh； “khac" o dhy la c6 ham y dieu khac, u6n nin "mde"； cho nen，
+0.212	0.540	0.580	se nha vho "tinh chuyen nghiep"， "tai lo thenh thang" vi "duyen voi
+0.208	0.518	0.584	ngudi tot" de gianh thdng lot o noi lhm vifc, d6 la ket qud cua vitc
+0.208	0.495	0.584	bdi tic cho nhau. Nhumg rot cudc Ih "danh Igi song thur, huay “danh
+0.208	0.473	0.584	IGn hon loi"， hode "loi kin hon danh”， thi phai xem Hon Loe vh H6a
+0.212	0.452	0.580	Ki nhap vio sao lon hay nho. Che truong hop nhur. liy “danh" （Hoa
+0.212	0.428	0.580	Khoa - tinh chuyen nghiep, se truong dsc biet） de thi dic Igi ich
+0.208	0.405	0.584	（Hon LGc）， hay IEy "tai pha" dE doi lly danh tifng, danh vi. cing ia
+0.208	0.382	0.428	hien tuong H6a Loc vi Hon Khoa dung hop nhau.
+0.271	0.362	0.520	Khi kim cin Hon Loe va khi moe cina Hon Khoa se xung khic
+0.212	0.338	0.584	nhau, cho nen. duc vong kitim tien se khing nhur tnrong hop H6a
+0.212	0.317	0.584	Loc dbc toa, thuing thuomg co the xay ra tinh trang "ham mu6n logn
+0.212	0.295	0.587	xa, khong c muc dich ro ret". Do litri cia Hon Khon se phat huy kip
+0.212	0.272	0.584	Iic, moc cia Hoa Khoa co the dien bitn thinh mot hinh tuong, thuc
+0.212	0.248	0.584	Iue noi tai, ticc la ciu tric thianh tic dung bao ve den noi din choin，
+0.212	0.228	0.580	duong nhien, tih chat tieu cvc "mang 16i Tam d6 thira nguoi khac"
+0.212	0.205	0.584	cing se thay duge "cuong hoar. Cho nen, ldic Hoa Ki ［doi vinl coing
+0.212	0.182	0.580	pha Hoa Lac Inim sinhj 6 cung thi bach cia nguyen cuc, do goi la
+0.212	0.160	0.584	“lpi loc Lam cho than tri me muei"， lic niy, cong dung Cia sao B H6a
+0.212	0.138	0.580	Khoa la gitr lap truong cia nd, ngohi visc gic ving thu nhip co bin，
+0.494	0.095	0.301	TRL NG CHAI TI VI D.S SO-TEHOA PHAI

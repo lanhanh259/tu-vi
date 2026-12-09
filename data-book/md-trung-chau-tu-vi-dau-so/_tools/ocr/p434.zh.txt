@@ -1,0 +1,39 @@
+0.136	0.937	0.715	thanh tai, cho nen la cach cuc rat tot, du gap Loc cuing khong anh
+0.136	0.915	0.602	huomg den cach cuc, vi vay dep hon "Nhat chieu loi mon"
+0.211	0.892	0.641	Nhumg cach cuc nay cing co mot benh, noi vE dai van di
+0.136	0.871	0.717	thuan, neu gap cac sao sat, ki chieu cung Mao, thi nguori nay lic tre
+0.136	0.850	0.717	de mac benh tim, den khoang 30 tubi co kha nang khong tho, day goi
+0.133	0.827	0.255	la"toi do ki ngudi tai".
+0.211	0.805	0.641	Pham cach cuc "Nhat chieu loi mon" va "Nguyet lang thien
+0.136	0.785	0.064	mon"
+0.189	0.781	0.661	'，rat sg cac sao sat, ki nhu Hoa Tinh, Linh Tinh, Kinh Duong，
+0.138	0.759	0.713	Da La, Hoa Ki, Dia Khong, Dia Kiep tu tap du d tam phuong. gp
+0.136	0.737	0.715	ching la pha cach. Day la cach khong toan mi, luc luan doan cain
+0.136	0.714	0.172	phai than trong.
+0.214	0.694	0.637	Xet d goc do khac， "Nguyet lang thien mon" la Thai Am thi
+0.136	0.671	0.717	menh d cung Hoi. Ca nhan cho rang menh cuc loai nay co tha phong
+0.136	0.649	0.719	hau tien turdc. Thurc ra theo cach nhin cia xa hoi hifn dai, thi menh
+0.136	0.625	0.680	cach nay chi co thanh danh, la nguoi dugc xa hoi biet ten ma thoi.
+0.214	0.604	0.639	Hon nira， "Nguyet lang thien mon" con phai co difu kien.
+0.136	0.581	0.717	Theo Vuong Binh Chi, chi co nguori sinh vao thang 8 va thang 12 moi
+0.136	0.558	0.717	tot, boi vi chi hai thang nay moi co Ta Phu, Hinu Bat hoi hop cung
+0.138	0.537	0.715	menh, neu khong co hai sao phy tro nay, cach cuc chi co danh ma
+0.138	0.513	0.460	khong co loi, con cam thay co don tich mich.
+0.216	0.492	0.635	Noi"co don tich mich"， khong phai la noi menh tao khong co
+0.138	0.470	0.715	ban khacgidi, ma ngugc lai, ban khac gidi qua nhieu. Ditu te hai d
+0.137	0.447	0.713	day la， "tam trang co doc" Bap qua nhieu ban khac gioi, se rat dE anh
+0.137	0.426	0.713	hubng den su nghifp, lic nay menh cuc "Nguyet lang thien mon"
+0.138	0.404	0.585	chura chac da chi ve quy, chi co thE la "cong ti" ma thoi.
+0.214	0.382	0.637	Con "Nhat chieu loi mon" la Thai Durong thi menh d cung
+0.140	0.358	0.713	Mao, chieu theo cach nhin cua xa hoi hien dai, phai la menh cua mot
+0.138	0.337	0.713	chinh khach hoac nha dau tur. Nen la ngudi sinh vao gib Mao, Mui
+0.137	0.314	0.711	hoac Hoi, bdi vi can phai sinh vao cac gio nay moi gip durgc Vin
+0.139	0.293	0.711	Xuong, Van Khic; neu lai sinh vao nam At, co Lfc T6n dong cung
+0.139	0.269	0.709	vai Thai Duong, moi khong Phai la mot chinh khach trong r6ng, tren
+0.137	0.248	0.713	thue te co the tao phic cho xa hoi. Neu khong di cac dieu kien ke
+0.139	0.225	0.709	tren, tuy anh sang chbi loi van trurgng cing chi la mot nhan vat co
+0.138	0.203	0.388	ten tubi it nhieu trong xa hoi ma thoi.
+0.215	0.182	0.633	Nhin o goc d6 vira noi d tren, so sanh hai cach cuc, thi "Nhat
+0.137	0.161	0.713	chieu loi mon" tot hon "Nguyet lang thien mon”. Bbi vi ngubi "Nhat
+0.139	0.113	0.229	KHAM THIEN GIAM BI CAP
+0.801	0.113	0.041	47

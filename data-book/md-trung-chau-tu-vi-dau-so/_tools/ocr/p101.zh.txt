@@ -1,0 +1,35 @@
+0.207	0.937	0.125	Dich nghia：
+0.209	0.914	0.639	Tham Lang la sao thien ac, nhap mieu tat cao to, ra khoi
+0.131	0.894	0.323	khuon vien nhat dinh lam can.
+0.209	0.870	0.099	Chu giai：
+0.209	0.846	0.637	Tham Lang la nguoi co tinh tinh bat thurong, yeu ghet va
+0.133	0.825	0.717	dinh, co khi hay ding ke dac nhan tam, co khi thi tinh tinh nong voi
+0.133	0.802	0.715	ma xir sur kheo leo, kheo an kheo 6, co the ban on hue cho ngudi
+0.136	0.780	0.359	khac, cho nen goi la "sao thien ac"
+0.485	0.780	0.363	.Khi Tham Lang o cung ham, hinh
+0.133	0.757	0.717	dang nho ma giong cao, l6 nhieu xuong: neu nhap mieu, thi cao to，
+0.133	0.735	0.306	hinh dang no nang, day din.
+0.213	0.690	0.142	Nguyen vin：
+0.218	0.668	0.318	巨门乃是非之曜，在庙敦厚温良.
+0.214	0.645	0.528	Cr Mon nai thi phi chi dieu, tai mieiu don hau on luong.
+0.215	0.620	0.124	Dich nghia：
+0.213	0.599	0.641	Cu Mon la sao thi phi, d cung mieu vuong thi don hau hien
+0.136	0.575	0.057	lanh.
+0.216	0.552	0.099	Chi giai：
+0.215	0.531	0.641	Cu Mon nhap mieu, hinh dang map map, than ngudi hoi cao；
+0.137	0.508	0.717	neu d cung lac ham, se chi vE nguoi gay nho. Nguoi co Cur Mon thi
+0.137	0.486	0.717	menh, lac ham, chi vE hay gay chuyen thi phi sau lung, ma con co
+0.139	0.464	0.716	tinh da nghi. Nhumg bat ke la nhap mieu hay lac ham, phain nhieu
+0.140	0.438	0.310	deu co khuon mat vuong dai.
+0.218	0.392	0.140	Nguyen vin：
+0.220	0.372	0.205	天相精神，天梁稳重.
+0.217	0.349	0.449	Thien Tuong tinh than, Thin Luong on trong.
+0.218	0.325	0.129	Dich nghia：
+0.217	0.304	0.508	Thien Turong thain tinh, Thien Luong vimg vang.
+0.220	0.279	0.099	Chi giai：
+0.217	0.261	0.639	Thien Tudng chi ve nguoi co tinh tinh vimg vang 6n hba，
+0.141	0.238	0.718	nhan thain ngay thang ma hien hoa thanh cao. Thien Luong chi ve
+0.141	0.215	0.716	hinh dang tuy khong phai tron tria cay din, nhumg hanh dong cir chi
+0.139	0.189	0.352	lai c6 khi de vimg vang, rong rai.
+0.143	0.099	0.235	KHAM THIEN GIAM BI CAP
+0.807	0.103	0.043	185

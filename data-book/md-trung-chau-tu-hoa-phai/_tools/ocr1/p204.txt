@@ -1,0 +1,37 @@
+0.253	0.920	0.513	(7) Đo có lực tác động của Hóa Khoa [năm sinh] ở trong cung
+0.193	0.900	0.572	điên trạch, nếu gặp lúc không thuận lợi, có thế lợi dụng thời gian ở
+0.193	0.877	0.572	nhà để tâm tinh được trầm lắng, có thể nhờ từ trường và sức ảnh
+0.193	0.855	0.572	hưởng của gia đình mà ngộ ra cách giải quyết vấn đề (cũng có thể
+0.193	0.833	0.532	dựa vào việc chinh đốn việc nhà mà nghĩ ra được biện pháp tốt).
+0.249	0.812	0.517	(8) Xét ở góc độ bệnh tật, tai ách, cung điên trạch là chủ về
+0.193	0.788	0.572	phụ khoa, cơ quan trong cơ thể phụ nữ như tử cung và buồng trứng:
+0.190	0.765	0.576	thấy Hóa Khoa, là chủ về ít khi gặp các vấn đề về bệnh phụ khoa,
+0.193	0.745	0.067	sinh đẻ.
+0.245	0.722	0.520	(9) Cũng vì cung điên trạch là cung vị biểu hiện của cung tật
+0.193	0.698	0.572	ách, trường hợp có Hóa Khoa nhập cung điên trạch, là chủ về lúc
+0.190	0.678	0.576	mệnh tạo bị tai nạn hay bệnh tật, thường thường đều được thãy giỏi
+0.190	0.655	0.238	thuốc hay chữa trị kịp thời.
+0.249	0.635	0.517	(10) Xét từ góc độ con cái, cung điên trạch là cung vị thiên di
+0.193	0.612	0.572	của cung tử nữ, trường hợp có Hóa Khoa, là cơn cái rất hướng về gia
+0.193	0.590	0.595	dinh, cho rằng gia đình là nơi bảo vệ chúng, là nơi con cái đặt kì
+0.193	0.568	0.494	vọng, nên luôn duy trì mỗi rằng buộc hòa hợp với gia đình.
+0.249	0.545	0.517	(11) Xét ở góc độ cha mệ, cung điên trạch là cung vị phúc đức
+0.193	0.522	0.572	của cung phụ mẫu, trường hợp có Hóa Khoa, là chủ về quan hệ hôn
+0.193	0.498	0.572	nhân của cha mẹ rất hòa hợp, gia đình của mệnh tạo có cuộc sống
+0.190	0.477	0.134	yên ổn vui vẻ.
+0.249	0.455	0.513	(12) Cung điên trạch còn đại biểu cho môi trường làm việc.
+0.193	0.432	0.572	cho nên trường hợp Hóa Khoa ở cung điên trạch, là chủ về môi
+0.190	0.412	0.576	trường làm việc rất vững chắc, lh cơ cấu nỗi tiếng hoặc có hình tượng
+0.186	0.387	0.182	tốt đẹp trong xã hội.
+0.249	0.342	0.517	Những điều đã thuật ở trên đều là ý tượng cơ bản của trường
+0.190	0.320	0.576	hợp trong cung điên trạch có sao Hóa Khoa, mà lực tác động của
+0.190	0.298	0.576	Hóa Khoa là mang lại điêm lành, giải ách, trường hợp nhập cung
+0.190	0.275	0.576	điền trạch, đúng là có thế bảo vệ mệnh tạo ở hai phương diện sinh
+0.193	0.253	0.572	mệnh và tài sản. Nếu là đại vận có tai ách, mà được Hóa Khoa [đại |
+0.190	0.232	0.576	vận] nhập cung điên trạch của thiên bàn hoặc cung điên trạch của
+0.193	0.208	0.572	đại vận, thì mệnh tạo vẫn có thể nhờ tác động của Hóa Khoa hóa giải
+0.190	0.187	0.576	tai họa uy hiếp sinh mệnh hay tải sản, dủ có tốn thất cũng được hỏa
+0.190	0.165	0.576	hung hiểm thành yên lành. Từ quan điểm này có thế luận đoán mỏ
+0.190	0.145	0.576	rộng, nếu phân biệt ti mi thuộc tính ảnh hướng do sao Hóa Khoa
+0.190	0.102	0.156	KHẬM THIÊN BÌ NGH!
+0.725	0.092	0.033	205

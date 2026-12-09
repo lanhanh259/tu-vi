@@ -1,0 +1,36 @@
+0.275	0.920	0.513	• Thong thuing, lay can cung minh cia dai vin phi hba nh@p
+0.219	0.898	0.569	cic cung menh, tai, quan cia nguyin cuc de xem t6t hay xifu, sinh re
+0.219	0.875	0.569	tinh hinh cat hung o luru nien nhu the nbo. Rbi tra xet hien tugng phi
+0.216	0.853	0.572	hoa d cung n6 boe cia dai vin, nfu tir hba nhfp cac cung 1, 5, 9, 10
+0.219	0.830	0.569	ctia nguyin cuc, ma khong bi H6a Ki xung thi di tt hda cia dei vfn
+0.216	0.810	0.435	khong cat, tren thuc te van co dhc difm rieng cia no.
+0.275	0.787	0.513	• Trai Iai, di dei vin co "tam cat hoa" nh@p cung tam hop,ma
+0.216	0.765	0.572	cung no bfe cia dai vin phi Hba Ki xung cung tam hop, nfu trong Aai
+0.216	0.745	0.572	vin nay di timg vinh quang thi rat cuoc cing khong cim gi. Neu cung
+0.216	0.722	0.572	tam hop bi xung, lai la cung tai bach cia dai vin hojc cung quan I6c
+0.216	0.700	0.539	cia dai vin, thi trong dai vin nay su nghitp "thil quan" deu bat loi.
+0.271	0.678	0.517	• Ntu cung no boc cia dai vin phi mot trong "tam hoa cat"
+0.216	0.655	0.572	nhap cung 1, 5, hoic 9, mi phi H6a Ki clng xung mot trong s5 cung
+0.216	0.632	0.572	tam phuong thi luu nien phai qua cung bi H6a Ki xung niy moi co
+0.219	0.610	0.138	chuyen bitn tot.
+0.271	0.588	0.517	•Lic phi Hoa Ki xung cung no boe ctia nguyen cuc, cin phai
+0.219	0.568	0.569	ctin than vt co the, di xdy ra tal ach. Lic phi Hda Ki xung cung
+0.219	0.545	0.569	huynh df cia nguyen cuc, xem cung no boc & doi vfn tring difp voi
+0.216	0.523	0.572	cung nio cia nguyen cue. nfu la cung tahi bach thi t6n til, hao tlt，
+0.216	0.500	0.305	neu la cung tat ach thi co the bat an.
+0.271	0.478	0.517	•Lic phi Hoa Ki xung cung no boe cia nguyen cuc, phbi xem
+0.216	0.453	0.572	cung no boe caa dgi vin tring diep voi cung nio cua nguyen cuc
+0.216	0.432	0.572	cung durong thi chi vie tGin tai, hao tai, sur nghitp khong thujn Iot：
+0.216	0.412	0.572	cung am thi chi vie co the bst an, tai ich bit ngo: neu li cung phic
+0.219	0.387	0.569	dire cia nguyen cuc, ngogi trir chi ve co the, con chi ve tien tai. Lic
+0.223	0.365	0.561	ung no boc cia dai vin tring diep vGi cung phu miu cia nguyen
+0.219	0.342	0.565	auic, mh tam hoa cht nhip chifu cung tam hop, neu Ja nhan vien cong
+0.219	0.320	0.175	vu at se thang quan.
+0.275	0.277	0.379	7.9.4. Cung phic diie phi hoa va xung cung
+0.271	0.232	0.517	Cung Phic dirc ty Hoa Ki hoac phi Hoa Ki nhap cung menh
+0.216	0.210	0.223	la nguti khong d6 luong.
+0.271	0.188	0.517	Cung phic dirc tu Hoa Loc hosc phi Hba Loc nhip cung
+0.219	0.165	0.569	menh la nguoi rat do lurpng, khong tinh toan, so bi, nhumg khong
+0.219	0.145	0.164	chi ve co phickhi.
+0.219	0.098	0.152	KHAN THIEN N NGHI
+0.751	0.092	0.030	629

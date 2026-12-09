@@ -1,0 +1,37 @@
+0.216	0.918	0.572	diteu bat hanh nghiem trong khac nhung ho noi "toi da thong suot"；
+0.216	0.895	0.572	neu cau noi nay phat xuat tir nguoi cung tit ich tu Hoa Khoa thi co
+0.212	0.875	0.576	the tin durgc, ho ding la di thodt khbi sp u dm. Con G cung khac, di
+0.216	0.853	0.572	Ia cung menh tur Hoa Khoa, thi do chi la cau noi tu an di. Xin nhac
+0.212	0.832	0.576	Iai dong thai ty Hoa Khoa khong co tinh kbo dai, nocing giong nhu
+0.212	0.810	0.576	nang lurong cia d6m lira rom, can phai dua vao tro luc mdi cd sirc
+0.216	0.788	0.074	keo dai！
+0.279	0.763	0.506	（3） Ching mat tri nho co tinh chon lua cung thugc pham tru
+0.216	0.743	0.569	cung t&t ach tur H6a Khoa, lic mot ngubi bi ngooi luc xung kich cuc
+0.216	0.722	0.572	manh: vi du nhu su co tai nan giao thong, hay tir tren cao roi xuong.
+0.216	0.702	0.572	bi bic hai, hay dang cvc ki so hai. Tic dong cia Hoa Khoa co the
+0.216	0.678	0.572	khitin ngubi nay sinh ra y thirc che gifiu chi xiu, turc co the "quen
+0.216	0.657	0.387	mae mor phin hay toin bo qus khc bst honb.
+0.271	0.635	0.517	（4） Lic ddi dien ap Iue trong dai hole nan de, sf biet duoc
+0.219	0.612	0.565	cich gidi quyat hop I hosc nghi ra phuong phap gisi de, thay deu
+0.219	0.590	0.565	thude cong dung cia cung tat ich tu Hoa Khow； "niy sinh niem vul
+0.216	0.570	0.572	trong cat khd" va "trong Cai kh6 I6 cli khon" caing Ii phat huy cong
+0.216	0.547	0.204	dung cia tu Hoa Khoa.
+0.275	0.502	0.234	（4） Cung tat dch tur H6a Ki：
+0.275	0.478	0.509	Cung tat ich Ih bifu trung noi tai cia menh tgo, cha ve IQ.
+0.216	0.457	0.572	con la noi chia dung shing dftu thim kin nhat cta menh tao. Cho
+0.216	0.437	0.572	nen.che sao d cung tst Ach con la bifu trumg cho "goc tdi" khong
+0.216	0.413	0.572	mu6n ai biet cia duong sw. cho khong chi chi ve benh tat. Trurong
+0.219	0.388	0.565	hop cung tot ach co ti hoa ［nam sinh）， la khien cho nhang gi dang
+0.219	0.370	0.565	o noi tham kin nhat bi l6 ra; tinh trang cia cung tat ach tu Hoa Ki
+0.216	0.347	0.572	con buin tham hon. Liy co the lam vi du, la g tugng: co the xuat
+0.216	0.325	0.572	hifn tinh trang mat chie ning mien dich, hoic mat y chi chifn dsu
+0.216	0.305	0.572	voi benh tat, ve tam lila cue ki tieu cuc, chip nhan sr an bai cia se
+0.216	0.282	0.572	phan. Tom lai, rat co the dien bitn thanh mat het y chi! May mi tac
+0.216	0.260	0.572	dong cia tu Hoa Ki khong c6 tinh keo dai, ma chi la phin img khi
+0.216	0.237	0.572	bi xung kich nghiem trong. Tuy nhien, vao thori khac nguy cip, di
+0.216	0.217	0.572	khong phai la benh dau, cing co hanh vi khing thiy c6 Ioi cho
+0.216	0.195	0.572	nguoi, nhumng nhat dinh la'co hai cho bin than. Lic ty Hoa Ki phat
+0.219	0.172	0.565	sinh tac dung, thuring thuimng se co Isi suy nghi tieu cue theo
+0.219	0.152	0.565	hudng xiu nhat, cho nen de bi hoang loan va co tam li nghi ki rat
+0.216	0.100	0.033	$26
+0.491	0.107	0.297	TRUNG CHAtTU VI DAU SO -TIHOA PHA

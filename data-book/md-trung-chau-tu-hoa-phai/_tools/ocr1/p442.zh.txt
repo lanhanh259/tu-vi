@@ -1,0 +1,29 @@
+0.208	0.922	0.067	thu chi.
+0.268	0.877	0.253	Cung phiic dirc tu Hoa Khoa：
+0.264	0.855	0.517	La nguoi co tu during tinh tinh, hanh sur sang subt, co li le，
+0.212	0.832	0.565	khong cuc doan, co phong do, rong luong co the tu lap. co thier
+0.212	0.810	0.569	tim, thich gidip ngwoi khhc, co kit hoach kitim tien ro ring. nguon
+0.208	0.790	0.212	tien binh 6n, it song gio.
+0.260	0.767	0.509	Tim trang on dinh, thai do nha nhan, co thi hitu lanh manh.
+0.264	0.747	0.524	Ngubi phoi ngiu Jam vifc co phong di, de duge quy nhan
+0.219	0.725	0.212	re giip, d& co thanh danh
+0.275	0.703	0.498	Quan he hon nhin be ngoil co ve binh on, nhumg thuc r
+0.204	0.677	0.517	Kihong ern Sim. （Xin xem them muc lien quan trong chuong6）
+0.264	0.635	0.457	Cung phic dic phi H6a Khoa nhsp cung phu miu：
+0.264	0.613	0.420	Cha me co the duoc huong phube Sm cin t5 tien.
+0.260	0.592	0.524	Van ve gia cia minh tao c the duge huong phudc thanh
+0.208	0.572	0.056	nhan.
+0.264	0.525	0.271	（4） Cung phic dic phi H6a Ki：
+0.268	0.478	0.387	Cung phdic dirc phi Hoa Ki nhap cung menh：
+0.264	0.457	0.520	Bung de hep hol, thisu tu duong tinh tinkh, hay so do tinh
+0.208	0.437	0.268	todn, thich tranh doat danh Iotl.
+0.208	0.327	0.123	tiin ling phi.
+0.297	0.282	0.364	ng phic dirc phi Hoa Ki nhap cung huynh
+0.297	0.262	0.457	chiong khong hoa hop, hon nhin kh6 hanh phic, di xay
+0.212	0.238	0.327	tinh trang orieng, li di, tinh cam d6 vo.
+0.268	0.217	0.513	Kh6 co ti nghitp, sinh ke gia dinh phai dua vio ban than, thu
+0.208	0.195	0.193	nhap hay bi aut doan.
+0.268	0.172	0.509	Anh chi em soing voi nhau khing hoa hop, kh6 co ban be tri ki.
+0.264	0.150	0.520	Phin nhieu it biet ba con dong ho: neu chia gia san se khong
+0.212	0.108	0.156	KHAM THIEN BI NGEI
+0.743	0.098	0.033	443

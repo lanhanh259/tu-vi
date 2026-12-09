@@ -1,0 +1,37 @@
+0.216	0.920	0.576	cia iuu nien tring ditp voi cung ti nir cua nguyen cuc （cing la cung
+0.216	0.898	0.576	plu the cia dai vin）， can cung.la At khiein Thien Co H6a Lic nhap
+0.212	0.877	0.576	cung phu the cua nguyin cuc （tirc cung huynh de cua dai van, cing Ba
+0.212	0.853	0.580	cung tai bach cia luu nifn）， trong cung co Thien Co Hoa Ki ［nam sinh］
+0.212	0.830	0.580	dong cung voi Thien Lurong, tic Loc ［can cungl pha Ki ［nam sinh］
+0.212	0.810	0.576	hinh thanh ~Song Ki". nan xay ra tinh trang can am bat tic din den roil
+0.212	0.788	0.580	loan he tieu hoa, khith Tai Am Hoa Ki nhap cung thitn di cia
+0.208	0.765	0.584	nguyen cuc （tic cung tit ach cia dai van, cing la cung quon Ioe cia
+0.208	0.742	0.584	Iru nien）， c the thay co the bi tai ach, xung cung c6 Vin Xuong va
+0.212	0.720	0.580	Kinh Duong dong cung. Van Xuong, Kinh Duong deu chi ve phau
+0.208	0.698	0.580	thuat: kitim tra ket qua Loc chuytn phi Hoa Ki. la chuytin phi H6a Ki
+0.208	0.677	0.584	nhdp Liem Trinh o cung dien trach cua nguyin cuc. Liem Trinh Ih sao
+0.208	0.655	0.584	"cuong hoa"， cung bi xung Ia chi vit dai truing kinh, cho nien trong
+0.212	0.632	0.494	nam nay menh too vi viem manh tring md phai phau thuat.
+0.268	0.588	0.520	• Toi sao nim Canh Ti （1960） lic 23 tu5i phai phlu thuit cht
+0.212	0.567	0.112	bo nha hoa？
+0.271	0.542	0.520	Quan sdt cung tat ich cia Juu nien （nam Canh T）， cung st
+0.212	0.518	0.580	ich cia luu nien tring diep voi cung phu mau cia nguyen cuc （cang
+0.212	0.497	0.576	Ia cung phic dire cta dai van）， can Ki khieh Va Khdc Hba Loc nhip
+0.212	0.475	0.576	cung tat ach cia nguyin cuc （tie cung tai bach cia dai vin，. cang la
+0.212	0.452	0.576	cung phu mdu cia luru nien）， cung tat dch cia nguyin cuc co Va
+0.212	0.428	0.576	Khic, Tham Lang, la y tuong: phoi （phe）， ruot （truimg）. gan （tang
+0.212	0.407	0.576	can） mgt （dim）， cung niy cang chi ve tic quyde am can kinh; Hoa Ki
+0.212	0.385	0.576	nhap Vin Khic d cung phic dic cia nguyin cuc （ttirc cung ditn
+0.212	0.362	0.580	trgch cia dai vin, cang Ia cung tai bach cia Iuru nien） va xung cung
+0.212	0.340	0.580	tai bach cia nguyen cuc （tic cung, tir nir cia dai vin, cang Ih cung
+0.212	0.318	0.576	phie direc cia luru nien）， Vin Khic chi ve the tuyen; can cir thuyet
+0.212	0.295	0.580	thien nhan hop nhait, lty dia ban Lam trung gian de xem, la y tuong：
+0.212	0.273	0.576	vi co the bi tai ach ma hao ton-tien bac va phic khi cia menh to.
+0.212	0.252	0.576	Quan sat tinh hinh Ki chuyen phi Hoa Ki da biet ket qui, can Canh
+0.212	0.228	0.580	Khitn Thien Bing Hoa Ki nhap cung thien di vi xung cung menh：
+0.216	0.207	0.569	Thien Ding Hoa Ki chi ve "huyet quang". xung dong Vin Xurong.
+0.216	0.185	0.569	Kinh Duong Ia chi ve can phai phau thuat. Menh tao c6 tang can
+0.212	0.162	0.576	tien thien khong tot, din den benh ung thur vi, nen trong nim do
+0.212	0.142	0.197	phii phau thuat cit bo.
+0.212	0.092	0.033	796
+0.491	0.097	0.297	TRIING CHAt TI/V DAIISO -THOA PHLI

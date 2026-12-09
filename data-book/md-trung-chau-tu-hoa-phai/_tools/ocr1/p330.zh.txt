@@ -1,0 +1,31 @@
+0.212	0.920	0.572	to khac ma phai ket hon, hon nhan hoi bi ep buoc; neu la nam menh/
+0.212	0.898	0.576	chu ve co tinh gia truong, neu la nir menh, thi tinh cach manh me，
+0.212	0.875	0.580	hai nguii co nhieu y kih bat ding, se tranh gianh quyin chi dao
+0.212	0.853	0.580	trong cuoc song hon nhan: lam vifc rat sleng nang cham chi, c6 the
+0.212	0.832	0.480	tur lsp surnghifp, su nghifp sang sua, thang titn va co lpi.
+0.275	0.787	0.390	Cung minh phi H6a Quyen nhap cung tir ni：
+0.271	0.765	0.520	C nha thich ra oai, phich loi, day di con cai nghiem khic，
+0.212	0.742	0.584	kiEu ap Iue ning tham chi con ding vo luc de giai quyet: co nhieu
+0.212	0.720	0.580	con, con chi co tai, ca tinh manh, si co titn bo. phat huy; lic dupc
+0.212	0.698	0.584	phan chia gia san merth tao hoi so bi, se co nhitu bat dong san; lic
+0.208	0.675	0.584	hop tdc lam an voi nguoi khic, minh tqo la c6 dong Ion, nhung
+0.212	0.653	0.580	khong nhit dinh ban than se ra mat nim quyen; se co dho hoa, de vi
+0.212	0.632	0.428	dio hoa mi chu6e phien phac, nhat la ldic chia tay.
+0.275	0.585	0.413	Cung menh phi Hoa Quyin nhip cung tai bach：
+0.271	0.563	0.520	Cach qudn Bi tal chinh kha linh hoat, khong thich gitr sfen khu
+0.212	0.542	0.580	khu, mb mang tat ch tfen bae ra xoay chuydin dbu tu, lam an, thich
+0.212	0.452	0.580	trong the dien, ua tao sur chi g: menh tqo Ja ngubi chi dao trong
+0.212	0.430	0.561	quan he gtta va chiong, se la ngudi bdo ve hon nhain cia hai nguoi.
+0.271	0.385	0.409	Cung menh phi Hoa Quyin nhap cung tit ach：
+0.275	0.365	0.509	Hitu dong, nghich ngom, ch tinh marh, di xung dot vol
+0.219	0.342	0.565	nguai khhs, caing de xay ra hanh vi danh nhau; co the tring kifn, khk
+0.216	0.318	0.572	vit va, de bi thurong vi te ngi: de noi gian, khong thich nghe loi cua
+0.216	0.297	0.572	bsic truong b6i, hay csi loi, nhumg hitu thio vGi cha me: se co su
+0.212	0.277	0.580	nghitp cia rieng minh, neu di lam huong luong si nim quyitn; tinh
+0.216	0.253	0.227	duc manh, nhieu dio hoa.
+0.271	0.210	0.416	Cung menh phi Hba Quyien nhap cung thien di：
+0.271	0.187	0.517	d ben ngoii, menh tao rat thich bieu hien tai nang, rat thich
+0.219	0.165	0.561	ngoi o dia vi linh dao, rit thich duge ngubi ta kinh trong, cing Guo，
+0.219	0.145	0.561	ngwbi ta khing dinh, nhung c6 lic khong duoc thuc te thuong hay
+0.212	0.098	0.156	KHAM THIEN BINGHI
+0.751	0.092	0.030	331

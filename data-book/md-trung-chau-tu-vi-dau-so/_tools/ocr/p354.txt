@@ -1,0 +1,37 @@
+0.131	0.937	0.725	Thiên Tải hội hợp, thi thích hợp làm công tác văn nghệ. Nếu gặp
+0.131	0.914	0.725	Hàm Trì, Thiên Diêu, Hồng Loan, Thiên Hi, thì nên theo ngành nghệ
+0.131	0.893	0.723	thuật biểu diễn. Gặp Thiên Mã thì thích hợp làm nghề hướng dẫn du
+0.129	0.871	0.049	lịch.
+0.207	0.848	0.649	"Liêm Trinh, Thất Sát" đồng độ ở cung sự nghiệp, rất thích
+0.131	0.825	0.725	hợp gia nhập quân đội, cảnh sát, hải quan, các công việc giảm sát về
+0.131	0.803	0.725	ki luật, công tác bảo an. Nếu gặp Văn Xương, Văn Khúc, hoặc Long
+0.131	0.781	0.727	Trì, Phượng Các, thì nên có nghề chuyên môn để mưu sinh. Nếu lại
+0.131	0.757	0.725	gặp Thiên Nguyệt, và có hai sao văn vây chiếu hoặc đồng độ, thì làm
+0.131	0.735	0.725	bác sĩ ngoại khoa, thầy thuốc, y sư về trật đà. Nếu có Thiên Trù đồng
+0.131	0.712	0.725	độ, thì có thể theo ngành ẩm thực. Nếu Liêm Trinh Hóa Kị, thì thích
+0.131	0.689	0.725	hợp gia nhập quân đội hay cảnh sát, cũng có thể làm những công
+0.131	0.667	0.283	việc có liên quan đến máu.
+0.207	0.624	0.150	(7) Thiên Phủ
+0.209	0.599	0.647	Thiên Phủ thủ cung sự nghiệp, nhập miếu, được cát tinh vây
+0.131	0.577	0.727	chiếu, chủ về sự nghiệp phát triển, có thành tựu. Nếu ở hãm địa, hội
+0.133	0.555	0.723	Văn Xương, Văn Khúc, cổ nhân cho rằng bất quá chi là viên thư lại,
+0.131	0.532	0.489	tức người trông coi về văn thư của huyện phú.
+0.209	0.509	0.649	Nếu Thiên Phủ ở cung sự nghiệp, gặp Lộc Tồn, Thiên Mã,
+0.131	0.487	0.725	chủ về có thể làm ăn kinh doanh mà trở nên giàu có, nhưng không
+0.131	0.464	0.667	nên sáng lập sự nghiệp mới, chỉ nên tiệm tiến từ cục diện đã có.
+0.209	0.440	0.647	Thiên Phủ Hóa Khoa, thích hợp làm việc trong ngành tiền tệ,
+0.131	0.419	0.723	tài chính, ngân hàng, hoặc tự kinh doanh, ít nhất cũng một mình
+0.131	0.397	0.493	đảm trách công việc, nhưng không nên đầu cơ.
+0.207	0.374	0.647	Thiên Phủ gặp sát tinh, thích hợp theo ngành công nghiệp; có
+0.131	0.352	0.725	Địa Không, Địa Kiếp đồng độ, trái lại sẽ chủ về có nghị lực kinh
+0.131	0.329	0.643	người trong việc phát triển sự nghiệp trong giới công nghiệp.
+0.207	0.307	0.645	Thiên Phủ có hai thượng cách giàu có trong sự nghiệp như
+0.131	0.283	0.045	sau:
+0.209	0.262	0.643	Một là, "Thiên Phủ, Vũ Khúc" ở cung Ngọ, tương hội với "Tử
+0.131	0.239	0.721	Vi, Thiên Tướng" ở cung Tuất hay ở cung Dần được Lộc Tổn, không
+0.131	0.217	0.719	có các sao sát, kị, gặp cát tinh phù trợ, chủ về đại quý, thích hợp làm
+0.131	0.193	0.224	việc trong chính giới.
+0.207	0.171	0.645	Hai là Thiên Phủ ở cung Sứu, có Lộc Tổn ở cung Dậu đến hội
+0.129	0.150	0.600	hợp, không có sát tinh, gặp cát tinh, cũng chủ về đại quý.
+0.131	0.105	0.232	KHÂM THIÊN GIÁM BÍ CÁP
+0.803	0.100	0.041	357

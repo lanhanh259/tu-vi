@@ -1,0 +1,33 @@
+0.211	0.936	0.171	- Nguyên vin:
+0.216	0.919	0.306	_4*,*M*n.
+0.216	0.895	0.577	Nhị Khúc minh vượng phùng Tà Hôn, nướng tương ch la
+0.214	0.866	0.152	- Dich nghia:
+0.216	0.845	0.641	Hai cao khúc miếu vượng sếp Tà Phu, Hônu BẠ: 4 co th ta
+0.136	0.817	0.257	tướng. (Xem hình 235)
+0.214	0.794	0.125	- Chú giói;
+0.214	0.772	0.645	"Nhi Khúc" là chỉ Vô Khúc va Vản Khúc Theo bí trunno.
+0.135	0.748	0.723	phái Trung Châu thi phái ở cung Siu hoác Thin, mà h cung boo o
+0.135	0.719	0.091	ưu hơn.
+0.215	0.674	0.171	- Nguyên văn:
+0.220	0.650	0.230	=MR$.M%*M.
+0.219	0.627	0.418	Nhẹ khúc trượng cung, uy danh hiên hách
+0.218	0.601	0.150	- Dich nghĩa:
+0.216	0.576	0.602	Hai sao Khúc ở cụng vượng, chú về uy danh hiến hàch
+0.215	0.552	0.128	- Chú giải:
+0.216	0.528	0.251	Giống chú giái trước.
+0.213	0.480	0.173	• Nguyên văn:
+0.218	0.456	0.337	=**#+1M, tr**,.
+0.218	0.430	0.579	Nhị Khúc Tham lang Ngo Hínu hạn, phòng nịch thúy ch vn
+0.214	0.407	0.154	• Dích nghĩa:
+0.217	0.382	0.638	Hai sao Khúc, Tham Lang + eung han Ngo had Siee pe l
+0.138	0.358	0.290	phưng tai nan sông nuốc.
+0.211	0.334	0.128	- Chú giái:
+0.214	0.309	0.637	Gáp các sac dát, ki min dung, Manh i cung sieu ton th tn
+0.131	0.283	0.658	vận han fứn; mánh à cung Múi thì đi phòng vân han Ngo.
+0.211	0.239	0.170	- Nguyễn văn:
+0.217	0.216	0.191	*4*4**.
+0.214	0.188	0.327	Xương Khúc giáp mệnh cới vụ kh
+0.207	0.166	0.157	• Dích nghĩa:
+0.209	0.142	0.643	Vận Xưông Vin Khic giop minh la ach ou e all
+0.128	0.124	0.180	(am hánh 234)
+0.132	0.053	0.249	NHÂM PHÂU GIÁNG SÍ RÀM

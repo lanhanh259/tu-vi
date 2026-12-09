@@ -1,0 +1,33 @@
+0.308	0.919	0.310	4.20. VÂN ĐỀ TUẦN TIỆT VÀ CÁC SAO KHÔNG
+0.346	0.874	0.349	Trung Quốc có đại không có khái niệm "tuần" 4 là "bày
+0.308	0.852	0.387	ngày", mà có khái niệm "tuân" () là đơn vị 10 để tính thời gian. Theo |
+0.308	0.830	0.387	thư tịch có ghi chép, quan niệm "tuẫn" 4 trong "Diễn câm pháp"
+0.308	0.806	0.385	:* đ à, là do Tây Vục truyên vào. Diễn cầm pháp không căn cứ can
+0.308	0.785	0.379	chỉ và ngũ hành, hoàn toàn không có liên quan gì đến Từ Vi Đấu Số.
+0.344	0.764	0.351	Lịểt pháp Trung Quốc đại khái lấy 60 làm đơn vị, do 10 thiên
+0.305	0.742	0.390	can kết hợp với 12 địa chi, lm dương giao phối, tổng cộng có 60 tố
+0.305	0.719	0.390	hợp từ Giáp Tỉ đếi. Quý Họi, trong đó cứ 10 cặp thành một tố gọi là
+0.308	0.699	0.059	"tuần" 6):
+0.344	0.677	0.351	- Tuần Giáp Tỉ: Giáp Tỉ Ất Sửu Binh Sữu Đỉnh Mão Mậu Thìn
+0.308	0.653	0.264	Ki Tị Canh Ngo Tân Mùi Nhâm Thân Quý Dậu.
+0.344	0.633	0.351	- Tuấn Giáp Tuất: Giáp Tuât, Ất Họi, Bính Tì, Đinh Sữu, Mậu
+0.305	0.611	0.313	Dân, Kỉ Mão, Canh Thin, Tân Tì. Nhâm Ngo. Quý Mùi.
+0.344	0.591	0.349	- Tuần Giáp Thân: Giáp Thân, Ất Dậu, Bính Tuất, Đinh Hợi,
+0.308	0.569	0.318	Mậu Tì, Ki Sứu, Canh Dân, Tân Mão, Nhâm Thin, Quý Tị
+0.344	0.547	0.349	- Tuấn Giáp Ngo: Giáp Ngo. Ất Mùi, Bính Thân, Đinh Dậu,
+0.308	0.525	0.333	Mậu Tuất, Ki Họi, Canh Tì, Tân Sữu, Nhâm Dân, Quý Mão.
+0.346	0.503	0.349	- Tuấn Giáp Thìn: Giáp Thin, Ất TL. Bính Ngọ, Đinh Mùi, Mậu
+0.308	0.480	0.310	Thân, Ki Dậu, Canh Tuất, Tân Họi, Nhâm Tỉ, Quý Sửu.
+0.346	0.460	0.349	- Tuấn Giáp Dân: Giáp Dân, Ất Mão, Bính Thìn, Đinh Tì, Mậu
+0.308	0.438	0.321	Ngo, Ki Mùi, Canh Thân, Tân Dậu, Nhâm Tuất, Quý Hợi.
+0.346	0.394	0.346	Mỗi một tố đều lãy Giáp đứng đầu, lãy Quý đứng cuối, người
+0.308	0.372	0.387	ta thường nói "lục Giáp lục Đinh" là do đây mà ra. Cổ nhân mang
+0.308	0.350	0.385	lục Giáp giảu vào Mậu, Ki, Canh, Tân, Nhâm, Quý. phối với cứu
+0.308	0.328	0.385	cung, dùng đễ dự đoán nhân sự và thiên mệnh, khoa này gọi là "Ki)
+0.308	0.308	0.387	Môn Độn Giáp". Trong đó chúng ta phát hiện, mỗi một tuần sẽ có
+0.308	0.286	0.387	hai địa chi không phối với thiên can. Vi dụ như "Tuất, Hợi" trong|
+0.308	0.264	0.387	tuần Giáp Tỉ; "Thân, Dậu" trong tuần Giáp Tuất: "Ngọ. Mùi" trong
+0.308	0.241	0.387	tuần Giáp Thân; "Thìn, Tì" trong tuần Giáp Ngọ: "Dần, Mão" trong
+0.308	0.221	0.387	tuấn Giáp Thìn; "Tỉ, Sửu" trong tuần Giáp Dân; do không còn thiên
+0.308	0.197	0.387	can tương ứng trong tuần đó, trong thuật số người ta gọi hiện tượng
+0.308	0.126	0.021	506

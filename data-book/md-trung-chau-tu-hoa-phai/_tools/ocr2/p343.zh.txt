@@ -1,0 +1,35 @@
+0.308	0.919	0.387	con khd chi dong. Trong qud trinh yiu duong cing oo the vin dung
+0.308	0.899	0.387	mot cich dic sac nhing gi minh nghe dupc, biel duoc, sau khi dieu
+0.308	0.874	0.387	chinh ban than con mang nhing gi minh di hoc duoc ra chia se voi
+0.308	0.854	0.387	nguoi khac, do d6 phin nhitu nguii Thitn Tuing toa thi cung
+0.305	0.833	0.262	menh deu c doi sing tinh cim nhseu mau sic.
+0.346	0.771	0.349	Nhu di dE cap o trin, thiy chi vE trl Iic luin dodn menh
+0.305	0.746	0.390	bin thurc tE, thuing se ding chc sao thubc tinh thuy de dai bieu cho
+0.308	0.726	0.387	cimn tinh, tinh cim.Trong thurc sE, thaing co the phat hitn rat nhieu
+0.308	0.705	0.387	tinh huding tinh cim xao ding, quan hf cia hail giol deu dua vio
+0.305	0.684	0.390	hifn tuong cic sao thude thay bi ta hda khot dfng, thim chi c6 luic
+0.308	0.660	0.387	chi cln cir vi tri cia cic sao thufc thay lh di df biet ve quan he dio
+0.308	0.638	0.387	hoa. Do do co the thuyet minh, chc sao thufe tinh thay co thE lam
+0.308	0.616	0.387	cho tinh clm luru thong holc thc ding lin nhau. Neu trong “ngi
+0.308	0.594	0.387	cung' qud it hodc khong co sao thufe tinbh thiy. lh chi vE, minh tao
+0.305	0.572	0.390	kho dieu khiEn tinh cam, cin co the vi kho bay to cam xiic ma khong
+0.305	0.551	0.390	bifu hifn duoc nhift tinh cis minh, dln dlin tinh trang thifu thdn
+0.305	0.530	0.390	trong doi sing tinh caim, thinh thoing chi co vin han khoi ding sao
+0.305	0.508	0.359	thude tinh thiy, mdi mang lai mlk chut quan he giao tf dho hoa.
+0.349	0.485	0.344	Thien Dong thuoc duong thay, lh chu cua cung phuc dirc. So
+0.308	0.466	0.385	di Thien Dong Lim chii cung phic dir, khing piii vi Thien Dong c
+0.308	0.443	0.387	ti gidi tai tri nan gi mna vi Thin Ding dai bifu cho tinh chat khong
+0.308	0.421	0.387	tranh voi doi, an nhan, ngay ch lic glp nan, voi tinh caich ioc quan
+0.308	0.401	0.387	cia n6, van co the tim ra duoc sinh l6 dubi bao nhieu Ap luc de ning.
+0.305	0.377	0.390	hofc co the chon phuong cach got moi phien todi sang mot bin.
+0.308	0.355	0.387	khong them quan tim nhimg Ap luc ndy. Vi vay. thong thuing Thien
+0.308	0.335	0.385	Dong o cung phuc duc la chu ve co the vugt qua tat hoa, sau do co
+0.308	0.313	0.387	duoc cufc sting yin on. Thiin Ding toa thi cung menh phin nhieu
+0.308	0.293	0.387	c6 sirc camm thu rat manh, rat c6 thiin phi nghe thubt, doi voi mi hoc
+0.308	0.269	0.385	va mi cim deu co hifu biet rat toe. Nhung o phong dien tao tac，
+0.308	0.247	0.387	Thien Ding luon co thdi quen Ioi dung thitn phi cia minh del
+0.305	0.227	0.390	thuing thirc, ma it co tao tic, do d6 Thien Ding thuing con bi danh
+0.305	0.205	0.390	gia Ia lubi biting, lam vifc hay tri hoin. Thitn Ding tuong ty nhu
+0.308	0.185	0.385	Thien Tubng, rat c6 himg tha doi vbi cao luomg mi vi. nin lam cho
+0.305	0.163	0.387	ngubi ta oo iin tugng la ngubi chi thich huing thu ma khong chiu ni
+0.305	0.116	0.077	THEN COLAN

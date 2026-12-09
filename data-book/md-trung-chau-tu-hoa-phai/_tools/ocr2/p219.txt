@@ -1,0 +1,34 @@
+0.305	0.919	0.390	Hòa Tinh, Linh Tinh, trong nghề nghiệp có thể gặp nhiều trở lực. Các
+0.308	0.897	0.213	tố họp Thiên Phú ở cung tài bạch như:
+0.344	0.877	0.351	- Tố hợp "Từ Vì, Thiên Phú" do bị ảnh hưởng của Vũ Khúc
+0.305	0.855	0.390	độc tọa ở cung quan lộc, nên thích họp làm việc trong lãnh vực tài
+0.308	0.833	0.387	chính, tiên tệ hoặc bách hóa, hoặc liên quan với ngành siêu thị bách
+0.305	0.813	0.026	hóa.
+0.344	0.791	0.351	- Tố họp "Thiên Phủ, Liêm Trinh" có thể làm việc trong lãnh|
+0.308	0.769	0.387	vực văn hóa giáo dục, địa ốc, mì thuật, thiết kế, hoặc là người chịu
+0.305	0.747	0.223	trách nhiệm thực tế bộ phận marketing.
+0.346	0.727	0.349	- Thiên Phù độc tọa thì vì cung quan lộc vô chính diệu, có thể
+0.305	0.704	0.390	trong cuộc đời sẽ có một khoảng thời gian làm nghề tự do hoặc môi
+0.305	0.682	0.390	giới bt động sản; tuy sẽ vi tính chất của tứ hóa mà thay đối loại công
+0.305	0.662	0.390	việc, nhưng vẫn giữ lại đặc tính "phò tá" và "người chịu trách nhiệm
+0.346	0.596	0.156	Cung tải bạch có Thái Âm:
+0.346	0.574	0.349	Thông thường người ta cho rằng Thái Ảm làsao chủ về nhân
+0.305	0.552	0.390	viên công vụ, có lợi trong chuyện thi cử; thực ra đó là nói về trường
+0.305	0.530	0.390	họp Thái Ảm tọa cung mệnh, hơn nữa, trong tinh trạng "Thiên Co.
+0.308	0.510	0.387	Thiên Lương" ở cung tải bạch, thực ra Thái Ấm không chỉ là sao chủ
+0.305	0.485	0.390	vẽ khoa cứ, mà còn đại biêu cho phải nữ, trong một số tinh trạng
+0.305	0.463	0.390	cũng đại biếu cho tiên bạc có lưu động. Các tố hợp Thiên Phủ ở cung
+0.344	0.421	0.351	- Thái Ăm độc tọa cung tài bạch, nếu ở cung Hợi thì có thể
+0.305	0.399	0.390	làm những nghẽ nghiệp như thấy giáo, luật sư, hoặc làm việc cho co
+0.305	0.375	0.387	quan công hay làm những công việc liên quan đến pháp luật (như bộ)
+0.305	0.355	0.354	phận phụ trách các văn để pháp luật của công tí hay tập đoàn).
+0.346	0.335	0.346	Nếu Thái Âm ở cung Tị, vì "Nhật Nguyệt phân bối" nên bất
+0.305	0.313	0.387	lợi về công chức, nhưng có cơ hội khá lớn hoạt động trong lãnh vực
+0.305	0.291	0.390	giải tri hoặc nghệ thuật biêu diễn, nghệ thuật liên quan đến chữ
+0.305	0.269	0.036	nghĩa.
+0.341	0.249	0.349	- Nếu độc tọa ở hai cung Mão hoặc Dậu, trường hợp Thái Âm
+0.305	0.229	0.385	ở cung Dậu nhờ Nhật. Nguyệt đác vị, nên thích hợp làm công chức.
+0.305	0.207	0.390	lợi vẽ thi cử, trường hợp Thái Âm ở cung Mão thi vì "Nhật, Nguyệt
+0.305	0.185	0.387	phản bối" nên thích hợp làm công việc văn thư và lập kế hoạch; nẽu
+0.305	0.163	0.387	thêm Vin Xương. Văn Khúc, thì có thể thích hợp với ngành giải tri,
+0.667	0.113	0.021	219

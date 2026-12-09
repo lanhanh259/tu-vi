@@ -1,0 +1,29 @@
+0.346	0.919	0.346	- Cung vị từ nữ của cung thiên di lập thái cực là cung điên
+0.346	0.875	0.349	Xem hoạt động giao tế, cũng có thể xem lúc ở bên ngoài có
+0.308	0.855	0.385	hành vi đảo hoa hay không (Lúc luận về đào hoa thì cung tử nữ đại)
+0.308	0.832	0.385	biểu cho người tuổi trẻ, cung điên trạch đại biểu cho người khá lớn
+0.305	0.810	0.033	tuoi).
+0.346	0.768	0.349	- Cung vị tài bạch của cung thiên di lập thái cực là cung phúc.
+0.305	0.746	0.031	đức:
+0.356	0.724	0.328	em mệnh tạo tải vận lúc ở bên ngoài hay lúc đi xa, xem tin
+0.315	0.704	0.354	inh phần đấu kiếm tiến lúc ở bên ngoài được mãt, tốt xấu thế nà.
+0.344	0.658	0.351	- Cung vị tật ách của cung thiên di lập thái cực là cung phụ
+0.305	0.638	0.033	mẫu:
+0.349	0.616	0.346	Xem lúc ở bên ngoài hay ở noi xa, lín tượng và cảm nhận của
+0.308	0.596	0.182	người khác về mệnh tạo thể não.
+0.346	0.551	0.349	- Cung vị thiên đi của cung thiên di lập thái cực là cung
+0.305	0.530	0.038	mệnh:
+0.346	0.508	0.347	Xem viễn cánh tương lai và co hội của mệnh tạo lúc ở bên
+0.305	0.485	0.038	ngoài.
+0.344	0.441	0.351	- Cung vị nô bộc của cung thiên di lập thái cục là cung huynh
+0.305	0.421	0.023	đệ:
+0.351	0.397	0.338	Dùng để xem tinh trạng giao tễ của mệnh tạo lúc ở bên ngoà!
+0.313	0.377	0.377	hay ở nơi xa); xem trong quan hệ giao tế ở nơi xa có cát hung họi
+0.308	0.354	0.085	phúc gì không.
+0.333	0.311	0.362	- - Cung vị quan lộc của cung thiên di lập thái cực là cung phu
+0.305	0.291	0.026	thê:
+0.346	0.266	0.346	Xem vận thể xuất ngoại, còn dùng để xem lúc xuất ngoại có
+0.305	0.247	0.303	kiếp số gì không, vì cung vị quan lộc là cung vị khi số.
+0.344	0.204	0.349	- Cung vị điên trạch của cung thiên di lập thái cực là cung tử
+0.346	0.160	0.346	Xem ở bên ngoài có xảy ra sự kiện "nhà vàng giấu mĩ nhân"
+0.672	0.113	0.015	59

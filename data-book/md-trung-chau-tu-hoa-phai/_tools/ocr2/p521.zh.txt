@@ -1,0 +1,34 @@
+0.308	0.919	0.313	4.23. HiNH PHG CUA HONG LOAN VA THIEN HI
+0.349	0.875	0.067	Cioi thifu：
+0.349	0.854	0.346	HGng Loan thube am thiy （Qug thiy）， chi ve hon nhan, con
+0.308	0.832	0.387	Thien Hi thufc, duong thdy （Nh&m thdiy）， chi ve dinh duyen, hi
+0.308	0.810	0.387	khdinh via sinh de. Hing Loan via Thien Hi lubn luon doi nhau, cho
+0.308	0.788	0.336	nen nhimg vifc ching chi dao clng se anh huing Lin nhau.
+0.346	0.769	0.064	Tinh chit
+0.346	0.744	0.349	（1） Gip hai sao nay trudc trung nien （0 dal vin tho ba） dfu
+0.308	0.724	0.387	chi vE cat, clng thude chuyfn hi khinh， "thing di （di nhlm chir
+0.308	0.702	0.385	cao hom） （suic inh hurdng vE phuaong difn "thing di khong Im Lim）.
+0.346	0.680	0.349	（2） Lic hai sao nby xult hifn o cung iit ach, Hing Loan cha
+0.308	0.658	0.385	vE tai kitp "huyet quang'， con Thifn Hi chi vf suy nihuoc thfin kinh，
+0.308	0.636	0.387	Sau dai vin tha ba, no xult hifn o cung tit ach cia dat vin thi 40
+0.308	0.616	0.123	imng nghitm cing cao.
+0.346	0.594	0.346	（3） Hing Loan o cung mini chi vE thing minh, on hoa, tu
+0.308	0.572	0.379	ie. hin nhin som, Thien Hi o cung mfnh: chi v dung mgo tulin mi.
+0.344	0.549	0.351	（4） Truong hop hal sao nay o cung minh, cing chu vE rat co
+0.308	0.529	0.387	duyen voi khic gioi, yfu thich chil dep, chi trong bE ngodl, hogt bat
+0.308	0.507	0.105	va co bifu hien tGt.
+0.349	0.483	0.346	（5） Truing hop Hing Loan, Thien Hi d5ng cung voi Thien
+0.308	0.461	0.387	Dieu, lh chi ve phong Iuu, nfu tinh co gip go mnh phat sinh tinh cim
+0.308	0.441	0.385	thi chu vEf hon nhin, con co the trinh dbo hos thitn Ich aia Thien
+0.308	0.418	0.385	Dieu, ma hon nhin thinh Lip. Nhung nfu sou khi ket hon ma gip
+0.308	0.396	0.387	HGng Loan, Thitn Ditu ding d6 trong cung han, mi sao d5ng cung
+0.308	0.372	0.385	con bi ntr hoa nihip vio, kich dong tinh phong lunu cia minh tpo，
+0.308	0.354	0.310	thim chi se co su kifn ngogi tinh hofc gip go bin ngoai.
+0.346	0.332	0.346	（6） Truing hop Hing Loan, Thien Hi xult hifn o cung phu
+0.308	0.311	0.385	the, chi vE nguoi phai ngiu xinh dep, tusin ni, thich tinh y cich difu，
+0.308	0.288	0.385	Ih nguoi lang man da tinih, cing chi ve vo ching tinh tham. Viy
+0.308	0.266	0.385	tuong cia hai sao nay la xe duyin, tic hop hin nhan; sau khi duyin
+0.308	0.244	0.387	hon nhin da thanh LAp, thi tinh chat nay bat dsu sinh ra bitin dong
+0.308	0.222	0.385	thay doi, nen o cung phu the chi co tac dung thic day thanh hon
+0.305	0.200	0.341	mhin,ma khing c6 "luc uoe thie hin nihin ngoai phap lujt
+0.308	0.135	0.077	THIEN CO LIAY

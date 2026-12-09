@@ -1,0 +1,32 @@
+0.450	0.915	0.045	NO
+0.494	0.915	0.067	Texot
+0.747	0.915	0.037	THAN
+0.506	0.902	0.071	vaiedito
+0.662	0.903	0.030	40=
+0.755	0.848	0.030	DMU
+0.320	0.782	0.037	SAO
+0.747	0.782	0.037	TURT
+0.654	0.757	0.048	mtePie
+0.230	0.687	0.048	iia Tuin
+0.476	0.635	0.052	H.S0
+0.283	0.590	0.498	Aenh bin A： "Thai Durong, Thien Lurong" thu menh d cun
+0.223	0.570	0.558	1io, hanh han din dai van Thdi Am toa thi cung Hoi. Menh ban E
+0.212	0.543	0.580	"Thien Ding, Cur Mor" tha menh d cung Sira, hinh hon den.dal vin
+0.208	0.523	0.230	Thai Am toa thi cung, Hoi.
+0.268	0.502	0.524	（1） DSi voi nguoi "Thai Duong, Thien Luong" thi menh，
+0.212	0.478	0.580	cung Hoi Ia cung tai bach cia nguyen cuc （thien ban）； con dsi voi
+0.212	0.457	0.580	ngudl "Thien Ding, Cu Mon" tha menh thi cung Hoi ta cung phu
+0.212	0.435	0.580	the cia nguyen cuc: do do trong dai vin 10 nim nay truc chinh cia
+0.212	0.410	0.342	cuoc doi hai nguoi hoan toin khac nhau.
+0.271	0.390	0.520	（2） B6 cuc tir hoa va cac sao cat hung trong menh bin nguyin
+0.212	0.368	0.580	cuc ~Thai Duong, Thien Luong" thd menh c6 anh huring rat Iin dai
+0.212	0.345	0.580	voi huong di cia menh vin. Ldc vao dai vin Thai Am, Thai Am lic
+0.212	0.323	0.580	nay dugc xem la hien tuong cia dai vin. Can cung dai van nay dan
+0.212	0.302	0.576	phat tir hoa. doi voi ngubi c6 "Thai Duong, Thien Luong" tha menh.
+0.212	0.278	0.580	diy la cin cir khd guan trong di xem xet hinh han. Cing mot li. ong
+0.212	0.257	0.580	B. ngubi c6 "Thien Ding, Cu Mon thi menh cling se bi bo cuc tir
+0.212	0.235	0.580	hoa va cac sao cat hung trong menh bin nguyen cuc tse ding den
+0.212	0.212	0.580	huong di cia menh vin: lic hanh han den cung Hoi, hifn tuong
+0.212	0.192	0.576	cung Thai Am toa thi nay din phat tir hoa si cb anh huing hoan
+0.212	0.167	0.178	toin khac voi ong A.
+0.212	0.128	0.160	KHAN THIEN BI NGHI

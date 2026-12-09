@@ -1,0 +1,36 @@
+0.349	0.919	0.154	Cung thiên di có Vũ Khúc
+0.349	0.897	0.346	"Một nửa kia" là người ngoan cõ, rất chủ quan, mà cũng rất
+0.308	0.875	0.387	thực dụng lại khắc khố, chịu được vất và. Họ rất trực tính, không
+0.305	0.854	0.390	hiều mãy về nữ tính, không biết lăng mạn, nhưng bạn đừng cho rắng
+0.308	0.832	0.385	họ không biết quan tâm chăm sóc người bạn đời của mình. Thực ra,
+0.308	0.810	0.385	trong tâm hỗn họ cũng có chỗ yếu mềm, chân thành và tận tụy, chỉ là
+0.305	0.788	0.390	yêu trong lòng mà khó nói ra. Trong sự nghiệp, năng lực xung kích
+0.308	0.769	0.387	của không thua :ầm ai, nhưng lúc biểu hiện tỉnh cảm thì lại nhút
+0.308	0.746	0.387	nhát. Thực ra họ cũng rất tinh tế, nhưng không biết phải biểu đạt
+0.305	0.724	0.387	như thế nào mà thôi. Không phải họ không biết ghen, nhưng luôn
+0.305	0.702	0.387	biêu hiện giõng như biết sau mọi người, khiến người ta hiếu lầm họ
+0.308	0.678	0.385	đẫn độn. Trong thực tế, họ rất mạnh mẽ, không bao giò chịu nói đầu
+0.308	0.658	0.385	hàng, hay chịu thua ai: nếu mệnh tạo hiểu được tâm ý của họ, tin
+0.308	0.638	0.218	chắc họ sẽ đối xử tốt với mệnh tạo hơn.
+0.349	0.594	0.177	Cung thiên di có Thiên Tướng:
+0.349	0.571	0.344	"Một nửa kia" là người rất nhiệt tâm, nhưng hơi xu phụ
+0.308	0.551	0.385	quyền thế, lợi lộc, rất chú ý hình tượng bề ngoài của bản thân, cử chỉ
+0.308	0.529	0.385	tao nhã, rất xem trọng chuyện ăn ngon, giỏi giao tế, thích kết giao
+0.308	0.507	0.387	bạn bè có địa vị xã hội hoặc có hình tượng tốt đẹp có thể năng cao giá
+0.308	0.485	0.385	trị của họ. Họ giói hiểu ý người khác, tính cách nhu hòa, phần nhiêu
+0.308	0.463	0.385	đêu có diện mạo không tệ, có duyên với người khác giới. Nhưng, vì
+0.308	0.441	0.385	họ có tinh cả nễ, không thích xúc phạm hay làm phiên lòng người
+0.308	0.419	0.385	khác, nên lúc gip chuyện thường không quyết đoán, hay do dự:
+0.305	0.396	0.387	ngoài ra, bình thường thấy họ ôn hòa nho nhã, nhưng một khi gip
+0.308	0.375	0.372	chuyện xung đột lợi ích nghiệm trọng, họ có thể trò mặt rất nhanh!
+0.349	0.330	0.167	Cung thiên di có Liêm Trinh:
+0.346	0.310	0.346	Người bạn đời của mệnh tạo có tỉnh cảm phong phú, tính hay
+0.308	0.288	0.385	thay đối, giỏi quan hệ giao tế, nhưng lại đễ có cách suy nghĩ không
+0.308	0.268	0.385	thoáng ưà tự trói mình vào những sự việc không giải quyết được.
+0.308	0.244	0.385	Phân nhiều họ là người giỏi giang, sảng suốt, rất biết cách khai thác
+0.308	0.222	0.385	sơ hỏ. Bình thường rất có đâu óc khôi hài, giỏi chọc cười thiên hạ.
+0.305	0.200	0.387	nhưng bệnh đa nghi rất nặng, năng lực quan sát khá nhạy bén, có lúc
+0.308	0.180	0.385	cũng sống rất khép kín. Họ thích cái mới la, luôn đi đầu trảo lưu, cho
+0.305	0.160	0.387	nên mệnh tạo phải biết cách làm thế nào để thu hút sự chú ý của họ.
+0.308	0.113	0.023	714 |
+0.492	0.120	0.200	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHÁI

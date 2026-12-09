@@ -1,0 +1,8 @@
+0.275	0.918	0.513	NEu nguoi sinh nim Giap, duong nam, cung phu.mau cia
+0.216	0.895	0.569	dai van 32-41 co Thai Duong H6a Ki ［nam sinhj tpa thui, chi ve
+0.212	0.875	0.576	trong 10nim naly co "quan phir. Cung phu mhu cia ltru nien 34 tu6i
+0.212	0.852	0.576	din cung dai van 32-41 c6 Thai Duong Hoa Ki fpa thi, vi vay nim
+0.216	0.828	0.331	34 tuoi pham "quan phi". （xem hinh 34）
+0.271	0.785	0.517	Ve g nghia lusn doan cta chc tinh difu khac va thitn can khic
+0.216	0.762	0.572	sau khi hanh hoa niy sinh su thay dbi tinh chait, co the tham khbo
+0.212	0.740	0.271	mo thire cia can Ciap dE suy ra.

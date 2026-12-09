@@ -1,0 +1,36 @@
+0.212	0.920	0.520	hieu y tugng cia quan he phi hoa giira cac cung cia thien ban.
+0.268	0.898	0.524	Lai lay truving hop cung menh phi H6a Ki nhap cung phu the
+0.212	0.878	0.580	de thao luan. Gia thiet cung mfnh phi H6a Loc nhap vio mot trong
+0.208	0.855	0.580	s6 cac "nga cung" cia cung phu the nhu cung menh, cung phu mau，
+0.212	0.833	0.580	cung phic dirc, cung no boc, hay cung thien di cia thien ban （tic la
+0.212	0.810	0.580	cung vi Phdc dirc, cung vi dien trach, cung vi quan loc, cung wi tat
+0.212	0.788	0.580	ach, hay cung vi tai bach cia ngubi phoi ngiu）. Dimg & Lip truong
+0.212	0.768	0.580	cia ngubi phoi ngiu da noi, la hop li, co the tiep nhjn dugc, thim
+0.212	0.745	0.580	chi moi quan he gita H6a Loe va Hoe Ki la co lgt: nhug doi voi
+0.212	0.723	0.580	menh tao ma noi, nhait dinh la mat diem, thim chi con bi ton that
+0.212	0.703	0.580	（bdi vi bat kf Hon Loc nhap“ngi cung” hay “tha cung”， mot khi H6a
+0.216	0.680	0.576	Ki nhap cung phuu the, diu Ia hifn turong khong hop If）. Truong hop
+0.212	0.658	0.580	cung menh phi Hoa Loc nhip “ngi cung" cia menh tao, con phi H6a
+0.216	0.635	0.532	Ki nhip cung phu the, ma khong thay vo ching chi nhau moi lo.
+0.268	0.615	0.524	Cho nen truong hop cung menh phi Hoa Loc nhap “nga
+0.212	0.592	0.513	cung"， con phi Hoa Ki nhap cung phu the, co the luan giai la：
+0.268	0.570	0.524	• Co thai do quan tam phi I tinh, hole la thai do quan tim
+0.216	0.547	0.576	cham soe khong hop li. giong nhu cich vg chong doi dli mi ngudi ta
+0.212	0.525	0.368	thuing ndi "danh Ja thuong, mding Ia yeur.
+0.268	0.502	0.524	• Mang nhimg dilu khong via y trong cuoe doi trit gifn Jen
+0.216	0.480	0.186	dhu ngvoi phoi ngiu.
+0.279	0.458	0.506	• Nhfeu ldic menh tgo don phuong nd luc vi ngubi phdil ngiu.
+0.219	0.438	0.565	nen cho ring ngubi phoi nghu phai chia se hose nhin chiu phiic hoe
+0.212	0.413	0.580	voi minh: vi viy khu khu mang tac dong cia Hoa Ki din cung phu
+0.212	0.392	0.580	the chon chit o do （Hoa Ki la thu vho, kit thic va ginh vac）. Di bin
+0.212	0.372	0.584	thin o ben ngoai lam chuyen thip hen, cing muon ngwoi phoi nghu
+0.216	0.348	0.576	am thiam chiu dung! Goi la "qudn tinb"， tic la phan xa tu nhien.
+0.212	0.327	0.405	cing bi menh tao coi d6 la chuyen duong nhitn.
+0.271	0.282	0.520	Lic cung phu the c6 Hoa Ki［nam sinh） la co ham y kat hon
+0.212	0.262	0.580	muon, cham kit hon, hoic nguii phai nglu c gia canh khong t6t（5o
+0.212	0.238	0.580	vdi menh tao）. ngubi phai ngiu kha co cum hoic c6 khuynh hu6ng
+0.216	0.215	0.572	tur ti, tham chi co the noi ngubi phoi ngiu la ngubi khong coi mo.
+0.216	0.192	0.576	Nhung nEu cung menh phi Hoa Ki nhap cung phu the thi sau khi
+0.216	0.172	0.572	quan he ve chiong thanh lap, ldc hanh han den dai van nao d6 co tue
+0.216	0.148	0.576	hoa ［dai van］ nhap cung menh, sf gay ra phan ing day chuyin tir
+0.216	0.105	0.152	KHAM THIEN BINGHI

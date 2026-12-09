@@ -1,0 +1,34 @@
+0.204	0.932	0.343	Hep loc wyen wong nhat thd winh.
+0.201	0.905	0.154	- Dich nghia：
+0.205	0.884	0.665	Hop hai sao l8c thanh mot cap uyen uong cthi ve mey da
+0.125	0.855	0.109	vinh hoa.
+0.201	0.833	0.127	-Chi gii：
+0.205	0.812	0.663	Loc Tan hoac Hba Lac cing thd cung phu the, hay mot to
+0.121	0.785	0.359	Ioc btam phuong den heihop.
+0.201	0.735	0.175	-Nguyin van：
+0.205	0.713	0.284	根居奴仆，纵有官也务驰。
+0.207	0.690	0.413	Loc cur na boc, tuing hins guan dia bon tri.
+0.203	0.664	0.154	- Dich nghia：
+0.205	0.640	0.581	Sao Ioc & cung no boc, di co lam quan cing bon ba.
+0.203	0.613	0.123	-Chu giai：
+0.207	0.592	0.660	O day la noi Lic Tin, khong phai Hba Loc. Hl Loe Tana
+0.125	0.567	0.739	cung no boc tat se bi Kinh Duong va Da la giap cung ma Kaeh
+0.125	0.544	0.737	Durong tit se d cung thien Di, con Da La tat se b cung ay nghitp Ha
+0.123	0.518	0.743	sao nay tat cing se dbng thdi chieu cung menh. Chi ve bon belan
+0.125	0.493	0.483	cung menh bi Kinh Durong va Da la chieu.
+0.207	0.446	0.197	Khoa Loc Quytn
+0.201	0.422	0.169	• Nguyen van：
+0.205	0.398	0.308	科棟权會守身傘，出将入相.
+0.205	0.372	0.588	Khoa LAc Quryen hdi thi than mfnh, rdt tubng nhip Bubng
+0.201	0.350	0.152	• Dich nghia：
+0.203	0.326	0.651	GAp"Khoa LAc Quyen" thi cung than hay cung menk. le
+0.121	0.304	0.256	quan vin lan quan vo.
+0.199	0.280	0.126	•Chi giai：
+0.201	0.253	0.566	Day la nti "Bhp Hba LAc, Hba QuyBn, Hba Khos”.
+0.198	0.208	0.171	• Nguyen vin：
+0.201	0.184	0.303	化棵根再臭身命，不貴时富
+0.202	0.158	0.488	Hda LAc LAc TOn glap than menh, bat quri ndlc- paui
+0.197	0.140	0.152	•Dkch nghia：
+0.199	0.113	0.647	Hbae LAc vA Loc Tan gtkp cung thAn hay cung mtiehk lon
+0.118	0.093	0.380	quy thi cang pht. （Xem hinh 244）
+0.120	0.051	0.247	MLAM THIIN OMW I CAP

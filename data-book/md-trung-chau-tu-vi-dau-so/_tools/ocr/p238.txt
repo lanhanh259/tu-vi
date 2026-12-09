@@ -1,0 +1,36 @@
+0.133	0.936	0.626	gặp niên vận không tốt, cũng không nên nguội lạnh tâm chí.
+0.209	0.915	0.641	Thất Sát "triều đầu" hay "ngưỡng đầu", thông thường đều
+0.133	0.892	0.721	nên làm việc cho chính phú, hoặc làm nhân viên quản lí nhân sự,
+0.133	0.871	0.721	quản lí hành chính cho công ti lớn, cũng có thể quản lí công xưởng;
+0.133	0.847	0.719	nhưng nếu có Văn Xương . Văn Khúc hội chiếu, hoặc gặp Tử Vi Hóa
+0.136	0.826	0.717	Khoa ở đối cung, thì cũng có thể làm công tác nghiên cứu khoa học
+0.133	0.804	0.723	kĩ thuật; nếu gặp Thiên Phú Hóa Khoa, thì có thể nghiên cứu kinh tế
+0.133	0.781	0.680	hoặc quản lí công thương. Chi gặp sao văn, là nhà giáo mẫu mực.
+0.211	0.758	0.641	Nêu sát tinh nặng, lại gặp Hóa Kị, Thiên Hình, Thiên Mã, Lộc
+0.133	0.735	0.719	Tồn, lại có thêm Tả Phụ, Hữu Bật, Tam Thai, Bát Tọa ủng hộ, thì có
+0.133	0.714	0.719	thể gia nhập quân đội hay cảnh sát, nếu không, có thể làm lãnh đạo
+0.133	0.691	0.179	trong chính giới.
+0.211	0.669	0.641	Thất Sát rất ưa gặp sao lộc, vì sao lộc có thể hóa giải tính cứng
+0.133	0.649	0.723	rắn của Thất Sát. Nếu không gặp sao lộc mà có tứ sát cùng chiếu, lại
+0.133	0.624	0.721	gặp thêm Địa Không, Địa Kiếp, Thiên Hình, Đại Hao, thì cuộc đời bị
+0.133	0.602	0.723	hình khắc rất nặng, còn chủ về tính tình khăng khăng một mực,
+0.133	0.580	0.721	ngoan cố, ương ngạnh, phàm xử sự đều có thái độ kịch liệt; vì vậy
+0.133	0.557	0.723	tuy phú quý nhưng vẫn bị phá tán, thất bại; còn chủ về nhìn quá cao,
+0.133	0.535	0.721	tự sùng bái mình, do đó cuộc đời khó tránh cô tịch. Tính chất này có
+0.133	0.512	0.388	thể dùng nỗ lực hậu thiên để bổ cứu.
+0.207	0.468	0.244	- "Thất Sát, Vũ Khúc"
+0.209	0.445	0.643	"Thất Sát, Vũ Khúc" đồng độ ở hai cung Mão hoặc Dậu, xin
+0.133	0.423	0.411	tham khảo ở mục "Vũ Khúc, Thất Sát".
+0.209	0.379	0.474	- Thất Sát độc tọa ở hai cung Thìn hoặc Tuất
+0.211	0.357	0.641	Thất Sát độc tọa ở hai cung Thìn hoặc Tuất, là nhập "Thiên
+0.135	0.333	0.719	La, Địa Võng", đối cung là các sao nhu hòa "Thiên Phú, Liêm Trinh",
+0.133	0.311	0.719	không thế trợ giúp Thất Sát thoát khỏi "Thiên La, Địa Võng", Thất
+0.133	0.289	0.719	Sát phải một mình gắng gượng. Vì vậy kết cấu tinh hệ kiểu này,
+0.133	0.266	0.717	khiến mệnh tạo cần phải trải qua gian khổ, cuộc đời phải lấy phấn
+0.133	0.244	0.552	đấu làm mục tiêu, vì vậy mà có sóng gió trùng trùng.
+0.211	0.222	0.639	Tuy sáng lập được sự nghiệp trong gian khố, nhưng người
+0.133	0.199	0.719	này không bao giờ hài lòng với những thành tựu mà mình đã đạt
+0.133	0.177	0.717	được, không ngừng theo đuối lí tưởng, mà lí tưởng lại càng lúc càng
+0.133	0.155	0.717	cao, kế hoạch mới cũng càng lúc càng nhiều, cho nên suốt đời không
+0.133	0.112	0.232	KHÂM THIÊN GIÁM BÍ CẤP
+0.801	0.106	0.041	241

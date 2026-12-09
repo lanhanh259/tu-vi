@@ -1,0 +1,33 @@
+0.308	0.918	0.387	du nhu, Dia Kitp hofc Dia Khing cing se cin tro va kifm che khong
+0.308	0.897	0.179	cho xay ra hifn tuong dao hoa）.
+0.349	0.855	0.269	6.3.2. LGc nio thi vin Hong Loan phit djng？
+0.349	0.815	0.344	Lic nao chin minh tinh nhin xuit hifn? Tuy trong xi hoil
+0.308	0.791	0.385	hien Gal vitc hai giot gip nhau lh thuong xuyen xay ra, nhumg
+0.308	0.771	0.385	truing hop khing tim duoc ngubi ban did thich hop, hojc nam no
+0.308	0.751	0.385	bi Wo duyen hon nhan dfu c6 o khAp nol. Thuc ra, TU Vi Dfu S5 co）
+0.308	0.726	0.385	the luin gial thoi gian vin HSng Loan dong, de tim ra thot. co co io
+0.308	0.705	0.385	nhit de gip duyin dio hoa hon nhin! Trong tift niay ching ta sel
+0.308	0.684	0.385	phin tich mdt s6 t6 hop seo chd vE tini yiu va hin nhin, dE ban tir
+0.308	0.663	0.385	biet dio hoa roi rim, ndm chdc thoi co c6 lunong duyen, khing del
+0.308	0.640	0.144	duyin hon nhin troi ban
+0.349	0.596	0.344	Cung minh holc cung phu the cia Iunu nien co mot hoic hai
+0.308	0.574	0.385	trong s6 cic sao Tham Lang, Liim Trinh, Thai Duong, Thai Am，
+0.308	0.552	0.318	Van Xuong, Van KhGc, con gip Hoa Khoa hay Hoa Loc
+0.349	0.530	0.344	Cat tinh co Ioi vE duyin hin rhin Ia Nic luna nitn co mot hofe
+0.308	0.508	0.385	hai trong s6 chc sao vira kE tren, Iai khong c6 H6a Ki hofc sft tinh
+0.308	0.487	0.385	den gay ric roi, cin phai kiem sodt co hos tot. Duong nhien, neu chi|
+0.308	0.465	0.385	co hien tuong di thust o tren thi chua di difu kifn dE thinh lip
+0.308	0.443	0.385	quan he hon nhin, mi do chi lh difm bdo trong nim niy vin tinh
+0.310	0.421	0.379	cam kha tot, co the quen biel mft nguoi khkc gioi ding de giao du，
+0.308	0.401	0.385	nhung c6 thusn kod bube vio l dubng hay khbng, cin phli quan sft|
+0.308	0.375	0.385	cich phin bo chc sao va tir hds trong cung minh, cung phu the va
+0.308	0.352	0.385	cung Phic dirc cia dai van （ngwoi binh thuing ia o vho dai van thi
+0.308	0.332	0.228	ba） xemn co thich hop ket hin hay khong
+0.349	0.291	0.344	Cac sao o cung phu the cia dai vin tot lanh, ma cung phu/
+0.308	0.269	0.385	the cia nguyin cuc phi Hoa Loc hay Hoa Quyen nhip cung phu
+0.308	0.249	0.305	the cia dai vin, lai durpc tir hoa ［luru nienj khoi ding：
+0.349	0.226	0.341	Day la diem hin nhin, dfc bift la iic dugc tam cat hoa，
+0.308	0.204	0.385	nhumg netu co hitn tuong ds thuat i trin, nhung cung minh hay
+0.308	0.182	0.385	cung thien di cia luu nien co H6a Ki phi nhip, la y turgng: quan he
+0.308	0.162	0.295	hon nhsn chinh thire vin thinh Iip nhumng o6 bith so.
+0.308	0.120	0.077	THENCOLILN

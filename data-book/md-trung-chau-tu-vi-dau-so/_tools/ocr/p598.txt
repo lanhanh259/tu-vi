@@ -1,0 +1,61 @@
+0.213	0.937	0.153	- Nguyên văn:
+0.220	0.917	0.248	*H#8, fin#)**
+0.218	0.895	0.472	Văn khoa củng chiếu, Giả Nghị niên thiếu đăng khoa.
+0.213	0.872	0.138	- Dịch nghĩa:
+0.216	0.852	0.637	Sao văn khoa vây chiếu, như Giả Nghị tuổi trẻ đã đăng khoa.
+0.140	0.831	0.162	(Xem hình 232)
+0.213	0.807	0.111	- Chú giải:
+0.216	0.785	0.637	Đây là nói nhóm sao Văn Xương, Văn Khúc, Long Tri,
+0.140	0.763	0.359	Phượng Các, Thiên Tài, Hóa Khoa.
+0.211	0.723	0.159	- Nguyên văn:
+0.220	0.701	0.203	t8th,b2=.
+0.216	0.678	0.333	Văn Xương Tả Phụ, vị chi Tam Đài.
+0.213	0.657	0.140	- Dịch nghĩa:
+0.218	0.635	0.480	Văn Xương Tả Phụ, chức vị đến bậc Tam Đài29.
+0.214	0.613	0.115	- Chú giải:
+0.218	0.591	0.571	Văn Xương ưu hơn Văn Khúc, Tả Phụ ưu hơn Hữu Bật.
+0.150	0.509	0.099	ĐIÊN TRẠCH
+0.328	0.510	0.082	SỰ NGHIỆP
+0.448	0.509	0.039	NGO
+0.491	0.511	0.094	T GIAO HỮU
+0.624	0.510	0.043	MUI
+0.663	0.509	0.090	ẾN DI
+0.793	0.509	0.043	THAN
+0.150	0.498	0.094	Thiên Ca bình
+0.330	0.498	0.068	Từ Vi miều
+0.680	0.496	0.097	Phá Quản hơm
+0.680	0.485	0.060	Lớc Tồn
+0.150	0.449	0.130	PHÚC ĐỨC THÌN
+0.324	0.445	0.072	Ví dụ 1:
+0.678	0.448	0.076	TẬT ÁCH
+0.791	0.448	0.037	DAU
+0.148	0.435	0.103	Thất Sát vượng
+0.326	0.430	0.337	Sinh giờ 1hân, ngày 1, tháng 9, năm Canh
+0.324	0.415	0.140	(Dần, Ngo, Tuất)
+0.144	0.387	0.084	PHỤ MÃU
+0.261	0.387	0.047	MÃO
+0.680	0.388	0.166	TÀI BẠCH TUAT
+0.148	0.375	0.117	Thái Dương miều
+0.682	0.374	0.117	Liêe Trinb vượng
+0.150	0.363	0.117	Thiêa Lương miếu
+0.682	0.363	0.146	Thila Phù miếu (Khoa)
+0.146	0.326	0.057	MỆNH
+0.236	0.327	0.045	DẮN
+0.326	0.327	0.086	HUYNH ĐỆ
+0.448	0.327	0.133	SỮU T PHU THE
+0.680	0.328	0.064	TỪ NỮ
+0.770	0.326	0.039	HOI
+0.152	0.313	0.142	Vớ Khúc nhàn (Quyền)
+0.324	0.313	0.111	Thiêa Đồng hãm
+0.503	0.313	0.121	Thaa Lang vương
+0.678	0.314	0.097	THI Ăm mIu
+0.154	0.302	0.115	Thito Tưởng miếu
+0.324	0.301	0.091	Cr Môn kim
+0.146	0.289	0.080	Vân Xương
+0.146	0.278	0.062	Hơu Bạt
+0.454	0.256	0.076	H. 233
+0.138	0.198	0.711	" Ở đây không phải nói sao "Tam Thai" = 4. Chũ 4 là giản thể của -‡: (đài), đọc là "Tam Đur"
+0.140	0.176	0.708	= #, Đời Hán theo pháp chế của đời Tân, gọi Thượng thu i Là "Trung Đai" → ‡, Ngự sử
+0.140	0.156	0.661	#* * là "Hiến Đài" 3E-1, Yết giả iê, # là "Ngoại Dai" +)-, gọi chung là "Tam De" = ‡.
+0.138	0.124	0.230	KHĂM THIÊN GIÁM BÍ CÁP
+0.797	0.118	0.041	683

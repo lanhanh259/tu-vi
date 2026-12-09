@@ -1,0 +1,56 @@
+0.194	0.938	0.106	Phien am：
+0.195	0.916	0.324	Menh nge Liminh cing the tinh，
+0.193	0.894	0.321	Nhat sinh vinh dat moc in thim，
+0.193	0.869	0.331	Phi aing hing hic thanh teu can，
+0.190	0.848	0.358	Khi tirgng dirong durong thi de dinh.
+0.191	0.822	0.121	Dich nghia：
+0.191	0.802	0.368	Menh gap Nhat sang tho tinh vay，
+0.189	0.778	0.320	Mot doi vinh hien tam an sau，
+0.191	0.755	0.376	Chim hong cao bay may xanh ngat，
+0.189	0.732	0.431	Khi huong duong duong hau de vuong.
+0.124	0.682	0.076	HUYNH DE
+0.261	0.687	0.023	TI
+0.293	0.688	0.050	MENH
+0.431	0.691	0.039	NGO
+0.472	0.692	0.093	PHUMAU
+0.620	0.688	0.144	MUI PHUC DUC
+0.125	0.670	0.107	Thlkn Tabnig binh
+0.294	0.677	0.121	Thitn Luong midu
+0.480	0.677	0.121	Lim Trinh midu
+0.803	0.684	0.049	THAN
+0.483	0.666	0.107	Tidr sht vrmg
+0.125	0.612	0.066	PHU THE
+0.240	0.616	0.041	THIN
+0.674	0.615	0.107	DIEN TRACH
+0.815	0.611	0.037	DAU
+0.127	0.600	0.074	Cy Mbn binh
+0.123	0.541	0.052	FiNC
+0.242	0.543	0.041	MAO
+0.801	0.540	0.054	TUAT
+0.125	0.525	0.076	Ti vinomk
+0.127	0.515	0.094	Tam Laag hinh
+0.123	0.467	0.072	TAI EACH
+0.240	0.471	0.121	DAN TATACH
+0.421	0.472	0.045	si
+0.468	0.472	0.090	THIEN DI
+0.642	0.471	0.122	TiGIAOHGN
+0.821	0.469	0.035	HOI
+0.125	0.454	0.094	Thlte Co wg
+0.290	0.458	0.105	Thite Phimitu
+0.478	0.459	0.117	Thai Duong ham
+0.671	0.457	0.103	Va Khic hinh
+0.127	0.443	0.080	Thul Am mhten
+0.671	0.444	0.109	Phs Quba binh
+0.431	0.390	0.080	H.110
+0.181	0.344	0.682	Trong khau quyet cia nguoi xua, thuyet "Thien Luong cu
+0.127	0.320	0.735	cung Ngo, lam quan thanh cao hien dat" （Lucong ce nge wi, quan tuc
+0.127	0.295	0.733	thanh hien染居午位，官資清显）la do nguoi xua can cir vao cd luan
+0.127	0.272	0.736	“Ta dE tpa quyEn uy” 帝座权威，“Chic wi lam ou phong”职位临于风ma
+0.127	0.248	0.064	suy ra.
+0.191	0.222	0.672	Theo phai Trung Chau Vuong Dinh Chi, tuy ba chinh dieu
+0.129	0.197	0.732	Tu Vi, Thai Durong, Thien Lurong dEu va d cung Nge, nhumg cing
+0.131	0.173	0.730	dEu co khuytt difm chung, do la cao ngao qua dang, cho nen tieng
+0.131	0.150	0.685	tam cang Ion thi tinh huong kho xir cing theo d6 ma cang nhieu.
+0.193	0.124	0.672	Nguori Thien Luong i cung Ngo, neu co sao cat hoi hop, dia vi
+0.133	0.101	0.730	xihti c tf kha cao, nhumg tinh cao ngao cing c6 thE vi vay ma Ion
+0.446	0.055	0.417	TRUNG CHAU TU VI BAU SO - TAM HOP PHAI

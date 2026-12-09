@@ -1,0 +1,35 @@
+0.310	0.923	0.385	giuc aua ngubi khic, hoic bai xich mit cach cuc doan, turc la luc mot
+0.310	0.899	0.385	tiep nhjn thong tin si c6 "cim xic" khic voi ngubi binh thuing
+0.310	0.878	0.385	hieu theo hubng tich curc thi diy la thli d6 khach quan, hieu theo
+0.310	0.855	0.385	hudng tieu ouc thi diy la thui ds khing co lip troing. ho it co khi
+0.310	0.833	0.333	ning xiy dung dupc kith giai chinh xac trong thoi gian diu.
+0.351	0.813	0.344	Cung vi khi st cia cung thien di la cung phu the, cho nin
+0.310	0.790	0.385	tnube lic di xa, ngubi da ket hin dimg beo gib csi va voi ngubi phai
+0.310	0.769	0.336	ngiu, lam vay se co dnh huing tifu sue d5i voi chuyth di xa，
+0.351	0.747	0.205	Cung thien di thay Ti Phu. Hihu Bit
+0.346	0.726	0.346	• Lh tro lunc cho vin di xa va -dich ding" （cho khong phal
+0.310	0.702	0.385	xuit ngoal sip quy nhin） tike lh ting thim sire manh loai tnir
+0.310	0.682	0.126	chubng ngai ldic di xa
+0.346	0.660	0.349	• Lic di xa hole "dich ding"， se Lim ting thim co hoi thanh
+0.308	0.638	0.387	cng: di gip tro luc cing se tao ra duge co hli khic. Niu co Hir
+0.308	0.618	0.387	Blt. thi cha vE co tri tue kha tt dE xir lf codk hinh trinh mot caich
+0.308	0.596	0.387	vien man; nfu co Ta Phu, thi co ai su trim tinh, on dinh dE xir li
+0.308	0.572	0.197	cuoc hanh trinh mot cach vitn min
+0.349	0.551	0.346	• St c6 co hoi mo ring vuot qui gibi han theo hubng tich opc
+0.308	0.529	0.164	4E phat trifin hofe thu hogch.
+0.349	0.505	0.346	• TA Phu, Hiu Bit co the ket noi holc sip trung sirc manh cia
+0.308	0.483	0.385	chc sao o hal cung kE cin theo hubng cit Iol cho nin neu noi la duos
+0.308	0.463	0.331	quy nhan tro giip. co nghis lh "tr giip minh roi troi gidp".
+0.346	0.419	0.346	Lic trong cung thitn di thily Hba Lic, Hba QuyEn, H6a
+0.308	0.396	0.385	Khoa, thi xem cung thien di la ngi cung'： con hic trong cung thin
+0.308	0.375	0.228	di thay H6a Ki thi xem no la thua cung".
+0.349	0.354	0.344	Cung thien di la cung vi phu the cia cung tai bach, Nic dinh
+0.308	0.332	0.385	cung tbi bach Ih cung vi bifu hifn cia mfnh tpo, vay cung thien di la
+0.308	0.311	0.385	"doi tuong phoi doi" cia cung tai bgch, tirc la co tinh lien quan gita
+0.308	0.290	0.385	mot ben la "cho" via mot bin la "nhin". Lic dinh cung tai boch la
+0.308	0.268	0.385	cung vi giao dich, viy cung thitn di lh dsi tupng giao dich, goi la
+0.308	0.246	0.385	"phoi doi la co him y im duong vien min. Cho nen co the tim doi
+0.308	0.224	0.385	tuong hosc su vife doi ing voi blfu hifn va cing dung cia cung til
+0.305	0.204	0.387	bach tir cung thien di, dE lim vitn min cing dung cia cung tai bach
+0.308	0.180	0.385	Cho nin, tic dung va cong dung cia cung thitn di kha rong, vi du
+0.305	0.160	0.297	noi vE nghifn cinu, co the tim dip an tir cung thitn di.

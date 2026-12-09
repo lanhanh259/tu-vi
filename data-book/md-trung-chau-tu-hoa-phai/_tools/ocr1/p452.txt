@@ -1,0 +1,26 @@
+0.279	0.920	0.260	(4) Cung phụ mẫu phi Hóa Kị:
+0.279	0.898	0.379	Cung phụ mẫu phi Hóa Kị nhập cung mệnh:
+0.275	0.873	0.442	Mệnh tạo với cha mẹ dễ có sự ngăn cách giữa hai đời.
+0.275	0.852	0.283	Mệnh tạo khó có con, hoặc ít con.
+0.275	0.828	0.513	Mệnh tạo phản ứng không được nhanh nhạy, là người lương
+0.216	0.808	0.312	thiện, thiệt thà, dễ bĩ người ta lừa gat.
+0.271	0.785	0.517	Bạn bè mượn tiền khó đòi, có trả cũng sẽ dây dưa, chia rả làm
+0.216	0.763	0.093	nhiều đợt.
+0.275	0.628	0.416	Cung phụ mẫu phi Hóa Kị nhập cung huynh đệ:
+0.271	0.607	0.517	Công việc hay sự nghiệp của cha mẹ không thuận lợi, khó
+0.212	0.518	0.383	cảm với cha mẹ không tốt, thường sần trách.
+0.268	0.497	0.520	Cha mẹ dễ xảy ra chuyện phiên phúc, rắc rối vẽ tiên bạc với
+0.216	0.473	0.126	bạn bè của họ.
+0.268	0.452	0.253	Bạn bè bị áp lực vẽ tài chính.
+0.283	0.405	0.387	Cung phụ mẫu phi Hóa Kị nhập cung phu thể:
+0.279	0.385	0.502	Cha mẹ đối với anh em mệnh tạo khá nghiêm khắc, quản
+0.216	0.362	0.572	lí nhân viên cũng khắc khe. Công việc của cha mẹ không thuận
+0.219	0.337	0.561	lợi, không trợ lực cho công việc hay sự nghiệp của mệnh tạo.
+0.219	0.317	0.513	Quan hệ giữa cha mẹ với người phối ngẫu không được tốt.
+0.271	0.295	0.450	Công việc hay sự nghiệp của mệnh tạo có thu nhập ít.
+0.275	0.250	0.390	Cung phụ mẫu phi Hóa Kị nhập cung tử nữ:
+0.271	0.228	0.517	Con cái phần nhiều có tính bảo thủ, tham vọng không lớn.
+0.219	0.205	0.297	không có hoài bão, ít gặp quý nhân.
+0.279	0.185	0.413	Cha mẹ thường bôn ba ở bên ngoài, dễ gặp tai ách.
+0.275	0.162	0.320	Cha mẹ không ở chung với mệnh tạo.
+0.216	0.118	0.149	KHÂM THIÊN BÍ NGHỊ

@@ -1,0 +1,35 @@
+0.308	0.919	0.387	truyin ba, quing cio, quan he cing oing. phip luit, thoi trang, kim
+0.308	0.901	0.205	cuong, ds quy, trang hoinx, thiet kE
+0.349	0.855	0.164	Cung tai bach co Thien Phi：
+0.349	0.835	0.346	Thien Phi la “kho tien"， chuing quin I tai bach va dien
+0.308	0.813	0.387	trach, vin "thien tai" （uien thu nhip khong thuing xuyin） khd t6t.
+0.308	0.791	0.387	kheo tich Iiy, tuy rat thuong tiEn, nhung khdng hep hoi, rat biet difu
+0.308	0.769	0.387	tet chi thu. Bat ludn Lam cong vikc gi Ihm nghe gi cing dfu col
+0.308	0.749	0.387	ngusn tifn khing gidn dogn, thich diu tur vio nhing thi gitr dups
+0.308	0.727	0.387	nguyen gid tri it bi inh hubng Iin xuding cia thi tring nhu bat
+0.308	0.705	0.387	dong sdn, kim avong, dh quy. d5 cs, hole chimg khodn co gis tri.
+0.308	0.684	0.387	v.v... Thien Phi cin thin blo thi, ning tm li phong ve, thitiu tinh
+0.308	0.662	0.387	thin mgo hifm, nhung gibi gic thanh quk, khdng thich hop kinh
+0.308	0.643	0.387	doanh bubn bin, toit nhat lh nen lim vife cho co caiu Ion hole dom vi
+0.305	0.620	0.141	cong, lh nhain tai quin Li
+0.349	0.577	0.154	Cung tli bach co Thii Am：
+0.349	0.556	0.346	Thai Am cing Ih sao tfn tli, tuy xem trong sinh hogt tinh
+0.308	0.532	0.387	thin va khing chi y Ikm vE tifn boc, nthumg Iai rat biet qubin li ti
+0.308	0.510	0.387	chinh, thich mua bat ding sin holc dat dal cing gioi dE tich Idy
+0.305	0.488	0.390	tien, co the noi lh cao thi trong vifc lhy tien de ra tien, lly loi loi cudn
+0.308	0.470	0.387	Iot. NEu Thai Am o cung tai bach lai cr o cung vuong （Diu, Tust.
+0.305	0.446	0.390	Hoi, TL, Sinu）， Ih nguGn tfn Gn dinh, co th lam nhimg nghe nghitp
+0.308	0.424	0.387	c6 tinh phuc vu. dai li thuong phim, bdc siy ta, thoi trang . lam dep.
+0.305	0.402	0.203	gibo duc, nghe thust sdng tic, w.w..
+0.349	0.360	0.167	Cung tai bach c6 Tham Lang
+0.349	0.338	0.346	Tham Lang la sao dio hoa, it da tii da nght: no con lh sao tri
+0.305	0.315	0.390	tue. co hoi va chi ve vin thien thi （hic tien thu rhip khong thuing
+0.305	0.293	0.390	xuyen）： gioi giao tE, xir su khko dua diy, rat co tinh diu co,ning tim
+0.305	0.271	0.390	Ii toan tinh, co j chi phin dsu: lam nhing cing vifc lien quan din
+0.305	0.249	0.387	Sim thurc, giai tri, nghe thuat bifu ditn, qudn ruou, hoic du lich, khs
+0.305	0.227	0.390	nghi mat, quin bar, v.w..thiy deu c6 thf phit trifn. Tham Lang c6
+0.305	0.204	0.390	tinh khai sang, tiep nhan duoc quan nitm moi, pham nhing nghe
+0.305	0.185	0.390	nghiep din dsu trao Iunu cho diin ki thuat chuyin nghitp deu rat
+0.305	0.162	0.059	thich hop.
+0.305	0.120	0.077	THIEN CO LEAN
+0.667	0.113	0.021	235

@@ -1,0 +1,28 @@
+0.275	0.917	0.498	Cong vifc hay sur nghitp cua nguoi phai ngiu kha thuan loi.
+0.275	0.895	0.420	Thuing giao t thi tac voi ban be co cing si thich.
+0.275	0.852	0.398	Cung n6 boc phi Hoa Loc nhap.cung phu mau：
+0.275	0.827	0.190	Cha me c phic trach.
+0.271	0.805	0.316	Co the thira kisu nghiep cia cha me.
+0.275	0.785	0.349	Co the dugc cha me, truing boi quan tam.
+0.271	0.740	0.286	（2） Cung n6 bic phi Hoa Quyen：
+0.283	0.695	0.383	cung no boc phi Hoa Quyen nhip cung menh
+0.279	0.675	0.502	Ban be co luc canh tranh manh, khien menh too co cim gids
+0.216	0.653	0.093	bi ap birc.
+0.271	0.588	0.498	Hai ben cang co the ban bac, h& tro nhau, khing dinh nhau.
+0.286	0.542	0.409	ung no boc phi Hoa Quyin nhap cung huynh di
+0.283	0.522	0.494	Anh chi em co tinh doc Ifp rit manh. ra ben ngoal gip nhie
+0.219	0.498	0.264	canh tranh, co thf co thinh tyu.
+0.268	0.477	0.405	Sinh ki gia dinh sung tic, nhung teu xii nhitu.
+0.271	0.455	0.517	Trong cong vife hay ou nghitp, ban be hay canh tranh vol
+0.216	0.432	0.093	menh tgo.
+0.271	0.410	0.517	Ban be cia menh tao thich tgo sur chi y, khs chuyen quyin.
+0.216	0.388	0.379	hay dsu da voi ngubi khac ma chudc thi phi.
+0.290	0.343	0.387	ung no boc phi Hoa Quyion nhap cung phu the
+0.286	0.322	0.487	san be xem trong sur nghiep, co the try gitip menh tao lar
+0.219	0.300	0.565	cho sur nghitp phat trien, nhumg cang se can dur vio cong vitc hay su
+0.219	0.278	0.182	nghitp cia mgnh tgo.
+0.271	0.257	0.517	Ngubi phoi nghu co ch tinh manh, the chst ytu, de gip nan
+0.216	0.233	0.104	tai bit ngo.
+0.275	0.215	0.513	Ngubi phai ngiu rat co duyen voi nguoi khac gioi, de bi dao
+0.216	0.190	0.138	hoa quyen dy.|
+0.275	0.147	0.398	Cung no bic phi Hoa Quyen nhip cung tir nir：

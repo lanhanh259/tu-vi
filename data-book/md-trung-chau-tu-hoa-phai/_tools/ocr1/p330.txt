@@ -1,0 +1,31 @@
+0.212	0.920	0.572	tõ khác mã phải kết hòn, hõn nhãn hơi bị ép buộc; nẽu là nam mệnh.
+0.212	0.898	0.576	chủ về có tính gia trưởng, nếu là nữ mệnh, thì tính cách mạnh mẽ.
+0.212	0.875	0.580	hai người có nhiều ý kiến bất đồng, sẽ tranh giành quyền chủ đạo
+0.212	0.853	0.580	trong cuộc sống hôn nhân; làm việc rất siêng năng chăm chi, có thể
+0.212	0.832	0.480	tự lập sự nghiệp, sự nghiệp sáng sủa, thăng tiến và có lợi.
+0.275	0.787	0.390	Cung mệnh phi Hóa Quyền nhập cung tử nữ:
+0.271	0.765	0.520	Ở nhà thích ra oai, phách lối, dạy dỗ con cái nghiêm khắc.
+0.212	0.742	0.584	kiếu áp lực nặng thậm chí còn dùng võ lực để giải quyết; có nhiều
+0.212	0.720	0.580	con, con cái có tài, cá tính mạnh, sẽ có tiến bộ, phát huy; lúc được
+0.212	0.698	0.584	phân chia gia sản mệnth tạo hơi so bì, sẽ có nhiều bất động sản; lúc |
+0.208	0.675	0.584	họp tác làm ăn với người khác, mệnh tạo là cố đông lớn, nhưng
+0.212	0.653	0.580	không nhất định bản thân sẽ ra mặt năm quyền; sẽ có đào hoa, dẻ vi
+0.212	0.632	0.428	đào hoa mà chuốc phiên phức, nhất là lúc chia tay.
+0.275	0.585	0.413	Cung mệnh phi Hóa Quyền nhập cung tải bạch:
+0.271	0.563	0.520	Cách quản lí tài chính khá linh hoạt, không thích giữ tiên khư
+0.212	0.542	0.580	khu, mà mang tất cả tiên bạc ra xoay chuyến đầu tư, làm ăn, thịch
+0.212	0.452	0.580	trọng thế diện, ưa tạo sự chú ý; mệnh tạo là người chủ đạo trong
+0.212	0.430	0.561	quan hệ giữa vợ chồng, sẽ là người báo vệ hôn nhân của hai người.
+0.271	0.385	0.409	Cung mệnh phi Hóa Quyền nhập cung tật ách:
+0.275	0.365	0.509	Hiếu động, nghịch ngơm, cá tính mạnh, đễ xung đột với
+0.219	0.342	0.565	người khác, cũng dễ xây ra hành vi đánh nhau; cơ thể tráng kiện, khả
+0.216	0.318	0.572	vất và, dễ bị thương vì té ngã; dễ nối giện, không thích nghe lời của
+0.216	0.297	0.572	bộc trưởng bối, hay cãi lại, nhưng hiếu thảo với cha mẹ; sẽ có sự
+0.212	0.277	0.580	nghiệp của riêng mình, nếu đi làm hưởng lương sẽ nắm quyền; tính
+0.216	0.253	0.227	dục mạnh, nhiêu đào hoa.
+0.271	0.210	0.416	Cung mệnh phi Hóa Quyền nhập cung thiên di:
+0.271	0.187	0.517	Ở bên ngoài, mệnh tạo rất thích biểu hiện tài năng, rất thích
+0.219	0.165	0.561	ngồi ở địa vị lãnh đạo, rất thích được người ta kính trọng, cũng đượ
+0.219	0.145	0.561	người ta khẳng định, nhưng có lúc không được thực tế; thường hay
+0.212	0.098	0.156	KHAM THIEN BINGHE
+0.751	0.092	0.030	331

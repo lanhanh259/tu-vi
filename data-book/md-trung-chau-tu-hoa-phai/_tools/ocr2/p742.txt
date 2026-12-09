@@ -1,0 +1,36 @@
+0.308	0.919	0.387	cho nên, sau khi kết hôn hai người ít hiểu biết về nhau, do hai bên
+0.308	0.897	0.387	đều không phải là người nhu nhược, nên dễ xảy ra xung đột. Nhưng
+0.308	0.874	0.387	trong cách cục này, con cái là cứu tinh của hai người, sau khi có con,
+0.308	0.854	0.228	cuộc sống hôn nhân mỗi dẫn dân êm ấm.
+0.349	0.810	0.346	Cung mệnh ở Sửu hoặc Mài là cung vô chính diệu, đổi cung
+0.308	0.788	0.141	là Vũ Khúc, Tham Lang:
+0.349	0.764	0.346	Người có cách cục này thường thường sự nghiệp thành tựu
+0.308	0.744	0.387	khá muộn, ngay cả hôn nhân cũng có thế bị lỗ thời co, thoạt nhìn
+0.308	0.719	0.387	thấy địu dàng, nhưng thực ra tính tỉnh của mệnh tạo, ngay cả trường
+0.308	0.699	0.385	họp "Từ Vì, Thất Sát" tọa cung phu thê, người phối ngẫu cũng khó
+0.308	0.677	0.359	mà chịu nỗi. Mệnh cách này có một số điểm đăng lưu ý như sau:
+0.346	0.653	0.349	- Yêu đương khá chậm, nhưng một khi gặp đổi tượng vừa ý
+0.308	0.633	0.121	thì kết hôn rất nhanh.
+0.346	0.611	0.346	- Lúc yêu đương kéo dài, rất có thể người yêu sẽ gây khỏ
+0.308	0.591	0.172	khăn, hoặc đột nhiên biển mãt.
+0.346	0.567	0.349	- Nếu không phải ly người ngoại quốc, thì cũng ly người ở
+0.308	0.545	0.064	phương xa.
+0.346	0.525	0.346	- Sau khi kết hôn, cuốc sống rất bận rộn, nhà hoặc nơi ở có thể
+0.308	0.503	0.221	là văn để lo lằng lớn nhất của hai người.
+0.344	0.481	0.349	- Thường than cán tính tinh của người phối ngẫu thật khó
+0.308	0.460	0.385	hiểu. Vì quá yêu và tôn trọng người bạn đời, cho nên sau khi kết hôn
+0.308	0.439	0.385	rất cưng chiêu vợ (hoặc chống). khiến họ biến thành sử từ hay cọp
+0.308	0.416	0.021	cái.
+0.349	0.374	0.344	Cung mệnh ở Thìn hoặc Tuất là cung vỏ chính diệu, đối
+0.308	0.350	0.182	cung là Thiên Cơ, Thiên Lương
+0.346	0.328	0.346	Thông thường, hôn nhân càng chậm càng tốt, nếu vội vã, hấp
+0.308	0.308	0.382	tấp, sẽ bị tình trạng "ăn mau sẽ vỡ bát". Thực ra, người có kết cấu
+0.308	0.286	0.385	mệnh bàn dạng này cũng khó áp dụng câu "dục tốc bất đạt", vì cứ
+0.308	0.264	0.385	thong thá hãy bàn đến chuyện cưới hỏi, thì không biết bạn bè cùng
+0.308	0.242	0.385	tuổi tác đã kết hôn mấy lần rôi. Mệnh cách này có một số điểm đáng
+0.305	0.219	0.085	lưu ý như sau:
+0.349	0.199	0.264	- Có nhiêu cơ hội kết hôn với người ngoại quốc.
+0.346	0.178	0.231	- Tình yêu sẽ phải trải qua nhiêu trở ngại.
+0.346	0.157	0.344	- Sau khi kết hôn, nam nữ vai chính không cách nào thu hẹp
+0.305	0.109	0.021	742
+0.492	0.113	0.200	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHÁI

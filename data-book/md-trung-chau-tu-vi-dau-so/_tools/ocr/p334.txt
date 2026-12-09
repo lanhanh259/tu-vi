@@ -1,0 +1,37 @@
+0.209	0.938	0.643	"Thiên Đồng, Thiên Lương" đồng độ, chủ về có nhiều bạn bè
+0.136	0.914	0.717	chính trực, hoặc người dưới quyền trung thành thủ phận. Nếu gặp
+0.136	0.893	0.719	đủ tử sát tinh, hình, hao, lại gặp thêm Âm Sát, Phi Liêm, thì dễ bị
+0.136	0.871	0.719	thuộc cấp hãm hại, dẫn đến kiện tụng; gặp Địa Không, Địa Kiếp thì
+0.136	0.848	0.238	chủ về phá tán hao tài.
+0.214	0.826	0.641	Thiên Đồng và Cự Môn, chủ về có nhiều hiều lầm với bạn bè
+0.136	0.802	0.719	hoặc người dưới quyền, hoặc trở mặt thành thù. Thiên Đồng và Cự
+0.136	0.781	0.717	Môn hội chiếu với Kinh Dương, Đà Lathì càng nhiều thị phi tranh
+0.133	0.758	0.721	chấp, kiện tụng. Thiên Đồng và Cự Môn gặp Địa Không, Địa Kiếp,
+0.137	0.736	0.715	Âm Sát, thì vi bạn bè hoặc người dưới quyền mà phá tài. Nếu gặp đủ
+0.136	0.713	0.719	tứ sát tinh, các sao hình, kị, hao, chủ về giao du thì nhiều, nhưng chi
+0.133	0.690	0.719	là bạn bè qua đường; người dưới quyền tuy nhiều, nhưng chi là trên
+0.136	0.668	0.507	danh nghĩa, đời người không tránh được cô tịch.
+0.209	0.626	0.160	(6) Liêm Trinh
+0.211	0.601	0.643	Liêm Trinh ở cung giao hữu, chủ về nhiều bạn bè hoặc người
+0.133	0.580	0.719	dưới quyền, nhưng chưa chắc có trợ lực, cần phải xem là nhập miếu
+0.133	0.557	0.476	hay lạc hãm và các sao nào hội chiếu để định.
+0.211	0.534	0.643	Liêm Trinh ở cung giao hữu rất ưa gặp sao lộc, bất kẽ là Lộc
+0.133	0.512	0.721	Tồn hay Hóa Lộc, đều chủ về nhờ bạn bè trợ lực mà kiếm được tiền,
+0.133	0.490	0.721	hoặc nhờ người dưới quyền mà kiếm tiền. Dù Liêm Trinh lạc hãm,
+0.133	0.467	0.283	cũng chi giảm bớt mà thôi.
+0.211	0.445	0.641	Nhưng nếu Liêm Trinh Hóa Kị mà lạc hãm, còn gặp sát tinh,
+0.133	0.423	0.719	thì trái lại sẽ chủ về vì bạn mà phá tài. Nếu Liêm Trinh hội Văn Khúc
+0.133	0.400	0.717	Hóa Kị, chủ về mượn tiền không trả; hội Tham Lang, chủ vẽ bị bạn
+0.133	0.379	0.717	bè hoặc người dưới quyền dụ dồ, tham gia đầu cơ, cờ bạc mà dẫn
+0.133	0.354	0.717	đến phá tài; nếu gặp thêm Hàm Trì, Đại Hao, Thiên Diêu, thi bị dụ
+0.133	0.334	0.226	dỗ, vì sắc mà phá tài.
+0.211	0.312	0.637	Nếu Liêm Trinh có Phá Quân, Thất Sát hội chiêu, lại gặp Kinh
+0.135	0.288	0.715	Dương, Đà La, Hoa Tinh, Linh Tinh, Thiên Hình, Đại Hao, Địa Kiếp,
+0.133	0.266	0.715	Địa Không, chủ về bị bạn bè hoặc người dưới quyền làm liên lụy mà
+0.133	0.245	0.717	phạm pháp. Nếu Liêm Trinh lại Hóa Kị, dễ xảy ra tai họa lao ngục.
+0.133	0.222	0.598	Gặp Âm Sát thì nên đề phòng người dưới quyền hãm hại.
+0.207	0.200	0.639	"Liêm Trinh, Thiên Tướng" đồng độ, nếu Liêm Trinh Hóa
+0.133	0.178	0.715	Lộc, hoặc có Lộc Tổn đồng cung, lại được cát tinh ở tam phương tử
+0.133	0.155	0.713	chính nâng đỡ, chủ vẽ nhờ được bạn bè trợ lực mà khá giả, hoặc
+0.133	0.111	0.232	KHÂM THIÊN GIÁM BÍ CẤP
+0.801	0.109	0.039	337

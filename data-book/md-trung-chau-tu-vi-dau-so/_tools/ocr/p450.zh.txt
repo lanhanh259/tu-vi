@@ -1,0 +1,42 @@
+0.211	0.937	0.287	Ki phien hiem din do kinh qua，
+0.211	0.916	0.343	Lam lam wy quyin ching hin dong.
+0.211	0.892	0.123	Dich nghia：
+0.211	0.871	0.351	Tam sat den cung mieu vuong la，
+0.211	0.847	0.405	Tinh tinh cuong manh anh hing phuc，
+0.211	0.826	0.355	May phen hifm dia deu kinh qua，
+0.211	0.805	0.341	Lam lam uy quyen that hiem co.
+0.294	0.762	0.018	TI
+0.456	0.764	0.099	NGOMENH
+0.634	0.765	0.039	MuT
+0.803	0.765	0.049	THAN
+0.499	0.751	0.066	Hoa Tinh
+0.499	0.739	0.080	Kinh Duong
+0.271	0.706	0.041	THIN
+0.318	0.703	0.341	Sinh gio Thin,ngay 11, thang 10,nam Dinh
+0.813	0.706	0.037	DAU
+0.320	0.688	0.115	（Ti. Dau. Siu）
+0.271	0.650	0.041	MAO
+0.805	0.650	0.043	TUAT
+0.275	0.600	0.037	DAN
+0.456	0.600	0.039	SUU
+0.651	0.600	0.021	TI
+0.817	0.600	0.033	HOI
+0.456	0.537	0.076	H.108
+0.211	0.496	0.639	Theo Vuong Dinh Chi, thuyet "Tam sat" trong bai co ca hoi
+0.136	0.472	0.713	ma hd, boi vi Kinh Duong voi Da La luon luon cach nhau mot cung
+0.136	0.450	0.715	vE can ban khong co kha nang cing & mot cung.Co nhan chi noi
+0.136	0.427	0.390	chung chung theo tha le cia ca quyet.
+0.211	0.406	0.637	Kinh Durong va Da La deu nhap mieu d bon cung Thin, Tuat，
+0.135	0.383	0.715	Siru, Mui. Trong bon cung d6 nay, Hoa Tinh chi lac ham cung
+0.135	0.361	0.686	Thin, do do gip Hba Tinh d ba cung Tuat, Siru, Miui deu hop cach.
+0.211	0.339	0.639	Nguyen nhan thanh cach la Kinh Duong va Da La deu thuoc
+0.135	0.316	0.711	kim, chi phan biet mot duong mot am, gip Hba Tinh d cung vi mieu
+0.136	0.293	0.710	vuong, hba luyen kim thanh tinh thuan; nhu vay ma thanh cach cuc，
+0.135	0.272	0.711	cing tirc la tinh curong cia Hoa Tinh se lam giam sirc "hinh ki" cia
+0.136	0.249	0.710	Kinh Duong, Da La; con Kinh Durong, Da La cing se lam giam tinh
+0.135	0.227	0.711	cuong liet cia Hoa Tinh. Kinh Duong, Da La gip Hba Tinh tuy
+0.136	0.205	0.710	thanh cach, nhung van khd tranh doi nguoi lao khd. Hoa luyen kim
+0.133	0.183	0.713	thanh tinh thuain, tat nhien phai trai qua mot phen t6i luyfn, vi viy
+0.133	0.160	0.469	chi ve doi nguoi trudc kh6 sau co thanh tyru，
+0.135	0.111	0.229	KHAM THIEN GIAM BI CAP
+0.799	0.109	0.039	453

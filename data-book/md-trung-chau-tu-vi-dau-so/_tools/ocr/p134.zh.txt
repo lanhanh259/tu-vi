@@ -1,0 +1,40 @@
+0.131	0.935	0.727	vuong cung"， la de phat trien thanh duc vong chiem hiru qua sau，
+0.131	0.914	0.516	nen co luan doan "su6t doi trom cap nhu chuor'
+0.639	0.911	0.218	'.Doi voi thuyet nay
+0.131	0.890	0.727	can phai xir li that can than, nhat la doi voi nguoi co cung phic dirc
+0.131	0.867	0.727	hoihop sao cat, khong durac khur khur luan la "'suot doi tom cap nhu
+0.131	0.846	0.074	chuot"
+0.199	0.844	0.659	. Neu cung menh cua con gai ma gap cach cuc nay thi phai
+0.131	0.821	0.645	quan giao cho kheo, de giam bat duc vong chiem hiru cua no.
+0.209	0.799	0.647	Tham Lang hoi hop sao cat, chi ve vinh hoa phi quy, tham
+0.131	0.778	0.569	chi co the nam dai quyin trong quan doi hay canh sat.
+0.209	0.754	0.649	Tham Lang gip Hoa Tinh, Linh Tinh, la "Hoa Tham cach”
+0.131	0.732	0.725	hoic "Linh Tham cach"，deu chi ve tai l6c d6i dao. phat trien co tinh
+0.131	0.709	0.727	dot pha. Lay "Hoa Tham cach" lam thurong cach， "Linh Tham cach”
+0.129	0.686	0.727	la ke do. Lai con lay truong hop gap o hai cung Thin, Tuat lam
+0.131	0.664	0.725	thurong cach, hai cung Siru, Mii la ke do, cac cung khac la sau do
+0.131	0.641	0.725	nira. Nhumg neu gip them Kinh Duong hoic Da La thi khing hop
+0.131	0.618	0.725	cach. Hop cach la gip Loc Ton hoac Hoa Loc,dac biet se co nguon
+0.131	0.595	0.388	tien tai bat ngo, co the giau dot ngot.
+0.216	0.573	0.643	Tham Lang rat ghet Kinh Durong. Da La, cing sg Hba Ki
+0.131	0.549	0.725	nhumg gip Dia Khong Dia Kiep thi trai lai co the thanh nguoi co
+0.131	0.528	0.725	hanh dong thiet thuc. Cho nen gip Dia Khong Dia Kiep. phain nhifu
+0.131	0.504	0.727	chi vE co nghe chuyen mon; neu khong gip Hoa Ki, co the theo
+0.131	0.482	0.725	nganh nghien ciru khoa hoc ki thuat; neu gip Hoa Ki, thi nen lam
+0.131	0.459	0.045	tho.
+0.209	0.436	0.649	Tham Lang gip Kinh Duong, Da La, toan lam tang su trac td
+0.131	0.416	0.725	gap genh, bat dac chi va vat va trong doi ngudi. O hai cung Hoi hoac
+0.131	0.392	0.725	Ti thi goi la"Phiem thiy dao hoa"， chi ve phong luru, vi sac tinh ma
+0.131	0.369	0.727	chu6c hoa; co sao cat thi co tha nhuyen hoa thanh nho nha thanh tao.
+0.131	0.347	0.725	Tham Lang gip Da La b cung Dain, goi la "phong Iuru thai truong”.
+0.129	0.324	0.392	cing chi vE vitham sic ma gip hoa.
+0.209	0.301	0.645	Nir menh Tham Lang.dacdifm Ion nhat la co so thich rieng
+0.131	0.278	0.723	ding thdi thich chuyen thain bi, co khuynh huong sing bai ton giso
+0.131	0.256	0.723	tin nguong. Thdi Duong Tong, phu nir co menh nay de lam "nir dao
+0.154	0.233	0.701	'"nir dao si" thoi ay turong duong vbi ki nir cao caip. Cho nen co
+0.129	0.211	0.723	nhan co thuyet "'nir menh Tham Lang at la xuong ki". O thoi hien
+0.131	0.188	0.721	dai, co the thanh nguoi lam cong vifc giao tE, quan he cong cong
+0.129	0.166	0.723	nhat la khi co Ta Phu, Hiru Bat, Thien Kh6i, Thien Viet, Thien Phic，
+0.129	0.143	0.723	Thien Quan, Thien Quy hoi hop, nir menh cing co the sang quy.
+0.129	0.100	0.234	KHAM THIEN GIAM BI CAP
+0.801	0.095	0.045	137

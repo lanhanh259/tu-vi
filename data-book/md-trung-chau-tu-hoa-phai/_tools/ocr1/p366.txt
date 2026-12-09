@@ -1,0 +1,34 @@
+0.212	0.918	0.572	chúng binh ón, hôn nhãn thường là do người khác giới thiệu mà
+0.212	0.897	0.576	thành. Người phối ngẫu của mệnh tạo rất có duyên với người khác
+0.212	0.875	0.580	giới, sau kết hôn vẫn giao du với bạn bè khác giới. Mệnh tạo sau khi
+0.212	0.853	0.580	có con, công việc hay sự nghiệp đều thuận lợi hơn; cần chú ý sức
+0.212	0.830	0.580	khỏe của con cái; nam mệnh muốn có nhị phòng, có đào hoa phong
+0.212	0.808	0.045	tinh.
+0.271	0.763	0.227	Cung tử nữ tự Hóa Khoa:
+0.271	0.742	0.520	Con cái thanh tú, thông minh, rất có duyên với người chung
+0.212	0.718	0.576	quanh, có phong độ, hiên hòa lễ độ, có khí chất, có tài văn nghệ.
+0.219	0.698	0.565	Mệnh tạo rất có duyên với người khác giới, lúc giao du với bạn bì
+0.219	0.677	0.569	khác giới, rất ôn hòa, vui vẻ, chủ trọng lễ nghĩa; nếu có đảo hoa sẽ
+0.212	0.653	0.580	giao du thiên về phương diện tinh thăn, nhưng cũng sẽ gây ra phiên
+0.212	0.632	0.580	phức, rắc rồi; tính hơi chuộng hư vinh, thích được người khác khen
+0.212	0.610	0.580	ngợi; nếu có hợp tác làm ăn cũng không lớn lắm. (Xin xem thêm mục
+0.216	0.587	0.223	liên quan trong chương 6)
+0.275	0.542	0.401	Cung tử nữ phi Hóa Khoa nhập cung tài bạch:
+0.271	0.520	0.520	Con cái dùng tiên có kế hoạch cân đổi thu chi, tính toán rõ
+0.219	0.498	0.565	ràng. thu nhập ổn định, thường thường thuộc nhóm người đi làm
+0.219	0.477	0.569	hưởng lương, có thái độ hiên hòa với mọi người. Mệnh tạo rất có
+0.216	0.455	0.580	duyên vói người khác giói, sẽ giao du với nhiêu bạn bè khác giới.
+0.216	0.432	0.576	nhưng thiên về phương diện tinh thăn, đào hoa chi ở cái miệng:
+0.216	0.412	0.572	mệnh tạo nên hợp tác với người khác, mở tiệm làm ăn sẽ hưng
+0.216	0.385	0.063	VuOnS:
+0.275	0.343	0.387	Cung từ nữ phí Hóa Khoa nhập cung tột ách:
+0.271	0.322	0.520	Con cái có thể chất tốt, ít khi mắc bệnh nặng. có bệnh cũng dễ
+0.216	0.298	0.576	chữa. Mệnh tạo ra ngoài, thân tâm vui vẻ; nếu gặp cảnh khó khăn, có
+0.223	0.277	0.562	hế được quý nhân tương trọ; xuất ngoại có quý nhân trợ giúp, gặp
+0.223	0.255	0.565	ai ách được cứu; giao du với người khác giới khá chủ trọng cảm
+0.216	0.235	0.576	giác, thích lãng mạn; nặng duyên với người khác giới; mở tiệm, làm
+0.212	0.212	0.576	ăn buôn bán, không nhất định phải hợp tác, sẽ không đầu tư lớn, tuy
+0.216	0.190	0.409	không kiếm được nhiêu tiên, nhưng rất bình ốn.
+0.271	0.145	0.401	Cung từ nữ phi Hóa Khoa nhập cung thiên di:
+0.216	0.102	0.156	KHÂM THIÊN BI NGHI
+0.751	0.095	0.030	367

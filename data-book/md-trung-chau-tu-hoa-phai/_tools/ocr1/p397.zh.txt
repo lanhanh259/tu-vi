@@ -1,0 +1,26 @@
+0.216	0.920	0.379	wa can thiep, xen vao chuyin cia nguoi khic.
+0.268	0.898	0.524	Oben ngoai dE bi ton hai. （Xin xem them muc lien quan trong
+0.216	0.875	0.100	chuong 6）|
+0.275	0.832	0.383	Cung thien di H6a Quyin nhap cung no bic
+0.275	0.810	0.509	Giao du ring, tieu xai tien hao phong, gioi giao tt, co ning
+0.219	0.787	0.442	Iuc lanh dao, dugc nhitu truong boi va ban be tro luc.
+0.275	0.765	0.509	Glao du ban be co chon Iua, ban be co nang luc, canh tranly
+0.212	0.745	0.212	nhau, d& co tranh chip.
+0.275	0.698	0.401	Cung thien di Hba Quyin nhip cung quan l6c
+0.271	0.678	0.513	C6 tinh thitn trsch nhifm, cd nhfeu co hoi thing tien, sing
+0.216	0.655	0.572	thuong dia vi va quyin luc, co xung Iurc sang l8p co nghifp, su
+0.212	0.628	0.205	nghitp co phat trien.
+0.275	0.588	0.416	Cung thien di Hoa Quyin nhip cung dien trach：
+0.268	0.567	0.520	Bat dong sdn thuing sE ting gis tri. khong thoa man voi t6
+0.216	0.532	0.424	neheP aa hem bit dineg sin Hoke ctho htmha.
+0.271	0.498	0.416	Thuong ra ngoai, d ben ngoil khong bi chu thdc.
+0.268	0.388	0.361	Co ning luc qudn li tai chinh, tai vin tot.
+0.271	0.342	0.413	Cung thien di Hba Quyien mhap cung phu miu：
+0.271	0.320	0.517	Ra ngoli dugc trueng boi, quy nhin de bat, nang do, tro
+0.212	0.297	0.056	gidp.
+0.264	0.277	0.524	Ra ngoii de bi ngubi ta cuing bic, giy ton thuong, khitn
+0.208	0.255	0.175	ngubi nha lo lang.
+0.268	0.210	0.283	（3） Cung thiin di phi H6a Khoa：
+0.275	0.167	0.245	Cung thien di tu H6a Khoa：
+0.271	0.145	0.517	Noi ning nhia nhan, cir chi co phong do, lich sw, thong minh，
+0.491	0.100	0.297	TRUNG CHAU TE VIBAUSO-TIHOA PHAI

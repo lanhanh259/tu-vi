@@ -1,0 +1,34 @@
+0.308	0.918	0.387	Tuy nhur viy. hon nhin dang niy co hic lai lau dai nhat, vay kihong
+0.308	0.899	0.128	duroc tinh la "t6t~ sao？
+0.349	0.854	0.279	（4） Xem hurbng phit trifn tuong lai cia vg chong
+0.349	0.832	0.344	Cic sao o cuing thien di la cich nhin cia menh tao ve trien
+0.308	0.810	0.387	vong tuong lal, lh cung vi khi s6 cia cung phiic dir, cin la cung vi
+0.308	0.788	0.385	no boc cia cung phu miu, va cing la cung vi tai bach cia cung phu
+0.308	0.766	0.385	the, ding thoi con ob the luin dodn cach doi dai vh quan he xih sur voil
+0.308	0.746	0.385	nhau cia ngubli phbi nghu moe cich tinh sf va chulin xic. Chc sao
+0.308	0.722	0.385	trong cung thien di co ske Anih huing rit trong dgi doi voi mfnh tgo
+0.308	0.700	0.385	Neu co cht tinh tu tp, mfnh tao co thE co "mft nia kia' vot mot tinh
+0.308	0.680	0.382	yiu im ai vh diy quan hodl nfiu hung tinh fo tip, quan he giire
+0.308	0.660	0.385	ngubi phoi nglu va menh tao se c6 nhifu vin dE rdc roil, dly cing la
+0.308	0.636	0.162	moe loai ghnh ning tinh yfu
+0.349	0.593	0.254	Cung thien di co Tir Vi, Thitn Phi, Lc Tom：
+0.349	0.571	0.344	Cung thin di thiiy Tir Vi hay 56 hop tinh he Tir Vi. Nic o que
+0.308	0.549	0.385	nha ghp chuyin khong dupc nhur g. co the di nuoc ngoai hofc di den
+0.305	0.524	0.390	not khac, thurong thuong se Bhp quy nhin holc co du ning luong de
+0.308	0.503	0.387	Bihi quyet vin dE. Ngubi c6 Th Vi. Thifn Phi o cung thien di （Tir
+0.308	0.481	0.385	Vi. Thien Phd, Loc Ton co thudc tinh ngo hinh la tho） co co hpi di xa
+0.308	0.460	0.387	hoc hinh va di cu ra nu6c ngoli，. rot cufe d6 lh chc sao c6 ning luong
+0.308	0.438	0.387	Iom nhat trong Tir Vi Diu St, cho nin ngubi co cich cuc nay khong
+0.308	0.418	0.385	phai chi mo mong, mnh lh co co hfi thuc hitn I tubng. Duong nhien，
+0.308	0.396	0.385	ngwbi co Tir Vi hoke Thien Phi o cung thiin di, nguirl phoi ngiu cta
+0.308	0.375	0.385	ho.co thE lh mie dai mam nhin hay mbe ngubi phu ni manh me, ho
+0.308	0.352	0.300	co su nghitp thanh tuu cing khing phat la noi suong.
+0.349	0.310	0.285	Cung thien di c6 Thit Sit, Phi Quin, Tham Lang：
+0.349	0.288	0.344	Ban tinh trung thurc, vimg ving cing kha chi trong hinh
+0.308	0.264	0.387	turong cia bin thin: thuing vi hoin canh cufx sing khing dap ing
+0.308	0.244	0.385	khst vong cia bin than nin co bifu hifn khinh bac, loi noi ci chi tiy
+0.308	0.221	0.385	tien, hon nira cin cim thiy moi thir chung quanh deu trim trong.
+0.308	0.200	0.385	Cho nen se mong ubs, theo dusi mot cufx sing nhieu ssc thai, nhieu
+0.308	0.178	0.387	bitn ding. Thong thuing ngwbi c6 cich cuc niy se roi xa gia dinh
+0.308	0.157	0.387	giding nhu con chim s5 king, ch tinh hout bit, kha dE kit giao vGi
+0.667	0.106	0.021	709

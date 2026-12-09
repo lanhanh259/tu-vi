@@ -1,0 +1,28 @@
+0.310	0.847	0.046	TAIBACE
+0.667	0.847	0.023	DAL
+0.379	0.783	0.023	wi
+0.664	0.781	0.026	TUAT
+0.485	0.646	0.031	H.40
+0.349	0.604	0.064	Thien Phi：
+0.349	0.582	0.274	- Thude tri thirc chuytn mon, c6 tinh 6n dinh cao.
+0.349	0.557	0.272	• Co su ding cim trong cich dinh gih cia x& hol.
+0.349	0.537	0.344	• Tinh chit cing vife khing thube cic nghitp v nhu
+0.308	0.513	0.385	marketing quing bd, mo ring thi truing bin hing... mnd thich hop
+0.308	0.492	0.190	voi cong vife "lhy tinh che dong：
+0.346	0.470	0.346	• Thich hop woi cing vife c6 tinh chat phai tuin thi phap
+0.308	0.448	0.133	quy. che do. quy pham.|
+0.346	0.428	0.069	Liem Trinh
+0.346	0.404	0.346	• Co khuynh hudng kiem tien trong hoan canh loan lac hojc
+0.308	0.382	0.267	trong Nic tri loan, khdi phuc trit tu binh thuing
+0.346	0.362	0.346	• "Logn lac" o day lh chi tinh trang moi thi deu bira bon, 10m
+0.308	0.340	0.385	xon, holc mat quin binh khi tifp xic voi ngubl, su tinh va su vit
+0.308	0.318	0.385	nho vio nang luc img bitin tok cia Litm Trinh dE hop If hba, tikc li co
+0.308	0.296	0.174	ning luc chinh lf va thp hoplgi
+0.349	0.276	0.318	- Su nghitp co khuynh huing lam vife trong co cliu cong
+0.346	0.254	0.346	• -Tin boc' cia Litm Trinh thube dang "tich tifu thanh dai".
+0.308	0.232	0.385	hoic cin phai co kinh nghifm de xir li thong tin, thau hifu nhan tinh
+0.308	0.212	0.126	thethai, khs phirc tap.
+0.346	0.190	0.346	• Sirt manh cin Liem Trinh kha Jo, vi phai tiny co imng bith，
+0.310	0.168	0.156	cho nen de vugt qusquy ail
+0.308	0.126	0.026	594
+0.492	0.133	0.197	TRINC CRATT SDAnSO-TI HOA PRAI

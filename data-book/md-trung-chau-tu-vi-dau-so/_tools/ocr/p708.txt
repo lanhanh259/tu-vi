@@ -1,0 +1,114 @@
+0.146	0.933	0.035	Đệnh
+0.326	0.937	0.025	Tu
+0.505	0.940	0.041	I MA
+0.610	0.941	0.127	Ti bêu t/uân | tuyn
+0.146	0.915	0.051	TỪ NỮ,
+0.263	0.917	0.057	C THIN
+0.330	0.917	0.076	Tần Cói
+0.702	0.919	0.074	PHÚC BÚC
+0.803	0.915	0.039	4 Tuu
+0.144	0.903	0.156	Thiên Phu midu (Khoa)
+0.333	0.900	0.097	Dương nam
+0.701	0.904	0.130	That Denng whan duen
+0.146	0.891	0.125	Liêm Trinh vuợng
+0.146	0.878	0.076	Vân Xương
+0.333	0.885	0.361	Sinh giờ Ngọ, ngày 25, tháng 12, nâm Canh Ngo
+0.702	0.882	0.076	K ah tiem
+0.146	0.867	0.049	Am Sat
+0.331	0.868	0.045	(850)
+0.702	0.870	0.060	I mh 1 t
+0.148	0.854	0.076	Phưng Cac
+0.333	0.853	0.101	Mộc tam cục
+0.702	0.857	0.064	Thes (pa
+0.146	0.842	0.064	Niên Chết
+0.144	0.829	0.053	Quê Tu
+0.230	0.831	0.064	Bệnh Phú
+0.333	0.838	0.162	Mệnh chủ: Phá Quần
+0.704	0.845	0.064	Mông l aes
+0.230	0.817	0.078	Nguyệi Due
+0.333	0.822	0.154	Thân chú: Hôa Tinh
+0.784	0.828	0.035	le l
+0.784	0.817	0.047	lan Pale
+0.232	0.807	0.074	Điêu Khách
+0.784	0.804	0.049	(ae tee
+0.706	0.794	0.035	11-11
+0.146	0.779	0.047	Dưỡng
+0.704	0.781	0.029	The
+0.146	0.759	0.078	TÁI BẠCH
+0.263	0.762	0.060	K MÀO
+0.146	0.747	0.047	Te Pho
+0.706	0.750	0.086	THẤI BI 2NC
+0.146	0.735	0.068	Ân Quang
+0.706	0.737	0.060	Vin Kheu
+0.146	0.722	0.064	Tar Thas
+0.704	0.722	0.055	Lang Tr
+0.146	0.709	0.068	Thiên Dòn
+0.148	0.698	0.053	Hàm Tri
+0.706	0.698	0.070	Ide r ide
+0.146	0.685	0.060	Thiên Hi
+0.232	0.685	0.053	Hi Thên
+0.791	0.685	0.047	Pose l a
+0.230	0.672	0.055	Hàm in
+0.786	0.672	0.045	Mes to
+0.230	0.661	0.072	Thiên Đie
+0.784	0.661	0.047	Co io
+0.144	0.635	0.045	83-42
+0.706	0.635	0.039	3843
+0.146	0.624	0.072	Để Vương
+0.706	0.624	0.045	Dodng
+0.144	0.602	0.078	TẠT ÁCH
+0.263	0.601	0.060	M DAN
+0.335	0.602	0.080	PHỤ MÂU
+0.456	0.602	0.062	K. SÓN
+0.522	0.602	0.088	GIAO HOU
+0.661	0.603	0.039	M TI
+0.704	0.602	0.082	BY NGHỆP
+0.146	0.588	0.101	Phé Quia hôm
+0.335	0.589	0.078	Thiến Khôi
+0.524	0.589	0.076	To Vì binh
+0.706	0.590	0.086	Theo Co lod
+0.146	0.575	0.062	Triêe Su
+0.335	0.576	0.072	Thuên Tho
+0.522	0.576	0.092	Thaie Thom
+0.708	0.576	0.049	Man Mr
+0.146	0.563	0.088	Thuên Ngayêt
+0.335	0.563	0.066	Thiêe Thi
+0.522	0.563	0.076	Thide Dida
+0.708	0.564	0.045	Bar len
+0.146	0.550	0.064	Ple Lie
+0.335	0.550	0.055	Dil Hes
+0.522	0.550	0.057	De Plep
+0.706	0.551	0.060	Tade Ve
+0.146	0.539	0.068	Thiên Trẻ
+0.429	0.538	0.060	The Tha
+0.522	0.537	0.068	Thife Her
+0.710	0.539	0.066	Maryte Doe
+0.228	0.525	0.062	Phi libe
+0.431	0.524	0.066	Thila Set
+0.522	0.525	0.080	Theen Kale
+0.608	0.525	0.082	Tuong Oud
+0.713	0.525	0.043	Le W
+0.789	0.528	0.043	10o la
+0.228	0.512	0.055	CH BẢI
+0.431	0.511	0.066	Long điu
+0.612	0.512	0.047	Ta Sal
+0.710	0.516	0.066	Tuo Kaky
+0.226	0.501	0.062	Bode Hà
+0.612	0.500	0.053	Tel Pes
+0.708	0.501	0.064	Theo Gino
+0.144	0.475	0.047	73-82
+0.335	0.475	0.043	63-72
+0.522	0.473	0.043	53-42
+0.706	0.476	0.037	4/41
+0.152	0.463	0.057	he Que
+0.339	0.462	0.060	Quee Dei
+0.522	0.461	0.066	Mis Doe
+0.708	0.463	0.068	Trong kee
+0.482	0.435	0.076	H. 292
+0.218	0.391	0.626	Có sử gia hoài nghi Tân Cối làm gián điệp cho ngai Kan
+0.143	0.364	0.701	tau khi chết còn có truyền thuyết "Đông song su phác", da ai
+0.138	0.315	0.704	• Truyta thuyét bé, Tha Cól medo gift Mhe Phe, ha bec ne ro ie Vug th 1 ol
+0.147	0.293	0.696	toong phia blog (Dêng eneg). Vung dh nét Téc opp de dl, dhn t e a d n
+0.147	0.272	0.696	moốn bếc lại thi rấc kin • Thố la The Cái quyếh Banh pilt Blue Phe V cn Tha CB
+0.149	0.251	0.694	gagn d Tery H6 the efe alte male bfah, cong on aed adeg don alt npo r a lo
+0.148	0.220	0.232	CIẢN THIÊN GIẢM BÍ CÁO

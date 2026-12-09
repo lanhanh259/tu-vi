@@ -1,0 +1,23 @@
+0.275	0.920	0.394	Cung phu the phi Hoa Khoa nhip cung menh：
+0.271	0.898	0.517	Vo chong hai nguoi deu co duyen vdi nguoi khac gioi, dE co
+0.212	0.875	0.576	nguoi thtr ba xen vao, tuy kho tranh co song gib, nhung tinh cim cia
+0.212	0.853	0.576	hai nguoi khong mat, vin c6 thE song vGi nhau din diu bac. Ve su
+0.216	0.832	0.491	nghifp,ngubi phoi ngaiu co the xoay sd vin gitip menh tao.
+0.275	0.787	0.428	Cung phu the phi H6a Khoa nhip cung huynh de：
+0.271	0.765	0.517	Ngubi phai ngiu doi xi hien hba vbi anh em ban be; cong
+0.212	0.743	0.576	vifc hoie sur nghiep cia ngubi phdi nghu deu binh on, co kEt hoach ro
+0.212	0.722	0.212	rang vi sinh kf gin dinh.
+0.219	0.520	0.565	nghiep co the co thanh danh, nhumng ham gi cang khong mo ring. ci
+0.219	0.497	0.565	binh on mia thoi; hon nhan cta menh too d& co nguei thur ba xen vio，
+0.212	0.475	0.576	md con bi phat hifn rat nhanh. （Xin xem them muc lien quan trong
+0.212	0.450	0.093	chuong ◎）
+0.271	0.408	0.401	Cung phu the phi H6a Khoa nhap cung tir nd：
+0.271	0.383	0.513	Ngudi phoi ngiu day do con chi rat sing subit, ding cich，
+0.223	0.363	0.558	shien ctho chaing co khong gian tur phit tritin. Vo chiong hai ngucr
+0.223	0.342	0.558	Teu rat co duyen voi ngvoi khic gidi, sau ket hon vin con co nguol
+0.212	0.320	0.093	theo duoi.
+0.271	0.275	0.416	Cung phu the phi H6a Khoa nhip cung tai bach：
+0.271	0.255	0.517	Ngudi phoi ngau xir li tai vu rat c6 kE hoach, tinh toan ro
+0.227	0.232	0.550	ang con c the tro gitip menh tao dieu dhuyen vin lieng, xir su ra
+0.227	0.208	0.550	6 phong do, hien hoa, sang suot: vo ching ton trong nhau, hinl
+0.216	0.185	0.238	tuong licnao cang mdi me.

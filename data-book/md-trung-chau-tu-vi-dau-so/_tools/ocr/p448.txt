@@ -1,0 +1,52 @@
+0.224	0.943	0.113	Phiên âm:
+0.223	0.924	0.374	Co Lương nhập miều tôi kham ngôn,
+0.225	0.900	0.330	Đác đia giảo quân phúc thọ tuàn,
+0.225	0.876	0.329	Diệu toán thân mưu ưng cái thể,
+0.225	0.855	0.382	uy phong lẩm lầm chường binh quyên
+0.226	0.828	0.129	Dịch nghĩa:
+0.223	0.808	0.353	Co Lương nhập miêu là hết nói,
+0.224	0.785	0.333	Đắc địa thì ông phúc thọ toàn.
+0.223	0.760	0.350	Diệu toán thần co người cái thể,
+0.222	0.738	0.409	(ai phong lầm lầm nắm hinh quyền.
+0.150	0.693	0.078	PHỤ MẬU
+0.334	0.696	0.085	PHÍN DÚt
+0.474	0.695	0.041	HOO
+0.521	0.697	0.111	BIÊN TRẠCH
+0.674	0.696	0.125	MÊN BU NOMIỆP
+0.828	0.696	0.031	PHÀM
+0.152	0.680	0.080	Te Vi sace
+0.150	0.669	0.090	Thắo Rảt bình
+0.150	0.624	0.051	MỆNH
+0.285	0.625	0.039	THÌN
+0.715	0.626	0.080	GRAC MOT
+0.150	0.613	0.097	Thia Co milo
+0.715	0.612	0.090	Pod Quin tee
+0.152	0.600	0.129	Thin Lưong rwong
+0.713	0.600	0.099	Life, Triab Anel
+0.150	0.555	0.084	HUYNH OỆ
+0.283	0.555	0.039	MÃO
+0.713	0.555	0.072	THIỄN GN
+0.150	0.541	0.115	Thie Turbag Adm
+0.148	0.487	0.074	PHU THẾ
+0.283	0.485	0.037	ĐÀM
+0.333	0.486	0.055	TỪ NỮ
+0.700	0.483	0.078	[ TAT ACM
+0.156	0.472	0.109	Lai Duee wAe
+0.333	0.472	0.097	Ve Nade mafu
+0.154	0.462	0.078	Co Mêo sil
+0.522	0.469	0.053	Tula d
+0.710	0.469	0.099	Phete Po w
+0.333	0.458	0.113	Thae Lang wh
+0.476	0.407	0.076	H. 107
+0.220	0.366	0.626	Thiên Cu và Thiên Lương mà đãng rung, chi cơ hai ro M
+0.141	0.346	0.707	Một là ở cung Thìn lúc đó Thiến Cu thừa lội Thiên Lương nhệ
+0.141	0.320	0.705	miểu; hat là ở cung Tuất. Thiên Củ căng thùm lợi Thiên Lương nhn
+0.143	0.298	0.703	miếu, nhưng cung Tuất không bằng cung Thìn. Bởh vì vung Thun ht
+0.139	0.275	0.705	hợp với Thái Am và Thiên Đồng của rung TV là mưu vượng ca
+0.142	0.254	0.702	cung Tuất hội hợp Thái Ẩm và Thiên Đồng rửa rung Ngo M Ho
+0.142	0.241	0.057	hầm.
+0.222	0.205	0.618	Theu lí giái của Vương Đình Chu cách này chuyn r h
+0.149	0.187	0.664	Thiên Cơ và Thiên Lương ở cung Thin", chứ không chuy
+0.142	0.166	0.426	"Thiên Cơ và Thiên Lương nhập miêu".
+0.214	0.143	0.624	Đểt vớt tình hộ "Thiên Ca, Thiên I.ung", od nida od f
+0.140	0.112	0.233	NHAM THIÊN GIẢM BÍ CÁP

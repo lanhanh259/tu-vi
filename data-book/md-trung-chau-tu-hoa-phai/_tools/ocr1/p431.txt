@@ -1,0 +1,19 @@
+0.271	0.918	0.521	Người phối ngẫu rất có duyên với người chung quanh, lo liệu
+0.208	0.895	0.584	việc nhà có bài bản, quan hệ gia đinh rất tốt, tài vụ do người phối
+0.212	0.872	0.480	ngẫu quản lí, thường có kế hoạch rõ ràng, không lãng phi.
+0.268	0.852	0.520	Công việc hay sự nghiệp đều được gia đình và người phối
+0.208	0.830	0.119	ngẫu trợ lục.
+0.271	0.785	0.416	Cung điền trạch phí Hóa Khoa nhập cung tử nữ:
+0.268	0.760	0.525	Gia đình khả giả, gia phong tốt đẹp, cuộc sống bình yên, ít
+0.212	0.738	0.431	sóng gió, gặp nạn tai có thể được quý nhân giúp đõ.
+0.268	0.717	0.520	Con cái thông minh, dễ thương, có khí chất, có thanh danh ở
+0.208	0.693	0.097	bên ngoài.
+0.271	0.650	0.442	Cung điên trạch phí Hóa Khoa nhập cung tải bạch:
+0.264	0.628	0.528	Tài chính của gia đình mệnh tạo có nhiều trợ lực, sẽ có tình
+0.212	0.592	0.576	hình điêu chủ ên gia bịt ng viện khóc giót, thói độ gino du vói nguời.
+0.216	0.562	0.431	khác giỏi hiên hòa, rộng rãi, nhưng không tùy tiện.
+0.271	0.517	0.431	Cung điên trạch phí Hóa Khoa nhập cung tật ách:
+0.267	0.492	0.525	Sinh hoạt gia đình có quy luật, co thể khỏe mạnh bình an; nếu
+0.212	0.470	0.361	Sữp nón tại dễ được guý nhân tương trợ.
+0.208	0.225	0.364	gỏi email... "tán dóc" cả ngày với bạn bè.
+0.491	0.095	0.305	TRUNG CHÂU TỪ VỊ DÂU SỐ - TẾ HÓA PHẢI

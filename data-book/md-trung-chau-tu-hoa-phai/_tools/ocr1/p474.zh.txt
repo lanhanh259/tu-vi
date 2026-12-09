@@ -1,0 +1,37 @@
+0.216	0.920	0.572	bin dtn tinh cia sao, chi noi ve truong hop Hoa Quyin Jai tu Hoa
+0.219	0.897	0.565	Quyen, day la hifn tugng triet tieu tac dung cua Hoa Quyen, nhung
+0.216	0.878	0.569	triet tieu la mot qus trinh, cho khong phai ha thay Hoa Quyin lai tu
+0.216	0.855	0.572	Hba Quyin thi khong noi den tac dung cia no, Tic la, bifu hien cia
+0.216	0.832	0.572	menh tao trong nghe nghiep, ngogi trir caic y tuong cia Hon Quyin
+0.212	0.810	0.576	［nam sinh］， tinh trang Hoa Quyen lai tu Hoa Quyen con co the lay
+0.216	0.787	0.059	tugng：
+0.271	0.767	0.517	• Chi cau co co hoi lam viec ma khong xem trong chuyen
+0.216	0.743	0.227	kiem dugc tien hay khong.
+0.271	0.722	0.517	• Xem Lam vifc Ia co hoi de khieu chien voi thir thach ma
+0.216	0.702	0.424	khong tinh todn so do sE kitim duoc bao nhieu tien.
+0.271	0.678	0.517	• Lim vife rat no luc va kh6 so mh thu nhap chang duoc bao
+0.216	0.657	0.056	nhieu.
+0.275	0.612	0.513	Tic la ngubi c Hoa Quyien Inam sinhl cung tai bach dsi
+0.216	0.588	0.572	vei cong viec nhat dinh se Iiy thai do nghiem tuic de lam vifc, tit
+0.216	0.568	0.572	nhiin caing c6 duoc thi lao khh cao, nhumg c thinh cw pha hay
+0.216	0.543	0.572	khong, hoic co tich Iay duge tfen hay khong thi phai xem xet cung
+0.216	0.522	0.572	khdc ds lugn dodn: con ngubi c Hoa Quyiten Iai tu Hon Quyitn, ngoli
+0.216	0.500	0.572	chuyen rat no luc, khong nhat dinh ho se kifim duoc tien, vi ngudi
+0.216	0.478	0.572	nhy chi biet xong toi, ma bat can co kifm duoc tftn hay khong, thim
+0.216	0.455	0.572	chi con khong tinh todn so do kitim duoe tftn nhieu hay it, cang co
+0.216	0.435	0.576	the xdy ra tinh trang kiem duce bao nhieu xai hft bay nhieu. Duong
+0.216	0.413	0.572	nhiin nhft dinh phiai xem xet tinh cta sao mdi bidt duoc chan tuong！
+0.216	0.390	0.572	Hoa Quyin Iai tur Hoa Quyitn se khong mang uu diem cia Hoa
+0.219	0.368	0.569	Quyitn ［nam sinhl de ding cho bin than, ma mang thc dung cia Hoa
+0.219	0.347	0.301	Quyin ［nam sinh］ lim tieu hao dan！
+0.279	0.323	0.506	Ngubi c Hioa Ki ［nam sinhl o cung menh khac voi nguii
+0.219	0.305	0.565	cuing menh co H6a Khoa va Hoa Ki Inim sinhj, chb tuong ding cie
+0.216	0.280	0.576	ho la deu thude logi ngubi trim mjc, nhung nguoi cung menh co
+0.216	0.258	0.576	HGa Khoa vi Hoa Ki ［nim sinhj lic gAp chuyin se can cir vao li le de
+0.216	0.237	0.576	tim sur ding thuan, tuy khong phai cht luc tranh dsu, nhung se
+0.219	0.213	0.126	khong im ling.
+0.279	0.192	0.509	Hoa Ki［nam sinhl o cung menh la ngubi co vin di xa, nhumg
+0.219	0.172	0.569	ngubi co Hoa Khoa va Hba Ki i cung menh thi khac. Luc "dich
+0.219	0.148	0.569	dong" cia Hoa Ki c6 the bi Hoa Khoa chuyiin h6a, cho nen se giam
+0.216	0.105	0.156	KHM THICN Bi NGH！
+0.751	0.098	0.030	475

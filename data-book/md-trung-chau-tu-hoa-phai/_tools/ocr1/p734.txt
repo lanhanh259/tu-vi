@@ -1,0 +1,41 @@
+0.271	0.920	0.520	Lại vi dụ: ông A vào năm 2012 vi Linh Tinh mà li hôn, đến
+0.212	0.898	0.576	năm 2024, lưu niên lại đến cung Thìn, chẳng lẽ sẽ li hôn một lân nữa?
+0.268	0.877	0.520	Lực tác động của tứ hóa sẽ tùy theo can cung đại vận khác
+0.212	0.853	0.580	nhau mà nhập vào bón sao có tác dụng khác nhau. Vè li thuyết, đó là
+0.212	0.833	0.580	lực tác động, nhưng lúc luận đoán mệnh vận, đó là sự kiện hay sự cố
+0.212	0.812	0.580	sẽ xảy ra. Vi dụ, nếu ông B là Từ Vi thủ mệnh ở cung Ti (xem hình
+0.212	0.787	0.580	53), trong cung còn có Hòa Tinh. Đó là biểu thị Từ Vi có khuyết
+0.212	0.767	0.580	điếm, vì Hòa Tinh mà bị tốn thất, cho nên ông B về mặt nhân cách là
+0.212	0.743	0.580	có khiếm khuyết. Lúc luận mệnh, không thể mang nguyên tính chất
+0.212	0.722	0.580	của Từ Vi gán cho ông B. Giá thiết ông B hiện tại đang ở đại vận
+0.216	0.700	0.576	"Thái Dương. Thiên Lương" ở cung Dậu, nhưng can cung đại vận
+0.212	0.677	0.580	nảy không khơi động sao (Từ Vi) ở cung Tí, mà cung Tỉ cũng không|
+0.212	0.653	0.580	phải là cung tam hợp của cung Dậu (cung Tị và cung Sưu là cung
+0.212	0.632	0.580	tam hợp của nó). Cho nên lúc lưu niên đến cung Tỉ, chi thực hiện tác
+0.212	0.608	0.580	dụng của Từ Vi một cách hoàn toàn, mà không phải là tác dụng của
+0.212	0.588	0.580	Từ Vi và Hóa Tinh. Rốt cuộc người "xấu" cũng sẽ có lúc "thiện)
+0.212	0.565	0.480	lưong", hoặc đây là năm không bị Hòa Tinh "hình khắc".
+0.346	0.523	0.063	1 THIÊN I
+0.613	0.525	0.104	MÚI TÀI RẠCH
+0.509	0.500	0.037	y Mie
+0.658	0.500	0.056	Mên Tuên
+0.230	0.455	0.041	AN LC
+0.316	0.458	0.037	THIN
+0.651	0.455	0.041	TE NỮ
+0.654	0.443	0.059	Mi Dueng
+0.216	0.430	0.059	BAIR TEE
+0.651	0.432	0.071	Thita Lưong
+0.230	0.388	0.112	EN TRẠCH MÁ
+0.747	0.390	0.037	TUAT
+0.230	0.377	0.045	esch de
+0.327	0.322	0.089	DAN PHU MAT
+0.468	0.322	0.074	SUU MẸNH
+0.632	0.322	0.082	I HUYNH DE
+0.368	0.310	0.063	6 cbinh dieu
+0.502	0.303	0.052	Te Tas
+0.476	0.253	0.048	H.53
+0.271	0.207	0.517	Ngoài ra, không phải người nào có Từ Vi thủ mệnh ở cung Tỉ
+0.212	0.183	0.576	cũng đều có mệnh vận giống nhau, vì cung Tí có nhiều can khác
+0.212	0.162	0.539	nhau, tức sẽ có thêm các điều kiện định hướng đối với mệnh vận.
+0.275	0.140	0.517	Bố cục các sao trong mệnh bàn là đã định hình cách cục cao
+0.751	0.095	0.033	735

@@ -1,0 +1,50 @@
+0.294	0.934	0.025	Til
+0.129	0.923	0.060	Gao Ngo
+0.312	0.924	0.057	Gio MuI
+0.454	0.931	0.105	NGO CHo Thân
+0.643	0.936	0.039	MUT
+0.811	0.934	0.043	THAN
+0.678	0.924	0.057	Gia Dậu
+0.273	0.887	0.041	THIN
+0.821	0.887	0.039	DAU
+0.131	0.875	0.049	Giơ Ti
+0.678	0.875	0.062	Giờ Tuắt
+0.273	0.838	0.043	MÃO
+0.445	0.840	0.105	An Địa Kiếp
+0.815	0.836	0.045	TUAT
+0.131	0.822	0.060	Gia Thin
+0.678	0.824	0.057	Giờ Hợi
+0.277	0.787	0.039	DĂN
+0.129	0.772	0.062	Giờ Mào
+0.316	0.775	0.060	Gia Dần
+0.454	0.780	0.101	SUM CHO SUNH
+0.828	0.786	0.035	HƠI
+0.676	0.773	0.051	Gia Ti
+0.581	0.751	0.021	+
+0.466	0.725	0.064	H. 29
+0.209	0.684	0.197	1.8.12. An Tứ Hóa
+0.209	0.662	0.651	Tứ hóa là Hóa Lộc, Hóa Quyền, Hóa Khoa, Hóa Ki; chúng căn
+0.131	0.637	0.731	cứ vào thiên can mà phi hóa, bốn hóa tinh này không tự thành sao
+0.131	0.610	0.729	được, mà phải dựa vào sao khác để biểu thị. Đây là nhân tố quan
+0.131	0.590	0.310	trọng để luận đoán cát hung.
+0.207	0.569	0.388	- Cách an tứ hóa theo Lục Bân Triệu:
+0.211	0.544	0.238	Người sinh năm Giáp:
+0.209	0.524	0.653	Liêm Trinh Hóa Lộc, Phá Quân Hóa Quyền, Vũ Khúc Hóa
+0.133	0.499	0.285	Khoa, Thái Dương Hóa Kị.
+0.211	0.478	0.214	Người sinh năm Ất:
+0.209	0.455	0.653	Thiên cơ Hóa Lộc, Thiên Lương Hóa Quyền, Tử Vi Hóa Khoa,
+0.133	0.432	0.183	Thái Âm Hóa Kị.
+0.211	0.408	0.236	Người sinh năm Binh:
+0.211	0.387	0.649	Thiên Đồng Hóa Lộc, Thiên Cơ Hóa Quyền, Văn Xương Hóa
+0.133	0.363	0.277	Khoa, Liêm Trinh Hóa Kị.
+0.211	0.340	0.242	Người sinh năm Đinh:
+0.211	0.320	0.649	Thái Âm Hóa Lộc, Thiên Đồng Hóa Quyền, Thiên Cơ Hóa
+0.133	0.295	0.248	Khoa, Cự Môn Hóa Kị.
+0.211	0.271	0.238	Người sinh năm Mậu:
+0.211	0.251	0.649	Tham Lang Hóa Lộc, Thái Âm Hóa Quyền, Hữu Bật Hóa
+0.133	0.226	0.257	Khoa, Thiên Cơ Hóa Kị.
+0.214	0.203	0.211	Người sinh năm Ki:
+0.209	0.183	0.651	Vũ Khúc Hóa Lộc, Tham Lang Hóa Quyền, Thiên Lương Hóa
+0.133	0.157	0.265	Khoa, Văn Khúc Hóa Kị.
+0.136	0.110	0.234	KHÁM THIÊN GIÁM BÍ CẤP
+0.819	0.109	0.033	69

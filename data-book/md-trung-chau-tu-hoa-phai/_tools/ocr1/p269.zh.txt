@@ -1,0 +1,5 @@
+0.275	0.920	0.164	（2） Noi v'& hinh 11：
+0.279	0.895	0.506	Cung no bgc phi Hoa Lic nhap cung quan loc, phi Hda K
+0.219	0.875	0.569	ahap cung menh, la y turong: ban be gitip manh ta0 kiem tien （cung
+0.212	0.853	0.580	quan Loc la cung vi tai bach cia cung tai bach）， nhurng cung Loc nhap
+0.212	0.720	0.572	nhap"nga cung". phi H6a Kinhap "nga cung" lai thuoe hung tuong.

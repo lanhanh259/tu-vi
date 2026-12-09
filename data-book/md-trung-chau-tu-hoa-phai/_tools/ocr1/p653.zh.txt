@@ -1,0 +1,29 @@
+0.212	0.918	0.572	Phuc: noi dung xin tom Jugc nhu sau： "Nam menh, Nhat Nguyet
+0.212	0.897	0.576	cing thi menh d cung Siru, Thai Am Hoa Quyen, co Hoa Tinh, Linh
+0.212	0.875	0.572	Tinh o tam phuong cua cung menh, chieu li nguoi nay pha lao tam
+0.212	0.853	0.576	lao lurc, su nghifp gip nhieu song gi6, nhung thay nguoi nay lam an
+0.212	0.832	0.576	nhan nha tur tai, chi d nha tiftp difn thoai ma cong vife lam in vin dein，
+0.212	0.808	0.572	khien dong nghiep rat la khim phuc, Chinh ban than menh tao cung
+0.212	0.787	0.442	Iay lam la, vi phin Iom la khach hang tu tim den minh.
+0.275	0.763	0.513	Nguoi ta noi： "Nguoi nay cung phic dirc co cac sao Thien
+0.216	0.742	0.572	Quan, Thifn Phic, Thien Tho, la "Thien Quan tr phic.phiic ph@n
+0.212	0.720	0.149	khong phai nho.
+0.275	0.697	0.513	Nam menh sinl nim Mju Thin （1957）， minh ban gian lugc
+0.212	0.677	0.201	nhu sau： （Xem hinh 39）
+0.346	0.635	0.059	TNO3O
+0.487	0.635	0.216	EN DIHAN MU TATACH
+0.216	0.558	0.078	DEN TRACIO
+0.323	0.558	0.100	THIN Kiu Te C
+0.300	0.480	0.053	ATMI
+0.216	0.402	0.059	PHIL MAL
+0.450	0.402	0.119	AT SUUL JYNEEE
+0.219	0.378	0.045	PeKup
+0.368	0.378	0.071	Ta AmO-y
+0.480	0.322	0.048	H. 39
+0.275	0.280	0.509	Muon nghien cuu menh li can phai but hai quan nicm toi co
+0.216	0.258	0.112	ban sau day：
+0.271	0.237	0.513	（1） Menh tot can phai co van tot, van tot can phai co tinh cach
+0.216	0.213	0.572	tot. Tinh cich ditu khitin hanh vi cia mot nguii, lam nh huing din
+0.216	0.192	0.572	van han. Vi vay menh tst chua chhlc da co so dic,diem quan trong la
+0.216	0.168	0.569	d hanh han hau thien, khong co van tot thi Lam sao phic phan din，
+0.216	0.147	0.572	di 10 sao nhur Thifn Quan, Thien Phic, Thien Tho cing chi uong phi

@@ -1,0 +1,37 @@
+0.152	0.935	0.708	nên đầu cơ. Bởi vi Thất Sát ở cung sự nghiệp, cuộc đời ắt sẽ có một
+0.150	0.913	0.710	lần bị trắc trở nghiêm trọng, nếu đầu cơ thì khó dựng lại cục diện
+0.152	0.892	0.049	mol.
+0.226	0.871	0.637	Thất Sát có Vũ Khúc hoặc Liêm Trinh đồng độ, có Tà Phụ,
+0.150	0.851	0.710	Hữu Bật, Thiên Khôi, Thiên Việt, Tam Thai, Bát Toạ, Thiên Vu, Thiên
+0.148	0.827	0.715	Phúc hội hợp, chủ về quyền uy xuất chúng, theo võ nghiệp có thể
+0.146	0.805	0.715	vinh thân, nếu theo ngành công nghiệp cũng chủ về danh tiếng có
+0.146	0.783	0.263	thể truyền ra nước ngoài.
+0.222	0.762	0.641	Thất Sát không sợ tử sát tinh; nếu có tử sát tinh đồng độ hoặc
+0.144	0.742	0.717	hội chiều, thì chủ về lập nghiệp trong gian khô, nhưng cuộc đời vẫn
+0.142	0.718	0.287	gặp nhiều thị phi, sóng gió.
+0.216	0.696	0.645	Thất Sát có Địa Không, Địa Kiếp đồng độ, thích hợp lập thân
+0.140	0.676	0.618	bằng kĩ thuật, công nghệ, nếu không sẽ bị phá tán, thất bại.
+0.216	0.652	0.647	Phàm Thất Sát thú cung sự nghiệp, bất kể gặp cát tinh hay
+0.138	0.630	0.725	gặp sát tinh, đều không nên theo ngành văn hóa giáo dục, vì mệnh
+0.138	0.607	0.725	tạo giỏi quản lí người dưới quyền, chỉ thích hợp hoạt động trong
+0.138	0.584	0.524	quân đội hay cảnh sát, hoặc lãnh đạo công xưởng.
+0.211	0.541	0.158	(14) Phá Quân
+0.211	0.517	0.651	Phá Quân nhập miếu thủ cung sự nghiệp, thích hợp làm công
+0.133	0.494	0.665	việc quản lí hoặc kinh doanh công xưởng, hoặc theo võ nghiệp.
+0.211	0.472	0.653	Phá Quân nếu có Lộc, Quyền, Khoa hội hợp, là người có quyền
+0.133	0.450	0.627	uy trong võ nghiệp, cổ nhân gọi là "Uy trấn Hoa Di" # 14 * *.
+0.211	0.427	0.653	Phá Quân thủ cung sự nghiệp, không thích hợp kinh doanh,
+0.133	0.405	0.729	nếu không ắt sẽ gặp sóng gió, trắc trở; dù có cát tinh hội hợp, cũng
+0.131	0.382	0.731	lúc thành lúc bại, lên xuống vô thường. Có điều, nếu Phá Quân Hóa
+0.133	0.359	0.727	Lộc, hoặc có Lộc Tồn đồng độ, thì chủ vẽ có tính cương nghị hơn
+0.129	0.336	0.733	người, một lần thất bại là một lần đứng lên; có sao cát hội chiếu thì
+0.131	0.313	0.731	cuối cùng cũng thành tựu; nếu không có sao cát, thì áp lực rất nặng,
+0.129	0.291	0.734	lại gặp Địa Không; Địa Kiếp, thì trong cuộc đời ắt sẽ có một lần vỡ
+0.129	0.269	0.735	nợ, sập tiệm hoặc phá sản. Nếu theo ngành công nghiệp, có thể dựa
+0.129	0.245	0.440	vào sản phẩm mới hoán chuyển nguy cơ.
+0.207	0.223	0.659	Phá Quân thủ cung sự nghiệp, tuyệt đối không được đầu cơ,
+0.127	0.200	0.267	nếu không ắt sẽ thất bại.
+0.207	0.178	0.655	Phá Quân cũng thích hợp ngành giao thông vận tải, gặp Lộc
+0.125	0.153	0.299	Tổn, Thiên Mã thì càng tốt.
+0.476	0.112	0.386	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.123	0.100	0.041	362

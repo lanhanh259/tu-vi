@@ -1,0 +1,63 @@
+0.209	0.938	0.372	Phủ quý song toàn nhân cảnh ngưỡng,
+0.209	0.916	0.374	Nguy nguy hiển nghiệp mãn kiến khôn.
+0.209	0.892	0.123	Dịch nghĩa:
+0.207	0.871	0.378	Cung mệnh gặp đủ sao Phú Tướng,
+0.209	0.848	0.337	Không có sát tinh thân hầu vua,
+0.209	0.828	0.400	Phú quý song toàn người ngưỡng mộ,
+0.209	0.804	0.351	Đức nghiệp lớn lao khắp đất trời.
+0.139	0.758	0.087	HUYNH ĐẸ
+0.275	0.758	0.031	TI
+0.320	0.759	0.053	MỆNH
+0.446	0.759	0.035	NGỌ
+0.505	0.760	0.076	PHỤ MÀU
+0.630	0.761	0.039	MÚI
+0.684	0.761	0.091	PHÚC ĐỨC
+0.791	0.760	0.053	THÂN
+0.142	0.746	0.094	Thiên Cơ bình
+0.322	0.748	0.076	Từ Vi miều
+0.684	0.747	0.101	Phá Quần hăm
+0.144	0.690	0.072	PHU THẺ
+0.261	0.690	0.039	THIN
+0.686	0.690	0.101	DIÊN TRẠCH
+0.780	0.690	0.062	I DAU
+0.142	0.677	0.101	Thất Sát nưng
+0.324	0.640	0.221	Phú Tướng triều viên cách
+0.142	0.621	0.053	TỪ NỮ
+0.261	0.621	0.039	MÃO
+0.324	0.624	0.287	chủ trọng Thiên Tướng ở cung nào
+0.684	0.622	0.091	SỰ NGHIỆP
+0.801	0.621	0.043	TUẤT
+0.142	0.609	0.113	Thải Dương nuêu
+0.684	0.608	0.123	Liêm Trinh vung
+0.144	0.597	0.119	Thiên Lương miếu
+0.684	0.598	0.109	Thiên Phú miếu
+0.140	0.552	0.078	TÀI BẠCH
+0.263	0.553	0.037	DẪN
+0.322	0.552	0.072	TẠT ÁCH
+0.446	0.553	0.035	SỮU
+0.503	0.554	0.076	THIÊN DI
+0.641	0.553	0.025	Ti
+0.684	0.553	0.086	GIAO HỮU
+0.811	0.553	0.035	HOI
+0.142	0.541	0.097	Và Khúc nhân
+0.324	0.541	0.107	Thiên Đồng hăm
+0.503	0.540	0.123	Them Lang vượng
+0.686	0.541	0.092	Thái Ăm miễu
+0.142	0.528	0.121	Thiên Tướng miếu
+0.322	0.527	0.088	Cự Môn hàm
+0.456	0.479	0.070	H.74
+0.207	0.433	0.649	Thiên Phủ là chủ tinh Nam Đầu, cổ nhân gọi là "Ti mệnh
+0.131	0.411	0.723	thượng tướng" a] # L #• (thượng tướng cai quản mệnh lệnh), "Trấn
+0.131	0.389	0.723	quốc chi tinh" 14 < 1 (sao trấn quốc), chuyên giữ kho tiến; Thiên
+0.131	0.367	0.725	Tướng là "ấn tinh" fp 1. (sao ấn), người xưa gọi là "ti tước chi tinh"
+0.136	0.344	0.719	a A <1 (sao cai quản chức tước); cho nên Thiên Tướng và Thiên
+0.131	0.320	0.721	Phủ trở thành một cặp "Thần cai quản tước lộc". Trong Đẩu Số có
+0.131	0.298	0.715	một số sao thường phải gộp lại thành cặp để xem, gọi là "sao đôi"
+0.129	0.275	0.721	"Phủ Tướng" là một cặp sao quan trọng trong số đó. Người xưa nói
+0.129	0.254	0.723	"phùng Phủ khán Tướng" i# #t * ta (gặp Thiên Phủ phải xem Thiên
+0.129	0.230	0.261	Tướng)", chính là ý này.
+0.207	0.208	0.641	Thiên Phủ ở trong 12 cung vốn ít bị lạc hãm, nhưng Thiên
+0.131	0.186	0.719	Phủ của "Phú Tướng triều viên" thì lại không ưa tọa ở bốn cung Ti,
+0.131	0.163	0.719	Hợi, Sửu, Mùi. Đây là do Thiên Tướng lạc hãm ở hai cung Mão, Dậu;
+0.129	0.141	0.719	cho nên Thiên Phủ ở cung Hợi hoặc cung Mùi liên đới hội hợp với
+0.131	0.109	0.230	KHÂM THIÊN GIẤM BÍ CÁP

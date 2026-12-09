@@ -1,0 +1,22 @@
+0.212	0.916	0.573	Inam sinh］ toa thu cung phic dirc cia nguyen cuc, ldc dai vin den
+0.212	0.893	0.573	cung Diu, Litm Trinh Hoa Lic bifn thanh cung quan Ioc cua dai
+0.212	0.872	0.573	vin la chu ve quan Wic, trong dai vin nay at se thang quan titn chirc.
+0.215	0.850	0.569	Nhung neu Liem Trinh tu H6a Loe, bat luan co chi ve quan Ioe hay
+0.215	0.827	0.573	khong, du o cung quan loc cia dai vin, hay & cing quan lic cia luru
+0.216	0.802	0.387	nien, deu khong tha thang quan. （xem hinh 28）
+0.223	0.755	0.048	THIEND
+0.610	0.755	0.078	MUR|TTN
+0.219	0.732	0.089	Pa Quin Outa
+0.747	0.690	0.033	DAU
+0.428	0.648	0.149	Ngui sinh nm Gitp
+0.647	0.655	0.059	DAITVAN
+0.316	0.622	0.037	MAO
+0.743	0.622	0.037	TUAT
+0.480	0.483	0.048	H.28
+0.747	0.438	0.033	mAy
+0.751	0.370	0.030	DAU
+0.424	0.328	0.152	Nguoi sinh ndm Gibp
+0.316	0.303	0.037	MAO
+0.364	0.193	0.112	EYANHANJSEN
+0.518	0.185	0.017	-！
+0.480	0.165	0.045	H.29

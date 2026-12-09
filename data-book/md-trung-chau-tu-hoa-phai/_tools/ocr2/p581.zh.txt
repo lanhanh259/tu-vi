@@ -1,0 +1,37 @@
+0.349	0.916	0.344	Hinh tupng （cung minh）， noi stu thim rhat trong tim hon
+0.308	0.896	0.387	（cung taht ach）， m6 thdrc hinih vi （cung tai bach）， khi the cia hinh vi
+0.308	0.874	0.385	（cung quan l6c） va ding co cia hanih vi （cung phic dir） la cic goe
+0.310	0.852	0.382	a5 ding de dinh gis cie mjt cia cufe doi mft ngubi trong minh
+0.310	0.832	0.385	bin Tir Vi Diu S5. Cung tai bach chi vE mo thirc hianh vi va cach
+0.310	0.806	0.382	kitim tifn muru sinh cia minh tao. N6i ve kitimn tien, gis thiel cung ai
+0.308	0.785	0.385	bach co hung tinh tu tap （ngoai Dia Kitp, Dia Khing）， cung quan loc
+0.310	0.764	0.385	co clt tinh tu thp md cin hinu luc, lh chi wf phuong thde kiti tien
+0.308	0.744	0.385	cia menh tao hoin todn khong binh thuing, nhung khbng phai la
+0.308	0.721	0.385	Khong hop It taay khong hop phisp. Vicke sao cung quan ic lh cha
+0.310	0.700	0.379	vE khi the va khi s5, menh tao se khing vi khic woi thuing tinh mi
+0.310	0.678	0.379	pham phap, ma co the not lh menh tao se cin co vao li tinh md dod
+0.308	0.657	0.187	todn lue theo du6i vifc kitimn tifn
+0.349	0.635	0.346	Chc sao trong cung mfnh duong nhien la truc chinh chi ve
+0.308	0.614	0.385	hinh tuomng va ch tinh cis menh tao. Mft nguoi rit co dis vi xs hoi.
+0.308	0.591	0.385	cung tai bach se co difm bio ing ta rait bill kim tien, dia la Tham
+0.308	0.569	0.385	Lang hay Thien Tuing thi menl: cin cung tie ni chi vE chi xuatl
+0.308	0.545	0.387	tieu xil se co diem bdo o trong tinh trang phong toa, hodc tnong
+0.308	0.524	0.385	hop di stre anih huing din cung vi cung dhin trach cia cung tir na.
+0.310	0.503	0.382	se lh g turong day la ngubl bin xin. Nhur vay ben khing the chil wi）
+0.308	0.483	0.385	tinh chit cia Tham Lang thd menh ma nhin dinh ngubi nay rat biel
+0.308	0.460	0.385	tieu xai tien, khong biet tiet chiE, hoke cho rang ho ham mua slm.Cho
+0.308	0.439	0.385	nen Nic huin githi. phai liy cke sao o trong cung ti nir chi vE mb thic
+0.308	0.416	0.385	chi xuat tieu xai dE luin gilki, cho khing phli mang chc sao trong
+0.308	0.396	0.272	cung menh ra dien gisi mot cach khing gi0i han.
+0.349	0.374	0.344	Nhu cic ban da biet, chi ndi riing vE cic truing hop Tham
+0.308	0.352	0.387	Lang thi menh o cac cung nhu cung Din hoke Thin, cung Thin hojc
+0.308	0.332	0.385	Tuat, hay cung Ti hobe Ngo thi Tinh phi- cia no di hoin toin
+0.308	0.308	0.385	khkc nhau. Tham Lang khong bi cke sao khke the ding pha hoal.
+0.308	0.288	0.385	hole Tham Lang c6 Lie Ton hoic Dia Khing, Dia Kitp ding cung.
+0.308	0.264	0.385	no nhat dinih se khiong tieu xii tifn loan xa kifu mit kifm sodt: lic
+0.308	0.244	0.385	xem xet them cung tir niz, ban se co thim thing tin vE thai do tieu xai
+0.308	0.222	0.149	tien thuc su aia menh tao.
+0.346	0.199	0.346	Lay Kinh Duong Lam vi du. chc ban se hitu ro hon, cing mit
+0.308	0.178	0.385	sao mi o cung khac nhau se sinh ra hifn tunyng khac nhau. Lic Kinl
+0.308	0.157	0.385	Duong o cung tai bach, chi ve mnfnih tzo co thef manh trong lic "giao
+0.667	0.108	0.021	587

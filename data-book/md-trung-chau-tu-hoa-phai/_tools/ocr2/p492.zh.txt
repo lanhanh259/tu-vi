@@ -1,0 +1,36 @@
+0.308	0.919	0.387	hay bio thi nhing gi dang co, duong nihien con co quan he mjt thiet
+0.308	0.899	0.118	voi cic nihin t5 khic，
+0.351	0.875	0.344	C6 phi not： “Lic Ton o cung no boc, du lam quan cing bon
+0.308	0.855	0.387	ba”（標开居奴馍，眼有官也奔恥 LAe Tin ce ns bl, ting hiru guan d
+0.308	0.833	0.103	bon tri）. la tai sao？
+0.349	0.811	0.346	Vi Loc Ton o cung no boe at Kinh Duong, Di La se xung
+0.308	0.791	0.387	chitu cung minh, rat de hinh thinh tinh trang "no" manh ma *chi"
+0.305	0.769	0.390	yetu. Ntu difu kifn khong wk, ve bitn thinh “bc no hitip chi; tuy
+0.308	0.749	0.387	Loe Ton co thi che hbs gidi nguy nan, nhung phhi xem difu kitn cia
+0.308	0.726	0.238	no. co lic phan tbc dung, vi viy ma bat koa.
+0.349	0.704	0.346	Thir d5i goe nhin khic dE tim hifu viin dE nay. Nhu ds thust
+0.308	0.684	0.387	trong tiEt “Thiet ke b5 cuc that tinh nguyin thay va thuyet cung
+0.308	0.663	0.387	thiin dia nhin'， Loc TSn o cung Din lh "nhan'， cung Din lh aat Tu
+0.305	0.643	0.387	Mi. Ih chi vE bon ba vat vi, dich mi. Tuy Lie Tin chi vE tai I0c, l0c
+0.308	0.618	0.385	Jn, nhung roi vho cung "nhin" nin phai dua vao sic lm lung vat va
+0.308	0.599	0.382	cia bin thin moi c6 duoc; hubng h5 con c6 Kinh Duong, Di La gisp
+0.305	0.576	0.221	cung, xem ra cang tang them kho nhoc
+0.346	0.554	0.346	VE phuong difn dic tinh cia LAe TSn va tinh hinh no bay vio
+0.305	0.530	0.056	cac cung：
+0.349	0.488	0.141	（1） DIc tinh cia Loe T6e：
+0.349	0.468	0.344	Ti Vi Dfie Sf todr thur ndt： "Le TOn Lh &m th6, lh sao thGr ba
+0.305	0.443	0.387	cin Bac Dlu, cai quin chirc tube quy hitn nim gitr tuoi tho.* Loc
+0.305	0.423	0.387	TGn con co tin lh Thien LAk, la chi vE tai lfc, Mfe an, chic tubc, phic
+0.305	0.401	0.026	tho
+0.349	0.379	0.344	Tinh Vien iufn not： "Din La cung thofe mfx, la lic tam duong
+0.305	0.359	0.385	gino thsi, thio mfe niy mSm.- Dbi Thanh, nitn hitu Gia Khanh，
+0.305	0.335	0.387	Truong Thusin Chitiu 張绝照 noi： "Khi Trubng Sinh, ding thien can
+0.305	0.311	0.387	Ia ding Gin day nguoi ta khing phin bift im durong, deu Liy ngi
+0.305	0.291	0.387	hanh Tu Truong Sinh di thuin, mi khing biet thap nhi thin wuat
+0.308	0.268	0.385	Limn Quan la "Nhat dhi Lo Thin'. Cho nin Gihp mbc Tnuing Sinh o
+0.305	0.247	0.387	Hoi, tih Hoi di thufn din Dfn, lh Lim Quan vay. At mfe Truimg
+0.305	0.224	0.387	Sinh d Nge. tir Ngo di nghich din Mbo, cing la Lam Quan. Neu vin
+0.308	0.204	0.385	dung Truring Sinh hon logn thi Lim Quan khing dinh daing Giin Li
+0.305	0.184	0.115	Ton, rat la sai lim."
+0.349	0.163	0.341	*Nhit chi Lie Thin' ndi & trin chinh la Lie Tin Can Giap
+0.492	0.120	0.197	TRIING CHLAE TI NI DAU SO-TU HOA PHAI

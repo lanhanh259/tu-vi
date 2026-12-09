@@ -1,0 +1,34 @@
+0.216	0.920	0.290	7.8.LUAN VE CUNG PHI HOA
+0.275	0.875	0.283	7.8.1. Y trgg cia cung phi h6a
+0.271	0.832	0.520	Ti hoa Inim sinh］ chi ve thue chat, cung minh phi hoa la
+0.216	0.808	0.576	chi ve hanh vi. Vidu nhur cung menh cia nguyen cyc phi H6a Khoa
+0.212	0.785	0.580	nhap cung tai bach, chi ve nhan Ianh tfen, thudc ve loai tien do na
+0.208	0.762	0.584	Iuc lam vifc ma co. Neu cung menh cia nguyin cuc co Thien Ding
+0.212	0.742	0.580	tur Hoa Ki toa thi, chi vt menh cach cubc doi khs xiu, nhumg chiu
+0.212	0.718	0.580	b6 thi, ma khong chiu nhan an tinh cia nguoi khdc, vi Thien Bing la
+0.216	0.697	0.576	"phic tinh"， tur H6a Ki thi mat phic. Tu hoa la vin de ch tinh cia
+0.212	0.675	0.580	bin thin khithn nhur vay. Dudi diy la mot s6 y tuong lic cung phi
+0.212	0.653	0.048	hoa：
+0.279	0.628	0.502	（1） Cac cung minh, di, ti, dien Ih cung ti chinh, tie cungy
+0.223	0.610	0.558	Iich ma: Phim cung menh d chc cung tr chinh Din Than Ti Hoi, I
+0.212	0.585	0.580	"dich mi". Cung minh phi Hoa Ki nhip cung tir chinh （menh, di, ti，
+0.212	0.563	0.580	dien） Ii co tinh dich mi, khing ua o nhi, thich bomn ba. Do cung ti
+0.212	0.543	0.528	nir lh cung vithien di ciacung dien trach, tic d bon ngotinha.
+0.271	0.518	0.520	（2） Cung tir nir phi Hoa Ki nhap cung thien di va xung cung
+0.212	0.497	0.580	menb: Biu thi con chi khong chiu o nhi, ua chey rong ben ngoit: do
+0.212	0.472	0.580	cung thien di lh cung vi tir na cua cung ti na, cung minh Ia cung wi
+0.212	0.452	0.227	dien trach cua cung tir no.
+0.275	0.428	0.517	（3） Cung menh phi Hoa Ki nhip cung thien di: Day goi la “Ki
+0.216	0.407	0.576	xudt"； Hoa Loc nhap dsi cung goi la "Lo xuit"； Hoa Quyitn rhsp
+0.223	0.383	0.561	16i cune goi lh "Quyien xusr; Hon Khoa nhap dsi cune 8oi l
+0.223	0.363	0.561	Khoa xusr. Cung menh phi hoa nhap cung thien dl, deu khing
+0.216	0.340	0.572	xung cung menh, cang Khong chittu cung menh, vi deu xumt di, ngooi
+0.216	0.318	0.572	trir truing hop khong phai doi cung, ma co tu hoa ［nim sinh］ hoic
+0.219	0.298	0.569	tu hoa, neu khong deu la h6a xust, chi ve phai di noi khac, d tha
+0.216	0.272	0.067	huong-
+0.279	0.252	0.506	（4） Cung mfnh phi Hoa Ki nhap cung phic dic: Cung mfni
+0.223	0.232	0.561	shi Hoa Ki nhap cung phic dirc （cung chi ve khuynh hubng tieu xid
+0.212	0.208	0.580	tien）， mlu nguoi nay rst biet tieu xai ten, thien ning huing thu：
+0.212	0.185	0.580	nhung ngubi co cung menh phi Hoa Ki nhap cung phic dirc lei
+0.216	0.165	0.572	khong c6 tien de huong thu, chi co it tfen de tieu xai ift vit ma thoi.
+0.494	0.115	0.294	TRUNG CHAt: Tiy DAuSO-TmoA PHA

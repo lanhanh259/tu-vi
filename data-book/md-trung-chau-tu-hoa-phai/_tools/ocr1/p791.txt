@@ -1,0 +1,40 @@
+0.212	0.918	0.454	hoạch; e rằng không liên quan nhiêu với bất động sản.
+0.271	0.898	0.048	Hỏi:
+0.271	0.873	0.524	Mệnh tạo đúng là đi xa để kiếm tiên, làm công việc quản li |
+0.212	0.848	0.580	cho một công ti tư nhân. Cung nô bộc là cung vị chúng sinh, dùng
+0.208	0.828	0.584	cung nô bộc để xem về cấp trên sao? Tôi nghĩ là dùng để xem về
+0.212	0.807	0.342	thuộc hạ chứ? Không biết cái nào dúng?
+0.271	0.787	0.074	Trả lời:
+0.268	0.762	0.524	Hai điều nói trên đều đúng. nếu không. tại sao gọi là cung vị
+0.208	0.738	0.115	chúng sinh?
+0.212	0.698	0.357	11.5. NAM MỆNH SINH NĂM ẤT MÃO
+0.212	0.673	0.171	Tài vận không tốt?
+0.275	0.628	0.286	Mệnh bản như sau: (Xem hình 65)
+0.271	0.607	0.520	Cung thiên di có Thiên Đông. Thái Âm Hóa Ki [năm sinh] lại
+0.212	0.585	0.580	tự Hóa Quyền, là "cách" đi xa. lai nhân cung của mệnh tạo ở cung
+0.212	0.562	0.580	điên trạch; cung điên trạch chủ về gia đình, gia vận, "kho tiên", phí
+0.212	0.537	0.580	Hóa Kị nhập cung thiên di và xung cung mệnh, là khá vô duyên với
+0.212	0.515	0.580	gia đình, ứng lúc nhỏ đã rời xa gia đình, cũng khó được gia đình
+0.212	0.493	0.580	chiếu cố che chó; ngoài ra, "kho tiên" phí Hóa Kị xung cung mệnh, e
+0.212	0.472	0.242	rằng tài vận cũng không tốt.
+0.338	0.430	0.071	" Nia d)
+0.420	0.435	0.149	NHÂM NOO PHỤ MAU
+0.617	0.430	0.164	MOR PAEDVC THUM
+0.368	0.412	0.048	Tita Hied
+0.216	0.395	0.063	Vie Xung
+0.219	0.355	0.045	PHIL TH
+0.320	0.353	0.033	THIN
+0.223	0.343	0.059	hafair
+0.227	0.330	0.089	we lue Der
+0.651	0.318	0.052	Van Khie
+0.216	0.305	0.063	Kid Disey
+0.216	0.275	0.041	TENE
+0.323	0.277	0.033	SACH
+0.747	0.277	0.037	TUAT
+0.219	0.263	0.067	Share Tuees
+0.327	0.212	0.093	DẢN | TAT ACH
+0.472	0.212	0.097	SƯU THIỂN DI
+0.636	0.212	0.056	1 NỖ BỘ
+0.364	0.165	0.037	Ha R
+0.483	0.132	0.045	H.65
+0.216	0.088	0.030	792

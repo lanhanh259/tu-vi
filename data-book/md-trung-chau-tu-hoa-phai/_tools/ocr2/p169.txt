@@ -1,0 +1,34 @@
+0.313	0.919	0.379	đêu biết ít nhiêu, ưa thích nghệ thuật, còn rất đa tình đa cảm. Bãt
+0.310	0.899	0.382	luận thỏi quen vệ sinh của họ như thế nào, nhưng chí ít thì biểu hiện
+0.313	0.875	0.379	bẽ ngoài của họ trông rất sạch sẽ. Họ không thích bạn tùy tiện lục lọi
+0.313	0.854	0.379	đô của họ, hay đò xét chuyện riêng tu của họ họ có tính cách rất mẫn
+0.313	0.833	0.379	cảm, dễ bị cảm xúc điều khiên. Nếu Thái Âm miếu, vượng thì còn
+0.310	0.811	0.382	được, có thế dẹp bò "cái tôi", tỉnh tinh khá khoáng đạt, lạc quan; nếu
+0.310	0.790	0.336	Thái Ảm lạc hãm thì sẽ khó cưỡng lại sự dụ dỗ của tinh cảm.
+0.351	0.746	0.218	Nữ mệnh cung phu thẻ có Tham Lang:
+0.351	0.726	0.341	"Một nửa kia" của bạn rất có thể là một người đàn ông điến
+0.310	0.702	0.382	trai, có phong độ, cử chỉ phong nhã, cách ẫn mặc hợp thời thượng.
+0.310	0.682	0.382	lời nói hoa mĩ, lúc nói chuyện không chừng còn đệm vài từ tiếng anh
+0.310	0.660	0.379	hay tiếng Pháp, họ có thế đề dành nhiêu thời gian để ngồi với bạn
+0.310	0.640	0.379	cùng ngâm sao trời; lúc trải tim của bạn thốn thức, họ sẽ thơ tình của
+0.310	0.616	0.382	Baudelaire cho bạn nghe, họ đúng là người tỉnh tuyệt với, có điêu họ
+0.310	0.596	0.382	cũng có thế lằng mạn như vậy với nhiêu người, tốt nhất là bạn nên.
+0.310	0.574	0.385	mắt nhấm mắt mò, nếu không, có thế bạn sẽ có nhiều đêm thức trắng
+0.310	0.551	0.382	không ngù! (Xin xem thêm mục Kiếu tình yêu để có người thứ ba xen
+0.349	0.485	0.205	Nữ mệnh cung phu thê có Cự Môn:
+0.349	0.465	0.344	"Một nửa kia" của bạn có thể là người cố chấp, có thỏi quen
+0.310	0.441	0.382	độc lai độc văng, cũng cực kì chủ trọng sự riêng tư cá nhân. Tuy
+0.310	0.419	0.382	trông họ giống như chẳng phản ứng gì, nhưng đâu óc của họ rất tinh
+0.308	0.397	0.382	táo, năng lực quan sát rất tốt, lời nói khá sắc bến và thăng thần, vị.
+0.310	0.375	0.382	vậy dể xúc phạm hay làm phiên lòng người khác bình thường không
+0.308	0.355	0.385	hành động thì thôi, nhưng một khi đã ra tay thì mọi người phải kinh
+0.308	0.333	0.385	ngọc. Ưu điểm của Cự Môn chính là chịu đựng bên bì, rất quan tâm
+0.310	0.311	0.385	đến người nhà của mình. Bạn chọn người nây. làm bạn đòi không
+0.308	0.291	0.387	phải là sai lãm, nhưng trước khi họ phát đạt, bạn sẽ phải lấy đầng
+0.310	0.269	0.382	làm ngọt, họ còn có một số tinh xấu như cô độc và tự đánh giá cac vẽ
+0.310	0.246	0.382	mình, bạn đừng bao giờ vô tinh làm tốn thương lòng tự tôn của họ.
+0.308	0.226	0.123	vì họ sẽ nhỏ suốt đời.
+0.349	0.178	0.231	Nữ mệnh cung phu thẻ có Thiên Tưởng
+0.351	0.158	0.341	"Một nửa kia" của bạn đây tinh thân nghĩa hiệp, ưa can thiệp
+0.308	0.116	0.077	THIÊN CƠ LUẬN
+0.667	0.109	0.021	169

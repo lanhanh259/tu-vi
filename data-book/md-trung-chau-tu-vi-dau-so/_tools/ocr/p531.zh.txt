@@ -1,0 +1,45 @@
+0.456	0.939	0.080	H. 179
+0.207	0.898	0.144	- Dich nghia：
+0.209	0.874	0.435	Thien D6ng gip sao cAt, chi ve song tho.
+0.205	0.852	0.121	•Chigiti：
+0.207	0.829	0.655	Truong hop Bip Loc T6n la tat nhat; gep Van Xuong, Vin
+0.133	0.807	0.423	Khic thi chura chdc. （Xem hinh 178, 179）
+0.135	0.765	0.086	HUYNH 鸣
+0.287	0.765	0.087	TIMENH
+0.454	0.766	0.125	NOO PHU MAU
+0.639	0.766	0.132	MUPHGc DUc
+0.809	0.767	0.049	TIAN
+0.133	0.752	0.091	Teviwpg
+0.320	0.753	0.080	Kinh Duog
+0.133	0.696	0.076	msu Tit
+0.267	0.694	0.230	THI Nguol sinh n&m Blnh
+0.684	0.696	0.103	DIEN TRACH
+0.815	0.695	0.045	DAL！
+0.136	0.684	0.101	Tila Ceaids
+0.690	0.682	0.090	Phd QuBnhdm
+0.688	0.672	0.103	Litm Triah bink
+0.447	0.647	0.101	Chinh chch
+0.135	0.626	0.056	TO NOT
+0.257	0.626	0.053	MAO
+0.684	0.626	0.091	SVNGHIEP
+0.813	0.626	0.047	TUAT
+0.136	0.615	0.119	ThHa Tekag Admw
+0.131	0.556	0.084	TAI BACH
+0.269	0.557	0.047	DAN
+0.310	0.557	0.084	TAT ACH
+0.454	0.558	0.125	SUUTHIEN DI
+0.657	0.557	0.116	TIGIADONI
+0.821	0.555	0.037	HOI
+0.138	0.543	0.117	Th Darwag vwps
+0.318	0.545	0.101	va Kaermidu
+0.501	0.544	0.160	Thifa Dbng vuromR （1.0c）
+0.684	0.544	0.117	Thiln Phd mnoR
+0.137	0.532	0.088	Ce Mfm mids
+0.318	0.532	0.117	Tham Langmidw
+0.501	0.534	0.099	Thai Am midu
+0.454	0.481	0.082	H. 180
+0.203	0.437	0.165	-Nguyln van：
+0.209	0.417	0.357	天同早陀屬年位，两成人俱御边睡，
+0.207	0.394	0.653	Thien Bong Dueong Di cue Ngo w, Blreh Mfu nhdn trah nge ben crong.
+0.476	0.358	0.390	TRUNG CHAU TU VI BAUaO-TAM HOP PHAI
+0.123	0.346	0.043	534

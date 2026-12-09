@@ -1,0 +1,36 @@
+0.308	0.918	0.387	minh ban. Lay cung phu the lam vidu, di mang chc sao van nha diu
+0.305	0.896	0.387	dang dft vao trong cung phu tihe, nhung chil cin co hai trong s6 Kinh
+0.308	0.874	0.385	Duong, Bi La, Hoa Tinh, hay Linh Tinh ding cung, va Hoa Quyin
+0.305	0.852	0.387	hay H6a Ki thi du ngubi phoi ngiu co thanh tuu, cing co the tao
+0.308	0.832	0.385	thanh phi cuc aia hin nhin mir di nhe nhit cing lh thuong hay
+0.305	0.810	0.128	cai vi, khong hos hop！
+0.349	0.788	0.123	Phuong phap cai vin：
+0.346	0.766	0.346	• Ldic con dang chon lua doi turyng tinh yiu, ciin phai cin thin
+0.305	0.746	0.387	quan sht trudc thai do vh tinh khd cis "ngubi iy,xem day lh difu
+0.305	0.726	0.387	kifn hing diu de can nihkc, khing duoc vi thin phin, dia vi cia
+0.308	0.702	0.385	“ngubi ay" mi y loan tinh mne, vi he nhiin Lh phin noi tai nay sing
+0.308	0.680	0.385	voi ph.iin noi tai khdc, con bifu hifn bf ngoli chi ding khich sfo voi
+0.305	0.658	0.074	nguii ngoli
+0.346	0.636	0.346	• Ntu phit gifc "nguol ay b cim xic difu khitn thai qus，
+0.308	0.616	0.385	hofe thuing hay mat kifm sodt tinh khl. dimg bao gib nghi rang tinh
+0.305	0.594	0.387	yeu cia minh ai sie clm hda ho. Mft ngubl co the tiy tien clli val
+0.305	0.571	0.387	voi nguii khdc, thi sau khi kat hon di tuvng cll va nhat dinh se la
+0.305	0.552	0.387	nguoh phoi ngiu cia ho. DE trinh tinh trang phii chl vi iim T suot
+0.308	0.529	0.385	cufc doi thi trude khi ket hdn cin phli c6 l ari, binh tim tinh khi，
+0.305	0.507	0.387	dimg bao gib bit mdt minh Ial, mi quing cho ring tinh uong bubng
+0.308	0.485	0.385	tur nhilen cia “ngubi ay rat d& thoong, co the tkp nhin durgs, v. sau
+0.308	0.461	0.385	khi ket hin, thoi gian thiy hoa trong suong mi khong nhieu, vi viy
+0.305	0.439	0.387	nen chon Iura doi tuong ket hon co tinh khi eok va co su tu duing t6k
+0.305	0.419	0.162	moi la hinh ding sing suoe
+0.346	0.397	0.346	• Vo chong chi va rhou nhat dinh lh mge ben xult chifeu con
+0.308	0.375	0.385	mft ben titfp chitu; mot ben giy hin, khitu khich, con mot ben thi
+0.308	0.355	0.387	khong kiem che duos, nfu hai ben king va cham niau thi da khong
+0.308	0.332	0.385	in io nho loan. Neu ban da kit hon, khing thay dsi nbi ngubi bgn
+0.308	0.308	0.385	doi cis minh, thi hay thay doi bin thin, tu duing tinh tinh, xemn
+0.308	0.288	0.344	nguabi ban doi la B5 Tit din de dbo huyimn minh, hoa do minhl
+0.349	0.246	0.326	Cung phu the vo chinh difu, o6 Hoa Tinh hay Linh Tinh：
+0.349	0.224	0.346	Gia thiet cung minh bat lujn la chinh tinh doc tpa hay la 5o
+0.308	0.200	0.385	hop song tinh, trong s6 d6 co mjt sao Hba Lis, H6a Quyin, H6a
+0.308	0.180	0.385	Khoa, hay Hoa Ki: con cung phu the vo chinh difu, nhumg lai c6 Hba
+0.308	0.160	0.385	Tinh holc Linh Tinh, la chia vE menh tao se c6 mbt mbi tinh trbc trd
+0.667	0.111	0.023	777

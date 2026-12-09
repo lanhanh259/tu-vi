@@ -1,0 +1,230 @@
+nguon_la_so: "tuvi.vn (https://tuvi.vn) - Lá số #61108"
+ghi_chu_ky_hieu: >-
+  Độ sáng theo chú giải cuối ảnh: M=Miếu, V=Vượng, Đ=Đắc, B=Bình hòa, H=Hãm.
+  Màu chữ theo ngũ hành (chú giải: xám=Kim, xanh lá=Mộc, đen=Thủy, đỏ=Hỏa, cam=Thổ) - không chép màu.
+  Dấu +/- trước tên chính tinh và trước hành của cung giữ nguyên trong ten_goc / nhan_khac.
+  Sao có tiền tố "L." là sao lưu (năm xem Bính Ngọ 2026), chép vào phu_tinh_khac, không tính là sao gốc.
+  Sao có tiền tố "ĐV." là sao lưu đại vận, chép vào sao_dai_van.
+  Mỗi cung có nhãn "Th.x" (góc trên phải), "ĐV.xxx" (góc dưới trái), "LN.xxx" (góc dưới phải) - chép vào nhan_khac.
+thong_tin:
+  ho_ten: "h-dan"                  # trên ảnh ghi "h"; người dùng chọn ghi "h-dan"
+  gioi_tinh: "Nữ"
+  am_duong: "Dương Nữ"
+  ngay_sinh_duong: "25/9/1998"      # ảnh ghi "Tháng: 9 (8)", "Ngày: 25 (5)" - đã xác nhận
+  ngay_sinh_am: "5/8/1998"          # ngày Ất Hợi, tháng Tân Dậu, năm Mậu Dần
+  gio_sinh: "3 giờ 30 phút - Mậu Dần"
+  nam_can_chi: "Mậu Dần"
+  ban_menh: "Thành Đầu Thổ"
+  cuc: "Hỏa Lục Cục"
+  menh_chu: "Lộc Tồn"
+  than_chu: "Thiên Lương"
+  than_cu: "Quan Lộc"
+  tuan: ["Thân", "Dậu"]
+  triet: ["Tý", "Sửu"]
+  khac:
+    can_chi_thang: "Tân Dậu"
+    can_chi_ngay: "Ất Hợi"
+    can_chi_gio: "Mậu Dần"
+    nam_xem: "Bính Ngọ (2026), 29 tuổi"
+    quan_he_cuc_menh: "Cục Hỏa sinh Mệnh Thổ"
+    can_luong: "4 lượng 5 chỉ"
+    lai_nhan_cung: "Huynh Đệ"
+cung:
+  - ten: "Nô Bộc"
+    dia_chi: "Tý"
+    dai_van: 76
+    chinh_tinh:
+      - { sao: "Thiên Cơ", ten_goc: "-THIÊN CƠ", do_sang: "Đ" }
+    tu_hoa: ["Hóa Kỵ"]
+    cat_tinh: []
+    sat_tinh: []
+    phu_tinh_khac: ["Tấu Thư", "Điếu Khách", "Thiên Thương", "L.Hóa Quyền", "L.Thiên Khốc", "L.Thiên Hư"]
+    phi_hoa: { hoa_loc: "Phu Thê", hoa_quyen: "Thiên Di", hoa_khoa: "Phúc Đức", hoa_ky: "Điền Trạch" }
+    tu_hoa_cung: null
+    sao_dai_van: ["ĐV. H Khoa"]
+    trang_sinh: "Quan Đới"
+    nhan_khac: { can_cung: "G.Tý", hanh_cung: "+Thuỷ", thang: "Th.6", dv: "ĐV.TẬT", ln: "LN.PHỤ" }
+
+  - ten: "Thiên Di"
+    dia_chi: "Sửu"
+    dai_van: 66
+    chinh_tinh:
+      - { sao: "Phá Quân", ten_goc: "-PHÁ QUÂN", do_sang: "V" }
+      - { sao: "Tử Vi", ten_goc: "+TỬ VI", do_sang: "Đ" }
+    tu_hoa: []
+    cat_tinh: ["Thiên Khôi"]
+    sat_tinh: ["Địa Kiếp"]
+    phu_tinh_khac: ["Quốc Ấn", "Hồng Loan", "Thiên Thọ", "Quả Tú", "Trực Phù", "Tướng Quân"]
+    phi_hoa: { hoa_loc: "Nô Bộc", hoa_quyen: "Phụ Mẫu", hoa_khoa: null, hoa_ky: "Tử Tức" }
+    tu_hoa_cung: "Hóa Khoa"
+    sao_dai_van: []
+    trang_sinh: "Mộc Dục"
+    nhan_khac: { can_cung: "Ấ.Sửu", hanh_cung: "-Thổ", thang: "Th.7", dv: "ĐV.TÀI", ln: "LN.PHÚC" }
+
+  - ten: "Tật Ách"
+    dia_chi: "Dần"
+    dai_van: 56
+    chinh_tinh: []
+    tu_hoa: []
+    cat_tinh: []
+    sat_tinh: []
+    phu_tinh_khac: ["Địa Giải", "Thái Tuế", "Tiểu Hao", "Thiên Sứ", "L.Bạch Hổ"]
+    phi_hoa: { hoa_loc: "Phu Thê", hoa_quyen: "Thiên Di", hoa_khoa: "Phúc Đức", hoa_ky: "Điền Trạch" }
+    tu_hoa_cung: null
+    sao_dai_van: []
+    trang_sinh: "Tràng Sinh"
+    nhan_khac: { can_cung: "G.Dần", hanh_cung: "+Mộc", thang: "Th.8", dv: "ĐV.TỬ", ln: "LN.ĐIỀN" }
+
+  - ten: "Tài Bạch"
+    dia_chi: "Mão"
+    dai_van: 46
+    chinh_tinh:
+      - { sao: "Thiên Phủ", ten_goc: "-THIÊN PHỦ", do_sang: "B" }
+    tu_hoa: ["Hóa Khoa"]
+    cat_tinh: ["Hữu Bật"]
+    sat_tinh: []
+    phu_tinh_khac: ["Thiên Giải", "Thiên Phúc", "Thiên Quan", "Đào Hoa", "Thiếu Dương", "Thanh Long", "Thiên Quý", "Tam Thai", "Thiên Không", "L.Đào Hoa", "L.Thiên Đức"]
+    phi_hoa: { hoa_loc: "Nô Bộc", hoa_quyen: "Phụ Mẫu", hoa_khoa: "Thiên Di", hoa_ky: "Tử Tức" }
+    tu_hoa_cung: null
+    sao_dai_van: []
+    trang_sinh: "Dưỡng"
+    nhan_khac: { can_cung: "Ấ.Mão", hanh_cung: "-Mộc", thang: "Th.9", dv: "ĐV.PHỐI", ln: "LN.QUAN" }
+
+  - ten: "Tử Tức"
+    dia_chi: "Thìn"
+    dai_van: 36
+    chinh_tinh:
+      - { sao: "Thái Âm", ten_goc: "-THÁI ÂM", do_sang: "H" }
+    tu_hoa: ["Hóa Quyền"]
+    cat_tinh: []
+    sat_tinh: ["Đà La (Đ)"]
+    phu_tinh_khac: ["Phong Cáo", "Lực Sỹ", "Thiên Hình (H)", "Thiên Khốc (H)", "Tang Môn", "Thiên La"]
+    phi_hoa: { hoa_loc: "Phụ Mẫu", hoa_quyen: "Nô Bộc", hoa_khoa: "Phụ Mẫu", hoa_ky: "Phu Thê" }
+    tu_hoa_cung: null
+    sao_dai_van: ["ĐV. H Lộc"]
+    trang_sinh: "Thai"
+    nhan_khac: { can_cung: "B.Thìn", hanh_cung: "+Thổ", thang: "Th.10", dv: "ĐV.HUYNH", ln: "LN.NÔ" }
+
+  - ten: "Phu Thê"
+    dia_chi: "Tỵ"
+    dai_van: 26
+    chinh_tinh:
+      - { sao: "Tham Lang", ten_goc: "-THAM LANG", do_sang: "H" }
+      - { sao: "Liêm Trinh", ten_goc: "-LIÊM TRINH", do_sang: "H" }
+    tu_hoa: ["Hóa Lộc"]
+    cat_tinh: ["Lộc Tồn"]
+    sat_tinh: ["Linh Tinh (Đ)"]
+    phu_tinh_khac: ["Thiếu Âm", "Bác Sỹ", "Lưu Hà", "Cô Thần", "L.Lộc Tồn", "L.Hóa Kỵ"]
+    phi_hoa: { hoa_loc: "Tử Tức", hoa_quyen: "Phụ Mẫu", hoa_khoa: "Nô Bộc", hoa_ky: "Huynh Đệ" }
+    tu_hoa_cung: null
+    sao_dai_van: ["ĐV. Đà La"]
+    trang_sinh: "Tuyệt"
+    nhan_khac: { can_cung: "Đ.Tỵ", hanh_cung: "-Hoả", thang: "Th.11", dv: "ĐV.MỆNH", ln: "LN.DI" }
+
+  - ten: "Huynh Đệ"
+    dia_chi: "Ngọ"
+    dai_van: 16
+    chinh_tinh:
+      - { sao: "Cự Môn", ten_goc: "-CỰ MÔN", do_sang: "V" }
+    tu_hoa: []
+    cat_tinh: ["Văn Khúc (H)"]
+    sat_tinh: ["Kình Dương (H)"]
+    phu_tinh_khac: ["Thiên Trù", "Long Trì", "Quan Phù", "Quan Phủ", "L.Văn Khúc", "L.Thái Tuế", "L.Kình Dương"]
+    phi_hoa: { hoa_loc: "Phu Thê", hoa_quyen: "Tử Tức", hoa_khoa: "Tài Bạch", hoa_ky: "Nô Bộc" }
+    tu_hoa_cung: null
+    sao_dai_van: ["ĐV. Lộc Tồn", "ĐV. H Kỵ"]
+    trang_sinh: "Mộ"
+    nhan_khac: { can_cung: "M.Ngọ", hanh_cung: "+Hoả", thang: "Th.12", dv: "ĐV.PHỤ", ln: "LN.TẬT" }
+
+  - ten: "Mệnh"
+    dia_chi: "Mùi"
+    dai_van: 6
+    chinh_tinh:
+      - { sao: "Thiên Tướng", ten_goc: "+THIÊN TƯỚNG", do_sang: "Đ" }
+    tu_hoa: []
+    cat_tinh: ["Thiên Việt"]
+    sat_tinh: []
+    phu_tinh_khac: ["Thiên Hỉ", "Nguyệt Đức", "Tử Phù", "Phục Binh"]
+    phi_hoa: { hoa_loc: "Phúc Đức", hoa_quyen: "Phu Thê", hoa_khoa: "Phụ Mẫu", hoa_ky: "Huynh Đệ" }
+    tu_hoa_cung: null
+    sao_dai_van: ["ĐV. K Dương"]
+    trang_sinh: "Tử"
+    nhan_khac: { can_cung: "K.Mùi", hanh_cung: "-Thổ", thang: "Th.1", dv: "ĐV.PHÚC", ln: "LN.TÀI" }
+
+  - ten: "Phụ Mẫu"
+    dia_chi: "Thân"
+    dai_van: 116
+    chinh_tinh:
+      - { sao: "Thiên Đồng", ten_goc: "+THIÊN ĐỒNG", do_sang: "M" }
+      - { sao: "Thiên Lương", ten_goc: "+THIÊN LƯƠNG", do_sang: "V" }
+    tu_hoa: []
+    cat_tinh: ["Văn Xương (H)", "Thiên Mã (H)"]
+    sat_tinh: []
+    phu_tinh_khac: ["Thai Phụ", "Thiên Y", "Văn Tinh", "Giải Thần", "Phượng Các", "Thiên Diêu (H)", "Thiên Hư (Đ)", "Tuế Phá", "Đại Hao", "L.Văn Xương", "L.Thiên Mã", "L.Tang Môn", "L.Hóa Lộc", "L.Hóa Khoa"]
+    phi_hoa: { hoa_loc: "Điền Trạch", hoa_quyen: "Phúc Đức", hoa_khoa: "Tử Tức", hoa_ky: null }
+    tu_hoa_cung: "Hóa Kỵ"
+    sao_dai_van: ["ĐV. H Quyền"]
+    trang_sinh: "Bệnh"
+    nhan_khac: { can_cung: "C.Thân", hanh_cung: "+Kim", thang: "Th.2", dv: "ĐV.ĐIỀN", ln: "LN.TỬ" }
+
+  - ten: "Phúc Đức"
+    dia_chi: "Dậu"
+    dai_van: 106
+    chinh_tinh:
+      - { sao: "Thất Sát", ten_goc: "+THẤT SÁT", do_sang: "H" }
+      - { sao: "Vũ Khúc", ten_goc: "-VŨ KHÚC", do_sang: "Đ" }
+    tu_hoa: []
+    cat_tinh: []
+    sat_tinh: ["Địa Không (H)"]
+    phu_tinh_khac: ["Long Đức", "Thiên Tài", "Phá Toái", "Bệnh Phù", "Đẩu Quân", "L.Hồng Loan", "L.Thiên Việt", "L.Long Đức"]
+    phi_hoa: { hoa_loc: "Huynh Đệ", hoa_quyen: "Điền Trạch", hoa_khoa: "Huynh Đệ", hoa_ky: "Phụ Mẫu" }
+    tu_hoa_cung: null
+    sao_dai_van: ["ĐV. T Việt"]
+    trang_sinh: "Suy"
+    nhan_khac: { can_cung: "T.Dậu", hanh_cung: "-Kim", thang: "Th.3", dv: "ĐV.QUAN", ln: "LN.PHỐI" }
+
+  - ten: "Điền Trạch"
+    dia_chi: "Tuất"
+    dai_van: 96
+    chinh_tinh:
+      - { sao: "Thái Dương", ten_goc: "+THÁI DƯƠNG", do_sang: "H" }
+    tu_hoa: []
+    cat_tinh: []
+    sat_tinh: []
+    phu_tinh_khac: ["Đường Phù", "Hoa Cái", "Hỷ Thần", "Bạch Hổ", "Địa Võng"]
+    phi_hoa: { hoa_loc: "Phụ Mẫu", hoa_quyen: "Thiên Di", hoa_khoa: "Quan Lộc", hoa_ky: "Phúc Đức" }
+    tu_hoa_cung: null
+    sao_dai_van: []
+    trang_sinh: "Đế Vượng"
+    nhan_khac: { can_cung: "N.Tuất", hanh_cung: "+Thổ", thang: "Th.4", dv: "ĐV.NÔ", ln: "LN.HUYNH" }
+
+  - ten: "Quan Lộc"
+    dia_chi: "Hợi"
+    dai_van: 86
+    than: true                    # ảnh ghi "QUAN LỘC<THÂN>"
+    chinh_tinh: []
+    tu_hoa: []
+    cat_tinh: ["Tả Phù"]
+    sat_tinh: ["Hỏa Tinh (H)"]
+    phu_tinh_khac: ["Thiên Đức", "Phúc Đức", "Ân Quang", "Bát Tọa", "Kiếp Sát", "Phi Liêm", "L.Thiên Khôi", "L.Kiếp Sát", "L.Nguyệt Đức", "L.Phúc Đức"]
+    phi_hoa: { hoa_loc: "Thiên Di", hoa_quyen: "Huynh Đệ", hoa_khoa: "Tử Tức", hoa_ky: "Phu Thê" }
+    tu_hoa_cung: null
+    sao_dai_van: ["ĐV. T Khôi", "ĐV. T Mã"]
+    trang_sinh: "Lâm Quan"
+    nhan_khac: { can_cung: "Q.Hợi", hanh_cung: "-Thuỷ", thang: "Th.5", dv: "ĐV.DI", ln: "LN.MỆNH" }
+
+can_xac_nhan: []
+# Đã xác nhận với người dùng (h-dan): Thân có "L.Hóa Lộc" + "L.Hóa ..." (người dùng gõ cụt; ảnh đọc là "L.Hóa Khoa",
+# khớp Bính lưu Khoa = Văn Xương ở Thân) đè lên dòng phi hóa; phi hóa Thân = Lộc→Điền Trạch, Quyền→Phúc Đức, Khoa→Tử Tức, Tự Hóa Kỵ.
+# Mão: "Hóa Khoa" gốc đè lên dòng "Hóa Lộc - Nô Bộc".
+
+canh_bao:
+  - "Lá số cùng số #61108 và cùng vị trí sao với la-so/hanh; khác giờ sinh ghi trên ảnh (3 giờ 30 phút, vẫn giờ Dần)."
+  - "Tứ Hóa gốc trên ảnh đứng thành sao riêng (Hóa Lộc ở Tỵ, Hóa Quyền ở Thìn, Hóa Khoa ở Mão, Hóa Kỵ ở Tý)."
+  - "Tứ Hóa lưu (L.Hóa Lộc, L.Hóa Khoa ở Thân; L.Hóa Quyền ở Tý; L.Hóa Kỵ ở Tỵ) để trong phu_tinh_khac, không tính vào tu_hoa."
+  - "Ảnh bản này có thêm 3 loại dữ liệu ngoài mẫu, đã thêm khóa mới: phi_hoa (4 dòng 'Hóa X - <cung>' ở đáy mỗi ô = Tứ Hóa theo can cung bay tới cung nào), tu_hoa_cung (dòng 'Tự Hóa X'), sao_dai_van (sao có tiền tố 'ĐV.' = sao lưu đại vận). Script hiện chưa đọc các khóa này."
+  - "Ô Thân: dòng 'Hóa Kỵ' phi hóa ghi 'Tự Hóa Kỵ' nên hoa_ky để null, tu_hoa_cung = Hóa Kỵ. Ô Sửu: 'Tự Hóa Khoa' tương tự."
+  - "Tuần nằm trên ranh giới Thân–Dậu, Triệt trên ranh giới Sửu–Tý."
+  - "Cung Dần (Tật Ách) và Hợi (Quan Lộc) không có chính tinh."
+  - "Cung Ngọ có cả 'Quan Phù' và 'Quan Phủ' - chép đúng như ảnh."
+  - "Đã thêm 'nhan_khac' và 'than: true' ngoài mẫu để không bỏ sót dữ liệu."

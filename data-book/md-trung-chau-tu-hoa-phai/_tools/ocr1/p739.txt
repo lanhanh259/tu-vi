@@ -1,0 +1,12 @@
+0.216	0.922	0.576	Nếu chi cung của thiên bản hoặc cung của địa bàn có "thùy tượng".
+0.216	0.898	0.561	thì tác động khá nhỏ, lúc đến cung này sẽ ứng nghiệm cát hung nhẹ.
+0.271	0.877	0.517	Phối họp mối quan hệ cung của địa bản phi hóa với thiên bàn
+0.212	0.855	0.580	và nhân bàn, để định thời gian ứng nghiệm, có một số quy tắc nhu
+0.212	0.832	0.138	liệt kê sau đây:
+0.268	0.808	0.524	- Lấy trường hợp cung bị xung là hung nhất. Lúc địa bàn
+0.212	0.788	0.580	chuyến động. đến cung hạn lưu niên bị Hóa Kị [đại hạn] xung là thời
+0.216	0.765	0.164	gian xảy ra sự kiện.
+0.212	0.733	0.580	tó họp sao cực ng của dịn bàn t ng diệp cốt cu i thai tinh bận cói
+0.208	0.697	0.561	bị Hóa Kị xung kích, sự kiện này sẽ ứng nghiệm trong đại vận này.
+0.212	0.410	0.086	niên này.
+0.212	0.298	0.290	cách nào khác, càng ứng nghiệm).

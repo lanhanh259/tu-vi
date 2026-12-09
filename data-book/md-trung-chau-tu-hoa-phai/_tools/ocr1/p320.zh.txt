@@ -1,0 +1,35 @@
+0.279	0.920	0.509	Neu cung phu mau khong co sao H6a Ki Inam sinh］， la tu
+0.216	0.897	0.361	xung ca the, la y tuong: sic khoe khong tot.
+0.279	0.877	0.506	Cung phu mau phi Hba Ki nhap cung tit ach co sao Hba Ki
+0.216	0.853	0.572	Inam sinh］ toa thi, chi ve cha de phat dat. Cung at ich Ia cung vi
+0.216	0.828	0.572	phiic dic cla cung no boc, la y tuong: khong dugc hop taic voi nguoi
+0.216	0.808	0.572	khas, chi thich hop cong vifc mang tinh ki thust co thE （ki ning the
+0.216	0.787	0.052	thao）.
+0.275	0.765	0.513	NEu cung tat ich khong e sao Hoa Ki ［nim sinh］， chi ve de
+0.216	0.740	0.405	thira huing gene di truyen khong tot cia cha me.
+0.275	0.698	0.498	（4） Y nghia cia Nghjch Thiy Ki nhap cung thiin dia nhin：
+0.275	0.677	0.513	Nghich Thiy Ki la mot hinh thai phi hoa trong Phi timh ki pih6.
+0.216	0.655	0.572	Phi hoa tuong cia cung s6 “2" va "5%， vt co ban Ia lifn quan din
+0.216	0.612	0.509	khhc nhau, nen sn chira y tuong caing co chb khic nhau.
+0.216	0.588	0.550	ching ta liy nguyen tac thien dia nhin dE thao lufn （xem hinh 17）.
+0.740	0.548	0.041	THAN
+0.361	0.535	0.045	Tity
+0.327	0.492	0.033	TIN
+0.751	0.492	0.030	OAU
+0.323	0.437	0.037	MAO
+0.743	0.437	0.037	TUAT
+0.219	0.425	0.037	Titx
+0.651	0.423	0.026	DA
+0.331	0.378	0.030	DAN
+0.219	0.367	0.037	NHAN
+0.364	0.367	0.030	DIA
+0.480	0.322	0.048	H.17
+0.279	0.277	0.509	Nghich Thuy Ki lay "tai" （tien bac） lam chii, cho nen phai lsy
+0.212	0.252	0.572	bon cung Thin, Tuat, Siru, Mui lam uu, no phat cing se lau dai.
+0.216	0.232	0.506	Nhung dat "Ti Kho" la cung vi"mdc no"， vi vay phai vatva.
+0.275	0.207	0.513	Nghich Thiy Ki d cung vi "nhan"， la cat lpi, nhung phai vat
+0.216	0.185	0.572	va bon ba. Neu o Din, Than, Ti Hoi, ma la cung mfnh, cung vi
+0.216	0.163	0.572	“nhan"nhay cach ba 6, nhap cung phu the, la roi vao cung vi
+0.216	0.142	0.572	"thitn'"， la chi ve huing thu; nhumg "nhat chira tam"， rire mot ben
+0.216	0.098	0.152	KHAM THIEN BI NGHI
+0.751	0.090	0.030	321

@@ -1,0 +1,38 @@
+0.271	0.918	0.517	Dưới đây xin tóm tắt các ý tượng cơ bản của trường hợp Hóa
+0.216	0.897	0.346	Lộc [năm sinh] ở cung huynh đệ như sau:
+0.271	0.873	0.517	(1) Ý nghĩa cơ bản nhất của cung huynh đệ trong mệnh bản là
+0.216	0.853	0.572	chủ về tình hình anh chị em. Trước đã nói, hàm ý của Hóa Lộc là có
+0.216	0.828	0.572	kì vọng, đa tình; áp dụng vào cách luận đoán lực thân, là chủ về
+0.216	0.807	0.572	nhiều anh em, nhưng ngày nay vì ảnh hưởng của quan niệm hạn chế
+0.216	0.787	0.572	sinh đẻ, nên ít thấy hiện tượng có nhiêu anh em, nhưng nhất định có
+0.216	0.765	0.097	anh chi em.
+0.271	0.742	0.513	(2) Lúc thảo luận về cung lục thân, lấy nhân vật để giải thích,
+0.216	0.718	0.572	cách luận đoán là so sánh và quy chiếu về cung mệnh, cho nên gặp
+0.216	0.698	0.572	trường hợp Hóa Lộc xuất hiện ở cung huynh đệ (lục thân), tuy
+0.216	0.675	0.572	không thấy anh em có tiền hơn mệnh tạo (Hóa Lộc không nhất định
+0.216	0.653	0.483	là có tiên của), nhưng có thế đoán là đa tình hơn mệnh tạo.
+0.271	0.630	0.517	(3) Cung huynh đệ còn là cung vị điên trạch của cung tài
+0.216	0.608	0.572	bạch; nếu lấy cung tài bạch làm cửa ra vào của tiên bạc, thì cung
+0.216	0.587	0.572	huynh đệ là đại biếu cho số tiên đang có. Hóa Lộc có hàm nghĩa là
+0.219	0.565	0.506	"nhiều"; lúc đang xem về tiền của, là chủ về có nhiều tiên của.
+0.271	0.542	0.517	(4) Tống hợp điều (2) và (3), thông thường chủ về tình cảm
+0.216	0.520	0.491	giữa mệnh tạo và anh em khá tốt, còn có qua lại về tiên bạc.
+0.275	0.498	0.513	(5) Hóa Lộc ở cung huynh đệ, bất luận là đại vận đi thuận
+0.216	0.475	0.572	hay đi nghịch, lúc vận đến đại vận thứ hai, trường hợp thứ nhất là
+0.216	0.453	0.572	do cung mệnh của đại vận tiếp nhận Hóa Lộc [năm sinh], trường
+0.216	0.430	0.569	hợp thứ hai là do cung phu thê của đại vận tiếp nhận Hóa Lộc [năm
+0.216	0.412	0.572	sinh); cá hai đêu chủ về dễ xảy ra sự kiện tỉnh cảm; đông thời vì Hóa
+0.216	0.387	0.572	Lộc ở giữa cung phu thể và cung mệnh, nên giữa hai người sẽ rất
+0.216	0.365	0.569	lăng mạn và hạnh phúc vui vẻ, tâm trọng xung động muốn kết hôn.
+0.216	0.345	0.572	vì vậy bất luận là đi thuận hay đi nghịch đều khiến cho người này dễ
+0.215	0.323	0.112	kết hôn sớm.
+0.275	0.300	0.509	(6) Cung huynh đệ còn là cung vị khí số của cung tật ách, là
+0.216	0.278	0.572	chủ về thể chất không khỏe mạnh như vẻ bề ngoài (vì Hóa Lộc ở "tha)
+0.216	0.257	0.572	cung" sẽ bị Hóa Kị xung phá), nên nguy cơ mắc bệnh không nhỏ; còn
+0.216	0.235	0.569	vì tác dụng của Hóa Lộc mà dùng nhiều cách trị liệu (cung huynh đệ
+0.216	0.212	0.572	còn là cung vị biểu hiện của cung điên trạch), chủ về sẽ thứ nhiêu
+0.216	0.190	0.572	cách trị liệu khác nhau (Đông y, Tây y, thậm chí liệu pháp kinh
+0.216	0.168	0.152	nghiệm dân gian).
+0.275	0.147	0.513	(7) Là cung vị biểu hiện của cung điên trạch, là chủ về bất
+0.216	0.098	0.033	114
+0.491	0.102	0.294	TRUNG CHÂU TỪ VI ĐÂU SỐ - TỪ HÓA PHẢI

@@ -1,0 +1,48 @@
+0.294	0.934	0.025	™
+0.643	0.936	0.039	MuT
+0.811	0.934	0.043	THAR
+0.129	0.923	0.060	Gio Ngv
+0.312	0.924	0.057	Gio Mun
+0.678	0.924	0.057	Gia Diu
+0.273	0.887	0.041	THIN
+0.821	0.887	0.039	DAU
+0.131	0.875	0.049	Gio Tu
+0.678	0.875	0.062	Git Tusr
+0.273	0.838	0.043	MAO
+0.445	0.840	0.105	An Dia Kifp
+0.815	0.836	0.045	TUAT
+0.131	0.822	0.060	Gto Thin
+0.678	0.824	0.057	Gid Hol
+0.277	0.787	0.039	DAN
+0.129	0.772	0.062	Gio Mau
+0.316	0.775	0.060	Gnn. Din
+0.454	0.780	0.101	50 Gno Sm
+0.828	0.786	0.035	Hol
+0.676	0.773	0.051	Gin Ti
+0.581	0.751	0.021	4
+0.466	0.725	0.064	H.29
+0.209	0.684	0.197	1.8.12. An Tir H6a
+0.209	0.662	0.651	Tir hoa la Hoa Loc, Hoa Quyen, Hoa Khoa, Hoa Ki: ching can
+0.131	0.637	0.731	cir vao thien can ma phi hoa, bon hba tinh nay khong tur thanh sao
+0.131	0.610	0.729	duoc, ma phai dua vao Sao khac de bieu thi. Day la nhan ta qyan
+0.131	0.590	0.310	trong de luan doan cat hung.
+0.207	0.569	0.388	- Cach an tir hba theo Luc Ban Trifu：
+0.211	0.544	0.238	Nguoi sinh nam Giap：
+0.209	0.524	0.653	Liem Trinh Hba Loc, Pha Quan Hba QuyEn, Vi Khic Hoa
+0.133	0.499	0.285	Khoa, Thai Duong Hoa Ki.
+0.211	0.478	0.214	Ngudi sinh nam At：
+0.209	0.455	0.653	Thien co Hba L6c, Thien Luong Hoa Quyen, Tir Vi Hoa Khoa.
+0.133	0.432	0.183	Thai Am HbaKi.
+0.211	0.408	0.236	Nguoi sinh nam Binh：
+0.211	0.387	0.649	Thien Dong Hoa LGc, Thien Co Hba QuyEn, Van Xuong Hba
+0.133	0.363	0.277	Khoa, Liem Trinh Hoa Ki.
+0.211	0.340	0.242	Ngudi sinh nam Dinh：
+0.211	0.320	0.649	Thai Am Hba LGc, mhien Dong Hba QuyEn, Thien Ca Hba
+0.133	0.295	0.248	Khoa, Cu Mon Hoa Ki.
+0.211	0.271	0.238	Ngudi sinh nam Mau：
+0.211	0.251	0.649	Tham Lang Hba Loc, Thai Am Hoa Quyan, Hiru Bat H6a
+0.133	0.226	0.257	Khoa, Thien Co Hba Ki.
+0.214	0.203	0.211	Ngubi sinh nim Ki：
+0.209	0.183	0.651	Vi Khic Hba LOc, Tham Lang Hba Quyen, Thien Luong Hda
+0.133	0.157	0.265	Khoa, Van Khic Hba Ki.
+0.136	0.110	0.234	KHAM THIEN GIAM BI CAP

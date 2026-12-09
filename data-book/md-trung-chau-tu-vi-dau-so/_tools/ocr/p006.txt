@@ -1,0 +1,39 @@
+0.125	0.961	0.754	-uạt l,o nam 1971, nột dung hoan toàn tương đồng chi khác la
+0.122	0.935	0.227	khung cn cau ki trẻn.
+0.199	0.914	0.676	Giua Ta Vi Đần Số to duo và Từ Vi Đấn Sô loớn tập, có nhiều
+0.121	0.889	0.244	cho khac biệt nhu sau:
+0.199	0.865	0.151	(1) Mệnh chủ:
+0.201	0.840	0.678	Trong Tử Vi Đấu Sữ toon ther là lãy địa chi của cung mệnh lam
+0.123	0.817	0.754	chu. Còn trong Tĩ Vì Dầu Số loon tập thì lãy địa chi của năm sinh làm
+0.125	0.791	0.047	chu.
+0.201	0.770	0.124	(: Tứ Hóa:
+0.201	0.745	0.674	Năm Canh và năm Nhâm phương pháp an khác nhau. Trong
+0.123	0.721	0.752	quyền 2 Tỉ Vi Đấu Số toin Nt, phương pháp an của năm Canh là
+0.123	0.698	0.752	"Thải Dương, Vũ Khúc. Thiên Đông. Thải Âm"; nhưng trong quyền
+0.119	0.674	0.758	4 thì lại có mục cố lệ, phương pháp an là Thái Dương Vũ Khúc,
+0.121	0.650	0.754	Thiên Đũng. Thiên Tưởng": phương pháp an của năm Nhâm là
+0.121	0.626	0.752	"Thiên Luơng. Từ Vi, Thiên Phu, Vũ Khúc". Trong Tír Vì Đấir Sữ hin
+0.123	0.601	0.749	lặp. phương pháp an của năm Canh là "Thải Dương. Vũ Khúc, Thái
+0.127	0.579	0.746	Ảm, Thiên Đống": phương pháp an của năm Nhãm là "Thiên Lương.
+0.125	0.556	0.277	Từ Vì, Tà Phụ. Vũ Khúc".
+0.203	0.533	0.255	(3) Hóa Tinh, Linh Tinh
+0.203	0.507	0.667	Trong quyền 2 của Từ Vi Đầu Số toàn thu, chỉ láy địa chi của
+0.127	0.484	0.747	năm sinh làm chủ, không thấy nói phải phối họp với giò sinh hay
+0.127	0.459	0.743	không, nhưng theo cố lệ ghi trong quyến 4 thì lại thấy rất rõ ràng là
+0.127	0.436	0.744	không, phối hợp với giờ sinh (ngoài ra, bản đầu tiên còn ghi người
+0.127	0.413	0.745	sinh nâm Tị, Dậu, Sứu thì Hóa Tinh ở cung Mão, Linh Tinh ở cung
+0.125	0.387	0.745	Tuất): phương pháp an trong Từ Vi Đấu Số toàn tập là lây địa chi của
+0.127	0.368	0.345	năm sinh phúi họp với giò sinh.
+0.205	0.346	0.216	(4) Độ sáng của sao
+0.207	0.319	0.667	Trong quyên 2 và 3 của Từ Vì Đấir Sữ toàn thu có liệt kẽ thành
+0.131	0.295	0.743	một bảng các sao ở 12 cung có 7 căp độ sảng: miều, vượng. dắc dịa,
+0.131	0.272	0.741	lợi ích, bình hòa, không đác địa, hãm. Trong Từ Vi Đấu Số toàn tập
+0.133	0.248	0.739	không có bàng liệt kể này, nhưng có "Vượng cung hãm địa cát hung
+0.418	0.222	0.460	và "Thập nhị cung Lộc Quyền Khoa Kị
+0.138	0.210	0.302	miếu vượng luện" += *4
+0.432	0.206	0.156	H1#+.5. LE i₴.
+0.216	0.188	0.119	(5) Đại hạn
+0.215	0.154	0.659	Trong Từ Vi Đầu Số toàn thư, khỏi đại hạn là dương nam ăm
+0.139	0.133	0.741	nữ lly từ trước cung mệnh một cung (tức cung phụ mẫu), đi thuận;
+0.140	0.093	0.029	10
+0.479	0.082	0.398	TRUNG CHÂU TỪ VI ĐAU SỐ - TAM HỢP PHẢI

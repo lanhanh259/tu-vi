@@ -1,0 +1,81 @@
+0.125	0.933	0.739	Tuhi cung wi phin boi, Dinh nhain hoi crt chi dai quy）. Tirc cing lay Hoa
+0.123	0.911	0.740	Quyen cia Thien Ding dE hoa giai Thien Ding Khind roi vao"Thien
+0.123	0.892	0.273	La. Dia Vong" bat hurong.
+0.197	0.865	0.669	Hai cach cuc nay deu nhd sirc manh cua "sao H6a" ma
+0.121	0.841	0.743	chuyan bien rinh hinh, surc manh cua"Hoa tinh hoan quy" la o cha
+0.121	0.820	0.559	nay. Nhumg cing deu chi ve hir vat va ma phat len.
+0.123	0.778	0.070	TAT ACH
+0.273	0.779	0.021	TI
+0.308	0.780	0.082	TAI BACH
+0.448	0.778	0.039	NGO
+0.491	0.778	0.068	TU'NG
+0.123	0.766	0.119	Thiln Tobng hinh
+0.310	0.767	0.125	Thitn Luong mudu
+0.636	0.773	0.119	MUI PHUTHE
+0.513	0.764	0.088	Em Trinh mis
+0.813	0.770	0.045	THAN
+0.308	0.754	0.058	Loc Tbn
+0.513	0.753	0.076	hitSht mm
+0.123	0.708	0.070	THIEN DI
+0.251	0.709	0.041	THIN
+0.308	0.706	0.070	Vidy 1：
+0.686	0.704	0.086	HUYNH DE
+0.121	0.695	0.117	Cu Mtbn binh （Ki）
+0.823	0.701	0.035	DAU
+0.306	0.689	0.181	Ngudi sinh nam Binh
+0.123	0.637	0.080	GIAO HOU
+0.255	0.638	0.045	MAO
+0.684	0.634	0.055	MENH
+0.805	0.632	0.055	TUAT
+0.123	0.624	0.083	TiVinny
+0.686	0.621	0.166	Thin Bbng binh （QuyEn）
+0.123	0.611	0.107	Tham Lang hinh
+0.117	0.565	0.093	SVNCHIEP
+0.253	0.565	0.158	DAN DIENTRACH
+0.454	0.565	0.125	SU PHiC DiC
+0.655	0.564	0.109	TiPHuMAL
+0.825	0.563	0.035	HOI
+0.121	0.551	0.156	Thite,Ca mnmy （Khom）
+0.308	0.553	0.107	ThiEn Phu mmeh
+0.503	0.552	0.105	Thai Duong hidi
+0.684	0.551	0.099	Va Khdchimh
+0.121	0.539	0.136	Thdi Am mhan （Loc）
+0.684	0.538	0.103	Phs Quln hinh
+0.453	0.487	0.079	H.116
+0.123	0.445	0.076	PHV MAU
+0.296	0.445	0.099	PHUCDiC
+0.439	0.445	0.164	NGO DIEN TRACH
+0.630	0.445	0.144	MUT SUNGHIEP
+0.807	0.447	0.050	THAN
+0.121	0.430	0.119	Thitn Tung binh
+0.304	0.431	0.131	ThiEn Luong mieu
+0.497	0.432	0.117	Litm Trinh mitk
+0.684	0.432	0.043	DaL：
+0.497	0.419	0.107	Thlt Stt vrmg
+0.123	0.372	0.045	MENH
+0.248	0.370	0.129	THiN Vidu2：
+0.684	0.376	0.084	CIAO HOU
+0.819	0.377	0.039	DAU
+0.123	0.359	0.125	Cr Mba binh （Loc）
+0.304	0.353	0.175	Ngudi sinh nam Tan
+0.125	0.301	0.076	HUYNH DE
+0.253	0.301	0.043	MAO
+0.684	0.305	0.078	THIEN DI
+0.803	0.307	0.053	TUAT
+0.123	0.289	0.078	Ti Vi nemy
+0.684	0.293	0.113	Thien Dlng hinh
+0.121	0.275	0.109	Tham Lang hinh
+0.684	0.279	0.084	Kinh Duang
+0.121	0.230	0.072	PHU THE
+0.252	0.228	0.109	DAN TUNO
+0.450	0.230	0.129	SUU TAI BACH
+0.655	0.234	0.105	TI TATACH
+0.821	0.237	0.037	HOI
+0.121	0.216	0.107	Talkn Ce weaws
+0.304	0.215	0.113	Thifn Phi mitu
+0.499	0.219	0.177	Thai Diong ham （Quytn）
+0.676	0.222	0.105	VG Khdc hinh
+0.123	0.205	0.090	Thdi Am mhdn
+0.684	0.210	0.103	Phi Quinhinh
+0.452	0.152	0.080	H.117
+0.463	0.081	0.402	TRUNG CHAU TU VI DAU SO -TAM HOP PHAI

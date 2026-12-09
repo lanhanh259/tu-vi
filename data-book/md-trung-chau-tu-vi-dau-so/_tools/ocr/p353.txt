@@ -1,0 +1,38 @@
+0.133	0.937	0.721	chưc vò mà làm việc văn, là nhân tài kiêm văn võ. Nếu kinh doanh
+0.136	0.914	0.721	buôn bản, thì nên xem kĩ các sao hội chiếu để định nghề nghiệp hoặc
+0.133	0.892	0.721	hướng kinh doanh. Nếu có Tham Lang hội chiếu, có thể theo ngành
+0.133	0.869	0.723	thiết kế, quan hệ công cộng, quảng cáo; có Thất Sát hội chiếu, gặp
+0.133	0.847	0.723	Thiên Trù, có thể theo ngành âm thực, thực phẩm; có Thiên Phú hội
+0.133	0.826	0.723	chiếu, có thể theo ngành tiền tệ, ngân hàng; có Thiên Tướng hội
+0.133	0.802	0.723	chiếu, là nhân tài thương nghiệp chuyên vạch kế sách, hoặc nhân tải
+0.133	0.780	0.723	kế hoạch kinh tế; có Văn Xương. Văn Khúc đồng độ, thì thích hợp
+0.131	0.757	0.335	theo đuổi sự nghiệp nghệ thuật.
+0.205	0.736	0.651	"Liêm Trinh, Thiên Tướng" thủ cung sự nghiệp, gặp cát tinh
+0.131	0.712	0.723	thì thích hợp gia nhập quân đội hay cảnh sát, công tác hải quan; làm
+0.131	0.690	0.725	việc trong chính giới cũng sẽ chức văn mà làm việc võ; gặp các sao
+0.131	0.668	0.727	ác, sát, hình, kị, hao hội hợp, thì có nguy cơ bị bãi chức hoặc thất
+0.131	0.645	0.725	nghiệp, vỡ nợ, sập tiệm; gặp sát tinh nhẹ thì thích hợp kinh doanh
+0.131	0.623	0.725	buôn bán, theo ngành công nghiệp, có thể dựa vào kĩ thuật mà khởi
+0.131	0.600	0.082	nghiệp.
+0.205	0.578	0.649	"Liêm Trinh, Phá Quân" cùng thủ cung sự nghiệp, kết cầu
+0.129	0.555	0.727	này khả xấu, nếu theo ngành kinh doanh buôn bán, hoặc công
+0.129	0.532	0.727	nghiệp, đều chủ về cuộc đời ít nhất cũng có một lần thất bại hay gặp
+0.131	0.511	0.725	trắc trở, vì vậy cần xem xét kì đại hạn và lưu niên, để ứng phó một
+0.129	0.487	0.727	cách thiết thực. Nếu làm việc trong chính giới, thì đảm nhiệm về văn
+0.131	0.464	0.725	thư; gặp cát tinh, cũng có thể nhờ sự kinh lịch mà lên chức, thăng
+0.131	0.443	0.725	tiến; gặp sát tinh thì ở mãi một chỗ. Nếu kinh doanh buôn bán, cũng
+0.129	0.419	0.725	nên lấy âm thực làm nghề nghiệp, hoặc làm những nghề có tinh
+0.129	0.396	0.727	nguy hiểm, cũng có thể gia nhập quân đội hay cảnh sát, làm công tác
+0.131	0.374	0.179	bảo an, hải quan.
+0.203	0.352	0.653	"Liêm Trinh, Thiên Phủ" cùng thủ cung sự nghiệp, gặp cát
+0.131	0.333	0.725	tinh hội hợp, chủ về sự nghiệp hình thành được cục diện. Do ảnh
+0.131	0.307	0.725	hưởng tính cách bảo thủ, cần thận của Thiên Phú, vì vậy không thích
+0.131	0.285	0.725	hợp với võ nghiệp, có thể làm việc trong ngành tiền tệ, ngân hàng, tài
+0.131	0.262	0.723	chính kinh tế. Nếu gặp sát tinh, thì sự nghiệp có nhiều biến động
+0.131	0.241	0.725	sóng gió, trắc trở; gặp Hóa Kị, thì kinh doanh không thuận lợi, không
+0.131	0.220	0.124	nên đầu cơ.
+0.205	0.195	0.649	"'Liêm Trinh, Tham Lang" cùng thủ cung sự nghiệp, rất nên
+0.131	0.172	0.725	làm những nghề nghiệp nhiều giao tế thù tạc, hoặc có tính tiêu dùng,
+0.131	0.150	0.725	có tính vui chơi giải trí, nghệ thuật. Gặp Văn Xương, Văn Khúc,
+0.133	0.103	0.035	356
+0.470	0.108	0.386	TRUNG CHÂU TỨ VI ĐÂU SỐ - TAM HỢP PHẢI

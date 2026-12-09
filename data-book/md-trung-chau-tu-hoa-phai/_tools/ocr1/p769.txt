@@ -1,0 +1,37 @@
+0.275	0.920	0.509	- Lúc cung phu thẻ của đại vận phi Hóa Lộc, Hóa Ouvên, Hóa|
+0.216	0.897	0.572	Khoa chia ra nhập các cung tam phương mệnh, tài, quan của nguyên
+0.216	0.873	0.572	cục, còn phi Hóa Kị nhập cung điền trạch của lưu niên trong đại vận
+0.216	0.853	0.294	đó, thì biết lưu niên này sẽ kết hôn.
+0.275	0.830	0.513	- Lúc cung phu thê của đại vận phi Hóa Lộc, Hóa Quyền, Hóa
+0.216	0.807	0.572	Khoa nhập các cung tam phương mệnh, tài, quan của đại vận, còn
+0.216	0.785	0.572	phi Hóa Kị nhập cung điên trạch của lưu niên trong đại vận này.
+0.212	0.765	0.175	cũng có thế kết hôn.
+0.275	0.742	0.513	- Lúc tứ hóa của lưu niên khiến Hóa Lộc nhập cung tam hợp
+0.216	0.720	0.572	của cung phu thê (nguyên cục), còn Hóa Kị nhập cung tật ách của
+0.216	0.698	0.572	nguyên cục hoặc cung điên trạch của nguyên cục, đêu có thế luận
+0.216	0.677	0.190	đoán là "hạn kết hôn".
+0.275	0.653	0.513	(22) Cung mệnh của nguyên cục phi Hóa Lộc nhập cung nào
+0.216	0.630	0.576	đó rồi chuyến phí Hóa Kị nhập cung phu thê, hoặc chuyển phí Hóa
+0.216	0.610	0.472	Kị nhập cung tử nữ, là ý tượng: có tình nhân ở bên ngoài.
+0.275	0.587	0.509	Cung mệnh của nguyên cục phi Hóa Lộc nhập cung phu thê,
+0.216	0.565	0.572	chuyến phí Hóa Kị nhập cung phúc đức, là ý tượng: muốn kết hôn.
+0.216	0.543	0.409	lưu niên đến cung phúc đức sẽ ứng điệm kết hôn.
+0.275	0.520	0.513	Cung mệnh của nguyên cục phí Hóa Lộc nhập cung điên
+0.216	0.498	0.572	trạch, chuyến phí Hóa Kị nhập cung tử nữ, là ý tượng: đối tượng đào
+0.216	0.477	0.572	hoa hay đối tượng kết hôn là người lớn tuổi hơn mệnh tạo nhiều,
+0.216	0.455	0.216	hoặc là người đã kết hôn:
+0.275	0.433	0.509	Cung mệnh của nguyên cục phi Hóa Lộc nhập cung tử nữ,
+0.216	0.412	0.572	chuyến phí Hóa Kị nhập cung điên trạch, đối tượng là người nhỏ
+0.216	0.390	0.212	tuổi hơn mệnh tạo nhiêu.
+0.275	0.367	0.513	Cung mệnh của nguyên cục phi Hóa Lộc nhập cung tử nữ,
+0.216	0.343	0.572	mà cung tử nữ tự Hóa Kị xuất, là ý tượng: chưa kết hôn mà đã ở
+0.216	0.323	0.572	chung như vợ chồng. Hóa tượng loại này nếu kết hôn chính thức
+0.216	0.300	0.175	phần nhiều sẽ li hôn.
+0.275	0.280	0.513	(23) Cung mệnh của nguyên cục phí Hóa Kị nhập cung từ nữ,
+0.216	0.258	0.572	là ý tượng: nữ mệnh dễ mắc bệnh phụ khoa, nam mệnh dễ có tình
+0.216	0.233	0.152	nhân ở bên ngoài.
+0.275	0.212	0.513	Cung mệnh của nguyên cục phi Hóa Kị nhập cung tử nữ, mà
+0.216	0.192	0.572	cung tử nữ lại tự Hóa Kị xuất, là ý tượng: không có tình nhân ở bên
+0.212	0.167	0.059	ngoài.
+0.275	0.147	0.509	(24) Cung phu thê phí Hóa Kị nhập cung tử nữ, là ý tượng:
+0.216	0.098	0.033	770

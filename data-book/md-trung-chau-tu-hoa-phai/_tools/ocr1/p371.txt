@@ -1,0 +1,31 @@
+0.275	0.920	0.361	Cung tử nữ phi Hóa Kị nhập cung nô bộc:
+0.271	0.897	0.520	Có con cải, con cải có thể tự kiểm tiên để tiêu xải, giữa con cái
+0.212	0.875	0.580	với nhau thường có chuyện không hợp nhau; con cái ít có bạn bè, có
+0.212	0.853	0.576	cũng không lâu dài, rất quan tâm lo lắng cho bạn bè, nhưng bạn bè
+0.208	0.830	0.584	lại không trợ lực, nếu qua lại tiên bạc với bạn bè, sẽ bị tốn thất; con
+0.212	0.808	0.576	cái không thích anh em bạn bè của mệnh tạo, cũng không hòa hợp
+0.212	0.785	0.580	vói thành viên trong gia đình. Mệnh tạo thường tự họp bạn bè ăn
+0.212	0.765	0.576	uống vui chơi, hưởng lạc đào hoa. Có tượng ra nước ngoài định cư,
+0.216	0.743	0.572	hoặc thường đi nước ngoài; thuộc về đào hoa ăn chơi, đối tượng là
+0.212	0.720	0.580	người trẻ tuổi; không thế họp tác, muốn họp tác phải sau 40 tuổi
+0.212	0.698	0.572	(giống như trường họp cung từ nữ phi Hóa Kị nhập cung huynh đệ).
+0.271	0.655	0.383	Cung tử nữ phi Hóa Kị nhập cung quan lộc:
+0.271	0.632	0.520	Con cái không thích học hành, thành tích kém, thường
+0.212	0.610	0.580	thường không nắm được mấu chốt sự việc thích họp đi làm hưởng
+0.212	0.587	0.580	lương. Mệnh tạo không nên hợp tác làm ăn, làm việc vất vả mà còn
+0.212	0.565	0.576	để bị phá sản; mệnh tạo có bệnh kín về chức năng tính dục, sinh hoạt
+0.212	0.545	0.576	tính giao khó thỏa mãn; khó kết hôn; nếu có đào hoa tỉnh nhân ở bên
+0.212	0.518	0.576	ngoài, đối tượng thường là phụ nữ đã có chồng hoặc trong nghè
+0.216	0.498	0.569	nghiệp. Hành hạn đến cung này, công việc làm ăn dẻ bị phá sản, sập
+0.216	0.475	0.569	tiệm. Nếu cung quan lộc chuyển phí Hóa Kị nhập cung tử nữ, là ý
+0.212	0.453	0.264	tượng: nhà vàng giấu mĩ nhân.
+0.275	0.408	0.390	Cung tử nữ phi Hóa Kị nhập cung điên trạch:
+0.275	0.387	0.517	Con cái tiêu xài tiên của mệnh tạo, quan tâm gia đình, không
+0.223	0.365	0.561	hích ra ngoài, thường xảy ra tranh chấp với người nhà. Mệnh tạo có
+0.219	0.343	0.565	duyên bạc với con cái, ít con, có thể nhận con nuôi; bất kế mệnh tạo củ
+0.212	0.322	0.580	thích hay không, cũng thường phải bôn ba ở bên ngoài, tiêu xải nhiều
+0.212	0.300	0.576	tiên ở bên ngoài, dễ bị trộm cắp; không nhất định sẽ có đào hoa, nếu
+0.212	0.277	0.580	có giao du đào hoa cũng không lâu, không giữ được; có quan hệ ở
+0.216	0.255	0.502	chung như vợ chồng trước khi kết hôn, mang đào hoa về nhà.
+0.212	0.118	0.030	372
+0.494	0.123	0.297	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHẢI

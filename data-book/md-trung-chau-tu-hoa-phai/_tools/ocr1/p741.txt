@@ -1,0 +1,39 @@
+0.216	0.920	0.572	tọa lạc phi tứ hóa có nhập hoặc xung cung mệnh của lưu niên hay
+0.216	0.898	0.572	không; hoặc lấy can cung mệnh của lưu niên phi tứ hóa xem có
+0.216	0.875	0.572	nhập hoặc xung cung có Đấu Quân tọa lạc hay không, thì có thể
+0.216	0.853	0.572	biết được trong hành hạn lưu niên này được mất thế nào. Cân lưu
+0.216	0.832	0.576	ý, hiện tượng phí hóa nảy là phát xuất từ cung của đại hạn trùng
+0.219	0.810	0.569	điệp với cung của lưu niên hoặc trùng điệp với cung có Đấu Quân
+0.216	0.787	0.063	toa lạc.
+0.275	0.765	0.517	Vi dụ: Nam mệnh sinh năm Quý Mão, tháng 11, ngày 5, giờ
+0.216	0.743	0.167	Dậu. (Xem hình 54)|
+0.219	0.702	0.349	PHỘC ĐỨC - 0IH TI ĐIẾN TRẠCH MẬU NOO| QUAN LỌC
+0.368	0.690	0.063	[blte Larng
+0.591	0.697	0.194	КОМТ МОВС САМИТНИХ
+0.219	0.682	0.071	Thc Trinh
+0.647	0.657	0.041	Kilp Sa
+0.368	0.642	0.056	Nits Quan
+0.647	0.643	0.041	Dai Hae
+0.509	0.607	0.037	ke Cai
+0.223	0.567	0.134	H NMA LiH HÀX
+0.361	0.572	0.059	Ảm ram
+0.714	0.575	0.071	TÂN DAU
+0.227	0.550	0.041	Nite Qu
+0.361	0.555	0.086	Thủy nhị cuc
+0.305	0.482	0.056	ArMÃO|
+0.654	0.482	0.115	AT ÁCH NHÂM TUA
+0.658	0.470	0.037	ilo Dl
+0.219	0.448	0.078	Ts kan Ki
+0.216	0.390	0.201	HUYNH ĐỆ - GIÁP DÂN. PHU THÊ
+0.446	0.390	0.100	ẤT SỮU TỪ NG
+0.506	0.383	0.275	TU He KH GIAP T TORNGH QUY HOI
+0.654	0.332	0.037	NIe TH
+0.509	0.318	0.037	an Til
+0.472	0.272	0.052	H.54
+0.271	0.228	0.513	Hành hạn đại vận đến cung tài bạch của nguyên cục ở Họi,
+0.212	0.205	0.576	năm 1996, cung mệnh của lưu niên trùng điệp với cung mệnh của
+0.216	0.182	0.569	đại vận, Đấu Quân rơi vào cung Tuất, là cung tật ách của nguyên cục
+0.212	0.162	0.279	(túc cung huynh đệ của đại vận).
+0.275	0.138	0.509	Quan sát cung có Đấu Quần tọa lạc, cung tật ách của nguyên
+0.208	0.097	0.037	742
+0.491	0.102	0.294	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHẢI

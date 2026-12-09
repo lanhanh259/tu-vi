@@ -1,0 +1,23 @@
+0.208	0.917	0.584	cung phu the khitn Thai Am Hoa Kib cung thien di va xung cung
+0.212	0.895	0.580	menh, Thai Am Ia the tinh, the tinh Hoa Ki xung cung menh, tinh
+0.212	0.873	0.580	duyen hin nhan bat minh, vo duyen bac, menh cach ket hon muon，
+0.208	0.852	0.439	G day lay cung phu the Jam the, Thai Am lam dung.
+0.268	0.810	0.119	1.4.9.HAD6
+0.268	0.762	0.524	“Nhat luc cong tong" （1 va 6 cing tong） 6 phuong bic, thujc
+0.212	0.738	0.580	thiy： "nhi that dong dao" （2 va 7 cung dao） & phuong nam, thule
+0.264	0.652	0.528	Phuong bic thiy sinh phuomg dong mbc. phurong dong moc
+0.219	0.630	0.569	inh phuong nam hoa, phuong nam hba sinh tnung uong thd, trung
+0.216	0.608	0.569	rong tha sinh phurong tay kim, phuong tay kim sinh phuong bak
+0.212	0.585	0.580	thiy. dhy Ia thir tur nga hanh tuong sinh. Theo nguyen If vong theo
+0.208	0.563	0.216	ben trsi mi tuong sinh.
+0.271	0.520	0.149	1.4.10.LgcThr
+0.271	0.475	0.520	"Doi9 dap 1, trai 3 phai7,2vh 4 la oval,6va8lhochan, 50
+0.212	0.452	0.580	trung uong." 1 vh 6 thugc thiy khic 2 va 7 thude hoa, 2 va 7 thufe
+0.212	0.430	0.580	hoa khdc 4 vi 9 thuoc kim, 4 va9 thuoc kim khhc 3 va 8 thuoe mos，. 3
+0.212	0.410	0.580	vi 8 thuse moc khdc5 &trung wong thuoc thd, 5 otrung wing thube
+0.208	0.383	0.584	thG khhc I va 6 thuce thdiy. Day la the turnga hanh tuong khdc; vong
+0.271	0.232	0.149	1.4.11.Can chi
+0.279	0.188	0.509	"Can chi thoi co la kihifu ding deghi chep nim thing ngiy
+0.219	0.167	0.569	git, lay nghia la"than cay"" （can於-f） va "canh cay” （chi 投一支）
+0.216	0.143	0.576	mna thanh. Lay muoi thien can, mubi hai dja chi, duong phoi duong.
+0.491	0.095	0.301	TRENG CHAU T VI BALi SO- TITHGA PHAI

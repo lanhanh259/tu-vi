@@ -1,0 +1,21 @@
+0.308	0.919	0.387	ong B, lihy Thien Luong lim quan difm chi yfu ma thinh hinh la
+0.308	0.901	0.233	Thai Duong, Thai Am toa thi cung inenh，
+0.669	0.793	0.023	DAU
+0.466	0.747	0.072	Mteh bin A
+0.308	0.726	0.044	TAIRAOR
+0.382	0.727	0.023	MKO
+0.605	0.727	0.049	IEN TRACH
+0.662	0.726	0.031	TUAT
+0.587	0.658	0.049	M OLANLG
+0.487	0.591	0.028	H.2
+0.467	0.439	0.067	Minh bin B
+0.379	0.419	0.023	MAo
+0.667	0.419	0.026	TUAT
+0.487	0.285	0.026	H.3
+0.346	0.241	0.346	Cung thien di cia 6ng A thiy "Thai Duong, Thai Am"， co ly
+0.308	0.221	0.385	dich dong khs manh, con cung thitn di cia ong B la cung vo chinh
+0.305	0.197	0.387	difu, da thittu luc dich dong cin thitu cai phuong hubng va muc tieu
+0.310	0.173	0.379	au the de phiin diiu. Ngoai ra, phuong thikc bitu hifn aia hai cung ta
+0.310	0.155	0.382	bach （cung vi giso dich） cing khic nhas. Ong A lh "Thien Co, Cu
+0.305	0.120	0.079	THHIEN COLUAN
+0.672	0.111	0.018	95

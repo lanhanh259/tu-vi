@@ -1,0 +1,37 @@
+0.209	0.937	0.211	3.1.11. Thiên Tướng
+0.209	0.915	0.643	Thiên Tướng miếu ở ba cung Tí, Sứu, Dân; hăm ở hai cung
+0.135	0.890	0.107	Mão, Dậu.
+0.209	0.871	0.645	Thiên Tướng là sao thứ hai của Nam Đâu, thuộc dương thủy,
+0.136	0.848	0.195	hóa khi thành "ấn"
+0.207	0.826	0.645	Đặc điểm của sao "ấn" là công chính, cần thận, phần nhiều
+0.133	0.803	0.721	suốt đời chi làm một nghề, hiểm khi đứng núi này trông núi nọ, tốt
+0.133	0.781	0.721	nhất là làm công chức. Bản thân sao "ấn" có thể thiện mà cũng có thể
+0.133	0.759	0.719	ác, nhưng thiện ác đều do người giữ "ấn". Ti dụ như "ấn" ở trên
+0.133	0.735	0.719	pháp đường, có thể làm cho người ta phú quý, cốt nhục đoàn tụ, mà
+0.133	0.711	0.721	cũng có thể khiến người ta bị hình phạt, gia phá người li tán, thiện ác
+0.133	0.691	0.719	khác nhau là do người giữ "ấn" sử dụng. Cho nên người có Thiên
+0.133	0.666	0.721	Tướng thủ cung mệnh, tuy có lòng chính nghĩa, nhưng cũng có thể
+0.133	0.643	0.183	trở nên mêm yêu.
+0.205	0.622	0.649	Thiên Tướng ở trên trời có hàm ý tương tự như tế tướng hoặc
+0.133	0.600	0.721	quân sư; trung với chủ nhân, vì chủ nhân mà lập mưu lập kế, lấy sự
+0.131	0.576	0.723	lợi hại của chủ nhân làm sự lợi hại của bản thân; vì vậy gặp sao cát
+0.133	0.554	0.719	thì cát, gặp sao hung thì hung. Cho nên ở 12 cung, Thiên Tướng tùy
+0.133	0.531	0.540	theo các sao hội hợp mà phân biệt cát hung thiện ác.
+0.207	0.509	0.645	Người có Thiên Tướng thủ mệnh, cũng rất dễ bị hoàn cảnh xã
+0.131	0.485	0.723	hội gây ảnh hưởng. Phàm bối cảnh văn hóa xã hội khác nhau, dù kết
+0.131	0.463	0.721	cấu mệnh bàn tương đồng, thì sự tao ngộ của mệnh vận cũng khác
+0.131	0.442	0.136	nhau rất lớn.
+0.205	0.417	0.647	Thiên Tướng ở cung mệnh hoặc cung thân, gặp Hóa Lộc và
+0.131	0.395	0.721	Thiên Lương giáp cung, là cách "Tài ấm giáp ấn", chủ về phú quý
+0.131	0.373	0.721	vinh hoa, hưởng thụ vui vẻ. Thiên Tướng ở cung mệnh hoặc cung
+0.131	0.351	0.723	thân, gặp Hóa Kị và Kinh Dương giáp cung, là cách "Hình kị giáp
+0.131	0.328	0.602	ấn", chủ về có nạn lao ngục, kèm có hình hại, thương tốn.
+0.205	0.306	0.649	Thiên Tướng thủ mệnh, không có chính diệu chủ về trí lực
+0.133	0.284	0.616	vây chiếu, gặp Hóa Tinh, Linh Tinh xung phá, dễ bị tàn tật.
+0.207	0.261	0.647	Nữ mệnh Thiên Tướng, kị hội hợp Văn Xương, Văn Khúc,
+0.133	0.238	0.263	chủ về tình cảm nối sóng.
+0.207	0.193	0.211	3.1.12. Thiên Lương
+0.207	0.170	0.647	Thiên Lương miếu ở bốn cung Tí, Ngọ, Dần, Mão; hãm ở ba
+0.133	0.150	0.193	cung Tỉ, Dậu, Hợi.
+0.131	0.102	0.041	140
+0.466	0.104	0.388	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

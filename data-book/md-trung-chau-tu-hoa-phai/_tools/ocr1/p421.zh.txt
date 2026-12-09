@@ -1,0 +1,33 @@
+0.230	0.916	0.258	hosc dugc quy nihin tuong trO.
+0.290	0.872	0.416	Cung quan loc phi H6a Khoa nhap cung thien di：
+0.290	0.852	0.506	Co thi phit trien su nghiep & phuong xa, da duoc qug nhan
+0.234	0.828	0.561	tuong tro, co the noi tieng, nhurng danh Jon hon Ioi: nen kinh doanh
+0.230	0.806	0.413	buon ban, mju dich, kitm tfen moi gibi trung gian.
+0.290	0.785	0.509	Di lim huing luomg cs the phat huy tai chuyin mon, de co
+0.229	0.765	0.096	danh v9ng
+0.286	0.717	0.413	Cung quan l6c phi Hoa Khoanhjp cung n6 boc
+0.286	0.698	0.364	Co the nho ban be gioi thieu ma co viec lam.
+0.283	0.677	0.517	Song hoa hop voi dbng su. ngwbi hop tac, phin nhfeu deu co
+0.223	0.658	0.067	tro luc.
+0.286	0.610	0.245	Cung quan 10c tu H6a Khoa：
+0.283	0.587	0.364	Thich hoe tap, hieu bist rOrg. thinh tich e6t.
+0.283	0.565	0.517	Cong vifc nhd ngubi khie gioi thifu mh duoc, thufn Jgi binh
+0.223	0.550	0.033	6n.
+0.283	0.518	0.517	Nor di him （cong t.） khd On dinh, nthung si khong phat
+0.219	0.502	0.204	Irien thinh quy mo lom.
+0.268	0.477	0.532	'Lim vifc co pliong do, tinh tinh on hoa, 1& do: trong cong vite
+0.219	0.457	0.580	de durgc ctfp tren, trurbng bdi hofe quy nhan xem trong die bat. nang
+0.219	0.438	0.037	d6.
+0.275	0.410	0.524	Poi tuong lam in kho gist tften, vGin lieing xoay chuyein thuin
+0.215	0.389	0.428	Iot. （Xin xem them muc lien quan trong chuong6）
+0.279	0.343	0.450	cung quan Joc phi Hoa Khoa mhap cung dien trach：
+0.275	0.323	0.524	Thu nhap binh Gn, cong vife thuan Joi va 6n dinb, tai phi co
+0.211	0.303	0.465	the tich Jay din din, phiin nhieu duoc dong ho trg luc.
+0.271	0.280	0.528	Co the mua tsu nha cira theo phuong thdic tra gop, co the lam
+0.212	0.260	0.587	moi gioi ba dong sin de kiem hoa hong, hosc 1am nghie lien qguan
+0.211	0.240	0.262	den kinh doanh batdong sin.
+0.271	0.190	0.446	Cung quan Ioc phi Hoa Khoa nhap cung phic dirc：
+0.268	0.170	0.532	Nguibn tien binh on thuan Iot, khong dao ding 1om, co ki
+0.204	0.150	0.502	hoach ditu chuyen vin lieng ro rang, khong lo bi ling phi.
+0.204	0.107	0.033	422
+0.498	0.105	0.297	TRIING CHAT MBAISO-TI HOA RA

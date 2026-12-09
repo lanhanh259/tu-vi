@@ -1,0 +1,29 @@
+0.349	0.919	0.138	Cung nô bộc tự Hóa Kị:
+0.346	0.897	0.349	Người phối ngẫu khó có con cái, có khả năng là vô sinh; cung
+0.308	0.875	0.387	tật ách tự Hóa Kị, là ý tượng: bản thân khó có con cái, có khả năng là
+0.308	0.854	0.044	võ sinh.
+0.349	0.811	0.144	Cung phu thê tự Hóa Kị:
+0.349	0.790	0.264	Khả năng sinh để của người phối ngẫu rất kém.
+0.346	0.746	0.349	Nam mệnh, cung nô bộc tự Hóa Kị hoặc phí Hóa Kị nhập
+0.308	0.726	0.069	cung mệnh:
+0.346	0.704	0.272	Phần nhiêu vọ có thể không có khả nững sinh đẻ.
+0.349	0.660	0.346	Nam mệnh, cung nô bộc phí Hóa Kị nhập cung quan lộc và
+0.305	0.638	0.115	xung cung phu thẻ:
+0.349	0.618	0.285	Người phối ngâu khó mang thai hoặc dễ bị lưu sản.
+0.346	0.572	0.141	Phá Quản ở cung mệnh:
+0.346	0.551	0.346	Là chủ về mệnh tạo nuông chiêu con cái (nam mệnh và nữ
+0.308	0.529	0.387	mệnh luận như nhau), muộn có con nỗi dõi, hơn nữa, phần nhiều
+0.305	0.505	0.226	cha con không có duyên phận với nhau.
+0.346	0.463	0.349	Nữ mệnh có Phá Quân Hóa Lộc hoặc đồng cung với Lộc Tôn
+0.305	0.439	0.115	toa thủ cung mệnh:
+0.346	0.416	0.187	Mệnh tạo rất yêu thương con cái.
+0.346	0.374	0.159	Thái Ảm nhập cung mệnh:
+0.346	0.350	0.341	Mệnh tạo rất xem trọng gia đình, thưởng quả lo lắng cho con cái.
+0.346	0.306	0.346	Trên là một số kết cấu biểu thị duyên phận với con cái. Do con
+0.308	0.285	0.385	cái có bình an hay không, là sự kiện lớn, do đó không được chỉ đơn
+0.308	0.261	0.385	thuẫn dùng các sao để xem, mà phải phối hợp với phương pháp phức
+0.308	0.241	0.385	tạp phi cung hóa tượng mới có thế đưa ra kết luận một cách chính xác
+0.308	0.219	0.385	và tinh tế. Nếu trong mệnh có những điễm triệu không tốt như đã
+0.305	0.197	0.359	thuật ở trên, chi cân cần thận là được, không cân phải quá lo lầng.
+0.308	0.130	0.021	784
+0.495	0.133	0.197	TRENG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHẢI

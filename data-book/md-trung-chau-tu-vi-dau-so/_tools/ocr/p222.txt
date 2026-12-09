@@ -1,0 +1,36 @@
+0.131	0.938	0.070	chuốt.
+0.209	0.915	0.647	Tham Lang Hóa Quyền thì cần không gặp sát tinh, nếu gặp
+0.133	0.892	0.723	tứ sát, trái lại sẽ chủ về vì thù tạc mà phá tài. Tham Lang Hóa Lội
+0.131	0.870	0.725	cần đồng thời gặp Hoa Tinh, Linh Tinh; nếu không, tuy cũng chủ về
+0.131	0.848	0.657	có tiền nhưng số lượng không nhiều, lại còn dễ chuốc đào hoa.
+0.211	0.824	0.645	Người sinh năm Thân, Tỉ, Thìn, an mệnh ở cung Tỉ; người
+0.131	0.802	0.725	sinh năm Dân, Ngọ, Tuất, an mệnh ở cung Ngọ; đều là Tham Lang
+0.133	0.781	0.725	nhập cung vượng, chủ về tham lợi nhỏ, còn dê bị rắc rối khó xử về
+0.133	0.757	0.723	tinh cảm. Tham Lang nhập vượng, ham muốn vật chất và dục tình
+0.133	0.734	0.647	đều nặng, nếu có các sao sát, kị cùng đến thì nhân phẩm kém.
+0.207	0.690	0.275	- "Tham Lang, Vũ Khúc"
+0.207	0.668	0.654	"Tham Lang, Vũ Khúc" đồng độ ở hai cung Sửu hoặc Mùi,
+0.131	0.645	0.487	xin tham khảo ở mục "Vũ Khúc, Tham Lang".
+0.207	0.600	0.509	- Tham Lang độc tọa ở hai cung Dần hoặc Thân
+0.209	0.577	0.647	Tham Lang độc tọa ở hai cung Dần hoặc Thân, đối cung ắt là
+0.131	0.554	0.725	Liêm Trinh, cho nên có ngạo khí và nhanh trí, tháo vát; thích hợp làm
+0.131	0.531	0.624	việc trong chính giới, hoặc đảm nhiệm chức vụ hành chính.
+0.209	0.508	0.649	Tham Lang ở cung Dần, nếu có sát tinh hội chiếu, chủ về tuổi
+0.131	0.486	0.725	trẻ đã hiền đạt, đắc chí, thông minh nhưng chí cao khí ngạo, tai họa
+0.131	0.462	0.727	lao ngục thường cùng đến với sự nghiệp, phát mà không được lâu,
+0.131	0.441	0.725	cần phải đè nén tâm chí, kiểm soát hành vi mới có thể giữ được hưng
+0.131	0.417	0.195	thịnh và yên lành.
+0.209	0.394	0.647	Tham Lang ở cung Thân, tuôi trẻ đường đời gặp nhiều gập
+0.131	0.372	0.725	ghềnh, trắc trở, sự nghiệp một đời nhờ phấn đấu gian khổ mà có,
+0.131	0.350	0.725	nhưng thường thì sau khi thành công dễ chìm đắm trong tửu sắc, kết
+0.131	0.327	0.723	quả lại quay trở về thất bại. Nếu không có sát tinh, thì từ tay trắng
+0.131	0.305	0.723	mà thành sự nghiệp lớn, tuy bị người ta chi trích, nhưng ở mặt khác
+0.129	0.282	0.725	cũng có người suy tôn. Nếu các sao sát, kị, hình, kiếp cùng đến, thì
+0.129	0.261	0.725	cũng dễ bị tai họa lao ngục, hoặc nếm mùi khổ sở đắng cay, lưu vong
+0.129	0.236	0.109	xử người.
+0.207	0.215	0.645	Tham Lang ở cung Dần hoặc Thân, ưa Hóa Tinh, là "Hoa
+0.129	0.193	0.725	Tham cách", gặp Linh Tinh thì không thành cách. "Hòa Tham cách"
+0.129	0.170	0.725	cũng chủ về phát đột ngột; gặp Lộc Tôn, Hóa Lộc là tốt nhất; không
+0.129	0.148	0.723	gặp các sát tinh khác và Hóa Kị, Địa Không, Địa Kiếp, thì có thể kinh
+0.129	0.104	0.234	KHÂM THIÊN GIẢM BÍ CÁP
+0.805	0.100	0.039	225

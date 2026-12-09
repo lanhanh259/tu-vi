@@ -1,0 +1,34 @@
+0.275	0.918	0.513	Người phối ngẫu rất có năng lực, có tài năng, làm việc chăm
+0.212	0.897	0.290	chỉ, hay cạnh tranh, nhiều thị phi.
+0.275	0.852	0.375	Cung thiên di Hóa Quyền nhập cung từ nữ:
+0.271	0.830	0.517	Thích ra bên ngoài, ở bên ngoài phần nhiều đêu có biểu hiện
+0.216	0.808	0.327	ưu tú; ở nhà hay ra oai, ưa khiêu khích.
+0.275	0.785	0.242	Hợp tác làm ăn có phát triển.
+0.275	0.765	0.509	Ở bên ngoài dễ có đào hoa theo kiểu nhục dục, dễ có hành vi
+0.216	0.742	0.100	khinh suất.
+0.279	0.695	0.387	Cung thiên di Hóa Quyền nhập cung tải bạch:
+0.275	0.675	0.509	Thích kiếm tiên, cũng có nhiều cơ hội; khá bận rộn, vì công
+0.216	0.653	0.349	việc làm ăn mà phải giao tế thù tạc nhiêu.
+0.271	0.632	0.338	Kiếm tiền vất và, gặp nhiều cạnh tranh.
+0.264	0.610	0.524	Tiêu xải tiên rộng rãi cho việc hưởng thụ có phong cách
+0.216	0.587	0.186	thương nghiệp đô thị.
+0.275	0.565	0.513	Có thể dựn vào tài năng, nghề nghiệp chuyên môn để tự lực
+0.216	0.543	0.089	kiếm tiên.
+0.279	0.498	0.379	Cung thiên di Hóa Quyền nhập cung tật ách:
+0.279	0.475	0.405	Cá tính mạnh, rất nóng nảy, sức hoạt động mạnh.
+0.275	0.454	0.302	Cơ thế dễ bị tai nạn gây tốn thương.
+0.271	0.430	0.517	Có tải năng, sự nghiệp như ý, có tham vọng quyền lục, dễ
+0.212	0.408	0.364	xảy ra xung đột, sẽ góp phiên phức, rắc rõi.
+0.271	0.388	0.368	Tâm trạng bất ổn, dễ có mâu thuẫn nội tâm.
+0.275	0.342	0.260	Cung thiên di tự Hóa Quyền:
+0.271	0.318	0.513	Không quá tín nhiệm ai, trong ngoài phân biệt rất rõ ràng.
+0.223	0.298	0.442	:há chuyên quyền, sợ quyền lực rơi vào tay người khác
+0.279	0.275	0.498	Cá tính mạnh, sáng suốt, tải cán và có kinh nghiệm, thích
+0.212	0.252	0.446	lãnh đạo người khác, nhung lại không có thực quyền.
+0.271	0.228	0.390	Thích đấu đá với người khác, dễ chuốc thị phi.
+0.275	0.210	0.494	Tinh bướng binh, ưa ra oai, phách lối, không câu nệ tiếu tiết.
+0.271	0.188	0.517	Thích biểu hiện cái tôi, ưa được người ta kính trọng, dễ phạm
+0.212	0.165	0.089	bet nhan.
+0.271	0.142	0.513	Sức hoạt động khá mạnh, làm việc khó giữ giới hạn của mình.
+0.216	0.098	0.156	KHÂM THIÊN BÌ NGHI
+0.747	0.092	0.033	397

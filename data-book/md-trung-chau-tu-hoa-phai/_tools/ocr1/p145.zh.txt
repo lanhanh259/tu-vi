@@ -1,0 +1,36 @@
+0.216	0.920	0.572	（nhu Thien Co d cung Ti hay Hoi）， se khien cubc doi cia minh tao
+0.216	0.898	0.572	gip nhieu song gi6 bitn dong, con kh6 o yen mot noi, se xay ra hien
+0.212	0.875	0.268	tuong "dich dong"，doi chuyin
+0.275	0.835	0.398	4.3.2. Hoa Quyin Inim sinh］ o cung huynh de
+0.275	0.788	0.509	Trong Tu Hoa phai, tir hoa la co si quan trong ciia phuong
+0.216	0.768	0.569	phap luan menh. Neu biet ro tinh huong xiy ra d chc cung do tac
+0.216	0.743	0.572	dong cua tir hoa, khong chi co Igi cho viec luin giai anh huong lau
+0.216	0.722	0.572	dai do t hoa ［nam sinh］ mang lai. ma con luin giai duge cac truomg
+0.216	0.700	0.572	hop tG hoa phat xuat tir doi vani. Nhat Ia ldc lusn dodn luu nien ing
+0.216	0.678	0.569	nghifm, can phai xem xet anh hubng cia tir hoa ［dai van］ doi voil chc
+0.216	0.655	0.572	cung, vi tinh hubing chc cung phi hoa quay lai xung kich, mdi co the
+0.216	0.635	0.149	dua ra Jusn dinh.
+0.271	0.610	0.517	Ndi chung, H6a Quyitn d cung huynh de la chi ve anh em o
+0.216	0.588	0.572	the manh, con chi vi menh tao gibi qudn I tai chinh, gioi xoay
+0.216	0.567	0.572	chuyen tien bac, khong thinh mot cao thi qudn Ii tai chinh thi cang
+0.216	0.545	0.572	Ih ngubi khang sg thifu thon vt tftn boc. Ditu bst khd tur nghi nhat
+0.216	0.522	0.550	Ih. phin nhftu menh tao co stc de khdng benh tat cuc ki manh mel
+0.271	0.498	0.517	Dubi day xin tom tdt chc g tuong co bin cia truing hop Hoa
+0.216	0.478	0.375	Quytn Fnim sink］ o cung huynh de nhu sau：
+0.268	0.453	0.517	（1） Nhu da thust o trude, dbi voi chc cung luc than thi ding
+0.216	0.432	0.569	phuong phap so sdnh dE lufn dodn. Trring hop Hoa Quyien roi vao
+0.216	0.410	0.572	cung huynh de, la chi va tinh quyitn uy. Iuc hinh dong, nhur vay co
+0.216	0.387	0.569	the biet anh em cd uy hon menh tao, cling tich cuc hon menh tao，
+0.216	0.365	0.569	dong thoi cac quyit dinh Ion nho trong nhi cling deu do anh em lam
+0.216	0.342	0.041	chu.
+0.275	0.318	0.509	（2） Hda Quyien con doi bieu cho ki ning chuyin nghitp vil
+0.219	0.300	0.561	niing luc chuyen mion, cho nen anl em cia menh tao phiin nhitu la
+0.216	0.277	0.569	ngudi c6 kining chuyen nghiep. Neu lsy cung huynh de lap thai cuc
+0.216	0.255	0.572	ma tiba Loc va Hi6a Ki nhap "ngi cung"，thi anh em phin nhiteu la
+0.216	0.232	0.186	nguoi co dia vi xi hoi.
+0.271	0.210	0.517	（3） TiGp theo tren, H6a Quyitn & cung huynh de. d trong
+0.216	0.188	0.569	tuy En "haynh no" la co y so sinh ding cip. Cho nen nhing nguiri
+0.216	0.163	0.569	menh tao giao du phin nhieu la ngui co dia vi xi hei cao hon minh
+0.216	0.142	0.569	tao. Do d6 co the suy ra menh tao c6 quan he giao te kha t6t, ma dia
+0.212	0.092	0.033	1$6
+0.487	0.098	0.297	TRUNG CHAU TI VI DAUSO-TOHOA PIAI

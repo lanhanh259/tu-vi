@@ -1,0 +1,35 @@
+0.310	0.919	0.382	voi cong vifc ho deu tim hifu cho thit thaiu dho trudc roi moi lam，
+0.310	0.899	0.385	ngodi vifc phan tich ki huning chc tinh hudng, ho cin c6 bitn phip du
+0.310	0.877	0.385	phong, chusin bi tot de umg bitn cac su kitn ngiu nhiten co kha nang
+0.310	0.854	0.382	xdy ra. Cho nin, nguoi Cu Min thi minh lam cho ngubi ta co cam
+0.310	0.835	0.382	gidc ho lay thai do nghiem tic dE lim vitc va co tinh thin trach
+0.310	0.811	0.385	nhiem. Thien Co 6 cung tai bach, lh nguol thiiu hifu nhin tinh the
+0.310	0.791	0.382	thai, lic gip chuyin bitt cich img bith, diy lh mot loi khi trong lic
+0.310	0.769	0.382	kitim tiin muru sinh. Lic ho bifu hifn nlng luc nay, khong phai la
+0.310	0.747	0.382	pho ditn dE inig phio trong cong vike. ma se ndm bdt bit ai co hoil
+0.308	0.726	0.385	nho, dE bith no thinh diim chuyin hudng khitin holn clrh muu
+0.310	0.704	0.382	sinh dugc thuin Ioi hon. Ngoll ra, Thitn Co co tinh suy li, co ning
+0.308	0.684	0.385	Iuc lien tudng vi sic thuyft phoc, vi viy ngubi co kat chiu minh cach
+0.308	0.658	0.272	nay cing co the dam nhitm cong vifc marketins
+0.349	0.618	0.231	6.1.4. Bgn da tim ding cins vife chm？
+0.349	0.574	0.344	DSi voi ngubi dang o vin xfiu, ho nin binh tinh, khing nen
+0.308	0.551	0.385	nong nay voi vang, mh nen nubi duong tinh thin va gom gop sir
+0.308	0.530	0.385	manh, gitiu tai nlng khong cho l6 ra ngolil, ren luyin thin the， “nap
+0.308	0.508	0.385	dien Iai truoc khi "Ddng son thi khos". Truoc khi nhay len, chung ta
+0.308	0.488	0.385	phai ha nguoi xuding, tur the cing thip thi nhiy len cang cao, ho nin
+0.308	0.466	0.385	xem tinh trang khing thuin Ioi toal y trong nghE nghitp lh tu thel
+0.308	0.443	0.385	thiip tnudc khi nhay vot Jen, diin thor difim nhiy vot. ho co thE nhiy
+0.308	0.421	0.385	vot len cao hon... Ngodi ra, co ki ning muu sinh thor hai, trong thoi
+0.308	0.399	0.385	doi nghy nay lh difu rit cin thet, tikc la ning ki ning muu sinh thar
+0.308	0.379	0.385	hai len thinh difu kin dur bi mnoi c6 the img pho duoe che tinh
+0.308	0.357	0.205	huong bien ding thay doi dot rhienl
+0.346	0.335	0.346	Dubi day ching ta thir phin tich mbt s5 menh bin thuc we vel
+0.308	0.313	0.159	vin de moi truing Lim vifc.
+0.346	0.291	0.051	Vidu 1：
+0.346	0.268	0.346	Ci X cung minh la “Vi Khic, Thien Tubng" toa thi 6 cung
+0.308	0.247	0.385	Than cia nii, cung tai bach la “Liem Trinh, Thifn Phi"， cung quan
+0.308	0.226	0.331	Ioc la Tir Vi day la khung gis ket caiu cf dinh （xem hinh 40）.
+0.349	0.200	0.344	Cung tai bach la chu ve nghe dhuyin min, so tnuong cia
+0.308	0.180	0.385	minh tpo, la cira ngi giao dich trao dai tifn bpc: cung tai bach la ta
+0.308	0.158	0.354	hop "Thien Phu, Liem Trinh"cing toa thi, co tinh chat nhur sau：
+0.308	0.116	0.074	THEN COLAN

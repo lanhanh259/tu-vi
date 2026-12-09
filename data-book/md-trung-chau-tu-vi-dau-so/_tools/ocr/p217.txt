@@ -1,0 +1,36 @@
+0.136	0.935	0.618	khi bị thất nghiệp, rồi dẫn đến tâm tình phiền muộn bất an.
+0.207	0.892	0.129	(8) Thái Âm
+0.207	0.847	0.651	Trong 12 cung ở tinh bàn, Thái Âm có 6 cung vị đồng độ với
+0.133	0.824	0.725	các sao khác; còn 6 cung vị thì độc tọa như cung Mão, Thìn, Tị, Dậu,
+0.133	0.801	0.723	Tuất, và Hợi. Do tùy theo ở cung nào trong tinh bàn mà Thái Âm
+0.131	0.779	0.727	sinh biến hóa ra khác nhau, vì vậy nên căn cứ cung vị mà xem xét
+0.133	0.756	0.199	một cách tổng hợp.
+0.207	0.736	0.649	Theo bí truyền của phái Trung Châu, Thái Âm ở 12 cung đều
+0.131	0.711	0.725	có tên gọi riêng và tính chất đặc biệt của nó như liệt kể dưới đây, tuy
+0.131	0.690	0.725	lúc luận đoán thực tế cần phải linh hoạt, nhưng vẫn có thể dùng đề
+0.131	0.667	0.121	tham khảo.
+0.205	0.645	0.655	Thiên Cơ * ## là Thái Âm ở cung Tí. Chủ về người suy nghĩ
+0.131	0.621	0.723	sâu sắc, giỏi mưu lược, có nội tài, hay quyền biến. Thông thường chủ
+0.131	0.597	0.446	về nam mệnh phú quý, nữ mệnh vinh hoa.
+0.205	0.577	0.653	Thiên Khố * /4 là Thái Âm ở cung Sửu. Thái Dương và Thái
+0.133	0.553	0.721	Âm tương hội ở bản cung, chủ về tính tình hào sảng, tuy có lúc biểu
+0.131	0.530	0.725	hiện chọt âm chợt dương, lúc thì tích cực, lúc thì tiêu cực, nhưng vẫn
+0.131	0.506	0.154	được quan lộc.
+0.205	0.486	0.654	Thiên Muội *4k là Thái Âm ở cung Dần. Lúc này mặt trời
+0.131	0.462	0.723	mới mọc, Thái Âm mất sáng, cho nên chủ về tính hay do dự, phản
+0.129	0.438	0.696	ứng sai lầm, hành động không mang lại hiệu quả tốt cho bản thân.
+0.203	0.418	0.653	Phản Bối & # là Thái Âm ở cung Mão. Cổ nhân cho rằng chủ
+0.129	0.393	0.727	về đại phú, nhưng phải gặp các sao cát hóa Lộc, Quyền, Khoa mới
+0.131	0.371	0.064	đúng.
+0.205	0.349	0.653	Thiên Thường * * là Thái Âm ở cung Thìn, mặt trăng mất
+0.129	0.325	0.727	hào quang, vốn chủ về bất lợi. Nhưng nếu bản cung được các sao
+0.131	0.302	0.723	thuộc hành kim đồng độ hoặc tương hội như Đà La, Thiên Khốc; hay
+0.131	0.280	0.723	được Hóa Lộc, Hóa Quyền, Hóa Khoa hội chiếu, gọi là "Âm tinh
+0.131	0.257	0.474	nhập thổ cách", có thể nắm được quyền bính.
+0.205	0.236	0.651	Thiên Thể *1*là Thái Âm ở cung Tị, còn gọi là "Thất Điện"
+0.133	0.213	0.723	* Kì, chủ về dễ mắc bệnh tật ở mắt, hoặc cận thị, loạn thị, lòa mắt.
+0.131	0.190	0.725	Nữ mệnh chủ về có chồng mà hữu danh vô thực, thường đi xa,
+0.131	0.167	0.725	không ở nhà; hoặc lấy chồng là vì người mà lấy chứ không phải vì
+0.133	0.144	0.721	muốn có gia đình mà lấy. Nếu có Hóa Lộc, Hóa Quyền, Hóa Khoa thì
+0.131	0.099	0.035	220
+0.468	0.100	0.388	TRUNG CHÂU TỬ VI ĐÂU SỐ - TAM HỢP PHÁI

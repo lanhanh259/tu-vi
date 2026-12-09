@@ -1,0 +1,31 @@
+0.275	0.920	0.271	5.5.11. Cung phúc đức phí hỏa
+0.275	0.877	0.275	(1) Cung phúc đức phi Hóa Lộc:
+0.275	0.853	0.394	Cung phúc đức phi Hóa Lộc nhập cung mệnh:
+0.275	0.832	0.509	Là người bụng dạ rộng rải, độ lượng, thích hưởng thụ, có
+0.216	0.810	0.572	phúc ấm của tổ tiên, có tiền để tiêu xài; nhưng không nhất định là có
+0.216	0.787	0.572	đủ phúc phận, phúc khí cũng có lúc sẽ hết, tổ nghiệp có lúc cũng
+0.216	0.763	0.104	không còn.
+0.271	0.742	0.517	Được hưởng thụ cuộc sống vg chồng vui vé, nhựng cũng
+0.216	0.720	0.175	ngăm chứa nguy cơ.
+0.271	0.700	0.435	Có cơ hội kiếm được nhiều tiên, nhẹ nhàng, vui vẻ.
+0.275	0.655	0.428	Cung phúc đức phi Hóa Lộc nhập cung huynh đệ:
+0.275	0.632	0.513	Anh chị em có thể được hưởng phước ấm của tổ nghiệp, sinh
+0.216	0.610	0.379	kế gia đình được tổ nghiệp cung ứng đây đủ.
+0.271	0.588	0.320	Thường hay thủ tạc vui vé với bạn bè.
+0.275	0.542	0.413	Cung phúc đức phi Hóa Lộc nhập cung phụ thê:
+0.275	0.522	0.513	Người phối ngẫu thông, minh, tài cán, có sở trường chuyên
+0.216	0.498	0.569	môn, rất có duyên với người chung quanh, có thế làm việc độc lập,
+0.216	0.478	0.572	sự nghiệp ổn định, trợ lực nhiều cho mệnh tạo, có phúc khí, hôn
+0.216	0.455	0.572	nhân tốt đẹp, công việc hay sự nghiệp găp được co hội tất, phát triến
+0.216	0.433	0.086	thuận lợi.
+0.275	0.388	0.394	Cung phúc đức phi Hóa Lộc nhập cung tử nữ:
+0.275	0.362	0.513	Dùng họ bà con có vận thế tốt, ở bên ngoài có nhiệu trợ lực.
+0.216	0.343	0.193	sản nghiệp phát triên.
+0.275	0.320	0.509	Ra bên ngoài kiếm tiên vì gia đình, có thế mua thêm nhà của,
+0.216	0.300	0.375	nhưng hôn nhân dễ có người thứ ba xen vào.
+0.275	0.255	0.416	Cung phúc đức phí Hóa Lộc nhập cung tài bạch:
+0.271	0.232	0.517	Có thế bỏi dưỡng tri thức cho thị hiếu sở thích của bản thân
+0.216	0.210	0.572	để thành phương tiện kiếm tiên, kết hợp công việc với thị hiếu sở
+0.216	0.187	0.141	thích thành một.
+0.275	0.165	0.420	Có phúc ấm của tố tiên, có tổ nghiệp, được trợ lực.
+0.751	0.112	0.030	437

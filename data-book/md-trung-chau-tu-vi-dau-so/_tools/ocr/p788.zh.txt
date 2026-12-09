@@ -1,0 +1,34 @@
+0.196	0.931	0.646	Y nghia co ban cia Tham Lang Hoa Quyen la lam tang duc
+0.120	0.908	0.714	vong cua nd, bat ke la ham mubn vat chat hay duc tinh dfu nhu vay
+0.199	0.888	0.645	Tren doi khong tha khong lam gl ma co duysdifuminh
+0.121	0.864	0.725	muon, do dd Tham Lang Hoa QuyEn can phai canh tranh o tumg
+0.119	0.842	0.731	lanh vuc,hon nira,co liic con co bieu hien khong tir thu doannko，
+0.118	0.819	0.700	dvcng nhin do db cing sE lam ting vat va kha ly sho thinlaim
+0.199	0.798	0.649	Tham Lang co y vi giao tE thu tac, sau khi Hba Quytn, bi
+0.121	0.774	0.731	thanh ua lay giao te thi tac lam thi doan de tien hanh canh tranh.M
+0.121	0.751	0.732	vay thuimg phai vao nhimg noi phong hoa tuyet nguyet; do ban
+0.120	0.728	0.503	than cung nang duc tinh, nen dE xay ra su ca.
+0.199	0.706	0.657	Nit menh Tham Lang Hoa QuyEn, neu thieu tu duing se de
+0.119	0.683	0.740	hi sinh than xac de theo dudi muc dich. Neu co caic sac phu, ta hou
+0.119	0.659	0.740	hgp, ma cung phic dirc khong co cac sao dao hoa. phain nhieu se dx
+0.119	0.635	0.741	toan luc de theo duai su nghiep, cang Bap phai canh tranh cang tang
+0.119	0.612	0.742	sirc manh, den nai co the quen ca chuyen gia dinh khong lo toi. Vi
+0.121	0.588	0.740	vay cung ditn trach, cung phu the, va cung tir nir khong nen Bp
+0.119	0.567	0.745	Thien Co Hba Ki. Cung nao gip nd se la phuong difn bifu hien
+0.119	0.539	0.745	nhimg khiem khuyet dang tiec trong cudc doi, Nam menh huy cing
+0.119	0.517	0.748	co cing mot tinh chat, nhumg do hoan canh xa hoi, bieu hien au te
+0.119	0.491	0.339	thubng thuong hba hoan hon.
+0.199	0.468	0.669	Tham Lang Hba QuyEn d6ng d6 vti Hba Tinh, Linh Tinh
+0.119	0.444	0.749	cing chi ve phat dot ngot, nhung thuong chi phat dot ngot ve s
+0.119	0.419	0.747	nghiep, ma khong chu vE phat tai, va con co nguy co phat len mo
+0.117	0.395	0.749	cach nhanh chong va suy sup cing nhanh chong. Nhat la nguo lao
+0.119	0.371	0.725	viec trong chinh giti nen xir su cain than, rat de than bai danh Wkt.
+0.197	0.323	0.674	Tham Lang Hoa QuyEn & hai cung Tihoac Ngo: c6 Pha Quin
+0.117	0.299	0.756	That Sat hai chieu; d6i cung la Tir Vi doc toa. Tham Lang ding 6i
+0.117	0.272	0.758	vGi Loc Ton, hoac dugc Loc Tan chieu xa. Tham Lang Hoa Quyta。
+0.117	0.248	0.756	cung Ti, duc tinh ning hon ham muon vat chat, d cung Ngo thu hae
+0.117	0.225	0.758	muon vit chat nang hon duc tinh. Do Hoa QuyEn ma con BAp l
+0.117	0.200	0.760	Ton, nen Lam manh them tinh chat theo duai duc vong vi wy d
+0.116	0.174	0.759	thich hopp Lam an kinh doanh aic lap, khong nen herp ise voh megi
+0.114	0.149	0.581	khhc, cang khong chi vE Lam vifec cho nguoi khbc.
+0.116	0.109	0.251	KMAM THIEN GLAM N CAF

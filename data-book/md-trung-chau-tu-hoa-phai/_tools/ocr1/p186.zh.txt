@@ -1,0 +1,33 @@
+0.212	0.918	0.580	sinh］ la co tac dung tifn toi tir tir, cung chi ve nguoi phoi ngau se
+0.216	0.893	0.357	khong can du vio su nghiep cia menh tao.
+0.271	0.873	0.520	（10） Cung phu the la cung vi khi s6 cia cung thifn di, truing
+0.216	0.852	0.572	hop c Hoa Khoa d aung phu tht, la chi vi mnh tao ra ben ngoii, di
+0.216	0.828	0.576	xa dieu binh an, cing chi ve tinh hubng di cong tac xa kha tot dep. co
+0.216	0.808	0.361	the xir li hiru hieu va hoan thanh nhiem vu.
+0.271	0.783	0.517	（11） Cung phu the la cung vi giao dich ciia cung phic dic，
+0.216	0.762	0.576	tnuing hop H6a Khoa d cung phu the, thuong thuong menh tao co
+0.216	0.738	0.506	bieu hien t6t, EQ cao, rit kho vi xung dong ma pham sai lam
+0.275	0.697	0.513	Lic xemn ve moi rang budc hon nhan cia vg chiong Hoa Khon
+0.219	0.675	0.565	xuat hien G cung phu the, chi co the bio dim gila hai ngubi bi ngoal
+0.216	0.652	0.576	c vi hoa hop, hofe ton trong nhau, nhung khong the bao dam hon
+0.212	0.630	0.580	rhan co ko dai hay khong, diem then chot cia tinh hudng hon nhan
+0.212	0.608	0.580	kio dai ta o tinh on dinh caa cung phic dirc, vi vay lue bio ve doi
+0.216	0.585	0.572	voi hon nhan, kat cfu tot nhat la Hon Khoa Inim sinh］ o cung phis
+0.216	0.562	0.037	CuG
+0.275	0.518	0.357	4.4.4. H6a Khoa ［nim sinhl ecung tir ner
+0.271	0.472	0.520	Neu Hoa Khon ［nam sinhj o cung tr na, phian nlieu menh
+0.216	0.452	0.569	tao khong ndm duoe iuc tdc dong cia Hon Khoa, nhumg khong phal
+0.219	0.430	0.565	menh tao mat hoin toin sire manh cia Hoa Khoa mi vin co the dur
+0.212	0.408	0.576	vho tde dung cia cung tir na di gian tiep co duoc Juc bio ve vi su
+0.216	0.385	0.576	Am tro cia Hoa Khoa. Do do, sau khi sinh con thi luc thc ding cia
+0.216	0.365	0.576	Hoa Khoa moi xust hitn: bat kE menh tao hay con cai. lic nay Hoa
+0.216	0.342	0.186	Khoa mdi co j nghia.
+0.271	0.318	0.520	Noi chung, Hoa Khoa d cung tir nc la chi vi con cai khong
+0.234	0.295	0.539	hich ngom, quay pha hay gay phien phirc, ma rst co khi cha
+0.230	0.277	0.543	zoan hien; khong nhimg uu tG hon menh tao, ma thanh tuu va tad
+0.216	0.252	0.576	tinh cia ching thijm chi con t6t hon ngubi phoi ngiu; xet o goc do
+0.219	0.232	0.565	she cho, bio ve, co the thay tinh yeu thuong va su quan tam chin
+0.219	0.208	0.561	sde cta menh tao doi voi con csi, khong de con cai bi ngoai luc giy
+0.216	0.187	0.394	ton hai, con het Jong nuoi day con cai thanh tai.
+0.271	0.165	0.517	Dubi day xin tom tat cac j tuong co ban cia truing hop Hoa
+0.216	0.142	0.327	Khoa ［niam sinh］ o cung tir ni nhu sau：

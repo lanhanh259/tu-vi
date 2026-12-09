@@ -1,0 +1,37 @@
+0.209	0.937	0.548	Thien Dong lac ham gip sat tinh, chi co mot con trai.
+0.211	0.914	0.643	Thien Dong, Cu Mon, chi ve co ba nguoi con; them tir sat，
+0.133	0.892	0.719	Dia Khong. Dia Kiep, chu ve co mot nguoi con. Neu co them Hoa Ki.
+0.133	0.870	0.721	Dai Hao, chu ve con cai nhieu benh tat, nan tai, pha tan,hao tai, ve
+0.133	0.849	0.715	sau con bi hinh khac; nen cho lam con nuoi nguoi khac, hoic o rieng.
+0.211	0.826	0.641	Thien Dong, Thien Luong, chi va sinh con gai trudc sinh con
+0.133	0.803	0.368	trai sau la thuan, con cai hai nguoi.
+0.211	0.781	0.645	Thien Ding, Thai Am d cung Ti, chi ve co nam ngudi con，
+0.136	0.758	0.717	nhieu gai, it trai la quy; o cung Ngo, chu ve co hai nguoi con, cing
+0.136	0.735	0.719	nen sinh gai truoc. Co them Thien Hinh dong cung, chu ve con bi
+0.136	0.713	0.717	pha tuong hoic xa cha me: gip them sat tinh, nen xin con nuoi, con
+0.136	0.692	0.271	chi ve con cai huong noi.
+0.211	0.648	0.160	（6） Liem Trinh
+0.214	0.624	0.639	Liem Trinh rat ua turong hoi voi Thien Phu, chi ve sinh quy
+0.136	0.601	0.209	tir, co ba nguoi con.
+0.214	0.579	0.643	Liem Trinh Hoa Ki, chu ve con cai nhieu nan tai tat benh，
+0.136	0.556	0.199	hoac bi pha turong.
+0.214	0.535	0.641	Liem Trinh hoi That Sat, Pha Quan, Tham Lang, chi ve con
+0.136	0.512	0.218	cai bi"hinh thurong”
+0.214	0.490	0.639	Liem Trinh hoi tir sat, Dja Khong, Dia Kiep, Thien Hinh, chi
+0.136	0.469	0.168	vE xin con nubi.
+0.213	0.445	0.639	Liem Trinh lac ham d cung tir nit. gap cat tinh, cing bi "hinh
+0.135	0.423	0.101	thurong".
+0.214	0.401	0.641	Liem Trinh doc toa d cung mieu vugng, chi vE mot trai mot
+0.135	0.379	0.610	gai; d cung binh, co mot trai; d cung ham, chi vE co "khac"
+0.214	0.356	0.639	Liem Trinh, Thien Phi, chi ve co ba nguoi con, con co quy
+0.137	0.334	0.715	tir, con cai tinh tinh cain than, trung hau, van nha; gap Vin Xuong，
+0.137	0.312	0.715	Van Khic, chi vE con cai phat quy, nhumg khong chi vE phi. Neu
+0.135	0.289	0.473	co Van Khic dong do thi chi vE "'hinh khac”.
+0.215	0.266	0.635	Liem Trinh, Tham Lang, chi vE it con trai; them cat tinh cing
+0.135	0.244	0.715	chi co hai nguoi. Gap them Vin Xuong, Vin Khic, chi ve thong
+0.138	0.222	0.643	minh, nhay ben. Gap them sat tinh thi chi ve ca the hu nhugc.
+0.215	0.200	0.635	Liem Trinh, Thien Turong, chi ve co hai con, con cai trung
+0.136	0.176	0.318	hau, co the git gin gia nghiep.
+0.215	0.157	0.635	Liem Trinh, That Sat, chi va co doc; Hba Ki ma them cat tinh，
+0.138	0.111	0.232	KHAM THIEN GIAM BI CAP
+0.801	0.110	0.043	201

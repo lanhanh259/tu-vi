@@ -1,0 +1,22 @@
+0.341	0.918	0.354	- Cung vị quan lộc của cung phụ mẫu lập thái cục là cung nô
+0.305	0.897	0.026	bộc:
+0.344	0.874	0.349	Có thể xem vẽ vận khi của cha mẹ, tham chiếu phối hợp với
+0.305	0.852	0.390	cung thiên di có thể xem về tuổi thọ của cha mẹ. "Ta" là do cha mẹ
+0.305	0.832	0.390	sinh ra, cung nô bộc là "nhân" trước kia của "ta; cho nên cũng chủ vẽ
+0.308	0.810	0.387	tai kiếp của mệnh tạo. Cung phụ mẫu là chủ về danh vọng, nên cũng
+0.308	0.788	0.387	có thể dùng để xem danh vọng, địa vị xã hội của mệnh tạo sẽ biến
+0.305	0.766	0.390	hóa cát hung thế nào trong tương lai. Lí này rất rõ, địa vị xã hội của
+0.308	0.744	0.387	mệnh tạo thành hay bại, đương nhiên phải do "đại chúng trong xã
+0.305	0.724	0.200	hội" (cung nô bộc) cùng nhận định.
+0.346	0.680	0.349	- Cung vị điên trạch của cung phụ mẫu lập thái cực là cung
+0.344	0.635	0.351	Có thế xem về hoàn cảnh (trường học) học tập tốt hay xấu.
+0.308	0.614	0.387	Cung phụ mẫu là danh vọng, cung vị điên trạch là noi danh vọng
+0.308	0.593	0.387	quy vẽ, là nơi tằng chứa danh vọng, cho nên củng dùng để xem mức
+0.308	0.571	0.354	độ sự nghiệp phát triến do danh vọng và địa vị xã hội mang lại.
+0.344	0.529	0.351	- Cung vị phúc đức của cung phụ mẫu lập thái cực là cung
+0.308	0.507	0.059	điễn trạch:
+0.344	0.485	0.349	Xem thị hiếu, sở thích, lí tưởng, hứng thủ và phúc phận học
+0.305	0.463	0.103	hành của cha mẹ.
+0.346	0.421	0.349	- Cung vị phụ mẫu của cung phụ mẫu lập thái cực là cung
+0.308	0.397	0.056	phúc đức:
+0.344	0.377	0.149	Xem phúc ăm của tố phụ.

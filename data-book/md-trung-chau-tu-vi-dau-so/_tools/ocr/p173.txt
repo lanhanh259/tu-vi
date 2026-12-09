@@ -1,0 +1,61 @@
+0.138	0.938	0.717	Món" và "Thiên Co, Thiên Lương" đều chủ về tải ăn nói, vi dụ như
+0.138	0.914	0.600	rất thich hợp trong việc dẫn dụng điều luật. (Xem hình 53)
+0.144	0.876	0.076	PHỊ MAT"
+0.279	0.876	0.025	TI
+0.318	0.876	0.080	PHÚC ĐUC
+0.439	0.879	0.039	NGO
+0.499	0.879	0.099	ĐIỄN TRẠCH
+0.680	0.877	0.089	SỰ NGHIỆP
+0.797	0.878	0.045	THÂN
+0.146	0.863	0.078	Tu Vi mavny:
+0.146	0.851	0.084	Thất Sảt hinh
+0.144	0.812	0.049	MỆNH
+0.259	0.814	0.039	THIN
+0.679	0.817	0.087	GIAO HẾU
+0.805	0.815	0.035	DAU
+0.146	0.802	0.091	Thiên Cơ niếu
+0.680	0.803	0.099	Phá Quản hôm
+0.146	0.789	0.121	Thiên Lương nưng
+0.680	0.791	0.109	Liêm Trinh bình
+0.142	0.751	0.080	HUYNH ĐẸ
+0.257	0.754	0.039	MAO
+0.680	0.754	0.074	THIÊN DI
+0.797	0.754	0.046	TUẤT
+0.142	0.738	0.113	Thiên Tưởng hôm
+0.140	0.690	0.070	PHU THẺ
+0.259	0.691	0.035	DÂN
+0.316	0.693	0.051	TỪ NỮ
+0.441	0.692	0.035	SỮU
+0.493	0.693	0.085	TÀI BẠCH
+0.676	0.692	0.078	TẠT ÁCH
+0.809	0.691	0.029	HOI
+0.142	0.677	0.117	Thải Dương vượng
+0.316	0.680	0.092	Vo Khúc miều
+0.503	0.679	0.109	Thiên Đòng vượm
+0.678	0.679	0.115	Thiên Phủ vưng
+0.142	0.666	0.084	Cụ Món niéu
+0.316	0.666	0.111	Tham Lang niêu
+0.501	0.669	0.084	Thái Âm miéc
+0.456	0.620	0.062	H. 53
+0.205	0.573	0.647	Thiên Cơ chủ về thay đồi, hiểu động, trôi nồi, phản ứng nhạy
+0.131	0.552	0.721	bén; Thiên Lương thì giữ nguyên tắc, theo luật lệ; hai sao kết hợp,
+0.129	0.528	0.723	sức phân tích sẽ rất cao cường. Đặc điểm của tinh hệ ở bản cung là,
+0.131	0.505	0.719	nêu gặp các sao sát, hình, kị, thì Thiên Lương sẽ lộ ra tính chất cô độc
+0.131	0.483	0.719	và hình khắc, bất kể mệnh nam hay nữ mệnh, đều ít có duyên phận
+0.131	0.461	0.127	với lục thân.
+0.201	0.437	0.649	"Thiên Cơ, Thiên Lương" sẽ rất cát nếu gặp Tả Phụ, Hữu Bật,
+0.131	0.414	0.721	Văn Xương, Văn Khúc; sẽ khiến cho tài năng đủ để vận dụng, có thể
+0.129	0.392	0.423	trở thành nhân vật có địa vị trong xã hội.
+0.203	0.370	0.647	So sánh hai cung Thìn và Tuất, cung Thìn có "Thiên Đồng,
+0.131	0.350	0.721	Thái Âm" và "Thái Dương, Cự Môn" hội hợp, đều nhập miếu, thừa
+0.129	0.324	0.721	vượng; còn ở cung Tuất các sao hội hợp đều lạc hãm, cho nên cung
+0.129	0.302	0.495	Thìn tốt hơn cung Tuất nhiều, cách cục khá cao.
+0.203	0.279	0.649	Nữ mệnh rất ngại Thiên Cơ Hóa Kị, Cự Môn Hóa Kị, hoặc
+0.129	0.258	0.721	Thái Âm Hóa Kị: nếu gặp sao kị hội hợp, còn gặp thêm Địa Không,
+0.131	0.235	0.719	Địa Kiếp và các sao hình, sát, thì "lực hình khắc" chồng con càng
+0.131	0.211	0.719	nặng. Tuy chủ về sống thọ, nhưng đời người khó tránh cô độc, vì vậy
+0.131	0.189	0.440	nên kết hôn muộn, cũng nên có con muộn.
+0.205	0.166	0.647	Đại hạn hay lưu niên gặp "Thiên Cơ, Thiên Lương", chủ về
+0.131	0.144	0.719	trải qua phiến phức, bất hòa, tranh chấp mới có thay đổi để thành
+0.131	0.104	0.039	176
+0.456	0.104	0.394	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

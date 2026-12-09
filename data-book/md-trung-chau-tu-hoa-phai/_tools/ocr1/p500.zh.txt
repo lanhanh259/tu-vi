@@ -1,0 +1,35 @@
+0.216	0.920	0.572	Iic chi la co y ra uy, nhung khong phai lic nao cing vay, co Jic sim
+0.216	0.898	0.572	Ion nhung mua nho, hoic co y hur truong thanh the trong do, Xin
+0.216	0.875	0.572	ding quen, minh bin Ia cia menh tao, co the noi nguoi nao ket hon
+0.216	0.853	0.572	voi menh tao cing se co nhimg phan img nay, cho nin chinh mfnh
+0.216	0.832	0.572	tao la ngubi tao ra hoan canh duong thanh nhimg phin img "khong
+0.216	0.810	0.260	dang co" cua nguoi phbi ngau.
+0.275	0.787	0.513	- Minh tao co the tiep nhin quan niem kit hon mot cach chop
+0.216	0.765	0.572	nhoang, vi cing c6 co hoi kft hon chop nhoing, vi c6 y tuong "teng
+0.216	0.743	0.572	set ai tinh"； neu sao tu Hoa Quyin ning khi dio hoa, thi khong ngoei
+0.216	0.720	0.517	trir kha ning minh tao se gip canh ngo dao hoa tinh qua dem.
+0.275	0.698	0.513	• Lic xiy ra dong thai tu Jfba Quyin, no se thc dong din doi
+0.216	0.677	0.569	cung, y tuong la: sau khi ket hon minh tgo se bi thic diy phai dfe
+0.216	0.655	0.572	tam tri vho sur nghitp. Neu mang Iuc thc dong niy biein thinh tro luc
+0.216	0.633	0.572	thi cing duoc, si kich thich menh tao sinh ra ndng luong sung man，
+0.216	0.612	0.572	nhung it nhieu thi ngvoi phoi ngfiu cang se can thiep vio su nghitp
+0.216	0.588	0.123	cua menh tao.
+0.275	0.568	0.513	• Ngubi phoi ngilu cin dugc ton trong, duoc kihich Ie. dE co
+0.216	0.545	0.569	the tep nhan su giao luru trao doi mot cach diu ding. N4fu khoog, ce
+0.216	0.522	0.572	de xdy ra chuyin khong vul, cudi cing ngubi phdi ngiu cang khong
+0.216	0.498	0.572	di menh tgo qudn thdic, vi khi the cia ngubi phoi ngau co the manh
+0.216	0.477	0.126	hon menh tgo.
+0.275	0.455	0.513	• Cung phu the tu Hoa Quytn Ih co diem khd oding voi nhau
+0.216	0.433	0.572	den bac diu, nhumg khong phai hi thiy tu Hon Quyin thi dodn se li
+0.216	0.412	0.572	hon, boi vi con phai xem xeit cung wi khi s6 cia cung phu the, tie ket
+0.216	0.388	0.572	cflu chch cuc che sao cia cung phic dirc, moi co thE lh dodn co li hon
+0.216	0.367	0.100	hay khong.
+0.275	0.322	0.513	Tinh huong tur H6a Quyitn thuat o tren, lic gap tir hoa （nim
+0.216	0.300	0.569	sinh］ dong cung, thi se xay ra bien hoa khac, vi du nhur lic cung phu
+0.216	0.278	0.572	the thay Hoa Quyin （nim sinh］ con tur Hoa Quyirn, chi ve kihuynh
+0.216	0.255	0.572	huong bi nan la ngubi phoi ngau, tuirc la tir lic lam ngubi phoi ngau
+0.216	0.235	0.290	cia menh tao la ho se rat kha so...
+0.275	0.188	0.268	（3） Cung phu the tur Hoa Khoa：
+0.271	0.168	0.517	Trong menh bin cia menh tao co hien tuong sinh menh the
+0.216	0.145	0.569	cua tha nhin, nhung d6 tuyet dbi khong phai la quy tich cia sinh
+0.216	0.102	0.160	KILSN THIEN BI NGHI

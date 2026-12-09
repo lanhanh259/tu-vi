@@ -1,0 +1,37 @@
+0.212	0.917	0.576	vuongi Neu dung, du cap cao hay cap thap cung ceu luan la cach ha
+0.212	0.898	0.576	Iuru, khong phai la cap thurong ding （vi kicu tam tinh vui ve cia de
+0.212	0.873	0.576	vuong nhu dim dem phai co hang tram cung phi hau ha, hoic xem
+0.208	0.852	0.390	no le quyat chifn sinh tir trong dfu truing...）.
+0.268	0.807	0.260	（1） Cung thien di tu Hoa Loc
+0.271	0.787	0.517	Cung phic dirc con chi vie di ving vang cia EQ. Nhumng EQ
+0.208	0.763	0.580	cao hay thap? SE cong pha dbi voi loai ngubi nho, su tinh nio, hay su
+0.208	0.742	0.584	vit gi? Con doi voi su vu nao thi bitu hien EQ cao, co the "ndi sap
+0.212	0.718	0.580	tneke mjt van khong doi she? Nhimg dieu nay phai xem xet cac sao
+0.208	0.698	0.580	o cung thien di. Hon nia, cung phic dic con Ja cung vi khi s6 cua
+0.208	0.675	0.584	cung phu the, cho nen chc sao trong cung co the noi lha dong kha
+0.212	0.653	0.580	nhieu vai tro! Vi vay, nfu chi don thuin mudn biet ve trang thai than
+0.208	0.632	0.584	tam dieu tift the nao. tam tinh co vui ve hay khong. v.v.. thi xem xet
+0.208	0.610	0.201	chc sao d cung thifn di.
+0.268	0.587	0.520	Durdi day Ia cac y tuong co bin cia truing hop cung thien di
+0.208	0.565	0.104	tur Hon Loc
+0.268	0.542	0.524	（1） Nguoi c6 Hoa Lic ［nim sinhl o cung thien di, thuing co
+0.212	0.520	0.580	thai do lac quan vie vien canh tuong, lai: ldic khong dugc nhu y. van
+0.208	0.497	0.584	theo duoi li tuong mot chch sung man. Ditu niay khong Ien can
+0.208	0.475	0.584	nhfeu dfn vife co thue dung hay khong, Ih chi lh dit ra muc tieu di
+0.208	0.452	0.584	bin than co gaing: duong nhien khong phai muc tieu no caing co the
+0.208	0.428	0.580	thuc hien duoc. Nhung nguoi co minh cich nay khong din noi vi
+0.208	0.407	0.580	khong cich nio hoin thanh tam nguyen ma chan nin, sup d6 chi khi.
+0.212	0.385	0.576	Cin hifn tugng cung thien di tu Hoa Lo, la hien tuong chi xiy ral
+0.212	0.362	0.580	Iic di xa mot thoi gian ngin d ben ngoii, khdc voi thai do lac quan
+0.208	0.340	0.584	tien tha baim sinh; dhy la hanh vi xay ra doy' thirc thay doi theo hoan
+0.208	0.318	0.584	canh, dfeu kifn tat nhien cua no la do d xir la mi sinh ra chim d5m
+0.208	0.295	0.480	trong dat lac, huong thu. tham chi la tinh cam buong tha.
+0.271	0.273	0.520	（2） Nhung nguoi c6 inenh cich nay di roi vao tinh trang "ra
+0.208	0.250	0.584	ngoii giai buon, de doi liy tam trang t6t"， nhung khong co nghia he
+0.208	0.227	0.584	la nguoi lec quan; nhung ngoai duyen va duyen voi nguoi chung
+0.208	0.205	0.584	quanh cia ho cing khong gi6ng nhur truing hop Hoa Loc （nam sinh｝
+0.208	0.185	0.584	ia co tinh lau dai, ma vi bi anh huring cia hoin cainh Iam xung dong
+0.208	0.160	0.584	tinh cam, nhimg bieu hien nay thuong chuong chi xay ra o mot noi
+0.208	0.138	0.584	aic biet, bi bau khong khi cia hoin cinh gay anh huong lam mat li
+0.212	0.092	0.030	$28
+0.491	0.095	0.301	TRUNG CHAU TIVI DAU SO-TOHOA PHAT

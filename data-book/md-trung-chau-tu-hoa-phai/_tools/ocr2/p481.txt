@@ -1,0 +1,33 @@
+0.308	0.919	0.210	4.16. HÌNH PHÚ CỦA VĂN KHÚC
+0.346	0.877	0.223	4.16.1. Ý tượng cơ bản của Vin Khúc
+0.349	0.833	0.064	Giới thiệu:
+0.346	0.811	0.346	Vẫn Khúc là sao tải nghệ, thuộc tinh ngũ hành là âm thủy.
+0.308	0.791	0.385	cho nên bao gồm tài nghệ. khẩu tài, tiên bạc, tình cảm đều có tính
+0.305	0.769	0.390	chất nhu và có tính chất lưu thông. Trường hợp Văn Khúc tọa thủ
+0.305	0.747	0.390	cung mệnh, mệnh tạo rất có duyên với người chung quanh, tâm tư tẽ
+0.305	0.726	0.387	nhị ngoại trử tính chất đa sâu đa cảm, còn nhu nhược, thiếu quyết
+0.308	0.704	0.387	đoán. Văn Khúc có thiên hướng không theo con đường khoa cử, mà
+0.308	0.682	0.387	dùng tải nghệ để tim công danh; cũng có khẩu tài, sở trường hát
+0.308	0.660	0.069	xướng. v..-..
+0.346	0.616	0.346	Rất có khiếu thăm mì, nghệ thuật, có khẩu tải, văn chương
+0.308	0.594	0.385	khá tốt, có thiên hướng ở linh vực văn học, văn nghệ phi chính
+0.305	0.572	0.387	thống, bao góm cả thần học, triết học, huyên học, tôn giáo, mệnh li
+0.305	0.551	0.318	học. Nhưng vì tính chất nhu, nên tâm trang hay thay đối.
+0.346	0.505	0.346	Vân Khúc và Văn Xương cùng là sao thuộc hệ giò; thông
+0.308	0.485	0.385	thường tính chất của sao hệ giờ là biểu hiện với tốc độ nhanh. Cho
+0.308	0.463	0.385	nên người có Văn Khúc ở cung mệnh khá mẫn cảm vẽ phương diện
+0.308	0.439	0.385	tỉnh cảm, đa tinh nhưng không chuyên nhất, thích nghiên cứu các
+0.305	0.418	0.387	vấn để hóc búa, nhưng lại bị các văn để này đinh vào, cho nên cuộc
+0.308	0.397	0.292	đời thư bị nhiêu chuyện bám chất không bỏ ra được.
+0.344	0.375	0.067	Hình thái:
+0.346	0.354	0.346	Nam mệnh tuấn tú, hơi có chút mùi phần son; nữ mệnh thì
+0.305	0.330	0.313	mi thanh mục tú, vớc người thon thả, có khí chất mì nữ.
+0.344	0.308	0.074	Vị tri địa lí:
+0.346	0.288	0.346	Nhà hát, sân khấu biếu diễn nghệ thuật, phòng triên lâm, hí
+0.308	0.266	0.385	viện, truyền thông, tòa soạn, tạp chí, nhà xuất bản, đỗ có, vật phẩm
+0.308	0.242	0.385	tính xáo, của hàng áo quản và đỗ trang sức, thời trang , thẩm mĩ
+0.305	0.221	0.100	viện, trường học.
+0.346	0.199	0.121	Kiến lập quan niệm:
+0.346	0.178	0.346	Văn Khúc và Văn Xương là cặp sao đỗi, nhưng Văn Xương
+0.305	0.133	0.079	THIÊN CƠ LIỆN
+0.664	0.128	0.023	487.

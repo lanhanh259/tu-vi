@@ -1,0 +1,36 @@
+0.346	0.916	0.349	Thien Dong ih phdc tinh soi la TPhndic'， la bod vi "khic phuc
+0.305	0.896	0.390	duoc kh6 khin rGi dat dEin thinh cing . Thien Ding o cung minh la
+0.305	0.877	0.387	chii vE khong dura vao t6 nghitp, tay tring iamnin. Neu t5 nghitp to
+0.308	0.854	0.385	tit, ngubi Thitn Ding thi minh si phu long ki vong cia song thin，
+0.308	0.832	0.387	ma tu lip sur nghitp rieng cis minh. Vi Thien Bing ia logi sao chi ve
+0.308	0.810	0.387	tinh thin, tuy cing de chim dim trong canh nhin ha, nhumng noi
+0.308	0.788	0.385	chung, ngay ch truing hop sinih ra trong cinh giiu co, cing deu co）
+0.305	0.766	0.387	Iic gip phbi irbc tro, sdng gi6, cho nin chi cin b canh ng6 kich thich
+0.305	0.744	0.390	hofe sau khi tri tue duoe khoi mo thi tinh thin ngudi nay se hung
+0.305	0.722	0.387	phain. “Ke thi" cia ngubi c6 Thitn DSng thi minh Ia, vE tinh thin
+0.305	0.699	0.387	ho thuing chm thay khiong butt phali Lamn sao, bi rai, ling ting vel
+0.308	0.678	0.385	tinh cim hon nhin. Nhimg Iuc xung kich nay thbng se khitn nguol
+0.308	0.657	0.385	c6 Thitn Ding thi mtnh rol vho tim trang bat On, thim chi phat
+0.305	0.635	0.387	cuong, Nhat la khi noi sdu thlm nhit trong tim hin menh tao c6 m.ic
+0.308	0.613	0.385	cim vi cu6ng lh "cao hon moi ngubi mot bic'. du mlc clm vi cufng
+0.308	0.591	0.385	rat kho co doi tuong cu thf, nhung chin tuing s thuc Ik: nguwii nby
+0.308	0.569	0.385	c6 thin kinh cim gibc rat vi l, cho nin, khing the noi trdinh la bain
+0.305	0.545	0.387	thAn Thien DGng co gene bu sfu. Vi viy lic chiu ap luc nghitm
+0.305	0.524	0.385	trong, ho rit de mlc che chimg bfnh tinh thin, thin kinh. Vi du nhu，
+0.305	0.502	0.387	IGc elng thing thi dsu bung titu chiy hofe thiin dfu thong （dau nira
+0.305	0.480	0.387	dsu） hofc roi loan nhip tim. Nguti co Thiln Ding thi minh trong
+0.305	0.460	0.364	mot s6' kit ciu se de mbc binh rfi loan noi tiel hofe chimg au siu
+0.346	0.434	0.346	Truing hop Thitn Ding d cung tai bech lh chia vE meinh too
+0.308	0.414	0.385	c6 tai nght, so truing a5c bift: dhy cing Ih phuong thirc muu sinh
+0.308	0.394	0.385	cia menh too. Phin tich cich doi nhin xi tihe cing lay Thitn DSng o
+0.305	0.372	0.387	cung tii bach dE giang giai Y huong cia Thitn Ding 6 cung tai bach
+0.305	0.348	0.387	Ia difu hoa, hoa giai, trong tai tu vin va huaing thu. VEnghe nghitp
+0.308	0.328	0.385	co the tir chic tinh chat trin mi suy ra d5i tuyng cu the, cho nen co tihet
+0.305	0.306	0.387	quy nap thanh nguoi chi tri, ngubi tro giip, va ngubi tham du hoot
+0.308	0.285	0.385	dong xa hoi. phic boil, cing ich. Cing do Thitn Ding la xu hubng ve
+0.305	0.263	0.387	tinh thain, cho nen c6 the lh bie si tim li, dai sur menh li, nhi thoi
+0.305	0.242	0.387	mitn, nhin vitn doin the tin giho, nhin vien hba giai tur phip, hoic
+0.305	0.221	0.313	chuyin vitn dim phan trong thinh gisi va thong gioi.
+0.346	0.199	0.344	Thien Ding c6 thien hudng o phuong dien giti tri, nghe thust
+0.305	0.177	0.387	va cing dung giso hoa. Cho nen co the li nghe si bieu dien, ca si, vi
+0.305	0.155	0.385	su, vii cong, nguii lamn cing tic vin hba nghe thust. giso su, v.v...

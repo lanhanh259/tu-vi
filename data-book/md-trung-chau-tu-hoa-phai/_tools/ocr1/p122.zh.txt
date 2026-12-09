@@ -1,0 +1,35 @@
+0.212	0.918	0.576	vi tam tinh da xic dong cang la turong trung cho sur tu tan li hop rat
+0.212	0.895	0.576	nhanh, rat gap; nguoi ngoai se cho rang ho la ngubi khong chuyin
+0.212	0.873	0.175	nhat trong tinh cim.
+0.271	0.828	0.513	Hoa Loc d cung tai bach, hifn tuong phai sinh cia Hoa Loe
+0.216	0.807	0.572	qua nira khong thoat khoi van de tien bac. Bat luan la theo duoi tinh
+0.212	0.783	0.576	yeu, hay la thai do day cam tinh voi ban be, deu se khien menh tao
+0.212	0.763	0.576	phai chi ra tien bac. Neu thao luan chi tiat, thi caic sao H6a Lie nhu
+0.216	0.742	0.572	Vi Khiie, Thai Am, Liem Trinh, Tham Lang, la co bieu hien muu lpi
+0.212	0.718	0.576	tien bac ril ro ret: con Thai Duong, Cu Mon thi phai xem mirc do
+0.212	0.697	0.576	mitu vuong loi ham, de quyet dinh tien vao nhitu hay it, trong do
+0.212	0.675	0.572	tai lgi cia Cu Mon thuring thuing khong nhur ngudi binh thubng，
+0.216	0.652	0.572	cit gifu rat tot, khithn cho ngubi ta khing dodn ra dugc, con Pha
+0.216	0.628	0.572	Quin Hoa Loc, thi phin Ion phai xem Phd Quan o cung vi nio ma
+0.216	0.608	0.572	dinh, hon nira con tiy theo tinh mao hieim, tam tinh thodi mai, tam
+0.212	0.585	0.576	trang duoc nhu g cia no. Do d6 luin dodn truing hop Hoa Loc o
+0.216	0.562	0.572	cung tai bach tuy Ih c mot sd y tugng co ban, nhung con phai xem
+0.216	0.542	0.572	xet phoi hop vi tinh tinh cin sao hoa va mic d0 bitin hoa cia no o
+0.212	0.518	0.576	trong cung vi ndu muon lugn dodn tinh t hon, thi phai xem xet tinh
+0.212	0.498	0.234	hinh cung tai bech phi hoa.
+0.271	0.453	0.357	4.2.6. Hoa Loc Inam sinh］ o cung tat ich
+0.275	0.408	0.513	Cung tat ach trong Tir Vi Diu sa, thong thuing la cung ding
+0.216	0.387	0.572	de xem ve benh tat, sirc khoe; vi no chi ve sirc khde co the, nen
+0.219	0.363	0.561	huyien nghia ctia no la chi ve "csi tar toin the, khong chi don thuir
+0.223	0.345	0.558	hii vt co the, thain xfc ma con bao gim ch tur tuonp, tfem thirc, no
+0.216	0.318	0.572	sfiu thim nhat trong tim hion. Ditm tuong cia cung tat ich khong
+0.216	0.298	0.569	nhimg chi hubng sirc khbe the chat, ma quan trong homn ia no con chi）
+0.216	0.277	0.565	hurbng benh tit vie tam li, noi sau thbm nihst trong tam hin. Lay khs
+0.212	0.255	0.576	nifm tam phuong de thuyet minh, cung vi bieu hien cia cung tat ach
+0.212	0.232	0.576	la cung dien trach, tire khi cung tat ach Iip thai cuc thi cung dien
+0.216	0.212	0.572	trach la bieu hien be ngoai cia no. Thuing thuing d6 moi la noi chi
+0.216	0.188	0.572	ve cic benh chimg d co the, con cung tat ach la chi ve phian bin
+0.216	0.165	0.572	trong cia cung dien trach, phin nhfeu noi day chi ve nhimg binh
+0.216	0.145	0.572	chimg c6 nguyEn nhan sau kin, kho nhin thay duoc, hoic nhimg can
+0.212	0.098	0.156	KHAM THIEN BI NGHI
+0.747	0.092	0.033	123

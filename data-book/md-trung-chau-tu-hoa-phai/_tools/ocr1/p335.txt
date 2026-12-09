@@ -1,0 +1,35 @@
+0.212	0.920	0.572	nhiệm người khác, nặng tăm li nghi kị; thiếu tự tin, hành sự trữ trử,
+0.212	0.898	0.576	bất định, không giỏi nắm bắt cơ hội; dễ bị hoàn cảnh bên ngoài gây
+0.212	0.875	0.580	ảnh hưởng đến tâm trạng, duyên vỏi người chung quanh hơi kém.
+0.212	0.853	0.580	bón ba bên ngoài không được thuận lợi, hành hạn nhiều sóng gió
+0.212	0.832	0.576	trắc trò; tính tỉnh thăng thăn, quý trọng tinh người, không chiểm lợi
+0.212	0.810	0.580	ích của người khác, không thích mắc nợ ân tình; bản thân vất vả mà
+0.212	0.788	0.580	vẫn chăm lo người khác, chuyện gì đã cho là đúng thì kiên trì chấp
+0.208	0.765	0.584	hành, khó thay đôi; ra ngoài dễ gặp tai họa hoặc sự cổ giao thông:
+0.212	0.743	0.580	đời sống tình cảm không được êm ấm, vợ chồng duyên bạc. (Xin xem)
+0.212	0.720	0.312	thêm mục liên quan trong chương 6)
+0.271	0.677	0.394	Cung mệnh phí Hóa Kị nhập cung huynh đệ:
+0.271	0.655	0.517	Duyên phận bạc với anh chị em, có tình nghĩa với anh chị em.
+0.216	0.633	0.576	nhưng anh chị em không có trợ lực trợ lực, có tiến thì đến, dễ xảy ra
+0.219	0.612	0.565	phiên phức, cư xử không tốt; ít có bạn bè tri ki, thường xảy ra tranh
+0.219	0.592	0.565	hấp thị phi với người khác, tiên bạc qua lại sẽ có phiên phức; tinh
+0.212	0.570	0.580	cảm vợ chồng khó giao lưu thông cảm, để xảy ra chuyện li hôn; tình
+0.212	0.545	0.580	trạng sức khỏe không được tốt; chỉ tiêu gia đình thất chặt, nhập
+0.212	0.523	0.580	không bằng xuất; cửa hiệu, công ti nhỏ mà lộn xộn, thiếu tố chức.
+0.212	0.500	0.238	phát triển không thuận lợi.
+0.271	0.453	0.375	Cung mệnh phí Hóa Kị nhập cung phu thẻ:
+0.271	0.435	0.517	Là "mắc nợ" người phối ngẫu hoặc "mắc nợ" hôn nhân, nhất
+0.212	0.410	0.580	định sẽ có cuộc sống hôn nhân, sẽ rất yêu thương người phối ngẫu,
+0.212	0.388	0.576	nhưng cũng có nhiêu lời than oán, vợ chồng ý kiến khó hòa hợp.
+0.212	0.367	0.580	không được người phối ngâu trợ lực; nếu kết hộn sớm, khó sống với
+0.212	0.345	0.580	nhau đến đầu bạc, thường hay cảm ràm, yêu mà rất đau khố; không
+0.212	0.322	0.580	nặng tinh thăn sự nghiệp, không thể làm ăn, gia đình và sự nghiệp
+0.212	0.300	0.580	khó lưỡng toàn; sự nghiệp không thuận lợi, thường hay thay đổi việc
+0.219	0.278	0.565	làm, nên đi làm hưởng lương, không muốn sáng lập cơ nghiệp; tối
+0.216	0.258	0.572	nhất là nên có công việc ổn định rôi hãy kết hôn, dễ vi vấn để tinh
+0.212	0.233	0.580	cảm hoặc gia đinh mà dẫn đến tinh trạng công việc không được
+0.212	0.212	0.580	thuận lợi; nặng bệnh nghi ngờ, hay ghen tuông. Nếu lại chuyến phi
+0.212	0.188	0.468	Hóa Lộc nhập cung mệnh, là ý tượng: vợ chồng ở riêng.
+0.275	0.143	0.357	Cung mệnh phi Hóa Kị nhập cung từ nữ:
+0.212	0.098	0.030	336
+0.494	0.102	0.297	TRUNG CHÂU TỪ VI ĐẦU SỐ - TẾ HÓA PHẢI

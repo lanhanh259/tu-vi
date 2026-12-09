@@ -1,0 +1,38 @@
+0.305	0.919	0.177	tro thanh sft thi cia hin nhin
+0.346	0.899	0.346	Trin thuc tE, danh tir "dio hoa" khing phai chi noi ve sac
+0.305	0.877	0.390	tinh, cing khong phai chuyin ding de chi "tinh nhin 6 bin ngoii".
+0.305	0.857	0.390	Ma "dio hoa" la chi vE "hoe'， “hoa~ la "chi dep'， cing chi vE xinh
+0.308	0.835	0.387	dep, cho nin nghia gok cia "dio hoa" la phitim chi su phat 16 cia tail
+0.308	0.811	0.385	hoa va ve dep, do do ngubi ngubi deu co the yiu va thuing thirc. Su
+0.308	0.791	0.387	phan biet Ion nhat gitra "tinh nhin o bin ngoai" voi "dao hoa" la o
+0.308	0.768	0.387	cho， "tinh nhain & ben ngoai lh thudc vf -nhd vang gifiu mi nihan？.
+0.305	0.749	0.390	con "dbo hoe" thi tholx vE "ghp dip thi vul chol"， do do co "dbo
+0.305	0.726	0.390	hoa" khong nhat dinh lh -o6 tinh nhin o bemn ngcti"， nhumg "c6 tinh
+0.305	0.705	0.256	nhain o ben ngodi" nhat djinh phbi co dho hoa
+0.349	0.684	0.344	Theo Tir Hoa phli ndl chung, theo Khim Thien mon nol
+0.308	0.663	0.385	reng, nfu chi ding mot cung phu the dE quan sdt, holc chi ding.
+0.305	0.641	0.390	mot cung tir no de quan sit ve tinh hinh dho hoa va co tinh nhin o
+0.305	0.618	0.390	ben ngodi thi khing di. md cin phai ding hai cung phin bift N
+0.305	0.599	0.390	hoa, dong thoi cin phai dua vio cic nguytn the nhur tam dich hop
+0.308	0.576	0.385	nhat， "cung chire hodin viT， "cung tring dip". va "Lc Ki truy）
+0.305	0.554	0.390	tung： （tic nguyen thc gip LAc thi phai tim xem Kj 6 dau, thay Ki thi
+0.305	0.530	0.390	phai tim xem LAc o dau）， moi c6 the phin bift dho hoa hay c tinh
+0.305	0.508	0.103	nhan o ben ngodi
+0.346	0.487	0.349	Trong tiet “Phi cung hoa tugng cia cung phu ther ds thuit
+0.305	0.463	0.387	phuong phip xem dho hoa tie goe do cung phu the trong tet ndy）
+0.305	0.443	0.387	ching ta se lity gbe d6 cung tia nir dE quan sit vin dE dho hoa gira
+0.305	0.421	0.059	vo chong.
+0.349	0.399	0.290	Y tuong co ban cia ti hia ［nim sinhl o cung tie nir.
+0.346	0.375	0.349	• Hba Lfe: Con chi co duyin voi ngubi, thing minh, co nhifu
+0.305	0.354	0.390	con chi, minh to rat thuong con. Vi lh cung vi dio hoa, cho nen chi
+0.308	0.332	0.385	ve cuoc doi menh tao nhieu dho hoa, co duyin voi nguot khac giot，
+0.305	0.310	0.387	tinh duc manh. Vi la cung vi dfu tu, cho nin chi ve thich hop lam co
+0.305	0.288	0.369	dong hop tkc trong su nghitp. c6 15 nghitp. di dau cing khdng te.
+0.356	0.266	0.326	Hoa Quyen: Con cai ch tinh manh, cni quan, phach I
+0.315	0.246	0.369	iich ra oai, ua dinh nhau, khing nghe li day do: c6 the co ni
+0.308	0.222	0.387	rong Ion, co nha cho thue. Nir menh phain nhifu de bi hu thai, cing
+0.308	0.202	0.090	de bi khinh bac，
+0.346	0.178	0.349	• Hia Khoa: Con cai sing suot, nho nhi, biet nghe loi; mit
+0.308	0.158	0.387	may sing ling, hitiu hoc, o6 the c6 it con cai; con cai giy, khing mip：
+0.305	0.113	0.021	196
+0.497	0.116	0.197	TRING CHiU TINI DAE SO-TE HOA PHAI

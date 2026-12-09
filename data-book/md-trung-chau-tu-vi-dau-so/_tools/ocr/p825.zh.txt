@@ -1,0 +1,33 @@
+0.191	0.933	0.688	Khuyet diem Iin nhat cia tinh he nay la de dinh sai ke hoach，
+0.112	0.909	0.767	dao"xu cat ti hung" la cSn phai kinh doanh thiet thurc, va s6ng co tiet
+0.113	0.888	0.271	chf mot chch thich dang.
+0.189	0.863	0.691	7 Inu nien hay dai van ma gip tinh he nay, cing phai luu y
+0.113	0.841	0.314	khuyet diem da thuat d tren.
+0.188	0.794	0.399	30.THAI AM（can Quy Hba Khoa）
+0.187	0.745	0.688	Trong cac tinh hinh thong thuong. Thai Am Hoa Khoa la bieu
+0.113	0.719	0.764	trumng cho su tu duong tai nang vin nghe, khi chat nhan nha, thong
+0.115	0.698	0.120	minh tai tri
+0.189	0.674	0.690	Thai Am nhap mieu ma Hoa Khoa, con chi vE uy tin, tieng
+0.113	0.650	0.768	tam: neu co van tinh hpi hop, at se xuat than tir difn thi ma cb danh；
+0.115	0.624	0.762	neu co cac sao dao hoa hoi hop, thi tieng tam thuoc lanh vuc giai tri，
+0.115	0.602	0.762	vui choi, nghe thuat bieu dien; neu co cac sao tien tai hoi hop, thi co
+0.115	0.576	0.554	danh vong va uy tin trong gidi lam an kinh doanh.
+0.189	0.555	0.691	Thai Am lac ham ma Hoa Khoa, At se mang lai khuyet difm，
+0.117	0.530	0.760	nhu bat loi doi vti ngurti than phai nir; van co tinh chat giong nhu
+0.117	0.505	0.587	nhap mieu ma Hba Khoa, nhung danh vong nhd hon.
+0.191	0.481	0.684	Nir menh gip Thai Am Hoa Khoa thi thich hop hon nam
+0.119	0.458	0.760	menh, co thE lam tang tinh than trach nhiem doi voi gia dinh, d6i vai
+0.119	0.435	0.758	chong se diu dang quan tam, cham soc hon. Nam menh thi co the
+0.119	0.410	0.323	giam bot tinh cach huong noi.
+0.193	0.388	0.684	Thong thuong Thai Am Hba Khoa cing Igi va hon nhan.
+0.121	0.364	0.754	Nam menh lay dugc vg xinh dep: nir menh lay durgc chong co nang
+0.119	0.339	0.758	Iuc lam viec,ma con quan tam, cham s6c va con, hoac chong co tai
+0.121	0.318	0.754	hoa choi loi. Nhumg Thai Am Hoa Khoa thi Tham Lang d cung phu
+0.125	0.295	0.749	mau &l se Hoa Ki. la bieu trumg cho hien tuong th6ng thuong"tai cao
+0.125	0.270	0.749	mhi chu6c d6 ki'. Cho nen can phai quan sat cac dal van xem co tirh
+0.127	0.249	0.749	hudng bi ap che hay khbng. Neu thbiy nhifu tnh hubng nay, thi co
+0.127	0.225	0.242	tai mna khong BAp thori.
+0.201	0.180	0.676	"Thitn Dong, Thai Am" d6ng do d hal cung Ti holc Ngo.
+0.131	0.158	0.744	Thai Am Hoa Khoe At se co Loc Tin abng de holc vay chieu; curg
+0.133	0.134	0.741	Lam hop la "Thien Co, Thien Luong"va mugn "Thai Durong, Cu
+0.133	0.113	0.336	MOn". ma Cu Mon Hba Quyin.

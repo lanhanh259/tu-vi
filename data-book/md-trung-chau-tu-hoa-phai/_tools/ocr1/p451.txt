@@ -1,0 +1,27 @@
+0.212	0.920	0.190	thành tích học tập tốt.
+0.271	0.898	0.517	Cha mẹ của mệnh tạo rất có duyên với người chung quanh,
+0.212	0.877	0.576	giao du bạn bè phần nhiêu là người hiền hòa, lễ độ, có thế giúp đỡ
+0.208	0.853	0.089	lân nhau.
+0.271	0.808	0.420	Cung phụ mẫu phi Hóa Khoa nhập cung nô bộc:
+0.271	0.787	0.520	Cha mẹ lúc còn trẻ rất chuyên tâm học hành và làm việc, hòa
+0.208	0.763	0.584	hợp với bạn học, đồng sự, đồng nghiệp; công việc thuận lợi, có thanh
+0.208	0.740	0.067	danh.
+0.271	0.718	0.509	Bạn bè của mệnh tạo phần nhiều là người lạnh nhạt với tà
+0.216	0.698	0.424	lợi, dùng tiên có kể hoạch rõ rằng, không lãng phí.
+0.271	0.653	0.439	Cung phụ mẫu phí Hóa Khoa nhập cung quan lộc:
+0.283	0.632	0.494	ông việc hay sự nghiệp của mệnh tạo được cấp trên ha
+0.223	0.608	0.554	rưởng bối trợ giúp, hoặc nhờ quan hệ giao tế của cha mẹ trợ lụn
+0.212	0.587	0.569	khiến công việc thuận lợi, không có sóng gió trắc trở, tài lợi bình ổn.
+0.275	0.542	0.446	Cung phụ mẫu phí Hóa Khoa nhập cung điên trạch:
+0.275	0.518	0.442	Cha mẹ rất quan tâm gia đình, giỏi chấm lo việc nhà.
+0.275	0.497	0.387	Quan hệ gia đình hai bên của vợ chồng rất tốt.
+0.275	0.478	0.509	Sau kết hồn, mệnh tạo có sức khóc tốt, tâm tỉnh vui vẻ, it sinh
+0.271	0.408	0.446	Cung phụ mẫu phi Hóa Khoa nhập cung phúc đức:
+0.208	0.283	0.584	của nguch p mg nig mệnh tạo có tr lực cho công việc hay sư nghip
+0.286	0.230	0.230	ung phụ mẫu tự Hóa Khoa
+0.286	0.210	0.491	áng vẻ hiên hòa lễ độ, thanh tú đoan trang, tâm tinh bìn
+0.216	0.185	0.572	hòa, xử sự hòa mục thân thiết, là người an phận thủ thường: lúc đi
+0.212	0.163	0.580	học có thành tích tốt, dễ có thanh danh. (Xin xem thêm mục liên
+0.212	0.142	0.186	quan trong chương 6)
+0.212	0.092	0.033	452
+0.494	0.098	0.301	TRUNG CHÂU TỬ VỊ ĐẦU SỐ - TỶ HÓA PHẢI

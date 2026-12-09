@@ -1,0 +1,35 @@
+0.305	0.919	0.390	6 cung menh hay o cung phic dic, deu phbi co cat tinh ding cung
+0.305	0.896	0.390	hay chieu hoi hojc cat hoa.moi co tn iujn cat. Nhung, du the nao
+0.308	0.874	0.385	thi menh tao cing Ia nguoi co long no luc chim lo cho cufe sding honl
+0.305	0.854	0.033	nhin
+0.346	0.808	0.179	Thien Luong o cung phuc duc
+0.346	0.788	0.349	Ca tinh kha tiy duyin, hoi co g vi c die va tu dinh gid cao
+0.308	0.766	0.387	vE bin thin, xem trong su cong binh va chinh nghia, duong nhien
+0.305	0.744	0.390	tieu chufin cia cong binh vi chinh nghia l o trong Iong cia ho. Vi ch
+0.305	0.722	0.390	tinh nhur viy nin rit de giy ra chuytn thi phi, da tai da nan mi lai it
+0.305	0.699	0.387	ban be tri ki: v gia thuing thuing deu tfp cin tn gido, holkc Lam
+0.305	0.677	0.390	viec cong ich, hogt dong tu thiin, huong tho ve mdt tinh than, tu wul
+0.305	0.657	0.390	thi trong tam hin, ung dung rhin nh&， ma khing theo duGi tien bec
+0.308	0.635	0.385	vat chat, cung khong theo duos tinh nong y mgt Jang man; nhung
+0.308	0.616	0.385	neu quan tam nhang difu kE tren thd tinh thiin nhit dinh se chm thiy
+0.308	0.593	0.095	co don tich mich
+0.346	0.549	0.285	That Sit, Pha Quin, Tham Lang o cung phic dic
+0.346	0.527	0.349	Tinh he Sat Phh Tham rol vho cung phic dic, tit nhien ngubi
+0.308	0.503	0.387	nay khndeg cich nbo chiu yin voi hifn trang mh se ding chm khieu
+0.308	0.483	0.387	chith voi cude sding, tinh chi quan, manh me, nho ki nifm ca, trong
+0.305	0.461	0.387	tinh cim, nhung cing kitu man, khing thuin tinh, tinh thin aor
+0.308	0.439	0.387	chitmn rit manh, rat ghen tudng, khbng cich nbo chfu dung dugc sw
+0.308	0.419	0.385	phin boi, tha lam vien ngoe nit cho khong chiu Ramn mitng ngdi lanh
+0.308	0.396	0.387	Tuy ban thin "Sat Pha Tham' rait trin qug tirh yeu, rhung lai kho
+0.308	0.374	0.385	cuong Iai su din du cia"phong hoa tuyet nguyf'. Ho cing rat xeml
+0.310	0.354	0.380	rong thinh tuu cia minh, trong truing hop su nghitp va tinh yev
+0.305	0.330	0.387	khong cich nbo luing toin, thving thuing ho se hi sinh tinh cm.
+0.308	0.308	0.385	Nhung nin bitt, d6 la doi turong hin nhin cia ho chon cach chis tay，
+0.308	0.288	0.387	cho khong phai menh tgo. Do d6 se co canh khing cam tim, yiu han
+0.308	0.266	0.387	tinh sfu; diu moi o chc sao chifu hoi xem co thuin luong khing de
+0.305	0.246	0.162	biet phin Gng Cia menh tao.
+0.346	0.200	0.169	Vin Xuong o cung phic dirc
+0.346	0.178	0.346	Menh tao co ch tinh on hoa, tao nhi, cir chi sang quy. VE co
+0.308	0.160	0.385	ban, duyen voi nguoi khac gioi khing dihn nai te, nhumg vi vay ma
+0.308	0.116	0.074	THIEN CO LUIAN
+0.667	0.109	0.023	295

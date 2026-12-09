@@ -1,0 +1,35 @@
+0.212	0.920	0.580	tiep tuc cuoc chien tranh nong; vi tac dong cua tw Hoa Khoa la tr
+0.212	0.897	0.584	ngon ma khong tri goc （chi lam giam nhe. lam hba hoan, lam bot
+0.208	0.875	0.587	cang thing, vi khong co tinh Iau dai）， cho nen sau khi "hoagiai"，rat
+0.208	0.853	0.587	co tha "van khong thay doi". Ngoai ra, cung phu mau tur hba con chi
+0.208	0.832	0.584	ve the gibi tinh cam cia song than （thong thuong chi mot trong hail
+0.208	0.810	0.587	nguii） khong phai hoin toin chung thiy, co the tam hon huing ve
+0.212	0.787	0.584	doi tuong khac hojc duroc nguoi khac nguong mo ton lam than
+0.208	0.765	0.587	turong, thoi gian bi nhing kifu quan he nay deo bam co the keo dai
+0.208	0.742	0.275	hon tyr Hoa Loc, tu Hoa Quyen.
+0.268	0.720	0.528	（5） Thai do song thin doi dai voi ban be cia minh tao la ca
+0.208	0.698	0.584	het sire duy tri sur than thiet; co qua thi co lai, di thai do cia ban bel
+0.208	0.677	0.587	Iic binh thuong & ben ngoai la co tdc phong . iu thi, hofc hay gid tro
+0.208	0.652	0.587	Iuru manh, nhug lic d6i mit voi song thin cua minh tao, ho st le do
+0.208	0.632	0.565	nha nhan, khong tho 16 hay khinh suat, ma con co thai do ton kinh.
+0.264	0.610	0.532	（6） Lic menh tgo gip sur cd trong dal, vi tu Hoa Khon chileu
+0.208	0.585	0.587	cung tit ach, se khitin cho tur duy ting phin Ii tinh, md giim bot
+0.208	0.565	0.587	nhang xung dong phi li tinbh, va binh tam tinh khi hon, c6 phuong
+0.212	0.543	0.580	phip hon. Noi cung phu miu tu Hon Khoa la bieiu hien phiong do.
+0.212	0.520	0.275	khi do, cang khong phai l qudl
+0.268	0.497	0.524	（7） Cung phu mfu lh cung vi khi st cia cung tir nat, neiu csch
+0.208	0.477	0.587	cve sno trong cung tir na dhy sdc thai dio hou, cung phu mlu ty H6a
+0.208	0.452	0.587	Loc hole tur Hoa Quyin thuong thuong Ian "dtn nhanh ma di cang
+0.208	0.428	0.587	nhanh”. yeu rat siu dim mi lanh nhat cing mau, hole se chia tay
+0.208	0.408	0.587	ddi tuong trong cai vi dir doi: nhung lic thay tur H6a Khoa, thi rat co
+0.208	0.385	0.584	the' se gino du dho hon.. lau dai hon tu H6a Loc, tu Hoa Quytn, tuy
+0.208	0.360	0.480	hai vuong viu, nhung lai co the chia tay trong hoa binh
+0.264	0.338	0.532	（8） Lic cung phy mlu tu Hoa Khoa, la chi vi con cai trong
+0.208	0.318	0.587	giai doon di hoe si hoc hanh nghicm tic, thanh tich tot, dugc moi
+0.208	0.295	0.587	nguoi khen ngoi. thoa man tinh chuong hur vinh （cing se lam cho
+0.212	0.272	0.584	cha me vui ve）. Tuy se thiy tu dong tw phat, nhung hoi giong nhu
+0.208	0.252	0.587	tinh trang "ci ca rot treo trubc mieng lira"， dang titc la khong c6 sirc
+0.268	0.183	0.264	（4） Cung phu miutu Hba Ki：
+0.268	0.162	0.524	Lic can cung phu mau khicn sao trong cung tur H6a Ki va
+0.212	0.138	0.580	xung kich cung tat ach, lam cho cung nay co khuyit ditim nghiem
+0.491	0.095	0.305	TRUING CHALI TEVI DAU SO-TCCHOA PHAI

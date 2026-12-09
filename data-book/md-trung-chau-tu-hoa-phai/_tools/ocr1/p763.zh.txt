@@ -1,0 +1,37 @@
+0.212	0.920	0.576	nhap tuyen "tai phic"， thi cung mot cach li giai, day thupc ve dao
+0.212	0.897	0.576	hoa cua menh tao, ban than duong su co tinh nhan o ben ngoai
+0.212	0.877	0.580	Ngoai ra, cung tat ach la cung vi ti nir cua cung phu the, cho nen
+0.212	0.853	0.580	neu cung tat ach phi Hoa Loc nhap tuyen "huynh no". hosc nhip
+0.212	0.832	0.580	tuyen "tai phic"， la thubc ve hifn tuong dio hoa cia ngubi phai
+0.212	0.810	0.576	ngau, doi tuong hon phoi co tinh nhan o bin ngohi. Hai tuyEn
+0.212	0.788	0.576	"huynh nor， "tai phic" khac nhau d chb: Nhap tuyein "huynh no" la
+0.212	0.765	0.576	chu ve nhue duc, ning ve "niem vui tinh giao"， khong phin bies
+0.212	0.745	0.576	"hoa nha" hay "hoa dai"； con nhip tuytin "tai phice la chi vt co
+0.212	0.722	0.580	duyin voi nguoi khac gibi, se tieu xai tien di huing thu, c thien
+0.212	0.698	0.171	huong ve "hon dai"
+0.268	0.678	0.520	（5） Ndu la na mi h, cung tir nir phi Hoa Loe nhap tuyin
+0.212	0.655	0.580	"huynh no"， do rit cd duyen voi ngubi khdc gioi, nen co the thianh
+0.208	0.632	0.584	nguoi trong gibi nghe thuat bifu dien, ca si; neiu sao dio hoa co sat
+0.208	0.610	0.580	tinh ding do. phin nhieu de bi quytn du vio choin phong trin hokc
+0.212	0.588	0.297	Iim nhang nghie phuc v tuong tw.
+0.271	0.567	0.520	（6） NCu trong cung tir na co sao Hon Ki ［nam sinh］， ma cung
+0.212	0.545	0.576	nhy Iai tur Hon Loc, tu Hoa Loc quy vit tu Hoa Loc, vi Hoa Ki Inam
+0.212	0.522	0.576	sinh］ o cung tir no la g tuongs qud yeu thuong chiu chuong con cal，
+0.212	0.500	0.580	c ham y "mhe no" con chi cung no xung Ii cung dfen trach, ma
+0.212	0.478	0.576	cung ditn trach la cha vie ngubi trong gin dinh va t nghiep. khong
+0.212	0.457	0.576	co lien quan voi dio howo, tuong khong duoc noi lfn Ion vao dio hou.
+0.212	0.430	0.580	Nhumg gih thiet sno hinh hoa cia cung tii nar co lien quan diin dio
+0.212	0.410	0.580	hoa, vi du nhur cung tir nir phi Hoa Lac nhap cung phu the, ta y
+0.212	0.387	0.576	tuong: quan tam dudm soc, yeu quy, sing ai nguoi phoi ngau; nfu
+0.212	0.365	0.576	lic nay lai gap cung phu the tur Hoa Loc, thi tu Hoa Loc se guy vetw
+0.212	0.342	0.580	Hoa Loc, la bifu thi ngubi phoi ngiu cam dong va cang dap lai tim
+0.212	0.318	0.580	long yeu quy cia menh tao gioing nhur vay. Vi Loc nhap cung phu the
+0.216	0.298	0.572	la Loc chieu cung quan loc, la g tuong: menh tao di lam duoc moi
+0.216	0.275	0.569	ngubi ua thich. Vi cung tir ni la cung vi no boe cia cung quan I6c
+0.212	0.253	0.580	nen dhy la khach hang cia sur nghifp lam an mang Hoa L6c nhap
+0.216	0.232	0.494	vio cung sur nghiep. co nghia la, mi rong hoat dong lam an.
+0.275	0.208	0.509	（7） Cung tir nir la cung chi yeu ding de xem vt dao hoa.
+0.216	0.185	0.576	Cung menh la cung vi dien trach cia cung tir nir, cung dien trach la
+0.212	0.162	0.580	cung vi thien di cia cang tir nir; cung tliin di la cung vi tir nir cia
+0.212	0.142	0.580	cung tir ni, day la xem & goe di dio hoa. Do dd mudn xem dao hoa
+0.491	0.098	0.297	TRENG CHAL TUV DAI SO-THOA PHAI

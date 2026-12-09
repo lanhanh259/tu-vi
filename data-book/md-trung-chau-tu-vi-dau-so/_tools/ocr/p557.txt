@@ -1,0 +1,32 @@
+0.135	0.934	0.724	ở cung Thân mượn sao an cung, chủ về trước có danh tiếng sau mới
+0.133	0.912	0.726	có lợi lộc; nếu an mệnh ở cung Dần, thì trước có lợi lộc sau mới có
+0.133	0.892	0.333	danh tiếng. (Xem hình 198, 199)
+0.203	0.848	0.160	- Nguyên văn:
+0.209	0.825	0.355	E1174*+2*R, 5*10110*R.
+0.205	0.799	0.654	Cự Môn Tí Ngọ Khoa Quyền Lộc, thạch trung ẩn ngọc phúc hưng long.
+0.201	0.779	0.146	- Dịch nghĩa:
+0.205	0.753	0.654	Cự Môn ở hai cung Tí hoặc Ngọ, Hóa Khoa, Hóa Quyền, Hóa
+0.131	0.730	0.674	Lộc, là cách cục "Thạch trung ấn ngọc" hưởng phúc hưng thịnh.
+0.201	0.709	0.117	- Chú giải:
+0.205	0.685	0.654	Xem các mục liên quan đến cách cục "Thạch trung ấn ngọc"
+0.129	0.663	0.161	trong sách này.
+0.201	0.617	0.158	- Nguyên văn:
+0.201	0.569	0.659	Cự tại Hợi cung Nhật mệnh Tị, tham lộc trì danh. Cự tại Tị cung
+0.129	0.547	0.320	Nhật mệnh Hợi, phản vi bất giai.
+0.199	0.525	0.144	- Dịch nghĩa:
+0.201	0.503	0.659	Cự Môn ở cung Hợi, Thái Dương thủ mệnh ở cung Tị, tham
+0.129	0.479	0.731	hưởng lộc và theo đuối danh vọng. Cự Môn ở cung Ti, Thái Dương
+0.129	0.456	0.374	thủ mệnh ở cung Hợi, là không tốt.
+0.199	0.432	0.119	- Chú giải:
+0.201	0.410	0.600	Thái Dương ở cung Tị thì tốt, ở cung Hợi thì không hay.
+0.199	0.361	0.160	- Nguyên văn:
+0.205	0.340	0.179	EE*R***.
+0.201	0.316	0.302	Cự Nhật củng chiếu diệc vi kì.
+0.197	0.292	0.146	- Dịch nghĩa:
+0.201	0.271	0.598	Cự Môn có Thái Dương vây chiếu cũng là cách đặc biệt.
+0.199	0.245	0.119	- Chú giải:
+0.199	0.227	0.657	Tức là Cự Môn thủ mệnh ở cung Hợi, Thái Dương ở cung Ti,
+0.199	0.176	0.160	- Nguyên văn:
+0.199	0.132	0.472	Cự Cơ cư Mão, Ất Tân Ki Bính chí công khanh.
+0.471	0.092	0.390	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.125	0.081	0.039	560

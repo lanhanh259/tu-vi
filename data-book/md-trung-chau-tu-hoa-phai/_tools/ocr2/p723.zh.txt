@@ -1,0 +1,32 @@
+0.305	0.919	0.387	Ia mot ipi khi Ion trong chuyen rat oo duyin voi nguoi khac gioi. Nil
+0.305	0.899	0.390	menh la Thai Am, duong nhitn se duoc din ong dua nhau tinh
+0.305	0.879	0.390	nguyen Lam nguoi yeu. Nhung nam menh la Thii Am lgi qud nhieu
+0.305	0.855	0.390	nir tinh, nen khing co nhifu duyin voi ngubi khac gioi, thuong
+0.308	0.835	0.387	thifiu tinh kitn nhin：； doi voi "mit nira kia' cia ho, tinih quan tam va
+0.305	0.815	0.392	diu dang cin Thii Am phin nhieu cing chi la be ngoai, mot khi tinh
+0.305	0.791	0.318	cich mnin cim vi thin kinh chat phit tic thi rat ding so.
+0.346	0.747	0.272	Cung menh hojc cung thien di co Tham Lang：
+0.346	0.726	0.351	Tham Lang Ih din hinh cin "dan ong md khong xfiu xa thi
+0.305	0.704	0.390	phu ni khong yeu. Troi sinh ho diy thi ning, miing m6m Lanih Iot.
+0.305	0.684	0.390	rat biet noi chuyin, co thi hiang bifn, xir su linh hoat, bvet huring thu.
+0.305	0.662	0.392	xem trong chit luong, mi con ua do xet va hifu biet rat no vE "mot
+0.305	0.638	0.392	nira kia"， lubn noi difu thich ding vio Nic thich hop nhat, co tle bifu
+0.305	0.616	0.390	hien hinh tuong hoin hio nhat vio Nic cin bifu hien nhat. Ding tiec
+0.305	0.594	0.392	Ia mau tinh nhin hoin hio niy dai da s6 lpi khong chuyen rhit
+0.305	0.572	0.390	trong chuytn yeu duong, mi cin khd tu tur tr lol, chuyin gi cing
+0.305	0.551	0.387	tinh todn cho bin thAn. Bit Jufn the nbo ban cing dimg chay theo ho，
+0.305	0.529	0.390	roi vio chuyin yiu duong voi ho thi cing giing nhu ngubi mic
+0.303	0.507	0.392	benh tim ml di thm hotl, nong lanh rat dft ngft, dang o thjen duing
+0.305	0.483	0.390	nhdy mit mot chi thinh dia nguc trir phi ban thin thong quing dai，
+0.305	0.461	0.390	neu khing nguil tinh "rat ding yiu nay/ se dia gion hel ngubi niy
+0.305	0.439	0.092	dtin ngubi khkc
+0.346	0.396	0.277	Cang mnenh hoic cung thien di c6 Thien Tuong
+0.344	0.374	0.354	Ho troi sinh co khi chat tao nhi, tinh tinh on hda, khong c6
+0.305	0.352	0.390	chip, mi cin rat bao dung ndi chiytn rat hing hon, phin nhifu la
+0.305	0.332	0.390	nguoi thong kim bic ct. Di -mgt nia kia' nong nhu Thurong Phi，
+0.305	0.308	0.392	cing bi ho vuot ve ma tro nin hitn hia, co mubn noi gian cing
+0.305	0.288	0.392	khing duroc: giing nhu ngubt thong minh con co tinh khi tst, xir sur
+0.305	0.266	0.392	kheo Ieo, duong nhien se duoc nguii ta thuong Nhumng dieu phai
+0.305	0.244	0.390	chi g la, sau lumg loi ngon tieng ngot cia ho cin c6 mniing mom hen
+0.305	0.224	0.392	ha sde ben nhur dao, dic nhu rin rit. neu mft ngay nao d6 ban xic
+0.305	0.202	0.180	pham ho, thi kh6 ma kham nbi

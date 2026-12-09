@@ -1,0 +1,35 @@
+0.142	0.932	0.357	phòng hay kế thất sinh con trai
+0.222	0.913	0.620	Tham Lang nhập miến, hội Tả Pha, Hâu Độc Tho Ba
+0.145	0.892	0.630	Thiên Việt, Thiên Quý, chủi vẽ có hai con, mà còm quý hich
+0.222	0.866	0.622	Tham Lang Hóa Lộc ở cung hử nai sip cát tinh de di a
+0.147	0.845	0.606	trai giỏi kinh doanh; gặp sát tinh chủ về con cái kiểều kà
+0.224	0.822	0.620	Tham Lang Hóa Ki chu về con cải gặp nhita trác tin lệ a
+0.143	0.798	0.634	chú, hoặc làng phú có li tưởng nhưg không thế thin tru
+0.224	0.773	0.622	Tham Lang gặp từ sát, chú về sinh nom hod khi sint oa
+0.147	0.751	0.404	Thiên Hình, chủ về con cái khó nưồi.
+0.222	0.730	0.552	Từ Vi và Tham Lang đỗng đã chủi vẽ có con muòn
+0.224	0.705	0.622	Vũ Khúc và Tham lang đồng đội gặp Tà Phạc Hôn Bi t
+0.146	0.680	0.700	Xương, Văn Khúc, chủ về có ba người nếu không sẽ cự ha cu
+0.148	0.655	0.150	nhưng muộn
+0.224	0.636	0.622	Liêm Trinh, Tham Lang, chủ rẽ có hai com, com trai the ci nel
+0.226	0.588	0.144	(10) Cụ Môn
+0.226	0.565	0.620	Cự Môn thủ cung từ nài, chú về nên có com trai mền xả
+0.146	0.541	0.698	không khó nuôi. Cư Mân chủ về cô độc, cân phai sip Thái Dan
+0.148	0.517	0.696	mói giải được "ám" của nói được Hóa Lộc Hóe Quyên, Hia Ku
+0.146	0.493	0.407	hoặc Lộc Tốn, mới có khi tường hòa.
+0.226	0.469	0.620	Thiên Đồng, Tà Phụ, Hữu Bặt cùng ở một cung, chi vé a
+0.146	0.447	0.569	trai dòng chính đặc lực, con trai dòng thứ dưa tang.
+0.224	0.422	0.622	Cự Môn độc tọa, nhệp miếu, chủ về có hai com; lạc hàm hai
+0.144	0.399	0.706	gặp sát tinh, chủ vẽ có một con: gặp thêm Địa Không, Đa Kiệp 1
+0.144	0.376	0.333	tuyệt tự, có thế chỉ có com gái.
+0.218	0.353	0.630	"Cự Mân, Thái Doang" Sập Tà Phụe Hôn Bik Thia khi
+0.146	0.331	0.702	Thiên Việt "tam hóa cát", chủ về có ba con trở lên, kon nừa u
+0.146	0.307	0.702	thế phú quý, thông minh đa tài Gtp các sao cát ling hi caua
+0.146	0.283	0.702	thế bà nhản tài ngoại gian Gặp Văn Xương, Văn Khiác ding đ *
+0.145	0.261	0.330	cái nên theo ngành pháp luật.
+0.222	0.214	0.201	(I1) Thiên Tedag
+0.224	0.190	0.624	Thiên Tướng ở cung từ nữ gđp V2 Khic Phi Quin+
+0.146	0.168	0.700	chiếu, chu vế "hình khác", nên chiêm có con coa đền dh ch
+0.144	0.144	0.706	sinh thie thine, hoặc bi tắn thaomg: sinh con gli trut l va oi
+0.143	0.121	0.468	không nhị phòng hay kể thất sinh con trai
+0.149	0.082	0.238	KHÂM THIÊN GIẢM NÍ CÁO

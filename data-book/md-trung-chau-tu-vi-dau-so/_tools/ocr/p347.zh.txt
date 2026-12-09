@@ -1,0 +1,37 @@
+0.236	0.931	0.607	Thien Co, Thai Am' cung su nghitp. lam tang tinh luru
+0.160	0.912	0.687	ding vis Thien Co, khien sur nghifp cia minh tao ci nhieu bifn
+0.160	0.890	0.687	Sing. Neu la CCo Niguytt Ddnrg Lurong" hoi hop. thi nen lam cing
+0.160	0.869	0.687	chon holkc Ham vifs trong caic cong ti, tip doan kin, co tinh phucw.
+0.160	0.849	0.689	Neiu co cit tinh hoi hop, lai gip them Hoa Loc Lic Tin, thi co the
+0.158	0.827	0.689	Lam vifc trong sac tip doin tai chinh, kirh doanh nhifu nghiep wu
+0.156	0.805	0.689	khac nhau. Cip Vin Xuong. Vin Khic. Long Tri, Phupng Caic thi
+0.153	0.784	0.693	nin theo dui sur nghitp van hoa. Co difu "Co Ngurit Ding
+0.156	0.764	0.693	Luang' mi gip di Hia Lic Hoa QuyErn, Hoa Khoa, khong co sait
+0.154	0.742	0.693	tinh thi chich hop gia nhip quin dbi hay cainh sait, Lam cong tac bio
+0.154	0.720	0.695	ani nfu ding thdi gip sht hinh, thi cing thich hop theo nginh cong
+0.152	0.697	0.078	nghuitp
+0.224	0.679	0.626	Thien Co va Cy Mon a cung su nghifp, di oo cat tinh hoac
+0.148	0.655	0.701	c cir seo Thitn Tai, Long Tri, Phuong Caic, vn thi we co ki nang
+0.150	0.634	0.699	cruytn mon nhung khong giir mft nghe van hoic vo deu thay doi
+0.150	0.613	0.699	da doan. Tuy nhifu io turdng, nhumng neu co the them vio sur nd luc
+0.148	0.591	0.700	hiu thifn, thi win oo thE bitin ao turing thanih hifn thuc Neu cic sao
+0.148	0.569	0.700	sit ki dfu gip, thi kong bong, Iang bat giang h6: neu gip them Dia
+0.146	0.546	0.702	KiGp. Dia Khing, Thien Hirh. Dai Hao, thi chi vf phgm phip.nhieu
+0.146	0.525	0.351	difu bEng tthi phi pha tin hao tai.
+0.218	0.502	0.632	Fhim "Thedn Co, Thifn Lnong* ciung thi cung su nghitp.
+0.140	0.480	0.710	ciui wi thuring kifm miy chic wu ninung inay thay di. Bat kE co
+0.138	0.458	0.713	Fhii h cich "Co Nguyft D6ing Lrong" hay khong, deu kh6ng nin tu
+0.140	0.437	0.710	minth kinh doanh Lim an, mi nen Bam vifc trong mit cing ti, tip
+0.138	0.413	0.713	doin Kim oo tinh phac vu cing ching, haikc Lim cing thic x hei, cing
+0.138	0.392	0.715	ihtinE theo neinh y dupc. Gip cic san sil. ki. hinh, hao, tti de visr
+0.136	0.369	0.717	ngtiep mi dinh vito tranh coip, kien tung, phom phip: nen suy tinh
+0.136	0.347	0.715	dein vifc theo nginh phdp huit cing taic tur phap: nei sit tinh qui
+0.136	0.325	0.717	nding mh oung mfnh khdng caft huing, thi chi vf giang h6 phiteu bat，
+0.137	0.305	0.308	nghio nin, vin nhin tha chl.
+0.211	0.259	0.170	W Thi Desg
+0.214	0.236	0.639	Thai Duong nhdip mifu 6 cung su ngtitp, trwing hop i cuing
+0.138	0.215	0.715	Ngo su rehitp rat bo tit nhumng din phli gap Ta Phu, Hin Bft Thien
+0.138	0.192	0.715	Kidi, Thitn Vitt, hokc dupc Vin Xarong, Van Khic,ma khing glp
+0.136	0.169	0.719	siet inh, Din Khbog, Din Kip mdi li thurong chc NEu khing sAp
+0.136	0.121	0.039	159
+0.472	0.126	0.380	TRUING CHRAII TO Y BAU SO-TAN BOP PRLJ

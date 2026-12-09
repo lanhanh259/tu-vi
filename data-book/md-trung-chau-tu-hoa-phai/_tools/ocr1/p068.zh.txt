@@ -1,0 +1,37 @@
+0.216	0.920	0.569	cung menh & cung Thin va cung Tuat （cung Thien La Dia Vong）
+0.216	0.898	0.572	cing co cha khac nhau, it nhieu cing c6 ham y "yeu trong long ma
+0.216	0.873	0.160	mieng kho noi ra".
+0.275	0.852	0.509	Trong Tir Vi Dau S6, Hoa Lbc la nguyan dong luc cia,sinh
+0.216	0.828	0.572	menh, ban ning sinh ton caing thudc pham tri cia Hba Loc; con cach
+0.216	0.808	0.572	keo dai cuoe song la do tic dong cia Hoa Quyin; mi hoa.va li tuing
+0.216	0.787	0.572	hoa cuoc siing Ia do tac dong cia H6a Khoa, gibng nhu vira thay mot
+0.216	0.765	0.572	giai nhan Iien khoi j niem theo dusi， "cubc tinh co gip gor niy goi
+0.216	0.743	0.576	Ia "dao hoa"， cd cam tinh voi giai nhan la khbi ni@m duc tinh mudn
+0.216	0.720	0.572	theo duoi la bao gim “muon sd hiru" hosc "thu nep lam cia rieng".
+0.216	0.698	0.572	nhimg dieu nay deu thudc Iuc tac dong cia Hoa Lic. Nhumg phuong
+0.216	0.675	0.569	thirc thuc hifn "nhiem vu" theo dudi la do tac dong cia Hoa Quyin，
+0.216	0.653	0.572	con vi tri Hoa Khoa va Hoa Ki toa lac la then chGt quyet dinh co theo
+0.216	0.632	0.572	dubi duoe hay khong! Neu H6a Ki o cung thien di, mot La, hi su st
+0.216	0.608	0.572	gip nhftu gian nan: hai la, vi mong tuing khong thanh ma bi da
+0.216	0.587	0.572	kich. Truring hop Hoa Khoa & cung phic dirc, lh se theo du6i trong
+0.216	0.565	0.572	tinh trang gian nan kdo dai; neu Hoa Khoa rol vao cung khde thi
+0.216	0.542	0.275	mong tubmg co the khong thinh.
+0.275	0.487	0.513	Neu chi mong Hoa Loc co the bien thanh tien boc, thi ban co
+0.216	0.465	0.572	the "hi vong". nhumg dimg qud nhieu. Hoa Loc la mot logi dong thhi，
+0.216	0.442	0.572	no phai nhap vho sno moi phat huy thc dung, dya vao y tuong cia
+0.216	0.422	0.572	sno de bitt doi tuong cia duc vong mubn theo duGi la gi. H6a Loc
+0.216	0.397	0.572	khong quan he truc titp vi tfen bac, diu sno Hoa Lic d cung tai boch
+0.216	0.375	0.572	Ia sao chi ve ki thuat, co so truing dic biet, thi co khi cing chi chi
+0.216	0.353	0.572	ve co bitu hien khd noi bat, ma nguyen nhan lam cho ngubi ta chi y
+0.216	0.330	0.572	Ia vi co tinh chat tinh nguoi. Ung dung tinh chat cia sao Hoa Lfc la
+0.216	0.308	0.572	de them difm trong vife kitimn tien muru sinh. Cho nen, Hoa Lic d
+0.216	0.287	0.572	cung tai bach khong phai la rat biet kitm tien, cling khong nhat dinh
+0.216	0.263	0.572	la kiem dugc tien, ma la rat muon kiem tien, nhung hanh dong lei
+0.216	0.242	0.572	khong tich cuc lim, co phong thai rat khach khi; khong gi6ng nhur tsc
+0.216	0.218	0.572	dong cla Hoa Quyien va Hoa Ki la bing moi gid phai dat toi muc
+0.216	0.198	0.048	dich.
+0.271	0.173	0.517	Cung menh thay Hoa Loc khong nhat dinh la nguoi giau co，
+0.216	0.152	0.572	ma la nguoi da tinh, lac quan, nang tur tam, tur duc. Dimg o gbc de
+0.216	0.132	0.572	khsc de gisi thich, do la ngubi ning tinh ich ki. Con cung dien trach
+0.216	0.095	0.156	KHAM THIEN BIAGH！
+0.758	0.088	0.026	69

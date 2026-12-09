@@ -1,0 +1,34 @@
+0.248	0.938	0.117	Dịch nghĩa:
+0.248	0.919	0.491	Ngườn sinh năm Thân, Tỉ, Thìn an cung Dần, Tuất.
+0.248	0.899	0.501	Ngưi sinh năm Dần, Ngọ, Tuất an cung Sửu, Mão.
+0.246	0.878	0.481	Người sinh năm Tị. Đậu, Sửu an cung Mão, Tuất.
+0.244	0.857	0.503	Người sinh năm Hợi, Mão, Mùi an cung Dậu, Tuất.
+0.244	0.816	0.606	An hai sao Hoa Tinh, Linh Tinh là căn cứ vào chi của năm
+0.166	0.794	0.686	sinh, dựa vào khẩu quyết để định cung độ khởi giờ Tí, rối đếm thuận
+0.166	0.774	0.187	đến cung giờ sinh.
+0.240	0.753	0.612	Ví dụ như người sinh năm Nhâm Thìn, sinh giờ Mão, căn cứ
+0.164	0.732	0.688	khẩu quyết "Thân Tí Thìn nhập Dần Tuất dương", vì vậy Hóa Tinh
+0.162	0.710	0.690	khởi giò Tí ở cung Dần, sao Linh Tinh khởi giờ Tí ở cung Tuất, đêm
+0.162	0.689	0.665	thuận đến giờ Mão, tức Hóa Tinh ở cung Tỉ, Linh Tinh ở cung Sửu.
+0.232	0.647	0.472	1.8.16. An Thiên Quan, Thiên Phúc Quý Nhân
+0.232	0.625	0.618	Khẩu quyết an Thiên Quan, Thiên Phúc Quý Nhân theo can
+0.156	0.605	0.144	của năm sinh.
+0.230	0.582	0.134	Nguyên văn:
+0.232	0.564	0.331	*/*42*1;4*X-*.
+0.228	0.519	0.337	**Д+Ж*А; **Д*Д**.
+0.226	0.497	0.281	Giáp hi dương kẻ Ất long hầu;
+0.226	0.475	0.283	Bính niên xà thứ nhất oa mưu.
+0.224	0.452	0.294	Đinh hồ cầm trư Mậu ngọc thố;
+0.224	0.432	0.248	Kỉ kê cư nhiên dừ hỗ miên.
+0.223	0.412	0.258	Canh trư mà Tân kê xà tấu;
+0.222	0.387	0.310	Nhâm khuyến mã Quý mã xà du.
+0.222	0.366	0.121	Dịch nghĩa:
+0.220	0.345	0.306	Giáp thích dê gà, Ất rống khi;
+0.219	0.323	0.375	Năm Bính rắn chuột cùng một hang.
+0.218	0.301	0.335	Đinh cụp bắt heo, Mậu thả ngọc;
+0.218	0.277	0.242	Ki thi gà ở với cụp ngủ.
+0.218	0.257	0.339	Canh heo ngựa, Tân gà rần chạy;
+0.220	0.238	0.351	Nhâm chó ngựa, Quý ngựa rắn đi.
+0.213	0.190	0.635	Vi dụ như người sinh năm Ki, vị trí gà là Thiên Quan, tức
+0.129	0.140	0.039	74
+0.472	0.145	0.377	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

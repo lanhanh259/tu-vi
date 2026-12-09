@@ -1,0 +1,36 @@
+0.129	0.936	0.456	5.3. KI THUAT LUAN DOAN DIA BAN
+0.205	0.890	0.655	Dia ban tong cong co 14 chinh dieu, ve cach an, toan bo giong
+0.129	0.868	0.728	nhu thien ban, nhumg phep an sao Tir Vi hoi khac. Ti Vi cua thien
+0.129	0.844	0.728	ban la lay thien can cua nam sinh va ngu hanh Dan thi de tim nap
+0.127	0.822	0.732	am cua cung menh, roi lay nap am ngi hanh de tra cuc so, thi biet
+0.129	0.802	0.195	cung vi cua Tu Vi.
+0.203	0.777	0.654	O dia ban cing vay, ching ta lay thien can cia nam sinh va
+0.127	0.753	0.732	ngi hanh Dan thi, nhumg khong phai de tim nap am cia cung
+0.127	0.731	0.730	menh, ma la tim nap am cua cung than. Do do dia ban lay cung than
+0.127	0.708	0.732	lam chi. Sau khi tra duoc nap am cua cung than, chieu theo phurong
+0.129	0.685	0.690	phap cua thien ban, can cu ngi hanh cuc so de tim cung vi Tir Vi.
+0.201	0.664	0.656	Sau khi da biet dia ban, ban rat de xem xet dugc can nguyen
+0.127	0.638	0.731	cia thien tinh va ban chat tien thien cua menh tao. Nha vay ching ta
+0.127	0.617	0.731	se hieu tai sao rat nhieu nguoi co dia vi cao quy trong xa hoi nhumng
+0.127	0.593	0.731	ho lai co nhing hanh vi nho rat la ha luru. Day la vi cac sao cia cung
+0.127	0.571	0.729	menh a thien ban rat tot, nhung cac sao cia cung menh d dia ban
+0.127	0.549	0.731	tien thien lai khong cao quy cho lam. Trai lai, co rat nhieu ngudi
+0.127	0.525	0.731	ngheo nan hoac khong dugc huong mot su giao duc tot, nhumg ho lai
+0.127	0.501	0.733	co tur tuong rat thanh cao va nhimg hanh vi rat dang kham phuc.
+0.127	0.478	0.731	Day la do cac sao cia cung menh & thien ban phan nhieu la sao xau，
+0.127	0.455	0.731	nhumg o dia ban lai co nhieu sao rat tat cing hoi chieu. Cac sao d dia
+0.127	0.432	0.733	ban ung vay, cain phai chi y xem ching nhap mieu hay lac ham，
+0.127	0.408	0.623	sinh vurong hay tir mo de phan biet su cao thap cia ching.
+0.203	0.386	0.655	Xin don cir vi du, mot nguoi sinh vao gio Ti, ngay 17, thang 5，
+0.127	0.363	0.729	nam Quy Siru, cac sao d dia ban dugc bai bo nhu sau. （Xem hinh 277）
+0.201	0.341	0.660	Trong sach Tie Vi Daiu So giing nghia b6' chi, Vuong Binh Chi
+0.129	0.315	0.183	chi giai nhu sau：
+0.203	0.295	0.654	Luc tien sinh chi truong ding "dia ban" de tim "can nguyen
+0.129	0.272	0.728	tien thien"， day la diem rat dang chi y, khong phai la phat bieu cua
+0.131	0.249	0.730	met nguoi hieu biet nira voi, nhug ding"dia ban" dE tinh "giao the
+0.131	0.226	0.728	thoi" thi Luc tien sinh hoan toan khong nhac dah. Theo Vuong Dinh
+0.131	0.203	0.728	Chi, mbi gid sinh cia mot ngudi co the chia ra thanh "tam ban”
+0.133	0.180	0.728	chien, dia, nhan; dieu nay cain phai can cir vao t dirc de phan biet，
+0.131	0.156	0.551	chir khong nhat dinh gidi han trong "giao tha thdi".
+0.475	0.089	0.384	TRUNG CHAU TU VI BAU SO -TAM HOP PHA！
+0.133	0.078	0.035	682

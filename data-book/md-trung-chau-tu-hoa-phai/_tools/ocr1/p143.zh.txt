@@ -1,0 +1,36 @@
+0.208	0.920	0.584	muc dich cia no la vi muon co dia vi xa hbi, hoie dE c6 durgc su
+0.212	0.897	0.327	dong cam va phu hpa cia ngubi khac.
+0.264	0.875	0.528	（2） Cung menh la hinh turong cia mot nguoi, cho nen truimg
+0.208	0.850	0.584	hop co Hoa Quyin d cung menh, di co quang ba de nang ban than
+0.212	0.830	0.584	Jen thi caing chi la dE tao hinh turong ca mhan, se khitn minh tgo c
+0.212	0.805	0.584	bie ngoai nghiem tic. Neu Hoa Loc va H6a Ki nhap "ngi cung". mhi
+0.212	0.785	0.584	se co bitu hifn uy nghiem, uy tin trong loi noi va hanh dong. NEu
+0.208	0.762	0.587	Hoa Loc va Hoa Ki b vi tri khong thich dang, hojc cung menh lai tu
+0.212	0.740	0.584	H6a Ki. thi si co tinh hay cp buGc nguoi khic, khitn cho ngubi ta co
+0.212	0.718	0.580	cim gifc minh tao la nguoi vi doin, j the ap chi ngwoi khhc, bao
+0.212	0.695	0.201	nguoc vi kho than can.
+0.268	0.673	0.524	（3） Y tuong cia Hon Quyin cb tinh thuc tiEn, tinh thuc hifn.
+0.212	0.652	0.580	tinh hanh dong, bieu hien cia no deu khong o trang thai tinh. Vivay
+0.212	0.627	0.576	truing hop Hoa Quyen o cung menh thi kho ma tam binh khi hoa，
+0.212	0.607	0.580	thm cinh cva menh tao kho tinh ling se c6 loi suy nghi voi vang. di
+0.212	0.583	0.580	bi kich dong, trong long hay lo Ihng khong yen, va hay nhin dinh
+0.212	0.560	0.152	mot cach haptap.
+0.268	0.538	0.524	（4） Tu hoa ［nhm sink） o cung menh nhftu it deu co kifiu suy
+0.212	0.517	0.584	nghi loil ki, holc chi lo cho minh, bit ke nguci khac ra sao; mh truing
+0.212	0.493	0.584	hop Hoa Quyen Ia nang nhat. Hoa Quyin o cung menh, co uu difm
+0.216	0.472	0.576	lh tich cuc, quydt dinh vi dong the deu mau le, kha chi quan, g' thirc
+0.216	0.450	0.576	vi ban thin rat monh, de liy "csi toi tim trung tam, khong quan
+0.212	0.427	0.580	tam holc xem thuong I6p trwong cia nguoi khdc, tu cho minh la
+0.212	0.405	0.372	ding ngoan c6, kh6 thong cim ngubi khic.
+0.271	0.383	0.524	（5） HGa Quyin o cung menh, tit nhien thich ndm quyin, thuing
+0.216	0.358	0.576	co cim gidc minh cao hon nguoi khhc mot bic, se de banh tnuing "cai
+0.212	0.337	0.584	tor'， thitu tinh nhin nat, khing thich nhin I&i, rhumg cing nho tinh
+0.212	0.315	0.524	cach khong chiu thua nay ma ho tur d6e thic ban than rat menh.
+0.271	0.292	0.524	（6） Throng hop Hba Quytn o cung menh thuing truing
+0.212	0.270	0.584	thinh khd som, vi trong dai van thi nhat da co tac dong cia H6a
+0.216	0.248	0.576	Quytn. Lic con tre di biet huong nd lue cia doi minh, vi viy
+0.212	0.227	0.580	khoing cich cao thaip gitra thinh cong va that bai se lon hon ngudri
+0.212	0.203	0.580	binb thuong. Neu H6a Loc va H6a Kio vitri dsi mhau thi thanh twu
+0.212	0.182	0.580	phi pham, co tinh quyEn uy. NEu Hoa Lic va H6a Kio vi tri khong
+0.212	0.160	0.580	thich daing thi viec chi ra, hao t6n hon ngubi binh thuong, nhung lai
+0.212	0.138	0.134	kh6 thu hoach.

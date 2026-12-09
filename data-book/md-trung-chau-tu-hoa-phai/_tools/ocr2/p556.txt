@@ -1,0 +1,35 @@
+0.344	0.918	0.346	Thiên Khôi và Thiên Việt tụ hội, Kinh Dương và Đà La cũng
+0.303	0.896	0.387	tụ hội, lại thêm Địa Không và Địa Kiếp tụ hội, nếu ở cung mệnh hoặc
+0.300	0.874	0.254	cung tật ách, đêu chủ vẽ mắc bệnh khó chữa.
+0.344	0.852	0.346	Thiên Khôi và Thiên Việt tự hội, Văn Xương và Văn Khúc
+0.303	0.832	0.385	cũng tụ hội, lại thấy sao lộc (Lộc Tôn hoặc Hóa Lộc đều được), là ý/
+0.300	0.808	0.221	tượng: cuộc đời có đủ quyền thế lọi lộc
+0.344	0.786	0.346	Thiên Khôi toa cúng mệnh, Thiên Việt tọa cung thân, tương
+0.303	0.764	0.387	hội ở tam phương tử chính, nếu cung mệnh và cung thân có chính
+0.300	0.742	0.390	diệu cát, mà sát tinh không nặng. là ý tượng: tuổi trẻ được vợ đẹp;
+0.300	0.722	0.390	bất kể nam hay nữ, đêu chủ về cuộc đời mỗi khi gặp nạn sẽ có người
+0.300	0.699	0.044	trợ lực.
+0.344	0.677	0.346	Thiên Khôi, Thiên Việt chia ra tọa cung mệnh và cung thiên
+0.303	0.655	0.387	đi là toa quý hướng quý, bết luận nam hay nữ đều chủ về nhờ cải
+0.303	0.631	0.387	sửa chế độ thi cử, tuyến chọn mà gặp cảnh ngõ tốt. Riêng nữ mệnh
+0.300	0.611	0.390	thì lại có chỗ không nên, là chủ về tỉnh cảm thay đổi. Nếu lại được Tà
+0.300	0.591	0.390	Phụ, Hữu Bặt cùng hội hợp, thì tinh cảm khá ổn định, thấy đơn tinh
+0.300	0.569	0.379	Tả Phụ hoặc Hữu Bật, thì chủ về thay đổi tình cảm, yêu người khác.
+0.344	0.547	0.346	Thiên Khôi, Thiên Việt chia ra tọa cung mệnh và cung thân,
+0.300	0.525	0.387	tương hội ở cung tam hợp, là ý tượng: sự nghiệp đắc ý. Nếu kiêm
+0.303	0.503	0.385	gặp Từ Vi, Thiên Phú, Thái Dương (người sinh vào ban ngày). Thái
+0.303	0.481	0.385	Am (người sinh vào ban đêm) tọa cung mệnh, không có các sao sát
+0.300	0.461	0.387	kị, thì dễ thành nhân vật đầu não trong sự nghiệp. Văn Xương. Văn
+0.300	0.436	0.390	Khúc hội hợp, còn chủ về nhỏ phát đạt sớm mà được lọc mắt xanh
+0.300	0.418	0.390	của người khác giới; thêm Lộc Tôn hay sao Hóa Lộc, còn được gia
+0.303	0.394	0.097	đinh vợ năng đô.
+0.341	0.374	0.346	Thiên Khôi và Thiên Việt giáp cung, nếu giáp cung mệnh, là ý
+0.300	0.352	0.387	tượng: cuộc đời được nhiều quý nhân trợ lực, có lợi nhiêu vẽ chế độ
+0.300	0.328	0.390	thi cử, tuyến chọn; nếu giáp cung phu thê, là ý tượng: được gia đình
+0.300	0.308	0.390	vợ giúp đã. Thiên Khôi và Thiên Việt chía ra ở cung mệnh và cung
+0.300	0.288	0.390	phu thê, cũng chủ về nhờ hôn nhân mà được trợ lợc, nữ mệnh chủ về
+0.300	0.266	0.133	lấy được chông tài giỏi.
+0.344	0.224	0.162	5.1.18. Kinh Dương, Đà L.a
+0.344	0.180	0.344	Kinh Dương thuộc dương kim, mang tính dương hỏa. Đà La
+0.300	0.158	0.387	thì thuộc âm kim, mang tính âm hỏa. Kinh Dương gọi là sao "hình"
+0.490	0.116	0.197	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHẢI

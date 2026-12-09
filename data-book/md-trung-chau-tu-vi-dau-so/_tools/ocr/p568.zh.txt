@@ -1,0 +1,54 @@
+0.209	0.937	0.148	-Dich nghia：
+0.209	0.921	0.614	Thien Luong va Thien Ma, La ngudi phong hru phitu bat
+0.207	0.891	0.123	•Chi giai：
+0.212	0.873	0.641	G hat cung Ti hosc Than thi kha nang o hai cung Damlbo
+0.132	0.847	0.366	Hoi thi nhe hon. （Xem hinh 297）
+0.136	0.798	0.055	MENH
+0.298	0.803	0.023	TI
+0.326	0.805	0.084	PAy MAU
+0.472	0.811	0.142	NOOPiUc Bc
+0.674	0.809	0.033	MUT
+0.713	0.806	0.096	BE N TRACK
+0.136	0.786	0.121	Thitn Leong hdm
+0.326	0.793	0.111	Thln Set mrmg
+0.715	0.793	0.102	Lite Trieh ase
+0.823	0.798	0.031	Tian
+0.136	0.773	0.068	Thien MA
+0.135	0.728	0.091	HUVNH DE
+0.328	0.732	0.272	Nguvbi sinh nam Hoi, Malo, Mii
+0.717	0.733	0.082	SVNGHLP
+0.138	0.715	0.072	Ti Vi binh
+0.329	0.715	0.384	Thien Dlng gap Thitn Ma cing them phieu
+0.140	0.702	0.131	Thin Tudg vuomR
+0.326	0.697	0.035	bet
+0.135	0.658	0.080	PHU THL
+0.277	0.659	0.043	MAO
+0.719	0.660	0.080	CIAO HCU
+0.136	0.643	0.111	Thitn Ce wuomR
+0.136	0.630	0.099	Gy Mde midu
+0.136	0.586	0.062	TU NG
+0.277	0.587	0.138	DAN TAI BACH
+0.476	0.588	0.131	SUU TATACH
+0.694	0.587	0.099	TI THILN DI
+0.138	0.573	0.113	Tham Lang hinh
+0.328	0.573	0.121	Thei Deneg hidm
+0.532	0.573	0.099	V& Khde mm
+0.721	0.573	0.103	Thitn Dlmak
+0.328	0.562	0.103	Thei Aemih
+0.532	0.563	0.099	Thite Pia md
+0.480	0.505	0.082	H.207
+0.209	0.458	0.168	-Nguyen van：
+0.216	0.433	0.277	梁宿太阴，却作諷蓬之客.
+0.211	0.408	0.536	Luong ti Thai Am, khubc tac phieu bong chi khach.
+0.207	0.386	0.154	-Dich nghia：
+0.211	0.361	0.511	Thien Luong, Thai Am, la nguti phieu bong.
+0.209	0.338	0.125	- Chi giai：
+0.211	0.312	0.653	Day la noi Thai Duong Thien Lurong o cung Dau, hei hop ra
+0.129	0.292	0.223	Thai Amdcung Ti.
+0.205	0.243	0.171	- Nguyen vin：
+0.211	0.216	0.308	粱岡已贰，男多浪荡女多涵.
+0.207	0.189	0.533	Laong Dong Ti Hp, nam da lang ding nir da ddm.
+0.205	0.170	0.152	• Dich nghia：
+0.207	0.142	0.651	Thitn Lunong, Thien Deng hai cung Tihokc Hok om ate
+0.126	0.118	0.622	phain nhifu phong dang nir menh phan nhifu da dam.
+0.124	0.062	0.251	IGMAM THILN GLAM M CAP

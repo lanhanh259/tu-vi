@@ -1,0 +1,37 @@
+0.240	0.932	0.627	Thien Luong thi cung phiic dirc & Ti. Than hoic Hoi. gip Dia
+0.162	0.911	0.604	Khong. Dia Kiep, Thien Ma, chi ve tinh hdi hot, hieu dong.
+0.238	0.891	0.629	Thien Luong co Loc Ton hoac Hoa Loc hoi hgp, thi lam viec
+0.160	0.869	0.707	thuong khong ro rang, minh bach, con ura che lap l6i lam, hay cho
+0.160	0.850	0.706	minh la duing, the la cuoc doi rat de gap nhing tinh canh bai rai kho
+0.158	0.826	0.035	xUr.
+0.232	0.784	0.138	（13） That Sat
+0.232	0.763	0.634	That Sat thii cung phic durc, nhap mieu, thi pham cach cao
+0.152	0.740	0.715	thuong, nhumg de roi vao tinh trang li tuomg qua cao. Cho nen di co
+0.150	0.719	0.717	cac sao phu, ta cat hpi hgp, cung chi chi vE it bi ti hiem d6 ki, nhung
+0.150	0.697	0.719	van vi li tuong qua cao nen it duyen voi ngudi; cing chi vE ve co
+0.146	0.674	0.598	hinh khac, nen cham lap gia dinh, cing nen cham co con.
+0.226	0.652	0.641	NEu That Sat co Tir Vi dong do, li turong cang cao, cho nen
+0.146	0.630	0.308	cang de cam thay bat dac chi.
+0.224	0.608	0.643	Li trong cao cia That Sat khac voi li tuong cao cia Thien
+0.146	0.585	0.723	Tuong. Li turong cia Thien Tudng cd tinh chat tap the, vi du nhu co
+0.146	0.563	0.723	lien quan den xa hoi, nhan quan the thai; con li tuong cua That Sat
+0.144	0.541	0.725	thi thuan tiy thupc ve ca nhan; do d6 Thien Tuong co the noi la li
+0.144	0.517	0.540	hurong chi nghia, con That Sat la ca nhan chi nghia.
+0.220	0.495	0.649	That Sat rat ngai dong do vdi Vi Khiic, ma Vi Khiic con Hba
+0.142	0.474	0.729	Ki chi vE nhifu thi phi, nhieu lo lang, cam thaly doi ngudi rat trong
+0.140	0.451	0.062	rong
+0.216	0.427	0.655	That Sat co Liem Trinh Hoa Ki dong d6, chi ve mot khi li
+0.138	0.404	0.731	trong ca nhan gap trd ngai, thi menh tao khong chiu doi dien voi
+0.135	0.382	0.733	hifn thuc, the la van nhieu bon tau vat va, long bu6n phien khong
+0.136	0.358	0.735	yen. NEu Liem Trinh khong Hba Ki, thi chi chi ve ban ron, vat va, ve
+0.133	0.336	0.361	mat tinh cam khong gip tro ngai.
+0.218	0.313	0.655	That Sat co Kinh Duong, Da La, Hba Tinh, Linh Tirnh, Dia
+0.131	0.289	0.739	Khong Dia Kiep, Dai Hao, Thien Hinh dong d6, chi vE hao phi tam
+0.129	0.265	0.741	Iuc,ma con bon ba vat va khong yen, dong thoi duyen vdi ngubi
+0.127	0.244	0.421	cing khing tol, de chuoc ti hiem d6 ki.
+0.207	0.219	0.661	Nir menh co That Sat d cung phic dirc, thuomg ket hon muon
+0.125	0.197	0.745	hoac a chung ma khong thuc hien nghi le chinh thic, neu khing e
+0.123	0.174	0.747	rang co "hinh thurong, khac hai"， can phai xem them cac sao d cung
+0.121	0.150	0.196	phu the ma dinh.
+0.474	0.105	0.398	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI
+0.111	0.097	0.049	386

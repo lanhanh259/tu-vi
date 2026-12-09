@@ -1,0 +1,36 @@
+0.308	0.918	0.387	lai vira thich cai moi mb vfn nhb chi cir, ura chay theo trao luru thoil
+0.305	0.896	0.390	thuomg, con co thE dung hop ci moil, cho nen cs nhin hinh dung
+0.305	0.874	0.287	Vin Khiic la sao chii ve tinh cam day dua phirc tap.
+0.346	0.854	0.349	Tinh cia Van Khic la tinh sE, diu dang, da tinh, diy cam tinh
+0.305	0.832	0.390	thien huGng vin nghe trir tinh, thai d6 bifu dat tu tuing va tinh cim
+0.308	0.806	0.387	rait sinh dong, nang luc chmn thu khd manh, de bi lam cimn dong, tur
+0.308	0.786	0.385	duy tE nhi... C6 phi noi： "Duong phi hifu skc lh tamn hop Vin Khic，
+0.305	0.766	0.390	Vin Xuong”（楊記虾色，三分文面，火昌 Duvong phi hitid sde, tam hop
+0.305	0.744	0.390	Van Klric, Vin Xurong）， theo dai su Hia Difu Hon, hinh dung nay hoil
+0.308	0.721	0.385	quh dang, boi vi Van Xuong khdng dinh ding dtn chuyin hitu sdc，
+0.308	0.699	0.387	da tinh, cam tinh, vi viy day Lh su hifu lfim nghutm trong, vi khing
+0.308	0.680	0.387	ndm vimg thude tinh nga hinh cia che sao. Chi cb chc sno thude tinh
+0.308	0.657	0.387	thiy moi dai bifu cho chi "tinh"， con Vin Xuong c6 tinh chat co
+0.308	0.635	0.364	afc hinh khbe"， thuing thoing la "dimg lyi o pham vi le nghia".
+0.346	0.614	0.349	Vi du, tinh nghiem tic, khbng nbi fiu, khing cubi bira cia Vo
+0.308	0.591	0.385	Khdic, nfu ghp Van Khdc ding cung, se bitin chi khi qusi go thinh
+0.308	0.569	0.387	tuing hoa, tic la lGic lamn vifc se theo nguyin thkc, cin he cinh cia
+0.308	0.549	0.385	nho af tinh chm duoc thing thoing, khitin tind chat rat kho thanh
+0.305	0.527	0.387	than cia VG Khic se bi cim ding ma phit sinh tinh chm. Van Khds
+0.305	0.507	0.387	thich vin hoe nghe thust mi cin c6 thf say sura trong d6, biet
+0.305	0.483	0.387	thuing thdrc va co ning Iuc cim thu slu skc, cho nen cing se khieh
+0.305	0.461	0.387	cho ngubi ta c6 hbo chm hop la ngubi diu dang, bet quan tam ngudrl
+0.346	0.419	0.344	Ngubi cung minh c6 Vin Khic, vE tinh cim, ho co ning iu
+0.308	0.397	0.385	cim thu sfu sdc va tinh tE, thich titp cin vin hoc, Sm nhac, thi thu
+0.308	0.375	0.385	cim hoa va canh dep thiin rhitn, mi khong the tifp nhgn sur troil
+0.308	0.355	0.385	bube cia l gibo tnuyen thing mot cich nghitm tic, cimg ngic, mi
+0.305	0.332	0.387	khong biet tiy co imng bith D6 la chb khsc nhau rat Im so voi Van
+0.305	0.310	0.387	Xuong. Vin Xuong co xu huing ve phimn dic, hoe vin, giso duc
+0.308	0.290	0.385	con Vin Khic thi gin vbi sur hun dic tim tinh cim thu va bifu 16
+0.305	0.268	0.387	cia camn xic tinh cam. Lic cung phu the thay Vin Khic Hoa Ki di
+0.308	0.244	0.385	vo chong bst hba, gip nhau la cail va, doi li hon, lpi thiiy tinh trang
+0.305	0.222	0.387	phin phian hop hop, di ding la cs lam thi tuc i hon van co thE o
+0.305	0.200	0.156	chung mjt nha cho diin gis
+0.346	0.180	0.346	Truing hop Van Khic & cung quan lfc, la khong biet nam
+0.305	0.158	0.387	trong difim, tirc la, se thien ning tieu tiet, se de y-d6 sing ding" cia
+0.667	0.109	0.021	483

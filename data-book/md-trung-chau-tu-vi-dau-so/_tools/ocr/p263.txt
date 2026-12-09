@@ -1,0 +1,37 @@
+0.236	0.935	0.618	Thaca Phes o cung hime gip sal wush hei ro sung ai thup sod
+0.158	0.913	0.699	grima yeta thoarng chinde dlt Thida Phais o cung hime cu cat hinh hil
+0.156	0.892	0.701	lpp cei vê godang lee chia l maà không chia li, tinh cảan còn rurng,
+0.154	0.869	0.598	ie cesa dir Icacae Nüw mn phuăm nhoa nội tiem bếtt mản.
+0.230	0.849	0.627	Thiên Phaa có Vũ Khúc đóng đã là theo đuối người đã co gia
+0.156	0.830	0.702	Bach Thươn Phaả có Vai Khic đưng độ mà gớp sao sát, hình thi nhiều
+0.152	0.807	0.630	ào trong phím nhiễu làm kế nhất nếu khỏng dễể sinh b từ hiệt
+0.226	0.784	0.633	Thiên Phai độc loa ó hai cung Siu hoạc Nhìu chú vẽ cú vị
+0.152	0.764	0.707	kiền thục nhưng vẫm có thiếp hoặc có tình nhân bên ngoài: hoặc chú
+0.150	0.741	0.708	tré co vo tái hơm, người rp shú hai thông minh đa tài biết chẩm lo gia
+0.150	0.720	0.708	đanh Nữ mệnh Thiên Phai độc lọa cung phu thể ó cung Seu hạặi
+0.152	0.698	0.228	bus chu vé cát tưởng,
+0.222	0.675	0.637	Thiên Pha độc lọa ô hai cung Mão hoặc Dâu gàp sát tinh chú
+0.144	0.656	0.715	ré có người bèn ngoài: khởng có sát tinh thì chú vẽ người phối ngẫu
+0.146	0.632	0.528	dịu dàng, biết quan tảm, chăm sóc vọ (hoặc chẳng).
+0.220	0.610	0.639	Thiên Phaù độc lọa ó hai cung Tì hoặc Họi, thường kết hàn
+0.146	0.589	0.713	muởn: gtp các sao sát, kị, hoặc cung mệnh có Vũ Khúc Hóa Kị thì chủ
+0.146	0.567	0.713	vẽ hơn nhân có thay đối gặp Thai Âm, Thiên Mã thì dễ sinh li từ biệt.
+0.144	0.544	0.643	khó toinh tinh huỗng vọ đoạt quyền chẳng, có cát tinh cũng vậy.
+0.218	0.502	0.131	(8) Thali Ăm
+0.218	0.478	0.641	Nam mệnh chú về có vợ nhỏ tuối, thông minh, xinh đẹp; có
+0.142	0.456	0.721	thiêm Vân Xương, Văn Khúc thì cực đẹp; cùng chủ về dễ có nhiều vợ.
+0.142	0.435	0.544	Nữ mệnh chú vé lấy chống lản tuối, dễ kết hôn sóm.
+0.215	0.411	0.645	Thái Ảm gàp tứ sát, Địa Không, Địa Kiếp, sao kị thì không
+0.135	0.389	0.282	khắc nhưng chủ về sinh bi.
+0.216	0.368	0.565	Thái Ăm gặp cát tinh chủ về người phối ngẫu giàu có.
+0.213	0.347	0.646	Nữ mệnh có Thái Âm ở cung phu thê, gặp "tam hóa cát", bên
+0.135	0.324	0.725	ngoài thi giời giao tiếp thù tạc, ở nhà thì có thể vỗ về, an ủi chống.
+0.135	0.300	0.723	Nữ mệnh có Thái Ảm ở cung phu thê rất ngại Hóa Kị, chủ về người
+0.133	0.277	0.725	phối ngẫu rời xa quế hương, hoặc không có duyên với lục thân của
+0.133	0.255	0.109	mệnh tạo.
+0.209	0.234	0.651	Thái Ảm độc tạa ở hai cung Mão hoặc Dậu, nam mệnh tốt
+0.133	0.211	0.725	hơn nữ mệnh; chủ vẽ tình yêu gặp nhiều sóng gió, trắc trở sau mới
+0.133	0.188	0.725	My nhau. Nếu gặp Tà Phụ, Hữu Bật, Hóa Ki chủ vẽ chống có tình
+0.133	0.164	0.170	nhân bên ngoài.
+0.476	0.124	0.382	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM MỢP PHẢI
+0.129	0.114	0.039	366

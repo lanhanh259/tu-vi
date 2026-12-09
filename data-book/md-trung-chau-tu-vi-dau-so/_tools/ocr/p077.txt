@@ -1,0 +1,31 @@
+0.211	0.938	0.142	Nguyên văn:
+0.213	0.918	0.177	**5****;
+0.216	0.895	0.175	5****2.
+0.214	0.850	0.177	T**^5
+0.220	0.826	0.177	k+*****;
+0.211	0.734	0.361	Phi Liêm phân phương thuận niên di;
+0.211	0.711	0.302	Tây nam đông bắc các luân chi.
+0.211	0.690	0.300	Phá Toái luân bài Tị Sửu Dậu;
+0.211	0.666	0.337	Bất quan sinh nguyệt dữ sinh thời.
+0.211	0.644	0.335	Thìn Sửu Tuất Mùi luân Hoa Cái;
+0.211	0.621	0.292	Dậu Ngọ Mão Tí bố Hàm Trì.
+0.211	0.597	0.380	Long Đức khởi Dương Nguyệt khởi Tị;
+0.211	0.575	0.283	Lục tinh đô khởi cứ niên chi.
+0.211	0.552	0.127	Dịch nghĩa:
+0.209	0.528	0.458	Phi Liêm chia ra đi thuận theo chi của năm;
+0.211	0.506	0.417	Lần lượt các phương tây nam đông bắc.
+0.209	0.484	0.397	Phá Toái luân phiên an ở Tị Sửu Dậu;
+0.209	0.459	0.285	Bất kể tháng sinh giờ sinh.
+0.209	0.438	0.452	Thìn Sửu Tuất Mùi luân phiên an Hoa Cái;
+0.209	0.414	0.324	Dậu Ngọ Mão Tí bày Hàm Trì.
+0.209	0.392	0.476	Long Đức khởi ở Mùi, Nguyệt Đức khởi ở Ti;
+0.207	0.370	0.421	Sáu sao đều khởi theo chi của năm sinh.
+0.209	0.323	0.647	An sao Phi Liêm, năm Tí khởi từ cung Thân, theo thứ tự 12
+0.129	0.299	0.725	chi của năm, trước tiên ở phương tây (Thân Dậu Tuất), kế đến là ở
+0.129	0.278	0.723	phương nam (Tị Ngọ Mùi); tiếp theo là ở phương đông (Dần Mão
+0.129	0.255	0.649	Thìn), cuối cùng an ở phương bắc (Hợi Tí Sưu). (Xem hình 33)
+0.209	0.232	0.643	An Phá Toái, người sinh năm Tí an tại cung Tị, v.v... chiều
+0.129	0.209	0.665	theo cung tam hợp Tị, Sửu, Dậu mà luân chuyển. (Xem hình 34)
+0.207	0.187	0.645	Hoa Cái, người sinh năm Tí khởi từ cung Thìn, căn cứ thứ tự
+0.129	0.164	0.721	bốn cung Thìn, Sửu, Tuất, Mùi mà an 12 chi của năm sinh. (Xem hình
+0.127	0.142	0.037	35)

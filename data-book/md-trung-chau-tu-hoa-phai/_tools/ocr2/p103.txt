@@ -1,0 +1,30 @@
+0.308	0.919	0.190	2.1. CUNG MỆNH BIỆT LUẬN
+0.349	0.875	0.233	2.1.1. Hàm nghĩa cơ bản của cung mệnh
+0.349	0.833	0.346	Cung mệnh là hình ánh thu nhỏ "mệnh" của một người trong
+0.308	0.811	0.387	mệnh vận, là chủ đạo sự cao thấp và vận thế tiên thiên của mệnh
+0.305	0.790	0.390	cách, đại biểu cho mọi thứ mệnh tạo sở hữu, bao gồm cả tinh, diện
+0.308	0.768	0.082	mạo, tài năng.
+0.346	0.746	0.349	Tứ hóa của can cung mệnh đại biểu cho sự thành bại và vận
+0.308	0.724	0.387	thế cao thấp của cách cục hậu thiên, cùng quan trọng như tử hóa
+0.305	0.704	0.390	[năm sinh] thuộc cách cục tiên thiên. Cung mệnh tự Hóa Kị, một đời
+0.308	0.682	0.387	cứ ôm phiên não trong lòng, là người đa nghị, hay thấp thôm, bãn
+0.308	0.660	0.321	chôn, thường mắc nợ, phải trả giá cho những chuyện này.
+0.346	0.638	0.349	Cung mệnh chủ về những điều then chất của tính cách, cung
+0.308	0.614	0.387	mệnh là "tinh", cung tật ách là "tảm", cung quan lộc là chủ về "hành
+0.308	0.596	0.387	vi", cung phúc đức là chủ về "tăm trạng", họp lại là phần hình nhi
+0.308	0.572	0.131	thượng của con người!
+0.349	0.551	0.346	Cung mệnh đếm nghịch đến cung thứ 6 là cung tật ách, cung
+0.308	0.530	0.387	mệnh và cung tật ách, theo Hà Đồ là "nhất lục cộng tông" - giữa hai
+0.308	0.505	0.172	cung có khi trường tương ứng.
+0.349	0.487	0.346	Cung mệnh là "1", cung nô bộc là cung vị đếm nghịch đến
+0.308	0.463	0.387	"8", là cung vị "tuyệt tình" của cung mệnh. Tức là mệnh của một
+0.305	0.441	0.362	người thành bại phần nhiều do tuyết tinh trong các sự cổ giao tế.
+0.346	0.421	0.349	Cung mệnh, cung tử nữ, cung thiên di, cung điên trạch là tử
+0.308	0.401	0.274	chính của cung mệnh; tứ chính là "thể", là "tinh".
+0.346	0.375	0.349	Cung mệnh, cung thi bạch, cung quan kc là tam phương của
+0.308	0.355	0.262	cung mệnh; tam phương là "dụng", là "động".
+0.349	0.333	0.346	Cung vị "khi số" của cung mệnh là cung quan lộc; cung mệnh
+0.308	0.311	0.236	cũng là cụng vị "khí số của cung tài bạch.
+0.346	0.290	0.349	Mười hai cung chia thành bản cung và đổi cung, cung mệnh
+0.308	0.268	0.385	là bản cung, thì cung thiên đi là đổi cung, cung mệnh và cung thiên
+0.308	0.247	0.362	di họp lại thành thái cực, tuyến "mệnh di" là tuyến "hoạt động".

@@ -1,0 +1,33 @@
+0.216	0.920	0.572	Hoa Ki nhap cung tai bach, tirc Ki nhap cung vi phu the cua cung
+0.216	0.897	0.572	phu the, la y tugng: nguoi phoi ngau y lei vao menh teo, mu6n dya
+0.216	0.875	0.572	vho su thanh twu cia menh teo, cho nen ngubi c6 hba tuong nay deu
+0.216	0.853	0.346	co hien tuong ket hon som. （Xem hinh 58）
+0.279	0.828	0.509	Cung phu the phi Hoa Lec nhap cung phic dikc, phi H6a Kil
+0.216	0.808	0.572	nhap cung tai bach vi xung cung phic dirc, cung phic dirc la curg
+0.216	0.787	0.569	vi phiic khi cia menh tao, cing la cung vi teo hoa cia menh tao.
+0.216	0.763	0.572	Cung tai bach la cung vi phu the cta cung phu the, tic caing thi ve
+0.216	0.742	0.569	menh tgo. Cho nen nguoi phoi ngiu co Lic Ki nhap tuy in "eht phic'
+0.216	0.722	0.569	Ia "chitn khhe"， la y tuong: nguiri phai ngdu mang cimg coi se khic
+0.216	0.697	0.572	menh tao. Niu cung phu the phi H6a Loc va H6a Kisong song nhap
+0.212	0.675	0.572	cung tai bach hose cung phic dirc, vi Hde Loc va Hon Ki diong thoi
+0.223	0.653	0.558	shi nhap cing mot cung, tirc tao thanh hifn tuong "Song Ki". cing
+0.223	0.633	0.554	a tuong cha ve nguii phoi nglu mang cimg coi se khdc menh tac
+0.212	0.610	0.126	（Xem hinh 59）
+0.610	0.565	0.030	MOT
+0.743	0.567	0.033	TAN
+0.323	0.508	0.033	THIN
+0.327	0.455	0.033	MAD
+0.651	0.452	0.086	mCcmic|
+0.732	0.452	0.045	TUAT
+0.327	0.395	0.033	DAN
+0.465	0.395	0.033	SU
+0.480	0.335	0.048	H. 59
+0.279	0.292	0.506	Cung phu the phi Hoa Ki nhip cung phic dic, cung tai bach
+0.216	0.268	0.572	cing phi H6a Ki nhap cung phic dirc, bien cung tai bach va cung
+0.216	0.248	0.572	phic dirc thanh tuytn aoi cung, la tuong "nho ngwoi phai ngiu mi
+0.216	0.225	0.569	dthc tai loc". Hien tuong Hba Ki nay dugc xem la cing to giip.
+0.216	0.202	0.569	thuoc ve cat tuong nen chi y, lic hai cung phat xa hai cung khic
+0.219	0.180	0.569	nhau, thi co y nghia la： “vi cung nay...ma cung kia bi.." tirc vi cung
+0.219	0.158	0.565	ben phai nhu vay, nen cung ben trai nhur vay. day Ia do cung ben
+0.219	0.135	0.338	phai khoi dong hoe tuong. （Xem hinh 60））
+0.216	0.095	0.156	KHAN THIEN DE NGI

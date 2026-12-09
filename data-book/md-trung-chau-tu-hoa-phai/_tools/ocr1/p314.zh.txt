@@ -1,0 +1,29 @@
+0.271	0.918	0.517	NEu cung At Mio phi Hoa Ki nhip cung At Sinu, cung At Sinu
+0.212	0.897	0.576	khien Thai Am ty Hoa Ki. di nghich hai 6 nhap cung Quy Hoi （Mio
+0.216	0.873	0.572	= Siru = Hoi）， day Ja Tien Ma Ki. Neu day la truong hgp cung phu
+0.212	0.850	0.576	the phi Hoa Ki nhap cung tai bach, di nghich hai o la cung thien di.
+0.212	0.830	0.576	Lic nguoi phoi ngau pha tien cua menh tao, khong chi hao tai cuc
+0.212	0.807	0.294	Iin, ma con lien luy din con ngudi.
+0.283	0.783	0.498	Veu cung menh Ia At Mao phi Hoa Ki nhap Thai Am o cun
+0.223	0.763	0.558	it Siru, vi Thai Am o cung At Siru cing tu Hba Ki do do phi H6a K
+0.212	0.740	0.576	phit xuat tir cung Mio se theo tu Hoa Ki cua cung Siru ma chuyen
+0.212	0.718	0.580	phi hoa, Iuc At M3o phi Hda Ki khong the dimg lai, muon luc tu
+0.212	0.698	0.576	Hoa Ki cia cung Stu ma bay den Thien Ding cua cung Hoil （Xem
+0.212	0.675	0.075	hinh15）
+0.219	0.543	0.074	ThiteTuoan
+0.219	0.495	0.045	MEM！
+0.740	0.498	0.045	TUAT
+0.216	0.472	0.048	cwAtia
+0.442	0.435	0.104	ATSU TEA
+0.621	0.435	0.093	T TAI BSGHL
+0.219	0.422	0.063	Tam Lan
+0.480	0.362	0.045	H.IS
+0.275	0.322	0.335	Tai sao lgi bay nghich hai cung den Hoi：
+0.275	0.300	0.424	• Boi vi cung Mio phat xust dau tien la bay nghich.
+0.275	0.277	0.513	• Do phat xuat tir cung Mio truoc tien nhay vio cung Suu, la
+0.212	0.255	0.576	khoing cich hai 6 Mio va Siru; vi vay, duong nhien phai theo the ma
+0.216	0.233	0.413	chuyin, tait phai la khoing cach hai 6 Siru va Hoil
+0.275	0.210	0.513	• Dieu niy duong nhien deu vi duyen co cung Siru co tu Hba
+0.216	0.190	0.420	Ki （hoac tur Hoa Loc, tur Hoa Quyen, tu Hoa Khoa）.
+0.275	0.167	0.513	• Phan tich them mot bubc, phi H6a Ki （hosc Lic, Quyin
+0.751	0.112	0.030	315

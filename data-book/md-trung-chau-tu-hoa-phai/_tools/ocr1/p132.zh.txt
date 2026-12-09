@@ -1,0 +1,37 @@
+0.216	0.920	0.569	duong nhien trong long cung muon nang cao va da dang hoa nang
+0.212	0.898	0.543	Iuc cua minh, ma muc tieu ho mu6n nia ige theo duci cing nhieu.
+0.264	0.875	0.524	（2） Cung quan Ioc da la dai bitu cho Janh vue tinh thitn, lic
+0.212	0.852	0.576	sao Hoa Lix d cung quan loc tuong trug vie tinh cam, la dhi vE noi
+0.212	0.830	0.576	tam cia ngubi nay khong thich co don tich mich; vi chch suy nghi
+0.212	0.808	0.576	cing khong phai la qua ur cimg ngic, khong biet tay co tg bien，
+0.212	0.785	0.424	cach doi nhin xir the duong nhien La co tinh nguoi.
+0.275	0.762	0.513	（3） Cung quan Ioc cing tuong trumg cho phurong thic giat
+0.216	0.742	0.569	quyet sur tinh, cach dbi mit vdi vin di cia mot ngubri. Trring hop
+0.216	0.718	0.572	Hoa Lic o cung quan loc, thi ban tinh khong te, se khong ding thi
+0.216	0.698	0.572	dogn qua khich ds doi pho ngvoi khac, ma it nhfeu deu xet den mit
+0.212	0.675	0.089	tinh cam.
+0.271	0.652	0.517	（4） H6a Loc d cung quan lfc li chi ve rat himg thi hoe tip.
+0.212	0.630	0.576	hieiu biet rong. Ho xem hoc tap hay bitft mot ther gi do mol cang ta
+0.216	0.608	0.182	mot kitu huong thu.
+0.275	0.585	0.509	（5） Nhug neu Hoa Ki ［nim sinh） 6 "tha cung"， vi Hoa Log
+0.219	0.563	0.569	va Hoa Ki d vi tri khong thich dhng. nen Jic bdt diu hoc tfp ho rat
+0.216	0.540	0.576	nhiet tinh, nhung mau. ngudi; hom nta, uo hoc nhftu thdt, phiom vi
+0.216	0.518	0.409	qud rong, nin phin nhieu la hoc nhieu ma ft tinh.
+0.279	0.495	0.502	（6） Vi cung quan Ibc con chi vit nang Iuc hoc tap toit hay xiu
+0.223	0.475	0.558	ven trurong hop Hoa Loc o cung quan l0c, thubng thuong vi tinl
+0.212	0.452	0.576	cam ma thidu chuyen tam hoc hanh, tuy khong nhat dinh lh co tinh
+0.216	0.428	0.572	yeu, nhung tom Iai. vi hay tur Ju. suy nghi vu vo khith thinh tich
+0.216	0.407	0.141	khong, dugc t6t.
+0.271	0.383	0.517	（7） Trong chimg muc nio do, do cach suy nghi cia menh tao.
+0.216	0.362	0.572	se khitin ho chon dugc nghit nghiep khd phi hop voil ser thich: cing
+0.216	0.338	0.572	khithn cho ho di co himg thi trong cong vifc, lam vifc thodi mai nhe
+0.216	0.317	0.067	nhing.
+0.271	0.293	0.517	（8） Vi cung quan lie con la cung vi bitu hien cia cung ti
+0.219	0.270	0.565	bach, ma H6a Loc d cung quan lfc, nen trong cong vifc ho thuing
+0.219	0.248	0.565	khong chi dong tranh thi sur dai ngo dsc biet, ma chi mong hoan
+0.216	0.225	0.572	canh lam vigc co sur hoa hop, bieu hien cia ho cing hoa hop voi moi
+0.216	0.203	0.067	nguoi.
+0.268	0.180	0.524	（9） Truong hop Hoa Lic d cung quan lic, khong nhat dinh
+0.216	0.158	0.576	Iien quan dtin cia cai, dhu tu, trir phi cung quan loc va cung tai bach
+0.219	0.138	0.569	co ti hoa lien vai nhau, hose co tie hoa lien voi tuytn "tir ditn"， niu
+0.219	0.093	0.149	KHAM THIIEN BI NGHI

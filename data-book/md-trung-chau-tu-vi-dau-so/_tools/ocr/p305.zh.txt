@@ -1,0 +1,37 @@
+0.136	0.936	0.509	de mac benh sti （thap chan）， noi me day do di img.
+0.209	0.914	0.643	Thai Duong doc tpa a cung tat ach, gip Thien Hinh, cing chi
+0.133	0.892	0.203	vE str dung ma tiy.
+0.207	0.850	0.136	（4） Vii Khic
+0.209	0.824	0.647	Vi Khic thi tat ach, thong thuong deu chu ve benh phoi，
+0.133	0.802	0.214	benh durong ho hap.
+0.209	0.781	0.647	Neu gap cac sao thuec hoa nhu Thien Ma, Hba Tinh, Linh
+0.133	0.759	0.723	Tinh, se "thurong khac" Vi Khic am kim, chi vg ho, tha huyet, la cac
+0.133	0.737	0.725	trifu chirng cua lao phai （phoi ket hach）. Neu gip them Thien Hinh，
+0.133	0.713	0.382	Hoa Ki, thi co nguy co ung thu phoi.
+0.207	0.691	0.649	Vi Khuc cing chi vE chay mau mui, tat tieng, hoac viem khi
+0.131	0.667	0.062	quan.
+0.207	0.646	0.649	Do Vi Khic cuing chi ve benh & tieu truong. vi vay co the co
+0.131	0.622	0.363	bieu hien tao bao, hoac dau hong.
+0.207	0.600	0.649	Vi Khic va Van Khiic dong do. gip Hba Tinh, Linh Tinh，
+0.131	0.578	0.359	chi ve benh bach hau, viem hong.
+0.207	0.555	0.649	Vi Khic thi cung tat ach, neu gip du Hoa Tinh, Linh Tinh，
+0.131	0.533	0.725	Kinh Duong, Da La, Dia Khong, Dia Kiep, Thien Hinh, thi chi ve
+0.131	0.512	0.618	cuGc doi nhieu nan tai tat benh, hon nira con bi phau thuat.
+0.207	0.488	0.647	Vi Khic va Thien Phi dong do, trong cac tinh hinh thong
+0.131	0.467	0.725	thuong thi chi va nan tai tat benh nhe: nhumg neu Vi Khic Hba Kin
+0.129	0.444	0.725	lpi gip them sat tinh, thi chi va mac benh da day, nen de phong ung
+0.131	0.421	0.324	thu da day, hoac ung thu phoi.
+0.207	0.398	0.647	Vi Khic va Tham Lang dong do, hoic hoi chieu, chu ve tay
+0.131	0.376	0.725	chan de bi thurong. Neu co cac sao sat, ki, hinh hpi chieu, Vi Khic lai
+0.131	0.354	0.470	Hoa Ki, thi chi ve de biung thu gan, xo gan.
+0.207	0.331	0.649	Vi Khic va Thien Tuong dong cung. co Pha Quan vay chieu，
+0.131	0.310	0.723	chi ve de bi pha tubng, hoic tren mit co spo; nelu Pha Quan Hba L6c
+0.131	0.287	0.723	vay chieu, chi vE giai phau tham mi. Neu gap cac saosat, hinh ning，
+0.133	0.265	0.598	thi mac benh kin, hoac chi ve bi thuong phai phau thuat.
+0.209	0.243	0.645	Vi Khuic, That Sat, thong thuong dEu chi ve bi thurongi neu
+0.133	0.220	0.723	gip Da La thi tay chan bi thuongi gap Dia Khong. Dia Kiep, la kim bi
+0.133	0.198	0.480	hba khac, chi vE duong ha hap qua man cam.
+0.209	0.177	0.645	Vi Khic, Pha Quan, trong cac tinh hinh thong thuong deu
+0.133	0.154	0.721	chi vE dau rang nh6 rang tram rang, trong rang, binh nha chu. Neu
+0.136	0.107	0.037	308
+0.472	0.111	0.382	TRUNG CHAUTU VI DAU SO - TAM HOP PHAI

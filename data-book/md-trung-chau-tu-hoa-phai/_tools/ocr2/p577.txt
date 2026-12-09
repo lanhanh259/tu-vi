@@ -1,0 +1,34 @@
+0.308	0.919	0.269	6.1. LUẬN ĐOÁN SỰ NGHIỆP VÀ TẢI PHÚ
+0.349	0.854	0.344	Tài phú là văn đề được nhiêu người hỏi nhất khi đến nhờ nhà.
+0.308	0.832	0.385	mệnh lí đoán mệnh, nhưng làm thể nào để biết có tiên hay không có
+0.308	0.810	0.385	tiên, phải luận giải từ cung nào? Về ý nghĩa của mặt chữ, thông
+0.308	0.790	0.385	thường người ta căn cứ tinh trạng ở cung tải bạch để luận giải; có
+0.308	0.768	0.385	thuyết cho rằng phải tim Hóa Lộc, Ly cung có Hóa Lộc để luận giái
+0.308	0.746	0.382	mệnh tạo có tiên hay không, và tiên ở đầu; đương nhiên cung điên
+0.308	0.724	0.385	trạch là đại biếu cho bất động sản, rãt nhiều người xem tỉnh hình lớn
+0.308	0.702	0.385	nhỏ mạnh yếu ở cung điễn trạch là tượng trung cho của chi, lãy đây
+0.310	0.678	0.382	làm chỗ y cứ để biết mệnh tạo có tiên hay không; cũng có người lãy
+0.310	0.657	0.382	cung phúc đức lằm đại biểu cho tình trạng có phúc khi để hưởng hay
+0.308	0.635	0.385	không, và căn cứ vào đây để chứng minh người này có tiền hay
+0.308	0.614	0.385	không. Các phương thức luận giải vùa kế thoạt nhin đêu có lí, nhưng
+0.308	0.591	0.385	thật sự có thế dùng các phương thức trực quan này để luận giải tải
+0.310	0.571	0.379	phú không? Giả sử một mệnh bản cho thấy có tiên, vậy tài phú này
+0.308	0.547	0.385	có được liên tục không? Nếu xem xét từ góc độ này, thì các phương
+0.308	0.525	0.262	thức luận giải tải phú vừa kế phải hoi thay đô.
+0.349	0.503	0.344	Muốn vận dụng Từ Vì Đấu Số đễ luận đoán tài phú, trước
+0.308	0.481	0.385	tiên cần phải phân biệt rõ sự khác biệt giữa "tài" và "phú". Thường)
+0.308	0.458	0.382	nghe người ta nói. "có thể tiêu xải tiên mới là người có tiên thật sự".
+0.308	0.436	0.385	Câu nói này cũng đã giải thích so so khải niệm "ài" và "phú" trong
+0.308	0.416	0.385	Từ Vi Đầu Số. Luận "tài" (tiên bạc), cung tải bạch là nơi tiên bạc ra
+0.308	0.394	0.385	vào, cho nên trước tiên phải ly tố hợp sao ở cung tài bạch đề xem
+0.308	0.372	0.385	lượng tiền bạc nhập cung tài bạch, phương thứo tiên bạc nhập cung
+0.310	0.348	0.379	tài bạch, tiên bạc nhập cung tài bạch với tốc độ nhanh hay chậm.
+0.310	0.328	0.382	Nhưng rất nhiều lúc, tiên bạc vào cung tài bạch là đo bản thân mệnh
+0.308	0.306	0.385	tạo nỗ lực kinh doanh mua bán mà có, có thế là tự mở công ti, đi
+0.308	0.286	0.385	buôn bán ở các nơi; cũng có thế là nhờ đi làm công mà có tiên, chủ
+0.308	0.263	0.385	yếu là dùng thời gian để đổi lấy tiên bạc; đương nhiên trong đó cùng
+0.308	0.241	0.385	bao gồm tiên bạc do kĩ thuật nghề nghiệp, tiên bạc do vất và gian
+0.308	0.221	0.385	khố, cho đến tiên bạc do bất nghĩa... Cung tài bạch là cửa ngõ ra vào,
+0.308	0.200	0.385	cho nên không chỉ dùng đề xem về kiếm tiên, nó còn có thể dùng đễ
+0.308	0.177	0.385	xem sau khi kiếm được tiên thi dụng vào việc gi tiên đi đâu, có để
+0.664	0.126	0.023	577

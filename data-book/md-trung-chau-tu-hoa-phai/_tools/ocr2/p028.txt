@@ -1,0 +1,25 @@
+0.308	0.919	0.387	có liên quan nhiều đến sự nghiệp và hôn nhân. Lúc luận giải
+0.308	0.899	0.387	cung phu thê và cung quan lộc là biểu trưng cho duyên ở bên ngoài;
+0.308	0.879	0.387	còn lúc luận giải cung quan lộc và cung phu thể là biểu trưng cho
+0.308	0.855	0.110	việc làm ở co quan.
+0.349	0.815	0.131	(4) Tuyến "tử điên":
+0.349	0.791	0.344	Là tuyến đào hoa, tuyên giải trí, tuyến "kho tiên" (tài)
+0.308	0.769	0.387	khô), có liên quản nhiêu đến xu hướng tiêu khiên, giải trí và
+0.308	0.749	0.385	tinh hình tích tụ của "kho tiên". Luận giải cung từ nữ là biếu
+0.308	0.727	0.385	trung cho sự nghiệp hợp tắc, còn luận giấi cung điên trạch là biểu
+0.308	0.704	0.387	trưng cho nơi hợp tác làm ăn, nơi làm việc hoặc công xưởng: luận về
+0.308	0.684	0.385	cung điễn trạch và cung tử nữ là biểu trưng cho tinh trạng sau khi
+0.308	0.662	0.141	thành xia that, có con cải
+0.349	0.620	0.133	(5) Tuyến "tài phúc":
+0.346	0.598	0.346	Là tuyến tiên bạc, tuyến sở thích, có liên quan nhiều
+0.308	0.577	0.385	đến tinh hình tiền bạc và tình trạng hưởng thú những điều yêu
+0.308	0.554	0.385	thích. Luận vẽ cung phúc đức, là biểu trung cho quả báo của kiếp
+0.308	0.534	0.374	này, còn cung tài bạch là biêu trung cho hành vi tạo tắc của đời này.
+0.346	0.488	0.131	(6) Tuyến "phụ tật":
+0.346	0.466	0.346	Là tuyến danh tiếng, tuyến đầu não, có liên quan nhiêu
+0.308	0.444	0.385	đến văn thư, học lực, di truyền, tài trí, tiếng tâm, bệnh tật. Cha
+0.310	0.424	0.379	mẹ là co sở của một người, vì vậy cũng là nên tăng của phú
+0.310	0.406	0.379	quý, sinh hoạt lúc tuổi còn nhỏ có quan hệ rất lớn với cha mẹ.
+0.308	0.382	0.387	Luận vẽ cung phụ mẫu, thì cung tật ách biểu thị cho co thế của "ta".
+0.308	0.359	0.387	là sự kéo dài sinh mệnh của cha mẹ: luận về cung tật ách, thì cung
+0.308	0.337	0.321	phụ mẫu biểu thị cho điện mạo được đi truyên từ cha mẹ.

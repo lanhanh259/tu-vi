@@ -1,0 +1,31 @@
+0.212	0.918	0.580	doi khong dugc tu hoa, moi hop cach Nghich Thiy Ki. Neu doi cung
+0.212	0.897	0.580	lei tur Hoa Ki （tur H6a Loc cing vay）， thi se hinh thanh "Tam Ki"，trai
+0.212	0.873	0.580	lgi se cuc hung, din dein su nghifp kinh doanh tham khong con cho
+0.212	0.850	0.331	noi, cuox doi it se gip sing gio ba dio.
+0.271	0.830	0.494	Cacy tuong cia Nghich Thiy Kico the phan loai nhu sau：
+0.271	0.785	0.309	（1） Nghich Thiy Ki cia Xa Xust Ki：
+0.271	0.763	0.520	Cung menh phi H6a Ki nhap cung thien di co sao Hoa Ki
+0.212	0.652	0.409	mot doi hoanh phat, tai vat tu nhien tng gis eri.
+0.268	0.630	0.524	Cung quan Ioc phi H6a Ki nhap cung phu the co sao H6a Ki
+0.212	0.610	0.580	［nim sinhl toa thi, la g tuong: nen lam rhing nghie co tinh bitn
+0.212	0.585	0.580	ding lin, nhur mfu dich （khing cin diu tur J6m）， lim in Iau dai；： con
+0.212	0.563	0.580	chi ve khong co tinh nhin d ben ngoil （nfu cung phu the khong co
+0.212	0.543	0.461	sno H6a Ki Tnam sinhl. thi de co ngubi thir ba xen vio）.
+0.275	0.495	0.316	（2） Nghich Thiy Ki cia Xa Nhap Ki：
+0.271	0.473	0.520	Tic Nghich Thiy Ki nhap cung tam hop cia dai vin moi co
+0.212	0.452	0.576	thc dung. Cung thien di phi Hoa Ki nhap cung menh co sao Hoa Ki
+0.216	0.430	0.576	Inam sinbJ toa thd, thich hoat dong o ben ngoii, nhung khong nen di
+0.216	0.408	0.528	xa phat trith, c nhitu co hoi phat dat d que huong, noi sinh ra.
+0.271	0.383	0.517	Cung phdc dirc phi Hoa Ki nhap cung thi bach c sno HGa Ki
+0.216	0.363	0.576	Inam sinhl ton thi, la g tuong: nang ve huing thu, tien bac khong
+0.212	0.342	0.435	gii duoc, neu quan li tot tien bac thi co theigiau co.
+0.268	0.317	0.524	Cung phu the phi Hoa Ki nhap cung quan loc d sao Hoa Ki
+0.219	0.297	0.569	Inam sinh］ toa thi, ve su nghitp c6 the duoe nguci phoi ngiu tro
+0.219	0.275	0.565	Iuc, vit va ma co thinh tuu, vo chiong tuy tranh cai nhau khing
+0.212	0.252	0.472	ngimg nhung co the sing vGi nhau lau dai, khong li di.
+0.264	0.228	0.528	Nghich Thiy Ki cta cung menh vo chinh dieu, loi tu Hoa Kin
+0.216	0.208	0.223	mot doi thinh Iom bai lom.
+0.279	0.185	0.509	Nghich Thiy Ki gap doi cung tu Hba Ki hoic tur Hoa Lic，
+0.223	0.165	0.569	t6a Ki nay khong cach niao quay Iro lai, nen bitn thanh Thiy Menh
+0.216	0.143	0.576	Ki. Ba cung menh, tai bach, hay quan loc o Xa Xust Ki cia Thiy
+0.216	0.098	0.156	KILAM THIEN BINGHI

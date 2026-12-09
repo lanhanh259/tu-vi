@@ -1,0 +1,35 @@
+0.349	0.919	0.344	Khong phai cung ti bach co cht tinh cang nhifu thi cing tot.
+0.310	0.899	0.385	Gid thiet cic sao cit deu tu tip o cung thi boch, vay trong sinh hogt
+0.308	0.879	0.385	hifn thuc se xay ra hifn Firong gi? Trong minh ban, s5 luong chc sao
+0.308	0.855	0.385	la co dinh, neu co su tu tip khong binh thuing o mit cung chirc nao
+0.308	0.835	0.385	46, thi menh tao caing se o6 bifu hitn khing binh thuong 6 lanh vuc
+0.308	0.813	0.385	do. Neu cac sao cat deu tip trung o cung tai bach, thi cac hung tinh
+0.308	0.791	0.385	se phin tan o cac cung khbc, nguitl co menh bin nay co the thupe
+0.310	0.771	0.382	chch cuc diic bift. N6i "ckch cuc dfc bift" khing c6 nghia lh cue ki
+0.308	0.749	0.385	vot, mh cing co khi ning L cpc ki xiu, cing co the lh minh vin chi
+0.310	0.727	0.382	Ioe sing rat ngin ngul, con nhing Iic khkc nfu khong phai lh “am
+0.308	0.707	0.277	dam u dm" thi caing Ia "ong Trot d5 ki ngubi thm
+0.349	0.685	0.344	Cach phin bo cic sao 6 ba cung mfnh, thi boch, quan I0c.
+0.308	0.662	0.385	khong nhat dinh lGic nbo clng quin binh, vi viy mndi co vo si canh
+0.308	0.641	0.385	ngt cule doi thing trim chim noi khkc nhau. Niu cung tai bech cia
+0.310	0.618	0.382	Sng A la Thien Co, cia ong B cing Ih Thitn Co （sil thiet cung vi vil
+0.308	0.598	0.385	chinh tinh o cung mfnh cing giing nhau）， nghe nghitp cia Ong A val
+0.310	0.576	0.382	Sng B khong nhat dinh se gidng nhau, vi cuc nga hinh khic nhau se
+0.308	0.554	0.385	khien cho nghe nghiep cua ho khic nhau. Ma nghe nghiep cua Thien
+0.308	0.532	0.382	Co Hoa Khoa va nghe nghitp cia Thitn Co Hoa Ki cang co the khid
+0.308	0.510	0.385	nhau. Truing hop khkc, Thikn Co H6a Khoa va Thin Co d5ng cung
+0.308	0.488	0.385	voi Vin Xuong cing co nghe nghitp khic nhac. Noi tom lal, di l
+0.308	0.466	0.385	cing cuc ngi hanh, cung thi bach cia hai ngubi cing cing lh Thien
+0.310	0.443	0.379	Co doc toa, nhung neu o cung quan le co chc sao （ngoai tnir chinh
+0.310	0.423	0.382	Linh） nhur Kinh Duong... viy khi thef cia ngubi c6 Kinh Duong o
+0.308	0.401	0.382	cung quan Ioc se manh hon, khitin ngubi ta cim thay khi phich H6it，
+0.308	0.379	0.385	thich ra oai sp dso. Cho nin cing cing la Thitn Co toa thi cung tail
+0.308	0.359	0.385	bach, nhumg cich kitin tien bose mni thire hinh vi cia ho tat nhitn se
+0.308	0.335	0.385	hoin todn khkc voi truong hop c6 Vin Khic hay Van Xuong ding
+0.308	0.315	0.385	cung. Neu co the phan bift duox nhimg chl rE' nhi nay thi trinh do
+0.308	0.293	0.385	Iuin doin cia ban ds cao hon mot bic, nhung nhimg tri thiic nay
+0.308	0.271	0.313	cing chi moi dimg lai o pham vigiai doan "thiny tugng"
+0.346	0.247	0.346	Lai lay Thien Co liam vi du j tuyng cis Thien Co o cung
+0.308	0.227	0.385	quan lic， & cung menh hay i cung tai bach, deu ihic nhau. Thitn Co
+0.305	0.205	0.387	c cung quan loc se bieu thi j tupng ve phuong difn tinh thin, thupc
+0.308	0.184	0.382	pham tri "hinh nhi thuong"： cin truing hop Thien Co b cung tail

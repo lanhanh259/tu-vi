@@ -1,0 +1,31 @@
+0.253	0.937	0.322	1.8.22. An Hồng Loan, Thiên Hi
+0.250	0.919	0.595	Khẩu quyết an Hồng Loan, Thiên Hi theo chi của năm sinh.
+0.250	0.892	0.132	Nguyên vẫn:
+0.251	0.874	0.166	*174i*z;
+0.248	0.854	0.166	******t
+0.244	0.832	0.168	****t1;
+0.242	0.812	0.170	#8X#71
+0.242	0.790	0.320	Mào thượng Tì niên nghịch số chỉ;
+0.238	0.768	0.302	Số đáo đương sinh Thái Tuế chi.
+0.238	0.747	0.304	Tọa thủ thứ cung Hồng Loa vị;
+0.236	0.725	0.271	Đổi cung Thiên Hi bất sai di.
+0.234	0.703	0.123	Dịch nghĩa:
+0.232	0.683	0.376	Cung Mão khởi năm Tí đếm nghịch;
+0.230	0.660	0.300	Đếm đến năm sinh thì dừng.
+0.228	0.637	0.331	Hồng Loan là tọa thủ cung này;
+0.226	0.616	0.331	Đối cung nhất định là Thiên Hi.
+0.224	0.572	0.647	Khởi năm Tí ở cung Mão, đi nghịch đến cung Dần là năm
+0.146	0.548	0.723	Siu, cung Sữu là năm Dẫn, ... đến cung có chỉ của năm sinh thì an
+0.144	0.526	0.727	Hông Loan. Sau khi an Hồng Loan, Thiên Hì nhất định ở cung đổi
+0.144	0.504	0.725	nhau với Hồng Loan. Ví dụ như năm sinh Tị, thì Hồng Loan ở cung
+0.142	0.480	0.296	Tuấi, Thiên Hi ở cung Thin.
+0.218	0.435	0.300	1.8.23. An Cô Thần, Quả Té
+0.216	0.414	0.581	Khẩu quyết an Cô Thân Quả Tú theo chi của năm sinh.
+0.216	0.390	0.142	Nguyên văn:
+0.216	0.344	0.177	E7*5**k.
+0.213	0.321	0.185	*TA*A**;
+0.209	0.299	0.181	*71*R**
+0.207	0.273	0.343	Dân Mão Thìn phương an Tị Siu;
+0.205	0.249	0.359	Tị Ngọ Mùi phương phạ Thân Thìn.
+0.117	0.198	0.035	78
+0.474	0.202	0.394	TRUNG CHÂU TỨ VI BẢU SỐ - TAM HỌP PHÁI

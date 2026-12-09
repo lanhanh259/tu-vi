@@ -1,0 +1,37 @@
+0.223	0.918	0.576	tinh nguoi, kinh nghiem song, doi hoi phai thau hieu nhan tinh the
+0.219	0.897	0.093	thai. v.v..
+0.283	0.873	0.517	Lai lay cung phu the tu Hoa Ki lam vi dy, ding o lap truong
+0.219	0.852	0.576	cta minh tao, day la lay "giao ganh vic trach nhifm qus gidi hgn"
+0.219	0.830	0.580	lam dieu kien de thanh nguoi phoi ngau cua minh; con dimg o lap
+0.219	0.808	0.580	truong cia nguoi phoi ngau, thi day la nhan chiu ma khong .uong
+0.219	0.785	0.580	duoc ganh ning. Menh tqo co the nghi rang, di thinh va chong, viy
+0.216	0.763	0.580	ngubi phoi ngiu phai gitp minh nhan chjiu trach nhiem hogc ap luc，
+0.219	0.742	0.576	v.v.. dE tim su dong thuan. Voi tinh caich ning chi nghia ca nhin，
+0.219	0.718	0.580	menh tao cang co the chi quan cho rang nguoi phoi ngiu khong
+0.219	0.695	0.580	cach nio dong tam hitp Iuc, khong di dieu kien Iamn nguoi phoi
+0.216	0.675	0.580	ngiu cia minh, con co the cho ring sau khi ket hon I nhimg ngiy
+0.219	0.653	0.576	thing qud kh6 so, lam ting them ganh ning cho minh. Vi vay nguoi
+0.216	0.632	0.584	cung phu the thly tu Hoa Ki. thong thubng se kat hon muon: c
+0.219	0.610	0.576	dftu, sd di chim ket hon co the la vi khong gip dugc doi tuong vira
+0.219	0.587	0.576	g. hoic co ban be tral gai nhung khong co phac de huong. Vi sau khi
+0.219	0.567	0.576	ket hon, cuoc slng hon nhin nh.it dinh se lim cho ngubi phoi ngou
+0.216	0.543	0.580	cim thiy khong thich hop hose cim thiy co qud nhieu dp luc; vi vay.
+0.219	0.522	0.576	thuing thuong nfu gip ngubi phdi nghu co tinh tot thi he se am
+0.216	0.498	0.580	thim nudit nube mdt; neu la nguei hol manh me mot chait, vi khong
+0.216	0.477	0.580	chch nbo nhin noi nin ho se tim cach ra di. Nhimg tinh hinh nay phai
+0.216	0.453	0.584	xem phi Hon LGc nhap vio cung nho, va ket cfu menh bin nhu the
+0.216	0.432	0.580	nio moi c thei dua ra luin dinh. xet o goc do khdc, ddi voi truing
+0.216	0.408	0.580	hop cung phu the co ket cfiu nay, nfu co the sGng voi nhau dEn bgc
+0.219	0.388	0.576	diu,nhu vay trurse d6 nhit dinh di co nguoi khong cich nio chiu
+0.201	0.365	0.335	•dumg duoc "vd bi kich tinh yeu" nay.
+0.279	0.312	0.517	Cic sao d cung phu the la bieiu thi hinh tuong cia ngubi phoi
+0.216	0.292	0.580	ngiu, nhumng dsi voi nguai suot doi khong kit hon, viy cac sao d
+0.219	0.267	0.576	cung phu the dai bicu cho cai gi? Lic cung phu the xuat hien Hoa
+0.219	0.245	0.576	Quyin ［nam sinhl. c6 thi noi nho hon nhan ma menh tao c dugc dia
+0.219	0.223	0.572	vi xa hoi: co the xic dinh nguoi phoi ngau khong chi dong gay anh
+0.219	0.200	0.576	huong hoic can dur vio su nghiep cia mfenh tao. Con cung phu the
+0.219	0.177	0.572	tur H6a Quyen thi nguoi phoi ngiu se anh hurong den su nghitp cual
+0.219	0.157	0.572	menh tao: tuy H6a Loc hay tu Hoa Khoa caing vay: nhung tu Hoa Ki
+0.219	0.133	0.576	thi se xay ra anh huong tieu cuc! Xin cac ban dimg quin, cung ty hoa
+0.219	0.097	0.030	760
+0.498	0.102	0.297	TRING CHAE TUVI DAUSO -TI HOA PHAI

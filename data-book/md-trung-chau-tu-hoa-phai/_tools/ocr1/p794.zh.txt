@@ -1,0 +1,31 @@
+0.212	0.915	0.067	HUNH D2
+0.338	0.915	0.059	TIMEAH
+0.431	0.915	0.126	MAU NOO PHU MAL
+0.610	0.915	0.100	MU!PHUC DUC
+0.320	0.825	0.030	THIN
+0.320	0.738	0.037	MAO
+0.751	0.738	0.033	TUAT
+0.216	0.712	0.048	Ona Kitp
+0.323	0.642	0.097	DANSEAC"
+0.361	0.623	0.089	Tham Lare Lbe
+0.502	0.623	0.086	TwuAwOwts
+0.480	0.555	0.045	H.66
+0.271	0.508	0.520	Phuong phip lusn dodn benh tit cla che phai bat nhit.
+0.212	0.488	0.580	khong co nguyen the nhat dinh, o day xin trinh bay mot quan dim
+0.212	0.467	0.457	luan dodn cia Kham thien mon d& ban doc tham khio，
+0.271	0.442	0.520	Dliu S6 luan benh tat la liy cung tat ich Jam chi, khi cung ft
+0.216	0.420	0.580	ich xem khong ra benh chimg. phdi xem kem cung no bdc, theo
+0.212	0.398	0.580	nguyin tic quan sat tuong trudc roi dein I khi. Trong truong hop
+0.212	0.375	0.580	nay, cung tat ach cia nguyen cuc c Va Khic, Tham Lang tpa thi, la
+0.212	0.353	0.580	y tuong: phe （ph6i）， truong （ru6t）. gan （tang can）， mat （dam）， thin.
+0.216	0.330	0.576	vh ti chi. Cung no boc cia nguyin cuc co Thien Phi chu ve t vi co
+0.212	0.308	0.580	nhuc. Ngodi ra, Thien Co Hoa Ki Inim sinh） cing c6 lien quan den
+0.212	0.287	0.219	gan （tang can） mat （dam）.
+0.271	0.263	0.520	Hau thien xay ra binh tit, phai xem luc nio sinh benh, sinh
+0.212	0.242	0.576	benh gi phai chn cir dai vin, luru nien ma luan doin. Truing hop
+0.212	0.220	0.461	nay ching ta thur phan tich tir goe de luu nien xem sao：
+0.271	0.177	0.517	- Tai sao nam Binh Than （1956） tdrc lic 19 tu6i, mic benh vitm
+0.212	0.155	0.301	manh trang phai phju thuat cat b6？
+0.275	0.133	0.513	Quan sat cung tat ach cia Iuru niin （Binh Than）， cung tit ich
+0.212	0.095	0.152	KHAMTHISN RINGHI
+0.751	0.085	0.030	795

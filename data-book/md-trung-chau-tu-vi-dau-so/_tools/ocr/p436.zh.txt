@@ -1,0 +1,30 @@
+0.320	0.913	0.060	Tewa
+0.119	0.902	0.100	Tiat Ce lbo
+0.320	0.847	0.074	VI會1：
+0.322	0.834	0.390	Sied gb Thea, nptry 1！. tlg 1Q. meMt
+0.318	0.814	0.152	（A, T. Tait）
+0.265	0.773	0.041	MKO
+0.123	0.756	0.172	Th Beses mfe （Khce）
+0.121	0.727	0.072	De Khdng
+0.271	0.697	0.037	DAN
+0.476	0.701	0.111	SUUTiA
+0.491	0.618	0.066	H. 97
+0.123	0.568	0.086	FISC IUC
+0.285	0.568	0.018	T
+0.339	0.568	0.078	INTRAC
+0.476	0.569	0.150	NOO SU NCIIP
+0.121	0.555	0.097	Tees Ca li
+0.265	0.493	0.041	THA
+0.320	0.490	0.072	Vi d2
+0.329	0.468	0.376	Seee pot TL Bety 1Q, tdng 2, ste bee
+0.329	0.454	0.138	Tn, TL Ta）
+0.474	0.336	0.109	s Tint
+0.121	0.315	0.127	Tale Tefeg ah
+0.483	0.254	0.074	H. 98
+0.194	0.215	0.629	Nhumg uong xi hoi hien dai, cach oue naty du tee
+0.115	0.187	0.678	nehia hong ding Con nguti ngay nay tuy cing aons
+0.113	0.163	0.688	rhamg ngvor hoc hinth lai khang rhat dinh phti dp rio ed
+0.115	0.138	0.682	Lam quan, xuit thin theo con dubng chinh nhu tot u, d
+0.112	0.115	0.600	nehiti oie 'Cihp df ding dhung: Cbng ntho hon Miute
+0.193	0.087	0.580	FRoa Khoa va Hia QuyEn nong hti, con pheti
+0.114	0.067	0.640	nio deaps H6er. Vi du nhur Tir Vi Hba KOhoa, b no me

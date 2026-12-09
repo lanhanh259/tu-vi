@@ -1,0 +1,37 @@
+0.129	0.936	0.729	thắng, đầu óc cũng không được bình tĩnh, hơn nữa, tư tưởng thì như
+0.131	0.914	0.727	ngựa phi vượn nhảy, không thể chuyên chú suy nghĩ vào một vấn
+0.131	0.892	0.039	đề.
+0.209	0.869	0.649	Liêm Trinh có Hoa Tinh và Linh Tinh đồng độ, chủ về tính
+0.131	0.846	0.729	tình hời họt nóng này. Liêm Trinh có Kinh Dương và Đà La đồng độ,
+0.129	0.824	0.729	thường không thể nhẫn nhịn người khác, dễ xảy ra tranh chấp, hay
+0.129	0.800	0.310	có tình huống bối rối khó xử.
+0.209	0.778	0.649	Liêm Trinh Hóa Kị thủ cung phúc đức, thì thường thấy cập
+0.129	0.756	0.729	rập suốt ngày, lo nghĩ nhiều nhưng phần nhiều lại không có căn
+0.131	0.733	0.727	nguyên, không có ý niệm kiểm soát. Nếu lại có Địa Không, Địa Kiếp
+0.131	0.711	0.727	đồng độ, thì sinh hoạt vật chất túng thiếu, còn tinh thần thì cảm thấy
+0.129	0.688	0.731	trống rồng. Gặp các sao sát, hình, kị nặng thì đời người không có lạc
+0.131	0.667	0.047	thú.
+0.209	0.642	0.651	Liêm Trinh ưa có Thiên Phủ hoặc Thiên Tướng đồng độ hay
+0.129	0.621	0.731	hội chiếu, không có sao hung, chủ về tính tình khoan dung đôn hậu,
+0.129	0.597	0.729	vững vàng. Gặp thêm cát tinh, thì cuộc đời hưởng thụ vui vẻ; có điều
+0.129	0.576	0.458	cuộc sống vẫn náo nhiệt và bôn ba bận rộn.
+0.205	0.553	0.655	"Liêm Trinh, Tham Lang" đồng độ, chủ về hiếu động, trôi
+0.129	0.530	0.731	nổi, bôn ba bận rộn, tinh thần có khuynh hướng hưởng thụ vật chất.
+0.131	0.507	0.727	Nếu lại có các sao đào hoa hội hợp, thì cuộc đời phong lưu, tự đánh
+0.129	0.485	0.487	giá mình cao; nếu sát tinh nặng thì bạc phước.
+0.205	0.463	0.655	"Liêm Trinh, Thất Sát" đồng độ, chủ về cuộc đời bận rộn, vất
+0.129	0.441	0.729	và, dù có thêm sao cát hội chiếu, thân tâm vẫn bất an, hơn nữa, mệnh
+0.129	0.417	0.602	tạo còn không giỏi suy nghĩ, thường hay có tính võ đoán.
+0.205	0.395	0.651	"Liêm Trinh, Phá Quân" đồng độ, chủ về không chịu yên
+0.129	0.373	0.727	tịnh, hay do dự, thiếu quả quyết, vì vậy khi hành động dễ xảy ra
+0.129	0.350	0.731	thay đổi, làm tăng bận rộn vất vả và lo nghĩ. Nếu Hóa Kị, thì suốt đời
+0.129	0.328	0.729	không có ngày nào hưởng thụ an nhàn; chi biết mang hết tâm tư tình
+0.129	0.306	0.731	cảm gời vào trong công việc, đạt được thành công trong sự gian khố,
+0.129	0.283	0.388	đó là lạc thú lớn nhất của người này.
+0.205	0.240	0.154	(7) Thiên Phủ
+0.207	0.216	0.649	Thiên Phủ nhập cung phúc đức, chủ về tư tưởng vững vàng,
+0.129	0.193	0.727	khoan dung, đôn hậu, nếu người khác phạm sai lấm, thường có lòng
+0.129	0.172	0.087	tha thứ.
+0.205	0.149	0.649	"Thiên Phủ, Lộc Tồn" đồng độ, phẩn nhiều mang hết tinh
+0.129	0.105	0.232	KHÂM THIÊN GIẢM BÍ CẤP
+0.803	0.098	0.043	381

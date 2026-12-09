@@ -1,0 +1,36 @@
+0.238	0.932	0.606	Thurc ra sp bay bo Ta Phol, Hiru Bat dhi don ttuuin can air vao
+0.164	0.911	0.680	thang sint, ndhur nguoi sinh thhng 4, a Ta Hiru se dong aumng d cung Mil，
+0.162	0.890	0.682	Tguol sirih thang 10， 和 Ta Hiru se dong cung o cung Siru: neu cach auc
+0.160	0.871	0.687	nihy co thEt chianh Lp, ndhur vay he sinh viao thing 4 hosc thing 10 thi dau
+0.232	0.829	0.613	Ta Phu, Hiru Bat trong Dau S8 chi thubc loai sao phu ta, neu
+0.158	0.807	0.688	co the ngoi d hai ben "ghe chi tpa" thi taic dug cia ching cing
+0.158	0.786	0.686	ching the thay the chi nhan, do do tuyet doi khong the don doc
+0.158	0.765	0.214	thanh cach cuc durgc.
+0.230	0.743	0.614	Do tinh chat phu ta, cho nen sirc manh cua hai sao nay lay
+0.156	0.722	0.688	truong hgp chia ra giap Tir Vi va Thai Duong & cung vi mieu vuong
+0.154	0.700	0.690	la manh nhat; con lic hai sao dong cung sirc manh cia ching se
+0.156	0.680	0.688	Khong bang NEu Ta Hiru dong cung ma co "su nghiep Ion lao duoi
+0.156	0.660	0.590	Ngvy Trinh"，thE thi cach cuc "Ta Hiru phu de" se thE nao？
+0.226	0.638	0.622	C6 nhan dinh cach cuc nhieu luic rat so sot, tham chi phi Li.
+0.154	0.616	0.692	*Ta Hinu thi vien cach" La mot trong si do, can phai loc bo dE tranh
+0.148	0.596	0.200	*rdng rin Ln Lon™.
+0.219	0.554	0.284	•Thien At cing menh chch
+0.224	0.531	0.627	Tuitn Ai tic la "Quy Nhan. Dau s8 khong giong "Tir Binh”，
+0.152	0.509	0.690	kted Bufn dobn merh chia ra "Quj Nhan ngiy” va "Quy Nhan dem"
+0.150	0.487	0.696	cho ntn hai sao Thien Khoi, Thitn Viet dfu goi la 'Thien Ar. Day la
+0.152	0.464	0.694	cach aung menh gap hai sao Thien Khai, Thien Viet hoi hop （Xem
+0.150	0.444	0.197	hinth 81）.C6 ca nbi：
+0.226	0.423	0.166	天貴相随命里米，
+0.226	0.402	0.166	定应名占少华魁；
+0.224	0.379	0.169	文章盖世递班马，
+0.224	0.358	0.170	开日常力事相才。
+0.222	0.337	0.107	Phien am：
+0.222	0.313	0.312	Thien Quy suong sugy menh li lai.
+0.222	0.291	0.349	Dinh img danh chiem thiti nien khai；
+0.222	0.270	0.304	Van duong cdi the lrany ban md，
+0.222	0.248	0.292	Dinhet thutng wi ttbg tai.
+0.219	0.227	0.124	Dich nghia：
+0.219	0.207	0.314	Thitn Ae theo menh I mh dn，
+0.220	0.184	0.320	Dinh ing tn nguti thi d dhu；
+0.140	0.135	0.045	418
+0.474	0.139	0.372	TRLFG CHIAL TU VI BAU BO- TAM BSOR PRLAI

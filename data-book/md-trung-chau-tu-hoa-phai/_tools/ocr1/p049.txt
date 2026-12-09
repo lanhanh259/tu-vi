@@ -1,0 +1,31 @@
+0.219	0.918	0.565	bản thân thì không đến nỗi theo đuối ảo mộng cao xa một cách đáng
+0.216	0.895	0.037	trec.
+0.275	0.850	0.141	(6) Sơn đầu hỏa:
+0.271	0.828	0.513	Hòa lục cục ở cung Tuất và cung Hợi là Son đầu hỏa lục cục,
+0.216	0.808	0.305	can cung mệnh là Giáp Tuất, Ất Hợi.
+0.271	0.785	0.223	Ý tượng của Sơn đầu hòa:
+0.275	0.762	0.513	- Nội tâm tuy trong sáng, nhưng bề ngoài thì u ám, căn phải
+0.219	0.740	0.569	điều chỉnh tâm tính cho khoáng đạt hơn, mới có thể tránh được tính
+0.216	0.718	0.290	hay oán than, nghi kị và ghét đời. |
+0.283	0.695	0.491	• Có lúc quá xung động kịch liệt, hừng hực nhiệt tình
+0.227	0.675	0.550	hưng cuối cùng vẫn có thế bình tĩnh lại. Nếu người này có thể
+0.216	0.652	0.569	mang kinh nghiệm và trí tuệ của mình biến thành sự tu dưỡng.
+0.216	0.630	0.572	hành động đúng đần, thì họ là mẫu người cơ trí, nếu không sẽ
+0.216	0.605	0.167	thành kè gian trá.
+0.275	0.562	0.361	2.2.4. Cung mệnh của người mộc tam cục
+0.271	0.518	0.160	(1) Tang đố mộc:
+0.297	0.497	0.461	ộc tam cục ở cung Tỉ và cung Sữu là Tang đố mộc tam c
+0.238	0.478	0.271	n cung mệnh là Nhâm Tỉ, Quý Sứ
+0.275	0.387	0.387	- Là người mang hết tâm lực để vào công việc. |
+0.271	0.363	0.517	- Chi cần trong lòng vui vé thăn phục, thì họ sẽ tuân theo chỉ
+0.216	0.345	0.238	thị mà hoàn thành sử mệnh.
+0.271	0.298	0.175	(2) Tùng bách mộc:
+0.271	0.277	0.517	Mộc tam cục ở cung Dân và cung Mão là Tùng bách mộc tam
+0.216	0.257	0.368	cục, can cung mệnh là Canh Dẫn, Tân Mão.
+0.268	0.235	0.253	Ý tượng của Tùng bách mộc:
+0.271	0.212	0.517	- Có tính chất càng gian khố thì càng kiên định, càng hung
+0.216	0.188	0.468	hiếm thì cảng trăm tĩnh, càng trắc trở thì cảng dũng cảm.
+0.271	0.167	0.517	- Bản thân giữ ki luật nghiêm minh, nhưng đối với người
+0.216	0.145	0.364	khác thì rộng rãi, sức chịu dựng khá mạnh.
+0.216	0.095	0.022	50
+0.491	0.100	0.294	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHÁI

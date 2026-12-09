@@ -1,0 +1,38 @@
+0.185	0.962	0.717	Nhờ sự thành công của bộ Hiện đại Từ Vì, một số tác giá cũng bắt
+0.099	0.938	0.803	đãu viết sách, như Đường Son Dật Sĩ / 4it 1, Tuệ Canh Y 44. v.v...
+0.098	0.913	0.801	Trong số đó, các công trình của Tuệ Canh Thuật Sĩ là có ánh hưởng
+0.097	0.889	0.803	nhất. Tác phẩm của Tuệ Canh là Từ Vi Đấu Số khai vận toàn tập
+0.098	0.864	0.801	# ak + #t# iẻ * #, trong đó quan niệm và ứng dụng của 12 cung.
+0.096	0.838	0.805	cho tới tính chất của các tinh diệu đều được ông giảng giải rất tinh tế.
+0.101	0.814	0.413	Đày là sự kiện xay ra sau năm 1988.
+0.183	0.789	0.717	Cũng trong khoảng thời gian này, có một số học giả mới cũng
+0.099	0.764	0.801	trước thư lập thuyết, trong đó cũng có vài người đáng chủ ý, như
+0.101	0.740	0.799	Ngô Đông Tiếu F f. #I trong Đấu Số tân quan niệm, Trần Thể Hưng
+0.099	0.716	0.803	trong Tíe Vi Đấu Số đạo luận f t 4 #t F iê, Phúc Canh trong Đầu Số
+0.098	0.691	0.801	Têm Lí học + #UN#, Tượng Sơn Cư Sĩ R La/E ‡ trong Thiên tinh
+0.101	0.665	0.799	Đấu Số bi cấp F.1+ ##& và Thiên tinh Đấu Số chân cơ điển phạm
+0.098	0.640	0.799	K. R. + #AMATÊ. Những sách này phăn lớn thảo luận vẽ đặc tính
+0.097	0.614	0.647	cơ bản của tinh diệu và các cách cục, cũng có thành tựu.
+0.185	0.591	0.713	Trong thời gian này Liễu Vô Cư Sĩ mang Từ Vi Đấir Số tuyên
+0.099	0.565	0.797	vi và Tir Vì Đấu Số toàn tập ra chủ giải; sau đỏ ông còn đem hết tâm
+0.097	0.541	0.801	lực ra để hệ thống hóa phương pháp Đầu Số của minh, lúc này Liễu
+0.099	0.516	0.799	Vô Cư Sĩ đã dẫn dẫn có những quan điểm khác với sư phụ của minh
+0.096	0.490	0.801	là Từ Vân. Ông để xuất một số điều, vi dự như: Bò Lộc tổn, Thiên Mã
+0.099	0.466	0.801	và các sao cấp 2; ông còn để xuất: phế bỏ Hóa Quyền và Hóa Khoa,
+0.098	0.441	0.799	từ hóa chi còn Hóa Lộc và Hóa Kị: ngoài ra còn có một số nguyên tắc
+0.094	0.416	0.333	"khoa học thích dụng tinh".
+0.183	0.392	0.715	Lúc này Từ Vi Đầu Số lộ rõ sức quyến rũ của nó. Ngày nay.
+0.097	0.366	0.591	có thể nói Từ Vi Đấu Số chia thành hai dòng chính:
+0.183	0.342	0.713	Một là, chủ yếu lãy "tinh diệu" để luận đoán, gọi chung là
+0.096	0.317	0.797	Tam Hợp phải (hay Nam phái). Trong số các chỉ lưu thuộc Tam Hợp
+0.098	0.292	0.797	phải, thỉ phải Trung Châu Vương Đình Chi là có hệ thống hoàn bị
+0.097	0.266	0.068	nhất.
+0.185	0.244	0.710	Hai là, chủ yếu lãy "từ hóa" để luận đoàn, gọi chung là Từ
+0.099	0.217	0.797	Hóa phải (hay Bắc phái). Trong số các chi lưu thuộc hệ phái Tứ Hóa,
+0.097	0.193	0.618	thì Khẩm Thiên Môn là có hệ thông nghiêm cản nhất.
+0.183	0.168	0.713	Riêng tại Trung Hoa lục địa, trảo lưu nghiên cứu thuật số nói
+0.097	0.142	0.797	chung, và Từ Vi Đấu Số nói riêng, cũng khá rấm rộ. Các lưu phải Tử
+0.096	0.119	0.797	Vi Đầu Số ở đây phần lớn đều có khuynh hướng tổng hợp hai dòng
+0.097	0.094	0.386	chủ lưu kế trên. Đáng kể nhất có:
+0.096	0.044	0.152	LỚI GIỚI THIỆU
+0.852	0.041	0.029	21

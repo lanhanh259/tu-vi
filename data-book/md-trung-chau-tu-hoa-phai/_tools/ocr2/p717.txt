@@ -1,0 +1,35 @@
+0.308	0.914	0.387	nứt, thậm chí do đó mà đã vỏ. Nguyên nhân dẫn đến vợ chồng bất
+0.308	0.892	0.387	hòa và li hôn, tuy chủ yếu vẫn do nhân tố tiên bạc và đào hoa dục
+0.308	0.870	0.387	tinh bừa bãi; nhưng mức độ vật chất hóa ở thời hiện đại nghiêm
+0.308	0.847	0.387	trọng hơn, chủ nghĩa cá nhân trối dậy mạnh mẽ làm cho hai người
+0.308	0.828	0.387	không cách nào trò chuyện với nhau, không biết trò chuyện với nhau
+0.308	0.806	0.385	như thế nào, hoặc không muốn trò chuyện với nhau, v.v... dẫn đến
+0.308	0.785	0.321	vọ chồng bất hòa rôi chia tay, làm cho ti lệ li hôn tăng cao.
+0.349	0.763	0.346	Trong mệnh bàn, con đường trò chuyện giao lưu cảm thông
+0.308	0.741	0.387	của vọ chông là cung huynh đệ. Giả thiết, cung huynh đệ vô chính
+0.308	0.719	0.387	điệu, dù rất có duyên với người khác giới, nhưng tỉnh duyên và hôn
+0.308	0.699	0.387	nhân vẫn gặp nhiêu văn đẽ; ngoại trử rất khó tim ra được cách tìm
+0.305	0.677	0.390	hiểu vẽ đối tượng tình yêu của mình (điều này, sẽ tạo thành trở ngai|
+0.308	0.655	0.387	cho việc thành hôn), sau khi trải qua tất cả những khó khăn, hai
+0.308	0.633	0.385	người đã kết hôn, thường thường giữa vọ chống sẽ xảy ra tình huỗng
+0.308	0.613	0.385	khó trò chuyện giao lưu với nhau hoặc lúc trò chuyện giao lưu với
+0.308	0.589	0.387	nhau hay xảy ra cải cọ. không được êm ấm, khiến cho cánh cửa hôn
+0.308	0.567	0.387	nhân bị khép lại. Trong tiết này chúng ta sẽ xem xét tìm hiểu ảnh
+0.308	0.544	0.344	hướng của một số kết cảu ở cung huynh đệ đối với hôn nhân.
+0.349	0.498	0.192	Lúc cung huynh đệ thấy Cự Môn:
+0.349	0.478	0.346	Xin đừng vì thấy Cự Môn mà cho rằng lúc hai vọ chông nói
+0.308	0.456	0.387	chuyện với nhau thì chi có cải vi hoặc có bấu không khi chiến tranh
+0.308	0.433	0.387	lạnh, mà thường thấy hai người không nói gi nhưng ngâm hiều
+0.308	0.411	0.387	nhau, vì trước khi kết hôn hai người đã từng trải qua nhiêu lần cãi vả
+0.308	0.389	0.387	ôn ào; tuy nhiên, phải nói là, quan hệ hôn nhân của những cặp vọ
+0.308	0.365	0.387	chông cảm thường thấy trạng thái căng thăng. Người có các tố hợp
+0.308	0.345	0.387	như "Thiên Cơ, Cụ Môn", Cự Môn độc tọa, "Thiên Đồng, Cự Môn".
+0.308	0.323	0.387	v.v... ở cung huynh đệ, lúc vợ chông cân phải trò chuyện trao đối với
+0.308	0.301	0.387	nhau, thường hay tranh cải chuyện li hôn hay chia tay sao cho tốt: vì
+0.308	0.279	0.387	vậy, người thuộc những mệnh cách nảy, trước khi kết hôn nhất định
+0.308	0.258	0.387	phải trò chuyện trao đối ý kiến với nhau, đề thật sự hiều nhau,
+0.308	0.236	0.187	phòng xảy ra chuyện không hay.
+0.349	0.192	0.200	Lúc cung huynh đệ thấy Thiên Cơ:
+0.349	0.172	0.346	Lúc vọ chỗng có ý kiến nghịch nhau dẫn đến bất hòa, rất cần
+0.308	0.150	0.387	phải trò chuyện trao đói với nhau để đi đến nhận thức chung. Bạn
+0.669	0.101	0.021	717

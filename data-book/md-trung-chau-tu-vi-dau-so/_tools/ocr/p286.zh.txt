@@ -1,0 +1,36 @@
+0.209	0.938	0.643	"Ti Vi, Pha Quan" gap sat tinh thi co the hoanh phat, nhumg
+0.133	0.914	0.719	so khong durgc lau; khong gap sat tinh, co the co tien cua, nhumg van
+0.133	0.893	0.719	thanh roi bai: gip cat tinh thi de co tian cia bat ngo, hoic co nguon
+0.133	0.871	0.702	tien rat dac biet, nhumg truong hop d cung Mui tot hon a cung Siru.
+0.209	0.849	0.643	"Ti Vi, That Sat"， co cac sao cat phi tro thi co the hoanh
+0.136	0.826	0.649	phat, nhumg deh van nien van phai de phong pha tan, that bai.
+0.211	0.786	0.138	（2） Thien Ca
+0.211	0.762	0.641	Thien Co thi cung tai bach, chi ve co tien cua nhung kho
+0.136	0.739	0.715	gitr. Du nhap mieu, cing tien deh roi tien di, nhumg khong lo thieu
+0.136	0.718	0.057	thon.
+0.211	0.694	0.639	Thien Co nhap mieu, hoi hop voi Loc Ton, Thien Ma, Hoa
+0.136	0.672	0.719	Loc, nhat dinh se giau co, tien cua doi dao. Neu Thien Co Hba Loc，
+0.133	0.650	0.719	thi tir su nghiep ci ma phat sinh su nghiep mdi, nho do co tin cua.
+0.136	0.627	0.489	Chi gap Loc Ton, chi ve bi tieu nhan dom ngo.
+0.214	0.605	0.639	Neu Thien Co d cung lac ham, thi nguon tien tai co nhieu
+0.136	0.584	0.717	bien hba rac roi. gip kh6 khan, con chu vE lao tam lao luc. Neu lai
+0.136	0.560	0.612	hoi sat tinh, chi ve co tien bac sau khi da trai qua gian kho.
+0.211	0.538	0.641	Thien Co rat ngai hoi chieu voi Cu Mon, cain phai hao ton
+0.136	0.515	0.719	nhieu nudc bot, lo toan nghi ngoi, lao ton tinh thain mdi co tien，
+0.136	0.493	0.359	nhung viecgi cing co canh tranh.
+0.211	0.470	0.641	Thien Co c6 Thien Luong hei chieu, chi va ding muru ka de
+0.135	0.448	0.501	kiem tien, lic lam su nhieu muu tri, quyan bien.
+0.211	0.426	0.641	Thien Co rat ki co tir sat, Dia Khong. Dia Kiep, Dai Hao hoi
+0.136	0.403	0.643	chieu, chi ve khong co nhieu ca duyen phat tai, con tu roi tan.
+0.218	0.382	0.632	Thai Co. Thai Am, chi ve tay trang lam nen, hoac khong
+0.136	0.358	0.715	duroc huing phic aim cia cha me, nhumng ban than co the tu sing lap
+0.133	0.336	0.269	su nghiep ma co tien bac.
+0.216	0.315	0.633	"Thien Co, Cu Mon"， chi va lao thain phi sirc, canh tranh da
+0.135	0.292	0.717	doan; pham chuyen gi lic chura vao tay thi chang ai chi y. nhumg khi
+0.135	0.270	0.715	tieh hanh thi co nguoi khac gianh gilt, tranh doat; hon nira, mubn co
+0.136	0.246	0.384	tien bac can phai ton nhieu nudc bot.
+0.209	0.226	0.639	"Thien Co, Thien Luong" chi ve ding xao ke de moru cau
+0.135	0.202	0.711	tien bac. NEu hpi cac sao sat, ki, thi di co ding mpi muu ke cing chu
+0.136	0.179	0.133	vE ban cing.
+0.133	0.111	0.232	KHAM THIEN GIAM BI CAP
+0.799	0.108	0.041	289

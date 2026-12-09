@@ -1,0 +1,34 @@
+0.308	0.919	0.221	2.12. CUNG PHIU MAU BIET LUAN
+0.349	0.875	0.262	2.12.1. Him nghia co bin cia cung phy miu
+0.349	0.833	0.346	Cung phu mlu lusn vE nguoi, theo nghis hep thi dai bifu cho
+0.308	0.810	0.387	cha, theo nghia ring Ia bic tnuing bail, thay day. thuong cip, chi
+0.308	0.788	0.385	qudn. Ti t6 hop tinh difu o cung nay, co the biet duoc tinh than giial
+0.308	0.768	0.387	menh tao voi cha me hiu hay bac, con c6 the nhin ra c6 hoa "quan
+0.308	0.746	0.387	phi" deo vho nguoi hay khong, tinh hinh cng danh khoa cir the' nacs
+0.318	0.724	0.318	mn co the biet dupc gita dha me c6 mbi quan he tbt hay xal
+0.362	0.702	0.321	ang phu mau Gal bieu cho ch tinih, tai ning va cach cucc
+0.308	0.680	0.095	thap cia cha me.
+0.346	0.658	0.349	Cung phu mdu chd ve duyin phin hiu huy bec giia tnudng
+0.308	0.640	0.387	b0i voi menh taor c6 duoe che cho hay khing. N6i mot cach tong
+0.308	0.616	0.215	quat, lh pham vi sinh duing nudi day.
+0.349	0.596	0.344	Sinh duong Ih moi thi nudi duong vi sinh ra menh tao, bao
+0.308	0.574	0.385	gomn su lien ket mndu huyet hinu hinh, vh nhOng quiin thE w6 hinh mi
+0.308	0.551	0.387	menh tgo thufe vE. Nhu cha me. 16 tien, ba con ding ho, mdu huyet
+0.308	0.529	0.385	di truyEn, hoi doin, ding phai chinh phi, quan vien, qu6e tict, v.w...
+0.308	0.508	0.382	dfu duocl Nubi day lh hoc hinh clng danh, thd ci, vin bing, vit
+0.308	0.487	0.387	thu khe uoc, glly chirg nhjn bbo dim tin dung, khodn vay, ten
+0.308	0.465	0.387	8op. khso thi （cung phu mlu ta hoc kioa kibo thi, cung quan Ic la
+0.308	0.441	0.385	thuit khoa khao thl）， tuyin cir: dong thoi con Cai bieu cho trf luc hay）
+0.310	0.421	0.308	1Q cao hay thip. Vi viy cung phu mniu lh cung vin thu.
+0.351	0.399	0.344	Cung phu mdu cing dai bifu cho co quan chinh phi, co chiu
+0.308	0.379	0.387	cng cing, cong quytn co dhiu tien sf chinh thde. Lufn doin ve
+0.308	0.357	0.387	phamn phap, cung phu mlu dei bifu cho u5 tung hinh sur （cung huynin
+0.308	0.335	0.326	de dai bifu chio kifn tung din su, tifn bac trong din gian）.，
+0.349	0.313	0.346	Lic lufn ve tien bac, cung phu miu chi ve tifn nho trf toe ma
+0.308	0.291	0.387	c6, nhu ton giko, minh li ngi thugt, vin hba triet hox, thay thubc，
+0.308	0.268	0.387	Biho sur, hoc git nghien cinu, nha vin, nghe thuft, truyEn thong dai
+0.308	0.247	0.315	ching, ki gih, ngubi wiet thu hay dom tir cho ngubi khbc.
+0.349	0.227	0.346	Lic huin vE quan lbc, cung phu mbu dhi ve dai lf kinh doanh
+0.308	0.205	0.387	tieu thu, nhur trung gian phst hink, bin hing qua duing buru difn，
+0.308	0.184	0.385	bio hiem, chimg khodn，.c6 phieu, chuyin vitn ke todn, buft su，
+0.497	0.136	0.197	TRING CHAU TO VI DAU SO -TO HOA PHLAI

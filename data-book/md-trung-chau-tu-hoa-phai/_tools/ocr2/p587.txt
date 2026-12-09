@@ -1,0 +1,36 @@
+0.344	0.919	0.349	- Có tính hợp quân, sẽ không đột ngột làm bản thân nói bật.
+0.308	0.897	0.387	mà là an phận thủ thường, không vượt ra khỏi quy phạm pháp lí, có
+0.305	0.875	0.174	thế sống thuận theo hoàn cảnh.
+0.344	0.855	0.349	- Xem trọng danh dự, uy tin, tiếng tăm, sẽ lấy chuyên môn, sở
+0.305	0.833	0.387	trường đặc biệt, năng lực hơn người đễ tạo hình tượng bản thân;
+0.305	0.811	0.390	hiếm khi tham dự vào chuyện phe phải tại noi làm việc, là "minh
+0.305	0.791	0.390	triết bảo thân". gần bùn mà chẳng hôi tanh mùi bùn, không tranh
+0.305	0.769	0.390	công, không mang lỗi lầm đỗ thửa người khác, sẽ làm thật tốt bốn
+0.308	0.747	0.387	phận của mình, không dây dưa thiếu rõ rằng, mà dứt khoát, không
+0.305	0.726	0.287	làm lõ việc, cũng không thích liên quan đến thị phi..
+0.346	0.704	0.349	- Lúc tại chức, đù hiện đang an nhản, họ cũng sẽ nằng trình
+0.308	0.682	0.387	độ học thức lên, làm cho bản thân có nội dung phong phú hơn, là
+0.308	0.662	0.385	mẫu người lí trí, văn nhã, ít có tinh xung động và lực xung kích.
+0.308	0.638	0.387	chiếu theo quy củ mà làm, tuẫn tự tiệm tiến, có tính lí tưởng và tinh
+0.305	0.618	0.315	thần toan tính cho tương lai mà không vượt quá tấm tay.
+0.344	0.598	0.351	- Hóa Khoa có tác dụng "phùng hung hóa cát", do bản thân
+0.308	0.574	0.387	có tính bảo thủ, giữ quy củ, cho nên trong nghề nghiệp rất ít khi đột
+0.305	0.554	0.390	nhiên bị xung kích; vì làm thật tốt chúc trách cho nên rất ít khi bị
+0.305	0.530	0.390	những chuyện không như ý như: đình chỉ công tác, sa thải, giảm biên
+0.305	0.510	0.056	chế, v.v....
+0.305	0.488	0.387	- Hóa Khoa cũng là xem trọng vinh dự, cho nên không loại trử hiện
+0.305	0.468	0.387	tượng thích hư vinh và quả chủ trọng hình tượng, tuy không tranh
+0.305	0.444	0.390	công, không mang lỗi lầm đồ thửa người khác, nhưng che giảu cái
+0.308	0.423	0.387	xấu vì sọ gây ra chuyện thị phí. Vì vậy, vẽ tinh người và quan hệ
+0.305	0.401	0.390	giao tế, tuy là người hợp quần, nhưng không quá thân thiết, quả
+0.305	0.379	0.390	nhiệt tin, cũng thiểu nghĩa khí và tinh thân dùng cảm bênh vực lẻ
+0.305	0.355	0.033	phải
+0.346	0.315	0.241	6.1.2. Cơ hội chiến tháng của bạn ở đâu?
+0.346	0.269	0.349	Khi nào là thời co tốt để thay đổi hướng đi, bò công việc cũ?
+0.308	0.247	0.390	Sau khi thay đôi công việc, tình trạng cát hung họa phúc thế nào?
+0.305	0.226	0.390	Lậm thế nào để tự bảo vệ mình khi bị rơi vào thời vận xấu? Lúc co
+0.305	0.204	0.390	hội đến làm sao nắm bắt? Có nhiêu người làm một công việc mãi cho
+0.305	0.180	0.390	đến khi nghi hưu, có một số người lại thường hay thay đổi công việc:
+0.308	0.160	0.387	có một số người thích họp làm việc trong co cấu lớn; có một số người
+0.305	0.116	0.077	THIÊN CƠ LUẬN
+0.669	0.109	0.021	587

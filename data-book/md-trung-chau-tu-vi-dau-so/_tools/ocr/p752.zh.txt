@@ -1,0 +1,31 @@
+0.203	0.933	0.661	Thai Am Hoa Loe s hat cung Ihin hoae Tuat. icunp Tuat le
+0.123	0.909	0.742	rring diep hoi l.ee Tin,ma con la vusmng dia, cho nin rot hum ahahw
+0.125	0.886	0.727	so vGi o cung Thin. Cung sunghicp la"thien Fony. Thien Iinmg
+0.125	0.862	0.737	md Thien Dong Hoa Quyen; cung tai bach la Thien Co Hloa Ahrw
+0.125	0.839	0.741	hosc co Loe Tan dong, d6 hoac vay chieu,nhurmg cing se dinx thn
+0.125	0.813	0.303	vay chieu Cur Mon Hba Ki.
+0.205	0.792	0.663	0 tam phuromg tur chinh co Hoa Loc, Hoa CuyEn, Hoa Khua
+0.125	0.767	0.743	va Loc Ton phai rri can ximg do do day la ket cau dep. Chi vehem
+0.125	0.745	0.746	HEn lau dai, di co tranh chaip cing d& imng phd （nhat la Thal Amu
+0.125	0.717	0.741	cung Tuat, cung su nghiep manh homn cung tal bach, thuong thuomy
+0.125	0.695	0.742	co the ke thira ay nghiep cua cha ma kinh doanh lam an, cin sn th
+0.125	0.672	0.745	phat duong quang del, vln nen lam nghE ban le, nghe yuang ba hay
+0.125	0.647	0.746	phuc vu: cing co the lam cong chirchay nhimg nghe co shr tha
+0.125	0.622	0.112	quang ba.
+0.205	0.601	0.665	Cung phic duc la Cy Men Hoa Ki d cung NgoAt se uo kich
+0.125	0.577	0.743	Duong, Da La giap cung, khong nhomg khong dupc yen tn. df chuw
+0.125	0.552	0.741	difu rieng thi phi, bai xich, chen ep, mh con co ap Ius "quan phi
+0.125	0.528	0.741	hon nhan cang thurong bat lol. Cung phic durc d cung Ti thi dh hm
+0.125	0.504	0.419	nhumg mirc do chl glam nhe ma thoi.
+0.205	0.456	0.666	Thai Am Hoa LAc d hai cung Ti hohc Hoi, doi nhau von Thiem
+0.123	0.433	0.747	Co Hoa Khoa. d cung Hoi tat hon, d cung Ti thi lac ham, chu vebom
+0.123	0.409	0.353	ba vit va, khong giir mot nghe.
+0.205	0.384	0.661	Cung au nghiep la "Thsi Duromg Thien Lumg". duw （uyt
+0.125	0.360	0.741	Loc chitlu, co Van Xuong dong d6, thich hop nghien cnu hx thual
+0.123	0.336	0.749	neiu khong cd the lam vien churc nha nurdrc hay cong H lom. ving "
+0.123	0.312	0.746	thE theo nganh y duac, cong tac xa hoi: Bhp Vin Khdc thi thih bup
+0.121	0.292	0.262	lam mbi gioi bbo hldm.
+0.203	0.264	0.659	Cung tai bach la "Thien Dong, Cy Mon". men Haa Cuyer
+0.123	0.242	0.744	mGt Hoa KI, kiein tifn ar phai hao tdn tam Iu, con phal vik va m
+0.120	0.216	0.667	nhng,Van dE tinh cam cing Ia khuye difr cie trh he nay
+0.120	0.178	0.250	KHAM THIN GLAM N CAP

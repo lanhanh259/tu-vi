@@ -1,0 +1,30 @@
+0.342	0.915	0.093	n micc ec
+0.606	0.915	0.030	MOr
+0.747	0.845	0.033	DAU
+0.743	0.792	0.037	TUAT
+0.216	0.735	0.059	PNTu
+0.323	0.735	0.033	DAN
+0.461	0.730	0.119	sov Amsan
+0.476	0.675	0.048	H.60
+0.275	0.632	0.513	Thong thuring bit lujn cung nio co tu hoa deu chi ve ton
+0.216	0.608	0.572	thitt, chi la mie do va trang thhi tam li khic nhau mi thoi. Thong
+0.216	0.587	0.569	thuong, tur H6a LGc la mit di, diu do bin than cam tam tinh nguyin，
+0.212	0.565	0.572	khong odn trdch, tu Hoa Quyin Ih tranh dain cang ma vin bi mat
+0.212	0.542	0.576	uong phi tam co: tu H6a Khoa La theo cdi khdc ma di, la thly phs rbil
+0.212	0.518	0.576	thiy tinl hinh mo ra: tur Hoo Ki Ih oau khi t6n thit con gip phitn
+0.212	0.497	0.052	phirc.
+0.275	0.453	0.283	Y tuong cta cung phu the ty hoa：
+0.271	0.428	0.230	•Cung phu the tu Hoa Loc
+0.271	0.408	0.513	Cung phtu the tur Hoa LOs, la Loc xult, tuy duyin vfi ngudi
+0.212	0.385	0.572	khdc gidi rat sfiu, nhung tinh duyin hon nhan Iai bac, di ket hon
+0.212	0.365	0.572	canig rit de li hon. Nhin tir gbc dg khac, sau khi ket hon, ngubi phoi
+0.212	0.342	0.572	ngitu se tro giup menh too trong sy nghiep kinh doanh （tro giip ve
+0.216	0.320	0.569	sur nghiep chang lien quan gi ddn viec li hon hay khong）. Cung phu
+0.212	0.298	0.572	the la cung vi thien di cia cung quian Ifc, lic tur Hba Loe sf chi ve
+0.212	0.275	0.572	xuit ngoai, sang Iip co nghitp hoic cong viec deu thuan lot; nhung
+0.212	0.253	0.572	la cat hay hung vin can phai xem kem cung phu the phi Hoa Ki
+0.212	0.230	0.134	nhap cung nao.
+0.271	0.187	0.257	- Cung phu the tur Hoa Quyen：
+0.275	0.167	0.509	Cung phu the tu H6a Quyin, tu h6a tirc la "bin dich"， lay
+0.212	0.143	0.572	tuong: nguoi phoi ngiu se tranh quyin, cho nen vg chong nhieu
+0.212	0.088	0.033	754

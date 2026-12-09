@@ -1,0 +1,31 @@
+0.272	0.938	0.163	- Kinh Durong
+0.279	0.924	0.634	Chi ve bi canh tranh,chi ve duyen vol nguol khings
+0.202	0.902	0.713	guan he nhan e kem, cang chi vE thi phl: Bip them Thlen Hou te
+0.204	0.880	0.646	Hao thil nan tal tar berh, hoilc chi vE phem phap kifn tung：
+0.277	0.829	0.084	- DA La
+0.276	0.815	0.647	Cha ve nuy co co hel tot de xult ngogl nhung vl teh lihns
+0.205	0.783	0.183	mna khang thanh.
+0.280	0.770	0.636	Gap cac oao dc, hung hal hop, chi vE lt duyen voh npnn
+0.206	0.742	0.399	quan he nhan t'kem, bingubi d8ki-
+0.279	0.697	0.252	•Hba Tinh, Linh Tinh
+0.283	0.676	0.642	Thong thuong chi vE di xa co chuyen thi phi: sAp Hau k
+0.207	0.654	0.713	Thien Hinh thl chi va di xa co difu tieing thi phl, pham phAp Mt
+0.207	0.629	0.715	Bip cac sao cat, thi trai lal, se phat dat o que ngrol, rhung vbn phe
+0.205	0.605	0.324	lao tam lao lurc, bon ba vat va.
+0.281	0.560	0.255	• Dia Khong, Dia Kifp
+0.285	0.536	0.639	Thong thuimg deu chu ve tro ngai. Cap them Kinh Doas
+0.207	0.512	0.493	Thien Hlinh, Hoa Ki, thi that bal o que ngubl.
+0.285	0.466	0.228	3.3.8.Cung giao hlru
+0.285	0.421	0.641	Cung Biao hiru c8 rhan gol lh "cung nd bdcTrong uaipa
+0.207	0.398	0.719	dai "na boe la thanh vien cie gia dinh. Miee dort Lam bok. bll
+0.205	0.372	0.719	la nd bor, cho nen s ti xhu cia cung nd ber ding lh ce bte
+0.209	0.350	0.717	dEn BIf thinh auy cie gia toc. Vvaly. cac nha Dau Sa a dei le bt
+0.207	0.326	0.721	dokn khs xem trong nd btr co lurc hay khong nad beke nhifu boy de
+0.207	0.303	0.719	Phitn chi khong colts dsi chi khong, hoke co phi Fo. gs4p sdm
+0.209	0.286	0.078	khdng.
+0.285	0.257	0.645	Naiy nay "cung no barr dsi Lal thanh Vcung gleo llr
+0.207	0.233	0.719	To kSkth Hien rat Lom. VE mat L luan. neay nay dh Lindng an
+0.207	0.211	0.721	guen he othi to nhu ngily xua, do d6 vE chin ban khdrg Chen e
+0.207	0.189	0.722	“no birr dE suy dieh ra menh van Cus gue ir Nhumng wy
+0.207	0.164	0.720	ssc mail guan he Biao Wt l cih guan trang dsi vot ngsol bike as
+0.210	0.125	0.235	ICEAB TIANN GIAM I CAP

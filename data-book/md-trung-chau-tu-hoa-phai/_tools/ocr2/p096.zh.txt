@@ -1,0 +1,37 @@
+0.308	0.919	0.387	Mon" tinh toa thii cung tai bach, tinh chit cong vifc cia n6 lien quan
+0.308	0.899	0.387	voi "Thien Co, Cu Mon”. Cin khuynh hubng cing vifc cia ong B 1a
+0.308	0.875	0.385	tham muu, phu ta, Iap ke hoach, hodc giing nhu ngubi viet kich bin，
+0.308	0.855	0.385	thao ting o hiu truimg tinh chit cing vifc cia no thay doi vGi bier
+0.308	0.833	0.387	ao lom （thuing la khong ip dung duye nhing difu ds hoe）： hon nira，
+0.308	0.813	0.387	nguy co that nghitp hobe o nha chio vife cing kin hon nhieu so voil
+0.349	0.769	0.346	“Hi vong c6 dugc... c6 the tro thinh.... hofe "huing
+0.308	0.751	0.387	den..， nhdmn den.°， lh cich giti thich ing dung cho tnuong hop
+0.308	0.726	0.387	cung vo chinh difu muyn so cia doi cung Lim "dung". viy moi
+0.308	0.705	0.385	hop voi dinh nghia, cho khbng phil be nguytn si tinh chlt cia csc
+0.308	0.682	0.387	sao o dsi cung cho vbo cung vo chinh difu. Noi cho cing. cung vo
+0.308	0.662	0.387	chinh difu khong phai lh -wo holn toln, mi no tfn tal rit nhieu
+0.305	0.640	0.390	bith s6 va co the ubin nin Noi mdt cich khkc, cung vo chinh ditu se
+0.308	0.618	0.387	bi ckc sao d dbi cung giy inh huing md sinh ra tinh mo phing gia
+0.308	0.598	0.387	too it hosc nhieu, day clng Ia li do mi che nha Dfu S5 Nam phai co
+0.307	0.574	0.147	thuyet muon sao an cung
+0.349	0.554	0.346	Gih thiet co mot mfnh bin, cung tir ni cia no la cung vo
+0.308	0.530	0.385	chinh difu, viy cung tir nir se thily diy bitin s6, nhug khong the vil
+0.305	0.510	0.387	thiy vo chinh difu mi doin la khing co con chl （nflu cung tir na cia
+0.305	0.488	0.387	nguoi phoi ngiu kha vuong thinh, vay doin khdng co con chil lh qus
+0.308	0.466	0.385	dubng dot）. Tam dE sang mnfe ben khing ban vin dE cung tir na, chi
+0.308	0.444	0.385	xem xet dom thuin qug tich blu dat tinh chm tir cung menh den
+0.308	0.423	0.385	cung tai bach, co the do cung vo chinh difu khing xic dinh, mi sinh
+0.308	0.401	0.385	ra mo ho, va cing se khithn nguoi phoi ngiu khing cach nao thong
+0.305	0.379	0.387	qua con duing "duong nhien' niy dE hifu ro minh tgo （xin dimg
+0.305	0.359	0.387	cho rang con duing d ngubi phbi ngiu hifu minh tao la tir cung.
+0.305	0.335	0.387	huynh de din cung minh, mi phii lh tir cung tir nir dih cung tail
+0.305	0.315	0.387	bach, tuy cung tai bach khing phai la cung minh, nhumng menh, tai，
+0.308	0.291	0.382	quan la “nhat the tam difn•.. mjt ch nhin thuting khong thit su
+0.308	0.273	0.315	hitu ro ve bin than minh hudng h5 la ngwbi ph5i ngiun）
+0.349	0.253	0.344	Ti cung thi bach theo huiing thuin chifu kim ding hi den
+0.305	0.227	0.387	cung difn trach chii vE gia sin, cing se gip cung tir nir mo h6 nay.
+0.305	0.207	0.387	D6 la y tuong gi? Khong bing long nfi dung trong d6? Khong
+0.308	0.185	0.385	muin? Hokc khong, cin cich nao khic? Phai liam cho ngubi phai
+0.305	0.163	0.387	ngiu bitt ro mic do chi dung tiin bes cing o6 the xay ra tinh trang
+0.305	0.116	0.015	96
+0.495	0.120	0.195	TRLNG CHAU TE VIDAU SO-TOHOA PHAI

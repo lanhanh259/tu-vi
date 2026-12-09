@@ -1,0 +1,35 @@
+0.103	0.962	0.803	uAn dusin luru niin hay dai van, khong xung thi bat dong, nin cat tinh
+0.103	0.937	0.803	khking thinh cal, hung tinh cung khong thanh hung Vi viy luc xung
+0.103	0.914	0.756	khing quan he den van de cat hung, ma chui mang nghia "kich hgt”.
+0.846	0.911	0.060	.con
+0.101	0.889	0.552	y nghin cht hung la do binh chat cua so quytt dinh.
+0.183	0.845	0.234	- Djn chi tam hoi cyc
+0.187	0.822	0.719	Mubi hai dia chi hoi hop o cach nau 3 cung vi. ta hop thianh
+0.101	0.797	0.803	moil cus, ca menh ban tong cong co 4 cuc. mbi cuc cong la "tam
+0.101	0.773	0.805	phuomg" trong "tam phuong hir chinh"."Tam phuong" 66 hop thanh
+0.101	0.747	0.807	mot cuc, cing tic la t6 hop "Sinh Vuong Mo'"， vi du nhu thuiy cue：
+0.099	0.722	0.637	Than la Truong Sinh, Ti la De Vuong. Thin la MG Kho.
+0.185	0.698	0.333	Than, Ti Thin hep thiy cuc.
+0.185	0.672	0.335	Dain, Ngo. Tuat hop hoacuc.
+0.181	0.647	0.324	Hoi Mio Mai hgp mic cuc.
+0.183	0.622	0.306	Ti. Dsu, Stru hop kim cuc.
+0.180	0.571	0.274	1.7.2. Luc thip Gip Ti
+0.181	0.546	0.723	Mubi thien can lay Ciap lam dimg diu, muci hai dia chi lay
+0.094	0.521	0.809	Ti lam dirng dau, met thien can phbi voi mot dia chi, ma thanh 60
+0.094	0.496	0.811	cap can chi, theo thir tv di giap mot vong thanh Luc thap Giap Ti.
+0.094	0.472	0.111	Nhu sau：
+0.179	0.448	0.725	Giap Ti, Ai Siru, Binh Din, Dirh Mio, Mju Thin, Ki Ti. Canh
+0.094	0.420	0.448	Ngo, Tin Miui, Nhim Than,Quy Dau.
+0.185	0.397	0.723	Citp Tuat, At Hpi. Binh Ti, Dinh Siru, Miu Din, Ki Mio，
+0.094	0.371	0.485	Canh Thin, Tin Ti. Nham Nge. Quy Mii.
+0.187	0.347	0.719	Gihp Than, At Dau, Binh Tuat, Dinh Hoi, Tuat Ti, Ki Siru，
+0.097	0.320	0.485	Canh Dan,Tan Mio, Nhim Thin, Quy Ti.
+0.187	0.297	0.721	Gilp Ngo. At Mii, Birnh Thin, Dinh Diu, Mju Tuat, Ki Hpi，
+0.096	0.271	0.479	Canh Ti, Tan Stru, Nhim Din, Qug Mao.
+0.189	0.246	0.715	Citp Thin, At Ti. Binh Ngo. Dinh Mit, Mau Than, Ki Dau，
+0.096	0.221	0.475	Canh Tuht, Tan Hoi, Nham Ti, Quy Sinu.
+0.189	0.197	0.715	Cidp Din, At Mio, Binh Thin, Dinh Ti. Mau Ngo. Ki Miul，
+0.097	0.171	0.513	Canh Thin, Tin Diu, Nham Tuat, Quy Hoi.
+0.185	0.121	0.719	Vi. GiAp la dimg dsu thien can,Ti la ding diu dia chi, nen goi
+0.090	0.097	0.665	1"Luc thhp Hoa Gitp Tr” goi tir la "Luc thap Gitp Tr™.
+0.474	0.043	0.429	TRUNG CHAU TU VIOAU S0-TAN HOF PHAI

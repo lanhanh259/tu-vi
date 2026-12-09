@@ -1,0 +1,33 @@
+0.265	0.874	0.043	THEN
+0.324	0.878	0.383	Ngasts ciale dudng 7, dei rafae d cung Theea,
+0.133	0.853	0.051	HAV BO
+0.325	0.859	0.088	holc Teee
+0.326	0.844	0.363	Nesoi sinte eng 10, dei mads & cong Ste
+0.131	0.828	0.097	(Sudh totng ")
+0.267	0.815	0.043	MÃO
+0.721	0.806	0.043	Ta Pon
+0.721	0.778	0.086	(Scab sdog?,
+0.271	0.720	0.041	DÂN
+0.324	0.709	0.060	Hy Ba
+0.326	0.695	0.049	Ta Ple
+0.329	0.682	0.107	(Sadh dudng 40)
+0.476	0.657	0.082	H. 226
+0.201	0.606	0.170	- Nguyên văn:
+0.207	0.583	0.231	1ikt,^A2#.
+0.203	0.560	0.372	Mộ phùng Tá Hiu, Bát Tọa chi tôn.
+0.201	0.533	0.154	- Dịch nghĩa:
+0.203	0.509	0.637	Cung Mộ gấp Tá Phụ, Hữu Bật, Bát Tọa là chú về sôn quý
+0.201	0.484	0.128	- Chú giái:
+0.201	0.459	0.665	Tá Phụ, Hữu Bật nhập miếu ở các cung Thin, Tulk, Siee Mu
+0.119	0.434	0.441	là cung "Tứ Mộ". (Xem hinh 225, 226)
+0.197	0.385	0.175	- Nguyên vàn:
+0.205	0.360	0.433	****4,**4*,-1**x1.
+0.201	0.335	0.665	Tả Phụ Tứ Phú Tướng Hiu Bột lai hội, nhit sinhs phai quý cong tes
+0.197	0.312	0.160	- Dịch nghĩa:
+0.199	0.286	0.670	Tà Phụ, Tứ Vi, Thiên Phú, Thiên Tướng có Híu Bật đên Mó
+0.118	0.261	0.470	hợp, chú về một đời phú quý song toàn.
+0.197	0.239	0.131	- Chú giái:
+0.197	0.211	0.624	Cáp Hòa Tình, Hóa Ki xung phá, thì kết cục không tót
+0.195	0.166	0.175	- Nguyên vin:
+0.202	0.139	0.291	*****,#**k
+0.198	0.110	0.483	Hínu Bột Tíe Phú đông cung tài quan song mél

@@ -1,0 +1,26 @@
+0.346	0.919	0.346	Vi du cung tai bach o Din, c6 Thii Duong H6a Ki va Cur Min
+0.305	0.896	0.213	dong cung voi Loe T6n （xem hinh 39）.
+0.315	0.857	0.038	AMIDE
+0.308	0.769	0.049	nieLoe
+0.310	0.712	0.038	MieTe
+0.482	0.588	0.033	H.39
+0.344	0.544	0.349	Ngubi co LAe Ton o cung ti bech, co hoi kitim tien thuong
+0.305	0.524	0.387	dtin mubn hon ngubi khak, nhung mbi khi thifu sifn tifu dung thi loi
+0.305	0.498	0.387	c tien bat ngb, nhiung Hoe Ki sf Lim cho tinh quang minh Ioi lac cia
+0.305	0.476	0.385	Thai Duong bi gibm di mlc di ho thuong ten nhimg khong mo
+0.305	0.455	0.387	mieng, co tai noi chuyin rat khfo （the dung cia "Thai Duong, Cu
+0.305	0.431	0.387	Mon7）， nhumg mot khi dE cap den chuyin tkn nong thi ngai doi hoi
+0.305	0.409	0.385	gis cao, c6 thai do hoi Ning ting kho xir cin co tinh trang mugn
+0.305	0.389	0.385	danh nghin cong dE muu lpi rieng tu. C6 dieu, 15 hop "Thai Duong
+0.305	0.365	0.387	Cy Mon" la ding tai nbi chuyin, thi bitn lujn, van ti, de thing
+0.303	0.343	0.387	ngubi. Vi cung tai boch bi Kinh Duong va Di La giap cung kim chi.
+0.305	0.322	0.385	cho nin di muu d5 bi bgi lf, cing se khing Gn bo lon chuyin, do la
+0.305	0.300	0.385	vi Loe Tin hap thu duye tinh chil cia Thhi Duong H6a Ki la: lach
+0.305	0.279	0.385	phap lust, kitin tien trong tinh the roi loan, hose kitim tien bin bi
+0.305	0.259	0.387	mat. Gih thiet con cia ban thufe mfinh cach niy, thi ban can phai no
+0.305	0.234	0.385	Iuc kitimn that nhieu tien moi dupc. Fhin nhifu miu ngubi nay neu
+0.305	0.214	0.385	Ham nhan vien cing vu, mna cha, me va.vo cia ho khing "vi dai"， co
+0.305	0.192	0.218	kha nang ho se doi hai l6 hoie tham &
+0.344	0.170	0.349	Gia thiet Li Tin dong cung vGi soo H6 Ki va Dia Khing
+0.305	0.148	0.387	hay Dia Kiep & cung tit ach, thi tinh hinih se nhu the nao? Trong
+0.492	0.113	0.195	TRINC CRET MDAnSO.TTHOAPRA

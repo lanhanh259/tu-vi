@@ -1,0 +1,37 @@
+0.275	0.920	0.375	4.4.3. H6a Khoa ［nim sinb］ o cung phu the
+0.271	0.875	0.517	Trong Tir Vi Bsu St, cung phu the la cung kho noi theo kieu
+0.212	0.853	0.580	khai quat nhat, boi vi cung nay, ngoai trir co the xem la dai bieu cua
+0.212	0.832	0.576	ngubi phai ngau, xet tir y nghia cia ten cung, cung niy con la vin de
+0.216	0.808	0.576	chung cia hai vg chibng. Vi vay sau khi hon nhan thanh lap, cung
+0.212	0.785	0.580	phu the thuong thuong co the ding de xem thai do va bieu hien sau
+0.212	0.765	0.580	khi kat hon cia menh tao doi voi hon nhan. Con tinh hu6ng cung
+0.212	0.740	0.576	phu the phi hoa, khong chi chu ve hanh vi va cach suy nghi cua
+0.212	0.718	0.580	ngubi phoi ngiu, ma con ding de xem gita hai nguoi o chung
+0.212	0.695	0.576	nhing su kien gi. Cho nen khong chi cac sao trong cung mdi quan
+0.212	0.675	0.580	trong, mi tinh hinh cung phu the phi xuat Hoa Loc, H6a Ki cang can
+0.212	0.652	0.580	phai xem xet tim hitiu tir nhitu goc do dE biet anh hudng do ching
+0.212	0.632	0.089	tao thanh.
+0.271	0.607	0.520	Noi chung, Hoa Khoa o cung phu the, cung phu the la dat
+0.212	0.585	0.580	hiru tinh, trong cung duong nhitn trin dily tinh yeu cia Hoa Lfc.
+0.212	0.563	0.576	“Mi y" cia menh tao la mang Hoa Khoa ［nam sinh］ ra che phd ngudl
+0.212	0.542	0.576	phoi ngiu trong cung phu the, khiin cho ho khong phai chiu canh
+0.212	0.518	0.580	suong gid vi bi nguol khac tGn hal. Co the thlly menh tgo dsi vei
+0.212	0.497	0.580	nguoi phoi nglu Ia vo han tinh y: cho nen cing khong loal tri
+0.216	0.473	0.576	durong sur khdo Ido t0 ve hinh tugng. cia ngubl phoi ngiu. Ket ciu
+0.212	0.452	0.580	nay tuy khong dein ndi khoa tnzong den muc dbt ban than vao not
+0.216	0.430	0.572	song gi6 hung hifm, vi pham phap luat mot cich thifu suy nghi：
+0.216	0.407	0.576	nhung ho mot long bio ve nguoi phGi ngau, d6 nguoi ph6i ngau c6
+0.216	0.383	0.576	durge cugc song thodi mai. Neu ding quan nifm “kep". so sdnh hon
+0.212	0.362	0.576	keim thi biet dugc, ngubi phoi ngau trong hinh tuong ban than hon
+0.216	0.338	0.572	minh tgo, gia the khong te, tuong mao co. khi chat, co the xdc dinh
+0.212	0.317	0.576	menh tao la quy nhan cia nguii phai ngau, con ngubi phoi ngau co
+0.212	0.293	0.576	hien ting loi trai tim cia minh cho menh tao hay khong, de lam quy
+0.212	0.272	0.580	nhin cia menh tao, thi can phhi xem xet can cung phu the phi hba
+0.212	0.250	0.082	ma dinh.
+0.271	0.227	0.520	Dubi day xin tom tat cac y tugng co ban cia truing hop Hoa
+0.216	0.207	0.346	Khoa ［nam sinh］ o cung phu the nhur sau：
+0.271	0.182	0.520	（I） Truong hop Hoa Khoa d cung phu the, thong thuimng la
+0.216	0.162	0.576	chi ve menh tao che cho nguoi phoi ngau.vi menh tao mang luc tic
+0.216	0.138	0.576	dong Cia H6a Khoa ［nim sinhj duy nhat trong menh ban cho ngubi
+0.216	0.092	0.156	KHAM THIEN BINGH
+0.751	0.085	0.033	185

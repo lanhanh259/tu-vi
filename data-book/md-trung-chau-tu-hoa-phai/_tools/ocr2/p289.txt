@@ -1,0 +1,35 @@
+0.354	0.919	0.344	Nếu cung phúc đức là cung vị "1" thì cung tật ách là cung vị
+0.313	0.897	0.385	đếm nghịch đến "8", cung tật ách là cung vị "tuyệt tình" của cung
+0.313	0.875	0.056	phúc đức.
+0.351	0.854	0.346	Cung phúc đức, cung huynh đệ, cung tài bạch, cung nô bộc,
+0.313	0.832	0.323	là từ chính của cung phúc đức; tử chỉnh là "thể" , là "tinh".
+0.351	0.811	0.346	Cung phúc đức, cung phu thê, cung thiên di là tam phương
+0.313	0.790	0.305	của cung phúc đức; tam phương là "dụng", là "động".
+0.354	0.768	0.344	Cung vị "khí số của cung phúc đức là cung thiên đi; cung
+0.313	0.746	0.290	phúc đức cũng là cung vị "khí số" của cung phu thê.
+0.351	0.726	0.346	Mười hai cung chía ra bản cung và đổi cung, cung phúc đức
+0.310	0.704	0.387	là bản cung. thì cung tải bạch là đối cung. "phúc tài" hợp lại thành
+0.313	0.682	0.310	thái cục, tuyến "tài phúc" là tuyến "năng lực tài chính".
+0.354	0.641	0.231	2.11.2. Huyền nghĩa của cung phúc đức
+0.354	0.594	0.344	Cung phúc đức là tâm tinh tư duy ở bình diện thấp hơn cung
+0.313	0.574	0.385	quan lộc, cung điên trạch. Nói bằng ngôn ngữ hiện đại, các cung
+0.313	0.552	0.385	quan, điên, phúc đêu là cung chủ về EQ: trong đó các sao ở cung
+0.313	0.532	0.385	phúc đức là chú về các hiện tượng khá rõ rệt, cũng có thể ảnh hướng
+0.313	0.510	0.385	trực tiếp đến cung tài bạch, chỉ viện tinh huỡng đặc thủ (ví dụ như
+0.313	0.488	0.385	lúc phòng vấn xin việc, chuẩn bị tư liệu cho cuộc hội nghị....) cho
+0.303	0.466	0.087	* cung tài bạch.
+0.354	0.446	0.344	Cung phúc đức thuộc loại có "tinh in", vì từ biểu hiện bẽ
+0.313	0.423	0.382	ngoài của một người không thể thấy được ý niệm trong lòng họ.
+0.313	0.399	0.385	nhưng những ý niệm trong lòng này lại có trước khi biến thành lời
+0.313	0.375	0.382	nói và hành vi. Cung phúc đúc còn là cung dưỡng thành thị hiểu,
+0.313	0.355	0.385	hứng thú, và cách giải trí (còn văn đề theo khuynh hướng nào, ví dụ
+0.313	0.333	0.385	như cuống đã hay văn nhã, trạng thái động hay trạng thái tình, có
+0.313	0.313	0.382	tính văn nghệ hay kịch liệt, có tính có điển hay trào lưu thời thượng.
+0.313	0.290	0.385	thì cân phải xem ở cung vị giao dịch của nó, tức xem xét các sao ở
+0.313	0.268	0.385	cung phu thê thì biết).. Nói một cách khác, cung phúc đức cũng là
+0.313	0.246	0.162	khu vực điêu tiết tâm sinh 1E.
+0.313	0.200	0.379	hôn không, cuộc sống hôn nhân có hạnh phúc không, có thiêt
+0.313	0.178	0.385	trường địa cửu không, hôn nhân có hòa hợp hạnh phúc không, thể
+0.313	0.158	0.385	giới của hai người có xuất hiện người thứ ba không, quan hệ của hai
+0.313	0.113	0.077	THIÊN CƠ LUẬN
+0.669	0.106	0.023	289

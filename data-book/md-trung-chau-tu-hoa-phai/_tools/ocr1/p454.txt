@@ -1,0 +1,20 @@
+0.212	0.920	0.576	lương, sẽ khó thăng tiến; lúc còn đi học, thành tích kém; nếu tự
+0.212	0.897	0.550	sáng lập cơ nghiệp, không nên mở rộng quá độ, dễ bị mắc nọ.
+0.271	0.877	0.446	Người phối ngẫu không được gia đình của họ trợ lực.
+0.271	0.853	0.494	Cha mẹ của mệnh tạo làm việc không chu đáo, khá cầu thả.
+0.238	0.805	0.457	Cung phụ mẫu phi Hóa Kị nhập cung điền trạch:
+0.271	0.783	0.517	Lúc còn nhỏ, gia cảnh không được tốt, hoàn cảnh sinh hoạt
+0.216	0.672	0.283	thích hợp làm công việc ngoại vụ.
+0.268	0.652	0.487	Cha mẹ bôn ba vất và, mà thu nhập kém, khó được đắc ý.
+0.271	0.600	0.420	Cung phụ mẫu phi Hóa Kị nhập cung phúc đức:
+0.268	0.577	0.520	Cha mẹ cơ thể suy nhược, nhiều nạn tai bệnh cật, quan hệ với
+0.223	0.558	0.190	ng bà không được tốt.
+0.275	0.537	0.506	Bạn bè mượn tiên sẽ không trả; mệnh tạo mượn tiên bạn bì
+0.267	0.426	0.521	Gia đình người phối ngẫu vì hưởng thụ mà lãng phí tiên bạc.
+0.216	0.403	0.305	tình trạng tài chính không được tốt.
+0.271	0.353	0.230	Cung phụ mẫu tự Hóa Kị:
+0.271	0.332	0.517	Bụng dạ hẹp hòi, có cái nhìn tính tế, đa nghi, thường vì
+0.212	0.232	0.576	(hươn không thích học hành, lúc còn đi học có thành tích kém, dễ bì
+0.216	0.202	0.156	lưu ban, nghi học.
+0.271	0.178	0.513	Lúc đi làm thường không hòa họp với cấp trên hoặc đồng
+0.219	0.158	0.565	sự; vì vậy không thích họp làm chủ quản, mọi người khó phục:

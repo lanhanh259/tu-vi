@@ -1,0 +1,137 @@
+0.219	0.960	0.555	Bing tra mieu him cia chc sao an theo djs chi
+0.214	0.919	0.023	T
+0.271	0.918	0.037	Sin
+0.329	0.917	0.039	Dan
+0.386	0.917	0.039	MAs
+0.441	0.917	0.043	Thin
+0.663	0.915	0.154	Thin Dhu Tuut
+0.101	0.894	0.099	WHangLaan
+0.216	0.896	0.043	miu
+0.273	0.897	0.039	hlm
+0.441	0.896	0.039	hlm
+0.497	0.893	0.148	vuig waa hdm
+0.105	0.875	0.080	Thitn Hi
+0.271	0.876	0.041	htm
+0.386	0.874	0.097	vuog him
+0.519	0.874	0.025	iu
+0.556	0.874	0.041	mifu
+0.776	0.873	0.037	hlm
+0.107	0.853	0.074	Leng Tn
+0.267	0.855	0.047	bich
+0.331	0.855	0.039	binh
+0.499	0.853	0.039	hkm
+0.554	0.853	0.045	chin
+0.628	0.852	0.025	iu
+0.665	0.852	0.039	binh
+0.721	0.852	0.043	Elf。
+0.778	0.852	0.037	bir
+0.107	0.833	0.103	FhuogCic
+0.218	0.834	0.043	mulfu
+0.273	0.834	0.041	hinh
+0.333	0.833	0.043	mifg
+0.501	0.833	0.097	mitu binh
+0.606	0.832	0.041	hbm
+0.665	0.831	0.045	rhan
+0.710	0.831	0.055	mlfdi
+0.778	0.831	0.043	mifu
+0.107	0.813	0.091	Thien Dir
+0.275	0.813	0.043	Bils
+0.333	0.813	0.041	binh
+0.388	0.813	0.043	binh
+0.446	0.812	0.049	Bifu
+0.501	0.810	0.152	rugg waua mlfo
+0.665	0.812	0.041	binh
+0.723	0.811	0.043	chin
+0.832	0.810	0.041	binh
+0.107	0.791	0.089	Goii Than
+0.218	0.792	0.043	mil
+0.275	0.791	0.039	binh
+0.333	0.791	0.043	mitu
+0.390	0.791	0.041	miu
+0.501	0.789	0.099	mgg oitu
+0.612	0.791	0.041	binh
+0.667	0.790	0.043	nhar
+0.721	0.789	0.101	rong alfu
+0.834	0.789	0.043	Ehin
+0.106	0.770	0.101	Thien Kh&e
+0.218	0.770	0.039	binh
+0.277	0.770	0.043	mlfu
+0.333	0.770	0.041	bish
+0.410	0.770	0.023	ifu
+0.446	0.770	0.041	bink
+0.501	0.770	0.093	bnhhn
+0.725	0.769	0.041	mifu
+0.778	0.770	0.041	b-h
+0.834	0.768	0.039	winh
+0.107	0.749	0.087	Theen Hu
+0.218	0.749	0.039	ham
+0.446	0.748	0.047	him
+0.501	0.747	0.097	wugng/bnt
+0.612	0.748	0.037	ham
+0.669	0.748	0.045	EiEu
+0.710	0.748	0.060	mitu
+0.772	0.748	0.045	him
+0.834	0.748	0.041	buh
+0.109	0.727	0.074	C&Thin
+0.335	0.728	0.039	binh
+0.501	0.727	0.039	hac
+0.667	0.727	0.043	binh
+0.834	0.727	0.039	ham
+0.277	0.706	0.041	binh
+0.448	0.706	0.037	ham
+0.614	0.706	0.043	mhan
+0.780	0.706	0.037	Lhm
+0.109	0.685	0.072	HeaCui
+0.277	0.685	0.039	his
+0.614	0.685	0.037	hhm
+0.111	0.662	0.078	Kitp Su：
+0.335	0.665	0.043	binh
+0.503	0.664	0.039	hhm
+0.669	0.665	0.041	Binhh
+0.834	0.664	0.041	hdm
+0.109	0.642	0.076	Han Tri
+0.220	0.642	0.041	him
+0.394	0.642	0.039	binh
+0.559	0.643	0.041	him
+0.727	0.645	0.041	binh
+0.109	0.620	0.086	ThitnMa
+0.505	0.622	0.041	bieh
+0.838	0.623	0.041	bich
+0.109	0.597	0.152	Thitn K720858m
+0.279	0.600	0.041	binh
+0.337	0.600	0.039	hlm
+0.394	0.600	0.039	bnl
+0.450	0.600	0.045	mifg
+0.507	0.600	0.041	mieu
+0.581	0.600	0.023	hu
+0.669	0.600	0.152	vueeg,moong, LAm
+0.838	0.602	0.041	bth
+0.111	0.577	0.074	Dai Han
+0.222	0.576	0.099	mgrg,binh
+0.337	0.579	0.039	htm
+0.394	0.579	0.045	nhan
+0.450	0.579	0.047	binlh
+0.505	0.579	0.039	him
+0.554	0.578	0.101	Jrugog,binh
+0.669	0.579	0.041	ham
+0.727	0.579	0.045	rhan
+0.782	0.581	0.041	Wcb
+0.838	0.580	0.039	hhm
+0.113	0.555	0.078	PhaToai
+0.111	0.533	0.084	Hba Tch
+0.802	0.538	0.075	l「binh
+0.113	0.513	0.088	Lnh Tinb
+0.450	0.514	0.156	wuonglnag plfu
+0.606	0.515	0.160	mugnglrugdg bdm
+0.106	0.424	0.713	1.5. TAM QUAN TRONG CUA PHUONG PHAP AN SAO
+0.195	0.376	0.705	Hoe Ti Vi Dau S6 cin phai bitt ro phuong phap an sao, khi/
+0.104	0.351	0.794	Iuan doan tinh ban moi cam thiy de dang khing can phai de tinh
+0.106	0.324	0.792	thain phan ton trong viec tra cach an sao. Vi du nhur"Thien Lurong
+0.108	0.301	0.792	Kinh Duomg. Thien Hinh" la moe tinh he trong ytu, thuimg thubmg
+0.108	0.275	0.792	du bao mic benh phai ph&u thuat, hoae len quan woi phap luit,kitn
+0.108	0.250	0.792	tung: niu khong thugc "phuong phap an sao"， khi lugn dodn vE lnu
+0.108	0.225	0.794	nien hosc huru nguyet, sau khi thay Thien Luong, se tim khdp tinh
+0.108	0.200	0.794	ban xem co Thin Hinh hoac Kinh Duong, va luu vin Kinh Darong，
+0.108	0.173	0.794	lunu nien Kinh Durong cho toi luru nguyft Kinh Duomg nhur viy
+0.108	0.148	0.776	thuomg se khifn tinh thin phan tan, anh hudng dEn cach lujin dokn.
+0.110	0.085	0.264	KHAM THIEN GIAM BI CAP

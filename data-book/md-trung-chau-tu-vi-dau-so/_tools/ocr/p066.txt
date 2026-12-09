@@ -1,0 +1,36 @@
+0.208	0.934	0.229	Người sinh năm Canh:
+0.206	0.919	0.639	Thái Dương Hóa Lộc, Vũ Khúc Hóa Quyền, Thái Âm Hóa
+0.135	0.886	0.263	Khoa, Thiên Đồng Hóa Kị.
+0.208	0.868	0.213	Người sinh năm Tân:
+0.207	0.850	0.640	Cự Môn Hóa Lộc, Thái Dương Hóa Quyền, Văn Khúc Hóa
+0.135	0.820	0.258	Khoa, Văn Xương Hóa Kị.
+0.206	0.799	0.240	Người sinh năm Nhâm:
+0.205	0.782	0.644	Thiên Lương Hóa Lộc, Tử Vi Hóa Quyền, Tả Phụ Hóa Khoa,
+0.133	0.753	0.169	Vũ Khúc Hóa Kị.
+0.203	0.730	0.224	Người sinh năm Quý:
+0.203	0.712	0.648	Phá Quân Hóa Lộc, Cự Môn Hóa Quyền, Thái Âm Hóa Khoa,
+0.131	0.685	0.201	Tham Lang Hóa Kị.
+0.199	0.648	0.485	- Khẩu quyết an Tứ Hóa của Vương Đình Chi:
+0.201	0.622	0.138	Nguyên văn:
+0.203	0.603	0.255	****; 2***
+0.205	0.557	0.253	trat; 2***
+0.203	0.534	0.257	**AF: En*3.
+0.203	0.512	0.257	*****;**EMA.
+0.205	0.490	0.473	Giáp Liêm Phá Vũ Dương; Ất Cơ Lương Tử Âm.
+0.205	0.466	0.502	Bính Đồng Cơ Xương Liêm; Đinh Âm Đông Cơ Cự.
+0.205	0.443	0.513	Mậu Tham Âm Dương Cơ; Kỉ Vũ Tham Lương Khúc.
+0.207	0.420	0.559	Canh Dương Vũ Phú Đồng; Tân Cự Dương Khúc Xương.
+0.207	0.399	0.483	Nhâm Lương Tử Phú Vũ; Quý Phá Cự Âm Tham.
+0.207	0.374	0.123	Dịch nghĩa:
+0.209	0.355	0.520	Giáp: Liêm Phá Vũ Dương; Ất: Cơ Lương Từ Âm.
+0.209	0.334	0.548	Bính: Đồng Cơ Xương Liêm; Đinh: Âm Đồng Cơ Cự.
+0.211	0.309	0.567	Mậu: Tham Âm Dương Cơ; Ki: Vũ Tham Lương Khúc.
+0.211	0.286	0.606	Canh: Dương Vũ Phú Đồng; Tân: Cự Dương Khúc Xương.
+0.214	0.264	0.532	Nhâm: Lương Từ Phú Vũ; Quý: Phá Cự Âm Tham.
+0.214	0.241	0.076	Chú ý:
+0.215	0.218	0.641	Liên quan đến ba can Mậu, Canh, Nhâm của tứ hóa, có nhiều
+0.140	0.195	0.715	thuyết khác nhau. Theo phái Trung Châu Vương Đình Chi, "Mậu
+0.141	0.173	0.715	Tham Âm Dương Cơ", Hữu Bật không Hóa Khoa, mà Thái Dương
+0.141	0.152	0.717	Hóa Khoa; "Canh Dương Vũ Phủ Đồng", Thái Âm không Hóa Khoa,
+0.138	0.098	0.035	70
+0.476	0.101	0.382	TRUNG CHÂU TỬ VI ĐÂU SỐ - TAM HỢP PHÁI

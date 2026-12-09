@@ -1,0 +1,29 @@
+0.479	0.916	0.049	IOO MEN
+0.672	0.850	0.023	MU
+0.605	0.788	0.041	IENTRIG
+0.669	0.790	0.023	TUAT
+0.310	0.724	0.038	TATAC
+0.485	0.658	0.031	H.3J
+0.346	0.611	0.349	Mot vi du khkc, ing A "Lim Trinh, Thit Sat thi mfnh o
+0.308	0.589	0.387	cung Mui, sinth nim 1976 （Binh Thin） （neu trong cung khong co Van
+0.308	0.567	0.387	Xuong vi Vin Khic dsng cung thi khdng phii sinh vho gio M.5o）
+0.308	0.544	0.387	viy ngubi niy se la mlt bc mh tim thuifn, tuy hoi tu ti, nhung neu
+0.305	0.524	0.390	khong phai la nhan vit thien thi thi cing l blc ki tai, toi sao? Gis
+0.305	0.500	0.387	thiet ong B cing Ia "Litm Trinh, Thit Sir thi minh 6 cung Mil，
+0.305	0.478	0.390	nhung lai c6 Ta Phu, Hiu Bit ding oung, viy co nhifu kha nang se
+0.308	0.456	0.185	pham phip. tai sao din ndi niy？
+0.346	0.434	0.349	Lai vi du. nftu ong C nim sinh 1977 （Dinh TD）. vay ong ta co
+0.305	0.412	0.390	the thinh rhan vit cip dai su, va cing de xiy ra sur c5 bat ngo hon
+0.305	0.389	0.387	nguoi binh thuing tai sao? Botl vi nim 1977 lh nim Dinh T. "Liem
+0.308	0.369	0.385	Trinh, That Sar o trong cung tit se thaly Kinth Duong d5ng cung, sao
+0.308	0.347	0.387	Kinh Duong niy di sire manh dE khith "Litm Trinh, That Sit" ting
+0.308	0.325	0.385	them hung tinh, cing se khitin tinh chat khing triim 6n, thay doi thatl
+0.308	0.301	0.385	thuing cia "Liem Trinh, That Sar ting lin ro rit. cin Cu Mon Hoa
+0.308	0.281	0.385	Ki b cung tir nir se xung kich cung difn trach, Nic hinh han nhip dail
+0.308	0.261	0.385	vin thir hai （Thien Luong toa cungh can oung it la Binh Ngo, wiy
+0.308	0.239	0.385	cung phu mau cia dai vin （hic cung mfnh cia thien ban） se la Liim
+0.308	0.217	0.385	Trinh HGa Ki, That Sat, Kinh Duong, Nhu viy phai luin gisi cain
+0.305	0.195	0.387	thin （neiu Iai co Thien Hinh ding cung）. day la van 10 nim da su，
+0.308	0.173	0.385	cho nen kha nang xay ra su co tai nan giao thing sing kis cao, tai
+0.308	0.130	0.077	THIEvCO LIAN
+0.667	0.125	0.023	419

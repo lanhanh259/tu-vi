@@ -1,0 +1,18 @@
+0.216	0.920	0.335	viec hay sur nghiep deu khong thuin lgi.
+0.271	0.875	0.394	Cung n6 boc phi H6a Ki nhip cung phu mau：
+0.271	0.853	0.517	Ban be thuong hay lam phiten menh tgo, da khong co Ipi ma
+0.212	0.832	0.257	con gay ton hai cho menh tao.
+0.268	0.808	0.520	Khong nen hop taic hose ding ra bio Janh ban be; cho vay liy
+0.212	0.788	0.190	lai se dE bi phien Iuy.
+0.275	0.678	0.264	5.5.9. Cung quan lgc phi h6n
+0.275	0.635	0.271	（1） Cung quan locphi H6a Lec
+0.216	0.545	0.572	c khd nang Iam vife aoc lap. eding tu LGp, odng Iip co nghitp co
+0.216	0.525	0.104	thainh tyu.
+0.275	0.478	0.424	Cung quan loc phi Hoa Loc nhap cung huynh de：
+0.271	0.457	0.517	Va cong vifc hay our nghitp. cb thf dugc anh chi em va bgn be
+0.216	0.435	0.071	trg luc.
+0.275	0.412	0.286	Co hien tuong mo rong su nghitp.
+0.275	0.392	0.509	Ding tfen nho nguoi khhc gibi thifu de c6 chirc vi hoie thing
+0.216	0.368	0.052	tien.
+0.264	0.347	0.468	Su nghitp thanh cong mang tai pha din cho gin dinh.
+0.216	0.170	0.097	ben ngoai.

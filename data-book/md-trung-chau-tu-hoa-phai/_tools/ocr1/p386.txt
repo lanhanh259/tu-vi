@@ -1,0 +1,31 @@
+0.271	0.918	0.509	Cá tính cương cường, tính tình kì quái, tính khí dễ kích động.
+0.271	0.895	0.520	Thể lực tốt, chịu đựng được vất vả, hay so đo tính toán,
+0.212	0.872	0.513	không thích bị thiệt thỏi, không cam tâm để người ta lửa gạt.
+0.264	0.852	0.528	Dể bị té ngã, bị thương bất ngờ; ít mắc bệnh, nhưng một khi
+0.212	0.828	0.580	mắc bệnh thì rất khó trị khỏi. (Xin xem thêm mục liên quan trong
+0.212	0.803	0.093	chương 6)
+0.271	0.762	0.428	Cung tật ách phi Hóa Quyền nhập cung thiên di:
+0.268	0.735	0.524	Có duyên với người chung quanh, rất bận rộn, thường bôn ba
+0.212	0.715	0.115	ở bên ngoài.
+0.271	0.683	0.517	V bến ngn i giặp nhiều cạnh rệnh dắ có th phic d ben neal.
+0.219	0.650	0.335	khiến sức khỏe sa sút, co thế bị tổn hại.
+0.275	0.607	0.416	Cung tật ách phí Hóa Quyền nhập cung nô bộc:
+0.271	0.583	0.520	Có duyên với bạn bè, chọn lựa bạn bè giao du rất cấn thận, sẽ
+0.212	0.563	0.245	muốn giao du nhiều bạn bè.
+0.271	0.538	0.520	Dễ vì tinh cảm xung động mà vượt quá giới hạn tình bạn với
+0.212	0.518	0.152	người khác giói.
+0.271	0.495	0.424	Công việc hay sự nghiệp đều được bạn bè trợ lực.
+0.279	0.452	0.420	Cung tật ách phí Hóa Quyền nhập cung quan lộc:
+0.275	0.430	0.513	Là người rất có tinh thân trách nhiệm, có yêu cầu cao đối với
+0.216	0.408	0.316	công việc hay sự nghiệp, khá lao tâm.
+0.268	0.383	0.524	Mở rộng sự nghiệp quá độ hoặc làm việc quá mệt mỏi, khiến
+0.212	0.363	0.190	cơ thế bị tổn thương.
+0.275	0.318	0.442	Cung tật ách phí Hóa Quyền nhập cung điền trạch:
+0.275	0.298	0.290	Kinh doanh hoặc mở tiệm tại nhà.
+0.268	0.277	0.524	Có quyền chủ đạo ở nhà; dục vọng đối với tài phú rất mạnh;
+0.216	0.252	0.301	sẽ có tinh trạng tranh giành gia sản.
+0.208	0.220	0.584	môn để mơ nằng tính dục khóe mạnh; có thể dựa vào nghẽ chuyên
+0.283	0.162	0.420	Cung tật ách phi Hóa Quyền nhập cung phúc đức:
+0.286	0.142	0.494	Quan hệ giao tế rất tốt đẹp; thích hưởng thụ tửu sắc; sinh
+0.216	0.098	0.164	KHẨM THIÊN BI NGHI.
+0.721	0.088	0.067	• 387

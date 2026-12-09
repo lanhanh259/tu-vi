@@ -1,0 +1,34 @@
+0.275	0.920	0.520	Lúc hành hạn đến cung Hợi, ông B sẽ đối diện với văn đề tình
+0.216	0.897	0.580	cảm hôn nhân, còn lúc hành hạn của ông A đến đại vận cung Hợi, có
+0.212	0.877	0.580	thể gặp phải đào hoa hoặc có tinh cảm ở bên ngoài. Tuy cùng vấn đề
+0.216	0.853	0.580	"duyên với người khác giới", nhưng tình trạng "duyên với người|
+0.212	0.832	0.584	khác giói" của ông A có thể là li hôn, còn ông B có thể là kết hôn. Hai
+0.212	0.810	0.584	hướng đi của mệnh vận rất khác nhau, làm sao chi dùng ý tượng của |
+0.216	0.787	0.580	Thái Am mà luận giải bao quát tất cả được? Ngoài ra, còn có rất
+0.212	0.765	0.584	nhiêu trường hợp khác, lúc đến vận Thái Âm có thế họ đại phát tài
+0.212	0.743	0.580	hay thất nghiệp, mua bất động sản hay rơi vào tình cảnh khó khăn
+0.212	0.720	0.327	vẽ tài chính, hỏi vay tiên không ai cho.
+0.275	0.700	0.517	Trong Tử Vi Đấu Số, cung mệnh đồng thời còn là đại vận thứ
+0.212	0.677	0.580	nhất, lúc này mệnh tạo rất có thế đã ở vào đại vận thứ ba, thứ tư
+0.212	0.653	0.580	hoặc thậm chí là thứ năm. Giá thiết mệnh tạo mang các sao trong đại
+0.212	0.633	0.580	vận hiện tại ra để xem, vậy các sao của đại vận quan hệ thế nào với
+0.212	0.610	0.338	các sao của cung mệnh của nguyên cục?
+0.271	0.588	0.520	Các sao trong cung đại vận là thuộc về mệnh tạo, "tốt" hay
+0.216	0.565	0.576	"'xấu" nói chung đều do mệnh tạo gánh chịu hay tiếp nhận... Nhưng
+0.212	0.543	0.580	nếu mang các sao của đại vận xem là thực thế, thì chủng sẽ mất liên
+0.212	0.522	0.580	hệ với cung mệnh của nguyên cục, cho nên căn phải bò "hình phú"
+0.212	0.498	0.580	của các sao không xét đến, mà chi lấy hiện tượng "hóa khi" của nó
+0.212	0.477	0.112	làm "dung".
+0.349	0.433	0.056	CTHEN
+0.379	0.423	0.026	A ou
+0.465	0.428	0.100	NOO (TATAC
+0.227	0.362	0.048	CAN LO
+0.316	0.365	0.037	THIN
+0.755	0.365	0.030	nAU
+0.751	0.293	0.033	TUAT
+0.212	0.217	0.074	PCC DEC
+0.338	0.223	0.071	AN PHU MA
+0.472	0.223	0.074	SUN MENHE
+0.628	0.225	0.089	TI HUYNH DE
+0.509	0.205	0.067	Hie Tone
+0.483	0.155	0.045	H. 51

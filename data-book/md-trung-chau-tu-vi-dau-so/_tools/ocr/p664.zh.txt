@@ -1,0 +1,37 @@
+0.207	0.930	0.645	Bay gio ching ta hay xem them mot vidy khac,dong thoy
+0.128	0.911	0.531	nghien ciru vai quy tac vE cach quan sat cac sao.
+0.209	0.885	0.645	Hinh 270 cing la ni menh. Trong menh ban cung Vi xalu rnha
+0.127	0.863	0.727	Ja cung Dinh Ti （ticc cung Biao hiru）. Cung vi nay co Kinh Duong va
+0.129	0.839	0.727	Da La giap cung trong cung co Thien Co FHoa Ki toa thil, calj bo
+0.129	0.815	0.727	thanh cach cuc xau "Duong Da giap ki: ma Thien Co com co Ha
+0.129	0.790	0.727	Tinh dong do, cing ding dang, Di Kuu, Duong va Da La gip oung，
+0.129	0.770	0.727	tinh cimg ran, hinh khac cing vi vay ma manh them. Mo menh ban
+0.129	0.746	0.729	ra, truoc tien nen tim ra cung vi xau nhat hoac tot nhat, la guy lie］
+0.129	0.722	0.302	cia phep quan sat cac sao.
+0.211	0.698	0.647	Co ba cung vi bi cung Dinh Ti gay anh huong, do la Tan Diu.
+0.129	0.676	0.731	Quy Hoi, At Siru. Trong so do cung Tan Dau la xau nhat, boi vimo
+0.129	0.654	0.733	dong thai turong hoi voi Linh Tinh cia cung At Sinu, tizc bi hai seo
+0.129	0.629	0.700	Hba Tinh, Linh Tinh cing chieu xa theo kieu "Song phi ha diep"
+0.209	0.604	0.649	Cung Tan Dau la cung menh cua dai han tir 34 den 43 tuoi
+0.127	0.579	0.733	Sau khi tim ra cung vi xau nhat hoac tot nhat, tiep den phai tim na
+0.125	0.555	0.736	"tam phurong" ma no bi anh hurong, tic vi bi ching anh huong n
+0.127	0.533	0.735	bien thanh cung xau hay bieh thanh cung tot, day la guy tic 2cin
+0.127	0.507	0.261	phep quan sat cac sao.
+0.211	0.484	0.651	Do cung menh cia dai han co khuyet diem, vi vay can phai
+0.129	0.460	0.733	tiep tuc tim ra cung vi nao xau hon trong dai han. Ching ta c ttie
+0.127	0.435	0.733	Iuru y cung Binh Thin, trong cung nguyan cuc co That Sat va Dil
+0.127	0.411	0.735	toa thi; lic vao dai han Tan Dau, Da La cia nguyen cuc hrong xug
+0.127	0.387	0.737	voi Lrru Da cia dai han a cung Than, do do tinh cimng rin, hinh khik
+0.127	0.362	0.735	durgc phat dong: hon nira con doi cing voi Luru Durong Cia dai hano
+0.123	0.339	0.741	cung Tuat, tinh cimg ran, hinh khac cang manh tham. Cung Bioh
+0.127	0.315	0.735	Thin la cung tat ach aia dai han Tan Dau, cho nen ching ta Cin hnuy
+0.127	0.289	0.731	xem trong han co van xau gi vE phurong dien cung tat ach hay khing
+0.207	0.266	0.654	Sau khi tim ra van han tot xau, ching ta lai tim cung v i
+0.125	0.244	0.739	xalt cia van han nay, de guyet dinh van han nay tst the nio,xw
+0.125	0.218	0.501	nao, la quy tic3 cia phtp quan sat cac sao.
+0.207	0.193	0.655	Den day, ching ta quay trd Lai cung Dinh Ti cia nguyen.oy
+0.123	0.170	0.737	duoc xem la xiu nhat, cung vinay la cung menh cia Inunisen lte
+0.123	0.148	0.739	Tuat, co "Liem Trinh, Thien Phi" va Thien Hinh dong d3. lpi coLe
+0.124	0.123	0.735	Drong ctla dai han va Lunu Da ctia hinu nien bay vao. Ha lev t
+0.124	0.100	0.741	nay chia ra cing hoi chuieu vo Knhn Dovong va Da La ca mfet e
+0.125	0.056	0.250	KHAM THIEN GIAM BI CAP

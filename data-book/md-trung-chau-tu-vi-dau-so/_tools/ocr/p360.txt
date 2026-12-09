@@ -1,0 +1,36 @@
+0.300	0.932	0.258	3.3.10. Cung điển trạch
+0.302	0.890	0.565	Trong Từ Vi Đầu Số, "cung điền trạch" có hai ý nghĩa.
+0.304	0.867	0.603	Một là, quan sát các sao ở cung điền trạch của nguyên cự a
+0.224	0.844	0.676	thể biết được vận thế địa sản của cuộc đời mệnh tạo nhu cha ma
+0.226	0.819	0.682	để lại địa sản không, sau khi thửa kế di sản có phả tan, thát ba
+0.228	0.797	0.680	không, Và vận thể mua thêm nhà cứa đất đai của mệnh tạo như th
+0.228	0.770	0.053	nào?
+0.306	0.753	0.605	Hai là, quan sát các sao ở cung điên trạch của lưu niền hạc,
+0.228	0.729	0.682	đại hạn, có thế biết được năm (hoặc đại hạn) nào có thế mua tha
+0.228	0.709	0.476	nhà cửa đất đai không, có dời chỗ ở không.
+0.308	0.684	0.607	Hai điểm vừa thuật ở trên, là ý nghĩa phô biên của "rung
+0.228	0.659	0.128	điền trạch",
+0.343	0.661	0.485	", cũng tức là nội dung mà tiết này giới thiệu.
+0.310	0.637	0.606	Ngoài ra, "cung điền trạch" còn có thể dùng để trợ giúp lua
+0.228	0.613	0.688	đoán vận gia trạch của lưu niên. Lúc này, liên quan đến tính chất cu
+0.228	0.589	0.688	tổ hợp các sao ở cung điển trạch, có thể tham khảo thêm ở tiết Ti
+0.230	0.568	0.688	chất cơ bản của các sao" và tiết "Tính chất các sao ở 12 cung" trg
+0.230	0.543	0.688	chương 3 này. Trong tiết này chúng tôi bổ sung một số tư liệu chua
+0.230	0.518	0.230	được để cập ở trước.
+0.310	0.475	0.107	(1) Từ Vi
+0.310	0.448	0.610	Từ Vi nhập cung điền trạch, thông thường chủ vé có thưa v
+0.230	0.425	0.690	địa sản, và bản thân mệnh tạo có mua thêm địa sản. Ua nhất la tặ,
+0.232	0.401	0.688	Lộc Tồn hoặc Hóa Lộc hội chiếu, chủ về mua thêm nhà cưa đát da
+0.232	0.379	0.690	Vì vậy lúc cung điển trạch của đại hạn hoặc lưu niên gặp Tư Ví ta
+0.230	0.354	0.692	thủ, có Lưu Lộc hoặc Lưu Hóa Lộc đồng độ hoặc hội chiếu, cn%
+0.230	0.331	0.692	luận đoán sơ bộ là mệnh tạo có thể mua thêm nhà cửa đát đai tray
+0.232	0.307	0.692	đại hạn hoặc lưu niên này. Có thể tham khảo thêm vận trinh c
+0.232	0.285	0.694	cung tài bạch để quyết định. Đây là ví dụ về phương pháp luận don
+0.232	0.260	0.693	phối hợp giữa thiên bàn và nhân bàn, các trường hợp khác cu h,
+0.230	0.237	0.121	mà suy ra.
+0.310	0.214	0.618	Từ Vi ở cung điền trạch gặp Hóa Quyền hoặc Hóa Khoa, ma
+0.232	0.190	0.696	không gặp sao lộc, thì không chủ về mua thêm nhà cửa dát da: vr
+0.232	0.166	0.694	chi chủ về có thừa kế địa sản. Vì vậy, lúc cung diễn trạch của li
+0.232	0.143	0.694	niên gặp Từ Vi có "Lưu Hóa Quyến" hoặc "Lưu Hóa Khoa" nưn
+0.232	0.122	0.696	hội, càng cần phải đống thời xem xét tinh hình cát hung của cóc tại
+0.231	0.077	0.245	KHÂM THIÊN GIÁM BÍ CÁP

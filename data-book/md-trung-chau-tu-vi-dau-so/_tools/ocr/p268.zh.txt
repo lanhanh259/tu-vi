@@ -1,0 +1,36 @@
+0.219	0.933	0.619	That Sat doc toa d hai cung Dain hoac Ihan, chu ve thurong
+0.145	0.912	0.693	ket hon muon, truoc hon nhan thi mat loan vi nhieu dio hoa. Nam
+0.147	0.889	0.691	menh chi ve co nhi phong hon minh nam tuoi tro len; nir menih men
+0.145	0.866	0.693	lay chong Ion hon minh nam den muori huoi. Con chu ve nguoi phen
+0.146	0.839	0.220	ngau ban ron, viat va.
+0.222	0.825	0.618	That Sat dic toa 0 hai cung Thin hoac Tuat, La "Thin La. Di
+0.147	0.801	0.693	Vong". chi vE khong hoa hop, thieu hanh phic; truoc hin rhin os
+0.147	0.780	0.695	song gib, traic tro. Khong gap sat tinh thi chi vEi ngutri phoi nghu os ki
+0.147	0.757	0.693	nang chuyen mon, nhat la nen theo nginh y durgc; BAp sat tinh hi ra
+0.147	0.735	0.676	gia nhap quan doi hay canh sat. Bap Liem Trinh Hoa Ki thi cang hop.
+0.222	0.690	0.152	（14） Pha Quan
+0.222	0.670	0.620	Nam menh chi ve khac vo, hoac chia li roi Laiy nguvori khic
+0.148	0.648	0.698	nen ket hon muon: thurong gap nhieu song gio,rrakc tro. gain mheui
+0.150	0.626	0.690	ma xa nhau nhieu, so thich khong hop nhau, de vi gian hon ma dha
+0.148	0.600	0.347	li, trong han cat thi co the tai hop.
+0.224	0.580	0.616	Gap luc cat tinh thi tinh cam thieu thi vi. hoac chi ve vg hon
+0.148	0.558	0.692	Ion tuoi hon chong, hoic o chung ma khang co nghi le chinh Lhir.
+0.148	0.536	0.692	hay sau ket hon thi d hai noi. Co Vi Khic dong d6, chii vE sinh li, co
+0.150	0.514	0.690	them Hoa Ki thi chi vE ngutri phoi ngiu bi nan tai tat benh. Co Litm
+0.150	0.492	0.692	Trinh dong d6, nen dE phong c6 tinh nhan ben ngoai. Co Tir Vi dig
+0.150	0.471	0.694	do thi nen Lay nguoi Ion tuai. Neu gap Loc Ton, Hia Loc, trai l et
+0.148	0.448	0.692	chi vE bat loi cho gia dinh, nam menh thi vo che ngv chong, mia
+0.150	0.427	0.517	menh thi chong co tnh gia tromg wa chi phdi vo.
+0.222	0.404	0.618	Fha Quan dfc toa d hai cung Ti hoac Ngo, chi vE ngueti phd
+0.148	0.383	0.695	ngau tinh arong vo doat quyin choing. Pha Quan Hoa Quyin thiw
+0.148	0.363	0.279	chong tuoi tac ngang nhau.
+0.222	0.340	0.618	Fha Quan doc tpa d hai cung Dain hoac Than, nir menh dhui we
+0.150	0.318	0.690	truoc han nhan hiy bo h6n uixs, hosc yeu nguti da co vo. con chaia we
+0.147	0.299	0.691	nguti phai ngau ban ron, vat va. Nam menh co the lay dupc vo htn
+0.147	0.275	0.691	thuc. Nhung bat ke nam menh hay nir menh, deu chu ve vg dirs
+0.147	0.256	0.311	8Sn nhau it ma xa nhau nhieu.
+0.221	0.231	0.615	Pha Quan dfc toa d hai cung Thin hoac Tuat, vo tinh owny
+0.147	0.210	0.689	suong. Neu cunB menh hoic ban cung Bip saoki khdng Ta Fe
+0.147	0.189	0.691	Hinu Bac thi d& chia l; ni menh nen giup chang vE su nghitp，. pe
+0.147	0.170	0.470	hop vti chong ganh vac trach nhiem gia dinh.
+0.147	0.135	0.223	IOAAN THIEN GIAM BI CAP

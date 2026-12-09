@@ -1,0 +1,59 @@
+0.112	0.934	0.658	- Thir hai gai sinh saim Oary. Car Mian Haa Quyên dua
+0.036	0.910	0.728	Lộc Tấn o đối cung vày chiểu cùng là đgog cach. (Kem hum ; 1
+0.113	0.887	0.659	- Thứ ba, ngời sinh nm Đánh Cợ Mâm va Lặc Tên đòng &
+0.041	0.862	0.729	hoặc vậy chiếu, Thiên Co Hoa Khoa ở đỗi cung vấng chiếu, la trang
+0.042	0.836	0.229	cách. (Nem hình 120)
+0.115	0.817	0.657	- Thir tae, againi sinth naim Ki, chi despc Cr Mim wà Lák Ter
+0.040	0.792	0.599	đãng độ hoặc vây chiếu, là trang cách. (Xem hinh 121)
+0.045	0.744	0.084	HUYNH DE
+0.205	0.747	0.018	TI
+0.236	0.748	0.049	MENH
+0.567	0.751	0.039	MILA
+0.618	0.752	0.078	PENC WDC
+0.045	0.731	0.109	Libe Trak hớn
+0.234	0.735	0.060	Car Min
+0.431	0.739	0.119	Malle Tefnag sete
+0.045	0.719	0.107	Them Leng hin
+0.234	0.722	0.055	Làc Tón
+0.622	0.724	0.131	l Lang t f
+0.045	0.674	0.072	PHI THẺ
+0.181	0.676	0.039	THTA
+0.234	0.674	0.070	Vi dụ 4:
+0.743	0.677	0.021	Bal
+0.045	0.663	0.094	Thái Âm nhor
+0.234	0.658	0.267	Nguòn sinh năm ki là trung cáct
+0.047	0.603	0.051	TI NC
+0.185	0.605	0.043	MÀO
+0.047	0.589	0.103	Tlin Phai nah
+0.045	0.533	0.080	TẢI ĐẠCM
+0.183	0.533	0.123	DAN | TẠT ACH
+0.374	0.533	0.043	SUL
+0.427	0.533	0.076	nain Bu
+0.589	0.533	0.023	TI
+0.622	0.534	0.068	OMAN-UIR
+0.234	0.520	0.076	Sar Vi maats
+0.425	0.520	0.097	Philo Co mai
+0.234	0.507	0.111	Phoi Quan wone
+0.382	0.456	0.076	H. 121
+0.049	0.414	0.080	SaRI BE
+0.199	0.414	0.023	TI
+0.043	0.402	0.109	Lim Seish ddo
+0.232	0.400	0.111	Ger fle wng
+0.049	0.389	0.105	Than Lang dde
+0.232	0.388	0.080	Kad Deey
+0.057	0.345	0.047	SL 19
+0.179	0.344	0.051	THEN
+0.057	0.335	0.068	bali den ah
+0.232	0.340	0.072	Vi dụ 5.
+0.229	0.323	0.268	Nguhi sanh naim Binsh là tua cach
+0.045	0.278	0.051	TE'NG
+0.185	0.275	0.037	NÃO
+0.045	0.264	0.099	Pillo Phi time
+0.043	0.209	0.076	Tal Bech
+0.181	0.206	0.035	Detde
+0.218	0.204	0.082	(TẠT d0
+0.372	0.199	0.035	BLRL:
+0.228	0.191	0.074	Tir Wr wad
+0.429	0.185	0.136	Mece ade oad
+0.374	0.124	0.074	H. 122
+0.177	0.079	0.097	sn ní Cha

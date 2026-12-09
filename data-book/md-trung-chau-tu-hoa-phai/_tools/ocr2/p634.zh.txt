@@ -1,0 +1,34 @@
+0.310	0.919	0.385	nay xuat hien o cung dien trach la ngim bdo minh tao c6 the la dai
+0.308	0.899	0.387	dia chi, bat ding sin durbi ten cia ho se rat lin, co the tinh don vi
+0.308	0.877	0.387	bing mlu. Ve cich vin dung bit ding sin, minh tao la ngubi lsy
+0.310	0.855	0.385	chi "nhln" lamn phuong chim, tih toin ki roi moi hanh ding, trong
+0.308	0.833	0.387	tinh chat bdo thii co kem thf cong, do d6 nguti co Thien Phi d cung
+0.308	0.811	0.387	difn trach co kha nang tin hinh diu tur vE dst dai. Thien Phi con
+0.308	0.790	0.387	hurong tnung cho sur ving ving nhung khing bi ding, vi du ngay ca
+0.308	0.769	0.387	iuc duing dit ho cing se Lim tram dimg xe de kitim chit tifn. Vi luc
+0.308	0.747	0.387	thic diy cia Thien Phi rit manh, nhumng te do hoi chim, do d6 vel
+0.308	0.726	0.387	mua bin dit dai se khing giing cic nihi diu tur thj truing rha dat
+0.308	0.704	0.387	thong thuong Ih bat dong sin dubi tin cia ho mft ndm qua tay vii
+0.308	0.684	0.387	Lin, ma liu lau moi ban ra mot ISn, nhumg mbi Lin deu kitim loi mot
+0.308	0.660	0.362	so tlEn Ion, co thE coi ho la ngvos kitn tri va co tim nhin dfc dso.
+0.349	0.620	0.346	Cung difn trach c6 chinh tinh d6ng cung voi Ta Phu holc
+0.308	0.598	0.056	Hiru Bat
+0.349	0.574	0.346	Trong TU Vi Diu St, te dung cin chc sao phis tro lh phu
+0.308	0.552	0.387	trich phin phu o dudi. Tring hop cung dien trach cia ban xuat
+0.308	0.530	0.385	hitn mot trong Fai sao Ta Phu hay Hiru Bot. thi xin chdc ming ban，
+0.308	0.508	0.387	d6 la ngim bdo bit ding stn cis ban se co hai chi tro len, cin gih tri
+0.308	0.488	0.385	nha Iom hay nho, s6t hay xliu, thi phli xem chinh tinh de lujn gidt
+0.308	0.465	0.385	Thong thuring nitu chc soo trons cung co ding ning. co tinh bitin
+0.308	0.443	0.385	ding thay doi, vi du niu Phi Quln, Thit Sit, w.v.. thi bat ding sin
+0.308	0.423	0.385	cin ban c6 the hay bitin ding, duong nhiin cing co thE cho thue batl
+0.308	0.401	0.385	ding sin de kieim chit tien, nihit l Hin Bjt phin nihieu la chi ve bal
+0.308	0.379	0.385	ding sin o gin noi cu tri, lh nhi Ien kE hay logi nha nho. Ngubi co
+0.308	0.355	0.385	cich cuc nay di khong phai l trim bat ding sin mit phuong
+0.308	0.335	0.208	nhurng cing thufe vio hing ding kE.
+0.349	0.293	0.346	Cung difn trach c hai sao trd nen trong s6 Ti Phu, Hiu
+0.308	0.269	0.159	Bit Vin Xuong, Vin Khic
+0.349	0.247	0.344	Trin da ndi chinh tinh mi ding cung voi Ta Phu hay Hiru Bat
+0.308	0.226	0.385	thi se hai nhi tro Jen, tnuing hop cung difn trach cia ban xuat hifn
+0.308	0.202	0.385	ca Ta Phu Jsn Hiru Bat, hokc la Ta Phu va Vin Xuong, Hiru Bat va
+0.308	0.184	0.385	Vin Khic, hay Vin Xuong va Vin Khic ding cung, la chi vE bat
+0.308	0.160	0.385	dong sin dudi ten ciia ben se nhitu hon ba cail Nhung neiu thieu

@@ -1,0 +1,29 @@
+0.275	0.918	0.513	Cung phu thẻ của đại vận hay lưu niên phí Hóa Kị nhập cung
+0.212	0.898	0.494	tật ách của nguyên cục, dù cải vã lớn vẫn không thể li hôn.
+0.271	0.855	0.435	(3) Cung phu thê phí Hóa Kị nhập cung phụ mẫu:
+0.275	0.832	0.509	Hóa Kị nhập cung phụ mẫu, vì xung cung tật ách, nên vợ
+0.219	0.810	0.565	hồng găn nhau ít mà xa nhau nhiều; vì "Kị xung" là vô duyên, xung)
+0.212	0.787	0.576	cung tật ách, chủ về tình hình tụ tán. Nếu xung cung mệnh thì chủ về
+0.216	0.765	0.494	vấn đề cá tính, tức là cá tính của hai người không hợp nhau.
+0.268	0.743	0.517	Nếu cung phu thê của đại vận hay lưu niên phí Hóa Kị xung
+0.212	0.720	0.576	cung tật ách của nguyên cục, trong đại vận này hay trong năm này.
+0.212	0.698	0.312	nếu vợ chồng cãi vã thì có thể li hôn.
+0.275	0.543	0.509	Nếu cung mệnh phi Hón Lộc nhập cung huynh đệ, chủ vớ
+0.219	0.522	0.565	thân thiết với anh em. Nhưng vẫn phải xem nó phí Hóa Kị nhập
+0.216	0.498	0.509	cung nảo, vì Lộc phải phân biệt là "Lộc nhập" hay "Lộc xuất".
+0.271	0.477	0.513	Nếu Lộc xuất, chủ vẽ tiên bọc xuất ra; nếu Lộc nhập, chủ vẽ
+0.216	0.455	0.126	kiếm tiền vào.
+0.275	0.408	0.394	(5) Cung mệnh phi Hóa Kị nhập cung phu thê:
+0.275	0.388	0.509	Chủ về "mắc nợ" người phối ngẫu, vì người phối ngẫu mà
+0.216	0.367	0.569	vất và, bị họ hiếp đáp, xem thường. Do Hóa Kị chủ về "dính vào".
+0.212	0.343	0.576	cho nên đối với người phối ngẫu chuyện gi mệnh tạo cũng phải lo
+0.216	0.320	0.572	liệu, như ăn uống, y phục, kiếu tóc, v.v... mẫu người này nhất định
+0.212	0.298	0.338	sẽ có người phối ngẫu đến để "đòi nọ".
+0.268	0.255	0.520	(6) Cung mệnh phí Hóa Kị nhập cung phu thê, cung phu thê
+0.216	0.233	0.126	lại tự Hóa Kị: |
+0.279	0.210	0.502	Cung mệnh phí Hóa Kị nhập cung phu thê, cung phu thê lại
+0.223	0.188	0.558	ự Hóa Kị, biếu thị mệnh tạo "dính vào" người phối ngẫu, rất yêu họ
+0.216	0.165	0.572	nhưng do đối tượng tự Hóa Kị, nên họ không thích đợi ở nhà, nếu
+0.216	0.145	0.572	mệnh tạo rãy rà thì họ chẳng lí gì đến mệnh tạo mà bỏ đi; vợ chồng
+0.216	0.095	0.030	626
+0.491	0.100	0.294	TRUNG CHÂU TÍ VỊ ĐÁU SỐ - TẾ HÒA PHẢI

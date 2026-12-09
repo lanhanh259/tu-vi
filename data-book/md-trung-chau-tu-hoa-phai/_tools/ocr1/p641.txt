@@ -1,0 +1,37 @@
+0.216	0.922	0.115	đẽ luận đoán.
+0.271	0.900	0.517	Giá thiết muốn biết tài vận và tỉnh hinh quản lí tiên bạc của
+0.212	0.878	0.576	một người, thì cần phải dùng "phi cung hóa tượng" của cung vị
+0.216	0.855	0.572	quan lộc (tức cung mệnh) của cung tài bạch làm điểm quy chiếu, xem
+0.212	0.833	0.416	tứ hóa [can cung) rơi vào cung nào để luận đoán.
+0.271	0.812	0.520	Muốn biết tình hình vốn liếng tiên bạc, thì phải dùng "phi
+0.216	0.788	0.576	cung hóa tượng" của cung vị tải bạch (tức cung quan lộc) của cung
+0.212	0.767	0.580	tải bạch làm điểm quy chiếu, xem tử hóa roi vào cung nào để luận
+0.216	0.745	0.059	đoán.
+0.286	0.722	0.138	2) Cung quan lộc
+0.286	0.702	0.487	luốn biết cách cục sự nghiệp của mệnh tạo tốt hay xấu, tỉ
+0.216	0.678	0.572	phải lấy cung quan lộc của nguyên cục lập thái cực, rồi phối hợp với
+0.216	0.657	0.572	hóa tượng của "cung chức hoán vị" xem tứ hóa [can cung] roi vào
+0.216	0.635	0.368	cung nào, thùy tượng thế nào để luận đoán.
+0.275	0.612	0.509	Muốn biết năng lực làm việc của mệnh tạo, hoàn cảnh hữu
+0.219	0.592	0.569	hình và bối cảnh vô hình của sự nghiệp ưu hay liệt, thì phải dùng
+0.216	0.570	0.572	cung quan lộc tự làm thế và dụng. lấy tứ hóa [can cung) của nó làm
+0.216	0.545	0.576	điếm quy chiếu, xem tử hóa [can cung) rơi vào cung vị nào của cung
+0.216	0.525	0.197	quan lộc để luận đoán.
+0.268	0.503	0.524	Nếu muốn biết tinh trọng qua lại giữa mệnh tạo với đông sự
+0.216	0.478	0.576	hoặc giữa mệnh tạo với ngân hàng thì phải dùng tứ hóa [can cung]|
+0.216	0.457	0.576	của cùng vị huynh độ (tức cung điên trạch) của cung quan lộc làm
+0.216	0.437	0.576	điểm quy chiếu, xem tứ hóa [can cung) của nó rơi vào cung vị nào để
+0.216	0.412	0.576	luận đoán, vì cung vị huynh đệ của cung quan lộc là sự nghiệp của
+0.215	0.392	0.134	người hợp tác.
+0.279	0.347	0.502	Kế đến, nguyên tắc phi hóa của "tứ hóa phi cung". Đấu Số
+0.223	0.325	0.558	thấn mạnh sự biến hóa của "Dịch", Dịch là âm dương vậy. dương
+0.216	0.303	0.245	chủ vẽ động âm chủ về tĩnh.
+0.271	0.280	0.517	Lấy "tứ hóa phi cung" để nói, nếu cung A là cung phát xạ.
+0.219	0.258	0.565	phi hóa tượng đến cung B, gọi là "giao dịch". Đối với cung A, tượng
+0.219	0.237	0.565	"giao dịch" này gọi là "hóa xuất"; đối với cung B, tượng "giao dich"
+0.216	0.215	0.572	này gọi là "hóa nhập". Nếu tượng "giao dịch" là Lộc, Quyền, Khoa,
+0.219	0.192	0.565	phi đến cung B mà gây ảnh hưởng tới đổi cung (cung C) thì gọi là
+0.223	0.172	0.561	'chiếu". Nếu tượng "giao dịch" là Kị, phi đến cung B mà gây ảnh
+0.216	0.148	0.390	hưởng tới đối cung (cung C) thì gọi là "xung".|
+0.216	0.098	0.033	642
+0.491	0.105	0.294	TRUNG CHÂU TINI ĐẢI SỐ- TẾ HÒA PHÁI

@@ -1,0 +1,33 @@
+0.482	0.914	0.077	NCO MEN TRACM
+0.662	0.914	0.028	Tuis
+0.308	0.848	0.028	SCNW
+0.379	0.847	0.021	TON
+0.436	0.803	0.131	TU VL, THIEN TUONG
+0.408	0.785	0.185	'THO MENH TAI CUNG THIN
+0.669	0.781	0.023	TUAT
+0.377	0.704	0.077	『聯
+0.487	0.650	0.031	H.23
+0.349	0.606	0.277	•Ti Vi, Thit Sit" tha mtnh o cung Ti holc Hoi：
+0.349	0.584	0.346	That Sst la dei tuong cia dE tinh Ti Vi, l dai tubng tit phii
+0.308	0.562	0.387	c ding c6 muu, nguoi xua thubng nbi "mde tubng thinh cong van
+0.308	0.540	0.387	xuong kho”（一將功成萬骨拉mhlt tubng cng thish oom clt kd）， Lic
+0.308	0.517	0.387	*Ti Vi. That Sar dong cung, van Lly Ti Vi lam chi dgo, Thit Sur
+0.308	0.497	0.385	pho vua ma tao thc, cing gidng nhur di theo holng dE ngv gis thir
+0.305	0.476	0.390	chinh thi phai la moe vi tuing thi duong thE. Cho nen nguol "Tir Vi.
+0.367	0.455	0.328	thi minh ph.iin nhifu c6 tinh cich kitn cubmg, c6 tic
+0.308	0.431	0.385	phong rit qud quyet: tuy hoi phich l6i, thich ra oai va chi quan，
+0.308	0.411	0.326	nhung thuing thuing van c the hinh ding aing hurdng.
+0.349	0.387	0.344	Vi That Sat thube kim, Tir Vi thafe th5 sinh dugc That Sal
+0.308	0.367	0.387	kim, mlu ngubi nay thubng thuing dfu c6 bifu hitn nang hurc kha
+0.308	0.345	0.385	vot, c6 hing tam traing chi, ai cing bilt. NEu dupe che sao Ti Phu，
+0.308	0.322	0.387	Hin Bat, Van Xuong, Vin Khikc, hokc Lic Tin tro luc, sie nhur col
+0.308	0.301	0.387	nhan noil Tir Vi, That Sat ma ndmn quytn, Iai bitn thinh diem Jan"
+0.305	0.279	0.390	（紫微七設化理，反做換祥 Tir Vi Thil Stt hod quyein, phim uf trinh
+0.308	0.258	0.387	tuing） y noi Tir Vico di sic manh de kifm che tinh cuong ding cia
+0.308	0.234	0.387	That Sat thi no se thanh tuong tai pho ta, hokc y noi bin thin Tie Vil
+0.310	0.214	0.382	c6 di binh Iuc de That Stt vin dung, nhur vay mot "hoa sat lam
+0.310	0.192	0.379	quyen" （bitin sft khi thanh quyen iuyc）， Lam cho Tir Vi co titng ian
+0.308	0.172	0.387	vang dbi. Neu gip Dia Khing, Dia Kitip, thi nhu o6 nhan nbi "Tir Vi.
+0.310	0.150	0.382	That Sat them Khong Vong la c6 hu danh rhd cha 6ng"
+0.308	0.111	0.023	372
+0.497	0.116	0.197	TRI NG CHiU TO MT BAE SO-TU ROA PHAI

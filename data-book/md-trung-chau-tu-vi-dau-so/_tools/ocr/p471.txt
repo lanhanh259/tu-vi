@@ -1,0 +1,54 @@
+0.224	0.940	0.101	Pluen am:
+0.224	0.916	0.337	Nih chũng tinh diệ trị khởng nong,
+0.221	0.895	0.322	Ăn tuể trong trưng kim họt sương
+0.222	0.876	0.279	Bất thì quá phùng tu ki duờng
+0.222	0.854	0.320	Thes hương hiến khue tác đúng sàng
+0.222	0.834	0.117	Dich nghia:
+0.220	0.812	0.337	Mệnh cung tinh diệu cháng có gi
+0.220	0.790	0.359	Thuo nhỏ trùng trùng đủ họa ương
+0.220	0.769	0.370	Không làm con nuôi của ngươi khác.
+0.220	0.747	0.290	Thi cũng làm rẽ ở tha hương
+0.324	0.708	0.076	CHAO BET
+0.454	0.709	0.037	NGO
+0.511	0.709	0.051	HELS BI
+0.630	0.709	0.035	MUI
+0.671	0.710	0.070	TAT ACH
+0.797	0.712	0.041	THAN
+0.329	0.696	0.107	Phane Leag nomg
+0.505	0.697	0.092	Philo Bing hoa
+0.671	0.698	0.088	VG Krie binn
+0.499	0.685	0.078	Cạ Milo hein
+0.674	0.687	0.115	Thiêe Tedng niên
+0.281	0.642	0.031	THIN
+0.324	0.640	0.224	Mộc vi dụ mệnh vô chinh diện
+0.671	0.643	0.074	TÀI BACH
+0.801	0.643	0.035	DAL
+0.152	0.629	0.064	Bl Ps
+0.674	0.632	0.109	Thei Borng nhan
+0.152	0.618	0.027	Lila
+0.181	0.618	0.037	Tael
+0.671	0.620	0.113	Thiên Lanng hien
+0.152	0.576	0.035	PREN
+0.671	0.578	0.053	TỪ NỮ
+0.795	0.578	0.047	TUAT
+0.674	0.566	0.088	Th Sảa mớn
+0.279	0.505	0.086	DÀN NỆN
+0.649	0.505	0.086	TI PER TH
+0.324	0.494	0.086	- - 0
+0.515	0.495	0.033	- 86 a
+0.680	0.493	0.076	Thilo Co bins
+0.456	0.435	0.074	H. 128
+0.222	0.395	0.624	Liên quan đến cách cục này, bản khắc đòi Minh ở Phúc Kiến
+0.148	0.373	0.053	riet
+0.195	0.372	0.168	"Miệnh không
+0.359	0.372	0.487	có chinh tinh, phin tinh túng tinh là nó
+0.142	0.347	0.706	(*48 kE1711*e hix wjn cong uå chinh tinh phie rish tisng
+0.144	0.327	0.704	(nh thi dã) nhang bin chúp tay đbi Ngoryên lại phác khảng có hai sao
+0.146	0.307	0.700	chinh tinh của Nam Bkc Dấu (*.i4*= + 4 1 k só Nam Bắc nhị đếu
+0.146	0.283	0.671	doanh tok di) Lòi phê niny khỏng nhắc đin "phia tinh" và "trùng tinh".
+0.218	0.263	0.628	Seo gọi là "phia tinh"? Đây là chỉ Hòa Tinh và Linh Tinh Còn
+0.144	0.241	0.705	tại sao gọi là "táng tinh"? Vương Đinh Chi không biết lí do, ảng nghi
+0.144	0.219	0.620	det này có thet do in sai lir cair "tiang tind" 1d. Il (sao đỗ theo).
+0.218	0.198	0.630	Có nhớm luận mệnh số, có thuyết "mánh khúng có chinh difu là
+0.148	0.177	0.698	apati bua hg lim con thaia tur ciaa rgadi lobár" (9 % a 4l, = 44 1 mepsh
+0.490	0.143	0.354	BONG CHẢN TÍ VI BẢU SỐ - TANG ĐỌP PHÁI

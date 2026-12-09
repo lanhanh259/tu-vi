@@ -1,0 +1,38 @@
+0.212	0.920	0.580	pham, co vay moi sinh ra hien tugng menh van ca biet phi hop voi
+0.216	0.898	0.572	timg ngubi. NEu ngay ci nhing y tuong co ban cia hien tugng tu
+0.216	0.877	0.576	hoa ma ching ta cing khong nam vimg, thi rat kh6 tham nhip vao
+0.212	0.853	0.316	nhimng noi dung li luan khac sau hon.
+0.271	0.833	0.520	Lic Iusn doin menh van, cic ban can phai xem xet ki menh
+0.212	0.810	0.584	bin nguyan cuc （thien ban）， dai van ban （dia ban）， va luu nien ban
+0.212	0.787	0.584	（nhan ban）. Trudc tien chiing ta khoan ban t6i hifn tuong cung cua
+0.212	0.765	0.580	dai vin ban phi xuat phi nhap ti hon; ma can biet rang, ket cau cia
+0.212	0.742	0.584	menh ban nguyen cuc la nguyin nhan giy ra cung tu hoa, vi vay se
+0.212	0.718	0.580	c hifn tuong nhat dinh xay ra. Ltic minh ban chuyfin dong, ve
+0.212	0.697	0.580	nguyen tac, se xust hien dai vin ban lsy 10 nim lam tieu chuan, co
+0.212	0.675	0.580	the lic hinh han din doi vin A, hifn tugng cung nio d6 tu hoa se
+0.212	0.653	0.584	khong tao thinh sire anh hudmg doi voi dai vin bin, nhung lGc din
+0.212	0.630	0.584	dai vin B, rit co the vi can cung dai van B phi tir hoa mi khoi dong
+0.212	0.608	0.584	hien tuong tur hoa. 1.aan nay, tit nhien phai tim hifu anh huong cia
+0.212	0.587	0.580	hien tuong tu hoa niy doi voi menh ban nguyen cuc, vh sire anh
+0.212	0.565	0.580	huing niy se khutch tan din dal van ban nhur the nho, do chinh la
+0.212	0.543	0.401	tieu dich nghifn ciu chi yfu cia Tir Vi Dlu S6.
+0.271	0.520	0.524	Liic d menh ban nguyin cuc Ia cung no boc, o doi vin bin thi
+0.212	0.498	0.580	bithn thinh cung tai bach cia dal van, vt menh li, ching ta cin phii
+0.212	0.475	0.584	tim hicu moi len quan gita cung no boe tu hda vol cung tai bach cia
+0.212	0.453	0.580	dai vin. Dd co the la, trong dai van nay vifc kitim tien muu sinh
+0.208	0.432	0.584	tuong quan mat thist voi "phiim chae cia than hiru va thai d0 giao
+0.208	0.408	0.587	du ban be. Day Ia mot trong ba phuong phap phan tich minh vin：
+0.208	0.385	0.584	thuc ra, hai phuong phip khsc cang deu phai truy ctnu cho diin ngon
+0.208	0.362	0.587	nginh hien tuong tu hda d menh ban nguyin cuc, cho nen ching toi
+0.212	0.342	0.420	luon nhiin manh tinh quan trong cia cung tuhoa.
+0.268	0.318	0.528	Durbi day la cic y tugng co bin cia cung no boc tu H6a
+0.212	0.297	0.071	Quyin：
+0.268	0.273	0.524	（1） Truing hop Hoa Quyin ［nim sinh］ o cung no boc la y
+0.208	0.252	0.584	tugng: co nhfeu ban be, ma ban be con co the manh, phin nhieu la
+0.208	0.228	0.587	nguoi co st hoc chuyin tinh; cang co y tuong: thuing hay thay doi
+0.208	0.208	0.587	ban be. Con lic cung n6 bic tu Hda Quyin, la y tuong: lic khong
+0.208	0.185	0.587	binh thurong, nhat la khsi lien can din vin de loi ich, bieu hien cia
+0.208	0.162	0.587	ban be la hur truong thanh the, se co tinh trang do xet, rinh rap co hoi
+0.208	0.140	0.584	tranh quyien doat loi: hoijc la nhiet tinh chi dong chi vitn, giup do.
+0.208	0.092	0.033	536
+0.491	0.098	0.301	TRENG CHAUITU NI DAL SO -TIC HOA PHLAI

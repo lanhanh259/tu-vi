@@ -1,0 +1,31 @@
+0.308	0.919	0.387	sinbh］ o cung tir nie tii khic, diy la quan he nam nir chi trong thci
+0.305	0.899	0.390	gian ngin, tic la, thoi gian giso du ngin hom tning hop H6a Loc
+0.308	0.877	0.385	［nam sinhl, dos fupng giao du thuong hay thay Gol, tieu tien co nhieu
+0.305	0.857	0.195	co it, nhumng cing thanh thoi quen.
+0.349	0.810	0.138	Hoa Khoa d cung ti ni：
+0.349	0.790	0.346	Cich tieu tien trong chuyfn giao du voi nguis kinac gioi cua
+0.308	0.766	0.385	Hoa Khoa Inam sinh） ki co li tinh, khing xung ding niu Houl
+0.308	0.746	0.385	QuyEn Inim sinh）. cing king theo kifu cim tinh, cim xic giling
+0.308	0.724	0.387	nhu Hoa Lic ［nlim sinhl: cho nin se khong mua nha, mua xe ting
+0.308	0.702	0.387	10i tuong giao du dE mua darh hay lly ling: cing hitin thly truong
+0.313	0.677	0.377	oP teu then vung tay vi xung cong mi co kihuynh huong chi te
+0.310	0.658	0.380	rong kha nang cia minh Vi mubn chuyen ngoai tinh tien trien/
+0.308	0.633	0.387	minh to se ding phuong thi nkan ds do duing vina co thE cong.
+0.305	0.613	0.390	via co the thi, nihur ben ho, tling quk, an wi. chi y biu khong khi
+0.308	0.591	0.387	Jing man, cho nen se tifu xai mft s5 tiEn cho dsi tuong, Neu dby
+0.305	0.569	0.390	khong phai lh hanh vi cing khai hay hop phip, van co the "bia" ra li
+0.308	0.549	0.200	do hop IL khong dtin nbi ghp rhc nst
+0.346	0.505	0.123	Hoa Ki d cung tir nir
+0.346	0.483	0.349	Cung tir ni trong mfnh bin DSu S6 lh thade "tha cung'： no
+0.308	0.460	0.387	nhat dinh se xung hubng dsi cung Ih cung difn trach （ngi cung）， sel
+0.305	0.436	0.390	Khien bat dong sin bi hao Nin Ngoai ra, ti hoe ［ndm sinhl o cung tir
+0.305	0.416	0.387	ni deu si co dho hoa hole co khuynh hudng ngoai tinh. Truong hop
+0.305	0.394	0.387	co Hoa Ki Inam sinh）， la vi dbo hoa mh hao tin gin san, con to ral
+0.305	0.375	0.387	chuyin rde roi. phifn phie kh6 giai quyet trong gia dinh. Neu phin
+0.305	0.354	0.387	tich o gie do gia sin bi lung lay. d6 la g tuong vo luc trong chuyin
+0.305	0.332	0.387	cung caip tien chi dung cho ca nhia $5 hugng tifn tieu xai se tiny difu
+0.305	0.310	0.387	kifn cia timg ch nhin mh khbc nihau, tic la dua vio sao hinh hoe
+0.305	0.288	0.390	ion hay nho dE dodn dinh s6 tin tieu xai nhifu it the nao; nhumg
+0.305	0.268	0.390	phiin Iom se din din tinh trang gia dao khing yen in. Cho nen
+0.305	0.246	0.387	truing hop cung tir nir thiy H6a Ki thi bin thin phai canh giic，
+0.305	0.222	0.141	dimg dung din dio hoa.|

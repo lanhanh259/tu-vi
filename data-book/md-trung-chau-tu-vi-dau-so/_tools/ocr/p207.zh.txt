@@ -1,0 +1,36 @@
+0.150	0.931	0.722	Quy menth o aumg Than, cing thude cach nary. Cach cuc Liem Trinh
+0.150	0.909	0.720	Eheanh bach~chi yetu loi dug krc aia Kinh Durong hay Da La de
+0.147	0.888	0.724	khake che'tinh chat aao hoa; hoac boi doag cung phu the duroc sao l6c
+0.146	0.865	0.725	de b8 ctru nhing khiem khuyet dang tiec ctha That Set toa thi; cho
+0.141	0.842	0.730	nen no menh tuy chi ve gian kh8, rhomg Iai la ngwoi trinh liet, co
+0.146	0.820	0.468	the ghip chong day con, gie dinh hanh phtc.
+0.224	0.798	0.647	Liemn Trinh doc toa t cung Than con co mot dai cach. Lic
+0.143	0.776	0.728	Liem Trinh dixc tpa b cung Than, That Sae ht phai b cung Ngo. am
+0.142	0.753	0.727	hoa cia Liemn Trinh se luryen am kim cia That Sat, giong nhu lura
+0.140	0.731	0.729	huryen ki loai, trai qua gian khd truoc moi thanh vat hiru dung, day
+0.138	0.708	0.733	cing la cach "Hing ti kien nguyen". Co cat tinhh ma khong g4p cac
+0.138	0.687	0.733	sao sat, ki hinh, hao la cach auc thurong thugng "pht quy song
+0.133	0.664	0.074	todn^
+0.214	0.641	0.661	Liemn Trinh dic tpa d cung Than, rat ngai Hba Tinh dong do，
+0.136	0.619	0.737	wi khi Hba Tinh Lac ham ma dong cung vGi Lilm Trinbh, se pha hoai
+0.133	0.596	0.739	cach cuc 'Timg bi kifn nguyen"； trai lai se chd va duomg dori Bap
+0.131	0.573	0.741	ghenh, nhitu hitm trd, tham chi khong con mudn sding nira. Nhung
+0.129	0.550	0.741	nea Bhp sao Hfc thi co th& hda giai, tury nhifu thi phi, hodcgip nghich
+0.129	0.528	0.517	cank, nheng vin H"qua con mera trbi lai sang".
+0.207	0.503	0.667	Liean Trinh an menh o amg Dan, khdng phat ia cach cpc ndi
+0.125	0.484	0.076	¢ trea
+0.205	0.459	0.665	Ba kE nam ni.， Litm Trinh aung mfrth ma gip Lic Tan
+0.125	0.435	0.747	hodke Hibe LAc, dEu la cach cpc Tiemn Trinh thanh bactr, co th& lam
+0.125	0.412	0.749	cong vikc himh chnh, hotlkc cong tac kinh ve tai chinh, ciing co the
+0.123	0.389	0.749	kinh dloarih Liuon in, nlung nganh nghe kinh doanh phai co sakc thai
+0.123	0.366	0.749	meht teuat, hotc litn quan din mi quan. Neu gip Vin Xuong, Van
+0.123	0.342	0.752	Khdc, thi chi ve yeu thich nghe thuat thur hos, co the kinh doanh vit
+0.121	0.320	0.752	phainn nehe thua, cing co th& hoc nghe thuat thur hoa dE lam nghe
+0.121	0.296	0.057	phy
+0.203	0.273	0.667	Nhang nieu khdsg gAp Hba Lic, LAc Ton, ma gip Dia Khong，
+0.119	0.250	0.758	Dia Kitp ddng d0, thd nen theo nginh khoa hoc ting dung, thiet ke
+0.117	0.226	0.704	dfng trink, cing co thf hoc neha dhouayin mon khAc dE mu sinh.
+0.197	0.203	0.676	Cung mntrh cha dai hen hoic Lnu nien BAp Liemn Trinh doc
+0.117	0.180	0.758	tp d hai cung Ditn hokc Than, khdng ag LiAm Triih Hda Ki nl co
+0.117	0.158	0.756	Th Vi, Thaln Tabng' b cumg tihd bech h hop, cd thf chuyEn hde
+0.113	0.134	0.760	thleth an tai tie beal ntbe hote mpt. B6 ptdifn phodk nthed, ndhiu da mnlan

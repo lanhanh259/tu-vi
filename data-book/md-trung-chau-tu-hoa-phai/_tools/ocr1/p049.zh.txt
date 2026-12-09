@@ -1,0 +1,30 @@
+0.219	0.918	0.565	ban thain thi khong den nai theo duot io mong cao xa mot cach dang
+0.275	0.850	0.141	（6） Son diu hoa：
+0.271	0.828	0.513	Hoa luc cuc & cung Tuft va cung Hoi la Son diu hoa luc cuc，
+0.216	0.808	0.305	can cung menh la Gitp Tuat, AtHoi.
+0.271	0.785	0.223	Y tugng cia Som dau hoa：
+0.275	0.762	0.513	- Noi tam tuy trong sang, nhug bie ngoai thi u am, can phai
+0.219	0.740	0.569	dfeu chinh tam tinh cho khoang dat hon, mdi co thE tranh dugc tinh
+0.216	0.718	0.290	hay oin than, nghi ki vi ghet doi.
+0.283	0.695	0.491	. Co lic qus xung aong, kich liet, hing hue nhiet tint
+0.227	0.675	0.550	shumng cudi cing vfin co the binh tinh Iai. Nelu nguoi nay co the
+0.216	0.652	0.569	mang kinh nghiem vi tri tue cia minh bien thinh su tu duong，
+0.216	0.630	0.572	hanh dong ding din, thi ho la mlu ngubi co tri, nfu khong si
+0.216	0.605	0.167	thanh ke gian trh.
+0.275	0.562	0.361	2.2.4.Cung mfal cia ngurit mge tam cuc
+0.271	0.518	0.160	（1） Tang d6 mdc：
+0.297	0.497	0.461	oe tam cuc d cung, Ti vh cung Stnu la Tang 46 moc tam d
+0.238	0.478	0.271	n cung menh Ia Nhiam Ti, Ouy Str
+0.275	0.387	0.387	• La nguoi mang het tam Iue de vio cong vitc.
+0.271	0.363	0.517	• Chi can trong Iong vui ve thin phuc，. thi ho se tuan theo chi
+0.216	0.345	0.238	thi ma hoin thinh str menh.
+0.271	0.298	0.175	（2） Ting bach mfc
+0.271	0.277	0.517	Mic tam cuc &cung Din vh cung M.io la Ting bach moc tam
+0.216	0.257	0.368	cuc, can cung menh la Canh Dan, Tan Mio.
+0.268	0.235	0.253	Ytuong cia Ting bach mfe：
+0.271	0.212	0.517	- C6 tinh chat cang gian kh6 thi cang kien dinh, cang hung
+0.216	0.188	0.468	hitim thi cang tram tinh, cang tric tro thi cang dling cam.
+0.271	0.167	0.517	• Bin than git ki luat nghiem minh, nhung dsi voi ngudi
+0.216	0.145	0.364	khac thi rong rii, stic chiu dung khd manh.
+0.216	0.095	0.022	50
+0.491	0.100	0.294	TRUNG CHAUTE VE DAUSO-TO HOA PHAI

@@ -1,0 +1,38 @@
+0.212	0.920	0.580	tâm, hay đố kị, thường có cảm giác không thỏa mãn cao hơn người
+0.212	0.897	0.115	bình thường.
+0.268	0.875	0.524	Người có Hóa Lộc, Hóa Quyền, hay Hóa Khoa thủ mệnh đều
+0.212	0.852	0.580	khá xem nặng "cái tôi", thường hay tự cho minh là đúng và làm theo
+0.212	0.830	0.576	ý muốn chủ quan mà bất chấp tình trạng thực tế, người có Hóa Kị
+0.212	0.808	0.576	thủ mệnh đương nhiên cũng không ngoại lệ. Huỗng hồ, nếu Hóa Lộc
+0.216	0.785	0.572	ở "tha cung". thì người cung mệnh thấy Hóa Kị cảng dễ nặng mặc
+0.212	0.765	0.580	cảm tự ti. Cho nên muốn hiểu rõ hơn vệ người có Hóa Kị ở cung
+0.212	0.745	0.580	mệnh, thì phải xem Hóa Lộc ở cung nào. Nếu Hóa Lộc ở "ngã cung"
+0.212	0.720	0.580	thì người có Hóa Kị ở cung mệnh khả tự phụ, cô độc, thiếu hợp
+0.212	0.698	0.580	quản; nguyên nhân họ khó hòa hợp với tha nhân, rất có thế là vì họ
+0.212	0.677	0.576	thấy có sự phân biệt đăng cấp và bè phái, không thích những chuyện
+0.219	0.653	0.509	phiên toái này và cho răng không cần thiết phải giao tế thủ tạc
+0.279	0.633	0.502	Biết vị trí của Hóa Lóc vẫn chưa biết tất cá về người có Hói
+0.216	0.610	0.576	Kị thủ cung mệnh, vì còn phải truy cứu thêm vị trí của Hóa Quyền
+0.212	0.587	0.580	và Hóa Khoa. Cá tính của người có Hóa Kị thủ cung mệnh và Hóa
+0.216	0.565	0.576	Quyền ở cung tài bạch có giống như người có Hóa Kị thủ cung mệnh
+0.212	0.543	0.576	và Hóa Quyền ở cung quan lộc không? Đương nhiên là không! Tuy
+0.212	0.520	0.580	cung quan lộc và cung tài bạch đêu là "ngã cung", nhưng một cung
+0.216	0.500	0.576	chủ về tinh thăn, còn một cung chủ về biểu hiện, vì vậy không thế
+0.212	0.477	0.576	xem giống nhau. Cũng do ba cung "mệnh, tài, quan" là ba mặt của)
+0.212	0.453	0.576	một thể thống nhất; cho nên, người như vậy, nhất là cung quan lộc
+0.212	0.433	0.576	thấy Hóa Quyền, sẽ làm cho mọi người có cảm giác không cách nào
+0.216	0.410	0.572	đoán được họ đang nghĩ gì, muốn gì. Nếu bạn cho rằng người này
+0.216	0.387	0.576	"câm" thì cũng có phăn đúng (vì họ có tính cách "thu vào", có tri
+0.212	0.365	0.576	thức, có kiến giải riêng, nên không thích nói nhiều); nhưng nếu đi
+0.216	0.342	0.572	gây sự với người có Hóa Kị thủ cung mệnh và ở cung tài bạch thấy
+0.212	0.320	0.576	Hóa Quyền, rất có thể trận đấu sẽ không bao giờ kết thúc, bạn sẽ
+0.212	0.298	0.580	thấy tài lí luận của họ, trừ trường hợp họ cố ý nhường. nếu không
+0.212	0.275	0.257	bạn rất khó chiếm phăn thắng
+0.268	0.253	0.524	Hóa Quyền và Hóa Kị chia ra ở hai "ngã cung" khác nhau, sẽ
+0.212	0.232	0.580	không giống như người có Hóa Quyền và Hóa Kị đều ở cung mệnh
+0.212	0.210	0.576	là người lúc nóng lúc lạnh, lúc cứng rắn lúc nhu nhược, đầy mâu
+0.212	0.188	0.580	thuẫn và giỏi biện luận, còn làm cho người ta cảm thấy họ thích ra
+0.212	0.165	0.580	oai, phách lõi, không nên găn gũi. Nhưng người có Hóa Lộc ở "ngã
+0.212	0.140	0.580	cung" còn cung mệnh có Hóa Kị nhưng Hóa Quyền ở cung quan lộc
+0.212	0.088	0.033	216
+0.494	0.095	0.294	TRING CHẢU TU VI DÁU SỐ , TÍẾ HỎA PHÁI

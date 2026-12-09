@@ -1,0 +1,34 @@
+0.216	0.920	0.572	cung menh cua nguyen cuc, xung tat nguy hiEm. Lic cung quan loc
+0.216	0.898	0.572	co sao Hoa Ki ［nam sinh］ toa thi, cung thien di hosc cung dien trach
+0.219	0.875	0.509	phi Hoa Ki khong durge thi nhap cung quan l6c, nhap it hung.
+0.275	0.853	0.513	（10） Dodn Iuru nien, dai vin co the true tiep lay cung han phi
+0.216	0.832	0.572	Hoa Ki nhap cung menh cia nguyen cuc dE doan. Neu cung han la
+0.216	0.808	0.572	cung tai bach cia dai vin （hoic luru nien）， thi chi ton tai ma thoi. Trai
+0.216	0.787	0.572	Iai, neu la cung menh cia nguyen cuc xung cung tir nir hollc cung
+0.216	0.765	0.572	ditn trach cua dai vin （hose luru nien）， thi tai ach it nghiem trong.
+0.216	0.743	0.576	Nhumg cung thien di cia luru nien phi Hoa Ki va xung cung. menh
+0.216	0.720	0.572	cia nguyen cuc, hoic xung cung quan Ioc cia nguyen cuc deu img
+0.219	0.698	0.565	tai ach, vi cung menh vi cung quan Ioc la "nhat cinu ding cung”". day
+0.219	0.678	0.182	1i ~Tuyet Menh Ki".
+0.275	0.635	0.383	5.4.12. Tin Ma Loe Ki vi Thohi Ma Loe Ki
+0.279	0.588	0.502	Tiiin Thodi M5 Loe Ki chi xiy ra d bin cung Ti, Sinu, Din
+0.223	0.570	0.561	Mio. Trude tien xin gisi thich danh tte "Tieh Thoal Ma". Dinh mon
+0.216	0.545	0.572	cung nio d6 lam khoi didm cia ghi hoa （thhi cue difim）， Idc cung nay
+0.216	0.523	0.572	phil Hoa Loc hay phi Hon Ki dtn hal cung & phia tnude hay hai cung
+0.216	0.502	0.572	o phia sau, ma cung co tir hda mhip niy loi co tur hoa.cing loat. nhu
+0.216	0.478	0.498	vay. Loc hay Ki phi nhap se bin theo chfeu nghich hai cung.
+0.271	0.455	0.517	Can cung trong menh ban, can cung Ti vi can cung Din nhat
+0.216	0.433	0.572	dinh tuong ding, can cung Siru va can cung Mio nhit dinh tuong
+0.212	0.410	0.063	dong
+0.268	0.388	0.520	Ntfu sinh nam Nham, tft cung Ti Ia cung Nham Ti vh cung
+0.216	0.367	0.546	Din la cung Nham Din, nhing nam sinh khac thi khong phai viy.
+0.275	0.345	0.506	Trong 12 cung si co tinh huding can cung tuong dong, vi c
+0.223	0.323	0.558	Juyet Nga H6 don biy b6 murbil cung can theo chfeu thuan tren 12
+0.216	0.302	0.572	cung vi. nhat dinh se co 2 cung vi xust hien tring can. He thong
+0.216	0.278	0.572	mubi thien can nay khong cich nio di 12 cung vi dia chi! Do Nga h6
+0.216	0.258	0.572	don khoi tir Din, Dan den Hoi vira di mot vong 10 thien can. Khi
+0.216	0.235	0.572	diin cung Ti. cung Siru lai tro ve dau, cho nen cung Ti va cung Sinu se
+0.216	0.212	0.572	tring can voi cung Din vi cung Mio. Vi duong can dbi vfi duong
+0.216	0.190	0.572	chi, cho nen Ti va Dian nhat dinh se cing can. Va vi am can doi vGi
+0.216	0.167	0.424	am chi, cho nen Siru va Mao nhat dinh se cing can.
+0.275	0.145	0.513	Bit ke la Tien Mii hay Thosi Ma, deu co Tien Ma Ki hay Thoai

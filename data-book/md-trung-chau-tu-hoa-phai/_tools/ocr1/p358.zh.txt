@@ -1,0 +1,33 @@
+0.212	0.918	0.572	hap tac thi sini tai. Neu cung menh chuyen phi Hoa Ki quay ar
+0.212	0.897	0.576	nhap cung tir nir, ha y tuong: con chi kha it, khong phai tuong dao
+0.212	0.873	0.576	hon. NEu dong thoi cung tir nir phi Hia Ki nhap cung dien trach, la y
+0.212	0.850	0.576	tugng: phan nhieu la quan he o chung nhur vo chong hon nua con
+0.212	0.828	0.576	Khong mubn sinh con. NEu dong thoi cung tir nir phi Hoa Ki nhap
+0.212	0.807	0.480	cung phiic dirc, lay tuong: vg chong thurong cai va nhau.
+0.275	0.762	0.394	Cung tir nir phi H6a Loc nhip cung huynh de：
+0.271	0.742	0.517	Con cai co duyen voi ngubi chung quanh, nhift tinh voi moi
+0.212	0.718	0.580	nguoi, tinh cim gitra anh chi em rit t6t, xem trong huomg thu, hoi
+0.212	0.697	0.580	Iueri bieng, kitim tien de, thich Ihm wiec bing dsu oc. Mubn kitm tien
+0.216	0.675	0.576	phai thi tac tnude, thich huing lac, dao hoa nhieu, co thE theo nginh
+0.216	0.653	0.576	giti tri. chuong hu vinh, tam thin bat dinh, thien tinh phong luu tao
+0.216	0.630	0.569	nhi, nir menh de luan Lac chon phong tin. NEu dong thoi cung ti
+0.219	0.610	0.565	nG phi Hon Ki nhap cung quan I6c, nc menh chi vt Lam nhi phong
+0.216	0.587	0.572	nam menh chi ve Ify vo la phu nir di li hon hose da timg co chong：
+0.216	0.565	0.491	menh tgo co tinh nhin o ben ngoii, ning quan he tinh duc.
+0.275	0.518	0.383	Cung tir na phi Hoa Loc nhip cung phu the：
+0.271	0.497	0.517	Con cai rit co duyin vdi nguoi khdc gibl, truing thinh sim，
+0.216	0.475	0.576	quan he voi cha me rst toit dep. hieu thugn. su nghiep thuan Joi. co
+0.219	0.452	0.569	sien de huring thu: nhung thei chft yaiu, cin luru y thoi quen an ung
+0.216	0.430	0.572	cia ching. Sau ket hon, menh tao van rft co duyen voi ngueri khac
+0.216	0.408	0.576	gioi, menh tqo de co tinh nhan o ben ngosi, s6ng chung nhur vo
+0.216	0.385	0.576	chiong voi ngubi khhc ben ngoai, holc vo chiong menh to khong co
+0.216	0.363	0.576	donh phan chinh thire. Cing co ngubi theo dudi, du d6 ngvei phai
+0.216	0.342	0.576	ngiu. Neu sinh con gii dhu long, chi j sic khbe con cai; ngubi phai
+0.216	0.318	0.576	ngiu xinh dep （hay anh tusin）. Netu cung tir nir phi Hoa Ki nhip
+0.216	0.297	0.576	cung mGnh, la y tuong: ket hon muon, kh6 ket hon, trude khi ket hon
+0.216	0.275	0.576	phian nhitu da co d chung nhur ve ching vti ngubi khac. Ntu cung
+0.219	0.252	0.569	tir ni phi Hoa Ki nhap cung tat ich, la y tuong: quan he d chung nhu
+0.219	0.230	0.569	va ciong khh tot dep ma khong cin danh phan: ni menh la ngubi
+0.216	0.208	0.576	phong trahn, hosc lam mhi phong: nam menh la ngudi phong luru, tinh
+0.216	0.185	0.572	cam bira bat, Neu cung tir nir phi Hoa Ki nhap cung no boc, la y
+0.216	0.165	0.264	tuong: vg chiong thuong cai va.

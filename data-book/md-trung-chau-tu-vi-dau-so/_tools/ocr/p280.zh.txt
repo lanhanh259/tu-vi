@@ -1,0 +1,33 @@
+0.142	0.932	0.357	phong hay ke that sinh con trai
+0.222	0.913	0.620	Thamn Lane rhip nia Nou Ta Phe Aie e.De
+0.145	0.892	0.630	Thien Vit Thien Quj, chei ve co hai oon w oon gey Nia
+0.222	0.866	0.622	Thaon Lane Hia Lo O cung, te ie, te Cht tkh otk a
+0.147	0.845	0.606	Irai gioi kinh doanh: gAp sat timh chui vE con chi hito li
+0.224	0.822	0.620	Thaam Lang Hioa Ki choi ve con cai Birp nith kr ies
+0.143	0.798	0.634	chi hoike Eing phi co bi nuriong nhame kineg the eieh to
+0.224	0.773	0.622	Thamn Lang BAp ni sor, ctoi ve saeh non hotlks ble wtre
+0.147	0.751	0.404	Thuien Hinh, chi ve con cai kho nudi
+0.222	0.730	0.552	Ti Vi va Tham Lang ding di chei ve co con mete
+0.224	0.705	0.622	Vi Khis va Tham bang doneg iio. shp Ta Plo, Hiw mt
+0.146	0.680	0.700	Xuong Vin Khic, chui vEt co bo neuis neho Ltidrog si co hna
+0.148	0.655	0.150	nhamng madn
+0.224	0.636	0.622	Liem Trinh, Tham Lang, chai ve co heai con com tra tu Geat
+0.226	0.588	0.144	010 Cu M6m
+0.226	0.565	0.620	Cu Mon thoi cung hir rie. choi vE nan co com bsi mstn.i
+0.146	0.541	0.698	khong kho rosi. Cur Min chui vEf Co dic, cfin phdi aip That De
+0.148	0.517	0.696	anii giai duapc "am' cia noy dapr Hoa Lic, Hie Quydn, Hine Le
+0.146	0.493	0.407	hoac Loc Tin, mnoi co khi turing hoa
+0.226	0.469	0.620	Thien Ding. Ta Fhel, Hinu Bik cing o mfk cumg, Chi wa
+0.146	0.447	0.569	Irai ding chinh dikc kuc. con trai diong thver doa tang.
+0.224	0.422	0.622	Cu Min dic tpa rhap mitis, chei wEco hel con l haei
+0.144	0.399	0.706	Bip sat tinh chi ve co mopt con: Bip them Dia Iheg. Da ltpa
+0.144	0.376	0.333	byet te c tthe chi co con gei
+0.218	0.353	0.630	“Ou Min, Thai Docrne" Bip Th Phe, Hi Bk Tbel
+0.146	0.331	0.702	Thin Vie "tom hoa car"， chai we co be con tri len bo ee w
+0.146	0.307	0.702	HE Pivi gori. thins minh, da Ei CHp chc sao csh ing M owe
+0.146	0.283	0.702	I E Thin T neoei gio Gip Vin Xuone, Vin Khic Dln tl
+0.145	0.261	0.330	cai nen sheo neinh phipbu就
+0.222	0.214	0.201	（2） Tita Tudes
+0.224	0.190	0.624	Thien Tutng O oung Nir mi. Bhp Va Koke Pa Oke
+0.143	0.121	0.468	khong rii phiong hay kE that sinh com trai
+0.149	0.082	0.238	oen Tuate cais llCle

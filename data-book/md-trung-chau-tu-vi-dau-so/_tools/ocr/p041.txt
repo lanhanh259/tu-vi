@@ -1,0 +1,43 @@
+0.211	0.934	0.645	Can chi tố hợp thành 60 Hoa Giáp, mỗi tố hợp lại biến thanh
+0.133	0.912	0.548	ngũ hành khác, gọi là "Nạp âm ngũ hành", như sau:
+0.211	0.889	0.647	Giáp Ti, Át Sưu là Hải trung kim; Binh Dần, Đinh Mão là Lỏ
+0.133	0.866	0.725	trung hóa; Mậu Thin, Ki Tị là Đại lâm mộc; Canh Ngọ, Tân Mui là Lộ
+0.133	0.844	0.552	bàng thô; Nhâm Thân, Quý Dậu là Kiếm phong kim.
+0.211	0.821	0.646	Giáp Tuất, Ất Hợi là Sơn đầu hóa; Bính Tí, Đinh Sửu là Giản
+0.133	0.799	0.723	hạ thủy; Mậu Dần, Ki Mão là Thành đầu thổ; Canh Thìn, Tân Tị là
+0.135	0.776	0.579	Bạch lạp kim; Nhâm Ngọ, Quý Mùi là Dương liều mộc.
+0.211	0.752	0.648	Giáp Thân, Át Dậu là Tuyền trung thùy; Bính Tuất, Đinh Hợi
+0.131	0.730	0.725	là Ốc thượng thổ; Mậu Ti, Ki Sừu là Phích lịch hòa; Canh Dần, Tân
+0.135	0.707	0.643	Mão là Tùng bả mộc; Nhâm Thìn, Quý Tị là Trường lưu thủy.
+0.211	0.684	0.645	Giáp Ngọ, Ất Mùi là Sa trung kim; Bính Thân, Đinh Dậu là
+0.133	0.662	0.725	Sơn hạ hoa; Mậu Tuất, Ki Hợi là Bình địa mộc; Canh Tí, Tân Sửu là
+0.133	0.640	0.579	Bích thượng thổ; Nhâm Dần, Quý Mão là Kim bạc kim.
+0.211	0.618	0.645	Giáp Thin, Ât Tị là Phúc đăng hoa; Bính Ngọ, Đinh Mùi là
+0.133	0.594	0.721	Thiên hà thuy; Mậu Thân, Ki Dậu là Đại trạch thổ; Canh Tuất, Tân
+0.133	0.570	0.624	Hợi là Thoa xuyến kim; Nhâm Ti, Quý Sừu là Tang đố mộc.
+0.209	0.550	0.649	Giáp Dần, Ất Mão là Đại khê thủy; Bính Thìn, Đinh Tị là Sa
+0.131	0.525	0.725	trung thô; Mậu Ngọ, Ki Mùi là Thiên thượng hóa; Canh Thân, Tân
+0.133	0.502	0.634	Dậu là Thạch lựu mộc; Nhâm Tuất, Quý Hợi là Đại hải thủy.
+0.209	0.461	0.248	1.7.3. Mệnh bàn cơ bản
+0.287	0.422	0.018	TI
+0.450	0.422	0.045	NGO
+0.632	0.423	0.035	MUI
+0.799	0.424	0.049	THAN
+0.265	0.360	0.039	THIN
+0.324	0.356	0.064	Tên họ:
+0.809	0.361	0.037	ĐẬU
+0.322	0.341	0.220	Giờ, ngày, tháng, năm sinh:
+0.324	0.326	0.152	Âm dương nam nữ
+0.324	0.310	0.113	Ngũ hành cục
+0.263	0.297	0.043	MÃO
+0.322	0.294	0.086	Mệnh chủ
+0.799	0.299	0.047	TUẤT
+0.322	0.279	0.080	Thân chủ
+0.322	0.251	0.148	Đại hạn hiện hành
+0.267	0.235	0.039	DĂN
+0.444	0.238	0.053	suu
+0.645	0.235	0.018	TI
+0.813	0.237	0.035	HƠI
+0.468	0.143	0.049	H. 1
+0.127	0.095	0.238	KHÂM THIÊN GIÁM BÍ CÁP
+0.815	0.091	0.027	45

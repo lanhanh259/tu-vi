@@ -1,0 +1,98 @@
+0.142	0.932	0.702	wuc"Loe Quyen Khoe hol™： hon naa con teo hed VAn khur, P sk
+0.142	0.910	0.704	LAbe Ton, Thien Mih. Dly kihdng otl ntuifu,mnth en, md con oeie
+0.141	0.889	0.500	thifu ding mon va thudc he ma con quy hith.
+0.144	0.845	0.101	DEN TRACH
+0.279	0.847	0.039	Q7
+0.329	0.848	0.088	WNGRIPP
+0.448	0.850	0.055	0 NOO
+0.515	0.851	0.082	GLAO HOU
+0.144	0.833	0.115	Thie LeNee Ne
+0.329	0.836	0.101	Tade 8e rcm
+0.515	0.838	0.060	Thafa 3e
+0.329	0.823	0.074	ThafaKhd
+0.515	0.826	0.055	Hea Ca
+0.702	0.824	0.037	bela
+0.144	0.808	0.051	Le Pe
+0.600	0.812	0.074	TeeLe
+0.598	0.801	0.053	Hea C
+0.702	0.800	0.043	Amle
+0.144	0.783	0.072	Te KMeg
+0.331	0.786	0.066	ThakeTrw
+0.598	0.789	0.060	Tal Kde
+0.144	0.772	0.070	Ttn Pasd
+0.427	0.775	0.060	Tde Heo
+0.236	0.760	0.078	Twowg Cln
+0.427	0.762	0.068	Ts ThAa
+0.702	0.762	0.049	C4T
+0.791	0.744	0.033	L.'
+0.236	0.736	0.074	DideKhec
+0.702	0.723	0.061	Ae （wt
+0.520	0.713	0.039	71-82
+0.702	0.711	0.037	•1-12
+0.333	0.698	0.023	Seny
+0.520	0.700	0.070	DA Veeg
+0.142	0.678	0.084	PiUC DUC
+0.261	0.679	0.057	N THIN
+0.332	0.678	0.163	Tbng Qebe Phlte
+0.702	0.678	0.068	TAT ACw
+0.144	0.664	0.072	Te Ve Nah
+0.333	0.662	0.072	Am nam
+0.702	0.666	0.053	LA Tha
+0.142	0.652	0.133	Thade Teleg nng
+0.735	0.654	0.012	T
+0.331	0.645	0.339	Sirth poo Hoi ngly l1, thing 10, ndm TAn Mim
+0.333	0.627	0.107	MOc tam cuc
+0.140	0.614	0.054	（hal Te
+0.333	0.612	0.166	Menh chi: Vo Khic
+0.142	0.602	0.074	TaKhdeg
+0.236	0.591	0.055	The Tbu
+0.333	0.595	0.195	ThAn chi• Thiln Tudmg
+0.706	0.590	0.041	Tm S4
+0.236	0.577	0.055	Paae Am
+0.236	0.565	0.068	Thate Des
+0.704	0.552	0.037	33-47
+0.142	0.539	0.023	Tu
+0.704	0.540	0.057	Qen be
+0.142	0.519	0.078	PHU MAU
+0.263	0.519	0.057	T MAO
+0.717	0.519	0.051	AI BAC
+0.142	0.505	0.109	Thtde Ce mit
+0.704	0.507	0.018	C.
+0.142	0.493	0.140	Ce MAe aiw （LA）
+0.142	0.480	0.121	VIn KH：（Khce）
+0.142	0.442	0.064	MidaCue
+0.236	0.441	0.060	Pa Lia
+0.142	0.429	0.062	PhLide
+0.234	0.428	0.080	Tewg Tat
+0.236	0.416	0.057	Bae Hs
+0.704	0.392	0.039	•1-92
+0.142	0.378	0.025	Me
+0.142	0.357	0.051	M$AW
+0.263	0.358	0.057	C DAM
+0.331	0.357	0.090	MUYMH B%
+0.456	0.357	0.055	T $UU
+0.522	0.358	0.072	PHU TH！
+0.657	0.358	0.035	cm
+0.142	0.344	0.113	Tae Loes bimh
+0.144	0.331	0.068	Thete Vi
+0.704	0.334	0.092	Vi Xeg （Kn
+0.144	0.320	0.055	Tbade He
+0.333	0.319	0.047	T& Pie
+0.230	0.308	0.053	H THe
+0.331	0.307	0.060	Hew B9
+0.232	0.294	0.072	Yomg Tun
+0.333	0.294	0.072	Poeg Cee
+0.230	0.281	0.068	Leeg Dds
+0.331	0.281	0.060	Pei Teei
+0.331	0.269	0.066	Thide He
+0.522	0.268	0.072	Bha Khdag
+0.628	0.268	0.051	Des Hen
+0.628	0.255	0.057	Hee Tn
+0.628	0.243	0.057	The Hae
+0.349	0.230	0.020	-22
+0.517	0.229	0.043	23-32
+0.520	0.217	0.047	Detag
+0.476	0.191	0.078	H. 282
+0.213	0.150	0.633	Tang Qudc Fhien cong nghitp mot doi Lom Lao, nde Tin lte
+0.142	0.129	0.704	tim Phong nguytn nkkm, co tang nen hatl hnong, phroung ctu dlk b
+0.141	0.081	0.237	（HAM THIEN GIAM B CAP

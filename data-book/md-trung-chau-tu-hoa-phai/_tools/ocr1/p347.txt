@@ -1,0 +1,34 @@
+0.275	0.920	0.394	Cung huynh đệ phi Hóa Kị nhập cung nô bộc:
+0.275	0.897	0.513	Anh chị em là người hướng ngoại, thường đi xa, phần nhiêu
+0.208	0.875	0.580	đều rời xa gia đình, có cách sống riêng anh em ít qua lại với nhau, ở
+0.212	0.853	0.576	bên ngoài bôn ba nhiều, dễ có tai kiếp; cũng có thế mệnh tạo không
+0.212	0.832	0.576	có anh em; mệnh tạo không giữ được tiền, đễ bị tốn thất vì anh em
+0.208	0.808	0.580	bạn bé, dẫn đến khúng hoảng tài chính, có nguy cơ phải xoay sở tiền
+0.212	0.785	0.494	bạc, công việc hay sự nghiệp vi vậy mà gặp cảnh khó khăn.
+0.275	0.740	0.416	Cung huynh đệ phi Hóa Kị nhập cung quan lộc:
+0.275	0.718	0.517	Duyên hôn nhân của anh chị em phần nhiều không được
+0.212	0.697	0.580	đẹp, công việc hay sự nghiệp không ổn định, thu nhập cũng không
+0.216	0.675	0.576	được nhiều, họ cũng không trợ lực cho sự nghiệp của mệnh tạo; công
+0.212	0.652	0.580	việc hay sự nghiệp của mệnh tạo phát triển không thuận lợi, vất vả
+0.212	0.632	0.428	mà thu nhập ít, đầu tư làm ăn thì khó thu hồi vốn.]
+0.275	0.585	0.424	Cung huynh đệ phi Hóa Kị nhập cung điền trạch:
+0.275	0.565	0.517	Anh chị em tuy xem trọng quan niệm gia đình, thương yêu
+0.212	0.542	0.580	gia đình, nhưng thường bôn ba ở bên ngoài, có khuynh hướng thích
+0.212	0.518	0.580	làm việc trong văn phòng, hoàn cảnh sống của anh chị em lúc còn
+0.212	0.497	0.580	nhỏ khá chật vật, thường hay gây gỗ nhau, không hòa mục; tiên
+0.212	0.473	0.576	mệnh tạo kiếm được phần nhiều chi dụng trong sinh hoạt gia đình,
+0.212	0.452	0.576	hoặc mua tậu bit động sản, cho vào kết sắt (nhập kho); có thế mệnh
+0.212	0.428	0.580	tạo là người giữ tiên rất nghiêm ngặt, nhưng thường vì tình trạng bất
+0.212	0.407	0.580	dắc dĩ mà phải chi ra, không dành dụm được; mệnh tạo cần phải chủ
+0.212	0.385	0.401	ý vấn đề dạy dỗ con cái, con cái có thế hư hỏng.
+0.275	0.340	0.420	Cung huynh đệ phi Hóa Kị nhập cung phúc đức:
+0.283	0.318	0.498	Tải khí" của anh chị em không vượng còn có thế gây lụy
+0.219	0.297	0.565	tến mệnh tạo, trong lòng họ thường thăm lo lằng không yên; mệnh
+0.212	0.275	0.580	tạo dễ bị tốn thất tiên bạc, hợp tác làm ăn với người khác hoặc sự
+0.212	0.252	0.580	nghiệp của mệnh tạo đều rơi vào tình trạng không phát triển, đầu tư
+0.212	0.228	0.580	lỗ võn; lúc tâm trạng không được tốt, sẽ có hiện tượng tiêu xài tiền
+0.212	0.205	0.580	loạn xạ. Cung huynh đệ phi Hóa Kị nhập cung phúc đức xung cung
+0.212	0.182	0.580	tài bạch: là ý tượng mượn không được tiên, khó mượn tiên bạn bè để
+0.216	0.160	0.074	xoay sở.
+0.212	0.078	0.037	348
+0.498	0.080	0.294	TRUNG CHÂU TỬ VI ĐẦU SỐ - TỬ HÓA PHẢI

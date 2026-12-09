@@ -1,0 +1,36 @@
+0.208	0.918	0.584	cung thien di lam vi dy gis thiet cung menh la durong, vay cung
+0.208	0.897	0.584	thien di la am, la y thic hinu cam o trong dau; gia thiet cung menh la
+0.208	0.875	0.584	am, vay cung thien di la chi hubng titn d tuong lai. Day lia quan he
+0.208	0.853	0.584	am duong gitra cung menh va cung thien di. Con cung menh va
+0.208	0.830	0.584	cung phu the thi khing chi ta phoi doi tren thuc.chat, mi con co
+0.208	0.808	0.584	quan he am duong ro rang. O trong la am, d ngoai la duong, day la
+0.212	0.785	0.242	quy tac phan bier am duong.
+0.264	0.763	0.528	Lay Thien Tuong toa thi cung menh Stnu hoac Mui lam vi
+0.208	0.740	0.584	du, Thien Tuong thuGc nga hanh Nham thiy, d cung Siru va cung
+0.212	0.718	0.580	Miui cang thuoe cung vi co chi khi la Ki tho tiet che （Ki th6 khac
+0.216	0.697	0.572	Nham thaiy）. Cho nen, Thien Tuong & hai cung vi nay deu chi ve rat
+0.212	0.675	0.576	co tinh thian trdch nhiem. Cung Siru la Ki th6 lam chi khi, nhung
+0.212	0.653	0.580	cung Stiu con co thinh phiin Tan kim vi Quy thiy. tic la co quan he
+0.212	0.632	0.580	tuong sinh （th6 sinh kim, kim sinh thuy）， trong do Quy thiy cua no
+0.208	0.608	0.584	vi Nham thiy cia Thien Tubng la quan he am duong dieu hoa, cho
+0.212	0.585	0.580	nen thai do xir sr se khong tlien Jech, qus khich.Cin t6 hop cia
+0.208	0.563	0.584	cung Mil la At moe, moc hon vi Ki thd, cang I quan he tuong sinh
+0.212	0.542	0.580	（moc sinh hoa, hoa sinb thd）. Nhumng vi Ki th6 true titp tet chi
+0.212	0.520	0.576	Nhim thiy, nen noi vi hieu suft Jam vife vi khd nang ra quyet sdch，
+0.212	0.495	0.576	thi cung Mul tu hon cung Siru; con noi ve phuong dien tinh cim，
+0.212	0.473	0.584	nguoi Thien Tuong o cung Stru da tinh hon nguoi Thien Tuong o
+0.212	0.452	0.580	cung Mul, nen ve phurong dien tinh cam cling si chm thu vi gip rac
+0.212	0.428	0.580	rSi nhitu hon. Nhumg Thien Tudng d cung Sinu thieu le nghi cia khi
+0.212	0.408	0.580	hon, cho nen vi bitu hien & nghi 1a"co le phep nhumng khong thuc".
+0.216	0.385	0.576	l ding thai do pho dien khach sao dE imng pho trong cong vifc, tukc
+0.216	0.362	0.580	Iia ngai ve mat tinh nghia ma bat buoc phai nguy thifn cho qua
+0.216	0.337	0.576	chuytn: con cung Mil thi ning quan niem gia dinh, quan niem le
+0.216	0.318	0.576	giso cia ho la do toa thi cung Mii, tirc la sinh truing trong gia dinh
+0.219	0.295	0.576	gia giso. Dinh hoa nay rat quan trong, chi vi co Dinh hoa hay khong
+0.216	0.273	0.576	ma nguoi Thien Tuong d cung Mui co nang huc tich lly tien hom
+0.216	0.252	0.576	nguoi Thien Turing i cung Sinu; bin thain con co kitin gisi rieng, con
+0.216	0.228	0.576	nguii Thien Tubng i cung Stru thuing thurong la nghe lenh roi
+0.216	0.207	0.201	ngoan ngoin lam theo.
+0.275	0.170	0.164	1.4.3. Lurong nghi
+0.275	0.130	0.517	Luong nghi chinh la am duong. Luong nghi la noi hai loai su
+0.494	0.095	0.297	TKUNG CHAL TITNE DAL SO-TI HOA PAT

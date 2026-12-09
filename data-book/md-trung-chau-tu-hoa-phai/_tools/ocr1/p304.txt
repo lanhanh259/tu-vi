@@ -1,0 +1,28 @@
+0.219	0.920	0.416	5.4. TIÊN THIÊN TỬ HÓA PHI TINH KÌ PHÔ
+0.271	0.873	0.517	Tiên thiên tứ hóa phi tinh kì phố (gọi tắt là Kị tinh kà phố) là đề tài
+0.216	0.852	0.572	thảo luận kéo dài rất nhiều năm trong giới nghiên cứu Đấu Số. Tên
+0.219	0.830	0.569	gọi của nó có lẽ xuất phát từ câu chuyện "Tổng Thái tổ đánh cờ thua)
+0.219	0.808	0.565	núi Hoa Son". Tương truyền, Tổng Thái tổ và Trần Đoàn lão tổ đánh
+0.216	0.783	0.572	cờ, ván đầu hòa. Trong ván thứ hai, Hi Di Trăn Đoàn khéo léo dùng
+0.216	0.763	0.572	đơn mã chiếu bí Thái tổ trọng lúc còn mã pháo và năm chốt với sĩ
+0.216	0.743	0.572	tượng toàn. Nhờ ván cờ thắng này mà Hi Di Trân Đoàn được ở trên
+0.216	0.717	0.572	núi Hoa Sơn một ngàn năm miễn thuế. Bất kể truyền thuyết có đúng
+0.223	0.697	0.558	ự thực hay không, trong kì phố đã thuật tỏm tắt vẽ ý tượng của các
+0.223	0.675	0.230	oại "Hóa Kị pháp" như sau:
+0.271	0.632	0.175	5.4.1. Lau Xuất Kị
+0.275	0.585	0.513	Thiên can của bản cung (cung 4) khiến sao của đổi cung
+0.219	0.563	0.561	(cung B) Hóa Kị, tức từ bản cung phí Hóa Kị nhập đối cung, goi 12
+0.223	0.543	0.558	"Lưu Xuất Ki", là cung A sẽ lưu xuất (chảy ra) Hóa Kị, không giữ lại!
+0.216	0.518	0.572	nhập vào sao ở cung B. Nếu đối cung (cung B) lại có Hóa Kị [năm
+0.216	0.497	0.569	sinh) toa thủ, thì cấu tạo thành "Nghịch Thủy KI", ý nghĩa của nó sẽ
+0.216	0.475	0.569	khác đi. Nếu bản cung (cung A) phí Hóa Kị là cung mệnh, cung quan
+0.216	0.452	0.569	lộc, hay cung tài bạch, thì Hóa Kị này được gọi là "Thủy mệnh Ki", là
+0.216	0.430	0.572	ý tượng: mệnh tạo không thích hợp làm nghề kinh doạnh, chế tạo,
+0.216	0.407	0.572	sản xuất, nên làm những nghề có tính phục vụ, nghề mua bán giao
+0.216	0.385	0.390	địch bằng tiên mặt hoặc làm việc hưởng lương.
+0.275	0.342	0.156	5.4.2. Xạ Xuất Kị
+0.271	0.295	0.513	Phảm bản cung phi Hóa Kị nhập đối cung gọi là Xạ Xuất Ki,
+0.216	0.275	0.572	hay còn gọi là Tiết Xuất Kị. "Tiết xuất" là không giữ lại, nếu cung phát
+0.219	0.183	0.565	mặt, nhưng không nên tích trữ hàng hóa, không mua bán thiếu, tức
+0.219	0.165	0.494	tiên phải lưu thông, thì có lợi. (Xem thêm mục "Lưu Xuất Ki")
+0.747	0.105	0.033	305

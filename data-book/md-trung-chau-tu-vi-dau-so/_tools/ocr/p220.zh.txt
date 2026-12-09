@@ -1,0 +1,30 @@
+0.119	0.930	0.723	hinh. hao Jin Hfn. thi hen nhan thk, tro, co song Bio, ioke 8ip t
+0.118	0.905	0.435	huding benh hoan va tilh bec cing den.
+0.195	0.861	0.235	-Thai Am&cung Ti
+0.199	0.840	0.651	Chi vE lic nhd bat Ipi, ban thAin bi nan tai tat benh, hekr lw
+0.121	0.816	0.730	be cha me bat toan （Thai Am Hoa Ki phAin nhiflu chi vE mat che, as
+0.121	0.792	0.732	chet durong nhifn me c6 quk）. Neu gap Thien Co Hoa Ki hokr li
+0.121	0.768	0.734	Khuc Hoa Ki, thi duong doi hifm ao, gap ghenh; nam minh&i
+0.120	0.745	0.549	quyen luy en hinu sac, nir menh nen ket hon mufn.
+0.197	0.698	0.255	• Thai Am d aung Dfu
+0.199	0.674	0.662	Chi vE cdo the Bidu co sung tic, tuy tubi ore hinh khdc ngun
+0.119	0.651	0.743	than phai ni, nhumg vin co thE dke chl. Nir menh xinh dep, rhuns
+0.121	0.626	0.158	dE ong burdm.
+0.197	0.584	0.262	•Thhi Am d cung Tuft
+0.199	0.558	0.672	Chi vE trong tinh chm co khurynh hurdng vin roghe, nen ke
+0.119	0.534	0.750	hon sdmn, khGng nEn ket hon mufn, nelu ktdng, trudc bon abkn phir
+0.121	0.512	0.433	nhifu se gAp rhc r6i khb xik vE tinih oim.
+0.197	0.468	0.249	• Thai Am b cung Hoi
+0.201	0.443	0.671	H6i hop them sao Cht, nam hay nir vE su nghifp dEu co tharh
+0.121	0.420	0.747	tynu. Nit mfnh tuy khd trhnh tinh cam ndi song gi6. ghp trkc mro
+0.121	0.397	0.749	nhumng rot cufc dfu co the lly gie dinh lam trong: nam menh thi kh
+0.121	0.373	0.634	hudng ngoei, hokc khbng quan tam cham lo cho gia dinh.
+0.199	0.327	0.674	Ban doc o the ting hop nghien atru nhimg difu vire thultd
+0.123	0.303	0.747	tren, se td hon khi biet d cung d6 nio. Neu Thai Am ddng d0 wa
+0.121	0.280	0.748	chinh difu khhc, thi co the tham khko b ckic muc co lifn quan tront
+0.123	0.259	0.092	tiet nay.
+0.198	0.213	0.171	（9） Tham Lang
+0.195	0.162	0.510	•Tham Lang dfc tpa d hai cung Ti hokc Nge
+0.199	0.138	0.670	Tham Lang dbc toe d hail cung Ti hotc Ngo. d6i curg i Ti
+0.121	0.116	0.746	Vi. Do d oung Ngo thi Th Virhap mifu, nen Tham Lang cin ongf
+0.118	0.075	0.248	NOLM TWIN GUM I CAP

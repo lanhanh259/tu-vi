@@ -1,0 +1,32 @@
+0.351	0.919	0.169	Cung phu thê có Tham Lang:
+0.351	0.897	0.346	Tình trạng Tham Lang độc tọa ở cung phu thê có ba loại kết
+0.310	0.875	0.385	cấu, một là Tham Lang ở cung Tỉ hoặc Ngo, hai là Tham Lang ở cung
+0.310	0.854	0.387	Dân hoặc Thân, ba là Tham Lang ở cung Thìn hoặc Tuất, ba loại
+0.310	0.832	0.387	(đúng ra phải nói là sáu cách cục) Tham Lang khác nhau này sẽ có
+0.310	0.811	0.387	hoàn cảnh tinh yêu hôn nhân hoàn toàn khác nhau. Không được hể
+0.310	0.791	0.190	thấy Tham Lang thì coi như nhau.
+0.351	0.766	0.341	Trường họp Tham Lang toa thủ cung phu thể ở cung Tỉ hoặc
+0.313	0.747	0.382	Ngọ: Vì "Vũ Khúc, Thiên Tướng" là người thông minh, nhiệt tâm.
+0.310	0.727	0.385	nhẫn nại và bên chí phong cách hành sự bảo thù, vũng vàng, cần
+0.310	0.704	0.385	thận, rất thực dụng. độ lượng, tư tưởng tinh cảm cũng khá cao nhã;
+0.310	0.684	0.385	còn người phối ngẫu Tham Lang thì có tham vọng lớn, luôn toan
+0.310	0.658	0.385	tính cho tương lai, đầu óc tính toán mau lẹ lại giỏi quyền biến, giàu
+0.310	0.640	0.385	tỉnh cảm nhưng không chuyên nhất, rất có duyên với người khác
+0.313	0.616	0.379	giới, miệng mỗm lanh lợi, rất biết nói chuyện; phong cách hành sự
+0.310	0.596	0.382	hay khoa trương, huênh hoang; thái độ sống chỉ lo cho bản thân, mặc
+0.310	0.576	0.385	kệ người bạn đời, cho nên mỗi rằng buộc của cuộc hôn nhân này là
+0.310	0.552	0.256	tùy thuộc vào người phối ngàu. (Xem hình 12)
+0.667	0.513	0.023	THÁN
+0.385	0.446	0.018	THÔN
+0.672	0.446	0.018	DSU
+0.426	0.429	0.162	Tham Lang toa thì cung phu tể .
+0.603	0.426	0.033	Taate Lea
+0.472	0.412	0.056	6 cung Ngo
+0.382	0.380	0.018	MÃO
+0.669	0.379	0.023	TUAT
+0.485	0.246	0.033	H. 12
+0.344	0.200	0.349	Trường hợp Tham Lạng tọai thủ cung phu thể ở cung Dân
+0.308	0.180	0.385	hoặc Thân: Người "Từ Vì, Thiên Tướng" có tính cần thận, ưa sĩ diện,
+0.305	0.160	0.387	hơi cầu toàn, cõ chấp, những gì bản thân đã nhận định sẽ khó thay
+0.305	0.120	0.079	THIÊN CƠ LUẬN
+0.667	0.113	0.023	175

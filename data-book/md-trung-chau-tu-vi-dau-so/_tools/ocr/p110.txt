@@ -1,0 +1,37 @@
+0.201	0.938	0.517	"Thiên Cơ, Cư Môn" đồng độ, cũng chú về gãy.
+0.205	0.914	0.661	Thiên Ca hội hợp với sao cát thì tâm nhân tử; hội hợp với
+0.125	0.892	0.741	hung sát tình thi nước da trơn dầu; chủ về tính nóng vội, nhiều cơ
+0.125	0.870	0.725	mưu, hay thay đối, hiếu động, hiếu học, nhưng dễ rơi vào áo tưởng,
+0.203	0.846	0.665	Thiên Cơ gặp nhiều sao sát, kị, nếu sự nuôi dưỡng, giáo dục
+0.123	0.823	0.470	hậu thiên không tốt, sẽ dễ theo đám hạ lưu.
+0.199	0.800	0.667	"Thiên Co, Thái Ảm" đống độ, ánh mắt linh động mà sâu
+0.121	0.778	0.057	lắng.
+0.195	0.755	0.671	"Thiên Ca, Thiên Lương" đồng độ, ánh mắt lạnh lùng,
+0.121	0.732	0.478	nghiêm khắc mà không uy hiếp người khác.
+0.197	0.709	0.559	"Thiên Ca, Cự Môn" đồng độ, ánh mất phủ phiếm.
+0.195	0.685	0.161	- Thái Dương
+0.199	0.662	0.671	Sác mặt hồng trắng, hồng vàng, hoặc kèm sắc tía hồng.
+0.119	0.638	0.431	Khuôn mặt đấy tròn, hoặc mặt dài trờn.
+0.199	0.615	0.669	Thái Dương ở cung Ngọ, chủ về thân người cao to; ở cung lạc
+0.119	0.591	0.749	hãm, thân người vừa hoặc lùn; ở cung vượng thì thân người vửa
+0.119	0.569	0.749	hoặc cao. Tính tình rộng rãi, dễ dãi, độ lượng trung thành mà thông
+0.121	0.547	0.068	mính.
+0.199	0.524	0.626	Thái Dương Hóe Kị, chú về mất có tật, hoặc mất có tía đỏ.
+0.199	0.499	0.669	Thứi Dương ở cung miếu vượng, ánh mất có thấn. Nhưng
+0.121	0.477	0.540	cung Ngo quá vượng chủ về dễ bị bệnh tật ở mắt.
+0.199	0.453	0.670	Thái Dương Hóa Kị lại gøp sát tính, mất lớn mắt nhỏ, hoặc
+0.121	0.430	0.201	một cao một thấp.
+0.197	0.409	0.121	- Vũ Khúc
+0.199	0.384	0.665	Sác mặt xanh trắng, xanh đen, hoặc xanh vàng tóm lại hơi
+0.121	0.363	0.663	điểm chút sắc xanh. Khuôn mặt dài trờn, phần nhiều hơi gãy.
+0.201	0.340	0.665	Vũ Khúc ở hai cung Thin hoặc Tuất, là nhập "Thiên La, Địa
+0.123	0.315	0.357	Vòng", chú vẽ thân hình gily dài.
+0.201	0.294	0.665	"Vũ Khúc, Thất Sát" đống cung ở Mão, là chủ về thân hình
+0.123	0.269	0.741	máp mạp; ở cung Dâu, cũng có thân hình cao to. Ngoại trử những
+0.121	0.246	0.748	cung độ vưa thuật ở trên, đặc trung của Vũ Khúc là "thân hình nhỏ,
+0.121	0.225	0.744	giọng nói cao mà to"; tính quả cảm, cương nghị, lòng dẹ ngay thắng.
+0.121	0.203	0.746	không hiếm độc, có súc quyết đoán, nhưng phần nhiều đều có tấm
+0.119	0.179	0.747	nhìn ngắn; đa số đều có nhin thin chính trực; nhưng nếu Vũ Khúc
+0.121	0.157	0.745	Hóa Kị thì thấn sắc sẽ chuyển thình thâm hại, phần nhiêu không thọ.
+0.203	0.136	0.663	Vũ Khúc Hóa Kị má còn gấp sát tính, nấu các đường chí tay
+0.476	0.093	0.390	TRUNG CHÂU TỪ VI BẦU SỐ - TAM HỢP PHẢI

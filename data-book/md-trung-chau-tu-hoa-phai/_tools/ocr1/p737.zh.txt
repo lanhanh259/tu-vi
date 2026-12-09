@@ -1,0 +1,32 @@
+0.216	0.918	0.569	menh, ching ta phai tim hieu su kifn xay ra ngau nhien do anh
+0.216	0.895	0.569	huong cat hung cua Juu nien Mau Ti. Nhung Hoa Loc da gap Hoal
+0.219	0.873	0.569	Quyen trong cung huynh de cia Juru nien, d6 la noi nim Mau Ti co
+0.216	0.850	0.569	co hoi kiem dugc tien hoac hoanh tal. Duong nhien sao Hoa Quyen
+0.216	0.830	0.572	lai bitn thanh Hoa LAc hoic sao H6a Quytn gip sao H6a Loc, deu co
+0.216	0.807	0.457	y nghia khac nhau （chiing ta se tim hieu de tai nay sau），
+0.275	0.785	0.509	Nhumg cic ben dimg cho ring "cd tfen" la vin may min，
+0.216	0.763	0.572	trong cing mot dftu kifn, lic cung quan J6c cia lunu nien gip “Song
+0.216	0.740	0.572	Ki". nhu viy trong cung huynh de cia luru nien se co diem tugng
+0.216	0.718	0.572	phai chia ra de tri mot khodn tien Jon, do co the ta tfen bi thuing
+0.216	0.695	0.175	hoit tien cip duing.
+0.275	0.662	0.342	9.4.3.Tim Inu nien img nghifm se kifn
+0.275	0.615	0.223	（2） Cing loai tuong xung：
+0.275	0.595	0.513	Bat kE H6a Ki ［nim sinh］ xung dja ban, hay Hoa Ki ［dei vin）
+0.216	0.572	0.569	xung thien ban, ndu Ih cung chirc cing logi xung nhau, diu thude
+0.216	0.550	0.569	tnuong hop nay. Lic cung chire cing loai xung din nhan bin, do la
+0.216	0.528	0.572	nim timg nghifm. Vi du: cung tai bech cia dal vin c6 H6a Ki Idei
+0.216	0.505	0.572	vanl xung cung thl bach cia nguyin cuc, d6 Ia cung tii bach "cing
+0.216	0.483	0.572	loal tuong xung"； lic cung Inu nien tring difp vail cung thuien di cia
+0.216	0.462	0.572	nguyin cuc, cung thi bach cia dai vin c6 H6a Ki Idoi van］ lai tring
+0.216	0.438	0.572	diep voi cung tili bach cia Iuru nicn, vi vay luru nien niy se tmg
+0.216	0.417	0.572	nghiem. Euong nhitn, neu sang Juu nien khdc, cung tai bach cia lnu
+0.216	0.395	0.569	nitn co kit cfu khong cft Joi. cang co khh ning xdy ra sur c6 bit lgi ve
+0.216	0.372	0.227	tai chinh trong Iuru nien.do.
+0.275	0.327	0.186	（2） Xung cung menh：
+0.275	0.305	0.509	Cung menh Ia chi sodi, bat ke cung chirc nio cta dia ban
+0.216	0.282	0.569	cing khong duge dE Hoa Ki Jdai vin］ xung cung menh cia thien
+0.216	0.260	0.569	ban. NGfu bi xung iic den hru nien tring voi cung bi xung, thi phai
+0.216	0.238	0.572	cin thin, se xiy ra ton that theo y nghia cia cung chirc din xung. Vi
+0.216	0.218	0.569	du nhur: cung phu miu cia nhan ban c6 H6a Ki ［dai vin］ den xung
+0.216	0.195	0.569	cung menh cia thien ban, thubng phai phong viin de sic khbe cia
+0.216	0.173	0.364	cha me, nghifm trong. co thf co tang.cha me.

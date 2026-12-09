@@ -1,0 +1,37 @@
+0.351	0.919	0.344	• Sdu cung im: cung huynh de, cung tir ni, cung tst ach, cung
+0.308	0.897	0.221	no bos, cung dien trach, cung phu mju
+0.346	0.875	0.346	• Sdu cung not cung minh, cung tai bach, cung quan Ic.
+0.308	0.854	0.254	cung dien trach, cung phic dirc, cung it ach
+0.349	0.832	0.344	• Sdu cung ngoai: cung huynih de, cung phu the, cung tie niz
+0.308	0.811	0.236	cung thien di, cung no bic, cung phu miu.
+0.349	0.791	0.344	Trong cich phin logi trin, thi cich phin loai "sdu cung
+0.308	0.768	0.385	duong vi stu cung Sm" hh khing co tranh cai, vi cung durong lh s6k，
+0.308	0.746	0.385	cung im lh s6 chin, nhung chch phin loai "sdu cung noi va sfu cung
+0.308	0.726	0.215	ngooi" thi co y kitin bat d6ng. nhu sou：
+0.349	0.704	0.344	Thong thubng trong vin dung Dfu S5, ngvoi ta cho ring sfu
+0.308	0.684	0.385	cung noi lh: cung minh cung thi bech, cung quan We, cung difn
+0.305	0.660	0.387	trach, cung phic dic, cung tit ach. goi lh 'ngi cung'： vh sdu cung
+0.305	0.638	0.387	ngooi lk: cung huynh de, cung phu the, cung ti na, cung thien di
+0.305	0.618	0.262	cung no bbc, cung phu mbu. goi lh "tha cung-.
+0.349	0.596	0.344	Chc danh gia TU Hoa phai, vi du nhu Kihim Thien Min Sti
+0.305	0.574	0.387	Minh Hoinh hole Dei Dich Ngayin Ti Duong dfu lly cung mfnh，
+0.305	0.551	0.387	cung tai bach, cung quan Wkc, cung din trach, cung phic dic, cung
+0.308	0.530	0.385	tit ich （hie cic cung vi "1'. “5.6 9. “10， "117） dinh lh “ngi
+0.305	0.507	0.387	cung”. Cin Phuong Ngoai Nin Tang Quke Hing thufe Hh Lac
+0.308	0.487	0.385	phai thi lai cho ring cung mfnh, cung huynh de, cung thi bach, cung
+0.308	0.463	0.385	cit ich, cung quan lc, cung difn trach （tie chc cung vi "1”. "2"."5"
+0.305	0.443	0.387	6. -9"， “107） lh “ngh cung.. Hai ben khic nhau 6 cung phic dic
+0.305	0.419	0.174	（"11"） va cung huynh de （2）
+0.349	0.397	0.344	Ngodi ra, thc gid sach Cira Thitn phi binh xult ban gin day cho
+0.308	0.375	0.385	ring sdu cung nfi nhu cung mfnh, cung tai bach, cung tit ach, cung
+0.308	0.354	0.385	quan Ifc, cung difn trach, cung phic dic （nic cic cung vi "1”， "5".6，
+0.308	0.332	0.385	9'.“10."117 h “ngi cung'： cin de xust bin cung trong si d6 mhu
+0.308	0.308	0.385	cung menh, cung tai bach, cung quan lic, cung ditn trach （Nirc chc
+0.305	0.288	0.274	cung vi"1". "5'. 9'.-10）goi l "tur thin cung'.
+0.349	0.264	0.344	Tren Ia thuy et minh Bkc phai Phi Tinh Tie Hba Tie Vi DSu So
+0.308	0.244	0.385	da can cir cau "nhat luc ding ting cinu cung ting khi" cia Ha Dol
+0.305	0.221	0.387	Lac Thur de lip thuyet: Ha D6 la the, Lac Thu la "dung"， mal
+0.308	0.199	0.385	nguyen cuc lah thiin bin, duong nhin Liy Ha D6 l the dE bai b6, tirc
+0.305	0.178	0.297	Ia tuan theo nguyin thc "nhat luc cing ning"de dinh，
+0.349	0.155	0.344	Vi minh ban lay ckc ourg tam phuong menh, tai, quan lam
+0.495	0.116	0.197	TRLNG CHAE TE VIDAUSO -TI HOA PLAI

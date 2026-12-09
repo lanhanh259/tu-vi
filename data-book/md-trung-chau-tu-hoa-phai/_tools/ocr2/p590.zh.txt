@@ -1,0 +1,34 @@
+0.308	0.919	0.364	kifim sodt cam xic cia mninh, duoe vay thi thanh tnu caing Iin hon
+0.349	0.875	0.154	Cung quan Ioc co Hoa Lic
+0.349	0.854	0.344	H6a Lic Bh chii ve "nhitu'： cung quan lie co Hba Lic, ngoal
+0.308	0.832	0.385	cong viec chinh, con thich kietn nhigm, Lam thim bin thoi gian, val
+0.308	0.811	0.387	dfu tur vao nghe nghitp khsc, nghe gi cing bitt nhung lai khing
+0.308	0.790	0.387	chuyin sau. VE giao sE d5i ngogi ho quen bitt sat nhieu ngudi, va rat
+0.310	0.766	0.382	anh le nhay bin trong nghe nghitp: diy lh nhing uu difm tgo ra rat
+0.308	0.746	0.385	nhifu co hoi trong sur nghitp. Ntu menh to sm dinh cho minh
+0.308	0.724	0.374	huGng di, chuyin tam tin luc thi ngiy thinh cing se khing qud xal
+0.349	0.682	0.172	Cung quan Joc c6 H6a Quyfn：
+0.349	0.660	0.344	VE cong vifc ho ki vong khh cao vi c6 tinh clu todn, rait co
+0.308	0.636	0.385	ning Iuc Lhp ke hogch, co yiu ciu cao doi voi bin thin, co ning luc
+0.308	0.616	0.385	canh tranh vh tinh thin toan tinh cho tuong lal, co nhifu difu kitn da
+0.308	0.594	0.387	dupe thing chikc nhanih, nhung phii phoi hop voi cic sao d cung
+0.308	0.572	0.385	menh va cung thi bach. NEu cung minh va cung tai boch co chc sao
+0.308	0.549	0.385	xdu, rat co the ngvoi nay co tinh co dfc va tr danih gih minh qud cao，
+0.308	0.529	0.385	hosc cho raing minh uyin thim qod it ngubi hifu duoc, La ngubl co
+0.308	0.507	0.385	minh s5 vit va, khong cin phii dse thdic lim vife. Lic lam o chip dhi
+0.308	0.485	0.385	quin se nghiem khfc hon 6ng chd. So voi trubng hop cung quan Ioe
+0.308	0.463	0.385	c6 Di La, mot lh ho lim vikc nghiem tic hon, hai lh ho rat co ning
+0.310	0.441	0.382	Iuc canh tranh. Day ih uu dim o nol lam vifc, nhung khing nin boc
+0.308	0.421	0.128	16 qus nhieu nhue khE
+0.349	0.377	0.162	Cung quan Ioc co Hoa Khoz：
+0.346	0.355	0.346	Lam vife c6 phuong phip, l unu ditm cia ho trong nghe
+0.308	0.333	0.385	nghitp. Trong nghe nghitp ngudi ta ral qug trong thanh danh cia
+0.308	0.313	0.385	minh tapo, xem d6 lh nifim vinh du cia noi Lam vikc. Mic di vE nghal
+0.308	0.291	0.385	nghitp rit binh yen thuin ioi nhung cing phai canh gihc, gitr gin
+0.308	0.271	0.354	sixe chitin dsiu, thi menh to moi co the ding ving o chb bat bai/
+0.349	0.226	0.149	Cung quan I6c co Hoa KF：|
+0.349	0.204	0.344	Phsn nhifu se ket hon muin, c6 khuynh huong nghitn cong
+0.308	0.182	0.385	viec, co khuynh huing tuy bupc minh phai lam cho xong cing vifc
+0.308	0.162	0.385	nhurng hifu sult cong vife khing caol Say mhe cing vife lh uu difm
+0.308	0.113	0.021	590
+0.492	0.120	0.200	TRLNG CHALTIFVI DAU SO -TET HOA PHAI

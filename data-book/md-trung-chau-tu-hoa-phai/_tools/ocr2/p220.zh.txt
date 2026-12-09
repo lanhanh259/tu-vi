@@ -1,0 +1,35 @@
+0.308	0.918	0.387	lam nhimg nghe lien quan dein du lich, nghi mat. Thai Am doc toa
+0.305	0.894	0.379	cung Thin hofc Tuit cing c6 khuynh huing nghenghitp tuong t.
+0.346	0.874	0.349	- T6 hop “Thien Co, Thsi Am'， vi cung quan lie co Thien
+0.305	0.852	0.390	Ding se lam ting them tinh chit mifng ludi va tinh chat khong Gn
+0.308	0.832	0.387	dinh, c6 co hoi rat Win theo linh vue kinh doanh nhu thoi trang, lam
+0.308	0.810	0.387	dep. mi phim, v.w.. Cid sir c6 H6a Khoa, hay hinh thinh cach ayc
+0.308	0.785	0.328	"Co, Nguyft. Dong, Lurong thi cing co the Lim cing chirc
+0.345	0.768	0.066	•T6 hop
+0.408	0.768	0.287	-Thien Dsng, Thii Am- se vi Thien Co, Thien
+0.305	0.744	0.374	Luong "gioi bin binh phip' nin thich hop cing vifc Lip ke honch
+0.349	0.700	0.169	Cung tai bach co Tham Lang
+0.349	0.678	0.346	Tham Lang Ih sao diy duc vong cing lh sao rat co thd doan
+0.305	0.658	0.390	va ning Iuc: ldc no o cung thi bech thutng thuing xi sur rat kikeo，
+0.305	0.638	0.392	gioi trG thi thong minh vit khing gian xo nhumg nim duoc ytlu t6
+0.305	0.616	0.390	nhan hoa, co the bitin viin de phic tap thini don gidn, xir li rat gon
+0.305	0.594	0.390	ging. Tham Lang ding cung wi Hbs Tinh goi Bh "Hba Tham cich”，
+0.305	0.572	0.390	thich hop ch vin Lin va, thuning thuring thi nlng ta sang vin
+0.308	0.551	0.387	tnugng, co bifu hifn vugt bbc Tham Lang ding cung vi Dia Khong
+0.308	0.529	0.385	hay Dia Kitip de co khuynh hudng tn giho, se thbng dat thien co，
+0.308	0.505	0.385	khong phai lh phim phu tuc ti. Cic 15 hop Tham Lang o cung aiil
+0.349	0.460	0.346	• Tham Lang dfc toa co hai nhdm o cung Ti halc Ngo vh d
+0.305	0.439	0.390	cung Thin hofe Tuat, dfu la Phi QuSn dfc toa cung quan I0c, vi bien
+0.308	0.416	0.387	d6 thinh boi trong cing vifc kins Kom, qus trinh Lam vifs gian kh6.
+0.305	0.396	0.390	nen thich hop chc nghe nghitp Lao luc vE kf thujt, cing co the lim
+0.305	0.374	0.162	nghiep v c6 tinh khai sing.
+0.349	0.352	0.349	• T6 hop Ti Vi. Tham Lang' cung Mio hofe Diu, do
+0.308	0.328	0.390	phong cich hinh su Ling man, nen khh thich op lam nhing nghe
+0.308	0.305	0.387	nghifp lien quan den mi thuft, nghe thuit nhur qudng cio, qubn li.
+0.308	0.285	0.341	hodc lam viec trong nginh giai tri, du lich, nghi mat, Sm thuc
+0.349	0.263	0.344	• T6 hop "Liem Trinh, Tham Lang' o cung Ti hole Hoi dfu
+0.308	0.241	0.387	Ia sao nghe thujt nin thich hop v6fi cing vife sing thc lien quan dein
+0.308	0.219	0.323	chir nghia hay mi thujt, lamn gibo chic cing rat thich hop.
+0.351	0.175	0.151	Cung tai bach ci Cu Mim：
+0.351	0.153	0.344	Thing thuong nguti ta cho rang Cu Min lh sao due vao
+0.497	0.113	0.195	TRING CRAU TI MIRAT SO-TII ROA PHAI

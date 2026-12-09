@@ -1,0 +1,37 @@
+0.209	0.937	0.211	3.1.11. Thien Tuong
+0.209	0.915	0.643	Thien Tuong mieu d ba cung Ti, Siru, Dan; ham o hai cung
+0.135	0.890	0.107	Mao, Dau.
+0.209	0.871	0.645	Thien Tuong la sao thir hai cua Nan Dau, thubc duong thiy.
+0.136	0.848	0.195	hoa khi thanh "an"
+0.207	0.826	0.645	Dic diem cua sao "an" la cong chinh, cain than, phain nhieu
+0.133	0.803	0.721	suot doi chi lam mot nghe, hiem khi dimg nui nay trong nui no, tot
+0.133	0.781	0.721	nhat la lam cong chirc. Ban than sao"ah" co the thien ma cing co the
+0.133	0.759	0.719	ac, nhumg thien ac deu do nguoi gitr "ain".Ti du nhu "ain" d tren
+0.133	0.735	0.719	phap duong. co the lam cho nguoi ta phi quy, cot nhuc doan tu, ma
+0.133	0.711	0.721	cing co the khien nguoi ta bi hinh phat, gia pha nguoi li tan, thien ac
+0.133	0.691	0.719	khac nhau la do ngudi gitr "an" sir dung. Cho nen ngudi co Thien
+0.133	0.666	0.721	Tuong thi cung menh, tuy co long chinh nghia, nhung cing co the
+0.133	0.643	0.183	tra nen mem yeu.
+0.205	0.622	0.649	Thien Tuong d tren troi co ham y turong tu nhu te turong hoac
+0.133	0.600	0.721	quan sur; trung voi chi nhan, vi chi nhan ma lap muru lap ke, lay su
+0.131	0.576	0.723	Ipi hai cua chi nhan lam su loi hai cua ban than: vi vay Bip sao cat
+0.133	0.554	0.719	thi cat, gip sao hung thi hung. Cho nen d 12 cung. Thien Turong tiy
+0.133	0.531	0.540	theo cac sao hoi hop ma phan biet cat hung thien ac.
+0.207	0.509	0.645	Nguai co Thien Tuong thi menh, cung rat dE bi hoan canh xa
+0.131	0.485	0.723	hoi gay anh hurong. Pham boi canh van hoa xa hoi khac nhau, di ket
+0.131	0.463	0.721	cau menh ban turong dong, thi su tao ng6 cia menh van cing khac
+0.131	0.442	0.136	nhau rat lom.
+0.205	0.417	0.647	Thien Tuong o cung menh hoic cung than,gip Hoa LGc va
+0.131	0.395	0.721	Thien Luong giap cung. la cach "Tai am giap an"， chi ve phi quy
+0.131	0.373	0.721	vinh hoa, huong thu vui ve. Thien Tuong d cung menh hoic cung
+0.131	0.351	0.723	than, Bp Hoa Ki va Kinh Duong giap cung, la cach "Hinh ki giap
+0.131	0.328	0.602	an"， chi vE co nan lao ngyc, kem co hinh hai, thuong ton.
+0.205	0.306	0.649	Thien Turong thi menh, khong c6 chinh difu chi vE tri luc
+0.133	0.284	0.616	vay chieu, gp Hba Tinh, Linh Tinh xung pha, dE bi tan tat.
+0.207	0.261	0.647	Ni menh Thien Tuong, ki hoi hop Van Xuong, Van Khic，
+0.133	0.238	0.263	chu vE tinh cam n6i song.
+0.207	0.193	0.211	3.1.12. Thien Lurong
+0.207	0.170	0.647	Thien Luong mifu & bon cung Ti, Ngo, Dain, Mao; ham & ba
+0.133	0.150	0.193	cung Ti, Dau,Hgi.
+0.131	0.102	0.041	140
+0.466	0.104	0.388	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI

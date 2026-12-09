@@ -1,0 +1,37 @@
+0.279	0.922	0.506	S6"4" va ~g" las6 the thupc kim va s6 dung cing thuoc kim.
+0.219	0.898	0.569	56"4" la con cai, so "g" la quan loc. Cung quan loc la cung vi hanh vi
+0.216	0.875	0.572	cia doi nguoi. Trong quan nifm gia dinh, co the xem con cfi la ket
+0.219	0.853	0.569	qua hanh vi cua mot nguoi: nhung cung tir nir cing chu ve dio hoa，
+0.216	0.833	0.216	Ia hanh vi chude dao hoa.
+0.271	0.812	0.517	S8"5"va"10~ la s6 the thuoc tha va sb dung thube thiy. so
+0.219	0.790	0.565	"'5" la cung tai bach, la tien bac; s5 "10" la cung dien trach, la "kho".
+0.216	0.768	0.572	Cho nen Hoa Loe nhip cung tai bach thi khong phai la thuc,vin con
+0.223	0.745	0.361	oi tieu xai, nhap cung diin trach moi la thuc.
+0.275	0.723	0.509	S6 ~6" va "11"， s6 ~7" va "12" la guy nguyen. Cho nen cung
+0.216	0.702	0.572	phiic die la cai phic ma than tam cia mot ngvbi duoc hudng: cung
+0.216	0.678	0.520	phu miu con Ia tre lurc ben ngoai, la truing b6i, clp trin, v.v.
+0.271	0.658	0.517	Tir Vi Dliu S6 khbi nguon tie Ha Lac Dich H, di la dilu khong
+0.216	0.637	0.569	con tranh csi. Lien quan din Dich l eia Ha Lac, tic la nhit nguyit.
+0.216	0.612	0.569	im duong bitin hda viy. Cho nen Diu S6' khong phli chi co "Diiu"
+0.216	0.592	0.572	（do luing）. ma con c “sa™； ham nghia cia "so chinh la "bieh hoa".
+0.216	0.570	0.572	Nhung Iusn vit phuong difn "se" cia Dlu St, ma chi thelt vt mea
+0.219	0.545	0.487	quan he gida cdc cung voi Ha Do thi cang chura di ro rang.
+0.271	0.523	0.517	Trude tlen ching ta bin vi Ha Bd, s6 Hh DO la tie "！" den
+0.219	0.502	0.565	“10"， tong cong c6 10 sd, dhy lh s5 "thien dia"， cang tic ia o6 cia van
+0.219	0.478	0.565	vit tur nhien, la tuong cia tien thien, tuong "dhien". Neiu lfy chc so
+0.219	0.458	0.565	duong cong loi la "25"， che sdi amm cong Jai lh 30. cong csc s5 am va
+0.219	0.435	0.565	cie sd' duong, tGng cong Ia "55". Vi viy c6 nhan not： “S6 thien dja la
+0.219	0.412	0.561	“55"， Ih thanh bith hoa ma hanh quy thian”（天地之數五十有五，
+0.219	0.390	0.569	以成燮化而行鬼种也 Thien din chi ngi thap hieu ngi, dr thinh bith hot
+0.219	0.368	0.569	nhi hanh guj thian ai）， tukc sd cia van vat deu do s6 cia thien dia hba
+0.219	0.345	0.097	sinh ma co.
+0.279	0.323	0.506	Neu liy s6 cia Ha Do ma trir di “10"， thi thanh s6 cia Lac
+0.223	0.302	0.561	Thu, day la s6 cio hau thien, Ia tugng "dja". Lay s6 sinh cia Ha Do
+0.216	0.278	0.569	（tir tuong "1, 2, 3, 4"） phan chia thanh am duong “2" va "4" Ja kim
+0.216	0.257	0.572	vi hoa "gino dich ma thianh Lac Thu. S6"5" roi vao tnung uong la
+0.216	0.237	0.572	bst ding. Tai sao la bat ding? Mia 86 "5" 1i gi? Noi mot cach dom
+0.219	0.213	0.569	giin, do la ngi hanh. NEu s6 "thien dja" cia Ha Do trir di "5" （ngu
+0.219	0.192	0.569	hanh）， la dieu ma Ha Lac li s6 goi la "s6 dai dien" （s6 "thien dio" la
+0.219	0.170	0.416	"55"， trir di s6 tifu dien "5"， thi thanh s6 dai dien）.
+0.279	0.147	0.509	Nhu caic ban di biet, s6 "5"， tuc la s6 ngi hanh, ma s6 sinh
+0.219	0.105	0.152	KHAM THICN Ri NGHI

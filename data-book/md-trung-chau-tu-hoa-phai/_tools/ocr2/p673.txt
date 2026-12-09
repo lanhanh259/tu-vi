@@ -1,0 +1,33 @@
+0.328	0.919	0.146	Cung huynh đệ có Từ Vi:
+0.328	0.894	0.367	Người cung huynh đệ có Tử Vì, phân nhiều gia thế của "một nửa
+0.305	0.872	0.390	kia" không được tốt, nhưng thường thường cha mẹ của họ lại có thể
+0.308	0.850	0.387	rất mạnh, không những không biết giao lư, mà còn ngang ngược, độc
+0.305	0.828	0.387	đoán, đôi với con cái (tức là "một nửa kia" của bạn) họ tuyệt đôi bảo
+0.308	0.806	0.385	vệ những sai 15m của minh, đánh chó cũng phải kiêng chủ nhà, trừ phi
+0.308	0.785	0.387	mệnh tạo cũng có thế rất mạnh, nữu không "khí thể" của gia đình "một)
+0.305	0.763	0.390	nửa kia" nhất định sẽ áp đảo mệnh tạo, sau cùng "lưỡng quyền nan|
+0.305	0.741	0.226	địch tử thú, mãnh hồ nan địch quần hố.
+0.328	0.692	0.264	6.3.9. Bạn và người ấy chính lịch quá nhiều?
+0.328	0.636	0.367	Bạn và "một nửa kia" thực sự chỉnh lệch nhau quả nhiêu? Rốt
+0.305	0.616	0.387	cuộc có lấy nhau được không? Môn đăng hộ đối, tính cách và hoàn
+0.305	0.593	0.387	cảnh xuất thân tương tự nhau, có thể lấy nhau hay không? Hoặc khác
+0.308	0.571	0.385	nhau như đông với tây, có thế bố túc cho nhau không? Trong Từ Vì
+0.305	0.549	0.387	Đầu Số, cung phu thể là vị tri để xem tính cách của người yêu (hay)
+0.308	0.529	0.385	đối tượng hôn nhân); cung thiên di có thể xem về cách xử sự và năng
+0.305	0.505	0.387	lực nghẽ nghiệp của "một nửa kia"; cung phụ mẫu và cung huynh đệ
+0.305	0.483	0.387	có thế dùng để đoán hoàn cảnh trưởng thành và tính cách của cha mẹ
+0.305	0.461	0.387	"một nửa kia"; cung tật ách thì có thể đoán ra trạng thái đào hoa của
+0.305	0.441	0.387	người phối ngàu. Nếu trong các cung này có Thiên Co, Thiên Đồng.
+0.305	0.419	0.387	và Hóa Quyền thì khả năng xây ra biến hóa sẽ rất lớn. Bây giờ bạn thứ
+0.305	0.399	0.328	xem mình và người phối ngẫu có khác nhau nhiêu không:
+0.328	0.347	0.156	Cung phu thê có Thiên Cơ:
+0.328	0.320	0.364	Sách Từ Vi Đầu Số toàn thu 9 Rt 4 R *: F nói: "Thiên Cơ, vợ nên
+0.305	0.298	0.387	là người trẻ tuổi cương cường. lấy chông nên là người lớn tuổi" (*.4.)
+0.308	0.278	0.385	# + -y R( M 2. t. TRA** Thiên Co, nghỉ niên thiếu cương cường
+0.305	0.254	0.387	chi thể, khả phôi phu nghi trưởng)*; thông thường cung phu thê có
+0.305	0.234	0.387	Thiên Co, bát luận nam mệnh hay nữ mệnh đêu sẽ chênh lệch tuổi
+0.308	0.199	0.377	• Câu trên còn có cách chẩm câu khác như sau: ~Thiên Ca có thể lậy người trẻ tuổi
+0.308	0.178	0.367	Cuơng cuờng vợ có thể ly cn H/HA
+0.305	0.162	0.341	Thiên Cơ nghĩ niên thiều cương cuòng chi. thế khi phối phu nghi trưởng)
+0.305	0.120	0.077	THIÊN CƠLL ÂN
+0.672	0.121	0.018	673

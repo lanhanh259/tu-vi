@@ -1,0 +1,37 @@
+0.216	0.920	0.565	nhin ra phương cach kiếm tiên va cach tieu xai tien cua mệnh tạo
+0.216	0.897	0.569	Neu cung tài bạch co hai sao A và B tọa thu, lục sao A tự hoa Quyen,
+0.216	0.877	0.572	tức là theo tập tính của sao A tự Hóa Quyền mà mang tiên ra phát
+0.216	0.853	0.572	tán, trường họp sao A mạnh hơn sao B, vậy có thể còn dư tiền để
+0.216	0.833	0.524	nhập vào cung huynh đệ ("kho tiền" của cung tài bạch) không?
+0.275	0.790	0.268	(3) Cung tài bạch tự Hóa Khoa:
+0.275	0.767	0.513	Trường hợp có sao Hóa Khoa [năm sinh] tọa thủ cung tài
+0.216	0.745	0.572	bạch, là ý tượng: cách làm việc có phương pháp rõ ràng, không hèn
+0.216	0.722	0.572	mà cũng không gây hãn, hợp tinh họp lí, sẽ không làm người gian.
+0.216	0.702	0.572	dù ở cùng với người xấu vẫn không xấu theo. Xem về kiếm tiên, họ
+0.216	0.678	0.572	dựa vào tố chất chuyên nghiệp để mưu sinh, lấy tiếng tăm, danh
+0.216	0.655	0.572	vọng để thủ thẳng trong nghề nghiệp, không ưa đầu co, cho nên sẽ
+0.216	0.635	0.572	không làm những nghề nghiệp hay công việc gặp nhiêu sóng gió
+0.216	0.612	0.572	hung hiểm, chi cầu yên ổn, vi vậy thích hợp làm công việc ốn định
+0.216	0.590	0.141	để hưởng lương
+0.275	0.568	0.513	Còn trường hợp cung tài bạch tự Hóa Khoa, "sân khấu phát)
+0.216	0.545	0.572	huy" của họ không bằng trường hợp Hóa Khoa (năm sinh): tự Hóa
+0.219	0.525	0.565	Khoa là "Khoa xuất", tức là sao hóa phí xuất từ cung tài bạch, cho
+0.219	0.503	0.565	nên người có kết cấu này thuộc nhóm đi làm việc hưởng lương đầu
+0.216	0.478	0.572	tư chó minh có một nghề nghiệp, nhưng không nhất định là người
+0.216	0.457	0.572	trong giới chuyên nghiệp, lúc lâm vào tình trạng không còn cách nào
+0.219	0.437	0.387	khác mới hiến thị công dụng của tự Hóa Khoa.
+0.271	0.412	0.517	Dưới đây là các ý tượng cơ bản của trường hợp cung tài bạch
+0.216	0.392	0.123	tự Hóa Khoa:
+0.271	0.368	0.517	(1) Nếu trong cung tài bạch không có tứ hóa [năm sinh), cũng
+0.219	0.348	0.569	không có cát tinh Tà Phụ, Hữu Bật đồng cung, mà có sao tự Hóa
+0.223	0.325	0.561	Khoa, là ý tượng: ở cương vị công việc, mệnh tạo không dựa vào
+0.219	0.305	0.565	năng lực chuyên nghiệp để thủ thắng cũng không có biểu hiện gì
+0.216	0.282	0.572	đặc sắc làm cho người ta chú ý, hơi bị động, thường tiêu cực nhiều
+0.216	0.262	0.572	hơn tích cục. Đối góc độ khác để luận, là chỉ cầu yên ổn mà thôi, nẽu
+0.219	0.238	0.569	gặp chuyện cũng không tranh công, nhưng có thể đùn đấy trách
+0.216	0.217	0.572	nhiệm hoặc mang lỗi lâm đỗ thừa người khác. Vì cung tài bạch tự
+0.216	0.195	0.572	Hóa Khoa có ý tượng: "bảo vệ bản thân", là bảo vệ việc làm, mà
+0.216	0.172	0.572	không tranh giành lợi lộc vượt quá giới hạn, cũng không dựa vào
+0.219	0.152	0.450	quyền thế để tranh giành tài lợi không phải của mình.
+0.216	0.102	0.030	S/8
+0.494	0.108	0.294	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHÁI

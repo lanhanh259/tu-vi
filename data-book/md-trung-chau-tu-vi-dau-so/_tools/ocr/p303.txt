@@ -1,0 +1,32 @@
+0.222	0.939	0.136	(2) Thiên Cơ
+0.221	0.920	0.637	Thiên Có thủ cung tật ách, thông thường chủ về hệnh gan,
+0.145	0.899	0.711	bệnh túi mật: hoặc lúc nhỏ bị nhiều nạn tai tật hệnh, dễ mắc bênh
+0.143	0.876	0.715	kinh phong ("phong" thuộc mộc, nên Thiên Cn còn chủ về kinh
+0.142	0.850	0.086	phang).
+0.217	0.832	0.642	Gan mật mắc bệnh, biểu hiện là can khi vượng làm đau da
+0.139	0.808	0.719	dãy, can vương tì hư làm cho co năng hấp thu dinh dưỡng hoạt động
+0.139	0.786	0.717	kém; hoặc chủ về can dương thượng kháng, xuất hiện chứng đầu
+0.137	0.764	0.721	choáng mắt hoa; nữ mệnh thì chủ về khinh nguyệt khô ít, đây là vì
+0.138	0.740	0.187	âm phận hao tốn.
+0.215	0.719	0.643	Nữ mệnh có Thiên Cơ thủ cung tật ách, lại có Thái Ảm, Hống
+0.139	0.696	0.721	Loan, Thiên Hi, Hàm Trì, Thiên Diều đồng độ, chủ về kinh nguyệt
+0.137	0.674	0.725	không điều hòa, đau bụng kinh, hoặc bệnh kín ở từ cung như từ
+0.138	0.650	0.138	cung hị lệch.
+0.213	0.629	0.647	Thiên Cơ có Kinh Dương, Thiên Hình, Đại Hao đống độ, chủ
+0.138	0.608	0.251	về căn phải phẩu thuật.
+0.214	0.584	0.649	Thiên Cơ nếu hội hợp với các sao thuộc thủy như Thái Ảm,
+0.136	0.560	0.727	Thiên Đồng, Vân Khúc, Hữu Bật, Hóa Ki, Thiên Diêu, Hồng Loan,
+0.135	0.539	0.729	Thiên Hi thì gọi là "Mẹ nuông chiều quá thì con hư" (mẫu từ diệt tử).
+0.136	0.514	0.727	mộc được thủy sinh thái quá, trái lại sẽ chủ về mộc bị bệnh, có thể
+0.136	0.493	0.727	ánh hưởng đến rối loạn hệ nội tiết, hoặc nhiệt độc, thấp hòa, bệnh vẽ
+0.133	0.469	0.470	gân cốt; về mặt bệnh lí đểu do âm hư gây ra.
+0.209	0.447	0.655	Thiên Cơ và Cự Môn đồng độ, là bệnh can mộc khắc tì thố,
+0.133	0.424	0.731	hiểu hiện là can khí uất thống, hoặc trường vị đầy hơi; gặp sát tình,
+0.131	0.402	0.734	Thiên Hư, Âm Sát tinh, thì chủ về bệnh âm thư". Nếu các sao nát, kị,
+0.131	0.378	0.719	hình, hao cùng chiếu hoặc đông độ, thì có khá năng ung thu dẹ dày.
+0.213	0.358	0.654	Thiên Cu và Thiên Lương đồng độ, cũng là mộc khắc tì thố,
+0.129	0.335	0.736	chủ vẽ vị thu nẹp không điều hòa, rối loạn tiêu hóa; gấp Kình
+0.129	0.310	0.735	Dương, Đả La, khì tháp hóa thương cân (thấp hón làm hại gân); lại
+0.127	0.252	0.271	'' Một loại bệnh nhet rết khó trì
+0.125	0.214	0.039	206
+0.476	0.220	0.388	TRUNG CHÂU TỪ VI BẨU SÔ - TAM HỢP PHẢI

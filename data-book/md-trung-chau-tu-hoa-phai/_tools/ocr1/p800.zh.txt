@@ -1,0 +1,36 @@
+0.216	0.917	0.569	cung vi phu mau cua cung phy mSu, tirc cung vi t6 phu trubng boi，
+0.219	0.893	0.569	Cung menh va cung phic dirc chia ra o hai cung vi."thien" va
+0.219	0.872	0.569	“nhan"， la "thien nhan hop nhar"， tire cd nhan t6.thira ke su di
+0.219	0.850	0.569	truyin cia doi trudc. Can cung menh la Nham, phi Hoa Lic nhip
+0.216	0.827	0.572	cung phic dirc, Loc chu ve “nhan" （nguyen nhin）， gop cung phic
+0.216	0.805	0.569	dic co cing can, di nghich hai cung quay ve cung minhy la g tuong
+0.216	0.783	0.572	benh cia menh tao co nguyen nhan tir t6 tien, thira ke di truyen cach
+0.216	0.762	0.041	doi！
+0.275	0.740	0.513	Bay gib ching ta quan sat cung tat ach cia nguyen cuc, la Ti
+0.216	0.718	0.572	Vi H6a Quyin ［nim sinh］ dong d6 voi Pha Quin & cung Miui; Tir Vi
+0.216	0.695	0.572	Pha Quan chi ve benh chimg thude he thOng tong than. Can cung t
+0.216	0.673	0.572	Ach la Dinh, phi Hoa Loc nhap Thai Am & cung phu the （tdc cung vi
+0.216	0.652	0.572	afen trach cia cung tit ach）. phi Hoa Kinhap Cur Mon cung menh
+0.216	0.628	0.572	Thai Am, Cu Mon deu chi ve bang quang, he thGng sinh thuc khi，.
+0.216	0.607	0.572	nieu dao, am bo. Cung tst ach phi Hoa Ki nhip cung menh chi ve
+0.216	0.585	0.572	mang binh tit kdo dai, benh chimng tftim phuc, khong cich nao chin
+0.219	0.563	0.197	dodn durge cin nguyen.
+0.279	0.540	0.509	Cung phic dire Ih cung vi tat ich cia cung tit dch, co chc sno
+0.219	0.517	0.569	Thien Bing Thitn Luong, Van Khac, Hiu Bat; cung phic dtc clng
+0.216	0.497	0.572	chi ve noi tam, thm tinh cia mfnh tao, ma Vin Khae wh HiOu Bat la
+0.219	0.472	0.569	“kReu tinh” （sao phdi dep）， phi Hoa Khoa nhap cung menh loi gip
+0.216	0.452	0.572	Vin Xuong, Th Phu. Ia "kitu tinh" thinh doi: menhi tg0 duong nhien
+0.216	0.427	0.572	co xu huong nir hoa. Xet d goe do nguyen nhin benh, Khoa chu ve
+0.216	0.405	0.572	sire khoe, Van Xuong vi Van Khdc, Ta Phu vi Htru Bit thinh doi.
+0.216	0.382	0.572	Vin Xuong va Vin Khic la tuyiin the, Ta Phu va Hou Bait oo nghia lh
+0.219	0.362	0.569	"nhieu". Noi cach khac, co the luan doan, cac tinh difu kE tren tu tap
+0.216	0.338	0.491	lia nguyen nhan tao thinh di tat luong tinh d sinh thuo khi.
+0.275	0.295	0.513	Lien quan dein vin de benh tat, tir xua dfin nay vin rat kho
+0.216	0.273	0.572	Iugn doin. Tiy theo hoan canh thay doi, anh hhubng cia t6p qufn im
+0.216	0.250	0.572	thuc va nhin t6 di truyitn, se tao thinh vo s6 banh ching ki le, dimg
+0.216	0.228	0.572	i goc do menh li Dsu St ma nbi, vdn khong cs cich nao bao gbm het
+0.219	0.205	0.565	duroc, khong phai hifn tuong nio cing deu c cach giail thich hop Ii.
+0.219	0.182	0.569	Cho nen phuong phap luin doan vira thuat & trin thuin tiy d tinh
+0.219	0.162	0.569	chat nghien cinu hoe thust, cho khong phai la tuyet dail, chi co the
+0.219	0.140	0.234	ding de tham khio ma thai.
+0.216	0.095	0.156	KHAM THIEN BI NGHI

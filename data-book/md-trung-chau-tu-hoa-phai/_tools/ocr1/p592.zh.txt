@@ -1,0 +1,37 @@
+0.216	0.918	0.569	menh chu ve 10 nim nay kiem dugc tien, nhumg cung tieu xai huong
+0.216	0.895	0.572	thu. Phuong phap xem cac cung khac nhu quan l6c, tai bach, ditm
+0.216	0.873	0.572	trach cang vay. Vi du cung quan Ioc c6 Hoa Lfc ［nim sinh］， con H6a
+0.216	0.848	0.572	Loc ［dai van］nhap cung quan loc, la Loc them Loc, chi ve 10 nam
+0.212	0.828	0.576	nay kifm durge nhieu tfen, nhung se ding s6 tien nay de khuEch
+0.216	0.807	0.572	truong syr nghifp. Cung tai bach co Hoa Lec ［nam sinh］. con Hoa Lox
+0.212	0.783	0.576	［dai van］ nhip cung tai bach, chi ve 10 nim nay kiem dugc tien，
+0.212	0.762	0.576	nhung caing mang s6 tien kitim duoc niy lam tang vSn Jam in hok
+0.216	0.740	0.572	chuyin vao dau tur. NEu Hoa Loc ［nam sinh］ khong d cac cung menh.
+0.212	0.718	0.576	tai, quan, dien, ma o "tha cung"， Hoa Loc ［dai van］ caing nhap "tha
+0.216	0.697	0.572	cung”， Ldc them Loc d day goi la "Loe xust tring diep"， ta "Lo
+0.216	0.673	0.223	xuae" nen chi ve hao ton.
+0.271	0.652	0.164	（2） Quyin Quytn：
+0.271	0.628	0.517	Neu cung minh co Hoa Quyin ［nam sinh］ toa thi, H6a Quyin
+0.212	0.605	0.576	Idai vinj nhip cung menh; Hoa Quyin chi ve ti ndng, nang luc.
+0.216	0.583	0.572	tranh chip. phach Ioi, thich ra oni. Tubc sau hai lopi Hon Quyitn dtu
+0.223	0.560	0.558	v cing mot cung, ludn ve vifc la tich cuc vi kiai sang: luan ve nguo
+0.223	0.540	0.558	hi de thanh phach I0i, thich ra oal tur dai, tur tin thai qus, nhin roi s
+0.216	0.515	0.572	chudie thi phi, mft dao trung dung. Ntu nhap cung luc thin clng la
+0.216	0.492	0.572	tranbh chip, khong nhuong nhin. Nhung tnring hop nhap chc cung tai
+0.216	0.472	0.483	bpch, quan Ioc, dien trach Ih cht, chi vt vat vi mhco sd dhc.
+0.271	0.450	0.141	（3） Khoa Khom：
+0.271	0.425	0.517	H6a Khoa ［nim sinhj bit kE toa cung ndo, caing chi ve quy
+0.212	0.403	0.576	nhin, ddanh tieing, tinh cam, on hoa, Sn dinh, trong si dien, hofc khbe
+0.216	0.382	0.572	manh. Hoa Khoa ［nam sinh］ gip Hoa Khoa hiu thien trong cing mel
+0.216	0.358	0.572	cung, luin ve ngubi thi qua nho nhi mia bitn thanh vin nihuoc, hojc
+0.216	0.335	0.572	hay do du, nhu nhuge, thieiu quydt dofn. KE dein, vi nguyen cuc co
+0.216	0.313	0.572	Hoa Khoa ［nim sinh］ toa thi, chi ve co qu nhin tro gidip, ma H6a
+0.216	0.292	0.572	Khoa thi co khuynh huGng trong si dien. gip H6a Khoa hGu thien la
+0.216	0.270	0.569	chia ve ban than co the gili guyat duoc, khong can nguii khhc giip.
+0.216	0.248	0.572	Tuong niy d& thinh "Khon xuae"， chi ve quy nhan khing nang do.
+0.216	0.227	0.472	hoie la vife vin di dat duroc lai bitn thinh rat kh6 khin.
+0.271	0.203	0.089	（4）KiKi：
+0.271	0.180	0.517	NEu Ian ba cung phu, di. phie o6 H6a Ki ［nim sinh］ toa thi.
+0.216	0.158	0.572	（khong tur hba）， ma cung truc tuyin （mot trong ba cung menh, tai，
+0.216	0.137	0.572	quan） phi Hoa Ki nhap doi cung, thi cau tao thinh "Nghich Thiy
+0.216	0.092	0.156	KHAM THIEN BINGHI

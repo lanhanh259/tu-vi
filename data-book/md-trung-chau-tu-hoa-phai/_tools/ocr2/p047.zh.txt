@@ -1,0 +1,35 @@
+0.346	0.919	0.338	- Cung vi tat ach cia cung minh lap thai cupc la cung tat ach：
+0.349	0.899	0.346	Cung tat aich cing la cung vi bin the Nic cung menh Isp thail
+0.308	0.877	0.387	cvc. Do nguyin Ii "nhat luc cing ting'.， "mfnh tit dong nguyin".
+0.308	0.857	0.387	nen co the xemn vE tinh khi, trang thai tSmn li, benih chimg, tinh trang
+0.308	0.835	0.174	sire khoe the chat cia mfnh tao
+0.346	0.811	0.349	• Cung vi thien di cis cung minh lap thdi cuc la cung thien
+0.349	0.771	0.346	Cung thitn di vh cung mfnh c6 quan hf bin cung vh doi
+0.308	0.749	0.387	cung mot tinh mgt dong mft nfi mot ngogi co quan he bifu li （trong
+0.308	0.726	0.385	ngobl: pham co duyin xult ngoal, holn canh slp phal o ben ngoal，
+0.308	0.704	0.387	chch nhin vE tuong Ial.. cis menh too, dfu thuoc cung thien di, cho
+0.308	0.684	0.387	nen con goi lh cung co hoi. Co th xem xem duytn 6 ben ngoli, tinh
+0.305	0.663	0.390	hinh hoot dong Iic di xa, xult ngogl.. va dinh huong tuong lai cua
+0.305	0.641	0.059	menh tao.
+0.346	0.620	0.338	• Cung vin6 boe cia cung mfnh Iip thai curc la cung no boc
+0.349	0.599	0.346	Cung n6 boe lh cung vi "tuyet tinh"， cha vE phs tdn that bai：
+0.308	0.576	0.387	xet o goc do cua cung minh, nin co thve xem mirh cuc thainh boi the
+0.305	0.554	0.390	nho, minh can tuGi tho ra sao, cho nen dhy lh cung vi "nhat khi sinh
+0.308	0.534	0.387	tui". nhung cin phai tham chifiu phoi hop voil cung tit ach. Cung nol
+0.308	0.512	0.387	boc lh cung vi ching sinh tudng, co the xem tinh hinh quan he gita
+0.308	0.492	0.385	menh tao voi ngubi chung quanh ra sao, xem c6 tai hoa do ngubl
+0.308	0.470	0.387	khic gay ra hay khong. Pham duyin phfn voi bg be hfu hay boc.
+0.308	0.446	0.279	quan he dbi dsi voi bon be dfu thufe vE cung niy，
+0.344	0.424	0.351	• Cung vi quan Ie cia cung minh Lip thdi cuc la cung quan
+0.308	0.402	0.021	loc
+0.349	0.382	0.344	Cung quan le cing la cung vi "khi so" Nic cung minh lsp
+0.308	0.360	0.385	thai cuc, nen co the xem vin khi cia cung menh cao hay thaijp, EQ
+0.308	0.337	0.385	mo thirc hanh vi tao tbc su nehitp cis menh to. Nitu la ngubi tu
+0.308	0.316	0.387	dgo, cung quan lix dai bifu cho hinh vi tu dao via dao harh cia
+0.305	0.295	0.059	menh tao.|
+0.344	0.273	0.351	• Cung yi ditn trach cis cung minh Ihp thsi cyc la cung dien
+0.305	0.251	0.036	trach：
+0.346	0.229	0.346	Xem gia vin toi hay xiiu, duyin phin voi luc than, tinh hinh
+0.305	0.207	0.218	cia chi, hoin cinh nhi cia minh tao，
+0.344	0.185	0.351	•Cung vi phic dire cia cung mfnh Iip thai crc ha cung phic
+0.305	0.163	0.028	dirg

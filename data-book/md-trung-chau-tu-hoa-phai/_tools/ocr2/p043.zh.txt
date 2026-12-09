@@ -1,0 +1,33 @@
+0.308	0.918	0.390	phu miu va cung phu the la cing nhbm, cung tit ach va cung quan
+0.310	0.894	0.385	loe lh cing nhom, deu cing thufc he thdeg cung chi vE tuoi tho: vi
+0.310	0.875	0.382	viy moi co thuyet phi H6a Ki nhip cung phu miu xung cung tit ac
+0.308	0.852	0.390	va phi Hoa Ki nhip cung phu the xung quan ifc la Ki nhjp tuyen "a
+0.308	0.832	0.390	vong". Tirc la noi H6a Ki cing nhom cung thi co the nhip ma khong
+0.308	0.810	0.390	durge xung: Hoa Ki khing cing nhom cung thi khong the nhip ma
+0.308	0.786	0.390	cing khong duoc xung xung thi tih vong. Ti vong" o day la, sur
+0.308	0.766	0.390	nghitp si vong thi pha sdn, sfp tifm, mit chikc, bi dudi vifc; tifn bpc
+0.308	0.744	0.390	tir vong thi pho stn, ton tlat, hao tat: iin nhdn tir vong th li hon,o
+0.308	0.724	0.390	rieng: hop tic tir vong thi tan ra, duing ai niy di co the tir vong thi
+0.308	0.702	0.328	tho chung v.v. khdng phli chi ndi mang sfng kndng con.
+0.349	0.658	0.349	（5） Bat lufn cung ndo, chi cin phi Hoe Ki nhip hai tuytn
+0.308	0.638	0.390	“phu tse" va "huynh no'， deu chi ve cung phit xa bi s6n that. MuGin
+0.308	0.616	0.390	biet nguyin nhin t6n thit thi phbi xem phi H6a Lc nhip cung nic.
+0.308	0.594	0.390	co quan he doi dli voi Hoa Ki nha the nbo, moi co the ro dupc diu
+0.308	0.572	0.156	mdi cia cit hung hoa phic
+0.349	0.530	0.246	1.7.2. Khai aifm cung phbi doi im duong
+0.349	0.485	0.349	Khai nitm cung im va cung duong ngoal trir can cir vi tri ke
+0.308	0.463	0.390	chin nhu di thujt o trubs, con c6 mit khii nifm cung im va cung
+0.308	0.443	0.387	duong khhc. Tuong cia hon thien Iiy truing hop tir cung menh dil
+0.308	0.419	0.387	thuin la am, di nghich hh duong S6 thuin nghich cing la “am
+0.305	0.399	0.392	duong tuong hb .Vidu nhur cung phu mlu va cung huynh de thinh
+0.308	0.375	0.390	cip am duong doi dai, Cung phic dikc va cung phu the, cung dien
+0.308	0.354	0.390	trach vi cung tir ni, cung quan lc va cung tai bach, cung no bic va
+0.305	0.332	0.390	cung tait ach, cung minh va cung thitn di, cing deu thinin nhiing cip
+0.305	0.310	0.162	am duong doi dai cia nhau.
+0.351	0.290	0.344	Cung la bat chudc turong cia t nhiin mi bai b6; ma s6 cia
+0.308	0.268	0.387	ty nhien xuat phat tir Ha D6, Lac Thi. S85 am duong cia Ha Lac co
+0.308	0.246	0.390	the chia thanh chin le, tung hoinh, sinh thinh. Cho nin tuong cin
+0.308	0.224	0.387	cung chirc cing co the dua vao kitin giai khsc nhau mi phin chia im
+0.308	0.204	0.387	duong. C6 thuyit lay cung chin le dE phin bift am duong, c6 sau
+0.305	0.180	0.390	cung duong via sfu cung im, thuyet sin dung bin cung va dai cung
+0.308	0.160	0.259	Laty ban cung lip opc la duong, toi cung li am

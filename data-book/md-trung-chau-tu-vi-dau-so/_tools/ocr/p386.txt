@@ -1,0 +1,38 @@
+0.209	0.938	0.099	(1) Từ Vi
+0.209	0.915	0.645	Từ Vi thủ cung phụ mẫu, nhập miếu, mà còn hội các sao cát,
+0.131	0.892	0.563	chủ về cha mẹ giàu sang, mà còn không có hình khắc.
+0.211	0.870	0.641	Nếu Tử Vi lạc hãm, thì cha mẹ có chủ kiến cực mạnh, dễ xày
+0.133	0.847	0.721	ra sự bất đông với mệnh tạo; gặp sát tinh thì chủ về bất hòa. Có kết
+0.133	0.824	0.719	cấu tinh hệ này ở đại hạn hay lưu niên thì cha mẹ có nguy cơ bị nạn
+0.131	0.803	0.127	tai bệnh tật.
+0.211	0.781	0.643	Phàm Từ Vi ở cung phụ mẫu có các sao Tham Lang, Hồng
+0.133	0.757	0.721	Loan, Thiên Hi, Thiên Diêu đồng độ, chủ về có mẹ kế, hoặc cha có
+0.133	0.734	0.378	nhị phòng hay tình nhân bên ngoài.
+0.211	0.712	0.641	Nếu cung mệnh gặp Hoa Tinh, Linh Tinh độc tọa, cung phụ
+0.133	0.690	0.721	mẫu lại có kết cấu sao thuật ở trên thì có thể là con nuôi của chú bác,
+0.133	0.668	0.721	hoặc có cha mẹ "lưỡng trùng". Cha mẹ "lưỡng trùng" là gồm cha
+0.133	0.645	0.721	ruột của mệnh tạo và mẹ kế; hay mẹ ruột của mệnh tạo và cha
+0.133	0.622	0.723	dượng, chứ không chi nói về con thừa tự của người khác. Có điều,
+0.133	0.600	0.723	trong tình trạng phức tạp này, cung phụ mẫu phần nhiều có Tả Phụ,
+0.133	0.577	0.721	Hữu Bật, Văn Xương, Văn Khúc đồng độ. (Tinh hình này có thể áp
+0.133	0.555	0.721	dụng cho các sao khác nhập thủ cung phụ mẫu, chứ không nói riêng
+0.133	0.533	0.181	Từ Vi nhập thủ.)
+0.211	0.509	0.643	Từ Vi thủ cung phụ mẫu, có Kinh Dương, Đà La, Hóa Ki,
+0.133	0.487	0.721	Thiên Hình đồng độ hoặc hội chiếu, chủ về hình khắc, cha mẹ bị tai
+0.133	0.464	0.719	họa bất ngờ, hay bị bệnh nặng; ở cung phụ mầu của thiên bàn thì chủ
+0.136	0.442	0.719	về lúc bé đã có quan hệ xa cách với cha mẹ, cuộc đời cũng ít được
+0.133	0.419	0.721	cha mẹ che chờ. (Đương nhiên chúng ta có thể mang tính chất này
+0.136	0.397	0.719	mở rộng ra, xem là một thời kì không được thượng cấp xem trọng;
+0.133	0.374	0.659	hoặc thường xảy ra việc không hợp ý kiến với cơ cấu quản hạt.)
+0.209	0.352	0.643	"Từ Vi, Thiên Phủ" đồng độ, chủ về cha mẹ giàu sang, mà
+0.133	0.331	0.262	còn không có hình khắc.
+0.211	0.309	0.643	Từ Vi có Phá Quân đồng độ hoặc hội chiếu; chủ về từ nhỏ đã
+0.133	0.286	0.719	chia li với gia đình, nếu không, sẽ có hình khắc, hoặc có khoảng cách
+0.133	0.262	0.265	biệt giữa hai đời cực sâu.
+0.209	0.241	0.645	"Từ Vi, Thất Sát" đồng độ, gặp cát tinh hội hợp, chủ vẽ
+0.133	0.218	0.717	không có hình khắc, nhưng cha mẹ có uy quyền, hoặc tính cách
+0.133	0.195	0.717	mạnh mẽ. Gặp các sao sát, hình và Kiếp Sát, Cô Thần thì chủ về hình
+0.133	0.175	0.062	khắc.
+0.207	0.152	0.645	"Từ Vi, Thiên Tướng" đồng độ, ưa gặp Thiên Đức, Giải Thân,
+0.133	0.108	0.234	KHÂM THIÊN GIÁM BÍ CÁP
+0.801	0.102	0.041	389

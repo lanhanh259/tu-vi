@@ -1,0 +1,32 @@
+0.203	0.937	0.131	- Văn Khúc
+0.209	0.924	0.640	Văn Khúc cũng ưa có Cự Môn đồng độ, chủ vẻ hao tôn nướ
+0.132	0.900	0.686	bọt thì có thế kiếm được tiên; còn lại luận giong như Văn Xương
+0.204	0.855	0.285	- Thiên Khôi, Thiên Việt
+0.209	0.835	0.641	Chủ về có được tiền bạc nhờ gần gũi bậc quyền quý; cũng
+0.129	0.810	0.724	chủ về nhờ hoàn cảnh khách quan thay đổi hoặc công ti thay đã
+0.132	0.785	0.349	nguyên tắc mà có được tiền bạc.
+0.209	0.740	0.201	- Tá Phụ, Hữu Bật
+0.211	0.720	0.641	Chú về được người ta giúp sức, hoặc được để bạt, trọng dụng
+0.133	0.691	0.209	mà kiếm được tiền.
+0.207	0.649	0.240	- Kinh Dương, Đà La
+0.211	0.625	0.641	Thông thường đều chủ về cạnh tranh. Thêm Thiên Hinh, Hóa
+0.133	0.602	0.719	Kị, Đại Hao, chủ về vì tranh giành quyền lợi mà hao tán tiên bạc, nên
+0.133	0.578	0.723	rất nghèo. Nhưng nếu Kinh Dương gặp Hoa Tinh, trái lại sẽ chú vẻ
+0.133	0.554	0.171	có được có mất.
+0.207	0.508	0.257	- Hòa Tinh, Linh Tinh
+0.211	0.484	0.645	Thông thường chủ về thị phi. Hoa Tinh, Linh Tinh nhập
+0.136	0.460	0.719	miếu, còn chủ về hoạnh phát hoạnh phá; nếu lạc hãm, thi kiẽm tien
+0.136	0.438	0.273	một cách vất vả, cực khổ.
+0.211	0.414	0.643	Nếu có sát tinh hội hợp, lại gặp thêm Địa Không, Địa Kiếp
+0.133	0.389	0.721	các sao hình, kị, thì chủ về nghèo đến độ không có mành đãt cảm
+0.136	0.370	0.043	dùi.
+0.209	0.320	0.205	3.3.6. Cung tật ách
+0.209	0.294	0.645	"Tam phương tứ chính" của cung tật ách là cung phụ mẫu,
+0.133	0.270	0.723	cung huynh đệ và cung điển trạch. Tổ hợp tinh hệ này là do trong
+0.133	0.249	0.723	chế độ đại gia đình, bệnh tật rất dễ lây nhiễm, thêm vào đó, ở xã hội
+0.133	0.223	0.723	phong kiến cõ đại, thành viên của gia tộc mà phạm tội thương
+0.133	0.199	0.724	thường có thể liên lụy đên người thân, vi vậy tổ hợp tam phương tư
+0.132	0.180	0.377	chính này có một ý nghĩa đặc thù.
+0.211	0.153	0.643	Hoàn cảnh xã hội hiện đại tuy đã biến đối, nhưng cung tị
+0.133	0.130	0.722	ách hội hợp với cung phụ mâu dùng đế xem bệnh di truyền, và hộ
+0.132	0.088	0.241	KHÂM THIÊN GIÁM BÌ CÁP

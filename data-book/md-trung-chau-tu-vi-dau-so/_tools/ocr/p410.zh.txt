@@ -1,0 +1,57 @@
+0.300	0.940	0.092	| PHU THE
+0.439	0.940	0.140	NGO | HUNNH DE
+0.616	0.941	0.049	MUI
+0.789	0.941	0.053	THAN
+0.144	0.927	0.072	u Manhin
+0.316	0.927	0.113	Litm Trinh binh
+0.503	0.929	0.121	Thien Lunong, virinny
+0.316	0.914	0.134	Thien Turing nemx
+0.135	0.873	0.081	TAI BACH
+0.248	0.871	0.045	THIN
+0.688	0.871	0.064	PHU MAI
+0.797	0.871	0.049	DAU
+0.136	0.859	0.115	Tham Lang mllfu
+0.690	0.860	0.099	Thitn Dbag binl
+0.326	0.820	0.324	*That sft trieu dhu" co tinh chat ph
+0.133	0.803	0.076	TAT ACH
+0.255	0.804	0.043	MAO
+0.324	0.807	0.105	auy quyin ly
+0.686	0.803	0.078	PHUC DUC
+0.788	0.803	0.056	TUAT
+0.133	0.791	0.095	Thai Amham
+0.686	0.791	0.090	Va Khie mitu
+0.135	0.735	0.076	THIEN DI
+0.261	0.735	0.039	DAN
+0.312	0.735	0.091	GIAOHOU
+0.437	0.735	0.041	st
+0.493	0.733	0.094	SU NGHIEP
+0.639	0.734	0.025	Ti
+0.680	0.735	0.107	DIEN TRUACH
+0.801	0.734	0.045	HOI
+0.133	0.722	0.080	Tir Vimku
+0.316	0.722	0.097	Thitn Ca hdm
+0.499	0.722	0.103	Phs Qubn mitu
+0.682	0.721	0.115	ThAi Duong hamt
+0.136	0.710	0.107	ThiEn Phimidu
+0.456	0.661	0.064	H.76
+0.199	0.619	0.376	- Tir Vi Thien Phi dong cung cach
+0.199	0.596	0.656	"Ti Vi Thien Phi dong cung cach" hirc an menh & cung Dan
+0.136	0.573	0.719	ioacThan, trong cung co Ti Vi va Thien Phi dong toa （Xem hinh
+0.135	0.551	0.142	7）.Co ca noi：
+0.205	0.529	0.175	同宫紫府貴生人，
+0.205	0.506	0.175	天地清明万象新，
+0.203	0.485	0.175	喜遇寅申同得地，
+0.201	0.462	0.179	声名磊落动乾坤.
+0.199	0.440	0.113	Phien am：
+0.201	0.416	0.341	Dong cung Tie Phi quy sinh nhin，
+0.201	0.393	0.359	Thien dia thanh minh wan tuegng tin，
+0.201	0.372	0.306	Hinge Din Than dong dic dia，
+0.201	0.350	0.337	Thanh danh li lgc dong kitmn khon.
+0.201	0.327	0.125	Dich nghia：
+0.199	0.305	0.361	Ti Phi dong cung sinh quy nhan，
+0.199	0.282	0.320	Troi dat turoi sang van vat tan，
+0.199	0.260	0.335	Ua gip Dain Than cing dac dia，
+0.199	0.240	0.353	Tieng tam l6i lac dong khon kien.
+0.199	0.195	0.647	Day la cach cuc nay rat dang thao luan. Tir Vi la chi tinh Bac
+0.140	0.172	0.706	au； hon nira Tit Vi con chi vE quy. Thien Phi chi ve phi, xem ra
+0.140	0.132	0.216	HAM THIEN GLMBI CAP

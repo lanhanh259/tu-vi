@@ -1,0 +1,34 @@
+0.310	0.916	0.385	1977 tố: nghiệp trường cao đẳng công nghiệp Lập Xuân ở huyện Ki
+0.308	0.896	0.387	Ngọc. Năm 34 tuổi ông trở thành họa sĩ vẽ truyện tranh nối tiếng ở
+0.308	0.874	0.387	Nhật Bản. Phong cách vẽ của Cửu Tỉnh Nghi Nhân là nhãn mạnh các
+0.308	0.852	0.385	hiện tượng tiêu cực trong xã hội Nhật Bản, như xã hội đen, trào lưu
+0.310	0.832	0.228	phá thai, phụ nữ thích tiêu xải tiên, v.v...
+0.569	0.786	0.059	MT PEE
+0.667	0.791	0.023	THÂN
+0.603	0.769	0.041	t fo Kheo
+0.672	0.705	0.021	DAU
+0.408	0.685	0.059	XX, go Ngo |
+0.408	0.670	0.051	Dưong na
+0.408	0.657	0.056	Thây nhị cac
+0.374	0.618	0.031	MAO
+0.638	0.614	0.051	NHÂM TUAT
+0.326	0.529	0.026	N LOI
+0.382	0.530	0.079	DẢN ĐIỀN TRẠCH
+0.485	0.530	0.056	O0 PaLC eE
+0.408	0.519	0.041	Thiu Cr K
+0.508	0.519	0.028	N QuI
+0.410	0.505	0.033	Nite Ki
+0.485	0.438	0.031	H. 49
+0.346	0.397	0.346	Ngày 11, tháng 9, năm 2009, Cửu Tình Nghi Nhân sau khi lên
+0.308	0.375	0.385	núi bị tế, điện thoại đi động cũng không ai nghe. Ngày 12, người nhà
+0.308	0.354	0.385	của ông báo cảnh sát. Theo lời của nhân viên cảnh sát ở huyện Quần
+0.308	0.332	0.385	Mã cho biết, trước khi xảy ra tai nạn, Cửu Tỉnh từng nói với mọi
+0.308	0.308	0.385	người, ông sẽ leo núi Hoang Thuyên ở giữa hai huyện quần Mã và
+0.308	0.286	0.385	Trường Dã; trước kia Cửu Tỉnh Nghi Nhân cũng thường đi leo núi
+0.346	0.242	0.346	Trưa ngày 19 tháng 9, một người đàn ông 55 tuổi leo núi đã
+0.308	0.221	0.385	báo cảnh sát có một người bị thương ở núi Hoang Thuyên. Sau khi
+0.305	0.199	0.387	nhận tin báo, cảnh sát đến hiện trường và phát hiện một di thể nam,
+0.308	0.177	0.382	áo quần và vóc dáng tương tự với Cửu Tỉnh Nghi Nhân. Ngày 20,
+0.308	0.157	0.385	tháng 9, cảnh sát mang di thế về, lúc này di thế đã nát vụn, chỉ còn
+0.308	0.108	0.021	804
+0.495	0.113	0.195	TRUNG CHÂI TỪ VỊ ĐẢU SỐ - TẾ HÒA PHẢI

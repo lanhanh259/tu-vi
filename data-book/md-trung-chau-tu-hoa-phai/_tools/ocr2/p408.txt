@@ -1,0 +1,29 @@
+0.308	0.916	0.221	4.5. HÌNH PHÚ CỦA THIÊN ĐỒNG
+0.346	0.877	0.226	4.5.1. Ý tượng cơ bản của Thiên Đồng
+0.349	0.833	0.067	Giới thiệu:
+0.349	0.811	0.346	Thiên Đồng là chủ cung phúc đức, vừa chủ vẽ phúc vừa chủ
+0.346	0.747	0.346	Thiên Đồng tính cách ởn hòa, khiêm tốn, lễ độ, tâm địa thiện
+0.305	0.726	0.387	lương, từ di, ngay thằng, tinh thông chữ nghĩa, phần nhiều ưa thích
+0.305	0.704	0.387	văn nghệ, có nhiêu thị hiếu, chủ trọng sinh hoạt tình cảm, thích cuộc
+0.308	0.684	0.385	sống thư thả nhân hạ, tâm tỉnh ổn định hơn người bình thường, sức
+0.305	0.660	0.387	tưởng tượng phong phú, thường có kể hoạch cao xa to tát, nhưng
+0.305	0.640	0.223	hành động thực tế cần phải mạnh thêm.
+0.346	0.620	0.064	Đặc điểm:
+0.346	0.596	0.346	(1) Đa học đa năng, nhưng rộng mà không chuyên tinh.
+0.308	0.574	0.385	thường sẽ vi hơi thỏa mãn một chút thì không chịu nghiên cứu sâu.
+0.305	0.551	0.387	phảm chuyện gì cũng có thải độ lạc quan. Nếu các sao đông cung
+0.305	0.529	0.387	thiếu hung tinh, sát tinh, thì hành sự sẽ thiếu tích cực. Có khấu phúc.
+0.305	0.505	0.177	thường có co hội được ăn ngon.
+0.346	0.483	0.346	(2) Thiên Đồng tuy là phúc tính, nhưng phúc của nó không
+0.308	0.463	0.385	phái là phúc phận sinh ra đã có, mà là phải trải qua vất và khố cực
+0.305	0.441	0.387	sau mới được hướng phước. Nhiêu trường họp phải đến vẫn niên
+0.308	0.419	0.385	mới có cơ hội hưởng phước khí, lúc còn trẻ thường xa quê hương, tự
+0.344	0.350	0.349	(1) Khuôn mặt hình vuông hơi tròn, thể hình béo tròn, mà
+0.308	0.330	0.269	mặt như trẻ con hoặc đa số là ngũ quan thanh tú.
+0.344	0.306	0.318	(2) Bộ vị co thể đại biểu là tai, ti (tuyến tụy), bàng quang.
+0.346	0.285	0.072	Vị tri địa li:
+0.349	0.264	0.323	Nhà ở gần sông rạch, giếng, suối, hãm nước, hoặc quán ăn.
+0.349	0.242	0.118	Kiến lập quan niệm:
+0.346	0.219	0.344	Thiên Đồng là sao thứ 4 của Nam Đầu, thuộc dương thủy
+0.305	0.199	0.385	(Nhâm thủy), là sao có hòa khí nhất trong tỉnh hệ Nam Đầu, đây là
+0.305	0.177	0.385	chi việc Thiên Đông sẽ không bao giò làm chuyện chũng đôi hay

@@ -1,0 +1,28 @@
+0.308	0.919	0.387	lo gia đình thế nào có liên quan đến hạnh phúc gia đình. Cũng có thể
+0.308	0.897	0.385	xem bất động sản có nguy cơ tiểm ấn không. Luận về bố cục nội thất
+0.308	0.875	0.387	của dương trạch thi cung phu thể là nhà bếp. Nếu can Canh của cung
+0.308	0.854	0.385	điên trạch phí Hóa Kị nhập Thiên Đồng ở cung phu thê, là chủ về vòi
+0.308	0.832	0.146	nước ở nhà bếp bị ri nước.
+0.346	0.790	0.349	- Cung vị thiên đi của cung điên trạch lập thái cực là cung tử
+0.308	0.769	0.026	nữ:
+0.349	0.747	0.344	Xem cảnh quan bên ngoài của gia trạch, ấn tượng của gia
+0.310	0.729	0.382	đình mệnh tạo trong cách nhìn của người khác, tỉnh hình hoạt động
+0.315	0.702	0.372	ên ngoài của người nhà.: Luận về đương trạch, đầy là cửa chín)
+0.315	0.684	0.369	cống), hay là bố cục ngoại thật, hoặc hoàn cảnh phong thủy ở bê
+0.308	0.660	0.090	ngoài ngôi nhà.
+0.308	0.608	0.385	bach: -Cung vị nò bợc của cung diên trạch Hập thái cục là cung tái
+0.346	0.571	0.349	Xem cảnh ngõ gặp phải của gia đình ra sao, sản nghiệp tăng
+0.308	0.552	0.385	giảm thế nho, tân thất hay có lợi. Luận về dương trạch, đây là phòng
+0.341	0.485	0.351	- Cung vị quan lộc của cung điên trạch lập thái cực là cung tật
+0.308	0.463	0.028	ách:
+0.346	0.441	0.346	Có thế xem vẽ vận khí của gia đình thăng trâm, hưng suy ra
+0.308	0.419	0.385	sao ("vận khi của gia đình" tức là "trạch khí", cũng là "nhân khi" của
+0.308	0.396	0.385	những người trong gia đình, có thể tác động đến mệnh tạo). Luận vẽ
+0.308	0.375	0.190	dương trạch, đây là phòng khách.
+0.346	0.330	0.346	- Cung vị điên trạch của cùng điên trạch lập thái cực là cung
+0.305	0.276	0.390	và ngườn gó đế xan há thún công man thựợc lục ng t ch ng g in.
+0.308	0.242	0.067	phòng ngủ.
+0.317	0.194	0.379	8 bắc - Cung vị phác đức của cung diễn tạch lập thấi cực là cung
+0.308	0.180	0.041	nô bộc
+0.346	0.160	0.346	Xem tinh hình của những người trong gia đình. Lúc luận vẽ
+0.487	0.116	0.205	_ TRENG CHÂU TỪ VI ĐẦU SỐ - TỪ HÔA PHẢI

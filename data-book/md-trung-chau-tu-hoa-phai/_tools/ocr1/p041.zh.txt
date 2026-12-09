@@ -1,0 +1,54 @@
+0.286	0.920	0.513	Dai van thir nhat diu 6 cung mfnh, dai vjn cia duong nam
+0.230	0.897	0.569	hay am mir la chuyen van theo chieu thuan, dai van cua am nam hay
+0.230	0.875	0.353	durong nir la chuyfn vin theo chieu nghich.
+0.238	0.833	0.100	Cuc aiga hiank
+0.465	0.818	0.041	Binh，
+0.546	0.820	0.208	Miu,Ki|Cank,Tin | Nhim
+0.242	0.785	0.026	Ci
+0.305	0.785	0.026	TU
+0.338	0.785	0.033	Siu
+0.320	0.767	0.037	80.M4
+0.238	0.758	0.037	譫售
+0.309	0.737	0.037	Thin，
+0.305	0.703	0.483	Thin Ti Poe lec/TG TucMlk tam Kim wThay w
+0.305	0.688	0.112	Tust, Hotcw
+0.703	0.685	0.037	Jog
+0.286	0.643	0.216	2.1.6.Bang tra an TuV
+0.290	0.600	0.509	Mu6n tim cung an Tir Vi, cin phai Ify cuc nga hanh va ngiy
+0.230	0.580	0.164	sinh Am Jich df tra.
+0.242	0.540	0.048	Tevi
+0.383	0.535	0.101	CyengaNm
+0.383	0.518	0.145	Thdy sk Me um
+0.532	0.518	0.067	Kimt
+0.625	0.518	0.056	Th6 luc
+0.691	0.517	0.071	Hea luc
+0.703	0.498	0.030	ad
+0.383	0.478	0.037	Suu
+0.465	0.480	0.041	Thin
+0.543	0.478	0.037	Ho
+0.710	0.480	0.033	DE
+0.546	0.462	0.037	Thin
+0.710	0.458	0.033	NBQ
+0.546	0.442	0.033	Sinu
+0.546	0.423	0.033	Dan
+0.546	0.365	0.037	Dan
+0.546	0.345	0.037	Mho
+0.242	0.335	0.074	Ngay sinh
+0.546	0.328	0.033	Stu
+0.546	0.307	0.037	Nge
+0.546	0.288	0.033	Mio
+0.546	0.252	0.033	Din
+0.628	0.250	0.033	Ngo
+0.546	0.233	0.033	Mui
+0.625	0.232	0.037	Mio
+0.546	0.212	0.037	Thin
+0.625	0.212	0.041	Thin
+0.625	0.195	0.037	Dau
+0.706	0.192	0.033	Ngo
+0.546	0.175	0.033	Mho
+0.625	0.175	0.033	DSn
+0.710	0.175	0.030	MSo
+0.546	0.155	0.037	Thsn
+0.625	0.157	0.033	Mul
+0.703	0.155	0.041	Thin
+0.227	0.102	0.022	42

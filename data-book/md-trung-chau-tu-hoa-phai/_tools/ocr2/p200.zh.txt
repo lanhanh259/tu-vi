@@ -1,0 +1,37 @@
+0.308	0.918	0.385	cung ding de luin giai thai do tieu tien va mo thirc chi xuat. Mal
+0.308	0.897	0.385	khong thf can cir chc sao b cung mfnh de gili dokn phuong thirc tieu
+0.308	0.874	0.387	xai,boi vi cung minh la bifu trung hinh tuong ben ngoai cua menh
+0.308	0.855	0.387	tao, la ain tupng o trang thai tinh cia mfnih tao luru lai noti nguot
+0.308	0.832	0.387	khac. Con cung tai bach la cira ngo giao dich doi ngoai cua menh tao.
+0.308	0.813	0.387	tie la cira ngi mua bin. Thi md menh tpo bin' c6 le la so truong
+0.308	0.790	0.385	chuyen mon, ki nang. the luc lao luc, hay thuong pham, v.w... de
+0.308	0.771	0.385	duroc huimg thi Lao, hurbng luong holc hubng Ioi, hubng hoa hing，
+0.305	0.746	0.390	huong ten chenh IAch. Nhung mb thikc Lam &n cbn co the lh mua vao
+0.308	0.724	0.385	nguyin lieu, Lam thanh phim, nhip khiu hing hos, v.v... Cho nen，
+0.308	0.700	0.387	cung thl bach cing se thanh tnh huding dhd xult von. Cung tai bach
+0.308	0.682	0.385	duoc dinh l cung vi giao dich, d6 lh c6 "nhip' c6 "xuii"； cho nin，
+0.308	0.658	0.387	xem xet 15 hop sao b cung tai bech cing co thf huin giai ra mo thdr
+0.308	0.636	0.387	teu xai tien, ma phuong thirc ding ten nay co lien quan truc titp
+0.308	0.614	0.387	dthn nghe nghitp. Mitnh tpo holn thinh giao dih, kieim dupc tien o
+0.308	0.591	0.387	cung tai bach, se theo qug tich tufin holn duong tinh （tinh "hien）di
+0.308	0.571	0.387	thufn chifu kim dong h5 nhlp cung ti nc：. dly li dai bin doanh tieu
+0.308	0.549	0.195	xai, chi xust tifn bac cia mfnh tao.
+0.349	0.527	0.346	Do vi tri cia cung tih nit lh chi xust sau khi （cung thi bach）
+0.305	0.505	0.390	kiem duoc tien bec, cho nin cht tinh o cung nay cing la chi tieu binh
+0.308	0.483	0.385	thuing, con hung tinh rat co the lh titu xai khong binh thuing
+0.308	0.461	0.387	Truing hop trong cung ti nir thiy cic sao tu tip nhieu, thi phai hoc
+0.308	0.441	0.387	cich quin Ii thi chinh, con phsi luru g mire d6 tifu tien cia minh, nhat
+0.308	0.416	0.385	dinh phai co quan nifmn tieu xai co kE hopch, dE khong dan din tinh
+0.308	0.397	0.190	trang cing quin, in trube tri sau.
+0.349	0.374	0.346	Cung tir ni ngogi trir ding de luin gili ch tinh, hinh tuong.
+0.308	0.354	0.387	s6' lurong con cail, va luin vE dho hoa tinh yeu va tinh duc nam nir.
+0.305	0.330	0.390	con la dai bin doanh giao du ban be cia menh tao; nhung trong tiet
+0.308	0.308	0.385	nhy chiing ta se thbo lusn vE mn6 thirc tieu xai chi xust cia menh tao，
+0.308	0.288	0.387	cho nen chi tip trung 6 phuong difn niy: duong nhien, cin ci del
+0.305	0.266	0.387	Iujn giai la quan sht t5 hop sao i cung tir nit. Trude khi vao chi de，
+0.305	0.246	0.390	xin xem lai thir tu chc sao lim nhb; duong nhitn, cac sao caing I6m la
+0.308	0.222	0.210	Gal bieu kim ngich chi xuit cang lon.
+0.349	0.178	0.115	ur Vio cung tur nir
+0.349	0.160	0.346	Tie Vi la chinh tinh cia Trung Thitn, cing ha chi quan l6c.
+0.305	0.114	0.021	200
+0.495	0.116	0.200	TRLNG CHAD TU W BAU SO-TU HOA PHAI

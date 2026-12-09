@@ -1,0 +1,35 @@
+0.308	0.918	0.387	làm những nghề liên quan đến du lịch, nghĩ mát. Thái Âm độc tọa
+0.305	0.894	0.379	cung Thin hoặc Tuất cũng có khuynh hướng nghề nghiệp tương tự.
+0.346	0.874	0.349	- Tố hợp "Thiên Co, Thái Âm", vì cung quan lộc có Thiên
+0.305	0.852	0.390	Đông sẽ làm tăng thêm tính chất miệng lưỡi và tính chất không ổn
+0.308	0.832	0.387	định, có cơ hội rất lớn theo lãnh vực kinh doanh như thời trang , làm
+0.308	0.810	0.387	đẹp, mĩ phẩm, v.v... Giả sử có Hóa Khoa, hay hình thành cách cục
+0.308	0.785	0.328	"Co, Nguyệt Đồng, Lương" thi cũng có thể làm công chức.
+0.345	0.768	0.066	. Tố hợp
+0.408	0.768	0.287	"Thiên Đông Thái Âm" sẽ vì Thiên Co, Thiên
+0.305	0.744	0.374	Lương "giỏi bản binh pháp" nên thích hợp công việc lập kế hoạch.
+0.349	0.700	0.169	Cung tài bạch có Tham Lang:
+0.349	0.678	0.346	Tham Lang là sao đây đục vọng, cũng là sao rất có thủ đoạn
+0.305	0.658	0.390	và năng lực; lúc nó ở cung tài bạch thường thường xử sự rất khéo,
+0.305	0.638	0.392	giỏi trố tài thông minh vật. không gian xảo nhưng nắm được yếu tố
+0.305	0.616	0.390	nhân hòa, có thế biến văn đề phức tạp thành đơn giản, xử lí rất gọn
+0.305	0.594	0.390	gàng. Tham Lang đông cung với Hòa Tỉnh gọi là "Hòa Tham cách".
+0.305	0.572	0.390	thích họp cả văn lẫn vũ, thường thường thi năng tỏa sáng vạn
+0.308	0.551	0.387	trượng, có biểu hiện vượt bộc: Tham Lang đông cung với Địa Không
+0.308	0.529	0.385	hay Địa Kiếp dễ có khuynh hướng tôn giáo, sẽ thông đạt thiên cơ,
+0.308	0.505	0.385	không phải là phảm phu tục tử. Các tố hợp Tham Lang ở cung tài
+0.349	0.460	0.346	- Tham Lang độc tọa có hai nhóm ở cung Tỉ hoặc Ngo và ở
+0.305	0.439	0.390	cung Thin hoặc Tuất, đêu là Phá Quân độc tọa cung quan lộc, vì biên
+0.308	0.416	0.387	độ thành bại trong công việc khả lớn, quá trình làm việc gian khố.
+0.305	0.396	0.390	nên thích hợp các nghề nghiệp lao lực về kí thuật, cũng có thế làm
+0.305	0.374	0.162	nghiệp vụ có tính khai sáng.
+0.349	0.352	0.349	- Tố hợp "Từ Vì, Tham Lang" ở cung Mão hoặc Dậu, do
+0.308	0.328	0.390	phong cách hành sự lăng mạn, nên khá thích hạp làm những nghẽ
+0.308	0.305	0.387	nghiệp liên quan đến mĩ thuật nghệ thuật như quảng cáo, quản lí,
+0.308	0.285	0.341	hoặc làm việc trong ngành giải trí, du lịch, nghi mát, ảm thực.
+0.349	0.263	0.344	- Tổ hợp "Liêm Trính, Tham Lang" ở cung Tị hoặc Hợi, đêu
+0.308	0.241	0.387	là sao nghệ thuật, nên thích họp với công việc sáng tác liên quan đến
+0.308	0.219	0.323	chữ nghĩa hay mĩ thuật, làm giáo chức cũng rất thích hợp.
+0.351	0.175	0.151	Cung tải bạch có Cự Môn:
+0.351	0.153	0.344	Thông thường người ta cho rằng Cự Môn là sao dựa vào
+0.497	0.113	0.195	TRỊNG CHÂU TI VỊ ĐẢH SỔ- TẾT HỘA PHÁI

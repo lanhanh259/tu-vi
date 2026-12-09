@@ -1,0 +1,31 @@
+0.192	0.923	0.659	"Thuen Co, Thin Lung ding di o ha cung Thin boihe Tual
+0.115	0.901	0.744	ma Thuen Co Hoa Ki ding 如o vau Di La hoac bi Kinh Daong, Da La
+0.115	0.878	0.743	hel chuieu,cung tamn hop la"Thiin Ding, Thai Am". ma Thal Am
+0.113	0.855	0.748	Hoa Quyen va muon "Thai Duromg, Cu Mion"， ma Thai Dunayg kbw
+0.117	0.834	0.070	Khoa.
+0.197	0.808	0.668	Do co Thai Amn va Thai Darong hoa cat hpi chuiea, sarc sao hei
+0.115	0.783	0.752	huep khong phai la vo ls （"Thien Co, Thin Luomg" d oung Thim thd
+0.115	0.760	0.752	cang tot）： cho nen tinih henaly choui ve Thuien Luong shurcng phai ho
+0.115	0.736	0.752	Kin sairc hec det hda giai ning gl Thien Co Hkoa Ki galy ra. Bicu wnang
+0.113	0.690	0.754	noi, do dur, khong quyet doan, xir ser sai Lim Baly nen song Bio, tis
+0.117	0.668	0.043	ero.
+0.197	0.644	0.671	"Thien Co, Thien Luong" vGin co ning hac d cam, nhuig sou
+0.115	0.618	0.756	khi Thien Ca Hia Ki se de vi du cam mih qua bo Hng, din dein quyet
+0.117	0.595	0.534	doan sai Em, nhat Aa o oung Tuat thi cang ding.
+0.197	0.548	0.678	Thien Co doc tpa Hoa Ki o hai cung Ti hohc Hopl, At sef ca Lis
+0.115	0.524	0.760	Ton ding do hoac vay chieu, ddi cung ba Thai Am Hia Quytn; cung
+0.115	0.501	0.760	tamn hop la "Thien Ding, Cu Mon'va muon "Thai Darong Thitn
+0.117	0.477	0.396	Luong"， mna Thai Durong Hda Khoa.
+0.195	0.453	0.680	Tinh he nay thuimng choi vE "co guan ding Ltmn"， boo gden sw
+0.113	0.429	0.760	reghiep va tinh cam. Cho ren MA tn binh wwdeg mnd xir su thi khing
+0.113	0.406	0.760	xay ra song gid, trde bros nelu khorg, se nith stee aib ngoai duy iitu cie
+0.115	0.382	0.127	moi ngudi.
+0.197	0.358	0.674	Thitn Co dfc tpe o cung Hgi comn chi wE hur danh,vEtinh cam
+0.113	0.334	0.392	•t debi qully nhiku Baly kid khan.
+0.197	0.312	0.674	Ngoai ra, tinh he nay con chil vE de bi uy hiip, va bi ap luc wd
+0.115	0.287	0.754	hinh. Neu Hoa Tinh, Linh Tinh oding do voi Thien Ca Hba Ki thinen
+0.113	0.262	0.425	4E phong hic vin nikn bi triing phong.
+0.189	0.220	0.368	36 VAN KHOC （cam KI H&a K）
+0.193	0.174	0.668	Vin Khiic Hoa Ki y nghia co ban La thiu vim hbar bin chl
+0.115	0.152	0.421	cia Valn Khic vi Hba Ki ma bi tric mrd.
+0.195	0.127	0.662	Van Khic la blfu trumg cho tai an nel: Hde Kj thi ndi Mrg ent

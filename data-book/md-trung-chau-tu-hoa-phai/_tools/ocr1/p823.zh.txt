@@ -1,0 +1,15 @@
+0.364	0.917	0.297	NHA XUAT BAN HONG DUC
+0.364	0.888	0.294	A2-261 Thuy Khoe, Q. Tay HO, TP Ha Noi
+0.372	0.865	0.279	D1： （04）38474830-Fax （04）38474831
+0.331	0.810	0.349	TRUNG cHAu Ti w DAu so
+0.416	0.767	0.178	TU HDA PHAI
+0.375	0.647	0.264	Chiu trach nhiem xuat ban：
+0.435	0.622	0.145	BUIVIETEAC
+0.413	0.593	0.178	Bien tap: THAIHA
+0.424	0.568	0.152	Bla: HAN MINH
+0.387	0.542	0.186	Trinh bay: ANH VO
+0.401	0.515	0.193	Sta ban in: ANH VD
+0.364	0.377	0.286	Lion ket & git ban quy6n：
+0.283	0.190	0.442	In 1.000 cubn, kha 16x24cm, tgi Cong ty Ci phan In Long An.
+0.297	0.167	0.413	St dang ky Ka hogch Xuait Bdn: 06-2013/CXB/13-01/HD.
+0.271	0.145	0.465	QDXB s6: 2255-2012/OD-HD. In xong vi nfp Junu chifu guy 1/2013

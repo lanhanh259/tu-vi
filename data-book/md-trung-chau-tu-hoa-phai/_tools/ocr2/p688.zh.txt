@@ -1,0 +1,32 @@
+0.308	0.918	0.390	khbc gidi, sau khi ket hon thuing thuing se bitin gia dinh thanh bail
+0.308	0.896	0.390	chiin truing. giy go nhau khong ngit. Dang niy vin khong phai
+0.308	0.875	0.387	maic chimg so bi hai, vi moi ngubi deu c6 chit tinh chat tuong. tu
+0.308	0.852	0.387	nhu viy: nihung neu cung phu the co thim Kinh Duong hofc Hoa
+0.308	0.830	0.387	Tinh thi phai cin than vi nguti nay co the ding phuong thirc "ding
+0.308	0.810	0.387	thi' dE che dhy phire cim phin ni va bat an trong tam hon, phuc vy
+0.308	0.786	0.285	mGt ngubi nhu vay khdng phit lh chuyin de ding！
+0.349	0.744	0.346	Cung tai bach phi Hoa Ki nhip cung quan loc cung quan
+0.308	0.724	0.103	Ioc lai tu Hoa Ki：
+0.349	0.699	0.346	Nguot cung tal bach phi Hoa Ki nhap cung quan loc, thong
+0.308	0.680	0.387	thuing dfu nghitn cing vifc, rat cin kitm, cin mang tifn kh6 so
+0.305	0.658	0.390	kitim duoe dfu tur tiffp vio sur nghitp. Din ong dang niy vih lh doi
+0.305	0.636	0.390	tuong mo uoe cin phu ni nhi Lanh, nhung nfu cung quan Ic lai co
+0.308	0.616	0.387	Hoa Ki. thi khong con duoe nhu viy. Vi tu hoa c6 lue thic diy, H6a
+0.308	0.594	0.387	Ki nguyen bin o cung thi bpch se xung kich cung phu the; lic do
+0.308	0.571	0.385	"ngubi din ong t6 niy ban ngiy thi xa thin vi cing vifc, dih toi thil
+0.310	0.549	0.382	wy liy tiy tro vE nha thc oai thc phic. Ntu "mgt nin kia" cia ban la
+0.310	0.529	0.382	niu mgubi nay, xin cho "ngubi Ey' mft x6 nude Ianh cho tinh tdo
+0.305	0.507	0.313	Iai, dE ho biet ring khing chi mft minh ho biet"quby.
+0.346	0.465	0.297	（2） Miu din ong khong chuyin nhit trong tinh yeu：
+0.346	0.418	0.346	Cung phu the vo chinh difu, nhung co Vin Xuong hay Van
+0.305	0.399	0.038	Khdc|
+0.346	0.374	0.346	Cung vo chinh difu c6 rait nihifu bitin s6, bitin hoa vo vin，
+0.305	0.352	0.387	hosc la, va cing Iim hay vo cing nhb; con Van Xuong, Vin Khic la
+0.308	0.328	0.385	duc vong tinh cam buing tha, thifu trach nhifm. Nguoi cung phu
+0.305	0.306	0.387	the co tG hop sao nay, thuing thuing Bip diu vui do, thieu thar
+0.308	0.285	0.385	long subt cuic dof tung hodnh trong Iac thi dio hoa khing bitt met
+0.308	0.263	0.385	moi. Nhung noi ra cing ki la, doi tugng ho giao du phin nhieu la
+0.308	0.244	0.382	phu nir xinh dep va ds thi da nghe, nhung ho qua Lai khong Isu dai，
+0.305	0.219	0.387	Niiu “mot mina kia" cia ban c6 minh cach niy thi nen chu.sin bi tam li，
+0.305	0.197	0.387	vi rot cuoe doi woi tinh cim cia ban, ho cing chi la khsch qua
+0.305	0.175	0.041	duing

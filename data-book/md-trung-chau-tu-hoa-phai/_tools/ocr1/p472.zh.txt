@@ -1,0 +1,36 @@
+0.275	0.918	0.513	Duong nhien ngoii nhing dieu ke tren.con co nhing img
+0.216	0.895	0.572	nghiem khac o tang tham siu hon. Hubng hi con phhi cin sir vaoy
+0.216	0.873	0.535	turong cia cac sao trong cung mGi c thE luan giai.mot cach dimz
+0.271	0.850	0.517	NEu hifn tuong （1） va （2） xay ra o cung tu nu, thi ler khong
+0.216	0.828	0.572	t6t. vi do Ih cung hoan Iac, chui ve chi ra va tieu xii, hon nira.no con
+0.216	0.807	0.572	dai bieu cho con cai, cho nen khing the doi ca che tu hoa dcung diin
+0.216	0.785	0.572	trach sang vin dung i cung tir mi. Ldic hifn tuong tu hda xaly ra d
+0.216	0.762	0.572	"tha cung"， mot trong nhimg ham y cia n6 la phin biet sy kifn xdy
+0.216	0.738	0.275	ra o minh tao hay d nguoi khac！
+0.275	0.695	0.513	Nhur ds thuat o tiet 5.3.4..can cung nho do khitn sao d cung
+0.216	0.673	0.572	phu mau H6a Ki va xung cung tat ach, day Ih "nhugc cung" hobc la
+0.216	0.652	0.572	cung d& xiy ra vin de. Vi du cung tir nir phi Hoa Ki nhbp cung phu
+0.216	0.628	0.327	maiu, co thE se hoi xusit hien tinh trang：
+0.279	0.607	0.297	（1） Lic mang thai de xiy ra vin de.
+0.283	0.585	0.364	（2） Nhitu khd nang bi luu sdn holc phs thai.
+0.283	0.562	0.428	（3） Th& chsit cia be khong t0i, thim chi la yfu mang.
+0.275	0.517	0.513	Nhung neu cac ban chi khu khu mang nhang kien giai o trin
+0.216	0.495	0.569	de luan giai menh ban, tuy khong phai lh sal, nlung thifu tuing tfn，
+0.216	0.472	0.572	Do dai da od deu nhdm hudng tieu cyc, nen he tly ket cfiu nhy thi
+0.212	0.448	0.572	nhit dinh noi la khong tot. Nhung neu liy menh too lam bin vL. I
+0.216	0.428	0.572	xust phst ditim, trong truong hop dim be con sding thi se nhur the
+0.216	0.407	0.572	nio? Vi vay. ngohi ba muc （1）. （2）. （3） da thult & trfn, cic ban phai
+0.216	0.382	0.572	them vio muc （4） con cdi Ih nguroi thifn luong, hitu thu8n voi cha
+0.216	0.360	0.572	me （chch li giai y turong nay ching ta se tim hiflu & tet khhc）.O day
+0.216	0.338	0.569	ching toi xin nhin manh mot dieu, lien quan diin hifn tuong tir hoa，
+0.216	0.317	0.572	phi hoa va tu hoa, at se co chc su c5 co the xay ra, hodc sinh.ra nhing
+0.216	0.293	0.572	anh hudng khic nhau trong vin trinh; tuy ching la trong tam Juc
+0.216	0.272	0.572	luan gisi menh ban, nhung khong phai anh huing toin bo qud trinh
+0.212	0.250	0.576	cia cic hinh han, vi con co cic sao va chc cung khong bi ti hoa tac
+0.216	0.227	0.572	dong. Trong qud trinh cufc song ching van phit huy cong dung va
+0.212	0.203	0.576	sikc anh huing, boi vi cufe sing vSn rat phirc tap, trong buin co vul.
+0.212	0.183	0.576	trong vui co buion, buion vui lin Jon.. cdc tinh trang niy deu co the
+0.216	0.160	0.572	ton tai song song, mot nha Dau S6 cao thi phai biet phan tich mgnh
+0.216	0.138	0.572	bin mot cach toin the. Hon nira, gis thiet cung menh co sao A H6a
+0.216	0.095	0.152	KHAM THIEN IHI NGHT
+0.751	0.088	0.033	473

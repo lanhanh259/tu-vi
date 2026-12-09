@@ -1,0 +1,86 @@
+0.115	0.931	0.090	HUYNH ĐẸ
+0.271	0.928	0.025	TI
+0.292	0.927	0.068	MỆNH
+0.115	0.919	0.109	Thiên Phú bình
+0.439	0.926	0.039	NGỌ
+0.489	0.927	0.082	PHỤ MÂU
+0.630	0.930	0.132	MÙI PHÚC ĐỨC
+0.799	0.931	0.052	THÂN
+0.304	0.916	0.152	Thiên Đồng hăm (Lộc)
+0.491	0.915	0.101	Vo Khúc miếu
+0.688	0.916	0.095	hải Đương nhà
+0.304	0.905	0.092	Thai Âm hôm
+0.491	0.903	0.115	Tham Lang miếu
+0.688	0.905	0.070	v Môn mie
+0.304	0.891	0.084	Kinh Dương
+0.115	0.860	0.074	PHU THẺ
+0.251	0.860	0.041	THIN
+0.115	0.850	0.097	Vô chính diệu
+0.291	0.858	0.085	Vi dụ 5:
+0.675	0.860	0.105	ĐIÊN TRẠCH
+0.801	0.862	0.049	DAU
+0.304	0.842	0.177	Người sinh năm Bính
+0.678	0.849	0.117	Thiên Tướng hảm
+0.111	0.792	0.058	TÚ NỮ
+0.246	0.791	0.045	MÀO
+0.673	0.790	0.093	SỰ NGHIỆP
+0.797	0.791	0.053	TUAI
+0.111	0.778	0.119	Liêm Trình nhàn
+0.675	0.779	0.103	Thiên Cơ niều
+0.111	0.765	0.117	Phả Quần vượng
+0.676	0.766	0.134	Thiên Lương vượng
+0.111	0.720	0.084	TÁI BẠCH
+0.251	0.720	0.041	DÀN
+0.287	0.719	0.090	TẠT ÁCH
+0.439	0.719	0.126	SUI THIẾN DI
+0.645	0.720	0.117	TÍ GIAO HẾN
+0.815	0.720	0.033	HỌI
+0.673	0.707	0.091	Từ Vì vượng:
+0.674	0.695	0.094	Thất Sat hình
+0.444	0.643	0.076	H. 141
+0.109	0.600	0.095	HUYNH ĐỆ
+0.269	0.600	0.089	TI MẸNH
+0.439	0.600	0.132	NGỌ PHỤ MÂU
+0.620	0.601	0.142	MÙI PHÚC ĐỨC
+0.793	0.601	0.060	THÂN
+0.111	0.588	0.109	Thiên Phú bình
+0.302	0.588	0.111	Thiên Đồng hãm
+0.489	0.589	0.099	Vo Khúc miều
+0.680	0.587	0.109	Thái Dương nhàn
+0.111	0.575	0.064	Lộc Tôn
+0.300	0.575	0.097	Thái Âm hđm
+0.489	0.576	0.170	Tham Lang miếu (Quyên)
+0.678	0.577	0.084	Cv Môn miễ
+0.300	0.562	0.089	Kinh Dương
+0.113	0.530	0.113	PHU THÊ THÌN
+0.302	0.528	0.072	Vi dụ 6:
+0.673	0.531	0.105	ĐIÊN TRẠCH
+0.807	0.530	0.053	DAU
+0.115	0.517	0.093	Về chính đif-
+0.302	0.511	0.175	Người sinh năm Mậu
+0.676	0.518	0.119	Thiên Tưởng hđm
+0.113	0.459	0.057	TỪ NỮ
+0.248	0.460	0.043	MÃO
+0.673	0.459	0.093	SỰ NGHIỆP
+0.795	0.460	0.060	TUAT
+0.115	0.447	0.115	Liêm Trình nhàn
+0.673	0.448	0.105	Thiên Cơ miều
+0.117	0.434	0.111	Phá Quân vượng
+0.673	0.433	0.136	Thiên Lương vưng
+0.113	0.388	0.082	TÀI BẠCH
+0.250	0.388	0.127	DẪN TẠT ÁCH
+0.437	0.390	0.128	SỨI THIỂN DI
+0.641	0.390	0.119	TÌ GIAO HOU
+0.815	0.388	0.035	HỢI
+0.682	0.375	0.074	Tử Vi vượng
+0.682	0.365	0.078	Thắt Sat bin
+0.448	0.312	0.074	H. 142
+0.191	0.270	0.665	Kình Dương được cố nhân coi là sao cương cường hiếu dũng,
+0.111	0.247	0.748	ở cung Ngọ tuy lạc hăm, nhưng hoa của cung Ngọ có thể khắc chế
+0.111	0.225	0.745	kim của Kinh Dương, biến thành hữu dụng, thế là tính hung bạo
+0.111	0.201	0.745	biến thành uy quyền, do đó có thuyết "uy trấn biên cương". Tương
+0.111	0.178	0.651	truyền mạng của Hán Quang đế Lưu Tú thuộc cách cục này.
+0.191	0.155	0.665	Theo truyền thuyết dân gian, Lưu Tú lạm sắt công thần, rốt
+0.111	0.132	0.746	cuộc thân kinh thác loạn mà chết, cho nên cổ nhân cho rằng người
+0.466	0.102	0.390	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI
+0.109	0.089	0.041	486

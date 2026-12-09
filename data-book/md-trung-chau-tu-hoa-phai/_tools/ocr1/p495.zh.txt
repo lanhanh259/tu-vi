@@ -1,0 +1,34 @@
+0.216	0.920	0.576	2008, luong Iuc tac dong cia Hoa Ki do lai xung kich cung huynh de
+0.212	0.897	0.580	ciia luu nien, gis thiet trong menh ban khong xust hien kit cau hoa
+0.212	0.875	0.580	giai tni sch hop li, tti cs the xiy ra tinh trang tfen bac chat vat hay
+0.212	0.852	0.580	nguy co ve tai chinh, tham chi vi bi Ap Juc ma t6n hai stre khoe （do
+0.212	0.830	0.420	cung huynh de la cung vi khisd cin cung ta1 ich）.
+0.268	0.810	0.524	Duti dsy li cic y turong co ban cua cung huynh de tu H6a
+0.212	0.787	0.067	Quyin：
+0.212	0.697	0.580	dong. hay bi kich dong. Cho nen ngubi co ket csiu menh bin nhur viy
+0.212	0.677	0.584	thuing se co hinh vi tiat kitm titn nhi mi tieu tfen lom, vi vay nin
+0.212	0.652	0.580	tim chuyin gia quin li thi chinh thich hop dE xin g kitin, moi tich lay
+0.212	0.632	0.130	duoc tien cua.
+0.268	0.608	0.520	• Anh em trong Iic gip chuyin sinh ra y kiin nay no, se co
+0.216	0.588	0.576	hai do banh truong ""chi toi" gus do, hay t cao. Di chc sao trong
+0.212	0.565	0.580	cung huynh de thude loai tot Linh, mot khi c6 tu Hon Quyitn vin xiy
+0.212	0.543	0.580	ro tinh trang blng mst ma khong bing Jong, ngay ch thiy co ve hoa
+0.212	0.520	0.271	muc cang co tha chi la be ngoll.
+0.283	0.498	0.491	Truing hop Hoa Quyin （nam sinh］ o cung huynh de. In
+0.230	0.478	0.546	5 chit monh; con lic cung huynh de tu Hoa Quyien, ih cha ve tt
+0.212	0.452	0.413	chit yeu hay tinh trang sic khde khong duoc tdit.
+0.264	0.430	0.528	• Llc tur Hon Quyitn, se chitu cung no boc （doi cung）. do lay
+0.212	0.410	0.580	luong: lic di xa, ra ben ngoli, khong nen C' tao sur chiy.neu
+0.212	0.388	0.361	khong, se d& xiy ra tranh chip voi ban be.
+0.268	0.342	0.294	（3） Cung huynh de tu Hoa Khoa：
+0.268	0.318	0.524	Nhu di timng fe cap, truong hop nir menh o cung huynh de
+0.208	0.297	0.587	c Hin Ki Inam sinh）. hosc cung huynh de phi Hoa Ki nhap cung
+0.212	0.277	0.580	phu mfu, se de xay ra viin de me chiong nang dhu; nhumg reu cung
+0.208	0.255	0.584	huynh de co Hon Khoa Inim sinh］ hoje tur H6a Khoa, thi se xiy ra
+0.212	0.232	0.130	hiin tuong gi？
+0.260	0.208	0.532	Dubi diy la cac y tuong co bin cua cung huynh de tu Hon
+0.212	0.188	0.056	Khoa：
+0.271	0.165	0.517	• Thiy Hoa Khoa ［nam sinhj la si co me chong vin minh, co
+0.216	0.145	0.572	inh co li, xir sur hoa muc; con lic cung huynh de tr H6a Khoa thi
+0.212	0.095	0.033	496
+0.494	0.100	0.301	Te sGcwat:TisDAt s0-Tewos miin

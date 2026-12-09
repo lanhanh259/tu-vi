@@ -1,0 +1,34 @@
+0.271	0.917	0.509	Nhan vien hay thuec cap tuy nhieu nhung khong dac Juc，
+0.212	0.895	0.364	kho quan li; thuong hay thay ddi nhan vien.
+0.271	0.873	0.428	Khong nen hop tic wti.ngui khac, da bi thua thiet.
+0.268	0.850	0.517	NEu co dao hoa sE khong git lai, khong lau dai; cing rat di
+0.216	0.828	0.569	turong tur dom phurong. （Xin xem them muc lien quan trong churong 6）
+0.275	0.785	0.387	Cung no boc phi H6a Ki nhip cung quan Ifc
+0.271	0.762	0.517	Ban be khong tro Iuc cho su nghiep cia menh tao; di lam
+0.216	0.742	0.569	huong luong kh6 thang titn, neu sang lap co nghifp da thue nhim
+0.219	0.718	0.208	ngubi khong co ning Iuc.
+0.275	0.698	0.509	Lam in kinh doanh si co dilu dh ngim, choe tirc hose gay ton
+0.216	0.677	0.275	that cho menh tao, sE rat kiib xir.
+0.271	0.653	0.405	Lam cong chie thi quan truong khong thuan loi.
+0.271	0.632	0.517	Ngubi phoi ngiu co stirc khbe kem, de mhc benh ning, sinh li
+0.216	0.608	0.067	tir biet
+0.271	0.585	0.513	NGu cung no boc ding thoi phi Hoa Loc nhip cung tai bach，
+0.216	0.565	0.428	Ia y tuong: ban be co thi giip menh tgo kitm tien.
+0.275	0.518	0.401	Cung no boc phi Hoa Ki nhap cung dien trach：
+0.271	0.497	0.517	Ban be thurmg deh nhi menh tao de tdn gfu, ban lugn nhimg
+0.216	0.475	0.532	chuyfn vo dung khong co Igi cho menh tgo, ma con galy kh6 xir.
+0.271	0.455	0.517	Hop tdc bit lot, neu ban be co chuytn muon titn, se mot di
+0.216	0.432	0.115	khong td Jai.
+0.271	0.408	0.517	Rit co duyin voi nguii khic gidi, nfu co dio hoa se kh6 cit
+0.216	0.387	0.572	dirt, co quan he tinh giao. Giao du voi nguoi khac gioi khd xem trong
+0.216	0.363	0.164	quan he nhuc duc.
+0.271	0.343	0.517	Lic sinh de, phai luru g sdc khde ctia din be, neiu dong thot
+0.216	0.320	0.572	cung no boc tur Hoa Loc, la y tuong: nguy hitm din tinh mang. nc
+0.216	0.300	0.253	menk di mfc benh phu khoa.
+0.275	0.255	0.394	Cung n6 bic phi Hoa Ki nhsp cung phic dic：
+0.275	0.235	0.513	Ban be se lam menh tao hao ton tien bac, tieu xai tien cia
+0.216	0.212	0.086	menh tao.
+0.271	0.188	0.517	LGic con nho gia canh khong dugc tot, phic trach kem, d& bi
+0.216	0.168	0.063	nana
+0.275	0.145	0.513	Ngui ph8i ngau de mie binih kho chika, kha vat va, cong
+0.491	0.102	0.297	TRUNG CHu Tiv DAtSO-rirwoa Pan

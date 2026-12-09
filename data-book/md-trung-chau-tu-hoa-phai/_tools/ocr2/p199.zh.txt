@@ -1,0 +1,22 @@
+0.313	0.919	0.385	doat quyen chi, ma minh tao cing co hifn tugng liy vo nhb, c6 hai
+0.313	0.897	0.388	vo. Thai Am o cung Ngo, it se co Thien Ding ding 46, cung phu the|
+0.313	0.874	0.387	Ba chi vE ngubi phoi ngiu, Thai Am cing chi vE phai na, Thien
+0.313	0.854	0.387	Dong la "phic tinh chii ve huimg thu, tirc co phic hu6ng hai ba vo.
+0.313	0.832	0.318	Con Cur Min la "amh tinh"， la him y khing c6 danh phjn.，
+0.354	0.790	0.049	Vi du3：
+0.354	0.768	0.344	Cung ti nir phi Hoa Lix nhgp cung menh cia nguyin cuc.
+0.313	0.746	0.387	phi H6a Ki nhap cung difn trach quay lai xung cung tir na, dhy la
+0.310	0.724	0.390	Joal dho hoa d chung voi doi tuong, Igi con vi quay Lai xung cung tir
+0.310	0.702	0.390	nG, cho nin tuy o chung nhu vg ching rhung lai khdng mu6n co
+0.313	0.678	0.108	con.（Xemn hinlh 18）
+0.490	0.409	0.034	H.18|
+0.354	0.365	0.046	Vidu
+0.351	0.342	0.349	Cung tie nir phi Hba Lc nhip cung phu the, la g tuong: tinh
+0.313	0.322	0.385	duyin, nhung neu gip cung phu the tu Hoa Ki thi thinh nguoi phoi
+0.310	0.300	0.387	ngiu kitim sodt dio hoa （L6c）， khitn cho dho hoa khong dim din
+0.310	0.279	0.390	Iam loan, Cung tir nir phi Hfa Lic nhip cung phu the gip tu Hoa Ki
+0.303	0.258	0.395	.la chi vE ngubi phoi ngiu kiem soat t5t menh to, kifmn sodt duyer
+0.310	0.236	0.115	voingubi khac gioi.
+0.351	0.194	0.249	2.4.5. Xem caich tieu xai tien tir cung tir nir
+0.351	0.150	0.346	Trong minh bian DSu St, cung tai bgch va cung tie nit la hai
+0.672	0.109	0.021	199

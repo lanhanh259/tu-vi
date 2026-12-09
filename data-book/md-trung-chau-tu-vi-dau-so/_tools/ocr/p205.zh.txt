@@ -1,0 +1,38 @@
+0.138	0.937	0.719	Thicn Turong"，thi ua gip Van Xurong Van Khic, hoic Luu Xuong
+0.138	0.916	0.719	L.uu Khic, Hoa Loc hoac Luru Loc nhap cung menh hoac hoi chieu，
+0.136	0.892	0.721	chi vi dugc thang chirc hay thang tien trong nghe nghiep, hoacsu
+0.135	0.870	0.721	nghiep mo rong. Neu Hoa Ki va Thien Hinh cung hoi hop, thi de
+0.136	0.850	0.719	mac benh ve mau mi, hoac phai phau thuat （nir menh neu la nam
+0.136	0.826	0.719	sinh de thi khong phai vay）. Neu cac sao ki, hinh cung den, ma
+0.136	0.803	0.721	khong co cac sao Van Xurong, Vin Khic, Loc Ton giai ciru, thi co
+0.136	0.780	0.462	nguy ca vE tinh menh, hoac tai hoa lao nguc.
+0.205	0.737	0.265	• "Liem Trinh, That Sa"
+0.205	0.714	0.651	"Liem Trinh, That Sat" dong do d hai cung Siru hoac Mui, hpi
+0.133	0.691	0.639	hop vbi cac sao "Vi Khiic, Pha Quan"， "Ti Vi, Tham Lang”
+0.762	0.691	0.092	va gap
+0.133	0.669	0.721	Thien Phi cta cung thien di, tuy toan la sao manh, nhung bi Thien
+0.133	0.646	0.723	Phi cia doi cung anh hurong nen lai chi ve tuy dam khai sang.
+0.133	0.624	0.721	nhumng van than trong, st truong nhat la quan li tai chinh, se khong
+0.133	0.602	0.723	vi hung phan nhat thoi ma pham sai lam, co difu van kh6 tranh khoi
+0.133	0.579	0.431	tinh trang chim dam trong thi huomg lac.
+0.207	0.557	0.647	Liem Trinh bi anh hudng That Sat, phain nhieu tam tinh hay
+0.133	0.533	0.721	thay doi, vi vay khong nen lam viec qua lau o mot bo phan nao,neu
+0.133	0.511	0.723	khong se co tam trang bu6n buc. Menh tao nay ciing khong duoc
+0.133	0.489	0.721	thira huong t6 nghiep hoic gitr nghiep cia cha, tham chi con khong
+0.131	0.466	0.723	ua ke thita nghe cia cha. Do hay thay doi nen doi ngubi cing kho
+0.131	0.443	0.363	tranh phbi trai qua nhieu gian kho.
+0.203	0.422	0.651	"Liem Trinh, That Sat' wa bien dong thay doi, nen thich hop
+0.129	0.400	0.727	lam cac chirc vi hanh chinh; do tinh chat dao hoa cia Liem Trinh bi
+0.131	0.376	0.723	That Sat anh huong, nen cing yeu thich van nghe,nhat la thi phi am
+0.131	0.354	0.725	nhac;vi vay, neu gap Van Xuong, Van Khic hoi hop, cing co tha
+0.129	0.332	0.725	lam cong tac van nghe. Neu cac sao sat, ki cung ty tap, phain nhieu
+0.131	0.309	0.723	kho tranh co sd thich khong lanh manh, van nghe hba thi phong hoa
+0.131	0.287	0.723	tuyet nguyet, me dam tiru sac.Nhung bat kE the nao, ho cling dau co
+0.131	0.264	0.544	tiet che, se khong vi tiru sac ma khuynh gia pha san.
+0.207	0.241	0.649	Do ket cau tinh he giau tinh thay doi, gibi quan li tai chinh，
+0.131	0.219	0.721	nhung cing nen hop tac voi nguoi khac de sang lap su nghiep kinh
+0.133	0.197	0.719	doanh, hon nira, khong nen d dia vi lanh dao, neu khong, su nghiep
+0.131	0.175	0.721	se phat trien khong thuan Ipi. Co mot hai sat tinh hoi hop, nen theo
+0.131	0.154	0.187	nganh cong nghe.
+0.131	0.108	0.037	208
+0.468	0.108	0.386	TRUNG CHAU TU VI BAU SO - TAM HOP PHAI

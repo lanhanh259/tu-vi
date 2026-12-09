@@ -1,0 +1,22 @@
+0.275	0.920	0.390	Cung tai bach phi H6a Locnhip cung no bic
+0.271	0.898	0.520	Si dhu tur hoac tro vin cho ban be, co the dura vao ban be de
+0.212	0.877	0.580	kiEm tfen, co the hop tac voi ban be, tieu xai tfen nhitu trong chuyin
+0.212	0.853	0.368	giao te thi tac, cung de bi nguoi ta gist tien.
+0.271	0.808	0.413	Cung tai bach phi Hoa Loc nhip cung quan loc：
+0.268	0.788	0.524	Thich dau tu, dau tur co the kitm duge tien, tien kifm duoc se
+0.208	0.765	0.327	mang ra tai dau tur d kitim them tien.
+0.212	0.653	0.580	cia sang trong: co the diu tur bat dong san, hoic Lam nghie co llen
+0.223	0.632	0.558	uan diin bst dong san, cang co the mo tiem lam an mua bin. Le
+0.223	0.612	0.361	anh han khong thuin loi co the bigist tfen.
+0.212	0.518	0.580	hicu hoic hoc nghie, tien tieu xai co the thu hbi dupc; sf gidip viin cho
+0.212	0.497	0.580	cong vifc Ihm in cta ngudd phdi ngiu; thuimg co thi tac d ben
+0.212	0.477	0.576	ngoll, lam in klim duoc tien, ra ngoaithuan Iot, cs nhfeu ban be
+0.212	0.452	0.089	tuong tro.
+0.275	0.407	0.413	Cung tai bach phi Hoa Loc nhip cung phu miu：
+0.271	0.387	0.520	"Tai khi" vuong. co ban be tro luc, co the dua vio su tre gitp
+0.279	0.232	0.283	2） Cung tii bach phi H6a Quyin：
+0.283	0.210	0.401	ung tai bach phi Hoa Quyen nhip cung menh：
+0.271	0.187	0.517	Esi voi tien bac, menh tgo co duc vong vi cing tan, khing
+0.212	0.163	0.576	bao gio cim thay thoa man; tien la la gan cta anh hing, co tien moi
+0.212	0.143	0.576	cam thay tur tin: dhu tur sing Lip co nghiep la dya vio ban thin, nho
+0.212	0.098	0.156	KHAN THIEN BI NGHI

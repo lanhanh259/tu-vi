@@ -1,0 +1,32 @@
+0.308	0.919	0.387	the can cir cic sao trong cung nay dE gihi dodn duyin hin nhin co
+0.305	0.899	0.390	hanh phic hay khong, trong cufe dua cia thf gidi tinh yeu c6 hubng
+0.305	0.875	0.151	Gurgc phuc bao hay khong
+0.349	0.835	0.174	Cung phiic dirc vi chinh dife
+0.346	0.813	0.349	Minh tao kha chi j vin de hin nhin tft dep, cing rit mu6n
+0.305	0.791	0.390	bao ve hanh phiic hin nhin, nhumg quan hf hin nhin co sing gio
+0.305	0.771	0.390	trdc tro 6 mic d6 lom, c6 bith s5 kho du lifu. Vi cung vo chinh difu.
+0.305	0.749	0.390	cho nen cing chi vE khdng kit hon, holc chi co the dury tri quan ht
+0.308	0.726	0.387	sding chung nhu vo chong. Cung vo chinh difu nay cing ngim bho
+0.308	0.705	0.387	cho menh tao biet, neu trong mong vo chong song duoc vot nhau
+0.305	0.684	0.310	dein bac dSu, thi phai rat no luc moi duoc nhu nguyin
+0.346	0.640	0.138	Ti Vid cung phic dic
+0.346	0.620	0.349	Trong hon nhin, menh tao se cim thly bin thin gibng nhu
+0.305	0.598	0.390	vua, nhung chi c6 thf la vi vua co dfe. Bit kE hai vg ching doi xir voi
+0.305	0.574	0.390	nhau trong thuc tE nhu the nho, thuc ra menh to khong mudin phi/
+0.305	0.552	0.390	nhifu loi vol nguol phbi ngiu, cing khing mudn chia se cay ding
+0.305	0.530	0.390	ngot bii trong cufe sing vdi nguoi byn dot. Vi.dsi voi menh tao dieu
+0.305	0.510	0.390	nay chlng co y nghia gi bin thin ho chi dimg mot minh trong thel
+0.305	0.487	0.390	gidi nay, im thim nhin ngubi ban dof cia minh hinh dong, Nhumg
+0.305	0.466	0.390	thir nghi xem, sf c6 ngubi thich lim vg ching voi ngwoi ngbng
+0.310	0.443	0.382	uong tu dai nhu vay khong? Hon nua, tinl yeu nong chay cung se
+0.310	0.423	0.382	si cac cudc cai vi va su linh dam lim cho tieu ma. Hon nhin nhu
+0.308	0.402	0.195	viy duong nhitn de xay ra viin de
+0.346	0.357	0.159	Thien Co d cung phic dirc
+0.346	0.335	0.349	Tim trang cin minh tpo len xuding voi bien d6 khi l6m, ch
+0.305	0.313	0.387	tinh tinh te va man cam, Lic ranh rol ho thuing suy nghi logn xa，
+0.308	0.293	0.385	chang co can cir lic bubn, Nic vul, md thue ra ching co chuyen gi
+0.308	0.271	0.385	xay ra; nhumng "mjt nira kia' cia ho thi the thaml Muon cubi dia，
+0.308	0.251	0.385	muon Ia 6, mmusn Ien nii xung bitn "mot nira kia" deu chieu theo：
+0.305	0.185	0.187	nhien tinh cim se rat kho liu dai
+0.305	0.120	0.077	THIEN CO LIISY
+0.667	0.113	0.021	291

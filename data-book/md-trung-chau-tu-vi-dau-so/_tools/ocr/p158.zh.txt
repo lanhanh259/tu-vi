@@ -1,0 +1,38 @@
+0.209	0.936	0.458	Con cung than, theo thuyet thong thuong
+0.133	0.914	0.528	doan su phat trien hau thien cia nguoi do. Neu cu
+0.131	0.892	0.577	than cung cat, durong nhien cuoc doi nhieu thuan Iy
+0.133	0.869	0.647	cung menh cat, nhung cung than khong cat, thi giong nhu kt.
+0.133	0.847	0.721	dep, nhung lic dieu khac da xiy ra sai sot, do do lam giam dep. Ne.
+0.133	0.824	0.721	cung menh khong cat, nhumg cung than lai cat, thi giong nhu da dep
+0.133	0.802	0.721	ma gip nguoi tho dieu khac gibi, Khieh da thanh vat quy. Neu cung
+0.133	0.780	0.721	menh khong cat, cung than cing khong cat, thi cing giong nhu go
+0.133	0.759	0.721	xau khong duoc dieu khac, doi nguoi duong nhien giam sic, chi co
+0.131	0.735	0.723	the kheo van dung dai han va luru nien, lay no Iuc hau thien de ba
+0.133	0.711	0.051	curu.
+0.211	0.689	0.643	Thong thuong nguoi mdi hoc Dau S6 chi lay tinh chat cac sao
+0.133	0.666	0.721	cia cung menh de lam doi turong quan sat tinh ban.Thuc ra khong
+0.133	0.644	0.719	phai vay, dai han co cung menh cua dai han, luru nien co cung menh
+0.133	0.622	0.719	cua luru nien. Thay deu can cir vao nhimg dieu duoc thuat d tiet nay
+0.133	0.600	0.148	de luan doan.
+0.211	0.577	0.641	Nhu trong hinh 50, cung menh cia tinh ban d cung Siru, co
+0.133	0.555	0.721	cac sao "Tir Vi, Pha Quan"， khi luan doan, durong nhien se cin cir
+0.133	0.532	0.719	tinh chat cia cac sao d tam phurong ti chinh hoi hop vai "Tir Vi, Pha
+0.133	0.509	0.721	Quan" cia cung menh de luan dinh. Lic 2-11 fubi, cing ding cac
+0.133	0.486	0.721	sao cia cing mot cung de luan doan; nhumg con phai them vao cac
+0.133	0.464	0.721	Iuru dieu thupc cung nay. Nhu cung can cia ban cung la Dinh, cho
+0.133	0.442	0.721	nen Luru Loc d cung Ngo: Luu Durong d cung Mui; Luru Da d cung Ti：
+0.136	0.419	0.719	Luru Khoi d cung Hoi; Luu Viet d cung Dau; Luru Hba Loc la Thai
+0.136	0.397	0.719	Am; Luru Hba Quyen la Thien Dong: Luru Hoa Khoa la Thien Ca；
+0.136	0.375	0.717	Luru H6a Ki la Cu Mon. Lai vi, cung chi la Siru, cho nen Luru Ma 6
+0.132	0.351	0.115	cung Hoi.
+0.211	0.330	0.643	Lic 32-41 tu6i, dai han deh cung Giap Tuat, tuy la cung tir nir
+0.133	0.307	0.717	cia tinh ban, nhumg lic nay khong phai xem con cai, ma la lay no
+0.133	0.284	0.717	lam cung meni cua dai han, hirc Thai Duong dong d cung menh cia
+0.133	0.263	0.717	dai han. Lain lurot theo thir tuy di nghich ma sap xep 12 cung dai han：
+0.131	0.239	0.719	lay cung Dau lam cung huynh de cia dai han; cung Than lam cung
+0.133	0.217	0.717	phu the cia dai han; cung Mui lam cung tir nie cia dai han... Can cir
+0.133	0.194	0.715	can chi cua cung Giap Tuat ma tim Luu dieu. Nhu Luu L6c o cung
+0.135	0.172	0.713	Dan; Luu Duong d cung Mao; Liru Da d cung Siru...cho den Luu
+0.133	0.150	0.715	Ma d cung Than. Roi mang cac Iuru dieu ket hop vdi cac sao vGn bai
+0.136	0.105	0.232	KHAM THIEN GIAM BI CAP
+0.797	0.102	0.045	161

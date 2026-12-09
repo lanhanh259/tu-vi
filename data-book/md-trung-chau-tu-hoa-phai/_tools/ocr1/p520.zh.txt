@@ -1,0 +1,35 @@
+0.219	0.918	0.569	c hai chinh tinh toa thi cung tai bach chi ve bi t6n that nhumg con
+0.219	0.895	0.569	khong che durgc, cing de gitr dugc tien; nhung neu chi co mot chinh
+0.216	0.873	0.572	tinh toa thi Lai tu Hoa Ki thi kiem dugc bao nhieu se tieu xai bay
+0.216	0.850	0.572	nhicu, khong cach nao gitr duoc tien, ma con co the xay ra tinh trang
+0.219	0.830	0.071	mic no！
+0.275	0.807	0.513	（4） Thuong hop Hoa Loc.［nam sinh］ o cung tai bach gip t
+0.216	0.783	0.572	Hoa Ki, thuong se xay ra tinh trang dang tiec "tien vio tay roi ma
+0.216	0.762	0.572	con vuil mat"， von co the duge tfen, nhung vi xir tri khong thoa
+0.216	0.740	0.572	dang nen bao nhieu tien diu bay sach, thim chi con co the vi vay ma
+0.216	0.717	0.569	Phai boi thuong. Trurong hop Hoa Quyen Inam sinhj o cung tai bach
+0.216	0.698	0.572	Ioi tu Hoa Ki, la g tuong: thai d6 va cach xir sur tnube sau bat nhat：
+0.216	0.675	0.572	trong cong vife lim an thuong nust loi, khong gir chir tin, hoic
+0.216	0.652	0.572	khong thure hien theo hop ding: lic giao du vGi nguei khfe dung
+0.216	0.630	0.572	cham din vin de Ioi hat, thuding thay xdy ra tranh chip khong
+0.216	0.608	0.572	ngimg: c6 chap kitn giai cia ban thin, thitu uydn chuyfn, thieu do
+0.216	0.585	0.572	bno dung, thong chm; trong nghiet nghifp, nguel nhu vfy dl gip
+0.215	0.563	0.105	phfen phirc.
+0.275	0.520	0.230	6.4.6. Cung tgt ich ty h6n
+0.275	0.475	0.513	Trong qud trinh dim phdn mot su kifn quan trong, mot loi
+0.216	0.453	0.572	noi hi doa bit ngd, mot dong tdic, hofc sur boc bach chan thinh, co
+0.216	0.430	0.569	the lam cho sur thuyet phuc thanl cong, khien ban thay doi dinh kien
+0.216	0.408	0.569	vSn co, dE titp nhgn y kitn cia doi phuong tuy khong phai la thay
+0.216	0.385	0.569	d6i 180 d0, nhung ngim hta si lim thoo kin nghi cia doi phurong
+0.216	0.365	0.572	Trong sinh hoat thuring ngay thuimg hay gip tinh tiet tuong tunhur
+0.216	0.342	0.572	vira nol; nfiu tim hieu menh ban co the quy nap ra rat nhitu nguyin
+0.216	0.320	0.569	nhan, nhung nhing dien bitn mang kich tinh thi lai khong thay
+0.216	0.298	0.572	nhteu; vi sau khi suy nghi, xem xet mot cach tinh te, se dinh hinh mot
+0.216	0.275	0.572	Ioi suy nghi nhat dinh. Lic cung tat ach xuat hien dong thai ty Hoa
+0.216	0.253	0.572	Loc, se de xay ra tinh hinh nhur vira n6i, neu gioi luan doan, chi can
+0.219	0.230	0.565	co tu litu nam thang ngiy gio sinh cia doi phurong, thi ben co the
+0.219	0.210	0.565	tinh ra duoc thoi diem thich dang dE thuyit phuc dsi phurong vi
+0.216	0.187	0.569	dam phin thuong nghitp mot cach hiru hieu. Vi hifn tuong xay ra
+0.216	0.163	0.569	do tac dung cia cung tuy hoa khong co tinh keo dai, nin viec tinh
+0.216	0.143	0.506	duge thoi ditm ing nghifm hien tuong nay la rat quan trong.
+0.216	0.098	0.152	KHAM THIEN BI NGHI

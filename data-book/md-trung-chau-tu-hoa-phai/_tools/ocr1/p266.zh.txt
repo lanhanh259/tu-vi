@@ -1,0 +1,27 @@
+0.212	0.922	0.572	khong giup von cho menh tao, nhung vi Hoa Ki nhap "nga cung"
+0.212	0.898	0.576	nen ban be van ing ho ve tinh thian hoae chi tri ve dao nghia. Lic
+0.208	0.877	0.580	nay "nga cung" khong duoc Lai tur hoa, co tur hoa la diem ton thal，
+0.212	0.855	0.528	gip hien tuong nay menh tao khong durgc vay tien cho ban be.
+0.268	0.808	0.513	（4） Phi Hoa Locnhip"ngi cung" vi phi Hoa Ki nhjp "ngi cung'：
+0.271	0.788	0.517	Tot xiu cat hung cua "tha cung" toan bo deu do "nga cung"
+0.212	0.765	0.580	nhin chiu, gip "nga cung" cait thi cat theo， "ngi cung" hung thi hung
+0.212	0.743	0.580	theo. Vi du nhur: Cung no boe phi H6a Loe nhap cung tai bach, phi
+0.212	0.722	0.580	Hoa Ki nhap cung menh, la ban be cam tien gitip vin cho ta; nhung
+0.216	0.698	0.572	Hoa Ki nhap cung minh, gis thiet cung minh la cat thi day lh cat
+0.216	0.678	0.572	tuong, hung thi si xay ra tai hai, gibng nhur ban be chm tien loe ta voi
+0.212	0.655	0.543	muc dich du ta mtc cau, sau d6 thira co nudt mat sur nghifp cia ta.
+0.271	0.608	0.465	（5） Phi H6a Loc vi phi H6a Ki cing xung"ngi cung”：
+0.271	0.587	0.517	La hung tuong, cha ve tSm that lmn, ch& tot cia"tha cung”thi
+0.216	0.565	0.572	"ngi cung” khong duoc, ma con phai phong "tha cung"din xung
+0.216	0.543	0.572	cung tai bach hose cung quan J0c. Ta kitim tfen, tao dug sur nghitp，
+0.212	0.522	0.576	ddi tuong ban be nhat dinh se nay sinh mdi quan he voi "tha cung”，
+0.216	0.498	0.572	Tuong nhu vy Ia chi vi chang co chb ndo tot, mi con phai de
+0.216	0.477	0.238	phong nguy co bi xung pha.
+0.275	0.432	0.483	（6） Phi H6a Locnhip "tha cung". phi Hoa Ki xung "ngi aung'：
+0.271	0.410	0.517	Cing ta hung tuong Hoa Loc nhap "tha cung"， Ia di bat Joi
+0.219	0.235	0.405	thuge "ngi cung"， cho nen khong chi ve ton that.
+0.275	0.190	0.513	Cac truing hop KE tren diu co the vsn dung d dia ban dE luin
+0.219	0.172	0.569	Aosn tinh Hinh cat hung cia dai van, nfu juan tinh hinh cat hung cuia
+0.212	0.147	0.576	ngubi phoi ngau, co tha lsy cung phu the Lap thai cwc, tim "nga cung"
+0.216	0.102	0.156	KHAM THIEN BI NGHI
+0.751	0.095	0.030	267

@@ -1,0 +1,35 @@
+0.219	0.918	0.379	3.6. PHAN BIET Y TUONG CUA TU HOA
+0.275	0.873	0.424	3.6.1. Phan biety tugng cua tir h6a o cung mfnh
+0.275	0.830	0.513	Can cung menh khien sao toa thi ty Hoa Ki se co y tugng
+0.216	0.808	0.572	hoan toin khdc wGi truing hop cung menh co Hoa Ki ［nim sinh］ va
+0.219	0.787	0.569	truing hop cung menh khong c6 ti hoa ［nim sinh］. Cung menh ty
+0.216	0.765	0.572	Hoa Ki la nguoi khang khai, nhumng thuong khong bitt tu lurong sic
+0.219	0.742	0.569	minh, ma hilu nhur al cin thi dap img, ngubi nhur viy ai thay clng
+0.216	0.720	0.572	yeu. Nhung tw Hoa Ki la dong thai "tiet khi" cia cung, khi cia no
+0.216	0.698	0.569	xung kich cung thien di cho nen Jic d ben ngoai, di gip thi phi ric
+0.216	0.675	0.572	roi, hoile chude phiten phirc. Nhumg bat ke la Hoa Ki ［nam sinh） tha
+0.216	0.655	0.572	menh hay cung menh tir Hoa Ki. ho deu thuoc mau ngubi vit va kh6
+0.216	0.632	0.569	nhec, ngubi dang niy di co on doi clng khong the lam chuyin xiu，
+0.216	0.610	0.368	chd dimg noi dfn chuyfn thuong luan bai li.
+0.275	0.587	0.513	Nhu cac ban di biat, Hoa Ki ［nim sinh） tha menh gop tu Hoa
+0.219	0.567	0.569	Quyitn la ngubi thich ra oal, phach 163, se bit chlip thi dogn dE dat
+0.219	0.542	0.569	duoc muc dich, Itc gip chuyin tranh chip thuong ngang ngupe
+0.216	0.520	0.572	khong noi l le, con ua khoe manh. Con nguos Hoa Quyen ［ndm sinh］
+0.216	0.500	0.572	ma tu H6a Ki. se vi Hoa Quyin hoa vh tu Hoa Ki thiy, tao thanh cuc
+0.219	0.478	0.569	"thay hoa giao chin"； vi vay ngubl nay thuong tu mau thuln, lic
+0.216	0.457	0.569	noi chuyen d& thly bi lac de hole ngon tir khong din dot duoc s.
+0.216	0.433	0.569	tham chi vi cach bieu dat sai lac ma chu6c ofn. Nhu da noi d trude，
+0.216	0.408	0.569	nguol cung menh tw Hoa Ki se khong Lam chuyen xiu, con nguor
+0.216	0.388	0.569	cung menh Hoa Quyien thi kha tu phu, ki vong cao d ban than, la
+0.216	0.368	0.569	nguroi nghiem tdic nhung phin Iom khong the co the gid ch dbi. Con
+0.216	0.345	0.569	tnring hop tu H6a Ki chi ve cach bieu hifn cia minh tao thuong
+0.219	0.323	0.565	1a0 ra hifu img "khic xe"， khong tur nhien va tho cimng, vin trong
+0.219	0.302	0.561	oung La co thien y quan tam, nhumng rat co the vi thai d6 "vs duyen"
+0.216	0.280	0.569	cia mfnh tao ma gay ra hifu Fim. Vidy nhu, lic thiy than nhan te bi
+0.216	0.258	0.569	thuong chlu noi diu ten gibng nhu b6 xu6ng dau nguoi ta, rat co the
+0.216	0.238	0.569	Ia trach thin nhan tai sao khong cain than, khitn nguoi bi nan vira bi
+0.216	0.215	0.569	dau don con bi trich mang: nhung bin j cia ngudi Hoa Quyin lai tur
+0.212	0.193	0.572	Hoa Ki la dang dau long va quan tam nguii than bi thuong, khong
+0.216	0.172	0.569	de y den chuyen minh ding loi le khong thba dang! Cho nen cung
+0.216	0.150	0.565	menh co Hba Ki ［nam sinh］ lai tu Hoa Quyin va Hoa Quytn ［nam
+0.216	0.098	0.022	98

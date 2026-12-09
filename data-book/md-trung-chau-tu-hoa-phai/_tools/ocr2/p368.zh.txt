@@ -1,0 +1,37 @@
+0.305	0.921	0.390	c6 thuyet "Co Ta Phu ding oung, la bie tin qug co nhieu dat dai, c
+0.305	0.899	0.390	Vin Xuong, Vin Khic, Ta Phu, Hiinu Bit ding cung, la rat giau c6; co
+0.305	0.877	0.390	di Ta Phu Hinu Bat, Van Xuomg, Vin Khic, lh d5 dat cao durye vinh
+0.305	0.857	0.390	hith.（有左福网，翠居萬象，器偷左右問，巨萬之質，麦古器面全，高第恩榮
+0.305	0.833	0.390	Hinu Tai Pin ding, t5m cr oon thng, Xuong Khic Ti Hinu bfng, ar oom dtil
+0.305	0.811	0.390	tur, Th Hin Xinong Kic todr, cao Af an sinh）， NEl luin vE nguiril, vi tinh
+0.305	0.788	0.392	tho 5m kh6 dieu hoa, cho nin la nguos vung vang, can than, vimg
+0.305	0.771	0.390	ving, hien Linth, ning huc hoee tip va ning huc quan l deu rat totl.
+0.305	0.747	0.390	nhung vi sie manh nghitng Ich, nen ludn ly bin thln lam trung
+0.305	0.726	0.390	tim, duc vong quyen Iuc qud ning, thich ndm quyfn, Hail chi tinh
+0.305	0.704	0.390	cia Nam Diu vi Trung Thiin cing o mbt cung, mfnh tao se c6 cim
+0.305	0.680	0.390	gikc minh uu vift hon nguoi binh thuong. tu th tu cao: cing vi co
+0.308	0.658	0.387	khoding cach qus Ion voi nguoi khdc nen thuing se co clm gike col
+0.308	0.638	0.387	adc. Do tim trang nay. na mfnh "Tir Vi. Thitn Phi de bi tinh trang.
+0.305	0.616	0.390	yeu ma khong the.th5 16, do a6 phiin nhifu dfu ket hon muon. NEu
+0.308	0.596	0.387	bi phu tinh anh hubng mi ket hon som, tinh cim sau khi ket hon sel
+0.308	0.571	0.144	de vi vdy maco sdng gid.
+0.349	0.551	0.346	Tuy "Ti Vi, Thitn Phi thd mfnh thich gip Lie Ton dong
+0.308	0.529	0.387	cung. chi vE ngvoi nay c6 co hfl thinh thuong nhin gibu c6, kha
+0.305	0.507	0.390	thich hop phit trifn trong gioi kinh sE til chinh, nhumg vi tinh cia ba
+0.308	0.485	0.385	s0o nay deu ning, thuimg thuing vin thc rait chim, nin vin trinh
+0.308	0.463	0.385	caing se phat khd chim. Vi vay cin phai co Thien Ma dong cung hold
+0.308	0.441	0.385	nr hoa nhip cung, mol co ding luc thic diy vin the cia cach oud
+0.310	0.421	0.385	nay phit som: ding thoi vi dke tinh cia Lic Ton lh ning tim Ii
+0.308	0.401	0.387	phong ve. tham chi tinh khi hep hoi, keo kift. "Tir Vi. Thien Phir
+0.308	0.375	0.387	dong cung ti ki co Da La hokc Hoa Tinh, Linh Tinh ding cung
+0.308	0.355	0.387	（Kinh Duong khing xust hifn o hai cung Diin va Thin）， Day lh pha
+0.308	0.333	0.385	cuc, boi vi ba sat tinh nay se phs hogi tinh cach ving ving, hifn Lank
+0.310	0.313	0.382	ban diu: nguii nay tuy van c6 the c6 thinh tuhu, nhung se de thanh
+0.310	0.290	0.382	nguoi gian tra, gibo hoat, ich ki. NEu glp hai sao Dia Khong, Dia
+0.308	0.268	0.385	Kiep. cing ging nhu truing hop Ti Vi ghp Dia Khong, Dla Kiep，
+0.308	0.247	0.385	chu vE co lsp, khong noi nuong tura. NEu vin th khong tit, cao thl
+0.308	0.227	0.387	kho thanh, thaip cing khing duros, co tihi mi khong gip thif, tinh
+0.308	0.205	0.387	cich co tich, rot cufe ki vong aia ho thing thring deu kh6 thuc
+0.308	0.184	0.033	hien.
+0.351	0.162	0.344	Uu the cia hai sao th6 ning "Tir Vi, Thitn Phi" cing 6 cung
+0.497	0.120	0.197	TaNG cwir ni v pirso-Tirmha man

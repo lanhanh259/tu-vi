@@ -1,0 +1,35 @@
+0.209	0.936	0.643	Thiên Phú có Thất Sát, Phá Quân hội hợp thì dễ chuốc oán
+0.133	0.913	0.719	giận. Gặp thêm tử sát, Địa Không, Địa Kiếp thì anh em chi hai người.
+0.209	0.873	0.134	(8) Thái Âm
+0.211	0.847	0.489	Thái Âm nhập miếu thì anh chị em năm người.
+0.211	0.824	0.641	Thái Âm ở hãm địa thì ba người, không đồng tâm. Có Thiên
+0.133	0.802	0.273	Cơ đồng độ thì hai người.
+0.211	0.779	0.641	Thái Âm gặp Hóa Lộc, Hóa Quyền, hoặc Hóa Khoa thì anh
+0.133	0.757	0.201	em phú quý đa tài.
+0.211	0.736	0.645	Thái Âm gặp tứ sát, Địa Không, Địa Kiếp, chủ về hình khắc
+0.133	0.711	0.341	bất hòa, hoặc ở riêng và bất hòa.
+0.211	0.691	0.645	Thái Âm Hóa Kị, hội hợp Thiên Lương, gặp sát tinh, chủ về
+0.133	0.668	0.214	anh em có âm mưu.
+0.211	0.646	0.643	Thái Âm và Thiên Đồng đối nhau, trong anh chị em có chị cả
+0.133	0.623	0.382	thì tốt, nếu không dễ gặp hình khắc.
+0.209	0.577	0.160	(9) Tham Lang
+0.211	0.555	0.645	Tham Lang gặp Tả Phụ, Hữu Bật, Thiên Khôi, Thiên Việt, thì
+0.133	0.533	0.719	anh em hòa mục, trợ giúp lân nhau, có thể giữ sinh hoạt qua lại trên
+0.133	0.510	0.480	mức bình thường; chủ về có anh em ba người.
+0.211	0.488	0.452	Tham Lang có Từ Vi đồng độ thì hai người.
+0.211	0.465	0.634	Tham Lang có Liêm Trinh đồng độ thì một người, hoặc bất hòa.
+0.211	0.443	0.641	Tham Lang hội chiếu Vũ Khúc thì không có anh em, hoặc có
+0.133	0.421	0.181	anh em khác mẹ.
+0.209	0.399	0.641	Tham Lang lạc hãm thủ cung huynh đệ, cũng chủ về có anh
+0.133	0.376	0.136	em khác mẹ.
+0.209	0.354	0.645	Tham Lang có Hoa Tinh, Linh Tinh, Kinh Dương, Đà La,
+0.133	0.333	0.721	Thiên Hình hội chiếu thì có anh em khác mẹ, hoặc hình khắc bất hòa;
+0.133	0.310	0.556	chủ về giữa anh em có chuyện tranh đoạt về vật chất.
+0.209	0.266	0.140	(10) Cự Môn
+0.211	0.243	0.349	Cự Môn nhập miếu thì hai người.
+0.211	0.222	0.641	Cự Môn có Thái Dương đồng độ thì anh chị em ba người. Có
+0.133	0.199	0.715	thêm các sao Tả Phụ, Hữu Bật, Thiên Khôi, Thiên Việt, Văn Xương,
+0.133	0.177	0.717	Văn Khúc, Ân Quang, Thiên Quý, Thiên Phúc hội hợp, và có Hóa
+0.133	0.155	0.717	Lộc, Hóa Quyền, Hóa Khoa cùng đến thì chủ về trong anh em có
+0.133	0.110	0.232	KHÂM THIÊN GIÁM BÍ CÁP
+0.799	0.107	0.043	253

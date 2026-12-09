@@ -1,0 +1,37 @@
+0.152	0.928	0.718	đủ kinh nguyệt không điều hòa. Liêm Trính Hóa Ki gặp sao sắt.
+0.148	0.904	0.551	hình chủ vẽ ung thư mau, hoặc thiêu mau hẩm sinh.
+0.226	0.885	0.644	Liên Trinh là sao đào hoa thứ, vi vậy còn chủ về thủ đàm. y
+0.148	0.861	0.662	đâm, đi tinh, bệnh lậu, giang mai, và các bệnh về tính dục khác.
+0.225	0.841	0.644	Liêm Trinh thú cung tật ách, cũng chủ về dễ mắc các bệnh
+0.143	0.818	0.726	cảm cúm; gặp Thiên Nguyệt, thì cảm mạo triên miên, gây nên dị ứng
+0.144	0.793	0.232	mũi. dị ứng khi quản.
+0.221	0.774	0.648	Nêu Liêm Trinh Hóa Ki, gặp sát tinh, Địa Không, Địa Kiếp, thi
+0.141	0.751	0.728	có tai nạn chảy máu. Gặp thêm Thiên Hình thì càng nghiệm; nếu không
+0.141	0.729	0.686	có Thiên Hình, cũng chủ về bệnh tật về máu mú, nhẹ thì dễ có mụn.
+0.219	0.706	0.650	Liêm Trinh có Tham Lang đồng độ, nam mệnh chủ về mộng
+0.139	0.684	0.732	tinh, di tinh: nữ mệnh chủ về đau bụng kinh, hoặc bệnh tử cung. Gặp
+0.137	0.661	0.734	các sao sát, kị, hình, hao và Địa Không, Địa Kiếp, thì có khả năng mắc
+0.135	0.639	0.738	bệnh ung thư đường sinh dục; nếu các sao sát, kị nhẹ, nữ mệnh chủ về
+0.135	0.615	0.733	bệnh lệch tử cung, hoặc bệnh kín của phụ nữ. Chi gặp Hóa Tinh, nam
+0.135	0.593	0.647	mệnh và nữ mệnh đều chủ về đau thất lưng, đau tức vùng gan.
+0.213	0.569	0.655	Liêm Trinh có Thiên Tướng đồng độ, chủ về bệnh tiêu
+0.133	0.546	0.737	đường, hoặc sỏi bàng quang hay sỏi thận. Nếu gặp các sao đào hoa,
+0.133	0.523	0.735	như Hồng Loan, Thiên Hi, Hàm Trì, Thiên Diêu, thì chủ về các bệnh
+0.131	0.500	0.741	liên quan đến tinh dục như bệnh lậu, nước tiểu đục (gonorrhoea),
+0.129	0.477	0.692	v.v... Nam mệnh còn chủ về di tinh, phái nữ thì các bệnh âm hư.
+0.209	0.453	0.661	Liêm Trinh có Thất Sát đồng độ, chủ về lúc bé nhiều bệnh, lao
+0.129	0.431	0.741	phối, ho, ho ra máu. Nếu gặp Kinh Dương, thì chủ về đại tiện ra
+0.129	0.406	0.743	máu: gấp Hóa Kị, Thiên Hình, sát tinh nặng thì chủ về ung thư ruột,
+0.129	0.384	0.405	hoặc bất ngờ bị thương mà chảy máu.
+0.207	0.360	0.665	Liêm Trinh có Phá Quần đồng độ, cũng chủ về bệnh sỏi thận,
+0.127	0.337	0.744	sói bàng quang; nếu Hóa Kị và gặp thêm sát tinh, thì có khả năng
+0.129	0.318	0.437	phải phẩu thuật, hoặc mặt có nhiều thẹo.
+0.205	0.272	0.154	(7) Thiên Phủ
+0.203	0.246	0.670	Thiên Phù thủ cung tật ách, thông thường chủ về bệnh dạ
+0.125	0.222	0.748	dày, cước khi (tê phù chân), phù thũng, tê liệt do thấp khí, cố trướng.
+0.205	0.198	0.665	Nêu hội chiêu với Hoa Cải, Thiên Tài, là thổ bị mộc làm tổn
+0.121	0.175	0.591	thương, chủ về các chứng buốn nôn, rồi loạn nhịp tim.
+0.203	0.152	0.669	Do chủ về đau dạ dày, nếu gặp các sao thuộc hoa, sẽ chủ về
+0.121	0.128	0.749	vị nhiệt, cũng chủ về các chứng hôi miệng, sâu răng, nhọt ở lưỡi; nếu
+0.115	0.076	0.043	310
+0.476	0.083	0.397	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHẢI

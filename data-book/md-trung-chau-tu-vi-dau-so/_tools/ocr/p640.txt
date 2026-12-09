@@ -1,0 +1,26 @@
+0.256	0.933	0.402	Từ Vi nghi Ngọ chu, độc kị cư la văng
+0.256	0.912	0.459	Thiên Cơ hì đào hoa, Sử Mừi vi mộ đường
+0.257	0.887	0.515	Thái Dương hi thư cung. Tuất Hợi Tì thit quang
+0.257	0.864	0.464	Vũ Khúc nghi cư Mộ, Tị cung tắc bin lương
+0.256	0.837	0.535	Thiên Đồng Tị Hợi cát, Ngo hảm Sừu Mùi thương
+0.257	0.816	0.542	Liêm Trinh hi Thân Dân, đào hoa hữu hiểm phương
+0.257	0.792	0.517	Thiên Phủ vô hãm địa, Mão Tị Thên bình thường
+0.256	0.766	0.485	Nguyệt hí Hợi Tí Siu, Mão Thìn Tị vô quang
+0.257	0.742	0.567	Tham Lang nghi nhập Mộ, Thân Dân lạc hàm phương
+0.257	0.717	0.497	Cự Môn hi kim mộc, Thìn Tuất vi hung đường
+0.257	0.693	0.552	Thiên Tướng đa miếu địa, duy hiểm Mão Dậu phòng
+0.257	0.668	0.550	Thiên Lương diệc đa miếu, Tị Thân Hợi hảm thương
+0.257	0.644	0.480	Thất Sảt hiếm Tị Hợi, dư cung giai cát tường
+0.257	0.619	0.485	Phá Quân kị Mảo Dậu, tôi hi Ty Ngo phương
+0.257	0.593	0.526	Xương Khúc hi toàn cục, hàm vu hóa viêm hương
+0.257	0.570	0.480	Hỏa Linh tự nghi hóa, thủy cục kiến tai ương
+0.257	0.545	0.499	Kinh Dương hì Tứ Mộ, tứ trọng khí bết dương
+0.257	0.521	0.452	Đà La diệc nghi Mộ, tứ mạnh tắc vô lương
+0.257	0.494	0.466	Hoá Lộc kị tứ trọng, hi cư Dễn Thân đường
+0.257	0.470	0.507	Hóa Quyền nghi Sửu Tuấn, duy kị túc sất hương
+0.255	0.445	0.528	Hoa Khoa hì Thân Sửu, Kiếp Không đại bết tường
+0.254	0.421	0.467	Hóa Kị hì Tý Sứu, hóa cục thiêm tai thương
+0.255	0.398	0.546	Hình Diêu nghi thuỷ mộc, Nhâm Mùi vi Mộ đường
+0.254	0.372	0.510	Loan Hi Sửu Tuết Hợi, hựu hi tọa đông phương
+0.254	0.348	0.455	Chư tinh trì hi kị, đoán toàn tự tinh tường
+0.167	0.061	0.252	KHẨM THIÊN GIẢM BÍ CÁP

@@ -1,0 +1,24 @@
+0.456	0.938	0.080	H.261
+0.205	0.900	0.621	- Cac sao cia thien ban va nhan ban anh huong lan nhau
+0.209	0.875	0.657	Can chi y. tinh chat cua mot nhom tinh he, thuing thuong co
+0.129	0.852	0.735	the bi tinh chat cua mot nhom tinh he khac pha hoai goi la"tinh dieu
+0.129	0.830	0.435	ha thiep" （cac sao tuong quan lan nhau）.
+0.209	0.807	0.606	Ve diem nay. co the cir mot vi du thuc te dE thuyet minh.
+0.207	0.782	0.659	Hinh 262 la menh ban cia mot nir sinh trung hoc. Co ta sinh
+0.127	0.760	0.739	nam Giap Ti （1994） tham dur cuoc thi trung hoc. Hien dang d dai vin
+0.127	0.738	0.113	Quy Mao.
+0.207	0.714	0.661	Chieu theo Iuru nien cia nam Giap Ti, cung menh d cung Ti，
+0.125	0.692	0.741	co "Thien Phi, Vi Khic"； hon nira con c6 Vi Khic Hoa Khoa nam
+0.125	0.668	0.743	Giap: 6 hai cung Than, Ng9 hGi hop Ta Phu, Hiru Bat, Van Xuong
+0.125	0.645	0.743	Van Khic, lai co them Loc Ton cia cung Ngo tring diep voi Luru Loc
+0.125	0.622	0.741	cia dai van o ban cung. Day la l6c tinh va van tinh tu tap, thanh cach
+0.125	0.600	0.743	cuc"Loc van cing menh". Theo phep luan doan thong thuromg, cupc
+0.125	0.576	0.329	thi nam nay se khong that bai.
+0.205	0.555	0.663	Nhung can chi y "cung menh cia liru nien" （cung Ti） co 2
+0.123	0.530	0.743	tap ditu Ham Tri, Dai Hao, ching cung o mot cung, strc manh kha
+0.121	0.508	0.620	Ion, chi vE tinh cam nam nir mang lai hau qua khong t6t.
+0.203	0.488	0.664	Lic nay, can phai kifm tra "cung phiic dirc cuia lunu nien" cua
+0.121	0.462	0.748	ca ay （hirc nguyen tac dong thoi xem xet cung menh va cung phic
+0.121	0.439	0.748	dirc）. Cung vi nay d cung Dan, Tham Lang doc toa,nhumg dang 。
+0.478	0.400	0.390	TRUING CHAU TU VI DAU SO-TAM HOP PHAI
+0.119	0.388	0.039	656

@@ -1,0 +1,35 @@
+0.308	0.919	0.385	thubc kim, cin Van Khic thufe thay. Tuy dfu chi vE hoc thujt, tail
+0.305	0.899	0.387	nghe, hojc khoa cir: nhung Vin Xuong la hoc thust chinh thbing: con
+0.308	0.874	0.387	Van Khic thi so truong chc Lanh vc phat huy khau tai nhu nghe ca
+0.305	0.854	0.390	hat, mi thust, hoi hoa, nghe thujt bifu dien, dien giang: hoge dau tur
+0.305	0.832	0.390	nghien ciru chc Iinh vuc triet hoc, huyen hoc, mnh li hoc. Gilng
+0.305	0.810	0.390	nhu Van Xuong, deu phii tral qua no luc, silng ning ren luyin moi
+0.308	0.786	0.387	so duoc thanh tu: nfu khong chi la hu gih be ngoil, mi con de roi
+0.305	0.766	0.208	vho trong con lde xody cia tinh cim.
+0.349	0.742	0.346	Cho gi6ng nhau cia Vin Khdc va Vin Xuong lh co tinh chu
+0.308	0.721	0.387	ki, cho nen tam trang thuing hay bitn ding thay dot, gioi cam thu ve
+0.305	0.700	0.387	tinh yiu. Lic Vin Khdc Hoa Ki mi len quan dein sur kitn tinh chm，
+0.308	0.677	0.387	se co bifu hitn hoin todn khkc vos Vin Xuong, l tinh huong ai oun
+0.308	0.657	0.387	rat phic tap， "dau Tia ngo g con vuong to Jong'， hole "duyin di tin
+0.308	0.636	0.105	ma tinh chua dirr
+0.346	0.614	0.346	Vin Xuong, Vin Khuc ve hanh vi tra tien, lh chu ve thuong）
+0.308	0.593	0.385	chia ki ra dE tra tien. Lic ding cung vGi hung tinh holc chc sao troil
+0.308	0.571	0.387	noi, trding rong, nhu Tham Lang, Thitn Ca, se co tinh trang “hoa
+0.308	0.549	0.387	ngon xio ngir, loi WE hoa mni nhumg gih dsi, khong phit xust tir day
+0.308	0.527	0.387	long. Truong hop Phi Quin ding cung voi Vin Khic, co kha niing
+0.308	0.503	0.272	se xdy ra tham trang irh gih cho tinh yiu rat Io！
+0.349	0.461	0.156	4.16.2. Vin Khic tinh ciai|
+0.349	0.421	0.346	Vin Khie thube nga hinh Qug thiy, cing voi Vin Xuong
+0.308	0.397	0.387	thinh cip soo doi khbng phii l chinh tinh trong Diu St, nhumg lai
+0.308	0.375	0.387	dong vai tro rat quan trong trong vifc khith cho chc chinh tinh "thay
+0.308	0.355	0.387	da doi thir". Tie la, Van Khae c6 thf lam tiang them khi chat hay
+0.308	0.332	0.387	phong thsi van nha, co the Lam cho ngudi ta cha y khong phai nho
+0.308	0.310	0.387	dung mao sang sia, hay nho mdt bung thi thu, mi la nhio khu6n.mit
+0.308	0.288	0.387	thoat nhin da lam ding long nguit, holc nho tinh nhay cam giong
+0.308	0.268	0.387	nhu mimosa, co anh mit bu6n u ofn, gifng nhur ruot dau chin khic.
+0.308	0.244	0.387	hoic giong nhur dong nub nho giot kdo dai khing ngimg, dung
+0.308	0.224	0.387	ding trien mitn khong dit. VE tinh cim, Vin Xnong co the "dhem
+0.308	0.202	0.387	mit nhat ait lam hair, cin Van Khiic thi "rit dao ra chemn nuoc.
+0.308	0.182	0.090	nuGe vin chay
+0.349	0.160	0.346	Tinh chat Qug thiy la co moi nGi ci, nhung Van Khic thi
+0.495	0.116	0.200	TRI NG CHLAD TO VI DAU SO-TU HOA PHAI

@@ -1,0 +1,21 @@
+0.212	0.920	0.208	hoạt không có quy luật.
+0.271	0.898	0.420	Rất có năng lực; khá lao tâm lao lực; dễ có tai ách.
+0.271	0.790	0.520	Sẽ khoa trương, phóng đại vẽ bản thân; có thế được trường
+0.212	0.765	0.130	bối trợ giúp.
+0.271	0.722	0.279	(3) Cung tật ách phi Hóa Khoa:
+0.275	0.675	0.234	Cung tật ách tự Hóa Khoa:
+0.271	0.653	0.520	Tâm tính trung hậu, cử chi có phong độ, khả năng tự kiêm
+0.216	0.633	0.468	chế rất tốt, không hủa theo người khác làm chuyện xấu.
+0.212	0.543	0.197	quan trong chương 6)
+0.271	0.487	0.520	Cn sợ ích phị ó khong độp sing nm hạc quan, có duyện
+0.216	0.455	0.569	với người chung quanh; vóc người mánh mai, cao gày, ít khi mắ:
+0.212	0.420	0.580	binh nắngm tính bình hòn, câm trạng ổn đình, cuộc sống vui v, nhân
+0.212	0.387	0.033	họ.
+0.279	0.342	0.420	Cung tật ách phi Hóa Khoa nhập cung huynh đệ:
+0.279	0.320	0.513	Xử sự với anh chị em khá bình hòa, sáng suốt, có lí là, có tiết
+0.212	0.298	0.037	che
+0.275	0.275	0.428	Sức khỏe bình ốn; dễ được quý nhân trợ lực nhiều.
+0.216	0.165	0.167	thị phi phiên phức.
+0.275	0.143	0.416	Công việc hay sự nghiệp phát triển bình thuận.
+0.216	0.095	0.033	388
+0.494	0.098	0.297	TRUNG CHÂU TỪ VI ĐẦU SỐ - TẾ HÓA PHÁI

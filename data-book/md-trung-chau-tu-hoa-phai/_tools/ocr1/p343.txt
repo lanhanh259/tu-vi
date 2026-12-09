@@ -1,0 +1,31 @@
+0.271	0.915	0.294	(3) Cung huynh đệ phi Hóa Khoa:
+0.283	0.868	0.401	Cung huynh đệ phi Hóa Khoa nhập cung mệnh:
+0.279	0.848	0.502	Anh chị em sống hòa mục, gặp chuyện cắp bách cũng sẽ trọ
+0.212	0.823	0.576	giúp mệnh tạo; công việc, sự nghiệp của mệnh tạo đều bình õn, kiếm
+0.212	0.803	0.580	được tiên nhưng cũng không nhiều lắm; có thể dựa vào tải năng và
+0.212	0.780	0.513	kĩ thuật chuyên môn để kiếm tiên; sinh hoạt gia đinh bình ốn.
+0.275	0.735	0.260	Cung huynh đệ tự Hóa Khoa:
+0.271	0.715	0.520	Anh chị em có tính khí tốt, hiên hòa lễ độ, thanh tú, đoan
+0.212	0.692	0.580	trang: biểu hiện bề ngoài của mệnh tạo khá ôn hòa nho nhã, cũng
+0.212	0.670	0.580	thường giao du với bạn bè có tu dưỡng tính tinh, có học thức, giao
+0.212	0.650	0.580	du với bạn bè khá hòa hợp, ít có xung đột; trong anh em với nhau
+0.212	0.625	0.580	cũng không so đo lợi hại, xử sự hòa hợp; cơ thể của mệnh tạo ít có tai
+0.230	0.605	0.543	h nghiêm trọng; tình hình chỉ tiêu trong gia đình bình ổn, không !
+0.230	0.582	0.446	lếu thốn. (Xin xem thêm mục liên quan trong chương
+0.275	0.535	0.431	Cung huynh đệ phi Hóa Khoa nhập cung phu thẻ:
+0.275	0.515	0.513	Anh chị em xử sự hòa hợp với người phối ngẫu của mệnh
+0.212	0.490	0.576	tạo, chị em dâu sống hòa mục với nhau, đối với sự nghiệp của mệnh
+0.219	0.470	0.565	ạo họ cũng có quan tâm, trợ lực: người phối ngẫu phăn nhiều được
+0.219	0.448	0.561	rưởng bối quý nhân quan tâm, yêu mến, đề bạt, náng đã, thích hợp
+0.208	0.425	0.353	làm công chức, theo sự nghiệp văn giáo.
+0.275	0.378	0.413	Cung huynh đệ phi Hóa Khoa nhập cung tử nữ:
+0.279	0.357	0.506	Người phối ngẫu của anh chị em phần nhiều đều có gia thể
+0.219	0.335	0.569	hanh bạch, hiên hòa lễ độ, khiêm tốn; chị em dâu hòa thuận; sự
+0.216	0.312	0.572	nghiệp, công việc của anh chị em đêu bình thuận, có tài năng ở bên
+0.216	0.292	0.569	ngoài có thanh danh; tiên mệnh tạo tích lũy được tiêu hao không
+0.208	0.268	0.483	nhiều, không lo thiếu thốn tiên chi dụng trong sinh hoạt.
+0.275	0.222	0.431	Cung huynh đệ phi Hóa Khoa nhập cung tài bạch:
+0.279	0.202	0.513	Anh chị em quản lí tài chính có kể hoạch, nguồn tiên bình
+0.212	0.178	0.576	thuận; mệnh tạo giỏi sử dụng đồng vốn, cân đổi thu chi, dùng tiên
+0.212	0.158	0.539	đẻ ra tiên, nhưng không đâu cơ mạo hiểm, vận dụng rất ổn thỏa.
+0.494	0.092	0.297	TRUNG CHÂU TỬ VỊ ĐẦU SỐ - TỨ HÓA PHÁI

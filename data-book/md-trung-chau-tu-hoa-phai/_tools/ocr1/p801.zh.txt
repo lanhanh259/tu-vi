@@ -1,0 +1,32 @@
+0.216	0.920	0.357	11.9.NU MENH SINH NAM MAU THIN
+0.216	0.897	0.197	Taisao dau bac tring？
+0.279	0.850	0.509	Ntr menh tao hoi, dau thang 3 nim 2009, tren dinh dau moc
+0.216	0.827	0.576	mot chom toc bac.ngay cang nghem trong. Khong bitt co phai do
+0.216	0.807	0.572	gan （tang can）， mijt （dim） c6 viin de hay khong? Ngoai ra, da cia
+0.216	0.785	0.572	menh tao caing da bidi img, thuong noi man do. Khong biet co chira
+0.216	0.763	0.230	khbi khong？ （Xem hinh 68）
+0.219	0.722	0.056	TAEACI
+0.740	0.723	0.045	TN
+0.219	0.645	0.056	THEN D！
+0.320	0.645	0.037	THIN
+0.747	0.645	0.037	OAU
+0.320	0.568	0.037	wAD
+0.699	0.565	0.078	MHANTUAI
+0.219	0.543	0.048	VNKI
+0.216	0.488	0.071	OLAN 1OC
+0.320	0.488	0.126	OANPIENTAC
+0.465	0.488	0.104	suv miccodc
+0.364	0.475	0.033	TeM
+0.509	0.477	0.056	Miie CeK
+0.480	0.408	0.045	H. 68
+0.275	0.363	0.509	Quan sat cung menh cia nguyen cuc c6 Thai Duong & Tuat，
+0.216	0.340	0.569	can cung Ia Nhim, phi Hoa Loc nhip Thien Luong o cung phu the，
+0.216	0.317	0.569	Phi Hoa Ki nhop Vu Khuc o cung huynh de va xung cung no boc. Kj
+0.212	0.297	0.573	o tuyen "huynh no". la g tuong: tai ach, co the tien thien khong duoc
+0.212	0.275	0.576	t6t. Minh tao thube vin di nghich, lic dai vin tring difp vbi cung
+0.216	0.253	0.483	phu the cia nguyen cuc tirc Ja dai van thir 3, thi phat benh.
+0.271	0.230	0.517	Dgi van thtr 3 （22~31 tu6i）， cung menh cia dai vin co Thien
+0.212	0.208	0.576	Luong, Thien Bong tur Hba Ki: can cung la Canh, phi H6a Lic nhap
+0.219	0.187	0.565	Thai Dirong & cung menh cia nguyen cuc. Loc nhap cung menh la
+0.216	0.163	0.572	cung vi sinh s6, la y tugng: dai van nay co pha cach. Ngoai ra, phi
+0.491	0.118	0.294	TRUNG CHAU TUVI BAU SO- TOHOA PHAI

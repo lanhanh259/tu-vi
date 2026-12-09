@@ -1,0 +1,48 @@
+0.211	0.938	0.097	Ghi chu：
+0.211	0.914	0.651	Hien nay ve viec an cung menh co hai thuyet, mot thuyet dua
+0.133	0.892	0.731	vao thang nhu vira thuat o tren （phai Trung Chau Vuong Dinh Chi
+0.131	0.869	0.667	theo thuyet nay）， mot thuyet khac dua vao chi cua thang de an.
+0.211	0.847	0.571	Vidu co mot dira be sinh vao ngay 1, thang thang hai.
+0.211	0.825	0.653	Dua vao chi cia thang de an, vi du nam do ngay 3, thang hai
+0.131	0.802	0.733	mdi giao tiet Kinh Trap. sau khi giao tiet Kinh Trap moi tinh thang
+0.129	0.779	0.733	hai la Mao, cho nen truong hop nay Phai tinh la thang Dan （thang
+0.129	0.757	0.735	gieng）， nhu vay tinh ban bay ra hoan toan khac voi phurong phap
+0.129	0.735	0.735	dura theo thang Am lich. Bay la phuong phap cia phai Thau Thien，
+0.129	0.713	0.520	goi la "Thau phai Tir Vidai phap” 透派紫微大法.
+0.205	0.671	0.437	1.8.2. Phuong phap dinh 11 cung con lai
+0.205	0.647	0.659	Ti cung menh dem nghich de dinh 11 cung con lai theo thir
+0.127	0.624	0.737	ty nhu sau: huynh de. phu the, tir nir, tai bach, tat ach, thien di, giao
+0.125	0.601	0.739	hiru （no boc）， su nghiep （quan I6c）， dien trach, phiic dirc, phu mau
+0.123	0.578	0.281	（turing mao）. （xem hinh 6）
+0.133	0.540	0.084	GIAO HOU
+0.275	0.539	0.025	TI
+0.316	0.539	0.076	THIEN DI
+0.444	0.539	0.037	NGO
+0.501	0.541	0.078	TAT ACH
+0.632	0.539	0.035	MUI
+0.688	0.539	0.082	TAT BACH
+0.807	0.540	0.045	THAN
+0.131	0.488	0.090	SU NGHIEP
+0.253	0.489	0.041	THIN
+0.688	0.490	0.060	TUNG
+0.815	0.490	0.039	DAU
+0.133	0.438	0.101	DIEN TRACHI
+0.257	0.438	0.037	MAO
+0.686	0.440	0.078	PHU THE
+0.807	0.438	0.045	TUAT
+0.131	0.387	0.088	PHUC DUC
+0.255	0.387	0.037	DAN
+0.316	0.387	0.076	PHV MAU
+0.441	0.386	0.035	SUU
+0.501	0.387	0.051	NIENH
+0.688	0.387	0.088	HUYNH DE
+0.815	0.389	0.035	HGT
+0.458	0.326	0.060	H.6
+0.203	0.284	0.268	1.8.3. Ngi hanh Dain thi
+0.205	0.262	0.657	Nhu ching ta da biet, nguyet kien （dia chi） cia mai thang la
+0.125	0.239	0.737	co' dinh, khong thay ddi, lic nao thang gieng cing la kien Dain, con
+0.125	0.214	0.737	thien can thi khac nhau tiay theo nam, thang. Nhumng ching ta chi can
+0.127	0.192	0.737	tim ra thien can cia thang gieng, nhimg thang ke tiep co the can cir
+0.127	0.168	0.737	vao thien can Cia thang gieng ma bay ra lan lugt theo thir tur. Trong
+0.127	0.146	0.735	Tiur Vi Dau S6, nguoi ta lay thien can cia nam sinh de tim ra thien can
+0.470	0.096	0.392	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

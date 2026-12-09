@@ -1,0 +1,25 @@
+0.271	0.920	0.268	3.6.6. Lic Kichitn khic la gi？
+0.275	0.873	0.513	"Loc Ki chien khac" la mot truong hop phi hoa dic biet. Theo
+0.212	0.852	0.580	nguyen tfc thong thuong trong Kham Thien mon, neu mot cung nao
+0.212	0.828	0.576	d6 phat xa Loc va Ki nhip vio cing mot cung. thi Lf va Kinay si
+0.212	0.807	0.576	thanh "Song Ki"： con lic hai cung khac nhau, mot cung phi Hoa L6c，
+0.212	0.783	0.576	mot cung khac phi Hoa Ki nhip vao cing mot cung, tugng nay goi la
+0.212	0.763	0.576	"Loc Ki chitn khac"； con ve kal qua cia "Loc Ki chitn khic" thi phiil
+0.212	0.740	0.442	xem cing nhap cung nio da luan giai cho thich ding.
+0.275	0.717	0.517	Truing hop hai cung khac nhau, mot cung phi Hoa Loc, mot
+0.212	0.693	0.576	cung Phi H6a Ki nhip vho cing mot cung. thinh tuong “Loc Ki
+0.216	0.675	0.100	chith khic"
+0.275	0.653	0.078	Vidu A：
+0.372	0.592	0.059	TiteTued
+0.320	0.553	0.033	TTNT
+0.491	0.355	0.033	H8
+0.279	0.310	0.513	Cung menh phi Hoa Loc nhap cung phu the, la chi ve menh
+0.219	0.287	0.572	tao yeu quy nguos phor ngiu; cung tan bach loi phi Hoa Ki nhap cung
+0.219	0.267	0.569	phu the, la y tuong: tfen kiem dugc minh tao deu gino het cho npubi
+0.219	0.243	0.093	phoi ngiu.
+0.290	0.218	0.491	ung menh, cung phu the va cung tai bach la thuoc cun
+0.230	0.200	0.550	nhat ham tam, tam ding u ngi"， vi cung tai bach Ia cung vi phu th
+0.219	0.177	0.569	cua cung phu the, nvc la hinh anh cua menh tao. Vi vay tuong nay
+0.219	0.153	0.572	tuy ia hai cung khac nhau, mot curg phi H6a Loc, mol cung phi H6a
+0.219	0.118	0.152	KILAM THIEN BINGH！
+0.751	0.108	0.033	10S

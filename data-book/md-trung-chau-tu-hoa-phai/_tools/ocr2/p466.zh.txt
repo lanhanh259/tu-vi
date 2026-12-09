@@ -1,0 +1,36 @@
+0.308	0.919	0.387	vi "khung thep diu dang , thhi d6 cuong ding cia Pha Quin se bi
+0.308	0.897	0.387	chi "tinh" khuat phuc, thim chi "tan xuong nit thit" cing khing
+0.308	0.874	0.387	Hec： （tuy hinth dung niy co hoi khoa truong, nhung it nhifu cing co
+0.308	0.854	0.385	diem tuong tu）. Phs Quin cin phii co tinh hoa cia cung vi difu hoa，
+0.308	0.833	0.387	mdi co the thay dsi tinh chit cia no, hose laty tinh tha cia cung Thin
+0.308	0.811	0.387	hosc Tuat lam cli "de ngin nude'， mdi quy pham dugc Iuc dao cia
+0.310	0.790	0.385	'Sat Phs Tham"： nfu khing, phii dua vio tinh cia cic sao khic
+0.308	0.769	0.387	dong de kifm chE. Pha Quan khoeg thE nho Hia Tinh Lam on hoa
+0.308	0.746	0.387	tinh thiy, md co the vi "tro Iuc cia His Tih mi Phi Quin ting
+0.308	0.724	0.385	them hung tinh, do la vi sirc anh huing cig Hoa Tinh khing keo dai
+0.308	0.704	0.385	mai duoc. Hba Tinh gibng nhu sim chop". co the khith Pha Quan
+0.308	0.680	0.203	thuy thanh dong nudc chay logn xa！
+0.349	0.640	0.195	4.14.3. Tric la tam ban chin giat|
+0.349	0.596	0.344	Trong Tur Vi Diu S5 c6 14 sao ching ta goi la chinh tinh cip 1，
+0.308	0.574	0.387	sirc manh va luc tic ding cis ching dfu khic nhau, thong thuong
+0.308	0.552	0.385	cic sao co sic manh cang I6n thil tinh 6n dinh cing nhifu. Nhu hail
+0.308	0.529	0.385	sa0 thir nhat va thir hai Tu Vi, Thien Phu, vi sic manh cua ching rat
+0.308	0.507	0.385	Ion, nein vE hinh tuong Lh rit trim Gn, bin thin co do ving ving satl
+0.308	0.483	0.385	cao, duong nhien qug tich cis menh vin cing theo do md yin 6n, cat
+0.308	0.461	0.385	kho gfp bith ding. Trong s6 chc sao co sic manh, niu nhin tir goc d6
+0.308	0.439	0.385	dong tinh, thang triim, de phin tich, ngoai tri Thai Duong la lu6n
+0.308	0.418	0.385	Iuon tur phit thn anh sing va nhift ning, thi chc soo cin Igi hoin toin
+0.308	0.396	0.213	khsc nhau voi ba sao “Sit Phh Tham.
+0.346	0.374	0.349	Ba sao nay tuy cing co sirc muanh, nhung Igi thufc logi khdng
+0.308	0.352	0.385	Sn dinh tiy theo lic ma mang stikc manh phit thn tim ti; cing do
+0.308	0.328	0.385	do, cung ba sao nay toa Lac se lien tuc chiu sur xung kich, phat tin, val
+0.308	0.306	0.385	Iai lsp day cia chc sao toa thi, khifh cung niy bitn ding kho yen. Vil
+0.308	0.285	0.385	viy co nhin dinh gih nguoi c mit trong ba sao nay thi menh da sol
+0.308	0.264	0.385	deu che nhifu hon khen, cho ring ntu mdt trong ba sao thu menh
+0.308	0.242	0.385	gip tir sit, gip H6a Ki hay la him dia, thi co chi ma kho thanh, hay|
+0.308	0.221	0.387	i hung ich chi ti. Ding ha vicung niy md sinh ra bith ding nhumg
+0.308	0.199	0.385	nhimng bien dong thang tram niy khing phai luon luin la hung
+0.308	0.178	0.385	hiem, menh tao thuing thuong c6 the lhp tic nim bdt co hpi, tpo.r
+0.308	0.155	0.385	thi phi va thanh cing to tit. Do d6 truing hop mot trong ba sao thu
+0.308	0.106	0.021	466
+0.495	0.113	0.195	TRINGCHAN TI VIDAN SO-TI HOA PHAI

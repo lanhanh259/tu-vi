@@ -1,0 +1,35 @@
+0.308	0.918	0.387	nguoi dang hoing, sing ci guy ai. Nhung theo thiing ke menh li, co
+0.308	0.897	0.387	nhieu hifn tuong kha tha vi vi du nhu co mjt st be sinh ra gioing
+0.308	0.874	0.387	nhur mang lai "vin may” cho cha me, ma thuing la 16 ro 6 phuong
+0.308	0.852	0.387	dien tai vin cia song thdnl Duyin con chi hju hay bac, cing deu co
+0.308	0.832	0.159	thiy tugng trong minh bin
+0.349	0.788	0.210	Cung tir nir co Tir Vi hay Thien Phir
+0.349	0.766	0.346	Hai chinh tinh In nhit toa lac o cung tih nit sao cuing
+0.308	0.744	0.385	vugng, con chi uu ti, khong nhing thving tuf mi con da tai da nghe，
+0.308	0.722	0.385	co the tu lip rit som, rhumg kh6 trinh tinh huding tim cao khi nggo，
+0.308	0.700	0.387	Neu la Thien Phi o cung tih na, khong co sdt tinih ding cung, duyin
+0.308	0.680	0.387	con cai khd tot, tinh chm giia hai do rat sfu dim, nhung bat kE Ti
+0.308	0.657	0.387	Vi hay Thien Phu toa thu cung tir ni, thuing thuing minh too se co
+0.308	0.636	0.385	tim Ii trong nam khinh na, mh co the cin xiy ra tinh trang con cai）
+0.305	0.613	0.292	muon gi cing duos, nhung con chil cing rat co hitu.
+0.349	0.572	0.346	Cung tir nir c6 Vi Khic, Thit Sit, Phi Quin, hay Tham
+0.305	0.549	0.079	Lang toa thi：
+0.346	0.527	0.349	Phin nhifu kh6 c6 con hofe c6 con mufn, con chi thuung co
+0.308	0.505	0.385	ch tinh curong cuing, hay ching d5i, Kic cin nho co the di hoc d xa，
+0.308	0.483	0.269	thoi gian dupc o chung woi cha me khing nhifu
+0.346	0.461	0.346	Neu cung tie nir co Tham Lang toa thi, Ipi H6a LAc, hofc phu
+0.308	0.441	0.387	tinh, lh y tuong: c6 the menh tao cin nhin thim con nubi. hosc c6
+0.308	0.419	0.164	con khac cha （holc khac me）.
+0.346	0.397	0.346	Con “Vi Khic Thit Sir o cung tir nit, tst nhat la khong co
+0.308	0.375	0.385	them sft tinh ding cung nfiu khing. con chi se oo ch tinh quit cuing.
+0.308	0.354	0.385	buing binh, aimg dsu cimg c6, mi trong qus trinh sinh de con gip
+0.308	0.330	0.385	hung hiem holc nguy co sinh con bi tin tit voi tan suat kha cao. Vi
+0.308	0.308	0.385	vay. cin phai kifm tra strc khoe dinh ki trube khi sinh, de tranh di
+0.308	0.286	0.192	truyEn chc binh ngim cho con cii
+0.349	0.242	0.277	Cung tie nie co Liem Trinh hojc Cu Min toa thir
+0.349	0.221	0.344	Thong thuing ngutf cung tir nit o6 hai sao nily toa thi, lah chii
+0.308	0.199	0.385	vE con chi khing nhifu, ch tinh cia ching deu rat arong cuing, do
+0.308	0.177	0.385	do lic day do se khs dau dsu. Do Litm Trinh lh sao ning vE cam
+0.308	0.157	0.385	tinh, neu khong co cac sao sit k chlfu hfl nen con d& coi sbe ching.
+0.308	0.109	0.021	780
+0.495	0.113	0.197	TRLNG CHAE TU VI DAU SO-TU HOA PHAI

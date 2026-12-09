@@ -1,0 +1,45 @@
+0.131	0.921	0.053	Thàng S
+0.290	0.928	0.076	TI Thang &
+0.454	0.930	0.094	NGO Thang 7
+0.641	0.937	0.035	MUI
+0.813	0.937	0.047	THÂN
+0.675	0.922	0.056	Tháng 8
+0.267	0.886	0.043	THÌN
+0.823	0.887	0.037	DẬU
+0.127	0.872	0.057	Tháng 4
+0.676	0.873	0.055	Thàng 9
+0.370	0.847	0.244	An Thiên Diêu theo tháng sinh
+0.267	0.836	0.043	MAO
+0.815	0.835	0.043	TUẤT
+0.127	0.820	0.055	Tháng 3
+0.675	0.823	0.064	Thàng 10
+0.269	0.785	0.041	DAN
+0.127	0.770	0.056	Tháng 2
+0.308	0.771	0.052	Tháng 1
+0.452	0.779	0.101	SUM Thang 12
+0.675	0.771	0.062	Tháng 11
+0.456	0.725	0.062	H. 44
+0.199	0.680	0.363	1.8.32. An Nguyệt Giải, Thiên Vu
+0.201	0.659	0.581	Khẩu quyết an Nguyệt Giải, Thiên Vu theo tháng sinh.
+0.203	0.634	0.138	Nguyên văn:
+0.201	0.614	0.177	*A*È(*;
+0.207	0.568	0.171	E****1;
+0.209	0.545	0.175	**+=A1*.
+0.203	0.522	0.388	Đơn nguyệt xung cung mịch Giải Thần;
+0.201	0.499	0.368	Song nguyệt hoàn y đơn nguyệt Thìn.
+0.201	0.475	0.296	Tị Thân Dân Hợi Thiên Vu vị,
+0.201	0.452	0.366	Phân luân thập nhị nguyệt tinh quân.
+0.201	0.430	0.123	Dịch nghĩa:
+0.199	0.405	0.411	Một tháng tìm Giải Thần ở cung xung;
+0.199	0.384	0.458	Hai tháng vẫn như một tháng ở cung Thìn.
+0.199	0.361	0.436	Tị Thân Dần Hợi là cung vị an Thiên Vu;
+0.199	0.338	0.374	Chia ra luân phiên 12 tháng an sao.
+0.201	0.292	0.657	Giải Thần này còn gọi là Nguyệt Giài, khác với Niên Giải an
+0.125	0.268	0.733	theo năm sinh. Phép khởi Nguyệt Giải là cứ hai tháng khởi một cung.
+0.125	0.246	0.731	Ví dụ như tháng giêng tháng hai cùng một cung, mà tháng giêng là
+0.125	0.224	0.733	kiến Dần, cho nên Nguyệt Giải của tháng giêng và tháng hai cùng ở
+0.125	0.200	0.592	đổi cung của cung Dần, tức là cung Thân. (Xem hình 45)
+0.201	0.178	0.657	Thiên Vu khởi từ cung Ti, theo thứ tự bốn cung Tị, Thân,
+0.125	0.156	0.617	Dẫn, Hợi, chia ra an Thiên Vu của 12 tháng. (Xem hình 46)
+0.119	0.106	0.039	88
+0.466	0.108	0.390	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI

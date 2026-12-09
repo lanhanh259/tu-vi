@@ -1,0 +1,60 @@
+0.209	0.936	0.169	（5） Thien D6ng
+0.207	0.892	0.287	•"Thien Ding, Thai Am"
+0.209	0.868	0.645	"Thien D6ng. Thai Am" dong d6 d hai cung Ti hoac Ngo.0
+0.133	0.845	0.723	cung Ti thi hai sao deu nhap mieu, d cung Ngo thi hai sao deu that
+0.133	0.823	0.361	ham, cho nen tinh chat khac nhau.
+0.209	0.802	0.643	"Thien Ding. Thai Am" d cung Ti, nam nir deu co sirc thu
+0.133	0.777	0.721	hit doi voi nguoi khac gioi, ma ban than cing co bieu hien diu dang，
+0.133	0.755	0.721	to ra quan tam doi voi nguoi khac gidi. Them vao do, Thai Am thi
+0.133	0.732	0.721	tinh cam phong phi, Thien Dong ban chat on hoa le phep, nen rat de
+0.133	0.709	0.721	roi vao tinh huong tinh cam roi ram. Nhat la nir menh， "Thien D6ng.
+0.133	0.687	0.723	Thai Am" dong d cung menh, von chi vE gibi trang diem, thich chai
+0.133	0.665	0.721	chuot, lam dep: nau co them mot hai sat tinh dong do, thi dung mao
+0.133	0.642	0.723	xinh dep, nubc da trang, hinh dang no nang, day din, nen dE thu hit
+0.133	0.619	0.723	sur theo dubi cua nguoi khac gioi. Neu cung phic dirc co "Thai
+0.133	0.596	0.721	Duong, Cu Mon"， them Kinh Duong, Da La, thi rat de sa chan lo
+0.133	0.575	0.392	buroc, dan den bat loi ve nhan duyen.
+0.211	0.552	0.643	Neu d cung thien di co Kinh Duong xung chieu, nha Kinh
+0.133	0.530	0.721	Duong kich phat, trai lai se co the vinh than bang vo nghifp, thich
+0.133	0.506	0.602	hop gia nhap quan doi hay canh sat hoic cong tac bao an.
+0.211	0.485	0.645	Thien Ding va Thai Am toa cung Ngo, neu gap sat tinh, ca
+0.133	0.461	0.723	nhan cho ring chi va "chi the vang vot" va "nam nir phieu bong".
+0.133	0.438	0.464	Day la vi hai sao deu lac ham. （Xem hinh 58）
+0.142	0.400	0.086	HUYNH DE
+0.326	0.400	0.049	MENH
+0.450	0.401	0.037	NGO
+0.505	0.401	0.077	PHV MAU
+0.630	0.401	0.035	MUI
+0.684	0.401	0.084	PHUC BUC
+0.799	0.402	0.045	THAN
+0.144	0.388	0.101	Thiln Phi binh
+0.326	0.388	0.107	Thitn Dbng ham
+0.505	0.390	0.092	Vo Khdc midu
+0.686	0.388	0.113	Thdi Duong mhon
+0.326	0.377	0.089	Thii Am ham
+0.505	0.376	0.111	Tham Lang mifu
+0.684	0.376	0.091	Cy Mbe mitu
+0.139	0.339	0.078	PHU THE
+0.263	0.340	0.043	THIN
+0.684	0.342	0.103	DTEN TRACH
+0.797	0.342	0.051	DAU
+0.684	0.327	0.118	Thile Tuog ham
+0.142	0.277	0.057	TUNG
+0.263	0.277	0.045	MAO
+0.682	0.279	0.162	SVNGHIER TUAT
+0.142	0.264	0.117	Litm Trinh nhan
+0.682	0.266	0.103	Thile Comifu
+0.142	0.252	0.115	Pha Quln vamg
+0.682	0.254	0.132	Thien Lvong womg
+0.142	0.215	0.082	TAT BACH
+0.269	0.215	0.041	DAN
+0.324	0.215	0.074	TATACH
+0.452	0.217	0.043	sVJ
+0.503	0.217	0.076	THIEN DI
+0.674	0.218	0.090	GIAO HOT
+0.809	0.218	0.035	HOI
+0.686	0.204	0.080	Ti Vi nrmR
+0.686	0.193	0.083	Tbft sar binh
+0.456	0.144	0.070	H.58
+0.131	0.101	0.238	KHAM THIEN GIAM BI CAP
+0.801	0.099	0.041	197

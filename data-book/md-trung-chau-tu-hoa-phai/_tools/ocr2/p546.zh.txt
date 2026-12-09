@@ -1,0 +1,32 @@
+0.308	0.919	0.385	cung quan Ifc, cing chi vE gip nhifu phien phirc, day la logi thi phi
+0.308	0.897	0.105	do co to sur chuy
+0.349	0.875	0.346	Lic Cy Min Hoa Ki chi ve tir vong, at se chi vE phai no ma
+0.308	0.854	0.385	khong chi vE phai nam, vi Cu Min luin o cung vi phic dirc cia
+0.308	0.832	0.128	cung Thai Am toa thi.
+0.349	0.811	0.346	Ngubi xua cin co thuyelt, hic Cur Min H6a Ki nhip cung tat
+0.308	0.789	0.387	ach, cung phu mau, con chii ve benh tit kh6 chia trin co the, dieu
+0.308	0.766	0.387	nay co lien quan dih phong thdiy Sm trach （Tham Lang H6a Ki thi co
+0.308	0.744	0.223	lien quan den phong thuy duong trach）.
+0.349	0.722	0.344	Tuong o nguot: thiy lang vu su, tfu nhin, tien dao, ngwii
+0.308	0.704	0.169	dung mieng lubi dE kitim sifn.
+0.346	0.680	0.346	Tuong o su vifc dieu tlng thl phi, nhieu chuytn, hay not，
+0.308	0.660	0.108	mat mit. trom cip.
+0.346	0.636	0.346	Tuong o vit xe tai, ho khiu, nga cfe, linh hon, din ciu th.an
+0.346	0.593	0.333	Tuong o dit: am meu, mach nuoc ngam, mo ma, chou am.
+0.349	0.572	0.344	Tuong o beni: ti （tuythi tuy）. vi （de day）， benh hen suyen，
+0.308	0.551	0.069	benh ngim.|
+0.346	0.527	0.118	Mau slc: trang xim.
+0.349	0.485	0.121	5.1.11. Thien Tu6g
+0.349	0.441	0.344	Nhim thdiy, thupe im, lh sao thufc tinh he Nam Dau, hoa khd
+0.308	0.421	0.385	Laim “Sin tinh （sao Ein）， cai quin "y thuc'， chi vE tubc vi. con la chd
+0.308	0.399	0.249	quan lfc, co the gihi tinh xfiu cia Llmn Trinh
+0.346	0.375	0.346	Thidin Tuong lh sao cht tuing chi vE tier ai doi dat voi nguid
+0.308	0.357	0.385	hoa nha, on tin, than thiet ch tinih hii hurbe, thich nbi loi lam em tai
+0.308	0.335	0.385	ngubi khbc nen gianh duroe cim tinh cia ngubi khic, lh ngubi dic
+0.349	0.290	0.346	Thien Tuong nhip cung mnfnh, bimn tinh thong minh, co long
+0.308	0.269	0.385	thong chmn ngvbi khic, phuc v nhift tini, thich an ngon va y phiuc
+0.308	0.247	0.385	chinh se, thong thuing khs xem trong ve b ngoai, tao Sin tuyng t6t
+0.308	0.227	0.385	noi nguoi khac. Thien Tudng thich hoa gihi tranh chijp cho nguot
+0.308	0.205	0.362	khic, nhumng can phai luru f nhitu, neu khong se gip phien phirc.
+0.349	0.184	0.346	Thien Tuing co Ta Phu, Hinu Bat Van Khic ding cung, nhat
+0.308	0.163	0.385	la nir minh ma co ba sao nay toa cung mifnh hofc cung phu the, cain

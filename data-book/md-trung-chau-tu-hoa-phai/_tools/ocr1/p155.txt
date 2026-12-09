@@ -1,0 +1,37 @@
+0.208	0.917	0.580	rat tot nang lực cua minh. Nho vậy người này được cáp tren xem
+0.208	0.895	0.483	trọng, có nhiều cơ hội thăng tiến hơn người bình thường.
+0.268	0.873	0.528	(6) Xem xét cung tài bạch ở góc độ tiên bạc, người có Hóa
+0.212	0.853	0.584	Quyền ở cung tài bạch sẽ vì kiếm tiền mà rất tích cực, rất muốn kiếm
+0.208	0.828	0.587	tiên và cũng kiếm được tiền. Nhưng vì tác dụng của Hóa Quyền nên
+0.212	0.805	0.584	công việc kiếm tiền không được nhẹ nhàng. thường thường là hai
+0.208	0.785	0.454	phần sức thì được một phần tiên, và phải luôn nỗ lực.
+0.268	0.762	0.528	(7) Quan sát cung tài bạch ở góc độ là cung vị thiên di của
+0.208	0.738	0.587	cung phúc đức, tuy mệnh lạo làm việc cực khố, kiếm tiên không
+0.212	0.718	0.584	được nhẹ nhàng, nhưng bản thân họ lại có cảm thấy mạnh mẽ và
+0.212	0.695	0.394	thòa mãn, đó là một kiếu sống trong công việc.
+0.268	0.673	0.524	(8) Xem xét cung tài bạch ở góc độ tiêu xài tiền, trường hợp có
+0.212	0.652	0.580	Hóa Quyền, thái độ dùng tiên của người này là hay suy đi tính lại.
+0.212	0.630	0.580	tiêu xài tiên dè xén, thường có kế hoạch sử dụng tiên rất rõ ràng
+0.212	0.607	0.286	tuyệt đối không lãng phí một xu.
+0.268	0.583	0.524	(9) Người có Hóa Quyền (năm sinh) ở cung tài bạch, tuy thái
+0.216	0.562	0.576	độ xử sự của họ rất thân thiện, nhưng duyên với người chung quanh
+0.216	0.542	0.576	lọi không được tốt, vì họ lấy uy tín để kiến lập quan hệ, phảm
+0.212	0.517	0.580	chuyện gì cũng làm cho người ta có cảm giác họ quá tính toán, còn
+0.212	0.495	0.301	thái độ làm việc thì quá nguyên tắc.
+0.268	0.472	0.528	(10) Xem xét về thuộc tính nghề nghiệp, trường hợp Hóa
+0.216	0.448	0.580	Quyền ở cung tài bạch, là có tính khai sáng, chuyên nghiệp, luôn tự
+0.216	0.425	0.580	đốc thúc bản thân; mệnh tạo rất thích hợp công tác nghiệp vụ, mở
+0.216	0.405	0.212	rộng phạm vi hoạt động.
+0.268	0.382	0.528	(11) Tuy Hóa Quyền có tính không ổn định, nhưng ở cung tài
+0.216	0.358	0.576	bạch thì lại không hay thay đối công việc; liên quan đến vấn đề này
+0.216	0.337	0.580	căn phải xem xét cung vị khí số của cung tài bạch (tức cung mệnh).
+0.216	0.315	0.543	và cần phải xem xét tính ổn định của các sao trong cung tài bạch.
+0.271	0.292	0.520	(12) Cung tài bạch là cung vị phu thê của người phối ngẫu.
+0.216	0.268	0.580	còn là cung vị thiên di của cung phúc đức, trường hợp có Hóa Quyền
+0.216	0.248	0.580	là chủ về lúc bình thường người phối ngẫu sẽ cho rằng mệnh tạo làm
+0.216	0.225	0.580	việc vất vả, luôn cổ gắng kiếm tiên; nhưng nếu các sao trong cung tải
+0.212	0.202	0.584	bạch phức tạp, thêm vào đó là hành hạn có tử hóa phi nhập, thì
+0.216	0.180	0.580	người phối ngẫu sẽ dễ cho rằng mệnh tạo lắm đào hoa, mà trong
+0.216	0.157	0.160	lòng sinh bất mãn.
+0.216	0.085	0.030	150
+0.494	0.092	0.297	TRUNG CHAU TI' VI DAU SỐ - TH HỘA PHẢI|

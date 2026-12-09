@@ -1,0 +1,33 @@
+0.308	0.919	0.387	chu vE khi chat, cung minh va cung iat ich co quan he bieu lt: vi vay|
+0.308	0.899	0.387	Thien Dieu o cung menh la tinh hitn, o cung tat ach la tinh iin, la bil
+0.305	0.877	0.390	noi sfu mufn thitu dot. Nguoi co Thien Ditu toa cung tit ach, co the
+0.305	0.855	0.390	noi la nguoi hay buon riu. Vi cung tit ach la the gioi noi tam cia mot
+0.308	0.833	0.387	nguoi, cing la noi siu thim nhat trong tim hon, nguoi nhu viy ratl
+0.308	0.811	0.387	chu y hinh tuong tu ton, nhung ia: it co co hoi va ding khi de to tinh，
+0.308	0.791	0.387	holc kho trao le vit xin tiep nhin tinh yeu mot cach tu nhien; la mau
+0.305	0.771	0.321	nguoi diin hinh cia "yiu trong Iong mh kh6 mo mitng".
+0.349	0.727	0.169	Cung thien di c6 Thien Ditu
+0.349	0.704	0.346	Li menh tao gip dho hoa, co quan he giso tE rat tot, duyin o
+0.308	0.684	0.387	ben ngodi rat tot, thubng duoc ban khic gii tro giip. Cing vi mudn
+0.308	0.660	0.387	nguoi ta "nhin trong duos, cho nin minh tao rat chi trong hinh
+0.305	0.638	0.390	thirc bf ngoli va d5 trang sirc: thbng thuing trudc khi hen di in voil
+0.305	0.618	0.351	“ngubi aiy". ho se sia sogn, trang difm cat kf luing rGi mdi dil
+0.349	0.576	0.164	Cung no boc c Thien Dite
+0.349	0.554	0.346	Trong s6 ben be cis minh tgo, it se co ngubi rit co duytn voi
+0.305	0.532	0.390	nguoi khdc giot: con d5i tuong dio hoa cia mfnh tao c6 khi ning la
+0.305	0.508	0.205	ban be mi menh tao thuong qua lgt
+0.349	0.466	0.174	Cung quan loc co Thien Dieu
+0.349	0.444	0.346	Li trong tim cia menh tao co nhi himg cia tao nhin mjc
+0.308	0.424	0.387	khach, ding thoi cing chu vf ngubi phoi ngiu c6 duyen vof ngubl d
+0.308	0.401	0.095	ben ngodi rat tot.
+0.349	0.357	0.182	Cung dien trach co Thien Ditu：
+0.346	0.335	0.349	Trang hoing, bai tri trong nhi rat dlc biet di nha khong Ion
+0.308	0.313	0.387	hay caich trang hoang, bai tri khong tinh xbo, nhung cing se bo tri
+0.308	0.293	0.151	kha tao nhi va co phiim wi
+0.349	0.249	0.177	Cung phic dic c6 Thien Dite
+0.346	0.227	0.349	La ki vong o y trung nhin mjt cach bie thiet, dsi voi chuyin
+0.308	0.204	0.385	tinh camn se de biy loan tinh me, tim y bat nhat, thich cam gihc ytu
+0.308	0.182	0.387	v'i duoc yeu, doi woi tinh yeu ho day khit vong iing man. Tinh chat
+0.308	0.162	0.387	Thien Ditu trong cung phic dirc co the chia thinh hal giai doan de
+0.308	0.116	0.074	THILYCUL
+0.667	0.111	0.023	5.9

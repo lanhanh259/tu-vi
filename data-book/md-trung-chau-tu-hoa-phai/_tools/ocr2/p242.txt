@@ -1,0 +1,38 @@
+0.308	0.919	0.385	phải là có "buông tên" hay không, mà là phải có nguyên tắc để làm
+0.308	0.897	0.100	cản cử luận đoán.
+0.349	0.875	0.344	Trong mệnh bàn, giữa cung phu thê và cung nỗ bộc cũng có
+0.308	0.854	0.385	mỗi quan hệ "1" và "6", các sao ở cung nô bộc là biểu trung cho tiêm
+0.308	0.833	0.385	năng của người phối ngẫu và những văn để không muốn cho ai biết
+0.308	0.811	0.385	ở trong đó, thậm chí đó có thế là văn đề về sức khỏe. Đương nhiên.
+0.308	0.791	0.385	lấy cung mệnh là "1", đếm nghịch đến "3" là cung phu thê, đẽm
+0.308	0.769	0.385	nghịch đến "8" là cung nô bộc; số vị trí "3" và "8" là duyên khởi tử
+0.308	0.746	0.385	cung mệnh, còn mỗi quan hệ giữa cung phu thê với cung nô bộc là
+0.308	0.726	0.059	"1" và "6"
+0.349	0.704	0.344	Tiếp theo thuyết ở trên, "1" và "6" là đại biếu cho "tiếu ngã".
+0.308	0.680	0.385	đôi với "tiểu ngà" là "đại ngà", tức cung nô bộc. Nhưng định vị của
+0.308	0.660	0.385	"đại ngã" là do nhiêu "tiêu ngã" kết tập lại mà thành, bao gôm đủ
+0.308	0.636	0.385	các đạng người, trong đó có thể tương đông về lí tưởng, quan niệm.
+0.308	0.616	0.385	tín ngưỡng, cá tính, hoặc có người gip thấy vui và có người gặp thì
+0.308	0.594	0.385	thấy ghét, còn kễ cả bạn bè làm ản qua lại hoặc những người chúng
+0.308	0.572	0.385	ta nhờ cậy mà cần phải gilu kin. Vì vậy, hình ánh thu nhỏ của "đại
+0.308	0.551	0.385	ngà" (tức cung nô bộc) chính là "tiểu ngã". Vậy cung mệnh có quan
+0.308	0.529	0.385	trọng không? Đương nhiên là rất quan trọng, vì "hình tượng" của
+0.308	0.507	0.259	một người là do địa vị xã hội của họ quy định!
+0.346	0.483	0.346	Nếu lấy cung nô bộc là số "1", đếm nghịch đến "6" là cung
+0.308	0.463	0.377	mệnh, đó cũng là nói, cung mệnh là cung vị tật ách của cung nô bộc.
+0.346	0.441	0.346	Nói một cách đơn giản, cung nô bộc là đại biểu cho nhiêu
+0.305	0.419	0.387	người, họ có thế là bạn bè, bạn học, đồng sự, bạn đồng hành, hoặc
+0.308	0.396	0.382	khách hàng. v.v... của mệnh tạo. Mỗi một người trong cung nô bộc,
+0.308	0.375	0.385	đõi với "tiếu ngã" đều có ăn tượng và giao tình sâu cạn khác nhau.
+0.308	0.354	0.385	có khen, có chê, có thương yêu, có oán hận, có người "mắc nợ" tinh,
+0.308	0.332	0.385	có người "mắc nợ" việc. Nhưng, đối với từng người trong cung nô
+0.308	0.311	0.385	bộc, "tiếu ngã" là đối tượng mà họ không cách nào hiểu được một
+0.308	0.288	0.385	cách hoàn toàn. Ví đụ nhu, ông A và "tiểu ngà" rất họp nhau, rất vui
+0.308	0.268	0.385	khi gặp nhau; còn ông B là bạn làm ăn của "tiểu ngữ"; ông C và "tiểu
+0.308	0.246	0.385	ngã" là bạn bè ăn nhậu; còn ông D thì xem "tiêu ngã" là anh hùng:
+0.308	0.224	0.385	nhưng ông E lại cho rằng "tiều ngà" là người duy lợi, v.v... Nói một
+0.308	0.202	0.382	cách khác, mỗi một người "tiều ngữ" giao du qua lại bất kẽ thân so,
+0.308	0.180	0.385	đêu rất quen thuộc "tiểu ngà", nhưng không ai hiểu "tiểu ngã" hoàn
+0.308	0.160	0.385	toàn, bởi vì "tiêu ngà" có nhiêu mặt, họ không cách nào hiểu thấu
+0.305	0.114	0.023	242
+0.492	0.120	0.197	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÒA PHẢI

@@ -1,0 +1,103 @@
+0.211	0.939	0.635	Bay gio ching ta don cir mot "nhat ban" lam vi du （da luoc
+0.136	0.916	0.359	bo mot so' sao khong co lien quan）.
+0.211	0.895	0.637	Ba X dang o trong dai han At Mui. Cung Mui vo chinh dieu，
+0.136	0.873	0.710	mugn cac sao cua cung Siru de an. The la bien thanh Thien Hinh va
+0.136	0.850	0.710	Thien Nguyet dong do, co Dia Kitp va Dia Khong tuong hoi. （Xem
+0.135	0.829	0.101	hinh 276）
+0.140	0.786	0.070	TAT ACH
+0.271	0.786	0.035	QTI
+0.316	0.786	0.078	TAIBACH
+0.429	0.786	0.053	G NGO
+0.495	0.788	0.056	TUNG
+0.612	0.788	0.133	A MUIPHU THE
+0.762	0.787	0.076	B THAN
+0.142	0.775	0.144	Thitn Cr hinh （Quyin）
+0.318	0.775	0.072	Tu Vimte
+0.497	0.773	0.081	Thien Nguy引
+0.675	0.775	0.088	Pha Quln hdm
+0.139	0.763	0.054	Loc Ton
+0.320	0.764	0.054	Hin Bat
+0.499	0.762	0.053	Dia Kitp
+0.676	0.764	0.039	Ta Phy
+0.142	0.751	0.051	Da Hao
+0.318	0.751	0.064	Linh Tinh
+0.497	0.751	0.148	Cung mfnh cie dgihg
+0.142	0.739	0.057	ThiEn Vu
+0.320	0.738	0.076	Kinh Duomg
+0.142	0.727	0.068	Thicn Dieu
+0.320	0.727	0.158	Cung mfnh cin luru nhgr
+0.140	0.714	0.070	HingLoan
+0.140	0.690	0.039	53-62
+0.318	0.690	0.037	43.52
+0.495	0.691	0.037	33-42
+0.669	0.691	0.045	23-32
+0.140	0.679	0.035	Benh
+0.316	0.679	0.029	Suy
+0.495	0.680	0.068	Dt vuong
+0.671	0.680	0.070	Lim Qumn
+0.139	0.660	0.074	THIENDI
+0.244	0.658	0.064	N THIN
+0.318	0.658	0.082	Duomg ni
+0.671	0.661	0.080	HUNNH DE
+0.786	0.659	0.054	D DAU
+0.140	0.648	0.103	Thar Sat wiey
+0.140	0.634	0.041	DiL
+0.318	0.642	0.105	Moc tam cuc
+0.674	0.648	0.057	Hoa Tinh
+0.669	0.635	0.072	ThiEn Vits
+0.140	0.623	0.062	Thien Hur
+0.320	0.627	0.152	Menh chi Vu Khic
+0.139	0.610	0.087	（Vin Duong）
+0.320	0.610	0.179	Than chu Thien Tudmg
+0.140	0.562	0.041	63-72
+0.140	0.551	0.025	Ti
+0.667	0.557	0.070	28
+0.142	0.531	0.080	GIAO HDU
+0.244	0.531	0.066	T MAO
+0.669	0.533	0.053	MENH
+0.772	0.532	0.064	M TUAT
+0.140	0.518	0.113	Thhi Durong midu
+0.669	0.519	0.148	Litm Trinh tnmx （Kil
+0.140	0.507	0.121	Thitn Luog miia
+0.669	0.509	0.101	ThiEn Phi mufu
+0.144	0.495	0.068	Dia Khing
+0.669	0.496	0.075	Phong CAo
+0.667	0.484	0.074	INien Dal
+0.669	0.472	0.080	［Nguydi Da］
+0.669	0.461	0.068	（NhaDi］
+0.669	0.446	0.154	Cuns mfnh coa furu nien
+0.140	0.434	0.041	73-82
+0.669	0.437	0.031	3-12
+0.144	0.422	0.025	MG
+0.669	0.425	0.062	Moe Dur
+0.140	0.403	0.088	SUNGHIEP
+0.253	0.403	0.055	C DAN
+0.304	0.404	0.166	DIEN TRACH T SG
+0.493	0.406	0.084	PHUCDUC
+0.626	0.405	0.109	C TIPHV MA！
+0.784	0.405	0.049	K HOI
+0.142	0.390	0.093	Vo Khicnhon
+0.316	0.392	0.148	Thitn Ding ham （Loc）
+0.493	0.392	0.119	Tam Laog nig
+0.676	0.393	0.136	ThkiAm micu （Vin Ki
+0.139	0.377	0.082	［Nguyil Ki）
+0.318	0.379	0.087	Cr Mbn bim
+0.493	0.381	0.064	Van Khic
+0.669	0.380	0.070	Thitn Khdi
+0.140	0.367	0.121	Thien Tuongmifu
+0.316	0.368	0.076	Thien Hinh
+0.493	0.368	0.072	Thitn Pldic
+0.669	0.370	0.060	Thitn Hi
+0.318	0.356	0.060	Phd Toai
+0.493	0.356	0.160	Nguyel Gili （Nien Duong）
+0.131	0.342	0.072	（NiEn Ki）
+0.140	0.307	0.154	Cung mfnh cia hnu ngutt
+0.138	0.282	0.047	Toyei
+0.316	0.285	0.035	Thai
+0.491	0.284	0.051	Duing
+0.667	0.286	0.078	Trutng Sinh
+0.452	0.260	0.074	H.276
+0.203	0.220	0.637	Thien Dong va Cur Mon chi ve benh lien quan den thain kinh
+0.135	0.197	0.705	cot sing. Cho nen trong dai han nay, menh tao c6 thE mnac benh nay.
+0.139	0.144	0.227	KHAM THIEN GIAM BI CAP
+0.789	0.142	0.041	679

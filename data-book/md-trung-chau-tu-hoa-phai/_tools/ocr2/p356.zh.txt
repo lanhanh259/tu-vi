@@ -1,0 +1,37 @@
+0.305	0.918	0.390	khong duroc cac sao phi tro nihu da thuft o tren, se phat sinh chuyfn
+0.305	0.897	0.390	gi? Ung nghitm trong hifn thuc la, dE lam cho minh tao c lf tuimg
+0.305	0.874	0.390	qud u cao xa to tht, loi noi va vife Lam thuing trai nguoc nhau, hobc
+0.305	0.854	0.387	Ioi noi qus uyin thim it nguoi hifu duoc. co die vi tur danh gish cao
+0.308	0.833	0.387	vE bin thin. Nhumng khong phai he co Ta Phu, Hiru Bat tro giup thi
+0.308	0.811	0.387	minh tpo nhat dinh se dat dEn thinh cing, mi con phai xem tinh
+0.305	0.790	0.390	hinh tu hoa vin chuyfin trong mfnh cuc mnei co the dinh dogt, cho
+0.305	0.768	0.162	nen phai phin tich ciin thin
+0.346	0.746	0.349	Ti Vi Diu S5 bdt ngudn tie t5 sur Hi Di Trin Doln, doi Tdng.
+0.308	0.724	0.387	durong nhien phep doln menh nay co quan hf mgt thiet voi nguyin
+0.305	0.704	0.390	Hi nga hinh. Trong ngi hinh, Tir Vi thube im th65 （Ki tho）： Ki th6 la
+0.308	0.682	0.385	dai dia, lh noi cho sinh menh tuc Tu Vi la sao manh nhat va co luc
+0.308	0.658	0.387	the dung Ion nhat trong Diiu S5. Cho nin bin thin Tir Vi cing se co
+0.305	0.638	0.390	khi the "duy ngi dfc ton'： nguoi Tir Vi thi mfnh se co loi suy nghi
+0.308	0.616	0.200	vi caich phan ing bdt ngudn tir day，
+0.346	0.594	0.349	Vi Thien Ding ludn lutn o cung tit ach cia Tir Vi o cung
+0.308	0.572	0.387	menh, anh huring nay Lam cho ngvoi Tu Vi thu menh sung thugng
+0.308	0.551	0.385	su hudng thu vE tinh thin, nihung co hic cing huih bitng, ua an nhin
+0.308	0.527	0.385	mi ghet vat va, Lam vife hay tri hokn, tnuy ciu huing thu vit chat.
+0.308	0.507	0.385	Ti Vi co khi do ung dung nen de noi bjt trong mft nhom ngubt, du
+0.308	0.485	0.385	khong thay rat co ning Iunc, hofc khing thay co g kith cia Lanh dao，
+0.308	0.463	0.385	nhurng ho lai de co sdc thu hdt cia mot "cuing nhdn' va co thE lam
+0.308	0.443	0.385	thay doi nguoi khhis, sirc thu hit niy thubng khitn cho ngubi thel
+0.308	0.419	0.387	yEu tu ding mudn nuong tua Ti Vi vn dim cha g. nhumg khong
+0.308	0.401	0.385	phii chi cham chii vho bin than no bifu hitn the manh theo kieu
+0.308	0.379	0.385	“thuan ta lh ban'， nhumg khong c6 tinh phich I5t, thich ra oal
+0.308	0.357	0.385	"nghich ta thi chet"， mi no co khi di dung chia ch ngubi not lfin ke
+0.308	0.337	0.164	xhiu, ca quan nir lin tieu nhin，
+0.349	0.313	0.344	Nhu ds biet, trong Diiu S6, Tir Vi co strc manh rat l6n, ma con
+0.308	0.291	0.387	c6 lurc tao tic tuong ty nhu H6a Quyin, cho nin nbi Ti Vi co cong
+0.308	0.268	0.385	dung kieimn che sat tinh va hde giai tai bch Nhung vi menh Ienh cia
+0.308	0.247	0.385	de vuong la co tinh auing tht, cho nin ho thuing c6 hanh vi cia
+0.308	0.226	0.385	ngubi tren ra Winh cho ngubi dudi, mudn moi ngubi phai phuc ting.
+0.308	0.204	0.385	Ti Vi gip ti sat tinh Kinh Duong, Di La, Hoa Tinh, Linh Tinh, sel
+0.308	0.182	0.385	phat huy thupc tinh Ki th5 cia n6; no khing sg tinh hung cia Hba
+0.308	0.160	0.385	Tink, Linh Tinh, ma nguye Iai cin c6 the chuy Ein hoa thanh luc kich
+0.497	0.116	0.192	TRLAGCHAL TU STDAI SO-TT HOA PMA

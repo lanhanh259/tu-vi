@@ -1,0 +1,35 @@
+0.349	0.919	0.095	S.1.2. Thiin Co
+0.351	0.879	0.344	At moc, thufe am, lh sao ting tudi tho cia tinih he Nam Diu，
+0.308	0.855	0.385	hoa khi lam "thien”（kheo 1o）， la chi anh ern, cin chi ve ti chil
+0.308	0.835	0.385	nguii ngang vai, ngubi thin cin: la ngubi thing minh, tri tuf, phan
+0.308	0.811	0.385	imng nhanh, tinh nong voi tim ti, co muu quyin bith, co tri luc cao.
+0.310	0.793	0.382	nhieu bo tuong, d& dim diu vio nhing vife khing giai quyet dugs，
+0.308	0.771	0.185	thuoc mau ngubi thin kinh chat
+0.349	0.747	0.346	Thien Co cing lh sao keo dili tudi tho, cing chu vE sao ton
+0.308	0.726	0.385	gido, c khuyrh huing ton gito tin ngwing hofc Ben quan diin menh
+0.308	0.704	0.321	I huyin hoc, cing Ih sao he thuft nhur triet gia, nha vin
+0.349	0.684	0.344	Thien Co clng lh mft sao dich ml. giing nhur binh xe xoay
+0.308	0.660	0.385	chuyen khong, ngimg, con chi ve holn canh biem thiin, hodc ls lang
+0.308	0.638	0.385	bat tha huong, bon ba vat va cin lh sao ding thl. gip chc sao dich
+0.308	0.618	0.249	ma nhur Thien M& holc Di La thi cang manh，
+0.349	0.596	0.344	Thien Co clng Ih soo tir vong, ghp Iic Hoa KL. lh chi vE phai
+0.308	0.572	0.385	naml, khong chu ve phai na, vi Thien Co rhit dinh o cung phuc dic
+0.308	0.552	0.095	cia Thai Duong
+0.349	0.530	0.344	Thien Co bai b6 theo sau Tir Vi cho nin Thifn Co li mot sao
+0.308	0.507	0.385	tupng tnung cho ding thai bitn hoa, khdng o no dan ding cic sao
+0.308	0.485	0.385	khac khong the theo qug dpo mi di, thien dia van vit cing khong the
+0.308	0.461	0.385	thodt ra khoi quy lujt nay. do do Thitn Co lhs then chot cua su vin
+0.308	0.441	0.090	chuyEn troi dat.
+0.349	0.418	0.344	Thitn Co o vit la chi gwong. o giao thing la xe mdy, o kiein
+0.308	0.396	0.149	inic la ciu thang, giin gis
+0.346	0.374	0.346	Thiin Co Hoa Lic, la chi ve tri tut, tin gilo, triet hoc, tinh
+0.308	0.352	0.069	menh hoc...
+0.308	0.310	0.113	chia mieiu, nha tho.
+0.349	0.286	0.344	Thien Co Hoa Lic nihip cung phic dic, lh chi vE co tur duy
+0.308	0.264	0.259	triet hoc kha,dJc biet, nhin sint quan dic bift
+0.346	0.244	0.346	Thien Co H6a Quyin nhap cung mfrh, la chi vE co tinh thin
+0.308	0.222	0.374	sur nghiep, c6 tinh thin gia dinh, ning lurc manh, cs y thirc tin giso.
+0.346	0.200	0.346	Thien Co H6a Quytn nhip cung tit ach, la chi ve than kinh
+0.308	0.178	0.362	suy nhuoc, them Khing, Kitp thi c6 khuynh huing tring phong.
+0.346	0.158	0.346	Thien Co H6a Khoa, lh ngubi thing minh, nhumg khong thich
+0.308	0.114	0.077	THIEN CO LIIAX

@@ -1,0 +1,31 @@
+0.310	0.916	0.385	Khong thoa dang ma gip sy co thuing xay ra hiin tugng that chal
+0.310	0.896	0.385	tii chinh, vi vay minh tao nin tuin thi nguyen tc can biing thu chi.
+0.310	0.872	0.385	va mang mot phan tien goi o hoe an toan trong ngin hang hojc tai
+0.310	0.852	0.105	khodn nubc ngodi.
+0.351	0.808	0.174	Cung huynh de vo chinh dife：
+0.349	0.788	0.346	Di c6 tai sin rat l6n, nhumg cin phii theo doi tinh trang cin
+0.308	0.766	0.387	bing gitra tai san vi no. Ngay chi khi trong tay co nhieu tien mjt, mbi
+0.308	0.744	0.387	thang it nhat cing nen tiet kifm mdt it tfn. Tin gbi trong ngin hang
+0.308	0.724	0.387	thuing se co phin mang tin cia nguii nha vo （holc chong）. cung co
+0.310	0.700	0.385	the co mot phin ding vio muc dich khic, vi vay phin tien gol chinh
+0.308	0.680	0.200	thirc trong ngin hing khbng nhifu
+0.349	0.636	0.236	Cung huynh de co Ta Phy holc Hiu Bjt
+0.349	0.616	0.344	Tien mft trong tay thuing lh khd nhifu, bat kE trude khi ket
+0.308	0.594	0.385	hon hay sau khi ket hon, bin thin mnfnh tao dfu cs thoi quen gir tifn
+0.308	0.571	0.385	nieng ngoli li do dE co cim gikc an toin, cin co the ding dE diu tu
+0.308	0.549	0.295	Vao vitc khac hofc tieu xil md nguoi nha khbng biet.
+0.349	0.508	0.162	Cung huynh de c6 Lie T6m
+0.349	0.488	0.346	Menh tao rat bilt df dinh tifn, miln do lh khodn tien tiet
+0.308	0.463	0.387	kifm, ho co the gitr rat bdo dim. Menh tpo sf thinh nguii giau co, vi
+0.308	0.441	0.387	it co kid nang ho mang s5 tien de danh di diu co hay diu tu mgo
+0.308	0.419	0.387	hitm: di ho co lam vay. thi thinh hay bol cling deu khong anh
+0.308	0.397	0.251	huong gi den cufc siing thuing ngiy cia ho.
+0.349	0.354	0.269	Cung huynh de co Vin Khic holc Vin Xuong
+0.349	0.333	0.346	Co the cho rang mfnh tao lh mot nha quin B tai chinh gidi，
+0.310	0.310	0.385	thuong kinh doanh nhifu nginh nghe. Ngoai tru cing vifc kiem tien
+0.308	0.290	0.387	binh thuing, ho co the con c6 loi tirc, c6 tinc, nhi cho thue, cic khoin
+0.308	0.268	0.169	tiet kiemn dinh ki, hoic diu tu.
+0.349	0.224	0.259	Cung huynh de c6 Dja Kifp hojc Dia Khong
+0.349	0.202	0.346	Luu lugng tien mjt cia minh tao o6 the xiy ra tinh trang hao
+0.308	0.180	0.228	hut kio gisi, hosc wo tinh dinh mat vin.
+0.308	0.118	0.077	THIEN CO EUAN

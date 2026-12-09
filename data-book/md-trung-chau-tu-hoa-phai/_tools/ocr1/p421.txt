@@ -1,0 +1,33 @@
+0.230	0.916	0.258	hoặc được quý nhân tường trợ.
+0.290	0.872	0.416	Cung quan lộc phí Hóa Khoa nhập cung thiên đi:
+0.290	0.852	0.506	Có thế phát triển sự nghiệp ở phương xa, dễ được quý nhân
+0.234	0.828	0.561	tương trợ, có thể nối tiếng, nhưng danh lớn hơn lợi; nên kinh doanh
+0.230	0.806	0.413	buôn bán, mậu dịch, kiếm tiên môi giới trung gian.
+0.290	0.785	0.509	Đi làm hưởng lương có thế phát huy tài chuyên môn, dễ có
+0.229	0.765	0.096	danh vọng
+0.286	0.717	0.413	Cung quan lộc phi Hóa Khoa nhập cung nô bộc:
+0.286	0.698	0.364	Có thể nhờ bạn bè giới thiệu mà có việc làm.
+0.283	0.677	0.517	Sống hòa hợp với đồng sự, người hợp tác, phần nhiều đêu có
+0.223	0.658	0.067	trợ lực.
+0.286	0.610	0.245	Cung quan lộc tự Hóa Khoa:
+0.283	0.587	0.364	Thích học tập, hiếu biết rộng, thành tích tốt.
+0.283	0.565	0.517	Công việc nhờ người khác giới thiệu mà được, thuận lợi bình
+0.223	0.550	0.033	ốn.
+0.283	0.518	0.517	Nơi đi làm (công t...) khá ổn định, nhưng sẽ không phát
+0.219	0.502	0.204	triển thành quy mô lớn.
+0.268	0.477	0.532	"Làm việc có phong độ, tính tình ôn hòa, lễ độ; trong công việc
+0.219	0.457	0.580	dẻ được cấp trên, trường bối hoặc quý nhân xem trọng để bạt, nâng
+0.219	0.438	0.037	đờ.
+0.275	0.410	0.524	Đối tượng làm ăn khó giệt tiên, vốn liếng xoay chuyến thuận
+0.215	0.389	0.428	lợi. (Xin xèm thêm mục liên quan trong chương 6)
+0.279	0.343	0.450	Cung quan lộc phí Hóa Khoa nhập cung điễn trạch:
+0.275	0.323	0.524	Thu nhập bình ốn, công việc thuận lợi và ổn định, tài phú có
+0.211	0.303	0.465	thể tích lũy đẫn đần, phăn nhiều được dòng họ trợ lực.
+0.271	0.280	0.528	Có thế mua tậu nhà cửa theo phương thức trà góp, có thể làm
+0.212	0.260	0.587	môi giới bã động sản để kiếm hoa hồng hoặc làm nghề liên quan
+0.211	0.240	0.262	đến kinh doanh bất động sản.
+0.271	0.190	0.446	Cung quan lộc phi Hóa Khoa nhập cung phúc đức:
+0.268	0.170	0.532	Nguồn tiên bình ổn thuận lợi, không dao động lớn, có kẽ
+0.204	0.150	0.502	hoạch điều chuyển vốn liếng rõ rằng, không lo bị lãng phí.
+0.204	0.107	0.033	422
+0.498	0.105	0.297	TRỊNG CHẢN TI'VI ĐÁU SỔ- TỶ HÒA PHAI

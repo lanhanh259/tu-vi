@@ -1,0 +1,135 @@
+0.277	0.937	0.158	-Nguyen van：
+0.283	0.916	0.214	日巨同宫，官封三代.
+0.279	0.891	0.409	Nhat Cu dong cung, quan phong tam dai.
+0.275	0.870	0.144	-Dich nghia：
+0.277	0.844	0.569	Thai Duong va Cr Mon dong cung, lam quan ba dori.
+0.275	0.825	0.117	•Chi giai：
+0.277	0.800	0.660	0 cung Dan moi ding. can phai gip Hoa L6c, Hba QuyEn，
+0.201	0.779	0.281	Hba Khoa. （Xem hinh 165）
+0.205	0.736	0.125	OIEN TRACH
+0.326	0.736	0.037	QTI
+0.386	0.737	0.166	SVNCHIEP G NGO
+0.573	0.738	0.087	CIAO HOU
+0.674	0.735	0.066	A MUI
+0.852	0.732	0.066	B THAN
+0.205	0.722	0.082	Tir Vi wmggg
+0.388	0.724	0.125	Van Xuong（Khoa）
+0.573	0.723	0.068	Linh Tinh
+0.203	0.711	0.088	Thlt Sht hinh
+0.388	0.712	0.055	Hih Bai
+0.203	0.698	0.055	Loc Ton
+0.290	0.700	0.041	Bbc SI
+0.390	0.698	0.081	KInh Duong
+0.760	0.697	0.055	Vin Khu
+0.205	0.686	0.057	Hda Tinh
+0.291	0.686	0.072	Hdng Loan
+0.388	0.688	0.047	Am Sat
+0.466	0.688	0.066	Bach Hi
+0.203	0.672	0.078	Thitn Ditu
+0.279	0.672	0.066	Dsi Hao
+0.758	0.672	0.070	Thien Tho
+0.203	0.661	0.066	Thitn Vu
+0.281	0.661	0.076	Long Duc
+0.575	0.661	0.051	Q Tu
+0.762	0.661	0.070	Dieu Khach
+0.203	0.649	0.158	Thitn Quan VongThAn
+0.390	0.650	0.074	TulnKhong
+0.573	0.649	0.084	Tun Khong
+0.201	0.636	0.076	Tiei Khong
+0.573	0.636	0.095	Thitn Thuong
+0.756	0.636	0.064	Tidu Hao
+0.201	0.623	0.045	3342
+0.571	0.624	0.045	$3-62
+0.756	0.623	0.043	63-72
+0.201	0.611	0.041	Benh
+0.573	0.611	0.031	M6
+0.758	0.613	0.041	Tuytt
+0.201	0.592	0.088	PHUCDUC
+0.293	0.592	0.072	N.THIN
+0.386	0.590	0.446	Nam menh sinh gid Thin. ngay 12. thang 5, TAT ACH
+0.856	0.591	0.072	D. DAU
+0.201	0.579	0.156	Thitn Ce mitu （Quydn）
+0.386	0.573	0.128	nam Binh Tuat
+0.756	0.580	0.101	Phs Qufn ham
+0.201	0.565	0.133	Tailn Lurong vuemg
+0.758	0.567	0.140	Litm Trinh binh （Ki）
+0.386	0.558	0.113	Moc uam cuc
+0.756	0.555	0.074	Thien Vier
+0.205	0.541	0.142	An Quang Tue Pha
+0.386	0.542	0.170	Menh chi Loe Tbn
+0.758	0.542	0.064	Thitn Si
+0.201	0.528	0.162	Titr Khdng Nauyet Sa
+0.386	0.527	0.181	Than chu Vin Xuong
+0.757	0.529	0.083	Tuong Qusn
+0.201	0.516	0.066	Thitn Hu
+0.283	0.515	0.074	Quan Pha
+0.758	0.518	0.066	Tie Thdn
+0.758	0.504	0.066	Benh pha
+0.199	0.478	0.045	23-32
+0.754	0.481	0.047	23-82
+0.201	0.465	0.033	Suy
+0.756	0.469	0.039	Thai
+0.201	0.445	0.080	PHy MAU
+0.285	0.445	0.075	T.MAO
+0.760	0.449	0.117	TAI BACH TUAT
+0.201	0.432	0.117	Talen Tubag hdm
+0.760	0.436	0.062	C.THAN
+0.203	0.421	0.062	Dia Kitp
+0.758	0.424	0.057	Dli Phu
+0.211	0.407	0.062	Jguyer Ein
+0.758	0.411	0.064	Tut Kitn
+0.211	0.397	0.045	ieu Hu
+0.762	0.399	0.051	Hon Cui
+0.203	0.382	0.055	HAm TA
+0.762	0.387	0.051	ThuThu
+0.201	0.370	0.070	Phuc Binh
+0.201	0.332	0.043	13-22
+0.758	0.335	0.045	83.92
+0.203	0.320	0.070	Dd Vuong
+0.762	0.325	0.047	Duong
+0.203	0.300	0.055	MENH
+0.296	0.299	0.064	C DAN
+0.396	0.300	0.074	IUYNH DE
+0.485	0.301	0.074	T.sU
+0.573	0.304	0.169	PHUTHE CTi AU）C.TI
+0.754	0.307	0.066	TUNG
+0.848	0.307	0.062	K. HOI
+0.203	0.286	0.123	Thal Duvag vupng
+0.396	0.290	0.088	/0 Khdicmieu
+0.591	0.287	0.132	ae Doag yumg（Lo
+0.758	0.294	0.117	Tittn Phi vmg
+0.201	0.275	0.099	Cy MGe mil
+0.386	0.275	0.119	Tbam Langmitu
+0.591	0.278	0.068	&Am mil
+0.758	0.280	0.078	Thitn Khdi
+0.203	0.262	0.060	Long THi
+0.386	0.263	0.064	Phd Toki
+0.575	0.265	0.070	Nien Gili
+0.651	0.269	0.080	Thien Tui
+0.760	0.269	0.064	co Thln
+0.201	0.250	0.057	Dui Hao
+0.386	0.251	0.078	Thien HInh
+0.575	0.253	0.070	Phi Litm
+0.639	0.254	0.080	HiThln
+0.760	0.257	0.062	Thitn H！
+0.199	0.238	0.060	Chl B6i
+0.388	0.238	0.068	Benh Phi
+0.581	0.241	0.127	Phurong Cac Tai Stl
+0.760	0.243	0.086	Thien Khong
+0.203	0.225	0.066	Qun Phi
+0.388	0.226	0.068	Thien Sar
+0.581	0.229	0.142	Thitn Tni Tang Mor
+0.758	0.232	0.064	Phl Litm
+0.388	0.213	0.074	Qukn Sbch
+0.575	0.216	0.076	Thieo Phic
+0.760	0.219	0.060	Kitp Str
+0.575	0.203	0.070	Giti Thdn
+0.760	0.207	0.058	Hbi KhI
+0.201	0.189	0.047	03-12
+0.201	0.174	0.074	Lam Oumn
+0.388	0.176	0.070	Quen Dei
+0.573	0.180	0.066	MBc DuE
+0.757	0.183	0.087	Tndng Sinh
+0.532	0.151	0.078	H. 165
+0.547	0.096	0.394	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI
+0.195	0.084	0.047	$16

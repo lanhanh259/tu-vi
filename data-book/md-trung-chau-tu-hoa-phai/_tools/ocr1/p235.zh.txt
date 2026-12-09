@@ -1,0 +1,33 @@
+0.271	0.920	0.520	（9） Vi tri cia cung thien di nam d gitka cung no boc va cung
+0.216	0.898	0.572	eit ach, la tugng trung cho cung vi giao Lru gitra "dai nga" cia hoin
+0.216	0.877	0.572	cainh ben ngosi, voi "tu nga" ben trong tam hon. Truing hop cung
+0.212	0.855	0.580	thitn di xuat hien H6a Ki, la chu ve trong va ngoai khd thong nhau：
+0.212	0.832	0.576	noi mot cach cu the, quan he giao Ie cia minh tao khong dupc t6t，
+0.212	0.812	0.372	long tu ton qud ning va "da mat qua mong"
+0.271	0.788	0.517	（10） Cung thien di cur d cung vi tst ach cia cung phu miu，
+0.212	0.767	0.580	truong hop c6 H6a Ki, tuic strc khoe cia song than co vain de, ma vin
+0.212	0.745	0.576	de nay se lim cho menh tao rat boi roi. Vi H6a Ki d cung thien di
+0.216	0.722	0.572	truc xung cung menh, do do, thuimg thuong trong dai van thir nhat
+0.216	0.702	0.569	menh tgo phai doi mit voi hoan canh bitn dong thay doi, mot trong
+0.212	0.678	0.576	song thin si co vin di vi sire khbe, lic niy khong nen thiy Thien
+0.208	0.657	0.513	Hinh, neu khong si co tang our bio hitu voi ting suat rit cao.
+0.271	0.612	0.520	Trong qus trinh luSn doin dai vjn vh lunu nien, syr bin hoa d
+0.223	0.590	0.554	ung thien di la difim quan sat kha quan trong. Bat luan dai vin ni
+0.223	0.572	0.558	ring diep voi cung thien di cta thien bin c6 sao H6a Kl，. do "duny
+0.216	0.545	0.572	xung ther （cung menh cia doi van cd Hoa Ki xung cung menh cia
+0.219	0.523	0.561	Iien bin Ia "dung xung ther）， nen trong dai vgn d6 se khitn cho vir
+0.219	0.502	0.561	rinh cia minh tgo trd nen xfu di. Ldic nay phai xem xet tinh tinh cid
+0.216	0.478	0.572	sno hoa, vi du nhu Thien Biong Hoa Ki. phin nhfeu la co lien quan
+0.212	0.455	0.580	voi tinh cam, tm tinhi; cin phai xem xet thim cung phu the va cung
+0.212	0.435	0.576	phie dirc cia dai vin de biet ro sur c; nhung cling khong dugc quen
+0.216	0.412	0.572	t6 hop sao d cung menh cia dai vin, cin cir vio d6 ds suy doin
+0.212	0.390	0.576	trang thai tim li cia menh tgo trong giai doan nay, va bitt duoc ho
+0.212	0.368	0.580	co luc tgo tac the nio. Nhumg phai thue hitn dhy di chc bude ki tren
+0.212	0.347	0.283	moi co the lubn menh chinh xic.
+0.271	0.302	0.349	4.5.8. H6a Ki ［nim sinh］ or cung n6 bjc
+0.219	0.215	0.234	wuong quan mit thict voi no.
+0.290	0.190	0.483	ioi chung, Hoa Ki d cung no bic la chi ve menh tgor
+0.230	0.168	0.543	iftu y bon be, cing rit xem trong ban be; nthung trai lai, nguoi n
+0.212	0.148	0.580	menh tao quan tam nhat co le caing lia ngubi lam cho mfnh tao dau
+0.216	0.098	0.030	26
+0.491	0.102	0.297	TRUNG CHAU TUYVI DAU SO-TO HOA PHAI

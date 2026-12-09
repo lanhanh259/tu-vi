@@ -1,0 +1,34 @@
+0.349	0.919	0.344	Thien Ding dic toa thi cung minh, ntu c6 tir sat tinh ding
+0.308	0.899	0.385	aung, thi trai lai, se co luc kich phit, nhumng dE di vio ta dao hosc tur
+0.305	0.875	0.387	tuing thien Iech, thich hop nihat lh theo su nghitp vin chuong, hoad
+0.308	0.855	0.385	kitin tiin bing nghe thujt Thitn Ding va Thai Am o cung Ti la roil
+0.305	0.833	0.305	vao dat thuoc thiy thi ngogi l, se khai sing su nghitp
+0.346	0.811	0.349	Thin DSng HGs Lix Ia sao phic tho, thich nhip cung phic
+0.308	0.790	0.387	din, cung uit ach, lh y tuyng: ting phic tho, co thE huing phurbc.
+0.305	0.769	0.208	cing co cong ning ghp nan hGa Lanh
+0.346	0.746	0.349	Thien Ding Hoa Lic o cung minh, cung thi bach, cung quan
+0.305	0.724	0.390	Ioc deu khong phai la diem cit, la y tuyng: khing ciu tieh, chi mu6n
+0.305	0.660	0.054	sdckhbe，
+0.346	0.636	0.351	Thien Ding Hba Quyin o cung quan Wc, c6 the ndm dei
+0.305	0.614	0.226	quyen vE phuong difn kinh sf tahi chinh
+0.344	0.591	0.351	Thien D6ng Hoe Khoa, chi vE phdc khi, nhip cung phiic dirs
+0.305	0.571	0.051	La rat tot，
+0.346	0.547	0.349	Thien D6ng Hoa Ki nhip cung mfnh, la y tuong: vat va, la
+0.305	0.527	0.390	mong khong dupe hudng phud, tie phai nd Iurc Lam vikc, nhumg
+0.303	0.503	0.292	Hien kitim duoe cing kiho thu xfp thu chi quin binh
+0.344	0.483	0.351	Thien Dong Hba Ki nhlp cung mfnh, lh ngubi lubi bllng，
+0.305	0.460	0.390	khong thich Jam vifs, di kifim duoc tifn clng l co phic ma khing
+0.305	0.438	0.292	hutng hon nia, co co hlicing khong biet ndmn bit.
+0.344	0.416	0.354	Thien Ding Hoa Ki nhip cung sht ach, la y tuong: co the
+0.305	0.394	0.387	nhitu benh Gau, vi "phidic tinh" ma Hoa Ki nin mit di nang Iuc gial
+0.305	0.374	0.282	nguy, cho nen Hic mnbc benh se h6i phuc khi chim
+0.346	0.350	0.346	Thien Ding Hoa Ki khong nen nhip cung phic dirc, lh y
+0.305	0.330	0.387	tugng: khong co phdc dE huong, gip tai ach cing khong co ning iut
+0.305	0.308	0.046	che hoa
+0.346	0.286	0.349	Thien Ding H6a Kj nhap cung quan ic, la y tuong: bin ba
+0.305	0.266	0.315	vat va, va khing co quy nhin tuong tro trong su nphitp.
+0.346	0.242	0.349	Thien Ding Hoa Ki nhip cung thi bach, iag tuong: thu nhip
+0.305	0.221	0.328	kem, tien kitim durgc khing di de chi dung trong gia dinh.
+0.344	0.200	0.351	Neu Thien DSng Hba Ki nhip chc cung huc thin, la g tuong：
+0.305	0.178	0.390	cung Iuc thin nay se wi phic, khing duge hubng thu. co the khong
+0.305	0.116	0.077	THIEN CO LIISs

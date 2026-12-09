@@ -1,0 +1,31 @@
+0.310	0.919	0.385	doi, jo tuing trong ling khing vuot ra khbi gidi han cia "chi toi"，co
+0.308	0.897	0.387	nang Iuc quin li, nthunng Igi khing chch nbo kifm sodt dupe hoin
+0.308	0.875	0.387	toan hanh vi cia ngubi phoi ngiu. Tham Lang oia "Ti Vi Thien
+0.308	0.855	0.387	Tuong" la nguoi giao du ring, rat co duyin voi nguoi khbc giGi, tinh
+0.308	0.832	0.385	tinh rat soi nos, pham vi hoat dong cing khd rong phuong phap giad
+0.308	0.813	0.387	te cua ho rat linh hoat va kheo leo, hon xa "Ti Vi Thien Tuong"：
+0.308	0.791	0.387	tinh doc lip, tai nang, va k5i tur duy di trube thori dai cia Tham Lang
+0.313	0.768	0.372	nuong thuong cung vuot quh suc tuong tugng cua "Tu Vi, Thie
+0.315	0.751	0.369	uromg". Ngubi phoi nghu Tham Lang df tinh me y loan, nhumg L
+0.305	0.727	0.390	kho "trit duiong ray'： trai lai ngubi -Tir Vi Thitn Tuing" rt de bi
+0.308	0.707	0.256	din du mi dinh mit bin thint （Xem hinh 13）
+0.382	0.598	0.021	ToN
+0.331	0.574	0.026	Ton
+0.472	0.562	0.059	eangDfn
+0.308	0.519	0.054	關，
+0.595	0.525	0.044	23
+0.667	0.530	0.023	TUAT
+0.390	0.463	0.038	ANTA
+0.579	0.456	0.062	"F3
+0.485	0.394	0.033	H.13
+0.349	0.348	0.346	Truong hop Tham Lang toa thi cung phu the d cung Thin
+0.305	0.328	0.390	hose Tust: Tham Lang o cung Thin hofe Tuat co tin sust li hon
+0.308	0.308	0.387	khong cao （day la thuin tiy liy Tham Lang dE luin, khing Iin cic
+0.310	0.285	0.382	100 khbc）. Vi cung minh Ba "Litm Trinh, Thitn Tuong" ， nen menh
+0.310	0.264	0.382	1o thuing hh ngubl c6 quan nifm cofi mo, hii huade, thich dia gion，
+0.308	0.242	0.387	c6 nhifu so thich va hing thi khse nhsu, gici lip kf hoach, hieu
+0.308	0.221	0.387	thdng va da nghi: la nguii thude logi danh mon chinih phai, lay so
+0.308	0.199	0.387	trwong chuyen mon dE to cho dimg o noi lam vifc. Ngubi phoil
+0.308	0.178	0.387	ngaiu Tham Lang cia ho thi khong thich kifu sing don difeu hay
+0.305	0.157	0.390	cing ngbs, xem trong tien bac nhung Lai khing gibi quan Hi tai chinh：
+0.305	0.113	0.023	176

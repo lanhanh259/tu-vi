@@ -1,0 +1,62 @@
+0.207	0.934	0.684	Neu b cung mieu vuomg, lai dugc cat hba, chi vE vit va ma
+0.121	0.912	0.272	giau co. （Xem hinh 172）
+0.123	0.870	0.078	THIEN DY
+0.287	0.867	0.111	TITATACH
+0.458	0.868	0.138	NGO TAI BACH
+0.657	0.869	0.037	MiI
+0.690	0.868	0.072	TUNO
+0.838	0.871	0.051	THAN
+0.121	0.856	0.133	Cw MAe binh （Ku）
+0.324	0.853	0.115	Lifa Trish bimh
+0.511	0.853	0.138	Tbita Luoeg numg
+0.704	0.858	0.105	Tble salmitu
+0.320	0.840	0.138	Thien Tobmg nmk
+0.511	0.841	0.086	KinhDuomg
+0.121	0.797	0.090	GIAOH（N
+0.263	0.795	0.041	THIN
+0.121	0.785	0.121	Tam Laeg mifu
+0.310	0.791	0.390	Sinh git Ti. ngay 4, thang 3. nam Dinh（Ti.
+0.694	0.798	0.088	TPHU THE
+0.844	0.797	0.041	DAI
+0.702	0.784	0.119	Thita Bbog hinh
+0.316	0.775	0.093	DAu. Sinu）
+0.115	0.725	0.099	SU NGHIEP
+0.261	0.725	0.043	MAO
+0.337	0.726	0.337	CyMBn Hoa Kichi ve vhtva, thl phi
+0.700	0.725	0.095	HUYNH DE
+0.840	0.726	0.047	TUAT
+0.115	0.711	0.142	Thsi Am hidm（1.Ac）
+0.702	0.711	0.103	Ve KhGicmiku
+0.113	0.700	0.074	Inh Tit
+0.113	0.652	0.111	BIEN TRACH
+0.261	0.650	0.043	DAN
+0.312	0.650	0.093	PHUCDUC
+0.462	0.649	0.123	SUU PHU MAU
+0.669	0.649	0.090	TI MENH
+0.850	0.651	0.037	HOI
+0.113	0.638	0.080	Teviml
+0.312	0.637	0.103	Thita Cer hdm
+0.513	0.637	0.097	Phd Qufa mik
+0.713	0.637	0.097	bdi Durong hd
+0.113	0.625	0.115	Tlha Pik midu
+0.710	0.626	0.056	Thitn Mi
+0.702	0.613	0.080	ThieaHinh
+0.454	0.569	0.088	H.172
+0.189	0.524	0.173	- Nguyen van：
+0.197	0.500	0.378	日月更须食煞會，男多奸盗女多淫.
+0.193	0.475	0.659	Nhft Nguyet canh tu tham sat hpi, nam da gian dgo niz da dam.
+0.187	0.450	0.156	- Dich nghia：
+0.189	0.426	0.704	Thai Duong Thai Am lai g4p"sao tham"， nam menh phan
+0.105	0.403	0.554	nhilu la trom cap, nir menh phan nhieu da dam.
+0.185	0.377	0.132	•Chi gii：
+0.189	0.354	0.704	"Tham sat' la chi cac sao dho hoa, chtr khong phai chi Tham
+0.103	0.328	0.072	Lang：
+0.185	0.280	0.175	-Nguyin vin：
+0.193	0.257	0.304	日月疫厄命富空，腰駝圆警，
+0.189	0.232	0.573	Nhat Nguyft tat ach menh cung khong. yeu da muced.
+0.185	0.206	0.158	• Dich nghia：
+0.187	0.184	0.706	Thai Durong, Thai Am d cung tst ach, cung menh g4p sao
+0.098	0.157	0.379	khdng chi vE lumg gu, mht mi.
+0.183	0.133	0.131	•Chi gid：
+0.187	0.111	0.707	Day Lh ndi trubng hop o cung tilt ach holc cung menh, gip
+0.097	0.082	0.259	Dia Khong, Din Klep.

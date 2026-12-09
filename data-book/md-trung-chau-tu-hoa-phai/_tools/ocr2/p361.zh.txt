@@ -1,0 +1,38 @@
+0.349	0.919	0.344	Ti Vi Diu S6 lay cung minh Lam chi dyo cia toin menh bin，
+0.308	0.899	0.385	ma cung minh la dai bieu bin thin cia "nga" （hirc minh tao）： con
+0.308	0.875	0.385	"tha cung" la dai bieu cho cac "sinih menh the khac, chi co the ty
+0.308	0.854	0.385	goc ds cia "nga"， tur duy cia 'ngi'， Ip truing cia "ngi" de luin
+0.308	0.833	0.385	doan ve ching. Cho nen cing chi co the ding phuong thdc so sinh
+0.308	0.811	0.385	va quy chitu ching voi cung minh dE huin gibi Xin cir mit vi du de
+0.310	0.791	0.379	huyet minh: Ngubi Ti Vi thi menh o cung TL cung huynh de la
+0.310	0.771	0.382	Thien Co， "Thitn Cor nay chi lh del danh t, lh "Thien Co" tuong
+0.308	0.746	0.385	Biap voi Ti Vi, so voi minh tao lh ngubi Tir Vi toa minbh, thi Lanh loi.
+0.308	0.726	0.385	co tri, nhifu suy nghi, nhifu sfu mafn, rhifu phifn nio, co khiu tai，
+0.308	0.704	0.382	phin img nhanh, hon menh to, nhung nfu so v6i nguoi khkc, van
+0.308	0.684	0.382	c6 the bi mang Ih ngu dinl Boi vi, rot cufe thi anh chi em cing c
+0.308	0.660	0.385	menh ban va cung menh cia riing ho, va trong cung menh cia ho co
+0.308	0.638	0.385	the khong phai lh Thien Co toa menh Day lh difu md ngubi nghien
+0.308	0.616	0.151	cinu Diu S6 cfn phai lunu g，
+0.349	0.596	0.344	Nhu da thuit, cung tai bach Ia cina ngo giao dich, chi cina ngo
+0.308	0.576	0.385	nay khong chil quan he dlin phuong thic kifi tifn, ding thoi con
+0.308	0.554	0.385	quan he diin cich doi nhin xir thE, va bifu hifn cia vife giao du voi
+0.308	0.530	0.385	nguoi khbc. Con bin nghis cia cung quan lfc la cung vi khi s6, lh chi
+0.308	0.508	0.385	tseu tinh thin vE ning Iuc va cing vife trong viie dim nhifm chirc
+0.308	0.485	0.385	vu. Liy chc sao cia cung tai bach de dinh vi logi cong vifc minh tao
+0.308	0.463	0.385	dang lam, via Lly chc sao cis cung quan Ic dE bltt durye ngubi ndy col
+0.308	0.441	0.385	the thaing chire nhanh hay khing, holc c6 chufie thi phi, giy roi loan
+0.308	0.418	0.072	hay khong-
+0.349	0.396	0.344	Tro Lai chi de Ti Vi toa mfnh o cung Ti，. ngubi c6 menh bin
+0.308	0.375	0.385	nhu viy. cung no bix cia ho lh Thli Am o the yfu, mat hao quang
+0.308	0.354	0.385	vo lune va bi dong: cing c6 the ndi trong sinh hoat cufc siing ho xem
+0.310	0.330	0.379	nguoi Ti Vi toa minh Lam truc chinih, trong tuong giao, ho kh6 trg
+0.310	0.310	0.380	gitp moe cich c thure chat, cho nin moi liy "Thii Am lec him" lim
+0.308	0.288	0.385	bitu trumg. Ca nhin lo ling Ti Vio cung Ti se bith thinh "c quan"
+0.308	0.264	0.385	（vua c6 doc）， nguyin nhin cing tai li do nay. Trong tinh huding nay.
+0.310	0.241	0.382	vi tri cia Ta Phu, Hinu Bat khs quan trong, Niu ching o cung Thin
+0.308	0.221	0.385	va cung Ngo, thi nguoi niy cing la "co quin'， can bin ching chiu
+0.308	0.199	0.385	nghe nghe ai khuyin bao, rok cufe se kh6 thinh nguoi gilu c6. Con
+0.310	0.177	0.382	Ta Phu, Hiru Bat o cung Ti thi the manh Nhifu sbch Tir Vi Dau St va
+0.310	0.157	0.382	che nha DSu S6 tien boil cho rang cung tam hop cia Tir Vi phai thaty
+0.310	0.113	0.077	THIEN COLUAN
+0.667	0.106	0.021	36

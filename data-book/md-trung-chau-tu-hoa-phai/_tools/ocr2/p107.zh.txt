@@ -1,0 +1,34 @@
+0.308	0.919	0.390	Vi biim sinh co tinih tich cupc va co ning iuc cim thu va suy dodn kha
+0.308	0.897	0.390	manh, cho nen co th rat noi tlng va co sirc anh huing voi nhieu
+0.308	0.875	0.315	nguoi, nhu sieu sao ca nhgc, dai su minh li, bac si tim li
+0.349	0.832	0.172	Ngudi tpa menh d cung Thim
+0.349	0.811	0.346	Cung Thin va cung Tuat trong minh bian Tir Vi Diu S5 duoc
+0.308	0.788	0.387	goi chung Ia "Thien La Dia Ving'，ding de tin thoi gian nghien cinu.
+0.308	0.766	0.387	Tinh chat cia ngubi toa minh o hal cung nly cing c6 mot s6i cho "ki
+0.308	0.746	0.390	di. khdo nghitm nghitm kike mot chut thi dly lh cung vi an menh
+0.308	0.722	0.387	cia nhing nguoi "thang thi Lim vua, shua thi Llm gilc,nhu che anh
+0.305	0.699	0.390	hing gian hing, dpi nhin vat, holc chc nhin vit tnuyEn ki trong Iich
+0.308	0.678	0.387	sir.. Thong thuing ngubl cung mfnh & Thin dfu co long tur ton rat
+0.308	0.657	0.387	manh, nhung cing de bith thinh mnfc cim tvy ti. Ket qud cia hai loal
+0.308	0.636	0.387	khi cao thiip va cham nhau lh sinh ra mdt loei ning lugng dic bift，
+0.305	0.614	0.392	cho nin ho c6 cli khi thf oal nghim khbng chiu khult phuc, ho clng
+0.308	0.594	0.390	co the thodt khoi nhing gbng cim trong vo hinh di tao thanh vet
+0.308	0.571	0.390	thuong trong cufe sting, trong tinh cim. Nhung mot khi thanh cong
+0.308	0.551	0.387	thi ho lh dai nhian vit, vi du rhur holng de, tng thding, tng gism
+0.308	0.527	0.390	dlkc, vitn truing, b trubng, hifu truing, tudng sodl, v.v... duong
+0.305	0.507	0.338	nhien cing co thE thinh dai ca, Lho dai trong gidi xa hoi den.
+0.349	0.465	0.156	Nguoi toa menh o cung Ti
+0.349	0.441	0.349	Ngubi toa menh o cung niy thuing, khs Lao tim, nhumg khing
+0.305	0.421	0.390	thubc loai lao luc, vE ch tinh lh ngubi thing thin, cof mo va thong
+0.305	0.399	0.390	minh, co ning huc phin tich rit nfk, co ktin giai dfe dbo, nhumng cing
+0.308	0.377	0.387	thubng thaty co mit s6 nguti cs cich sury nghi khong thosng, wa t
+0.305	0.355	0.390	trbi minh vio nhimg sp vife khong the gili quyet durpc. Ngubi cung
+0.308	0.333	0.387	minh o Ti khing cich ndo ngbi yin doi o nhi hodc yen phin 6 que
+0.305	0.311	0.390	cha dat s6, netu khong diri di not kkc o, thi cing vi cong vife ma phai
+0.308	0.288	0.385	bon ba. VE nghe nghitp, thuring thly ho lh vin dong vitn, cfiu thil.
+0.305	0.268	0.390	sieu sao the thao, c6 vin xinghitp,nihin vitn dieu tra, nhin vin quin
+0.308	0.246	0.387	canh, v.v... Thong thuing, ngubi cung minh o Ti cing co the thanh la
+0.308	0.226	0.228	churyin vien tham muu, phu th trgng yfu
+0.349	0.182	0.167	Nguoi tpa menh o cung Ngg：
+0.346	0.162	0.346	Thong thuong, minh o cung vinay, vE ca tinih la kha tich cpc，
+0.667	0.111	0.023	207

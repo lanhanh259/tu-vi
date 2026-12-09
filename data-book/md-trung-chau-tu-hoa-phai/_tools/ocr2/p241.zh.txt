@@ -1,0 +1,37 @@
+0.310	0.919	0.382	khing Lam duoi voi" cia "Tir Vi, Pha Quin"， duyen voi nguoi khac
+0.310	0.897	0.385	giot cuc tot cia "Tir Vi, Tham Lang, v.v...lh titm ning cia menh
+0.310	0.875	0.382	tao ma khong nhifu nguii bitt）. Cac sao cia cung tit ach ain kin，
+0.310	0.854	0.382	trong menh bian, vi vay Nic khing dure kich thich hoje khoi ding
+0.310	0.833	0.382	thi ching se khong xust hitn trong sinh hoat thuing ngay. Cho nen，
+0.310	0.811	0.385	trwing hop c6 H6a LAc, H6a QuyEn, Hoa Khoa, hay H6a Ki nhip
+0.310	0.790	0.374	cung tit Ach, lh difm bso nhing gi bi cait chira trong no se bec phit.
+0.351	0.768	0.341	Vi du nhu, cung mfnh c6 "Litm Trinh, Tham Lang"， tuy）
+0.310	0.747	0.382	menh tao c6 bifu hitn bE ngoii anh tuiin bit phim. d5i voi ban gii ro
+0.310	0.726	0.385	ring lh trin diy tinh ning y dim, quan holi v6 han, nhumng Iei co
+0.310	0.705	0.385	bieu hifn khith cho ngubi ta phii tron tron con mnit, do kde do
+0.310	0.682	0.385	cubi. Neu khong kinh qua sy "khai phat tiem ning" thi kho ma l6 ro
+0.310	0.660	0.385	ra, day cing Ih noi, mfnh tpo d0i vol nhjn thic tinh chm, phuong
+0.310	0.638	0.385	thuirc bifu dat va chm thu dfu khbc voi thii d6 thuing thiyl H6a Loc
+0.308	0.618	0.387	Ih bifu trung "tinh va duc'， nfu phi nhap cung tit ach, thi phuong
+0.310	0.596	0.382	thire bifu dat tinh cim cia menh tao giling nhu sol day cung k6o
+0.308	0.571	0.385	cing. nhung nguoi ngoli chm thiy ho cimg do, khing biet menh too
+0.308	0.552	0.233	co nham dich ma "buong tin" hay khong！
+0.349	0.529	0.346	Lay cung mnfnh la s5"1"， diim nghich din "6' la cung tit achu
+0.308	0.508	0.387	chc dai su Ti H6a phli goi diy lh nguyen I "Nhat luc cfng tbng".
+0.308	0.487	0.387	Cung minh cing giding nhe phin ndi trin mlt bifn cia ting nai
+0.308	0.463	0.333	bding con cung tat ach lh phin chim dudi bifn cia nai bang，
+0.346	0.441	0.346	Liy moi quan he giira cung tai bach va cung dien trach iam vil
+0.310	0.423	0.382	du, neu lay cung tai bach lim s5 "1"， dtm nghich den "6" lh cung
+0.308	0.401	0.385	dien trach. Cung thi bach li chuyin vE kitin tien, con cung dien trach
+0.308	0.377	0.385	Ih kho tai vat, cing tic la nhi cira va nhing vit so hiru trong nhi，
+0.308	0.355	0.385	bao gim d5 difn gia dung gia cu ving bec tur trang, so qusin va mai
+0.308	0.333	0.326	quan he doi dai kh6 noi r6 ra giia nhimg ngubi trong nha.
+0.346	0.311	0.346	MuGin bitt mot ngubi thu nhip nhitu it trong mit nim, dieu
+0.308	0.288	0.385	nay khong kho nhung moin bitt tfng gis tri bat dong sin va tal stn
+0.308	0.268	0.385	trong nha cia mot ngubri, nhat dinh la khi phic tap, mnd ciing khd
+0.305	0.246	0.387	cinh ra dugc, vi thing thuing ngubf ta cing khing mubn cho ngudl
+0.305	0.224	0.387	khac biet tinh trang tai sin va tai chinh cia minih. Day ta moi quan be
+0.308	0.200	0.385	so sinh gira cung tai bach va cung dien trach, dit trin nin tang quan
+0.305	0.178	0.390	niim nay, ching ta quay lai tim hieu mnoi quan he so sanh gitra cung
+0.308	0.158	0.385	menh va cung tat ach, thi ci thf hifu mit cich siu sac vain de khing
+0.667	0.108	0.021	247

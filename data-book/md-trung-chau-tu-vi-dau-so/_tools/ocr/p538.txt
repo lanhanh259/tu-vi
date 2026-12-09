@@ -1,0 +1,57 @@
+0.138	0.940	0.103	ĐIỆN TRẠCH
+0.265	0.939	0.140	K TỊ SỰ NGHIỆP
+0.423	0.940	0.154	C NHOIAO HỮU
+0.610	0.940	0.140	T MÙI | THIÊN DI
+0.140	0.927	0.113	Thiên Đồng miếu
+0.497	0.928	0.138	Thái Dương bình (Ki)
+0.673	0.927	0.109	Tham Lang binh
+0.318	0.914	0.111	Thiên Phù vượng
+0.497	0.916	0.090	Thái Ảm bình
+0.318	0.903	0.148	Va Khúc vượng (Khoa)
+0.318	0.880	0.066	Vân Khúc
+0.139	0.861	0.084	PHÚC ĐỨC
+0.240	0.858	0.394	M THIN Sinh giờ Dần, ngày 7, tháng 3, nãm Giáp Dần
+0.674	0.861	0.076	TẠT ÁCH
+0.788	0.860	0.056	Q DAU
+0.138	0.848	0.166	Phá Quần vượng (Quyền)
+0.676	0.847	0.109	Thiên Ca vượng
+0.676	0.837	0.092	Cy Môn miều
+0.138	0.781	0.078	PHỤ MÂU
+0.246	0.781	0.066	Đ. MÃO
+0.676	0.781	0.172	TÀI BẠCH G. TUAT
+0.137	0.767	0.084	Kinh Dương
+0.676	0.769	0.080	Từ Vì nhàn
+0.138	0.757	0.066	Hòa Tinh
+0.676	0.756	0.127	Thiên Tưởng nhân
+0.140	0.700	0.053	MỆNH
+0.250	0.701	0.062	B. DÂN
+0.318	0.701	0.087	HUYNH ĐẸ
+0.431	0.702	0.142	Đ SỮU PHU THẺ
+0.628	0.700	0.037	в Ті
+0.677	0.702	0.060	TỬ NỮ
+0.138	0.688	0.154	Liêm Trinh miếu (Lộc)
+0.320	0.688	0.041	Đa La
+0.501	0.688	0.099	Thất Sát vượng
+0.677	0.695	0.169	Từm Lượng hàm Á HƠI
+0.140	0.676	0.057	Lộc Tôn
+0.318	0.677	0.076	Thiên Khỏi
+0.487	0.640	0.095	TI DÀu QuAn
+0.454	0.614	0.080	H. 184
+0.207	0.573	0.160	- Nguyên văn:
+0.214	0.552	0.234	* J ia+PE, B ta T.t.
+0.211	0.530	0.474	Liêm Trinh ngộ Dương Đà, nùng huyêt bất miễn.
+0.205	0.507	0.146	- Dịch nghĩa:
+0.211	0.485	0.641	Liêm Trinh gặp Kình Dương, Đà La, chủ về khó tránh bệnh
+0.135	0.463	0.161	tật có máu mủ.
+0.207	0.438	0.119	- Chú giải:
+0.211	0.417	0.413	Liêm Trinh Hóa Kị là tai nạn chảy máu.
+0.207	0.372	0.161	- Nguyên văn:
+0.211	0.350	0.257	# d i*ret, a i ikois.
+0.209	0.329	0.429	Liêm Trinh phùng Vũ Phá, tổ nghiệp tất phá.
+0.207	0.307	0.149	- Dịch nghĩa:
+0.209	0.284	0.643	Liêm Trinh gặp Vũ Khúc, Phá Quân, chủ về ắt sẽ phá tố
+0.136	0.260	0.086	nghiệp.
+0.207	0.240	0.123	- Chú giải:
+0.209	0.218	0.485	Vũ Khúc Hóa Kị thì đúng. (Xem hình 185, 186)
+0.138	0.118	0.230	CHÂM THIÊN GIÁM BÌ CÁP
+0.797	0.116	0.041	541

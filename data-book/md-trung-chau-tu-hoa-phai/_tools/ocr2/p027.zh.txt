@@ -1,0 +1,31 @@
+0.346	0.919	0.349	Cung tat ach la t6 chat co the cia menh tao, 16 chat col
+0.305	0.897	0.300	the chiu anh huong di truyen cua cung phu mau.
+0.344	0.877	0.349	Hai cung doi nhau cing tuyen co quan he kha mit thiet，
+0.313	0.855	0.377	o the chieu ung nhau, anh huong lan nhau. rang buoc lar
+0.310	0.833	0.377	ihau.ctem cne an nhau. nhu ainn von bong. 5an cung :non：
+0.305	0.811	0.387	tot, ma doi cung tot. co the duoc bo cuu. Neu ban cung va doi
+0.308	0.744	0.092	xay ra hung su
+0.346	0.724	0.349	Bin cung va doi cung co the la quan he nhan qua cua
+0.305	0.702	0.390	nhau, vi du nhu cung ti ni khong tot se co lien quan den vin
+0.308	0.680	0.387	de difn trach, con cung difn trach khbng tot thi se co anh
+0.305	0.660	0.390	huong xliu din con chau. Cho nen ngubi c6 cung tir ni khong
+0.305	0.638	0.390	sot, nen sia doi phong thiy cia nha o va cia mo s6 de cai
+0.313	0.616	0.369	nien. Cung phu mau khong tot se tao thanh di truyen khor
+0.313	0.598	0.372	ocen co the cua menh tao: neu cune tt acn :none tot thd
+0.305	0.574	0.390	sinh benh, Iam cho cha me lo Ling, hao tai. Cung tai bach
+0.308	0.554	0.387	khong tot thi khong co tifn bec df huong thu, tinh th.an se khGl
+0.305	0.530	0.390	nio: neu cung phic dic khong t6e thi ngu6n tien tal it, anh
+0.305	0.510	0.387	hubng den mirc thu nhip tifn bac. Cho nen lic xem ban cung，
+0.308	0.488	0.210	cin phai chi y xem them doi cung.
+0.351	0.468	0.344	Y nghia-cha yfu vh tic dung cia moi mot tuytn cung
+0.305	0.446	0.054	nhu Sau
+0.346	0.404	0.136	（1） Tuyen "menh dir：
+0.344	0.380	0.351	La tuyin sinh minh, tuyen hogt dong: phin nhieu co
+0.305	0.359	0.390	Iien quan din hinh tuong vi hogt ding cis ban than. Cung
+0.305	0.338	0.367	menh la "t"， cung thien di bifu thij hoin canh ben ngoai cia "ta"，
+0.346	0.295	0.146	（2） Tuyen “huynh no"：
+0.344	0.273	0.349	La tuyen thanh tvu, tuyEn tieu xal, tuyen tro luc, tuyEn
+0.305	0.253	0.390	tinh cim; phan nhieu c6 lien quan dEn tinh hinh tro luc va tinh
+0.305	0.231	0.279	huong tieu xai chi xuat: la ti hai giai huyrh de
+0.346	0.185	0.146	（3） Tuyen "phu guan”：
+0.349	0.165	0.346	Lia tuyin su nghitp, tuytn yeu duong, tuyen hon nhan.

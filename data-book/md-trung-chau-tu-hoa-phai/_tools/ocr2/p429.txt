@@ -1,0 +1,36 @@
+0.349	0.921	0.062	Hình thái:
+0.346	0.899	0.351	(1) Khuôn mặt trái xoan hoặc hơi vuông, thể thái văn nhã, bẽ|
+0.305	0.875	0.128	ngoài thấy trong sạch.
+0.344	0.855	0.351	(2) Đại biểu cho bộ vị cơ thể là da, gan, thận, hệ sinh dục của
+0.308	0.832	0.046	phụ nữ.
+0.346	0.811	0.072	Vị trí địa li:
+0.346	0.790	0.351	Nước chỗ trùng, ruộng vườn, nhà trọ, khách sạn, phòng ăn
+0.305	0.768	0.226	sang trọng, miếu, chung quanh biệt thự.
+0.346	0.746	0.123	Kiến lập quan niệm:
+0.351	0.726	0.338	Thái Am là mặt trăng, nên trong mệnh bằn Từ Vi Đầu Số, giò
+0.313	0.705	0.377	lễ tính độ sáng của Thái Ảm, từ cung Sứu đến cung Mùi là cung
+0.305	0.682	0.390	hãm, không sáng, vì ban ngày không thấy mặt trăng (nhờ điêu này
+0.308	0.662	0.228	để phân biệt độ mạnh yếu của Thái Âm).
+0.349	0.638	0.346	Anh sáng của Thái Âm là phân xạ từ ánh sáng của Thái
+0.308	0.616	0.387	Dương, do đó có thế biết Thái Âm có tỉnh bị động. Thái Ảm là chủ
+0.308	0.596	0.387	điên trạch, hóa khí làm "phú", là loại "thi" tích tiểu thành đa, chỏ
+0.305	0.572	0.387	không phải là hoạnh tài "giàu trong một đêm". Nam mệnh Thái Am,
+0.308	0.551	0.385	cử chỉ động tác trông như phải nữ, lúc lạc hãm mất sáng thì càng rõ
+0.308	0.530	0.385	rệt, nhưng rất có duyên với nữ giới. Nữ mệnh Thái Âm lạc hăm, dủ
+0.308	0.507	0.387	có nam giới ngó ý, cũng không đảm bộc bạch, trông có vé không cỏi
+0.305	0.487	0.387	mở về tinh cảm. Bất luận nam mệnh hay nữ mệnh, lúc trăng sáng. ý
+0.305	0.463	0.387	tượng là vui vẻ, hạnh phúc, thông minh, độ lượng, nhẫn nại, thích
+0.305	0.441	0.387	hưởng thụ, chủ trọng ăn mặc, có đuyên với người chung quanh,
+0.308	0.421	0.385	cũng rất có duyên với người khác giới, có thiên phú về phương diện
+0.308	0.399	0.385	nghệ thuật, có phong thái văn nhã, thích bâu không khí lãng mạn,
+0.305	0.377	0.387	hơi thân kinh chất (tuy khoáng đạt, lạc quan, nhưng nội tâm vẫn có
+0.308	0.355	0.385	phương diện kín đáo, vì Thái Âm cũng có chỗ không được ánh
+0.308	0.330	0.138	đương quang chiếu tới).
+0.349	0.291	0.141	4.8.2. Thái Âm tinh giải
+0.349	0.246	0.344	Người có Thái Ăm thủ mệnh sinh vào ban đêm thì cát lợi hơn
+0.308	0.222	0.385	người sinh vào ban ngày. Ngoài ra, người sinh vảo thượng huyền thì
+0.308	0.200	0.387	ưu hơn sinh vào hạ huyên. Trong Từ Vì Đấu Số, Thái Dương chú vẽ
+0.308	0.180	0.385	"quý", còn Thái Âm thì chủ vẽ "phú". Vị Thái Âm có ý tượng "thu
+0.308	0.160	0.385	vào", "thu chứa", do đó, người có Thái Âm thủ mịnh khá hàm súc.
+0.308	0.114	0.077	THIÊN CƠ LUẬN
+0.667	0.106	0.023	429

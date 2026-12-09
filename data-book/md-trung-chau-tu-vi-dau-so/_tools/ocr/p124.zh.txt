@@ -1,0 +1,41 @@
+0.133	0.936	0.721	Phu, Hiru Bat, Thien Khoi, Thien Viet, Vin Xuong. Van Khic, Tam
+0.133	0.914	0.723	Thai, Bat Toa, An Quang. Thien Quy hoi chieu. Neu khong dugc
+0.133	0.890	0.725	tam quan dimg chau, ma con gip hir sat, hoic sat tinh nhieu ma cat
+0.131	0.866	0.725	tinh it, thi chi ve phat len mot cach nhanh chong, roi suy sup cing
+0.131	0.845	0.727	rat nhanh chong, phi quy khong dugc lau. Neu cat tinh nhieu sat
+0.129	0.821	0.368	tinh it, thi chi ve tam cao khi ngao.
+0.211	0.799	0.645	Thai Duong ngoai viec ki tir sat Hoa Tinh, Linh Tinh, Kinh
+0.131	0.777	0.652	Duong, Da La, con rat ghet Cu Mon. Vi Cu Mon la "am tinh”
+0.772	0.776	0.086	'，co the
+0.129	0.753	0.729	che anh sang cua Thai Duong. No cing khong ua ban than Hoa Ki，
+0.129	0.730	0.177	se bat lgi ve mat.
+0.211	0.709	0.645	Thai Duong lac ham d bon cung Tuat, Hoi, Ti, Siru. O cung
+0.129	0.686	0.729	Tuat, chi ve mat co tat loan thi, loa mat; d cung Hoi la cach cuc
+0.129	0.662	0.268	"Nhat Nguyet phan boi"
+0.384	0.662	0.472	"， neu hoi cac sao Loc Ton, Hoa L6c, Thien
+0.131	0.639	0.329	Ma, thi goi la "Loc Ma giao tri "
+0.452	0.638	0.351	， thi trai lai, se vira phu vira quy.
+0.209	0.618	0.647	Thai Duong nhap Mo d hai cung Mao, Ngo. O cung Mao la
+0.127	0.595	0.729	"mat troi moc d phuong dong"， chi ve nguoi co tinh chat nam
+0.129	0.572	0.727	quyEn; d cung Ngo la "Nhat le Trung Thien" （mat troi chbi lpi gitra
+0.129	0.548	0.727	troi）， quyEn loc tuy trong, nhumg anh sang cia Thai Duong qua
+0.129	0.526	0.450	manh liet, nen cing dE mac benh tat d mit.
+0.203	0.503	0.655	O nam menh, Thai Duong la cha, la con trai; O nir menh, Thai
+0.129	0.480	0.727	Duong la cha, la chong, via la con trai. Pham Thai Duong & cung
+0.129	0.458	0.727	menh, nbi chung, hoi c6 tinh chait hinh khac doi voi phai nam trong
+0.127	0.435	0.729	Iuc than. Mirc do hinh khac tiy theo cung vi, va cac sao cat hung
+0.129	0.411	0.273	dong cung hay hoi chieu..
+0.209	0.388	0.649	Thai Duong o cung Ngo, anh sang cua mat troi manh liet，
+0.129	0.367	0.727	cho nen mirc do hinh khac doi voi phai nam trong Iuc than, thong
+0.129	0.343	0.398	thuong cing lon hon o cac cung khac.
+0.205	0.320	0.651	Ngoai ra, pham Thai Duong d cung menh, nen la nguoi sinh
+0.129	0.297	0.727	Vao ban ngay, khong nen la nguoi sinh vao ban dem. Nguoi sinh vao
+0.129	0.275	0.727	ban dem ma d cung ham, di khong hoi cac sao hinh sat, mirc d6 hinh
+0.129	0.254	0.729	khac phai nam trong Iuc than van Ion. Neu ngudi sinh vao ban ngay，
+0.129	0.229	0.366	thong thuong mic do se giam nhe.
+0.205	0.207	0.653	Thai Duong chieu khap van vat, cho nen chi vE khang khai，
+0.129	0.184	0.727	hiEn tir, rong lurong. Nhung neu d cung ham thi de thanh mau me
+0.131	0.161	0.725	ma khong co thuc chat. Nir menh Thai Duong, chi va co chi huong
+0.131	0.139	0.725	cia dan 6ng, hith thuc ma co chi kien, ve phurong dien tinh cam
+0.131	0.094	0.037	128
+0.460	0.094	0.398	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI

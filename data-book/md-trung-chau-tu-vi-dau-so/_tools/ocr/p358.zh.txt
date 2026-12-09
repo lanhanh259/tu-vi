@@ -1,0 +1,36 @@
+0.129	0.936	0.727	chinh gidi, co the dua vao nghe chuyen mon de phat trien. Cap Long
+0.131	0.914	0.441	Tri, Phuong Cac, Thien Tai thi cang co lgi.
+0.209	0.891	0.647	Thien Turong co tir sat tinh hoi chieu, chu ve su nghiep gip
+0.131	0.869	0.727	nhieu tinh huong roi boi, di dang d trong thuan canh cing co lucg5
+0.131	0.846	0.727	bi tro ngai; neu gip them cac sao hinh, ki, hao, chi ve lam viec trong
+0.131	0.824	0.725	chinh gioi se co nguy co bi bai chic, trong thuomng trurong thi bi pha
+0.131	0.801	0.663	tan, that bai, hoac tham chi ngimg kinh doanh, vo no, sip tiem.
+0.209	0.757	0.191	（12 Thien Lurong
+0.209	0.733	0.647	Thien Luong thu cung su nghiep, truong hop doc toa a cung
+0.131	0.711	0.729	Ngo la cach cuc lom nhat, khong gip cac sao sat, ki, dugc Thien Khoi，
+0.131	0.689	0.725	Thien Viet, Van Xurong, Van Khic, Ta Phu, Hiru Bat, Hba Loc, Hoa
+0.131	0.666	0.727	Quyen, Hoa Khoa, Loc Ton vay chieu hoac dong d6, chi ve theo
+0.131	0.643	0.725	nganh kinh doanh buon ban hay lam viec trong chinh gidi deu la
+0.131	0.621	0.201	nhan vat lanh dao.
+0.209	0.598	0.647	Thien Lurong hoi Loc Ton, Thien Ma, dai lgi lam an kinh
+0.131	0.576	0.725	doanh, chi vE dugc ngudi ngoai qudc （hoac nguoi d noi khac） tin
+0.131	0.554	0.078	nhiem.
+0.209	0.531	0.647	Thien Luong co Thai Duong d6ng do, chi vE nho tai nghe ma
+0.131	0.507	0.727	noi tieng gip Loc Ton, Thien Ma, thi ten tuoi truyen ra nudc ngoai；
+0.131	0.484	0.659	gap sat tinh thi thich hop lam cong viec co tinh phuc vu xa hoi.
+0.209	0.462	0.647	Thien Lurong thi cung sy nghiep, thong thuing nen dam
+0.131	0.440	0.723	nhiem cac chirc vi giam sat, cing co the lam chuyen vien vE may
+0.131	0.417	0.723	tinh, kiem toan, thiet ke, v.v.. NEu co Thien Dong hoi chieu, la nhan
+0.129	0.395	0.530	tai tham muru, co van, hoic lam cong tac ke hoach.
+0.209	0.373	0.647	Thien Luomg thi cung su nghiep. gap cac sao sat, hinh, co the
+0.131	0.350	0.725	theo nganh yi neu gip nhieu sat tinh, lai gap them Dia Khong, Dia
+0.131	0.329	0.723	Kiep, Thien Hinh, Dai Hao, thi nen lam nhimg cong vifc co tinh
+0.131	0.306	0.723	nguy him, neu khong dE sinh tai hoa, hoic pham phap ma dan den
+0.131	0.284	0.169	pha tan hao tai.
+0.207	0.260	0.647	Thien Luong & cung Ti, phain nhifu lam nhimg nghe nghiep
+0.131	0.238	0.093	dac biet.
+0.205	0.194	0.144	（13） That Sat
+0.207	0.171	0.647	That Sat thi cung su nghifp, thich hop theo nganh cong
+0.129	0.149	0.723	nghiep, nen lay sirc ngudi lam nguon vBn la chinh, tuyet dsi khing
+0.131	0.105	0.234	KHAM THIEN GIAM BI CAP
+0.801	0.098	0.041	301

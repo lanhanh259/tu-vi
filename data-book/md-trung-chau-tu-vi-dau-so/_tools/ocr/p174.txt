@@ -1,0 +1,37 @@
+0.136	0.935	0.719	tựu; nhưng nếu có các sao sát, kị trùng trùng, thì tình huống thay đổi
+0.133	0.914	0.189	vẫn không như ý.
+0.209	0.868	0.446	- Thiên Cơ độc tọa ở hai cung Tị hoặc Hợi
+0.211	0.846	0.643	Thiên Cơ ở cung Tị hay cung Hợi đều độc tọa. Nhưng khi ở
+0.136	0.824	0.719	cung Ti, Thái Âm của đối cung nhập miếu; khi ở cung Hợi, Thái Âm
+0.136	0.800	0.719	của đối cung bị lạc hăm, cho nên tinh chất của cung Tị tốt hon nhiều
+0.136	0.778	0.177	so với cung Hợi.
+0.214	0.757	0.641	Thiên Cơ đối chiếu với Thái Âm, bị ánh hưởng của Thái Ám
+0.136	0.733	0.717	rất mạnh. Vì vậy, bất kế nam nữ, đều có biểu hiện quan tâm chăm
+0.136	0.711	0.719	sóc và dịu dàng đối với người khác giới, trong đời có nhiều tình cản.
+0.135	0.689	0.719	Nhất là nữ mệnh, rất dễ náy sinh tình cảm với người khác giới. Nêu
+0.135	0.668	0.721	Thiên Cơ Hóa Kị hoặc Thái Âm Hóa Kị, càng dễ xảy ra tình yêu
+0.136	0.645	0.719	không bình thường; nhưng họ lại cho rằng vết thương tình cảm là ki
+0.136	0.621	0.435	niệm đẹp, do đó hay đùa giỡn với ái tinh.
+0.213	0.599	0.641	Thiên Cơ và Thái Âm đối nhau, lại gặp Kinh Dương, là phụ
+0.136	0.576	0.532	nữ xinh đẹp kiêu kì, càng hấp dẫn người khác giới.
+0.214	0.555	0.643	Thiên Cơ Hóa Lộc, thì Thái Âm ắt sẽ Hóa Kị. Nếu Thiên Cơ ở
+0.136	0.530	0.721	cung Tị thì Thái Âm không sợ Hóa Kị, trái lại còn lợi về biến động
+0.136	0.508	0.721	thay đổi. Nếu Thiên Cơ ở cung Hợi thì Thái Âm không nên Hóa Ki,
+0.136	0.485	0.378	biến động thay đổi chưa chắc có lợi.
+0.214	0.462	0.643	Thiên Cơ Hóa Quyền sẽ làm tăng tính chủ động khi có biến
+0.135	0.440	0.719	động thay đồi. Nếu Thiên Cơ Hóa Khoa, thì Thái Âm ắt sẽ Hóa Lộc,
+0.136	0.416	0.721	lợi về biến động thay đổi, tiền bạc và danh dự đều tăng, nhưng tất
+0.138	0.393	0.528	nhiên phải gian khố làm việc rồi mới có thu hoạch.
+0.213	0.371	0.641	Thiên Cơ ở hai cung Tị hoặc Hợi, không nên gặp các sao sát,
+0.136	0.350	0.721	kị, chủ về học nhiều mà không thành, còn dễ đánh mất cơ hội. Thế là
+0.135	0.326	0.717	cuộc đời khó tránh phiêu bạt, bụng đây lời oán trách, có lúc mượn
+0.135	0.304	0.721	rượu giải sầu, đến lúc nào đó nhiều khi phải phải dùng kế mọn để
+0.136	0.284	0.717	làm vốn mưu sinh. Cho nên cổ nhân nói "Thiên Cơ, Thái Âm" gặp
+0.135	0.259	0.717	nhau ở Tị Hợi, là người thích uống rượu, rời xa quê hương, rất gian
+0.137	0.239	0.717	xào." (*** E*i*******. Thiên Cơ Thái Âm Tị Hợi
+0.135	0.213	0.717	phùng, hiếu ấm li tông gian giảo trọng.) Phép xu cát tị hung là nên tinh
+0.138	0.189	0.312	thông một nghế để mưu sinh.
+0.215	0.169	0.639	Nữ mệnh gặp kết cấu tinh hệ kiểu này, cần phải chú ý chuyện
+0.138	0.145	0.162	tình ái nam nữ.
+0.138	0.102	0.230	KHÂM THIÊN GIÁM BÍ CẤP
+0.803	0.099	0.041	177

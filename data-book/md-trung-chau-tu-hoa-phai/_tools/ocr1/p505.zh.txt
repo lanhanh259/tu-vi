@@ -1,0 +1,35 @@
+0.216	0.920	0.572	dong thai cung phu the ty H6a Ki thi khong lien quan gi den chuyen
+0.216	0.897	0.572	gia the cia nguoi phoi ngau tot hay xiu, ma la co y vi "lay nguoi
+0.216	0.877	0.572	chang ra gi la de cai nhau"， cho nen c6 nhan noi day la "mac no
+0.216	0.853	0.357	nhau"， duong nhu ciing la mot thir triet li？
+0.275	0.833	0.513	（6） Di cung phu the ty Hoa Ki cing khong duoe doin se li
+0.216	0.810	0.550	hon, ma con phai xem xet cac sao 6 cung phic dirc moi djnh dugc
+0.275	0.788	0.513	（7） Tinh hinh cung phu the ty Hoa Ki, la co dm thi tinh trang
+0.216	0.767	0.572	gin nhau thi it ma xa nhau thi nhieu, nhumg tha thuong cach xa
+0.216	0.745	0.572	nhau con hon Ih co duyen moi. Nhumg nfu day la do hai ben thi co
+0.216	0.723	0.572	the' se co loi cam than u ofn "tha co duyen mdi con hon thuong hay
+0.216	0.702	0.130	cach xa nhau"！
+0.271	0.678	0.513	（8） Lic cung phu the tu Hoa Ki se tac ding diin doi cung la
+0.216	0.657	0.572	cung quan I0c, la g tirong: menh tao vi va chibng bit hoa ma anh
+0.216	0.635	0.361	huong diin hing tam va tfen do su nghiep.
+0.268	0.613	0.520	（9） Di xung kich hudng cung quan I0c, lh y tuong: lGc binh
+0.216	0.592	0.572	thuing tren cuonig vi cong viec, menh tao thubng co cam gidc lo ling
+0.216	0.572	0.175	vt tcomg laf eien dio.
+0.279	0.527	0.216	6.4.4.Cung tir nfr tur hoa
+0.271	0.483	0.517	Lic tam sinh Ii cia mot nguoi di phat trien dhy dd, ho se
+0.219	0.462	0.569	mudn ket glao bon khhc gidii men rrou cia duc vong dat do chin
+0.219	0.438	0.569	mui la hoan thinh o trong cung tit ach: di co y niem thi hanh dong
+0.219	0.418	0.569	se thay d5i, chch bifu hifn ching hoin toln c6 the tim thay trong
+0.216	0.395	0.572	cung tii bach （durong nhitn, chc sao d cung phic dirc la bin bo tham
+0.219	0.373	0.569	muui aia cung shi bach）， cach giao du vGi ban khic gioi lh do cdc sao
+0.216	0.352	0.572	d cung tai bach bidu thi. Xin cho quen, huyin nghia cia cung tai bach
+0.219	0.330	0.569	Ia cira ngo giao dich va giao du voi tha nhan. Tir cho giao du, quen
+0.219	0.308	0.569	bift nhau, cho den Jic thanh ban be trai ghi, la bubc vio pham vi
+0.219	0.287	0.565	chirc nang cia cung tir nir. Trong d6 co hai cau chuyen yeu duong，
+0.219	0.265	0.569	mot la gino cam ve mat tinh thian, hai la xay ra moi quan he nhuc the
+0.219	0.242	0.569	thaini mat, ca hai truing hop hoan toin do tinh chait cia cic sao o
+0.219	0.222	0.569	cung tir nir quytt dinh. Lic tinh yeu den mirc di chin chan, ket
+0.219	0.198	0.565	thanh vo chiong, la bude vao pham vi chic ning cia cung phu the.
+0.219	0.175	0.569	Xuat phat tir cung tat ach di thuan theo chitu kim ding hio, trude
+0.219	0.153	0.565	tien la cung tai bach, roi den cung tie nir, sau cing la cung phu the，
+0.219	0.105	0.030	506

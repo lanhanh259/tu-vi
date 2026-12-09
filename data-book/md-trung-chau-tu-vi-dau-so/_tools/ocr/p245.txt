@@ -1,0 +1,38 @@
+0.139	0.933	0.715	huynh đệ khóng có gì quan trong, cổ nhân đã đặt ra một số phép tắc,
+0.139	0.910	0.713	cũng có thể nói là hoàn toàn không còn hợp thời. Nhưng theo Vương
+0.140	0.889	0.713	Đình Chi, chúng ta vẫn có thể vận dụng tố hợp các sao của cung
+0.140	0.867	0.713	huynh đệ để luận đoán về người có cùng một xuất thân với mệnh
+0.138	0.844	0.715	tạo, và có quan hệ với mệnh tạo (theo cô pháp, cung huynh đệ cũng
+0.138	0.823	0.632	dùng để luận đoán về bạn "đồng môn" và bạn "đồng niên".).
+0.211	0.800	0.643	Phảm cung huynh đệ mà gặp Tả Phụ, Hữu Bật, thi số anh chị
+0.136	0.778	0.719	em không chi dựa vào chính diệu để luận đoán là nhiều (như "Tử Vi,
+0.137	0.755	0.715	Thiên Phú", chủ về anh chị em có ba người, nhưng gặp Tả Phụ, Hữu
+0.136	0.733	0.719	Bật thì có trên ba người), nhưng lại có khả năng là anh em khác mẹ,
+0.135	0.712	0.717	cần phải xem xét kĩ các sao của cung phụ mẫu, xem có xuất hiện tình
+0.136	0.688	0.454	hình tái hôn, ngoại hôn hay không mà định.
+0.211	0.666	0.645	Có Văn Xương, Văn Khúc, Thiên Khôi, Thiên Việt, Hóa Lộc,
+0.136	0.644	0.717	Hóa Quyền, Hóa Khoa, thì số anh chị em đều có thể dựa vào chính
+0.136	0.623	0.717	diệu để luận đoán là nhiều. Nhưng phải có "sao đôi" hội hợp mới có
+0.136	0.599	0.717	hiệu lực; hoặc cũng chủ về nhiều bạn đồng môn và nhiều người có
+0.133	0.576	0.162	cùng xuất thân.
+0.209	0.554	0.643	Cung huynh đệ không gặp các sao phụ tá, nhưng cung mệnh
+0.136	0.532	0.544	gặp sao phụ tá tụ tập, cũng chủ về nhiều anh chị em.
+0.216	0.509	0.637	Phàm Từ Vi, Thiên Phủ, Thiên Tướng, Thiên Đồng, Thiên
+0.136	0.488	0.719	Lương, về nguyên tắc thì chủ về anh chị em (hoặc bạn đồng môn,
+0.136	0.464	0.717	đồng sự ngang cấp) hòa hợp. Nếu gặp các sao lông bông như Tham
+0.135	0.441	0.715	Lang, Vũ Khúc, Thất Sát, Phá Quân, Thiên Cơ, về nguyên tắc là chủ
+0.133	0.419	0.719	về anh chị em (hoặc bạn đồng môn và đồng sự ngang cấp) không
+0.133	0.398	0.717	đồng tâm; gặp sát tinh thì có tranh chấp, gặp các sao hình, kị thì chủ
+0.133	0.375	0.137	về kiện tụng.
+0.207	0.352	0.645	Phàm cung huynh đệ gặp các sao hình, kị, lại còn gặp Thiên
+0.133	0.330	0.719	Vu, thì chủ về tranh chấp tài sản, hoặc chủ về đồng sự tranh chấp
+0.133	0.307	0.717	quyền lợi. Thiên Lương tọa thủ, thêm Kinh Dương, thì chủ về kiện
+0.133	0.286	0.158	tụng liên miên.
+0.207	0.262	0.643	Cung huynh đệ không nên gặp Hoa Tinh, Linh Tinh, Kinh
+0.135	0.239	0.717	Dương, Đà La, Địa Không, Địa Kiếp, vì chủ về anh chị em ở riêng nơi
+0.136	0.217	0.715	khác hoặc bất lợi (đồng sự hoặc đồng môn thì chủ về có đố kị, tranh
+0.135	0.194	0.715	chấp). Sát tinh nặng mà gặp thêm Thiên Hình, Hóa Kị, chủ về có
+0.135	0.174	0.138	hình thương.
+0.209	0.150	0.641	Cung huynh đệ gặp Lộc, Quyền, Khoa, chưa chắc chủ về anh
+0.136	0.106	0.039	248
+0.468	0.106	0.382	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHẢI

@@ -1,0 +1,34 @@
+0.208	0.918	0.587	phap, tuy khong nhat dinh se co loi nhieu, nhumng it nhat trong qua
+0.208	0.897	0.387	trinh hop tac ciing dugc coi la hop tac vui ve.
+0.271	0.852	0.524	Nhur da thuat o tren, tuyin "huynh no" lien quan den nguy
+0.208	0.828	0.587	hidm tinh menh, nguyin nhan chi yfu do hai cung huynh de va no
+0.208	0.808	0.587	boe deu la "tha cung"； hom nira, cung huynh de la cung vi khi s6 cia
+0.208	0.783	0.587	cung tat ach, mot khi co Hoa Ki den tin cing se tao thanh tinh
+0.208	0.762	0.587	huong khong thE ho ve, khitn tinh menh cia menh tao bi uy hitp. vi
+0.208	0.738	0.587	viy, nhur da thust, lic Hoa Ki ［dai vanl o cung no boc cia dai vin
+0.208	0.715	0.587	xung kich cung n6 bGc cia thien ban, Ia su cong kich nghitm trong
+0.208	0.693	0.587	vi nguy hiem den tinh minh; luc nay neu co Hoa Khoa ［nim sinh］ o
+0.208	0.672	0.587	cung no boe thi co the phat huy luc tac dong cia Hoa Khoa, lam
+0.208	0.650	0.219	giam toi da su xung kich.
+0.275	0.607	0.390	4.4.9. Hoa Khoa Inam sinhl o cung quan Igc
+0.275	0.562	0.520	Cung quan Ioc la dai bifu cho Jainh vye tinh thiln, nhumg khac
+0.208	0.538	0.587	voi cung tat ach; menh tqo it nhieu co the cim nhin dugc noi dung
+0.208	0.515	0.587	cia cung quan Ioc, dietu ma ban be hay ngubi nhi sGng voi menh tao
+0.208	0.495	0.587	Ibu ngay co the cim nhan rat sau sdc: con noi dung trong aung tt
+0.212	0.472	0.584	ich, thuong thurong ngay ch ban than menh tgo cang khong bitt rol
+0.212	0.448	0.584	Ngoai ra, cung quan loc va cung phiic dire cing chi ve EQ. cho khdc
+0.212	0.425	0.584	nhau gita hai cung li, cung quan Ioc Ia dai bieu cho tur duy d tang
+0.212	0.402	0.584	thim siu voi tam nhin xa; con cung phic dirc ln tur duy dmg pho
+0.212	0.382	0.584	ngay IGp tirc vbi tim nhin gan. Tic la, bieu hien aia EQ o cung quan
+0.208	0.357	0.587	Joc la sau khi boi duong nang luc mot thoi gian dai mdi ra doi sach
+0.212	0.335	0.584	voi cich nhin sur vifc khong c6 thien kith: con bitiu hifn cia EQ o
+0.212	0.313	0.584	cung phic dirc thuong thuong Ia ning luc dua ra tmg pho Iap tirc
+0.212	0.292	0.431	khi doi mat voi vin de hay sur kien xay ra dotngot.
+0.268	0.270	0.528	Noi chung, H6a Khoa d cung quan J6c la chi ve biet mot suy
+0.212	0.247	0.584	ra mubi, co tinh than hec hoi nghien ciru, c6 phuong phdp: con chu
+0.212	0.223	0.584	ve menh tao la nguoi co dam lugc va kien thirc, Lam nguy khong
+0.212	0.203	0.584	loan, lic gip chuyen vin ung dung thur thi, khong gip gip.Ngudi
+0.212	0.180	0.584	co ket cau menh ban nay co the dimg "thien tri thirc" de hoa giai tai|
+0.212	0.155	0.584	ach, hiem nguy. Do tac dung bao ve bao phu "tong kho tinh thin
+0.212	0.135	0.584	cta cung quan loc, cho nen chi ve co chi hu6ng va tiet thho cao, con
+0.212	0.085	0.033	200

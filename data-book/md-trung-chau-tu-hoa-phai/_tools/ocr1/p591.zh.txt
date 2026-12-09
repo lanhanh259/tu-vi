@@ -1,0 +1,29 @@
+0.212	0.918	0.468	73. PHAN TICH Y NGHIA CUA TO HOP TU HOA
+0.212	0.812	0.580	Ia "tu tinh”， snu khi Hoa Loc se bith thanh sao dao hoa thir. Nhur Vi
+0.212	0.790	0.580	Khic la "tai tinh"（s0o tien tat）， sau khi H6o Loe, sE bien thinh sao tai
+0.208	0.768	0.580	Ioxc; sau khi Hoa Quyin, bien thinh sao "hinh thuong" （hinh khat，
+0.212	0.745	0.580	t6n thuong） （pham sao thuoc kim ma Hoa Quyitn diu khong t6t）：
+0.212	0.725	0.580	sau khi H6a Ki. si bitn thanh sao co doc. Con Tir Vi la de tinh, co
+0.212	0.702	0.580	cong ning gihi nguy, snu khi H6a Khoa, se bien thanh sao hoa
+0.212	0.665	0.580	diwng Co die, tinh dftu mi ctng theim msi gruan he vei cung woa
+0.212	0.635	0.580	sur bitin hoa thay doi do tir hoa sinh ra, se rat phire tap, dE tranh Iin
+0.212	0.612	0.580	Ion, ching toi st trinh bay nhing viin de niy sau. Trong tiet niy chi
+0.212	0.588	0.580	thuin tiy bin vie phuong phap Juan dodn y turong cia tir hba tien
+0.212	0.565	0.517	Ihien va tier hda hau thien "giao dich" qua cung （tirc phi cung）.
+0.268	0.545	0.524	Trude tien phai dinh nghia tur hoa tien thien va tor hoa hau
+0.212	0.522	0.580	thien. Ti hoa ［ndm sinh］ o menh bin nguyen cuc goi lh "nr hba tien
+0.212	0.498	0.580	thien"； ngoil ra, bst luin cung nic, tu hoa do can cung niy phi hoa
+0.212	0.478	0.316	tuong, deu goi lh "tir hoa hsu thien".|
+0.271	0.433	0.405	7.3.1. Y tung cin chc to hp tir hoa cing logi
+0.268	0.387	0.524	Trong Tir Hon phai, lic lusn doin se thuring thiy tinh hinh
+0.216	0.363	0.572	i hoo phi cung gip ti hoa Inam sinh） cing loal, lic co the xiy ra
+0.216	0.343	0.572	hien tuong trong mgt cung co Loc Loc, Quyitn Quyien, Khow Khoa, Ki
+0.212	0.322	0.580	Ki dong cung. Trong chc tinh hinh nay. do cung phi hba va cung tiep
+0.216	0.298	0.572	nhin khsc nhau, nen y tuong cat hung cia ching cing khic nhau.
+0.216	0.277	0.572	Theo Kham Thien mon, y tuong cht hung cin "tir hoa hau thien gip
+0.208	0.255	0.335	ti hoa Inam sinhj cing loai™' nhur sau：
+0.271	0.233	0.115	（1） Loc Lo：
+0.268	0.210	0.524	Vi du nhu cung menh co H6a Lac ［nam sinb］ toa thi, H6a
+0.208	0.188	0.584	Loc Idai vanj nhap cung mienh, day chi la vin de menh cach ma thoi.
+0.208	0.165	0.584	Vi tugng cua no la Hoa Lic nhap "ngi cung". Hda Lic nhip cung
+0.491	0.132	0.301	TRING CHAL TO NI DAUSO -TEnOA PII

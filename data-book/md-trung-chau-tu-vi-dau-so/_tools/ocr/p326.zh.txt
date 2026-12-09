@@ -1,0 +1,37 @@
+0.133	0.935	0.721	cua doi"phu mau"； neu cing lay "cung huynh de" va "cung hir nir
+0.133	0.912	0.721	ra quan sat, xem xet moi quan he ho hurong cia ching vai "cung no
+0.133	0.890	0.565	boc"， thi co the biet dugc tinh trang no boc cua ba dori.
+0.211	0.867	0.643	Ngay sao quan sat cung giao hiru cing co the ding bien phap
+0.133	0.846	0.721	nhur vay. Neu lay cung phu mau va cung giao hiru ra so sanh, d6ng
+0.133	0.823	0.719	thoi tien hanh nghien ciru moi quan he cua ching. thi co the nhin ra
+0.133	0.801	0.721	moi quan he cua thurong cap va ngudi dudi quyen cua menh tao. Vi
+0.133	0.779	0.719	du nhu"cung phu mau" Thien Luong doc toa cung Ngo， "'cung giao
+0.133	0.757	0.721	hiru" la Thien Dong doc toa cung Tuat, con "cung huynh de" la Cu
+0.133	0.734	0.719	Mon d cung Thin co sat tinh chieu xa, the la ching ta se co mot gia
+0.133	0.711	0.719	dinh tot nhat la: thurong cap la nguoi rat thich soi boi, bdi moc; trong
+0.133	0.689	0.721	dong su co nguoi wa dam bi thoc, choc bi gao, xui nguyen giuc bi, vi
+0.133	0.666	0.719	vay ma ban than rat luing ting, kho xir ve quan he giao te d noi lam
+0.133	0.645	0.719	viec, co the se bi loi keo vao vong tranh chap, bat hoa. Difm nay co
+0.133	0.622	0.548	the nhin ra tir tinh chat cua Thien Ding d cung Tuat.
+0.211	0.599	0.641	Nhumng neu Thien Luong co Hoa Loc, Hoa Quyen, Hoa Khoa
+0.133	0.576	0.721	hoi hop, tinh chat cia Thien Luong se bieh thanh cao thurong.do
+0.131	0.555	0.721	luong, Thien Dong cua "'cung giao hiru" cing bi anh hudng cia Hba
+0.133	0.532	0.528	Loc, Hoa Quyen, Hba Khoa hoi chieu ma cai thien.
+0.211	0.509	0.641	Vurong Dinh Chi dua ra phuong phap luan doan nhur tren,co
+0.133	0.488	0.717	the gitip cho nguoi hoc Dau S6' tim ra tinh trang quan he nhan te cia
+0.136	0.464	0.546	moi giai doan trong cuGc doi mot nguai kha ro riang.
+0.209	0.422	0.103	（1） Tir Vi
+0.209	0.398	0.641	Tir Vi thi cung giao hiru, sao qua manh, trong cac tinh hinh
+0.133	0.375	0.581	thong thuing, chi ve kho khong che nguoi duoi quyen.
+0.211	0.352	0.639	NEu Tir Vi nhap mieu, con co cac sao phu ta Ta Phu, Hiru Bat
+0.133	0.330	0.717	dong do hoac hoi chieu, thi Ti Vi cang manh, trong viec giao du vdi
+0.133	0.308	0.715	nhirg ngudi ngang vai tuy chi ve co the co ban be hiru ich, nhumg
+0.133	0.287	0.715	ban be at se hon menh tao, con ngudi dudi quyen thi se kho khong
+0.133	0.264	0.713	che. Nhumg neu menh tao co bung da rong rai, diu dat, giip do hau
+0.133	0.242	0.713	boi, thi co the cai thien moi quan he giao te, con durgc ban be va
+0.133	0.218	0.413	nhimg nguoi thuoc lop van boi ing ho.
+0.211	0.197	0.635	Neu Ti Vi lac ham, khong co sao phu ta cat hoi chieu, chu ve
+0.133	0.175	0.713	chi hao nhoang be ngoai, co the nhieu ban be, nhumg lei it tri ki, hoic
+0.133	0.153	0.711	tuy ket giao duoc nhimg nguoi co dia vi xa hoi, nhumg moi quan he
+0.133	0.109	0.232	KHAM THIEN GIAM BI CAP
+0.799	0.106	0.039	329

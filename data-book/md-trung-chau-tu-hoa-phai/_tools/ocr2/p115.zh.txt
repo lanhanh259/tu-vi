@@ -1,0 +1,32 @@
+0.344	0.919	0.351	- Khuyet ditm: C6 tich, thifu nhin nai, hay d5 ki ua tinh toin
+0.305	0.897	0.036	s0 do.
+0.346	0.854	0.215	Thai Duong, Thien Luong thi menh：
+0.346	0.833	0.349	• Uu diem: Nhiet tim, hay lo cho ngubi khis, ning huc lip kil
+0.305	0.811	0.218	hoach khong t, quan he giso tE rat iot.
+0.346	0.790	0.349	• Khuyet difim: Hip tp, nong niy, ua Bam cao, lof noi de
+0.305	0.769	0.062	chube oin
+0.346	0.732	0.190	Thai Duong, Thii Am thi menk
+0.344	0.710	0.351	• Uu difm: Cin kitm, nhift tim, thm tu tf nhi. c6 tinh nhan
+0.305	0.687	0.149	nal co ning Iuc thichi img，
+0.344	0.668	0.351	• Khuyet dife: Tim trang hay thuay a5k, Nic nong lic lanh, tur
+0.305	0.643	0.082	tam khd ning
+0.346	0.603	0.190	Thai Duong Cu Mon thd mtnk：
+0.346	0.579	0.349	• Uu diem: Trung thuc, chin thinh, co mmuu lupc, gkol img
+0.305	0.559	0.121	bith, nhifu toan tinh，
+0.346	0.537	0.349	• Khuyet difm: Ning tm li dsu co, da nghi, noi chuytn df
+0.305	0.513	0.159	Iam tSn thuong ngubi khkc
+0.346	0.468	0.197	Va Khuc Thien Tuong tho mink：
+0.346	0.446	0.349	•Uu ditm: Thong minh, nhife tim, nghitm tic, cfin thin, gibi|
+0.305	0.426	0.031	EE tai.
+0.349	0.401	0.341	• Khuyet diem: Ua can thitp vao chuyin cua nguoi khac, xen
+0.308	0.380	0.321	trong tifn bac qus ding, tinh ura khieu khich, hay thay doil
+0.346	0.343	0.169	Vi Khic, That Sat thi menk
+0.346	0.322	0.346	• Uu difm: Tih cpc tstin thd, kitn tri vGi l tuong vi quan
+0.305	0.300	0.279	niem cia minh, trung thanh voi chire vi cia minh.
+0.346	0.278	0.326	• Khuyet difm: Chi quan, c5 chip, khing bitt quyin bith.
+0.346	0.236	0.179	Vi Khic, Pha Quin thi mink：
+0.346	0.212	0.349	• Uu difm: Sieng ning, no luc, nhifu toan tinh, gibi vin dung
+0.305	0.190	0.093	guan hf giao tE
+0.344	0.168	0.349	•Khuyet ditim: C6 chip, ira tranh gianh, tham lam khong biet
+0.308	0.150	0.028	chin
+0.305	0.116	0.077	THIEN CO LUAN

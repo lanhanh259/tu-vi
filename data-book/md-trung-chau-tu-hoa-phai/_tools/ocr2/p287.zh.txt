@@ -1,0 +1,19 @@
+0.308	0.919	0.387	dugc quy nhin tro giip mi hoa hiem thanh yin, hosc nho dugc ciru
+0.308	0.899	0.387	chira kip thoi ma hoa gili nguy co.） Cung ni bie aia dai vin phi
+0.305	0.877	0.390	Hoa Ki nhip cung huyrh de cia thin bin va cing kich huing cung
+0.308	0.855	0.387	no boc cia thien bin, lh cing logi tuong xung, lh "dung xung the.
+0.305	0.833	0.390	cho nen day la tinh huding nghitm trong Nhung gis thiet can cung
+0.308	0.811	0.387	no boe cia dai vin phi H6e Kihoa va H6a Kj cing nhap cung huynh
+0.308	0.790	0.387	de cia dai vin: hofc cung no boe cia dai vin phi H6a Ki nhip cung
+0.305	0.769	0.390	huynh df cia doi vin, con Hbe Khoa nhip cung menh, cung quan
+0.305	0.746	0.390	Iks, cung difn trach, hay cung phidc dic cia dai vin, thi se xdy ral
+0.305	0.726	0.185	tinh hudng khong nghitm trong
+0.346	0.704	0.349	Lic cung no bfe cia dai vin phi H6a Ki nhap cung huynh de
+0.305	0.682	0.390	cia thitn ban, hole cung no bo cia dai vin phi Hoa Ki nhap cung
+0.308	0.658	0.387	no box cia thien ban Iai thdy tu Hou KL Lh td xult hien Ki va thay
+0.305	0.638	0.390	phi Hoa Quyfn nhip cung difn trach nke cvi vE mdc benh chip tinh：
+0.308	0.618	0.387	a6 lh chinig benh chip tinh nguy hifimn nhu tifn vin di thult. Lic lay
+0.305	0.596	0.390	cung tit ach Ibp thai cunc, cung vi tai bech cia no thay c6 tinh hudng
+0.308	0.574	0.387	khlin caip, con cung vi khi sf （tic cung difn trach） aia cung huynh de
+0.308	0.554	0.387	thay hitn tuong sding cin co ve rbi rim, khbng no rang （vi co.Hoa Ki
+0.308	0.530	0.297	nhap）. thi rat c6 thf se xdy ra "tinh hubing khin cijp".

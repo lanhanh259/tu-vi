@@ -1,0 +1,39 @@
+0.349	0.916	0.344	Liêm Trính nhập cung mệnh, phân lớn không nhờ lục thân.
+0.310	0.894	0.382	Liêm Trinh ở cung mệnh, cung thân hoặc cung tử nữ, cung điên
+0.308	0.874	0.385	trạch là sao đào hoa thứ, nếu có Hóa Kị đông cung, thì có thế nảy
+0.310	0.852	0.133	sinh tác dụng kiếm soát.
+0.349	0.832	0.344	Liêm Trính ở các cung Dần, Thân, Tị. Hợi, có liên quan đến)
+0.308	0.810	0.351	dịch mã. Nếu cung mệnh có tượng dịch mã động mạnh,
+0.656	0.811	0.038	thông
+0.308	0.786	0.385	thường đều đi xa phát triển, thậm chỉ đi du học nước ngoài hay làm
+0.308	0.768	0.387	vẽ mậu dịch xuất nhập khíu, v.v.__. Nữu là cung điên trạch thì chủ về
+0.308	0.742	0.359	lúc còn bé đã rời xa quê hương, ở đãt khách mưu sinh phát triên.
+0.349	0.724	0.344	Thị phí của Liêm Trinh thuộc về phương diện hành chính,
+0.308	0.704	0.385	không chủ về nhân sự, ở cung tật ách thuộc tai nạn bit ngò hoặc
+0.308	0.680	0.069	bệnh nan y.
+0.364	0.655	0.313	em Trình nhập cung mệnh, lục thần phần lớn đều khố
+0.326	0.640	0.351	b cây, có tính hiểu cường, không chịu thua, đễ thành "khéo c
+0.308	0.616	0.097	mà thành vụng".
+0.349	0.593	0.341	Liêm Trính Hóa Lộc nhập cung mệnh, là người khả bảo thủ,
+0.308	0.574	0.333	thiếu xung lực, cho nên thích họp làm các công việc an phận
+0.346	0.551	0.346	Liêm Trinh Hóa Lậc nhập cung mệnh, cung quan lộc, cung tài
+0.308	0.529	0.387	bạch, là ý tượng: công việc thuận lợi; nhập cung cung điển trạch, là ý
+0.308	0.507	0.279	tượng: gia đình bình an, người trong nhà hòa hợp.
+0.349	0.487	0.344	Liêm Trinh Hóa Lộc nhập cung mệnh, cung điên trạch, là ý
+0.308	0.468	0.174	tượng: có tài lộc và có đào hoa.
+0.346	0.441	0.346	Liêm Trinh Hóa Lộc nhập cung lục thân, là ý tượng: trong lục
+0.308	0.419	0.313	thân có duyên với người khác giới, thuộc đào hoa ngâm.
+0.346	0.399	0.349	Liêm Trinh Hóa Kị chủ về bệnh nan y, hoặc có khuynh hướng
+0.308	0.377	0.108	mắc bệnh ung thu.
+0.346	0.352	0.346	Liêm Trinh Hóa Kị nhập cung tật ách, cung phúc đức, là ý
+0.308	0.333	0.185	tượng: tai ách, là tai họa bất ngò.
+0.346	0.310	0.346	Liêm Trinh Hóa Kị còn là sao chủ về thị phi, nhập cung từ nữ
+0.308	0.290	0.382	hoặc cung điên trạch, đêu chủ vẽ trong nhà nhiều thị phi, nhân viên.
+0.308	0.266	0.251	công vụ thì phạm "quan phi" về hành chính.
+0.346	0.246	0.349	Liêm Trinh Hóa Kị nhập cung thiên di xung cung mệnh, cũng
+0.308	0.222	0.128	chủ về tai họa bất ngà.
+0.346	0.200	0.346	Liêm Trinh Hóa Kị nhập cung phu thê, cung điên trạch, là ý
+0.310	0.178	0.379	tượng; thị phi trong sự nghiệp, ví dụ nhu: bị khiên trách, bị điêu
+0.310	0.160	0.105	sang công tác khác.
+0.308	0.116	0.077	THIÊN CƠ LUỆN
+0.667	0.109	0.021	537

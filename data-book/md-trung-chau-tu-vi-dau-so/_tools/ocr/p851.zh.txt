@@ -1,0 +1,30 @@
+0.236	0.934	0.615	Tham Lang Hbs Ki b hal cung, Ti hosc Ngo. ch Loe TAn ding
+0.164	0.912	0.685	d0 how vay chihu; dbi cung ha Tu Vi doc tora, cung tam hop la Iha
+0.164	0.889	0.335	Chuan Hha Lox wh Than Sht doc toa
+0.236	0.869	0.615	Tham Lang Hoo Kid hal cungnay, lat chtva tatnghe,nhung
+0.162	0.850	0.688	bih hor vftinh cAm. Nhait la nominh. dh b ngubi dh ch Rla that theo
+0.162	0.826	0.689	Aiidi, du hin nhan co ou cti thay dft, nhumg van cs khuynh hulmg
+0.160	0.804	0.511	"ngh atn ma lo vuomg"， khbng iha din khedt duoc.
+0.234	0.782	0.616	Trong 12 cung, Tham Lang Hbe Klo cung, Ti la wit nhal, cung
+0.162	0.761	0.686	Npo la ke dh. w nthitp va Ben bex dfu roe.chl tal menh tawcam
+0.162	0.738	0.386	thay khdng duot nhu li tnimg ma thol.
+0.234	0.695	0.618	“VG Khic. Tham Iang" ddng d0 0 hal cung Stnu hoc Mu，
+0.160	0.675	0.690	Tham Lang Hca Ki. Ar se cb Kinh Lummg dlng, 40, hoslc Kinh Duonp，
+0.160	0.653	0.690	Ba la hor rhifu.cung tam hop Ia "1.kem Trinh, Fhh Quln"， ma Fha
+0.160	0.632	0.357	ChuAn Hoa lA,va"TuV ThAiSar
+0.234	0.608	0.614	Tham Lang Hoa Kl o ban cung, ve s nghitp va tlen bec deu
+0.158	0.586	0.692	khdng co g ahngs ngel. chl chi ve dti nguin khd dat ti Ii ruomg，
+0.156	0.565	0.696	Ruungs tdons aasth th arl vhn duor phat huy, phan nhieu phat huy
+0.156	0.544	0.698	s a pp Tay vle kind wranh rhc rti vi tinh cam, nhumg rot
+0.228	0.477	0.624	Tham Lang HG I dfc ips b had cung Dln hote Thkn （ cumg
+0.152	0.456	0.700	Than thi BAp LAr TOn）： dcil aens l LAen Trinh: cung sam hop la Pha
+0.152	0.435	0.435	Quln afc Ioa Bbe Loc, vh Tha So ac tow.
+0.224	0.412	0.628	Them Lang Hce Ki o hal oung niy, nfiu co Hte Tinh, Linh
+0.148	0.392	0.704	Tinh dlng do, cung chu vE co tin che bi ngb. Nhung niu hel Kinh
+0.150	0.370	0.705	Ducrng DA La, cd nhan cho rkng dly la dtfmn aurgng "b hunu day".
+0.146	0.347	0.706	then c6 del kint bi hnu day con bl ddmg dlhla hal cho In met. do do y vi
+0.146	0.326	0.649	md ring l phd Buedang hotlkc cd theo, co hic le sitl ptndu thdon mi.
+0.220	0.305	0.513	Me mtre Chd vf bri ngurtd dh co pie thh thoo dudi.
+0.220	0.262	0.634	T Vi, Them Lang' dlng d0 hal cuins Mle hote Dfu，
+0.144	0.239	0.708	Thae Lang Hie Kk auang Lann her la TVe Kids, Pht Quler, m The
+0.480	0.198	0.370	TWLING CHAU TO WI BAU BG-TARN ROR PIMA！

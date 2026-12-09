@@ -1,0 +1,37 @@
+0.215	0.938	0.639	Phảm cung tử nữ có "Vũ Khúc, Thất Sát" hội chiếu, đều chủ
+0.140	0.914	0.294	về sinh con phải phẩu thuật.
+0.215	0.893	0.641	Vũ Khúc nhập cung tử nữ còn chủ về có con rế đắc lực, hoặc
+0.138	0.871	0.107	con rề tốt.
+0.216	0.848	0.639	Vũ Khúc mà gặp đủ tử sát, các sao hình, kị, Địa Không, Địa
+0.138	0.826	0.257	Kiếp, thi chủ về tuyệt tự.
+0.211	0.803	0.643	Vũ Khúc độc tọa, gặp Tà Phụ, Hữu Bật, Văn Xương. Văn
+0.138	0.781	0.717	Khúc, chủ về con cải thông minh, còn chủ vê ít con. Nêu gặp Hồng
+0.138	0.759	0.474	Loan, Thiên Hi, Đại Hao thì chủ về có con gái.
+0.211	0.737	0.643	Vũ Khúc, Thiên Phú, chủ về hai người; thêm sát tinh, chủ về
+0.136	0.715	0.092	một con.
+0.211	0.693	0.643	Vũ Khúc, Tham lang, chủ về sau bốn mươi mới có con trai, có
+0.136	0.670	0.218	thể có hai người con.
+0.207	0.648	0.647	Vũ Khúc, Thiên Tướng, chủ về có con rế trước rồi mới sinh
+0.133	0.626	0.087	con trai.
+0.209	0.603	0.645	Vũ Khúc, Thất Sát, chủ về không có con trai, có con trai cũng
+0.133	0.580	0.723	phải đề phòng tôn thương, tàn tật; gặp sát tinh thì càng đúng; kế thất
+0.133	0.558	0.719	hoặc nhị phòng sinh con trai thì không sao; gặp cát tinh thì có con
+0.133	0.536	0.218	trai nhưng rất muộn.
+0.207	0.513	0.645	Vũ Khúc, Phá Quân, chủ về con trai có phá tướng; cũng chủ
+0.133	0.491	0.719	về "hình", "hình" đến một hai người. Nếu có thêm Văn Xương, Văn
+0.133	0.468	0.476	Khúc, Tà Phụ, Hữu Bật thì chủ về có ba người.
+0.205	0.425	0.169	(5) Thiên Đồng
+0.207	0.401	0.556	Phàm Thiên Đồng ở cung từ nữ, có con gái đầu là tốt.
+0.207	0.379	0.645	Thiên Đồng độc tọa ở cung Ti, đối cung có Thiên Lương, chủ
+0.131	0.356	0.723	về con trai có khả năng bị nhược trí, nhưng phải gặp các sao sát, kị
+0.133	0.335	0.111	mới đúng.
+0.207	0.312	0.647	Thiên Đồng chủ về con cái nhu nhược, lười biếng, thích
+0.131	0.290	0.723	hưởng thụ, không có chí phấn đấu, khó chịu đựng nổi sóng gió trên
+0.133	0.267	0.283	đường đời, tính tình ủy mị.
+0.207	0.246	0.647	Thiên Đồng ở cung từ nữ, hội Thiên Cơ, chủ về có hai con,
+0.131	0.222	0.185	nhưng hơi muộn.
+0.207	0.200	0.647	Thiên Đồng Hóa Lộc, không nên gặp sát tinh, nếu không con
+0.131	0.178	0.723	cái sẽ phá gia, đây là do con cái chìm đắm trong thú hưởng lạc gây
+0.133	0.156	0.033	ra.
+0.131	0.108	0.041	280
+0.468	0.112	0.382	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

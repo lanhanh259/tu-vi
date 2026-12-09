@@ -1,0 +1,34 @@
+0.308	0.914	0.387	minh tinh tinh thing thin mnau le. that tha, thitn lurong, tuy hay noil
+0.308	0.894	0.387	nong mot chit nhung khing de bung, Tuy ban chi nbi gian co ba
+0.308	0.872	0.387	phit, nhung uy luc cia ba phit nay di dE"mdk nira kia" phai khiep
+0.308	0.848	0.387	via. Co nguot not. nhieu iuc nguos that tha con dang so hon nguoi
+0.308	0.828	0.387	xiu, vi ngubi that tha hinh xir khong ding diu 6s, cho nen ban phail
+0.308	0.806	0.387	trin quy "mjt nira kia"！ Sting chung voi ban Lau ngay, vio sinh ra ti
+0.308	0.786	0.390	bao phen mh vin khong nit lui, chuytn niy khong phai ai cing lam
+0.349	0.721	0.162	Hoa Quyen o cung tai badh：
+0.346	0.699	0.351	Hoa Quyen dai blfu cho phuong cach ding sic manh de bdo
+0.308	0.677	0.387	ve va duy tri. Nguoi co Hoa QuyEn o cung tai bach, trong long "mot
+0.305	0.657	0.390	nira kia" c6 thE nghi raing ban khong phhi Ih "mndt nira kia" cia ho.
+0.308	0.633	0.390	ma giong nhur chi nhin hay thim chi lh vua cia ho, du ban khong
+0.308	0.613	0.387	dimg chding nanh quft thio, chi ciin dua mlt nhin lh du dE nguol ta
+0.308	0.593	0.387	ron t6e giy. D5i voi ban ming ngubi ding Lh chuyen Lam cho nguir
+0.308	0.569	0.387	ta chan ngin, mit phong 46, lam hing hinh tuong: rin de thoi mi，
+0.308	0.547	0.387	thittu gi ckch, giam bot tien bo ril, phat ngi o phing khich, nira chen
+0.305	0.525	0.390	bat mot thang v.V... dau cin phai gho len ming mno, phat khong
+0.305	0.505	0.033	nio？
+0.349	0.458	0.141	Cu Mon d cung tai bad
+0.349	0.436	0.346	Cu Min hoa khi lam "im"， tuyng trung cho tinh che giliu, iy
+0.308	0.414	0.390	khdic va mit den t6i. Gih thiet trong cung thi bech cia ban c6 Cu
+0.308	0.391	0.387	Mion, mic ke ban & ben ngoti ooi phong Lim lim, tung hoanh ngang
+0.308	0.369	0.387	dos, nhumg trong long "mfe nira kis'， ban la co diu Ling Ie, loi not
+0.308	0.350	0.387	cir chi vin nhi, nhin mhin khing bilt do gibi gih bi hay lh gip phai
+0.305	0.325	0.390	ngubi yeu khong quyet doin? Nhung nhan niin cing co mdc d0
+0.305	0.305	0.390	giti han, lc thgt su treu chos nhim ban, e ring mifng lubi cia ben
+0.305	0.283	0.238	cing loi hai khong kem gi Gia Cat Lugng！
+0.349	0.239	0.149	Thien Co d cung tii badh：
+0.346	0.219	0.349	Thifn Co lh sao nihu nhupc, thitiu quyet dodn va hoi thin
+0.305	0.195	0.390	kinih chat. Ngudi cung tai bech co Thiin Co tpa thi, trong long"mot
+0.305	0.175	0.390	nira kia"， phain nhieu cho ban la co gai thin kinh chat va thitu chi
+0.305	0.152	0.390	kitn, lic gip chuyin thi vay cing dupc, ma kia cing tot, khong co
+0.305	0.109	0.079	THIEN CO LEIAN
+0.669	0.104	0.021	703

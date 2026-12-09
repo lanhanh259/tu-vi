@@ -1,0 +1,37 @@
+0.344	0.921	0.069	Vit dia li
+0.344	0.897	0.344	Dia dao, cing ngim, duing sit, noi sin xuat hay thi cong，
+0.300	0.877	0.221	nghia trang, benh vien, tiem thude Bic
+0.344	0.852	0.121	Kien lip quan niem
+0.344	0.832	0.346	Cu Min hoa "am'， la y tuong "kin dao, u am". Cu Min chi|
+0.303	0.811	0.387	vE thi phi, da nghi. nhung c6 so truing nghitn cini, phan tich. Ngubi
+0.303	0.788	0.385	c6 Cur Min thi minh, bung dg khing khoing dat, thielu lsc quan，
+0.303	0.768	0.387	thuing co bi mnat. khong minh bech, hay gic thsi d0 holi nghi, cho
+0.300	0.746	0.390	nen di difu kifn dE thinh nhi nghitn cinu phin tich; cing nhi ning
+0.300	0.726	0.390	Iuec phan tich vot, nen cs kith gill tinh tE, aoc dho, sau xa; nhung
+0.300	0.700	0.387	thuing thuing qus thitn v mft trll teu cuc hofe qua Ing kinh
+0.300	0.680	0.387	mdu xim, di co xu hudng nifp cin sur thurc vin kho lam cho ngudi ta
+0.300	0.658	0.387	ttp nhan. Do trong do it nhifu cang se co mot s5 kith giki thien lich，
+0.300	0.638	0.387	nen sau khi Jufn ban cao sifu, co the din diin phin bac, tranh luin.
+0.300	0.614	0.387	Day cang Ih mot trong nhimg nguyin rhin Cur Min gly ra dleu
+0.300	0.593	0.074	tieng thi phi，
+0.344	0.572	0.341	Cu Mon nho da nghi mi gibi nghien ciu, lien tuing, suy）
+0.303	0.554	0.379	lusn. phsn tich tri hoach con dsy Iong tr tin cang gibi quan sit sl
+0.300	0.529	0.385	mat va loi not, phin dng orc tot co dieu, lot noi thuong khic bac
+0.300	0.507	0.387	nen de Lam nguot khhc khong vul chi vi c6 ngao khi, bat min hifn
+0.300	0.487	0.387	thuc, vifc gi cing nhin sau sbe hon ngvbi binh thuing, nen clng co
+0.300	0.463	0.385	tim co tham trim, Thuc ra, Cy. Min la nguot khong. mat tim dis
+0.300	0.441	0.287	thien luong, chi vi da nghi nin gay ra su phin ciml
+0.341	0.421	0.346	Cv Min la mit sao rit ding dE tim hifu, nghifn ciru. Vi du
+0.300	0.399	0.387	Nic hanh han gAp Cu Mon, bi mke benh, c6 co hfi chia tri bing Dong
+0.300	0.375	0.385	y. Dong duoc. Cu Min tuy Bh "am tinh'， nhug cing tuong quan
+0.300	0.352	0.385	mjt thdet voi nhing nghe nhu thim phan, lujt sur, Biang sur, thay
+0.300	0.332	0.397	8iho. Do la nho Cur Min dE tim nehien cihu md thinh a s nghitp个
+0.300	0.311	0.385	St trubng dic bift cia Cyr Min la trim ling va chuyin tam; do mubn
+0.300	0.290	0.397	dot dein dia vi duoc ngubi ta khim phuc, nin phsi trai qua bao nhieo
+0.300	0.268	0.321	nim nghco kh6 ma c5 hoc, nhin nai trong cinh tich mich.
+0.341	0.244	0.344	Thong thuing Cu Min thi menh o cung Ti holc Ngo dugc
+0.300	0.226	0.385	goi la cich "Thach trung iin ngo'， voi difu kifn la ba sao H6a Khoa，
+0.300	0.202	0.385	Hoa Quyin, H6a LAc hfi hop rhou. Ngubi thube cach cuc niy duge
+0.300	0.180	0.385	quy hien, nhumg se co tam su hokc noi ki6 tim nibo d6, co kha nang
+0.300	0.160	0.385	ao la mot bi mat lom trong cufe doi ho. Ngubi co Cu Mon thi menh
+0.300	0.113	0.021	440

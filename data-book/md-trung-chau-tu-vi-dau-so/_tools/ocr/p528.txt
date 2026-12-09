@@ -1,0 +1,33 @@
+0.211	0.938	0.146	- Dịch nghĩa:
+0.214	0.916	0.637	Và Khóc, Phá Quản, là phá gia nghiệp, phui kố seghitp. vit na
+0.211	0.892	0.122	- Chủ giải:
+0.215	0.869	0.324	Gặp các sao sát, kị mới dùng
+0.211	0.823	0.162	- Nguyên văn:
+0.217	0.802	0.297	A**At*K, *a#t.
+0.214	0.780	0.487	Vũ Khoic Phú Trinh vu Mảo dịn, mộc ip lài kinh
+0.211	0.754	0.148	- Dịch nghĩa:
+0.214	0.729	0.634	Vũ Khúc, Phá Quân, Liêm Trinh ở cung Mão, là tai họa bit gạp
+0.211	0.706	0.121	- Chủ giải:
+0.216	0.685	0.639	Đây là nói cung Mão có "Vũ Khúc, Thất Sát" hội hợp va T,
+0.133	0.659	0.723	Vi Phá Quán" của cung Mui và "Liêm Trinh, Tham Lang " cua cag
+0.133	0.635	0.721	Hợi: hoặc cung Mão có "Liêm Trinh, Phá Quân" hội hợp vai Vì
+0.133	0.613	0.723	Khúc, Tham Lang" của cung Mùi; chủ vé có tai họa bất ngà, ai sa
+0.136	0.589	0.620	trường hợp đều phải gặp các sao sát, kị mới ứng nghiệm
+0.211	0.543	0.167	- Nguyên văn:
+0.218	0.520	0.298	***#R$7+.***.
+0.211	0.493	0.532	Vũ Khúc Thiên Phú đồng cung Tỉ Nga, dai kinu thọ
+0.207	0.472	0.152	- Dịch nghĩa:
+0.214	0.447	0.639	Vũ Khúc và Thiên Phủ đồng độ ở hai cang Tỉ hoặc Nga da
+0.135	0.427	0.134	về sống thọ.
+0.207	0.402	0.123	- Chú giải:
+0.211	0.377	0.469	Gặp Hòa Tinh, Linh Tinh thi không đúng
+0.207	0.331	0.168	- Nguyên văn:
+0.213	0.308	0.303	*****i,8***.
+0.209	0.283	0.534	Vũ Khic Thit Sét Hòa Tinie phing, nhán tài bị biệg
+0.207	0.262	0.148	- Dịch nghĩa:
+0.209	0.237	0.604	Vũ Khúc, Thất Sát gặp Hòa Tình, vi vậy mà bị cuóp tiba
+0.203	0.217	0.127	- Chú giải:
+0.207	0.189	0.539	Đảy là nói trường hợp ở hai cung Mão hoặ Dia.
+0.205	0.171	0.166	- Nguyên vin:
+0.210	0.145	0.300	******, имил.
+0.204	0.119	0.529	Vừi Khac Thit Sát bi Krik Drerez, rablen ti sri des.

@@ -1,0 +1,38 @@
+0.127	0.935	0.723	tuy có thể nhiếp phục quần thân, nhưng lại dễ thích nghe lời sảm
+0.127	0.912	0.723	tấu, Cự Miên giống như nịnh thần hay sàm tấu, có thể gây ảnh hướng
+0.127	0.892	0.294	đến sự biểu hiện của Từ Vi.
+0.203	0.868	0.649	- Có lực khắc chế, là nói đối với hai sao Thất Sát, Phá Quân.
+0.129	0.844	0.721	Phá Quân tuy giống như tướng soái ở ngoài trận địa, không nhận
+0.129	0.822	0.721	mệnh lệnh của quân vương, nhưng không có Thất Sát làm sao tâu
+0.129	0.800	0.723	báo với Từ Vi. Nhưng "Tử Vi, Phá Quân" đồng cung, cũng có thể
+0.129	0.776	0.550	biến lực phá hoại của Phá Quân thành lực khai sáng.
+0.205	0.754	0.647	- Có lực cạnh tranh, đặc biệt là đối thủ càng mạnh thì đấu chí
+0.129	0.731	0.721	của Từ Vi càng mạnh. Nếu như hội hợp với các sao có sự trợ giúp
+0.129	0.708	0.721	cho lực cạnh tranh như Thiên Phú, Thiên Tướng, Hóa Quyền, Hóa
+0.129	0.687	0.723	Khoa, thì càng không dễ nhượng bộ, giống như bậc quân vương lấy
+0.129	0.665	0.181	xã tắc làm trọng.
+0.205	0.641	0.647	- Có lòng tự tôn, mà còn có tính cách mạnh mẽ, giống như
+0.131	0.618	0.721	hoàng đế nhất định phải giữ sự tôn nghiêm của bản thân. Cho nên vê
+0.131	0.595	0.721	tính cách thường có biểu hiện tự cao hự đại, thiện ác tùy tâm. Nếu nó
+0.131	0.574	0.721	hội chiếu với sát tinh mà không có sao cát, thì dễ kích động theo kiểu
+0.131	0.549	0.721	thương thì cho sống, ghét thì cho chết. Nhưng khi ở trong nghịch
+0.131	0.528	0.684	cảnh, Tử Vi lại có thể giấu nỗi khổ trong lòng, không chịu biểu lộ.
+0.211	0.504	0.641	Vi Tử Vi là đế diệu, cho nên rất ưa trăm quan đứng chầu
+0.131	0.481	0.723	(bách quan triểu củng), rất kị quần thần xa lánh (tại dã cô quân).
+0.133	0.458	0.721	Bách quan và quần thần, là chi các sao Tả Phụ, Hữu Bật, Văn Xưrơng,
+0.133	0.436	0.719	Văn Khúc, Tam Thai, Bát Tọa, Ân Quang, Thiên Quý, Lộc Tồn, Thiên
+0.133	0.413	0.719	Mã, Thiên Khôi, Thiên Việt. Tuy Từ Vi cũng ưa Thiên Phủ, Thiên
+0.133	0.392	0.719	Tướng triều cùng, nhưng vẫn không bằng cách cục "Bách quan triều
+0.133	0.369	0.719	củng". Cho nên Tử Vi đóng ở cung mệnh được "bách quan triều
+0.133	0.346	0.724	cùng", thì có thể đại phú đại quý; còn được "Phủ Tướng triều viên"
+0.133	0.324	0.724	thì chi là cách cục không thấp, nếu chi mang đặc tính của Từ Vi đề
+0.133	0.299	0.493	phát huy mà thôi thì chưa chắc có thể phú quý.
+0.211	0.279	0.641	Nếu không có "trăm quan đứng châu", mà là "quần thần xa
+0.131	0.255	0.723	lánh", giả dụ như ngay cả "Phủ Tướng triều viên" cũng không có,
+0.133	0.232	0.719	thế thì giống như vị vua cô độc nơi hoang dã (tại dã cô quân). Lúc
+0.133	0.210	0.719	này Tử Vi sẽ có biểu hiện xử sự thiếu hòa hợp, đây là do sự tôn quý
+0.131	0.186	0.608	của hoàng đế, vì vậy khác với tư tưởng của người thường.
+0.209	0.166	0.646	"Tại dã cô quân" lại gặp Địa Không, Địa Kiếp, và tứ sát, thì
+0.131	0.143	0.722	chi thích hợp phát huy tư tưởng siêu thoát. Cho nên cổ nhân cho
+0.133	0.096	0.235	KHÂM THIÊN GIẢM BÍ CẤP
+0.801	0.095	0.043	12S

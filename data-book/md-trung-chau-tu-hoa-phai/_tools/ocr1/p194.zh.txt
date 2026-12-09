@@ -1,0 +1,32 @@
+0.219	0.918	0.569	khi co bat dong san, Hoa Khoa se phat huy tac dong ve phuong dien
+0.216	0.897	0.572	bat dong san, nin phin Ion ho deu gitr dugc bit dong san, mi phim
+0.216	0.877	0.439	chat bat dong san va quyien so hiru cung it co van de.
+0.275	0.853	0.513	（10） Cung tat ach trong menh ban la cung vi dai bieu cho cha，
+0.216	0.832	0.572	co Hda Khoa, la cha cia menh tao tuong dsi co tu duing, c hoc vin
+0.216	0.810	0.572	hon menh tao. Xet o g6e de bin than minh tao, ho la ngubi thong
+0.216	0.787	0.439	tinh dat li, thurong chiu anh hubng cia cha rat nhieu.
+0.271	0.765	0.517	（11） Cung tat ach Ia cung vi tir nir cia nguoi phoi ngau, co
+0.216	0.743	0.572	Hoa Khoa Ja chi ve ngubi phoi nghiu truoe khi ket hon da timg co
+0.216	0.722	0.572	ban tri ki khic gidi, nhung vi luc tdc dong cia Hba Khoa la tuan thi
+0.216	0.698	0.572	quy ci, vi vay doan tinh chm nay phin nhitu la phat o "cha tinh”
+0.216	0.678	0.572	mi ding Lai d "chir I&"， ma khong co quan he nam nir "than matm
+0.216	0.657	0.164	tnudc hon nhan. /
+0.275	0.612	0.509	Vicung tat ich chi vi cht giir va thu chira, ntu t5 hop sao cia
+0.219	0.590	0.565	cung tst dch khong tot, phitn nhftu chc tinh huding thu chia tion tro
+0.216	0.567	0.572	de "cho tuoi" se khong tt. Vai tro cia truong hop cung tat ach phi
+0.216	0.543	0.572	hon cang co nol dung twong quan voi thu chire; neu noi dung thu
+0.216	0.522	0.572	chia khong tot, thi cung toa lac phi Hoa Kie ring se sinh bitin. Ngoai
+0.216	0.502	0.572	ra, tuy Hon Khoa chi ve the chit tot dep, nhumng nfu t5 hop sao cia
+0.216	0.412	0.227	gi0i, thude tot d& chia tri.
+0.275	0.368	0.375	4.4.7. H6a Khoa ［nim sinhl o cung thien di
+0.275	0.325	0.509	Cung thien di la vin cinh tuong lai va li tuing cia mot ca
+0.216	0.305	0.569	nhan, ding thoi con dai bieu cho sirc anh huong cia hoin canh soing
+0.212	0.282	0.576	ddi vGi mot ci nhin. Do d6 Jurc tdc ding cia ti hoa d cung thitn di se
+0.212	0.260	0.572	tao ra bien hoa muon tring: c lic lien quan den tinh cam vo chiorg，
+0.212	0.237	0.576	c6 lic co lien quan din cing vifc va sur nghitp: trong mot s6 tinh
+0.212	0.213	0.572	huong lai lien quan den sur an nguy cia bin than menh tao, hoic lien
+0.212	0.192	0.576	quan den tinh hu6ng nguii, sur tinh, va vat khic co dong thai birc hai
+0.212	0.170	0.576	menh tao; con trong mot st tinh huoing dic dinh, lai lien quan den sur
+0.212	0.148	0.576	tn vong cia luc than. Do do, ngudi co Hba Khoa roi vao cung thien
+0.212	0.105	0.156	KHAM THIEN BE NGHI
+0.743	0.095	0.037	195

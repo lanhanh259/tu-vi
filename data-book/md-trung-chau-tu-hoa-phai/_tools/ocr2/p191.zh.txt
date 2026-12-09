@@ -1,0 +1,36 @@
+0.351	0.919	0.236	（5） Duyen phin cia menh tao v6i con cii：
+0.349	0.899	0.349	- Xem con chi it phli quan sht cung tir nit va cung phu mlu
+0.308	0.875	0.390	（Nic cung vi khi s6 cia cung Nir na）： cung Nie nir aia iuu nien xem vel
+0.308	0.855	0.092	gibi tinh cia tre
+0.349	0.832	0.349	•Tinh trang con chi tot xfiu uru liet the nio it phai cincir cung
+0.308	0.811	0.390	tam hop cia cung tir nir de xem. NEu khing c6 H6a Ki va sit tinh
+0.308	0.790	0.390	xung chitu, la chi vE phin nhifu con chi hifiu thuan; neu c6 H6a Ki
+0.308	0.769	0.272	vh sait tinh xung chitiu, lh menh tao chi co cho ra.
+0.349	0.746	0.349	• Lic cit hda ［dai vin） nhlp tuyth "tai phic" hodc tuyin
+0.308	0.724	0.390	“menh di cia dgi vin, lh y tuong: con chi oo hifn tuong mo mang tri
+0.308	0.705	0.023	tue.
+0.346	0.680	0.351	• Cung minh phi Hoa Loc hofe phi Hoa Khoa nhap cung tir
+0.308	0.660	0.341	nG, lh g turong: duyin phin giia con chil voi menh tao khd 16t）
+0.346	0.638	0.349	• Cung menh phi Hoa Quyen nhip cung ti na, la y tuong
+0.308	0.616	0.387	menh tao quin thic con cli nghitm, duc vong dutim hiru manh （xem
+0.308	0.596	0.367	con chi la vit so hiru cia minh）， con chi tat nhitn via kinh vira so.
+0.346	0.571	0.351	•Cung menh phi HHoe Ki nhip cung ti na, i g tuong: minh
+0.308	0.551	0.318	to mic no con chi, tinh cim gica hai doi khing dug: tot.
+0.346	0.529	0.351	•Cung mnenh phi Hoa Ki nhlp cung tir ni hofc cung tit ich.
+0.308	0.508	0.210	Ia y tuong: duyen woi con chil khA bec
+0.346	0.487	0.349	• Cung menh phi H6a Ki nihip cung sit na, holc nguoe leil
+0.305	0.466	0.392	cung tir na phi H6a Ki nhap cung minh, lg tuong: knb c6 con thina
+0.346	0.423	0.351	• Cung tir nir co cat hoa hoje cit tinh, lh y tuyng: sau khi sinh
+0.305	0.401	0.256	con hodn cinh s5ing chi thitn, tno nin t5e hon
+0.346	0.379	0.351	• Cung tir nir c6 15 hop song tinh toa thi, gip Ta Phu, Hi
+0.305	0.359	0.108	Bst c6 thE sinh d6i
+0.346	0.333	0.349	• Hoa Ki ［nam sinih） o cung tir nit, cung tur nir Lai phi Hoa Ki
+0.305	0.313	0.392	nhip cung minh, lh y turong: con chi khdng dugc huing bau khing
+0.305	0.291	0.390	khi Sim ap cia gia dinih, minh tpo cing khing o6 quan nifm gia dinh.
+0.346	0.271	0.349	• Hoa Ki ［nim sinh］ nhjp cung difn trach, la g tuong: c6 comn
+0.305	0.251	0.262	mugn, sau khi sinh con rat yeu thurong con chl
+0.344	0.227	0.297	•Cung tir nir tu H6s Loc, c6 duyin phin v6i.con cai.
+0.344	0.207	0.351	• Cung tir nir phi H6a Kinhip cung tit ach va xung phu mbu，
+0.305	0.184	0.390	la y tugng: kh6 co con chi, di co cing phai xin con nubi, neu khing
+0.305	0.162	0.080	se kho duing
+0.305	0.120	0.077	THIEN CO LEAN

@@ -1,0 +1,34 @@
+0.308	0.918	0.387	t6t. Truong hop niy khing chi ve dio hoa, vi cung tir nir con la
+0.308	0.896	0.205	cung vi thifn di cia cung difn trach
+0.349	0.874	0.346	• Can cung tir ni khith H6a Ki nhip cung minh hojc cung
+0.308	0.854	0.387	thien di, la chii vE minh tpo khong thich dao hoa, se kho. co tinh cim
+0.308	0.832	0.069	o ben ngodil
+0.349	0.811	0.349	• Luin dodn doi tuong dio hoa sau khi kat hon la mot dE tai
+0.308	0.790	0.387	thi vi. Lic cung difn trach cia dai van tur H6s Ki y tuong I: d5il
+0.308	0.769	0.387	tuong dio hoa Ia ngubi chua ket hin hole dang dlc thin （gom ch
+0.308	0.746	0.387	truong hop d& li hon）. NEu cung difn trach cin dai vin tu Hoa Lox
+0.308	0.726	0.390	thi dsi tuong dho hoa se "bit ca hai tay . Lic cung difn trach cia dei
+0.305	0.705	0.390	vin phi H6a Ki nhap cung minh cia Gai vin, chi vE dio hoa duy tri
+0.308	0.684	0.390	Ihu dhi, neu Hoa Ki nhap cung thien di cia dei vin vi xung cung
+0.305	0.660	0.231	menh cia dai vin, thi duy tri kidng Ihu
+0.349	0.601	0.195	2.4.3. Xem con cai tir cung tir nir
+0.349	0.556	0.138	（1） Sinh con ngosi hom：
+0.349	0.535	0.349	• Cung tir ni phi H6a Ki nhlp cung menh, la y tugng: kh6 co
+0.308	0.513	0.387	con chi; nfu cung tir nir gip them Ta Phu, Hinu Bit, Thien Khot，
+0.308	0.492	0.387	Thien Vift, H6ng Loan, hofe Qus Ti, lh chi vE co con khing phai do
+0.308	0.470	0.079	minh sinh ra.
+0.349	0.448	0.349	• Cung tir no phi H6a Kj nhfp cung phic dirc, la g tupng: con
+0.308	0.426	0.390	nieng cia menh tpo. Cung ti niz phi H6e Ki nhip cung phu the, la g
+0.305	0.406	0.221	trgng: con rieng cia ngubi phbi nghu.
+0.349	0.382	0.346	• Cung no be phi H6e Ki nhip tuytin "phu tat. l g tuong：
+0.308	0.360	0.074	co con rieng
+0.349	0.338	0.349	• Cung no boe phi H6a Ki nhap cung phu the, cung phu the
+0.308	0.318	0.390	chuyen phi H6a Lie nihip cung tir nir va dhuyin phi H6a Ki.nhip
+0.308	0.296	0.336	cung tat ach, la g tuong: c6 con khing phii do minh sinh ra.
+0.349	0.274	0.349	- Cung no bix phi Ht6a Lix nhip cung ti na, phi H6e Kinhgp
+0.308	0.253	0.390	cung tit iich, mh cung tit nir c6 sao dao hoa, la y tugng: menh tgo.co
+0.308	0.229	0.087	con ngoai hon
+0.349	0.209	0.349	- Cung no boc phi Hoa Lic nhip cung tie nG, khong phi H6a
+0.308	0.165	0.200	nguoi phoi ngau co con ngogi hon
+0.305	0.116	0.026	184
+0.497	0.120	0.200	TRUNG CHAL TC NT DAD SO-TOT HOA PHAI

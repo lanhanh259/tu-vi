@@ -1,0 +1,34 @@
+0.183	0.932	0.616	Van Xuong co Thai Co, Thai Am dong do, chi vE xinh dep.
+0.184	0.911	0.639	Van Xuong wa dong cung voi Tie Vi, Thien Phu, Thai Duong
+0.107	0.890	0.721	Thai Am, Thien Tuong, Van Khic, Ta Phu, Hiru Bat, Thien Khoi.
+0.109	0.868	0.122	Thien Viet.
+0.189	0.844	0.641	Van Xuong gip tam hoa cat thi chi vE phi quy. Van Xuong
+0.111	0.822	0.721	khong wa Hin Bat, Liem Trinh, Pha Quan, tir sat, Dia Khong, Dia
+0.111	0.800	0.150	Kiep, Hoa Kl.
+0.193	0.777	0.639	Van Xuong gap Liem Trinh, chi ve co tinh nhian ben ngoai
+0.113	0.756	0.725	Gip Pha Quan, nguoi phai ngau vat va. Van Xuong Hba Ki, vE hon
+0.113	0.733	0.228	nhan thieu hoc thirc.
+0.195	0.709	0.647	Van Xuong chi ve nhieu lan yeu duong. Gip sat tinh cing d
+0.115	0.685	0.713	cung menh hay cung phic durc, chu ve khong cat tuong, ngoai tinh.
+0.195	0.642	0.134	- Vin Khuc
+0.199	0.618	0.651	Chi ve co tai an noi, mang tinh dao hoa. Luan doan giong
+0.119	0.592	0.136	Van Xuong.
+0.201	0.572	0.651	Van Khtc dong cung voi Van Xuong. chi ve co nhieu tinh
+0.121	0.548	0.283	cam thi vid khue phong.
+0.203	0.526	0.656	Vin Khiic va Vin Xuong, met sao d cung phu the va mot sao
+0.123	0.503	0.740	d cung thifn di, chi vE ngudi phoi ngau duong danh d hai ngoai，
+0.125	0.477	0.538	nhumg gip sat tinh thi co nguoi khac G ben ngoai.
+0.207	0.456	0.660	Cung Tuat gap Van Khic va Van Xuong, chi ve de chia li.
+0.125	0.430	0.460	Vin Khie doc toa cing dE chudc tao hoa.
+0.207	0.382	0.152	- Thien Khoi
+0.211	0.360	0.583	Chi vE ngudi phoi ngau co gia the khong tam thuiong.
+0.211	0.338	0.662	Thien Khoi ua Thien Phi, Thien Tuong, Tir Vi, Vi Khic，
+0.129	0.312	0.745	Tham Lang, Pha Quan, Thai Duong,Thai Am, Ta Phu, Hinu Bt, Van
+0.131	0.288	0.584	Xuong, Vin Khic， "tam hoa cat"， L6c T6n, Thien Ma.
+0.213	0.238	0.146	- Thien Viet
+0.217	0.218	0.616	Co tinh dao hoa, chi vE gp quy nhan la ngudi khacgiti.
+0.217	0.195	0.663	Ki gip Vin Xurong, Van Khic, chi vE dao hoa, de co ttnh
+0.135	0.164	0.183	nhan ben ngoai.
+0.220	0.145	0.331	Luan doan giong Thien Kh6i.
+0.219	0.123	0.665	Thien Khoi va Thien Vift chia ra mot sao nhap cung phu the，
+0.139	0.067	0.251	KHAM THIEN GIAM BI CAP

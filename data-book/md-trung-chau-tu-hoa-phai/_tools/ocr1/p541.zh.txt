@@ -1,0 +1,35 @@
+0.275	0.920	0.242	6.4.9. Cung quan lfc tur h6a
+0.275	0.877	0.513	Cung quan I6c la cung vi khi s6 cua sinh menh, theo Tir Hoa
+0.216	0.855	0.572	phai, mbi mot cung diu co cung vi khi s6 cia no. Vidu nhu luic lugn
+0.216	0.833	0.572	dofn hon nhin xem c6 Iau dii hay khong, ngoai vifc quan sft cung
+0.216	0.812	0.569	phe the, trong difm tim hifu chi yfu khdc chinh Ja cung vi khi so
+0.216	0.788	0.572	cia cung phu the, tire la cung phic dic. Ddi voi gia dinh va bit dong
+0.216	0.768	0.572	sin, muon biet co gitr duge bat ding san hay khong, va muon biet
+0.216	0.745	0.572	mikc do trin quy gia dinh den dau, cing phai xem xet cung vi khi so
+0.216	0.723	0.331	cla cung dien trach, tike la cung tat ach.
+0.275	0.682	0.260	（1） Cung quan 16c t H6a Loc
+0.275	0.658	0.509	Cung quan LGc la diem then chot chung cia Linh vue tinh
+0.216	0.637	0.572	thin, diy la cung vi lien quan den su an nguy cia sinh menh. Lic
+0.216	0.613	0.572	Iuan dodn, tnurbe khil di siu vio chc van die trong menh bian, nhat
+0.216	0.590	0.572	Citth ban phal xem xet so qua tinh hinh cat hung cia sinh menh,neu
+0.216	0.570	0.089	pisdt hien：
+0.271	0.548	0.517	• Cung quan loe cia dal vin co Hoa Ki ［dai vin］ tring difp
+0.219	0.527	0.565	vei cung no boc cia thien bin, mi thiy cung no boc hay cung huynin
+0.219	0.503	0.550	ae cta thien bin tu Hon Ki hole co Hoa Loc hay Hoa Kilnam sinb）.
+0.271	0.482	0.517	• Cung n6 boe cia dai vin co Hoa Ki ldoi vin］ tring diep voil
+0.219	0.458	0.565	cung phu the cta thien bin, mi thly cung quan loc hay cung phu the
+0.219	0.438	0.520	cda thien ban tur H6a Ki ma co Hoa LAc hay Hoa Ki ［nam sinhj.
+0.271	0.417	0.517	Thi phai nhde nho menh tgo dsc biet chi y glir gin sire khide
+0.219	0.392	0.435	va lunu g su an nguy cta bin thin trong dai vin niy.
+0.271	0.372	0.517	Dubi day la cac y tuong co bin cia cung quan I6c tu H6a
+0.216	0.348	0.041	Loc
+0.271	0.327	0.517	（1） Se vi gic gin hinh tugng cia ban tlin hodc nang cao ti
+0.219	0.305	0.569	thiic, ma nhiee tinh ap i li tuing: nhumg vi hien tuong tu hoa khong
+0.216	0.285	0.572	cd tinh Iiu dai, lic bi kich thich mdi xay ra, cho nen se bi tinh trang
+0.216	0.263	0.572	chi sbi noi nhat thoi hobc lic dhiu sieng Nic sau luoi. Con Hba Loc
+0.216	0.238	0.572	Inim sinh］ thi co tinh phat quang, phat nhiet Iau dai, thai do hoc
+0.216	0.217	0.569	hank trong thoi con di hoc ha pham vi "di sin" tri thic kha rong.
+0.216	0.193	0.204	rong ma khong chuyen！
+0.271	0.172	0.517	（2） Bin thin co y thirc "da hoc da nang”， ban tinh khong
+0.216	0.122	0.033	542
+0.494	0.128	0.294	TRLNG CHAL TIVI DAU SO-TOHOA PHAI

@@ -1,0 +1,31 @@
+0.216	0.918	0.119	họp với nhau.
+0.275	0.895	0.509	Có duyên với người chung quanh, xem trọng tiên bạc, tự tu
+0.219	0.877	0.565	tự lợi, sáng suốt tải cán, có thể làm nghề liên quan đến kĩ thuật để
+0.212	0.853	0.097	mưu sinh.
+0.279	0.828	0.446	Sẽ mua bất động sản, có nhiều nhà cửa, có thế cho thuê
+0.279	0.808	0.502	Lúc phân chia gia sản sẽ có chuyện tranh giành. (Xin xem
+0.216	0.785	0.305	thêm mục liên quan trong chương 6)
+0.275	0.742	0.457	Cung điên trạch phi Hóa Quyền nhập cung phúc đức:
+0.271	0.720	0.517	Sinh hoạt gia đình không tiết kiệm, tiêu xài lớn, khá phô
+0.216	0.685	0.572	(rương Người phối nghu vì sự nghiệp mù rất bận rộn, thường phái
+0.216	0.653	0.435	giao tế thủ tạc để tranh thủ tình cảm đối tác làm ăn.
+0.275	0.610	0.457	Cung điền trạch phí Hóa Quyền nhập cung phụ mẫu:
+0.275	0.585	0.517	Cha mẹ rất chủ quan , ưa ra oai, uy nghiêm, khó chấp nhận
+0.216	0.563	0.342	lời nói nhẹ nhàng lịch sự của người khác.
+0.271	0.543	0.353	Sẽ không ngừng đầu tư vào biất động sản.
+0.271	0.498	0.305	(3) Cung điên trạch phí Hóa Khoa:
+0.275	0.453	0.416	Cung điền trạch phí Hóa Khoa nhập cung mệnh:
+0.275	0.432	0.513	Gia đình có giáo dục tốt, cuộc sống bình yên vui vẻ; mệnh tạo
+0.216	0.410	0.409	được gia đinh quan tâm, thỏa mãn với tố nghiệp.
+0.271	0.388	0.517	Lúc thiếu vốn liếng xoay sở, sẽ lấy bất động sản thế chấp để
+0.216	0.367	0.078	vay tiên.
+0.275	0.322	0.442	Cung điễn trạch phi Hóa Khoa nhập cung huynh đệ:
+0.275	0.300	0.509	Trong anh chị em có người làm việc trong ngành văn hóa
+0.216	0.278	0.082	giáo dục.
+0.301	0.257	0.431	ộc sống gia đình bình yên, ít tranh chấp với người kh
+0.301	0.237	0.461	h kẽ gia đình bình ổn thuận lợi, có thể cân đổi thu chi, t
+0.216	0.212	0.309	không nhiêu, nhưng không lo thiếu.
+0.268	0.188	0.517	Rất có duyên với người chung quanh, ra bên ngoài có trợ lục.
+0.275	0.148	0.435	Cung điễn trạch phi Hóa Khoa nhập cung phu thê:
+0.216	0.105	0.149	KHÂM THIỂN BISCH
+0.747	0.095	0.033	431

@@ -1,0 +1,33 @@
+0.268	0.918	0.517	Vọ chông ít sống chung với nhau, sinh hoạt tính giao không
+0.208	0.897	0.086	hòa điệu.
+0.268	0.875	0.431	Dễ có tỉnh nhân ở bên ngoài, nhiều đào hoa thị phí.
+0.275	0.828	0.379	Cung tật ách phi Hóa Kị nhập cung phu thẻ:
+0.271	0.808	0.483	Sự nghiệp không kiếm được tiên, việc làm không ổn định.
+0.271	0.785	0.520	Vợ chồng sinh hoạt tính giao không hòa điệu, sức khỏe của
+0.208	0.765	0.227	người phối ngẫu hơi kém.
+0.279	0.718	0.353	Cung tật ách phi Hóa Kị nhập cung tử nữ:
+0.275	0.698	0.513	Duyên phận bạcvới con cái, dạy dỗ con theo kiếu tâm trạng
+0.212	0.677	0.416	hóa, rất nghiêm khắc, mà cũng quá chiều chuộng.
+0.268	0.653	0.520	Sinh hoạt tính giao nhiều, dễ có đào hoa, đào hoa theo kiểu
+0.212	0.630	0.160	nặng về nhục dục.
+0.268	0.610	0.524	Ra ngoài dễ gặp tai họa, dễ mắc bệnh lây nhiễm qua đường
+0.212	0.585	0.082	tính dục.
+0.271	0.563	0.398	Nữ mệnh nên cần thận, dễ bị lưu sản, trụy thai.
+0.271	0.542	0.461	Công việc hay sự nghiệp khó kiếm tiên, khó phát triển.
+0.275	0.495	0.387	Cung tật ách phi Hóa Kị nhập cung tải bạch: |
+0.268	0.473	0.520	Là người có tâm cơ khó lường, khá xem trọng tiên bạc, sẽ vì
+0.212	0.453	0.253	bản thân mà trù mưu tính kế.|
+0.275	0.430	0.509	Chi ra nhiều mà thu vào ít, tiên bạc không thuận lợi, nỗ lục
+0.216	0.408	0.357	kiếm tiên, vì kiếm tiên mà tốn hại sức khỏe.
+0.268	0.385	0.461	Dễ mắc bệnh tiêm ấn, thường vì sinh bệnh mà phá tài.
+0.271	0.365	0.517	Nam mệnh vi bệnh mà hao tài; nữ mệnh kiếm tiên trong
+0.216	0.343	0.491	ngành giải trí, tính dục mạnh, có nhiều nhu cầu về tính dục.
+0.271	0.298	0.208	Cung tật ách tự Hóa Kị:
+0.271	0.278	0.513	Cơ thể ổm yếu, dễ mắc bệnh mạn tính hoặc ám tật triên miên.
+0.212	0.255	0.576	nhưng không đột ngột phát bệnh nghiêm trọng, khó mắc bệnh
+0.216	0.232	0.268	truyền nhiêm hay bệnh ung thư.
+0.268	0.210	0.517	Là người thắng thắn, không có tâm co, đầu óc ứng biến
+0.212	0.188	0.338	không lanh lẹ, tâm trạng không ổn định.
+0.271	0.165	0.357	Tính tình hơi kì quái, không tin ai thái quá.
+0.268	0.145	0.520	Bụng dạ không cỏi mở, tự tư tự lợi, có lúc sẽ vì lợi ích của bản
+0.747	0.092	0.030	391

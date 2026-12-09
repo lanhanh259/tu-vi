@@ -1,0 +1,37 @@
+0.308	0.919	0.387	cung phu the, cho nin thubc cung tam hop cia cung phu the, mot
+0.308	0.899	0.387	cung tam hop khsc cia cung phu the la cung thien di, cung thien di
+0.308	0.877	0.387	Ia cung vi tai bach cia cung phu the, cho nen ket csiu va tir hoa tuong
+0.308	0.855	0.387	cua cung phic duc va cung thien di lh uu hay liet, doi voi vin de
+0.305	0.833	0.387	thinh hay bai trong sinh hoat tinh cim vo ching, clng ding mjt vatl
+0.305	0.813	0.118	tro rat la quan trong.
+0.349	0.788	0.344	Cung tur chinh cua cung phu the trong mnenh ban la cung tat
+0.308	0.769	0.385	ich, cung quan lic, cung phu mlu. Cung tamn hop cia cung phu the
+0.308	0.746	0.387	I cung thien di, cung phdc dic, cung tht ach cia nguyin cuc la co
+0.305	0.726	0.390	the cin "ta"， Lh cung vi giso Wf dbo hoa cia ngwbi phoi nghu; cung
+0.305	0.704	0.387	quan We cia nguyen cuc lh su nghitp cia "ta"， lh menh o ben ngoil
+0.305	0.682	0.387	cia ngvoi phoi nghu: cung phu mlu cia nguytn cuc la ve be ngoal
+0.305	0.660	0.387	cia “ta'， lh the thi bach cio nguoi phli nghur cung thien di cia
+0.305	0.636	0.387	nguyin cuc lh minh xult ngoel cia "ta"， lh tifn thil cia nguii phoil
+0.305	0.614	0.387	nghu; cung phic die cia nguyin cuc lh phic khi cia "ta'， lh su
+0.305	0.591	0.387	nghitp cia ngubi phoi ngiu. Do do cung tam phuong va cung t
+0.308	0.569	0.385	chinh cia cung phu the khong nhing tuong quan mjt thiet voi chi
+0.305	0.544	0.285	nhin cia menh ban, ma con cing chung hoa phic
+0.346	0.524	0.349	Vi vay. cung phu the phi H6o LAe hay H6s Ki. nhip hay xung
+0.308	0.503	0.385	chieu cung tam phuong vi nir chinh cla cung phu the, hofe cung tam
+0.305	0.480	0.387	phuong vi cung ti chinh cia cung phu the phi H6a LAc hay H6a Ki
+0.305	0.456	0.387	nhip holke xung chitiu cung tam phuong va cung th chinh cia cung
+0.305	0.436	0.387	mfnh, se tao thanh cht hung hoa phdc, anh hubng rat Jom dehn su
+0.305	0.412	0.159	thanh hay bal cua menh tao.
+0.346	0.389	0.346	Ding che sao o cung phu the de xem ch tinh cia nguoi phoi
+0.305	0.370	0.221	nghu （khong. bao g5m tir hba）， nhur sac：
+0.356	0.347	0.254	Ti Vi ngubi phbi ngiu co gibo duc co khi chy
+0.356	0.327	0.326	Thien Cor. ngwoi phbi ngau nhifu io tuong, thong min
+0.305	0.305	0.077	nhiEu tam co.
+0.346	0.279	0.346	- Thai Duong:nguti phsi ngitu khing ua bi nguoi khac quain
+0.305	0.261	0.267	thdic, khi vat va （vi Thai Duong lh sao dich ma）.
+0.346	0.237	0.346	- Vi Khic ngutri phoi ngiu rat ham Lam an, tinh todn tinh tE.
+0.305	0.217	0.249	khs sing suot, kha nang tinh thin su nghitp.
+0.349	0.194	0.344	- Thien Ding: nguoi phii ngiu huabi bithng thich huing thu.
+0.308	0.175	0.085	da tinh dE cim，
+0.346	0.153	0.346	- Liem Trinih: ngubi phsi ngau hay ghen, lam vifc di xung
+0.492	0.109	0.200	TRUNG CHAD TE NI DAL SO-TU HOA PHAI

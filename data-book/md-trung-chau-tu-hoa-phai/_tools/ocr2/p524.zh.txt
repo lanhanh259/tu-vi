@@ -1,0 +1,15 @@
+0.308	0.918	0.185	oai him, ma la thieu quyet dokn
+0.346	0.897	0.346	• Cung dien trach: Thien Khike nhip thi khong ai bitt minh
+0.308	0.877	0.313	tgo co nha; Thien Hu nhap thi rot cufe cing ching cigi
+0.349	0.854	0.344	• Cung phic dike: Thitn Kh&e nhip thi phic phsn bac, tuai
+0.308	0.833	0.385	gia co dic; Thien Hu nhip thi khing co tien bec, den gih vin tay
+0.308	0.811	0.041	trang.
+0.346	0.790	0.346	•Cung phu miu: Thitn Khde nhip thi tinh thin Lanh nhat.
+0.310	0.769	0.379	noi khing nen lot nhung day khing phal la g cia cha me: Thitn Hu
+0.310	0.749	0.379	ahip thi gia dinh don than, cha me khdng luing todn, kh6 duos
+0.308	0.726	0.236	hubng su yiu thuong che cho cia cha me.
+0.344	0.684	0.349	Ghi chi: Thifn Khbe, Thitn Hu c6 tao thinh bat dn trong
+0.305	0.660	0.387	cung hay khong. con phbi xemn tinh hinh cung phi hda va sur chuEt hoa
+0.308	0.638	0.387	cia chinh tinh, chinh tinh cit thi con co giai cinu, chinh tinh hung thi
+0.308	0.618	0.387	moi tieu ma, cing tan. Thitn Kik, Thitn Hu tuy cha vE co tang bio
+0.308	0.596	0.267	hitu, nhung gip cat tinh thi vin co thf gili cin

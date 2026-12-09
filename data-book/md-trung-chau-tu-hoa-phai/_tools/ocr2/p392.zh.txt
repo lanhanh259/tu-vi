@@ -1,0 +1,38 @@
+0.305	0.918	0.392	nhau. Ve phuong dien Thien Luong, no cing se vi luc tac ding cia
+0.305	0.899	0.392	cung Mio thude mnie, cung Diu thube kim, Bh dis khi khie nhau ma
+0.305	0.875	0.203	bi anh huong manh yeu khac nhau.
+0.346	0.854	0.351	Thai Duong la sao quan quy. quang minh lbi lac, chi vE cong
+0.305	0.833	0.390	danh, quyin quy. trong danh khong trong Iol, chi ve qug ma khong
+0.305	0.811	0.390	chi vE phi, tinh cach duong crong, Laxc quan, khing khai, hifu
+0.305	0.786	0.390	thuan cham lo cho gia dinh, co long ciru sE pho nguy. Thai Duong
+0.305	0.768	0.390	cang gidng Tir Vi va Thitn Phi, thich durge iach quuan trieu cing'，
+0.308	0.744	0.387	wa ghp chc cht tinh Van Xuong, Vin Khdc, Thien Khdi, Thien Viet, Ta
+0.305	0.722	0.390	Phu, Hinu Bit dE lam ting thim quy khi cho chch cuc, chi ve ngudi
+0.305	0.704	0.390	nay tid kiem van va, cube doi co thf co thinh tuu Ion. Mirc a0 duc
+0.305	0.680	0.390	vong truy cfiu quyin thf va danh vong cis Thii Duog chi kem Ti
+0.305	0.658	0.390	Vi Tinh hinh no o trong menh ban co thE dodn ra thanbh tu cao thiip
+0.308	0.636	0.387	vE hoc vin va su nghitp cia mft nguot. Nhung Thai Duong cing co
+0.305	0.616	0.156	ham y hinh kh.dc va thi phi.
+0.346	0.594	0.349	Hai sao Thai Duong vh Thil Am Ih chp sao phoi hop voil
+0.308	0.572	0.387	nhas, Nic cs nhin mang Thii Duong vi Thii Am o tren troi dura vo
+0.308	0.552	0.387	menh bin Tir Vi DSu S5, la him chira rat nhieu huytn co. Neu nbt
+0.308	0.527	0.387	trong the gioi Ti Vi Dfu S5 ngudi ta Ly hai sao nday Lam chi deo thi
+0.305	0.507	0.390	cang khong phai lh qus; thuc ra, Ti Vi lh troi, Thien Phi lh dat, ban
+0.305	0.487	0.244	nghy c6 Thali Duong ban dem co Thal Am
+0.349	0.463	0.346	Thai Duong xuit hifn vbo ban ngly （ti Din diin Ngo）， thi
+0.308	0.443	0.387	Thsi Am tat nhien se xuit hifn vio ban dem （tr Thin deh TD）. Ngudt
+0.308	0.421	0.387	duoc Nhit, Nguyet dbc vi thi doi nguoi it kh6 so, ch tinh Cai khai la
+0.305	0.399	0.387	cbi mo, chi dong, tich ourc. tu tin, nhift tinh va co khi chat Linh dgo，
+0.308	0.377	0.387	lic gip vin de khG nio cing se de vuot qus, nguei khsc gidi hay
+0.308	0.355	0.387	ding gici deu thich ho, c Nic bifu hifn b ngoli cia ho qud ur lac
+0.308	0.335	0.385	quan, nhumg noi tam thuc ra dang iin dhia nhifu difu uu phien.
+0.308	0.313	0.387	Durbi anh mit troi tht phai co bing ram, vi vay cung tam phuong cia
+0.308	0.291	0.387	Thai Duong Iuon Iubn thay Cu Min. Ngubi co Thhi Duong mat sang
+0.308	0.268	0.387	thuing thay y chi khing duor kitn dinh, ci s6i nGi nhat thoi hofc
+0.308	0.247	0.387	iic dsu sieng Nic sau habi, hio nhodng mi khing c6 thure chat, nguis
+0.308	0.227	0.387	nay noi tim lo nghi nhifu, cing kha viat va. Nhjt, Nguyet con dei
+0.308	0.205	0.387	biflu cho cha me, cho nin co lien quan din duyin phin tinh than va
+0.308	0.184	0.387	sur che cho cia bac trubng bsi ve phuong difn spr nghifp, tai chinh
+0.308	0.162	0.082	cia minh tao.
+0.308	0.114	0.021	392
+0.497	0.120	0.195	TRLNG CRAL TO WI DAU SO -TUT HOA PHAI

@@ -1,0 +1,38 @@
+0.140	0.935	0.591	Khic, Tham lang" thi den trung nien moi co the phat dat.
+0.213	0.914	0.639	Vi Khuc va Thien Tuong ma dong cung, at se hoi chieu vai
+0.138	0.892	0.715	Tir Vi. Truong hgp d cung Dan uru hon a cung Than. Vi Vu Khic va
+0.138	0.869	0.715	Thien Tuong o cung Dan se hoi hop voi Tu Vi o cung Ngo, nhap
+0.138	0.847	0.715	mieu; hom la a cung Than hoi hep voi Tir Vi o cung Ti. Ba sao Vi
+0.138	0.826	0.715	Khic, Thien Turong, Ti Vi tuong hoi, chu ve nguon tien tai thinh
+0.136	0.803	0.717	vuong. Neu gap them sat tinh, thi lai chu ve dua vao tay nghe kheo
+0.136	0.781	0.425	hoac kien thirc chuyen mon de kiem tien.
+0.211	0.759	0.641	Vi Khuc, That Sat, neu khong gap sat tinh, chu ve kiem tien
+0.135	0.736	0.719	bang hai ban tay trang nhumg lam nen. Gip Hoa L6c hoic Loc Ton，
+0.136	0.714	0.719	chi vE du gia, den van nien cing co tich liy duroc chit it. Neu co sat
+0.136	0.692	0.717	tinh, thi hoanh phat hoanh pha, phat len mot cach dot ngot roi suy
+0.133	0.670	0.719	sup ciing rat nhanh chong. NEu sat tinh co Thien Hinh hoi chieu, chi
+0.133	0.648	0.719	vE vi tien bac ma sinh nan tai. Co Kinh Duong d6ng do, hoic Hoa
+0.133	0.626	0.719	Tinh dong do, thi co tranh gianh, cuop doat, trom cap; cang khong
+0.133	0.602	0.320	nen gap Am Sat hoac Kiep Sat.
+0.209	0.581	0.643	Vi Khic, Pha Quan, chi va tien den tien di; di co them Loc
+0.133	0.558	0.719	T6n, Hoa Loc, Thien Ma, cing kho tich liy duroc tiln cia. Nhumg
+0.133	0.536	0.719	neu co Thien Phu o cung phu the, vi cung phu the hoi hop cac sao
+0.133	0.514	0.690	cat, nen co the nha sirc cia nguoi phoingau ma gitr duoc tien cia.
+0.207	0.470	0.169	（5） Thien D6ng
+0.207	0.447	0.643	Pham Thien D6ng d cung tai bach, tat se chi vE tay trang lam
+0.133	0.424	0.721	nen, hoic chi ding von nho ma phat dat. Vi vay phan nhieu chi ve
+0.133	0.402	0.684	sau trung nien moi 6n dinh, den van nien moi co tien cia tich liy.
+0.209	0.380	0.645	Thien Dong co Loc Ton, Hoa Loc, Thien Ma hpi chieu, nhat
+0.133	0.357	0.130	dinh du gia.
+0.209	0.334	0.643	Neu gip cac sat tinh Kinh Duong, Da La, Hoa Tinh, Linh
+0.133	0.312	0.719	Tinh, Dia Kiep, Dia Khong hoi chieu, con gap them Long Tri，
+0.133	0.290	0.719	Phurgng Cac, thi nho ki xao, nghe thuat ma nen su nghiep. con la
+0.133	0.267	0.569	ngvoi co phong thai danh si, nhumg khong the giau co.
+0.209	0.246	0.643	Hai sao "Thien Dong, Thai Am" dong cung. gap cat tinh, tuy
+0.136	0.225	0.717	tay trang lam nen, nhung cing chi ve c6 thu hoach bat ngo. Loai thu
+0.136	0.201	0.602	hoach bat ngo nay khac voi "Hba Tham"， "Linh Tham"
+0.731	0.201	0.119	，it co tinh
+0.136	0.180	0.717	canh tranh hay phat len mot cach nhanh chong. ma chi chi ve gip co
+0.135	0.158	0.520	hoi bat ngo. Neu gap them sat tinh thi khd tich tu.
+0.136	0.111	0.037	392
+0.456	0.114	0.396	TRUNG CHAU TU VI DAU SO -TAM HOP PHAI

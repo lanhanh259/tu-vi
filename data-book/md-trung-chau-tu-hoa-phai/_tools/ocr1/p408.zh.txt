@@ -1,0 +1,31 @@
+0.279	0.918	0.509	Ngudi phoi ngiu ci tinh manh, de kich ding, khong.cam tam
+0.219	0.895	0.569	bi nguoi khac lira gat, khong thich bi thua thiet, hay so do vbi nguoi
+0.216	0.875	0.572	khac; ong chi, cap tren co the manh hon. nguii phai nglu cing se so
+0.216	0.850	0.472	do thi phi. （Xin xem thim muc lien quan trong churong 6）
+0.279	0.807	0.420	Cung no boc phi Hoa Quyen nhip cung quan l6c：
+0.275	0.785	0.513	Ban be cd tai nang ch tinh manh, khong chiju thua, o thal
+0.216	0.762	0.416	giip minh tgo phat trien cong vifc hay sur nghiep.
+0.275	0.740	0.513	Cong viec hay sur nghiep co the phat trifn: neu nhim chirc si
+0.216	0.718	0.309	de thang titn, quyitn cao chirc trong.
+0.271	0.695	0.517	Ngubi phoil ngiu bin ron Lam vifs, de ton hai stre khbe, co
+0.216	0.672	0.554	duyen vsi ngubi chung quanh, nhung cing di gap nan tai bit ngd.
+0.279	0.628	0.439	Cung no boc phi H6a Quyin nhap cung dien trach：
+0.275	0.607	0.513	Giao du ban be 6n dinh, co thf duy tri Liu dal, cang Ifu cang
+0.216	0.585	0.086	thin tinh.|
+0.275	0.562	0.446	Chieu dii ban be d nhh qud sang trong vh pho trrong.
+0.275	0.542	0.509	Ngubi phoi nglu ndm quyin trong.nhi, co nghit chuyen mon
+0.216	0.518	0.361	dE muu sinh, co tham vong cao vt tftn bac.
+0.271	0.495	0.517	Nguoi phoi ngliu co nang luc tinh duc khd manh, df co dho
+0.216	0.472	0.045	hoa.
+0.275	0.427	0.428	Cung no bocphi Hoa Quyin nhap cung phic dirc：
+0.271	0.403	0.517	Ban be ura tgo sur chi g, thich ph6 truong. co ning Juc kitm
+0.216	0.382	0.420	tfin, ldic thu tac ban be thuing xuit tien nhftu hon，
+0.268	0.358	0.520	Menh tgo c the duge thira ke t6 nghifp ma phat duong quan
+0.216	0.338	0.037	dai.
+0.275	0.293	0.428	Cung no boc phi H6a Quyin nhip cung phu miu：
+0.271	0.270	0.517	Sur nghiep cia cha me gip nhieu canh tranh, co phht trien tir
+0.216	0.248	0.123	nho thanh lom.
+0.271	0.225	0.517	Ban Bve ura sai bio minh too. gay ap luc cho menh tao; neu la
+0.212	0.203	0.346	nir menh, da bi ban be khac gioi xim hai.
+0.268	0.157	0.275	（3） Cung no bic phi Hoa Khoa：
+0.747	0.085	0.033	409

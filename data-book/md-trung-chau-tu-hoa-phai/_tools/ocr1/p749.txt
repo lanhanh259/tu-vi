@@ -1,0 +1,31 @@
+0.216	0.918	0.394	10.1. LUẬN ĐOÁN HÔN NHÂN TÌNH CẢM
+0.275	0.873	0.390	10.1.1. Phi cung hóa tượng của cung phu thê
+0.275	0.830	0.513	Nguyên tắc luận đoán hôn nhân tình cảm, thông thường lấy
+0.216	0.808	0.572	cung phu thê làm chủ, nhưng cung phu thê có ba loại: nguyên cục,
+0.216	0.787	0.349	đại vận, lưu niên, lấy loại nào làm chuẩn?
+0.271	0.763	0.520	(1) Cung phu thê của nguyên cục, cung phu thê của đại vận,
+0.216	0.742	0.572	cung phu thê của lưu niên, một là thiên bàn, hai là địa bàn, ba là
+0.216	0.720	0.572	nhân bàn. Đây là "thiên địa nhân". Thiên bàn thuộc tượng không
+0.216	0.698	0.572	gian; địa bàn thuộc tượng thời gian; nhân bàn thuộc tượng ứng số.
+0.216	0.678	0.572	Trong Bắc phái Từ Vi Đấu Số nói chung, trong Khâm Thiên môn nói
+0.216	0.653	0.572	riêng, đêu theo nguyên tắc thiên nhân họp nhất, dùng địa làm trung
+0.216	0.632	0.576	gian; tức đại vận phải quy về nguyên cục để lấy tượng mà ứng số ở
+0.216	0.612	0.572	lưu niên, lưu niên phải quy vẽ nguyên cục nhưng lấy đại vận để
+0.216	0.587	0.572	phân biệt: cũng vậy, lưu nguyệt phải quy về đại vận, nhưng lấy lưu
+0.216	0.565	0.572	niên để phân biệt; như vậy mới có thể nói "có tượng ắt phải có vật".
+0.216	0.543	0.245	mà không rơi vào chỗ mơ hồ.
+0.275	0.522	0.513	(2) Mỗi một cung đều phân ba cấp, một cấp quản một cấp.
+0.216	0.498	0.572	đây là thứ tự lớn nhỏ. Từ hóa của nguyên cục quy về mệnh bản
+0.216	0.477	0.572	nguyên cục, là tượng thuộc cách cục; lúc tứ hóa của nguyên cục gặp
+0.216	0.453	0.572	tứ hóa của hành hạn đọi vận hoặc lưu niên mới ứng cát hung: lúc tử
+0.216	0.433	0.572	hóa của đại vận gặp tứ hóa của hành hạn lưu niên hoặc lưu nguyệt
+0.216	0.408	0.572	mới ứng cát hung; lúc tứ hóa của lưu niên gặp tứ hóa của hành hạn
+0.216	0.387	0.572	lưu nguyệt hoặc lưu nhật mới ứng cát hung. Kôi xem bạn hỏi góc độ
+0.216	0.367	0.572	nào? Hỏi về cách cục của người phối ngẫu? Hỏi về tình cảm vợ
+0.219	0.343	0.565	chông trong đại vận này? Hỏi về tình cảm vợ chồng trong lưu niên
+0.216	0.323	0.457	này? Lúc đó mới có căn cứ để chọn cấp nào làm chuẩn.
+0.271	0.278	0.517	Theo Khâm Thiên môn, "cách" chi là "tượng", không có cát
+0.216	0.257	0.572	hung, có tượng rồi ắt sẽ có sự vật của nó, cát hung họa phúc phải đợi
+0.216	0.235	0.242	đến hành hạn mới hiền hiện.
+0.216	0.115	0.030	750
+0.487	0.122	0.297	TRUNG CHÂU TỬ VỊ ĐẦU SỐ - TẾ HÓA PHẢI

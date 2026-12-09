@@ -1,0 +1,35 @@
+0.212	0.918	0.178	xuong ki, de huthai.
+0.275	0.873	0.357	Cung tir nir phi Hoa Ki nh@p cung lat ach：
+0.271	0.853	0.517	Con cai co the chat yEu, tinh cam bac beo, de tam trang hda，
+0.212	0.828	0.580	se kha vat va: de co y kitn khong hop voi cap tren, khd dugc die bal.
+0.212	0.807	0.580	nang di, van thi cir kem: con cai bat hieu; dich ma, lang bat tha
+0.212	0.785	0.580	huong, khong nen hop tac, co tugng bi giam bat, ton that. Ve chong
+0.212	0.762	0.580	menh tao sinih hoat tinh giao khong hba dieu; dao hoa deo theo
+0.212	0.740	0.584	ngudi, tinh duc manh; nfu minh tao c6 dio hoa, se thien ning nhuc
+0.216	0.718	0.572	duc, dsi tuong thuong Ia qua phu hay phu nir lom tu6i; nir menh di
+0.216	0.698	0.572	bi khinh bac, d& ngoai tinh, li hon. Menh tao di truytn benh tat cho
+0.215	0.674	0.580	con cai; khong con trai. co cing kh6 nubi: neu c6 hop tdc lam in, se
+0.212	0.652	0.580	khd vit vi, di gop phitn phirc, rae roi, thim chi la pham quan phi
+0.216	0.630	0.576	do d6 mi gily ra t6n that: thuing co dich mi vien du tha huong. Neu
+0.212	0.607	0.576	cung tat ach chuydn phi Hoa Ki quay lai nhap cung tir na, la g tuong：
+0.212	0.585	0.580	ngheo doi, ddi tuong Ih ngubi di ket hon hoie Ion tu6i. Neu cung sft
+0.216	0.562	0.580	ach chuydin phi H6a Ki nhip cung tai bach, la y tuong: ding tien
+0.216	0.538	0.576	mua dio hoa, holc kifim duoc titn Jien quan din nginh giai tri. Neu
+0.212	0.518	0.580	cung tat ach chuytn phi Hoa Ki nhbp cung no boc, lay tuong: c dbo
+0.212	0.495	0.323	hoa, doi tuong Ih ngubi chura kat hon.
+0.275	0.450	0.375	Cung tir nor phi Hoa Ki nhap cung thien di：
+0.275	0.430	0.517	Con cli nen roi gie dinh som, ra d rieng phin nhitu khong co
+0.216	0.407	0.576	con trai, co cang khb nudi, holc cb con tral cang nhur khong, vi 1om
+0.219	0.385	0.569	Ien si di xn, it gip menh tgo. Menh tgo khong co dio hoa （ban tinh
+0.219	0.362	0.569	Khong thick）， khong nen hin hap trong sur nghifp: khong dugc "choi
+0.216	0.342	0.576	hui"， cang khong nen Jam nguoi bio dam, neu khong si c ton that
+0.216	0.318	0.576	Iom: thuing bon ba chc noi, rit it khi dinh cur mot cho, phai thue nhi
+0.227	0.296	0.551	. NEu dong thoi cung tir nir phi H6a Lic nhap tam phurong ci
+0.227	0.275	0.554	ung ti nG, la y tuong: khong co duyin voi con trai. NEu cung phl
+0.216	0.252	0.576	the tu H6a Ki, la y tugng: sinh con gai nhieu hon. Nfu cung minh
+0.216	0.230	0.576	hose cung thien di cing tu Hoa Ki, la d& hur thai, co con ghi nhieu
+0.216	0.208	0.576	hon; menh tao co tugng dich ma, ra nubc ngoai, nen phong sur cs
+0.216	0.185	0.104	giao thong.
+0.275	0.163	0.513	Cung tir nir phi H6o Ki nhap cung thien di xung cung menh，
+0.219	0.145	0.561	la ytuong: khong nen hop tsc voi ban be, se bat loi doi voi menh tao.
+0.216	0.098	0.156	KHAN THIEN BI NGHI

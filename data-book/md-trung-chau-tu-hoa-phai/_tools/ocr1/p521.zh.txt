@@ -1,0 +1,37 @@
+0.275	0.920	0.238	（1） Cung tit ich ty Hoa Loc
+0.271	0.898	0.517	Cung tait ach la cung vi mang tinh noi tai, thube loai khong
+0.212	0.878	0.576	bitiu 10 ra bin ngoai, la cung vi chi ve 1Q va con la noi tang chia
+0.212	0.855	0.576	nhing dieu siu kin nhat cia tam hon; n6 clng La cung vi chi ve co
+0.216	0.833	0.572	the manh hay yeu. Ldic cung tat ach tu Hoa Loc se khdc v6i trring
+0.212	0.812	0.576	hop cung menh tu Hoa Lac; vi cung tst ach nhur da thuat & trubc, chi
+0.216	0.790	0.572	se "ngim hira"， "ngim cong nhan"， ma khong phai la hanh dong
+0.216	0.767	0.572	tham du hay thue hien chirc trach mot cach thuc te; con cung menh
+0.216	0.745	0.468	tu hba la cach hanh sir sau khi tam y bien dong thay doi.
+0.271	0.722	0.517	Dubi diy la cac y tuong co bin cia truing hop cung tat ich
+0.216	0.702	0.104	tu Hoa Loc
+0.275	0.680	0.513	（1） Se khong co sur kien tri tuin thi nguyin tac, nen lc gip
+0.219	0.657	0.565	vin de tranh chap nghiem trong, thuimg thuimg ho si nhuong bo，
+0.219	0.635	0.565	hose khong gioi hon thua voi nguoi khic. Tu Hoa Lic la co do lugng
+0.216	0.613	0.572	"cubi mot chi de xda bo an ofn"， nhuing co tur duy nhur viy khong co
+0.223	0.592	0.558	vghia Ia lic nio gip tranh chiip thi ho cang thoai lui, ma can pha
+0.223	0.572	0.558	shp lic kich dong, co chf tur Hoa Loc moi cd thE xay ra, vi viy co th
+0.216	0.545	0.572	xuit hien tinh trang mot nim trudc thi dong y hoa giai, nhung mot
+0.219	0.525	0.335	nim sau thi g lot khic, thay doi bit dinh.
+0.275	0.503	0.509	（2） ~Ty hoa" Ia "phan img” hay "phin xo" oau khi bi ani
+0.216	0.480	0.572	hubmg tot hole xfu do bi ngoot luc kich thich. Hien tuomg ty hoa d
+0.219	0.458	0.565	curig tot ach cling cd thd xem la thc dung phu cia vife ding thude，
+0.219	0.437	0.565	day la huten tuong phat phi khong binh thuong, hoke khi qguan sumng
+0.216	0.415	0.502	Ion, ve benh li c6 the quy nep vio nhiom rsil loan chuyfin hoa.
+0.271	0.392	0.517	（3） Di chc sao toa thi cung menh hay cung quan Ioc chd vet
+0.216	0.372	0.572	menh tao khong phai la loai ngubi hftn Janh, ma 1a ngubi co tam tinh
+0.216	0.348	0.572	hung hin, nhug cung tat ach tur Hoa Loe thi vin con co chit long
+0.216	0.328	0.387	nhan hoie con c the thba hifp, thurong luong.
+0.271	0.305	0.517	（4） Cung tat ach c6 Hoa Loc fnam sinh］ la y tuong: co tinh lac
+0.216	0.282	0.572	quan, tinh cam va siie turing tuong phong phi, day la dac tinh t
+0.216	0.262	0.572	nhien troi sinh; con tu H6a Loc Ia nhan t5 hau thien, xay ra trong
+0.216	0.238	0.572	tinh hubng khong con cach nao khac, hosc Jic bi kich dong moi xuat
+0.216	0.217	0.572	hien, cho men co the noi la: thuring hay Lam trai voi nguyen tde minh
+0.216	0.195	0.059	dat ra.
+0.275	0.173	0.513	（5） Ngubi c6 Hoa Loe ［nam sinh］ cung tat ach xir su rit tot，
+0.216	0.125	0.033	$22
+0.491	0.128	0.297	TRUNG CHAU TO' VIDAU SO-TU HOA PHAE

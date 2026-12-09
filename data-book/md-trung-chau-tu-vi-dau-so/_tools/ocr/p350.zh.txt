@@ -1,0 +1,38 @@
+0.131	0.937	0.723	hing binh tran thu bien cuong”（领百万雄师镇守边 Lanh bich uan
+0.131	0.914	0.294	hing sae tran thi bien crong）.
+0.207	0.892	0.647	“Vi Khic, Tham Lang" ding d6, thich hop kinh doanh buon
+0.131	0.869	0.723	ban. Neu lam viec trong chinh gidi thi nhieu tham vong, khong bang
+0.131	0.846	0.725	lam an kinh doanh, du ban tinh bao hay muu tinh kiem lgi, cung
+0.131	0.824	0.725	khong roi vao hung hiem. Co Hoa Tinh va Linh Tinh dong do, khong
+0.131	0.802	0.725	bang cach cuc thuan "Hba Tham" hay "Linh Tham"， lam an kinh
+0.131	0.778	0.565	doanh thi chu ve hoanh phat, nhung cung hoanh pha.
+0.209	0.758	0.647	Neu Vi Khiic Hoa Ki, thi lam an kinh doanh at chi ve nhieu
+0.131	0.733	0.725	len xuong, troi sut, khon kho trung tring, vi vay nen lam thue huong
+0.131	0.711	0.725	luong thi hon; nhung su nghiep trong qua trinh phat trien van gip
+0.131	0.690	0.725	nhieu song gid, trac tro, hoic thuong hay co phan img sai lam, hanh
+0.131	0.666	0.507	dong khong mang lai hieu qua tot cho ban than.
+0.209	0.644	0.649	Vu Khic neu gap tir sat tinh, Dia Khong, Dia Kiep, Thien Hinh，
+0.131	0.621	0.727	Dai Hao, thi cuoc doi gip nhieu tinh huong boi roi khoxir, tro ngai, thi
+0.131	0.599	0.669	phi, muu tinh nhieu ma thanh turu it, vat va nhieu ma thu hoach it.
+0.207	0.576	0.651	"Vi Khuc, Thien Phi" d cung Ti tot hon d cung Nge, co the
+0.131	0.554	0.725	theo nganh tai chinh kinh te, ke toan, la nhan tai quan li tai chinh
+0.131	0.530	0.725	chuyen nghiep. Neu co cat tinh hpi chieu, lei gip tam hoa cat, la lanh
+0.131	0.508	0.725	dao ve tai chinh kinh te, nam quyen tai chinh mot phurong. Gap Loc
+0.131	0.483	0.725	Ton, Thien Ma thi thich hop lam an kinh doanh. Gip sat tinh hoi
+0.131	0.462	0.725	chieu, thi co the la chuyen gia ve thiet ke, khoa hoc ki thuat, nghe
+0.131	0.440	0.725	thuat. Co Van Xuong, Van Khic va Long Tri, Phurong Cac ding do
+0.131	0.417	0.392	hoac hoi chieu thi lai chi ve phat dat.
+0.207	0.395	0.649	"Vi Khic, Tham Lang" dong do, gip cat tinh thi nen theo
+0.131	0.371	0.723	nganh kinh doanh buon ban, nghe nghiep nen co tinh tieu ding, tinh
+0.131	0.350	0.723	trang diem, trang tri. Neu hoi hop voi Liem Trinh Hoa Ki, thi su
+0.131	0.327	0.723	nghiep tien tai van co luic gap tro ngai, khong nen dau co; di ban
+0.131	0.304	0.721	tinh bao hay muru tinh kiem loi, cing nen xem xet ki tinh hinh, neu
+0.131	0.281	0.355	khong se chu ve pha tan, that bai.
+0.205	0.259	0.649	"Vi Khiic, Thien Tuong" dong do, chu ve tinh kiem van vo.
+0.131	0.237	0.721	thich hop lam viec trong chinh gioi, hoac gia nhap quan doi hay canh
+0.129	0.214	0.723	sat, lam cong tac bao an. Neu lam an kinh doanh, thi khong gibi quan
+0.129	0.193	0.721	li tai chinh, luic su nghiep phat trien se de co phan img sai lam, hanh
+0.129	0.169	0.723	dong khong mang lai hieu qua tot cho ban than. Nhung neu co cac
+0.129	0.147	0.589	sao cat hoi hop, thi co the theo nganh tien te, ngin hang.
+0.129	0.103	0.234	KHAM THIEN GIAM BI CAP
+0.805	0.099	0.039	353

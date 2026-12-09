@@ -1,0 +1,37 @@
+0.135	0.932	0.717	gbc, sirc manh hai ben manh then. Cang xiu hon la, vao nam Nham
+0.135	0.911	0.718	Tuat co Vi Khic Hoa Kio cung Giap Dan den hpi chieu; toan ba tinh
+0.135	0.888	0.718	he d cung menh cua luru nien bieu thi co ton thuong thupc kim. Sau
+0.135	0.866	0.720	khi tim ra cung vi xau nhat trong dai han,tiep theo fim luru nien xau，
+0.133	0.845	0.412	la quy tac 4 cia phep quan sat cac sao.
+0.207	0.820	0.648	Roi ching ta lai truy tim tiep, xem nam Quy Hoi ke tiep d
+0.133	0.798	0.720	cung tat ach, la nam bi Van Xuong Luu Hoa Ki cua cung Mii, va
+0.133	0.775	0.724	Thien Co Hoa Ki cua cung Ti hoi chieu. Cung Mau Nge la cung tat
+0.133	0.753	0.720	ach cia luru nien, co Tu Vi va Kinh Duong dong do, Kinh Duong nay
+0.133	0.730	0.724	bi Kinh Duong cua dai han xung dong. hoi hop voi "Liem Trinh，
+0.131	0.707	0.724	Thien Phu" va Thien Hinh cua cung Nham Tuat, con bi Tham Lang
+0.133	0.685	0.719	Hoa Ki cua luru nien turong xung, them vao do con cd Thien Hu va
+0.131	0.662	0.726	Thien Khdc dong do, lai hoi Dia Kiep cia cung Dan. Cho nen co the
+0.131	0.640	0.723	luan doan, menh tao vao nam Quy Hoi phai bi phau thuat. Sau khi
+0.131	0.617	0.723	tim ra su kien, tiep tuc truy xet tinh huong cia nam ke tiep, la quy
+0.129	0.597	0.341	tic5 cia phep quan sat cac sao.
+0.203	0.553	0.639	Sau day ching ta thir phan tich mot tinh ban cua nam menh.
+0.203	0.528	0.651	Nhu trong hinh 271, dieu khieh nguoi ta chi y nhat la d cung
+0.131	0.507	0.725	mfnh co Thien Co H6a Ki d6ng do voi Hba Tinh; nhumg cung thien
+0.131	0.485	0.725	di （cung than） lai la Thai Am Hba Quyen dong d6 vbi Loc T6n. Vi
+0.131	0.460	0.704	vay co the luan doan, menh tao loi ve tien tai neu roi xa que huong.
+0.203	0.438	0.651	Nhung Thai Am lac ham, hoi Thai Duong Hoa Khoa d cung
+0.131	0.414	0.723	Dau cing roi vao nhugc dia, them vao do con bi Thai Duong, Thien
+0.131	0.392	0.725	Luong, Thien Co xung chieu; cung Siru hoi hop lai vo chinh dieu，
+0.131	0.369	0.723	phai muon "Thien Dong, Cu Mon"， Linh Tinh, Thien Viet cia cung
+0.129	0.346	0.725	Mii de nhap cung, vi vay co the luan doan menh tao d noi xa tuy co
+0.131	0.325	0.690	the phat tai, nhumg nhieu difu tieng thi phi, tham chi pham phap.
+0.203	0.301	0.651	Van trinh sang sta nhat la tir 32 den 41 tuoi, vao dai han Giap
+0.131	0.278	0.723	Dan. Cung thien di cia dai han nay co Vii Khiic Hba Khoa, cung
+0.131	0.257	0.723	menh la Thien Ma co Luru Loc cia dai han dong do, thanh cach cuc
+0.129	0.233	0.725	"Lac Ma giao tri"， Luu Loc con xung dong Tham Lang Hoa Loc cua
+0.131	0.209	0.723	cung Ngo, vi vay trong dai han nay menh teo co the phat tai b noi xa.
+0.205	0.187	0.650	Nhumng cing trong han nay, cung phu mau cia dai han tirc
+0.131	0.165	0.724	cung At Mio va chinh dieu, phai muon Thai Duong Hoa Ki （von la
+0.131	0.141	0.723	Hba Khoa） va Thien Luong de nhap cung, dan den tinh hinh co Luru
+0.474	0.098	0.383	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI
+0.131	0.088	0.037	670

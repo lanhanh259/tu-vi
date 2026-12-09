@@ -1,0 +1,57 @@
+0.215	0.934	0.637	Liem Trinh ưa gặp Thất Sát, bởi vì âm hoa của Liêm Trinh có
+0.133	0.913	0.721	thể tôi luyện âm kim của Thất Sát, khiến kim loại thành khí cụ. Lúc
+0.135	0.890	0.719	Liêm Trinh và Thất Sát cùng ở cung Mùi, đương nhiên có năng lực
+0.133	0.868	0.721	tôi luyện; nếu Liêm Trinh ở cung Thân, Thất Sát cư cung Ngọ, cũng
+0.133	0.847	0.686	có năng lực trui rèn, vì vậy người xưa cho rằng thuộc cách cục tốt.
+0.211	0.824	0.643	Tuy nhiên, cung Sưu có Liêm Trinh và Thất Sát đồng cung,
+0.133	0.802	0.721	thì không gọi là cách cục tốt, do Mùi là mộc Mộ, mộc có thể sinh hỏa,
+0.133	0.781	0.719	có lợi cho Liêm Trinh; còn Sửu là kim Mộ, nên bất lợi đối với Liêm
+0.133	0.759	0.070	Trinh.
+0.211	0.735	0.643	Lúc thấy Liêm Trinh ở cung Dần, Thất Sát ở cung Tỉ, cũng
+0.133	0.713	0.721	không phải là cách cục tốt (xem hình 115), là do ý nghĩa cung Thân là
+0.133	0.690	0.431	kim, lợi cho sự tôi luyện Liêm Trinh hơn.
+0.136	0.648	0.105	ĐIỆN TRẠCH
+0.287	0.648	0.121	TI SỰ NGHIỆP
+0.454	0.650	0.037	NGO
+0.491	0.650	0.090	GIAO HOU
+0.637	0.650	0.119	MUI THIÊN DI
+0.801	0.652	0.051	THÂN
+0.138	0.637	0.115	Thiên Đòng miếu
+0.318	0.637	0.115	Thiên Phù vuơng
+0.503	0.637	0.105	Thái Dương binh
+0.680	0.640	0.109	Tham Lang binh
+0.320	0.624	0.105	Ve Khác vưmg
+0.503	0.627	0.084	Thái Ảm binh
+0.144	0.579	0.078	PHÚC ĐỨC
+0.265	0.580	0.047	THİN
+0.678	0.581	0.076	TẠT ÁCH
+0.811	0.579	0.039	DAU
+0.142	0.568	0.103	hd Oula vrợng
+0.680	0.567	0.107	Thiên Ca vuợng
+0.680	0.557	0.091	Cy Món miều
+0.148	0.510	0.060	HỤ MÁT
+0.267	0.512	0.045	MÃO
+0.678	0.512	0.082	TÀI BẠCH
+0.799	0.512	0.051	TUAT
+0.148	0.499	0.076	• chính dup
+0.678	0.499	0.078	Từ Vi nhân
+0.677	0.487	0.128	Thiên Tướng nhàn
+0.142	0.443	0.051	MỆNH
+0.273	0.444	0.132	DĂN HUYNH ĐẸ
+0.454	0.445	0.119	SỨI PHỤ THẾ
+0.649	0.444	0.089	TỈ TỬ NỮ
+0.813	0.443	0.041	HƠI
+0.140	0.432	0.113	Liêm Trinh miếu
+0.499	0.432	0.103	Thát Sat vuons
+0.677	0.431	0.121	Thiên Lương hôm
+0.456	0.371	0.078	H.115
+0.214	0.326	0.643	Cố nhân luận Đầu Số, có lúc rất xem trọng ngũ hành sinh
+0.140	0.305	0.717	khắc, cách này là một ví dụ. Người thuộc cách này ắt sẽ thành tựu
+0.138	0.282	0.719	sau khi trải qua gian nan hung hiếm, đây là đặc điểm cơ bản của cách
+0.139	0.259	0.093	cục này.
+0.214	0.220	0.271	- Hóa tinh hoàn quý cách
+0.216	0.199	0.641	"Hóa tinh hoàn quý cách" tức là người sinh năm Đinh, Thiên
+0.140	0.177	0.717	Đồng thủ mệnh ở cung Tuất; người sinh năm Tân, Cự Môn thú mệnh
+0.140	0.153	0.349	ở cung Thìn (Xem hình 116, 117).
+0.138	0.109	0.041	462
+0.476	0.117	0.380	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

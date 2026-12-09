@@ -1,0 +1,34 @@
+0.351	0.919	0.246	Thai Duong doc toa O cung Thin hoic Tuit
+0.351	0.899	0.341	Thai Duong 6 cung Thin, Ti l "thing difn". c6 ham y la day
+0.310	0.877	0.385	hi vong, co muc tiei cao xa to tit. Thii Duong & cung Thin goi la
+0.310	0.854	0.382	"Nhat du long mon”日通税門， Nic niy "Nhat Nguyet tinh mini”
+0.310	0.833	0.382	（mat trot, mit trang diu sing） sip Vin Xuong, Vin Khic, Thien
+0.310	0.813	0.382	Khoi, Thitn Viet. chi vE lc tre di ctng danh hitn dat, than cin bsc
+0.310	0.791	0.382	quyEn quy. Thai Duong & cung Tuat lh cich "Nhjt Nguyet phin bai
+0.308	0.773	0.385	dien hinh, tuy boi canh xult thin khoeg bing Thsi Duong o cung
+0.310	0.749	0.344	Thin, nhumg gip cht tinh L dsi cich cuc khing quiy cing phi.
+0.349	0.727	0.344	Thai Duong o vugng dje lh cha vE tai hoc phong phd, kitn
+0.308	0.705	0.385	vin qudng bic, vin vo song toin, nhifu ban be. doi dll vol ban be rat
+0.308	0.685	0.385	nhiet tinh va ring rii, thich giao du thi tac, tinh hip tip va ua nkm
+0.308	0.663	0.385	quyEn, phong Iuu tw do, khing thich bo bubc, c6 thli d0 quan tam val
+0.308	0.641	0.387	diu ding d5i voi ngubi khic gibt: rit c6 lpi dsi voi chc cong vife nhu
+0.308	0.620	0.385	vin hoa gifo duc, tnuyin bh, khoa hoc kT thuft，. ngoal giao, mju dich
+0.308	0.598	0.359	chinh tri y dups, lujt. chic v thuing thuing o cip chi quin.
+0.349	0.574	0.344	Thai Duong ocung Thin nfu kindog gip sit tinh va Hoo Ki. L
+0.310	0.549	0.379	che ve hinh suog manh ae, Einh tin oor mo, sing khoal, theong
+0.310	0.532	0.377	minh, tu tin chin thinh, nhift tinh phong 4p tao nha, sitng ning. ni
+0.308	0.510	0.385	Iunc, ki vong cao vho bin thin, co lng thuong ngubi via khi do bao
+0.308	0.488	0.382	dung. co tinh thin hitp nghia, trong si ditn va thich co than phin，
+0.308	0.466	0.385	dia vi co duyin voi nguet, miing mim Ianh bot，. rat bitt noi chuyin，
+0.308	0.444	0.385	xem trong ngubi nha va gin dinh, co chi huadng, c6 If tuing cao xa, co
+0.346	0.380	0.346	Hai cung Thin, Tuit lh Thien La Dia Ving, it nhifu cing gioi
+0.308	0.357	0.385	han tinh chi dong tich cyc va tinh thin xung kich cia Thai Duong，
+0.308	0.335	0.387	de vi si din ma khing chiu kuit phuc, theo dudi muc tieu kinong
+0.308	0.315	0.385	thuc te trong trdc tro kh6 khin, kho thoit ra dups, nhumg niu gip sit
+0.308	0.293	0.385	tinh thi trai lai, co the kich phit Thii Duong xung pha ging cim cia
+0.308	0.269	0.385	Thien La Dia Ving, Bat ki o cuns Thin hy cung Tuat, deu la cbch
+0.308	0.251	0.385	cuic bon ba vat va, thuring thcing thoi ki di qua hai cung han nay
+0.308	0.227	0.385	nin phong vi qus iac quan, hokc kitu ngno mi dan deh lam vifc
+0.308	0.205	0.382	thieu tinh todin cac tinh huing cit hung hoa phic. Gip sit tinh, phan
+0.308	0.187	0.385	nhifu li nguoi kitu ngao tr pha va of chiip, thieu nhin nai ma vong
+0.308	0.163	0.385	dong, hitu thing, khing biet chiu thua, trong long cing co phin tu

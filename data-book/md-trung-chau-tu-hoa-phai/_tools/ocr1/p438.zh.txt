@@ -1,0 +1,27 @@
+0.212	0.918	0.572	Ipi, kitm dugc tien se cing hubng voi menh tao, menh tao vat va, se
+0.216	0.898	0.572	gitip menh tao kiem ten. （Xin xem them mue lien quan trong chuong
+0.286	0.830	0.405	ung phic dirc phi Hoa Loc nhap cung phu mau：
+0.279	0.808	0.502	Co phic am cia ta tien, cha me dugc huong gia tai, la nguo.
+0.216	0.787	0.338	khong tinh toin so do, bung da rong rai.
+0.275	0.765	0.509	Ngubi phoi ngiu gip nhieu co hoi tot, nhim chic c the
+0.216	0.743	0.569	duge quy nhan de bat, ning di, chikc vi cao, sing lap co nghitp co
+0.212	0.720	0.138	the tihanh tuu.
+0.271	0.678	0.309	（2） Cung phie dire phi Hoa Quyin：
+0.275	0.632	0.420	Cung phic dic phi Hoa Quyin nhap cung menh：
+0.216	0.523	0.097	thhnh tuu.
+0.275	0.477	0.454	Cung phic dirc phi Hoa Quyien nhap cung huynh de：
+0.271	0.455	0.517	Cong vifc hay sur nghifp cia menh too deu gop co hoi tGL.
+0.216	0.433	0.572	thuin Ioi, kitm duoc nhieu tien, sinh kei gia dinh sung tic, con dugs
+0.212	0.410	0.171	ding ho gitip von.
+0.271	0.388	0.517	Trong anh chi em cd nguoi thich ra oai, phach 16i, ua canh
+0.216	0.368	0.063	tranh.|
+0.283	0.322	0.424	Cung phic dirc phi Hoa Quyin nhip cung phu the
+0.279	0.302	0.502	Menh tao chiu nb luc vi cong vifc hay su nghiep. nguoil pha
+0.219	0.278	0.335	ngiu co tro luc, sur nghitp co thanh tuu.
+0.271	0.255	0.454	T8nghitp hug thinh quy moion, cd luc canh tranh.
+0.279	0.212	0.413	Cuns phic dic phi Hoa Quyin nhap cung tir nir
+0.279	0.190	0.506	T6 nghiep hung thinh, co luc canh tranh, co khong gin de
+0.216	0.167	0.082	mo rong：
+0.271	0.145	0.517	Ban thin cing se phat trien ra ben ngoai, den noi khac tim co
+0.216	0.102	0.156	KHAM THIEY BIAGHI
+0.747	0.095	0.033	439

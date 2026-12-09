@@ -1,0 +1,32 @@
+0.212	0.920	0.576	Loc nhap cung tai bach, ia tien chua di mat, chura bi ban be cim di.
+0.212	0.897	0.494	ma la ban be mang Lai cai tot cho minh tao, thupc cat turgng.
+0.275	0.853	0.513	（2） “Tha cung" phi Hoa Loc nhip "nga cung". phi Hoa Ki
+0.212	0.830	0.152	xung"nga cung”：
+0.271	0.810	0.517	NEu cung no boc phi Hoa Loc nhfp cung tai bach, phi Hoa Ki
+0.212	0.787	0.576	nhap cung tir nir va xung cung dien trach, ia hung tugng tuong cua
+0.212	0.767	0.576	Hoa Loc nay la "hu loc"， lh ma thirc "Lae theo Ki di mat"， la chi vie
+0.212	0.745	0.193	ton that. （xem hinh 22）
+0.212	0.702	0.045	TNC
+0.465	0.702	0.030	NOO
+0.743	0.702	0.037	TAN
+0.212	0.638	0.067	TAIBACE
+0.751	0.638	0.030	DAU
+0.323	0.578	0.030	MAO
+0.498	0.515	0.071	OUANLOC
+0.625	0.517	0.097	11 DIENTRACH
+0.476	0.442	0.045	H. 22|
+0.271	0.407	0.517	（3） “Tha cung" phi H6n Loc chifu “ngs cung". phi Hoa Ki
+0.212	0.383	0.152	nhap“ngicung：
+0.271	0.363	0.513	Vi du nhu cung no boc phi Hoa Loc nhap cung iien di va
+0.212	0.340	0.569	chieu cung menh, phi Hoa Ki nhip cung quan loc, day la tuong cat/
+0.212	0.320	0.572	Con neu cung no boe phi Hba Loc chieu cung menh, phi Hoa Ki
+0.212	0.297	0.572	nhap cung tai bach, do la ban be mang Hoa Ki bo vao cung tai bach
+0.212	0.275	0.572	cia ta, ho mic no ta, se mang nguion Juc tai chinh den tro giup ta：
+0.212	0.255	0.572	nhung neu di mic no ta, ma ta lai mang tien dura cho ho, d6 la Hon
+0.212	0.230	0.572	Loc chieu cung menh cia ta, tic se mat tac dung cat lgi, ban be mang
+0.208	0.208	0.576	H6a Ki den, la turong di mic no ta, ta can gi phai di tro giup ho? Ho
+0.212	0.187	0.572	giau hon ta, durong nhien se tro gitp ta. Hinh thai nay cin phai img
+0.212	0.167	0.572	dung H6a Ki, nhumg Hoa Ki phai tai "xust"， de thu Hoa Loc vie, moi
+0.212	0.143	0.372	ciiu tao thinh tinh hinh cat Jgri. （xem hinh 23）
+0.212	0.107	0.152	KHLAM THIEN BI NGHI
+0.743	0.098	0.033	S87

@@ -1,0 +1,37 @@
+0.201	0.929	0.506	Cu Mon la am thd, chi ve benh huyei tuy （ti）
+0.200	0.904	0.659	Snen Teong la duomg thiy.chd. vE benh o mait hoek Hmn
+0.127	0.868	0.080	bai tiet.
+0.202	0.861	0.623	Thien Lirong la duong thd, chu vE benh da day, huyinwu
+0.202	0.837	0.486	That Sat la am kim, chi ve benh he ho hap.
+0.203	0.813	0.651	Pha Quan la am thuiy. chi ve benh am hur va he co quan sinh dtw
+0.202	0.791	0.607	Ta Phu la duong thd, chi vi benh thong phong （goul）.
+0.204	0.767	0.488	Hiru Bat la am thiy, chi va benh than yeu.
+0.205	0.741	0.655	Van Xuong la duong kim, chi ve benh dai truimg va tam
+0.127	0.709	0.049	tieu.
+0.205	0.693	0.639	Van Khuc la am thiy, chi vE benh ban do, duong sinh dur
+0.203	0.670	0.641	Thien Khoi la duong hda, chi vE benh & kinh duong minh
+0.205	0.647	0.458	Thien Viet la am hba, chi ve benh viem.
+0.205	0.622	0.416	Loc Ton la am tha, chi va benh ti vi.
+0.205	0.599	0.661	Thien Ma la duong hba, chi va benh dich, huyet khong nud
+0.125	0.573	0.464	duoc gan （can）， thap hba luru d gan （can）.
+0.205	0.549	0.663	Kinh Duong la duong kim, chi vE benh dai truong, bi con
+0.125	0.523	0.275	tring can, ngoai thuong.
+0.205	0.499	0.567	Da La la am klm, chi va benh phoi, ngoai thurong.
+0.205	0.475	0.663	Hoa Tinh la duong hda, chi va benh thap hoa, vet thuromg
+0.123	0.451	0.183	lam doc,unhot.
+0.205	0.427	0.563	Linh Tinh la am hba, chi vE benh hur hoa bac len.
+0.203	0.402	0.651	Dia Khong la am hba, chi vE benh huyet hu, huyet ap thip
+0.203	0.378	0.557	Dia Kiep la durong hba, chi va benh dau da day.
+0.203	0.354	0.424	Hoa Loc la am tha, chi va benh ti vi.
+0.203	0.329	0.652	Hoa Quyin la duong moc, chi va benh gan mat, he noi lel
+0.203	0.303	0.541	Hoa Khoa la duong thiy, chi va benh than hu.
+0.203	0.279	0.668	Hba Ki duong thiy, chi vE benh he co quan sinh duc, curs
+0.120	0.257	0.667	chi vE chimng sung ruyen tuy, chirng "khi phan bat hanh"，
+0.200	0.230	0.656	Thien Thuong la duong thiy, chi va benh di tinh, binh lao
+0.201	0.207	0.673	Taien Sir la am thiy, chi vE benh r8i loan nhip tim, beroh ptes
+0.119	0.193	0.088	khoa.
+0.198	0.158	0.675	Thien Hinh la duong hda, chi vE benh tim, con chia ve bt
+0.118	0.142	0.222	dich,ngoai thuong.
+0.198	0.109	0.677	Thien Dieu la am thiy, chui vE benh am hu, benh bang qws
+0.115	0.093	0.297	benh he co quan sinh duc.
+0.116	0.050	0.249	KHAM THIEN GIAM BI CAP

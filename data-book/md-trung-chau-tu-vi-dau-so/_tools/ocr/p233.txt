@@ -1,0 +1,37 @@
+0.138	0.937	0.715	Thiên Mã hội chiếu, chủ về hi sự và tài lộc, hoặc chuyện mừng vê
+0.136	0.914	0.717	chuyển dời. Nếu có Phá Quân, Thất Sát, Vũ Khúc, Kinh Dương, Đà
+0.138	0.892	0.717	La hội chiếu, thi chủ về điều tiếng thị phi và phạm pháp, hoặc bị
+0.136	0.871	0.719	người ta ngẩm gây tốn hại, dẫn đến phá tài, hoặc sự nghiệp thất bại.
+0.136	0.847	0.717	Gặp thêm các sao ác Hoa Tinh, Linh Tinh, Thiên Hình, Địa Không,
+0.135	0.826	0.717	Địa Kiếp, Đại Hao, Thiên Hư, chú về hình khắc, hoặc tàn tật. Có
+0.135	0.804	0.717	nhiều hung tinh ác sát đến hội hợp, thì dễ này sinh ý không còn
+0.136	0.781	0.717	muốn sống. Không cát hóa và các sao phụ tá cát giải cứu, thậm chí có
+0.133	0.758	0.236	thể bị họa mà tử vong.
+0.209	0.713	0.185	(12) Thiên Lương
+0.205	0.669	0.491	- Thiên Lương độc tọa ở hai cung Tí hoặc Ngọ
+0.209	0.646	0.643	Thiên Lương độc tọa ở hai cung Tí hoặc Ngọ, đối cung ắt là
+0.133	0.624	0.719	Thái Dương. Thiên Lương bản thân mang tính chất cô độc và hình
+0.133	0.601	0.719	khắc, cần phải lấy ánh sáng và nhiệt của Thái Dương để hóa giải; do
+0.133	0.578	0.719	đó cuộc đời của người Thiên Lương thủ mệnh ở cung Tí sẽ ấm áp
+0.133	0.556	0.626	hơn cuộc đời của người Thiên Lương thủ mệnh ở cung Ngọ.
+0.209	0.534	0.643	Nói "cô độc và hình khắc", là chi tình hình thiếu mối quan
+0.133	0.512	0.719	hệ với lục thân, như: không có duyên với cha mẹ, nặng thì cha mẹ
+0.133	0.489	0.719	mất sớm; ít anh em, hoặc anh em không giúp đỡ lẫn nhau, nặng
+0.133	0.467	0.721	thì trở mặt nhau, trở thành oán thù; về tình cảm thì có sóng gió,
+0.131	0.445	0.721	trắc trở, nặng thì sinh li tử biệt với người phối ngẫu; duyên con cái
+0.133	0.422	0.719	không tốt, hoặc bị con cái làm liên lụy. Thậm chí về phương diện
+0.133	0.400	0.719	quan hệ giao tế cũng dễ rơi vào tệ xử sự không hòa hợp, hoặc bị
+0.133	0.377	0.167	người chỉ trích.
+0.207	0.354	0.645	Thiên Lương cũng không ưa Hóa Lộc hoặc gặp Lộc Tồn, vì
+0.133	0.332	0.719	vậy không nên kinh doanh làm ăn. Trong tình huống Thái Dương,
+0.133	0.310	0.719	Thiên Lương, Lộc Tồn, Văn Xương hội hợp, thành cách cục "Dương
+0.136	0.288	0.203	Lương Xương Lộc",
+0.329	0.286	0.526	", lợi về thi cử, thì thích hợp theo ngành giáo dục,
+0.135	0.265	0.175	tư pháp, kế toán.
+0.209	0.241	0.643	Thiên Lương ưa có Tả Phụ, Hữu Bật, Văn Xương, Văn Khúc hội
+0.136	0.220	0.717	hợp, có thể làm tăng địa vị. Nếu gặp sát tinh, phần nhiều dể bị nói xấu,
+0.136	0.198	0.717	gièm pha, đố kị. Gặp Hóa Lộc đồng độ hoặc hội chiếu, thì dề vì tiền mà
+0.135	0.175	0.717	dẫn đến tình trạng rối bời. May mà Thiên Lương có tính chất tiêu tai
+0.136	0.153	0.571	giải khó, nên cuối cùng cũng "qua cơn mưa trời lại sáng".
+0.136	0.108	0.039	236
+0.468	0.110	0.384	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI

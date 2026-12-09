@@ -1,0 +1,38 @@
+0.219	0.920	0.569	Cung menh phi Hoa Loc nhip cung phic dic, la co ioc an G nha
+0.219	0.898	0.569	hang Ion. （Bit ke tu hoa nao, Thien Bing ma cung phic dirc la co
+0.219	0.877	0.569	khaiu phic, kha luoi bitng, khong co tinh thin trach nhifm; neu o
+0.219	0.853	0.283	cung quan loc, thi lubi hoc hanh）
+0.279	0.832	0.509	（5） Cung menh phi H6a Ki nhip cung quan loc va xung cung
+0.216	0.810	0.572	phu the: Bieu thi rat ning tinh than sing lip co nghiep , thuing
+0.216	0.787	0.513	khong o nha, cho nen vg chong gan nhau it ma xa nhau nhieu.
+0.275	0.765	0.513	（6） Cung minh phi Hoa Ki nhap cung tat ach: Bifu thi"mac
+0.216	0.743	0.572	no" co the, diy la mang kha vit vi, co thifn hubng lao Iuc （Hda Ki
+0.216	0.720	0.569	chi ve thien huing lao luc）， nhumg khong nhat dinh la vi cong vitc，
+0.216	0.698	0.454	ma la khong co thuyin cing tim cho ra chuyen de lam.
+0.275	0.677	0.513	（7） Cung phu the phi Hoa Ki nhap cung thien di va xung
+0.216	0.655	0.572	cung minh: Bidu thi minh tqo it d chung voi nguoi phoil ngilu, vi ca
+0.216	0.632	0.572	Linh cia hai ngubi khong hop nhau. O day khac voi treing hop ve
+0.216	0.610	0.569	chong o rieng. do Hoa Kj xung cung menh la chi ve vin de tinh
+0.216	0.588	0.442	cdch, khong phai la vin de "tinh cim khong toit dep".
+0.275	0.567	0.513	（8） Cung menh phi Hoa Ki nhap cung huynh df vh xung
+0.216	0.543	0.569	cung n6 boc: Do Hon Ki cia menh too xung ban be, cho nen khd vo
+0.216	0.522	0.569	duyin voi ban bel， "vo duyen" o day khong phai lh khong c6 ban be
+0.216	0.498	0.413	qua lai, ma li khong biet long cia bon be the nio.
+0.271	0.477	0.517	（9） Cung menh phi Hoa Kinhap cung phic dic vh xung cung
+0.216	0.453	0.569	til boch: Kitm tien khong giar duros, nhurng khong phai l8 mat, ngwti
+0.216	0.432	0.572	biet menh Ii thi co thE chuyiin sang dilu tur, nhu mua vang, nhung
+0.216	0.410	0.517	Khong cin phai choi"huir, thi co the hoa gidi hung tuong niy.
+0.275	0.387	0.513	（10） Cung menh phi H6a Ki nhap cung dftn trgch va xung
+0.216	0.363	0.572	cung tir ni: Chii ve khd vo duyin, voi con cai, khong phai la khong
+0.216	0.342	0.572	cd con, mi lh co con mubn, hole it gin gai con cal; nfu cung ti nir lei
+0.219	0.320	0.335	tu hda thi co kha ning khong co con trai.
+0.275	0.298	0.513	（I） Cung phu miu tu H6a Ki: Khong durge "choi hui™，rit de
+0.219	0.277	0.565	bi "up hui™. Dieu niy con cin phai xem cung cia dai vin, luru nien，
+0.216	0.253	0.569	neu tyr H6a Ki: rit hung tuyet doi khong dugc choi hui. Tue Hda Loc，
+0.219	0.232	0.565	Quyien, Khoa: Lic choi hui dEn nira duing thi nen hot, nfu khong se
+0.219	0.210	0.561	bi gist. Ngoai ra, Hoa Ki ［nam sinh］ o cung phu mau ciing khong t6t.
+0.275	0.187	0.513	（12） Cung quan loc cua nguyen cuc phi Hoa Lic nhip cung
+0.216	0.167	0.572	phu mau, lic dai van di thuan dEn cung phiic dirc, thi co thE hop tic
+0.216	0.145	0.569	voi ngubi khac, se kitm duge tien; nhung ntu cung menh cia
+0.219	0.102	0.152	KHAM THIEN BE NGHI
+0.747	0.095	0.033	617

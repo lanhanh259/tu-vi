@@ -1,0 +1,36 @@
+0.203	0.937	0.641	Con diem 'Hai" va "Ba" chi yeu de luan doan cung phu mau
+0.125	0.914	0.721	cua dai han hoac Iuu nien （nhan ban）. Nhumg can phai umg dung
+0.127	0.892	0.532	mol cach linh hoat nhing tinh chat thuat & tiet nay.
+0.203	0.871	0.643	Vi du nhu, Thien Co thi cung phu mau, khi co Thien Ma
+0.125	0.847	0.723	dong do hoac xung chieu thi chi va con be da chia li voi gia dinh.
+0.125	0.825	0.723	Luc gap ket cau tinh he nay d cung phu mau cia huru nien, lai cd tha
+0.123	0.802	0.725	la mot van trinh li biet do thuong cap de bat menh tao; hoac chi ve
+0.125	0.780	0.433	menh tao rai khoi cong ti minh dang lam.
+0.201	0.759	0.645	Vi du khac， "Thien Ding, Cu M6n" d6ng do, thi cung phu
+0.125	0.735	0.721	mau, chi ve cha con bat hoa. Luc gap ket cau tinh he nay d cung phu
+0.125	0.713	0.723	mau cua luru nien, thi co the trong nam do, chi vE co su bat hba vGi
+0.123	0.690	0.275	nguoi chi quan cia minh.
+0.199	0.669	0.647	Hieu ro y nghia thurc su cia cung phu mau, khi luan doan
+0.125	0.647	0.723	mdi phat huy tac dung. Trong lic ing dung thuc te, ban doc nhat
+0.123	0.624	0.723	dinh se cam thay boi roi khi gap t6 hop cac sao d cung phy mau cia
+0.123	0.600	0.723	dai han hoac luru nien, khong biet tinh chat cua tinh he rot cuoc ding
+0.123	0.578	0.723	de dai bieu cho cha me, hay dai bieu cho thurgng cap, hay la dai bieu
+0.123	0.555	0.464	cho co cau chi quan hoic quan lai quan hat？
+0.199	0.533	0.647	Theo Vuong Dinh Chi, thong thurong co the ding bien phap
+0.125	0.510	0.721	xem kem cung vi khac de giai quyet. Nhu xem kem cung su nghiep
+0.125	0.488	0.721	de luan doan tinh trang quan he voi thugng cap; xem kem cung dien
+0.125	0.466	0.721	trach de luan doan tinh trang cat hung cia cha me: xem kem cung
+0.125	0.443	0.721	phic dirc de luan doan tinh trang giao thiep vdi co cau quan hat; ca
+0.125	0.422	0.487	ba deu nen xem kem cung menh de luan doan.
+0.199	0.398	0.649	Duong nhien, cung co mot s6 tinh hinh thuc te von khong co
+0.125	0.376	0.723	gi phirc tap. Vi du nhu mot nguoi qua tudi trung nien, co the cha me
+0.125	0.354	0.741	da qua doi, ban than lai la ong chi, the thi tinh chat cac sno d cung•
+0.125	0.332	0.721	phy mau cia dai han va luu nien duong nhien chi lien quan deh don
+0.125	0.310	0.721	vi quan hat. Vi du nhu Thien Luong nhap thi cung phu mau cia luru
+0.125	0.286	0.723	nien, co Thien Khoi, Thien Viet dong do hoac hoi chieu, von chi ve
+0.125	0.265	0.723	menh tao dugc cha me che chd; lic nay se bidn thanh co the durgc co
+0.125	0.243	0.150	quan gilp do.
+0.203	0.220	0.645	Hieu ro nhing nguyan tac luan doan vira thuat d tren, ngudi
+0.127	0.198	0.581	nghien ciru Dau So co the luan doan mot cach linh hoat.
+0.127	0.108	0.039	388
+0.458	0.110	0.388	TRUNG CHAUTO VI DAU SO -TAM HOP PHAI

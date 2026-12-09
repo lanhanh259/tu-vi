@@ -1,0 +1,81 @@
+0.137	0.932	0.719	chi xuAt hien a hai cung Siruva Mitl. Khi t cung Siru, Thal A nhap
+0.137	0.911	0.719	meu ma Thai luong that dia: tom lal cd mol wao thleu do.sAny,vi
+0.133	0.888	0.723	sAn ban khong the nol la "Nhat Nguyer tinh minh” （Nhar Npuysr
+0.135	0.869	0.117	dfu sdng）.
+0.138	0.829	0.074	PitiTH食
+0.310	0.826	0.095	MUYNII DE
+0.454	0.826	0.041	NGO
+0.501	0.826	0.049	MENI！
+0.639	0.828	0.033	MIII
+0.680	0.828	0.078	PHUMAU
+0.807	0.831	0.045	1H1AN
+0.135	0.815	0.115	Thin Ddng mide
+0.320	0.813	0.111	Thits Phe wneiw
+0.501	0.815	0.111	Thal Duromg hisk
+0.682	0.818	0.107	Tham Lang Nal
+0.320	0.802	0.103	Vo Khdc nrmix
+0.501	0.803	0.127	Thal Am hinh （I.0c）
+0.501	0.791	0.076	Kinh Duog
+0.138	0.761	0.055	TUNO
+0.320	0.757	0.187	Vidy l: Sinh nhm Dinh
+0.813	0.763	0.039	DAU
+0.135	0.749	0.111	Pha Oudn mhmk
+0.318	0.742	0.351	（'u Mon Ion Ki bny den cuny plic dirce vi
+0.680	0.750	0.154	Thiln Ca wmiy（klma）
+0.678	0.736	0.121	wManmilu（ko
+0.316	0.725	0.109	cung thi hpch
+0.131	0.693	0.078	TA1 BACU
+0.267	0.694	0.043	MAn
+0.678	0.693	0.101	DIEN TRACWI
+0.805	0.695	0.043	IIA1
+0.677	0.680	0.080	Te Vimhdn
+0.678	0.669	0.123	Thitn Turbagshin
+0.138	0.624	0.057	TATACY
+0.267	0.624	0.121	DAN THIEN DI
+0.450	0.626	0.132	siniTiAoHO
+0.653	0.626	0.103	iSUNGiIE
+0.815	0.630	0.047	inken
+0.140	0.613	0.097	lm Trah mid
+0.495	0.613	0.103	Thli sat wnwk
+0.680	0.613	0.117	Thien 1.aong hamn
+0.456	0.549	0.066	H.89
+0.125	0.508	0.093	BV NGHISP
+0.283	0.508	0.113	TI CIAO HOU
+0.445	0.509	0.123	NGOTHI&N DI
+0.649	0.507	0.090	U1TATAC
+0.797	0.508	0.055	THAN
+0.127	0.494	0.119	Taldo Larog ham
+0.312	0.496	0.105	Thdrsal ww
+0.692	0.496	0.086	Im Tefnh mte
+0.127	0.483	0.060	Lor Tbn
+0.127	0.440	0.103	DIEN TRACH
+0.259	0.437	0.240	THIN Vidu 2: Sinh nam MAu
+0.676	0.438	0.082	TAI BACH
+0.811	0.438	0.039	DAUJ
+0.127	0.427	0.076	Te Vidlnh
+0.127	0.414	0.133	TaIa Tetg wnmg
+0.310	0.421	0.359	Thien Ca Hba Kl bay dtn cung phic dtc vt
+0.310	0.406	0.111	cungIdi bgch
+0.127	0.371	0.086	PHuc boc
+0.261	0.370	0.039	MAO
+0.805	0.368	0.049	TUAT
+0.127	0.356	0.136	Taha Ce vronu（KI）
+0.115	0.344	0.105	CoMhemdu
+0.136	0.299	0.057	HV MA！
+0.261	0.300	0.039	DAN
+0.298	0.300	0.068	MENM
+0.439	0.300	0.140	SUNHUYNH DE
+0.645	0.301	0.105	TI PHII TILR
+0.815	0.297	0.035	HOI
+0.135	0.289	0.088	bae Lasg bin
+0.322	0.287	0.136	hal Duomg hdm （Khor
+0.505	0.287	0.082	a Khae wnn！
+0.678	0.286	0.111	Thifn Dong midu
+0.324	0.278	0.121	idl Am midu touyd
+0.505	0.275	0.080	hlle Phd mi.
+0.454	0.225	0.066	H.90
+0.189	0.183	0.667	Hudng hd, pham "Thal Am, Thai Duong” d6ng cung, trong
+0.117	0.160	0.739	tam phuong tir chinh nhat dinh ee co cung v& chlnh difu, cung e
+0.117	0.138	0.740	nghitp lh Thien Luong lac hlm abng, cung tal bach thi phal mugn
+0.466	0.104	0.390	TRUNG CHAUTO VI DAU BO -TAM HOP PHAI
+0.111	0.094	0.043	430

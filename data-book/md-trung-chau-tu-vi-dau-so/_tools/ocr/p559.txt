@@ -1,0 +1,34 @@
+0.218	0.937	0.115	- Chủ giải:
+0.219	0.916	0.652	Đây là nói ứng ở cung mệnh hay cung thân, hoặc ở cung tật
+0.140	0.894	0.423	ách. Có điều Cự Môn Hóa Kị mới đúng.
+0.214	0.849	0.158	- Nguyên văn:
+0.220	0.827	0.172	EBE** F*.
+0.216	0.804	0.263	Cự đông Sửu vị vi hạ cách.
+0.211	0.781	0.142	- Dịch nghĩa:
+0.214	0.761	0.610	Cự Môn, Thiên đồng ở hai cung Sửu hoặc Mùi là hạ cách.
+0.209	0.736	0.117	- Chú giải:
+0.209	0.716	0.661	"Thiên Đồng, Cự Môn" ở hai cung Sửu hoặc Mùi gặp các sao
+0.129	0.693	0.189	sát, kị, hình, hao.
+0.203	0.646	0.163	- Nguyên văn:
+0.211	0.624	0.214	En3.****
+0.207	0.601	0.304	Cự Môn Đà La, tât sinh dị chí.
+0.203	0.577	0.146	- Dịch nghĩa:
+0.207	0.557	0.380	Cự Môn, Đà La, ắt sẽ có nốt ruồi lạ.
+0.201	0.532	0.121	- Chú giải:
+0.205	0.510	0.645	Hội hợp thêm Hóa Tinh mới đúng, cũng chủ về bớt trên da.
+0.201	0.463	0.164	- Nguyên văn:
+0.205	0.440	0.181	R ti S t Mô E 11.
+0.205	0.416	0.345	Thìn Tuất ứng hiêm hăm Cự Môn.
+0.201	0.394	0.142	- Dịch nghĩa:
+0.203	0.373	0.569	Ở hai cung Thìn hoặc Tuất nên ngại Cự Môn bị hãm.
+0.201	0.347	0.121	- Chú giái:
+0.201	0.326	0.671	"Hãm" ở đây không phải nói Cự Môn thất hãm, bởi vì theo
+0.123	0.301	0.752	tương truyền của phái Trung Châu, Cự Môn ở hai cung Thìn hoặc
+0.123	0.280	0.752	Tuất chi là "bình nhàn", còn "hãm" ở đây là "khốn hãm" (khốn khó).
+0.121	0.256	0.752	Sở di nó không cát lợi là vì tổ hợp tinh hệ, chứ không phải vì miếu
+0.121	0.232	0.557	vượng thất hãm. (Xin xem mục liên quan ở phần 2)
+0.199	0.185	0.167	- Nguyên văn:
+0.207	0.163	0.290	E#MR*S,79*
+0.203	0.140	0.493	Cự tú Đồng Lương xung thả hợp, tử vũ tài năng.
+0.476	0.095	0.396	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.115	0.084	0.045	562

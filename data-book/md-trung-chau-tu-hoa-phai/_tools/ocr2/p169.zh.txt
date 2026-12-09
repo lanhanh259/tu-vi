@@ -1,0 +1,34 @@
+0.313	0.919	0.379	deu biet it nhieu, ua thich nghe thuft, con rat da tinh da cam. Bail
+0.310	0.899	0.382	Iuin thbi quen vi sinh cia ho nhu tht nio, nhumng chi it thi bicu hitn
+0.313	0.875	0.379	be ngodi cia ho trong rat spch se. Ho khong ihich ban tiy tien Iuc boi
+0.313	0.854	0.379	d6 cia ho, hay do xet chuyfn rieng tu cia ho ho co tinh cach rst min
+0.313	0.833	0.379	cim, di bi cam xic difu khitn NEu Thai Am mieu, vuong thi con
+0.310	0.811	0.382	duoc, co the dep bo "chi soi, tinh tinh khi khoding dat. lac quan; neu
+0.310	0.790	0.336	Tti Am Lac him thi st kho cuing lgi su du d5 cia tinh cim.
+0.351	0.746	0.218	Ni minh cung phu the co Tham Lang
+0.351	0.726	0.341	“Mot nia kis' cia ben rat co thf lh mngt ngubi din ong dien
+0.310	0.702	0.382	tral, co phons do, cir chi phong rhi, ckch Jn mik hop thoi thuong
+0.310	0.682	0.382	Ioi noi hoa mi, idc nbi chuyen kiing chimg cn dfm vai tir titing anh
+0.310	0.660	0.379	hay tieng Phap, ho co the dE dinh nhifu thoi gian de ngoi voi ber
+0.310	0.640	0.379	cing nghm sao trot; lic trii tim cia ban thfin thac, ho se tho tinh cis
+0.310	0.616	0.382	Baudelaire cho ban nghe, ho ding Ih ngubi tinh tuyit woi, co difu ho
+0.310	0.596	0.382	clng co thE Ling man nhu viy voi niufu ngwii toe nhit la ban nin
+0.310	0.574	0.385	mlt nhkm mbt mo, nfu khbng, co the ban se co nhieu dem thire tring
+0.310	0.551	0.382	khong ngil （Xin xem them muc Kifs tieh yiu ef. co ngui thie be zen
+0.349	0.485	0.205	NG menh cung phu the co Cur M6m
+0.349	0.465	0.344	-Moe nia kia' cia ban c thf la ngubl o5 chap, co thoi quen
+0.310	0.441	0.382	afc lai dbe ving, cing oupc ki chi trong su riing tu ch nhin. Tuy
+0.310	0.419	0.382	trong ho giing nhu ching phin imng gi nihumng diu 6e aia ho sat tinh
+0.308	0.397	0.382	tho, ning luc quan sht rat tot, loi noi khd sie bin va thing than, si
+0.310	0.375	0.382	vay de xic pham hay lam phiin kng ngaii khic birh thuing khong
+0.308	0.355	0.385	hanih ding thi thoi, nhurg mge khi ds ra tay thi mnoi ngubi phai kini
+0.308	0.333	0.385	ngec. Uu diEm cia Cu Min chinh la chiu dung bin bi, rat quan tim
+0.310	0.311	0.385	den ngubi nihh cia minh. Bin doen nguti nay. lam ban doi khing
+0.308	0.291	0.387	phai la sai lim, nhumg trude kini ho phit dat ban se phii liy ding
+0.310	0.269	0.382	Lim ngot, ho cin c6 mjt s6i tinh xiu nhur co dfe va tur dinh gis cao ve
+0.310	0.246	0.382	minh, ban dimg bao gio vo tinh lim t5n thuong long tu ton cia ho.
+0.308	0.226	0.123	vi ho se nho suat doi.
+0.349	0.178	0.231	Ni menh cung phu the co Thien Tuong
+0.351	0.158	0.341	Mot mira kia' cia ban diy tinh thin nghis hitp. ua can thiep
+0.308	0.116	0.077	THIEN CO LUAS
+0.667	0.109	0.021	769

@@ -1,0 +1,30 @@
+0.275	0.918	0.401	Cung tai bach phi H6a Ki nhap cung phic dirc：
+0.275	0.895	0.509	Thich huong thuw: titen kim dupe thuong tieu xal trong
+0.216	0.877	0.569	chuyin hurimg thu, thi hiet, khong da danh duos, co hanh vi tieu xar
+0.208	0.853	0.112	tien sai lach.
+0.271	0.832	0.472	Lam an mua ban bang tien mit, khong nen lam sin xuat.
+0.271	0.810	0.513	Kiem tien khong nhieu; ve chong thuong vi chuyfn tien bas
+0.208	0.787	0.193	mh xay ra tranh chip.
+0.257	0.765	0.535	Si dau tur vio su nghiep cia ngubi phoi ngau, thu hti von
+0.212	0.743	0.063	chim.
+0.260	0.722	0.520	Chit lurong huring thu kem, khong c6 tfen van mubn huing thu.
+0.275	0.677	0.401	Cung tai bach phi Hoa Ki nhip cung phu miu：
+0.275	0.655	0.509	Tai vin khong t6t, xoay sd vin litng khong duge thujn loi.
+0.212	0.632	0.204	de bi ngubi ta gistifen.
+0.260	0.610	0.532	De wi tien bac mi chude thi phi kien tung: khong nen lam an
+0.208	0.588	0.361	buon ban, khong nen lam nguci bdo Linh.
+0.257	0.497	0.535	Stc khoe ctia cha me khong tot; menh tao cho cha me tfen
+0.212	0.478	0.093	tieu xal.|
+0.271	0.433	0.242	5.5.6. Cung tgt ich phi hoa
+0.279	0.390	0.242	（1） Cung &at ich phi H6a Loc
+0.279	0.368	0.364	Cung tat ach phi Hoa Loc nhip cung menh：
+0.271	0.347	0.476	Co duyin vti ngubi chung quanh, lac quan, di phat phi.
+0.271	0.323	0.513	Strc khoe t6it, co khsiu tai, thong minh lanh Igl, tinh car
+0.216	0.303	0.572	phong phi, co loe in, se suy tinh vi bin than, sau kat hon co the
+0.212	0.280	0.175	huing hanh phdc.
+0.271	0.235	0.413	Cung tat ach phi H6a Locnhip cung huynh de：
+0.271	0.212	0.517	Tinh cam anh chi em tot dep, se lay tien ra gitip v6n anh chi
+0.208	0.188	0.580	em. sinh ki gia dinh sung tic; su nghip hay cng vife deu kitm
+0.212	0.172	0.097	dugc tien.
+0.268	0.147	0.468	Ngubi phoi nghu de co dao hoa, tinh rhan d ben ngoai.
+0.212	0.102	0.160	KHAM THIEN BI NGHI

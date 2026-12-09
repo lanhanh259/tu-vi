@@ -1,0 +1,35 @@
+0.349	0.921	0.344	Co the xem vi ning luc thi chinh va tinh trang qudn lf tier
+0.308	0.899	0.090	bac cia anh em
+0.346	0.879	0.346	•Cung vi tat Ach cia cung huynh de lip thai cyc la cung thien
+0.308	0.857	0.018	di：
+0.349	0.835	0.344	Cung thien di lh cung vi tit ach cing lh cung vi ban the cia
+0.308	0.813	0.385	cung huynh de, xem tinh hinh sitc khie va tit benh, va tim tinh cia
+0.308	0.793	0.123	anh em, hodc cia me.
+0.346	0.769	0.346	• Cung vi thitn di cis cung huynh de lhp thal cuc lh cung nd
+0.308	0.749	0.026	boc
+0.346	0.727	0.344	Xem vE co hli va cinh ngo gip phli o bn ngoli cia anh em
+0.310	0.707	0.379	xem tinh hinh quy nhin vi tifu nhin giy hoa phdc nhur thE nbo ds
+0.308	0.685	0.069	voi anh em.
+0.346	0.662	0.346	• Cung vi nd boe cia cung huynh de Lp thai ouc l cung quan
+0.308	0.641	0.023	I0c
+0.351	0.618	0.338	Cung huynh de cal quln chung mdi quan he gica ngudl vol
+0.310	0.598	0.379	nguoi, lh tuytin "thinh tou'， lh ciu nli tinh duyin voi ngverl khas
+0.308	0.574	0.385	gidi. Trong truing hop niy, sr bih ding thinh bal cia cung ndy
+0.308	0.554	0.385	durge quyet dinh do hinh vi tgo the va vin the sur nghitp o cung
+0.308	0.530	0.385	quan Ic. Nol mot chch khic, sur nghutp cia minh tao thanih hay bai
+0.308	0.510	0.385	I do nhifu ngubi trong xa hbi qayet dinh vi cung no boe lh cung vi
+0.308	0.487	0.385	ching sinh tuing. Cing c the ding dE xem anh em giao du ban be
+0.308	0.466	0.385	nhu the nbo, co tlem phuc hoa phic do giao du ban be mang den
+0.308	0.444	0.041	khing
+0.346	0.423	0.346	• Cung vi quan Ife cia cung huynh de Lip thli cuc la cung
+0.308	0.402	0.064	dien trach：
+0.308	0.337	0.059	phic dirc
+0.349	0.315	0.344	C6 the xem vE "kho tifn'， tinh trang gia sin cia anh em, gia
+0.308	0.293	0.385	vin cia ho cao thiip the nio. Cung huynh de cing dai bifu cho su
+0.308	0.271	0.385	thanh typu cia minih tao, su thinh tyu cia minh tao quy vE cung
+0.308	0.249	0.287	phic dirc, nhin qud tst thi thinh tuu at se khing t.
+0.346	0.227	0.346	• Cung vi phic dikc cis cung huynh de lip thai cuc la cung
+0.308	0.207	0.056	phu mau：
+0.346	0.185	0.346	Co the xemn vE phic phin, quan nifm, Ii tuing, si thich, th
+0.308	0.165	0.097	nieu cua anh em
+0.308	0.121	0.079	THIEN CO LEAN

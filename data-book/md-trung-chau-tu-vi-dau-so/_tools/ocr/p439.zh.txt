@@ -1,0 +1,36 @@
+0.219	0.933	0.627	Nhi vt san nao H6a Khoa, neu Vu Khic, Thhi Am hoae Thien
+0.143	0.909	0.705	Phu Hoa Khoa, thi chi vE co tieng tam trong gibi lam an kinh doanh；
+0.143	0.888	0.703	neu Van Xuong hay Van Khic Hba Khoa thi chi vE hoc hanh thanh
+0.143	0.866	0.705	tai, la ngubi nho nha; neu Ti Vi Hba Khon thi bat ke la ngvoi theo
+0.143	0.844	0.703	nganh nghE nao cing dEu co the hon mpi nguoi, rat co thanh danh；
+0.143	0.822	0.703	neu Thien Co Hba Khoa thi ngubi nay nen phat trith trong glbi cong
+0.144	0.798	0.331	nghiep hokc gibi thurong nghiep.
+0.219	0.778	0.627	Vuong Dinh Chi cho rang, de thich hgp voi bdi canh xa hoi
+0.144	0.756	0.701	hien dai, nguoi nghien ciru Dau S6i khong nen cau ne chc cach cuc
+0.144	0.735	0.700	cua c6 nhan. Nhu cach cuc "Khoa danh hoi Loc”，ngay nay chi la
+0.146	0.710	0.259	nguoi di day hgcma thoi.
+0.218	0.672	0.298	-QuyEn Loc tuan phing cach
+0.218	0.650	0.626	"Quytn Loc tuan phing cach" tirc la Hba Loc hoac Loc TBn
+0.144	0.627	0.678	va Hoa Quyin cung thi cung menh （Xem hinh 101, 102）.C6 ca nbi：
+0.220	0.606	0.164	命邊权棵实堪务，
+0.222	0.584	0.163	干载功名當費案，
+0.222	0.563	0.165	单見也应身富厚，
+0.222	0.541	0.166	平生魂物好生组.
+0.222	0.520	0.123	Philn &m： •
+0.222	0.496	0.378	Menh phing Quyen Loc thuc kham khoa，
+0.222	0.475	0.302	Thin tdi cong danh phi quyigia，
+0.224	0.453	0.283	Don kith da imng thdn phii hdu，
+0.222	0.433	0.275	Binh sinh dn be hdo sinh nhai.
+0.224	0.411	0.117	Dich nghia：
+0.224	0.390	0.357	Menh &Ap QuyEn LAc thyc qus hay，
+0.224	0.368	0.368	Cong danh phi quy ngan nim hiem，
+0.222	0.347	0.312	GAp mot sao thbi da phuc day.
+0.224	0.326	0.347	Binh sinh vimg bubc aong t6t thoi.
+0.224	0.279	0.616	Cach cus nay canB thufc menh cuc "Tam Hba tinh”， cung
+0.152	0.263	0.366	koai voi "CiAp de dang dung cach”
+0.509	0.261	0.331	."Khoa danh hol Loc cach” da
+0.150	0.241	0.185	gioni thltu o trurac
+0.223	0.218	0.617	Khuye dlfm cia cach cuc loal nay Ih hokn toln xem thubng
+0.152	0.197	0.688	tinh chil cku chinkh dlfu thd cunk mh chil xem trong Hoa LOc, H6a
+0.150	0.179	0.552	QuyEn, How Khoa, cho nin khd trhrh co phiin vB doan.
+0.474	0.134	0.366	TRUNO CHAA' TUI VI BAU BO•TAM HOF PHAI

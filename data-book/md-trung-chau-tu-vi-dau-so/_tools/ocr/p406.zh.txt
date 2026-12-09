@@ -1,0 +1,62 @@
+0.209	0.938	0.372	Phi quy song toan nhan cainh nguong，
+0.209	0.916	0.374	Nguy nguy hien nghifp min kitn khon.
+0.209	0.892	0.123	Dich nghia：
+0.207	0.871	0.378	Cung menh gap du sao Phi Tuong.
+0.209	0.848	0.337	Khong co sat tinh than hau vua，
+0.209	0.828	0.400	Phi quy song toan ngudi nguong mo，
+0.209	0.804	0.351	Dirc nghiep Ion lao khap dat troi.
+0.139	0.758	0.087	HUYNH DE
+0.320	0.759	0.053	MENH
+0.446	0.759	0.035	NGO
+0.505	0.760	0.076	PHU MAU
+0.630	0.761	0.039	MUT
+0.684	0.761	0.091	PHUC DUC
+0.791	0.760	0.053	THAN
+0.142	0.746	0.094	Thitn Ce binh
+0.322	0.748	0.076	Ti Vimie
+0.684	0.747	0.101	Phs Qukn ham
+0.144	0.690	0.072	PHU THE
+0.261	0.690	0.039	THIN
+0.686	0.690	0.101	DIEN TRACH
+0.780	0.690	0.062	1 DAU
+0.142	0.677	0.101	Thhr Sht veng
+0.324	0.640	0.221	Phi Turong trieu viEn cach
+0.142	0.621	0.053	TUNG
+0.261	0.621	0.039	MAO
+0.324	0.624	0.287	chi trong Thien Tuong & cung nao
+0.684	0.622	0.091	SUNGHIGP
+0.801	0.621	0.043	TUAT
+0.142	0.609	0.113	Thli Duong mika
+0.684	0.608	0.123	Litm Trinh vroig
+0.144	0.597	0.119	ThiEn Luong mieu
+0.684	0.598	0.109	Thitn Phi miee
+0.140	0.552	0.078	TAI BACH
+0.263	0.553	0.037	DAN
+0.322	0.552	0.072	TAT ACH
+0.446	0.553	0.035	sUU
+0.503	0.554	0.076	THIEN DI
+0.641	0.553	0.025	#i
+0.684	0.553	0.086	GIAO HOU
+0.811	0.553	0.035	HOI
+0.142	0.541	0.097	vo Khic nhan
+0.324	0.541	0.107	Thitn Dbng hdm
+0.503	0.540	0.123	Tham Lang wrmg
+0.686	0.541	0.092	Thai Am mibu
+0.142	0.528	0.121	ThiEn Tudng mieu
+0.322	0.527	0.088	Cy Min hlm
+0.456	0.479	0.070	H.74
+0.207	0.433	0.649	Thien Phu la chi tinh Nam Dau, c6 nhan goi la "Ti menh
+0.131	0.411	0.723	thuong turong”司命上相（thuong hubng cai quan menh Ienh）， "Traihn
+0.131	0.389	0.723	qudc chi tinh”镇国之星（sao train qu6c）， chuyen gitr kho tien; Thien
+0.131	0.367	0.725	Tuong la "ain tinh”印星（sao ain）， ngubi xua goi la "ti tuoc chi tinh"
+0.136	0.344	0.719	司爵之星 （sao cai quan chirc tudc）； cho nen Thien Tuong va Thien
+0.131	0.320	0.721	Phi tro thanh mot cap "Thain cai quan turoc I6c". Trong Dau S6 c6
+0.131	0.298	0.715	mot s6 sao thurong phai g0p lai thanh cap de xem, goi la "'sao doi
+0.129	0.275	0.721	"Phi Tuong" la mot cap sao quan trong trong s6 d6. Nguai xua nbi
+0.129	0.254	0.723	"phing Phi khan Tudmg” 逢府看相（BAp Thien Phi phai xem Thien
+0.129	0.230	0.261	Tudng）"，chinh la jnay.
+0.207	0.208	0.641	Thien Phi d trong 12 cung von it bi lac ham,nhung Thien
+0.131	0.186	0.719	Phi cua "Phu Tuomg trieu vien" thi lai kh6ng ua toa 6 bon cung Ti
+0.131	0.163	0.719	Hoi, Siru, Mui. Day la do Thien Turong ac ham o hai cung Mio, Dsu；
+0.129	0.141	0.719	cho nn Thien Phu d cung Hoi hoac cung Mui lien doi hoi hop voi
+0.131	0.109	0.230	KHAM THIEN GIAM BI CAP

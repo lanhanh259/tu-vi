@@ -1,0 +1,34 @@
+0.308	0.921	0.387	(cung vị tật ách của cung từ nữ), là ý tượng; phân nhiều là không có
+0.308	0.901	0.387	con cái, nếu có thì cũng nên xin cơn của anh em cùng họ làm con
+0.346	0.857	0.349	- Hai cung từ nữ, phụ mẫu không được phí Hóa Kị quay về
+0.308	0.833	0.387	tự xung (như cung tử nữ phí Hóa Kị nhập cung điên trạch), là ý
+0.308	0.811	0.385	tượng: mạng không có con cái. Nếu cung từ nữ, cung phụ mẫu có
+0.308	0.790	0.233	tam hóa cát [năm sinh) thì có thế hóa giải.
+0.346	0.769	0.349	- Cung từ nữ, cung điên trạch, cung phụ mẫu, cung tật ách có
+0.308	0.749	0.385	tam hóa cát [năm sinh) mà gặp thêm Không Vong, Thiên Hình, thì
+0.308	0.726	0.385	trái lại, sẽ phá phúc phận của con cái. Nhất là trường hợp cung tử nũ
+0.308	0.705	0.385	phí Hóa Kị nhập cung phụ mẫu, hoặc ngưọc lại, cung phụ mẫu phi
+0.308	0.684	0.385	Hóa Kị nhập cùng tử nữ, mà gặp tam hóa cát, là chủ về khó có con
+0.346	0.641	0.346	- Cung mệnh phí Hóa Kị nhập cung tật ách, hoặc ngưọc lại.
+0.308	0.618	0.385	cung tật ách phí Hóa Kị nhập cung mệnh; mả cung mệnh phi Hóa Ki
+0.308	0.598	0.387	nhập cung tử nữ, hoặc ngược lại, cung tử nữ phí Hóa Kị nhập cung
+0.308	0.576	0.185	mệnh, là ý tượng: khó có con cái.
+0.346	0.554	0.349	- Cung nô bộc phí cát hóa nhập cung từ nữ, phí Hóa Kị nhập
+0.308	0.530	0.385	cung tật ách, là ý tượng; có thể mang con riêng ở bên ngoài vẽ nhà
+0.308	0.510	0.277	nuôi dưỡng (Hóa Kị nhập là có chuyện đáng tiếc).
+0.346	0.487	0.346	- Địa Không, Địa Kiếp nhập cung từ nữ, là chủ về con cái dẻ
+0.305	0.466	0.290	yếu mạng, hoặc chỉ có con gái mà không có con trai.
+0.346	0.443	0.346	- Nữ mệnh có Kinh Dương, Quả Tú, Hoa Cái, Bạch Hố, Lộc
+0.305	0.423	0.387	Tôn, Và Khúc ở cung mệnh, cung thân, cung tật ách, hay cung từ nữ.
+0.308	0.402	0.367	là chủ về khó sinh đẻ; trong đó Kinh Dương là nghiêm trọng nhất.
+0.346	0.380	0.349	- Kinh Dương nhập cung từ nữ, là chủ về con cải phần nhiều
+0.308	0.359	0.267	là bát hiếu, hoặc không phụng dưỡng mệnh tạo.
+0.346	0.335	0.346	- Địa Không, Địa Kiếp ở cung tử nữ, cung tử nữ lại phí Hóa
+0.308	0.315	0.387	Kị nhập cung phụ mẫu và cung tật ách, là chủ về khó có con cái, vô
+0.305	0.293	0.028	sinhl
+0.346	0.269	0.346	- Cung nô bộc (cung vị tật ách của cung phu thể) phí Hóa Kị
+0.308	0.247	0.385	nhập cung điên trạch và xung cung từ nữ, là mạng không có con cái;
+0.308	0.227	0.269	nếu cung từ nữ tự Hóa Kị là tượng dễ bị lưu sản.
+0.346	0.202	0.346	- Cung điên trạch phí Hóa Kị nhập cung từ nữ, quay lại xung
+0.308	0.184	0.385	cung điên trạch; hoặc nhập cung thiên đi và xung cung mệnh, là chủ
+0.308	0.162	0.174	vẽ không có duyễn với con cái.

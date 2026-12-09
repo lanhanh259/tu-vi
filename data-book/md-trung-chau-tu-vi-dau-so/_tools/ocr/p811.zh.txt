@@ -1,0 +1,34 @@
+0.201	0.938	0.435	23. VAN XUONG （can Binh Hoa Khoa）
+0.203	0.891	0.664	Van Auong va Hoa Khoa, ndu su voi VAn Khic. Van Xuong
+0.123	0.867	0.744	Hoa Khoa thiet thuc hom. Do VAn Xuong co the bay vao 12 cung,nen
+0.123	0.845	0.746	chi co tha trinh bay nhimg tinh chat thong thurong Bilp ban doc phri
+0.123	0.822	0.514	hep vou tinh he chinh diGu dE dura ra luan doan.
+0.201	0.799	0.665	Trong cac tinh hinh thong thuang, Van Xuomg Hoa Khpa l.
+0.121	0.775	0.745	ve rar cuoe thi cur quan trong.cing lgi ve van nghe hogc phuang
+0.121	0.752	0.748	dien nghien ciru hec thual, chi va nho do ma mang lai danh dy.
+0.121	0.728	0.394	tham chi nho do ma mang lai lgi loc.
+0.203	0.705	0.663	Van Xurong Hba Khoa d cung nhap mieu,se chu ve lam tang
+0.121	0.682	0.743	nAng Iurc nghien curu, sd trubng va li giai va co the phat huy, vi vay
+0.121	0.659	0.747	chang phai dugc hu danh.Chl khi nao Hba Khoa d cung lac ham（tir
+0.123	0.636	0.743	ba cung Din, Ngo. Tuat） thi mdi chu va ty thda min va mat tinh
+0.123	0.613	0.333	thhn, co y vi chl durgc hurdanh.
+0.203	0.590	0.666	Van Xurong Hba Khua chi vE nho difn thl ma thanh danh.0
+0.123	0.567	0.743	thoi hlbn dei caing cd tha bifu trung cho aurc canh tranh trong thi cir
+0.125	0.544	0.741	hokc canh tranh akc Iol t phuong din vin nghe hoc thuat. NEu gp
+0.123	0.522	0.745	them Thien Khol, ThiAn Viet, mh chinh dieu loi "thuan thanh"， thi lgi
+0.125	0.496	0.741	VE tham gle chic cuoc thl cur chp qudic gla, holc cAc cube thi cir chimg
+0.125	0.475	0.743	nhhn tur cach chuyAn nghltp cao cAp. Hai sao Thifn Khbi, Thifn Vift
+0.125	0.452	0.741	thuirng thubng co thh giup thanh cong nan Vin Xuang Hoa Khoa
+0.125	0.429	0.308	rlt ua dugc ching phai hgp.
+0.205	0.406	0.662	O dai vin holc Iuru nibn mh BAp Vin Xuog Hha Khoa, co luc
+0.125	0.384	0.743	chl chi vE dugc phht bifu thc phlim,nhh vin thl co thr philm xust
+0.125	0.361	0.743	ban;Cing Ioi vE thl cir, hole cbng tAc nghifn cinu truoc khi thi c c
+0.123	0.339	0.744	tAm dkc dic biet, cho nen chr cubr thi eur khbng cAn Vin Xuang Hba
+0.125	0.315	0.694	Khos d nhm xay ra cuAc thicor, trwor thi comot nim cing ch lyi.
+0.205	0.274	0.400	24. THIRN CO Lan Dinh H6a Khoa）
+0.205	0.226	0.663	Thien Lo HGe Khos khong chdvnghien cinu hocthust, trir
+0.123	0.202	0.743	phil c6 Van Xusrng, Vin Khdc, Then Khoi, ThiAn Viht hGi wpp,mbicb
+0.123	0.180	0.743	g vi nghken cinu hot dhubt. Niiu khbmg co thh chi lk mbr sd bifu hiln
+0.123	0.159	0.744	khong co lifn quan s ton hee thubl, nhurgg khisn ngucn te srGng
+0.123	0.135	0.745	dung VI du nhu thing mot glai due we bay le du f xa hgi hifn dai
+0.478	0.097	0.386	TRLAK LHAU TV VI OAL IO- IAM HGN PWAI

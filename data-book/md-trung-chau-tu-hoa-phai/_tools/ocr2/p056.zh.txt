@@ -1,0 +1,34 @@
+0.308	0.918	0.387	dong thay dail, phi tin that bat: cung phu mlu chi ve tinh trang cat
+0.308	0.894	0.385	hung, Ioi hai cia chi phitiu, khet ubc, hop aing c lien quan diin tien
+0.308	0.874	0.387	bac. Thuong thaty tien cie bgi 6 cung phu m&u la do khe wos, vin
+0.308	0.852	0.174	thu. giay chimg nhin bio dim，
+0.346	0.828	0.349	• Cung vi quan lk cia cung ta bech iap thal cuc la cung
+0.349	0.788	0.346	Ding de xem thai d6 cia minh tao vE phurong cach quin li
+0.308	0.766	0.328	uiein bac: cing ding dE xem vin khi tai bgch cia mfnh tgo.
+0.349	0.744	0.346	• Cung vi ditn trach cia cung tai bech Ilp thai arc lh cung
+0.308	0.722	0.062	huynh ae：
+0.349	0.702	0.346	Xet d gbe df tifn bec, cung huynh de lh cung vi tai kh& （kho
+0.305	0.682	0.387	HiEn）. ta tinh, La the: co the xem noi gia tin cia menh tao, ten got, cail
+0.308	0.658	0.385	khodn ngin hang. Cung huynih oe cing Ih cung vi tai bech Idc cung.
+0.308	0.636	0.385	dien trach Iap thai cuc trrong hop nay va truing hop trudc tuy deu
+0.308	0.614	0.385	lusn vE cung huynh de, nhung y nghis hot khdc nhau; tiay theo chdl
+0.308	0.591	0.385	de lufin doin Ia gi mi dinh. Tom lai, cung huyrh de Iujin vE tien boc
+0.308	0.571	0.385	lh cung vi tai kh6 （kho tien）， nhurig nfu lufn vE difn trach thi bien
+0.308	0.551	0.385	thanh tien mjt huu ding trong gis dinh Ding di xem "kho tifn"， sic
+0.308	0.527	0.385	manh tai chinhy xem tinh hinh tifn dE danh, tifn gbi trong ngin hing
+0.305	0.507	0.049	thenio
+0.346	0.483	0.346	• Cung viphic dir cin cuing tai boch lip thii ouc l oung phu the：
+0.349	0.461	0.338	Ding df xem li tuing vi quan nifm ding tien cia menh tao.
+0.349	0.439	0.338	• Cung vi phy miu cia cung thf bech Lip thli apc lh cung ti nir
+0.349	0.418	0.346	Doi bieu cho loai vin thu c6 litn quan diin tifn bac, nhu khE
+0.308	0.394	0.387	woc vE khoin vay. vin kifn hop ding mb ring i phat hinh chimg
+0.305	0.372	0.390	khodn, dai bifu cho c6 phitu cong khai tren thi traong. Co the ding
+0.308	0.350	0.385	de xem tinh hinh kitin tifn hay thu hogch tien bec lien quan din van
+0.305	0.328	0.228	kifn giaty ti nhu kfo trin cia menh tpa
+0.349	0.285	0.185	1.8.6. Cung tit ach lp thai cge
+0.349	0.242	0.085	-Cung it ach：
+0.349	0.221	0.344	Xem tam tinh tham kin cis minh tao; cing ding de xem
+0.305	0.199	0.187	benh tinh va tinh trang sirc khbe.
+0.349	0.178	0.338	- Cung vi huynh de aia cung tit ach lip thhi auc lh aung thitn di：
+0.349	0.157	0.318	Xermn tinh hinh tai kitfp, hos phic bat ngo Hic bin ngoai.
+0.495	0.113	0.197	TRLNG CHAU TO VI DAU SO-TU HOA PHEAI

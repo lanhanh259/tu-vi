@@ -1,0 +1,30 @@
+0.207	0.937	0.113	ViKhic
+0.203	0.912	0.179	-Nguyen vin：
+0.209	0.889	0.238	武曲庙垣，威名赫奕，
+0.209	0.868	0.425	Vi Khic miei vien,uy danh hach dich.
+0.205	0.839	0.160	- Dich nghia：
+0.209	0.819	0.454	Vu Khic mieu vien, uy danh lay limg.
+0.205	0.789	0.134	-Chi giai：
+0.205	0.766	0.664	Vi Khac d cac cung Ti Me Thin, Tuat, Siru, Mur l ntw
+0.125	0.740	0.134	cung mieu.
+0.205	0.689	0.179	-Nguyen van：
+0.211	0.667	0.399	武曲相遇昌曲逢，聪明巧艺定无穷.
+0.209	0.641	0.662	Vi Khic tuomg lruong ngi xuong khic phing, Mhing minh e
+0.125	0.615	0.207	nghe dinh wa cing.
+0.207	0.589	0.158	- Dich nghia：
+0.209	0.565	0.659	Vi Khic, Thien Tuong Bap Van Xuong, Van Khic, du re
+0.125	0.539	0.355	thong minh, tay ngha rat gidi.
+0.207	0.515	0.131	-Chi giai：
+0.209	0.490	0.657	Day la noi Vi Khic, Thien Tubng d hai cung Din hotke Thon.
+0.123	0.464	0.359	lai hoi Van Xurong Vin Khic.
+0.205	0.415	0.179	-Nguyen van：
+0.211	0.390	0.292	武曲橄马交驰，发财选那.
+0.209	0.363	0.483	Vi Khic LAc Ma giao tri，. phat tai vin quan.
+0.205	0.340	0.160	- Dich nghia：
+0.209	0.316	0.656	Va Khdic, Loc TBn, Thien Mi thanh csch giao tri, chi rtpe
+0.123	0.289	0.357	tal noi xa. （Xem hinh 173,174）
+0.205	0.266	0.130	-Chigiai：
+0.207	0.241	0.654	Day la noi Vi Khic, Thien Tuong & hai cung Ditn hotke Db
+0.123	0.217	0.742	holec Vi Khic, PhA Quan d hai cung Tiy hosc Hon. thiu mst ae
+0.123	0.191	0.740	Bhan, Bhp LAc TBn, Thitn Mi. Dai van ma Bhp ching cing h
+0.121	0.166	0.588	nhumg khong tot bang d cung menh va cung than

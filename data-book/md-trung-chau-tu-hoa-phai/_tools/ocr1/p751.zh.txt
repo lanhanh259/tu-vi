@@ -1,0 +1,25 @@
+0.271	0.920	0.520	• Cung menh cua dai vin phi Hoa Ki xung cung phu the cua
+0.208	0.898	0.584	nguyen cuc hay cung Phu the cia dai vin, cung phu the cia dai vin
+0.212	0.877	0.580	phi H6a Ki xung cung menh cia nguyen cuc hay cung menh cia dai
+0.208	0.853	0.468	vin, lay tuong: co mat mat trong tinh duyin hon nhan.
+0.271	0.830	0.520	• Cung menh cua nguyen cuc co Thai Duong toa thu, khong
+0.212	0.810	0.580	ua cung phu the co can Gibp; cung menh cia nguyen cuc cd Thai Am
+0.212	0.787	0.401	tpa thd, thi khong thich cung phu the co can At.
+0.271	0.765	0.520	• Ngubi sinh nim Mfu Quy, can cia cac cung Ti, Sinu, Din，
+0.212	0.745	0.580	Mio chia ra la Gisp. At, Giip. At, cung menh cia dai vin hosc cung
+0.212	0.720	0.580	phu the cua dai vin mi den cac cung vi nay, la y tugng: khong
+0.212	0.698	0.580	thuing &ip mit nhau Iai tGt hon. Duong nhien, cung phu the cing
+0.212	0.678	0.294	khong thich “Sich Mi Ki”拆场忍，
+0.271	0.653	0.520	• Cung phu the phi Hoa Loc, Hoa Quyen, hay Hda Khon den
+0.208	0.633	0.584	cung menh, cung tai bach, cung quan Iec hay cung tat ich, con phi Hoa
+0.212	0.612	0.532	Ki diin cung dien trach, mlu nguii phdi rgiu niy that su kh6 gip.
+0.275	0.563	0.435	Vi du khdc ve phi cung hoa tugng cua cung phu the：
+0.613	0.522	0.026	MUI
+0.323	0.383	0.037	MAO
+0.468	0.315	0.030	sU
+0.483	0.245	0.045	H. 58
+0.279	0.200	0.513	Cung phu the phi Hoa Loc nhap cung thien di, phi Hoa Ki
+0.212	0.178	0.580	nhap cung tai bach vi xung cung phic dirc, cung thien di la cung vi
+0.216	0.157	0.576	tai bach cua cung phu the, tirc Loc nhap tam phuong cia cung phu
+0.216	0.133	0.576	the, con chieu cung vi phic Qirc cia cung phu the. Cung phu the phi
+0.498	0.098	0.290	TNGGTMBALS.TI HOAM

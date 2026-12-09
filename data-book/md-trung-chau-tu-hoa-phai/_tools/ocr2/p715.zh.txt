@@ -1,0 +1,34 @@
+0.308	0.919	0.387	Dimg de ho nghi ngo, neu khing, ho ne tranh ngudri ta cing rat
+0.305	0.897	0.390	nhanh, phin imng Lanh be va khong chiu thua thiet la dac diem cia ho.
+0.308	0.875	0.385	Ho rat ghen tuong, ve tini cam, Licm Jrinh duoc col la mau nguo
+0.308	0.855	0.385	bao thu, niho cai cu, rat trung thanh Tuy la sao dao hoa tha, nhung
+0.305	0.832	0.390	neu khong co sao dao hoa khac chitu hgi hojc bi ti hoa khoi ding，
+0.305	0.811	0.390	thil nguos ban do cua menh tao rat chung thuy trong doi song tinh
+0.305	0.790	0.026	cam
+0.349	0.747	0.151	Cung thien di co Hoa Lic
+0.349	0.726	0.349	“Mot nira kis" 1a ngubi rat blet huing thu cufc sling, sdng
+0.308	0.704	0.387	chung voi ho la in uding vui chot, trong tinh yeu cia hai nguii diy
+0.305	0.682	0.392	rhimg hGi dre hanh phic thd vi. Nhumg, dho hoa cia ho cing rat
+0.305	0.660	0.392	vuong, minh tao dimg bao gio nghi ring dh ket hon roi thi khong
+0.308	0.638	0.390	cin trang difim, dE cho dung nhan tfu tuy. boi vi ho co the tro mit
+0.305	0.616	0.392	rat nhanhl Nhung, ngwil co Hoa Lc o cung thien di luon d6i xir rat
+0.308	0.596	0.390	diu dang, ngay ch IGc mnd mieng noi Iol chia tay hofc noi li do chia
+0.305	0.571	0.390	tay nghe cing rit dang hoang siong nhu vien thude doc boe duong
+0.305	0.551	0.392	khitin ngubi ta roi vho trang thil mbu thuin, viza chm thly ding vikc
+0.305	0.530	0.085	vui cam cong
+0.346	0.487	0.172	Cung thien di co Hoa Quyen：
+0.346	0.466	0.349	“Mot noa kis" cia menh tao "c6 the di timg Ia ngubi nhu
+0.305	0.441	0.392	ml, hen hoa, nhung minh tao khong co co hoi thay dupc ho nhur
+0.305	0.421	0.390	viy, vi sau khi hai nguid sdng chung, ho se quin minh tao rat chit.
+0.305	0.399	0.390	khong cho hit thu6ke, khing cho uting rugu, tfn phai nhip kho，
+0.305	0.377	0.390	v.v... khong dupc Lam tral minh tpo dimg hing gio tro. Di ho
+0.305	0.355	0.390	Khong phai la anh hung hso kiet, nhung cung nho co mot vi hao kiet
+0.305	0.335	0.390	kifu nay ma cubc hon nhin cia hai ngubi vimg chhc hon ngubi binh
+0.346	0.269	0.164	Cung thien di c6 Hoa Khoa
+0.346	0.249	0.349	"Mot nira kia" cia menh tpo lh mau me hitn vo t6t difin hinh.
+0.305	0.226	0.390	ngoan ngodn nhu con cinu, hang ngiy lo vifc nhi, cham s6c con cal.
+0.305	0.205	0.390	khong hoi dtin tuyit doi khong lai nhat, li thbi rbc roi, ma gibing nhu
+0.305	0.185	0.387	mo thuc "tuomng kinh nhu tan, con mot cach giai thich la hai nguo
+0.305	0.162	0.387	xir su khach sao voi nhau, git mjt khoing cich an todn. Lic giira
+0.305	0.120	0.074	JHIEYCOLUA
+0.667	0.113	0.023	715

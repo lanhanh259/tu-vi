@@ -1,0 +1,37 @@
+0.305	0.918	0.390	Hoa Ki d cung difn trach si thiy khing cich nio 6 lai noi cu Iri cia
+0.308	0.897	0.387	cha me ong ba, ma thich thue nha dE o. Ngubi cung ditn trach thay
+0.308	0.875	0.387	Kinh Duong, Di La, Hba Tinh, Linh Tinh, thuing thuing hay c6
+0.308	0.854	0.387	nhirg xung ding hosc hinh ding ning niy Lam ngubi ta phai kinh
+0.308	0.832	0.385	ngac, nguyin nhin xuat phit tir cung vi tai buch cia cung sit ach，
+0.308	0.810	0.387	Ngubi c6 Kinh Duong, Bi La o oung difn trach cing co co hpi bt
+0.308	0.788	0.231	phau thujt nhieu hon ngubi binh thuing
+0.492	0.764	0.015	*
+0.349	0.729	0.346	Truabe ds df cip, co thf lliy che sao d cung huynih de （tic la
+0.305	0.705	0.390	cung vi giao dich cis cung diln trach） ding dE dknh gih bat ding
+0.308	0.685	0.387	sdn cua cung difn trach. Nhumg gil thilt cung huynh df khong co
+0.308	0.663	0.387	chinh tinh, thi Jam sao gili doln? Ching Ie bll ding sin khdng c6 gis
+0.305	0.641	0.390	tri? Hay khong co bat ding sin? Truing hop cung thi bach vo chinh
+0.308	0.620	0.382	difu, ban se dodn lh nguii niy thit nghitp, khdng c6 thu nhdp? Hay
+0.308	0.599	0.382	khong c6 ning Iurc kitimn tifn? Cung v6 chinh difu lh c6 bith s6
+0.308	0.576	0.387	Truing hop cung tal bach vo chinh difu, thuing thuing co y tugng
+0.308	0.554	0.387	Ih: nghe nghitp bih dong thay doi woi. biln db opc lom, clng co tha
+0.308	0.530	0.385	Ia that nghitp. Cung tai bech va d5i cung cia no lh cung phic dic
+0.308	0.512	0.385	deu lh "ngh cung' ， cho nen c6 thf muon sao cia nhau Lhm "dung，
+0.305	0.488	0.390	tien trong vife suy doln hifn tuong. Cung huynh de va cung no bfe
+0.308	0.466	0.385	deu lh -tha cung'， cho nin cing tiin magn sao cia nhau lam
+0.310	0.444	0.379	'dung". Nhumg cung huynih de vo chinh difu lh co ham y: co the sau
+0.308	0.426	0.385	khi bain bat ding sin se co rat rhitu tifn, hofe sau khi mua bit ding
+0.308	0.402	0.385	sin se ting tien. Cling c6 thf gili doin mo ring thinh kiein tlfn o
+0.305	0.380	0.387	cung tai bach, sau khi khiiu trir tifn chi titu thi kh6 con tifn, thjm chi
+0.305	0.359	0.387	gioing nhur thin tai chi di ngang qua, tay trai thu tifn vao cin tay phas
+0.308	0.337	0.069	wt tnn
+0.349	0.315	0.344	Trudc da de cp phusong phip liy cung huynh de de huin
+0.308	0.295	0.387	dodn benh tst phit doe ngot Cing thi cia ching ta la, liy can cung
+0.308	0.273	0.382	no bic cia dai vin phi H6a Ki nhip cung huynh de cia thien bar
+0.308	0.253	0.382	H6a Ki va xung cung no be cia thitn bian Gih thiet cung huynh dg
+0.308	0.229	0.385	cia thien bian la vo chinh difo, thi liy can curg no bfe cia dei vin
+0.308	0.207	0.385	phi Hdo Ki nhjp cung phu the cia thitn ban va xung cung quan lbc
+0.308	0.187	0.385	dE thay. （Nhumg, nfu H6s Khoa （dai van） ihip cic cung minh，
+0.305	0.163	0.385	quan, diin, phiic cia thiin ban hofe dai van thi thuring thay nho
+0.305	0.113	0.023	236
+0.492	0.120	0.200	TRLNG CHAU TO N BAUSO-TUROA PHAI

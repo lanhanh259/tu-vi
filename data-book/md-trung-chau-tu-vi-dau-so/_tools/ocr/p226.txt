@@ -1,0 +1,34 @@
+0.138	0.938	0.721	Một khi ngồi lên chiếc ghế cao nhất, lập tức sẽ trở thành mục tiêu chi
+0.137	0.916	0.719	trích của mọi người, nếu cố gắng xử lí ổn thòa, trái lại thị phi sẽ càng
+0.138	0.894	0.719	nghiêm trọng, không bằng hơi giấu tài một chút, mới giữ được địa vị
+0.139	0.871	0.113	và tải phú.
+0.211	0.827	0.275	- "Cự Môn, Thiên Đồng"
+0.213	0.803	0.646	"Cự Môn, Thiên Đồng" đồng độ ở hai cung Sửu hoặc Mùi,
+0.138	0.782	0.480	xin tham khảo ở mục "Thiên Đồng, Cự Môn".
+0.211	0.737	0.277	- "Cự Môn, Thái Dương"
+0.213	0.714	0.646	"Cự Môn, Thái Dương" đồng độ ở hai cung Dần hoặc Thân,
+0.138	0.693	0.476	xin tham khảo ở mục "Thái Dương, Cự Môn".
+0.211	0.648	0.248	- "Cự Môn, Thiên Cơ"
+0.214	0.625	0.641	"Cự Môn, Thiên Cơ" đồng độ ở hai cung Mão hoặc Dậu, xin
+0.137	0.604	0.414	tham khảo ở mục "Thiên Cơ, Cự Môn".
+0.209	0.557	0.474	- Cự Môn độc tọa ở hai cung Thìn hoặc Tuất
+0.214	0.533	0.639	Cự Môn độc tọa ở hai cung Thìn hoặc Tuất, đối cung là Thiên
+0.138	0.512	0.507	Đồng. Hai cung độ này đều có một cách đặc biệt.
+0.214	0.489	0.641	Cự Môn tọa cung Thìn, Hóa Lộc; và có Văn Xương đồng độ,
+0.136	0.468	0.717	nhưng Văn Xương Hóa Kị; đây là cách đặc biệt đại phú đại quý. Ở
+0.136	0.445	0.719	đây lấy Thiên Đồng của cung Tuất để hóa giải Văn Xương Hóa Ki.
+0.138	0.423	0.715	Cách này chi người sinh năm Tân mới có. Bí quyết nói: "Cự Môn ở
+0.136	0.400	0.717	cung Thìn là hãm địa, người mệnh Tân gặp thì trái lại, là cách đặc
+0.136	0.380	0.717	biệt" (E 11& 8 *18₺,#^4&5*# Cự Môn Thìn cung vi hãm địa,
+0.136	0.355	0.540	Tân nhân mệnh ngộ phản vi kì), là nói về cách cục này.
+0.214	0.333	0.637	Nếu Cự Môn tọa cung Tuất, có Văn Xương đồng độ, người
+0.136	0.311	0.713	sinh năm Tân cũng có Hóa Lộc, Hóa Kị; có điều nhờ Thiên Đồng của
+0.135	0.288	0.713	cung Thìn mà Hóa Kị hơi bị yếu đi, nên không bằng người an mệnh
+0.135	0.265	0.136	ở cung Thìn.
+0.211	0.243	0.637	Nhưng an mệnh ở cung Tuất, Cự Môn Hóa Quyền hoặc Hóa
+0.136	0.222	0.713	Lộc, cũng là cách đặc biệt (không cần gặp Văn Xương đồng độ), đây
+0.133	0.199	0.715	là lúc Thái Dương ở cung Ngọ, mặt trời ở giữa bâu trời, có thế giải
+0.136	0.177	0.710	trừ "ám" của Cự Môn. Cách này chỉ người sinh năm Quý, hoặc
+0.133	0.155	0.711	người sinh năm Tân mới có. Bí quyết nói: "Cự Môn ở cung Tuất là
+0.133	0.111	0.230	KHÂM THIÊN GIẢM BÍ CÁP
+0.797	0.107	0.043	229

@@ -1,0 +1,35 @@
+0.308	0.919	0.267	dút khoát; còn Văn Khúc Quý thủy thi dây dưa.
+0.349	0.899	0.349	Trong tinh diệu còn có sự ưa ghét (hi kị), ảnh hưởng đến tinh
+0.349	0.857	0.346	Như Vũ Khúc là "thi tinh" rất ghét gip Địa Không. Địa Kiếp.
+0.308	0.837	0.390	Hòa Tình, Linh Tỉnh, Hóa Kị: gặp thì tải khí bị hao tốn và kèm tinh
+0.308	0.815	0.087	chất "cô khắc".
+0.349	0.793	0.285	Nếu Thái Âm gặp Hòa Tình, Lính Tình thì cục xấu.
+0.346	0.771	0.351	Nữu Tham Lang gặp Hòa Tình, Lính Tỉnh thì thành quý cách
+0.310	0.751	0.182	"Hòa Tham" hoặc "Linh Tham".
+0.349	0.726	0.349	Cho nên sự ua ghết của tinh diệu cũng khiến cho các sao kết
+0.308	0.705	0.197	họp thành những cách cục đặc thủ.
+0.349	0.662	0.346	(6) Các nguyên tắc thông dụng dùng để định tinh diệu mạnh
+0.308	0.640	0.054	hay yếu:
+0.349	0.618	0.346	Chính tinh rơi vào 12 cung vị địa chi, sẽ ảnh hưởng đến tinh
+0.308	0.598	0.390	của sao và làm sao (tinh diệu) thành mạnh hay yếu. Nếu Thái Dương
+0.308	0.576	0.390	bay vào các cung Dân, Mão, Thìn, TL. Ngo. Mùi, lực của sao mạnh, độ|
+0.308	0.554	0.390	sáng của sao vượng; tỉnh của Thái Dương sẽ phát triến theo hướng
+0.308	0.532	0.390	tích cục. Nếu Thiên Đông ở các cung Thin, Tuất, Sửa, Mùi, Mão, Dậu
+0.308	0.510	0.390	là bình hãm, lực yếu, độ sáng mò; tinh của Thiên Đồng sẽ phát triên
+0.308	0.490	0.115	theo hướng tiêu cực.
+0.351	0.466	0.344	Nhưng cùng không được thấy sao (tỉnh diệu) mạnh vượng
+0.308	0.444	0.387	liên cho là cát. Như nam mệnh Thiên Đông thủ mệnh ở cung Tị hay
+0.308	0.423	0.387	cung Hợi là mạnh vượng, trái lại, chú về cảng lười biếng, chỉm đầm
+0.308	0.401	0.156	trong chuyện hưởng phước.
+0.349	0.380	0.346	Bản cung là, đơn tinh sẽ bị ảnh hưởng của chính tinh ở đõi
+0.308	0.357	0.387	cung: bản cung là song tinh thì bị ảnh hưởng của chính tinh khác
+0.308	0.335	0.387	đang đông cung. Nói tóm lại, đơn tinh thì xem đôi cung, song tinh
+0.308	0.315	0.387	thì xem đông cung. Như Từ Vì độc tọa ở cung Tỉ bị ảnh hưởng của
+0.308	0.293	0.387	Tham Lang ở cung Ngọ. Như Từ Vì và Phá Quân đồng cung ở cung
+0.308	0.273	0.267	Sứu, thì bị ảnh hưởng khá mạnh của Phá Quân.
+0.349	0.249	0.346	Bắt luận là đơn tinh hay song tinh, gặp sao mạnh đồng cung
+0.305	0.227	0.390	hoặc ở đổi cung sẽ gây ảnh hưởng đến tinh của sao này. Như Từ Vi ở
+0.308	0.207	0.387	cung Tỉ là yếu. Tham Lang ở cùng Ngo là mạnh, Từ Vì bị Tham Lang
+0.305	0.185	0.390	gây ảnh hưởng khá mạnh. Hoặc như Thiên Cơ và Thiên Lương đông
+0.305	0.163	0.390	cung ở Thìn hoặc Tuất: Thiên Cơ ở Thìn hoặc Tuất là bình nhược, còn
+0.667	0.113	0.023	315

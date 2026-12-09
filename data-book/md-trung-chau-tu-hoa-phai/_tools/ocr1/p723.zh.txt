@@ -1,0 +1,36 @@
+0.212	0.920	0.580	hoic dugc quy nhan tuong tro, de lap cai ha sau do Dia Kiep hay Dia
+0.212	0.898	0.141	Khbng &ay nen.
+0.271	0.858	0.242	9.3.5.Nguyen tic the dyng
+0.271	0.813	0.520	Trong Tir Vi Dau S6, menh ban nguyen cuc la the, dai van
+0.212	0.792	0.576	ban la dung： "dung" tic dong "the" thi su kien se l6m, con the tic
+0.208	0.768	0.584	dong dung. d6 la "dieu kifn" dE su kien xay ra, bat lu.gn dd la tro luc
+0.208	0.747	0.584	hay tro luc, tuy diu co anh huong, nhung chi can khong phai la tinh
+0.216	0.725	0.572	rrang cue ki nghiem trong, phin Iom minh tgo deu co the thich img
+0.216	0.705	0.572	hose khde phuc bing cach na luc. Cho nen the tdc dong xuong dung
+0.212	0.682	0.580	se khong kich thich va co tinh khieu chitin manh bing dung tac dong
+0.212	0.658	0.126	nguoc len the.
+0.271	0.637	0.517	ve viec img dung nguyin the "dung tic ding Ien the™"
+0.212	0.613	0.576	khong dugc gioi han qua hep o te hoa xung khac, mi phai co cai
+0.212	0.592	0.576	nhin rong de quan sat toin bo menh bin, neu khonig tri thice sd dbc
+0.212	0.570	0.576	chi Ja cuc bo ma thoi. Vi du nhu, dai vin nhap cung phu the cia
+0.212	0.548	0.572	thien bian, ve nghia rong day cang Ih "dung.the dong Ien thpt
+0.212	0.525	0.576	Trong dai vin 10 mim nay menh tao Ja nhap "khu vc hon nhan"，
+0.212	0.502	0.576	ddi voi qus trinh cugc sdng do lh sw kiin trong dal, con dGi cung cia
+0.212	0.480	0.576	no Ia cung quan Ioe cia thien ban, tire Ia cung thien di cia dia bin.
+0.212	0.458	0.576	Dinh nghin cia cung thien di la: hudng dehn tftn db tuong lal; co the
+0.212	0.437	0.572	d6 lh hien tuong da ton tai. holc Ia su thuc ma menh tao phai dail
+0.216	0.415	0.569	difn, do caing c the la vin canh chua xdy ra, la phiam vi ma duong
+0.212	0.392	0.572	sur dang nhhm din. Cung mfnh cia dai van tic dong Ien cung phu
+0.212	0.368	0.576	the cia thien ban Ia "dung tdc dong Ien therm, theo hguyen tac nhat
+0.212	0.345	0.576	the tam dien, thi cung tai bach cia dia bian cing se tc dong Ien cung
+0.212	0.323	0.576	thien di cia thien ban, va cung quan Ioc cia dia ban clng se tdic ding
+0.212	0.302	0.576	Ien cung phiic dic cia thitn bin. Ve li thuyit, day la dieu kifn
+0.212	0.278	0.576	nguyin thiy nhung thuoc ve "the" cS dinh, bit dong vi thoi gian
+0.208	0.257	0.580	Iuru chuyin mi xay ra "bitn dong"， ma "bitn ding" nay bi dai vin
+0.212	0.235	0.576	dinh gioi han thanh cung minh cia dia ban, aung tai bach cia djo
+0.212	0.212	0.576	ban, cung quan loc cia dia ban, cung thien di cua dia bin, dang thay
+0.216	0.192	0.572	dai nay dai voi menh tgo lia nhimg chuyin chura timng tiep xic nhung
+0.212	0.167	0.457	se thanh kinh nghiem thiet than, cho nen day la dgi su.
+0.275	0.147	0.513	T4 hoa ［nam sinh］ nhap vao cic sao la "th@"， cung chiing toa
+0.216	0.092	0.033	724
+0.491	0.098	0.297	TRENG CHAU TE VI DAU SO-TO nOA PIAI

@@ -1,0 +1,35 @@
+0.308	0.919	0.387	viec khong co thien kitin; netu khing, nhat dinh se lam khuynh dao
+0.308	0.897	0.331	Isu dii trong khing khi, df thinh ngubi thich tieu xi xa xi
+0.349	0.854	0.136	Hoa Ki o cung tii bache
+0.349	0.832	0.346	Nguoi co Hoa Ki 6 cung tai bach, co ban Linh kitim tien trong
+0.308	0.811	0.387	loan lac, nic la co the thu loi Ifc o not diy thi pini, ma con co the rit
+0.308	0.788	0.387	Iui an toin. Coi la noi thi phi, neu noi kho nghe mot chit la "thina
+0.308	0.768	0.385	nudc duc thi chu"； cin noi o phuong difn tich cuc lh co the nhdy vio
+0.308	0.747	0.382	cuc dien diy raic roil, phitn phie ma vin co cich gidi quytt viin de
+0.308	0.727	0.387	vin co the thu duoe bei ich mi khong phhi l nien bat nghia. Cho
+0.308	0.702	0.387	nen, minh tao co th lam cing vike gioi thifu quing cho che logi sin
+0.308	0.682	0.385	phim nhu thiet bi y t, duoc phim, thuc phim chire ning, thud
+0.308	0.660	0.385	phlim cing co the kinh doanh vit phim phong thiy. 46 tho cing
+0.308	0.638	0.385	v.v. vi menh tao de duoc nguoi ta tin phuc. Cho nin ngubl co katl
+0.308	0.616	0.387	cliu nay. khong nhimg o6 th quing bd, md ring thi truing ban
+0.308	0.594	0.387	hing, mh cin co the lam cho nhimg ngubi 6 trong holin canh kho
+0.308	0.571	0.367	khin ndy sinh Vong tu tin mh chi tfn mua binh any mua sirc khde.
+0.349	0.529	0.346	Cung minh o cung Ti holc Nge （vo chinh diful, cung tii
+0.308	0.507	0.190	bach thay Thai Duong Cu Mom：
+0.349	0.485	0.346	Nho co ve mit thin thiin, tuoi cubi rang ro, them vao do la khl|
+0.308	0.463	0.387	chlt vin nhi, l do, nen thuing dE Lpi Jin tugng tit trong Iong ngudt
+0.308	0.441	0.387	khic. Vi trong thai d6 nbi chuyin cia Thii Duong I6 ra ve chin thinh
+0.308	0.421	0.387	vh quan tlm, mi khong phii gih d5l nguy thifn; con Ic Cur Min
+0.308	0.399	0.385	phin tich giti thich, co stirc thuyet phuc lam cho ngubi ta ding tim.
+0.308	0.379	0.387	Hom nira, i5 hop "Thhi Duong, Cr Min' o cung tii bach, neu minh
+0.308	0.355	0.387	cich cao, nho ndi ning so rang co the thinh nhi ngogi giao hoic phat
+0.308	0.333	0.387	ngin vien cia co quan chinh phi, cing o6 the thinh gibo su, gibo
+0.308	0.311	0.387	vien. Ngubi co ket ciu minh bin dang niy nhio co khi thit rat tok, co
+0.308	0.288	0.387	the ding thii di thin thutn, hio nha vo sie thuyit phuc am cho
+0.308	0.266	0.387	nguii ta nay sinh ra tim I tin nhifm, cho nin dur khi nlng thinh
+0.308	0.244	0.333	nguoi chi tri kinh mua sim quing cho trin dii tnuyEn hinh.
+0.351	0.200	0.344	Cu Mon thi menh i cung Ti hoic tipi, cung tai bach thiy
+0.308	0.180	0.062	Thien Co.
+0.351	0.157	0.344	Cu Min lh nguoi khs huing nfil trim tinh, vimg vang, doi
+0.308	0.109	0.023	592
+0.497	0.116	0.195	TRINC CNAUT MTDAnSO.TIAOAPA

@@ -1,0 +1,35 @@
+0.216	0.917	0.264	3.1. TỨ HÓA VÀ DỊCH HỌC
+0.275	0.868	0.509	Tinh thông Dịch lí, nhất định phải biết bốc quẻ, nhưng người
+0.216	0.848	0.569	giỏi bốc quẻ chưa chắc đã đạt tới cảnh giới uyên áo của Dịch học. Rất
+0.216	0.825	0.569	nhiêu người mang Tứ Trụ Bát Tự và Từ Vi Đấu Số nhập chung vào
+0.216	0.805	0.569	Dịch lí, thực rạ hai môn này chỉ vận dụng một phần của Dịch lí và tư
+0.212	0.782	0.572	tưởng Dịch học, chó không phái Dịch lí trực tiếp diễn thành Tứ Trụ
+0.212	0.760	0.576	Bát Tự và Từ Vi Đầu Số. Một đại sư tinh thông Dịch lí không nhất
+0.216	0.740	0.509	định phải biết Tứ Trụ Bát Tự hoặc Từ Vi Đấu Số, và ngưọc lại.
+0.271	0.717	0.513	Triết học phương tây cho rắng. "tính đục và tinh yêu là
+0.216	0.695	0.572	nguyên động lực của sinh mệnh, và là khởi nguồn của cuộc sống":
+0.216	0.673	0.569	họ còn cho rằng. "cuộc sống là một quá trình liên tục đấp đổi giữa
+0.216	0.650	0.569	mặc cảm tự ti và tình trạng tìm cách trừ bỏ nó". Còn uyên nguyên
+0.216	0.628	0.569	của tư tường triết học Trung Quốc cổ đại là đo sách Chu Dịch gọi
+0.216	0.607	0.572	mở, họ kính trọng và bất chước hiện tượng tự nhiên. Lão Đam và
+0.216	0.583	0.572	Trang Chu (Lão Từ, Trang Tử) được cho là hai nhà tư tưởng thủy tố
+0.216	0.562	0.572	của Đạo gia, còn Đạo giáo là tôn giáo tín ngưỡng bắt nguồn từ tư
+0.216	0.538	0.216	duy triết học của Đạo gia.
+0.275	0.517	0.513	Trong Từ Vi Đấu Số, từ hóa là một hình thức ứng dụng tư
+0.216	0.493	0.572	tường Dịch học, trong đó dung hợp với tư duy của Đạo gia, tứ hóa
+0.216	0.473	0.569	chính là tinh túy Từ Vi Đấu Số. Có từ hóa, mệnh bản Đầu Số mới
+0.216	0.452	0.572	diễn tả được hết mọi trộng thái cuộc sống của con người. Khỏi đầu
+0.216	0.428	0.572	bất cứ sự tình nào nhất định phải có động cơ của nó, tức là động tâm
+0.219	0.408	0.569	khởi niệm. Vi dụ như Hóa Lộc ở cung phụ mấu, là mong muốn cha
+0.216	0.383	0.572	mẹ khỏe mạnh, mong muốn được cha mẹ thương yêu, hay hi vọng
+0.219	0.362	0.569	được thừa hưởng tài sản của cha mẹ: những điều này phải căn cứ
+0.216	0.340	0.572	vào ý tượng của các sao trong cung để định tính chất chi tiết của sự
+0.216	0.317	0.572	việc. Hóa Quyền là thực hiện nhiệm vụ do Hóa Lộc khởi xướng: Hóa
+0.216	0.295	0.576	Khoa là tu sửa, trang sức, loại trừ khó khăn, là năng lực "hộ pháp".
+0.216	0.273	0.572	"tuyên dương" và "mĩ hóa", là bỗ cứu hoặc cứu giúp sau khi việc
+0.216	0.252	0.572	thực hiện bị bất lực; còn Hóa Kị là kết thúc, cũng là kết quả. Đây là ý
+0.216	0.228	0.576	nghĩa cơ bản của tứ hóa. Các hiện tượng xảy ra trong cuộc sống
+0.219	0.207	0.569	thường ngày của chúng ta đều tương quan mật thiết với diễn biến
+0.216	0.185	0.401	của từ hóa, là không ngừng bắt đầu và kết thúc!
+0.216	0.138	0.160	KHẨM THIÊN BI NGHI
+0.758	0.132	0.026	67

@@ -1,0 +1,27 @@
+0.279	0.920	0.316	Bạn bè không thích đến nhà mệnh tạo.
+0.275	0.898	0.513	Nhà ở không được yên ổn; dễ xảy ra chuyện phiên phức, rắc
+0.216	0.875	0.033	rõi.
+0.279	0.855	0.461	Có duyên với người khác giới, sẽ có đào hoa gây rắc rồi.
+0.279	0.808	0.379	Cung nô bộc phi Hóa Kị nhập cung tài bạch:
+0.275	0.787	0.513	Bạn bè sẽ làm hao tốn tiền bạc của mệnh tạo, đừng qua lại tiền
+0.215	0.763	0.554	bạc với bạn bè, cũng đừng cho người ta vay tiên để lấy lãi, dễ bi giặt.
+0.271	0.742	0.454	Lúc còn nhỏ, cuộc sống gia đình không được sung túc.
+0.294	0.695	0.342	ung nô bộc phi Hóa Kị nhập cung tật ách
+0.290	0.677	0.454	iene di truyền không tốt, dễ bị bệnh tật tiêm ấn bấm sinh
+0.271	0.653	0.517	Không biết lòng dạ của bạn bè, dễ bị bạn bè gây lụy mà dẫn
+0.219	0.630	0.178	đến thị phi kiện tụng.
+0.275	0.608	0.506	Không nên làm người bảo lãnh, dễ có phiên phức, rắc rõi vẽ
+0.219	0.585	0.156	văn thư hợp đông.
+0.271	0.563	0.513	Rất có duyên với người khác giới, sẽ có đảo hoa đeo bám, có
+0.216	0.543	0.483	quan hệ thân mật, cũng sẽ gốp phiên phúc, rắc rối, khỏ xử.
+0.286	0.495	0.364	Cung nô bộc phi Hóa Kị nhập cung thiên di:
+0.283	0.475	0.494	t bạn bò tri ki, bạn bè có duyên phận bạc với mệnh tạo, sẽ v
+0.216	0.452	0.327	bạn bè mà bị tổn thương hoặc tốn thất.
+0.268	0.430	0.520	Vọ chồng găn nhau ít mở xa nhau nhiều, dễ xảy ra tình trạng
+0.216	0.405	0.063	li hôn.
+0.271	0.385	0.517	Nếu có đào hoa sẽ không giữ lại, chỉ là duyên nhất thời,
+0.212	0.365	0.134	không lâu dài.
+0.279	0.317	0.197	Cung nô bộc tự Hóa Ki:
+0.279	0.295	0.498	Giao du bạn bè không ổn định, hay thay đổi; ít có bạn tri ki
+0.212	0.140	0.320	về, lúc đi đòi thì tình bạn cũng sẽ mất.
+0.751	0.088	0.030	413

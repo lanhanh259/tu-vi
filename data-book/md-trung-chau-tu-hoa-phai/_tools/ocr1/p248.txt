@@ -1,0 +1,38 @@
+0.216	0.920	0.572	cũng từ cung này có thế biết được tình hình đại khái của cha mẹ. Nói
+0.216	0.897	0.572	rộng ra, cung này còn đại biểu cho hoàn cảnh gia đình nơi mệnh tạc
+0.216	0.873	0.572	trường thành, và gene di truyền của cha mẹ ảnh hưởng như thể nàc
+0.216	0.853	0.569	đối với cơ thế của mệnh tạo. Ngoài ra, cung này còn liên quan đễn
+0.216	0.830	0.572	tình trạng học lực và tình hình khoa cử công danh của họ. Hoàn cảnh
+0.216	0.808	0.572	sinh trưởng đúng là có ảnh hưởng rất quan trọng đối với thành tích
+0.216	0.785	0.572	học tập của một cá nhân, từ đó sẽ ảnh hưởng đến địa vị xã hội và
+0.216	0.763	0.275	thành tựu của họ trong cuộc đời.
+0.271	0.743	0.517	Nói chung. Hóa Kị ở cung phụ mẫu, tuy mệnh tạo rất hiểu
+0.216	0.718	0.572	thuận, nhưng dường như luôn có sự ngăn cách với cha mẹ. Nói
+0.219	0.698	0.565	không chừng, mệnh tạo cảm thấy cha mẹ thiên vị, không thương yêu
+0.219	0.678	0.565	mình nhiêu; hoặc là, họ vì công việc và sự nghiệp, bận rộn làm ăn để
+0.216	0.655	0.572	làm cho chất lượng cuộc sống được tốt hơn, nên không có thời gian
+0.216	0.632	0.569	dành cho mệnh tạo, đáp ứng nhu cầu của tâm hòn đương sự, là căn
+0.216	0.610	0.569	được giao lưu và cảm thông. Lúc mệnh tạo lớn lên, đã có thành tựu,
+0.216	0.588	0.572	muốn phụng dưỡng báo hiếu cha mẹ, thì lại không có duyên. Ngoài
+0.216	0.567	0.561	ra, lúc gặp đá kích bất ngò, mệnh tạo rất dễ mắc chứng bệnh âu sẫu.
+0.271	0.543	0.517	Dưới đây xin tóm tắt các ý tượng cơ bản của trường hợp Hóa
+0.216	0.520	0.331	Kị [năm sinh] ở cung phụ mẫu như sau:
+0.279	0.497	0.502	(1) Cung phụ mẫu là đại biếu cho song thân, trường hợp Hói
+0.223	0.477	0.558	<ị ở cung phụ mẫu, là chủ về cha mẹ sống với nhau không được hòa
+0.216	0.455	0.572	hợp, thậm chỉ còn có nhiều điêm báo khác. Như quan hệ giữa cha và
+0.216	0.432	0.572	mẹ không đơn thuần, có thể một trong hai người có thêm người
+0.216	0.410	0.572	khác. Cũng cùng một dọng, cung có thể dung nạp hai người lh cung
+0.216	0.388	0.338	phu thê, có thể dựa vào lí này mà suy ra.
+0.275	0.363	0.509	(2) Vì giữa các cung lục thân có ý nghĩa so sánh, nên chí ít
+0.219	0.343	0.565	mệnh tạo cũng cho rằng, trong song thân có một người không hơn
+0.216	0.320	0.572	mệnh tạo, bất luận về học lực, về kiến thức, hay ở phương diện nhân
+0.216	0.298	0.572	sinh quan, mệnh tạo đêu cảm thấy cách suy nghĩ của mình đúng
+0.216	0.277	0.167	hơn, sáng suốt hơn.
+0.275	0.255	0.506	(3) Hóa Kị còn có ý tượng là "làm cho rồi rắm", "làm phiên"
+0.219	0.233	0.565	và "phức tạp hóa tinh cảm". Vì vậy trường hợp cung phụ mẫu có
+0.216	0.212	0.569	Hóa Kị, là chủ về có sự ngăn cách giữa hai đời, nhưng mệnh tạo lại
+0.216	0.188	0.569	rất quan tâm song thân, tức có hiện tượng vừa thương yêu vừa oán
+0.216	0.165	0.569	giận, hoặc thương yêu người này mà oán giận người kia; cũng có
+0.212	0.145	0.572	trường hợp đối đãi với cha mẹ không như nhau (có thế đặc biệt găn
+0.216	0.102	0.152	KHÂM THIỂN BI NGHI
+0.747	0.092	0.033	249

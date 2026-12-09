@@ -1,0 +1,37 @@
+0.212	0.918	0.342	sich cua menh tao khong dugc cao minh.
+0.271	0.897	0.517	（4） Ve ngubi phoi ngau, cung thien di la cung vi bifu hien cia
+0.212	0.877	0.580	ho, co Hoa Ki la ngubi phoi ngau rat mong muon kiem tien, hoic
+0.216	0.853	0.576	mu6n ding moi phuong thic de kiem tien. Nhung do Hoa Ki xung
+0.212	0.832	0.576	kich cung mfnh, tic dong tac kiem duge tftn cia nguoi phoi ngiu si
+0.212	0.810	0.576	xung kich menh tao, vi vay ve bieu hien cong tde va nang luc kitm
+0.212	0.788	0.580	tien （bat luan nang luc kiem tien cao hay thap） cua ngubi phoi ngau.
+0.212	0.765	0.580	menh tpo deu se co cam gisc bat an, ngubi phoi ngau khong kiem
+0.212	0.745	0.580	tien dE lo ling cho tuong lai cia hai nguoi, mi rat mudn kitm tien la
+0.212	0.722	0.580	vi lo ling ban than co the se khong c6 ban doi, hoie vi co tam li so
+0.212	0.700	0.245	sanh hon thua voi menh tao.
+0.271	0.678	0.520	（5） Titfp theo y （2）. （3）. （4）， tinh yeu （hon nhan） Tan dau cua
+0.216	0.655	0.572	minh tgo so rang se bi that bal, boi vi nang luc va bifu hien cia
+0.212	0.633	0.576	ngubi yeu tgo ap Iuc qua Ion cho menh tgo, dong thoi nhan t6 hanh
+0.216	0.612	0.572	vi dan xen phic tap gitna hai ngubi cang de lien quan diin tien bec，
+0.216	0.590	0.576	khitin cho menh tao cim thiy hai nguoi se khong c6 cing mot tuong
+0.212	0.568	0.580	Ial. Ngoai ra, Hoa Ki cung thien di cang se khitn cho cung phic
+0.216	0.545	0.576	dic chi ve phdim chat khong tot, nen tinh clm dlu doi cia menh tgo
+0.216	0.523	0.212	philn nhieu la dau buon.
+0.268	0.502	0.524	（6） Hoa Ki d cung thien di caing si tde dong bdt buoc menh
+0.216	0.478	0.572	phal "dich dong". Thubng thubng menh tgo phai di xa, di cong tic
+0.212	0.455	0.580	xa, hay di du hoc; nlung do tc dong cia Hoa Ki menh tao di xa roi
+0.216	0.433	0.446	se muGn quay vi nha, quay ve nha roi lai muon di xa.
+0.275	0.412	0.513	（7 TEp thieo tren, vi luc tac dong cia Hoa Kl nin c6 ldic
+0.219	0.392	0.565	menh tao & ben ngoii si co tam trang khong t6t, cam thaly kh6 yir
+0.216	0.368	0.576	Sin, nguyen nhan sinh ra tam trang niy phitn nhitu la do menh tgo 0
+0.216	0.347	0.576	bin ngoil de bi noi khdc khong chap nhjn, hosc & ben ngoai kh6 co
+0.216	0.323	0.572	ban tri ki, thitu cam gidc an toin. Hba Ki con co y tuong "lam cho rail
+0.212	0.302	0.580	rim， "lam phien”. Trong cac tinh hu6ing da thust o tren, menh tgo
+0.212	0.282	0.520	rat dE onoi khac （nubc khac） din gia, kh6 quay vi noi sinh ra.
+0.271	0.258	0.517	（8） Nhu da biet, cung thien di la dai bieu cho cam quan cua
+0.216	0.235	0.572	menh tao dsi voi vien canh tuong lai, ding la co quan he bat kha
+0.216	0.212	0.576	phin voi su "dich dong" d ben ngohi. Truong hop cung thien di co
+0.216	0.192	0.572	Hoa Ki. vi nd xung kich menh tao, la chi ve nen phong tai nan giao
+0.216	0.172	0.572	thong: neu co Hba Ki a cung thien di hay cung tir nir cia dai van, can
+0.216	0.147	0.338	dac biet chi y van de an toan giao thong：
+0.216	0.105	0.149	KHAM THISN RI NGHI

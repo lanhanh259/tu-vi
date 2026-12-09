@@ -1,0 +1,37 @@
+0.308	0.919	0.218	duyin phin voi con chi kid bac nhupc.
+0.349	0.897	0.346	VE li lusn, lic can cung ti ni khithn ti hoa rhip cung phu
+0.308	0.875	0.387	the, la chu ve dieu kin dio hoa ds thanh lip, gol lh dao hoa, tic la
+0.308	0.854	0.385	chuyen tinh cam phong nha trnbe khi ket hon, hodc ngoai tinh sau
+0.308	0.832	0.385	khi ket hon. Mucn biet dio hoa co mic d0 nghiem trong the nio，
+0.308	0.811	0.385	ngoai viec can air vao tir hia dE phin bift, difu chi yeu nhst la xem
+0.308	0.790	0.385	sa0 nio hoa de dinh. Netu cung pihu the tr H6a Ki thi su kifn dao
+0.308	0.766	0.385	hoo kho thinh Ihp. Nhumg trube khi img dung Ii luln nly, chle bon
+0.308	0.746	0.210	cin phai lnu y mot s6 diim dubi days
+0.346	0.724	0.349	• Cic sao o cung tir ni lh so sinh hay quy chitiu vE cic sao d
+0.305	0.704	0.069	cung mfnh.
+0.344	0.680	0.351	• Chc sao o cung tie ni ngogi trir bifu th tinh hinh cat hung
+0.305	0.660	0.387	hon phac vh thinh tuu cia con cal， （lly minh tao Lam ban vi df nhin
+0.308	0.636	0.274	djnh） con bifu thj cach tieu xii tfn cia menh tgo
+0.346	0.616	0.349	- Chc sao cung ti nir con chi vE mtnh tao co rosi xa cha me
+0.308	0.591	0.387	de tur Iip hay khong, lic o ben ngoai tinh hinh cait hung hoa phic the
+0.308	0.571	0.026	nio.
+0.346	0.547	0.346	• Cin la cung vi ding dE bufn doin vife hop tic lam in co
+0.308	0.525	0.123	thoa dang hay khing
+0.346	0.503	0.346	• Cing Ih cung vi ding dE Juin dodn bifu hifn o mjt tind
+0.308	0.481	0.282	duc, xem sinh hoat tinh duc c6 hba hop hay khing.
+0.346	0.436	0.346	Trin La thuit ve nhin thire co bn vE cung tit ni cia TiVi
+0.305	0.416	0.387	Diu S5 Ti Hoa phai, o day cin rhin manh mpt dieu, cung tir nir la
+0.308	0.394	0.385	"tha cung". nhung trong nhing difu vira thult o trin lai co mot so
+0.305	0.372	0.387	hoat dong va ning Iuc hanh ding thufe “ngi cung'， vi ban thin
+0.308	0.348	0.385	menh tao lh nguii o cung tih na Lic huin doin dso hoa, cung tir ni
+0.308	0.327	0.385	la ding de giai dodn ve quan he tinh duc, cho nin can cung tir nir
+0.305	0.305	0.387	phi hoa nhip cung phu tthe, chi ve"doi siing tinh duc cia wg chong
+0.308	0.285	0.385	Ia oo thuc thatr. Cho nen Nic cung tie nir phi hoa nhfp cung phu dhe.
+0.305	0.264	0.387	caing khong logi tri khi ning hon nhin thinh Lip, tie la noi, c6 col
+0.308	0.244	0.385	hoi quan he tinh dyc tnabc khi kit hon. Nhumng Hic can cung phu the
+0.308	0.221	0.385	khiehn sao o cung phu the tir Hbe Ki do la y tuong aung phur the
+0.305	0.199	0.387	khong dung chira dao hos （xem sao nio tuy Hba Ki md dinh）. Can
+0.315	0.173	0.369	ung tit ni khitn tir hoa nhip cung Phu the se co nhieu mo thirc bie
+0.315	0.158	0.369	ien khic nhau, c6 kifu tinh qua dim do xing dong nhat thoi o
+0.305	0.109	0.021	182
+0.492	0.113	0.200	TRI NG CHAU TU NI DANI SO-TUHOA PHAI

@@ -1,0 +1,35 @@
+0.349	0.918	0.328	Neu cung quan loc cia "aguii ayco Liem Trinh Hoa Ki：
+0.346	0.899	0.349	Liem Trinh Ia "ti tinh"， y nghia cia ten goi c6 himy la: thich
+0.308	0.877	0.385	tur nhot minh, vach cho minh mik pham vi gioi han roi dam dsu vio，
+0.308	0.857	0.387	xoay toi xoay lui, xoay hoai vin lhing ra duyc. Ngubi co Litm Trinh
+0.305	0.833	0.390	Hoa Ki o cung quan Ibc hay d5 ki long ghet hin va yeu thuomng deu
+0.308	0.810	0.387	rit manh, nifm chsip trudc cirg nhuslc thp, co difu nhimg j nifm
+0.308	0.788	0.387	va cach suy nghi nay binh thuing deu giing nhu luing sing ngim
+0.308	0.769	0.387	dudi diy boen, nhin khing ra diu mii, phil cho doi mot s6 kich
+0.308	0.746	0.387	thich tir bin ngoai, roi moi bing phit dir dfi Do do, ho thuing
+0.308	0.726	0.385	thuing l mlu ngubi ding so, chura dih thoi difm then chot chi
+0.308	0.702	0.387	mang thi khong bifu hifn. NEu ban lam nguoi yfu cia ho thi dimg
+0.305	0.680	0.387	boo gio nghi ring ho li tin ngtke mi dia cot hake khinh thuing ho，
+0.308	0.658	0.387	co thE bifu hien be ngoli cia ho rit binh tinh, nhung thuc ra ho dang
+0.305	0.636	0.269	titin hanh k hoech gi do dE tra thi rat ding sol
+0.349	0.594	0.285	NGu cung quan Ioc cia "nguoi iy co Tham Lang
+0.349	0.572	0.346	So vol chc sao c6 tim trang khing On dinh di kE o tren, thi
+0.308	0.551	0.385	tim co cia Tham Lang duing nhu binh （n' hon rat nihieu, thude
+0.305	0.529	0.387	Iogi nguoi muu dinh trude r6i mof hinh ding. Tham Lang chi vE co
+0.305	0.508	0.390	tham vong lim, tham duc rit manh, thbng minh tuyet dinh lai c6 EQ
+0.305	0.487	0.387	cao. Ho co tinh troi sinh Ih biet minh mudn gi biet Nic nio thi phat
+0.305	0.461	0.387	Tam gi moi dot dugc muc did Nhung ho khing bao gio ding tim
+0.305	0.441	0.387	kE trong lic tiim trang bat 6n （vi ho rat it khi c6 tim trang bat 6n）.
+0.308	0.419	0.385	Mat tSt cia ho Ih xic dinh ro muc dich, khong bao gib Lam t5n
+0.305	0.397	0.387	thuong nguii vo can; con mjt xfiu cia ho lh dE dat dugc muc dich ho
+0.308	0.375	0.367	se bat chiip thi dogn, niu noi vE tim co thi khing ai qua dupc hol
+0.349	0.332	0.279	Neu cung quan lfc cia "ngabi iy co Thien Phi：
+0.346	0.310	0.346	Dsi nhou nghitemn ngit vei Ti Vi Thitn Pha -trong co we" Pit
+0.308	0.288	0.385	khoan dung tir ai, khong nhing gitu long cim thing ma cin gibi lo
+0.308	0.268	0.387	Iieu cho nguor khsc. C6 dieu， "khni do" cia ho co the giding nhur Tir
+0.308	0.246	0.385	Hi thai haul Lic binh thuong c6 the roi lf vi nguti la, nhung Nic ra
+0.308	0.224	0.385	tay thi luc than cing khing chira. Phin nhitu la ngubi tim co thim
+0.305	0.200	0.387	trim ngoai strc turing tuyng cia ngubi ta. Sire chiu dung ben bi，
+0.308	0.178	0.385	nguii bini thuing khing the so voi ip. VE co bin ho khong bao gio
+0.308	0.158	0.387	di tranh gianh chi loi nhi hofc vi xung 4ing nht thot; nhung ho co
+0.495	0.116	0.197	TRLNG OHAL TE WI DAU SO -TG HOA PLI

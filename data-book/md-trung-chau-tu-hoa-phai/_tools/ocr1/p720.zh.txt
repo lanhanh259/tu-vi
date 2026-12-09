@@ -1,0 +1,36 @@
+0.279	0.920	0.509	Vi du, menih tao la "Liem Trinh, Thien Tudng" thu menh o
+0.216	0.898	0.572	cung Ti, dai van hifn tai vao cung Siru, trong cung c6 Thit Sit Ipa
+0.216	0.875	0.572	thi. Ltic phan tich menh ban, khong logi bo y tuong cia "L.iem
+0.216	0.853	0.572	Trinh, Thien TuGng" thi menh o cung Ti, ma phai gini dofn canh
+0.216	0.832	0.572	ng6 gap phai cia ngubi co "Liem Trinh, Thien Turong" thi menh lic
+0.216	0.810	0.572	din hifn tuong That Sat, hifn tuong That Sat nay phai quy chieu ve
+0.216	0.787	0.572	“Liem Trinh, Thien Tudng" mi dura ra dinh Juan, ma hoin toin
+0.216	0.765	0.539	khong c6 lien quan gi din "hinh phi" cia That Sat （xem hinh.51）.
+0.271	0.743	0.517	Mot vi du khhc, ngubi co Thien Bing thi menh & aung, Mio，
+0.216	0.722	0.572	lic vao dai van That Sat toa thu cung Sinu, vin That Sat cia ngubi c
+0.216	0.698	0.569	Thien Eing thi menh va vin That Sat cia.nguti c6 "Litm Trinh
+0.223	0.678	0.383	Thien TurGng" thi menh se khac nhau rat mhitu
+0.279	0.657	0.502	Tuy hai truong hop deu c6 ten la "Thit Sht"， nhung. si khas
+0.216	0.633	0.569	nhau vie mirc dol Cic ban deu biet gidm dbc cin mot cong ti nho va
+0.216	0.612	0.569	gidm dde cia mot cong ti tip doin tai chinh, tuy deu goi.th"gism
+0.216	0.588	0.569	dle"， nhumng quyin Juc va dia vi.xi hoi cia ho khfc mhau hoin toan.
+0.216	0.565	0.569	Cing cing Ia Ti Vi thi menh o cung Ti, cd ngudi tdit, cd ngudl xfu，
+0.212	0.543	0.576	c nguoi gibu, co nguoi nghco, co ngvi hon nhan mi mln, caing c
+0.216	0.520	0.286	ngubi bi d6 vi hon nhan miy Tan.
+0.271	0.498	0.517	Ci nhin thuing quy nap chc ket ciu menh ban thinh nhimg
+0.216	0.477	0.569	cach cuc, nhur Thach trung iin ngoc, Phi Tudng trfeu vien, v.v..
+0.216	0.455	0.569	Nhimg cich cuc nhy co tien Joi la di nhd, co dung y phan bift mnfnh
+0.216	0.432	0.572	cich ton quy vi thip hen. Nhung che ban can phai biet ring. nhing
+0.216	0.408	0.569	chch cuc niy chi mang tinh khbi.qust, hon nia phin Iom.c6 nhan chi
+0.216	0.385	0.569	dura ra che ditu kifn phai co mi khong de cap cac ditu kien di. Vi
+0.216	0.363	0.569	mot chch cuc bi "phi cach"，co khh ning Ia do tfc dong cia cic phu
+0.216	0.343	0.572	sinh va tr hoal Mot ngvel c6 "Ti Vi, Phis Qun' thi menh d cung
+0.216	0.320	0.565	Mui, lic vao dai vin gip hien tuong “Liem Trinh, Tham Lang"
+0.219	0.298	0.565	ding cung vi Da La, co giong truong hop "Tir Vi. Pha Quan" ding
+0.219	0.277	0.561	cung voi Da La thu menh & cung Mui vao dai van c6 hifn turong
+0.216	0.253	0.569	“Lifm Trinh, Tham Lang” toa thi khong? Dip an duong nhien la
+0.216	0.230	0.074	khong！
+0.271	0.208	0.513	L.iy truring hop ~Tir Vi, Pha Quan" dong cung voi Da La thi
+0.219	0.187	0.561	menh & cung Mui vao dai van co hien tuong "Lidm Trinh, Tham
+0.219	0.165	0.565	Lang" ding cung voi Linh Tinh dE lam vi du. Cach aue "Tir Vi, Pha
+0.216	0.122	0.156	KHAMTHIEN BINGHI

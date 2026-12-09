@@ -1,0 +1,59 @@
+0.205	0.934	0.661	Thiên Lương nhập miếu ở sáu cung Tí, Ngọ, Thìn, Tuất, Dần,
+0.131	0.912	0.732	Mão25; thưa vượng ở hai cung Sửu Mùi; Văn Khúc nhập miếu ở ba
+0.129	0.890	0.734	cung Ti, Dậu, Sửu, thừa vượng ở ba cung Dần Mão Mùi; cho nên cả
+0.129	0.867	0.673	hai sao đều thuộc cung miêu vượng, là ba cung Sửu, Mão, Mùi.
+0.203	0.844	0.658	Thiên Lương ở cung Sứu, Mùi là độc tọa, đối cung là Thiên
+0.129	0.822	0.735	Cơ. Thiên Lương ở cung Mão ắt có Thái Dương đồng độ. So sánh hai
+0.127	0.799	0.736	kết cấu này thì trường hợp "Thái Dương, Thiên Lương" đồng độ là
+0.127	0.776	0.736	ưu. Lúc Thiên Lương và Thiên Cơ chiếu lẫn nhau, tính cách của
+0.127	0.756	0.431	Thiên Lương sẽ hơi cô độc và hình khắc.
+0.201	0.729	0.664	Cổ quyết nói: "Văn Khúc và Thiên Lương đồng cung, chức vị
+0.125	0.708	0.731	đến Đài Cương." Đây là căn cứ của "Văn Lương chấn ki cách"
+0.125	0.684	0.738	Người đời Minh chú rằng: "Hai sao cùng an mệnh ở cung Ngọ là
+0.125	0.661	0.739	thượng cách, cung Dần là kế đó." Nhưng không phải vậy, bởi vì Văn
+0.125	0.639	0.740	Khúc ở cung Ngọ thì lạc hãm, ở cung Dần chỉ thuộc cung nhàn; tuy
+0.125	0.615	0.740	Thiên Lương nhập miếu cũng không cách nào nhờ Văn Khúc đồng
+0.125	0.592	0.324	cung mà tăng thêm sức mạnh.
+0.125	0.551	0.088	SỰ NGHIỆP
+0.273	0.551	0.126	TI GIAO HOU
+0.448	0.549	0.041	NGO
+0.493	0.552	0.087	THIÊN DI
+0.643	0.550	0.119	MÙI TẠT ÁCH
+0.805	0.549	0.052	THÂN
+0.127	0.538	0.123	Thải Dương vượmg
+0.308	0.538	0.111	Phá Quên miếu
+0.501	0.539	0.094	Thiên Cơ hơm
+0.692	0.536	0.074	Tử Vi vuợns
+0.692	0.525	0.090	Thiên Phù bìn)
+0.123	0.480	0.103	ĐIÊN TRẠCH
+0.259	0.480	0.039	THIN
+0.310	0.477	0.166	Người sinh giờ Dậu
+0.684	0.480	0.084	TÁI BẠCH
+0.819	0.480	0.039	DẬU
+0.127	0.467	0.095	Vo Khúc nuếu
+0.686	0.467	0.105	Thái Ẩm vượng
+0.123	0.409	0.086	PHÚC ĐỨC
+0.257	0.408	0.043	MÃO
+0.686	0.411	0.055	TỬ NỮ
+0.805	0.411	0.049	TUAT
+0.125	0.395	0.113	Thiên Đồng miếu
+0.686	0.398	0.113	Tham Lang miếu
+0.140	0.336	0.047	HỤ MÀ
+0.259	0.336	0.041	DÂN
+0.306	0.336	0.057	MẸNH
+0.450	0.341	0.138	SỮU HUYNH ĐỆ
+0.663	0.340	0.088	TI PHU THÍ
+0.821	0.340	0.035	HỌI
+0.140	0.326	0.064	alt Sat mu
+0.310	0.323	0.136	Thiên Lương vượng
+0.505	0.326	0.103	Liêm Trinh binh
+0.694	0.328	0.085	y Mỗn vượn
+0.310	0.312	0.068	Vân Khúc
+0.505	0.314	0.113	Thiêa Tướng mill
+0.456	0.263	0.078	H. 105
+0.195	0.221	0.670	Thiên Lương ở thời cổ đại là giám sát ngự sử (Đài Cương),
+0.125	0.198	0.740	thêm vào đó, gặp Văn Khúc không những làm tăng về phong thái
+0.123	0.140	0.743	* Vẻ vấn để miếu hãm, Vương Đình Chí nói có nhiều chỗ mâu thuẫn với các bảng tra
+0.125	0.116	0.726	miếu hàm của ông mà chúng tôi đã trình bày trong tiết "Các Bao miếu hãm" ở chương 1.
+0.471	0.087	0.394	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.121	0.076	0.039	148

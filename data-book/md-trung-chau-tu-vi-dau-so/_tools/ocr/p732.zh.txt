@@ -1,0 +1,52 @@
+0.195	0.914	0.072	ihn Fk haai
+0.117	0.852	0.105	HIFN IRSI H
+0.255	0.855	0.045	•IAnE
+0.117	0.839	0.118	Ikibn phnmwow
+0.261	0.781	0.039	TAH
+0.310	0.781	0.078	FIINMAI
+0.456	0.786	0.047	sIm
+0.511	0.783	0.058	MPNH
+0.710	0.783	0.086	M/YMH ®
+0.846	0.781	0.023	4D
+0.117	0.766	0.094	thlr san.wodn
+0.314	0.769	0.140	Ihen | ceng wfeme
+0.513	0.769	0.160	I Wt IHRk hlsafI 0e）
+0.513	0.757	0.129	thifn fueg aries
+0.460	0.701	0.086	H.302
+0.115	0.653	0.092	5 NQMIFP
+0.281	0.656	0.121	T GABHin
+0.456	0.656	0.138	NEX TIIEN DI
+0.665	0.655	0.121	MTn TATACH
+0.834	0.655	0.037	TWw
+0.119	0.641	0.146	Ve Nhee hlmh （k hea）
+0.312	0.641	0.158	tkal Doengmide （Ki
+0.511	0.641	0.115	TAifn Phe midu
+0.115	0.627	0.168	Ph& Qule nhdn （9uyem）
+0.710	0.628	0.090	ThHAe bah
+0.115	0.581	0.105	BIRN TRACH
+0.257	0.581	0.041	THIN
+0.710	0.579	0.076	TAI 部ACH
+0.834	0.581	0.031	DA
+0.708	0.566	0.075	1的hinA
+0.710	0.552	0.105	Thte Latd hicl
+0.115	0.509	0.086	FHOC BC
+0.257	0.507	0.041	MAC）
+0.706	0.504	0.054	FI NET
+0.115	0.494	0.099	Va chiet difu
+0.115	0.436	0.078	PHVMAU
+0.308	0.433	0.053	MISNH
+0.115	0.422	0.097	Veekeb aife
+0.505	0.430	0.094	HUYRH 鲽
+0.704	0.431	0.070	PHI THE
+0.310	0.408	0.094	Thle st ai
+0.505	0.415	0.132	Thsle Laeeg aif
+0.704	0.418	0.113	Thite Teteg hi
+0.306	0.394	0.045	Dd L
+0.456	0.351	0.084	H. 303
+0.187	0.308	0.674	"'LAem Trinh, That Sar" Hoa Loc neu thi menh dhal cuns Seo
+0.113	0.282	0.749	rofc Mul （xem hinh 303）.co Da Le dong de. hoe Co Kinh Deeng. Dh
+0.115	0.260	0.746	• vAy chltu, At cang se deng thtrl cd Hoa Loc, Hoe Quylh, INfe
+0.117	0.237	0.744	Shoa hen horp: cung ou nghltp la Pha QuAn Hoa Quyen, Va Kiex
+0.117	0.213	0.742	1ou Khow. thant the cfang cve hiln hach. quy Bn Iuc va nhtemn wu kr
+0.114	0.190	0.744	won "Liem Trinh, Thien Tudng"： do cung Ia Thin Phd, c6 bn dal
+0.114	0.167	0.742	mn dinh, cung tal bech la "TG V, Tham Lang" chu ve ihu xeh.ofe

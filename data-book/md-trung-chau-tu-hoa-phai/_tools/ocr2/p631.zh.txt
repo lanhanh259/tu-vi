@@ -1,0 +1,35 @@
+0.308	0.919	0.387	day chi noi thang trim hoi dbi doi, con la cit hay hung thi phai xem
+0.305	0.897	0.390	tinh hinh tir hoa trong cung ditn trach ma dinh. Tinh he “Sit Pha
+0.308	0.875	0.387	Tham” o cung din trach phin nhifu la chi vE nhi Non: Tham Lang o
+0.308	0.854	0.387	cung dkin trach la rhia co co kifu dang cich diu, Pha Quan o cung
+0.308	0.833	0.387	ditn trach la trong nhia trung bay nhifu d5 va rat hoa le: That Sat o
+0.305	0.811	0.290	cung dien trach thi trong nhi co nhifu thiet bi cing
+0.346	0.768	0.349	Cung dien trach co "Thien Co, Cu Mon" va Hoa Loc o cung
+0.305	0.749	0.034	Mio：|
+0.346	0.724	0.349	Co the co duoc ngbi nha sang trong, thuong thuong Ia nha
+0.305	0.704	0.390	Ion, o khu ndo nhift, hole nha lien kE. Cur Min chi ve Ion, nhung
+0.305	0.680	0.390	khong nhat dinh la moi: cho nen nihh kifu bift thu cung ia mot chon
+0.305	0.658	0.390	Iua. Bin riha rat co the co cdng rinh Lon hole muong lach. Cu Mon
+0.308	0.638	0.387	chi vE "am" （u dm）， cho nen trong nhih phii ting them anh sing val
+0.305	0.616	0.080	thong thoang
+0.349	0.572	0.156	Cung dien trach co Hoa Kj：|
+0.346	0.551	0.349	Vi cung difn trach lh "ngi cung' ， hic cung diin trach co Hoa
+0.308	0.527	0.387	Ki la khong chi vE tin that bat ding sin, nhung co khitim khuyet
+0.305	0.503	0.390	dhng tec, nha cia minh tao hoi ging nhur bll chith truong. co luc
+0.308	0.483	0.385	nhimg thi linh tinh chit d5ng nha niil, thit khong gihi thich noi，
+0.308	0.460	0.387	ngay ch Ni di cing khong tim khing ia. NEu cung difn trach bi Hoa
+0.308	0.439	0.387	Tinh va Linh Tinh giap cung kitm chef hose thinh cich cuc "Hinh si
+0.308	0.416	0.387	gidp Sin'； holc la "Thai Duong, Cu Min" mi Cu Min Hoa Ki, hoke
+0.308	0.396	0.387	c Da La ding cung rat co the hoin cinh chung quanh nhi o khong
+0.308	0.374	0.387	duoc t6t, khing phai lh hing xom hon loan thi phi ma la cac ho gia
+0.308	0.352	0.387	dinh co trinh do khong d6ng deu, con co the mua lim nhi co tranh
+0.305	0.328	0.390	chip phap li Hoa Ki o cung difn trach thuc ra khong phai la hoin
+0.305	0.308	0.390	toan xiu, ma cin chi vE thu chira, thoi gian dsu mninh to phii sing
+0.305	0.286	0.390	tliet kiem va dua vio no luc dE muz bat ding sin, rit cufc cing tich
+0.308	0.264	0.387	Iy duroc tai phi, co the mua duoc nha nhung khing phai ding deo.
+0.308	0.242	0.169	ma sir dung vao chuyin khic.
+0.346	0.200	0.349	Cung dien trach co H6a Lic hay Hoa Quyen dong cung voi
+0.308	0.180	0.046	H6a KE
+0.349	0.157	0.346	Cung dien trach oo Hoa Ki Tthu vaor, von la Hoa Ki mi|
+0.308	0.116	0.074	IHIEN CULN
+0.669	0.108	0.021	63！

@@ -1,0 +1,27 @@
+0.212	0.918	0.454	hoach: e rang khong lien quan nhieu voi bat dong sin，
+0.271	0.898	0.048	Hoi：
+0.271	0.873	0.524	Menh tao ding la di xa de kitm tien, lam cong viec quan ii
+0.212	0.848	0.580	cho mot cong ti tu nhan. Cung no boe la cung vi ching sinh, ding
+0.208	0.828	0.584	cung n6 bGe de xem vi clp tren sao? Toi nghi la ding de xem ve
+0.212	0.807	0.342	thuGc ha cha? Khong biet chi nio ding？
+0.271	0.787	0.074	Tra l0i：
+0.268	0.762	0.524	Hai ditu ndi tren diu dung, neu khong, tai sao goi la cung vi
+0.208	0.738	0.115	ching sinh？
+0.212	0.698	0.357	11.5.NAM MENH SINH NAM ATMAO
+0.212	0.673	0.171	Tai vin khong t6t？
+0.275	0.628	0.286	Menh bin nhu sau： （Xem hinh 65）
+0.271	0.607	0.520	Cung thien di co Thien Bing, Thai Am H6a Ki Inam sinh］ loi
+0.212	0.585	0.580	tr Hoa Quyien, Ia "cach" di xa. lai nhan cung cia minh tgo d cung
+0.212	0.562	0.580	diten trach: cung dftn trach chi vt gia dinh, gia van， "kho tfin"， phi
+0.212	0.537	0.580	Hon Ki nhap cung thien di va xung cung menbh, la khd vo duyen vol
+0.212	0.515	0.580	gia dinh, smg lic nhe ds roi xa gia dinh, caing kho duoe gia dinh
+0.212	0.493	0.580	chuidu co che cho; ngoal ra， “kho tien" phi Hoa Ki xung cung menh,e
+0.212	0.472	0.242	ring tai van caing khong toi.
+0.420	0.435	0.149	NIAAN NOO PHIU SAUT
+0.651	0.318	0.052	Vie Khit|
+0.327	0.212	0.093	OANI TAT ACI
+0.472	0.212	0.097	suv TmGe
+0.636	0.212	0.056	TNO nO.
+0.762	0.212	0.026	woT
+0.483	0.132	0.045	H.65
+0.216	0.088	0.030	792

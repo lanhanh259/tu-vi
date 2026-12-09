@@ -1,0 +1,34 @@
+0.271	0.918	0.520	Sao Hba Quyen nhap cung phu mau, rat co duyin voi ngudi
+0.208	0.895	0.275	khac giGi, nhieu co hpi dao hoa.
+0.271	0.853	0.152	3.3.3. Hoa Khoa
+0.271	0.807	0.268	（1） Thiy tugng cia Hoa Khoa：
+0.268	0.785	0.524	H6a Khoa dai bieu cho tai nang hien 16, co phong thai va tiet
+0.212	0.762	0.580	thdo cao nha, co danh titng, co tri tue va nang huc hoc tap, duoc
+0.212	0.740	0.580	khing dinh va noi titng 6 mirc d6 nhst dinh trong Lanh vuc chuyen
+0.212	0.717	0.580	nghitp nio do. No co the vi voi canh dep cia mia thu, vi vay
+0.212	0.697	0.580	phuong thic kitim tfen cia no la dua vao tri thirc chuyin mon va
+0.208	0.673	0.160	mire d6 noi tidng.
+0.271	0.650	0.401	Tom tit y tuong co bin ctia Hon Khoa nhur sau：
+0.268	0.630	0.524	• Qug nhin, c6 phurong phap. gido hoa, giho duc, bien phir
+0.208	0.607	0.186	top thanh don gian.
+0.271	0.583	0.420	• Hoa giai nguy co, thanh dankh, danh du, Sn dinh.
+0.275	0.563	0.513	• Nhu hoa, vin nhi, thanh minh, chat phac, net dep khong
+0.212	0.542	0.186	dung tuc, thifu, nho.
+0.264	0.518	0.487	• Noi him, phong d6. Ling man, hitn hoa, khong c5i chip.
+0.268	0.473	0.212	（2） Hoa Khoa tinh gidi：
+0.271	0.452	0.520	Ve ban chit, Hoa Loc vi Hoa Khoa la ddi lap nhau, vi kim se
+0.216	0.428	0.572	khde moc. Ve thuc chat, thude tinh cia H6a Khoa la danh vong, danh
+0.212	0.408	0.576	dv: trai nguoe vai thube tinh tham lam, duc niem tring tring cia
+0.208	0.383	0.584	H6a Loc. Nhung Hba Khoa con c cong dung Lam noi bat luc tgo tic
+0.208	0.362	0.584	cia Hoa Loe va Hoa Quyin, cho nen mot khi Hda Khoa va H6a LAc
+0.212	0.338	0.580	ding cung, la rft khong binh thuing. Boi canh do la nho tai nang dic
+0.208	0.317	0.584	biet nio d6 mi noi teng, tuong tur nhu thuong hifu, nhin hifu nos
+0.208	0.295	0.584	tiding, hoie la quyin Joi doi voi hinh anh cia minh, cho khong phai la
+0.208	0.275	0.428	hinh tuong, danh vong hay danh tieng don thuin.
+0.271	0.252	0.517	NEu H6a Lo la duc nifm, long tham, con Hba Quyin la ding
+0.216	0.230	0.572	cam xong toi ch& Hoa Loc sai khitn, Lam bit ctr chuyen gi, thi H6a
+0.212	0.208	0.580	Khoa cang sE vi su thien vi niy ma het long voi trach nhiem cia
+0.212	0.185	0.576	minh la tung ho "titng toe" cua ching, hoi co y vi "thim canh cho
+0.212	0.163	0.576	cop"， "gitip ke xiu Jam chuyen ac"！ Vi Hba Khoa thufc moc, cin
+0.212	0.138	0.580	Hoa Quyin la hoa; trong tinh trang mGc giuip hoa thieu dot, neu H6a
+0.491	0.095	0.301	TRUNG CHAU TU VI DAU SO -TUHOA PHAI

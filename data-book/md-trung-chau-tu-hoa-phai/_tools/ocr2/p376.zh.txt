@@ -1,0 +1,32 @@
+0.349	0.919	0.349	Cho nen Tir Vi o bon cung Ti Ngo Mio Diu, se chiu su anh
+0.305	0.899	0.392	hudng rat I6n cia Tham Lang, do Tham Lang o dai cung hofe ding
+0.341	0.855	0.315	R6i lai phan biet Ti ViG cung Tiva Tir Vid cung Ngo
+0.346	0.835	0.349	Ti Vi dbe tpa 6 hai cung Ti hoic Ngo. Tham Lang at se d doi
+0.305	0.811	0.390	cung: Tir Vi va Tham Lang ding cung o hai cung Mio hofc Diu；： cho
+0.305	0.791	0.392	nen Tir Vi d cac cung Ti, Ngo, Mso, Diu se bi anh hubng rat Iom cia
+0.346	0.747	0.349	Tir Vi va Phs Quin ding cung o hai cung Siu hofc Mil，
+0.305	0.729	0.390	Thien Tuong ie se o doi cung: Tir Vi va Thitn Tuong dong cung o hal
+0.305	0.705	0.390	cung Thin hofc Tult, Phud Quln at se o dbi cung cho nen Tir Vib che
+0.305	0.685	0.392	cung Thin, Tult, Sinu, Mui se bi anh hubng rat Kn cia Thien Tuimg
+0.305	0.663	0.092	hodc Phh Quin
+0.346	0.640	0.351	Tu Vi vh Thien Phu dong cung o hai cung Din hofe Thin，
+0.308	0.620	0.387	Thit Sir St se o doi cung Ti Vi va Thii Slt d8ng cung o hal cung Ti
+0.305	0.598	0.390	holc Hoi, Thien Phi at s o dsi cung: cho nin Ti Vi b ckc cung Din，
+0.308	0.577	0.374	Thin. Ti. Hoi se bi inh huing rat Km cia Thien Phi hofe That Sht.
+0.349	0.532	0.246	Muc tieu quan sit su thinh bai cia Tir Vi：
+0.346	0.512	0.274	（1） Xem Ti Vi roi vo cung manh hay cung yfu：
+0.346	0.488	0.349	Cung manh lh cic cung mfnh, tai, quan, dien; cung yfu lh cic
+0.305	0.465	0.149	cung phu, tit, huynh, no.
+0.346	0.443	0.349	Neu DE tinh o cung yfiu, lh g tuong: ngubi nay vit va, di co
+0.308	0.423	0.387	su tro gitp, cing khing phhi lh phic. Cho nin nam minh thi Ti Vil
+0.308	0.401	0.367	khong ua d cung phic dirc; nit minh thi Tir Vi ua d cung phu the.
+0.346	0.357	0.131	（2） Xem hai cung gip：
+0.346	0.335	0.349	Co nghia Ba, mufn hufn sao Tir Vi thi phai xem Ta Phu va
+0.308	0.313	0.387	Hin Bit co o hai cung Ian cin hay khing? Hai cung Iin cin oo cht
+0.308	0.291	0.387	tinh nio gidp khing, co sit tinh gisp khing, va chinh tinh cia hail
+0.308	0.269	0.190	cung nay co manh vuong khong？
+0.346	0.227	0.244	（3） Xem co "bich quan trifu cing" khing'
+0.349	0.204	0.346	Tir Vi DE toa cin phbi LEy Ta Phu va Hinu Bat lam tuong: lsy
+0.310	0.184	0.385	Thien TuGng, Van Xuong, Vin Khiic lam tiny ting: ly Thien KhGil，
+0.310	0.163	0.385	Thien Viet lim quan truytn Ienh: liy Thai Duong va Thsi Am lam
+0.308	0.116	0.023	376

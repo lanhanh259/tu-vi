@@ -1,0 +1,37 @@
+0.136	0.936	0.723	dau"， con truing hop sau la "That Sat tritu daiu"， co su phan biet.
+0.138	0.914	0.604	Thuc ra tinh chat co ban khong khac nhau may. Ca ca noi：
+0.211	0.894	0.175	格名朝斗貴无疑，
+0.211	0.871	0.175	入庙须教寿福齐，
+0.207	0.850	0.177	烈烈轰轰身显耀，
+0.211	0.829	0.164	平生安隐好根基
+0.207	0.805	0.109	Phien am：
+0.207	0.782	0.322	Chich danh trieu diu quyi vi nghi，
+0.207	0.759	0.298	Nhap miei tu giao tho phicte，
+0.207	0.736	0.329	Liet hiet oanh oanh than hien dieu，
+0.207	0.714	0.265	Binh sinh an an hao cin co.
+0.207	0.691	0.123	Dich nghia：
+0.205	0.669	0.372	Cach Sat trieu dau quy khing ngd，
+0.205	0.648	0.355	Nhap mieu phai noi tho phic du，
+0.205	0.623	0.363	Oang oang liet liet than hien hach，
+0.205	0.600	0.290	Binh sinh yen on co can co.
+0.203	0.556	0.653	That Sat rat wa gap Tir Vi, ca nhan cho rang no co the hoa lam
+0.127	0.533	0.731	"'quyEn luc"， sirc manh Ion hon "Hba QuyEn"， chang chiu thua ai.
+0.131	0.512	0.725	Cho nen Iuc That Sat va Tir Vi doi nhau. That Sat lien co the hoa lam
+0.131	0.488	0.727	quyen luc, dong thoi lai khong nhu luc"Ti Vi dong cung"， bi Tir Vi
+0.131	0.465	0.727	kEm che, do do cang co the bieu hien tinh cach dfc dao ki la, kiet
+0.131	0.443	0.127	xuat cia no.
+0.203	0.421	0.653	That Sat va Tiy Vi doi nhau, Tir Vi at se dong cung voi Thien
+0.131	0.397	0.725	Phi. Tir Vi chi vE quy, Thien Phi chi ve phi, them vao quyen Iuc cua
+0.129	0.374	0.727	That Sat, vi su ket hop nay ma thanh cach cuc. C6 nhan noi： "Trieu dau
+0.131	0.353	0.653	nguong dau, tudc l6c vinh xuong” 钥斗仰斗，爵禄荣昌 la dovay.
+0.205	0.331	0.653	Cac sach thong thuong deu cho rang truong hop That Sat toa
+0.131	0.307	0.725	hai cung Ti hoac Ngo, tham chi toa d cung vurgng khac,ma co mot sao
+0.131	0.285	0.721	Tur Vi hoac Thien Phi doi nhau thi cing la "trieu dau, nguong dau"
+0.131	0.261	0.725	Thuc ra khong phai vay, bdi vi ngoai trir That Sat cia hai cung Dan va
+0.131	0.241	0.661	Than, cac cung khac deu khong hop tinh chat phi quy quyEn luc.
+0.205	0.217	0.651	C6 nhan khong wa nir menh gip That Sat, cho ring hon nhan
+0.131	0.194	0.725	se bat loi. Nhumg trong xa hoi hien dai, ngudi phu nir cing ci su
+0.131	0.172	0.727	nghiep rieng, co the ra ngoai lam an, do do "trieu dau, nguong dau"
+0.131	0.149	0.532	chua chac kh6ng phai la cach cuc tot cia nir menh.
+0.127	0.100	0.043	412
+0.470	0.106	0.386	TRUNG CHAU TU VI DAU SO -TAM HOP PHAI

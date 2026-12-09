@@ -1,0 +1,32 @@
+0.308	0.921	0.269	mệnh bản được cả nhân hóa hơn. (Xem hình 41) |
+0.603	0.857	0.064	aile Telne Qoli
+0.669	0.811	0.021	DẦU
+0.310	0.778	0.041	Kho Dems
+0.310	0.746	0.038	TẬT ACH
+0.379	0.749	0.023	MÃO
+0.667	0.749	0.026	TUAT
+0.382	0.684	0.059	DẦN NÒ BỌC
+0.590	0.680	0.054	ĐIẾN TRAC
+0.485	0.614	0.031	H.41
+0.349	0.571	0.346	Kịnh Dương đông độ làm cho "Thiên Phù, Liêm Trinh "tăng|
+0.308	0.547	0.387	thêm độ hoạt bát, cũng làm cho hướng chọn nghề nghiệp thu nhỏ
+0.308	0.527	0.385	phạm vi, và làm "Thiên Phủ, Liêm Trinh" tăng thêm sức mạnh,
+0.308	0.503	0.385	đương nhiên không phá hoại tính tốt lành hỏa hợp của "Thiên Phú.
+0.308	0.480	0.387	Liêm Trinh"; nhưng điều tối quan trọng là ở cung quan lộc là Tử Vì
+0.308	0.460	0.387	Hóa Khoa, có thể làm cho tính chất của Kinh Dương có tác động ở
+0.308	0.436	0.385	phương diện hợp lí và có tính tích cực. Cũng nhờ cung quan lộc có
+0.308	0.416	0.385	sao Hóa Khoa mà phá võ tính chất: Nữ mệnh cung phúc đúc có Thất
+0.308	0.392	0.387	Sát bị có nhân luận là "dâm đăng". "không phải là nô ti thì cũng là
+0.308	0.370	0.059	xướng kĩ.
+0.349	0.347	0.300	Từ những điêu đã thuật ở trên, có thế đưa ra kết luận:
+0.346	0.325	0.349	- Xu hướng môi trường làm việc của người phụ nữ này là co
+0.308	0.301	0.182	đấu đạng lớn hoặc co quan công.
+0.346	0.281	0.346	- Môi trường làm việc của người phụ nữ này có tính ổn định
+0.308	0.261	0.387	cao, nhờ tính chuyên môn mà có chỗ đúng trong môi trường làm
+0.308	0.237	0.028	việc.
+0.349	0.214	0.344	- Người phụ nữ này phát triển rất thuận lợi toại ý trong môi
+0.308	0.197	0.385	trường làm việc, có năng lực linh đạo chỉ huy, còn có sản khẩu đã
+0.308	0.173	0.385	phát huy một cách thích đảng (nhiều người có năng lực lãnh đao
+0.308	0.153	0.241	nhưng lại không có sản khẩu để diễn xuất).
+0.308	0.111	0.023	596
+0.495	0.116	0.195	TRỊ NG CHẤN TỪNI ĐẦU SỐ - TẾT HÒA PHẢI

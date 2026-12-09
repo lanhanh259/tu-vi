@@ -1,0 +1,36 @@
+0.112	0.928	0.762	Khue Hoa Ki.thi chi vethurumg cap cua menn taoPu ngunndum
+0.113	0.936	0.255	vi ban mi pha wltd
+0.111	0.904	0.762	quyen cia menh tao lura gat: neu gap Liem Trinh Hoa ithi ougm
+0.111	0.881	0.635	dlurdi quyen ma ban thin menh teo de bat lim lien luy.
+0.192	0.860	0.685	"Tir Vi. Tham Lang"d6ng do,chive giau durong.Neucl
+0.113	0.831	0.766	Phu, Hiru Bat, Thien Khai. Thien Viet, Thien Vu, An Quang. Thetw
+0.112	0.810	0.765	Quy. Thien Phac hoi chieu, thi den dau cing co ban be hoan nghitrn
+0.114	0.785	0.763	neu geap Hoa Loc, Hoa Quyen, Hoa Khoa thi nho tai phu. quyinlkw
+0.114	0.760	0.763	hote danh du ma dugc ban be ung ho; neu gap cac sao dao hoa.4
+0.114	0.735	0.763	gap them Da La, Am Sat, thi chi ve bi ban be ham hai,hoacngw
+0.112	0.710	0.771	ARr quyen lam len luy: hoac vi giao du voi nhing nguti o chimg
+0.112	0.685	0.771	iring ma chuse dieu tieng thi phi. Neu co Loc Ton ding.di mieh
+0.115	0.661	0.764	sat tinh, chu vE tranth chaip tien bac voi ban be, hoac ban be co mhike
+0.115	0.634	0.294	ticn ma keo kiet, bin xin.
+0.195	0.613	0.686	"Ti Vi, Thien Turong" d6ng do, chi vE ngudi dudi quyenl
+0.115	0.586	0.764	ban be deu co tre Iuc. Neu gap sao cit va cat hoa hoi chieu, chon
+0.115	0.561	0.766	duoc nguii co dia vidiu dat, gip da, to luc, phain nhieu la banl
+0.113	0.536	0.764	tot, hoac ban be va nguoi duoi quyen phan nhieu la ngubi co chu
+0.115	0.509	0.763	nghia. Nhumg neu gap sat tinh, thi chu ve vi ban be hoac nguoi du
+0.113	0.485	0.768	quyen ma pha tai; neu gip them Dia Khong. Dia Kiep, Dai Hao.|
+0.113	0.461	0.766	chu ve chiu l6i thay cho ngubi khac. C6 tir sat tinh, Thien Hinh, E
+0.115	0.435	0.762	Hao hpi chieu, phain nhieu vi giao du voi ban xaiu ma hao ton, h
+0.115	0.410	0.363	bi ngudi dudi quyen trom cap.
+0.197	0.383	0.678	Tir Vi rat ngai co That Sat ding do, chi vE bi ban be vang
+0.113	0.357	0.762	duai quyen bai xich, chen ep, di gap cat tinh cing chi ve bin
+0.115	0.332	0.760	doat tien bac hoac quyin Iuc: gAp them Dia Khong, Dia Kiep. ™h
+0.115	0.307	0.752	Hinh, Dai Hao, thi chu ve ban be va ngubi dudi quyen Lay oan
+0.113	0.282	0.762	an; co Hoa Tinh, Thien Hinh dong do, thi ban be va ngva d
+0.112	0.257	0.551	quyen phan nhieu la ngudi cimg ran, tha bgo.
+0.195	0.211	0.159	（2） Thien Co
+0.197	0.177	0.672	Thien Co thi cung giao hiru, gap sao cat, chu ve ge
+0.112	0.154	0.759	rong nhap mieu cing vay. Tuy ngvoi duoi guyen tot nhungh
+0.106	0.127	0.765	Chav doi theo thoi the. lam tro.thui dac luc khong duroe bfn. be
+0.110	0.103	0.761	cing co lic thay dai. Doi ngudi tuy khong c6 tich, nhumg kto！
+0.112	0.078	0.757	ngudi dudi quyan tro lyc lau dai. Nau lac ham, howc hli ss
+0.112	0.037	0.261	KHAM THIEN GIAM BI CAP

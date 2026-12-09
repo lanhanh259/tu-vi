@@ -1,0 +1,77 @@
+0.211	0.930	0.643	Vurong Danh Chi weah set sung peoeu tie d alch bin cie kia
+0.135	0.910	0.720	Dương thily có Thiên Đồng, Thilm Land (lene di. Step Be Sa
+0.138	0.885	0.715	Lanh Thanh, ại kiệt Thit Aam thán đKi. Tính bạt náy chu về li di vo. em
+0.131	0.866	0.726	đó ti kiên, val lại kadng, wun cảr klanh tum là chánh thic. Nhu neg bol
+0.133	0.841	0.720	Bắp Thái Ăm Hóa KKi bilt boi dhe thee thit, bih cu oo then die cot
+0.135	0.818	0.255	phu thể đủã là nahar viy.
+0.133	0.775	0.082	(PHU MÀU
+0.281	0.776	0.037	T TI
+0.326	0.778	0.086	THÚC ĐỨC
+0.450	0.779	0.055	N HOL
+0.530	0.780	0.088	GẢN TRẠCH
+0.634	0.778	0.066	Q MUI
+0.138	0.762	0.064	lam Thai
+0.329	0.765	0.142	Thién Ca sna (Lês)
+0.528	0.768	0.111	to Vi addu chen
+0.706	0.775	0.074	O NAS
+0.708	0.763	0.062	Piada Me
+0.801	0.770	0.045	G RM
+0.140	0.750	0.062	Them Vu
+0.326	0.751	0.070	Tistên Liec
+0.520	0.754	0.105	Pho Gais a
+0.708	0.751	0.057	Osai Fibe
+0.140	0.737	0.060	Pha las:
+0.326	0.739	0.062	Mam 3n
+0.520	0.740	0.053	Cus To
+0.708	0.738	0.062	Thas Ru
+0.240	0.725	0.068	Phuc Bal
+0.326	0.727	0.072	Hing Lee
+0.517	0.727	0.084	1 uln Kales
+0.238	0.713	0.053	Chi Bồ:
+0.326	0.714	0.084	Tuốn Khong
+0.517	0.715	0.074	Jale Kaney
+0.240	0.700	0.057	Hanh Hỏ
+0.326	0.701	0.078	Tiê Kảnag
+0.437	0.701	0.053	ties Hao
+0.326	0.688	0.068	Tinin Tru
+0.437	0.688	0.057	Mam Tn
+0.620	0.689	0.049	An ber
+0.326	0.675	0.055	Dà Phu
+0.437	0.676	0.064	Thiển Bm
+0.620	0.676	0.074	Bode Metab
+0.136	0.636	0.084	Trong Sush
+0.326	0.636	0.043	Lastey
+0.142	0.616	0.051	MENH
+0.255	0.616	0.060	C THIN
+0.326	0.613	0.107	Bưong Bảm
+0.809	0.611	0.039	4 DA
+0.136	0.602	0.129	Thail Bereng wrow:
+0.329	0.600	0.074	Ảm nam
+0.136	0.590	0.047	Te Pau
+0.138	0.578	0.062	Vân KhaL
+0.326	0.582	0.372	Sinh gờ Ti, ngày 14, tháng 1, năm Ái 136u (1885)
+0.138	0.565	0.080	Kenh Luong
+0.326	0.565	0.094	Kim tử sục
+0.136	0.552	0.070	Tieên Quy
+0.136	0.539	0.076	Thiền Quan
+0.236	0.539	0.062	Quen Pau
+0.343	0.547	0.146	tệnh chu Vẫn Ka
+0.232	0.526	0.064	Theuên Biti
+0.341	0.533	0.154	hân chú: Thiên Đồ
+0.234	0.513	0.064	Leng Bec
+0.133	0.488	0.033	4-13
+0.133	0.476	0.062	Môt Dec
+0.133	0.455	0.086	•UYNHS
+0.253	0.455	0.064	K MÀO
+0.805	0.453	0.043	• SUAA
+0.133	0.441	0.092	M-alber deer
+0.133	0.430	0.088	Thit Bát do
+0.768	0.438	0.027	-
+0.133	0.416	0.055	Lắc Tân
+0.133	0.403	0.062	Nan Tanh
+0.131	0.390	0.064	Then Mu
+0.236	0.376	0.043	Bảc Si
+0.234	0.364	0.051	Tas Sas
+0.797	0.363	0.039	Bão Sào
+0.234	0.350	0.055	Tad thes
+0.793	0.344	0.045	=

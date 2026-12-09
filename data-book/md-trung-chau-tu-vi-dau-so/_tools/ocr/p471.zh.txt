@@ -1,0 +1,39 @@
+0.224	0.940	0.101	Prain acn：
+0.224	0.916	0.337	Mafrot caocg trh daia Iri kelng oonng，
+0.221	0.895	0.322	Aa bue brang orieneg kia ksw nemng，
+0.222	0.876	0.279	Ba thr gui phong tu ki drineg
+0.222	0.854	0.320	Ter hraonng hcia kfue baic dng sangg
+0.222	0.834	0.117	Dith ngtia
+0.220	0.812	0.337	Miarh cung tinh tiu ching ∞ogr
+0.220	0.790	0.359	Thoo nio tring trung du hopa uroneg
+0.220	0.769	0.370	Khing Kam con nuot cua nguot khuac.
+0.220	0.747	0.290	Ths currgg Lamn re o tha hurong
+0.324	0.708	0.076	CMDRE
+0.454	0.709	0.037	NGO
+0.630	0.709	0.035	MLI
+0.671	0.710	0.070	TATAC
+0.797	0.712	0.041	THAN
+0.329	0.696	0.107	Paa Laat wg
+0.671	0.698	0.088	VS Bhic binn
+0.674	0.687	0.115	Taite Tekeg mics
+0.281	0.642	0.031	THN
+0.671	0.643	0.074	TAI BACE
+0.801	0.643	0.035	DAL
+0.674	0.632	0.109	Teai Bwomg itho
+0.181	0.618	0.037	Tael
+0.671	0.620	0.113	Taita Lerag kien
+0.671	0.578	0.053	TM
+0.795	0.578	0.047	TUAT
+0.811	0.505	0.027	WOE
+0.680	0.493	0.076	mita Ce bies
+0.456	0.435	0.074	H. 128
+0.222	0.395	0.624	Litn quan lE cich ar niy, bin khhic abi Minh o Phaic KiEn
+0.195	0.372	0.168	Ntnh khbng
+0.359	0.372	0.487	c dire tint phi tiet Ning inh ha nor
+0.142	0.347	0.706	（即命富元正星淨星级量是也 lit mfet Cang so dhink Lik ple hiooh ting
+0.144	0.327	0.704	bin dip by dsi Nertn b phe Thing co hat sao
+0.146	0.307	0.700	coit tieh Gina Nam BrDid（无病北二十五星也 ai Nem Bke wt li
+0.146	0.283	0.671	cheh baak ai Lot pieet niy khing shike dite 'Phi inb vi nimg inbh”.
+0.218	0.263	0.628	Seo poi lh "phis tink"？Dly la chi Hba Tini ra Linh Tinh Can
+0.144	0.241	0.705	ti sao s ha"ting tinh"？Vuong Dih Chi ktdng baet hi do. ing nehi
+0.144	0.219	0.620	defe miy co hhet do i sai h di ling nhe 从 星 （aso & theo）

@@ -1,0 +1,38 @@
+0.268	0.920	0.520	• "Noi nhan" （nhan t6 ben trong）： tire noi tang cia co the bi
+0.208	0.895	0.580	thuong t6n do nhimg nguyin nhan nio d6, khith khi huyet im
+0.208	0.873	0.580	duong mit dieu hoa, chirc nang mat binh thurong ma sinh ra benh
+0.208	0.852	0.033	tat.
+0.268	0.830	0.524	•"Ngoai cam" （cim nhiem chc nhan t5 gay benh & ben ngoai）：
+0.208	0.808	0.584	tic tir ben ngoai vao, theo co nhuc hosc mifng mai mi xim nhip co
+0.208	0.783	0.204	the, ma gay ra binh tat.
+0.268	0.762	0.524	• Khong phai do nhin t6 ben trong Jan bin ngoai: tirc do dao
+0.208	0.740	0.580	thuong. may moc, con Iring （rin）， tai nan nghe nghiep gay ra benh
+0.208	0.717	0.584	tat; ngoai ra, con do hanh vi ca nhin ma giy ra nguy hai nhur hat
+0.212	0.695	0.524	thu6e, sir dung ma tiy. tp quan song khong lanh manh, v.v...
+0.268	0.675	0.524	Menh tao baim sinh di co di tit tien thien, ro ring ching
+0.212	0.652	0.580	thuoe ba nhom benh kE tren; da nhur vay. dimg Iap trring menh Ii.
+0.212	0.628	0.580	duong nhien phdi xem xet vi phuong difn "di truyin dot bitn" hokc
+0.212	0.608	0.580	"ban chit co tht tien thien"， moi co the tim ra Joi giai dap chinh xic
+0.212	0.587	0.115	theo menh Ji.
+0.268	0.562	0.524	Lubn dodn ve benh tat, thd phap cia cac phai khong thong
+0.212	0.542	0.580	nhat, khong c6 phep tdc nhat dinh, nhung noi chung diu phl ding
+0.212	0.517	0.580	cung tit ach. Theo Khim Thien mon, khi cung tst dch xem khong ra
+0.212	0.495	0.580	benh chimg thi phal xem kem cung no boc. Ngoai ra, phim la binh
+0.212	0.473	0.580	tat co lien quan dtin the chat tien thien, mot s6 hoc gia Tam Hop phai
+0.212	0.450	0.580	cho rang, cung thin Ia cung quan sht quan trong. Nhumg theo Khim
+0.216	0.427	0.576	Thiin mon, bit luin Ja quan sat cung nao, chc tinhdigu chi la thiy
+0.216	0.405	0.576	turong cia binh nguyen, vin can phhi co chia khba mo mGt ma, khoi
+0.216	0.382	0.550	dong thiy tuong cia benh nguyen moi la mfu chdt cia cAn benh.
+0.275	0.360	0.517	Lujn dodn benh tat, ve nguyin tic, trudc tien nin quan sat
+0.216	0.337	0.580	twong roi xem If khi nhu the nao. Trong truing hop nity, cung menh
+0.216	0.315	0.580	6 Ti la cung vi "thien"， cung phu mau o Siru la cung vi"dja"， cung
+0.216	0.295	0.580	phic dic & Din Ia cung vi "nhan". Theo Kham Thien mon, trong
+0.219	0.272	0.572	menh bin co ba cung, do la cung phiic dirc, cung phu miu, va cung
+0.219	0.250	0.572	menh, duoc goi la "cung vi nhan qua ba doi"， co lien quan din cac
+0.216	0.227	0.230	loai qua bio cia doi tru6c.
+0.275	0.205	0.520	Cung phic dirc phi H6a Ki nhap cung phu mlu hoic nhip
+0.216	0.182	0.580	cung menh; hoic cung phu miu phi Hoa Ki nhap.cung menh, deu
+0.219	0.162	0.572	xem la co "tai uong doi trube dE lai" （noi theo ngon ngt hien dai la
+0.219	0.138	0.576	bi di tat hay mac benh baim sinh do di truyen）， vi cung phic dic la
+0.219	0.092	0.030	S09
+0.498	0.095	0.297	TRUNG CHAU TIVI DAU SO -TEnOA PHAI

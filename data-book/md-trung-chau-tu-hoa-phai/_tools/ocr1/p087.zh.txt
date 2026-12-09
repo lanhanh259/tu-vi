@@ -1,0 +1,33 @@
+0.201	0.920	0.580	thiy, img nghiem trong cuGc song hifn thyc duong nhien se khis
+0.201	0.898	0.580	miks do, huong ha con phii xem cung xay ra tinh hu6ng H6a Lic
+0.197	0.877	0.584	chuyEn sang Hoa Ki） la "hap thu" hay "bat tro lai". O mot s6 cung se
+0.201	0.853	0.580	la "hap thu". o mot so cung khac se khitn Song Ki xung chieu doi
+0.201	0.832	0.580	cung. Luin dodn dugc nhimg Iruing hop niy xay ra hien tupng gi
+0.201	0.810	0.528	do chinh Ia trong diem trong vifc doin minh cia Tir H6a phai.
+0.260	0.787	0.520	Hoa Loc la duc vong, la mo dau. la dong tam khoi niem, la li
+0.197	0.765	0.584	tuong, nguyfn vong, long tham, cin phai gin ket v6i sao nio do, roi
+0.201	0.743	0.580	dua vho tinh cua sao nay de biet Hoa Lic sinh ra tac dung gi: neu
+0.201	0.720	0.580	khong. Hoa Loc se khong co hinh dang thue te, mi chi la khai niem
+0.201	0.698	0.580	triru tuongi H6a Quyien Ia Juc thuc hien va luc hanh dong, co the ep
+0.201	0.675	0.580	budk, chi dong, tich cuc, cam giic minh co sir menh. Hoa Quyien
+0.201	0.653	0.580	cang cin phai gin kat voi sao nio do, roi dua vio tinh cia sao nay
+0.201	0.633	0.580	dE hoin thanh nhiem vu. NGu Hoa Loc Ja ki hoach, vay Hon Quyin
+0.201	0.608	0.580	Ia thuc hien, Hon Loc la khat vong, lh li tuong caing co the la long
+0.201	0.587	0.580	tiam, viy Hoa Quyin se vi long ham muon cia Hoa Loc ma dua ra
+0.201	0.567	0.580	hanh dong thuc re df dot thinh muc dich. Hoa Ki lh ket thic, la ket
+0.197	0.543	0.584	cuc cin Hoa Loc. Do Hon Loc thuoe kim, H6a Ki thube thiy. kim se
+0.201	0.520	0.268	sinh thuy, thuy chinh Ia ket cuc，
+0.264	0.498	0.517	Litinh mdch cho ching ta biet, moi -ot ser kien chi cin co bat
+0.201	0.475	0.580	diu thi se co ket thdic: chi so kho li gial dug ket thic nay, nhung dir
+0.201	0.453	0.580	the nio thi cang phai co mot ket cuc. Ve cim tinh, cang giong nhu
+0.201	0.432	0.580	"bina tiec nho roi cang phai tan"， tiec vui ket thic, moi ngubi ra ve, it
+0.201	0.410	0.580	nhieu cang co chiit tiec nuoi, Trong Tu Hoa phai, Hon Ki khong phai
+0.208	0.387	0.576	roin toan dong vai tro "lieu cuc”； tich cuc hay tieu cue la do Hon/
+0.208	0.367	0.576	oc i cung nao ma dinh. Hon Ki se la tinh trang tifu cue tuyet dai
+0.201	0.275	0.580	cing o “ngi cung". nhu viy y tuong cia Hoa Loc moi thanh hien
+0.201	0.255	0.580	thue de menh tao vin dung! Nhung neu Hon Loc va Hoa Ki dong
+0.197	0.232	0.584	cung. day cing la tieu cuc, hai sao hoa nay se "cong pha" nhau. vi
+0.201	0.208	0.580	viy nen cing o hai "nga cung" nhung khong dugc ding cung, do
+0.201	0.188	0.197	mdi la ket cuc hoin mi.
+0.260	0.165	0.520	Hoa Khoa cing giong nhur tam hoa khkc, cin gin kit vei sao
+0.201	0.143	0.580	nio do, roi dua vho tinh cia sao niy dE biet cong dung dic biet cia

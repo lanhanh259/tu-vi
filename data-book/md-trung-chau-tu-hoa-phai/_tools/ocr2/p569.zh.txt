@@ -1,0 +1,32 @@
+0.351	0.918	0.341	- Ung G co the con ngubi: Chi vE ngw. phai.， 16 mat, ring，
+0.313	0.897	0.228	nong khop, ket soi （o thin, bing quang）.
+0.349	0.854	0.110	5.2.5. Thitn Ding
+0.349	0.808	0.346	Ngi hanh thufc Nhim thdiy, hda khi Lim "phic'， la "sao
+0.313	0.788	0.285	phic" （phdic tinh）， “sao ting tufi tho" （ich tho tinh）.
+0.349	0.769	0.346	• Chi vE Dich hoc, kham du （phong thdy）， la ban duong
+0.310	0.744	0.133	trach hoc, im trach hoc.
+0.346	0.722	0.349	•D6 an ngon, Thien DSng Hbo LAe chi ve"khiu phic'，nghe
+0.310	0.702	0.108	Jm thuc, cau lac bol
+0.346	0.682	0.164	•Benh vitn da khoa logi Iom.|
+0.346	0.658	0.351	• Nhim thdiy thude "duong thiy'， chi vf nude "lunu dong'.
+0.310	0.636	0.326	muong Iach Iim, ao dim, nude miy, nube ding dE niiu In
+0.346	0.616	0.177	• Nghe nghitp c6 tinh phuc vu.
+0.346	0.594	0.349	• Ung o co the con ngubt Hh tiet nifu （Nhim thiy）. he tieu
+0.308	0.572	0.387	hoa （sao phic）， he mien dich, noi tift, 1o tal, sa rudt （thodt v）. tifu
+0.308	0.551	0.162	tien lien tuc, vitm rudt thira.
+0.346	0.527	0.056	• Sao tho
+0.349	0.487	0.108	5.2.6. L.itm Trinh
+0.349	0.441	0.346	Nga hinh thudc Dinh hoa, hoa khi lam ti, lh sao dho hoa
+0.308	0.421	0.026	tho.
+0.346	0.397	0.349	• La t0 tinh” （sao tG 160）， dpi bifu cho phgm toi. gian tia, thi
+0.308	0.377	0.387	phi, tranh chiip pham phap, kitn tung giiy phat, bien bin phot
+0.308	0.354	0.244	hanh chinh, quan nhan, cainh sit, phup lujt
+0.346	0.333	0.349	• C6 thu not： “Nam ling ding ni tham dim". Chi ve gin
+0.308	0.311	0.387	tinu sic, dim ta nhuc duc, xuubng ki, am nihgs, ca vi: cin la "s00 tli
+0.308	0.288	0.387	hoa"： nha hang, night club, doanh nghitp kinh doanh mat hing dic
+0.308	0.266	0.092	bietgioi giai tri
+0.346	0.246	0.346	• “Thien tai" （tien thu nhjp khing thuing xuyin）， co bac, diu
+0.346	0.200	0.346	- Ung o co the con ngubt Dinh hia chi ve huyit dich, binh
+0.308	0.180	0.385	phu khoa, tai nan bat ngi, miu, phSu thujt, bi thuong do vit ben
+0.308	0.158	0.344	nhon, bi phong （bing）. phit viem, tring 46c, khoi u, ung thu.
+0.667	0.106	0.023	569

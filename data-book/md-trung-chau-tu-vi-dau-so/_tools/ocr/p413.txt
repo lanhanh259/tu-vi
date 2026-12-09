@@ -1,0 +1,63 @@
+0.207	0.936	0.649	Nhưng một nhà doanh nghiệp thì không nhất định phải là
+0.133	0.913	0.725	mệnh cách này. Bởi vì Liêm Trinh là sao ghét phù phiếm bề ngoài
+0.133	0.890	0.725	nhưng lại không thực tế, thiêu sự vững vàng, không có năng lực khai
+0.131	0.869	0.725	sáng cục diện mới, do đó "Liêm Trinh Văn Vũ cách" chi có thể thành
+0.131	0.846	0.690	mạng giám đốc của một công ti hoặc hiệu trưởng của một trường.
+0.140	0.805	0.053	TỬ NỮ
+0.269	0.805	0.031	TI
+0.312	0.807	0.078	PHU THẺ
+0.444	0.806	0.037	NGO
+0.501	0.806	0.089	HUYNH ĐẸ
+0.630	0.807	0.037	MÚI
+0.684	0.805	0.058	MỆNH
+0.799	0.805	0.049	THÂN
+0.138	0.791	0.115	Thiên Lương hđm
+0.316	0.794	0.105	Thất Sát vương
+0.686	0.793	0.115	Liêm Trính miếu
+0.137	0.735	0.076	TÀI BẠCH
+0.255	0.737	0.039	THIN
+0.316	0.733	0.343	Sinh giờ Thân, ngày 15, tháng 3, năm Đinh
+0.686	0.737	0.076	PHỤ MÀU
+0.811	0.737	0.039	DẠU
+0.135	0.723	0.072	Từ Vi bình
+0.316	0.720	0.041	Mùi
+0.138	0.711	0.127	Thiên Tướng vumig
+0.135	0.669	0.074	TẠT ÁCH
+0.253	0.669	0.041	MÃO
+0.686	0.669	0.094	PHÚC ĐỨC
+0.792	0.669	0.060	TUẤT
+0.138	0.655	0.105	Thiên Cơ vượng
+0.688	0.656	0.113	Phá Quản vượng
+0.138	0.642	0.088	Cụ Môn miếu
+0.138	0.597	0.072	THIỂN DI
+0.257	0.600	0.041	DẪN
+0.314	0.600	0.089	GIAO HỮU
+0.437	0.600	0.041	SỮU
+0.476	0.600	0.115	SỰ NGHIỆP
+0.645	0.599	0.027	Ti
+0.694	0.598	0.093	DIÊN TRẠCH
+0.803	0.599	0.049	HỢI
+0.135	0.586	0.111	Tham Lang binh
+0.316	0.586	0.113	Thái Dương hăm
+0.511	0.586	0.088	/0 Khúc vuợm
+0.698	0.587	0.092	hiến Đông miẻ
+0.316	0.575	0.099	Thai Ảm miếu
+0.511	0.576	0.088	Thiên Phủ mie
+0.501	0.563	0.070	Vân Khúc
+0.456	0.524	0.068	H. 78
+0.197	0.483	0.257	- Tả Hữu thủ viên cách
+0.199	0.460	0.663	"Tả Hữu thủ viên cách" tức là Tả Phụ, Hữu Bật đồng cung,
+0.127	0.437	0.735	còn tương hội với các sao về khoa cử danh tiếng trong Đấu Số, như
+0.129	0.414	0.476	Văn Xương, Văn Khúc, Hóa Khoa. Cổ ca nói:
+0.201	0.368	0.179	t4*1x;
+0.199	0.344	0.183	*117iH*
+0.201	0.299	0.111	Phiên âm:
+0.203	0.276	0.376	Cách phùng Phụ Bật mệnh trung lâm,
+0.203	0.252	0.339	Gia hội khoa tinh phúc cánh thâm;
+0.203	0.230	0.417	Sự nghiệp ngang ngang truy Nguy Trịnh,
+0.203	0.208	0.321	Quan cư đài các vạn nhân khâm.
+0.203	0.182	0.125	Dịch nghĩa:
+0.203	0.161	0.374	Cách gặp Phụ Bật vào trong mệnh,
+0.203	0.140	0.386	Gặp thêm khoa tinh phúc càng dầy;
+0.129	0.094	0.041	416
+0.472	0.101	0.394	TRUNG CHÂU TỪ VI ĐÀU SỐ- TAM HỢP PHẢI

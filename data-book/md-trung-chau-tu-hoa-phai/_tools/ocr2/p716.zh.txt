@@ -1,0 +1,32 @@
+0.308	0.919	0.387	ngubi voi ngubi ma khach sio thai qus, cing rat kho coi mo tam tinh
+0.308	0.897	0.387	voi nhau, neu la vo ching thi cing phai cin thin, qus xa cich se de
+0.308	0.875	0.082	xay ra vin de.
+0.349	0.835	0.144	Cung thiin di c6 H6a Ki：
+0.349	0.811	0.346	Hoa Ki la dai bifu cho su khitm khuyat va bat tic, lic cung
+0.308	0.791	0.387	thien di xult hitn H6a Ki Bh y tuong vg ching siing vGi nhau
+0.308	0.769	0.387	thuing xust hitn tinb trang m.anbh ai niy not, khing hifu nhau, cudi
+0.308	0.749	0.387	cing de din den hon nhin a5 vo. Theo cich nhin cia menh tgo，
+0.308	0.726	0.387	“nguii ay" rinh rang cr ua ktim chuyin, mot khi tam tinh cia ho
+0.308	0.705	0.387	khong dupc t0t, thi rat rhe roi, mjt cia ho rat kho col. Hoin chnh cia
+0.308	0.682	0.387	menh tgo Nic nly ding Ih dfu sdi Nia bing, mufin choy clng choy
+0.308	0.658	0.385	khong khoi, nhumg do co te khong Phat la y dini cia ho. mh la xuat
+0.308	0.638	0.385	phat tir su nong iong muon Lam cho menh tao song tot hon, bo mat
+0.305	0.618	0.390	khd coi chi lh phin img cia cim xic nhit thoi. Trong tinh hinh nby.
+0.308	0.594	0.387	chi co thE khuyen hai ngubi nen rhuing nhin Lan nhau, ling nghe
+0.305	0.574	0.379	nhau rhieu hon mot chit: viy moi co thf lam cho hoe nhin Iiu dai
+0.336	0.529	0.272	.Cung thien di co Vin Xuong holc Vin Khic
+0.346	0.507	0.349	“Moe nira kis" lh nguii co nhifu difu kifn thubn Ipi dE phong
+0.308	0.485	0.385	Tuu da tinh. Ho biet Ndic nbo thi nin noi gi. Nic nbo thi nen lam gi.
+0.308	0.461	0.387	truoc mft menh tao, ho lh nguril rat khh al, ding yiu. Ngohi ra, co
+0.308	0.439	0.387	the ho con rat da tai da nght, khko Io, thong minh, hoc mot biet
+0.308	0.418	0.387	mubi, tinh tinh hien hia ding yfo. Mlfu nguth nly lam cho khing it
+0.308	0.396	0.387	ngubi thin hon bi dien dho, nftu minh tgo khing biet tran quy ho, se
+0.308	0.374	0.133	lim cho ho nhim chin.
+0.346	0.311	0.238	6.3.20. Bi quyet lim hoa trong hon ahin
+0.346	0.268	0.349	Sau khi ket hon, vo ching di vi chuyin nho trong cuic sing
+0.308	0.246	0.387	mi xiy ra tranh chip? Roi bitn thanh khong cich nao tro chuyin. voi
+0.308	0.226	0.387	"mnot nira kia" cia minh? Hai ngubl lam the nio de phat trien moi
+0.308	0.204	0.385	quan he hon rhan hanh phic ving chic thing qua tro chuyin voil
+0.308	0.184	0.385	nhau? Lic con tre, vo ching da vi nhin t5 tien bac, dio hoa, hay co
+0.308	0.160	0.385	tinh nhin o ben ngodi.. ma lam cho tinh cim trong hon nhan ran
+0.497	0.116	0.195	TRENG CHAE TE VI DAU SO -TU HOA PHAI

@@ -1,0 +1,34 @@
+0.131	0.934	0.731	Dau; nguai sinh nim At Canh, an Tiet Khong & cung Ngo. Mui；
+0.131	0.912	0.729	nguai sinh nam Binh Tan, an Tiet Khong o cung Thin, Tii ngudi sinh
+0.131	0.889	0.727	nam Dinh Nham, an Tiet Khong o cung Dan, Mao; ngudi sinh nam
+0.131	0.865	0.425	Mau Quy. an Tiet Khong & cung Ti, Stru.
+0.207	0.820	0.655	Tiet Khong la mot sao ma chiem hai cung vi. khi ing dung.
+0.131	0.798	0.729	chia ra lam mot chinh mot pho, sao chinh goi la "Chinh Khong"， sao
+0.131	0.773	0.729	pho goi la "Bang Khong"， de phan biet nang nhe. Chinh Khong ning.
+0.131	0.750	0.729	Bang Khong nhe. Neu can nam sinh thuoc duomg, thi cung durong la
+0.131	0.728	0.729	Chinh Khong, cung am la Bang Khong; ngugc lai, neu nguoi sinh
+0.131	0.705	0.731	nam am, thi cung am la Chinh Khong, cung duong la Bang Khong.
+0.129	0.682	0.407	Sao nay khong d hai cung Tuat va Hoi.
+0.203	0.637	0.246	1.8.19.An Tuan Khong
+0.203	0.613	0.657	Dya vao can chi cua nam sinh dem thuan den cung Quy, hai
+0.125	0.589	0.735	cung ki tiep an Tuan Khong. Vi du sirh nam Mau Nge, khoi Mau o
+0.125	0.567	0.735	cung Ngo, khdi Ki o cung Mui, khoi Canh o cung Than, khoi Tan o
+0.125	0.544	0.735	cung DAu, khdi Nham & cung Tuat, khoi Quy d cung Hoi, thien can
+0.125	0.521	0.735	din Quy la dimg. Vi vay Tuan Khong & hai cung Ti va Siru, cing
+0.125	0.498	0.616	chia ra Chinh Khong, Bang Khong giong nhu Tiet Khong.
+0.199	0.451	0.376	1.8.20. An Thien Ma, Thien Khong
+0.199	0.429	0.657	Khau quyet an Thien Ma Thien Khong theo chi cia nam sinh.
+0.199	0.406	0.140	Nguyen van：
+0.201	0.384	0.175	驾前一位是天空；
+0.203	0.362	0.172	身命原来不可逢.
+0.203	0.338	0.173	寅中已亥天马位；
+0.203	0.315	0.175	三合长生恰对冲.
+0.199	0.290	0.140	Nguyen van：
+0.201	0.267	0.322	Gid tieh nhat wi thi Thien Khong；
+0.201	0.243	0.370	Than merh nguyen lai bat kha phing.
+0.201	0.222	0.302	Din Than Ti Hgi Thin Ma wi；
+0.201	0.198	0.370	Tam hgp Trirong Sinh khip dbi xung.
+0.203	0.176	0.123	Dich nghia：
+0.201	0.152	0.348	Trubc mot cung la Thien Khong；
+0.203	0.129	0.356	Than menh vin khong dugc gip.
+0.466	0.084	0.396	TRUNG CHAU TU VI DAU SO -TAM HOP PHAI

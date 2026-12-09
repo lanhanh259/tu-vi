@@ -1,0 +1,36 @@
+0.349	0.919	0.349	Nhu ban doc da biet, cung thien di la cung vi tai bach （cung
+0.308	0.899	0.390	vi giao dich） cia cung phu the, doi voi nguoi chua ket hon thi chua
+0.308	0.879	0.390	vin dung li thuyet nay: nhung khi di ket hin, cic sao trong cung
+0.308	0.855	0.390	thien di mot la doi bifu cho nhimg mong muon, khat vong cia menh
+0.308	0.835	0.390	tapo, hofc nguyin nhin din dein tinh hinh "dich 4ing"， hai la dai bieu
+0.308	0.813	0.390	cho khuynh hurong nghe nghitp, va hinh vi bieu hien cia ngubi
+0.308	0.793	0.387	phoi ngiu. Xin cac ban dimg quen, tnude khi minh tao thinh thin，
+0.308	0.771	0.390	cic sao o cung thien di di dinh vi: lic minh tao chua thanh thin.
+0.308	0.749	0.390	thim chi con chua c6 ban be trai ghi, thi trong cung phu the cing da
+0.308	0.727	0.390	c cte sao toa thi, va chc sao trong cung vi khi sf （cung phic dirc）
+0.308	0.705	0.390	cia cung phu the cing di durge b5 iri roi. Vi viy tinh huding tnude
+0.308	0.685	0.387	khi ket hon vi sau khi ket hon di som duoe mfnh tao an bli r6i. Bat
+0.308	0.662	0.387	Iufn nguoi phai ngiu ddng "vai tro" gi? Co bifu hifn gi （cung thitn
+0.308	0.641	0.390	diy? Vo chong co hoa hor khdng? Hay Lh tranh cli khong ngimg？
+0.308	0.618	0.387	Holc co nguoi thir ba （cung phic dic）... cing dh duoc mfnh too°an
+0.308	0.598	0.387	bai" mot cich co yithic, hay "an bi" trong vo thirc roi. Cho nin，
+0.308	0.576	0.390	nhin ket ciiu minh bin ching ta co the bilt duoc "menh tao" di "tgo
+0.308	0.556	0.169	menh" cho minh nhu thE nio！
+0.346	0.530	0.349	Trong mfnh bin Ti Vi Dfu S6, mol mbt cung la mit mac xich
+0.308	0.508	0.390	len hodn: mh mot cung trong ba cung "mfnh, tai, quan" la "nhat the
+0.308	0.487	0.390	tam difn" （ba m.it cia nhat the）. Cho nin muln xic dinh ro y tuong
+0.305	0.463	0.392	cin cung thien di nhat dinh phi bift ro g nghis cing ning cia truc
+0.308	0.443	0.390	chirh "menh di". Di cung thitn di c6 hung tinh, cing khong chi ve
+0.305	0.421	0.392	bat loi doi voi vin Nic o ben ngoli va xuat ngooi: ina la chi ve khong
+0.305	0.397	0.390	"dich ding' xuit ngoai, nir nhin s6 -dich ding, xit ngoai bi "pha
+0.305	0.377	0.390	hogi™. Ma Iuc phs hogi nay khing phii cia ngubi khic hay do y trori，
+0.305	0.355	0.390	mi lh cia chinh bin thin menh tao. Boi vi hung tinh la do menh tao
+0.305	0.333	0.392	di d5t dinh trong mfnh bin, vi nbi cho cing thi menh bin nay la do
+0.305	0.310	0.197	chinh ban thin menh tao da tgo ral
+0.344	0.251	0.351	Lic cung thitn di vo chinh difu, vay phli muon cic sao d
+0.305	0.227	0.390	cung minh Iam dung? Nhur di thuft, cung va chinh difu la cung co
+0.303	0.205	0.390	nhieu bith s6 li ki: cho nen truing hop cung thien di vo chinh ditu，
+0.305	0.185	0.390	cing c6 nhieu "bitin so". Diy c the la, thuing phai di xa; ma cing
+0.305	0.163	0.390	c6 the la, viin khong rinh de di xa, khing co co hpi di xa, hojc
+0.303	0.116	0.079	THIEN CO LIIAN
+0.667	0.109	0.023	255

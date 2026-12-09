@@ -1,0 +1,33 @@
+0.207	0.937	0.140	- Dich nghia：
+0.209	0.914	0.646	Dia Khong, Dia Kiep ma den cung co Loc Ton, Thien Ma, goi
+0.133	0.896	0.221	la "Loc dao Ma dao
+0.205	0.871	0.117	- Chu giai：
+0.207	0.845	0.647	Day la noi LGc Ton, Thien Ma vi Dia Khong, Dia Kiep dong
+0.133	0.826	0.271	cung. （Xem hinh 251, 252）
+0.205	0.781	0.156	-Nguyen vin：
+0.209	0.760	0.259	地空守命，为人作事虚空.
+0.207	0.736	0.435	Dia Khong thi menh,zi nhin bic suc huc khong.
+0.203	0.714	0.142	- Dich nghia：
+0.207	0.690	0.616	Dia Khong thi menh, la nguoi hay lam chuyen trong rong.
+0.203	0.669	0.119	•Chi giai：
+0.205	0.647	0.390	Khoa truong ma khong co thuc chat.
+0.203	0.601	0.158	-Nguyen vin：
+0.207	0.580	0.261	地劫守命，为人作事疏狂，
+0.207	0.557	0.411	Eia Kitp thii menh, vi nhan tacsu so cuong.
+0.203	0.533	0.144	-Dich nghia：
+0.205	0.511	0.466	Dia Kiep thi menh, la ngudi cao ngao, j tai.
+0.203	0.488	0.115	•Chu giai：
+0.205	0.467	0.314	“So cuong" la cao ngao, j tai.
+0.201	0.420	0.163	-Nguyen van：
+0.207	0.398	0.283	劫空独守，飘流孤苦以终身
+0.205	0.377	0.487	Kiep Khong dpc thi, phieu hnu co khdidi chung than.
+0.203	0.352	0.144	-Dich nghia：
+0.203	0.331	0.654	Eia Khong hay Dia Kisp dbc koa, chi vE phieu luru, co d6c，
+0.133	0.310	0.169	kha sd suat dori.
+0.203	0.285	0.119	-Chi giai：
+0.205	0.265	0.624	Menh va chinh dieu, tam phuong co cac sao sat, ki la ding.
+0.205	0.217	0.160	- Nguyen vin：
+0.209	0.195	0.287	限行地劫，石崇豪富亦倾容.
+0.207	0.174	0.534	Han hanh Dia Kitp, Thech Sing hio phis difc khugyrah gia.
+0.472	0.112	0.385	TRUNG CHAU TU V.BAU BO-TAM HOP PHAI
+0.133	0.102	0.041	634

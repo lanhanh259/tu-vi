@@ -1,0 +1,38 @@
+0.119	0.933	0.548	bien thanh tron phang, chi vE mdc benh ung thu.
+0.195	0.908	0.160	• Thien Ding
+0.199	0.887	0.674	SAc mat vang trhng: khubn mat vubng dhl, holkc khubn mht
+0.119	0.860	0.255	vuong dal ma hoi trbn.
+0.199	0.839	0.671	Thien Dong t cung menh, deu chi vE hinh dang nd nang
+0.119	0.815	0.756	aaly dan, mi thanh muc ti, nhan thin nhan tue; tnh khiemn tGn On how，
+0.119	0.791	0.752	thing thhn, hay sg vitc: nhumg tu trbng cao sleu, co thf hoc harh
+0.119	0.766	0.111	thanh tal.
+0.201	0.744	0.674	Neu Thien Ding Hba Kl, thi nhan than nhu nhugs, mfm yiu：
+0.121	0.719	0.450	neu lal gap sat tinh, se chi vE pha turdmg.
+0.197	0.698	0.676	"Thien Dong, Cu Mon" dong d6.g4p Hba Tinh hoic Linh
+0.119	0.673	0.515	Tinh, chi vE cb nbt ru6i la hoac bot tren ngudd.
+0.199	0.651	0.676	"Thien D6ng, Thal Am" dng a0 b cung Ngo. ghp aat tinh，
+0.119	0.626	0.248	chi tha dai lbng thbng
+0.197	0.605	0.678	"Thien Dong, Da La" dong dB. map map nhumg chot mht.
+0.121	0.580	0.156	holc mat nhb.
+0.201	0.557	0.671	Ni menh "Thitn Dong, Thai Am" ding dl o cung Tl. anh
+0.121	0.534	0.143	mir dimle.
+0.197	0.510	0.150	• Lifm Trinh
+0.199	0.486	0.674	SAc mat vang, hofc hol kem alc vang den. Llem Trinh dong
+0.121	0.462	0.747	d6 voi Tham Lang, thl sfc mat vang trlng, khubn mat dal trbn md
+0.121	0.438	0.749	Bay.Gap cAc sao Bat, ki thi mat dal ma clm nhon: may rong mitng
+0.121	0.416	0.160	rong. trbn cao.
+0.201	0.392	0.667	Llem Trinh dbng do vbi Thien Phi, chi vE map map, nhung
+0.121	0.370	0.125	da thb den.
+0.201	0.345	0.665	Liem Trinh cung menh, deu chi vE nbi nhleu; nh&n thin l
+0.121	0.321	0.744	quang, long may 10 c6t, hal gb md L6 gbc canh. NEu gAp caic sao sil，
+0.121	0.299	0.744	ki, hinh, thi mGi 16 18 trong, hal mh l6 xuong ngang. Tinh khbmg chu
+0.121	0.275	0.744	ne la tiet, nong nay, hor hot, hleu aong, d& ndi glan, tranh chhp.
+0.121	0.251	0.561	Nhumg neu Bap cAc mao khoa VAn thi thlch I& nghta.
+0.201	0.228	0.660	Liem Trinh dbng do voil Thien Phi, chi vE nbi tam khown
+0.121	0.208	0.169	dung donh u.
+0.199	0.181	0.659	Liem Trinh dong d6 voi Tham Lang, ve be ngoai khfv an
+0.121	0.164	0.085	kheo d.
+0.199	0.134	0.658	LIem Trinh dong d6 vdi Thien Tubng nhin thIn sang. rhoms
+0.118	0.117	0.359	dl thanh hbi hot, holc tron tuot.
+0.119	0.073	0.241	KMAM THILN GIM R CAP
+0.815	0.062	0.033	灬8

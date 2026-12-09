@@ -1,0 +1,37 @@
+0.131	0.936	0.725	thuomg nghiep. lam nguoi ban hang, chao hang. Neu co Vin Xurong
+0.133	0.914	0.723	Van Khic hoi hop, la nhan tai trong nganh quang ba, cong tac vin
+0.131	0.893	0.725	hoa. Thai Duong va Cu Mon ding cung khong wa cd sat tinh ma gip
+0.131	0.871	0.725	du Hoa Loc, Hoa QuyEn, Hoa Khoa, la nhan vat cao cap trong chinh
+0.131	0.847	0.725	gidi; neu dong thdi gap sat tinh, lam kinh doanh buon ban cing la
+0.129	0.825	0.727	Ianh dao mot phurong, hoac la nhan si ma xa hoi biet ten; trurong hgp
+0.129	0.802	0.310	d cung Than thi hoi kem hon.
+0.203	0.781	0.655	"Thai Duong, Thien Luomg" cung d cung su nghiep. gip sao
+0.129	0.759	0.729	cat, thich hop lam cong vifc giam sat, kiem toan. Neu co sat tinh, thi
+0.129	0.736	0.727	nen khdi nghiep bang nghe nghiep hurong lurong. nghien ciru khoa
+0.129	0.712	0.729	hoc. Cap Kinh Duong, Thien Hinh, co the Ja nhan tai trong lanh vuc
+0.129	0.690	0.729	y duoc, tri lieu. Co dieu, neu Thai Durong va Thien Luong gip Loc
+0.127	0.668	0.729	Tin hoic Hoa Loc, co Van Xurong hoac Van Khuc hoi hop, thi nen
+0.129	0.645	0.727	tham gia cac cuoc thi tuyen, tro thanh nhan tai chuyen nghiep. Neu
+0.129	0.623	0.729	gAp sao vin, hoac Thien Luong Hoa QuyEn, Hoa Khoa, thi thich hop
+0.129	0.600	0.729	theo nganh xa hoi, lam cong vifc lien quan den cong ching: nhumg
+0.129	0.578	0.723	bat ke the nao, deu khong nen tuy minh bo von ra lam an kinh doanh.
+0.203	0.535	0.134	（4） Vi Khic
+0.205	0.509	0.653	Vi Khic nhap cung su nghiep, c6 nhan cho rang thich hop
+0.127	0.488	0.729	"vo nghiep vinh than"， thuc ra d xi hoi hien dai, lay Vi Khic lam
+0.129	0.465	0.729	chui tinh cua cung tai bach, nen ciing co the theo nganh tai chinh tien
+0.127	0.441	0.731	te. ngan hang. kinh doanh lam an cing co loi, nhirng cong viec thuoc
+0.129	0.419	0.366	tinh chat cia "hanh kim" deu hgp.
+0.203	0.395	0.655	Vi Khic nhap mieu, lai co Hoa Loc, Hoa Quyen, Hoa Khoa
+0.129	0.374	0.731	hoi hop, hoac gap Loc Tin, Thien Ma, neu lam viec trong chinh gidi
+0.129	0.350	0.729	co the la nhan vat trong yeu ve tai chinh kinh te, lam an trong gidi
+0.129	0.328	0.731	kinh doanh thi su nghiep cing phat trien. NEu gip them Van Xuong，
+0.129	0.305	0.729	Van Khuc, Long Tri, Phuong Cac, thi co the tro thanh nhan tai phan
+0.129	0.286	0.125	tich kinh te.
+0.205	0.260	0.653	Truong hop Vu Khic co Pha Quan hoi chieu, lai gap them
+0.129	0.238	0.729	Thien Hinh, thi thich hop gia nhap quan doi, canh sat hay cong tac
+0.129	0.217	0.731	bao an, moi tranh duoc song gid, trac tro, thi phi. NEu co them That
+0.131	0.193	0.727	Sat hoi chieu, co Ta Phu, Hiru Bat, Thien Khoi, Thien Viet, Van
+0.131	0.171	0.727	Xuong Van Khic cing hei hop, At se la nhan vat trong yeu tai kiem
+0.131	0.148	0.727	vin vo. Ca nhan cho rang day la cach cuc"Thong lanh tram van
+0.131	0.102	0.037	3$2
+0.470	0.105	0.390	TRUNG CHAU TUVI DAU SO-TAM HOP PHAI

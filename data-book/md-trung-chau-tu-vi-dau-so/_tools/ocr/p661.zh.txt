@@ -1,0 +1,79 @@
+0.135	0.940	0.078	|PHU THE
+0.273	0.940	0.138	Q TI |HUYNH DE
+0.439	0.937	0.121	G NGO MENH
+0.142	0.926	0.140	Thitn Ce binh （Khoa）
+0.322	0.925	0.159	Tir Vi mieu （Vin Loc）
+0.505	0.924	0.068	C.THAN
+0.624	0.932	0.140	A MUI PHUMAU
+0.780	0.927	0.074	B THAN
+0.138	0.914	0.138	Hou BR （VAn Da）
+0.322	0.915	0.076	Thien Khdy
+0.686	0.919	0.099	Pha Quin ham
+0.507	0.910	0.078	Tubin Khdng
+0.140	0.901	0.064	Thitn MA
+0.505	0.898	0.086	（Van Duong）
+0.686	0.905	0.043	DALa
+0.686	0.894	0.064	Thitn Vu
+0.139	0.828	0.080	Tnuong Sinh
+0.320	0.829	0.064	Mbe Dur
+0.501	0.836	0.020	4-
+0.505	0.826	0.066	Quan Doi
+0.686	0.834	0.043	14-2）
+0.686	0.822	0.070	Lam Quan
+0.140	0.808	0.131	TUNO N THIN
+0.320	0.807	0.062	Am no
+0.139	0.797	0.101	Thhr Sit vrng
+0.686	0.801	0.086	PHUC DUC
+0.797	0.801	0.060	D DAU
+0.140	0.783	0.066	Van Khic
+0.320	0.790	0.101	Kim Ti cuc
+0.686	0.790	0.051	Ta Phu
+0.140	0.772	0.051	AmSai
+0.320	0.774	0.175	Menh chi Van Khic
+0.686	0.778	0.060	Loc Tbn
+0.320	0.757	0.177	Than chi Thien Dbng
+0.686	0.765	0.062	Hoa Tinb
+0.682	0.705	0.045	24-33
+0.144	0.695	0.033	Duomi
+0.684	0.692	0.070	De VuomB
+0.138	0.676	0.076	TAI BACH
+0.683	0.672	0.174	DIEN TRACH M. TUAT
+0.698	0.659	0.094	itm Trinh vupr
+0.698	0.648	0.078	hien Phi mi
+0.137	0.639	0.076	Thitn Khbe
+0.139	0.627	0.083	Thitn Nguyer
+0.684	0.635	0.107	Van Xuong（Ki）
+0.686	0.623	0.080	KInh Duong
+0.686	0.613	0.066	Linh Tinh
+0.682	0.576	0.043	3443
+0.136	0.565	0.035	Thai
+0.682	0.563	0.035	Suy
+0.144	0.543	0.043	TAtAd
+0.248	0.544	0.146	C. DAN THIEN DI
+0.431	0.544	0.154	T.SUU GIAOHGU
+0.639	0.544	0.131	CTI SVNGHIEP
+0.799	0.542	0.055	K HOI
+0.144	0.531	0.082	1o KhGc Nhir
+0.316	0.531	0.171	Thitn Dbng hdm ［Quyln］
+0.688	0.531	0.125	Tbli Am mifu （Loe）
+0.146	0.517	0.103	bltn Tutg Mid
+0.316	0.517	0.160	Cu MBn hsm （L6c）（Kil
+0.684	0.518	0.072	DiaKhong
+0.146	0.507	0.057	hitn Hinh
+0.316	0.505	0.054	Qu Ti
+0.501	0.506	0.076	Hing Loan
+0.686	0.507	0.060	Dia Kitp
+0.501	0.493	0.066	Htm Tri
+0.499	0.443	0.043	54-63
+0.127	0.430	0.049	Toyt
+0.501	0.432	0.021	Ti
+0.454	0.405	0.082	H.269
+0.199	0.364	0.660	Lic vao dai han Binh Than tir 14 den 23 tu6i, cung phu the d
+0.129	0.341	0.729	cung Cisp Ngo, Tu Vi xung chieu Tham Lang, Bip them cac sa0 tio
+0.133	0.319	0.726	hoa Hong Loan, Thien Hi, Ham Tri, Thien Dieu; nhumg dang tiEc lai
+0.133	0.295	0.721	hoi chieu Van Xuong Hba Ki d cung Mau Tuat, sao Ki nay lai xung
+0.133	0.274	0.723	khdi Liem Trinh Hoa Kicua dai han dong cung. Van Xurong la sao
+0.131	0.251	0.723	le nhac, Liem Trinh la sao chi vE tinh cam, cing lic deu Hoa Ki, cho
+0.133	0.227	0.722	nen trong dai han nay, tim khong dupc nguti ban doi li huong la
+0.474	0.186	0.381	TRUNG CHAU TU VI DAU SO-TAM HOP PHA！
+0.133	0.178	0.037	666

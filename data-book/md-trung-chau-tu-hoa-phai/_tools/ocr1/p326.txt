@@ -1,0 +1,29 @@
+0.212	0.918	0.476	5.5. Ý TƯỢNG CƠ BẢN CỦA CÁC CUNG PHI HÓA
+0.271	0.873	0.230	5.5.1. Cung mệnh phi hóa
+0.271	0.830	0.249	(1) Cung mệnh phi Hóa Lộc:
+0.275	0.808	0.208	Cung mệnh tự Hóa Lộc:
+0.275	0.787	0.513	Tự hóa, tức là can của bản cung khiến cho sao trong bản cung
+0.216	0.763	0.572	xáy ra hiện tượng tử hóa. Phảm người cung mệnh có tự hóa, hàu hết
+0.212	0.740	0.580	không thế chịu được thứ thách, hành sự chi nóng được có năm phút.
+0.212	0.718	0.580	hay tha thứ cho mình, luôn tim ra được một cái có để thoái thác.
+0.219	0.697	0.569	Cung mệnh tự Hóa Lộc là người có khấu tài, nói chuyện có kĩ thuật,
+0.219	0.675	0.572	rắng đen gì nói cũng có lí, biết cách ứng phó, không bao giờ xúc
+0.212	0.652	0.580	phạm hay làm người khác phiên lòng: lịch sự và nhã nhận, có chừng
+0.212	0.628	0.580	mực, có duyên với người chung quanh, không thô tục; có khiếu
+0.212	0.610	0.584	thường thức nghệ thuật, thông minh lanh lợi, khá đa tình, dễ bị cảm
+0.212	0.583	0.580	động, đễ khóc; y thực không thiếu, tiêu xài tiên rất nhanh, làm việc
+0.219	0.562	0.565	không chuyên tâm, thường hay quên những điều minh hứa hẹn vớ
+0.219	0.542	0.476	người khác. (Xin xem thêm mục liên quan trong chương 6)
+0.279	0.495	0.390	Cung mệnh phi Hóa Lộc nhập cung huynh đệ:
+0.279	0.475	0.506	Tình cảm với anh chị em khá tốt, có thế nhờ anh em giúp đđ
+0.219	0.385	0.569	hướng ngoại, có nhiều cơ hội kiếm tiên, muốn làm ăn ở nơi đông
+0.219	0.365	0.569	đúc, thích hợp với những nghề nghiệp như nghệ thuật biếu diễn,
+0.212	0.342	0.580	ngành giải trí; sinh kế gia đình sung túc, cũng đễ bị người ta giật
+0.216	0.320	0.104	tiên, bế hụi.
+0.275	0.275	0.383	Cung mệnh phi Hóa Lộc nhập cung phu thê:
+0.271	0.255	0.520	Phối ngẫu là người thông minh, có trợ giúp cho sự nghiệp
+0.223	0.232	0.558	ủa mệnh tạo, sau kết hôn sự nghiệp của mệnh tạo khá thuận lợi
+0.227	0.208	0.554	nệnh tạo trường thành sớm, rất duyên với người khác, nên cũng di
+0.216	0.188	0.576	kết hôn sớm, có tình thâm với người phối ngẫu; mệnh tạo rất có
+0.216	0.135	0.152	KHAM THIEN BENGHI
+0.755	0.128	0.030	327

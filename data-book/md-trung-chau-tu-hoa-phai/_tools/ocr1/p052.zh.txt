@@ -1,0 +1,31 @@
+0.279	0.918	0.249	Y tuong cia Trrong luru thdiy：
+0.275	0.895	0.509	- Ngubi tpa menh thupe Truong Iuru thiy c6 turong phieu bac，
+0.212	0.872	0.160	xa roi que huong.
+0.271	0.850	0.517	• Ve tinh cim phin nhitu kho tranh tnuomg hop vi tinh the
+0.212	0.828	0.242	birc bach ma phai dut doan.
+0.275	0.805	0.506	• Thuong co hanh dong khong thiet thuc, dang tife la hay v.
+0.219	0.785	0.498	nrong lai ma hi sinh hifn tai, hoic nhin cao ma thieu thucte.
+0.271	0.760	0.517	• Viphong cach hanh su hofc vi hoan canh bifin thitn, thuong
+0.223	0.738	0.558	huimg sf cat dir duong di cia bin than, khien cho trong ling ch.
+0.219	0.718	0.468	coin la loi oin than, mi khong cich nio quay dau trolgi.
+0.271	0.672	0.171	（4） Thien ha thiy：
+0.271	0.650	0.509	Thiy nii cuc o cung Nge va cung Mi la Tuen Ia thiy nthi cuc.
+0.271	0.628	0.242	Ytuong cia Thitn ha thiy：
+0.268	0.602	0.520	Ngudi toa menh d cung wi niy phin nhieu deu co long bic
+0.216	0.585	0.119	ai cong binh.
+0.271	0.562	0.517	• Thubng hay cho nguoi khhc ma khong chin biet doi tuong c
+0.212	0.537	0.141	cin hay khong.
+0.271	0.517	0.513	•Trong sinh hoat thuc te, thuing se kheo qud ma thanh vung.
+0.216	0.493	0.260	tuy rt nb luc nlumg lai vo b6.
+0.279	0.472	0.502	• Chi chi trong hinh this, ma khong suy nghi dfhn vife cir
+0.223	0.450	0.401	shal dieu chinh phurong phap khi tinh the doi hoi
+0.275	0.405	0.182	（5） Tinh tuyen thiy：
+0.271	0.382	0.517	Thiy nhi cuc d cung Than va cung Dau la Tinh tuyien thiy
+0.216	0.360	0.387	nhi cuc. can cung menh la Gidp Than, At Dfu.
+0.283	0.337	0.249	Ytuong cin Tinb tuyitn thay：
+0.275	0.315	0.167	-Tam tur kho doan.
+0.279	0.293	0.405	- Phin nhieu co phong cach hinh su kha bi dong.
+0.275	0.192	0.506	Soanw we ang Tuefi s cng Heot Ba Dot hali thioygah
+0.223	0.160	0.368	uc, can cung menh la Nham Tuat, Quy Hoi.
+0.268	0.135	0.234	Ynuong cia Bai hai thdiy：
+0.216	0.095	0.160	KHAM THIIEN RINGHI

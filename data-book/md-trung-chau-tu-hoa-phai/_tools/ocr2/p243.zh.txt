@@ -1,0 +1,35 @@
+0.308	0.918	0.354	dupc tinh iin cia "tifu ngir, bao g6m ca nhing bi mjt rieng tu
+0.349	0.897	0.349	Thuyet minh tren hoin toan phia hop voi dinh nghia cia
+0.310	0.874	0.382	cung menh la cung vi tit ach cia cung no boe'， cing phi hop vor
+0.308	0.855	0.387	nguyin tac quan he gitra "1" va "6°.Cho nin chi "tieu nga" mi cung
+0.308	0.833	0.387	menh dai bifu so voi sur hifu biet vf chi "tifu nga" cia timng "ca
+0.308	0.811	0.387	nhin"trong cung no bfc thi phai nol ring d6 cing la "dai ngi".
+0.308	0.790	0.387	Hu6ng hs, di nhing ngubi thufx cung no boe ting ket in tuong cia
+0.308	0.768	0.385	ho doi voi cung minh, cing khing cich nbo bitt duoc toin b cl
+0.308	0.747	0.387	tinh va lich trinh tim l6 cia cal "tifu ngi" o cung minh. thi chi 16 ra
+0.308	0.726	0.205	rit ma h6 trong sinh hopt cufk sing.
+0.349	0.704	0.346	Cung tit Ach thliy na hda （nlm sinh］ c6 the bifu thi tinh hinh
+0.308	0.682	0.387	ban be aia ngvbi phoi nghu trnce khi ket hon, vi cung tht Ach lh cung
+0.310	0.658	0.382	vi tG nar cia nguoi phoi ngiu （cung piu the）. co len quan din doy
+0.308	0.638	0.387	sing tinh cim cia nguol phoi nglu. Cung tit Ach thily Hoa Khoa
+0.308	0.614	0.390	Inim sinhl, thuing thiy nguoi phoi ngau tnabe khi kat hon da timg
+0.310	0.594	0.385	co mot tinh yeu Jang man, thanh cao.Nhung hen tuong vura thuat o
+0.308	0.572	0.387	tren chu la rat co the xay ra, cho khing nhlt dinh se xdy ra. Ngodira.
+0.308	0.549	0.387	Einh huong yeu duong iac chua ket hon hofc sau khi hai nguoi thanh
+0.308	0.530	0.387	thin, cin phai co cie difu kifn phai hop khse moi co the doin dinh
+0.349	0.485	0.344	Cung tit ach lih cung co tinh "iin'， ve huyen nghia no la nol
+0.308	0.465	0.385	raing chia nhimg pi khing thiy dupc, co thE cin cir cic sao toa thdl
+0.308	0.441	0.387	trong cung df lufn dodn IQ vh khuynih hudng chlip trude cia noil
+0.308	0.419	0.387	siu thim nhat trong tim hSn. Cung vi khi sf cia cung difn trach
+0.308	0.397	0.387	chinh lh cung tit ach, cho nien bst dbmg stn co gitz duge Lau dai hay
+0.308	0.375	0.387	khong, co the xem tir cbc sso va ta hoa o cung tit ach de bitt chin
+0.308	0.354	0.038	tuong
+0.346	0.313	0.341	2.6.3. Xem lic nio ban st bic IG titm ning tir cung tit ach
+0.349	0.269	0.344	Lic den hinh han, t5 hop sao trong cung tit ich cia nguyin
+0.308	0.249	0.385	cuc la vo khi bi mit cia minh tao, do lh thitn tinh trori phi cho menh
+0.308	0.227	0.387	tao, nhumg ipi khong duoe mi min che Nie con & trong menh bin
+0.308	0.205	0.385	nguyin cuc va cing xuat hiin v6h.55 hop sao khic cing thupe "nga
+0.308	0.185	0.385	cung". mi phii doi den thbfi ditm mbi duoc thi trien tic dung.
+0.308	0.163	0.385	Phuong thirc no xust hien c6 hai bog, mgt la lc thinih cung mfnh
+0.308	0.120	0.077	THIEN CO LEIAK
+0.667	0.113	0.023	20

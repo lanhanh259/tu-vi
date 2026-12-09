@@ -1,0 +1,61 @@
+0.209	0.937	0.476	- Thiên Phủ độc tọa ở hai cung Sưu hay Mùi
+0.214	0.916	0.645	Thiên Phủ an mệnh ở hai cung Sửu hoặc Mùi, ắt sẽ có Thái
+0.138	0.892	0.719	Dương, Thái Ấm giáp cung. Khi Thiên Phú ở cung Sửu, Thái Dương
+0.133	0.871	0.725	lạc hãm ở cung Tí; không bằng lúc Thiên Phủ ở cung Mùi, Thái
+0.136	0.847	0.723	Dương thừa vượng ở cung Ngọ. Cho nên lúc an mệnh ở cung Sửu có
+0.133	0.825	0.725	thể phá bò tinh bảo thú, tìm sự đột phá, tuy đời người do đó mà trồi
+0.133	0.802	0.725	sụt thất thường nhiều hơn, nhưng lại có thể thành tựu khá lớn, và lại,
+0.133	0.779	0.556	năng lực vận dụng tiền bạc cũng nhờ đó mà tăng lên.
+0.209	0.758	0.649	Thiên Phủ ở cung Sưu hay Mùi, gặp "Liêm Trinh, Thất Sát"
+0.133	0.734	0.723	của cung thiên di, hội hợp với Thiên Tướng của cung sự nghiệp, và
+0.133	0.713	0.723	mượn "Từ Vi, Tham Lang" nhập cung tài bạch để hội hợp. (Xem
+0.131	0.690	0.727	hình 64). Nếu so sánh thi các sao của sự nghiệp khá yêu, còn các sao
+0.131	0.667	0.725	của cung tài bạch thì an định, cho nên tinh hệ này rất khó cấu tạo
+0.133	0.645	0.725	thành cách thượng thượng. Dù có các sao phụ tá tụ tập, cũng chỉ mới
+0.131	0.622	0.725	có thể làm công chức cấp cao, hoặc đứng đầu ở cương vị hành chính
+0.133	0.599	0.725	trong giới làm ăn kinh doanh hay một công ti. Tinh hệ này cần phải
+0.131	0.576	0.727	có Hóa Lộc, Hóa Quyền, Hóa Khoa hội chiếu; mà không có sát tinh,
+0.131	0.555	0.727	Địa Không, Địa Kiếp, mới có thể phú quý song toàn. Nếu gặp thêm
+0.133	0.531	0.723	Lộc Tồn, Thiên Mã, thì nên kinh doanh làm ăn, có thể trở nên giàu
+0.131	0.507	0.585	có, và nhờ sự giàu có mang lại danh dự và địa vị xã hội.
+0.140	0.470	0.086	SỰ NGHIỆP
+0.277	0.470	0.025	TI
+0.318	0.471	0.082	GIAO HOU
+0.441	0.470	0.037	NGO
+0.499	0.472	0.076	THIÊN DI
+0.684	0.470	0.072	TẶT ÁCH
+0.801	0.469	0.046	THAN
+0.140	0.457	0.117	Thiên Tướng binh
+0.318	0.458	0.121	Thiên Lương miếu
+0.499	0.456	0.115	Liem Trinh milu
+0.499	0.445	0.105	Thất Sát vượng
+0.140	0.408	0.099	ĐIỂN TRẠCH
+0.259	0.408	0.039	THÌN
+0.684	0.407	0.078	TÁI BẠCH
+0.811	0.408	0.037	DẬU
+0.140	0.395	0.086	Cự Môa bình
+0.137	0.346	0.087	PHÚC ĐỨC
+0.259	0.346	0.039	MAO
+0.681	0.347	0.060	TỪ NỮ
+0.799	0.345	0.047	TUẤT
+0.140	0.334	0.084	Từ Vi vượng
+0.682	0.336	0.115	Thiên Đồng bình
+0.140	0.322	0.109	Tham Lang bình
+0.135	0.284	0.084	PHỤ MAU
+0.259	0.285	0.043	DAN
+0.316	0.285	0.060	MỆNH
+0.435	0.284	0.049	SỮU
+0.483	0.285	0.107	T HUYNH ĐẸ
+0.675	0.285	0.085	PHU THẺ
+0.815	0.284	0.035	HƠI
+0.140	0.271	0.107	Thiên Cơ vuợng
+0.316	0.273	0.111	Thiên Phù miêu
+0.501	0.272	0.111	Thái Dương hđm
+0.684	0.271	0.099	Va Khác bình
+0.140	0.260	0.094	Thái Ảm nhàn
+0.684	0.259	0.103	Phá Quân bình
+0.454	0.210	0.070	H. 64
+0.197	0.168	0.661	Nếu gặp Địa Không, Địa Kiếp, dù có các sao cát tụ tập đủ,
+0.129	0.146	0.729	cũng chủ về người này sống cô lập; tuy vẫn tôn trọng người khác,
+0.127	0.099	0.045	216
+0.466	0.103	0.392	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

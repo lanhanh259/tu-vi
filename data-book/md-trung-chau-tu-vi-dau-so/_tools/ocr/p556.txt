@@ -1,0 +1,84 @@
+0.125	0.937	0.099	Cự Môn
+0.123	0.914	0.166	- Nguyên văn:
+0.130	0.896	0.575	E#***4,*025** E8***11, taus
+0.127	0.871	0.639	Cự Nhật Thân cung lập mệnh, tiên khu danh nhi thưc lộc c4 au
+0.048	0.846	0.382	mệnh cung Dẫn vị, tham lộc trì danh.
+0.125	0.822	0.150	- Dịch nghĩa:
+0.129	0.802	0.641	Cự Môn, Thái Dương thú mệnh ở cung Thân, trước cói den
+0.049	0.778	0.719	sau có lộc. Cự Môn, Thái Dương thú mệnh ở cung Dẫn, gọi la tran
+0.047	0.752	0.320	lộc và theo đuỡi danh vọng"
+0.052	0.703	0.056	TỪ NỮ
+0.214	0.705	0.021	TI
+0.242	0.708	0.076	PHU THÊ
+0.386	0.709	0.043	NOO
+0.437	0.710	0.088	HUYNH ĐỆ
+0.587	0.710	0.033	MUI
+0.628	0.709	0.049	мени
+0.053	0.690	0.086	Tế Vi nưng
+0.053	0.677	0.092	Thắc Bát bình
+0.053	0.645	0.080	TÀI BẠCH
+0.193	0.647	0.041	THÌN
+0.244	0.645	0.072	Vi dụ 1:
+0.630	0.650	0.070	PHI, MÁL
+0.053	0.632	0.101	Thiba Ce miéu
+0.244	0.629	0.187	An mệnh ở cung Thân
+0.630	0.635	0.086	Plé Cade Me
+0.053	0.618	0.136	Thlfe Lerng ruong
+0.630	0.624	0.093	Liêe Trao te
+0.244	0.613	0.216	Chủ về danh trước lợi sau
+0.053	0.586	0.074	TẬT ÁCH
+0.191	0.588	0.041	MÃO
+0.630	0.590	0.076	PHÚX. BCC
+0.055	0.573	0.119	Thiên Tưônng hêm
+0.053	0.527	0.076	THIÊN DI
+0.197	0.528	0.037	DÂN
+0.244	0.528	0.087	GIAO HÓU
+0.392	0.528	0.041	SỮU
+0.439	0.528	0.090	SỰ NGHIỆP
+0.602	0.529	0.018	TI
+0.630	0.530	0.093	BIÊN TRẠCH
+0.053	0.513	0.129	Thải Deeng nong
+0.244	0.515	0.101	Ve Khác mutu
+0.441	0.514	0.123	Thilo Blog nums
+0.630	0.515	0.094	Thlla Pho ene
+0.053	0.501	0.099	Co Mêo miu
+0.244	0.501	0.119	Them Lang muu
+0.441	0.503	0.097	TEN Âna mAto
+0.398	0.462	0.076	H. 198
+0.053	0.419	0.105	ĐIỆN TRẠCH
+0.216	0.418	0.018	TI
+0.242	0.418	0.097	SỰ NGHIỆP
+0.388	0.417	0.041	NGO
+0.439	0.418	0.088	GIAO HỮU
+0.585	0.419	0.111	MUI THIÊN BH
+0.053	0.405	0.086	Tế Vi vượng
+0.055	0.394	0.090	Thất Sảt bình
+0.053	0.360	0.087	PHÚC ĐỨC
+0.191	0.360	0.041	THIN
+0.244	0.355	0.072	Vi dụ 2:
+0.628	0.361	0.068	TẠT ÁCTI
+0.739	0.365	0.025	*
+0.053	0.347	0.103	Thila Ce mela
+0.053	0.334	0.137	Thiên Lưong nuong
+0.244	0.339	0.181	An mệnh ở cung Dắa
+0.628	0.346	0.086	Pll Guade Le
+0.628	0.334	0.097	Lite Trab Mo
+0.242	0.323	0.222	Chú về lợi trước danh sau
+0.053	0.302	0.076	PHỤ MÃU
+0.191	0.301	0.041	MÃO
+0.628	0.300	0.076	TÀI BẠCH
+0.053	0.288	0.122	Tulle Tróng hôm
+0.053	0.243	0.051	менн
+0.195	0.242	0.037	DÂN
+0.242	0.239	0.090	HUYNH DE
+0.388	0.238	0.121	SUU PHU THE
+0.628	0.242	0.049	TỪ NỮ
+0.057	0.230	0.119	Thải Durng wong
+0.242	0.228	0.101	Va Khic mu
+0.628	0.230	0.101	Thata Phi Ford
+0.057	0.219	0.086	Cor Mio mah
+0.242	0.214	0.117	Theas Loog aude
+0.392	0.172	0.078	H. 199
+0.125	0.132	0.123	- Chú giải:
+0.125	0.108	0.634	Cu Mộn, Thái Dương củng ở cung Dẫn là quý. Nếu an nắh
+0.047	0.073	0.244	KHÂM THIỆN GIẢM BÍ CÁP

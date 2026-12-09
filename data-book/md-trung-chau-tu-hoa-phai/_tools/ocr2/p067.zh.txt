@@ -1,0 +1,29 @@
+0.308	0.919	0.387	bo cuc ben ngoai cia duong trach. n6 lih niha lin cin bin phai. luan
+0.308	0.896	0.387	ve bo cuc noi that, no la ban tho to tien thin phat. Cung phic dirc o
+0.308	0.874	0.387	day caing chi ve tal san co nguon gf nhin qui, cho nen co the xem
+0.308	0.854	0.156	vE tinh hinh thia ke gia san
+0.346	0.813	0.349	- Cung vi phu mbu cia cung difn trach Iip thai cvc la cung
+0.346	0.769	0.349	Cung phu mlu chi vE danh vong, hoe vin, vin thur, co the
+0.308	0.746	0.387	xem mfnh too co holn cinh giho duc gie dinh thi nho, gia phong tot
+0.305	0.726	0.292	hay xfiu Lic lujn vE duong trach day la thur phong.
+0.346	0.684	0.205	1.8.11.Cung phdc dic lfp thai cgc
+0.354	0.631	0.333	SRTEPvs terae Phin tEn thifn, thut tieh lc doc.I tubns
+0.308	0.596	0.290	quan niem, thy hieu, so thich, tuoi tho cua menih tpo.
+0.346	0.552	0.349	• Cung vi phu the cua cung phuc duc Lip thai cuc la cung
+0.305	0.532	0.039	menk
+0.305	0.508	0.390	Cung phic dure la 16 phu cia menh tao, cin cung vi phu the cia
+0.305	0.487	0.390	cung phic dic lh dai bifu cho 16 miu cis mfnh tpo, nen co the xem
+0.308	0.463	0.387	vE ngu6n gfe 16 tien cia minh to. Cing c the ding dE xem vE li
+0.305	0.443	0.295	tubng, chi hubng, tham vong, thj hifu cia mfnh tao.
+0.346	0.397	0.349	• Cung vi ti ni cia cung phic dirc lap thai cvc la cung
+0.305	0.377	0.059	huynh de：
+0.346	0.354	0.349	Xem binh thuing minh tao co khuynh huong giao du vor
+0.305	0.333	0.108	loai doi tuong nao.
+0.346	0.290	0.349	- Cung vi tai bach aia cung phic dic Lp thli apc lh cung phu the
+0.349	0.268	0.344	Ding dE xem mfnh tao c6 dupe huing thu hay khong: xem
+0.308	0.246	0.387	c6 di difu kifn dot thinh Ii tuimg hay khing （mgt ngubi thanh
+0.305	0.224	0.387	cing sau lumg ho nhat dinh co mit ngubi phai ngau t6it, trong thuit
+0.308	0.204	0.385	s5 goi la "the tai. j noi ngubi phoi nghu chinh la difu kifn dE dot
+0.305	0.182	0.105	duoc thanh cong）.
+0.305	0.116	0.077	THIEN CO LIAN
+0.672	0.109	0.015	67

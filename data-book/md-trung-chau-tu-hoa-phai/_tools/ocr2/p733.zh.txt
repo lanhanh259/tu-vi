@@ -1,0 +1,31 @@
+0.308	0.919	0.387	nguoi thir ba xen vio, cho nin cin phbi xem xet cung tir nir de lujn
+0.308	0.896	0.126	doan in tinh trong do，
+0.349	0.854	0.346	Vin Xuong vi Vin Khic cing thi mfnh & cung Stru hoic
+0.308	0.833	0.033	Mii：
+0.349	0.811	0.346	Vin Khiic, Vin Xuong Ih hai sao day tai ning. c6 khi chat
+0.308	0.790	0.387	nghe thust. Neu hai sao cing 6 cung mtnh, thi ban khing chi c6 bel
+0.308	0.766	0.387	ngoai tudin ti, mh con thing minh, Lanh loi quytn ri, duyin ding，
+0.308	0.746	0.387	rit duroc nguoi khic gioi chi g. NEu khong co chinh tinih thude lopil
+0.308	0.724	0.387	6n dinh cao d6 ding cung, se kh6 trinh co tinh khinh bac, loi nol cir
+0.308	0.702	0.387	chi tiy tien, phong ting. Vi vay muln khing bi roi vio trin d5 dio
+0.308	0.682	0.387	hoa, thi phhi co cong Juc cao thim, ngubi lim ban doi cia ban phai/
+0.308	0.660	0.174	co trdi tim manh me moi dupd
+0.349	0.616	0.318	Thien Co vi Thien Ditu tha minh o cung Ti hojc Ngo：
+0.349	0.594	0.346	Phai cin thfn de phong nguoi thi ba xen vio tinh cim hon
+0.308	0.572	0.385	nhan cia minh, ma cing phii lunu y bin thin co dio hoa roi ram, lam
+0.308	0.551	0.387	tin thurong ngubi mh con bat Ipi cho bin thln, dlc bift lh trubng hop
+0.308	0.527	0.387	Thien Co thd mfnh o cung TL. Ngoli ra, Thitn Co cing Thien Ditu
+0.308	0.505	0.387	thi menh o cung Sina, phil cin thdin trinh tinh huding tinh clm skc
+0.308	0.485	0.387	r0i, ban co the thanh nguoi thir ba holc bi ngwii thdr ba xen vho, cin
+0.308	0.461	0.172	phai xir ll mot chch thjn trong-
+0.349	0.418	0.346	Thai Duong, Thien Luong Thien Ditu cing tha menh o
+0.346	0.375	0.349	Trong tinh cam df co sur kifn rti rim, khbng minh bach, tuy
+0.308	0.354	0.387	co the "phing hung hoa cit"， nhung lGc xay ra chuyen co the se cim
+0.308	0.330	0.128	thay khong vinh du gi
+0.349	0.291	0.279	6.3.26. Vin dio hoa tbt khoog cin phii di tim？
+0.349	0.246	0.346	Toa xe cufc doi mot khi bat dsu chuytn ding, ngubi ngoi ke
+0.308	0.224	0.387	ben lam biu ban, mit nira trube cia cufe doi la ngubi nha, cin bat
+0.308	0.202	0.387	dfiu tir 1/3 cufe hinh trinh hsu nhur sa ngubi phoi nghu, tic hh ngutr
+0.308	0.180	0.387	ban doi cia tinh yeul C6 bao rhifu nguti yiu nhau co the di voi
+0.308	0.160	0.387	nhau dehn cubi cuic hanh trinh? Co mit s6 ngubi se doi ngubi ngoi
+0.667	0.108	0.023	733

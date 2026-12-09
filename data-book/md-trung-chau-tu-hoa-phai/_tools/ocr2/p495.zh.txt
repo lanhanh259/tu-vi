@@ -1,0 +1,35 @@
+0.308	0.918	0.385	La o phia sau giap cung kiem che, hon nitra, tinh cia ban thain Lox
+0.308	0.899	0.387	Ton Iai thudc logi "oo khae'， cho nen khi nhip cung luc than, nhieu
+0.308	0.879	0.387	Lam chi chi ve duyin vof nguit d6 （hiy cung nao） kha bac, cho
+0.308	0.859	0.387	khong chi ve "hung".VE logic, cin piai co difu kien "hung" moi
+0.308	0.835	0.241	ciu tao thanh tinh trang "cufc doi bat lorT.
+0.346	0.813	0.349	Tinh cia sao vGin khing co cait hung, nhung chinh tinh dic
+0.305	0.791	0.390	tga o cung minh hoic o mbt cung nio do co Lic Ton, can cir dic tinh
+0.308	0.771	0.387	cia Le Ton nhu di phin tich o trin, tuy co nhifu nhin 15 bat loi，
+0.305	0.749	0.390	nhung cing khong thE lly d6 mi lufn doin Ih cit hay hung, mi cin
+0.305	0.729	0.390	phai xem tinh trang cia toin bo minh bin, xem tinh hinh chinh tinh
+0.308	0.705	0.387	vh chc sao sdt ki dSng aung hole o tam phuong hoi chitu mot chch
+0.308	0.685	0.387	tng the de luin dodn, moi khbng diin nbi thiln Ikch. Vidu nhu cung
+0.305	0.663	0.390	phu the co Ta Phu. Hiu Blt thi nhit dinh chi vE hai ISn kat hon sno？
+0.308	0.641	0.156	Lle cung tuong tu nhu wiy
+0.349	0.618	0.346	Co difu, chn ci Ti Vi Dfu Sf toin thr va chc ghi chep khkc
+0.308	0.598	0.387	trong c6 tlch thi co thE biet, Loe T6n phsi woi chinh tinh tot hay xfiu，
+0.308	0.576	0.387	va truong hop co luc sdt tinh hoi chitu hay d6ng do, dimg o goe do
+0.308	0.557	0.387	menh li ma noi, khong den nbi anh huing din su thanh bai cia
+0.308	0.534	0.387	menh tpo. Nhung ti ki co sit tinh vd sao H6a Ki ding do, lit oel
+0.305	0.510	0.390	thanh phs cach. Day moi l difm quan trong, cho nien co thuyet
+0.308	0.490	0.385	“'Kinh Di gihp Ki lh bei cc' va "Lik gip xung pihd, cho cat co chdml
+0.305	0.468	0.387	hung-. Con vE thuyet -co khdke, cing phli xem xet tie nhing quan
+0.305	0.448	0.390	difm khic nhau. Vi du nhu luin vE ngubi, neiu o cung no boc, thi trai
+0.308	0.424	0.387	lsi. co the dat duc muc dich keh chon ban de giao du, thi cang
+0.305	0.404	0.390	khong phai la chuyin xfiu lufin vE tifn tll, co song sit hb ve. co the
+0.305	0.382	0.390	nihb vay ma biet kifin sodit, co tiel chE, khing gby ra t6n that nghiem
+0.305	0.360	0.162	trong. thi co gi la khong t0？
+0.349	0.298	0.346	Kinh Duung khing o che cung Din, Thin, Ti. Hoi, thi Da La
+0.308	0.278	0.387	se khong xuit hifn tai cac cung TL, Ngo, Mho, Diu; con Loe Ton thil
+0.308	0.258	0.313	tuyet duyin voibon cung Thin, Tuat, Sinu, Mii, tai sao？
+0.346	0.234	0.349	Ngi hanh cia Lie Ton thufe tho, cing dung cia no cing
+0.308	0.210	0.387	giting nhur tinh tha cia cac cung Thin, Tust Siru, Mit: cho khic nhau
+0.308	0.190	0.387	Ba Lie Ton c6 Kinh Duong va Da La giip cung, Do Lix Ton thusc
+0.308	0.170	0.387	tho, them vio d6 ha bi Kinh Duong viaBi La giip cung kitm che, neu
+0.308	0.120	0.077	THIEX CU LRAN

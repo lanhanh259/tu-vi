@@ -1,0 +1,47 @@
+0.152	0.933	0.706	diu ho thitp'： Kien tinh Ham nghu"， la ong duoc sur phu bi mruyan
+0.150	0.911	0.710	aiy la ba ki thuat trong yeu dung dE luan doan tinh ban cia phai
+0.150	0.891	0.708	Trung Chau Vurong Dinh Chi. Tien boi cia phai Trung Chau la Luc
+0.148	0.869	0.713	Bain Tnieu khi soan bo Ti Vi Dau si gvang nghia.cing khong chiu tiet
+0.144	0.785	0.474	5.2. KI THUAT LUAN BOAN NHAN BAN
+0.220	0.740	0.589	5.21.Cang phi dong vi thc dung giao thoa cia Iu dieu
+0.220	0.696	0.641	Nghien cinu Tir Vi Dau S6, neu chi quan sat cac sao o 12 cung
+0.140	0.675	0.723	cia thien bin thi chi co the luan doan cach cuc co ban cia menh tao
+0.136	0.652	0.727	（nic khuryrh huing tifn thien）. Nhumg nguoi co cach cuc tot, chura
+0.140	0.630	0.721	chic nitn han nao cing tot，. ngubi co cach auc xau, chura chac nien
+0.140	0.608	0.723	han nao cing xiu do d6 cain phai mang tinh ban "phi dong" ra de
+0.138	0.585	0.725	nghitn cinu ti mi, xem van the cia menh tpo trong mbi mot nien han，
+0.138	0.563	0.394	aay moi la dh6 tinh hoa cia Dau sow.
+0.144	0.517	0.094	BtN TRACH
+0.294	0.517	0.016	n
+0.322	0.517	0.088	N「NCHP
+0.456	0.516	0.039	NGO
+0.503	0.517	0.082	GIAO HO
+0.641	0.517	0.033	MUT
+0.684	0.518	0.074	THIEN DI
+0.811	0.518	0.045	THAN
+0.140	0.493	0.144	C Pcle ca l les
+0.684	0.491	0.152	C w ashute cin tei bge
+0.138	0.468	0.039	33-0
+0.501	0.467	0.045	2-62
+0.142	0.448	0.080	POC BOC
+0.273	0.448	0.039	THN
+0.684	0.449	0.078	TATACH
+0.821	0.448	0.035	DAU
+0.322	0.432	0.142	Sinb nlm Gitp Ti
+0.322	0.417	0.094	Durong nars
+0.684	0.422	0.146	C pao Meu cie Ces bgn
+0.138	0.398	0.039	2-12
+0.322	0.402	0.103	MOc tam cuc
+0.271	0.379	0.037	MAO
+0.322	0.386	0.238	Hitn dang o dai vin Mfu Thin
+0.684	0.379	0.080	TAIBACH
+0.811	0.379	0.045	TUAT
+0.684	0.354	0.140	C tita th oin dai los
+0.136	0.330	0.043	1-22
+0.275	0.310	0.127	DAN| HUVTH PM
+0.454	0.310	0.121	siu rHu rat
+0.653	0.310	0.088	TNAG
+0.454	0.236	0.084	H.264
+0.123	0.162	0.743	• Thayte cung Thi bede Dputit Blo tth pdl 6ho l Qruen Van Chi Mhdn trog Ti Vi
+0.127	0.139	0.140	Bdu Sd taryeta aL
+0.491	0.112	0.376	ALUING CHLU TUVI BAU BO-TAM ROP PHAI

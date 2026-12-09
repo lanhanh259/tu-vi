@@ -1,0 +1,22 @@
+0.212	0.918	0.338	giup da Jsn nhau, khong tinh todn so do.
+0.271	0.875	0.238	Cung no bic tur H6a Khoa：
+0.283	0.852	0.491	Sir sur hoa muc voi ban be, ban be co tai nang co tu duong
+0.223	0.830	0.554	ich su nha nhan, thuong tre Luxc menh tao, khong hay so do tinl
+0.275	0.672	0.413	Cung ni bic phi Hba Khoa nhip cung quan loc：
+0.271	0.650	0.517	Cong vife hay sur nghiep duge nhieu tro Iuc, hoa muc voi
+0.216	0.627	0.082	dong su.
+0.271	0.605	0.230	Sur nghiep co thanh danh.
+0.275	0.562	0.424	Cung no boc phi Hoa Khoa nhip cung diin trach：
+0.279	0.538	0.461	Gla vin tot, nfu gop kho khan se co quy nhin tuong tro.
+0.275	0.517	0.509	Ngubil phdi nglu bitt quin lf gia dinh, mol vifc deu ngan
+0.216	0.493	0.045	nap.
+0.279	0.448	0.416	Cung no boc phi Hoa Khoa nhip cung phic dirc
+0.279	0.428	0.506	T6 tien co dic, nhfeu phic iim, co the phing hung hoa cait，
+0.271	0.342	0.517	Cong vife hay sur nghifp cia ngwoi phbi ngliu kha binh on
+0.216	0.318	0.249	thujn Igi, dong surhoa hop.
+0.283	0.252	0.409	Cung ni b6cphi Hoa Khoa nhip cung phu miu：
+0.279	0.232	0.506	Cha me la nguii sang suot, co li le, hien hoa lE d6, dsi xir voil
+0.223	0.212	0.193	moi nguoi rat hien hoa.
+0.275	0.187	0.513	Cong vife cta minh tao khi thuin Ioi, co quy nhan giip do.
+0.219	0.165	0.572	truong b6il quan tim, co the cing nhau gitip cho sur nghiep cia cha
+0.216	0.100	0.156	KHAM THIEN BINGHI

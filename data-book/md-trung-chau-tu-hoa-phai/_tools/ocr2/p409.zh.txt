@@ -1,0 +1,36 @@
+0.308	0.919	0.387	tranh gianh mngt cach kich let. Thien Ding hoa khi lam "phdc"， cail
+0.305	0.899	0.390	phic khi nay khong phai sinh ra di c6, hay tir trin troi roi xubng, ma
+0.308	0.877	0.387	phai trai qua ti luyin, sau khi gip tric tro moi duoc an dinh val
+0.308	0.854	0.387	huring tihu, cho nin moi goi la 'phic tinh.Chi phic cia Thien DSng
+0.308	0.832	0.387	thuong thuong la hien tuong truoc ngheo sau gau, truoc khong co
+0.308	0.811	0.390	sau moi co; cho nen nguoi Thitn Ding toa minh thuing cing tuong
+0.308	0.790	0.390	trung cho vifc se trai qua mit phen yit va kh6 so va trui ren vE su
+0.305	0.769	0.154	nghiep,tam dinh, tam hGn.
+0.346	0.746	0.349	Thien Ding Ih tinh he tim trang, cin duoc quy vho nhom
+0.305	0.726	0.390	tinh he hubng thu. Day Ih vi Thitn DSng co khiu phic, mh cing
+0.305	0.704	0.390	trong hubng thu vit chit nhung phong cich huing thu cia no
+0.305	0.684	0.390	khong gibng nhu Liem Trinh, Tham Lang: no phoi hop gica tinh
+0.305	0.663	0.390	Iang man va cach difu tinh y. mh co so lh kieih Ip tren khung gis coa
+0.305	0.640	0.390	vit chat, tic lh cha trong tinh uu nihs cia tinh cinh, thin phin, dia
+0.308	0.618	0.333	vi. nhumg khdng phsi la khiu vi dfm da, mnbu slc tuol sdng！
+0.346	0.596	0.349	Nguii co Thien Ding tho minh lh thufe the tong hop cia
+0.305	0.574	0.390	"the yfu"， "thin kinh chatC, cfng them~ Ling phi". Thien Ding la
+0.308	0.551	0.385	sao chi vE tam trang nfu khong th tao ra duye mot aufe sding toil
+0.308	0.529	0.385	thi de xuat hien cam gikc co tich: bol vi Thien Ding co quan diem ve
+0.308	0.508	0.382	gis tri phlim vi cho dein kinh nghitm va sie cim thu vE chl dep dey
+0.305	0.487	0.390	khs manh, cho nen vE duyin hon nhin ho dd buabe vlo con duong
+0.305	0.463	0.387	gip ginh, ki khu, khong bing phing. Mft tinih chat kikc cia Thien
+0.305	0.441	0.387	Ding Ih co the tuy tim dupc thd vul, himg tha trong nghich cinh. Col
+0.305	0.421	0.387	thuyet con ndi Idc Thifn Ddng H6e Lic se khing, so hung tinh, sit
+0.308	0.397	0.385	tinh den xim pham, thuc ra day chi la khing qus dy ki vifc bi hung
+0.305	0.377	0.385	tinh xung kich, cho khing phii lh "khong so, vi luc thc ding cia
+0.305	0.352	0.387	Hoa Lic se khitih Thifn Ding Ling man da tinh hon, duong nhien
+0.305	0.328	0.387	caing si Lim ting sirc quyin ri cis no, not culc, lam cho dang ve nhe
+0.305	0.308	0.387	nhing phifu dit cua n6 rol xuding the giol hifn thuc: cho nen col
+0.308	0.285	0.385	themn chiit tinh kich phat cis sit tinh mndi lam co no khong din ooi
+0.305	0.263	0.233	chim dim qua do trong the gioi ming aol
+0.346	0.224	0.159	4.5.2. Thitn Ding tinh giai
+0.346	0.178	0.346	Hoa Ki khong phbi hoin boin la xsiu; Nic H6a Lo, H6a Ki
+0.308	0.158	0.385	chia ra nhap “nga cung'， la chi ve oo ket cuc mi min; Kinh Duong.
+0.308	0.113	0.077	THIEN CO LIISN
+0.667	0.108	0.021	209

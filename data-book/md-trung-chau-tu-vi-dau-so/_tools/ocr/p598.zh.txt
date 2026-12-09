@@ -1,0 +1,62 @@
+0.213	0.937	0.153	-Nguyen van：
+0.220	0.917	0.248	文科拱照，贾谊年少登种。
+0.218	0.895	0.472	Van khoa cing chiei, Gii Nghi nien thitiu ding khoa.
+0.213	0.872	0.138	- Dich nghia：
+0.216	0.852	0.637	Sao van khoa vay chieu, nhu Gia Nghi tuoi tre da dang khoa.
+0.140	0.831	0.162	（Xem hinh 232）
+0.213	0.807	0.111	-Chu giai：
+0.216	0.785	0.637	Day la noi nhom sao Vin Xurong, Vin Khic, Long Tri，
+0.140	0.763	0.359	Phugng Cac, Thien Tai, Hoa Khoa.
+0.211	0.723	0.159	-Nguyen vin：
+0.220	0.701	0.203	文昌左辅，位至三台.
+0.216	0.678	0.333	Van Xuong Ta Phu, wi chi Tam Dai.
+0.213	0.657	0.140	- Dich nghia：
+0.218	0.635	0.480	Van Xuong Ta Phu, chic vi den bac Tam Dair.
+0.214	0.613	0.115	-Chi giai：
+0.218	0.591	0.571	Van Xuong wu hon Van Khic, Ta Phy wu hon Hiru Bat.
+0.150	0.509	0.099	DIEN TRACH
+0.265	0.509	0.025	可
+0.328	0.510	0.082	SU NGHIEP
+0.448	0.509	0.039	NGO
+0.491	0.511	0.094	TCOHOT
+0.624	0.510	0.043	MUT
+0.663	0.509	0.090	T THILN DI
+0.793	0.509	0.043	THAN
+0.150	0.498	0.094	Thien Ce binh
+0.330	0.498	0.068	Ti vimid
+0.680	0.496	0.097	PhA Qulm hdm
+0.680	0.485	0.060	Loe Tan
+0.150	0.449	0.130	PHUC DUC THN
+0.324	0.445	0.072	ViduI：
+0.678	0.448	0.076	TATACH
+0.791	0.448	0.037	DAU
+0.148	0.435	0.103	Thlt sat vrmg
+0.326	0.430	0.337	Sinh git Than,ngay 1, thang 9, nam Canh
+0.324	0.415	0.140	（Dan, Ngo,TuAt）
+0.144	0.387	0.084	PHU MAU
+0.261	0.387	0.047	MAG
+0.680	0.388	0.166	TAI BACH TUAT
+0.148	0.375	0.117	Thadi Duoeg midu
+0.682	0.374	0.117	LRea Triak vunpnss
+0.150	0.363	0.117	Thits Luromg mifu
+0.682	0.363	0.146	Tita Pas mife （Khce）
+0.146	0.326	0.057	MENH
+0.236	0.327	0.045	DAN
+0.326	0.327	0.086	HUVNH DE
+0.448	0.327	0.133	SUU| PHU THE
+0.680	0.328	0.064	TNO
+0.770	0.326	0.039	HOT
+0.152	0.313	0.142	Va Khdc nhdn （Quydn）
+0.324	0.313	0.111	Thlle Dlag ham
+0.503	0.313	0.121	Taa Lang vomg
+0.678	0.314	0.097	Tuknmit
+0.154	0.302	0.115	Thile Tirtog mid
+0.324	0.301	0.091	Cy M6e him
+0.146	0.289	0.080	Van Xuong
+0.146	0.278	0.062	Hou BAI
+0.454	0.256	0.076	H.233
+0.138	0.198	0.711	" O day khong phai n6i seo Tam Thai” 三台.Cha 台h gibn thd aie 壹（dai）， doe La Tan Dur
+0.140	0.176	0.708	三量，Doi HAn theo phap chf oia dr TAn, Bi Thuang thu 尚书ia Tuing Dal” 中量， Ngv ai
+0.140	0.156	0.661	御史LTHi Da"”充量，Yet gia過者目“Ngogi Da"” 外量，gul chung la "Tam Dal” 三量.
+0.138	0.124	0.230	KHAM THIEN GIAM BI CAP
+0.797	0.118	0.041	63

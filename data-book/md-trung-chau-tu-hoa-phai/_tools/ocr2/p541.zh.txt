@@ -1,0 +1,35 @@
+0.310	0.918	0.336	tuong: vat va bon ba, nhurg cing chi ve sang lip co nghip
+0.349	0.899	0.346	Bst ke nam menh hay niz minh, Thai Am H6a Quyin （li
+0.310	0.879	0.379	ngubi sing Lip co nghifp） nhbp cung huynh de thi chi vE chi em gail
+0.310	0.859	0.382	nhip cung phu mau thi cha vE me, nhip cung phu the thi chi vE vo，
+0.310	0.835	0.244	nhap cung no boe thi cha vE ban be phhi ni
+0.349	0.813	0.346	Thai Am H6s Khoa, l y tuong: c6 tien bi mnft, vi Thai Am la
+0.310	0.791	0.177	"dm tinh~， lai la sao "kho tien？.
+0.349	0.771	0.346	Thai Am H6a Khoa nhjp cung thiin di chifu cung minh, ihy
+0.313	0.749	0.308	uong: thich gii tien bi mit, cing chu ve lubn co tien xall
+0.354	0.729	0.333	Thai Am H6a Khos rhip cung quan We chifu aung phu the
+0.315	0.704	0.246	a y tuong nguoi phoi ngiu co gifu tin riind
+0.354	0.687	0.336	Thai Am Hoa Khoa nhip cung ti nQ, lh g tuong: In cho cor
+0.308	0.663	0.223	chi tifn xai, ma con chi cing c6 dE dinh
+0.349	0.641	0.346	Thai Am Hoa Ki, Ih y tupng: bait loi vf phii ni, nhip cung tit
+0.308	0.620	0.387	ach, cung phde dirc chi vE binh tit, no mfnh thi chi vE benh kin cia
+0.310	0.596	0.044	phu nu
+0.349	0.576	0.344	Thai Am Hoa Ki nhip cung tai bach, cung difn trach, lah y
+0.308	0.554	0.387	hyng： “kho tin" （tai khe） bi phi hao, phin nhifu chi vE hao tdin mia
+0.308	0.532	0.118	khing git tien duoc.
+0.349	0.508	0.346	Tupng o nguot: me, vo, con git y ta, ho li, nhin vien ve vin
+0.308	0.488	0.172	gido, nhan vien vE nghe thujt
+0.346	0.465	0.346	Tugng o sy vifc bit dfng sin, mi phim, vit dung cia phal
+0.308	0.443	0.051	nu, sota
+0.346	0.421	0.149	Tuong o vit: dau toc, taxi
+0.346	0.401	0.123	Tuong o dat: tiem in.
+0.349	0.377	0.279	Tuong o benh: am thiy hao tn, thin, bing quang
+0.348	0.357	0.118	Mau sle trdng ngoe.
+0.349	0.313	0.108	5.1.9.Tham Lang
+0.349	0.271	0.344	Ngi hanh Gidp mic, tinh thabc thuy, ia sao cua Bac Dau, hoa
+0.308	0.249	0.385	khi lim "dho hoa"， chi vf hoa phic, cing goi lh "tbl tinh （sao tien
+0.308	0.227	0.387	tai）， cin la "tho tinh" （s30 tho） la thin giti nguy. la ngubi hifu ding
+0.308	0.202	0.387	huding ngoai, khong chiu yin tinh,rhifu duc vong, tinhh cuong hung
+0.308	0.184	0.385	di, co munu thim vien, hi no bat thuing, lam vifc gip gip, nihanh
+0.308	0.162	0.159	nheru, nhumng thieu nhian npi.
+0.308	0.120	0.077	TEx CO LIS

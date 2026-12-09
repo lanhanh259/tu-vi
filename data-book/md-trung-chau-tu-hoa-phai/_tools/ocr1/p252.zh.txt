@@ -1,0 +1,33 @@
+0.208	0.920	0.309	5.1. KHAI NIEM CUNG PHI HOA
+0.268	0.873	0.513	Van de cung phi hoa la mot lanh vue thupe trinh 46 cao cAp
+0.208	0.852	0.572	cua Ti Vi Diu st. C6 tht noi "cung phi hoa" la "co chif phan img"
+0.208	0.828	0.572	“co che phong ve"： co nhin cho rang tir hoa ［nam sinh］ la tk hoa tien
+0.204	0.807	0.576	thien, con “cung phi hda" la tr hoa hiu thien. Nhung bat,lujn goi
+0.208	0.787	0.591	the nao thi cing deu la de tien Joi trong vifc giai thich, dieu quan.
+0.201	0.765	0.576	trong la phai hieu cho chinh xic, va c thE img dung mot cach linh
+0.204	0.742	0.576	hoat ma khong xiry ra mau thuin. Xem xet hien tuong cung phi hoa
+0.208	0.720	0.569	c6 the luin doin su da dang hba cia nhan tinh, cing c6 the thaiy
+0.208	0.698	0.572	durgc sur phic top trong mbi mot con ngubi, nhur chm tinh, lf xinh, c6
+0.208	0.675	0.569	chaip, yEu duoi, da tinh, bac tinh va lic "ty nga" mau thoan... Ma
+0.208	0.652	0.569	nhing hien tuong niy thuong thuring cing la yfu t6 quyat dinh tinh
+0.204	0.630	0.572	trang vinh nhuc, suong kh6 trong sv nghiep. vi tinh trang nhieu it.
+0.208	0.610	0.249	thinh suy cia tien cia tai phi.
+0.268	0.587	0.509	Cic sao bay vio chc cung Ia da dinh ra "hinh thai™ nio do cho
+0.204	0.567	0.572	cuoc doi cia mot nguoi. Moi mot ngubi d6i vdi "hinh thai cube doi"
+0.204	0.543	0.572	tuong quan voi minh sf co nhing phan img khdc nhau, vi co phin
+0.204	0.520	0.572	ting khie nhau ma hanh han se khic nhau. Cho nen, muon tinh
+0.208	0.498	0.569	thong Ti Vi Diiu so, thi phai tim hifu dong thai cung phi hoa. Dong
+0.204	0.477	0.572	thdi cung phi hda （ti hoa hau thien） cd hai lool mot la, ldc can cung
+0.204	0.453	0.572	Iam cho sao trong cung tu hoa; hai la, dong thverl se lam cho tam hoa
+0.204	0.432	0.572	hay nhi hoa con lai phi nhap cic cung khic, holc vSin khong xiy ro
+0.208	0.408	0.569	tinh hinh tu hoa, ma ca tir hoa diu phi nihap chc cung khhc, goi
+0.208	0.387	0.160	chung la “phi h6a"，
+0.268	0.342	0.509	Ngubi chua timg doe vi nguyin thc cung vi "tu hoa" va "phi
+0.204	0.320	0.572	hoa"， Rin dau gip phai si cim thiy rat siu xa va kh6 hieu. Thuc ra，
+0.204	0.298	0.572	nhur da noi, co the xem "sr hoa" va "phi hoa" la phan imng hay phan
+0.204	0.275	0.572	xa theo qudn tinh. Vi du, lic bai b6 xong mot menh bin, thay can
+0.204	0.253	0.572	cung Ti khitn cho sao d cung Tuat Hoa Ki. ve thust ngt day goi la
+0.204	0.232	0.572	"cung Ti phi Hoa Ki nhap cung Tuat”"， giad thuet cung Ti 1a cung
+0.204	0.212	0.572	menh, the thi cung Tuat &t phai la cung phu the; gid thitt cung Ti la
+0.204	0.187	0.572	cung quan Ioc, the thi cung Tuat nhit dinh.la cung phic dirc; cac
+0.204	0.167	0.572	hien tuong "phi h6a" nhu vay co thE xem la phin xa theo quin tinh

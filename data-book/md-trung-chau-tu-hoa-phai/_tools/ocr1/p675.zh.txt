@@ -1,0 +1,34 @@
+0.212	0.918	0.554	8.2. CAC YNGHIA CAN CHU Y LUC GIAI MA MENH BAN
+0.275	0.877	0.249	8.2.1. Y nghia cia tinh dieu
+0.271	0.830	0.517	Cic sao trong Tir Vi Dau S6 deu co y nghia va tac dung khic
+0.208	0.808	0.584	nhau, mai mot ca nhin st co do cam thu khsc nhau ve cac sao, sirc
+0.212	0.785	0.576	anh huing cia ching cang se khac nhau. NguyEn nhan tgo ra su
+0.208	0.765	0.580	khsc nhau la do cuc nga hanh va cung vi （Ti, Sini, v.v..）： cho nen
+0.212	0.742	0.576	cing ia Tir Vi thi minh & cung Ti, nhung vi anh hubng cia cuc ngi
+0.212	0.718	0.576	hanh, khien tap tinh co hinu va do cuing nhugc cia Tir Vi co su thay
+0.212	0.698	0.580	doi, sinh ra hinh tuong va ch tinh khac nhau. Tic.la nol, cuc nga
+0.212	0.675	0.580	hanh co anh hubng rat sau doi vGi chc tnuing hop Ti Vi thi menh o
+0.212	0.652	0.580	cung Ti. Co the lam cho sin khiu cude doi cia ngudi niy oding cip
+0.212	0.630	0.580	Ion hay nio; trong qua trinh timg trai, ho co thanh tyu o mic d0
+0.212	0.608	0.576	nao. Ngubi co Tir Vi thd menh d cung Ti se co cuc nga hanh khdc
+0.212	0.587	0.576	nhau nhur: Gidn ha thiy nbi cuc, Phich lich hoa luc cuc, Bich thuong
+0.212	0.563	0.580	tho nga cuc, Tang d6 moc tam cuc, Hai trung kim tir cuc. Cho nin Tir
+0.212	0.543	0.439	Vi se tay theo cuc nga hanh ma dfeu chinh tinh chit.
+0.275	0.518	0.513	Moi mot chinh tinh deu co mo thirc co dinh ve hinh tuong. ca
+0.212	0.498	0.576	tinh, tinh khi vh chudin tdc hanh vi thust ngtr cia Tir Vi D.lu S6 goi
+0.212	0.477	0.576	dhy la "hinh phi". Lhy Tir Vi lam vi du. la ds dinh "hinh phu"； ldc
+0.216	0.453	0.572	no toa cung Ti hay cung Ngo, thi menh vSn sf co tinh chat hodn toan
+0.212	0.432	0.576	khic nhau, nhumng "hinh phd" cia Tir Vi d cung Ti va "hinh phi™
+0.212	0.412	0.576	cia Tir Vib cung Ngo vin giong nhau. "Hinh phd" la mot chuyen，
+0.216	0.387	0.572	nhung xu the cia menh van thi hoin toin khac nhau, d6 la thuc te.
+0.216	0.365	0.513	Cho nen khong the ding "hinh phi de dai bifu cho toan cuc.
+0.271	0.342	0.517	Cic ban dieu biet, thude tinh cia cung Ti la thiy, con cung
+0.216	0.323	0.572	Ngo la hoa: gia du luc tfc dong cia Tir Vi la bang 1, nhu viy, do hoa
+0.212	0.298	0.580	ctia cung Ngo co the "sinh phar" th6 cia Tir Vi, cho nen Tir Vi bcung
+0.216	0.277	0.572	Ngo tat nhien se o6 luc tac dong Ion hon 1 so voi "hinh phu" co ban：
+0.212	0.255	0.576	con lic Tir Vi thd roi vio cung Tithiy, th6 va thiy se giao chicin, tic
+0.212	0.233	0.580	se "khsc tiet Iuc tac dong cua Tir Vi, khitn Iuc tic dong cia Tir Vi
+0.212	0.210	0.309	nho hon 1 so vGi "hinh phi™co ban.
+0.271	0.190	0.517	Lai vi du nhu, Tir Vi tha menh d cung Ngo, menh ban cia
+0.212	0.167	0.576	nguroi nay se c6 Nhat, Nguyet o dat vuong tudng: con Tir Vi thi
+0.494	0.118	0.294	TRUNG CHAU TE VI DAE SO-TU HOA PHAI

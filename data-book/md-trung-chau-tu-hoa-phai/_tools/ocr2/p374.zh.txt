@@ -1,0 +1,34 @@
+0.308	0.919	0.387	chuin ho dinh vi cho chinh minh, va cing La muc tieu de ho doe thic
+0.308	0.899	0.387	bin than. Cho nen ngubi nhur vay rat co tinh thsn trach nhiem, co
+0.308	0.875	0.387	ning iuc ganh vac trong trach; cung menh cua nguol nay o cung
+0.308	0.855	0.387	Than, tat nhien Ia "Vi Khdc, Thien Tuing" thi menh, trong d6, VG
+0.308	0.833	0.387	Khic la chi vE phai trai qua toi luyin moi co dupc thanh tyu, day la
+0.308	0.811	0.387	do Tir Vi o cung quan loc tao ral Bin thin Ti Vi da co tinih chat cua
+0.308	0.793	0.387	Hoa QuyEn, Hoa Quyin o cung quan Ie li nguoi rat nghitm khkc
+0.308	0.771	0.387	voi bin thin, pham chuytn gi cing cha trong hifu suat, cho nen
+0.308	0.749	0.385	ngubi c6 Tir Vi o cung quan lfe con co tinh thin cic cung tin tuy.
+0.308	0.726	0.387	Nhimg difu vira thuit chi lh mitu ta truing hop Tir Vi dfe toa，
+0.308	0.705	0.246	khong co tinh chst cia chc sao khie Lin vbol
+0.346	0.684	0.349	Lai ly TU Vi toa thi cung Ti l cung tai bach lim vi du, day
+0.308	0.660	0.387	lo chu ve co tinh chuyin nghitp va nghe chuyin mon, hay co sol
+0.308	0.638	0.387	truing dic bift con co ham y 'ngwoi trin doi voi nguol dudi，"mdr
+0.308	0.618	0.387	ngubi dsi voi nhifu ngvbf-. Cho nin vE nghe nghitp, ho co the la
+0.308	0.598	0.387	Iim vifc o cap chi quin, hilin luyin vitn cia cic vin dong vien
+0.308	0.574	0.387	chuyen nghitp, thiy cua chc thiy, thiy cia cic chuyin vien vE thoil
+0.308	0.554	0.387	trang, lam dep. y t trubng cia cicy ts.. Trin lay tuong co bin cia
+0.308	0.532	0.387	truimg hop Tir Vi die toa cung thi bach, nhumg Iinh vuc hay phgm
+0.308	0.510	0.387	vi nghe nghitp cia Tir Vi cing co th thuay doi, ting hay gidm, mo
+0.308	0.488	0.387	rong hay thu gon; cic viin dE niy phii xem inh huing cia cic sao
+0.308	0.466	0.387	dong cung. Ngoai ra, truing hop niy tit nhitn Ia “Liem Trinh, Thien
+0.308	0.443	0.385	Phi" thd menh o cung Thin, cin cung quan Ifc at se thaly "Va Khdc
+0.308	0.419	0.387	Thitn Tuong'： gis thiet lic khi the cung quan Ic tang cao, thi bifu
+0.308	0.399	0.387	hitn cia Ti Vi cing se thiy ting manh, nuke ding thi thuyEn
+0.308	0.377	0.044	ding"！
+0.349	0.335	0.154	4.1.5. Tinh tinh cia Tir Vi
+0.349	0.291	0.346	Tiet nay Ia tur lifu thofe mjt nguSn khke trong Bsc phai Tir Vi
+0.308	0.269	0.387	Dau St, so voi nhimg dieu ds thuft d trin vE Tir Vi la dai dong tifu
+0.308	0.247	0.231	di, xin chep ra day dE ban doc tham khio.
+0.349	0.226	0.346	Ti Vi thupc Ki thd, am thd, Ih sao non qug cla Trung Thitn
+0.308	0.204	0.387	（c6 thuyet khic la chinh tinh cia Bke Diu）， hoa khi lam "t6n quy".o
+0.308	0.182	0.387	s6 cai quin turbe lfc, c6 cing ning hoo gili tai &ch, keo dai tuoi tho.
+0.308	0.162	0.177	che hoa su tinh: la chi quan l6c

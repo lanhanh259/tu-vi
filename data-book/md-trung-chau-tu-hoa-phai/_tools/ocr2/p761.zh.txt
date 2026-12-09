@@ -1,0 +1,34 @@
+0.351	0.912	0.310	Cu Mon Hoa Ki dong cung woi Da Lao cung Phic dic
+0.351	0.896	0.341	Cur Mon hia khi Lam "im"， ngwbi c6 Cu Min & cung phic
+0.310	0.872	0.382	Airc thuing thuring chuyin gi cing suy nghi theo huing xau, cir hay）
+0.310	0.852	0.382	tuing tuyng minh la ngubi bi bie hai, trong bung c6 iy khic. Di ho
+0.308	0.830	0.387	di bi cim xic difu khitn, nhumg lpi thitu luc hinh ding, Lic doil
+0.310	0.806	0.385	mat voi tinh trang chis tay. ho se troin vao pihing khoc Ie Sm i, chet
+0.310	0.785	0.385	di song lai, ma khing c6 mit phan img kjcih liet nho; hon nira, mot
+0.308	0.764	0.387	khi doi phuong viy tay c5 g hpi ho mndt Lin noa, phin nhieu ho se
+0.308	0.746	0.387	gid mi dE cho vd bi kich tufp tuc Lip Lai. Nhing niu Cu Mon Hoa Ki
+0.308	0.722	0.387	Iai dong cung voi Dh La, thi phbi cfin thjn dE phing ho dhp trh hoke
+0.308	0.702	0.282	quay lai. ngiim gio thd doan quj qusi bc dikgi ds
+0.349	0.657	0.228	Phi Quin Hoa Quyin o cung phic dic
+0.349	0.636	0.346	Pha Quln voin Ih sao cu6ng bao, cha vE pha hoei roi lam lei
+0.308	0.613	0.387	cli mot: do do nguol co FhA Quln o cung phic dikc, trong cudc dos
+0.308	0.591	0.385	Phin nhifu se co mot Lin ghp phal pha cuc trong doi vE tinh cim，
+0.308	0.571	0.385	Trong Hic sding voi nhau, ho li ngwii hay nsil chu "Chiu heft noi roi
+0.308	0.549	0.387	toi mu6n chia tay！'； nhung tren thuc tE ho se vi doi tuong mh thu
+0.308	0.525	0.385	nho khodng cich den mirc ding thuong. Neu Phs Quin Hba Quyenl
+0.308	0.503	0.385	o cung phdic dirc, sef ting khuynth hudng kich lift aia Phi Quan Ien
+0.308	0.481	0.387	100/100, mndt khi chia tay se khing bao gib Iiin lac, dih chet cing
+0.308	0.460	0.385	khong qua Lai, khong con tinh cim gi dE nbt qui kho di lh qus khc，
+0.308	0.436	0.387	ai ding ai sai khing cin lh vihn dE, vi doi vf ho ngly mai mof quan
+0.308	0.412	0.036	trOng
+0.349	0.370	0.346	6.3.36. Ai lh cao thu chia tay trong tinh yeu? Ai lh tinh ca
+0.308	0.350	0.067	kh6 quen？
+0.349	0.308	0.346	Lic tinh yeu di qun di ai nhanh chong xuat hifn trong tinh
+0.308	0.288	0.387	truing? Ai cir mai nho ngubi yiu ci, phii tin rat nhieu thoi gian nail
+0.308	0.263	0.387	dau moi lanh Ian? Hau het nam nie trong tinh yiu cuong nhiet khong
+0.308	0.242	0.387	phai la khong xust phat tir diy ling, luin mutn di theo ngudi 5jy，
+0.308	0.221	0.387	nhung sau kni giao du mot thoi gian, rat co tihve tinh yeu se bien dieu.
+0.308	0.199	0.387	Neu mot trong hai nguif thay long asi da. bin bi bo roi hitin khi co
+0.308	0.175	0.385	the doi mat thuc trang mot cach tu nihien, co nguui can phai mot thonl
+0.310	0.155	0.382	gian rat dai moi binh phuc, nhung cing co nguoi bude ra khoi tam，
+0.667	0.103	0.023	761

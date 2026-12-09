@@ -1,0 +1,63 @@
+0.133	0.937	0.723	cung nhd nhirg bien thien trong cuoc doi ma duoc ket hop chinh
+0.133	0.916	0.057	thirc.
+0.211	0.892	0.647	Cac tinh chat con lai cua ban cung, va van trinh dai han hay
+0.129	0.870	0.729	Iunu nien, ban doc co the tham khao them d tiet "Thien Bong, Cu
+0.136	0.849	0.072	Mon".
+0.142	0.810	0.076	TAT ACH
+0.281	0.809	0.023	TI
+0.322	0.812	0.082	TXTBACH
+0.450	0.809	0.037	NGO
+0.503	0.810	0.060	TNG
+0.630	0.809	0.037	MUI
+0.686	0.812	0.074	PHU TRE
+0.801	0.810	0.047	THAN
+0.142	0.796	0.121	Thien Tudnghinh
+0.324	0.796	0.121	Thien Luong midu
+0.509	0.798	0.107	Liem Trinh mitu
+0.324	0.786	0.058	Loc Tbn
+0.509	0.786	0.097	Tblu sit vemg
+0.142	0.749	0.076	THIEN DI
+0.257	0.749	0.043	THIN
+0.686	0.748	0.086	HUYNH DE
+0.811	0.748	0.041	DAU
+0.142	0.734	0.119	Cr M6n hinh （Ki）
+0.141	0.688	0.087	CIAO H
+0.265	0.686	0.041	MAO
+0.686	0.685	0.055	MENH
+0.803	0.687	0.047	TUAT
+0.142	0.672	0.087	Tir Vi vwomx
+0.686	0.672	0.164	Thien Dbng binh （Quytn）
+0.142	0.659	0.111	Tham Lang binh
+0.140	0.623	0.090	SUNGHIEP
+0.267	0.623	0.037	DAN
+0.324	0.624	0.101	DIEN TRACH！
+0.450	0.625	0.039	si
+0.505	0.624	0.086	PHUC DUC
+0.677	0.624	0.089	PHUMAU
+0.813	0.623	0.031	HOI
+0.142	0.610	0.146	ThiEn Ca wrmg （Ldc）
+0.324	0.611	0.105	Thien Phi mieu
+0.505	0.609	0.111	Thhi Duong hdm
+0.686	0.610	0.093	Vo Khdc bimh
+0.142	0.599	0.142	Thki Am mhdn （Khoa）
+0.686	0.597	0.101	Phh Quln binh
+0.466	0.553	0.062	H.63
+0.207	0.510	0.480	- Thien Ding dfc tpa b hai cung Ti hoac Hoi
+0.209	0.488	0.647	Thien D6ng doc toa d hai cung Ti hoc Hoi, ddil cung at la
+0.131	0.464	0.723	Thifn Luong. Cho nen tinh chat co ban hurong dong vti "Thien Dong，
+0.133	0.442	0.158	Thien Luong”.
+0.209	0.422	0.647	Thien Dong rat wa b cung Hoi, ke den la cung Ti co tha lam
+0.133	0.397	0.721	cho mfnh tao mot dbi dugc hubng thu nhieu. Nhung neu khong co
+0.133	0.374	0.721	sao phu ta cat den hoi chieu, lei khong gip sao l6c, co kha nang su
+0.131	0.352	0.723	nghiep se binh thuong, thu nhap trung binh, nhung lai la ngubixem
+0.131	0.330	0.723	trong hubng thu, tifn bac khong di de chi cho viec hubng lac, d vao
+0.133	0.306	0.719	thuan canh thi con dugc, mot khi gip nghich canh, co the trd thanh
+0.133	0.285	0.686	ngudi buong xubi theo dinh menh, anh huong su nghiep mot doi.
+0.209	0.264	0.645	Cho nen "Thien D6ng, Thien Luong"d6ng cung, do tam li
+0.131	0.241	0.721	huong thu khong manh bang ngudi Thien D6ng d6c toa d hai cung
+0.131	0.218	0.721	Ti hoac Hoi, nhd vay cing it sac thai xa cach nguoi than, luru lac
+0.131	0.195	0.700	phong dang hon ngudi Thien Ding dfc toa d hai cung Ti hoac Hoi.
+0.209	0.173	0.643	Thien Dong dfc toa d ban cung, khong sq gip sat tinh. Ca
+0.131	0.153	0.721	nhan nbi： "Phic tinh doc toa, ghp sat tinh trai lai se tot hon"， la noi
+0.133	0.108	0.232	KHAM THIEN GIAM BI CAP
+0.801	0.104	0.041	285

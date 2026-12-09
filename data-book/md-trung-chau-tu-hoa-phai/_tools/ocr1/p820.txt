@@ -1,0 +1,63 @@
+0.230	0.922	0.201	6.4.2. Cung huynh đệ tự hóa.
+0.230	0.903	0.197	6.4.3. Cung phu thê tự hóa...
+0.230	0.885	0.182	0.9.4. Cung tu nu tự h0a....
+0.230	0.868	0.193	6.4.5. Cung tài bạch tự hóa..
+0.751	0.868	0.033	.514
+0.230	0.852	0.186	6.4.6. Cung tật ách tự hóa..
+0.755	0.853	0.026	521
+0.230	0.835	0.190	6.4.7. Cung thiên đi tự hóa.
+0.230	0.818	0.182	6.4.8. Cung nô bộc tự hóa
+0.230	0.800	0.197	6.4.9. Cung quan lộc tự hóa.
+0.755	0.800	0.026	542
+0.227	0.782	0.212	6.4. 10. Cung điển trạch tự hỏa)
+0.751	0.782	0.030	.549
+0.230	0.767	0.208	6.4.11. Cung phúc đúc tự hóa.
+0.751	0.767	0.033	555
+0.230	0.748	0.201	6.4.12. Cung phụ mẫu tự hóa
+0.751	0.748	0.033	.562
+0.219	0.732	0.100	CHƯƠNG 7:
+0.216	0.713	0.398	KHÁN THẾN MN PHÍ CNG HI ƯNG.....
+0.747	0.713	0.033	-572
+0.219	0.698	0.316	7.I. KHÁI NIỆM TỨ HOA PHI TINH.........
+0.227	0.682	0.279	7.I.I. Từ tượng trong Khẩm Thiên môn.
+0.230	0.663	0.275	7.1.2. Tượng cơ bản của từ hóa phi tinh.
+0.230	0.647	0.178	7.2.3. Luận về hóa tượng.
+0.230	0.628	0.372	7.2.4. Khái niện tượng và số trọng phị cung hóa tượng
+0.219	0.613	0.476	7.2. KHÁI NIỆM KỊ NHẬP VÀ XUẤT, LỘC NHẬP VÀ XUẢT ....
+0.227	0.593	0.234	7.2.1. Phân biệt "nhập" và "xuất"
+0.230	0.580	0.301	7.2.2. Sự khác biệt giữa "Lộc Kị xuít nhộp".
+0.230	0.560	0.301	7.2.3. Vân đề "xuất nhập" của cung thiên di.
+0.219	0.543	0.390	7.3. PHẦN TÍCH Ý NGHĨA CỦA TÔ HỢP TỪ HÓA:
+0.227	0.527	0.323	7.3.1. Ý tượng của các tộ hợp tử hóa cùng loại.
+0.230	0.507	0.331	7.3.2: Y tượng của các tố hợp song hóa khác looi
+0.751	0.508	0.026	594
+0.219	0.492	0.472	7.4. QUAN HỆ CỦA TỪ HỖA (NĂM SINHỊ VỚI CÁC CUNG ......
+0.740	0.492	0.037	..597
+0.230	0.473	0.468	7.4.1. Từ hóa (năm sinh) nhập cung mệnh hoặc cung lục thên ...........
+0.743	0.473	0.033	.597
+0.230	0.457	0.454	7.A.2. Mệnh cách của tứ hóa (năm sinh) ở cung tam bợp hội chiế..-.
+0.743	0.455	0.033	-597
+0.230	0.440	0.387	7.A.3. Quan hệ giữa từ hóa tiền thiên và từ hóa hậu thiên.
+0.747	0.438	0.030	,598
+0.216	0.420	0.420	7.5. SỰ BIÊN HÓA CỦA TINH DIỆU LÚC HÀNH HÒA.
+0.219	0.409	0.558	7.6. QUAN HỆ GIỮA TỪ HÓA (NĂM SINH| VÀ LẠI NHẪN CNG...606
+0.219	0.387	0.357	7.7. QUAN HỆ GIỮA HÓA KỊ VÀ MỆNH VẬN.
+0.747	0.385	0.030	611
+0.219	0.368	0.242	7.8. LUẬN VỀ CUNG PHI HÓA.
+0.747	0.367	0.030	616
+0.234	0.352	0.219	7.8.I. Ý tượng của cung phi hón
+0.234	0.333	0.431	7.8.2. Hiện tượng cung phi hóa nhập cung sộp tứ hóa (năm sinh]
+0.223	0.318	0.442	7.9. TỪ HÓA HẬU THIÊN NHẬP CUNG VÀ XUNG CUNG..
+0.230	0.300	0.401	7.9.1. Hiện tượng phi hóa ở cung tam họp mệnh, tài, quan...
+0.230	0.282	0.316	7.9.2. Hiện tượng phi hóa ở các cung lục thần.
+0.234	0.267	0.283	7.9.3. Cung nó bộc phi hóa và xung cung.
+0.740	0.273	0.041	e888b0eee:
+0.230	0.247	0.297	7.9.4. Cung phúc đức phi hóa và xung cung
+0.230	0.232	0.294	7.9.5. Cung tài bạch phi hóa và xung cung .
+0.234	0.213	0.294	7.9.6. Cung quan lộc phi hóa và xung cung.
+0.234	0.198	0.260	7.10. LUẬN VỀ CUNG TỰ HÓA ......
+0.234	0.180	0.186	7.10.1. Khải niệm tự hóa ....
+0.230	0.162	0.271	7.10.2. Đặc điêm của hiện tượng tự hóa.
+0.223	0.147	0.446	7.11. QUAN HỆ GIỮA TỬ HÓA (NĂM SINH| VÀ TỰ HÓA...
+0.230	0.128	0.361	7.J1.I. Hiện tượng từ hóa [năm sinh] lại gặp tự hóa...
+0.747	0.130	0.030	.636

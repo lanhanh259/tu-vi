@@ -1,0 +1,28 @@
+0.385	0.907	0.051	"紅
+0.474	0.907	0.074	∞E器
+0.667	0.785	0.026	TUAT
+0.482	0.657	0.031	H28
+0.344	0.614	0.349	Hoa Loc Inim sinil cia ong X la o "ngi cung". Hoa Ki ［nim
+0.305	0.591	0.387	sinh］ cing o “ngi cung" （oung phdc dir）， vE li lufn, co the doin
+0.305	0.571	0.387	dinh cube doi c6 thanh tu lh nho ban thin nb luc. Noi mot cach
+0.305	0.549	0.387	khic， "duc vong"cia Ong X bat luin c6 doan chinh hay khing, mol
+0.305	0.524	0.387	minu cfiu cia ong dfu thu duoc kit quh tot cing vi Thio nhoing mal
+0.305	0.503	0.387	khong c6 thue chat, cho nin cing phu chlm chit be ngoli cia.dng.
+0.305	0.481	0.387	rat ra ding Ia "ong Iimn”.（Neu H6a Ki lh nhip "tha cung"， thi nhing
+0.305	0.460	0.387	ciu hinh dung nher "chi sdi ndi nhat thoi" ， v.w. moi img trin ngubtl
+0.305	0.436	0.387	menh taol Ciing cing mjt Ii, Nic mft co gii diin tudi thinh nien co
+0.303	0.416	0.390	the ket hon, thi Thii Duong la tugng tnung cho -chi re'， vife co te
+0.303	0.394	0.390	hoa hay khong o trong cung no toa lac, se co rit nhifu vin dE dE dio
+0.303	0.370	0.100	sdu nghien ciruf）
+0.344	0.348	0.349	Minh bin cia 6ng X Ia Cu Min toa minh & cung Ngo, cung
+0.303	0.328	0.390	quan Jic i Tuit, trong cung o6 Thii Duong Hba Lic tpa thd, con
+0.305	0.305	0.387	cung phu the thi co Thii Am Hics Khoa, Nhit va Nguyit toa cung
+0.305	0.285	0.387	deu mat sdng. Thai Duong lh chi quan Ifc Igi khing die vi mgt sur
+0.305	0.263	0.382	thuc khsc th Nhit, Nguyit chis na nhip cung Thiin La Dia Ving
+0.305	0.242	0.385	thiy Thai Am Hoa Khoa, cin Thai Duong H6a Lic. Lic ong Tran
+0.303	0.221	0.390	Thiy Bitn con chura thinh nitn， "Nhat. Nguyet la bifu trung cia
+0.303	0.197	0.390	cha me. "Nhat, Nguyet" mat sing cho nen doi voi ong Trian Thiy
+0.305	0.177	0.385	Bitn, cha me tro Iuc khing nhieu, khong cung cip di nguon tal
+0.305	0.157	0.385	chinh cho ing. Nhung trong cung thiy Nhit Nguyft H6a Khoa val
+0.303	0.113	0.079	THIEN COLIIAN
+0.664	0.106	0.023	395

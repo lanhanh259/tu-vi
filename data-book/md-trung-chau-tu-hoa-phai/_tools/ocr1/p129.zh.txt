@@ -1,0 +1,34 @@
+0.216	0.918	0.572	khong chuyan tam hoc hanh, nhung menh tgo van Jay sur thanh tyu
+0.216	0.898	0.572	cia ban be Jam niem vinh dw: trong nghie nghitp, minh tao co co hoi
+0.216	0.875	0.572	dugc trbi uu dai, co duoc moi quan he giao tE dic biet （hay durgc bac
+0.216	0.853	0.320	truong bds） quan tam chifu c6, de bat.
+0.275	0.832	0.513	Durbi day xin tom tht cac y turong co ban cia truong hop H6a
+0.216	0.810	0.323	Loc Inim sinh］ o cung n6 boc nhur sau：
+0.275	0.788	0.513	（1） Hoa Loc co ham nghia la "nhieu"， vi viy truong hop cung
+0.216	0.767	0.572	no bac c6 Hoa Loc la chi ve menh tao co ban be qua lai nhieu, bin
+0.216	0.743	0.572	thAin menh tgo cing thich giao du ban be. Noi mot cach khic, ch tinh
+0.216	0.720	0.123	huong ngoai.
+0.271	0.698	0.517	（2） Vi Hoa Loc d cung no bbc, nen su bay t6 tinh caim, ki vong
+0.219	0.677	0.569	fitu xiy ra d cung no bGc. Ve tinh cim, bin thin menh tgo doi xir kha
+0.216	0.657	0.572	tot voi ben be, cang se don phuong cho ring ban be se doi xir tot
+0.215	0.635	0.149	giong nhu minh.
+0.268	0.608	0.520	（3） Hba Lac d cuns. no bec, lh menh tgo sE mang ki vong
+0.219	0.588	0.565	mfng tudng cia minh ki thhc & ban be, vi hi vong ho tro gidp. NEu
+0.219	0.567	0.565	cung no boc phi hoa co loi, thi menh too se co duoc mbi quan he dhc
+0.216	0.543	0.372	biet gop quy nhan, ho si ning di menh tao.
+0.275	0.522	0.513	（4） Vi Hoa Loc khdc voi H6a Khoa, Hoa Loc chi ve tinh cam，
+0.219	0.498	0.569	va lien quan din tftn bac, vat chlt: cho nen ban be ddi voi menh tgo.
+0.216	0.477	0.572	neu mudin ra tay tro gicip, tat oe co thurc chait, cho kitong phai chi ing
+0.216	0.458	0.171	ho ve mit tinh thin.
+0.275	0.433	0.513	（5） NEu so sanh voi menh tao, Hoa Loc d cung no boc Ia ban
+0.216	0.410	0.572	be da tinh hon, c tinh nguoi hon menh tao. Nguoc lai, ban thin
+0.216	0.388	0.572	menh tao khong gioi bifu dat sy nhiet tinh, hosc ngon tir khong dat
+0.223	0.367	0.454	i. nhumng doi voi ban be cang thuimg am thim tro giip.
+0.271	0.343	0.513	（6） Hoa Loc d cung no boc chi vt ban be da tinh, nhimng
+0.216	0.322	0.569	ngubi menh tao giao du thien ning cam tinh hon li tinh: hom nira，
+0.216	0.298	0.569	phin nhitu la ngubi co tinh cam, nhumg khong chi ve co su chin
+0.216	0.278	0.569	tinh gitia ban be, mna phai xem cung n6 boc phi hoa thi nao moi dinh
+0.216	0.168	0.093	se tifu tan.
+0.271	0.145	0.517	（8） Tinh cim cia H6a Loc khong phan biet doi tuong, cho nen
+0.216	0.098	0.033	130
+0.491	0.102	0.297	TRUNG CHAL TUYVI DAUISO-TI HOA PHAI

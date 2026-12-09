@@ -1,0 +1,34 @@
+0.305	0.919	0.390	chinh tinh, thi tinh luan chuyen cia dja 6e se hoi lon, va so bat ding
+0.305	0.899	0.390	sin nay phan nhifu la can ho, nha nho; d5ng thbi cing ngam bio
+0.305	0.877	0.390	ban se lien tuc hodn doi bat ding sin. Do d6 nguii c6 menh ban kieu
+0.308	0.859	0.387	niy. c6 co hbi rat ion tro thinh nhi dsu tur xuat slc cimng co thE la
+0.305	0.833	0.390	"ong chi lin' trong gibi cho thut nha, cang oo kha nang thanh nha
+0.305	0.811	0.192	kinh doanh dja 6e chuyin nghitp！|
+0.346	0.769	0.236	Cung difn trach c6 Hoa Lic, H6a Quyfn：
+0.346	0.746	0.349	Lurc thc ddng cia Hoe LAc va Hos Quyin deu dsi bifu cho
+0.308	0.726	0.387	"thinh nhifu" va "nhifu bith ding'. Nhit la lc cung difn trach xuatl
+0.305	0.704	0.390	hien Hoa Lc, lh chi ve bin thin minh tao co thi Nic i nho cha me, rit
+0.305	0.684	0.390	co thE sau khi sinh ra menh tao ds khih cho cha me no luc phiin dhiu
+0.305	0.663	0.392	ma co thanh twwu, c6 thE hitn lh nguoi gihu co doi tha hal: con H6a
+0.305	0.640	0.390	Quyin lh y tuong van dung bit ding sanv trong tinh trang nay phin
+0.308	0.618	0.387	On Lh van dung bit doog sin Lim cho bit ding sin ting gih tri. Nhung
+0.308	0.598	0.390	out kE Ia Hoa LAk hay Hoa Quyfn, chi cin lh sao hini hoa thufe Joei
+0.305	0.576	0.390	bitn ding va o dat mitiu, vuong, thi deu chi ve co nhitu bit ding stn
+0.305	0.554	0.390	rit gis tri d5ng thoi bat ding sin se co hitn tuyng bitih ding thay doil
+0.305	0.532	0.390	khd Iin. Ngubi c minh cich niy co the xep vao gioi nha dsu tur loal
+0.305	0.510	0.390	nhd sang trong, khing ro tay thi thdt. moe khi ra tay thi nha phai that
+0.305	0.492	0.231	sang trong moi lot vio tim nhdm cia bol
+0.349	0.448	0.205	Cung difn trach co Lee Tin toa thir
+0.346	0.424	0.351	Lc Ton co y tuong: bbo ve. ho ve. Lic cung dien trach cia
+0.305	0.404	0.392	ban c6 Loe Ton h6 ve. d6 lh cha ve ngbi nha cia ban chinh la hai
+0.308	0.380	0.390	cing trinh gi6 bio cia ban, va clng la thanh Iiy kien c6 cia ban, cho
+0.305	0.360	0.392	nen nguyen tic chi dao t5i cao cia ban vE cich qudn li tien bac la git
+0.308	0.337	0.390	bat ding sin: do d6 nguit nay thuing thuing co the tich iiy dugc
+0.305	0.315	0.390	bit ding sin mot khi di c6 bat ding sin, cing rat it khi chuyen
+0.305	0.293	0.390	nhuong. nhikeu Lim la cho thue, tuytt d5i khing bao git bin he gis.
+0.305	0.271	0.390	Tuy nguti nay khning Lam niha dsu tir dja 6e, nhumng co kha nang ho
+0.305	0.249	0.154	co so bat ding san kha Ion.
+0.333	0.207	0.213	6.1.16. Xem dau te lof lo the nho：
+0.346	0.163	0.349	Kham thien mon, chis 12 cung thinh sau cung duong va sau
+0.305	0.120	0.077	THIEN CO LEAN
+0.667	0.113	0.023	635

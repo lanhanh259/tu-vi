@@ -1,0 +1,36 @@
+0.212	0.920	0.502	khong chi y ho cing kho, vi d6 la tac dung cia Hoa Quyin！
+0.271	0.877	0.335	（3） Phu luc va j tugng cia Hba Quyin：
+0.271	0.855	0.513	Hoa Quytn chi ve duc vong chitm hiru manh, phat huy
+0.216	0.835	0.572	duoe tai nang, bieu hifn ning Juc, ua n.im quyin, tinh cd chip, theo
+0.216	0.810	0.071	乡 minh.
+0.271	0.788	0.517	Neu muon kiem tien thuan loi, hose sang lap co nghigp lam
+0.216	0.765	0.572	ong chi, thi cung menh hay cung than cin phai cing lic thay Hoa
+0.216	0.745	0.572	Loc va Hoa Quyin. Neu chi co Hoa Quyien, thi chi ve vang bit ngoai
+0.216	0.722	0.576	ma thoi: neu chi co Hoa Khoa thi chi gip quy nhan tuong tro, kiem
+0.216	0.698	0.576	tien kind nihe nhing: cin phai gip Hon Loe va Hon Quyin moi.co tha
+0.216	0.678	0.253	song lip co nghitp thuan lgi.|
+0.279	0.655	0.502	Sao Hoa Quyin nhap cung menh, tinh doc lip. kieu ngzo, c
+0.223	0.635	0.558	ha kitn, xir su than trong, thich nim quyin, ua quin thic ngud
+0.216	0.610	0.572	nhi, ma khong thich bi quin thic, phim chuyen gi caing mu6n dich
+0.216	0.592	0.283	than 1im, cho nen vft vi bin ron.
+0.271	0.568	0.520	Sao Hoa Quyin nhap cung tai bach, chi ve ndm titn, co duc
+0.216	0.545	0.212	vong cao dbi voi tai pho.
+0.271	0.522	0.520	Sao Hoa Quyin nhap cung quan Ioc, co duc vong cao dsi voi
+0.216	0.500	0.576	su nghiep guyitn luc, bitu hifn cdia ban than d& duoe ing ho, nhumg
+0.212	0.478	0.580	cang chi vi vit vi, ngubi co chire vi d& Ien chic vi cao hon, co hoi
+0.216	0.455	0.164	thing tiin kha l6m.
+0.271	0.433	0.520	Sao Hon Quyin nhap cung Juc than, chi ve thich ra oai.
+0.216	0.412	0.320	phich 10i, da dung chgm voi luc than.
+0.268	0.390	0.524	Sao Hoa Quyin nhgp cung phu the, nguoi phoi ngiu kha chu
+0.212	0.368	0.164	quan, co nang luc.
+0.268	0.345	0.524	Sao Hoa Quyin nhap cung tir na, nhieu con chi, nhitu dao
+0.212	0.325	0.212	hoa, tinh duc kha manh.
+0.264	0.303	0.528	Sao Hoa Quyin nhap cung thien di, thich di do di day, duos
+0.212	0.280	0.175	ngubi ta xem trong.
+0.271	0.258	0.520	Sao Hoa Quytn nhap cung phic duc, chi ve lang phi, huong
+0.216	0.235	0.182	thw, ua tao su chiy.
+0.271	0.215	0.520	Sao Hon Quyin & cung tft ich, chi v't vitvi, d& noi gisn, tro
+0.216	0.193	0.126	mit rit nhanh.
+0.268	0.168	0.524	Sao Hoa Quyin nhap cung huynh df, anh em ua can thiep
+0.216	0.150	0.242	vio cube sbng cia minh tao.
+0.216	0.105	0.156	KHAM THIEN BI NGHI

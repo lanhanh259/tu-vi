@@ -1,0 +1,35 @@
+0.216	0.920	0.569	menh tao, menh tao can phai trai qua mot Tan chiu anh huong xiiu，
+0.219	0.898	0.569	moi co the tim ra huing di moi. Hon nira, co thf sau khi ket hon
+0.219	0.873	0.413	menh tao se thanh nguoi lam chu ca mot gia dinh.，
+0.275	0.853	0.513	（11） NEu ban than menh tao khong sang subt, hoic tam l
+0.216	0.830	0.572	chura dupc truong thanh, cung phu the co Hoa Ki se khien menh tao
+0.216	0.808	0.569	co khuynh hudng mu6n nguoi phoi ngau chiu dung chc moi hoa sp
+0.216	0.787	0.572	din, cang c6 the menh tao se mang moi dieu khong nhu y o ben
+0.216	0.765	0.572	ngoai trit Jen ngubi phai nghu, khien cho cufe sting hon nhan mit di
+0.216	0.740	0.230	huong vi ngot ngio cua no.
+0.271	0.722	0.513	（12） Cung phu the la cung vi gino dich cia cung phic dirc，
+0.216	0.698	0.569	truong hop Hoa Ki 0 cung phu the, la chi ve binh thuong menh tao
+0.216	0.675	0.569	c nhang thi hieu, hing tha khong dugc Janh manh, rit co the se
+0.216	0.653	0.569	Iing phi qua nhieu thol gian （nhu subit dem khong ngi de vui choi），
+0.216	0.632	0.569	hoke teu xai gus nhftu tien bec, c6 lic khong co thbi gian dE nghi
+0.216	0.612	0.546	ngoi. DE bi tinh trang vui choi thai qus ma mat het g chi phiin dsu.
+0.275	0.567	0.509	Theo T Hoa phai, chc cung con c6 hifn tuong phi hon. Lic
+0.219	0.545	0.565	thhy tir hoa phi nhap thi cung nay se roi vho tinh hubing khong Gn
+0.216	0.518	0.569	dinh, dt se trhl qua mot phen bitn dong thay doi mol dugc quin
+0.216	0.498	0.569	binh. Mi qud trinh phi hoa tiic Ia, menh tgo se trhi qua nhimng tinh
+0.216	0.477	0.569	huGng thi phi. Tham chi lac tur hoa vh tur hoa dong thoi ton tai, sel
+0.216	0.453	0.569	lam cho cung niy chain dong kich liet, thoi diem dmg nghiem bien
+0.216	0.433	0.569	aong thay doi la phin thd vi nhat cia Tir Vi Dlu S6; nhung, bat luin
+0.216	0.410	0.569	bien dong thay doi the nho, rbt cufe su vit cing c difm cuoi cing
+0.216	0.385	0.569	cta no, tic la quay tro ve t6 hop sao d cung vi ban Ciu. Vivay. du
+0.216	0.365	0.569	cung phu the co Hoa Ki, vin se co mot ngubil phdil ngiu nhu viy
+0.216	0.343	0.572	xuat hifn trong cuic doi cia menh tao, mai cho dtn thoi difm xay ra
+0.216	0.320	0.167	bitn dong thay doi！
+0.275	0.280	0.331	4.5.4. H6a Ki Inim sinh］ o cung tir nir
+0.275	0.233	0.509	Cung tir nir trong Tir Vi Diu S6, ngogi tnir y nghia co bin la
+0.216	0.212	0.569	dai bieiu cho con cai ctia menh tao, ding thoi con Ia cung vi thien di
+0.216	0.192	0.569	cia cung dien trach, dai bieu cho trong tam va ki vong cia gia dinh.
+0.216	0.167	0.572	Ngoai ra, do cung tie nir con la cung vi chi ve caich tieu xai, hop tac
+0.216	0.145	0.572	cua menh tao, tong hop cac y nghia dE lusn doan thil cung tir ni
+0.216	0.102	0.156	KHAM THIEN BINGHIE
+0.747	0.093	0.033	225

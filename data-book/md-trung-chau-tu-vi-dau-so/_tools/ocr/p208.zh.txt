@@ -1,0 +1,35 @@
+0.823	0.945	0.037	—
+0.127	0.931	0.698	cam, de bi dj ong mun, v.v...Nhung neu co cac sao sat, hinh:wm
+0.125	0.912	0.705	dern thi van cin cha , trith giy ba hoa, tranh chip, va da mir ien
+0.127	0.890	0.185	phai phbu thua.
+0.201	0.845	0.296	• "Liem Trinh, Phs Quim"
+0.207	0.820	0.628	“Liem Trinh, Pha Qodr^ dng d6 d hat coung Mio hoae Da
+0.125	0.796	0.717	tam phurong tike chinh co cac sao meni me hoi hop, vi vay chu s
+0.127	0.774	0.715	khang gite t8 nghiep, cing khing dopr dha me de cho, tay traing:im
+0.127	0.750	0.129	nen, trkgp.
+0.207	0.727	0.639	VE phuong dien tih cich, noi mil ide ts awong nghi, kien
+0.127	0.705	0.719	nhaan, co lrc xung kich, sury ngti boi coong ich va o Hong chinh nghia
+0.123	0.634	0.692	song yen on, mot doi ni khai sing wp metp mi Loe hoe Lao boc.
+0.207	0.613	0.647	Do tinh chat cia cic sao dhi wf bis Seslyy d,vi i
+0.125	0.589	0.733	khong nen kinh doarh lam an, neu khang, dE dlng stl miny rring，
+0.125	0.565	0.731	nui no, khong giir mot nghe,ma con co the vi l tobng t aa, da
+0.129	0.544	0.733	den dau co mao hiem ma that bai. Tuy La nhan wien Lan toalt ng
+0.129	0.520	0.733	thuong thurong lai daoc ong chi cho dam nhiem cong tic of tltt
+0.127	0.498	0.739	khai sang. Neu khang co cong vic mang tinh khai sang, thi cing d
+0.129	0.474	0.737	durgc phai Lam Lanh dao bo mon, cimg chi ve kiem nhieu chic w
+0.127	0.451	0.331	khac nhau, cho nian rat vatva.
+0.207	0.428	0.657	NEa trong cung merh co dt cac sao dio hoa tu tp, tld
+0.127	0.403	0.733	thanh cht quan mot sd' nguati ksc gioi, hotie tinth chat cia nge
+0.125	0.379	0.446	nghitp co lien quan den nguoi khic gion.
+0.207	0.357	0.653	Nhung bat kE the nao, pham Liera Trinh, Fha Qun tpa t
+0.125	0.334	0.737	cung menh, Lic be ae dA bi nan tai berh tah, neu cung phu mhu s
+0.127	0.310	0.733	sat tinh, tfrod Hic be khdng co duyin voi dha me, din khi ra din l
+0.123	0.285	0.740	viec phai trai qua nhitu bitn dong thay dit, gian nan nguy hifa, di
+0.127	0.261	0.735	mnod thant too. V vay, noi ve plurong din huabng thu, tibh hp oa
+0.127	0.240	0.384	bin cung ching chi ve phic trach.
+0.203	0.214	0.657	"LRemn Trinh, Fhe Quin"toa thi cung merh rak u Lan
+0.125	0.191	0.738	Trinh Ha Lok, hodlc co LAc T8en hai hop, chai vE va va nthumg v
+0.125	0.167	0.735	Phb quf.CAp Vin Xusong Vin Khbe thi od tha bita hitm so to
+0.125	0.143	0.737	Tehttp du thant nha, ma cin gilm thifu rrke bo, sip ik o
+0.125	0.122	0.130	dubng dbi
+0.129	0.076	0.245	IRAM Tut Cune I CAP

@@ -1,0 +1,34 @@
+0.188	0.931	0.694	Thai Am dee toa, Hoa Khoa o hai cun& Tihokx Hton.co Dals
+0.110	0.906	0.769	dong do hoac hai Kinh Duong, Da La: doi nhau voh Thien Co. oung
+0.106	0.881	0.776	Son Bop la 'Thal Duong, Thien Luong" va mugn "Thien Deing. Cv
+0.110	0.853	0.362	Mon'"，ma Cur Mon Hba Quyen.
+0.190	0.837	0.689	So sanh hai cung, i cung Ti khang bang o cung Hei Hia
+0.106	0.810	0.776	Khoa chihor cai thien khuyat diem lic lac him 6 oung Hoo thl eoae
+0.110	0.786	0.771	theo nganh nghe chuyen vE kE hoach, vach kE sach thiet kE. phan
+0.110	0.762	0.771	nhieu deu co bieu hien tot; cing thich hop voi ke hoach tai vu. co he
+0.111	0.733	0.140	thanh danh.
+0.193	0.714	0.689	Nhumg Thai Am a hai cung nay deu de xay ra dau khd w
+0.113	0.688	0.768	tinh, nhat la ni menh Thai Am thi menh o cung Ti, thuong thuing
+0.111	0.664	0.515	nai dau kha trong long su6t doi se kho quen.
+0.193	0.642	0.686	0 luru nien hoic dai han ma gap rinh he nay, d cung Hoi thi
+0.111	0.614	0.563	co lpi ich thyc te, d cung Ti thi chi durgc hu danh.
+0.193	0.567	0.444	31. THAI DUONG （can Gifp Hoa Ki）
+0.193	0.519	0.684	Lic Thai Durong va Thai Am Hoa Ki deu co bitu hien toh hal
+0.111	0.492	0.764	cac moi quan he nhan te. Thai Duomg chi vE ngubi than phai nam
+0.110	0.469	0.418	Thai Am chi vE ngubi than phai nir.
+0.193	0.444	0.682	0 mot phuong difn khac, do Thai Duong chi vE quy. Thh
+0.113	0.419	0.764	Am chi ve phi. Cho nen Thai Duong Hba Ki se gay anh hubmg din
+0.111	0.394	0.766	dia vi. Vidu nhu bat hoa vti thurpng cap, bi thupng cip de ep. Thal
+0.113	0.372	0.762	Am Hoa Ki thi anh hurong den tai loc. Vidu nhurvili hon vo ma iim
+0.111	0.350	0.148	that tien cia.
+0.193	0.321	0.680	VE phurong ditn t8n hai quan he nhan te, bieu hien cu tk boo
+0.111	0.298	0.762	86m li biet, bi benh ma mat, thi phi, a6 ki, canh tranh khdrg linth
+0.110	0.274	0.581	manh, hai ben cong kich In rhau, kien tung V. v..
+0.191	0.251	0.682	VE phurong dien su nghitep. bifu hifn cu thE l lo Ling s
+0.111	0.233	0.132	tranh chap.
+0.190	0.200	0.679	Thai Duong d oung Lac ham rat ngai Hoa Ki lic mieu M
+0.110	0.178	0.759	th tot hon. Lay bat Lod vE cha de lam v dw. mifu noromg thi co tdb
+0.108	0.155	0.761	sitnh li, Lac hamn thil cd th& la tt biet. hotc co hai ho （vi cha mhl we
+0.109	0.140	0.146	chding khkc）.
+0.191	0.108	0.676	Do Thai Duong chi vf quy, cho nen hic Hda Ki con de w
+0.110	0.070	0.247	KCHLAM THIN GLM M CAP

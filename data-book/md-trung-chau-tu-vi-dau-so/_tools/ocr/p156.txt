@@ -1,0 +1,35 @@
+0.195	0.936	0.398	Tứ Vi nghi Ngọ mạt, độc kị cư la cương
+0.195	0.913	0.446	Thiên Cơ hi đào hoa, Sứu vị nhân mộ đường
+0.195	0.889	0.495	Thái Dương hi thư cung, Tuất Hợi Tỉ thất quang
+0.197	0.867	0.454	Vũ Khúc nghi giới Mộ, Tị cung tắc bất lương
+0.195	0.843	0.517	Thiên Đồng Tị Hợi cát, Ngọ hãm Sửu Mùi thương.
+0.195	0.818	0.509	Liêm Trinh hi trung Dẫn, đào hoa hủ hiêm phương
+0.195	0.795	0.501	Thiên Phú vô hãm địa, Mão Tị Thân bình thường.
+0.195	0.772	0.466	Nguyệt hi Hợi Tí Sửu, Mão Thìn Tị vô quang.
+0.195	0.748	0.548	Tham Lang nghi nhân Mộ, Thân Dần lẹc hãm phương.
+0.195	0.724	0.483	Cự Môn hi kim mộc, Thìn Tuất vi hung thường,
+0.195	0.699	0.530	Thiên Tướng đa miếu địa, duy hiểm Mão Dậu phòng.
+0.197	0.677	0.524	Thiên Lương diệc đa miếu, Tị Thân Hợi hàm thương.
+0.195	0.654	0.458	Thất Sát hiêm Tị Hợi, dư cung giai cát tường.
+0.197	0.630	0.448	Phá Quân kị Mão Dậu, tôi hi Tí Ngọ phương.
+0.197	0.606	0.489	Xương Khúc hi kim cục, hãm vu hóa viêm hương.
+0.197	0.583	0.450	Hóa Linh tự nghi hoa, thuỷ cục kiến tai ương.
+0.197	0.560	0.452	Kinh Dương hi tứ Mộ, tứ trọng khi bất dương
+0.197	0.537	0.419	Đà La diệc nghi Mộ, tứ mạnh tắc vô lương
+0.197	0.514	0.431	Hóa Lộc kị tử trọng, hi cư Dân Thân đường
+0.197	0.490	0.476	Hón Quyền nghi Sửu Tuất, duy kị tứ sát hương
+0.197	0.467	0.501	Hóa Khoa hi Thân Sửu, Kiếp Không đại bất tường.
+0.197	0.443	0.437	Hóa Kị hi Tí Sửu, hoa cục thiêm tai thương.
+0.197	0.420	0.501	Hình Diêu nghi thuý hoa, Sửu Mùi vi Mộ đường.
+0.197	0.397	0.491	Loan Hỉ Sửu Tuất Hại, hựu hỉ toạ đông phương.
+0.197	0.372	0.433	Chư tinh tri hi kị, đoán toán tự tinh tường.
+0.197	0.326	0.312	Các sao ở cung viên hi kị ca
+0.197	0.302	0.441	Từ Vi nên ở Ngọ Mùi, chi kị ở La Võng.
+0.195	0.278	0.520	Thiên Cơ ưa đào hoa, Sửu Mùi nhập cung Mộ.
+0.195	0.253	0.544	Thái Dương ưa cung sách, Tuất Hợi Tí mất sáng.
+0.197	0.230	0.528	Vũ Khúc nên miếu Mộ, cung Tị thì không lành.
+0.197	0.205	0.567	Thiên Đồng Tị Hợi cát, Ngọ hăm, Sưu Mùi thương
+0.197	0.181	0.544	Liêm Trinh ưa cung Dần, chi ngại cung đào hoa.
+0.197	0.158	0.600	Thiên Phú không hãm địa, Mão Tị Thân bình thường.
+0.197	0.133	0.522	Nguyệt ưa Hợi Tí Sửu, Mão Thìn Tị mất sáng.
+0.197	0.108	0.575	Tham Lang nên nhập Mộ, Thân Dẫn cung lạc hăm.

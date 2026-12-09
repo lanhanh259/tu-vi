@@ -1,0 +1,36 @@
+0.275	0.920	0.178	Tóm lại, Hóa Quyền:
+0.275	0.898	0.509	- Nói về người là: giỏi giang tài hoa, phách lối, thích ra oai,
+0.216	0.878	0.572	tranh chấp, rất chủ quan, ưa nắm quyền, ưa tranh luận, tranh biện,
+0.216	0.853	0.572	tranh chấp, can dự, can thiệp, không chịu ở yên, trọng sĩ diện, hấp
+0.216	0.832	0.572	tấp nóng vội, nghĩ là làm liên, có xung lực, làm theo chủ trương của
+0.216	0.808	0.572	mình, tự phụ, không ưa bị người khác chi huy, điều khiến hay quản
+0.216	0.788	0.528	thúc, tinh thăn phản kháng khá mạnh, có tinh thăn trách nhiệm.
+0.275	0.767	0.513	- Nói về việc (sự tinh) là: có lực xung kích, sáng lập cơ nghiệp
+0.216	0.745	0.572	, vất vả, tài hoa, tài cán, gây ra thương tổn, động tác, khẳng định phải
+0.216	0.722	0.171	làm cho bằng được.
+0.271	0.702	0.517	- Nói về vật là: chủ vẽ lớn, hay thay đối, thuộc về phương
+0.216	0.678	0.119	điện vật chất.
+0.271	0.655	0.275	- Nói về số lượng là: tăng thêm.
+0.275	0.613	0.123	(3) Hóa Khoa:
+0.271	0.588	0.517	Là sự nỗi tiếp kéo dài mọi nhân duyên trong vũ trụ vạn hữu;
+0.216	0.568	0.572	khác với Hóa Lộc, Hóa Lộc là chủ về triến vọng mới, còn Hóa Khoa
+0.216	0.543	0.572	chủ về sự quay lại của cái cũ. "Lộc, Khoa" là tượng của vũ trụ khi
+0.216	0.522	0.572	hóa, tượng trung cho sự sinh sôi không ngừng. Vì vậy, đặc trưng của
+0.216	0.500	0.572	Khoa là người quen biết cũ, nhỏ quá khứ (bao gồm người, sự việc,
+0.216	0.478	0.572	vật, cảnh), lặp lại, lần thứ hai.... truy cứu chuyện cũ tức là nhỏ
+0.216	0.455	0.572	nhung. không buông bỏ được phiên não trong lòng, và có tâm sự
+0.216	0.435	0.572	thăm kín khó thổ lộ. Cho nên nói về người, là tinh cảm rất nhỏ
+0.216	0.410	0.572	chuyện trong quá khứ, cũng tượng trung cho người che chở hoặc
+0.216	0.388	0.572	phúc ấm của người. Luận về vật, ngoại trừ đại biểu cho công việc, tri
+0.216	0.368	0.569	tuệ lập kế hoạch, hoặc hành vi kiếm tiên, còn chủ về tính thích đồ cố.
+0.216	0.345	0.572	di tích văn vật... nói cách khác là, đặc biệt yêu thích đồ có. Luận về
+0.216	0.323	0.572	sự việc, có khuynh hướng về trí tuệ, văn bút, tài hoa, thích hộc thức,
+0.216	0.302	0.572	chuyên môn, nghiên cứu, tốt nhất là thói quen "ôn cố tri tân", tức là
+0.216	0.280	0.290	bản năng học lại cái cũ đế đột phá.
+0.271	0.258	0.178	Tôm lại, Hóa Khoa:
+0.275	0.237	0.509	- Nói vẽ người là: quý nhân, văn nhã, điêm tĩnh, phong độ.
+0.219	0.212	0.565	trọng sĩ diện, không tính toán so bì, hòa đồng vui vẻ, không gấp gáp
+0.219	0.190	0.197	cũng không chậm chạp.
+0.275	0.172	0.509	- Nói về việc (sự tình) là: ổn định, trợ lí, công tác kế hoạch,
+0.216	0.148	0.572	hành động có tính kế hoạch, tích lũy, cất giữ, học thuật, lí luận, trí
+0.491	0.105	0.294	TRUNG CHÂU TT VỊ ĐẤU CỔ - TẾ HÒA PHẢI

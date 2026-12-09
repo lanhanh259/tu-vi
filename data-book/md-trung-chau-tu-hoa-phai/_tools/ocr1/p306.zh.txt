@@ -1,0 +1,35 @@
+0.212	0.918	0.580	hoic tu hoa hay khong, deu co y tuong: khong tiet che ve phuong
+0.212	0.897	0.576	dien tien bac, sic khbe cing co van de, luic vui choi khong tife tien
+0.212	0.873	0.580	voi ban be. NEu cung thien di phi Hoa Ki nhap.cung tir ni, la co dao
+0.212	0.852	0.576	hoa d bin ngoai, vi cung tir nir la cung vi tai bach cia cung phu mau，
+0.212	0.828	0.580	dao hoa tu top tat phai lien quan den tien bac, hon nira, menh tgo
+0.212	0.807	0.387	khong tir choi doi hoi ve rai vat cia doi tugng：
+0.271	0.765	0.286	5.4.5.Tuin Hoin Ki （KjLai Ki）
+0.271	0.720	0.517	Hai cung A, B la bai cung Iuc than nio do trong menh ban，
+0.212	0.698	0.576	goi lia cung Iuc than tic la: cung minh, cung huynh de, cung phu the，
+0.212	0.677	0.576	cung tir na, cung no boc, cung phy milu. Ntiu cung A phi Hoa Ki
+0.212	0.652	0.580	nhip cung B, dong thoi cung B cing phi Hoa Ki nhip cung A, glia
+0.212	0.632	0.580	ching voi nhau la hinh thai mot di mot din, Hoa Ki den va Hon Ki
+0.216	0.608	0.576	di, ture la "Tuian Hoin Ki™. gica hai cung co mdl quan he doi dai binh
+0.216	0.585	0.576	ding, co tinh den thi co nghia di, Sn ofn phan minh, co dirc bao dirc.
+0.219	0.563	0.569	：6 thi bho tha. Cih du cung A lh cung menh, con cung B Ih cung no
+0.216	0.542	0.572	boc, nefiu menh tao doi xir tot voi ban be, dong sur hode thudc cip, thi
+0.212	0.520	0.580	ho tat nhien se quan tam menh tao, tro giip menh tao; neu menh tao
+0.212	0.498	0.580	d0i xir kho khan voi ho, ching quan tam gi dei ho, thi lic menh tao
+0.212	0.475	0.387	gip kho khin, nhat dinh ho cang ching Ii tdi.
+0.275	0.453	0.517	Niu cung menh phi Hon Ki nhap cung phu the, dong thoi
+0.216	0.432	0.576	cung phu the cang phi Hoa Ki nhip cung menh, la menh tao va
+0.212	0.410	0.580	ngvol phoi ngiu quan tam Jan mhau, dsi dail co tinh co nghin; mgt
+0.212	0.387	0.580	khic, ntu menh tao doi xir voi nguoi phoi ngau khong t6t, thi ngudi
+0.216	0.365	0.420	phai ngiu cang khong so gi ma phai nhuong nhin.
+0.275	0.345	0.513	Tuin Hoin Ki la vin de doi dai voi nhau, la viin de tinh
+0.216	0.322	0.576	nghia, la vin de cong binh, xir li khong thoa dang se tao thanh thi phi
+0.271	0.278	0.520	Xem ve cong viec Iam thi lay cung quan loc lam chi, cung vi
+0.212	0.257	0.580	phu miu cia cung guan loc la thurong cip， "the" cia ta la o cung
+0.212	0.235	0.576	quan l6c， "dung" la d cung phu mau. Neu cung no boe phi Hoa Ki
+0.212	0.212	0.580	nhip cung tam hop cia ban menh thi xay ra tinh hinh uy hitp; nhap
+0.216	0.188	0.572	cung tai bach hay cung quan Loe cin dai vin la chi ve thuomg caip
+0.216	0.167	0.576	khong nang do; nhap cung menh cia dai vin la thurgng cip y lai, doi
+0.212	0.145	0.576	hoi, nhung khong co y de bat, ma sau lung con de ep: xung cung tam
+0.212	0.098	0.156	KHAM TIIIEN I NGI
+0.755	0.092	0.030	307

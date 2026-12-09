@@ -1,0 +1,35 @@
+0.354	0.916	0.346	Cung quan Ifx, cung minh, cung thi bach la tam phuong cia
+0.313	0.897	0.274	cung quan lic; tam phuong la "dung' ， ha~ding.
+0.354	0.875	0.346	Cung vi "khi so cia cung quan Ifc la cung tai bach: cung
+0.310	0.854	0.279	quan Ic cing la cung vi "khi so cis cung minh
+0.354	0.833	0.346	Mubi hai cung chia ra bin cung va dsi cung, cung quan I6c la
+0.313	0.810	0.387	ban cung, thil cung phu the lh dsi cung 'guan phur hop Lai thanh
+0.313	0.790	0.279	thai cpc, tuythn "quan phu" la tuytn "cing danh.
+0.354	0.747	0.221	2.9.2. Huyin oghia cia cuag quan Ifs
+0.354	0.702	0.349	Cung quan Ioc c th doin ra EQ chi huadng vi tham vong
+0.313	0.678	0.390	trong su nghitp: cing co th luin doln cong vife hitn dang Lam co
+0.313	0.658	0.387	thich hop hay khbng, ning Iue co duoc phit huy hay khong, hay la
+0.313	0.635	0.390	bi kifm che, cin co thE biet dugs che tinh hufing nhu co that nghitp
+0.313	0.611	0.390	hodc phom phap hay khong Trucx ten ching ta hay xemn tnuong
+0.313	0.591	0.390	hop cung quan lfe c6 Vin Khic Vin Xaong, EQ trong nghe nghitp
+0.313	0.569	0.082	co cao khing？
+0.354	0.549	0.349	Trong Ti Vi Diu S5, Vin Xuong va Vin Khdic la hai sao le
+0.313	0.525	0.390	nhac. Vin Xurong Lh nho khoa cir mnd thanih danh, Lh xuat thin tiz tang
+0.313	0.503	0.387	IGp tri thirs, theo hoc truing chinh quy md thanh tli, cong.vike
+0.313	0.481	0.390	chuyin mon lh hec thujt thitn vE phuong din li lujn, con ham
+0.313	0.461	0.387	duong phong thai vin nhi; Vin Khdc lh cing danh khong theo con
+0.313	0.418	0.387	hudng c6 ki nlng dic bift. phit tritn vE phuong dien nghe thugt
+0.313	0.397	0.385	nhur nghe thust bifu dien, bifu dien nhgc khi, sing tfc tifu thuyet
+0.313	0.372	0.115	nhoc si, hoa si, v.v-
+0.354	0.350	0.346	Truing hop Van Xuomg Vin Khic & cung quan lic, se khien
+0.313	0.332	0.390	chc sao khac trong cung bi nhu hoa, con co the lam hoa hoin xung
+0.315	0.310	0.387	Iue bao phit cia hung tinh, Lamn ting EQ trong nghe nghitp, va ting
+0.315	0.290	0.385	chm tinh vi tinh nhu hoa, tuong d5i giim bot kifu xung d0ng ao
+0.313	0.266	0.387	ngot Ching phoi hop voi chc sao khic trong cung quan lfc mh phat
+0.313	0.244	0.182	huy cac tinh chat nhu duti day：
+0.351	0.224	0.349	•Nang VE lf thuyet, hoe thusit, tinh nhu, camn tinh, cing kha
+0.313	0.200	0.387	tuin thi ditn churong quy che va guy pham cia cing ti, gidm bot
+0.313	0.180	0.390	tinh choing doi via tur duy bat min, ting themn tinh hop quin va Ei
+0.313	0.160	0.028	tinh.
+0.308	0.113	0.085	：THIEN CO LEAN
+0.674	0.108	0.021	275

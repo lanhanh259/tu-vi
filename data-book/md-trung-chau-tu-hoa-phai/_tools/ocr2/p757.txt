@@ -1,0 +1,35 @@
+0.349	0.919	0.141	Hóa Lộc ở cung phu thê:
+0.349	0.897	0.344	Giống như người sinh ra vì tinh yêu. Dù sự nghiệp, công việc.
+0.308	0.875	0.385	gia cảnh đêu ở trong cảnh mưa gió vit và, nhưng tông chi của cuộc
+0.308	0.854	0.385	đời họ là tim một người bạn đời xứng đáng, được yêu và cũng rất
+0.305	0.832	0.387	yêu họ. Phong cách làm việc và thái độ xử sự trong tình cảm hoàn
+0.308	0.811	0.387	toàn khác nhau, cho nên họ là người đa tỉnh. Câu "anh yêu em" là
+0.308	0.790	0.385	xuất phát từ lòng chân thành, cầu người yêu của họ đáp lại "em yêu)
+0.308	0.768	0.387	anh" cũng không đáng nghi. Nhưng điều đáng lo lầng là đôi tình
+0.305	0.746	0.387	nhân này, thậm chí là cặp vọ chông này, sẽ có đỗi tượng khác đề nói
+0.305	0.724	0.126	lại câu "anh yêu em"!
+0.349	0.680	0.344	Cung mệnh vô chính điệu (không có Vẫn Xương. Vẫn Khúc,
+0.308	0.660	0.105	Tả Phụ, Hữu Bật:
+0.349	0.638	0.346	Chủ kiến của bản thân là chịu ảnh hướng của hoàn cảnh bên
+0.305	0.616	0.387	ngoài, cho nên có lúc rất ôn hòa, thuẫn tính đáng yêu, nhưng có lúc
+0.305	0.594	0.387	ngoan cỡ bướng bình không thể chịu nối, đây là đại biểu điễn hình
+0.308	0.572	0.385	của trường hợp "gân mực thì đen, gân đèn thì sáng". Tình yêu của
+0.308	0.551	0.385	mệnh cách này thường thường có thể ở trong tinh huỗng "tôi mà
+0.308	0.529	0.382	bám chặt người ấy thì người ấy sẽ không thêm ngó ngàng đến tôi,
+0.308	0.507	0.385	còn tôi không bảm chặt người ấy thì người Sy lại ôm cứng lây tôi".
+0.308	0.485	0.385	Cho nên câu nói "anh yêu em" nhất định là thật, nhưng phải tìm
+0.305	0.463	0.341	hiếu xem nó xuất phát từ "tôi" hay "không phải tôi" mà thôi!
+0.346	0.421	0.218	Cung mệnh có Văn Xương Vin Khúc
+0.346	0.399	0.346	Mệnh tạo là người có tư duy tế nhị, mẫn cảm với văn nghệ.
+0.308	0.377	0.385	dịu dàng tinh tế, tình cảm đa đoan giống như nước chảy mây bay, vì
+0.308	0.355	0.385	đa tình hay thay đôi, nên người khác rất khó "nắm giữ" được họ
+0.305	0.335	0.387	hoàn toàn. Do mệnh tạo là người rất ái ki mà còn đa tinh, vi vậy cảm
+0.308	0.313	0.385	xúc, tình cảm càng điều khiến hành vi của họ, cho nên được liệt vào
+0.305	0.290	0.387	báng danh sách người "trong ngoài bất nhất". Câu nói "anh yêu em")
+0.308	0.268	0.385	là kế "thả con tép bắt con tôm" của họ, vì mong muốn sẽ được nghe
+0.305	0.246	0.226	trăm ngàn câu "em yêu anh" ngot ngào!
+0.346	0.202	0.213	Từ Vi ở thủ mệnh cung Tí hoặc Ngọ:
+0.346	0.180	0.346	Đây là người rất nặng tính hoài nghi và rất thích cảm giác
+0.305	0.158	0.387	hưởng thụ; họ có tinh thần cạnh tranh kịch liệt và không chịu thua ai.
+0.308	0.116	0.077	THIÊN CƠ LUẬN
+0.667	0.109	0.021	757

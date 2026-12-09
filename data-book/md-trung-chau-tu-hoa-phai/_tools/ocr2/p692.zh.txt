@@ -1,0 +1,34 @@
+0.349	0.919	0.303	Cung menh co sao Hoa Ki, cung phu the co Loc Tom：
+0.349	0.899	0.346	Cung minh c6 Hoa Ki. Ih ngubi xir su kha c5 chaip, mot khi
+0.308	0.875	0.387	ro: vao tinih yiu thu khong thay doi, moi thu deu cho nguii yiu mi
+0.308	0.855	0.387	khing tinh todn. NEu cung phu the Lyi co Lie Ton, ngubi niy sil
+0.308	0.833	0.387	musn dic chitim "mjt nia kis"， ai cing khing dupc dung vao; de
+0.308	0.811	0.387	bude chat trai tim cia nguoi yeu, chuyin gi ho cing Lam, vi ngubi
+0.305	0.791	0.282	yeu ma ho tin tam tin luc, khing oin khing hin
+0.349	0.747	0.218	Din ong cung phu the co Hoa Quyen：
+0.349	0.726	0.346	Tuy cini ngi gip phii trong tinh chm thuimg thuing khdng
+0.305	0.704	0.387	phai Ia mot doi mft, nhung c6 the ho lh thanh vitn cia hoi sg vo.
+0.305	0.684	0.387	Dimg thay ho co khi th oai phong trong nghe nghitp ma ISm tuong.
+0.305	0.663	0.387	tnrde mit vo hobe tinh nhin Lai rat dn hoa, hitn Linh nhur con mbo，
+0.308	0.638	0.387	Di khong gki noi W duing mit, nhung ho rat sn trong "mdt nira
+0.349	0.572	0.179	Phu ni cung menh co Cu Mom：
+0.346	0.551	0.346	Dic tinh cia nguii Cu Min tha menh Ia tm tinh khong coil
+0.305	0.529	0.387	mo, thuing nhin doi o goe do tieu cuc, hoi qud tu tin va khing tin
+0.305	0.505	0.390	nhiem ai, nfng tinh hodi nghi, cing ning tim i phong ve, nhung
+0.305	0.483	0.387	nang luc phin tich va strc tuing tuong khd phong phi. Duong nhien
+0.305	0.461	0.387	ho la nguii phu ni kii triim tinh va ving ving: nhumg trong tinh
+0.305	0.439	0.387	cim lai de mat di ning luc phin dokn vdin co, thm thin bin loan, cho
+0.305	0.416	0.387	nin thuing bi mat difm trin con duing tinh duyen hon nhin. Tuy
+0.305	0.394	0.387	ho xir li moi vifc rat sing subt, nhung Iai vung vE trong chuyen tinh
+0.305	0.372	0.387	cim. Mit khi menh tpo ghp tinh yeu, cing giing nhu bing gis dang
+0.308	0.352	0.385	oi tan chay. kho mna dimg lai C6 the noi tinh yeu la "tir huyer" cua
+0.305	0.328	0.387	hol Gid thiet Cu Min Hoa Ki con cung phu the co Thai Am Hoa Lic.
+0.305	0.306	0.387	ngvoi phu na nay co the subt cuo doi khat vong mot tinh yeu
+0.305	0.286	0.387	khing dat tGi dugc. Di ho co yeu thi cing chi dupc mft giai dogn
+0.305	0.264	0.387	ngin, hon nihiin khing phai l thir ho co the nim gitt duoc, chi mang
+0.305	0.242	0.156	Lai thurong cam va buSn bal
+0.349	0.199	0.200	Thien Ding Hoa Loc o cung menk
+0.349	0.178	0.344	Di thaty H6a Loc, Thien Ding thi menh won di kh6 qua khbi
+0.308	0.157	0.385	ii tinh. Ho la ngubi diu dang, da tinh lyi gihu cam xic; vE ch tinh, hoi
+0.305	0.109	0.023	692
+0.495	0.116	0.192	TRING CHAUTI MDAESO.TUHOAPHA

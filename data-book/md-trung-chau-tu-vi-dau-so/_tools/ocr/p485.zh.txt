@@ -1,0 +1,37 @@
+0.203	0.934	0.659	Theo Vuong Dinh Chi, tong co ca noi "sao khong"， co ngudi
+0.127	0.912	0.736	cho la Thien Khong, Tuan Khong. Tiet Khong: nhumg tren thuc re
+0.127	0.890	0.472	khong phai vay, ma la Dia Khong. Dia Kiep.
+0.203	0.866	0.657	C6 nhan cho rang "Dia Khong la than Khong Vong, thd than
+0.127	0.844	0.736	menh thi lam viec troi sut, thanh bai da doan”（地空乃空亡之神，
+0.127	0.820	0.736	守身命，作事进退，成敗多端 Din Khong nai khong zong chi thin, thil thin
+0.127	0.796	0.735	menh, tac set tien thoai, thanh bai da doan）；"Dia Kiep la than Kiep Sat，
+0.127	0.776	0.730	thi than menh thi lam viec cuong loan, khong theo chinh dao"
+0.125	0.754	0.739	（地劫乃劫杀之神，守身命，作事疏狂，不行正道 Din Kisp nai kisp sit chi
+0.125	0.730	0.739	thair, thii thin menh, tac su so cuong, bit hanh chinh do）. Day la cha ki
+0.125	0.708	0.185	cia cach cucnay.
+0.201	0.684	0.662	Vuong Einh Chi cho rang. goi la "lam vifc troi sut"， "lam vifc
+0.125	0.661	0.739	cuong loan"， doi voi nguoi ngay nay gpi la "co ca tinh". Nhimg nguoi
+0.125	0.637	0.737	c6' chap tuc xura ma gip dam tre ngay nay chumg difn rain ren vbi ve
+0.125	0.614	0.737	milt co y lam ra ve lanh ling, thi se cho ching la"cubng loan"， nhumng
+0.125	0.592	0.737	thyc ra day chi la thoi trang phuong tay. Bat dau tir thoi "hippy"， den
+0.125	0.568	0.735	nay thanh phong trao "hit hop"， thuc ra chi la xu the phat trien cua xa
+0.125	0.545	0.563	hoi, khong tha lay do dluaun doan la sut doi bat loi：
+0.199	0.522	0.663	Nguoc lai, nhifu nguoi "lam vifc cuong loan"' gip dugc co
+0.125	0.498	0.737	hoi, ding mot cai tro thanh sieu sao ca nhac, nho vao giong ca dac
+0.125	0.475	0.187	bift ma noi tieng：
+0.199	0.453	0.664	C6 nhan thi khong phai vay, ngudi "'c6 tinh cach" phan nhieu
+0.125	0.429	0.737	ain dat chon son lam, the la suot doi "thanh nhan co doc". Vi vay co
+0.125	0.405	0.604	nhan luan doan vE hai sao Khong Kiep van co cho ding.
+0.197	0.359	0.370	- Thien Lurong cing Nguyet cach
+0.201	0.338	0.664	Cach cuc "Thien Luong cing Nguyft " tic la hai sao "Thien
+0.127	0.314	0.740	Lurong, Thai Am" thi menh ma roi vao ham dia （Xem hinh 144, 145）.
+0.127	0.290	0.107	C6 ca noi：
+0.203	0.265	0.181	月梁落陷最堪伤，
+0.203	0.241	0.183	必定飘篷在外乡，
+0.203	0.219	0.182	喝舞酣歌终日醉，
+0.205	0.195	0.179	风流荡尽祖田庄.
+0.201	0.172	0.115	Phien am：
+0.201	0.149	0.409	Ngwyft Luong lac ham toi kham thuong，
+0.203	0.125	0.373	Tat dinh phieu bong tgi ngoai hieong，
+0.475	0.087	0.390	TRUNG CHAU TU VI BAU SO -TAM HOP PHAI
+0.129	0.076	0.037	48

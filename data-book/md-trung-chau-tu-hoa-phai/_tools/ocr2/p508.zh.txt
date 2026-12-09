@@ -1,0 +1,36 @@
+0.308	0.914	0.390	Tiet Knong, Bing Tift Khing）. Thitn Khing Dia Khing mbi logi so
+0.308	0.896	0.156	deu co tinh chat khse nhau.
+0.351	0.852	0.118	4.21.1. Tuin Khong
+0.349	0.808	0.346	Cin goi la Tuin Trung Khing Vong 句中实立， thufe Trung
+0.308	0.786	0.387	Thien Sat 天中為，lic & cung duomng ha “Khing" （khong c6 gi）. con lic
+0.308	0.764	0.156	ocung am la “Vong"（mait）.
+0.346	0.742	0.349	dong o vitri tring trong mit tuin nhu ds thuit o irin. Nhumg
+0.308	0.722	0.387	Tuin Khong lh cain ci dia chi cia nim sinh d tim ra cung vi doi img
+0.308	0.700	0.387	trong menh bin, xin nho can duong thi ding chi duong hole can im
+0.308	0.678	0.387	thi ding chi im La "Chinh Khing'. can duong ding chi im hofe can
+0.308	0.657	0.387	am thi ding chi duong ih "Bing Khdng". "Chinh Khong"c6 thc
+0.308	0.635	0.387	dung manh mh con 16 ra ro ring: con "Bing Khing" thi co thc dung
+0.305	0.613	0.251	yeu ma con in kin, khi ciin thiet moi l6 ro ra
+0.346	0.591	0.349	Tuin Khong o vi trl cubi cing cia mot tufin trong Luc thap
+0.308	0.569	0.385	Gidp Ti, la chuin bi cho mdt tuin moi noi tfp.C6 nhin cho raing
+0.308	0.549	0.385	Tufn Khong Ia o goe chft, lh Linh vue thin bi kh6 lurong. C6 thuyet
+0.308	0.525	0.385	cho rang Tuin Khdng c6 sirc manh Lim dio nguoc tinh chat von co
+0.305	0.503	0.387	cia chc sao khdc trong cung （thuyet ndy ph6 biln o Vift Nam tnabe
+0.305	0.481	0.387	day）： nguyin do co thuyEt ndy co l lien quan den bin chat cia Tuin
+0.305	0.461	0.097	Khong, nhu saur
+0.346	0.438	0.346	Ve phuong ditn tinh cach, Nic Tufn Khong c6 the dung tich
+0.308	0.418	0.385	cvc, Ih chi vE tiim tinh khoing dat, ring lupng phim chuyen gi
+0.305	0.394	0.385	caing thich thuin theo hoin canh. co xu huong huing thu vE phuong
+0.305	0.375	0.385	difn tinh thin, co tuf cin vi dl niy sinih himg tha doi voi thust sa，
+0.305	0.354	0.387	huyEn hoc, ton gibo. NEu ding cung voi Vin Khic, thi trwe giac cang
+0.308	0.332	0.385	ting manh. Lic Tuin Khing c6 the dung tieu auc, thi cha vE xa roi
+0.305	0.308	0.385	hien trang, khing hop thuc iE. so huing mo ming, theo gi6 may ma
+0.305	0.288	0.385	troil, Ian man khong co muc dict, phieu difu mit mo, c6 lic rat dal
+0.305	0.268	0.387	nghi, hay lo lhng, ura phirc tap hoa viin dE, tu tuing loan ding, mong
+0.308	0.244	0.382	Iung khong ro ring, khing co y chi phiin dsiu theiu tinh thiin canh
+0.305	0.222	0.385	tranh. Tom Iai doi nguoi thitu tich arc, yfu mem, khing thuc te, that
+0.305	0.200	0.346	bai, huyin bi, tieu cuc, khing theo duoi nhing gi c6 thurc chit.
+0.344	0.180	0.346	Tong hop nhimg tinh chat trin cia Tuin Khong, c6 the phat
+0.305	0.162	0.382	gidic, ngoli j thire theo dusi su huing thu vE tinh thin, moi chuyin
+0.305	0.114	0.021	5位R
+0.492	0.116	0.195	IRINGCHALITL NIDAE SO-TL HOA PHAI

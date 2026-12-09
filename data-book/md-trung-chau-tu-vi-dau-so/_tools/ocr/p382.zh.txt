@@ -1,0 +1,37 @@
+0.133	0.937	0.721	ta cat hoi chieu, thi chu vE co the doi dien voi hien thuc, co hanh
+0.133	0.914	0.721	dong thiet thuc, tinh cach khoan dung, don hau, thang than, chan
+0.133	0.892	0.409	thanh,co doi song tinh than sung man.
+0.211	0.869	0.645	Neu Thien Tuong thi cung phic dirc ma gap sat tinh hoi
+0.133	0.848	0.721	hop, van khong du vimg vang thiet thuc, khien khong dat dugc muc
+0.133	0.825	0.181	tieu cua li tuong.
+0.209	0.783	0.189	（12） Thien Lurong
+0.209	0.759	0.645	Thien Luong la sao sang quy, thanh cao, nen khi thu cung
+0.133	0.738	0.721	phic dirc, thong thurong deu chi ve co sinh hoat tinh thain thien ning
+0.133	0.715	0.723	vE vat chat, nhumg lai co tur turong thoat tuc, day la dieu ma nguoi
+0.133	0.693	0.298	binh thurong kho hieu durgc.
+0.209	0.671	0.645	Thien Luong cung phic durc, nhap mitu, chu va "lac thien
+0.133	0.650	0.723	tri menh"， bung da khoang dat, ua ban suong, it hanh dong, di co
+0.133	0.625	0.661	hanh dong thi cung chi dugc mot lat, khong chiu bon ba vat va.
+0.211	0.602	0.645	Neu Thien Lurong lac ham,tinh chat bien thanh ua lan lira,ue
+0.133	0.580	0.721	oai, dan den lo vifc, hoac bi hieu lam la bac darh si phong Iuu trang
+0.131	0.558	0.476	gi6, thuc ra la nguoi c6 tu hurong tam thurong.
+0.209	0.535	0.643	Thien Luong nhap mieu, tuy tinh chu quan manh, nhumg lam
+0.133	0.514	0.723	vifc co nguyen tac. Neu lac ham, thi nguyen tac co the bien thanh co
+0.131	0.491	0.062	chap.
+0.207	0.468	0.643	Thien Luong o hai cung Ti hoac Hoi, long da nghi cuc ning.
+0.131	0.447	0.721	nhieu lo toan nghi ngoi. de tra thanh ngudi thieu vimg vang. Neu
+0.131	0.424	0.721	hoi sat tinh, nhat la gip Kinh Duong, Ba La, thi chi vE ngubi tinh
+0.131	0.402	0.057	toan.
+0.209	0.378	0.643	Neu Thien Luong co Thien Co dong do, ma Thien Co Hoa Ki，
+0.129	0.357	0.723	la chi vE tam thain khong yen, bu6n phien, de roi vao tinh canh boi
+0.131	0.334	0.719	roi kho xir. Neu lai gip Da La dong do, cuoc dai ty chubic buon
+0.131	0.311	0.719	phien. Neu co Kinh Duong, Hoa Tinh, Linh Tinh dong do hoic hoi
+0.131	0.289	0.719	chieu, thi nhieu thi phi bat hoa, tranh chap. Day deu do tinh co chap
+0.131	0.267	0.146	va thien kien.
+0.207	0.244	0.641	Thien Luong co Thai Duong dong do. gap Ta Phu, Hiru Bit，
+0.131	0.222	0.719	Thien Khoi, Thien Viet, An Quang, Thien Quy, Dai Phu, Phong Cao，
+0.131	0.201	0.717	Thien Vu hoi chieu, mdi chi ve cao thuong, de lurgmg co the git
+0.131	0.178	0.717	vimg nguyen tac, ma con co long giup ngubi, khong nhieu lo nghi va
+0.131	0.155	0.370	nghi ngo, nen tinh than trong sang.
+0.131	0.109	0.232	KHAM THIEN GIAM BI CAP
+0.799	0.105	0.041	385

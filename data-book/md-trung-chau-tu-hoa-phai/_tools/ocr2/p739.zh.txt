@@ -1,0 +1,33 @@
+0.305	0.918	0.390	sap xtp cho minh tao cic phinong thie khac nhau de trinh nhimg
+0.305	0.894	0.390	doi tuong khnong hop cach nay. Cho nin ngubri c cach cuc logi nay
+0.308	0.874	0.387	cho vi ds qus tu6i thich hop kEt hon mh ning ling, vi "Nguyet Lso"
+0.305	0.852	0.382	nhat dinh se an bai on thba cho ngubi co logi ket cau menh ban nay.
+0.346	0.808	0.246	Hoa Tinh va Linh Tinh gap cung phu the：
+0.349	0.788	0.346	La dupc nguil phoi ngau "phi tro, che cho". Neu ban la
+0.308	0.769	0.387	"ngubi phoi nghu" cia mlu ngwoi niy, t5e nhat lh nen chuin bi tam
+0.305	0.744	0.390	litra no cho kitp truoe: neu khing. sou khi ket hon ban se thuing
+0.305	0.722	0.390	phai phin nan. Con netu ban co chch auc niy, thi phai nhd di xr ist
+0.308	0.702	0.387	va tran quy "mot nira kia' cia bon, vi con duing hon nhin c thel
+0.308	0.680	0.387	aiy chong gal, doi vi ngwot phoi ngiu cia ban co Ie hon rhin ll
+0.308	0.658	0.387	mot thdr dly "trdn tno"1 NEu hal vo ching dfu thudc menh cach ket
+0.305	0.638	0.390	hon mudn, thm irf cia hai ngubl dfu di chin chdn, thi con duong
+0.305	0.616	0.151	hon nhin se thudn loi hon
+0.346	0.572	0.203	Thien Luong toa thi cung phu the：
+0.346	0.551	0.349	La ngubi sding hit quanh, bi thin Ai Tinh Ling quen: co the
+0.305	0.529	0.390	ket hon mudn, khong hon nhin, hole doi tuong hon phoi lh ngubi
+0.305	0.505	0.390	nguyin the, co quy ci, thurs dung thift Ling man Neu trong cung
+0.305	0.483	0.390	phu the co Vin Xuong Vin Khdic, Thitn Ditu, hode Thitn Luong
+0.305	0.463	0.390	Hoa Lic, lh dupe thin Ai Tinh chi y, nhumg thubng thuing con
+0.305	0.441	0.390	duing tinh cim se gip nhifu sdng gi6 trbc tro, co the sau khi ket hon
+0.305	0.419	0.279	se tihubng thiy hitn tuong "rsi logn, khdng ytn？！
+0.349	0.375	0.149	Cung phu the c Loe T6e：
+0.346	0.354	0.349	Hon nhin la cang tranh bio cia menh tao, cing co the day la
+0.305	0.333	0.390	phube troi ban. Do d6 hin nhin c6 diin hoi chim lh c6 li le cia no.
+0.305	0.311	0.390	Ong Troi mudn duong sy sau khi thinh thin se gin bo vti ngudi
+0.305	0.290	0.390	phsi ngiu, vo chong si sing vi nhau sust doi, duong Sf se duge
+0.305	0.269	0.390	huong phube im cia ngubi phoi ngiu, cin duoe "bao ve. quin
+0.305	0.246	0.221	thGc" mnot cich hiru hinh hodc vo hinh.
+0.349	0.200	0.308	Liic can cung phu the phi Hoa Ki nhip cung thien di：
+0.346	0.182	0.349	La kho ket hon holc sau khi ket hon se c6 nhieu song gio trkc
+0.308	0.160	0.387	tro. Loai ket caiu mninh bin niy se co vin hin nhin, nhung diin
+0.669	0.113	0.021	739

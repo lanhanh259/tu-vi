@@ -1,0 +1,36 @@
+0.346	0.918	0.349	Co tinh chat rat min cam va- tinh vE tuong tu nhu Thien Ce.，
+0.305	0.897	0.390	Hic cung thien di cs Thii Am co the tim nhin vien cong chikc, lim
+0.305	0.874	0.387	cong viftc van thu, cing co the Ba nghe thuht gia hoic dien vien.
+0.305	0.854	0.390	Nhung Thai Am cion lh "ti tinh （sao tien tai）， tneong hop Thai Am
+0.305	0.830	0.390	doc toa cung thien di cia dai vin （holc Iuru nien）， rat nhieu nguoi
+0.305	0.810	0.390	kinh doanh buon bdn thinh cong, dei da s5 dfu co co lien quan din
+0.305	0.788	0.387	bat ding sin. “Ngubfi Sjy tinh net dju ding, cin thjn, min cim, c
+0.305	0.768	0.390	tai ning vin nghet; dlc bift doi voi tifn bec ho dinh hol rat tai tinh，
+0.305	0.744	0.392	con rat gioi t6 ve cho hinh tuong cia bin thin. Di khong lam ve
+0.305	0.722	0.392	thuong nghitp, nhung ho co thf bith minh thinh mon hing dE
+0.305	0.704	0.185	churytn dsi thinh losi ich thue tE
+0.346	0.657	0.141	Cung thien di co Tur VE
+0.349	0.636	0.346	NEu cung thien di lh Ti Vi. trong cing vifc， "mot nira kia"
+0.305	0.614	0.390	cia ban rit c6 th lh ngubi chju trach nhitm. phia trin khing co
+0.305	0.593	0.390	ngvbi chi quin, dbi tuong phuc vu cis ho rat niheu va thubc di moi
+0.305	0.571	0.390	tiing Iop. “Mot nira kia co the lh o cip chd quin cong tl, hay la
+0.308	0.549	0.390	ngubi chiu trach nhifm mbt co quan cing, nhung cing co the la ong
+0.308	0.529	0.344	chi cia mot tiem internet hay ngulf quln M nha hang.
+0.654	0.527	0.041	Thong
+0.308	0.507	0.387	thuimng, sur thinh tu cin Ti Vi deu co lin quan truc tiffp voi Ta
+0.308	0.485	0.387	Phu. Hiu BSt: neu trong ba cung phu the, thitn di phdc dire cia ban
+0.308	0.463	0.387	thliy Ta Phu. Hinu BSt, thi "mdt nira kis' s c6 thinh tuu tuong d5i
+0.308	0.441	0.387	cao （vi du nhu lam chi mot cing tD）. NEu Ti Vi ding cung voi Dia
+0.308	0.419	0.387	Khong, Dia Kifp. co the ngubl Ey rit co danh vong trong giot ton
+0.351	0.354	0.236	Cung thien di co Thit Sit holc Phi Quin
+0.351	0.333	0.341	That Sit va Phs Quin dfu lh sso dlm Beu, dim xung kich, rall
+0.308	0.308	0.387	co ning Iuc khai saing. Lic cung thien di co Thal Sht hoic Pha Quin，
+0.308	0.286	0.387	“mot nira kia" co the lam cing vifc co tinh nghitp vu hay cin ding
+0.308	0.266	0.387	dein thE luc, holc lam quin nhin, cirh sat. NWu That Sat hose Phi
+0.308	0.242	0.387	Qusn ding cung voi Hbe Tih, Kinh Duong, thi cang co khuynin
+0.308	0.221	0.387	huring Lam quin nhan, cinh sit. Vi That Sat hay Phi Quin deu col
+0.308	0.199	0.387	tinh chat chiju dugc gian kh6, khong toan tinh hur danh the tuc, lac
+0.308	0.177	0.385	Jiu co thE ho chi nghi deh nhing cing vifc nho nhu ban hing rong
+0.308	0.157	0.387	ban hang luru dong, kinh doanh nho hoic doanh nghiep nho...
+0.308	0.109	0.023	264
+0.497	0.113	0.197	TRENG CHAE TU VI DAU SO - TU HOA PILAI

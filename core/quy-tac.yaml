@@ -1,0 +1,622 @@
+# Quy tắc rút từ sách — dùng chung cho mọi lá số.
+# Quy ước nguồn: "chuong/<file> > <heading>" = sách CHUẨN (data-book/md-tu-vi-dau-so-tan-bien/chuong/)
+#                "bai/<file> > <heading>"    = sách BỔ TRỢ (data-book/md-tu-vi-nghiem-ly-toan-thu/bai/), luôn kèm nguon_loai: bo-tro
+#                "mac-dinh"                  = bảng mặc định của người giao việc, sách không quy định
+# Hai sách mâu thuẫn → theo sách chuẩn (ghi ở mau_thuan_da_biet).
+
+meta:
+  sach_chuan: "Tử Vi Đẩu Số Tân Biên — Vân Đằng Thái Thứ Lang"
+  sach_bo_tro: "Tử Vi Nghiệm Lý Toàn Thư — Thiên Lương"
+  ky_hieu_do_sang: { M: "Miếu địa", V: "Vượng địa", Đ: "Đắc địa", B: "Bình hòa", H: "Hãm địa" }
+  do_sang_3_muc:
+    sang: [M, V, Đ]
+    trung_binh: [B]
+    mo_am: [H]
+    quy_tac: "Câu sách chỉ nói 'sáng sủa' / 'mờ ám' mà sao đang ở mức B → ghi 'cần xét tay', không tự xếp vào bên nào."
+    nguon: "xac-nhan-nguoi-dung (2026-11-25) — sách không quy 'sáng sủa'/'mờ ám' ra ký hiệu"
+  vi_du_trai_bang: "Thí dụ trong sách trái với bảng của chính sách → theo BẢNG; giữ ghi chú lỗi in. (xac-nhan-nguoi-dung 2026-11-25)"
+  can_xet_tay: "Không suy diễn: Tuần/Triệt với cung chiếu, 'nhiều Sát tinh', sao mức B trong điều kiện sáng/mờ → 'cần xét tay'. (xac-nhan-nguoi-dung 2026-11-25)"
+
+dia_chi: [Tý, Sửu, Dần, Mão, Thìn, Tỵ, Ngọ, Mùi, Thân, Dậu, Tuất, Hợi]
+thien_can: [Giáp, Ất, Bính, Đinh, Mậu, Kỷ, Canh, Tân, Nhâm, Quý]
+
+# ───────────────────────── NGŨ HÀNH ─────────────────────────
+ngu_hanh:
+  tuong_sinh:
+    nguon: "chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.1.1. Tương sinh"
+    cap: { Kim: Thủy, Thủy: Mộc, Mộc: Hỏa, Hỏa: Thổ, Thổ: Kim }   # A sinh B
+  tuong_khac:
+    nguon: "chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.1.2. Tương khắc"
+    cap: { Kim: Mộc, Mộc: Thổ, Thổ: Thủy, Thủy: Hỏa, Hỏa: Kim }   # A khắc B
+  can:
+    nguon: "chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.2.3. Phân Âm Dương và phối hợp Ngũ Hành"
+    bang:
+      Giáp: [Dương, Mộc]
+      Ất: [Âm, Mộc]
+      Bính: [Dương, Hỏa]
+      Đinh: [Âm, Hỏa]
+      Mậu: [Dương, Thổ]
+      Kỷ: [Âm, Thổ]
+      Canh: [Dương, Kim]
+      Tân: [Âm, Kim]
+      Nhâm: [Dương, Thủy]
+      Quý: [Âm, Thủy]
+  can_hop:
+    nguon: "chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.2.1. Tương hợp"
+    cap: [[Giáp, Kỷ], [Ất, Canh], [Bính, Tân], [Đinh, Nhâm], [Mậu, Quý]]
+  can_pha:
+    nguon: "chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.2.2. Tương phá"
+    cap: { Giáp: Mậu, Ất: Kỷ, Bính: Canh, Đinh: Tân, Mậu: Nhâm, Kỷ: Quý, Canh: Giáp, Tân: Ất, Nhâm: Bính, Quý: Đinh }   # A phá B
+  cung:
+    nguon: "chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.4.1. Phối hợp Ngũ Hành, Ngũ Sắc, định Bát Quái và Phương"
+    ghi_chu: "Trùng với bảng mặc định; dùng bảng sách."
+    bang:
+      Tý: [Dương, Thủy]
+      Sửu: [Âm, Thổ]
+      Dần: [Dương, Mộc]
+      Mão: [Âm, Mộc]
+      Thìn: [Dương, Thổ]
+      Tỵ: [Âm, Hỏa]
+      Ngọ: [Dương, Hỏa]
+      Mùi: [Âm, Thổ]
+      Thân: [Dương, Kim]
+      Dậu: [Âm, Kim]
+      Tuất: [Dương, Thổ]
+      Hợi: [Âm, Thủy]
+  nhom_chi:
+    nguon: "chuong/p1-11-11-ly-giai-ngu-hanh-can-chi.md > 11.3.2. Chia nhóm"
+    tu_sinh: [Dần, Tỵ, Thân, Hợi]
+    tu_mo: [Thìn, Tuất, Sửu, Mùi]
+    tu_tuyet: [Tý, Ngọ, Mão, Dậu]
+  hanh_tam_hop:
+    nguon: "bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu"
+    nguon_loai: bo-tro
+    bang: { "Thân-Tý-Thìn": Thủy, "Dần-Ngọ-Tuất": Hỏa, "Tỵ-Dậu-Sửu": Kim, "Hợi-Mão-Mùi": Mộc }
+  nap_am:
+    nguon: "chuong/p1-02-2-tim-ban-menh.md > 2. TÌM BẢN MỆNH"
+    ghi_chu: "Chỉ ghi hành của Bản Mệnh theo can chi năm; bảng sách không ghi tên nạp âm."
+    bang:
+      Kim: [Giáp Tý, Ất Sửu, Giáp Ngọ, Ất Mùi, Nhâm Thân, Quý Dậu, Nhâm Dần, Quý Mão, Canh Thìn, Tân Tỵ, Canh Tuất, Tân Hợi]
+      Mộc: [Mậu Thìn, Kỷ Tỵ, Mậu Tuất, Kỷ Hợi, Nhâm Ngọ, Quý Mùi, Nhâm Tý, Quý Sửu, Canh Dần, Tân Mão, Canh Thân, Tân Dậu]
+      Thủy: [Bính Tý, Đinh Sửu, Bính Ngọ, Đinh Mùi, Giáp Thân, Ất Dậu, Giáp Dần, Ất Mão, Nhâm Thìn, Quý Tỵ, Nhâm Tuất, Quý Hợi]
+      Hỏa: [Bính Dần, Đinh Mão, Bính Thân, Đinh Dậu, Giáp Tuất, Ất Hợi, Giáp Thìn, Ất Tỵ, Mậu Ngọ, Kỷ Mùi, Mậu Tý, Kỷ Sửu]
+      Thổ: [Canh Ngọ, Tân Mùi, Canh Tý, Tân Sửu, Mậu Dần, Kỷ Mão, Mậu Thân, Kỷ Dậu, Bính Tuất, Đinh Hợi, Bính Thìn, Đinh Tỵ]
+  sao:
+    nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > (heading của từng sao, ví dụ 3.1. Tử Vi (Nam Bắc Đẩu tinh, Dương Thổ, Đế tinh))"
+    ghi_chu: "Hành lấy từ ngoặc sau tên sao ở heading. 'đới' = hành phụ."
+    chinh_tinh:
+      Tử Vi: { hanh: Thổ, am_duong: Dương }
+      Liêm Trinh: { hanh: Hỏa, am_duong: Âm }
+      Thiên Đồng: { hanh: Thủy, am_duong: Dương }
+      Vũ Khúc: { hanh: Kim, am_duong: Âm }
+      Thái Dương: { hanh: Hỏa, am_duong: Dương }
+      Thiên Cơ: { hanh: Mộc, am_duong: Âm }
+      Thiên Phủ: { hanh: Thổ, am_duong: Âm }
+      Thái Âm: { hanh: Thủy, am_duong: Âm }
+      Tham Lang: { hanh: Thủy, am_duong: Âm }
+      Cự Môn: { hanh: Thủy, am_duong: Âm }
+      Thiên Tướng: { hanh: Thủy, am_duong: Dương }
+      Thiên Lương: { hanh: Mộc, am_duong: Âm }
+      Thất Sát: { hanh: Kim, am_duong: Dương }
+      Phá Quân: { hanh: Thủy, am_duong: Âm }
+    phu_tinh:
+      Kình Dương: "Dương Kim đới Hỏa"
+      Đà La: "Âm Kim đới Hỏa"
+      Hỏa Tinh: "Dương Hỏa đới Kim"
+      Linh Tinh: "Âm Hỏa đới Kim"
+      Văn Xương: "Dương Kim đới Thổ"
+      Văn Khúc: "Dương Thủy đới Hỏa"
+      Thiên Khôi: "Dương Hỏa đới Kim"
+      Thiên Việt: "Âm Hỏa đới Mộc"
+      Tả Phù: "Dương Thổ đới Kim"
+      Hữu Bật: "Dương Thủy đới Thổ"
+      Lộc Tồn: "Dương Thổ đới Thủy"
+      Địa Kiếp: "Dương Hỏa"
+      Địa Không: "Âm Hỏa"
+      Thiên Không: "Hỏa"
+      Hóa Lộc: "Mộc đới Thổ"
+      Hóa Quyền: "Mộc đới Thủy"
+      Hóa Khoa: "Mộc đới Thủy"
+      Hóa Kỵ: "Thủy"
+      Đại Hao: "Hỏa"
+      Tiểu Hao: "Hỏa"
+      Tang Môn: "Mộc"
+      Bạch Hổ: "Kim"
+      Thiên Khốc: "Thủy"
+      Thiên Hư: "Thủy"
+      Thiên Mã: "Hỏa"
+      Thiên Hình: "Hỏa"
+      Thiên Riêu: "Thủy"
+      Long Trì: "Thủy"
+      Phượng Các: "Mộc đới Thổ"
+      Tam Thai: "Thủy"
+      Bát Tọa: "Mộc"
+      Ân Quang: "Mộc"
+      Thiên Quý: "Thổ"
+      Đào Hoa: "Mộc"
+      Hồng Loan: "Thủy đới Kim"
+      Thiên Hỷ: "Thủy"
+      Thai Phụ: "Kim đới Thổ"
+      Phong Cáo: "Thổ đới Thủy"
+      Quốc Ấn: "Thổ"
+      Đường Phù: "Mộc"
+      Thiên Thọ: "Thổ"
+      Bác Sỹ: "Thủy"
+      Lưu Niên Văn Tinh: "Hỏa"
+      Hoa Cái: "Kim"
+      Thiên Trù: "Thổ"
+      Thiên Quan: "Hỏa"
+      Thiên Phúc: "Thổ"
+      Thiên Giải: "Hỏa"
+      Địa Giải: "Thổ"
+      Giải Thần: "Mộc"
+      Thiên Đức: "Hỏa"
+      Nguyệt Đức: "Hỏa"
+      Thiên Y: "Thủy"
+      Cô Thần: "Thổ"
+      Quả Tú: "Thổ"
+      Đẩu Quân: "Hỏa"
+      Thiên Thương: "Thổ"
+      Thiên Sứ: "Thủy"
+      Kiếp Sát: "Hỏa"
+      Lưu Hà: "Thủy"
+      Phá Toái: "Hỏa đới Kim"
+      Thiên Tài: "Thổ"
+      Thiên La: "Thổ"
+      Địa Võng: "Thổ"
+      Thái Tuế: "Hỏa"
+      Thiếu Dương: "Hỏa"
+      Thiếu Âm: "Thủy"
+      Quan Phù: "Hỏa"
+      Tử Phù: "Hỏa"
+      Trực Phù: "Hỏa"
+      Tuế Phá: "Hỏa"
+      Long Đức: "Thủy"
+      Phúc Đức: "Thổ"
+      Điếu Khách: "Hỏa"
+      Lực Sỹ: "Hỏa"
+      Thanh Long: "Thủy"
+      Tướng Quân: "Mộc"
+      Tấu Thư: "Kim"
+      Phi Liêm: "Hỏa"
+      Hỷ Thần: "Hỏa"
+      Bệnh Phù: "Thổ đới Mộc"
+      Phục Binh: "Hỏa"
+      Tràng Sinh: "Thủy"
+      Mộc Dục: "Thủy"
+      Quan Đới: "Kim"
+      Lâm Quan: "Kim"
+      Đế Vượng: "Kim"
+      Suy: "Thủy"
+  quy_tac:
+    - id: ban-menh-cuc
+      noi_dung: "Xét tương sinh/tương khắc giữa Bản Mệnh và Cục (Bản Mệnh sinh Cục, Cục sinh Bản Mệnh, Bản Mệnh khắc Cục)."
+      nguon: "chuong/p2-01-1-nhung-dieu-phai-chu-y-truoc-khi-luan-doan.md > 1.4. Bản Mệnh - Cục"
+    - id: nam-sinh-cung-menh
+      noi_dung: "Xét âm dương năm sinh với âm dương cung an Mệnh (cùng âm dương = thuận lý theo sách)."
+      nguon: "chuong/p2-01-1-nhung-dieu-phai-chu-y-truoc-khi-luan-doan.md > 1.5. Năm sinh - Cung Mệnh"
+    - id: chinh-tinh-ban-menh
+      noi_dung: "Chính diệu thủ Mệnh: cùng hành, sinh Mệnh, Mệnh sinh, Mệnh khắc với Bản Mệnh."
+      nguon: "chuong/p2-01-1-nhung-dieu-phai-chu-y-truoc-khi-luan-doan.md > 1.6. Chính tinh cung Mệnh"
+    - id: cung-chinh-tinh
+      noi_dung: "Xét cung Mệnh với chính diệu tọa thủ và chính diệu với Bản Mệnh (sinh/khắc)."
+      nguon: "chuong/p2-04-4-nhan-dinh-khai-quat-ve-cung-menh-va-cung-than.md > 4.1.3. Thứ ba"
+    - id: nhi-hop-sinh-nhap-xuat
+      noi_dung: "Nhị hợp với chính cung chỉ có sinh (sinh nhập / sinh xuất), xét theo hành tam hợp của hai cung."
+      nguon: "bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu"
+      nguon_loai: bo-tro
+    - id: xung-khac-nhap-xuat
+      noi_dung: "Xung là thế khắc (khắc xuất / khắc nhập), xét theo hành tam hợp của hai cung."
+      nguon: "bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu"
+      nguon_loai: bo-tro
+
+# ───────────────────────── MIẾU / VƯỢNG / ĐẮC / BÌNH / HÃM ─────────────────────────
+mieu_ham:
+  chinh_tinh:
+    Tử Vi:      { M: [Tỵ, Ngọ, Dần, Thân], V: [Thìn, Tuất], Đ: [Sửu, Mùi], B: [Hợi, Tý, Mão, Dậu], H: [], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.1. Tử Vi" }
+    Liêm Trinh: { M: [Thìn, Tuất], V: [Tý, Ngọ, Dần, Thân], Đ: [Sửu, Mùi], B: [], H: [Tỵ, Hợi, Mão, Dậu], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.2. Liêm Trinh" }
+    Thiên Đồng: { M: [Dần, Thân], V: [Tý], Đ: [Mão, Tỵ, Hợi], B: [], H: [Ngọ, Dậu, Thìn, Tuất, Sửu, Mùi], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.3. Thiên Đồng" }
+    Vũ Khúc:    { M: [Thìn, Tuất, Sửu, Mùi], V: [Dần, Thân, Tý, Ngọ], Đ: [Mão, Dậu], B: [], H: [Tỵ, Hợi], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.4. Vũ Khúc" }
+    Thái Dương: { M: [Tỵ, Ngọ], V: [Dần, Mão, Thìn], Đ: [Sửu, Mùi], B: [], H: [Thân, Dậu, Tuất, Hợi, Tý], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.5. Thái Dương" }
+    Thiên Cơ:   { M: [Thìn, Tuất, Mão, Dậu], V: [Tỵ, Thân], Đ: [Tý, Ngọ, Sửu, Mùi], B: [], H: [Dần, Hợi], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.6. Thiên Cơ" }
+    Thiên Phủ:  { M: [Dần, Thân, Tý, Ngọ], V: [Thìn, Tuất], Đ: [Tỵ, Hợi, Mùi], B: [Mão, Dậu, Sửu], H: [], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.7. Thiên Phủ" }
+    Thái Âm:    { M: [Dậu, Tuất, Hợi], V: [Thân, Tý], Đ: [Sửu, Mùi], B: [], H: [Dần, Mão, Thìn, Tỵ, Ngọ], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.8. Thái Âm" }
+    Tham Lang:  { M: [Sửu, Mùi], V: [Thìn, Tuất], Đ: [Dần, Thân], B: [], H: [Tỵ, Hợi, Tý, Ngọ, Mão, Dậu], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.9. Tham Lang" }
+    Cự Môn:     { M: [Mão, Dậu], V: [Tý, Ngọ, Dần], Đ: [Thân, Hợi], B: [], H: [Thìn, Tuất, Sửu, Mùi, Tỵ], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.10. Cự Môn" }
+    Thiên Tướng: { M: [Dần, Thân], V: [Thìn, Tuất, Tý, Ngọ], Đ: [Sửu, Mùi, Tỵ, Hợi], B: [], H: [Mão, Dậu], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.11. Thiên Tướng" }
+    Thiên Lương: { M: [Ngọ, Thìn, Tuất], V: [Tý, Mão, Dần, Thân], Đ: [Sửu, Mùi], B: [], H: [Dậu, Tỵ, Hợi], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.12. Thiên Lương" }
+    Thất Sát:   { M: [Dần, Thân, Tý, Ngọ], V: [Tỵ, Hợi], Đ: [Sửu, Mùi], B: [], H: [Mão, Dậu, Thìn, Tuất], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.13. Thất Sát" }
+    Phá Quân:   { M: [Tý, Ngọ], V: [Sửu, Mùi], Đ: [Thìn, Tuất], B: [], H: [Mão, Dậu, Dần, Thân, Tỵ, Hợi], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.14. Phá Quân" }
+  ghi_chu_chinh_tinh: "Sách chỉ có mức Bình hòa cho Tử Vi và Thiên Phủ. Mỗi chính tinh, 5 mức gộp lại phủ đủ 12 cung."
+  phu_tinh:
+    # Sách chỉ ghi 'Đắc địa' (vài sao ghi 'Hãm địa' chung chung, không liệt kê cung). Cung ngoài danh sách đắc = không đắc.
+    Kình Dương: { dac: [Thìn, Tuất, Sửu, Mùi], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.14. Kình Dương ... - Đà La ... - (Sát tinh)" }
+    Đà La:      { dac: [Thìn, Tuất, Sửu, Mùi], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.14. Kình Dương ... - Đà La ... - (Sát tinh)" }
+    Hỏa Tinh:   { dac: [Dần, Mão, Thìn, Tỵ, Ngọ], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.16. Hỏa Tinh ... - Linh Tinh ... - (Sát tinh)" }
+    Linh Tinh:  { dac: [Dần, Mão, Thìn, Tỵ, Ngọ], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.16. Hỏa Tinh ... - Linh Tinh ... - (Sát tinh)" }
+    Văn Xương:  { dac: [Thìn, Tuất, Sửu, Mùi, Tỵ, Hợi], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.17. Văn Xương ... - Văn Khúc ..." }
+    Văn Khúc:   { dac: [Thìn, Tuất, Sửu, Mùi, Tỵ, Hợi], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.17. Văn Xương ... - Văn Khúc ..." }
+    Địa Kiếp:   { dac: [Dần, Thân, Tỵ, Hợi], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.21. Địa Kiếp (Dương Hỏa) - Địa Không (Âm Hỏa) - (Sát tinh)" }
+    Địa Không:  { dac: [Dần, Thân, Tỵ, Hợi], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.21. Địa Kiếp (Dương Hỏa) - Địa Không (Âm Hỏa) - (Sát tinh)" }
+    Hóa Kỵ:     { dac: [Thìn, Tuất, Sửu, Mùi], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.26. Hóa Kỵ (Thủy)" }
+    Đại Hao:    { dac: [Dần, Thân, Mão, Dậu], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.27. Đại Hao (Hỏa) - Tiểu Hao (Hỏa) - (Bại tinh)" }
+    Tiểu Hao:   { dac: [Dần, Thân, Mão, Dậu], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.27. Đại Hao (Hỏa) - Tiểu Hao (Hỏa) - (Bại tinh)" }
+    Tang Môn:   { dac: [Dần, Thân, Mão, Dậu], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.28. Tang Môn (Mộc) - Bạch Hổ (Kim) - (Bại tinh)" }
+    Bạch Hổ:    { dac: [Dần, Thân, Mão, Dậu], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.28. Tang Môn (Mộc) - Bạch Hổ (Kim) - (Bại tinh)" }
+    Thiên Khốc: { dac: [Tý, Ngọ, Mão, Dậu, Sửu, Mùi], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.29. Thiên Khốc (Thủy) - Thiên Hư (Thủy) - (Bại tinh)" }
+    Thiên Hư:   { dac: [Tý, Ngọ, Mão, Dậu, Sửu, Mùi], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.29. Thiên Khốc (Thủy) - Thiên Hư (Thủy) - (Bại tinh)" }
+    Thiên Mã:   { dac: [Tỵ, Dần], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.30. Thiên Mã (Hỏa)" }
+    Thiên Hình: { dac: [Dần, Thân, Mão, Dậu], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.31. Thiên Hình (Hỏa)" }
+    Thiên Riêu: { dac: [Dần, Mão, Dậu, Tuất], ten_khac: [Thiên Diêu], nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.32. Thiên Riêu (Thủy)" }
+  khong_co_bang: "Thiên Khôi, Thiên Việt, Tả Phù, Hữu Bật, Lộc Tồn, Hóa Lộc/Quyền/Khoa: sách không ghi cung miếu/hãm."
+
+# ───────────────────────── AN SAO THEO CAN / CHI NĂM ─────────────────────────
+an_sao:
+  tu_hoa:
+    nguon: "chuong/p1-08-8-an-sao.md > 8.23. Bộ sao Tứ Hóa (Hóa Lộc, Hóa Quyền, Hóa Khoa, Hóa Kỵ)"
+    thu_tu: [Hóa Lộc, Hóa Quyền, Hóa Khoa, Hóa Kỵ]
+    bang:
+      Giáp: [Liêm Trinh, Phá Quân, Vũ Khúc, Thái Dương]
+      Ất:   [Thiên Cơ, Thiên Lương, Tử Vi, Thái Âm]
+      Bính: [Thiên Đồng, Thiên Cơ, Văn Xương, Liêm Trinh]
+      Đinh: [Thái Âm, Thiên Đồng, Thiên Cơ, Cự Môn]
+      Mậu:  [Tham Lang, Thái Âm, Hữu Bật, Thiên Cơ]
+      Kỷ:   [Vũ Khúc, Tham Lang, Thiên Lương, Văn Khúc]
+      Canh: [Thái Dương, Vũ Khúc, Thái Âm, Thiên Đồng]
+      Tân:  [Cự Môn, Thiên Lương, Văn Khúc, Văn Xương]
+      Nhâm: [Thiên Lương, Tử Vi, Tả Phù, Vũ Khúc]
+      Quý:  [Phá Quân, Cự Môn, Thái Âm, Tham Lang]
+  loc_ton:
+    nguon: "chuong/p1-08-8-an-sao.md > 8.4. Lộc Tồn tinh hệ"
+    bang: { Giáp: Dần, Ất: Mão, Bính: Tỵ, Đinh: Ngọ, Mậu: Tỵ, Kỷ: Ngọ, Canh: Thân, Tân: Dậu, Nhâm: Hợi, Quý: Tý }
+  kinh_da:
+    nguon: "chuong/p1-08-8-an-sao.md > 8.6.1. Kình Dương, Đà La"
+    kinh_duong: "cung đằng trước Lộc Tồn (chỉ số địa chi +1)"
+    da_la: "cung đằng sau Lộc Tồn (chỉ số địa chi −1)"
+    lech: { Kình Dương: 1, Đà La: -1 }
+    vi_du_sach: "Lộc Tồn ở Tý, Kình Dương ở Sửu, Đà La ở Hợi."
+  khoi_viet:
+    nguon: "chuong/p1-08-8-an-sao.md > 8.10. Bộ sao Khôi Việt (Thiên Khôi, Thiên Việt)"
+    bang: { Giáp: [Sửu, Mùi], Mậu: [Sửu, Mùi], Ất: [Tý, Thân], Kỷ: [Tý, Thân], Canh: [Ngọ, Dần], Tân: [Ngọ, Dần], Bính: [Hợi, Dậu], Đinh: [Hợi, Dậu], Nhâm: [Mão, Tỵ], Quý: [Mão, Tỵ] }
+  tuan:
+    nguon: "chuong/p1-08-8-an-sao.md > 8.37.1. Tuần Trung không vong"
+    bang: { Giáp Tý: [Tuất, Hợi], Giáp Tuất: [Thân, Dậu], Giáp Thân: [Ngọ, Mùi], Giáp Ngọ: [Thìn, Tỵ], Giáp Thìn: [Dần, Mão], Giáp Dần: [Tý, Sửu] }
+    cach_tinh: "Năm sinh nằm trong tuần giáp nào (10 năm từ Giáp đến Quý) thì lấy cặp cung tương ứng."
+  triet:
+    nguon: "chuong/p1-08-8-an-sao.md > 8.37.2. Triệt Lộ không vong"
+    bang: { Giáp: [Thân, Dậu], Kỷ: [Thân, Dậu], Ất: [Ngọ, Mùi], Canh: [Ngọ, Mùi], Bính: [Thìn, Tỵ], Tân: [Thìn, Tỵ], Đinh: [Dần, Mão], Nhâm: [Dần, Mão], Mậu: [Tý, Sửu], Quý: [Tý, Sửu] }
+    ghi_chu: "Thí dụ trong sách 'Canh Ngọ an Triệt ở giữa Thân và Dậu' trái với chính bảng (Canh → Ngọ-Mùi); dùng bảng."
+
+# ───────────────────────── PHÂN LOẠI SAO ─────────────────────────
+phan_loai_sao:
+  luc_sat:
+    sao: [Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Không, Địa Kiếp]
+    nguon: "chuong/p2-01-1-nhung-dieu-phai-chu-y-truoc-khi-luan-doan.md > 1.11. Lục Sát"
+  luc_bai:
+    sao: [Thiên Khốc, Thiên Hư, Đại Hao, Tiểu Hao, Tang Môn, Bạch Hổ]
+    nguon: "chuong/p1-08-8-an-sao.md > 8.11. Bộ sao Khốc Hư (Thiên Khốc, Thiên Hư)"
+  van_tinh:
+    sao: [Văn Xương, Văn Khúc, Thiên Khôi, Thiên Việt]
+    nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.17 / 3.18 (ghi '(Văn tinh)')"
+  tro_tinh:
+    sao: [Tả Phù, Hữu Bật]
+    nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.19. Tả Phụ ... - Hữu Bật ... - (Trợ tinh, Phù tinh)"
+  quy_tinh_loc_ton:
+    sao: [Lộc Tồn]
+    nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.20. Lồc Tồn (Bắc Đẩu tinh, Dương Thổ đới Thủy, Qúy tinh)"
+  nhom_chinh_tinh:
+    nguon: "chuong/p3-02-2-nhan-dinh-ve-han.md > 2.4.1. Đại cương"
+    nhom:
+      Tử-Phủ-Cự-Nhật-Cơ-Nguyệt-Đồng-Lương: [Tử Vi, Thiên Phủ, Cự Môn, Thái Dương, Thiên Cơ, Thái Âm, Thiên Đồng, Thiên Lương]
+      Sát-Phá-Liêm-Tham: [Thất Sát, Phá Quân, Liêm Trinh, Tham Lang]
+      Vũ-Tướng: [Vũ Khúc, Thiên Tướng]
+  tu_vi_tinh_he:
+    sao: [Tử Vi, Liêm Trinh, Thiên Đồng, Vũ Khúc, Thái Dương, Thiên Cơ]
+    nguon: "chuong/p1-08-8-an-sao.md > 8.1. Tử Vi tinh hệ"
+  thien_phu_tinh_he:
+    sao: [Thiên Phủ, Thái Âm, Tham Lang, Cự Môn, Thiên Tướng, Thiên Lương, Thất Sát, Phá Quân]
+    nguon: "chuong/p1-08-8-an-sao.md > 8.2. Thiên Phủ tinh hệ"
+  ghi_chu: "Cát tinh / sát tinh trên lá số dùng đúng cách chia của la-so.yaml (cat_tinh, sat_tinh). Sách không có một danh sách 'cát tinh' gộp."
+
+# ───────────────────────── QUAN HỆ CUNG ─────────────────────────
+quan_he_cung:
+  tam_hop:
+    nguon: "chuong/p1-09-9-dinh-huong-chieu.md > 9.1. Tam chiếu"
+    nhom: [[Thân, Tý, Thìn], [Tỵ, Dậu, Sửu], [Dần, Ngọ, Tuất], [Hợi, Mão, Mùi]]
+  xung_chieu:
+    nguon: "chuong/p1-09-9-dinh-huong-chieu.md > 9.2. Xung chiếu"
+    cap: [[Tý, Ngọ], [Mão, Dậu], [Sửu, Mùi], [Thìn, Tuất], [Dần, Thân], [Tỵ, Hợi]]
+  nhi_hop:
+    nguon: "chuong/p1-09-9-dinh-huong-chieu.md > 9.3. Nhị hợp"
+    cap: [[Tý, Sửu], [Dần, Hợi], [Mão, Tuất], [Thìn, Dậu], [Tỵ, Thân], [Ngọ, Mùi]]
+  tom_tat:
+    noi_dung: "Xem một cung phải xem cả hai cung tam hợp chiếu, một cung xung chiếu và một cung nhị hợp."
+    nguon: "chuong/p1-09-9-dinh-huong-chieu.md > 9.4. Tóm tắt"
+  luc_hai:
+    nguon: mac-dinh
+    cap: [[Tý, Mùi], [Sửu, Ngọ], [Dần, Tỵ], [Mão, Thìn], [Thân, Hợi], [Dậu, Tuất]]
+    ghi_chu: "Sách chuẩn không đề cập lục hại. Sách bổ trợ chỉ nhắc chữ 'lục hại' một lần (bai/75-dau-la-nguyen-nhan-da-chap-nhan-de-ta-huu-xuong-khuc-duoc-nh.md), không có bảng."
+  luc_pha:
+    nguon: "bai/44-van-han-nen-tinh-the-nao.md > Vận hạn nên tính thế nào?"
+    nguon_loai: bo-tro
+    cap: [[Tý, Dậu], [Sửu, Thìn], [Dần, Hợi], [Mão, Ngọ], [Tỵ, Thân], [Mùi, Tuất]]
+    ghi_chu: "Sách bổ trợ gọi là 'năm phá' khi xét năm hạn với tuổi."
+  giap:
+    dinh_nghia: "Giáp là một bộ đôi sao đứng ở hai cung sát vách hai bên một cung. Câu 'chính không bằng chiếu, chiếu không bằng giáp'."
+    nguon: "bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md > Chính không bằng chiếu chiếu không bằng Giáp"
+    nguon_loai: bo-tro
+    ghi_chu: "Sách chuẩn dùng 'giáp' trong điều kiện cách cục (chuong/p2-19-19-phan-cuc.md) nhưng không định nghĩa riêng."
+    cap_sao:
+      - { cap: [Tả Phù, Hữu Bật], nguon: "bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md", nguon_loai: bo-tro }
+      - { cap: [Văn Xương, Văn Khúc], nguon: "bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md", nguon_loai: bo-tro }
+      - { cap: [Thiên Khôi, Thiên Việt], nguon: "bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md", nguon_loai: bo-tro }
+      - { cap: [Kình Dương, Đà La], nguon: "bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md", nguon_loai: bo-tro }
+      - { cap: [Địa Không, Địa Kiếp], nguon: "bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md", nguon_loai: bo-tro }
+      - { cap: [Hỏa Tinh, Linh Tinh], nguon: "bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md", nguon_loai: bo-tro }
+      - { cap: [Long Trì, Phượng Các], nguon: "bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md", nguon_loai: bo-tro }
+      - { cap: [Thiên Khốc, Thiên Hư], nguon: "bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md", nguon_loai: bo-tro }
+      - { cap: [Tam Thai, Bát Tọa], nguon: "bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md", nguon_loai: bo-tro }
+      - { cap: [Ân Quang, Thiên Quý], nguon: "bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md", nguon_loai: bo-tro }
+      - { cap: [Tử Vi, Thiên Phủ], nguon: "bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md", nguon_loai: bo-tro }
+      - { cap: [Thái Dương, Thái Âm], nguon: "chuong/p2-19-19-phan-cuc.md > 19.1.4. Nhật, Nguyệt Giáp Tài" }
+      - { cap: [Thiếu Dương, Thiếu Âm], nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.1. Kim Dư Phù Giá" }
+      - { cap: [Lộc, Thiên Mã], nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.17. Lộc Mã Bội Ấn", ghi_chu: "Lộc = Lộc Tồn hoặc Hóa Lộc" }
+      - { cap: [Kình Dương, Liêm Trinh], nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.18. Hình Tù Giáp Ấn" }
+      - { cap: [Vũ Khúc, Thiên Tướng], nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.27. Tài Ấn Giáp Lộc" }
+  muc_anh_huong:
+    - id: chinh-chieu-giap
+      nguon: "bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md > Chính không bằng chiếu chiếu không bằng Giáp"
+      nguon_loai: bo-tro
+      nguyen_van:
+        - "Giáp chỉ là xóm giềng cư xử tốt thì giúp đỡ nhau, bằng như mich lòng thì tự lực cánh sinh. Giáp mà có ảnh hưởng mạnh là khi Mệnh đứng được thuận lý."
+        - "Giáp là một bộ đôi sao đứng ở bên sát vách một cung nào. Như câu đã nói: chính không bằng chiếu, chiếu không bằng giáp, hẳn giáp đã có một ích lợi nên mới được để cao tột phẩm như thế. Vậy thử phân tích các trường hợp của Giáp để xem cái giá trị đến mức độ nào."
+        - "Phần đặc biệt lý lẽ chính không bằng chiếu, chiếu không bằng giáp, chỉ tính cách quang minh của bộ Nhật Nguyệt …"
+        - "Chiếu không bằng giáp cũng chỉ có 2 trường hợp là Thiên Phủ ở Mùi đắc Thái Dương ở Ngọ Thái âm ở Thân và Tham Vũ ở Sửu được Cự Nhật ở Dần, Đồng Âm ở Tí …"
+        - "Riêng bộ Nhật Nguyệt thấy trúng cách chính không bằng chiếu, chiếu không bằng giáp."
+      chieu_cua_cau: "'A không bằng B' = A yếu hơn B → câu xếp giáp > chiếu > chính (giáp mạnh nhất), NGƯỢC với thứ tự 'chính tinh tại cung > tam hợp/xung > giáp'."
+      pham_vi: "Tác giả giới hạn câu này cho bộ Nhật Nguyệt ('Riêng bộ Nhật Nguyệt…', 'chỉ có 2 trường hợp'); với giáp nói chung tác giả viết 'giáp chỉ là xóm giềng'."
+      trang_thai: "CHƯA CHỐT — chờ người dùng quyết định. Script không dùng thứ tự ảnh hưởng nào."
+    - noi_dung: "Tam hợp là căn bản; nhị hợp chỉ có sinh (nhập/xuất); xung chỉ có khắc (nhập/xuất)."
+      nguon: "bai/34-tac-dung-cua-nhi-hop-tam-hop-va-xung-chieu.md > Tác dụng của Nhị Hợp Tam Hợp và xung chiếu"
+      nguon_loai: bo-tro
+    - noi_dung: "Sách chuẩn không xếp mức ảnh hưởng giữa tam hợp, xung chiếu, nhị hợp."
+      nguon: "chuong/p1-09-9-dinh-huong-chieu.md > 9.4. Tóm tắt"
+
+# ───────────────────────── TUẦN / TRIỆT ─────────────────────────
+tuan_triet:
+  vi_tri:
+    noi_dung: "Tuần, Triệt đặt ở ranh giới giữa hai cung; cả hai cung đó bị 'án ngữ'."
+    nguon: "chuong/p1-08-8-an-sao.md > 8.37. Bộ sao Nhị Không (Tuần Trung không vong (Tuần), Triệt Lộ không vong (Triệt))"
+  quy_tac:
+    - id: nhat-nguyet
+      noi_dung: "Thái Dương/Thái Âm miếu, vượng gặp Tuần Triệt án ngữ thì bị che ánh sáng; hãm địa gặp Tuần Triệt thì thành sáng sủa; Thái Âm đắc địa cần gặp Tuần Triệt."
+      nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.5. Thái Dương / 3.8. Thái Âm"
+    - id: sao-ky-tuan-triet
+      noi_dung: "Tử Vi, Thiên Phủ, Thiên Tướng, Thiên Mã (thành 'Tử Mã'), Thiên Hình kỵ gặp Tuần Triệt án ngữ."
+      nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.1 / 3.7 / 3.11 / 3.30 / 3.31"
+    - id: cu-mon
+      noi_dung: "Cự Môn vượng địa cần Hóa Lộc đồng cung hay Tuần Triệt án ngữ."
+      nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.10. Cự Môn"
+    - id: menh-vo-chinh-dieu
+      noi_dung: "Mệnh vô chính diệu rất cần Tuần, Triệt án ngữ và Thiên Không, Địa Không hội hợp."
+      nguon: "chuong/p2-04-4-nhan-dinh-khai-quat-ve-cung-menh-va-cung-than.md > 4.1.3. Thứ ba"
+    - id: menh-tuan-than-triet
+      noi_dung: "Mệnh có Tuần, Thân có Triệt = Mệnh Tuần Thân Triệt; Mệnh có Triệt, Thân có Tuần = Mệnh Triệt Thân Tuần."
+      nguon: "chuong/p2-04-4-nhan-dinh-khai-quat-ve-cung-menh-va-cung-than.md > 4.1.3. Thứ ba"
+    - id: han-vo-chinh-dieu
+      noi_dung: "Mệnh vô chính diệu, cung nhập hạn cũng vô chính diệu mà gặp Tuần Triệt án ngữ — sách xét riêng trường hợp này."
+      nguon: "chuong/p3-02-2-nhan-dinh-ve-han.md > 2.4.1. Đại cương"
+    - id: pha-cuc
+      noi_dung: "Phú cục, Quý cục cần xa lánh Tuần, Triệt; Bần tiện cục gặp Tuần Triệt thì sách xét khác (trừ 19.3.1, 19.3.3)."
+      nguon: "chuong/p2-19-19-phan-cuc.md > 19.5. Phụ luận"
+    - id: luu-ma
+      noi_dung: "Lưu Thiên Mã rất kỵ gặp Tuần, Triệt án ngữ."
+      nguon: "chuong/p3-04-4-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.md > 4.4. Lưu Thiên Mã"
+    - id: thieu-nien
+      noi_dung: "'Tuần, Triệt niên đầu thiếu niên tân khổ' — Tuần Triệt ở Mệnh ảnh hưởng buổi đầu, tùy vận hạn."
+      nguon: "bai/33-tuan-triet-co-loi-ich-gi-cho-menh-co-chinh-dieu.md > Tuần Triệt có lợi ích gì cho mệnh có chính diệu"
+      nguon_loai: bo-tro
+    - id: triet-dam-theo-can
+      noi_dung: "Triệt an theo Can: can dương ảnh hưởng đậm ở cung dương, can âm đậm ở cung âm (ví dụ Triệt Thân-Dậu: Giáp đậm ở Thân, Kỷ đậm ở Dậu)."
+      nguon: "bai/33-tuan-triet-co-loi-ich-gi-cho-menh-co-chinh-dieu.md > Tuần Triệt có lợi ích gì cho mệnh có chính diệu"
+      nguon_loai: bo-tro
+  khong_co: "Không sách nào nói Tuần/Triệt ảnh hưởng tới cung chiếu (tam hợp, xung) — script chỉ đánh dấu cung bị án ngữ trực tiếp và liệt kê cung nào trong tam phương có Tuần/Triệt."
+
+# ───────────────────────── CÁCH CỤC ─────────────────────────
+# Chuẩn hóa điều kiện cho script:
+#   "sáng sủa tốt đẹp" của sách → script hiểu là độ sáng M/V/Đ (GIẢ ĐỊNH, sách không định nghĩa bằng ký hiệu).
+#   "chiếu" → tam hợp hoặc xung chiếu; "hợp chiếu" → tam hợp; "hội hợp/hội chiếu" → đồng cung + tam hợp + xung.
+#   "giáp" → hai cung kề hai bên.
+#   cung_ap_dung: cung chức năng sách nêu; "Thân" = cung an Thân.
+cach_cuc:
+  danh_sach:
+  - id: "19.1.1"
+    ten: "Tài Ấm Giáp Ấn"
+    loai: phu
+    cung_ap_dung: [Mệnh, Điền Trạch, Tài Bạch]
+    dieu_kien: "Tướng sáng sủa tọa thủ, có Lương giáp cung"
+    kiem_tra: tu-dong
+    nguon: "chuong/p2-19-19-phan-cuc.md > 19.1.1. Tài Ấm Giáp Ấn"
+    do_tin_cay: thap
+    ly_do: "điều kiện sách ghi chưa đủ"
+    khong_dung_lam_can_cu_chinh: true
+    ghi_chu: >-
+      Sách chỉ ghi 'có Lương giáp cung' và giải nghĩa Ấm = Thiên Lương, Ấn = Thiên Tướng; không nói 'Tài' là sao nào.
+      Đã tìm cả hai sách: chữ 'Tài tinh' sách chuẩn dùng cho Vũ Khúc (chuong/p2-19-19-phan-cuc.md > 19.1.4. Nhật, Nguyệt Giáp Tài: 'Tài tinh là tên riêng của Vũ Khúc')
+      và ghi ở heading Thiên Phủ (chuong/p2-03-3-dac-tinh-cac-sao.md > 3.7. Thiên Phủ (…, Tài tinh, Quyền tinh)); 19.2.27 'Tài Ấn Giáp Lộc' cũng dùng Tài = Vũ.
+      Sách bổ trợ không nhắc cách này. Kiểm bằng phép an sao 8.1/8.2 cho cả 12 vị trí Tử Vi: Thiên Lương luôn ở cung kề sau Thiên Tướng,
+      cung kề trước luôn là Cự Môn; Vũ Khúc / Thiên Phủ không bao giờ đứng ở cung giáp còn lại. Vì vậy đọc theo chữ in thì điều kiện luôn đúng với mọi Tướng sáng,
+      còn đọc 'Tài' = Vũ/Phủ giáp thì không bao giờ xảy ra.
+  - { id: "19.1.2", ten: "Phủ Ấn Củng Thân", loai: phu, cung_ap_dung: [Thân], dieu_kien: "Cung Thân có Phủ, Tướng hợp chiếu", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.1.2. Phủ Ấn Củng Thân" }
+  - { id: "19.1.3", ten: "Kim Sán Quang Huy", loai: phu, cung_ap_dung: [Mệnh, Điền Trạch, Tài Bạch], dieu_kien: "Cung an tại Ngọ có Nhật tọa thủ", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.1.3. Kim Sán Quang Huy" }
+  - { id: "19.1.4", ten: "Nhật, Nguyệt Giáp Tài", loai: phu, cung_ap_dung: [Mệnh, Điền Trạch, Tài Bạch], dieu_kien: "Tại Sửu có Tham, Vũ đồng cung; hay tại Mùi có Phủ tọa thủ, có Nhật, Nguyệt giáp cung", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.1.4. Nhật, Nguyệt Giáp Tài" }
+  - { id: "19.1.5", ten: "Nhật, Nguyệt Chiếu Bích", loai: phu, cung_ap_dung: [Mệnh, Điền Trạch, Tài Bạch], dieu_kien: "An tại Sửu có Nhật Nguyệt đồng cung tại Mùi xung chiếu, hay ngược lại", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.1.5. Nhật, Nguyệt Chiếu Bích" }
+  - { id: "19.1.6", ten: "Tài Lộc Giáp Mã", loai: phu, cung_ap_dung: [Mệnh, Điền Trạch, Tài Bạch], dieu_kien: "Có Vũ tọa thủ, có 'Vũ, Lộc' giáp cung (chữ in trong sách)", kiem_tra: tu-dong, ghi_chu: "Điều kiện in trong sách tự mâu thuẫn (Vũ vừa tọa thủ vừa giáp); script kiểm Vũ tọa thủ + Lộc ở một cung giáp.", nguon: "chuong/p2-19-19-phan-cuc.md > 19.1.6. Tài Lộc Giáp Mã" }
+  - { id: "19.2.1", ten: "Kim Dư Phù Giá", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Tử sáng sủa tọa thủ, có Tả, Hữu, Thiếu Dương, Thiếu Âm giáp cung", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.1. Kim Dư Phù Giá" }
+  - { id: "19.2.2", ten: "Tử Phủ Triều Viên", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Tử sáng sủa tọa thủ có Phủ chiếu, hay Phủ sáng sủa tọa thủ có Tử chiếu", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.2. Tử Phủ Triều Viên" }
+  - { id: "19.2.3", ten: "Phụ Bật Củng Chủ", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Tử sáng sủa tọa thủ có Phụ, Bật hợp chiếu", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.3. Phụ Bật Củng Chủ" }
+  - { id: "19.2.4", ten: "Quân Thần Khánh Hội", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Như 19.2.3 và có đủ Xương, Khúc, Khôi, Việt, Long, Phượng hội hợp", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.4. Quân Thần Khánh Hội" }
+  - { id: "19.2.5", ten: "Phủ Tướng Triều Viên", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Phủ sáng sủa tọa thủ có Tướng chiếu, hay Tướng sáng sủa tọa thủ có Phủ chiếu", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.5. Phủ Tướng Triều Viên" }
+  - { id: "19.2.6", ten: "Vũ Khúc Thủ Viên", loai: quy, cung_ap_dung: [Mệnh], dieu_kien: "Vũ thủ Mệnh tại Mão", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.6. Vũ Khúc Thủ Viên" }
+  - { id: "19.2.7", ten: "Cự Cơ Mão Dậu", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "An tại Mão, Dậu có Cự, Cơ đồng cung", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.7. Cự Cơ Mão Dậu" }
+  - { id: "19.2.8", ten: "Thất Sát Triều Đẩu", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "An tại Dần, Thân có Sát tọa thủ, Tử Phủ đồng cung xung chiếu", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.8. Thất Sát Triều Đấu" }
+  - { id: "19.2.9", ten: "Tham Hỏa Tương Phùng", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "An tại Tứ Mộ, Tham tọa thủ gặp Hỏa đồng cung", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.9. Tham Hỏa Tương phùng" }
+  - { id: "19.2.10", ten: "Nhật Xuất Phù Tang", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "An tại Mão có Nhật tọa thủ", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.10. Nhật Xuất Phù Tang" }
+  - { id: "19.2.11", ten: "Nguyệt Lãng Thiên Môn", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "An tại Hợi có Nguyệt tọa thủ", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.11. Nguyệt Lãng Thiên Môn" }
+  - { id: "19.2.13", ten: "Nguyệt Sinh Thương Hải (= Minh Châu Xuất Hải 19.2.12)", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "An tại Tý có Nguyệt tọa thủ", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.13. Nguyệt Sinh Thương Hải" }
+  - { id: "19.2.14", ten: "Nhật Nguyệt Đồng Lâm", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Tại Sửu: Nhật ở Tý và Nguyệt ở Hợi xung chiếu; hay tại Mùi: Nhật Nguyệt đồng cung tại Sửu xung chiếu", kiem_tra: tu-dong, ghi_chu: "Sách ghi Tý, Hợi là 'xung chiếu' với Sửu — không khớp bảng xung 9.2; script kiểm đúng vị trí sao như chữ in.", nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.14. Nhật Nguyệt Đồng Lâm" }
+  - { id: "19.2.15", ten: "Nhật Nguyệt Tịnh Minh", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Tại Sửu: Nhật ở Tý, Nguyệt ở Hợi; hay tại Mùi: Nhật ở Mão, Nguyệt ở Hợi hợp chiếu", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.15. Nhật Nguyệt Tịnh Minh" }
+  - { id: "19.2.16", ten: "Nhật Nguyệt Giáp Mệnh", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Như Phú cục 19.1.4", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.16. Nhật Nguyệt Giáp Mệnh" }
+  - { id: "19.2.17", ten: "Lộc Mã Bội Ấn", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Tướng sáng sủa tọa thủ, có Lộc, Mã giáp cung", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.17. Lộc Mã Bội Ấn" }
+  - { id: "19.2.18", ten: "Hình Tù Giáp Ấn", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Ấn (Tướng) tọa thủ, có Hình (Kình Dương), Liêm giáp cung", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.18. Hình Tù Giáp Ấn" }
+  - { id: "19.2.19", ten: "Mã Đầu Đới Kiếm", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "An tại Ngọ có Kình tọa thủ, có Hình, Mã hợp chiếu", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.19. Mã Đầu Đới Kiếm" }
+  - { id: "19.2.20", ten: "Kình Dương Nhập Mệnh", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "An tại Tứ Mộ có Kình tọa thủ (sách: tốt với tuổi Thìn Tuất Sửu Mùi)", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.20. Kình Dương Nhập Mệnh" }
+  - { id: "19.2.21", ten: "Tọa Quý Hưởng Quý", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Khôi tọa thủ có Việt chiếu, hay Việt tọa thủ có Khôi chiếu", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.21. Tọa Qúy Hưởng Qúy" }
+  - { id: "19.2.22", ten: "Văn Tinh Ám Củng", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Xương tọa thủ có Khúc chiếu, hay Khúc tọa thủ có Xương chiếu", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.22. Văn Tinh Ám Củng" }
+  - { id: "19.2.23", ten: "Khoa Quyền Lộc Củng", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Có Khoa, Quyền, Lộc hội chiếu", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.23. Khoa Quyền Lộc Củng" }
+  - { id: "19.2.24", ten: "Quyền Lộc Sinh Phùng", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Quyền, Lộc, Tràng Sinh đồng cung", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.24. Qụyền Lộc Sinh phùng" }
+  - { id: "19.2.25", ten: "Khoa Minh Lộc Ám", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Khoa tọa thủ có Lộc nhị hợp, hay Lộc tọa thủ có Khoa nhị hợp", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.25. Khoa Minh Lộc Ám" }
+  - { id: "19.2.26", ten: "Minh Lộc Ám Lộc", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Hóa Lộc tọa thủ có Lộc Tồn nhị hợp, hay ngược lại", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.26. Minh Lộc Ám Lộc" }
+  - { id: "19.2.27", ten: "Tài Ấn Giáp Lộc", loai: quy, cung_ap_dung: [Mệnh, Quan Lộc], dieu_kien: "Lộc tọa thủ, có Vũ, Tướng giáp cung", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.2.27. Tài Ấn Giáp Lộc" }
+  - { id: "19.3.1", ten: "Sinh Bất Phùng Thời", loai: ban-tien, cung_ap_dung: [Mệnh], dieu_kien: "Liêm thủ Mệnh tại Dần, Thân gặp Tuần, Triệt án ngữ", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.3.1. Sinh Bất phùng Thời" }
+  - { id: "19.3.2", ten: "Nhất Sinh Cô Bần", loai: ban-tien, cung_ap_dung: [Mệnh], dieu_kien: "Phá thủ Mệnh tại Dần, Thân gặp nhiều Sát tinh", kiem_tra: ban-tu-dong, ghi_chu: "'nhiều' không định lượng — script chỉ báo vị trí + số sát tinh.", nguon: "chuong/p2-19-19-phan-cuc.md > 19.3.2. Nhất Sinh Cô Bần" }
+  - { id: "19.3.3", ten: "Tài Dữ Tù Cừu", loai: ban-tien, cung_ap_dung: [Mệnh], dieu_kien: "Vũ hay Liêm mờ ám thủ Mệnh, gặp nhiều Sát tinh", kiem_tra: ban-tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.3.3. Tài Dữ Tù Cừu" }
+  - { id: "19.3.4", ten: "Nhật Nguyệt Tàng Hung", loai: ban-tien, cung_ap_dung: [Mệnh], dieu_kien: "Nhật, Nguyệt mờ ám (hãm) thủ Mệnh, chiếu Mệnh hay giáp Mệnh", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.3.4. Nhật Nguyệt Tàng Hung" }
+  - { id: "19.3.5", ten: "Quân Tử Tại Dã", loai: ban-tien, cung_ap_dung: [Mệnh], dieu_kien: "Mệnh có nhiều Sát tinh mờ ám hội hợp", kiem_tra: thu-cong, ghi_chu: "'nhiều' không định lượng — script chỉ đếm.", nguon: "chuong/p2-19-19-phan-cuc.md > 19.3.5. Quân Tử Tại Dã" }
+  - { id: "19.3.6", ten: "Lộc Phùng Lưỡng Sát", loai: ban-tien, cung_ap_dung: [Mệnh], dieu_kien: "Lộc Tồn hay Hóa Lộc thủ Mệnh, gặp Không, Kiếp đồng cung", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.3.6. Lộc phùng Lưỡng Sát" }
+  - { id: "19.3.8", ten: "Mã Lạc Không Vong", loai: ban-tien, cung_ap_dung: [Mệnh], dieu_kien: "Mã thủ Mệnh gặp Tuần, Triệt án ngữ", kiem_tra: tu-dong, nguon: "chuong/p2-19-19-phan-cuc.md > 19.3.8. Mã Lạc Không Vong" }
+  - { id: "19.4.x", ten: "Tạp cục (Cẩm Thượng Thiêm Hoa, Phong Vân Tế Hội, Khô Mộc Phùng Xuân, Y Cẩm Hoàn Hương, Thủy Thượng Giá Tinh, Cát Hung Tương Bán, Bộ Số Vô Ý, Lộc Xung Mã Khổn)", loai: tap, cung_ap_dung: [], dieu_kien: "Dựa trên nhận định tốt/xấu của Mệnh, Thân và vận hạn", kiem_tra: khong, ghi_chu: "Cần nhận định — ngoài phạm vi script.", nguon: "chuong/p2-19-19-phan-cuc.md > 19.4. Tạp cục" }
+  # Cách trong phần Mệnh-Thân
+  - { id: "MT.1", ten: "Mệnh vô Chính diệu", loai: menh-than, cung_ap_dung: [Mệnh], dieu_kien: "Cung Mệnh không có chính tinh", kiem_tra: tu-dong, nguon: "chuong/p2-04-4-nhan-dinh-khai-quat-ve-cung-menh-va-cung-than.md > 4.1.3. Thứ ba" }
+  - { id: "MT.2", ten: "Mệnh Thân đồng cung", loai: menh-than, cung_ap_dung: [Mệnh], dieu_kien: "Cung Mệnh và cung Thân là một", kiem_tra: tu-dong, nguon: "chuong/p2-04-4-nhan-dinh-khai-quat-ve-cung-menh-va-cung-than.md > 4.1.3. Thứ ba" }
+  - { id: "MT.3", ten: "Mệnh Tuần Thân Triệt / Mệnh Triệt Thân Tuần", loai: menh-than, cung_ap_dung: [Mệnh], dieu_kien: "Mệnh có Tuần (Triệt) án ngữ, Thân có Triệt (Tuần) án ngữ", kiem_tra: tu-dong, nguon: "chuong/p2-04-4-nhan-dinh-khai-quat-ve-cung-menh-va-cung-than.md > 4.1.3. Thứ ba" }
+  - { id: "MT.4", ten: "Mệnh Không Thân Kiếp / Mệnh Kiếp Thân Không", loai: menh-than, cung_ap_dung: [Mệnh], dieu_kien: "Địa Không thủ Mệnh và Địa Kiếp thủ Thân, hoặc ngược lại", kiem_tra: tu-dong, nguon: "chuong/p2-04-4-nhan-dinh-khai-quat-ve-cung-menh-va-cung-than.md > 4.1.3. Thứ ba" }
+  # Cách của sao Thiên Mã, Bạch Hổ, Thiên Hình, Hóa Kỵ (tên do sách đặt)
+  - { id: "MA.1", ten: "Phù Du Mã", loai: sao, cung_ap_dung: [], dieu_kien: "Mã tọa thủ Dần/Thân gặp Tử, Phủ đồng cung", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.30. Thiên Mã (Hỏa)" }
+  - { id: "MA.2", ten: "Thư Hùng Mã", loai: sao, cung_ap_dung: [], dieu_kien: "Mã gặp Nhật, Nguyệt sáng sủa hội hợp", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.30. Thiên Mã (Hỏa)" }
+  - { id: "MA.3", ten: "Chiết Tiễn Mã", loai: sao, cung_ap_dung: [], dieu_kien: "Mã có Lộc Tồn đồng cung", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.30. Thiên Mã (Hỏa)" }
+  - { id: "MA.4", ten: "Lộc Mã Giao Trì", loai: sao, cung_ap_dung: [], dieu_kien: "Mã có Lộc Tồn xung chiếu", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.30. Thiên Mã (Hỏa)" }
+  - { id: "MA.5", ten: "Chiến Mã", loai: sao, cung_ap_dung: [], dieu_kien: "Mã có Hỏa hay Linh đồng cung", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.30. Thiên Mã (Hỏa)" }
+  - { id: "MA.6", ten: "Tuấn Mã", loai: sao, cung_ap_dung: [], dieu_kien: "Mã gặp Khốc, Khách (Điếu Khách) hội hợp", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.30. Thiên Mã (Hỏa)" }
+  - { id: "MA.7", ten: "Phù Thi Mã", loai: sao, cung_ap_dung: [], dieu_kien: "Mã có Hình đồng cung", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.30. Thiên Mã (Hỏa)" }
+  - { id: "MA.8", ten: "Chiết Túc Mã", loai: sao, cung_ap_dung: [], dieu_kien: "Mã có Đà đồng cung hay xung chiếu", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.30. Thiên Mã (Hỏa)" }
+  - { id: "MA.9", ten: "Cùng Đồ Mã", loai: sao, cung_ap_dung: [], dieu_kien: "Mã có Tuyệt đồng cung hay tọa thủ tại Hợi", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.30. Thiên Mã (Hỏa)" }
+  - { id: "MA.10", ten: "Tử Mã", loai: sao, cung_ap_dung: [], dieu_kien: "Mã bị Tuần, Triệt án ngữ", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.30. Thiên Mã (Hỏa)" }
+  - { id: "HO.1", ten: "Hổ đội hòm sắt", loai: sao, cung_ap_dung: [], dieu_kien: "Bạch Hổ (hoặc Tang Môn theo đoạn sách) gặp Tấu Thư đồng cung", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.28. Tang Môn (Mộc) - Bạch Hổ (Kim) - (Bại tinh)" }
+  - { id: "HO.2", ten: "Hổ mọc cánh", loai: sao, cung_ap_dung: [], dieu_kien: "Bạch Hổ gặp Phi Liêm đồng cung", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.28. Tang Môn (Mộc) - Bạch Hổ (Kim) - (Bại tinh)" }
+  - { id: "HI.1", ten: "Hổ hàm kiếm", loai: sao, cung_ap_dung: [Mệnh, Thân], dieu_kien: "Cung Mệnh, Thân an tại Dần có Thiên Hình tọa thủ", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.31. Thiên Hình (Hỏa)" }
+  - { id: "KY.1", ten: "Tam ám", loai: sao, cung_ap_dung: [], dieu_kien: "Hóa Kỵ gặp Đà, Riêu (hội hợp)", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.26. Hóa Kỵ (Thủy)" }
+  - { id: "KY.2", ten: "Kỵ chế Liêm Tham", loai: sao, cung_ap_dung: [], dieu_kien: "Hóa Kỵ tọa thủ Tỵ/Hợi gặp Liêm, Tham đồng cung", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.26. Hóa Kỵ (Thủy)" }
+  - { id: "KY.3", ten: "Kỵ ngộ Nhật Nguyệt Sửu Mùi", loai: sao, cung_ap_dung: [], dieu_kien: "Hóa Kỵ tọa thủ Sửu/Mùi gặp Nhật, Nguyệt đồng cung", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.26. Hóa Kỵ (Thủy)" }
+  - { id: "TV.1", ten: "Tử Sát đồng cung (vua mang kiếm báu)", loai: sao, cung_ap_dung: [], dieu_kien: "Tử Vi gặp Thất Sát đồng cung", kiem_tra: tu-dong, nguon: "chuong/p2-03-3-dac-tinh-cac-sao.md > 3.1. Tử Vi" }
+  phu_luan:
+    - noi_dung: "Phú cục, Quý cục cần xa lánh Tuần, Triệt, Sát tinh, Bại tinh (trừ 19.2.9, 19.2.16, 19.2.22 gặp Sát tinh không chiết giảm); cần Khoa, Quyền, Lộc hội hợp."
+      nguon: "chuong/p2-19-19-phan-cuc.md > 19.5. Phụ luận"
+    - noi_dung: "Bần tiện cục gặp Tuần, Triệt án ngữ (trừ 19.3.1, 19.3.3) sách xét khác; gặp nhiều sao sáng sủa thì đổi."
+      nguon: "chuong/p2-19-19-phan-cuc.md > 19.5. Phụ luận"
+  ghi_chu: "Phần 4.2.x của chuong/p2-04 và mục từng cung (p2-05 … p2-15) còn rất nhiều tổ hợp sao có điều kiện nhưng không đặt tên cách — đã đưa vào chi-muc-sach.md để tra, không mã hóa."
+
+# ───────────────────────── VẬN HẠN ─────────────────────────
+van_han:
+  dai_han:
+    noi_dung: "Ghi số Cục ở cung Mệnh; dương nam, âm nữ đi thuận; âm nam, dương nữ đi nghịch; mỗi cung +10 năm."
+    nguon: "chuong/p1-10-10-khoi-han.md > 10.1. Đại hạn (10 năm)"
+  luu_dai_han:
+    noi_dung: "Từ cung gốc đại hạn (năm đầu) → năm thứ 2 ở cung xung chiếu → dương nam/âm nữ lùi 1 cung rồi trở lại xung chiếu rồi đi thuận; âm nam/dương nữ tiến 1 cung rồi trở lại xung chiếu rồi đi nghịch; mỗi cung một năm."
+    nguon: "chuong/p1-10-10-khoi-han.md > 10.2. Lưu đại hạn"
+    vi_du_sach:
+      - "Dương nam gốc Thìn 23: Tuất 24, Dậu 25, Tuất 26, Hợi 27"
+      - "Âm nam gốc Dậu 34: Mão 35, Thìn 36, Mão 37, Dần 38"
+  tieu_han:
+    noi_dung: "Khởi lưu niên theo chi năm sinh; nam đi thuận, nữ đi nghịch; cung ghi chữ năm xem là cung tiểu hạn."
+    nguon: "chuong/p1-10-10-khoi-han.md > 10.3. Lưu niên tiểu hạn"
+    khoi: { "Dần-Ngọ-Tuất": Thìn, "Thân-Tý-Thìn": Tuất, "Tỵ-Dậu-Sửu": Mùi, "Hợi-Mão-Mùi": Sửu }
+  luu_nguyet:
+    noi_dung: "Ba cách khởi lưu nguyệt hạn, sách dùng cách thứ nhất."
+    nguon: "chuong/p1-10-10-khoi-han.md > 10.4. Lưu nguyệt hạn"
+  sao_luu:
+    nguon: "chuong/p3-04-4-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.md > 4. NHẬN ĐỊNH ẢNH HƯỞNG CỦA NHŨNG SAO LƯU ĐỘNG"
+    danh_sach: [Thái Tuế, Tang Môn, Bạch Hổ, Thiên Khốc, Thiên Hư, Lộc Tồn, Kình Dương, Đà La, Thiên Mã]
+    thai_tue: { cach: "tại cung mang chi năm xem", nguon: "chuong/p3-04-4-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.md > 4.1. Lưu Thái Tuế, Lưu Tang Môn, Lưu Bạch Hổ" }
+    tang_mon: { cach: "Lưu Thái Tuế +2 cung (thuận)", lech: 2, nguon: "chuong/p3-04-4-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.md > 4.1. Lưu Thái Tuế, Lưu Tang Môn, Lưu Bạch Hổ" }
+    bach_ho: { cach: "cung xung chiếu Lưu Tang Môn", lech: 8, nguon: "chuong/p3-04-4-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.md > 4.1. Lưu Thái Tuế, Lưu Tang Môn, Lưu Bạch Hổ" }
+    khoc_hu: { cach: "từ Ngọ = năm Tý: Khốc đếm nghịch, Hư đếm thuận tới chi năm xem", nguon: "chuong/p3-04-4-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.md > 4.2. Lưu Thiên Khốc, Lưu Thiên Hư" }
+    loc_ton: { cach: "theo can năm xem (bảng như Lộc Tồn gốc)", nguon: "chuong/p3-04-4-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.md > 4.3. Lưu Lộc Tồn, Lưu Kình Dương, Lưu Đà La" }
+    kinh_da: { cach: "Lưu Kình trước, Lưu Đà sau Lưu Lộc Tồn", nguon: "chuong/p3-04-4-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.md > 4.3. Lưu Lộc Tồn, Lưu Kình Dương, Lưu Đà La" }
+    thien_ma: { bang: { "Dần-Ngọ-Tuất": Thân, "Thân-Tý-Thìn": Dần, "Tỵ-Dậu-Sửu": Hợi, "Hợi-Mão-Mùi": Tỵ }, nguon: "chuong/p3-04-4-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.md > 4.4. Lưu Thiên Mã" }
+    trung_sao_goc:
+      noi_dung: "Sách lưu ý riêng: Lưu Tang Môn gặp Tang Môn gốc, Lưu Bạch Hổ gặp Bạch Hổ gốc, Lưu Khốc/Hư gặp Khốc/Hư gốc, Lưu Kình/Đà gặp Kình/Đà gốc, Lưu Kình/Đà gặp Thất Sát đồng cung; Lưu Mã gặp Mã gốc, Lộc Tồn gốc hoặc Lưu Lộc Tồn."
+      nguon: "chuong/p3-04-4-nhan-dinh-anh-huong-cua-nhung-sao-luu-dong.md > 4.1 – 4.4"
+  quan_sat:
+    noi_dung: "Xét gốc đại hạn, lưu đại hạn, lưu niên tiểu hạn; sinh khắc giữa cung nhập hạn – Bản Mệnh, cung nhập hạn – chính diệu nhập hạn, chính diệu nhập hạn – Bản Mệnh; chính diệu nhập hạn cùng hay khác nhóm với chính diệu thủ Mệnh."
+    nguon: "chuong/p3-01-1-phuong-phap-luan-doan-van-han.md > 1.1 Quan sát"
+  ban_menh_cung_han:
+    noi_dung: "Bản Mệnh gặp tiểu hạn ở cung đặc biệt: Kim → Tý; Mộc → Ngọ; Thủy → Dần; Hỏa → Dậu; Thổ → Mão."
+    bang: { Kim: Tý, Mộc: Ngọ, Thủy: Dần, Hỏa: Dậu, Thổ: Mão }
+    nguon: "chuong/p3-02-2-nhan-dinh-ve-han.md > 2.3. Liên hệ giữa Bản Mệnh và cung nhập hạn (Tiểu hạn một năm)"
+  nhom_sao_han:
+    noi_dung: "So nhóm chính tinh thủ Mệnh với nhóm chính tinh nhập hạn (Tử-Phủ-Cự-Nhật-Cơ-Nguyệt-Đồng-Lương / Sát-Phá-Liêm-Tham / Vũ-Tướng)."
+    nguon: "chuong/p3-02-2-nhan-dinh-ve-han.md > 2.4.1. Đại cương"
+  nam_han_nam_xung:
+    nguon: "chuong/p3-02-2-nhan-dinh-ve-han.md > 2.3. Liên hệ giữa năm tuổi và năm hạn, năm xung"
+    bang:
+      Tý: { han: [Dần, Thân], xung: [Tý, Ngọ] }
+      Sửu: { han: [Sửu, Ngọ], xung: [] }
+      Ngọ: { han: [Sửu, Ngọ], xung: [] }
+      Dần: { han: [Tỵ, Hợi], xung: [Dần, Thân, Mão, Dậu] }
+      Mão: { han: [Tỵ, Hợi], xung: [Dần, Thân, Mão, Dậu] }
+      Thìn: { han: [], xung: [Thìn, Tuất], ghi_chu: "kỵ hạn đến Thìn, Tuất và cung an Thân" }
+      Tỵ: { han: [], xung: [Tỵ, Hợi], ghi_chu: "kỵ hạn đến Tỵ và cung an Thân" }
+      Mùi: { han: [Dậu, Hợi], xung: [] }
+      Thân: { han: [Ngọ], xung: [Thân, Dần], ghi_chu: "kỵ Hỏa, Linh nhập hạn" }
+      Dậu: { han: [Dậu, Mão], xung: [], ghi_chu: "kỵ Kình, Đà nhập hạn" }
+      Tuất: { han: [Tỵ], xung: [Tuất, Thìn], ghi_chu: "kỵ hạn đến Tuất, Thìn và cung an Thân" }
+      Hợi: { han: [Hợi, Tý], xung: [], ghi_chu: "kỵ Kình, Đà nhập hạn" }
+  nap_am_nam_han:
+    noi_dung: "So hành nạp âm của tuổi với hành nạp âm của năm hạn (sinh nhập / sinh xuất / khắc nhập / khắc xuất / bình hòa)."
+    nguon: "bai/44-van-han-nen-tinh-the-nao.md > Vận hạn nên tính thế nào?"
+    nguon_loai: bo-tro
+    bang_nap_am: "ngu_hanh.nap_am"
+  can_nam_han:
+    noi_dung: "So hàng Can năm sinh với Can năm hạn: sinh nhập, khắc xuất, sinh xuất, đồng can."
+    nguon: "bai/44-van-han-nen-tinh-the-nao.md > Vận hạn nên tính thế nào?"
+    nguon_loai: bo-tro
+  luu_tu_hoa:
+    co_trong_sach: false
+    nguon: "la-so (sách không có)"
+    ghi_chu: "Cả hai sách đều không có quy tắc Lưu Tứ Hóa. Script chỉ chép vị trí L.Hóa từ la-so.yaml."
+  thu_tu_uu_tien:
+    - noi_dung: "Đại hạn tốt thì tiểu hạn xấu đỡ lo; đại hạn xấu thì tiểu hạn tốt bị giảm."
+      nguon: "chuong/p3-02-2-nhan-dinh-ve-han.md > 2.1. Liên hệ giữa đại hạn và tiểu hạn"
+    - noi_dung: "Cân nhắc đại hạn, lưu đại hạn, tiểu hạn và sao lưu; đặc biệt chú ý Lưu Thái Tuế; xét Phúc Đức trước rồi Mệnh, Thân."
+      nguon: "chuong/p3-01-1-phuong-phap-luan-doan-van-han.md > 1.2. Kết hợp nhận định"
+
+# ───────────────────────── MÂU THUẪN ĐÃ BIẾT ─────────────────────────
+mau_thuan_da_biet:
+  - muc: "Tứ Hóa tuổi Canh, Tân"
+    chuan: "chuong/p1-08-8-an-sao.md > 8.23 (Canh: Khoa Thái Âm, Kỵ Thiên Đồng; Tân: Quyền Thiên Lương)"
+    bo_tro: "bai/68-tu-hoa-dem-lai-sac-thai-gi-trong-10-can.md"
+    theo: chuan
+  - muc: "An Khôi Việt"
+    chuan: "chuong/p1-08-8-an-sao.md > 8.10"
+    bo_tro: "bai/70-dau-la-ngoi-vi-chinh-xac-cua-thien-at-qui-nhan-khoi-viet.md"
+    theo: chuan
+  - muc: "Kình Dương / Đà La: vị trí và đắc địa"
+    chuan: "chuong/p1-08-8-an-sao.md > 8.6.1 (Kình luôn trước, Đà luôn sau Lộc Tồn); chuong/p2-03 > 3.14 (cả hai đắc ở Thìn Tuất Sửu Mùi)"
+    bo_tro: "bai/37-chinh-khong-bang-chieu-chieu-khong-bang-giap.md (Kình Đà đổi chỗ theo chiều thuận/nghịch; Đà miếu ở Dần Thân Tỵ Hợi)"
+    theo: chuan
+
+# ───────────────────────── THIẾU QUY TẮC ─────────────────────────
+thieu_quy_tac:
+  - "Lục hại: sách chuẩn không có; sách bổ trợ chỉ nhắc tên một lần, không có bảng → dùng bảng mặc định (nguon: mac-dinh)."
+  - "Lưu Tứ Hóa (Tứ Hóa theo can năm xem): cả hai sách không có."
+  - "Thứ tự / mức ảnh hưởng chung giữa chính tinh tại cung, tam hợp, xung chiếu, nhị hợp, giáp: sách chuẩn không có. Câu 'chính không bằng chiếu, chiếu không bằng giáp' (bổ trợ, bài 37) xếp giáp mạnh nhất và tác giả giới hạn cho bộ Nhật Nguyệt — chưa chốt (xem quan_he_cung.muc_anh_huong)."
+  - "Tuần/Triệt ảnh hưởng sang cung chiếu (tam hợp, xung): không sách nào nói."
+  - "Quy tắc Tuần đậm/nhạt ở cung nào: sách bổ trợ chỉ nói cho Triệt (theo âm dương của Can); Tuần không có."
+  - "Bảng miếu/hãm đầy đủ 5 mức cho phụ tinh: sách chỉ ghi 'đắc địa' cho một số sao; không có bảng cho Khôi Việt, Tả Hữu, Lộc Tồn, Tứ Hóa (trừ Kỵ)."
+  - "Định nghĩa 'sáng sủa tốt đẹp' / 'mờ ám xấu xa' bằng độ sáng: sách không quy định — dùng quy ước người dùng xác nhận (meta.do_sang_3_muc): M/V/Đ sáng, B trung bình (cần xét tay), H mờ ám."
+  - "Cách 19.1.1 Tài Ấm Giáp Ấn: sách không nói 'Tài' là sao nào; điều kiện ghi chưa đủ → do_tin_cay: thap."
+  - "Định lượng 'nhiều Sát tinh' trong cách cục (19.3.2, 19.3.3, 19.3.5): sách không có."
+  - "Danh sách 'cát tinh' gộp: sách không có; dùng cách chia cat_tinh/sat_tinh của la-so.yaml."
+  - "Lưu đại hạn năm đầu và năm thứ hai khi tuổi nằm ở giữa: sách chỉ có thí dụ, không viết công thức — script mã hóa theo đúng hai thí dụ."
+  - "Lưu sao khác ngoài 9 sao (Lưu Văn Xương, Lưu Văn Khúc, Lưu Khôi Việt, Lưu Đào Hoa, Lưu Hồng Loan, Lưu Kiếp Sát…) có trên lá số tuvi.vn: sách không có cách an."

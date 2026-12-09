@@ -1,0 +1,32 @@
+0.275	0.920	0.513	（11） Cung huynh de cing la cung vi khi s6 cia cung tat ach，
+0.212	0.898	0.576	truing hop Hoa Ki b cung huynh de, la chi ve thei chat cia menh tao
+0.212	0.878	0.576	khong duroe tot, lic mic benh co sirc die khing yiu. Lic minh too
+0.216	0.853	0.572	den tuoi trung nien, cin phai kitm tra sirc khoe dinh ki, de du phong
+0.212	0.833	0.167	cac chimng cip tinh.
+0.271	0.810	0.517	（12） Vi cung huyrh de cr b cung vi thien di cia cung no bie.
+0.216	0.788	0.576	them vio do la y cia ditu （6） grtma minh tgo va ban be tot mhit la khong
+0.212	0.767	0.576	nen qua Lai tiin bac, neu khong se rat de xhy ra phitn phirc; cung huynh
+0.216	0.745	0.572	de ci Hoe Ki khong nhimg chi ve bin thin se bi tom that, ma con vi H6a
+0.216	0.722	0.431	Ki din xung cung no bok, ma tinh ban co the bi tSin hai.
+0.212	0.610	0.576	huynh de co lien quan voi tien bgc, va cang co the thiy mot cach rat
+0.212	0.590	0.576	ro ring tneing hop Hon Ki & cung huynh de ti co tink ph& hoai ve
+0.212	0.568	0.160	tten boc, tai chinh.
+0.271	0.523	0.353	4.5.3. Hoa K/ |oim sinh］ o cung phu the
+0.271	0.478	0.517	Trong Ti Vi Dfu S6, ham nghia dalu tien cia cung phu the la
+0.223	0.457	0.554	loi bifu cho ngwii phoi ngau， "mot nia kia" cia menh tqo; nhum
+0.227	0.435	0.550	et ve huyin nghia thi vuot xa fang g nghia "dai bieu cho nguoi phe
+0.212	0.412	0.576	ngau"： Quan sAt cung phu the khong nhimg thly duoe cach nhin.
+0.212	0.392	0.576	thai do, vh ditm.chdip trube ddil vol tinh yeu cia bin than menh tao：
+0.212	0.370	0.576	ma con co thE blet duge lic binh thubng hai nguiri sding voi nhau the
+0.216	0.350	0.572	nio, quan he dia viglira hai ngubi ra sao. Vicung phu the la dai bieu
+0.212	0.327	0.576	cho hon phbi cia hai ngwoi, nen con co the thlly duoc sau khi ket
+0.212	0.305	0.576	hon, menh tao se bien doi nhur tht nao? Trurimg thanh hon, hay hon
+0.216	0.280	0.572	nhan se anh hurong den su thang tram cua cugc dbi menh tgo. Cho
+0.216	0.258	0.572	nen cung phu the khong don thuin dai bifu cho nguii phoi ngiu
+0.216	0.237	0.572	mot cach don gian nhur viy, ma thuing thuong con c6 the bifu thi
+0.216	0.213	0.257	cac budc ngoic cua menh van.
+0.271	0.193	0.517	Nbi chung, Hba Ki d cung phu the la ngim bao nbi buin lo
+0.216	0.172	0.569	tham kin nhat cia menh.tao chinh la chuyen tinh cam, ro rang la
+0.216	0.150	0.572	menh tao thure su quan tam "mot nia kia"， nhung luon cam thay
+0.216	0.098	0.033	222
+0.487	0.105	0.301	TRLNG CHAL TI/ VI BAU SO-TUHOA PHAI

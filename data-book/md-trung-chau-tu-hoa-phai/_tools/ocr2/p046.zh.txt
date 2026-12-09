@@ -1,0 +1,32 @@
+0.308	0.919	0.382	1.8. KHAI NIEM LAP THAI CUC VA CUNG CHUC HOAN Y！
+0.349	0.875	0.346	Trong Ti Hoa phai, tiry theo chi de muin hoi ma ching ta
+0.308	0.852	0.387	chon mot cung chic Lam bin vi. day goi la lip thai cyc. Cung Iip thai
+0.308	0.832	0.387	cuc se dugc tinh Ia cung "1"， chc cung con Iai se theo do ma hodn vi
+0.308	0.810	0.308	theo thir tur dE cung cip thing tin cho chi dE dang tim.
+0.349	0.790	0.346	Thong thuing trong trang thai cung chie hosn vi dieu rat dl
+0.308	0.769	0.387	hon loan Ia lhm sao phin bitt chi the va khich the. Vidu. cung dien
+0.308	0.746	0.387	iradh lh cung vi huyrh de ldc cung quan lk lip thai cuc. Lic nby
+0.308	0.724	0.387	cung quan Ifc la chi the （lhp thli cpc）， cung vi huynh de la khach
+0.308	0.702	0.387	the vi vay phai noi su nghitp cis menh tpo nhu thf nbo khi co quan
+0.308	0.680	0.385	he voi anlh em, dong su: mh khong the noi su nghitp cua anh em，
+0.308	0.660	0.195	dong su cia menh tfo nhu the nbo
+0.349	0.618	0.177	1.8.1. Cung mfnh Ifp thal cyc
+0.346	0.576	0.082	•Cung mfnh
+0.349	0.552	0.346	Ding di xem tinih tinh, cir chi, hini tugag b ngoli cia minh
+0.308	0.530	0.262	too: menh cich cao hay thiip: vin the tin thitn
+0.346	0.510	0.349	• Cung vi huynh de cia cung mfnh Lip thai cyc lh cung
+0.308	0.488	0.059	huynhOe
+0.349	0.466	0.346	Xem ch tinh va hinh vi cis anh em va cin me. cich cuc cia
+0.305	0.444	0.115	ho cao thaip the nio.
+0.346	0.423	0.346	• Cung vi phu the cis cung mfnh Lip thai cyc lh cung phu
+0.305	0.402	0.026	the：
+0.349	0.379	0.344	Xen ngubi phbi ngiu dsi voi menh tpo tft xsiu the ndo; nguoi
+0.308	0.357	0.200	phoi ngiu co cich cuc cao hay thap.
+0.349	0.335	0.321	• Cung vi tir na cio cung minh lip thai cyc la cung tir nir
+0.349	0.313	0.344	Ding de xem ch tinh, hanih vi cia con chi va quan he doi dail
+0.308	0.293	0.369	giia menh tao voi conicai: tinh hinh tieu xai tifn bgc cia minh tao.
+0.346	0.269	0.346	• Cung vi tai bach cua cung minh lip thai apc la cung tai
+0.308	0.251	0.031	bach：
+0.346	0.226	0.346	Xem tinh trang tien bac, ning luc tai chinh cia menh tao co
+0.308	0.204	0.385	cich cuc cao thap thE nao; xem khuynh huing nghe nghitp thich
+0.308	0.182	0.026	hop.

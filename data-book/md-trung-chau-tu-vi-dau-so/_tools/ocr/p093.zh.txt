@@ -1,0 +1,34 @@
+0.137	0.936	0.680	Da （La）， Luru Xurong, Luu Khic, Hoa Luru Loc, Ho：. Luu Ouyen, t
+0.138	0.916	0.248	Luru Khoa, Hoa Luu Ki.
+0.216	0.893	0.637	Trong do, cac luru dieu nhu "Thien Khoi, 1nta Viet, Kini，
+0.138	0.869	0.713	Duong, Da La, Loc Ton"， va cac sao Luru "Ti Hoa" deu an giong :hu
+0.138	0.849	0.368	phurong phap an sao d nguyen cuc.
+0.215	0.806	0.169	1.8.46. Tieu han
+0.216	0.781	0.639	VE van de tieu han, Luc Ban Trieu lan Vuong Dinh Chi khi
+0.138	0.758	0.715	luan menh deu chi ding Iurunien, khong ding tieu han, vi vay d day
+0.137	0.737	0.169	khong ban den.
+0.216	0.693	0.279	1.8.47. Luru nien Thai Tue
+0.216	0.670	0.641	Khi luan doan luru nien, cain phai lay luru nien Thai Tue lam
+0.138	0.647	0.719	chi, luru nien Thai Tue chinh la cung do luru nien hifn hanh. Vi dy
+0.138	0.625	0.717	nhu nam Giap Ti thi lay cung Ti lam vi tri Thai Tue; nam Binh Than
+0.140	0.600	0.715	thi lay cung Than lam vi tri Thai Tue,v.v... Xem cat hung mot nam，
+0.140	0.578	0.715	phai lay cac sao d tam phuong tir chinh cia vi tri Thai Tue nam do
+0.140	0.557	0.715	ma dinh. Luu difu thi dya vao can cia nam do de khbi, khong ding
+0.137	0.533	0.149	can cia cung
+0.216	0.511	0.639	Muon tim hieu ti mi van trinh trong mot nam,phai lay cung
+0.138	0.488	0.717	luru nien Thai Tue lam cung menh cia nam do, chieu theo thir ty 12
+0.140	0.466	0.713	cung la huynh de. phu the, v.v...di nghich ma bai bo, van trinh
+0.142	0.444	0.711	trong mot nam cia vg chong. con cai, tien tai, v.v...deu co the luan
+0.140	0.422	0.717	doan. Khi imng dung. phai lay cac sao cat hung cia dai han lam"the"，
+0.137	0.399	0.610	•m Lr sao cat hung cia luru nien la"dung" de tham khao.
+0.215	0.354	0.225	1.8.48. ：n Bau Quan
+0.215	0.332	0.619	Khau quyet an tau Quan theo chi cia nam, thang, git sinh.
+0.217	0.307	0.142	Nguyen vin：
+0.218	0.285	0.380	太岁宫中便起正；逆回数至生月停.
+0.220	0.262	0.378	此宫顺流子时位；流于生时安斗君.
+0.217	0.237	0.354	Thai Tue cung trung tien khdi chinh：
+0.217	0.214	0.338	Nghich hoi st'chi sinh nguyet dinh.
+0.217	0.191	0.297	Thi cung thuan luu Ti thoi ui
+0.218	0.171	0.308	Litu chi thdi sinh an Dau Quan.
+0.141	0.106	0.233	KHAM THIEN GIAMBI CAP
+0.809	0.106	0.043	"

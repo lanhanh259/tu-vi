@@ -1,0 +1,11 @@
+0.216	0.920	0.569	Hoa Quyien d cung vi quan I6c cia cung tir nir, co thi dodn con cai co
+0.219	0.897	0.561	chi hubng cao, biet tur lp, tr cuong va co tur ai: ngoai ra, vin trinh
+0.219	0.875	0.561	hoe hanh cia con cai cing kha tot: Nhumg cing vi anh huing cia
+0.216	0.853	0.569	Hoa Quyan, quan he gitra menh tao voi con cai khong duroc hoa hop.
+0.219	0.787	0.565	ruong hop Hoa Quyen & cung vi khi s6 cta cung tir ni, neu xem vi
+0.212	0.765	0.576	cong ti kinh doanh, co dong hop tic, thi chi ve hieu qua kinh doarh
+0.212	0.743	0.078	kha tot.
+0.219	0.655	0.561	thifu hoa ding, nen se tao nhftu Ap lurc khiein menh tgo cam thlly od
+0.219	0.635	0.494	surngan cach voi cip tren, kh6 tro chuyin trao d5i voinhau.
+0.212	0.500	0.576	ra, roi phin tich ti mi "thiy tuong" cin chic sao, trong db chon ra tinh
+0.212	0.477	0.424	hudng img nghifm co nhitu kha ning xay ra nhat.

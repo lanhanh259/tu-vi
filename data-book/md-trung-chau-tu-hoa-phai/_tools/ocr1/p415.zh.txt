@@ -1,0 +1,34 @@
+0.271	0.920	0.390	Cung quan l6c phi H6a Loc nhip cung tir nir：
+0.275	0.898	0.457	Co the kop tac lam an voi nguoi khac, phat tritn rat tot.
+0.271	0.878	0.517	Di xa kiem tien, co thg lam an kinh doanh nganh giai tri hosc
+0.208	0.853	0.353	bit dong sin, co the mo cong ti. mi tiem.
+0.268	0.832	0.182	Cing dic6 dio hoa.
+0.271	0.785	0.413	Cung quan loc phi Hoa Loc nhap cung tai bach：
+0.271	0.763	0.517	Diu tur sang lip co nghiep lam an, nguin tien humg vuong co
+0.216	0.743	0.520	the kiem tien, kitm duoc tien se tai dhu tu, khong lo thitu von.
+0.268	0.718	0.524	Dua vio ban thin de kitm tfen, cong vifc hay su nghitp kiem
+0.212	0.698	0.416	durge nhieu tien, nfu di lam se huong luong cao.
+0.271	0.653	0.405	Cung quan Ioc phi Hoa Loc nhap cung &st ach：
+0.271	0.632	0.517	Cong vitc hay sur nghifp gip nhitu co hoi tot, thuing duoc
+0.212	0.610	0.375	quy nhan di bat, naing do, thang tien nhanh.
+0.268	0.588	0.520	Lim vifc ban ron, c6 co hoi phat trien theo nhitu hudng，
+0.212	0.567	0.472	thuring duroc hoc top mheng kien thire chuyin mon moi.
+0.264	0.543	0.528	Lam viec trong tam trang vui ve, cong viec phat triein rit binh
+0.212	0.522	0.123	on, thuan lot.
+0.271	0.477	0.416	Cung quan I0c phi Hoa Loc nhap cung thien di：
+0.271	0.453	0.520	Cong vifc hay sur nghitp co the phat trien o phuong xa, nen
+0.223	0.432	0.558	hai pha thi truong nubc ngohl; ra ben ngodi co the dhic y. duo
+0.219	0.408	0.468	ihieu quy nhin tuong tro, thich hop mau dich, buon bin
+0.271	0.387	0.524	Tur Lap kitim tien, co tht ngubi phdi ngiu cang thinh tu tai
+0.216	0.365	0.543	phi, ngubi phoi ngiu cang se dau tur vio sur nghiep cia menh to0
+0.271	0.345	0.517	Rst co duyen voi nguoi chung quanh, nhat la ngubi khas
+0.208	0.320	0.045	gi0.
+0.271	0.275	0.405	Cung quan loc phi Hoa Loc nhap cungno boc
+0.268	0.255	0.524	Ban be hoje nhan vien co the giuip menh tao kitim tien, cong
+0.208	0.233	0.130	vifc thuSn loi.
+0.268	0.210	0.528	Co thi hop tic lam in voi ngudi khac; sing hoa hop vi dong
+0.208	0.187	0.074	nghiep.
+0.271	0.165	0.524	Ding tfen nho ngubi ta gioi thieu de dugc thang quan tiin
+0.212	0.145	0.048	chirc.
+0.212	0.095	0.033	416
+0.494	0.102	0.301	TRUNG CHAL TIYV DAU SO -TEHOA PHAI

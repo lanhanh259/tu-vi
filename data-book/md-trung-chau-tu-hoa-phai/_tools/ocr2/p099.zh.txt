@@ -1,0 +1,14 @@
+0.490	0.685	0.023	H.S
+0.349	0.641	0.346	Cung menh vo chinh ditu o Din hoic Thin, d6i cung la
+0.308	0.621	0.203	Thii Duong, Cu Mom： （emn hinh®）
+0.318	0.498	0.044	Vhe Log|
+0.318	0.465	0.028	ATAC
+0.487	0.338	0.026	H.6
+0.349	0.295	0.344	Thong thuing truing hop cung mfnh va cung phu the deu
+0.305	0.274	0.387	vo chinh difu, ma cung phic dic cing vo chinh difu, se di co hitn
+0.305	0.253	0.387	tuong i churg nhu vg ching mi khing ket hon. C6 the gia cinh cia
+0.308	0.232	0.382	menh tgo khong te nhumng trong gia dinh c6 vihn de phire tap, mi
+0.308	0.210	0.382	hokn cinh gia dinh cia ngwoi phai nglu cing khong dom thusn, che
+0.305	0.187	0.385	nen hai nguoi co the chi & dhung nhur vo chiing ma khong ket hon.
+0.305	0.165	0.387	Neu cung phic dirc thiy Vin Xuong, Vin Kihiic, thi se pha duoc tinh
+0.305	0.114	0.079	THIEN CO LIAN

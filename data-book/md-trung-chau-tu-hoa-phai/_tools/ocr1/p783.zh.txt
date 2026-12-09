@@ -1,0 +1,38 @@
+0.212	0.920	0.576	tim lai nhan cung? Ditu niy c6 quan he dtn vifc menh tao thuos
+0.212	0.897	0.576	menh caich tu lap hay cin phai dua vao ngubi khac. Menh ban nay
+0.212	0.877	0.576	can nam sinh roi d cung phu the, lay tuong: phai thanh gia that roi，
+0.212	0.853	0.580	Loc, Quyen, Khoa moi hien hien cai hay, cai tot cia ching: khong ke
+0.212	0.830	0.532	hon thi chung khong giup ich gi cho su phat trien cua menh tao.
+0.275	0.810	0.517	Cung tat ich cia nguyen cuc co Thien Co Hoa Loc ［nam sinh］
+0.212	0.787	0.576	toa thi, lai tu Hoa Khoa. Hoa Lec ［nam sinh］ o cung tat ach la thufe
+0.212	0.765	0.580	vie menh cach tu lap, ca tinh lac quan, co duyin voi nguwbi, nhumg
+0.212	0.742	0.580	kha lno tam, do Lic chitu cung phu mau nen thich hop lam nhin
+0.212	0.720	0.576	vien cong vu: ngodi ra, tu Hoa Khoa la chi vi co tien tieu xai se biet
+0.212	0.698	0.580	tiet che. Thien Luong Hoa Quyin Inim sinh］ c cung dien trach, Ti
+0.212	0.678	0.580	Vi H6a Khoa Inam sinky loi tu H6a Loc o cung tai bach: hai cung
+0.216	0.653	0.572	dien trach vi cung tai bach tuy deu la "nga cung"， nhung cung tail
+0.212	0.633	0.576	bach co Hoa Khoa ［nim sinh］ toa thi. la y tuong: kiem tien 6n dinh，
+0.212	0.610	0.576	co dieu, tur Hoa Loc la "Loc xuae, la g tuong: hao t6n, dhy Ja khuyet
+0.212	0.587	0.216	diem cia menh cach nay.
+0.271	0.565	0.520	Tal Am Hoa Ki ［nam sinhl o cung huynh de. Ki d cung nibo
+0.212	0.545	0.576	chinh Ia thitu no d cung do. Thai Am cha ve phai no, la y tuong：
+0.212	0.522	0.580	ngodi chuyen hifu thu8n d6i voi me, chi em gsi cang Ih moi lo lng
+0.212	0.498	0.580	cin minh tgo, chi cm gdi nfu gip vin de ve tien bac nhat dinh se tim
+0.212	0.475	0.576	menh tgo da xin giip do, nhung dimg hi vong se tra Ial. Ngohi ra，
+0.212	0.453	0.576	H6a Ki ［ndm sinh］ ton cung huynh de vh xung cung no boc, la chi ve
+0.212	0.432	0.576	se Iao t6n tam luc vi chuyfn cia ban be, nhumg khong nen co mai
+0.212	0.408	0.580	quan he hop thc voi ban be; cung huynh de xung cung n6 bie, cing
+0.212	0.385	0.576	la xung cung vi tat ach cia cung phu the, la y tugng: nguoi phai
+0.212	0.365	0.257	ngiu khong duroc khbe manh.
+0.268	0.343	0.524	Trin Ii thuyft minh ve menh chch co bin, kEt din ching ta
+0.212	0.320	0.539	xem hanh han de quan sat tinh hinh cat hung cia menh ban nay：
+0.271	0.298	0.517	Menh tao la am nam thubc vin di nghich, hifn cung menh
+0.212	0.275	0.580	cia dai vin di qua dai vin thi 3 tring voi cung phu the cia nguyin
+0.212	0.253	0.576	cuc, dang budc vao dai vin thir 4 tring voi cung tir nir cia nguyen
+0.212	0.232	0.580	cuc. Vi vay ching ta se liy trye tiep dai van thi a de luin giai. cung
+0.216	0.208	0.572	menh cua dai van tring voi cung tir nir cia nguyin cuc, cung tir ni
+0.216	0.187	0.572	cia nguyen cuc chi ve con cai, dao hoa, thuoc ha, diu tu, hop tac va
+0.216	0.165	0.572	gtao te. Noi cich khic, cung minh cin dai vin den cung tir nir，
+0.212	0.145	0.416	khong co lien quan gi den s tinh cia cung tir nir.
+0.216	0.093	0.033	7¼4
+0.491	0.098	0.301	TRUNG CHAL TU Y DAU SO -TUHOA PHAI

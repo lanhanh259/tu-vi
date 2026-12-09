@@ -1,0 +1,38 @@
+0.136	0.937	0.491	Thien Hinh, thi trong dai han nay se phat benh.
+0.214	0.916	0.612	Lay truong hop tren lam vi du, ban do:co the thay di.
+0.136	0.895	0.398	phain nao phep tac luan doan tat benh.
+0.214	0.871	0.641	Ding Dau So luan doan tat benh, hoan toan iajy nguyen li
+0.136	0.849	0.717	ngi hanh am duong cia Dong y lam can cir, cho nen rat kho iuin
+0.136	0.826	0.717	doan ket hap voi ten goi cac benh theo y hoc hien dai. Dubi day xin
+0.136	0.804	0.620	trinh bay mot so nghien ciru doi chieu cia Vuong Dinh Chi.
+0.213	0.781	0.639	Lien quan den tri thuc va nguyen li ngi hanh sinh khac va
+0.136	0.758	0.425	ngu tang uc phu, xin gioi thieu nhu sau：
+0.211	0.737	0.641	"Tam" （tim） thuGc hoa， "tieu truong" （ruot non） cing thuoc
+0.138	0.714	0.682	hoa; hoa cing la he tuan hoan va he than kinh; o ngi quan la luroi.
+0.211	0.693	0.641	“Can" （gan） thuoc moc， "dam" （mat） ciing thuoc moc; moc
+0.136	0.669	0.394	cing la he noi ret; o ngi quan la mat.
+0.211	0.648	0.643	"T” （tuyeh tuy, la Jach） thuGc tho， "vi" （da day） cing thupc
+0.138	0.625	0.513	tho; tho cing la he tieu hoa; d ngi quan la mieng.
+0.211	0.604	0.643	"Phe” （phai） thuoc kim， "dai truong" （ruot gia） cing thuoc
+0.138	0.580	0.491	kim; kim cing la he ho hap; d ngi quan la mii.
+0.211	0.558	0.641	"Than"' thuoc thiy, bang quang cing thuGc thiy: thiy cing
+0.136	0.535	0.598	la he thong bai tiet va co quan sinh duc; o ngi cung la tai.
+0.214	0.513	0.639	Can cir ngi hanh sd thupc nay, duong nhien co the biet benh
+0.138	0.490	0.715	a dau, nhu gap Vi Khic o cung tat ach, co sat tinh, vi Vu Khuc thuoc
+0.137	0.468	0.715	am kim, chi va am kim bi ton thurong, cho nen benh d phe hoicdai
+0.138	0.446	0.715	truong; nhumg vi co kim khac moc, neu Vi Khiic hei hop voi cac sao
+0.138	0.424	0.715	qua manh, nhu Hoa Loc, Hoa Quyen, Hoa Khoa va cac sao cat, thi
+0.137	0.402	0.715	kim thinh se lam ton thuong moc, co kha nang gan, mat, mat se mac
+0.138	0.379	0.713	benh, do do cing co tha hi mat vang, viem gan, v.v.. NEu cung
+0.137	0.357	0.715	minh gap cac sao sat, hinh, ki thi co tha can cir vao day ma suy ra de
+0.138	0.334	0.060	djnh.
+0.215	0.314	0.639	Can cir nguyen li ngi hanh turong khac, cd the biet mot sa
+0.138	0.289	0.368	quy luat co ban de xem ve tat benh：
+0.213	0.270	0.639	Hba bi thiy khac, thiy qua manh, chi ve cac benh & rim va
+0.137	0.247	0.715	ruot non, he tuain hoan va he thain kinh, hoic dau luoi va khoang
+0.138	0.220	0.076	mieng
+0.216	0.204	0.634	Moc bi kim khac, kim qua manh, chi vE cac benh 6 gan mgt.
+0.138	0.180	0.218	he noi tiet, hoacmat.
+0.214	0.159	0.639	Tha bi mac khac, mpc qua manh, chi vE cac benh t da diy.
+0.138	0.113	0.230	KHAM THIEN GIAM BI CAP
+0.803	0.112	0.039	301

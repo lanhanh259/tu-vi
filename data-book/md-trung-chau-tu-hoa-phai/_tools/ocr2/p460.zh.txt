@@ -1,0 +1,36 @@
+0.310	0.918	0.390	dong thuing hay Lam ra nhimg chuyin 16 mang, sau d6 hsi hin
+0.310	0.896	0.387	khong thoi. NEu t5 hop sao niy o cung minh, ci kha ning la nguoi
+0.313	0.877	0.382	wung ding, tinh khi xit, lai de hai hin ve sau; nflu G cung thi bach，
+0.310	0.850	0.387	c6 kha nang la nguii lam vifc tich ouc. mau le. nhumg thuing lai lam
+0.313	0.828	0.382	roi fung: o cung quan lc la nguoi co tinh khi xung ding. ning nay，
+0.310	0.808	0.385	thitfiu suy nghi. C5 nhin ndi "chin thiy trin duing , c6 lE lh vi tinh
+0.310	0.785	0.387	qus xung ding, nhung debi "chin thiy,cin phii co them dieu kien
+0.310	0.766	0.031	khic.
+0.349	0.742	0.346	That Sit dfe toa d cung mfnh co khi nlng th tinh tudng gia，
+0.310	0.721	0.387	nhd ton gihc, van nhin, nghe thuft gia, khong theo con duing khoa
+0.310	0.699	0.385	cir. Con "Litm Trinh, Thit Sar thi mfnh, lai c6 kha ning Ih chd
+0.310	0.677	0.387	doanh nghifp： "Ti Vi. That Sir thi minh thi c6 khi nlng la nhin
+0.308	0.655	0.387	vien trong nginh tien t6. Neu them vho sh hda, vh che sao nhd, thi co）
+0.308	0.630	0.387	ngin van kha nins co the xdy ra, cing kho ndi ho otrong &idi nghitp
+0.310	0.611	0.385	ww. van hoc nghe, thuft giot mua bin c6 phifu, hay o tren chitn
+0.310	0.591	0.385	trubngl Cing kho noi ngwoi co tinh khi xfi, ning tinh thin choing
+0.310	0.566	0.385	d5i lai thich hop lam cing tic nghitp vu. Thill Slt ning tinh thin
+0.310	0.544	0.385	chdng dsi, nen kho noi co Tir Vi thi nhat dinh Ih clu nf nguyin tdc，
+0.308	0.524	0.387	khong gioi quyin bitn! Noi tom Lai xem minh cing duoc, xem ch
+0.308	0.500	0.387	tinh cing xong, dfu phai xem xet toln bo mfnh bdn, phai bait diu tir
+0.308	0.480	0.387	cung menh roi khukih dai ra che cung khkc, khong durge chi dua vho
+0.310	0.456	0.382	chinh tinh thi meinh roi phin mndt chch don giin rang ho "vul ve，
+0.308	0.434	0.074	hanh phuc！
+0.349	0.394	0.238	Ua difm cia ngudf c6 That Sit toa menh：
+0.346	0.372	0.346	•Co tinh cich cia mot vi tuing co the die lhp xir li ngoai vu，
+0.308	0.348	0.385	cing co ning Iuc vE hinh chinh kinh doani, sing subt, quh quyet，
+0.308	0.327	0.387	Iirh dam, ha khac, khong ndi Su, khong cuil bira, ch tinh crong
+0.308	0.305	0.387	cuing thing thin, khong gifn mh c6 uy. co the lam cho moi ngubt
+0.310	0.283	0.049	tin phuc
+0.346	0.263	0.349	• Co ning Juc tri tinh ke hogch; hinh ding theo If tri, tinh
+0.310	0.241	0.385	cach dbc Iip, khong so kh6 khin, c y chi kitn cuing vugt qua tro
+0.308	0.221	0.387	Iure va churbng ngai, lh ngubi thue dung Neu co the boi during them
+0.308	0.197	0.385	tinh nhin nai, ben bi thi c6 thef lfp nghitp thinh cing, nhumg cuix
+0.303	0.177	0.138	'doi kia lao tam, vat va
+0.346	0.155	0.346	• Ngubi co That Sit tge menh, tam phuong tat phai hpi hop
+0.495	0.113	0.197	TRLNG CHAU TU VI BAD SO - TC HOA PHLAI

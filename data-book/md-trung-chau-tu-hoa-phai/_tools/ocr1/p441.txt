@@ -1,0 +1,24 @@
+0.271	0.918	0.517	Người phối ngẫu có khí chất, có phong độ, công việc thuận
+0.212	0.893	0.576	lợi có danh vọng, cũng có trợ lực cho công việc hay sự nghiệp của
+0.212	0.873	0.093	mệnh tạo.
+0.279	0.828	0.401	Cung phúc đức phi Hóa Khoa nhập cung tử nữ:
+0.275	0.808	0.506	Ra bên ngoài kiếm tiên ít gặp sóng gió, sinh hoạt gia đình ổn
+0.216	0.785	0.509	định, nhà ở trang nhã thoải mái, cuộc sống hôn nhân ổn định.
+0.275	0.741	0.432	Cung phúc đức phí Hóa Khoa nhập cung tải bạch:
+0.271	0.718	0.517	Được tố nghiệp trợ lực, tài chính ổn định, dùng tiên có kẽ
+0.212	0.690	0.487	hoạch tốt, không lăng phí, trong cuộc đời lt gắp sóng sió...
+0.271	0.652	0.424	Cung phúc đức phí Hóa Khoa nhập cung tật ách:
+0.283	0.497	0.416	Cung phúc đức phi Hóa Khoa nhập cung thiên đi:
+0.279	0.477	0.502	Có phúc ấm tổ tiên, ra bên ngoài gặp nhiều quý nhân, bình ar
+0.219	0.455	0.223	thuận lợi, tinh thăn vui vẻ.
+0.271	0.432	0.253	Cuộc sống hôn nhân ên n.
+0.275	0.388	0.420	Cung phúc đức phí Hóa Khoa nhập cung nô bộc:
+0.275	0.365	0.476	Thích trợ giúp bạn bò, sống hòa hợp với bạn bì, đông sự.
+0.271	0.312	0.520	Cún vợp hón g vệp hà sa Khieph tư cung hanh động đều có
+0.223	0.278	0.558	kế hoạch, không gấp gáp xông tới, mà đi từng bước, đễ được quý
+0.223	0.258	0.375	nhân giúp đõ, đề bạt, cũng dễ có thanh danh.
+0.275	0.200	0.509	Cunh phúc chức phì Báa khoi nhặp cun diên trạch người la
+0.227	0.168	0.234	ho tiên, nhưng không nhiều.
+0.264	0.145	0.528	Gia giáo tốt, có thể giữ thành quả; về tài chính, có thế cản đổi
+0.216	0.098	0.033	442
+0.491	0.102	0.297	TRUNG CHÂU TỬ VI ĐẢU SỐ - TẾT HÓA PHÁI

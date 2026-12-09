@@ -1,0 +1,35 @@
+0.308	0.918	0.387	hoic Dau, o cung phu the se la Thitn Luong, Thien Luong c6 tinh
+0.308	0.894	0.387	chat co dic vi hinh khikc, bil cir sao niho trong s6 cfc sao sau day：
+0.305	0.874	0.390	Hoa Tinh, Linh Tinh, Kinh Drong, Di La ma ding cung voi Thitn
+0.308	0.854	0.387	Luong, tham chi kE ch Vin Xuong hay Vin Khic ding cung, cing
+0.308	0.830	0.387	deu co the thinh phs cuc vE hin nhin. Goi la "phs cuc" co nghia la，
+0.308	0.810	0.387	chura timg bubs qua cinh cia hon nhan, cing co the timng burbs qua
+0.305	0.786	0.390	nhumng khing vio. Neu nbi lh do Thifn Lurong the quli, thi cing
+0.305	0.766	0.390	khong ding holn toln, bef vi dieu chi yfu nhlt vin lh quan nifm vi
+0.305	0.744	0.318	thai do cia menh tao ddi woi cufe doi, dsi woi hon nhin
+0.349	0.721	0.346	Ngvoi dan ong nhay vio cung phu the cia phu nir Thien
+0.305	0.699	0.390	Ding thi menh, thing thuing phlt c thinh tuu, nhung chi co
+0.305	0.678	0.390	thanh tuu thoi thi vin chua di, cin cin phai c6 tinh quan tim chim
+0.308	0.655	0.385	sos, diu dang, dGng thoi cing phll co khi chit kin dho va thanh rhia
+0.305	0.635	0.390	Ing man, moi co the "kat bop hai trli tim vinh viln"， nfu khong chl
+0.308	0.611	0.387	co the nily sinh tinh yiu trong tholing chde. Boi vi nc minh Thitn
+0.308	0.591	0.387	Ding co tfm nhini cao, tm tur wf nhi quan sit nhay ben, nen doi voi
+0.308	0.567	0.385	mau dan ong khong thich hop, ho khing mufh tfp xic, mfc di no
+0.305	0.547	0.387	menh Thien Ding khd nhu thuln, trong co ve rit de gin gul, than
+0.305	0.524	0.369	thiet, nhung thai do ddi woi hin nhin Lal co yeu ciu phil holn mi.
+0.351	0.503	0.344	Hon nhin cia ni menh Thin Ding cin c6 thf c hitn tuong
+0.305	0.481	0.387	gin nhau thi it mi xa nhau thi nhifu; d5i tuyng cia ho neu Lh ngudd
+0.305	0.460	0.387	trong nginh tur phap, phap lult. bhc st giing vien holc giko vien, thi
+0.305	0.439	0.387	khd ning hoe nhin thinh Lip voil tfn sult khi cao, clng co thE duy
+0.305	0.418	0.087	tri cho deh gia.
+0.349	0.374	0.174	Cung phic dire c6 Tham Lang：
+0.349	0.352	0.344	Phin nhieu Tham Lang o cung phde die la ngutfl c6 tinh xem
+0.305	0.328	0.387	Ihuing rat ning holc nguot ho yeu hay nguaoi yiu ho deu qus
+0.305	0.308	0.387	nhieu, khing biet Lam cich nto dE bubng bo Nhat la Tham Lang
+0.305	0.288	0.387	H6a Lok, nfiu sau khi kEt hon mi dho hou vin khong nging thi rat
+0.305	0.264	0.387	phitn phikc, nhu vay se khong bing "dia gion mnit moi" roi thu long
+0.308	0.244	0.385	Lgi ma ket hon, bbi vi quan he hon rhin nfi cho cing d6 la hop ding
+0.305	0.221	0.282	hai nguii dong j nguyin the'mndt vo mbt ching..
+0.349	0.178	0.167	Cung phic dirc c Phi Quin：
+0.349	0.155	0.344	Pha Quin hba khi lam "hao'： thing thuong cung co Phi
+0.305	0.111	0.021	768

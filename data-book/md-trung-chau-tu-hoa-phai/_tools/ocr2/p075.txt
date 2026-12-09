@@ -1,0 +1,31 @@
+0.346	0.919	0.195	1.10.2. Công dụng của cung thân
+0.349	0.875	0.346	Ngoài ra, đôi với cung thân, thuyết thông thường là dùng để
+0.308	0.854	0.390	luận đoán sự phát triển mang tính hậu thiên, hoặc dùng để quan sát
+0.308	0.832	0.387	sự thay đôi vẽ hình thể hậu thiên như mập ốm, màu da, nốt ruồi, tật
+0.305	0.811	0.390	ở chi thể, v.v... Theo Khâm Thiên môn, cung mệnh là xem phương
+0.308	0.791	0.387	diện hiện rõ; cung thân thì dùng để xem phương diện ăn kín của một
+0.305	0.769	0.390	người. Nhưng các sách Đấu Số thường luận thuật rất sơ sải về cung
+0.308	0.746	0.387	thân. Chi có Chung Nghĩa Minh 4t A 41 trong bộ sách Tử Vi tùy bút
+0.308	0.726	0.390	* đM # có để cập đến tính chất của cung thân chi tiết hơn, khi nó
+0.308	0.704	0.372	đồng độ với sáu cung khác, xin chép ra đây để bạn đọc tham khảo.
+0.349	0.660	0.151	(1) Thân mệnh đồng cung
+0.349	0.638	0.346	Người sinh giờ Tỉ hoặc Ngo làm việc có nguyên tắc của riêng
+0.308	0.616	0.387	mình, khá cổ chấp, cá tính khó thay đổi; mệnh vận có khuynh hướng
+0.308	0.594	0.390	rất tốt mà cũng rất xấu, cần phải xem tố hợp tinh hệ và hành hạn cát
+0.305	0.574	0.390	hung đẽ định; thông thường là người bộc trực, thằng thần, miệng
+0.308	0.552	0.241	cứng mà lòng mễm, bình sinh nhiêu vất và.
+0.346	0.508	0.205	(2) Cung thân nhập cung phúc đúc:
+0.346	0.488	0.349	Người sinh giò Sửu hoặc Mùi, nặng hướng thụ cá nhân, cần
+0.305	0.465	0.390	phải xem tố hợp tinh hệ của cung phúc đức để luận đoán, cát thì có
+0.305	0.443	0.390	phúc, hung thì vô phúc. Cung phúc đúc có liên quan đến sự hưởng
+0.305	0.423	0.387	thụ tinh thân, phương thức suy nghĩ, thị hiếu hưởng thụ, chỉ số 10.
+0.305	0.401	0.138	khuynh hướng tính đục.
+0.349	0.359	0.197	(3) Cung thân nhập cung quan lộc:
+0.349	0.335	0.346	Người sinh giò Dần hoặc Thăn, xem trọng địa vị và sự nghiệp:
+0.308	0.316	0.387	có tinh thân nặng vẽ chuyện được mãt, hơn thua; nếu tỗ hợp tinh hệ
+0.305	0.293	0.390	mà cát thì có thể sáng lặp đại nghiệp, năng lực tuần thủ chức trách khá
+0.305	0.273	0.390	mạnh. Cung quan lộc là "cung quý", vi vậy người này có khi chất cao.
+0.305	0.253	0.313	có dục vọng (hoặc tham vọng), rất xem trọng sự vinh dự.
+0.346	0.209	0.200	(4) Cung thân nhập cung thiên dì:
+0.346	0.190	0.346	Người sinh giờ Mão hoặc Dậu, duyên ở bên ngoài tốt, giao du
+0.305	0.165	0.387	rộng, rất giỏi thích ứng với hoàn cảnh. Do cung thân và cung mệnh

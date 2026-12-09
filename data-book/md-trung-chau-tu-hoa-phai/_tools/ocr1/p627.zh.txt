@@ -1,0 +1,35 @@
+0.212	0.918	0.580	phu the, tinh thin ning ve su nghitp, duong nhien phai bon ba, cho
+0.212	0.897	0.580	nen vo ching thuing khong o chung, rhung khong co nghia la tinh
+0.212	0.875	0.167	cam khong tot dep.
+0.271	0.832	0.361	7.9.3. Cung n6 bic phi hba vi xung cung
+0.275	0.788	0.506	Lien quan dain y tugng cat hung cia hien tuomng phi hoa d
+0.219	0.768	0.561	ung no boc, nhur da biet, ve thir tur cac cung chirc, dtm nghich den v
+0.216	0.743	0.569	tri thur 8 goi la "cung vi no bac"， cung nay thong thurong netu thuin
+0.216	0.723	0.569	ve mat cha nghia hose huyen nghio cin cung, dai khai bieu thi
+0.212	0.700	0.201	nhang vin de nhu sau：
+0.268	0.678	0.520	• Tinh hinh menh tgo giao du ban be cd duyin phin hiju hay
+0.212	0.657	0.576	bac, tinh trang quan he doi dai voi ban be thi nao, duyin phgn vii
+0.212	0.635	0.249	thuoc ha hay ding su ra sao.
+0.268	0.612	0.520	•Xem ban be doi voi menh tao co tro luc khong, hay giy ra
+0.212	0.588	0.260	Iro luc, la ban tot hay ban xfu.
+0.271	0.568	0.520	• La cung cha vi ching sinh tuong, chi vh co cfiu tu nhan
+0.212	0.543	0.130	hay truong tu.
+0.271	0.522	0.520	• Con goi lh cung vi "tuyet tinh"， lh cung co vai tro then chot
+0.216	0.500	0.297	ding dei phoi hop lic xem tudi tho.
+0.268	0.478	0.524	• Cung vi tat ach cua aing phu the diung de xem tinh trang
+0.216	0.457	0.264	sire khoe ctia ngvoi phbi ngiu.
+0.271	0.412	0.520	Tren thuc tE, mbi mot cung chirc chi co the cho biet mot s6i noi
+0.216	0.388	0.576	dung gidi han. Do cung no boc la cung thar &， theo Kham Thien mon，
+0.216	0.363	0.576	1a thuce tuytn "huynh no”， tuytn "huynh no" con co mot ten goi
+0.219	0.343	0.569	Khdhc la "tuytn phan gioi cht hung”"， tai nan xiy ra d co the cia mot
+0.219	0.322	0.569	ngubi thuong thurong se hien ditm & tuytn "huynh no"， vi cung
+0.216	0.298	0.576	huynh de la cung vi "khi so" cia co thE menh tao （cung tit ach）， con
+0.216	0.278	0.576	cung no boc la cung vi"khi so" cia cung phu mlu. v khi cia sinh
+0.216	0.255	0.576	menh la thiza huing tir cha me, cho nen cung no boe la cung vi "khi
+0.219	0.232	0.569	st" tien thien, tirc Ia sinh menh cua mot ngubi dinh lien vdi khi tien
+0.219	0.210	0.569	；hien, tie la lien quan toi cung no boc. N6i mit cach don giin, cung
+0.216	0.187	0.327	no bic chinh la noi ain chia "bifn s6"！
+0.271	0.165	0.520	Lien quan din viec vin dung ni de luan doin cat hung, xin
+0.216	0.145	0.126	uad nnur can：
+0.216	0.092	0.033	628
+0.491	0.098	0.301	TRUNG CHAU TO VI DAU SO-T（ HOA PHAI

@@ -1,0 +1,37 @@
+0.305	0.919	0.390	tinh trang hien tai cia menh tapo, sur kien ds trai qua, tinh trang cal
+0.305	0.899	0.390	hung hoa phic cubi cing. Ma thuing thuing chi co thE noi chung
+0.308	0.877	0.387	chung Ia vin khi rat tot hay rat xiiu, hose mit kit qui trong d6 mil
+0.346	0.833	0.349	Liy truong hop cung minh phi H6a Lic nhip cung huynh del
+0.308	0.813	0.387	de lam vi du. Xet o gor d6 tinbh cim, lh minh tao quan tam, chim Io
+0.308	0.791	0.387	cho anh em, vi cin nhifu g tuong khkc vE tinh cim trai ghi. Ngoair，
+0.308	0.769	0.387	vi cung huynh de la “kho tifn'， Hoo Loe bitin hoa trong do, thuing
+0.308	0.747	0.387	thuing cing khong thodt khsi quan he nifn bec. phin nhifu lh chi
+0.308	0.727	0.387	vi chi xust sen boc vi tinh cam. Vi H6e Lix la ki vong tring mong
+0.305	0.705	0.390	cho nen thuong thuong vike tra gis cho chuytn nay lh vico ki vong
+0.305	0.685	0.390	gi do d anh em hay 6 doi tuyng hin rhin: d6 co thE lh vi mong
+0.305	0.663	0.390	mudin anh em hoa hop vui ve, holc vi mong mudn tinh yeu ting
+0.308	0.640	0.387	them do nGng iim. Nhung vi Hoe Loc nhip cung huynh de, nen Hoa
+0.305	0.618	0.390	Lokc vh Hdo Ki nhat dinh se o vi tri khong thich ding, i g tuyng: ki
+0.305	0.599	0.390	vong vh su cho ra cin minh tao rit kh6 duoc bio dap tuong ximg.
+0.308	0.577	0.387	Ntu lsy cung huynh de Lam cung vi bifu hifn cia moi truing lam
+0.308	0.556	0.387	viie dE lubn gisi, thi dly lh y tuong: mfnh tao mong modn c6 dupx
+0.308	0.534	0.385	mot mbi truing Lam vifc hoa hop vul ve, ngubi vio ra nhon nhip）
+0.308	0.513	0.387	tsip nap: rit co the menh to se vi li tuong va mong mudn cin minh
+0.308	0.490	0.387	mi ho thaip yeu cfu vE tifn ong hay tien luong holc cing co the vil
+0.305	0.468	0.390	I tuong nay mb menh to tifn hinh vife sing I5p co nghitp cia
+0.315	0.443	0.372	inh. Chi xet riing hien tuvng cung mninh pht Hoa Loc nhip cun
+0.315	0.424	0.372	uynh de ma dh c6 nhieu hubng diln bitin nhu vay. nfu cing ther
+0.308	0.402	0.387	thufe tinh cia chc sao, vi tri cia ni hoa ［nam sinh）， va difim bay vio
+0.308	0.380	0.387	cia phi H6a Ki thi cic y turpng c6 the xay ra trong hifn thuc con
+0.308	0.359	0.108	phurc tap hon nira.
+0.349	0.335	0.344	Tren thuc IE, Ti Vi Dfu S6 ngoli vife xemn xet tim hifu cas
+0.308	0.315	0.387	cung tam hop, 15 hop sao, cho din ti hda va phi hoa, con c6 mft kitin
+0.308	0.295	0.387	thirc co bin khic cin phii nim vimg chinh i nguyin I ngi hanh
+0.308	0.273	0.387	sinh khac cia cac sao. Diu S5 li he thbing luin menh thira kE truyEn
+0.308	0.249	0.387	thing Tinh menh hnoc doi Ting mi phat trien thinh, duong nhien chc
+0.308	0.229	0.387	sao phai co thube tinh ngi hinh. Nhur cac ban di biet, tinh chat cia
+0.308	0.204	0.387	cic sao ciing Iih suy Iuin ti thufe tinh ngi hanih, tien them mot bube
+0.310	0.185	0.385	siu hon, do lh vin dung thuie tinh ngi hanh cia cuiig vi va che sao
+0.310	0.165	0.385	aE lusn doin tinh trang cit hung hoa phic co bin, cudi cing thim
+0.310	0.118	0.021	324
+0.497	0.121	0.197	TRI NG CHAt: T/ N DiU SO -TIHOA PHAI

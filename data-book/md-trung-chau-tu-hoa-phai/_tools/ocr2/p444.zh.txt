@@ -1,0 +1,35 @@
+0.349	0.919	0.346	（6） Nho co bifu hitn uu ti, nin nguabi c6 Thien Tubng thi
+0.308	0.896	0.344	menh de duoc caip trin tin nihifm, cin dupc thufe ciip iing ho/
+0.346	0.875	0.067	Hinh thai：
+0.346	0.854	0.349	（I） Ni menh thong thaing c6 ding mip map. ung dung sang
+0.308	0.832	0.210	qus: nam menh thi gay cao, thanh tG.
+0.346	0.810	0.349	（2） Dai bifu cho bo vi co the lh khuin mit dung mgo; chi ve
+0.305	0.790	0.085	benh & ha thE.
+0.346	0.769	0.072	Vitri dia lE
+0.346	0.746	0.346	Nhi hing, tifm Jn Kin, cira hing so quiin va d5 trang sic，
+0.308	0.726	0.387	thdc nube, subi nude nong, bo hs, ngbi nha sang trong hole cing
+0.305	0.704	0.087	trinh kithn tric，
+0.349	0.680	0.121	Kien Lp quah niee
+0.349	0.662	0.344	Thien Tuong Ia “in tinh， "tho tinh'， "qug tinh'， "phdc tinh”；
+0.305	0.640	0.387	Ih sao chi ve "y thuc'，， Thien Phi cing Ih sao chd vE 'y thuc'. Hal
+0.308	0.616	0.385	so nay tuy diu khs dhu trong phuong ditn in mjc, nhung cach Jn
+0.308	0.596	0.385	mic cia Thien Phi co khuynh huing doun trang, thanh nha: con
+0.305	0.574	0.387	cich Sn mic cia Thien Tudng thi hoa le sic so. Thien Phi giding nhu
+0.308	0.551	0.382	quy phu nian, con Thitn Tuong thi gking nhu minh tinh difn anh，
+0.305	0.530	0.141	khwic nhau veE phiim cich
+0.346	0.510	0.346	Trong Tir Vi Dfu S6, Thitn Tudng la "an tinh, o truoc va sau/
+0.308	0.487	0.382	Thien TuGng nhat dinh Ih Cu Min va Thikn Luong. Cu Min Hoal
+0.308	0.466	0.382	Lix hay Hoa Ki se Lim cho Thitn Luong thay doi sbe thai. Cih thiel
+0.308	0.443	0.385	Cu Min H6a Lic Inam sinhl, hole can oung dai vin khithn Cur Mon
+0.308	0.421	0.385	Hoa Lic, thi Thien Luong Ia ~Sim tinh （sao che cho）， thinh cach cuc
+0.308	0.399	0.385	cit tuing "Lic Sim gihp Sin'. Gh thiet Cu Min Hoa Ki ［nim sinh）.
+0.305	0.377	0.387	hofc can cung Gai vin khith Cu Min H6a KL viy Thien Luong se
+0.305	0.355	0.385	hoa thinh "hinh tinh” （sa0 hinih phat）， diy la chch cuc "Hinh ki gitp
+0.308	0.335	0.385	Sin". lie niy Thitn Tuong se ghp khiin khd, tai ach hode xay ra sur c
+0.305	0.311	0.385	khong cit turing kihic. NEu Cu Min Hba Quyin hofc Hoa Khoa thi
+0.305	0.290	0.385	khong xay ra bien d0ng. Ngoii ra, t6 hop Cu Min cing co the ool
+0.305	0.269	0.387	H6a Ki nhu "Thien DSng H6a Ki Cu Min"， "Cu Min, Thai Duong
+0.305	0.247	0.385	H6a Ki" hoie "Cu Min, Thitn Co H6a Ki'， cing ciu tao thinh tinih
+0.305	0.226	0.385	hutng "Hinh ki gidp ain"， nhung mic d6 xfiu khing nghiem trong
+0.305	0.204	0.126	bang Cu Min H6a Ki
+0.492	0.120	0.197	TRLNG CHEAE TE SI DiU SO -T HOA PHLAI

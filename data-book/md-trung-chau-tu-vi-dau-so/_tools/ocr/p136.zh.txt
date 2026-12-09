@@ -1,0 +1,33 @@
+0.123	0.938	0.181	Tri thi cang dep.
+0.201	0.917	0.651	NEu Cur Min Hba Quyen hoic Hoa Lic, hi hop wti dih
+0.123	0.895	0.731	difu Hba Khoa, chi vE thanh danh vang doi, nhit dih La rgutri os
+0.121	0.870	0.727	tieing tamn trong xi hoi, thurinog phit bieu nogin kudn trurdc dim ding
+0.201	0.850	0.655	Dic dim kon nha aia Cur Min La bin thin o bifa hitn Lnd
+0.123	0.826	0.733	tot. Nhumg neu hoc hanh it, khdng di dE vin dung thi bitn thinth
+0.121	0.802	0.735	thuring hhing phuc ngubi kthic, do d6 din din ti hiean d5 ki Virig
+0.123	0.779	0.735	Cu M6n rat ura hoi chc sao Vin Xurong, Vin Khvic, Hba Khoa Cung
+0.121	0.755	0.737	mfnh di kiong gip sao vin, nitu oumg plric dikc ci vin tinth tu ip
+0.121	0.732	0.246	di cing co tf b6 airu
+0.205	0.710	0.651	Cur Min G hai cung Ti hotc Nee. goi Li Thach trung in
+0.121	0.687	0.735	ngec'. Ch6 eit cis cach apc niy Li giim iife hing bifu ln der
+0.121	0.619	0.733	thuir caich, thiy deu dhi vE neuricri o dia vi caoo trong xi hei cim df in
+0.123	0.597	0.731	nn giau co. Nhung nguiri thuoc cach auc niay mit kti di d ia vi
+0.121	0.575	0.731	cao, thinh nhin vit "so mof'， se dE chuvir t hoemn d ki ma din dein
+0.121	0.553	0.735	thfn bai danh biet Xet tir cach auc niy, co the thiy Cur Mon phan ber
+0.121	0.530	0.741	biet doi bieu hifn ais minkh ding thioil cing Cin dhui y tu duing so
+0.123	0.507	0.051	hpc
+0.201	0.485	0.664	Thai Durong hoi hop wi Cu Min, oi thf pii "an' cin Ce
+0.123	0.462	0.742	Min Xet vE tinh chiat, ding Lia vi nguci Mhit Cur tei minh' ii vic
+0.121	0.440	0.694	phin rhifu dfu quang mish Li lec, df Lim choo ngrii ta hifa ro.
+0.199	0.416	0.665	T6 hop tinh he Thhi Derong, Ce Min' dim oi iibe dl
+0.125	0.392	0.743	Tgubi ngoei qobie"， nfn bta tirh bt niny hin hop woi sao cit, vcmm
+0.119	0.368	0.747	roi vio ang nico dE Aio ih cit li sing toeng ngai woe af
+0.121	0.346	0.376	Poay bet lnion wii newii moic negoii.
+0.197	0.322	0.671	Di vi Hou Tink Linh Tiah Keh Deong Di La Kip Sk
+0.121	0.299	0.749	Thiln Hih, Hisu Ki Ce sin dfa so. Nii dung, Kiek Deong. Du L
+0.123	0.276	0.739	khitin inh cimn af nfi sing pik Hbe Tieh, Link Tik Litha diei go
+0.119	0.251	0.745	aba idfu sding git Din KOuoog Dia Kifp btita di ngsii pip eit
+0.119	0.229	0.752	Bip rhif tri ngii bat dhc di, too tugat cin oi mhin, co bss Diny
+0.123	0.203	0.744	thaso siio bi chua oe bo noit, Bkp oic seo histh bai tei xiy ra bsiu li
+0.123	0.180	0.744	bi pli NEu tth sit cing difa, bei sip Taiin Hik, ong a5
+0.127	0.158	0.287	hing at li df pfu meng

@@ -1,0 +1,37 @@
+0.346	0.921	0.349	Hien tuong tu hba o "ngi cung' va -tha cung" duong nhien
+0.308	0.901	0.387	co tie dung khsc nhou,vidu nhu trong cung huyah de c6 sao tu H6n
+0.308	0.879	0.387	Quyin, lic cung huynh de cia nguyin cuc tring diep vGi cung tail
+0.308	0.857	0.387	bach cia dai van, viy phii luin gihi tinh huding tu Hba Quyin nay
+0.308	0.833	0.387	mang lai hifn tuyng gi? Vi cung huynh de la "tha cung'， ma tu H6a
+0.308	0.815	0.385	QuyEn co nghin la menh tao "thifu Jurc thc ding cia Hba Quyin
+0.308	0.791	0.387	Cho nen trong dai vin nay, nfiu mfnh tpo tu kinh doanh lam in, lic
+0.308	0.769	0.387	tinh hinh tro nen nghiem trong co the xay ra tinh hinh dang tiec nhu
+0.308	0.746	0.387	phai dong cin holc tam thoi dinh chi kinh doanh. Neu minh to
+0.308	0.726	0.387	thuge nhvom di Lam huong luong, viy rat co thf trong dai vin 10nim
+0.308	0.702	0.387	niy se co ndm bi that nghitp: nhe thi Nic di Lam khong duoc hing
+0.308	0.680	0.387	hoi khong c cdm gic thinh to. Nhung netu cung ti bach cia dai
+0.313	0.657	0.377	ran thuoc "ngi cung （vi du trung Citp vol cung dien trach cua thiey
+0.310	0.636	0.379	bin） mi thiy tu Hoa Quyin, vly trong dai vin nay meinh tao se c
+0.308	0.614	0.387	thai do nghitm tic, hing hai lm vikc, xem trong su nghitp: con co
+0.308	0.593	0.387	the tang themn thu nhjp nho kitm nhifm chic vy hay lam them bin
+0.305	0.571	0.059	thoi gian.
+0.346	0.549	0.349	Lic Iuu nien nhip "tha cung' tring ditp voi cung tai bach
+0.305	0.527	0.390	cia dai vin vih gip ty Hbs Quyin, minh tpo rit cb the se dbi malt voil
+0.305	0.503	0.390	Ginh trong dinih chi kinh doanh hofe that nghitp. Lic lunu nien rhbp
+0.308	0.483	0.387	"ngh cung' tring difp voi cung thi bach cia dai vin vh ghp tu Hoa
+0.308	0.463	0.387	Quyin, rat co thf duoe thing chic, ting them quyfn hinh va chirc
+0.308	0.441	0.274	trich, holc lam thim nghe phu dE ting thu nhip
+0.346	0.421	0.349	Hoa Loe, Hoa Quyin, Hia Khoa, va Hos Kio trong chc cung
+0.305	0.396	0.390	diu co tic dung riing cia no. Lay tnuing hop Hoa Lic nhjp cung
+0.305	0.375	0.387	menh Lim vi du. do ih thien ning duc tinh thiin ning hubng thu，
+0.305	0.357	0.390	tnuy ciu sung tic va hanh phic, xemn trong hinh tuong ban thin, rat
+0.308	0.333	0.385	dim net chi nghia ca nhan Lic H6a Lic o cung quan I6c la ham hoc，
+0.308	0.311	0.385	da ning: xem tri thie hoe viin phong phi lh ytin tife cia tinh thiin.
+0.305	0.291	0.390	Lic cung tai bach thay H6s LAe la mudn kitim dupc nhieu tien, trong
+0.308	0.268	0.385	loi noi va hanh vi thuong rat dim tinh ngubt, thsi do lic diang tien
+0.305	0.247	0.390	kha khoa truong. H6a Lix nhap 12 cung chic se thay 12 bieu trurg
+0.305	0.224	0.387	khsc nhau, khong duroe he thay H6a Loc thi lien tuong dein tien bac.
+0.305	0.204	0.387	Ntu vay, Nic H6a KiInam sinhl cia nguyen cus gip Hba Lis （dail
+0.305	0.180	0.387	vinl. ban Tam sao giai thich hitn tuong nay? Nhung net ban xem
+0.305	0.160	0.385	H6a Lic gAp Hbd Ki la "Song Ki, vay no rang day la chuyen vin
+0.672	0.113	0.015	39

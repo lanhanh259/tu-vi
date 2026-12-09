@@ -1,0 +1,58 @@
+0.209	0.937	0.140	- Dịch nghĩa:
+0.214	0.916	0.641	Từ Vi ở Ti Ngọ, được tam cát hóa Khoa Lộc Quyền hội chiều
+0.138	0.895	0.181	thì rất là đặc biệt.
+0.211	0.871	0.113	- Chú giải:
+0.214	0.848	0.464	Từ Vi ở hai cung Ti hoặc Ngọ là cách cục tốt.
+0.209	0.804	0.156	- Nguyên văn:
+0.213	0.759	0.616	Tử Vi nam Hợi nữ Dần cung, Nhâm Giáp sinh nhân phú quý đông.
+0.209	0.737	0.142	- Dịch nghĩa:
+0.214	0.714	0.643	Từ Vi, nam mệnh ở cung Hợi, nữ mệnh ở cung Dần, người
+0.138	0.693	0.622	sinh năm Nhâm hay Giáp đều phú quý. (Xem hình 149, 150)
+0.209	0.670	0.117	- Chú giái:
+0.211	0.647	0.623	Ở đây lấy trường hợp được Lộc Tổn cùng bay đến là phú quý.
+0.144	0.604	0.076	THIỂ N DI
+0.146	0.597	0.162	Thiên Phú bình (Khoa))
+0.320	0.603	0.082	TẠT ÁCH
+0.505	0.603	0.080	TÀI BẠCH
+0.628	0.604	0.037	MÙI
+0.679	0.603	0.060	TỪ NỮ
+0.786	0.602	0.053	THẦN
+0.324	0.591	0.111	Thiên Đồng hăm
+0.511	0.590	0.113	Va Khúc miếu (Ki)
+0.682	0.589	0.117	Thái Dương nhàn
+0.324	0.579	0.092	Thi Ẩm hãm
+0.511	0.578	0.099	Nham Lang miễ
+0.684	0.579	0.090	Cự Môn miễu
+0.144	0.536	0.086	GIAO HỮU
+0.263	0.535	0.043	THÌN
+0.326	0.532	0.070	VI dụ I:
+0.681	0.535	0.077	PHU THẺ
+0.797	0.533	0.043	DẶU
+0.324	0.517	0.216	Nam mệnh sinh năm Nhấm
+0.682	0.523	0.119	Thiên Tưởng hơm
+0.144	0.467	0.093	SỰ NGHIỆP
+0.251	0.467	0.055	MÀO
+0.388	0.471	0.216	Chũ về phú quý song toàn
+0.682	0.467	0.092	HUYNH ĐẸ
+0.778	0.467	0.064	TUAT
+0.146	0.454	0.113	Liêm Trính nhàn
+0.679	0.455	0.106	Thiên Ca milu
+0.144	0.441	0.115	Phá Quân vượng
+0.679	0.441	0.134	Thiên Lương vương
+0.144	0.398	0.160	DIỀN TRỊCH DÂN
+0.324	0.398	0.160	PHÚC ĐỨC SỬU
+0.503	0.399	0.076	PHỤ MÂU
+0.641	0.399	0.025	TI
+0.680	0.399	0.055	MỆNH
+0.803	0.398	0.039	HOI
+0.680	0.386	0.140	Từ Vi vượng (Quyềa)
+0.680	0.375	0.093	Thắt Sat Binh
+0.680	0.363	0.057	Lộc Tôn
+0.454	0.324	0.076	H. 149
+0.207	0.281	0.159	- Nguyên văn:
+0.209	0.238	0.594	Tử Vi Mão Dậu Kiếp Không Sát, đa vi thoát tục xuất gia nhân.
+0.207	0.215	0.142	- Dịch nghĩa:
+0.207	0.195	0.641	Từ Vi ở hai cung Mão hoặc Dậu gặp Kiếp, Không, sát tinh,
+0.135	0.171	0.403	phần nhiều là người xuất gia thoát tục.
+0.135	0.112	0.231	KHÁM THIÊN GIÁM BÍ CÁP
+0.795	0.109	0.041	191

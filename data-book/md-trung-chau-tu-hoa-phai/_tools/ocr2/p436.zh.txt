@@ -1,0 +1,36 @@
+0.310	0.918	0.387	Jong, thii tinh si hitn ra hoin toan, bat k cai gi la lE nghia liem si...
+0.310	0.894	0.387	Tham Lang ura gip Hba Tinh va Linh Tih, goi lh "Hoa Tham cach"
+0.308	0.874	0.390	hosc "Linh Tham cich'， chi ve beo phit, cn chi ve danh loi，. co hoil
+0.308	0.850	0.390	diin mft chch dit ngit. Tham Lang o cung mfnh hay cung phic dic
+0.310	0.827	0.387	la nguoi ciu toin. Thing thuing nguyin nhin theo duoi su hoin mi
+0.308	0.806	0.390	Ia vi bat min voi hin trang tnube mnit. Truong hop Tham Lang H6a
+0.308	0.785	0.390	Ki. la duc vong khing dat duoc kel qul gi vi gita su ham mufn va
+0.308	0.764	0.315	kha nang thuc tE co mot kholng cich chenh Iich kha xal
+0.349	0.742	0.349	Co thuyit "Va, Tham khing phit Nic tudi tre"， vi Va Khic va
+0.310	0.721	0.387	Tham Lang co thube tinh ngi hinh xung khke nhau, deh Nic dung
+0.308	0.697	0.387	hop sw xung khkc nily thinh mbt mai, thurtng thuing ds toi tudi
+0.308	0.675	0.387	tnung nien. Thuc ra, khing cin Vi Kihdc va Tham Lang ding cung
+0.308	0.655	0.387	mi ngay ch ngubi c6 Vi Khdc thd menh lc tre cang khd co bieu
+0.308	0.631	0.218	bien kiet xuat trong thj truing tiin bec.
+0.349	0.589	0.159	4.9.2. Tham Lang tinh gisi
+0.349	0.545	0.346	Ding Ti Vi Dlu S5 dE phin tich ch tinh cia mot ch nhin la
+0.305	0.524	0.390	phat bat diu tir "ngi cung'： . Xem xit che sao d oung mfnh co the biet
+0.308	0.502	0.385	duroc hinh tuong, difn mao bf ngoli va tinh "16 ra" cia mot ch nhin.
+0.305	0.480	0.387	Xem xet chc sao o cung thi bach c6 thf bult durpe thai de dsi nhin xi
+0.305	0.458	0.387	the, nghe nghitp chuyin mon va bifu hitn o mbi truong Lim vife cia
+0.308	0.436	0.385	menh tao. Xem xet chic sao o cung phic dire oo thE biet dugc sur tu
+0.308	0.414	0.385	duing vi dong tim khoi nifm trubc khi hinh su cia minh tao, tirc
+0.305	0.392	0.390	biet duroe "ding co hinh ding' cia minih tpo, d5ng thori cin c6 the
+0.308	0.369	0.385	Iudin giai ra thai d6 cia ho dsi voi hin nhin. Xem xet chc sao o curg
+0.305	0.348	0.387	quan loc co the biet durys nhin cich, nhin phim cao quy hay thap
+0.305	0.325	0.387	hen, hien ngang hay him kans day cing Ih cung ding de dinh gis
+0.305	0.306	0.387	tinh thain lam vife va tinh thain trich nhitm cia menh tao. Xem xet
+0.305	0.283	0.390	cic sao 6 cung tit ach co the bitt dupc IQ cia minh tao cao thap the
+0.305	0.264	0.028	nio.
+0.346	0.241	0.344	Day khong phai la vain dE tic minh lufin hay ch tinh luin, mi
+0.305	0.221	0.387	chi nbi ve ca tinh, khong phai cung minh co the bao triam tat ca. Con
+0.305	0.199	0.387	nguiri Ia mot the ting hop rit phic tap, cin phii xem xet toan bo
+0.305	0.175	0.226	menih ban. Lay Tham Lang trong bo ba
+0.528	0.178	0.162	Sht Pha Tham" lam vi du.
+0.305	0.155	0.385	nhifu nguol ci nghe din Tham Lang thi ben cho no la viea "thom"
+0.492	0.113	0.197	TRLNG CHiU TO WIDAU SO-TE HOA PHAI

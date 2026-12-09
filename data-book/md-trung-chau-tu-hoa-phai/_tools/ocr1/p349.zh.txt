@@ -1,0 +1,34 @@
+0.275	0.920	0.375	Cung phu the phi H6a Loc nhap cung tir ni：
+0.275	0.898	0.513	Nguoi phoi ngau rat yeu thuong va quan tam cham lo cho
+0.212	0.875	0.576	con chi, ra ngoai phai thi tpc nhieu, ma tieu xai cing nhitu; sau ket
+0.216	0.853	0.576	hon, vi cong viec hay su nghiep, menh tao ciing se huong thu va giao
+0.216	0.832	0.572	tE thi tac nhieu; ve Lan ching deu rat co duyen voi ngudi khac giGi，
+0.216	0.810	0.572	sau kat hon vin giao du voi ban be khsc gidi, de phat tritn thanh
+0.216	0.788	0.572	tinh nhan d ben ngoai hoac ngoai tinh; ngubi phoi ngau dai xir vui
+0.212	0.767	0.305	vi vbi anh em ban be cia menh tao.
+0.275	0.720	0.401	Cung phu the phi Hoa Locnhap cung tai bach：
+0.275	0.698	0.517	Nguoi phoi ngiu co tai vin t6t, co tien nhfeu hon menh tao：
+0.216	0.678	0.572	sau kit hon co the nho ngwbi phoi ngiu tre luc ma tang them tai
+0.216	0.655	0.576	pha; tinh cam vq chong tot dep. ngubi phoi ngiu gioi giao te, c6 tro
+0.216	0.632	0.572	Iuc cho menh tao phat trien su nghifp: ngubi phoi ngiu kitm tien
+0.216	0.608	0.572	thusn fpi topi y, co khuynh huing sang lip co nghitp. de kieim tien，
+0.216	0.587	0.141	thich huong thu.
+0.279	0.542	0.383	Cung phu the phi Hoa Loc nhap cung tat ach：
+0.275	0.518	0.517	Nguol phoil ngau tinh tinh lac quan, de phat phi, ning Iurc
+0.212	0.495	0.580	tinh duc manh, se deo dinh menh tao, nhung khong tao dp luc cho
+0.216	0.477	0.576	ment tgo, con chi khh nhieu, cling khd lao tam. Menh too d himg
+0.216	0.453	0.576	tha voi chinh gidi, rat co duyin'voi nguoi khdc gidi, dl co co hoi dho
+0.216	0.432	0.572	hoa, finh cam vg chiong t6t dep, co long thuong ngubl, quan tam
+0.216	0.410	0.242	nhfeu ve stc khbe cia minh.
+0.268	0.365	0.409	Cung phu the phi Hoa Loc nhap cung thien di：
+0.275	0.343	0.513	Ngwrbi phoi ngau c6 tinh huong ngool, duyin d ben ngoai
+0.216	0.320	0.576	kha tot, di xa vui ve, co nhieu quy nhan trg gidip, thuing hay vien
+0.216	0.298	0.576	du. Menh tao rit co duyen voi nguii khdc gioi, duyin hon nhin din
+0.216	0.277	0.572	som, tinh cim thuSn lgi, duoe ngubi phoi ngau quan tam, chiim lo，
+0.216	0.253	0.468	tro gidp kidmn tien, co dieu kien de hon nhan hanh phic.
+0.279	0.208	0.387	Cung phu the phi H6a Loc nhip cung no bic：
+0.275	0.187	0.513	Nguii pi6i ngiu xir su voi ban be cia menh tao rat tot dep.
+0.219	0.165	0.572	tinh cach hurbng ngoei, nhfeu ban be, biet giao te, lac quan, de phat
+0.219	0.145	0.572	phi, co duyen voi truong boi. Menh tao biet kiem tien, nhug cing
+0.216	0.095	0.037	350
+0.494	0.102	0.294	TRUNG CHAU TU VI DAU SO-TU HOA PHAI

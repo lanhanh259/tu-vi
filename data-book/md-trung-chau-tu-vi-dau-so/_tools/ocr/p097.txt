@@ -1,0 +1,37 @@
+0.203	0.936	0.643	Từ Vi Đẩu Số phái Trung Châu có một phương pháp riêng để
+0.127	0.915	0.678	phân biệt một số đặc trưng hình dáng và diện mạo của mệnh tạo.
+0.205	0.892	0.641	Người ta không thể gặp một người liền nói chính xác toàn bộ
+0.127	0.870	0.719	tổ hợp tinh hệ cung mệnh của người đó, nhưng sau khi lập xong
+0.127	0.849	0.735	mệnh bàn thì có thể căn cứ vào tinh hệ của cung mệnh để giám định
+0.127	0.826	0.721	phân biệt, mục đích là kiểm tra xem mệnh bàn vừa lập xong có đúng
+0.127	0.805	0.287	là của mệnh tạo hay không
+0.205	0.783	0.643	Thông thường, người luận đoán Tử Vi Đầu Số chi dựa vào lời
+0.127	0.760	0.721	báo của người ta về giờ, ngày, tháng, năm sinh, để lập mệnh bàn, an
+0.127	0.738	0.723	sao. Sau khi lập xong mệnh bàn lập tức luận đoán, nhiều lúc phán
+0.129	0.716	0.721	đoán sai về vận trình của mệnh tạo. Cho nên dựa vào diện mạo, hình
+0.129	0.693	0.723	dáng, đặc trưng sinh lí để kiểm định mệnh bàn có chính xác hay
+0.129	0.671	0.446	không, là một việc không thể xem thường.
+0.205	0.649	0.366	Mệnh bàn sai có hai nguyên nhân:
+0.207	0.626	0.645	Một là, người ta báo sai tư liệu. Tinh hình thường gặp nhất là
+0.129	0.603	0.173	báo sai giờ sinh.
+0.205	0.582	0.649	Hai là, theo sư phụ của Vương Đình Chi, mỗi một giờ sinh có
+0.127	0.559	0.727	sự phân biệt "thiên bàn", "địa bàn", và "nhân bàn". Nói một cách
+0.129	0.535	0.725	khái quát là, trong khoảng 15 phút đầu của giò sinh thì dùng "địa
+0.129	0.512	0.727	bàn" để luận đoán; trong khoảng 15 phút cuối của giờ sinh thì dùng
+0.127	0.490	0.727	"nhân bàn" để luận đoán; còn trong khoảng 1 giờ 30 phút giữa của
+0.129	0.468	0.727	giờ sinh thì dùng "thiên bàn" để luận đoán. Nhưng chi dùng trong
+0.129	0.444	0.727	những tình huống do sinh ra ở nơi khác hoặc có thể do liên quan
+0.129	0.423	0.727	đến "âm đức" của tổ tiên và cha mẹ. Theo kinh nghiệm của Vương
+0.127	0.399	0.729	Đình Chi, rất khó phân chia một cách máy móc để quy định thời gian
+0.127	0.376	0.384	của thiên bàn, địa bàn, và nhân bàn.
+0.207	0.354	0.653	Trong tình hình này, việc giám định phân biệt thân hình, diện
+0.129	0.329	0.500	mạo, và đặc trưng sinh lí trở thành quan trọng.
+0.213	0.308	0.647	Cung vị dùng để giám định phân biệt thông thường là cung
+0.127	0.285	0.734	mệnh. Nhưng các sao của cung mệnh phần nhiều lại chủ về hình
+0.127	0.262	0.733	dạng tiên thiên của mệnh tạo. Nếu hình dạng hậu thiên có sự thay
+0.129	0.237	0.534	đổi gì quan trọng thì cần phải xem kèm cung thân.
+0.207	0.216	0.655	Nói "hình dạng tiên thiên" là chi diện mạo và hình dạng cơ
+0.127	0.156	0.734	" Tức không sinh ra ở Trung Châu Lọc Dương, vì Vương Đình Chi chũ trương giờ sinh phải láy theo giờ ở nai
+0.127	0.130	0.039	này.
+0.127	0.100	0.238	KHÂM THIÊN GIẢM BÍ CÁP
+0.809	0.098	0.047	101

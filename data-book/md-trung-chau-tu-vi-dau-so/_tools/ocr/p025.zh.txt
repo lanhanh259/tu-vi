@@ -1,0 +1,38 @@
+0.082	0.963	0.659	Ti v vay goi la "co Tham Lang va Pha Ouin hai chiei：
+0.166	0.937	0.723	- Hop cung （cung hoi hgp）：la cung co quan he thanh tam hep
+0.080	0.913	0.811	vGi bin cung Nhu ban cung la Ti, vi Thin Ti Thin la tam hop,nin
+0.082	0.888	0.534	hai cung Thin, Thin la hep cung cua cung Ti.
+0.166	0.862	0.729	-Ki dieu （sao kil: la chi Hoa Ki va Da La, la hai sao mang lai
+0.084	0.838	0.704	diu khong may mot cach &m tham, khGng ro nguyin rhan.
+0.166	0.813	0.731	• Kien （gip）： cac sao hoi hop a tam phuong tir chinh, goi
+0.082	0.789	0.191	chung li "kicn"
+0.168	0.762	0.729	• Khoa danh chur dieu （cac sao khoa danh）：ngoa tri cac van
+0.082	0.738	0.817	ditu da ke d iren, them tam sao Tam Thai, Bit Toa, An Quang Thien
+0.082	0.714	0.616	Quy. Pai Phu. Phong Cao, Thien Quan, Thien Phuic.
+0.168	0.688	0.733	- Khong dieu （sao khong）： la chi Dia Khong va Thien Khbng.
+0.082	0.664	0.819	Tit Khing va Tuin Khong cing co thi tinh la "sao khong". nhung
+0.082	0.637	0.253	co tir dong yeu hom.
+0.168	0.612	0.567	- KhGng Kicp: la chi 2s00 Dia Khong. Dja Kiep.
+0.166	0.587	0.738	•Lac him:sao o vao hoan canh rat xaiu, din dfn sao cit thi va
+0.082	0.560	0.337	luc. sao hung thi tang hung.
+0.166	0.537	0.741	• Lan cung （cung ke can）： hai cung giap ban cung. Nhu bin
+0.082	0.510	0.620	cung o cung Ti, thi hai cung Hoi va Sinu la lan cung
+0.166	0.486	0.532	- Loc dieu （sao loc）： la chi Loc Tin, Hba Loc.
+0.166	0.460	0.743	- Hhip mitu: la sao o vho cung cd trang thai tot nhat, gi6ng
+0.082	0.435	0.600	nhu dugr cung phung. viviy goi la "nhap mieu".
+0.166	0.410	0.688	• NhGt Nguyet:la chi 2 chinh dieu Thai Duong, Thai Am.
+0.166	0.384	0.744	•Phu dieu: la chi 4 sao Ta Phu. Hinu Bat, Thien Khbi, Thien
+0.082	0.359	0.055	Viet.
+0.166	0.333	0.743	• Sat dieu （sit tinh）： la chi 4 sao Hoa Tinh, Linh Tinh, Kinh
+0.082	0.307	0.828	Duong. Da La: con goi la "hir sat™. Co lic cung bao gom ca Dia
+0.082	0.282	0.402	Khing. Dia Kiep. goi la "lyc sat".
+0.164	0.255	0.752	- Sit Pha Lang: la chi 3 sao That Sat, Pha Quin, Tham Lang.
+0.082	0.230	0.830	ia sao nay luon uong hoi o cung tam hpp （hic tam phuong）. to
+0.082	0.206	0.834	thanh then chot cia su chuyin bitn menh vin,vi vay luc ching t
+0.082	0.180	0.415	hep goichung la "Sat Pha Lang*.
+0.166	0.153	0.749	•Ta ditu: la chi 4 sao Vin Xuong. Van Khic, Loc T6n, Thien
+0.082	0.129	0.043	MIi
+0.166	0.101	0.754	- Ta tinh （mugn sao）： ban cung vo chinh dieu, muon sao o d6i
+0.080	0.075	0.840	cung cho vio ban cung dE luan doan, goi la ta tinh. Bat kE luan doan
+0.080	0.025	0.269	KHAM THIEN GIAM BI CAP
+0.879	0.015	0.035	29

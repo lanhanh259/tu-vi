@@ -1,0 +1,35 @@
+0.212	0.917	0.320	9.2. TAM BAN THIEN DIA NHAN
+0.271	0.873	0.353	9.2.1. Nguyen tic tai tam thien dia nhin
+0.271	0.828	0.520	Thien ban la turong khong gian （gibi han pham vi sy vifc）：dja
+0.212	0.807	0.580	ban la tuong thoi gian （gioi han khoang thoi gian xay ra sur viec）：
+0.212	0.783	0.580	nhan ban Ia ing sd （dinh thoi gian img nghiem su vifc）. Vin dung
+0.208	0.762	0.584	tam tai thien dia nhan ban tirc la van dung tam ban ba caip tring
+0.212	0.740	0.580	difp. nguyen tac la "thien nhan hop nhat, dia trung tang tuong"， va
+0.212	0.717	0.580	"mot cap quin mot cip"， quyin han vi trich nhiem phan cong ro
+0.212	0.693	0.048	ring：
+0.264	0.670	0.528	• Mudn xem dai van gt hoy xfu thi ding phi cung.hoa suung
+0.212	0.652	0.126	cua thien ban.
+0.268	0.628	0.524	• Mubin xem Iunu nien t6t hay xfiu thi ding Phi cung.hoa
+0.212	0.608	0.164	tuong cia dia bin.
+0.268	0.583	0.524	• Mubn xem Iunu nguyft tot hay xfiu thi ding.t hsa Tlru
+0.212	0.563	0.052	nien］.
+0.268	0.518	0.520	Nguyen the "nguyin cuc qudn dal vin mh img & luru nitn”.
+0.212	0.497	0.580	ntkc la nguyen cue va luu nien Ja thien nhin hop nhat, dai vin la "ajo
+0.212	0.473	0.580	trung tang tuong” （rong "dio" co chia tuong）. Rai theo thi tu ma
+0.212	0.450	0.576	loal suy. "dol vin quin Iurna nien mh img o Iuru nguyet， "lunu nien
+0.216	0.428	0.569	qudin lunu nguyet ma img o lru nhar"， "lnu nguyet qudn Juru nhit mz
+0.216	0.407	0.546	ing o luru thol"， phuong phap ding "thien dia nhan" tuong dong.
+0.268	0.383	0.520	Phi cung hoa tuong cia menh bin ngiyen cuc chi Ia thiy
+0.212	0.362	0.576	tugng. "thiy tuong" thi chua img cat hung. Noi mot cach khac, neu
+0.212	0.340	0.580	khong co hinh han dai vin, lunua nien di thuin vh di nghich khai
+0.212	0.317	0.576	dong, thi lam sno liy tuong dE luan vifc & tam ban ba cip? Lam sao
+0.212	0.297	0.442	biet duoe dinh sdi vh tmg sfi ctia menh tgoich& nio？
+0.268	0.275	0.524	Vi du. thong thuong nguyin tfc Juan doan tinh caim va hon
+0.212	0.252	0.576	nhin la lay cung phu the lam chi, dai khai cung phu the co ba loai
+0.212	0.228	0.580	（cung phu the cia nguyen cuc, cung phu the cia dai vin, cung phu
+0.212	0.208	0.405	the cia luru nien）. rot cubc cung nio lam chuan？
+0.271	0.182	0.520	Cung phu the cia nguyen cuc,cung phu the cia dai van,va
+0.212	0.163	0.576	cung phu the cia luru nien, mot Ia thien ban, hai la dia ban, ba la
+0.212	0.140	0.580	nhain ban. Thien ban la gidi han pham vi sur vifc; dia ban la gidi han
+0.212	0.090	0.030	700
+0.494	0.095	0.294	TRENG CHAUTU VI DAU SO -TOHOA PHAI

@@ -1,0 +1,72 @@
+0.222	0.937	0.123	-Chi gii：
+0.223	0.918	0.448	Thien Phi can phai co sao loc moi ding
+0.148	0.866	0.093	HUYNH DE
+0.306	0.868	0.092	TI IENH，
+0.485	0.873	0.043	NOO
+0.536	0.874	0.082	PHV MAU
+0.682	0.871	0.033	MUI
+0.723	0.868	0.070	PHExBCr
+0.147	0.853	0.121	Thin Dlng midu
+0.341	0.858	0.123	Thite Pad womk.
+0.538	0.858	0.115	Ta Dwweg binh
+0.341	0.844	0.162	ve Khbe vuomx （Khon）
+0.538	0.847	0.097	Thal Am binh
+0.291	0.796	0.126	THIN Vidu！：
+0.723	0.795	0.085	BIEN TRACH
+0.343	0.780	0.183	Ngudi sinh nam Cifp
+0.345	0.763	0.372	Cung menh Thien Phu hoi hai sao I0c, Thitn
+0.343	0.747	0.281	Tuomg BAp Pha Quan Hoa Quyen
+0.148	0.723	0.060	TUNG
+0.292	0.726	0.045	MAO
+0.724	0.723	0.076	SVNGHILP
+0.724	0.710	0.068	Te Vinkan
+0.725	0.696	0.099	Thlha Tefy Na
+0.150	0.650	0.084	TAI BACH
+0.290	0.653	0.047	DAN
+0.337	0.653	0.086	ITATACH
+0.489	0.653	0.041	sU
+0.540	0.656	0.082	THIEN DI
+0.700	0.653	0.099	TCIAOHGU
+0.150	0.637	0.158	LItm Triab midu （LOc）
+0.542	0.640	0.109	Thlr sa reg
+0.148	0.624	0.062	IAc Tbn
+0.497	0.573	0.080	H. 187
+0.150	0.533	0.078	TATACH
+0.312	0.533	0.117	TI TAI BACH
+0.487	0.536	0.115	NOOTUNG
+0.686	0.534	0.107	MUIPHUTHE
+0.152	0.521	0.099	Thin Ce binh
+0.343	0.522	0.084	Ta vimidu
+0.154	0.461	0.078	THILNDI
+0.285	0.459	0.134	THIN Vidu 2：
+0.727	0.461	0.072	HUYNH DE
+0.154	0.449	0.105	Thle gt vuony
+0.347	0.441	0.181	Ngubi ainh nam Citp
+0.347	0.426	0.376	Cung menh Thien Phu hoi hai s8o I0c; Thitn
+0.345	0.406	0.283	Tuong &Ap Pha Qutn Hoa Quyln
+0.150	0.388	0.089	CIAO HOU
+0.283	0.387	0.053	MAO
+0.727	0.387	0.049	MPMH
+0.152	0.375	0.123	ThAl Duceg mibu
+0.726	0.376	0.115	Life Trieh gwlk
+0.152	0.363	0.127	Thila Lirong midu
+0.728	0.363	0.083	Thile Padab
+0.146	0.315	0.101	BUVNCHIEP
+0.285	0.314	0.062	DAN
+0.341	0.313	0.113	DIN TIACH
+0.491	0.312	0.041	sG
+0.540	0.313	0.093	PHOCDUc
+0.700	0.315	0.092	H PHV MAU
+0.147	0.303	0.157	Va Kade nhan（Khos）
+0.343	0.300	0.119	Talle Blng ham
+0.542	0.298	0.128	Tham Laeg womg
+0.150	0.289	0.129	Taile Tabeg midu
+0.152	0.279	0.055	Loe Tdo
+0.343	0.286	0.097	Cw Mlmhim
+0.495	0.230	0.080	H. 188
+0.220	0.197	0.173	•Nguyen vin：
+0.225	0.171	0.332	天府層年成，天相樂明一品贵，
+0.224	0.150	0.595	Thien Phi cur Ngo Tult, Thitn Tuing lai riau mht pempef
+0.219	0.127	0.155	•DIch nghia：
+0.223	0.103	0.620	Thien Fha o hal cung Ngo holc Tult, Thiln Tueng disete
+0.140	0.063	0.253	KHAB THIEN GLAM BI CAP

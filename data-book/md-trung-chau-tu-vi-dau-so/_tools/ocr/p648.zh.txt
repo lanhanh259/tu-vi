@@ -1,0 +1,30 @@
+0.310	0.926	0.094	nTATAO
+0.524	0.932	0.084	TA BgC
+0.719	0.929	0.043	孤處
+0.151	0.835	0.078	CL4O EC？
+0.273	0.841	0.045	me
+0.719	0.830	0.063	Te we
+0.722	0.805	0.059	Tete Ne
+0.448	0.777	0.164	Lem aktn Quf Be
+0.285	0.757	0.041	MO
+0.148	0.739	0.053	Des Hes
+0.150	0.670	0.111	BOEN TRAC
+0.283	0.673	0.146	DANPGCIUC
+0.530	0.668	0.105	起张
+0.694	0.674	0.021	n
+0.495	0.584	0.076	H 259
+0.222	0.536	0.626	Cung phwu the cia hru nien o cung Diu Ti Vu Tha l
+0.144	0.510	0.708	toa ctui, nthung Tham Lang Hoa Ki vio nhm Qury. ding fa a le
+0.144	0.487	0.708	Dirong Cia dai vinN ddng auing Sht ditu hoi hop Li De La au a
+0.142	0.463	0.708	Ti Lru Duong （bnu nitn） ais aung Stiru, dho ti cic se Vi lle
+0.144	0.441	0.708	Pha Quin, Litm Trinh, Tha Sat Kat Ciu tinrh het kife nily on tbds
+0.142	0.414	0.708	La Thdng c nim vui gie dinh：， xiu shat dich b Lea Dee
+0.142	0.392	0.708	hru nitn' xung dong "Lnu Duong cis dai vin'. ding tha gl
+0.142	0.369	0.708	Hce Ki cia tinh he Ti Vi Thao Lang'.Do 0o bnie boee e ah
+0.140	0.344	0.713	sirch hot vo ching Ciu neuwti nity hokin botne Lhieg loo be ee
+0.141	0.322	0.711	boi thim ttd buet nim Quyj Hor kat hon, sau bte Min oset
+0.142	0.297	0.626	thuhng thd ching bi mke ching rei boan khd ning iih dec
+0.217	0.273	0.633	Kfo me oung tike ach ois negurti dhiee tr liy Tha
+0.142	0.251	0.706	That Am' boe thiu oo Linh Tih va Da La dig Cne k b
+0.141	0.225	0.709	Seong va Yin Xoong Hi K, Dlng thon Bi pheong det
+0.140	0.054	0.245	eln Tek calss al CAr

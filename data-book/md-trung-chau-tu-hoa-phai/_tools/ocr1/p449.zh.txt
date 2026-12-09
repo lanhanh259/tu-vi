@@ -1,0 +1,16 @@
+0.275	0.918	0.442	Cung phu miu phi H6a Quyin nhap cung quan l6c
+0.275	0.898	0.506	Ban than nia luc, con duoe cha me hoic truing bati tre luc
+0.216	0.875	0.416	khien cong vifc hay sur nghiep dtu dugc nang Ien.
+0.271	0.853	0.517	Ban be mubn dhu tur vao su nghiep cia menh tao, c6 the kitm
+0.212	0.832	0.045	tien.
+0.275	0.788	0.457	Cung phu miu phi H6a Quyen nhip cung dien trach：
+0.275	0.765	0.257	Gia nghiGp do cha me guan li.
+0.275	0.743	0.442	Nhi c6 nguoi phoi ngiugin dinh tro lurc mi phat tai.
+0.275	0.588	0.268	Cung phy miu ty Hoa Quyin：
+0.275	0.567	0.190	Cha me cd quyitn the.
+0.223	0.475	0.123	huong Inrong
+0.212	0.412	0.576	nguoi Sy nhieu. thi phi, hay tranb chip y kith. （Xin xem them muc
+0.212	0.390	0.230	Ien quan trong churong 6）
+0.264	0.197	0.450	Cung phu mau phi H6a Khoa nhip cung huynh de：
+0.279	0.172	0.509	Cha me co kE hoach rit tot ve sinh ke gia dinh, co the lam cho
+0.491	0.128	0.297	TINi GtAtTE' v D.At SO-Tf'noA PHAI

@@ -1,0 +1,33 @@
+0.271	0.920	0.517	- Song tinh tyr hoa （6 loai）： ty Hoa Loc con tyr Hoa Quyin, tu
+0.212	0.898	0.576	Hoa Loc con tur Hoa Khoa, tu H6a Loc con tur H6a Ki, tu Hoa Quyin
+0.212	0.878	0.576	con tw Hoa Khoa, tu Hia Quyin con tu H6a Ki tu H6a Khoa con tu
+0.216	0.855	0.067	Hoa Ki.
+0.268	0.832	0.520	Vi du nhur： "Cu Mon, Thien Co" ding d6 d cung Dinh Mio.
+0.212	0.812	0.576	cung tyr Hoa Khoa （Thien Co tur Hoa Khoa） con ty Hoa Ki （Cy Mon
+0.216	0.787	0.100	ty H6a Ki）.
+0.264	0.765	0.524	•Tam tinh tu hda: tu Hoa Loc con tu Hoa Quyin va ty H6a
+0.216	0.745	0.201	Khoa （hosc twH6a Ki）.
+0.271	0.632	0.353	7.10.2. Bgc diem cia hifn tugng tur h6a
+0.268	0.587	0.520	（1） Tu hoa c miy y nghio nhu sau: Co y chong lai: bitin
+0.216	0.567	0.572	thainh khong cb; quay lai xung a5i cung: quyin Chon Jua khong
+0.216	0.545	0.100	thuoc ve ta.
+0.268	0.520	0.520	（2） Lay chi dung cia hai cung tit ach, tie na ds luin ve tur hoa，
+0.216	0.497	0.569	neiu khong hop vei chi dung cia hal cung tat ich, tier na thi cin csr
+0.216	0.477	0.569	nguyen tic ning hrong khong mht di mi chi thay doi trang thsi. Soo
+0.216	0.452	0.572	tur hoa se mang cal khi ma no hoa den ddi cung vi vay nen liy doi
+0.212	0.432	0.167	cung deluan dodn.
+0.264	0.410	0.524	（3） Tu hba neu lujn ve ngubi, lh dong thdi khong tiy thufcy
+0.216	0.388	0.572	cta ta mudin hay khong mudn. Neu luin ve sur vifc, thi Jam vifc co
+0.216	0.365	0.569	diu khong dudi, hcru thdy vo chung. khong thE quan trift din cing.
+0.216	0.343	0.572	Neu lusn vi vit. thi c y nghie ihur cfu ngubi ta thuong noi “gic
+0.216	0.322	0.375	chilt thi so no chet, buong long thi so no bay".
+0.271	0.300	0.513	（4） Bat lusn cung nio tu hda cing logi voi ti hoa ［nam sinh］，
+0.216	0.278	0.569	diu co tic dung trift tieu, tie "Loc gip tu Hoa Loe" ia "Loc xust”，
+0.212	0.257	0.576	bisu thi su mat di, nhung deu la ban thin cam tam tinh nguyfn, bat
+0.212	0.233	0.576	kE ra sao dau khong oan trach： "Quyitn gip tr Hba Quytn" la
+0.216	0.212	0.572	"QuyEn xust™， bieu thi tranh gianh den cing vin mit di, uong phi
+0.216	0.190	0.572	taim co. "Khoa gip tur H6n Khoa" ia"Khoa xuat”， la di theo "nguoi
+0.216	0.168	0.572	ay" thoi mic ke me gi cho ai, thay roi mdi va mong. "Ki gap tu Hoa
+0.216	0.145	0.446	Ki la "Ki xuatr, la bi ton that ri con gip phien phirc.
+0.216	0.095	0.030	634
+0.491	0.100	0.297	TRUNG CHAt Tivi Dht SO-TIHOA PHA

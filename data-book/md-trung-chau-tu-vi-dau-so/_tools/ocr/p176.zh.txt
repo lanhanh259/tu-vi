@@ -1,0 +1,37 @@
+0.127	0.932	0.723	tam, khong bao gio l6 ra. Neu nai dau kha cua nei tam （vi du nho
+0.127	0.910	0.726	cahh ngo bat hanh luic con be, tinh cam gay do..）ma de nguo ta bel
+0.127	0.888	0.725	dugc, se liam tinh cam tan nat, de bi nguori ta thira co, vi vay nencan
+0.129	0.860	0.193	than phong tranh.
+0.207	0.841	0.647	Khi Thai Duong 6 cung Ngo, anh sang rat manh me, di de
+0.129	0.819	0.721	hba giai tinh chat quay roi, hinh khac cua Thien Luong va Cu Mom
+0.129	0.794	0.727	Nhumg bat kE nam nir, lic nho van bat Igi vE cha, khong Co duyin
+0.129	0.771	0.729	voi cha, hoac khong dugc cha che chd, hoac cha bi tai nan benh la.
+0.129	0.748	0.729	mat som; phai xet ki tinh chat va mirc do nhieu it cia cac sao sat, k.
+0.129	0.725	0.236	hinh hoi hop de dinh.
+0.211	0.702	0.647	Thai Duong b cung Ngo khong co sirc khoan dung rhan
+0.129	0.680	0.731	nhin, nhumg nhimg tao ng6 khong nhuj trong cudc dbi se thianh lx
+0.129	0.657	0.733	kich phat, lam cho tinh khai sang co sirc manh cuc ki ln. NEu Bip
+0.129	0.634	0.731	Thai Duong Hoa Loc, tuy thud nho khong durpc hurong phiccuacha
+0.129	0.612	0.733	hoac ban than nhieu nan tai benh tat, nhumg van chi vE dien bac dol
+0.129	0.589	0.735	dao, co the phi quy. Neu Thai Duong Hoa QuyEn thi de quy hien，
+0.129	0.566	0.733	du Bap sat tinh cing co the lam lanh dao trong mot cuc dien nho, co
+0.129	0.544	0.731	diEu, Thai Duong d cung Ngo la da qua manh, sau khi Hoa Qhuyin
+0.127	0.520	0.733	thi cang manh them tinh chi quan. Neu Thai Durong Hoa Loc, tuy co
+0.127	0.499	0.731	danh du, tieng tam nhumg lai ki qua l6 tai, e rang se dan din ti hiem
+0.127	0.477	0.068	d6ki.
+0.207	0.452	0.649	Neu Thai Duong Hba Ki d cung Nge, lic nho va duyen von
+0.127	0.430	0.727	cha me, ban than cing nhieu nan tai benh tat,nhumg nhb Iyr cua
+0.127	0.408	0.429	Thien Luong ma "phing hung hba cat".
+0.205	0.384	0.651	Thai Duong.i cung Ngo hiEm vi anh sang qua manh liet, nen
+0.127	0.361	0.725	cing chi vE co benh tat d mat, nhu can thi, loan thi, mat loa. Lic gi
+0.127	0.339	0.727	nen de phong huyet ap va benh tim mach, nhat la ngubi co dai han
+0.127	0.318	0.368	di thuan （tirc durong nam, am nir）.
+0.205	0.292	0.645	Nir menh Thai Duong d cung Ngo. co khi khai dan ong iih
+0.127	0.269	0.723	tinh trinh liet, tuy bat Igi va chong, nhumg ban than lai co the tao ra
+0.127	0.246	0.721	menh van cua minh. NEu gip cac sao sat, hinh, ki va Dia Khong Du
+0.127	0.224	0.719	Kip, trai lai se kich phat tinh cimg rAn kien trinh. Neu co sao cat ho
+0.127	0.202	0.476	hgp. co the sang Iap su nghiep nhur dan ong.
+0.203	0.178	0.643	Cung menh cia dai han hoac luru nien la Thai Duong a oung
+0.125	0.155	0.722	Ti, lam viec phan nhieu khing co thuc chat, gap sat tinh la chuoe hed
+0.125	0.133	0.721	quaty rsi cia tieu nhan. Neu Thai Durong Hoa LAc, ttai lai se chu re
+0.125	0.095	0.236	KHAM THIEN GIAM BI CAP

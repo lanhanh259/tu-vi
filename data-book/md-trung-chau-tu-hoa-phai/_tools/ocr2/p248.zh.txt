@@ -1,0 +1,35 @@
+0.305	0.921	0.300	cia cung thitn di: tam phuong ia "dung' . ha"ding".
+0.346	0.899	0.349	Cung vi "khi sor cia cung thitn di Bh cung phu the; cung
+0.305	0.877	0.295	thiin di cing la cung vi "khi sf" cia cung phic dirc.
+0.346	0.854	0.349	Muoi hai cung chia ra ban cung va doi cung cung thien di la
+0.305	0.832	0.390	bin cung thi cung menh la dsi cune "thitn, minh' hop lai thinh
+0.305	0.811	0.274	thai cuc, tuyen "menh, di™ la tuytn hoat ding
+0.346	0.769	0.218	2.7.2. Huyen ngbis cia cung thitm di/
+0.346	0.726	0.349	Ding chdy lich si, ding chly vin hda, ding chdy uri thic.
+0.305	0.705	0.390	thim chi dong chay phong tuc din tinh, v.w.. deu tn tal trong cung
+0.305	0.684	0.390	thien di. （Trong, khi tri thire mni ching ta c6 duoe lh tir cung no boc, di
+0.308	0.660	0.385	Ih biet dupc nho doc sich bo thi do cing lh do ckc hoe gih, chuyin gin
+0.305	0.636	0.387	rrucc thc hay giang giht nhing ngutl o trong cung no box co ngudl
+0.305	0.620	0.387	ngiy nay. c6 c5 nhan, c6 din bng, c6 phu nit... Xet o poe di khkc，
+0.305	0.596	0.390	trong cung no boc cing co ngubt xiiu, a6 co the lh ban xfu; cing co
+0.305	0.574	0.390	ngubi t0t, d6 c6 thE lh ngubi co cho giip ich durps cho ban. Duong
+0.305	0.551	0.336	nhin, cing bao g6im ban tri ki, holic lh bun giso du qua loa.）
+0.346	0.527	0.349	Chc sao trong cung thiin di gibng nhu tuyin giao lunu gira
+0.305	0.507	0.390	menh tao voi hoin cinh bin ngoai （boo gom thf gioi tu nhitn, thjm
+0.305	0.483	0.390	chi lh todn bo vi trul: cing lh noi ling cia menh tao hudmg vE, ln
+0.305	0.463	0.387	vikin cinh cia li tuong, lh chi hung, Ih muc tieu hubng dih, nhdm
+0.308	0.441	0.387	dehn （nhin tir Ifp truing cia cung minh）， va cing la holn cinh dang
+0.305	0.421	0.390	ton tai trude mit. Neu c6 thtm hung tinh Bh dai bieu cho trd lurc, luc
+0.305	0.399	0.390	pha hoat: noi mot cach khic, d6 lh luc phs hoai lam cho menh tao
+0.305	0.375	0.390	khong cach nho hodn thinh ming uo, hole khong cach nbo dat
+0.305	0.357	0.090	duoc muc dich
+0.349	0.333	0.344	Cic sao trong cung then di con dai bfu cho luc "djch ding"
+0.305	0.313	0.387	Ion nho. Neiu lh sao Iim hon sao 6 cung mfnh, lah luc "dich ding"
+0.305	0.291	0.390	manh; ma luc "dich ding' difn hinh nhst Ia le cung thien di thiy
+0.305	0.269	0.264	Hoa Quyin holc lGc cung menh wo chinh difu
+0.349	0.247	0.344	Truring hop cung thien di va chinh difu, hnc "dich ding" cia
+0.308	0.227	0.385	no ia thuoc loai bi dong: muc tieu cia doi nguoi thuimg thly lh dol
+0.305	0.205	0.390	nguoi khac de ra, xay dung nin hofe lim thay dai, cho khing phai|
+0.308	0.182	0.387	do menh tao chi dong lip nin. Binh thuing hiti khi chi ding thay
+0.305	0.162	0.390	doi chi huong hay myc tifu. Khuyet difm cia n6 lh de nghe loi xi
+0.497	0.120	0.195	TRINC CHAUITY MIOAESO-TI HOA PHA

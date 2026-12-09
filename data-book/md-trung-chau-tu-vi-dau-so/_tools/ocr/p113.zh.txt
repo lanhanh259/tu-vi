@@ -1,0 +1,38 @@
+0.133	0.936	0.725	rieng. phai xem cac sao cat hung hoi hop ma dinh tinh chat cia so
+0.133	0.913	0.725	thich. Neu hoi hop voi sao van, thi thi tiru phong luru, yeu thich van
+0.133	0.891	0.725	nghe: neu hoi hop voi cac sao dao hoa, thi phan nhieu la nguoi ham
+0.133	0.870	0.698	me tiru sac; neu hoi hop vbi sat tinh, thi hit sach, rugu che, ca bac.
+0.211	0.847	0.649	Nhan than thuong co sac thai hoi hot, hieu dong; nir menh thi
+0.133	0.823	0.536	nhan than long lanh, phan nhieu thieu ngay thang.
+0.211	0.801	0.626	Neu hoi Van Xuong, Van Khiic, nhan thain de thanh xao tra.
+0.211	0.777	0.647	Neu hoi sao khong, nhan thain lai bien thanh chinh truc, trong
+0.133	0.755	0.060	sang.
+0.211	0.731	0.647	Tham Lang ac ham, lai Foa Ki, gap Kinh Durong, Da La, chi
+0.133	0.710	0.355	ve mt co dau vet, not rudi, v.v...
+0.211	0.688	0.647	Tham Lang d cung Ti, gip Kinh Duong, Da La, nam menh va
+0.133	0.667	0.361	nir menh deu co anh mat diem le.
+0.209	0.642	0.109	- Cr Mon
+0.211	0.619	0.649	Sac mat xanh vang: Cu Mon d cung lac ham thi xanh den. Cu
+0.135	0.596	0.725	Mon dong do hoac hoi chieu voi Thai Duong nhap mieu, thi sac mit
+0.133	0.573	0.727	hong vang: neu dong do hoac hoi chieu voi Thai Duong lac ham,thi
+0.133	0.552	0.690	sac mit xanh den kem hong: khuon mit vuong dai, hoac dai tron.
+0.211	0.528	0.649	Thong thurong hinh dang deu chu ve gay nho, hoac than
+0.133	0.505	0.727	ngudi trung binh. Nhumg neu turong hoi voi Thai Durong d hai cung
+0.133	0.483	0.361	Ti hoac Ngo, thi chi va map map.
+0.213	0.460	0.647	Tam tinh trung hau, nhumg da nghi. Khuon mat thanh ti, co
+0.133	0.438	0.727	tai an nbi, co long chinh nghia, nhug hoc nhieu ma it tinh, hon nira，
+0.136	0.414	0.725	thurong khong co vifc gi dang ma cir phai bon ba ban ron, lam viec
+0.136	0.391	0.251	ma tam khong on dinh.
+0.214	0.369	0.643	Neu Cy Mon Hba Ki, la nguoi hay gay chuyen thi Phi sau
+0.133	0.348	0.628	Iumg, tuy khong co ac j, nhung dE khifn ban be tranh chaip.
+0.213	0.325	0.534	Cu Mon co Da La ding cung, chi vE cd not rudi la.
+0.209	0.300	0.165	• Thien Tuong
+0.214	0.280	0.649	sac mit xanh trang, hoic xanh trang kem vang: khuon mat
+0.136	0.254	0.281	vuong, hoic hoi kem tron.
+0.214	0.233	0.649	Thong thuong deu co than nguoi trung binh; sau trung nien，
+0.137	0.210	0.440	hinh dang co the chuyen thanh map map.
+0.216	0.189	0.643	Thien Tuong chi ve tuing mao don hau, ngi quan doan
+0.137	0.166	0.724	chinh, cir chi virng vang. Bam tinh khong nen durgc bat binh, loi nbi
+0.136	0.145	0.723	thanh thurc, khoan dung, don hau,khhng khhi. Cho nen co the gip
+0.136	0.097	0.236	KHAM THIEN GIAM BI CAP
+0.809	0.094	0.047	117

@@ -1,0 +1,37 @@
+0.212	0.920	0.576	mon, hien tuong tuir hoa phi tinh Loc, Quyin, Khoa, Ki nhap cung...
+0.219	0.897	0.160	goi la "thuy tugng"
+0.271	0.878	0.509	Kham Thien mon muon "thiy tuong" cia tie hoa phi tink
+0.216	0.855	0.572	trong menh ban, de luan doin ditm tuong hay truy tim dau vet
+0.216	0.832	0.569	ngim bao sur tinh da xiy ra, dang xay ra, co the xiy ra, hosc de xay
+0.212	0.810	0.576	ra. dE lam cin cir tham khio lic quyet dinh hanb vi tiEn thoai, nen
+0.216	0.787	0.565	theo hay trinh, nen chon hay bo. Day chinh la dao cua Tur Vi Dau S6.
+0.271	0.765	0.517	Ve nguyen tic luign doan tie hon phi tinh, tuy la cho rang Lie
+0.216	0.745	0.569	Ia "thifn" （anb）， Quyin Ja "bien" （thay doi）， Khoa la "an" （yen）， Ki
+0.216	0.722	0.569	1a “ciu" （1ai Bim）. Nhung khong phai he thay Loc la mimg. gip Ki
+0.216	0.700	0.572	thi so. Boi vi "thiy tuong" co the "dich" （bitn doi）. "Dich” cd "tam/
+0.216	0.678	0.572	dich"， trong Dich hoc la "bat dich"， "giao dich"， va "bien dich"； trong
+0.216	0.655	0.572	phi tinh te hoa， “tam dich" Ia "ban dich"， "giao dich"， vh "bien
+0.216	0.633	0.572	dich”. Theo Khim thien mon, sur giao thoa va tic ding ian rhau cia
+0.216	0.610	0.424	"tam dich"， chinh la dong thai phi cung hoa tugng.
+0.275	0.588	0.509	Theo quan nifm cia Khim thiin min, t6i da chi co Song Ki
+0.216	0.567	0.572	Song, Loc, cho khong c6 Tam Loc （Ki）. hay Tir Loc （Ki）， nguyen nhin
+0.216	0.545	0.346	Ia vi thinh cap thi c doi dai, c cat hung.
+0.271	0.523	0.517	Nhu di biet， "Ki" lh "ki thm" （chi tam cia minh） chi ve "mdc
+0.216	0.502	0.572	ne"， tinh trong boi rSi.， kho xt, irtre, dinh vho, khong thuan Joi. cho
+0.216	0.477	0.569	nen bat ke "Ki nhap cung" hay "Ki xung cung" diu chi ve hung
+0.216	0.455	0.572	khong phan biet Ia "Don Ki" hay "Song Kir； "Song Kj" chi bieu thi
+0.216	0.433	0.572	tinh hinh xfu nJng them: con ve phuong difn "Hoa Loc"， feu ndi tir
+0.219	0.412	0.569	"Song Loe" tro Jen la ning, ning thi pha L.oc: chi co phi Hon LAc hiju
+0.219	0.388	0.565	Ihien nhiap cing mot cung goi lh "Song Loc tinh cung”受樣讲室，
+0.216	0.368	0.572	moi la tuong cit. Ngoai ra, hau thien Hoa Loc vi H6a Loc ［n.8m sinh）
+0.216	0.345	0.572	gip nhau goi la "tring didp xust Loc"， la g tugng: hao t6n, nhug
+0.219	0.323	0.565	cang phai xem nhap cung nio mh dinh, cho khong phai tur hoa phi
+0.219	0.302	0.565	cung gip tir hoa （nam sinhj thi toin bo deu goi li "tring ditp xuat
+0.216	0.282	0.052	Loc".
+0.271	0.258	0.517	Lic tir hoa d cing mot cung hosc chitu nhau d dsil cung. con
+0.219	0.235	0.569	phan biet la tr hoa tien thien hay ti hGa tien hiu thien ding cung
+0.216	0.213	0.572	hofc chieu nhau, phai xem ching nhip cung nio ma lusn. NEu lai
+0.216	0.192	0.572	them tur hoa thi cing phic tap hor, viin di niy se ching ta se tim
+0.216	0.172	0.082	hizu sau.
+0.275	0.148	0.513	Nhur da thuat o tren, Kham thien mon t6i da chi c6 "Song
+0.491	0.105	0.297	TRUNG CHAL TUVI DAUSO -TITHOA PIAI

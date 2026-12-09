@@ -1,0 +1,33 @@
+0.310	0.918	0.385	chim soc, diu dang tring ho c6 we nhu rat chi trong bE ngoail, luon
+0.308	0.897	0.385	sech se, nhumg sau khi ket hon, o6 thE ho se l6 chin tubng, bitin
+0.308	0.874	0.387	thanh nguii khang co tirh kiin nhan, cin khing thiy hic niao cing
+0.308	0.854	0.387	sech se; ho xem vifc thinh tu su nghitp la difu t5i quan trong, rait it
+0.308	0.832	0.387	khi 6 nha, thai do quan tim chim sbe dfu ding Hic moi yeu nhau
+0.308	0.811	0.387	duing nhur cing kem di rat nhieu, nfflu lh nir minh, co thE thanh mot
+0.308	0.788	0.205	phu nar co tinh din ong o trong nhil
+0.349	0.744	0.162	Thai Duong tai cung mink：
+0.349	0.722	0.346	Nam minh Thai Daong tai cung minh （nhat la o cung vuong
+0.308	0.700	0.387	thi cing ro ret）， it nhifu cing co khuynh hudng cc doan, cho ring
+0.308	0.677	0.387	din ong unu ti hon phu na, ni menh cing co khuynh hurtng nam
+0.308	0.657	0.387	tinh. Dic biet ia din Ong co Thii Duong tha minih, luon luon xem su
+0.308	0.635	0.387	nghitp lh uu ten hang dfiu; co hoi yeu duong tuy nhifu, nhumg
+0.308	0.614	0.387	thuing vi qud u nhift tinh trong cong vife mnh xip nguii yiu sang
+0.308	0.593	0.385	mot ben. Ho rat xem trong be ngodi cia nguii ban doi: doi voi ngubll
+0.310	0.569	0.382	ogn dot, ho co yeu cau khd cao v phuong dien ning luc: bin thin lei
+0.308	0.547	0.387	rit bdn ron, vh thuing tim tim kifin kiia ngudi yeu lf tubng. nhung
+0.308	0.529	0.385	Lai kho bude vio cinh cina hon nhin: c6 difa, mbe khi di ket hon, tuy
+0.308	0.505	0.385	he van bin ron nhu cQ, van khdng cich nbo biu ban voi nguoi yeu
+0.308	0.483	0.385	nhifu dupc, nhung bat lujn dihn dfu, ho fu6n Jubn nghi ve gia dinh，
+0.308	0.463	0.385	nd lurc Lam vife lh dE cho ngubi nihh c6 cule sdng tot hon. Phin nhieu
+0.308	0.439	0.385	ho rat hikiu thujn voi cha me: vi thuring o ben ngoti nb Iuc phin daiu
+0.308	0.419	0.385	nen dE chude Ibi voi "mbt nira kis'， ve hubng thu vit chat， "mot nia
+0.308	0.394	0.385	kiar mudin gi cing duroc. Troi sinh bo rat so phtn phik, khong cau
+0.308	0.374	0.387	nf tieu tiet ngoii su nghitp, chc thi chi phi tinh tinh trong cufc sting
+0.308	0.352	0.385	ho deu khong bift gi, mien la ngubi phbi ngau nim durgc trli tim cia
+0.310	0.330	0.382	ho, chim sde t6it chuyen an mnfc ngi nghi cho ho, ho se ngoan ngoin
+0.308	0.308	0.382	giao het tien cho nang, nhumng da si la, cha me cia ho rat kh6 hiu he.
+0.349	0.268	0.259	6.3.30. Ngwii ay co thay long dbi da khong？
+0.349	0.222	0.344	Timng tin vao loi the non hen bien, cuci cung iai la chis tay！|
+0.308	0.202	0.385	Ngubi ay thay ling doi da? Hay bin thin thay kng d5i da? C6 muon
+0.308	0.178	0.385	ngin li do de thay long doi da. Tinh yiu rat siu dim, nhung mot khi
+0.308	0.158	0.385	bi da kich vh si nhuc nhat dinh se bllh thinh noi oin hjn day xe con

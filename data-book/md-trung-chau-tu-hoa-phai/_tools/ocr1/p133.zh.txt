@@ -1,0 +1,35 @@
+0.216	0.920	0.342	khong kh6 nbi co chuyen dau tu, hop tic.
+0.271	0.895	0.513	（10） Cung quan Ioc con la cung vi thien di cia cung phu the，
+0.216	0.875	0.572	la tugng tnumg cho vien canh thay duge cia ngubi phoi ngfu. Trong
+0.212	0.853	0.576	tnring hop cung quan l6c c6 Hoa Lic, thi nguoi phoi ngau se cho
+0.212	0.832	0.576	rang menh tgo c6 cham lo cho minh, va chi quan nhan dinh hai
+0.216	0.808	0.323	nguoi se cing co mGt tuong lai t6t dep.
+0.271	0.765	0.517	Cung quan lic chi ve ngubi t6t hay xiu, nang Iurc the nao. Vi
+0.216	0.745	0.572	du nhur Thai Durong Ia sao cha ve quan Ioc, lic Thai Duong & cung
+0.216	0.722	0.572	quan l6c, thuing thuong menh tao se c ging ning cao ning Iuc cia
+0.216	0.700	0.572	ban than, doi voi hurdng di tuong lai ho cling c6 su tinh todn trong
+0.216	0.678	0.572	Jong. Ngoai ra, ngubi co die tinh Thai Duomg chifiu sing. qud nir
+0.216	0.655	0.572	deu co tinh cich quang minh Joi lec （Thai Duong him dia thi giim
+0.216	0.635	0.572	bot dlc tinh quang minh, nhung vin nb luc nang cao ban than）：
+0.216	0.612	0.572	nhung neu c Dia Khong, Dia Kifp dong cung voi Thai Duong tha
+0.216	0.588	0.572	cung.quan Joc, Ia chi vi vifc ning cno nang Iure s gip trb ngoi. vitc
+0.216	0.568	0.569	hoe top caing dl dut doan rbi titp tuc, va con khithn cho l tuong thay
+0.216	0.545	0.572	ddi, cd tim If ua voi quh cao, tuy vin nd luc, nhug hifu qua hoc tip
+0.216	0.523	0.572	tit nhien oa bi he thap, hon mia, tinh cach quang minh Joi lac cing
+0.216	0.500	0.572	gidm nhitu, tinh 6n dinh vi lien tuc cia cong vifc cling theo d6 ma
+0.216	0.478	0.572	bi dnh hubng, Neu dang o hanh hen bit Iel, duong nhien se anh
+0.216	0.455	0.572	hurbng diin dhinb qud trong sur nghuiep vi cong vifc. MuGn luan gidi
+0.216	0.433	0.572	mie d6 thanh tyu vi dja vi xa hoi cia mot ch nhin, ban phai chi y
+0.216	0.412	0.572	dtn nhan t6 anh hubng cia ch tinh, day caing Ia trong tfm cia cung
+0.216	0.388	0.078	quanl6c
+0.275	0.348	0.394	4.2.10. H6a Loe Jnim sinbl i cung dien trgch
+0.275	0.305	0.513	Trong Tir Vi Diu st, vi cac cung chic duroe sdp xip theo mot
+0.219	0.282	0.569	thcr tur nhat dinh, vi vay cac cung deu co nhitu cach giai thich, vi du
+0.216	0.260	0.572	nhur cung diten trach la cung vi bitu hifn cia cung eat ach, con la
+0.216	0.237	0.569	cung vi thien di cia cung tir ni, cung vi phuc dirc cia cung phu
+0.216	0.215	0.569	mau, va cing la cung vi tat ach （noi cat giflu） cia cung tai bach. V！
+0.216	0.193	0.569	vay. ching. ta c6 the dua vao cung ditn trach de doan bitt bfnh
+0.216	0.170	0.572	chimg aia benh tat, quan he gia dinh tot hay xau, tinh trang cha me
+0.216	0.148	0.569	dsi xir voi nhau, cho den tien bac hay bat dong san nhieu it th nao.
+0.216	0.098	0.033	134
+0.491	0.105	0.294	TRUNG CHAU TU' VI DAU SO -TOHOA PHAI

@@ -1,0 +1,36 @@
+0.305	0.919	0.277	hành động thường lại do dự, không cương quyêt.
+0.346	0.899	0.349	Nếu cung mệnh có Kinh Dương đông độ, cung phu thê ất sẽ
+0.308	0.879	0.333	thấy Đà La, là ý tượng: vợ chống tính cách không hợp nhau.
+0.349	0.857	0.346	Nam mệnh Thái Âm Hóa Kị ở cung mệnh hoặc cung phu thê,
+0.308	0.833	0.390	có Kinh Dương và Đà La giáp cung, là ý tượng: hôn nhân thất lợi, bị
+0.308	0.813	0.087	vợ con gảy lụy.
+0.346	0.791	0.351	Nữ mệnh Thái Dương Hóa Kị ở cung mệnh hoặc cung phu
+0.305	0.768	0.392	thê, có Kinh Dương và Đả La giúp cung, là ý tượng: sặp người chống
+0.305	0.747	0.228	không hiến lành, hoặc chống bị bệnh tật.
+0.349	0.705	0.167	5.1.19. Hòa Tinh, Linh Tinh
+0.346	0.663	0.351	Hòa Tình thuộc dương hỏa, Linh Tình thuộc âm hỏa. Tức
+0.308	0.640	0.390	những tai hại do Hòa Tình mang lại là ở ngoài sáng: còn những tai
+0.305	0.618	0.392	hại do Linh Tình mang lại thì khá thấm kín, ở trong bóng tôi. Cũng
+0.308	0.596	0.387	do tinh chất này, nên "Hòa Tỉnh, Kinh Dương" chủ vẽ kích động.
+0.305	0.574	0.295	còn "Linh Tình, Đà La" chi chủ về trui rèn, tỏi luyện.
+0.344	0.552	0.351	Hòa Tỉnh hay Linh Tỉnh ở cung mệnh, hoặc ở cung phụ mẫu.
+0.308	0.529	0.390	là ý tượng: từ lúc còn bé đã rời khỏi gia đình, hoặc làm con nuôi
+0.305	0.507	0.392	người khác. Hòa Tinh thủ cung mệnh hoặc cung phụ mẫu, thấy các
+0.308	0.485	0.390	sao phụ tá nhưng chỉ là "đơn tinh", là ý tượng; có hai cha mẹ, hoặc
+0.305	0.465	0.162	có hai họ, hoặc cha mất sớm.
+0.346	0.439	0.351	Hòa Tỉnh va có Tham Lang đông độ, là ý tượng: đời người
+0.305	0.419	0.095	tích cực tiến thủ.
+0.344	0.396	0.354	Hóa Tỉnh ưa đông độ với "Từ Vi, Thật Sát", gặp thêm Kinh
+0.305	0.375	0.392	Dương thì càng tốt, là ý tượng; tích cực tiến thú; nhưng không bằng
+0.305	0.352	0.392	cách "Hòa Tham" Hóa Lộc, có thế bạo phát, không nên thấy thêm Đà
+0.308	0.330	0.233	La đồng độ, nếu không cách cục sẽ bị phá.
+0.349	0.310	0.349	Hòa Tỉnh đông cung với Từ Vì, "Từ Vì, Thiên Phú", hoặc
+0.308	0.288	0.390	"Thiên Phú, Thiên Lương". hội hợp với các sao phụ tố, thì có thể
+0.305	0.266	0.392	khiến tố hợp tinh diệu có thiên hướng phát triển tính cương, vi dụ
+0.305	0.244	0.392	như "Thái Dương, Thiên Lương" chỉ có tính chủ quan, thêm Hòa
+0.305	0.222	0.141	Tinh thì thành ngoan có.
+0.341	0.200	0.356	- Linh Tinh uy lực yếu hơn Hòa Tỉnh, nhưng âm hòa thì khá
+0.305	0.178	0.392	kéo dải, cho nên tai nạn do nó mang lại cũng có tính lâu dài, ví dụ
+0.305	0.158	0.392	như Hòa Tinh phần nhiều là tốn thất vật chất nhưng chi không may
+0.305	0.116	0.079	THIÊN CO LEÊN
+0.669	0.109	0.023	559

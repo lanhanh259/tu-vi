@@ -1,0 +1,30 @@
+0.275	0.920	0.361	Cung tir nir phi H6a Ki nhap cung no bic：
+0.271	0.897	0.520	Co con cai, con cai co the ty kiem tfen de tieu xai, gitra con cai
+0.212	0.875	0.580	voi nhau thuring c6 chuyen khong hp nhau; con cai it co ban be, co
+0.212	0.853	0.576	caing khong Iau dai. rit quan tam lo ling cho ban be, nhung ban be
+0.208	0.830	0.584	Iai khong tro lurc, neu qua lai tien bac voi ban be, se bi ton that; con
+0.212	0.808	0.576	cai khong thkch anh em ban be cia menh tao, cing khong hoa hop
+0.212	0.785	0.580	voi thinh vien trong gia dinh. Minh too thuing tu hop ban be an
+0.212	0.765	0.576	uong vui choi, huing lac dao hoa. C6 tuong ra nubc ngoai dinh aur，
+0.216	0.743	0.572	hoac thuing di nude ngoii；： thuoe vie dio hoa an choi, dsi tuong Ia
+0.212	0.720	0.580	ngubi tre tu6i; khong the hop taic, muon hop tic phai sau 40 tuoi
+0.212	0.698	0.572	（gibing nhur trring hop cung tir nir phi Hoa Ki nhap cung huynh de）.
+0.271	0.655	0.383	Cung ti nir phi Hoa Ki nhip cung quan 10c：
+0.271	0.632	0.520	Con cai khong thich hoe hanh, thanh tich kem, thuong
+0.212	0.610	0.580	thuing khong ndm duoe mflu chdt sur vifc. thich hop di lam hurimg
+0.212	0.587	0.580	Iuong. Minh tao khong nin hop thc lam An, lam vife vit va ma con
+0.212	0.565	0.576	de bi pha sdin: menh too co beinh kin vi chirc ning tinh duc, sinh hoet
+0.212	0.545	0.576	tinh gino kho thoa min: kh6 kit hon; nfu co dio hoa tinh nhan o ben
+0.212	0.518	0.576	ngoil, doi tuong thurong Ia phu na di co chiong holc trong nghie
+0.216	0.498	0.569	nghitp. Hinh han dein cung niy, cong vife Lam in de bi phd sin, sip
+0.216	0.475	0.569	tiem. Neu cung quan Ioc chuydin phi Hoa Ki nhGp cung tir na, lh y）
+0.212	0.453	0.264	tuong: nha ving gisu mi nhan.
+0.275	0.408	0.390	Cung tir nir phi H6a Ki nhip cung dien trach：
+0.275	0.387	0.517	Con cai tifu xai tien cia menh tao, quan tam gia dinh, khong
+0.223	0.365	0.561	Hich ra ngoli, thuong xdy ra tranh chip voi ngubi nha. Menh tao c
+0.219	0.343	0.565	duyin bac vei con chi, it con, co the nhan con nubi; bat ke menh tgo ct
+0.212	0.322	0.580	thich hay khong, cling thubng phai bon ba d ben ngoai, tieu xai nhitu
+0.212	0.300	0.576	tfen & ben ngoii, d& bi trim cap; khong nhit dinh se co dio hoa, neu
+0.212	0.277	0.580	c giao du dao hoa cing khong Lau, khong giir duroc; c quan he d
+0.216	0.255	0.502	chung nhur vo chong trude khi ket hon, mang dio hoa vi nha.
+0.494	0.123	0.297	TRLNG CHiUTi VIDAU SO-TE HOA PEI

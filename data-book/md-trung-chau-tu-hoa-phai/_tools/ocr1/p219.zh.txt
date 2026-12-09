@@ -1,0 +1,38 @@
+0.212	0.917	0.580	thuong, khong chu y: nhung thuc ra, trong Tur Vi Dau So, khong co
+0.212	0.895	0.576	cung nio la khong quan trong, khong co cung nao co the bo qua. Cic
+0.212	0.873	0.580	ban thir mang 12 cung Diu S5 iam thanh mot qug dao, bat ai dogn
+0.212	0.852	0.580	nio trong quy dao nay xay ra vin de, khi din doan duong nay thi
+0.212	0.830	0.580	chitc xe menh van se nhur the nio? Ma cung huynh de con & ben phai
+0.212	0.808	0.576	cung menh, di khong luin dodn ve quan he cia no voi cung menh，
+0.212	0.785	0.580	ve huyin nghia, don thun doi voi cung menh, da Ja dai bieu cho
+0.208	0.763	0.584	hoin canh ben phai ben trhi cia menh tqo, cin dai bieu cho phuong
+0.212	0.742	0.576	thire minh tao giao luu vbi ngubi d ben ngoii. Nhu viy cung huynh
+0.212	0.720	0.580	de khong quan trong sao? Chc cung deu co tinh quan trong rieng cia
+0.212	0.698	0.394	no, viin de la ban mudn xem chuyin gi ma thoi.
+0.271	0.675	0.520	Noi chung, Hoa Ki o cung huynh de caing gidng nhu menh
+0.212	0.653	0.580	tao "mic no" anh em, nhung anh em cia minh tqo khing danh gid
+0.212	0.632	0.580	cao "tlinh tinh nay: dong thoi, menh tao con chm thay tdi tien cia
+0.212	0.610	0.580	minh giong nher bi rach mnoe I& Nomn, tien bo vio ma khong thiy dau：
+0.212	0.587	0.580	mfc di mfnh too quan Ji tai chinh rit chit che nhumg duimng nhu
+0.212	0.565	0.580	caing vo dung, rit co the tinh trang thuong bi kh6 khan vi sfen bac l
+0.212	0.545	0.286	ndi thding ki6 nhit cia menh tao.
+0.271	0.520	0.520	Dudi day xin tom tdt cac g tuong co bin cia truring hop Hda
+0.216	0.497	0.338	Ki ［nam sinh］ o cung huynh de nhu sau：
+0.271	0.475	0.520	（1） Do luc tde dong cia Hoh Ki, bat lugn the nho menh tg0
+0.212	0.452	0.580	cang deu rit kho khong ngd ngang din anh cm, phitn nhftu diu rat
+0.212	0.430	0.576	quan tam anh em. Nhung dong thdil cang vi tdc dong cia Hoh Ki.
+0.212	0.408	0.580	nen phuong cach xir li va bieu hien ngon ttr cta menh tao khing
+0.212	0.385	0.554	durge hia hop, khin quan he vei anh chi em khong dugc hoa hop.
+0.271	0.362	0.520	（2） Hda Ki d cung huynh de, xem xet o goc do so sinh hon
+0.212	0.342	0.584	keim, anh chi em Ja nhing ngubi de gay ra phiten phirc, minh tgo
+0.212	0.320	0.580	thuong vi anh em ma dau dau nhirc 6c. Nhung vi Hda Ki chi ve doi
+0.212	0.297	0.580	dai voi nhau, do d6 lic anh chi em co nan, menh tao niat dinh se trg
+0.212	0.275	0.539	gitip, nhung lai de roi vao tinh trang cang giup thi cang ban ron.
+0.275	0.252	0.517	（3） H6a Ki con co ham y"tring doi™. "ki vong"， truing hop
+0.212	0.228	0.580	Hoa Ki d cung huynh de, la minh tgo qud ki vong o anh em. Nhumg
+0.212	0.208	0.580	do Hoa Ki nhap "tha cung". sau khi qua ki vong menh tao se cim
+0.212	0.187	0.580	thay "hut hang". cing co the tir thurong yeu bitn thanh oan hin, tinh
+0.212	0.165	0.580	hinh nay se khien quan he gica anh em tro nen kh6 hoa hop, con
+0.212	0.145	0.178	thay thieu tinh than.
+0.212	0.095	0.030	22
+0.494	0.098	0.297	TRUNG CHAt TE'VI DAU SO-TirmoA PHAn

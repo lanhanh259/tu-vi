@@ -1,0 +1,34 @@
+0.138	0.938	0.721	Mot khi ngoi len chiec ghe cao nhat, lap tic se tro thanh muc tieu chi
+0.137	0.916	0.719	trich cua moi ngudi, neu co ging xir li 6n thoa, trai lai thi phi se cang
+0.138	0.894	0.719	nghiem trong, khong bang hoi gialu tai mot chit, moi git duoc dia wi
+0.139	0.871	0.113	va tai phu.
+0.211	0.827	0.275	-"CuMon, Thien B6ng"
+0.213	0.803	0.646	"Cy Mon, Thien Dong" dong do d hai cung Siru hoic Mii，
+0.138	0.782	0.480	xin tham khao d muc "Thien Dong. Cur Mon".
+0.211	0.737	0.277	-"CuMon, Thai Duong”
+0.213	0.714	0.646	"Cu Mon, Thai Duong" dong do & hai cung Din hoic Than，
+0.138	0.693	0.476	xin tham khao d muc "Thai Duong, Cu Mon".
+0.211	0.648	0.248	- "Cy Mon, Thien Co"
+0.214	0.625	0.641	"Cu Mon, Thien Co" dong do & hai cung Mao hoic Dau, xin
+0.137	0.604	0.414	tham khao d muc "Thien Co, Cur Mon".
+0.209	0.557	0.474	• Cur Mon dfc tpa d hai cung Thin hoic Tuat
+0.214	0.533	0.639	Cu Mon doc toa d hai cung Thin hoac Tuat, doi cung la Thien
+0.138	0.512	0.507	Dong. Hai cung do nay deu co mot cach dic biet.
+0.214	0.489	0.641	Cu Mon toa cung Thin, Hoa Loc; va co Van Xuong dong do，
+0.136	0.468	0.717	nhung Van Xuong Hoa Ki: day la cach dac bift dai phi dai quy. O
+0.136	0.445	0.719	day lay Thien Dong cua cung Tuat de hoa giai Van Xurong Hba Ki-
+0.138	0.423	0.715	Cach nay chi ngudi sinh nam Tan mdi co. Bi quyet noi： "Cu Mon 6
+0.136	0.400	0.717	cung Thin la ham dia, nguoi menh Tan gap thi trai lai, la cach dic
+0.136	0.380	0.717	bier”（巨门辰宮为陷地，辛人命遇反为奇 Cu Mon Thin cung ui ham dia，
+0.136	0.355	0.540	Tan nhin menh ngo phin vi ki）， la noi vE cach cucnay.
+0.214	0.333	0.637	NEu Cur Mon toa cung Tuat, co Van Xurong dong d6, nguoi
+0.136	0.311	0.713	sinh nam Tan cing co Hba Loc, Hba Ki; co dieu nho Thien Ding cia
+0.135	0.288	0.713	cung Thin ma Hoa Ki hoi bi yeu di, nen khong bang ngudi an menh
+0.135	0.265	0.136	d cung Thin.
+0.211	0.243	0.637	Nhumng an menh & cung Tuat, Cu Mon Hoa Quyin hoic Hoa
+0.136	0.222	0.713	Loc, cung la cach dac biet （khong cain gap Van Xurong dong do）， day
+0.133	0.199	0.715	la luic Thai Duong d cung Ngo, mat troi gitra bau troi, co the giai
+0.136	0.177	0.710	trir "am"cia Cu M6n. Cach nay chi ngudi sinh nam Quy, hoac
+0.133	0.155	0.711	nguoi sinh nam Tan moi co. Bi quyat noi： "Cu Mon & cung Tuat la
+0.133	0.111	0.230	KHAM THIEN GIAM BI CAP
+0.797	0.107	0.043	228

@@ -1,0 +1,34 @@
+0.308	0.919	0.385	ngubi khac gioi, nhung se vi boi canh sinh hoat hodn toin bat dong
+0.308	0.897	0.382	nen mai tinh dsu tuy soi nsi dat dio, van se xuat hifn nguy co t ba
+0.349	0.855	0.251	Cung thien di co Dia Kiep holc Dia Khong：
+0.349	0.833	0.346	Thuing c cim gikc mo h6, mat phuong hubng dsi voi tien
+0.308	0.811	0.387	d6 tuong lai. Niu cung thien di co cat tinh tu tap, xem ra vien cinh
+0.308	0.791	0.385	tuong lai kha tir nhung ho van co cim giic khbng xic dinh va tur viin
+0.308	0.769	0.385	bin than: cho du chuyin di xie dinh mot trim phin trim, ho vin ki
+0.308	0.747	0.385	vong co hai trim phim trim bdo dim khing dinh. Duong nhien, neu
+0.308	0.726	0.385	cung thien di vo chinh difu hay c6 hung tinh ty thp. thi co the thinh
+0.308	0.704	0.382	“nguoi khong dim hi vong nhifu vio tuong Lai"， md co hoi di xa.
+0.308	0.684	0.385	xuit ngoai cing khong Iin. Duong nhien 45i voi bifu hien cia ngwbl
+0.308	0.658	0.385	phoi ngau ho cing khong dhm ki vong thali gok Tuy ngubl co cich
+0.308	0.638	0.385	cuc nay cam thay mo ho, mlt phuong huong ve tuong lat, nhung lai
+0.308	0.618	0.385	c6 kE hoach xay llu dil trin cit mdt cich chu dlo cho li tuong cia
+0.349	0.552	0.149	Cung thien di c6 H6a Lic
+0.346	0.529	0.346	Ho co thai do lac quan d0i vol tuong lai, rat oo duyin vof
+0.308	0.507	0.385	ngubi chung quanh, sau khi ket hon cing co thf huong duoe tinh
+0.305	0.483	0.387	yiu Sim Ap tir ngwbi phsi ngau. Nhumng Hoa LAc van chua-hia hen
+0.305	0.461	0.387	nguyen vong se thanh hien thuc, mnd con phai trai qua thir thach thiuc
+0.308	0.441	0.385	vE, vi trong do thanh phin tuing tupng chuitim da so; cho nen hp rat
+0.308	0.421	0.385	kho chiu ndi su xung kich tir H6a Lfe chuyin sang H6a Ki. vifec nily
+0.305	0.399	0.387	cang gibing roi tir trin trof xu5ng. Do do ngubi nay khong thE thaiy
+0.308	0.377	0.382	dupc trong cufe doi c6 mfe tinh yiu khong thay asi: c6 lic cam thay
+0.308	0.357	0.382	nhur bi roi vao tinh cinh khing the chiu nSi, nhu bi lira, phii trh sien
+0.308	0.333	0.385	thay cho duong su. Lic gip Hba Lfc chuyEn sang H6a Ki ngodi vitfc
+0.308	0.311	0.382	phai chu y van de an toan giao thong. con phai phong nguoi Iom tuoi
+0.308	0.291	0.223	trong nha dot nhien tro berh hay tenga
+0.346	0.249	0.169	Cung thien di co H6a Quyen：
+0.346	0.226	0.346	Lic nho co the di phil rol xa que huong, Nic Ion len cung st
+0.308	0.204	0.385	vi nhu ciu cia cing vifc, s nghitp mi thuing xuat ngogi, di xa.
+0.305	0.184	0.387	Nhumg cich cuc loai nay khing nim.trong pham vi di ar ra nube
+0.305	0.162	0.387	ngoii, mnt Ih sau khi ket hbn zat kho o chung voi cha me. Nguol co
+0.305	0.114	0.023	730
+0.492	0.120	0.200	TRLNG CHAU TO VI DAU SO -TO HOA PHLI

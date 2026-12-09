@@ -1,0 +1,34 @@
+0.271	0.917	0.509	Nhân viên hay thuộc cấp tuy nhiều nhưng không đắc lực,
+0.212	0.895	0.364	khó quản lí; thường hay thay đối nhân viên.
+0.271	0.873	0.428	Không nên hợp tác với người khác, dễ bị thua thiệt.
+0.268	0.850	0.517	Nếu có đào hoa sẽ không giữ lại, không lâu dài; cũng rất dễ
+0.216	0.828	0.569	tương tư đơn phương. (Xin xem thêm mục liên quan trong chương 6)
+0.275	0.785	0.387	Cung nô bộc phí Hóa Kị nhập cung quan lộc:
+0.271	0.762	0.517	Bạn bè không trợ lực cho sự nghiệp của mệnh tạo; đi làm
+0.216	0.742	0.569	hưởng lương khó thăng tiến, nếu sáng lập cơ nghiệp dễ thuê nhãm
+0.219	0.718	0.208	người không có năng lực.
+0.275	0.698	0.509	Làm ăn kinh doanh sẽ có đấu đá ngăm, chọc tức hoặc gây tổn
+0.216	0.677	0.275	thất cho mệnh tạo, sẽ rất khó xử.
+0.271	0.653	0.405	Làm công chức thì quan trường không thuận lợi.
+0.271	0.632	0.517	Người phối ngẫu có sức khỏe kém, đễ mắc bệnh nặng sinh li
+0.216	0.608	0.067	tử biệt.
+0.271	0.585	0.513	Nếu cung nô bộc đồng thời phi Hóa Lộc nhập cung tài bạch,
+0.216	0.565	0.428	là ý tượng: bạn bè có thể giúp mệnh tạo kiếm tiên.
+0.275	0.518	0.401	Cung nô bộc phi Hóa Kị nhập cung điền trạch:
+0.271	0.497	0.517	Bạn bè thường đến nhà mệnh tạo để tán gầu, bàn luận những
+0.216	0.475	0.532	chuyện vô dụng, không có lợi cho mệnh tạo, mà còn gây khó xử.
+0.271	0.455	0.517	Hợp tác bất lợi, nếu bạn bò có chuyện mượn tiên, sẽ một đi
+0.216	0.432	0.115	không trờ lại.
+0.271	0.408	0.517	Rất có duyên với người khác giới, nếu có đào hoa sẽ khó cắt
+0.216	0.387	0.572	đứt, có quan hệ tính giao. Giao du với người khác giới khá xem trọng
+0.216	0.363	0.164	quan hệ nhục dục.
+0.271	0.343	0.517	Lúc sinh đẻ, phải lưu ý sức khỏc của đứa bé, nếu đồng thời
+0.216	0.320	0.572	cung nô bộc tự Hóa Lộc, là ý tượng: nguy hiểm đến tính mạng, nữ
+0.216	0.300	0.253	mệnh dễ mắc bệnh phụ khoa.
+0.275	0.255	0.394	Cung nô bộc phi Hóa Kị nhập cung phúc đức:
+0.275	0.235	0.513	Bạn bè sẽ làm mệnh tạo hao tốn tiên bạc, tiêu xải tiên của
+0.216	0.212	0.086	mệnh tạo.
+0.271	0.188	0.517	Lúc còn nhỏ gia cảnh không được tốt, phúc trạch kém, dễ bị
+0.216	0.168	0.063	nan tai
+0.275	0.145	0.513	Người phối ngẫu dễ mắc bệnh khó chữa, khá vất vả, công
+0.491	0.102	0.297	TRUNG CHÂU TỪ VỊ DÂU SỐ - TẾ HÓA PHẢI

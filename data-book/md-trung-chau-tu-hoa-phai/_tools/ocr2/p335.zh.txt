@@ -1,0 +1,37 @@
+0.305	0.919	0.326	khong gisi quyEt duoc, lh mnft ksfu tinh cich co dic，
+0.628	0.918	0.064	cao ng4o
+0.305	0.899	0.390	Nhung vi qus tap trung vio mot difimn, nin minh tao de dinh ma：
+0.305	0.875	0.390	tim nhin ring lom, khing cach nio phin tich su tinh tie lap truing
+0.305	0.854	0.390	bao quat. do do se khing chi g dein cac huing khbc. The hien o tinh
+0.305	0.833	0.387	cich la, nhifu Nic tur thi tai hoc mi ding Ioi le ben rhon, nhieu Nic
+0.305	0.813	0.390	yeu thich that thuring, hay co thai do tho o, linh dam, rat da lam ton
+0.305	0.791	0.390	thuong ngubi khic va thitu d5t ci bin thin. Vi hba cia Thien Hinh
+0.308	0.768	0.387	Ia Binh hoa, nen cin co djc tinh mufn duifu sing nhimg noi u am，；vil
+0.308	0.749	0.385	vdy. trvong hop Thitn Hinh o cung tam hop cis cung mfnh, c6 lis
+0.305	0.726	0.390	chi vE tinh cach cuong nghi, chinh trac, cing voi tinh chat hinh
+0.305	0.704	0.390	khac, nen ngubi co Thien Hinh toa thi cung minh phin nhieu la
+0.305	0.682	0.387	quin nhan, cainh sit, nhin vitn tur phAp. Khbng so hai chuyen gi. Iiy
+0.305	0.660	0.387	dao kitim lim nghitp, cing lh khuynh huing cia ngubi c6 Thien
+0.305	0.638	0.390	Hinh thi menh. Thubng thuing bic si ngogi khos, hojc nhing nghe
+0.308	0.618	0.387	cin phai chuyin cha va co tinh do Lip cing thude mbu ngubi Thien
+0.305	0.596	0.036	Hinb！
+0.344	0.572	0.351	Cing dung cia cic sao thufe hoa khing don giin nhu be
+0.305	0.551	0.387	ngoli cia dhc tinh hoa, thaing thuing trong chc 16 hop khic nhou，
+0.305	0.530	0.387	ching se bitin hoa ra che tinh huding cit hung, thinh bai khac nhau，
+0.305	0.508	0.390	Cic chinh tinh trong nhdm sao thufe tinh hoa, qud nia, hoa cia
+0.305	0.488	0.387	ching Ih dai bifu cho tinh thubng hang, Iu dll, tu dong t phat，
+0.305	0.466	0.387	Con hoa cia cic phy tinh phsn rhifu la dai bifu cho tai bitin, s6n
+0.305	0.443	0.387	that, thait lot, trd ngai va tbi luyenc nhung do tinh chit cia chic sao，
+0.305	0.421	0.390	stic manh phit tin nhanh chong, luc dao manh me, tuy co him y la
+0.305	0.399	0.390	nguy co tai bitin, nhung cing vi nguy co mi mang Lai co hoi chuyEn
+0.308	0.377	0.385	bitih, su huyEn difu trong d6, phii xem menh to c6 the vin dung
+0.308	0.357	0.385	duoc chc sao thube th5 de chuytn bitin tinh beo phat cia no hay
+0.305	0.335	0.387	khong phai xem co tim dugs dsi tuong thich hop voi su vi sf' cia no
+0.305	0.313	0.390	hay khong! Ding thoi, con phai chi g tfe ding cia tie hoa, nhat la
+0.305	0.293	0.387	Hoa Lic va H6a Ki Lic ching nhip ding vi tri ngi cung". thi Hoa
+0.305	0.273	0.387	Loc va Hoa Ki c6 the phit huy tinh hba bfk len mot cach hira hitu；
+0.305	0.249	0.387	con iic Hoa Loc va H6a Kj nhip khing ding vi bri, thi cht sao thufr
+0.305	0.227	0.387	hoa se phoi hop vei H6a Ki thuing thuing se bitin thinh xung
+0.305	0.207	0.387	ding, V mang ma din dein the that bgi mau ching nhu Nia chay. Vil
+0.305	0.185	0.387	viy, tfc dung cia tir hoa van cin phai phai hop woi tinh chat cia cis
+0.305	0.120	0.077	THIENCOLPSN

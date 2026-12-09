@@ -1,0 +1,42 @@
+0.135	0.926	0.087	TÀI BẠCH
+0.277	0.930	0.045	MÃO
+0.339	0.936	0.370	Gặp Lộc, Quyền, Khoa chô và đỗ đạt cao
+0.715	0.930	0.101	ĐIÊN TRẠIH
+0.825	0.923	0.029	TAf-
+0.135	0.914	0.121	Thai Dương miếu
+0.726	0.914	0.094	Liêm Trish num
+0.135	0.901	0.129	Thiên Lương miếu
+0.731	0.903	0.076	Thiêm Phé mit
+0.136	0.887	0.131	Văn Xương (Khoa)
+0.136	0.854	0.082	TẠT ÁCH
+0.283	0.858	0.131	DÂN THIÊN DI
+0.478	0.860	0.144	SUU GIAO HỆ
+0.694	0.858	0.109	TI BỰ NOMỆP
+0.140	0.841	0.101	Và Khôe nhàn
+0.333	0.845	0.164	Thiên Đồng hãm (L.ộc)
+0.534	0.847	0.129	Tham 1.ang vượng
+0.723	0.844	0.086	Thai Ảm mit.
+0.140	0.830	0.131	Thiên Tưởng miếu
+0.333	0.831	0.099	Cụ Môn hãm
+0.723	0.831	0.064	Vin Khóe
+0.487	0.778	0.084	H. 166
+0.213	0.727	0.171	- Nguyên văn:
+0.214	0.679	0.546	Nhật Nguyệt đồng Mùi mệnh an Sửu, hấu bá chi tài
+0.213	0.655	0.156	- Dịch nghĩa:
+0.216	0.632	0.643	Thái Dương, Thái Ảm cùng ở cung Mùi, mệnh an ở cung Sin.
+0.131	0.606	0.312	là tài năng đến bậc hầu bá.
+0.215	0.582	0.126	- Chú giái:
+0.216	0.559	0.645	Cung Sứu vô chính diệu, "Thái Dương, Thái Ảm" cùng h
+0.133	0.533	0.727	cung Mùi đến chiếu, lại tốt hơn "Thái Dương, Thái Ảm" thú mệnh á
+0.133	0.509	0.122	cung Mùi.
+0.213	0.460	0.173	- Nguyên văn:
+0.222	0.435	0.386	44**,=*****
+0.217	0.411	0.644	Nhật Nguyệt mệnh thân cu Sứu Mùi, tam phương vô cát phần n
+0.131	0.388	0.066	hung.
+0.211	0.363	0.157	- Dịch nghĩa:
+0.211	0.341	0.647	Thái Dương, Thái Ảm an mệnh thân ở hai cung sênu hó
+0.131	0.312	0.507	Mùi, tam phương không có sao cát là hung.
+0.209	0.289	0.131	- Chú giải:
+0.209	0.264	0.648	Thái Dương, Thái Am đông độ, cần phái gáp có tinh, bưng
+0.131	0.243	0.171	có là phá cách.
+0.130	0.183	0.257	KHẨM THIÊN GIÁM BÍ CÁP

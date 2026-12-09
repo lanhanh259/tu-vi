@@ -1,0 +1,27 @@
+0.216	0.920	0.572	than, nhung khong phai la khong co duyen voi nguoi khac gioi，
+0.219	0.897	0.565	ngay ca lic da co quan he o chung nhur vg ching van khong co y kis
+0.219	0.877	0.565	hon ding theo nghi thirc, tham chi ke ca dang ki kit hon. Do t H6s
+0.216	0.853	0.576	Ki la "dong thai phan img"， cho nen y nigm "ket hon cing tot, khong
+0.219	0.832	0.569	kat hon cing xong" rit co the xuat phat tir y thirc cia doil tuong tinh
+0.219	0.812	0.565	cam, cing c6 tha do bin than "nhin thiu" ban chat cia hon nhan，
+0.216	0.788	0.171	nen khong luru tam.
+0.271	0.767	0.520	（5） Trude da thust cung dien trach co Hoa Ki ［nim sinh］ la co
+0.271	0.655	0.520	（6） DSi tugng cia chuyin dio hoa phong nha d cung dien
+0.216	0.633	0.576	trach tur H6a Ki thuimng c6 the la chura ket hin hoic di timg kit hon
+0.219	0.610	0.572	hokc c quan he d chung nhur vg chiong, nhung trubc hay sau lic
+0.219	0.590	0.569	giao du ho dtu di chia tay hay ds li hon. Nhumg sw kifn dio hoa niy
+0.216	0.568	0.576	（v ty Hoa KI） se lam cho gia deo bit an nghiem trong, con tieu t6n
+0.216	0.545	0.576	khd nhieu tien bac; hon nOa, tuy dho hoa ctia ty Hoa Ki khong phai
+0.216	0.525	0.480	Ian logi kto dal, nhung Ia aftm se vi dho hoa ma "pha tar".
+0.275	0.480	0.264	6.4.11. Cung phic die tur hoa
+0.271	0.435	0.520	DSi cung cia cung tai bach Ia cung phdic dikc, cho nin cung
+0.216	0.413	0.576	phic dirc nhat dinh tuong quan mat thiet voi cung tai bech. Cung
+0.219	0.392	0.569	phic dic la cung vi khi s6 cia cung phu the, la cung vichi ve duyen
+0.216	0.372	0.569	phan hon nhin co the thinh I5p hay khong, Ih "thien truong aic
+0.212	0.350	0.580	clu" hay "hiru danh vo thuc, horu thue vo danh"， tham chi la kh6 c6
+0.212	0.328	0.097	hon nhin.
+0.286	0.282	0.238	1） Cung phic dirc tu Hoa L6
+0.286	0.262	0.487	ung phic dic con la cung vi giao dich （cung vi bifu hien
+0.212	0.150	0.576	cia sinh menh: nguyen nhan la vi, tir cung tat ach dem nghich den
+0.212	0.107	0.156	KHAN THIEN BI NGHI
+0.747	0.098	0.033	555

@@ -1,0 +1,53 @@
+0.209	0.938	0.095	Ghi chú:
+0.209	0.917	0.653	Tiền bối Trương Khai Quyền định cục số ngũ hành như sau:
+0.131	0.893	0.731	thân tửất cuc, ho ni cục, mộc tam cục, kim tử cục, thổ ngũ cục.
+0.133	0.869	0.487	Đây là do tiên sinh lây theo tiên thiên bát quải.
+0.207	0.826	0.310	1.8.6. Ngũ hành Trưởng Sinh
+0.207	0.802	0.653	Ngũ hành kim, mộc, thúy, hoa, thổ, là 5 nguyên tố trong 12
+0.133	0.780	0.729	cung đều có quá trình "sinh trưởng tráng vượng suy từ" nhất định.
+0.131	0.757	0.729	Giống như mùa xuân thì cây cỏ náy mân, mùa hạ thì nở hoa, mùa
+0.129	0.734	0.733	thu thì kết trải, mùa đông thì suy tàn mà hạt giống còn ẩn tàng dưới
+0.131	0.711	0.729	đất, đến mùa xuân sau lại nảy mần. Sự biến hóa của ngũ hành, trong
+0.129	0.688	0.620	thuật số được hình dung thành 12 giai đoạn như dưới đây:
+0.185	0.642	0.066	Thử tự
+0.345	0.642	0.074	Y nghia
+0.185	0.620	0.105	Trường Sinh
+0.345	0.621	0.125	Sinh ra lớn lên
+0.182	0.599	0.075	Mộc Dục
+0.345	0.601	0.265	Sau khi sinh ra tắm rửa mặc áo
+0.185	0.577	0.081	Quan Đới
+0.345	0.578	0.316	Đến lúc trưởng thành đội mão đeo đai
+0.185	0.555	0.088	Lâm Quan
+0.345	0.556	0.269	Học hành thành tài ra làm quan
+0.183	0.534	0.084	Đế Vượng
+0.345	0.535	0.271	Trung niên sự nghiệp vứng vàng
+0.183	0.513	0.035	Suy
+0.345	0.514	0.273	Giai đoạn cơ thể bắt đầu suy yếu
+0.183	0.492	0.049	Bệnh
+0.345	0.491	0.150	Suy yếu rồi bệnh
+0.183	0.472	0.029	Từ
+0.345	0.470	0.240	Là tượng không còn sinh khí
+0.181	0.449	0.033	Mộ
+0.343	0.449	0.341	Sau khi chết vào mộ là thời ki tiềm phục
+0.183	0.428	0.053	Tuyệt
+0.343	0.427	0.287	Là tượng ngừng hân, không còn gì
+0.183	0.408	0.043	Thai
+0.345	0.405	0.419	Bắt đầu hoài thai, tượng bắt đầu có sự sống trở lại
+0.182	0.384	0.060	Dưỡng
+0.345	0.384	0.353	Thời gian hoài thai, nuôi dưỡng mầm sống
+0.203	0.343	0.661	Ngũ hành 12 cung, có các kì Sinh, Vượng Suy, Tuyệt khác nhau,
+0.127	0.321	0.735	xin xem bảng tra ở dưới. Trình bày trong bảng tra là theo nguyên tắc
+0.127	0.297	0.583	dương nam âm nữ đi thuận, âm nam dương nữ đi nghịch.
+0.203	0.275	0.657	Trong ngũ hành 12 cung, lại lấy Trưởng Sinh, Đế Vượng
+0.127	0.252	0.737	(hoặc Mộc Dục) và Mộ Khố làm ba giai đoạn biến hóa chủ yếu, mỗi
+0.127	0.228	0.503	giai đoạn có thể tổ hợp thành một cục, như sau:
+0.137	0.193	0.064	Địa chi
+0.236	0.192	0.156	Dẫn, Thên, Tị, Hợi
+0.444	0.190	0.156	Tỉ, Ngọ, Mão, Dậu
+0.657	0.191	0.183	Thìn, Tuất, Sửu, Mùi
+0.236	0.171	0.134	Tú Trường Sinh
+0.443	0.169	0.115	Tú Đế Vượng
+0.657	0.171	0.101	Tú Mộ Khố
+0.441	0.149	0.122	(Tứ Mộc Dục)
+0.129	0.092	0.029	36
+0.468	0.094	0.394	TRUNG CHÂU TỪ VI ĐÂU SÔ - TAM HỢP PHÁI

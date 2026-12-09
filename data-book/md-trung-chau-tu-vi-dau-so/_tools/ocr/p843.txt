@@ -1,0 +1,36 @@
+0.240	0.934	0.608	Văn Khúc là biêu trung cho là văn thư, hợp đông: Hóa Kị thi
+0.166	0.913	0.682	văn thư phạm sai lầm, do đó mà gây ra phiến phức, thậm chí còn bị
+0.166	0.894	0.088	tón thất.
+0.240	0.873	0.608	Văn Khúc thường thường còn biểu trưng cho tinh huống
+0.166	0.852	0.684	được người khác giới để mắt, Hóa Kị thi vi vậy mà gây ra sóng gió,
+0.166	0.831	0.684	hoặc gây ra hiểu lầm không cần thiết trong sinh hoạt tình cảm. Có sát
+0.164	0.810	0.686	tinh nặng thì biểu trưng cho là khó phát triển tinh cảm với người
+0.162	0.789	0.101	khác giới.
+0.236	0.768	0.612	Văn Khúc là tài nghệ linh tinh, Hóa Kị thì lại không có liên
+0.160	0.746	0.308	quan về phương diện tài năng.
+0.234	0.725	0.614	Văn Khúc là thiên tài ngôn ngữ, Hóa Kị thì tiêu trử năng
+0.158	0.705	0.690	khiéu nay. Có sát tinh nặng, thi có thể nói cà lãm, có lúc còn làm cho
+0.158	0.682	0.306	người khác phê binh, chi trích.
+0.232	0.662	0.616	Văn Khúc còn mang sắc thái kim tiền, Hóa Kị thì tồn thất tiền
+0.158	0.641	0.692	bạc. Cần phái xem xét các sao hội hợp mà định, như thu lầm chi
+0.158	0.619	0.690	phiếu không có tiền bảo chứng, hoặc bị lừa, bị hại. Những điều có
+0.158	0.597	0.485	tinh vật chất này không có ở Văn Xương Hóa Kị.
+0.230	0.576	0.618	Văn Khúc Hóa Ki, còn dễ xảy ra tinh huống bị tình cảm và
+0.154	0.555	0.222	tiên bạc cùng gây lụy.
+0.228	0.533	0.620	Văn Khúc Hóa Kị còn chủ về dễ rơi vào ảo tưởng, mà còn chấp
+0.154	0.512	0.651	trước ào tưởng, do đó này sinh cảm giác có tài mà không gặp thời.
+0.226	0.491	0.624	Trên là thuật những nguyên tắc cơ bản, cần phải xem xét
+0.152	0.468	0.491	thêm các sao hội hợp mà định tình huống cụ thể.
+0.224	0.428	0.388	37. THIÊN ĐỒNG (can Canh Hóa Kị)
+0.224	0.382	0.626	Tinh chất của Thiên Đồng cơ bản là tâm trạng, cho nên lúc
+0.148	0.359	0.702	Hóa Ki, ý nghĩa phổ biến là tâm trạng không ổn định, nhập miếu thì
+0.146	0.339	0.396	cảng đùng, vì vậy không phải là tai vạ.
+0.220	0.317	0.631	Thiên Đồng chủ về tay trắng làm nên, ý vị mở rộng là trung
+0.146	0.295	0.703	niên ắt sẽ có một khoảng thời gian gian khổ. Sau khi Hóa Kị sẽ làm
+0.144	0.273	0.706	mạnh thêm ý vị này. Do đó, thường thường biêu trưng cho tuổi trẻ
+0.142	0.251	0.708	có gia cảnh không tệ, đột nhiên mọi thứ thay đổi, thế là phải sống
+0.142	0.230	0.405	độc lập, trải qua gian khổ của cuộc đời.
+0.218	0.208	0.630	Thiên Đồng còn là sao tình cảm, sau khi Hóa Ki, thường chủ
+0.140	0.185	0.710	xảy ra tinh huống rối rằm khó xử về tình cảm, đau khổ vì tình, có
+0.476	0.145	0.374	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.138	0.135	0.039	850

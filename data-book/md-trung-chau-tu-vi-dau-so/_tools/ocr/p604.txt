@@ -1,0 +1,45 @@
+0.271	0.937	0.543	THÌN Sinh giờ Dần, ngày 13, tháng 7, năm Giáp | ĐIÊN TRẠCH
+0.136	0.927	0.074	PHU THẺ
+0.137	0.914	0.103	Thất Sảt vượng
+0.323	0.917	0.156	(Dần, Ngọ, Tuất)
+0.330	0.905	0.344	Được xưng tụng là "hương trời áo ngọc"
+0.127	0.856	0.064	TỪ NỮ
+0.273	0.863	0.047	MÃO
+0.717	0.867	0.088	SỰ NGHIỆP
+0.832	0.858	0.029	TUẤT
+0.136	0.844	0.121	Thái Dương miều
+0.729	0.849	0.115	iem Trinh wag (L
+0.731	0.840	0.078	Tiêe Phi mil
+0.137	0.832	0.127	Thiên Lương miều
+0.135	0.785	0.084	TÁI BẠCH
+0.271	0.788	0.045	DÀN
+0.326	0.790	0.082	TẠT ÁCH
+0.474	0.795	0.138	SỮU THIÊN DI
+0.690	0.794	0.023	TI
+0.715	0.792	0.086	GIAO HU
+0.136	0.772	0.152	Vo Khúc nhàn (Khoa)
+0.328	0.778	0.120	Thiên Đồng hãm
+0.521	0.781	0.140	Tham Lang vương
+0.723	0.779	0.089	Thai Ảm miêu
+0.138	0.759	0.127	Thiên Tướng miều
+0.328	0.764	0.099	Cụ Môn hãm
+0.135	0.747	0.060	Lợc Tôn
+0.483	0.711	0.082	H. 238
+0.209	0.660	0.171	- Nguyên văn:
+0.214	0.613	0.532	Xương Khúc hãm cung hung sát Phá, hư dự chi long.
+0.209	0.586	0.152	- Dịch nghĩa:
+0.211	0.564	0.653	Văn Xương, Văn Khúc ở cung hãm có hung sát tinh, Phi
+0.131	0.540	0.511	Quân; chủ về vinh dự nhưng chi là hư danh.
+0.209	0.515	0.125	- Chú giải:
+0.209	0.491	0.626	"Hung sát tinh" là chỉ tứ sát tinh và Địa Không, Địa Kiếp.
+0.207	0.440	0.171	- Nguyên văn:
+0.211	0.390	0.565	Xương Khúc hãm vu Thiên Thương, Nhan Hôi yễu chiết.
+0.207	0.367	0.152	- Dịch nghĩa:
+0.206	0.344	0.659	Văn Xương, Văn Khúc hãm ở cung có sao Thiên Thưng da
+0.126	0.320	0.335	về yếu mạng như Nhan Hồi.
+0.207	0.297	0.130	- Chú giải:
+0.208	0.268	0.268	Điều này không đúng.
+0.205	0.225	0.172	- Nguyên văn:
+0.210	0.195	0.389	**2++*1,RR*дM
+0.209	0.172	0.643	Xương Khúc Ki Tân Nhâm sinh nhân, hạn phùng Thìn Tu b ết hà
+0.123	0.117	0.256	KHÁM THIÊN GIÁM BÍ CÁP

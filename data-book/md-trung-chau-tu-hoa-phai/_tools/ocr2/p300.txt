@@ -1,0 +1,34 @@
+0.308	0.919	0.221	2.12. CUNG PHỤ MÂU BIỆT LUẬN
+0.349	0.875	0.262	2.12.1. Hàm nghĩa cơ bản của cung phụ mẫu
+0.349	0.833	0.346	Cung phụ mẫu luận về người, theo nghĩa hẹp thì đại biếu cho
+0.308	0.810	0.387	cha, theo nghĩa rộng là bộc trường bối, thấy dạy, thượng cấp, chủ
+0.308	0.788	0.385	quản. Từ tố hợp tinh diệu ở cung này, có thể biết được tình thân giữa
+0.308	0.768	0.387	mệnh tạo với cha mẹ hậu hay bạc, còn có thể nhìn ra có họa "quan
+0.308	0.746	0.387	phí" đeo vào người hay không, tỉnh hình công danh khoa cử thế nào;
+0.318	0.724	0.318	n có thế biết được giữa cha mẹ có mỗi quan hệ tốt hay xã
+0.362	0.702	0.321	ang phụ mẫu đại biêu cho cá tỉnh, tài năng và cách cục c.
+0.308	0.680	0.095	thấp của cha mẹ.
+0.346	0.658	0.349	Cung phụ mẫu chủ về duyên phận hậu hay bạc giữa trường
+0.308	0.640	0.387	bỗi với mệnh tạo; có được che chở hay không. Nói một cách tổng
+0.308	0.616	0.215	quát, là phạm vi sinh dưỡng nuôi day.
+0.349	0.596	0.344	Sinh dưỡng là mọi thứ nuới dưỡng và sinh ra mệnh tạo, bao
+0.308	0.574	0.385	gồm sự liên kết máu huyệt hữu hình, và những quản thể vô hình mà
+0.308	0.551	0.387	mệnh tạo thuộc về. Như cha mẹ, tổ tiên, bả con đòng họ, máu huyết
+0.308	0.529	0.385	đi truyền, hội đoàn, đảng phải chính phú, quan viên, quốc tịch, v.v.....
+0.308	0.508	0.382	đêu được! Nuôi dạy là học hành, công danh, thi cử, văn bằng, văt
+0.308	0.487	0.387	thu khế ước, gily chứng nhận bảo đảm tín dụng, khoản vay, tiên
+0.308	0.465	0.387	góp, khảo thì (cung phụ mẫu là học khoa khảo thí, cung quan lộc là
+0.308	0.441	0.385	thuật khoa khảo thị), tuyển cử; đồng thời còn đại biểu cho trí lực hay
+0.310	0.421	0.308	Q cao hay thấp. Vì vậy cung phụ mẫu là cung văn thu.
+0.351	0.399	0.344	Cung phụ mẫu cũng đại biều cho co quan chính phú, cơ cấu
+0.308	0.379	0.387	công cộng, công quyên, co dấu tiên tệ chính thức. Luận đoán về
+0.308	0.357	0.387	phạm pháp, cung phụ mẫu đại biếu cho tố tụng hình sự (cung huynh
+0.308	0.335	0.326	đệ đại biếu cho kiện tụng dân sự, tiên bạc trong dân gian)..
+0.349	0.313	0.346	Lúc luận về tiền bạc, cung phụ mẫu chủ về tiên nhờ trí tuệ mà
+0.308	0.291	0.387	có, như tôn giáo, mệnh lí ngũ thuật, văn hóa triết học, thấy thuốc,
+0.308	0.268	0.387	giáo sư, học giả nghiên cứu, nhà văn, nghệ thuật, truyên thông đại
+0.308	0.247	0.315	chúng, kí giả, người viết thư hay đơn từ cho người khác.
+0.349	0.227	0.346	Lúc luận về quan lộc, cung phụ mẫu chủ vé đại lí kinh doanh
+0.308	0.205	0.387	tiêu thụ, như trung gian phát hành, bán hàng qua đường bưu điện.
+0.308	0.184	0.385	bảo hiểm, chứng khoán, có phiểu, chuyên viên kế toán, luật sư,
+0.497	0.136	0.197	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHẢI

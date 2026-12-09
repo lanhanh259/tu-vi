@@ -1,0 +1,37 @@
+0.234	0.927	0.620	"Yu Khuc. That Sat cing thi cung su nghiep. neu gip cac
+0.159	0.906	0.694	>a0 Thien Khoi Thien Viet. Ta Phu, Hiru Bat, Tam Thai, Bat Toa Bai
+0.158	0.884	0.696	Fhw Fhong Cao, thi thich hop gia nhap quan doi hay canh sat, hoac
+0.156	0.863	0.695	am nhan vien bao an co the lap durpc cong danh. Neu gap sat tinh，
+0.157	0.842	0.696	thi nen theo nginh cong nghiep. hoac nhimg nghe nghiep thufc tinh
+0.155	0.821	0.698	chat cuia "hanh kim". Gap Thien Phi dong do hoac hoi chieu, ci the
+0.156	0.795	0.327	theo nginh Sm thuc, thuc pham.
+0.227	0.778	0.625	"Vi Khuc, Pha Quan"dong do. ci nhan cho rang tinh he niy
+0.153	0.756	0.699	cing thich hop voi vi nghifp, trong xa hoi ngay nay thi thich hop
+0.151	0.734	0.701	Dganh cong thuong nghitp, lam vifc d cong xudm&， nhung phai hao
+0.149	0.713	0.703	ton nhifu sirc huc. Gap Thien Phi hoi chieu, cing co the kinh doanh
+0.150	0.691	0.703	vE iim thuc.thurc phaim. Nhumg bat ke la theo vo nghiep hay kinh
+0.149	0.669	0.703	doanh buon ban cufc doi vin gap nhieu phong ba hiem tri, vi vay
+0.147	0.647	0.705	nen co suy nghi thiet thuc; neu cac sao sat, ki, hinh ma nang thi cang
+0.148	0.622	0.549	khong nen mao hiem md rong sunghiep hoac dau co.
+0.220	0.579	0.167	（5） Thien Ding
+0.219	0.558	0.633	Thien D6ng thi cung su nghifp, chi vE tay trang lam nen.
+0.146	0.536	0.706	Trong cac tinh hinh thong thurimg, thich hop voi nhimg nghe nghiep
+0.144	0.513	0.709	co tinh mi quan va hung thu. Nhu huromg dan du lich, lam toc，
+0.144	0.490	0.474	trang tri, trang diem va lam dep.nau an,v.v...
+0.218	0.468	0.634	Thien D6ng c Hoa L6c, Hoa QuyEn, Hoa Khoa hoi chieu，
+0.142	0.445	0.708	holc LAc Ma giao tri thi chi ve su nghifp phat trin hir nho thanh
+0.142	0.422	0.710	Hom, din din hanh thong tro thanh nhan tai lanh dao trong nghe
+0.142	0.401	0.084	nghitp.
+0.216	0.378	0.639	Thitn Ding lac ham, khong thich hop kinh doanh bu6n ban，
+0.140	0.355	0.715	chi thich hop Iam thue hubng luong, hoic lam cbng chirc, lam vifc
+0.137	0.336	0.185	trong cong ti lom.
+0.214	0.310	0.643	Thien D6ng neu co Da La, Thien Ma hfi chitu, thil cubc doi su
+0.136	0.286	0.667	nehitp se xay ra nhieu thay d6i, hokc hay thay ddi nghE nghiep.
+0.213	0.265	0.645	Thien DSng nfu cd Kinh Durong Thien Hinh hbi chieu, phain
+0.133	0.243	0.725	Kin chi vEvi su nghitp ma gay ra bat hoa,tranh chaip,holc bike xiu
+0.133	0.222	0.125	canh tranh.
+0.211	0.197	0.649	Thien D6ng neu co Hoa Tinh, Linh Tinh d6ng d6, thi chi ve
+0.131	0.175	0.728	su nghitp gAp nhiflu nghich clnh, nen lam thue thi hon, khbng nen
+0.131	0.153	0.253	ty dimng ra kinh doanh.
+0.125	0.102	0.045	394
+0.474	0.106	0.384	TRUNG CHAL TU VI BAU SO-TAM HOP PHAI

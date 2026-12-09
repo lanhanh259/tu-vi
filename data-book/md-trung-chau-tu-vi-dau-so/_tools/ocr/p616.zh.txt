@@ -1,0 +1,59 @@
+0.136	0.920	0.076	THIEN DI
+0.296	0.926	0.109	T TATACH
+0.470	0.930	0.136	NGO TAI BACH
+0.669	0.930	0.037	MUI
+0.716	0.930	0.056	TNG：
+0.838	0.921	0.035	MG
+0.135	0.909	0.146	Ti Vi nsomg （Quydn）
+0.136	0.896	0.094	Tlr sur binh
+0.136	0.851	0.095	GIAO HOU
+0.269	0.853	0.045	THIN
+0.310	0.852	0.090	Vidu2：
+0.715	0.855	0.076	PHU TH&
+0.133	0.839	0.105	TitsCemidu
+0.326	0.837	0.194	Ngvti sinh nam Nham
+0.715	0.842	0.099	PhA OubaAn
+0.842	0.847	0.029	OH
+0.133	0.825	0.140	Taies Luowg woR
+0.715	0.829	0.107	Lia Triak Wo
+0.133	0.780	0.092	SU NGHIEP
+0.265	0.782	0.051	MAO
+0.714	0.782	0.091	HUYNH DE
+0.836	0.776	0.035	TUAr
+0.136	0.767	0.121	Thitn Tubng hdm
+0.713	0.768	0.098	vachiahdif
+0.131	0.708	0.107	DIEN TRACH
+0.275	0.711	0.142	DAN PHUC DUC.
+0.470	0.711	0.134	SU PHV MAU
+0.684	0.709	0.087	TI MENH
+0.131	0.695	0.131	Thai Duongnmy
+0.324	0.697	0.105	va Khdcmidu
+0.519	0.697	0.132	Thitn Ddng vomp
+0.123	0.685	0.107	A Cy Min nirew
+0.324	0.685	0.123	Tam Langmidu
+0.519	0.685	0.105	Thai Ammidu
+0.713	0.693	0.150	Thien Phd vunmr （Khca）
+0.715	0.682	0.055	Loc Tdn
+0.470	0.630	0.086	H.247
+0.201	0.584	0.173	- Nguyen vin：
+0.207	0.560	0.226	科明禄暗，位列三台.
+0.207	0.536	0.349	Khoa minh Loc am, ui liet Tam Dai.
+0.201	0.512	0.154	-Dich nghia：
+0.205	0.486	0.650	Hba Khoa"minh”， Hba Loc"am"， chirc vi den bac Tam Dai.
+0.201	0.464	0.126	-Chi giai：
+0.205	0.437	0.664	Hoa Khoa thi menh, Loc d cung luc hop den hoi hop. Nhu Ti
+0.123	0.416	0.331	Siru hop, Dain Hoi hop, v.v..
+0.199	0.370	0.169	- Nguyen vin：
+0.201	0.345	0.277	科文陷于凶乡，苗而不秀.
+0.200	0.318	0.472	Khoa win haim w hung hicomg, mieu nhi bat ti.
+0.197	0.300	0.152	-Dich nghia：
+0.194	0.273	0.671	Khoa van ham d cung hung, chi ve nay mim ma khing st
+0.119	0.255	0.068	bong.
+0.195	0.230	0.123	-Chi giai：
+0.196	0.201	0.478	Chi vE co hur danh ma khbng co thuc hoc.
+0.195	0.161	0.087	Hba Ki
+0.193	0.138	0.166	- Nguyen vin：
+0.194	0.113	0.278	化忌命身宫；作事不亨通
+0.194	0.084	0.463	Hda Ki menh thin cung. tac spe bat hanh thomg.
+0.112	0.059	0.247	KHAM THIEN GIM BI CAP
+0.813	0.043	0.033	•

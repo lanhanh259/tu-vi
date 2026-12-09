@@ -1,0 +1,38 @@
+0.133	0.935	0.723	cung phụ mẫu để luận định xem năm đó có chú về cha mẹ qua đời
+0.133	0.912	0.723	hay không. Đây là vi dụ về phương pháp luận đoán phối hợp giữa
+0.133	0.891	0.649	thiên bàn và nhân bàn, các trưởng hợp khác cứ vậy mà suy ra.
+0.207	0.869	0.651	Từ Vi thú cung điên trạch, cổ nhân cho rằng nên mua đất đổi,
+0.133	0.845	0.725	hay đất ở vùng cao nguyên, bởi vi Từ Vi là đế tinh, có tính chất ở
+0.131	0.823	0.725	trên cao, ở thành phố thì nên mua nhà cao tầng, hoặc nhà lầu ở vùng
+0.131	0.802	0.084	đất cao.
+0.207	0.778	0.651	Từ Vi hội đào hoa, có thêm Hàm Trì, Thiên Diêu, Mộc Dục,
+0.131	0.756	0.725	Hồng Loan, Thiên Hi, chủ về nhà ở âm thịnh dương suy, tức trong
+0.131	0.733	0.725	nhà nữ nhiều, nam ít, hoặc chủ về nhà của mệnh tạo ở khu vực phồn
+0.131	0.710	0.725	hoa. Nếu có Tham Lang đồng độ hoặc hội chiếu, thì nhà ở có thể gần
+0.131	0.688	0.725	khu vực văn minh, hoặc nơi tập trung các điểm vui chơi, giải trí, ẩm
+0.131	0.665	0.532	thực; nếu không thì chung quanh có nhiều nữ giới.
+0.205	0.642	0.653	Từ Vi có Lộc Tồn hoặc Hóa Lộc hội chiếu, gặp Thiên Mã thì
+0.131	0.619	0.725	thích hợp mua thêm nhà cửa đất đai ở nơi xa hoặc ở nước ngoài; có
+0.129	0.597	0.727	Thiên Phủ hội hợp thì nên mua thêm nhà cửa đất đai ở nơi sinh ra
+0.131	0.576	0.187	hoặc nơi đã ở lâu.
+0.205	0.552	0.651	Từ Vi có Thiên Phủ đồng độ, không gặp các sao sát, hao, chủ về
+0.129	0.530	0.710	có đất đai nhà cửa của ông bà cha mẹ, cũng có đất đai nhà cửa tự mua.
+0.205	0.508	0.651	Từ Vi có Thất Sát hoặc Phá Quân đồng độ, thông thường chủ
+0.131	0.484	0.725	về không giữ được đất đai nhà cửa của ông bà cha mẹ; nếu hội các
+0.129	0.461	0.727	sao sát, hao thì càng đúng; muốn biết có thể tự mua được đất đai nhà
+0.131	0.439	0.723	cửa hay không, cần phải xem cung điển trạch của vận hạn hay lưu
+0.131	0.416	0.725	niên mà định; tinh hệ có kết cấu dạng này cũng chủ về sau khi mua
+0.129	0.394	0.727	lại phải bán đi, trừ phi có các sao phụ tá cát hội hợp (sau khi mua
+0.131	0.371	0.725	thêm nhà cửa đất đai rồi bán đi không nhất định là xấu, có thể là bán
+0.131	0.349	0.645	nhà cũ mua nhà mới tốt hơn, vì vậy khi luận đoán cần chú ý).
+0.205	0.326	0.653	Từ Vi có Tham Lang đồng độ hoặc hội chiếu, gặp Văn Xương,
+0.131	0.304	0.723	Văn Khúc, Long Trì, Phượng Các, Hồng Loan, Thiên Hi, lại gặp thêm
+0.131	0.281	0.723	cát tinh, thì chủ về nhà ở đẹp; nếu gặp sao hung, thì chủ về âm thịnh
+0.132	0.258	0.122	dương suy.
+0.207	0.236	0.649	Từ Vi có Thiên Tướng đồng độ, chủ về hiện đang có địa sản,
+0.133	0.214	0.721	và chủ về trung niên mới có thể mua nhà cửa đất đai ổn định. Có
+0.133	0.191	0.721	điều, vẫn phải có sao phụ tá cát hội hợp mới có thể giữ được, nêu
+0.133	0.169	0.725	không sẽ dễ phá tán. Gặp Địa Không, Địa Kiếp, Đại Hao thì chủ về
+0.133	0.147	0.175	phá tán, thất bại.
+0.133	0.100	0.039	364
+0.470	0.103	0.384	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

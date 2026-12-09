@@ -1,0 +1,74 @@
+0.136	0.937	0.721	Kinh Dương. Đà La khiến cho nó cảm thấy phải bù đắp chỗ thiếu
+0.135	0.916	0.643	hụt; thể là trăm mưu ngàn kế, biến thành kẻ thủ đoạn xảo trả.
+0.133	0.876	0.092	SỰ NGHIỆP
+0.287	0.876	0.118	TI GIAO HỮU
+0.444	0.876	0.131	NGO THIÊN DI
+0.637	0.874	0.119	MÙI TẠT ÁCH
+0.136	0.864	0.119	Thiên Tưởng hinh
+0.316	0.863	0.125	Thiên Lương miếu
+0.499	0.863	0.113	Liêm Trinh miễu
+0.807	0.871	0.047	THÂN
+0.501	0.851	0.101	Thất Sát vượmg
+0.133	0.808	0.103	ĐIỆN TRẠCH
+0.259	0.808	0.049	THiN
+0.680	0.805	0.080	TÀI BẠCH
+0.137	0.797	0.089	Cự Môn hình
+0.811	0.804	0.041	DẠU
+0.131	0.740	0.089	PHÚC ĐỨC
+0.261	0.740	0.043	MÀO
+0.680	0.738	0.057	TỬ NỮ
+0.807	0.736	0.043	TUẤT
+0.133	0.726	0.087	Tư Vi nưmg
+0.682	0.727	0.109	Thiên Đồng hình
+0.136	0.716	0.109	Tham Lang hinh
+0.140	0.670	0.068	PHỤ MÁU
+0.267	0.672	0.101	DÂN MỆNH
+0.446	0.671	0.138	SUU HUYNH ĐẸ
+0.140	0.659	0.094	hilo Co vurmy
+0.316	0.660	0.105	Thiên Phú miếu
+0.647	0.664	0.131	Ti PH Khác Binh
+0.819	0.669	0.041	HOI
+0.499	0.660	0.109	Thải Dương hàn
+0.136	0.647	0.092	Thai Âm nhữn
+0.678	0.645	0.105	Phá Quản bình
+0.454	0.597	0.076	H. 170
+0.131	0.555	0.074	PHU THÊ
+0.283	0.556	0.119	TI HUYNH ĐỆ
+0.445	0.555	0.105	NGO MẸNH
+0.637	0.555	0.121	MỪI PHỤ MÀU
+0.799	0.555	0.049	THÂN
+0.131	0.542	0.097	V Khóc bình
+0.314	0.542	0.117	Thai Dương miếu
+0.499	0.543	0.103	Thiên Phù miều
+0.680	0.542	0.099	Thiên Cơ binh
+0.131	0.530	0.105	Phá Quản nhân
+0.680	0.530	0.095	Thai Ảm binh
+0.135	0.487	0.054	TỬ NỮ
+0.257	0.486	0.047	ThiN
+0.678	0.486	0.086	PHÚC ĐỨC
+0.815	0.486	0.040	DẠU
+0.133	0.475	0.111	Thiên Đồng bình
+0.682	0.475	0.074	Từ Vi binh
+0.680	0.461	0.113	Tham Lang binh
+0.131	0.416	0.080	TÁI BẠCH
+0.261	0.418	0.045	MÃO
+0.688	0.419	0.084	HIÊN TRẠCH
+0.801	0.419	0.053	TUẤT
+0.688	0.407	0.076	Cv Môn hãn
+0.131	0.348	0.074	TẬT ÁCH
+0.267	0.349	0.126	DÂN THIÊN DI
+0.446	0.349	0.136	SỨU GIAO HỮU
+0.647	0.348	0.121	TI SỰ NGHIỆP
+0.813	0.350	0.041	HỢI
+0.329	0.334	0.092	lêm Trinh vượn
+0.497	0.337	0.121	Thiên Lương miếu
+0.680	0.338	0.119	Thiên Tướng bình
+0.329	0.326	0.064	bắt Sát mì
+0.456	0.274	0.074	H. 171
+0.197	0.233	0.661	Nếu so sánh thì ở cung Sửu tốt hơn ở cung Mùi, bởi vì Thái
+0.127	0.209	0.731	Dương, Thái Âm đồng thời ở cung vượng, cục diện khá lớn. Nhưng
+0.129	0.187	0.729	nếu không có cát tinh vây chiếu, mà lại có tử sát tinh hội hợp, thì cục
+0.129	0.164	0.526	diện càng lớn, cơ mưu thủ đoạn cũng sẽ càng lớn.
+0.205	0.142	0.651	Vì vậy "Thái Dương, Thái Âm giáp mệnh" chưa chắc là đại quý.
+0.468	0.111	0.391	TRUNG CHÂU TỬ VI ĐÂU SỐ - TAM HỢP PHÁI
+0.125	0.102	0.043	524

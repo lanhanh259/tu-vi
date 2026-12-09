@@ -1,0 +1,50 @@
+0.092	0.940	0.166	ONIEN TRACH C THIN
+0.269	0.937	0.053	Te Hi
+0.612	0.939	0.183	|TAI BACH A DAU
+0.271	0.922	0.053	Ammo
+0.626	0.928	0.093	Pes Oalehm
+0.620	0.915	0.111	Lita Trlah bvink
+0.269	0.906	0.413	Sinh pid Ti, ngdy 10, thdng 10, nam At Mui Ho Ti
+0.710	0.892	0.064	PLtm
+0.267	0.875	0.092	Hos luc cuc
+0.713	0.880	0.049	Ta Ski
+0.715	0.868	0.068	Tang Mbn
+0.267	0.860	0.156	Mtnth chu: Vi Khuc
+0.267	0.844	0.183	ThAn chd Thifa Tutmg
+0.084	0.809	0.035	10
+0.082	0.797	0.060	Qan Das
+0.193	0.778	0.057	K MAO
+0.620	0.777	0.057	TUNG
+0.731	0.778	0.066	B TUAT
+0.622	0.764	0.074	VanXuong
+0.080	0.754	0.051	LAc Ra
+0.622	0.752	0.062	Linb Tok
+0.620	0.740	0.066	Tam Tha
+0.620	0.728	0.072	Thude Dabw
+0.080	0.718	0.055	Ps Liba
+0.715	0.704	0.064	Thide St
+0.715	0.691	0.070	Qaie Skch
+0.620	0.630	0.025	M6
+0.374	0.610	0.053	K. SUU
+0.571	0.611	0.039	NT
+0.620	0.611	0.072	PHL：Tf
+0.741	0.610	0.047	B HOK
+0.620	0.599	0.066	C THAN
+0.620	0.572	0.057	Lons Tn
+0.620	0.562	0.074	ThileKhk
+0.255	0.549	0.055	Fa Teb
+0.620	0.548	0.070	DeaKhdg
+0.435	0.536	0.060	Hbe Td
+0.620	0.537	0.057	Dis Kitp
+0.435	0.524	0.060	De Hao
+0.715	0.524	0.062	BtehPw
+0.522	0.512	0.055	HheToi
+0.522	0.500	0.060	Tab Hao
+0.257	0.464	0.039	Debmg
+0.396	0.437	0.072	H. 294
+0.133	0.390	0.667	Curg no bic va chinh dieu, muon "Thien Ding Thai Am"
+0.053	0.366	0.747	cia ddi cung Oe an sao, mi Thhi Am Hiba Ki, con c Him Tri, Dai
+0.051	0.344	0.749	Hao, Thitn Hi, Thifn Ditu d6ng aung, o tthE noi la it durong cuong
+0.051	0.322	0.749	ma ntoifu im rhu. Nha La hoi Van Xurong, Vin Khic, nhumng lai dhi
+0.406	0.272	0.391	TELRG CHAN TU VI RAU SO -TAN HOP PHA！
+0.041	0.262	0.053	16

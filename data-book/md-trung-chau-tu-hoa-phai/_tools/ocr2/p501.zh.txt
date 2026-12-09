@@ -1,0 +1,35 @@
+0.349	0.921	0.062	Tinh chat：
+0.349	0.896	0.346	Hoa Tinh tuy Ia sft tinh cip dai tuimg chu venghiet ngi, bao
+0.308	0.877	0.385	tin, nhimg cing khong hoin toin hung, ft nhat lic phoi voi Tham
+0.308	0.855	0.385	Lang, se dot nhitn c6 tli vin mot cich khong ngb, ma nhin sinh
+0.310	0.832	0.385	quan cia menh tao cing co xu hudng tich cuc tien thd. Ngoai ra, vi|
+0.310	0.808	0.382	du nhur luc ket hop vot Thien Luong sau kih gip nan, nho Thien
+0.310	0.790	0.382	Luong hoa giai tai ach, khitin cuc the duoc chi thitn, dong thoi H6a
+0.308	0.766	0.387	Tinh cang se kich phat sic manh cia Thitn Long cang chinh la
+0.308	0.746	0.385	nol, trong qus trinh se vi Hoa Tinh bao nguoc ma glp khon d6n, tai
+0.310	0.727	0.272	ich, nhung kft cuc vin phit trilh theo hudng s5t.
+0.349	0.704	0.062	Dicdifm
+0.346	0.682	0.349	（1） Hba Tinh vh Kinh Duong dfu chi ve kich phat, xung
+0.308	0.660	0.387	dong va boo phiit, nhung Kinh Duong co sirc bn, con Hoa Tinh th
+0.308	0.636	0.123	khong co tinh Ien tuc
+0.349	0.616	0.344	（2） Lac Liem Trinh va Hoa Tinb tuong hol, menh tao se co
+0.308	0.594	0.385	xung cong kd la. tam trang len xuong that thuong. cho nin hinh han
+0.308	0.574	0.387	kho trinh tnuin chien: kat caiu ndy bit loi d5i voi nir minh, de vi
+0.308	0.552	0.344	xung dong tinh cam va tinh duc mi sinh ra rdc roi va hoi hin.
+0.349	0.530	0.344	（3） Tinh chat cia Hoa Tinh lh co the vi chuyen nho mi noi
+0.308	0.507	0.385	Biin dar doi, nhung bind tinh Ioi rat nhanih, niumg wy luc Nic phit tic
+0.308	0.487	0.385	rit khd ngin cin, cho nin Iuc ph& hoal.cia no khong dugc xem
+0.308	0.465	0.046	thuing
+0.349	0.443	0.344	（4） NEu H6a Tinh, Thien Hinh o cung diin trach, nha o cin
+0.308	0.421	0.205	phai clin thin vain dE an toln cif Wiza
+0.349	0.399	0.062	Hinh thai：
+0.346	0.375	0.195	（1） Khin titing giong ndi lao khbo
+0.349	0.355	0.344	（2） Long t6e tha, xoln khhc voi ngubi binh thuing, ring di
+0.308	0.332	0.349	dE lai vet thuong ham ring khong ngay ngin, da de b di img.
+0.349	0.286	0.344	Chia thap o trin nii, din mitu, thap chiea linh cot, 1o thieu，
+0.308	0.266	0.151	kitin tric vat co hinh nhon.
+0.341	0.224	0.292	4.19.5. Y tugng co ban cia Dia Kifp, Dia Khong
+0.349	0.180	0.067	Gioi thier：|
+0.349	0.160	0.344	Dia Kitp, Dia Khong Ia kini "hung sit'， thube tinih ngii hanh
+0.308	0.113	0.077	THIEN CO LEAN
+0.667	0.106	0.021	501

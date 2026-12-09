@@ -1,0 +1,37 @@
+0.162	0.929	0.706	PSron dino quyin co the giup menh tao kiem ten; neu Liem Trinh
+0.152	0.908	0.717	Hoa Ki du gip cat tinh cing nien dE phong ban be hoac ngroi duo
+0.160	0.886	0.710	quyen, tuy c the tro giuip menh tao. nhumg cing gay lien luy ma
+0.158	0.864	0.080	pha tai.
+0.232	0.844	0.638	"Liem Trinh, That Sat" dong d6. ban be phan nhieu la nguoi
+0.154	0.822	0.715	Cmg rin tho bao, nguon duoi quyen khong hap voi menh tao. Liem
+0.154	0.800	0.715	Trinh Hoa Ki, Lai gap sat tinh, chi ve binguti duroi quyen ngim xam
+0.151	0.779	0.718	Pham. Neu dunpc Liem Trinh Hoa Lic, con co Ta Phu, Hiru Bat, Van
+0.150	0.757	0.721	Xurong Van Khic, Thien Khoi, Thien Viet cing chieu, thi cang va
+0.147	0.735	0.724	Bap Thien Phii Hoa Khoa G,cung huynh de, lic do Liem Trinh va
+0.146	0.712	0.726	That Sat mdi biein thanh khi tvring hoa, chi vE ban be va ngvoi duo
+0.143	0.690	0.728	quyen tinh tinh crong nghi. Truring hop Liem Trinh Hoa Ki, ma
+0.142	0.669	0.729	khong Bap cac sao sat, hinh, con chi ve dE ket giao voi ngvo trong
+0.140	0.646	0.509	quin doi hay canh sat va gioi bac si, thay thu6c.
+0.218	0.624	0.655	"Liem Trinh, Pha Quan" dong do d cung giao hiru, neu hai
+0.138	0.603	0.737	sat tinh, thi da bi ngvoi duoi guyen phin boi, hoac bi ban be ham hai
+0.136	0.580	0.739	hay tri mit thanh thi. Liem Trinh va Pha Quan dong d6 d cung giao
+0.133	0.557	0.741	hiru, gip Thien Hirh, Dai Hao, Dia Khong, Dia Kifp, chi vE vi ban
+0.133	0.533	0.739	be ma dinh dang dan phap luait nhumg c6 the nha trg Iuc cia bac
+0.133	0.510	0.388	tnuing boi hay thurgng caip hda giai.
+0.209	0.488	0.667	“Liem Trinh, Thien Phi" dong d6, neu Thien Phi Hoa Khoa，
+0.129	0.465	0.746	thi tinh ban sau sac, nguoi durbi quyEn trung thanh thang than: Liem
+0.129	0.441	0.745	Trinh Hoa Loc, thi chi vE nha ban be hoic ngudi durdi quyen tro lurc
+0.127	0.418	0.749	ma gia van humng thinh. Gap cat tinh thi co ban be hoac ngubi dudi
+0.125	0.394	0.752	quyin iing he. aing chi vE su nghifp cia thurong cap vimg vang.
+0.125	0.371	0.754	ban than minh tpo hho vay ma durgc cat Igi: gap Hoa Ki, sao hinh，
+0.121	0.349	0.756	sat thi chi ve "an bitn thanh thi"， hojc nguti duGi quyen do minh
+0.123	0.325	0.214	dE bat lai phan bpi.
+0.201	0.280	0.160	（7） Thien Phii
+0.201	0.254	0.676	Thien Phi d cung giao hiru, chi vE giao du rong, nhumng nen
+0.121	0.231	0.756	tfm trong trong vifc chon ban. Nhumg tinh chat nay khac voi tinh
+0.121	0.206	0.756	gino dau aing aia Thien Ding, Thien Dbng giao du khong cau ne dia
+0.121	0.183	0.758	vi muht sln cing khong giong tinh giao du rong cia Liem Trinh，
+0.121	0.161	0.388	Liem Trinh de giao du vbi ban xau.
+0.201	0.136	0.676	Thien Phi thi cung giao hiru, chi vE co nhieu nguti duGi
+0.113	0.083	0.041	33
+0.474	0.089	0.402	TRUNG CHAU TIT VI BAU SO- TAM HOP PHAI

@@ -1,0 +1,38 @@
+0.212	0.920	0.580	c quyin the. Con neu cac sao trong cung huynh de cing hiru luc, co
+0.212	0.898	0.580	the dodn mfnh tqo sinh ra trong hoin canh kh t0t, con co the dodn
+0.212	0.875	0.331	boi canh gia dinh cia menh tao kha t6t.
+0.271	0.853	0.520	（4） Truong hop cung luc than thay Hoa Quyen, phin nhieu co
+0.212	0.830	0.576	quan he khong tot voi luc than nay, dic biet co cac sao Pha Quan，
+0.212	0.808	0.580	That Sat ding cung thi cang ning. Truring hop Hoa Quyin ［nam
+0.212	0.785	0.576	sinih］ o cung phu miu, trong nha cha me co the kha manh; hon nira，
+0.212	0.762	0.580	phian nhieu menh tao co cam giac cha me minh qud doe dodn, giira
+0.212	0.742	0.580	hai doi d& co su ngin cach, hoic trb chuyin voi nhau khong duoc
+0.212	0.718	0.033	16t.
+0.271	0.697	0.520	（5） Thong thuriong, H6a Ki nhap cung phu mlu va xung kich
+0.216	0.675	0.576	cung tat ach, se lam tam li mit quan binh vi thubng hay dot ngot co
+0.216	0.652	0.576	chm gidc uu uit; neu co Hoa Quyitn ［nam sinhl o cung phu.mau, vi
+0.212	0.632	0.580	H6a Quyin kitm che duoc Hoa Ki co the lam gihm tinh hung cia
+0.216	0.608	0.576	Hoa Ki xung cung tit ich, menh tao se manh mi dt dai mit voi vin
+0.216	0.585	0.524	de, thanh ngubi khong chiu cai dhw truGe tro ngai hay thit bei.
+0.283	0.565	0.498	6） Vi Hoa Quyin d ddi cung cia cung t9t ich （nol sfu thin
+0.227	0.543	0.554	hit trong, thm hon）， menh tao se d& vi luc tfc dong cia Hoa Quyir
+0.212	0.517	0.580	mi mudn dung cong nghiem tic. Cung phu miu con Ih cung wi cha
+0.216	0.495	0.572	ve "quang minh"， cho nen co th& thanh tyu d phuong difn nio do
+0.216	0.472	0.576	（phin nhftu Ih ve hoc hanh, bang cip. v.v..）. Hoa Quyin d cung niy
+0.216	0.450	0.572	se tao ra mot ki vong trong doi ngudl, cho nen lic menh tao cd duoc
+0.216	0.427	0.572	bang cip. giay chimg nhin, phin nhieu la co hurong thuc dung: khac
+0.216	0.405	0.576	v6i Hoa Quyin o cung quan J0c chi chi ve hoc thuit ma khong chi
+0.216	0.382	0.104	ve phat dat.
+0.275	0.358	0.517	（7） Cung phu miu Ja cung vi tai bach cia cung no boc, tnring
+0.216	0.335	0.576	hop Hoa Quyin o cung vi tai bach cia cung no bac, xet o goe do tien
+0.216	0.317	0.576	bac, la chi ve ban be hay than nhin kha min cam voi tien bac, co
+0.216	0.292	0.576	Khat vong kitim tfen, hon nia phuong thire kitim tien cia ho nhieu
+0.216	0.270	0.401	kha nang co lien quan den cha me cia menh tao.
+0.275	0.247	0.517	（8） Tiep thco trin, vi c6 Hoa Quyin, Ia chi ve ban be hay than
+0.216	0.225	0.572	nhan co ning lurc kha tot, con co tinh chuyen nghiep va thuc te.
+0.216	0.202	0.576	Nhung cing vi luc tac ding cia Hoa Quyin, nen ban be hay than
+0.216	0.182	0.576	nhan se lam vitc theo nguyin thc, thieu thai de than thiet va hoa
+0.216	0.157	0.059	dong.
+0.271	0.137	0.520	（9） Cung phu mlu la cung vi khi s6' cia con cai, tnring hop
+0.216	0.092	0.156	KHAM THIEN BI NGHE
+0.751	0.085	0.033	177

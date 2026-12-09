@@ -1,0 +1,35 @@
+0.305	0.918	0.390	dong cung voi Thai Am thi ting thim tinh dju dang da tinh: dong
+0.305	0.896	0.390	cung vi Cu Mon thi ting them tinh khko dura diy gih dai: nhumg
+0.305	0.875	0.390	neu ding cung vGi Kinh Duong o cung Ngo. a6 co the la cach cuc
+0.308	0.855	0.387	dai danh dinh dinh "Mi dfu doi tiln"， "uy chin bitn crong". Do do
+0.305	0.832	0.390	truing hop H6a Ki xuat hitn o cung quan lic c6 the la troi sinh
+0.305	0.808	0.390	nguoi nby su tinh gi cing dfu suy nehi cong queo, khong ai doin
+0.305	0.786	0.390	dugc ho nghi gi. cang ding so hon la, dai voi su kitn nbo ho cing
+0.305	0.766	0.390	khong c6 thhi d6 ro rang, do do cing Lim cho ngubl ta khong mo ra
+0.305	0.742	0.390	duoc, giao du voh ho cir phai dokn toi dodn lui xemn Nic do ho nghi gi
+0.305	0.722	0.203	co ndt Ibo khong, hay co cha g khkc.
+0.346	0.680	0.338	Neu cung quan Ioc cia "nguii ay co Thii Duong Hoa Ki：
+0.346	0.657	0.349	Thai Duong vh del bifu cto su quang minh Loi loc, coi mo.
+0.305	0.636	0.390	roing rat: nhung Thai Duong Hoa K; thi hoin todn tuong phan, la bi
+0.305	0.616	0.390	quan, h6 nghi bat dinh, khong c6 ling tu tin, thitiu cim gifc an toin.
+0.305	0.594	0.392	Truong hop Thai Duong Hoa Ki nhip cung quan lfc, rit di vi t8m li
+0.305	0.571	0.390	tieu cuc, mifc chm tu ti ma co thai do hu truorg thanh the, trong
+0.305	0.551	0.390	ngodi bat nhat, phong cich hinh su kh& curing difu, khuti ngudi ta
+0.305	0.527	0.390	camn thiy ho co tamn co rat tham, nturg thuc ra ho Lam vay la vi tam
+0.305	0.507	0.392	I phong ve quh ning hay vi thifiu tu tin mi thoi. Co difu, nelu xir I
+0.305	0.485	0.390	khong tot se d& lim tn thuang ngubi khhc. Niu ban Lam "mot nir
+0.305	0.463	0.390	kia' cia ho thi cfin phai cho ho mot tinh yeu nfng Sim, moi ncr tir Lam
+0.305	0.443	0.390	cho ho kieim sodit duroc tam li phong ve, thing thin doi mjt voi tha
+0.346	0.379	0.349	NEu cung quan lfe hay cung phic die cia "ngubi iy" co
+0.305	0.359	0.105	Thien Co H6a Kt
+0.346	0.333	0.349	Thuc ra taim co cia ho khong thim dic cing khong suy nghi
+0.308	0.313	0.385	pi nhitu ve chuytn phbi thay doi hinh vi cia minh. Nhumg ho lail
+0.305	0.290	0.392	hay suy nghi logn xa khong c6 cln ci, thin kinh chat, kh6 tin tuing
+0.305	0.268	0.392	vio chinh minh lin neuoi khic, di thanh nguati gian ta giso hoat
+0.305	0.246	0.390	hon Thien Co Hoa Khoa, nhung trong bung Iai ching co ke sich gi.
+0.308	0.224	0.387	“Mit nira kia'" cia ho cing hat cich voi ninimg g nghi ki lo dot ngot
+0.305	0.202	0.390	cia ho "Sao anh/emn co the nghi rhu vay dus chi？： “Sao anh/emn
+0.308	0.180	0.387	so the nghi ra duoc chuyin niy chi？'： e ring "mjt nin kia" cia ho
+0.305	0.160	0.162	phai thubng xuyen keu troil
+0.305	0.116	0.079	THIEN CO LIAN
+0.669	0.109	0.021	683

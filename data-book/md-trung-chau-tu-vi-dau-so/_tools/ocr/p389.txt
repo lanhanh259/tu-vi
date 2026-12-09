@@ -1,0 +1,36 @@
+0.209	0.937	0.650	"Vũ Khúc, Thiên Tướng" đồng độ, gặp cát tinh, chủ về không
+0.133	0.916	0.512	có hình khắc; gặp các sao sát, kị thi có hình khắc.
+0.207	0.871	0.166	(5) Thiên Đồng
+0.207	0.847	0.651	Thiên Đông là sao phúc, nhưng "phúc" ở đây có lúc biểu thị
+0.133	0.825	0.723	tuổi trẻ gian khổ, tay trắng làm nên. Cho nên lúc nhập thủ cung phụ
+0.133	0.802	0.725	mẫu, vẫn cần chú ý xem có tính chất hình khắc, tổn thương, họa hại
+0.133	0.779	0.117	hay không.
+0.207	0.756	0.651	Thiên Đồng nhập miếu, chủ về lúc nhỏ cha mẹ đầy đủ, không
+0.131	0.737	0.278	có "khắc hại hình thương"
+0.205	0.711	0.653	Thiên Đồng lạc hãm, mà gặp sao phụ, tá cát, và Thiên Đức,
+0.131	0.688	0.727	Nguyệt Đức, Thiên Thọ, Thiên Phúc, chủ về không có "hình thương
+0.131	0.666	0.727	khắc hại"; nếu không, chủ về rời xa cha mẹ hoặc làm con thừa tự của
+0.131	0.643	0.131	bác hay chú.
+0.205	0.621	0.651	Thiên Đồng ở cung phụ mẫu, có Hoa Tinh, Linh Tinh, Kinh
+0.131	0.597	0.725	Dương, Đà La, Địa Không, Địa Kiếp, Thiên Hình hội hợp, cũng chủ
+0.131	0.577	0.536	về hình khắc, hay làm con thừa tự của bác hay chú.
+0.201	0.554	0.657	"Thiên Đồng, Thái Âm" đồng độ, Thái Âm Hóa Kị hoặc đồng
+0.129	0.531	0.729	độ ở cung Ngọ, gặp các sao sát, hình mà không có sao cát giải cứu,
+0.129	0.508	0.727	chủ về lúc đầu khắc mẹ; nếu có cát tinh giải cứu mà trong mệnh bàn
+0.129	0.486	0.727	có Thái Dương lạc hãm hội chiếu, thì chú về lúc đầu khắc cha. Nếu
+0.127	0.463	0.733	"Thái Âm, Thiên Đồng" đồng độ ở cung Tí, không gặp các sao sát,
+0.129	0.440	0.727	hình thì chủ về cha mẹ không có hình khắc, tổn thương, họa hại; nếu
+0.127	0.417	0.731	lại gặp nhiều sao cát hội chiếu hoặc đồng độ, thì chủ về được cha mẹ
+0.129	0.395	0.088	che chở.
+0.203	0.372	0.657	"Thiên Đồng, Cự Môn" đồng độ, chủ về cha con bất hòa,
+0.127	0.349	0.458	hoặc tuổi tác giữa cha con cách nhau rất xa.
+0.203	0.327	0.655	"Thiên Đồng, Thiên Lương" đồng độ, không chủ về hình
+0.131	0.305	0.727	khắc, tổn thương, họa hại; chi trường hợp Thiên Đồng Hóa Kị, hoặc
+0.131	0.283	0.729	có các sao sát, hình, cô hội chiếu thì vẫn chủ về có khắc hại. Nếu các
+0.129	0.259	0.546	sao cát hung cùng chiếu, thì chủ về cha con bất hòa.
+0.203	0.214	0.160	(6) Liêm Trinh
+0.207	0.193	0.651	Liêm Trinh thủ cung phụ mẫu là sao ác, thông thường đều
+0.131	0.171	0.729	bất lợi về cha mẹ, có "hình thương khắc hại", nhẹ thì chủ về không
+0.131	0.148	0.552	được cha mẹ che chở, hoặc tình cảm không được tốt.
+0.127	0.097	0.043	392
+0.472	0.104	0.384	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

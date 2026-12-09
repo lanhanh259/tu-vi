@@ -1,0 +1,35 @@
+0.308	0.919	0.228	nguii vitt thu va dom tir cho nguoi khic
+0.349	0.897	0.346	Lic husn vE hon nihin cung phu mlu lh cung vi danh phan
+0.308	0.875	0.267	cia hin nhan, cing la gily chimg nhjn ket hon
+0.349	0.852	0.346	Neu cung phy mdu lh cung vi "1" thi cung tiai bach la cung vi
+0.308	0.832	0.387	dim nghich dein "6"， vay cung phu miu va cung thi bech theo Ha D5
+0.308	0.808	0.374	noi la "nhat luc cing ting'. gita hai cung co khi tning tuong img.
+0.349	0.788	0.344	Cung phu miu la cung vi"1" thi cung tihuen di la cung vi dim
+0.308	0.769	0.385	nghich den -8"， vay cung thitn di i cung vi "huyet tinh' cia cung
+0.308	0.746	0.056	phumiu
+0.349	0.726	0.344	Cung phu mnbu, cung pha the cung tit ach, cung quan 10e, L
+0.308	0.702	0.313	trichinh cia cung phu mdu; t chinh lhthC.B "dinh”.
+0.349	0.682	0.346	Cung phu mau, cung si na, cung no boc lh tamn phuong cia
+0.308	0.658	0.279	cung phu mdu: tam phuong la dung'. la ding
+0.349	0.638	0.344	Cung vi "khi so" cia cung phuy mlu lh cung no bi, cung phu
+0.308	0.618	0.251	mfu cang l cung vi "khi sf' cis cung ti na.
+0.349	0.596	0.346	Muoi hal cung chis ra bin cung va d5i cung, cung phu miu
+0.310	0.572	0.385	Lh ban cung, thi cung tat ach l doi cung "phu tr hop Iai thanh thar
+0.308	0.552	0.238	cuc, fuytin "phu, tir lh tuydin quang minh
+0.349	0.510	0.228	2.12.2. Huyin nghia cia cung pby mlu
+0.349	0.466	0.346	Ti cung quan ie din cung phu mbu l the dung tinh thin tir
+0.308	0.444	0.072	sau dihn can.
+0.349	0.424	0.344	Ste dnh hubng cis cung phu mhu nghe nhifu thliy nhieu ma
+0.308	0.399	0.385	bi anh huong （hoc tap trong ic nghi ngol. Ket noi voil cung tit bch
+0.308	0.380	0.315	thanh Iiin tuytn la caiu tao thinh nhin 15 gene di truyen
+0.351	0.359	0.341	Cung phu mlu con la cung ding dE huin doin hoc lyc, thi cir
+0.308	0.337	0.385	cong danh cia minh tao. Che dgo si thoi c5 dai cho ring khoa ciz
+0.310	0.315	0.382	cong danh quan chirc, him tubs, chic vy dfu co noi him tinh than
+0.308	0.291	0.387	can oot rhung ham tubs, chikc v ve vang cia cung phu miu lei co
+0.308	0.273	0.331	anh hubng rat lon vh rat trrc titfp d5i woi titn d5 cia menh.
+0.349	0.249	0.346	Truing hop cung pinu mndu thiy H6o LAc va Hoa Kinoa （nam
+0.308	0.229	0.385	sinh］， la "Loc pha Khoa"， nhung cha me nhat dinh se c6 tinh chat cia
+0.308	0.207	0.387	H6a Lie vi H6a Khoa, cin co him j minh tao kiein tien phung
+0.310	0.184	0.382	duing cha me. Hoa Lic & cung phu miu la phin hop voi qug tich
+0.308	0.163	0.387	theo hubmg binh thuing cia vat chat, con H6a Khoa la phi hop vGt
+0.667	0.113	0.021	307

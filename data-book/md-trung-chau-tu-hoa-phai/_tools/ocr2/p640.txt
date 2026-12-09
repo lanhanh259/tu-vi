@@ -1,0 +1,35 @@
+0.308	0.918	0.356	thi đậu (nhập cung nô bộc chiếu cung huynh đệ thì không tính).
+0.349	0.896	0.349	Cung quan lộc của lưu niên phí Hóa Kị xung cung mệnh hoặc
+0.308	0.877	0.182	xung cung điến trạch, thì thì rót.
+0.349	0.854	0.346	Cung quan lộc của lưu niên có Hóa Khoa và Hóa Kị đồng
+0.308	0.832	0.387	cung hay xung chiếu nhau, là ý tượng; đứng bên bở vục nguy hiểm.
+0.308	0.810	0.262	tuy vẫn có thể thi đậu, nhưng đúng hạng chót.
+0.346	0.788	0.346	Lúc cung quan lộc của lưu niên phi Hóa Kị nhập cung phu
+0.308	0.769	0.387	thê quay lại xung cung quan lộc, bất luận trong cung quan lộc có cát
+0.305	0.746	0.208	tinh, cát hóa hay không, cũng thi rót.
+0.349	0.726	0.346	Cung quan lộc của lưu niên phí Hóa Kị xung cung phụ mẫu
+0.305	0.702	0.390	hay xung cung điển trạch, tuy không cố công học hành, nhưng
+0.305	0.682	0.390	không nhất định là thi rót phí Hóa Kị quay lại tự xung cung quan
+0.305	0.658	0.390	lộc hay tự xung cung mệnh, nhất định thi rót. Cũng vậy, nếu cung
+0.308	0.636	0.387	điên trạch phí Hóa Kị nhập cung tử nữ quay lại tự xung, hoặc cung |
+0.308	0.616	0.367	mệnh phi Hóa Kị nhập cung thiên di quay lại tự xung, đều thi rót.
+0.346	0.594	0.349	Nếu can cung quan lộc là Mậu hoặc Nhâm, khiến Hữu Bật
+0.308	0.572	0.387	hoặc Tả Phụ Hóa Khoa ở cung phụ mẫu của nguyên cục, dễ có hiện
+0.305	0.552	0.172	tượng nghi học, thi lại, học lại.
+0.346	0.529	0.349	Tả Phụ. Hữu Bặt tọa cung tật ách hay cung nô bộc, cũng sẽ có
+0.305	0.508	0.231	hiện tượng nghi học, hoặc thi lại, học lại.
+0.346	0.487	0.349	Nếu cung phụ mẫu tự Hóa Kị, là ý tượng: bản thân không
+0.305	0.465	0.221	thích học hành, hoặc học hình nửa với.
+0.346	0.441	0.349	-Tham đự thi tuyến, tuyến cử cũng lãy phi cung hóa tượng
+0.308	0.419	0.387	của cung quan lộc để luận đoán được tuyến hay không. Trạng thái
+0.305	0.397	0.390	và thành tích của doanh nghiệp công ti tốt hay xấu, cũng lãy phi
+0.308	0.375	0.269	cung hóa tượng của cung quan lộc để luận đoán.
+0.346	0.333	0.164	6.2.3. Xem vận hạn học lực
+0.346	0.290	0.349	Người có vận đi thuận thì dùng Hóa Khoa, Hóa Kị ở cung vị
+0.308	0.268	0.387	thiên di (tức cung tật ách) của cung phụ mẫu (cung văn thư) để luận
+0.308	0.244	0.387	đoán. Người có vận đi nghịch thì dùng Hóa Khoa, Hóa Kị ở cung vị
+0.308	0.222	0.331	thiên di (tức cung nỗ bộc) của cung huynh đệ để luận đoán.
+0.346	0.200	0.349	Cung tật ách của nguyên cục phí Hóa Khoa nhập cung nào
+0.308	0.178	0.385	thì đó là vận hạn lưu niên về học lực; nhưng nếu cung tật ách phi
+0.308	0.158	0.385	Hóa Kị nhập cung đứng trước cung có Hóa Khoa phi nhập, thì học
+0.308	0.111	0.021	640|

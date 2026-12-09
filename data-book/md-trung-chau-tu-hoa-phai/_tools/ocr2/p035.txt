@@ -1,0 +1,33 @@
+0.310	0.916	0.385	chi ra nhiều, nhưng tiến kiếm được thì ít, tức có tượng chi ra, cùng có
+0.308	0.897	0.387	ý tượng: muốn kiếm tiên thì phảt cấm tiên chỉ ra trước. Cho nên rơi
+0.308	0.874	0.390	vào cung từ nữ thực tế mà nói, là không thực sự cát, là cát giả, nhưng
+0.310	0.852	0.387	nếu lại chuyển phí Hóa Kị nhập cung điễn trạch, thi mỏi định là lợi
+0.310	0.830	0.077	thực cát thực.
+0.351	0.808	0.346	Cung tật ách là thể của mệnh, là kho của quan lộc, là tình
+0.308	0.786	0.390	trạng quản lí tiên bạc của mệnh tạo. Cung huynh đệ là mẹ của mệnh,
+0.310	0.766	0.387	là thế của quan lộc, là kho của tải bạch. Cung nô bộc là tiên thiên tạo
+0.308	0.744	0.392	hóa của mệnh, là cung vị "nhất khí sinh tử", là tinh trạng thăng|
+0.310	0.722	0.387	giáng quan lộc của mệnh tạo, là tinh hình thu chi tài bạch của mệnh
+0.349	0.678	0.349	Cung phụ mẫu là cung vị điên trạch của cung phu thê, cung
+0.310	0.657	0.387	tật ách là cung vị điến trạch của cung quan lộc, cho nên cung phụ
+0.310	0.635	0.387	mẫu và cung phu thể là cùng tố, cung tật ách và cung quan lộc là
+0.308	0.614	0.390	cùng tố, cùng thuộc loại chủ về tuổi thọ, vì có câu nói "Kị nhập cung
+0.310	0.593	0.387	phụ mẫu xung cung tật ách và Kị nhập cung phu thể xung cung
+0.308	0.571	0.390	quan lộc là Kị nhập tuyến "tử vong". Tức là, Hóa Kị cùng tố có thể
+0.310	0.551	0.387	nhập mà không được xung; Hóa Kị không cùng tố thì không được
+0.310	0.527	0.387	nhập mà cũng không được xung, xung thì tử vong. "Từ vong" nói ở
+0.308	0.505	0.390	đây, đại khái là, sự nghiệp từ vong tức là phả sản, sập tiệm, mất
+0.310	0.483	0.387	chức; tiền bạc tử vơng tức là phả sản, tốn tải, hao tài; hôn nhân tử
+0.308	0.461	0.390	vong tức là li hộn, ở hai noi; hợp tác tử vong tức là tách phần hùn.
+0.308	0.441	0.390	không hợp tác nữa; cơ thể tử vong tức là thọ chung, v.v..., chó không
+0.308	0.419	0.221	đơn thuẫn chỉ sự chấm dứt mạng sống.
+0.349	0.396	0.349	Bãt luận cung nào, chỉ cần Hóa Kị phi nhập hai tuyến phụ.
+0.308	0.375	0.390	tật, huynh, nô đêu chủ về cung phát xạ bị tốn thất. Nguyên nhân tốn
+0.308	0.354	0.390	thất phải xem sao Hóa Lộc ở đâu, phát sinh phản ứng gi với Hóa Kị.
+0.308	0.332	0.179	mỗi rõ được cát hung họa phúc.
+0.349	0.273	0.349	Trên là thuật quan niệm của một số danh gia Bắc phái liên
+0.308	0.249	0.387	quan đến văn đề "ngã cung" và "tha cung". Đến đây xin nói rộng ra
+0.308	0.227	0.387	một chút đễ các bạn hiểu rõ ý nghĩa của "ngà cung" và "tha cung"
+0.308	0.207	0.226	trong luận đoán mệnh bàn Từ Hóa phái.
+0.349	0.185	0.349	Trong thực tế, các câu hỏi của người đến hỏi mệnh thường
+0.308	0.163	0.390	thấy nhất là: Có tiên hay không? Có lấy được chông (vọ) tốt không?

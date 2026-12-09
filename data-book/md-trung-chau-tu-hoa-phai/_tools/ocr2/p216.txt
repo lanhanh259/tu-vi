@@ -1,0 +1,36 @@
+0.308	0.916	0.387	chức không lớn, có thể làm các nghề liên quan đến y khoa, pháp luật
+0.308	0.897	0.387	(như bộ phận phụ trách các vấn để pháp luật của công ti hay tập
+0.305	0.875	0.042	đoàn).
+0.344	0.850	0.351	- Thái Dương độc toa cung Ngo, nếu có sát tính thì có thế là
+0.305	0.830	0.390	quân nhân, cảnh sát; không có sát tinh thì có khả năng là công chức.
+0.305	0.810	0.082	luật sư, bác sĩ.
+0.344	0.786	0.351	- Nếu độc tọa ở cung Tí có khả năng là nhân viên trong ngành
+0.305	0.766	0.259	quan hệ công cộng hoặc nghệ thuật biểu diễn.
+0.349	0.744	0.341	- "Thái Dương. Cự Môn" ở cung Dần có thể là giáo sư, nghiệp
+0.310	0.722	0.256	rụ chuyên món, điễn viên lống tiếng hoặc ca si
+0.344	0.702	0.351	- "Thái Dương. Cự Môn" ở cung Thân, có thể làm nghề có
+0.305	0.678	0.277	tính chất nghiệp vụ, thư kí, hoặc thông dịch viên.
+0.346	0.658	0.349	- "Thái Dương. Thái Âm" ở cung Mùi, có thể làm việc trong
+0.305	0.636	0.254	lãnh vực tải chính, tiên tệ hoặc truyên thông.
+0.346	0.616	0.349	• "Thái Dương. Thái Âm" ở cung Sứu có thể làm việc cho cơ
+0.305	0.593	0.387	quan công hoặc công tỉ quốc doanh; nếu có thêm Văn Xương. Văn
+0.305	0.571	0.387	Khúc thì có thể là chuyên viên đặc biệt, tác gia chuyên mục hay tác
+0.305	0.549	0.274	gia tự do, người thực hiện các nhiệm vụ đặc biệt.
+0.346	0.507	0.156	Cung tài bạch có Vũ Khúc
+0.346	0.483	0.346	Vũ Khúc là "tài tinh" (sao tiến tải), cũng là sao chủ về quản
+0.305	0.463	0.390	nhân, cảnh sát; nó có tính chất cương nghị, không vì ảnh hưởng của
+0.305	0.441	0.390	các sao khác mà thay đãi tỉnh chất. Nếu nó đông cung với Kinh
+0.305	0.419	0.390	Dương. Linh Tỉnh, Đà La, có thế sẽ thiên về võ nghiệp hoặc kĩ thuật:
+0.308	0.397	0.385	nhưng nếu gặp Hòa Tinh thì e rằng sẽ gặp nhiều thất bại trong sự
+0.305	0.377	0.277	nghiệp. Các tố hợp Vũ Khúc ở cung tài bạch như:
+0.346	0.355	0.346	- "Vũ Khúc, Thấit Sất" và "Vũ Khúc, Phá Quân" là có lực khai
+0.308	0.332	0.385	phá trong công việc, đêu khá vất và tạo dựng co nghiệp; trường hợp
+0.305	0.311	0.387	trước có thể làm việc trong các lính vực như kĩ thuật, toán, vật l,
+0.305	0.290	0.387	hoặc làm kĩ su... Còn trường họp sau có thể làm việc trong lãnh vực
+0.305	0.264	0.387	tiên tệ, điện tử, nghiệp vụ marketing. v.v.... Nếu gip sát tinh, có thể
+0.305	0.242	0.313	thành là quản nhân, cảnh sát hoặc làm công việc lao lực.
+0.346	0.221	0.346	- Tố họp "Vũ Khúc, Tham Lang" cùng có khả năng là quân
+0.305	0.199	0.390	nhân, cảnh sát hoặc nhân viên kĩ thuật cao cấp; nhưng do Tham Lang
+0.305	0.178	0.387	cũng là sao văn, có khả năng rất lớn làm nhà thiết kế công nghiệp.
+0.305	0.157	0.218	kiẽn trúc sư hoặc chuyên viên kẽ toán.
+0.305	0.109	0.023	216

@@ -1,0 +1,35 @@
+0.212	0.918	0.576	Ia cung phu the cia luru nien）， phi H6a Ki nhip Thai Am o cung dien
+0.212	0.895	0.580	trach cia nguyin cuc （hirc cung Phu mau cia dai van, ciing la cung
+0.216	0.873	0.576	quan Joc ciia luu nien）， hinh thanh tinh trang “Loc Ki chitn khac" o
+0.216	0.853	0.576	Ti va Hoi. cho nen thiy tuong trung gian & Quyien, Thien Luomng
+0.212	0.830	0.580	Hoa Quyin d cung tat ach cia nguyen cuc Jai tur hoa Thai Duong
+0.216	0.807	0.576	Quyen, la Quyen xuat o tuyin "phu Lat"， la co len quan den benh tat
+0.212	0.787	0.059	ca thE.
+0.338	0.743	0.089	" OUAX10C
+0.613	0.743	0.097	MOnTHIEx Dn
+0.751	0.745	0.030	Tui
+0.219	0.665	0.067	miccmic
+0.320	0.663	0.297	Tik Sinb nm Qus Hvi （1583h ding 3. npiy
+0.755	0.665	0.030	DAL！
+0.361	0.647	0.086	XX.gi Dan
+0.364	0.633	0.045	Amma
+0.651	0.630	0.052	OiaKhe
+0.361	0.615	0.089	They shi cuc
+0.320	0.587	0.037	MAD
+0.747	0.587	0.037	TUAT
+0.651	0.550	0.041	Am Sin
+0.323	0.505	0.108	DAN DIIMI DE
+0.468	0.505	0.093	sUU PHurTt
+0.480	0.422	0.051	H.55.
+0.275	0.377	0.279	Menh bin gio Mio （xem hinh 56：
+0.275	0.355	0.517	Cung menh cia luru niin Ia cung minh cia nguyfn cuc （tirc
+0.212	0.332	0.580	cung phu the cdo dai van）， la g tuong: hon nhan, mo rong sr nghiep
+0.216	0.312	0.576	i ben ngoai; can cung la At, phi Hba LGc nhap Thien Co d cung quan
+0.216	0.288	0.576	lGc cia nguyen cuc （tire cung phic dirc cia dai vin, cing ih cung
+0.216	0.265	0.576	quan loc cia luu nien）. phi H6a Kinhip Thai Am ocung phu the cia
+0.216	0.242	0.576	nguyin cuc （tirc cung tai bach cia dai van,cang la cung Phu the cua
+0.216	0.222	0.572	luru nien）， la hinh thanh tinh trang "Loc Ki chien khkc" d Ti va Hoi，
+0.216	0.200	0.576	thay tuong Thien Luong Hba Quytn d cung phic dic cia nguyen
+0.216	0.178	0.576	cuc con tur Hoa Quytn, cang Ia Quyin xust o tuyin "phic, tair, lay
+0.216	0.153	0.257	tugng: ton tai, hao tai lien tiep.
+0.494	0.098	0.294	TRIING CHAUITI MDAUSO-T HOA PHAT

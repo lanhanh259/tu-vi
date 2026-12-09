@@ -1,0 +1,58 @@
+0.135	0.932	0.088	HUYNH DE
+0.287	0.932	0.084	TI MENH
+0.444	0.932	0.129	NGOPHU MAU
+0.634	0.932	0.129	MUI PHOC DUC
+0.801	0.932	0.047	THAN
+0.138	0.919	0.092	Yo Khic binh
+0.318	0.919	0.117	Thii Duomgmitu
+0.499	0.920	0.103	Thitn Phi mitu
+0.678	0.920	0.097	Thitn Ce hinh
+0.136	0.909	0.105	Phk Qukn mhain
+0.678	0.908	0.095	Thli km binh
+0.131	0.866	0.080	IPHUTHE
+0.267	0.864	0.043	THIN
+0.312	0.862	0.070	vid 2
+0.678	0.863	0.103	DIEN TRACH
+0.809	0.866	0.043	DAU
+0.140	0.852	0.109	Thitn Ddng binh
+0.678	0.852	0.078	Ti Vibinh
+0.678	0.839	0.111	Tham Longhinh
+0.138	0.796	0.055	TUNG
+0.271	0.797	0.043	MAO
+0.678	0.796	0.092	SVNGHIEP
+0.805	0.797	0.045	TUAT
+0.148	0.785	0.078	16 chinh dien
+0.680	0.783	0.099	Cy Min vnmg
+0.140	0.727	0.080	TAI BACH
+0.273	0.727	0.037	DAN
+0.306	0.728	0.089	TATACH
+0.466	0.727	0.099	UU THIEN D
+0.651	0.729	0.113	TI GIAO HGU
+0.815	0.727	0.039	HOI
+0.142	0.716	0.093	va chinh difu
+0.320	0.714	0.123	Litm Trinh vurmk
+0.513	0.717	0.094	hien Luomg mie
+0.682	0.717	0.115	Thitn Turtng binh
+0.320	0.704	0.095	Thlr sut mieu
+0.456	0.650	0.078	H. 127
+0.216	0.605	0.641	Nhumg khi chi tinh nhap mieu, thong thurong chi chi ve
+0.138	0.583	0.719	quang minh chinh dai, ma chang bieu thi nguoi nay co the "Vin wi
+0.136	0.560	0.719	phu bat y long phung"， "Vichiong binh quyen".Cho nen muon luan
+0.138	0.539	0.717	doan menh cuc, van can phai xem y nghia cia himg sao d cac cung
+0.138	0.516	0.717	ma dinh, chir khong the can cir hoan toan vao cach cuc do nguti doi
+0.137	0.493	0.148	Minh dinh ra.
+0.213	0.470	0.641	Theo Vuong Dinh Chi, nghien ciru Dau S6 can phai chi y
+0.138	0.450	0.300	tinh toan the cia "tinh he"
+0.425	0.449	0.429	" nhat thiet khong durgc chi li vun vit，
+0.137	0.427	0.715	mang timg sao rieng re ra nghien ciru. "Tir chinh d6ng lam" chinh la
+0.137	0.405	0.717	cach cuc pham vao benh nay. Khong nhu "Cu Nhat dong cung"， "Co
+0.138	0.382	0.717	Cur dong lam"， "Thach trung ain ngoc”， "Tam hop Hoa Tham" la cac
+0.138	0.358	0.228	cach cuc thuan chinh.
+0.211	0.318	0.287	- Menh va chinh difu cach
+0.216	0.298	0.639	Cach cuc "Menh va chinh difu" tirc la cung menh khong co
+0.140	0.273	0.361	chinh dieu toa thi （Xem hinh 128）.
+0.216	0.250	0.105	C6 ca nbi：
+0.216	0.228	0.175	命宮星曜值空亡，
+0.218	0.206	0.172	幼岁重重有祸殃，
+0.218	0.185	0.172	不是过房须寄养，
+0.216	0.163	0.175	他乡好去作东床.

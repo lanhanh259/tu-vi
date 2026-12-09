@@ -1,0 +1,35 @@
+0.211	0.938	0.138	Nguyên vẫn:
+0.211	0.919	0.320	*#3EMERZ****.
+0.209	0.896	0.583	Vũ Khúc nãi chí cương chi nghị chi thao, tâm tinh quả quyêt
+0.209	0.871	0.123	Dịch nghĩa:
+0.207	0.851	0.431	Vũ Khúc tính rất cương nghị, quả quyết.
+0.207	0.826	0.103	Chú giải:
+0.207	0.805	0.657	Vũ Khúc chủ về người có tính tình cương nghị, xử sự quyết
+0.129	0.782	0.571	đoán, nhưng có lúc nhãn thần không được thâm viễn.
+0.207	0.735	0.140	Nguyên văn:
+0.209	0.713	0.204	*FR,0***
+0.207	0.690	0.372	Thiên Đồng phì mãn, mục tú thanh kì.
+0.207	0.666	0.125	Dịch nghĩa:
+0.205	0.644	0.387	Thiên Đồng mặt mập, mắt đẹp lạ kì.
+0.205	0.620	0.099	Chú giải:
+0.203	0.597	0.659	Thiên Đồng chủ về người có khuôn mặt vuông dài mà hơi
+0.127	0.574	0.733	tròn, thông thường đều khá nở nang, đầy đặn. Tuy nở nang, đây đặn
+0.127	0.553	0.528	mà vẫn mi thanh mục tú, đây là đặc trưng của nó.
+0.203	0.507	0.142	Nguyên văn:
+0.203	0.484	0.429	***0*********.
+0.201	0.462	0.664	Liêm Trinh mi khoan khẩu khoát nhi diện hoành, vi nhân tính bạo,
+0.125	0.438	0.212	hiếu phần hiếu tranh.
+0.203	0.414	0.127	Dịch nghĩa:
+0.203	0.392	0.659	Liêm Trinh mày rộng, miệng rộng và khuôn mặt bành rộng,
+0.125	0.370	0.515	là người tính bạo, dễ nổi giận, thích tranh giành.
+0.203	0.347	0.103	Chú giải:
+0.203	0.323	0.659	Liêm Trinh chủ về người có hình dáng thô cứng, mày rộng,
+0.127	0.300	0.735	miệng rộng, gò má lộ, vai lộ xương, khuôn mặt tròn bạnh mà có góc
+0.127	0.277	0.735	cạnh. Thông thường tính cách đều hơi thay đổi bất thường, gặp sao
+0.127	0.256	0.311	văn thì mới nhu mì hiền hòa.
+0.205	0.209	0.142	Nguyên văn:
+0.205	0.186	0.474	*****21,1****,*****X.
+0.205	0.163	0.657	Tham Lang vi thiện ác chi tinh, nhập miếu tất ứng trường túng,
+0.127	0.142	0.294	xuất viên tất định ngoan hiêu.
+0.123	0.091	0.041	104
+0.468	0.096	0.394	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

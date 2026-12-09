@@ -1,0 +1,35 @@
+0.308	0.919	0.197	1.3.CUNG CHUC TONG LUAN
+0.349	0.874	0.344	Ten goi 12 cung chic va thi ty vi tri cis ching deu c5 dinh，
+0.308	0.854	0.387	ther tr theo chieu thuin li: cung menh, oung phu mbu, cung phic
+0.308	0.828	0.385	durc, cung dien trach, cung quan loc （hay cung su nghitp）， cung no
+0.308	0.808	0.385	boc （hay cung giao hinu, co phai con goi la cung hop tac）， cung thien
+0.308	0.788	0.385	di, cung tit ach, cung tihi bych, cung tir nit, cung phu the, va cung
+0.308	0.764	0.385	huynh de. Trong tinh todn hinh han thuc hju thien, cung chirc se
+0.308	0.744	0.385	doi chuytin theo hal chifu thufn va nghich, nhung thi t cia ching
+0.308	0.722	0.385	vin viy. khong thy ddi, difm niy khs dke bift Miabi hai cung chic
+0.308	0.702	0.385	muy bao gim di ngubi, su vife va vit chung quanh, nhumg khong
+0.308	0.678	0.385	phai chuyin gi clng deu co thke dung. Nol ckch khdc, su tinh trong
+0.308	0.658	0.385	thuc ve rat la phirc tap. chi moe sf su tinh co lien quan din menh Ii.
+0.308	0.635	0.385	Vi du nhu ching ta khong cich nbo cln co vao cung phu mliu de
+0.308	0.613	0.385	Iuin dodn nghe nghitp, tai vit cua cha me, va cha me con hay mit
+0.308	0.591	0.385	hay can cir vio cung huynh de dE xem co bao nhitu anh chj em cing
+0.308	0.569	0.085	song voi minh
+0.346	0.547	0.346	Hoin cinh xi hfi khong nging thay dsi, nen nhieu nha Diu
+0.308	0.524	0.385	S6 di difu chinh ven goi mft s5 cung cho thich hop voi xs hoi ngay
+0.308	0.503	0.385	nay. Thue ra, difu cin thilt lh phii hifu chdke ning cia 12 6 ting
+0.308	0.481	0.318	huyen nghia, va dien gili ching bing ng6n ngir hifn Gai.
+0.349	0.458	0.344	Vi du nhu bin chit cia phic dir L nguon tken tai, cung quan
+0.310	0.436	0.382	Ioe la tinh thiin nghitp, cung no be lh chi ching sinh hay nguii hop
+0.308	0.412	0.385	thc trong su nghitp, con cung thien di doi La la thc ding cia hoin
+0.308	0.392	0.385	canh ben ngoii. Cung luc thin cing dfu c6 huyfn nghis tuong tnmg
+0.308	0.370	0.236	vuot khoi y tugng pho bitn thing thuing
+0.349	0.348	0.344	Trude tien ching ta thir tim hifu tpi sao Tie Vi DSiu S6 lai chia
+0.308	0.325	0.318	Jam 12 cung va nguyin se phin chis niy do diu ma co？
+0.349	0.306	0.344	Theo cac danh gia Bic phil, mubi hai cung cia Dfu S5 la bat
+0.308	0.285	0.385	nguon tir Ha Lac Dich li, vi dich c6 thhi apc, nin sinh luing nghi.
+0.308	0.263	0.382	Iubng nghi sinh tir tugng, tir tuyng sinh bat qudi, thien dia dinh vi
+0.310	0.242	0.379	sau moi phbt sinh van vit （nhur tienthitn bat qudi do）. Thitn dia
+0.310	0.221	0.382	dinh vi tirc lh Kitn Khon dinh vi. Cln oi theo quli li, Kitn nap Gifp.
+0.310	0.199	0.382	Nhim; Kitn la thien, Gidp Ba “1"，Nhim ha 9.“14"9-10,la 10
+0.310	0.177	0.382	thitn can. Khon nap At. Quj: Khon ha dia, At lh “2°， Qug l "10"
+0.495	0.133	0.197	TRLNG CHAN TE S DAU SO -TOT MOA PILAI

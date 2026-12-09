@@ -1,0 +1,34 @@
+0.212	0.920	0.576	"thien dja nhan"， moi dinh ra 36 cung vi. S6 la dinh 6 phi tinh tir h6a，
+0.212	0.897	0.576	cin nguyen cua "so" la o tien thien Ha Do. Co nhan sang tao ra Dau S6），
+0.212	0.877	0.572	Jay tur hoa lam dung than, cho nen co nhan noi： "Chuoi sao Dau quay
+0.216	0.853	0.565	din phu Tiat, s6 Dich Kien Khon la 55”（十初抵輪到紫府，
+0.216	0.833	0.572	歡 轮拌五一有五 cirte Uinhs baf Juan dao tue plne so Dict Kien Knon mga
+0.212	0.810	0.576	thip hicue nga） Tirc tinh dau va Dich s6 hop nhat, nen moi goi la khoa
+0.212	0.790	0.580	Diiu S6, dich chia ra "tam dich” （ba loai dich）， tir hoa tic la dura vio
+0.212	0.767	0.580	"tam dich” de giai s6, lay tam bin thien dja nhan hop nhat de vin
+0.271	0.722	0.517	Tu hoa la dung thien can de bai bd o cac cung chic, tire "thiy
+0.212	0.700	0.576	tuong" （thiay tuong） trong khong gian nhiit dinh, nghiem o cung vi/
+0.212	0.678	0.435	dia chi （cung han luru nien） d& tinh thoi gian imng s6.
+0.271	0.655	0.517	Theo quan niem cia c6 nhin, vi tru troi dit diu co the quy ve
+0.216	0.635	0.572	st. ngubi ta bidt "g"， "2"， "3"， "g" lh s6 cia Ha Ei6, nhung it ai bitt
+0.212	0.612	0.576	"thifn dc thi phi cang Ia sd; ngueil ta biet cong trir nhan chia lh s5.
+0.212	0.588	0.576	nhung it ai bita "titin thodi ton vong" clng la st. Cin biet chc sao cia Tir
+0.212	0.568	0.576	Vi Dlu S6 cang co thude tinh am duong, Dliu S6 xem trong "s6”， mi
+0.212	0.545	0.576	khong xem trong tlat khi. Tal sao noi "tnade tin phai duoe so™"， lh vfdu
+0.212	0.525	0.558	thdi cue sinh luong nghi. c cha me mdi sinh con chi, day la "st" dinh.
+0.271	0.502	0.517	Dllu S6 vh Tir Binh deu chn phai biet "dung thin". Khong biet
+0.212	0.478	0.580	"dung thin" Iam sao lufn menh? Dliu S6 xem trong "ur hoa"， Tir
+0.212	0.457	0.576	Binh xem trong "hi ki"， diy Ia khdi niem co ban, li le gibing nhau
+0.216	0.435	0.572	nhumng phuong phhp vin dung khaic nhau, khong the nghy sinh
+0.216	0.412	0.572	thang de gibng nhau ma Dfu S6 va Tir Binh Ial co ket ludn khdc
+0.216	0.390	0.572	nhau. NEu nhur vay. vt co bin la c6 lim Jin ve "dung thin". Xua
+0.216	0.368	0.576	shch Ti Binh khs nhieu, con sach Dlu S6 thi rit it, trong d6 chi cong
+0.219	0.345	0.572	bs "Tam hop phap"， khong phhi la khong truyin "Tu hba phap"， ma
+0.219	0.322	0.368	Ia gttr bi mht khong truyien cho ngubi ngodi.
+0.275	0.302	0.513	Van vit trong khAp thien ha, c6 vat at co st, co si it phai co
+0.223	0.278	0.569	sur kat hop cia thoi gian va khong gian moi thinh. Lich sir cling 1a
+0.227	0.257	0.561	sin vit cia thoi gian va khing gian giao hoi. Vi du nhu cau noi.
+0.227	0.237	0.561	"Liemn Trinh, Thalt Sat cung thien di la chon thay trien duong"， Co
+0.219	0.212	0.569	nhat dinh xiy xa nhur viy khong? Hosc hoi nim nao, thing nao,ngiy
+0.219	0.192	0.569	nao xiy ra? Xiy ra lic con tre, trung nien, hay vin nien? Sur c6 nay
+0.219	0.136	0.425	• Phi tia （Ti phi 紫府） nie TU Vivin o biau croi phuong bic.

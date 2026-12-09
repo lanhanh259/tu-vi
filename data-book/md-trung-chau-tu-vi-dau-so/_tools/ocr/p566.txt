@@ -1,0 +1,33 @@
+0.213	0.938	0.111	- Chú giải:
+0.216	0.919	0.634	"Liêm Trinh, Thiên Tướng" ở cung Tí hoặc Ngọ, người sinh
+0.142	0.897	0.710	năm Bính ở cung Ngọ; người sinh năm Nhâm ở cung Ti là đúng.
+0.142	0.875	0.544	Người sinh năm Bính rất xấu, do Liêm Trinh Hóa Kị.
+0.217	0.830	0.143	Thiên Lương
+0.214	0.807	0.156	- Nguyên văn:
+0.220	0.787	0.228	**R71,È*R
+0.218	0.764	0.419	Thiên Lương cư Ngọ vị, quan tư thanh hiển.
+0.216	0.741	0.138	- Dịch nghĩa:
+0.218	0.719	0.462	Thiên Lương ở cung Ngọ, làm quan hiển đạt.
+0.218	0.697	0.111	- Chú giải:
+0.220	0.675	0.411	Được Hóa Khoa, Hóa Quyền mới đúng.
+0.213	0.630	0.156	- Nguyên văn:
+0.220	0.611	0.277	***M* Ei. +**#.
+0.220	0.588	0.550	Thiên Lương thủ chiếu cát tinh phùng, bình sinh phúc thọ.
+0.216	0.564	0.140	- Dịch nghĩa:
+0.218	0.544	0.632	Thiên Lương thủ mệnh gặp cát tinh, bình sinh được phúc thọ.
+0.216	0.520	0.113	- Chú giải:
+0.218	0.499	0.634	Thiên Lương thủ mệnh ở cung Ngọ là tốt nhất, lạc hãm thì
+0.144	0.475	0.134	không đúng.
+0.216	0.431	0.154	- Nguyên văn:
+0.222	0.411	0.296	***108**,#8*-%.
+0.220	0.387	0.616	Thiên Lương Thái Dương Xương Lộc hội, truyền lư đệ nhất danh.
+0.214	0.364	0.140	- Dịch nghĩa:
+0.214	0.345	0.637	Thiên Lương và Thái Dương, hội hợp Văn Xương, Lộc Tổn,
+0.143	0.322	0.183	thi cử đỗ đạt cao.
+0.213	0.300	0.117	- Chú giải:
+0.216	0.277	0.634	Đây là nói Thiên Lương, Thái Dương đồng độ ở hai cung
+0.140	0.256	0.507	Mão hoặc Dậu, hội hợp với Văn Xương, Lộc Tồn.
+0.214	0.210	0.160	- Nguyên văn:
+0.216	0.167	0.554	Thiên Lương Văn Xương cu miếu vượng, vị chí đài cương.
+0.140	0.123	0.234	KHAM THIÊN GIÁM BÍ CÁP
+0.797	0.120	0.045	369

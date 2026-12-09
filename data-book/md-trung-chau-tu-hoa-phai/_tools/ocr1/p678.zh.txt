@@ -1,0 +1,32 @@
+0.212	0.918	0.576	quydt dofn, co tay nghit cao, Ion gan, thich dau co, wa mao hiem, con
+0.212	0.897	0.576	co tinh than khai sang. Cac truong hop Pha Quan d cung Ngo st vil
+0.212	0.875	0.576	khac cuc ngi hianh ma tang hay giam sirc manh, duong nhien cing
+0.212	0.853	0.305	se anh hurbng din Iuc tao tac cia no.
+0.268	0.832	0.520	O cung Ngo, cuc ngi hanh nhat dinh la Lo bang th6 ngu cuc，
+0.212	0.808	0.580	Duong Lieu moc tam cuc, Sa trung kim tir cyc, Thien ha thiy nhi cuc
+0.212	0.787	0.580	vi Thien thueng hoa luc cuc. Nhimg cuc nga hanh nay co lien quan
+0.219	0.765	0.565	ten tic dung cia Pha Quan d cung Ngo: caing se khitn cho ngubi ce
+0.219	0.743	0.565	nenh cach "Anh tinh nhip mitu" thanh quan nhan, canh sat, bac si，
+0.223	0.720	0.558	i su, nhan vien ki thuat, Iuru manh, v.v... Duong nhien ciing khong
+0.223	0.700	0.558	hal cuc nga hianh anh huomg diin toin bo menh van ctia menh chd
+0.212	0.678	0.238	mi con nhitu nhan t6 khic.
+0.268	0.655	0.524	Gia thiet Pha Quan Hoa Quyin hay Hoa Lfc d cung menh.
+0.219	0.632	0.565	ioje dong cung voi Kinh Duong hay Hia Tinh, hoje dong cung vo）
+0.219	0.612	0.569	Linh Tinh, Dia Kitp, hay Dia Khong; mbi truing hop tinh khi deu si
+0.212	0.587	0.580	bi dnbh huing khic nhau, hinh tuong vh Iue tao tac cia Pha Quin
+0.212	0.563	0.580	cang se thay doi it nhfeu. Ntu Phh Quin ding cung voil Vin Khdic.
+0.212	0.543	0.580	do tinh thdy duoe ting themn sic manh （Pha Quan va Vin Khic deu
+0.212	0.518	0.576	thudc thiy）， vi viy lam cho Phid Quin vn co tinh anh hing va quyEt
+0.212	0.497	0.580	dodn Iai bitin thinh nhu nhuroc, thieu quyet dodn, tham chi ting
+0.212	0.475	0.576	them khuynh hudng thian kinh chat va co cich suy nghi hep hol: se
+0.212	0.452	0.580	vi tinh mi khdin khd, vi dho hoa ma dua ra chon Iura ngohl du litu
+0.219	0.430	0.561	tia moi ngubi: sau khi Vin Khdic thiy va Phi Ouin thdy dung hop
+0.219	0.408	0.565	se khitin cho bin chit anh ding cia nguii nay bitin thinh vi tinh mi
+0.212	0.387	0.580	bst ke than minh, hanh dong theo ban tinh buong binh caa ho. Hien
+0.216	0.363	0.576	tuong vira ke tuyet doi khong phai do Pha Quan Hoa Quyien, Pha
+0.219	0.342	0.569	2uin Hoa LAc, Phs Quan ding cung voi Kinh Duong, Phd Quan
+0.216	0.318	0.576	dong cung voi Hoa Tinh hay Linh Tinbh: vi nhing t6 hop nay cang it
+0.212	0.298	0.156	c tinh cinh nay.
+0.271	0.265	0.420	8.2.2. Lugn veg nghia cia cung vi va cung chire
+0.212	0.150	0.576	chi, cung quan I6c la bitiu thi khi the hanh dong cia menh chi, va
+0.212	0.098	0.160	KHAM THIEN BI NGHI

@@ -1,0 +1,36 @@
+0.308	0.918	0.390	doi voi mot si ngubi nghitn cinu Diu St, cung tit ach rat co the bitn
+0.310	0.896	0.379	thinh cung "nhin ma khong thay gi"， hole thinh mot cung rat xa la.
+0.349	0.875	0.346	Thuc ra, cung tit ach tihy H6a Lic ［nam sinh］ phain nhitu la
+0.310	0.852	0.385	mau ngubi c6 be ngoli lanih nhat, triim tinh, it ndi nhung nfi tm ratl
+0.310	0.830	0.387	phong phi; vi ho giau cam tinh, long da mim yiu, nin thuing
+0.310	0.810	0.387	thuimng ia khong chiu noi su phitn phirc, rkc roi cia log ngubi "hnu
+0.310	0.790	0.387	manh”"， hay sur din du cia loi lfe, ske tinh Do bi gisiu trong cung tit
+0.310	0.768	0.387	sch, cho nen vE tinh chm thurbng thiy ho co thai dp bi ding cing do
+0.308	0.746	0.390	khong gibi boe bach tinh yfu （muln rit rhifu, nhung hinh vi tgo thc
+0.310	0.724	0.387	lai khong duoc nhur bin thin ho tuing tuong）. cho nen, thuing co
+0.308	0.702	0.390	the khong tu biet bdn thin minh lh tuing trof-， lai cho ring ngubt
+0.308	0.680	0.390	yeu la "tuong trol; sirc tuong tuong phong pha, nang iuc len tuong
+0.308	0.658	0.390	kha manh, muGin ten nhur din, nhung nhin be ngoll Iai co the l
+0.308	0.638	0.228	ngubi rat vin nhi, dao mgo, hien ngang
+0.351	0.616	0.346	Tuy mieu th nhur viy c6 hol curing difu holc khing duoc
+0.308	0.594	0.390	“nha" cho Lhmn, nhumg tim chin phin lh su thuc. C6 diea, lic luin
+0.308	0.571	0.390	menh cho ngwoi ta mi noi nhumg Wi nay. tuy ding, nhumg "ding"
+0.310	0.551	0.387	kifu nay thi ching c y nghis gi. vi nhing difu nay chi la "thiy
+0.308	0.529	0.390	tuong" cia menh ban. Ddi voil cung tit ach chiing ta phai co hifu biet
+0.310	0.505	0.387	sou hon cho khong phai chi nong can nhu vay. Thuc ra， "kho tu tai，
+0.310	0.485	0.385	"kitim tifn khs vat va' lh nhing y tuyng cia truing hop nhy mal
+0.310	0.463	0.387	ching ta phai bitt: cung tiht Ach thly H6a Lfk cin co tam l cia chimg
+0.308	0.441	0.203	unu uit, nghi benh （hypochondriac）.
+0.351	0.380	0.346	Huyin nghia cia cung tt ach lh chi chung co the, khong phai|
+0.308	0.359	0.390	chi rieng vE nhuc the, ma ch tim the, la noi giao nhau cia sinh li va
+0.310	0.335	0.382	tim ii, pham nhing thir c kinh nghitm' vE cim quan nhu mat, tail
+0.310	0.315	0.385	mai luoi, xic giac, cim gikc dau, v.v. trong tinh huong hiru y hay/
+0.308	0.293	0.249	voy se truyEn toi, thu vio china o cung niay.
+0.351	0.271	0.346	Cung tit ach da lh cung co tinh "ain'， ni bin ngoii khong cach
+0.308	0.247	0.390	nio nhin thiu duoc nhing gi chia dug trong no. Chc sao b cung tit
+0.310	0.227	0.387	ach co the xemn lh dang doi khoi ding, c6 thE khai phat tiem nang：
+0.310	0.202	0.387	Noi mit cach khic, chc seo trong curng nily ging nhu dang in minh
+0.310	0.184	0.387	trong menh ban, tinh chat cia ching duong nhu khong bieu hien
+0.310	0.160	0.387	trong sinh hoat thuing ngiy （vi du tinh chat -tha Lam diu ga cho
+0.308	0.109	0.023	2¢0
+0.500	0.113	0.197	TRLNG CHAD TU SI DAC SO-TE HOA PHLA！

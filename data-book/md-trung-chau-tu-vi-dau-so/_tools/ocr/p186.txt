@@ -1,0 +1,39 @@
+0.131	0.937	0.725	rất tốt về phương diện tiền bạc, họ không thích mượn tiền ngươi
+0.133	0.914	0.694	khác và chi tiêu quả mức, nhưng lại là người thiếu nợ rất có uy tin.
+0.209	0.892	0.647	Rất ngại Vũ Khúc Hóa Kị, chủ về sự nghiệp thất bại, tiền bạc
+0.133	0.869	0.721	xoay chuyên khó khăn; nếu lại gặp sát tinh, tình hình có thể xấu đến
+0.133	0.849	0.251	mức thất bại hoàn toàn.
+0.211	0.826	0.643	Ngoài ra, còn có một số tính chất đặc thù của các tổ hợp "Vũ
+0.133	0.804	0.398	Khúc, Thiên Phú" cần phải lưu ý như:
+0.207	0.780	0.647	"Vũ Khúc, Thiên Phủ" ở cung Ngọ, không gặp sát tinh, chủ
+0.133	0.759	0.132	về sống thọ.
+0.211	0.735	0.645	Vũ Khúc ở cung Tí, gặp Thiên Mã, nên đi xa, ra nước ngoài
+0.131	0.714	0.125	lập nghiệp.
+0.209	0.691	0.647	"Vũ Khúc, Thiên Phủ" thủ mệnh, đối cung ắt phải là Thất Sát,
+0.133	0.668	0.721	nếu có Thất Sát và Kinh Dương đồng cung, thì vì tiền bạc mà động
+0.133	0.646	0.158	tay động chân.
+0.214	0.623	0.643	"Vũ Khúc, Thiên Phú" đồng độ với Hoa Tinh, Linh Tinh, lại
+0.133	0.601	0.511	gặp thêm Đại Hao, Kiếp Sát, thì dễ bị trộm cướp.
+0.213	0.578	0.641	"Vũ Khúc, Thiên Phủ" đóng ở cung mệnh, nếu Phá Quân ở
+0.131	0.555	0.723	cung phu thể hội hợp với các sao không cát tường, thì vợ chống hình
+0.131	0.533	0.723	khắc khá nặng, nên kết hôn muộn, sau kết hôn có thể người phối
+0.133	0.511	0.723	ngẫu ra nước ngoài ở; nữ mệnh chủ về vợ đoạt quyền chồng, nếu kết
+0.131	0.489	0.723	hôn sớm hoặc người phối ngẫu có tuổi tác tương đương thì dễ thành
+0.133	0.467	0.152	oán hận nhau.
+0.211	0.443	0.645	Nữ mệnh rất ngại Vũ Khúc Hóa Kị tọa cung mệnh, có sát tinh hội
+0.133	0.422	0.723	chiếú, chủ về sức khỏe không tốt, dễ mắc bệnh ung thư, hoặc hình khắc
+0.133	0.398	0.721	chồng con. Nếu gặp Văn Xương Văn Khúc, Hàm Trì, Đại Hao, Liêm
+0.133	0.378	0.721	Trinh, Thiên Diêu, thì tính tình lắng la, dễ nảy sinh tình cảm với ngườii
+0.133	0.354	0.721	khác giới, còn dễ theo đuổi người đã có vợ; chi trường hợp cung phúc đức
+0.131	0.332	0.655	gặp các sao Hóa Lộc, Hóa Quyền, Hóa Khoa mới có thể tự kềm chế.
+0.209	0.309	0.643	Cung mệnh của đại hạn hoặc lưu niên là "Vũ Khúc, Thiên
+0.131	0.290	0.062	Phủ",
+0.181	0.286	0.671	, gặp Hóa Kị, chủ về sự nghiệp thất bại, thường bị rơi vào các
+0.133	0.264	0.717	tình huống lúng túng khó xử về tiền bạc; không nên gặp thêm Kinh
+0.133	0.242	0.717	Dương, Đà La, sẽ dễ vì tiền bạc mà kiện tụng: gặp thêm Thiên Hinh
+0.131	0.219	0.719	thì có họa lao ngục. Nếu gặp Địa Không, Địa Kiếp, chủ về đột nhiên
+0.131	0.197	0.721	chuốc lấy tai ách, khó khăn, tiền bạc xoay chuyển không thuận lợi.
+0.131	0.174	0.717	Nếu gặp Hóa Lộc, thì nguốn tiền tài thịnh vượng, gặp thêm sao phụ
+0.131	0.152	0.686	tá cát, cơ hội đến liên tiếp, cứ dũng cảm bước tới, cố gắng tiến thủ.
+0.131	0.109	0.234	KHÂM THIÊN GIÁM BÍ CÁP
+0.799	0.105	0.045	189

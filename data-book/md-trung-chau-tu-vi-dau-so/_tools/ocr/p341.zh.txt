@@ -1,0 +1,33 @@
+0.138	0.936	0.622	thi rat cuor cing bi duc khoet, chiem doat, hay lam lien luy.
+0.209	0.894	0.154	（14） Pha Quan
+0.209	0.868	0.647	Pha Quan thu cung giao hiru, trong tinh huong thong thuong
+0.133	0.847	0.721	cing chi ve vi ban be ma pha tan hao tai, hoac vi nguoi durdi quyEn
+0.133	0.826	0.628	phan bpi ma dan den su nghiep bi t6n that, tien bac pha tan.
+0.209	0.802	0.647	Neu lai gap sat tinh hoi chieu, thi tinh huong chubc oan hay
+0.133	0.780	0.723	phan boi cang nang, co the gay ra tai hoa. Neu co Kinh Duong, Da
+0.133	0.759	0.723	La, Hba Tinh, Linh Tinh, Kiep Sat, Am Sat, Thien Hinh, Dai Hao hoi
+0.131	0.735	0.725	chieu, thi chu ve vi ban be ma chuoc hoa, pham phap, hoic bi nguai
+0.133	0.713	0.721	dudi quyen am muu gay ton hai, hoac xam pham, trom cap, chiem
+0.133	0.691	0.725	doat. Co cat tinh hba giai, thi ban be va ngudi dudi quyen van bat loi，
+0.131	0.667	0.326	chi bi lien luy nhe hon ma thoi.
+0.207	0.646	0.649	Pha Quan rat ngai Vi Khic dong do, chi ve ban be va ngudi
+0.131	0.623	0.308	dudi quyen khau thi tam phi.
+0.207	0.600	0.647	Chi co Ti Vi dong do la tot nhat, chi va co ban be hiru ich va
+0.131	0.579	0.608	thang than, nguoi dudi quyen trung thanh va ngay thang.
+0.207	0.535	0.417	（15） Anh hubng cia cac sao phu, ta, sit
+0.201	0.488	0.263	•Vin Xuong, Van Khic
+0.205	0.465	0.651	Thong thuong chu ve nhieu ban be va nhieu nguoi dubi
+0.131	0.443	0.725	quyEn. Nhung neu Van Xuong hoac Van Khic Hoa Ki, thi lai chi ve
+0.131	0.420	0.725	nguoi duoi quyen thieu tai can lam viec, ban be it co trg lurc, khong
+0.131	0.398	0.460	nen trong cay vio ho dE sang lap su nghiep.
+0.207	0.375	0.649	Van Xuong Hoa Ki ma gip sat tinh, chu ve vi ban be hoac
+0.131	0.355	0.723	ngvoi dudi quyan ma dan den sai lam hoac so sbt vE van thu. Van
+0.133	0.333	0.723	Khic Hoa Ki gap sat tinh, thi chi, vE vi bi anh huong cia ban be ma
+0.133	0.311	0.246	dan den dau tu sai lam.
+0.207	0.264	0.185	Ta Phu, Hiru Bat
+0.207	0.242	0.649	Thong thuong chi vE nhieu ban be va ngudi dudi quyEn, ma
+0.133	0.219	0.616	con dic lyc, nhumg can phai gip sao cat hoi hop moiding.
+0.209	0.198	0.645	NEu co Thien Hu, Am Sat, Thien Nguyet hoi hop, thi nhieu
+0.133	0.175	0.688	ban be hay ngubi duti quyan cing va ich, nen tranh xa tieu nhan.
+0.131	0.105	0.041	344
+0.470	0.110	0.386	TRUNG CHAU TU VI BAU SO -TAM HOP PHAI

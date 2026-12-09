@@ -1,0 +1,12 @@
+0.216	0.920	0.197	cube doi cia manh tao.
+0.275	0.898	0.509	- O cung quan I6c: la cong vifc anh huing den cufc doi cia
+0.219	0.877	0.565	menh tao: ngogi tinh （cung vi thien di cia cung phu the） anh hurong
+0.294	0.655	0.253	） Tam phuong cia cung n6 b0
+0.294	0.635	0.472	cai nhin cung" o tam phuong cia cung no boc （no, phu. t
+0.216	0.500	0.294	huong din cudc doil cia menh tao.
+0.268	0.477	0.520	•O cung no boc: ban be, thudc ctip, oe dnh hurbng din cufe
+0.216	0.455	0.156	doi cia menh tao.
+0.271	0.435	0.513	• O cung ditn trach: gin dinh, san nghifp cia t6 tien, doi nhia，
+0.212	0.345	0.138	cia menh tao.
+0.279	0.322	0.502	• O cung huynh de: anh chi cm, tinh hinh kinh te va thanl
+0.223	0.302	0.454	wu sur nghifp se anh huong din cufe doi cia menh tao.

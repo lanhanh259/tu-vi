@@ -1,0 +1,85 @@
+0.123	0.937	0.713	noi ve "Tir Vi, Tham Lang" d hai cung Mao hoac Dau. （Xem hinh 158）
+0.127	0.898	0.079	PHU MAU
+0.279	0.898	0.115	TI PHUCDUC
+0.444	0.898	0.146	NGO DIEN TRACH
+0.626	0.898	0.134	MUI SV NCHIEP
+0.780	0.898	0.060	THAN
+0.127	0.884	0.119	Thien Lurong hdmi
+0.308	0.884	0.105	Thhu Sat nrong
+0.669	0.885	0.115	Litm Trimh mbw
+0.127	0.829	0.054	MENH
+0.251	0.829	0.049	THIN
+0.310	0.827	0.070	Vidy 2：
+0.669	0.829	0.082	GIAO HOU
+0.803	0.830	0.037	DAU
+0.127	0.818	0.129	To Vibinh （Quytn）
+0.127	0.804	0.134	Thitn Tuong nomR
+0.310	0.812	0.216	Nam menh sinh nam Nham
+0.310	0.797	0.244	Ti Vitai cung Thin （hay Tuar）
+0.127	0.761	0.088	HUYNH DE
+0.261	0.761	0.039	MAO
+0.667	0.761	0.078	THIEN DI
+0.784	0.759	0.051	TUAT
+0.127	0.748	0.109	Thitn Ca vemR
+0.669	0.747	0.117	Phh Quln vnmy
+0.127	0.736	0.099	Cy Mbn mie
+0.669	0.737	0.045	DaLa
+0.127	0.693	0.076	PHU THE
+0.263	0.693	0.099	DAN TUNO
+0.439	0.693	0.132	SU TAI BACH
+0.641	0.692	0.103	Ti TATACH
+0.803	0.692	0.037	HOI
+0.127	0.679	0.113	Tham Lang hinh
+0.312	0.679	0.107	Thtl Duoeghdm
+0.495	0.678	0.123	Va Khac wurgg（Ki
+0.669	0.680	0.115	Thiea Dbng miku
+0.312	0.669	0.094	Thai Ammicu
+0.493	0.668	0.097	Thitn Phi miel
+0.492	0.656	0.091	Kinh Duomg
+0.452	0.618	0.072	H.156
+0.127	0.577	0.091	HUYNH DE
+0.279	0.576	0.080	TIMENH
+0.441	0.577	0.125	NGOPHV MAU
+0.630	0.577	0.121	MUIPHUC DUC
+0.784	0.578	0.055	THAN
+0.129	0.563	0.097	Thitn Ca binh
+0.312	0.565	0.127	Ti Vimitu （Quytn）
+0.674	0.565	0.090	Phk Quhnhom
+0.136	0.507	0.057	PHU TH
+0.259	0.508	0.043	THIN
+0.302	0.506	0.224	Nam menh sinh nam Nham
+0.669	0.509	0.101	DIENTRACH
+0.799	0.509	0.039	DAU
+0.140	0.496	0.084	hle Sht wucm
+0.405	0.459	0.166	Phitm thiy aso hoa
+0.129	0.439	0.056	TU NG
+0.253	0.438	0.047	MAO
+0.669	0.439	0.094	SVNGHISP
+0.778	0.440	0.055	TUAT
+0.129	0.426	0.119	Thai Duone mide
+0.669	0.428	0.121	Litm Trinb nrmy.
+0.131	0.414	0.121	Thitn Luong mifu
+0.669	0.416	0.150	Tita Phi midu （Khoa）
+0.669	0.404	0.039	Da La
+0.127	0.370	0.082	TAI BACH
+0.257	0.370	0.043	DAN
+0.302	0.371	0.084	TATACH
+0.441	0.372	0.125	SUUTHIEN DI
+0.636	0.371	0.117	T CUAOHOU
+0.799	0.373	0.039	HOI
+0.129	0.358	0.125	Va Khic nhan （Kj）
+0.312	0.358	0.109	Thits Dlng hdm
+0.491	0.359	0.121	Tae Lang wwong
+0.667	0.361	0.097	Thli Am mldk
+0.131	0.347	0.123	Tbien Tutmg midir
+0.308	0.346	0.095	CeM8n hso
+0.493	0.348	0.080	Kinh Duong
+0.447	0.297	0.077	H. 157
+0.197	0.254	0.162	-Nguyan vin：
+0.203	0.232	0.351	紫微于辰成丑来加吉曜，富责堪期
+0.201	0.210	0.589	Tie Vi ou Thin, Tuat, Sienu, Mizi gia cat dieu, phi qusgj kham ki.
+0.197	0.187	0.152	-Dich nghia：
+0.195	0.167	0.645	Tir Vi d cac cung Thin, Tuat, Siru, Mii, co them sao cat, phia
+0.125	0.142	0.154	quy co hanki.
+0.125	0.110	0.234	KHAM THIEN GIAM BI CAP
+0.784	0.108	0.047	ses

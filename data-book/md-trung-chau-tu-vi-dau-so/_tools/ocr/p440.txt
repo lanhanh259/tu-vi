@@ -1,0 +1,85 @@
+0.242	0.932	0.593	Và lại, trong ba cách cục, khuyết điêm nhiều nhàt là ranh,
+0.162	0.908	0.671	"Quyến Lộc tuẫn phùng". Bởi vì hai nao hóa cắt tu tập trong .
+0.164	0.889	0.672	cung, các cung còn lại khó tránh giảm sắc, vì vậy tràn cu d.
+0.164	0.866	0.589	quân bình, do đó không thế coi là cách cục rất tốt được.
+0.168	0.821	0.092	SỰ NGHIỆP
+0.347	0.823	0.097	GIAO HÉN
+0.495	0.823	0.039	NGỌ
+0.544	0.825	0.076	THIÊN DI
+0.680	0.823	0.033	MUI
+0.723	0.820	0.060	TẬT ÁCH
+0.168	0.808	0.086	Tô Vì vương
+0.544	0.810	0.083	Kinh Duwng
+0.168	0.796	0.092	Thất Sát bình
+0.168	0.783	0.045	Da La
+0.168	0.750	0.103	ĐIÊN TRẠCH
+0.306	0.751	0.041	THIN
+0.347	0.751	0.076	VI du l
+0.721	0.750	0.064	TÀI BẠCH
+0.168	0.738	0.101	Thiên Cr miễu
+0.357	0.733	0.160	Người sinh nâm Ki
+0.721	0.738	0.076	Pal Oula Na
+0.168	0.725	0.133	Thiên l.ương namg
+0.721	0.725	0.082	Liêne Trieb Mus
+0.355	0.717	0.189	Gập sát tinh là hư danh
+0.168	0.681	0.086	PHÚC ĐỨC
+0.306	0.682	0.041	MÃO
+0.719	0.681	0.047	TỪ NỮ
+0.162	0.669	0.127	Thiên Tưởng hđm
+0.164	0.610	0.084	PHỤ MÁU
+0.306	0.610	0.039	DÂN
+0.355	0.610	0.053	MỆNH
+0.497	0.610	0.035	SI/U
+0.540	0.609	0.087	HUYNH DỆ
+0.692	0.611	0.014	TI
+0.716	0.611	0.060	PHU THÊ
+0.168	0.596	0.125	Thấi Dương vượng
+0.357	0.597	0.138	Vº Khúc miếu (Lộc)
+0.542	0.597	0.119	Thiên Bồng vương
+0.719	0.597	0.082	Thiên Phê mang
+0.170	0.586	0.090	Cy Môn miếu
+0.357	0.584	0.171	Tham Lang miếu (Quyền)
+0.542	0.585	0.092	Thái Ảm miễu
+0.501	0.533	0.072	Н. 101
+0.175	0.493	0.045	TỬ NỘ
+0.324	0.495	0.105	TI PHU THÊ
+0.487	0.491	0.039	NOO
+0.538	0.491	0.084	HƯYNH DỆ
+0.671	0.492	0.033	MÜI
+0.715	0.493	0.041	MỆNH
+0.174	0.481	0.078	Thài Ảm hơn
+0.353	0.478	0.123	Tham Lang rưng
+0.540	0.478	0.105	Thên Đông hăm
+0.715	0.482	0.097	Ve Keer bedi Oma
+0.538	0.465	0.086	Cy Môn Aâm
+0.713	0.470	0.088	Thite Tortug ada
+0.538	0.453	0.041	Đi La
+0.710	0.456	0.047	Lợn Tôm
+0.166	0.426	0.083	TÀI BẠCH
+0.304	0.421	0.113	THÌN VI dụ 2
+0.710	0.426	0.060	PHỤ MẢI
+0.166	0.412	0.105	Thiên Phô miễu
+0.710	0.414	0.082	Thai Dereg chd
+0.166	0.400	0.123	Liêm Trính rưng
+0.351	0.405	0.179	Người sinh nâm Canh
+0.708	0.403	0.086	Thin Long "
+0.351	0.389	0.264	Thích hợp làm công việc kế toán
+0.708	0.389	0.062	Kine Deme
+0.175	0.357	0.060	ẬT ÁCH
+0.298	0.355	0.041	MÃO
+0.706	0.358	0.068	PHEK DUC
+0.170	0.345	0.082	Vê chíak diệ.
+0.701	0.347	0.077	Talr Mr ash
+0.177	0.291	0.053	HIÊN D
+0.702	0.292	0.080	DIỀN TRẠCH
+0.177	0.280	0.074	* Quên he
+0.302	0.288	0.129	DÂN GIAO HỆN
+0.483	0.284	0.035	ЗІЛ
+0.532	0.283	0.086	BỰ NGHIỆP
+0.530	0.273	0.076	Te Vi dinh
+0.702	0.280	0.072	Thite Co Ma
+0.485	0.212	0.076	H. 102
+0.230	0.177	0.552	Cổ nhân tuy có thuyểt "Quyến Lộc tuẫn phùng, tải qua
+0.160	0.156	0.630	mi", nhưng lạt chắng nói Hóa Lộc và Hóe Quyền tu tập tán
+0.160	0.133	0.602	cung mà chỉ nói hội hợp Lộc Quyến ở tam phương tứ chính.
+0.159	0.106	0.232	KHÂM THIÊN GIẢM BÍ CÁP

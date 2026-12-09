@@ -1,0 +1,38 @@
+0.271	0.918	0.517	Durbi day xin tom tit cac j tuong co ban cia truing hop H6a
+0.216	0.897	0.346	L&e Inim sinh］ o cung huynh de nhu sau：
+0.271	0.873	0.517	（1） Y nghia co ban nhat cia cung huynh de trong menh ban la
+0.216	0.853	0.572	chi ve tinh hinh anh chi em. Trurde da noi, ham y cua Hoa Loc la co
+0.216	0.828	0.572	ki vong, da tinh; ap dung vio chch lusn doan Iuc thin, la chii vit
+0.216	0.807	0.572	nhiteu anh em, nhung ngay nay vi anh hurong cia quan nitfm han che
+0.216	0.787	0.572	sinh de, nen it thay hien tuong c6 nhfeu anh em, nhung nhat dinh co
+0.216	0.765	0.097	anh chi em.
+0.271	0.742	0.513	（2） Lic thio lusn ve cung Iuc than, Lay nhan vit dE giai thich，
+0.216	0.718	0.572	cach luin dodn Ja so sinh vi quy chifu ve cung menh, cho nin gip
+0.216	0.698	0.572	truong hop Hoa Loc xuit hien d cung huynh de （luc than）， tuy
+0.216	0.675	0.572	khing thay anh em c6 tfen hon menh tao （Hoa Loc khong nhat dinh
+0.216	0.653	0.483	lah co tien cia）， nhung co the doin La da tinh hon menh tao.
+0.271	0.630	0.517	（3） Cung huynh de con la cung vi dien trach cia cung tai
+0.216	0.608	0.572	bach; ndu liy cung tai bach Jam cina ra vio cta tfen bac, thi cung
+0.216	0.587	0.572	huynh de lh doi bifu cho s6 tfen dang co. H6a Loc c6 him nghia la
+0.219	0.565	0.506	'nhftur; lGc dang xem vi tfen cia, th chi vit co nhfeu tfen cia.
+0.271	0.542	0.517	（4） TSng hop ditu （2） vh （3）， thong thuing chd ve tinh cam
+0.216	0.520	0.491	gita menh tao vh anlv em kha tot, con co qua Jai ve tfen bac.
+0.275	0.498	0.513	（5） Hoa LAc d cung huynh de, bat lugn Ia dai vin di thuin
+0.216	0.475	0.572	hay di nghich, lic vin dln dai vin thur hal, truing hop tht nhit la
+0.216	0.453	0.572	do cung mfnh cla dai van tlfp nhin H6a L0c ［nam sinh］， truong
+0.216	0.430	0.569	hop thee hat la do cung phu the ctn dai van tiep nhan Hoa Lec Inam
+0.216	0.412	0.572	sinhl: ch hai dtu chi ve d& xay ra sir kifn tinh cam; dbng thoi vi H6a
+0.216	0.387	0.572	Loc d gita cung phu the va cung menh, nin gita hai nguoi se rit
+0.216	0.365	0.569	Iing man vi hank phic vui ve, tam trang xung dong mu6n ket hon，
+0.216	0.345	0.572	vi vay batluan Ja di thufn hay di nghich deu khitn cho ngubi nay de
+0.215	0.323	0.112	ket hon s6m.
+0.275	0.300	0.509	（6） Cung huynh de con Ia cung vi khi s6 cia cung tat ach, la
+0.216	0.278	0.572	chni ve the chat khong khoe manh nhur ve be ngoai （vi H6a Loc d "tha
+0.216	0.257	0.572	cing" se bi H6o Ki xurng pha）， nen nguy co mlc benh khong nho; con
+0.216	0.235	0.569	vi thc dung cia Hba Loc ma ding nhitu cach tri lifu （cung huynh de
+0.216	0.212	0.572	con la cung vi bieu hifn cia cung dien trach）， chi ve se thir nhieu
+0.216	0.190	0.572	cich:trj-lieu khac nhau （Dong y. Tay y. tham chi lieu phap kinh
+0.216	0.168	0.152	nghiem dangian）.
+0.275	0.147	0.513	（7） La cung vi bieu hifn cia cung dfen trach, la chi ve bat
+0.216	0.098	0.033	114
+0.491	0.102	0.294	TRUNG CHAU TU VI DAU SO -TO HOA PHAI

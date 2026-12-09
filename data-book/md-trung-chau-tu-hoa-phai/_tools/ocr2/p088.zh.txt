@@ -1,0 +1,37 @@
+0.308	0.919	0.387	huong rat Ion doi voi bin cung, tuy ban cung it nhieu thi hinh anb
+0.310	0.899	0.385	cia cic sao o doi cung cing inh xp len bin cung nhug vin khong
+0.308	0.877	0.259	the nao thay the hoan toin cho ban cung duos
+0.351	0.854	0.344	Theo quan diein cia Bhc phai （Ti Hoa phal）， mot mot cung vi
+0.308	0.833	0.387	trong minh ban deu co sir minh va chic trich khkc nhau, ching co
+0.308	0.811	0.387	tinh quan trong ngang vof cung menh, di la cung vo chinh dieu, nd
+0.308	0.790	0.133	cung co y nghia ton tal！
+0.351	0.768	0.341	Vay neu cung tai bach hay cung quan lfe khdng c6 chinhl
+0.308	0.749	0.385	tinh, thi se xust hifn hifn tuong gi? Gih thiet cung tit ach vo chinh
+0.308	0.726	0.387	difu, ti phas ludn gihi nhu the nho? Xin dimg quin, cung tit ach la
+0.308	0.705	0.385	“ngi cung , doi cung cia no lh cung phy mlu, lh "tha cung'， thufe
+0.308	0.685	0.387	thE che khac, khong the muon ckc sao cung phu mbu lam "dung"：
+0.308	0.662	0.387	cing khong duroe tinh chuytn liy oung vi tit ach （tie cung phic dic
+0.308	0.641	0.387	cia thien ban） cia cung tit Ach dE lip vio kholng tring: cing khong
+0.305	0.618	0.313	the cln ci chc sao o cung mfnh dE gili dodn mfnh bin.
+0.349	0.598	0.346	Trin thue se, cung vo chinh difu trong minh bin Tir Vi Diu
+0.308	0.576	0.387	S6 c6 ham y cuc ki quan trong, Mol mfe cung vo.chinh difu dfu da
+0.308	0.556	0.385	china rat nhifu thbng tin vE ckc hifn tuong cia sinh menh, khong cin
+0.308	0.534	0.156	vay muon sao de gisi thich
+0.349	0.510	0.341	Lai lly cung minh vo chinh diftu dE thuy et minh, cic ban cin
+0.308	0.492	0.385	biet cung v6 chinh difu khing chi c6 mbt loal, di lh cung minh vo
+0.308	0.468	0.385	chinh difu, cing c6 nfm logi ket cliu khic nhau, cho nen khi luan
+0.315	0.446	0.367	odn cung vo chinh ditu phai tinh din su ton tai cia cuc ngd han
+0.313	0.429	0.372	hong duoe bo qua. C6 thuyiht noi. nauth co minh wo ainh aituei
+0.308	0.402	0.385	khong co chi kitin, de bi anh habng ngubi khhc nhat la tir cha me val
+0.308	0.380	0.385	anh em. Kitin giai nay khdng dimg vimg, bof vi thong thuing ngubi
+0.308	0.359	0.385	toa menh khong c6 chinh tinh phin nhifu co quan he vGf cha me wal
+0.308	0.338	0.205	anh em khing duoc gSn pai cho lim/
+0.351	0.316	0.339	Tir Hoa phai mang 12 cung cia mfnh ban chis thinh hall
+0.310	0.293	0.379	nhom "ngi cung" va "tha cung"， nen khing co li do gi mugn chc sac
+0.310	0.274	0.377	khie the chE' nhap cung vo thinh ditu. Xin nise lai, che sao 6 "hh
+0.308	0.253	0.382	cung"phii so sinh va quy chiflu vE cbe sao 0 cunp minh, nttu muon
+0.308	0.227	0.385	“hinh phu" cia cic sao i "tha cung" de luin gibi cung minh thi
+0.305	0.207	0.387	khong co so sinh va quy chittu. Ngubi cung minh khing co chinh
+0.313	0.185	0.372	inh, lic binh thuing ho rat triim tinh, ving ving: Iic khong cfl
+0.313	0.167	0.374	hiet, nhat dinh ho khong boo gio Lim cho minh noi bst, nen thuong
+0.497	0.123	0.195	TRING CHAE TE N DiESO -T/HOA PHAI

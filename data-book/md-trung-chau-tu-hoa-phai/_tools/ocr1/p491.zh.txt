@@ -1,0 +1,37 @@
+0.212	0.920	0.572	plam sai Jam, nen thuong thuong se khien cho than huu cam thay
+0.212	0.897	0.297	vira giin vira dang tiec den cuc do！
+0.268	0.873	0.524	Liic luin doin menh ban, tuyet doi khong dugc chi chi y tir
+0.212	0.852	0.580	hoa, tu hoa, va phi hoa: vi cic sno khong bi ti hoa cing si phat huy
+0.212	0.830	0.580	cong dung cua ching. Nfu khong, se roi vao cuc doan, va luin dodn
+0.212	0.807	0.580	se sai lam. Trong menh ban, khong chi co tir hoa chu ve cho nhimg
+0.208	0.785	0.580	sur tinh mit thang bang, ma con co nhimg sur tinh xay ra rat 6n dinh，
+0.208	0.763	0.584	cho nin cic ban khong nin vi ching toi chi giai thich cic y tuong tir
+0.208	0.740	0.584	hoa, tur hoa, phi hoa mot cach rieng re ma cho rang tac dung cua cac
+0.212	0.717	0.208	sao la khong quan trong.
+0.268	0.697	0.524	Cung menh c6 Hoa Ki ［nam sinh］ lam vi du. ntu khong c6 tu
+0.208	0.675	0.584	hoa, do la chaip nhin tit ch, di rst bit cong, hay hoin canh kihde liet
+0.208	0.652	0.584	cling se sin nhin ma khong phin khang. Cung tu hoa lh cung cia
+0.208	0.632	0.584	hanh vi "tet khi"， caing co the noi la dong thai phan img. Vidu nhur
+0.208	0.608	0.584	ngubi co Liem Trinh tu H6a Ki va Thien Pha thi menh, bat luan
+0.212	0.587	0.580	Liem Trinh t hoa thE nio, rdt cude thi tinh cia sao Thien Phi van
+0.208	0.563	0.584	ton tai sur On dinh, huding ha ste manh cia Thien Pha Ion hon Liem
+0.212	0.542	0.580	Trinh rit nhitu. Csc ban khong durge vi Liem Trinh tu Hda Ki ma
+0.212	0.520	0.580	ngd nhin hole bo sot sur ton tol cia Thien Pha. C6 nhieu lGc hien
+0.212	0.495	0.580	tuong hay chin turong sur thurc se khong keo dal, cho nen luan dodn
+0.208	0.473	0.584	phi hoa, tu hoa co the mit di y nghia: vi du nhu cung phu the co Va
+0.208	0.450	0.584	Khiic doc toa （du co Hoa Quyin, Hoa Loc hay Hoa Khoa）， van kho
+0.212	0.428	0.580	thinh than, co mot s6 ngubi bdin nim muoi tubi mi vin co doc mot
+0.212	0.407	0.580	minh （do thieu dfeu kien thanh than hay ket hon, duong nhien can
+0.208	0.383	0.580	phai xem them cung phic dirc）. Vi dy nhu Va Khic d cung phu the，
+0.212	0.360	0.580	Iuc cung phu the tu Hoa Loc （hay tur Hoa Ki）， va phi xuat Hoa Ki
+0.208	0.338	0.584	（hay H6a Loc） nhap cung menh hoic cung ditn traich; trong truomg
+0.208	0.317	0.584	hop niy cong thire luan dodn se la: Vo ching khong cch nao sting
+0.208	0.293	0.584	voi nhau den bac diu, tuy cing ding, nhung cufc doi roi cing se
+0.208	0.272	0.584	sing don doc, thi ha tat phai lam chuyfn khong Can thiet ma luin
+0.212	0.248	0.580	"vo ching khong cich nio siing voi nhau dEn bac diu". NEu Va
+0.212	0.227	0.580	Khic o cung phu the khong phai doc toa, mi con co sao manh khac
+0.212	0.205	0.584	dong cung （vi du nhur “Va Khic, Thien Phim）， thi kha nang “vo
+0.212	0.185	0.580	chiong khong cach nao sing voi nhau den bac dau" cing c6 tha bitn
+0.212	0.160	0.580	thanh "co the co ban doi song chung din giar: vi Thien Phu du sirc
+0.212	0.142	0.401	manh dE chong loi tinh "co khde" cia Vi Khie！
+0.494	0.095	0.301	TRUNG CHAU TUYI DAU SO-T（HOA PHAI

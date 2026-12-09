@@ -1,0 +1,23 @@
+0.275	0.920	0.394	Cung phu thê phi Hóa Khoa nhập cung mệnh:
+0.271	0.898	0.517	Vợ chồng hai người đều có duyên với người khác giới, dễ có
+0.212	0.875	0.576	người thứ ba xen vào, tuy khó tránh có sóng gió, nhưng tình cảm của
+0.212	0.853	0.576	hai người không mất, vấn có thể sống với nhau đến đâu bạc. Về sự
+0.216	0.832	0.491	nghiệp, người phối ngẫu có thể xoay sở võn giúp mệnh tạo.
+0.275	0.787	0.428	Cung phu thê phi Hoa Khoa nhập cung huynh đệ:
+0.271	0.765	0.517	Người phối ngẫu đối xử hiên hòa với anh em bạn bè; công
+0.212	0.743	0.576	việc hoặc sự nghiệp của người phối ngẫu đều bình ổn, có kế hoạch rõ
+0.212	0.722	0.212	ràng vẽ sinh kể gia đinh.
+0.219	0.520	0.565	nghiệp có thế có thanh danh, nhưng làm gì cũng không mở rộng, chỉ
+0.219	0.497	0.565	bình ổn mà thối; hôn nhân của mệnh tạo để có người thứ ba xen vào,
+0.212	0.475	0.576	mà còn bị phát hiện rất nhanh. (Xin xem thêm mục liên quan trong
+0.212	0.450	0.093	chương 6)
+0.271	0.408	0.401	Cung phu thê phi Hóa Khoa nhập cung tử nữ:
+0.271	0.383	0.513	Người phối nghu dạy đỗ con cái rất sáng suốt, đúng cách,
+0.223	0.363	0.558	chiến cho chúng có không gian tự phát triển. Vợ chồng hai người
+0.223	0.342	0.558	rêu rất có duyên với người khác giới, sau kết hôn vẫn còn có người
+0.212	0.320	0.093	theo đuối.
+0.271	0.275	0.416	Cung phu thê phi Hóa Khoa nhập cung tải bạch:
+0.271	0.255	0.517	Người phối ngẫu xử lí tài vụ rất có kế hoạch, tính toán rõ
+0.227	0.232	0.550	àng, còn có thế trợ giúp mệnh tạo điêu chuyến vốn liếng, xử sự rã
+0.227	0.208	0.550	ó phong độ, hiên hòa, sáng suốt; vợ chồng tôn trọng nhau, hình
+0.216	0.185	0.238	tượng lúc nào cũng mới mè.C

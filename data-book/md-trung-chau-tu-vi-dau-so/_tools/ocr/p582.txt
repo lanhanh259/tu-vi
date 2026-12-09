@@ -1,0 +1,34 @@
+0.211	0.937	0.113	- Chú giải:
+0.214	0.916	0.637	Gặp ở cung điền trạch cũng đúng, chủ về gia đình hay
+0.138	0.894	0.370	chuyền dời chỗ ở, thay đổi nhà cửa.
+0.209	0.849	0.156	- Nguyên văn:
+0.216	0.828	0.170	57-B/
+0.216	0.805	0.324	Phá Quân nhất diệu tính nan minh.
+0.211	0.783	0.138	- Dịch nghĩa:
+0.214	0.761	0.312	Phá Quân tính không rõ ràng.
+0.211	0.738	0.113	- Chú giải:
+0.216	0.717	0.637	Đây là nói nữ mệnh, có tính khí bất thường, dễ thích mà cũng
+0.140	0.695	0.285	dễ giận, chợt yêu chọt ghét.
+0.211	0.650	0.156	- Nguyên văn:
+0.216	0.629	0.281	#*4 È*L,51E*
+0.216	0.605	0.458	Phá Hao Dương Linh quan lộc vị, đáo xử khất cầu.
+0.211	0.584	0.142	- Dịch nghĩa:
+0.214	0.562	0.639	Phá Quân, Đại Hao, Kinh Dương, Linh Tinh ở cung quan lộc,
+0.138	0.541	0.281	chủ về đi xứ khác kiếm ăn.
+0.211	0.517	0.117	- Chú giải:
+0.216	0.496	0.634	Đây là nói "Liêm Trinh, Phá Quân" ở Mão hoặc Dậu là cung
+0.140	0.472	0.099	quan lộc.
+0.209	0.427	0.159	- Nguyên văn:
+0.214	0.406	0.279	*#74,2ME#***
+0.214	0.384	0.400	Phá Quân Tí Ngọ, kiến sát kị cô đơn tàn tật.
+0.211	0.362	0.142	- Dịch nghĩa:
+0.211	0.339	0.639	Phá Quân ở hai cung Tí hoặc Ngọ, gặp các sao sát, ki, chủ về
+0.137	0.317	0.150	cô độc tàn tật.
+0.209	0.294	0.117	- Chú giải:
+0.207	0.273	0.639	Không nên gặp Liêm Trinh Hóa Kị; đã gặp thì không nên gặp
+0.135	0.251	0.171	thêm Thiên Mã.
+0.207	0.205	0.158	- Nguyên văn:
+0.214	0.185	0.347	*#**,FX*1*
+0.211	0.164	0.632	Phá Quân Thìn Tuất Sửu Mùi cung, Bính Mậu sinh nhân phai quý ứing.
+0.137	0.118	0.231	KHÁM THIÊN GIÁM BÍ CÁP
+0.795	0.116	0.043	385

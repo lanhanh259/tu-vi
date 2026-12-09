@@ -1,0 +1,37 @@
+0.138	0.937	0.715	Thien Ma hoi chieu, chu ve hi su va tai loc, hoac chuyen mimg ve
+0.136	0.914	0.717	chuyen doi. Neu co Pha Quan, That Sat, Vi Khuic, Kinh Duog, Da
+0.138	0.892	0.717	La hoi chieu, thi chu vE dieu tieng thi phi va pham phap,hoac bi
+0.136	0.871	0.719	nguoi ta ngam gay t6n hai, dan den pha tai, hoac su nghiep that bai.
+0.136	0.847	0.717	GAp them cac sao ac Hoa Tinh, Linh Tinh, Thien Hinh, Dia Khong.
+0.135	0.826	0.717	Dia Kiep, Dai Hao, Thien Hu, chi ve hinh khac,hoac tan tat. Co
+0.135	0.804	0.717	nhieu hung tinh ac sat den hoi hop, thi dE nay sinh y khong con
+0.136	0.781	0.717	muon song. Khong cat hoa va cac sao phu ta cat giai ciru, tham chi co
+0.133	0.758	0.236	the bi hoa ma tir vong
+0.209	0.713	0.185	（12） Thien Lurong
+0.205	0.669	0.491	-Thien Luong doc toa d hai cung Tihoac Ngo
+0.209	0.646	0.643	Thien Luong doc toa d hai cung Ti hoac Ngo, doi cung at la
+0.133	0.624	0.719	Thai Duong. Thien Luong ban than mang tinh chat co doc va hinh
+0.133	0.601	0.719	khac, can phai lay anh sang va nhiet cia Thai Durong de hoa giai; do
+0.133	0.578	0.719	do cupc doi cia nguoi Thien Luong thi menh d cung Ti se am ap
+0.133	0.556	0.626	hon cuGc doi cua nguoi Thien Lurong thu menh d cung Ngo.
+0.209	0.534	0.643	Noi 'co doc va hinh khac"， la chi tinh hinh thieu moi quan
+0.133	0.512	0.719	he vbi luc than, nhu: khong cd duyen vdi cha me, nang thi cha me
+0.133	0.489	0.719	mat som; it anh em, hoic anh em khong giip da lan nhau,nang
+0.133	0.467	0.721	thi tro mat nhau, trd thanh oan thi; ve tinh cam thi co song gio，
+0.131	0.445	0.721	trac tro, ning thi sinh li tir biet vbi ngudi phoi ngau; duyen con cai
+0.133	0.422	0.719	khong tot, hoac bi con cai lam lien luy. Tham chi ve phuong dien
+0.133	0.400	0.719	quan he giao t cing dE roi vao te xir su khong hoa hop, hoic bi
+0.133	0.377	0.167	ngudi chi trich.
+0.207	0.354	0.645	Thien Luong cing khong ua Hoa Loc hoicgup Loc Ton, vi
+0.133	0.332	0.719	vay khong nen kinh doanh lam an. Trong tinh huong Thai Duong，
+0.133	0.310	0.719	Thien Luong, LGc Ton, Van Xuong hoi hop, thanh cach cuc "Duong
+0.136	0.288	0.203	Luong Xuong Loc"，
+0.329	0.286	0.526	'，loi ve thi cir, thi thich hop theo nganh giao duc，
+0.135	0.265	0.175	tu phap, ke toan.
+0.209	0.241	0.643	Thien Luong ura co Ta Phu, Hiru Bat, Vin Xuong, Van Khic hoi
+0.136	0.220	0.717	hop. co the lam tang dja vi. Neu gap sat tinh, phain nhieu dE bi nbi xau，
+0.136	0.198	0.717	giem pha, d6 ki. Gap Hba Loc dong do hoic hoi chieu, thi de vi tien ma
+0.135	0.175	0.717	dan den tinh trang roi boi. May ma Thien Luong co tinh chat tieu tai
+0.136	0.153	0.571	giai khd,nen cudi cung cing "qua con mua toi lai sang".
+0.136	0.108	0.039	236
+0.468	0.110	0.384	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

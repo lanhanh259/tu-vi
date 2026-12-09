@@ -1,0 +1,35 @@
+0.303	0.919	0.392	nhimng nguoi tre tudi se nhu viy. di lh ngubi o tuoi trung nien cing
+0.303	0.899	0.392	kho cu tuyet su thoi thic minh liet cia tinh yeu va duc tinh. Doi din
+0.303	0.874	0.392	khi If tri troi len kifa sodt duoc hinih vi, thuing thuong da bi tdn
+0.305	0.854	0.390	thuong: cho nen cain thjn chon Iua dai tugng giso du, li bube thc
+0.303	0.833	0.262	nhat trong vifc bao dam hanh phic hin nhan
+0.344	0.811	0.351	• Neu chi vi difn mao xinh dep hay tudin ti ma lay nhau, thi
+0.303	0.790	0.392	co hoi vap ve trin con duing tinh la rat nhieu， "dan ong ma khong
+0.305	0.766	0.390	xitu xa thi phu na khong yeu, nfu ban ding lh ds yeu ho rol, wiy
+0.305	0.746	0.390	hau qud va ket cude thlt kho mh tubng tuyng. Dimg cho ring ben
+0.303	0.722	0.392	rat thodi mal, quan nifm sing cing rit thoing: va dimg cho rding ban
+0.303	0.702	0.392	hitihn ting tinh yfu cia minh thi co thf chmn hoa "ngubi ay . vichi cin
+0.303	0.682	0.392	1h ngvbi sding o tren doi, nhit dinh se chiu khong nbi chuyen bi
+0.305	0.658	0.390	ngubi yfu ngupc dal Lic moi giao du, nfiu ban chm thay nghi ngc，
+0.305	0.638	0.392	hose cho ring "ngubi ay' co khuyet difm nghiem trong ve nhin
+0.303	0.616	0.315	cich vh tam tinh, viy hay dut khoit cang s6m cing t6t
+0.344	0.594	0.354	• Lic that vong trong tinh yeu, tim hon dang troing trai, ban
+0.303	0.572	0.395	rit di bi ket xiu thia co dot nhfp. Trong Idic chua hodn todn hoi
+0.303	0.551	0.395	phuc, Lai dE cho mot tinh yeu khkc xong vio trai tim cia ban, tinh
+0.303	0.530	0.395	trang nay cing giing shur si dung mot loal thuade kich thich hay
+0.303	0.508	0.395	thude gifm dau nhu morphine... Hlu qud cia no c the lh khong
+0.303	0.487	0.395	nging thay doi tinh nhan hole dE ngubi xfiu Ipi dung: vi ngubi dang
+0.303	0.465	0.392	bi tn thuong tinh clm thuing thuing se khong phan bift duoc ai La
+0.305	0.443	0.390	thst tSm vh ai la "tinh hu g gi"1 Cho nin cin phai dol tm tri khoi
+0.305	0.423	0.390	phuc rSi moi xuat phht, d6 lh phuong phap hay nhat ding dE giai
+0.303	0.401	0.328	trir "Noi nguyen" cia Hba Tinh, Linh Tinh o cung phu thel
+0.344	0.357	0.333	6.3.40. T6i co gia dinh hanh phic vi con chi nin ngwit？
+0.344	0.315	0.354	Gia dinh cia ban thE nbo? Se c6 con chil? Co vin de wo sinh？
+0.305	0.295	0.392	Tinh cam giia ban vol con cli co than mit khing? Con chi co tinh
+0.305	0.273	0.392	ching doi hay ngoan ngoin? Se mang tifn vE cho cha me? Quan sat
+0.303	0.251	0.392	cung tir nir co the biet duoc tinh cach va xu hudng phat trien cia con
+0.305	0.229	0.390	cai, thfmn chi cing co the biet dups quan he the ding In rhau gitra
+0.303	0.207	0.392	ban voi con cai. Cha me co tinh khi nong nay, ca tinh qus khich, tim
+0.303	0.185	0.392	tinh mat thang bang, se inh huimg dtin su phit tritn nhin cich cia
+0.303	0.163	0.392	con cal; cha me gih doi xio tra khong the nuoi day con cai thinh
+0.669	0.113	0.023	779

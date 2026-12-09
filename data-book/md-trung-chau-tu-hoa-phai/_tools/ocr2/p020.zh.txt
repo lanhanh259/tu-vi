@@ -1,0 +1,37 @@
+0.308	0.919	0.385	tieng va chirc vi hay khing Di la don vi cing hay cing ti tu nhin，
+0.308	0.899	0.385	cing dfu Juin nhu viy. Ngohi ra, cung quan lfe con la thai dp dail
+0.308	0.877	0.385	voi cong vifc, su nghitp, do ds litn quan din Ninh tuyng ch rhin，
+0.308	0.855	0.385	Jay la vi mbi quan he gira "danh va "quyin" kivo tach roi. Cho nen
+0.308	0.835	0.367	cung quan lic dfc biet man chm d5i voi H6a Quytn va H6a Khoa，
+0.349	0.810	0.344	Cung quan lie com luin lh guwkal g, bih wi trong cas
+0.305	0.790	0.387	hanh huan, minh, tbi, quan mufn phiat trken, truce tien phai co vin tot
+0.308	0.769	0.385	mdi dhc tai lc, vi viy mbt ngubi c6 khi. s6i cao hay thip rit quan he
+0.305	0.749	0.251	voi vin the va su phat trifn titfp tyc sau nay.
+0.349	0.727	0.344	Noil dih cung no boc va cung huyrh at, dly cing lh mos
+0.308	0.705	0.385	dung phdr tap, cho nen tuytin "huynh nb' rat lh quan trong. Cung no
+0.305	0.685	0.387	boc lh cung vi ching sinh cang Lh cung 'hhht khi sinh nie cia cha
+0.308	0.663	0.385	me sinh ra ta, ding de phitm chi nhimng nguoi giao du co Ioi cho ta，
+0.305	0.645	0.387	nghin hep Ih chi mdi quon he trin dudi the ding Lln nhau vE loi ich
+0.308	0.621	0.179	vi lien can den tai ach cat hung
+0.346	0.599	0.349	Ham nghia cia no be la not, 6ng lh chi thi toi la to, t6i la chi
+0.308	0.577	0.385	thi ong la to. LGc ta lh chi, trong pham virho ai~w lh thur ki, tll xel
+0.305	0.557	0.387	rieng. v.v... mbl ngly dfu co qun hf rat mit thiet voi ta; trong
+0.305	0.535	0.387	pham vi lon thl "to" lh nhan vitn: thiy dfu c6 quan he voi ta bing
+0.308	0.512	0.367	nhin t5 tien bac, ho la nhang nguii phu Lm ra tien cho ta tieu xai.
+0.349	0.492	0.344	C nhh thi "to" lh nguoi lam thuf, ba vi, gia su, v.v... bdi wi
+0.308	0.470	0.385	mbi rgly deu co quan he voi ta bing nhin 15 tien bac. Neu ban La
+0.308	0.448	0.385	nhin vitn nghitp vu. luong. co bin rat it thim chi khing o6, cin phiil
+0.308	0.424	0.385	duo vio hoa hing, tien thudng cin phai tim khsch hang, bann sdin
+0.308	0.404	0.385	phsim vi khach hing va ban co quan he chi khbch trong vin de Ipil
+0.310	0.384	0.221	ich tien bac, nen deu thube cung nb boc.
+0.346	0.360	0.346	Hosc gih ben thuing xuyin ra vao thj truing o6 phifiu, bof wi
+0.308	0.340	0.385	xdy ra mbi quan he loi ich tien bec voi rat nhifu nguoi, cho nen ngoii
+0.308	0.318	0.385	cung thi bach, cin phai xem cung ni bic. Hofe Nic xay ra su co giao
+0.308	0.296	0.385	thong, hay Lam in l6 wtn, co the khing bi thuong, rhumng lai sin sinh
+0.308	0.274	0.385	quan he nifn bec wGi ching sinh: bi cubp Hic di tren duimg, tin that
+0.308	0.253	0.187	tien bac, cing xem o cung n6 boc.
+0.349	0.231	0.344	Cung n6 bie cin goi la cung vi "tuyet tinh'， lh cung vi msu
+0.308	0.210	0.385	chot de xemn tuoi tho. VE meah Ii pham H6a Kj nhip tuyEn "huynh
+0.308	0.187	0.385	no hirc la di vho tuytih phin chis ranh gibi cht hung, Kit qua cia
+0.305	0.167	0.385	viec co moi quan he woi tuyen ndy khing phil lh co the co viihn de）
+0.495	0.125	0.197	TRLNG CHU TE VI BAU SO -TO HOA PHLSI

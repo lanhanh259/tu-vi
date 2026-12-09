@@ -1,0 +1,32 @@
+0.349	0.919	0.151	Cung phu the co H6a Lic
+0.349	0.899	0.346	Rat mong uoc, theo dubi cufc sing hin nhin, se co hifn
+0.305	0.877	0.390	tuong yeu duong s6m hose kat hin soon. Minh to rit yeu thurong
+0.308	0.855	0.385	nguoi yeu holc nguoi phoi ngiu, nhung qua nhieu tinh g nong dam
+0.308	0.835	0.385	nen tinh cam trong hin nhin kho mnh chuyin nhat, bat ke lh chil
+0.308	0.811	0.387	dong hay bi ding. cing co kha ning xay ra hifn tuong co hai nguoi
+0.308	0.791	0.387	rinh, mot cong khai va mit gisu ditim, co the ndi lh da tinh ma chude
+0.305	0.768	0.051	Liy hoa！
+0.349	0.727	0.177	Cung phic dirc c6 Thien Ditg
+0.349	0.704	0.346	NG menh cung phic dic co Thien Ditu la nguoi rat giau cam
+0.308	0.684	0.387	rinh, trudc khi kit hon, khit vong c6 mdt tinh yeu dep nhu mong so：
+0.308	0.660	0.387	sau khi kat hon se dung tim dF chm thu tinh yeu cia chong: trir phi
+0.308	0.640	0.387	bi doi dhi crc ki bat cong hole bat hop E, nfu khong. du chong chi|
+0.305	0.620	0.321	hoi diu ding in cfn，. ho clng se mo ling ra df din nhin！
+0.349	0.576	0.274	6.3.27. Ai lam cho tiah ytu tre ate aoag bong：
+0.349	0.532	0.346	Ai la nguoi co the git trai tim cua nguos yeu va lam cho tinh
+0.308	0.510	0.385	yeu cin hai nguti tro nen ndng bing? Khi tinh yiu bude vho gial
+0.308	0.488	0.382	dogn chulin bi cong khai cing lh lGc phii chon Iura cling thing, Iar
+0.308	0.466	0.382	dSu titn in com o nha ban pii Lip truong cia nguos nha ban gal
+0.308	0.443	0.385	holn todn doi Ihp voi ching trai, Nic nhin nhoc phu tuong lai noll
+0.308	0.423	0.385	chuyin gibng nhur mudn giy gi, ching trai hoi suy nghi, nhumg roi
+0.308	0.399	0.387	ching trai cing chifu theo y cia nguabi yfu. Bu5i hom t6i d6, ching
+0.308	0.377	0.385	trai chitim cim tinh toin bo nguii nha cua ban ghi, cang chiem dupc
+0.308	0.355	0.385	long giai nhin. Chang trai d6 c6 cung mfnh lh Thien Tubng toa thi.
+0.308	0.333	0.387	Thien Tudng viin lh ngubi rat thianh thuc, nhung Thien Tudng biet|
+0.308	0.308	0.387	thuc t mi con ling man, lubn biet cich kem soat trai tim cia ngudi
+0.308	0.288	0.385	yeu ding lic. Ngodi tnuing hop Thitn Tuing ipa thi cung menh，
+0.308	0.266	0.387	con co menh cich nio c6 the kifim sodt trbi tim cia nguii yiu ding
+0.349	0.222	0.344	Nam ni trong vuong qu6e tirh yeu nhat dinh deu lh cing
+0.308	0.202	0.385	chia va hoing ti, mbi moe vi cing chia deu lh mi nhin Tay Thi cia
+0.308	0.180	0.387	hoang tir, vh mbi mot vi hoang ti dfu se rat ni lurc hoan thinh vai
+0.495	0.136	0.197	TRLNG CHAD TE WIDAL SO-TO HOA PHLAI

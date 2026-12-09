@@ -1,0 +1,19 @@
+0.207	0.939	0.122	PHU LUC
+0.207	0.895	0.589	PHUONG PHAP TINH TIEU HAN CHO TRE CON
+0.207	0.846	0.648	Nhu da biet, cach tinh tuoi de khoi dai han la can cir vaongi
+0.131	0.824	0.724	hanh cuc so, toi thieu la thiy nhi cuc, hai tuoi moi vao van, toi da la
+0.131	0.801	0.724	hoa luc cuc, phai sau tudi moi vao van. Vi vay tir ldc sinh ra cho den
+0.131	0.778	0.726	khi vao van co mot khoang trong. ching ta phai lay phurong phap
+0.131	0.756	0.724	tinh tieu han cho tre con de bo sung. Tieu han cua tre con t6ng cong
+0.131	0.733	0.725	c6 6 cung. nhumg khi img dung thi can ci vao tuoi khdi dai han de
+0.129	0.711	0.725	lam chuan, vi du 3 tuoi khoi van thi chi di ba cung. Cac cung tieu han
+0.131	0.689	0.093	nhu sau：
+0.205	0.665	0.651	Mot tuoi o cung menh; hai tuoi d cung tai bach; ba tuai d
+0.131	0.642	0.723	cung tat ach; bon tuoi d cung phu the; nam tuoi d cung phic dirc;sau
+0.131	0.619	0.240	tubi d cung su nghiep.
+0.207	0.596	0.649	Lic xem tieu han cho tre con chi xem "tam phuong tir chinh”
+0.131	0.573	0.725	cia ban cung. khong bay bo them 11 cung con lai. Noi cach khac, chi
+0.129	0.549	0.727	luan doan cung menh （hirc ban cung）， khong luan doan kem luc than
+0.131	0.528	0.725	va hoan canh chung quanh. Day la cho gidi han cia phurong phap
+0.133	0.504	0.263	tinh tieu han cho tre con.
+0.479	0.117	0.378	TRUNG CHAU TU VI BAU SO -TAM HOP PHAI

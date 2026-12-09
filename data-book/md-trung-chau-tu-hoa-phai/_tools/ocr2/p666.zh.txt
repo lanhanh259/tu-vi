@@ -1,0 +1,35 @@
+0.308	0.919	0.390	nguoi cha cia ho, de khich ie va lam cho ho am long thjm chi co
+0.308	0.899	0.387	giup ho vao nhing thoi difm quan trong: ho yeu nhung hay suy
+0.308	0.879	0.387	nghi lung tung, Iai thieu luc ning Iuc hanh aing, nhat dinh se bi tinh
+0.308	0.857	0.382	yeu nong nhiet cia ban lam cim ding ma roi vao tinh yeu sau dam.
+0.349	0.813	0.231	Cung phu the cia nguoi iy c6 Thai Am
+0.346	0.791	0.349	Ho thich "mdt nica kis la nguii con gai dep nha nghio, van
+0.308	0.769	0.387	nha, Iing Ie, doi voi mol chuytn duing nhu khong co chi kien
+0.308	0.749	0.387	manh, tham chi thinh tholing se Lim ning voi ho. Con truring hop
+0.308	0.726	0.387	Thien Ding ding cung wi Thai Am o cuns phu the thi ngubi con
+0.308	0.704	0.387	ghi phai mieng mom Lanh Io mot chut, rat biet nol chuyin, lai dju
+0.308	0.684	0.387	ding, to ra quan tam ch&m s6c ho. Thai Am lh mde 'tai tinh" （sao tien
+0.308	0.662	0.385	tai）， nen ho hi vong "mot nia kta co quan niem thuc dung ve tien
+0.308	0.638	0.385	bac, khdng the giap ho kifim ten thi chi it cing gidp ho qudn li ten，
+0.308	0.618	0.385	con lo lieu viec nha cho sich se, dep de, ngin nip. Neu ban yeu thid
+0.308	0.596	0.387	mliu din ong cung phu the co Thii Am, thi phii gid ngoan ngoin
+0.308	0.574	0.387	ban con phii bifu hifn nhinh Ih ngubi vo hifn me tot; con su thuc
+0.308	0.551	0.267	the nbo thi phal doi lira dupec anh ta roi hay nol！
+0.349	0.508	0.254	Cung phu the cia nguoi ay co Thien Tuing：
+0.346	0.487	0.349	Ho thich “mft nira kis Ih ngubi con gii xinh dep, tinh tinh
+0.308	0.463	0.385	khong sdic ben, xir su tot vot nhau, o trong nhh phai giding nhur mot
+0.308	0.441	0.385	nguoi me tot, mieng Iuon mim cuis. Co dieu, cung phu the co Thien
+0.308	0.421	0.385	Tuong thi cung mfnh thuing Iah Thit Sit, nin "mgt nira kiar phai
+0.308	0.399	0.385	xem ho la trung tim tuyit d5i, tiy theo ho vul hiay gin ma "mda”.
+0.305	0.379	0.374	Ntu ban dang yeu m.Ju ngubi niy. thi phli chofin bi tam li cho sot
+0.349	0.333	0.226	Cung phu the cia ngudi ay c6 Cu Mom：
+0.349	0.311	0.344	-Mot niea kia' cia ho phai la ngubi chit phbc nhung oo ning
+0.308	0.288	0.385	huc, co the khong xinh dep, nhumg phai gioi giang va thong minh，
+0.308	0.268	0.385	day la nhing thit khing nin B ra ngoll, di di stc dE lam moi vifc
+0.308	0.247	0.385	on thoa dep de Nieu ben thich miu din ong cung phu the c6 Cu
+0.305	0.226	0.387	Mon, chi can noi it mni mim croi nhieu, thinh thoang he 16 chit tai
+0.305	0.205	0.387	nang trong vifc quin li tifn bpc trong nhi hay ning Iuc trong cing
+0.305	0.184	0.387	vife chuyin mnon, se cang thu hit su chi y aia ho. C6 mgt dieu can
+0.305	0.162	0.387	Iunu g la, gia thitt cung phu the cis ho la Thitn BSng dong cung voi
+0.308	0.114	0.021	666
+0.492	0.120	0.197	TRLNG CHAE TO W DAU SO-TO HOA PHAI

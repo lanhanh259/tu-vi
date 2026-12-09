@@ -1,0 +1,35 @@
+0.305	0.919	0.387	thuing hay tieu pha phung phi, huing thu phi hoa, hoi chuing hu
+0.303	0.899	0.390	vinh. Thai Duong khing nen thi nir menh, la sao doat quyin chong，
+0.305	0.877	0.390	cin phai lao lurc nhieu, co chi nam nhi, cung tam hop neu gap Thail
+0.305	0.855	0.390	Am se de bi phitn phi ve tinh cim. Bin thin Thai Duong da col
+0.308	0.788	0.385	cich cuc xiu, nhung sq nhat la ngubi sinh vio ban dem, la y tugng
+0.305	0.768	0.387	cufe doi phit trifin khing thufn lot. ph.iin In dfu bon ba viat vi, vin
+0.305	0.746	0.392	Iic tre khong tot, Lam vife thubng co tim Ii Nic dsu sieng ning vE sau
+0.305	0.722	0.390	Iuoi biting co tip qudn Lam vifc vao ban dimn, lao taim nhieu, khd
+0.305	0.702	0.390	trong tinh cim, tinh cim thuing thing li tri, khdng nho cay luc than，
+0.305	0.680	0.159	phin nhifu tu luc canh sinh
+0.346	0.657	0.349	Thai Duong co thin huong o phuong difn chinh tri, hofc
+0.305	0.636	0.390	cong ic phit trifn su nghitp vin gibo, lh mot sao ding thai, cing la
+0.349	0.591	0.346	Thai Duong Hoa Lie nhip cung mfnh, cung tai bach, cung
+0.308	0.572	0.321	guan lfe deu chia vE co thue quyin, lh mfnh cich ong cha
+0.346	0.549	0.351	Thai Duong Hoa LAc nhip cung huynh de. cung no boc, cung
+0.305	0.527	0.392	tie nai, hay cung difn trach, cing co the Lim ong chi, nhung khong
+0.305	0.505	0.259	co thuc quyen, phin nihueu la hop tic c6 ding.
+0.346	0.483	0.349	Thai Duong Hoa Loc nhdp cung phu mdu, lh lam in vel
+0.305	0.460	0.390	Phuong dien van thu, nthumg chd quyin khong Phai cia ban than
+0.305	0.441	0.333	tirc lh Lam gidm d6e nhung khing phai lh phu trich thit su.
+0.346	0.419	0.349	Thai Duong Hoa Lic nhip cung sft sch, lh cung duy nhat
+0.305	0.397	0.315	khong c6 mang Lam ong chi, nin Lam vifc huing luong.
+0.346	0.377	0.349	NEu Lam thue, Iic Thii Duong Hba Le nhip cung menh，
+0.305	0.350	0.390	cung thien di, cung quan lfx, hay cung tai bach, ih co mang Lam chi
+0.305	0.332	0.149	quin nim git thucquyin.
+0.346	0.310	0.349	Lic Thai Duong Hoa Quyin, o nam minh la chi ve sing lip
+0.305	0.288	0.390	co nghitp, o cung quan lfc tht se lam chi quin. Nhgp cung tie ni.
+0.305	0.268	0.267	cung ditn trach, la y tuyng sing lip co nghitp.
+0.346	0.244	0.349	Thai Duong Hoa Quyin, nam minh khong dupc nhap cung
+0.305	0.224	0.390	phu the, nie menh khong nen nhilp cung menih, i g tupng: phai niz
+0.305	0.202	0.390	qua gibi giang, thich tranh quyen, nhieu vat va, hon nhin khong mi
+0.305	0.182	0.031	man.
+0.346	0.160	0.349	Thai Duong H6a Quyin khong nen nhip cung phu miu cia
+0.305	0.116	0.077	THIEN CO LLIEN
+0.669	0.109	0.021	S3

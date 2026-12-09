@@ -1,0 +1,32 @@
+0.308	0.919	0.382	1.8. KHẢI NIỆM LẬP THẢI CỰC VÀ CUNG CHỨC HOÁN VỊ|
+0.349	0.875	0.346	Trong Từ Hóa phái, tùy theo chủ đẽ muốn hỏi mà chúng ta
+0.308	0.852	0.387	chọn một cung chức làm bản vị đảy gọi là lập thái cực. Cung lập thái
+0.308	0.832	0.387	cực sẽ được tính là cung "1", các cung còn lại sẽ theo đó mà hoán vị
+0.308	0.810	0.308	theo thứ tự để cung cấp thông tin cho chủ để đang tìm.
+0.349	0.790	0.346	Thông thường trong trạng thái cung chức hoán vị điều rất dễ
+0.308	0.769	0.387	hỗn loạn là lằm sao phân biệt chủ thế và khách thế. Vi dụ, cung điên
+0.308	0.746	0.387	trạch là cung vị huynh đệ lúc cung quan lộc lập thái cực: Lúc này
+0.308	0.724	0.387	cung quan lộc là chủ thế (lập thái cực), cung vị huynh đệ là khách
+0.308	0.702	0.387	thế, vi vậy phải nói sự nghiệp của mệnh tạo như thế nào khi có quan
+0.308	0.680	0.385	hệ với anh em, đồng sự; mà không thể nói sự nghiệp của anh em.
+0.308	0.660	0.195	đồng sự của mệnh táo như thể nào.
+0.349	0.618	0.177	1.8.1. Cung mệnh lập thái cực
+0.346	0.576	0.082	- Cung mệnh:
+0.349	0.552	0.346	Dùng đễ xem tính tinh, cử chỉ, hình tượng bề ngoài của mệnh
+0.308	0.530	0.262	tạo; mệnh cách cao hay thấp: vận thế tiên thiên.
+0.346	0.510	0.349	- Cung vị huynh đệ của cung mệnh lập thái cục là cung
+0.308	0.488	0.059	huynh đệ:
+0.349	0.466	0.346	Xem cá tính và hành vi của anh em và của mẹ, cách cục của
+0.305	0.444	0.115	họ cao thấp thế nào.
+0.346	0.423	0.346	- Cung vị phu thẻ của cung mệnh lập thái cực là cung phu
+0.305	0.402	0.026	thẻ:
+0.349	0.379	0.344	Xem người phối ngàu đõi với mệnh tạo tốt xấu thế nào; người
+0.308	0.357	0.200	phối ngẫu có cách cục cao hay thấp.
+0.349	0.335	0.321	- Cung vị từ nữ của cung mệnh lập thái cục là cung tử nữ:
+0.349	0.313	0.344	Dùng để xem cá tính, hành vi của con cải và quan hệ đôi đãi
+0.308	0.293	0.369	giữa mệnh tạo với con cái; tinh hình tiêu xải tiên bạc của mệnh tạo.
+0.346	0.269	0.346	- Cung vị tài bạch của cung mệnh lập thái cực là cung tài
+0.308	0.251	0.031	bach:
+0.346	0.226	0.346	Xem tinh trạng tiền bạc, năng lực tải chính của mệnh tạo có
+0.308	0.204	0.385	cách cục cao thấp thế nảo; xem khuynh hướng nghề nghiệp thích
+0.308	0.182	0.026	hợp.

@@ -1,0 +1,34 @@
+0.308	0.918	0.385	tân suất rất cao, tinh cảm cũng sẽ thuận lợi (nhất là đàn ông) hơn
+0.305	0.896	0.387	người bình thường. Có điêu, yêu nhau là một chuyện, sống với nhau
+0.308	0.874	0.385	là một chuyện khác; họ thường vì quả lạc quan mà dẫn đến thất bại.
+0.305	0.854	0.382	làm "một nửa kia" của họ phải đùng sau nhắc nhỏ họ phải cần thận.
+0.349	0.811	0.259	Cung mệnh hoặc cung thiên di có Thiên Phủ:
+0.346	0.788	0.346	Thiên Phù đường như có khoảng cách rất xa với "đào hoa".
+0.305	0.766	0.387	họ có cá tính ôn hòa đôn hậu, hướng nội, bảo thủ; bình thường chủ
+0.310	0.744	0.377	trương "im lặng là vàng", ngay cả khi gặp phải đổi tượng yêu thịch
+0.308	0.724	0.077	cùng không :
+0.385	0.726	0.303	dễ gì mở miệng. Trong ẫn tượng của người ta, họ
+0.308	0.702	0.382	thường không được chủ ý, nhưng nhò tỉnh tỉnh đồn hậu thiện lương.
+0.308	0.684	0.385	chân thành, có thế trông cây, nên dù có rất nhiêu người theo đuổi
+0.308	0.660	0.385	nhưng thả chọn mẫu người nảy làm bến căng dừng chân, nhãt là lúc
+0.308	0.638	0.385	đối mặt với hôn nhân, đàn ông thả chọn một người vợ hiên mẹ tốt.
+0.308	0.618	0.387	phụ nữ thả chọn một chỗ có thể nương tựa lâu dài. Nhưng bạn đùng
+0.305	0.594	0.387	yên tâm quả sớm, cần biết rằng, tính không chuyên nhất trong tỉnh
+0.305	0.574	0.390	yêu đêu là vì được quá nhiều người khác giới chú ý mà ra, và người
+0.308	0.551	0.323	có cích suy nghĩ kể trên không phải chỉ có một mình bạn!
+0.346	0.508	0.246	Cung mệnh có Vân Xương hoặc Vin Khúc
+0.346	0.487	0.346	Đây là cách cục đào hoa nam nữ điễn hình, họ không nhất
+0.308	0.463	0.385	định là bụng đây thi thư hay có điều gì đó tuyệt vòi, nhưng chủ ý
+0.305	0.441	0.387	quỳ quải thì có thể là không it. Tôm lại, miệng mỗm lanh lợi, rất biết
+0.305	0.419	0.387	nói chuyện, phản ứng mau lẹ, quan trọng hơn cả là có diện mạo tuấn
+0.308	0.399	0.385	tủ, khéo chấm chút bề ngoài... đó là những điều kiện có thế hấp dẫn
+0.308	0.375	0.385	rất nghiêu người, đương nhiên duyên đào hoa nam nữ sẽ khá tốt.
+0.305	0.355	0.387	Nhưng một người mà ai thấy cũng yêu, thì "một nửa kia" đúng là rất
+0.308	0.332	0.387	khó yên tâm; nhưng nghĩ lại, "mình" có thể chiếm được tinh cảm của
+0.305	0.310	0.251	họ, tuy hơi lo nhưng cũng cảm thây vẻ vang?
+0.346	0.269	0.192	6.3.23. Bạn là đào hoa giáo chú?
+0.346	0.226	0.349	Bạn có phải là đào hoa giáo chủ không? Hễ thấy là yêu? Đào
+0.305	0.204	0.387	hoa đại biểu cho sức quyến rũ trong quan hệ giao tế và hoạnh tài.
+0.305	0.182	0.390	Nếu trong hành hạn, bạn nằm bắt kịp thời sự thu hút của đào hoa, để
+0.308	0.160	0.387	duyên hôn nhân thành tựu, thì cũng đảng đề trông đọi?! Các trường
+0.667	0.109	0.023	725|

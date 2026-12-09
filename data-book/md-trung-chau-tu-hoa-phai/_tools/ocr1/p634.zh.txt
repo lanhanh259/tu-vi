@@ -1,0 +1,10 @@
+0.271	0.920	0.520	（5） Cung ty hoa Loc, phai xem no chuyen phi H6a Ki roi vao
+0.208	0.897	0.580	cung nao, va xung cung nao? Tic la tu Hoa Lac chuyiin phi Hoa Ki
+0.208	0.875	0.580	xung cung nio thi cung d6 rat hung. Cing mot li, cung tu Hoa Ki
+0.208	0.853	0.584	phai xem no chuyen phi Hoa Loc roi vao cung nio, va xung cung
+0.208	0.832	0.584	nho? Phsai bit nguyen nhan tur Hoa Ki ma dinh cat hung. Neu hai
+0.208	0.808	0.584	cung d6i nhau, lic hai cung fiu co tu hoa, la bieu thi khong c6 sur co
+0.212	0.787	0.580	gi. khong can phai lo. Vi dy, cung phu the tu Hoa Ki ma doi cung la
+0.212	0.765	0.576	cung quan Ioc tu Hon Loc, thi khing luan la "Lic Ki giao chien"，
+0.216	0.743	0.390	hoie"Song Ki"， day la vo chiong yen on, vi sur.
+0.212	0.320	0.346	nhieu, hoic vo chong hay cai va ma thoi.

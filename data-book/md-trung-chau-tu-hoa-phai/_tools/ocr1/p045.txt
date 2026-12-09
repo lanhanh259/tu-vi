@@ -1,0 +1,25 @@
+0.219	0.918	0.387	cục, can cung can mệnh là Canh Tuất, Tân Họi.
+0.219	0.767	0.090	của mình.
+0.271	0.743	0.383	- Khá chuộng hư vinh, nhưng rất thực dụng.
+0.275	0.702	0.361	2.2.2. Cung mệnh của người thổ ngữ cục
+0.282	0.657	0.171	(1) Bích thượng thế:
+0.283	0.635	0.498	Thổ ngũ cục ở cung Tỉ và cung Sữu là Bích thượng thổ ngữ
+0.219	0.612	0.349	cục, can cung mệnh là Canh Tỉ, Tân Sữu.
+0.275	0.590	0.249	Ý tượng của Bích thượng thế:
+0.275	0.570	0.509	- Là người có ranh giới trong ngoài rõ ràng, hay che chủ cho
+0.219	0.548	0.164	"người của minh".
+0.271	0.523	0.520	- Không thích bộc lộ bản thân, âm thăm hành, sự, có thế cấn
+0.223	0.503	0.561	chận thủ phận, không tranh công, không mang lỗi lâm đổ thừa cho
+0.223	0.482	0.524	người khác, người ngoài rất khó hiếu được cách suy nghĩ của họ.
+0.275	0.458	0.513	- Cân phải dựa vào cái gì đó mới có thể đúng vũng dựa vào
+0.219	0.438	0.569	vật mạnh thì mạnh theo; nếu dựa vào vật yếu tuy tận trung với chức
+0.216	0.415	0.301	vị của mình nhưng cũng là thế yếu!
+0.271	0.370	0.167	(2) Thành đầu thổ:
+0.216	0.337	0.569	Cục can túng m cúc lở cuậu Dản, kả Cưng Mào Là Thành đầu thố ngái
+0.275	0.303	0.234	Ý tượng của Thành đầu thố:
+0.279	0.283	0.502	- Là người có tính nguyên tắc, cá tính cô độc, cao ngạo, không
+0.216	0.260	0.093	hợp quản.
+0.216	0.175	0.569	hoặc sẽ là người cô độc và tự đánh giá cao về minh một cách ảo
+0.216	0.152	0.063	tường.
+0.216	0.102	0.022	46
+0.487	0.108	0.297	TRUNG CHÂU TỬ VỊ ĐẦU SỐ - TỨ HÓA PHẢI

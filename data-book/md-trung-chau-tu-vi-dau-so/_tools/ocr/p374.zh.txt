@@ -1,0 +1,36 @@
+0.125	0.936	0.723	chuyen khong cach nao giai quyet van de, dan den tien thoai thieu
+0.125	0.915	0.386	chimg muc, nhieu lo nghi wu phien.
+0.205	0.890	0.646	Neu Thien Co co Kinh Duong. Da La hoi chieu, thi chu vE ty
+0.127	0.868	0.724	tim buon phien, khong co chuyen thi tu tim cho ra chuyen, dan den
+0.125	0.849	0.281	su6t ngay ban ron bon ba.
+0.207	0.823	0.648	Neu Thien Co co Hoa Tinh, Linh Tinh, Dia Khong. Dia Kiep，
+0.125	0.801	0.728	Thien Hinh, Dai Hao hoi chieu, thi chu ve khong co huromg thy tinh
+0.127	0.778	0.726	thain, subt ngay bon ba ban ron, tam buon phitn, than khong duac
+0.127	0.757	0.099	yen tinh.
+0.207	0.732	0.648	NEu Thien Co co cat tinh hoi chieu hoacdong do, thi chi ve
+0.125	0.709	0.729	lao tam ma than nhan, nhumg tinh trang lao tam cing khong den noi
+0.127	0.687	0.729	khong giai quyet duoc da dan den nhimng tinh huong boi roi kho xir
+0.127	0.663	0.728	mot cach va vi. Nhumg menh tao la nguoi theo duoi suy huromg thy
+0.127	0.640	0.730	tinh thain, hoac de giet thoi gian, nen ua hoc nhieu thir nhumg lai
+0.127	0.618	0.230	khong thich dao sau.
+0.205	0.594	0.654	"Thien Co, Cu Mon" dong do, chi ve sbic noi, khong thiet
+0.127	0.570	0.731	thuc, da nghi, gioi bien luan, nhanh tri, thao vat, nhung thich phien
+0.127	0.547	0.731	phirc, thi phi. Neu hoi sao cat thi nhieu lo toan nghi ngoi nhumg than
+0.129	0.525	0.472	nhan; hoi cac sao sat, ki moi lao tam lao luc.
+0.207	0.503	0.651	"Thien Co, Thai Am" dong do, chi vE than tam vat va, bieu
+0.127	0.478	0.733	hien be ngoai la mot nguoi thich nao nhiet, nhumg thuc ra noi tam lai
+0.129	0.454	0.735	ua thanh tinh. Hon nira, lic co Van Xurong. Vin Khiic turong h6i，
+0.129	0.431	0.663	hoic gap Hong Loan, Thien Hi, menh tao at se thich van nghe.
+0.207	0.409	0.653	"'Thien Co, Thien Luong" dong do, du gip sat tinh van chi
+0.129	0.384	0.733	vE co the nhan nha theo dudi su huomg thu tinh thain trong tinh trang
+0.129	0.361	0.733	ban ron. Nhumg neu Thien Co Hba Ki, thi co khuynh huong bi quan
+0.129	0.339	0.735	tieu cuc, hoac tam tur hay than trbi trach dat, dE mui long, thurong
+0.129	0.312	0.333	cam canh ngo cia nguoi khac.
+0.209	0.266	0.179	（3） Thai Duong
+0.209	0.243	0.656	Thai Duong khong lic nao ngimg di dong tren bau troi, do
+0.129	0.219	0.736	do liic thu cung phic dirc, chi va bon ba, ban ron khong ngimg nghi，
+0.129	0.194	0.518	nhumg than vat va nhumg chua chac da lao tam.
+0.211	0.173	0.654	Neu co sao phu, ta cat hoi hop, hoic dugc"bach quan trieu
+0.129	0.145	0.070	cing"
+0.186	0.148	0.617	"， thi chi ve thanh tyru su nghiep trong su ban ron, vat va.
+0.211	0.126	0.654	Neu gap tir sat tinh, Dia Khong, Dia Kiep hoi chifu, thi chi

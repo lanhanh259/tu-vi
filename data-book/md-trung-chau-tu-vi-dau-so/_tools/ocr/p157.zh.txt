@@ -1,0 +1,36 @@
+0.209	0.936	0.501	Cu Mon ua kim moc, Thin Tuat la thurong hung，
+0.209	0.914	0.577	Thien Tuomg nhieu cung mieu, chi ngai Mao Dau cung.
+0.209	0.892	0.571	Thien Luong cing nhieu mieu, Ti Than Hgi cung ham.
+0.207	0.869	0.448	That Sat ngai Ti Hoi, con lai deu cat rurong.
+0.209	0.847	0.446	Pha Quan ki Mao Dau, rat ua Ti Ngo cung.
+0.207	0.824	0.497	Xuong Khic wa kim cuc,ham & cung hoa viem.
+0.207	0.802	0.454	Hoa Linh nen & hoa, gip thuy cuc tai wong.
+0.207	0.778	0.532	Kinh Duong ua Tur Mo, tu trong khi khong duong.
+0.207	0.756	0.472	Da La cing nen Mo, tir manh thi khong lanh.
+0.205	0.734	0.493	Hoa Loc ki tir trong, wa d cung Dan hoac Than.
+0.207	0.711	0.462	Hba Quyen nen Siru Tuat, chi ki tir sat cung.
+0.205	0.689	0.538	H6a Khoa wa Than Stru, Kiep Khong dai bat tuong.
+0.205	0.666	0.437	Hoa Ki ua Ti Siru, hoa cuc them tai uong.
+0.205	0.643	0.489	Hinh Dieu nen thuy hoa, Stru Mui la Mo cung.
+0.207	0.621	0.483	Loan ua Siru Tuat Hoi, lai wa d phuong Dong.
+0.207	0.597	0.450	Cac sao biet ua ki, luan doan se tinh turong.
+0.131	0.541	0.452	3.3. TINH CHAT CAC SAO 0 12 CUNG
+0.207	0.496	0.326	3.3.1. Cung menh va cung than
+0.207	0.472	0.647	Trong Dau So, ding cung menh de luan doin menh cach cua
+0.131	0.449	0.723	nguoi do cao hay thap, no chu ve thurc chat cua van the. Neu cung
+0.131	0.427	0.723	menh trong tinh ban hien thi cach cuc cao, thi kho gip dai han va luru
+0.131	0.404	0.723	nien qua xau. Trai lai, neu cung menh trong tinh ban hien thi cach
+0.131	0.382	0.725	cuc thap, thi se kho gap dai han va luru nien qua tot, bat qua chi
+0.133	0.360	0.721	thuan lqi nhat thori ma thoi. Do do co the thaiy su quan trong cia
+0.133	0.338	0.123	cung menh.
+0.207	0.314	0.647	Cung menh tat nhien doi nhau voi cung thien di, va tuong
+0.133	0.291	0.721	hoi voi cung su nghiep va cung tai bach d tam phurong. Cing chinh
+0.131	0.269	0.723	la noi, ching co the anh hurong den thurc chat cia van trinh, nhimg
+0.131	0.246	0.725	tao ngo nhur xuat ngoai, va moi guan he voi ngudi ngoai qudc hoac
+0.133	0.223	0.721	ngvoi d noi khac; va cac yeu t6 nhu su nghiep phat trien co thuan
+0.131	0.201	0.634	Loi, toai y hay khong, tai phi co dugc nhu j hay khong, v.v..
+0.209	0.179	0.645	Do do, cung menh trong tinh ban Dau S6 la then chot chi yeu
+0.133	0.156	0.721	de luan doan. Xem xet t6 hop cac sao cia cung menh, hau nhu da co
+0.135	0.134	0.522	the dinh dugc dai khai van the cua mot doi nguoi.
+0.136	0.099	0.035	160
+0.470	0.101	0.386	TRUNG CHAU TU VI BAU SO-TAMHOP PHAI

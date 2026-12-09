@@ -1,0 +1,37 @@
+0.305	0.918	0.387	chủ thế của mệnh tạo, rõi áp dụng nguyên tắc "nhất lục cộng tông".
+0.308	0.897	0.385	sau khi nhập vào 12 cung để chia ra "ngã cung" và "tha cung". Ily
+0.308	0.875	0.385	cung mệnh là cung "1", cung "6" của nó là cung tật ách, rồi lãy cung
+0.308	0.854	0.385	tật ách là "1", cung "6" của nó là cung phúc đức (tức cung "11"); kẽ
+0.310	0.832	0.382	tên, lấy cung tài bạch (*5°) là "1", cung "6" của nó là cung điên trạch)
+0.308	0.811	0.385	(tức cung "10"); sau cùng cung quan lộc là "9". Nếu lấy "nhất lục
+0.308	0.788	0.382	cộng tổng" để suy ra các cung thì đã vượt quả 12 cung. cho nên
+0.308	0.768	0.385	không liệt kê ra đây. Tóm lại, dựa vào nguyễn tắc "nhất lục cộng
+0.308	0.746	0.385	tông" để tính ra các cung tam phương mệnh, tài, quan thì gồm có:
+0.308	0.724	0.385	cung mệnh, cung tật ách, cung phúc đức, cung tài bạch, cung điên
+0.305	0.702	0.387	trạch, cung quan lộc, trong Bắc phái Đầu Số gọi là "ngã cung" hoặc
+0.308	0.680	0.087	"'sáu cung nội".
+0.346	0.658	0.344	Phương Ngoại Nhân (Tăng Quốc Hùng) của Hà Lạc phái lấy
+0.305	0.638	0.387	cung mệnh, cung huynh đệ, cung thi bạch, cung tật ách, cung quan
+0.308	0.616	0.385	lộc, cung điên trạch (tức "1". "2", "5", 6, "9. "10") định là "ngã)
+0.308	0.596	0.385	cung". Trong đó có chỗ khác biệt với người khác, rồi mang các cung
+0.305	0.572	0.387	tam phương mệnh, tài, quan dựa vào nguyên tắc "nhất lục cộng
+0.308	0.551	0.385	tông", đêu chia ra lãy cung thứ "6", túc mệnh → tật, thi - điên, quan
+0.308	0.529	0.056	→ huynh.
+0.346	0.507	0.341	Bây giờ chúng ta bàn đến văn đề "tại sao các cung vị "1", "5")
+0.308	0.487	0.385	"9. "10" là cung số sinh ?", cũng không phải như tác giả của Cửu
+0.308	0.463	0.382	Thiên phí tinh lấy "tự thân cung" gọi là "cung số sinh". Về lí luận,
+0.308	0.439	0.385	chúng ta phải xem lại "số của Hà Đồ, sách Dịch học khải mông
+0.308	0.419	0.385	3 7 0 R. nói: "Thiên nhất sinh thuỳ, địa lục được thành, địa nhị sinh
+0.308	0.396	0.385	hoà, thiên thất được thành, thiên tam sinh mộc, địa bát được thành.
+0.308	0.374	0.385	địa tử sinh kim, thiên cửu được thành, thiên ngũ sinh thố, địa thập
+0.308	0.350	0.385	được thành. Số của Hà Đỗ lây số sinh làm chú, số sinh là 1, 2, 3, 4, 5.
+0.305	0.328	0.387	thống lãnh số thành là 6, 7, 8, 9, 10, số sinh ở trong (nội), số thành ở
+0.305	0.306	0.387	ngoài (ngoại), trong là chủ, ngoài là khách, lẻ và chăn họp lại sinh ra
+0.305	0.286	0.387	ngũ hành vậy." (*-1* wrat tit* *täx k51*
+0.308	0.264	0.385	buz intx ttit titt NtAL MELAKAR
+0.308	0.244	0.385	x1-:30/M//t:trtt.s#AEA, AtAH*. +*AL
+0.308	0.221	0.385	**AS. 4RDX8. AIT1A. Thiên nhit sinh thuỳ, địa lục thành chi, địn
+0.308	0.199	0.385	nhị sinh hoà, thiên thit thành chỉ, thiên tam sinh mộc, địa bát thành chi, địa
+0.308	0.177	0.385	tứ sinh kim, thiên cửu thành chi, thiên ngủ sinh thố, địa thập thành chi. Hà
+0.308	0.157	0.385	Đồ chi số đi sinh số vi chủ, đi sinh số nhữt nhị tam tử ngũ, thống suât
+0.305	0.113	0.077	THIÊN CO LTÄN

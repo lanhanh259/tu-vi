@@ -1,0 +1,32 @@
+0.216	0.920	0.245	imng voi cac loai nghe nghiep.
+0.275	0.897	0.413	- Ca tinh nhu thuan, y thirc ve "cai toi" khong cao.
+0.275	0.875	0.513	- C6 khuynh hudmg chay theo thoi thugng c6 tinh hay dua
+0.216	0.853	0.554	dam, thich trang ditm be ngoai dE tang them halo quang cia ban thin.
+0.275	0.808	0.153	（3） Bach lap kim：
+0.271	0.787	0.517	Kim tir cuc i cung Thin va cung Ti la Bach lap kim tir cuc,can
+0.212	0.765	0.301	cung menh la Canh Thin va Tan Ti.
+0.268	0.743	0.234	Y tuong cia Bach lap kim：
+0.271	0.720	0.368	•Chit phac, thuan chian, coi md, sang khodi.
+0.275	0.698	0.431	- Phong cach hinh sur khong dugc ti mi, thifu te nhi.
+0.275	0.678	0.509	• Ch tinh minh bach, khong gia dai, tuy thong minh nhumg
+0.216	0.655	0.219	con phai toi luyen them.
+0.271	0.608	0.160	（4） Sa trung kim：
+0.271	0.588	0.517	Kim tar cuc & cung Ngo vh cung Midi Ia Sa trung kim tir cuc.
+0.219	0.565	0.312	can cung menh Ia Gidp Ngo. AtMil.
+0.271	0.543	0.227	Ytuong cta Sa trung kim：
+0.275	0.522	0.509	• Can phai trdi qua toi luyfn moi thinh thinh nhin tihl, tdrc t
+0.219	0.500	0.498	trong cudc dci phai gip trkc trb, khon don, moil co thinh tu
+0.271	0.477	0.517	• Vi ch tinh thuing co khuyit ditim dhu vol duoi chuot, mo
+0.216	0.455	0.424	h thieu ro ring. hokc tam co dur ma luc khong da.
+0.271	0.408	0.193	（5） Kifm phong kim：
+0.271	0.385	0.517	Kim tir cuc d cung Than vi cung Diu la Kifm phong kim tu
+0.216	0.363	0.387	cuc, can cung menh la Nham Than, Quy Dfu.
+0.264	0.340	0.271	Ytong cio Kitim phong kim.
+0.216	0.252	0.338	ciu tiEn hoi thai qua hogc qua bic thiet.
+0.279	0.230	0.506	• C6 the lam duoc nhing diu khong tht, nen thuing tro thanh
+0.223	0.208	0.558	ihan tai trong caic Linh vuc chuyin mon, bin thin toi luyin cing nhies.
+0.223	0.183	0.472	hi ban lanh cing tham sau, t6 chat chuyen nghigpcang cao.
+0.279	0.163	0.171	（6） Thoa xuyEn kim：
+0.271	0.140	0.517	Kim tir cuc d cung Tuat va cung Hoi la Thoa xuyEn kim ti
+0.216	0.098	0.160	KHAM THIEN BI NGHI
+0.758	0.088	0.022	45

@@ -1,0 +1,28 @@
+0.271	0.918	0.279	（1） T6 hop song hba Lic Quyin：
+0.271	0.895	0.517	Chi ve tai loi hung vuong, chinh tai va hoanh tai deu co, co
+0.212	0.875	0.580	turong thira co hei ma phit dat, thing tifn nhanh chong, NEu xet tir
+0.212	0.852	0.580	g6c di "tai quan™， thing thuong Loe Quyien chi ve kitim tien phai
+0.212	0.830	0.580	vit va, nhung khong bifu thi se co tien, hoic khong nhst dinh se tich
+0.212	0.808	0.580	Iay duroc tien de thinh giau co, vi titen kitm dupe co the bi ngubi ta
+0.212	0.785	0.580	murgn mat, mua nhi cira, diu tu Jam an... nhimg tinh hudng nay
+0.216	0.763	0.576	diu phai xem "tuong"iche cung tuong quan, moi biet dugc ket qua
+0.216	0.742	0.576	cta no. Nhumg “twong" cia n6 la "tuong" phai vat vh di lam kiem
+0.216	0.722	0.576	tien, ntu cung tai bach co Hoa Loe （nam sinh］ toa thi, hon nita, cung
+0.216	0.698	0.576	thi bach cua dai vin phi Hba Quyen nhip cung tai bach cia nguyin
+0.216	0.678	0.323	cuc, thi 10 nim nay &t kitim duoc tftn.
+0.279	0.632	0.260	（2） T6 hop song hoa Lic Khoa：
+0.275	0.610	0.513	Chi vt thi ci, danh tieing, co tften trubc c danh sau, hobe co
+0.216	0.588	0.576	danh trude co tfin sau, rot cuoe tien va danh deu co di: thuls
+0.219	0.565	0.569	phuong difn hoc thuat. chuyen mon, nhu chuyen vien ke todn, bac
+0.219	0.543	0.569	si, thiay thudks, co thien huing vt nghien ctru, chc cong vife doi hol
+0.216	0.520	0.576	phai lao tam. Hon Khoa cha ve nghien ciru, cho nen nghe nghiep
+0.216	0.498	0.461	thuoc tang Iop khi cao, con H6a Loc thi chi vi loo tim.
+0.271	0.460	0.245	（3） T6 hop song hda LocKi：
+0.216	0.372	0.576	hoi t6c. Loc gtp them Ki la Song Ki, cuc xfu, xfu hon so voi Ki gip
+0.219	0.350	0.569	them Ki. Vi Ki gip them Ki co lic khing phai la Song Ki. Loc va Ki
+0.219	0.330	0.569	se cfiu too thinh hien tumng "chi nhitu hon thu"， vi Loc chi vi nhip
+0.216	0.307	0.576	v.io, Ki chi ve xust di nlumg"Lic gip Ki"， Loc se bi Ki xung phia, wi
+0.219	0.220	0.524	kism duoc 30 trieu, nhung sau d6 se 16 35 trieu, hut mat 5 trieu.
+0.275	0.183	0.297	（4） T6 hop song hba Quyien Khoa：
+0.279	0.160	0.513	Quyien la quyin Iuc, Khoa chi ve danh vong. hai tugng niy
+0.216	0.122	0.152	KHAMTHISNRNGI

@@ -1,0 +1,28 @@
+0.216	0.920	0.572	cung tai bach cia nguyen cuc tu hoa, thoi gian khu&ch truong doanh
+0.216	0.898	0.572	nghiep it khong dai, con thoi gian xay ra chuyen khuech truong.ia
+0.216	0.875	0.387	Idic luru nien dEn cung tai bach cia nguyen cuc.
+0.275	0.828	0.253	（9） Cung quan Ioc tu Htoa Ki：
+0.271	0.808	0.513	Chi ve sur nghiep khong on dinh, chire vu khong on djnh，
+0.216	0.787	0.572	thuing thay dbi cong viec, thay doi chi. Di tu lam in khinh doanh
+0.219	0.765	0.561	cang khong Iau dai, cho nen neu ty lam an kinh doanh thi men tinh
+0.223	0.742	0.372	vgan han, khong nen tinh vife dau tu Lfu dai.
+0.271	0.718	0.517	Phim tu hoa i cac cung menh, tai, quan, deu chi ve sur tinh
+0.212	0.698	0.212	cia bin than menh too.
+0.249	0.658	0.424	7.9.2. Hi6n tuong phi hoa iche cung Iue than
+0.271	0.612	0.513	Hoa Loe nhip cung Iuc thin, chi vi duyen phan, co tinh y，
+0.212	0.588	0.126	nho ngwbi ca.
+0.257	0.568	0.435	、Hon Quyitn nhap cung luc than, chi ve can thifp.
+0.219	0.502	0.257	（Ki nhap）. vo duyen （Ki xung）.
+0.219	0.413	0.565	Hoa Ki nhgp cung phu the, thi "dinh vao" nguil phbi nghu; cung
+0.216	0.390	0.569	menh phi Hoa Ki nhap cung tir ni, thi “dinh vao” con chi. "Dinh
+0.216	0.367	0.572	vho' o day co nghia la "yeu thuong chiu chuong". Ki xung cung ta
+0.212	0.345	0.264	cha ve vo duyen vbi cung do.|
+0.271	0.300	0.439	（1） Cung menh phi Hba Quyen nhip cung phu the：
+0.271	0.277	0.517	Chi vet rat thich quan thic ngubi phoi ngilu, nhumg do da
+0.216	0.257	0.569	mang "quytn" trao cho nguoi phoi ngiu, cho nen ngubi phoi ngiu
+0.216	0.233	0.338	khong Ii toi sur can thifp cia menh tgo.
+0.286	0.190	0.375	2） Cung phu the phi H6a Kinhip cung tit ad
+0.286	0.170	0.480	hi ve ngubi phoi ngiu "dinh vao" menh tao, di dau "dini
+0.212	0.147	0.368	theo d6, minh cich nay si kh6 xay ra li hon.
+0.212	0.098	0.164	KHAM THISN BA NGHI
+0.747	0.092	0.033	625

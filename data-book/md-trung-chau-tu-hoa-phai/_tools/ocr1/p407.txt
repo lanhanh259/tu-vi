@@ -1,0 +1,20 @@
+0.275	0.918	0.472	Giao du với bạn bè khác giới, dễ xảy ra quan hệ tính dục.
+0.271	0.897	0.517	Bạn bè sẽ lấy tài năng, nghề chuyên môn ra hợp tác với mệnh
+0.268	0.852	0.524	Người phối ngẫu có năng lực tính dục khá mạnh, ham muốn
+0.212	0.830	0.164	nhiêu, khó tiết chế.
+0.268	0.808	0.520	Bạn bè ở bên ngoài hay cạnh tranh với người khác, dễ có thị
+0.212	0.783	0.037	phi.
+0.271	0.740	0.424	Cung nô bộc phi Hóa Quyền nhập cung tài bạch:
+0.212	0.652	0.131	gây sự chú ý.
+0.275	0.608	0.409	Cung nô bộc phí Hóa Quyền nhập cung tật ách:
+0.271	0.585	0.513	Bạn bè thế mạnh hơn, rất chủ động: nếu giao du với bạn bì
+0.208	0.563	0.428	khác giới sẽ bị họ đeo bám, dễ có hành vi bạo lực. ]
+0.264	0.538	0.316	Nên cấn thận phòng tai họa bất ngờ.
+0.264	0.518	0.528	Dễ xáy ra tranh cãi thị phí với đồng sự hoặc ông chủ trong
+0.208	0.493	0.074	công ti.
+0.271	0.450	0.431	Cung nô bộc phi Hóa Quyền nhập cung thiên di:
+0.271	0.427	0.520	Mệnh tạo ở bên ngoài thường hay tranh với người khác tạo
+0.216	0.405	0.450	sự chú ý, đễ phạm tiều nhân, chuốc thị phí tranh chấp.
+0.275	0.383	0.509	Bạn bè có thế mạnh, hay can thiệp vào chuyện của mệnh tạo
+0.208	0.358	0.320	làm mệnh tạo có cảm giác bị áp búc.
+0.491	0.095	0.305	TRUNG CHÂU TỪ VI ĐẦU SỐ - TẾ HÓA PHÁI

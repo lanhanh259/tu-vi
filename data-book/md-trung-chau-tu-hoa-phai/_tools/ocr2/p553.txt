@@ -1,0 +1,33 @@
+0.310	0.919	0.385	"lệnh", là người chuyên chẽ, thông minh, giời giang, cơ trí; cả hai sao
+0.310	0.897	0.385	đêu có lòng cầu tiến, có hùng tâm và chỉ hướng, có nguyên vọng:
+0.308	0.877	0.387	nhưng nẽu có Đà La tương hội thì khó thành hiện thực, mà thường
+0.308	0.854	0.385	kéo dài dây dưa; còn chủ về phong thái văn nhã, trọng tinh cảm.
+0.308	0.835	0.190	nhất là mỗi tình đầu rất khó quên.
+0.349	0.811	0.344	Tà Phụ và Hữu Bật ở cung mệnh, có lòng cầu tiến; Tả Phụ
+0.310	0.791	0.382	chủ về linh hoạt, khéo léo; Hữu Bặt chủ về co trí, chí hướng, nguyện
+0.310	0.768	0.385	vọng, dễ quý hiền. Nếu hai sao chia ra ở đối cung chiếu nhau thì
+0.308	0.746	0.387	mạnh hơn là đông cung, kế đến là giáp cung, sức mạnh của đông
+0.308	0.724	0.100	cung là sau cùng.
+0.351	0.704	0.341	Tà Phụ và Hữu Bịt bất lợi đối với hôn nhân, ở cung phu thể
+0.308	0.680	0.387	Hữu Bật mạnh hơn Tà Phụ. Phảm Hữu Bật ở cung mệnh hoặc cung
+0.308	0.660	0.385	phu thê, cân phải chú ý nhiều vẽ văn để tỉnh cảm, trước khi kết hôn
+0.308	0.636	0.385	lúc chọn đối tượng, phải mở to mắt ra nhìn, phải cố hết sức tim
+0.308	0.614	0.387	người có tính tinh họp với mình, để tránh sau khi kết hôn tinh cảm
+0.308	0.593	0.090	xảy ra sóng gió.
+0.349	0.571	0.344	Tả Phụ và Hữu Bột không ưa đông cung với Thất Sát. Phá
+0.310	0.551	0.382	Quân, Tham Lang, là ý tượng; tỉnh cảm dễ xảy ra sóng gió, có hiện
+0.308	0.527	0.385	tượng tinh cảm không ổn định, không chuyên nhất; nhất là nữ mệnh.
+0.308	0.503	0.385	Thất Sát, Phá Quân, Tham Lang thủ cung mệnh vốn đã bất lợi, nên
+0.308	0.481	0.308	tu tâm đường tính nhiều mới giúp được cho bản thân.
+0.349	0.460	0.344	Tà Phụ và Hữu Bật tam họp hội với Cự Môn, Thiên Co, Thất
+0.308	0.436	0.238	Sát, tứ sát tính, chủ về mệnh cách khá thấp.
+0.346	0.414	0.349	Tà Phụ và Hữu Bật nhập cung mệnh, cung thiên đi hoặc cung
+0.308	0.394	0.385	phu thê, cuộc đời phần nhiêu được quý nhân năng đô, nhưng Tà Phụ
+0.308	0.374	0.385	và Hữu Bật đều là sao chủ về phong thái văn nh, vì vậy đổi với tinh
+0.308	0.352	0.082	cảm lại bất lợi.
+0.349	0.330	0.344	Tá Phụ và Hữu Bật ở cung mệnh, cung quan lộc hoặc cung
+0.308	0.308	0.385	phụ mẫu, có hiện tượng học hành thi cử hai lên, tức là sau khi nghỉ
+0.308	0.286	0.313	học một thời gian, rôi đi học lại, hoặc thi rót rôi đi thi lại.
+0.349	0.263	0.344	Tả Phụ và Hữu Bật ở cung mệnh, cung phu thể, hoặc cung tử
+0.305	0.242	0.387	nữ, lúc chọn lựa đõi tượng trước khi kết hôn, dễ xuất hiên hơn hai
+0.308	0.219	0.241	đỡi tượng, nên cần phải đặc biệt thận trọng.

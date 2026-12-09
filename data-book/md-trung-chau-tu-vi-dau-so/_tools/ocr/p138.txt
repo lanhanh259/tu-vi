@@ -1,0 +1,38 @@
+0.205	0.936	0.651	Thiên Lương thuộc dương thổ, là sao thứ ba của Nam Đầu,
+0.129	0.914	0.725	chường quản tuổi thọ, hóa khí làm "lực ấm" (lực che chở), có thế hóa
+0.129	0.890	0.727	giải tai ách. Thiên Lương nên hội chiếu mà không nên thủ mệnh, tức
+0.129	0.868	0.725	cũng không nên xung chiếu cung mệnh, vì sẽ mang ít nhiều hàm
+0.129	0.846	0.727	nghĩa cô độc và hình khắc. Nếu thủ cung mệnh, lục thân của nữ
+0.131	0.823	0.647	mệnh đều có khuyết điểm, không bằng phúc của nó mang lại.
+0.214	0.799	0.643	Thiên Lương ở cung mệnh hay cung thân, chủ về tính tùy
+0.129	0.777	0.727	tiện, lần lữa, uế oài, thiếu tích cực. Thiên Lương vào cung đại hạn lúc
+0.131	0.756	0.725	trẻ, gặp nạn tai có thể hóa giải, nhưng ắt sẽ bị bệnh tật; đến già Thiên
+0.131	0.731	0.725	Lương vào đại hạn, tuy có bệnh nhưng chủ về mang bệnh mà sông
+0.131	0.709	0.045	thọ.
+0.207	0.686	0.649	Thiên Lương ở cung phúc đức thì tư tưởng thanh cao, có
+0.131	0.663	0.725	phong thái của bậc danh sĩ nhưng không được nhàn hạ, thường làm
+0.131	0.641	0.725	người điều giải trong những vụ xích mích, khiến người này sẽ vì hư
+0.131	0.619	0.261	danh mà vất và bận rộn.
+0.209	0.596	0.647	Nếu cung phúc đức của đại hạn gặp Thiên Lương, mà cung
+0.131	0.573	0.725	mệnh của đại hạn không cát, cung tật ách lại hung, phần lớn là đến
+0.131	0.551	0.727	hạn tử. Chi có chết mới giải hết mọi nạn tai khổ đau, được đại giải
+0.131	0.528	0.485	thoát, đó cũng là hàm nghĩa của Thiên Lương.
+0.209	0.505	0.649	Người có Thiên Lương ở cung mệnh hoặc cung thân, chủ về
+0.131	0.482	0.727	phùng hung hóa cát, gặp nạn biến lành; nhưng cũng vì vậy mà cuộc
+0.131	0.460	0.725	đời nhiều nạn tai hung hiểm, hoặc tao ngộ những sự cố không bình
+0.131	0.437	0.727	thường. Cho nên, Thiên Lương mà đến cung mệnh, ắt sẽ nhiều tai
+0.129	0.414	0.729	nhiều nạn, nhiều thị phi, nhiều bệnh đau, nhưng có thể hóa giải tai
+0.131	0.392	0.300	ách hung hiếm, và sống thọ.
+0.209	0.368	0.647	Thiên Lương đến cung Ti, gặp rất nhiều nạn tai. Phàm là
+0.127	0.346	0.731	người có Thiên Lương đến cung mệnh, cung thân, hoặc cung phúc
+0.131	0.325	0.727	đức, người xưa nói họ có duyên sâu với Thần Phật, gọi là có "thiện
+0.129	0.301	0.727	căn", thích hợp nghiên cứu triết học, tôn giáo. Nếu đồng độ với
+0.131	0.278	0.725	Thiên Cơ, phần nhiều có tư tưởng xuất thế, có thể làm tăng nhân,
+0.131	0.255	0.723	đạo sĩ. Nếu Thiên Lương, Thái Dương, Văn Xương, gặp Lộc Tổn
+0.129	0.234	0.727	hoặc Hóa Lộc là cách "Dương Lương Xương Lộc", đại lợi về thi củ,
+0.129	0.211	0.727	nhất là trong những cuộc thi quan trọng, hoặc các cuộc thi tuyển, để
+0.129	0.188	0.242	bạt có tính cạnh tranh.
+0.207	0.166	0.645	Thiên Lương là thanh quan ngự sử, có thể can gián trực tiếp
+0.129	0.143	0.723	với hoàng đế, vì vậy rất ngại gặp Lộc Tồn hoặc Hóa Lộc. Nếu có sao
+0.129	0.099	0.236	KHÂM THIÊN GIÁM BÍ CẤP
+0.807	0.094	0.037	141

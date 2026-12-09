@@ -1,0 +1,30 @@
+0.201	0.932	0.671	"Vi Khiic, Tham Lang" dong d6 G hai cung Sinu hoac Mui （o
+0.124	0.906	0.747	CunB Mii thi Bap Loc T6n）， Vi Khic Hfoa Kl.cun& tam hop la"Lem
+0.123	0.884	0.691	Trinh. Pha Quan" va "Tir Vi, That Sar”， ma Tir Vi Hoa Quyen.
+0.203	0.861	0.669	Tinh he nay thuong chi vE co li turong qua cao ma luc bar
+0.123	0.835	0.750	rong tam （bao g6m nang luc tai chinh）， vi vay ma xay ra that bai.Cho
+0.123	0.811	0.534	nen co luc cing chi vE vifc sap thanh lai hong.
+0.203	0.787	0.669	Neu co cac sao dao hoa dong do, thi nen theo nganh nghe
+0.121	0.763	0.756	nghe thuat bieu difn, giai tri, vui choi, lai co the phat huy. Neu co sat
+0.123	0.738	0.752	tinh dong do. thi thich hop voi nganh cong nghe, khoa hoc ki thuit
+0.121	0.713	0.754	con co the hoa giai dac tinh xau cia Vi Khic Hoa Ki, nhumg vin kho
+0.123	0.690	0.402	tranh gap phai roi ram ve tinh cam.
+0.203	0.666	0.671	Neu co Hoa Tinh hoic Linh Tinh dong do, chi ve sau khi
+0.123	0.642	0.752	phat len mot cach dot ngot se dE bi suy sup nhanh chong. Cain phai
+0.121	0.619	0.604	xem xet cac sao luru nien de tim cach "xu cat ti hung"
+0.199	0.567	0.674	"Vi Khic，，Tuong" dong do 6 hai cung Dan hosc Thin
+0.121	0.541	0.752	Vi Khic Hoa Ki： ' cung la Pha Quan; cung tam hop la "Liem
+0.121	0.518	0.752	Trinh, Thien Phi"， ma Thien Phi Hoa Khoa lai hoi Tir Vi Hoa
+0.121	0.493	0.535	QuyEn; tam phurong tir chinh deu gap sat tinh.
+0.201	0.469	0.671	Tinh he nay co hai diem bat Ioi: Mot la, hon nhan de co somg
+0.119	0.444	0.752	gid, trac td trong dai; hai la, va hop tac voi nguti khac de sing Ap
+0.119	0.419	0.750	su nghiep, nhumg thuing vi nong long muon mau thanh ma biton
+0.119	0.402	0.152	thait, that bai.
+0.199	0.372	0.669	Da0 "xu cat ti hung" la nen ket hon muon, than trong trcong
+0.119	0.347	0.749	vBc chen ban dori; phai suy tinh Ki luong ke hoach hop tic, va dph
+0.118	0.324	0.653	cac dieu kien hop tac mot cach ti mi moi co the tien hanh.
+0.199	0.297	0.672	Dai khai la, rinh he nay khang nen hop tic kinh doanh c啡
+0.116	0.273	0.747	co the mat minh dam trach cong viec,nguy co that bai cing ntho hon
+0.194	0.225	0.677	TV/i Knic, That sar dng ds d hai cung Miso hoke Daurle
+0.117	0.203	0.749	cung Mao co the gip Loc T6n）： doi nhau vdi Thifn Phi, ma Thils
+0.116	0.163	0.247	KHAM THIENGIAMal.：

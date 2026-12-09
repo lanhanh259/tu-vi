@@ -1,0 +1,26 @@
+0.218	0.935	0.626	"Thien Ding, Thai Am dong do o hai cung Ti boirNgm
+0.143	0.911	0.705	cug Ti gap Loc Ton）， Thien Dong Hoa Ki: cung tam hop tM：
+0.144	0.888	0.704	Co, Thien Luong" va muon "Thai Duong, Cu Mon"， ma Tha Lr ung
+0.144	0.864	0.095	Hoa Loc.
+0.220	0.844	0.626	Thien Ding & cung Ti la cung vuong. wu hon o cung Migs
+0.144	0.820	0.324	nen khing sg Hoa Ki quay roi.
+0.218	0.800	0.632	"Thien Dong, Thai Am" d cung Ngo deu lac ham. Thuien
+0.144	0.775	0.704	Dong Hoa Ki, thurong bieu trumg cho lo nghi nghi ngo khong co cer
+0.144	0.754	0.706	cur, co the dan dten suy nhugc than kinh; con tur chuoic roi ram ve lul
+0.144	0.732	0.591	cam, dan den xay ra nhimg phien phirc khong can thiet.
+0.220	0.708	0.628	Nitr menh chu va rat ua phain son, trang diem, chai chuot
+0.144	0.686	0.302	nhung pham chat khong tot.
+0.220	0.664	0.630	Bat ke nam menh hay nir menh, deu bieu trumg cho kiem tier
+0.144	0.641	0.706	khong thuan lgi, co lic con vi phan img qua man cam ma uan der.
+0.141	0.618	0.676	nhimg trac tra khong can thiet, nhung tai l6c van khong lo thru.
+0.215	0.572	0.635	"'Thien Dong, Cu Mon" dong do d hai cung Sinu hoac Mu.o
+0.141	0.550	0.709	cung Mii thi dong do vai Da La， & cung Siru thi bi Kinh Dung D
+0.141	0.527	0.707	La hoi chieu）， Thien Dong Hoa Ki: cung tam hop la Thien Cu Jo 10
+0.141	0.506	0.611	va "Thai Duong. Thien Luong"， ma Thai Duong Hoa Loc.
+0.217	0.483	0.629	Thien Dong hai cung nay la lac ham, luc Hoa Ki rat dis
+0.141	0.461	0.707	ra song gido, trac tro, va ric roi kho xir trong tinh cam, do do. i. Jen
+0.141	0.438	0.705	dieu tieng thi phi. Con chu ve de mac ching dau thian hinl. iine
+0.142	0.419	0.704	thoai hoa ct song lam dau day thain kinh. Lic co Hoa Tinh, Lni
+0.140	0.397	0.663	Tinh dong do. la tring phong, tham chi co the ban than bat toal.
+0.139	0.358	0.234	KHAN THIEN GIAM BI CAP
+0.811	0.345	0.031	851

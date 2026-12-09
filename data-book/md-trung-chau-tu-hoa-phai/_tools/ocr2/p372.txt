@@ -1,0 +1,34 @@
+0.482	0.914	0.077	NGO ĐIÊN TRẠCH
+0.662	0.914	0.028	THÂN
+0.308	0.848	0.028	MENH
+0.379	0.847	0.021	THÍN
+0.436	0.803	0.131	TỪ VI, THIÊN TƯỚNG
+0.323	0.779	0.031	INH eE
+0.408	0.785	0.185	"THỦ MỆNH TẠI CUNG THIN
+0.669	0.781	0.023	TUẤT
+0.479	0.712	0.038	SA TAL
+0.487	0.650	0.031	H. 25
+0.349	0.606	0.277	"Từ Vi, Thất Sát" thả mệnh ở cung Tị họặc Hợi:
+0.349	0.584	0.346	Thất Sát là đại tướng của đã tinh Từ Vì, là đại tướng tất phái
+0.308	0.562	0.387	có dũng có mưu, người xưa thường nói "một tướng thành công vạn
+0.308	0.540	0.387	xương khô* ( - If th 4, X 1 li nhít tưởng công thành vẹn cốt khố). Lúc
+0.308	0.517	0.387	"Từ Vi, Thất Sát" đông cung, vẫn lãy Từ Vi làm chủ đạo, Thấit Sát
+0.308	0.497	0.385	phò vua mà tạo tác, cũng giống như đi theo hoàng đế ngu giá thân
+0.305	0.476	0.390	chính thì phải là một vị tướng tải đương thế. Cho nên người "Từ Vì,
+0.367	0.455	0.328	thủ mệnh phần nhiều có tinh cách kiên cường có tác
+0.308	0.431	0.385	phong rất quả quyết; tuy hơi phích lôi, thích ra cai và chủ quan,
+0.308	0.411	0.326	nhưng thường thường vẫn có thể hành động đúng hướng.
+0.349	0.387	0.344	Vì Thất Sát thuộc kim, Từ Vì thuộc thổ sinh được Thất Sát
+0.308	0.367	0.387	kim, mẫu người này thường thường đều có biếu hiện năng lực khá
+0.308	0.345	0.385	tốt, có hùng tâm tráng chí, ai cũng biêt. Nếu được các sao Tà Phụ.
+0.308	0.322	0.387	Hữu Bật, Vân Xương, Văn Khúc, hoặc Lậc Tôn trợ lực, tức như có
+0.308	0.301	0.387	nhân nói "Từ Vị, Thất Sát mà nấm quyên, lại biến thành điểm lành")
+0.305	0.279	0.390	(PAtRI. SRi# Tửr Vi Thát Sát hoá quyên, phản tố trinh)
+0.308	0.258	0.387	trởng), ý nói Từ Vi có đủ sức mạnh để kiểm chế tính cương dùng của
+0.308	0.234	0.387	Thất Sát thì nó sẽ thành tướng tải phò tá, hoặc ý nói bản thân Từ Vi
+0.310	0.214	0.382	có đủ binh lực để Thất Sát vận dụng, như vậy mới "hóa sát làm)
+0.310	0.192	0.379	quyên" (biến sát khí thành quyền lực), làm cho Từ Vì có tiếng tăm
+0.308	0.172	0.387	vang dội. Nếu gặp Địa Không. Địa Kiếp, thì như cõ nhân nói "Từ Vi,
+0.310	0.150	0.382	Thất Sát thêm Không Vong là có hư danh nhờ cha ông"
+0.308	0.111	0.023	372
+0.497	0.116	0.197	TRING CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHẢI

@@ -1,0 +1,36 @@
+0.146	0.935	0.686	Phaund lun: khong ngimg. Iunu y lim cach nao de duy tri thanh qua.
+0.224	0.913	0.633	Ket d phuong difn tinh cach,nguo co "Thal Duomg,Cu
+0.148	0.891	0.707	Mon~ an menh o cung Dan la nguti co phach Iur, xir su vimg vang
+0.146	0.871	0.710	co-li hrimg, hom nira co the vi li hurong ma nd lurc; nguai cs "Thai
+0.146	0.848	0.711	Duuomg Cy M6n" an menh d cung Than thi co dfu ma khang duoi.
+0.146	0.826	0.709	thieu nghiIuc.nhumg de vi ngudi khac ma hba theo, vE tinh cam
+0.144	0.804	0.711	Cing kha chan that. Vi vay ngubi co "Thai Durong, Cu M6n" an
+0.144	0.782	0.713	menh o cung Dan thich hop theo caic nganh nghe lien quan den phap
+0.142	0.761	0.715	luht, chinh tri. hoac nghien ciru hoc thuat; con ngubi co "Thai
+0.144	0.739	0.713	Duong, Cur Mon" an menh d cung Than thi thich hop theo cac nganh
+0.142	0.717	0.715	nehe v quan he cong cong. quang ba, ban hang chao hang. va cong
+0.142	0.694	0.136	tic gifo duc.
+0.218	0.672	0.639	Bht kE d cung Dan hay cung Than, deu ura Thai Duong Hoa
+0.140	0.650	0.717	Loc; d cung Than thi tuy khd vat va, nhumg van chi ve rien bac hanh
+0.142	0.628	0.448	thong, Ioi nhait la ding tai an noi de cau tai.
+0.216	0.606	0.641	Thai Duong Hoa Khoa thi chi ve tieng tam ro rang, o cung
+0.142	0.584	0.715	Din co Igni hon so vti o cung Thin. Cur Min Hoa QuyEn co the lam
+0.140	0.561	0.318	thng tinh quyEn uy cua loinbi.
+0.216	0.540	0.641	Thai Durong Hda Ki va Cv Mon Hda Ki thi lai chu ve ngudi
+0.140	0.517	0.719	ua pham thugng bat hba vti ngubi thAn phdi nam hokc thurong cap.
+0.140	0.495	0.719	Neu co them tir sat, lai chi vE difu tiEing thi phi; nhat la luc hoi hop
+0.138	0.474	0.649	voi Thiln Hinh, Kinh Duromg, crang dinh dang den kifn tung.
+0.216	0.450	0.641	NG menh co "Thai Durong, Cu Mon" d hai cung Dan hoac
+0.137	0.428	0.719	Thin dfu dl bi trd ngai vE tinh chm, nhat la khi tpa cung Than co kha
+0.138	0.406	0.497	nhing sa chin l6 burdc, ket h6n mu6n thi t6t hon.
+0.214	0.384	0.641	"Thai Duong, Cu Men" d cung menh cua dai han holc luu
+0.138	0.360	0.719	nien, gAp sao cat thil su nghiep phdt trien, gap sao hung thi li turdmg
+0.136	0.340	0.251	khong thanh hien thuc.
+0.209	0.296	0.329	• "Thki Duong Thitn Lurong”
+0.216	0.274	0.641	*Thai Durong Thifn Luomg" d6ng d6 d hai cung Mio hole
+0.136	0.250	0.663	Dol, tinh dhht co ban cia hai cung lai co su khac blet ve tin goi.
+0.214	0.230	0.645	O cung Mho, gol la"Nhat chifu J6i mon”. Day la lic mat trdi
+0.135	0.207	0.723	moc, anh ekng mbi Le. Col "Lai M6n"， Ib chil cung Chlin o phurong
+0.133	0.183	0.725	Dbng, Nhung Thai Durong cia cung naly, Anh adng va nhieu lal chua
+0.133	0.163	0.725	Qi df pibi tric tink chlt oo dec va hinh kihdc cia Thitn Lunong, bdivi
+0.478	0.120	0.378	TRUING CHAU TU VI BAU BO • TAM HOP PHA！

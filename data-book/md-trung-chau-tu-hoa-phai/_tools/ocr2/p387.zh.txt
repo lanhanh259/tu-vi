@@ -1,0 +1,26 @@
+0.308	0.919	0.387	khing c6 vo （chang）？ Xem xet menh ban thi c6 the phat hien, menh
+0.308	0.897	0.387	tpo co the da thanh than, hai bin netu khing phai la chenh lch tuoil
+0.308	0.874	0.387	thic pat Ion, thi co the hon nhin thinh lap o tha huong, hoic doil
+0.308	0.854	0.387	nuong hon nhin hay bin thin mfnh tao ds timg trai qua mit cuoe
+0.308	0.832	0.387	tinh hay mdt Iin hon nhin trong qus khd. T6 hop hin nhin nhu viy，
+0.308	0.811	0.387	neu vo chong khong hay tranh cal thi cs thE gin nhau it ma xa nhau
+0.308	0.788	0.390	nhieu, thim chi o rieng holc li di... Neu cic ban xem dtin cung vi khi
+0.308	0.766	0.387	s6 cia hon nhin （cung phGc dirc）， do lh "cung vo chinh difu" day|
+0.305	0.746	0.390	bitin s6. Cho nen phin tich khai qudt cia ching ta khdng diin noi xa
+0.308	0.724	0.387	roi tinh trang ph5 bitih, duong nhien mudn phin tich ti mi thi cfn
+0.308	0.702	0.387	phai xem xet chc sao khic o cung phu the, cung thitn di cung quan
+0.308	0.680	0.387	Ioc, cung phic dic, va tinh hinh ti hos xuyin subt cic cung nhu the
+0.308	0.660	0.387	nho, moi co the dua ra luin gili ro ring. Gil thift thiy Thien Ding
+0.308	0.640	0.387	hofe Cu Mon Hoa KL thi c6 thE tnude khi menh tao kit hon holc duy
+0.308	0.618	0.387	tri duge mdi quan he hon nhin Lhu dai Sr ds bi trkc tro trong tini
+0.308	0.594	0.387	cam.." Nhung nfu cung phu the chi co Thitn Co dfe toa, ma khong.
+0.308	0.571	0.387	co sao nio khic dong cung, hoke khing co ti hoe trong cung nhu
+0.308	0.551	0.387	vay phin nhifu duyin hin nhin cia menh tao khb mh thinh lip！
+0.305	0.529	0.085	（xem hinh 26）.
+0.608	0.355	0.077	CNTRACHM TUA
+0.479	0.290	0.056	双UNOnG
+0.590	0.290	0.062	QTANLOC
+0.485	0.222	0.033	H.26
+0.346	0.163	0.349	Ngubi Thitn Co boa minh co tinh logic ape manh, tur duy ta
+0.305	0.116	0.077	THIENCO LAN
+0.669	0.111	0.013	3R

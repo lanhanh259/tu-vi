@@ -1,0 +1,36 @@
+0.308	0.916	0.385	nguor co cing thing khing o6 khing khi titu difu khong, thay deu
+0.308	0.897	0.385	co the xemn o cic sao oia cung phic dic, dly la tu lifu quan trong del
+0.308	0.877	0.062	Iuin dodn.
+0.349	0.855	0.344	Cung phic dure la cung vi bieu hifn aia cung thien di, ma cae
+0.308	0.833	0.385	sa0 cia cung thien di lh nhin n5 din diin vifc ra bin ngodi, di xa，
+0.308	0.811	0.385	xust ngoai （nbi mot chch khic, khing the chi don thuin lly chc sao
+0.308	0.790	0.385	cia cung thitn di dE luin dodn vin xuat ngoei t5t hay xiu）， cin chc
+0.308	0.771	0.385	so cia cung phic duc c the thuyet minh thsi d0 bifu hifn Nic ra
+0.308	0.746	0.387	ben ngolil, di xa, xuli ngoei, thing thuing Ndic tinh cia chc sao d
+0.308	0.724	0.385	cung Phic dire la tot lank, thi co thf luin rat co duyin voi nguoi
+0.308	0.700	0.080	chung quani
+0.349	0.660	0.233	2.11.3. Xem hoe ahin tir cung phic dic
+0.349	0.618	0.344	Co mot s5 cip vo chbng trong co ve in si mjn nong nhumg le
+0.308	0.598	0.385	dot ngot li hon：； c6 mdt sf nguori che sao o cung phu the trong co vel
+0.308	0.574	0.385	cit tuing hoa hop, nhumng cing phai dsi mjt voil chnh chia tay: cang
+0.308	0.554	0.385	c mot s5 it ngubi c hoe vi ting trhl, thi mpo xult ching, rhumg rot
+0.308	0.532	0.382	cufe lai khong gip duoc doi tuong H tuing... Nu chi xem xet chd
+0.310	0.512	0.382	i0 6 cung phu the, thi chi blt Gupc mfl phin cia dip an, vig
+0.308	0.490	0.385	tuong then chot o trong curig phic dik. Cung phic dic lh cung wi
+0.308	0.466	0.385	khi si cin cung phu the, co the luin gihi vin hon nhin c6 "thien
+0.308	0.443	0.385	truing dia cinu" hay khing? Hay kifp nay chi co the Lam khaich haru
+0.308	0.421	0.385	tinh qua duing, ma khing c6 dugc ngubi ban tinh trong suot cufe
+0.308	0.399	0.385	doi? Cube siing hin nhin co phitn mujn, nhim chin khong? Hay
+0.308	0.377	0.264	vsn ching os cude sng hoe nhin dE bin luin？
+0.349	0.355	0.344	Lam the nbo dE tinh yfu nong chdy khing bi nguoi lanih？
+0.308	0.335	0.385	Mudn biet thern ve tinh hinh hin nhin trong tuong lai? C6 dugs
+0.308	0.313	0.385	song hanh phic voi nguot ban doi khong? Lic ban nhin ra dirgc
+0.308	0.291	0.385	mot cich ro rang nhu ciu tinh cim cis minb, mdi co the tim ra chch
+0.308	0.268	0.385	sding thich hop nhat voi nguit ban doi Cung phdc dic va cung quan
+0.308	0.247	0.385	lbc deu la cung thufe Linh wuc tinh thin, ching bifu thi moi quan he
+0.305	0.227	0.387	gitea duc tinh va su cimn thu gira huing thu va phsim vi cube sing
+0.308	0.204	0.385	cta mngt ngubi Trong d6, quan trong hin ch la chc sao o cung phic
+0.308	0.184	0.385	dic c6 moi tuong quan rat mit thiet voi canih ngo bi hoan li hop giua
+0.308	0.162	0.382	mfnh tpo va nguot ban doi. Vi no la cung wf kni si cua hon nhan, co
+0.308	0.113	0.021	290
+0.492	0.120	0.200	TRENG CHAU TO VI DAU SO-TICHOA PHLAT

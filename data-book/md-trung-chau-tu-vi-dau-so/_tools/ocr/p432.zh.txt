@@ -1,0 +1,35 @@
+0.183	0.921	0.703	Lurong rat ki gap sao loc, lai con tisat, thi tuyet doiching phania
+0.183	0.884	0.131	cach cuc tot.
+0.258	0.879	0.628	Cach cuc nay rat ua Bap Thai Duong Hoa Loc, lei durg: Vin
+0.185	0.856	0.679	Xuong dong do, day la cach cuc tot "Duang Luong Xuong Lo"
+0.183	0.831	0.707	lgi vE thi cir va nghien ciru hoc thuat, nhung cung phu the lai khong
+0.185	0.810	0.706	tat, co the thay mot loi at se co met hai, Trai lai, Khong t6t bing Tua
+0.188	0.787	0.704	Duong durac sao l6c & cung Ti （xem hinh 94）， Bap Van Xuomg hfi
+0.186	0.764	0.708	Thien Luong d cung Stiru, cach nay it anh chi em, it con cai, nhing
+0.190	0.743	0.704	dieu ma trong xi hoi ca dai cho la khong tot, nhumg lai rat hop v
+0.188	0.710	0.269	tap quan xa hoihien dai.
+0.264	0.673	0.335	-Nguyet lang thien mon cach
+0.266	0.656	0.638	"Nguyet lang thien mon cach” nirc la Thai Am thi menho
+0.192	0.626	0.380	cung Hoi （Xem hinh 95）. Co ca nbi：
+0.273	0.605	0.179	正遇风云际会期，
+0.271	0.581	0.183	海门高处一龙飞，
+0.273	0.558	0.181	文章间出英雄汉，
+0.273	0.536	0.183	万里功名得古稀.
+0.271	0.510	0.113	Phien am：
+0.273	0.488	0.313	Chinh ng6 phong win tehpi ki，
+0.275	0.466	0.306	Hdi mon cao xie nhat long phi，
+0.275	0.441	0.381	Van chuong gian xuat anh hing han，
+0.274	0.418	0.272	Van li cong danh dic ca hi.
+0.275	0.394	0.131	Dich nghia：
+0.277	0.371	0.339	Gap lic phong van den hoi ki，
+0.275	0.347	0.343	Hai mon cao xir mot rong bay，
+0.277	0.325	0.446	Trong chon vin chuong anh hing xuat，
+0.277	0.299	0.394	Cong danh van dam hiem xua nay.
+0.279	0.255	0.640	Lay rinh he Trung Thien dE dinh "guy cuc" thi co hai cachoua
+0.197	0.234	0.721	"Nguyet lang thien mon” va "Nhat chieu Joi mon". Pham Thai Duuny
+0.203	0.210	0.715	Thien Luong cing thu cung Mio， &r Thai Am cing se doung Hole
+0.203	0.185	0.718	hinh 95）.cho nen "Nhat Chieu l6i mon" va "Nguyet ling thien ser
+0.203	0.161	0.717	nhahdinh se Qong thoi xuat hien. Neu "Thai Duong Thien Lemng m
+0.205	0.138	0.716	menh thi Thai Am la sao thi cung tai bach: Thai Am thu menh mi Dw
+0.204	0.112	0.515	Durong Thien Lurong la sao thi cung su nghiep.
+0.206	0.068	0.238	KHAM THIEN GLAM BI CAP

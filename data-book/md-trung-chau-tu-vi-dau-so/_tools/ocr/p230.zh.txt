@@ -1,0 +1,85 @@
+0.222	0.936	0.070	PHU THE
+0.357	0.936	0.025	TI
+0.581	0.937	0.053	MENH
+0.702	0.936	0.043	MUT
+0.754	0.937	0.086	PHUMAU
+0.869	0.937	0.053	THAN
+0.220	0.923	0.109	Litm Trinh hdm
+0.581	0.924	0.123	Thien Toing nhan
+0.762	0.923	0.121	Thien Ddng vumig
+0.222	0.911	0.107	Tham Lang bim
+0.402	0.911	0.055	Loc Ton
+0.760	0.913	0.119	ThiEn Lurong hdmi
+0.220	0.876	0.062	TUNGT
+0.341	0.877	0.041	THIN
+0.760	0.876	0.088	PHUC DUC
+0.879	0.874	0.043	DAU
+0.222	0.862	0.097	Thai Am nhin
+0.773	0.860	0.078	a Khicsurn
+0.776	0.850	0.068	hirSdtmhi
+0.220	0.826	0.082	TAI BACH
+0.343	0.826	0.041	MAO
+0.768	0.826	0.148	DIEN TRACH TUKi
+0.222	0.813	0.101	Thitn Phi hil
+0.766	0.812	0.101	Thai Durong hdm
+0.222	0.762	0.072	TAT ACH
+0.347	0.763	0.035	DAN
+0.405	0.763	0.072	THIEN DI
+0.517	0.765	0.045	sVU
+0.579	0.763	0.089	CIAO HOU
+0.721	0.763	0.023	T
+0.760	0.763	0.091	SUNGHIEF
+0.889	0.762	0.031	HOI
+0.404	0.752	0.072	Ti Vimito
+0.583	0.751	0.099	Thien Cermidu
+0.404	0.739	0.109	Phs Quin snig
+0.544	0.692	0.062	H.65
+0.290	0.650	0.645	NEu Thien Tuong & cung Siru, thi Cu Mon & cung Ti, ngudi
+0.214	0.629	0.719	sinh nam Quy Loc Ton va Cur Mon dong do, hoac ngudi sinh nam
+0.214	0.607	0.706	Tan Cu Mon Hoa LGc, cing la "Tai am giap an cach". （Xem hinh 66）
+0.222	0.568	0.090	SVNGHIEP
+0.366	0.567	0.021	TI
+0.402	0.570	0.094	CIAO HOU
+0.522	0.568	0.043	NGO
+0.579	0.569	0.080	THIEN DI
+0.706	0.568	0.037	MUT
+0.760	0.569	0.078	TATXCH
+0.873	0.570	0.047	THAN
+0.402	0.555	0.099	Thitn Ca mitu
+0.583	0.555	0.078	Ti vimte
+0.583	0.544	0.103	Pha Quin mucu
+0.222	0.506	0.103	DIEN TRACH
+0.343	0.507	0.043	THIN
+0.762	0.507	0.080	TAIBACH
+0.887	0.507	0.039	DAU
+0.222	0.492	0.123	Thdi Durong wurgmgg：
+0.762	0.493	0.105	ThiEn Phi binh
+0.222	0.445	0.088	PHUCDUC
+0.341	0.445	0.045	MAO
+0.762	0.445	0.060	TVNG
+0.875	0.446	0.047	TUAT
+0.234	0.430	0.070	c Khichd
+0.762	0.433	0.105	Thai Am vrmk
+0.234	0.420	0.066	hae sat ho
+0.222	0.382	0.082	PHU MAU
+0.343	0.383	0.041	DAN
+0.405	0.382	0.053	MENH
+0.581	0.384	0.088	HUYNH DE
+0.719	0.384	0.027	T
+0.760	0.385	0.076	PHU THE
+0.883	0.384	0.037	HOI
+0.222	0.370	0.115	Thitn Dbng nhan
+0.404	0.369	0.119	Thitn Tuimg mieu
+0.583	0.369	0.133	Cy Mda vurmg （LOc）
+0.762	0.371	0.107	Litm Triah ham
+0.224	0.358	0.121	Thien Luomg mitu
+0.583	0.358	0.051	Loc Ton
+0.764	0.360	0.105	Tham Lang hdm
+0.544	0.308	0.062	H. 66
+0.285	0.266	0.645	Cung than ma gip "Tai am giap an" thi cing luan giong nhu
+0.216	0.241	0.127	cung menh.
+0.287	0.221	0.641	"Tai am giap ain"， lay Thien Lurong lam "am tinh”， Thien
+0.216	0.199	0.713	Tuong lam "ain tinh"， Loe T6n hoic Hoa L6c la "tair. Nhung Loc Tan
+0.216	0.177	0.713	khong bing Hba Loc, vi neu cung ke can co Lac T6n, thi Thien
+0.216	0.124	0.232	KHAM THIEN GIAM BI CAP
+0.879	0.121	0.041	233

@@ -1,0 +1,35 @@
+0.346	0.918	0.346	• Tru6c khi kat hon, mfnh tgo lh ngubi phu nir quan tam din
+0.308	0.897	0.387	su nghitp cia minh hom lh lay chong va c6 con, nhung sau khi ket
+0.305	0.874	0.221	hon thi tro thanh nguoi phu nir npi tro.
+0.346	0.852	0.349	• Tien bac cia ngubi phu nir nay den tir nha ching holc co
+0.308	0.830	0.382	duroc tai phi mjl cach bit thuing, co the la hoanh ti hoje do tham 6.
+0.346	0.808	0.346	• Nguoi phu nir nay thuing c6 co hoi di xa holc se dit nha，
+0.308	0.786	0.385	nhumng hin nhan khong duoe hanh phic, co thE nho hon rhin ma co
+0.308	0.764	0.077	dugc taf pha
+0.349	0.721	0.346	Trong vi du nay. Vin Xuong Hoa Khoa o cung nao se dong
+0.308	0.699	0.385	vai tro gii thing bang, con quyet dinh ti pha co dupe lh do conl
+0.308	0.678	0.385	duing chinh dhng, hay lh nhio tinh hop phip che day cho cach Iam
+0.308	0.657	0.385	phi phip （nguol phu na niy se khong bi bat, cing khong bi kitn
+0.308	0.636	0.385	tung hay & tia）， va cing la dio y ca dE quyit dinh souu khi kit hin co
+0.308	0.614	0.177	ta co tro lai Jam vifc hay khongl
+0.346	0.572	0.262	6.1.5. Ban co phii la ong chi gldu c6 kh6ng？
+0.346	0.529	0.346	Ban co mfnh cach cia ong chi ion kitim duoc nhifu tien
+0.308	0.508	0.385	khong? Co di win dE cin ding cong vife mot minh? C6 bi 16 wiin rail
+0.308	0.487	0.385	sip tiem khong? Co nhimg "ske mjt nbo phai hunu y? Nhifu ngubl
+0.308	0.465	0.385	khong chiu nhin she mjt cia nhing ong chi ding nghitp, rot cufe
+0.308	0.441	0.385	ban thin phal chiu kh6, cin thit thodt von Ing. Trong thoi ki suy
+0.308	0.419	0.385	thodi kinh tE, co rat nihifu ngati tho vio nhing thanh cong nho ma
+0.308	0.397	0.385	tich liy thanh vGin dE sing Iip co nghitp c6 Iof nhuin cao, nhumng
+0.308	0.375	0.382	kihong phai ai cing thinh cing, Nhu cic ban da biet, trong ti hba，
+0.308	0.354	0.385	Hoa Lic dai bifu cho duc vong, H6a Quytn 4ai bifu cho hanh ding.
+0.308	0.332	0.385	deu co duc vong hudng len: d5i Lai, H6e Ki thi chi vf "mnbc no".con
+0.305	0.308	0.387	Hbe Khoa thi chi ve che diy. dfu thiin ve trang thai tinh. Trong cic
+0.308	0.288	0.385	cung, cung tai bach chi vE cing vifc lam an, cung quan lic.chii vel
+0.305	0.266	0.387	khi s5 cia su nghiep, cung minh la tinh caich cia menh tao, thay deu
+0.308	0.244	0.385	ia then chot quan trong quyit dinh sy thanh bal trong vifc sang lip
+0.308	0.222	0.385	co nghitp. Ngoai ra, cung huynh de lh quin vE hifn kim, oung difn
+0.308	0.202	0.382	trach thi quin ve co ciu lam vife （comg ti, xi nghitp..） Iom hay rho，
+0.308	0.178	0.385	cung no boc thi ding de xem vE su tro iuc oia ban be, cing deu rit
+0.308	0.158	0.238	inh huong dein su thinh bgi cia.sy nghitp，
+0.305	0.109	0.023	$98
+0.492	0.116	0.197	TRENG CHAU TE VI DAUSO-TO HOA PHAI

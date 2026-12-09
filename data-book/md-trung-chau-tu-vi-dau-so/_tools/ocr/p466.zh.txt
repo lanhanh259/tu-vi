@@ -1,0 +1,57 @@
+0.211	0.938	0.333	Cinh gia cat dieu tring tuong hoi，
+0.211	0.915	0.324	Thuc l0c hoang triei quan co kim.
+0.211	0.893	0.123	Dich nghia：
+0.211	0.871	0.355	Hai sao ton quy chieu menh cung，
+0.211	0.849	0.394	Thanh cao hoa mai khong xam pham，
+0.211	0.827	0.349	Lai them sao cat tring huong hoi，
+0.214	0.805	0.320	Loc an trieu dinh quan ca kim.
+0.140	0.764	0.051	TUNG
+0.290	0.764	0.023	TI
+0.312	0.764	0.078	PHU THE
+0.454	0.765	0.132	NGO HUYNH DE
+0.639	0.764	0.094	MUnMENH
+0.803	0.764	0.049	THAN
+0.140	0.750	0.115	Tbien Luong ham
+0.320	0.750	0.101	Thir Sht vupg
+0.682	0.751	0.109	Liem Triob mitu
+0.140	0.695	0.078	TAI BACH
+0.271	0.695	0.039	THIN
+0.320	0.693	0.331	Mot vi du ve cach cuc "Tir Phi trieu vien"
+0.678	0.694	0.076	PHU MAU
+0.813	0.695	0.037	DAU
+0.140	0.683	0.072	Tir Vi binh
+0.138	0.669	0.131	Tbien Ting nryg
+0.140	0.626	0.074	TAT ACH
+0.271	0.627	0.041	MAO
+0.679	0.627	0.085	PHGCDUC
+0.807	0.626	0.043	TUAT
+0.140	0.614	0.107	Thitn Ca vurpmg
+0.680	0.614	0.109	Pha Quin vemg
+0.140	0.602	0.090	Cy Mbn mieu
+0.139	0.558	0.074	THIEN DI
+0.275	0.557	0.035	DAN
+0.320	0.560	0.084	GIAO HGU
+0.456	0.557	0.039	sUU
+0.491	0.560	0.097	SU NGHIEP
+0.653	0.558	0.127	TI DIEN TRACH
+0.817	0.557	0.031	HOI
+0.140	0.544	0.109	Tham Lang hlnh
+0.322	0.544	0.107	Thhi Duog hdm
+0.680	0.545	0.109	Thito Ddngmei
+0.322	0.535	0.092	TaiAmmieu
+0.456	0.483	0.078	H. 124
+0.211	0.443	0.643	Theo Vuong Dinh Chi, ngubi xua lap cach cuc nay qua xem
+0.136	0.420	0.721	thuong chinh dieu cua cung menh, lai lay sao hpi chieu lam quy, vi
+0.138	0.397	0.622	vay day la cach cuc thuoc loai khien curong, khong ding tin.
+0.211	0.375	0.643	Thong thuing cac sach Dau So dau suy ton Bac Dau chi tinh
+0.136	0.353	0.719	Ti Vi va Nam Dau chi tinh Thien Phi, cho rang cung dugc hai sao
+0.135	0.330	0.719	ton quy nay den hoac hoi chieu nhat dinh se cat loi, difu nay la do
+0.135	0.306	0.690	qua xem trong cach danh gia Ti Vi va Thien Phi trong thu tich co.
+0.214	0.286	0.637	Nhu nbi Tir Vi la "'cai linh thieng cia van vat”（万物之具 van
+0.136	0.263	0.715	wat chi linh）；"la ngon nguon cia hiru dung”（乃有用之源流 nai hizu
+0.136	0.239	0.715	dung chi nguyin huru）："nam bo may cia tao hoa"（掌握机造化 chuong
+0.135	0.218	0.715	ac co tao hod）：“giang phic cac cung, tieu trir tram ac"
+0.135	0.195	0.713	（诸宫降福，能消百恶 chi cung giang phic, ning tieu bach ac）： va Thien
+0.135	0.173	0.715	Phi la "la sao Nam Dau co the giai ach tang them tuoitho"
+0.135	0.152	0.674	（乃南斗解厄延寿之星 Nai Nam Daiu gidi ach dien thp chi tinh），v. v..
+0.137	0.110	0.229	KH.：M THIEN GIAMBf CAP

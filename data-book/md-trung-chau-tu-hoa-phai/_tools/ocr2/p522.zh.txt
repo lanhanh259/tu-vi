@@ -1,0 +1,33 @@
+0.308	0.916	0.290	4.24. BI MAT CUA THIEN KHOC VA THIEN HU
+0.349	0.869	0.346	Khong buet ban co chu y knong, mot nguoi co tur tuong tieu
+0.308	0.848	0.387	cyc, hay lo Iang, de that vong, hing ngiy ve mjt khong tuoi aubi ma
+0.308	0.827	0.387	con bi cim xtic difu khifn? NEu thuong c6 bifu hifn nhur viy. da
+0.308	0.806	0.387	phin la cung menh hay cung phic dic co Thien Khoe hoje Thien
+0.349	0.763	0.346	Thien Khde con goi la "Kihde Thin Dinh”又规&，y nbi nguoi
+0.308	0.739	0.385	c sao nay thi minh thi duyin bec vol Iuc thin, giiu tinh cim，
+0.308	0.719	0.387	thuong c ve mjt sfu thim, thiiy chuytn cim ding thi nubc mlt la
+0.308	0.697	0.387	chd, khiin nguii ding ke ben ching bift phai nbi sao, do d6 trong
+0.308	0.673	0.233	quan he giao te ho cin phal manh me ken.
+0.349	0.652	0.346	Thien Hu con goi lh "V& Thuc Kiving Vong". y noi ngubl co
+0.308	0.631	0.387	sa0 nay thi menh hay suy nghi cao xa nhung trong rong, banh
+0.308	0.608	0.387	tnudng "chi toi". pho phiti khing thuc. Thitn Hu lh nguot tim su
+0.308	0.542	0.387	nghitm nghi. nhumg hoco luc chm nijn rit mani, tinh min ckm.cwc
+0.308	0.522	0.387	cao, rlt co thien blm va dlc tinh cia mot nghe thuit gis, nhung c6 ai
+0.308	0.502	0.144	biet duoe tam sr cia ho？
+0.346	0.480	0.349	Ngubi Thith KhSe, Thitn Ho dl dim asu vho nhing vin de
+0.308	0.456	0.387	khong the gihi quyet, ua do tuing thuing co ckth suy nghi bi quan
+0.308	0.433	0.387	Iai khang thuc t, mot dot hur danh, ching duor gi thich truy ciu
+0.308	0.411	0.146	nhing thur khong thuc te.
+0.349	0.392	0.346	Thien KhGe, Thien Hu thi menh ma cung mfnih lai. v6 chinh
+0.308	0.369	0.387	difu nguoi niy co the chilt dk bift. de bi hoang nubng （ngubi xua
+0.308	0.348	0.387	cho ring d& bi quy thin nhap）. c6 mjt s5 ding nam, ding ni thugc
+0.308	0.325	0.087	t6 hop saonay.
+0.349	0.305	0.346	Thien Kh6e, Thitn Hir la,mbe s6 sao h6 ing lan nhau, neiu tam
+0.308	0.283	0.387	Phuorg &ip ching thi luc sit thuong rit manhi ntu chi c6 mbtsaoo
+0.308	0.261	0.387	trong cung thi anh huong nhe hon. So nhat la dai vin gip Thien
+0.308	0.239	0.385	Khs. Thitn Hu, goi li "Lang dio hun”濃洋限 （han sing Bi6 ba diro）.
+0.308	0.219	0.387	trong vin nay de c6 sur ci nguoi thin sinih li tir biet, hodc co tang su
+0.308	0.199	0.385	bio hitiu, cho khong phai la van the pha tin that bai, trong 10 nim
+0.308	0.175	0.385	nay menh tao giing nhur con thnuyin trong sing gi6 ba dao, chi canl
+0.308	0.128	0.021	$22
+0.495	0.133	0.197	TRING CRAE TU SI DATI SO-TIHOA PHAI

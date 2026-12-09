@@ -1,0 +1,36 @@
+0.308	0.919	0.385	qug tich theo huring binh thuing cia tinh thin, tri tue, tri thdre （xuat
+0.308	0.899	0.387	phat tir cung quan I6c）. Lic xay ra tinh huding "Lic pha Khoa"， lay
+0.308	0.877	0.385	nurong: khoa danh gip phiEn phirc hopc bi pha hogi, vi vay hoc hanh
+0.308	0.857	0.387	khong chuyen tam, rat kho hoe Ven cao. Neu H6a Khoa （nam sinh］ o
+0.308	0.835	0.385	cung phu mat, lai tuy H6a Lic, lh phs khoa danh, lh y tuong: vi tien
+0.308	0.815	0.385	ma chud kitn tung thi phi: bolc cung phy miu np Hoa Khoa, day
+0.308	0.793	0.359	cing la g tugng: chuse quan phi, vi cung phu miu la "tha cung"，
+0.346	0.771	0.346	Nhu ds thuft, lic can cung nbo d6 khitin sao o cung phu mau
+0.308	0.749	0.385	t Hoa Ki va xung cung sit ach, thi cung do lh cung yfu the, se co
+0.308	0.727	0.385	vin de vE sirc khbe, D5i cung cia cung phu miu lh cung tit ich，
+0.308	0.705	0.385	huyin nghia cia cung tit ach lh phiin diy cia nai bing, la cai "kho
+0.308	0.684	0.385	Ion"， cing co thE noi no Lh "chi bal chin rbiert Trong cung tit bch
+0.308	0.663	0.387	khong thich thly Hoa Khow, H6a Quyin, Hoa LAc, Hba Kl. clng
+0.308	0.641	0.385	khong thich thay Tir Vi, Thien Phi hole Thii Duong, Thai Am, thfm
+0.308	0.618	0.385	chi chc sao co lien quan dih tifn bec. Trir phi Ndic t hoa （dai vin） dein
+0.308	0.598	0.385	khoi ding, hojc cung tit bch cia nguyin cuc bith thinh cung menh
+0.308	0.577	0.385	cung thi bach, hay cung quan We cia dai van, nilu khong, chc sao toa
+0.308	0.554	0.385	thi trong cung gidng nhu dang o trong kho ding Ianh. Cung phu
+0.308	0.532	0.385	mlu trong Diu S6 Ti Hoe phai lh -tha cung'， bit ci cung nio phi
+0.305	0.510	0.387	Hoa Ki nhip vio no diu se quay lal xung huing "ngi cung" （tic la
+0.308	0.490	0.385	cung tit ach）. Cho nen， "H6a Ki" bi bdn sang huabng cung tit iich，
+0.308	0.466	0.385	phuong thdkc dsi dui khbng t5t niy se kich phit cung tit ach, sinh ra
+0.308	0.443	0.385	hifu ung rat ueu cu. O dly xin nhlin manh mnfe Lin nia, vE huyin
+0.308	0.423	0.385	nghia, cung tit ach khong phii lh not chia che benh the se sinh ra
+0.308	0.399	0.387	benh, ma la tang chira nhimg dic tinh v6n khing cich nio vin dung
+0.305	0.375	0.387	hay phit huy trong cufc doil Cho nin, cung nho do phi hba Ki nhap
+0.308	0.357	0.385	cung phu miu, co the not hh moi ni luc cia cung niy se bi roi vio hs
+0.308	0.335	0.385	saul （Khong phai cung phi Hba Ki nhjp cung phu mlu xung cung tit
+0.308	0.310	0.385	ich se doi mit voi tinh trang bi pha dift ma noi chinh xac la, sf xay
+0.308	0.288	0.382	ra tinh trang khong duroc khbe manh, su vife cin thieu mot chit mi
+0.308	0.268	0.379	khing cich nio hoin thinh, holc thiy xay ra chuyin ding titc）
+0.346	0.204	0.349	Mubi hai cung cia Diu S6, chitu theo tin cung thi biet hang
+0.308	0.184	0.385	muc sur kifn no quan la gi. Cung phu the quin sE tinh cam va hon
+0.308	0.162	0.385	nhin, cung tai bach quin ve tihi bgch, cung quan ife quan ve su
+0.308	0.113	0.021	302
+0.492	0.116	0.197	TRLNG CHAL TU VIBAU SO-TU OAPHA

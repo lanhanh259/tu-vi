@@ -1,0 +1,45 @@
+0.203	0.936	0.304	• Khoi Viet hung xung cach
+0.203	0.914	0.661	Khoi Viet hung xung" hin la Thien Khbi thu menh. hoi Thien
+0.123	0.893	0.747	Vhet: hoac Thien Viet thu menh hti Thien Khoi ma dong thti gip tir
+0.123	0.868	0.663	sat, Dia Khong Dia Kiep vung pha （Xem hinh 148）. C6ica noi：
+0.207	0.847	0.179	魁飯文星守貴荣，
+0.205	0.823	0.181	何您金情不題名，
+0.203	0.802	0.181	若然星众无星殺，
+0.203	0.778	0.183	瘤疾烟霞耳自宁.
+0.201	0.755	0.114	Phien am：
+0.201	0.731	0.320	Khir Vret zan tinh thti quy tnh.
+0.201	0.707	0.294	Hi sti kim bing bat dedanh.
+0.201	0.685	0.370	Nhipc nhien tinh chung wi tinh cims.
+0.201	0.661	0.253	Co tat yen hanhitue nih
+0.201	0.640	0.129	Dich nghia：
+0.201	0.617	0.351	Khoi Viet thi menh la quy vinh，
+0.199	0.594	0.382	Sao bu6n kim bang chang de danbh，
+0.201	0.570	0.398	NEu nhu nhiEu sao kh6ng dugc cinu，
+0.201	0.549	0.347	Benh kho khbi may tykhbi th6i.
+0.458	0.505	0.090	NGOMENH
+0.641	0.507	0.039	Mii
+0.817	0.507	0.052	THAN
+0.503	0.493	0.062	Thiln vit
+0.263	0.445	0.411	THtNguti sinh gio Tl, ngty 25, thang 6. nam
+0.823	0.448	0.045	DAU
+0.314	0.430	0.181	Gisp （Ddn. Ngo, Tukr）
+0.265	0.390	0.037	MAO
+0.817	0.391	0.049	TUAT
+0.125	0.376	0.080	Khh Duong
+0.125	0.363	0.066	LaslTeet
+0.267	0.327	0.037	DAN
+0.454	0.329	0.047	sUu|
+0.657	0.328	0.025	TI
+0.832	0.327	0.035	HO！
+0.312	0.315	0.074	Thien Khou
+0.686	0.314	0.074	Dia Khong
+0.312	0.302	0.041	De La
+0.686	0.302	0.062	Dia Kitp
+0.312	0.289	0.062	Hba Tinb
+0.456	0.263	0.076	H.148
+0.201	0.220	0.667	Thifn Kh6i, Thifn Viet Ipi vE thi cir, nhung tnh chat khac voi Van
+0.121	0.197	0.749	Xurong Van Khic. Van Xuong Vin Khiic la ban thain co hoc vain, oo the
+0.121	0.175	0.749	duyra vao thuc hoc dE thi air, thufc vE "tu luc'.Con Thien Kh6i, Thien Vift
+0.121	0.151	0.749	ia "quan thi d"， khbng rhat dinh phai co hoc vin,chl cain ai vin may，
+0.121	0.132	0.747	thi hic thi cir se duoc thuan Ipi bat ngo. C6 nhan nbi： "Thien Kh6i, Thien
+0.474	0.092	0.396	TRUNG CHAU TU VI BAU BO-TAM HOF PHAI

@@ -1,0 +1,35 @@
+0.310	0.919	0.387	hon nhan duong nihien cing se xay ra kha nhifu bitn s6, cing de
+0.310	0.899	0.097	khain kh6 vi tinh
+0.354	0.854	0.149	Cu Min d cung phic dic
+0.351	0.832	0.346	Cu Min duoc goi lh "am tinh" hay "Hic im thien si, day
+0.313	0.810	0.385	khong phai noi Cy Min gian xbo am hitm, ma ngupc lai, bat kE cung
+0.310	0.786	0.387	menh co Cu Min hay cung phic dic o6 Cu Min, phin nhieu ho rat
+0.313	0.766	0.385	c6 tinh thiin chinh nghia, tinh tinh trung hju, doi voi ban be rit trung
+0.310	0.744	0.387	thinh, ve ch tinh thi hoi da nghi va hay d5 ki tr lo cho minh ma
+0.310	0.722	0.387	khong nghi den vife nhb ngwbi khkc, bung de khong coi mo, chch
+0.310	0.699	0.387	suy nghi tleu cuc, nfiu vo tinh xic pham ho, ho se khong bao gio
+0.310	0.678	0.387	quen. Ngubi Cy Mon o cung phic dirc mifng mdm Lanh Ioi, bitt noi
+0.310	0.658	0.387	chuyfn hon ngubi Cy Mon o cung mfnh. Ngubi Cur Mon o cung
+0.310	0.636	0.387	phic dirc gibng nhu dai phit thanh sifu cip, cho nin "m6t nira kia"
+0.310	0.614	0.387	Iam gl. ba con ban be dfu biet Neu ban lh ngubi phdi ngiu cia ho, se
+0.310	0.594	0.387	khong co gi la bi mit ritng tu. Cy Min vn rit min cim, da nghi hay
+0.310	0.571	0.385	thay doi， & cung phic dic rat sg H6a Ki hole c6 hung tinh chitu hoi）
+0.310	0.549	0.387	chi vE cing khitin cho ngubl ndy thm thiin cing khong yen, chuyen
+0.310	0.527	0.385	rhb xfu cang dE mit soi, khong nhing tu tim phitn nio, md cin hay）
+0.310	0.505	0.387	bdt Joi "mot nca kia'， cufe sing hon rhin duong nhien luon xiy ra
+0.310	0.481	0.056	xung dot.
+0.351	0.441	0.179	Thien Tuong o cung phic dic
+0.351	0.419	0.346	Ngubi Thitn Tudng 6 cung phic dic, bilt huing thw, con
+0.310	0.396	0.387	gioi lam cho cuic sing co g vi Neu lam wo ching thi hai nguoi hifu
+0.310	0.374	0.387	biet nhau, qug trong nhau, the cia thin gis hai nha tuong duong
+0.310	0.352	0.385	nhau, nen vE giao Iunu khing c6 vin dE gi qui kin, ngupc lai con co
+0.310	0.332	0.387	the quan tim gidp di rhau, cuf sing in ai. Nhumg tuy Thien
+0.310	0.310	0.382	Tuong tinh cach vimg vang, hoa hop, nhung Iai thitu tinh doc lap，
+0.310	0.290	0.385	lic gip chuyin thrimg thiftu quyet doin, khing c6 chi kitin; bieu
+0.310	0.268	0.385	hitn be ngoai tring co ve rat nguyen thc, trung thurc via chin thinh，
+0.310	0.244	0.385	nhung trong ling ho co thuabs do riing, se khing bao gio hi sinh loil
+0.310	0.224	0.387	ich cia minh; nhat 1a hic co sit tinih chieu hji hay gisp cung, thij tinh
+0.310	0.202	0.385	tu tur tur loi cing 16 ro, con de choce thi phi, cu cho lh ban than dam
+0.310	0.180	0.387	ganh vic trach nhifm, nhug ii de xuoi theo chieu gi6 hojc thay
+0.310	0.158	0.387	moi noi cii, rat co tinh chat cia trin the. Cho nin Thien Tuing bat ke
+0.497	0.116	0.200	TRLNG CHAE TC W BAU SO-TU HOA PHAI

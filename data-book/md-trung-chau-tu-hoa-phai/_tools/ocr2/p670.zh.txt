@@ -1,0 +1,31 @@
+0.349	0.918	0.346	Neu can cung phu the cia nguoi iy la Nham, phi H6a Loc
+0.308	0.897	0.249	nhip cing tai bach （Thien Liong Hoa Lid：
+0.349	0.874	0.346	C6 the ho thich nguoi Isn tufi, trong oo we chinh chin, vimng
+0.308	0.852	0.387	vang hon ho: ho cing khong thich miu nguii khong thong minh
+0.308	0.830	0.387	Lanih loi, ninumng tuyet doi ding nsi nhufu, cing dimg co nhing dong
+0.308	0.808	0.387	thic khinh sust: nhung trubc mnjt ho thia Lim tin ng6e, cho tuyet dai
+0.308	0.785	0.087	dung gibo hogt
+0.349	0.742	0.346	Neu can cung phu the cia ngubi iy lia Quj. phi Hba Loc
+0.308	0.721	0.231	nhip cung tai bach （Pha Quin Hoa Lfck：
+0.346	0.699	0.349	Ho thich mlu ngubi c6 tinh rit oe,rat co "sit khi"， thfm
+0.308	0.675	0.385	chi lh nhimg ching trai hay co gli hoi "vui we"， nuyft dsi sdng khofl
+0.308	0.655	0.385	mau le, dit khodt, co nghis khi woi ban be, khbng Lai nhhi, li thoi rfe
+0.308	0.633	0.385	roi. NEiu ban yiu ngubi nay, tu ban phli gan da va hio sing Ldm, vil
+0.310	0.613	0.379	ve co ket qud bat ngb; nhurg c6 l nguoi ngoli se ngac nhitn, do-
+0.308	0.593	0.259	khdi se t hbi lQ cia ban sso mi thiip deh the？
+0.349	0.547	0.344	MuSin hip din ngubi minh yeu, chlc chin phai co dilm tot
+0.305	0.481	0.103	gbic ngon d5o Ion
+0.346	0.460	0.346	Trin Ih thult phuong phip xem mau ngubi ma minh tao yeu
+0.308	0.438	0.385	thich, liy tnuing hop can cung phiu the phi Hbs Lix nhap cung tii
+0.308	0.416	0.385	bach Lam vi du dE phin tich. Thiur ra, chc sao kihke va cke cung khsc
+0.308	0.394	0.385	cing c6 thc dung cia no. Vi du nhu cing la can cung phu the khien
+0.308	0.372	0.385	Tham Lang Hos Lic, nfiu Tham Lang o cung tai bach, thi co kha
+0.308	0.348	0.385	ning la cong tir an choi hay nguti phu nir quyin ri: nhung neu
+0.308	0.328	0.385	Tham Lang H6a Lix nhip cung quan kc, thi bith thanh ngubi day
+0.308	0.306	0.146	sing kitin trong cing vifc.
+0.346	0.266	0.272	6.3.8.Tiah yfu that sg bay tish yfu mi muji？
+0.349	0.221	0.341	*Tor bi tithg set ai tinh dinh tring! Sou khi sing chung，
+0.308	0.200	0.385	"ngubi aijy cur xi kiing nhur tru6e kia? Duing nhur "t6i chua hifu
+0.308	0.178	0.385	gi vE "nguoi iy.. Ldc tinh yeu vin mbi chimn no, thuc ra rat kh6
+0.305	0.157	0.387	phan bift day Ia tinih yeu that su hay tinh yeu me mupi: de vi nung
+0.492	0.113	0.200	TRUNG CHAE T NI DAU SO-TO HOA PHLAI

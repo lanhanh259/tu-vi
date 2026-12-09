@@ -1,0 +1,37 @@
+0.212	0.918	0.576	vai tro khh quan trong trong vifc dinh ra quyet sach hay hoic do.
+0.212	0.895	0.509	Trring hop cung thitn di co Hoa Khoa, la co quyet sfch hay，
+0.275	0.873	0.513	（6） Tiap theo tren, vi cung phic dirc con chi ve himg thi val
+0.212	0.852	0.580	thi hieu cia minh tao; nen trong truong hop cung thien di oo Hoa
+0.216	0.828	0.572	Khoa la chi ve menh tao co phaim cach cao, himg thi vi thi hitiu rat
+0.212	0.807	0.491	Lanh manh, co noi ham, pham chat cufc sbng cing khd t6t.
+0.271	0.783	0.517	（7） Cung thien di la cung vi bieu hien cia cung phu-the, Hoa
+0.216	0.762	0.572	Khoa & cung thien di, c the thay ngubi phot ngiu.c6 sd hoe tinh
+0.216	0.740	0.576	chuyen, loi noi cir chi cia ho rat co phep tac. Do tac dung cia H6a
+0.216	0.718	0.576	Khoa, ngubi phai ngiu khong phbi la thuong nhan, cing it co kha
+0.212	0.695	0.576	nang tu kinh doanh: do d6, thuing thuing oo thE luan nguitl phai
+0.212	0.675	0.409	ngiu sau khi ket hon van duy tri nghit nghiep co.
+0.275	0.652	0.517	（8） TiEfp theo tren, cung thiln di di th cung vi bifu hien cia
+0.212	0.628	0.576	cung phu the, con co Hon Khoa d trong d6 ho ve. lh cha ve ngudi
+0.216	0.608	0.576	phoi ngdu trhm on, co I phep. hai nguil sding voi nhiau trong sw t6n
+0.212	0.585	0.576	trong IEn nhau; di Hon Ki ［dat van） nhap cung thifn dl gitg hai
+0.216	0.563	0.576	nguii vln trb chuyin trao ddi vei nhau, tinb cam khong den ndt do
+0.216	0.540	0.416	vo, trir phi cung phic dte co tuong, bifn hoa khidc，
+0.275	0.517	0.513	（9） Vi Hoa Khoa o cung thien di, menh tgo Lim cho ngwod ta
+0.216	0.495	0.572	cb cim giic ho la ngubi co ngin ndp, philn nhitu dau bifu dot dugc
+0.216	0.472	0.572	cich suy nghi cia minh mot chch hiru hifu, de Jai Sin tupng t6t noi
+0.216	0.448	0.346	nguoi khdc, quan he giao t rit kha quan.
+0.275	0.425	0.513	（10） Ldic cung thien di thiy Hoa Ki se tfin cong cung menh，
+0.212	0.402	0.576	nhung d cung thien di thiy Hou Khoa thi co the hda giii sue cong kich
+0.216	0.382	0.576	cia Hoa Ki. Xet o mot goc do khhc, ngudi co H6a Khoa d cung thien
+0.216	0.358	0.576	di. phin nhieu c6 duyin voi ngudi o ben ngoui, trong v6 hinh con co
+0.216	0.335	0.401	the hoa giai mim tai ach, nho viy mi it gip hoa.
+0.275	0.313	0.513	（11） Tiep theo trin, luin vie mim tai ach, cung thien di chi vi
+0.216	0.290	0.572	tai nan giao thong va co lien quan den tinh mang. Cung thien di co
+0.216	0.268	0.572	Hoa Khoa, dudi sur bho ve cia H6a Khoa, bin than menh tao it khi bi
+0.216	0.245	0.572	tai nan giao thong, du bi tai nan phin nhieu clng h6a hiim thinh
+0.216	0.223	0.041	yen.
+0.279	0.177	0.513	Tren la gioi thieu cac y tugng co bin, khong chi van dung o
+0.216	0.157	0.572	tir hba ［nam sinh］， ma con co thE van dung o tir hba ［dai vanj. Do d6，
+0.216	0.133	0.572	Iic manh ban chuytn dong, cic tinh huong phi hoa duong nhien se
+0.216	0.090	0.156	KHAM THIEN BINGHI
+0.751	0.082	0.033	197

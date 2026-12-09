@@ -1,0 +1,29 @@
+0.268	0.920	0.223	- Cung tai bach tu Hoa Ki：
+0.264	0.898	0.524	Von lieng it, khong c6 "kho tien"， can phai tu I6p, phin dau
+0.208	0.878	0.119	de kitm tien.
+0.264	0.832	0.171	（3） Cung quan loc
+0.264	0.810	0.524	Cung quan lic la cung vi tai bach cia cung tai bach, nen co
+0.208	0.788	0.260	the xem tfen ding vho vifcgi.
+0.264	0.767	0.398	- Cung quan J6c phi H6a Ki nhap cung menh：
+0.268	0.745	0.517	Kitm dugc tien se de danh, tlet kiem; keo kiet, khong tieu xai/
+0.216	0.723	0.572	Ngoai ra con phai xem huong di cia Loc Quyin Khoa, de biet co the
+0.212	0.702	0.212	cd si tien I6n hay khong.
+0.275	0.678	0.394	• Cung quan Ioc phi Hoa Ki nhip cung thien di：
+0.275	0.657	0.461	Tieu nhieu tfen o ben ngohi, khong co du di danh dum.
+0.271	0.633	0.405	- Cung quan Joc phi H6a Kinhap cung tai bach：
+0.268	0.612	0.520	Kidm duge tien se mang tien dilu tu titp vio sur nghitp, de
+0.208	0.590	0.082	kitim loi
+0.264	0.567	0.528	•Cung quan Ic cia dai van co Hoa Ki ［dai van］ holc bi Hoa
+0.212	0.545	0.167	Kifluu nien） xung：
+0.268	0.525	0.141	Cha ve hao tal.
+0.268	0.503	0.238	•Cung quan Joc tw H6a Ki：
+0.268	0.480	0.524	Ding tien khong tet kifm, kitim duge bao nhifu tieu biy
+0.208	0.457	0.584	nhieu, ngubi phoi ngiu cang thich teu tfen, khong c quan nifm de
+0.212	0.437	0.052	dhnh.
+0.268	0.392	0.517	5.3.4. Yaghian cia hifn tuyng phi Hoa Kj nhgp cung phy miu
+0.279	0.348	0.506	Cu moi 10 nim thi qua dai van khac, lic lugn dodn cat hung
+0.216	0.328	0.569	hoa phic cia dai vin, ban cin phai cin cir ti hoa ［dai vin） di luar
+0.268	0.172	0.520	Hoa Ki ［nam sinh］ 6 "nga cung" Ia "thu vao"， con Hoa Ki
+0.216	0.152	0.572	Inam sinh］ & "tha cung" thi se xung kich "ngi cung" （thu ve）： tai sao
+0.212	0.107	0.160	KHAM THIEN BINGHI
+0.747	0.098	0.037	279

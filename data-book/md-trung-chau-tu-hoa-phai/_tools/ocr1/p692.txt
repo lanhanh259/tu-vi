@@ -1,0 +1,35 @@
+0.216	0.917	0.186	9.1. MẸNH VÀ VẬN
+0.275	0.870	0.509	Những người sinh cùng năm, cùng tháng cùng ngày.
+0.216	0.850	0.572	cùng giờ, cùng giới tính, sẽ có mệnh vận giống nhau? Rất nhiều
+0.216	0.827	0.572	người nghi ngò điều này, trong đó có cả những nhà nghiên cứu
+0.216	0.807	0.572	mệnh lí đã lâu năm. Một số nhà mệnh lí đưa ra vài lí do để bố
+0.216	0.783	0.572	sung, vi dụ như: vì diện tướng khác nhau, bối cảnh sinh trưởng
+0.216	0.760	0.569	khác nhau, địa điếm sinh ra khác nhau, v.v... cho nên, tuy sinh
+0.216	0.735	0.569	cùng năm, cùng tháng, cùng ngày, cùng giò, cùng giới, tính, mà
+0.216	0.715	0.569	vẫn có mệnh vận khác nhau. Thực ra đáp án của vấn đề này là
+0.216	0.693	0.569	"họ có mệnh vận giống nhau". Tứ Trụ Từ Bình hay Tử Vi Đấu
+0.216	0.672	0.565	Số lúc luận mệnh đều căn phải có thông tin năm, tháng, ngày.
+0.216	0.648	0.569	giờ sinh chính xác, còn các nhân tố khác rất ít có người hỏi đến,
+0.216	0.627	0.569	vì mục đích chủ yếu của việc đoán mệnh là tìm rạ các khúc
+0.216	0.605	0.539	tuyến của lịch trình tâm lộ, điều mà cố nhân gọi "mệnh vận".
+0.271	0.583	0.513	Người có cùng năm tháng ngày giờ sinh, các khúc tuyến
+0.216	0.560	0.565	mừng giện buỗn vui trong lịch trình cuộc đời ắt sẽ không khác
+0.216	0.540	0.569	nhau, tuy họ có thể làm việc ở các lãnh vực khác nhau, bối cảnh
+0.216	0.517	0.569	cuộc sống cũng khác nhau, thậm chí tài sản ít hay nhiều cũng
+0.216	0.493	0.565	khác nhau, nhưng trong quá trình tâm lộ, độ câm thụ, mức độ
+0.216	0.470	0.565	thóa mãn hay bất mãn về cuộc sống, đều sẽ có cùng một dạng
+0.216	0.448	0.428	khúc tuyến, cũng tức là, có cùng một mệnh vận!
+0.275	0.427	0.509	Xem xét nhiêu mệnh bàn Đầu Số, chúng ta sẽ phát giác người
+0.216	0.405	0.569	sinh năm khác nhau lại có mệnh bàn găn như là giống nhau về tính
+0.216	0.382	0.569	chất, chỗ khác nhau chi là tứ hóa (năm sinh], điều này sẽ cấu tạo
+0.216	0.358	0.569	thành những xu hướng cuộc đời khác nhau. Hai mệnh bản như vậy.
+0.216	0.335	0.569	nhiều người sẽ cho rằng hai người này sẽ có mệnh vận giống nhau,
+0.216	0.315	0.569	thực ra, đây là kết luận của những người nghiên cứu Đầu Số không
+0.216	0.293	0.569	chuyên sâu, đổi với người có tâm thật sự đối với mệnh lí học thì họ
+0.216	0.268	0.565	sẽ phân biệt được điểm khác nhau giữa hai trường hợp này, chó
+0.216	0.250	0.569	không chỉ căn cứ vào tính chất của các sao mà diễn giảng chung
+0.216	0.225	0.569	chung. Vì hai người này tuy có "phăn cứng" là cùng một dạng (tố
+0.216	0.203	0.569	họp sao giống nhau), nhưng trong cuộc đời, hướng nỗ lực của họ
+0.216	0.182	0.565	vẫn có thế khác nhau hoàn toàn. Đây đêu do tác động của tứ hóa,
+0.216	0.160	0.569	cung có tứ hóa [năm sinh] tọa thủ sẽ định trong cuộc đời của một
+0.743	0.105	0.033	693

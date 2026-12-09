@@ -1,0 +1,37 @@
+0.346	0.919	0.346	- Cung tướng mạo: xem hình dạng ngũ quan, diện mạo, là
+0.308	0.901	0.385	những bộ phận thế hiện rõ tính di truyền (vì nó là cung vị thiên di
+0.308	0.877	0.097	của cung tật ách).
+0.346	0.855	0.349	- Chủ về dòng họ, nơi sinh ra, môi giới, hoặc dùng trí tuệ để
+0.308	0.833	0.387	kiếm tiên (lúc luận về "tài quan", luận vẽ "thiên tài" (tức tiên thu
+0.308	0.813	0.310	nhập không thường xuyên) cũng dùng cung phụ mẫu.
+0.349	0.769	0.344	(2) Hàm nghĩa đặc định của cung vị phụ mẫu sau khi chuyến
+0.308	0.749	0.033	hoán:
+0.346	0.727	0.346	- Cung phụ mẫu là cung vị phụ mẫu khi cung mệnh lập thái
+0.305	0.705	0.387	cực; dùng đề xem cá tính và cách cục cao thấp của cha mẹ; chủ về
+0.305	0.682	0.387	duyên phận giữa mệnh tạo với cha mẹ hoặc cấp trên, xem dây mỏng
+0.308	0.660	0.382	thế nào. Cung phụ mẫu cũng là cung văn thư, xem về công danh học
+0.310	0.640	0.382	lực của mệnh tạo; xem hình dạng ngũ quan, điện mạo bẽ ngoài và
+0.308	0.618	0.126	chỉ số 1Q cao hay thấp
+0.346	0.598	0.346	- Cung phụ mẫu là cung vi phúc đức khi cung huynh đệ lập
+0.308	0.574	0.385	thái cực; dùng để xem phúc phận, đức tinh, quan niệm, lí tưởng, thị
+0.305	0.556	0.156	hiếu, tâm trạng của anh em.
+0.346	0.532	0.346	- Cung phụ mẫu là cung vị điên trạch khi cung phu thê lập
+0.305	0.512	0.387	thái cực; dùng để xem "kho tiến" của người phối ngẫu, và bối cánh
+0.305	0.488	0.387	gia đình của người phối ngẫu. Cũng chủ về hôn nhân tinh duyên.
+0.305	0.466	0.387	cung phụ mẫu là nơi hôn nhân quy về, cho nên chủ vẽ danh phận
+0.305	0.446	0.374	của hồn nhân và giấiy đăng kí kết hắn, sinh hoạt hôn nhân gia đình.
+0.344	0.423	0.349	- Cung phụ mẫu là cung vị quan lộc, cùng là cung vị "khí số"
+0.305	0.397	0.387	khi cung tử nữ lập thái cục. Lúc xem cung tứ nữ thì nó là cung vị
+0.305	0.377	0.387	họp tác, phảm hợp tác tốt hay xấu đêu có thể thấy ở đây cung phụ
+0.305	0.359	0.387	mẫu; còn dùng để xem học lực của con cái, vận thế sự nghiệp và biếu
+0.305	0.337	0.092	hiện của con cát
+0.344	0.315	0.349	- Cung phụ mẫu là cung vị nó bộc khi cung tài bạch lập thái
+0.305	0.293	0.387	cực; dùng để xem tình hình tiên bạc của chúng sinh giao dịch, biến dị
+0.305	0.271	0.387	thế nào; cung phụ mẫu trong trường hợp này chủ về tinh hình tiên
+0.305	0.251	0.387	bạc cát hung, tăng giảm thế nào, có liên quan đến chỉ phiếu, khế ước;
+0.305	0.227	0.385	thường thấy tiên bạc thất bại ở cung phụ mẫu là có liên quan đến
+0.305	0.204	0.177	văn thư khế ước, giấy bảo đảm.
+0.346	0.184	0.346	- Cung phụ mẫu là cung vị thiên đi khi cung tật ách lập thái
+0.308	0.163	0.385	cực. Cung phụ mẫu còn là tướng mạo cung chủ về tật ách của tâm
+0.308	0.113	0.021	306
+0.495	0.116	0.195	TRUNG CHAU TU VI BAU SO - TU HOA PHAI

@@ -1,0 +1,34 @@
+0.138	0.939	0.719	bán, thân hình cao thấp, mũi và gò má cao thấp, có lỏng tóc ki lạ mọc
+0.138	0.916	0.719	hay không, có bởt hay nốt ruối gi không, nhãn thăn trong hay đục và
+0.138	0.896	0.721	hình dạng mất thế nào, v. v.... Những đặc trưng này chẳng theo tuổi
+0.138	0.872	0.298	tác mà thay đổi nét căn bén.
+0.216	0.850	0.641	Còn hinh dạng hậu thiên thì có liên quan đến tuổi tác, thay
+0.136	0.829	0.725	đối rõ răng nhất là mập ốm, ngoài ra còn bao gồm việc có phá tướng
+0.138	0.806	0.723	hậu thiên hay không. Màu da vì sinh hoạt hậu thiên mà thay đổi, cho
+0.136	0.784	0.725	tới tàn nhang, mụn, nất ruỡi đen, thậm chí các đặc trưng sinh lí như
+0.136	0.762	0.725	có cận thị, loạn thị, lòa mắt hay không. Các dấu hiệu như vậy đều có
+0.135	0.741	0.391	thể kiếm tra ở các sao của cung thân.
+0.216	0.718	0.643	Nhưng có một số đặc trưng thuộc tính di truyền thi nên kiẽm
+0.138	0.695	0.719	tra ở cung phụ mẫu, cổ nhân gọi cung phụ mẫu là "tưởng mạo
+0.131	0.672	0.727	cung", tức là có thế dùng cung vị này đẽ xem hình thái cơ bản do cha
+0.136	0.649	0.723	mẹ di truyền (thậm chi bao gồm cả bệnh di truyển). Vì vậy khi giảm
+0.136	0.627	0.667	định phân biệt mệnh bản cũng cản phải tham khảo cung vị này.
+0.216	0.605	0.641	Liên quan đến các sao hiễn thị về hình thể và tinh cách, cổ
+0.138	0.584	0.721	nhân có thiên "Hình tính phú" đã đưa ra nhiều đặc trưng, bạn đọc có
+0.138	0.560	0.721	thế xem đẽ tham khảo. Nhưng đáng tiếc là thiên này chi chú trọng
+0.138	0.539	0.721	sao mà không đề cập tinh hệ, cho nên khi ứng dụng bị giới hạn.
+0.136	0.516	0.723	Nhưng ngay cá bí quyết của phái Trung Châu truyền Lại cho Vương
+0.136	0.495	0.723	Đình Chi cũng thiên nững vẽ các sao. Vê tư liệu liên quan đến việc
+0.138	0.470	0.721	giáan định phân biệt hình dạng và tướng mạo bằng tinh hệ, Vương
+0.138	0.450	0.647	Đình Chi có ghi chép được một số nhưng vẫn chưa tưởng tận.
+0.140	0.387	0.251	21. HÌNH TÍNH PHÚ
+0.220	0.342	0.637	Dưới đây là trích những câu trong Hình tinh phú có liên quan
+0.140	0.320	0.719	đẽn hình dáng, diện mạo, và tính cách, có kèm phẩn chủ giải của
+0.140	0.298	0.719	Vương Đình Chi, những câu không có liên quan đến các nội dung kẽ
+0.142	0.277	0.244	trên đều được lược bỏ.
+0.220	0.233	0.142	Nguyên văn:
+0.222	0.212	0.298	****+4,**4*x*.
+0.220	0.190	0.510	Nguyễn phaù Tứ Vi để toạ, sinh vi kiệu trọng chi dung.
+0.220	0.169	0.127	Dịch nghĩa:
+0.482	0.129	0.374	TRUNG CHÂU TỪ VI BÀU SỐ - TAM HỢP PHẢI
+0.140	0.117	0.039	163

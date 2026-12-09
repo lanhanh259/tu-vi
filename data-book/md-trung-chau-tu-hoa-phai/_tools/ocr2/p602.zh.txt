@@ -1,0 +1,34 @@
+0.351	0.919	0.279	（2） Cach cuc khing thich hop sing lip co nghitp：
+0.351	0.882	0.146	Cung quan Ioc co H6a Ki：
+0.349	0.860	0.344	Trong cung quan Wk thiy Hoe Ki la co g tuong "mubn yin
+0.308	0.838	0.385	on" va 'sg mgo hiem". Dbi voi ho, cing vifc la trong tim cia cupr
+0.310	0.816	0.382	soing, cin phai co cing vifkc nhat dinh rait sp mit cing vifc Gn dinh
+0.310	0.795	0.382	Do do, di ho rat het minh vi cing vikc, nhumg thai dp lai rat bao thi.
+0.310	0.773	0.382	muGin ho roi khoi mot cing vife （n dinh de di lam cong vife khic ma
+0.310	0.751	0.382	ngay mai khong biet se ra sao, thi dit khodt lh khong dugc. Vi viy
+0.308	0.729	0.385	ho wtin khdng thich hop sing lip co nghitp. NEu H6a Ki ma con thay
+0.310	0.705	0.382	Kinh Duong, Di La, Hoa Tinh, Linh Tik, thi bin thin co tinh khi ratl
+0.308	0.682	0.385	kho doan. Neu gip Hoa Ki dong cung voh Dia Khong holc Dia Kiep，
+0.308	0.663	0.315	chi vE khong thudn loi togi g. cin thuing bi thit nghitp.
+0.349	0.625	0.203	Cung quan loc co Thien Co Hoa Ki：
+0.349	0.603	0.346	Nguoi nay tinh tinh min cim, hay suy hon tinh thiet Jam cho
+0.308	0.581	0.385	bin thin phai chiu dp lurc qus Vin, them vio do con thitiu chi kithn，
+0.308	0.557	0.387	thitiu dang khi, do do thuing thuing aing khfu thi co thia, nhimg
+0.308	0.535	0.385	diing thi thi bat tic. Neu ho sing Iip co nghitp, khong nhing bin
+0.308	0.515	0.385	thin bat hanh, ma ding sr hay thule clp dfu sf the thim. Vi vay
+0.308	0.492	0.231	nen di lim huong luong thi blo dim hon.
+0.349	0.456	0.208	Cung thi bach co Lie TOn va H6a Kf：
+0.349	0.434	0.344	H6a Ki 6 cung ti bach vin c6 y tuong "thiu vho"， con Loc
+0.308	0.411	0.385	Ton thi chu ve ban thin bi gior han: luc cung tai bach cua luu nitn
+0.308	0.389	0.385	hay dai vin dong thoi xuit hitn Li Ton va H6a Ki trong lic sang
+0.308	0.367	0.385	IGp co nghitp minh to thuong thuong tu troi tay trot chan, tu 8i0
+0.308	0.347	0.385	han minh, khing dim co nhimg ding thai to tat, cing khong dim
+0.308	0.325	0.385	dbie toin iuc xung kich trong su nghifp. do do ho nen di lam vikc
+0.308	0.303	0.185	huing luong on dinh thi tot hon.
+0.349	0.266	0.151	Cung huynh de c6 H6aK
+0.349	0.246	0.344	Cung huynh de dupc xem lh "kho tien"， cung no bic la chir
+0.308	0.222	0.385	ve bgn be. NEu trong cung niy co H6a Ki rat ki hop tac voi ben be
+0.308	0.200	0.385	dE tao dung co nghiep: co the khing phai vi ho khong co tien, mi vil
+0.308	0.178	0.385	khong co ban be t6t, hojc ch tai dtu khong co, diu tur that bai con
+0.308	0.158	0.195	phai hoin tifn cho mot dam ke thi.
+0.308	0.109	0.023	602

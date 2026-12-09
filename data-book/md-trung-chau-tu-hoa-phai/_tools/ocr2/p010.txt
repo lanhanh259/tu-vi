@@ -1,0 +1,36 @@
+0.308	0.918	0.387	hướng, dựa vào vòng chu thiên 360 độ, chia đêu làm 12 phận (mỗi
+0.308	0.897	0.387	phận là 30 độ), tức là 12 phương vị địa chỉ. Như cung vị Ngo luôn ở
+0.308	0.875	0.128	phía trên của tịnh bàn.
+0.349	0.852	0.346	Văn đề "xung" và "tam họp" của địa chi tức là mỗi quan hệ
+0.308	0.828	0.387	góc độ giữa hai cung vị: có cung vị mói cầu tạo thành góc độ. Nếu
+0.308	0.806	0.387	cung vị Tỉ là 0 độ, thì cung vị Ngọ là 150 độ; cho nên địa chí lục xung
+0.308	0.786	0.387	theo Từ Bình mệnh lí học là mỗi quan bệ giữa cung vị A - cung vị B
+0.310	0.764	0.385	- 180 độ. Nhưng trong Bác phái Từ Vi Đầu Số; thì mỗi quan hệ giữa
+0.308	0.741	0.387	cung vị Tỉ và cung vị Ngọ còn là mỗi quan hệ giữa "bản cung" và
+0.308	0.722	0.385	" đõi cung". Ô đây có một điêu cân lưu ý, rõ răng mỗi quan hệ giữa
+0.308	0.700	0.385	Tỉ và Ngo là mỗi quan hệ của cung vị nhưng người ta lại gọi là "bán
+0.308	0.678	0.385	cung" và "đõi cung", vì như đã thuật ở trên, cung vị là bất động.
+0.308	0.657	0.385	nhưng 12 cung chức thì có thể động. "bản cung" và "đổi cung" ở đây)
+0.308	0.636	0.192	còn bao gồm nghĩa của cung chức.
+0.349	0.614	0.344	Mười hai cung vị có thế chỉa ra như sau: Tỉ Ngo Mão Dậu là
+0.308	0.593	0.385	tử chính địa hay "Từử Tuyệt địa", hoặc "Tủ Bại địa": Dẫn, Thân, Tì.
+0.308	0.572	0.387	Họi là "Từ Sinh địa" hoặc "Từ Mã địa": Thìn Tuất Sữu Mùi là "Từ
+0.308	0.549	0.385	Khố địa". Tỉ Ngo Mão Dậu thuộc "thiên", vì "thiên" mở ra ở Tỉ. Thìn
+0.308	0.529	0.385	Tuất Sửu Mùi thuộc "địa", vì "địa" đông lại ở Sửu. Dần, Thân, TL.
+0.308	0.507	0.259	Họi thuộc "nhân", vì đời người bắt đâu ở Dần.
+0.349	0.483	0.344	Cung Dẫn trong Từ Vi Đấu Số, có rất nhiêu cách an đêu lấy
+0.308	0.463	0.385	cung Dẫn là điểm xuất phát, như an cung mệnh thì lấy cung Dân
+0.308	0.441	0.385	đếm thuận đến tháng sinh rồi đếm nghịch đến giò sinh. Đây là vì đòi
+0.308	0.419	0.385	người bắt đâu ở Dần. Nếu cung mệnh ở Dân, cung tài bạch ở Tuất,
+0.313	0.396	0.374	ung quan lộc ó Ngọ, góc độ Dân Ngọ Tuất gọi là tam họp, còn gọi l!
+0.313	0.377	0.374	am phương: mà bất cứ nhóm tam hợp nào cũng đêu có "thiên, địa)
+0.349	0.333	0.344	"Thiên, địa, nhân" tam tài hoàn bị thì có thể luận cát hung.
+0.310	0.310	0.382	Cho nên Hợi Mão Mùi cũng cầu tạo thành tam tài "thiên, địa, nhân".
+0.308	0.288	0.385	Nếu cung mệnh ở cung Mùi thuộc "địa", thì cung mệnh chịu ảnh
+0.308	0.268	0.385	hưởng của khí trường địa chi. "địa tải vật" (đãt chở vạn vật) người
+0.308	0.244	0.133	này khá vất và, bảo thủ.
+0.349	0.224	0.344	"Từ chính" vốn là các cung "mệnh di tử điên", nhưng lúc goi
+0.310	0.200	0.382	"tam phương tứ chính", tức là các cung tam hợp cộng thêm đổi cung.
+0.308	0.180	0.387	Nhưng khái niệm "tam phương tứ chính" không giỏi hạn ở băn cùng
+0.310	0.158	0.382	"mệnh tải quan di". Lấy cung từ nữ ở Họi làm ví dụ, tam phương tứ
+0.497	0.120	0.195	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHẢI

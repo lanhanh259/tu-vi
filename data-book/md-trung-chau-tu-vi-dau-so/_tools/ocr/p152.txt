@@ -1,0 +1,33 @@
+0.207	0.937	0.156	- Nguyệt Đức
+0.209	0.915	0.456	Hóa giải hung hại, trợ cát. Chủ về nhân từ.
+0.207	0.891	0.158	- Trưởng Sinh
+0.209	0.868	0.637	Chủ về sinh sôi phát đạt. Rất ưa có Thiên Cu đỗng độ, chủ và
+0.131	0.845	0.304	tài trí. Không sọ các sát tinh.
+0.207	0.823	0.117	- Mộc Dục
+0.209	0.800	0.639	Chủ về đào hoa, nhập cung phu thể thì chủ về hòa hợp hạnh
+0.133	0.777	0.222	phúc, kị ở cung Dậu.
+0.207	0.756	0.125	- Quan Đới
+0.209	0.732	0.641	Chủ về hi khánh (chuyện mừng). Lợi về quan khánh (chuyện
+0.133	0.711	0.719	mừng thăng quan tiến chức), lợi về quan lộc. Ưa ở cung mệnh hay
+0.133	0.687	0.116	cung thân.
+0.207	0.667	0.131	- Lâm Quan
+0.209	0.645	0.542	Chủ vẽ hi khánh (chuyện mừng). Ở 12 cung đều cát.
+0.207	0.623	0.134	- Đế Vượng
+0.211	0.602	0.497	Chú vẽ phách lực và thể chất. Ở 12 cung đều cát
+0.209	0.576	0.062	- Suy
+0.211	0.556	0.474	Chú về suy sụp, hư hỏng và dãn dẫn suy tàn.
+0.209	0.534	0.079	- Bệnh
+0.214	0.510	0.191	Chủ về bệnh yếu.
+0.209	0.488	0.055	- Tử
+0.213	0.465	0.645	Chủ vẽ không có sinh khí; kị nhập cung mệnh, cũng kị nhập
+0.136	0.442	0.388	trước hay sau cung mệnh một cung.
+0.211	0.419	0.060	- Mộ
+0.216	0.398	0.641	Chủ vế lực ngấm. Ưa vào cung tài bạch và cung sự nghiệp.
+0.136	0.374	0.411	Bất lợi đối với Hóa Khoa, Hóa Quyền.
+0.211	0.350	0.088	- Tuyệt
+0.215	0.328	0.165	Chủ về cô độc.
+0.211	0.306	0.074	- Thai
+0.215	0.282	0.641	Chủ vế thêm vinh dự. Kị không vong, không ưa vao vàn
+0.138	0.255	0.080	vượng.
+0.211	0.234	0.103	- Dưỡng
+0.215	0.213	0.410	Chú vẽ nuôi nắng. Ở 12 cung đều lợi.

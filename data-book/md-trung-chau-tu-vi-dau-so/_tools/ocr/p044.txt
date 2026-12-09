@@ -1,0 +1,37 @@
+0.129	0.936	0.530	ăn lương, thích hợp lao tâm hay thích hợp lao lực.
+0.203	0.914	0.657	- Cung điển trạch: Luận đoán vận thế mua nhà cửa đất đai, có
+0.127	0.892	0.591	thừa kế di sán hay không, hoàn cảnh cư trú tốt hay xấu.
+0.201	0.868	0.659	- Cung phúc đức: Luận đoán tình hình hưởng thụ tinh thần
+0.127	0.846	0.735	và hoạt động tư tưởng của mệnh tạo, do đó có thể biết được sở thích,
+0.127	0.823	0.733	nhân phẩm cao hay thấp, cũng có thể luận đoán mệnh tạo thuộc mẫu
+0.127	0.801	0.733	người hiếu động hay hiếu tĩnh, hay thuộc mẫu người bề ngoài thì ưa
+0.127	0.778	0.495	náo nhiệt, nhưng nội tâm lại ưa yên tĩnh, v.v...
+0.201	0.756	0.661	- Cung phụ mẫu: Xưa gọi là "cung tướng mạo", luận đoán về
+0.127	0.731	0.735	tướng mạo của mệnh tạo; vì cơ địa tiên thiên của một người là thụ
+0.125	0.709	0.737	hướng từ cha mẹ (trong đó có cả tướng mạo), nên về sau cổ nhân đổi
+0.125	0.687	0.737	thành "cung phụ mẫu", dùng để luận đoán tình cảm giữa mệnh tạo
+0.125	0.663	0.737	với cha mẹ, tình trạng hôn nhân của cha mẹ, hoàn cảnh của cha mẹ
+0.123	0.639	0.708	lúc mệnh tạo còn bé; có được cha mẹ giáo dục, che chở hay không.
+0.201	0.595	0.661	Thời cổ đại, phụ nữ không có "quan lộc", nên cung quan lộc
+0.123	0.570	0.741	gọi là "cung y lộc". Đối với người xuất gia làm tăng nhân hay đạo sĩ,
+0.123	0.548	0.739	người xưa cũng đặt tên gọi 12 cung khác với người bình thường, như
+0.123	0.525	0.739	sau: Cung mệnh, cung huynh đệ, cung đạo tình, cung đồ đệ, cung tài
+0.123	0.501	0.739	bạch, cung tật ách, cung thiên di, cung nô bộc, cung sư hiệu, cung
+0.123	0.480	0.641	điển trạch, cung phúc đức, cung tướng mạo (hay phụ mẫu).
+0.199	0.456	0.665	Trên là 12 cung, chưa nói đến cung thân, bởi vì cung thân phải kí
+0.123	0.432	0.739	thác vào một trong sáu cung sau: phúc đức, phu thê, sự nghiệp, tài bạch,
+0.123	0.408	0.739	thiên di, và cung mệnh. Tính chất của cung thân, thông thường được xem
+0.123	0.387	0.741	là khuynh hướng nỗ lực hậu thiên, tức mệnh tạo có thể làm được gì, có
+0.125	0.363	0.737	xoay chuyển xu thế của mệnh vận được không. Đồng thời cũng có thể xem
+0.125	0.341	0.741	mệnh tạo đối với dục vọng và sự hưởng thụ vật chất như thế nào, khác với
+0.127	0.318	0.735	cung phúc đức chủ yếu chi hiển thị về phương hướng, xu thế tinh thần của
+0.127	0.295	0.735	mệnh tạo, tương phản với tính vật chất của cung thân. Cung mệnh tốt mà
+0.127	0.273	0.737	cung thân không tốt, mệnh tạo hưởng thụ vật chất chưa chắc được dồi dào;
+0.127	0.249	0.737	cung thân tốt mà cung mệnh không tốt, mệnh tạo khó phát triển được toàn
+0.127	0.227	0.041	lực.
+0.205	0.206	0.659	Cách bày bố 12 cung của Từ Vi Đẩu Số, mỗi cung đều có "tam
+0.129	0.181	0.723	phương tứ chính" của nó, do đó 12 cung là có 12 tổ hợp quan hệ. như sau:
+0.203	0.157	0.441	- Cung mệnh: thiên di, tài bạch, quan lộc.
+0.203	0.134	0.478	- Cung huynh đệ: nô bộc, điền trạch, tật ách.
+0.129	0.087	0.029	48
+0.474	0.092	0.390	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

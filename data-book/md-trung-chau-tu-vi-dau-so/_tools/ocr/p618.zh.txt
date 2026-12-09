@@ -1,0 +1,64 @@
+0.214	0.938	0.138	-Dich nghia：
+0.218	0.916	0.632	Kinh Duong nhap mieu, chi ve co di phi quy va thanh
+0.142	0.897	0.062	danh.
+0.216	0.874	0.113	-Chi giai：
+0.216	0.852	0.248	Thaty cat hba mdi ding.
+0.213	0.807	0.152	-Nguyen vin：
+0.220	0.786	0.203	羊火同宫，威权压众。
+0.218	0.764	0.396	Duong Hoa dong cung, uy quyen tp ching.
+0.213	0.741	0.138	- Dich nghia：
+0.218	0.719	0.634	Kinh Duomg va Hba tinh dong cung, uy quyen hon moi
+0.142	0.698	0.070	nguoi.
+0.216	0.676	0.113	-Chi giai：
+0.215	0.654	0.631	dhai cung Thin hoic Tuat moi ding. Day lahba luyan ving rong.
+0.214	0.608	0.152	•Nguyen van：
+0.222	0.588	0.316	羊陀铃火守身命，腰驼曲背之人，
+0.220	0.565	0.559	Duong Da Linh Hoa thi than menh, yeu da khtic bai chi nhan.
+0.213	0.543	0.138	- Dich nghia：
+0.216	0.520	0.634	Kinh Durong, Da La, Linh Tinh, Hoa tinh, thi cung than hay
+0.142	0.499	0.429	cung menh, la ngubi lumg gi, lung khom.
+0.214	0.477	0.115	- Chi giai：
+0.216	0.455	0.589	Day la nbi tir sat tinh hoi hop cung menh.（Xem hinh 248）
+0.144	0.413	0.070	TAT ACH
+0.294	0.414	0.105	TI TAI BACH
+0.450	0.414	0.039	NGO
+0.491	0.414	0.062	TiNC
+0.626	0.414	0.124	MUI PHU THE
+0.799	0.415	0.047	THAN
+0.144	0.401	0.105	LiAm Trinh hdm
+0.320	0.400	0.097	Cr Mle nomg
+0.501	0.402	0.119	Thlla Tirteg nhan
+0.674	0.400	0.125	Tbla Dlog ng
+0.144	0.387	0.105	Tbam Leng hdm
+0.320	0.388	0.080	Kinh Duog
+0.676	0.389	0.117	Tita Liog ham
+0.144	0.357	0.072	THIEN DI
+0.308	0.354	0.339	'Sinh git Tl, ngay 24, thang 9,nam MAu T！
+0.671	0.358	0.089	HUYNH DE
+0.807	0.358	0.041	DAU
+0.140	0.345	0.152	Thal Am nhan （Quytn）
+0.673	0.344	0.105	Ve Khse vupg
+0.142	0.332	0.068	Van Khic
+0.675	0.334	0.091	Talt Sat nhidr
+0.144	0.320	0.041	DALa
+0.148	0.300	0.074	GIAO HOU
+0.271	0.301	0.043	MAO
+0.427	0.309	0.134	Yeu da khic b6i
+0.795	0.302	0.049	TUAT
+0.148	0.289	0.093	Thlen Pai bimh
+0.674	0.276	0.074	Vin Xuong
+0.674	0.267	0.064	Linh Tinh
+0.139	0.243	0.091	SVNGHIEP
+0.275	0.245	0.142	DAN DIEN TRACH
+0.450	0.246	0.131	SUPHOC DUC
+0.647	0.246	0.101	T!PHMAU
+0.805	0.244	0.037	HOI
+0.142	0.232	0.064	Hoa Tinh
+0.320	0.233	0.076	Ti Vimids
+0.497	0.233	0.094	Thitn Ce midu
+0.142	0.219	0.066	Thien MiM
+0.318	0.220	0.111	Phi Quln vrmg
+0.144	0.208	0.082	ThitnNguye
+0.452	0.183	0.076	H.248
+0.136	0.125	0.230	KHAM THIEN GLAM BICAP
+0.797	0.120	0.041	623

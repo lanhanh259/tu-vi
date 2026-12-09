@@ -1,0 +1,33 @@
+0.211	0.939	0.115	-Chugiai：
+0.216	0.916	0.637	Thai Duong d cung Mao, la "mit troi chieu cira saim"". Bip
+0.137	0.895	0.188	sao loc moi dung.
+0.211	0.850	0.156	- Nguyen van：
+0.218	0.828	0.324	太阳居午，庚辛丁已人富贵双全.
+0.216	0.805	0.614	Thai Duong cu ng9, Canh Tin Dinh Ki mhin phi quy song toan.
+0.211	0.783	0.142	- Dich nghia：
+0.216	0.762	0.639	Thai Duong d cung Ngo, nguoi sinh nam Canh, Tan, Dinh, Ki
+0.140	0.738	0.203	phi quy song toan.
+0.211	0.717	0.117	-Chigiai：
+0.216	0.695	0.396	Dugc Loc Tin hoic Hba Loc thi ding.
+0.211	0.650	0.158	- Nguyen vin：
+0.218	0.629	0.279	太阳文昌在官禄，皇殿钥班.
+0.216	0.606	0.561	Thai Duong Vin Xuong tai guan Ipc, hoang difn trieu ban.
+0.211	0.584	0.142	- Dich nghia：
+0.214	0.561	0.641	Thai Duong, Vin Xuong cung quan l6c, la lam quan dimg
+0.138	0.539	0.298	tai dien vang cia trieu dinh.
+0.211	0.516	0.117	-Chi giai：
+0.211	0.494	0.641	Thai Duong can phai mieu vuong, dong d6 vdi Van Khic thi
+0.138	0.472	0.097	hoikem.
+0.209	0.427	0.159	-Nguyen vin：
+0.216	0.405	0.302	太阳天染昌禄会，传胪第一名.
+0.214	0.382	0.630	Thai Duong. Thien Lucong Xuong Loc hoi, truyEn lue de nhat danh.
+0.209	0.360	0.144	•Dich nghia：
+0.211	0.337	0.614	Thai Duong, Thien Luong,BAp Xuong L6c, ia di dsu bang
+0.207	0.315	0.122	-Chi giai：
+0.211	0.294	0.641	Day la nbi Thai Duong dong d6 voi Thien Luong d hai cung
+0.138	0.270	0.444	Mao hoac Dau, gap Xurong Khic, Loc Ton.
+0.209	0.226	0.159	- Nguyen vin：
+0.216	0.204	0.281	太阳化忌，是非日有目还伤.
+0.136	0.148	0.595	21 86m la cung Chan, thuge hutng dong. Tie malt tri chifu 3 hubng dong.
+0.136	0.116	0.234	KHAM THIEN GIAM BI CAP
+0.797	0.112	0.045	$13

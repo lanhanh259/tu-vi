@@ -1,0 +1,33 @@
+0.212	0.918	0.572	chung binh on, hon nhan thuong la do nguoi khac gios thieu ma
+0.212	0.897	0.576	thanh. Ngubi phoi ngiu cia menh tao rit co duyen vGi nguoi khac
+0.212	0.875	0.580	gidi, sau ket hon van giao du voi ban be khac gioi. Menh tao sau khi
+0.212	0.853	0.580	co con, cong viec hay sur nghiep deu thuan loi hon; can chi y' suc
+0.212	0.830	0.580	khoe cua con cai; nam menh muon co nhi phong. co dio hoa phong
+0.212	0.808	0.045	tini.
+0.271	0.763	0.227	Cung tir nir ty Hoa Khoa：
+0.271	0.742	0.520	Con cai thanh ti, thong minh, rit co duyen voi ngubi chung
+0.212	0.718	0.576	quanh, co phong d6, hien hoa le di, co khi chit, co tai van nghe.
+0.219	0.698	0.565	Minh tgo rit co duyin voi nguii khic gioi, lic gico du voi ban be
+0.219	0.677	0.569	khdc gioi, rit on hoa, vui ve, chi trong, le nghia; neu co dho hoa se
+0.212	0.653	0.580	gino du thien vi phuong difn tinh thin, nhung cang se gay ra phien
+0.212	0.632	0.580	phic, rdc roil: tinh hoi chufng hur vinh, thich duge ngubi khdc khen
+0.212	0.610	0.580	ngol: netu cd hop tic lam an cang khong 16m lfm. （Xin xem them muc
+0.216	0.587	0.223	lien quan trong chuong 6）
+0.275	0.542	0.401	Cung tir nir phi Hoa Khoa nhap cung ti bach：
+0.271	0.520	0.520	Con cai ding tfen co ket hogch cin doi thu chi, tinh todn ro
+0.219	0.498	0.565	rang, thu nhap on dinh, thuring thuong thude nhom nguei di lan
+0.219	0.477	0.569	huong luong, co thai do hftn hon vai mol ngvil. Minh to rit co
+0.216	0.455	0.580	duyin voi nguol khdc gioi. se giao du voi nhftu ban be kihc gioil.
+0.216	0.432	0.576	nhung thien ve phuong dien tinh thin, dho hoa chi d chi miing：
+0.216	0.412	0.572	menh tzo men hop tdic voi nguoi khkc, mo tiem Iam in se humg
+0.275	0.343	0.387	Cung tir ni phi H6a Khoa nhip cung tit ach：
+0.271	0.322	0.520	Con chi co the chit t6t, it khi mhc benh nang. co benh cang dE
+0.216	0.298	0.576	chira. Menh tao ra ngosi, thin tam vui ve; neu gap canh kh6 khan, co
+0.223	0.277	0.562	he duos quy nhan tuong tro: xuat ngogl co quy nhan tro giup. 8ip
+0.223	0.255	0.565	ai ach dugc cinu; giao du voi nguoi khac gioi khd chi trong cim
+0.216	0.235	0.576	gidic, thich Iing man; ning duyen voi nguoi khic gidi；： mo tiem, lam
+0.212	0.212	0.576	an buon ban, khong nhat dinh phai hop tac, se khong diu tur lon, tuy
+0.216	0.190	0.409	khong kitm duoc nhieu tien, nhung rat binh on.
+0.271	0.145	0.401	Cung tir nir phi Hoa Khoa nhap cung thien di：
+0.216	0.102	0.156	KHM THIEN BINGHI
+0.751	0.095	0.030	367

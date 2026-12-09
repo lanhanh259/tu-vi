@@ -1,0 +1,26 @@
+0.275	0.918	0.509	（2） Tu Hoba Khoa giong nhu he thong thang xe. NEu cung tail
+0.216	0.897	0.572	bach co Hoa QuyEn ［nim sinih）， la rat tich cuc xung kich, phian nhieu
+0.216	0.877	0.569	it de y hau qua nhu tha nio; nhung Iie Hoa QuyEen lai tr H6a Khoa，
+0.216	0.852	0.569	Iia y tuong: trong qus trinh xung kich van giir d6 vimg vang khong
+0.219	0.820	0.565	dM eg Fa ihath thoa hoc k etauat phat rein mhanh cthimg.
+0.216	0.788	0.572	m6 thic lam an thay doi rat lon, ngubi c6 H6a Khoa Inam sinh］ 。
+0.219	0.765	0.569	cung tai bach cang thich hop tu thinh Iap cong ti （hay van phong）， vi
+0.216	0.743	0.569	c the ding tri thie chuyin nghiep vi ning Iuc ca nhan de lam an.
+0.216	0.655	0.572	ciu c cong cain, chi ciu khong c6 Ioi, nguei dang niy Lam sao lam
+0.216	0.633	0.041	an？
+0.268	0.610	0.520	（4） Vi chi khi gip chuyin moi "phat thc"， cho nen lic vo su
+0.216	0.588	0.572	chi mudn yan Sn. Mot hiin tugng thi vi khse la, truong hop cung tai
+0.219	0.565	0.565	bach thfy Hoa Ki［nam sinh］ loi tu Hoa Khoa, la se mang tinh chuyen
+0.219	0.545	0.565	nghifp va ki thust cia Hoa Ki ra di kifimn tien, hon naa con co the
+0.219	0.522	0.565	xoay chuyen thue t cong vifc thinh hien tuong hop li. Trong truong
+0.219	0.498	0.565	hop niy, duong nhien Ih khong d& luc tao tdc cia Hoa Ki co hanh vi
+0.216	0.477	0.572	Pham vho phAp quy. Day la mjt tot ma cang la chi& khong hay, vila
+0.216	0.455	0.572	"he thdng thdng （phanh） xe"， cho nen lic menh tao kitim tien mau
+0.216	0.433	0.543	sinh se cuc ki ciin thin, vi vay ma kitim duoc tien it hon rit nhitu.
+0.275	0.410	0.513	（5） Cing c6 the dinh vi cung tai bach tur H6a Khoa la, d
+0.216	0.388	0.572	cuong vi cong vife Jic gip chuyin phitn phirc, ngubi nay thuing co
+0.216	0.368	0.572	the"phing hung hon chl"， tirc ia bitn chuyen Jom thinth chuyen nho.
+0.216	0.345	0.275	chuyen nho hoa thanh khong co.
+0.271	0.302	0.245	（4） Cung tai bach tu H6a Ki：
+0.216	0.147	0.572	tinh tE cia Tir Vi Dfiu S5. Liic tim hieu mot menh ban, duong nhien
+0.747	0.097	0.033	519

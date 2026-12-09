@@ -1,0 +1,34 @@
+0.346	0.918	0.349	Ngi hinih cia Thai Am thujc am Qug thiy. vE ca tinh co dhal
+0.308	0.894	0.387	im trim kin dbo, khing muSn ai biet. Tuy noi hoa khi lam "phi
+0.310	0.872	0.382	Tuy va sang sia'， nhung "phi quy" cia no lai thude logi "phay
+0.310	0.852	0.382	nuon"： day la d5i dng voli tinh chst "phit sGm" cia ThAi Duong
+0.308	0.832	0.390	Tuy cing thudc Quy thiy nhu Phi Quin, nhumg Thai Am thiy
+0.308	0.810	0.387	giong nhur chi h6 siu, c6 khi nai, hoi nud, suong mi bay lo Nimg che
+0.305	0.744	0.392	gioi siu kin khon luing duoi diy ho; con Phh Quan thiy thi gibing
+0.308	0.721	0.387	nhu dong susi chdly xdet. hic ding lic thy, khitin ngubi ta kho dodn
+0.308	0.702	0.385	dinh. Vi viy. no minh Thai Am co khi chat nhu thuan, van nha，
+0.308	0.680	0.387	thich yen tini con nir mfnh Phi Quln thi c6 tinh "kifim sodr nan
+0.308	0.657	0.159	tai, cin co net dep hoang di
+0.349	0.636	0.346	Thai d6 xir the cia ngubi Thii Am tha minh Ia thubc loai bi
+0.308	0.614	0.387	aong, di Thii Am Hoa Lic thi cing viy. Nhumg gira Thai Am va
+0.305	0.591	0.390	Thai Am Hoa Loc khic nhau rat Lon, tnving hop sau thmn tinh nhiet
+0.305	0.571	0.390	tinh, thuing mang tinh cim chin thinh ra doi dii, khong nhimg sel
+0.305	0.549	0.390	khong tir chol, cy tuyet ngubi o xa, mi con co the dip ung y mubn
+0.305	0.527	0.390	cia ho: nhung truing hop Thai Am khbng c6 t hoa, la thudc loai
+0.308	0.460	0.387	mlt tuoi cuit, cing khing Lam ho ding long duos, khith ngubi ta co
+0.305	0.439	0.244	cim gidc ho la nguoi Lanh nhgt. thaim trim.
+0.349	0.418	0.346	Nhung nguii Thai Am H6a Quyen Iyi c6 the hoa bi ding
+0.308	0.396	0.387	thanh chi dong mot khi Thai Am thiy ghp Hba QuyEn hoa, se thay
+0.308	0.375	0.387	doi ban tinh "thien phi" cia Thhi Am, dic sic kin nhat la tich apc
+0.308	0.354	0.390	nhung khong hlip taip. la cao thi tri tinh ke hogch. Lic cac sao thing
+0.308	0.332	0.387	thncong H6a Quytn, sf chi ding "phit sing'.， khong cam chju cinh
+0.313	0.310	0.377	ich mjch, ma tim cich lam cho bin thin noi bit, trong cir chi loi nd
+0.313	0.290	0.377	ri hinh vi co thE nhin ra "bin nga" cis ho: con Thsi Am Hoa Quyei
+0.310	0.266	0.385	tuy "rat kich liet'， nhung van git dupc be ngoai binh tinh. Nam
+0.308	0.246	0.385	menh Thai Am Hoa Quyin co net dep manh me, cho khing chi co
+0.308	0.224	0.387	khi chat dju dang hofe 'phin son' nha Thai Am Thai Am H6o Lic.
+0.308	0.204	0.136	hay Thai Am H6a Khoa
+0.349	0.180	0.346	Ngubi Thai Am H6a Khoa khd lf trt, tuy nihay cam, nhumng it
+0.308	0.160	0.387	thay tinh trang ninu nhurpc, thifu guyet doin, do tkch ouc tuy khong
+0.308	0.116	0.077	THIEN COLEAN
+0.669	0.113	0.021	431

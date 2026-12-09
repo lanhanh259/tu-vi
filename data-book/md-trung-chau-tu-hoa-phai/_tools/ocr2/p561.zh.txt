@@ -1,0 +1,33 @@
+0.310	0.918	0.385	cuong cuing, nhat la Hoa Tinh thi cang ning, la chi ve long de lang
+0.349	0.852	0.344	Cung phic dirc thay Hbe Tirh, Linh Tinh, phin nhieu nol
+0.310	0.832	0.385	tam nong nay. Hda Tinh chi ve tinh cuong, Linh Tinh chi ve tinh
+0.310	0.810	0.382	cumg coi. vi tinh cuong phin nhieu deu co tinh khi nong nay, tinh
+0.310	0.788	0.385	cumg coi thi mieng tuy khing nol nhung Iai ding hanh ding de
+0.308	0.766	0.072	Phin khang，
+0.349	0.726	0.167	5.1.20. Dja Khong. Dja Kitp
+0.349	0.682	0.346	Din Khing thude im hoa, Dia Kifp thule duong hoa, Cal
+0.308	0.662	0.387	nhin noi Dia Khong thi cung menh, chi vE -Lam vife khong thiet
+0.308	0.638	0.387	thuc, thinh bai da doan"； Dia Kup thd cung menh, lh y tuong： "lam
+0.308	0.616	0.387	viec lo la, khong co thuc chat, khong theo chinh dao . So di co thuyet
+0.308	0.596	0.387	ndy thuc ra la vi ngubi co Dia Khdng thi cung menh ua do tuing.
+0.308	0.574	0.387	nguii khic khing the hifu durys cich suy nghi cia ho; con ngubi co
+0.308	0.551	0.387	Dia Kitp thu cung menh the ua ching lni truyin thdng, di nguoc vor
+0.308	0.530	0.349	trbo luu, hinh vi cia ho ngvoi khke cing khbng the hifu duoc.，
+0.349	0.508	0.346	Dia Khong chu ve tinh thin, Dia Kifp chii ve vit chat. Cho
+0.308	0.487	0.387	nen Dia Khong mang Igi tro ngai, da kich ve m.it tinh thin hon la tdn
+0.308	0.465	0.387	thit vE mjt vit chit: cin Dia Kilp thi mang Iei tni ngat, tGn that ve
+0.308	0.444	0.256	mat vit chht loin hon da kich vf mit tinh thin
+0.346	0.421	0.349	Dia Khong thi cung minh, ua thiy cic sao mang sic thai|
+0.308	0.399	0.387	hinh ding. Nhu “Vi Khic, That Sir'， Tham Lang & aung vuong
+0.308	0.377	0.387	Pha Quin H6a Lic hole "Ti Vi Thit Sir thaiy cht tinhy; deu chi ve
+0.308	0.355	0.385	c6 the bitin rhing dieu khong tuing thinh hanh dong, trift tieu
+0.308	0.333	0.244	nhimg khuyet difm do Dia Khing mang luil
+0.349	0.311	0.346	NEu Dia Khong ding df woi Thien Co, Cr Min, phiin nhieu
+0.308	0.290	0.387	Ia khong tuong, hofic Hi nuing qui cao, khing thie bitn thinh hinh
+0.308	0.269	0.382	dong thuc tE, nen de cs bifu hifn "lim vife Nis hang hit, lic lol
+0.308	0.247	0.290	khong co tinh thin"， hodc "lim vifc thifu thiet thuc
+0.349	0.226	0.346	"Lira trong thi boc phit, kim logi ring thi keu to"， cho nen Dia
+0.308	0.200	0.385	Khong ua gap Hoa Tinh o cung Ti hay cung Ngo. ia y hurong: phat doe
+0.305	0.180	0.387	ngit: cing ua gip cac sao thufc kim i cung Thin hay cung Diu, lay|
+0.308	0.158	0.333	turong canh vong, nhumng khing nin thiy thim sat tinh khic.
+0.308	0.116	0.077	TtEx cOLN

@@ -1,0 +1,37 @@
+0.351	0.919	0.344	- Sáu cung âm: cung huynh đệ, cung từ nữ, cung tật ách, cung
+0.308	0.897	0.221	nô bộc, cung điên trạch, cung phụ mẫu.
+0.346	0.875	0.346	- Sâu cung nội: cung mệnh, cung tải bạch, cung quan lộc.
+0.308	0.854	0.254	cung điên trạch, cung phúc đức, cung tật ách.
+0.349	0.832	0.344	- Sảu cung ngoại: cung huynh đệ, cung phu thẻ, cung tử nữ.
+0.308	0.811	0.236	cung thiên di, cung nô bộc, cung phụ mẫu.
+0.349	0.791	0.344	Trong cách phân loại trên, thì cách phân loại "sáu cung
+0.308	0.768	0.385	dương và siu cung ấm" là không có tranh cải, vì cung dương là số lẻ.
+0.308	0.746	0.385	cung âm là số chẵn, nhưng cách phân loại "sâu cung nội và sáu cung
+0.308	0.726	0.215	ngoại" thì có ý kiến bit đông, như sau:
+0.349	0.704	0.344	Thông thường trong vận dụng Đầu Số, người ta cho rằng sáu
+0.308	0.684	0.385	cung nội là: cung mệnh, cung tài bạch, cung quan lộc, cung điên
+0.305	0.660	0.387	trạch, cung phúc đức, cung tật ách, gọi là "ngà cung"; và sáu cung
+0.305	0.638	0.387	ngoọi là: cung huynh đệ, cung phu thể, cung từ nữ, cung thiên di,
+0.305	0.618	0.262	cung nô bộc, cung phụ mẫu, gọi là "tha cung".
+0.349	0.596	0.344	Các danh gia Tứ Hóa phái, vi dụ như Khẩm Thiên Môn Sải
+0.305	0.574	0.387	Minh Hoành hoặc Đọi Dịch Nguyên Từ Dương đều lấy cung mệnh,
+0.305	0.551	0.387	cung tài bạch, cung quan lộc, cung điên trạch, cung phúc đúc, cung
+0.308	0.530	0.385	tật ách (tức các cung vị "1", "5", 6, "9. "10", "11") định là "ngã
+0.305	0.507	0.387	cung". Còn Phương Ngoại Nhân Tăng Quốc Hùng thuộc Hà Lạc
+0.308	0.487	0.385	phái thì lại cho rằng cung mệnh, cung huynh đệ, cung tài bạch, cung
+0.308	0.463	0.385	tật ách, cung quan lộc, cung điên trạch (túc các cung vị "1", "2", "5".
+0.305	0.443	0.387	6. "9", "10°) là "ngà cung". Hai bên khác nhau ở cung phúc đức
+0.305	0.419	0.174	(*11°) và cung huynh đệ (2)
+0.349	0.397	0.344	Ngoài ra, tác giả sách Cửra Thiên phi tinh xuất bản gần đây cho
+0.308	0.375	0.385	rằng sáu cung nội như cung mệnh, cung tài bạch, cung tật ách, cung
+0.308	0.354	0.385	quan lộc, cung điên trạch, cung phúc đức (tức các cung vị "1", "5", 6,
+0.308	0.332	0.385	9°. "10, "11") là "ngà cung": còn để xuất bốn cung trong số đỏ như
+0.308	0.308	0.385	cung mệnh, cung tài bạch, cung quan lộc, cung điên trạch (tức các
+0.305	0.288	0.274	cung vị "1", "5', "9. "10") goi là "tự thân cung".
+0.349	0.264	0.344	Trên là thuyết minh Bắc phải Phi Tỉnh Tứ Hóa Từ Vi Đầu Số
+0.308	0.244	0.385	đã căn cứ câu "nhất lục cộng tông, cửu cung tăng khí" của Hà Đồ
+0.305	0.221	0.387	Lạc Thư đề lập thuyết: Hà Đồ là "thề, Lạc Thư là "dụng", mà
+0.308	0.199	0.385	nguyên cục là thiên bản, đương nhiên lãy Hà Đồ là thế để bài bố, tức
+0.305	0.178	0.297	là tuân theo nguyên tắc "nhãt lục cộng tông" đễ định.
+0.349	0.155	0.344	Vì mệnh bàn lãy các cung tam phương mệnh, tàt, quan làm
+0.495	0.116	0.197	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHÁI

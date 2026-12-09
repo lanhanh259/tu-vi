@@ -1,0 +1,48 @@
+0.318	0.922	0.084	PHV MAU
+0.464	0.927	0.039	NO
+0.515	0.930	0.090	PAG BUC
+0.129	0.911	0.049	MENH
+0.515	0.916	0.131	Thlfa T utsg mhdn
+0.127	0.901	0.156	Lite Trieh hden （L.AK）
+0.318	0.908	0.109	Co MBa wcmk
+0.713	0.902	0.111	Teile Leeg
+0.127	0.888	0.114	Tae Lasghdm
+0.129	0.844	0.086	HUYNH DE
+0.267	0.850	0.045	THIN
+0.129	0.831	0.097	Thal Am nhon
+0.128	0.774	0.078	PHLTHE
+0.271	0.777	0.043	MAO
+0.714	0.783	0.080	CIAGHN
+0.129	0.760	0.105	Tbifn Phu hinh
+0.714	0.768	0.133	Tha Dusea hd Kr，
+0.271	0.705	0.039	DAN
+0.316	0.706	0.088	TAI BACH
+0.472	0.709	0.037	sU
+0.519	0.710	0.078	TAT ACM
+0.129	0.690	0.099	va chlmhdifu
+0.322	0.693	0.082	TuVimidu
+0.521	0.698	0.105	Thlbe Cemse
+0.322	0.680	0.181	PaA Qube vuumk （Quytn）
+0.322	0.666	0.045	De1
+0.478	0.629	0.078	H.307
+0.205	0.585	0.365	2. THIEN CO （can At H6a Loc）
+0.207	0.535	0.665	Ban chat cia Thien Co la muu tri, linh dong quyen bie me
+0.125	0.511	0.749	con nhay ben; cho nen khi Hoa Loc at se chi dimg tim ra g lte d
+0.125	0.486	0.462	thanh su nghiep, vi vay ma dugc lgi ich.
+0.205	0.461	0.667	Nhumg muru tri va linh dong quyEn bitin cia merh to i c
+0.125	0.437	0.745	phach luc khai sang su nghiep Ion, ma thurbng thanh nguon khfo tt
+0.125	0.413	0.746	co, cho nen van bi gioi han kha lom, anh hurbmg den s thanh tou ca
+0.125	0.388	0.745	su nghiep va tien bac. Thien Co Hoa Loc, chi la nhan ti tham m
+0.125	0.365	0.743	co vin, chu ve ka hoach, thiet ke, hoac lam cong vifc di day di d de
+0.125	0.341	0.359	nguoi khac（nhu lam mbi gidi）.
+0.207	0.316	0.661	Do ban chat thich bitn dong nen cing khb giu met igrd.，we
+0.125	0.294	0.743	ding nii nay trong nui no. Cho nen h& Thien Co Hba Lie d aeg
+0.125	0.268	0.745	menh, cin phai ding thoi lnu y cac sao b cung phic di va ck ls
+0.125	0.246	0.741	aung aur nghktp, ching phai co tinh chat &on dinh via cb b tt bs
+0.123	0.219	0.743	moi Cfk nafiu tinh chat caic sao thubc Loai khong &n dinkh mb ctn e
+0.125	0.195	0.740	du. thifu quyet dodmnm se anh hudng dEin Thitn Co Hba Lkc dmes
+0.123	0.170	0.632	merh, khith thanh aru ciua ngubi nay bi nhitu han de.
+0.205	0.148	0.663	TEn Car ctn Thien Co Hca LAe kheng dt git duex ie "
+0.123	0.123	0.739	hy.neu aune dfn trech ise thi nan oial y co hel mue them d
+0.123	0.100	0.737	Sih dat: nfu kntng phat xem oung pthue the co cke tto dh Weep
+0.122	0.084	0.128	haykhdng

@@ -1,0 +1,37 @@
+0.209	0.938	0.175	3.1.7. Thiên Phủ
+0.209	0.913	0.647	Thiên Phú miêu ở sáu cung Tí, Sửu, Dần, Thìn, Mùi, Tuất;
+0.131	0.892	0.185	hãm ở cung Dậu.
+0.209	0.868	0.647	Thiên Phủ là chủ tinh của Nam Đầu, thuộc dương thổ, chủ về
+0.131	0.846	0.368	hiên năng, là tiền bạc của kho phú.
+0.211	0.823	0.645	Do là chủ tinh nên Thiên Phủ cũng có năng lực lãnh đạo,
+0.131	0.800	0.723	nhưng tài lãnh đạo này lại theo khuynh hướng thủ thành, thiếu tính
+0.133	0.777	0.721	khai sáng. Đây giống như người giữ kho bạc, chức trách của ông ta là
+0.129	0.756	0.723	"quản lí tài chính" chứ không phải "kiếm tiền", cho nên phải làm
+0.131	0.732	0.723	việc cần thận, khi làm việc thường có biểu hiện ti mì; chớ không rộng
+0.131	0.709	0.723	rãi như Tử Vi, cũng không phóng khoáng như Thái Dương. Cùng là
+0.131	0.688	0.534	chủ tinh nhưng có sự phân biệt, bạn đọc cần chú ý.
+0.209	0.665	0.647	Vì vậy, người có Thiên Phủ thủ mệnh, chỉ thích hợp phát
+0.131	0.644	0.723	triển ở cục diện đã có sẵn, thiếu cái nhìn bao quát, cũng không có
+0.131	0.619	0.723	kiến giải riêng, không có lập trường riêng, có biểu hiện là một chủ
+0.131	0.597	0.723	quản xứng đáng với chức vụ. Do có tính chất "kho phủ", nên người
+0.131	0.575	0.723	có Thiên Phủ thủ mệnh khá "thương tiền", cần thận, vững vàng,
+0.131	0.552	0.723	luôn cố tìm sự ổn định. "Kho phủ" không có năng lực kiếm tiền, chi
+0.131	0.529	0.725	có thể giữ tiền và sử dụng tiền bạc, do đó Thiên Phú rất ưa gặp Lộc.
+0.133	0.506	0.721	Bất kẽ là hội hợp với Lộc Tổn hay Hóa Lộc, đều có thể làm tăng cách
+0.131	0.483	0.339	cục chiếm lợi, trở thành giàu có.
+0.216	0.461	0.637	Thiên Phủ cũng ưa hội hợp với Thiên Khôi, Thiên Việt, Tả
+0.131	0.438	0.721	Phụ, Hữu Bật, Văn Xương, Văn Khúc, như vậy có thể khiên cho
+0.131	0.415	0.721	người này có kiến giải riêng, đồng thời cũng làm tăng khí thế lãnh
+0.133	0.393	0.123	đạo của họ.
+0.209	0.371	0.643	Thiên Phú cũng ưa Tả Phụ, Hữu Bật giáp cung; Long Tri,
+0.129	0.348	0.723	Phượng Các giáp cung; chủ về người hiền hậu, vững vàng, giỏi
+0.131	0.325	0.653	giang, cần thận, giỏi tính toán, đủ sức đảm nhiệm chức vụ cao.
+0.209	0.303	0.641	Người có Thiên Phủ thủ mệnh không ưa gặp tứ sát. Nếu
+0.131	0.280	0.721	không gặp Lộc mà chi gặp tứ sát, thì không thích hợp với tính chất
+0.129	0.258	0.600	"kho tiền", khó tránh giở thủ đoạn gian xảo để kiếm tiền.
+0.209	0.235	0.639	Giả dụ Thiên Phủ gặp tứ sát, đồng thời còn hội hợp với Văn
+0.131	0.213	0.717	Xương, Văn Khúc, có thể là người giàu có thanh nhã; bởi vì Văn
+0.131	0.190	0.717	Xương và Văn Khúc chủ về giỏi văn bút, kiêm giỏi biện luận, tuy hơi
+0.131	0.168	0.717	xảo quyệt nhưng cũng không mất phong thái là văn nhân nho sĩ.
+0.131	0.124	0.232	KHÂM THIÊN GIÁM BÍ CẤP
+0.801	0.121	0.039	133

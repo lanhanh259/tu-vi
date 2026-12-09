@@ -1,0 +1,36 @@
+0.096	0.962	0.816	4li chi phai That Chinh Tu Du non nuing nhat thor ay. nguon gi
+0.092	0.937	0.821	wuat phat tu Mit Tong. t0 sur la tang Nhit Hanh -f （CN.nam 643.
+0.090	0.912	0.824	727）.nguai doi Duong, ten tuc la Truong Truc 强i, co sich truytn
+0.090	0.884	0.823	lai la Hir Thure Nsvi Tinl ngugin lrd 虛实五星源減：Iruyin den ting
+0.094	0.859	0.823	Xuin & onui Thanh Thanh, Xuin truy En cho tang Pho Trimg景 o
+0.092	0.834	0.825	Giang Tay. Tring tnuyin cho Tir Minh ting Hue Minh四明增总呀。
+0.092	0.808	0.821	Chiet Giang. Minh lai truyin cho quoc sur nudc Lieu la Gia Luat so
+0.092	0.781	0.821	Tai 菲非是材.Cis Luat la mot dong ho quy tfc noi tieng doi Lieu,co
+0.092	0.754	0.821	ral nhieu nguoi lam quan lon vi van nhin hoc si. Ba quyen Tinh
+0.092	0.731	0.821	Mesl ring guer 星參总折la do Han lim hoc si Cia Luat Thuan 邦津纯
+0.092	0.704	0.822	hien soan. Sach sir khong ghi ten ong, cho nen trong Tir Khi dE yrir
+0.094	0.678	0.820	四真提愛 nghi la sach thac danh, nhumg trong quytn diu ghi：
+0.090	0.652	0.822	“Nguyin tuo" thien Cin Luat Thuin viet vao niin hieu Thong Hoa
+0.090	0.626	0.819	thur 2 （CN.ngay 10. ih.ing 9,nam 984）： Van Hi cic thr muc
+0.094	0.602	0.817	文潮的书日 ghi la mot bo. khong phan chia st' sach; Luc Tric Diing
+0.090	0.575	0.821	tur mrec 承特堂书日 chia lam 5 sach,nhumg khong ghi s6 quyen: bo
+0.090	0.551	0.820	sich nay thay chep trong Vinh Loe dai diei 永乐大典 va Ti khi toin
+0.092	0.523	0.817	tur 四庫全书，ngoai nhan gian khong co truyen bin nio khic.Ngomi
+0.092	0.497	0.817	ra, bo Hur Thurc Ngi Tinh ngugen linu con dugc chua Thien Gici cat gi
+0.092	0.472	0.815	mot ban; viao nien hifu Hing Va thir 6, lai truyin cho Thuong Quj
+0.090	0.445	0.817	Ding 老本量（Tong Thu 宋好）.TruyEn bin ngay nay phin nhieu la
+0.092	0.420	0.815	Ciim Durdrg Ngu Tinh 冬堂五星，Chi Kin Hie Thuc Nga Tinh ThienCo
+0.090	0.394	0.815	that ngii phi 指金虚实五星天机七五M.Do do co the thay phai Cim
+0.092	0.369	0.816	Duimg la mot phin chi Tinh ting quan trong. Con co the khdo chimg
+0.090	0.344	0.816	thu tich Tinh tong nhur bo sach Truong Qui Timh tdng 张果星宗 chep
+0.090	0.320	0.818	trong Tit KhG toin thur, va Tinh Mprh t nguyrin 星命潮線 do Truong
+0.090	0.294	0.815	Qus trurdic thc, thin the cia Truong Qua co ghi chep trong Tin Duong
+0.088	0.271	0.818	truyfn•Phurong Ki truyen 新唐修 方後情.So sanh doi chieu voi
+0.088	0.243	0.815	phuong phap doan minh cia That Chinh Tur Du, nguioil ta thay co
+0.088	0.219	0.813	nhiEu dau vet diEn bieh thanh Ti Vi Dau so ngay nay （xin xem thim
+0.088	0.192	0.715	Nghien cin Tinh Menh hpr cua cing tac gia Nguydn Anh Vi）.
+0.174	0.168	0.725	Trong suot khoang thbri gian hr doi Tong den diu doi
+0.088	0.144	0.812	Nguyen, Tir Vi Dau S6 hau nhu im hoi lAng tieing nguoi ta khbng
+0.086	0.119	0.812	tim thaiy mot vin ban nho khic lien quan den Tir Vi Dau S6. Hien chi
+0.086	0.095	0.812	Iunu gitr dugc mot bin chep tay sich cac co quyet cia Tir Vi Diu so
+0.086	0.065	0.156	doi Nguyen.

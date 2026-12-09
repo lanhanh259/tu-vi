@@ -1,0 +1,34 @@
+0.308	0.919	0.195	4.8. HiNH PHG COA THAIAM
+0.349	0.875	0.208	4.8.1. Y twong cor bin cia Thai Am
+0.349	0.830	0.067	Gioi thieu：
+0.349	0.808	0.346	Thai Am la chinh tinh cia Trung Thitn, ngi hanh thufe im
+0.308	0.788	0.390	thiy. o trin tror lh sao Thiy, phbi woi Thai Duong, Thii Am hoa khi
+0.308	0.766	0.387	Iim “phdi”， "trong sing'， chi ve "thu chia". Thai Am chii vE phi
+0.308	0.744	0.379	nhifu hon qug. Trong merh bin co the dai blu cho me. vg, con gat.
+0.346	0.726	0.064	Tinh chit
+0.349	0.702	0.346	Thai Am thi mfnh, ch tinh hubng nfl, thong minh tulin tG.
+0.305	0.678	0.390	sire tuing tuyng phong phd, tam tu tinh tE, on hoa nhu mi, thai do
+0.308	0.657	0.356	doan trang: la nguoi Ling mgn, troog tinh chm, co tinh thi g hoa.
+0.349	0.635	0.346	Thai Am Ia chi difn trach, thi bachu nin Thal Am nhgp cung
+0.308	0.614	0.387	dien trach huy cung thi bach lh dlc vi co the hitn l6 cong ning cia
+0.308	0.596	0.054	ThaiAm.
+0.346	0.572	0.064	Dicdifm
+0.333	0.549	0.356	（1） Thai Am tic lh mlt tring. Mf tring co trin o6 khuyet，
+0.308	0.529	0.385	nen ngubi cs Thai Am thi mfnh, thuing thuong thm trang Ien
+0.308	0.503	0.385	xuding bat dinh. Nam mfnh cu xir diu dang co nhifu co hoi tiep xic
+0.305	0.483	0.387	nir gibi; nir mfnh doan trang ti ie, tinh clm phong phi, gibi bo lifu li
+0.305	0.463	0.054	vitc nha
+0.346	0.441	0.346	（2） Thai Am dai bifu cho me, bat lujn nam menh hay no
+0.308	0.421	0.387	menh, lic me con, Thai Am o cung minh c6 thE dyi bifu cho me: lic
+0.305	0.397	0.387	me mft, ni menh thi dai bifu cho bin thin, nam minh thi dai bieu
+0.308	0.374	0.274	cho vo, lic wg khing con thi dai bieu dho con gli
+0.351	0.354	0.341	（3） Trong Am lich ngiy mdng 1 l ngiy sok, mit cing mit
+0.308	0.332	0.385	sing ngiy mong 8 la tring thupng huyin, ngiy 15 la ngiy vong
+0.305	0.308	0.387	tring trin, ngiy 22 la tring ho huyin, ni trang ha huyEn dih ngiy
+0.308	0.286	0.208	sc, do sing cia mjt tring giim din
+0.348	0.264	0.080	Tuong tnung：
+0.346	0.242	0.344	Miau lam nhgt, mau tim rhat: bat ding sin cong ti xay dung，
+0.308	0.221	0.385	cho thue, nghie nghitp ci tinh phuc vu, difn anh va truyEn hinkh, bsc
+0.305	0.199	0.387	si. y ta, thoi trang, Lim dsp, nghf thuft vrin canh, nghe thujt sing
+0.305	0.177	0.172	thc, thiet ke,nghe t do,v.w..
+0.495	0.130	0.195	TRLNG CHAU TU MIDAU SO - TO HOA PHLAI

@@ -1,0 +1,38 @@
+0.205	0.936	0.651	Thien Luong thuoc duong tho, la sao thir ba cua Nam Dau，
+0.129	0.914	0.725	churong quan tuoi tho, hda khi lam "luc am" （luc che cho）， co the hoa
+0.129	0.890	0.727	giai tai ach. Thien Lurong nen hoi chieu ma khong nen thu menh, tirc
+0.129	0.868	0.725	cing khong nen xung chieu cung menh, vi se mang it nhieu ham
+0.129	0.846	0.727	nghia co doc va hinh khic. Neu thi cung menh, luc than cua nir
+0.131	0.823	0.647	menh dau co khuyet dieim, khong bing phic cia no mang lai.
+0.214	0.799	0.643	Thien Luong o cung menh hay cung than, chi ve tinh tiy
+0.129	0.777	0.727	tien, lain lira, ue oai, thieu tich cuc. Thien Luong vao cung dai han lic
+0.131	0.756	0.725	tre. gap nan tai co the hba giai, nhumg at se bi benh tat; den gia Thien
+0.131	0.731	0.725	Luong vao dai han, tuy co benh nhumg chu ve mang benh ma song
+0.131	0.709	0.045	tho.
+0.207	0.686	0.649	Thien Luong o cung phiic durc thi tu turong thanh cao, co
+0.131	0.663	0.725	phong thai cua bac danh si nhumg khong dugc nhan ha, thurong lam
+0.131	0.641	0.725	ngubi dieu giai trong nhimg vu xich mich, khieh nguoi nay se vi hu
+0.131	0.619	0.261	danh ma vat va ban ron.
+0.209	0.596	0.647	Neu cung phic dirc cia dai han gip Thien Luong. ma cung
+0.131	0.573	0.725	menh cia dai han khong cat, cung tat ach lai hung, phain Ion la deh
+0.131	0.551	0.727	han tir. Chi co chet moi giai het moi nan tai khd dau, dugc dai giai
+0.131	0.528	0.485	thoat, do cing la ham nghia cia Thien Luong.
+0.209	0.505	0.649	Ngubi co Thien Luong d cung minh hoac cung than, chi ve
+0.131	0.482	0.727	phing hung hba cat, gap nan bitn lanh; nhumng cing vi vay ma cuGc
+0.131	0.460	0.725	ddi nhieu nan tai hung hiEm, hoic tao ng6 nhimg su co khong Linh
+0.131	0.437	0.727	thuong. Cho nen, Thien Luong ma deh cung menh, at se nhieu tai
+0.129	0.414	0.729	nhieu nan, nhieu thi phi, nhieu benh dau, nhumg co the hoa giai tai
+0.131	0.392	0.300	ach hung hiem, va siing tho.
+0.209	0.368	0.647	Thien Luong den cung Ti, gip rat nhieu nan tai. Pham la
+0.127	0.346	0.731	ngudi co Thien Lurong deh cung menh, cung than, hoic cung phiic
+0.131	0.325	0.727	dtrc, ngubi xua ndi ho c duyen sau voi Than Phat,goi la co "thien
+0.129	0.301	0.727	can"，thich hop nghien ciru triet hoc, ton giso. Neu dong d6 voi
+0.131	0.278	0.725	Thien Co, phain nhifu c6 tur tuong xuat the, co the lam tang nhan，
+0.131	0.255	0.723	dao si. Neu Thien Lurong, Thai Durong, Vin Xurong. gip Loc TBn
+0.129	0.234	0.727	hoic Hba Loc la cach "Duong Luong Xuong Loc"， dai loi vE thi ci，
+0.129	0.211	0.727	nhat la trong nhimg cuGc thi quan trong, hoic cac cuoc thi tuyin, de
+0.129	0.188	0.242	bat co tinh canh tranh.
+0.207	0.166	0.645	Thien Luong la thanh quan ngv sir, co th& can gian truc tiep
+0.129	0.143	0.723	voi hoang de, vi vay rat ngai gap Loc T6n hoic Hba L6c. NEu co sao
+0.129	0.099	0.236	KHAM THIEN GIM BI CAP
+0.807	0.094	0.037	141

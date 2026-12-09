@@ -1,0 +1,37 @@
+0.211	0.937	0.641	Tham Lang co Tir Vi dong do, gip sat tinh, chu ve da duc；
+0.138	0.914	0.715	Tham Lang Hoa Ki, chi ve thu dam, cing chu ve am hao ton, hur
+0.136	0.892	0.676	duong thurong khang, neu trung nien va van nien thi duong nuy.
+0.211	0.871	0.639	Luc Tham Lang doc toa a cung Dan hoac Than, at se d6i nhau
+0.136	0.849	0.717	voi Liem Trinh, chu ve am hu, dau that lumngi gip cac sao sat, ki，
+0.136	0.826	0.717	hinh, va Thien Hu, thi chu ve hao ton, benh than, benh a co quan
+0.133	0.804	0.099	sinh duc.
+0.211	0.781	0.641	Liem Trinh va Tham Lang dong do a hai cung Ti hoac Hoi，
+0.133	0.759	0.719	thi chi vE mong tinh, di tinh, nghien tinh duc; nir menh lai chu ve
+0.136	0.738	0.719	dau bung kinh, dau that lung, Iech tir cung, huyet trang, rong kinh，
+0.133	0.714	0.255	va benh kin cua phu ni
+0.207	0.670	0.136	（10） Cu Mon
+0.209	0.649	0.645	Cur Mon thu cung tat ach, chi ve benh ti vi va benh vE co nang
+0.133	0.625	0.721	tieu hba. Nhumg do tho co the sinh kim, neu ti th6 hu nhurgc, thi kim it
+0.133	0.602	0.618	durgc sinh tro, vi vay cing co the chu ve benh duong ho hap.
+0.209	0.580	0.643	Do do, Cur Mon b cung tat ach, gap Loc Ton hoac Hoa Loc, thi
+0.133	0.558	0.495	chi vE bao an bao uong ma gay ra benh da day.
+0.209	0.536	0.643	Neu gap Kinh Duong. Da La, Hoa Ki, Thien Hinh, thi chi ve
+0.133	0.514	0.544	co the mac benh ung thu da day, ung thu thuc quan.
+0.209	0.491	0.643	Do benh da day, hoic ca nang tieu hba khong tot, nen cing
+0.133	0.469	0.719	chi vE gay 6m, ngam t6n hai. Neu Cu Mon gip Thien Hu, Dai Hao，
+0.133	0.446	0.719	thi chi vE benh am thuz, hoac benh phoi; neu gip tham cac sao sat，
+0.136	0.424	0.333	hinh, Ki thi chu ve ung thu phot.
+0.211	0.402	0.639	Cu Mon va Thien Co dong do, chu ve can vi bat hoa,chumg O
+0.133	0.379	0.538	chua, bu6n non, hoic tam khi uat ket, dau tirc nguc.
+0.209	0.358	0.567	Cu Mon va Thai Duong dong do, chi vE huyet ap cao.
+0.209	0.335	0.645	Cu Mon va Thien Ding d6ng do, chi vE benh thain kinh toa：
+0.136	0.313	0.715	hoac la thaip sang"， hic lao, ghe. Neu cac sao sat, ki, hinh, hao deu
+0.136	0.289	0.717	hoi hop, hon nira, con co Thien Hinh, Kinh Duong va Thien Luong
+0.136	0.267	0.719	d6ng do d hai cung Mao hoic Dau, thi chi ve ung thu thuc quan，
+0.136	0.246	0.218	hoic ung thur xuong.
+0.133	0.206	0.267	" Mot loai benh nhot rat khd tri.
+0.133	0.185	0.711	"4Mot Loei benh abot ngoai da hay tai phat va de difn bifn thanh man tinh, do cac nhan
+0.136	0.165	0.702	t ben krong va ben ngodi gay di ing; trang thai ton thuong da rat da dang. phan b6 doi
+0.138	0.145	0.047	ximg
+0.138	0.111	0.039	312
+0.472	0.115	0.380	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI

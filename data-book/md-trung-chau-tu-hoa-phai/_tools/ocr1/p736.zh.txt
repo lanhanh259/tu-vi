@@ -1,0 +1,36 @@
+0.219	0.920	0.565	Hoa Cuyen cua hien tal, va Hoa Cuyen cua Ja nam sau se glong
+0.216	0.898	0.569	nhau hay sao? Dap an la khong giong nhau! Hoa Quyen nay se
+0.219	0.877	0.569	khong phat huy tic dung, neu nhu tir hoa ［dai van］ hay tir hoa ［luru
+0.216	0.853	0.572	nien］ khong khoi dong tac dung cia Hoa QuyEn nay. Day cing
+0.219	0.832	0.569	giong nhu "thiy turgng"dang o trong trang thai tinh, nhumg lic tu
+0.216	0.808	0.572	hda ［doi van］ hoic tr hoa ［lura nien］ titp xic voi Hba Quyitn （nim
+0.216	0.785	0.572	sinhl, thi se xay ra cac phan ing khic nhau. Lai gia thiel, ldic tie hoa
+0.216	0.765	0.572	Idai vin］ va tir hoa （luu nien］ deu khong khoi ding Hba Quyin cia
+0.216	0.742	0.353	cung Hoi, viy phai luan giai nhur the nao？
+0.275	0.720	0.513	Thuc ra co Ioi nay khong I6m, bei vi, du tir hoa ［dai vin］ va
+0.216	0.698	0.572	ti hoo （lru nien） deu khong gip Hon Quyin （nim sinh］， nhung chi
+0.216	0.677	0.572	can nhip cung tam phuong tir chinh cia cung Hoi, cing co the khien
+0.216	0.653	0.572	Hoa Quyen phat huy tac dung. Cung menh la chu ve hinh tuapng cua
+0.216	0.632	0.572	menh tao, cung tai bach la nang Iuc thuc hien, lam cho tftm nang cin
+0.216	0.610	0.572	menh tao phat huy. cung quan I0c la noi chi vit nang Iuc tinh thin，
+0.216	0.590	0.572	cin cung thien dli la cung vi chi vi vin canh cia nguyen vang （din
+0.216	0.567	0.572	dlt hanh dong cua menh too）， bat cir cung, ndo co tr hoa ［dai vin］
+0.216	0.543	0.572	hay luru nien, cing diu khien Hoa Quyin o cung Hoi phat huy tac
+0.216	0.520	0.572	dung. Vi ve nguyen tac, bon cung tam phuong tr chinh menh, tal.
+0.216	0.498	0.572	quan, di tao thinh nhimg sur tinh tuong quan rit mit thitt voi cudc
+0.216	0.475	0.572	sdng thubng nghy, dd cang la nhang cinh ngo nhft dinh oe phai the
+0.216	0.453	0.208	nghiem trong cuoc sding：
+0.275	0.430	0.513	Truong hop tir hoa ［nam sinh］， ti hoa ［dgi van）， va t hoa
+0.216	0.408	0.572	【Iuu nien） gip nhau la su kifn ngau nhien co the xay ra trong nim
+0.216	0.385	0.572	d6, nhumg nim sau co the khong thiy xiy ra. Gii thiet hien dang den
+0.216	0.363	0.572	Juru nien Mau Ti, viy cung menh cia luu nien se dbi dEn cung Ti.
+0.216	0.342	0.572	viy cung Hoi bitn thinh cung huynh de cia lunu nien. Trong cung
+0.216	0.320	0.572	Hoi von di gia thiet co Hoa Quyin Inim sinh］ toa thi, ma ti hoa
+0.216	0.297	0.569	Idgi vin］ hosc ttir hoa ［luu nien］ Dinh Hoi khong khoi dong dugc
+0.216	0.275	0.572	Hoa Quyen: nhurng ti h6a ［luu nien］ Miu Ti lai khifn sao Hoa
+0.219	0.253	0.569	Quyin bitin thanh Hda Loc, hosc khitn sao dong cung Hoa Loc, nhu
+0.216	0.232	0.569	viy Hoa LGe ［luu nien］ se khoi ding H6a Quyin ［nam sinh）， thanh
+0.216	0.208	0.572	sur kien xiy ra ngiu nhien （vi 12 nim sau lie dEn cung Ti se khong
+0.216	0.187	0.572	thay tinh trang khoi dong Hoa Quyin ［nim sinh］. nhumg co kha
+0.216	0.165	0.572	nang se khien Hoa Quyin gip Hoa Ki, thanh cuc "thiy hon giao
+0.216	0.143	0.572	chien"， d6 lai la mot su kien xay ra ngau nhitn khac）. Lic doin

@@ -1,0 +1,38 @@
+0.212	0.920	0.580	nen no khong lam tieu hao tac dung cia Thien Dong Hoa Loc, nhung
+0.212	0.897	0.539	nguoi nhu vay rat nhiet tinh, phong tung. va cuc ki huong ngogi/
+0.271	0.877	0.517	（3） Thien Ding Hba Ki va Cur Mon toa thi cung Siru （sinh
+0.216	0.855	0.104	nim Canh）：
+0.275	0.830	0.513	Thien Ding va Cu Mon deu thupc thuy, Thidn Dong Hoa Ki
+0.216	0.810	0.576	se khitn cho khi thiy cia Thien Ding vuong hon Cur Mon, vi vay
+0.216	0.787	0.576	menh cach nay se lay Thien Ding Hoa Ki lam true chinh. Thien Ding
+0.216	0.765	0.576	tuy durge cho la “phic tinh™， nhung ca tinh cia ngubi Thien Dong
+0.216	0.743	0.572	Hoa Ki thi menh lai la ~co phic ma khong biet huong". Ngubi nay
+0.216	0.722	0.572	Jic tre （hay lic con be） co the di phai xa que huong, it hubng dugc
+0.216	0.700	0.576	biu khong khi am ap cia gia dinh: so voi trubng hop （1） tham chi
+0.216	0.678	0.576	con co the trhm Iing hon. Neu khong phai la vi di hoe & noi khic, thi
+0.216	0.657	0.576	co the lap nghiep & tha huong. Phin nhitu mlu ngubi niy thuing
+0.216	0.635	0.576	sbng khep kin, it nhftu clng co mbc cim tu ti va ning tam l phong
+0.216	0.612	0.461	ve. hay nghi ki, rit ning tinh hoai nghi, kha hubng noi.
+0.271	0.592	0.520	（4） Thifn Bong H6a Ouyin vi Cu Mon Hoa Ki toa thi cung
+0.216	0.570	0.186	Siru （ninh n&m Dinh）：
+0.271	0.545	0.520	Thien Dlng Hoa Quyien, Cur Mon Hoa Kl. hal sao c nga
+0.216	0.523	0.576	haih khke nhau. Nhung hoa thdy cta Hoa Quyien va H6a Ki khong
+0.216	0.503	0.572	ihe trure tiep aanti nhau; ma trong t6 hop niy ching thuong se that
+0.216	0.478	0.572	rht chat, day Iar vi hal chinh tinth co the quan binh rit ding so. Ngubi
+0.216	0.457	0.576	nhier viy se tu dinh gid mninh qud cao, dong thol con cd mfe cam tu
+0.216	0.435	0.572	tt; vi vay ho luon de cao bain than, khitin nguoi khdc cami thay ho la
+0.216	0.412	0.576	ngudi co bung da hep hot. Nguoi co chich cuc nay co tinh cach song
+0.216	0.390	0.572	tring rst ro rft, do mic cam tu ti kich thich khien ho hay co mhimg
+0.216	0.370	0.572	hanh aong manhi mi co the lam'cho ngwoi khic phai chin ding （vi
+0.216	0.345	0.576	tic dung cia Hba Quyin va Hon Ki）. Ngudi nhur viy trong cufe sing
+0.223	0.322	0.561	vat'co the song "binh an" voi nguoi khic, nhung mot khi mo mieng
+0.223	0.303	0.558	ranh Juan, ho se tranh Juin cho din khi ~ong" bai， “tdi" thaing, mG
+0.219	0.278	0.569	thoi. Cing do co cach suy nghi "luing cuc ha"， nen di ban co li
+0.223	0.258	0.565	iing khong cach nao lam cho ho tam phuc khaiu phuc, lic ho noil
+0.216	0.237	0.576	gin cing rat kich liet; ban cing khb doan dugc ngubi nay la huing
+0.216	0.213	0.409	noi hay hubng ngoqi. vi ho ching gi6ng logi nio.
+0.271	0.192	0.520	（5） Thien Ding va Cu Mon Hba Quyin toa thi cung Stru
+0.216	0.170	0.141	（sinh nam Quy）：
+0.275	0.148	0.517	Trong t6 hop Thien Dong, Cy Mon Hia QuyEn, Cur Mon H6a
+0.216	0.098	0.033	662
+0.491	0.105	0.294	TRING CHATYI MIDATSO-TTHOAPR

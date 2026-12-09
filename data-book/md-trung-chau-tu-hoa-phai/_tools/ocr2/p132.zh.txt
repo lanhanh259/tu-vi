@@ -1,0 +1,33 @@
+0.308	0.919	0.221	2.2. CUNG HUYNH DE BIET LUAN
+0.346	0.879	0.259	2.2.1. Him nghia co ban cia cung huynh og
+0.346	0.833	0.346	Ti t6 hop tinh difu o cung huynh de. co the biet dupc gira
+0.308	0.811	0.385	anh chi em co quan hf xir su voi nhau tot hay xiiu, thinh tuu cia anh
+0.305	0.790	0.390	chi em the nao, la dai bifu cho ch tinh, mfnh cach cao thip va vin the
+0.305	0.768	0.146	tien thien cia anh dhi em
+0.346	0.746	0.346	Cung huynh de cai quin duyin phjn tinh cim gir anh em
+0.305	0.726	0.387	thi nic, xem co tro Iuc hay khdng. Nghia rong lh bifu trung cho tinh
+0.305	0.702	0.356	trang ti xiu trong quan he gita ngubi vi nguoi cis minh to
+0.346	0.682	0.346	Cung huynh de lh cfiu nli gita cung minh vi cung phu the，
+0.305	0.660	0.390	chi vE tinh duyin voi nguoi khic gidi, con duing noi lien doi tuong
+0.305	0.638	0.315	voi menh too. Lai con lh lac thi phing the cia vg ching.
+0.344	0.614	0.351	Lic dai vin di nghich, cung huynh de lh dai vin thd hal. la
+0.305	0.594	0.390	vin han hoc hinh, tuong trung cho truing tu hodc co ciu lam vifc
+0.346	0.549	0.349	Cung huynh de cing la vin thu tu nhin, cho nen chu ve kien
+0.305	0.529	0.390	tung din su. vay muon tu nhin trong din gian, kinh doanh tien se
+0.305	0.507	0.238	bat hop phap, van bang khbng chinh thdrc.
+0.346	0.483	0.349	Cung huynh de va cung no boc trong quan he bin cung va
+0.305	0.463	0.390	doi cung, ludn vE nghe nghitp, thong thuing la nghe phuc vw. moi
+0.305	0.441	0.177	gioi, co tinh Iao luc, canh tranh
+0.346	0.419	0.349	NEu tir cung huynh de la"1" （nhal） dim nghich deh cung thir
+0.305	0.399	0.391	6 1h cung thitn di Cluc）， lufn theo Ha D5, cung huynh de va cung.
+0.305	0.377	0.390	thien di la "nhat luc cing tong, gita hai cung co khi truing tuong
+0.305	0.355	0.031	vng-
+0.346	0.333	0.349	Cung huynh de la cung vi "1"， dem nghich den cung quan loc
+0.305	0.313	0.390	la “8 （cung the thm）， la cung vi "tuyet tinh' cia cung huynh de.
+0.308	0.291	0.390	Ngupc Iai, neiu liy cung quan lix lip thai ops, thi cung huynh de
+0.305	0.269	0.244	cing la cung vi tat ach cia cung quan Ie！
+0.346	0.247	0.349	Cung huynh de, cung tii bach, cung no bic, cung phiic dic，
+0.305	0.227	0.328	Ia tir chinh cia cung huynh de: ti chinh la the, la "tinh".
+0.349	0.205	0.349	Cung huynh de. cung tit sch, cung ditn trach la tam phuong
+0.308	0.185	0.303	cia cung huynh de: tam phuong ia "dung" la "ding".
+0.497	0.136	0.197	TRLNG CHAE TE NI BAESO-T HOA PHAI

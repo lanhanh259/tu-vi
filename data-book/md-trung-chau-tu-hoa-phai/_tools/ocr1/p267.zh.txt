@@ -1,0 +1,46 @@
+0.216	0.920	0.572	va "tha cung” cia cung phu the （vi du nhur. cung phic dirc la cung vi
+0.216	0.898	0.576	quan loe cia cung phu the, la "ngi cung" cua cung phu the）， xem t5
+0.216	0.877	0.572	hop sao toa thi trong cung, va hien tuong phi hba, thi biet tot xiu. Vil
+0.216	0.853	0.572	du nhu: cung phic dirc phi hoa nhap cung quan l6c, la y tugng: su
+0.212	0.832	0.435	nghigp va vin do cia nguoi phoi ngiu deu khong tf.
+0.275	0.787	0.361	5.2.3. Vidu minh hoa hien turgg phi hoa
+0.275	0.745	0.513	Hai hinh duGi day co lien quan den truong hop tir hoa （can
+0.212	0.722	0.576	cung！ "Loc Ki hop dung". Theo thuyet thong thuong: Loc nhap "nga
+0.216	0.700	0.576	cung"， Ki nhap "ngi cung" la tuong cat Ioi. Vi du trong hai hinh 10
+0.216	0.677	0.320	va 11 phu hop voi truong hop ke tren.
+0.219	0.635	0.086	MEN TRSCH
+0.338	0.635	0.093	nO4ANLOC
+0.465	0.635	0.093	NOONO EC
+0.613	0.635	0.097	MUITHENOI
+0.743	0.635	0.041	TUN
+0.215	0.578	0.075	Ticmc
+0.320	0.578	0.037	THIN|
+0.651	0.578	0.059	TATACH|
+0.755	0.578	0.030	DAIT
+0.216	0.522	0.063	PIMAD
+0.320	0.522	0.033	MAO
+0.647	0.522	0.067	TATRACT
+0.747	0.522	0.037	TUAT
+0.219	0.465	0.041	MENIT
+0.468	0.465	0.097	SUUPuTE
+0.625	0.465	0.067	TWNG
+0.758	0.465	0.026	1OT
+0.480	0.408	0.048	H.10
+0.216	0.367	0.086	mtxTsCw
+0.335	0.367	0.097	T OUAN LOC
+0.468	0.368	0.089	NOONO B0C
+0.613	0.367	0.093	MOn TEEND！
+0.320	0.312	0.037	TIN
+0.651	0.310	0.056	TATACH
+0.755	0.310	0.026	DA
+0.216	0.255	0.063	PeMAV
+0.320	0.255	0.037	Mho
+0.747	0.253	0.033	TUAT
+0.219	0.198	0.045	MEMII
+0.323	0.198	0.108	DAN IILYMHIDE
+0.468	0.198	0.097	sUUPuu TE
+0.625	0.198	0.067	T!nNG
+0.758	0.198	0.026	HO
+0.480	0.142	0.048	H.1
+0.212	0.098	0.037	268
+0.494	0.102	0.294	TRUNG CHAUTU VI DAU SO - TU HOA PHAI

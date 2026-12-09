@@ -1,0 +1,34 @@
+0.198	0.930	0.673	Thai Durong Hoa Quyen a cung Ti de thanh hiru danbh s
+0.120	0.904	0.751	thurc. Neu co Van Khuc Hoa Khoa ding do hoac o doi cung, th thud
+0.120	0.881	0.755	hop co mot nghe. chi can phat mrien mst cach thita thur, thi thenh bs
+0.118	0.858	0.759	ruy khong hien hach, nhug vin co the thang tien ve s nghitp w
+0.119	0.824	0.092	rien bac.
+0.199	0.814	0.674	0 dai van hoac lunu nien ma Bap t6 hop sao nily. he diea
+0.119	0.789	0.759	tuomg duoc nguoi ngoai quoc （hay ngui o phuong xa） di bat. deg
+0.118	0.759	0.271	chu ve dia vi thing tien.
+0.195	0.744	0.682	*IThai Am, Thai Duong” ding d6 0 hai cung Stiru hotr Ma，
+0.119	0.718	0.760	Thai Durong Hoa QuyEn: nrong hoi Thien Luong dic 20d. mum
+0.117	0.695	0.766	"Thien Co, Cu Min' de hoi hop, ma Cu Min ding thin Hoa Lic na
+0.117	0.665	0.196	con gip Loc Ton.
+0.199	0.649	0.682	Do 'Thien Co, Cu Min" cug phic dirc, hic Cyr Mim Hia Lix.
+0.119	0.623	0.764	thuing c bieu hifn loi noi dE nehe, kheo an kheo d, xi sy uta
+0.115	0.597	0.768	chuyan, ha die trung cia muru thin va thuyet khach. Vi vay Thai Duog
+0.117	0.574	0.766	Hoa Quyin chi bieu trug cho dia vi （b cung Sinu cang nhur viy）. sch
+0.117	0.550	0.766	aunc lam viec se co dia vi cao, nhung khong durpc tranh thi dia n kie
+0.117	0.526	0.663	da0 thurcti, neu khong at se vi vay mnia sinl pha tain, thait bail
+0.197	0.500	0.688	O dai van hoic luru nin ma, gap tinh he niay, se chi ve din
+0.115	0.476	0.626	dupc thang chuyin, khong chi vE sang Ip su nghitp.
+0.193	0.427	0.690	"Thai Duong Cy Mon' ding do 6 hai cung Dan hotc Tin
+0.115	0.403	0.768	Thai Durong Hoa Quyin thi Cu Mon at se dong thbi Hoa Lic Xn
+0.115	0.379	0.452	tham khho a doan "Cy Mon Hba Loc".
+0.188	0.326	0.697	"Thai Durong, Thien Luong” dang d6 6 hai cung Mso lk
+0.113	0.301	0.773	Dau, Thai Duong Hoa Quyen at se co Loe Ton hei hop: hti Tht Am
+0.112	0.277	0.665	doc tpa, va 'Thien Dong, Cy Mon" ma Cu Mon Hba L6c.
+0.190	0.249	0.693	Hai nhom tinh he nay QuyEn Loc rat nang, cho nin tuae
+0.110	0.226	0.777	thuong o dia vi Larh dao co titng thanh cao （ cung M30 th aan
+0.108	0.201	0.778	（8x）.Noi “co ring thanh cao" la bao g8m Lanh vuc hee ttukk bo
+0.110	0.176	0.775	quan thanh liem. Cain phai chi y, tai bach se ting theo diun n. kt e
+0.106	0.152	0.776	phting soo thi Cin phai co coing hitn thure E, H 8o 晚 X fhl
+0.106	0.125	0.784	Phurorg huring phat trithn cia dii ngudi. Day cing L dpo'm oin
+0.107	0.107	0.392	hung" （theo cat tranh hung） wiy.
+0.110	0.063	0.255	ISAM TESN GLM N CAr

@@ -1,0 +1,34 @@
+0.224	0.939	0.138	(3) Thết Sát
+0.223	0.920	0.646	Thất Sat o cung tie ách, chia rế lúc bé nhiều nạm tan tật bệnh,
+0.140	0.893	0.429	con dễ giên dir lam sốo thong can, phế
+0.220	0.875	0.651	Thit St va Liẻme Tranh đông đó, phản nhiều đei vẽ hướng
+0.143	0.851	0.730	chonyến biến xãu đã, hoặc trật khóp, bị thuơng, có sát tinh và Hóa Ki
+0.138	0.827	0.589	hột chiếu, thi chú vế khói u, phi thông, hoặc bệnh mám
+0.216	0.807	0.655	Thất Sét và Liêm Trình đồng đó, cùng chú về bệnh phối, ho ra
+0.139	0.782	0.670	máu, nếu gáp thêm Hồng Loạn, Thiên Hi, thi chú vé hen suyển
+0.216	0.760	0.655	Thất St có Tú Vì hoặc Thiên Phái vây chiếu, chú vé trương vị
+0.133	0.738	0.739	nã điểu hoa, vị thu nap khỏng văc Có Tứ Vì, Thiên Phui vây chiếu
+0.133	0.713	0.738	ma găp thém Kính Dưong, cũng chú về khối u, phús thàng; nhẹ là
+0.133	0.692	0.737	viêm ngột thưra, viênn ruột hoặc viêm dạ dày. Có Tử Vì, Thiên Phú
+0.129	0.667	0.744	vâng chiếu ma gặp thêm Thiên Mã, Thiên Hình, Thiên Khải, Thuên
+0.129	0.644	0.746	Việt, thi chú vé đại biện ra mán, lạc huyết Thất Sát và Vũ Khúc đóng
+0.131	0.621	0.741	độ, chú về bị thương tốn, gáp Đà La thi phân nhiều là tay chân bi
+0.131	0.597	0.413	thương, sát tinh náng thi có thể tán tậc.
+0.205	0.575	0.670	Thất Sát va Hóa Tinh đồng độ, chú vé bệnh tật ó mất do âm
+0.131	0.552	0.109	her gåy ra
+0.205	0.527	0.667	Thit Sát và Long Trì đồng độ, chú về tai điếc do kim không
+0.127	0.504	0.474	sanh thúry, thận dương bị thương tốn gảy ra
+0.205	0.459	0.158	(14) Phá Quán
+0.203	0.434	0.669	Phú Quần thú cung tật ách, chú về húc bé hay bị bệnh có máu
+0.125	0.411	0.747	mới gặp Thiên Hu, Dại Hao, Âm Sát, chú về sinh thiếu tháng, cần
+0.123	0.388	0.257	phải chẩm sóc đặc biệt.
+0.205	0.363	0.667	Phá Quản và Kinh Dương đồng độ, chú vẽ bị thương hoặc
+0.121	0.342	0.138	phẩu thuật.
+0.203	0.318	0.672	Phá Quán là âm thúy, cho nên cũng chú về bệnh về co nững ở
+0.121	0.293	0.754	co quan sinh dục, nhu di tính, dương nuy, phái nữ thi đau bung
+0.123	0.273	0.316	kinh, huyết trắng, rong kinh.
+0.203	0.249	0.503	Phá Quản và Tư Vi đồng độ, chú vẽ tiêu cháy.
+0.201	0.225	0.671	Phá Quần và Vũ Khúc đồng độ, chú về đau răng, bệnh nha
+0.119	0.200	0.757	chu, dũng chú về phẩu thuật rằng hay nhỏ răng, các bệnh hu nhược
+0.119	0.150	0.041	364
+0.478	0.155	0.395	TRUNG CHÂU TỨ VI BÁU SỐ - TAM MỌP PHÁI

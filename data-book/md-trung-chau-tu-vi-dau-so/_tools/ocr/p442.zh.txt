@@ -1,0 +1,58 @@
+0.136	0.937	0.721	Hon nira con la cach cuc "Phi Tuong trieu vien"， do do vE phuong
+0.136	0.915	0.721	dien ket cau da chiem nhieu tien nghi. Cho nen cd nhan noi： "Tir Vi
+0.133	0.893	0.723	cu Ti Ngo, Khoa Quyen Loc chieu thi rat dac bift."； "Ti Vi cu Ngo.
+0.136	0.870	0.719	khong co Kinh Duong. Ba La, nguoi sinh nam Giap Dinh Ki lam den
+0.135	0.849	0.183	bac cong khanh."”
+0.144	0.810	0.084	HUYNH DE
+0.236	0.810	0.021	TI
+0.324	0.809	0.051	MENH
+0.396	0.810	0.037	NGO
+0.505	0.811	0.076	PHU MAU
+0.600	0.810	0.035	MUI
+0.683	0.812	0.087	PHUCDVC
+0.774	0.812	0.053	THAN
+0.144	0.798	0.094	Thien Ce hinh
+0.326	0.799	0.072	Tivimdu
+0.684	0.797	0.099	Pht Quin ham
+0.324	0.786	0.055	Loc Ton
+0.144	0.749	0.111	PHU THE THIN
+0.324	0.747	0.154	Ngudi sinh nam Kil
+0.686	0.749	0.144	DIEN TRACH DAU
+0.146	0.737	0.099	Than Sat wpng
+0.144	0.688	0.113	TUNG MAO
+0.678	0.688	0.154	SVNCHIEP TUAT
+0.144	0.674	0.115	Thdi Duong mify
+0.694	0.673	0.101	iem Triah vgon
+0.144	0.663	0.121	Thitn Luong milu
+0.694	0.663	0.086	Thien Phi mr
+0.144	0.625	0.084	TAT BACH
+0.242	0.626	0.037	DAN
+0.324	0.625	0.125	TAT ACH SUU
+0.505	0.626	0.080	THIEN DI
+0.684	0.626	0.084	GIAOHGU
+0.786	0.626	0.033	HOI
+0.146	0.613	0.131	Va Khdc nhdn（Loc）
+0.324	0.612	0.109	Thien Ding hdm
+0.507	0.612	0.117	Taan Lang wupng
+0.684	0.613	0.095	Thli Ammitu
+0.144	0.600	0.121	Thlen Tubng mifu
+0.324	0.600	0.088	Cy Minhim
+0.456	0.555	0.076	H. 103
+0.211	0.512	0.645	Noi ngudi sinh nam Giap Dinh Ki, thuc ra co y noi Tir Vi hoi
+0.136	0.491	0.719	sao l6c. Bti vi nam Giap Liem Trinh Hba Lac & cung Tuat, Loc Tan
+0.135	0.467	0.717	lai d cung Dan; nam Dinh va nam Ki thi cung Ngo co Loc Ton, va Tir
+0.135	0.444	0.125	Vidong cu.
+0.211	0.424	0.641	Cho nen doi voi cach cuc "Cuc huong Li minh cach"， Vuong
+0.136	0.401	0.717	Dinh Chi de nghi ba sung mot diem, d6 la lay truong hop "Tir Vi
+0.136	0.378	0.715	g p sao loc d tam phurong tir chinh lam dieu kien, chir khong don
+0.136	0.356	0.614	thuan chi co dieu kien khong gap cac sao sat, ki dong cung.
+0.211	0.335	0.641	Cung sur nghifp cu Nge, neu hoan toan khang Bap Van
+0.135	0.312	0.717	Xuong, Van Khic,Ta Phu, Hiru Bat, Thien Kh6i, Thien Viet, lai
+0.137	0.290	0.713	khong gip sao 16c, thi chi la "tai da c6 quan" （vua don doc & noi
+0.136	0.267	0.464	hoang da）， chang thay quy khicia no d dau.
+0.209	0.227	0.292	- Thien Phi trieu vien cach
+0.209	0.207	0.643	"Thien Phi trieu vien cach" hic la Thien Phi thi menh d
+0.136	0.182	0.715	cung Tuat, khong co cac sao sat, ki dong cung （Xem hinh 104）. C6 ca
+0.136	0.156	0.043	noi：
+0.135	0.112	0.231	KHAM THIEN GIAM BI CAP
+0.801	0.110	0.041	445

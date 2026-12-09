@@ -1,0 +1,37 @@
+0.275	0.920	0.509	Hinh 10 hay hinh 11 deu lay cung n6 bic dE LGp cue phi h6a，
+0.216	0.897	0.572	cung no boc la cung thupc "tha cung" （ching sinh）； no phi xuat hoa
+0.216	0.877	0.572	tuong, tuy chura xac dinh la Loc, hay la Ki? Nhumg dua vao hinh
+0.219	0.853	0.565	minh hoa, bat luan Ja Loc hay Ki, deu la "tha cung" phi H6a Loc hay
+0.216	0.832	0.572	phi H6a Ki nhap "ngi cung". Ve nguyin tilc， "tha cung" phi H6a Loc
+0.216	0.810	0.572	nhap “ngi cung"， hay "tha cung" phi H6a Ki nhap “ngi cung".
+0.216	0.785	0.572	thong thuring deu dinh Ia tuong cat Ioi. Hai vi du nay deu phi hop
+0.219	0.765	0.565	quy tic "tha cung" phi H6a Lic nhap "ngi cung"， "tha cung" phi
+0.219	0.743	0.565	Hoa Ki nhap "ngi cung"， nhumg ten thyc tf lai la mot truing hop
+0.216	0.722	0.387	cat va mot tnuong hop hung, li donimddau？
+0.271	0.698	0.517	Quan sat qug tich phi tinh tur hoa cia hai vi du, ching ta c
+0.216	0.677	0.569	the phat hien, cung no boc phi hoa tuong deu nhap “ngi cung” Ia
+0.216	0.655	0.569	cung tam hop cia nguyen cuc. Nhumg mot tnring hop Ia Lec va K）
+0.216	0.633	0.572	chia ra nhap cung quan loc va cung menh, mot truing hop la nhap
+0.216	0.612	0.569	cung tai bach vh cung menh, mh Ki deu d cung menh cia nguyen
+0.216	0.588	0.569	cuc, con Lec thi nhip cung tai bach ya cung quan I0c. Theo nguyin
+0.216	0.568	0.569	tde cia phi tinh to hoa, nhin manh LAc Ja "nhan" con Ki la "qud”，
+0.219	0.545	0.565	"Loc di theo Kj"， sau khi kinh qua curng chic hodin vi thi hinh thinh
+0.216	0.522	0.572	ket qua “Loc Ki truy tung"， clng khdc rhau holn toln, cho nin tuy
+0.216	0.498	0.572	Ia "tha cung" phi Hoa Lec nhip "ngi cung"， "tha cung" phi Hba Ki
+0.216	0.478	0.572	nhip "ngi cung"， duge xem la cht tuong, nhumng vin cin phai xem
+0.216	0.455	0.572	tinh hinh Loc Ki doi dai nhau & cung chirc hodn vi, moi co thf luin
+0.212	0.430	0.082	cat hung
+0.275	0.390	0.160	（1） N6i ve hinh 10：
+0.275	0.367	0.509	Cung no boc phi Hoa Loc nhip cung tai bach, phi Hba Ki
+0.212	0.345	0.572	nhap cung menh, Ia ban be gitp menh tao kitm titen. St di ho gtip
+0.212	0.323	0.576	menh tao kitim tfen Ia vi ban than ho da khd gia, do cung no boe phi
+0.212	0.300	0.576	Hon Loc nhap cung tai bach. Liy ban be cia menh tao de noil, cang ia
+0.212	0.278	0.576	Hoa Loc nhap cung vi dien trach cia cung n6 boc; H6a Kinhap cung
+0.212	0.255	0.576	menh, cing la H6a Ki nhip cung vi tat ach cia cung no bic, lhg
+0.212	0.235	0.576	tuong: ban be doi voi menh tgo rit chung thiy. Vi vay. xet tir gbe do
+0.216	0.212	0.572	bain thain menh tao， "tha cung" phi H6a Lic nhap "ngi cung". phi
+0.212	0.190	0.576	Hoa Kinhp "nga cung"， ia thuoc cat; xet tir gbc d6 ban be cia menh
+0.212	0.168	0.576	tao， "nga cung" phi Hoa Loc nhap "nga cung". phi Hba Ki cing
+0.216	0.147	0.476	nhip "nga cung". la y tuong: hai ben doi xir tot v6i nhau.
+0.216	0.102	0.156	KHAN THIEN BI NGHI
+0.747	0.095	0.033	269

@@ -1,0 +1,37 @@
+0.283	0.920	0.506	Cung menh cia dai vin vo chinh dipu, doi cung la cung dien
+0.216	0.898	0.572	trach co Thien Ding va Thien Lurong Hoa Quyin ［nim sinh） toa.thi：
+0.216	0.877	0.572	nhung cung tam phuong co sat tinh （Da La, Dia Khong, Hoe Tinh, Am
+0.216	0.853	0.569	Sat） tu tap. nen Quyen se chu ve tranh chap, thi phi. Dua vao "tuong"
+0.216	0.833	0.572	de noi, han nay khong phai gia trach bat an, ma la o noi lam vife gip
+0.216	0.810	0.509	nhieu tini phi. Bay gio ching ta thir doi goc do khac de xem xet
+0.275	0.787	0.513	1. Cung huynh de cua dai van （cung tat bach.cua.nguyin）co Tir
+0.216	0.767	0.569	Vi Hoa Khoa ［nam sinh］ con c6 Pha Quin tu Hba Loc; cung, huynh de
+0.216	0.743	0.569	cia dai vin la cung vi dien trach cia cung tai bech （dai vin）， co Hba
+0.216	0.722	0.569	Khoa Inim sinhj toa thi lh chi ve ch thu nhap luong bong on dinh，
+0.216	0.700	0.528	nhug do tur Hoa Loe, lh Loc xust, tue khong dinh dum tfen duge.
+0.271	0.678	0.517	2. Cung tr nir cia dai vin （cung thien di ctia nguyfn cuc） c
+0.216	0.657	0.572	Vin Xuong tu Hoa Ki: Vin Xiong chi ve chi philtu, vin th, khe
+0.212	0.635	0.572	uroe, gily chimg nhan, caing chi ve dalu tu hop the d bet ngohi nen
+0.216	0.613	0.335	chi g, si co tranh chiip （da thujt d tren）.
+0.271	0.590	0.513	3. Cung tai bach cia dai vin （cung no boc cia nguyen cuc） co
+0.216	0.570	0.569	Thai Duong I H6a LO; Thai Duong chi vt phoe vw. "guan phi"， s
+0.216	0.547	0.569	Hoa Loc Ia Loe xust, la g furong: hao tGn, tie lh trong han niy nfu co
+0.216	0.525	0.572	qun loi tfen bac voi ban be, ngogi trir bi t6n thi, hao tii con dinh ding
+0.216	0.500	0.372	din tuong "quan phi" （phap luat, kifn tung）.
+0.271	0.455	0.513	Bay git ching bin din viin de "oung menh cia doi vfn la can
+0.216	0.435	0.569	Gihp, khin Thai Duong Hda Ki cung Thin, doi cing vei Thai Am
+0.216	0.412	0.569	Hoa Ki Inam sinh］ o cung Tuse"， dang kat cfu nay se khiia cho dal
+0.212	0.388	0.242	vin nay co kit qub the' nio？
+0.275	0.367	0.509	Ditu cin thuyet minh truGc tien Ia, lic hanh han hiu thien
+0.216	0.345	0.569	cung menh cia dai vsn phi H6a Ki nhap cung Thin hink thanh tinh
+0.216	0.322	0.572	trang doi nthau voi Thai Am Hoa Ki Inam sinh］ o curng Tuat, trong
+0.216	0.300	0.569	“Ki tinh ki pho" goi la “hb xung Ki" （Ki xung rhau）， con mmudin biee
+0.212	0.278	0.572	ket qua xung nhau nhur the nao, cing can phbi xem hai cung xung
+0.212	0.255	0.439	nhau c6 them "hba tuong'" khac hay khong mi dinh.
+0.271	0.233	0.513	Menh ban nay, can cung minh cia dai van thir 4 khitn Thai
+0.216	0.212	0.569	Duong Hoa Ki b cung tai bach cua dai vin （cung no bfc aia nguyin
+0.212	0.188	0.572	cuc, cung Thin）， Iai gip Thai Durong tu Hoa Loc, hinh thanh tinh
+0.216	0.168	0.569	trang "Loe Ki chien khie". Ngoai ra, Thai Duong H6a Ki la tuong
+0.216	0.145	0.569	“quan phir, lay tuong: vi rdc roi tien bac ma co "quan phim wot ban
+0.216	0.102	0.156	KHAM THIEN B NGHI
+0.751	0.095	0.030	785

@@ -1,0 +1,36 @@
+0.152	0.931	0.717	than don viao vifc quan li tai chinh. Gap Da La d6ng do, chi ve co
+0.152	0.910	0.230	rinh keo kiet bin xin.
+0.228	0.888	0.643	Thien Phi thu cung phic durc, cubc dbi cua menh tao truy
+0.146	0.868	0.725	caiu mor cuor sting 6n dinh, cho nen rat xem trong Igi ich truee mal，
+0.146	0.845	0.725	luc co coing viec moi, hoac hic can phai cai cach cong viec cu, he lai
+0.144	0.822	0.380	cam thav cang thang. lo nghi nhieu.
+0.222	0.801	0.649	Thang thuimg, hoi cac sao phu, ta cat, thi chi ve yen on. Neu
+0.142	0.779	0.729	co Da La. Hoa Tinh dong do hoac hoi chieu, thi phan nhieu hay lo
+0.141	0.757	0.731	nahi mot cach vo can cir. Neu co Kinh Duong, Thien Hinh dong d6
+0.139	0.734	0.731	hoac hoi chieu, thi long nhieu phien muon. Neu co Dia Khong, Dia
+0.139	0.712	0.731	Kiep, Dai Hao dong do. thi chi ve khong dugc yen tinh,ngay dem
+0.138	0.690	0.164	ban ron vat va.
+0.216	0.668	0.659	*Thien Phu. Ti Vi" cing thu cung Dain, co the hurong Phuroc
+0.138	0.644	0.491	thuc sw, cufc dori it lo nghi, co the thanh nhan.
+0.216	0.623	0.657	Thien Phi co Vi Khic va That Sat dong thai hoi chieu, thi
+0.138	0.599	0.314	chu ve lao tam ma than nhan.
+0.216	0.577	0.657	Thien Phi co Liem Trinh dong do hoac hoi chieu, ca doi cam
+0.136	0.554	0.741	thaty thieu thon sur hurng thu tinh thain, con huring thy vat chat thi
+0.133	0.530	0.107	khong lo.
+0.209	0.487	0.136	（8） Thai Am
+0.211	0.463	0.665	Thai Am thi cung phic dirc, nhap mieu, chi vE menh tao co
+0.131	0.438	0.744	khuynh huring huring lac. Nhumg "huing lac" d day. lai khong don
+0.129	0.414	0.743	thuain La huing thu viat chat, ma la van dung vin minh vat chat cia
+0.127	0.392	0.747	thoi dai de huring thu vE phurong dien tinh thain, cho nen bieu hien
+0.125	0.367	0.749	su cao thurong, thanh nha, hoac khien nguori ta cam thay mot su cach
+0.125	0.347	0.136	dieu noi ho.
+0.209	0.323	0.667	Thai Am chi vE tinh, an tang, nen ngurtri co Thai Am thi
+0.123	0.298	0.756	cung phic durc thong thuing dau khong chiu bon tau, ban ron, vat
+0.121	0.276	0.758	va, tha lao tam. Neu Thai Am Hoa Ki. phan nhieu chi vE co be ngoai
+0.119	0.251	0.571	yin tinh, nhumg noi tam thi nhieu lo toan nghi nggi.
+0.201	0.229	0.676	Nguiri co Thai Am thi cung phic dirc, tur turing khong co
+0.117	0.205	0.762	khuynh hurdng canh tranh, lai khong ura xay ra nhimg trd ngai moi，
+0.113	0.180	0.766	ci Nic kh thien wE li tuong. Neu co Dia Khong Dia Kiep dong do.
+0.111	0.156	0.766	thi df roi vio tinh trang khong turimg, chir khong Phai li turong, cach
+0.115	0.133	0.439	nhau mft li nhung khic biet ngan dim.
+0.472	0.087	0.405	TRUING CHAU TU MI BAU SC - TAM HOP PHAI

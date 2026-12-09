@@ -1,0 +1,26 @@
+0.207	0.936	0.649	That Sat co Liem Trinh, Vi Khic dong do, deu bat loi vE cha
+0.131	0.914	0.725	me; neu Hoa Ki thi nan tai benh tat; lai gip cac sao sat, hinh, thi co
+0.129	0.892	0.727	the cha me mat, hoic su nghiep cua cha me sup do, hoic bi benh
+0.131	0.868	0.146	ning,nan tai.
+0.207	0.847	0.651	Chi truong hop "That Sat, Tir Vi dong do. gap cat tinh, mdi
+0.131	0.826	0.425	khong co hinh khac ton thuong, hoa hai.
+0.209	0.802	0.649	Neu That Sat co Kinh Duong Da La, Hoa Tinh, Thien Hinh，
+0.131	0.779	0.727	Dia Khong Dia Kiep, Kiep Sat, Co Than hoi chieu thi chi ve "hinh
+0.129	0.758	0.729	thuong khac hai" rat nang. Co dieu, neu gap cac sao Thifn Dirc，
+0.131	0.734	0.727	Nguyet Dirc, Thien Phuc, Thien Tho thi co the durgc giai ciru; gip Ti
+0.131	0.712	0.721	Vi va Thien Tuing hoi chieu thi cang ding, co the hoa nguy thanh an.
+0.207	0.669	0.158	（14） Pha Quan
+0.207	0.646	0.649	Pha Quan a cung phu mau cing la sao ac, tinh chat hoi gi6ng
+0.131	0.624	0.136	voi That Sat.
+0.207	0.600	0.649	Pha Quan rat ngai Vi Khiic, Liem Trinh dong do, ki nhat la
+0.129	0.577	0.729	Hoa Ki nhumg ua Ti Vi dong do ma con co sao cat hoi hgp, co the
+0.129	0.556	0.316	tranh "hinh thuong khac hai".
+0.207	0.532	0.649	Trong cac tinh huong thong thurong, Pha Quan thucung phu
+0.131	0.510	0.727	mau deu chi ve cha me bi hinh thuong, hoac tinh cam khong hop.
+0.129	0.488	0.729	bat ke cha me con hay da mat deu chi vE co doc; nen roi xa cha me.
+0.129	0.466	0.255	hoic lam con nuoi, d re.
+0.207	0.443	0.649	NEu Pha Quan co Ta Phy, Hiru Bat dong do. gip cac sao sat，
+0.129	0.422	0.727	hinh, ki thi chi ve cha me mac benh nang. Pha Quan thi cung phu
+0.129	0.399	0.729	mau, chi vE khong gitr dugc dat dai nha cira cia ong ba cha me，
+0.129	0.376	0.534	hoic dat dai nha cira cua 6ng ba cha me bi tieu tan.
+0.129	0.111	0.230	KHAM THIEN GIAM BI CAP

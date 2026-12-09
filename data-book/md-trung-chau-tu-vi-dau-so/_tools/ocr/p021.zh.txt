@@ -1,0 +1,14 @@
+0.092	0.963	0.816	mninth hk chuing toi da dich toan bi phSn hai luan ve 14 chwFie
+0.101	0.937	0.795	12 cung.kem chu glai cua Luc Tai Dien. Ve noi dung cua bo sach
+0.100	0.912	0.795	Tnuny Chiu Tir Vi Diu So - Tan Hoy phat, chung Ldi se urinh bay nhu
+0.101	0.887	0.043	$①4
+0.185	0.863	0.715	Phin 1: la noi dung cua Kham Thien Gidm bi cfp （hirc phin 1
+0.099	0.839	0.801	trong Tie Vi Edie S6 guing nghin cua Luc Ban Trieu）， kem loi thuyet
+0.101	0.813	0.799	minh cua Vurong Dinh Chi ve nhimg dieu ong da duoc bi muyen tu
+0.101	0.788	0.205	su phu cua mih
+0.187	0.764	0.713	Phin 2: la nai dung cua Tie Vi hnh quylt va nhing so dac cia
+0.103	0.738	0.797	Vurng Binh Chi trong he thong luin doin phoi hop dan xen gitra
+0.101	0.714	0.784	menh ban （thiin ban hoac dia ban） voi dai vin, luru nien （nhan ban）.
+0.298	0.655	0.598	Viet xong tal Binh Treu, vao nhing ngay cudi nam Tan Mas
+0.497	0.617	0.199	NGUYEN ANH VO
+0.103	0.040	0.152	1OI GIOI THIEU

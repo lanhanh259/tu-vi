@@ -1,0 +1,23 @@
+0.212	0.918	0.576	hop hoa hay khong, va tai nhip hay tai xuat, moi co tht doin la co
+0.208	0.895	0.580	tien hay khong.NEu o cung T4 MG Thin, Tuat, Sina, Mi, thi tien bac
+0.212	0.873	0.093	giur dugc
+0.216	0.765	0.115	cong hoctp.
+0.216	0.698	0.193	rat yeu thuong con cai.
+0.271	0.677	0.517	Sao HGa Loc nhap cung huynh de, anh em co tht nang. do
+0.212	0.655	0.197	nhau, cufc soing vo lo.
+0.216	0.567	0.572	theo K/”. Ldic Hoa Kinhap chc cung menh, tal quan, dien, tat, thi Loc
+0.212	0.543	0.576	Ia “Loc nhap". Vi du nhu Hon Ki nhap cung tai bach, con Hba LAc
+0.212	0.523	0.580	nhap cung dien trach Ja "Loc nhap"， cha vt tien duoe kieim feu gio
+0.216	0.433	0.446	vit va lo lng: gip them sat tinh thi trong clt co hung.
+0.271	0.392	0.167	3.3.2. Hoa Quyin
+0.271	0.345	0.275	（1） Thiy tuong cia Hoa Quyin：
+0.279	0.325	0.506	Hoa Quyin co the vi voi ngon Iira dir doi, gibing nhu sin
+0.219	0.305	0.565	nong cia mia he, thing thhn, thich ra oal, phich 18i, cuong liet, ce
+0.216	0.282	0.576	muu lugc, giau co, tai nang. co nang Iuc canh tranh, ham mu6n lanh
+0.216	0.260	0.580	dgo nguoi khas, co nang Iuc khai sang. Hba Quyin chi ve cin phai
+0.212	0.237	0.584	pho dien thuc lurc manh me cia minh trong canh tranh dE dat duroc
+0.216	0.217	0.580	quyin luc vi dia vi chi dac: ttic la, tai phi cia Hoa Quyien phai dyo
+0.216	0.195	0.580	vio canh tranh moi co duoc. Co durgc quyin tht va dia vi trong canh
+0.219	0.172	0.569	Iranh hay khong la do phuong cach van dung tien bac, trong qus
+0.219	0.152	0.565	trinh thuc hien gian kh6 caing se xiy ra thi phi va tranh chaip, co lic
+0.212	0.105	0.160	KHAM THIEN BI NGHI

@@ -1,0 +1,31 @@
+0.212	0.917	0.409	9.3. PHƯƠNG PHÁP LUẬN ĐOÁN ĐẠI VẠN
+0.268	0.873	0.524	Như các bạn đã biết, cứ mỗi 10 năm là một đại vận, nói một
+0.212	0.850	0.580	cách đơn giản đây chính là một giai đoạn lón trong mệnh vận; ví dụ
+0.208	0.827	0.584	như khoảng thời gian từ 3 tuổi đến 13 tuổi, hay từ 5 tuổi đến 15 tuổi.
+0.212	0.807	0.576	Mỗi cá nhân đều có thời điểm khởi vận khác nhau, vì các sự kiện
+0.208	0.783	0.584	cuộc đời của một người không thể chi căn cứ vào một năm nào đó
+0.212	0.762	0.576	mà có thể đoán ra, mà mỗi một sự kiện đều có tính liên tục của nó.
+0.212	0.738	0.580	Do đó Từ Vi Đấu Số dùng hệ thống đại vận để quan sát các giai đoạn
+0.212	0.717	0.580	diễn biến trong mệnh vận. Trong đời người có mấy đại vận 10 năm
+0.212	0.695	0.580	quan trọng, thường thường là thời kì then chốt xảy ra các sự kiện
+0.212	0.672	0.580	trọng đại. Vì thời gian đại vận khá dài và liên tục, nên có thế luận
+0.212	0.650	0.580	đoán toàn thế quỹ tích vận hành của một người một cách rõ ràng:
+0.212	0.627	0.580	còn lưu niên là một loạt quá trình ứng nghiệm trong khoảng thời
+0.212	0.605	0.580	gian một năm của đại vận này. Phải xem xét cả hai thì mới có thể
+0.208	0.583	0.520	nắm được toàn bộ diện mạo của mệnh vận một cách xác thực.
+0.249	0.545	0.309	" 9.3.1. Vận dụng tứ hóa (đại vận)
+0.271	0.497	0.520	Theo Từ Hóa phái, mệnh bàn nguyên cục gọi là "thiên bàn".
+0.212	0.477	0.580	còn "đại vận bàn" gọi là "địa bàn". Trong lúc tính toán vận trình, Lãy
+0.212	0.455	0.580	thiên bàn làm "thế", địa bàn làm "dụng". Để tìm hiều mỗi quan hệ
+0.212	0.432	0.580	giữa thế và dụng, lúc vào các đại vận, các bạn lấy tổ hợp tam phương
+0.212	0.410	0.580	của mệnh bàn nguyên cục làm bản thể, còn lấy tố hợp sao của đại
+0.212	0.388	0.584	vận làm tâm cảnh. Về phương pháp luận đoán những biến động
+0.219	0.367	0.565	hay đổi thăng trầm, bộ phận tối quan trọng là quan hệ thể dụng
+0.219	0.343	0.565	giữa tứ hóa [đại vận] với mệnh bàn nguyên cục (thiên bản). Dưới
+0.212	0.320	0.580	đây chúng ta sẽ lấy tứ hóa [đại vận] để phân tích cách luận đoán
+0.212	0.298	0.156	quan hệ thế dụng.
+0.268	0.255	0.524	(1) Tứ hóa [đại vận] nhập "ngã cung" và "tha cung" của thiên|
+0.212	0.232	0.041	ban: l
+0.268	0.208	0.528	Như các bạn đã biết, trường họp Hóa Lộc và Hóa Kị [năm
+0.212	0.188	0.580	sinh] đêu ở "ngã cung" là tình huống "thu vào" hợp lí, còn Hóa Lộc
+0.208	0.165	0.584	và Hóa Ki [năm sinh] ở "tha cung" là tình huống "thu vào" không

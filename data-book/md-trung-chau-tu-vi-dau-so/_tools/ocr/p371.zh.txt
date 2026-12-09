@@ -1,0 +1,35 @@
+0.219	0.930	0.640	That Sat oo Liem Trinh dong do, cing co the mua them dia san.
+0.219	0.908	0.648	That Sat lac ham thi cung dien trach, chi vE dia san bi pha
+0.139	0.885	0.732	tan, that bai. Neu co Hoa Ki hoi hop, thi chu ve gia trach bat an，
+0.139	0.862	0.325	nhieu nan tai Lat benh, thi phi.
+0.217	0.841	0.652	That Sat co Hoa Tinh va Da La dong do, chi vE xay ra tinh
+0.138	0.817	0.287	huong bi mot phen hi via.
+0.216	0.799	0.653	That Sat co Linh Tinh va Kinh Duong dong do, chu ve trong
+0.138	0.772	0.279	nha nhieu tranh cai on ao.
+0.215	0.750	0.656	That Sat co Dia Kiep va Dia Khong dong do. gia nghiep bi
+0.138	0.725	0.181	pha tan, that bai.
+0.211	0.682	0.160	（14） Pha Quan
+0.211	0.661	0.660	Pha Quan thi cung dien trach o hai cung Thin hoic Tuat, la
+0.131	0.636	0.738	t6 hop tinh dieu kha li tuomg, chi ve da co san nha cira dat dai ma
+0.131	0.613	0.409	con co the t mua them nhieu dia san.
+0.209	0.590	0.664	Pha Quan thi cung dien trach d hai cung Ti hoac Ngo, thi chi
+0.131	0.567	0.312	chu vE ty mua nhieu dja san.
+0.207	0.544	0.665	"Pha Quan, Tir Vi" dong d6. tuy van the dia sin khong tot，
+0.129	0.521	0.520	nhumg lai chi ve dupc dia san mot cach bat ngo.
+0.207	0.498	0.608	Pha Quan lac ham, thi chi va minh tao pha do nha d ci.
+0.205	0.475	0.668	Pha Quin co Kinh Duong, Da La, Hba Tinh, Linh Tinh, Dia
+0.127	0.452	0.745	Khbng, Dia Kiep hfi chieu, chi vE dat dai nha cira cia ong ba cha me
+0.127	0.429	0.222	bi tieu tan dieu linh.
+0.205	0.403	0.667	Cung dien trach cuia Iuu nien co Pha Quan nhap mieu, gip
+0.123	0.380	0.747	cat tinh, chu vE dori vE nha moi; lac ham,gip sat tinh, thi chui vE gia
+0.125	0.358	0.271	trach bi pha tan, that bai.
+0.201	0.312	0.251	3.3.11. Cung phic dirc
+0.199	0.265	0.674	Tac dung cia cung phic dirc trong Daiu S6 la ding de luan
+0.119	0.241	0.754	doan hoat dong tur tuong via su hurbng thu tinh than cia mot nguoi.
+0.119	0.218	0.754	NEu so voi cung menh va cung thin, co the ndi cung menh va cung
+0.119	0.195	0.754	thin la chi vE hubng thu vat chat, van trinh thurc te, con cung phic
+0.117	0.173	0.468	dirc thi chi vE nhGmg thir triru tuong hon.
+0.199	0.149	0.678	C6 mon s6 nguti nhin be ngoai thi thay danh thanh cong toai，
+0.117	0.127	0.756	khitn ngubi ta phhi nguong mo, nhumg co the npi thm cia anh ta
+0.113	0.073	0.045	374
+0.476	0.078	0.396	TRUNG CHAU TU VI BAU BO -TAM HOR PHAI

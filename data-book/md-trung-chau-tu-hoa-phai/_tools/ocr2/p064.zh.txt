@@ -1,0 +1,32 @@
+0.308	0.919	0.387	tur nur la cung vi no bic, con lh cung vi "tuyit tinh,nen co the xem
+0.308	0.899	0.387	vE tinh hinh pha tin that bei trong su nghiep: cung vi no boc con Ggi
+0.308	0.877	0.385	bifu cho dai ching trong xi hFil, suy ra: niiu co tai hoa thi do nguot
+0.310	0.855	0.385	khac giy ra, nic la, trong qus trinh to dung su nghitp neu co tai hoa
+0.308	0.833	0.387	mhi do nguii khbc giy ra mi din din phs tin that bai, hobc do npi bo
+0.308	0.813	0.203	cong su chia re ma din den that bail
+0.346	0.769	0.349	•Cung vi quan Ie cia cung quan Ifc Lip thai cuc la cung tai
+0.308	0.751	0.033	bache
+0.349	0.726	0.346	Xem vin the su nghitp va ning lunc nghitp vu. holc xem tinh
+0.305	0.705	0.390	hinh kinh doanh thef nbo, cung cach lim in cia doanh nghifp dang
+0.305	0.684	0.108	ton that hay co Ior.
+0.346	0.640	0.349	• Cung vi din trach cia cung quan Ifc lhp thki curc lh cung tr
+0.308	0.621	0.026	ich：
+0.349	0.596	0.346	Cung vi difn trach cis cung quan Ic la dai bieu cho cing
+0.308	0.576	0.387	trong, doanh nghitp. co so, cing ti; cho nin c6 the xem vE tinh
+0.305	0.554	0.390	trang qudn lf co so doanh nghitp, cng xuing, cing tt... not xiu the
+0.305	0.534	0.390	nao. Lic cung quan Ie phi Hba Ki nhlp cung phu miu va xung
+0.305	0.512	0.390	cung tiht ach, lh xung pha "chi kho cta su nehitp, chi vE sur nghitp
+0.310	0.487	0.379	hat bal. Cung tht ach trong tnuong hop ndy cing co the dal bieu dhd
+0.310	0.470	0.272	ruong hoe vh gilly chimg nhin thinh tich hoe sg
+0.346	0.423	0.349	• Cung vi phic dic cis cung quan Ife lip thai cuc i cung
+0.308	0.402	0.051	thien dt
+0.349	0.380	0.344	Pham vE H tuing, himg tha thuc hifn trong sy nghitp, vi
+0.305	0.359	0.390	phic khi, phic Ioi trong cing vife dfu thufe cung vi nay: nen co the
+0.308	0.337	0.287	xemn quan nifm vE cing vifc, tic ding luc lam vifc.
+0.346	0.295	0.349	- Cung vi phu mlu cia cung quan Ifc lfp thai cuc la cung ns
+0.308	0.274	0.026	boc
+0.349	0.251	0.346	Cung phu miu chi ve cing danh, danh vong, cho nen vE
+0.305	0.229	0.387	danh vong trong su rghitp deu xmn & cung niy. C6 the xem cap
+0.305	0.207	0.387	tren, cip chi quan, tinh hinih ting giim cia c5 dong, tinh hini
+0.305	0.185	0.377	nguyen vat lieu hoic hang hoa thinh phim trong cing vifc lam an.
+0.495	0.123	0.197	TRLNG CKEU TO VI DAE SO -TO HOA PHAT

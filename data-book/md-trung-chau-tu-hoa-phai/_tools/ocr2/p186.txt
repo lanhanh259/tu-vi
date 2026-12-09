@@ -1,0 +1,38 @@
+0.303	0.919	0.228	phải chú ý sức khỏe của vọ (nam mệnh).
+0.344	0.899	0.346	- Cung từ nữ của nguyên cục phí Hóa Lộc nhập tuyến "mệnh)
+0.303	0.875	0.233	di" của đại vận, là ý tượng: có thể sinh đẻ.
+0.344	0.859	0.346	- Cung tật ách của nguyên cục phí Hóa Kị xung cung tử nữ
+0.303	0.833	0.387	của đại vận mà cung hạn lưu niên trùng điệp cung này, là ý tượng:
+0.303	0.813	0.051	sinh mỗ.
+0.344	0.790	0.346	- Cung từ nữ của nguyên cục phí cát hóa nhập cung từ nữ của
+0.303	0.769	0.387	đại vận, là ý tượng; có sinh đẻ, mệnh tạo có duyên phận khá tốt với
+0.303	0.749	0.046	con cái.
+0.341	0.726	0.349	- Hóa Lộc (đại vận) nhập tuyến "tử điến" của đại vận, đến
+0.303	0.705	0.387	luu niên, Hóa Lộc [lưu niên) nhập tuyến "từ điên" của lưu niên, là ý
+0.303	0.684	0.121	tượng: có thể sinh đè.
+0.344	0.662	0.346	- Cung từ nữ của đại vận phí Hóa Lộc nhập cung tử nữ của
+0.303	0.641	0.213	nguyên cục, là ý tượng: có thế sinh đẻ.
+0.344	0.620	0.346	- Cung tử nữ của đại vận phi cát hóa nhập tuyến "từ điên"
+0.303	0.596	0.387	của lưu niên, cung từ nữ của lưu niên có cát hóa (lưu niền], là ý
+0.303	0.574	0.121	tượng: có thể sinh đẻ.
+0.344	0.554	0.346	- Cát hóa (đại vận] nhập cung từ nữ của nguyên cục, lưu niên
+0.303	0.530	0.387	đến cung từ nữ của nguyên cục hoặc đến cung tử nữ của đại vận, lọi
+0.303	0.508	0.387	có cát hóa nhập tuyến "tử điển" của lưu niền, là ý tượng: có thể sinh
+0.303	0.490	0.021	đé.
+0.341	0.466	0.349	- Cung tử nữ của đại vận phí Hóa Quyến nhập cung từ nữ
+0.303	0.444	0.385	của nguyên cục, Hóa Ki (đại vận] nhập cung từ nữ của nguyên cục.
+0.305	0.423	0.259	là ý tượng: có con cái sẽ khó mà chịu đụng nỗi.
+0.344	0.401	0.346	- Đại vận đến tuyến từ điên, lưu niên cũng đến tuyến từ điên,
+0.303	0.379	0.387	sao cất hóa thuộc tinh hệ Nam Đấu nhập tuyến "tử điên" của lưu
+0.303	0.357	0.387	niên, là ý tượng: sinh nam; sao cát hóa thuộc tinh hệ Bắc Đầu, là ý
+0.303	0.333	0.087	tượng: sinh nữ.
+0.344	0.311	0.346	- Cung từ nữ của lưu niên trùng điệp với tuyến phụ tật của
+0.303	0.291	0.385	nguyên cục, gặp cát hóa là ý tượng; có khả năng sinh con trai. Hóa Ki)
+0.303	0.268	0.387	nhập cung từ nữ của lưu niên, là ý tượng: sinh con không được tốt
+0.303	0.246	0.169	lành, gia trạch cũng có vẫn đề.
+0.341	0.226	0.349	- Cung từ nữ của lưu niên có sao thuộc tinh hệ Nam Đấu tọa
+0.303	0.202	0.387	thủ, đông cung với Thiên Hì; là ý tượng: dễ sinh nam có sao thuộc
+0.303	0.182	0.387	tinh hệ Bắc Đấu tọa thủ, đông cung với Hông Loán, là ý tượng: dễ
+0.303	0.160	0.049	sinh nữ.
+0.492	0.118	0.197	TRUNG CHÂU TỪ VI BẦU SỐ - TỪ HÓA PHÁI
+0.303	0.109	0.023	186

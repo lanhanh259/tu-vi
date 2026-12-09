@@ -1,0 +1,33 @@
+0.308	0.919	0.221	2.2. CUNG HUYNH ĐẸ BIỆT LUẬN
+0.346	0.879	0.259	2.2.1. Hàm nghĩa cơ bản của cung huynh đệ
+0.346	0.833	0.346	Từ tố họp tinh diệu ở cung huynh đệ, có thể biết được giữa
+0.308	0.811	0.385	anh chị em có quan hệ xử sự với nhau tốt hay xấu, thành tựu của anh
+0.305	0.790	0.390	chị em thế nào, là đại biều cho cá tính, mệnh cách cao thấp và vận thế
+0.305	0.768	0.146	tiên thiên của anh chị em.
+0.346	0.746	0.346	Cung huynh đệ cai quản duyên phận tình cảm giữa anh em
+0.305	0.726	0.387	thủ túc, xem có trọ lực hay không. Nghĩa rông là biểu trưng cho tỉnh
+0.305	0.702	0.356	trọng tốt xấu trong quan hệ giữa người với người của mệnh tạo.
+0.346	0.682	0.346	Cung huynh đệ là câu nỗi giữa cung mệnh với cung phu thê.
+0.305	0.660	0.390	chủ về tỉnh duyên với người khác giới, con đường nỗi liên đổi tượng
+0.305	0.638	0.315	với mệnh tạo. Lại còn là lạc thú phòng the của vợ chông.
+0.344	0.614	0.351	Lúc đại vận đi nghịch, cung huynh độ là đại vận thứ hai, là
+0.305	0.594	0.390	vận hạn học hành, tượng trung cho trường tư hoặc co cấu làm việc
+0.346	0.549	0.349	Cung huynh đệ cùng là văn thư tư nhằn, cho nên chủ về kiện
+0.305	0.529	0.390	tụng dân sự, vay mưọn tư nhân trong dân gian, kinh doanh tiên tệ
+0.305	0.507	0.238	bất họp pháp, văn bằng không chính thức.
+0.346	0.483	0.349	Cung huynh đệ và cung nô bộc trong quan hệ bản cung và
+0.305	0.463	0.390	đối cung. luận về nghề nghiệp, thông thường là nghề phục vụ, môi
+0.305	0.441	0.177	giới, có tính lao lực, cạnh tranh.
+0.346	0.419	0.349	Nếu từ cung huynh đệ là "1" (nhất) đếm nghịch đến cung thứ
+0.305	0.399	0.390	6 là cung thiên di (lục), luận theo Hà Đố, cung huynh đệ và cung
+0.305	0.377	0.390	thiên di là "nhất lục cộng tông" , giữa hai cung có khí trường tương
+0.305	0.355	0.031	ung-
+0.346	0.333	0.349	Cung huynh đệ là cung vi "1", đếm nghịch đến cung quan lộc
+0.305	0.313	0.390	là "8" (cung thứ tám), là cung vị "tuyệt tình" của cung huynh đệ.
+0.308	0.291	0.390	Ngược lại, nếu lãy cung quan lộc lập thái cục, thì cung huynh đệ
+0.305	0.269	0.244	cũng là cung vị tật ách của cung quan lộc !
+0.346	0.247	0.349	Cung huynh đệ, cung tài bạch, cung nô bộc, cung phúc đức,
+0.305	0.227	0.328	là tử chính của cung huynh đệ: tứ chính là "thế", là "tinh".
+0.349	0.205	0.349	Cung huynh đệ, cung tật ách, cung điên trạch là tam phương
+0.308	0.185	0.303	của cung huynh đệ; tam phương là "dụng" là "động".
+0.497	0.136	0.197	TRUNG CHÂU TỪ VI ĐẢU SỐ - TẾT HÒA PHẢI

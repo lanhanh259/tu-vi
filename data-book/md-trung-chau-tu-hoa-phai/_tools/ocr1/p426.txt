@@ -1,0 +1,22 @@
+0.271	0.920	0.517	Đi làm hướng lương có khả năng bị giảm biên chế, hoặc bị
+0.212	0.898	0.089	đuối việc.
+0.279	0.875	0.498	Sự nghiệp sẽ tuột dốc, dễ bị phá sản, đóng cửa; dễ phạm tiếu
+0.223	0.855	0.502	hân, thị phi về văn thư giấy tờ hợp đồng và thị phi kiện tụng
+0.264	0.830	0.524	Vòng vốn xoay chuyến không thuận lợi, nọ đãy người, khó
+0.216	0.810	0.294	trả, dễ bị người ta làm khỏ, gây lụy.
+0.268	0.778	0.524	Sảm chng khin giêm chi hu tến hi có cg với thg đưọc
+0.212	0.745	0.041	tốt.
+0.279	0.722	0.502	Cha mẹ có tính bảo thủ, ưa so đo tính toán, có thửa kế sản
+0.219	0.702	0.164	nghiệp của tố tiên.
+0.271	0.658	0.283	5.5.10. Cung điền trạch phí hóa
+0.286	0.615	0.260	1) Cung điễn trạch phí Hóa Lộc
+0.286	0.595	0.375	ung điễn trạch phí Hóa Lộc nhập cung mện!
+0.216	0.483	0.141	hoặc đã có con.
+0.212	0.372	0.197	họ quan tâm chăm lo.
+0.268	0.348	0.513	Có duyên với người chung quanh, sống hòa họp với bạn bè.
+0.212	0.242	0.480	lấy danh nghĩa của người phối ngẫu để mua tậu nhà cửa.
+0.268	0.220	0.524	Rất có duyên với nguời khác giới, sau kết hôn vẫn còn giao
+0.216	0.198	0.227	du nhiêu bạn bè khác giói.
+0.275	0.153	0.398	Cung điền trạch phi Hóa Lộc nhập cung tử nữ:
+0.216	0.108	0.156	KHÂM THIÊN BÍ NGHI
+0.747	0.100	0.033	427

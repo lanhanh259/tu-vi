@@ -1,0 +1,31 @@
+0.268	0.918	0.517	（1） Lic thc dong cia Hoa Ki ［nam sinh］ duge thu vao "nga
+0.212	0.897	0.576	cung"， hirc H6a Ki ［nim sinh］ & "ngi cung”， khong phai tai "phi
+0.212	0.875	0.576	xust". Truong hop duy nhat gay kh6 khan cho cic ban la H6a Ki
+0.212	0.852	0.372	Inim sinh］ o cung huynh de va cung no bbc.
+0.268	0.828	0.520	（2） Thurong hop cung co tir hoa ［nim sinh） moi phai luan den
+0.216	0.808	0.275	can cung nay phi hba hay tur hoa.
+0.268	0.787	0.517	（3） Can cung dai vin din phat Hoa Ki. neu nhip “ngi cung"
+0.212	0.765	0.576	cia thien ban thi cing thudc loai "thu vao" ma khong phai tai “phi
+0.212	0.743	0.063	xuat"！
+0.264	0.722	0.524	（4） Lic luan tinh chat cua cac sao trong cic cung cia dai vin
+0.212	0.700	0.576	thi xem ching la "hien tuong". 1a "hoa khi" trong "hinh phar, cong
+0.219	0.673	0.561	dung cia ching se Lim ting hay Bidm tic duns cia cac sao d cald
+0.219	0.655	0.561	sung cia nguyen cuc, chG khong phati mang nguyen tinh chat cir
+0.212	0.632	0.428	ching d nguyen cuc doi sang chc cung cia dai vin.
+0.268	0.612	0.520	（5） Truronig hop H6a Ki Inam sinb］ 6 "ngh cung". neu can
+0.212	0.588	0.576	cung din phit "s Hoa Ki"， cang khong tsi "phi xuat”； ma chi xem
+0.216	0.565	0.572	xet tinh hinh "Hoa Ki lal tu Hon Ki™. cho khong Juin true xung doi
+0.212	0.545	0.543	cung: neu gap tu H6a LOc, ty Hoa Quyin, tu Hoa Khoa caing viy.
+0.271	0.502	0.517	ve li luan, dong tuytn cia tor hoa khs don gidn va d& hieu.
+0.227	0.478	0.546	hung Ndic img dung. nen co thly chi din de co the vin dung Ir
+0.227	0.457	0.546	paL/Vi du nhur: Hoa Quyin gap Hba Ki la "hoa thay giao chitin
+0.212	0.435	0.576	Iusn thing hay bai? Trong cuoc soing, qud trinh giao chitn nay si ndy
+0.216	0.413	0.572	sinh tinh trang va su c5 gi? Hoa Khoa cung nao mdi co the hoa giail
+0.216	0.392	0.572	tinh hinh "Quyien Ki glao chien"？ Xin cir mot vi du khac, Hoa Loc
+0.216	0.370	0.576	gip Hon Ki ve li lusn la "kim sinh thiy"， sinh ra “Song Ki"， nhung
+0.216	0.348	0.576	gid thiet kim rit manh lai con o cung vikim manh, con Hoa Kinhap
+0.216	0.325	0.576	vio sao yfu, se khong dung hoa hoin toin dugc kim manh, chi co
+0.216	0.303	0.576	mot bo phan nho cia kim bitn thinh Hoa Ki thiy, nhu vay trong
+0.216	0.282	0.572	cube sbng thuc I se xiy ra chuyen gi? Con neu, kim cia Hoa Lic bi
+0.216	0.260	0.572	thay cia H6a Ki chuyen hoa toan bo, thanh Song Ki that su, bien
+0.212	0.238	0.576	dong thay doi lic d6 so voi lic moe be phan nho chuytn hoa thanh

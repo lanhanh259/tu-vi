@@ -1,0 +1,32 @@
+0.346	0.918	0.210	Liêm Trinh, Thiên Tướng thủ mệnh:
+0.346	0.897	0.349	- Ưu điểm: Hài hước, ưa đùa giõn, đa tài đa nghệ, giỏi lập kể
+0.305	0.874	0.041	hoach.
+0.346	0.854	0.349	- Khuyết điểm: Hiếu thắng, đa nghi, ưa mạo hiếm, không
+0.308	0.832	0.062	thực dụng.
+0.349	0.790	0.182	Liêm Trinh, Thất Sát thủ mệnh:
+0.346	0.769	0.346	- Ưu điẽm: Thế mạnh, giỏi giang, có khả năng làm việc độc
+0.305	0.747	0.182	18p. giỏi phân tích, lập kể hoạch.
+0.346	0.726	0.346	- Khuyết điểm: Hay thay đã bất thường, cố chấp, đa nghĩ.
+0.308	0.704	0.146	quá nặng tâm lí phòng vệ.
+0.346	0.660	0.192	Liêm Trinh, Phá Quản thủ mệnh:
+0.346	0.638	0.349	- Ưu điểm: Có sắng kiến, có tinh thân cạnh tranh, có năng lực
+0.308	0.618	0.049	chủ đạo.
+0.346	0.596	0.346	- Khuyết điểm: Thiếu tỉnh dẻo dai, phách 15i, thích ra oai, hay
+0.308	0.572	0.187	thay đổi, quả xem trọng "cải tỏi".
+0.346	0.530	0.197	2.1.6. Xem tính khí từ cung mịnh
+0.349	0.488	0.344	Ai sẽ có quan hệ hôn nhân căng thắng? Ai nhãy vào tỉnh yêu
+0.308	0.466	0.385	bất chấp hậu quả? Bạn hiều về bản thân mình được bao nhiêu? Lâm
+0.308	0.443	0.385	sao biết được cá tính của người yêu, người nhà, đông sự, bạn bè?
+0.305	0.423	0.387	Tinh diệu khác nhau sẽ có hàm ý khác nhau. Trong mệnh vận, mỗi
+0.305	0.401	0.387	một sao của Từ Vi Đấu Số đêu có bằn sắc riêng của nó, ngoài ra, các
+0.305	0.377	0.390	nhân tố như tứ hóa, cát tinh, hung tinh sẽ ảnh hưởng đến tinh trạng
+0.305	0.357	0.387	tốt xấu, và tính chất của cung vị cũng sẽ làm cho tinh diệu tăng mạnh
+0.305	0.335	0.387	hoặc giảm yếu. Tri mệnh mới có thể nấm vũng vận, trong tiết này
+0.308	0.313	0.385	chúng tôi dùng phương thức giản đị đề giải thích tính chất của các
+0.308	0.291	0.385	sao trong cung mệnh, để bạn có thế biết được cá tính của bản thân.
+0.308	0.269	0.097	người yêu, v.v...
+0.349	0.226	0.200	Từ Vi hay tinh hệ Từ Vi thủ mệnh:
+0.349	0.205	0.344	Rất chủ quan, nặng chủ nghĩa anh hùng cá nhân; họ sẽ tỏ rõ
+0.308	0.182	0.387	thái độ không chịu đựng. không nhân nại đổi với người họ không
+0.308	0.160	0.385	thích hay sự việc họ không muốn làm. Họ còn có thế mạnh chủ đạo
+0.667	0.109	0.023	17

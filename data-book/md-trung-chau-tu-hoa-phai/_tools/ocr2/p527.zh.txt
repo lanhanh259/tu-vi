@@ -1,0 +1,37 @@
+0.308	0.916	0.387	Phu Hiru Bat pho tro. con gfp cic "ti tinh" nhu Vi Khic, Thii Am，
+0.305	0.894	0.390	Ia lam cong vifc lien quan dihn tifn te, kf todn, thing ke, nhumg phai
+0.308	0.872	0.228	co dieu kien la khong bi sat tinh quay noil
+0.346	0.850	0.349	DE tinh nhap cung ti ni mna kim cic dieu kitn co lpi thust o
+0.305	0.832	0.390	tren, la g tuong: con chi tot dep: nhip cung phu the cing chi vE con
+0.308	0.808	0.387	chi uu ti, vo ching siing voi nhau din bac diu. Neu kem dieu kien
+0.305	0.788	0.113	bat loi thi nguoc bail
+0.346	0.766	0.349	DE tinh nhip cung phiic dikc, nit minh cit Ioi, nam menh
+0.305	0.744	0.390	khong lujn cat, cin phai xem tinh hinh cit tinh, sft tinh hoi hop moi
+0.305	0.724	0.123	c6 the luin chinh xic
+0.346	0.702	0.349	Sao dE vuong Tir Vi 0 mubi hai cung dfu co chic ning chel
+0.305	0.680	0.390	nguy gisi hoa, nfu kifm chi Hoa Tinh, Linh Tinh lam "thien"： gidng
+0.305	0.658	0.390	That Sat Lam "quyfn Iuc'； duoe Thien Phi, Thitn Tubmg, TA Phu.
+0.305	0.635	0.390	Hin Bbt, Vin Xuong Van Khic hi hop. khing quy hitin thi cang
+0.305	0.614	0.387	giiu cd, di co tir sdt tinh xung phi, cing thufe ting Lop trung hunru
+0.308	0.593	0.385	Tir Vico Pha Quin ding cung o Thin, Tuat, Sinu, Mii, la toi thin bay
+0.308	0.572	0.385	trung. lh con bat hitu, ni mfnh ghp ching thi lufn lh qug phu, cd
+0.305	0.551	0.390	them sst tinh xung phs cing khbng huin binh thuing, khong phai la
+0.305	0.527	0.056	thiip hen.
+0.344	0.507	0.351	Tir Vi nhlp cung quan lc, lh chi quan Wk, ghp "luc cht tinh
+0.308	0.483	0.285	thi chi vE"quan quy". lly bing Ie lam trung tim
+0.346	0.460	0.349	Ti Vi nhap cung tai bach, lh che phidc Ifc; Bip Va Khuc，
+0.308	0.441	0.321	Thien Tuong thi chi vE lc quy. lly Ic in lamn trung thm
+0.346	0.416	0.346	Tir Vi khong &ip uc cat tinh, mi ghp sht tini, ia g tuong
+0.305	0.397	0.215	bat loi, chi ve viat va, khing quy hitn
+0.346	0.374	0.349	Tir Vi nhip cung huyrih de. cung tir ni, cung phu mlu, cung
+0.308	0.352	0.387	no boc thi luin bat Ioi, la y tuyng: co don, tinh thin de cam thay
+0.305	0.332	0.390	trding trai: o cung phu mdu lh ngubi qui coi trong dia vi xa hpi va sur
+0.305	0.308	0.387	gihu c6 holc xem thuing nhing ngubi co dia vi xa hoi thaip kim，
+0.305	0.288	0.387	trnbng gia hoe Lam sang, ngvbi cim thiy minh co so thich, hieu
+0.305	0.266	0.390	biet... hon nguoi khic, hom minh, gibi vuon len, khong nho ciy luc
+0.305	0.246	0.390	than, duyen bac, thube cach auc tu lap: d cung no bic, thi dugc nguoi
+0.305	0.222	0.390	ta tn trong nghenh dom, nhumg cing bi tinh trang be ngoai thi t6m
+0.305	0.200	0.344	trong nihung ben trong thi ngupc lai, va chi ve bin ba vat va.
+0.346	0.178	0.346	Ti Vi la quy tinh, nam minh khing nin nhip cung phic dic
+0.308	0.158	0.387	vi chi ve it co chi huing, it co nguyin vong, khing co hing tam, chi|
+0.305	0.116	0.079	THIENCO LAK

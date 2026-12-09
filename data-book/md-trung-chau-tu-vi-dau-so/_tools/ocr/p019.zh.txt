@@ -1,0 +1,34 @@
+0.156	0.892	0.166	LOITUA
+0.156	0.823	0.727	VE li luan Diu S6, Vuong Dinh Chi thuGc he Tam Hop phai
+0.072	0.797	0.811	Nhur da thual o loi gion thieu, hi"Trung Chau ham nghia la "Trang
+0.069	0.770	0.812	Hoa"， "chinh thdng". "chinh truyain" （ten bo sach ma ban dang do
+0.067	0.743	0.814	la theo nghia nay）： Vuong Dinh Chi goi mon phai cia minh la
+0.068	0.714	0.240	"Trung Chiu phai"
+0.296	0.719	0.587	'，cd y noi phuong phap Tur Vi Diu Sii cua Bng la
+0.069	0.692	0.814	chinh truyEn. Theo Vuong Dinh Chi, Tir Vi Dau 5o chi co ba phai
+0.070	0.667	0.816	chinh la Bac phai, Min phai （hay Nam phai）.va Trung Chau phai
+0.069	0.640	0.814	（hirc phai Dau So cuia 6ng） Vai cach khai quat nay. ong cho ring ba
+0.072	0.614	0.812	phai ke tren deu dugc chan truyEn, nhug phai Trung Chau cua ing
+0.072	0.588	0.812	la chinh thoing nhat. Trong bo sach Trung ChiuTir Vi Ditu 5t.Tam
+0.074	0.562	0.809	Hop phai nay. ching ti chon phai Trung Chau Vuomg Dinh Chi lim
+0.074	0.536	0.337	dai bieu cho Tam Hop phai.
+0.160	0.512	0.723	Theo loi ke cia Vurong Dinh Chi, ban dau Ti Vi Dau s6u
+0.074	0.485	0.809	HuyEn Khong phong thiy von la hai trao luru rieng biet, den dsi
+0.076	0.460	0.807	Tong thi hop nhat thanh mot phai, ten phai Trung Chau dai khi
+0.076	0.435	0.805	dugc thanh IEp vao lic do. Turong truyEn, Bach Ngoe Thiem"， Ngi
+0.076	0.408	0.678	Canh Loant deu la nhimng vi t6 su cia phai Trung Chau.
+0.076	0.357	0.806	" Bach Npee Thifm 白工姓（1194~-12297）， Da si Nam Toing, von ten ho l Cu Tnas
+0.076	0.332	0.803	Canh 萬长次，5la Nhu HGi 加時， con od tp khdc l Bech Thu e g, hku la Hu Qoeh
+0.076	0.308	0.807	Ti海味子，hiku khde l Hai Nam Ong 海内箱. Quynh Som Dao Nhan *山连人，Ti
+0.078	0.284	0.803	Di Tan Nisn 式表数人，qut huomg u titn & Phut Kifn, sinh ra G Qugrh Chau （nu l
+0.078	0.259	0.801	Qujnh Som, tho Hai Naml.， Lr nhs da ndi tkfng tihdn dg. theo thay la Trdn Nan Na
+0.078	0.235	0.799	hnee 'napi dan' rh vAn du cac nat Seu khi Tkn Nam rft, tng dn cu G cde mit La Phi, m
+0.078	0.211	0.799	dk, Loog h, Thitn Thal. Bach Neoe Thikm ld t dor tht aam trong apd td cin Nen Ke
+0.078	0.189	0.797	Totn Chan deo. Ong gbi phrrug chu#t cia che phsi Deo gi4o, oem nghit es di T
+0.078	0.165	0.799	her.， netn li lutn aou dan cia dng haro suic y wl thikn hpe Omg Lrurke thust sft nbsle. we
+0.080	0.143	0.795	den duc thu rho Chirh Thing deo tgn Nam mit cin ong con chitu nghil vla.， tfee
+0.080	0.118	0.795	Our phong bufu le Ti Thanh Mich Dao chin athan 活明道真人，dot Be sag iTi
+0.078	0.102	0.156	Thanh wen sish
+0.076	0.077	0.794	" Nod Chah Loun失来发，Ihhsog ro oin aiah ntn mast）， te L Troug Tn
+0.076	0.052	0.794	仲杯，neetl de T6og， * Danr Hheng, Cinng Tiy:Tbon trup&e thwgyk s pily ctr Ne
+0.080	0.021	0.086	LOH TVA

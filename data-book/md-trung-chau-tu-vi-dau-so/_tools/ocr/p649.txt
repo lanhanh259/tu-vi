@@ -1,0 +1,56 @@
+0.137	0.932	0.716	vậy Vương Đinh Chi đề nghị người chống nên tìm một vị lương y
+0.137	0.913	0.717	trứ danh đề chữa trị, dưỡng âm bổi nguyên khí, kết quả đầu năm Ất
+0.135	0.891	0.720	Sừu (1985), đôi vợ chồng nọ đến tìm Vương Đình Chi để cảm ơn vì
+0.135	0.870	0.629	đã cứu văn cuộc hôn nhân sắp đổ vỡ của họ. (Xem hình 260)
+0.292	0.830	0.111	TỊ GIAO HỮU
+0.454	0.828	0.123	NGỌ | THIÊN DI
+0.318	0.818	0.115	Thái Dương miếu
+0.639	0.823	0.117	MÙI TẬT ÁCH
+0.501	0.814	0.105	Thiên Phú miều
+0.803	0.820	0.045	THÂN
+0.682	0.810	0.097	Thiên Cơ bình
+0.682	0.799	0.090	Thái Ảm bình
+0.682	0.787	0.066	Linh Tinh
+0.682	0.776	0.043	Đã La
+0.129	0.736	0.177	ĐIÊN TRẠCH N THÌN
+0.138	0.724	0.107	Thiêu Đồng binh
+0.811	0.730	0.039	DẠU
+0.131	0.710	0.078	Tiệt Không
+0.135	0.698	0.085	Thiên Không
+0.682	0.706	0.109	Tham Lang bình
+0.136	0.642	0.082	PHÚC ĐỨC
+0.265	0.641	0.039	MÃO
+0.681	0.639	0.058	TỪ NỮ
+0.805	0.637	0.043	TUAT
+0.680	0.626	0.088	Cụ Mỗn hăm
+0.133	0.547	0.076	PHỤ MÁU
+0.246	0.546	0.057	C DÀN
+0.314	0.547	0.055	MẸNH
+0.454	0.547	0.037	SỮU
+0.493	0.547	0.095	HUYNH ĐẸ
+0.649	0.546	0.105	TÍ PHU THÊ
+0.815	0.545	0.035	HỢI
+0.133	0.534	0.113	Vân Khúc (Khoa)
+0.316	0.534	0.123	Liêm Trinh vượng
+0.503	0.533	0.115	Thiên Lương miếu
+0.682	0.533	0.117	Thiên Tuớng bình
+0.135	0.521	0.072	Thiên Khôi
+0.316	0.523	0.093	Thắt Sát miếu
+0.503	0.522	0.099	Văn Xương (Ki)
+0.501	0.509	0.072	Hồng Loan
+0.499	0.496	0.056	Hàm Tri
+0.456	0.445	0.078	H. 260
+0.201	0.404	0.616	(5) Các kĩ thuật quan sát tinh hình cát hung của các cung
+0.205	0.381	0.653	Dựa vào các bước quan sát đã thuật ở trên, thông qua một ví
+0.129	0.359	0.727	dụ thực tế, tin rằng bạn đọc đã có cái nhìn sơ lược về phép tắc luận
+0.133	0.335	0.653	đoán tinh bàn, nhưng còn cần phải thành thục một số kĩ thuật.
+0.205	0.313	0.652	Dưới đây chúng tôi xin trình bày các kĩ thuật quan sát để bạn
+0.133	0.289	0.161	đọc tham khảo.
+0.201	0.240	0.223	- Mượn sao an cung
+0.205	0.221	0.650	Khi một cung vị không có chính diệu, cần phải mượn sao của
+0.133	0.198	0.721	đối cung nhập vào bản cung, gọi là "mượn sao an cung". Về điểm
+0.133	0.177	0.724	này, thông thường các sách Đầu Số chỉ đề cập sơ qua, nhưng có hai
+0.133	0.150	0.405	then chốt mà lâu nay không ai bàn tới.
+0.205	0.131	0.652	Khi "mượn sao an cung", ắt cần phải mượn toàn bộ tinh hệ
+0.474	0.102	0.383	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.129	0.092	0.041	654

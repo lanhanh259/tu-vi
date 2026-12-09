@@ -1,0 +1,36 @@
+0.216	0.920	0.576	thoa dang. Truong hop tir hoa ［dai van］ nhap thitn bin ciing viy.
+0.216	0.897	0.576	Cung dai van la dai bieu cho cung menh cia liic do, cing la "nga
+0.216	0.875	0.576	cung" cia lic do. Lic H6a Lic va H6a Kildai van］ nhap"nga cung"
+0.212	0.852	0.580	cia thien bin, la y tuong: c6 gitp ich cho tuyEn cung nay, doi vGi
+0.216	0.832	0.576	cubc soing cia menh tao co tht co sur ting Iruong: con lic H6a Loc va
+0.212	0.808	0.580	Hoa Ki ［dai vanl nhip "tha cung" cua thien ban, la chi huomg hanh
+0.212	0.785	0.580	vi no luc trong hifn tai, trong tuyen cung niay co the noi la bat loi cho
+0.208	0.763	0.584	bin thin. Boi vi lic H6a Lic nhap "tha cung"， thi tit nhien Hoa Ki
+0.212	0.742	0.580	nhip "ngi cung" se gay ra tieu hao: con neu Hoa Ki nhap "tha
+0.212	0.718	0.576	cung"， at se xung kich "ngi cung" giy ra t6n that. Hai loai 10n hai
+0.212	0.698	0.580	nay, vi la "dung" hau thien tic dong Ien "the" tien thien, cho nen
+0.212	0.675	0.305	dtu tao thainh hGu di chimg Iau dai.
+0.275	0.630	0.506	（2） Tir hoa Idai vanl nhap "nga cung" va "tha cung" dja bin：
+0.275	0.608	0.517	Lic Hoa Loc va Hoa Ki Idai vinl phi nhap "nga cung" cia
+0.212	0.583	0.576	din ban la y twong: trong 10 nhm nay. phian nhitu If tuing va ki
+0.212	0.563	0.576	vong deu co the thufn Igi toai j: co dieu, neu Hoa Loc vi Hoa Kildai
+0.212	0.542	0.576	vinj nhy nhap "tha cung" cia thien ban, thi sau khi 10nim qun di
+0.212	0.518	0.576	noi buon lo thim kin va hau di chimg phia sau no cang se xuat hifn.
+0.223	0.493	0.554	ic Hon Loc va Hoa Ki ［dal vanj nhap dje ban khong dung vi trl, I
+0.223	0.473	0.558	tuong: hifn tai, tam thoi huong no lue vh ki vong se khitn chi
+0.212	0.450	0.576	duong su chiu ap luc rSt Idm; nhung nfu Hon Lec vh Hoa Ki ［dai
+0.212	0.428	0.576	vinl nay nhip "nga cung" cia thien bin, thi tuy trong 10 mim nay se
+0.212	0.405	0.576	gian kh6, nhung rot cudc, theo y tuong cia tuytin cung niy ma noi，
+0.212	0.383	0.572	dia vi xa hoi se duoc nang cao, hose tich lay duroc thue luc thaim hau.
+0.279	0.335	0.390	（3） Cung dia bin tring diep voi cung thien ban：
+0.275	0.317	0.513	Muoi hai cung cia dja bin tring difp vGi 12 cung cia thien
+0.216	0.293	0.576	ban, lic do tc dong cia tir hoa ［dai vin］ si chi ve cat hung trong 10
+0.216	0.272	0.572	nam niy, cang lien quan nhieu dtn cung cia thien ban. Vi du nhu
+0.212	0.248	0.580	Hoa Ki ldai van］ nhap cung tir nd cia dai vin, nhumng Hoa Ki nhip
+0.216	0.227	0.576	cung tir nir at se xung kich cung ditn trach cia dai van, y tuong cia
+0.212	0.205	0.230	su xung kich nay co the la：
+0.275	0.182	0.420	- Trong dai van nay, se xay ra vin de vit strc khbe.
+0.275	0.158	0.517	• Nhing dau tur trong khoang 10 nam nay chua thay thu
+0.216	0.137	0.576	hoach. Gia du licnay cung tir nir cia dai van tring diep vbi cung lat
+0.216	0.088	0.033	712
+0.491	0.095	0.301	TRUNG CHAU TIV DAU SO -TU HOA PHAI

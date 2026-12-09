@@ -1,0 +1,33 @@
+0.131	0.937	0.711	cung Dau; Thien Phic la vi tri cop, tic la cung Dan. （Ki ke cur nhien
+0.133	0.911	0.116	dir h6 tru）.
+0.207	0.869	0.216	1.8.17. An Thien Tri
+0.209	0.848	0.501	Khau quyet an Thien Tri theo can cua nam sinh.
+0.209	0.825	0.136	Nguyan van：
+0.211	0.804	0.251	甲丁食蛇口；乙成辛马方.
+0.209	0.782	0.246	丙从鼠口得；己食于機房，
+0.209	0.760	0.253	庚食虎头上；壬鸡発猪堂.
+0.207	0.739	0.478	Gitp Dinh thgc xa khaic; Ai Mtu Tan ma phucomg.
+0.209	0.716	0.446	Binh tong thie khaiu adc; Ki thuc u hau phuong.
+0.207	0.695	0.497	Canh thuc hd' dfu thugng; Nham ke Quy truduong.
+0.207	0.672	0.125	Dich nghia：
+0.207	0.652	0.363	Sinh nam Gisp Dinh an mieng ran：
+0.209	0.631	0.405	Sinh nam At Mau Tan phuog ngva.
+0.209	0.610	0.388	Sinh nam Binh mieng chuot dugc an；
+0.207	0.585	0.317	Sinh nam Ki an o phuong khi.
+0.207	0.565	0.341	Sinh nam Canh an tren dau copi
+0.207	0.543	0.335	Sinh nam Nham ga, Quy dheo.
+0.207	0.497	0.653	Vidu nhu ngubi sinh nam Ki, Thien Tri d nha khl, tirc cung
+0.129	0.475	0.068	Than.
+0.207	0.430	0.238	1.8.18.An Tiet Khing
+0.207	0.406	0.534	Khau quyet an Tiet Kh6ng theo can cua nam sinh.
+0.207	0.384	0.144	Nguyen vin：
+0.211	0.363	0.257	戊𧶘子丑起；推至甲己止。
+0.211	0.340	0.258	中西是截空；成亥不论此.
+0.207	0.316	0.425	Mtu QuyTi Siru khdi; suy chi Ciap Kichi.
+0.207	0.293	0.487	Than Dau thi Tift Khong; Tuat Hoi bat ludn thir.
+0.205	0.271	0.129	Dich nghia：
+0.205	0.246	0.660	Sinh nam Mau Quy khdi d Ti Siru khdi; suy den Giap Kithi
+0.127	0.227	0.072	dimg.
+0.205	0.198	0.630	Than Dau la Tiet Kh6ng: Tuat Hoi thi khbng luan nhu viy.
+0.202	0.152	0.661	Tirc la, ngubi sinh nim Gisp Kl, an Tiet Khong d cung Thin，
+0.126	0.114	0.240	KHAM THILN GIAM BI CAP

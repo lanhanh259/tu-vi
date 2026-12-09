@@ -1,0 +1,35 @@
+0.308	0.918	0.387	tốt. Trường hợp này không chủ về đào hoa, vì cung tử nữ còn là
+0.308	0.896	0.205	cung vị thiên di của cung điển trạch.
+0.349	0.874	0.346	- Can cung từ nữ khiến Hóa Kị nhập cung mệnh hoặc cung
+0.308	0.854	0.387	thiên đi, là chủ về mệnh tạo không thách đảo hoa, sẽ khó có tỉnh cảm
+0.308	0.832	0.069	ở bên ngoài.
+0.349	0.811	0.349	- Luận đoán đổi tượng đào hoa sau khi kết hôn là một đề tài
+0.308	0.790	0.387	thú vị. Lúc cung điên trạch của đại vận tự Hóa Kị ý tượng là: đối
+0.308	0.769	0.387	tượng đào hoa là người chưa kết hôn hoặc đang độc thân (gôm cả
+0.308	0.746	0.387	trường họp đã li hôn). Nữu cung điên trạch của đại vận tự Hóa Lộc
+0.308	0.726	0.390	thì đổi tượng đảo hoa sẽ "bắt cá hai tay". Lúc cung điên trạch của đại
+0.305	0.705	0.390	vận phi Hóa Kị nhập cung mệnh của đại vận, chủ vẽ đào hoa duy trì
+0.308	0.684	0.390	lâu dài, nếu Hóa Kị nhập cung thiên di của đại vận và xung cung
+0.305	0.660	0.231	mệnh của đại vận, thì duy tri không lâu.
+0.349	0.601	0.195	2.4.3. Xem con cái từ cung tử nữ
+0.349	0.556	0.138	(1) Sinh con ngoại hỏn:
+0.349	0.535	0.349	- Cung từ nữ phí Hóa Kị nhập cung mệnh, là ý tượng: khó có
+0.308	0.513	0.387	con cái: nếu cung tử nữ gip thêm Tà Phụ, Hữu Bặt, Thiên Khôi,
+0.308	0.492	0.387	Thiên Việt, Hồng Loan, hoặc Quả Tú, là chủ về có con không phải đo
+0.308	0.470	0.079	minh sinh ra.
+0.349	0.448	0.349	- Cung từ nữ phi Hóa Kị nhập cung phúc đức, là ý tượng: con
+0.308	0.426	0.390	riêng của mệnh tạo. Cung từ nữ phí Hóa Kị nhập cung phu thê, là ý
+0.305	0.406	0.221	tượng: con riêng của người phối ngẫu.
+0.349	0.382	0.346	- Cung nô bộc phi Hóa Kị nhập tuyến "phụ tật", là ý tượng:
+0.308	0.360	0.074	có con riêng.
+0.349	0.338	0.349	- Cung nô bộc phí Hóa Kị nhập cung phu thê, cung phu thê
+0.308	0.318	0.390	chuyến phi Hóa Lộc nhập cung từ nữ và chuyên phí Hóa Kị nhập
+0.308	0.296	0.336	cung tật ách, là ý tượng; có con không phải do minh sinh ra.
+0.349	0.274	0.349	- Cung nô bộc phí Hóa Lộc nhập cung tử nữ, phí Hóa Kị nhập
+0.308	0.253	0.390	cung tật ách, mà cung từ nữ có sao đào hoa, là ý tượng: mệnh tạo có
+0.308	0.229	0.087	con ngoại hôn.
+0.349	0.209	0.349	- Cung nô bộc phí Hóa Lộc nhập cung từ nữ, không phí Hóa
+0.317	0.180	0.379	r nhập cung lật đ ch mà cụng từ mữ sắp seo đào hoa, là ý tượng:
+0.308	0.165	0.200	người phối ngẫu có con ngoại hôn.
+0.305	0.116	0.026	184
+0.497	0.120	0.200	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHẢI

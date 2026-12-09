@@ -1,0 +1,33 @@
+0.310	0.919	0.385	“Ienh'， la ngubi chuyin cht, thing minh, gidi giang. co tri: ch hai sao
+0.310	0.897	0.385	diu co long ciu tien, os hing tim va chi hudng. c6 nguyin vong：
+0.308	0.877	0.387	nhung nttu co Da La tuong hoi thi kh6 thanh hifn thuc, ma thuong
+0.308	0.854	0.385	kfo dhi day dua: con chi vf phong thiil vin nha, trong tinh caim
+0.308	0.835	0.190	nhat la moi tinh diu rat kho quln，
+0.349	0.811	0.344	Ta Phu va Hin Bit o cung menh co ling ciu ten: Ta Phu
+0.310	0.791	0.382	chi ve linh hoat, kheo Io, Hinu Bat chi vE co trl, chi hubng, nguyen
+0.310	0.768	0.385	vong de quy hifn. Neu hai so chi ra o doi cung chifl nhau thi
+0.308	0.746	0.387	manh hon lh ding cung, kE din L giip cung, sie manh cia ding
+0.308	0.724	0.100	cung la sau cing
+0.351	0.704	0.341	Ta Phu va Hinu Bit bat boi d5i voil hon nhan, o cung phu the
+0.308	0.680	0.387	Hiu Bit manh hon TA Phu. Phim Hinu Bjt o cung minih hojc cung
+0.308	0.660	0.385	phu the, ciin phai chi y nhieu vE vin de tinl chm, trudc khi kat hon
+0.308	0.636	0.385	Iuc chon d5i tuong phai mo to mlt ra nhin, phal c6 het sirc tim
+0.308	0.614	0.387	ngubi co tinh tinh hop vot minh, dE trinh sau khi ket hon tinh cam
+0.308	0.593	0.090	xdy ra song gio，
+0.349	0.571	0.344	Ta Phu va Hino Bit kbng ua ding cung voi Thit Sit, Phal
+0.310	0.551	0.382	Quin, Tham Lang, Ii y tuong tinh cimn de xiy ra song gio, co hitn
+0.308	0.527	0.385	tuong rinh cam khong On dinh, khing chuyin nhit: nhit ia nir menh，
+0.308	0.503	0.385	That Sit, Phd Qubn, Tham Lang thi cung mfnh wGn dh bat Ioi, nen
+0.308	0.481	0.308	tu tam duong tinh nhieu mdf giip dups cho bin thin.
+0.349	0.460	0.344	Ta Phu va Hinu Bht tam hop hpi wi Cu Mon, Thitn Co, That
+0.308	0.436	0.238	Sdt, tr sdt tinh, chi vE minh ckch knd thuifp.
+0.346	0.414	0.349	Ta Phu va Hinu Bat nhip cung menh, cung thien di hofc cung
+0.308	0.394	0.385	phu the, cufc doi phiin nhieu dupc qug nhin ning di, nhung Ta Phu
+0.308	0.374	0.385	vi Hiu Bat deu lh sao chi vf phong thli vin nhi, vi vay doi voi tinh
+0.308	0.352	0.082	chm lai bat Jot.
+0.349	0.330	0.344	Ta Phu va Hiru Bit o cung mtnh, cung quan Ifc hojc cung
+0.308	0.308	0.385	phu mSu, co hifn tuong hoe hinh thi cir hai lfin, nic la saua khi nghi
+0.308	0.286	0.313	hoc mit thoi gian, roi di hhoc Lai, holc thi rot roi di thi lai.
+0.349	0.263	0.344	Ta Phy va Hin Bit o cung mninh, cung phu the, hofe cung tir
+0.305	0.242	0.387	nit, luic chon iua dai tuong trube khi ket hin, de xuat hien hon hail
+0.308	0.219	0.241	doi tuyng, nen cin phai dfc bige thin trong

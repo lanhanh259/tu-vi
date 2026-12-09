@@ -1,0 +1,16 @@
+0.279	0.920	0.401	Cung huynh de phi H6a Locnhip cungn6 bic
+0.275	0.898	0.513	Anh chi em & bin ngoii;phan nhitu deu vui we, co quy nhan
+0.216	0.875	0.572	gilp di, hudng ngoqi, thubng di xa, ra ngoai kitm dupetien: su
+0.216	0.853	0.572	nghiep co khong gian de phat trien, ban be co the gidp menh tao
+0.216	0.832	0.327	Kitm tien: gia dinh chi dung nhieu tien.
+0.275	0.787	0.420	Cung huynh de phi H6a Loc nhap cung quan I0c：
+0.275	0.765	0.364	Von litng sung tuic, surnghiep co phat tritn.
+0.305	0.722	0.379	ng huynh de phi Hoa Loc nhap cung dien troe
+0.301	0.702	0.457	the mo tiem kinh.doanh, hohc Lam in lien quan din
+0.216	0.678	0.572	dong sin; tfen kidin duoe se lo cho gia dinh hofe ding vic,chuyfn
+0.208	0.655	0.520	hop li: anh em co thE bchung vi nhaw, chi em dfu hia myc.
+0.271	0.500	0.431	Cung huynh de phi HGa Loc nhAp cung phy mn fus
+0.208	0.412	0.294	nhumg cing d& ngubi ta lin dho.
+0.271	0.365	0.312	（2） Cung huynh de phi Hoa Quyen：
+0.216	0.122	0.152	KHAM THIE BIAGHI
+0.751	0.115	0.030	341

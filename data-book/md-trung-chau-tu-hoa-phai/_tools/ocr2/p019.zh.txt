@@ -1,0 +1,37 @@
+0.305	0.919	0.297	“2+10-12, la 12 dja chi, cing hinc la 12 cung dia chi
+0.344	0.899	0.349	KE diin, thir tp mubi hai cung chie cia Diu S5 la ding
+0.303	0.879	0.387	nguyen tac cia Ha Ds： "nhat luc oing ting" va nguyen li cia Dics
+0.303	0.857	0.387	truyer： "tinh toan.chuyin di qua la thuin, biet chuyen tuong Lai la
+0.303	0.835	0.315	nghich, cho nen, dich la tinh todn nghich”（數往考順，
+0.346	0.813	0.344	易迁數也 Sf ning git thufn, tri lai gid nghich, thi ctt dich ngijich
+0.303	0.791	0.387	s65d） dE thiet ke thinh. Lay cic cung minh, tai, quan tam phuong
+0.305	0.769	0.385	Lam chi the, la cin ci nguyin the "nhat luc cong ting" dE thiet dinh，
+0.303	0.747	0.390	nhu cung mfnh la "！"， cung tit ich lh -6: r6i liy cung tit ach lb "！”：
+0.303	0.726	0.390	cung phic dic lh “6"： theo thi ty diin tal, quan cling tubn thal
+0.305	0.705	0.387	phuromng thic nay. Cho nen thi ty bai b6 12 cung chie cia Diu s6l
+0.305	0.684	0.387	khong phai tiay y hinh thanh, md con fin chira chi l "sinh sbi khing
+0.303	0.660	0.051	ngimg，
+0.344	0.640	0.349	Muroi hai cung chire trong mdnh bin cin Bkc phii Tir Vi Diu
+0.303	0.620	0.387	S5 di can cir quan nifm cia thinh nhin thbi c6 dai dE thiet kE ra，
+0.308	0.596	0.379	inin thuc tE dai khai phin chis thanh ba nhom lh ngubi, su vitc, vi
+0.308	0.576	0.379	vit Sdu cung menh huynh, phu, ni, nb, phu lh cic cung thude vi
+0.303	0.551	0.387	ngubt；： ba cung tai, phic, din l ckc cung thufke vE vit. co lien quar
+0.305	0.530	0.387	Gein thi vit ba cung quan, dl tit la ckc cung thule vE su vife, co lien
+0.305	0.507	0.100	quan deh sur tinh
+0.344	0.487	0.349	Vidu nhe cung quan lfe doi lpi goi l cung su nghitp, thuyet
+0.303	0.463	0.390	nay e rang cin hol gidn luryc, vEnguyen thc phai Lliy khdo cinu cia co
+0.305	0.443	0.387	nhan Lm chufin. Giai ting trong xa hoi c5 dai l theo thir tu st, nong.
+0.303	0.421	0.390	cing, thuong, cho rin mudn hon nguoi, trube tien phai hoc hanh，
+0.305	0.397	0.387	sau do di thi dE c cong danh, co chie guan mdi c6 bong Kkc, day la
+0.305	0.375	0.387	mot trong nhimg y nghis cia cung quan We. Sau khi di thi co durgs
+0.305	0.355	0.387	chikc quan, co dia vi co quyin luc, roi moi co bding lie （n dinh, dups
+0.305	0.332	0.385	thang quan, hay bi difu sang cing tic khkc, gidng chic, pham 6i）
+0.303	0.310	0.390	vio ti, v.v.. la nhing cinh ngi gip phai hay kat qus cia mot doi
+0.303	0.286	0.387	nguoi. Cho nin bin chat cia cung quan lik la ket csu quyEn be, boo
+0.303	0.268	0.387	gom mic do ndm guyEn difu khifn trong mft s5 chikc.， mot khi xiy
+0.300	0.244	0.392	rabitn ding thi se li ohing thiuk hoy Biang chac, lh su neghifp thiing.
+0.303	0.227	0.390	hay traim Cho nen nhu di not, the he Cia cung quan Iie chinh lh "e
+0.305	0.202	0.295	vife' liam truc chinh, co"su vikc thi co Tbiltn dimg.
+0.346	0.182	0.344	Ding o goe do hifn dai, day la ket cau quyin lunc, bing Iog
+0.305	0.160	0.385	cao thap, khing gian phst huy. co thiur quyin hay khing co danh
+0.305	0.120	0.077	TEEN CO LCAN

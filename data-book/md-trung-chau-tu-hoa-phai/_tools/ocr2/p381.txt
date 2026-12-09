@@ -1,0 +1,37 @@
+0.346	0.919	0.349	- Vẽ vật: Vàng, kim cương, châu báu, bảo vật quý hiểm, đông|
+0.308	0.897	0.295	hỗ tinh xảo, đỗ cố, đ5 vật trang trí tinh xảo, tivi, sofa.
+0.346	0.874	0.346	- Vẽ thăn người: Não bộ, phân đâu, ấn đường, đầu tóc, tóc
+0.308	0.854	0.033	quần.
+0.346	0.833	0.346	- Vẽ bệnh tật: Từ Vi nhập cung tật ách chủ vẽ bệnh ti vị: Từ Vị
+0.308	0.810	0.385	thuộc âm thổ, thổ là nên tăng sinh dưỡng vạn vật, trong đông y là
+0.308	0.790	0.385	tạng ti. Tì đảm nhiệm chức năng tiêu hóa hấp thu dưỡng chất cho co
+0.305	0.769	0.387	thế, là căn nguyên của sự chuyễn hóa sinh thánh khí huyệt, cho nên
+0.305	0.746	0.387	tì lãi nên tảng để sinh thành huyệt dịch, còn có tác dụng cai quản tuần
+0.305	0.726	0.387	hoàn huyết địch và cơ bắp. Tì và vị phối hợp với nhau là biều lí, ti
+0.305	0.704	0.387	tính ura "táo" (khô ráo) mà ghét "thip" (ăm thip) (Từ Vì thủ mệnh)
+0.308	0.682	0.385	thì cung tật ách nhất định có Thiên Đông. Thiên Đông thuộc thủy), vị
+0.308	0.660	0.385	(dp dày) chủ về công năng tiêu hóa, dạ dày ua "thip" mà ghét "tho";
+0.308	0.638	0.385	cho nên. Từ Vi chưởng quản tô vị 6i hư thì tuấn hoàn huyết dịch mãt
+0.308	0.618	0.385	điều hòa, quá trình trao đối chất của thủy dịch mit điều hòa, khi
+0.308	0.596	0.385	huyết không đủ, đại tiện ra máu, khẩu vị nhạt nhão, không muốn ăn.
+0.308	0.572	0.385	sụt cân, cơ bắp mêm nhân, môi trắng bạch không bóng, buồn vui bất
+0.308	0.552	0.210	thường, hay lo nghĩ, trí nhỏ giảm sút.
+0.346	0.530	0.346	Từ Vi ở cung tật ách chủ về ti vị hàn nhưọc hoặc thấp nhiệt.
+0.308	0.507	0.385	bệnh tả lị, hoặc rối loạn tiêu hóa, bệnh ở đầu, thân kinh não, huyết áp
+0.308	0.488	0.023	cao.
+0.346	0.466	0.346	- Vẽ số: chủ về số 1 hay số 9, hoặc bội số của 9. Từ Vì là sao
+0.308	0.443	0.367	tôn quý, 9 là số cục điểm. Từ Vì chủ vẽ gộp chung, cho nên là số 1.
+0.346	0.419	0.346	- Từ Vì đông cung với Văn Xương. Vin Khúc: thư họa, cao
+0.308	0.397	0.028	quý.
+0.346	0.377	0.346	- Từ Vị thủ mệnh ở các cung TL. Ngo, Mão, Dậu, cung điên
+0.308	0.357	0.385	trạch có Thiên Lương tọa thủ, đại biểu cho đỗ cố trong nhà, Phật
+0.308	0.335	0.044	đường.
+0.349	0.311	0.282	- Từ Vi đông cung với Thiên Khôi: cái đâu khá lớn.
+0.351	0.293	0.267	- Từ Vì đồng cung với Địa Kiếp: cái đầu hơi nhỏ.
+0.349	0.268	0.338	- Từ Vì đông cung với Thiên Khôi hoặc Địa Không: đâu tóc bạc.
+0.346	0.247	0.295	- Từ Vi đông cung với Địa Không, Địa Kiếp: đầu hói.
+0.346	0.226	0.346	- Từ Vi đông cung với Âm sát. Giái Thân: da đầu bị tróc chất
+0.308	0.204	0.033	sửng.
+0.349	0.180	0.344	- Từ Vi đông cung với Thiên Hình hoặc Thiên Việt: bị thương
+0.308	0.158	0.067	ở phần đầu
+0.308	0.116	0.077	THIÊN CO LEẬN

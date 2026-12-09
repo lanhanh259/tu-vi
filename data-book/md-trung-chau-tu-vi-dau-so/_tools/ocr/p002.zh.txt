@@ -1,0 +1,31 @@
+0.189	0.956	0.308	LOI GIOI THIEU
+0.189	0.857	0.713	Tu Vi Dau S6 nuyet doi khong phai la "nic menh luain"，ma
+0.102	0.832	0.797	chi la mon thuat so da trai qua lich sir phat trien Iren mot nginnim
+0.102	0.807	0.797	vi co the du doan khuynh huong, xu the cua menh vin,no chicin
+0.102	0.783	0.797	cu vao tinh chat :ua tinh he de luan doan tinh cach cua mot nguai va
+0.102	0.756	0.797	du dodn nguai nay co the se gip phai nhimg canh ngo nao trong
+0.103	0.732	0.747	cuGc doi, cho khong phau la"hoi dadinh nhur wy... nhuwiy.."
+0.189	0.707	0.715	Do mon thuit so nay duing la co the du doan mot s6 tieu tiet
+0.103	0.681	0.799	khien nguoita Phai kinh ngac,nhumg lien quan den canh ngo cua
+0.101	0.658	0.803	doi nguai la mot dai su. Tir Vi Dau so quan niem n6 lue hau thien
+0.101	0.632	0.801	cua con nguoi co anh huong rat Ion den mtnh vin, boi vi menh vin
+0.101	0.608	0.803	chinh la lich sir cua met chubi nhimg quyet dinh trong dori. Cho nen
+0.101	0.583	0.803	neu sing buing xuoi, khong chiu nd Iuc chi vi tin ring "s6 mang do
+0.101	0.557	0.801	troi dinh"， thi qua me tin va quan nifm qua dom gian vE Ti Vi Diu
+0.101	0.533	0.041	S5.
+0.185	0.507	0.717	Tuong truyEn, Tir Vi Diu S6 c6 ngu6n gtie tir Kham Thien
+0.101	0.481	0.680	Giam cia tritu dai nha Dubng, d Lac Duong Trung Chau.
+0.185	0.458	0.717	Trung Chau 中州 la ven mot ving dal co, hirc "Trung Tha"
+0.099	0.435	0.805	中土，"Tnung Nguyen" 中原.Theo nghia rong， "Tnung Chau" ia chi
+0.097	0.408	0.807	toan nubt Trung Hoa, con dugcgoi la "Than Chau”神州，“Hoa Ha"
+0.099	0.382	0.803	牛夏.Nghia ban diu cua "Trung Chau" la chi ving dat thuoc tinh
+0.099	0.355	0.803	Ha Nam ngiy nay. hay Iunu vuce song Hoing Ha. Vi ving dat nay o
+0.097	0.332	0.803	giia "Cinu Chau" thoi cs dai nen co tengoi nay. Phain Lom thori gian
+0.097	0.307	0.807	trong lich sir, ving dat nay la trung tam van hda, chinh tri, va kinh te
+0.097	0.280	0.801	cua Trung Qubc. Thai co, Lec Duong it la ving dat trong yeu cua
+0.096	0.255	0.801	Trung Chau. toa lac a bo nam song Hoang Ha貴河，mitn taly tinh Ha
+0.099	0.230	0.799	Nam 河如，phia bdc dya ndi Mang Son 中4, phia nam d5i ditn Long
+0.097	0.206	0.799	Mon 龙门，phia tay lien vti Tin Linh 冷，phis dBng la vach ndii
+0.096	0.180	0.797	Tung Son 壽山，d gita la mot ving binh nguyin. Nori nby dija hinh
+0.097	0.134	0.154	LO GIG THIEu
+0.862	0.134	0.016	5

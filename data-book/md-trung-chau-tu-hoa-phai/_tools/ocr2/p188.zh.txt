@@ -1,0 +1,36 @@
+0.310	0.918	0.382	nhap holc xung cung tur nu cua dai van, lur nien den cung bj Hoa Ki
+0.308	0.899	0.295	nhap hay xung, lhy turong: dl c6 hitn tuvng Iunu sin.
+0.346	0.875	0.349	• Cung no boc cia dai vin phi H6a Ki nihip cung tir nir cia
+0.308	0.855	0.387	dai vin, cung tir nir cia nguyin cuc phi Hba Ki xung cung phic dic
+0.308	0.832	0.338	cua dai vin, lay tuong: sau khi truy thai se kh6 co con tro lai
+0.349	0.811	0.346	• Nam menh, cung no boc cia dui vin phi H6a Kj nhap cung
+0.308	0.791	0.387	quan Ife cia dai vin vai xung cung, phu the cia dai vin, lh y tuong：
+0.305	0.769	0.267	nguoi phbi nghiu kho hodi thai hole df hunu sin
+0.346	0.746	0.349	• NO minh, cung tht Ach cia dai vin Bhp Hong Loan, Thitn
+0.305	0.727	0.390	Hi: con cung phu mfu cin dai vin ghp sit tini, li g tuongs sinh d& bi
+0.305	0.705	0.390	bang huyet, kh6 sinh, sinh m5. Hanh han Iunu nitn gfp kit cliu nay
+0.305	0.684	0.110	cing lufn nhur viy
+0.346	0.662	0.349	•Cung tit nir cia nguyin cuc phi Hoa Ki nhip cung menh
+0.305	0.640	0.390	cia dai vin holc cung ti na cia dai vin, lh g tuong: khing nen sinh
+0.308	0.618	0.387	de, nfu sinh con se at khb nudi. Cung ta nt cis （dal vin） phi Hoa Ki
+0.305	0.596	0.390	nhep cung menh cua luu nien holc cung tir nit cia luu nien cing
+0.305	0.576	0.087	IuSn nhu vay.）
+0.346	0.552	0.349	• Cung tir ni cia nguyin cuc phi Hoa Ki nhap cung tht ach|
+0.308	0.530	0.387	cia dai vin, holc cung tir na cin dai vin phi Hbo Ki nhip cung tir
+0.305	0.510	0.390	nir cia huru nien, lh y tuong sinh con chil de c hifn tuyng khong
+0.305	0.490	0.031	Lanh，
+0.346	0.465	0.349	• Hoa Ki ［ndm sinb］ holc Hoa Ki ［4ai van） nhap cung tur nu
+0.305	0.444	0.390	cia nguyin cuc, cung tir nir cia dai vin, hofc cung tir no cia Iuru
+0.305	0.424	0.167	nien, deu khbng nin sinh de.
+0.346	0.401	0.349	• NG menh, cung tir nit cia luu nien gip Cu Mbn, L.iiem
+0.305	0.379	0.392	Trinh, Thien Co, Vin Khic va Hing Loan, l chi vE liic mang thai de
+0.305	0.357	0.141	bi binh bien bing huyet
+0.349	0.315	0.138	（3） Benh tat cua con cai：
+0.346	0.293	0.349	• H6a Ki ［nim sinh］ o cung tir ni, cung tit nir lai phi Hoa Ki|
+0.305	0.269	0.326	nhap cung tat ach, la y tuong: bi di truyen gene khong tot
+0.346	0.249	0.349	• H6a Ki ［n8m sinh］ o cung tit ach cung tat ach Iai phi Hoa
+0.308	0.227	0.359	Ki nhip tuytn "tir ditn"， ia y turgng: bi di truyin gene khong tot.
+0.346	0.207	0.349	- Cung vi khi st cia cung nir na, tic cung phu mau, phi H6a
+0.308	0.185	0.387	Ki nhip cung tir nit, la y tugng: de mic binh di truyin cia dong ho
+0.305	0.165	0.326	（phi cit hoa nhap cung tir nir thi duoe di truyEn gene t6t）.
+0.497	0.123	0.197	TRE NG CHRD TIVT DAISO -TI' HOA PHLAI

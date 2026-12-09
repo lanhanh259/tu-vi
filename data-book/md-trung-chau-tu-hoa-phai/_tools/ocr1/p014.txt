@@ -1,0 +1,27 @@
+0.208	0.918	0.468	1.3. KHÁI NIỆM SÓ VÀ TƯỢNG TRONG ĐÂU SỐ
+0.271	0.873	0.294	1.3.1. Khái niệm số trong Đầu Số
+0.212	0.765	0.580	diễn", nhưng ít ai biết "số đại diễn" này diễn hóa như thế nào trong
+0.212	0.742	0.071	Đầu Số.
+0.268	0.718	0.524	Số của Hà Đỗ tức là số của thiên địa từ "1" đến "10", tổng|
+0.208	0.698	0.584	cộng có 10 chữ số, là số của vạn vật tự nhiên. Số của thiên địa Hà Đồ
+0.212	0.675	0.576	ấn đi "10", tức là ấn đi số của tự nhiên mã thành số của Lạc Thư. Nếu
+0.212	0.652	0.580	số của thiên địa Hà Đỗ ấn đi "*g." (ngũ hành) thì gọi là "sõ đại
+0.212	0.632	0.454	diễn". Số "5" ấn chính là số của ngũ hành, tức số sinh.
+0.268	0.608	0.524	Thủy nhất, hỏa nhị, mộc tam, kim từ, thổ ngũ, còn gọi là "số|
+0.208	0.585	0.584	tiếu diễn". Một, ba, năm, là số dương, cộng lại là chín, vi vậy chín là số
+0.208	0.563	0.580	cực dương. Hai, bốn là số âm, cộng lợi là sáu, vì vậy sáu là số cực âm.
+0.208	0.542	0.550	(Đây chính là ý của Cìu Dịch trong tử "dụng cửu" và "dụng lục".) |
+0.268	0.517	0.524	Số âm dương cộng lại là "15", cho nên hóa thành số của Lạc
+0.212	0.497	0.580	Thư, ngang đọc đều là "15", là số của âm dương ngũ hành vậy. Số
+0.212	0.475	0.517	"55" của thiên địa trử đi số tiểu diễn "5" thì được số đại diễn.
+0.264	0.452	0.524	Hình đõ bát quái và mệnh bản Đấu Số ở trung tâm đều trống.
+0.212	0.430	0.580	vi chúng ấn đi số "5", chúng không dùng ngũ hành, mà lấy "tượng"
+0.208	0.408	0.584	(tinh tượng) để biểu thị. Phương pháp vận dụng ngũ hành của Đầu
+0.212	0.385	0.580	Số là ấn trong số, lấy tinh diệu (sao) để biểu thị, tức đã bao gồm ngũ
+0.208	0.363	0.584	hành ở trong tượng. Chiêm pháp của số đại diễn (như lúc Đầu Số
+0.208	0.342	0.584	dùng "Tứ hóa pháp") là, trước tiên bắt đầu từ "số đại diễn" là "50")
+0.216	0.318	0.572	mà chi dùng "49", chính là lấy "1" làm "thể", lấy "49" làm "dụng")
+0.212	0.298	0.576	của chiêm pháp. Tại sao lấy "1" làm thể? Số "1" chính là "thể" của)
+0.208	0.275	0.584	bạn (tử hóa năm sinh). Tại sao "49" lại là dụng? Chính là vì, trước
+0.208	0.253	0.584	tiên phải tìm đến sự đối đãi của tứ hóa năm sinh, xem phản ứng là tự
+0.208	0.232	0.580	hóa hay phi hóa mà thêm vào đó 48 loại hóa tượng (phi cung) khác,

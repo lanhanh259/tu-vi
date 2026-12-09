@@ -1,0 +1,65 @@
+0.137	0.933	0.722	Xuomg thi menh, hirc kim thuy turong Sinh, dai Lei ve khoa ci tieng
+0.135	0.915	0.724	tm.Goi la "huong vE nam"， hirc la"ngoi d phuong bacduong nhien
+0.135	0.891	0.724	nhin vE phuong nam". Cing mot li do, co nhan con cho rang Van
+0.135	0.868	0.728	Xuong bat Igi doi voi nhimg nguoi sinh vao cac nim hoa （nam Dain，
+0.136	0.847	0.119	Ngo, Tuat）.
+0.207	0.822	0.653	Neu nhu nguoi co cung menh d phuong bac,ma hung sat
+0.133	0.801	0.727	hoan toan khong hoi chieu cung menh, thi se dugc hai dieu, ngudi
+0.131	0.779	0.499	nay tinh thong chir nghia, ma con thi cir dai loi.
+0.205	0.755	0.657	Nhumg Bia nhur Van Xuong Hoa Ki, thi di thi at se khong dau.
+0.133	0.732	0.725	Neu gip cac sao ac Hoa Tinh, Linh Tinh, Kinh Duong, Da La, Dia
+0.131	0.710	0.729	Khong, Dia Kiep va Thien Hinh, thi chi thupc "nguoi co tay ngha
+0.131	0.687	0.729	kheo" ma thoi. Dia vi cia gioi tho thuyEn va gioi van si trong xa hoi
+0.131	0.666	0.244	co dai cach nhau rat xa.
+0.203	0.643	0.656	Doi vai tinh chat lpi vE thi cir cua Van Xuong, Vuong Dinh
+0.129	0.621	0.729	Chi cho rang chi co mot cach cuc "Duong Luong Xuong Loc" （Xem
+0.129	0.597	0.729	hinh 70）， cing tirc la thuyet "Thai Duong dugc sao l6c tu tap thi ten
+0.129	0.576	0.733	truyen dimg dau bang”（太阳荫禄菜，传胪第一名 Thai Duong aim I6c
+0.129	0.551	0.731	tap, truyen Iue de nhat danh）， day moi la cach cuc loi nhat cho thi cir，
+0.129	0.529	0.620	ding thoi thuong thurong co mang chit van may trong do.
+0.138	0.487	0.080	PHGCDUC
+0.263	0.486	0.027	™I
+0.316	0.486	0.101	DIEN TRACH
+0.429	0.486	0.047	NGO
+0.501	0.485	0.088	SV NGHIEP
+0.630	0.488	0.039	MUT
+0.684	0.486	0.087	GIAO HOU
+0.803	0.487	0.045	THAN
+0.138	0.474	0.090	Thitn Ce blnh
+0.314	0.475	0.078	Ti Vimie
+0.686	0.473	0.099	Phh Quln hdm
+0.140	0.416	0.072	PHV MAU
+0.253	0.416	0.039	THIN
+0.314	0.412	0.354	Sinh git Mui, ngay 13, thang 9, nam At
+0.684	0.416	0.080	THIEN DI
+0.811	0.417	0.039	DAU
+0.137	0.404	0.097	Thdi Sat vurgp
+0.316	0.368	0.345	Duromg Lurong Xuromng Lfcla Igi ve thicir
+0.138	0.345	0.051	MEMH
+0.248	0.345	0.045	MAo
+0.684	0.346	0.088	TATACH
+0.793	0.346	0.055	TUAT
+0.138	0.333	0.166	Thti Duog midu （Quytn）
+0.686	0.334	0.123	Lifm Trinh wrimk
+0.136	0.321	0.119	Thln Lurong mieui
+0.686	0.322	0.107	Thiln Phi midu
+0.144	0.306	0.066	Van Xuong
+0.144	0.297	0.039	Lbc T&
+0.136	0.275	0.092	HUYNH DE
+0.224	0.273	0.068	DAN
+0.312	0.275	0.082	PHU THE
+0.431	0.274	0.047	si
+0.497	0.274	0.064	TUNG
+0.680	0.276	0.090	TAI BACH
+0.813	0.277	0.037	HOI
+0.136	0.263	0.097	Va Kaicnhdn
+0.318	0.260	0.107	Thlen Ddag hdm
+0.501	0.262	0.128	Tham Lang wmg
+0.686	0.265	0.097	Thai Am mitu
+0.142	0.251	0.113	Thita Tubng midu
+0.318	0.250	0.086	Cy M6nhm
+0.452	0.197	0.072	H.70
+0.193	0.156	0.666	Con cach cuc Vin Xuong thi menh khong Bep sat tinh, tuy
+0.129	0.134	0.731	chi ve nguti nay thong minh, hoc hanh co thanh turu, kieh thuc
+0.131	0.094	0.037	14
+0.466	0.099	0.395	TRUNG CHAU TU VI DAU SO -TAM HOP PHAI

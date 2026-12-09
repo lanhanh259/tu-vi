@@ -1,0 +1,30 @@
+0.349	0.918	0.346	- Chi phiếu, khế ước, văn kiện chứng nhận, lễ vật, giấy, bút
+0.308	0.897	0.072	viết, văn cụ.
+0.346	0.875	0.226	- Công tác hộ lí, tiêm thuốc, phẩu thuật.
+0.346	0.854	0.349	- Ứng ở co thể con người: chi khí quản, thanh đới, lõm đõm;
+0.308	0.833	0.131	tinh thần, hệ thần kinh.
+0.346	0.808	0.282	- Sao dịch mã (sao hệ thời gian), chủ về biến động.
+0.349	0.769	0.105	5.2.16. Văn Khúc
+0.349	0.724	0.233	Ngũ hành thuộc Quý thủy; chủ về tài hoa.
+0.349	0.702	0.318	- Văn học loại phi chính thống, đã sử, tiễu thuyết, tạp chí.
+0.349	0.682	0.346	- Cách cục tốt thì có khẩu tài, Hóa Kị thì nói lan man không
+0.308	0.658	0.031	ngót.
+0.346	0.636	0.349	- Có duyện với người chung quanh, giao du rộng, tỉnh cảm
+0.308	0.618	0.108	khá nhiêu màu sắc.
+0.346	0.596	0.210	- Hệ tiết niệu, tinh thần, hệ thân kinh.
+0.346	0.572	0.182	- Sao dịch mã, chủ về biến động.
+0.349	0.529	0.087	5.2.17. Tà Phy
+0.349	0.487	0.341	Ngũ hành thuộc Mậu thố, là sao "trọ thiện" (giúp điêu thiện).
+0.349	0.466	0.203	- Thư kí, tham mưu, nhân viên trọ lí.
+0.346	0.443	0.287	- Xoay chuyến, điều đình, điều giải chu toàn, tài xẽ.
+0.349	0.401	0.095	5.2.18. Hữu Bặt
+0.346	0.357	0.346	Ngũ hành thuộc Quý thủy; là sao giúp điêu thiện, sao quý
+0.308	0.335	0.036	nhân.
+0.346	0.313	0.213	- Khéo léo hóa giải, cơ trí, truyên lệnh.
+0.346	0.293	0.346	- Trừ nạn bài tai họa, hóa giải rồi ren; xoay chuyển, điêu đình,
+0.308	0.269	0.141	điều giải chu toàn; tài xế.
+0.349	0.229	0.177	5.2.19. Bổ sung về tính của sao
+0.346	0.186	0.347	Tứ Vi, Thiên Tướng, Thiên Đông, Thiên Lương, Tham Lang
+0.308	0.163	0.382	đêu là "sao thọ"; chủ về sống lhu. Nhưng nếu nhập cung mệnh thì
+0.305	0.109	0.023	574
+0.492	0.116	0.200	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÒA PHẢI

@@ -1,0 +1,64 @@
+0.133	0.936	0.725	luyen, ma khong roi vao te suy nghi thien can, bac tinh. Neu lai dugc
+0.136	0.911	0.682	Hoa Loc, Hoa Khoa, Thien Ma hoi chieu, thi phic trach cang day.
+0.209	0.892	0.647	"Vi Khic, That Sar" an menh d cung Mao, Hba Ki hoac gap
+0.133	0.868	0.723	sat tinh, co nhan noi co tai hoa cay de set danh; d xa hoi hien dai, la
+0.136	0.845	0.721	de phong cay da de hay bi dien giat. "Vi Khic, That Sat" an menh d
+0.136	0.823	0.721	cung Dau, Hoa Ki hoac gap sat tinh, chi va tai hpa bat trac, de mac
+0.136	0.800	0.335	benh ung thu, hoac benh dau.
+0.209	0.778	0.647	"Vi Khiic, That Sat" an menh d hai cung Mao hoic Dau, co
+0.136	0.756	0.721	Hoa Tinh, Linh Tinh ding do, chi ve vi loi l6cma xay ra bat trac; lai
+0.136	0.733	0.721	8ip Vi Khic Hoa Ki va Kiep Sat, Am Sat, hoic co Dai Hao dong d6，
+0.133	0.711	0.721	thi co nan trom cuop; co Kinh Durong dong d6 thi chi vE vi tai loi ma
+0.136	0.688	0.721	gay go: neu gap Liem Trinh Hoa Ki, thi nen de phong tai nan chay
+0.136	0.667	0.398	mau, hoac mac benh phai phau thuat.
+0.214	0.642	0.643	Do cac sao qua manh me, nen ngudi nay lam viec co phach
+0.133	0.621	0.721	Iuc,nghi luc; nhung cing chi ve luc tuoi tre bat Ioi, can phai phain
+0.136	0.599	0.721	dau moi co thanh tyru, nhat la khong duoc dalu co, lam an mao hifm，
+0.133	0.576	0.721	ma nen lam cong chirc, hoic lam vifc trong nganh cong thuong
+0.133	0.554	0.721	nghiep, cing thich hgp lam viec trong giti lam an kinh doanh. "Vi
+0.133	0.531	0.723	Khiic, That Sat" an menh & hai cung Mao hoic DAu， "Liam Trinh，
+0.133	0.509	0.723	Tham Lang" cia cung tai bach co Loc Ton d6ng do hoic doi cung
+0.133	0.485	0.721	xung chieu, va co Thien Ma cing voi sao cat hoi hop, la diem turong
+0.133	0.463	0.721	anh hing mat l6 gap quy nhan, chi ve dot nhien phat dat trong canh
+0.133	0.442	0.263	kh6n kh6. （Xem hinh 57）
+0.142	0.403	0.086	PHUC DUC
+0.281	0.403	0.021	TI
+0.324	0.403	0.101	BIEN TRACH
+0.450	0.403	0.037	NGO
+0.505	0.403	0.088	SVNGHISP
+0.632	0.403	0.035	MUI
+0.686	0.405	0.082	GIAO HUT
+0.801	0.404	0.041	THAN
+0.142	0.390	0.055	Loc Ton
+0.326	0.391	0.097	Thitn Ca mieur
+0.507	0.392	0.074	Ti Vimidk
+0.505	0.379	0.101	Phh Quln mseu
+0.140	0.342	0.082	PHV MAU
+0.257	0.341	0.049	THIN
+0.686	0.344	0.074	THIEN DI
+0.807	0.344	0.041	DAU
+0.142	0.328	0.127	Thai Duong wrmmg
+0.686	0.330	0.101	Thiln Paa binh
+0.142	0.280	0.053	MENH
+0.263	0.280	0.045	MKG
+0.682	0.281	0.078	TATACH
+0.795	0.283	0.052	TUAT
+0.142	0.267	0.095	Ye Khbe ham
+0.684	0.269	0.105	Thii Am wrmg
+0.142	0.256	0.092	Thr Sathdm
+0.142	0.218	0.088	HUYNH DE
+0.263	0.219	0.045	DAN
+0.324	0.219	0.074	PHU THE
+0.501	0.221	0.060	TUNO
+0.641	0.221	0.037	T
+0.677	0.220	0.087	TAT EACH
+0.807	0.221	0.037	HoT
+0.140	0.205	0.121	Thita Dbng nhdn
+0.324	0.206	0.123	Thita Tiring midu
+0.501	0.206	0.103	Cy Man vurmg
+0.682	0.207	0.107	LHen Triak Mde
+0.142	0.193	0.126	Thitn Luongmiku
+0.684	0.195	0.103	Tham LasgAt
+0.682	0.184	0.064	Thitn M&
+0.454	0.149	0.068	H.57
+0.133	0.106	0.234	KHAM THIEN GIAM BI CAP

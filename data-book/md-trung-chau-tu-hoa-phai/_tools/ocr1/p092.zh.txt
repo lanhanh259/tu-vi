@@ -1,0 +1,36 @@
+0.216	0.918	0.450	3.5.SUC ANH HUONG CUA CUNG CO TU HOA
+0.271	0.872	0.520	Difm bay vio cia Hoa LA, Hba Ki se quyet dinh xu huong
+0.216	0.852	0.572	chi yfu cia Hoa Quyin. NEu Hoa Loc via Hoa Ki deu chia ra nhap
+0.216	0.827	0.576	"tha.cung". con Hba Quyin toa thi cung no boc, thi cupc doi cia
+0.216	0.805	0.572	menh tao se kh6 se, co khuynh huong le thuoc nguoi khac,phai nhin
+0.216	0.785	0.572	sie mit cia ngubi ta df song. Ci thur noi, Ti Vi va Thien Phi toa d
+0.212	0.762	0.576	cung no boe la khong t6t, vi phai dya vao sr trg gitip, nang do cia
+0.219	0.738	0.565	auy nhan, thuong thuong Ia ngubi xu ninh, chay theo thoi the; trong
+0.216	0.717	0.569	thoi dai ning xu huing thue dung. ngay ch thai di khong nhin in
+0.212	0.695	0.279	hue caing co the gip phitn phirc.
+0.275	0.672	0.513	Gii thiet Hoa Loc va Hoa Ki ［nim sinhl khing o"ngi cung”.
+0.216	0.652	0.572	con Tir Vi va Thien Pha d cung no boe, Ih cha vit co the gap chuyen
+0.216	0.628	0.569	dang titc "chan tinh tan day Jong, lai bi nghi ngo la co y xfu”，
+0.216	0.608	0.572	Nhung Iic H6a Loc vi Hoa Ki chia ra d "ngi cung"， nhiur vay co the
+0.216	0.585	0.572	lim cho Tir Vi vh Thien Phi d cung no boe thanh qug nhan, c thf'ro
+0.216	0.562	0.572	tay gidip do kip lic. Vi H6a Loe va Hoa Ki diu o "ngh cung"， cho nen
+0.216	0.542	0.572	Idic menh ban chuyen dong, menh tqo co the dua vho the dung cia
+0.216	0.517	0.572	Ti Vi vi Thien Phd, ma leo Jen dinh cao; nfiu khing. Ti Viva Thien
+0.216	0.493	0.576	Phd rat co the tro thanh noi bl oin han suot cuoc dol. Ngay ch IGc
+0.216	0.472	0.572	hoat bin chuyfin dong, cung no bfc cta nguyen cuc thinh cung quan
+0.216	0.452	0.572	Ioc hay cung tai bach cia dal van clng co the vi uyen tham qus nen
+0.216	0.427	0.572	it nguoi hieu dugc, co chi ma kho thue hien, hodc kiem sing bing
+0.216	0.403	0.572	thu nbap thip, thim chi co thE thit nghitp: lic cung no boe cia
+0.216	0.382	0.572	nguyen cuc thinh cung dien trach cia dai vin, cing c6 the chi ve
+0.216	0.358	0.253	soing canh man troi chifu dat.
+0.271	0.337	0.517	Hinh dung & tren tuy hoi cuing dieu, nhumg khong duoc
+0.216	0.312	0.572	xem thuring tinh quan trong cia cung chirc co Hoa Loc va Hoa Ki.
+0.216	0.292	0.572	Quyin chi dao va huong hinh dong cia Hoa Quytn c6 "chinh xic"
+0.212	0.270	0.580	hay khong, Ia do cung co Hoa LAe, Hon Ki guyet dinh; neu khong. s
+0.212	0.248	0.576	tuong cia Hoa Quyin chi la minh lam viec vit va ma nguoi khac
+0.212	0.225	0.572	huong. Lic quyin dhni dao cia Hoa Quyin i trong tay nguoi khac，
+0.216	0.202	0.327	se thay menh tao thitu dugc tin trong！
+0.271	0.178	0.517	Nhu da thuit o tru6e, truong hop Hoa Lac vi Hba Ki chiara
+0.216	0.155	0.572	nhip"tha cung"， con cung no bfc thay H6a Quytn, di cung no boc
+0.216	0.133	0.572	bien thanh cung tai bach cia dai vin hay cung quan lic cia dai vin.
+0.216	0.088	0.156	KHASI THIEN BINGII

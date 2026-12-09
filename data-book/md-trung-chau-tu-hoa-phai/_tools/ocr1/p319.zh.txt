@@ -1,0 +1,29 @@
+0.216	0.922	0.576	Minh Ki. o doi cung khong gap sao H6a Ki［nam sinh］， chi ve khong
+0.212	0.898	0.502	nen Lam nghe sin xuat，. co the lam an mua bin de kiem tien.
+0.268	0.853	0.349	（3） Nghich Thiy Ki cia Khiem Trai Ki：
+0.275	0.832	0.513	Otuytn quan he mhin tE nhap cung tam hop cia dai vin moi
+0.216	0.810	0.572	luan la Nghich Thiy Ki cia Khitm Trai Ki, co hifu img 10nim.
+0.216	0.787	0.576	Khiem Trai Ki la "mic no" tien bac hojc bi phiten luy vi moi quan he
+0.212	0.765	0.219	gitka hai ngudi voi nhau.
+0.268	0.743	0.524	Cung huynh de phi Hon Ki nhap cung no bic c sao Hoa Ki
+0.212	0.722	0.580	Inim sinh］ toa thi, vi cung huynh de la cung vi ditn trach cia cung
+0.212	0.700	0.580	tai bach, lh cung vi"kho tien"， nen bait Ipi cho nguti co "kho tien"， la
+0.271	0.612	0.520	Nfu cung no boc khong c sao Hoa Ki ［nam sinhj, la g tuong：
+0.212	0.590	0.572	anh em se co rit nhitu y kitn vi can dur vdo cudc sdng cia menh tgo.
+0.264	0.567	0.528	NEu cung no bic phi H6n Ki nhap cung huynh de co sno Hoa
+0.223	0.543	0.558	Si Inim sinb］ toa thi, Ia g tuong: gino du voi ban be khong durgc sot
+0.212	0.478	0.576	mdi quan he voi anh em thd tic khong gin gal, hole khong c su
+0.212	0.457	0.141	quan tam shau.
+0.268	0.435	0.520	Cung tir na phi H6n Ki nhap cung dien trach co sao Hoa Ki
+0.208	0.412	0.580	Indm sinh］ toa thd, la y tuong: nhieu dio hoa, nhitu con chi, doi sau
+0.212	0.388	0.086	phat dat.
+0.271	0.365	0.517	Neu cung dien trach khong c6 sao Hoa Ki Inim sink） toa thi，
+0.216	0.345	0.472	la y turong: dio hon khong thanh, duyin bac voi con cai.
+0.271	0.322	0.520	Cung dien trach phi Hoa Kinhap cung tir nir c sao Hoa Ki
+0.212	0.298	0.580	Inim sinh］ toa thi, chi ve dao hoa kim tfen bac, nhug neu cung ti
+0.212	0.278	0.580	nir tur Hda Ki （hoic tu Hoa Loe）， cin than keo vi tinh cam dao hoa
+0.212	0.253	0.204	mi khuynh gia bai sin.
+0.279	0.163	0.509	Cung tat ach phi Hoa Ki nhap cung phu miu c sao Hda Ki
+0.219	0.143	0.558	mam sinh］ toa thi, chi ve c cha me che cho, than thg cuong trang.
+0.216	0.095	0.030	320
+0.494	0.098	0.297	TRUNG CHAII TUVI DAUSO -TC HOA PHAI

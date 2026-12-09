@@ -1,0 +1,33 @@
+0.308	0.918	0.387	nhan lai co kha ning xay ra vin de, cim gibc ding tife "da timg oo
+0.305	0.897	0.372	khien ngubi co kat caiu sao dang nay chin ngin chuyin hon rhan！
+0.349	0.852	0.149	Cung quan Joc co Hoa KE
+0.346	0.833	0.351	VE ci tinh, mot khi bi da kich, di sinh ra mic cam trd ngai va
+0.305	0.811	0.390	bat lurc, kh6 mo long ra, trir phi tim dupc cing vifc cuc ki 6n dinh，
+0.308	0.788	0.387	sau khi khong co gi phai lo Lang mdi theo dudi tinh yeu. Day co thel
+0.308	0.768	0.387	la mot trong nhimg nguyin rhin tao thinh tinh trang chim kat hon.
+0.305	0.746	0.390	Tir tinh yiu burbe din canth cira hon nhdin, thuing hay 8ip trd Iuc
+0.305	0.724	0.392	khien cho hon sur kho durpc thujn loi togi g. day cing La mot nguyin
+0.305	0.704	0.164	nhin anh hubng dein hon su.
+0.346	0.658	0.151	Cung phu the c6 Loe T6n：
+0.349	0.636	0.346	Thuing c6 the xdy ra tinh trang ding tikc lh duyin vin hin
+0.305	0.613	0.392	nhin di ngang qua cira mi khing vio. Kinh Duong va Da La giap
+0.308	0.593	0.390	cung tic lh hinh thinh mft cinh cira, nguoi ben ngodi rat kh6 tim
+0.308	0.567	0.390	durgc doi tuong de vao canh cira hep cia hoe nihain, con ngwot ben
+0.305	0.549	0.282	trong mudin trdin ra ngoai cing kh6 tim dugc cirel
+0.346	0.505	0.208	Cung phu the co Lec TOn va tir hoa：
+0.349	0.481	0.346	Cinh cia hep cia hin nhin vin da kh6 tim, ma trin cinh
+0.305	0.460	0.392	cina cin dit them difu kifn, ngubri c6 15 hop sao niy thuring se bi bat
+0.305	0.436	0.218	budc phai dimg nhin hon su treo d da
+0.349	0.391	0.238	Kinh Duong va Da La giap cung Phu the
+0.346	0.370	0.349	Tic la Kinh Duong va Dh La chis ra o cung huynh ae vi
+0.305	0.348	0.390	cung tir nii, tat nhitn trong cung phu the se co Lie Ton. Liic nay di
+0.305	0.327	0.390	cung menh hay cung phu the thiy cic sao dho hoa, thi do cing chi l
+0.305	0.303	0.390	menh tao co nhieu co hoi quen bitt nguoi khic gibi; nhung rat kho
+0.305	0.283	0.390	co nguoi lam cho menh t20 cim thay rung ding. Vi Loc Ton la sao
+0.305	0.261	0.390	bso thi, tinh tinh ciu ne. khing thoai mai, qua u thurc dung nhumg
+0.305	0.237	0.390	khong biet quy En biea, lic no xust hifn o cung phu the, se Lam cho
+0.305	0.217	0.390	menh tao qus u thin trong, lic chon doi tugng Quong nhitn se Pat
+0.305	0.195	0.390	cin thin. Loc Ton la sao co tim li phong ve rat cao, rat biet bin thin
+0.305	0.172	0.390	musn Jam gi: do bi Kinh Duong va Di La gikp cung kiem che, vo
+0.305	0.152	0.390	hini trung minh tao se rat chi y su dinh gis cia ban be thin thich
+0.669	0.101	0.021	771

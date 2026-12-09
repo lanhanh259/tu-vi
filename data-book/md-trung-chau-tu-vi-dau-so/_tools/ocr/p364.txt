@@ -1,0 +1,27 @@
+0.113	0.934	0.347	sản chung mà xày ra kiện tụng.
+0.190	0.889	0.146	(4) Vũ Khúc
+0.193	0.868	0.659	Vũ Khúc nên thủ cung điền trạch, vì trong các tinh huồng
+0.112	0.843	0.674	thông thường có thể xem là điểm tăng thêm nhà cửa đất đai.
+0.195	0.821	0.663	Vũ Khúc rất ưa có Hòa Tinh đồng độ hoặc hội chiếu, chủ vệ
+0.111	0.795	0.686	làm tăng địa sản; trường hợp có Linh Tinh hội chiếu là kế đó.
+0.195	0.771	0.663	Vũ Khúc rất ngại Hóa Kị, chủ về vì địa sản mà sinh ra phá tân
+0.113	0.747	0.745	hao tài; hoặc vì kinh doanh nhà cửa đất đai mà xảy ra tình hình xoay
+0.113	0.723	0.748	chuyên tiền bạc khó khăn; cũng chủ về cuộc đời mệnh tạo phăn
+0.113	0.698	0.203	nhiều là ở nhà cũ.
+0.193	0.674	0.669	Nói về vận gia trạch, Vũ Khúc Hóa Kị mà gặp Kinh Dương,
+0.113	0.650	0.752	Đà La thì chủ về thay đổi nhà cửa, mà nhà cũ hơn nhà mới. Nếu Vũ
+0.113	0.626	0.754	Khúc Hóa Kị mà gặp Địa Không, Địa Kiếp, Đại Hao, lại có Phá Quản
+0.113	0.600	0.548	hội chiếu, thì chủ về có nguy cơ gia sản phá tán.
+0.195	0.576	0.671	Vũ Khúc và Thiên Phủ đống độ, chủ về hiện đã có nhà cửa
+0.113	0.552	0.647	hoặc đất đai của ông bà cha mẹ, còn có thể tự mua thêm.
+0.191	0.528	0.678	"Vũ Khúc, Tham Lang" đồng độ, chủ về sau trung niên tăng
+0.113	0.502	0.756	thêm địa sản; gặp Hóa Kị, có nhà cửa phạm pháp; nếu hội đào hoa,
+0.113	0.480	0.758	nhà ở hào nhoáng nhưng không có thực chất, tức bề ngoài trông có
+0.115	0.452	0.756	về mĩ quan, nhưng bên trong ngầm hư hoại. Cung điển trạch của lưu
+0.113	0.431	0.758	niên gặp tinh hệ này, chủ về nên cần thận khi mua thêm nhà cửa đãt
+0.190	0.379	0.685	"Vũ Khúc, Phá Quân" đồng độ, chủ về phá sạch địa sản, củng
+0.110	0.362	0.265	chủ về dời về ở nhà cũ.
+0.190	0.331	0.687	"Vũ Khúc, Thất Sát" đồng độ, chủ về làm tiêu tán đất đai nha
+0.113	0.310	0.760	cửa của ông bà cha mẹ trước, rồi về sau đến văn niên mới tự mua
+0.112	0.267	0.251	KHẢM THIÊN GIÁM BÌ CẤP
+0.848	0.249	0.027	367

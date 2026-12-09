@@ -1,0 +1,39 @@
+0.216	0.920	0.569	Kị nhập vào cùng một cung, thành "Lộc Kị chiến khăc", nhưng ý
+0.216	0.898	0.569	tượng này là mệnh tạo yêu người phối ngẫu, tiên kiếm được mệnh
+0.216	0.878	0.569	tạo đều giao hết cho người phối ngẫu. Nói một cách khác, vì mệnh
+0.216	0.855	0.569	tạo yêu năng (chàng) là mệnh tạo "mắc nợ" nàng (chàng), đây thuộc
+0.216	0.833	0.572	về trường hợp bản thân mệnh tạo cam tâm tình nguyện; vả lại, vì
+0.216	0.810	0.569	cung bị xung là cung quan lộc, nên chi là, người phối ngẫu không có
+0.216	0.788	0.569	trợ lực cho mệnh tạo về sự nghiệp mà thôi, chó không phải loại "Lộc
+0.216	0.767	0.230	Kị chiến khắc" gây tốn thất.
+0.275	0.745	0.071	Vi dụ B:
+0.219	0.705	0.056	PHU THẺ
+0.331	0.705	0.097	THUYNH DE
+0.468	0.705	0.074	NOO MENH
+0.610	0.705	0.093	MŨI PHỤ MẦU
+0.743	0.703	0.033	THAN
+0.212	0.637	0.048	(TỪ NỮ
+0.316	0.635	0.037	THiN
+0.643	0.635	0.071	PHÓC ĐỨC
+0.751	0.637	0.030	DẦU
+0.212	0.568	0.071	TÀI BẠCH
+0.643	0.568	0.138	ĐIÊN TRẠCH TUAT
+0.219	0.498	0.059	TẬT ACH
+0.323	0.502	0.097	DÂN PHỤ MÁU
+0.457	0.500	0.093	TUL NÒ ĐỌC
+0.606	0.502	0.108	T1 QUAN LOC
+0.480	0.427	0.041	H.9
+0.275	0.383	0.509	Cung mệnh phí Hóa Lộc nhập cung tài bạch, là chủ về mệnh
+0.216	0.363	0.569	tạo kiếm tiên dễ được như ý muốn; nhưng cung nô bộc phi Hóa Kị
+0.216	0.340	0.572	nhập cung tài bạch, thì chủ về bạn bè làm hao tài của mệnh tạo (vi
+0.216	0.318	0.428	cung tài bạch là cung vị điên trạch của cung nô bộc).
+0.271	0.297	0.509	Cung mệnh, cung tài bạch và cung quan lộc là cung tam hợp.
+0.216	0.273	0.569	cung mệnh phi Hóa Lộc nhập cung tài bạch, là cung tam hợp phi hóa
+0.216	0.252	0.569	nhập cung tam hợp, cung tam hợp thuộc về "động", là ý tượng: tuy
+0.216	0.228	0.572	mệnh tạo rất biết kiếm tiên, nhưng kiếm được tiền hay không, còn
+0.216	0.207	0.572	chưa định. Cung nô bộc là "tha cung" lại phi Hóa Kị nhập cung tài
+0.216	0.185	0.565	bạch, cho nên trường hợp này cũng là hai cung khác nhau phi hóa.
+0.216	0.162	0.569	một cung phi Hóa Lộc, một cung phi Hóa Kị nhập vào cùng một
+0.216	0.142	0.572	cung, thành "Lộc Kị chiến khắc"; Lộc là "nhân", còn Kị là "quá".
+0.216	0.097	0.030	106
+0.491	0.102	0.294	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỬ HÓA PHẢI

@@ -1,0 +1,35 @@
+0.310	0.919	0.382	muon. Bo qua chuyin ci duyin vGi ton gibo khoan n6i t6i, logi 65
+0.308	0.897	0.385	hop nay thuong thuong rat ken chon "mnot nira kia"， hay do du, doi
+0.308	0.874	0.387	voi tinh cim di nim khing duoc ma bubng cing khong xong khong
+0.308	0.855	0.387	thich hop mna bo thi khong dinh, thich hop thi lai khong quyet dinh
+0.308	0.833	0.387	durt khoit, cusi cing khong cin cich nio khic, phai di cho thoi gian
+0.308	0.811	0.372	chon mot cach ngiu nhien, duong nhien cing rat kh6 ket hon s6m.
+0.349	0.768	0.316	Cung phu the holc cung thien di bi "Hinh ki giip in：
+0.349	0.747	0.344	Cung phu the lh cung vi chi vf hon nhin, con cung thitn di
+0.308	0.726	0.385	Ia cung vi chi vf duyin hbn nhlny tnubng hop mgt trong hai cung bi
+0.308	0.704	0.387	Thien Luong va H6a Ki giip cung. menh tao se c6 khuynh hubng
+0.308	0.680	0.385	khing mudn ket hin, holc vin khdng tim dupc d5i tugng thich hop
+0.308	0.660	0.387	dE ket hon; chuytn tinh cim hon nhln khd gian nan, di thinh thoing
+0.308	0.636	0.385	ngau nhien I6e len tia hi vong, nhung roi clng tht lim ngay. c6 diu
+0.308	0.614	0.385	khong co dubi. Do do, di co tu nguyin hay khong, ket qud phin
+0.308	0.594	0.151	nhieu vin la ket hon mufn
+0.349	0.571	0.346	Thien Tubng Ia "in tinh”， Nic niy Thien Luong goi la "hinh
+0.308	0.547	0.387	tinh" H6a Ki o cung ti nie va Thien Luong o cung huynh oe gihp
+0.315	0.525	0.372	hien Tuing o cung phu the, goi lh "Hinh ki gidp in'. Trong tinl
+0.315	0.503	0.372	rang nay, khong phai la khong co auyen vos nguos khac giot, nhumg
+0.308	0.483	0.385	de bi cin tro, ngin cin, thi phi khong ngimg, diih nbi thod co thani
+0.308	0.460	0.197	thin di quh tusi thich hop ket hinl
+0.349	0.414	0.144	Cung phu the co H6a Ki：
+0.349	0.392	0.346	Day la cich auc ket hon mufn rat ph6 bitin, ngubi co menh
+0.308	0.372	0.387	caich nay thuing thuing con duing tinh cim rat kh6 di, co le khong
+0.308	0.348	0.385	thieu dbi tuong yeu duong nhung ludn la ket cuc chia tay. Ngodi ra，
+0.308	0.327	0.387	vi cung phu the la "tha cung'， Hda Kj 0 "tha cung" thuong thuong
+0.308	0.306	0.385	chi vE tinh cich cia mbt nia kis" c6 viin dE. Do d6, quen nhau s6m
+0.308	0.285	0.387	thi chia tay somn, vin khong bing nhin nhieu, nghe nhieu, cain thjn
+0.308	0.264	0.387	chon cho minih “mgt nia kia" thit thich hop. Bol vi musin ket hon
+0.308	0.241	0.369	som vin khong phai chuyin de dang voi ngwbi co minh chch nay.
+0.349	0.199	0.144	Cung thien di co Hoa Kj：
+0.349	0.177	0.346	Van tinh yeu thi cin c6 the, nhung vin hon nhan lai khong
+0.308	0.155	0.387	dupc cat turing. Nam nir sau khi quan he dio hoa than mjt, vin hon
+0.308	0.109	0.023	770
+0.495	0.113	0.197	TRLNG CHAD TU NIDAU SO-TU HOA PHAI

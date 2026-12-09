@@ -1,0 +1,38 @@
+0.133	0.938	0.723	roi trudc; nhumg lam cong viec nghien ctru hoc thuat hoac sang tac
+0.133	0.914	0.721	van nghe thi khong sao. Boi vi nhimg cong viec nay phai hao ton
+0.133	0.892	0.721	tinh than truoc roi moi co durac danh loi, tinh chat su nghiep phu
+0.133	0.871	0.271	hop tinh chat cia cac sao.
+0.209	0.847	0.647	Thai Duong a hai cung Mao hoac Dau rat ua Hoa QuyEn, co
+0.131	0.826	0.723	the lam tang quyen uy; neu hoi hop voi cac sao Thien Khoi, Thien
+0.133	0.803	0.723	Viet, An Quang, Thien Quy, Tam Thai, Bat Toa, thi nen suy tinh vifc
+0.133	0.781	0.721	theo nganh chinh tri, hoac lam nhan vien quan li cao cap cia cong ti
+0.131	0.759	0.047	Ion.
+0.209	0.735	0.645	Thai Duong cua cung Mao khong so Hoa Ki, day gpi la "bien
+0.133	0.713	0.721	canh"；nhung Hoa Ki d cung Dau thi rat la khong nen, neu lai gip
+0.133	0.690	0.721	cac sao sat, hinh thi chu ve co tai hoa lao nguc; chi co truong hgp
+0.133	0.669	0.616	Thien Luong dong cung moi co the "phing hung hda cat".
+0.209	0.646	0.647	Nir menh "Thai Duong, Thien Luong" d cung Mao, chi vE co
+0.131	0.625	0.723	song gio, trac tro trudc hon nhan. Con nir menh "Thai Duong, Thien
+0.133	0.601	0.721	Lurong" d cung Dau thi gip nhieu tinh huoing boi roi kh6 xir, co song
+0.131	0.580	0.481	gio, trac trd sau hon nhan; nen ket hon muon.
+0.211	0.556	0.643	Cung menh cua dai han hoic luru nien gip "Thai Duong，
+0.131	0.533	0.156	Thien Luong”
+0.279	0.533	0.577	neu gip sao van, trong nien han loi ve tham gia thi
+0.131	0.512	0.725	ci, thi tuyen, hoac dE thang loi trong canh tranh su nghifp. Neu co
+0.131	0.489	0.723	cac sao phu ta cung chieu, chi ve hoan l6 thenh thang. O cung menh
+0.131	0.466	0.725	cua luru nien, du Thai Duong Hoa Quyin hay Hba Khoa, nam do at
+0.131	0.443	0.725	cing se co tien bo hay phat mot cach dot ngot. Neu co Hoa Tinh，
+0.133	0.421	0.721	Linh Tinh, Kinh Duong, Da La va sao ki cing chieu, thi bi tieu nhan
+0.131	0.399	0.723	xam hai, bi rac roi bat ngo, hoic pha tai; sau trung nien can chui y
+0.131	0.376	0.107	huyet ap.
+0.205	0.331	0.520	- Thai Durong doc tpa d hai cung Thin hoac Tuat
+0.209	0.309	0.643	Thai Duong an menh d cung Thin,dbi cung la Thai Am, ca
+0.131	0.287	0.721	hai sao deu nhap cung vugng, la cach cuc "Nhat Nguyet tinh minh"
+0.133	0.264	0.717	dien hinh. Nhung neu d cung Tuat, thi Thai Am va Thai Durong deu
+0.131	0.242	0.655	d cung ham, lai la cach cuc "Nhat Nguyet phan bdi" dien hinh.
+0.207	0.220	0.643	"Nhat Nguyet tinh minh" thong thurong chi vE tuoi tre dac
+0.131	0.197	0.719	chi, la nguoi chinh truc, hon nira con timg trai, xir tri nhanh,thdo
+0.131	0.175	0.719	vat; neu gip cac sao phu ta Hoa L6c, Hoa Quyen, Hba Khoa, cang
+0.131	0.152	0.717	chi ve quy hien. Nhumg neu cat tinh va sat tinh cing chieu, thi nen
+0.131	0.108	0.232	KHAM THIEN GIAM BI CAP
+0.803	0.105	0.039	15

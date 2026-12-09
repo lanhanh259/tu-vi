@@ -1,0 +1,33 @@
+0.308	0.919	0.292	giing nhu cha gap con tre, chi cin cich "diu hing".
+0.349	0.877	0.154	Cung menh la Liem Trink
+0.349	0.855	0.344	Liem Trinh la sao co duc vong rit manh, c5 chip, khong xem
+0.308	0.832	0.385	trong Ii tinih cho lam, nthung rat xemn trong tinh cai, co dieu, phan
+0.308	0.815	0.385	nhieu tinh cam cia ho dEu chin gifu 6 chd thim siu nhat trong nai
+0.308	0.791	0.385	taim, chi khi nbo tich liy duoc mit mic d6 nhat dinh moi bao phat.
+0.308	0.771	0.385	Liem Trinh thude hoa, chuyin khkc chE That Sht va Vi Khie thube
+0.308	0.747	0.385	kim. Va.Khic lh mbt nguti dang yfu mi vin noi lf le, gip Lem
+0.308	0.726	0.387	Trinh thi cang giding nhu moe ti thi gip phail ngubt chang biet ef l|
+0.308	0.705	0.387	thuyet gi. di ban nsi diy lile, nhumg khong d& chiu thi vin lh khong
+0.308	0.682	0.385	de chiu; cin That Sit gip Litm Trinh, lh ngubi hoang tuing diiu vdi
+0.313	0.658	0.377	ngwoi hoang tubng co difa， "dso thuong' ngoli sang thi khong
+0.313	0.638	0.374	ing “am khf trong bong si, Thit Sit lh ngubi thing thin, sif
+0.308	0.616	0.385	Liem Trinh la nguroi khong theo li le, lai ua gio am muu thi chi con
+0.308	0.596	0.156	cich treo c tring diiu hing
+0.349	0.554	0.344	Can cung mtnh cia ngubi fy phi H6a Los, H6a Quyfn, H6a
+0.308	0.532	0.377	Khoa nhip cung phic dic cung thien di vi cung phu the cia ban：
+0.346	0.510	0.346	Nguoi iy rit hap din bon, hai ngabi soing voi nhau rat vuil
+0.310	0.488	0.382	ve, doi voi vin the cia ban cing co thc dung Dam tanig them hifu
+0.308	0.465	0.385	ning Nhumg, nfu phi nhip Hos Ki thi sau khi song chung, tinh
+0.308	0.443	0.385	hinh hai ngubi tro chuyin voi nhau khong durpc tt, sding vGi nhau
+0.308	0.421	0.244	liu ngiy se thuing xay ra tranh cai, balt hoa.
+0.349	0.380	0.177	Hai ngudi co chung mfnh bim：
+0.349	0.359	0.344	Gih thiet menh bin cia hai ngubi deu la "Thien Ding, Thal
+0.308	0.337	0.385	Am" thi minh & cung Ti, nhua viy hai ngubi se rat de dthn voi nhau，
+0.308	0.313	0.385	theo nguyin li "vat di wogi twr （vat tu tap theo loai）， thjm chi moi gip
+0.308	0.291	0.385	ma nhur quen nhau di Liu rol. Co dieu, chura chkc se lam ting them
+0.308	0.269	0.387	vin tot, ma la t6k hay xiiu dEu se tu tang them, nhung di sao, co
+0.308	0.247	0.241	nguoi yeu hifu durgc loi minh n6i la vui roi
+0.349	0.205	0.344	Neu can cung menh cia ban phi h6a, mit trong tam h6a
+0.308	0.182	0.292	Loc, Quyin, Khoa nhip cung thien di cia ngudi iy：
+0.346	0.160	0.346	Ngoai trir cung phie dirc, cung thiln di cing la mot vi tri
+0.492	0.116	0.200	TRLING CHAU TU N!BAU SO-TU HOA PHA！

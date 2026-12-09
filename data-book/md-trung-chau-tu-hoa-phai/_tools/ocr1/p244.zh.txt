@@ -1,0 +1,35 @@
+0.216	0.920	0.572	quanh, moi truing ma menh tao tiep xiic hing ngAy, cho nen cing co
+0.216	0.897	0.569	the xem la moi truong lam viec cua minh tao; tnurong hop co Hoa Ki，
+0.216	0.877	0.572	co the thay hoin canh mbi truong lam vifc cia mfnh tao khong duoc
+0.216	0.853	0.572	Ii tuong, neu khong phai la tai chinh co van de, ma la tuong r6i logn，
+0.216	0.830	0.498	che do nhan sur knong ro ret, holc ong chu ngam gio quy ke.
+0.275	0.810	0.513	（11） Vi cung dien trach la d6i cung cia cung tir nir, lujn d
+0.216	0.787	0.572	tang tham sau, tuyEn "tir dien" co tinh chat dao hoa huing lec：
+0.216	0.763	0.572	eruing hup cung ditn trach co Hoa Ki, khong phai la khong o dio
+0.216	0.742	0.569	hoa, ma mot khi xiy ra quan he dao hoa thi se day dua khong dit，
+0.216	0.720	0.569	quan he dao hoa thuing thuong se lien quan voi ngubi di ket hon，
+0.216	0.698	0.572	c6 co hoi rat Ion trd thinh nam nir vai chinh trong vo bi kjch tinh tayy
+0.216	0.678	0.030	ba.
+0.271	0.632	0.513	Cic y tugng co ban cia trring hop cung diln trach co H6a
+0.216	0.610	0.569	Ki nhur di thuat o tren, nftu cung ditn trach tu Hoe Khow, hotic co
+0.216	0.588	0.569	Hoa Khoa ［nim sinhl dong cung, thl tinh hudng se khke di. Vi'du
+0.216	0.567	0.569	nhu Hoa Loc ［nim sinh］ o "tha cung"， cung dfen trach c6 Hoa Ki
+0.216	0.545	0.569	Inim sinhl lai tu H6a Khoa, hose Hoa Khoa va Hoa Ki ding cung.
+0.216	0.522	0.569	thuing thuing menh tqo sf bi bat Joi vi tal chinh, hay blt Joi ve tinh
+0.216	0.498	0.569	trang cur tri, co thf sau khi menh tqo doi mjt voi vfn de, oe gidm nhe
+0.216	0.478	0.572	va cali thien tinh hinh （vi du nbvur sau khi pha sdn co thf muon the
+0.216	0.453	0.572	cia nguti khac de tro minh）. Lufn benh tat Ih cha vi sau khi tral
+0.216	0.432	0.569	qua khd sd se khoi binh, nhung doi voi vin de tinh cdm thi lei c6 xu
+0.216	0.408	0.569	hudng phirc tap hoa. Trong truing hop H6a Loe （nam sinh） 6 "ngi
+0.216	0.387	0.572	cung"， ti hoa biy b6 nhu da thuat o tren, tinh huGng （mg nghiem
+0.216	0.365	0.572	trong thuc t lai khdc xa. Vi vay lic lusn dodn cin phai xem xet
+0.216	0.342	0.569	menh bin mot cach toin dien. Su bitin hoa'ctia cung vi y nghia noi
+0.212	0.320	0.572	ham cua ching o tang tham siu, dung la co quan he mat thiet voi
+0.216	0.300	0.063	Dich Ii.
+0.271	0.255	0.375	4.5.11. H6a Ki ［nim sinb］ i cung phiic dirc
+0.275	0.210	0.506	Ve huyin nghis, cung quan Ifc chi vie lanh vrc trl thdic tinh
+0.216	0.190	0.565	thian, con cung phic dic chi ve Lanh vuc tri thic tinh thin & tang
+0.216	0.168	0.569	can hon. Tri thirc tinh thin o tang can hon se ting them tinh thuc
+0.216	0.145	0.572	dung: cho nen co the mang nhimg tri thic nay van dung d moi
+0.216	0.102	0.152	KHAM THIEN BINGH！
+0.747	0.093	0.033	245

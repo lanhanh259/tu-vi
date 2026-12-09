@@ -1,0 +1,35 @@
+0.226	0.939	0.132	Nguyên văn:
+0.226	0.919	0.240	ALiE FIR, ILX1A T # A
+0.223	0.899	0.435	Hao ngộ Tham Lang, trình dâm tình tu tinh để
+0.224	0.875	0.119	Dịch nghĩa:
+0.223	0.857	0.529	Hao gặp Tham Lang, thì dâm tình sâu tới đáy giếng.
+0.222	0.831	0.095	Chủ giải:
+0.219	0.815	0.627	"Hao" là chi Phá Quân. Nếu Phá Quân hội hợp với Tham
+0.148	0.790	0.409	Lang, cô nhân cho rằng chủ về dâm bôn.
+0.219	0.746	0.134	Nguyên văn:
+0.224	0.727	0.286	*wH-*4.*****t.
+0.220	0.706	0.511	Văn Khúc ảm hợp Liêm Trình, vi tham vọng chi tào lại.
+0.218	0.682	0.123	Dịch nghĩa:
+0.217	0.662	0.633	Văn Khúc mà ám hợp với Liêm Trinh, là tham vọng của viên
+0.144	0.639	0.078	thư lại.
+0.218	0.616	0.099	Chú giải:
+0.217	0.596	0.633	Liêm Trinh và Văn Khúc đồng cung, cổ nhân cho là viên thư
+0.142	0.572	0.160	lại ở công môn.
+0.218	0.529	0.138	Nguyên văn:
+0.220	0.508	0.242	**•,*****L.
+0.218	0.485	0.386	Thân mệnh ti số, thực gian đạo chi kĩ nhi.
+0.218	0.463	0.123	Dịch nghĩa:
+0.218	0.441	0.620	Hai cung thân và mệnh quản số mệnh, đúng là kĩ nữ gian tà.
+0.218	0.420	0.099	Chú giải:
+0.218	0.398	0.407	Không rõ nghĩa, nghi phú văn mất chữ.
+0.215	0.353	0.140	Nguyên văn:
+0.220	0.332	0.392	*M#.XA#*.MAM1,2&41
+0.216	0.308	0.634	Từ Vi phì măn, Thiên Phủ tinh thần, Lộc Tôn lộc chủ, dã ứng hậu
+0.140	0.287	0.064	trọng.
+0.215	0.265	0.124	Dịch nghĩa:
+0.214	0.242	0.637	Từ Vi mập mẹp, đấy đặn, Thiên Phủ thần tinh, Lộc Tổn chú
+0.140	0.221	0.296	vế lộc, cũng ứng vững vàng.
+0.213	0.199	0.103	Chú giải:
+0.216	0.178	0.388	Xin xem lại chú giải ở các đoạn trước.
+0.136	0.129	0.045	110
+0.472	0.133	0.380	TRUNG CHÂU TỪ VI BÂU SỐ - TAM HỢP PHẢI

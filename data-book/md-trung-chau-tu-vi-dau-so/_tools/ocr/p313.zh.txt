@@ -1,0 +1,37 @@
+0.138	0.936	0.715	vien. phi cong...）， khong o co dinh mot noi nao, cung Phai lay cung
+0.137	0.915	0.393	thien di lam cung menh de luan doan.
+0.211	0.871	0.097	（1） Tir Vi
+0.211	0.848	0.639	Tir Vi thi cung thien di. chu ve xuat ngoai dugc nguoi ta
+0.137	0.825	0.115	kinh trong
+0.211	0.804	0.641	Neu lai co Ta Phu, Hiru Bat hoi chieu, chu ve xuat ngoai co
+0.136	0.781	0.649	nguoi tro lurc, cung chu ve giao du rong. hoic co nhieu ban tot.
+0.211	0.759	0.641	Neu gap Thien Khoi, Thien Viet hoac Hoa Loc, Hoa Quyen，
+0.138	0.738	0.715	Hoa Khoa, thi chu ve co quy nhan tro luc nen dugc loi ich. Neu cac
+0.136	0.715	0.717	sao cua cung menh khong cat turong, thi nen suy tinh den viec roi
+0.136	0.693	0.306	khbi noi sinh ra de phat trien.
+0.209	0.671	0.641	Tir Vi hoi chieu Loc Ton, Hoa Loc, Thien Ma, chi ve di xa
+0.136	0.648	0.717	durgc tien bac, cing nen xuat ngoai. Nhumg neu dong thoi cd sat tinh，
+0.136	0.626	0.715	Dia Khong, Dia Kiep hoi chieu thi chi ve xuat ngoai tuy duoc tien
+0.136	0.603	0.520	bac nhumng lai co canh tranh va giao du voi ke xau.
+0.211	0.581	0.641	Neu Tir Vi va Loc Tin dong do, chi ve xuat ngoai co the phat
+0.136	0.559	0.704	tai nhung de bi nguoi ta chen ep, bai xich; nen tranh qua l6 tai nang.
+0.211	0.536	0.641	Kinh Duong, Da La hoi chieu voi Ti Vi, chu ve it duyen voi
+0.136	0.514	0.717	nguoi, quan he giao te kem, cing chu ve tam tinh khong yen. Tir Vi
+0.136	0.491	0.715	co Hba Tinh, Linh Tinh, Dia Khong. Dia Kiep, Dai Hao, Thien Hinh
+0.136	0.469	0.715	hoi chieu, thi o ben ngoai gap nhieu dieu tieng thi phi; sat tinh ning
+0.133	0.447	0.314	lai chi vE pham phap, pha tai.
+0.207	0.425	0.643	"Ti Vi, Thien Phi" dong d6, xuat ngoai dugc nguoi ta ton
+0.136	0.403	0.717	trong hoic de bat. Roi que huong kinh doanh hoac lam viec, co the
+0.135	0.381	0.715	dac lpi, con dugc nang cao dia vi xa hoi. Tir Vi gap Loc Ton, Thien
+0.136	0.358	0.489	Ma, Hoa Loc, chu ve xuat ngoai tai khi doi dao.
+0.207	0.336	0.645	"Tir Vi, Pha Quan' ding do, xuat ngoai dugc ngudi giup do，
+0.138	0.315	0.559	nhumg dong thoi at cing se co tieu nhan d6 ki, thi phi.
+0.209	0.292	0.643	“Ti Vi, Thien Tuong" d6ng d6, co sat tinh thi thanh bai mai
+0.138	0.269	0.713	thir mot nira, vira dugc nguoi tro luc ma cing bi nguoi pha; neu
+0.138	0.247	0.715	khong co sat tinh hoi chieu thi d ben ngoai se dugc nhu nguyen，
+0.138	0.225	0.290	cing chi vE co the phat dat.
+0.209	0.203	0.641	"Ti Vi, Tham Lang" dong do, khing co sat tinh hoi chieu, di
+0.138	0.181	0.713	xa thuriong dugc ngudi ta hoan nghenh, ton trong, va giao t thi tac
+0.140	0.158	0.713	vui ve. Co sat tinh, chi ve phai lao tam lao luc moi thanh su nghiep；
+0.138	0.113	0.039	316
+0.472	0.116	0.378	TRUNG CHAL' TI VI BAU SO -TAM HOP PHAI

@@ -1,0 +1,33 @@
+0.275	0.920	0.513	（4） Titp theo y （2） va （3）， vi vay lic menh tao giao du vGi
+0.212	0.898	0.576	ngubi khbic rit di cam thay ty ti trube, sau d6 lap tic bi tac dung
+0.212	0.877	0.576	"thu vio" cia H6a Ki bire bach khien ho phai thay doi trang thai tam
+0.212	0.853	0.576	li de ganh vic trong trach （minh tao la nguoi co nang luc dam
+0.216	0.832	0.572	duong, ganh vac）， cho nen se dE tir mjc cam tu ti bitn thanh tv phu.
+0.216	0.810	0.413	thuong thay ho co trang thai tam li luong cuc hoa.
+0.275	0.787	0.513	（5） Nguo co Hoa Ki o cung menh tao cho ngwoi ta cam ghac
+0.216	0.767	0.572	ho la nguoi qua do can than va bao thi. Thong thurimg menh tgo se
+0.216	0.743	0.572	khong chi dong giao du voi ai, trir phi ho la ngubi rat dugc tin
+0.212	0.722	0.580	nhiem, neu khong it thay qua lai voi nhau, nhung mot khi dugc
+0.216	0.702	0.572	menh tqo tin nhiem, liet vio danh sach "ban ber, co the noi la rat
+0.216	0.680	0.097	vinh hanh.
+0.275	0.657	0.509	（6） Tip theo tren, boi v H6a Ki co y tuong "ganh vac”， "Tau
+0.219	0.637	0.565	dai"，do do menh too la mau ngubi c6 duyen siu ning va lsu dai voi
+0.216	0.612	0.572	ban be, cling Ia mau ngubi "ganh vhc mot cich bi trang"， cho nen tha
+0.216	0.590	0.572	chiu toi hei cho khong chiu chlem Joi the, va it khi laim tdn thurong
+0.216	0.568	0.067	ban be.
+0.279	0.545	0.506	（7） Ngubi co Hoa Ki o cung menh tuy se cam thly ban thin by
+0.219	0.523	0.565	Ap luc ve tam I, nhumg cang gidng nhur ngubi c6 Hoa LAc, Hoa
+0.216	0.502	0.572	Quyin, Hoa Khoa toa thi cung minh, ho khd chi quan （nhumg
+0.271	0.412	0.517	（8） Do Hoa Ki co tinh bifn dong thay doi khd Iom, Iuc tac
+0.219	0.390	0.565	1ong ray xust phat ti cung menh, se khiehn menh tgo trong giai doan
+0.219	0.368	0.565	di hoc se dihn noi khdc d, hode la vi nhu cau cong thc mi di xa, cling
+0.216	0.345	0.572	c khi nang di cur tha huong, d nubc ngoai; nhumg vi dic tinh cia
+0.219	0.323	0.565	H6a Ki la "ganh vac"， "thu vao". do do du lic tre phieu bgt & ben
+0.219	0.303	0.320	ngoii, cuoi cing cang "1s rung vt cor.
+0.271	0.280	0.517	（9） Ngubi c6 Hoa Ki toa thi cung menh con co mot dic diem
+0.219	0.258	0.565	khac, do ban than co tam tinh trim trong "thu vao"， thuong hay co
+0.216	0.235	0.572	cim gic khong an toin, lai mu6n trong mot lic ganh vic rit nhiteu
+0.216	0.212	0.576	chuyin, do d6 thurimng thuimg si birc baich bin thin c6 tai ning trac
+0.216	0.192	0.572	viet, ki vong ban than se dua vao tai nang trac viet nay ma dugc an
+0.216	0.170	0.572	than, nhung cling do c6 tai nang trac viet niay ma Lam ting them co
+0.212	0.147	0.193	hoi"djch dong".di xa.

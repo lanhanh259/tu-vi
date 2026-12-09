@@ -1,0 +1,15 @@
+0.349	0.919	0.349	Cung phu the co Phi Quin, cung minh co Vi Khic, Thien
+0.349	0.874	0.349	Nguii "Va Khdc, Thien Phir thi minh cung phu the co Pha
+0.308	0.854	0.390	Quin, phin nhifu ca tinh cuong cuing, thuc dung, ving ving: hp se
+0.308	0.832	0.390	khong dinh neu khong nim chkc phin thing. Vo （chong） Phi Quin
+0.308	0.810	0.390	ch tinh cing mnenh mi, c6 thc phong rit qui quyet, khong thich bi go
+0.308	0.788	0.390	bo, se tao ap lue cho ngudi "Vi Khiic, Thiin Phi" thi minh, nhung
+0.308	0.766	0.390	irir phi d6ng thbi con co sit tinh tu hft, nfu khdng. co lE nho cung
+0.308	0.744	0.387	phu the toa Lac o Thien La Dis Ving, cho nin dsi vol quan he honl
+0.305	0.722	0.392	nhin, tuy menh tgo khong via g. nhung vin rat kh6 li di （Xem hinh
+0.305	0.702	0.023	15）
+0.674	0.593	0.018	O4U
+0.667	0.527	0.026	TuAT
+0.305	0.455	0.044	F證
+0.659	0.460	0.023	mo
+0.485	0.392	0.031	H. 15

@@ -1,0 +1,157 @@
+0.146	0.933	0.053	TUNG
+0.275	0.933	0.117	K T PHUTHE
+0.425	0.932	0.060	C NGO
+0.489	0.934	0.091	HUYNHDE
+0.608	0.934	0.064	T Min
+0.671	0.934	0.051	MGNH
+0.770	0.933	0.066	N THAN
+0.146	0.921	0.097	Thita Phi hinh
+0.320	0.920	0.105	Thitn,Dbog hdm
+0.497	0.921	0.127	Vo Khic midu （Ldc）
+0.671	0.920	0.111	ThAi Dwoag ahdn
+0.146	0.909	0.039	DaLa
+0.320	0.910	0.090	ThAi Am hdm
+0.497	0.909	0.162	Tham Lang midu （Quydm）
+0.665	0.908	0.095	Cr MBs mits
+0.144	0.896	0.060	Long Tn
+0.320	0.898	0.051	TA Phy
+0.495	0.897	0.078	Kinh Duomg
+0.671	0.898	0.056	Hinu BAl
+0.146	0.885	0.072	Thitn Khdc
+0.320	0.886	0.058	Loe Tbn
+0.497	0.885	0.060	Thitn Hu
+0.671	0.886	0.066	Thitn Vitr
+0.238	0.874	0.066	Quan Phu
+0.320	0.874	0.064	Linh Tinh
+0.497	0.873	0.078	Tudn Khdng
+0.671	0.873	0.053	BAt Toe
+0.238	0.862	0.058	Chi B6i
+0.320	0.862	0.064	Tam Thui
+0.497	0.862	0.058	Dia Kitp
+0.671	0.862	0.060	Thitn Hi
+0.238	0.850	0.066	Quen Phi
+0.320	0.849	0.133	Nguydt Dic BacSi
+0.585	0.850	0.047	LurcSi
+0.669	0.850	0.164	Tift Khang Tharth Lons
+0.320	0.836	0.064	Him Td
+0.409	0.836	0.051	Ham ink
+0.585	0.838	0.074	Nguydi Sur
+0.665	0.837	0.074	Thitn Tni
+0.747	0.838	0.078	Vong Thln
+0.320	0.826	0.057	Dai Hao
+0.404	0.826	0.066	Tilu Hao
+0.585	0.827	0.055	Tul PhA
+0.754	0.825	0.068	Long Dir
+0.320	0.813	0.084	Tuln Khang
+0.674	0.815	0.035	4-13
+0.144	0.802	0.084	Tnudng Sinh
+0.320	0.802	0.070	Mk Dus
+0.400	0.802	0.160	Tl Dlu ouinQumn oi
+0.674	0.802	0.068	LAm Qumn
+0.146	0.783	0.078	TAI BACH
+0.251	0.783	0.064	M.THiN
+0.308	0.781	0.072	Amno
+0.669	0.783	0.078	PHV MAU
+0.782	0.783	0.055	Q. DAU
+0.148	0.771	0.082	Thien Nguytr
+0.236	0.759	0.068	Phuc Bimh
+0.322	0.765	0.089	Kim ticuc
+0.671	0.770	0.113	Thile Tuoag hdm
+0.236	0.747	0.066	Thitn Sil
+0.322	0.750	0.154	Menh chi: Cu Mon
+0.669	0.758	0.080	PhuongCac
+0.671	0.746	0.062	Thitn Tai
+0.236	0.735	0.070	Cutn Sach
+0.322	0.735	0.183	Than chu: Thien Tumg
+0.671	0.735	0.064	Nitn Gitn
+0.669	0.722	0.062	Phi Lem
+0.669	0.710	0.074	Tiet Khons
+0.669	0.698	0.078	Thitn Quan
+0.743	0.698	0.070	Titu Hao
+0.751	0.687	0.078	Tuong Tinh
+0.754	0.674	0.058	Bach H6
+0.146	0.665	0.041	84-93
+0.146	0.652	0.047	Duomg
+0.669	0.652	0.070	od vuomg
+0.146	0.633	0.072	TAT ACH
+0.244	0.633	0.068	D.MAO
+0.669	0.633	0.085	PHUCDUC
+0.766	0.632	0.070	G. TUAT
+0.146	0.621	0.111	Litm Trinh nhan
+0.669	0.620	0.101	Thin Ca midu
+0.146	0.608	0.109	Pbs Qula veemg
+0.671	0.608	0.156	Thltn Luong nnmg （Khow）
+0.146	0.597	0.062	Then Su
+0.671	0.597	0.047	Am Sti
+0.146	0.585	0.072	Thien Ditu
+0.669	0.584	0.066	Gili ThAn
+0.146	0.572	0.072	Dia Khong
+0.669	0.573	0.070	Phong C4o
+0.236	0.560	0.055	Dai Hao
+0.669	0.560	0.066	Thitn Dirc
+0.234	0.549	0.052	Tai Sul
+0.669	0.549	0.053	Qu Ti
+0.752	0.549	0.080	Tuemg Quln
+0.234	0.536	0.070	Tang Min
+0.751	0.537	0.058	Phan An
+0.752	0.525	0.068	Thien Dirc
+0.146	0.514	0.041	74-83
+0.669	0.514	0.041	24- 3
+0.146	0.501	0.035	Thai
+0.669	0.501	0.029	Suy
+0.146	0.482	0.072	THIENDI
+0.255	0.483	0.144	B DAN GIAO HOU
+0.433	0.483	0.148	D SUU SUNGHIEP
+0.624	0.481	0.142	B TI DIEN TRACH
+0.776	0.484	0.060	A. HOI
+0.148	0.470	0.072	Van Xuong
+0.324	0.469	0.062	AnQuang
+0.495	0.470	0.064	C.THAN
+0.669	0.469	0.082	TiYinwms
+0.148	0.458	0.051	Dai Phu
+0.320	0.458	0.091	Thitn Thuong
+0.497	0.459	0.093	Van Khic（Ki，
+0.669	0.460	0.088	Thli Sat binh
+0.148	0.445	0.055	Kitp Sa
+0.320	0.445	0.066	Thien Tho
+0.495	0.445	0.072	Thiln Khai
+0.669	0.446	0.066	Hoa Tinh
+0.146	0.434	0.057	ca Thin
+0.320	0.435	0.057	Hoa Cai
+0.585	0.435	0.060	Phi Litm
+0.661	0.434	0.070	ThienMA
+0.146	0.422	0.074	Hing Loan
+0.320	0.422	0.060	Pha Tosi
+0.583	0.424	0.064	Tue Thln
+0.667	0.422	0.070	Thitn Quy
+0.146	0.409	0.084	Thien Khans
+0.407	0.412	0.055	Hi Than
+0.583	0.411	0.064	Benb Pha
+0.671	0.413	0.068	Thitn Hinh
+0.146	0.398	0.074	ThiEn Phuc
+0.232	0.399	0.068	Btnh Phi
+0.406	0.399	0.056	Hoa Ct
+0.754	0.400	0.057	Thu Thu
+0.145	0.386	0.064	Thien Ve
+0.236	0.387	0.057	Kitp Sar
+0.407	0.387	0.062	Tuk Kitn
+0.754	0.389	0.062	Tut Dech
+0.234	0.375	0.058	Hbi Kh
+0.754	0.376	0.076	DAu Kihdch
+0.146	0.363	0.039	04-73
+0.320	0.364	0.041	54-63
+0.493	0.365	0.041	45-$3
+0.667	0.366	0.039	34-3
+0.146	0.350	0.041	Tuyti
+0.320	0.352	0.029	M6
+0.483	0.350	0.035	Ti
+0.669	0.355	0.033	Btnb
+0.456	0.328	0.072	H.293
+0.215	0.288	0.430	5.4.9. Luan doan cung giao hiru dien hinh
+0.216	0.243	0.068	Tir Hi
+0.216	0.222	0.622	Nghien ciru menh ban cia Tir Hi, Vurong Dinh Chi sau khi
+0.140	0.200	0.698	khdi "thien ban' va "dia ban"， roi so sanh voi su thuce lich sir thi thay
+0.141	0.180	0.695	deu chua phi hop, nhumg ding "nhan ban ctia dia ban" luan doan thi
+0.141	0.157	0.643	thay duing. Hien chi luan cung n6 bac （tic cung giao hinu） cia ba.
+0.141	0.123	0.223	KHAM THIEN GIAMBf CAr
+0.784	0.121	0.045	75

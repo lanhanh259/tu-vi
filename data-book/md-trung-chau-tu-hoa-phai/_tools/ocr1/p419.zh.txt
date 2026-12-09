@@ -1,0 +1,22 @@
+0.275	0.917	0.457	Cung quan loc phi Hoa Quyin nhap cung dien trach：
+0.271	0.895	0.520	Cong vifc hay su nghifp co the dupc dong ho trg Iurc, co the
+0.212	0.873	0.182	phat trien & que nha.
+0.283	0.850	0.498	20 the lam nhing cong vifc lien quan din kinh doanh ba
+0.223	0.829	0.536	ong sin:co tham vong lon, kifim dugc tien se mang ra Lsi dsu tu
+0.271	0.808	0.264	Co the mo tiem lam an tai nha.
+0.275	0.762	0.446	Cung quan loc phi Hoa Quyin nhip cung phic dic.
+0.275	0.740	0.472	Cong vifc hay sur nghifp co co hoi kiem dugc nhitu tien.
+0.271	0.673	0.517	Neu di lam hring luong, Ih nguoi rft co nang Iuc, thang tien
+0.212	0.653	0.067	nhanh.
+0.268	0.630	0.528	Ngubi phoi ngiu rit co ning lyc,gip nhitu canh tranh trong
+0.212	0.607	0.372	cong vifc hay su nghiep.c6 then6m quyin.
+0.208	0.497	0.190	c the lim quan lon.
+0.271	0.480	0.517	SueHghep thanh oru lA nhd an wic chaimn chi, hol t ma lew
+0.216	0.452	0.156	nhieu, kha vst va.
+0.260	0.428	0.342	Lh nguci ua tranh cai vsi ngvi khhc.
+0.271	0.385	0.309	（3） Cung quan 16c phi H6a Khoa：
+0.279	0.338	0.405	Cung quan loc phi Hoa Khoa nhap cung menh：
+0.275	0.318	0.513	Cong vifc hay su nghiep deu binh on thuan loi, de co danl
+0.212	0.205	0.580	sing Iip co nghiep, su nghiep tuy binh 6n, nhung danh tieng I6n
+0.212	0.185	0.361	hon loi ich, co quy mo lam an khong lon.
+0.494	0.118	0.297	TRING CHAt TI VI D.AUSO-TE HOA PIA

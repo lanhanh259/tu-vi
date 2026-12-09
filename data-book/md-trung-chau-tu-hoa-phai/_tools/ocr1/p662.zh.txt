@@ -1,0 +1,37 @@
+0.216	0.918	0.569	Quyen la truc chinh, vi tac dong cia Cu Mon manh hon Thien Dong，
+0.216	0.893	0.572	cho nen ve hinh tuong ban than cing thien ve tinh chat cia Cu Mon
+0.212	0.872	0.576	（duong nhien khong duoe phi dinh su tin tai cia Thien Ding cing
+0.212	0.850	0.576	se lam Cu Mon c6 ca tinh linh hoat, bat dinh tro thanh tram tinh hon，
+0.212	0.827	0.576	binh tam tinh khi hon, co tinh "thu vao" hon）， con co kha nhieu co
+0.212	0.805	0.576	hoi bifu dat bin than. Tic la ho co the mang nhing nghien ciu tam
+0.212	0.782	0.576	dic, nhimg phan tich, chm turong lic quan sat, v.V.. trinh bay hay
+0.212	0.760	0.576	thuc hien mot cich co ke hoach, co he thong: la bieu dat mot cich
+0.216	0.740	0.576	renh rang, co tinh quyien uy: co tai hing bien, biet nam bat co hoi de
+0.212	0.717	0.576	trinh biay nhing thianh qud sau khi da nhan nai nghien cins, ho con
+0.212	0.695	0.576	c nang luc canh tranh. Ngubi thuoe t6 hop niy khong cam chiu co
+0.216	0.675	0.576	don tich mich, ma se bieu hien tinh chait cua Thien Ding la lang man
+0.216	0.652	0.576	va daa gion, boe l6 uu difim cia ban than. Dhy la nguol c dung tim
+0.212	0.632	0.335	nang than phan vi dia vf cia minh Jen.
+0.271	0.585	0.520	Trin chi Ih phain tich so luge, trong nim tinh hu6ng nay, neu
+0.212	0.563	0.580	d cung Sinu vh cung Ti chia ra co Ti Phu va Hinu Bat, nhu vay se co
+0.212	0.542	0.580	mot tnring hop nho boi canh gia the ma co nhitu co hoi nang cao
+0.216	0.518	0.576	dio vi xh hoi. Nhimg nguii nay d tren cao nhurng thai do khiem t6n
+0.216	0.497	0.576	vi trim mac, hanh su ciin trong v.v.. loi khong gidng nhau. Gis
+0.212	0.475	0.580	thiet nam truing hop nay co Kinh Duong dong cung, them Hoa
+0.216	0.453	0.576	Tinh, Linh Tinh vi Thien Hinh; neu Ja nir menh thi se cd khuynh
+0.212	0.430	0.576	hubng nam tinh hoa. Boi vi co them bit ct mot phu tinh, cat tinh，
+0.212	0.408	0.580	hay hung tinh nio thi nim truring hop ki tren diu phai dieu chirh
+0.216	0.387	0.130	cich luin giai.
+0.491	0.367	0.022	*
+0.271	0.333	0.520	Toan the gidi khong the chi c6 14 loai nguoi, ma co hang van
+0.216	0.312	0.576	van ch tinh, tinh khi khac nhau；： ve vin thd, nguoi co cing chinh tinh
+0.212	0.290	0.576	toa thi cung menh, menh van cia ho se vi anh huong cia cac phu
+0.212	0.268	0.576	tinh, hung tinh va ti hoa ma khac nhau rat nhitu. Huong ho co rat
+0.216	0.247	0.576	nhieu truing hop cung menh co t6 hop hai chinh tinh, cho nen lic
+0.212	0.222	0.576	Iuan menh, chinh tinh li cin cir quan trong, nhung khong dugc lsy
+0.216	0.202	0.576	ching de giai doan mot cach khong co gibi han. Ti hba vi cac cung
+0.216	0.178	0.576	co cic sao phan b6 deu la nhimg then ch6t quan trong lim cho menh
+0.216	0.158	0.164	ban tro nen tinh vi.
+0.271	0.135	0.364	Vidu truong hop Pha Quan acung minh：
+0.216	0.102	0.156	KHAM THIEN BI NGHI
+0.751	0.092	0.030	663

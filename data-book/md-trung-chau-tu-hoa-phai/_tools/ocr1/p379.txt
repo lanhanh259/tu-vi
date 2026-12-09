@@ -1,0 +1,24 @@
+0.275	0.918	0.428	Cung tài bạch phi Hóa Khoa nhập cung phụ mẫu:
+0.271	0.895	0.520	Thu nhập bình ốn, ổn định, thích hợp đi làm hưởng lương, có
+0.212	0.873	0.580	thể làm việc trong cơ cấu lớn, làm công chức hoặc trong lãnh vực văn
+0.212	0.852	0.580	hóa giáo dục. Hiếu thảo với cha mẹ, dễ được trưởng bối, cấp trên
+0.212	0.828	0.580	xem trọng; cũng quan tâm chấm lo cho gia đình của người phối
+0.212	0.807	0.052	ngâu.
+0.275	0.763	0.257	(4) Cung tài bạch phi Hóa Kị:
+0.212	0.588	0.580	thông. Sẽ chiếm lợi ích của người khác, không chịu thua thiệt, tài vận
+0.219	0.565	0.569	không phải lúc nào cũng thuận buồm xuôi gió, để vì tiên bạc mà xảy
+0.216	0.545	0.572	ra sóng gió. Cuộc sống giữa vợ chồng không được hòa hợp, người
+0.216	0.520	0.190	phối ngâu hay ghen..
+0.275	0.475	0.409	Cung tài bạch phi Hóa Kị nhập cung huynh đệ:
+0.275	0.452	0.517	Anh chị em không rõ ràng vềẽ vấn đề tiên bạc, dễ vì anh chị
+0.216	0.430	0.572	em mà phá tài; bạn bè vay mượn sẽ không trả. Sinh kế gia đình dễ bị
+0.216	0.410	0.572	thiếu hụt: làm ăn đầu tư khó thu lợi; công việc hay sự nghiệp phát
+0.212	0.385	0.580	triển không thuận lợi; khó được cấp trên trọng dụng. để bọt, nâng
+0.216	0.363	0.576	đỡ; nên dựa vào nghè nghiệp chuyên môn mà muu sinh hay kinh
+0.216	0.343	0.364	doanh, không nên hợp tác với người khác.
+0.279	0.298	0.383	Cung tài bạch phi Hóa Kị nhập cung phu thê:
+0.275	0.275	0.513	Thích họp đi làm hưởng lương. làm ăn đầu tư khó thành,
+0.216	0.185	0.576	quan hệ hôn nhân không được hạnh phúc, giữa vợ chồng hay oán
+0.216	0.165	0.104	trách nhau.
+0.216	0.095	0.030	380
+0.494	0.098	0.297	TRUNG CHÂU TỪ VỊ ĐÁU SỐ - TỪ HÓA PHÁI

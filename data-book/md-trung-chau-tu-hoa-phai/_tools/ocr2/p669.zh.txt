@@ -1,0 +1,29 @@
+0.308	0.919	0.385	be ngoai cia ban troi sinh khing Gep, thi chi co the xem cac tap chi
+0.308	0.899	0.236	thoi trang roi n6 luc tip the duc thiim mi
+0.349	0.855	0.344	NEu can cung phu the cia nguoi ay la Ki, phi H6a Loc nhip
+0.308	0.835	0.195	cung tai bach （Vi Khic Hoa Lic：
+0.349	0.813	0.344	Doi tuong ho yfu la ngati cog chi kitn cuing, tt nhat la co
+0.310	0.791	0.385	nhieu tien, rat biet kitim tifn; nhung cufc sfing cing phai co phong
+0.308	0.769	0.385	cich, co khi chat va quy phii mot chdt. Nhing ngubi co tifn ma keo
+0.310	0.749	0.379	kift hole nong din giau Jin nho bin rufng dit, hoje nhing tifu thu
+0.310	0.727	0.379	chi thich chung difn cing 6 trong pham vi ho tir choil. Tuy ve
+0.310	0.704	0.379	phuong ditn ten boc nguol ay co ve rat thuc dung, nhumg thuc ra ho
+0.308	0.685	0.382	xet trong y chi vi thai d6 lim vife cia doi tuaong, Neu ban khong
+0.310	0.660	0.379	phal con nha giiu hay phu na co ten, thi chi cin bifu hitn thal 40
+0.308	0.640	0.382	siing ning, no luc trong cing vibc, nhu viy cing se lot mdt xanh cia
+0.349	0.574	0.344	NEu can cung phu the cia nguoi iy la Canh, phi Hoa Los
+0.308	0.552	0.246	nhip cung tui bach （Thai Duong H6a Led：
+0.346	0.530	0.346	Ho rat thich mju ngubi coi mo, khbe manh, dsi voi ke manh
+0.308	0.505	0.385	co the khong ngeo man ma cing khong tp tt doi vol nguoi yeu se
+0.308	0.485	0.385	sitip do chifu co dsi tuong phii khith ho co cim gihc diy la "ngubn
+0.308	0.460	0.385	manih'， Thang thuong vE s nghitp ho dfu lh nguoi rit co thanh
+0.308	0.439	0.385	tyu. co difu, nfiu ban lh phu na, viy nguoi ban yeu co thE lh mot
+0.308	0.418	0.385	"mu din 6ng"！ Nhur viy, ban co the phai co bo vai rong hon nhing
+0.308	0.396	0.382	phu ni khhc, the' gis cing phii manh, thi mdi co the chitim trbi tim
+0.349	0.330	0.344	Neu can cung phu the cia nguoi ay la Tin, phi Hoa Lic
+0.308	0.308	0.221	nhip cung tai bach （Cu Mon Hoa Lid：
+0.346	0.288	0.346	Ho thich mju ngubi co kinh nghitm doi, thaiu hifu rhan tinh
+0.308	0.264	0.385	the thai, biet ro minh trong truing hop nio thi nin noi chi gi hay lam
+0.308	0.242	0.382	chuyin gi, thay vi bay to cam xic cia minh lung tung khing ngdt.
+0.308	0.221	0.382	Noi mot cach khac, ho thich nguii co khau tai va EQ cao, nhung neu
+0.308	0.199	0.385	ban yeu ho thi co tihe se rat kin5 so, vi bgn phbi luon gifu tam trang

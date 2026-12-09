@@ -1,0 +1,30 @@
+0.271	0.920	0.249	(4) Cung nô bộc phi Hóa Kị:
+0.275	0.875	0.364	Cung nô bộc phi Hóa Kị nhập cung mệnh:
+0.271	0.852	0.524	Bạn bè rất ý lại vào mệnh tạo, lúc thù tạc cùng bạn bè đều do
+0.219	0.830	0.379	nệnh tạo chỉ trả, nhưng rất ít khi được đáp trà
+0.275	0.808	0.509	ít bạn bè, phăn nhiều là bạn bè gây khó xử; mệnh tạo cũng có
+0.208	0.785	0.182	rất ít bạn thâm giao.
+0.271	0.762	0.301	Không nên họp tác với người khác.
+0.271	0.742	0.524	Rất có duyên với người khác giói, dễ có đào hoa rắc rồi, phiên
+0.208	0.685	0.591	phúc rờng v phối ngắn có sửc kho láp, dể by tnh dau, khôơng có
+0.208	0.655	0.089	li từ biệt.
+0.271	0.608	0.405	Cung nô bộc phi Hóa Kị nhập cung huynh đệ:
+0.268	0.587	0.524	Bọn bè phần nhiều là người ở nơi khác, bất lợi đối với mệnh
+0.223	0.563	0.554	10, không được giao du thân thiết, sẽ làm mệnh tạo hao tốn tiên bọi
+0.223	0.542	0.257	nh hưởng đến sinh kế gia đình
+0.264	0.517	0.528	Không được hợp tác với bạn bè, cũng đừng qua lại tiên bạc
+0.208	0.497	0.584	hay cho mượn đồ quý giá, sẽ bị thua thiệt, mà còn góp phiên phức.
+0.208	0.473	0.071	rắc rõi.
+0.264	0.452	0.532	Sức khỏe cùa người phối ngẫu không được tốt, đễ gặp nạn tai
+0.208	0.430	0.078	bất ngờ.
+0.268	0.408	0.528	Nêu có đào hoa là do đối phương chủ động đến, dễ có phiên
+0.208	0.385	0.123	phức, rắc rõi.
+0.275	0.338	0.383	Cung nô bộc phi Hóa Kị nhập cung phu thê:
+0.271	0.317	0.520	Bạn bè không trợ lực cho công việc hay sự nghiệp của mệnh
+0.208	0.295	0.223	tạo, mà còn gây thiệt hại.
+0.271	0.272	0.520	Mệnh tạo là người hay ghen tuông sẽ quản thúc chuyện giao
+0.212	0.252	0.279	du bạn bè của người phối ngẫu.
+0.271	0.207	0.375	Cung nô bộc phi Hóa Kị nhập cung tử nữ:
+0.268	0.180	0.528	Bạn bè tìm mệnh tạo đế hợp tác hoặc để thù tạc, sẽ là mệnh
+0.208	0.165	0.182	tạo hao tốn tiên bạc.
+0.494	0.118	0.297	TRUNG CHAU TIẾN! ĐAU SỘ - TỊT HOA PHAI

@@ -1,0 +1,31 @@
+0.212	0.917	0.576	muon chuoc chuyen thi phi va canh tranh khong lanh manh voi
+0.212	0.893	0.576	nguoi khac. Cho nen, du lic dau da gay su phien phirc, cing se vi
+0.212	0.873	0.576	tac dong cua tu Hoa Loe ma di vo ve, lam hoa voi ngubi ta. Vi vay
+0.212	0.852	0.576	quan he giao tE cia minh tao la kha tot, co day du "dieu kien" da
+0.216	0.828	0.572	duoc nguoi ta yeu thich, ing hbi nhumng khong phai lic nao clng
+0.216	0.808	0.572	duoc nhitu ngubi ing he, ma chi khi duoe "doe thic" hoic dugc
+0.219	0.783	0.249	'dan dat"， mdi co bieu hien tt
+0.275	0.763	0.509	（3） Y tuong cia Hoa Loe la "duc” （ham mu6n）. "romg"： cho
+0.216	0.740	0.572	nen, neu hien tugng cung quan lfc tur Hoa Lic xay ra trong thoi con
+0.212	0.718	0.576	di hoc, thong thuing la khong chuyen tam, ham vui, nhiet tinh tham
+0.216	0.697	0.569	dur caic hoat dong ngoai khba hay hoat dong doan the. （NEu cung
+0.216	0.677	0.565	quan Ioc c Hon Quyien hay H6a Khoa （nim sinhl, la da hoe da ning
+0.216	0.652	0.572	thanh tich hoc tip t0t, con co the hoc them nhitu thir khac, co chi tien
+0.216	0.630	0.052	tho.）
+0.268	0.608	0.520	（4） NEu dong thai ty Hoa Loc xay ra trong thoi ki di lam vifc.
+0.216	0.587	0.572	menh too se tan tam tSn luc voi chic trdch cia minh trong cong vitc
+0.219	0.565	0.565	t6 cang la tuong c6 "phic khi" nghit nghitp. Cang co the vi menh
+0.216	0.543	0.569	too nhiet tinh dat tinh thin vio cong, vifc mi ting them himg thi val
+0.216	0.520	0.572	stc song, thai d6 cia menh tao trong nghe nghiep hiu nhu "co cau
+0.223	0.498	0.558	hi co dip img"， nhumng tam dia thue sw nhu the nao, vi chch biei
+0.223	0.477	0.558	iien nhur the nao, thi phai xem sao nho tu hoa ma dinh. Nhung phar
+0.216	0.452	0.509	nhitu ho la nguoi "da tink”， ma Lgi thieu btn bi, thieu kien tri.
+0.216	0.365	0.576	quan he cong vifc ma dugc ket hon vi ngubi phoi ngiu, trong do
+0.216	0.343	0.364	cang cb turong ngubi phoi ngiu Li phic Sm.
+0.275	0.322	0.513	（6） Y tuong cia tur Hoa Loc it nhieu caing co tinh banh truGng
+0.219	0.302	0.569	"cai toi". qus do nhiet tinh va thuong tr cho minh la y trung nhan
+0.216	0.278	0.572	cia ngubi ta, thich nao nhiet， "da huong thic" （multi-type）， tic coy
+0.216	0.255	0.572	turong va strc turing tuong cuc ki phong phi, co phong cach sang tgo，
+0.212	0.232	0.491	day cing la g tuong co bin cia cung quan kfc twr Hoa Lac.
+0.216	0.102	0.152	KMAM THIEN RI NCMI
+0.751	0.095	0.033	543

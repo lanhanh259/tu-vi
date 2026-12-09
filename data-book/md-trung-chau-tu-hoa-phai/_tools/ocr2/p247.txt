@@ -1,0 +1,34 @@
+0.308	0.919	0.210	2.7. CUNG THIÊN DI BIỆT LUẬN
+0.349	0.874	0.246	2.7.1. Hàm nghĩa cơ bản của cung thiên di
+0.349	0.832	0.346	Cung thiên đi cũng giống như cung mệnh ở bên ngoài, mệnh
+0.308	0.808	0.387	là tính, cá tinh của mệnh tạo sẽ gây ấn tượng nơi người khác; cho nên
+0.308	0.788	0.387	ánh hướng của mệnh tạo đối với bên ngoài sẽ mở rộng năng lực và
+0.308	0.764	0.113	hiệu quả thành tựu.
+0.349	0.746	0.346	Cung thiên di chủ về những "biến thiên" ở bên ngoài cung
+0.308	0.722	0.387	mệnh: "biến" là biến động hàm số ân, biến số của đời người; "thiên")
+0.308	0.700	0.387	là đời chuyến, địch mã, đu lịch, đi dân. Có thể từ tổ hợp tinh diệu ở
+0.308	0.680	0.385	cung thiên di mà nhn ra tỉnh hình đi xa, du lịch, vận dời nhà, duyên
+0.308	0.658	0.292	với người ở bên ngoài và cinh ngô gặp phải thế nào.
+0.349	0.636	0.346	Cung thiên di còn goi là cung co hội, bao gồm cơ hội của đời
+0.308	0.613	0.387	người, như cơ hội xuất ngoại cát hung, được mất thể nào, duyên với
+0.308	0.593	0.387	người ở bên ngoài thế nào, có gặp quý nhân không, hậu thiên tạo hóa
+0.308	0.571	0.036	ra sao.
+0.346	0.549	0.349	Cung thiên di cũng là cung vận về già, biểu trưng cho tinh
+0.308	0.529	0.387	huỗng vận về giả của mệnh tạo, họa phúc lúc này thế nảo, âm đức có
+0.305	0.505	0.333	tốt không. co hội tốt có hay bị tiểu nhân gảy trở ngại không.
+0.346	0.485	0.349	Cung thiện di là đại biêu cho hoàn cảnh ở bên ngoài của đòi
+0.305	0.461	0.390	người, bao góm nọi chốn và những gặp gò ở bên ngoài (như tiểu)
+0.305	0.441	0.203	nhân hoặc quý nhân) của mệnh tạo.
+0.308	0.397	0.387	phận hôn nhân sâu hay cạn, đõi đãi với nhau tốt hay xấu, tinh trạng
+0.305	0.375	0.110	tương giao thế nào.
+0.346	0.354	0.349	Nếu cung thiên di là cung vị "1", thì cung phụ mẫu là cung vị
+0.308	0.332	0.387	đếm nghịch đến "6", vậy cung thiên di và cung phụ mẫu theo Hà Đồ
+0.305	0.310	0.377	nói là "nhất lục cộng tông" - giữa hai cung có khí trường tương ứng.
+0.346	0.288	0.349	Nếu cung thiên di là cung vị "T", thì cung huynh đệ là cung
+0.308	0.266	0.385	vị đêm nghịch đên "8 , vậy cung huynh đệ là cung vị "tuyệt tinh"
+0.308	0.246	0.100	của cung thiên di.
+0.346	0.224	0.349	Cung thiên di, cung điên trạch, cung mệnh, cung tử nữ, là tử
+0.308	0.202	0.285	chính của cung thiên di; tứ chính là "thể", là "tinh".
+0.346	0.180	0.349	Cung thiên đi, cung phúc đức, cung phu thê là tam phương
+0.305	0.133	0.077	THIEN COLLAN
+0.667	0.126	0.023	247

@@ -1,0 +1,36 @@
+0.212	0.918	0.576	viy. vetam trang tit de bi cing thing, neu cung phic dirc, cung dien
+0.212	0.895	0.576	trach hoic cung tat ach lai co t6 hop sao khong t6t, phian nhitu vi
+0.216	0.873	0.576	chiu ap luc cong vifc qua ning, lau ngay se bi mat quan binh ve tam
+0.212	0.852	0.368	li, tham chi co the lam cho co the mac benh.
+0.279	0.808	0.416	4.3.10. H6a Quyin Inim sinhl o cung dien trgch
+0.275	0.763	0.517	Tir Vi Diu S6 Ti Hoa phdi co mot bo phin rat thi vi. d6 la
+0.216	0.742	0.576	pham vi no chi tri cia cung chire kha da dang, vi lic lip thai arc cac
+0.216	0.718	0.576	cung chic co the hodn chuytin vi tri. Vi du nhur, clng cing Ia cung
+0.216	0.695	0.572	huynh de Hoa Ki. nhumng lic lujn doin hifn tuong xiy ra d lunu nien，
+0.216	0.675	0.572	se co nhitu img nghiem khic nhau cb the xay ra nhu: kho khin ve tai
+0.216	0.652	0.576	chinh, gitra ve ching xby ra vin de ve tinh cim, me chiong ning dau
+0.216	0.630	0.572	khong hop nhau, cing co the menh tao co vin de vt sirc khie. Dai da
+0.216	0.608	0.576	s6 nguoi hee Tir Vi Dfu So thuong khd ndm bat dugc trong dim cia
+0.216	0.587	0.572	su viec se xay ra, dain diin tinh trang dofn Tam, Vi du ro rang Ih xay
+0.216	0.563	0.483	ra vin de vi tai chinh, loi luan giai thinh vin de strc khoel
+0.275	0.542	0.517	Thuc ra trong Tir Vi Dfu S5, cing mot menh bin it nhait cing
+0.216	0.518	0.572	him chira trin ba qug tich menh vin, vi vfy trong lic img dung. co
+0.216	0.497	0.572	duroc cang nhfeu tham s6 a5 tham kho thl cang tdit, caing hieu biet
+0.216	0.473	0.576	nhitu vie doi tuong minh dang luan menh cing hay. Holc dua vio
+0.215	0.451	0.577	minh ban, ban ndm duoe tinh cich aia menh tao clgn ro chimg nao
+0.216	0.428	0.572	thi huong luin giti cing se cing chinh xic. Do do, hoc Tir Vi Dfu S6，
+0.216	0.407	0.576	ngohi vifc phai nam vimg y nghia cia chc sao d chc cung, con can
+0.215	0.383	0.576	Phai phoi hop voi ch tinh va tinh huding thuc v cia minh tgo, nim
+0.219	0.360	0.565	dugc dau moi cua syr tinh, thi moi co the dua ra luin doin chinh xic.
+0.275	0.338	0.517	Noi chung, Hoa Quyin o cung ditn, trach Ia chi ve thuimg
+0.216	0.317	0.576	hay dori nha, thich mua bat dong sin; la nguoi c6 the manh & trong
+0.216	0.293	0.576	nha, nhung loi it co thoi gian o nha. Nguoi co Hba Quyin d cung
+0.216	0.272	0.576	dien trach phian nhitu thich hop vi cong vifc di lam hurong luong
+0.216	0.250	0.572	co tiem luc de phat tritn, co ning Iuc canh tranh; bat luan dam
+0.216	0.227	0.576	duong chirc vu gi, ho deu rat sbi nbi, chi trong hifu suat: ho nen lam
+0.216	0.205	0.524	vifc trong co cfu co quyin uy cao, holc co tinh chuyin nghifp.
+0.275	0.183	0.517	DuGi day xin t6m tit cac y' tugng co ban cia trurimg hop H6a
+0.219	0.160	0.375	Quyen ［nim sinh］ o cung dien trach nhu sau：
+0.275	0.137	0.520	（1） Hoa Quyen chu ve luyc hanh dong va luc Joi keo manh me：
+0.219	0.095	0.149	KHAM THSN RINGHT
+0.751	0.085	0.033	169

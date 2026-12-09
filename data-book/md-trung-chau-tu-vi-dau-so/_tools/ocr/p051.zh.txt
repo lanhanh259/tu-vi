@@ -1,0 +1,82 @@
+0.203	0.935	0.238	Ginp Al miin giang yen
+0.203	0.912	0.236	Binh Dinh mot coc dien
+0.203	0.890	0.542	Mau Ki doanh de lieu （Ti Dan Thin Nge Than Tuat）
+0.203	0.864	0.269	Canh Tin qudi trrong tien
+0.203	0.842	0.275	Nhim Quj lim chung min
+0.203	0.818	0.528	Hon Ginp nap im toin （Siru Mao Ti Mui Dau Hoi）
+0.201	0.794	0.105	-Vidu 1：
+0.201	0.772	0.669	Can chi cung menh la "Tan Mao"， Canh Tan "quai truong
+0.123	0.749	0.542	tien"， theo thien bang cua no hirc la tho, moc, kim.
+0.277	0.703	0.064	Ti Sin
+0.452	0.702	0.090	Dan Mao
+0.649	0.701	0.074	Thin Ti
+0.292	0.682	0.035	thd
+0.470	0.680	0.047	moc
+0.659	0.679	0.047	kim
+0.271	0.658	0.078	Ngo Mui
+0.452	0.660	0.088	Than Dau
+0.641	0.658	0.084	Tuat Hoi
+0.207	0.617	0.540	Cho nen cung menh & "Tan Mao" la moc tam cuc.
+0.199	0.593	0.103	-Vidy 2：
+0.201	0.569	0.665	Can chi cung menh la "Binh Than"， Binh Dinh "mot coo
+0.121	0.549	0.064	dien"
+0.179	0.547	0.214	， hirc thiy, hoa, tho.
+0.277	0.501	0.062	Ti Siru
+0.452	0.500	0.084	Dan Mao
+0.645	0.499	0.074	Thin Ti
+0.283	0.479	0.047	thiy
+0.456	0.479	0.055	Hba
+0.659	0.480	0.043	Thd
+0.269	0.457	0.078	Ngo Mui
+0.448	0.458	0.090	ThanDau
+0.639	0.456	0.082	Tuat Hgi
+0.199	0.414	0.538	Cho nen cung menh d "Binh Than" la hoa luc cuc.
+0.199	0.366	0.661	Bang tra d dubi khong lay thien can cung menh lam chuain，
+0.119	0.342	0.739	ma lay thien can cia nam sinh doi chieu voi dia chi cia cung menh
+0.121	0.320	0.312	de tra duyet, thi tien lgi hon.
+0.343	0.279	0.296	Bang tra dinh cucngu hanh
+0.160	0.259	0.080	Nlen can-
+0.269	0.259	0.055	Giap Ki
+0.382	0.262	0.066	Atcanh
+0.499	0.260	0.069	Binh Tan
+0.614	0.260	0.082	Dinh Nham
+0.731	0.259	0.066	Mau Quy
+0.154	0.242	0.091	Cungmenh+
+0.152	0.224	0.055	Ti, Sin
+0.269	0.224	0.078	Thidy 2cuc
+0.384	0.225	0.073	Hos 6 cue
+0.499	0.225	0.070	Th65cuc
+0.612	0.227	0.074	Moc 3 cuc
+0.731	0.225	0.074	Kim 4cys
+0.154	0.206	0.070	Dan,Mao
+0.269	0.206	0.070	Hba 6 cus
+0.384	0.207	0.072	Th65gyc
+0.499	0.207	0.070	Moc 3 cus
+0.612	0.207	0.076	Kim 4 cyc
+0.739	0.206	0.064	Thiy 2cy
+0.152	0.187	0.060	Thin,2
+0.269	0.189	0.070	Mbe 3 cuc
+0.383	0.189	0.074	Kim 4cuc
+0.499	0.190	0.080	Thiy 2cuc
+0.613	0.190	0.073	Hbs 6 cuc
+0.739	0.191	0.060	Th6 5 cus
+0.152	0.171	0.066	Ngg,Mil
+0.269	0.172	0.071	Th6 5cuc
+0.384	0.172	0.072	Mec S cue
+0.499	0.172	0.074	Kim 4cyc
+0.614	0.172	0.080	Thiy 2 cys
+0.731	0.173	0.074	Hbe 6 cys
+0.152	0.153	0.076	Than,Deu
+0.269	0.155	0.072	Kim 4cuc
+0.384	0.156	0.080	Thiy 2 cuc
+0.499	0.154	0.072	Hbe Gcuc
+0.614	0.155	0.072	Thd 5 cuc
+0.731	0.155	0.070	Mec 3 cys
+0.152	0.137	0.070	Tuft, Hod
+0.269	0.137	0.070	Hda 6 cuc
+0.384	0.138	0.070	Thd 5cuc
+0.499	0.137	0.070	Moe.3 cuc
+0.613	0.137	0.075	Kim4cyc
+0.731	0.138	0.080	Thiy 2cys
+0.119	0.080	0.240	KHAM THIEN GIAM BI CAP
+0.821	0.073	0.031	55

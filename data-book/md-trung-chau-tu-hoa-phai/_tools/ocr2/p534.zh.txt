@@ -1,0 +1,34 @@
+0.349	0.919	0.346	Vu Khic tpa cung can phi H6u Ki nhip cung ditn trach, lay
+0.310	0.897	0.385	tuong: rat kho thanh gia that （khing phii vi vo duyin, ma nhieu hic
+0.308	0.877	0.387	con co rat nhifu ban kihbe gibi, hifn tuyng dio hoa rat vugng nhumg
+0.308	0.857	0.144	co hoi ket hop lai kha it）
+0.349	0.835	0.346	Vi Khic H6a Ki ding cung voi Thifn Co 6 cung menh, phan
+0.308	0.811	0.387	nhieu la con dong thir hoic con nubi. Vi Khic H6a Kj o cung thien
+0.308	0.791	0.233	di xung cung menh cing o6 cing y nghia.
+0.349	0.769	0.346	NEu Vi Khic toa cung Tual, Tham Lang Hba Lic o cung tat
+0.308	0.747	0.387	bach, vi Tham Lang lh sao dio hos, cbn lh thi tinh, cho nen c6 thel
+0.308	0.727	0.279	phii dua vao nghe iim thurc. phuc vu dE kitin tifen
+0.349	0.702	0.346	Tupng o nguot nguot Lam an, nihdn vit chinh tri, nhin vien
+0.308	0.680	0.228	trong nginh tifn sf.quin nhin, clnh sst.
+0.349	0.658	0.346	Tupng o sur vife vife co llin quan diin tien bac, ton giho, in
+0.308	0.636	0.033	chay.
+0.346	0.614	0.346	Tuong o vit: d5 trang sie bling ving hop thitt, hop sdt kim
+0.308	0.594	0.067	logi, ket sdt
+0.305	0.524	0.113	nai nho, chia thap
+0.346	0.503	0.144	Tuong o benh: he hohip
+0.349	0.483	0.087	Miu slc: tring
+0.349	0.439	0.108	5.1.5. Thitn Dong
+0.349	0.394	0.344	Nhimn thiy, thufe dung lh sao thufc tinh he Nam Diu, hoa
+0.308	0.374	0.387	khi lam "phdc'， cha vf phdc dic, Bh sao ™ith tho bao sinh". o6 the
+0.308	0.352	0.385	che hoa keo dai tuoi tho, cing lh tho tinh: lh nguof mat may thanh ti.
+0.308	0.332	0.385	ch tinh on hoa, thich vin nghe, tinh.thong cha nghia, dfu 6e linh
+0.308	0.308	0.385	hogt, tri lur: cao, thich huing lac, so quin luin chinh tE sach se, ua l6i
+0.308	0.288	0.385	sding thodi mai. Thien Ding hot c6 tinh din anh, thich dugs ngutri
+0.308	0.266	0.218	suy ton, c6 liong lo ling cho nguit khic
+0.349	0.246	0.344	Thien DSng Ia "phic tinh'， cho nen nir menh thich Thien
+0.308	0.224	0.385	Ding thi cung menh holc o cung phdc dirc. Nhung ram minh ma
+0.308	0.200	0.385	Thien DSng thi cung minh hoac cung phic ditc thi lai khong co chi
+0.305	0.178	0.387	huing, khong c6 hoai bio va thifa hing tim chi xem trong huing
+0.308	0.157	0.023	thu
+0.305	0.109	0.023	S34
+0.492	0.116	0.200	TRENG CRRD TI NI DAUSO-TE HOAPHAI

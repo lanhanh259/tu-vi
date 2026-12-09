@@ -1,0 +1,26 @@
+0.216	0.920	0.572	với trương bối; sức khỏe không được tốt, thể chất kém, cơ thể nhiêu
+0.212	0.898	0.576	nạn tai, dễ bị ngoại thương; thi cử có thành tích tốt; dễ bỏ nghề
+0.212	0.875	0.260	nghiệp chính, làm nghè khác..
+0.268	0.832	0.264	(3) Cung mệnh phi Hóa Khoa:
+0.275	0.787	0.223	Cung mệnh tự Hóa Khoa:
+0.275	0.763	0.509	Có trí tuệ, thông minh, hiên hòa, không tính toán so đo; cử
+0.219	0.742	0.569	chi có phong độ, nói năng nhã nhặn, lịch sự, nghiêm trang, phần
+0.212	0.655	0.509	giấu sở đoán). (Xin xem thêm mục liên quan trong chương 6)
+0.271	0.610	0.420	Cung mệnh phi Hóa Khoa nhập cung huynh đệ:
+0.271	0.590	0.517	Anh chị em thông minh, có tài; ít anh em, mệnh tạo là quý
+0.216	0.568	0.569	nhân của anh em, hay giúp đõ anh em; đi làm công ti không lớn,
+0.216	0.543	0.569	nhưng phát triến tốt, thu nhập bình ổn, chỉ tiêu gia đình có kế hoạch.
+0.216	0.522	0.572	cân đối thu chỉ; quan tâm anh chị em, anh em hòa thuận, giao du bạn
+0.216	0.498	0.182	bè có học, hiên hòa.
+0.275	0.455	0.394	Cung mệnh phi Hóa Khoa nhập cung phu thê:
+0.271	0.433	0.513	Người phối ngẫu thông minh, có danh tiếng: là người duy
+0.212	0.412	0.576	mĩ, yêu cái đẹp, thích thời trang; sẽ lo liệu chăm sóc người phối
+0.216	0.390	0.572	ngẫu, vợ chồng hòa hợp, kính nhau như khách; dễ có đào hoa tình
+0.216	0.367	0.572	nhân ở bên ngoài, nhưng người phối ngẫu sẽ phát hiện rất nhanh; sự
+0.212	0.343	0.576	nghiệp, công việc phát triên bình thuộn, không có sóng gió lớn, dễ
+0.216	0.322	0.223	được quý nhân tương trợ.
+0.275	0.278	0.379	Cung mệnh phi Hóa Khoa nhập cung tử nữ:
+0.271	0.257	0.517	Con cái không nhiều, xinh đẹp dễ thương, hiên hòa lễ độ và
+0.216	0.233	0.572	có tài năng: mệnh tạo dạy con rất dân chủ, sẽ giao lưu thông cảm.
+0.212	0.145	0.320	đẹp hoặc tuấn tú; tiêu xài có kẽ hoạch.
+0.216	0.100	0.156	KHÂM THIÊN BÌ NGHI

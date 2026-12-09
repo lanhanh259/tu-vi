@@ -1,0 +1,36 @@
+0.135	0.933	0.717	cho nên thông thường, Thất Sát độc tọa ở cung Ti không bằng độc
+0.136	0.911	0.168	tọa ở cung Ngọ.
+0.211	0.891	0.643	Có điều Thất Sát ở cung Tí hay cung Ngọ vẫn thuộc cách cục
+0.136	0.868	0.717	tốt, chủ về được người đề bạt, và được bạn bè trợ giúp. Nếu có Tả
+0.135	0.846	0.719	Phụ, Hữu Bật, Văn Xương, Văn Khúc hội chiếu, lại được Vũ Khúc
+0.136	0.824	0.719	Hóa Lộc hoặc Hóa Quyền ở đối cung tương chiếu, chủ về nên theo
+0.135	0.801	0.717	võ nghiệp, hoặc làm chủ quản về tài chính kinh tế, cổ nhân gọi là
+0.133	0.779	0.719	"văn võ toàn tài". Nhưng nếu có tử sát cùng chiếu, lại kiêm Thiên
+0.133	0.757	0.719	Hình, Âm Sát, Thiên Khốc, Thiên Hư hội chiếu, thì chủ về chết ở sa
+0.133	0.733	0.080	trường.
+0.209	0.712	0.643	Nếu không gặp sao cát, cũng chủ về có mưu lược, nên theo
+0.133	0.689	0.721	ngành công thương nghiệp, tuy cuộc đời khó tránh một lân gặp sóng
+0.133	0.666	0.382	gió, nhưng nhất định sẽ lại đứng lên.
+0.207	0.645	0.645	Nếu Thất Sát ở cung Tí hoặc Ngọ mà gặp Kinh Dương, Thiên
+0.133	0.623	0.719	Hình, thì có thể làm bác sĩ ngoại khoa, sản khoa hoặc nha sĩ. Gặp Vũ
+0.133	0.602	0.501	Khúc Hóa Lộc hay Hóa Quyền, ắt thành danh y.
+0.205	0.557	0.266	- "Thất Sát, Liêm Trinh"
+0.205	0.533	0.647	"Thất Sát, Liêm Trinh" đồng độ ở hai cung Sửu hoặc Mùi, xin
+0.133	0.511	0.429	tham khảo ở mục "Liêm Trinh, Thất Sát".
+0.203	0.467	0.474	- Thất Sát độc tọa ở hai cung Dần hoặc Thân
+0.207	0.444	0.647	Thất Sát độc tọa ở hai cung Dần hoặc Thân, đối cung là "Tử
+0.133	0.422	0.719	Vi, Thiên Phủ". Lúc Thất Sát ở cung Dần, gọi là "Thất Sát ngưỡng
+0.133	0.399	0.719	đầu"; nếu ở cung Thân, là "Thất Sát triều đầu". So sánh hai trường
+0.133	0.376	0.513	hợp thì Thất Sát ở cung Thân tốt hơn ở cung Dần.
+0.205	0.355	0.647	"Triều đầu" và "ngưỡng đầu" đều là cách cục tốt, chủ về có
+0.133	0.331	0.719	năng lực quản lí rất tốt, có thể đảm trách công việc một mình. Cho
+0.133	0.309	0.719	nên bất kể phát triển ở nghề nghiệp nào cũng đều là nhân viên chủ
+0.133	0.286	0.719	quản. Nhất là khi cung mệnh hoặc cung thiên di gặp Lộc Tồn đồng
+0.133	0.265	0.721	độ, càng chủ về không lo thiếu thốn tiền bạc. Có điều, nếu gặp sát
+0.133	0.242	0.721	tinh đồng độ hoặc hội hợp, thì chủ về đường đời nhiều gập gềnh,
+0.133	0.220	0.719	trắc trở. Dù thế nào, một khi Thất Sát đóng ở cung mệnh thì cuộc đời
+0.136	0.199	0.717	ắt sẽ có một lần gặp sóng gió rất lớn; nhẹ lắm thì cũng chủ về sự
+0.133	0.176	0.719	nghiệp phát triển đình đốn, tâm tình sầu khổ, chi cần có hành động
+0.136	0.153	0.717	thiết thực thi cuối cùng cũng có thể vượt qua khó khăn, vì vậy, dù
+0.136	0.108	0.037	240
+0.468	0.110	0.384	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

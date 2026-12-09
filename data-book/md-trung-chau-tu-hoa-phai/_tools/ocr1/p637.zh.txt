@@ -1,0 +1,31 @@
+0.275	0.920	0.513	di Hoa Lac ［nam sinh］ o cung phu the, cung phu the lai tu
+0.212	0.898	0.071	Hoa Ki：
+0.264	0.875	0.524	Day la hifn tuong "Song Ki™. menh tao doi voi nguoi phai
+0.212	0.855	0.576	ngau co tinh y va quan tam, nhung nguoi phoi ngau hay ghen ma
+0.212	0.833	0.576	khong hieu tinh y va su quan tam cia menh tao, hom nira con co tinh
+0.212	0.808	0.576	cim khong duoc tot: gay anh huong dEn tinh hinh phat trien su
+0.212	0.787	0.186	nghiep cia menh tao.
+0.271	0.743	0.517	（2） HGa Loc Inim sinb） d cung tii bach, cung tii bach tu hom：
+0.271	0.722	0.446	a/ HGa Loc ［nam sinhJ d cung tai bach lai tu H6a Loc：
+0.268	0.698	0.520	Hoa Loc ［nam sinhj o cung tai boch Ia rat biet kitm tien, hogc
+0.212	0.677	0.576	kitim titn da dang: cung tii bach co Hoa Loe Inim sinhi lai tu H6a
+0.212	0.655	0.576	Loc l kitim tien d& mi con rat biet kieim tfen, nhung khong quy tien，
+0.212	0.632	0.390	xem nhe tfen bac, tieu xai tien khong bit xdt.
+0.271	0.588	0.487	b/ Cung tii bach co Hoa Loe Inam sinh］ lai tw Hon Quyin：
+0.271	0.567	0.520	La rSt bitt kicin tien, kitim tien d& mi con musn kieim chng
+0.212	0.543	0.576	nhfeu, ttkc la co phic roi con mubin co phic hon, khong bao gio ngai
+0.212	0.520	0.576	nhfiu, mh cs lieu mang di kitim them tien, nguoi lopi niy phin nhieu
+0.219	0.497	0.561	a tao tam lac lurc, tral quo phin diu mh thinh cong. cang co ngud
+0.219	0.477	0.420	〈hong bao gto cam thiy di, rdn mia musin mudt voi.
+0.275	0.430	0.465	d Cung tai bach c6 H6o LAc InSm sink） lai tur Hoa Khow：
+0.275	0.410	0.509	La rat biet kieim ten, kitim tien de, ma con suy nghi tim cach
+0.212	0.385	0.576	kieim tftn nhe nhing hon. D6i voi tfen bgc co kE hoach chu dio, co
+0.208	0.362	0.476	HEt che, khong Ling phi, nhumg khong quh cS kifno tien.
+0.268	0.320	0.454	d/ Cung tai bach co Hoa Loc ［nam sinhl loi tur Hoa Ki：
+0.271	0.302	0.517	La rat biet kitims tfen, kiEim tfen de, hon nto con dbc het tinh
+0.212	0.277	0.554	thian, lao tam lao luc truy ciu tfen boc, nhung ve sou vin tring tay.
+0.271	0.230	0.517	（3） Hoa Loc Inam sinhl o cung diien trach, cung dien trach tw
+0.279	0.188	0.331	a/ Hi6a Loc Inam sinh］ o cung dien trach：
+0.283	0.168	0.498	a co duyen voi gia dinh, hon nira con co tinh thian trach
+0.216	0.118	0.030	638
+0.487	0.122	0.297	TKU GCHAUTU VDAU SO-TU HOA PHAI

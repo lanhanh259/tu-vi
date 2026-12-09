@@ -1,0 +1,33 @@
+0.199	0.938	0.115	- Chú giải:
+0.201	0.916	0.341	Rất kị gặp Hòa Tinh, Linh Tinh.
+0.201	0.872	0.234	Hồng Loan, Thiên Hi
+0.197	0.848	0.158	- Nguyên văn:
+0.203	0.825	0.608	*********R************
+0.203	0.803	0.647	Hông Loan thủ thân mệnh, thông minh tú lệ tính ôn lương. Thiên Hi
+0.127	0.780	0.444	mệnh thân cung, hôn nhân tảo phát mĩ tư dung.
+0.199	0.758	0.142	- Dịch nghĩa:
+0.203	0.736	0.649	Hồng Loan thú cung thân hay cung mệnh, chủ về thông
+0.127	0.714	0.725	minh, xinh đẹp, tính tình hiển hòa. Thiên Hi ở cung mệnh và cung
+0.127	0.691	0.435	thân, hôn nhân sớm, dung mạo xinh đẹp.
+0.199	0.669	0.119	- Chú giải:
+0.201	0.648	0.370	Không có các sao sát, kị mới đúng.
+0.201	0.600	0.156	- Nguyên văn:
+0.205	0.579	0.261	****1,****#.
+0.203	0.556	0.432	Hồng Loan lục thân vị, lục thân chủ hữu tình.
+0.201	0.531	0.142	- Dịch nghĩa:
+0.203	0.511	0.596	Hồng Loan ở cung lục thân, lục thân có tình cảm tốt với.
+0.201	0.485	0.119	- Chú giải:
+0.205	0.466	0.559	Các cung phụ mẫu, huynh đệ là thuộc cung lục thân.
+0.203	0.416	0.159	- Nguyên văn:
+0.207	0.396	0.238	****
+0.207	0.374	0.400	Hồng Loan thủ thiên di, chủ hữu ngoại tài.
+0.203	0.349	0.146	- Dịch nghĩa:
+0.205	0.329	0.504	Hồng Loan thú thiên di, chủ về có tiền bất ngờ.
+0.203	0.305	0.123	- Chú giải:
+0.207	0.284	0.566	Gặp Hóa Kị là không đúng; gặp sát tinh thì giảm bớt.
+0.207	0.237	0.248	Thiên Khốc Thiên Hư
+0.205	0.211	0.165	- Nguyên văn:
+0.211	0.190	0.218	X. /h RE, i8th8 th.
+0.211	0.169	0.407	Khốc Hư miếu vượng, ngộ lộc danh dương.
+0.477	0.111	0.388	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHẢI
+0.138	0.096	0.043	642

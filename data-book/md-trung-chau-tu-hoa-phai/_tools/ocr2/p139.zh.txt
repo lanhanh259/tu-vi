@@ -1,0 +1,32 @@
+0.310	0.919	0.385	rat co the lam cho minh tpo mit ch chi lhn chii. Ngosi ra, vi Thai Am
+0.308	0.897	0.387	tuong tnung cho phti ni, nfu gip phu ni. me holc vo mudn mugn
+0.308	0.874	0.333	tiein hoic mudin hop tsc, nhat dinh phai suy tinh thjn trong.
+0.349	0.832	0.213	Liem Trinh Hoa Ki o cung huynh de：
+0.349	0.810	0.346	Liem Trinh la “ti tinin' （sao ti）， thuing thuing ngim bso co
+0.308	0.788	0.390	vin de thi phi ve phap lujt vi viy ngvbi oo Liem Trinh o cung
+0.308	0.769	0.390	huynh de phai dfc bift cain thin, dimg de dinh din viin de phip luat
+0.308	0.746	0.387	va “quan ti"， nfia khong se lam huao Nin tifn bec Ngoli ra, vi Liem
+0.308	0.727	0.387	Trinh hoa khi Lam "ru"， nin c6 himg "t khtp kin'； neu Liem Trinh
+0.308	0.704	0.387	Hoa Ki o cung huyrh de holc cung difn trach, lh chi ve thuing hay
+0.308	0.682	0.387	ning thieu, rat kho co tifn got trong ngin hings menh tao cin phai
+0.308	0.658	0.269	thin trong trong vifc dfiu tu va qudn lf tai chinh
+0.349	0.616	0.195	Cu Mon Hoa Ki d cung huynh de
+0.349	0.596	0.346	Thong thuong nguol ta chi nbi Cu Mdn lh sao cha vE difu
+0.308	0.574	0.387	tking thi phil, nhung thus ra no cin co len guan dihn y lifu va ruong
+0.308	0.552	0.387	vuon, dit dai, nha cia. NEu Cu Mon Hoa Lic o cung dien trach，
+0.308	0.530	0.387	cung tai bach holc cung huyrh df, rat co thf tro nen giau co. Gis si
+0.308	0.508	0.387	Cu Mon H6a Ki 6 cung huynh de. phai cin thin de phing, keo bi
+0.308	0.485	0.387	nguoi ta Iira gat ma "phd tai. Phim nhing thd nhu t xung ia
+0.308	0.463	0.387	"thing tin noi bo：， thi ding bao gio thi, hole nhing ci ditn thoail
+0.308	0.443	0.387	hay tin nhin dai logi nhu "chie ming ban di duoe tring thuing".
+0.308	0.419	0.387	w.v.， deu phai thjn trong phin doin thit gih. Ngoai ra, ngubi cung
+0.305	0.396	0.390	huynh de co H6a Ki phin nhifu de phom hoa tifu nhain, gira ban be
+0.308	0.375	0.341	mft khi co dinh dang diin tifn bac deu phii dic bift cin thjn.
+0.349	0.330	0.200	Thien Co Hoa Ki o cung huynh de
+0.346	0.308	0.349	Neu Thien Co HGo Lik hay Hoa Quyin o cung huyni de. co
+0.308	0.286	0.387	the duoc anh chi em tro giup mi kiti dupc ten. Gih thiet Thien Col
+0.305	0.266	0.390	Hoa Ki co the vi thong tin sai lim ma "pha tai: cing phat cin thjn
+0.308	0.244	0.387	de phing vi anh chi em ma hao tai Ngoai ra Thiin Co co lien quan
+0.305	0.222	0.387	den vin de thien di; Thien Co Hoe Ki thi nguoi lam vikc o phuong xa
+0.305	0.202	0.387	phai dis bift chi g. dimg de si ten kiemn dups bi thua 16 het, roi lai
+0.305	0.178	0.108	phai bon ba vatva

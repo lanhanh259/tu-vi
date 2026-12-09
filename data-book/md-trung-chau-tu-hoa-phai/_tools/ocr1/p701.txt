@@ -1,0 +1,38 @@
+0.201	0.918	0.576	lập thái cực thể và dụng mà quan sát, nhưng tuyệt đối không thể
+0.201	0.897	0.572	trong một lân mà dùng đến ba cung, vì như vậy sẽ làm cho tượng bị
+0.201	0.873	0.372	rối loạn, thành thể và dụng không phân biệt.
+0.260	0.853	0.513	Kẽ đến, nguyên cục, đại vận, lưu niên, trong ba bàn căn phải
+0.201	0.830	0.572	dùng bàn nào để luận đoán, mới quan sát được một số sự tình? Về
+0.201	0.808	0.569	nguyên tắc, vấn đề không phải là dùng bản nào để luận đoán, mà là.
+0.204	0.787	0.569	trước tiên phải biết mệnh tạo muốn hỏi chuyện gì. Thông thường khi
+0.201	0.765	0.572	quan sát căn phải phân biệt sự tình thành "cách" và "vận". Nói
+0.204	0.743	0.569	"cách" tức là, nguyên cục có "cách" của nguyên cục, đại vận có
+0.201	0.720	0.572	"cách" của đại vận, lưu niên có "cách" của lưu niên, tủy theo nhu
+0.201	0.698	0.572	cầu khác nhau mà chọn bàn nào; còn về "vận", thông thường quan
+0.201	0.677	0.230	sát từ đại vận đến lưu niên.
+0.260	0.655	0.513	Lúc luận đoán, trình tự vận dụng tam bàn "thiên, địa, nhân")
+0.201	0.630	0.572	là dùng mệnh bản nguyên cục để thâm nhập, tức mệnh bàn nguyên
+0.201	0.608	0.572	cục quản đại vận và ứng ở lưu niên; lúc lấy đại vận bàn đề thâm
+0.201	0.587	0.572	nhập, tức đại vận quản lưu niên và ứng ở lưu nguyệt. Lưu niên, lưu
+0.201	0.563	0.439	nguyệt, và lưu nhật cũng vận dụng theo trình tự này.
+0.260	0.542	0.513	Điều quan trọng là định vị rõ thể và dụng. Thông thường.
+0.201	0.518	0.572	nguyên cục là thế, đại vận bàn và lưu niên bàn là dụng, dụng xung
+0.201	0.495	0.572	thế thì nghiêm trọng, thế xung dụng thì nhẹ hơn, sao có thể nói
+0.201	0.473	0.357	"không phân biệt lớn nhỏ hay mạnh yếu"?
+0.260	0.452	0.513	Liên quan đến quan niệm "muốn biết hành hạn thể nào, nên.
+0.201	0.430	0.572	dùng đại vận và lưu niên, mà để tiên thiên sang một bên", nói như vậy là
+0.201	0.408	0.572	không hiểu lí luận "tử tượng tam dịch" của tam bàn "thiên, địa.
+0.201	0.385	0.591	nhân". Theo Khâm Thiên môn, nguyên tắc cơ bản là, bất luận dùng /
+0.201	0.362	0.572	đại vận bản hay lưu niên bàn để phi hóa, đều không được để nguyên
+0.201	0.342	0.572	cục tiên thiên sang một bên, lí do rất đơn giản, không có "thể" mà chi|
+0.201	0.318	0.375	có "dụng", thì không biết lấy gì để quy chiếu.
+0.260	0.298	0.513	Kế đến, vẽ thuyết nói "Lưu niên chỉ phụ trách đôi với đại vện,
+0.201	0.275	0.572	cho nên nguyên cục tiên thiên có thể thoái lui. Lưu nguyệt chỉ phụ trách đỏi
+0.201	0.253	0.572	với lưu niên, cho nên đại vận cần phải đứng sang một bên. Bởi vì tiên thiên
+0.201	0.228	0.572	đói với lưu niên, đại vận đôi với lưu nguyệt, khoảng cách thực quá xa,
+0.201	0.208	0.572	chẳng giúp được gì, nếu không, một khi tứ hón xuất hiện vài nhỏm sẽ khiến
+0.201	0.187	0.572	cho người ta hoa mắt, rồi loạn." Trên đã thuyết minh về trình tự vận
+0.201	0.163	0.572	dụng tam bản "thiên, địa, nhân", vi dụ như lấy nguyên cục, đại vận.
+0.201	0.142	0.572	lưu niên để nói, lúc dùng tứ hóa của lưu niên, thì phải hướng lên để
+0.201	0.092	0.033	702
+0.476	0.098	0.297	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHẢI

@@ -1,0 +1,25 @@
+0.216	0.918	0.572	be. “Loc Ki chifn khac" a cung Thin la "Song Ki" xung Hba Ki ［nam
+0.216	0.895	0.572	sinh］ o cung Tuit. Cung Tuat la cung phic dirc cia dai vin （cung
+0.216	0.873	0.572	huynh de cia nguyen cuc, tirc cung vi ditn trach cia cung tai bach），
+0.216	0.853	0.569	noi ve phuong dien khic, kat qua ton tai, hao tai con lam cho tinh
+0.216	0.830	0.312	cim vo chong khong dugc thuSn hoa.
+0.216	0.788	0.338	11.3. NU MENH SINH NAM NHAMTI
+0.216	0.763	0.297	Do gene di truyen khong dugc t6t？
+0.275	0.727	0.416	Nir minh tao co menh ban nhur sau： （Xem hinh 63）
+0.743	0.688	0.033	TUA
+0.216	0.597	0.063	THEN DI
+0.316	0.598	0.033	THIN|
+0.651	0.595	0.056	ILUVNIE DE
+0.320	0.508	0.037	MAD
+0.208	0.488	0.086	聯
+0.465	0.417	0.238	SA PHIOCBUC MIAT TIIVMAU）
+0.647	0.403	0.063	ve whee K
+0.476	0.325	0.045	H.63
+0.275	0.287	0.509	TruGc tien ban vie "nhan" doi trubc, theo Kham Thien mon，
+0.216	0.263	0.569	menh bin co ba cung goi la "cung vi nhan qua ba doi™， co lien quan
+0.216	0.242	0.569	dtn qua bio cia doi trube, do la cung phic diss, cung phu miu val
+0.212	0.220	0.572	cung menh. Dimg o gbc d6 menh li ma noi, chirc nang chi yeu la
+0.216	0.197	0.565	dua ra hudng gidi quyt vin de cht hung da xay ra, va dy phong tinh
+0.216	0.173	0.569	trang c6 the xay ra trong tuong lai, trong luc luin doan minh vin co
+0.216	0.152	0.442	the ding thuyet "nhan qud tuian hoan" dE tham khao.
+0.212	0.095	0.033	7%6

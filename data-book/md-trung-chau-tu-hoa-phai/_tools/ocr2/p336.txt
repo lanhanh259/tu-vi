@@ -1,0 +1,36 @@
+0.346	0.918	0.223	3.3.3. Luận về các sao thuộc tính mộc
+0.346	0.874	0.349	Việc luận giải mệnh bàn có chính xác hay không, có liên quan
+0.305	0.855	0.390	rất nhiều với tính ngũ hành của các sao; trong Đầu Số, các sao thuộc
+0.308	0.833	0.387	mộc không nhiều, chỉ có Thiên Co (Ất mộc), Tham Lang (Giáp mộc.
+0.305	0.811	0.390	Quý thủy), và Liêm Trinh (Ất mộc, Đinh hỏa). Trong số đó, Tham
+0.305	0.790	0.390	Lang và Liêm Trinh không đơn thuần có mộc khi, đông thời còn phải
+0.305	0.768	0.387	phân biệt có kèm tinh thủy và tinh hóa. Vì thủy sẽ sinh mộc, còn hỏa.
+0.305	0.746	0.387	là do mộc sinh, do đó Tham Lang và Liêm Trinh đều có tính chất
+0.305	0.726	0.390	riêng của chúng. ngâm chứa dục vọng khác nhau. Cho nên trong
+0.305	0.704	0.390	truyền thống Tứ Vi Đầu Số, hai sao này được xém là hai sao đào hoa
+0.305	0.682	0.390	lớn nhất. Do bản thân Tham Lang có kèm tính chất Quý thủy, nên
+0.305	0.660	0.390	tinh cảm rất phong phú, tính chất đào hoa của nó cũng nặng hơn
+0.305	0.638	0.390	Liêm Trinh. Nhưng hai sao nảy có thế hiện tính chất đào hoa hay
+0.305	0.616	0.387	không. là phải xem nó ở cung nào, trong cung có phụ tinh hay
+0.305	0.596	0.387	không. cho đến tình hình có bị khơi động hay không ở các cung
+0.305	0.576	0.387	lương quan khác về tỉnh cảm mà định. Thiên Cơ trong Đấu Số, là Ất
+0.305	0.554	0.390	mộc đơn thuẫn, vì vậy trí tuệ, lí luận, năng lực tổ chức liên kết... đều
+0.305	0.530	0.390	hơn người. Liêm Trinh cũng có tính Ất mộc, cho nên cũng là sao đại
+0.308	0.508	0.385	biếu cho trí tuệ siêu quần, nhưng trí tuệ thông minh của Liêm Trinh
+0.308	0.488	0.385	có tính chuyên một mũi nhọn nảo đó (vì Liêm Trinh là mộc sinh)
+0.305	0.463	0.390	hỏa), có mục đích, còn có tinh chất mưu lược, không rộng bằng Thiên
+0.308	0.443	0.387	Cơ. Do đó Liêm Trinh thường bị hiều lầm là thông minh vật hoặc xảo
+0.349	0.399	0.346	Mộc trong thế giới tự nhiên là phiếm chỉ các loại thực vật: từ
+0.308	0.377	0.387	có chí kim, văn nhân, thi sĩ thường lấy các loại cây (mộc) đễ ví với
+0.308	0.355	0.387	nhân cách, như mai là cô độc cao ngạo trước sương tuyết, trúc là tiết
+0.305	0.332	0.390	khí cao thượng, cúc là thanh đạm mà có chỉ lớn. Trong thực tế, bất kẽ
+0.308	0.310	0.385	là cây côi mọc thắng đứng sừng sững, hay là đông cò mênh mông
+0.308	0.288	0.385	đêu có đặc tính chung là "sinh trưởng", "có sức sống mạnh". Vì
+0.308	0.266	0.385	hướng sinh trường của chúng phần nhiều là đi vẽ hướng dương.
+0.310	0.244	0.382	hướng sáng sủa; do đó các sao thuộc tính mộc có tương quan với tính
+0.308	0.224	0.385	giáo dục, khai minh. Ngũ hành của Tham Lang là thuộc Giáp mộc,
+0.308	0.200	0.387	theo Sử ki X, 22 của Tư Mã Thiên, Giáp tượng trưng cho hiện tượng
+0.308	0.178	0.387	manh nha, phát sinh. Vì vậy đặc tinh giáo đục, khai minh của nó
+0.308	0.157	0.385	căng rõ ràng. Giáp mộc thường thường là cây côi đúng sừng sũng.
+0.308	0.109	0.021	336
+0.495	0.113	0.200	TRING CHÂU TỪ VỊ DẦU SỐ - TỪ HÒA PHẢI

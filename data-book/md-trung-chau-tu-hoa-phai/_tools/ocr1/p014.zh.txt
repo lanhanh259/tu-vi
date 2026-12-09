@@ -1,0 +1,27 @@
+0.208	0.918	0.468	1.3. KHAI NIEM SO VA TUONG TRONG DAU SO
+0.271	0.873	0.294	1.3.1. Khti niem s6 trong Diu s6
+0.212	0.765	0.580	diEn"， nhumg it ai bitt "s6 doi dien" nay dien hoa nhu the nio trong
+0.212	0.742	0.071	Dau S6.
+0.268	0.718	0.524	S6 cua Ha Bo tkc la si ctia thien dia tir ~1" den "10"， t6ng
+0.208	0.698	0.584	cong c 10 chir sd, Ih sd cia van vit tu nhien. St cia thien dia Ha Da
+0.212	0.675	0.576	an di "10"， ttkc la Sn di s5 cia ty nhien ma'thanh s5 cia Lac Thu. Neu
+0.212	0.652	0.580	s6 cia thien dia Hh Di sn di "ng"" （nga hanh） thi goi la "s6 doi
+0.212	0.632	0.454	difn".s5 "s" sin chinh la s5i cia nga hanh, tirc s5 sinh.
+0.268	0.608	0.524	Thuy nhat, hoa nhil, moe tam, kim tu, th6 nga, con goi la "s6
+0.208	0.585	0.584	tiiu dien". Mot, ba, nim, la sd duong, cong loi La chin, vi vay chin Ja s6
+0.208	0.563	0.580	cue duong. Hai, bGin th odi am, cong Ioi li shu, vi viy sfu la a6icuc im.
+0.208	0.542	0.550	（Day chinh Ia y cia Ciur Dich trong tir "dung ciu" va "dung luc"）
+0.268	0.517	0.524	S6 im duong cong lai la "15".， cho nien hoa thinh s6 cin Lac
+0.212	0.497	0.580	Thu. ngang dec deu la "15"， lh s6i cia am duong nga hinh viy. so
+0.212	0.475	0.517	"55" cua thien dia irir di s6 tieu din "s" thi duocs6 dai diln.
+0.264	0.452	0.524	Hinh do bat qudi vh menh bin Diiu S6 o trung tim diu tring，
+0.212	0.430	0.580	vi ching in di s6"5"， ching khong ding nga hinh, ma liy “tuomg”
+0.208	0.408	0.584	（tinh turong） ds bieiu thi. Phuong phap vin dung nga hanh cia Dsiu
+0.212	0.385	0.580	S6 la iin trong s6, lsy tinh difu （sno） de bifu thi, tic da bao gim nga
+0.208	0.363	0.584	hinh G trong tuong. Chiem phip cia s6' dai dien （nher lic Dsu s6
+0.208	0.342	0.584	ding "Tir hba phip"） Ia, trude tien bat dau tar "s6' doi dien" 1a~50
+0.216	0.318	0.572	mi chi ding “49". chinh Ia Lty “］" lam "the".lsy “49" lim ~dung"
+0.212	0.298	0.576	cia chiem phap. Tai sao lay "1" lam the? S8 "1" chinh Ja "the" cia
+0.208	0.275	0.584	ban （tG hoa nam sinh）. Tai sao ~49" lai la dung? Chinh la vi, truGc
+0.208	0.253	0.584	tien phai tim dtn sur d6i dai cia ti hoa nam sinh, xem phan ding la tur
+0.208	0.232	0.580	hoa hay phi hoa ma them vao d6 48 loai hoa turong （phi cung） khac，

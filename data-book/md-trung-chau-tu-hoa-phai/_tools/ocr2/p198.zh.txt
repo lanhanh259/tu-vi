@@ -1,0 +1,26 @@
+0.308	0.918	0.387	mudn bi hon nihin troi buic: nhumg cing khing Phai la mernh tao
+0.308	0.899	0.387	khong mudn kat hin, ma la do nhimg phu nir qua lai voil menh tao
+0.308	0.875	0.387	deu so tinh dio hoa cia anh ta mna khing muon di din hon nhin tihngt
+0.308	0.854	0.379	sur woi anh ta. Vi vay tuy la cich cuc dso hoa, nhumg lai kiho kat hon.
+0.349	0.832	0.346	Quan sat o goe do khic Cung ti nir la "tha cung"， cung tit
+0.308	0.811	0.387	ich va cung menh la^ngi cung , lhg tuong: d5i tuong doi xir t6t vGi
+0.308	0.790	0.385	menh tao. Con phi H6a Loc nhip cung tit ach lh Lic nhip cung vi
+0.308	0.769	0.385	phu tie cia cung ti ni, phi Hia Ki nhip cung mfnh （ngi cung） Ia
+0.308	0.747	0.385	Ki nhap cung vi dieh troch cia cung tir ni, co nghia la, doi tuong.
+0.308	0.726	0.387	xem minh tao la ngubi phsi nglu cia nang, hon nia con xem mfnh
+0.308	0.704	0.387	tao lh gia dinh cia minh, do d6 c6 the bilt trube khi kat hdn c6 thE ds
+0.308	0.680	0.210	co hien tuong o chung nhur vo chong.
+0.349	0.618	0.346	Nam menh, neu can cung tir nie lh Dinh, khitih Thai Am Hoa
+0.308	0.596	0.387	Lic nhip cung phu the, va Cur Mon H6a Ki nihlp cung menh, menh
+0.308	0.572	0.267	tao cung thuoc cach cuc dbo hoa： （Xem hinh 17
+0.379	0.402	0.021	wG
+0.662	0.402	0.028	TUAT
+0.603	0.377	0.044	MteLoeg
+0.313	0.333	0.033	HENP
+0.485	0.268	0.031	H.17
+0.346	0.222	0.346	Logi dbo hoa nay cing chi vE vi oo duyin voi phai ni, cho
+0.308	0.202	0.385	nen phin Lon deu do phai ni chi ding dhi khse nihau la, LAc nhap
+0.308	0.180	0.385	cuing vi ngubi phah ngiu, cich cur Jopi ndy nhst dinh se ket hon，
+0.308	0.158	0.385	nhumng doi tuong dao hoa sau khi ket hin ci tham vong khach ma
+0.308	0.114	0.021	198
+0.495	0.120	0.197	TRENG CHAE TU WI BAU SO-TUHOA PHLAI

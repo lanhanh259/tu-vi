@@ -1,0 +1,35 @@
+0.205	0.937	0.162	•Nguyin van：
+0.211	0.915	0.290	火星守命朝紫府，不贵亦富.
+0.207	0.892	0.489	Hia Tinh thi menh trieu Tie Phi, bal quydifc phi.
+0.203	0.868	0.146	- Dich nghia：
+0.205	0.847	0.676	Hba Tinh thi menh, Tir Vi va Thien Phu dugc chalu, khong
+0.123	0.823	0.201	quy thi cing phi.
+0.201	0.800	0.121	•Chi giti：
+0.203	0.778	0.641	Tir Vi va Thien Phi phai c "bach quan trieu cing" moi ding.
+0.197	0.730	0.166	-Nguyen vin：
+0.201	0.708	0.296	终星守命钥紫府，阵上亡身
+0.201	0.685	0.565	Linh Tinh thii merh trieu Tie Phi, trin thuong wong than.
+0.197	0.661	0.150	-Dich nghia：
+0.199	0.638	0.682	Linh Tinh thi menh, Tir Vi va Thien Phi dugc chau, chi ve
+0.117	0.614	0.189	chet o sa truong.
+0.195	0.589	0.123	•Chi giai：
+0.199	0.567	0.682	Hoa Tinh co the kam che That Sat, con Linh Tinh thi khong
+0.117	0.544	0.167	kEm che'duroc.
+0.193	0.495	0.169	- NguyBn van：
+0.197	0.472	0.372	火岭网富共擎羊，康贞七养阵中亡，
+0.197	0.448	0.684	Hoa Linh dong cung ong Kinh Ducomg, Liem Trinh That Sht tran
+0.117	0.424	0.119	trung wong.
+0.193	0.400	0.152	-Dich nghia：
+0.197	0.377	0.684	Hba Tinh, Linh Tinh dong cung vGi Kinh Duong, Liem Trinh
+0.115	0.353	0.324	That Sat chet trong tranmac.
+0.193	0.331	0.127	-Chi gisi：
+0.195	0.305	0.686	Day la noi "Linh Tinh, Kinh Duong"； hosc"Hba tinh, Kinh
+0.117	0.281	0.088	Duong.
+0.193	0.235	0.169	-Nguyen vin：
+0.197	0.212	0.224	鈴晶陀式，限重授河，
+0.197	0.189	0.351	Linh Xuomg Da Va, hgn chl alfu ha.
+0.191	0.164	0.156	-Dich nghie：
+0.195	0.140	0.688	Linh Tinh, Vin Xuong, DA La, Va Khic ma den cung han，
+0.109	0.118	0.296	chi vE tai nan elng nurbc.
+0.472	0.071	0.411	TRLUNG CMU TU VI BAU BO•TAM HOP PHAI
+0.109	0.063	0.045	④2

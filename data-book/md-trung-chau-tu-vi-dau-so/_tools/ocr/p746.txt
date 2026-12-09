@@ -1,0 +1,58 @@
+0.113	0.935	0.741	bạt hoặc nàng đỡ, thích hợp với nghé kinh doanh han le, nghé , ăn
+0.113	0.912	0.442	đến tài ăn nói hoặc phải hao tốn tâm lực.
+0.193	0.891	0.664	Cung từ nữ tuy Liêm Trinh Hóa Ki nhưng đồng cung vm
+0.115	0.870	0.746	Thiên Tướng: nếu thành cách cục "Tài ấm giáp ấn", còn chủ về được
+0.113	0.847	0.749	người dưới quyền trọ lực. Nếu không thành cách, thường thường dễ
+0.113	0.823	0.207	bị gây phiên phúc.
+0.119	0.781	0.074	PHI MÃU
+0.275	0.782	0.021	TI
+0.306	0.783	0.086	PHÚC ĐÚC
+0.448	0.784	0.037	NGO
+0.499	0.783	0.094	MIÊN TRẠCH
+0.684	0.784	0.090	SL' NGERỆP
+0.813	0.784	0.043	THẢM
+0.117	0.769	0.092	Ve Nhec hos
+0.306	0.769	0.117	Thai Dưong muis
+0.501	0.771	0.094	Thin Pld md
+0.684	0.771	0.152	Thao Ce bid rOuyde)
+0.117	0.756	0.103	PM Oude nhis
+0.684	0.759	0.092	Thll Am bool
+0.121	0.711	0.051	MỆNH
+0.255	0.712	0.041	THIN
+0.686	0.714	0.084	GIAO NỘN
+0.825	0.714	0.035	DAU:
+0.117	0.699	0.154	Thiên Bống kinh (Lớc)
+0.686	0.701	0.074	Te Vi Nel
+0.686	0.687	0.111	Them Lang Mow
+0.117	0.642	0.087	HE INH DỆ
+0.257	0.643	0.041	MÃO
+0.688	0.643	0.076	THIÊN SI
+0.823	0.642	0.043	TUAT
+0.117	0.629	0.097	Nã chinh dafo
+0.688	0.629	0.088	Cy nele the
+0.119	0.571	0.072	PHI THÊ
+0.259	0.573	0.039	DAN
+0.454	0.570	0.041	SUU
+0.499	0.571	0.082	TÀI BẠCH
+0.682	0.571	0.082	| TẬT ÁCH
+0.832	0.571	0.035	HO
+0.117	0.558	0.101	Ve chaat doo
+0.308	0.558	0.123	Libe Trieh rang
+0.499	0.559	0.126	Thide Loog and
+0.692	0.559	0.125	Thite Teeng Mows
+0.308	0.546	0.094	Tiả Sát mado
+0.456	0.492	0.080	H. 318
+0.193	0.444	0.682	Thiên Đồng Hóa Lộc ở hai cung Thìn hoặc Tuất, có Đà La
+0.113	0.420	0.764	đồng độ, hoặc bị Kinh Dương, Đà La hội chiếu; cung sự nghiệp là
+0.115	0.398	0.764	"Thiên Ca, Thái Âm", mà Thiên Ca Hóa Quyên, ắt sẽ bị Kinh Dương
+0.113	0.373	0.764	hoặc Đà La chiếu xạ; cung tài bạch là Thiên Lương đồng độ với Kinh
+0.111	0.347	0.676	Dương, hoặc bị Kinh Dương, Đà La chiếu xạ. (Xem hinh 318)
+0.193	0.326	0.684	Lúc Thiên Đồng ở cung Thìn, đồng độ với Đà La, thì dễ lăng
+0.111	0.301	0.754	phí thời gian một cách vô ích, tiên bạc cũng chật vật mới kiếm được.
+0.191	0.277	0.684	Thiên Đồng ở cung Tuất, có Kinh Dương Đà La chiếu xa gày
+0.113	0.254	0.762	kích phát: nhưng cung tài bạch là Thiên Lương đỗng độ với Kinh
+0.113	0.231	0.760	Dương: Thái Dương của đổi cung lại lạc hàm, lực hóa giải không đù,
+0.109	0.207	0.764	nên khó kiếm được tiền mà còn bị gây trở ngai chủ về trung niên
+0.109	0.184	0.764	phát mạnh, lúc đầu rất khó khăn nhưng về sau có thành tu, nhưng
+0.109	0.161	0.762	cuộc đời dễ vì tiến bạc mà xáy ra kiện tung hoặc bị ngồm tranh chiếp.
+0.111	0.137	0.415	người dưới quyền cũng thiếu trọ lực.

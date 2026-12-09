@@ -1,0 +1,36 @@
+0.175	0.918	0.599	kieu "lay oan tra on" hay ho "khong danh gia cao" tinh cam cia A
+0.178	0.898	0.565	menh tao; tinh trang （3） la phi dinh "c6 nhieu anh em". Tinh treng
+0.175	0.877	0.572	E Hoa Khoa, tr Hda Quyitn la khhng dinh va phan ing truc tiep：
+0.175	0.855	0.565	ngay ca hifn turong "tu Hoa Loc" clng la noi， "sinh menh the khac
+0.175	0.833	0.569	Ioi dung tinh da tinh cia minh tao de ban thin durge "thoa man".
+0.178	0.810	0.565	con phu long dung tam vit va cua minh tao. Duong nhien, muon
+0.175	0.788	0.569	tim hieu siu, nhat dinh phai xem sao nio co tir hoa nhip vio ma
+0.175	0.770	0.569	lusn giai: nhate la lie qus trinh dien bithn "tr hoa" xiy ra trong hinh
+0.175	0.747	0.041	han.
+0.230	0.693	0.517	Hoa Loc vi Hoa Ki trong t hoa co the noi la quan he nhin
+0.175	0.672	0.569	qua. H6a Loc la xu huong cia ham muom, con Hoa Ki la kit cuc sau
+0.175	0.648	0.572	khi thue hien ham muon. Hoa Loc nhip "ngi cung"， vidu nhu cung
+0.175	0.627	0.569	dien trach; Hon Ki nhap "tha cung".vidu rhur cung phu miu.Cach
+0.175	0.605	0.569	giai thich hop li li menh too se nb luc bo ra tam tur, strc luc, tfen cia
+0.175	0.583	0.565	de thue hien nguyen vong c6 mot gia dinh hanh phic, nha d thoay
+0.175	0.560	0.569	mhi, bit dong sin to tat. Trong tinh trang niy Hoa Ki se dong vai tro
+0.175	0.540	0.569	thuc hien viec "trd gid" cho mong tuing cia menh tgo; vi vifc "tra
+0.175	0.515	0.569	gii" niy la do "xung cung IGt dch" ma ra （lic H6o Ki o "tha cung" se
+0.175	0.495	0.550	quay lai xung "ngi cung"）. tde la ding sikc khoe di doi lay tai pho.
+0.234	0.472	0.509	Gil thiet can cung dei van nay la Nham, khitn Hoa Loc nhip
+0.175	0.448	0.565	Thiin Luong o cung dfen trac cia dai vin, con H6a Ki nhap Vo
+0.175	0.427	0.565	Khac o cung phu mau cia dgi vin, Vu Khic manh hon Thien Lurong，
+0.175	0.405	0.569	Bst luSn Ih cung tir nir cia thien bin hay cung ditn trach cta thien
+0.175	0.382	0.569	bin， （fiu thugc tuydn hoan lac, trong d6 cing co lien quan din dao
+0.175	0.362	0.569	hoa va tinh duc. Neu menh tao vi phong ting dio hoa o ben ngoai
+0.175	0.342	0.569	mi tdn hao sirc khbe, la khong dang. Hon nia, neu cung phu miu
+0.175	0.318	0.569	cia dai vin nhy la "ngi cung" cia thien ban, con cung dien trach cia
+0.175	0.298	0.587	dgi van Ja "tha cung" cia thien ban, nhur viy ngoai trir ton hao sirc
+0.171	0.275	0.569	khde, con phai phong viin de "quan phi"， vi cung phu mau con la
+0.175	0.253	0.569	cung chi ve vin thu, quan phi, kien tung. Lai gia thitt ldic cung phu
+0.175	0.232	0.565	miu cia dai van nay co H6a Ki ［dai vanl con c6 ty Hoa Ki, thi se xay
+0.175	0.208	0.565	ra tinh hinh hoa vo don chi. Hoa Ki gip Hoa Ki d "ngi cung" se lam
+0.175	0.187	0.565	cho cung nay boc phat tinh trang dinh tre; con lic d "tha cung" thi
+0.171	0.165	0.569	Song Kise xung kich "nga cung". khitin "ngi cung" bithuong （6 day
+0.171	0.143	0.569	Ia cung tat ach bi xung nen sirc khoe se co viin de）； con lic Hoa Kilai
+0.446	0.108	0.294	TRING CHAt TIVI DAlISO -TC'HOA PHAI

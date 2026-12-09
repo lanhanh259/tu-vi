@@ -1,0 +1,32 @@
+0.216	0.920	0.245	ứng với các loại nghề nghiệp.
+0.275	0.897	0.413	- Cá tính nhu thuận, ý thức về "cái tôi" không cao.
+0.275	0.875	0.513	- Có khuynh hướng chạy theo thời thượng, có tính hay dựa
+0.216	0.853	0.554	dẫm, thích trang điểm bề ngoài để tăng thêm hào quang của bản thân.
+0.275	0.808	0.153	(3) Bạch lạp kim:
+0.271	0.787	0.517	Kim tứ cục ở cung Thìn và cung Tị là Bạch lạp kim tứ cục, can
+0.212	0.765	0.301	cung mệnh là Canh Thìn và Tân Ti.
+0.268	0.743	0.234	Ý tượng của Bạch lạp kim:
+0.271	0.720	0.368	- Chất phác, thuẫn chân, cởi mở, sáng khoái.
+0.275	0.698	0.431	- Phong cách hành sự không được ti mi, thiếu tế nhị.
+0.275	0.678	0.509	- Cá tính minh bạch, không già dồi, tuy thông minh nhưng
+0.216	0.655	0.219	còn phải tôi luyện thêm.
+0.271	0.608	0.160	(4) Sa trung kim:
+0.271	0.588	0.517	Kim tứ cục ở cung Ngọ và cung Mùi là Sa trung kim tử cục,
+0.219	0.565	0.312	can cung mệnh là Giáp Ngo, Ất Mùi.
+0.271	0.543	0.227	Ý tượng của Sa trung kim:
+0.275	0.522	0.509	- Cân phải trải qua tôi luyện mới thành thành nhân tài, tức là
+0.219	0.500	0.498	trong cuộc đời phái gấp trắc trở, khốn đốn, mới có thành tịu.
+0.271	0.477	0.517	- Vê cá tính thường có khuyết điểm đầu voi đuối chuột, mơ
+0.216	0.455	0.424	hồ thiếu rõ ràng, hoặc tâm có dư mà lực không đủ.
+0.271	0.408	0.193	(5) Kiếm phong kim:
+0.271	0.385	0.517	Kim tử cục ở cung Thân và cung Dậu là Kiếm phong kim tử
+0.216	0.363	0.387	cục, can cung mệnh là Nhâm Thân, Quý Dậu.
+0.264	0.340	0.271	Ý tượng của Kiếm phong kim:
+0.216	0.252	0.338	cầu tiến hơi thái quá hoặc quá bức thiết.
+0.279	0.230	0.506	- Có thể làm được những điều không thế, nên thường trở thành
+0.223	0.208	0.558	thân tài trong các lãnh vực chuyên môn, bản thân tôi luyện cùng nhiêu
+0.223	0.183	0.472	hì bản lãnh càng thâm sâu, tõ chất chuyên nghiệp càng cao.
+0.279	0.163	0.171	(6) Thoa xuyến kim:
+0.271	0.140	0.517	Kim tử cục ở cung Tuất và cung Hợi là Thoa xuyến kim tử
+0.216	0.098	0.160	KHẨM THIÊN BÌ NGHI
+0.758	0.088	0.022	45

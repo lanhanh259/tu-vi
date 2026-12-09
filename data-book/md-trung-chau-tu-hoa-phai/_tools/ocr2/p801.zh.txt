@@ -1,0 +1,20 @@
+0.308	0.919	0.385	vin nay lic nio moi chuytn bitin t502 C6 the luin doin, it nhat phas
+0.308	0.897	0.285	qua luru nien cung Thin, mdi co co hfi chuy En bitn
+0.349	0.855	0.092	Vi du thue te s：
+0.349	0.833	0.344	Minh tao sinh nam Ki Mii, thufe im nam, Lai rhan cung la
+0.310	0.811	0.385	cung phiic dirc cia nguyin cuc, cung phic durc chi ve tur tuing va
+0.308	0.790	0.385	quan nifm cia bin thin, phic im aia 86 tien, Sm dic va huing thu.
+0.308	0.768	0.082	（Xem hinh 45）
+0.310	0.729	0.046	HICDIC
+0.410	0.582	0.049	Hoa l ewx
+0.667	0.530	0.023	TUAT
+0.485	0.325	0.031	H.48
+0.349	0.286	0.349	Trong cung c6 cic sao Tir Vi Thit Sit, Vin Khiic, Di La. Nhumg
+0.308	0.264	0.390	Van Khic H6e Ki Inim sinhg Iai ty Hbe Ki: Tir Vi, That Sit chi vE li
+0.308	0.241	0.387	nurong cao va co xung iuc: lai ding d6 voi Di La, Bi La hda khi lim
+0.308	0.222	0.387	“ki". la tien thien c nihin s tro ngii, dinh din, va co tinh trang boi rsi，
+0.305	0.199	0.390	kho xir, hubing h6 c6 sao H6a Ki ［ndm sinhj cin ty H6a Ki, o dat Ti Ma
+0.308	0.177	0.387	Ia “Sbch Mi Ki” 折馬忌Noi mjt cach dom giin, netu minh tao khong
+0.308	0.157	0.331	biet tu tiet che duc niem, se dl lamn tin phic kini cia ban thin.
+0.308	0.116	0.077	THIEN CO LIIAK
+0.669	0.109	0.021	801

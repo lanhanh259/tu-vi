@@ -1,0 +1,34 @@
+0.207	0.937	0.158	- Nguyên văn:
+0.214	0.916	0.277	*1****,4$21
+0.211	0.895	0.433	Tham Lang hội sát vô cát diệu, đô tể chi nhân.
+0.209	0.871	0.138	- Dịch nghĩa:
+0.211	0.850	0.522	Tham Lang gặp sát tinh, không có sao cát, là đồ tế.
+0.209	0.828	0.115	- Chú giải:
+0.211	0.806	0.641	"Liêm Trinh, Tham Lang" gặp sát tinh là đúng; Hóa Kị thì
+0.136	0.783	0.281	càng đúng. (Xem hình 194)
+0.209	0.742	0.154	- Nguyên văn:
+0.216	0.721	0.450	*R7*9883*2*,******
+0.214	0.698	0.641	Tham Lang Tí Ngọ Mão Dậu, thử thiết cẩu thâu chi bôi, chung
+0.138	0.677	0.209	thân bất năng hữu vi.
+0.209	0.654	0.142	- Dịch nghĩa:
+0.211	0.632	0.641	Tham Lang Tí Ngọ Mão Dậu, là bọn trộm cắp, suốt đời chẳng
+0.135	0.608	0.132	làm được gì.
+0.209	0.586	0.116	- Chú giải:
+0.214	0.565	0.637	Luận đoán này còn có chỗ chưa rõ ràng. Theo sự tương
+0.138	0.542	0.713	truyền của phái Trung Châu, người sinh năm Tị, Dậu, Sửu mà mệnh
+0.136	0.519	0.717	ở cung Sửu thì đúng. Bốn cung Tí, Ngọ, Mão, Dậu gọi là cung "Tứ
+0.138	0.497	0.715	Vượng"; hỏa vượng ở cung Ngọ, kim vượng ở Dậu, mộc vượng ở
+0.138	0.475	0.713	Mão, thủy vượng ở Tí. Phái Trung Châu không lấy cung vượng của
+0.138	0.452	0.713	kim cục, mà lấy cung Sửu Mộ Khố, ngay cả Vương Đình Chi cũng
+0.136	0.430	0.193	không biết tại sao.
+0.209	0.385	0.154	- Nguyên văn:
+0.214	0.364	0.324	*Rt****,****-; in.
+0.214	0.342	0.608	Tham Lang gia cát tọa Trưởng Sinh, thọ khảo vĩnh như Bành Tố.
+0.207	0.320	0.146	- Dịch nghĩa:
+0.209	0.297	0.643	Tham Lang thêm sao cát tọa ở cung Trưởng Sinh, chủ về sống
+0.138	0.275	0.183	thọ như Bành Tổ.
+0.207	0.251	0.117	- Chú giái:
+0.209	0.230	0.643	Thêm sao cát là nói Thiên Khôi, Thiên Việt, Tả Phụ, Hữu Bặt.
+0.129	0.208	0.522	Nếu thêm Văn Xương, Văn Khúc thì không đúng.
+0.136	0.140	0.230	KHẨM THIÊN GIÁM BÍ CÁP
+0.799	0.134	0.043	SS3

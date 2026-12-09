@@ -1,0 +1,34 @@
+0.187	0.936	0.671	Neu Thien Ca b cung Diin, hbi chieu Thifn L.inm. thi w he
+0.106	0.912	0.096	con trai.
+0.187	0.890	0.671	“Thien Co, Cu M6n"， chi vE met nguoni: cothem cac sao cAl.
+0.107	0.867	0.756	chi ve co hai nguihicon,nhumng phai cho lam con thira t holcd
+0.109	0.842	0.331	rifng nfu khong se khd nudi.
+0.189	0.823	0.676	Thien Co, Thien Lurong & cung Thin, chi vE os hai ba cony b curg
+0.109	0.800	0.706	Tuat thi chi vE cd motcon trai nhiflu con gAi cing chu ve sinh non.
+0.189	0.751	0.179	（3） Thai Duong
+0.191	0.727	0.678	Thai Dumg & cung nir ni.co Cu Mon hoi chieu ma Thai
+0.109	0.704	0.760	Duromg mifu vurpmg chu vi con cai thong minh, c the sang lap su
+0.109	0.681	0.762	nghip.pap Lac, Quyan. Khoa hoac Van Xum& Van Khic,chu ve s
+0.109	0.657	0.259	tai noi nanp. bien lusn.
+0.191	0.634	0.639	Thai Duong lac ham d cung tir nir, bat loi cho con truong.
+0.191	0.611	0.682	Thai Duong Hoa Ki. chi vE con cai nhifu benh.dau; Bap htr
+0.109	0.588	0.766	sat, sao hinh, Dia Khbng, Dia Kiep, chi ve con hinh khhc, chi co mol
+0.109	0.562	0.095	con trai.
+0.191	0.539	0.686	Thai Durong doc toa, mieu vupng, khbng co sdt tinh, chi ve
+0.109	0.515	0.179	tam con tro len.
+0.191	0.492	0.686	Thai Duong, Thai Am, chi vE bdn, nam con gAp sat tinh,chd
+0.109	0.467	0.318	vE chi con hai ba ngubi con.
+0.189	0.443	0.690	"Thai Duong, Cu Mon"， chi ve ba ngubi, sinh con khd nudi；
+0.111	0.419	0.768	Hda Lbc thi chi vE con quj hiEn: Cu Mbn Hba Loc ma Thai Dumg
+0.111	0.396	0.768	Hoa QuyEn,trai lai nen cain than trong vifc nubi duong, day df, neu
+0.109	0.370	0.396	khong con chi se cao ngao. pha tan.
+0.191	0.346	0.688	Thai Duong Thien Luong d cung Mao, chi vE ba cun; dcung
+0.109	0.323	0.770	DAu, chi vE hai con; 8ap sat tinh, d& bi sinh non, sinh thieu thang
+0.109	0.298	0.770	con cai de xa cha mei Bup Van Xuomng, Lbc TSn, chi ve in chi ho
+0.109	0.274	0.686	hanh deu co thanh tich tot, con co tinh nguyen thc cuc manh.
+0.189	0.227	0.146	（4） Vi Khdic
+0.191	0.201	0.690	Vi Khiic nhap cung tir nd, chi vE ke that, nhi phong sinh con
+0.109	0.177	0.773	trai, chinh that phain nhieu chl sinh con gAi: chu ve con cai cuans
+0.107	0.154	0.390	truc, nhung xir su khdng hba hop.
+0.191	0.130	0.692	Vi Khic chi vE khdc, g4p That Sat va Hoa Ki chuvf sh
+0.109	0.108	0.140	thitu thang.

@@ -1,0 +1,57 @@
+0.211	0.938	0.333	Cánh gia cát diệu trùng tương hội,
+0.211	0.915	0.324	Thực lộc hoàng triều quán cố kim.
+0.211	0.893	0.123	Dịch nghĩa:
+0.211	0.871	0.355	Hai sao tôn quý chiếu mệnh cung,
+0.211	0.849	0.394	Thanh cao họa mãi không xâm phạm,
+0.211	0.827	0.349	Lại thêm sao cát trùng tương hội,
+0.214	0.805	0.320	Lộc ăn triểu đình quán cổ kim.
+0.140	0.764	0.051	TỪ NỮ
+0.290	0.764	0.023	TI
+0.312	0.764	0.078	PHU THÊ
+0.454	0.765	0.132	NGO HUYNH ĐẸ
+0.639	0.764	0.094	MÙI MỆNH
+0.803	0.765	0.049	THẢN
+0.140	0.750	0.115	Thiên Lương hãm
+0.320	0.750	0.101	Thất Sất vượng
+0.682	0.751	0.109	Liêm Trính miếu
+0.140	0.695	0.078	TÀI BẠCH
+0.271	0.695	0.039	THIN
+0.320	0.693	0.331	Một ví dụ về cách cục "Từ Phú triều viên"
+0.678	0.694	0.076	PHỤ MÀU
+0.813	0.695	0.037	DẠU
+0.140	0.683	0.072	Từ Vi bình
+0.138	0.669	0.131	Tbiên Tưồng vượng
+0.140	0.626	0.074	TẠT ÁCH
+0.271	0.627	0.041	MÃO
+0.679	0.627	0.085	PHÚC ĐỨC
+0.807	0.626	0.043	TUẤT
+0.140	0.614	0.107	Thiên Cơ vượng
+0.680	0.614	0.109	Phá Quần vượng
+0.140	0.602	0.090	Cự Món miều
+0.139	0.558	0.074	THIÊN DI
+0.275	0.557	0.035	DÀN
+0.320	0.560	0.084	GIAO HỮU
+0.456	0.557	0.039	SỬU
+0.653	0.558	0.127	TI ĐIÊN TRẠCH
+0.817	0.557	0.031	HỢI
+0.140	0.544	0.109	Tham Lang hình
+0.322	0.544	0.107	Thái Dương hâm
+0.322	0.535	0.092	Thải Ảm miếu
+0.501	0.540	0.103	Volk Phi mie
+0.680	0.545	0.109	Thiên Đồng miễu
+0.456	0.483	0.078	H.124
+0.211	0.443	0.643	Theo Vương Đình Chi, người xưa lập cách cục này quá xem
+0.136	0.420	0.721	thường chính diệu của cung mệnh, lại lấy sao hội chiếu làm quý, vì
+0.138	0.397	0.622	vậy đây là cách cục thuộc loại khiên cưỡng, không đáng tin.
+0.211	0.375	0.643	Thông thường các sách Đẩu Số đều suy tôn Bắc Đẩu chủ tinh
+0.136	0.353	0.719	Từ Vi và Nam Đẩu chủ tinh Thiên Phú, cho rằng cung được hai sao
+0.135	0.330	0.719	tôn quý này đến hoặc hội chiếu nhất định sẽ cát lợi, điều này là do
+0.135	0.306	0.690	quá xem trọng cách đánh giá Tử Vi và Thiên Phủ trong thư tịch cổ.
+0.214	0.286	0.637	Như nói Tử Vi là "cái linh thiêng của vạn vật" (5 th ≥ X vạn
+0.136	0.263	0.715	vật chi linh); "là ngọn nguồn của hữu dụng" (3 đ M XM :đ nãi hữu
+0.136	0.239	0.715	dụng chi nguyên lưu); "nắm bộ máy của tạo hóa" (7 li thiề1k chường
+0.135	0.218	0.715	ác cơ tạo hoá); "giáng phúc các cung, tiêu trừ trăm ác"
+0.135	0.195	0.713	(i* 8 Mi, fề 4 5 8 chu cung giảng phúc, năng tiêu bách ác); và Thiên
+0.135	0.173	0.715	Phủ là "là sao Nam Đẩu có thể giải ách tăng thêm tuổi thọ"
+0.135	0.152	0.674	(3# + 94 2 xE# <1 Nãi Nam Đầu giải ách diên thọ chi tinh), v. v...
+0.137	0.110	0.229	KHÁM THIÊN GIÁM BÍ CÁP

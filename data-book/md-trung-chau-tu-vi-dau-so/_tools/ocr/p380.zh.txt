@@ -1,0 +1,35 @@
+0.194	0.929	0.676	Nsu Thai Am co Hton Tinh wa Pa La AinR Ai hu homew
+0.118	0.905	0.749	tim ban ron, vat va. Neu co Kinh Durong va Linh Tinh dong do. thi
+0.116	0.882	0.751	then duai li hudmg vinh vien khang bao Bio hai liong, de khien to
+0.116	0.857	0.620	nghi ngoi nhieu va cam thay doi ngvoi that qua biluy.
+0.197	0.836	0.674	*Thai Am, Thien Cor dong d6, chi vE hinh than luon ban vin
+0.119	0.811	0.750	tur turing thi nhieu lic suy nghi thieu sau sac,nhug thich cuoc song
+0.119	0.779	0.123	thanh tinh.
+0.199	0.764	0.674	"Thai Am, Thai Duong” dong do, rat co phurox, nhumg"ritso
+0.112	0.736	0.759	phrtce" aday la nha rong doi co rait phieu Hs Bhieu inh thin tienh ow
+0.197	0.717	0.676	"Thai Am, Thien Dong" ding do, chi vE co sinh hoatr trh
+0.119	0.686	0.123	cam thivi.
+0.199	0.640	0.170	（9） Tham Lang
+0.199	0.618	0.674	Tham Lang thi cung phic dirc, nhap mieu, chi ve chim dim
+0.119	0.595	0.754	trong hurimg thu vat chat, tinu sic, hoac chim dam trong nghe thuit
+0.117	0.566	0.222	ton giao hay triet li.
+0.199	0.544	0.676	Thong thurog, Tham Lang co cac sao dao hoa hoi hop thi
+0.117	0.520	0.758	chim dim trong tiru sic; Tham Lang co cac sao van hbi hop thi chin
+0.119	0.496	0.756	dam trong nghe thuat, Tham Lang co cac sao khong, Hoa Cai hon
+0.117	0.473	0.507	hop thi chim dam trong ton giao hay triet li.
+0.199	0.447	0.678	Tham Lang thi cung phic dirc, co sao cat hoi hgp, chu ve
+0.119	0.422	0.756	menh tao co phong cach thu vi u mac, thich noi dia. Neu khding so
+0.117	0.398	0.758	sao cat ma lac ham, thi chi ve sinh hoat vat chat khong du, nhung
+0.117	0.375	0.479	phong cach thi vi, u mac khong thay d6i.
+0.197	0.349	0.680	Tham Lang co cac sao phu, ta cat hoi chieu, chi vE huring tu
+0.117	0.329	0.179	vat chat du dat.
+0.199	0.300	0.678	Neu Tham Lang co Kinh Duromg, Da La, Dia Khong, Dia Kip.
+0.117	0.276	0.760	Dai Hao, Thien Hinh hoi chieu, thi hay noi gin, tranh chip, sek
+0.117	0.252	0.762	hoat vat chat va sinh hoat rinh than deu thieu; st thich cing thin w
+0.116	0.232	0.205	the tuc va duc lac.
+0.197	0.204	0.680	NElu Tham Lang co Hoa Tinh, Linh Tinh hoi chiet, ve huteg
+0.112	0.178	0.765	Iac thi khong co anh huring gi, van gioing truiong hop rrien. rtv
+0.114	0.155	0.514	chi vE co tinh voi vang nong nay. cimg ran.
+0.195	0.113	0.150	（10） Cu Mon
+0.194	0.080	0.683	Cu Mon la am tinh, nen khi thdi cung phic dic, d tl
+0.112	0.043	0.252	KHAM THIEN GIAM MI CAP

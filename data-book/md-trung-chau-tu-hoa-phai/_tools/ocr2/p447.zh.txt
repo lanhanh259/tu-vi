@@ -1,0 +1,34 @@
+0.308	0.919	0.236	4.12. HINH PHG CCA THIEN LUONG
+0.346	0.879	0.241	4.12.1. Y tuong co bin cia Thitn Luong
+0.349	0.835	0.067	Gi6i thieu|
+0.346	0.811	0.349	Thien Luong thufe duong tho, hoa khi lam "am tinh"， chi ve
+0.305	0.791	0.392	tho, chi vE quy. lh sao thanh cao. C6 the dung "phing hung hoa cht".
+0.305	0.769	0.390	"gip nan thi mang Lai diem Linh'，vi phai bifu hifn the dung cit hoa，
+0.305	0.747	0.390	nen nguoi co Thitn Luong tha mfnh de ghp nan nho, sau d6 Thien
+0.305	0.726	0.264	Long moi phat huy thc dung gili ach tri ngn
+0.346	0.684	0.351	Ngubi c6 Thien Luong thd minh, tinh tinh Joi lac, tuong mao
+0.308	0.662	0.387	don hfu, vimg ving, khiemn tin le df, cong chinh vo tu, gip chuytn
+0.305	0.640	0.390	rit qud quyet, co phong thki danh sl. vul ve giup ngubl, xir su co
+0.308	0.620	0.387	nguyen thc, tdm dia thifn luong, thich nghitn cina ton giho, menh li
+0.308	0.596	0.223	hoc, triet hoc, cung de tiep cin tin gibo.
+0.346	0.577	0.067	Dicdifm：
+0.346	0.552	0.349	（1） Thien Luong Ih sao "lo nhin'， cho nin ngubi co Thien
+0.308	0.530	0.387	Luong thi menh co phong thdi truing gih, hinh sy ving vang, khi
+0.305	0.512	0.390	di xic dinh muc tieu se tfn Iue dE dat tot: vi lh sao "15o nhan"， nen
+0.308	0.488	0.149	di c6 10i suy nghi yun vit.
+0.346	0.468	0.349	（2） Thien Luong, thich hop lim thiy giko, cing c6 the dim
+0.308	0.444	0.387	nhifm chire wu co danh vong, co dia vi vi tinh chit thanh cao, nen co
+0.308	0.423	0.387	the Tam gibo su, thim phin, luit su... dE phat huy tinh chat thanh
+0.308	0.401	0.387	cao: di la sao chi vE thanh cao, vi vay thuong khong thich cong vitc
+0.308	0.379	0.387	kinh doanh mua ban: nhung neu nhjm chirc trong co ciiu thuong
+0.308	0.355	0.385	nghiep thi thich hop lam cing vike kife tokn, thiim tra, gidm sit （thu
+0.308	0.335	0.208	chi tai chinh, dur todin va quyet toin）.
+0.346	0.315	0.067	Hinh thit：
+0.346	0.291	0.349	（1） Hinh ding tubng mpo ving ving, thuanth ti, trin cao, con
+0.305	0.271	0.154	c6 khuynh hurGng hoi dau
+0.346	0.249	0.262	（2） Dai bieu cho be vi co thE la da diy, ci the.
+0.349	0.226	0.074	Vi tri dja l：
+0.349	0.200	0.346	C6 thu, dao guin, chia mieu, mo co, phong in cao cap, tiem
+0.308	0.182	0.105	an lon, nha khach
+0.308	0.133	0.077	THIEN CO LIAN
+0.667	0.128	0.021	47

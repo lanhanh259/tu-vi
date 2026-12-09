@@ -1,0 +1,32 @@
+0.219	0.920	0.569	khong giai quyet duoc, binh thuring lubi bitng, tinh tinh/khong cGi
+0.219	0.897	0.569	mo, nhumg cing co the vat va vi ngubi khac ma khong than oan, wa
+0.219	0.875	0.569	huong thu, khong gitr duoc tftn, tieu xii tftn cia minh tao, thi sin
+0.219	0.852	0.569	cia menh tao se de lai cho con chi. Menh tao khang nin hop tac, hop
+0.216	0.830	0.480	tac rit kho kiem tien; neu co dao hoa, phai ding tien mua.
+0.275	0.808	0.513	Cung tir nik phi Hoa Ki nhap cung phic dire xung cung tai
+0.216	0.785	0.572	bach, la y tuong: neu menh tao hop tic voi ban be, ban thain ban be
+0.216	0.767	0.108	se bi bat loi.
+0.275	0.720	0.379	Cung tir nir phi H6a Ki nhip cung phu miu：
+0.275	0.697	0.513	Con chi thien Iomg, khong lam chuyfn xifu, true tinh, hieu
+0.216	0.677	0.569	thuin vGi cha me, stic khoe cia con csi khong tot, nhitu benh dau，
+0.216	0.653	0.572	vin khi kem; khong duoc bac truimg boi nang do. Ntr mfgnh thuing
+0.216	0.632	0.569	kh6 sinh, hole sau khi sinh con co the khong dugc khbe, hobe ft con
+0.216	0.610	0.572	chi. Ni menh neu la Van Xuong Hoa Ki hay Liem Trinh H6a Ki o
+0.216	0.588	0.569	cung phu mlu, lh y tugng: phai sinh mb; co berh kin vit tinh duc.
+0.216	0.565	0.569	Hanh han din cung niy, la tuong bi gihm bot, tGm.that: dich ma, lang
+0.216	0.545	0.569	bat tha huong. Ntu cung phu mau chuytn phi H6a Ki nhgp cung ti
+0.216	0.522	0.572	no. la g tuong: tinh tring lodng: xudt ngool co tai ich, su df vi con
+0.216	0.498	0.572	cai, hole giai the viec hin hop, hop tac （Liy tinh Jinh phi Hoa Loc de
+0.216	0.477	0.108	quydt dinh）.
+0.275	0.433	0.249	5.5.5. Cung tai bach phi hoa
+0.275	0.388	0.264	（1） Cung tai bach phi H6a Lic：
+0.279	0.367	0.383	Cung tai bach phi Hoa Locnhap cung menh：
+0.275	0.345	0.513	Minh tgo dua vio bin than de kitm tfen, kitim dugc titn, se
+0.219	0.323	0.569	pldt tai: kiem duoc thi cang ding dugs, se rat “co the dien"！ Tinh
+0.216	0.302	0.576	hinh von lieng khs roit, se diu,tur nhitu vin vao sur nghifp lam an，
+0.216	0.278	0.342	kha ning thu hi von c6 tin suit rit cao.
+0.279	0.235	0.413	Cung tai bach phi Hoa Loc nhip cung huynh de：
+0.279	0.212	0.509	Minh tgo mang tfen kitm durgc dingtrong sinh hogt gia dinh，
+0.216	0.192	0.572	c tien caing se tro giip anh chi em, kha rong rai voi ban than, doi
+0.216	0.168	0.572	voi ban be tuy trong tinh nghia, nhung ve tien bac thi hoi keo kift，
+0.219	0.147	0.413	Nic ra ben ngoai phin nhieu deu da ban be chi tra.

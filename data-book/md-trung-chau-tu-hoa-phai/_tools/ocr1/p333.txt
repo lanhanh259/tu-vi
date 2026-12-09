@@ -1,0 +1,33 @@
+0.275	0.920	0.398	Cung mệnh phi Hóa Khoa nhập cung tài bạch:
+0.275	0.897	0.513	Thu nhập bình ốn, có tiên tiêu xải bình ổn, tuy không nhiều.
+0.212	0.877	0.576	nhưng cũng không thiếu, cân đổi thu chi, tiên có được có thế dự
+0.212	0.853	0.572	kiến, như tiền lương; lúc thiểu tiên dùng thì có thể xoay sở được.
+0.216	0.832	0.572	thường thường lúc quan trọng tiên mới được điều đến, phần nhiều
+0.212	0.810	0.576	là tiên lương của công việc kĩ thuật chuyên môn; sẽ tiêu tiên vì tình,
+0.216	0.788	0.572	vì thế diện; thái độ xử sự hiên hòa lễ độ, có lí tính; đối với người phối
+0.212	0.765	0.424	ngẫu, người yêu sẽ tạo ra bầu không khi lãng mạn.
+0.275	0.722	0.387	Cung mệnh phí Hỏa Khoa nhập cung tật ách:
+0.271	0.702	0.517	Cơ thế cân đối, không cao to lầm, thế chất tốt, ít sinh bệnh.
+0.216	0.677	0.572	mắc bệnh cũng dễ chữa; có quý khi, gặp nạn tai có thế được quý
+0.216	0.653	0.572	nhân trợ lực; tính khí tốt, hiên hòa lễ độ, đối với cha mẹ, trưởng bối
+0.216	0.632	0.572	đêu rất tôn kính; thích bàu không khí lãng mạn; phòng khách trong
+0.212	0.612	0.572	nhà sửa sang sạch sẽ, ngăn nắp, ấm cúng: mở tiệm nhỏ gọn mà đẹp.
+0.227	0.587	0.550	ăn phòng làm việc hay công ti đêu sạch sẽ nhưng không lớn; thá
+0.227	0.567	0.390	ô đối với đảo hoa hiên hòa lễ độ, không tùy tiện
+0.275	0.520	0.398	Cung mệnh phi Hóa Khoa nhập cung thiên di:
+0.275	0.497	0.513	Ở bên ngoài có danh tiếng tốt, có quý nhân, dễ được người
+0.216	0.475	0.572	khác giúp đỡ, thái độ xử sự hiên hòa, có thể phùng hung hóa cát; thu
+0.216	0.452	0.572	nhập bình ổn, nhưng không nhiều lắm, có lợi nhỏ; cách xử sự trong
+0.212	0.432	0.260	hôn nhân, tinh cảm rất li tính.
+0.275	0.387	0.390	Cung mệnh phi Hóa Khoa nhập cung nô bộc:
+0.275	0.365	0.513	Thái độ xử sự tốt, không so đo tính toán, không cõ gây sự chủ
+0.216	0.343	0.572	ý; có thế được bạn bè tương trợ, bạn bè là quý nhân, bạn bè hiên hòa
+0.216	0.322	0.572	lễ độ; có sở học chuyên môn, anh chị em có tài năng, danh tiếng:
+0.216	0.298	0.435	quan hệ tốt với chủ, bạn bè, đông sự, xử sự hòa hợp.
+0.275	0.253	0.401	Cung mệnh phi Hóa Khoa nhập cung quan lộc:
+0.271	0.230	0.517	Chuyên tâm học hành và làm việc, hòa hợp với bạn học, đồng
+0.216	0.210	0.572	sự, đồng nghiệp; Chuyên tâm học hành và làm việc, hòa hợp với bạn
+0.216	0.185	0.572	học, đồng sự, đồng nghiệp; nên đi làm hưởng lương, công việc thuận
+0.216	0.165	0.572	lợi, nên theo làm việc trong lãnh vực văn hóa, giáo dục, nghề nghiệp
+0.216	0.117	0.030	334
+0.491	0.122	0.297	TRUNG CHÂU TỪ VI ĐẢU SỐ - TẾT HÓA PHÁI

@@ -1,0 +1,38 @@
+0.211	0.938	0.643	Do đó nếu nói tố hợp tinh hệ của cung huynh đệ là phô bày
+0.138	0.914	0.717	cá một đại gia tộc, dùng để quan sát tình huống thế hệ bề ngang của
+0.137	0.892	0.719	mệnh tạo, thì tố hợp tinh hệ của cung phụ mẫu và cung từ nữ là một
+0.136	0.872	0.721	biểu đồ theo chiều dọc, dùng để quan sát từ ông tổ đến cha mẹ, rồi tử
+0.136	0.848	0.717	cha mẹ đến con cái, cà một dòng họ truyền tử đời trước sang đời sau.
+0.209	0.826	0.647	Ngày nay chế độ đại gia tộc theo kiểu phong kiến đã sụp đổ,
+0.136	0.805	0.719	kết cấu của tinh hệ ở cung tử nữ và tam phương tử chính đương
+0.136	0.782	0.721	nhiên đã mất đi một số ý nghĩa ban đâu. Nhất là cung nô bộc, ngoại
+0.133	0.759	0.721	trừ dùng để xem mối quan hệ với nhân viên làm thuê và người dưới
+0.133	0.736	0.721	quyền, ngày nay còn dùng để quan sát quan hệ bạn bè, đương nhiên
+0.133	0.715	0.721	sẽ cảm thấy quá cách xa cung tử nữ. Vì vậy trong thực tế ứng dụng,
+0.133	0.692	0.479	càng cần phải định ra một số nguyên tắc khác.
+0.205	0.669	0.649	Sự tương quan hợp lí nhất giữa hai cung, đó là lấy sự quan
+0.133	0.647	0.723	sát "mối quan hệ gia tộc" như trước kia cải biến thành quan sát địa vị
+0.133	0.625	0.721	xã hội. Bởi vi từ các tinh trạng tốt xấu của cha mẹ, nhân viên làm
+0.131	0.602	0.723	thuê và bạn bè, cho tới con cái của mệnh tạo, có thể luận đoán ra địa
+0.133	0.580	0.721	vị xã hội của họ. Ví dụ như, nếu ba cung đều cát, thì mệnh tạo phải là
+0.133	0.556	0.721	người lúc nhỏ được cha mẹ nuôi dạy khá tốt, bản thân cũng được
+0.133	0.533	0.721	bạn bè giúp đỡ ùng hộ, đồng thời còn được nhân viên làm thuê trợ
+0.131	0.511	0.723	lực, đến trung niên thì phát triển sự nghiệp, đến vãn niên có con cái
+0.133	0.489	0.721	có thể kế thừa sự nghiệp của cha ông. Người này là mẫu người điển
+0.133	0.465	0.721	hình của loại "lúc nhỏ là thiếu gia, lúc già được gọi là lão gia", có địa
+0.133	0.444	0.502	vị xã hội như thế nào chắc là không cần phải nói.
+0.205	0.421	0.649	Nếu cung phụ mẫu và cung giao hữu đều không cát tường,
+0.133	0.397	0.721	nhưng cung từ nữ thì có cát tinh tụ tập, như vậy có thể luận đoán
+0.133	0.374	0.721	mệnh tạo rất có khả năng phải trải qua gian lao vất và, rồi mới tay
+0.133	0.351	0.721	trắng tạo nên sự nghiệp, sau trung niên ít nhất cũng có địa vị vào
+0.133	0.330	0.160	hạng trung lưu.
+0.205	0.306	0.649	Dựa vào điểm suy đoán này, có thể trợ giúp chúng ta luận
+0.136	0.284	0.719	đoán ra vận trình của bản thân mệnh tạo. Ngược lại, từ vận trình của
+0.136	0.262	0.721	bản thân mệnh tạo cũng có thể luận đoán ra con cái của mệnh tạo có
+0.136	0.239	0.218	thành tựu hay không.
+0.209	0.215	0.647	Ví dụ như, nếu cung phụ mẫu cát, cung mệnh cũng cát, cung
+0.135	0.192	0.719	giao hữu không xấu, nhưng cung từ nữ lại rất xấu, thế thì, có khả
+0.137	0.170	0.718	năng không có người kế thừa, cũng có thể là con cái bất tài, phẩm
+0.137	0.151	0.150	hạnh quá kém.
+0.140	0.105	0.037	276
+0.464	0.099	0.391	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

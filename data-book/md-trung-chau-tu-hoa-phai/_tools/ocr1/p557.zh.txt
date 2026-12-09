@@ -1,0 +1,37 @@
+0.212	0.918	0.379	nhau la hay "thoi phing ning luc cia minh”.
+0.271	0.895	0.517	（5） Quan he va ching cia nguti cung phic dirc thay H6a
+0.219	0.875	0.569	Quyitn ［nam sinh］ ha "cang thang" theo kieu thuing tinh, duong
+0.216	0.853	0.572	nhien, trong dd vin nghm bdo co tinh yeu ngoai vo chong （la menh
+0.216	0.832	0.572	tgo hay la ngubi phoi ngiu thi phai lujn giai them）； con tu H6a
+0.216	0.810	0.572	Quyin la do menh tao gay ra "cang thing"； rhung tu Hba Quytn co
+0.216	0.787	0.550	tinh chat "cai kh6 l6 cai khon" luc tim bifn phap giai quyet van de.
+0.268	0.765	0.520	（6） Cung phic dirc co Hoa Quyien ［nim sinh］ la ngubi v6 tam.
+0.216	0.742	0.572	ung dung thong thd, xem trong su huong thu va y vi cubc sbing：
+0.216	0.718	0.572	thuong thay ho tieu xai tien "nhanh chong" dE giai toa ap luc.Con
+0.212	0.698	0.576	Iic tur Hoa Quyin Ia dong thai phin img luc xung kich, cho nen
+0.216	0.677	0.572	khong thiy hien tuong vi huong thu ma tieu xai tien, nhumg co the
+0.216	0.655	0.576	se vi mot muc dich hay vi nhu cau dic bift nao do ma bieu hien
+0.216	0.632	0.576	trang thdi rft co humg thi cho nen khong loai trir truring hop se
+0.216	0.610	0.335	cim dim trong do mor thoi gian ngin.
+0.268	0.588	0.524	（7） Cung phiic dirc c6 Hba Quyin Tnim sinh］ la nguii co the
+0.223	0.565	0.558	huc hifn durge li tuong voi tan sult cuc cao; con tu Hoa Quyitn l
+0.219	0.545	0.517	ngubi dya vio sy chuyiin bitin caia holn cinh dE xem tinh hinh，
+0.275	0.498	0.283	（3） Cung phic dirc tuw H6a Khoa：
+0.275	0.477	0.509	Cung phdic dic tu Hoa Khoa se chlflu xa dsi cung （cung tai
+0.216	0.453	0.569	bach）， la y tugng: menh tgo se thuong thay ddi chi truong hay bifn
+0.212	0.433	0.576	phip giai quyat vin de, de dieu chinh, sir doi, hoje bi dip chd
+0.216	0.410	0.572	khong thoa dang do chc snc d cung tai bach tao tdc trong thoi gian
+0.216	0.388	0.572	dhau day th phuong chch rst thich ding. Cung phic dirc la cung vi
+0.216	0.367	0.572	quan trong lam hoa hoin chc dp luc trong cudc sling, cho nen truing
+0.216	0.345	0.569	hop thay Hoa Loc ［nim sinh）， la dam y vivat duc, day la lay vit duc，
+0.212	0.322	0.576	tinh duc lam phurong phap giai toa ap Iuc. Thuong hop c6 Hoa
+0.216	0.303	0.572	Quyin （nam sinhj, la ding phuong thdc tc chien toc thang dE giai
+0.216	0.278	0.572	quyEt viin de: gid thiet cic sao cung tir nir nang khi dao hoa, se
+0.216	0.257	0.572	khong loai tri truing hop ding "tinh qua dem" nhur la phuong cach
+0.216	0.235	0.572	thu giin tim trang cing thing nhug thong thuong minh tao se
+0.216	0.212	0.569	ding vin ding （nhur chay bo..） lam phuong cach giai toa ap Iuc，
+0.219	0.192	0.565	hon la diang cach kich liet vira kE. Con truong hop thiy Hoa Khoa
+0.216	0.170	0.569	［namisinh］， c6 the menh tao se ding cac phuong thire thuoe trang
+0.212	0.147	0.576	thai kha tinh nhu cim, ki, thi, hoa de lam cho tam tinh vui ve. Thuc
+0.212	0.098	0.030	＄38
+0.491	0.105	0.297	TRUING CHAU TO VI DAUSO -T（ HOA PHAI

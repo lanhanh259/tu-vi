@@ -1,0 +1,36 @@
+0.349	0.919	0.346	Cung huynh de thiy Hba Lic Nic lay cung quan Ioc lam
+0.310	0.899	0.387	chuin, la g tuong: ham mufn hifu biet bi khoa Lai; lay menh tao de
+0.308	0.874	0.210	noi, la thieu y niem chi ding hoc hoi
+0.349	0.854	0.346	Cung huyah de thiy Hbe Quyin: la thitlu ding Iuc va thieu
+0.310	0.833	0.382	d6 tich cuc trong chuyin hoc hoi: ly minh tao de noi, la nang hut
+0.310	0.811	0.382	tinh than kifm che, cin phbi duoe khoi ding mbi c6 the phat huy，
+0.308	0.788	0.387	Hoa Quyen o "tha cung , lag tung: menh tao la nguoi kha bi dong
+0.308	0.768	0.390	di co hom mudn duoe thinh tunu thuimng thuing vin thaly thieia
+0.307	0.746	0.201	nang luc thuc hitn va su kitn nhin.
+0.349	0.724	0.346	Cung huynh de thiy Hoa Khow: lh tri thire va nang luc tinh
+0.308	0.702	0.387	thin khong c6 thuc luc ro ring thinh qui khong so rft, chi ldc dupc
+0.308	0.680	0.179	khoi dong. mot bdc l6 ro so hoc
+0.349	0.658	0.346	Cung huynh de thily HGa KF la ning Iuc tinh thin va theE luc
+0.310	0.636	0.382	ve khong duoc nhu y: de hifu sai nbi dung, hifu sai nguyin nghia，
+0.310	0.613	0.385	di hamn hoc tap, thim chi la rat thong tue, nhung lai kem ve phuong
+0.308	0.591	0.387	difn tieu hba kitin thirc, cho nln trong nbo se chit dsing tri thde nhur
+0.308	0.567	0.387	nei, trir phi duoc khoi d6ng v kich thich, mbi chinh li, sira sang, vil
+0.308	0.544	0.387	vay ma kto dal thol gian, cho nin khong loal trir se xay ro tinh
+0.308	0.524	0.333	huding hifu Jim, tpo thinh chuing ngai trong cbch bifu dat.
+0.346	0.481	0.215	2.2.3. Xem tii phi tir cang huynh de
+0.346	0.438	0.349	Trong Ti Vi Diu S5, cung huynh de ngogi trir ding dE lujn
+0.308	0.416	0.387	doin vE quan he anh em, no cin lh "kho tien'， sau khi cung ti ncr
+0.305	0.394	0.390	Iam tieu hao tifn bac, cung huynh de lh noi ket todn. Vi cung huynh
+0.308	0.372	0.387	de la cung vi difn trach cia cung thi boch, cho nin dia vi cia cung
+0.305	0.350	0.303	huynh de rat quan trong trong vifc luin dodn tai phi.
+0.346	0.328	0.349	Trong minh ban, dsi cung cia cung huynh de lh cung no box.
+0.308	0.308	0.387	tuyin huyrh no nay khs trong yfa. Cung tii bach la cira ngo cia
+0.305	0.288	0.387	hanh vi giao dich tien boc, di cira ngi nay co su qua lai phirc tap hay）
+0.308	0.266	0.387	don difu, nhung tien bec c6 dur gis hay khing mbi la dieu quan
+0.305	0.244	0.390	trong, ma cung vi kifm tra ten bec diy voi lh cung huynh de. Nhur
+0.308	0.222	0.385	chc ban da biet, cung vi tai bech cis cung din trach Ia cung huynh
+0.308	0.200	0.382	de. Dieu nay se khien cho ban j thirc durgc mai quan he mjt thie
+0.305	0.180	0.390	giina cung huynh df va cung ditn trach, vi cung huynh de la cung vi
+0.305	0.158	0.387	giao dich cia cung ditn trach Nhimg ngubi co nhieu nha, nhieu bat
+0.305	0.113	0.077	THIEN CO LEIAN
+0.667	0.106	0.021	135

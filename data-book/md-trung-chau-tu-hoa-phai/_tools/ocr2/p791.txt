@@ -1,0 +1,38 @@
+0.305	0.918	0.392	thê, cung tử nữ, cung nô bộc, hay cung phụ mẫu, thi người trong
+0.305	0.896	0.390	cung này rất có thể là một quý nhân rất quan trộng trong cuộc đời
+0.308	0.874	0.387	của mệnh tạo; nhưng nếu Hóa Khoa ở cung mệnh, vậy quý nhân của
+0.308	0.852	0.387	mệnh tạo chính là bản thân mệnh tạo, lúc gip phải vấn đề chỉ có thể
+0.305	0.832	0.390	dựa vào nỗ lực của bán thân, bình tâm tịnh khí và dùng cơ trí của
+0.305	0.808	0.390	mình để hóa giải nguy co. Nhưng vi bản thân chính là quý nhân, cho
+0.305	0.788	0.390	nên ít khi họa bám vào thân, còn được cát vận cao chiếu, chuyện lớn
+0.305	0.766	0.221	hóa nhỏ, chuyện nhỏ hóa thành không.
+0.346	0.744	0.349	Hóa Khoa ở cung mệnh: Vậy quý nhân của mệnh tạo chính là
+0.305	0.722	0.392	bản thân mệnh tạo, lúc gặp văn đề, cũng chỉ dựa vào sự nỗ lực của
+0.305	0.699	0.392	bản thân, bình tâm tịnh khí và dùng cơ tri để hóa giải nguy co. Vì
+0.305	0.678	0.390	bản thân chính là quý nhân, cho nên ít khi gặp họa hoạn, còn được
+0.305	0.657	0.341	cát vận "chuyện lớn hóa nhỏ, chuyện nhỏ hóa thành không".
+0.346	0.635	0.349	Hóa Khoa ở cung phu thế: Người phối ngẫu là quý nhân, tức
+0.305	0.611	0.203	là sau khi kết hôn mới có quý nhân.
+0.344	0.589	0.354	Hóa Khoa ở cung tử nữ: Lúc trung niên, lão niên, con cái có
+0.305	0.567	0.390	thế thành là quý nhân, tức là có con cái hiểu thuận; lúc gặp chuyện.
+0.305	0.544	0.326	con cải có thể thay mình mà ra sức hoặc ra mặt giải quyết.
+0.346	0.524	0.349	Hóa Khoa ở cung tài bạch: Người có Hóa Khoa ở cung tài
+0.305	0.502	0.390	bạch, không cần phải xin tiên để cứu trong lúc khẩn cấp, nhưng lúc
+0.305	0.480	0.390	Sặp chuyện, có thể đựa vào cương vị công tác để xin giúp đỗ tử mỗi
+0.305	0.458	0.092	quan hệ giao tế.
+0.344	0.436	0.354	Hóa Khoa ở cung quan lộc: Sẽ không vi nguyên nhân trong
+0.305	0.416	0.390	công việc hay sự nghiệp mà gây ra chuyện khó khăn. Vì thái độ của
+0.305	0.394	0.390	mệnh tạo rất bình tĩnh ôn hòa, ít có vọng tường đột ngột; nên trong
+0.305	0.372	0.390	nghẽ nghiệp cũng ít xảy ra tai ách. Nhờ làm việc có phương pháp.
+0.308	0.350	0.387	cho nên lúc gặp chuyện thường có thể dựa vào năng lực của mình.
+0.305	0.328	0.228	tuần tự có lớp lang mà hóa giải nguy co!
+0.346	0.308	0.349	Hóa Khoa ở cung tật ách: Lúc xây ra tai ách, mệnh tạo sẽ nghĩ
+0.308	0.285	0.390	ra phương án giải quyê; với cách suy nghĩ "ý thức của bản thân
+0.308	0.264	0.387	chính là quý nhân của mình", cho nên mệnh tạo là người không nhỏ
+0.305	0.242	0.095	người khác cứu.
+0.346	0.221	0.349	Hóa Khoa ở cung điên trạch: Lúc cảm thấy nghi nan không
+0.305	0.200	0.390	biết phải làm sao, hoặc lúc xảy ra tai ách, nên điêu chinh hoàn cảnh
+0.308	0.177	0.387	nhà ở (sửa đổi phong thủy nội thất), hoặc mang bỏ các thứ linh tin).
+0.308	0.157	0.390	không dùng, dọn dẹp nhà cửa sạch sẽ, những động tác này có thế
+0.310	0.114	0.074	THCON
+0.672	0.104	0.021	797

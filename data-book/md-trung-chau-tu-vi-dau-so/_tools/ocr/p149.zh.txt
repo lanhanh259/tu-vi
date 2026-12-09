@@ -1,0 +1,38 @@
+0.138	0.937	0.585	khhc, lai con chi ve hinh phat; cat thi chi vE tr kem che.
+0.211	0.916	0.647	Ua cac sao cat, ua nhat la Vin Xurong, Van Khic. Ua d cac
+0.137	0.891	0.378	cung Dan, Ngo, Tuat, Than, Ti, Thin，
+0.209	0.871	0.499	Ki cac sao hung; ki nhat la d hai cung Siru, Mui.
+0.207	0.847	0.140	- Thien Dieu
+0.209	0.826	0.649	La sao cia Trung Thien; am thiy; chi ve phong luru; hung thi
+0.136	0.804	0.203	chi vE hpa sac tinh.
+0.209	0.781	0.649	Ua cac sao cat; wa d cac cung Dain, Nge, Tuat, Than, Ti, Thin.
+0.133	0.758	0.409	Rat ua d cac cung Mao, Dau, Tuat, Hoi.
+0.207	0.736	0.423	Ki cac sao hung: ki & hai cung Sini, Mii.
+0.205	0.714	0.142	- Thien Khdc
+0.207	0.690	0.651	La sao cua Trung Thien; duong kim; chi vE hinh khac, bi
+0.133	0.666	0.121	thurong ton.
+0.207	0.643	0.314	Chi mieu o ba cung Stru, Mao.
+0.203	0.623	0.123	•Thien Hu
+0.207	0.599	0.563	La sao cia Trung Thien; am tho; chi ve lo nghi vu vo.
+0.207	0.576	0.380	Chi mieu d ba cung Siru, Mao, Than.
+0.203	0.554	0.136	-Hong Loan
+0.207	0.531	0.649	La sao cia Trung Thien; am thuiy; chi vE hon nhan, hoi hop
+0.131	0.508	0.343	voi hung tinh thi chu ve dao hoa.
+0.207	0.487	0.556	Chi mieu d cac cung Siru, Dan, Mao, Thin, Tuat, Hoi.
+0.201	0.464	0.117	- Thien Hi
+0.205	0.440	0.651	La sao cia Trung Thien; durong thiy; chi va hi khanh
+0.129	0.418	0.610	（chuyen mimg）， hoi hop voi hung tinh thi chi ve dao hoa.
+0.205	0.396	0.557	Chi mieu d cac cung Stru, Dain, Mao, Thin, Tuat, Hoi.
+0.201	0.374	0.121	• Tam Thai
+0.207	0.350	0.649	La sao cia Trung Thien; duong tho; chi vE quy. La tiy ting
+0.129	0.330	0.138	cia chi tinh.
+0.201	0.306	0.103	•Bat Toa
+0.197	0.282	0.659	La sao cia Trung Thien; am thd; chi vE quy. La tiy ting cia
+0.129	0.263	0.099	chi tinh.
+0.197	0.238	0.121	• Long Tri
+0.199	0.215	0.658	La sao cia Trung Thien; duong thiy; chi vE khoa cir, cing
+0.129	0.193	0.146	sinh tai nghe.
+0.201	0.171	0.156	•PhugngCac
+0.205	0.146	0.651	La sao cia Trung Thien; duong tha; chia vE khoa cir cong
+0.127	0.101	0.045	152
+0.462	0.103	0.394	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

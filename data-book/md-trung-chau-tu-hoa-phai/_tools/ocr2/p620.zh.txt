@@ -1,0 +1,34 @@
+0.305	0.919	0.282	nguoi co ket ciu naycan phai thin trong dinh gii：
+0.346	0.897	0.277	• Cuie hop tac lam in niy co pham phip khing？
+0.346	0.874	0.349	• Do cung phu mau la cung vi tai bech cia cung n6 be, cho
+0.308	0.854	0.385	nen co the du kithn duoc ngubi hop tfc rat co the dua vao chuyin
+0.305	0.833	0.133	hop tac de bo tii rieng
+0.346	0.811	0.349	• Difu ding lo nhat la, mot khi Iue thc dung cia H6a Ki phat/
+0.308	0.790	0.385	ding, se bft diu gieo rac mim ming lo au noi mit cach khkc, batl
+0.308	0.766	0.387	Iudn co kiein duoc tien hay khing thi dhy cing la diem bho se xdy ra
+0.308	0.746	0.172	chuyfn khiein ban phai lo ling
+0.349	0.704	0.233	Lic Hoa Lic vi Hoa Ki nhip cung tir ni.
+0.346	0.684	0.349	LGc H6a Lde vi Hoa KI （cda dai vin hay lunu nien） nhip cung
+0.308	0.660	0.387	nie nGr, la y tuong: vifc hin vin hop tac rat co the mang lai cho bgn
+0.308	0.638	0.387	difu dang tifc va co the Lhmn cho ban mhc no. Kal chiu dia bln dang
+0.308	0.618	0.387	nay thurbng thuing. c nhifu co hbi tham du himn vin lam in, mua
+0.305	0.596	0.387	bin c5 phitu clng Ih mot hinh thdrc hop thc lam an, vi d cung Iien
+0.308	0.574	0.385	quan den tien bec Lai thlly Hs LAc, d6 lh y tuong ben can din tien
+0.305	0.551	0.387	bec, clng co the co co hoi kitim tin, rhung Hoa Ki se ket thdic tic
+0.308	0.527	0.387	dong cta Hoa LAc, mi H6e Ki Lai o cung ti niz la "thu cung'， nhat
+0.308	0.505	0.387	dinh se xung hutng "ngi cung.. gly sSn thit cho cung dien trach. Vi
+0.308	0.487	0.387	viy. ngubi co kit caiu nay. nen bo y dinh hop the llm in, cing dimg
+0.308	0.463	0.385	16 mang nhiy vho thi truing c6 phitu holke dfu co Llm an, vi khal
+0.308	0.441	0.177	ning lo v6n c6 tin suit cuxc cao
+0.349	0.397	0.203	Ti Phu hoic Hiru Bit o cung tirnir
+0.349	0.374	0.346	Bat Juin Ta Phu hay Hi Bbt xuit hitn o cung tk ni, deu la
+0.308	0.352	0.385	ditim trieu co Ioi vE hop thc Lic lip quan be giao tf voi ngubi khsc，
+0.308	0.330	0.385	Ta Phu hay Htu Bjt ma xust hifn o cung tir nir la o6 y nghia tich
+0.308	0.308	0.385	cut, nhung cube hop thc Lam in niy o6 kitimn duye tiin hay khing
+0.308	0.286	0.387	vin phai xem can cung tir nir phi hoa the nao ma dinh. NEu, no phi
+0.308	0.264	0.387	xust Hoa Lic va H6a Ki dfu nhip "ngi cung'. lag hsgng: ban co the
+0.308	0.241	0.174	hop tic hin viin lam an, co loi.
+0.349	0.199	0.185	Lic H6a Khoa nhip cung tir nir
+0.349	0.177	0.344	Lic H6a Khoa （cia dai vin hay lnu nitn） nhip cung tie ni, la
+0.308	0.155	0.387	y tuong: ho uri cho cuic hin vin hop tac Lam an nay, cing chi ve
+0.308	0.109	0.023	620

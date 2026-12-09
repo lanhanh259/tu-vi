@@ -1,0 +1,34 @@
+0.207	0.938	0.140	Nguyên văn:
+0.207	0.917	0.230	**TE3.#*i##5
+0.207	0.894	0.401	Kinh Dương Đà La, hữu kiểu trá thể thái
+0.207	0.870	0.123	Dịch nghĩa:
+0.207	0.849	0.415	Kinh Dương Đà La, có thần thái giả trá.
+0.207	0.824	0.097	Chú giải:
+0.207	0.803	0.655	Người có Đà La ở cung mệnh, chủ về người có răng khập
+0.129	0.781	0.735	khênh, không bằng phẳng. Người có Kinh Dương ở cung mệnh,
+0.129	0.757	0.731	phần nhiều chủ về bị tổn thương, tàn tật, ngũ quan đều thiếu đoan
+0.127	0.734	0.735	chính. Đà La tuy hình dáng hơi thô mạnh, nhưng cũng có thần thái
+0.126	0.712	0.081	giả trá.
+0.205	0.666	0.140	Nguyên văn:
+0.205	0.645	0.228	***#,xA2*1
+0.205	0.621	0.423	Nhược phùng Khôi Việt, tất cụ túc uy nghi.
+0.203	0.597	0.125	Dịch nghĩa:
+0.203	0.575	0.544	Nếu gặp Thiên Khôi, Thiên Việt, tất có đủ oai nghi.
+0.203	0.552	0.101	Chú giải:
+0.201	0.530	0.643	Thiên Khôi mặt tròn, Thiên Việt mặt vuông, đều có oai nghi.
+0.203	0.483	0.142	Nguyên văn:
+0.203	0.461	0.230	##=$,N+***s.
+0.203	0.437	0.431	Mệnh hội Tam Thai, tắc thập toàn mô phạm.
+0.203	0.414	0.127	Dịch nghĩa:
+0.203	0.392	0.478	Mệnh gặp Tam Thai, thì mẫu mực thập toàn.
+0.203	0.368	0.101	Chú giải:
+0.205	0.346	0.659	Liên quan đến "Tam Thai" có nhiều thuyết khác nhau, đáng
+0.127	0.323	0.735	tin hơn cả là, cung mệnh phải có "Tả Phụ, Hữu Bật gặp Từ Vi", hoặc
+0.125	0.299	0.737	"Tả Phụ, Hữu Bật giáp cung Thiên Phủ", thảy đều chủ về người có
+0.127	0.277	0.329	tướng mạo hình dáng oai nghi.
+0.203	0.232	0.144	Nguyên văn:
+0.203	0.209	0.308	s ·71,#A*,4***
+0.203	0.186	0.534	Phá Quân bất nhân, bôi hậu mi khoan, hành toạ yêu tà.
+0.203	0.164	0.127	Dịch nghĩa:
+0.121	0.114	0.043	108
+0.468	0.119	0.394	TRUNG CHÂU TỬ VI ĐÂU SỐ - TAM HỢP PHÁI

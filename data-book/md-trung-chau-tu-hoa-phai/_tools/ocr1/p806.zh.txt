@@ -1,0 +1,37 @@
+0.271	0.920	0.520	Nir menh tao noi minh luan lac phong tran la vi bi ap luc
+0.208	0.898	0.584	nuoi duing cha me. Xem menh ban co ngubi n6i, co gai nay xinh
+0.208	0.877	0.584	dep tre trung, ca tinh doc lap. co uy quyin linh dao, trong nghia
+0.208	0.853	0.584	khi.. ban be lai la nguoi trong tam giao curu luu... Thai Duong Hoa
+0.212	0.832	0.584	Quyien toa cung menh img khi tuong to lom, khong quy thi cing
+0.208	0.810	0.361	phd.. tel sao menh Jai trai ngugc nhur viy？
+0.268	0.788	0.528	Theo thuyat cia Tam Hop phai, thong thuong nir minh luan
+0.208	0.767	0.439	Iac chon yen hoa phai co nhing dieu kifn dudi day：
+0.264	0.743	0.528	1. Cung menh thay cdc sao dio hoa Thien Dieu, Ham Ti，
+0.216	0.722	0.576	Hing Loan, trong d6 Thien Dieu, Him Tri thuoe Ia thubc loal "dao
+0.212	0.702	0.546	hoa dai"， "lieu ben turong". c6 nhan goi la "phitm thiy dio hoa”.
+0.268	0.680	0.528	2. Che sao qug nhin Thien Khoi, Thien Vift chitu nhap, dio
+0.208	0.657	0.587	hoa gtp qug nhan, phin nhitu si dua vio sbc dep di kitim tien: lic
+0.212	0.635	0.580	nay quy nhan se bitn thanh tinh nhan, khach mua vul, ngubi din
+0.216	0.610	0.279	ing dung tien nubi gai dep, v.v...
+0.271	0.590	0.520	3.Co Thin va Qui Ti dsi voi duyen phan Juc than co hai rit
+0.212	0.567	0.405	Iom, dbc biet Ia hon nhin va hanh phie gia dinh.
+0.268	0.545	0.524	4. Cung menh vh cung phu deu co nhftu sdt tinh, cung menh
+0.212	0.522	0.580	thiy cic sao Dia Khong Dia Kitp, Kinh Duong hay cung phu thiy
+0.212	0.502	0.580	chc sao Kinh Duong, Bh La, Dia Khong, Dia Kitp, Hoa Tinh cung
+0.212	0.477	0.580	phu bi khdc thi cang der doi, hon nhan khong Cn, khd co hon nhan
+0.212	0.457	0.580	hoa hop hanh phdic, tic co kit hon nhung khong chch nho sdng voi
+0.212	0.433	0.119	nhau den gis.
+0.271	0.412	0.520	Theo Kham Thien mon, luin dodn Dfiu S6 la mot qud trinh
+0.219	0.390	0.561	Hien "dich"， "dich" 1a ngu d "tuong”， lby "tuong" di hien "ur
+0.219	0.368	0.569	Nghia gSc cia "dich" la d cha "bitn"， ma "bitn" thi dien tifn thee
+0.212	0.345	0.584	mot phep thc nhat dinh, phep tic cia "bitn" khong ngohi chi "I cia
+0.219	0.325	0.569	'tur nhien"， tuic la noi "co tuong it co vat"， cang co the nbi "co vit tat
+0.216	0.302	0.576	phai co tuong cia n6"， cho nen nguyin cuc chi ve thiy tuong phail
+0.216	0.282	0.584	doi din dai van tring diep voi dinh s6, moi img sii trong hanh hgn
+0.212	0.258	0.584	Iuu nien. Diy la cai "j" tu hoa tam dich "thien dia nihan"， cing tirc la
+0.212	0.237	0.584	noi, bat kE bien hoa the nao deu khong ra ngoai tinh va li duong
+0.212	0.213	0.152	nhien cia sur vit.
+0.271	0.190	0.520	Nguoi phu nir nay cung menh co Thai Duong Hoa Quyin
+0.212	0.168	0.580	Thai Duong la sao dong, cang 1a nam tinh, la y tuong: than ni ma
+0.212	0.125	0.156	KHAM THIEN BINGHI
+0.751	0.118	0.030	307

@@ -1,0 +1,35 @@
+0.354	0.919	0.341	Cung difn trach cia thifn bin phi H6a Ki nhip cung thien
+0.313	0.897	0.382	di cia thien bin vi xung cung menh, cin cung thien di lai thiy tu
+0.310	0.875	0.200	H6a Ki hoic c6 H6a Ki ［nim sinhl
+0.351	0.854	0.346	Cung ditn trach phi H6a Ki nhip cung thitn di, la da co diim
+0.313	0.833	0.385	1 xay ra tai nan giao ihing trong hoin cinh chung quanh; nhumg
+0.310	0.810	0.385	cung difn trach phi H6a Ki nhjp cung thin di vh xung cung menh，
+0.313	0.786	0.382	thi sur kifn tai nan giao thing co the do minh tzo giy ra cho ngubil
+0.310	0.766	0.387	khac. Neu cung thien di lai tu Hoa Ki ngoll dkem su co ngim an
+0.310	0.744	0.387	trong hoin cinh chung quanh, cin co them difu kitn cung thien di
+0.310	0.722	0.387	t H6a Ki vi xung kich cung minh, rhu vay nftu tai nan giao thong
+0.313	0.702	0.385	xdy ra, thuing thoing ngwbi bi thuong se lh menh tao: hon nia, do
+0.310	0.678	0.387	nhin t6 phs hoal din tir bin ngoll, nin ting sult xay ra su c6 se cao
+0.310	0.658	0.387	hon nguoi khkc. Vi viy Iic nho cing phli cin thin, nin tu nhdc nhd
+0.310	0.636	0.313	bin thin quan sdt bin phuong tim huadng khi di duing
+0.351	0.593	0.346	Cung thien di cis thien bin phi H6a Ki nhip cung ti nir
+0.310	0.571	0.387	cin thien bin va xung cung difn trach, con cung tir no Lgi ty Hoa
+0.313	0.552	0.172	Ki hosc co H6a Ki ［nam sinhl：
+0.351	0.527	0.344	Vi cung thitn di phi Hba Ki vh xung kich cung difin trach，
+0.313	0.505	0.382	4hy lh tir "tha cung" sinh ra Hoa Kj xung kich 'ngi cung"， cho nen
+0.310	0.483	0.385	co hoi xay ra su o6 lh khd cao. Hon nua, cung, tu nu lai co tu Hoa KL
+0.310	0.463	0.387	lic dsi vin tring difp voil cung difn trach cia thuen ban se rat dl xby
+0.310	0.439	0.387	ra tai nan giao thong hojc tai nan bit ngb khic, nhat la cung dai vin
+0.310	0.416	0.387	niy Lai co tinh hinh ne hba tuong tu, lac nay cin phai tra xet hien
+0.310	0.396	0.321	turong tG hoa Thru nitn）， dE tim ra thoi diem img nghifm.
+0.351	0.354	0.346	Cung tir nir cia thitn bin phi H6a Ki nhip cung thien di
+0.313	0.332	0.385	cia thien bin vi xung cung minh, con cung thien di lai thiy tu
+0.310	0.310	0.203	Hoa Ki hojc c6 H6a Ki ［nim sinh）：
+0.351	0.288	0.349	Cing cing mft ding, cung ti nir phi Hba Ki va xung cung
+0.313	0.266	0.385	menh, dby Ia g tuong "ths cung' xurg kich "ngi cung". ngim canh
+0.310	0.244	0.387	bio lic ra bin ngoai cin phili cin thin. Cho khac nhau la, cung tie nir
+0.310	0.222	0.390	Hoa Ki va xung cung mgnih con co him y ve cach nhin cia menh too
+0.310	0.202	0.387	dii voi vin de dio hoa. Lic difa kitn dio hoo thinh lp, mot la.
+0.310	0.180	0.387	menh tao da timg co moi tinh dsu kh6 khic cit ghi tam; hai la, do tac
+0.313	0.160	0.385	dung cia Hba Ki, sau khi ket hin minh tao se cit dit toan bo quan
+0.308	0.116	0.082	THIEN CO LI'AN

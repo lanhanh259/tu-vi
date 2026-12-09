@@ -1,0 +1,33 @@
+0.177	0.932	0.723	Tinh he nay vin co sbc thai khong &n dinh, nhung Tu Vi Hoa
+0.094	0.907	0.808	Khoa chi co tinh chat nho thay doi, cai cach ma duor nguin ta beei
+0.094	0.882	0.658	rieng, tham chi o dai van hoac hru nien cing coyvinay.
+0.181	0.834	0.719	Tir Vi. Thien Tubng* dang do d hai cung Thin holc Tuat, Tu
+0.094	0.807	0.805	Vi Hba Khoa, at se dorg thoi gip Kinh Duong dbng do. hosc Kinh
+0.096	0.784	0.801	Duromg, Da La giao hfi: Pha Quan dic tpa d d6i cung: cung tam hop
+0.094	0.758	0.561	la "Vi Khic, Thien Phi* va Liem Trinh doc tpa.
+0.179	0.733	0.719	Nhom tinh he nay Tir Vi ura dugc Hoa Khoa, vi Thien Tudng
+0.096	0.709	0.797	dong do voi Tir Vi nen Thien Co Hba Lic va Thien Luong Hde
+0.097	0.684	0.797	QuyEn tat se giap cung, chi vE co tai nang dic biet. Ngoai trir truing
+0.097	0.660	0.795	hop Tir Vi doc toa d hai cung Ti hoac Ngo. day cing la nhom tinh he
+0.097	0.635	0.324	Ioi ve nghien ainu hoc thuat.
+0.181	0.612	0.708	Lien quan den khuynh hurdmng cia ti nang, phai xem xet cac
+0.097	0.589	0.793	sao hoi hop co tinh chat manh yfu the nao ma dinh. Neu "Vi Khic.
+0.097	0.565	0.791	Thien Phi" co Iuc manh thi gibi quan hi tai chinh; neu "Liem
+0.097	0.541	0.789	Trinh”cd Iurc manh thi co tai nang van nghe, nhumg cd hic cing thi
+0.097	0.515	0.786	vE lam viec trong chinh gidi, lay thda hiep Lam so truing, chura chac
+0.097	0.492	0.314	da co lap trwong nhat dinh.
+0.181	0.444	0.698	*Tir Vi, That Sar d8ng dp 6 hai cung Ti hosc Hoi: doi cung la
+0.099	0.421	0.778	Thien Phi; cung tam phurong ia "Vi Khic, Tham Lang"vi "Liem
+0.096	0.399	0.212	Trinh, Phs Quan.
+0.181	0.374	0.692	Ti Vi. That Sar vin da co sac thai quytn Iurc. Tir Vi Hia
+0.098	0.351	0.773	Khoa khien cho quyin hurc va danh du ring durpc ve vang ruc ro. do
+0.099	0.330	0.567	do day cing la ket chu tinh he co tinh chat rot lanh.
+0.178	0.306	0.684	Lic quyen Iuc va danh du ve vang, ruc ro, se co khuyet diem
+0.098	0.283	0.762	la, li turong cua dori nguti qud cao, the la theo dudi li nundng khdng
+0.099	0.261	0.762	ngimg nghi, dori nguoi kho tranh vat va khd luy. O nudi vin niln oo
+0.096	0.239	0.762	luic bbng cam thiy cudc dori la hur ao, rbi sinh budn rau, thich bin
+0.098	0.219	0.132	luan triet l.
+0.178	0.195	0.674	Ngoli ra, tinh cam vo chdng cing co ti vat, nhung mfnh tpo
+0.098	0.174	0.502	lai thich che giu, kh6ng cho ngubi ngodi biet.
+0.176	0.151	0.672	O dai van holc huru niln mi gap tinh he nay. thuing thedns
+0.099	0.132	0.606	chi vE co bitn ddi wquyfn hrc, thing thurdng d vin aak.

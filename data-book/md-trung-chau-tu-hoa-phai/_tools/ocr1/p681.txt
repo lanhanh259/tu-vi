@@ -1,0 +1,37 @@
+0.216	0.920	0.572	cung quan lộc không phải dùng để luận đoán hướng chọn nghề
+0.212	0.898	0.576	nghiệp, mà là luận đoán hành vi tạo tác trong nghề nghiệp, chức vị
+0.216	0.877	0.532	cao hay thấp và có thể đảm nhiệm một cách "vui vẻ" hay không.
+0.275	0.855	0.513	Lúc giải đoán cung tài bạch, căn phải xem phối họp với cung
+0.216	0.833	0.572	quan lộc là cung vị khí số, ví dụ như: các sao ở cung tài bạch là Liêm
+0.216	0.810	0.572	Trịnh, Thiên Phú, Kinh Dương; vậy cung quan lộc ắt là Từ Vi Hóa
+0.216	0.788	0.572	Khoa, phẩm vị cao của Từ Vi Hóa Khoa nảy có thể khiến Liêm Trinh,
+0.212	0.767	0.576	Thiên Phú đang rơi vào Thiên La Địa Võng có thể dựa vào lực phấn
+0.212	0.743	0.576	chấn của Kinh Dương để năng cao cấp bậc của nghề nghiệp, vi Kinh
+0.212	0.722	0.576	Dương là sao đây đủ khí dương cương. Luận đoán tổng hợp các sao
+0.212	0.702	0.576	ở cung mệnh, khí thế của các sao ở cung quan lộc và thế mạnh hữu
+0.212	0.678	0.576	lực của các sao ở cung tài bạch như trên, có khả năng rất lớn mệnh
+0.212	0.657	0.576	tạo là bác sĩ (ngoại khoa) (Ví dụ này lấy từ một mệnh bàn thực tế,
+0.216	0.635	0.572	mệnh tạo đúng là bác sĩ chủ nhiệm Khoa Ngoại ở một bệnh viện
+0.216	0.612	0.041	lớn).
+0.271	0.558	0.517	Ai cũng biết ý nghĩa của tên gọi của 12 cung chức, vi dụ như
+0.212	0.535	0.576	cung phu thê, cung huynh đệ, cung điên trạch, V.v... Nhưng các
+0.212	0.515	0.524	huyền nghĩa ở tăng thâm sâu của 12 cung chức lại ít người biết.
+0.271	0.492	0.517	Lấy cung tử nữ làm ví dụ, đó là cung đổi ti giữa mệnh tạo và
+0.212	0.468	0.576	con cái, các sao trong cung tử nữ cũng giống như các sao trong các
+0.216	0.450	0.572	"tha cung" khác, đêu lấy cung mệnh làm chuấn tắc để so sánh và
+0.212	0.423	0.576	quy chiếu. Ví dụ, cung tử nữ là Tham Lang tọa thủ, đó là nói nó có
+0.212	0.405	0.576	khí của Tham Lang so với mệnh tạo, tức là khái niệm "hóa khi" trong
+0.212	0.382	0.576	phăn "hình phú" của các sao, chở không phải mang toàn bộ "hình
+0.212	0.358	0.576	phú" của Tham Lang ra luận giải tràn lan. Đây là một nguyên tắc rất
+0.212	0.337	0.576	quan trọng, nếu không lưu ý sẽ dẫn đến nhiều ngộ nhận trong lúc
+0.212	0.315	0.097	luận đoán.
+0.271	0.295	0.513	Đối với các sao ở "tha cung" đều phải lấy nguyên tắc "đổi ti"
+0.212	0.272	0.572	để luận giải, tức là so sánh và quy chiếu về các sao ở cung mệnh
+0.212	0.248	0.576	("tha cung": cung phụ mẫu, cung huynh đệ, cung phu thê, cung tử
+0.212	0.226	0.577	nữ, cung nô bộc). Cung tử nữ đối với mệnh tạo, ngoại trừ dùng để
+0.212	0.203	0.576	luận đoán cá tính con cái, số con cái, và quan hệ duyên phận với con
+0.212	0.182	0.572	cái (vì người hiện đại dùng các phương pháp tránh thai nên việc tính
+0.212	0.160	0.506	số con khó chính xác), nó còn là cung chủ về tiêu xài chi xuất.
+0.271	0.138	0.517	Trong mệnh bản Đầu Số, có rất nhiêu "tương đõi luận":
+0.216	0.098	0.030	682
+0.487	0.105	0.297	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHẢI

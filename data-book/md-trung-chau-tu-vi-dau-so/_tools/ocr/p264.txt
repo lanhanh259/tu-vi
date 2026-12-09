@@ -1,0 +1,36 @@
+0.283	0.931	0.585	Thai Am chế hư o hai cung Thìn hoặc Nutt trưoi Na
+0.205	0.906	0.570	cáp nhiều sing gai trởi tri sau kết hàn thì mì mẫn
+0.283	0.884	0.583	Thui Ăm đồi nu vi hai cung Tị hậc Hai nên là nam
+0.207	0.861	0.676	má không nên là nữ mệnh ở cung Họi Hệ hơn cung Tị Nhe sh
+0.204	0.839	0.673	Shi sát hị Tà Phụ Hữu Bật, nêu lây chưng kin han minh v
+0.207	0.815	0.686	tưũ trở lên thì có thể sững vi nhau đến bạc điểu; nếu không n.
+0.207	0.791	0.689	si vg git trác trà. Thai Âm đội toa ở cung Hợi là nhập nơa ,
+0.207	0.768	0.694	hiên thực: gáp Thiên Khải Thiên Việt, chủ vỡ nhờ vp mà v hn a
+0.209	0.745	0.686	Nữ mềnh thì khùng nên vó Tà Phụ, Hữu Bật đăng vung ta
+0.207	0.721	0.676	trông v tinh nhân bèn ngoài, mà lại khẳng đẹp bồng mình tạn
+0.283	0.672	0.172	(9) Tham Lang
+0.285	0.650	0.622	Tham Lang gặp sat tinh, nam mệnh chủ về ba lẫn Làm ca,
+0.207	0.627	0.704	nếu nhập miêu chủ về lậy vợ muận mới trành được hình kh n
+0.209	0.602	0.702	mệnh thì nên lây chẳng lớn tuổi và kết hân muộn. Thêm tư sa a
+0.209	0.578	0.109	vẽ sinh li.
+0.287	0.556	0.626	Tham Lang gặp Liêm Trinh, gặp các sao đào hoa, naa no
+0.209	0.533	0.706	chủ về có đào hoa và có bất hòa, tranh chấp với vụ, hạặc sey,
+0.209	0.507	0.704	thiếp mà giảm yêu thương chính thật. Tham Lang độc tạa gip >
+0.209	0.483	0.651	hoa, cũng chủ về vợ là người xuất thân từ chân phong trin.
+0.290	0.459	0.626	Nữ mệnh mà cung phu thế có Tham Lang, phần nhiều chin
+0.209	0.436	0.708	có tình nhân bên ngoài, khó tránh hình khắc. Nam mệnh và nà nên
+0.209	0.412	0.454	đều chủ về người phối ngầu có tài nghệ.
+0.290	0.387	0.630	Tham Lang gặp Hòa Tinh, Linh Tinh, chủ về người phố nọi
+0.209	0.364	0.713	phát đạt; nếu Tham Lang Hóa Kị, it sao đào hoa, gặp sao khởng đ
+0.207	0.342	0.449	về người phối ngẫu tính tình trầm lặng.
+0.287	0.315	0.633	Tham Lang gặp Kình Dương, người phải ngắu có ki nưng đác và
+0.289	0.291	0.629	Tham Lang gặp Đà La, người phối ngàu có diện mao khe v
+0.287	0.267	0.637	Tham Lang độc toa ở hai cung Tỉ hoặc Ngo, rt va đip "
+0.209	0.246	0.715	lộc, người phải ngẫu giàu có, nên lấy vợ nhỏ tuỡi. Nhưng là Ta
+0.208	0.223	0.516	thủy đào hoa" chủ về có tình nhân bên ngoài.
+0.287	0.195	0.640	Tham Lang độc toa ở hai cung Dẫn hoặc Thâc, Đip Kàn
+0.208	0.173	0.706	Dương Địa Không, Địa Kiếp, Hóa Kì, chủ về người phốt ng
+0.206	0.148	0.722	nhân tài về kĩ thuật chuyên mân. Gặp Tà Phụ, Hữu Độ Thin Ta
+0.206	0.125	0.723	Thiên Việt, chủ về người phối ngàu khỏi ngô tuấn tải hoặc biểu của
+0.207	0.106	0.390	nhưng e là có tình nhân bên ngoài.
+0.208	0.066	0.244	KHÂM THƯN GIÁM BÌ CẤP

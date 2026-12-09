@@ -1,0 +1,36 @@
+0.216	0.920	0.569	co hoi “djch ma"， khong phai la khong tot; nhung ldc nguoi co tu
+0.212	0.900	0.569	Hoa Ki dich dong thi thuong lai khong thuan Ioi toai y, de bi no.
+0.212	0.878	0.572	khsc （xir la） khong thia nhan, va di xiy ra sur c6 gino thong. Nguoi
+0.212	0.857	0.572	co Foa Ki nam sinh a nga cung dai da so co tai nghe dac biet hoac
+0.212	0.833	0.576	nghe chuyen mon, so truong dic biet: con "ty Hoa Ki™ la dong thai
+0.212	0.810	0.572	phan ung, nen can phal xemn phot ngp voa to nop sao Khac mo co tne
+0.216	0.790	0.572	dua ra loi doin. Cung minh co Hoa Ki ［nam sinh］ it thaiy co tm tinh
+0.212	0.767	0.576	khang khai, rong lugng, it nhieu cing co tu tam, nhung se khong
+0.216	0.745	0.572	muu hai nguoi khie. Con "tu Hoa Ki" thuong thuong la ngubi tieu
+0.216	0.723	0.572	tien rong rai, co khi qua do; dong co tieu xai tien thuong thuong la
+0.216	0.702	0.569	dE tieu tai giai non， "ngimg tranh chip dii ngubi khsc dugc yin 6n”，
+0.216	0.680	0.572	vi nghi rang se co "phic bao" va ho thuong co long nhin tir cia phu/
+0.216	0.658	0.572	nat Vi du nhur trong cung menh co Va Khic tur Hoa Ki. trong cuoc
+0.216	0.635	0.572	doi thuc te, nguoi nhu viy tuy rat quan tam tin bac, nhung c6 lic
+0.216	0.613	0.572	lai xem nhe tien bac, vi co the mang tien ra giip do ngubi khac hay
+0.216	0.592	0.454	cho ban be mugn, hoac thuing hay b6 thi vi cim dong.
+0.271	0.570	0.517	Ltic menh ban chuyen dong, ti hoa khac co the phi nhip
+0.216	0.547	0.572	cung menh cua doi vin, hoic cung menh cia thien bin co the bien
+0.216	0.525	0.572	thainh cung tai bach cia dai van hay cung quan J0c cia dai vin, lic
+0.216	0.503	0.572	d6 tinh hinh tu Hoa Ki nhat dinh se boc phat vh gay ra dnh huong
+0.216	0.480	0.572	nhat dinh. Nhung neu thfy sao Hoa Khoa, la Iuc chuy in hoa rat tot.
+0.216	0.458	0.572	se thanh nhan tai rat co tiemn luc, co so hoc chuyen tinh: neu sao tu
+0.216	0.437	0.572	Hoa Ki co cht tinh khac dong cung. thi khong din noi khien he c6 16
+0.216	0.413	0.405	suy nghi tieu cuc vi nhin doi thay toan miu xam/
+0.279	0.393	0.513	Ngubi cung menh co Hoa Ki Inim sinh/ se tu trimg phat va
+0.216	0.372	0.572	tur thuong minh, cang se tur khep kin: con cung menh tur Hoa Ki la
+0.216	0.352	0.569	ngubi co thai do khang khsi, co the chiu ton that vinguoi khic.Vitw
+0.216	0.327	0.572	Hoa Ki se xung kich doi cung, cho nen o ben ngoai se xay ra chuyen
+0.216	0.305	0.572	thi phi, ban than co the bi ton thit. Cung menh co Hoa Ki［nim sinh）
+0.216	0.285	0.572	Ioi tur H6a Ki. 1h mbu ngubi ngoan cd, chinh true. Nhur da thuat.
+0.216	0.263	0.572	“Song Ki a"ngi cung" se dirng kifu "boo pha"， nhung tu Hoa Kise
+0.216	0.240	0.569	xung kich doi cung, cho nin quan he giao te khvong duoc li tuing，
+0.216	0.218	0.569	thuong khong cich nao tieip nhan y kitin cia ngubi khdc, di la y tot，.
+0.216	0.197	0.572	cing kh6 thay dbi chi truong hay nguyen tac da dinh, cho nen menh
+0.216	0.175	0.572	tao la ngubi khd sding chung voi ngubi khac, hoic kho giao du: tuy
+0.216	0.153	0.572	khong co y nifm hai ngudri, nhumg c6 the se tin Fam nguii hoic

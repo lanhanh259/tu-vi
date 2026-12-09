@@ -1,0 +1,36 @@
+0.216	0.918	0.572	hóa, là hấp thu, chuyến hóa (vi cung quan lộc là nội hàm, cung chủ
+0.212	0.897	0.576	về nội tại). Nếu các bạn muốn luận giải đúng và ứng dụng hiện
+0.216	0.875	0.572	tượng cung tự hóa, thì cần phải hiểu rõ ý nghĩa và mục đích của tự
+0.216	0.852	0.572	hóa, vậy mói có thể tính ra thời gian xảy ra sự kiện cát hung họa
+0.216	0.830	0.052	phúc.
+0.275	0.807	0.513	Dưới đây là thuyết minh về nội dung liên quan đến hiện
+0.216	0.787	0.506	tượng cung quan lộc thấy sao A từ hóa [năm sinh] lại tự hóa.
+0.275	0.743	0.372	(1) Hóa Khoa (năm sinh] lại tự Hóa Quyền: |
+0.275	0.720	0.413	Tính của Hóa Khoa: uyến chuyển, có hàm dưỡng.
+0.275	0.698	0.305	Chất của Hóa Khoa: chuyên nghiệp.
+0.275	0.678	0.509	Hóa Khoa còn là màng lưới bảo vệ (sinh mệnh, sự nghiệp,
+0.216	0.655	0.260	v.V...), chủ về nhân phẩm cao)
+0.271	0.632	0.517	Hóa Khoa (năm sinh] lại tự Hóa Quyền là biến bị động thành
+0.216	0.610	0.093	chủ động:
+0.275	0.588	0.513	- Lúc bị khiêu chiến, sẽ chủ động xuất kích, chó không phải ở
+0.216	0.565	0.141	thế thủ bị động.
+0.271	0.545	0.517	- Mang tri thức sở học ra thực hiện, mang lí luận ra nghiệm
+0.216	0.523	0.290	chứng và ứng dụng trong thực tế.
+0.275	0.500	0.513	- Nghiên cứu hai hạng mục, hoặc làm hai công việc, làm hai
+0.216	0.478	0.572	nghề, trong đó một loại yêu cầu thành quả có tính thời gian, một loại
+0.216	0.455	0.327	yêu cầu thành quả có tính ngay lập tức.
+0.275	0.435	0.513	- Mang trì thức sở học ra ứng dụng ở lãnh vực khác. Ví dụ
+0.216	0.412	0.572	như: bác sĩ khoa nội tiết - chuyển hóa mà làm công việc chữa trị béo
+0.216	0.388	0.041	phi.
+0.279	0.345	0.316	(2) Hóa Kị [năm sinh] tự Hóa Quyền:
+0.275	0.325	0.513	- Rất tự ti, không có lòng tự tin, dễ dẫn đến khuynh hướng rõi
+0.216	0.303	0.145	loạn lưỡng cực.
+0.279	0.278	0.491	- Thu vào, tiếp nhận, chịu đựng rôi phản công ngược trở lại.
+0.275	0.258	0.502	- Nhằm Hóa Ki [năm sinh] (bất mãn, tự trách) mà phản công.
+0.216	0.208	0.569	" Rồi loạn lưỡng cực (Bipolar Disorder) còn gọi là bệnh hưng tràm cảm, là cản
+0.216	0.187	0.569	bệnh thay đổi tâm trạng cảm xúc mộc cách đột ngột vả mạnh mẽ từ hưng phần cao
+0.230	0.167	0.543	) sang cáu gặt rồi đên trăm cảm, hoệc ngước lại, đôi khi tâm trạng binh thườn
+0.230	0.152	0.543	sen giữa cảm giác hưng phân vả trảm cảm. Bệnh này không dẫn đên từ vong bện
+0.216	0.135	0.546	lý nhưng tỷ lệ bệnh nhân tự sát đo rồi loạn lưỡng cực chiếm một tỷ lệ không nhỏ.
+0.216	0.100	0.033	478
+0.491	0.105	0.294	TRUNG CHÂU TỪ VI ĐẦU SỐ - TẾT HÒA PHẢI

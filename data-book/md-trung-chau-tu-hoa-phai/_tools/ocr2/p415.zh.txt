@@ -1,0 +1,33 @@
+0.308	0.919	0.215	4.6. HINH PHG COA LIEM TRINH
+0.349	0.874	0.223	4.6.1. Y tugng o ban cia Litm Trinh
+0.349	0.830	0.067	Gio thieu
+0.349	0.808	0.346	Liem Trinh co tinh chat la duong cuong va am nhu, ma tinh
+0.308	0.785	0.390	chat nay thay doi bat dinh. Lic hien hifn im nhu, khd nang vE tinh
+0.308	0.764	0.390	cim, co tinh hai hubc, thich dia gion: cin NGc duong crong, hda khi
+0.308	0.742	0.115	lam "tu, la sat tinh
+0.349	0.722	0.062	Tinh chit
+0.346	0.699	0.349	（1） Thich hom thua, ua mgo hiem, khong cu ne tifu tiet, tieu
+0.308	0.675	0.390	dao tu tai mh co hho khil, ch tinh kitn cuing, khing tin th dgo, nhung
+0.305	0.655	0.392	bin than lai hoi co chit th mon, gibi kith Ifp quan hf giao du voi
+0.305	0.630	0.069	nguoi khac.
+0.349	0.609	0.346	（2） L.iem Trinh &m nhu lh sao dbo hoa thd, co kem khi chat
+0.305	0.586	0.390	nghe thuet, xem trong sinh hogt tini thin: got lh sao dao hoa thik, la
+0.308	0.566	0.387	vi truy cfu su hea hop vE tinh thin, xem trong nifm vui trong tinh
+0.305	0.542	0.074	yeu nam na.
+0.346	0.525	0.064	Dicdifm
+0.351	0.502	0.338	1） Liem Trinh o cung quan Ifc, lh bifu hitn r6 nhit dic tinl
+0.313	0.481	0.379	ua Liem Trinh, rat thich hop lim vifke trong don vi hinh chinh, co
+0.308	0.456	0.062	quan cong.
+0.346	0.436	0.351	（2） Lifm Trinh Ih sao chinh tri co the nhu co the cuong: Nic
+0.308	0.414	0.387	nhu thi tinh cim rat phirc tap: lGc cuong thi khi the hing vi, sac ben
+0.305	0.392	0.392	khong ai bi dupc, cho rin nguih Litm Trinh toa minh thuong
+0.305	0.372	0.390	thuong kh6 bi khich tuong cing kh6 bi din dul Lic cuong nhu
+0.305	0.348	0.390	khong cinu nhiau, bdn thin se tu miu thain ch tinh thay doi that
+0.305	0.328	0.259	thuong con xuat hifn tinh chat cia "tia tinh"！
+0.349	0.306	0.349	（3） Ch tinh tho o, cuing ngao, khing thich bi uroe thic, khong
+0.308	0.285	0.377	so doi mit cing khong quan tim ngati khbe dinh gih minh ra sao.
+0.346	0.264	0.064	Hinh thii：
+0.346	0.241	0.349	（1） May rong trin cao, khubn mnjt trin hot. 6m hojic dai: noil
+0.308	0.221	0.208	chung la thanh ti, khi chat bat pham
+0.344	0.199	0.351	（2） Dai bifu cho bo vi co the l huyet dich, huyet quin, he
+0.669	0.143	0.021	415

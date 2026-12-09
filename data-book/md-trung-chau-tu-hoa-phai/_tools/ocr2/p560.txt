@@ -1,0 +1,36 @@
+0.308	0.919	0.387	trong một lúc nào đó; còn Linh Tình thường là có đau khổ nội tâm.
+0.308	0.899	0.095	mà rất khó quên.
+0.346	0.875	0.349	Bón sao Linh Tinh, Văn Xương, Đà La, Vũ Khúc ở hai cung
+0.308	0.855	0.387	Thìn, Tuất, là ý tượng: khuynh bại. Nếu sát tinh của lưu niên lại
+0.308	0.833	0.390	xung khởi "Linh, Xương. Đà, Vừ" của nguyên cục thì tai họa càng
+0.346	0.791	0.349	Liêm Trinh Hóa Kị có Kinh Dương đỗng độ, Lại thấy thêm
+0.308	0.771	0.385	Linh Tình, gọi là "Hình Tù hội Linh", là ý tượng; chết vì tai nạn, hoặc
+0.308	0.747	0.385	chết do binh đao. Lúc cung "Hình Tù hội Linh" của nguyên cục đến
+0.308	0.726	0.387	cung lưu niên có sát tinh xung khỏi, thì họa cảng kịch liệt, thường
+0.308	0.704	0.210	thường đầy là cung hạn ứng nghiệm.
+0.346	0.684	0.346	Linh Tỉnh không ưa có Phá Quản đông độ, là ý tượng: buôn
+0.308	0.662	0.387	bán kinh doanh thất bại: nhưng thích hợp làm những nghề nghiệp
+0.305	0.640	0.390	hoặc công việc kinh doanh liên quan đến nha khoa, y khoa, khoa trật
+0.308	0.620	0.172	đã, tháo gõ thuyền, tháo gỗ xe.
+0.349	0.596	0.346	Phăm Hòa Tình và Linh Tỉnh cùng giáp cung, cung bị giáp
+0.308	0.576	0.387	thường là mắc xích yếu nhit trong đời người, nếu giáp cung tài bạch.
+0.308	0.554	0.387	là ý tượng: dù vất và bôn ba, tài khí văn kém; giáp cung tử nữ, là ý
+0.305	0.532	0.149	tượng: con cháu gian nan.
+0.346	0.510	0.349	Hòa Tỉnh và Linh Tỉnh chia ra ở cung phúc đức và cung
+0.308	0.488	0.387	mệnh, là ý tượng: cuộc đời gặp nhiêu sóng gió; chía ra ở cung mệnh
+0.308	0.465	0.387	và cung phu thè, cùng chủ về đời sống hỗn nhằn nhiều sóng gió, đời
+0.308	0.443	0.182	người khó được thuận lợi toại ý.
+0.346	0.421	0.349	Các sao Thiên Cơ, Thiên Đồng, Cự Môn, Thiên Tướng. Thiên
+0.308	0.399	0.387	Lương không ưa bị Hóa Tỉnh và Linh Tỉnh giáp cung, cũng không ura
+0.308	0.379	0.387	chúng đông độ, dễ bị phá cách. Như "Thiên Co, Cự Môn" thủ mệnh
+0.305	0.355	0.390	ở cung Mão, Cự Môn Hóa Lộc, là cách cục "Co Cự đông lầm", là ý
+0.308	0.335	0.387	tượng; phú quý; nếu có Hòa Tỉnh và Linh Tỉnh đông độ thì chỉ chủ
+0.308	0.315	0.056	vẽ no ăm.
+0.349	0.291	0.346	Cung phu thẻ thấy Hóa Tỉnh, Linh Tỉnh tương hội, là ý
+0.308	0.269	0.387	tượng: thành hôn vội vàng. Hòa Tình gặp Linh Tinh ở cung mệnh, là
+0.305	0.247	0.390	ý tượng: sắp thành công thì thất bại, trải qua nỗ lực vẫn không được
+0.308	0.226	0.385	như ý muốn. Người theo võ nghiệp mà gặp chúng, lại là ý tượng: lập
+0.308	0.204	0.095	được công trạng.
+0.349	0.184	0.344	Nữ mệnh thấy Hòa Tinh hay Linh Tinh, cổ nhân cho răng)
+0.310	0.163	0.382	"hiếp đáp chồng và khắc con", duyên với người kém, tính cách
+0.495	0.120	0.197	TRUNG CHÂU TẾ V1 ĐẦU SÔ - TỪ HÓA PHẢI

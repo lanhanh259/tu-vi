@@ -1,0 +1,33 @@
+0.308	0.919	0.244	1.4. SAU TUYEN CUA 12 CUNG CHUC
+0.349	0.874	0.344	Am duong nhat tha, bin cung va doi cung hop thinh moe
+0.308	0.852	0.385	tuyin. Trong Bac phai Ti Vi Diu S6, menh ban lay ban cung va
+0.308	0.828	0.385	doi cung xemn thanh mot tuyen, muoi hai cung co the tao thanh
+0.308	0.808	0.385	sdu tuyin, goi la: tuyen "menh diT: tuyen "huynh na"； tuyen
+0.308	0.786	0.385	“phu quan"：tuyein "ti dien"： tuyiin "tai phic"； tuyen “phu
+0.305	0.766	0.031	tat
+0.346	0.742	0.346	Moi mot tuyfn cia hai cung dfu la quan he doi chieu
+0.308	0.721	0.362	am duong. con la quan he d5i ong "noi （giin） "ngoai" （xa）.
+0.346	0.700	0.346	Cung menh la nhin 15 nbi b6, ban nhan, hien tai va tinh
+0.308	0.677	0.385	huong ban dja; cung thien di la khong gian xa hoi cua hoet/
+0.308	0.657	0.385	dong ngoal bo, tuong Iai va tinh hubng ngoai dja. Cung menh
+0.308	0.636	0.385	manh hon cung thien di thil nen phit trifn o ban dia: cung
+0.308	0.616	0.367	thien di manh hon cung mfnh thi nen phat trifn o ngoai dja，
+0.349	0.591	0.344	Cung huynh de chu yeu lh quan he anh em cia noi bo
+0.308	0.569	0.385	Blo dinh, quan he gita ngubi voi nsubi thoi ki con tre. Cung
+0.308	0.551	0.385	nd boc lh quan he ban be cia ngogi b6. quan hf gita ngubi voi
+0.308	0.527	0.385	nguoi holc kEt qud khai trifn trong tuong lai. Cung phu the la
+0.308	0.505	0.179	su nghitp sin day cia noi bo
+0.349	0.485	0.341	Cung quan Ioc lh sv nghitp tuong lai cia ngoal bo，
+0.308	0.463	0.385	cung phu the khong tot cang se inh hudng din su nghitp cia
+0.346	0.421	0.346	Cung tir ni ia thin cin cia con chi, cung difn trach la
+0.305	0.399	0.387	tuong lai cia con cali （cing lh con chiu）， cung dien trach
+0.305	0.375	0.387	khong tot thi kho duos con chau t6t （duong trach chi yeu
+0.308	0.355	0.385	quyet dinh tinh hinh sot hay xfiu va thinh hay bai cia con
+0.308	0.335	0.385	chau, am trach chi yeu quyet dinh tinh cach va dia vi cia con
+0.308	0.311	0.038	chau），
+0.346	0.290	0.346	Cung tai bach la "tinh trang tien bac hien tair， "tinh
+0.305	0.269	0.387	trang tien bac o gin"： cung phic dic la "tinh trang tiin bac o
+0.308	0.246	0.382	xa, tinh trang sur dung nguon tien tai va sau khi dugc tai loc.
+0.308	0.226	0.385	Cung tai bach khing tot thi khing c6 co so de huong thu vit
+0.308	0.204	0.385	chat: cung phic dirc khing s5t thi anh huing den ngu6n tien
+0.495	0.136	0.197	TRLNG CHAN TE VI DAU SO -TU HOA PHAI

@@ -1,0 +1,37 @@
+0.151	0.935	0.303	cung Phu the,cung phic dirc.
+0.224	0.918	0.637	Hai san Ca Than Qua Ti ki nhap cung phu the, cung phic
+0.150	0.893	0.710	airc, va cung menh. dcung phu the, ching hai hgp voi Vi Khuc, Cu
+0.152	0.872	0.709	Mbn, That Sat, Thien Co, Pha Quan, tir sat va Dia Khong Dia Kiep，
+0.150	0.850	0.614	chd vE nen ket hon muon, neu khong thi sinh li hay bat hba.
+0.220	0.827	0.111	• Phi Liem
+0.224	0.805	0.635	La sao cia Trung Thien; duong hda; chi va c6 doc va hinh
+0.150	0.781	0.324	khhc, tieu nhan, con co dao hoa.
+0.218	0.761	0.113	•Pha Todi
+0.222	0.739	0.639	La sao cia Trung Thien; am hda; chu ve hao t6n tien bac，
+0.144	0.715	0.317	cing chu vE viec khong nhuy.
+0.216	0.696	0.125	•Giai Than
+0.218	0.673	0.645	Chi vE hba giai. Rat ua cing vti Long Tri, Phuemg Cac gisp
+0.142	0.651	0.721	cung "Thien Phu, Thien Tubng". Mieu d cac cung T, Dan, Mao，
+0.142	0.628	0.172	Thin, Ng9, Tuat.
+0.216	0.606	0.645	Luru nien thay Ciai Than, g4p Thien Ma d cung phu the va
+0.140	0.584	0.509	cung phic dirc la khong cat turbng chi va li hon.
+0.211	0.563	0.121	•Thiln Vu
+0.214	0.539	0.411	Chi vE thang chirc, cing chi va di san.
+0.209	0.517	0.171	• Thien Nguy@t
+0.214	0.494	0.647	Chi vE benh tat; ki nhap cung tat ach: Bep sat, chi vE mac
+0.138	0.472	0.322	bfnh man tinh holc benh dich.
+0.209	0.452	0.101	•Am Sut
+0.213	0.427	0.594	Chi vE teu nhan, ki nhap cung menh va cung phic dirc.
+0.209	0.405	0.142	•Tie Khing
+0.211	0.381	0.649	Chii vE tro ngal, tri tre. Ki nhap cung minh hay than, varhap
+0.135	0.360	0.138	cung tt ach.
+0.205	0.337	0.160	•Tukn Khong
+0.211	0.315	0.314	Chi vE tieu tAn, khong con gi.
+0.207	0.295	0.111	•Hoa Cui
+0.209	0.267	0.653	Co d8c, cao n8ao. Chi vE thang mirh tai nghe, cling chi va
+0.133	0.249	0.084	thfn bi.
+0.205	0.227	0.113	•HAm Tdi
+0.209	0.201	0.488	Hitu slic; ua Thien Dic va sao khong hba giti.
+0.201	0.181	0.142	• Thlln Dlrc
+0.205	0.156	0.462	Hba gilAi hung hai, nhit ha hba gihi aio hoa.
+0.470	0.110	0.389	TRUNG CHAUTD VI BAU BO -TAM HOP PHAI

@@ -1,0 +1,38 @@
+0.349	0.919	0.346	Nhdc den "hoa"， lh mit logi tac dung c6 dic tinh gibing nhu
+0.305	0.897	0.387	con dao hai lubi, no co tha lam cho khi trbi sim ap, mia dong bitin
+0.308	0.877	0.387	thinh mia xuan, nhumg cing oo th ning nihur anh ning mnjt troi
+0.308	0.854	0.385	thieu dot, lam cho dat kho can, din co cing khing moc nai, co the vi
+0.308	0.833	0.385	nhiet d6 thay doi ma gio noi ln, cing c6 the vi mit dim lira nho mal
+0.308	0.813	0.387	dok chay ca canh dong. Do d6 hoa vina co luc phat ding va huing
+0.308	0.791	0.387	Jen. mi cing dai bifu cho luc phs hoai va tail sinh. VE dic tinh vit li
+0.308	0.768	0.385	vi hien tuong tu nhien, hoa co tinh chilt thubng hing va chi ding，
+0.308	0.746	0.385	nhu mat troi, nai Nia; con oo dlc tinh chi xdy ra trong chop mit vil
+0.308	0.726	0.385	muomn the mh noi Jen nhu tia Niera, dSim Nica. Vi viy vife quy loai chc
+0.308	0.704	0.387	sa0 thuds hoa, cing gi0ng nhu cic sao thufe th6 ds gioil thitu o
+0.305	0.684	0.387	truoc, boi vi chc sao co tinh chit hba khic nhau, se co su khic biet
+0.308	0.658	0.385	cvc Iom. Ding thoi, tuy hoa co tinh chit thuing hing nlung vi banl
+0.308	0.638	0.385	thin “lio" （hoa） vE hinh thai da co su bith ding thay dsi rat lin, vil
+0.308	0.616	0.385	co luc tic ding vira thai qud vina bal cip. O cung khic nhau, se tao
+0.308	0.596	0.385	thinh inh hubng khic nhau cuc bin d6i voi tinh cach va hinh vi cia
+0.308	0.576	0.385	menh tao. Nhumng tomn Lal, bit kE loal hba nibo, nhat dinh dfu c6 tinh
+0.308	0.551	0.385	dinh hudng, di la dinh hudng xfiu, thuing thuing Nic hanb han, hunu
+0.305	0.532	0.387	nitn thay chc sao thabe hoa, dfu cha vE c6 s kitn mol, trifn khal
+0.308	0.510	0.385	thue hifn difu mong mudn, hofe sur kifn dang tith hinh thi dot ngot
+0.305	0.488	0.070	bi pha hogl.
+0.346	0.466	0.346	Trong chc sao thube ha, co sdc manh Kim nhat, c6 Iue tac
+0.305	0.443	0.387	dong manh nhat la Thai Duong Tinh chit cia Thii Duong li vin tsc
+0.305	0.423	0.390	thurong hing, lien tuc. Boi vi tie khai thin cho din nay. Thai Duong
+0.308	0.401	0.382	vin tac khong ngimg nghi giiy phit nbo, moi nguoi deu c6 the thaiy，
+0.308	0.380	0.382	do d6 dsi da s5 chc truing hop Thii Duong thi minh dfu cho nguol
+0.305	0.359	0.387	ta iin tuong ho la nguoi co tinh rit chi ding, cin co tinh tranh thi co
+0.305	0.335	0.385	hai de tien len, duong nhitn bo cin co nghi Iuc va sirc bin cuc tot
+0.308	0.315	0.385	Thai Duong cung caip inh sing mi khing phin bift d5i tupng, do do
+0.305	0.295	0.387	Laim cho nguoi ta co cim gike ho lh nguoi tich apc, lac quan, va c
+0.308	0.271	0.382	thai do xir the cong binh, chinh truc, nir do tao durge nitim tin via uy
+0.308	0.249	0.385	tin noi nguoi khsc hon nia, Thii Duong c6 d6 sing, se chittu sing
+0.305	0.229	0.387	noi u im, do bain, 6 ue, nin vef tinh cich, co tinh chat quang minh
+0.308	0.207	0.382	chinh dai, thong thuimng ho kino chap nhin nhing sur tinh khong hop
+0.308	0.184	0.385	1e nghi, khong hop dgo nghis; nhit la truing hop Thai Dirong 6
+0.308	0.162	0.382	cung vugng, dic diem nay cing ro ret. Boi vi tinh cach cia ho
+0.308	0.114	0.021	330
+0.492	0.120	0.200	TRING CHE TO VIDAE SO -TI HOA PHAI

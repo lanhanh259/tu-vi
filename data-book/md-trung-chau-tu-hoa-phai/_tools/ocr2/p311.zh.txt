@@ -1,0 +1,18 @@
+0.349	0.923	0.297	Cic sao con Iai cir theo li d6 mi suy ra. （Kem hinh 22）
+0.485	0.662	0.031	H.22
+0.351	0.618	0.341	Tham Lang s6 "1'， them Vi Khdc s5 6 m thien -duong. li
+0.308	0.599	0.385	nguyen tiic "nhat luc cong ting" cia Ha D6, lh tuong chi vE tifn bad
+0.305	0.576	0.077	hung vugng.
+0.351	0.556	0.344	Cu Min s5 -2"， them Le T6n s5 3" - “5°， “5" la Liem
+0.308	0.534	0.385	Trinh, Ih chi vE tham lam truy caiu tifn boc, st se dinh vio thi phi
+0.308	0.510	0.387	kifn tung holc tai hoa lao ngvc. M） "5" lh cung thi bgch, la y tugng
+0.305	0.488	0.390	tranh tEn dogt cia, lh "cuing hoa" tinh cia Lifm Trinh: con thi phi
+0.308	0.468	0.110	Ia tinh cia Cu Min.
+0.346	0.448	0.346	Liem Trinh s5 -5"， them Phi Quln s5 -7 - "12°； tdc -"2”，
+0.308	0.423	0.387	S6 ~2" 1h H6a QuyEn, la y tuong: hitu thing, hifu cuing, khong chiu
+0.305	0.401	0.387	thua, cho nin chi vE nhih Ifu sip thi xay lai, khong chiu khuat phuc，
+0.305	0.379	0.121	Khong chiu dimng let.
+0.346	0.360	0.349	Vu Khic s6 "6"， thim Pha Quin s5-7” = "13°， tike - *3"，1a
+0.305	0.335	0.387	thien dia hop nhat， "3" thube vE nhin'， lh Lic Ton, cing la H6a
+0.305	0.315	0.387	Loe, cho nin chi ve se co tin bac, nhumg cing chi vE co khsc, bat lol
+0.305	0.295	0.067	vElucthin

@@ -1,0 +1,34 @@
+0.308	0.919	0.387	the xay ra tinh trang tnuoc seu khong len quan, tham chi la miu
+0.308	0.899	0.387	thuan. Do Lie Tin luin luin bi Kinh Duong va Di La gidp cung, tuy
+0.308	0.877	0.387	y tuong co bin cia Lie Ton la hoa giti tai ach, nhung kihong phat
+0.308	0.854	0.387	huy durgc cing dung nhin o mot gbe do khkc. do la co hitn tung bil
+0.308	0.835	0.387	Kinh Duonng via DA La kifm det, co lic giting nhur cing trinh gio
+0.305	0.813	0.387	hose su Iing yin trong tuing cing vich sit, oo cam gibc an toin，
+0.305	0.790	0.390	khing bi lim xso trjn, va cube doi yin in khing co tranh chip: co
+0.308	0.769	0.387	the xem do lh chi cang tranh gi6 blo holc huing thu thinh qui sau
+0.308	0.746	0.387	kihi trai qua bitn ding cia Kinh Duong va Di La, cing co the xem do
+0.308	0.724	0.215	bh tram nghi ngoi de phuc hoi tinh luc
+0.349	0.684	0.144	4.18.2. Loc Ton tieh piai
+0.349	0.640	0.346	Kinh Duong va Da La lubn lubn gihp cung co Lic Tin, niu co
+0.308	0.620	0.387	sa0 H6a Ki ding cung voi Lic Ton, viy hung su co xiy ra khing？
+0.308	0.598	0.387	Kinh Duong va Di La lh tuong ding vich slt con LAc TOn thi giding
+0.308	0.577	0.385	nhur difim kit huyft cit tuing trong phong thiy hoe. Chuyfn tot hay
+0.308	0.556	0.385	chuyen xlu chi cin sling chung voil Lfe Tin dfu sf dupe Kinl
+0.308	0.532	0.385	Duong vh Di La bdo ve hole quan thic. Ddi vol chuyen tot thi dhy la
+0.308	0.510	0.385	dit cht tuing an lac; doi voi chuytn xfiu thi day la cing tranh gio
+0.308	0.490	0.164	bio, co the lam nol nghi ngos
+0.346	0.468	0.346	Lc Ton thu6e th5, H6a Ki thufe thdy. trong li luin nga hinh，
+0.308	0.446	0.385	th6 co tthe khke thdiy. Do cing Lh n6i, Nic Hba Ki d6ng cung voi LAc
+0.308	0.423	0.385	TOn, duoc Kinh Duong va Di La gihp cung thi se khong xdy ra hoa
+0.308	0.402	0.385	hoan, sur tinh se tam thor b ap chE. Li lufn nay co ve ki qufit, vi cdl
+0.308	0.382	0.385	thu cho ring， "Duong Da gihp Ki li t5i ki Nhumg thurc ra, lusn dinh
+0.308	0.359	0.385	nay chi img nghiem khi c6 Dia Kitp hay Dia Khong ding cung voil
+0.308	0.337	0.385	Loc Ton. Vi tinh trang bi giam him nay cing giong nhu t pham.
+0.308	0.317	0.385	nen nguii co minh cich niy cin phii diupa vio nifm tin t6n gibo hay
+0.308	0.295	0.385	nhanh chong tinh tamn hoe Dich Ii minh Ii, xem sach triet hoc, de lam
+0.308	0.271	0.238	cho cufc sing co npi dung phong phi hon
+0.346	0.251	0.346	Neu sao ding cung la Hia Tinh, Linh Tinh, thi se xiy ra tinh
+0.308	0.227	0.385	trang gil Day cing giing nhu minh thi bi nhot trong king, di co
+0.308	0.207	0.310	hung di dein diu cing chigim thet trong Iing mi thoil
+0.349	0.185	0.344	Lic cung tai bych co Lic Ton ding cung voi sao Hba Ki. thi
+0.308	0.165	0.131	se xiy ra tinh trang gi？

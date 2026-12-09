@@ -1,0 +1,36 @@
+0.212	0.917	0.331	ho la nguoi vumg vang, tin nhiem dugc.
+0.271	0.878	0.260	3.6.4.Th& nao la Kipha Loc？
+0.271	0.833	0.513	NEu Hoa Loc ［nam sinh］ o cung thien di, con H6a Ki ［nam
+0.216	0.810	0.569	sinh］ o cung menh; luc nay, H6a L6c vi H6a Ki tuy d vi tri doi nhau，
+0.212	0.787	0.572	nhung Hoa Ki ［nam sinh］ se khong cong kich hudng Hba Loc ［nam
+0.216	0.765	0.572	sinh］ o cung thien di. Vi cung thien di co Hoa Loc ［nam sinh］ la
+0.216	0.743	0.572	menh tao c6 chihuong c khat vong. nguyfn vong, la mot vien canh
+0.216	0.720	0.572	tuong lai dhy hi vong: con Hba Ki d cung menh, d6 la menh tao bat
+0.216	0.697	0.572	buoc phai chiu dug ding cay, kh6 so, iy khic, co the noi la tinh
+0.216	0.675	0.572	nguyin titp nhan, vi ho trin day hi vong & tuong lai. Khi lujn gias
+0.216	0.653	0.572	ket cau nay, co luc ho se dat thinh tam nguyen, luc do phai xem
+0.216	0.632	0.480	cung thien di la "ngi cung".d6 la vi Hba Kid"ngi cung".
+0.271	0.610	0.517	Nguoc Iai, nfu H6a Loc ［nam sinh］ o cung menh, con cung
+0.216	0.587	0.572	thien di c Hoa Ki Inim sinh］ toa thi, viy lic niy phai xem cung
+0.216	0.563	0.572	thien di th “tha cung”"， nhung Hoa Ki o "tha cung” oe xung kich
+0.216	0.542	0.572	hurbng "nga cung". tqo thanh hien tuong Ki pha Loc. Lic cung minh
+0.216	0.518	0.569	bi xung kich, se lam cho sur thang bing cta cung menh bi pha hoai，
+0.216	0.495	0.572	img nghifm trong cudc sding hien thuc la, menh tao y thic dugc hay
+0.216	0.475	0.572	cdm thay lo ldng. Lic Hoa Ki ［nam sinh） o cung thien di xung phs
+0.216	0.450	0.572	Hoa Loc ［ndm sinh］ o cung menh, se vi tinh chait khac nhau cua sao
+0.216	0.428	0.572	hoa mi co lusn giai khic nhau. NEu Hon Lec （nim sinh］ nhap vao
+0.216	0.407	0.572	cung vi thuoc thiy, se pha hoai hinh tuong cia menh tao, con co the
+0.216	0.385	0.572	gay ton thuong tinh cim, tinh yeu, thgm chi la hon nhan; vi cung
+0.216	0.362	0.572	menh Ia cung vi phic dic cia cung phu the. Tirc quan he thin mat
+0.216	0.340	0.572	kh6 tiGp tuc, neu con d voi nhau, hinh trurgng cua menh tgo trong
+0.216	0.318	0.572	long ngubi phoi ngau da khong con nhur tru6c, ho khong con cam
+0.216	0.295	0.520	thay hanh phiic, cho nen kha nang chia tay hoic li hon cuc cao.
+0.275	0.273	0.513	NGu H6a Loc vi Hoa Ki ［nam sinh］ chia ra d cung phuc dirc
+0.216	0.252	0.572	va cung tai bach, nhur viy Hoa Loc va Hoa Ki se khong "dfu nhau".
+0.215	0.229	0.577	ma se co tac dung khich le Lin nhau Di Hoa Lie va H6a Ki khong
+0.216	0.208	0.569	xung kich lin nhau, nhung Hoa Ki ［nim sinh］ nen d cung tai bach，
+0.216	0.185	0.572	con Hoa Loc Inam sinh］ nen d cung phic duc, vi cung phic dic thay
+0.216	0.162	0.572	Hoa Ki, tam tinh se co khuynh huGng khong vui, hay riu lo va suy
+0.216	0.142	0.572	hom tinh thiet; doi voi van tinh cam hon nhan phin nhieu cing
+0.216	0.095	0.152	KHiM THIEN Bi NGHI
+0.751	0.088	0.030	103

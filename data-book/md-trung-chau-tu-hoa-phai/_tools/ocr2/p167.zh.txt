@@ -1,0 +1,36 @@
+0.351	0.919	0.251	Ni menh cung phu the co tinh he Vi Khic
+0.349	0.899	0.349	Vi Khic hoic “Vi Khic, Thitn Phi"， "Vi Khuic, Thitn
+0.310	0.877	0.385	Tubng'， "Vi Khic, That Sit'， "Vi Khic, Phi Quin" o cung phu the，
+0.310	0.855	0.387	phin nhifu nguoi phoi ngiu cia ban co ch tinh co dic, manih me va
+0.308	0.833	0.390	quit cuing hon ban, Nic c5 nihin goi lha -co die hinh khie'.Co kha
+0.308	0.811	0.390	ning ban se ket hin mupn, niu roi vao tinh yiu som thi se som lao
+0.310	0.791	0.387	dao, diy la 55 hop sao khi co g vi. "Mft nina kia' cia ban khong noi
+0.310	0.769	0.387	nhifu, tring ho rit oai phong, cimg coi, rit co trich nhitm, nhat la ve
+0.308	0.746	0.390	Phuong difn tien bac. Nhuang sau khi hodn thanh "trach nihiem va
+0.308	0.726	0.390	nghia vu"， ho cing khing noi nhifu vE tinih cim. Tinh chat nay co
+0.308	0.702	0.390	the nhin thiy dupc o thii do dut kholt cia nguoi Ey doi voi ngvol
+0.308	0.684	0.390	bon gti ci. Lam ban doi cia nguol iy se rat hanh phds, nhumg mot
+0.308	0.660	0.185	khi ds d6 vo thi ho rat Ianh ling
+0.349	0.618	0.228	Ni mfnh cung phu the co Thien D6ng
+0.349	0.596	0.349	“Mot nira kis' cia ban rat giong tre con, ma dic trung cua tre
+0.308	0.576	0.390	con la khong c6 tinh thiin trach nhifm, ham chot, co Nic rat hifn Lani
+0.308	0.554	0.390	nhung co lic rat xiiu tinh. -M0t nia kis' cia byn co the cing ben
+0.308	0.530	0.387	nghm clnh mnlt trol Iin, cing co thE cing ban ngam cinh mura rot.
+0.308	0.510	0.390	sudt dim noi chuytn ditn thogl vi ban, nghe bun kE JE di difu, co
+0.308	0.490	0.390	the thie tring dem voi ban df xem phim Han Qu6, cfim khan giip
+0.308	0.468	0.387	ban lau nudc mdt （mh lau rat nhe）. v.v.. ai mh khong "cim dong"
+0.308	0.444	0.387	chu? Nhung ban dimg bao gio ep nguoi nay thuc hitn Woi hira, hay
+0.308	0.424	0.387	ginh trich nhitm, vi phin nheu ho la mndt ngubl dan ong khing co
+0.308	0.402	0.387	"vai dE ginh”". Niu ban mufn ngubi nay yeu ban Lu mot chit thi
+0.308	0.379	0.387	ding bao gio nhic dihn hai char "urich nihitm'， ah de ho wul ve, sg
+0.305	0.359	0.174	nhien ho se lam gi d6 cho ban.
+0.346	0.315	0.226	Ni menh cung phu the co Litm Trinh
+0.349	0.295	0.346	*Mit nira kis" cia ban tring c6 ve la ngubi trim rinh, diu
+0.308	0.273	0.387	dang: thuc ra ho dang de nen mni thoi. Di tring ho rat vin nhi, quan
+0.308	0.253	0.387	tiam chim soe ban nhung tren thuc IE, tinh khi cia ho rat nong niy
+0.305	0.229	0.390	va thietu nhin nai, npi tim phic tap. hay suy nghi Lan man khong co
+0.308	0.205	0.385	can cur, giong nhu ngon nu iua khong biet iuc nao se boc phat，
+0.308	0.185	0.385	Nguii dang nay oo ve rat ding so phli khing? Thuc ra ho cing co
+0.305	0.163	0.390	uru difm ma nguoi khbc khing co, d6 chinh Ia rit chung thiy, ngay
+0.305	0.123	0.079	THIEN COLEAN
+0.667	0.114	0.023	167

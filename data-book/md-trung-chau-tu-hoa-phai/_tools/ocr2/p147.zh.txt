@@ -1,0 +1,38 @@
+0.310	0.919	0.379	Hinu Bat gidp cung de thuyet minh, qua do ching ta co the linh hy
+0.310	0.899	0.323	dugc huyen nghia cia cung phu the mge cich ro ring hon.
+0.351	0.879	0.346	Gih thitt ong, A toa minh d cung MBo, nha vay cung phu the
+0.310	0.857	0.387	nhat dinih o cung Siru. Gih thuet ong A sinh vao thang 9 hosc thang
+0.310	0.835	0.387	11 Am lich, viy Ta Phu va Hin Bit si chin ra o oung Din va cung Ti.
+0.308	0.811	0.390	tinc toa cung huynh de va cung ti ni, cing ia hien tuong Ta Phu va
+0.308	0.791	0.390	Hiu Bit gifp cung phu thel Trong cich cuc niy. ong A vE doi siing
+0.308	0.771	0.390	thuc la hon nhin ding dln, cin him nghia cia Ta Phu va Hinu Bat
+0.308	0.749	0.390	gidp cung phu the, lh "phic Sim' cia ngubi phbi nglu. Con mot ting
+0.308	0.726	0.390	y nghia khkic la, hang ngubi binh thuing rit kho ngoi vio cung phu
+0.308	0.705	0.390	the cia ong A, mh cin phii co difu kifn tuong xing moi co vinh
+0.308	0.684	0.387	hanh nay. do lh dimg o Iip truing cia Ong A dE dinh Iudn. Doi gos
+0.308	0.662	0.387	do khic dE xem xet, Llty lip truong cia cung phu the dE dinh luan，
+0.308	0.640	0.387	nguii phbi ngau cia ong A co the co difu kifn hurong doi cao hon
+0.308	0.618	0.390	ong A, bi vi ngubi nay duoe Ti Phu va Hiu Blt gihp cung, se ning
+0.308	0.598	0.387	cao than phin dia vi cia ho, cho nin so voi ong A, it nhlt cing lal
+0.308	0.576	0.390	ngang nhau, thim chi co the cao hon. Cho ntn con duing tinh duyen
+0.308	0.554	0.387	cin ong A co thef phai "kh5 sor, vi ong A khong thf tiny tifn hole tiay）
+0.308	0.530	0.390	himg di chon mft co gli xinh dep vE lim vo. ml cin phii co di dieu
+0.305	0.507	0.221	kien li tuong mnoi co co hoi thanh than
+0.349	0.488	0.346	Dtin thori gian nhat dinh nbo d6, 6ng A gip vin may tim duoc
+0.308	0.466	0.387	mft nguori phu ni li tuong cudi lam vo, tike dihn Nic co the thinh~tal
+0.308	0.443	0.387	tir giai nhin' hodc "trai thi ghi skct: nhumg khing co gi bio dim lal
+0.308	0.426	0.387	ho khong cai nhou diy trol diy dit nhit ih trudng hop curg phis
+0.308	0.402	0.387	dire thay H6e Ki holc sat tinh tu tip, thim chi trong cung phu the
+0.305	0.380	0.390	con c6 Dia Kitp, Dia Khing, hay hung tinh khic. Nhu viy con
+0.305	0.359	0.390	duing hon rhin cia minh tgo se diy chdng gal, co the xay ra tinh
+0.305	0.337	0.072	trang li hin！|
+0.346	0.315	0.349	Neu cung phu the co Kinh Duong holc hung tinh khbc, do
+0.305	0.295	0.387	cing ching phai lh tinh tuong cia ngubi phti ngiu, vi rit cube thi
+0.305	0.274	0.387	day vin la minh ban cia minh tao. Tic la noi，. ngubi phsi ngiu cia
+0.305	0.251	0.390	menih tao lic ribo cing nin cin than, de phieg hung tinh giy t5n
+0.305	0.231	0.390	thurong: vi ching phai ngubi phoi ngiu maing hung tinh vio cung
+0.305	0.209	0.390	phu the. Noi mnit cach khss, gia thuet curg phu the cis ong A la Thai
+0.305	0.187	0.387	Duong, Thai Am, Kinh Duong toe thi: cin ci B li Litm Trinh, Thien
+0.305	0.167	0.387	Tuong tpa menih, mot khi c6 B liy ing A lam chong, se bi ong A xem
+0.303	0.125	0.079	THIEN COLEAN
+0.667	0.116	0.023	147

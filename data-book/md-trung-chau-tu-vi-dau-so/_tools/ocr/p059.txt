@@ -1,0 +1,36 @@
+0.197	0.936	0.669	Sau khi chúng ta tìm ra nạp âm của cung mệnh, ghi vào mệnh
+0.117	0.912	0.750	bàn. Ví dụ người sinh giờ Ti, ngày 17, tháng 5, năm Quý Sừu, lập
+0.117	0.888	0.749	mệnh ở cung Sửu, tra "Ngũ hành Dần thủ" được ngũ hành nạp âm
+0.117	0.865	0.749	của cung mệnh là Hải trung kim, kim trong ngũ hành cục là "Kim tú
+0.117	0.841	0.752	cục". Căn cứ hình Kim tứ cục, tìm ra ngày 17 là ở cung Mão, nên an
+0.117	0.817	0.378	Từ Vi ở cung Mão. (Xem hình 20)
+0.197	0.794	0.298	(2) Chường quyết an Tử Vi
+0.197	0.769	0.674	Phương pháp này lấy ngày sinh và ngũ hành cục số để định,
+0.119	0.745	0.752	tức là lấy số ngày sinh chia cho ngũ hành số cục (tức thủy nhị cục thì
+0.117	0.722	0.754	chia cho 2, mộc tam cục thì chia cho 3, kim tứ cục thì chia cho 4, thổ
+0.117	0.698	0.752	ngũ cục thì chia cho 5, hỏa lục cục thì chia cho 6), được số dư và
+0.117	0.674	0.752	thương sô. Trước tiên căn cử vào khẩu quyết đã thuật ở trên, xác
+0.117	0.651	0.749	định cung vị ngũ hành cục để tìm số dư, trước cung vị này một cung,
+0.117	0.628	0.363	đếm thuận tới thương số là được.
+0.199	0.605	0.667	Nếu số ngày sinh nhỏ hơn số cục, trực tiếp định vị trí sao Tủ
+0.117	0.582	0.339	Vi ở cung số dư (số ngày sinh).
+0.199	0.559	0.665	Khi số ngày sinh chia cho số cục không có số dư, cứ khởi từ
+0.117	0.535	0.497	cung Dân đếm thuận đến thương sô thì dừng.
+0.197	0.512	0.667	Ví dụ 1: Sinh ngày 22, mộc tam cục (số ngày sinh chia cho số
+0.117	0.490	0.731	cục, đếm tới cung có thương sô) Tức 22 chia cho 3, bằng 7, còn dư 1.
+0.197	0.467	0.665	Mộc tam cục dư 1, ở cung Thìn, thương số là 7, vì vậy đi tới 1
+0.117	0.443	0.749	cung, tức cung Tị, rồi Ngọ, Mùi, Thân, Dậu, Tuất, đến cung Hợi là 7
+0.117	0.419	0.345	cung. Vậy Tử Vi an ở cung Hợi.
+0.197	0.395	0.669	Ví dụ 2: Sinh ngày 20, thổ ngũ cục (Nếu không có số dư, thì
+0.117	0.373	0.752	phải khởi khẩu quyết Ngũ hồ), vì không có số dư, khởi từ cung Dân,
+0.117	0.350	0.752	thương số là 4, cho nên đi 4 bước, Dần, Mão, Thìn, Tị. Vậy Từ Vi an ở
+0.117	0.325	0.093	cung Tị.
+0.197	0.304	0.674	Ví dụ 3: Sinh ngày mùng 3, hỏa lục cục (số ngày nhỏ hơn số
+0.115	0.280	0.754	cục, trực tiếp lấy cung có số dư) lấy hỏa cục dư 3 để tính, vì vậy Tử
+0.117	0.259	0.569	Vi an ở cung Hợi. Tức là cung vị có số 3 của hòa cục.
+0.195	0.212	0.224	1.8.9. An Thiên Phủ
+0.191	0.188	0.306	- Khẩu quyết an Thiên Phủ:
+0.195	0.164	0.150	Nguyên văn:
+0.197	0.143	0.181	5Et8**
+0.115	0.074	0.242	KHÂM THIÊN GIẢM BÍ CÁP
+0.825	0.064	0.031	63

@@ -1,0 +1,29 @@
+0.216	0.920	0.074	tài năng.
+0.271	0.898	0.517	Cha mẹ rất quan tâm con cái của mệnh tạo, tình cảm gia đình
+0.216	0.878	0.063	rất tốt.
+0.271	0.855	0.517	Cha mẹ thường di nơi khác để kiếm tiên, thích ra bên ngoài
+0.216	0.833	0.327	giao tế thù tạc, quan hệ giao tế khá tốt.
+0.275	0.788	0.413	Cung phụ mẫu phi Hóa Lộc nhập cung tài bạch:
+0.275	0.767	0.476	Mệnh tạo và bạn bè thường tiêu xài tiên chung với nhau.
+0.271	0.745	0.520	Cha mẹ có tài vận tốt, kiếm tiên nhẹ nhàng, có vận kiếm tiền
+0.216	0.723	0.264	bất ngờ, nhưng cơ thể hơi yếu.
+0.271	0.678	0.405	Cung phụ mẫu phi Hóa Lộc nhập cung tật ách:
+0.271	0.657	0.517	Mệnh tạo bấm sinh có thể chất rất tốt, cơ thế khỏe mạnh,
+0.216	0.635	0.190	động tác nhanh nhạy.
+0.268	0.610	0.524	Cha mẹ rất có duyên với người chung quanh, quan hệ tốt
+0.216	0.592	0.283	đẹp, họ rất quan tâm mệnh tạo.
+0.275	0.547	0.416	Cung phụ mẫu phí Hóa Lộc nhập cung thiên di:
+0.271	0.525	0.517	Giữa mệnh tạo và cha mẹ có tình cảm rất tốt đẹp, cha mẹ rãt
+0.216	0.502	0.182	quan tâm mệnh tạo.
+0.275	0.482	0.506	Lúc nhỏ mệnh tạo học hành có thình tích tốt, tính hiếu động
+0.223	0.460	0.353	hích ra ngoài, ở bên ngohi tâm tinh vui vẻ.
+0.279	0.327	0.409	Cung phụ mẫu phi Hóa Lộc nhập cung quan lộc:
+0.279	0.305	0.509	Cha mẹ có sự nghiệp thành tựu, mệnh tạo có thế được thừa
+0.223	0.283	0.431	kế gia nghiệp, gia nghiệp hưng thịnh, đại phát tải lợi.
+0.275	0.263	0.506	Bà con dòng họ của người phối ngẫu có trợ lực cho sự nghiệp
+0.216	0.240	0.126	của mệnh tạo.
+0.271	0.195	0.435	Cung phụ mẫu phi Hóa Lộc nhập cung điền trạch:
+0.271	0.173	0.517	Sự nghiệp hưng thịnh, nguồn tiền rộng và mạnh, gia vận tốt.
+0.216	0.152	0.327	cuộc sống sang trọng, thoái mái vui vé.
+0.216	0.108	0.156	KHÂM THIÊN BỈ NGHI
+0.751	0.102	0.030	4471

@@ -1,0 +1,37 @@
+0.346	0.919	0.349	• Ti Vi dong cung voi Thiin Hinh hoic Dia Khong: tring
+0.308	0.899	0.177	phong （tai bitin mach mfu nbo）.
+0.346	0.879	0.349	• Tir Vi ding cung voi Dia Khing Dia Kitjp: Suy nhuoc thiin
+0.305	0.857	0.033	kinh
+0.346	0.833	0.346	• Tir Vi ding cung voi Kinh Duong, Da La, Hoo Tinh, Linh
+0.308	0.813	0.123	Tinh: thien dau thong
+0.346	0.791	0.349	• Tir Vi ding cung voi Vin Xuong Vin Khic tri tue cao sieu，
+0.308	0.769	0.210	thho vat, Lanh tri, sieng ning min cin
+0.344	0.747	0.351	•Tir Vi dong cung voi Th Phu, Hiu Bit hoa nha, thinh thuc
+0.305	0.727	0.177	trung hju， "dsi tri nhuoe ngu，
+0.346	0.704	0.349	• Ti Vi dong cung voi Phh Quin hofe Kinh Duong: chan
+0.308	0.684	0.069	thuong nio
+0.346	0.660	0.349	• Tir Vi dong cung voi Litm Trinh, Kinh Duong: nio xung
+0.305	0.638	0.038	huyet.
+0.349	0.598	0.095	Tinh cia Tir Vi：
+0.349	0.574	0.344	Ton quy, tube Ifc, hoa giti tai ach, kto dul tudi tho, chEf hoa，
+0.308	0.552	0.387	Iinh dao chi huy. ham muSn lh Lnh tu, chi sE, ra Ienh, ghet bi chi
+0.308	0.530	0.385	huy, uy nghitm, cao thupng, thf ditn, cao ngao, nhin cao, chi quan，
+0.308	0.508	0.385	tvr ton, tu tin, tvy phu. ty dal, kboa truong, binh tning chi t6l, tu
+0.308	0.487	0.385	kihen minh, luon tu cho minh l ding, tu ki vong vho chinh minh, tu
+0.308	0.463	0.385	thuong hai, tu than thin trkch phan, tu kiimn che, tu trong tu al, tu
+0.308	0.443	0.385	kieu, trung hju, ua si difn, xem trong the difn, kin dho, che diy.
+0.308	0.421	0.387	khong de gi bitfu 16 cim xie trong ling, khing cich ndo mo mitng
+0.308	0.397	0.385	xin ghip di, khong thith bi nguoi ta choe phia, chi y Anh mhlt cia
+0.308	0.377	0.385	nguoi khac, chuong hu vinh, muc tifu qus cao, trong tinh cim, thien
+0.308	0.355	0.387	Iuong de xifu ling, co ling che cho ngubi khhc, bao dung, ua nghe
+0.308	0.333	0.385	loi sitm nink, ua duoc tn trong, tinh do lugng, da nghi, khdng tin
+0.305	0.311	0.387	nhiem al, co dfke, dfe doin, bi ding y lai, luoi biing, gia dan, vat val
+0.308	0.291	0.385	vE tinh thin, hing thi nhieu Linh vc. tinh ngang bubng. t8m trang
+0.308	0.271	0.385	de thay dsi, co nan shc tinh; nir minh khim cung, thing thin，
+0.308	0.247	0.305	thuong ai thi thuong toi cing shet ai thi ghet sot chet.
+0.346	0.226	0.346	Tie Vi thube Ki'tha, thuic im, trong am tinh co chira duong
+0.308	0.207	0.385	khi, la trong tinh co dong, chi vE tinh than （Thitn Phi thufc Mau
+0.308	0.185	0.385	tha, la y turong: vit chat）， la ngubi thuin hju trung thuc, tim dis
+0.308	0.163	0.385	thien luong, tinh hay thay doi, co the bi uon nin （mu6in biet dieu gi
+0.308	0.116	0.023	302
+0.495	0.120	0.197	TRUNG CHAD TU VI DAE SO -TUF HOA PHLAI

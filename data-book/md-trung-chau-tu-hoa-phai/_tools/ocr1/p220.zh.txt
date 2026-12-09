@@ -1,0 +1,38 @@
+0.275	0.920	0.513	（4） Hi6a Ki d cung huynh de, la thc dong mat quan binh dong
+0.216	0.897	0.364	trong cung, nen chi ve co nhieu anh chj em.
+0.271	0.877	0.517	（5） Cung huynh de la cung vi dien trach cia cung tii bach, nen
+0.216	0.853	0.572	co ham y nam cia chi trong ban tay, truing hop Hoa Ki o cung huynh
+0.216	0.833	0.572	de la chi v'e lic dieu do tfen bac, cia cai se c6 viin de, nfu la ngurbikinh
+0.216	0.810	0.572	doanh buin ban thi can phai du phong truimg hop dieu chuyEn von
+0.216	0.788	0.543	HiEng mat linh hoat, con ngudi di lam huing luong thi d& ting quin.
+0.271	0.765	0.517	（6） T6ng hop y （2）. （3）. va （5）. menh tao khong nen.co.sur qua
+0.216	0.743	0.572	lai tien bac voi anh chi em, thuing thuing se co ton that ve tfen bac.
+0.216	0.722	0.572	Hon nia, trong doi menh tao di xay ra mot Tan "phh tai" 16mw, do do
+0.216	0.700	0.546	neiu mu6n cho anh chi em mugn tien, tot nhat nen chufin bi tim li.
+0.275	0.678	0.513	（7） Theo Tir H6a phai, cung huynh de la cung vi giao djich cia
+0.216	0.655	0.572	cung dien trach, truong hop co"Hoa Ki d cung huynh.de, lh chi ve
+0.216	0.635	0.572	cim c bit dong sin di vay tien, hobc se thby tinh trang vay s6 tien
+0.216	0.612	0.572	vuot qud gis tri tai san the chap, boi vi Hoa Ki c6 him y "tham
+0.212	0.590	0.576	nhitu". Nhung nfiu roi vho tinh hudng Hon Quytn vi Hon Ki "gioo
+0.216	0.567	0.323	chien"， Is cha ve kho bin bat dong san.
+0.271	0.545	0.517	（8） Theo thir tu sdp xep chc cung, cung huynh de lh chlu ndi
+0.216	0.522	0.576	gida cung menh vh cung phu the, cho nen truing hop co Hoa Ki o
+0.216	0.500	0.572	doan trung gian, Ih chi vi meinh too giao du voil nguil khic gici se
+0.212	0.477	0.576	c Iuic dot nhien dit doon, khong len Joc nhau, kong qua Jei voi
+0.212	0.455	0.546	nhau: holc c mot khodng thoi gian khong glao du ban khbc gioi.
+0.271	0.432	0.517	（9） Titp theo tren, cung huynh de cang tugng trug cho
+0.216	0.410	0.572	phuong thic giao Iuru ita hai ngurol, tneing hop c Hoa Ki, gita
+0.216	0.388	0.572	menh tao va ngubi phoi ngiu （hoic ngubi yeu） se di vi su giao lunu
+0.216	0.367	0.572	khong duoc tot mi xay ra tinh trang hifu Tam; cho nin, minh tao
+0.216	0.343	0.572	trong thoi ki giao du mudn tien tdi hon nhan se gop trd Iurc tring
+0.216	0.320	0.413	tring thurong hay xay ra sur c6 mot cach dotngot.
+0.271	0.298	0.517	（10） Sau khi hin nhan thanh Iap, giia hai ngubi de xay ra
+0.212	0.275	0.576	tranh chap cai va, thuong thay tinh trang ding ngon tir chua cay
+0.212	0.253	0.576	hoic khac bac ming nhifc nhau. Ngoai ra, cung huynh de con dai
+0.212	0.232	0.576	bieu cho cha me vg hoac cha me chiong cia menh tao; truimg hop c6
+0.212	0.210	0.576	H6a Ki. la cha ve cac bic truring boi nay thurong hay can trd hon
+0.212	0.187	0.576	nhan cia hai nguoi; hon nia, gitra hai nguoi cling thuong co sur hieu
+0.212	0.167	0.576	Fam. Trong rat nhieu cach cuc, cung huynh de c6 Hoa Ki se la sat tha
+0.212	0.147	0.156	doi voihon nhan.
+0.216	0.102	0.149	KHAM THIN RINGI
+0.751	0.093	0.030	227

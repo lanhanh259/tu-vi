@@ -1,0 +1,33 @@
+0.308	0.919	0.385	ich） cia cung huynh de la ding de xem cich xir sur woi nhau thuc vE
+0.308	0.899	0.387	Di cha me chving （cha me vo） la hung thiin ac sit, nhung hic doi mat
+0.308	0.875	0.385	voi con dfu hay con re vin cuol tuoi roi, ngubi cung tit ach oo Hoa
+0.308	0.857	0.385	Loc se xir sur voi cha me cia "mit nin kia' rat gin gal, vui ve, ngot
+0.308	0.833	0.387	ngio con hom mat Nhumg vi Hba Lie gip Hoa Ki hh Song Ki cho
+0.305	0.811	0.390	nen, mot khi gip Iuru hien dang nay thi phai thit cin than, rat co the
+0.305	0.788	0.390	tir mot gis dinh hanh phic dit ngot bitn thanh chien truong ving
+0.308	0.769	0.031	Vinh
+0.349	0.724	0.249	（3） Xem tinh hinh vo chong xir su voi nhau：
+0.349	0.702	0.344	Trong cufc s0ing hon rihdn, got bo chc vin dE nlhu tien bec
+0.305	0.680	0.390	cha me vo. cha me ching... cudi cing cin Ipi la chuyin hai ngudi xir
+0.305	0.658	0.387	sur voi nhau. Trude di timg noi cung vi thi bach cia cung phu the l
+0.305	0.636	0.387	cung thien di, ma cung tai bech la cung vi doi dat: do do, cung thien
+0.308	0.616	0.385	di co the ding df doin tinh hinh xir sv vo nhau gita vo chong, nhu
+0.346	0.551	0.154	Cung thien di co Hoa Lic
+0.344	0.529	0.349	VE co bin, vo chdng sing voi nhau se hanh phic vui ve, tinh
+0.308	0.507	0.385	cim nong thim. Nhung chi gi quh ngot thubng thuong se de ngin，
+0.308	0.485	0.385	do do, neu chi dua vho tinh cim df duy tri mbi rang budc hon nhin
+0.308	0.461	0.387	thi cing se ngiim chira nguy co. Lic co Hbs Ki nhip cung, rat oo the
+0.308	0.441	0.310	dao kitim d6i nghich nhau, cudi cing de din din d6 vo.
+0.346	0.397	0.164	Cung thien di c Hoa Khoa：
+0.346	0.377	0.346	VE co bin, vo ching sing voi nhau hoa nha, hiru le. Liy le
+0.308	0.354	0.387	doi dai voi nhau, duong nhitn lh song yin gio ling, xir su voi nhau
+0.305	0.332	0.387	hoa thuin. Nhung "xir su woi rhau hoa thugn' co liic thuc ra l
+0.308	0.311	0.385	"trong long mbi ngubi tht nio thi tu bitk"； tinh hinh thuc tE gia vol
+0.308	0.290	0.318	ching giong nhu ai uong nubc thi tu biet nong hay lanh！
+0.349	0.246	0.169	Cung thien di c6 Hoa Quyfn：
+0.346	0.222	0.346	So voi Hoa Lic va Hoa Khoa, co le day la mit trang thai
+0.308	0.200	0.385	"vor.Nguii cung thien di co H6a Quyin, cing giding nhu xich con
+0.305	0.178	0.387	sur tur va con oop chung mjt chuong hing ngiy ciu xe nhau khong
+0.308	0.158	0.385	xong, nhung mg: khi mot ben mudin bo di, thi phis ben kia se keo lei.
+0.308	0.113	0.021	208
+0.492	0.116	0.197	TRING CAT TIISTDANISO-TU HOA PMAI

@@ -1,0 +1,37 @@
+0.211	0.936	0.165	(5) Thiên Đồng
+0.211	0.914	0.641	Thiên Đồng ở cung thiên di, chủ về động tĩnh đều được. Nếu
+0.136	0.892	0.719	gặp "Lộc Mã giao trì" ở cung thiên di, chủ về ở tha hương có thể trở
+0.136	0.869	0.561	nên giàu có. Nếu không cũng chủ về đi xa được phúc.
+0.211	0.847	0.645	Nhưng nếu Thiên Đồng lạc hãm có Kinh Dương, Đà La hội
+0.133	0.825	0.721	chiếu, thi ở bên ngoài phần nhiều bị rối bời và tai họa. Nếu có Hoa
+0.136	0.802	0.719	Tinh, Linh Tinh và Thiên Hinh hội chiếu, thì ở bên ngoài có tranh
+0.133	0.781	0.723	chấp, đấu đá. Nếu có Địa Không, Địa Kiếp hội chiếu, chủ về mất mát
+0.133	0.757	0.721	tiền bạc, tài vật trong chuyển đi xa, hoặc vì chuyện phá tán hao tài
+0.133	0.735	0.292	mà phải ở lại nơi đất khách.
+0.209	0.714	0.645	Nếu Thiên Đồng nhập miếu, gặp tứ sát tinh, Địa Không, Địa
+0.133	0.691	0.331	Kiếp, vẫn chủ về không yên ổn.
+0.205	0.670	0.649	"Thiên Đồng, Thái Âm" đồng độ, chủ về viễn du trùng
+0.133	0.648	0.719	dương, đi xa trở nên giàu có, nhưng khó tránh bôn ba vất và. Nếu
+0.133	0.625	0.396	Thái Âm lạc hãm, thì chủ về gian khổ.
+0.205	0.602	0.649	"Thiên Đồng, Cự Môn" đồng độ, rất ưa có Lộc Tôn, Hóa Lộc,
+0.133	0.581	0.721	Hóa Quyền đồng cung, chủ về viễn du trùng dương, tay trắng sáng
+0.131	0.557	0.715	lập sự nghiệp, nhưng cũng gặp nhiều buồn phiển, điều tiếng thị phi.
+0.205	0.536	0.649	"Thiên Đồng, Thiên Lương" đồng độ, chủ về đi xa phát triển ổn
+0.133	0.512	0.719	định. Nêu gặp Tả Phụ, Hữu Bật, Thiên Khôi, Thiên Việt, Văn Xương
+0.133	0.491	0.721	Văn Khúc, phần nhiều được trợ lực, diu dắt, giúp đỡ. Nhưng nếu Thiên
+0.133	0.468	0.721	Đồng Hóa Kị thì gặp nhiều điều tiếng, sự tình rối bời, không được yên
+0.131	0.445	0.540	ổn; gặp sát tinh, chủ về bị tiểu nhân âm mưu xâm hại.
+0.205	0.402	0.158	(6) Liêm Trinh
+0.207	0.378	0.649	Liêm Trinh ở cung thiên di, không nên lưu luyến nơi sinh ra,
+0.133	0.357	0.721	mà nên đi xa, ở tha hương; ưa được các sao cát hội chiếu; rất ngại
+0.133	0.335	0.368	Hóa Kị, kế đến là ngại gặp sát tinh.
+0.209	0.312	0.645	Liêm Trinh là sao đào hoa thứ, vì vậy nếu Liêm Trinh Hóa Ki,
+0.133	0.291	0.719	chủ về ở bên ngoài vì từu sắc mà chuốc họa. Gặp thêm sát tinh, Thiên
+0.133	0.267	0.721	Hình, Đại Hao ở tam phương tứ chính, mà không có cát tinh hóa
+0.133	0.245	0.721	giải, thì chủ về chết ở tha hương. Nếu các sao sát, hình mà nhẹ, có
+0.133	0.224	0.721	sao cát nâng đỡ, nhưng gặp Thiên Nguyệt, thì chủ về nhiễm bệnh ở
+0.133	0.201	0.119	tha hương.
+0.209	0.179	0.645	Liêm Trinh rất ưa gặp Từ Vi, Thiên Tướng, có thể hóa giải
+0.136	0.157	0.713	tính hung của nó, mà còn chủ về ở quê người được quý nhân trợ lực.
+0.136	0.110	0.035	320
+0.472	0.115	0.382	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHẢI

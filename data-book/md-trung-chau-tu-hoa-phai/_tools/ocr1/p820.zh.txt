@@ -1,0 +1,60 @@
+0.230	0.922	0.201	6.4.2. Cung huynh de tur hda，
+0.230	0.903	0.197	6.4.3.Cung phe the wr hoa..
+0.230	0.868	0.193	6.4.3. Cung tai bach ty hoa.
+0.751	0.868	0.033	S14
+0.230	0.852	0.186	6.4.6. Cung tfk ach tu hoa，
+0.755	0.853	0.026	$21
+0.230	0.835	0.190	6.4.7. Cung thien di t hoa，
+0.230	0.818	0.182	6.4.8. Cung nd boc turhoa
+0.230	0.800	0.197	6.4.9. Cung quan Hoc t hca，
+0.755	0.800	0.026	S42
+0.227	0.782	0.212	6.4.10. Cung cicn trach su hoa
+0.751	0.782	0.030	$49
+0.230	0.767	0.208	6.4.11.Cung phac die o hoa
+0.751	0.767	0.033	$55
+0.230	0.748	0.201	6.4.12. Cumg phu mau ty hoa
+0.751	0.748	0.033	，$62
+0.219	0.732	0.100	CHUONG 7：
+0.216	0.713	0.398	KHAM THIEN MON PHI CUNG HOA TUONG---Y
+0.747	0.713	0.033	•522
+0.219	0.698	0.316	2.1. KHAI NIEM TU HOA PHI TINH.…e
+0.227	0.682	0.279	7.1.1. Ti tuong trons Kham Thitn mon，
+0.230	0.663	0.275	7.1.2. Tugng ca bin cia si hoa phisinh
+0.230	0.647	0.178	7.2.3. Ludn ve hoa tuong.
+0.230	0.628	0.372	7.2.4. Khai nin tuong vh so irong phi cung hoa tuong/
+0.219	0.613	0.476	2.2. KHAINIEM KI NHAP VA XUAT, LOC NHAF VA XUAT...
+0.227	0.593	0.234	7.2.1. Phan bift "nhap" va"xuse™
+0.230	0.580	0.301	7.2.2. Su khac bits gica "LOc Ki xuic nhap”！
+0.230	0.560	0.301	7.2.3. Vin de "xuat nhip" cua cung thitn di，
+0.219	0.543	0.390	2.3. PHAN TICH Y NGHIA COA TO HOP TU HOA：
+0.227	0.527	0.323	7.3.1. Y tuong coa chc t& bop tir hoa cang logl.
+0.230	0.507	0.331	7.3.2: Y tuong cin che to hop song hok khhc boel
+0.751	0.508	0.026	$94|
+0.219	0.492	0.472	3.4.OUAN HE COA TU HOA INAM SINHIVOI CAC CUNG..
+0.740	0.492	0.037	1597
+0.230	0.473	0.468	7.4.1. Ti hoa （nam sinb］ chop cung menh hoic cung luc thn........
+0.743	0.473	0.033	.S97
+0.230	0.457	0.454	2.42. Mtnt cach cos sa hoa ［nam siak） o cung tamn bop hol chido.
+0.743	0.455	0.033	-$97
+0.230	0.440	0.387	7.4.3. Quan he gita te hoa tien thien va tt hoa hdu thitn.
+0.747	0.438	0.030	$98
+0.216	0.420	0.420	7.5. SV BIEN HOA CUA TINH DIEU LOC HANH HOA，
+0.219	0.409	0.558	TG QUAN HE GICA TU HOA INAM SINHI VATLAINHAN CUNE_6
+0.219	0.387	0.357	7.7. QUAN HE GIOA HOA KI VA MENH VAN
+0.219	0.368	0.242	7,8, LUAN VE CUNG PHIHOA.
+0.747	0.367	0.030	616
+0.234	0.352	0.219	7.8.I. Y tuong cua cung phi hon
+0.234	0.333	0.431	7.8.2, 1ien tuong cung phi hoa rhGp cung sfp so hda ［nam sinh）
+0.223	0.318	0.442	7.9. TU HOA HAU THIEN NHAP CUNG VA XUNG CUNG.
+0.230	0.300	0.401	7.9.1. Hien tuong phi hoa o cung tam hop merh, sai qumn.
+0.230	0.282	0.316	7.9.2. Hicn tuong phi hoa o chc cung lyc than.
+0.234	0.267	0.283	1.9.3.Cung no be phi hoa va xung cuns.
+0.230	0.247	0.297	7.9.4. Cung Phice dic phi hoa va xung cung
+0.230	0.232	0.294	7.9.3. Cung tai bach phi hoa va xung cung.
+0.234	0.213	0.294	7.9.6. Cung quan loc phi hde va xung cung-
+0.234	0.198	0.260	7.10. LUAN VE CUNG TU HOA..
+0.234	0.180	0.186	7.10.1. Khai niem o hoa...
+0.230	0.162	0.271	7.10.2. Bc diem cua hien tuong tu hca
+0.223	0.147	0.446	2.11.QUAN HE GIOA TU HOA INAM SINHI VA TV HOA-
+0.230	0.128	0.361	7.11.1. Hien tuong ti hce ［nam sinh］ Isi gap tu hoa.-
+0.747	0.130	0.030	636

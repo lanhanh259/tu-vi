@@ -1,0 +1,24 @@
+0.268	0.920	0.156	（6） Binh dia moc
+0.268	0.897	0.517	Moc tam cuc o cung Tuat va cung Hoi la binh dia moc, car
+0.219	0.877	0.260	ung menh la MAu Tuat, KiHigi.
+0.257	0.850	0.242	Ytuong Cia binh dia mbc
+0.271	0.785	0.513	• TruGc khi dupe xem trong hole durge nguori khac khing
+0.219	0.765	0.454	tinh, ho se tuan tu tiem tien, roi moi bifu hien tai ning.
+0.271	0.718	0.368	2.2.5. Cung mfnh cia ngubi thiy mhi cye
+0.268	0.677	0.160	（1） Gidn ha thiy：|
+0.271	0.653	0.487	Cian ha thiy nhi cuc chi xuat hiin o cung Ti vi cung Sinu.
+0.279	0.632	0.212	？tuong cia Ciin ha thiy
+0.275	0.610	0.335	• Ch tinh kich liet. yeu ghet rit arc domn.
+0.268	0.585	0.520	• Co the phat huy din cuc do nghie chuyin mon, hay so
+0.212	0.565	0.152	truong cia minh.
+0.264	0.543	0.528	•Rit khd co bung do de mit toi thien ha, kho co duroc khi
+0.212	0.520	0.123	khai hon hiu.
+0.271	0.498	0.513	• Di bat binh, ddm khieu chifn voi hifn thuc, nhung cang
+0.219	0.477	0.565	d thei dhlu hang hifn thuc; vi tinh tinh thuong rit kho doan, khk
+0.212	0.455	0.086	xcdinm
+0.271	0.408	0.153	（2） Dai khe thiy：
+0.271	0.385	0.506	Dai khe thdy nhi cue chi xuat hifn d cung Dan vi cung Mio.
+0.279	0.252	0.502	• Cube doi cia ngubi niy thuring hay thay doi vfi goc d6 kh
+0.227	0.230	0.446	6m: lic van xfu phan nhieu la ngubi hin danh vo thurc
+0.216	0.092	0.022	$2
+0.487	0.097	0.305	TRUNG CHAU TIVI BAUSO -TEHOA PHAI

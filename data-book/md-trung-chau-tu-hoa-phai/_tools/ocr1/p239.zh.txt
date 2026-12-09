@@ -1,0 +1,38 @@
+0.212	0.920	0.576	con mic de tinh thong va dja vi xa hoi nhu the nao, thi can phai xem
+0.212	0.898	0.286	vi tri Hoa Loc Inam sinh］ de dinh.
+0.268	0.875	0.520	（2） TiGp theo tren, truing hop Hoa Loc ［nam sinhj o “nga
+0.212	0.853	0.576	cung"， la chi ve menh tao co li turimng, con co tinh than trach nhiem
+0.212	0.832	0.580	va bitt duoc hu6ng na luc. Trong tinh hinh nhur vay, Hoa Ki ocung
+0.212	0.810	0.576	quan loc, la se vi li turong ma chuyen tam tri chi, lam viec khac kha.
+0.212	0.787	0.580	Bat ki trong hoc viin hay cong viec, thuong thay ho bo ra rat nhieu
+0.208	0.765	0.584	thoi gian, tinh than vao viee boi dap ban than, nang dia vi len: co
+0.212	0.742	0.305	khuynh huong iam vifc dien cuiong.
+0.271	0.722	0.517	（3） TiGp theo y （2）， truong hop H6a Lic ［nam sinh］ 6 "tha
+0.212	0.698	0.580	cung". con Hon Ki o cung quan loc, la chi ve menh tao de t miu
+0.212	0.678	0.576	thuin voi chinh minh, thrimg mucn na lue nhug lai thitu long tw
+0.208	0.655	0.580	tin, mudn dong mu6n tay, muc tieu khong ro rang, khien lam vifc
+0.212	0.632	0.580	thifu hieu qud. Trong tinh trang nhur vay, menh tqo lai phai bo ra
+0.212	0.610	0.576	nhieu thoi gian va tinh thin hon vho vifc hoc hay vifc lam, do d6 bi
+0.212	0.587	0.550	anh hubng nguoc lai, lam cho menh tao co cam giac thieu an toan.
+0.268	0.565	0.524	（4） Hoa Ki o cung quan loc tuy la o"ngi cung".d6i voi menh
+0.212	0.545	0.580	too li mot loai "ganh vac"， nhung doi voil cung phu the, thi se vong
+0.212	0.522	0.576	nhin Hoa Ki o xa xa （dbil cung）： them vho do, menh tao mang toian bo
+0.212	0.498	0.580	thoi gian vh tinh thin tap Irung vio cong vifc, lam anh hubng diin
+0.212	0.477	0.576	cufc song chung cia hai nguii. Thuimg thiy menh too thitu long tu
+0.212	0.455	0.580	tin de ket hon hay thanh than, hofe vi tam lf co viin de nen thai do
+0.212	0.432	0.580	doi voi hon nhan thieu chin chan, khitn menh tao thuring ket hon
+0.212	0.408	0.059	muon，
+0.275	0.387	0.517	（5） Tinh hu6ng （4） la trurdc khi kdt hon. Vi H6a Ki d doi cung
+0.212	0.363	0.580	cia cung phu the, do d6 sau khi ket hin minh tao c6 the vi qua bin
+0.212	0.342	0.580	ron, vi chuyin cha vio hu6ng ma bin thin mubn no luc, thanh phai
+0.212	0.320	0.576	gioing nhu nguii v6 tam, tham chi la vo lue trong vifc quan tam din
+0.208	0.298	0.580	ngubi phoi ngiu va gia dinh, khiein ngubi phoil nglu cam thay lo
+0.212	0.277	0.580	Iang doi voi vien canh tuong lai cta hon nhin, con ngim ph& binh
+0.212	0.253	0.487	hoic bat man tinh trang menh tao lao tam lao luc nhur viy.
+0.271	0.230	0.520	（6） Cung quan loc tuong trung cho nang luc tinh than va sirc
+0.212	0.208	0.576	song cta menh tao: tnuing hop cung quan l6c c6 Hoa Ki c thE thay
+0.212	0.187	0.576	tinh thian va sitc s6ing cia minh tao khong dupc t6t; ngay ci ngudri co
+0.212	0.165	0.576	Hoa Loc ［nam sinh］ 6 "nga cung". ve phuong dien nang Iuc tinh
+0.212	0.145	0.576	thian van bi tinh trang thai qua hay bat cap, dE co tinh cuong ep, ball
+0.212	0.095	0.033	240
+0.494	0.098	0.294	TRLNG CHAU TUVI DAU SO-TO HOA PHAI

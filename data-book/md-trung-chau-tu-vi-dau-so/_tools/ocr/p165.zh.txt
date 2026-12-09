@@ -1,0 +1,56 @@
+0.144	0.932	0.080	TATBACH
+0.236	0.934	0.025	T！
+0.318	0.937	0.109	TNU NGO
+0.497	0.937	0.125	PHUTHE MI/I
+0.680	0.935	0.138	HEYNH DE THAN
+0.146	0.919	0.113	Thifn Turg hinh
+0.320	0.924	0.121	Thien Luomg mitn
+0.499	0.924	0.111	Litm Trinh mru
+0.499	0.912	0.103	Thdr sit wentk
+0.144	0.872	0.125	TAT KCH THIN
+0.680	0.871	0.060	MIENHT
+0.743	0.874	0.043	DAU
+0.144	0.858	0.087	CyMon hinh
+0.139	0.811	0.132	THIEN DI MAO
+0.680	0.812	0.131	PHU MAU TUAT
+0.146	0.795	0.078	Tir Viwwg
+0.680	0.799	0.113	Thien Dbng hint
+0.146	0.785	0.101	Tham Lang bih
+0.136	0.748	0.142	GIAO HCU DAN
+0.316	0.751	0.090	SV NGHIEP
+0.415	0.750	0.041	sUU
+0.495	0.751	0.138	DIEN TRACH TI
+0.680	0.751	0.134	PHUC DUC HOT
+0.142	0.735	0.103	Thitn Co vi（mg
+0.318	0.738	0.103	Thitn Phi mniu
+0.497	0.737	0.111	Thai Durong ham
+0.680	0.737	0.095	Va Khic hinh
+0.141	0.723	0.095	Thai Amahin
+0.680	0.725	0.103	Pha Quin binh
+0.456	0.678	0.062	H.51
+0.201	0.632	0.261	• "Tir Vi, Thien Tuong"
+0.203	0.609	0.649	"Tir Vi, Thien Tuing" d6ng do d hai cung Thin hoacTuat. Ti
+0.133	0.586	0.719	Vila de dieu, Thien Tuomg la sao "An"'， thoat nhin thi co ve la mot ket
+0.131	0.562	0.721	cau rat li huromgi nhumng khi hai sao nay dong cun, thi lai vi Pha Quan
+0.133	0.541	0.719	cia doi cung ma thay doi tinh chat. Phai Trung Chau xem trong dac
+0.133	0.519	0.593	tinh cua toan bo ket cau cia cac tinh he, day la mot vidu.
+0.205	0.496	0.647	Tinh he "Tir Vi, Thien Tuong"，rat wa dugc Loc Ton hoi chieu，
+0.131	0.472	0.719	co the giau co, nhumg thanh kien chi quan cuc sau, ma con thich
+0.133	0.450	0.719	tranh quyEn, nen dE bi ngudi ta gat bd, chen ep. Neu khong co L6c
+0.131	0.427	0.721	Ton, ma Tir Vi Hoa QuyEn, thi tinh thich tranh quyin cang kich liet：
+0.131	0.404	0.721	con neu Hoa Khoa, tinh thich tranh quyen tuy hoi giam, nhumg long
+0.133	0.382	0.583	tur ton va trong danh du cang ning, de bi nguoi ta uy ki.
+0.205	0.359	0.647	Neu khong gip Loc. QuyEn, Khoa, thi tinh he nay ua durgc
+0.131	0.336	0.251	"bach quan trieu cing”
+0.374	0.336	0.476	'ma khong va cac sao sat, ki hoi hop. Neu
+0.133	0.313	0.719	dugc Ta Phu, Hinu Bat, Van Xuong. Van Khiic hoi chieu, thi su
+0.133	0.291	0.719	nghiep co the thanh tyru, la nhan vat lanh dao, tinh tinh 6n hoa don
+0.133	0.268	0.719	hau. Nhung vi anh huong cia Pha Quan & doi cung, trong doi ngvoi
+0.133	0.247	0.428	atphai trai qua mot lan song gio, trac tro.
+0.207	0.223	0.645	Neu khong gap cat hinh, ma co tir sat hoi hop, thi lay truong
+0.136	0.200	0.715	hop Kinh Durong, Da La la kha tot, thich hop hoat dong trong Lanh
+0.136	0.178	0.717	vuc thurong mai. Neu gap Hba Tinh, Linh Tinh, do Tir Vi phai hao
+0.135	0.155	0.717	Phi stc luc hoa giai nen tang them vat va, gian khd. Gia du nhu gip
+0.138	0.133	0.713	Hoa Tinh, Linh Tinh ma con gap them Dia Khong, Dia Kiep, Thien
+0.136	0.096	0.037	168
+0.466	0.097	0.386	TRUNG CHAU TU VI BAU SO - TAM HOP PHAI

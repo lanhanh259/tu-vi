@@ -1,0 +1,33 @@
+0.209	0.936	0.148	- Dich nghia：
+0.211	0.915	0.645	Kiep Khong den cung tal bach hay cung phuc duc,chi w
+0.130	0.888	0.245	sinh ra da ngheo hen.
+0.209	0.867	0.123	- Chi giai：
+0.211	0.845	0.647	Day la nbi Bap cac sa0 sAt,ki, Dja Khonp, Dia Kip ooung w
+0.130	0.819	0.298	bach hoac cung phiic dirc.
+0.214	0.773	0.140	Thien Hinh
+0.211	0.749	0.170	- Nguyen vin：
+0.219	0.726	0.304	天刑庙旺昌曲凑，掌握兵权，
+0.216	0.704	0.614	Thien Hinh miei wryng Xurong Khiic taiu, chucing ac binh quytn
+0.211	0.677	0.154	- Dich nghia：
+0.214	0.655	0.647	Thien Hinh mieu vuong gap Van Xuong, Van Khic, chi ve
+0.133	0.628	0.238	nam git binh quyEn.
+0.214	0.604	0.121	- Chu giai：
+0.216	0.583	0.530	Bon cung Mao, Dau, Dan, Tuat la mieu vuong.
+0.209	0.532	0.172	- Nguyen van：
+0.218	0.508	0.386	天刑守命于陷地，孤刑贫天福不全.
+0.216	0.485	0.612	Thien Hinh thi menh ou ham aia, ca hinh ban yetu phic bdt Lotn
+0.211	0.459	0.154	-Dich nghia：
+0.215	0.435	0.641	Thien Hinh thii cung menh & ham dia, chi ve co dbc， 'Tanl
+0.133	0.414	0.072	khac”，
+0.195	0.410	0.446	ngheo nan, yEu mang. phic bat toan.
+0.211	0.387	0.127	-Chi giai：
+0.215	0.362	0.639	Bon cung Hoi, Mui, Than, Ti Sinu la ham dia. O hai cung Sn
+0.131	0.339	0.279	hoac Muithi cang ning.
+0.209	0.290	0.175	-Nguyen van：
+0.216	0.264	0.388	天刑选并逢煞忌，官非失火更失财.
+0.211	0.241	0.616	Thitn Hinh dift Hinh phing sat ki, quan phi that hcucaeoh d盛 油
+0.207	0.217	0.160	-Dich nghia：
+0.214	0.198	0.639	Thien Hinh Bip cac aao sat, ki tring ditp, pham phip.e
+0.126	0.172	0.217	Iirail con mat tien.
+0.126	0.082	0.532	" Doen nay kbong ro nghia, co le do nguy bn the in LAm cha.
+0.130	0.054	0.254	KOMAM THIEN GIAM I CAP

@@ -1,0 +1,48 @@
+0.129	0.936	0.729	lanh lic nong, lic thi than thiet lic thi xa cach. Neu co tir sat xung
+0.133	0.915	0.723	dot, thi co the lam ke that, neu khong se kho tranh hinh khac.Gip
+0.131	0.891	0.725	them cac sao dao hoa, thi thich hop voi su nghiep nghe thuat bieu
+0.131	0.870	0.727	dien: gap Thien Dong chi ve thich am nhac, nen suy tinh viec theo
+0.131	0.847	0.622	nghe ca hat; nhung van de dugc nguoi khac gidi theo duai.
+0.209	0.824	0.649	Cung menh cua dai han hoic luru nien co "Thien Co, Thai
+0.133	0.801	0.725	Am"， cing chi vE co bien dong, thay doi. Neu gap Thien Ma, thi
+0.131	0.779	0.727	thuong xuat ngoai di cong tac: gip them Loc Ton, dac biet lgi va di
+0.131	0.757	0.727	xa cau tai. Thong thurong. gip cat tinh thi bieh dong thay d6i se nhur
+0.129	0.734	0.727	y. co them tai phic; gip sao hung thi bi hoan canh anh huong, muon
+0.131	0.711	0.727	co thay doi nhumg khong durgc nhu y, hoic bi buoc phai thay d6i
+0.131	0.689	0.205	theo hurdng bat lgi.
+0.205	0.645	0.253	- "Thien Co,CuMon"
+0.207	0.621	0.649	"'Thien Co, Cu Mon" ding d6 d hai cung Mao, Dau. T6 hop
+0.131	0.599	0.727	nay co mot dac ditm, la cung su nghiep vo chinh dieu, can phai
+0.131	0.575	0.725	murpn cac sao cua cung phu the de an cung （hinh 52）. Vi vay, tam
+0.131	0.555	0.729	phuong tir chinh se bien thanh t6 hop Thien Co, Cu Mon, Thai Am，
+0.131	0.531	0.727	Thai Duong va Thien Dong. Theo phai Trung Chau, ban cung la tinh
+0.129	0.510	0.435	he co ket cau "Am Duong Ding Ca Cu".
+0.139	0.471	0.085	PHUC DUC
+0.244	0.469	0.021	TI
+0.324	0.469	0.099	DIEN TRACH
+0.419	0.470	0.051	I NGO
+0.505	0.471	0.086	SU NGHIEP
+0.686	0.472	0.142	GIAO HOU THAN
+0.140	0.457	0.117	Thitn Luonghdm
+0.324	0.458	0.101	Thir SAt nuung
+0.686	0.459	0.111	Lien Trab midu
+0.140	0.408	0.076	PHU MAU
+0.228	0.409	0.047	THIN
+0.686	0.410	0.127	THIIEN DI DAU
+0.140	0.396	0.074	Ti Vibinh
+0.140	0.383	0.131	Thitn Tuteg mrgg
+0.140	0.345	0.066	MENH
+0.205	0.346	0.047	MAO
+0.690	0.349	0.126	TATACH TUKT
+0.690	0.336	0.101	Phd Quln vusms
+0.140	0.291	0.140	HUYNH DE DAN
+0.318	0.292	0.132	PHU THE AWU
+0.505	0.292	0.097	TUNO TI
+0.692	0.292	0.118	TAIBACH HO
+0.140	0.278	0.113	Tham Lang binh
+0.692	0.280	0.099	Thite Bbng mid
+0.454	0.220	0.072	H.52
+0.197	0.179	0.657	Sic thai dac biet cia t6 hop nay la mieng luvsi lanh le, phan
+0.127	0.156	0.725	img nhay ben, nhumg lam vifcuE oai, dE co dau khong dubi. Va lni，
+0.127	0.105	0.238	KHAM THIEN GIAM BI CAP
+0.803	0.101	0.041	13

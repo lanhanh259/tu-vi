@@ -1,0 +1,36 @@
+0.308	0.919	0.387	nguoi phai nim bat co hfi, moi co the sinh ton, cing moi co the lam
+0.308	0.897	0.387	cho sinh menh duoe titp nait, ma da la sinh sSn thi cang phai co sinh
+0.308	0.874	0.387	hoat ma ds sinh hoat hop li thi phbi sing to ra rit nhifu "co"， boi wi
+0.308	0.854	0.387	c6 "co" moi dinh ding hitfn tupng sinh sbi khong ngimg cia sinh
+0.308	0.833	0.038	menk
+0.349	0.810	0.346	Thien Co doc toa o 6 cung vi Hoi, Ti, Stru, Ti, Ngo, Mui: o hai|
+0.308	0.788	0.387	cung Din, Thin lh t5 hop song tinh "Thiin Co, Thhi Am"： o hai cung
+0.308	0.766	0.387	Mio, Dfu lh t6 hop "Thitn Co, Cu Mdn'： & hai cung Thin, Tuat la
+0.308	0.747	0.146	“Thien Co, Thitn Luong"，
+0.349	0.724	0.346	C6 6 cung vi Thien Co lh dfc toa, tuy c6 y tuong co bin cia
+0.308	0.704	0.385	n6, nhumng mbi loai ngwii Thifn Co Lai c6 nhin sinh quan khic nhau，
+0.308	0.680	0.385	du cing Ih nguoi Thien Co tos minh o cung Hoi nhung khic n.dm
+0.308	0.660	0.385	sinh ra, thi mip 6m, co thlijp, vin khi, nitn han phat sinh cit hung
+0.305	0.638	0.387	hoe phic cang khong the ging nhau Nhumg o day, tnede tien
+0.308	0.616	0.287	ching ta hiy ghi nho g tuong co bin cia Thien Cot
+0.349	0.572	0.144	4.2.2. Thin Co tinh piai
+0.349	0.530	0.346	Nhur da thult o trode, Thitn Co lh notl khef co gia Tir Vi
+0.308	0.508	0.387	（thien） vh Thifn Phi （dia）， lh "co hoi holc goi lh "co duyen"， c6 the
+0.308	0.485	0.387	gip ma khong the tim. Thien Co o cung phu the, neu khong dong
+0.308	0.463	0.387	cung voi sao khdc, md cn khdng co t hba, mfnh tao neu khong
+0.310	0.443	0.382	phai lh ket hon muin, thi co the la kho ket hon, tham chi khong kat
+0.310	0.421	0.382	hon （ntu ban doc khing biet quan nifm "oo hfi hay "co duyen" l
+0.308	0.399	0.385	c6 the gip ma khong the tim, thi kho ma li gili difm y at cia lip
+0.308	0.375	0.385	Iujn nay）. Cho nen, nfiu cung phu the thiy Thitn Co dic toa, dail
+0.308	0.355	0.385	supng hin phoi cia menh tzo thaing thiiy co su chenh lfch tudi.tsc
+0.308	0.332	0.385	rit lon, holc hai ngubi gip nhau tir hai noi rat cach xa nhau, holc.co）
+0.308	0.311	0.385	the quen biet nhau d mit noi khic roi kat duyen, nhumng thoi gian
+0.308	0.291	0.318	sdng chung hanh phac thuong kh6 durpc lsu dai, tai sao？
+0.346	0.268	0.346	Lay truing hop cung minh vo chinh difu o Mii （doi cung la
+0.308	0.246	0.387	cung thien di co Thien Ding, Cu Mun- toa thu） Lam vidy, cung phu
+0.308	0.226	0.385	the o Ti la Thien Co dic toe. Nol vE cich cuc, diy li cich cuc "Nhit
+0.308	0.204	0.387	Nguyet chifiu minih"， se c6 thanh tuu khong binh thubmg: hubng ho
+0.308	0.184	0.385	con ihiy Liem Trinh, Thitn Pi toa cung dien trach, ntlu todn chch
+0.308	0.160	0.385	cuyc khong bi phia hoai, at la ngubi giau co. Ngubi nay c6 tien, sao lai
+0.308	0.109	0.021	3
+0.492	0.116	0.200	TRENG CHit TE VI DAt SO-Tf' nOA PLA

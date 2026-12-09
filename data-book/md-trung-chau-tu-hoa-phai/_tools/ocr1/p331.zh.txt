@@ -1,0 +1,26 @@
+0.212	0.918	0.576	canh tranh voi ngubi khac, tranh cuimg hitu thing: de tao sur chi y
+0.212	0.895	0.576	hoic de pho truong the difn, menh tao se co hanh vi phong dai ning
+0.212	0.873	0.576	Iue cia minh qua sur that; co the dat duroc mue dich, nhumng cing de
+0.212	0.852	0.576	bi tieu nhan xui giuc hoic ngam hai; ban than xic pham hay lam
+0.212	0.828	0.576	phien long ngubi khic ma khong bitt; kha chi dong trong hon nhan
+0.208	0.807	0.115	va tinh cam.
+0.275	0.762	0.405	Cung menh phi H6a Quyin nhip cung no bic：
+0.290	0.628	0.387	ung menh phi Hoa Quyin nhip cung quan 10
+0.290	0.608	0.480	6 nang Iuc, phin img nhay ben, co the dua vio tai nang、
+0.212	0.587	0.580	kT thust chuyin mon cia minh di muu chu Jei ich, d& thinh cong: c
+0.208	0.562	0.584	tinh thian trach nhiem. co naling Iuc linh dac, mang lhm chi, co thuc
+0.212	0.542	0.580	quytan, aing lap duoe co nghitp, di duoe thing tfin, d tuing cs
+0.212	0.518	0.401	thainh tich hoe tap toit: se quin thdic phoi ngiu.
+0.275	0.472	0.431	Cung menh phi Hoa Quyin nhap cung diien trach：
+0.275	0.452	0.509	d nhi ndm quyin cha dao, thich ra oal, hol phdch Ioil, doi vo.
+0.216	0.430	0.569	nguoi nha thuing hay co y kien, db c hinh dong khinh suait, nhumg
+0.212	0.410	0.580	rit doin ket, lo lieu cho nhau, doy db con chi nghiem kndc, thong
+0.212	0.383	0.580	thuing ta “xtp" trong nhi, tinh duc khd manh: nen Jim nghie dhu tur
+0.212	0.363	0.569	bate dong sin, nhit dinh se co bat dong sin, nha G lom ma sang trong.
+0.219	0.252	0.565	：6 phong cach, xa hoa, rat xem trong tht difn, thich pho tnuong; nir
+0.219	0.230	0.565	：hi y sic khoe, di mhc benh, phai ding thude manh; can thiep vao
+0.212	0.210	0.279	sw nghiep cia vg （hoje ching）.
+0.286	0.163	0.401	ung menh phi H6a Quyen nhap cung phu miu
+0.290	0.143	0.491	Hitui thaio nhung ua cai lf voi cha me, de xdy ra tranh chaf
+0.216	0.092	0.033	332
+0.494	0.097	0.297	TRUNG CHAU TU VI DAU SO-TOHOAPHAI

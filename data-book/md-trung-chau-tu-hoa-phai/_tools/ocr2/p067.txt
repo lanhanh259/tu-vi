@@ -1,0 +1,29 @@
+0.308	0.919	0.387	bố cục bên ngoài của dương trạch, nó là nhà lân cận bên phải, luận
+0.308	0.896	0.387	vẽ bố cục nội thất, nó là bản thò tố tiên thần phật. Cung phúc đức ở
+0.308	0.874	0.387	đây cũng chủ về tài sản có nguồn gốc nhân quả, cho nên có thế xem
+0.308	0.854	0.156	vẽ tinh hình thừa kế gia sản.
+0.346	0.813	0.349	- Cung vị phụ mẫu của cung điên trạch lập thái cực là cung
+0.346	0.769	0.349	Cung phụ mẫu chủ về danh vọng, học văn, văn thu; có thể
+0.308	0.746	0.387	xem mệnh tạo có hoàn cảnh giáo dục gia đình thế nào, gia phong tốt
+0.305	0.726	0.292	hay xấu. Lúc luận về dương trạch đây là thu phòng.
+0.346	0.684	0.205	1.8.11. Cung phúc đức lập thái cực
+0.354	0.631	0.333	Cung phic hec phần tiên thiên, thất tỉnh lực duc, lí tướng
+0.308	0.596	0.290	quan niệm, thị hiểu, sở thích, tuổi thọ của mệnh tạo.
+0.346	0.552	0.349	- Cung vị phu thẻ của cung phúc đức lập thái cực là cung
+0.305	0.532	0.039	mệnh:
+0.305	0.508	0.390	Cung phúc đức là tố phụ của mệnh tạo, còn cung vị phu thệ của
+0.305	0.487	0.390	cung phúc đức là đại biểu cho tố mẫu của mệnh tạo, nên có thể xem
+0.308	0.463	0.387	vẽ nguồn gốc tố tiên của mệnh tạo. Cũng có thể dùng để xem về lí
+0.305	0.443	0.295	tường, chí hướng, tham vọng, thị hiếu của mệnh tạo.
+0.346	0.397	0.349	- Cung vị từ nữ của cung phúc đức lập thái cực là cung
+0.305	0.377	0.059	huynh đệ:
+0.346	0.354	0.349	Xem bình thường mệnh tạo có khuynh hướng giao du với
+0.305	0.333	0.108	loại đối tượng nào.
+0.346	0.290	0.349	- Cung vị tải bạch của cung phúc đức lập thái cực là cung phu thẻ:
+0.349	0.268	0.344	Dùng để xem mệnh tạo có được hưởng thụ hay không; xem
+0.308	0.246	0.387	có đủ điều kiện đạt thành lí tưởng hay không (một người thành
+0.305	0.224	0.387	công, sau lưng họ nhất định có một người phối ngầu tốt, trong thuật
+0.308	0.204	0.385	số gọi là "thê tài". ý nói người phôi ngẫu chính là điêu kiện để đạt
+0.305	0.182	0.105	được thành công).
+0.305	0.116	0.077	THIÊN CƠ LUẬN
+0.672	0.109	0.015	67

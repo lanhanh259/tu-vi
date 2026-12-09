@@ -1,0 +1,34 @@
+0.154	0.938	0.255	me làm con người khác.
+0.230	0.915	0.109	- Chủ giải
+0.230	0.894	0.561	Thái Âm Hóa Kị, người sinh ban ngày bất lợi cho cha.
+0.226	0.851	0.158	- Nguyên văn:
+0.228	0.829	0.282	*. Pr RE RO SIL * Me, Nt 1 15 AK.
+0.226	0.806	0.512	Thái Ăm lạc hâm ngộ Dương Đà, chi thể thương tàm.
+0.222	0.785	0.144	- Dịch nghĩa:
+0.224	0.762	0.651	Thái Ảm lạc hãm gặp Kinh Dương, Đà La, chú vẽ tay chân bị
+0.142	0.741	0.211	tốn thương tàn tật.
+0.218	0.718	0.119	- Chú giải:
+0.220	0.695	0.655	Thái Ảm gặp Kinh Dương, Linh Tính, hoặc gặp Hóa Tinh, Đa
+0.140	0.674	0.148	La mới đúng.
+0.211	0.628	0.164	- Nguyên văn:
+0.218	0.605	0.357	*MRBL,ta1t*h+.
+0.216	0.582	0.643	Thái Ảm Thiên Ca đông Xương Khúc, nam vi nô bộc nữ vi xướng
+0.209	0.560	0.148	- Dịch nghĩa:
+0.214	0.536	0.661	Thái Ảm, Thiên Cơ tự hội với Văn Xương, Văn Khúc, nam là
+0.133	0.514	0.201	nô bộc, nữ là ca ki.
+0.209	0.491	0.119	- Chú giải:
+0.209	0.467	0.666	Ở cung Dẫn mới đúng ở cung Thân thì không phái; còn cần
+0.131	0.444	0.388	phải Hóa Kị và gặp các sao sát, hao.
+0.203	0.398	0.167	- Nguyên vin:
+0.211	0.375	0.263	*M**, *****.
+0.207	0.352	0.456	Thái Ảm Văn Khúc, định thị cửu hưu thuật sĩ.
+0.201	0.328	0.150	- Dịch nghĩa:
+0.205	0.306	0.491	Thái Ảm, Vin Khúc, định là cứu lưu thuật sĩ.
+0.201	0.281	0.123	- Chú giái:
+0.205	0.260	0.672	Văn Khúc chủ về có tải thuật số, Ăm Dương gia đứng hàng
+0.123	0.236	0.706	thú 9 trong "cứu lưu thập gia", cho nên nói là "cứu lưu thuật sĩ".
+0.197	0.188	0.169	- Nguyên vàn:
+0.203	0.165	0.343	*MARARY. **RA%R.
+0.201	0.141	0.526	Thới Ảm lật ách ngộ Đà La, Hóa Lính mục lật ví laí.
+0.476	0.096	0.400	TRUNG CHÂU TỪ VI BÂU ĐÔ - TAM HỌP PHẢI
+0.115	0.084	0.039	130

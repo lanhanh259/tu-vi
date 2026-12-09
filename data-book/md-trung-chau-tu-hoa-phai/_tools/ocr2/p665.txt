@@ -1,0 +1,34 @@
+0.308	0.918	0.387	vẻ nũng nịu đáng yêu, đeo đính họ hỏi này hỏi nọ, hoặc thảo luận về
+0.308	0.897	0.385	một số tình tiết trong phim hay tiêu thuyết luôn làm cho họ cả
+0.308	0.875	0.385	thấy bạn rất cần có họ, để thỏa mãn khuynh hướng muốn thể hiện
+0.308	0.853	0.385	tỉnh cha con của người ấy: Có điều, bạn phải thực sự kém hơn người
+0.310	0.832	0.379	ấy nhiều tuổi hoặc có khuôn mặt trẻ con; nếu không, cố ý giả bộ
+0.308	0.810	0.190	nũng nịu sẽ thành phản tác dụng.
+0.349	0.768	0.231	Cung phu thê của người ấy có Thiên Ca:
+0.346	0.746	0.346	Họ thích "một nửa kia" là người thông minh, tư tưởng tỉnh
+0.308	0.726	0.385	cầm thiện lương; bi thời mẫn thế, có thế bồi tiếp họ bàn luận vẽ ý
+0.308	0.702	0.385	nghĩa cuộc sống và tư tưởng triết học, đừng nói về chuyện com áo
+0.308	0.682	0.387	gao tiên trong cuộc sống hiện thực, họ sẽ cảm thấy tâm thường
+0.308	0.660	0.385	không thể chịu được. Có điều, nói tới phải nói lui, bản thân họ có cao
+0.308	0.638	0.385	thượng như vậy không? Điều này phải xem xét thêm các cung khác
+0.308	0.616	0.174	trong mệnh bản mới biết được.
+0.349	0.574	0.336	Cung phu thê của người ấy có Và Khúc hoặc Thiên Lương:
+0.349	0.551	0.344	"Một nửa kía" của họ phải sáng suốt, giả dăn vững vàng, có
+0.308	0.528	0.385	tải và kinh nghiệm; họ muốn đối tượng giống như Phật bà Quan Ảm
+0.308	0.507	0.385	hay một mệnh phụ phu nhân cao quý chỉ có thế nhìn xa xa chó
+0.308	0.488	0.385	không được nhìn gần một cách trân tục. Mẫu người nây rất chủ
+0.308	0.465	0.385	trọng phong thái, cách nói năng, gia thế, bối cảnh công việc của đổi
+0.308	0.443	0.385	tượng, thậm chí rất khác khe, ngay ch chuyện tinh cảm trong quả
+0.308	0.419	0.385	khứ cũng sẽ hỏi qua. Trước mặt họ, ngốc nhất là đóng trò hoặc phô
+0.308	0.399	0.385	trương quyến rũ; họ có thể tim một người hài hước để làm bạn hoặc
+0.308	0.375	0.385	tim một nữ thân gọi dục làm bữu bạn, nhưng không nói chuyện hôn
+0.308	0.352	0.156	nhân với những người này!
+0.349	0.310	0.246	Cung phu thê của người ấy có Thái Dương:
+0.349	0.286	0.344	Họ thích "một nửa kia" là người cởi mỏ, vui vẻ, không có tâm
+0.308	0.264	0.385	cơ, dễ hòa đông với mọi người, thậm chí còn bị xem là phụ nữ mà có
+0.308	0.241	0.385	tính giống đàn ông: lúc đầu làm bạn bè giao đu với họ, bình thường
+0.308	0.221	0.385	có thế đùa giên với nhau thân thiết, lâu ngày dân dân nói tới
+0.308	0.197	0.385	chuyện...? Vì cung phu thể có Thái Dương, thì cung mệnh nhất định
+0.308	0.177	0.385	có Thiên Co, người có Thiên Co thủ mệnh phân nhiều rất mẫn cảm
+0.308	0.153	0.385	và tính tế; thinh thoảng bạn còn phải có hành động giống như một
+0.667	0.106	0.021	665

@@ -1,0 +1,32 @@
+0.308	0.918	0.351	hung ve phurong difn tinh cim cing de box l6 hom G cung khsc，
+0.349	0.872	0.113	• Tac dung so sink
+0.349	0.852	0.344	Cung minih va cung thin Iim thi xem ve cufe doi, nho thi
+0.308	0.830	0.385	xem mnbt sur kifn. Tic phong cis mft ngutri dsi voi mpt su kien
+0.308	0.810	0.385	thuing thuong tien hju bat nhit, cung menh chi ve nira giai doan
+0.310	0.785	0.382	dau, con cung thin chu ve nia giai doan sau. Vi du. cung minh co
+0.310	0.764	0.382	'VG Khic, Tham Lang' toa thd, ding cung voi Dia Khong: con aung
+0.308	0.744	0.387	thin co "Ti Vi, That Sdr toa thi, lh y tuong nguii nay Iic blt dau
+0.308	0.722	0.385	Lim mot vife gi. thuing khdng nim vimg phuong hubng, do du.
+0.308	0.700	0.385	khong cuong quyet; nihung mndt khi su vifc ds dupc tlen hinh, ngudd
+0.308	0.678	0.385	nay se rit ben bi va chuip hinh cong vifc rat nghiem nic. neu tinh
+0.308	0.658	0.387	hinh chc sao d cung minh vh cung thin b dbo lgi, se co hitn tuong
+0.308	0.638	0.113	dfu voi dubi chudt.
+0.349	0.594	0.344	Than menh deu calt thi phd quy song toan; than cat menh
+0.308	0.572	0.385	hung cing luSn tot: mfnh manh thin yfiu thi nguGn tien tii khong
+0.308	0.551	0.359	tw. Nic tre hanh thong: menh yfu thin manh thi vin nien toal. chi.，
+0.346	0.529	0.346	Tom lat, cung thin lh chu vEno lurc hbu thien, c6 tuong quan
+0.308	0.507	0.382	vol tal phd, cai qudn vin vin nitn con cung minh lh pha bam tien
+0.308	0.485	0.385	thien, co tuomng quan vGi -quy. cai guin sir vin tho iu cho din vin
+0.308	0.463	0.385	trung nitn. Cung chire mi cung thin d5ng d, c lic ding dE quan
+0.308	0.441	0.346	sit hudng di holc dinh vi holn canh hju thin cia mdt ngudi.
+0.349	0.399	0.231	1.10.3. Nguytn tic lujn doan cung thin
+0.349	0.354	0.141	（1） Tam giAp thin hung：
+0.349	0.330	0.205	Kinh Duong Da La gap cung thin：
+0.349	0.310	0.346	Lie Ton dong d6 vof chinh difu, cht thi nihieu lo toan; khing
+0.310	0.286	0.382	cat thi keo kiet, da nghi. Kinh Duong, Da La gip sto Hoa Kt. la y
+0.308	0.266	0.385	turong: benh tit, khuynh bai nam minh cung thin co Thai Am H6a
+0.308	0.242	0.385	Ki. hon nhin bat Ioi, bi vo giy iuy: nir menh cung thin co Thail
+0.308	0.221	0.387	Duong Hoa Ki la y tuong: ghp nguoi bat luong, hay chong nhieu
+0.308	0.200	0.387	benh 5t Kinh Duong, Di La giip cung thin, thong thuing chi ve
+0.308	0.180	0.079	de chu5e oin.
+0.308	0.113	0.077	THIEN COLIAN

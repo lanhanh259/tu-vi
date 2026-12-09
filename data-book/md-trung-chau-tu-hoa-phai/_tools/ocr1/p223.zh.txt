@@ -1,0 +1,34 @@
+0.212	0.917	0.584	sanh, thi nguoi phoi ngiu cing kh6 co tinh y voi ngubi khic, mae
+0.212	0.893	0.331	ring ho con ghen tuong hon menh tgo.
+0.279	0.872	0.506	（6） Y tuong cia Hoa Ki khong chi la "ganh vic"， ma con a
+0.219	0.850	0.565	himy"hap thu"， "thitu". Truing hop co Hba Kib cung phu the, do
+0.212	0.828	0.580	vai menh tao, hon nhan cing gibng nhu cai ha siu chira day bat
+0.212	0.805	0.580	min, kh6 co doi tuong nao lam cho menh tao vira y, thoa man hoan
+0.212	0.785	0.576	toan; do d6 cudc song hon nhan thuing thay day ai oin tinh sau，
+0.216	0.760	0.576	Ciing vi kho vira y, thoa man, neu d cung phic dirc co sao dio hoa
+0.212	0.740	0.342	thi se de thay menh tgo tim co hoi khic.
+0.271	0.717	0.520	（7） Titp theo tren, nhung Hon Ki b cung phu the khong nhat
+0.216	0.693	0.576	dinh se li hon,vi H6a Ki con co y tuong"roi rdm"， "lam phien”. Lic
+0.212	0.672	0.580	tinh cia sao Hba Ki khong co tinh chit "lap tic"， "gui doin"， thi
+0.212	0.650	0.580	giira hai nguii se tuong ty nhur tinh trang "mdc no nhaur; thuing
+0.212	0.627	0.580	thuong la muon dut doan ma khong durt doan, odn nhau nhung Iai
+0.212	0.605	0.580	khong cach nho roi xa nhau. Mudin biet co li hon hay khong, thi phai
+0.216	0.582	0.312	xem cung phic dikc vi cung thien dl.
+0.275	0.562	0.517	（8） Do cung phu the caing co y so sinh, truing hop Hoa Kio
+0.212	0.538	0.580	cung phu the, thurimg thuing chi ve gia the hole gha canh cia ngubl
+0.212	0.517	0.580	phoi ngiu khong duoc tt cho lmw phin nhftu gia the hay gia cinh
+0.212	0.495	0.580	ctia menh tgo t6t hon nguoi phoi ngiu. Dai da s6 truong hop. ngudi
+0.212	0.472	0.576	phoi ngiu phai ganh vhc kinh t gia dinh cha me minh. Ngoli ra，
+0.271	0.360	0.520	（9） Truong hop Hda Ki d cung phu the, la d "tha cung"， se
+0.216	0.338	0.576	xung kich cung quan J6c, la "ngi cung". Nfu con o trong thoi ki di
+0.212	0.315	0.580	hoc, thi chuyin ban be trai gai se inh huong nghiem trong din y
+0.212	0.295	0.580	nguyin hoc tap cia bin thin minh tao, cing anh huomg den thanh
+0.212	0.272	0.580	tich hoc tsp va sur thanh tuu ve hoc vin. Hon nia, cung quan l6c con
+0.212	0.250	0.580	chi ve linh vyc tinh thian, mot khi bi xung kich, se anh hubng den
+0.212	0.228	0.584	trong thhi tam li cia menh tao, lam cho tam tinh phitn muon, khien
+0.212	0.207	0.286	phaim chat cia cuGc s6ng kem di.
+0.271	0.185	0.524	（10） Ngoai ra, vi cung quan loc la cung vi dai bieu cho ban
+0.212	0.162	0.580	Lanh va dja vi xa hoi cia ban than menh tgo, cung phu the co Hoa Ki，
+0.212	0.143	0.580	la chi ve sau khi kat hon, st co anh huong xSu dsi voi su nghifp cia
+0.212	0.092	0.033	224
+0.494	0.098	0.297	TRUNG CHAU TO VI DAU SO-TU HGA PHAI

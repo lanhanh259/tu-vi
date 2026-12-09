@@ -1,0 +1,28 @@
+0.275	0.920	0.506	Thich ra ngoai, tam tinh vui ve, hoan canh ben ngoai thuan Io.
+0.271	0.875	0.390	Cung tit ich phi H6a Locnhip cung no bfc
+0.271	0.852	0.517	Ban be nhieu, co duyen vdi ngubi chung quanh, rit o duyen
+0.219	0.832	0.554	vGi nguoi khac gibi, co nhitu ban be khas giti, di co dao hoa ki ngo.
+0.271	0.810	0.431	Ngubi phoi ngiucang da c6 tinh nhin & ben ngoai.
+0.286	0.698	0.487	ong vifc nhe nhang, sur nghifp thuin Jei. kifim duge tier
+0.230	0.678	0.361	ong su trong cong ti xir su hoa hop vGi nhau
+0.271	0.632	0.409	Cung tit ach phi Hoa Loc nhap cung dien trach：
+0.271	0.610	0.513	Stic khbe t6t, tai vin tot, sinh hogt gta dinh dur gtt, binh
+0.216	0.588	0.461	thugn. rit co duyen voi ngudi khdc gidi, nhfeu dho hoa.
+0.271	0.567	0.286	Ni menh sau ket hon se phat phi.
+0.275	0.522	0.401	Cung tit ich phi Hoa Loc nhap cung phic dirc
+0.279	0.498	0.361	La ngudi loc quan, sirc khbe t0t, de phat phi.
+0.279	0.477	0.346	Nhieu phiic trach, quan he gino E tit dep.
+0.275	0.452	0.439	Xem trong huong thu, an mbc thich ding do cao cap.
+0.275	0.432	0.502	Ngubi phoi ngiu ra ngodi d& dio hoa, tinh nhan & ben ngoal，
+0.275	0.387	0.398	Cuing tit ach phi Hba Loc nhap cung phu mau：
+0.275	0.363	0.513	Quan he tot dep voi cip tren, truing bsfi: d& duge quy nhin
+0.212	0.340	0.167	truong boi tro luc.
+0.275	0.317	0.349	Ra ngohi vui ve dicy, hoa hop voi ban be.
+0.279	0.298	0.316	Co the khoe manh, nhung de phat phi.
+0.275	0.273	0.197	Cha me co sin nghitp.
+0.275	0.228	0.279	（2） Cung tat ich phi Hoa Quyen：
+0.271	0.210	0.405	Cung tit aich phi H6a Quyien nhip cung menh：
+0.275	0.185	0.509	Ca tinh cuong cuong, khong chiu thua; the chat yeu nhumg
+0.216	0.163	0.372	sitc hoat donglai manh, dE bi tai nan bat ngo.
+0.271	0.143	0.238	MAc benh se kh6 chira khoi.
+0.212	0.098	0.156	KHAM THISN RI NGM

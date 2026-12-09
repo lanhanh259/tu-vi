@@ -1,0 +1,32 @@
+0.349	0.918	0.344	Liêm Trinh Hóa Kị nhập cung tải bạch, là ý tượng: dễ xáy ra
+0.308	0.894	0.128	tranh chấp vẽ tiên bạc.
+0.349	0.872	0.344	Tượng ở người: nhân viên trong ngành công nhiệp nặng
+0.308	0.852	0.113	nhân viên mậu dịch
+0.349	0.828	0.254	Tượng ở sự việc: đảo hoa, điện từ, điện tuyến.
+0.349	0.806	0.328	Tượng ó vật: điện khí, tivi, vi tính, công nghiệp nặng, máu.
+0.349	0.785	0.338	Tượng ở đất chấn phong nguyệt đặc sản miễn núi, vườn trải cây.
+0.349	0.766	0.346	Tượng ở bệnh: bệnh nan ý, tạng tâm (tim), huyết dịch, ý niệm
+0.346	0.722	0.074	Màu sắc: đó.
+0.349	0.680	0.097	5.1.7. Thiên Phủ
+0.349	0.636	0.344	Ngũ hành Mậu thố, thuộc dương, hóa khi làm "quyền lệnh".
+0.308	0.616	0.385	có tác dụng hóa giải nguy nan, có chức năng kéo dài tuổi thọ, là chủ
+0.308	0.594	0.385	tài bạch, chủ điên trạch, do đó còn gọi là sao "lộc khố" (kho lộc), là
+0.308	0.571	0.295	căn cơ của phú quý, là phó tướng của để quân Từ Vi.
+0.349	0.551	0.344	Thiên Phủ chủ về trí tuệ, tải năng, là một quý tinh, gặp "lục
+0.308	0.527	0.385	cát tinh" càng đễ quý hiến: là người cô độc, chí hướng cao, phần lớn
+0.308	0.507	0.385	đêu độc lập sáng tạo ra cuộc đời mình, lục thân không thiếu, khải
+0.308	0.483	0.385	xem trọng danh lợi, hơi có tâm lí cao ngao, tự đánh giá mình cao,
+0.308	0.463	0.385	tính tinh ôn hòa, thông minh, linh hoạt, khéo léo, có năng lực học
+0.308	0.439	0.385	hỏi, tư tưởng không cực đoan; có thế nới là sao đa tài đa nghệ, cũng
+0.308	0.418	0.103	là sao thiện lương
+0.349	0.396	0.344	Thiên Phú không nên nhập cung nô bộc, phần nhiều là người
+0.308	0.374	0.385	nhờ bọ đỡ mà thành quý hiến nói cách khác, muốn quý hiến phải
+0.308	0.352	0.292	biến thành người bọ đô, nếu không sẽ vất và nhiêu. .
+0.349	0.330	0.344	Thiên Phú nhập cung tài bạch, có vận "thiên tài" (tức tiên thu
+0.308	0.308	0.385	nhập không thường xuyên); nhập cung thiên đi thì có trưởng bồi.
+0.308	0.286	0.387	quý nhân năng đỡ; nhập cung phúc đức ưa hưởng thụ, ưa làm ra vẻ
+0.308	0.266	0.387	sang trọng: nhập cung quan lộc là người có hùng tài, có thể làm được
+0.349	0.221	0.346	Thiên Phù gặp Hóa Lộc và đông cung với Từ Vì; có công
+0.308	0.200	0.179	năng giải nguy, kéo dài tuổi thọ.
+0.349	0.178	0.344	Thiên Phù Hóa Lộc nhập cung phúc đức, cung tật ách, là ý
+0.308	0.155	0.274	tượng: cơ thể khỏe mạnh, có công năng giảt nguy.

@@ -1,0 +1,18 @@
+0.271	0.922	0.520	（2） Vi cung tai bach khong thay sir hoa ［nam sinh］， cho nen
+0.219	0.898	0.569	lic no phi hba thong thuing Ia khong lien can din tien bac hay nhan
+0.219	0.878	0.565	（ dau tur: lai vi, Hoa Loe la "duc"， la "hi vong"， con Hba Quyien la
+0.212	0.853	0.580	hanh dong thuc hien; noi mot cach khac, day la tinh huong cia ngo
+0.212	0.830	0.576	kiemn tien co bieu hifn khong ro ret （khong thsy tur hoa ［nim sinhD.
+0.212	0.810	0.580	no phi Hoa Lic nhap cung quan l6c chi la y turong: tai boi dip ban
+0.212	0.788	0.580	Iinh cua ban thian, la mong mubn sau khi "da hoe da nang" se co Ipi
+0.223	0.765	0.558	ho nghie nghiep va cing c5 dugc dia vi, hoie thi dic tri thic, si
+0.223	0.743	0.558	ruimg chuyin nghitp dic bift hon, de lic thay ddi cong vifc st co w
+0.212	0.722	0.580	the manh hon hoic co loi hon trong chuyin thang titn, cho khong
+0.212	0.700	0.576	mang ten bac dhu tur vio sur nghitp khic. Nhung bit luan cung tii
+0.204	0.675	0.587	bach co tir hoa （nam sinhl hay khong, chican phi Hco Loc mhip cung
+0.271	0.565	0.517	Co rit nhitu con duing di diin chan turong, vi viy cung tai
+0.212	0.543	0.580	bach phi xufte tir hoa, khong nhat thiet len can den tien bac. Nhung
+0.212	0.522	0.580	chi cin cung thl bach thiy ne hon Inkim sink） hodc cung tai bach cun
+0.208	0.498	0.584	doi vin thaiy ti hoo Inam sinld hose t hoa Idal van）， mh phi hoa
+0.212	0.477	0.576	nhap cung quan loc cin dai van, lic do moi co g tuong: sau khi swr
+0.212	0.453	0.550	nghitp diu tur di kieim ra tien se tep tuc chuyth song diu tur tlep！

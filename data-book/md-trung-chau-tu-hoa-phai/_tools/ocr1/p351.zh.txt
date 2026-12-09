@@ -1,0 +1,19 @@
+0.212	0.920	0.572	nhieu y kien ve anh chi em cua menh tao, nhumg thai do xur su rat to
+0.212	0.897	0.576	dep, co the cing nhau bin bac; cong vife hay sur nghifp cia ngudi
+0.212	0.875	0.580	phai ngiu co the duoe khirg dinh. Cong vifc hay su nghiep cua
+0.212	0.852	0.576	menh tao cang titn hanh thuan lei, co duc vong ve quyin lurc，
+0.212	0.828	0.323	thuing xiy ra tranh chip voi chp tren.
+0.275	0.785	0.257	Cung phu the tur Hoa Quyin：
+0.271	0.763	0.520	Nguii phoi ngiu co ca tinh manh, tinh budmg binh, co ning
+0.212	0.742	0.580	Iuc, co tai nang. co the giip menh tao sang I5p co nghifp, thich can
+0.212	0.718	0.580	dur vio sur nghifp cia menh tao. Hon nhin cia menh tao la kieu
+0.212	0.697	0.580	Hiding set si tinh, moi gip di yeu; cing c the vi nguii nha ep buos
+0.212	0.675	0.576	hosc lo co con mi phai ket hon: vg ching khong nhuing nhin nhau，
+0.212	0.652	0.580	de xhy ra tranh chap, cai va. （Xin xem them mue lten quan trong
+0.212	0.630	0.097	chuong 6）
+0.212	0.497	0.294	c duc vong cao vt bit dong sin.
+0.212	0.385	0.580	manh, ning pho trurong, xem trong the dfn, chG trong huong tihw, sa
+0.212	0.357	0.476	qudn thic menh to nhung cing chim lo cho megith tao.
+0.212	0.252	0.580	menh tgo, nhumg cing bit minh tao iam vifc. Menh tao co hing thi
+0.212	0.232	0.145	voi chinh giol.
+0.494	0.097	0.297	TRUNG CHANTO VI BAU SO-TO HOA PHA

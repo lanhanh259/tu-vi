@@ -1,0 +1,34 @@
+0.175	0.925	0.753	thi bat loi ve di xa hoac khong nen don di no khac o. Va Ve Ke
+0.172	0.900	0.537	sa0 chi vE tien bac, nen tinh khong nin dong.
+0.255	0.879	0.669	Cho nen pham Vi Khic o cung thien di, xuh ngoai b wt ia
+0.173	0.853	0.753	tam phi suirc, du co sao cat phi tri cing chi va bon ba wat vi roe m
+0.175	0.826	0.751	Phat tai. Neu co cac sao jc sat Kinh Durong Da La, Hoa Tahim
+0.176	0.803	0.751	Fih, Dia Khong,Dia Kiep. Thien Hinh, Thien Hu hii chifu shos
+0.176	0.777	0.757	ngoai du bon ba vat va van khong co ket qua. Vi viy se de dm：
+0.175	0.754	0.753	quan, heu cuc; hoac lam viec hay pham 1oi Lim ma sinhra bail ba
+0.175	0.727	0.754	Banh chap, thurong thuing vifc sap thanh lai hoing cing d le
+0.175	0.700	0.366	cho nguoi ta bi quan that vong.
+0.253	0.679	0.682	Nelu Vi Khic Hoa Ki, Lai gAp cic sao sat, hinh, ki th dh kfe
+0.175	0.654	0.618	que nguoi bi nan tai tat benh, pha tan hao tai rat kom
+0.255	0.629	0.678	"Vi Khic, Thien Phui" dong do, chi vE di xa phit tai, b m
+0.174	0.602	0.761	giau co, xuat ngoai cang tot. Nhung neu Bip Da La, Hia Tot, As
+0.174	0.577	0.760	Sat, thi nen de phong bi tieu nhin am muu, neu gAp Thitn Hiak. Br
+0.174	0.551	0.760	Khong, Dia Kitp, thi vi am muu ma xaly ra nan tai Gt biealy sinpe
+0.174	0.525	0.549	Kinh Durong chi vE bi kien tung pham phap.
+0.257	0.500	0.678	Vi Khic va Tham lang ding do. chi vE o noi xa phat ta
+0.174	0.474	0.760	giau co. Nhumg khong nen gAp them Hoa Tinh, Linh Tirkh, ae bti
+0.175	0.450	0.764	chi ve phat len mat cach nhanh chong ma chi chui ve thi pha i
+0.177	0.423	0.758	hoa, tranh chap; Vi Khic va Tham lang dong d6, ua Bip Lit Ta
+0.176	0.398	0.686	Hoa Lic, Hoa QuyEn, Hoa Khoa, chi va danh Igi song thu
+0.252	0.371	0.682	“Vi Khic, Thien Turong" d6ng d8, chi vE o bern rg eo
+0.175	0.347	0.762	Loi song thu, tiEn tai dic y Nhumg neu ghp tir sat tinh va Thitn t
+0.175	0.322	0.764	hoi chieu, thi trai lai, chi ve d que nguoi co doc; chc sao Bise lek
+0.176	0.297	0.486	ma ning thi chi ve bi tieu nhan ham hai.
+0.253	0.270	0.686	*VG Khic, Thait sar” dong d. chi vE o gue ngron nine
+0.175	0.246	0.762	heat ding rit manh, giao du rong va nlho do ma co ien ti bek
+0.174	0.219	0.759	Nhuomg neu Vi Khic Hca Ki o gue nguoi se bi nan ti tu bih
+0.172	0.193	0.764	2% Dehuir thit bal.NEu dinh cu d nuroe ngoal, thi rog ouke as！
+0.174	0.169	0.765	28 LEn Pham phap: netu gap nhieu sao Bat, hinh, Ki thi cin dh eon
+0.172	0.152	0.196	tai hga lao nguc.
+0.253	0.119	0.682	Nis Kondic va Pha Quin dsng a, chi vt d mste eee
+0.199	0.091	0.737	加E, hote Lam cong vikc chuyan mon hay nehe thaubke d

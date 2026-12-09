@@ -1,0 +1,8 @@
+0.216	0.920	0.572	giai tri. Cung rat ach phi Hoa Ki nhap cung tai bach hoic quan l6c
+0.219	0.898	0.565	na phi Hoa Loc nhap auing no boc hosc piu the, nir menh de luar
+0.219	0.877	0.565	ae chon phong tran （cha y: neu cung tit ah phi Hoa Ki nhap cung
+0.216	0.722	0.572	cho trurong hop Iuan lac choin phong tran la: cung tat ach phi Hoa Ki
+0.216	0.700	0.572	nhap cung tai bach hotc cung quan l6c, con phi Hoa Loc nhip cung
+0.212	0.567	0.580	phi hoa tuong roi vhocung am, cain phsi tham chifiu phoi hop ca LAc
+0.212	0.545	0.580	Iin Ki moi khong dodn Tim， "phi cung hon tuong" ding la chb uyin
+0.212	0.523	0.193	ho ki dieu cia Dfiu S6.

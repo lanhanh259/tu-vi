@@ -1,0 +1,32 @@
+0.209	0.936	0.391	Hoa CAl, Klep Sat, Tal Sat, Thien Sat：
+0.209	0.915	0.606	Chl B8i, Ham Tri. Nguyet Sat, Vong Thin. （Xem hinh 4w）
+0.310	0.863	0.099	Tln. Ne, Tu
+0.825	0.828	0.035	TAI
+0.402	0.794	0.185	An Tudmg tlen chu tinh
+0.409	0.778	0.164	theo chi cds Iuu nitn
+0.817	0.778	0.045	TA
+0.133	0.763	0.093	Hol. Mbe, Ma）
+0.275	0.733	0.041	BAN
+0.493	0.719	0.090	T,Ti.Tile
+0.456	0.673	0.066	H. 4
+0.207	0.612	0.567	1.8.43. Khlu quydt an nhm ainh Bc Si Thap rhithin
+0.209	0.591	0.136	Nguyen vln：
+0.209	0.569	0.382	博士聪明力士权；青龙專气小耗後.
+0.207	0.545	0.376	将军威武氨书福；飞康口舌喜神延.
+0.207	0.520	0.376	螭符大耗皆非富；伏兵官府相勾鐘.
+0.207	0.496	0.314	Bdc St thong mih Luc St quyan；
+0.205	0.475	0.320	Thanh Long hi khl Tiu Hao tfn.
+0.205	0.452	0.337	Tuong Qudr uy va Tau Thir phic；
+0.205	0.432	0.330	Phl Litm khdu thift HI Thn ditn.
+0.205	0.407	0.297	Bfnh Phi Dai Hao giai phi cal；
+0.203	0.385	0.369	Phuc Binh Quan Phi tuong clutrifh.
+0.203	0.365	0.123	Dich nghia：
+0.201	0.339	0.346	BAc Si thong minh Luc St quyEn；
+0.201	0.317	0.400	Thanh Long vul mimg Tu Hantin.
+0.200	0.295	0.375	Turbng Quln oal vQ, Thu Thu phic；
+0.200	0.274	0.353	Phl Liem difu tieng, Hi ThAn thp.
+0.200	0.253	0.364	Benh Pht, Dal Hao dfu khong cat；
+0.198	0.229	0.394	Phuc Binh, Quan Phi cling rat phlen.
+0.196	0.182	0.645	Liy can nhm slnh dinh LAc Tfn df khbr Bhc S, chia ra thuukn
+0.118	0.159	0.723	nghidh, theo thte t nhur aau: Luc St, Thanh Long, Tifu Hao, Tubes
+0.120	0.122	0.232	KHAbs TlitN GLM n CAr

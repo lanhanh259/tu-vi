@@ -1,0 +1,36 @@
+0.308	0.919	0.387	vio tay: di keo dai 9, 10 nim, nhung da c6 thi thi nhat dinh phai
+0.308	0.897	0.387	bao, ngay ch chuyin rat nho nhit cing dE trong bung, nthung bel
+0.308	0.876	0.387	ngoai vin binh thuing, khing bitu I6 gi. Tinh hinh nay cing img
+0.308	0.854	0.387	trong tinh cam, rit luru tim cai bing cia ngwoi yeu ci, rat kh6 thoat
+0.308	0.832	0.385	khoi tinh truong. Co the rat lau tnube kia da co mot qus khir dang
+0.305	0.811	0.387	tiks, nhung ngay ch di quen bitt vai doi tuong, ho vin nhd ngudil
+0.305	0.788	0.390	yeu ci khong bao gio quen Neu doi tuong hifn ti lam chuyin gi do
+0.308	0.766	0.387	ma ho khing hai long, bo cing se im ilng dE trong bung ngly nao
+0.308	0.746	0.387	d6 moi "phat thc'. Ntu mfnh to mong mu6n con duing tinh cia
+0.308	0.722	0.387	minh hudin Ioi hon. ihi phai quin nhing chuyin tich lay di nhieu
+0.305	0.700	0.244	nam, de tranh bien chung thanh ginh ning/
+0.349	0.663	0.156	Cung phic dic c6 Hoa Lic
+0.346	0.638	0.349	Trong vuong qudc hon nhin co biu kcng khi ling man, dep
+0.308	0.618	0.387	de va tinh nong, thdi df cin nam nit hal ben dfu trin diy tinh yeu va
+0.308	0.596	0.387	cung nhau vun dap cho cufe sing hin nhin. Vin de la neu trong cung
+0.308	0.576	0.387	menh hay cung phu the co qud nhifu sao dio hoa, holc xult hifn Ta
+0.305	0.552	0.362	Phu hay Hinu Bat, thi cin phi phong sy kitn dlo hoa vung troml
+0.346	0.530	0.346	Menh tao Lh ngudh nhifu tuing tupng xa voi dep de, xem
+0.305	0.508	0.387	trong huong thy vat chat, lh nguos da tinh, nhiet tinh, chuyin gi
+0.305	0.487	0.387	cing tuing tuong qus lac quan, khith cufe sding hin nhin diy thi
+0.308	0.465	0.387	vi viln carh tinh yeu tring co ve khi nst.Nhumg da tinh cing c the
+0.305	0.441	0.387	Iam cho menh tao Im duing igc kl. qus lac quan cing co Idc se doi
+0.308	0.421	0.385	dien voi hifn thuc tin kh6e. Rot cufc c6 duoc hin nhan hanh phic
+0.305	0.401	0.387	hay khbng, tinh yeu co ning chiy mli hay khong, thi phai xem hai
+0.308	0.377	0.236	bin co c5 ging bio ve va duy tri no khing
+0.346	0.340	0.169	H6a Quyen & cung phic dirc
+0.346	0.320	0.346	Minh tgo co tinh thin toan tinh cho tuong lai, khd chi trong
+0.305	0.295	0.387	HiEn bpc va su nghitp. Vi vay chch suy nghi siu ring, nen tim tu cia
+0.305	0.278	0.387	menh tao thuing thay doi Sau khi ket hin, ngubi. phoi ngiu se nho
+0.305	0.254	0.387	anh hubng Cia minh tpo mh ning trinh do bin thin Jen, cing se bifu
+0.305	0.232	0.390	hifn the manh, di de so do voi minh tao, khitn quan he hon nhin 6
+0.305	0.210	0.159	trong tinh trang cang thing
+0.346	0.173	0.177	Cung phic dirc co Hoa Quyfn：
+0.346	0.153	0.346	Quan hie vo chong thuing cing thing, day lh 55 hop yeu
+0.305	0.109	0.023	298
+0.492	0.114	0.200	TRLNG CHAE TE NIDAE SO-TU HOA PHAI

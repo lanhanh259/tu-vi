@@ -1,0 +1,35 @@
+0.305	0.918	0.392	lang thang de thuong thdc. Mot dot duoc huing rat nhitu phic aim
+0.305	0.899	0.392	cin me, nhung co the giira menh tao w6i me c6 sp xa chch, thim chi
+0.305	0.875	0.167	thuong thay loi qua tieng iai.
+0.349	0.833	0.303	Cung thien di thay Phi Quin hoic t6 hop Phi Quim：
+0.349	0.811	0.349	Ngubi nay co nang Iuc imng dung rat manh, co the van dung
+0.305	0.790	0.392	het mirc nguon vGin chung quanh minh, difu kifn dE ho vimg ving
+0.308	0.769	0.387	thuong Ih phai dua vio mot dai thu moi co thf phit huy so truing.
+0.308	0.747	0.387	Pha Quin o cung thiin di. la noi theo truyin thing dE tim ra the gioi
+0.308	0.726	0.387	doe dso do minh tu sing tao ra. Ddi goe d6 khke dE noi, dE trd gis
+0.308	0.704	0.387	cho vifc thuc hien l tuing lh phai aot phi tinh trang mlu thuan
+0.308	0.684	0.387	trude mlt: cho nen， "mde ngby nbo d6 nhat dinh se thuc hitn duoc
+0.308	0.662	0.387	aifu gi do to tat"， do lh tim chi cia ngwbi co mfnh cich nly doi voil
+0.305	0.638	0.103	tien d5 tuong lai
+0.349	0.596	0.182	Cung thien di thay Tham Lang
+0.349	0.572	0.346	Khac voi mong mucn gip dupc ki tich cua Thiin Co, nguoi
+0.308	0.551	0.387	c Tham Lang o cung thitn di hi vong chinh bin than minh la ngubi
+0.308	0.529	0.387	tao' ra ki tich. Do nguoi co ket chu nay da hoc da ning, nhumg phong
+0.305	0.507	0.390	caich hanh sur vimng chic thuc dung, lhm cho mol chuyfn trong culr
+0.308	0.487	0.387	sding dfu tufn tu tifn timg burbe hofe tuln thi guy ci. Tuy nhitn, loi
+0.308	0.465	0.387	khong den nbi don difu, nhurg co khokng chch khd xa voi thf gici
+0.308	0.443	0.387	mo mong. Cho nen, ho se vit bo nihimg thir trin tyc de theo dudi tri
+0.308	0.421	0.387	thic dE khai mo tim tri, linh cim vi ning Iuc sing tao, thim chi con
+0.308	0.399	0.387	cim thiy himg thi doi voi nhing hitn tuyng ki difu trong tu nhien，
+0.308	0.377	0.221	vi thim chi la sur tich ki le cia Non gifo.
+0.349	0.333	0.167	Cung thien di thay That Sat：
+0.351	0.313	0.344	Thong thuing se thiiy nguoi c6 menh cich nay chi quan，
+0.310	0.291	0.385	hoai bio hing tim tai chi, nhumg thuing thuing li mit nhin cao ma
+0.308	0.268	0.385	tay voi khing toi. Gihu tri tuong turong ning iuc Lfp kE hoach owc
+0.308	0.251	0.387	manh, nhumng luc hinh ding thuc tien Lai hoi thitu; tuy th nguoi thuc
+0.308	0.227	0.385	dung, nhung tich auc tgo tkc vin khong theo kip tri tuong tupng, di
+0.308	0.205	0.387	biet the su bitin ding thay doi woi tfe d0 cuc rhanh va cing kha thuc
+0.310	0.184	0.385	vEt, nhumg minh tao niu khing phai la thitu lusc xung kich, thi co tha
+0.310	0.162	0.154	Ia thieu ding khi mgo hitm
+0.308	0.114	0.023	260
+0.497	0.120	0.197	TRI NG CLiE TO V DAtSO -Tfr mOA Pi：

@@ -1,0 +1,36 @@
+0.310	0.919	0.387	miệng lưỡi để kiếm ăn, nói mãi thành quen thuộc; nhưng thực ra Cự
+0.310	0.899	0.385	Môn hóa khí làm "ám", bình thường phân nhiều khá trâm tĩnh và
+0.310	0.877	0.385	không thích nói nhiều, sẽ âm thầm làm công việc của mình, không
+0.308	0.857	0.341	tranh đoạt danh lợi. Các tố họp Cụ Môn ở cung tải bạch như:
+0.349	0.835	0.346	- Cự Môn độc tọa cung Sửu hoặc Mùi, tuy cung quan lộc vô
+0.308	0.813	0.385	chính diệu, nhưng vì Từ Vì và Thiên Phủ giúp cung quan lộc khiến
+0.308	0.791	0.385	người này có ý hướng rộng lón, vi vậy thích họp làm giảng sư hoặc
+0.305	0.769	0.282	nhân viên quảng bá, mở rộng thị trưởng bán hàng.
+0.346	0.749	0.346	- Cự Môn độc tọa cung Tì hoặc Họi, vì cung quan lộc là Thiên
+0.308	0.727	0.346	Cơ nên khá thích họp với các công việc về văn và lập kể hoạch.
+0.346	0.707	0.346	- Cự Môn ở cung Thin hoặc Tuất, cung quan lộc là Thái Ảm:
+0.308	0.684	0.385	trường hợp Thái Dương ở cung Thìn là cung vượng, thích hợp làm
+0.308	0.662	0.385	công chức hay giảng sư; trường họp Thái Dương ở cung Tuất thị làm
+0.305	0.641	0.387	công chức là bất lọi, có thế làm nghề mỗi giới bảo hiểm, tố chức sự
+0.305	0.620	0.136	kiện, chủ trì hội trường.
+0.346	0.598	0.346	- Tổ hợp "Thiên Đông. Cự Môn", vì tam hợp với Thiên Cơ
+0.305	0.577	0.387	nên thích hợp với những công việc có tính chit biến động nhiêu, các
+0.305	0.556	0.164	nghiệp vụ phải bôn ba tứ xứ.
+0.346	0.532	0.346	- Tố hợp "Thái Dương, Cự Môn", vì tam phương đều vô
+0.308	0.512	0.385	chính diệu, cho nên vẽ công việc sẽ có biến số rất lớn, làm giảng sư
+0.308	0.488	0.385	hay đại sư mệnh lí đêu có khả năng: nếu có Hóa Lộc, Hóa Quyền, có
+0.305	0.466	0.387	thế thành nhân vật của công chúng như người dẫn chương trình của
+0.305	0.444	0.387	kênh mua sảm trên đài truyển hình, hoặc người phụ trách chương
+0.305	0.423	0.110	trinh thời sự, v.v...
+0.346	0.375	0.179	Cung tải bạch có Thiên Tưởng:
+0.346	0.355	0.344	Thiên Tướng thuộc thủy, hóa khí làm "ăn", chủ vẽ chức quan,
+0.305	0.333	0.387	không làm những công việc lao tâm lao lực, mà làm những công việc
+0.305	0.311	0.387	có vai trò tham mưu và phụ tá. Các tố họp Thiên Tướng ở cung tài
+0.305	0.291	0.059	bạch như:
+0.344	0.266	0.346	- Thiên Tướng độc tọa cung thi bạch thì cung quan lộc là
+0.308	0.246	0.385	Thiên Phú, Thiên Phủ chủ về "kho chứa", nên thích hợp với vai trò
+0.305	0.224	0.228	quản lí tài chính, chuyên viên quy hoạch.
+0.344	0.202	0.349	- Tố hợp "Vũ Khúc, Thiên Tướng". vì đông cung với "tài)
+0.305	0.180	0.385	tinh" Vũ Khúc nên thích hợp các nghề nghiệp liên quan đến tiên tê.
+0.305	0.158	0.387	bảo hiểm hoặc y liệu; nhưng vi Vũ Khúc vả Liêm Trinh đều là tưởng
+0.664	0.111	0.023	221

@@ -1,0 +1,31 @@
+0.308	0.916	0.387	dong san （co the luin giai ti cung dien trach）， neu muon tinh toan
+0.308	0.896	0.385	gis tri tien bac, cing phhi xem xet danh gih tir aung huynh de. Neu
+0.308	0.874	0.387	ban mudn bin nha, xem xet cung huynh de cia luru nitn co the cho
+0.308	0.852	0.385	ban biet co thuin Ioi hay khing, co lod hay khing, ting vin hay tham
+0.349	0.808	0.346	Cung quan lfc la cung vi khi s6, la cung vi thugc lanh vuc
+0.305	0.788	0.387	tinh thin. g nghia cia cung vi khi s5 khing phai D binh thuing. Liy
+0.308	0.766	0.387	cung tit ach lam vi du. cung huynh de lh cung vi khi s6 cia cung tit
+0.308	0.744	0.387	ach, benh tat o co the co the ly cung tit ach va cung menh de gias
+0.308	0.724	0.387	dodn. Nhung Nic tri lifu binh dau, xem c6 hung hiem khing? Co
+0.308	0.702	0.387	nguy diin tinh mang khbng? Thil can phii xem xet phoi hop vol chc
+0.308	0.678	0.123	sao o cung huynh de
+0.349	0.636	0.159	Cung huynh de co Hoa Lfe
+0.349	0.616	0.344	Trong tay minh tao c6 rait nhieu nguin vin co the vin dung.
+0.305	0.596	0.390	ban than con can bang thu chil, dE danh tien bing thai do tich cuc, vi
+0.305	0.572	0.233	vay du dieu kien de thanh nguroi giau co.
+0.349	0.529	0.179	Cung huynh de co Hoa Quyfn：
+0.349	0.508	0.346	Menh tao cln phbi c6 tim I chulin bi va bifn phip du phing
+0.308	0.487	0.387	vi lunu lugng tfn mjt xoay chuyfn co thE rit nhanh va rit nhifu, vifc
+0.305	0.463	0.390	Iap kE hoach difu do tfn mht va qudn li ril ro cin phai thin trong
+0.305	0.443	0.390	hon. TOt nhit Ih mfnh tpo phai co khodin tien dur tri bat bufke dE dur
+0.308	0.421	0.044	phong.
+0.349	0.377	0.172	Cung huynh de c6 H6a Khou
+0.349	0.355	0.346	Co vin khi tot. phing chiing durps tinh huding bi "aubp tai™.
+0.305	0.335	0.390	bst kE o vho hoin canih nbo cing vin co tien de ding. TSt nhat la nen
+0.305	0.311	0.390	co bien phip dur phing, danh sin moe khodn tien ding cho truing
+0.308	0.290	0.387	nop khin cap bat ngo. Bin thin menh tgo cing cin phai kitm sodt
+0.305	0.271	0.390	vige cho vay mun tien mit cach ihain trong, dE bso ve sti tieni di tich
+0.305	0.247	0.059	Iuy duoc.
+0.349	0.204	0.156	Cung huynh de co Hba Ki：
+0.349	0.180	0.346	Cin phai thin trong v phuong diin difu do luin chuyEn
+0.305	0.160	0.390	tien bac, dE du phing truing hop gip tro ngai hoic vi cho vay mupn

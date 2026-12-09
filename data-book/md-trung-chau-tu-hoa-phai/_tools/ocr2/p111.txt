@@ -1,0 +1,32 @@
+0.300	0.919	0.387	khá cao người có mệnh tọa cung Dân và cung Hợi. goi cung Dần là
+0.300	0.899	0.390	"sơn đâu" J lì (đâu ngon núi), còn gọi Họi là "yếu địa" * lè (đãt)
+0.300	0.877	0.387	trọng yếu). Tức là nói, nam nữ tọa mệnh ở hai cung vị này thường là
+0.300	0.854	0.387	phú quý song toàn. Bất luận nam nữ, cá tính độc lập, sẽ có tạo tác lón
+0.300	0.833	0.390	lao; cho nên gặp người cung mệnh tọa lạc ở cung Dân hoặc cung
+0.300	0.811	0.390	Hợi, thì không nên xem thường, có thể họ sẽ thành đại phú gia, hoặc
+0.300	0.790	0.100	có thành tựu lớn!
+0.341	0.749	0.341	2.1.5. Ưu khuyết điểm của các chính tinh lúc ở cung mệnh
+0.341	0.709	0.349	Trong số các sao lớn nhỏ của Từ Vì Đấu Số, có sức ảnh hưởng lớn
+0.300	0.687	0.387	nhất là nhóm sao cấp 1, gồm 16 chính tinh là Từ Vì Thiên Co, Thái!
+0.300	0.665	0.387	Dương, Vũ Khúc, Thiên Đông, Liêm Trinh, Thiên Phù, Thái Ảm, Tham
+0.300	0.641	0.333	Lang, Cụ Môn, Thiên Tướng, Thiên Lương, Thiit Sát, Thá Quin
+0.341	0.621	0.349	Trong cung mệnh có thể là một chính tinh tọa thủ, hai chính
+0.303	0.598	0.387	tinh cùng tọa thủ, hoặc vô chính diệu. Độ cường nhược của các sao
+0.300	0.576	0.390	trong cung mệnh là y cứ trọng yếu lúc luận giải mệnh bản, nhưng
+0.300	0.552	0.387	cũng không được lấy các sao tọa lạc ở cung mệnh để giải đoản một
+0.300	0.532	0.387	cách vô giới hạn, mà cần phải mang các toàn bộ các sao như chỉnh
+0.300	0.510	0.390	tinh, hung tinh, cát tính, phụ tinh, và tứ hóa trong cung mệnh tạo
+0.303	0.487	0.390	chành một sự liên quản, và dung hợp với cục ngũ hành của mệnh
+0.303	0.466	0.382	bàn (thủy nhị cục, mộc tam cục, kim tử cục, thổ ngủ cục, hóa lục cục).
+0.300	0.444	0.387	mới có thể đưa ra luận đoán một cách tinh tế. Dưới đây là tôm tắt ưu
+0.300	0.424	0.338	khuyết điểm của các chính tính tọa thủ cung mệnh, như sau:
+0.344	0.386	0.141	Từ Vi độc tọa thủ mệnh:
+0.341	0.362	0.292	- Ưu điểm: Vũng vàng, tự trọng, có năng lực quản li.
+0.341	0.343	0.333	- Khuyết điểm: Chủ quan, ưa lộng quyền, dễ tin lời nói xấu.
+0.341	0.300	0.162	Thiên Cơ độc tọa thủ mệnh:
+0.341	0.276	0.349	- Ưu điểm: Nhạy bén, có năng lực quan sát, giòi co muu và
+0.303	0.256	0.059	nặng lí tri.
+0.341	0.236	0.338	- Khuyết điểm: Có mới nởi cũ, giỏi biện luận, ưa khoe mạnh.
+0.341	0.192	0.179	Thái Dương độc tọa thủ mệnh:
+0.341	0.170	0.349	- Ưu điểm: Nhiệt tình, khẳng khái, hiếu thuận, chăm lo cho
+0.303	0.148	0.051	gia đình.

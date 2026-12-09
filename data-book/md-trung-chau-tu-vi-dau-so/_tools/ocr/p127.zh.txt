@@ -1,0 +1,32 @@
+0.138	0.891	0.722	• hti vE phu nir co khi khai cia bac trurong phu. Neu co cac sao Ta
+0.140	0.869	0.724	Ihu, Hiru Bat, Tam Thai, Bat Toa hoi chieu, la nguoi phu nir tai gioi：
+0.140	0.847	0.722	wap them Khoa, Loc, Quy En va Thien Hinh, thi quy in hanih bong Ioc
+0.140	0.825	0.722	HAng tam deu lon, at la nguoi co dia vi cao tong xa hoi, nhumg bat
+0.140	0.802	0.169	l. va hon nhan.
+0.214	0.779	0.648	Nir menh Vi Khic ma roi vao ham dia, gip tir sat, chi ve
+0.140	0.757	0.650	Iinh khac c doc:gap them Hba Ki thico nguy co hung vong.
+0.212	0.735	0.650	Bat kE nam nir, Vi Khic thi menh, co Thien Kh6i, Thien Vift，
+0.140	0.711	0.720	mh khong co Kinh Duong, Da La, Hoa Tinh, Linh Tinh, Dia Khong，
+0.138	0.690	0.722	In Kiep xung hoi hoac dong do. dau chi vE co the nam dai quyen
+0.140	0.667	0.562	•kinh tE, nen lam vifc trong gioi lam an kinh doanh.
+0.212	0.624	0.194	3.1.5. Thien Ding
+0.214	0.600	0.646	Thien Dong mieu d ba cung Mao, Ti, Hoi; ham & ba cung Siru
+0.138	0.578	0.101	rIye Mii.
+0.212	0.555	0.650	Thien Dong la sao thir tu cia Nam Dau, thuGc durong thiy，
+0.138	0.533	0.192	Iwin khi la "phic.
+0.212	0.510	0.650	Trong Dau So, Thien Dong dupc vi la vi than chuyen trong
+0.136	0.488	0.724	• . viec an uong, sap xep yen tifc cho hoang de, vi vay dic tinh cia
+0.136	0.465	0.588	wi Ih huong thu, khuyet ditm la Lang phiva rhu nhugc.
+0.212	0.443	0.650	C6 mot khai niem kha ph8 bien, cho rang "Thien Dfng 。
+0.138	0.421	0.720	mwg 12 cung deu la phic trach"， thuc ra khong phai vay. Theo
+0.140	0.397	0.718	Vunmng Dinh Chi, tham chd co the noi, Thian Dong 6 12 cung deu co
+0.138	0.376	0.140	Wlyet diem.
+0.212	0.354	0.648	Nbi vE cung manh, ngudi cd Thien Dong thi menh, cat thi
+0.138	0.331	0.720	•huu vE khiem ton, thong minh man tiep, phong thai cao thugng
+0.138	0.309	0.722	Ianh nha; neu hung thi chi ve chim dam trong duc lac, hay do du，
+0.138	0.287	0.658	iw quyet doan, hoic chi c6 ke hoach tot ma khong thuchien.
+0.218	0.265	0.640	Thien Dong iy ki tinh aimg tan, hinh kh&c cia Hba Tinh va
+0.138	0.241	0.720	！h Tinh, nhumg lai khong so Kinh Duong. Dong d6 hoac hoi hop
+0.140	0.220	0.718	•• kinh Duong d cung Ng9. goi la"Ma dau doi tien"， trai lai, se chia
+0.150	0.197	0.539	nui thEnam dai quyEn trong quan doi hay carh sat.
+0.216	0.176	0.640	Thien Dong & cung Hoi khone wa Hba Ki. NEu can cia cune

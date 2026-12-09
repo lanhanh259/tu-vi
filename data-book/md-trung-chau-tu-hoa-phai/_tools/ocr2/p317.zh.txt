@@ -1,0 +1,37 @@
+0.308	0.921	0.385	cung tam hop hpi chieu, ke do nira l mft o bin cung va mbt o doi
+0.308	0.899	0.387	cung, ri diin d5ng cung cubi cing li mft o dai oung va mjt d cung
+0.308	0.877	0.387	tam hop. （Giap cung: nhu cung minh o Mii, Ta Phu va Hiu Bat 6
+0.308	0.855	0.385	cung Ngo vh cung Thin gip cung Mit: o cung tam hop hoi chitu：
+0.308	0.833	0.387	nhu cung menh o Sinu, Ta Phu va Hinu Bt dhis sa d cung T va cung
+0.308	0.813	0.387	Diu hoi chitiu mot o ban cung vi mot o dai cung nhu cung minh &
+0.310	0.791	0.382	Thin, Ta Pho va Hiu Bit mie o cung Thin mft o cung Tuat chieu
+0.308	0.771	0.387	nhau: ding cung: nhur cung mfnh o Mil, Ti Phu va Hiu Bat ding
+0.308	0.749	0.385	cung o Mit: mft o dbi cung vi mfe d cung tam hop: nhu cung minh
+0.308	0.727	0.385	© Ti, Ta Phu va Hiu Bit chis ra mdt o cung Thin va mot o cung Ngo.
+0.349	0.705	0.344	Nhur: Vin Xuong vi Vin Khdc, d5ng cung ia manh nhait, ka
+0.310	0.685	0.379	16 lh gidp cung ke d6 nira lho cung tam hop hoi chitu, roi den mo）
+0.308	0.663	0.385	• bin cumng vi mot 6 doi cung, cudi cing Ih mle 6 d8i cung vh mot d
+0.308	0.638	0.082	cung tam hop.
+0.349	0.618	0.344	Nhur: Thitn Khdi va Tun Vift. mgt o bdn cung va mot o dai
+0.308	0.596	0.385	cung Iah manh nhat, ke do giap cung, roi den o cung tam hop heil
+0.308	0.574	0.385	chifu, cubi cing la mft o dsi cung vi mit o cung tamn hop. Thien
+0.308	0.551	0.251	Khoi va Thifn Viet khong bao gio d5ng cung
+0.349	0.530	0.346	Nhur: Loe T6n va Thitn Mi, rit ua dieg cung. ke d6 lh mit d
+0.308	0.508	0.387	bin cung vi mdt 6 d5i cung, kE d6 nda lh giip cuing, roi dih o cung
+0.310	0.483	0.338	tam hop, cudi cing Ia mot o dol cung va mft o cung tam hop.
+0.349	0.465	0.344	Le Ton va Thitn Mi c6 khs nhifu bitih sf, vi c6 mbt s6 nha
+0.308	0.441	0.387	Diu S6 tinh ch Hoa LAc, ly n6 Tam "hoat LAc'. Le TSn • Hoa Lic+
+0.310	0.419	0.382	Thien Mi 1h mgnh nhat, ke d6 la LAe T6n • H6a Lie （kinong e6 Thier
+0.308	0.396	0.387	Mi cing cat）， roi dein LAe Ton + Thien Mi, kE d6 nira lh H6a Lfc+
+0.310	0.375	0.385	Thien Ma （H6a Li Ia hogt Lik, thiy Thitn Mi thi cing tang dong
+0.308	0.354	0.341	thai）. roi dein chi thay H6a Lic, cu5i cing la chi thiy Lic Tin.
+0.349	0.330	0.346	Neu chinh tinh gip cic sao no ghet niu bi luc sat tinh xung
+0.308	0.310	0.385	chita, se lam ting hung ach va the dung tilu apc, Lim gihm thieu cft
+0.308	0.288	0.385	tuing va thc dung tich cuc. （Kinh Duomg, Di La, Hio Tinh, Linh
+0.310	0.268	0.382	Tinh Ia ti sit: thim Dia Khbng, Dis Kilp Ih luc sit. Nhur Liem Trinh
+0.310	0.241	0.382	va Phs Quan dong cung O Mao holc Dau, BAp ti sat （Sa0 tu va sao
+0.308	0.224	0.328	hao giao nhau xam pham） thi tinih hinh cang nehiem trong.
+0.349	0.200	0.346	NEu chinh tinh gip chc soo no ua nhur dupc iuc sait tinin xung
+0.308	0.180	0.387	chieiu, thi se gibm thieu hung sch va thc dung tieu cps, con lam ting
+0.310	0.158	0.172	cat tuing va thc dung tich apc.
+0.310	0.116	0.077	TIEN CO LHA×

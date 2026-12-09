@@ -1,0 +1,33 @@
+0.217	0.935	0.657	Thien Lurong doc toa, Hos Khoa 6 hai cung Ti holc Hoi; dor
+0.137	0.913	0.697	nhau von Thien Ding: cung tam hop lh "Thhi Am, Thai Durong”
+0.139	0.892	0.598	muom "Thifn Co. Cu M6n"；cung menh &t se gip Di La.
+0.218	0.870	0.659	Tinh he niay oo ket caiu phirc tep, cho nen sic thhi quang ba va
+0.136	0.847	0.739	vin nghe giam nhefu; tinh chit cis Thien Lrong nhuyfn hoa thanh
+0.138	0.823	0.737	meo hiten. Hba Khoe dhui Lam ting danh vong trong noi b6, khong
+0.133	0.801	0.742	Pen durong dankh o bfn ngoai, neitu khbng ht se muang lai nen tai va
+0.133	0.776	0.129	ngryhifa.
+0.213	0.756	0.662	Nhung do Fba Khos, nen dir co tai ach aing df thiu dug
+0.136	0.732	0.361	cin oo the chuyfn nguy thinh an.
+0.211	0.690	0.417	27. THIEN PHU （can Canh H6a Khoa）
+0.209	0.641	0.667	Phai Trung Chau Vuromg Dirh Chi dinh Thicn Phi Hoa Khoa.
+0.129	0.618	0.747	Con cac phai khar thi Thai Durong va Thiin Phi khong Hoa Khoa，
+0.129	0.594	0.743	mnha thay Vao do la Ta Phu, Hinu Bat. Sur truyen thu niao cing co
+0.127	0.572	0.747	nguon goic lich sir cia no, do do toit nhat la giai quyet theo cach de ca
+0.127	0.549	0.501	hai thuuyet cing hru truyen tily theo mon phai.
+0.207	0.525	0.667	Thiin Phi Hoa Khoa co uy tin nhu ngan hang uy tin la difu
+0.127	0.503	0.747	trpng yEu cia ngin hing, cho nen phai Trung Chiu Vuong Dinh
+0.125	0.480	0.678	Chi do rhng Thitn Phi oo Hoa Khoa cing kh6ng Phai la vo li.
+0.207	0.456	0.667	Do iih j nghia Cia Thien Phi H6a Khoa anc ki don gian, no
+0.123	0.434	0.752	tlng giing Chic sao khic, thong thuing sau khi H6a Khoa se co ban
+0.125	0.410	0.749	doat hsing tring, vicza chi thifn khuuyit difm, vira Lam tang sur bifu
+0.125	0.387	0.749	hitin. Ban cit aia Thien Phi Hoa Khoa dhi oo mot, d6 la Lam tang uy
+0.125	0.364	0.749	tin. Thuc ra o diy aing ti bao gom bin chit burong tring thukt 6
+0.121	0.341	0.754	tren. Bori vi "kho tifn' ma oo uy tin thi durong rhien phai it khuyat
+0.123	0.318	0.692	difm d5ng thon phai oo biEu hin uit moi tpo dumng dypc uy tin.
+0.203	0.295	0.669	Cho nen Thien Phi thufc bogi "kho trdng"， "kho ke* vdn dui
+0.121	0.271	0.754	vE gian xio, nhung sau kthi H6a Khoe thi di La "kho l6". "kho trding".
+0.117	0.246	0.370	cing biEn thinih khong gian xho.
+0.201	0.203	0.671	Vi Khaic, Thifn Fhir dlng 06 6 hai cung Ti hofec Nge
+0.115	0.181	0.760	Thien Fhi Hoa Khoe thi Vi Khuic At se Hba Quyfn, xin thuam khbo 6
+0.116	0.155	0.334	dogn "Vi Klesic Hde Quryln".
+0.472	0.112	0.400	TUANG CAAU TO MT BAU BO-TAM ROP EWA！

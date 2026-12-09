@@ -1,0 +1,32 @@
+0.207	0.937	0.148	- Dịch nghin
+0.211	0.916	0.643	Thum Lang Vi Kli thi sirih, dies vé trae nghin ao pi
+0.209	0.890	0.123	- Chi gir
+0.216	0.869	0.353	VĂn hạn sip sao lộc medi ding,
+0.207	0.818	0.169	- Ng yên vàn
+0.218	0.800	0.279	TRÁ*AS, 3AY*
+0.216	0.775	0.550	Tham Lang Xưneg Khaic Kng curng, ds lar thiển thạc
+0.207	0.748	0.156	- Dịch nghin
+0.211	0.725	0.645	Tham Lang Vàn Xưng Vàn Khic đống cung nhic gim
+0.136	0.699	0.076	it toạc.
+0.214	0.677	0.121	- Chủ giản
+0.211	0.656	0.480	Trừ phi Văn Xưong, Văn Khác Hóa Khoa
+0.213	0.605	0.167	- Nguyên vắn
+0.220	0.583	0.189	*8+**T.
+0.216	0.559	0.341	Tham Long tháu cang si hạ cich
+0.209	0.533	0.154	- Dịch nghin:
+0.216	0.509	0.400	Tham Lang ở cũng Thán là họ các
+0.211	0.486	0.123	- Chii gili
+0.218	0.460	0.505	Cặp Liêa Trinh Hón Kị ó đếi cung môi đing
+0.209	0.414	0.168	- Ngoyên văn:
+0.218	0.391	0.355	T8S8R9.**85328
+0.215	0.365	0.592	Tham Long hi sie Kug bong rit lode lil mai mana this dhal
+0.207	0.342	0.154	- Dich nghix:
+0.215	0.321	0.633	Them Lang kị đồng đố vói sát linh vữ minh ds kin 4 =
+0.140	0.295	0.259	nưc mệnh thì tròm cóp
+0.209	0.273	0.123	- Chia ginc
+0.213	0.246	0.361	Dêy là mói d cong "Ter Voong".
+0.205	0.203	0.172	- Nguyta vànc
+0.213	0.177	0.372	l:#3.TLA
+0.216	0.153	0.602	Them Leng The Sank Ti Mep ong Rat Qula ki se teset lin
+0.207	0.133	0.148	- Dịch nghia
+0.213	0.108	0.630	Them Lang d conf Tie Sedr. Th Bef'. Thi Quin sala

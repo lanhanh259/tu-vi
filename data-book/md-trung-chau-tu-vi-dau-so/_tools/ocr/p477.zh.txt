@@ -1,0 +1,51 @@
+0.205	0.940	0.111	Phien am：
+0.207	0.914	0.409	Trinh phing That Sat Dan kham thuong，
+0.205	0.892	0.302	Thap toi yem luru ha hoa womg，
+0.205	0.871	0.279	Van chi kinh cau da bat toai，
+0.205	0.848	0.344	Tien tai thing tue tuyit kieu thang.
+0.203	0.826	0.109	Phien am：
+0.203	0.802	0.341	Liem Trinh That Sat gap & Dain，
+0.201	0.778	0.400	Muoi nam ngup Iin trong hoa uong，
+0.201	0.756	0.390	Van deh cau mong chang dugc toai，
+0.201	0.731	0.331	Tien tai nhu gio thoi vao song.
+0.131	0.687	0.047	MENH
+0.279	0.690	0.021	™I
+0.310	0.689	0.078	PHVMAU
+0.450	0.690	0.138	NGOPHUC DUC
+0.131	0.675	0.101	LiEm Trinhhdm
+0.310	0.674	0.103	Cy M6n Hmg
+0.499	0.676	0.129	ThlEn Tuimngnhan
+0.803	0.682	0.053	THAN
+0.129	0.665	0.105	Tham Laog ham
+0.125	0.618	0.088	IHUYNH DE
+0.259	0.619	0.043	THIN
+0.310	0.615	0.339	Vidu1: Cach cuc"Sat cing Liem Trinh"
+0.131	0.605	0.090	Thdi Am nhdn
+0.819	0.613	0.037	DAU
+0.129	0.546	0.068	PHU THE
+0.261	0.549	0.041	MAO
+0.694	0.545	0.068	SIAO HOT
+0.801	0.544	0.057	TUAT
+0.131	0.535	0.097	Thitn Phi binh
+0.696	0.533	0.094	hdi Duonghan
+0.129	0.475	0.051	TiNG
+0.259	0.475	0.131	DAN TAI BACH
+0.452	0.476	0.123	SUU TAT ACH
+0.655	0.475	0.107	TI THIEN DI
+0.821	0.475	0.037	H0I
+0.308	0.464	0.080	Ti vimieu
+0.499	0.463	0.101	Thitn Cer midu
+0.308	0.448	0.117	Phd Qufo wegmg
+0.454	0.398	0.078	H. 134
+0.193	0.355	0.671	Cach cuc nay nay rat noi tieng, theo Vuong Dinh Chi, co hai
+0.125	0.331	0.127	loai ket cau：
+0.199	0.307	0.662	Mot la "Liem Trinh, Tham Lang" thi menh & cung Ti. "Vi
+0.127	0.283	0.733	Khic, That Sar' d cung Dau hoi chieu; hai la "Liem Trinh, Tham
+0.129	0.260	0.733	Lang'" thi menh d cung Hoi， "Vi Khic, That Sat' cung Mo hoi
+0.129	0.236	0.731	chieu. Cing tirc la t6 hop tinh he cia bon sao Liem Trinh, Tham
+0.129	0.212	0.265	Lang, Vi Khic, That Sat.
+0.199	0.190	0.664	Co nhan cho rang "Liem Trinh, Tham Lang” la sao dao hoa，
+0.129	0.168	0.732	"Vi Khic, That Sar" la sao "hinh thuong"， cho nen bon sao nay ma
+0.129	0.144	0.736	ph6i hgp thi pha het ta nghiep. phong dang, Iuru lac, roi xa ngusi
+0.131	0.121	0.732	thain. Dai han ma gap n6, tuy khong chi vE tirh cach phong dang，
+0.471	0.081	0.392	TRUNG CHAUTU VI DAU SO-TAM HOP PHAI

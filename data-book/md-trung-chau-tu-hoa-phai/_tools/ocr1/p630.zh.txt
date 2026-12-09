@@ -1,0 +1,3 @@
+0.275	0.922	0.513	Cung quan Ioc phi Hba Ki xung cung huynh de: cung huynh
+0.223	0.897	0.554	e la cung vi tat ach cua cung quan loc, chi ve sur nghitp kho c
+0.223	0.877	0.409	hinh turu, la tuong de bi tham hut, ton tai, hao tai.

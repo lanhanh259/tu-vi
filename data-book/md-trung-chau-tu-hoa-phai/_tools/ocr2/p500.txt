@@ -1,0 +1,35 @@
+0.310	0.918	0.385	nhưng chuyện qua rõi thì không nhỏ thủ hận, thường thường dẻ xúc
+0.310	0.896	0.385	phạm hoặc làm phiên lòng người khác mà không biết: còn Linh Tình
+0.308	0.874	0.315	thì nhó thủ ôm hận, cá tinh cố chấp, khó hóa giải ân oán.
+0.351	0.852	0.346	(2) Biểu hiện của Hòa Tỉnh lúc gặp chuyện cấp bách là vội
+0.308	0.832	0.390	vàng, hấp tấp; còn Linh Tinh thì kinh ngac, hót hãi, lúng tùng không |
+0.308	0.810	0.064	biết làm gi.
+0.351	0.788	0.344	(3) Linh Tinh chủ về đa nghi, hay đỗ kị, can đảm xuất chúng.
+0.308	0.766	0.187	phản ứng lanh lẹ, có tải nói xăng.
+0.349	0.744	0.346	(4) Lúc bốn sao Linh Tỉnh, Vin Xương. Đà La, Vũ Khúc gip
+0.308	0.724	0.387	nhau ở cung Thìn hoặc Tuất, chủ về sa sút, thất bại, thường thường|
+0.308	0.704	0.387	lỗi là do bản thân, thời kì xảy ra tai ách là đại vận hoặc lưu niên Vẫn
+0.308	0.680	0.210	Xương Hóa Kị hoặc Vũ Khúc Hóa Kị.
+0.351	0.658	0.344	(5) Liêm Trinh và Kinh Dương đông độ, nếu thấy thêm Linh
+0.308	0.638	0.387	Tỉnh là chú về hung ách, điều này cổ thư đã có ghi chép; nhưng nếu
+0.308	0.616	0.387	đông cung với Thiên Hình thì tai họa mới lớn (gọi là "Hình tù hội
+0.308	0.594	0.379	Linh"), lúc ứng nghiệm là đại vận hoặc lưu niên Liêm Trinh Hóa Kị.
+0.351	0.571	0.341	(6) Cung bị Hòa Tinh và Linh Tinh giáp, khi của nó sẽ không
+0.310	0.552	0.382	phẩn chẵn, đủ vất và, khốn đốn, bôn ba, vẫn khó hiến lộ sức mạnh
+0.308	0.529	0.254	mang ý nghĩa tích cực của các sao trong cung!
+0.349	0.508	0.344	(7) Trường hợp trong cung phu thê có Hòa Tỉnh hoặc Linh
+0.308	0.487	0.385	Tỉnh, về chuyện thành thân, nếu không phải là thành hôn vội vàng
+0.305	0.463	0.269	thì cũng là thiếu suy nghĩ kí lưỡng về hôn nhân.
+0.346	0.443	0.064	Hình thái:
+0.349	0.419	0.344	Có tài nói xăng, phản ứng lanh kệ. tính chất thâm trấm, có
+0.305	0.397	0.262	diện mạo bề ngoài đị thường hoặc xuất chúng.
+0.346	0.374	0.074	Vị trí địa li:
+0.349	0.354	0.344	Chủa miếu, cung, tháp, đường tây, khe nước, tãnh nước,
+0.305	0.330	0.172	hoặc nơi găn rãnh thoát nuớc.
+0.349	0.288	0.215	4.19.4. Ý tưyng cơ bản của Hòa Tinh
+0.349	0.244	0.064	Giới thiệu:
+0.346	0.224	0.346	Hóa Tinh không "ồn định" giống như Kinh Dương, Đà La;
+0.308	0.200	0.385	mà là thuộc tính hóa bạo, bất định, phát tác rất gấp nhưng tiêu tan
+0.308	0.178	0.385	cũng rất nhanh. Thuộc tính ngũ hành của Hỏa Tỉnh là dường hỏa,
+0.308	0.158	0.192	cho nên có vẻ bẽ ngoài cương bạo!
+0.305	0.108	0.023	500

@@ -1,0 +1,37 @@
+0.133	0.937	0.267	danh, cũng sinh tài nghệ.
+0.209	0.916	0.123	- Thiên Tài
+0.211	0.892	0.515	Là sao của Trung Thiên, âm mộc, chủ về tài năng.
+0.207	0.871	0.136	- Thiên Thọ
+0.211	0.848	0.647	Là sao của Trung Thiên; âm thổ; chủ về sống thọ. Miếu ở các
+0.133	0.826	0.226	cung Dậu, Tuất, Hợi.
+0.209	0.804	0.134	- Ân Quang
+0.211	0.781	0.645	Là sao của Trung Thiên; dương hòa; chủ về nhận được vinh
+0.133	0.759	0.723	dự đặc biệt, cũng chủ về phục vụ người khác. Miếu ở các cung Sưu,
+0.133	0.736	0.363	Thìn, Ngọ, Tuất; hãm ở cung Dậu.
+0.209	0.714	0.138	- Thiên Quý
+0.211	0.690	0.645	Là sao của Trung Thiên; dương thổ; chủ về quan tước, cũng
+0.133	0.669	0.725	chủ về phục vụ cho người khác. Miếu ở các cung Dần Thìn; hãm ở
+0.133	0.645	0.113	cung Dậu.
+0.209	0.624	0.148	- Thiên Quan
+0.211	0.601	0.647	Là sao của Trung Thiên; dương thổ; chủ về thuận đạt. Miếu ở
+0.133	0.577	0.207	các cung Ngọ, Mùi.
+0.207	0.557	0.148	- Thiên Phúc
+0.211	0.533	0.645	Là sao của Trung Thiên; dương thổ; chủ về phúc thọ. Miếu ở
+0.133	0.509	0.306	các cung Dần, Thân, Ti, Mão.
+0.209	0.487	0.107	- Đài Phụ
+0.211	0.467	0.645	Là sao của Trung Thiên; dương thổ; chủ về quý, là sao đài
+0.133	0.443	0.721	các, hung thì chủ về hư danh. Hãm ở các cung Dậu, Tuất, các cung
+0.133	0.420	0.175	còn lại đều cát.??
+0.209	0.398	0.136	- Phong Cáo
+0.211	0.377	0.643	Là sao của Trung Thiên; âm thổ; chủ về khoa cứ, ià sao phong
+0.133	0.352	0.721	tặng huy chương, hung thì chủ về hư danh. Hãm ở các cung Thân,
+0.133	0.330	0.480	Hợi; miếu ở các cung Tí, Sửu, Dân, Mão, Ngọ.
+0.207	0.310	0.113	- Cô Thần
+0.209	0.286	0.643	Là sao của Trung Thiên; dương hoa; chủ về cô độc; kị nhập
+0.133	0.263	0.331	cung phụ mẫu, cung phúc đức.
+0.209	0.241	0.101	- Quá Tú
+0.211	0.220	0.639	Là sao của Trung Thiên; âm hóa; chủ về "cô đơn"; kị nhập
+0.131	0.179	0.719	" Đài Phụ 4 Mi nghĩa đen là "quan có chúc vị vào hàng cao cấp"; các sách Từ Vi Đấu Số
+0.133	0.155	0.331	trước đây thường đọc lầm là "Thai Phụ".
+0.133	0.107	0.234	KHÂM THIÊN GIẢM BÍ CÁP
+0.797	0.103	0.043	153

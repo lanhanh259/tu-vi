@@ -1,0 +1,38 @@
+0.349	0.919	0.346	Thing thuing nguii ta cho ring Thien Dieu la sao ning ve
+0.308	0.899	0.387	dao hoa, nhumg thuc ra tinh chat cia sao niy liam cho duong su co
+0.308	0.874	0.387	cach noi chuyEn thu hit nguoi khac, co tinh hudng ngoal, co tri, hieu
+0.308	0.854	0.387	hoc, thich biu khing khi nhgo nhip vui ve, co duyin woi nguot khbc
+0.315	0.832	0.372	j0t, chuong hu vinh va cing de bi din den phien phirc. Ngwbi xu
+0.385	0.813	0.300	con ngubi vn v6 tol, vi git cia bau moi c6 tol
+0.305	0.791	0.390	（匹大角罪，懷壁典擇 Thi pfu oo tf, hati bich b afn）， la noi tinh trang
+0.308	0.771	0.387	xlu sf gip phai lic met ngubi boe I6 tihi hoa cia minh, ma nguoi
+0.308	0.749	0.338	cung menh co Thitn Difu chinh lh dang o vio tinh cinh nay.
+0.349	0.726	0.344	Lic Thin Ditu o cung phic dic, thing thuing ngubi ta chal
+0.305	0.705	0.387	gibi lA “se y logn tinh me". c nhifu bo tuong, thich haing lok, ua
+0.308	0.685	0.387	phong hunu. Chch luin giti nhu vly si khong c6 gi khhe so vi trving
+0.308	0.665	0.387	hop Thien Ditu o cung menh, hiu nhu he thiy Thien Dieu thi nhlt
+0.308	0.641	0.385	dinh se co dio hoa, se c phong hnu, se co quytin ra; cing co nguoi
+0.308	0.621	0.385	cho ring Thien Dita ding nghia voi "dhm ta, ma khong biet rang.
+0.308	0.598	0.364	no la sao dai bifu cho ve dep, cho su Jing man cia tinh tho y hga.
+0.346	0.577	0.346	Mbi mot sao dfu co g nghis tich avc va tifu oue cia no, chc
+0.308	0.554	0.385	s00 ding cung cling se inh huabng Iin nhau. Tinh chit cia Thien
+0.308	0.532	0.385	Dieu o cung phic die co the chia thinh hai giai doan df luin giai，
+0.308	0.512	0.385	mot giai doan lh tnude khi kit hon, mbt giai doan khhc lh sau khi ket
+0.308	0.490	0.385	hon. Chch bifu hitn doi voi doi tuong tinh ytu tnnde khi ket hon，
+0.308	0.466	0.385	thong thuing sf rat duyin ding quytn ri mi khong tho tuc, se say
+0.308	0.444	0.385	Niy tiy Nic dbi mit nhau trong chc cufc hen ho. St c6 cir chi thit dep.
+0.308	0.423	0.385	that phong d6, hole diy cam xic, tao nin bfu khong khi ling man
+0.308	0.399	0.385	cho cufc hen ho, co mot sr cam thu hanh phic, hung phiin trude khi
+0.305	0.379	0.387	ngs Joi yiu nhau; ho cho ring noi chuyin yfu duong lh mot loail
+0.308	0.357	0.382	huing thu, su tuong tuong cia ngubi theo dusi tinh yeu deu se ral
+0.308	0.335	0.382	Iang man, va ho se di Hing thing trong su cam thg tinh yeu! Con giai
+0.305	0.313	0.387	dogn hai lh sau khi ket hin, d5i voi ki vong trong tinh yeu hon nhin
+0.305	0.291	0.387	ho sie duy tri bo tuing dep de giting nhur tnube khi ket hon, se todn
+0.308	0.269	0.385	tam toin y tao nen bau khing khi ling man da c6 trude khi ket hon.
+0.308	0.247	0.385	Lam cho sur laing man dung hop trong su in &i cia cubc sing gia
+0.305	0.227	0.033	dinh，
+0.349	0.205	0.344	Thien Dieu la mot sao ki la, trong the gibi tinh cam cia cuic
+0.308	0.184	0.382	song thuc te, khong nhimng co the to nen biu khong khi Jing man，
+0.305	0.162	0.328	cin khitin cho dorl sding tinh cam tang them nihieu mau slc！
+0.305	0.116	0.023	S16
+0.495	0.120	0.195	TRING CLU TC VI DAU SO - TET HOA PHAI

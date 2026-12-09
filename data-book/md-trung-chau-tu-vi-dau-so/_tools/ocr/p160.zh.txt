@@ -1,0 +1,37 @@
+0.112	0.935	0.752	Long Tri, Phugng Cac glap menh; thay dfu co the lhm tanx khi the
+0.113	0.906	0.211	va giam bot vat va.
+0.193	0.889	0.671	Neu la "tai di co quan'， con BAp cac mao khong nhu Thien
+0.113	0.864	0.754	Khang, Dia Khong thi thich hop lam ngudi truy tim chin Il, thanh
+0.113	0.840	0.752	nhan vat ton giao, clng c6 tha thanh nhan vat Ianh dao. CAp Hoa
+0.113	0.815	0.752	Cai, khuynh huomg t6n gibo tin nguong cang sau, hon nira con thkh
+0.113	0.792	0.267	tim hitu sy viec than bi.
+0.193	0.769	0.676	Tu Vi doc toa ma gip di cac aao phu, ta, sat, hda, thi can phai
+0.113	0.746	0.756	xet xem cac sao cat hung nhiEu it the nao, sirc manh cua ching ra
+0.113	0.724	0.760	sao, dE dinh tot xau.Thong thubmg, phan Iom trubng hop deu chi va
+0.113	0.699	0.758	co li tubng cao nhumng sicc manh hanh dong khong du, can phai dung
+0.111	0.677	0.513	hau thien dE ba ciru, n luc thuc hien Ji tuomg.
+0.195	0.653	0.678	NEu nhu khong co sao cat hbi hop,ma chi gap sat tinh, thi rat
+0.113	0.630	0.758	d& cam thaly co tai ma khong BAp thbi, nen Lam viec d Lanh vuc kinh
+0.113	0.605	0.756	doanh thuong mai. Chi can sat tinh nhap mieu, ma sat tinh khdng
+0.113	0.582	0.754	nhiEu, thi van cd tha hoat dong trong Ianh vue kinh doanh thuong
+0.113	0.559	0.758	mai ma tro nen giau co. Tdt nhat la dugc Hoa Loc hoac Loc Tonhoi
+0.113	0.536	0.760	hop, di giau co ma con co dia vi trong xa hoi, nhat la, cang de phat
+0.111	0.512	0.762	trien trong gibi thuong nghiep. Neu theo lanh vuc chinh tri, van hba
+0.113	0.491	0.589	giso dyc, thi trai lai, se gap nhiau trac tro, bat dac chi.
+0.193	0.466	0.682	Sat tinh nang, thong thubng deu chi vE bat hoa, tranh chap
+0.113	0.442	0.764	thi phi. Nhat la gap phai Kinh Duromg lac ham, cang chi vE kifn
+0.113	0.419	0.382	tung. hoac phau thuat ngoai khoa.
+0.193	0.395	0.686	Ti Vi doc tpa cing ua Hba QuyEn, Hba Khoa. Hba Quyin co
+0.113	0.371	0.764	the lam tang tai lanh dao va sirc canh tranh; Hoa Khoa thl co tieng
+0.111	0.347	0.768	tm, hon nira, theo nganh nghien cinu hoc thuat co the dung hop cac
+0.111	0.324	0.768	thuyit ma sang tao ra cai moi; nhumg dEu khifn menh tao tang manh
+0.111	0.300	0.567	tinh chi quan, kh6 tiep thu y kin cia ngubi khac.
+0.193	0.276	0.686	Truong hop Tir Vichl gyp mbt hai Bao BAt, ki thi lai chu ve df
+0.111	0.251	0.390	nghe loi nbi xau, dem pha, thi phi.
+0.193	0.227	0.686	Phim Tir Vi dbc tpa, dai cung at ee gap Tham Lang, chi ve
+0.111	0.202	0.764	hieu shc, co cac sao dao hoa hbi hop thi cang nang: neu chi hbi hop
+0.113	0.178	0.760	Thien Hinh thi chi vE ty kEm che gip Da Lacing eo the tu kem.he
+0.193	0.154	0.684	Trong dai han hoac Iuru nien, Tir Vi doc toa dcung han,an
+0.111	0.129	0.767	phdi xet ki cac sao hoi hop de dinh cat hung. Ghp cat tinh thi chiccw
+0.110	0.106	0.765	thang tien, thuong vu phat trifn, phic Ioc dfu hau hi; neu gAp tn
+0.110	0.062	0.249	KHAM THIIN CIAM BI CAP

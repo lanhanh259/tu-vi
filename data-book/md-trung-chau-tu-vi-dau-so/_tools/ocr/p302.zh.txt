@@ -1,0 +1,38 @@
+0.136	0.936	0.715	vi co luc la bieu hisn cia tinh trang ti tho khong van hoa dan den
+0.136	0.913	0.628	hap thu khong tot, hoac vi khi nap khong tot gay nen vi han.
+0.214	0.891	0.637	Ti Vi gap nhieu sao thuGc tho nhu Thien Phi, Ta Phu, Loc
+0.136	0.870	0.715	Ton, Hoa Loc, Tam Thai, Bat Toa, An Quang, Thien Quy, Thien
+0.136	0.847	0.717	Quan, Thien Phuc, Dai Phu, Phong Cao, thi chi ve benh than, hoac
+0.136	0.825	0.639	he co quan sinh duc, cing chi vi benh lao do sac duc gua do.
+0.214	0.802	0.639	Ti Vi co Hoa Tinh, Linh Tinh ding do hoac hoi chieu, chi ve
+0.136	0.779	0.715	benh thap hoa, benh soi （thap chan）， benh ngoai da, vi nhiet, roi loan
+0.135	0.759	0.095	tieu hoa.
+0.211	0.735	0.641	Tir Vico Dia Khong, Dia Kiep dong do hoac hoi chieu, chi ve
+0.136	0.714	0.717	mit hoa, mat mo, mat bi cuom nudc （glaucoma）， dau da day, vi han，
+0.135	0.692	0.235	dau than kinh da day.
+0.216	0.668	0.637	Tir Vi co Thien Phi dong do hoic hoi chieu, cing chi ve
+0.133	0.645	0.144	benh da day.
+0.218	0.624	0.632	Ti Vi, Pha Quan,chi ve benh kin cia phu ni; hoi Kinh
+0.136	0.601	0.715	Duong, chi ve bi phau thuat hoac pha turong, cing chi ve noi ca
+0.133	0.579	0.719	lam, thain kinh cang thang: gep cac sao thuoc hba ning. nen de
+0.136	0.557	0.717	phong benh he thain kinh; neu lai them tir sat tinh cing chieiu, chi ve
+0.136	0.535	0.715	thain kinh qua man cam, tam than bait giao, huyet khi bat hoa. NEu
+0.136	0.510	0.647	cac sao sat, ki, hinh tring tring, thi chi vE than kinh phan liet.
+0.218	0.491	0.632	Tir Vi, Tham Lang, chi vE hieu sac; c6 Thien Dieu, Ham Tri
+0.135	0.467	0.715	hoi chieu, chi vE thi dam, di tinh, benh lao do shc duc qua do. NEu
+0.136	0.445	0.717	gap Kinh Duong. nam menh chi vE bao quy dau qua dai; nir chu ve
+0.136	0.423	0.715	am moi Ion va qua dai, hoac benh kin cia phu nir. Neu gip Hong
+0.136	0.401	0.717	Loan, Thien Hi, kinh nguyet khong dieu hoa, huyet trang. rong kinh，
+0.136	0.377	0.205	benh kin d ti cung.
+0.209	0.357	0.639	"Tir Vi, That Sat" chi vE tao bon hoic tieu chay. khi hu, am
+0.136	0.334	0.713	khuy. dau bung: gAp sat tinh thi chi vE ngoai thuong. Neu gap Liem
+0.136	0.311	0.530	Trinh Hoa Ki, nen de phong bi thurong ton bat ngo.
+0.209	0.290	0.637	"'Tir Vi, Thien Tubng" chi ve da qua man cam, hoic sbi mat，
+0.133	0.267	0.715	soi than, sbi bang quangi co them sat tinh thi chi vE viem ruot thira；
+0.133	0.245	0.715	co them Hoa Tinh, Linh Tinh thi chi ve hap thu dinh duong khong
+0.133	0.222	0.039	tot.
+0.211	0.201	0.637	Pham Tir Vi nhap cung tat ach, gap sat tinh hoi chieu, lei gip
+0.133	0.180	0.556	them Thien Hinh, chi ve vi benh ma phai phau thuat.
+0.211	0.156	0.633	Tir Vi gap cac sao dao hoa, con gip Liem Trinh Hoa Ki, chi
+0.133	0.113	0.232	KHAM THIEN GIAM Bi CAP
+0.799	0.109	0.039	305

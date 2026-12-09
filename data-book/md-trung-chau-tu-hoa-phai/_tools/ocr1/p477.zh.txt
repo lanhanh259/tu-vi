@@ -1,0 +1,36 @@
+0.216	0.918	0.572	hoa, la hap thu, chuyin hoa （vi cung quan loc la noi ham, cung chi
+0.212	0.897	0.576	ve noi tai）. Neu cic ban mu6n luin giai ding va imng dung hifn
+0.216	0.875	0.572	turong cung tu hoa, thi can phai hiftu ro y nghia va muc dich cia tu
+0.216	0.852	0.572	hda, vay moi co the tinh ra thoi gian xay ra sue kifn cat hung hoa
+0.216	0.830	0.052	phic
+0.275	0.807	0.513	Duoi day la thuyet minh ve noi dung lien quan den hitn
+0.216	0.787	0.506	tuong cung quan I6c thiy sao A t hoa ［nim sinh］ lai tu h6a.
+0.275	0.743	0.372	（1） H6a Khoa Inam sinh］ lai tu Hoa Quyin：
+0.275	0.720	0.413	Tinh cia Hoa Khoa: uyEn chuyEn, co ham duing.
+0.275	0.698	0.305	Chit cia Hda Khow: chuyin nghitp.
+0.275	0.678	0.509	Hba Khoa con la ming hubi bao ve （sinh menh, su nghiep.
+0.216	0.655	0.260	v.v..）. chi ve nhan phiim cao）
+0.271	0.632	0.517	Hoa Khoa ［nim sinhl lai tu Hon Quyin Ia bitn bi dong thianh
+0.216	0.610	0.093	chi dong：
+0.275	0.588	0.513	• Lic bi khifu chith, si chi dong xust kich, cho khong phai o
+0.216	0.565	0.141	thE tha bi dong.
+0.271	0.545	0.517	• Mang tri thie sb hoc ra thuc hien, mang I luan ra nghiem
+0.216	0.523	0.290	ching vh tmg dung trong thue sd.
+0.275	0.500	0.513	• Nghien ciu hai hang muc, holc lam hai cong. vifc, lam hai
+0.216	0.478	0.572	nghit, trong do mot loal yfu chu thinh qud co tinh thoi gian, mot loal
+0.216	0.455	0.327	yeu clu thinb qud co tinh ngay I6p tic.
+0.275	0.435	0.513	• Mang tri thic sd hoc ra img dung o Iinh vue khac. Vidu
+0.216	0.412	0.572	nhur: bfe si khoa noi tiet - chuyen hoa ma lam cong vifc chira tri beo
+0.216	0.388	0.041	phi.
+0.279	0.345	0.316	（2） Hoa Ki ［ndm sinh） tu H6a Quyin：
+0.275	0.325	0.513	• Rlt tu ti, khong co long tu tin, dE din din khuynh huong rai
+0.216	0.303	0.145	logn luring cud.
+0.279	0.278	0.491	• Thu vio, tep nhan, chiu dung roi phan cong ngugc tno lai.
+0.275	0.258	0.502	• Nhim Hoa Ki ［nim sinh］ （bat min, tu traich） ma phin cong.
+0.216	0.208	0.569	''Rdi boan luong CHe （Bipolr Disorder） com sod la benh bumg trdm camn, lh can
+0.216	0.187	0.569	binh thay dbi tam trang cim xic mot cach dot ngos vi manh me tir hung phin cao
+0.230	0.167	0.543	sang ciu git roi din trdm cam, hoac nguoc lai, doi khi tam trons binh theor
+0.230	0.152	0.543	aen giia catn gifc hung phin va trim cim. Benh niy khong dan den ti vong bfr
+0.216	0.135	0.546	Iy nhung ty le benh nhin ty sit do roi loan hrong cuc chiem mot ty le khong nho，
+0.216	0.100	0.033	478
+0.491	0.105	0.294	TRLNG CHAU TIT VI DAU SO-TUHOA PHAI

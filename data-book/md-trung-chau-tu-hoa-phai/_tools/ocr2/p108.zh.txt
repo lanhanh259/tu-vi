@@ -1,0 +1,35 @@
+0.305	0.919	0.387	ca tinh manih me, phin nihieu deu la nguoi co ning iuc, hay chi ding
+0.305	0.901	0.387	lo ling cho ngubi khic, khith nguil ta dl niy sinh long kinh ni.
+0.305	0.874	0.387	hodc co cam gisc ho la nguoi cao ngio. The gioi tinh cam cia ngwoi
+0.305	0.854	0.387	nay. di gitna vo ching khing duoe vui ve, hanh phic, ho van giit net
+0.305	0.833	0.387	mat binh thuring, khong de nguii ngoai bitt chuyin. VE nghi nghitp
+0.303	0.811	0.390	thuong thay ho la bic si, dzo dien din anh gifo su, thiy gifo, chd
+0.303	0.790	0.390	nhifm gifo vu. tuong quin ki gih, nghi si din blfu, iiy vien lip
+0.303	0.769	0.172	phap, nha tur vin tim li v.w...
+0.346	0.724	0.167	Nguii toa minh d cung Mit：
+0.346	0.702	0.346	PhSin nhifu co tinh tinh qusi di bio tha, thim trim, y thirc ve
+0.303	0.680	0.390	“chi toi khh manh, kh6 giao luu, cing kho tep nhjn g kiehn cia
+0.303	0.658	0.387	ngubi khhc, hay khoa truong dE che giliu khuyet difm cia minh，
+0.303	0.636	0.400	hote trdi tinh trbi net. VE nghf nghitp, thuing thay ho lh chinh tri、
+0.303	0.614	0.390	gia, nhin vitn cong vw. nihh kinh sf hoc, thuong nhin, chi cong ti
+0.303	0.591	0.210	hay cira hifu, chu tifm tap hda, w.w.-
+0.346	0.549	0.172	Ngwoi toa menh inoung Thin
+0.346	0.529	0.344	Phin Ion thude miu ngubi rst tu tin, tw git ki lult, ning Iucl
+0.303	0.503	0.387	Iuin cing tot, ldm vikc ving vang co tinh thin trach nhuem, nhung
+0.303	0.483	0.387	thuong hay budn riu lo nghi quh nia trong s5 nguoi minh o cung
+0.303	0.461	0.387	vi nay deu thufc logi duy mi holc co tinh cau toan. Ve nghe nghitp.
+0.303	0.441	0.387	thuing thay ho lh nha khoa hoc, chuyin vin nghifn cinu, thim
+0.303	0.419	0.387	phan, lust su, gibo sur, thi xf, nhin vitn y aEf, nhdin vitn bho hifm, thc
+0.303	0.397	0.174	gia, nhh thSu cong trinh, v.w..
+0.346	0.354	0.167	Ngudi toa menh o cung Diu：
+0.346	0.333	0.344	DSu 1h thubc kim, kim c6 tinh "thu vao"， cing c6 tinh quyet
+0.303	0.310	0.387	doin, cho nen nguii lip minh o cung vi nay phin nhieu khd lanh
+0.303	0.290	0.387	nhat voi danh lot, bin than rat biet tu tiet che, khh khich quan, tam
+0.303	0.268	0.387	cainh binh tinh nhin dor voi thii d6 bing quan, lh ngubi xem trong
+0.303	0.246	0.387	hien thuc va chi trong nen tang Ve nghe nghitp, thuing thay ho la
+0.364	0.226	0.326	• oidi tur phip, nhin vitn giso chirc, ting bitn tap, thc gia
+0.408	0.204	0.238	x gia, kE toin, nhin vitn kitm toan, v.w...
+0.408	0.162	0.108	menh &cung Tuit
+0.328	0.130	0.013	§
+0.492	0.120	0.195	TRINCCRAD TU STBAUSO.TU ROA PHAI
+0.297	0.109	0.026	106

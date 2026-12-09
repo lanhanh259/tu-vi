@@ -1,0 +1,36 @@
+0.212	0.920	0.580	thap. tham chi la da co khung gia ket cau cat hung hoa phiic trong
+0.216	0.898	0.576	do. Lic phan tich dai van, Luru nien, luu nguygt, ching ta co thi phat
+0.212	0.877	0.584	hien phuong phap lujn doan iuu nguyet va luru nien hoan toin khac
+0.212	0.853	0.584	nhau. Ldic tinh toin Iuru nien phai quy va cung vi （dja chi） cia menh
+0.212	0.832	0.580	ban, hon nia con phai chifiu theo cic sao cia dai van va tir hba （dai
+0.212	0.808	0.580	vinl de nit ra cac su kien hay sur co ham chura trong dai van 10 nim
+0.212	0.785	0.257	co the xay trong Iuru nien nay.
+0.271	0.762	0.520	Tuy tinh chit cia luru nguygt cing tuong tur nhu luu niin.
+0.216	0.743	0.576	diu dai bicu cho thoi diem img nghiem, nhumg cha khac nhau cia
+0.212	0.718	0.580	ching la rit nho pham vi thoi gian. Tire Ja sau khi lunu nien "tiep
+0.212	0.697	0.580	nhane thc dung Cia tr hoa （dai van） va Tlurua nlen］ thi tim dhp an tir
+0.212	0.677	0.580	dai vin bin: con Iuru nguyet sau khi"uep nhgn" tdc dung cia nir hoa
+0.212	0.653	0.450	［luu nien］ va ［luru nguyet］ thi tim dap an tir luru nien.
+0.271	0.632	0.520	Noi mot cach khic, tie hon chinh li manh moi de truy tim
+0.212	0.610	0.580	tung tich cin sur kifn hay sur cd si xiy ra. Ch& d& too thanh sal loc
+0.212	0.587	0.580	trong liic luSn dodn Ia hung tinh co xuit hien o luu nien hay khing.
+0.212	0.565	0.580	Duong nhien, hung tinh khong xuat hien & luu nien thi tuyet doi
+0.212	0.543	0.584	khong the xust hien & luu nguyet. D6 la xdc dinh mot ditu, neu
+0.212	0.518	0.580	khong hieu ro Ii le nay, thi khd ma dodn ra chan tuing cat hung cia
+0.212	0.495	0.580	su kifn hay sur cS vi thoi difim xdy ra su kien hay su c6. Nhung neu
+0.212	0.475	0.580	ctr cho ring H6a Ki lh ditm xifu, viy menh ban nguyen cuc c6 H6a
+0.216	0.452	0.576	Ki. them ti hoa cia dai van, cta luru nien, vi cua Iuru nguyet, t6ng
+0.212	0.428	0.580	cong Ia 4 Hoa Ki neu tinh them Iuc sht tinh, vay doi nguoi se diy
+0.216	0.408	0.576	dly nguy co, hung hitim tring tring, thi ding Ia qus bi thim！
+0.212	0.383	0.584	Duong nhien, Hoa Ki ［nam sinb） o menh bain nguyin cuc khong
+0.216	0.362	0.576	quan he voi chc cung cia luu nien, noi gi toi luu nguyft: nhumg liic
+0.216	0.342	0.572	can cung doi vin khith cho tir hoa Idai van） tao ra mai quan he giia
+0.212	0.318	0.494	nir hoa ［luru nien］ va tir hba ［nam sinh）， thi phai lusn khac.
+0.275	0.270	0.431	9.4.2. Tic dong cia tir hoa |dai van］ va |luru nien］
+0.275	0.225	0.517	Cung Hoi co Hoa Quyin Inam sinh）， gis thiet lunu nien nam
+0.212	0.203	0.580	nay la Dinh Hoi, cho men ve li lusn, cung Hoi la cung menh cia Jru
+0.216	0.182	0.576	nien. Tic dung cua Hia Quyin ［nam sinh｝ se thi urien uy luc trong
+0.216	0.158	0.580	nam nay? 0 12 nim Irube hoac 12 nim sau trong minh ban lai co
+0.216	0.138	0.576	mot nim H6a Quyin dong i cung Hoi, viy Hda Quyitn cia lic tre，
+0.216	0.092	0.033	736
+0.494	0.098	0.297	TRUNG CHAU TI VI DAU SO-TIHOA PHAI

@@ -1,0 +1,44 @@
+0.209	0.934	0.644	Người mới nghiên cứu Đầu Số, tốt nhất là nên điền các lưu
+0.135	0.912	0.720	diệu của đại hạn vào tinh bàn mới (nhân bàn), còn đối với người
+0.136	0.894	0.308	thuộc "phương pháp an sao"
+0.435	0.888	0.420	, thì các lưu diệu ở đâu chi nhìn một cái
+0.133	0.869	0.720	là biết liền, không cần điển vào tinh bàn. Nhất là lúc luận đoán "lưu
+0.135	0.845	0.717	niên", "lưu nguyệt", "lưu nhật", giả dụ như điển hết các lưu diệu
+0.136	0.821	0.717	vào thì cả tinh bàn chi chít toàn sao, sẽ làm rối mắt, đồng thời sẽ ảnh
+0.133	0.799	0.722	hưởng đến sự suy nghĩ tinh toán. Do đó thuộc lòng "phương pháp
+0.133	0.778	0.723	an sao" là rất quan trọng. Nếu không, bạn nên lập nhiều tinh bàn -
+0.133	0.757	0.300	tức nhân bàn - của từng thứ.
+0.205	0.732	0.650	Lúc luận đoán đại hạn, lưu niên, lưu nguyệt, lưu nhật, có một
+0.131	0.712	0.390	số nguyên tắc cần phải biết, như sau:
+0.203	0.686	0.651	(1) Phàm có các lưu diệu thì lấy lưu diệu làm chủ, các sao à
+0.133	0.664	0.721	mệnh bàn gốc (thiên bàn) không xung thì không sinh ra tác dụng.
+0.133	0.641	0.721	Như trong hình 265, tinh bàn gốc có Lộc Tồn ở cung Tị, Lưu Lộc ở
+0.133	0.620	0.721	cung Thân, cả hai chẳng ở cung vị tam phương tứ chính, Kinh
+0.133	0.595	0.721	Dương gốc ở cung Ngọ, Lưu Dương ở cung Dậu; Đà La gốc ở cung
+0.131	0.573	0.723	Thìn; Lưu Đà ở cung Mùi, cũng không có quan hệ hội hợp với các
+0.131	0.550	0.723	sao ở tam phương tứ chính. Cho nên khi luận đoán, Kinh Dương, Đà
+0.133	0.528	0.721	La, Lộc Tổn của tinh bàn gốc tuy có ảnh hưởng đối với 12 cung của
+0.133	0.504	0.721	đại hạn, nhưng tác dụng không lớn; trái lại, Lưu Lộc, Lưu Dương,
+0.133	0.482	0.331	Lưu Đà sẽ có tác dụng khá lớn.
+0.285	0.439	0.018	TỊ
+0.454	0.440	0.037	NGỌ
+0.639	0.443	0.037	MÙI
+0.805	0.445	0.049	THẦN
+0.136	0.427	0.051	Lớc Tôn
+0.314	0.427	0.082	Kinh Dương
+0.499	0.428	0.051	Lưu Đi
+0.680	0.430	0.060	Lưu Lộc
+0.265	0.382	0.039	THÌN
+0.815	0.389	0.039	DẠU
+0.136	0.369	0.037	Đe La
+0.680	0.373	0.078	Lưu Dượng
+0.265	0.325	0.043	MÃO
+0.807	0.333	0.045	TUÁT
+0.267	0.267	0.043	DÂN
+0.452	0.270	0.049	SửU
+0.819	0.276	0.037	HƠI
+0.454	0.204	0.080	H. 265
+0.197	0.164	0.663	(2) Nếu các sao trong tinh bàn gốc xung hội với lưu diệu ở
+0.131	0.140	0.726	tam phương tử chính, thì sức mạnh tăng thêm, hai bên sẽ phát huy
+0.475	0.101	0.382	TRUNG CHÂU TỪ VI ĐẦU SÔ - TAM HỢP PHÁI
+0.131	0.089	0.039	662

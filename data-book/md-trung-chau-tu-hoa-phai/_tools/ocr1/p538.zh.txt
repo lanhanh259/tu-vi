@@ -1,0 +1,33 @@
+0.275	0.920	0.513	（2） Cong dung Ion nhat cia cung no boc ty Hoa Khoa ia hoa
+0.212	0.900	0.572	cin: nguy co. co the lam giam bot hodc lam mat luc xung kich den tu
+0.212	0.875	0.576	H6a Ki Inam sinh］ hoke do can cung ［dai vanl phi xuat Hoa Ki va
+0.212	0.855	0.572	xung chieu doi cung （la cung huynh de, cung vi khi so cua "kho tien
+0.216	0.833	0.572	va "tat ach"）. Noi mot cich khac, co the lam cho cac hau qua khong
+0.216	0.810	0.572	Lianh （bao gom tinh trang strc khoe vi tfin bac bi cuop. bi pha） giam
+0.216	0.788	0.572	din mic thap nhit. Xet o goc di khac, ban be kit gino thuing dua ra
+0.212	0.767	0.539	nhimg kien nghi hay loi khuyen chan thanh co Jpi cho menh tgo.
+0.271	0.745	0.517	（3） Tu Hoa Khoa con co y tuong: khoa truong phi phitim, gia
+0.216	0.657	0.569	se phat huy cong dung "tr bio ve bin thin"； nhung tro Iurc cia Hoa
+0.219	0.635	0.565	Khoa thuing thuing khong lien can din viin dfe tfin bac, tiic la ber
+0.216	0.612	0.572	be se khong khitin cho minh too bi kho xir ve tfen bac; nhumg nhu
+0.216	0.590	0.572	viy cang la noi, ldic menh tgo gip kh6 khin ve tfen boc, se rit kho
+0.212	0.570	0.576	duoc ban be chi vien titn bac, lic xiy ra chuyen chi co the nhan duoc
+0.216	0.547	0.301	nhang y kitn thang than va hau ich，
+0.279	0.523	0.506	（4） Co phac cing huong nhung khong phai la khong bict
+0.223	0.502	0.561	sioi han, co nan Iai khing thfy Iitu minh cung gdnh vhc; lic biniy
+0.216	0.478	0.572	thuing ban be dbi voil minh too cang khong din noi lh muu do biat
+0.216	0.457	0.572	chip phep the. Vi vay co thei thiy. tap the bon b cta manh tgo khing
+0.216	0.435	0.572	phic tap Iim. Do do, co the li gihi tinh trang it xay ra s c6 khitn
+0.216	0.412	0.572	menh tao phai gip hung hitim hay Lim chuytn xfu; di co, gitra hai
+0.216	0.392	0.349	bin caing se bo qua, khong thim nghi din.
+0.268	0.368	0.520	（5） Liy Iop truong cia cung tir na de noi, di menh tgo thich
+0.216	0.347	0.572	den rhing noi "phong hoa tuydt nguyer"， holc lic gap su kifn dio
+0.216	0.325	0.576	hoa, vin co the to ra nhur khong co chuyfn gl thgm chi la khong de
+0.216	0.303	0.572	Iai dSu vet （vi cung no boe la cung vi tai bach cia cung tir ni）. Ngoai
+0.216	0.282	0.572	ra, con chi cia menh tao co phuong thic rieng trong vifc quin li tai
+0.212	0.258	0.576	chinh va kifm tien, bat ke phuong thirc cia ching c6 hiru hieu hay
+0.216	0.238	0.572	khong. Ve quan niem cia menh tao, se hop li hoa hinh vi cua con
+0.216	0.213	0.572	cal, tham chi sau khi chuyen xay ra minh tao con to ra thong cam
+0.216	0.193	0.387	hoie tha thir cho hanh vi khong tot cia con cai.
+0.271	0.150	0.234	（4） Cung no bic ty H6a Ki：
+0.216	0.107	0.149	KHAM THIEN BI NGHI

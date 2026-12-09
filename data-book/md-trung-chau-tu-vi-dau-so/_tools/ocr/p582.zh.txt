@@ -1,0 +1,34 @@
+0.211	0.937	0.113	-Chu giai：
+0.214	0.916	0.637	Gap d cung ditn trach cing ding, chi ve gia dinh hay
+0.138	0.894	0.370	chuyen dbi cho d, thay ddi nha cira.
+0.209	0.849	0.156	-Nguyen vin：
+0.216	0.829	0.170	破军一曜性雅明.
+0.216	0.805	0.324	Pha Quin nhat dieu tinh nan minh.
+0.211	0.783	0.138	- Dich nghia：
+0.214	0.761	0.312	Pha Quan tinh khong ro rang.
+0.211	0.738	0.113	-Chu giai：
+0.216	0.717	0.637	Day la noi nir menh, co tinh khi bat thurong, de thich ma cing
+0.140	0.695	0.285	de gian, chot yeu chot ghet.
+0.211	0.650	0.156	-Nguyen van：
+0.216	0.629	0.281	破耗羊铃官禄位，到处乞求.
+0.216	0.605	0.458	Pha Hao Durong Linh quan l6cwi, dio xir khat caiu.
+0.211	0.584	0.142	-Dich nghia：
+0.214	0.562	0.639	Pha Quan, Dai Hao, Kinh Duromg, Linh Tinh d cung quan l6c，
+0.138	0.541	0.281	chi vE di xir khac kiem an.
+0.211	0.517	0.117	- Chi giai：
+0.216	0.496	0.634	Day la noi"Liem Trinh, Pha Quan" Mao hoic Dau la cung
+0.140	0.472	0.099	quan l6c.
+0.209	0.427	0.159	-Nguyen vin：
+0.214	0.405	0.279	破軍子午，见煞忌孤单残疾，
+0.214	0.384	0.400	Pha Quin Ti Ngo, kieh sat ki co don tin tat.
+0.211	0.362	0.142	-Dich nghia：
+0.211	0.339	0.639	Pha Quan & hai cung Ti hoac Nge. Bip cac sao sat, ki, chi vE
+0.137	0.317	0.150	co dbc tian tat.
+0.209	0.294	0.117	-Chi giai：
+0.207	0.273	0.639	Khong nen gAp Liem Trinh Hoa Ki: da gip thi khong nen Bip
+0.135	0.251	0.171	them Thien Ma.
+0.207	0.205	0.158	-NguyEn vin：
+0.214	0.185	0.347	破军原成丑未宫，丙成生人富贵间.
+0.211	0.164	0.632	Prh Quin Thin Tuat Sinu Miicung, Birh Mfu sirh rhin phi quj.sing.
+0.137	0.118	0.231	KOHAM THIEN GIAM BI CAP
+0.795	0.116	0.043	585

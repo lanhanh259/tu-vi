@@ -1,0 +1,36 @@
+0.305	0.919	0.387	gặp người sinh năm Nhâm hoặc Quý, Hóa Kị nhập cung mệnh, là ý
+0.305	0.897	0.387	tượng: thích họp làm ăn bằng tiên mặt, làm ăn bằng nghề tay trái,
+0.305	0.877	0.382	hoặc lấy nghệ thuật, triết học, văn chương làm con đường phát triên.
+0.346	0.855	0.344	Tham Lang nhập cung tải bạch, kiếm tiên bằng nghề tay trái
+0.308	0.833	0.385	trong lãnh vực nghệ thuật: trước 30 tuổi tiên đến tiên đi, sau 30 tuổi
+0.305	0.811	0.079	mới giữ được.
+0.346	0.790	0.346	Tham Lang nhập cung quan lộc, phăn đầu gian khố, trước 30
+0.305	0.771	0.387	tuối vận trình không tốt, sau 30 tuổi dân dân chuyến biến theo
+0.346	0.726	0.346	Tham Lang nhập cung cung điên trạch hay cung tử nữ, trước
+0.305	0.704	0.387	30 tuổi, điên trạch và "khố vị" (kho) không thể phát sớm, phát sởm
+0.305	0.682	0.387	ắt sẽ phá tán, sau 30 tuổi tuổi dân dân chuyến biến tốt, "khố vị")
+0.305	0.662	0.110	(kho) mới giữ được
+0.346	0.640	0.346	Tham Lang Hóa Lộc nhập cung mệnh, chủ về tiên tài, tuổi
+0.305	0.618	0.087	thọ và đảo hoa.
+0.346	0.596	0.346	Tham Lang Hóa Lộc nhập cung phúc đức hay cung tật ách, là
+0.305	0.576	0.387	ý tượng: kéo dài tuổi thọ, giải nguy, nhưng cũng chủ về tính dục khả
+0.305	0.554	0.036	mạnh.
+0.344	0.530	0.349	Tham Lang Hóa Lộc nhập cung quan lộc, cung tải bạch, là ý
+0.305	0.510	0.128	tượng; kiếm được tiên.
+0.346	0.487	0.349	Tham Lang Hóa Lộc cũng chủ về "thiên tài" (tức tiên thu
+0.305	0.465	0.387	nhập không thường xuyên), hơi có tính đầu cơ (còn Vũ Khúc li)
+0.305	0.443	0.387	"chính tài" (tiên thu nhập chính thức, phải dựa vào công việc làm ần
+0.305	0.423	0.141	chính đáng để kiếm tiên.
+0.346	0.402	0.349	Tham Lang thuộc thủy, cho nên khi Hóa Lộc nhập cung
+0.305	0.380	0.387	mệnh, cung thiên di, cung từ nữ, hay cung điên trạch, là ý tượng: 13
+0.305	0.359	0.387	người thông mình, thông đạt nhân tình, giàu kinh nghiệm xử thể,
+0.305	0.337	0.390	nhập cung nó bộc, là ý tượng: khẩng khái hiếu khách, vì tượng là
+0.305	0.315	0.129	mang tiền cho bạn bè:
+0.354	0.293	0.331	ham Lang Hóa Quyền nhập cung mệnh, là người có chấg
+0.313	0.274	0.374	hông ưa bị người khác chỉ huy hay điều khiến, cũng thích chiến
+0.307	0.250	0.111	quyền và làm kễ cả.
+0.346	0.226	0.349	Tham Lang Hóa Quyền nhập cung quan lộc hoặc cung tài
+0.308	0.204	0.387	bạch, là ý tượng: sáng lập co nghiệp, có xung lực mạnh và ý thức
+0.308	0.182	0.056	phần đầu.
+0.346	0.160	0.349	Tham Lang Hóa Quyên nhập cung tật ách hoặc cung phúc
+0.669	0.113	0.021	543

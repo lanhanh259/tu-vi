@@ -1,0 +1,60 @@
+0.230	0.922	0.286	2.2.3. Cung menh cia ngudi hca lpc cuc.
+0.230	0.905	0.286	2.2.4. Cung menh cia nguoi moc tam cuc
+0.230	0.887	0.086	2.2.5.Cung
+0.316	0.885	0.197	mnenh cua nguon thdy nhi cp
+0.230	0.853	0.242	2.3.1.Y nghia cia lai nhan cung..
+0.762	0.853	0.022	8858955535058
+0.230	0.837	0.320	2.3.2. Mubi hai nhin duyin cun Lai nhfn cung
+0.230	0.802	0.178	2.4.1. Dlu Quin nam Ti.，
+0.230	0.785	0.186	2.4.2. Dlu Qufn hju thien.
+0.216	0.768	0.104	CHUONG 3：
+0.219	0.750	0.216	LUAN VE HIOA TUONG...
+0.219	0.733	0.268	3.1.TU HOA YA DICH HOC.
+0.219	0.720	0.461	32. CAC HOA TU HOA TRONG BACPHAI TU VIDAU SO）
+0.762	0.723	0.022	99沙19的
+0.219	0.700	0.301	3.3. Y TUONG CO BAN COA TU HOA
+0.227	0.682	0.115	3.3,1. H6a L0c.
+0.762	0.678	0.022	Lgg
+0.230	0.648	0.119	3.3.3.Hoa Khon
+0.762	0.647	0.022	76
+0.230	0.628	0.108	3.3.4 Hoa KI.
+0.219	0.613	0.338	3.4. MHIVONG PHAF VAN DUNG TU HOA-.
+0.762	0.618	0.022	980
+0.219	0.597	0.390	3.5, SUC ANHHUONG COA CUNG CO TO HOA..
+0.219	0.580	0.335	J6 PHAN BIET Y TUONG COA TOHOA-
+0.743	0.578	0.041	-=98
+0.230	0.560	0.335	3.6.1 Phsn Bift y tiong cin s hoa d cung menh，
+0.762	0.560	0.022	98
+0.230	0.543	0.368	3.62. Y nphla cue Hoa Loc va Hoa Khoa dong cung..
+0.234	0.527	0.350	3.63.S eehln cea Hfca Khoa vh Hoe Ki dleg cung.
+0.755	0.527	0.030	102
+0.230	0.508	0.208	3.6.4. The nbo th Ki phs Loc？
+0.755	0.508	0.026	103
+0.230	0.493	0.212	3.6.5.Thd nao t Song Ki.....
+0.751	0.492	0.030	104
+0.230	0.473	0.216	3.6.6. 1.0c Ki chien khnc lh gi？.
+0.755	0.475	0.026	103|
+0.219	0.457	0.100	CHUONG：
+0.219	0.440	0.476	YTUONG COA TO HOA JNAM SINII O MUOI HAI CUNG..
+0.219	0.422	0.502	4.1. VAITRO CUA TU HOA INAM SINHI TRONG BOAN MENH.，
+0.747	0.422	0.033	•109
+0.219	0.407	0.424	4.2. YTUONG CG BAN COA HOA LOC INAM SINE］...
+0.234	0.388	0.271	1.2.1,Hoa Loc Tnam sinh］ o cung menh，
+0.230	0.372	0.294	4.2.2 H6 lAc （nm sinh］ o cung buynh of
+0.234	0.353	0.197	42.3.116a I4c ［r-smt sinh） o•
+0.439	0.353	0.078	mng plu ahe.
+0.230	0.337	0.104	42.4.10a00
+0.335	0.337	0.167	Cram sinh］ ocungt no
+0.234	0.320	0.108	42.5.16a L4el
+0.338	0.320	0.182	（nam sinh］ o cung thi bch/
+0.230	0.303	0.279	42.6.H6a Loc ［nsm sinh］ o cung i0t hch
+0.234	0.287	0.286	4.2.7:140a Loc ［nam sinhj o cung thien di.
+0.230	0.268	0.279	42.8. 116a Loc ［nam sinh］ o cung no boc
+0.230	0.253	0.294	4.2.9. #0a 1.0o ［nam sinhj o cung quan Ioc.
+0.230	0.233	0.309	4.2.10. Hon Loc Tnkm sinh］ o cung dien trech
+0.227	0.218	0.309	4.211.168 L00 （nam sinlj o cung phie duc
+0.234	0.200	0.294	1.2.12. Ho10c Tnbm sinb］ o cung phu mau
+0.223	0.185	0.431	13. Y TUONG CO BAN CUA HOA QUYEN INAM SINHI
+0.230	0.167	0.290	4.3.1. H6a Quytn （nam sinh） o cung mfrh，
+0.230	0.148	0.323	4.3 2. Hoa Quyen ［nam sirh］ o cung huynh df...
+0.230	0.133	0.301	4.3.3.H6a Qajytn （nsmn sinhj o cung phu the.

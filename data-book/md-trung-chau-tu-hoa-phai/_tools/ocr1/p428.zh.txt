@@ -1,0 +1,20 @@
+0.216	0.918	0.413	biet tieu xni tien, tieu xai nhieu it chang quan tam.
+0.271	0.895	0.517	Menh tao cing se tu mua bat aong sin, nhi cim sang trong
+0.216	0.873	0.572	cing se bin nha; co the lam nghe lien quan den bat dong san hoic
+0.216	0.785	0.572	ben ngoai, thuoe logi dho hoa nhuc duc. （Xin xem them muc lien
+0.216	0.762	0.190	quan trong chuong 6）
+0.279	0.718	0.424	Cung dien trach phi Hoa Loc nhap cung phiic dic
+0.275	0.697	0.509	Co the thica ki t6 nghitp giu co, cube song sung tic, co
+0.216	0.673	0.152	phude de' huong.
+0.275	0.630	0.435	Cung dien trach phi H6a Locnhip cung phymnhe：
+0.275	0.607	0.509	Cha me tinh tinh rong rat, do lurong: menlt tao co the thira ke
+0.271	0.518	0.316	（2） Cung diin trych phi H6a Quyen：
+0.275	0.473	0.431	Cung dien trach phi Hda Quyen nhip cung menh：
+0.275	0.450	0.513	Dong ho co t6 nghiep, menh tao c the duoc thiro ke sdn
+0.212	0.428	0.580	nghifp cia t6 tien, nhung se xdy ro tranh chip thi phi: se mua them
+0.216	0.403	0.576	bit dong shn, lic xoay chuy in wSn lifing bi tro ngal, co the ding bats
+0.212	0.383	0.186	dong sin giai guytt.
+0.212	0.293	0.141	cia anh chi em.
+0.264	0.270	0.524	Lic phan chia tai sain cia dong ho, se co hanh vi tranh chsip
+0.212	0.248	0.071	tii san.
+0.216	0.095	0.152	KMMITHIPN RSGAM

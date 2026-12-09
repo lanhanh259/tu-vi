@@ -1,0 +1,50 @@
+0.209	0.938	0.277	-Co Nguyet Ding Lurong
+0.211	0.916	0.647	"Ca Nguyet Dong Luong" hirc la bon sao Thien Co, Thai Am.
+0.136	0.892	0.721	Thien Dong, Thien Luong chia ra thi menh d hai cung Dan Than
+0.136	0.871	0.417	（Xem hinh 130, 131, 132, 133）. Ca ca noi：
+0.216	0.850	0.175	寅中四曜命加临，
+0.216	0.828	0.175	宗祖根源定有成，
+0.215	0.805	0.175	刀笔之中宜車立，
+0.216	0.782	0.175	荣华发旺在公门.
+0.213	0.760	0.109	Phien am：
+0.214	0.735	0.312	Din Than tie dieu menh gia lant，
+0.216	0.714	0.349	Tong to cin nguyin dinh hiru thanh，
+0.214	0.691	0.304	Dao bit chi trung nghi trac lap，
+0.214	0.669	0.339	Vinh hoa phat uugng tai cong mon.
+0.214	0.648	0.127	Dich nghia：
+0.214	0.625	0.366	Dain Than bon sao vao cung menh，
+0.214	0.602	0.366	Nguon con tong td dinh dat thanh，
+0.214	0.579	0.320	Van vo hai be deu nen nghifp，
+0.214	0.557	0.396	Vinh hoa phat vuong chdn cong mon.
+0.456	0.517	0.041	NGO
+0.639	0.517	0.037	MUI
+0.805	0.517	0.045	THAN
+0.140	0.504	0.093	V6 cbloh difu
+0.320	0.504	0.097	Thltn Ce mitu
+0.511	0.504	0.053	i vime
+0.680	0.505	0.095	vectinb dite
+0.513	0.493	0.078	bQulemie
+0.271	0.447	0.114	THN vidyi
+0.813	0.450	0.039	DAU
+0.140	0.435	0.121	Thti Duong vepmg
+0.678	0.437	0.105	Titn Pai blak
+0.273	0.379	0.039	MAO
+0.805	0.380	0.043	TUAT
+0.142	0.366	0.080	Vo Khichan
+0.677	0.368	0.103	ThaiAmnomR
+0.146	0.355	0.072	7hlnShthar
+0.273	0.311	0.039	DAN
+0.448	0.312	0.049	SU
+0.651	0.312	0.023	HI
+0.813	0.312	0.037	HOI
+0.154	0.297	0.084	Hen Dbagmhi
+0.316	0.299	0.126	Thitn Tung mifu
+0.495	0.300	0.103	Cy M6m remg
+0.686	0.300	0.088	Jfmn Trimhha
+0.156	0.286	0.088	itn Luromg mn
+0.688	0.289	0.086	bam Laeghd
+0.454	0.227	0.076	H.130
+0.201	0.188	0.649	Bai cd ca nay la suy ra tir cau "Co Nguyft Doing Lucong tac lpi
+0.131	0.166	0.719	nhan". Mi "Co Nguyet D8ng Luong” la mot cach cuc rat nai titng.
+0.131	0.110	0.234	KHAM THIEN GIAM BI CAP
+0.799	0.107	0.041	の

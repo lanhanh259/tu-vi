@@ -1,0 +1,60 @@
+0.209	0.936	0.169	) Thiên Đồng
+0.207	0.892	0.287	- "Thiên Đồng, Thái Âm"
+0.209	0.868	0.645	"Thiên Đồng, Thái Âm" đồng độ ở hai cung Tí hoặc Ngọ, ở
+0.133	0.845	0.723	cung Tí thì hai sao đều nhập miếu, ở cung Ngọ thì hai sao đều thất
+0.133	0.823	0.361	hãm, cho nên tính chất khác nhau.
+0.209	0.802	0.643	"Thiên Đồng, Thái Âm" ở cung Tí, nam nữ đều có sức thu
+0.133	0.777	0.721	hút đối với người khác giới, mà bản thân cũng có biểu hiện dịu dàng,
+0.133	0.755	0.721	tò ra quan tâm đối với người khác giới. Thêm vào đó, Thái Âm thì
+0.133	0.732	0.721	tình cảm phong phú, Thiên Đồng bản chất ôn hòa lễ phép, nên rất dễ
+0.133	0.709	0.721	rơi vào tình huống tình cảm rối rắm. Nhất là nữ mệnh, "Thiên Đồng,
+0.133	0.687	0.723	Thái Âm" đóng ở cung mệnh, vốn chủ về giỏi trang điểm, thích chải
+0.133	0.665	0.721	chuốt, làm đẹp; nếu có thêm một hai sát tinh đồng độ, thì dung mạo
+0.133	0.642	0.723	xinh đẹp, nước da trắng, hình dáng nở nang, đầy đặn, nên dễ thu hút
+0.133	0.619	0.723	sự theo đuổi của người khác giới. Nếu cung phúc đức có "Thái
+0.133	0.596	0.721	Dương, Cự Môn", thêm Kinh Dương, Đà La, thì rất dễ sa chân lỡ
+0.133	0.575	0.392	bước, dẫn đến bất lợi về nhân duyên.
+0.211	0.552	0.643	Nếu ở cung thiên di có Kinh Dương xung chiếu, nhờ Kinh
+0.133	0.530	0.721	Dương kích phát, trái lại sẽ có thể vinh thân bằng võ nghiệp, thích
+0.133	0.506	0.602	hợp gia nhập quân đội hay cảnh sát hoặc công tác bảo an.
+0.211	0.485	0.645	Thiên Đồng và Thái Âm tọa cung Ngọ, nếu gặp sát tinh, cổ
+0.133	0.461	0.723	nhân cho rằng chủ về "chi thể vàng vọt" và "nam nữ phiêu bồng".
+0.133	0.438	0.464	Đây là vì hai sao đều lạc hãm. (Xem hình 58)
+0.142	0.400	0.086	HUYNH ĐẸ
+0.326	0.400	0.049	MẸNH
+0.450	0.401	0.037	NGỌ
+0.505	0.401	0.077	PHỤ MÂU
+0.630	0.401	0.035	MUI
+0.684	0.401	0.084	PHÚC ĐỨC
+0.799	0.402	0.045	THAN
+0.144	0.388	0.101	Thiên Phù bình
+0.326	0.388	0.107	Thiên Đồng hãm
+0.505	0.390	0.092	Va Khóc miễu
+0.686	0.388	0.113	Thải Dương nhân
+0.326	0.377	0.089	Thải Ăm hãm
+0.505	0.376	0.111	Tham Lang milu
+0.684	0.376	0.091	Cự Môa miều
+0.139	0.339	0.078	PHU THẾ
+0.263	0.340	0.043	THIN
+0.684	0.342	0.103	ĐIÊN TRẠCH
+0.797	0.342	0.051	DẠU
+0.684	0.327	0.118	Thiêu Tưởng hàm
+0.142	0.277	0.057	TỪ NỮ
+0.263	0.277	0.045	MÃO
+0.682	0.279	0.162	SỰ NGHIỆP TUAT
+0.142	0.264	0.117	Liêm Trinh nhân
+0.682	0.266	0.103	Thita Co milu
+0.142	0.252	0.115	Phá Quên vượmg
+0.682	0.254	0.132	Thiên Lương vượng
+0.142	0.215	0.082	TÁI BẠCH
+0.269	0.215	0.041	DẪN
+0.324	0.215	0.074	TẠT ĂCH
+0.452	0.217	0.043	SỮU
+0.503	0.217	0.076	THIÊN DI
+0.674	0.218	0.090	GIAO HỮU
+0.809	0.218	0.035	HƠI
+0.686	0.204	0.080	Từ Vi vượng
+0.686	0.193	0.083	Thất Sát bình
+0.456	0.144	0.070	H. 58
+0.131	0.101	0.238	KHẨM THIÊN GIÁM BÍ CÁP
+0.801	0.099	0.041	197

@@ -1,0 +1,38 @@
+0.305	0.914	0.385	tinh dos lip manh, phan nihieu deu lh ngubl tay tring lam nen
+0.305	0.896	0.387	Ngubi c6 sao nay toa minh thing thuing khing phai la hang ngudi
+0.305	0.874	0.387	tim thuing, tuy noi ho khing dura vho t5 nghitp mi c6 the tay trang
+0.305	0.852	0.387	Iam nen, nhumg trong qud trinh phiin dsiu van cin c6 nguoi phi tro.
+0.305	0.828	0.387	ban than co dam lurpc va kithn thirc co the khitn ho dim dam duong
+0.305	0.806	0.387	bat air vife gi. cho nin sau khi trai qua sing gi6 trac tno deu co thel
+0.305	0.785	0.121	thanh tuu su nghitp.
+0.344	0.763	0.349	Nhumng nguoi co Thit Sit toa menh trong doi at phai co
+0.305	0.741	0.387	mot lin trai qua song gi6 trac tro, bitn dfng thay doi ion; hojc
+0.305	0.719	0.387	trong lic vinh quang, vi tham vong bimg bimg ma din den that
+0.305	0.697	0.387	bai. Mu6n biet ro ang nghiem ve tinh cim, su nghitp. hay sic
+0.305	0.677	0.387	khoe co the, ciin phai xem xet kf luing mfnh ban moi dinh duoc.
+0.305	0.655	0.387	Nhung phan Ion nhimg nguoi That Sht toa minh deu c6 tham
+0.308	0.633	0.382	vong vi tinh thin su nghitp cuc mani vi tam tinh khong chiu
+0.308	0.613	0.382	aing dusi ngvii khsc, nen khi co duoe chit co hoi thuong
+0.305	0.589	0.387	thuing ho mau chong mudn md ring thk linc vi pham vi hoat
+0.305	0.567	0.387	dong, bit Juan nam mtnh hay ni mfnh, phin nhifu deu co thanh
+0.305	0.547	0.387	tvu trong su nghitp. Co difu, v qug tich cia menh vin d& gip
+0.305	0.524	0.387	tric tro, that bai l6n, nin nftu dinh vio chuyfn diu co, co bac hoje
+0.305	0.502	0.387	vay mugn vuot mirc an toan, mot khi gip trac tro, that bai.
+0.305	0.480	0.385	thuing thuing se bi no de din noi that bai khkng con manhr giap，
+0.305	0.456	0.387	kho mi guong diy. Do do ngubi co That Sit toa menh khong nen
+0.305	0.438	0.387	diu co truc loi, nfu diu co, trong tinh hubing that bai thong
+0.305	0.416	0.387	thuong, nguoi c6 Thit Sit tha menh deu co the tfch gop nang Iuc
+0.305	0.394	0.185	de tim cach tro minh dimg day.
+0.346	0.374	0.346	Vi That Sht cha ve "sit phat tstu difu"， con chd ve "co khie"，
+0.308	0.348	0.382	cho nin neiu roi vao cung iuc thin la chi ve bat boi doi voi luc than，
+0.308	0.330	0.382	Nhin t5 bat lof phst xuat tir cim gibc cia bin thin minh tao, vi tinh
+0.308	0.306	0.385	'sft phot tieu difu" nin minh tao se co sr ngin chich voi luc thin va
+0.305	0.285	0.385	kho gin git; thuing cho ring loc than o the manh qud u la vo li qua
+0.305	0.263	0.385	khir nhur viy nen cang it giso lunu qus Lai, luyc thin kh6 md tro gitp.
+0.308	0.242	0.382	Ngoai ra, neu That Sit dong cung voi che hung tinh nhur Kinh
+0.308	0.219	0.382	Duong, Di La: Litm Trinh H6a Ki gip Linh Tiniy hay Thien Hinh, ar
+0.308	0.197	0.382	se co tai ach: mudn biet hoa lim hay nho, phai xem cat tinh nao bay
+0.305	0.175	0.387	vao cung nio trong mfnh bin, moi co the phin tich That Sat dong
+0.305	0.155	0.387	cung voi hung tinh se giy ra sai sot Iom hay nho: con phep hda giat
+0.305	0.106	0.021	458
+0.492	0.113	0.200	TRENG CHil' TirvtDit SO .TiHOA PAn|

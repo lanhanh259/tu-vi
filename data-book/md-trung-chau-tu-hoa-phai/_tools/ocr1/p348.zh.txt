@@ -1,0 +1,32 @@
+0.279	0.916	0.409	Cung huynh de phi Hoa Ki nhap cung phu mau：
+0.275	0.895	0.513	Sirc khoe cia anh chi em phin nhftu diu khong dupe tot, co
+0.216	0.873	0.565	the co ngwoi yeu mang, co sur ngan cach voi cha me, sau khi Lap gia
+0.216	0.852	0.569	ainh co the vin o ghung voi cha me. nay oan trach cha me. vsen
+0.216	0.828	0.572	hop nhau: thu nhap cia menh tago khong duoc Sn dinh, cng vifc
+0.216	0.807	0.572	hay su nghifp di co nguy co; menh tao qua lsi tfen bac v6i ban be se
+0.216	0.783	0.569	khong dugc nhu y. luc muon mugn tien cia ban be de xoay sd si
+0.216	0.762	0.416	khong duroc, ma cho ban be muon tien thi kh6 doi.
+0.275	0.717	0.245	5.5.3. Cung phu the phi h6a
+0.275	0.673	0.264	（1） Cung phu the phi H6a Loc：
+0.275	0.628	0.379	Cung phu the phi Hoa Loc nhap cung menk：
+0.275	0.608	0.513	Menh tao rat co duyin voi ngubi khhc gidi, cd duyin vo
+0.216	0.585	0.572	ching voi ngubi phoi ngiu: ngubi phoi ngiu co tinh yeu afu djm
+0.216	0.563	0.572	voi menh tao, tro glip menh tao ve sur nghitp, Lam viec khong ngel
+0.216	0.543	0.572	gian khc, khong okn khong trbch, tinh cam vg chiong rst tSt dep. co
+0.216	0.518	0.572	the sding voi nhau din dilu bac: sau khi kat hon menh tgo c tal vin
+0.216	0.495	0.353	tot, cong vifc hay sur nghitp co phat trien.
+0.283	0.452	0.398	cung phu the phi HGa Loc nhap cung huynh de
+0.283	0.428	0.498	Ngudi ph6i ngau rat hifu thujn, c duyen voi trubng bGi, ar
+0.216	0.405	0.572	the duge de bat, nang do, su nghiep co thinh tyu, co thf ginh vac
+0.216	0.383	0.572	sinh ki gia dinh: nguoi phoi ngiu co the xir survuive voi anh em ben
+0.216	0.362	0.572	be cia menh tao: sau ket hon, cong vifc hay swr nghifp cia menh tgo
+0.216	0.340	0.193	se phat tritn thuSn Joi.|
+0.275	0.295	0.223	Cung phu the ty Hoa Loc：
+0.271	0.275	0.517	Ngudi phoi ngiu c6 tinh tinh hitn hoa, co duyin vi ngudi
+0.212	0.250	0.576	chnung quanh, duyen vg chong tinh tham, an ai hanh phic, tring
+0.216	0.228	0.572	nom cho nhau, c6 trg luc; sau khi ket hon su nghifp cia menh tao
+0.216	0.207	0.572	kha thuan Ioi, kitim duoc nhiteu tfen; neu menh tao tu sang lip co
+0.216	0.182	0.572	nghigp, ngubi phoi ngiu se gitip vSn; hon nhan cia menh tgo la do
+0.216	0.158	0.565	yeu nhau ma kit hop. （Xin xem them muc lien quan trong chuong 6）
+0.211	0.083	0.158	KHAW THIEN BI NGHI
+0.747	0.085	0.033	349

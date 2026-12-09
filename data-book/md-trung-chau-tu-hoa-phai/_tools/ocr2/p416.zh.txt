@@ -1,0 +1,36 @@
+0.308	0.912	0.382	mien dich, t trang （doan ruft non bep ndi wti da day）， mun day thi.
+0.349	0.894	0.072	Vi tri dia li：
+0.349	0.872	0.349	Doc nai, vuin trai cay. phip viin, noi tam giam, chin phong
+0.305	0.848	0.049	nguyeL
+0.349	0.828	0.121	Kien lip quan niem：
+0.349	0.806	0.346	Tham Lang lh dio hoa chinh, cin Litm Trinh Ia dio hoa thi.
+0.308	0.785	0.390	Ia sao dio hoa dimg thir hai nen co tinh hai hubc, thich dia gion; hai
+0.305	0.763	0.262	huce la mot trong nhimg sirc quytin ra cia no.
+0.346	0.742	0.349	Liem Trinh cvc ki mln chm a5i vol hung tinh, t hoa: du dhl
+0.308	0.719	0.387	Ih Vin Xuong, Van Khdc cing se khith cho mge dai tuing quln bith
+0.305	0.699	0.390	thinh ke phong tinh hojc nhu nhuos, thifiu quyft doin. Dlo hoa cia
+0.305	0.677	0.390	Liem Trinh khong phbi Ih ham h nihuc duc, mnh la muGn thoa min
+0.305	0.655	0.390	vE tinh thin, cho nen, nfiu xdy ra tinh hinh co ben khkc gioi （c6 the
+0.305	0.631	0.390	khong chi co mdt nguof） giao du thin mit vf tinh thin, thi cing
+0.308	0.611	0.387	ding ngac nhiin! Hung tinh hay H6a Ki thuing thuing se Lhm cho
+0.308	0.589	0.385	Litm Trinh bifu hifn tinh chit "ti tinh vi sit khi duong curong
+0.308	0.569	0.385	khiein mot s6 hinh vi tao thic cia Litm Trinh gin ke bo vuc pham
+0.308	0.549	0.385	phip, neu khong ciin thin co the sinh ra tieh “ni.Gol lh “ta"， 1h bin
+0.305	0.525	0.387	thin tu mau thuin, hi no thuing thay dsi trong nhay mft, df gay ra
+0.305	0.503	0.387	sur c kien tung dinh ding din phap Jult. Mudin sinh ra tinh chat
+0.305	0.483	0.387	“ti" cang cin phai co hung tinh xung kich, hay c6 Hoa Ki. Kinh
+0.308	0.461	0.382	Duong d6ng cung voi Thitn Hinh boi utp mof c6 the thanh lip.
+0.308	0.441	0.382	Liem Trinh rat ghet c6 Ti Phu ding 46 mi c6 them hung tinh, di
+0.305	0.418	0.249	din din tinh trang phien phic vE phip lujt
+0.346	0.375	0.159	4.6.2. L.m Trinh tinh gial
+0.346	0.332	0.346	Noi Liem Trinh ih hinh anh thu nho cia con nguoi c6 ca
+0.305	0.308	0.387	tinh phic top cing khong phai lh sal. Trong thubc tinh nga hanh,no
+0.308	0.288	0.385	di co thufc tinh Dinh hda va At mic, Lai con c6 thanh phin cia Miju
+0.305	0.268	0.387	th6, wia co tinh chat cia ~ti tinh" （sao "ti）， viza co tinh chit cia sat
+0.305	0.246	0.387	tinh; i:cng long cin co y nifm thich "dkch ding" bin ba, va chi ding
+0.305	0.224	0.387	tim thay dst vira lh chii quan lk, cai quin trit tr pham dirc va
+0.305	0.202	0.385	quyEn Iinh, Igi con co tinh titu dao ty tal phing ding tho o, cuing
+0.305	0.180	0.387	ng20, khong ciu nf tifu tiet C6 nhin cho ring no cin co cach cuc
+0.305	0.160	0.385	“thanh bach”， la soo "dao hoa thi"， oo the tur giie minh trinh khiet, Lai
+0.305	0.111	0.023	416
+0.492	0.116	0.197	TRLNG CHAL TO VI DAU SO-TU HOA PLAT

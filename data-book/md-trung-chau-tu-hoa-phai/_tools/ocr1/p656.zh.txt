@@ -1,0 +1,28 @@
+0.216	0.920	0.572	uy tin, cho nen cong vifc Jam in khong cin ban than phai phi sirc di
+0.216	0.897	0.517	ra ngoai de lien he, ma tu nhien co nguoi tim den de giao dich.
+0.271	0.873	0.517	Dyra vio cung, sao, tupng cua hinh han ae phin tich, cung co
+0.216	0.852	0.572	the xic dinh duoc ngubi nay dang vao vin cat, khong lien quan
+0.216	0.830	0.320	nhieu din Thien Quan va Thien Phic.
+0.275	0.787	0.487	7.12.4. Trving hgp phi tinh QuyEn Loc- Ki - Quyen Loc
+0.275	0.743	0.513	Can cung menh phi Hoa Quyen va Hoa Loc nhap cung tie ni.
+0.216	0.722	0.572	can cung tir nir chuyen phi H6a Ki nhap cung thitn di, md cung thien
+0.216	0.700	0.572	di lai co Hoa Quyin va Hba Loc Inim sinh］ toa thi. Tuong niy t6t
+0.216	0.677	0.082	hay xiu？
+0.275	0.655	0.513	Tinh trang cung minh phi Hoa Loe vi phi Hoa Quyin nhip
+0.216	0.633	0.572	cung, tir nir, chuytn phi H6a Ki nhap cung thien di lai gap H6a Loc
+0.216	0.610	0.543	vi Hoa Quyin ［nam sinh）， img menh bin nhur sau.：（Xemn hinh 40）
+0.353	0.568	0.082	DEN TRAG
+0.658	0.490	0.071	MOds Ood
+0.435	0.472	0.134	Npwi sinh ram Gitp
+0.740	0.435	0.041	TUAT
+0.219	0.365	0.067	HUyMIDE
+0.461	0.365	0.086	SUTOA
+0.480	0.295	0.048	H.40
+0.279	0.250	0.509	Neu tinh t6 mot chGt se khong kh6 de phat hieh, menh ban
+0.216	0.228	0.572	nay la ngubi sinh nim Gisp, cung menh phi hba nhap cung tir nir, lai
+0.216	0.207	0.572	co Thien Dong tur Hoa Loc, chuyen phi Hoa Ki nhap cung thien di.
+0.216	0.183	0.572	ngoai trir Liem Trinh Hoa Loc Inam sinh］ va Pha Quin Hoa Quyen
+0.216	0.163	0.572	Inam sinh］， Pha Quan con tu Hoa Loc; do hju thien phi hoa nhap
+0.216	0.140	0.546	vio tur hoa lim bitn doi s6, durong nhien sinh ra y tugng khac han.
+0.216	0.098	0.156	KHAM THIEN Bi xGHI
+0.751	0.092	0.030	657

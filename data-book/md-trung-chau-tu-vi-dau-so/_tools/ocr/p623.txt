@@ -1,0 +1,55 @@
+0.136	0.937	0.497	khắc vơ, nữ mệnh khắc chông. (Xem hinh 250)
+0.211	0.915	0.128	- Chú giải:
+0.214	0.894	0.637	Nam mệnh Thái Âm Hóa Ki, nữ mệnh Thái Dương Hóa Ki.
+0.136	0.853	0.090	SU MCMBET
+0.316	0.851	0.097	GIAO HỘU
+0.456	0.850	0.045	NGO
+0.509	0.851	0.076	THIÊN DI
+0.651	0.851	0.117	MÙI TẬT ÁCH
+0.823	0.855	0.049	THÀN
+0.133	0.840	0.115	Thin Bing mo
+0.324	0.837	0.111	Thiên Phi vong
+0.509	0.837	0.144	Thếi Beoeg bush (Ka)
+0.694	0.840	0.113	Thame Lang biet
+0.322	0.826	0.105	Ve Khéc rom
+0.509	0.826	0.088	Thểi Ảm bin
+0.133	0.783	0.103	BEẾN TRẠCH
+0.271	0.779	0.247	THÊ | Nế mệnh sinh nắm Giắp
+0.692	0.783	0.084	TẢI BẠCH
+0.830	0.784	0.037	DAU
+0.131	0.771	0.113	Po Q-le my
+0.694	0.770	0.111	Tlibe Cr muong
+0.691	0.758	0.097	Cor Male mete
+0.131	0.713	0.086	PRÚC BÚC
+0.269	0.713	0.041	MÃO
+0.421	0.717	0.164	Chi nd "Wieh poo"
+0.692	0.714	0.060	TỪ NC
+0.823	0.714	0.045	TUAT
+0.127	0.700	0.082	Konk Domos
+0.690	0.700	0.078	Tir Vi nan
+0.692	0.687	0.127	Thile Takag nhor
+0.318	0.642	0.053	MỆNH
+0.464	0.642	0.122	SUU HLYNH BY
+0.688	0.642	0.081	PHU THẺ
+0.834	0.644	0.039	HOI
+0.148	0.630	0.080	Tribm
+0.320	0.629	0.039	De La
+0.513	0.629	0.086	Toll See recs
+0.692	0.629	0.123	Thide Lorng ide
+0.454	0.565	0.084	H. 250
+0.201	0.517	0.164	- Nguyên văn:
+0.203	0.470	0.651	Đã La hãm cung phùng Sát Cụ, thương tàn đái tật thả hình thương.
+0.199	0.449	0.148	- Dịch nghĩa:
+0.201	0.424	0.676	Đà La ở cung hăm găp Thất Sát, Cự Môn, chủ vé bị tổn
+0.123	0.399	0.431	thương tàn tật, mà còn bị hành thương.
+0.195	0.377	0.129	- Chú giải:
+0.199	0.354	0.460	Đây là nói ở bắn cung Dân, Thân, Tì Hợi.
+0.199	0.307	0.164	- Nguyên văn:
+0.205	0.285	0.292	M71*447,4MR4
+0.201	0.260	0.495	Đi La Tham Long tạa mệnh Dên, linh lị phong Lưu.
+0.197	0.238	0.152	- Dịch nghĩa:
+0.197	0.213	0.682	Đá La Tham Lang tọa mệnh ở cung Dần, chủ vé lanh lợi,
+0.117	0.189	0.131	phong hna.
+0.193	0.166	0.125	- Chú giải:
+0.197	0.142	0.678	Xem các mục liên quan đến cách cục "Phong lru thái trượng"
+0.119	0.118	0.175	trong sách này.

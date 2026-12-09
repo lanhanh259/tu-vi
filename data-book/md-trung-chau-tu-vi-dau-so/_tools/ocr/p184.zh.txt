@@ -1,0 +1,34 @@
+0.183	0.930	0.514	-Thai Durong doc tpa d hai cung Ti hoic Hoi
+0.186	0.908	0.673	Thai Duong G hai cung Ti hoic Hoi, doi cung at phai la ca
+0.110	0.884	0.751	Mon. Cu Man "che mo" cain phai nho Thai Duong hoa giai, do s
+0.110	0.859	0.749	ngvoi an menh d cung Ti lay Thai Drong o cung vupng de hoa gu
+0.106	0.835	0.759	SEe manh cia Cu Mon, duong nhien tit hon so vot Thai Duong k
+0.111	0.806	0.187	ham a cung Hoi.
+0.190	0.788	0.675	Vi vay nguri an menh cung Ti huoi tre de dic chi, hoa
+0.110	0.766	0.757	durps huong phic am cia cha me. nhumng rat ngal sau khi dic ch
+0.110	0.741	0.755	bien thanh tam cao khi ngao, qua lo tai nang. Neu co the kin dao
+0.112	0.720	0.757	hoac sau khi gip tro ngai vi cao ngao ma van khong buong bo s
+0.112	0.695	0.463	nghifp, thi van chi ve danh cao hien dat.
+0.193	0.673	0.681	Ngubi an menh a cung Hoi. lic nho bat Igi vE cha. NEu co ca
+0.112	0.649	0.761	sao sat, ki cing chifu, chi ve lam con nubi ngubi khac, nen phon
+0.113	0.625	0.760	benh tato mat;nhumg ngudi nay co tur tring dic bift, neu phain t
+0.113	0.602	0.762	thi se thanh tru; co dieu, tu turing va hanh vi cianguiinay ngn
+0.112	0.575	0.303	thuring kho ma hieu dupc.
+0.193	0.554	0.684	Thai Duong Hoa Loc, va gap Thien Ma, co the giau co. Hi
+0.113	0.530	0.764	Quyen, Hoa Khoa, cang dE chuoic d6 ki, nhumg quyEn hurc tieng tin
+0.113	0.506	0.766	deu tang neu Hoa Ki thi tuoi tre bat lgi, con co tinh kho phuc hing
+0.115	0.480	0.138	thupng caip.
+0.195	0.457	0.684	Ni menh & hai cung Ti hoac Hpi deu khong nen gip cic se
+0.113	0.432	0.764	sat, ki: chi ve vat va va hay gay nen thi phi;day la cho xau cu
+0.113	0.410	0.766	truing hop "Thai Duong, Cu Mon" gip nhau. Dong thori do co Thie
+0.115	0.384	0.762	Luong hoi hop. vi viy khong nen co them Thien Hinh den hoi hr
+0.113	0.360	0.764	neu khong, e rang hon rhan se trac tro. Neu co cac sao sat, ki cing
+0.113	0.336	0.766	den, tuy chi ve tinh tinh doan trang, nhumg phic cha, phic ching，
+0.113	0.312	0.312	phic con deu khong nhuy.
+0.195	0.286	0.684	Thai Duong thi menh d cung Ti hoac Hoi cia luru nien bui
+0.112	0.262	0.767	dai han, thong thurong, i cung Ti se dacy. a cung Hoi thi vat vab
+0.113	0.237	0.766	ba roi moi co thanh tu; roi vao cung ham, hoac sao khong deu t
+0.113	0.211	0.769	vE lam vifc gia doi khong co thure chat; gip cac sao sat, ki naing ®.
+0.112	0.186	0.765	nen phong phat len mot cach dot ngot roi suy sup cing rat nhar
+0.112	0.163	0.634	chong, khbng duoc toan tinh lam an mot cach may rii.
+0.112	0.049	0.251	KHAM THIEN GIAM I CAP

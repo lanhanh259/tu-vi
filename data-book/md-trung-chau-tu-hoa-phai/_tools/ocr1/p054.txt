@@ -1,0 +1,29 @@
+0.216	0.920	0.204	2.3. LAI NHÂN CUNG
+0.275	0.875	0.283	2.3.1. Ý nghĩa của lai nhân cung
+0.271	0.830	0.517	"Lai nhân cung" *. Q) ừ là một trong những cổ quyết được
+0.216	0.807	0.576	Khâm Thiên môn công bố, là cung vị có thiên can trùng điệp với can
+0.216	0.785	0.572	năm sinh, được xem là cung định hóa tượng tiên thiên (tức tứ hóa)
+0.216	0.763	0.104	[năm sinh]).
+0.271	0.740	0.520	Như các bạn đã biết, tử hóa [năm sinh] có một vai trò rất
+0.268	0.628	0.524	Lai nhân cung tùy theo cung chức của nó mà có lác dụng
+0.216	0.607	0.149	khác nhau, ví dụ:
+0.264	0.583	0.528	- Lai nhân cung ở cung mệnh, tử hóa (năm sinh) đều do cung
+0.216	0.562	0.576	mệnh cung cấp, nhân quả đời này đều liên quan trực tiếp đến tạo tác
+0.212	0.540	0.126	của mệnh tạo.
+0.268	0.515	0.524	- Lai nhân cung ở cung tử nữ, mệnh vận có liên quan với con
+0.216	0.493	0.572	cái, ngoài ra, có thể còn có liên quan với đào hoa, bạn hợp tác, hoặc
+0.212	0.472	0.186	có duyên với học trò.
+0.275	0.448	0.509	- Lai nhân cung ở cung nô bộc, cát hung họa phúc của đời.
+0.219	0.428	0.565	này đêu có liên quan tới bạn bè, hoặc cách xử sự, đối đãi với mọi
+0.212	0.405	0.063	người.
+0.264	0.382	0.528	- Lai nhân cung ở cung quan lộc, đời này phải vì công việc, sự
+0.212	0.360	0.178	nghiệp mà bận rộn.
+0.271	0.315	0.517	Theo Khâm Thiên Môn, thiên can của năm sinh là then chốt
+0.212	0.292	0.580	khởi động tứ hóa của năm sinh, cho nên muốn giải thích các cung có
+0.212	0.270	0.576	tứ hóa trong mệnh bàn, đêu phải quay trở về cung có can năm sinh
+0.212	0.250	0.576	(lai nhân cung) để xem bản ý của nó, tức các cung có tứ hóa đều lãy
+0.212	0.227	0.580	tứ hóa của năm sinh làm hàm ý ban đầu của nó. Bởi vì tứ hóa của
+0.212	0.203	0.576	năm sinh chính là tính phú bấm tiên thiên, còn tượng của các tứ hóa
+0.216	0.183	0.271	khác đều là mệnh vận hậu thiên.
+0.216	0.132	0.152	KHÂM THIÊN BÍ NGHI
+0.758	0.125	0.026	55

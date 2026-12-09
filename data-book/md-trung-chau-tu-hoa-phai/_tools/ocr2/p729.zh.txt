@@ -1,0 +1,35 @@
+0.308	0.921	0.387	nhumg lai khong the dugc. Kihing phai vi yiu mi khing dugs dap
+0.308	0.899	0.387	Lai ma la tir mot ngubi dia giin tinh yeu bitin thanh ngwbi bi hgi.
+0.308	0.877	0.387	thuing thuing la vi tham vong cia bin thin, cim gikc khong an
+0.308	0.855	0.236	todn va long ham mu6n dieu khitn giy ra
+0.349	0.813	0.346	Cung menh c6 "Thifn Co, Thii Am" o dit Ti Mi Din Thin
+0.308	0.791	0.044	TiHoi：
+0.349	0.769	0.346	Thubng thuubng duyin vi ngubi khic gioi rat tst, nhumg de
+0.308	0.749	0.387	thay hong dsi da, hole dimg nii niy trong nii no, ura tinh todn so bi
+0.308	0.727	0.387	loi con cs Iong tham vo diy. VE tinh cim, dfc bift dE thiy moi ndi
+0.308	0.707	0.385	cd, nihst Lh ngwei co Thitn Mi ding cung hose chitu hOl, Ih mbu
+0.308	0.684	0.387	nguoi difn hinh cia Coon ngua hoang"， bim sinh rat 6n bo trong
+0.310	0.663	0.382	：huyen tinh giao, co chuyin hay khing c6 chuyen ho cang dfu thich
+0.308	0.640	0.385	chay rong 6 ben ngotl, co rhifu ban be Jn nhgu, chudng hur vinh，
+0.308	0.618	0.387	chd trong hinh tuong be ngolil, Lai rat gibi xu ninh, thia gi6 be ming.
+0.308	0.598	0.385	hom nira dsu de xoay chuyln rat nhanh, dh bi holn canh ben ngoal
+0.308	0.574	0.387	din du, khong thich bi gia dinh troi bufe Nat lh no minh, nfu gip
+0.305	0.552	0.390	clc sao dho hoa nhur Vin Xuong, Vin Khdc, Thitn Ditu, thuing co
+0.308	0.532	0.385	the khaing dinh ngwoi niy lh cao thd dis giin tinh cim, thing.
+0.308	0.512	0.385	thuing thitu cim gibe an toin trong tinh yiu, dl thinh ngwoi "blt ca
+0.305	0.487	0.390	hai tay”. Trong the gioi tinh yiu, thogt nhin th thaly ho chutm
+0.305	0.465	0.387	thugng phong. 6n thdo ch doi b, nhumg rhin o gbe di khhe, thi ho
+0.308	0.443	0.182	cing thinh d6 choil cia din ong.
+0.349	0.401	0.346	Cung menh la "Thai Duong, Thien Luong" toa thi, co dio
+0.305	0.377	0.233	hoa dong cung Isi gip tir hoa khoi ding
+0.349	0.355	0.346	Li ngubi yeu ghet no ring, manh tinh dun tranh, c6 mit so
+0.308	0.333	0.387	nguii bat chip tien nihin hju quk. Do co ch tinh manh, nen mgt khi
+0.308	0.313	0.385	musn Iam hosc mutn c6 dupc, hp deu manh dan theo du6i. "Thail
+0.308	0.291	0.385	Duomg, Thiin Luong' tuy thaty nghiem trang dgo mgo, nhung xin
+0.308	0.271	0.385	dimg quen cung tir na cin ho c6 Thamn Lang diy duc tinh, cho nen
+0.308	0.247	0.385	truing hop cung menh thiy sao dio hoe cin oo hoa difu, thi tinh
+0.308	0.227	0.385	cam hon nhan tuyet dsi khing dom thuin, duyen hon nhan kh6 duroc
+0.308	0.204	0.385	vien man. Neu cung phu the Iai thay Ta Phu hose Hiru Bat, thi
+0.308	0.184	0.385	chuyen tinh nay phai qua nim ai chem siu tuing moi xong, hon
+0.308	0.160	0.385	nhan it lam cing phai bo bin moi 6n dinh, con duing tinh rat dep
+0.667	0.113	0.023	729

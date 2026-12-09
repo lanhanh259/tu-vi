@@ -1,0 +1,36 @@
+0.308	0.916	0.387	Lộc Tôn khởi ở cung Dẫn, theo thứ tự mười thiên can mà bắt đầu từ
+0.308	0.894	0.387	cung Dân, không nhập vào đất "Tứ Mộ" Thìn, Tuất, Sửu, Mùi. Vị trí
+0.308	0.874	0.387	của Lộc Tôn tất sẽ bị Kinh Dương và Đủ La giáp cung kiêm chế, vì có
+0.308	0.852	0.387	hai sát tinh kiếm chế, về phương diện tải vật là có hàm ý bảo vệ: về
+0.308	0.830	0.297	phương điện tinh thần thì chủ về cô độc, khó gần gũi.
+0.349	0.788	0.223	(2) Tình hình Lộc Tôn bay vào các cung:
+0.346	0.769	0.349	- Cung mệnh: chủ về phú, nhưng tính cô độc, vì có Kinh
+0.308	0.746	0.310	Dương. Đà La giáp cung nên cảm thấy như bị bó buộc.
+0.346	0.724	0.349	- Cung huynh đệ: nữu không gip các sao sát kị, thì chủ về anh
+0.308	0.702	0.387	em quý hiến: nếu có các sao sát kị, thì anh em dù quý hiên cũng
+0.305	0.680	0.100	không tương trọ.
+0.346	0.658	0.349	- Cung phu thẻ: Có khuynh hưởng sợ vợ (chống), nên kết hôn
+0.307	0.639	0.321	muộng gáp Thiên Mã thì nhò người phối ngẫu mà giàu có.
+0.346	0.618	0.349	- Cung từ nữ: chủ vẽ cô khắc, it con cái. Cân gặp tam cát Hóa
+0.305	0.596	0.390	Lộc Quyên Khoa, Thiên Khôi, Thiên Việt, Tà Phụ, Hữu Bật, thì có thế
+0.305	0.574	0.154	giảm nhẹ tinh hình vừa kể.
+0.344	0.551	0.349	- Cung tải bạch Là sao tiên tải nhập cung tài bạch, ua gặp Vũ
+0.308	0.530	0.172	Khúc, Thiên Phú, và Thiên MÃ.
+0.346	0.507	0.346	- Cung tật ách: Lộc Tôn là âm thố, là ý tượng: ti vị không tốt,
+0.308	0.487	0.385	tuổi trẻ nhiệu bệnh. Gặp thêm Hóa Tỉnh, Linh Tinh, thì dễ bị thương
+0.308	0.463	0.349	tứ chỉ: gặp thêm Không. Kiếp thì dễ bị bệnh kin đeo vào người.
+0.346	0.441	0.349	- Cung thiên đi: ở bên ngoài được quý nhân tương trọ. Gặp
+0.308	0.419	0.385	các sao Hóa Ki, Hòa Tỉnh, Linh Tỉnh, Địa Không, Địa Kiếp, thì phải
+0.308	0.397	0.146	phòng tiễu nhân đeo bám.
+0.346	0.375	0.346	- Cung nô bộc: giao du rộng, rất có duyên với người, đễ được
+0.308	0.355	0.344	người giúp mà cũng hay giúp người, nhưng khó tránh bôn ba.
+0.346	0.333	0.346	- Cung quan lộc gặp thêm cát tinh thì "tài quan" song mì; cát
+0.305	0.311	0.387	tinh nhiều thì danh tiếng và chức vị cao; hung tinh nhiều thì ảnh
+0.305	0.288	0.223	hưởng đến sự phát triển của sự nghiệp.
+0.346	0.268	0.346	- Cung điên trạch: chủ về gia sản nhiêu, nhưng nếu đông
+0.308	0.247	0.336	cưng với sao Hóa Kị và lục sát tính thì ít phúc ấim của tố tiên.
+0.346	0.224	0.346	- Cung phúc đức: gặp thêm cát tính thì nhiều hi khánh và
+0.308	0.202	0.310	phúc hậu; gặp thêm sát tinh thì tinh thân không yên ổn.
+0.349	0.182	0.344	- Cung phụ mầu: ít duyên với cha mẹ; nếu đồng cung với sao
+0.308	0.160	0.282	Hóa Kị và sát tinh thì tinh hình càng nghiêm trọng:
+0.667	0.111	0.021	493

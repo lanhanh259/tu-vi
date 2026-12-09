@@ -1,0 +1,36 @@
+0.308	0.919	0.387	vi danh vong trong xa hoi Pha Qusn ding cung voi Vi Khic 6 hai
+0.308	0.899	0.387	cung Ti holc Hoi, d cung Ti ist hon o cung Hoi, tam phuong c6 That
+0.308	0.875	0.387	Sit, Tham Lang hoi hop, Fhi Quin o cung Ti, nguoi sinh ndm Canh
+0.308	0.855	0.387	tot hvom ngubi sinh nim Quj. vi nim Canih Vi Khie H6a Quyin，
+0.305	0.833	0.392	mam Quy Pha Quin Hoa Lic, trude tnung nien rit tst, nhung vin ve
+0.305	0.811	0.097	gia thi khing tot
+0.349	0.790	0.346	Nhu da thust o trin, do Pha Quin chu ve "hao"， ngoai trir hai
+0.305	0.768	0.390	cung Ti, Ngo. chc cung khic bat iufn la t6t hay xiu, y tupng cia no
+0.305	0.749	0.118	xin tom tht nhu sau：
+0.346	0.726	0.349	•Cung minh: Phi Quin toa cung minh o him dia, se rofl bo
+0.308	0.704	0.387	noi sinh ra, rof xa cha me, di noi khic, phlin diu sing lip co nghitp：
+0.305	0.682	0.390	Iim con nudi ngvbi ta, hay Ndie nho duoe gbi cho ngubi khic nubil
+0.305	0.662	0.103	duons, holc d rE
+0.346	0.640	0.346	• Cung huynh df: Anh em trai khing c6 tinh chm voil chi em
+0.305	0.618	0.390	ghi. kh6 thong cim nhau, lic phin chia sin nghitp cie 15 tien, rat
+0.305	0.596	0.390	tinh todn, so bi, tranh chip: anh em khdng tro gidp nhau, khong the
+0.305	0.574	0.144	Lim vife chung vei nhau.
+0.346	0.552	0.346	• Cung phu the: Nin kee hon mufn, hole trude khi ket hon
+0.305	0.530	0.387	gino du ban khsc gibi de gip tro ngai, khing dupc thufn Botl, hofc bi
+0.305	0.510	0.197	cha me hai ben phin doi. co y kith
+0.346	0.488	0.346	•Cung tir nir: De co hitn tupng khdng giG dupe thai con tral
+0.305	0.465	0.387	diu tien, thai con trai thur hai moi gi0 dupc, hole sinh con ghi truoc
+0.305	0.443	0.341	roi sinh con trai, thong thuing co hfi sinh con gli nhifu hon.
+0.346	0.423	0.346	• Cung tiui bach: Rit bilt kitim tifn, nhumg khong giir duoc.，
+0.305	0.399	0.387	thanh Ion bal l6n, tifn din ten di. Nin liy tEn mua bat dpng san
+0.305	0.377	0.313	mdi giz duoc, trong nha khong nen gir tifn mjt nhifu.
+0.346	0.355	0.346	• Cung tit ach: Co thf c6 khuyet him, co spo, hafe mic binh
+0.305	0.333	0.197	man tinh, thuimg phai uGng thu6e
+0.346	0.311	0.346	• Cung thien di: Rat mu6n ra ngodi khai sing, nhung kh6
+0.305	0.288	0.387	thanh cing, hom nia G ben ngodi thuing khing trw. mi di cing
+0.346	0.244	0.346	• Cung ni bfx: Phs Quin o cung ni bos, cung menh at c6
+0.305	0.221	0.387	Thien Lurong, tinh nihin tiz, thuing tzg giip ban be, neu khing co
+0.305	0.200	0.387	Thien Luong tic ding den, hofe Phi Quin khing co cach iro giip
+0.305	0.178	0.331	ban be, se bi ban be 6m oan hin, thjm chi noi xiiu sau lumg
+0.346	0.158	0.346	- Cung quan lic Ci danh mi khing loi, ba ngohi thi co chirc wi
+0.492	0.116	0.200	TRUNG CKAN TOVIDAE SO -TO HOA PHLI

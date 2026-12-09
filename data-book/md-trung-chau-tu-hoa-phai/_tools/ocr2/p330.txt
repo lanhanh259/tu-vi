@@ -1,0 +1,38 @@
+0.349	0.919	0.346	Nhắc đến "hòa", là một loại tác dụng có đặc tính giống như
+0.305	0.897	0.387	con dao hai lưỡi, nó có thể làm cho khí trời ấim áp, mùa đông biến
+0.308	0.877	0.387	thành mùa xuân, nhưng cũng có thể nóng như ánh nắng mặt trời
+0.308	0.854	0.385	thiêu đốt, làm cho đất khô cần, đến có cũng không mọc nỗi, có thể vi
+0.308	0.833	0.385	nhiệt độ thay đối mà gió nỗi lên, cũng có thể vì một đôm lửa nhỏ mà
+0.308	0.813	0.387	đốt cháy cả cánh đông. Do đó hòa vừa có lực phát động và hướng
+0.308	0.791	0.387	lên, mà cũng đại biểu cho lực phá hoại và tái sinh. Vẽ đặc tính vật lí
+0.308	0.768	0.385	và hiện tượng tự nhiên, hỏa có tính chất thường hằng và chủ động.
+0.308	0.746	0.385	như mặt tròi, núi lửa; còn có đặc tính chỉ xảy ra trong chớp mắt và
+0.308	0.726	0.385	mượn thể mà nối lên như tia lửa, đốm lửa. Vì vậy việc quy loại các
+0.308	0.704	0.387	sao thuộc hỏa, cũng giống như các sao thuộc thố đã giới thiệu ở
+0.305	0.684	0.387	trước, bởi vì các sao có tính chất hóa khác nhau, sẽ có sự khác biệt
+0.308	0.658	0.385	cực lớn. Đồng thời, tuy hỏa có tính chất thường hàng, nhưng vì bản
+0.308	0.638	0.385	thân "lửa" (hòa) về hình thái đã có sự biến động thay đối rãt lớn, và
+0.308	0.616	0.385	có lực tác động vừa thái quả vừa bất cập. O cung khác nhau, sẽ tạo
+0.308	0.596	0.385	thành ảnh hướng khác nhau cục lớn đỗi với tính cách và hành vi của
+0.308	0.576	0.385	mệnh tạo. Nhưng tôm lại, bit kế loại hỏa nào, nhất định đêu có tính
+0.308	0.551	0.385	định hướng, đù là định hướng xấu; thường thường lúc hành hạn, lưu
+0.305	0.532	0.387	niên thấy các sao thuộc hỏa, đêu chủ về có sự kiện mới, triển khai
+0.308	0.510	0.385	thực hiện điều mong muốn, hoặc sự kiện đang tiến hành thì đột ngột
+0.305	0.488	0.070	bị phá hoại.
+0.346	0.466	0.346	Trong các sao thuộc hỏa, có sức mạnh lớn nhất, có lực tác
+0.305	0.443	0.387	động mạnh nhất là Thái Dương. Tỉnh chất của Thái Dương là vận tác
+0.305	0.423	0.390	thường hằng. liên tục. Bởi vì từ khai thiên cho đến nay, Thái Dương
+0.308	0.401	0.382	vận tác không ngừng nghi giảy phút nào, mọi người đều có thể thấy:
+0.308	0.380	0.382	do đó đại đa số các trường hợp Thái Dương thủ mệnh đêu cho người
+0.305	0.359	0.387	ta ấn tượng họ là người có tính rất chủ động, còn có tính tranh thủ co
+0.305	0.335	0.385	hội để tiến lên, đương nhiên họ còn có nghị lực và sức bên cực tốt.
+0.308	0.315	0.385	Thái Dương cung cấp ánh sáng mà không phân biệt đổi tượng, do đó
+0.305	0.295	0.387	làm cho người ta có cảm giác họ là người tích cực, lạc quan, và có
+0.308	0.271	0.382	thái độ xử thế công bình, chính trục, từ đó tạo được niêm tin và uy
+0.308	0.249	0.385	tín nơi người khác hơn nữa, Thái Dương có độ sáng, sẽ chiếu sáng
+0.305	0.229	0.387	nơi u ám, do bán, ô uẽ, nên về tính cách, có tính chất quang minh
+0.308	0.207	0.382	chính đại, thông thường họ khó chấp nhận những sự tinh không hợp
+0.308	0.184	0.385	lễ nghi, không họp đạo nghĩa nhất là trường hợp Thái Dương ở
+0.308	0.162	0.382	cung vượng đặc điểm này cảng rõ rệt. Bởi vi tính cách của họ
+0.308	0.114	0.021	330
+0.492	0.120	0.200	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHÁI

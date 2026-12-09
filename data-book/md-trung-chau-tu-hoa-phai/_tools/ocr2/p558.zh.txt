@@ -1,0 +1,37 @@
+0.310	0.919	0.385	Tham Lang thanh cach "Mfc hbs thing minh （mfc hda sing thong
+0.310	0.899	0.385	nhau）， thaiy Kinh Duong, tuy cing goi la "Mi diu doi kitm"， nhung
+0.310	0.877	0.385	chi vE phai trai qua gian kh6 roi mdt phat dgt va bitn thinh hanh
+0.310	0.857	0.295	thong nhumng hanh thong lai khing keo dai dupe Iau.
+0.349	0.832	0.344	Tham Lang va Kinh Duong dcung Ti. soi la "PhiEm thiy dio
+0.310	0.813	0.385	hoa'. la y turong: cube doi chim dim trong tinu sle, cing khong phai
+0.310	0.791	0.077	la ket cau dep
+0.349	0.768	0.346	Di La chu ve dhy dua keo dai, co chip, thi phi, d6 ki nhing
+0.308	0.746	0.387	difu tai hai dfu din tir trong bing ti, mfnh tpo thubng khong biet
+0.308	0.724	0.387	nsuyin shin saly ra nhing thi phi, rkc nsi tro ngai nay. Cho nien goi
+0.308	0.704	0.387	Di La lh “ki". “Ki khic voi "hinh：， "hinh" Ih "minh thuong" （dim
+0.310	0.682	0.382	thuong ngoai sdng）， con “kf” lh "am tidn" （mai ten bdn Ven）. Cho nen
+0.308	0.658	0.387	bat Ioi do Di La mang Igi rat ko trdnh ne, mi hfu qud bat Io cang
+0.308	0.636	0.167	thuing keo dai mft thoi gian
+0.349	0.614	0.346	Di La cing ua d "Ti M6"， nhung thich o hal cung Sinu holc
+0.308	0.594	0.385	Mii hon, vi o Thien La, Dia Ving se khing co luc dot pha. Di La rat
+0.308	0.571	0.387	ghet c6 Tham Lang dong 46, c6 luyc phs hogi kha J6m doi voi caich
+0.310	0.549	0.385	“Hia Tham" va caich "Linh Tham"， vi co thf dot nhien Lam thay dsi
+0.308	0.525	0.385	tinbh chut "bitin thanh hanh thing' thinh tinh chit "day dua kto
+0.308	0.503	0.385	dai"， the lh sinh ra luc phi hogt. Thong thaing Tham Lang thly Dal
+0.308	0.483	0.259	La, la g tuong: vi sfe duc mi mic benh kh6 tri.
+0.351	0.458	0.341	Tham Lang co Da La dong do o cung Dan, got la "Phong iuu
+0.308	0.439	0.385	thhi truong'. Ih g tuong. vi chim dim trong tinu sle mi anh huing
+0.308	0.416	0.385	dtn su titin thi; nhumg o cung menh thi phin nhifu lai la ngubi
+0.308	0.392	0.113	thong minh tuin tu
+0.349	0.370	0.344	Da La khong ua co Cu Min d5ng d6. lh y tuong: c6 thi phi
+0.308	0.348	0.269	tring tring o sau lung, hofc mkc benh tit ngim，
+0.346	0.327	0.349	Dh La khong ua co Thit Sft d5ng d6, nhit lh ni menh cing
+0.308	0.305	0.367	khong nen, la y tugng: cing con li thn, hokc liy ching rait mujn.
+0.349	0.285	0.346	Phim Da La ma thi cung phu tte, lh g tuyng：. chgm ket hon：
+0.308	0.263	0.244	thi cung tir nir, lh y tuong c6 con chi mojn.
+0.349	0.241	0.344	Co Di La cing hoi ocung su nghitp hobc cung thi bach, nin
+0.308	0.221	0.385	theo nginh cong nghe, lam vife trong cong trinh, khing nen buon
+0.308	0.197	0.351	ban kinh doanh, thuing roi vio trang thai bi bim chjt nhu keo，
+0.346	0.178	0.346	NEa cung minh co Di La dong d5, aung phac die at se thay
+0.308	0.153	0.385	Kinh Duong, thong thuong chi ve tu tudng co luc kich phat, nhung
+0.492	0.116	0.197	TatCCR nmTwDAuSO.TTaOAR

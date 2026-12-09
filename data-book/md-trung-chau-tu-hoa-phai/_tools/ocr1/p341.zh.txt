@@ -1,0 +1,29 @@
+0.275	0.920	0.268	Cung huynh de tur Hoa Quyin：
+0.275	0.895	0.513	Co dia vi. nam quyin trong nha, thuong hay xay ra tranbh
+0.216	0.873	0.576	chap voi anh chi em; anh chi em co tinh tinh burong binh, co nang
+0.216	0.852	0.572	Iurc: giao du voi ban be co ch tinh manh, sing su6t, tinh te, tai can, ua
+0.216	0.830	0.572	tao sur chi y: lic ra ben ngoai tot nhat khong nen tranh quyen voi
+0.216	0.808	0.572	ban be, neu khong se co nhieu thi phi: thuing phai chi mot khoin
+0.216	0.785	0.572	titn Jon cho chi tieu trong gia dinh; co the de bi ton thuong bat ngo.
+0.216	0.765	0.387	（Xin xem them muc lien quan trong chuong 6）
+0.216	0.655	0.506	cip nhitu y kith cho su nghifp cia menh tao, si co tro giup.
+0.271	0.608	0.431	Cung huyah de phi Hba Quyin nhip cung tir nir
+0.275	0.588	0.513	Chi em dsu cd nhitu y kidh kh6 hop nhau, anh chi em trong
+0.219	0.567	0.565	nha cang khs phach 18i, hay ra oal, Jdc cha me phan chin tai sin se c
+0.219	0.545	0.565	tinh trang so bi co ning luc sding Iap co nghidp, tien menh tao kiltir
+0.216	0.522	0.572	duge thing phai tieu mot khodn tien Iom, tuy khong bi thilu chi.
+0.216	0.498	0.238	nhung cang kh6 danh dum.
+0.275	0.453	0.442	Cung huynh de phi Hoa Quyin nhip cung tai bach：
+0.249	0.432	0.539	•Vin dung qong vGin rat linh hoat, Iiy titmn de ra tfen, Liy tien
+0.216	0.408	0.572	dink dum ra diu tu, sdng Iap co nghiep: hop thc voi anh chi em sf
+0.216	0.388	0.572	xuit nhfeu voin hon, la c5 dong Ion; lic giao du se co tac phong & the
+0.216	0.365	0.056	manh
+0.275	0.322	0.431	Cung huynh de phi Hba Quyin nhap cung tit ach：
+0.275	0.300	0.513	Anh chi em phin nhitu deu c6 cd tinh manh, the Iuc tat, sirc
+0.216	0.277	0.572	hoat dong khd manh, cing de bi ngoai thuong: d5i xir v6i ngudi
+0.219	0.257	0.565	khac bang the manh, hitu thho vi cha me, nhumng cing co mau
+0.219	0.235	0.565	thuan; menh tao thurong mang tien kiem duoc tieu xai cho vife giu
+0.216	0.212	0.338	gin st khbe, mua thuc phiim b6 duong.
+0.275	0.168	0.442	Cung huynh de phi Hoa Quyin nhip cung thien di：
+0.275	0.145	0.513	Anh chi em doi xir vGi menh tao bing thi manh, c nhieu ap
+0.487	0.102	0.301	TRING CHU TE VI DAU SO-TOHOA PHAI

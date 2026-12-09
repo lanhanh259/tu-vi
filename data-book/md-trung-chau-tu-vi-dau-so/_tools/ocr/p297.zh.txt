@@ -1,0 +1,39 @@
+0.140	0.936	0.713	hop vori cung dien trach de xem trang thai surc khoe cua cac thanh
+0.140	0.914	0.715	vien trong gia dinh. Tham chi quan sat tinh cac cung hoi hop voi
+0.138	0.892	0.715	cung huynh de de xem doi nguoi co hung ach hay khong, theo kinh
+0.137	0.871	0.448	nghiem cia Vuong Dinh Chi van htru hieu.
+0.211	0.849	0.641	Cung tat ach chi ve benh tat va tai ach. Nhumg lien quan deh
+0.136	0.826	0.719	van de co tai ach xay ra hay khong, cung tat ach thurc ra chi co the
+0.136	0.804	0.719	ding de tham khao. Boi vi khi luan doan tai ach thurong thurong phai
+0.136	0.781	0.717	phoi hop them t6 hop tinh he cua cung menh, hon la dung truc tiep
+0.136	0.759	0.717	tinh he cua cung tat ach, con doi voi viec luan doan benh tat thi nen
+0.136	0.738	0.719	xem xet ca tinh he cua cung menh lan tinh he cia cung tat ach, hai
+0.136	0.714	0.719	cung deu quan trong ngang nhau. Vi du nhu "Liem Trinh, That Sat"
+0.136	0.693	0.719	thong thuong chii vE benh duong h6 hap, neu cung tat ach gip no，
+0.136	0.670	0.719	duong nhien la co y nghia nay, nhumg neu cung tat ach gip sao ac，
+0.136	0.648	0.464	ma cung menh la "Liem Trinh, That Sat"，
+0.585	0.648	0.267	".thi cing chi ve benh
+0.135	0.624	0.155	duong ho hap.
+0.209	0.603	0.643	Co luic tham chi phai lay tinh he cua cung menh va tinh he
+0.133	0.580	0.717	cua cung tat ach phoi hop lai de luan doan mot loai benh tat. Vi du
+0.133	0.558	0.721	nhu cung tat ach gap "Liem Trinh, That Sat"， co sat tinh hoi chieu，
+0.133	0.535	0.719	cung menh gip Hong Loan va Thien Hi, theo Vurong Dinh Chi, co
+0.133	0.514	0.719	the phat hen suyin, hoac tam thoi khong phat tac, den khi cung
+0.133	0.490	0.719	menh cia dai han hoic luru nien gip Hong Loan, Thien Hi, lai co
+0.133	0.468	0.474	them luru sat tinh xung hoi thi mdi phat benh.
+0.209	0.447	0.643	Tir vi du ke tren co the biet, dya vao cac sao de luan doan tat
+0.133	0.424	0.717	benh la rat kho. Tiet nay trinh bay mot s6 kinh nghiem bi truyen va
+0.133	0.401	0.719	nghien ciru cia Vuong Dinh Chi ve tinh chat cac tinh he trong van
+0.133	0.380	0.717	de benh tat va tai ach, nhumg ban doc van nen vin dung mot cach
+0.133	0.356	0.719	linh hoat, khong dugc cau ne. Co lic phai mang cir sao cua cung
+0.136	0.334	0.715	menh va cung tat ach cing voi cac sao hoi hop d ta: phuong uu
+0.133	0.312	0.719	chinh ra dong thoi tham chieu, tham chi cos pian mang "Luu digu"
+0.133	0.289	0.717	cua dai han va luru nien ra phoi hop de luan doan, moi co the chinh
+0.136	0.268	0.043	xac.
+0.211	0.244	0.639	Vi du truvrong hop xem benh ung thu mii hong, tinh he chu
+0.136	0.223	0.717	yeu van la "Liem Trinh, That Sar"， hanh van den cung han Thien
+0.136	0.201	0.717	Dong va Cu Mon doi nhau, neu dai han co cac sao sat tinh, ki cing
+0.136	0.178	0.717	chieu, ma con gip Long Tri dong do hoac xung chieu cung menh，
+0.136	0.157	0.719	con "Liem Trinh, That Sar" lai hoi hop vti Hba Tinh, Linh Tinh hoac
+0.138	0.110	0.035	300
+0.472	0.113	0.380	TRUNG CHAU TU VI DAU SO -TAM HOP PHAI

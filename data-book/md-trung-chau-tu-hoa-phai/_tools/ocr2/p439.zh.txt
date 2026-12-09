@@ -1,0 +1,30 @@
+0.305	0.919	0.197	4.10. HiNH PHG CUA CUMON
+0.346	0.877	0.213	4.10.1. Y toyng co bin cia Cy Moa
+0.346	0.833	0.069	Gioi thieu：|
+0.346	0.810	0.349	Thupc tinh ngu hanih cua Cu Mon thuoc am thuy. hoa khi lam
+0.305	0.790	0.336	“hm'， trong menh s5, chaip chuing "thi phi . ha sao c6 dic.
+0.344	0.769	0.067	Tinh chit：
+0.344	0.746	0.351	（1） Tinh trung hau hoi kem ngao khi, co tinh thin nghien ciru
+0.305	0.722	0.390	tim hifu, gioi phan tich, ndng luc Ben tuing rat manh, khsu sai va dai
+0.305	0.702	0.100	bien ludn kha toe，
+0.346	0.678	0.349	（2） Hay lo nghi, da nghi, phin nhifu dfu c6 tur duy tifu ouc.
+0.305	0.657	0.392	thuong nhin doi toin qua Ling kinh mbu xim, cho nen, di khong co
+0.305	0.633	0.297	y gay thi phi, nhung thi phi ci nhur tie troi rot xubng
+0.346	0.614	0.064	Dicdifm
+0.344	0.591	0.351	（1） Ngubi c Cu Min thi menih, co ning luc phan tich, vE li le
+0.308	0.567	0.387	thi phi ding sai khong phli Ih khdng biet, nhung Lai co xu hudng
+0.305	0.545	0.390	nhin mat tieu cuc, cho nen thuong thuing se thitu khoing dat. Cing
+0.305	0.524	0.390	do gibi nhin thay mlt den ti cia ngubi khbc, nin thjim chi se co
+0.305	0.502	0.241	“4ing co" nghi ngai ngubi, su tinh, va vjt
+0.346	0.480	0.349	（2） Lic Cu Mon gip Hbo Loc, Hba Quyfn, Hoo Khoa, hay
+0.305	0.461	0.390	Hoa Ki khau thi deu rat tot, nhung lai c6 tinh chat khic nhau, nhu
+0.344	0.416	0.351	• Hba Loc gibi hifu y ngubi khkc, se rinh thoi co dE phit
+0.305	0.394	0.390	ngon, neu gianh dupc cimn tinh ngvii d6i difn thi se ndi khong biet
+0.344	0.352	0.351	• HGa Quytn: Loi noi c6 quyen uy via ty tin, co tinh khich
+0.308	0.328	0.144	dong va surc thuyet phuc
+0.305	0.286	0.126	phuong phap ro ring.
+0.344	0.266	0.351	• H6a Ki: Kin dao, da nghi, khac bec, la nguoi ngao mgn, vat
+0.305	0.242	0.151	va, dau don trong npi tim
+0.346	0.222	0.064	Hinh thii：
+0.346	0.199	0.223	（1） Voc nguot trang binh, mieng khs to.
+0.346	0.178	0.259	（2） Dai bieu cho ba vi co the la mat mitng, da

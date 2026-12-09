@@ -1,0 +1,32 @@
+0.349	0.918	0.346	• Liem Trinh tu H6s Lic. de chay mfu; Liem Trinh ty H6a
+0.308	0.897	0.387	QuyEn, da bi mau ir bam tim （hoie Litm Trinh khbng Hba Quyen mi
+0.308	0.877	0.387	dong cung voi sao Hoa QuyEn khaic）： Litm Trinh tu H6a Ki, dabinai
+0.308	0.852	0.046	thuong-
+0.351	0.832	0.308	• Dic phiim （nhu ma tiy. morphine, thufe ls..）， trai cay，
+0.349	0.811	0.344	- May vi tinh, ti lanh, si ding, miy pilt, may lanh, d5 ditn
+0.308	0.788	0.057	gia dung
+0.346	0.747	0.100	5.2.7. Thitn Phal
+0.354	0.704	0.333	Vga hinh thube Mlu th6, lh "Lc kh6 （kho We）： chi ve dil
+0.315	0.684	0.372	ai （Trol sinh van vit df nubi duing con ngubd 天生萬物以养人
+0.308	0.660	0.179	Thitn sinh on edt ai dining nhAn）
+0.346	0.636	0.349	• Co thie nubi gin sic, tring cay: dke sin ving nut thd sin （wi
+0.308	0.616	0.387	du nhu niim huong, mang tre, khoai lang, nim meo （mdc nhl）， dju
+0.308	0.593	0.103	phong （ac）.v.v.
+0.349	0.571	0.344	• Ua si diin （dhn dung hodn chinh sinh hogt）， chd trong cich
+0.310	0.554	0.379	In mie （ni mknh cs thi thich may vi, dan moe, di doo situ thi mue
+0.346	0.505	0.349	• Ung d co thf con ngubt chi vEai （auytn tuy） vi （do day）
+0.308	0.485	0.069	“thudc tha，
+0.346	0.444	0.092	5.2.8.Thai Am
+0.346	0.399	0.346	Ngt hinh thufke Qug thiy: hifn thuc, ngoe khiet bing sim，
+0.305	0.377	0.159	nguoi me. chi vE dien tradh
+0.349	0.355	0.341	• Nhap cung dien trach thay Hos Ki chi vE xem trong tifr
+0.310	0.335	0.379	boc （cung dien trach ia "cong tng luc vi cia cung tai bjch）， nha cizs
+0.308	0.311	0.044	sach se.
+0.346	0.291	0.277	- Mat trang mox, mjt tring lfn, chi verdich ma"，
+0.346	0.271	0.346	- Chi ve du lich, titm in bin, nghe cho thue （phong, nhi, xe
+0.308	0.247	0.118	gan may, xe du lich）-
+0.351	0.226	0.336	• Xinh dep, sach st D6 trang difm, d5 ding thanh khiet, y
+0.313	0.207	0.359	chue thoi trang, di trang sirc, gisi phau tham mi, lam dep, lam tos
+0.346	0.184	0.346	• Ung o co tes con nguit Kinh nguytt phu nai, mlt （quang
+0.308	0.162	0.056	minh），da，
+0.305	0.113	0.023	S70

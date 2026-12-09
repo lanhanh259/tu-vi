@@ -1,0 +1,37 @@
+0.131	0.937	0.723	Nhung neu gap Hoa Cai, thi thich hop nghien ciru ton giao hoac triet
+0.131	0.915	0.047	hoc.
+0.209	0.892	0.645	Co dieu, do menh tao hay lo toan nghi nggi, nhieu bien dong，
+0.133	0.871	0.719	va lai, Thien Phi d cung phic dirc chi ve lo toan chu dao, cho nen
+0.133	0.847	0.721	khi gip cac sao sat, sao khong, co Iuc se bieu hien tinh tu tu, ich ki.
+0.133	0.826	0.721	C6 nhan noi： "Tir Vi Pha Quan, lam toi than bat trung, lam con bat
+0.131	0.804	0.723	hieu”（紫徽破军，为臣不忠，为子不孝 Tie Vi Phi Quin,ui thin bat
+0.131	0.781	0.723	trung, vi tie bat hiei）； con noi "Ti Vi Pha Quan dong cung ma khong
+0.131	0.758	0.723	co Ta Hiru, khong co cat tinh, la phuong quan lai hung ac”
+0.131	0.736	0.725	（紫破同宫无左右，无吉曜，凶恶骨吏之徒 Ti Phi ding cung vo Ti Hin，
+0.131	0.712	0.723	vo cat dieu, hung ac tue lai chi do）， tirc da chi ra ban tinh tu tu, ich ki, va
+0.133	0.690	0.721	khuynh huong hay lo toan nghi ngoi cia menh tao. Nhumg chi can
+0.131	0.667	0.725	co cat tinh hoi hop, thi nhimng tinh cach khong lanh nay se giam nhe，
+0.133	0.645	0.185	tham chi tieu tri.
+0.211	0.623	0.643	Dai han hoac Iuru nien ma gap "Tir Vi, Pha Quan"， chi va
+0.129	0.601	0.725	"'khtr curu canh tan" （bo cu de doi moi）. Eugc sao cat hpi hop, duong
+0.133	0.577	0.719	nhien bien dong se cat Igi. Neu gap sat tinh, thi nen suy nghi ki
+0.133	0.555	0.723	khong duoc voi va thay ddi. Neu cat tinh va sat tinh deu co, thi phai
+0.133	0.532	0.721	xem den vin han sau coi co cat hay khong de quyet dinh lam hay
+0.131	0.509	0.075	dirg
+0.207	0.465	0.237	•"Tir Vi, Thien Phi"
+0.211	0.443	0.643	Hai sao "Ti Vi, Thien Phi" dong d6 d hai cung Dan hoic
+0.133	0.421	0.719	Than. Tir Vi la chi tinh cua Bic Dau, tinh thich hop khai sang; Thien
+0.133	0.397	0.721	Phi la chi tinh cta Nam Dau, tinh lgi ve bao thu, cho nen khi hai
+0.133	0.375	0.721	chi tinh gip nhau, khong nhimg xung dot"mot nui khong the co hai
+0.133	0.352	0.719	cop"， ma tinh chat con kEm che nhau, se kh6 phat huy. Thong
+0.133	0.330	0.719	thurong, chi chi ve thanh cao, tham chi co kha nang phat trien thanh
+0.133	0.307	0.719	tu sing bai minh. Ket cau tinh he kieu nay rat nen theo su nghiep
+0.133	0.284	0.717	giao duc, lam cong chirc cing duoc, khong nen theo nghiep kinh
+0.133	0.262	0.719	doanh, neu khong, se phan img sai lam, hanh dong khong mang lai
+0.133	0.240	0.717	hieu qua tot cho ban than, thurong danh mat co hoi, hoic kheo qua
+0.133	0.216	0.172	ma thanh vung.
+0.214	0.196	0.637	Khi "Tir Vi, Thien Phi" dong cung, neu Tir Vi Hoa QuyEn
+0.133	0.172	0.719	hoic Hoa Khoa, thi vang hao quang cia Tir Vicang Iom, khi quy phai
+0.133	0.150	0.717	ciing Ion, neu Thien Phi Hoa Khoa thi chi co khuynh huong gitr uy
+0.136	0.105	0.232	KHAM THIEN GIAMBI CAP
+0.805	0.102	0.037	165

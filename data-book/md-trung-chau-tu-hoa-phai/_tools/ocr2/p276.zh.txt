@@ -1,0 +1,36 @@
+0.344	0.919	0.351	• Ham hieu biet, ham hos hoi, mot sich, tuan thi phap lujt
+0.305	0.899	0.390	co khuynh hudng ciu nf nguyin thc, khving gibi quyEn bitih, tuong
+0.305	0.877	0.390	dsi giam bot tinh qud quyet va do tich ouc, tithn bo ting bubc trong
+0.305	0.855	0.074	nghe nghitp.
+0.344	0.832	0.349	• Vin Xuong thien ve phuong diin che do dien chuong; Van
+0.308	0.813	0.387	Khic thi thifn vE bifn giai trong npin net van tir, Van Xurong c6 xu
+0.305	0.790	0.390	hubng c6 thir tur JGp lang phin minh, Vin Khic thi si mni, ki cing, t
+0.305	0.768	0.390	nhi. Ca hai diu co cing tinh chit la khong thich Lm Iin chuyin，. co
+0.305	0.746	0.390	khuynh huing khoa truong phi phiti, hur gil khong co thuc chat.
+0.305	0.724	0.090	che dby cai xau，
+0.346	0.704	0.349	• Ua suy nghi vih nghitn cinu sfu, cho nen "khong gip ma
+0.305	0.682	0.390	cing khong holin' cang la tinh chit cia ching, khdng logi trir se xay
+0.308	0.660	0.387	ra hifn tuong nhu nhupc, thitu quyet dodn, tra trir, do du, khong
+0.305	0.636	0.077	cuong quyet.
+0.346	0.596	0.349	Neu Van Xuong va Vin Khdc cing o cung quan I6c, thi
+0.305	0.574	0.387	ngubi nay hoc rong hole thi cao, tur duy If nhi cing khs nihu hoa，
+0.305	0.552	0.387	ning chmn tinkh, thim chi xit su blng cam einh thay cho l Hrh. Tuy
+0.308	0.532	0.382	phong thai vin nha co tinh chit "thu vio"， khbng c6 tinh phich Joi
+0.308	0.510	0.385	thich za oal, ma df gin gii, nhumg e ring qus giiu chm tinh va nhu
+0.305	0.488	0.390	hoa, bin than hay I tuong hoa, dot hoi mol vife phai thit hodn mi va
+0.305	0.466	0.164	tinh sE, mh quen mit dei thE
+0.346	0.423	0.349	Lic H6a Khoa （ndm sinh］ o "ngi cung" B ds hinh thanh mot
+0.305	0.401	0.390	IGp bdo ve cung nay. Bst kE cung niy co thurc huc hay khong, thi ken
+0.305	0.379	0.390	ngoli caing ds duros phing thi rat t6t. Nhung phai noi them, Hoa
+0.308	0.357	0.387	Khoa cing gi0ng nhu tam hoa con lai khong thich nhip cung it
+0.308	0.335	0.387	ich, vi se khong cach nbo phit huy thc dung trong sinh hagt thuing
+0.305	0.315	0.390	ngiy. Ngubi c6 Hod Lic va Hod Ki deu o "ngi cung"， cin Hba Khoa
+0.308	0.293	0.387	thi d cung quan lic, bat luin lh tinh thin y chi tinh cim, hay tiet
+0.305	0.271	0.390	thio deu rat ding din, binh di tu nhien bat ke trong hoc tap, lam
+0.305	0.249	0.387	vitc, hay trong stnh hoat ngi nghi hing ngiy, thjm chi hic doi ditn
+0.305	0.227	0.387	vGi sur tinh hieimn nguy, cip bich, ho cing dfu co khi do ung dung
+0.308	0.205	0.385	Do da co "lop bao w". phii trai qua thir thich mfi bitt duge no day
+0.308	0.184	0.387	hay mong, khong giding nhur H6a Khoe i cung tii bgch hay i cung
+0.308	0.162	0.133	menh nhin la biet ngay.
+0.305	0.116	0.023	276
+0.497	0.120	0.195	TRLNG CHAE TU VI DAU SO-TU HOA PHAI

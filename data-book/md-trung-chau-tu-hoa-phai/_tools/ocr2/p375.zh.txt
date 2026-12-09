@@ -1,0 +1,36 @@
+0.349	0.918	0.346	Pham ia chinh tinh cia Trung Thien hay cia Nam Bic DSu，
+0.308	0.897	0.387	nhur Ti Vi, Thien Phi, Thii Duong, Thii Am, deu ua "bach quan
+0.308	0.875	0.387	trieu cing"， tam phuong tir chinh rat ua co cic sao dbi cit tuing nhu
+0.308	0.855	0.387	Vin Xuong Vin Khic, Ta Phu Hinu Bit, Thien Khbi Thien Viet, Log
+0.308	0.832	0.387	Ton Thien Ma hoi nhip. Chc sao dbi dfu phii hbi nhip song song
+0.308	0.811	0.387	thi luc pho ta moi lon. Ti Vi khing sg sit tinh, nhung cing khing
+0.308	0.790	0.387	ua cic sit tinh nhu Kinh Duong, Da La, Hba Tinh, Linh Tinh, Dia
+0.313	0.768	0.377	Chong Dia Kitp, sao H6a Ki hbi nhip o tam phuong. Neu khong d
+0.313	0.747	0.356	At tinh hoi nhbp ma chi c6 sit tinh hbi nhip. thi goi la "c6 quan"l
+0.346	0.726	0.349	Hoa khi Ih chuytn hoo ning huong, bitin thinh, mo rong tinh
+0.308	0.702	0.387	cia sao. Tir Vi hoa khi lim tn quy. sin quy thi dia vi o trin mol
+0.308	0.682	0.387	ngwori, co bin chit Linh dao. 0 s5 lh cai quin tude Iic， "tuoe" lh danh
+0.308	0.658	0.387	vi chac vi "Ioe' vdn co nghia la ding hk qufe gia, luong bding, suy）
+0.308	0.638	0.344	ra la tiein tai vit chit, bao gom phic Ifc, thuc ife, thi loc. y I0c
+0.349	0.616	0.346	Ti Vi co cong ning hoe giai tai ach, kko dhi tudi tho, che hoa
+0.308	0.594	0.387	（che hoa lh co ning Iuc kifmn solt, khding che va khuat phuc sft tinh），
+0.308	0.572	0.390	Do co sirc manh bao trim, cho nin Tir Vi lh mot sao trong "Nga
+0.308	0.552	0.169	phic tinh" vh "Nga tho tinh".
+0.346	0.530	0.315	Biet danh cia Tir Vi: DE toa, Bc cuc, Bkc thin, Ton tinh.
+0.349	0.508	0.233	Quy thc bai bo Tir Vi trong cung tir chinh：
+0.346	0.487	0.349	Tir chinh Lh Ti Ngo Mio Diu, Thin Tult Sin Mii, Din Thin Ti
+0.305	0.465	0.390	Hoi. Phim chc chinh tinh trude tien dfu chia thin ba nhom Ti Ngo
+0.308	0.443	0.387	Mio Dfu, Thin Tuit Sinu Mii, Din Thin Ti Hot: nGi tir che nhom niy
+0.308	0.421	0.387	chia nho thinh sfu tuytin giso thoa nhau, nhu tuytin Ti Ngo, tuytin
+0.305	0.399	0.390	Mio Diu, tuytin Thin Tuit, tuytin Sinu Mil, tuythn Din Thin, tuytn Tl
+0.305	0.375	0.390	Hoi RGi dua vao chc tuytin niy mi phin bift o cung Ti hay cung Ngo.
+0.308	0.354	0.390	d cung Mio hay cung Diu, o cung Thin hay cung Tuat, o cung Sin
+0.308	0.332	0.367	hay cung Mii, o cung Din hay cung Thin, o cung Ti hay cung Hoi.
+0.346	0.310	0.349	Vi dg nhur Tir Vi, trude tien chia thinh ba nhom Ti Ngo Mso
+0.305	0.288	0.251	Dju, Thin Tuat Siru Mii, Din, Thin, T Hoi
+0.346	0.266	0.349	•NEu Tir Vi o nhom Ti Nge Mbo Dfu, lai chia nho thanh
+0.305	0.244	0.174	tuyEin Ti Ngo, taytn Mbo Diu.
+0.349	0.222	0.344	O tuytn Ti Ngo. Ti Vi i cung Ti hay Nigo deu la doc toa，
+0.305	0.200	0.200	Tham Lang it sid dbi cung cia no.
+0.349	0.178	0.346	O tuyEn Mao Diu, Ti Vi va Tham Lang & cung Mio hay Diu
+0.308	0.155	0.090	deu dong cung.

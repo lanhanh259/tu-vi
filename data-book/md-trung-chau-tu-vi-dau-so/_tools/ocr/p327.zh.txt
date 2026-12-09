@@ -1,0 +1,38 @@
+0.156	0.929	0.718	lai khoing than tinh:cing chi ve cdi nhieu nguriri durdi quyEh.nhumg
+0.156	0.903	0.261	ho deu co chu kien rieng
+0.231	0.887	0.642	Tu Viral ghet co Pha Chuan hpi chieu d cung giac hiru; neu co
+0.153	0.864	0.720	Tha Cuan hei chieu. lai gap them Dia Khong va Dia Kicp,thi chi va
+0.154	0.840	0.535	bi thuGc cip Lam lien luy. hoac vi ban be ma pha tai.
+0.227	0.821	0.646	Niu Tir Vi da gap Pha Quan, con gip them Da La, thi chi ve
+0.149	0.797	0.724	menh tao vi thufe cap ma ra mat nen dan den bat hda, tranh chap thi
+0.150	0.770	0.043	phi.
+0.223	0.754	0.650	Neu Tir Vi cd rur sat tinh hoi chieu, chi ve thuec cap de lim lo
+0.145	0.731	0.728	viec. VE phuong dien giao du, khd co ban be hiru ich, de gain voi tieu
+0.145	0.705	0.399	nhin. hoac bi ngudi co dia vi ham hai.
+0.221	0.686	0.652	Tu Vi neu hromg hoi voi Hoa Ki va Kinh Duong, thi thuge
+0.141	0.663	0.732	cap bac tinh vo nghia, durgc menh tao diu dat giup da nhumg quay
+0.141	0.639	0.734	lai bao oan. hoac bi ho ban dimg. Ve phuong difn giao du, chi ve coi
+0.140	0.615	0.388	sirc giup nguci nhumg lai bi bao oan.
+0.213	0.594	0.660	"Tir Vi, Pha Quan" dong do, chi ve nguoi durdi quyen vo
+0.137	0.570	0.736	tinh vo nghia, lam cho menh tao bi ton thuong, su nghiep bi da kich，
+0.138	0.550	0.735	rien tai ton that, hoac dia vi bi dao dong. Ve phuong dien ban be,chi
+0.138	0.525	0.735	vE' duac ban be noi loi ngay thang khuyan can, nhumg neu co sat tinh
+0.138	0.501	0.737	hoi chieu thi chi ve vi ban ma pha tai. Neu co cac sao sat, ki, hinh，
+0.136	0.477	0.737	hao cing chieu, thi vi ban be hoac ngudi dudi quyen lam lien luy ma
+0.136	0.454	0.737	dinh vao hpa pham phap. Nhumg neu co cat tinh hoi hgp, thi nho
+0.133	0.430	0.741	ban be tot ma duoc loi ich; nguoi durdi quyen tuy vo tinh vo nghia，
+0.131	0.407	0.743	nhumng vi co nhieu nguoi duoi quyen nen cung co mot thai ki tro
+0.129	0.384	0.745	thanh tre Iuc; hokc chu ve gap co hoi durgc nguoi co dia vi xa hoi
+0.127	0.361	0.528	chieu co, nhumg mdi quan he de trd thanh Iat leo.
+0.205	0.337	0.670	"Ti Vi, Thien Phui" dong do, trong tinh hu6ng thong thurong
+0.125	0.312	0.748	chi va co the ket giao voi ngudi co dia vi xa hoi; nguai dudi quyen
+0.123	0.290	0.754	nhieu, nhung y kien bat nhat. Neu Tir Vi Hoa Quyen, Hba Khoa, thi
+0.123	0.266	0.752	nguoi duoi quyen phan nhieu co chi kieh rieng, co the tro thanh tro
+0.121	0.242	0.754	thu dac luc, neu tien hanh diu dat, giup di, thi tuong lai co the trd
+0.119	0.219	0.756	thanh ban be hiru ich. NEu Thien Phi Hoa Khoa thi khong nen gip
+0.119	0.195	0.756	them Loc Ton dong cung, chu ve nguoi dudi quyan tuy co the giur
+0.117	0.171	0.758	hien,nhumg lai khong gibi kinh doanh, chi co the thi thanh. Neu co
+0.115	0.146	0.762	them sat tinh tu tap thi chu vE oan han; hoac chi vE ngudi dudi
+0.113	0.121	0.764	quyin co am munu. Neu gip them Dia Khang, Dia Kiep, Dai Hao, thi
+0.111	0.070	0.041	330
+0.476	0.075	0.398	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI

@@ -1,0 +1,36 @@
+0.275	0.918	0.446	（H1） Cung phiic dirc phi Hba Ki nhip cung phumaiu
+0.275	0.895	0.513	- Cung phic dic thupe ve"nga cung". la cung vi chi ve Lanh
+0.216	0.873	0.572	vuc tinh than, cho nen ngubi cung phic Qtrc phi Hoa Ki nhap cung
+0.216	0.852	0.572	phu mau se co nhitu co hoi "tu bo tam hon, Liam cho tam hin dep
+0.216	0.828	0.572	saing" de nang cao "ngo tinh" ve phuong dien tinh thian. Cho nen
+0.216	0.807	0.569	nguoi co ket cau nayde theo ton gifo, hoic nghien ciru triet hoc，
+0.216	0.783	0.201	huyen hoc, menh li hoc.
+0.275	0.762	0.513	- Khong col mo voi cha me, nguyen nhan co the vi co the
+0.216	0.738	0.572	khong duroc khice manh, con vt nghie nghiep thi se lun bai din, hojc
+0.216	0.718	0.301	vin su nghiep khong duoc li tuong.
+0.271	0.697	0.513	- Minh tgo c6 the vi tinh cim hon rhin khong thufn loi, hay
+0.216	0.677	0.572	vi tinh Ninh sic ktice khong tot, hote sur nghifp thl chinh gip trhc
+0.216	0.653	0.491	trd, ma chuyen sang Linh vuc tinh thian, tu tam duong tinh.
+0.275	0.632	0.509	• Ngubi co kit cau niy khong nin lam ngubi bao Janh cho ai，
+0.216	0.610	0.569	cing ding bno gto di lim cong vifc bin hing truec tiep theo kifu “da
+0.216	0.587	0.245	cip"， kha nang bi lira rait cao.
+0.275	0.565	0.513	•The chat db mhc benh uu uht, humg tram cam, ching
+0.216	0.540	0.108	cyclothyme.
+0.279	0.495	0.506	Cung phic dirc ih “ngh cung"， Ii cung vi thuoe ve Lanh vwe
+0.219	0.475	0.565	tinh thian, cd nhan di cho ching ta bift co tht imng dung can cung
+0.216	0.452	0.572	nay khien Hoa Ki nhap cung phu mlu （xung kich cung tat ach）， de
+0.216	0.428	0.572	xem mirc do khie manh cia cung nay, cho nen lic can cung phic
+0.216	0.408	0.569	dic khitn Hoa Ki nhap cung phu mdu thi tinh hinh se phiic tap hom
+0.216	0.383	0.572	cung khdc. Cang co the noi, chsi cin "co che phi hoa" dugc khoi
+0.216	0.362	0.572	dong menh too se bit diu "tieu xai" nang Iuc tinh thiln cia minh, dd
+0.216	0.343	0.572	cic sao trong cung phic dire deu chi hurong tich cve vin st chiu tao
+0.216	0.320	0.569	thanh nhan t6 bat loi doi voi than the cia minh tao. Vi vay ngudil co
+0.216	0.297	0.569	ket cau nay de co mau thuan trong noi tam, cing thuing thay ho hay
+0.216	0.275	0.572	suy hon tinh thiet, sau khi dong tam khoi niem, hinh thanth hanh vi，
+0.216	0.252	0.569	biit ke ket qua la tot hay xiiu, thi trong noi tam cia ho cing xay ra
+0.216	0.230	0.572	mot cufe "giao chitn". Cho nen ngubi co kit cau nay t6t nhit la nen
+0.216	0.208	0.572	bti duing so thich, himg thi va thi hieu cho thich dang, cing cin
+0.216	0.187	0.572	phai van dong nhieu, nghi ngoi nhieu, dat niem tin vao ton gido, tin
+0.216	0.163	0.364	nguong cang glip ich cho ho cho rat nihieu.
+0.216	0.122	0.156	KHAN THIEN BINGHI
+0.747	0.115	0.033	289

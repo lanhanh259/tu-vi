@@ -1,0 +1,37 @@
+0.209	0.932	0.642	Cung tat ach cia thien ban co Pha Quan tpa thi, Kinh Duong.
+0.135	0.911	0.718	Da La, Linh Tinh cing chieu, lai gip Thien Hinh, la cuc "Hinh sat
+0.133	0.888	0.719	giao hoi.Vi vay nhom sao nay giong nhu chon dia loi dudi dat, co
+0.133	0.866	0.718	the dot ngot phat no bat cur luc nao. Va lai con ngai "Ti Vi, Thien
+0.133	0.843	0.720	Tuong" doi chieu Pha Quan, la t6 hop rinh he co khuynh hurong tu
+0.133	0.822	0.444	sat, rat ngai cac sao sat, ki, hinh xung pha.
+0.209	0.797	0.644	Lic ong 46 tuoi, cung menh cua dai han Dinh Hoi xung khdi
+0.133	0.774	0.721	Cr Mon Fioa Ki, lai muon Thai Am Hoa Ki nhap cung Mui hai hop；
+0.131	0.753	0.721	hon nira con ngai co Kinh Duong, Da La cia dai van deu hoi chieu
+0.133	0.731	0.584	cung menh cia dai han, van nay khong cat tuong da ro.
+0.207	0.707	0.645	Nam thir hai cua dai han Dinh Hoi, tirc nam Canh Than 6ng
+0.133	0.685	0.719	dupc 46 tuoi, nam nay cung tat ach cia luru nien la cung vi "Thien
+0.133	0.664	0.723	Co, Cu Mon"， Cu Mon Hoa Ki hoi Thien D6ng & Hba Ki luru nien, lai
+0.133	0.640	0.719	muon Thai Am Hoa Ki cia thien ban de hoi hop, nam nay co ba Hoa
+0.133	0.617	0.719	Ki cing hoi, cung tat ach cua luru nien lai bi luru nien Kinh Duong va
+0.131	0.594	0.526	Iuru nien Da La hoi chieu, cang la nam gip tai ach.
+0.207	0.571	0.647	Cung phuc durc Iuru nien la Pha Quan tpa thi, Thien Tuong &
+0.133	0.549	0.719	doi cung lai co Cu Mon Hba Ki giap cung. thanh cuc"Hinh Ki giap
+0.133	0.526	0.721	an"， doi voi Pha Quan chang phai khong co anh huong. T6 hop
+0.131	0.503	0.723	"Hinh Ki giap ain" nay d6ng thoi con mang sat tinh hbi chieu cung
+0.131	0.480	0.723	menh cia luru nien. Khieh cung menh, cung phiic durc va cung tat ach
+0.131	0.456	0.335	cia luru nien deu bi nguy khon.
+0.207	0.435	0.647	Xem xet menh van,ngoai trix cung thien di ra, Li Thuan
+0.133	0.412	0.721	khong c6 huong thoat nan, neu nam d6 tir quan roi ra nurdcngoai, thi
+0.131	0.390	0.723	co thE tranh durgc hoa. Nhung vi the va loi lpcrat dE hai nguoi, trudc
+0.133	0.365	0.540	khi tai ach xay ra, ai chiu tranh chi：！（Xem hinh 290）
+0.207	0.322	0.097	Be gaiX
+0.209	0.303	0.646	Be gai nay sinh nam Nham Tuat （1982）， nam sau mac benh
+0.133	0.279	0.721	khong khoi, cha me ben mdi Vuong Einh Chi luan doan, Virong
+0.133	0.257	0.724	Dinh Chi cho rang co kha nang co khoi u d duomg ho hap, nen di
+0.133	0.234	0.722	Kham ki luong bac si chuyen khoa. Cha me nghe loi khuyen ben
+0.135	0.211	0.720	diua be nhap vien de kiem tra, ket qua ding la co khai u d khi quan，
+0.135	0.187	0.625	may ma con chura bi ac tinh hoa, co hi vong chira khbi benh.
+0.211	0.166	0.646	Cung tiat ach cia menh ban nay co Thai Am toa thi, nhumg ti
+0.135	0.144	0.722	sat Hba Tinh, Linh Tinh, Kinh Duromg, Da La cing chieu, sinh ra mang
+0.475	0.101	0.382	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI
+0.136	0.089	0.039	710

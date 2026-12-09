@@ -1,0 +1,36 @@
+0.212	0.918	0.576	cam gita minh tao vGi ban be khong duoc hoa muc, va ching duge
+0.212	0.895	0.506	gi con ton that tien bac, thuong thay bi t6n thuong tinh cam.
+0.275	0.873	0.513	（6） Lay $ （2） va （5） da lien tuing: them vao do, cung no boc la
+0.216	0.850	0.572	cung vi bieu hien cua cung tur nu （cung chu ve hop tac）， doi tugng
+0.216	0.828	0.572	hop tac lam an cia minh tao phian nhitu deu thitu thanh tin, menh
+0.212	0.808	0.576	ta0 rat da vi chuyen hop tac ma ganh thay cho ban be, tham chi con
+0.216	0.785	0.572	chiu thua thiet, nhat la phuong dien vay murgn tfen bac, e ring mot
+0.212	0.762	0.576	di khong tro lai, hao t6n tfen bac ma con chu6 phien phirc. Do d6
+0.212	0.740	0.405	cung no boc co Hoa Ki con chi ve hop tic bat lpi.
+0.271	0.718	0.517	（7） Vicung huynh de con la cung vi khi s6 cia cung eit ach.
+0.216	0.695	0.572	Iic Hoa Ki o cung no boc xung kich cung huynh de, cling Ih xung
+0.216	0.675	0.572	kich khl s8 cia cung tat ach, co ham nghia dal nga ben ngoli xung
+0.212	0.653	0.576	kich dai nga ben trong. Minh teo thuoe dang nay, trong dai vin thir
+0.212	0.632	0.576	nhat, ste khbe hay tinh trang co the thuing thuong khong dugc li
+0.216	0.608	0.361	tubng de dft ngot xdy ra su d ve stic khde，
+0.275	0.585	0.513	（8） Vi cung n6 bac la cung vi khi s6 cia cung phu mau，
+0.216	0.563	0.572	Inring hop c Hoa Ki, thuing thurong chi ve cha me khiong duoc
+0.216	0.542	0.572	hoa hop, hodic tinh trang cia cha me khong don thuin, cling chi vit
+0.216	0.520	0.572	mot trong hai, hoin canh Jam vifc hay su nghiep khd gian kho, do do
+0.212	0.498	0.346	din dtn cudc sding gia dinh khong vut ve.
+0.271	0.477	0.517	（9） Tuydin "huynh no" con la tuytn chi vi tai hai bit ngo.
+0.212	0.455	0.576	trong d6 truong hop cung no boe co Hoa Ki la thude xu hudng tal
+0.212	0.433	0.576	hai bft ngo din tir ben ngodi, do d6 minh teo nen tranh din nhimg
+0.212	0.412	0.576	khu vuc co nguy co cao, hotc khu du lich hay xdy ra tai nan. Nhat la
+0.212	0.388	0.576	Idic H6a Ki o cung no boe ctia dai vin xung kich cung menh cia thien
+0.212	0.365	0.576	bain, hote Hba Ki b cung no boc cia dai vin Ipi xung kich cung no
+0.215	0.345	0.339	boc cta thien ban, thi tai hai cing dir doi.
+0.275	0.300	0.513	Trong tinh huGing d cung no boc c Hoa Ki, tucngar "gin muc
+0.216	0.278	0.569	thi den, gin din thi sang" rit thich hop ap dung vi menh tao.
+0.216	0.255	0.572	Nhung cung no bac co Hoa Ki ngoai trir chi ve ban be rat kh6 mang
+0.216	0.235	0.572	Iai dieu hiru ich cho menh tao, ma con co mit dieu ding tifc la, do
+0.216	0.213	0.572	menh tao ki vong qud cao vio ban be, nen thurong din den tinh trang
+0.216	0.190	0.572	"mat ca chi lan chai". Theo nguyen tdc y tuong "kep". vi H6a Ki o
+0.216	0.170	0.572	tuytn "huynh no" la kh6 "thu vao"， tit se xung kich cung vi khi sa
+0.216	0.147	0.569	cia cung tat ach （cing xung kich cung vi dien trach cia cung tail
+0.216	0.098	0.030	238

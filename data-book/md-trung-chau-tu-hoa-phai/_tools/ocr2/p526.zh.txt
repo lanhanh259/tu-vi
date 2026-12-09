@@ -1,0 +1,32 @@
+0.308	0.918	0.344	S.1. CAC SAO THUONG DUNG TRONG HA LAC PHAI
+0.349	0.874	0.074	5.1.1.①uv
+0.349	0.832	0.346	Ki th6, thudc am, Lh sao dE vuong Bsc Dfu, hba khi Laim sao
+0.308	0.810	0.387	"uon qug". cai quin turie Wc, co thE che hoa giai nguy, keo dai tuoi
+0.308	0.788	0.385	tho: tuy khong so sit tinh quly roi, nhung bi sit tinh kifm sodt thi
+0.305	0.766	0.387	cing giding nhu holng dE ngoi o trin cao thich nghe ngubi ta ninh
+0.305	0.746	0.387	bo, xdm tsiu: tam dio thifn huong, chuytn gi cing suy nghi vi nguor
+0.305	0.726	0.387	khbc, co tim cia im nhin, khing ciu bio dip, cho nen dl co tu
+0.305	0.702	0.336	tuing ytim the bi quan, tim hGn thubng cim thily trding tral，
+0.346	0.680	0.346	Tir Vi la chi tE cia cic sao trong Dfu S5, sao nay lh sao diu
+0.305	0.658	0.387	tin dua vbo nim, thing ngly. gio sinh mi bay ra menh bin, chc sao
+0.305	0.638	0.387	con Iai se theo no mi phin b5 o ckc cung, lly "thiy tuong" dE bieu
+0.305	0.614	0.387	thi cit hung, cho neh gol ino lh sao dE vuong, sao ton quy trong chc
+0.305	0.594	0.026	s0.
+0.346	0.572	0.346	Ti Vi la sao de vuong are tin quj. do d6 thich duoc "luc cat
+0.305	0.551	0.387	tinh den tro giip, velu khing se huln la -c6 tinh （sa0 c6 dfc）， kh6
+0.305	0.529	0.387	phat huy su uy nghitm cia no. Sao dE vuong phli c6 Ta Phu. HOu
+0.305	0.505	0.385	Bit pho th: Thien Tuong, Vin Xuong, Van Khdc phu trg; Thien Kh6i，
+0.305	0.483	0.387	Thien Viet dE truyin linie dupc Nhjt Nguyet Lim "phin ti"， hokc
+0.305	0.463	0.387	duoc Thitn Phi lh sao kho ting tuong tro, deu xem la cht Ioi. Neu co
+0.308	0.441	0.379	sit tinh ding cung hofe hoi chifu, thi goi la "Quin tir tai di, viel
+0.308	0.421	0.382	nhin tai vi"： chi vE ngubi niy khing theo chinh dao, binh sinh lim
+0.305	0.396	0.385	nhifu chuyen sc; ding cung vi Litm Trinh mi khong c6 Ti Phu，
+0.305	0.375	0.385	Hinu Bst pho ta, at la nguei di lam thoe. Tir Vi nhip tuytn "phu tit
+0.305	0.354	0.387	hay tuyehn "huynh no" thi cufe doi vat va, lam nhieu ma thanh tuu
+0.308	0.332	0.382	it: di duoe cit tinh phi ta cing khing thay n5k durgc bao nhieu，
+0.305	0.311	0.385	nhumg logi ngubi niy co chb ding ca tung, d6 chinh lh "tpo phurbe
+0.305	0.288	0.387	cho xi hbi"， nfu dinh gis ho tir gbe df gih tri tfn tai thi cing c6 cho
+0.346	0.246	0.344	Ti Vi gip Vin Xuong, Vin Khic, ma dgi vin cat mi, thi sa
+0.305	0.224	0.385	lam cong tic gibo vy. C6 Thit Sit ding cung, cin duroc cht tinh pho
+0.305	0.202	0.346	tro. thi nim gic dai quyen, se lh nihin vat Linh dso cis cong 出
+0.346	0.180	0.344	Suo dE vuong nhip cung tai bach, cung ditn trach dupe Ta

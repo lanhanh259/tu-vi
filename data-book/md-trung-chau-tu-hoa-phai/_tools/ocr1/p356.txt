@@ -1,0 +1,33 @@
+0.216	0.920	0.572	thứ ba xen vào, có thế sẽ có hôn nhân lân thứ hai, quan hệ giao tẽ
+0.216	0.900	0.138	không được tốt.
+0.279	0.853	0.390	Cung phu thẻ phi Hóa Kị nhập cung tải bạch:
+0.275	0.833	0.513	Mệnh tạo xử lí vấn đề tinh cảm với bạn khác giới không thỏa
+0.219	0.810	0.565	đáng, nên đánh mất tinh yêu. Người phối ngàu xem trọng tiên bạc,
+0.216	0.787	0.572	nhưng không giới quản lí tài chính, thường không giữ được tiên; tình
+0.216	0.765	0.487	cảm vợ chồng không được tốt đẹp, sẽ vì tiên bạc mà cãi và.
+0.279	0.720	0.375	Cung phu thẻ phi Hóa Ki nhập cung tật ách:
+0.275	0.702	0.513	Người phối ngẫu cá tính thẳng thắn, thế chất yếu, hay ghen
+0.219	0.678	0.569	tuông, sẽ đeo dính mệnh tạo, gây áp lực lớn cho mệnh tạo, để đánh
+0.216	0.655	0.572	mất tinh yêu. Mệnh tạo thiếu duyên vợ chồng, dễ có tinh hình sống
+0.216	0.635	0.572	chung như vợ chồng mà không kết hôn chính thức, nhưng nếu có kết
+0.216	0.613	0.572	hôn chính thức thì khó li hôn; sinh hoạt tính giao của vợ chồng
+0.216	0.592	0.572	không hòa điệu; sau kết hôn sẽ ra riêng. nhưng cuộc sống đễ xảy ra
+0.216	0.567	0.082	sóng gió.
+0.279	0.522	0.390	Cung phu thẻ phí Hóa Kị nhập cung thiên đi:
+0.275	0.502	0.513	Người phối ngẫu không giữ được tiên, thường bôn ba ở bên
+0.216	0.478	0.572	ngoài, ra ngoài dễ có tai ách; trước khi kết hôn phần nhiệu người
+0.216	0.455	0.572	phối ngâu đã từng có tình yêu. Mệnh tạo nên kết hên muộn, vọ
+0.216	0.435	0.572	chồng duyên phận bạc, đẻ bị tình trạng sặp nhau ít mà xa nhau
+0.216	0.412	0.572	nhiêu, hoặc sinh li từ biệt; nếu phối ngẫu là người xứ khác hoặc lớn
+0.216	0.388	0.572	hơn trên bảy tuối, thì có thể sống với nhau lâu dài. Hôn nhân khó
+0.216	0.367	0.572	hạnh phúc, trước khi kết hôn tuy có đào hoa, nhưng cũng khó kết
+0.216	0.347	0.037	hots
+0.279	0.300	0.375	Cung phu thẻ phi Hóa Kị nhập cung nô bộc:
+0.279	0.280	0.506	Người phối ngẫu có thế chất kém, khó mập; ít bạn bè, đối với
+0.216	0.255	0.569	bạn bè rất trọng tình nghĩa, nhưng thường gặp thị phi phiên phúc.
+0.216	0.235	0.569	nếu có qua lại tiên bạc thì dễ bị thua thiệt. Sau kết hôn sinh kế gia
+0.219	0.212	0.569	đình dễ bị khủng hoảng tiên giành dụm cũng dễ bị bạn bè giật; sự
+0.216	0.190	0.401	nghiệp gặp sóng gió, phát triển không thuận lợi.
+0.283	0.147	0.390	Cung phu thê phi Hóa Kị nhập cung quan lộc:
+0.216	0.102	0.156	KHẨM THIÊN BÌ NGHI
+0.747	0.095	0.033	357

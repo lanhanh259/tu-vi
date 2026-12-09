@@ -1,0 +1,34 @@
+0.308	0.919	0.387	Luong".co kha nang bitn thinih thay gilo day nguii khing biet met
+0.308	0.899	0.387	moi, hojc lamn nhimg cong vife lsen quan din phip lujt （nhur ba
+0.308	0.877	0.387	phin phu trach chc vin dE phip luft cis cong ti hay tap doin）； neu
+0.308	0.855	0.387	so them Dia Khong, Dia Kitp co th thinh rha ton giso di giang dgo
+0.308	0.835	0.056	khap noit
+0.349	0.791	0.169	Cung tai bach c6 Liem Trinh：
+0.349	0.771	0.346	Litm Trinh thube im hoa, tp hda khi Lam "ni"； hanh vi cia no
+0.308	0.749	0.387	c6 khuynh hudng rat "thu vio'， nftu khing c difu kitn ben ngoii
+0.308	0.726	0.387	kich thich, no se mang tim trang phin the ghet dol chon chat tin day
+0.308	0.705	0.387	long, vinh vien khong phae thc. Litm Trinh Ih sao diy thi ning, trir
+0.308	0.682	0.387	phi hoi hop voi Kinh Duong Di La, Hoa Tini Linh Tinh, nfu khong
+0.308	0.660	0.387	phan nhieu deu lam cing vitc ve vin CAc t6 hop Litm Trinh o cung
+0.346	0.618	0.349	• Truing hop “Litm Trinh, Thitn Tuing' o cung Ti holc
+0.308	0.596	0.387	Ngo: hay Liem Trinh, Thin Phi d5ng cung, vi hoi hop voi Ti Vi
+0.308	0.572	0.387	Thien Ihu va Va Knuc cong vic cia ho co the ia di lam huong
+0.308	0.554	0.387	hong o co quan cong hay vE vin hoa gibo duc, holc lim nhin vien
+0.308	0.529	0.064	van phong，
+0.346	0.507	0.349	• Tnuong hop Liem Trinh die toe o cung Sinu hofe Than cing
+0.308	0.487	0.387	se hoi hop Tir Vi, Thitn Phi va Va Khic o tam phuong, c6 nhifu co
+0.308	0.463	0.246	hoi Lm vifc trong Lainh vuc thi chinh, sen ee.
+0.344	0.443	0.351	• T6 hop "Litm Trinh, Thit Sir va "Liem Trinh Phs Quin
+0.308	0.421	0.387	vi hoi hop Sit Pha Tham, ngoai trir co khh nling theo vo nghitp holc
+0.308	0.397	0.326	iam vin dong vien, con co the iam nghitp vu chuyen mon
+0.346	0.377	0.349	• T6 hop “Liem Trinh, Tham Lang , vi ch hai sto deu la sao
+0.308	0.355	0.387	chi vE van nghe va dio hoa, nen co thE liam vife trong Linh vuc slng
+0.305	0.333	0.154	thc vin aghe hofe thiet ke.
+0.349	0.290	0.164	Cung tai bach co Thien Phur
+0.346	0.271	0.349	DSi nhau voi de tinh Tir Vi Thien Phi giing nhur "hoing
+0.308	0.247	0.385	hau"， trong cong vifc, khing phai la linh dao trin danh nghia，
+0.308	0.227	0.385	nhurng tren thue chat co the lh ngabi chiu trbch nhitmn true tiep. Neu
+0.308	0.204	0.385	cach cuc cao duong nhitn co khi ning lam gidm dbe hobc ngud）
+0.305	0.185	0.387	phat ngon cia cing ti, xi nghitp Nins nfu cich cuc thip co the chi la
+0.308	0.163	0.385	55 trubng t5 we sinh... Nta gip cic hung tinh Dia Khong, Dia Kifp，
+0.305	0.116	0.023	218

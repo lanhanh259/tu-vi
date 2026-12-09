@@ -1,0 +1,32 @@
+0.349	0.918	0.346	• Nhiet tinh trong cich doi nhin xi thie, lam tang quan he
+0.308	0.896	0.310	giao tE, duyin voi nguoi chung quanh tro nen tot hon
+0.346	0.879	0.110	- Yniem kitim tien.
+0.349	0.833	0.297	（2） Cung thien di phi H6a Quyin nhip cung tai bach：
+0.346	0.811	0.349	• Lim tang them d6 tich cuc Liam vifc va lay thai do nghiem
+0.305	0.788	0.336	nuc de chiu trach nhiem, va xkc dinh ro huing nghe nghitp.
+0.346	0.768	0.159	•Tang thim Iurc hanh ding，
+0.346	0.747	0.200	- Rat chu y bifu hifn Joi noi air dhi
+0.346	0.724	0.126	• Loi ndi slc ben hom.
+0.349	0.680	0.290	（3） Cung thien di phi Hoa Khoa nhip cung tai bach：
+0.346	0.658	0.349	•Thai do Lam vifc hop Ii hon, se y theo che d0 phdp quy mi
+0.305	0.640	0.267	Iam. hanh su clin thin cho nin it pham sai lim.
+0.344	0.616	0.336	• Se an phin voi nghe nghitp sln c6, holc quay vE nghe co.
+0.349	0.572	0.274	（4） Cung thiin di phi Hoa Ki nhip cung thi bach：
+0.349	0.552	0.346	• Khong co chm gidc an toin vE tifn bec, lim nay sinh y niem
+0.308	0.532	0.131	kieih tifn rit manh me.
+0.346	0.508	0.349	•Co khd ning dinh vho chuyin thi phi, hofc nhay vao mdl
+0.308	0.488	0.269	truing Iim vifc dfy thi phi ric r6i de kitim tifn.
+0.346	0.465	0.349	•Cich doi nhin xi the bitn thinh ka thuc dung, thien ning
+0.308	0.443	0.069	chu y Ion k.
+0.349	0.399	0.346	Cung thitn di vi cung mfnh la tryc chinh trong menh bin, la
+0.308	0.379	0.387	nhin s5 thic diy menh tao -dich dong'， l cim gihc phin doin cia
+0.308	0.357	0.387	menh tao doi voi tien d5, cing la hi vong va khit vong vE tuong lai
+0.308	0.335	0.087	cua menh tao.
+0.349	0.313	0.346	Duong nhien, cung thien di cing nhu cic cung chirc khic, no
+0.308	0.291	0.387	cing c cing ning phai sinh. Lic cung thien di co chc hung sit nhu
+0.308	0.269	0.387	Kinh Duong, Di La, Hba Tinh, Linh Tinh, khing chi vE vin xuat
+0.308	0.249	0.262	ngoai xiu, ma co cic him nghia khic nhu sau.
+0.349	0.227	0.346	-Nhan :6 "dich dong' bi pha hoai anh huring deh phiim chat
+0.308	0.204	0.387	binh thuing cia lurc din ding （hung sit tinh se pha hogi tinh hoin
+0.308	0.184	0.126	chinh cia chinh tinh）.
+0.497	0.120	0.200	TRING Cuin Tiis DatisO-rrnoA PHAs

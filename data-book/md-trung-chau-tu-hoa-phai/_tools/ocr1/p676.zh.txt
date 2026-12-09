@@ -1,0 +1,37 @@
+0.216	0.920	0.572	menh & cung Ti, thi co Nhat, Nguyet i cung vi lac ham; cho nen, Tir
+0.216	0.895	0.572	Vi tuy c6 "hinh phu" co ban c6 dinh, nhung o cung vi khac nhau se
+0.216	0.875	0.572	lam ting hoic giam Jurc tie dong vi khi thE cia Tir Vi so vdi "hinh
+0.216	0.853	0.112	phi" co ban.
+0.275	0.830	0.513	Lai lay Tir Vi toa cung Ti lam vi dw nguoi co cuc ngi hanh
+0.216	0.810	0.572	khac nhau （thiy nhi cuc, moc tam cuc, kim tir cuc, th6.ngi.cuc, hoa
+0.216	0.787	0.569	Iuc cuc）， cuing se khitn Tir Vi thay doi luc tac dong, va cing se anh
+0.216	0.763	0.572	huing dEin Iurc tao tdc cia Tir Vi, cho nin vin trinh va cinh ngo gip
+0.216	0.742	0.502	phai trong cubc dbi cua nhimg ngubi nay cing se khic nhau.
+0.275	0.720	0.513	Ciing lay Tir Vi toa thi cung Ti lam vi du, 6 hop "Ti Vi
+0.216	0.698	0.572	Kinh Duong" va l6 hop "Tir Vi, Loe TOn"， se co bifu hien hodin toin
+0.216	0.677	0.572	khdc nhau. Vi vay lic Juin dodn ch tinh, khong the chi lay "hinh
+0.216	0.655	0.569	pha" cia Tir Vi d cung Ti de dinh nghia. NEu thue ou ciu.thl, nhat
+0.216	0.632	0.569	dinh phai dung hop voi "hinh ghi" cia Kinh Duong hode LGe TOn，
+0.216	0.612	0.572	di co luan giai khic nhau, do lh Tir Vi bi phs hoai hay Tie Vi duoc
+0.216	0.587	0.245	Iam tang them do vimg ving.
+0.275	0.535	0.509	Dsiu S6 c6 14 chinh tinh, mo thie toa thi trong cung blt kE la
+0.216	0.512	0.569	don tnh hay song tinh, cing deu d trong tinh trang 6n dinh tuyet
+0.216	0.490	0.569	d5i. Tie la du co them chc sao ntur Kinh Dirong, Ba Lay Hoa Tinh，
+0.216	0.468	0.569	Linh Tinh, hole Vin Xuomg, Van Khsic, Th Phu. Hou Bat, thil moil
+0.212	0.445	0.572	quan he gida chc sao caing o trong tinh trang "tang bing"， chi cin
+0.212	0.423	0.572	ngooi luc khong xam nhap, thi vin co tha mo cing nhise yen 6n vo
+0.212	0.402	0.572	sy. Nhung vi thoi gian dhp dditrbi qua, mfinh bin chuyen dong, tc
+0.216	0.380	0.569	hda Inim sinh］ cia thifn bin, tf hba ［doi van］ caa dja Ban, vi tir hoa
+0.212	0.358	0.572	［luru nienl cia nhin bain &e si nhap vio, khitn.cho ckc siao d trong
+0.216	0.335	0.569	cung roi vio trang thsi "mat thing, bing”. NEu trong cung c hung
+0.216	0.315	0.569	tinh ket tap, ldc xay ra trang thai "mat thang bing"， se kich thich
+0.212	0.292	0.572	hung tinh phat tic hung tinh, pha hoai tinh trang Sn dinh cia cat
+0.216	0.268	0.569	tinh. Day la nguyen nhan tao thanh menh vin. Cing giong nhu hang
+0.216	0.248	0.569	xom cia ban co moe ten dai luru manh, chi cain ban khang giy sur vGi
+0.216	0.225	0.569	hin ta, thi hai ben vin co the s6ng yen on v8 su, dit trong ling o sur
+0.212	0.205	0.572	bit an, nhung trong cuie song khong bi anh hubng gi, nhug co mor
+0.212	0.182	0.569	ngay nio di do bat cin, v6 tinh khieu khich han ta, han c6 the ding
+0.216	0.158	0.487	bao lurc voi ban, khitn cho cuie sing cia ban bi anh huing.
+0.275	0.137	0.509	Ti hoa trong Bic phai Tir Vi Dau S rat quan trong. Cia thiet
+0.216	0.102	0.149	KHAM THISN BIGHL
+0.743	0.095	0.033	677

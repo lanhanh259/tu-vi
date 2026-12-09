@@ -1,0 +1,36 @@
+0.308	0.919	0.377	khong t, nhumg luong bing khing cao, kitim titn cing khong nhitu.
+0.346	0.899	0.346	• Cung ditn trach: O him dia: t6 tien hay cha me dE lai tai san
+0.305	0.874	0.387	si bi pha soch. Bin thin menih tao Iin diu mua tiu bat ding sin
+0.305	0.854	0.323	cing de phai bin di, mua In ther hai moi co the ghitr duroc.
+0.346	0.832	0.349	• Cung phic dic: cufe did nhifu phiin nso, khong thanh
+0.305	0.810	0.226	rhin, bon ba vat va, nan tai tring tring.
+0.346	0.788	0.349	• Cung phu mnbur phin dsu, phin mgt df bi seo, va khong
+0.305	0.766	0.210	than voi chua me, duyfn phin kd bec.
+0.346	0.726	0.346	Trude khi phin tich dkc tinh va 16 hop cia mot sao, chc ban
+0.303	0.702	0.390	ren tim hifu nguyin li co bin v phuong difn thuet kE bG cuc Ip sao
+0.305	0.680	0.387	nguyen thay cia Tir Vi Dlu S5, sau d6 mol hoc thude dbc tinh va t6
+0.305	0.658	0.387	hop cia sao. Tirc Ih phai biet cln nguyin （hole "the） cia sao truabe，
+0.305	0.636	0.387	sau do mnoi bin ve"dung' cia saos niu khong mai mai se dimg lai o
+0.305	0.616	0.387	trinh do thuoc long nhu vet, kh6 mh dot phs dE burde vao canh gioi
+0.305	0.596	0.159	thhm sau cia Ti Vi DSu S5
+0.346	0.572	0.346	Bat luin theo c6 thur hay pha vin cia nguii xua, ro ring tat
+0.305	0.554	0.387	ch deu dinh gih khong cao vE Fhs Quin Ngoli truing hop toa thi）
+0.305	0.529	0.387	cung tir ni d Ngo la c6 15 hop sao tbt dep, cin dupc cat tinh den hoil
+0.308	0.508	0.385	chifu, chc truing hop khke dfu khing dugc tst Nhumg ngubi Phal
+0.308	0.487	0.387	Quan toa cung mfnh, cang khing cin phbi lo, v tinh khai sang vi
+0.308	0.463	0.390	naing Iuc Janih dao cia ho dfu kho xem thuing, cho nin chi cin trong
+0.310	0.441	0.385	hanh han hiu thien, biet cich liy sb truing bi so doin, khfo vin
+0.310	0.419	0.385	dung uu difm va tranh khuyEt diem, thi Phs Quln clng khing dein
+0.308	0.399	0.387	ndi ve hoin toin nhu Ioi phe binh trong Ti Vi Dfu Sf toim thu. Bibi vi
+0.310	0.375	0.385	tinh difu vin khong ing cht hung, mi phai xen menh tao c6 tn
+0.310	0.354	0.367	minh biet vin de kheo Io phit huy so truing hay khong ma thoi
+0.351	0.332	0.344	Xin nhbc Lai, theo M huin Diu S5 cia Khim Thien mion, cung
+0.310	0.311	0.385	sao va hba turong Ia nhat thE, do do bat kE la don tinh hofc t5 hop sao）
+0.310	0.286	0.385	VEnguyin tic vin dung Ih khing dups chi cln cir don thudin vho di
+0.310	0.264	0.385	tinh cia sao hosc hinh thli caiu to thinh cich cuc ma truc titp dua ral
+0.310	0.242	0.382	loi dodn cufs doi cia minh tao lh unu hay lit, sfk hay xiia. Vi cic sac
+0.310	0.221	0.385	va cich cuc deu chura ing cht hung nihumg oi tung at co vit. phai doi
+0.310	0.199	0.387	den hanih han hju thien hinh thinh cung chirc hodn vi va phi cung
+0.310	0.177	0.385	hda tupng mbi co the cin ci tinh trang toin the cia "cung, sao va hoa
+0.310	0.157	0.338	tuong" dE tong hop huin doin, nhur vay moi khong thien Ifch.
+0.310	0.113	0.077	THOENCO LUAN

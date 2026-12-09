@@ -1,0 +1,62 @@
+0.150	0.934	0.692	đày là một kết câu hoàn mĩ, khóng tí ti vết, hai chủ tinh tự thành cách
+0.148	0.914	0.078	cục tốt.
+0.224	0.895	0.620	Có ai biết vấn đẽ lại ở chỗ "hai chủ tinh đồng cung"! Dùng
+0.146	0.871	0.698	câu "một núi không thế có hai cop" để hình dung thì dưỡng như hơi
+0.146	0.850	0.698	quá đáng, nhưng tính chất mâu thuẫn giữa Từ Vi và Thiên Phú lại có
+0.146	0.828	0.515	thể ảnh hưởng đến cảnh ngô của cá một đời người.
+0.220	0.806	0.625	Tư Vi sở trường vẽ sáng tạo, nhưng Thiên Phú lại có khuynh
+0.144	0.786	0.700	hướng bảo thủ. Từ Vi có thể phát triến sự nghiệp mới, nhưng Thiên
+0.144	0.764	0.701	Phù thi chi giỏi vẽ thủ thành, đây là những tính cách mâu thuẫn của
+0.144	0.743	0.700	hai sao. Thêm vào đó, tài lãnh đạo của Từ Vi có khuynh hướng vẽ uy
+0.142	0.722	0.704	tin, còn Thiên Phú thì chỉ khư khư giữ kiểu mẫu củ để điều hòa. Vi
+0.142	0.700	0.702	vậy, vẽ phương diện tài năng lãnh đạo cũng bị hai tính chất này gáy
+0.142	0.677	0.703	cản trở, quấy rõi nhau, không thể tạo uy tin, mà cũng không thể điều
+0.142	0.655	0.238	hòa người dưới quyễn.
+0.218	0.634	0.626	Cổ nhân đánh giá cách cục này quá cao, do đương thời là xã
+0.140	0.612	0.706	hội quan liêu, có chút danh vọng địa vị, đối với chính sự có thể vò
+0.142	0.590	0.704	vịt, làm cho qua, còn sợ mất chức. Còn xã hội ngày nay thì chú trọng
+0.142	0.568	0.705	trình độ và tài năng sáng tạo thực tế, do đó cách cục "Tử Vi, Thiên
+0.142	0.547	0.706	Phù" đồng cung" chi có thể đảm nhiệm vai trò chủ quản một bộ
+0.142	0.525	0.193	phận nhỏ mà thôi.
+0.152	0.485	0.097	BIỆN TRẠCH
+0.287	0.485	0.018	TI
+0.326	0.485	0.086	SỰ NGHIỆP
+0.446	0.485	0.037	NGO
+0.503	0.485	0.080	GIAO HỮU
+0.626	0.487	0.035	MÜI
+0.676	0.486	0.078	THIÊN DI
+0.791	0.485	0.045	THÂN
+0.152	0.472	0.085	Cor Male ble
+0.329	0.473	0.105	Lien Triah binh
+0.501	0.472	0.129	Thila Loong wong
+0.680	0.475	0.088	Thít Sát miếu
+0.329	0.460	0.125	Thiêe Turinag vpng
+0.152	0.419	0.082	PHÚC ĐỨC
+0.265	0.419	0.039	THIN
+0.678	0.419	0.076	TẠT ÁCH
+0.801	0.418	0.035	DÀU
+0.152	0.406	0.109	Tham Lang au
+0.680	0.406	0.107	Thiên Đồng hinh
+0.326	0.371	0.333	"Từ Phù đồng cung" không phải là cực
+0.152	0.352	0.072	PHỤ MÁU
+0.269	0.352	0.037	MÃO
+0.680	0.352	0.078	TÀI BẠCH
+0.791	0.352	0.047	TUAT
+0.152	0.341	0.084	Thấi Àn Aon
+0.678	0.341	0.097	Ve Khác miễu
+0.152	0.286	0.049	мЕжн
+0.267	0.287	0.041	DẦN
+0.335	0.286	0.070	HUYNH DE
+0.448	0.287	0.039	SƯU
+0.501	0.286	0.074	PHU THẺ
+0.639	0.286	0.029	TI
+0.675	0.286	0.058	TỬ NỮ
+0.799	0.284	0.039	HƠI
+0.152	0.276	0.072	Te Vi muo
+0.335	0.275	0.076	Tlde Co hau
+0.505	0.275	0.099	Mad Quda mude
+0.684	0.275	0.103	Thai Dương hôm
+0.150	0.264	0.103	Thata Phi mela
+0.456	0.217	0.070	H.77
+0.472	0.136	0.376	TRUNG CHÂU TỪ VI BẦU BÔ - TAM HỢP PHẢI
+0.136	0.127	0.043	414

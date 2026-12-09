@@ -1,0 +1,35 @@
+0.212	0.922	0.576	con "1" khac chinh la y cia cau "quai nhat di tuong tam'" （treo mot
+0.212	0.898	0.580	de tuong ba） trong Dich truyen. Vay. 48 loai ti hba tuong la gi？
+0.212	0.875	0.576	Chinh Ia cau "phan thanh nhom 4 de tugng cho bon mia" trong Dich
+0.212	0.853	0.520	iruyen. Tic 12 cung. cung nao cang phi nhap ti hoa （12x4-48）.
+0.271	0.832	0.517	Ti hon phap tao thinh cuc difn cung nio cang co the pli hba，
+0.212	0.808	0.580	cho ring 48 hoa tuong khong du ding vin dung ch 12 cung de phi
+0.208	0.788	0.584	cung gino dich （12x12-144）. Gino dich 144 tuong vin khing di gii
+0.212	0.767	0.580	thich menh vin, Iai nhan cho 4 （tir hba） thanh 576 tuomg. Nhur vay van
+0.212	0.745	0.535	chura di, thuan tifn ding ca tam ban tring difp, tir hba tring difp.
+0.271	0.722	0.520	Tom Iai, neu muon mang Ti Hoa phap cia Diiu S6 de vin
+0.212	0.702	0.576	dung, thi chinh Ia lay sii dai dien "s0" ma van dung 49. Tic Ia, liy
+0.212	0.678	0.576	“1" lhm the， "1" voi "g" la doi dai nhau, roi them vho chch giai thich
+0.212	0.657	0.572	48 loai y tuong, day chinh la cuong ytu cia chiem phip"the, dung".
+0.279	0.603	0.506	Nin ting cta Phi Tinh tst hce bf nghi la vin dung hfu thien bat
+0.219	0.583	0.561	just, csru cung phi tinh pd Ha DO vh sf Lae Thur de dien hoa thinh ha
+0.212	0.558	0.535	Ihdng Ii lun cin Phsi Tinh phai. Phep lubn ve s6 cia cung nhu sau：
+0.271	0.538	0.517	Cho ki dieu cia Dliu S6 la d Ha Lac li s6, Lky "g" lh cung
+0.212	0.515	0.576	menh, mubi hai cung phar b6 nhu sau: cung menh "］"， cung huynh
+0.216	0.492	0.572	ae"2"， cung phu the "g"， cung ti na "4"， cung tai bach "5"， cung ft
+0.212	0.470	0.584	ach "6"， cung thien di "g"， cung giao hiru “8"， cung quan I0e “g".
+0.212	0.450	0.528	cung ditn trach ~10"， cung phic dic "11"， cung phu mau"12".
+0.271	0.425	0.513	56 "1” va "6" Ia s6 the thubc thiy va sl dung thudc hoa.
+0.216	0.405	0.569	Nguoi co menh caing phai co nhuc the, vi vay s5i"6" lh cung tat ich，
+0.216	0.382	0.569	cho nen ngudi vh menh la mbi quan he "1" va "6"， tdic lh "nhait luc
+0.212	0.360	0.104	cong tong"
+0.279	0.338	0.502	S6 "2" vi "z" ha si the thuoc hoa va s5 dung thudc tha. S5-21
+0.219	0.318	0.565	i anh em, Ii dbng sw. ban be; s6 -z" hh thien di. li hoan cainh o bin
+0.212	0.292	0.580	ngoai, la quan he gita ngvoi voi nguoi o ngoai xi hoi. Nguoi Trung
+0.216	0.270	0.569	Hoa thuing noi "ra ngoai nho ban be"， chinh la noi mai quan he nay，
+0.216	0.250	0.260	day tirc la "nhi that dong dao".
+0.271	0.227	0.520	S6 "3" vi "8" la s6 the thuoc moe va s6 dung thugc moc. s6
+0.219	0.205	0.561	"3" la vo chong. s6 "g" la ban be. Ban be va ve chiong phai xem
+0.223	0.185	0.558	hung, chinh la li le ding s6 "3" va "8". Ket giao tnurbc, kit hon saul
+0.216	0.158	0.576	cho nen mu6n xem hon nhan phai xem cung n6 bic （con goi la cung
+0.216	0.137	0.141	gino hiru） truoc.

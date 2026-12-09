@@ -1,0 +1,33 @@
+0.349	0.919	0.126	Cung menh la Tir Vi：
+0.305	0.854	0.390	Vi thi menh troi sinh co phong thai uy nghitm cia "thi lanh”， bat
+0.305	0.833	0.390	kE trong thuc w co phai vay hay khing, nhumg ve khi the thi ding la
+0.308	0.811	0.387	co chuyen nay. Cic sao kE trin lh thufe thiy, vin kha nhu nhuroc.
+0.305	0.791	0.387	khi bi Tir Vi trimg mdt, se mat tinh thiin mi nbi ning aip iing, loan xa.
+0.305	0.769	0.390	Trong s5 d6, Thin Ding gip Ti Vi, thi cing g6ng nhu con mi sip
+0.310	0.746	0.379	ha: Thien Tuong holc Cu Mdn ghp Tir Vi thi cing gidng nhur nhir
+0.310	0.727	0.377	rien ma gip chip chu quin; Thii Am c6 tinh chit diu dang nhu mi eh
+0.305	0.704	0.390	cing thim, gidng nhu vo gip ching, ngoan ngoin nghe lot; vi TirVi
+0.305	0.685	0.226	Ia thube th6, troi sinh dihn dE khke thiy.
+0.349	0.640	0.144	Cung menh la Thiin Ce
+0.346	0.620	0.349	Mic du Thien Co lh mot sao thude loal thin kinh chat va
+0.305	0.598	0.390	khing co chi kiti, thitlu ning huc hinh aing nhumng ho co sire chju
+0.308	0.577	0.387	Aung rit manh vh gibi bay muru kE, lly nhu khke arong. Do do gip
+0.308	0.554	0.387	nhimg nguoi phitn phdkc nhu Tir Vi, Thitn Phi, Thifn Luong thufe
+0.305	0.530	0.390	th6, trude m.jt ho phai giuong co tring dsu hing khdng Lam gi khbc
+0.308	0.510	0.387	duoc. Tir Vi gip Thien Co cing giding nha vua gip ai phi, cam tim
+0.305	0.485	0.390	tinh nguytn bi thao ting cn Thutn Fhid sip Thutn Co thi gidng nhu
+0.305	0.465	0.387	ngubi me gip dira con hu, chi co the nghe Iol no chi phai; Thien
+0.305	0.443	0.387	Luong nghiem minh cong chinb, co thki do nghikm tdic, difm tinh
+0.310	0.421	0.382	sip Thien Co, thi cing giing nihu anh chang mot sich gip ke ndil
+0.310	0.401	0.382	Ji, thuong bi gio tro ds dinh, bi bin ding roi mi vin tro giip tien
+0.305	0.377	0.282	bac, ai bao ngubi iy Lam quin tit, vi yeu ma bi hiza
+0.349	0.333	0.159	Cung menh ia Than Duong
+0.349	0.311	0.344	Thai Duong thufe hoa, lh sao phit tin anh sang ngin dim，
+0.308	0.291	0.385	ctru khGn pho nguy: doi v6i ngubi yfu ho c6 thhi ds on hoa tir ai, vui
+0.308	0.268	0.385	we giup do, nhumng doi voi nguor manh （nhat hh ngubi co thai do
+0.305	0.247	0.387	ngang ngupc）， thi ho se co thai di cing rin, di ngubi do manh din
+0.308	0.227	0.385	dhiu, de coi ai so ai. Vi du nhu That Sit nai titng tan nhin, Vi Khic
+0.305	0.204	0.387	noi ting khang khang mft muc. gip Thai Duong thay diu phai cuil
+0.308	0.182	0.385	diu xumng lim be toi. Nhumg lic siing vo nhau, truing hop trudc la
+0.308	0.160	0.385	diu khi, truing hop sau la noil li truing hop tnuds hodn toin bi nudt
+0.495	0.120	0.197	TRING CHUTEVI DAU SO-TE ROA PHAI

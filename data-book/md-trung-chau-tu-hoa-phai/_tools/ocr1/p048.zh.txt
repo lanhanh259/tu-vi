@@ -1,0 +1,29 @@
+0.271	0.918	0.517	Hba luc cuc o cung Thin va cung Ti la Phic dang hoa Luc cuc，
+0.216	0.897	0.294	can cung menh Ja CiAp Thin,ArTi.
+0.271	0.875	0.242	Y tuong cia Phic ding hoa：
+0.216	0.785	0.572	khi lon, bung da rong rai, co tinh thin trach nlhifm, nhung ua bitu
+0.212	0.765	0.576	hien bain than, thuing c6 thai do thai qua hojc bat cap, khong hop
+0.212	0.742	0.059	cach.
+0.264	0.718	0.520	•NEt la ngubi sinh vao ban dem: ca tinh khd vin nhi, thich
+0.242	0.697	0.517	• tinh, khong ua bifiu hien bin thin, nhung lic cain thift thi c
+0.242	0.675	0.420	s. bitu hien on hoa, co bung da hay lo cho ngubi kh
+0.286	0.628	0.175	#） Thien thurgng hoa：
+0.286	0.608	0.487	Iba luc cuc d cung Ngo va cung Mii la Thien thuong hba lu
+0.216	0.585	0.569	cuc, can cung menh la MAu Ngo, Ki Mui. Hoa Juc cuc thude can Mju
+0.219	0.565	0.565	Ngo Ih chi mjt trol, con hoa luc cuc thude can Mil Ki la chi mat
+0.215	0.526	0.328	tine ytwong cin Thuen thuromng hew：
+0.271	0.497	0.342	•Quang minh 1&i lac, bic si, cong chinh.
+0.271	0.473	0.517	•Ngvii thi menh cung Ngo: co.j nifm bhc ai, cong chinh o
+0.271	0.405	0.513	• Ngubi thi menh o cung Mil: am nhu, hien hoa, co ling yeu
+0.216	0.383	0.572	thuong kieu bi dong, nhung thieu nhiet tinh, tam trang hay trii sut
+0.216	0.360	0.115	that thuong.
+0.271	0.317	0.141	（5） Son ha hoa：
+0.271	0.293	0.517	Hoa luc cuc o cung Than va cung Diu la Son ha hoa Juc cuc.
+0.219	0.272	0.323	can cung minh la Binh Than, Dinh Dau.
+0.271	0.250	0.208	Ytuong cia Son ha hon：
+0.271	0.227	0.517	•DE gip thoi van xfu. gibng nhur vin ding vien bong r6 c6 tu
+0.216	0.203	0.372	the rat dep. nhung lai kho xong t6i lim ban.
+0.271	0.183	0.520	• La nguoi co bie ngoai cimg nhung bin trong thuig cim
+0.215	0.162	0.142	thay trong rong.
+0.271	0.138	0.520	- NEu ho biet tien thoai hop thoi co, va kich thich thuc luc cia
+0.216	0.095	0.160	KHAN TIIEN SI NGHE

@@ -1,0 +1,15 @@
+0.305	0.921	0.387	biết, cung có chính tinh tọa thú là "dương", còn cung vô chính diệu!
+0.308	0.901	0.385	là "âm". Bỏi vì cung đương tính có thể quan sát ý tượng cơ bản của
+0.308	0.879	0.385	chính tinh để biết bán lãnh của nó, nhưng cung vô chính diệu là cổ
+0.308	0.857	0.315	tính ấn, rất khó biết nội hàm thật sự của nó, nên là "âm".
+0.315	0.805	0.049	(X TR4C»
+0.664	0.811	0.026	THEN
+0.379	0.742	0.021	THêN
+0.664	0.742	0.026	DAU
+0.377	0.677	0.023	MÃO
+0.662	0.677	0.028	TUAT
+0.379	0.618	0.026	DẦN
+0.315	0.594	0.033	Меты
+0.485	0.237	0.031	H. 20
+0.308	0.113	0.021	270
+0.495	0.120	0.197	TRUNG CHÂU TỪ VỊ ĐẢU SỐ - TỨ HÓA PHẢI

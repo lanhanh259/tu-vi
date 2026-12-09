@@ -1,0 +1,36 @@
+0.131	0.935	0.723	hanh hiep truong nghia, gap chuyen bat binh thi lap tirc ra tay; cho
+0.131	0.915	0.721	nen tuy tinh tinh cimg rin nhumg cing duoc nguai ta ing he va yeu
+0.131	0.892	0.723	men. Hon nira can phai co mot nghe tiy than, sau do co the luru lac
+0.131	0.870	0.134	tha phuong
+0.209	0.848	0.647	Neu gip Loc Ton va Hoa Loc, Hba Quyen, Hoa Khoa hoi
+0.131	0.823	0.723	chieu, lai co Ta Phu, Ftiru Bat, Thien Khai, Thien Viet, thi tuy hifu
+0.131	0.802	0.725	dong, troi nai, bat on, nhung cing chi ve su nghisp co thanh tich, co
+0.131	0.780	0.725	the roi xa que huong de phat trien. Neu d noi sinh ra, tinh chat hoi
+0.131	0.757	0.725	hot, hieu dong se bien thanh khong chuyen mot nghe nao, su nghifp
+0.131	0.735	0.721	va chirc vi luon thay doi, hoac hoan canh cong tac cing hay thay d6i.
+0.209	0.711	0.647	Pha Quan an menh o hai cung nay, neu gap Van Xuong, Vin
+0.133	0.690	0.725	Khic, la van si ngheo nan, that chi; neu gip sat tinh tring tring hoi
+0.131	0.667	0.727	chieu, thi mot doi co doc phieu bat. Cip Hoa Ki, Kinh Duong, Da La
+0.131	0.644	0.727	tu hoi d cung menh, thi chi vE tan tat, nhumg tinh hietu chien hung
+0.131	0.623	0.253	dir van khong thay doi.
+0.209	0.600	0.649	Ni menh de truy lac phong train, nhat la khi menh d cung
+0.131	0.576	0.727	Than thi cang nghiem, phain nhieu con co quan he hon nhan khong
+0.131	0.555	0.128	chinh thirc.
+0.205	0.510	0.294	•"Pha Quan, Liem Trinb”
+0.209	0.485	0.649	Pha Quan va Liem Trinh dong do d hai cung Mao hokc Dau，
+0.131	0.463	0.497	xin tham khao & muc "Liem Trinh, Pha Quan".
+0.205	0.417	0.499	- Pha Quan dfc tga d hai cung Thin hoac Tuat
+0.209	0.395	0.643	Pha Quan doc toa d hai cung Thin hoac Tuat, doi cung la "Tir
+0.131	0.373	0.719	Vi, Thien Tuong". Pha Quan mot mit bi kem che' d "Thien La, Dia
+0.131	0.350	0.719	Vong"， mot mat lai bi Ti Vi kem chE, them vao do ban than Pha
+0.131	0.329	0.721	Quan co ban chat "tuong & ngoai mit tran, khong thu menh vua"， se
+0.131	0.305	0.717	cang phan khang su kEm che cia Tir Vi, cho nen ket cau tinh he nay
+0.129	0.283	0.324	co nhieu tinh cach mau thuan.
+0.207	0.260	0.643	"Mau thuan" d day co tha bifu hien cu the o nhieu phurong
+0.131	0.237	0.721	dien. Chi lon ma tai so la mot; li tuong cao ma khong co hanh dong
+0.131	0.214	0.719	thuc te la hai; thich dau co mao hifm ma tinh quyet doan khong di
+0.129	0.192	0.721	la ba; lic co Vin Xurong, Van Khic hpi chieu, ua thich van nghe ma
+0.129	0.171	0.721	nghE nghifp va chirc vi chang lien quan gi voi van nghe la boin, co
+0.131	0.148	0.719	mot nghe sd truing nhumng lai khong bieu hien, dan lic can bieu hien
+0.131	0.104	0.234	KHAM THIEN GIAM Bl CAP
+0.805	0.099	0.043	245

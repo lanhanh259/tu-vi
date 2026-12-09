@@ -1,0 +1,38 @@
+0.136	0.936	0.478	nhing thiet bi phong trom cuap, nghe bao an.
+0.211	0.914	0.645	Pham Tu Vi Hoa Khoa o cung su nghiep, rat thich hop phat
+0.133	0.891	0.723	trien trong chinh gioi, neu khong cing nen lam nhimng nghe nghiep
+0.133	0.869	0.281	co tinh phuc vu cong cong.
+0.207	0.847	0.649	Tu Vi thu cung su nghiep khong sg hur sat hinh. Nhumg neu co
+0.133	0.825	0.723	Dia Khong, Dia Kiep, Dai Hao dong de hoac hoi chieu, thi phain
+0.131	0.802	0.725	nhieu se xay ra nhimg tro ngai moi trong liic phat trien, chi nen theo
+0.131	0.779	0.725	duoi su nghiep mang tinh turong tuong sang tao nhu nganh cong
+0.131	0.757	0.725	nghiep, khong thich hop lam viec trong chinh gidi hay kinh doanh
+0.131	0.734	0.725	buon ban. Lam mot nha cong nghiep mang oc turong turong ra thuc
+0.131	0.712	0.503	hanh, bien thanh san pham moi la li tuong nhat.
+0.205	0.690	0.653	"Ti Vi. Pha Quan dong do, chi nen theo nganh cong nghiep，
+0.129	0.667	0.729	thuong nghifp, khong thich hop lam vifc tiong chinh gidi. Cuoc doi
+0.129	0.644	0.729	sur nghiep trong thanh cong co that bai, khong duge toan mi cho lam.
+0.129	0.623	0.727	Neu Pha Quan Hoa Loc, sur nghifp tuy co the thanh turu nhumg van
+0.129	0.599	0.729	khong nhu li turong. Neu co Loc Ton dong do, thi thuong chuoc da
+0.129	0.576	0.725	ki gay ra canh tranh. Neu Ti Vi Hoa Khoa thi danh Iom hon lpi. Neu
+0.129	0.554	0.727	co Van Xuong. Van Khic hoi hap thi nen theo duoi su nghiep van
+0.129	0.531	0.167	hda nghe thuat.
+0.203	0.509	0.653	"Tir Vi, Thien Phi" cung d cung su nghifp, can phai gap cac
+0.129	0.486	0.727	sao phu ta va cat hoa, dugc"bach quan trieu cung"mdi co the thanh
+0.129	0.464	0.725	tyru sy nghiep Ion lao. Neu khong co sao cat "triau cing"， thi chi la
+0.129	0.440	0.719	mot nguoi lam cong viec chi quan thong thuong. Neu co LGc Ton
+0.129	0.418	0.725	Hoa Loc dong do hoac hoi chieu, thi thich hoy !am chi quan bo mon
+0.129	0.395	0.725	vE tai chinh kinh te. Neu co "Loc Ma giao tri" d doi cuig nir menh
+0.129	0.371	0.727	nen giup chong phat trieh thurong vw, nam menh thi chi ve nho vo
+0.127	0.349	0.727	ma co tien cua, hoic kinh doanh cho su nghiep cua nhac gia, neu
+0.129	0.326	0.544	khong phai vay thi nen kinh doanh xuat nhip khau.
+0.203	0.303	0.653	"'Tir Vi, Tham Lang" dong do. gip Hoa LAc, Hoa QuyEn, Hoa
+0.129	0.281	0.727	Khoa, Thien Khoi, Thien Viet, Ta Phu, Hiru Eat, Van Xuong, Van Khiic，
+0.129	0.259	0.727	durgc "bach quan trieu cing"， at la nhan vat lon trong chinh gidi, gioi
+0.129	0.236	0.727	giao te'va sd mruong vE nghe thuat, neu co sat tinh dong thoi hbihop, th
+0.129	0.214	0.727	nen theo nganh kinh doanh bu6n ban, nganh cong nghisp, cing se de
+0.131	0.192	0.727	phat trieh. Nhumg 8ip Dia Khong, Dia Kiep, Dai Hao ddng d6, thi chi
+0.131	0.169	0.725	thich hop vti nganh cong nghifp, neu au co at se that bai, co dieu su
+0.129	0.147	0.493	nghiep phat trien van se xay ra song gib, trac tro.
+0.131	0.098	0.037	348
+0.470	0.102	0.386	TRUNG CHAU TO VI DAUI SO- TAM HOP PHAI

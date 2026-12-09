@@ -1,0 +1,41 @@
+0.203	0.936	0.170	-Nguyen vin：
+0.210	0.917	0.302	右妈同会煞查畫，有福难車，
+0.207	0.895	0.551	Hinu Bet atorng hlti sll Irieng mrieoeg htru plhae nen hsa
+0.205	0.868	0.152	-Dich nghis：
+0.207	0.844	0.649	Hiru Bat hei ep aht tiokh oring ting co phiex me Kito g
+0.205	0.821	0.125	• Chu giki：
+0.207	0.802	0.517	Rat ki Hba Tinh, Di La. Dia Khong Din Ktp.
+0.275	0.754	0.039	DT
+0.326	0.757	0.087	GLAO FUU
+0.450	0.759	0.055	M NOK
+0.653	0.759	0.055	K N9C®
+0.717	0.757	0.045	TA1A
+0.328	0.744	0.139	Tes Ce mfe （i
+0.522	0.748	0.084	Tmad
+0.131	0.738	0.057	Le Tha
+0.133	0.725	0.068	ThadeTap
+0.131	0.699	0.057	KApSe
+0.133	0.687	0.066	Tta Dus
+0.517	0.680	0.175	膠盟
+0.326	0.639	0.053	Be Te
+0.425	0.641	0.070	Dide Khed
+0.324	0.626	0.043	$4-63
+0.522	0.627	0.043	$1）
+0.131	0.591	0.180	例LN TRACH B THAN
+0.324	0.589	0.382	Derong Rtnl, sinll pit Thba, ngty 14. itng •
+0.719	0.589	0.072	TA NC
+0.131	0.576	0.181	Th Deveg mr（K.Aees）
+0.329	0.573	0.127	mn Mtu Thdn
+0.131	0.564	0.037	De U
+0.324	0.555	0.094	Kim di a
+0.324	0.539	0.195	Menh chd: Litmn Trint
+0.326	0.520	0.201	Thdn col: Thita Laong
+0.129	0.460	0.039	34-43
+0.127	0.448	0.047	Deteg
+0.248	0.426	0.060	A MAO
+0.168	0.247	0.138	正止。
+0.669	0.251	0.039	GT
+0.524	0.225	0.060	Loeg Te
+0.318	0.191	0.076	Te Kite
+0.224	0.156	0.031	822
+0.472	0.078	0.078	H. 229

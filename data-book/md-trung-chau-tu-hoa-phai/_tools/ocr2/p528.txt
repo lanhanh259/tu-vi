@@ -1,0 +1,37 @@
+0.308	0.919	0.387	muỗn hưởng thự: nữ mệnh nên nhập cung phúc đức, vì chủ vẽ phúc
+0.308	0.899	0.313	hậu, phúc đức là nên tăng đễ nữ mệnh được hạnh phúc.
+0.349	0.877	0.346	Đại vận hoặc lưu niên gặp Từ Vì, lại gặp thêm Thất Sát, Phá
+0.308	0.854	0.387	Quân, Tham Lang là trong cái được có cái mất, phòng tai họa tiêu
+0.308	0.833	0.387	nhân, hoặc có hiện tượng không yên ổn trong việc thăng tiễn quan
+0.308	0.811	0.210	chức, đầu hiệu có biến động thay đổi.
+0.349	0.791	0.346	Can cung phí hóa khiến Từ Vi Hóa Lộc ở cung mệnh hoặc
+0.308	0.769	0.387	cung thiên đi, có công năng giải nguy và tai hại bit ngò, là ý tượng:
+0.308	0.747	0.387	ra ngoài gặp nạn có quý nhân tương trọ, gặp hung hóa cát, biến hung
+0.305	0.727	0.126	hiểm thành bình yên.
+0.349	0.704	0.346	Can cung phí hóa khiến Từ Vi Hóa Lộc ở cung phúc đức.
+0.308	0.684	0.387	cung điển trạch hoặc cung tật ách, là có công dụng giải cứu co thể bị
+0.308	0.662	0.387	bệnh đau, gặp lúc mắc bệnh thì mau khỏi, lúc bình thường thì co thể
+0.305	0.640	0.192	khỏe mạnh, tinh lực vượng thịnh.
+0.349	0.618	0.346	Từ Vi Hóa Quyên nhập cung mệnh, cung quan lộc, hay cung
+0.308	0.596	0.387	tài bạch là cát, nhất là nhập cung mệnh, cung quan lộc càng tốt, là ý
+0.305	0.574	0.267	tượng: có quý nhân năng đã, thăng tiến nhanh.
+0.349	0.551	0.349	Từ Vi Hóa Quyên nhập cung tật ách, là ý tượng; co thể không
+0.308	0.529	0.387	khóe, trường vị (hệ tiêu hóa) nhiêu bệnh. Tử Vì là chủ quan lộc, nhập|
+0.305	0.507	0.390	cung tật ách, là ý tượng: sự nghiệp sip nhiêu trở ngai, sáng lập co
+0.305	0.485	0.144	nghiệp khó khăn, vô lực.
+0.349	0.461	0.346	Từ Vi Hóa Khoa ở cung nô bộc, là người quả văn nhược, giao
+0.308	0.441	0.254	du bạn bè phần nhiều cũng là loại "thư sinh".
+0.349	0.418	0.346	Từ Vi Hóa Khoa nhập cung phu thể, là ý tượng: hôn nhân
+0.308	0.397	0.310	không hòa hợp hạnh phúc, dễ có tình nhân ở bên ngoài.
+0.346	0.374	0.349	Từ Vi Hóa Khoa nhập cung phúc đức, là người tu dưỡng tốt.
+0.308	0.354	0.077	có lòng nhân.
+0.349	0.330	0.346	Tượng ở người: hoàng đề, đàn ông, người có thế, người cao,
+0.308	0.308	0.118	tráng kiện, thủ lãnh.
+0.349	0.286	0.346	Tượng ở sự việc: sự nghiệp có quy mô lớn, sự nghiệp thuộc
+0.308	0.268	0.064	loại tinh tế.
+0.349	0.242	0.346	Tượng ở vật: đồ cao cấp, phẩm vật tinh xáo, đồng hỗ, máy vi
+0.305	0.221	0.313	tính, đó có, trân châu, vật phẩm dùng để thường thức.
+0.349	0.199	0.341	Tượng ở đất: núi cao, nhà cao tăng, đất gò, cơ cấu chính phủ.
+0.349	0.178	0.241	Tượng ở bệnh tật: não bộ, ti vị hệ tiêu hóa.
+0.349	0.160	0.108	Màu sắc: màu tim.
+0.497	0.116	0.197	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÒA PHẢI

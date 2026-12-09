@@ -1,0 +1,38 @@
+0.136	0.936	0.462	sirc khoe co van de, de dau dau, dau choang.
+0.209	0.913	0.645	Cung menh cia dai han hoac luru nien co Thai Duong & cung
+0.138	0.890	0.717	Ng0. gap cat tinh thi hoan le thenh thang, ket hon sinh con trai: Bip
+0.136	0.870	0.721	sat tinh thi nhieu vat va, cing de mac benh dau dau, dau choang：
+0.135	0.845	0.313	gip Hoa Ki, co tat benh o mat.
+0.205	0.801	0.291	•"Thai Duong, Thai Am"
+0.207	0.780	0.647	"Thai Duong. Thai Am" dong do d hai cung Siru hoac Mui.
+0.133	0.757	0.721	Thai Duong lac ham & cung Siru, Thai Am lac ham & cung Mui; hai
+0.133	0.734	0.721	cung deu co chinh dieu bi lac ham. Cho nen, tuy co nhan co cach cuc
+0.133	0.710	0.272	"Nhat Nguyet tinh minh”
+0.394	0.711	0.460	'thuc ra khong phai noi tinh huong "Thai
+0.133	0.689	0.721	Duong, Thai Am" dong cung d Siru hay Mii, ma la noi Thai Duong
+0.133	0.667	0.363	a Mao hoi hop vdi Thai Am & Hoi.
+0.207	0.645	0.648	Lic"Thai Duong, Thai Am" dong do, tinh chat co ban nhat la
+0.131	0.620	0.479	co bitu hien lic am lic duong, rat mau thuan，
+0.207	0.597	0.649	Noi cu the hon, doi voi nguoi thi thai do lic nong lic lanh，
+0.133	0.575	0.721	doi voi sur nghiep thi lic tieu curc lic tich cuc, dbi voi tin tai thi lic
+0.131	0.552	0.304	rong rai lic keo kiet, bin xin.
+0.205	0.529	0.649	So sanh hai cung, cung Stru do Thai Duong mat sing, hao
+0.133	0.508	0.721	quang cua Thai Am khong chieu sang Thai Duong dugc; nhumng d
+0.133	0.485	0.721	cung Mui, Thai Am mat sang lai co the nhd Thai Duong chieu umng.
+0.133	0.462	0.721	Vi vay. thong thuomg cung Siru khong bang cung Miui. Nguoi an
+0.133	0.440	0.721	menh & cung Siru de co nhimg hanh vi mang sac thai rat trbi noi; con
+0.133	0.416	0.723	khi an menh o cung Mui, ve co ban la co tinh tinh phong khoang.
+0.133	0.394	0.721	Nhung lic co sat tinh hoi chieu thi an menh & hai cung deu la keo
+0.133	0.371	0.721	kiet, bin xin. Gia du nhu Thai Duong Hba Ki, co tha lic be thieu
+0.133	0.349	0.725	duyen phan voi cha me, ban than thi nhieu phen hi via hoic benh tat
+0.131	0.327	0.725	trien min. Neu Thai Am Hoa Ki thi hay lo nghi, ddi nguoi cing gian
+0.133	0.307	0.051	kh6.
+0.205	0.281	0.649	Thai Duong Hoa Loc, Hoa QuyEn, hoac Hda Khoa d cung
+0.133	0.259	0.721	Siru, co the tang sirc manh cia Thai Duong, dugc Thai Am nhip
+0.133	0.236	0.721	mieu lam quan binh, nha d6 tinh tinh cdi mo hon khi khong dugc
+0.133	0.214	0.721	hoa dieu, canh ngo cuoc doi cing thuan Joi hon, theo nhimg nganh
+0.133	0.190	0.721	nghe co tinh phuc vu hoac giao duc cd tha thanh turu. Ua nhat la co
+0.135	0.168	0.719	Van Xurong, Vin Khic & hai cung Ti va Dau den hoi, khong nhimg
+0.135	0.145	0.719	co the ting dia vi xa hoi, d6ng thoi con tang nang Iuc lanh dao. Day
+0.136	0.100	0.035	180
+0.466	0.101	0.388	TRUNG CHAUTU VI DAU SO- TAM HOP PHAI

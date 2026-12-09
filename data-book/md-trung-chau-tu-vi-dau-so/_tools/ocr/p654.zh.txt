@@ -1,0 +1,39 @@
+0.218	0.937	0.620	Loai tinh hubng co sirc manh nhat la "'sao doi dong cung”
+0.144	0.915	0.698	Nhur trong hinh 263, d cung Siru， "Thai Am, Thai Duong" cing thi
+0.142	0.892	0.702	mot cung, ket cau tinh he kieu nay cd sirc manh tuyet doi khong the
+0.142	0.871	0.134	xem thuong.
+0.218	0.850	0.626	Ke deh, loai tinh huong co strc manh kha ning la “sao doi
+0.142	0.829	0.129	chieu nhau"
+0.263	0.827	0.582	，nhu trong hinh 263, d hai cung Thin va Tuait, Thai Am
+0.142	0.805	0.702	va Thai Duong chieu nhau, su phat huy sirc manh cua ching cing
+0.142	0.783	0.242	khong the xem thuong.
+0.218	0.762	0.620	Tiep den nira la tinh huong hoi hop "Song phi ho diep thirc"
+0.144	0.741	0.700	hirc 'sao doi" chia ra d hai ben "hop cung" cia ban cung. Nhu trong
+0.142	0.718	0.702	hinh 263, lay cung Ngo lam ban cung. di nghich cach 3 cung den
+0.142	0.696	0.700	cung Dan gip Thin Khoc; di thuan cach 3 cung deh cung Tuat Bip
+0.142	0.674	0.702	Thien Hu, la cap "'sao doi" Thien Khdic, Thien Hu lay tu cach "Song
+0.142	0.653	0.700	phi ha diep" hoi hop vai cung Ngo, doi vdi cung Nge, sirc anh
+0.142	0.631	0.702	hudng cing ning. Nhumg doi voi hai cung Dan va Tuat ma noi, su
+0.142	0.609	0.702	hoi hgp cia Thien Khoic va Thien Hu so vti cung Nge thi khong c6
+0.142	0.588	0.702	gi quan trong, bdi vi ching khong thuoc loai hpi hop "Song phi h6
+0.142	0.565	0.113	diep thirc"
+0.218	0.544	0.540	Cuai cing, la hoi hop "Thien ta thirc" （kieu doi lech）.
+0.218	0.520	0.626	Nhu trong hinh 263, lay cung Ti lam ban cung, turong hoi voi
+0.142	0.499	0.700	Van Khic d cung Than va Van Xuong d doi cung （cung Ngo）， nhumg
+0.142	0.477	0.700	doi voi cung Ti ma noi, hai cung vi Than va Ngo cd vi tri doi nhau
+0.142	0.456	0.700	khong chuan, do do hinh thirc xuat hien "sao doi" kieu nay co sirc
+0.142	0.433	0.158	manh hoi kem.
+0.215	0.412	0.627	Tom lai, sirc manh cia cac tinh huong xuat hien "sao dbi"
+0.141	0.389	0.313	theo thir tu giam dan nhur sau：
+0.215	0.368	0.625	Ding cung: doi nhau; tam hop hoi chieu; met & tam hgp
+0.142	0.345	0.700	cung, mot d doi cung hbi chieu; cac sao turong hbi 0 tam hop cung
+0.142	0.325	0.563	（nhur Thien Kh6c va Thien Hu d hai cung Dain va Tuat）.
+0.218	0.303	0.622	Nhu da noi, nguyen tac vira thuat dugc ngudi xua xem la bi
+0.142	0.280	0.698	truyEn. Cho nen dua theo cac sach ca dE hoc Dau Sd, thuong thuong
+0.142	0.259	0.698	se biet durgc su hoi hop mot s6' sao co tac dung rat manh, nhumg co
+0.142	0.236	0.698	lic lai thay su hoi hop cia chiing khong hien thi tac dung manh nhu
+0.141	0.216	0.697	vay. Day la vi khong biet cac hinh thirc hoi hop vira ke tren de tnh
+0.142	0.193	0.361	toan sirc manh hon kem cia ching.
+0.215	0.173	0.623	Theo loi ke cia Vurong Dinh Chi， "Ta cung an sao"： "Tinh
+0.142	0.128	0.226	KHAM THIEN GIAM BI CAP
+0.793	0.126	0.037	659

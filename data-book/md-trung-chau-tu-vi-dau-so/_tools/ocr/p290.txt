@@ -1,0 +1,37 @@
+0.207	0.932	0.645	"Thiên Đồng, Thái Âm" trong tình hình thông thường, chủ vẽ
+0.133	0.908	0.719	nguồn tiền tài được mất bất định, khó tích tụ. Nhưng nếu gặp các sao
+0.133	0.886	0.717	cát thì vẫn dư giả, chủ về dựa vào tri thức và kĩ năng chuyên môn
+0.136	0.865	0.591	mà trở nên giàu có, nhất là theo ngành y dược, pháp luật.
+0.211	0.844	0.641	Hai sao Thiên Đồng, Thiên Lương hội Thái Âm, Thiên Co,
+0.136	0.820	0.715	nếu lại gặp các sao cát, vẫn chủ về một đời y lộc sung túc; gặp Kinh
+0.136	0.797	0.717	Dương, Thiên Hinh, thì có tranh chấp, nhưng theo ngành y dược,
+0.136	0.775	0.715	pháp luật hoặc công tác xã hội thì có thể miễn; gặp sát tinh, cũng chủ
+0.136	0.754	0.715	về mưu sinh bằng nghề chuyên môn; không có sát tinh, có thể làm
+0.136	0.730	0.115	công chức.
+0.211	0.687	0.158	(6) Liêm Trinh
+0.214	0.664	0.639	Liêm Trinh nhập miếu ở cung tài bạch, chủ về kiếm tiền trong
+0.135	0.641	0.121	cạnh tranh.
+0.214	0.618	0.641	Nếu nhập cung hãm, thì chủ về có tiền bạc trong gian nan,
+0.136	0.596	0.392	tiền đến rồi tiền đi, tụ tán bất thường.
+0.214	0.574	0.641	Liêm Trinh Hóa Kị, chủ về vì tiền bạc mà gây ra phiên phức,
+0.135	0.552	0.715	hoặc vì gặp rắc rối, khó xử về tình cảm mà phá tài. Liêm Trinh Hóa
+0.136	0.529	0.717	Kị gặp đủ các sao sát, hình, kị, chủ về vì tiền bạc mà gây nên nạn tai.
+0.138	0.507	0.715	Liêm Trinh Hóa Kị gặp Địa Không, Địa Kiếp, Đại Hao, thì nên đê
+0.136	0.484	0.193	phòng trộm cướp.
+0.214	0.462	0.639	Kết cấu xấu nhất là Liêm Trinh gặp đủ các sao như Hóa Kị,
+0.138	0.440	0.713	Kinh Dương, Đà La, Địa Không, Địa Kiếp, chủ về vì phạm pháp mà
+0.136	0.416	0.082	phá tài.
+0.211	0.396	0.639	"Liêm Trinh, Thiên Tướng" được Từ Vi, Thiên Phủ, Vũ Khúc
+0.136	0.374	0.715	hội chiếu, rất thích hợp kinh doanh buôn bán; gặp thêm cát tinh thì
+0.135	0.351	0.719	chủ về dư giả; gặp Kinh Dương hoặc Hoa Tinh đồng cung, thì có thể
+0.136	0.329	0.604	thành cự phú; nhưng nếu gặp thêm sát tinh, thì có phá tài.
+0.214	0.307	0.639	Hai sao "Liêm Trinh, Thất Sát" đồng cung ở Sửu hoặc Mùi,
+0.135	0.285	0.719	trường hợp ở cung Mùi thì có thể thành đại phú, ở cung Sưu là kế
+0.137	0.262	0.713	đó; nhưng đều chủ về kiếm tiền trong cạnh tranh. Nếu gặp thêm các
+0.136	0.239	0.310	sao sát, kị thì chủ về bần hàn.
+0.209	0.218	0.639	"Liêm Trinh, Phá Quân" ưa thấy Vũ Khúc, Tham Lang ở
+0.135	0.195	0.713	cung mệnh hội hợp với Hóa Tinh và Linh Tinh của bản cung, chủ về
+0.135	0.172	0.711	có thể hoạnh phát, nhưng e là sau khi phát sẽ hoạnh phá. Nếu gặp
+0.135	0.151	0.713	các sao cát Lộc Tổn, Hóa Lộc, cũng chủ về kiếm tiền trong vất vả,
+0.138	0.107	0.230	KHÂM THIÊN GIẢM BÍ CÁP
+0.797	0.104	0.043	293

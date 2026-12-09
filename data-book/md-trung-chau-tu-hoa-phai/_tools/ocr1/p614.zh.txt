@@ -1,0 +1,30 @@
+0.212	0.920	0.580	（Dfeu can chi y la, lic xem xet Hoa Ki cing can phai xem kem Hoa
+0.212	0.898	0.442	Loc, vi HGa Kiva H6a Loc la qua va nhan cia nhau.）
+0.271	0.877	0.520	NEu nhan （Loc） cia Ki （qua） von chi ve khong thuan loi.
+0.216	0.853	0.576	thurong ton, tro ngai, bitn h6a, viy truy tim tong tich theo huing cia
+0.212	0.830	0.580	sao Hoa Ki co the biet duoc se xiy ra su tinh nguy hoi gi. Day cing la
+0.212	0.808	0.580	mot thi phap vin dung phi tinh tu hoa de quan sat hanh han khi vin
+0.212	0.787	0.301	Iwru chuyen, ban doc nen tham khao
+0.275	0.743	0.379	Vi du thue te: Sinh namTan Ti （Xem hinh 36）
+0.338	0.698	0.071	TINO BOG
+0.446	0.698	0.115	NOO TIEN DM
+0.610	0.698	0.100	MUNTAT ACHI
+0.647	0.630	0.134	TAI RACH OINI DAL
+0.230	0.605	0.045	a1.we
+0.320	0.562	0.037	MAG
+0.647	0.562	0.041	TINO
+0.747	0.562	0.033	TUAH
+0.320	0.488	0.086	DANNEA！！
+0.502	0.445	0.033	15-24
+0.480	0.422	0.051	H. 36.
+0.275	0.380	0.164	Lusn doin tom tit：
+0.271	0.357	0.520	• Cung menh phi Hoa Ki nhap cung thien di, bieu thi ra ben
+0.212	0.333	0.104	ngoai, ra di.
+0.275	0.311	0.509	- Ket qua cua cau L, Lay nguyen tac cung trung dicp ae xem/
+0.212	0.290	0.576	Iic hanh han vio dai vin Dinh Dau thi: su nghifp trong dai van nay
+0.212	0.268	0.576	se "ra dir". NGi chch khac, trong dai van nay sur nghiep si co bien
+0.215	0.247	0.123	dong thay dai.
+0.275	0.223	0.513	• Lunu nien den cung Siru se tao thinh phin dmg 1, 2 theo kieu
+0.216	0.202	0.572	day chuyin, mi chu 2 la nim su tinh img nghiem, tic nam At Sinu
+0.212	0.180	0.576	（45 tu6i） sur nghitp "ra di"， cing la noi, nam At Siru （45 tuoi） sur
+0.212	0.157	0.375	nghiep hoac cong viec co bien dong thay doi.

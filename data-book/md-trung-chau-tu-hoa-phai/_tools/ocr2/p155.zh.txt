@@ -1,0 +1,36 @@
+0.310	0.919	0.387	Quan toa o cung Tuat, ma cung vi khi s6 cia cung phu the chinh ia
+0.310	0.899	0.387	cung Ti, trong cung c6 "Vi Khic, Thitn Phir. Nim sinh khitin Liem
+0.310	0.879	0.387	Trinh H6a Ki nhat dinh B nim Binh, co the noi Pha Quin va "Va
+0.310	0.855	0.385	Khic, Thien Phu" deu khong bi ti hda cia nam Binh gay anh huong.
+0.310	0.835	0.385	Ban khong the chi can air mndt minh Lifm Trinh H6a Ki mi cho ring
+0.308	0.811	0.390	hon nhan khong cat tuing. Neu khing cht tuing thi do la chuyen ci
+0.310	0.790	0.387	doi, hay chi bat Joi trong msi tinh diu? VE khi s5， "Vi Khic, Thien
+0.310	0.769	0.387	Phi" cho biet menh tao doi voi hon nhin rat la chlip trude va kien
+0.308	0.746	0.390	tri: cin y tuong cia H6a Ki o cung phu the lh tinh yeu giding nhe
+0.310	0.722	0.387	'vuc.slu khong day'， bao nhitu tinh cim d5 vho cing khdng Lp
+0.310	0.702	0.385	diy duoc, hon nira, ngubi c6 Hba Ki o cung phu the rit ghen rubng.
+0.310	0.678	0.385	Nhung iuc giai dodn van the tinh cam cua menh tao, ban se phat giac
+0.308	0.655	0.387	Liem Trinh Hoo Ki o cung vi co can Ia Binh Thin, se khitn Liem
+0.308	0.633	0.390	Trinh Hoa Ki ［ndm sinh/ Lpi tu Hoa Ki du de Godn dinh cufc tinh
+0.308	0.611	0.390	nay khdng tot dep, nhug bat lujn minh tpo co thanh thain hay
+0.308	0.589	0.390	khong, vao n.Sm Binh Tuht （2006）， nhat dinh tinbh cam cia hai ngvoi
+0.308	0.569	0.059	se chung
+0.349	0.547	0.346	Gih thiet Litm Trinh H6e Ki 0 cung Siru （cung phu the）， vay
+0.308	0.524	0.387	Liem Trinh se khong sip vin xfu tv Hoa Ki: tuy nam nly Lem
+0.308	0.503	0.387	Trinh cing se xult hitn Song Ki qully rbil, nhumg tinh cim chua chikc
+0.308	0.481	0.387	se clo chung. difm boc phd khong nhat dinh Ih hon nh.an, boi vi con
+0.305	0.458	0.390	phal xem tinh huding cio Cail vin the nilo ma ludn gidi. Neiu Litm
+0.308	0.436	0.387	Trieh Hoa Ki toa thi cung ThAn, thi lai de doln ra, doi tuong tinhl
+0.305	0.419	0.390	cimm cia menh too se vi c6 tinh nhin khie mi dln din d6 vo, minh
+0.305	0.394	0.159	tgo cing khong c5 g tbi hop
+0.346	0.350	0.349	Lic cung phu the lh 15 hop "Thien Co, Thti Am"， muon
+0.308	0.328	0.387	thinh than ching phai lh chuyin khb. Nguyin nhin thinh sur lh do
+0.305	0.308	0.390	Thai Am tro luc. Con 16 hop "Thitn Co, Cu Min' la ning cao ban
+0.305	0.286	0.390	Iinh chitim Joi thE, dimg cho lh Cur Mbn se lim luy Thien Co, thue ra
+0.305	0.264	0.390	Cur Mon cing tro Iue khitin hin nhin thinh ihp, chi la khong durpc tur
+0.305	0.242	0.195	nhitn giong nhu Thai Am mi thoi
+0.344	0.219	0.351	LGc t6 hop "Thien Co, Thien Luong" toa thi cung phu the, li
+0.303	0.199	0.392	vin de rat dau dau, boi vi Thien Luong se lam cho hon nhan rat khG
+0.305	0.177	0.390	thinh. Hudng h6 16 hop "Thitn Co, Thitn Laong" nhat dinh roi vio
+0.303	0.155	0.392	cung Thin hodc Tuat, la Thien La Dja Ving, se tgo thanh hien tugng
+0.303	0.113	0.079	THIEN CO LESN

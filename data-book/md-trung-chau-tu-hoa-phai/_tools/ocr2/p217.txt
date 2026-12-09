@@ -1,0 +1,37 @@
+0.346	0.921	0.346	- Tố họp "Vũ Khúc, Thiên Phú" có thế sẽ kinh doanh buôn
+0.308	0.899	0.295	bán hoặc làm việc trong ngành tiên tệ hoặc bảo hiểm.
+0.346	0.877	0.346	- Tố hợp "Vũ Khúc, Thiên Tướng" thì thiên vẽ nhân viên
+0.308	0.855	0.385	công vụ hoặc chuyên viên quản lí tải chính; nữ mệnh còn có thể làm
+0.308	0.833	0.026	y tá.
+0.346	0.811	0.346	- Vũ Khúc độc tọa thì thích hợp kinh doanh buôn bán hoặc võ
+0.308	0.790	0.385	nghiệp; nếu gặp Địa Không, Địa Kiếp, còn có thế làm nghề tôn giáo,
+0.308	0.769	0.333	hoặc những công việc có liên quan với tín ngưỡng dân gian.
+0.349	0.726	0.172	Cung tải bạch có Thiên Đồng
+0.349	0.704	0.344	Thông thường người ta cho rằng Thiên Đũng là sao đây tâm
+0.308	0.682	0.385	hỗn trẻ thơ, hón nhiên, thiện lương, nhưng lại hơi mêm yếu. Thực ra
+0.308	0.660	0.382	điều này chi đúng một nửa, Thiên Đồng là loại sao gặp mạnh thì
+0.310	0.640	0.382	mạnh theo, gặp yếu thì yếu theo; nó hội hợp với Thái Ảm hoặc Cụ
+0.308	0.618	0.385	Môn, đương nhiên trông có vẻ hiên lành, nếu gặp Thiên Lương thì sữ
+0.308	0.596	0.385	tăng phần cổ chấp; gặp Kinh Dương thì thành võ cách. Các tố họp
+0.310	0.574	0.182	Thiên Đồng ở cung tài bạch như:
+0.346	0.552	0.346	- Trong tỉnh hình không tính đến Kinh Dương, Đà La, Hỏa
+0.308	0.530	0.385	Tỉnh, Linh Tình; giả sử Thiên Đông độc tọa ở cung Mão hoặc Dậu, vì
+0.308	0.508	0.385	tam phương là Thiên Co, Cự Môn, nên tố hợp này sẽ tương tự như tố
+0.308	0.487	0.385	hợp "Thiên Đông. Cự Môn", thích hợp làm công việc có tính chất
+0.308	0.465	0.385	linh hoạt, nhiều biến động, cân phải vận dụng khấu tài, có khả năng
+0.308	0.443	0.385	là giáo sư hoặc chuyên viên nghiệp vụ, cũng có thể làm người chú trì
+0.308	0.423	0.203	kênh mua sảm trên đài truyên hình.
+0.346	0.401	0.346	- Nếu Thiên Đông độc tọa ở cung Thìn hoặc Tuất; do tam
+0.308	0.379	0.385	phương thấy Thiên Lương. Thiên Ca, cho nên công việc sẽ có tính
+0.308	0.355	0.385	chất tương tự như tố hợp "Thiên Đông, Thiên Lương", làm công việc
+0.308	0.335	0.385	có liên quan luật pháp hoặc y liệu, có khả năng là bác sĩ hay luật sư,
+0.308	0.311	0.331	cũng có thể là nhân viên công vụ trong ngành y tế, tư pháp.
+0.346	0.290	0.346	- Cách cục Thiên Đông ở cung Tị hoặc Hợi, do cung quan lộc
+0.308	0.268	0.387	vô chính diệu, hội hợp với "Thiên Cơ, Cự Môn", có thể làm những
+0.308	0.247	0.385	công việc tự do, không bị gò bó như quảng cáo, sáng tác, tài năng
+0.308	0.224	0.385	viết lách có thể hơn người, hoặc lập trình phân mêm máy tính; nếu
+0.308	0.202	0.385	tứ hóa phối hợp không hợp cách, cũng có thế biến thành người làm
+0.308	0.180	0.318	công ở cửa tiệm, hoặc bán hàng lưu động, bán hàng rong.
+0.346	0.160	0.346	- Còn "Thiên Đông, Thái Âm" vì hội hợp "Thiên Co, Thiên)
+0.308	0.116	0.077	THIÊN CƠ LUẬN
+0.667	0.109	0.023	217|

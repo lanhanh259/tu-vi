@@ -1,0 +1,35 @@
+0.349	0.919	0.141	Hoa Loc d cung phu the|
+0.349	0.897	0.344	Giding nhu ngubi sinh ra vi tinh yeu. Di su nghitp, cong vifc
+0.308	0.875	0.385	gia canh deu & trong cinh mua gi6 vit vi, nhung ting chi cia cudg
+0.308	0.854	0.385	doi ho la tim mot ngubi ban dol xing ding duyc yeu va cing ratl
+0.305	0.832	0.387	yeu ho. Phong cach Lam vifc va thai d6 xir su trong tinh cam hoin
+0.308	0.811	0.387	todn khac nhau, cho nen ho la nguifi da tinh. Chu "anh yeu em" la
+0.308	0.790	0.385	xuit phit tir long chin thinh, ciu ngubi yeu cia ho dip lai "emn yeu
+0.308	0.768	0.387	anh' cang khong ding nighi. Nhung difu ding lo Ling lh doi tinh
+0.305	0.746	0.387	nhin niy, thgm chi lh cip vo ching niy. se co doi tuong khic dE nol
+0.305	0.724	0.126	Iai clu "anh yfu em"！|
+0.349	0.680	0.344	Cung menh vo chinh difu （khong c6 Vin Xuong, Van Khic
+0.308	0.660	0.105	Ta Phu, Hinu Ba0：
+0.349	0.638	0.346	Cha kitih cia bin thin La chiu anh hudng cia holn clnh bein
+0.305	0.616	0.387	ngoil, cho nen co lic rat （n hoa, thuin tinh ding yeu, nhung co Iic
+0.305	0.594	0.387	ngoan cf budng binh khong thE chiu noi, diy la dai bifu diein hinh
+0.308	0.572	0.385	cia truing hop "gin muc thi den, gin din thi sing". Tinh yeu cia
+0.308	0.551	0.385	minh cich ndy thuing thaing co the o trong tinh huding "10i ma
+0.308	0.529	0.382	bam chJt nguoi ay thi ngubi ay se khing them ng6 nging dth t6i）
+0.308	0.507	0.385	con tot khong bamn chit nguot ay thi nguos ay lal om cung Lhy toi.
+0.308	0.485	0.385	Cho nin ciu nol "anh yiu em nhat dinh ih thit, nhung phai tim
+0.305	0.463	0.341	hitftu xem no xust phat tir "u" hay "khing phai toi" md thoil
+0.346	0.421	0.218	Cung menh c6 Vin Xaong Vin Khic
+0.346	0.399	0.346	Minh tpo la ngubi co tur duy IE nhi min cim voi vin nghe.
+0.308	0.377	0.385	diu ding tinh te, tinh cim da doan gi5ng nhur mude chay miy bay. vi
+0.308	0.355	0.385	da tinh hay thay dai, nen nguti kihkc rat kho "ndm gir dupc ho
+0.305	0.335	0.387	hoin toin. Do menh tao la ngubi rit ai ki ma con da tinh, vi vay cam
+0.308	0.313	0.385	xic, tinh cim cang dieu khien hanh vi cia ho, cho nin duoc lift vao
+0.305	0.290	0.387	bang danh sach nguoi "trong ngoii bal nhal.Ciu nol "anh yeu em"
+0.308	0.268	0.385	Ia kemtha con tfp bat con tim" cia ho, vi mong mufin se duryc nghe
+0.305	0.246	0.226	trim ngin cau "em yiu anh' ngot ngiol|
+0.346	0.202	0.213	Tir Vi o thi minh cung Ti hojc Nge
+0.346	0.180	0.346	Day la nguti rat ning tinh hobi nghi va rit thich cim gisc
+0.305	0.158	0.387	huing thu: ho c6 tinh thin canh tranh kjch liet va khong chiu thua ai.
+0.308	0.116	0.077	THIEN CO LESN
+0.667	0.109	0.021	757

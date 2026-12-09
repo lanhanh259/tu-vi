@@ -1,0 +1,31 @@
+0.308	0.914	0.387	Tham Lang ihi mau phu nis mna ho yeu thich se ha nguti dsp quyin
+0.305	0.889	0.362	ri. gioi lam ding. Cing La Lim Trinbh, nihumg khkc nhau rat I6m.
+0.346	0.845	0.246	Cung phu the cia ngudi ay co Tham Lang：
+0.346	0.825	0.349	Bat ke la "Tir Vi, Tham Lang" hay "Litm Trinh, Tham Lang"，
+0.305	0.803	0.390	ngubi cung pinu the co Tham Lang se khong bao gio yiu rhimg
+0.305	0.779	0.390	nguii nhat nhio binh thuing qua Isi trin duing ph6, cing khing
+0.305	0.761	0.390	yiu miu phu na co be ngoli mi lf mi ben trong trSing rong: ngucn
+0.305	0.737	0.387	phu nir ma ho yeu phai co diu 6e thing minh, mieng mom Lanh lot
+0.308	0.717	0.387	rit biet noi chuyin, co chu kith, t0k nhat lh c6 be ngoli thoil thuong
+0.308	0.694	0.387	mot chot. khitihn nsubi iiy hinh dltn. Neu dai tuong cia ban thute
+0.315	0.673	0.372	venh cach niy thi ban dimg bao gio gih thinh thon no hay tran
+0.315	0.652	0.369	iem so shl, bdo dam se that bat, vi miu nguos ho yiu khong ph.
+0.346	0.589	0.318	Cung phu the cia nguot fy c6 Thit Sit holc Phi Quim
+0.346	0.566	0.346	Dang din Ong niy thich chc oo gii thod thuong soan thin lEp
+0.308	0.542	0.385	Ianh y phuc goi cam, thim chi thinh thodng to ra ching d5i nE nep
+0.308	0.522	0.387	c. tinh chch tu nhien cbi mb, sing khodi. Duong nhitn phai lh chc co
+0.308	0.500	0.385	gli tre, neiu ban di hot Iom thi holn toin khong dip img yeu cfu，
+0.305	0.478	0.095	cang kho thinbh.
+0.346	0.434	0.308	Cung phu the cia nguoi ay co Tir Vi holc Thien Phi：
+0.346	0.414	0.346	Tuy tinh chit cia Tir Vi va Thitn Phi khic nhau rat nhifu，
+0.308	0.389	0.385	nhumg difm chung thuc ra cing khing it C6 lE ho thifu hay khao
+0.305	0.369	0.390	khit tinh miu ti, ho mong "mit nira kis' la ngubi mnh me, anh
+0.308	0.345	0.385	mat sic ben, co the cho ho ling boo dung wi su Sim ap. Neu cung phu
+0.308	0.322	0.385	the cia ho la Tir Vi, ban nin noi it mjt chit nhumg phai co khfiu khi
+0.308	0.298	0.385	iur rhien, khong go bo, y Phuc piai gon ging ma chon loc va thoai
+0.308	0.278	0.385	msi. Neu trong cung phu the La Thien Fhi, co the ban phai hot lat
+0.308	0.254	0.387	nhai mot chat. in mic doun trang, ngot ngho, hoi tho va limn mot
+0.308	0.234	0.274	chit, thi co the chitin durpe trbi tim cia ngubi Ey.
+0.349	0.190	0.249	Cung phu the cia ngubi ay c6 Thien Ding：
+0.346	0.167	0.346	VE co bin， "mjt nira kis' gidng nhur con gai be bong cia ho.
+0.308	0.146	0.385	NEs doi tuong cia ban cung phu the oo Thien Ding, tt nhat la c6i ra

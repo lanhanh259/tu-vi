@@ -1,0 +1,72 @@
+0.230	0.920	0.390	7.11.2. Hoa Loe ［nam sinhj］ a cung A, cung A lai cr hoa.
+0.755	0.922	0.030	637
+0.230	0.903	0.416	7.11.3. Hoa Quytn ［nam sinh］ ocung A, cung A lgi og hoa...
+0.755	0.903	0.030	639
+0.219	0.887	0.476	7.12. PHUONG PHAP LUAN GIAI PHI CUNG HOA TUONG..-
+0.230	0.868	0.201	2.12.1. Nguyen tic phi phec，
+0.230	0.853	0.201	7.12.2. Nguyen iac the dung.
+0.755	0.835	0.030	653
+0.219	0.802	0.104	CHUONG 8：
+0.219	0.785	0.498	NGUYEN TAC GIAI MA MENH BAN BAU SO CUA BAC PHAL..
+0.740	0.783	0.045	-- 660
+0.736	0.767	0.052	-661
+0.230	0.748	0.320	o.. ci ct tung goc o o cach nn 0
+0.751	0.748	0.033	661
+0.230	0.733	0.249	8.1.2. Phin tich mos cach toan difn.，
+0.755	0.733	0.030	665
+0.230	0.717	0.346	8.1.3. Lhy tinh quan binh lam tieu chudn danh gis.，
+0.751	0.715	0.033	668
+0.230	0.698	0.197	8.1.4. Dinh vi cung !uc than，
+0.755	0.698	0.030	669
+0.230	0.680	0.346	8.1.5. Mot so van de khac can cha y Jie lufn dodin.
+0.751	0.682	0.033	671
+0.219	0.665	0.472	8.2. CACY NGHIA CAN CHO YLOC GIAIMA MENH BAN..
+0.747	0.663	0.037	：676
+0.230	0.647	0.201	8.2.1. Y nghin cia tinh difu.
+0.751	0.648	0.033	676
+0.230	0.627	0.335	8.2.2. Lugn ve S nghin caa cung vi va cung chic
+0.751	0.628	0.033	679
+0.230	0.612	0.353	$.2.3.Ckc vidu ve phuong phip gili ma mfeh bin.
+0.751	0.612	0.033	685
+0.219	0.593	0.097	CHUONG9：
+0.219	0.578	0.435	NGUYEN TAC LUAN BOAN VAN HAN COA TU HOA PHAI
+0.755	0.577	0.030	12
+0.219	0.560	0.201	9.1. MENH VA VAN.-.-..
+0.743	0.560	0.041	：693
+0.219	0.548	0.353	S2:TAM BAN TTENDIA NIN
+0.747	0.540	0.037	-700
+0.230	0.527	0.283	9.2.1. Nguyen tie tai tam thien dia mban..
+0.755	0.525	0.030	700
+0.230	0.507	0.398	9.2.2, Moi lien he cua te hon srong tam ban thien dja nhian，
+0.755	0.508	0.026	704
+0.219	0.490	0.401	9.3, PHUONG PHAP LUAN DOAN DAI VAN.0）
+0.751	0.490	0.030	711
+0.230	0.473	0.227	9.3.1. Van dung sa hoa ［dai vin），
+0.230	0.453	0.409	9.3.2. Truong hop Loo vd Ki ldor vanl phut xuit ta tha cung
+0.751	0.455	0.030	713
+0.230	0.440	0.372	9.3.3. Vai tro cin cung chidc trong lugn doan dai vin...
+0.751	0.438	0.030	719
+0.227	0.420	0.323	9.3.4. Vi du ve phuong phidp gisi dodn doi van.
+0.230	0.405	0.197	9.3.5. Nguydn thc the dung..，
+0.219	0.387	0.372	2.4. PHUONG PHAP LUAN DOAN LUU NIEN..
+0.230	0.368	0.327	9.4.1. Moi tuong quan gioa dai van va luru nien，
+0.230	0.353	0.342	9.4.2. Tic dong coa tir hoa 1dai van］ va （lou nitn）.
+0.227	0.333	0.283	9.4.3.Tim Iuu nien ing nehiemn sy kien：
+0.219	0.318	0.383	9.5 PHUONG PHAP LUAN BOAN LUU NGUYET.
+0.230	0.300	0.372	9.5.l. Van dung Phu Ouin trong lufn dotn luu nguyft.
+0.751	0.302	0.030	741
+0.227	0.282	0.253	9.52. Quy Nguycn phi tinh phap tac.
+0.751	0.285	0.030	746
+0.219	0.267	0.108	CHUONG 10：
+0.216	0.250	0.502	VAN DUNG PHI! CUNG HOA TUONG TRONG LUAN DOAN...-.
+0.216	0.233	0.353	10.1. LUAN DOAN HON NHAN TINH CAM...
+0.230	0.213	0.305	10.1.1. Phi cung hoa tuong cia cung phu the，
+0.747	0.215	0.033	750
+0.230	0.195	0.290	10.1 2. Phi cung hoa tuong cua cung tu ne
+0.751	0.198	0.030	761
+0.230	0.180	0.238	10.1.3. Lufn dodn saic tinh nam na
+0.747	0.182	0.033	，763
+0.219	0.163	0.390	10.2. LUAN BOAN SV NGHIEP VA SAN NGHIEP..
+0.230	0.145	0.331	10.2.1. Phi cung hoa sugng cas cung dien trach...
+0.747	0.147	0.033	773
+0.230	0.128	0.375	10.2.2. Lufn dodn tinh hinh bien ding trong su nghiep..

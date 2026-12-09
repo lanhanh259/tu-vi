@@ -1,0 +1,26 @@
+0.216	0.920	0.572	voi trurong boi; sirc khoe khong dugc tot, the chat kem, co the nhieu
+0.212	0.898	0.576	nan tai, de bi ngoai thuong: thi cir c6 thanh tich tot, de bo nghi
+0.212	0.875	0.260	nghiep chinh, lam nghie khac.
+0.268	0.832	0.264	（3） Cung menh phi H6a Khoam：
+0.275	0.787	0.223	Cung menh ty Hoa Khoa：
+0.275	0.763	0.509	Co tri tue, thong minh, hien hoa, khong tinh toin.so do; cir
+0.219	0.742	0.569	shi c phong do, noi nang rha nhin, lich su, nghiem trang, phian
+0.212	0.655	0.509	giflu sd dodn）. （Xin xem them muc lien quan trong chuong 6）
+0.271	0.610	0.420	Cung menh phi H6a Khoa nhap cung huymh de：
+0.271	0.590	0.517	Anh chi em thong minh, co thi: it anh em, menh too la quy
+0.216	0.568	0.569	nhan cia anh em, hay gitip do anh cm; di lam cong.li khong Ion，
+0.216	0.543	0.569	nhumg phdt trin tot, thu nhop binh on, chi tfu. gia dinl.co kE hooch，
+0.216	0.522	0.572	cin doi thu chi: quan tam anh chi em, anh em hoa thuan, glao du ban
+0.216	0.498	0.182	be co hoc, hitin hoa.
+0.275	0.455	0.394	Cung menh phi H6a Khoa nhap cung phu the：
+0.271	0.433	0.513	Nguoi phoi ngiu thong minh, co danh tng: la nguci duy
+0.212	0.412	0.576	mi. yiu cai dep, thich thoi trang: oe lo lieu cham sdc ngudi phoi
+0.216	0.390	0.572	nghu, vo chiong hoa hop, kinh nhau rhur khaich: d& co dio hoa tinh
+0.216	0.367	0.572	nhan d ben ngoii, nhurg nguroi phdi ngiu se phat hien rit nhanh; su
+0.212	0.343	0.576	nghifp, cong vifc phat trien binh thuan. khong c adng gio Ion, da
+0.216	0.322	0.223	durgc quj nhan tuong tro.
+0.275	0.278	0.379	Cung menh phi Hoa Khoa nhip cung tir nir
+0.271	0.257	0.517	Con chi khong nhieu, xinh dep d& thuong, hien hoa le dp va
+0.216	0.233	0.572	co tai nang: menh tgo day con rat din chi, se giao Iuru thong cam，
+0.212	0.145	0.320	dep hoic tuain ti; tieu xai co kE hoach.
+0.216	0.100	0.156	KHAM THIEN BI NGHI

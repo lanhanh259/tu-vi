@@ -1,0 +1,43 @@
+0.214	0.935	0.168	-Nguyen van：
+0.218	0.921	0.423	天相陷地，實康武破羊陀漆，巧艺安身.
+0.218	0.891	0.634	Thien Turimng him dia,Tham Liem Vi Pha Duong De:a uw
+0.138	0.862	0.086	an thin.
+0.216	0.844	0.152	- Dich nghia：
+0.218	0.820	0.634	Thien Tuing ham dia. Bap Tham Lane, Lem Trh Hi ba
+0.138	0.796	0.719	Pha Quin, Kinh Durong Da La, chi vE nho tay nghe kheo s e
+0.137	0.770	0.240	than. （Xem hinh 203）
+0.218	0.747	0.125	- Chi giai：
+0.219	0.725	0.561	Day la noi Thien Tuong o hai cung Mao hoae Diu.
+0.141	0.676	0.087	TAI BACH
+0.333	0.680	0.062	TU NO
+0.485	0.681	0.041	NGO
+0.540	0.683	0.076	FHTUTHf
+0.688	0.681	0.033	ML1
+0.142	0.664	0.107	Tita Fei bih
+0.538	0.669	0.146	Ve bkh （Ldc）
+0.142	0.650	0.045	DuL
+0.540	0.642	0.086	Kiah Deoeg
+0.142	0.602	0.078	TATACH
+0.283	0.603	0.226	TiiN Nguti sinh nam Ki
+0.415	0.552	0.240	Chi vh ngtl gibi yta thn
+0.142	0.530	0.078	THIEN DI
+0.279	0.530	0.049	MiO
+0.733	0.530	0.062	PA,M4E
+0.142	0.456	0.086	GEAO HIU
+0.285	0.456	0.150	DAN SUNGHIEP
+0.489	0.455	0.041	st
+0.542	0.455	0.109	DIEN TRACH
+0.702	0.454	0.101	T PECNE
+0.731	0.441	0.070	Tevm
+0.495	0.373	0.082	H.203
+0.213	0.331	0.177	-Nguyan van：
+0.220	0.305	0.312	天相昌曲，逢冲破主作偏房.
+0.220	0.281	0.620	Thien Teimg Xurong Khic, phing xung pha chi lac Bhatn pen
+0.216	0.259	0.156	- Dich nghia：
+0.217	0.234	0.640	Thien Turdng Van Xurong. Van Khic. gap xung phx de
+0.133	0.212	0.178	lam nhi phong.
+0.216	0.187	0.125	-Chigiai：
+0.218	0.163	0.637	Day la noi vE nir minh, Van Xurong Van Khuc khdag w
+0.135	0.137	0.717	Hoa Ki neu Hoa Ki la pha chch; cing khong nen gAp Hiw Tike Le
+0.133	0.117	0.170	Tinh xung hai.
+0.134	0.072	0.255	KHAM THIEN GIM M CAP

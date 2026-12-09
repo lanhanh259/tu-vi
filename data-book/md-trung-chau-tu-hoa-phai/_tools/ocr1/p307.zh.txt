@@ -1,0 +1,34 @@
+0.212	0.918	0.580	hop cia ban manh thi thuong cap khong trong dung, cing khong de
+0.271	0.875	0.520	Cung vi huynh de cia cung quan l6c la ngubi ding hanh，
+0.223	0.852	0.558	ung vi tir nir cia cung quan Ioc la thuoe cap. Tuan Hoin Ki o cung
+0.223	0.832	0.558	iluc than, khong co ham y"mdc no"， ma thuie vi caim gisc so sinl
+0.212	0.810	0.576	cia hai bin, lic mot ben xay ra tinh trang mat thang bang thi phan li，
+0.212	0.785	0.398	thay dbi rat nhanh. Dai vin, luru nien cing viy.
+0.275	0.742	0.186	5.4.6. Phin Cung Ki
+0.275	0.695	0.513	Lic hanh han dai vin din cung tam hop cia bin menh, mal
+0.212	0.677	0.576	cung menh cia dai van phi H6a Kinhap cung phu the, cung thien di，
+0.212	0.653	0.580	hay cung phic dire cia nguyen cuc, va xung cung quan l0c, cung
+0.212	0.632	0.576	menh, hay cung tai bach cia nguyen cuc, Hoa Ki nay duoc goi la
+0.212	0.610	0.576	"Phan Cung KF”. Lic no bay trb Jal, nefu khong cin than hoke tiep
+0.212	0.588	0.576	nhin khong t6t, si ton thuong ban than. Ldc hinh han gip phai tinh
+0.212	0.565	0.580	hudng niy. phai phong thi, gitr gin clin than; nftu khong, ra strc cing
+0.212	0.545	0.576	Ion thi lue din hai （phin chin） cang manh. Thong thubng, mot khi bi
+0.212	0.520	0.576	ton hai, phai duong stre ba ndm tro len moi co the hoi phuc nguyen
+0.212	0.498	0.576	khi. Vi du dai vin din cung tai bach cta nguyen cuc （cung A）. phi
+0.212	0.475	0.576	xult H6a Kinhap cung phu the cia nguyen cuc （cung B）， Hoa Kinay
+0.212	0.452	0.576	xung cung quan Ioc cla nguyin cuc （cung C）. nhu vfy liic luru nien
+0.212	0.432	0.576	dtn cung B se xiy ra tinh hinh khong thuan lot, con ldic lunu nien din
+0.212	0.408	0.320	cung C, thi can phai cyc ki thgn trong.
+0.275	0.387	0.513	Noi cach khac, ldic ba cung menh, tai bach, quan loc cua dai
+0.212	0.363	0.576	van tring diep voi ba cung menh, tai bach, quan loc cta nguyen cuc.
+0.212	0.342	0.576	hinh thanh tinh hubing tam phuong cia dai vin tring diep voi tam
+0.212	0.318	0.576	phuong cia nguyin cuc, ma menh, tal, quan cia dai vin phi H6o Ki
+0.219	0.298	0.565	‹ung menh, tai. quan cia nguyen cuc, bat kf c cing logi tuong xung
+0.219	0.275	0.561	lay khong, chi can xung mot cung trong tam phuong thi goi la Phar
+0.216	0.253	0.576	Cung Ki. Strc manh cia Phan Cung Ki vo cing to l6m, tuong duong
+0.212	0.230	0.439	voi sirc manh ciia Song Ki, khong durge xem thubng.
+0.271	0.210	0.517	Lic dai vin nhap cung tam hop cia nguyen cuc, cung doi
+0.212	0.187	0.580	van phi H6a Ki nhap doi cung cia cung tam hop cia nguyen cyc va
+0.212	0.165	0.580	xung ban cung, luc sat thuong cia no dbi woi thien bin rat lim, jt co
+0.212	0.143	0.160	t6n that trong dai.
+0.491	0.098	0.297	TRUING CHAU TE VI BAU SO-TEHOA PII

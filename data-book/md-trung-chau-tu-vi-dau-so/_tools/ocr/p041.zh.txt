@@ -1,0 +1,42 @@
+0.211	0.934	0.645	Can chi to hop thanh 60 Hoa Giap. moi t6 hgp lai bien thanh
+0.133	0.912	0.548	ngu hanh khac. ggi la "Nap am ngi hanh"， nhu sau：
+0.211	0.889	0.647	Giap Ti, At Siru la Hai trung kim; Binh Dan, Dinh Mao la Lo
+0.133	0.866	0.725	trung hoa: Mau Thin, Ki Ti la Dai lam moc; Canh Ngo, Tan Mui la Lo
+0.133	0.844	0.552	bang tho; Nham Than, Quy Dau la Kiem phong kim.
+0.211	0.821	0.646	Giap Tuat, At Hoi la Son dau hoa; Binh Ti, Dinh Siru la Gian
+0.133	0.799	0.723	ha thuy: Mau Dan, Ki Mao la Thanh dau tho; Canh Thin, Tan Ti la
+0.135	0.776	0.579	Bach lap kim; Nham Ngo, Quy Mui la Duong lieu moc.
+0.211	0.752	0.648	Giap Than, At Dau la Tuyen trung thuy; Binh Tuat, Dinh Hoi
+0.131	0.730	0.725	la Or thurong tho: Mau Ti, Ki Siru la Phich lich hoa; Canh Dan, Tan
+0.135	0.707	0.643	Mao la Ting ba moc; Nham Thin, Quy Ti la Truong luru thiy.
+0.211	0.684	0.645	Giap Ngo, At Miui la Sa trung kim; Binh Than, Dinh Dau la
+0.133	0.662	0.725	Son ha hoa; Mau Tuat, Ki Hoi la Binh dia moc; Canh Ti, Tan Siru la
+0.133	0.640	0.579	Bich thurgng tho; Nham Dan, Quy Mao la Kim bac kim.
+0.211	0.618	0.645	Giap Thin, At Ti la Phic dang hoa; Binh Ngo, Dinh Mui la
+0.133	0.594	0.721	Thien ha thuy; Mau Than, Ki Dau la Dai trach tho; Canh Tuat, Tan
+0.133	0.570	0.624	Hoi la Thoa xuyeh kim; Nham Ti, Quy Siru la Tang do' moc.
+0.209	0.550	0.649	Giap Dan, At Mio la Dai khe thiy; Binh Thin, Dinh Ti la Sa
+0.131	0.525	0.725	trung tho: Mau Ngo, Ki Mui la Thien thurgng hda: Canh Than, Tan
+0.133	0.502	0.634	Dau la Thach luu moc; Nham Tuat, Quy Hoi la Dai hai thiy.
+0.209	0.461	0.248	1.7.3. Menh ban co ban
+0.287	0.422	0.018	TI
+0.450	0.422	0.045	NGO
+0.632	0.423	0.035	MUI
+0.799	0.424	0.049	THAN
+0.265	0.360	0.039	THIN
+0.324	0.356	0.064	Ten ho：
+0.809	0.361	0.037	DAU
+0.322	0.341	0.220	Gib,ngay.thang, nam sinh：
+0.324	0.326	0.152	Am duognam no
+0.324	0.310	0.113	Ngi hanh cuc
+0.263	0.297	0.043	MAG
+0.322	0.294	0.086	Menh chi
+0.799	0.299	0.047	TUAT
+0.322	0.279	0.080	Than chi
+0.322	0.251	0.148	Dai han hitn hanh
+0.267	0.235	0.039	DAN
+0.444	0.238	0.053	sUwT
+0.645	0.235	0.018	TI
+0.813	0.237	0.035	HoF
+0.468	0.143	0.049	H.1
+0.127	0.095	0.238	KHAM THIEN GIAM BI CAP

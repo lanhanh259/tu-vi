@@ -1,0 +1,37 @@
+0.308	0.916	0.387	nhu ~Thai Am, Da La"！ Can luu y che ban, nguoi co Da La toa menh
+0.308	0.894	0.385	thuing co ciiu tpo cft siing khing durpc tst. cing d& mdc benh man
+0.308	0.874	0.026	tinh
+0.349	0.850	0.344	Luc xem den tuyen cung phic duc, tic la luan giai cung vi
+0.310	0.828	0.382	Khi s6 cia hon nhin, se thiy trong cung la Thien Ding, Cu Mon H6a
+0.308	0.805	0.385	Ki v Kinh Duong toa thi, di dE dua ra huin dodn doi siing hon
+0.308	0.785	0.385	nhain cia minh tao khing hanh phiic. Cung phu the vo chinh difu，
+0.308	0.763	0.385	trong cung chi c Linh Tinh toa thiy; nhur di biel, cung vo chinh ditu
+0.308	0.741	0.387	Ih nhifu song gi6 trbe tro, nhifu bitih s5, mi Linh Tinh cing ching
+0.308	0.717	0.385	phai la sao thube loai 6n dinh, mh cin lh sao chi vE chia liy cho nen
+0.308	0.695	0.385	tinh trang hon nhin cia ngubi phu ni nay khbng cht tuong. Canh
+0.308	0.673	0.387	ngt gip phii trong hon nhin cas nguii phu niz nlly se nhur thet nbo？
+0.308	0.650	0.349	Dip an la kho gilr dupc tinbh yfu, chi thiy tinh cim qua duong
+0.346	0.608	0.346	Tai sao Thitn Co dbe toa cung phu the Lai kh6 thanh than?0
+0.308	0.584	0.385	diy gi thiet "doc toa" la tinh bufing khdng co s hoa, cing khong co
+0.308	0.562	0.387	phu tinh, hung sit tinh ding cung （xin chc ban xem lgi muc Thien
+0.349	0.519	0.344	Thien Co co ti hoe Inim sinh） sf gidng nhu "not ruor Lam
+0.308	0.497	0.385	dsiu, khitin cho rigubi ta de tim trong bin ngubi. NEu trong cung cin
+0.308	0.475	0.385	c6 sao khic （blt lufn lh hung tinh hay cat tinh）， thi co the lam ting
+0.308	0.455	0.385	Non pham vi muc tifu. Cho nln nfu chi co Thiln Co die toa cung phu
+0.305	0.431	0.387	the, tihi vifc “xhc Ihp lurong duyin co the noi lh "co the gip ma
+0.308	0.409	0.382	khong the tim". Nhung xin chc ban dimg vi viy mi cho raing ngvo，
+0.308	0.389	0.382	c6 Thitn Co dbe toa cung phu the se khbng ket hon duoc. Gid thiel
+0.315	0.365	0.369	ung vi khi s5 cin cung phu the （tire cung phic dirc cia thiin bin）o
+0.308	0.345	0.221	cit tinh ty tfp, thi hon nihan tat dep，
+0.533	0.345	0.151	in co the xiy ra, di lh ho
+0.308	0.323	0.385	cham. Chc ban c6 thf tra xem lic Thien Co dfc thi cung phu the，
+0.308	0.301	0.385	cung vi khi si cia no co cie seo nao; netu khing phai la vo chinh
+0.308	0.279	0.385	difu, thi Ii Cu Mon, Thith Long sot hon mit chit la Thai Am，
+0.308	0.258	0.385	nhurng Lpi toa thi trong Thien La Dia Ving, Cho nen lic Jujn doin，
+0.308	0.234	0.385	nhat dinh phai quan sat xem co sao nbo khith cho Cu Mon, Thien
+0.305	0.214	0.387	Luong, Thai Am ting them difm hay khing, lic d6 moi co the dua
+0.308	0.192	0.123	ra luin giai chinh xic.
+0.349	0.168	0.344	Gil thiet cung phu the c6 sao H6a Ki vi du Liem Trinh H6a
+0.308	0.148	0.385	Ki o cung Than la cung phu the, vay cung menh nhat dinh la Pha
+0.305	0.099	0.023	1S4
+0.492	0.106	0.200	TRING CRit TirN DAwS6-TiHOA PHAI

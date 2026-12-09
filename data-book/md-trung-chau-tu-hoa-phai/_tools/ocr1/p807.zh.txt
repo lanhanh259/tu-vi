@@ -1,0 +1,38 @@
+0.216	0.920	0.576	dong vai tri nam, lai d cung Ti la dat Ti Mi, cube dori kh6 tranh bon
+0.212	0.897	0.580	ba vat va, cung menh Hoa Quyen la ca tinh chi quan, c6 chap, rat
+0.212	0.875	0.576	giau xung Iuc khai sang, co tai hoa va ki nang, nhung tv phu. phach
+0.212	0.853	0.576	16i, thich ra oai, thich bieu hien cai toi hoac thich chi huy, dieu khien
+0.212	0.832	0.580	nguti khic: cing de vi loi noi cimg mi chu6e thi phi. Tam phuong
+0.212	0.808	0.576	cia cung menh co Thai Am, Thien Luong, Cu Mon H6a Loc （nam
+0.216	0.787	0.576	sinh］ vi Ta Phu. cuing chi ve o ben ngodi noi nang lanh loi, co duyen
+0.208	0.763	0.297	voi nguoi va co quy nhan trg giup.
+0.268	0.742	0.524	Nt menh Thai Duong Hoa Quyin thi cung menh, Ia ngubi
+0.216	0.720	0.569	gioi giang, vit va, nim quyin, nhung hon nhan kh6 mi min. Vi Tha
+0.216	0.698	0.569	Duong Ia phu tinh, Thai Duong toa cung menh, la doat quyin chiong.
+0.212	0.677	0.580	tuy c chi khi nam tir, nhung cin phai hao t6n nhitu tam huyet va
+0.212	0.655	0.580	tra gid, moi co thanh tyu. Nhat la Thai Duong curni menh, cung tam
+0.212	0.632	0.580	hop se co Thai Am, de xay ra tinh trang boi r6i, khd xir va tranh chip
+0.212	0.610	0.219	vi phuong dien tinh cam.
+0.271	0.587	0.520	Ni minh Ia （am nir） vin di thuin, trong menh bin co 5 cung
+0.212	0.565	0.576	tur hoa, tir dai vin thcr 2. minh tao lien titp gip tu hoa, hon nia，
+0.208	0.543	0.580	huong van di thu8n se chitm da s6 tu hoa. Theo Kham Thien mon，
+0.212	0.520	0.580	co tyr hoa thi co bitn dong thay ddi, cang chi ve doi nguoi thing
+0.208	0.498	0.580	trim cit Ion, khd trinh gip nhitu trdic trd. Cung menh Ih can Qug.
+0.212	0.477	0.576	phi Hoa Loc nhap Pha Quin d cung phu mlu, gip Vin Xuong Hom
+0.212	0.455	0.580	Ki Tnam sinkg loi tu Hoa Quyin. Loc nhap cuing phu mlu cha vt co
+0.212	0.432	0.580	duyen voi cha me. hitu thujn. Tuy cung phu mbu co Vin Xuong
+0.212	0.412	0.576	H6n Ki Inim sink］ lai tu Hoa Quyin, tu Hba Quyten di theo tuong
+0.212	0.385	0.580	Hoa Quyitn ［ndm sinh］ o cung menh, la g tuong: ban than phai hao
+0.212	0.363	0.580	tom tinh thin va sirc luc vi cha me. Phi Hoa Ki nhap Tham Lang o
+0.212	0.342	0.580	cung no boe Iai ty H6a LAc, ty H6a Loe di theo tugng H6a Loc （nam
+0.212	0.318	0.580	sinhl o cung thien di, la can phai muon tinu sac, tai nghe de kiem tien
+0.212	0.295	0.580	o bin ngosi, nguyin nhin img o trach nhiem cia cha me （vi Loc
+0.212	0.275	0.580	nhap cung phu mlu la cung vi tai bach cia cung no boc）. Loe nhip la
+0.212	0.248	0.580	dinh thoi gian, Ki nhap la dinh tuong. Lic dai van di thuin tring
+0.212	0.230	0.580	diep voi cung phu mau cia nguyen cuc, dai van thir 2 quin nim
+0.212	0.207	0.580	Mau Ti, ciing tirc la menh tao nim 18 tuoi da Juan lac chin phong
+0.212	0.185	0.041	tran
+0.271	0.163	0.517	Doi gde de de quan sat, Cu Mon Hoa Loc ［nam sinh］ o cung
+0.212	0.143	0.580	thien di, can cung la Ki, Ki khien Va Khic H6a Lie & tuyin "huynh
+0.212	0.092	0.033	MOR
+0.491	0.098	0.301	TRUNG CHAU TE VI DAU SO •TEHOA PHAE

@@ -1,0 +1,35 @@
+0.216	0.920	0.572	nghiep va chirc nghiep cap cao hay thap, dugc quyet dinh o tinh cia
+0.216	0.898	0.572	cic sao vi caich cuc cia cung quan l6c, cho nen khong loai trir menh
+0.216	0.877	0.572	tao cd the la ngubi lam viec trong lanh vye tai chinh tien te, tham chi
+0.216	0.853	0.275	co so truong ve kinh te tai chinh！
+0.275	0.812	0.439	3.6.3. Y nghia cia H6a Khoa va H6a Kiding cung
+0.275	0.767	0.513	Thiy sinh m6c, lay moc lam muc tieu dE noi, ngoai trir cong
+0.216	0.743	0.569	dung hoa giai sur lo lang cia thiy, thiy con co the nubi duing moc，
+0.216	0.720	0.572	cho nin lic phin tich menh ban, Hoa Khoa co the giai hoa hoan do
+0.216	0.698	0.572	Hoa Ki xung kich, con co the durge H6a Ki lam manh them khi the
+0.216	0.675	0.572	cta Hoa Khoa. Cho nen khi giti thich hien tuong cia 15 hop Hda
+0.216	0.653	0.572	Khoa va Hoa Ki dong cung, chung ta khong chi xet o mat tieu cuc la
+0.216	0.632	0.572	cong dung hoa gidi tai Ach cia ching, mi cin phai xet d goe do tich
+0.216	0.608	0.572	cuc. HGa Khoa sau khi bi H6a Ki xung kich se co thu hoach mang
+0.216	0.585	0.572	tinh tich cuc; img nghiem trong cufc sing Ia, menh tao co mot nghit
+0.216	0.565	0.572	sd truing, vi caing co di sur nhan nai. Vi khi thiy khong ngimg lam
+0.216	0.540	0.253	cho khi moc ngiy cing manh.
+0.275	0.518	0.513	Cung mfnh co Hoa Khoa la chi vi hinh tuong be ngoal, xet o
+0.216	0.495	0.572	goe d0 tich cve la nghiem trang dgo mgo, xet d goe d6 tieu cue la
+0.216	0.473	0.572	khong bi ngubi ta ghet: thuomg Ih nguoi c6 phong d0 tieu shi, tur/
+0.216	0.450	0.572	nhien, khong g0 bo, va doan chinh, Con cung quan I0c thay Hoa
+0.216	0.428	0.572	Khon Ja.nguei co noi ham, bift boi b6 tam hion, lam cho tam hin dep
+0.216	0.407	0.572	sing: trong do con co tinh chit tranh hoa vh it khi giy ra tai: ngay ca
+0.216	0.385	0.572	truong hop bi H6a Ki cong kich, vin co the ding ban Lanh va tri tue
+0.216	0.362	0.572	"di te lurgng bat thien can" dE hba giti tai ich. Nhug nguii cung
+0.216	0.338	0.572	quan Ioc thiy Hoa Khoa thuing thuing khong dugc xem trong bing
+0.216	0.317	0.572	nguii cung menh thiy H6a Khoa. Vi sau khi tiEp cin ho moi cim
+0.216	0.295	0.572	nhan duge "chi dep" noi tai cia menh tao; con khuyet ditm cia ho la
+0.216	0.273	0.572	co chip thi cuu, khong the thich nghi voi trao Iunu thoi dgi de tiep
+0.216	0.250	0.561	thu cai moi, la nguoi thien ve phong thu ma khong tich cuc tien thi.
+0.271	0.228	0.517	Cung tai bach chi ve thai do bieu hign, va phuong cich muu
+0.216	0.207	0.572	sinh. Ngvoi co Hba Khoa d cung tai bach, thuong la ngudi co si hoc
+0.216	0.182	0.572	chuyin mon, cach dmng doi o doi hop cach, thau hieu nhan tinh the
+0.216	0.162	0.572	thai hon ngubi binh thuring, trong difm cia ho la chch doi nhin xir
+0.212	0.140	0.572	the vi bieu hifn si truring chuyen mon, lam cho ngubi ta cim thaiy
+0.487	0.095	0.297	TRUNG CHAUTO VI DAU SO-TO HOA PHAI

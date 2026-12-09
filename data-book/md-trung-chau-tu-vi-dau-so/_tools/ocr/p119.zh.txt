@@ -1,0 +1,36 @@
+0.234	0.931	0.618	• Tham Lang la sao thir nhat cua Bac Dau, thuoc mk.
+0.234	0.907	0.569	• Cu Mon la sao thir hai cia Bac Dau, thupe tha.
+0.234	0.884	0.612	• Liem Trinh la sao thi nam cia Bic Dau, thuic hoa.
+0.236	0.860	0.584	• Vi Khdc la sao thir sau cia Bac Dau, thuoc kim.
+0.234	0.835	0.606	• Pha Quan la sao thir bay cia Bic Daiu, thuic thiy.
+0.195	0.809	0.678	（Sao thir ba cia Bac Dau la Loc Ton, thufc thd; sao thi tula
+0.115	0.781	0.759	Vin Khiic, thuoc thiy. Do dieu kien dac thi cia nhom hop thanh
+0.117	0.759	0.501	rinh he nen khong liet vao hang chinh dieu）.
+0.236	0.737	0.550	• Thien Phi tinh chi cia Nam Dau, thuoc tho.
+0.236	0.712	0.614	• Thien Co la sao thir nhat cia Nam Dau, thupc moc.
+0.236	0.686	0.634	• Thien Tuong la sao thir hai cua Nam Dau, thuoc thiy.
+0.236	0.662	0.616	• Thien Luong la sao thir ba cua Nam Dau, thuoc tho
+0.236	0.637	0.620	• Thien Dong la sao thir tur cua Nam Dau, thupc thiy.
+0.234	0.614	0.598	• That Sat la sao thir nam cia Nam Dau, thuoc kim.
+0.195	0.589	0.680	（Ngoai ra con co sao thir sau cia Nam Dau la Van Xuong
+0.113	0.565	0.766	thuoc kim; cing do dieu kien dac thi cia nhom hop thanh tinh he
+0.113	0.541	0.421	nen khong liet vao hang chinh dieu）.
+0.234	0.516	0.622	• Thai Duong la tinh chu cia Trung Thien, thuoc hoa.
+0.234	0.493	0.604	• Thai Am la tinh chi cia Trung Thien, thuoc thiy.
+0.197	0.443	0.676	Mubi bon chinh difu bay bd trong tinh ban, do quan herd6ng
+0.115	0.419	0.754	cung ma cau tao thanh mot sa td hop co ban, nhu "Tir Vi, Tham
+0.115	0.394	0.758	Lang”， "Tir Vi, Thien Phi"， "Thien Co, Cur Mon"， " Liem Trinh, That
+0.115	0.374	0.047	Sat"
+0.156	0.370	0.711	.mbi t6 hop deu co tinh chat co ban rieng, do d6 thanh cac "tinh
+0.111	0.347	0.219	he" don gian nhat.
+0.195	0.321	0.671	Tir trong cac moi quan he hoi chieu cia nhimg tinh he don
+0.115	0.297	0.752	gian, lien lac h6 turong ma thanh nhimg tinh he phic tap, nhu 6hoF
+0.115	0.272	0.750	bon sao Thien Co, Thai Am, Thian Ding, Thien Luong la cach oui
+0.113	0.249	0.754	nai tieng "Co Nguyet Dong Luong”； 16 hop bon sao That Sat, Pha
+0.113	0.225	0.745	Quan, Liem Trinh, Tham Lang la cach cuc "'Sat Pha Liem Tham
+0.115	0.201	0.750	Nhumg tren thuc te, khi ding Dau sa de luan menh, vin Cain pha
+0.113	0.174	0.749	xem xet su bien hoa khi cac tinh he don gian hpi hop voi nhau. D
+0.115	0.151	0.746	d6 khang Can phai ghi nho caic tinh he phirc tap. Tuc la, khi nghor
+0.113	0.129	0.747	Cinu Dau S6, trurdc tien ban cain phai hieu ro tinh chat co ban cia cn
+0.113	0.109	0.197	tinh he don gian.
+0.195	0.077	0.664	Nhimg tinh he nay se hoi hop hoic dong cung voi cks

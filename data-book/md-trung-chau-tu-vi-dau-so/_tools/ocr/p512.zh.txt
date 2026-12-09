@@ -1,0 +1,75 @@
+0.135	0.933	0.089	CIAO HOU
+0.269	0.936	0.134	THIN Vidu！：
+0.335	0.931	0.518	Shar o Son. nasty 6, thang 1 , nsam isp F9 Pf n
+0.135	0.920	0.119	Tham Langmidk
+0.324	0.905	0.150	（Than, TI, Thin）
+0.136	0.861	0.094	SVNGHIEP
+0.273	0.864	0.045	MAO
+0.331	0.870	0.470	Thai Duong H6a Ki chd ve bgnh toe & min mormnog
+0.817	0.863	0.039	MAT
+0.135	0.848	0.097	Thui Am him
+0.719	0.854	0.088	vo KhGc aith
+0.135	0.835	0.086	Kinh Duong
+0.133	0.822	0.068	Hoa Tinh
+0.135	0.789	0.107	DIEN TRACH！
+0.275	0.792	0.047	DAN
+0.316	0.794	0.105	PHUC DUC
+0.474	0.795	0.041	stu
+0.509	0.797	0.101	TPHUMAU
+0.689	0.796	0.085	TI MENH
+0.136	0.778	0.082	Ti vimiei
+0.328	0.781	0.103	Thitn Ca hdm
+0.521	0.782	0.115	Phs Qulamidu
+0.718	0.779	0.123	Thii Duront hm（kj
+0.135	0.765	0.113	Thien Phimiei
+0.329	0.767	0.045	DiLa
+0.480	0.712	0.082	H. 163
+0.133	0.667	0.082	THIEN DI
+0.295	0.668	0.115	TI TATACH
+0.470	0.668	0.146	NGO TAI BACH
+0.671	0.669	0.101	MUI TUNG
+0.813	0.667	0.041	Tiy
+0.133	0.653	0.132	Cy Mbn binh （Ki）
+0.329	0.654	0.123	Liem Trinh bimh
+0.522	0.654	0.146	Thita Lurongvegmg
+0.719	0.655	0.088	Thli sai mite
+0.133	0.640	0.048	DaLa
+0.329	0.639	0.144	Thien Turbrag vuem&
+0.522	0.642	0.092	Kinh Duomg
+0.133	0.582	0.086	GIAO HOU
+0.269	0.581	0.047	THIN
+0.316	0.578	0.088	Vidu2：
+0.717	0.581	0.070	PHU THE
+0.135	0.568	0.119	Tham Lang midu
+0.329	0.560	0.386	Sinh git Ti. ngay 4, thang 3, nam Dinh （Ti，
+0.712	0.568	0.105	Thute Dbagbie
+0.326	0.544	0.095	Dau, Sir）
+0.133	0.509	0.094	SU NGHIEP
+0.273	0.508	0.045	MAo
+0.349	0.509	0.341	Cr Mdn H6a Klchi v vlt vi, thi phl
+0.712	0.507	0.084	HUVNH BS，
+0.817	0.511	0.037	TAT
+0.133	0.496	0.136	Thal Am hdm （Loc）
+0.719	0.496	0.084	va Khde mlb
+0.133	0.483	0.070	Linh Tinh
+0.133	0.431	0.107	DIENTRACH
+0.277	0.430	0.041	DAN
+0.316	0.429	0.105	PHOC DUC
+0.133	0.419	0.080	Ti Vimidu
+0.472	0.427	0.136	SUPHV MAU
+0.682	0.427	0.084	T MENH
+0.328	0.416	0.099	Thlta Co hdm
+0.133	0.406	0.111	Thitn Phi midu
+0.521	0.414	0.113	Phd Qula mitu
+0.715	0.416	0.099	Tal Dersg Ma
+0.715	0.403	0.062	Thitn MA
+0.713	0.390	0.070	Thitn Hlinh
+0.474	0.345	0.084	H. 164
+0.207	0.307	0.168	- Nguyen vin：
+0.215	0.283	0.185	日巨拱服亦为奇.
+0.208	0.258	0.318	Nhat Cu cing chiti difc wi ki.
+0.205	0.237	0.152	•Dich nghia：
+0.207	0.211	0.614	Thai Durong, Cu MBn vay chieu cing la cach cuc aibil
+0.205	0.192	0.123	•Chi giti：
+0.207	0.166	0.633	Day L Thai Drong d cung TL, cim Cu Msn thdi mecth ooomg ite
+0.132	0.135	0.244	HHAM THISN GIAM BI CAP

@@ -1,0 +1,37 @@
+0.346	0.919	0.349	• VE vat Vang, kim cuong, chiu bdu, bao vat quy hitm, dong
+0.308	0.897	0.295	ha tinh xio, d5 cs, d5 vit trang tri tinih xao, tivi, sofa.
+0.346	0.874	0.346	• VE thin nguot: Nbo bo, phin dau, in duing, dau toe, vx
+0.308	0.854	0.033	quin.
+0.346	0.833	0.346	• VEbenh tit: Tir Vinhap aung tit ich chi ve benh di vt Tir Vi
+0.308	0.810	0.385	thubc am tho, tho lh nin ting sinh duing van vit, trong ding y D
+0.308	0.790	0.385	tang ti. Ti dim nhitm chirc ning tieu hoa haip thu duing chat cho co
+0.305	0.769	0.387	the. la cin nguyin cin sur chayin hos sinh thanh khi huyett, cho nen
+0.305	0.746	0.387	ti li nen taing dE sinh thinh huy et dich cbm co thc dung cal quin tuin
+0.305	0.726	0.387	hodin huyet dich va co bdp. T va vi phoi hop vot nhau la bifu lf, e
+0.305	0.704	0.387	tinh ua "tio" （kh6 rdo） mi ghet "thijp" （Eim thip） （Tir Vi thi meinh
+0.308	0.682	0.385	thi cung tit ach nhit dinh co Thiln Ding, Thitn DSng thube thiy）， wi
+0.308	0.660	0.385	（do day） chi vE cong ning tieu hoa, de day ua -thip" ma ghet "tbo"；
+0.308	0.638	0.385	cho nen, Tir Vi chinbng quin ti vi ti hu thi tuin holn huyit dich mail
+0.308	0.618	0.385	difu hoa, qus trinh trao dGi chit cin thiy dich mat dieu hoa, khi
+0.308	0.596	0.385	huyet khong ai, dai tifn ra miu, khSu vi nhat nhbo, khong mudin in，
+0.308	0.572	0.385	sut cin, co bdp mim nihin, mdi tring bech khing bing, bu6n vui bat
+0.308	0.552	0.210	thuing, hay lo nghi, tri nho giim sit
+0.346	0.530	0.346	Tir Vi o cung tit ach chi vE tivi hin nhuoc hose thiip nhiet.
+0.308	0.507	0.385	benh ta li, holc roi loan tifu hoa, binh o dfu, thin kinh nao, huytt ap
+0.308	0.488	0.023	caa
+0.346	0.466	0.346	- VE sti chi vE s6 1 hay s59, hoke boi s5 cia 9. Tir Vi lh sao
+0.308	0.443	0.367	ton qug. 9 la s6 opc diem. Tir Vichi vf gtp chung cho nin lh s6 1.
+0.346	0.419	0.346	• Tit Vi ding cung vi Van Xuong Van Khdc: thu hoa, cao
+0.308	0.397	0.028	quy-
+0.346	0.377	0.346	•Ti Vi thi menh o chke cuns Ti. Ngo. Mio, Dfu, cung dien
+0.308	0.357	0.385	trach co Thifn Lurong toa thi, dei bifu cho d5 cs trong nihi, Phit
+0.308	0.335	0.044	duing.
+0.349	0.311	0.282	•Ti Vi ding cung voi Thitn Khot: chi dfu kihd Kin.
+0.351	0.293	0.267	- Tir Vi ding cung voi Dia Kilfp: chi dsu hoi nho，
+0.349	0.268	0.338	•Tir Vidong cung woi Thitn KhGi holc Dia Kiing dfu t6c bgc
+0.346	0.247	0.295	• Tir Vi ding cung woi Dia Khing, Dia Kip: dau hoi
+0.346	0.226	0.346	-Ti Vidong cung voi Am sit Ghi Thin da dsu bi trbe chit
+0.308	0.204	0.033	simng.
+0.349	0.180	0.344	- Tir Vi doing cung woi Thitn Hinh hoye Thien Vift bi thuong
+0.308	0.158	0.067	o phan dau
+0.308	0.116	0.077	THEN CO LCAN

@@ -1,0 +1,36 @@
+0.305	0.918	0.390	hop cia dai vin de xem, thi da hinh thinh cuc "Loe Ki chitin kihic，
+0.305	0.894	0.390	la y nuong trong dai vin nay "thi quan' bi pha Nguyin nhin niao
+0.305	0.874	0.390	khitin trong dai vin nay "thi quan bi pha chch? Liy cung tu H6o
+0.305	0.854	0.390	Loc, ty H6a Ki chuyfn phi H6s Lfe va H6a Ki dE xem. Truing hop
+0.305	0.832	0.390	nay img vio hai sao Vi Khic va Tham Lang o cung minh aia dai
+0.305	0.808	0.285	vin, lag tuong: vi tien bac mna nay sinh ling tham.
+0.349	0.788	0.346	Can cung minh cia dai vin vi cung minh cita nguyen cuc
+0.305	0.766	0.390	tuong dSng can Dinh khitih Thii Am Hoa Lik o cung tie nir cia
+0.305	0.744	0.390	nguyin cuc （tie cung huynh de cia dai vin）， lam cho Thien Ding o
+0.305	0.722	0.390	cung tih nir tu HGo Loc: can Dinh phi H6a Ki nhip Cu Mon o cung
+0.305	0.700	0.390	huyrh de cia nguytn cuc （tic cung phu mfu cia dai vin） va xung
+0.305	0.678	0.390	cung no ble cia nguyin cuc （Nic cung tit ach cis dai vin）， ro ring la
+0.305	0.658	0.390	vi su kifn hop tic voi ban be mh xdy za thi phi. Nguyin nhan xay ra
+0.308	0.635	0.387	thi phi o diu? Thitn DSng tu hdo Lie chuyin phi H6a Ki nhap Liem
+0.305	0.614	0.390	Trinh o cung thitn di cia nguyin cuc （Nire cung tii bach cia dai vin）.
+0.305	0.591	0.390	Liem Trinh la “ti tinh'， h j turong: tham 6， 'quan phi™： cho nin
+0.308	0.571	0.387	trong han nay luic cung mfnih cia Iunu nitn tring ditp voil cung menh
+0.305	0.549	0.233	cin dai vin la nim ing s5, tdikc ndm 2005
+0.346	0.529	0.349	Nguytn nhin mfnh tao tir vong o dhu? Nhu ds bitt, luin
+0.305	0.507	0.390	dodn vE tai sch bit ngo thing thuing phil lly cung vi quan Ife cial
+0.308	0.483	0.387	cung thien di trc cung pihu the dE xem. Dai vin thu 3.cis menh to o
+0.308	0.463	0.387	cung phu the cia nguyen cuc, can cung lh At phi Hba Loe nhip
+0.308	0.443	0.387	Thien Co o cung phu mdu cis nguytn cuc （tic cung quan ie cia duil
+0.308	0.419	0.387	vin）. phi Hoa Ki nhip Thai Am o cung nir na cia nguyin cuc （Ni
+0.308	0.397	0.387	cung huynh de cia dgi vin） va xung cung ditn trach cia nguyen cuc
+0.308	0.377	0.387	（hic cung no bfe cio dai vin）. Thitn Co chi vE ciu thang, Thli Am
+0.308	0.355	0.387	（HGa Ki） chi ve co lien quan diin tham 6 tien bac, tikc co the vi menh
+0.308	0.333	0.387	tao so dinh dein vu dn tham 6, kho trinh bi len doi nen da nhay ISu
+0.349	0.269	0.090	Vi dg thue tE 6
+0.349	0.247	0.346	Luin doan truing hop Ciru Tinh Nghi Nhin bi tai nan bat
+0.305	0.224	0.028	ngo
+0.349	0.204	0.346	Ciru Tinh Nghi Nhan sinh vho lic 1lgib 41 phit, ngiy 21.
+0.308	0.184	0.387	thaing 4, nim 1958. （Xemn hinh 49） Ciru Tinh Nghi Nhan sinh ra G
+0.308	0.160	0.387	huyin Tinh Cuong thufe thinh phi Tinh Cuong, Nhat Ban; nam
+0.308	0.116	0.077	THIEN CO LEIS
+0.667	0.111	0.023	803

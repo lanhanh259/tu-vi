@@ -1,0 +1,38 @@
+0.303	0.919	0.228	phsi chi y sic khbe cia vg （nam mfnh）.
+0.344	0.899	0.346	- Cung tir nir cia nguyen cuc phi H6a Lic nhip tuytin "minh
+0.303	0.875	0.233	di cia dai vin, iay tuong: c thesinh de.
+0.344	0.859	0.346	• Cung tit sch cis nguytn cuc phi H6a Ki xung cung tir nir
+0.303	0.833	0.387	cia dai vin mi cung han luru niln tring ditp cung niy, la g tuong：
+0.303	0.813	0.051	sinh ma.
+0.344	0.790	0.346	•Cung tir ni cua nguyin cyc phi cht hoa nhip cung tir nir aia
+0.303	0.769	0.387	dai van, lh y tuong: c6 sinh ae, mfnh tao c6 duyin phjin khs tot voil
+0.303	0.749	0.046	con chil
+0.341	0.726	0.349	•Hos Lie ［dai vinl nhdp tuyth "uh difn' cia dai vin, deh
+0.303	0.705	0.387	Iunu nien, H6a Loc ［luinu nien） nhlp tuytin "n difn' cia lnu nitn, la y
+0.303	0.684	0.121	tuong: co the sinh de
+0.344	0.662	0.346	• Cung tr na cia dui vin phi Hda LAc nhip cung tir na cia
+0.303	0.641	0.213	nguyen cuyc, la y nuong: co thf sinh de.
+0.344	0.620	0.346	• Cung tih nir cie dai vin phi cit ho rhip tuythn "nir dien"
+0.303	0.596	0.387	cin luu nitn, cung ti ni cua luu nien co cat hoa ［luu nien）， la y
+0.303	0.574	0.121	tuong: c6 the sinh de
+0.344	0.554	0.346	• Cit hoa （dmi vin］ nhlp cung tir na cia nguyin cuc, Iunu nien
+0.303	0.530	0.387	dtn cung ti na cia nguytn cuc hoke dih cung tihr nir cia dai vin, loi
+0.303	0.508	0.387	o cit hoa nhip tuyen "t dien" caa iunu nien, ih y tuong: co the sinh
+0.303	0.490	0.021	de.
+0.341	0.466	0.349	• Cung ti ni cia dai vin phi Hbs Quyfn nhip cung tir na
+0.303	0.444	0.385	cin nguyen cuc, Hoa Ki ［dai van） niip cung ti nir cia nguyin cuc
+0.305	0.423	0.259	lh y tuong: c6 con chi se kho mi chiju dyng nfi.
+0.344	0.401	0.346	- Dai van dtn tuytin tir dien, luru nitn cing dein tuytin tir dien
+0.303	0.379	0.387	sao cht hoa thufe tinh he Nam Diu nhip tuytin "nir dien"aia lurs
+0.303	0.357	0.387	nien, lh y tuong: sinh nam, sao cit hba thufc tinh he BSc Diu, la y
+0.303	0.333	0.087	tuong: sinh ni.
+0.344	0.311	0.346	• Cung tir ni cia luru nitn tring ditp woi tuyin phu tat cia
+0.303	0.291	0.385	nguyin cuc. gip cit hoa la g tuong co khi ning sinh con trai H6a Ki
+0.303	0.268	0.387	nhip cung tir ni cia lunu niten, lh g tuong: sinh con khong dupc iot
+0.303	0.246	0.169	lanh, gia trach cing co van de
+0.341	0.226	0.349	• Cung tir ni cia lunu nien c6 sao thufe tinh he Nam Dau tpa
+0.303	0.202	0.387	thi, dong cung voi Thien HL, la g tugngs df sinh nams c sao thuifr
+0.303	0.182	0.387	tinh he Bic Diiu toa thi, dirg cung iti Hbng Lodn, la y tuong: d
+0.303	0.160	0.049	sinh nir.
+0.492	0.118	0.197	TRLNG CHAL TO VT DAU SO -TUT HOA PHLAI
+0.303	0.109	0.023	186

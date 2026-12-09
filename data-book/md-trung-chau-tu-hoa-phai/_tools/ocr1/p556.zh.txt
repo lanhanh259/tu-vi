@@ -1,0 +1,38 @@
+0.216	0.918	0.572	thien di la cung vi giao dich cia cung phu the; lic cung thien di thay
+0.212	0.898	0.576	H6a Ki Inam sinhj, the nghiem mai tinh diu thim thiet nhat dinh se
+0.212	0.873	0.576	g4p trac tro, dai da s6 la xay ra trude khi ket hor, nhumg s6 ngubi li
+0.212	0.850	0.576	hon cing nhieu; tom lai, se de lai vet thuong long khac cot ghi tam.
+0.216	0.828	0.572	Con cung phic dirc thaly Hoa Quyin ［nhm sinhj, ia y tuong: trong
+0.212	0.808	0.576	tinh cam hon nhan, se co doi thi canh tranh, quan hi hon. nhain
+0.212	0.785	0.331	thuong o trong tinh trang cing thing..
+0.275	0.762	0.513	Trude khi tim hiEu y tugng cia cung phic dirc ty H6a
+0.216	0.740	0.576	Quyen, xin hay xem lal phian giang giai ve cung phic dirc tu H6a
+0.212	0.718	0.576	Loc, cic ban si hitiu ro hon ve j tuong cia ty Hda Quyitn. Dubi diy
+0.212	0.695	0.468	Ii cic y tuong co ban cia cung phic dikc tu Hoa Quyin：
+0.271	0.673	0.517	（1） Lic bi khoi dong hay bi kich thich se c bifu hien "hur
+0.212	0.652	0.383	tnrong thanh the™ hoac "banh truomg cai toi".
+0.271	0.628	0.517	（2） Ngubi co Hoa Quyitn fndm sink］ o cung phic dirc deu se
+0.216	0.608	0.572	"lao tim ton thin” het minh vi cong vifc va se hoin thanh chic
+0.212	0.585	0.580	trich, luon suy nghi tinh todn de dinh trinh tur vi tien do lam vifc, do
+0.212	0.562	0.576	I mot khiu ctia tinh thin trach nhifm thien phd. Nhug cung phic
+0.216	0.540	0.576	dire tu Hoa Quyen Ih co y chuyin nhim den mot syr viec dsc biet nho
+0.216	0.518	0.572	do, bft lugn Ih "duong muu" hay "am mou"， bat ke lh cue ki ti mi, ki
+0.212	0.495	0.576	cing hay vol vang gip rat cho xong deu co ham y "bat chap thd
+0.216	0.473	0.572	doan". Ndu noi nguoi cung phdc dic thiy Hoa Quyin ［nim sinh］ rat
+0.212	0.450	0.576	bidt “tinh todn"， vay nguot ty Hoa Quyin Ja rat biet "toan tinh".
+0.216	0.428	0.572	Nhumg hifn tuomg cia tu Hon Quyin la khong binh thuing, cho nen
+0.212	0.407	0.268	Iic lam chuyen xiu se c6 so ho.
+0.271	0.383	0.517	（3） Nguoi cung phic dire tu H6a Quyen, Idc binh thuong
+0.216	0.360	0.572	khong phai chuyen gi cang tinh todn gioi （con Hoa Quyin （nam
+0.219	0.338	0.565	sinh］ thi chuyfn gi caing thiiy tinh todn gioi）， cho nen cho mang log）
+0.216	0.317	0.569	ngubi nay chia thanh nguoi tot va nguol xflu de danh gis; nhumng lic
+0.212	0.295	0.576	gip chuyen birc bach, ho rit gioi dmg bitn, co the nghi ra bifn phap
+0.216	0.273	0.097	dedoi ph6.
+0.271	0.248	0.517	（4） Ngudi cung phic dirc tu Hoa Quyin trong lic "phat tac"，
+0.212	0.228	0.576	cing co tht co hien tuong "tu dai"， "thich giy iin tuong voi ngubi
+0.212	0.205	0.576	khic bing cich khoe khoang ph6 truong cia chi, tai ning.. cia
+0.212	0.185	0.576	minh"； con ngubi co Hoa Quyten Iniam sinh］ & cung phic dire hic
+0.212	0.160	0.576	binh thuong cing "ua si dien"， con ngudi ty Hoa Quyen chi trong
+0.212	0.138	0.576	Jic "phat thc" moi co hifn tuong nhu vay, nhug c6 ditm giong
+0.216	0.097	0.156	KHAM THIEN BI NGHI
+0.751	0.088	0.030	557

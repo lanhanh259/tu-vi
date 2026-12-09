@@ -1,0 +1,34 @@
+0.275	0.917	0.286	(3) Cung điên trạch tự Hóa Khoa:
+0.275	0.895	0.513	Dưới đây là các ý tượng co bản của cung điên trạch tự Hóa
+0.275	0.850	0.509	(1) Duy trì bảo dưỡng chất lượng nhà ở, chỉnh lí việc nhà
+0.219	0.830	0.565	đúng lúc, để khách đến nhà không đến nỗi cảm thấy lộn xộn, rối
+0.216	0.807	0.576	loạn. Rất nhiêu học sinh lập chí học hành chăm chi, trước khi học
+0.216	0.783	0.576	hành luôn dọn dẹp sạch sẽ phòng học, bàn học, ngăn kéo; đây cũng
+0.216	0.760	0.394	là hiện tượng của cung điên trạch tự Hóa Khoa.
+0.275	0.738	0.513	(2) Bảo đảm giữ gìn quyền sở hữu bất động sản, cũng là hành
+0.219	0.717	0.569	vi tự cứu trong việc quản lí tài chính. Vi dụ như mang nhà căm cố ở
+0.219	0.695	0.569	ngân hàng để đáp ứng nhu cấp dùng tiên cấp bách; hoặc mang bất
+0.216	0.673	0.576	động sản ra ủy quyền cho người khác, cũng là phương thức tự cứu
+0.216	0.652	0.279	lúc cung điên trạch tự Hóa Khoa.
+0.271	0.628	0.517	(3) Dự phòng thúy tai, hòa tai hoặc trộm cướp cũng thuộc
+0.216	0.605	0.361	phạm trù của cung điên trạch tự Hóa Khoa.
+0.271	0.583	0.520	(4) Lúc bị bệnh đau sẽ chủ động tra cứu tư liệu liên quan đến
+0.212	0.562	0.576	bệnh trạng và cách trị liệu, còn có thể học cách làm giảm con đau,
+0.216	0.538	0.572	đây cũng là hành vi thuộc phạm trù của cung điên trạch tự Hóa
+0.216	0.517	0.572	Khoa. Tìm danh y, thãy thuốc giỏi cũng là mô thức hành vi của tự
+0.216	0.492	0.572	Hóa Khoa, tuy không thấy có sự giúp ích trực tiếp đối với bệnh tinh,
+0.212	0.470	0.368	nhưng có tác dụng vẽ tâm lí là yên tâm hơn.
+0.268	0.448	0.520	(5) Giữ gin hình tượng gia đình bằng cách khéo che đậy, hoặc
+0.216	0.425	0.238	tô vẽ, tạo ra một lớp bảo vệ.
+0.271	0.402	0.517	(6) Lúc cung tử nữ có Hóa Lộc, Hóa Quyền, Hóa Khoa, hay
+0.212	0.382	0.580	Hóa Kị [năm sinh], còn cung điên trạch tự Hóa Khoa, là "hường|
+0.216	0.357	0.572	ứng" điều kiện thành lập đào hoa. Nhưng ý lượng của tự Hóa Khoa
+0.212	0.337	0.576	là "lừa nhỏ hăm tử tử", không như ý tượng của tự Hóa Lộc là nhiệt
+0.212	0.315	0.580	tinh sôi sục, cũng không như ý tượng của tự Hóa Quyền là gấp rút
+0.212	0.292	0.576	cho xong. Do tự Hóa Khoa không có tính kéo dài, cho nên đào hoa có
+0.212	0.268	0.576	thế chưa kịp nở đã khô héo, hoặc tự nhiên chấm dứt, thông thường
+0.212	0.248	0.576	đây là "đào hoa về tinh thăn". Nhưng nẽu sao tự Hóa Khoa nặng khi
+0.212	0.225	0.569	đào hoa, như vậy tốc độ đào hoa thành lập không phải là chậm lắm!
+0.271	0.180	0.268	(4) Cung điễn trạch tự Hóa Kị:
+0.275	0.158	0.513	Giá thiết Hóa Lộc [năm sinh] ở "ngã cung", còn Hóa Kị [năm
+0.751	0.105	0.030	$53

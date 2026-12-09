@@ -1,0 +1,26 @@
+0.207	0.936	0.649	Thất Sát có Liêm Trinh, Vũ Khúc đồng độ, đều bất lợi vẽ cha
+0.131	0.914	0.725	mẹ; nếu Hóa Kị thì nạn tai bệnh tật; lại gặp các sao sát, hình, thi có
+0.129	0.892	0.727	thể cha mẹ mất, hoặc sự nghiệp của cha mẹ sụp đổ, hoặc bị bệnh
+0.131	0.868	0.146	nặng, nạn tai.
+0.207	0.847	0.651	Chi trường hợp "Thất Sát, Tử Vi" đồng độ, gặp cát tinh, mới
+0.131	0.826	0.425	không có hình khắc tổn thương, họa hại.
+0.209	0.802	0.649	Nếu Thất Sát có Kinh Dương, Đà La, Hòa Tinh, Thiên Hình,
+0.131	0.779	0.727	Địa Không, Địa Kiếp, Kiếp Sát, Cô Thân hội chiếu thì chủ về "hinh
+0.129	0.758	0.729	thương khắc hại" rất nặng. Có điều, nếu gặp các sao Thiên Đức,
+0.131	0.734	0.727	Nguyệt Đức, Thiên Phúc, Thiên Thọ thì có thê được giải cứu; gặp Tử
+0.131	0.712	0.721	Vi và Thiên Tướng hội chiếu thì càng đúng, có thể hóa nguy thành an.
+0.207	0.669	0.158	(14) Phá Quân
+0.207	0.646	0.649	Phá Quân ở cung phụ mẫu cũng là sao ác, tính chất hơi giống
+0.131	0.624	0.136	với Thất Sát.
+0.207	0.600	0.649	Phá Quân rất ngại Vũ Khúc, Liêm Trinh đồng độ, kị nhất là
+0.129	0.577	0.729	Hóa Kị; nhưng ưa Từ Vi đồng độ mà còn có sao cát hội hợp, có thể
+0.129	0.556	0.316	tránh "hình thương khắc hại"
+0.207	0.532	0.649	Trong các tinh huống thông thường, Phá Quân thủ cung phụ
+0.131	0.510	0.727	mẫu đều chủ về cha mẹ bị hình thương, hoặc tình cảm không hợp,
+0.129	0.488	0.729	bất kể cha mẹ còn hay đã mất đều chủ về cô độc; nên rời xa cha mẹ,
+0.129	0.466	0.255	hoặc làm con nuôi, ở rễ.
+0.207	0.443	0.649	Nếu Phá Quân có Tà Phụ, Hữu Bật đồng độ, gặp các sao sát,
+0.129	0.422	0.727	hình, kị thì chủ về cha mẹ mắc bệnh nặng. Phá Quân thủ cung phụ
+0.129	0.399	0.729	mẫu, chủ về không giữ được đất đai nhà cửa của ông bà cha mẹ,
+0.129	0.376	0.534	hoặc đất đai nhà cửa của ông bà cha mẹ bị tiêu tán.
+0.129	0.111	0.230	KHẨM THIÊN GIÁM BÍ CẤP

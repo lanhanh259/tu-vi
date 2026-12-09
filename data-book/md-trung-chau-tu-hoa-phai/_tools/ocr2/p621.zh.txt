@@ -1,0 +1,34 @@
+0.308	0.919	0.385	cuoc lam an nay khi kitn toin vE the che, phip buft va tai vu. Nguoi|
+0.308	0.899	0.385	c6 ket ciiu nay, se khong vi xung ding ma diu tur mgo hitim, cho nin
+0.308	0.875	0.387	thuing thurong o6 thE hop thc lam an de thnu loi nhuan: Hoa Khca 6
+0.308	0.855	0.385	cung tir nir cing chi ve hitim khi vi hop the diu tu mi chudc phien
+0.308	0.833	0.026	todi
+0.349	0.793	0.341	6.1.11. Ai li cao thi trong trin chifa traah giinh tien bgc？
+0.349	0.747	0.344	Di nguoi ta thuing ding nhing l I hoa mi hofe nhin danb
+0.308	0.727	0.385	dgo inghia df bifn minh cho hinh vi tao the ais minh, nhung aing co
+0.310	0.705	0.382	sou lumng vin thurong khbng thodt Whdl moi quan he tien bec. Cong
+0.308	0.684	0.385	dung cia tifn bac thuing dupe nguol ta cuing hoa din mic vo han：
+0.308	0.663	0.385	vi vay ngubi ta hay Lly "o6 tifn nhifu hay i lim clin ci dE dinh gis
+0.308	0.641	0.385	mirc do thinh tuu cao hay thip cia mdt ngwii. Diong nhin lic do
+0.308	0.618	0.385	nghe nghitp khdng con phin bift cao qug hay thip hin, rhin chch
+0.308	0.598	0.385	cing khing c6 phin bift cao thugng hay tfm thuing, ngubi tot hay
+0.308	0.576	0.385	ngubi xfu... eht ch dfu khing con lh chi dE o6 y nghla: befi vi "o6 rifn"
+0.308	0.554	0.385	hay "khong c6 tien '， “giu co" hay "ngheo khG di thinh chi tieu
+0.310	0.530	0.382	quan trong trong vife phin bift rhin cich cao quy hay thaip hen！
+0.310	0.508	0.382	Ngubl co tien yeu ten, ngaoi khdng co tlen cing yeu tien, mol ngudi
+0.310	0.488	0.382	deu theo dudi tifn byc, nhumg viin dE quan trong Ia, ai lh ngubi yeu
+0.308	0.465	0.385	tien cuc ki manh bet? Logi ngubf nbo o6 the "lot mlt xanh" cia tien
+0.308	0.444	0.318	bac? Hainh vi tao tic thE nbo moi Lim cho tifn vio diy sit？
+0.349	0.421	0.344	Ai c6 the dainh bai dupe hodn cinh suy thodi kinh te7 Ai c
+0.308	0.399	0.385	mang phii quy de gianh chithn thing? Xem thf nbo dE biet mft nguoi
+0.310	0.375	0.382	co mang gilu co, khong sg hoin cinh sury thosi kinh te? Trong Tir Vi
+0.310	0.354	0.382	Diu S6, cung huynh de, cung thi bach va cung difn trach dfu co lien
+0.310	0.333	0.382	quan den titn cia. Trong d5, cung huynh de Bi cung vi dien trad
+0.308	0.308	0.385	cia cung tai bach, va la cung vi tai bach cia cung difn trach, co lien
+0.308	0.286	0.387	quan den tiEn: cung tai bach co the xem luong va thu nhap, cung
+0.308	0.266	0.385	dien trach co the xem nhimg thdr o6 gis tri nhu bat ding sin, co
+0.308	0.242	0.385	phitu, d5 cd, vaing... Ngoti za, cung tai bach cin oo thE xem tao tic
+0.308	0.221	0.385	cia ca nhin, cung din trach co the xem thitn hudng thira ki gia sin，
+0.308	0.200	0.385	neu cac cung niy tok, bat ke hoin canh chung nihu thit nao ho cing
+0.308	0.178	0.385	deu co cich de gianh duitn thing, c6 the ndi ho lh mang giau c6 hon
+0.308	0.157	0.041	ngwoL

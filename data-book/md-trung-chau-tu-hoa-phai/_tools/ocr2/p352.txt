@@ -1,0 +1,35 @@
+0.308	0.919	0.172	4.1. HÌNH PHÚ CỦA TỪ VI
+0.349	0.877	0.192	4.1.1. Ý tượng cơ bản của Từ Vi
+0.349	0.833	0.064	Giới thiệu:
+0.349	0.811	0.346	Từ Vi về ngũ hành là thuộc âm thố (Ki thổ), là chủ tế của sinh
+0.308	0.791	0.387	mệnh, chường quản ngũ hành kim, mộc, thủy, hòa, thố, để sinh vạn
+0.305	0.771	0.364	vật; ở trên trời là chủ tế của các sao, cũng là chủ chốt của các sao.
+0.346	0.727	0.349	Đôn hậu, giả dận, khiêm cung, lễ độ, khí chit ung dung, rãi
+0.308	0.705	0.387	mẫn cảm, thích làm chủ đạo, rất chủ quan, chí cao khí ngạo, yêu ghét
+0.305	0.685	0.390	thất thường, ý chi không kiên định, ưa tin lòi xiẽm nịnh, ngoài cương
+0.308	0.663	0.387	trong nhu. Từ Vì ở cung quan lộc là đắc vị, có thể hiến thị rõ tính
+0.308	0.643	0.387	chất của Từ VI. Đặc trưng của Từ Vì là ưu tú, cao cấp, tỉnh xáo, sỏ
+0.305	0.618	0.356	học chuyên môn, có công phu hàm dưỡng hoặc tải nghệ kĩ xáo.
+0.349	0.598	0.064	Hình thái:
+0.349	0.576	0.346	(1) Sinh ra trong gia đình giàu có thì sắc mặt trắng đẹp; người
+0.308	0.554	0.279	xuất thân hàn vi thì mặt hiện sắc bóng màu tía cọ.
+0.346	0.532	0.349	(2) Nam mệnh tướng mạo đôn hậu; nữ mệnh dung nhan
+0.308	0.508	0.313	thanh tủ; co thể tròn trịa đây đận, vớc người trung bình.
+0.349	0.488	0.346	(3) Đại biểu cho bộ vị thân thế là phần phần đầu, phân não,
+0.308	0.465	0.133	cũng chủ vẽ Đốc mạch.
+0.349	0.444	0.051	Ý tượng
+0.349	0.423	0.346	Trời, qué Kiên, tôn quý, thanh nhã, cao cấp, vật phẩm trân
+0.308	0.401	0.387	quý, cao to, tiệm vàng, cửa hàng bán đã quý, cổ phiếu, công tác văn
+0.308	0.379	0.387	hóa giáo dục, nghiên cứu học thuật, trung tâm điêu khiến, nhân viên
+0.308	0.355	0.387	co quan tổng chủ quản, bác sẽ khoa tâm lí, bác sĩ khoa tảm thấn, bác
+0.308	0.335	0.290	sĩ khoa thần kinh, quán bar cao cấp, nghề kiến trúc.
+0.349	0.315	0.072	Vị trí địa lí:
+0.349	0.291	0.346	Khu đất quý có giá cao, trung tâm chọ, co quan công, lêu cao
+0.308	0.269	0.285	nhà lớn, khu thương nghiệp, nóng trường loại lớn.
+0.349	0.247	0.121	Kiến lập quan niệm:
+0.349	0.227	0.346	Trung hậu, giả dận, khiêm cung, ngoài cương trong nhu, linh
+0.308	0.207	0.387	hoạt, mẫn tiệp, ý chỉ không kiên định, thiếu chủ trương, lại thích làm
+0.310	0.184	0.385	chủ tế, có khí chất tôn quý, dễ làm cho người ta náy sinh lòng tin
+0.310	0.163	0.385	phục, khó hạ minh câu xin ai điều gì. Đây là tinh tỉnh của Từ Vì.
+0.310	0.113	0.021	352
+0.497	0.116	0.197	TRING CHẤU TỪ VỊ ĐẢU SỐ - TẾ HÓA PHÁI

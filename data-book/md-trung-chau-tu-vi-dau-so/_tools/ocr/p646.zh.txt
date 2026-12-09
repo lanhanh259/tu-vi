@@ -1,0 +1,65 @@
+0.142	0.937	0.700	can phai kiem tra cung tat ach; nhat dinh phai tim ra mot so tinh he
+0.142	0.915	0.700	tur tinh ban, du de giai thich tinh chat phoi hgp cua cung menh va
+0.142	0.894	0.528	cung phic dirc, sau do moi co tha dura ra luan doan.
+0.218	0.871	0.491	Duroi day ching toi xin dura ra mot vi du thuc te：
+0.218	0.850	0.624	Hinh 257 la tinh ban cia mot ni menh. Cung menh Thien Co
+0.144	0.829	0.700	Hoa Khoa, Thai Am Hoa Loc, hpi Thien Ding Hoa Quytn d cung tai
+0.144	0.807	0.700	bach, la "Hoa L6c, Hba QuyEn, Hoa Khoa hoi"， trong Dau S6 la mot
+0.144	0.785	0.698	ket cau rat tot. Nhumg cung phic dirc co Cu Mon Hoa Ki; hoi hop
+0.144	0.763	0.700	voi cung phu the gip hai sao dao hoa Hong Loan, Ham Tri; doi cung
+0.142	0.741	0.700	（hirc cung tai bach） lai gip Thien Dieu. Tinh he co ket cau dang nay
+0.144	0.719	0.698	bieu thi kha nang do sinh hoat hon nhan gay nen su dau kh6 tinh
+0.144	0.698	0.575	than, vi vay can phai kiem tra td hop sao d cung phu the.
+0.148	0.661	0.051	TUNG
+0.296	0.658	0.099	TI PHUTHE
+0.456	0.659	0.123	NGO HUYNH DE
+0.626	0.659	0.035	MUI
+0.665	0.659	0.062	MENH
+0.772	0.660	0.068	M THAN
+0.148	0.648	0.095	Va Khie binh
+0.322	0.647	0.113	Thhi Duomg mitu
+0.505	0.648	0.089	Thiea Phi mids
+0.674	0.647	0.138	Thitn,Ce binh （Khon）
+0.143	0.628	0.107	BrLEwto mhen
+0.320	0.635	0.064	Loe T&n
+0.501	0.635	0.078	Kinh Duong
+0.676	0.635	0.121	Thai Am hinh （Loc）
+0.324	0.623	0.072	Hbng Loan
+0.675	0.623	0.056	Dis Kitp
+0.324	0.612	0.053	Him Tri
+0.148	0.592	0.076	TAI BACH
+0.148	0.586	0.168	Takg含rt eieh （Qurelry
+0.674	0.592	0.074	PHU MAU
+0.803	0.593	0.039	DAU
+0.674	0.582	0.074	Ti vibinh
+0.145	0.569	0.077	Thien Ditu
+0.673	0.569	0.109	Tham Lang binh
+0.148	0.525	0.072	TAT ACH
+0.275	0.525	0.041	MAo
+0.673	0.527	0.090	PHOC DUC
+0.676	0.521	0.164	ERGPNE （KfTUAT
+0.148	0.459	0.074	THIEN DI
+0.261	0.459	0.146	N.DAN GIAO HOU
+0.448	0.460	0.138	SUU SVNGHIEP
+0.647	0.459	0.125	TI DIEN TRACH
+0.807	0.460	0.035	HGI
+0.154	0.446	0.068	Die Khong
+0.326	0.446	0.113	LItm Triob vpng
+0.503	0.448	0.113	Thite Luong mida
+0.673	0.448	0.117	Thlta Tuog binh
+0.326	0.436	0.088	Tlr Sat mitu
+0.499	0.435	0.064	Hba Tinh
+0.503	0.423	0.066	Thitn Hinh
+0.503	0.412	0.053	Thita Hi
+0.474	0.387	0.076	H.257
+0.218	0.347	0.626	Thai Duong, Loc Ton toa thi cung phu the, chong chang
+0.146	0.323	0.698	ngheo. Nhumg hoi hop Cu Mon Hoa Ki, xau nhat con hoi hop Thien
+0.146	0.300	0.698	Luong Thien Finh, them sao Hoa Tinh doi cung （tirc cung su
+0.144	0.279	0.637	nghiep）. T6 hop tinh he nay bieu thi khong co duyen vg chong.
+0.220	0.257	0.624	Nhumg "'khong co duyan va chong" co toi may loai tinh chat. Vi
+0.144	0.235	0.700	du nhu phu the khong cing chi hurong gap nhau it ma xa nhau nhieu；
+0.145	0.215	0.697	chong co tinh nhan ben ngoai; choing mac nhieu benh, v. v... MuGin
+0.145	0.192	0.697	quyet dinh thuoc loai tinh chat nao, chi xem 12 cung cia menh ban
+0.144	0.170	0.682	khong cach nao gihi quyet duoc, ma cin phai xem dai van va lunien.
+0.143	0.131	0.227	KHAM THLEN GEM BI CAP
+0.797	0.129	0.037	651

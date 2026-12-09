@@ -1,0 +1,28 @@
+0.216	0.905	0.056	VAn Xincm
+0.216	0.828	0.045	NOBOT
+0.320	0.828	0.033	TIEN
+0.647	0.828	0.056	PIUTH
+0.755	0.828	0.030	DAU
+0.216	0.815	0.063	Thai Dwees
+0.651	0.805	0.052	Vin kte
+0.212	0.737	0.141	CIANLOC MAO
+0.743	0.738	0.042	TUAT|
+0.647	0.730	0.067	2228
+0.271	0.520	0.520	Cung menh cia dai van （tire cung tir nir cia nguyin cuc） co
+0.204	0.498	0.587	can Gidp khitn Liem Trinh Hoa Loc cung dftn trach cia dai vin
+0.208	0.475	0.584	（tic cung menh cia nguyin cuc）， Phh Quin Hoa Quyin d cung
+0.212	0.453	0.580	huynh de cin dai van （tire cung tai bach cia nguyen cuc）， Va Khdc
+0.212	0.430	0.580	Hon Khoa d cung tit ach cua doi vin （tirc cung quan Ioc cua nguyen
+0.212	0.410	0.584	cuc）； Hon Quyin ［nim sinh］ 6 d6i cung Ia cung thien di cia dai vin
+0.212	0.387	0.580	（tire cung dfen trach cua nguyen cuc）， Hoa Khoa ［nam sinh］ o cung
+0.212	0.363	0.580	huynh de cua dai van （ttirc cung tai bach cua nguyen cuc）， ket ciu
+0.212	0.343	0.472	dang niy se khitn trong dai van niy co kit qua the nao？
+0.275	0.320	0.517	Nhu vira moi die cap o tren, khi cam mot menh ban trong tay
+0.212	0.300	0.580	trudc tien phai xem "tuong" cia no. Lay menh bin nay lam vi du.
+0.212	0.277	0.580	trong 12 cung bat ke tuong tu hoa d dau, ching cang da dhitm 5
+0.212	0.253	0.580	cung. Day tic la noi, nguoi co cung tur hoa cang nhieu, doi ngudi
+0.212	0.232	0.576	thang trim bitn dong cing Ion. Con vin de cat hung t6t xsiu theE nio，
+0.212	0.208	0.580	cin phai phoi hop voi hanh han hau thien mi dinh, nhung buoc dau
+0.212	0.187	0.580	co the xac dinh rang, da co ty hba tirc se co thay doi bitn dong, thong
+0.212	0.167	0.394	thurong chi ve gip nhieu dieu khong thuan Ipi.
+0.271	0.143	0.520	Ke din, xem can nim sinh roi o cung nio tren menh ban de

@@ -1,0 +1,52 @@
+0.202	0.937	0.115	Co ca noi：
+0.207	0.916	0.185	巨门庙旺遇天机，
+0.203	0.890	0.189	高节清风世平棒，
+0.203	0.866	0.189	学就一钥腾达去，
+0.207	0.845	0.186	巍巍德业震华夷.
+0.205	0.820	0.113	Phien am：
+0.205	0.797	0.372	Cr Mon miti wugng ngo Thien Co，
+0.207	0.774	0.326	Cao tiet thanh phong the han hi，
+0.207	0.750	0.341	Hoc hou nhat triei ding dat khir，
+0.207	0.726	0.383	Nguy nguy dicc nghitp chan Hoa Di.
+0.207	0.700	0.130	Dich nghia：
+0.207	0.678	0.405	Cu Mon mieiu vuong gip Thien Co，
+0.205	0.655	0.379	Tiet nghia thanh cao hieim co doi，
+0.205	0.632	0.402	Hoc dimg dau trieu than vinh hien，
+0.203	0.606	0.450	Dirc nghifp nguy nga khiep moi ngudi.
+0.131	0.565	0.095	PHiCDic
+0.228	0.563	0.033	TI
+0.320	0.563	0.158	DIEN TRACH NGO
+0.513	0.564	0.154	SVNGHIEP MUT
+0.708	0.565	0.136	GIAO HOU IHAN
+0.131	0.550	0.121	Thitn Luong hdm
+0.320	0.550	0.109	Thlr Sat nrmg
+0.710	0.550	0.109	Lilm Trialmddu
+0.129	0.493	0.140	PHV MAU THIN
+0.129	0.480	0.078	Ti Vi binh
+0.320	0.488	0.273	Cu Mon va Thitn Co ddng cung
+0.708	0.491	0.124	THIEN DI DAU
+0.131	0.467	0.136	Talea Tutag womg
+0.129	0.422	0.117	MENH MAO
+0.716	0.416	0.107	ATACH TIIA
+0.137	0.407	0.097	TaleaCa ngnx
+0.138	0.398	0.082	y Mon miei
+0.717	0.405	0.086	MA Qmln vm
+0.144	0.358	0.064	UYNH DI
+0.228	0.355	0.043	DAN
+0.142	0.347	0.088	ham Lang bln
+0.316	0.355	0.133	PHU THE SUU
+0.509	0.352	0.101	TUNG TI
+0.710	0.351	0.074	TAI BACH
+0.318	0.341	0.115	Taal Durwg hdm
+0.318	0.331	0.099	Tai Ammidu
+0.517	0.336	0.094	Ya Khde nuo
+0.710	0.339	0.092	Taua Ddagmii
+0.519	0.326	0.085	Tle Phim
+0.466	0.275	0.076	H. 112
+0.203	0.233	0.651	Tarh hinh "Thien Co, Cu Mon' dong cung co hai boai M ho
+0.125	0.210	0.725	Sung Mio, hal la d cung Dalu. Co nhan danh gia la Thvien Co va Cy Me
+0.123	0.188	0.725	Cing o MaO DaL,at t nghiAp suy sup ma ban than t humg thinkr （Deh
+0.125	0.166	0.721	Goe di Ce Min difng Cu Mio DRiu, tif thati to mhrt l hnurg 天飯与E1月k
+0.125	0.143	0.719	卵面，必退租而自兴）："Thien Ca Cu Min & Dau hoa calr di gip 幽g
+0.123	0.121	0.721	cing khndng vinh”（机巨西上化吉者，纵適时富也不來 CO CH Dtu tup
+0.122	0.081	0.240	KHAM THIEN GIAM BI CAP

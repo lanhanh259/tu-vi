@@ -1,0 +1,32 @@
+0.140	0.937	0.337	một người nhưng thiêu hòa mục.
+0.214	0.918	0.538	Liêm Trinh và Phá Quân đồng độ thì chi một người.
+0.211	0.874	0.411	(15) Ánh hưởng của các sao phụ, tá, sát
+0.207	0.829	0.105	- Lộc Tồn
+0.209	0.807	0.647	Lộc Tồn nên ở cung vượng, không gặp tứ sát, Địa Không, Địa
+0.136	0.782	0.507	Kiếp, chủ về trong anh chị em có người quý hiên.
+0.209	0.763	0.643	Nếu có Trưởng Sinh đồng độ thì có duyên tốt với anh chị em.
+0.209	0.741	0.647	Có Thiên Mã hội hợp thì trong anh chị em có người phát đạt
+0.135	0.716	0.113	ở nơi khác.
+0.203	0.674	0.125	- Thiên Mã
+0.207	0.650	0.647	Thiên Mã có sao phụ tá cát hội hợp, anh chị em tuy ở tứ tán
+0.133	0.628	0.285	nhưng có giúp đỡ lẫn nhau.
+0.209	0.605	0.643	Nếu các sao cát và hung cùng tụ hội thì chủ về có anh em
+0.136	0.582	0.719	khác mẹ, hoặc anh chị em chia thành hai phe. Sao cát mà hữu lực, thì
+0.136	0.560	0.702	chỉ chủ về có một số thì xa cách, một số thì thường qua lại với nhau.
+0.203	0.515	0.097	- Tà Phụ
+0.207	0.491	0.645	Tà Phụ gặp cát tinh, thì chủ về được anh em trợ giúp; nếu gặp
+0.133	0.469	0.534	tứ sát, hình, kị thì chủ về bị anh chị em làm liên lụy.
+0.205	0.446	0.647	Tà Phụ gặp Địa Không, Địa Kiếp, lại gặp các sao sát, kị, chủ
+0.133	0.425	0.719	về tình cảm vốn tốt đẹp nhưng bỗng nhiên xảy ra thay đổi; hoặc anh
+0.133	0.402	0.275	chị em gặp tai nạn bất ngờ.
+0.203	0.358	0.109	- Hữu Bật
+0.197	0.334	0.660	Hữu Bật gặp "Vũ Khúc, Thất Sát", gặp thêm sát tinh, chủ về
+0.133	0.313	0.721	có hình khắc. Nếu cung phụ mẫu gặp các sao đào hoa, thì chủ về anh
+0.131	0.292	0.134	em khác mẹ.
+0.207	0.266	0.649	Hữu Bật gặp Địa Không, Địa Kiếp, Hóa Ki, nhiều sát tinh thì
+0.135	0.248	0.185	không có anh em.
+0.203	0.202	0.142	- Văn Xương
+0.209	0.179	0.647	Văn Xương gặp Thiên Phú, Tả Phụ, Hữu Bật thì được anh chi
+0.135	0.159	0.130	em giúp đõ.
+0.131	0.111	0.043	356
+0.458	0.109	0.396	TRUNG CHÂU TỪ VI ĐÂU SÔ - TAM HỢP PHẢI

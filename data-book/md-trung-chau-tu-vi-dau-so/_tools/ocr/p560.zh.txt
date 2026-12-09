@@ -1,0 +1,61 @@
+0.209	0.938	0.150	-Dich nghia：
+0.213	0.917	0.640	Cv Mon.， Thien Dong, Thien Luomg, xung ma con hii hop u
+0.137	0.887	0.196	gudi co tainang.
+0.211	0.866	0.121	- Chu giai：
+0.216	0.845	0.634	Can phai an menh d cung Than vo chinh dieu,doi cung.n
+0.137	0.824	0.713	'Thai Duong, Cu Mon"， cung Ticd "Thai Am, Thien Ding".cung
+0.138	0.798	0.710	Thin cd "Thien Co, Thien Luong" den hoi hop, con phai la ngrn
+0.138	0.775	0.610	sinh nam Dinh, dugc cat hba mdi ding. （Xem hinh 200）
+0.140	0.728	0.053	TU NO
+0.299	0.732	0.108	TI PHU THE
+0.474	0.733	0.041	NOO
+0.522	0.734	0.097	HUYNH DP
+0.671	0.734	0.035	MUI
+0.719	0.732	0.047	MENH
+0.138	0.714	0.088	Ti ViwnmR
+0.719	0.719	0.060	VIn Khue
+0.819	0.727	0.027	THiN
+0.139	0.703	0.093	Thle Stn binh
+0.137	0.657	0.087	TAI BACII
+0.279	0.653	0.528	THIN Sinn eie. Thin.ngdly 20. thang 1, nam Dim 220o ka
+0.819	0.655	0.029	W
+0.138	0.643	0.156	Thlln Ca mdu （Khos）
+0.329	0.641	0.156	（Hoi. Mao, Mui）
+0.138	0.631	0.138	Thitn Luomgvutmg
+0.719	0.634	0.094	LuPm Triah Aba
+0.331	0.625	0.384	Chu ve co tai nang. co the duong danh d
+0.330	0.607	0.103	nudc ngoai
+0.138	0.584	0.082	TAT ACH
+0.267	0.586	0.055	MAO
+0.719	0.586	0.078	PHUC DUC
+0.819	0.586	0.031	TuAi
+0.138	0.572	0.125	Thifn Tubng /dm
+0.138	0.513	0.080	THIEN DI
+0.281	0.513	0.142	DAN CIAO HOU
+0.480	0.512	0.144	SUU SV NCHIEP
+0.690	0.512	0.119	TI DILN TRACH
+0.828	0.513	0.023	煮
+0.138	0.499	0.132	Thal Duong vusmx
+0.333	0.500	0.103	va Khde milu
+0.522	0.498	0.181	|Talbo Plrg norse （Quydr）
+0.719	0.499	0.099	ThiaPhimes
+0.138	0.487	0.132	Cy Mon midu （Ki）
+0.331	0.486	0.123	Tham Lang midu
+0.522	0.487	0.152	Thal Am midu （L.oc）
+0.138	0.473	0.068	Linh Tinh
+0.522	0.472	0.070	Hou BAr
+0.138	0.460	0.051	Ta Phu
+0.483	0.429	0.082	H.200
+0.209	0.383	0.173	-Nguyen vin：
+0.218	0.360	0.329	巨门守命，三合然凑必道火厄.
+0.213	0.334	0.524	Cu Min thii menh, tam hop sdt tdi tat bao hba dch.
+0.209	0.312	0.154	-Dich nghia：
+0.214	0.286	0.604	Cy Mon thi menh, tam hop co sat tinh at se bi hba hoan.
+0.209	0.265	0.126	- Chi giai：
+0.211	0.239	0.628	CAp Kinh Duong, Linh Tinh hohec gip Hba Tinh,Da La mdilbin
+0.209	0.194	0.169	-Nguyen van：
+0.216	0.169	0.253	巨门守兄弟，骨肉参商.
+0.211	0.142	0.482	Cu Min thi huynh df, cot nhuc tham thuomg.
+0.207	0.122	0.153	•Dich nghia：
+0.209	0.095	0.523	Cu Men thi cung huynh de, cat nhuc bat hoa.
+0.141	0.064	0.238	HAM THIEN GIAM BI CAP

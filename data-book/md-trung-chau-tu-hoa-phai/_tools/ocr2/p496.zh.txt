@@ -1,0 +1,32 @@
+0.308	0.919	0.387	trong cung c6 Hioa Ki hofc huung tinh kikc, deu se sinh ra iuc phong
+0.308	0.899	0.387	toa. Cic cung Thin, Tuit, Sinu, Mii khning c6 lue tiel cht d5i v6i
+0.305	0.877	0.387	hung tinh, nhurg lgi c the lam giim Iuc tac ding cia H6a Kj/
+0.308	0.855	0.387	Nhumng dimg thiy H6a Ki thi nhat dinh cho lh difm hung: vi du nhu.
+0.308	0.835	0.387	Nic Hoa Lix o "ngh cung'， Hoe Ki cing o ngi cung"， lic huc tic
+0.308	0.811	0.310	aong cua Hon Ki bi yeu di, thi thanh quh cing se giam.
+0.346	0.791	0.349	Thuoc tinh ngi hinh cia Kinh Duong la duong kim cia
+0.305	0.771	0.390	Canh kim （con co chat duong hoa）： mh Din, Than, TL Hoi la dat
+0.305	0.749	0.387	Truong Sinh cia hoa, thiy. kim, mic cing lh dat Lim Quan cia
+0.305	0.729	0.390	duong mfe （Gisp mos）， duong kim （Canh kim）， duong hoa （Binh
+0.308	0.705	0.385	hoa）， duong thiy （Nhim thiy）. Trong quan nifm khkic hop cin thien
+0.305	0.684	0.387	dia hin tinh, khdng cho phdp cung Lim cho sic manh cia Kinh
+0.305	0.662	0.387	Duong bieh dang khi nhfp vbo cung vi cing thobe duong khi; neu
+0.305	0.640	0.387	khing. se khitin cic sao d trong cic cung Din, Thin, TL Hoi khong
+0.305	0.620	0.387	cach nho "sinh tin'， dly li dung thm tinh toln cia c6 nhin lic mang.
+0.308	0.596	0.385	Kinh Duong dua vho minh bin Diiu S5, bof vi thin dia khong hoin
+0.305	0.576	0.185	toain Lh vo tinh sit phat tieu difu.
+0.349	0.554	0.344	Nga hanh cia Di La thufe am kim （TAn kim）： con Ti, Nge.
+0.305	0.532	0.387	Mio, Diu la Sm thay （Qug thiy）. am Binh （Dinh hoe）， Sm mfe （Ae
+0.305	0.507	0.385	mie）， im kim （Tan kim）， dhy L dit Mlfe Dus cie mos, kim. hon，
+0.305	0.488	0.385	thiy: nhung quan trong hon, day lh dat DE Vuong cia thay, hoa，
+0.305	0.466	0.387	mic, kim, cing lh cung vi c6 thufx tinh ngi hinh rat "thuin".Di luc
+0.305	0.443	0.387	bgo phit cia Di La khong Kin bing Kinh Duong, nhung tinh chat
+0.305	0.423	0.387	“sbt phat tieu difu cian6 keo dai hon Kinh Duong Neu G trong chc
+0.305	0.401	0.387	cung Ti Ngo. Mio, Dlu thi cing se khilin cic sao niy khing clch
+0.305	0.380	0.087	nao "sinh tdn-，
+0.346	0.355	0.344	Cing vi Kinh Duong, Lik Ton, Di La se lam cho cung vi bi
+0.305	0.335	0.387	bitn chat, nen cing Lim tinh cia chic sao trong cung xay ra tinh trang
+0.305	0.313	0.387	“dot bitin" sirc manh qus Nin: cho nin sirc mgni cia chc sao Kinh
+0.305	0.291	0.385	Duong. Da La, Loc Ton Ion hon Tir Vi Thien Phu rat nhieu, khing.
+0.305	0.271	0.385	the luin ngang voi chc hung tinh nho His Tinh, Linh Tinh, Thien
+0.303	0.251	0.036	Hinh

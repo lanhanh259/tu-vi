@@ -1,0 +1,37 @@
+0.137	0.935	0.594	thẻ rất tốt. Cho nên cần phải cân nhắc thật ti mi, cần thận.
+0.211	0.913	0.643	Luận đoán cung phu thể của đại hạn hoặc lưu niên, ngoại trử
+0.136	0.891	0.717	tham khảo tiết này, còn cần phải tham khảo tính chất của tinh hệ thủ
+0.135	0.870	0.717	cung phu thê, bạn đọc có thể tham khảo ở tiết "Tính chất cơ bản của
+0.136	0.846	0.300	các sao" trong chương 3 này.
+0.209	0.803	0.099	(1) Từ Vi
+0.209	0.780	0.643	Chủ về người phối ngâu có tính gia trưởng, tính thống trì, mà
+0.133	0.758	0.721	cũng có tinh thần trách nhiệm; Từ Vi Hóa Quyền, chủ về vợ đoạt
+0.133	0.736	0.723	quyền chồng, hôn nhân tuy không như ý nhưng không dễ nói lời
+0.133	0.713	0.719	chia lí. Gặp cát tinh, nữ mệnh chủ về chồng vinh hiển, nam mệnh
+0.133	0.690	0.721	chủ về vợ có khí khái đàn ông. Gặp hung tinh, thì nội tâm đau khổ
+0.133	0.669	0.359	nhưng bề ngoài vẫn khoan dung.
+0.207	0.647	0.645	Từ Vi độc tọa ở hai cung Tí hoặc Ngọ, không có cát tinh, chủ
+0.133	0.626	0.721	về gần nhau thì ít mà xa nhau thì nhiều, hoặc bằng mặt mà không
+0.133	0.602	0.723	bằng lòng, hoặc có xu hướng hay hứng thú khác nhau, hoặc người
+0.133	0.580	0.721	phối ngầu bị ám tật. Từ Vi ở cung Tí thì người phối ngẫu có tính
+0.133	0.558	0.721	hướng nội, Từ Vi ở cung Ngọ thì người phối ngẫu có nghề nghiệp
+0.133	0.535	0.544	đặc biệt. Nữ mệnh nên lấy chồng lớn tuổi hơn mình.
+0.205	0.512	0.649	"Từ Vi, Phá Quân", phần nhiều lấy vợ lớn tuổi hơn mình, còn
+0.133	0.490	0.721	chủ về nạp thiếp, hoặc có tình nhân bên ngoài. Nữ mệnh nên lấy
+0.133	0.468	0.721	chồng lớn tuổi hơn mình. Chủ về vợ chồng gần nhau ít mà xa nhau
+0.133	0.446	0.337	nhiều, hoặc có sóng gió, trắc trờ.
+0.205	0.424	0.649	"Từ Vi, Thiên Phủ", nội tâm thường có tâm sự giấu kín; chủ
+0.133	0.400	0.538	vẽ hôn nhân muộn, nhưng có thể sống đến bạc đầu.
+0.205	0.379	0.649	"Từ Vi, Tham Lang", vợ có chí đàn ông, khó tránh hình khắc,
+0.133	0.357	0.721	nên kết hôn muộn; người phối ngẫu nhiều tài nghệ, có tình cảm thú
+0.133	0.334	0.725	vị. Gặp sát tinh thì trăng gió; gặp đào hoa thì có tình nhân bên ngoài,
+0.133	0.311	0.721	rơi vào mê lộ nhưng cuối cùng biết quay trở về. Nếu cung phu thê vô
+0.133	0.289	0.721	chính diệu, đối cung có "Tử Vi, Tham Lang", mà tứ sát cùng chiếu
+0.133	0.267	0.723	cung phu thê, Kinh Dương và Linh Tinh lại đồng độ với "Tử Vi,
+0.133	0.244	0.550	Tham Lang", thì trái lại, không có niềm vui gia đình.
+0.207	0.223	0.647	"Từ Vi, Thiên Tướng" ở hai cung Thìn hoặc Tuất, là "Thiên
+0.136	0.200	0.719	La, Địa Võng", dễ xảy ra thay đổi bất ngờ. Vợ tuy có thể giúp chồng
+0.136	0.178	0.719	về sự nghiệp nhưng bạc tinh. Nên kết hôn muộn. Nam mệnh nên lấy
+0.136	0.157	0.127	vợ nhỏ tuổi.
+0.136	0.110	0.037	260
+0.472	0.113	0.382	TRUNG CHÂU TỨ VI ĐÂU SỐ - TAM HỢP PHÁI

@@ -1,0 +1,35 @@
+0.351	0.919	0.172	Cung tai bach co Thai Duong
+0.349	0.899	0.346	Thai Duong la sao quan quy quang minh Joi lac, trong danh
+0.308	0.877	0.387	khong trong Igi, chi ve guy khing chi ve phi: hom nia con khang
+0.308	0.854	0.387	Khai, rong rai, o cung vuong （hir cung Din den cung Ngo） cing co
+0.310	0.833	0.382	khi ning lh nguoi lam tieu tin tin bec, phai chi y difu tiet chi thu，
+0.310	0.813	0.385	cin dE phong vi ban be ma hao tin ten bec; thich hop Lam cfc nghe
+0.308	0.791	0.387	nghitp nhu giso chirc, mju dich, tur phap, bic st y ta, bao hifm, van
+0.308	0.771	0.385	hoa xult bin. Thong thuimg, c6 the vin dung tling tam vE chuyen
+0.308	0.753	0.156	mon cia minh dE kitm tifn
+0.349	0.704	0.154	Cung tai bach co Va Khac
+0.349	0.684	0.344	Va Khic lh sao chinh tii qug tifn bac, con gibl quin l tl
+0.308	0.662	0.385	chinh, ho rit rhay bein trong chuytn dinh hoi co hoi kitim tien, o dau
+0.308	0.640	0.385	co the kiti tien la ho iQi tot, ml con thho vat, khong ngai gian kho.
+0.310	0.620	0.382	Pham cic nghe nghitp Iien quan dihn kim thubc, hofc tien te, qudn Ei
+0.310	0.598	0.382	tai chinh chimng khoan, kim cuong. dh quy. nu trang vang bac... deu
+0.308	0.576	0.385	rat thich hop. Va Khdc rat so Hoa Ki, nfu ghp Hoa Ki t6t nhat la nen
+0.310	0.552	0.205	tranh Lamn cong vitc quan li tas chinh
+0.349	0.510	0.172	Cung tai buch co Thitn Ding
+0.349	0.488	0.344	Thitn DSng lh phiac tinh, mln cam va hay thay dol. da thi da
+0.308	0.468	0.385	nghe, kha bi dong, bdo thd, thifu tich cuc, khing nen kinh doanh
+0.310	0.446	0.382	ouon bin, nen phat trien ve phuong ditn vin hoa, nghe thuat. giao
+0.308	0.423	0.385	duc, im thuc, du lich, nginh gihi tri hobe gibo duc Su nhi: chi cin co
+0.308	0.402	0.385	Ien quan din an uling, vui chot, duing sinh, Iam cho tinh thin vui
+0.308	0.380	0.269	ve... dfu pha hop voi tinh chat cia Thiin Ding.
+0.349	0.337	0.167	Cung tai baci co Liem Trink
+0.349	0.315	0.344	Liemn Trinh la sao dao hoa thit, tu duy te nhi giac quan tht
+0.308	0.293	0.387	sdu nhay ben, rat gioi quin li tai chinh. Vin hognh tai va vin thien
+0.310	0.271	0.382	tai （tire tien thu nhap khing thuing xuyin） khing ytu: minh tgo si
+0.310	0.249	0.382	theo duoi cong vife co thu nhap cao dE thos min himg thi, thj hieu
+0.308	0.227	0.385	cia minh va co cufe sing voi chat lurng cao. Phan nhieu deu la
+0.308	0.205	0.385	ngubi gioi van dung tri tue, thi nang, va sing kien de kiem tien，
+0.308	0.184	0.385	thuing & trong hoan cinh cing the c6 tinh canh franh cao d3. Rat
+0.308	0.162	0.385	thich hiop woi cac nghe nghitp ben quan din nghe thuit bieu din，
+0.308	0.113	0.023	234
+0.495	0.120	0.197	TRLNG CHAU TO WI DAU SO-TC HOAPHAT

@@ -1,0 +1,39 @@
+0.349	0.919	0.344	• Cung tir nir cia nguyen cuc tr H6a Ki， （nhur can At khitin
+0.308	0.899	0.385	Thai Am Hoa Ki）， cin cung hir nit cia dai vin tu H6a Quyin, tu H6a
+0.308	0.875	0.385	Ki （nhu can Dinh khitin Thien D6ng Hoa Quytn, Cur Min H6a Ki）. la
+0.305	0.854	0.387	ytuong duyen bec woil con gai, con gai de xay ra chuyin khong may.
+0.346	0.832	0.346	• Neu Pha Quin ding cung voi sit tinh o cung tir nG, la chi
+0.308	0.813	0.385	vE khong c6 con trai, hoic c nhumg la "pha gia chi tir. Sao nay rat
+0.308	0.790	0.387	thich ding cung voi Tir Vi, Lie TOn; tnube tiln phai xem Phs Quin d
+0.308	0.768	0.338	cung vinio, Mio Diu la lec him, cbe cung vi ctn lai deu cft
+0.349	0.746	0.346	• NG menh, cing mfnh co Phs Quln, Vin Xuong la chi vE
+0.305	0.726	0.387	hinh khic con cai, khing thaong yfu con cil: nfu cung menh them
+0.308	0.702	0.385	Bach H5, cung tir nir Iai ghp H6a Ki vh sit tinh, lh chi ve duyen con
+0.305	0.680	0.080	chi khong tot
+0.346	0.658	0.346	• “Sit Pha Tham' nhip cung tir na, dlc bift Ia truong hop
+0.308	0.640	0.387	mot trong ba sao nay doc toa, trubc tien phai xem cung menh the
+0.308	0.616	0.385	nio. NEu cic sao d cung mfnh binh binh, chc sao d cung tir nG
+0.305	0.594	0.387	nhap mitiu. phSn nhieu lh con hon cha; nfiu cic sao d cung mfnh
+0.308	0.571	0.385	mifu vuong con cic sao o cung ti na him nhugc. phin nhieu la
+0.308	0.551	0.385	"phd gia chi tur; nfu cung minh manh md cung tir nar cang manh，
+0.308	0.529	0.182	la cha con deu cit Ioi. Nhung
+0.487	0.529	0.205	“Sit Ph& Tham' mi nhip cung tir
+0.305	0.507	0.387	nG. phin nhifu cufe doi cia con cli se nhifu thing trim, nfu gip
+0.308	0.487	0.385	nhuoc cung con gip sat tinh, phsn nhifu dh yfu mang hofc cudc
+0.308	0.463	0.090	doi ching ra gi，
+0.346	0.441	0.346	•NG menh thube mnfnh cach "Nhjt Nguyft phin bsi"， Thien
+0.305	0.421	0.315	Khoi, Thien Vift o cung tir nd, chi vE c6 con chjm la t6t.
+0.346	0.397	0.346	• Thhi Duong o vuyng dija, ding cung voi Kinh Duong, Dia
+0.305	0.375	0.321	Khong, Dia Kitp cung tir nd, la chi vE co nhifu con cail.
+0.346	0.355	0.346	• Thsi Duong 6 mitu dia toa thi cung ti nit, la chi vE co
+0.305	0.333	0.185	nhieu con, duyen con cai khd tot.
+0.344	0.311	0.349	• Thitn Tudng nhip cung ti nit 6 Mho hole Diu, la chi ve di
+0.305	0.290	0.174	co con khic cha （hay khkc me）.
+0.346	0.268	0.346	- Tham Lang ding cung voi Vin Xuong Hba Ki nhip cung tir
+0.305	0.246	0.185	ni. phin nhieu khing co con chi.
+0.346	0.226	0.346	• Thien Khoi, Thitn Vift o cung tir nit, la con chi uru ti, duyin
+0.305	0.202	0.118	cn chi cing ioe dep
+0.349	0.184	0.341	• Cung tie ni o6 Thii Duong （his） ding cung v6i Kinh
+0.308	0.163	0.385	Duong （kim） （hose Thai Duong cit hia o ham dijs gap Kinh Duong）.
+0.305	0.114	0.023	194
+0.492	0.120	0.197	TRENG CRAt TEVI DAU SO-TO HOA PLAI

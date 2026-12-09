@@ -1,0 +1,30 @@
+0.349	0.918	0.344	Cung mệnh có Thái Âm đồng cung với Tí Phụ hoặc Hữu
+0.310	0.897	0.026	Bật:
+0.349	0.874	0.346	Dù Thái Ảm có cá tính dịu dàng, không thích gây sự chú ý
+0.308	0.852	0.385	của mọi người, nhưng bản thân nó cũng là một "tải tinh" (sao tiên
+0.310	0.830	0.382	tài), giỏi vận dụng tiên bạc. Trường họp có Tả Phụ hoặc Hữu Bật
+0.308	0.808	0.385	đỗng cung, có thể dùng phương thức hợp tác để tạo dựng co nghiệp.
+0.310	0.788	0.382	Nhưng đõi với họ, giữa công danh và tiên bạc, tiên bạc mỏi là thủ
+0.308	0.768	0.385	nhìn thấy được, có con số cụ thể đáng để cho theo đuối, còn những
+0.308	0.744	0.341	thức khác đêu là hư danh, có cũng được không có cũng xong.
+0.349	0.700	0.164	Cung mệnh có Kinh Dương:
+0.349	0.678	0.344	Có tác phong rất quả quyết và có lực xung kích. Đây là một
+0.308	0.657	0.297	trong những điêu kiện phải có để sắng lập co nghiệp.
+0.349	0.613	0.179	Cung quan lộc có Kinh Dương:
+0.349	0.591	0.344	Có dũng khí và khi chất của đại tướng, để tạo ra uy tín của
+0.308	0.569	0.169	người làm công việc lĩnh đạo.
+0.351	0.524	0.174	Cung tải bạch có Kinh Dương:
+0.349	0.502	0.344	Có năng lực xung phá và khai phá lãnh vức mới, dù phải tiêu
+0.310	0.481	0.149	xải tiến thì cũng sẽ dè xén.
+0.349	0.436	0.159	Cung mệnh có Hóa Quyền:
+0.349	0.414	0.344	Rất tự phụ và có lòng tự tin, có hùng tăm tráng chí để trải qua
+0.349	0.350	0.174	Cung quan lộc có Hóa Quyền:
+0.349	0.328	0.344	Không xem trọng hình thức lễ nghi phiên toái, rất có tinh
+0.310	0.306	0.385	thân trách nhiệm, luôn làm việc theo nguyên tắc thực sự cầu thị, có
+0.310	0.283	0.100	khí thế quyền uy.
+0.351	0.242	0.167	Cung tài bạch có Hóa Quyền:
+0.349	0.219	0.344	Có tính chuyên nghiệp, có tinh thần trách nhiệm, có thế gảnh
+0.310	0.199	0.382	vác mọi thứ đễ hoàn thành sử mệnh, là người thực hiện việc khai
+0.310	0.175	0.251	phá lánh vực mới, có dũng khí, dám làm thủ!
+0.308	0.113	0.079	THIÊN CƠ LIỆN
+0.667	0.106	0.021	507

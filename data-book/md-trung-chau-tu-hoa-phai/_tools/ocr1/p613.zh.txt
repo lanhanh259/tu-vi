@@ -1,0 +1,37 @@
+0.212	0.920	0.576	lam huing luong, khong nen sing lap co nghiep , sinh hoat vg chong
+0.216	0.898	0.572	giin nhau it ma xa nhau nhieu, hoic ngubi phoi ngau thuong hay
+0.212	0.877	0.093	odn traich.
+0.268	0.853	0.520	（10） Nguoi co sao Hoa Ki ［nim sinh］ toa cung dien trach, tinh
+0.212	0.832	0.572	tiet kiem, mhe ne gia dinh, hao phi nhieu tam luc cho vifc nha，
+0.212	0.812	0.576	khong co y thira kt to nghiGp, luon mubn kitim tien dE tu tsu sin
+0.212	0.787	0.576	nghiep, nhumng mua nha Tan diu de xay ra chuyin khong thuan loi
+0.208	0.765	0.375	hose thi phi noi d kha hon logn, con chhu it.
+0.264	0.743	0.524	（11） Ngui cb sao Hoa Ki ［nam sinh］ toa cung phic dirc,chia
+0.212	0.722	0.576	quan, dhu oe be thc, li suy nghi khong thong, tieu xai tien loan xa, tur
+0.212	0.698	0.572	tim phfen nao, chiip tnrde quan nifm cia minh, chuong hur vinh，
+0.212	0.678	0.576	ham huonig thu. khong c phiie sim to tien, da bi tinh trang chi nhieu
+0.212	0.653	0.160	hon thu, ting duc.
+0.268	0.630	0.517	（12） Nguil co sao Hoa Ki Inim sink） toa cung phu mau, hieu
+0.216	0.608	0.565	thuin voi cha me, rit quan tim cham sbc cha me, nhung khong hor
+0.212	0.587	0.576	tinh voil cha me: cha me vat vh nhitu, hurdmg thu it, lam nhan vien
+0.212	0.565	0.364	cng vu thing tihn khong d& mi con vit va.
+0.271	0.520	0.517	Hoa Ki hau thien Ia can cung phi H6a Ki nhap vio cung nao
+0.219	0.498	0.565	t6. Vi du nhur cung menh cia nguyen cuc phi Hon Ki, vi thude hau
+0.216	0.477	0.569	thien, cho nen cung menh phi HGn Ki bst lugn nhap cung nbo cang
+0.216	0.455	0.572	chi ve co hanh vi va cich suy nghi rit chip trubc. Vi vay doi su
+0.212	0.432	0.576	Phuong Ngoai Nhain （ngubi sing Iip Tir Vi Dsiu S6 Hi Lac phai） goi
+0.216	0.408	0.312	cung menh phi Hoa Ki lh “Si tinh Ki".
+0.268	0.385	0.520	Van dung Hoa Ki trong Kham Thien mon, H6a Ki ［nim sinh］
+0.216	0.363	0.572	la bifu thi "cach cuc"， cin phai xem.no toa d cung "Tir Sinh”， *nr
+0.212	0.343	0.576	Bai"， hay "Ti M6"， sE co y nghia rat khac nhau, hoic How Ki do sao
+0.216	0.320	0.409	nio hanh hoa, y tugng cia no caing se khac nhau.
+0.268	0.300	0.520	Lien quan den "Hda Ki hau thien"， lic dodn minh cin phai
+0.212	0.278	0.572	tham chitu chc cung the dung hoin vi xem trong hanh han ti hoa
+0.212	0.255	0.576	"tam dich" bitn dong nhip xuat the nao, cing loai hay khic loai, a
+0.212	0.232	0.572	“ngi cung" hay d "tha cung". 8ip ti hoa Inam sinh］ hay &ip tu
+0.212	0.210	0.572	hoa.. trong doin menh deu co cich giai thich knac nhau, vi vay lic
+0.212	0.188	0.572	Iusn doan, trube tien phii xem H6a Ki hfu thien &cung nio? Ki den，
+0.212	0.167	0.572	xem tam cat hba hau thien nhap cac cung nio? Cho nen mot sao H6a
+0.212	0.145	0.572	Ki hgu thien nhung bifn hoa da doan, khong dugc xem thuing.
+0.216	0.095	0.030	614
+0.487	0.102	0.297	TRUNG CHAU TI VI BAUSO-TUHOA PHAI

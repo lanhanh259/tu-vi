@@ -1,0 +1,34 @@
+0.349	0.919	0.121	Kien lip quan niem
+0.349	0.897	0.346	Jrong ba sao That Sit, Phd Quin, Tham Lang, chi cin gapl
+0.308	0.875	0.387	mot sao thi cing gibng rhu gip ba sao, nhung c6 ham nghia khis
+0.308	0.854	0.387	nhau. That Sat va Tham Lang co tinh chat thay doi vuot ra ngoli le
+0.308	0.832	0.387	loi; con Pha Quin la cal cach bin trong Ie lt, co tinh pha bo cho
+0.305	0.811	0.390	khong phai kitin thiet Phi Quin khing chi chi ve "tieu hao" ma
+0.305	0.788	0.390	thoi, ma con co the mang s6 tien da vat va kh6 so de danh nhifu nam
+0.308	0.768	0.387	ra tieu xai het trong mot dimy tien bec cia Pha Quan diin nhanh ma
+0.308	0.744	0.385	dt cung nhanih, Nguos co Fha Quin thu menh, tinh chufng hu vinh，
+0.308	0.724	0.387	laing phi, thin kinh chit, de bi hoin cinh ben ngoai inh hudng, cho
+0.305	0.700	0.221	nen tam trang thay doi cing rat nhanh
+0.349	0.678	0.349	Tuy Phd Quin Lh sao cai quin con chi, nhung nfiu Pha Quin o
+0.308	0.657	0.390	cung tir nG, Iai chi ve it co duyen vol con chi. Neu Pha Quln Hoa
+0.305	0.635	0.313	Loc o cung tir nir thi chi vE con chi tieu xhi tifn rat baot
+0.349	0.591	0.154	4.14.2. Pha Quan tinh cla！
+0.349	0.547	0.346	Lic cung menh lh Fa Quin, cung quan Ic nhat dinh la
+0.308	0.525	0.387	Tham Lang toa thi, cin cung tai bpch se thay Thit Sit. DJc tinh cia
+0.308	0.503	0.387	Pma Quan lh cuong ngao, khing thich ciu thic cho nin khi gip cho
+0.308	0.481	0.385	khong bing phing thi chiy rat xift, gip gi6 manh thi thanh song Lcml
+0.308	0.460	0.385	vo vao bo. Pha Quan o 12 cung vi deu co co hol thu menh, va deu co
+0.308	0.438	0.385	the nhin thaiy Thien Pha tpa thi cung phic dirc, day la chi vE Pha
+0.308	0.416	0.385	Quin c6 di lurong Ion, bung ds rong rai, khing phai la khong bitt
+0.308	0.394	0.385	dieu chinh than tam cia minh. Cung tat ach la noi sfu thdm nhal
+0.308	0.374	0.385	trong thm hon, nguoi co Pha Quin thi minh, cung tit ach luon luon
+0.310	0.354	0.382	% Thien Luong: day la thurde do cia vife can nihbe thi phi, cing ia
+0.308	0.330	0.385	dgi bifu cho tinh nguyen tke. Tir Bh nol, menh tgo ghet ngubi xiu
+0.308	0.308	0.387	nhu ke thi, thi phi ding sai yeu ghet phin minh Nhing thuyet gidi
+0.305	0.288	0.387	tren la Nic Pha Qusn chua bi anh hubng cia ckc so khke ding cung.
+0.305	0.266	0.390	Neu chc ban thube 144 b5 cuc cic sao thi co the phit gisc, lic That
+0.308	0.244	0.387	Sit, Pha Quin, Tham Lang dic tpa, trong s6 d6 sE co mijt sao tat se
+0.308	0.222	0.385	roi vao cung Thin hobe Tust lh Thien La Dja Ving: nhung lic cac sao
+0.305	0.200	0.390	nay thanh t6 hop song tinh thi co the khong bi hai cung Thin va Tuit
+0.305	0.180	0.056	troi bubc.
+0.346	0.158	0.346	Neu chc ban c6 co hbi suru tip menh ban cia cac bic si y ta

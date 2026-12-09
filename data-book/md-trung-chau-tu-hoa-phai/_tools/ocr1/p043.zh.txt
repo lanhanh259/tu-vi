@@ -1,0 +1,21 @@
+0.212	0.918	0.528	2.2. QUAN HE GIUA CUNG MENH VA CUC NGO HANE
+0.268	0.875	0.524	Cuc sd ngi hinh la mot trong nhimg nhan t8 quyit dinh san
+0.268	0.698	0.357	2.2.1. Cung mgnh cia ngudi kim tir cuc
+0.268	0.655	0.171	（1）Haitrung kim：
+0.271	0.632	0.513	Kim t cuc d cung Ti va cung Stru la Hai trung kim tir cuc
+0.216	0.610	0.323	：an cung menh la GiAp Ti hay At Sinu.
+0.253	0.587	0.260	Ytong cia Hai trung kim：
+0.268	0.565	0.520	• Co the lly ngoc trai trong bung con tral d& hinh dung, no la
+0.212	0.543	0.572	vit guy nhug cin phai gip ngubi c6 tam phat hien, chifu cs, de bat.
+0.268	0.522	0.297	-Lh ngudi co tinh khi triam va try.
+0.223	0.432	0.517	hong thong thuing ho kho phat huy thuc lue noi tai cia ban that
+0.279	0.410	0.498	Tinh thian 'a& sa sit, suy nhuroe, boi vi kimn sinh thiy. thd
+0.212	0.385	0.580	Iai qud nhieu, mudn thodt ra tinh trang nay phai hao tin rat nhitu tri
+0.208	0.365	0.138	Iure va theluc.
+0.268	0.318	0.160	（2） Kim bac kim：
+0.286	0.297	0.483	iim tir cuc o cung Din va cung Mio la Kim bac kim tir cy
+0.234	0.277	0.297	n cung menh la Nham Dan, Quy Ma
+0.275	0.252	0.216	Ytuong cia Kim bac kim
+0.268	0.185	0.528	• De uon nan, co the trai qua sur hoc tiap va ren luyin dE thich
+0.216	0.135	0.022	a4
+0.494	0.140	0.297	TRUNG CHAU TE VI BAU SO-TI HOA PHAn

@@ -1,0 +1,38 @@
+0.308	0.919	0.387	chuyen di xa doi voi menh tao khing co y nghia gi: cing co the la di
+0.308	0.899	0.331	va c6 difu bat tien, co nai lo ling thaim kin khong thE nbira，
+0.346	0.874	0.346	Pham vi nay vira Iin vira ning mudn xem tinh hinh cat hung
+0.308	0.854	0.385	noa phuc cua hanh han xuat ngogi phai lam sao? Truoc tien, phin/
+0.308	0.833	0.387	tich phai hop voi chc sao o cung pha the, noi xem cic sao d cung
+0.308	0.813	0.385	phic dic, thi co the dinh duoe diy th tnuing hop khong di xa duos
+0.305	0.791	0.387	hay la trring hop thuing hay di xa. Cih thiet cung phdic dirc la tinh
+0.308	0.771	0.385	he “Sat Pha Thamn" toa thi, vay Ih thubng hay di xa: neu co H6a KL
+0.308	0.749	0.387	chi muc dich di xa co the lh df gihi quytt vin df phien phic, thube ve
+0.308	0.727	0.205	nhiem vu. cho khong phal di du lich
+0.346	0.704	0.349	Truing hop cung phu the vo chinh difu, thi menh tao nhat
+0.305	0.685	0.387	dinh se lo lng minh khong c6 ban trai （ghl）， nfu di thinh than thil
+0.308	0.662	0.387	sau khi ket hon cang se gip song gio trlke trd. phifn phik. Dai da s6
+0.305	0.641	0.387	ngubi cung phu the vo chinh difu, tinh trang ghp song gi6 trhc trc，
+0.305	0.618	0.387	khong thudn Iod toal y trong tinh cam thuins Ih nhifu hon ngvol
+0.305	0.598	0.387	khac. Nhumg nfiu cung thitn di v chinh difu thi cich lufn giai sel
+0.305	0.576	0.387	khac, vi cung thitn di khing phai lh cung Iuc than, ma menh tao con
+0.305	0.554	0.387	Ih chi nhin cia cung thitn di. Cho nin y huong cia truing hop cung.
+0.308	0.534	0.385	thien di vo chinh difu cing c6 the lh -di xa hay khong di xa doi voi
+0.308	0.510	0.385	menh tpo khong co y nghis gi dkc bife! Nhung ding o gbc di cung
+0.308	0.488	0.385	menh de Iip ludn, do lh cach nhin cia mfnh tao doi vol tien 45
+0.305	0.466	0.387	nuong Iai se theo thoi gian mnd thay ds, kiing co hodl blo to tat gi.
+0.305	0.444	0.164	cing khing co chi hudmg gis
+0.349	0.423	0.344	Thong thuing nguif ta ding cung thien di de husn dodn tinb
+0.305	0.402	0.387	hinh cit hung hoa phic hic 6 bin ngoti hay hic di xa Nhumg nhur viy
+0.308	0.380	0.387	thi qus dom giin, mu6in luin doin tinh hinh cit hung hpa phic lic6
+0.308	0.359	0.387	bin ngoai hay lic di xa cim phii phoi hop voi cung vi khi s5' cia cung
+0.308	0.335	0.385	thiin di （tirc cung phu the） Ckc sao d cung thitn di la dai bleu hodn
+0.308	0.315	0.385	cinh o ben ngoai, neitu c6 Dia Kifp va Dia Khing giap cung, la chi va
+0.308	0.293	0.385	rinh hinh di xa se gip kho khin, cing c6 the vi tith so" lim thoi ma
+0.305	0.271	0.387	khong cich nio di xa durpc. Niu lh Hba Tinh va Linh Tirh gidp cung
+0.308	0.249	0.385	thi do muc dich cia vife di xa anh bi hodn cinh o ben ngoai dai ngil
+0.305	0.227	0.387	khong tot. Neu cung thiin di c hung tinih toe thi, lh chii vE ting them
+0.308	0.204	0.385	d6 kho trong vifc hoin thinh st menh: nihurg &ih thiet cung phu the
+0.308	0.184	0.385	co cft tinh tu sip, thi di kho khin tring tring rik cufe cing vin hoin
+0.308	0.162	0.369	thinh sir minh, duong nihiin se khong trirh dupc kh6 nihoc, viatva.
+0.305	0.116	0.023	256
+0.495	0.120	0.197	TRLNG CHAD TU NIDAU SO-TU HOA PHAI

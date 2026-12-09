@@ -1,0 +1,37 @@
+0.211	0.938	0.140	（13） That Sat
+0.211	0.914	0.639	That Sat & cung thien di, thong thuong deu chi ve d que
+0.136	0.892	0.684	nguoi, co quyEn the, co uy phic, va khieh cho ngudi d do kinh ne.
+0.214	0.869	0.637	Neu co Thien Hinh dong do, thi co tai hoa & que ngudi. Neu
+0.136	0.847	0.715	That Sat lac ham, chi ve d noi xa bi nguoi ta lam lien luy, hoac bi ap
+0.136	0.825	0.478	Iuc. Neu lai gip sat tinh, thi chu ve bi uy hiep.
+0.211	0.802	0.641	That Sat d cung thien di co Kinh Durong va Da La d6ng d6,0
+0.136	0.781	0.717	que nguoi rat nen theo vo nghiep, hoac theo nganh khoa hoc imng
+0.136	0.757	0.717	dung nghe nghiep chuyen mon; neu khong se chu ve it duyen vdi
+0.136	0.737	0.544	nguai, con phai trai qua gian kh6 moi dugc on dinh.
+0.214	0.714	0.637	That Sat wa Hoa Tinh va That Sat dong cung, chi ve co tien
+0.136	0.692	0.715	cua bat ngo. Neu co Linh Tinh va That Sat ding do, chi vE lay va
+0.136	0.670	0.717	nghiep, hoac nghe nghiep de lap than, thi su nghiep c6 the thanh
+0.138	0.647	0.045	turu.
+0.214	0.625	0.639	Neu That Sat co Dia Khong, Dia Kiep dong do, thi nen dau tu
+0.136	0.602	0.717	vao nganh cong nghiep, neu khong se chi ve long bong khong noi
+0.138	0.578	0.119	nuong ta.
+0.214	0.558	0.637	That Sat co Vi Khic Hoa Ki dong do, chi vE d que nguoi co
+0.136	0.535	0.715	tai hoa, hoic sur nghiep that bai, con chi ve dinh dang den pham
+0.136	0.513	0.068	phap.
+0.214	0.491	0.639	That Sat va Liem Trinh dong do d cung Siru, chi ve xuat
+0.136	0.468	0.610	ngoai kho durgc tot lanh, con chi ve sinh dieu tieng thi phi.
+0.214	0.446	0.634	Nhumg That Sat va Tir Vi ma cing thi cung thien di, thi chi
+0.138	0.425	0.680	vE xuat ngoai duoc ngudi d do ton trong, kinh ne, rat la cat fuomg.
+0.211	0.381	0.154	（14） Pha Quan
+0.213	0.357	0.637	Pha Quan thu cung thien di, neu roi que huomg, deu chi va
+0.135	0.336	0.715	ding nghe nghiep de muru sinh, hoac dua vao tri thirc chuyen mon，
+0.135	0.315	0.715	ki nang chuyen mon de lap nghifp. Neugip cat tinh, se durge ngudi
+0.138	0.290	0.246	kinh phuc,nguong mo.
+0.213	0.270	0.637	Pha Quan thi cung thien di d cung Ti hoac cung Nge, rat nan
+0.135	0.247	0.713	xuat ngoai di xa, hoc dinh cu d nudc khac; Bip sao cat thi co the
+0.136	0.223	0.099	phat dat.
+0.213	0.204	0.635	Pha Quan rat ua cing Tir Vi thi cung thien di, chi vE dupc
+0.136	0.180	0.419	nguoi tro lyc, co the sang ap sy nghiep.
+0.214	0.161	0.632	NEu Pha Quan va Vi Khic d6ng d6, at co tai ning kiem vin
+0.138	0.115	0.232	KHAM THIEN GIAMBI CAP
+0.797	0.112	0.041	15

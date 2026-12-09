@@ -1,0 +1,23 @@
+# Chương 6 — Cung tự hóa
+
+## 6.1. Khái niệm cung tự hóa
+
+*Trung Châu Tử Vi Đẩu Số — Tứ Hóa phái (Nguyễn Anh Vũ biên dịch) — Tập 1* — **Sách bổ trợ, bản OCR.** Chuyển từ bản scan bằng OCR nên còn lỗi chính tả/dấu; chỗ quan trọng cần đối chiếu sách gốc. Khi mâu thuẫn với sách chuẩn *Tử Vi Đẩu Số Tân Biên* (Vân Đằng Thái Thứ Lang) thì **theo sách chuẩn**. Sách theo phái Tứ Hóa (Bắc phái, phi tinh) nên phương pháp (Tứ Hóa phi tinh, cung chức hoán vị, tự hóa...) khác sách chuẩn.
+
+Khái niệm "cung tự hóa" là một bộ phận trong khái niệm "cung phi hóa", đương nhiên, ý tượng của cung tự hóa sớm muộn cũng sẽ ứng nghiệm trong mệnh bàn. Cung tự hóa là "khi tiết" của ung vi như đã thuật ở trước, cũng có thể xem nó là "phản ứng" Đây là vì lúc bị xung kích hay khơi động mới sinh ra hiện tượng tự hóa.
+
+Muốn ứng dụng Tử Vi Đẩu Số của Tứ Hóa phái, trước tiên "tự hóa" đều có mặt độc đáo của riêng nó. Trong sinh hoạt cuộc sống sẽ có rất nhiều hiện tượng khác nhau; nhưng "ý tượng cơ bản" là có số của chúng.
+
+Giả thiết ông 1 cung tử nữ ở cung Sửu, can cung tử nữ là A Sửu, trong cung tử nữ có Thiên Cơ; thiên tướng tứ hóa của can Ất 11 Thiên Cơ Hóa Lộc, Thiên Lương Hóa Quyền, Tử Vi Hóa Khoa, Thái| Âm Hóa Kị. Căn cứ nguyên tắc này, sẽ xảy ra tinh hình Thiên Cơ Hóa Lộc, tức là cung tử nữ có đồng thái tự Hóa Lộc.
+
+ai giả thiết ông B có cung tài bạch ở cung Tuất, can cung lập Tuất; thiên tướng tứ hóa của can Giáp là: Liêm Trinh Hóa Lo Phá Quân Hóa Quyền, Vũ Khúc Hóa Khoa, Thái Dương Hóa Kị. Ở đây, can cung Giáp Tuất sẽ khiến Phá Quân tự Hóa Quyền; nói một cách đơn giản là, cung tài bạch tự Hóa Quyền.
+
+Lại lấy mệnh bản của ông C để làm ví dụ, ông C có cung tài bạch tự Hóa Lộc, còn can cung phu thê phi Hóa Kị nhập cung tà: bạch. Như vậy nhân duyên khơi đồng cung tài bạch tự Hóa Lộc là dc Hóa Kị từ cung phu thê phi nhập, đây là đồng thái tử hóa phi nhập để lấp đây cái "họ sâu", vì vậy động thái "tự Hóa Lộc" là một phần ứng.
+
+Cung tài bạch là của ngõ giao dịch để kiếm tiền mưu sinh, cũng là nơi biểu hiện lời nói và hành vi đối ngoại, cho nên đối với ông C, trường hợp này ngoại trừ khả năng tốn thất tiền bạc, còn có thể vì vậy mà có thái độ "nhẫn nhịn" để tiếp nhận những rối rắm phiền phức, hay thái độ phi lì của người phối ngâu. Nhưng muốn biết cụ thể về thái độ kể trên hoặc văn đề liên quan đến tiền bạc, thì phải truy cứu cung phu thê xem nó phí Hóa Lộc nhập cung nào mới có thế định đoạt.
+
+Lúc luận mệnh, vấn đề xảy ra sẽ liên quan đến thiên bản (nguyên cục), địa bàn (đại vận bàn), nhân bàn (lưu niên bàn), thậm chí là lưu nguyệt bàn. Nhưng bất luận thế nào, ý tượng của tự hóa đều có dấu tích ở thiên bản. Cho nên phải đặc biệt xem trọng tính quan trọng của nó và can nhãn mạnh rằng, cung tự hóa sẽ làm mất tính đồng chất của Hóa Lộc, Hóa Quyền, Hóa Khoa, Hóa Kị, trong đó bao gồm tứ hóa [năm sinh] và tứ hóa (đại vận] (phát xuất từ cung) mệnh của đại vận). Lấy trường hợp cung tài bạch của đại vận có Hóa Lộc gặp tự Hóa Lộc làm ví dụ, trường hợp này có ý tượng là "có qua) có lại", giống như bạn bè tặng quả cho bản, bạn đáp lễ bằng cách mời họ ăn cơm, tuy là "không mắc ng gì", nhưng vẫn có quá trình của nó. Cân lưu ý, thấy Hóa Lộc không nhất định là chủ về "tiền bạc", mà cũng có thế là "tinh dục", hoặc chi là "hảo ý", hay "lấy tiên đối tinh". hoặc là "hoạnh tài", v.v... có khả năng xảy ra rất nhiều hiện tượng khác nhau. Lúc này ngoài việc phải tìm hiểu địa bàn, vì bất kể chuyện thị phi nào cũng đều để lại dấu tích ở thiên bàn, cho nên nhất định phải quay lại thiên bản để tìm hiểu; nhưng trong đại vận này. ý tượng của Hóa Lộc gặp tự Hóa Lộc sẽ ứng nghiệm ở lưu niên nào, đó là mức tiêu phải truy tìm của người luận mệnh.
+
+Lúc ứng dụng Tử Vi Đẩu Số để luận đoán mệnh vận, nhất định sẽ có sự liên quan xuyên suốt từ mệnh bản nguyên cục (thiên) thường lúc luận mệnh có thể lấy thiên bản làm nên táng để hướng vẽ địa bàn và nhân bản mà tìm hiểu; cũng có thế lấy địa bản làm chuẩn để tìm hiểu sức ảnh hưởng của nó đối với thiên bàn, rồi dùng lưu niên bàn để suy đoán thời điểm ứng nghiệm. Đương nhiên, cũng có thể dùng nhân bàn (lưu niên bàn) truy ngược về địa bàn và thiên bàn. Trên là ba phương thức luận đoán khác nhau, tuy cách tiếp cận khác nhau, nhưng thực ra là nhất quán. (Cổ nhân gọi "mệnh bàn) nguyên cục" là "thiên bàn", "đại vận bàn" là "địa bàn", còn "lưu niên bàn" là "nhân bàn".)
+
+Lại lấy trường hợp cung tài bạch tự Hóa Lộc, cung phu thê phí Hóa Kị nhập cung tài bạch để làm ví dụ. Lúc này ý tượng trong mệnh vận của mệnh tạo là gì? Nếu mệnh tạo suốt cuộc đời không kết hôn, vậy cung phu thê phi Hóa Kị nhập cung tài bạch sẽ ứng nghiệm trọng, trước khi bước vào lăng thâm sâu này, chúng ta phải tuần tự tìm hiểu các ý tượng cơ bản ở các cung tự hóa, có vậy mới đủ thực lực để giải đáp các câu hỏi trên.

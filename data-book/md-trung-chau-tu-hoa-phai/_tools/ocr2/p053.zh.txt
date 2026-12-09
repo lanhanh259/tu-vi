@@ -1,0 +1,35 @@
+0.308	0.912	0.385	de. co the co hitn tuong me ching ning bat hoa, vi cung huynh &e la
+0.308	0.891	0.385	dai bifu cho me cia menh tgo, day la tuyng nguoi phoi ngau co bieu
+0.308	0.869	0.087	hifn khong sot.
+0.349	0.825	0.174	1.8.4. Cumg tir nir Bp thai cye
+0.349	0.783	0.077	•Cung tu nur
+0.349	0.763	0.346	Xem ch tinh, hinh vi cia con ckl, duyin phan gia menh tao
+0.305	0.742	0.067	vot con chi.
+0.344	0.719	0.349	•Cung vi huynh oe cia oung tih na Ihp thai cuc la cung tail
+0.308	0.699	0.031	bach：
+0.346	0.677	0.346	Xem hinbh vi cia con chi, hofe tinh hinh hogt dong, tinh hinh
+0.305	0.657	0.387	giao du ban be cia con cli, thinh tyu cia con chl, vi tinh trang tac
+0.308	0.635	0.321	dong Lin nhau giin menh tso vi nhing ngubi ngang vai.
+0.346	0.611	0.341	• Cung vi phu the cia cung ti na Lp thai cuc lh cung tit ich
+0.349	0.591	0.344	C6 the xem vE ngubi phbi nghu cia con cli （con diu, con re），
+0.308	0.571	0.333	xem luc hoot ding trong tinh duyin cia ching nhur thf nbo.
+0.346	0.547	0.336	• Cung vi tir ni cia cung sih ni Ihp thli cuc la cung thien di：
+0.346	0.525	0.349	Xem con clil cia con chi tikc xem con chdu cia menh tao; cing
+0.308	0.503	0.385	ding dE xem nhin duy in dio hoa, quan he giao N, tinh hinh hop thc
+0.308	0.483	0.287	diu tu, va hoot ding giti tri o ben ngoti cia con chl
+0.346	0.461	0.341	-Cung vi tii bach cia cumng tir ni lip thil ape lh cung no bic
+0.346	0.439	0.349	Xem tai vin cin con chi co hay khing va nhieu hay it. Cung
+0.308	0.418	0.385	nie nir con chi vE horp ths, cho nin cung no bke trong truing hop niy
+0.308	0.396	0.256	cing dai bifu cho tai vin cia quan hf hop tic
+0.346	0.374	0.346	• Cung vi tit ach cia cung ti nie lhp thii cue la cung quan I6c
+0.349	0.352	0.346	Cung tir nir vin lh cung vi dio hos; Ha D6 noi， “tu cin vi
+0.308	0.328	0.385	hiru"， “4 la cung tir nd, va ' h cung quan Ifc, hai cung nay von
+0.308	0.308	0.385	"ding khi tuong Iin'. Vi viy, co the ding de xem tinh khi, khuynh
+0.308	0.285	0.267	hurbng tinh duc, tinh trang sie khbe cia con cail
+0.346	0.263	0.346	• Cung vi thien di cis cung tih nir lip thai cuc la cung ditn
+0.308	0.241	0.036	trach：
+0.349	0.219	0.346	Ding de xem quan he giao te va tinh trang hogt dong cua con
+0.308	0.197	0.108	cai luco ben ngoi，
+0.346	0.175	0.349	• Cung vi no bic cia cung ti nir lip tihai auc la cung phic
+0.308	0.153	0.028	dirc
+0.308	0.109	0.077	THIEN CO LEAN

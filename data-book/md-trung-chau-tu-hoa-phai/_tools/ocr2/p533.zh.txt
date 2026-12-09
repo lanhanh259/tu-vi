@@ -1,0 +1,37 @@
+0.351	0.919	0.341	Pham tai tinh nhap cung minih, la chi ve kh6 tranh co khac，
+0.310	0.894	0.385	Va Khic cing Ih turdng tinh, pihki nir khong nin thi cung minh，
+0.310	0.874	0.385	nhap cung Iuc than cing khong tot, de bi cs dic, trong sinh kEt til bi
+0.310	0.850	0.382	Irdng rong nhung phai co Duong NhAn （hik Kinh duong） hofe Dal
+0.310	0.832	0.364	La ding cung, moi chii ve co dfc, nflu khing se chii vE tinh cuong.
+0.349	0.806	0.346	Va Khdic o cung menh, Phs Quin o cung thin, hofc Va Khic
+0.308	0.786	0.387	d minh thin ding cung, phin Ion deu rot xa que huong, la ngubi lip
+0.308	0.766	0.387	thin bang tay nghf giol, sudt doi nhifu thanh bel, nhueu vit vi, kho
+0.308	0.744	0.069	dugc dicy.
+0.349	0.721	0.346	Va Khac Jufn ve tiin bac, thich hoi hop Thuam Lang, nhit lao
+0.308	0.699	0.385	can Kl, vin Ki, Lie Quyin cing vio bin cung, Bh chi vE "thien tar
+0.308	0.677	0.385	（tire tien thu nhip khong thuing xuyin）， hoanih phat gip Loe TOn，
+0.310	0.655	0.305	Thien Ma cung tot, nhung phai kiem tien o phuong xa.
+0.349	0.633	0.344	VG Khic Ih mdt sao kitm ch ding Lan tinl vi khi co tam tinh
+0.308	0.611	0.385	vot thi no co the bat ding cin Nic tim tinh khbng dunoc st. thi c6 di
+0.308	0.589	0.210	khong vul, nen goi no la 'sao quh t，
+0.346	0.569	0.349	VG Khic Hoa Lic nhip cung mfnh, cung tai bech holc cung
+0.308	0.545	0.387	dlen trach, la y tuong: rat biet ksem ten, cufc doi khong bao gio rau
+0.308	0.525	0.126	lo vi khong c6 tifn xhi
+0.346	0.502	0.346	VG Khic Hoa Lc nhip cung tai bach nhit dinh kitm dupc
+0.308	0.480	0.385	tien, nhumg phbi xem tinh tinh cia sao, g tuyng cia sao hoa dE doan
+0.308	0.458	0.192	dua vho chi gi ma thu duoc loi ich
+0.346	0.438	0.344	VG Khie H6a Quyin nhip cung. mfnh, lh ngubt c6 tinl
+0.308	0.418	0.385	cuong aring， （Hoa Quytn ih tudng tinh） nam minh khibng duoe
+0.308	0.394	0.382	nhip cung phu the （chi ve tinh cuong curbng）. Neu nhip aung Iud
+0.308	0.374	0.385	thin, Ih g tuong: vi luc thin nay nim quytn nit menh khong duroc
+0.305	0.350	0.100	nihip cung menh.
+0.346	0.328	0.349	Vi Khic H6a Quyin khing duoc nhip cung tit ach, se chi vE
+0.308	0.308	0.385	bi nhieu tai sich tren co the, nhit la nir minh phin nhieua d& bi hur thai.
+0.308	0.283	0.372	（Tuong tinh khong dupc nhip cung tit ach, niu khong se La tat ach.）
+0.346	0.266	0.346	Va Khdc H6a Khoa, chi ve tin tii lh sao chinh tai （tiEn thu
+0.308	0.242	0.210	mnhap binh thuing）， nhung hoi v6 luc.
+0.344	0.222	0.349	Va Khie H6a Ki. bat lufn nam na, khing duoc nhfp cung
+0.308	0.199	0.385	quan Ioc xung cung phu the, la g tugng mu6n ket hon kha kh6 khin.
+0.308	0.178	0.385	hosc sau khi ket hon Iai li hon, vi H6e Ki la sao qus ti, la y tuong: co
+0.308	0.155	0.026	qua.
+0.305	0.114	0.079	THIEN CO LEAN

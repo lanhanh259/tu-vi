@@ -1,0 +1,36 @@
+0.349	0.921	0.346	Quan sit phuong thic an sao cia hf Thitn Phi, ching ta se
+0.308	0.901	0.387	thay c5 rhan ngimn van dung s5 dai din. VE thi bi via guy pham thi
+0.308	0.877	0.385	c6 lic ding phep tie cia ls5-tring 1'. "urdng 2"， "urong 3".Theo
+0.308	0.857	0.387	nguyen cung "thien dia nhin'， thi co the thay vi tri "trong 1" la o
+0.308	0.833	0.387	“thien'，vi tri "ting 2' ha-djia'，vi tri -uSng 3" la6"nhin"："thitn
+0.308	0.813	0.385	dia nhin' trong thiet kE Diu Sf cing tupng trung cho nguyen Hf tam
+0.308	0.791	0.385	tai. Tro lai minh ban nguyin thiy, hic minh bin Tir Vi va Thien Phil
+0.308	0.769	0.387	ding cung, vh gih thuet cung niy lh cung minh, thi co the thay "urdng
+0.308	0.749	0.387	1" 6 cung thube "thien" I cuing phiu the， "trdng 2" 6 cung thupc
+0.308	0.726	0.385	"dja" lh cung no bfe， "triing 3' o cung thufe "nhan" Lh cung tie ni.
+0.308	0.704	0.387	Mi Pa Quin lh Qug thay. Quj cha vE hao t6n tinh thin, cho nin
+0.308	0.684	0.385	cung phu the （hon nhan）， cung tir nar （con chiu）， cung no boe （ban be
+0.308	0.662	0.385	hojc stikc khce） la nhimng chb ms cue doi menh to phai hao tin tinh
+0.349	0.616	0.344	Con Pha Quin nhip toa cung Ti, Ngo, tnudc di thuyet minh，
+0.308	0.594	0.385	o cung Ti lh phuong vi thube thiy. o cung Ngo la phuong vi thiy
+0.308	0.571	0.385	hoo ki vE, lh sao nhip chinh vi cia no, lh dat mifu vuong. cho nin gol
+0.308	0.551	0.356	I "anh tinh nhip mitu "， ly tupng co the bitin hung thinh cat.
+0.349	0.529	0.344	C6 nhin co nhin xet vE Pha Quln khing duge tot, tren thuc
+0.308	0.507	0.385	IE, Pha Quan tpa cung minh, dfu la ngubi co chi kitih, cudc doi se vi
+0.308	0.485	0.382	nhing nhin 065 ngopi tai va noi tai mh Iln In thang triim trong
+0.308	0.465	0.382	nhong bitn c6 doi thay. ch tinh nong voi. hifius thing. hifu cuing, di
+0.305	0.443	0.387	ming de gifn, cich suy nghi cia ho rat kho doin, thich diu co, ua
+0.308	0.421	0.385	mao hiem, khong chiu thua, de thing triim trGi sut, thich pha bo hien
+0.305	0.399	0.387	trang vi cai cich thay doi, lam vike qui cim, co phach luc, co ning
+0.308	0.379	0.385	Iuc linh dao, hon naa phEn nhitu dfu c6 mot nghf so trubng, khing
+0.305	0.355	0.387	yen tim gino vike cho nguaoi khic, cho nen vife gi cing dich thin
+0.308	0.335	0.385	Lam, cubc doi kho durpc thanh rhin; nhip mitu thi ngao khi cang
+0.308	0.313	0.182	ning: lac him thi li huong xa xi
+0.349	0.295	0.344	Pha Quan thude Sm thaiy, vinh vitn co That Sit va Tham
+0.308	0.271	0.385	Lang hfi chitu d tam phuong, diy la then chat khith doi ngvoi
+0.308	0.247	0.385	nihieu bitin dong thay doi, mi bitn ding thay doi cia Pha Quin
+0.308	0.227	0.385	thuing thuing li co bien d5 s6m, di de gay inh hubng khs nghiem
+0.308	0.204	0.385	trong den cufe doi. Hon nia thiny tinh cia Phs Quan cing co lien
+0.308	0.184	0.385	quan dein dio hoa; o cke cung vi dbo hos nhu Ti, Nge, Mho, Diu thi
+0.308	0.160	0.385	tinh chat niy cing ning. Cho rin o6 nhin dinh gis ca tinh arong
+0.492	0.120	0.200	TRING CKAN TET VDAtS6-TIMOA PLI

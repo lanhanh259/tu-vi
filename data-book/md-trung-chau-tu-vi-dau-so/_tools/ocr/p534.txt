@@ -1,0 +1,34 @@
+0.209	0.938	0.140	- Dịch nghĩa:
+0.216	0.917	0.639	Liêm Trinh ở hai cung Thân hoặc Mùi, không có sát tinh, chủ
+0.138	0.894	0.326	về phú quý, danh tiếng đồn xa.
+0.211	0.871	0.113	- Chú giải:
+0.214	0.852	0.413	Đây là do Liêm Trinh kềm chế Thất Sát.
+0.211	0.807	0.156	- Nguyên văn:
+0.214	0.762	0.595	Liêm Trinh Mão Dậu cung gia sát, công tư vô diện quan nhân.
+0.211	0.740	0.142	- Dịch nghĩa:
+0.214	0.717	0.641	Liêm Trinh ở hai cung Mão hoặc Dậu, có thêm sát tinh, chủ
+0.140	0.695	0.216	về làm quan lại nhỏ.
+0.214	0.673	0.115	- Chú giải:
+0.216	0.650	0.639	Đây là nói "Liêm Trinh, Phá Quân" ở hai cung Mão hoặc
+0.140	0.627	0.359	Dậu, là quan lại nhỏ mà tham lam.
+0.211	0.584	0.158	- Nguyên văn:
+0.216	0.563	0.349	******it, *it##A#.
+0.216	0.539	0.641	Liêm Trinh Tham Sát Phá Quân phùng, Văn Khúc thiên di tác bôi
+0.136	0.515	0.076	nhung.
+0.211	0.494	0.142	- Dịch nghĩa:
+0.216	0.473	0.637	Liêm Trinh, Tham Lang, Thất Sát, Phá Quân gặp nhau; Văn
+0.138	0.450	0.398	Khúc ở cung thiên di; chủ về làm giặc.
+0.211	0.427	0.117	- Chú giải:
+0.216	0.406	0.637	Đây là nói "Liêm Trinh, Tham Lang" ở hai cung Tị hoặc Hợi;
+0.138	0.384	0.717	đối cung có Văn Khúc. Hai chữ "Д *" (bối nhung) tức chữ "R"
+0.138	0.360	0.053	(tặc).
+0.209	0.316	0.158	- Nguyên văn:
+0.216	0.294	0.322	**t*Ae, se***2.
+0.214	0.273	0.598	Liêm Trinh Thất Sát cư miếu vượng, phản vi tích phú chi nhân.
+0.207	0.249	0.148	- Dịch nghĩa:
+0.211	0.227	0.634	Liêm Trinh, Thất Sát ở cung miếu vượng, lại là người giàu có.
+0.207	0.204	0.119	- Chú giải:
+0.207	0.183	0.641	"Liêm Trinh, Thất Sát" ở cung Mùi là cách đặc biệt, cung Siu
+0.137	0.161	0.171	thì không đúng.
+0.136	0.118	0.232	KHÁM THIÊN GIÁM BÍ CÁP
+0.797	0.113	0.043	537

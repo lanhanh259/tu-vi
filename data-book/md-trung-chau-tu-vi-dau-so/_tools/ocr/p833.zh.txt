@@ -1,0 +1,33 @@
+0.139	0.932	0.730	o the lam nhimg nganh nghe ve thu cong nghe de muu sinh: o thol
+0.139	0.912	0.703	hien dai cing co the lam nhimg nghe nghiep ve khoa hee ki thuat.
+0.213	0.889	0.656	Nam menh va nir menh, hon nhan deu bat loi. nen ket hin
+0.138	0.870	0.062	muon
+0.211	0.823	0.658	Thai Am Hoa Ki o cung Ti. cing nen chu dong roi khoi que
+0.133	0.801	0.736	hurong de phat trien. Cung thien di la Thien Co Hoa Loe hoi Thien
+0.133	0.778	0.734	Ma. la cach aucLoc Ma giao tri.xuat ngoai at se phat dat,sang sua.
+0.205	0.755	0.666	Bat ke nam menh hay nir menh. an menh o cungnay deu bat
+0.129	0.733	0.742	Io doi voi nguari than phai ni. Cho nen nam menh hon nhan khing
+0.129	0.710	0.634	rot dep. thuong thuromg phai tai hon moi song den bac dau.
+0.201	0.665	0.670	'Thai Am, Thien Ding" dong do d cung Nigo. Thai Am Hoa
+0.127	0.641	0.744	Ki, can phai xem sat tinh hinh cua tinh he hoi hop ma dinh. Neu co
+0.127	0.618	0.742	Hoa Tinh, Linh Tinh dong do, se chu ve roi xa que huong, hoac chi
+0.125	0.597	0.283	ve"song tring phu mau".
+0.199	0.572	0.674	Thai Am Hoa Kid ban cung, thuong thurong bi anh hurong ve
+0.123	0.548	0.748	su nghiep. chu ve co bien do len xuong that thuong rat Ion, vi vay
+0.121	0.524	0.749	nen lam nhimg cong viec co tinh thiet thuc; cing chi ve co khuynh
+0.121	0.503	0.544	huong dong tinh luyen ai nhu Thai Am o cung Ti.
+0.197	0.455	0.676	"Thai Am dong cung voi Thai Durong" a cung Mui, ma Thai
+0.121	0.431	0.752	Am Hoa Ki, con Thai Duong cing bat dau nga va chieu, cho nen bat
+0.119	0.408	0.752	loi doi voi cha me, bat loi nhat la nguoi than phai nir. Neu sat tinh
+0.119	0.384	0.499	qua nang cing chi vE me song canh goa bua.
+0.195	0.361	0.678	Nguoi co tinh he nay thi menh, bat ke nam menh hay nir
+0.119	0.338	0.754	menh, thuong thuong deu co tinh ben ngoai cuong ma ben trong
+0.119	0.314	0.737	nhu, cho nen phan nhieu deu gAp trac tra ve su nghiep va tinh cam.
+0.191	0.268	0.686	"Thai Am, Thien Co”' dong dp cung Than, Thai Am Hoa Ki，
+0.117	0.243	0.758	cing co tinh hinh "cop ma an thic an cua meo".Xin tham khao them
+0.117	0.219	0.304	o doan "Thien Co Hba Loc"
+0.191	0.172	0.684	Thai Am Hoa Kid cung Dau, nir menh rat bat loi ve rinh cam，
+0.117	0.149	0.758	thuong thuring chi ve lam nhi phong hay ke that, neu khong, khd co
+0.117	0.124	0.341	the soing voi nhau den bac dau.
+0.113	0.073	0.043	840
+0.470	0.081	0.401	TRUNG CHAU TU VI BAU SO- TAM HOP PHA

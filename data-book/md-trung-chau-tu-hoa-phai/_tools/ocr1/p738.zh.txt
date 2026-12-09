@@ -1,0 +1,29 @@
+0.275	0.918	0.227	（3） H6a Ki doi xung nhau：
+0.271	0.897	0.520	Cung A cia thien ban co Hoa Ki ［nim sinhj, con cung B cia
+0.208	0.875	0.584	dia ban co Hoa Ki ［dai vanj o doi cung cia cung A. Day la H6a Ki
+0.212	0.852	0.580	Idai vanl doi xung Hoa Ki ［nam sinh］， la truong hop Hoa Ki xung
+0.212	0.830	0.576	nhau, lic Iunu nien den tuyEn cung xung nhau nay se xay ra img
+0.208	0.810	0.584	nghifm tai uomg cing la hien turong Hoa Ki xung kich rat hung
+0.212	0.787	0.052	hiem.
+0.268	0.742	0.201	（4） Hoa Ki tring diep：
+0.271	0.720	0.520	Cung A cia thien ban c6 Hoa Ki Inam sinh］ tring diep vGi
+0.216	0.698	0.572	cung B cia dia bin c Hoa Ki ［dai vanj, nhur vay trong cung niy co
+0.216	0.677	0.572	“Song Ki"； lic Juru nien den cung co "Song Ki" hole den doil cung
+0.212	0.652	0.290	cia nd, deu se xiy ra img nghiem.
+0.271	0.608	0.182	（5） HoaKi tam hop：
+0.271	0.585	0.520	Cung cia thifn bin va cung cia dia bin d Hoa Kj6 vi tri
+0.216	0.563	0.576	cung tam hop， （tam hop Ia: Hoi Mio Mil, Than Ti Thin, Din Nge
+0.216	0.543	0.576	Tuat, ni Dau Siru.） Vi du: thien bin Hoa Ki ［nim sinl］ & cung Ti
+0.212	0.518	0.580	djn bin Hoa Ki ［dal van］ o cung Than, La cfiu thinh Hoa Ki tam hop
+0.212	0.498	0.539	Than Ti Thin; ldc luu nien dtn cung Thin oi xhy ra img nghifm.
+0.268	0.452	0.156	（6） Don Hoa Ki：
+0.279	0.297	0.506	Trein la cic t6 hop Hoa Ki chi ve hung hiem, hokc tSn that
+0.219	0.275	0.565	Con muon bitt vi chuyin gi? Hung tugng logi nao? Thi can phai pho
+0.216	0.255	0.576	hop y tuong cia cung chirc va chc sao dE luin doin. Tirc Ja n6i, kat
+0.216	0.230	0.572	cilu tir hoa chi ve cat hung, con kit hop sao va cung chirc la chi va
+0.212	0.210	0.208	hinh tuong cia surkien.
+0.275	0.185	0.513	Lusn doan thoi gian img nghiem cla nhan bin nhat dinh
+0.216	0.167	0.572	phai bat diu tir thitn bin va dia ban. Lic thien ban va dia ban deu co
+0.212	0.143	0.576	ditm tuong, lic Juru nien den cung niy moi ing nghiem cat hung.
+0.212	0.098	0.160	KHAM TIIIEN BINGHI
+0.751	0.092	0.033	739

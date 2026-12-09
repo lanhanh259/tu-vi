@@ -1,0 +1,33 @@
+0.310	0.919	0.390	menh tao mang toan bo tinh yeu thuong va su quan tam chim sic
+0.310	0.899	0.390	tap trung o con cai. Gih thiet trong cung c6 Hba Tinh va Linh Tinh
+0.310	0.875	0.349	dong cung, la y tuong: menh tao rat kio sanh chuyen dao hoa.
+0.351	0.827	0.349	（4） Truing hop cung difn trach co tik hoa Indm sinhl, con
+0.310	0.806	0.387	cung tir ni thiy tur hoa hole phi hos nhip aung difn trach; hojs
+0.313	0.785	0.387	cung tir nir co tie hoa （nim sinih） cin cung dien trac thiy tu h6a
+0.310	0.763	0.390	holc phi hoa nhip cung sir na, do lh y tuong: se co su kifn dio hoa
+0.310	0.741	0.387	xdy ra. （Trir phi lh Hoa Ki ［nim sinh） Lai ty Hba Ki. hofe H6a Ki
+0.310	0.721	0.387	Inim sinh］ sip phi H6a Ki nhap cung: vi du, cung tir nir c6 Hoa Ki
+0.310	0.697	0.387	In.im sinh］ cin cung diln trach phi H6a Ki nhip cung tir ni; holc
+0.310	0.675	0.390	cung diin trach c6 H6o Ki ［nlm sinh） cin cung tir nG tu Hba Ki hoke
+0.310	0.652	0.387	Phi Hoa Ki nhap cung dien trach, do lh co difu kitn de tim hifu xem
+0.310	0.631	0.177	co dho hoa sGn tai hay khbng.）
+0.354	0.589	0.346	（5） Lic cung phde dire thiy H6a LAc, Hba Quyin holc H6a
+0.313	0.566	0.387	Khoa ［nam sinhl, con thiy hitn tugng tu hos, lh g tupng: trong cufc
+0.313	0.544	0.387	doi se co hon mot IEn ket hon hole quan he hin nhin （wi du siing
+0.313	0.522	0.387	chung）. Truing hop mfnh bin lai co thim ket cfiu nhur mot trong clc
+0.313	0.500	0.382	truong hop vira kf o tren, vay khh nlng dho hoa thinh lip co Lir
+0.313	0.478	0.385	sult rat cao, thuing thuing lh chi ve tinh cam mot doi rait phirc tap，
+0.313	0.455	0.067	rat kho gidi
+0.356	0.411	0.341	（6） Truong hop Ta Phu, Hiu Bjt o cung phu the, cung tir ni，
+0.313	0.391	0.385	holc cung phiic dic, ching ding rit nhifu vai tro. Liic ket cau minh
+0.313	0.369	0.385	bin thanh Lap bat air nhom nbo trong chc trabng hop tir （1） dein （5），
+0.313	0.347	0.385	ma 6 cung phic dirc Lai thaiy Ti Phu hole Hinu Bat nhu vay. hic
+0.313	0.327	0.385	minh tao ket hon hobe giao du ban be nam ni, phai binh tinh suy
+0.313	0.303	0.387	nghi can thin va tu hoi minh xem co bi tinh yiu Lam cho mi quang
+0.317	0.276	0.383	Hhong, bot ket fls mfch bon ksfe niy thuting thebing la dkeim
+0.313	0.263	0.221	trifu c6 hai doan tinh duyin hin rhin
+0.354	0.219	0.346	Cac y tugng khing the ding tuyet doi mot tram phan trim，
+0.310	0.197	0.390	nihat dinh se co ngoai le hois ditu kifn khsc. Vi du nhu mbc benh
+0.313	0.173	0.385	nang hosc tien thien bi tin tit nghitm trong, co the trong minh ban
+0.313	0.153	0.387	xust hitn tinh huding khic phi quyet difu kifn dso hoa thanh I5p （wi
+0.313	0.113	0.023	648

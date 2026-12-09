@@ -1,0 +1,32 @@
+0.205	0.937	0.474	- Cung phu thê: quan lộc, thiên di, phúc đức.
+0.205	0.914	0.452	- Cung tử nữ: điển trạch, nô bộc, phụ mẫu.
+0.205	0.891	0.511	- Cung tài bạch: phúc đức, quan lộc, cung mệnh.
+0.205	0.869	0.495	- Cung tật ách: phụ mẫu, điền trạch, huynh đệ.
+0.205	0.845	0.501	- Cung thiên di: cung mệnh, phúc đức, phu thê.
+0.205	0.823	0.563	- Cung giao hữu (nô bộc): huynh đệ, tử nữ, phụ mẫu.
+0.205	0.800	0.563	- Cung sự nghiệp (quan lộc): phu thê, mệnh, tài bạch.
+0.205	0.778	0.464	- Cung điền trạch : tử nữ, huynh đệ, tật ách.
+0.205	0.754	0.466	- Cung phúc đức: tài bạch, phu thê, thiên di.
+0.205	0.733	0.417	- Cung phụ mẫu: tật ách, tử nữ, nô bộc.
+0.209	0.686	0.647	Cung giao hữu còn xem kiêm những người mệnh tạo giao du và
+0.131	0.663	0.649	những người đồng bối, nó có quan hệ mật thiết với cung huynh đệ.
+0.209	0.640	0.647	Bệnh tật có thể di truyền, cho nên cần xem kiêm cung phụ
+0.131	0.617	0.727	mẫu, cung huynh đệ và cung điển trạch (cung điền trạch cũng được
+0.131	0.594	0.298	dùng đề xem vận gia trạch).
+0.207	0.572	0.649	Trong xã hội thời cổ đại, nô bộc nhiều hay ít, có trung thành
+0.131	0.549	0.725	hay không, điều này có quan hệ rất lớn với mệnh vận của gia tộc, do
+0.131	0.527	0.595	đó ba cung phụ mẫu, huynh đệ, từ nữ thànlı một tổ hợp.
+0.209	0.503	0.649	Đời sống vợ chồng (cung phu thê) có quan hệ rất mật thiết
+0.131	0.480	0.725	với sự nghiệp (cung quan lộc), hoàn cảnh đi lại, nơi sinh sông (thiên
+0.131	0.458	0.495	di) và tinh thần của mệnh tạo (cung phúc đức).
+0.209	0.435	0.634	Nói chung, đều là những tổ hợp cung có tính lôgic rất mạnh.
+0.131	0.376	0.346	1.8. PHƯƠNG PHÁP AN SAO
+0.207	0.333	0.647	Tiết này đặc biệt giới thiệu các "khẩu quyết" và "chường
+0.129	0.310	0.080	quyết",
+0.199	0.310	0.655	, nhất là "chưởng quyết", tính thực dụng rất lớn. Ngày xưa,
+0.129	0.287	0.725	"chưởng quyết" được xem là bi mật, không truyền cho người ngoai.
+0.131	0.263	0.241	Gọi là "chường quyết"
+0.363	0.265	0.491	", có nghĩa là "bi quyết an sao trên bàn tay", tức
+0.131	0.242	0.721	dùng bàn tay thay cho tinh bàn để bày bố 12 cung cố định, bạn đọc
+0.129	0.218	0.400	cần phải học thuộc lòng. (Xem hình 3)
+0.129	0.095	0.236	KHÂM THIÊN GIẢM BÍ CÁP

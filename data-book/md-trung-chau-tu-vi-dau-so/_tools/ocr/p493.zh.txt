@@ -1,0 +1,35 @@
+0.128	0.927	0.744	aaytt co rail nhieu cha nong dong vol mhing co quyet ma Vuong
+0.129	0.912	0.287	Dinh Chi durgc truyen day.
+0.203	0.886	0.661	Toan bo c6 quyet chi noi phan chimg nghiem, ma khong noi
+0.127	0.861	0.735	ve nguyin tac luan doan, cing Khong noi vE cac tinh he va su bieh
+0.127	0.841	0.734	hoa cua cac tinh he lic den cac van han. Nhumg day cing la tur lieu
+0.125	0.816	0.738	quy gia, ban doc co the tham khao dai chieu voi Tie Vi Diiu so giing
+0.125	0.793	0.738	nghin cia Luc Ban Trieu ma ching toi da trinh bay trong bo sach
+0.127	0.769	0.736	Nghien cinu Tinh Menh hec, ket hgp hai thir gan nhu la toan bo nhimg
+0.125	0.750	0.341	dieu co nhan da chimg nghifm.
+0.201	0.724	0.662	Ca quyet la bo phan cau tao thanh nhimg cach cuc ma ca
+0.125	0.702	0.738	nhan da tong ket tir thuc tien. Vi vay nghien ciru co quyet la dieu
+0.125	0.677	0.737	khong the thieu trong viec tim hieu Ti Vi Dau So. Chimg nghiem
+0.123	0.655	0.742	cia co nhan duong nhien la can cir vao boi canh xa hoi duong thai，
+0.125	0.631	0.737	nen khi img dung vao thai hien dai se co nhieu chd khac nhau, ban
+0.125	0.608	0.740	doc can phai hieu cai li chimg nghiem cua co nhan de hien dai hba，
+0.125	0.586	0.739	mdi img nghiem khi luan doan. Vuong Dinh Chi sau khi duoc su
+0.125	0.562	0.737	phy truyEn thu toan bo bi quyet cia phai phai Trung Chau, su6t 10
+0.123	0.539	0.739	nam khong ban luan vE Dau S6, chi dong cira nghien ctru moi sd dic
+0.123	0.515	0.741	cai li cia Dau So, ben hien dai hoa nhimg chimg nghiem co nhan, roi
+0.123	0.492	0.739	cong bo trong cac tac pham cia 6ng. Nhimg chi giai theo quan difm
+0.123	0.469	0.651	cia phai Trung Chau duoi day cing la cia Vuong Dinh Chi.
+0.199	0.427	0.070	Tir Vi
+0.193	0.401	0.166	-Nguyen vin：
+0.197	0.379	0.370	紫徽居午无刑忌，甲己丁人至公钟，
+0.199	0.356	0.598	Tie Vi cur Nge v6 hinh ki, Giap Ki dinh nhan chi cong khanh.
+0.197	0.331	0.148	- Dich nghia：
+0.199	0.311	0.668	Tir Vi d Ngo khong co cac sao hinh, ki, ngvbi sinh nam Gisp
+0.125	0.285	0.363	Kilam quan den bac cong khanh.
+0.199	0.261	0.119	-Chi giai：
+0.199	0.239	0.314	Sao hinh la chi Kinh Duong.
+0.195	0.190	0.169	- Nguyen vin：
+0.203	0.168	0.318	紫微居子午，科禄权照最汐奇，
+0.199	0.145	0.492	Tie Vicur Ti Ngo, Khon Lpc Quyen chieic t6i viki.
+0.473	0.080	0.395	TRUNG CHAU TU VIBAU SO-TAM HOP PHAI
+0.123	0.069	0.043	灬

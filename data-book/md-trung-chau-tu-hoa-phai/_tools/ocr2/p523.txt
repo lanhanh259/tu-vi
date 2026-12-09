@@ -1,0 +1,36 @@
+0.305	0.919	0.203	hơi bất cần là có nguy co lật thuyên.
+0.346	0.894	0.349	Thiên Khóc, Thiên Hư nhập cung thăn, lại gọi là "Hoàng
+0.308	0.877	0.328	Tuyên tinh" * A E, chủ về lúc văn niên ít nhờ cậy lục thân.
+0.346	0.854	0.349	Thiên Khốc ở trong 12 cung chủ về: duyên phận bạc, có mặc
+0.308	0.833	0.069	cảm xa cách.
+0.349	0.811	0.346	Thiên Hư ở trong 12 cung chủ về: danh lớn hơn thực (hữu)
+0.308	0.790	0.082	danh vô thực).
+0.346	0.766	0.208	Thiên Khốc, Thiên Hư nhập 12 cung:
+0.344	0.746	0.351	- Cung huynh đệ: Thiên Khốc nhập thì giữa anh em có nhiều
+0.305	0.724	0.390	tranh cải, tinh cảm lạnh nhạt: Thiên Hư nhập thì tuy nhiều anh em.
+0.305	0.702	0.264	nhưng bản thân mệnh tạo không nhà cây được.
+0.346	0.680	0.349	- Cung phu thê: Thiên Khốc nhập thì vợ chông khó giao lưu
+0.308	0.658	0.387	và thông cảm nhau, đễ xảy ra tranh chấp hoặc tranh cãi, gãn nhau it
+0.308	0.636	0.387	mà xa nhau nhiều; Thiên Hư nhập thì hôn nhân có mà như không.
+0.305	0.614	0.390	hoặc chỉ có trên danh nghĩa, có thể vì công việc mà gần nhau ít xa
+0.308	0.593	0.241	nhau nhiều, nhưng không khó có hôn phối.
+0.346	0.571	0.351	- Cung từ nữ: Thiên Khác nhập thì giữa con cái khó giao luu
+0.308	0.549	0.387	với nhau, hoặc về sau con cái lớn lên từng đứa ra ở riêng, ít gip
+0.305	0.527	0.390	nhau; Thiên Hư nhập thì có sinh mà không có dưỡng. dủ có cũng
+0.308	0.505	0.387	như không. đến già không có con để nhờ cậy. Thiên Khốc, Thiên Hư
+0.308	0.487	0.251	nhập cung này dễ có tượng truy thai, lưu săn.
+0.346	0.465	0.349	- Cung tài bạch: Thiên Khắc nhập thì tiên bạc có vào có ra.
+0.308	0.441	0.387	như thân tài đi qua đường: Thiên Hư nhập thì hư danh, hư vinh.
+0.305	0.421	0.262	thấy như có tiến, nhưng thực tế thì trống rổng.
+0.344	0.397	0.351	- Cung tật ách: Thiên Khốc nhập thì chủ về các bệnh chứng ti
+0.305	0.375	0.390	tạng, can tạng, phế tạng, khí huyết bất túc; Thiên Hư nhập thì tâm
+0.305	0.354	0.182	khi không thuận, hư hỏa vượng.
+0.308	0.311	0.387	điêu tiếng thị phí: Thiên Hư nhập thì tử nhỏ đã xa gia đình, đi đó đi
+0.308	0.290	0.156	đây phát triển rất khó khăn.
+0.344	0.271	0.351	- Cung nô bộc: Thiên Khốc nhập thì dễ bị người ta xem
+0.308	0.249	0.387	thường: Thiên Hư nhập thì tài trí không bằng người, dễ bị người ta
+0.308	0.226	0.033	đè ép.
+0.349	0.204	0.346	- Cung quan lộc: Thiên Khác nhập thì làm việc lúc được lúc
+0.308	0.185	0.387	mất, ta áo tưởng, không thực tẾ; Thiên Hư nhập thì có hư danh, nhin
+0.308	0.160	0.385	có vẻ to tát nhưng thực tế thì trống rông, lại không phải là cáo mượn
+0.667	0.111	0.023	523

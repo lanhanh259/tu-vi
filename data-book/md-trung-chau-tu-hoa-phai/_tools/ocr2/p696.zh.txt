@@ -1,0 +1,33 @@
+0.308	0.918	0.218	deu roi vao vuc tham cia ngay tin thel
+0.349	0.872	0.264	Cung phic dirc co Liem Trinh Hoa Kj doc toa：
+0.349	0.850	0.346	Liem Trinh lh sao “kitn trinh'， nftu khing 8ip.chinh tinh
+0.308	0.828	0.385	khac, se khing phat huy dic tinh cia seo "dio hoa thdr; con Litm
+0.308	0.806	0.387	Trinh dic toa cung phic dic la ngubi ouc ki c5 chip, mot khi roi vao
+0.305	0.785	0.390	tinh yeu se gibng nhu troi long dat lo, chet sfing khong thay doi. tuy
+0.308	0.764	0.387	nghe c6 ve ling, man, mbt khi xiy ra vin dE voi "mot nina kia"， ho se
+0.308	0.741	0.387	c cach suy nghi khing thoine ua dim diu vo tinh trang khong
+0.308	0.719	0.387	Biai quyet durpc, bdm dih cing khing chiu nging: nol cuing aitu
+0.308	0.697	0.387	mot chat, ho c6 the gio tro "im mudi, lim cho nguoi yeu ci dau
+0.305	0.675	0.323	kh6 den do khang thE chiu noi mi khbng cin mufn sGing！
+0.349	0.631	0.233	Cung phdic dirc co -Thitn Co, Thii Am"：
+0.349	0.609	0.344	"Thiin Co, Thai Am" lh 15 hop so rat tim trang hoa, boil vi
+0.308	0.588	0.385	Thien Co vh Thai Am deu sao ral &m nhu. Ngubi "Thien Co, Thail
+0.308	0.564	0.385	Am' o cung phic dic thuing thuing rat tfm trang hoa lai thieu chi
+0.305	0.544	0.387	kitin: hic ndi chuyin yeu duong dlc bife de bifu hitn tinh chit nay
+0.305	0.522	0.390	ra. Lic bi that tinh, c6 le khdng phai vi rat yiu "nguoi ay,nhung vi
+0.308	0.502	0.387	nhimg cim xic tieu cuc nhu khbng. cam tim, d5 ki. dot nhien tring
+0.305	0.478	0.387	ving... Dft nhien ho lam ra rhing hani vi roi logn, lam cho ngvol
+0.308	0.456	0.385	yiu ca ngoi dimg khong yin: nhumg mft khi co doi tugng mol, loi
+0.308	0.434	0.387	nhanh ching roi vio cufe tinh mdl gi5ng nhu moi chuyin deu chura
+0.305	0.412	0.390	tinng xay ra. Nhumng co the xke dinh chch cuc niy it thiy moi tinh dsiu
+0.308	0.392	0.159	di din hon nhSn chinh thirc.
+0.349	0.348	0.210	Cung phic dirc & Hoa Ki ［nim sinhl：
+0.346	0.327	0.346	H6o Ki c6 him nghis "Bal nic"， nguoi co Hoa Ki o cung phic
+0.308	0.306	0.387	dinc thuing thuing c6 khuynh huing bi quan, sirc chiu dung da
+0.308	0.279	0.385	kich rait kem, thurong nhin se tinh o mit hiu cu. Con cung phac dis
+0.308	0.263	0.385	Ih cung vi khi s5 cia hin nhin. Lic doi mft wof chuyfn that tinh （ho
+0.308	0.241	0.385	de thst tinh hon ngubi khbe） thuing thuing cach suy nghi tieu os
+0.308	0.219	0.387	se inh huong diin suot cufk doi, vin de vin nho xiu ma ho lam nhu
+0.308	0.197	0.387	sip tin the, khitihn cho bon be thin hirs deu toat mo hoi lanh, lo ling
+0.305	0.175	0.213	ho se tur sit hay tu hiy hoei bin than！
+0.495	0.113	0.197	TRINGCHAL TE STBAU SO-TEmOA PHAI

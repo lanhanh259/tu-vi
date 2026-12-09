@@ -1,0 +1,63 @@
+0.205	0.937	0.195	子午安身铃火宿；
+0.207	0.912	0.195	丑未天相寅申梁.
+0.209	0.887	0.191	卯西天同身主是；
+0.211	0.863	0.191	巴亥天机辰成昌.
+0.207	0.836	0.283	Ti Ngo an than Linh Hon ti；
+0.207	0.814	0.402	Situ Mii Thien Tuong Din Thin Luong.
+0.207	0.792	0.347	Mio Dau Thien Dong than chii thi：
+0.207	0.768	0.349	Ti Hoi Thien Co Thin Tuat Xuong.
+0.207	0.746	0.128	Dich nghia：
+0.207	0.724	0.298	Ti Ngo an than la Linh Hoa；
+0.207	0.700	0.487	Siru Mui la Thien Tudmg, Dian Than la Luong.
+0.207	0.678	0.363	Mao Dau than chu la Thien Ding：
+0.205	0.655	0.427	Ti Hoi la Thien Co, Thin Tuat la Xuong.
+0.240	0.613	0.166	Chi cia nam sinh
+0.443	0.612	0.102	Menh chi
+0.606	0.613	0.093	Than chi
+0.240	0.592	0.025	Ti
+0.445	0.591	0.103	Tham Lang
+0.606	0.592	0.088	Linh Tinh
+0.240	0.571	0.041	Sinu
+0.448	0.571	0.068	CuMon
+0.606	0.570	0.111	Thien Tuong
+0.240	0.551	0.041	Dan
+0.448	0.551	0.068	Loc Tdn
+0.605	0.551	0.112	Thien Luong
+0.238	0.529	0.045	Mao
+0.447	0.528	0.084	Van Khic
+0.604	0.530	0.103	Thien Dong
+0.240	0.509	0.045	Thin
+0.448	0.509	0.097	Liem Trinh
+0.602	0.508	0.101	Van Xuong
+0.240	0.488	0.029	Ti
+0.448	0.488	0.076	Va Khic
+0.604	0.489	0.084	Thien Co
+0.240	0.466	0.041	Ngo
+0.448	0.468	0.086	Pha Quan
+0.604	0.469	0.084	Hba Tinh
+0.238	0.448	0.045	Mii
+0.448	0.448	0.078	Va Khic
+0.603	0.448	0.111	Thien Tudng
+0.240	0.426	0.049	Than
+0.448	0.427	0.099	Liem Trinh
+0.606	0.428	0.109	Thien Luong
+0.240	0.405	0.043	Dau
+0.448	0.407	0.086	Van Khic
+0.606	0.406	0.103	Thien Ddng
+0.240	0.385	0.047	Tuat
+0.448	0.384	0.070	Lpc Ton
+0.604	0.386	0.101	Van Xuong
+0.240	0.363	0.037	Ho
+0.447	0.365	0.070	Cu Mon
+0.606	0.366	0.082	Thien Ca
+0.207	0.323	0.413	1.8.40. An Trudng Sinh Thap nhi than
+0.209	0.301	0.651	An Truing Sinh Thap nhi thain dua theo cuc ngi hanh, kim 6
+0.129	0.277	0.732	cung Ti, moc d cung Hoi, thiy thd d cung Than, hba & cung Dain.
+0.129	0.254	0.616	Duong nam am nir di thuan, am nam duong nir di nghich.
+0.209	0.233	0.650	Thir tur Thap nhi thain nhu sau: Trubng Sinh, Moc Duc, Quan
+0.129	0.210	0.715	Ddi, Lam Quan, De Vuong, Suy. Benh, Ti, M6, Tuyet, Thai, Durong.
+0.209	0.187	0.526	Khau quyet dinh ngu hanh Truong Sinh, nhu sau.
+0.209	0.161	0.142	Nguyen van：
+0.207	0.140	0.357	金生已，木生亥，火生寅，水土生申
+0.129	0.094	0.238	KGHAM THIEN GIAM BI CAP
+0.817	0.093	0.033	9

@@ -1,0 +1,35 @@
+0.160	0.936	0.540	5.4. L.UAN BOAN 24 TRUONG HOP PIEN HINH
+0.236	0.897	0.425	5.4.1. 1.uan doan cung phu mlu difn hinh
+0.234	0.856	0.103	Ph6 Nghi
+0.234	0.834	0.620	Cung menh cua Pho Nghi d cung Than. co hai sao "Thai
+0.158	0.812	0.694	DuonR, Cu Mon" toa thu. Ngudi menh Thai Burong la chu tinh cio
+0.156	0.791	0.696	uinh he Trung Thien,nin ua durge "bach quan triciu cung" Niu
+0.156	0.770	0.696	khong biet phep "mugn sao an cung". thi khong bict menh ban niy
+0.154	0.749	0.698	la dung cach. Mot khi muron sao cia cung Tuat nhap vao cung Thin
+0.152	0.727	0.702	（cung tai bach）， muon sao cia cung Ngo nhap vio cung Ti（cung su
+0.152	0.706	0.452	nghiep）， thi biet cac sao "tritu cing"86m co：
+0.228	0.685	0.626	Ta Phu. Hiru Bat: Vin Xuong, Van Khic; Tam Thai, Bat Toa：
+0.152	0.663	0.702	Long Tn, Phuong Cac; Dai Phu, Phong Cao, tong cong co 5 cap. bi
+0.150	0.642	0.388	hop dieu kien "bach quan trieu cing”
+0.226	0.619	0.628	Do do, tuy Thai Duong d cung Than, la Thai Duong thuec
+0.146	0.599	0.711	"mat tdi lan vE tay"， nhumg van chi vE ngubi nay co mot dia vi nhat
+0.150	0.576	0.702	dinh. Hon ntra, menh cuc nay con thudc loai "Loc QuyEn Khoa tu
+0.148	0.556	0.402	hbir, cang tang quy khi cia ngubi nay.
+0.224	0.534	0.632	Nhung "Thai Duong,Cu Mon" dong do vdi Thien Ma, lai
+0.150	0.511	0.704	BAp Kinh Duong Da La chieu xa （he sao Kinh Durong muon tir cung
+0.150	0.490	0.708	Nge nihhp vho cung T）， lai gap Phi Liem, Am Sat, Co Than, Qua Ti，
+0.150	0.469	0.579	thi k duytn veil than thubc, di roi xa ngutdl than, luru lac.
+0.224	0.447	0.632	Cung phdc atc cd 'Thien Co, Thien Lurong” d6ng do, cing
+0.150	0.424	0.704	BAp aao mupn la Thien Ma; tuy Bp cAc sao doi "Van Xuong, Van
+0.148	0.403	0.710	Khic， "Ta Phy, HGhu Bar”，"Long Tri, Phuong Cac"， "Tam Thai, Bat
+0.150	0.382	0.708	Toa"， thi cing chi chi vE hieu hpc ma khang chuyen nhat, do dy bat
+0.148	0.358	0.708	dinh. Cho nen Ph6 Nghi ngay ch danh bong ban cing rat say me，
+0.146	0.337	0.713	nhumg khong mon gi tinh thong. Tirh chat nay hop voi tinh chat
+0.144	0.315	0.710	"Duong Cu phing Ma" cia cung menh. Nhung dang nghien ciru
+0.146	0.292	0.322	nhat la cung phu mau cua 6ng：
+0.222	0.272	0.632	Sao trong cung phu mau, co Thitn Tubng doc thi, chiu anh
+0.142	0.247	0.713	huomg cia hai nhom sao: Mot la L.iem Trinh Foa Kl, Pha Quan dang
+0.141	0.227	0.715	do d doi cung: mot la Hoa Tinh, L.inh Tinh hol dhieu. Chl duoc Thien
+0.141	0.204	0.715	Viet ma khong hoi Thien Khoi, nhumg co I6ng Loan, Thien Hi dai
+0.138	0.174	0.057	×unB
+0.480	0.137	0.377	TRUNG CHAU TU YI DAU RO-TAM HOP PHAI

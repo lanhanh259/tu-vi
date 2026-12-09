@@ -1,0 +1,36 @@
+0.212	0.918	0.572	hanh phiic va hoan lac. giong nhur mia xuSn, van vit nay mim sinh
+0.212	0.897	0.576	truong, moi su hung phat, hoa hop thinh vuong, cho nen Hoa Lec co
+0.212	0.875	0.576	y nghia la phong phii va vui ve hanh phic, la khoi dhu cia vifc ket
+0.212	0.853	0.572	moi thin duyen. Hoa Loc con chi ve tfen tai, lam tang them tai pha；
+0.212	0.832	0.572	con dai bieu cho quy nhan, co the giam bdt tro lurc, khien sur vifc tien
+0.212	0.810	0.576	hanh duoc thuan Ioi toai y. Tom Lai, khoi dau la "thifn nhan" thi se
+0.212	0.787	0.576	ket "thien quam, co the loi dung sirc quyEn ra va sy tot dep cia ban
+0.212	0.765	0.401	than trong quan he giao t de ting them tai phi.
+0.268	0.743	0.387	Tom tity tuong co bin cia Hon Loc nhur sau：
+0.271	0.722	0.201	• Quy nhan va tfen bac.
+0.268	0.700	0.520	•Tinh cim, da tinh, duyen phan, quan tam, nhiet tinh, duc
+0.212	0.677	0.134	vong mo diu.
+0.268	0.655	0.257	•Phikc top,nhieu, miem.map.
+0.268	0.635	0.520	• Lac quan, cam tim tinh nguytn. giai dogn diau cia tinh yeu，
+0.212	0.612	0.219	sur ket hop cia hon nhan.
+0.268	0.567	0.190	（2） Hoa Loc tinh gidi：
+0.268	0.545	0.520	Tir hoa lh tinh tdy cia Tir Vi Dlu S6, ndu khong ndm ving
+0.212	0.522	0.576	phuong phap vin dung to hoa, thi khong cach nho luin dodn menh
+0.212	0.502	0.576	vin mgt cach tinh se, nhat la o hinh han cing phai dua vlo tir hoa de
+0.216	0.480	0.572	xem xdt tinh trang bitn dong thay doi cia vin khf mi dua ra luin
+0.212	0.458	0.576	gidi mot chch chinh xdc. Tu hoa ［nim sinh］ bat kE & cung nao, deu
+0.212	0.437	0.576	chi la "thay tuong". glding nhu cai bong cia vat the, neu bat dong.
+0.212	0.413	0.576	thi cai bong Ii co dinh bit bien; nhung du vat the bat dong, thi goc
+0.212	0.392	0.576	do anh nang mit troi chifu cang sf thay doil Vi viy menh vin se
+0.212	0.372	0.230	bitn chuyen theo thoi gian.
+0.271	0.348	0.517	Tir hoa khong phai la chc sao, mi ta cac loai dong thai.
+0.216	0.327	0.572	Nhung cac nha Daiu S6 thuing mang tir hoa goi thinh "hoa difu" da
+0.212	0.305	0.576	tten giti thich: nhung cang vi vay ma gay ra nhitu ngo nhin dbi voi
+0.212	0.283	0.468	vitc nhan thikc thc dung cia tr hba trong Tir Vi Diu so.
+0.268	0.263	0.520	HGa Loc trong nga hinh la thuoc kim, con LAc Ton thuoc tha，
+0.216	0.238	0.576	chi gidng nhau chir "Loc"， nhung y tuong co ban cia ching la khac
+0.212	0.217	0.580	nhau. Hoa Lix la dong tim khoi niem ve duc vong nguytn vong, Ii
+0.212	0.195	0.576	turong, tinh cim, tai phi, v.v.. do la nhimg dieu ton tai trong nao. Ve
+0.212	0.173	0.576	quan niem, co the cho rang Hoa Loc la mot loai "dong thai™， mot loai
+0.212	0.152	0.576	"luc tac dong"： con Lic Ton la mot "thue chat" （quan diem nay khac
+0.212	0.108	0.156	KHAM THIEN BI NGHI

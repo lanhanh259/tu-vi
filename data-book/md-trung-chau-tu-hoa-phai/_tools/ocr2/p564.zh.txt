@@ -1,0 +1,35 @@
+0.308	0.919	0.387	pha tai；： o cung dien trach, la g tuong: t6 nghiep pha tan; 6 cung phu
+0.305	0.897	0.392	the, la y tuong tring hin hay tai gib: o cung phic dis, la g tuong: tu
+0.305	0.877	0.154	tuong thuong huay roi logn.
+0.349	0.855	0.344	Thien Dieu thi cung thien di, co cat tinh ding 46, 16 hop
+0.308	0.835	0.385	chinh difu cing dep, la y tugng: Nic thien di gip nhieu co hai vi
+0.305	0.813	0.185	duoc ngubi o tha huong tro luc.
+0.349	0.791	0.346	Thien Dieu co Mic Duc, Him Tri, Dai Hao ding d6, lunu nien
+0.305	0.769	0.328	mh gip ching, la g tuong: co tinh chat khG luy vi dho hoa.
+0.349	0.729	0.103	5.1.22. Thitn Ma
+0.349	0.685	0.346	Thien Ms thufe duong hos （Binh hba）， cai qudn "1"”， lhy
+0.305	0.663	0.390	tuong： "dich ding". Co hai logi Thitn M&， mdt Lh "Sinh Ma"， hai la
+0.305	0.641	0.390	“Luu Ma"， chc thuyit cin nhifu tranh cil, co phii chi troong Thien
+0.308	0.618	0.387	Ma chi co mot loai dua vo thing sinh va ndm sinh de dinh cung no
+0.305	0.598	0.056	tru dong
+0.346	0.576	0.349	Thitn Ma cai qudn "We'， cho nen chi vE 2tifn tai"， cing chi
+0.305	0.556	0.390	vE thang tifh, cing ding cing c6 tien, mi "dich dbng" thi co hai thai
+0.305	0.532	0.390	do chi ding via bi dong. Lic Thien Mi c6 ckc sao khic ding cung, se
+0.305	0.512	0.195	co chic ten goi khic nhau, nh sau：
+0.346	0.488	0.244	•Co Lie Ton ding cung： "Lc Ma giao triT：
+0.346	0.468	0.346	• C6 "Ti Vi Thitn Phar ding cung： "Thi du ma”（扶肃馬
+0.305	0.444	0.080	ngva kdo xe）
+0.346	0.423	0.221	• Co H6a Tinh ding cung "Chitn ma".
+0.346	0.402	0.349	• Co Kinh Duong ding cung： "Phu thi mi”（负死馬 ngva cho
+0.305	0.379	0.059	thay ma）
+0.346	0.357	0.349	• Co Di La ding cung： "Chiet Nic ma”（折足為 ngva giy
+0.305	0.337	0.041	chin）.
+0.349	0.315	0.344	• C6 Dia Khong, Dia Kifp ding cung： "Ma that tien de
+0.305	0.293	0.192	（馬大前路 ngua mat mong truGc）-
+0.349	0.249	0.344	Trin la nhing ven goi mb rijng chic ning aia Thien Ma，
+0.308	0.229	0.385	trong d6 Lfe Ton, Tir Vi, Thien Phi gip Thien Mi la kha co y nghia.
+0.308	0.207	0.387	Vi Loe Ton bi Kinh Duong, Di La giip cung, liy Thitn Mi de din
+0.308	0.184	0.387	ding thi Lie Ton khong din noi bi khoing che hoin toin, cing chi ve|
+0.308	0.163	0.387	co co hoi "dich ding"： con Tir Vi, Thien Phi la tinh dieu rat c6 trong
+0.305	0.116	0.023	564
+0.495	0.120	0.197	TRING OHLAE TES BAU SO -TOTHOA PLI

@@ -1,0 +1,35 @@
+0.308	0.919	0.387	muin. Cung phu the c6 nhifu cit tinh tu tap, la chung quanh ban
+0.308	0.897	0.387	nhat dinh co rhifu difu kifn khs tst, nhumg vin tinh duyen va hon
+0.308	0.874	0.387	nhin luon kho thanh lip, phin nhifu lh nguoi sing dic thin, nietu
+0.308	0.854	0.387	phan tich siu hon, co the tim ra nguyin do ket hin muin hay khong
+0.308	0.833	0.072	co hen nhan
+0.349	0.791	0.346	Cung menh o Din hoic Thin la cung vo chinh dieu, doi
+0.308	0.769	0.174	cung la Cu Mon, Thai Duong
+0.346	0.746	0.349	Trong cich cuc niy, duing nh c6 mii vi "dha no con tri".
+0.308	0.724	0.387	"no noi o dhy ia no phong hnu, con duing hin nhin cia menh tgo
+0.305	0.704	0.390	phin nhifu di theo con duing tinh buSn cis me.. Ngiy nay. thanh
+0.305	0.682	0.390	nitn nam nir phan nhifu deu gia nhip hi "hio slc'.nhumg ngwbi co
+0.308	0.658	0.385	clch cuc niy. mjc di cing thih d5i tuong Lh din ong tulin ti hay
+0.305	0.638	0.387	phu nir xinh dep, nhung Iai kiing dinh ra duoe mot khuon mlu
+0.305	0.616	0.387	nbo, riy theo thoi difm mi ho thay dSi, co thE chon mlu ngwoi khic
+0.305	0.594	0.387	voi y dinh ban dfiu mot troi mbt vc, bat kf ve dung mao hay chc
+0.305	0.571	0.390	difu kien di kem khkc. DSi tuyng hon nhdn cia ho thuing thuing
+0.305	0.551	0.387	khong phai lh nhan vit xust hifn theo cich binh thuing: ngubi ngool
+0.305	0.527	0.387	qu6k, nguot d xt khic, hofe lh ngubi bing dung tir tren trbt roil
+0.305	0.503	0.387	xuding... dfu co th lh doi tupng duxc minh to chon Iua; nhumg
+0.305	0.483	0.387	huong vi ca phe nong 4im, gip lie khong thich hop vin co the kho
+0.305	0.460	0.387	ngiht: bat Juin la nam minh hay nit menh dfu c6 the thinh "vat hitn
+0.305	0.438	0.387	vE” cho tinh yiu. Theo kinh nghitm cia cic nhi Diu S5, cha cia
+0.308	0.414	0.385	menh tao phin nhieu diu lh anh hing trong vong qube tinh yeu，
+0.308	0.394	0.385	nhung nguoi co chch cuc niy xin dimg vi vay ma tin rang minh bi so
+0.305	0.374	0.387	phan treu choe via cim thiy bi d5i xir bat cong, bei vi bat cir mbt cufc
+0.308	0.352	0.385	hon nhan khong hanh phic nbo, nam ni vai chinh mbi ngwdri deu
+0.305	0.330	0.182	phdi ginh moe nira trich nhim！
+0.346	0.286	0.346	Cung menh 6 Mio hoic Diu la cung vo chinh difu, dai
+0.305	0.263	0.162	cung la Thien Co, Cu Mom：
+0.346	0.241	0.346	La nguii sing su6i. gibi giang, Nic chon ban hay chon nguir
+0.305	0.221	0.387	phti ngiu, tuy mifng khong noi ra, nhumng trong long rat ken chon，
+0.305	0.197	0.387	che niy che no, ngubi ban doi trii ban la do minh tao quyet dinh
+0.305	0.177	0.387	Ngubi co cich cuc nay phin nhifu dfu dugs biy ra con duing tinh
+0.305	0.157	0.385	Iing man va bing phing: nhung nio ail bitt ring vi tinh da nghi，
+0.495	0.116	0.197	TRLNG CHAT TO NI BAU SO-TInOA PHAI

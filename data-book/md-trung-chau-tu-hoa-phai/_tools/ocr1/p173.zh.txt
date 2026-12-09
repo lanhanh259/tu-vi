@@ -1,0 +1,35 @@
+0.275	0.920	0.517	（+） Cung phic dtrc con la cung vi khi s6 cia hon nhan, truong
+0.216	0.897	0.572	hop cung phic dirce co Hoa Quyen thuong thuong tuy quan he hon
+0.212	0.877	0.576	nhan thanh Isp rit mau fe, nhung lai vi Hda Quyen chi ve "luc ep
+0.216	0.853	0.572	bu6c"， nen sau khi ket hon quan he cia hai nguoi se de tro nen cang
+0.216	0.832	0.576	thang, song voi nhau cing thuing bitin thanh noi so hai, thieu hanh
+0.216	0.810	0.052	phic
+0.275	0.787	0.513	（5） Vi Hoa Quyin xuat hien tai cung phde dirc cua menh tao，
+0.216	0.765	0.576	do tic dung cia Hba Quytn ma menh tao co the di tim nguoi d ben
+0.216	0.743	0.572	ngoti, thuring se khith cho hon nhan cia hai ngubi bien thinh quan
+0.216	0.722	0.572	he tay ba. Hon nira, vi H6a Quyin co ham y thay doi, bien dong,nen
+0.216	0.700	0.576	sur kifn vira ke thuong thuong Ia do hanh vi va j chi cia menh tao
+0.216	0.678	0.532	din den kit quh nhu vay, cho khong phai do ngubi khic giy ra.
+0.271	0.657	0.517	（6） Co thE noi aung phdie dirc la trong diem quyet dinh quan
+0.216	0.635	0.572	he hon nhan c6 thanh Iap hay khong, truong hop c6 Hoa Quyin
+0.216	0.612	0.572	them vio do, cac sao cung phu the khd phdic top, con bi hanh hen
+0.216	0.588	0.572	khoi dong. hosc thiy tir hon in in xule hifn, ihi nguii niy rft di co
+0.216	0.570	0.576	tir hal tan hon nhan tro len: hon nira, se di vi tkc dung cia vin hon
+0.216	0.545	0.357	mi co hat Thn hon nhan trong thoi.gian do.
+0.275	0.522	0.513	（7） TEp thieo ditu （1） va （5）. vi menh tao thic huong thu. gidl
+0.219	0.502	0.565	tri theo kidu tde hinh, them vio d6 lai quan he vo chiong kha blt Gn，
+0.216	0.413	0.145	toa dp luc tam 1.
+0.283	0.388	0.494	8） Cung phic dirc con la cung vi thien di caa cung tai boch
+0.227	0.368	0.550	i noi noi bo chusin bi, trude khi bay ra thc nghiep. cang la cung v
+0.216	0.345	0.576	ding tam khoi niem, trubng hop co Hda Quyitn, trude khi bieu hifn
+0.216	0.323	0.572	bing Nd noi vi hanh dong menh tao se suy nghi di suy nghi lei
+0.212	0.303	0.580	nhieu Pan, caing muSin sie dat toi tin thifn, tin mi. Do d6, nguii nhu
+0.216	0.280	0.572	vay thich hop lam cac cong viec nhur lap ki hoach, thu ki, tham muu.
+0.212	0.258	0.576	phu td, co viin. Lai vi co Hoa Quyin, nen oo ham y bitin hoa da doan
+0.212	0.237	0.576	neu sao hoa thufc logi c tinh khai sang thi menh tao cling kha thich
+0.212	0.213	0.576	hop theo dudi nhimg logi su nghiep co the phat huy so tnrimng giau
+0.212	0.193	0.171	saing kitn cia minh.
+0.271	0.168	0.520	（9） Nhung cung phtic dirc co Hoa Quyin, tuy anh huing dEn
+0.216	0.147	0.572	cung tai bach, nhumg tac dung cia no chi khien duc vong kiem tien
+0.212	0.098	0.037	174
+0.491	0.102	0.294	TKUNG CHAUTU YT JAU SO-TU HOA PHAI

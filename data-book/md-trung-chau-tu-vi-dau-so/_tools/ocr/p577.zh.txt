@@ -1,0 +1,34 @@
+0.207	0.935	0.486	That Sat Tir Vi, Hoa Quyen phan tac trinh tuong.
+0.205	0.915	0.142	- Dich nghia：
+0.205	0.892	0.531	That Sat, Tir Vi, ma Hba QuyEn trai lai se tot lanh.
+0.203	0.871	0.117	-Chu giai：
+0.205	0.847	0.510	Can cd sao l6c, ma khong can durgc Hba QuyEn.
+0.203	0.803	0.158	-Nguyen van：
+0.205	0.781	0.263	七杀玻军，真依羊钤之虐.
+0.205	0.755	0.507	That Sat, Pha Quan, chin y Duong Linh chi ngugc.
+0.201	0.735	0.146	- Dich nghia：
+0.203	0.709	0.657	That Sat va Pha Quan,ding la dya vio su bao nguoc cia
+0.127	0.689	0.261	Kinh Duong, Linh Tinh.
+0.199	0.667	0.119	-Chi giai：
+0.201	0.642	0.659	That Sat hay Pha Quan dong d6 vai Kinh Duong, Linh Tinh
+0.127	0.620	0.620	deu khong cat turong. Day khong chi noi rieng ve That Sat.
+0.197	0.575	0.165	- Nguyen van：
+0.201	0.553	0.339	七杀廉贞居庙旺，反积富之人.
+0.201	0.528	0.620	That Sat Liem Trinh cu mieu ouong, phin vi tich phi chi nhan.
+0.197	0.506	0.148	- Dich nghia：
+0.201	0.484	0.659	That Sat va Liem Trirh d cung mieu vuong, trai lai se la
+0.125	0.459	0.156	ngudi giau co.
+0.197	0.435	0.121	-Chigiai：
+0.197	0.415	0.663	"That Sat, Liem Trinh” 6 cung Mii la cach dac biet, d cung
+0.125	0.389	0.224	Siru thi khong ding.
+0.197	0.342	0.162	- Nguyen vin：
+0.201	0.320	0.267	七杀廉贞同位，路上埋尸.
+0.199	0.298	0.474	That Sat Liem Trinh dong wi. 16 thucng maithi.
+0.193	0.273	0.153	- Dich nghia：
+0.199	0.253	0.661	That sat va Liem Trinh dong cung, chi vE chon thay tten
+0.126	0.227	0.083	durong.
+0.197	0.203	0.123	-Chi giai：
+0.199	0.184	0.665	Xin xem muc lien quan "That Sat va Liem Trinh dong cung” d
+0.127	0.158	0.081	phain 2.
+0.471	0.096	0.392	TRUNG CHAU TU VI BAU SO-TAM HOIP PHAI
+0.125	0.086	0.043	s80

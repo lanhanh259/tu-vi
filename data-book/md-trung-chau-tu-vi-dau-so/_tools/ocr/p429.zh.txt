@@ -1,0 +1,69 @@
+0.121	0.934	0.734	cac sao cat la dai quy”（太阳守命干卵辰巳午，见诸吉大责，Thai Dirong
+0.121	0.911	0.734	thii menh u Mio Thin Ti Nge, kien chur cait dai quy.） "Thai Am d cung
+0.121	0.888	0.734	Ti, la dai que nuoc trong, duac chirc quan trong yeu, la trung thain
+0.119	0.868	0.739	can gian”（太阴居子，是水澄桂莩，得清要之职，忠谏之才.Thai Am cit
+0.121	0.844	0.736	Ti, thi thuy trieng que ngac, dic thanh yelu chi chiec, trung gian chi tai.）
+0.117	0.821	0.740	"Trang sang cira troi o cung Hoi, la phong hau thang chirc hurdc"
+0.117	0.798	0.740	（月朗天门于亥地，进爵封候.Nguyel ling thien mon ou Hoi din, tien tuoc
+0.117	0.774	0.739	phong htu.）； thay deu la vi Thai Am, Thai Durong a cung mieu vuong
+0.119	0.754	0.068	ma ra.
+0.275	0.711	0.021	TI
+0.446	0.710	0.037	NGO
+0.637	0.709	0.035	MUI
+0.807	0.708	0.045	THAN
+0.123	0.697	0.076	Thdi Duong
+0.253	0.653	0.269	THiN Cung menh dTi hoac Dau
+0.815	0.652	0.041	DAU
+0.304	0.636	0.162	Dai loi ve cau danh
+0.677	0.640	0.064	ThaiAm
+0.253	0.597	0.043	MAO
+0.807	0.597	0.050	TUAT
+0.255	0.539	0.041	DAN
+0.446	0.539	0.051	sir
+0.649	0.539	0.025	TI
+0.819	0.539	0.039	HOI
+0.454	0.473	0.064	H.91
+0.119	0.431	0.076	PHY MAU
+0.269	0.429	0.023	TI
+0.298	0.430	0.093	PHUC DUC
+0.439	0.430	0.043	NGO
+0.483	0.432	0.111	DIEN TRACH
+0.632	0.432	0.136	MUI SU NGHIEP
+0.803	0.432	0.047	THAN
+0.304	0.419	0.101	Thien Co mitu
+0.491	0.418	0.080	Tir Vimteu
+0.678	0.419	0.062	Loe Tbn
+0.678	0.406	0.066	Thien Ma
+0.121	0.351	0.662	FIgwomz msme （LElN Siph Bie Tuts, ngaly 14, thang 1, nam Cann Fuke pllbmn
+0.121	0.357	0.055	MENH
+0.809	0.361	0.043	DAU
+0.294	0.338	0.154	（Din, Ngo, Tuat）
+0.686	0.334	0.070	Kinh Duroms
+0.688	0.323	0.045	Dia Kit
+0.119	0.283	0.086	HUVNH DE
+0.248	0.283	0.047	MAO
+0.680	0.288	0.076	THIENDI
+0.797	0.290	0.055	TUAT
+0.121	0.271	0.091	ve Khdehdm
+0.680	0.276	0.105	Tbai Am wmmg
+0.121	0.259	0.088	Tali Sar ham
+0.678	0.263	0.060	Hou BBt
+0.121	0.211	0.072	PHU THE
+0.251	0.210	0.111	DAN TUNG
+0.441	0.213	0.136	SUU TAI BACH
+0.649	0.217	0.107	TI TATACH
+0.815	0.219	0.039	HOI
+0.121	0.198	0.117	Tute Bles mhdn
+0.304	0.198	0.129	Thita Tobng midy
+0.493	0.199	0.105	Ce M6a vg
+0.682	0.205	0.107	Liem Trinh ham
+0.121	0.184	0.121	Tule Lurws mid
+0.304	0.185	0.072	Linh Tinh
+0.493	0.187	0.082	Vin Xuong
+0.679	0.192	0.110	Tham Lang ham
+0.121	0.174	0.066	Vie KChui
+0.680	0.180	0.068	Hoa Tinh
+0.304	0.171	0.076	Dia Khdng
+0.454	0.135	0.068	H.92
+0.465	0.092	0.396	TRUNG CHAU TU VI BAU SO -TAM HOP PHAI
+0.119	0.081	0.037	432

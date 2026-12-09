@@ -1,0 +1,37 @@
+0.209	0.938	0.431	Kị các sao hung; kị ở các cung Thìn, Tuất.
+0.207	0.916	0.604	Cát thì chủ về quyến uy; hung thì chủ về gay go, kịch liệt.
+0.205	0.891	0.123	- Phá Quân
+0.207	0.871	0.647	Là sao của Bắc Đầu; âm thủy; hóa "hao"; chủ họa phúc; quản
+0.133	0.846	0.265	vợ chồng, con cái, nô bộc.
+0.207	0.826	0.649	Ưa các sao cát, ưa nhất là Từ Vi. Ưa ở các cung Thìn, Tuất,
+0.133	0.801	0.187	Sưu, Mùi, Tị, Hợi.
+0.207	0.781	0.520	Kị các sao hung; kị ở các cung Tí, Ngọ, Mão, Dậu.
+0.207	0.758	0.538	Cát thì chủ về cương nghị, hung thì chủ về hao tán.
+0.205	0.711	0.183	3.2.2. Phụ tá diệu
+0.203	0.687	0.140	- Vẫn Xương
+0.205	0.667	0.653	Là sao của Nam Đầu; dương kim; chủ khoa cử, cũng chủ về
+0.131	0.642	0.094	giỏi văn.
+0.207	0.621	0.509	Ưa các sao cát. Ưa ở các cung Thìn, Tị, Dậu, Sửu.
+0.207	0.599	0.489	Kị các sao hung. Kị ở các cung Dần, Ngọ, Tuất.
+0.205	0.576	0.651	Cát thì chủ về cao thượng, thanh nhã; hung thì chủ về thích
+0.131	0.552	0.226	phấn son, trang điểm.
+0.203	0.532	0.127	- Văn Khúc
+0.205	0.509	0.651	Là sao của Bắc Đấu; âm thủy; chủ về thi cử; cũng giỏi biện
+0.127	0.485	0.057	luận.
+0.205	0.463	0.287	Ưa và kị giống Văn Xương.
+0.205	0.440	0.643	Cát thì chủ về giỏi nói năng; hung thì chủ về khéo nguy biện.
+0.201	0.418	0.097	- Tá Phụ
+0.205	0.395	0.651	Là sao của Trung Thiên; dương thổ; chủ trợ lực, thi hành
+0.131	0.374	0.119	mệnh lệnh.
+0.205	0.350	0.653	Ưa các sao cát, không ưa các sao hung. Kị ở các cung Mão,
+0.131	0.328	0.306	Dậu, các cung còn lại đều cát.
+0.205	0.304	0.651	Cát thì chủ về giúp bạn; hung thì chủ về xâm phạm, quấy
+0.131	0.285	0.070	nhiễu.
+0.201	0.261	0.113	- Hữu Bật
+0.205	0.237	0.651	Là sao của Trung Thiên; âm thủy; chủ trợ lực, quản mệnh
+0.129	0.217	0.057	lệnh.
+0.207	0.193	0.651	Ưa các sao cát, không ưa các sao hung. Kị ở các cung Mão,
+0.133	0.170	0.304	Dậu, các cung còn lại đều cát.
+0.207	0.148	0.513	Cát thì chủ về trợ lực, hung thì chủ về giành giật.
+0.129	0.101	0.041	148
+0.466	0.104	0.390	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

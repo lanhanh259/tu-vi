@@ -1,0 +1,36 @@
+0.133	0.936	0.725	Tổn, Thiên Mã hay không? Nếu có, thì người đó có thể có phong thái
+0.133	0.913	0.723	phong lưu; nếu không, thì có khả năng là dâm tà. Nếu cung Dậu là
+0.133	0.892	0.725	cung phụ mẫu, thì cha có khả năng nhiều vợ; nếu cung Dậu là cung
+0.133	0.868	0.723	huynh đệ, thì chủ về anh cả hoặc chị cả lập gia đình, hôn nhân của
+0.133	0.847	0.723	anh chị em chưa chắc được như ý; nếu cung Dậu là cung từ nữ, gặp
+0.131	0.823	0.727	cát thì con cái có triển vọng, gặp hung thì có khoảng cách giữa hai
+0.133	0.802	0.045	đời.
+0.209	0.779	0.651	Ở các cung đều căn cứ tính chất cơ bản của tinh hệ "Tử Vi,
+0.133	0.757	0.715	Tham Lang" mà luận đoán, một điều thông thì trăm vạn điều thông.
+0.209	0.734	0.649	Cần chú ý thêm, "Tử Vi, Tham Lang" ắt sẽ hội hợp "Vũ Khúc,
+0.133	0.712	0.723	Phá Quân", và "Liêm Trinh, Thất Sát", cho nên phàm "Từ Vi, Tham
+0.133	0.688	0.723	Lang" giữ cung nào phần nhiều cũng chủ về biến động, nếu là cung
+0.131	0.666	0.727	tài bạch và cung sự nghiệp, bạn có thể luận đoán từ tính chất biến
+0.131	0.645	0.729	động. Đây là phương thức lấy "tinh hệ" để nghiên cứu Đầu Số một
+0.131	0.622	0.134	cách mau lẹ.
+0.205	0.580	0.296	- Vũ Tham đồng hành cách
+0.207	0.558	0.651	"Vũ Tham đồng hành cách" tức hai sao "Tham Lang, Vũ
+0.131	0.535	0.727	Khúc" ở cung Sửu hoặc cung Mùi trên tinh bàn, mà cung vị này là
+0.131	0.512	0.130	cung mệnh.
+0.207	0.491	0.112	Cổ ca nói:
+0.211	0.468	0.175	**^4***.
+0.209	0.445	0.177	4 İ*È***2,
+0.211	0.424	0.175	*#ha*xi
+0.209	0.403	0.166	*E***
+0.207	0.380	0.109	Phiên âm:
+0.207	0.355	0.357	Vũ Tham nhập miếu quý kham ngôn,
+0.207	0.334	0.337	Tất chủ vi quan chưởng đại quyên,
+0.209	0.312	0.285	Văn tác giám ti thân hiến đạt,
+0.209	0.288	0.355	Vũ thần dũng mãnh trấn biên cương.
+0.207	0.267	0.124	Dịch nghĩa:
+0.207	0.243	0.359	Vũ Tham nhập miêu quý vô cùng,
+0.207	0.224	0.343	Ắt chủ làm quan nắm đại quyền,
+0.207	0.201	0.314	Văn làm giám ti thân hiển đạt,
+0.207	0.177	0.368	Võ thì dũng mãnh trấn biên cương.
+0.129	0.108	0.230	KHÂM THIÊN GIẢM BÍ CẢP
+0.805	0.100	0.033	401

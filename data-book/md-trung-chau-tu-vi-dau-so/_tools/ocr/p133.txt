@@ -1,0 +1,37 @@
+0.137	0.934	0.713	thưởng thường sẽ trái lại, dễ dẫn đến đau khổ về phương diện tinh
+0.135	0.909	0.360	thân, khi luận đoán cần phải chú ý.
+0.207	0.864	0.179	3.1.9. Tham Lang
+0.207	0.843	0.645	Tham Lang miếu ở bốn Thìn, Tuất, Siu, Mùi, hãm ở hai cung
+0.136	0.817	0.080	Tị, Hợi.
+0.207	0.799	0.647	Tham Lang là sao thứ nhất của Bắc Đầu, thuộc dương mộc,
+0.133	0.775	0.375	thuộc thủy, hóa khí thành "đào hoa"
+0.207	0.752	0.645	Trong Đầu Số, Tham Lang và Liêm Trinh là "sao đôi", tính
+0.133	0.732	0.721	chất của hai sao có chỗ tương đồng mà cũng có chỗ tương dị. Vì vậy,
+0.133	0.706	0.719	cùng là sao đào hoa, nhưng Tham Lang thì có khuynh hướng dương
+0.133	0.683	0.719	cương, còn Liêm Trinh thì có khuynh hướng âm nhu. Cũng có thê
+0.133	0.662	0.720	nói, đào hoa của Tham Lang rõ nét đam mê từu sắc, còn Liêm Trinh
+0.133	0.640	0.528	thì ham thích thanh sắc nhưng còn biết tự kềm chế.
+0.207	0.616	0.645	Tham Lang ở cung mệnh hay thân, chủ về có sở trường giao
+0.133	0.594	0.721	tế, còn có tài nghệ ở nhiều phương diện, hiếu động, khéo ăn khéo ở.
+0.133	0.572	0.491	Nhưng lại dễ chim đắm trong thị hiếu, sở thích.
+0.207	0.549	0.645	Nếu hội hợp với Văn Xương Văn Khúc, thì có sở thích cầm kì
+0.133	0.526	0.719	thi tửu; xét về phương diện vật dục, là ham mê tửu sắc. Nếu gặp Hoa
+0.133	0.503	0.721	Cái, thì chủ về ưa thích triết học thần bí; xét về phương diện vật dục,
+0.131	0.481	0.259	là ưa thích sự vật thần bí.
+0.205	0.456	0.647	Có điều, nêu Tham Lang hội hợp với các sao Hoa Tinh, Linh
+0.133	0.435	0.721	Tinh, Kinh Dương, Đà La, Hóa Kị, thì tính chất vật dục rất sâu nặng,
+0.133	0.414	0.441	dễ thành đam mê từu sắc, cờ bạc, hút sách.
+0.207	0.389	0.645	Cổ nhân đối với Tham Lang, có thuyết "Tham Lang ở cung
+0.133	0.368	0.723	vượng, suốt đời trộm cắp như chuột" (đ % BE S,** * M6 Tham cư
+0.131	0.345	0.723	vượng cung, chung thân thử thiêt), gọi là "Tham cư vượng cung", tức
+0.131	0.325	0.037	là :
+0.207	0.298	0.565	Người sinh năm Thân Tí Thìn, Tham Lang cư cung Tí.
+0.207	0.275	0.602	Người sinh năm Dần Ngọ Tuất, Tham Lang cư cung Ngọ.
+0.207	0.252	0.598	Người sinh năm Hợi Mão Mùi, Tham Lang cư cung Mão.
+0.207	0.230	0.569	Người sinh năm Tị Dậu Sửu, Tham Lang cư cung Sửu.
+0.207	0.207	0.643	Trên đây là bí truyền của phái Trung Châu; người sinh năm
+0.136	0.185	0.717	Tỉ, Dậu, Sửu, Tham Lang cư Dậu không phải là "cung vượng", đây
+0.133	0.162	0.696	là điều chưa có sách nào ghi chép, các phái cũng không lưu truyền.
+0.207	0.140	0.645	Thuyết của cổ nhân là do tâm lí chấp trước vào câu "Tham cư
+0.131	0.097	0.043	136
+0.466	0.097	0.386	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI

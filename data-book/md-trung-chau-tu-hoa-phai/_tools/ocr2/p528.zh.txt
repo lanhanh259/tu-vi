@@ -1,0 +1,37 @@
+0.308	0.919	0.387	muon huing thu: nir menh nin nhap cung phic dirc, vi chi ve phic
+0.308	0.899	0.313	hju, phic dic la nen ting de ni menh dupc hanh phic，
+0.349	0.877	0.346	Dai van hosic Iuru nitn gip Tir Vi lai gip them That Sat, Pha
+0.308	0.854	0.387	Ouin, Tham Lang la trong chi dups co chi mat, phong tai hoa difu
+0.308	0.833	0.387	nhan, hodc co hitn tuong khing yen Gn trong vifc thang tiEn quan
+0.308	0.811	0.210	chirc, dau hieu co bitn ding thay doi
+0.349	0.791	0.346	Can cung phi hoa khitn Tir Vi H6a Lic & cung mfnh hojc
+0.308	0.769	0.387	cung thiin di co cong ning gili nguy va tai hgi bat ngo, lh g tugng
+0.308	0.747	0.387	ra ngoli ghp nan co quy nhin tuong tno, gfp hung hoa cht, bitin hung
+0.305	0.727	0.126	hitim thanh binh yen.
+0.349	0.704	0.346	Can cung phi hoa khith Tir Vi Hoa Lc o cung phic dic
+0.308	0.684	0.387	cung dien trach holc cung tht ich, lh co cng dung gili cinu co thE bi
+0.308	0.662	0.387	beinh dau, gip lic mle benh thi mau khoi, lic binh thuimg thi co the
+0.305	0.640	0.192	khde manh, tinh Iuc vuong thinh
+0.349	0.618	0.346	Ti Vi Hda Quyfn nhlp cung mfnh, cung quan Ifc, hay cung
+0.308	0.596	0.387	tai bach la cht, nhat lh nhip cung minh, cung quan lc cang i6t, lh y
+0.305	0.574	0.267	tugng: c6 quy nhin ning do, thlng tifn nhanh.
+0.349	0.551	0.349	Tir Vi H6a Quyin nhip cung it ich, ih y tuong: co the khong
+0.308	0.529	0.387	khoe, truong vi （he tieu hoa） nhifu binh. Ti Vi la cha quan Ioc, nhip
+0.305	0.507	0.390	cung tit ich, lh y tuong: su nghitp gip nhifu tro ngal, sdng lip co
+0.305	0.485	0.144	nghiep kho khan, vo luc
+0.349	0.461	0.346	Tu Vi Hoa Khoa o cung no boc, la nguoi qud vin nhupc, giao
+0.308	0.441	0.254	du bon be phSn nhifu cing Eh losi "thu sinh，
+0.349	0.418	0.346	Ti Vi Hoa Khoa nhip cung phu the, la g tugng: hon rhin
+0.308	0.397	0.310	Khong hoa hop hanh phic, dl c6 tinh nhin o ben ngoii，
+0.346	0.374	0.349	Tir Vi H6a Khoa nhip cung phic dic, lh nguii tu duing t6t.
+0.308	0.354	0.077	c6 long nhan.
+0.349	0.330	0.346	Tuong o nguot: hoing de, din ing, ngudi co the, ngubi cao.
+0.308	0.308	0.118	tring kin, thi lanh
+0.349	0.286	0.346	Tuong o su vifc: su nghitp co quy mo kin, su nghitp thupc
+0.308	0.268	0.064	loai tinh tE
+0.349	0.242	0.346	Tugng o vit: do cao cip, phim vit tinh xao, dong ho, may vi
+0.305	0.221	0.313	tinb, di cd, tran chau, vit phim ding dE thuing thirc.
+0.349	0.199	0.341	Tugng 6 dat ndi cao, nia cao ting, dit go, co ciu chinh phi.
+0.349	0.178	0.241	Tuong o benh tit nso bo, ti vi he tieu hoa
+0.349	0.160	0.108	Mau sic miu tim
+0.497	0.116	0.197	TRtNG CHAE TE VI DAU SO-TU ROA PHAI

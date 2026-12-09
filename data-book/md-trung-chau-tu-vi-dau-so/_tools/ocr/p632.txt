@@ -1,0 +1,33 @@
+0.209	0.936	0.148	- Dịch nghĩa:
+0.211	0.915	0.645	Kiếp Không đên cung tài bạch hay cung phúc đức, chủ v/
+0.130	0.888	0.245	sinh ra đã nghèo hèn.
+0.209	0.867	0.123	- Chú giải:
+0.211	0.845	0.647	Đây là nói gặp các sao sát, ki, Địa Không, Địa Kiếp ở cung ta
+0.130	0.819	0.298	bạch hoặc cung phúc đức.
+0.214	0.773	0.140	Thiên Hình
+0.211	0.749	0.170	- Nguyên văn:
+0.219	0.726	0.304	* Al A BE 3 d # *1
+0.216	0.704	0.614	Thiên Hình miếu vượng Xương Khúc tấu, chưởng ác binh quyên
+0.211	0.677	0.154	- Dịch nghĩa:
+0.214	0.655	0.647	Thiên Hình miếu vượng gặp Văn Xương, Văn Khúc, chu vẽ
+0.133	0.628	0.238	nắm giữ binh quyền.
+0.214	0.604	0.121	- Chú giải:
+0.216	0.583	0.530	Bốn cung Mão, Dậu, Dần, Tuất là miếu vượng.
+0.209	0.532	0.172	- Nguyên văn:
+0.218	0.508	0.386	*##*7
+0.216	0.485	0.612	Thiên Hình thủ mệnh vu hãm địa, cô hình bẩn yếu phúc bất loàn.
+0.211	0.459	0.154	- Dịch nghĩa:
+0.215	0.435	0.641	Thiên Hình thủ cung mệnh ở hãm địa, chủ vẽ cô độc, "hinh
+0.133	0.414	0.072	khắc",
+0.195	0.410	0.446	, nghèo nàn, yếu mạng, phúc bất toàn.
+0.211	0.387	0.127	- Chú giải:
+0.215	0.362	0.639	Bốn cung Hợi, Mùi, Thân, Tị Sứu là hãm địa. Ở hai cung Sưo
+0.131	0.339	0.279	hoặc Mùi thì càng nặng.
+0.209	0.290	0.175	- Nguyên văn:
+0.216	0.264	0.388	*#****EÈ*****м.
+0.211	0.241	0.616	Thiên Hình điệt ính phùng sát ki, quan phi thât hòa cánh thất ta
+0.207	0.217	0.160	- Dịch nghĩa:
+0.214	0.198	0.639	Thiên Hình gặp các sao sát, kị trùng điệp, phạm pháp, mề
+0.126	0.172	0.217	lửa" còn mất tiền.
+0.126	0.082	0.532	"Doạn này không rõ nghĩa, có la do nguyên tác in lầm chữ.
+0.130	0.054	0.254	KHẢM THIÊN GIÁM BÍ CÁP

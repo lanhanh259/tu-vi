@@ -1,0 +1,34 @@
+0.349	0.919	0.228	Cung phic dirc la Thien Luong dfe toa：
+0.349	0.899	0.344	Thien Luong vEin la "c6 tinh” （sao c6 dfc）， vE tinh cim se la
+0.308	0.877	0.385	yeu trong ling mni mitng kno mb lot, kfong biet phai t6 tinh the nao.
+0.308	0.854	0.385	Tuy nhur vay, nhung long trung thinh cuc cao, thim chi co lic thim
+0.307	0.833	0.385	yeu mplt ngutr dehn vai nlm thoi gian di ifu m van nhu moi. Tah
+0.308	0.811	0.387	cim mot khi dupc xic dinh （di vin de rat kho xic dinh） se khing
+0.308	0.791	0.387	tiy tien thay d5i ngubi yfu hofc toan tinh dbi ba duing. Duong
+0.308	0.769	0.387	nhien, day chi la noi vE truing hop "dbe tpa"； niu Thien Co d5ng
+0.305	0.747	0.210	cung voil sao khic thi phii lujn riing.
+0.349	0.704	0.203	Cung phic dic la Vi Khic dfc toz
+0.346	0.680	0.346	Va Khuc dfe toa o cung phuc dic, chi cin khong gip sao dio
+0.308	0.658	0.385	hoa Vin Xuong, Vin Khdc, thuing thubng ho cs tinh arong nght.
+0.308	0.636	0.385	chinh truc, co g thdrc dgo dirc, d5i voi "mdt nira kia" cia minh tuyet
+0.308	0.613	0.385	doi se lim trin trach nhitm va nehis vu. Do do nhang chuyen din
+0.308	0.591	0.385	dim giy roi ram phifn phic ho se khing lim Ngubi curong tryc
+0.308	0.569	0.385	nhu vay thuing se thutu tinh y Iing man, tuy ho la nguoi ban doi rat
+0.308	0.545	0.385	trung thinh, nhung Lai khdng Phii la tih rhan ding yitu. Ding ytu
+0.308	0.524	0.385	thi thuing khong chung thiy, chung thdy ti Iai khong dang yeu：
+0.308	0.502	0.346	day La hai cai kho thuong gip Iuc tim nguor ban dot cua minh
+0.349	0.461	0.187	6.3.22. Ai rit c6 duytn dio hoa？
+0.346	0.416	0.346	Trong Ti Vi DSu S5, cung mfnh quyet dinh be ngoli va tinh
+0.308	0.394	0.385	cich, duong nhitn la di quyet dinh phin Win ve duyin voi ngudi
+0.308	0.370	0.382	khic gioi. Con cung thiin di la ngoai duyin cia dho hoa, chu vE thail
+0.308	0.350	0.382	do xir su voi "mndt nira kia"， anh huing cia nb cing quan trong.
+0.308	0.328	0.385	Dusi day xin dura ra mit s5 menh chch lam vi du de ching ta cing
+0.308	0.306	0.359	tim hieu vE hien tugng "c6 duyen voi nguii khac gioi"， nhu sau：
+0.349	0.266	0.249	Cung menh hoic cung thien di c6 Thii Am：
+0.349	0.242	0.344	Thai Am khong nhing tugng trung cho "me"， ma cin tugng
+0.308	0.221	0.385	trumg "vo"： nir minh & oung menh hay cung thitn di co Thai Am, la
+0.305	0.200	0.387	ngubi rat tinih ve va man cam, giti hifu j nguii khac, thuing thuing
+0.308	0.178	0.385	c6 phong thai diy ni tinh, hip dan.ngubi chung quanh. Hon nia，
+0.308	0.157	0.385	phin nhitu ngubi niy c6 ngoqi hinh ti le, c net dep phuong Ding.
+0.308	0.108	0.021	722
+0.492	0.113	0.200	TRA NG CHAU TO NIDAU SO •TU HOAPHAT

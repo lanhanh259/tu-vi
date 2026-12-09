@@ -1,0 +1,33 @@
+0.201	0.937	0.140	- Dịch nghĩa:
+0.205	0.912	0.624	Hóa Kị ở cung mệnh hay cung thân, làm việc không hanh thông.
+0.203	0.892	0.113	- Chú giải:
+0.203	0.869	0.244	Gặp sát tinh mới đúng.
+0.201	0.823	0.154	- Nguyên văn:
+0.207	0.802	0.205	E A, 16.3*.
+0.203	0.778	0.394	Nhật Nguyệt miếu vượng, Hóa Kị vì phúc.
+0.199	0.755	0.140	- Dịch nghĩa:
+0.201	0.731	0.654	Thái Dương, Thái Âm ở cung miếu vượng, Hóa Kị thành
+0.133	0.710	0.089	điểm tốt.
+0.199	0.687	0.115	- Chú giải:
+0.201	0.663	0.635	Hóa Kị có thể che khuất, nếu không sẽ quá lộ sự sắc xảo, tài năng.
+0.197	0.617	0.158	- Nguyên văn:
+0.201	0.572	0.396	Nhật Nguyệt hãm địa, hóa kị hình thương.
+0.197	0.548	0.144	- Dịch nghĩa:
+0.199	0.527	0.655	Thái Dương, Thái Âm ở hãm địa, chủ về Hóa Kị hình thương.
+0.197	0.501	0.117	- Chú giải:
+0.201	0.482	0.478	Chủ về hình khắc lục thân, bị bệnh tật ở mắt.
+0.197	0.432	0.158	- Nguyên văn:
+0.201	0.411	0.335	# A 10.8. 7 NG Je, AM, A żi$#).
+0.199	0.388	0.530	Liêm Trinh hóa kị vu hãm địa, vô thành thả chủ tao hình.
+0.197	0.363	0.144	- Dịch nghĩa:
+0.195	0.341	0.662	Liêm Trinh Hóa Kị ở hãm địa, không thành tựu mà còn chủ
+0.129	0.318	0.162	về "hình khắc".
+0.197	0.295	0.117	- Chú giải:
+0.201	0.274	0.658	Liêm Trinh hãm ở cung Tị; ở các cung Tí, Ngọ, Mão, Dậu thì
+0.131	0.249	0.240	bình nhàn cũng bất lợi.
+0.201	0.202	0.220	Kinh Dương, Đà La
+0.199	0.180	0.156	- Nguyên văn:
+0.203	0.157	0.214	**x*.***t.
+0.201	0.133	0.448	Kinh Dương nhập miếu, phú quý thanh dương.
+0.131	0.088	0.039	622
+0.469	0.094	0.388	TRUNG CHÂU TỪ VI ĐÂU SÔ - TAM HỢP PHÁI

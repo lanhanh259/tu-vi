@@ -1,0 +1,35 @@
+0.310	0.918	0.387	vụ hơn; nếu Thái Âm ở cung Họi thi có thể làm thấm, luật su, hoặc
+0.310	0.896	0.108	nhân viên công vụ.
+0.349	0.874	0.349	- Tổ họp "Thiên Đông, Thiên Lương", nghẽ nghiệp thiên về
+0.310	0.852	0.387	khuynh hướng nghiệp vụ; ở cung Thân, có thể là chuyên viên thiết bị
+0.310	0.830	0.308	y tẽ; ở cung Dẫn thì có thể làm luật sư hoặc công chức.
+0.349	0.808	0.349	- Tổ hợp "Thiên Cơ, Thiên Lương" ở cung Mão, nghẽ nghiệp
+0.310	0.786	0.387	có khuynh hướng làm những công việc như lập kế hoạch, tư văn.
+0.310	0.764	0.387	giáo chức hoặc công chức; nếu ở cung Dậu, là cách cục "Nhật Nguyệt)
+0.310	0.744	0.241	phản bởi", có thế làm nhân viên nghiệp vụ.
+0.351	0.700	0.154	Cung tài bạch có Thất Sát:
+0.351	0.678	0.349	Thông thường người ta cho rằng Thất Sát là một sát tinh, về
+0.310	0.658	0.387	nghề nghiệp nếu không phải là vận động viên thì cũng là quản nhân.
+0.310	0.635	0.387	cảnh sát; thực ra, Thất Sắt có tính chấp trước và nghị lực đều rất
+0.310	0.614	0.390	mạnh, khó bị hoàn cinh làm bối rồi: tuy vẽ vận trình dễ gặp nhiêu
+0.310	0.593	0.387	hiểm trở vi họ hay xúc phạm hay làm phiến lòng người khác, nhưng
+0.310	0.574	0.387	thường thường nhỏ không ngừng nỗ lực phẩín đấu mà công thành
+0.310	0.551	0.285	danh tựu. Các tố hợp Thit Sát ở cung tải bạch như:
+0.349	0.527	0.351	- Thất Sát độc toa, phần nhiều là Tham Lang độc tọa cung
+0.310	0.505	0.387	quan lộc, vừa có đũng khí vừa có mưu trí, có năng lực thực hiện và
+0.310	0.485	0.387	sức suy nghĩ rất tốt. Vì Thất Sát có lực xung kích rất mạnh, nên rất
+0.310	0.463	0.387	thích hợp với ngành công nghệ thông tin, kĩ thuật máy tính và điện
+0.310	0.444	0.390	tử; có thế làm nhà nghiên cứu phát minh, hay chuyển viên nghiệp
+0.310	0.419	0.159	vụ, có thể tay trắng làm nên.
+0.349	0.396	0.349	- Tổ hợp "Thất Sát, Liêm Trinh" có tính chất rất mạnh mè.
+0.310	0.375	0.387	nên cũng rất thích hợp với ngành công nghệ thông tin, kĩ thuật máy
+0.310	0.355	0.387	tính và điện từ; có thể làm nhà nghiên cứu phát minh, hay chuyên
+0.310	0.332	0.387	viên nghiệp vụ: hoặc làm quản nhân, cảnh sát, vận động viên thế dục
+0.346	0.290	0.351	- Tổ hợp "Vũ Khúc, Thất Sắt", vì cung quan lộc là "Liêm)
+0.310	0.268	0.387	Trinh, Tham Lang", nên thích hợp với những công việc đòi hỏi phái
+0.310	0.247	0.387	có kĩ năng chuyên môn, nhưng đõi với những nghé đòi hỏi năng
+0.310	0.226	0.167	khiếu băm sinh thì lại rãt yẽu.
+0.349	0.204	0.349	- Tổ họp "Từ Vi, Thất Sát" thì có thể làm ki sư, hoặc một nghẽ
+0.313	0.180	0.382	tòi hỏi phải có sở trường rất chuyên nghiệp, ví dụ người lái máy
+0.313	0.162	0.382	bay, lát xe tăng du thuyến, hoặc điều khiến một loại máy móc đặc
+0.672	0.113	0.021	223

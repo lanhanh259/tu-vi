@@ -1,0 +1,24 @@
+0.275	0.920	0.513	Co tinh thin toan tinh cong viec hay su nghiep, nhumng phai
+0.212	0.900	0.346	na luc canh tranh moi dat duroc muc tieu.
+0.275	0.873	0.271	Vi su nghiep gia dinh ma vatva.
+0.275	0.830	0.431	Cung tat ach phi Hoa Quyen nhap cung huynh de：
+0.275	0.808	0.517	Thich tranh cuong hitu thing voi ban be, thuing co y kitin
+0.216	0.785	0.561	tranh chijp voi anh chi em, hay cai nhau va hay khieu khich anh em.
+0.271	0.765	0.517	Di xiy ra tinh hubng vi xung dong tinh duc ma cs quan he
+0.216	0.740	0.089	tinh giao.
+0.297	0.695	0.372	ang tat aich phi Hoa Quyin nhap cung Phu s
+0.294	0.677	0.472	iich quan thic phai ngau, co sirc khbe tat hom ngubi pl
+0.216	0.653	0.572	ngiu, nhu chu tinh duic kha manh, quan he nam nu kha chi dong. co
+0.212	0.630	0.576	IhE monh. co th mang lai harh phic cho. ngveh phsi ngiu, tinh cam
+0.216	0.432	0.149	khong co tiet che.
+0.271	0.410	0.517	Cin phai ciin than phong xdy ra nan tal bat ngb: mb cong
+0.216	0.388	0.420	xubng, cira tiem, co lucrcanh tranh voi ben ngoai.
+0.275	0.343	0.420	Cung tft ach phi Hoa Quyin mhap cung tai bach：
+0.275	0.322	0.506	Duc vong ddi voi tfen bac rat manh, vi kieim tien ma lao tam.
+0.271	0.298	0.520	Nam menh co thet kieimn Hin cio phu ni, con nie menh co the
+0.216	0.278	0.271	theo nghit bifu didn nghe thust.
+0.271	0.253	0.520	Diu tu sing Lip co nghifp se co luc canh tranh, phai trai qua
+0.216	0.235	0.271	canh tranh moi kitm duoc tien.
+0.271	0.210	0.517	Chi trong chat luong hurbmg thw: se tranh gianh tien bac voi
+0.216	0.188	0.104	anh chi em.
+0.275	0.143	0.242	Cung tat ach tu Hoa Quyen：

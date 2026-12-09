@@ -1,0 +1,34 @@
+0.201	0.918	0.576	nhat dinh se kit hon, vay nfu co y dinh khong ket hon, co the trainh
+0.201	0.897	0.483	durgc nghiep bao lam tOn thuong ngubi khac hay khong？"
+0.457	0.850	0.097	Noolzntx o
+0.599	0.847	0.100	MEnRATAC
+0.732	0.852	0.041	THAN
+0.342	0.778	0.041	14-62
+0.636	0.778	0.037	14-8
+0.204	0.755	0.082	DEN TRACH
+0.305	0.755	0.323	THiN Seh obe Mlu Tl （1378），.tang 16, naly XX. so Tule
+0.628	0.757	0.071	TAI BACI
+0.743	0.757	0.033	DAU
+0.208	0.742	0.059	Ti Daues
+0.639	0.743	0.048	milePi
+0.204	0.662	0.074	micc miic|
+0.286	0.663	0.056	AT MAO|
+0.732	0.663	0.041	TUAT
+0.639	0.543	0.078	Tham Lang LA
+0.204	0.482	0.033	14-2）
+0.468	0.460	0.048	H.19
+0.260	0.412	0.520	Truroc tien, Hoa Loc ［nim sinh］ nhap cung phu the, la y
+0.201	0.390	0.580	turgng: vin tinh duyin hon nhin phat som, sau khi ket hon Loc nay
+0.201	0.368	0.580	moi biciu hien hieu qua, sur nghiep tai boi moi thuan loi, ngubi phoi
+0.201	0.345	0.580	ngaiu rat co duyin voi ngubi chung quanh, gta the cia ho caing 10t，
+0.201	0.322	0.576	nho co duyen voi ngvoi nen nguoi phoi ngiu co nhitu ban khac gidi，
+0.201	0.303	0.576	bin than va nguoi phoi ngiu de phat phi. Nhamng ditu thust tren dhy
+0.201	0.280	0.271	Ia thiy tugng cia cung phu the.
+0.264	0.255	0.517	Nhung Idic cung phu the lai ty Hda Ki, thi y tuong phat sinh
+0.201	0.235	0.580	si co cha khic nhau, do cung phu the cia nguyen cuc vin co sao
+0.201	0.212	0.580	Hoa Loc ［nam sinh］ toa thi, gip lic cung phu the ty Hoa Ki se chu
+0.201	0.188	0.580	tao thanh cuc dien "Loc Ki chitn khac"， thanh "Song Ki™. y tuong la
+0.201	0.168	0.580	mfnh tao dbi xir tot voi nguoi phioi nghu, nhung ngubi phai ngau
+0.201	0.147	0.580	khong thay durge tfim chan tinh nay, ma lai mu6n kiem sodt Loc （tic
+0.197	0.092	0.033	468
+0.483	0.095	0.297	TRLNG CHAU TO VI BAU SO-TOHOA PHAI

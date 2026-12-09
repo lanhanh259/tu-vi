@@ -1,0 +1,30 @@
+0.308	0.919	0.215	4.9. HÌNH PHÚ CỦA THAM LANG
+0.349	0.874	0.223	4.9.1. Ý tượng cơ bản của Tham Lang
+0.349	0.830	0.067	Giới thiệu:
+0.349	0.806	0.346	Tham Lang là sao thứ nhất của Bắc Đầu, thuộc đương mộc.
+0.308	0.788	0.387	hóa khí làm đào hoa. "Tham" là cách giải thích tốt nhất vẽ Tham
+0.308	0.764	0.387	Lang, ham muốn theo đuối nhiêu thủ, như trí thức, tỉnh, tiên, huyên
+0.308	0.744	0.213	học, triết lí, tải nghệ, hay hướng thụ....
+0.346	0.724	0.064	Tinh chất:
+0.349	0.700	0.346	Người có Tham Lang nhập cung mệnh xử sự khéo léo, không |
+0.308	0.678	0.385	xúc phạm hay làm phiên lòng ai bao giò, hiếu động, khéo đưa đấy.
+0.308	0.657	0.387	nhiều dục vọng, sảng suốt, linh hoạt, có năng lực ứng biến, tinh cảm
+0.308	0.635	0.387	đễ xung động, không ngừng truy cầu tình đục thích đầu cơ, mạo
+0.308	0.611	0.387	hiểm, sự vật mới la dễ gây kích thích, có đảm lưọc và kiến thức hơn
+0.308	0.591	0.387	người, tâm hồn giống như trẻ con, chỉ biết điều mình thích mà không
+0.308	0.569	0.097	phân biệt thị phi.
+0.346	0.549	0.064	Đặc điểm:
+0.349	0.527	0.346	(1) Đa tài đa nghệ, tải nghệ bao gâm nhiều lãnh vực, thích
+0.308	0.505	0.385	cầm kì thư họa, thuật thân tiên, huyên học, có thể nói về lê đạo, điều
+0.308	0.481	0.387	thiện, là cao thủ trong việc giao tế thủ tạc, quan hệ với người chung
+0.308	0.461	0.100	quanh rất tốt đẹp.
+0.349	0.439	0.344	(2) Cơ muu thâm viễn, yêu ghét khó phân định, giao du với
+0.308	0.418	0.385	người thấy hậu mà lại là bạc, thấy bạc mà lại nghĩ là hậu, tính cách
+0.308	0.396	0.287	bất ăn, phân nhiều là người đây tâm kể và tiêu xảo.
+0.346	0.350	0.349	(1) Nhập miễu thì thăn thế mặp mạp; lạc hăm thì vớc người
+0.308	0.330	0.387	nhỏ mà giọng cao; khuông mặt hình trải xoan, ánh mất lính hoạt mà
+0.308	0.308	0.385	như phóng điện; nữ mệnh vớc người trung binh, nhựng diện mạo
+0.308	0.288	0.141	diễm lệ, có sức quyền rũ.
+0.349	0.266	0.321	(2) Đại biểu cho bộ vị cơ thể là gan, mật, co quan tính dục.
+0.346	0.222	0.346	Những khu vực náo nhiệt, những noi thanh sắc, vũ trường.
+0.308	0.199	0.256	chọ đêm, hoặc nghĩa trang, hộp đựng linh cốt.

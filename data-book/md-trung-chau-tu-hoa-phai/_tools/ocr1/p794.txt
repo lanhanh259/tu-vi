@@ -1,0 +1,39 @@
+0.212	0.915	0.067	HUINH DE
+0.338	0.915	0.059	TI MENH
+0.431	0.915	0.126	MAU NOO | PHU MAU
+0.610	0.915	0.100	MUI| PHUC DUC
+0.743	0.915	0.030	THAY
+0.361	0.903	0.056	Vs Xaate
+0.219	0.823	0.047	ME THa
+0.320	0.825	0.030	THIN
+0.216	0.807	0.071	Thin Coxi
+0.212	0.735	0.045	TE NU
+0.320	0.738	0.037	MÃO
+0.751	0.738	0.033	TUAT
+0.219	0.723	0.067	sira Tuiatl
+0.647	0.730	0.071	QUAN LOC
+0.216	0.712	0.048	Dia Kilp
+0.323	0.642	0.097	DAN TAT AN
+0.468	0.642	0.097	sur THiee Del
+0.361	0.623	0.089	Tham Lang Làc
+0.502	0.623	0.086	TM Am Gada
+0.480	0.555	0.045	H. 65
+0.271	0.508	0.520	Phương pháp luận đoán bệnh tật của các phái bất nhất.
+0.212	0.488	0.580	không có nguyên tắc nhất định, ở đây xin trình bày một quan điểm
+0.212	0.467	0.457	luận đoán của Khâm thiên môn để bạn đọc tham khảo.
+0.271	0.442	0.520	Đấu Số luận bệnh tật là lấy cung tật ách làm chủ, khi cung tật
+0.216	0.420	0.580	ách xem không ra bệnh chứng phải xem kèm cung nô bộc, theo
+0.212	0.398	0.580	nguyên tắc quan sát tượng trước rồi đến lí khí. Trong trường hợp
+0.212	0.375	0.580	này, cung tật ách của nguyên cục có Vũ Khúc, Tham Lang tọa thủ, là
+0.212	0.353	0.580	ý tượng: phế (phối), trường (ruột), gan (tạng can), mật (đảm), thận,
+0.216	0.330	0.576	và tử chi. Cung nô bộc của nguyên cục có Thiên Phủ chủ về ti vi co
+0.212	0.308	0.580	nhục. Ngoài ra, Thiên Co Hóa Kị [năm sinh) cũng có liên quan đến
+0.212	0.287	0.219	gan (tạng can) mật (đảm).
+0.271	0.263	0.520	Hậu thiên xảy ra bệnh tật, phải xem lúc nào sinh bệnh, sinh
+0.212	0.242	0.576	bệnh gì, phải căn cứ đại vận, lưu niên mà luận đoán. Trường hợp
+0.212	0.220	0.461	này chúng ta thử phân tích từ góc độ lưu niên xem sao:
+0.271	0.177	0.517	- Tại sao năm Bính Thân (1956) tức lúc 19 tuổi, mắc bệnh viêm
+0.212	0.155	0.301	manh tràng phải phẩu thuật cắt bò?
+0.275	0.133	0.513	Quan sát cung tật ách của lưu niên (Bính Thân), cung tật ách
+0.212	0.095	0.152	KHÂM THIÊN BINGHT
+0.751	0.085	0.030	795

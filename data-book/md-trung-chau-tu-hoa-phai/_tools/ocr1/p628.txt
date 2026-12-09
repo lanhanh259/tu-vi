@@ -1,0 +1,36 @@
+0.275	0.920	0.513	- Thông thường, lấy can cung mệnh của đại vận phi hóa nhập
+0.219	0.898	0.569	các cung mệnh, tài, quan của nguyên cục để xem tốt hay xấu, sinh ra
+0.219	0.875	0.569	tình hình cát hung ở lưu niên như thế nào. Rồi tra xét hiện tượng phí
+0.216	0.853	0.572	hóa ở cung nô bộc của đại vận, nếu tứ hóa nhập các cung 1, 5, 9, 10|
+0.219	0.830	0.569	của nguyên cục, mà không bị Hóa Kị xung, thì dù tứ hóa của đại vận
+0.216	0.810	0.435	không cát, trên thực tế vẫn có đặc điểm riềng của nó.
+0.275	0.787	0.513	- Trái lại, dù đại vận có "tam cát hóa" nhập cung tam hợp, mà
+0.216	0.765	0.572	cung nô bộc của đại vận phi Hóa Kị xung cung tam hợp, nếu trong đại
+0.216	0.745	0.572	vận này đã từng vinh quang thì rốt cuộc cũng không còn gì. Nếu cung
+0.216	0.722	0.572	tam hợp bị xung. lại là cung tài bạch của đại vận hoặc cung quan lộc
+0.216	0.700	0.539	của đại vận, thì trong đại vận này sự nghiệp "tài quan" đêu bất lợi.
+0.271	0.678	0.517	- Nếu cung nô bộc của đại vận phi một trong "tam hóa cát"
+0.216	0.655	0.572	nhập cung 1, 5, hoặc 9, mà phí Hóa Kị cũng xung một trong số cung
+0.216	0.632	0.572	tam phương, thì lưu niên phải qua cung bị Hóa Kị xung này mới có
+0.219	0.610	0.138	chuyến biến tốt.
+0.271	0.588	0.517	- Lúc phi Hóa Kị xung cung nô bộc của nguyên cục, căn phải
+0.219	0.568	0.569	cần thận về cơ thế, dễ xảy ra tai ách. Lúc phí Hóa Kị xung cung
+0.219	0.545	0.569	huynh độ của nguyên cục, xem cung nô bộc ở đại vện trùng điệp với
+0.216	0.523	0.572	cung nào của nguyên cục, nếu là cung tài bạch thì tốn tài, hao tài;
+0.216	0.500	0.305	nếu là cung tật ách thì cơ thế bất an.
+0.271	0.478	0.517	- Lúc phí Hóa Kị xung cung nô bộc của nguyên cục, phải xem
+0.216	0.453	0.572	cung nô bộc của đại vận trùng điệp với cung nào của nguyên cục.
+0.216	0.432	0.572	cung dương thì chủ về tốn tài, hao tải, sự nghiệp không thuận lợi;
+0.216	0.412	0.572	cung âm thì chủ về cơ thể bất an, tai ách bất ngờ; nếu là cung phúc
+0.219	0.387	0.569	đức của nguyên cục, ngoại trừ chủ về cơ thế, còn chủ về tiên tài. Lúc
+0.223	0.365	0.561	rung nô bộc của đại vận trùng điệp với cung phụ mẫu của nguyên
+0.219	0.342	0.565	cục, mà tam hóa cát nhập chiếu cung tam họp, nếu là nhân viên công
+0.219	0.320	0.175	vụ ắt sẽ thăng quan.
+0.275	0.277	0.379	7.9.4. Cung phúc đức phí hóa và xung cung
+0.271	0.232	0.517	Cung phúc đức tự Hóa Kị hoặc phi Hóa Kị nhập cung mệnh
+0.216	0.210	0.223	là người không độ lượng.
+0.271	0.188	0.517	Cung phúc đức tự Hóa Lộc hoặc phí Hóa Lộc nhập cung
+0.219	0.165	0.569	mệnh là người rất độ lượng, không tính toán, so bì, nhưng không
+0.219	0.145	0.164	chủ về có phúc khi.
+0.219	0.098	0.152	KHÂM THIÊN BÍ NGHI
+0.751	0.092	0.030	629

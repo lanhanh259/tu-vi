@@ -1,0 +1,36 @@
+0.305	0.918	0.390	phai chia y nhieu ve vin de tinh caim. Thitn Tuing la logi sao co
+0.305	0.897	0.390	duyin voi ngubi, neu themn Ta Phu, Hin Bjt, Van Xuong, Van Khic，
+0.305	0.874	0.390	Ih sao dho hoa qud nihifu, thi dbi tung theo dusi cing nhifu, do do
+0.305	0.854	0.333	hon nhin de xay za song gi6, nen kEt hon mufn thi eSt hon.
+0.346	0.833	0.349	Thien Tuing 6 cung thien di, cung menh it se thaly Pha
+0.305	0.811	0.282	Quan, la chi vE xuat ngogi co quy nhin tuong tro.
+0.346	0.790	0.349	Thien Tuong gip H6a Lie nhap cung menh, cung phic dir，
+0.305	0.766	0.208	Ih chi vE hudng thu y thuc sung tic.
+0.346	0.744	0.349	Thitn Tudng Hoe LAk nhip cung thi bpch, oung quan lkc, la
+0.305	0.722	0.379	thich hop Lam nhing nehe nghikp Iin quan dihn y phuc hale Sim thuc.
+0.346	0.700	0.349	Thien Tuong gip Hoa LAc, Hoa Quyin nhbp cung tat ach, ia
+0.305	0.682	0.264	chd vE benh ngobi da hofc benh vE huyet dich.
+0.346	0.658	0.349	Thitn Tudng Hoa Khoa, lh co cong ning giti nguy. nhip
+0.305	0.636	0.313	cung phu mau, cung tit ach co thf phing hung hba cht.
+0.349	0.614	0.349	Thien Tudng sip Hoa KL Ih y tuong: co chuytn thi phi ve
+0.305	0.594	0.236	phuong ditn van thu, hop d5ng khef ube.
+0.346	0.571	0.349	Thien Tudng Bip Hoe Ki nhdp cung din trach, lh y tuong
+0.305	0.551	0.390	mua bdn bit ding sin df co chuyin thil phi: nhip cung nir nir hole
+0.305	0.527	0.210	cung dken trach cing chi vE dbo hoa
+0.346	0.505	0.349	Thien Tuong Hoa Ki nhip cung menh, i g tuong: co sai Lam
+0.305	0.485	0.313	trong viin de xir l vin kitn holc thi phi ve hanh chinh.
+0.346	0.463	0.349	Thien Tuong Hoa Ki nhap oung thi bach, la y tupng: di
+0.305	0.443	0.390	phitu, ching khosn co gis; nen cin thin vE gilly so, netu khong se dl
+0.305	0.416	0.118	nady sinih tranh chap-
+0.346	0.396	0.349	Thien Tuong Hoa Ki nhp cung quan Ne, la y tuong: sal laml
+0.305	0.375	0.305	trong cong vifc, dan diin bi khifn trbch ve hinh chinh.
+0.346	0.355	0.349	Thien Tu6ng H6a Ki nhip cung n6 boc, lhg tuong: de vi ban
+0.308	0.333	0.372	be hay ding sv pham sai lim ve vin thu, hop ding ma bi lien luy.
+0.346	0.310	0.310	Tugng o nguoi: nhin vien ke toan, nhan vien phuc vu.
+0.346	0.290	0.300	Tuong o su vifc. hudng thu, cfu hoc, thich bufu hien.
+0.346	0.269	0.349	Tuong o vit h6 phun nubc, susi nhb, con dliu, an, chi phitu，
+0.305	0.247	0.056	vin kien.|
+0.346	0.226	0.351	Tuong o dat: cira hing bin so guin, qufn in tu chon （tw phuc
+0.305	0.204	0.144	vu）， tiem ban nong dugc
+0.344	0.182	0.285	Tugng o benl bang quang benh & nira thin dudi
+0.346	0.162	0.087	Mau sdc vang

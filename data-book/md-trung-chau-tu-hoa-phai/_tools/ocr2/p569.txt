@@ -1,0 +1,32 @@
+0.351	0.918	0.341	- Ứng ở cơ thế con người: Chủ về ngực, phối, lỗ mũi, răng
+0.313	0.897	0.228	xương khớp, kết sỏi (ở thận, bằng quang).
+0.349	0.854	0.110	5.2.5. Thiên Đồng
+0.349	0.808	0.346	Ngũ hành thuộc Nhâm thủy, hóa khí làm "phúc", là "sao
+0.313	0.788	0.285	phúc" (phúc tinh). "sao tăng tuổi thọ" (ích thọ tinh).
+0.349	0.769	0.346	- Chủ về Dịch học, kham dư (phong, thủy), la bàn, đương
+0.310	0.744	0.133	trạch học, âm trạch học.
+0.346	0.722	0.349	- Đồ ăn ngon, Thiên Đông Hóa Lộc chủ về "khấu phúc", nghề
+0.310	0.702	0.108	ấm thực, câu lạc bộ
+0.346	0.682	0.164	- Bệnh viện đa khoa loại lớn.
+0.346	0.658	0.351	- Nhâm thủy thuộc "đương thủy" , chủ về nước "lưu động".
+0.310	0.636	0.326	mương lạch lớn, ao đầm, nước máy, nước dùng để nấu in.
+0.346	0.616	0.177	- Nghề nghiệp có tính phục vụ.
+0.346	0.594	0.349	- Ứng ở cơ thể con người: Hệ biết niệu (Nhâm thủy), hệ tiêu
+0.308	0.572	0.387	hóa (sao phúc), hệ miễn dịch, nội tiết, lỗ tai, sa ruột (thoát vị), tiếu
+0.308	0.551	0.162	tiện liên tục, viêm ruột thừa.
+0.346	0.527	0.056	- Sao thọ.
+0.349	0.487	0.108	5.2.6. Liêm Trinh
+0.349	0.441	0.346	Ngũ hành thuộc Đinh hóa, hóa khí làm "từ", là sao đảo hoa
+0.308	0.421	0.026	thứ.
+0.346	0.397	0.349	- Là "tù tinh" (sao tù tội), đại biểu cho phạm tội, gian tà, thị
+0.308	0.377	0.387	phi tranh chấp, phạm pháp, kiện tụng, gily phạt, biên bản phạt
+0.308	0.354	0.244	hành chính, quản nhân, cảnh sắt, pháp luật.
+0.346	0.333	0.349	- Có thư nói: "Nam lăng đăng, nữ tham dâm". Chủ vẽ găn
+0.308	0.311	0.387	tửu sắc, dâm tà nhục dục, xướng kí, âm nhạc, ca vũ; còn là "sao tài
+0.308	0.288	0.387	hoa"; nhà hàng, night club, doanh nghiệp kinh doanh mặt hàng đặc
+0.308	0.266	0.092	biệt, giới giải trí.
+0.346	0.246	0.346	- "Thiên tài" (tiên thu nhập không thường xuyên), cờ bạc, đầu
+0.346	0.200	0.346	- Ứng ở cơ thể con người: Đinh hóa chủ về huyết dịch, bệnh
+0.308	0.180	0.385	phụ khoa, tai nạn bát ngờ, máu, phẩu thuật bị thương do vật bén
+0.308	0.158	0.344	nhọn, bị phòng (bông), phát viêm, trùng độc, khối u, ung thu.
+0.667	0.106	0.023	569

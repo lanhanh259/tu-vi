@@ -1,0 +1,34 @@
+0.181	0.936	0.692	Tu Vi Hoa Khoa cua tinh he nay chu yeu lam manh them
+0.115	0.910	0.760	tanh the cia Pha Quin. dong thori con co y vivinuy cau danh tiEng
+0.113	0.887	0.762	ma ti dong thay doi. Neu co cat rinh hei hop thi vi danh ma thay
+0.113	0.862	0.762	tia sau khi thay di thi danh tieng cang kom, do d6 lai cSu thay dai
+0.115	0.837	0.760	tp The la ho khong ngimg theo dudi, khong ngimg bifn d6i, doi
+0.113	0.812	0.762	ngvoi tuy kho tranh vat va, kh6luy, nhumng ban than ho lai cam thay
+0.115	0.788	0.218	veving vi thbamin.
+0.181	0.765	0.694	Neu rong lic dang thay d6i, bBng nhien ho dimg burde, thi
+0.119	0.739	0.756	trait lai se de vi phan img sai lam, titn thoai khong hop thoi co ma
+0.117	0.714	0.758	din den tn that pha tan, that bai. Cing do khong ngimg cau thay
+0.119	0.690	0.756	dou. nin quan he giao te cing thay d6i luon, cho nen Tir Vi Hba Khoa
+0.119	0.666	0.600	khing the cai thien tinh chat "vo tinh va nghia^ aia no.
+0.185	0.643	0.690	0 dai vin hosc hru nien ma gap tinh he nay ciing chi ve co
+0.121	0.618	0.392	bieu hien ve vang rpc ra va thay d6i.
+0.189	0.569	0.686	Ti Vi, Thien Phi dong do & hai cung Dan holc Thin; dai
+0.125	0.546	0.749	nung h That Sat; cung tam hop Ia Vi Khic doc toa va "Liem Trinh，
+0.127	0.521	0.575	Thien Tuong" ：tam phuong tir chinh deu gap sat tinh.
+0.193	0.498	0.678	Ti Vi, Thien Phi' vin c6 tinh mau thufn vira chi ding.
+0.131	0.473	0.742	ria bi ding vira tien cong vira phong thi; sau khi Tir Vi Hda Khoa
+0.131	0.451	0.744	s Linn manh them sirc manh cia Tir Vi, nhb vay cing gibi quyet
+0.131	0.427	0.742	buin trh trang mau thuln cia "Tir Vi, Thien Phi". Met khi mau
+0.133	0.404	0.740	taudn durpr gihi quyet, hfi That Sat, tinh chat hoa thanh quytn hrc
+0.135	0.381	0.738	ring dusr phst huy. Cho nen Hinh he nay co chi tien thi va nang luc
+0.137	0.358	0.729	guyet doin, deu lh thir mh tinh he "Tir Vi, Thien Phi" von khang co.
+0.201	0.334	0.671	Nhumg tinh he nay lai co ahc difm th ua l6 su alc xho, khoe
+0.141	0.311	0.732	Wnang vviy hay bi nguti ta cong kich. Con cn dic biet lunu y khi
+0.141	0.289	0.730	Sin dai han hosc luru nitn "Liem Trinh, Thien Tudmng".dimg co xuat
+0.142	0.268	0.262	Ciau ko dbkn ma chubc hos
+0.207	0.242	0.664	Nhom tinh he nay 6 dai han hole Junu nien thi khong co ban
+0.147	0.221	0.724	dhit nay. chi chi ve co bifu hien; nhumg vin cin luru y khong dugs
+0.146	0.204	0.089	non™ay
+0.211	0.154	0.662	“Tu Vi Tham Lang' dBng d6 b hai cung Mlo holc Dau, Ti
+0.153	0.134	0.720	YiHou Khoa at ske co Lox Fcn dbig de hoke vly chitu; cung uam hop
+0.154	0.116	0.528	*"VG Khie. Pha Culkn vi"Lieo Trinh That sar.

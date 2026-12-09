@@ -1,0 +1,35 @@
+0.308	0.919	0.210	2.6. CUNG TẬT ÁCH BIỆT LUẬN
+0.349	0.875	0.244	2.6.1. Hàm nghĩa cơ bản của cung tật ách
+0.349	0.832	0.346	Thông thường con người đêu thuộc loại "nhất thế lưỡng
+0.308	0.810	0.387	diện". Cung tật ách là trạng thái tính ấn của cung mệnh, có thể từ tố
+0.308	0.786	0.387	hợp tinh điệu ở cung tật ách mà biết được tình trạng gene di truyên.
+0.308	0.766	0.387	thế chất khỏe mạnh hay bạc nhược, có thể dự đoán khí quan nào
+0.308	0.746	0.328	trong thân thế dễ mắc bệnh, và thường mắc bệnh chứng gì.
+0.349	0.724	0.346	Cung tật ách chủ vẽ sinh II, tâm lí, bệnh tật cơ thể, bao góm
+0.308	0.700	0.338	bệnh tiêm tăng trong cơ thế, bệnh chừng, và tai ách kiếp nạn.
+0.346	0.680	0.349	Vẽ tâm lí, cung tật ách chủ về tâm thức, là nơi thâm sâu nhãt
+0.308	0.658	0.387	trong tâm hỗn, cũng đại biếu cho tâm tính sâu kín của mệnh tạo (là
+0.308	0.636	0.138	đoan chính hay gian ti).
+0.349	0.613	0.346	Cung tật ách là cung vị "6", đại biểu cho tâm thức, những
+0.308	0.591	0.387	điều ấn chứa bên trong; còn cung mệnh là cung vị "1" (thứ nhất), đại
+0.308	0.571	0.387	biểu cho "tính", tức tính cách, cá tính lộ ở bên ngoài. Hà Đồ nói:
+0.308	0.549	0.387	"nhất lục cộng tổng". lúc cung tật ách "lục" bị cung mệnh "nhất"
+0.308	0.527	0.387	xung thì đảo lộn toàn bộ. Cho nên "mệnh tật" là đông nguyên, cảm
+0.308	0.505	0.387	ứng nhau mà phát ra là "tinh"; tỉnh hoài, tăm trạng là thuộc cung
+0.308	0.483	0.385	phúc đức. Còn cung quan lộc thì chủ về hành vi lộ ra bên ngoài (EQ).
+0.349	0.463	0.346	Cung tật ách là cung mệnh ngàm! Nói "cung mệnh ngâm", là
+0.308	0.441	0.287	nói "ý nghĩa của nó đổi nhau với cung mệnh", như:
+0.346	0.421	0.349	- Nói về tâm lí của mệnh tạo thì cung mệnh là lộ ra, cung tật
+0.308	0.401	0.385	ách là ấn kín. Còn nói vẽ sinh lí của mệnh tạo thì cung tật ách là lộ ra,
+0.308	0.377	0.141	còn cung mệnh là în kin.
+0.346	0.355	0.349	- Cho nên cung tật ách phí hóa nhập cung mệnh là dương lộ
+0.308	0.333	0.387	ra bên ngoài; còn cung mệnh phí hóa nhập cung tật ách là âm ấn kin
+0.308	0.313	0.069	ở bên trong.
+0.346	0.288	0.349	- Nếu cung tật ách của nguyên cục phi Hóa Kị nhập cung
+0.308	0.268	0.387	mệnh của nguyên cục là biều thị người này tâm tính hợp nhất, bụng
+0.308	0.247	0.387	da ngay thẳng, nhanh môm nhanh miệng. Nhưng nếu cung mệnh
+0.308	0.226	0.387	của nguyên cục phí Hóa Kị nhập cung tật ách của nguyên cục cũng
+0.308	0.205	0.387	biếu thị bụng dạ ngay thắng nhưng không nhanh môm nhanh
+0.308	0.182	0.038	miệng
+0.308	0.130	0.023	238
+0.497	0.136	0.195	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHẢI

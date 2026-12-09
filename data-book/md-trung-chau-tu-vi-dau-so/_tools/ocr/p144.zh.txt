@@ -1,0 +1,37 @@
+0.209	0.937	0.516	Cat thi chi ve sang sia, hung thi chi ve am muru.
+0.207	0.914	0.142	•Tham Lang
+0.211	0.892	0.625	La sao cia Bac Dau, duong moc, hoa dao hoa, la chi hoa
+0.133	0.868	0.062	phic.
+0.211	0.847	0.628	Ua cac sao cat, wa nhat la cac sao hinh, khong, va cung MG；
+0.133	0.824	0.571	wa d cac cung Ti, Nge, Mao, Dau, Thin, Tuat, Siru, Mui.
+0.211	0.802	0.628	Ki cac sao hung, ki nhat la Liem Trinh, Moc Duc; ki d cac
+0.133	0.780	0.140	cung Ti, Fgi.
+0.209	0.759	0.478	Cat thi chi vE thuc te, hung thi chi vE da duc.
+0.207	0.738	0.109	•Cu Mon
+0.209	0.714	0.550	La sao cia Bac Dau, am thd, hba "am"， chi vE thi phi.
+0.211	0.691	0.632	Ua cac sao cat, ua nhat la sao l6c. Ua d cac cung Ti, Ngo, Mao，
+0.133	0.671	0.259	Dau, Dan, Than, Ti Hoi.
+0.209	0.648	0.632	Ki cac sao hung, ki nhat la Kinh Duong, Da La. Ki d cac cung
+0.133	0.626	0.224	Thin, Tuat, Stru, Mui.
+0.209	0.603	0.616	Cat thi chu ve ti mi, can than; hung thi chi ve lan ltra, do du.
+0.205	0.582	0.162	• Thien Tuong
+0.209	0.560	0.622	La sao cia Nam Dau, duong thuy. hoa "an"， la chu quan Ioc.
+0.211	0.539	0.634	Ua cac sao cat, nhat la Ti Vi: ua o cac cung Ti, Ngo. Dan，
+0.133	0.515	0.292	Than, Thin, Tuat, Stru, Mui.
+0.211	0.495	0.639	Ki Hba Tinh, Linh Tinh; khong ki cac sao hung khac; nhat la
+0.133	0.472	0.631	co the giai tinh xau cua Liem Trinh. Kid caccung Mao, Dau.
+0.211	0.449	0.491	Cat thi chi vE giup nguoi, hung thi trong rong.
+0.207	0.427	0.162	- Thien Luong
+0.211	0.405	0.641	La sao cia Nam Dau, duong th6, hba "am"， chi vE tho. hda
+0.133	0.381	0.125	gidi tai ach.
+0.211	0.360	0.645	Ua cac sao cat; va d cac cung Ti, Ngo, Mao, Dau, Thin, Stru，
+0.136	0.338	0.053	Mii.
+0.211	0.315	0.645	Kicac sao hung, ki nhat la Kinh Duong, Da La. Kib cac cung
+0.133	0.291	0.209	Than, Dan, Ti, Hoi.
+0.214	0.269	0.606	Cat thi chi ve tinh t, sang subt; hung chi ve chuyen che，
+0.209	0.246	0.115	- That Sat
+0.214	0.223	0.645	La sao cua Nam Dau; am kim, hba; chi ve"tic sat"：gip Tu
+0.136	0.199	0.232	Vi thi hba lam quyin.
+0.214	0.177	0.641	Ua cac sao cat, wa nhat la Tir Vi. Ua d cac cung Ti, Ngo. Mio.
+0.136	0.153	0.378	DAu, Dan, Than, Ti. Hoi, Siru, Mui.
+0.133	0.108	0.243	KHAM THIEN GIAM BI CAP

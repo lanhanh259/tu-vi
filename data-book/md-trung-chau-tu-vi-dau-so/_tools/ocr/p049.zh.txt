@@ -1,0 +1,37 @@
+0.131	0.938	0.732	cua thang gieng nam do （nen goi la "Dan thu"， boi vi thang gieng la
+0.133	0.916	0.665	kieh Dan）， phuong phap tim ra "Dain thi" goi la "Ngu hd don"
+0.211	0.892	0.265	Khau quyet Ngu ho don：
+0.214	0.874	0.166	甲己之年丙遁寅
+0.216	0.852	0.164	乙庚之岁戊先行
+0.214	0.831	0.166	丙辛遵从庚上遁
+0.214	0.808	0.166	丁壬原自起于壬
+0.214	0.786	0.166	戊癸之年寅迫甲
+0.211	0.765	0.168	遁干化气必逢生
+0.211	0.741	0.310	Ginp Ki chi nien Binh don Dan，
+0.211	0.719	0.310	Al Canh chi tue Mau tien hinh：
+0.211	0.693	0.376	Binh Tin tuin tong Canh thugng don，
+0.209	0.672	0.368	Dinh Nim ngiyyen tue khbi u Nhimn：
+0.209	0.649	0.339	Mit Qurj chi nien Din brich Gitp，
+0.211	0.625	0.310	Don can hoa khi tat phiang sinh.
+0.211	0.602	0.125	Dich nghia：
+0.211	0.580	0.300	Nam Giap Ki Binh don Dan，
+0.211	0.559	0.301	Nam At Canh Mau di truoc；
+0.209	0.535	0.363	Binh Tan vong theo Canh ma don，
+0.209	0.512	0.355	Dinh Nham von ty khdi d Nham；
+0.209	0.488	0.326	Nam Mau Quy Dan don Gisp，
+0.209	0.467	0.304	Don can hoa khi atgap sinh.
+0.209	0.445	0.113	Giai thich：
+0.209	0.420	0.649	Giap Ki hoa tho, chi Dan don Binh, Binh thupc hoa, hba sinh
+0.129	0.398	0.727	tha; At Canh hoa kim, chi Dan don Mau, Mau thuGc tho, thd sinh
+0.131	0.375	0.725	kim; Binh Tan hoa thiy, chi Dan don Canh, Canh thuoc kim, kim
+0.129	0.352	0.727	sinh thiy; Dinh Nham hda moc, chi Dan don Nham, Nham thuoc
+0.129	0.330	0.729	thiy, thiy sinh moc; Mau Quy hba hba, chi Dain don Gisp, Gisp
+0.129	0.307	0.727	thuoc moc, moc sinh hba; xem tren co tha biet nghia cia cau "don
+0.129	0.285	0.267	can hoa khi at gep sinh".
+0.207	0.262	0.076	Tirc la：
+0.207	0.241	0.651	Nam Giap hay nim Ki, thang gieng la Binh Dain; nam At hay
+0.129	0.216	0.727	nam Canh, thang gieng la Mau Dan; nam Binh hay nam Tan, thang
+0.129	0.193	0.725	gieng la Canh Dan; nam Dinh hay nam Nham, thang gieng la Nhim
+0.129	0.171	0.583	Dan; nam Mau hay nam Quy, thang gieng la Giap Dan.
+0.207	0.149	0.651	Vi du nam Giap khdi Binh & cung Dain, la Binh Dan; bai b6
+0.127	0.100	0.236	KHAM THIEN GIAM BI CAP

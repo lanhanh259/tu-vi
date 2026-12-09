@@ -1,0 +1,38 @@
+0.212	0.913	0.580	Hoa Quyin, nbi ve gbe di tieu xai tien, se nghiem trong hom Hoa Ki
+0.216	0.890	0.468	hoic vay muon nhitu hon nhung khong chi ve ton thait，
+0.279	0.867	0.513	• Neu cung tai bach, curg huynh de phi Hoa Quyen hoac Hoa
+0.216	0.845	0.576	Ki nhap cung quan l6c, la chi ve tien kitm durge con dur se mang di
+0.216	0.823	0.576	tai diu tur. Ldic nay s6 tien mang ra diu tu cia Quyin va Ki khong
+0.216	0.802	0.576	chenh lach nhau nhitu, nhumng Quyien thi se co thu loi. Ki thi khong
+0.216	0.780	0.193	nhat dinh se co thu loi.
+0.283	0.757	0.502	• Cung tai bach vi cung huynh de phi Hoa Quyin hoic Ho
+0.223	0.735	0.561	Ci nhap cung menh; Hoa Quytn chi vie menh tao nim quyin tal
+0.216	0.713	0.576	chinh; con Hoa Ki thi chi ve rit tiet kifm. Nhumng Quyin Ki nhip
+0.216	0.690	0.576	cung mfnh co t6n that tien bac hay khong, thi phai xem cung menh
+0.212	0.668	0.316	Hoa Ki nhip cung nio dE luin dodn.
+0.275	0.647	0.517	• Niu cung tai bach va cung huynh de phi Hoa Loc, Hoa
+0.216	0.625	0.576	Quyitn, hay H6a Khoa nhap cung ditn trach, Ia y turgng: nha rat co
+0.216	0.602	0.576	tien, se mua bit dong san: Lic va Quyien chi ve rit co titn, ma chi
+0.212	0.582	0.580	dung trong nha cang nhftu; Hoa Khoa chd vt co tftn binh thuong.
+0.216	0.558	0.576	Cung tai bach phi hoa nhip cung huynh de va cung dien trach, holc
+0.212	0.535	0.580	cung huynh de phi hoa nhip cung menh vi cung ditn trach, deu chd
+0.216	0.517	0.576	vie se co tfen, bit kE hoin cinh hien tai the nbo, khi van thd dth nhat
+0.216	0.493	0.201	dinh Ih cach cuc c6 tfen.
+0.271	0.470	0.520	• Nfu mudn xem ai lam cho menh tao hao tal, thi xem cung
+0.216	0.447	0.576	nio phat xa H6a Ki nhip cung phdc dirc va xung cung tai bach, holc
+0.216	0.423	0.565	cung nio phat xa Hon Ki nhap cung no boc va xung cung huynh de.
+0.275	0.403	0.517	Neiu cung phu the phi Hon Ki nhap cung phic die va xung
+0.216	0.380	0.576	cung tai bach, hodc nhap cung giao hiru va xung cung huynh de, thi
+0.216	0.358	0.576	chi vit sau khi ket hon ngubi phoi ngiu lien tuc lam tieu hao tien cia
+0.216	0.335	0.576	menh tao, hose khong phai ngubi phoi ngiu lam tieu hao tien cia
+0.216	0.313	0.580	menh tao, ma vi kat hon, v6 hinh trung phai lien tuc tieu hao tien
+0.212	0.292	0.037	DaC
+0.275	0.268	0.520	NEu cung tir nir phi Hba Ki xung cung thi bach hojc xung
+0.212	0.247	0.580	cung huynh de. la y tuong: sau khi sinh con cai, tien bac lien tuc bi
+0.216	0.223	0.576	tieu hao, hoac vi chuyen cua con cai ma phai tieu hao tien bac. Dieu
+0.212	0.202	0.580	dic biet la, cung tir nii con la cung vi chi ve hop tac co dong, vi vay
+0.212	0.180	0.584	tuyet doi khong nen hop tic c6 dong, neu khong, dau tur se bi ton
+0.216	0.157	0.580	that, cho di du tinh la nho hop tac ma kiem tien, rot cugc vi hop tac
+0.216	0.137	0.138	ma ton that lon.
+0.216	0.088	0.033	276
+0.494	0.092	0.297	TRUNG CHAU TIT VI BAU SO .TU HOA PHAI

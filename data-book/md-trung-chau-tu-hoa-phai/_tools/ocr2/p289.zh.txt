@@ -1,0 +1,35 @@
+0.354	0.919	0.344	Neu cung phic duc la cung vi "1" thi cung tat ach la cung vi
+0.313	0.897	0.385	diim nghich diin “8'. cung tit bch Bh cung vi "tuyet tinh" cia cung
+0.313	0.875	0.056	phic dirc.
+0.351	0.854	0.346	Cung phic dirc, cung huynh de, cung tai bech, cung no boc.
+0.313	0.832	0.323	la ti chinh cia cung phic dirc, ni chinih la "the , la "tinh".
+0.351	0.811	0.346	Cung phic dirc, cung phu the, cung thitn di la tam phuong
+0.313	0.790	0.305	cia cung phic dic tam phuong la "dung . ha-dimg'.
+0.354	0.768	0.344	Cung vi "khd so cis cung phic dic lh cung thitn di cung
+0.313	0.746	0.290	phiic dirc cing Ba cung vi "khi so cia cung phu the.
+0.351	0.726	0.346	Mubi hai cung chia ra bin cung vi d5i cung cung phic dirc
+0.310	0.704	0.387	Ih ban cung, thi cung tai bach lh doi cung， "phic tai hop Igi thanh
+0.313	0.682	0.310	thdi cupc, tuy thn "tai phic la tuytin "ning luc tai chinh'.
+0.354	0.641	0.231	2.11.2. Huyin nghla cia cung phic dic
+0.354	0.594	0.344	Cung phic dirc la thmn tinh tur duy o binth dien thap hon cung
+0.313	0.574	0.385	quan Ibc, cung difn trach. Noi bing ngbn ngi hifn dal, cbc cung
+0.313	0.552	0.385	quan, diin, phic deu lh cung chi vE EQ: trong do cac sao o cung
+0.313	0.532	0.385	phic auc Ih cha vE chc hifn tuong khs r6 rft cling c6 thE anh hudng
+0.313	0.510	0.385	tryc titfp diin cung thi boch, chi vifn tinh huding dse thi （vi du nhur
+0.313	0.488	0.385	Idic phing viin xin vifc, chulin bi tur lifu cho cufc hoi nghi....） cho
+0.303	0.466	0.087	• cung tai bech
+0.354	0.446	0.344	Cung phdc dic thufe logi co "tinh iin'， vi sir bifu hitn b
+0.313	0.423	0.382	ngodi cia mit ngubi khdng the thiy dupc y nitm trong long ho，
+0.313	0.399	0.385	nhumng nhimg y nifm trong Ning niy lai co trube khi bitn thanh lodl
+0.313	0.375	0.382	noi va hanh vi. Cung phic di con la cung duing thanh thi heu，
+0.313	0.355	0.385	himg thi, va cich giai trf （cin vin dE theo khuynh hutng nio,vidu
+0.313	0.333	0.385	nhu cuong di hay vin nhk, trang thai ding hay trang thai tinh, co
+0.313	0.313	0.382	tinh vin nghe hay kich lift c6 tinh c5 ditn hay trbo luru thoi thuong，
+0.313	0.290	0.385	thi cin phai xem o cung vi giao dich cia no, nie xem xet cac sao d
+0.313	0.268	0.385	cung phu the thi biet）. Noi mbt cach khkc, cung phiic dic cing la
+0.313	0.246	0.162	khu vuc difu tiet tfm sinh IL
+0.313	0.200	0.379	hon khong, cufe sing hin nhsn co hanih phic khong, co thier
+0.313	0.178	0.385	truing dija ciru khing, hin nhin co hia hop hanh phic khong, tha
+0.313	0.158	0.385	gioi cia hai ngubi c6 xust hiin ngubi thir ba khing, quan hf cia hai|
+0.313	0.113	0.077	THIEN CO LEAN
+0.669	0.106	0.023	289

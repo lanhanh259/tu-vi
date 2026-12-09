@@ -1,0 +1,65 @@
+0.214	0.938	0.138	- Dịch nghĩa:
+0.218	0.916	0.632	Kinh Dương nhập miếu, chủ về có đủ phú quý và thanh
+0.142	0.897	0.062	danh.
+0.216	0.874	0.113	- Chú giải:
+0.216	0.852	0.248	Thấy cát hóa mới đúng.
+0.213	0.807	0.152	- Nguyên văn:
+0.220	0.786	0.203	*kR8. *tz4.
+0.218	0.764	0.396	Dương Hỏa đông cung, uy quyền áp chúng.
+0.213	0.741	0.138	- Dịch nghĩa:
+0.218	0.719	0.634	Kinh Dương và Hoa tinh đồng cung, uy quyền hơn mọi
+0.142	0.698	0.070	người.
+0.216	0.676	0.113	- Chú giải:
+0.215	0.654	0.631	Ở hai cung Thìn hoặc Tuất mới đúng. Đây là hóa luyện vàng ròng.
+0.214	0.608	0.152	- Nguyên văn:
+0.222	0.588	0.316	*********2
+0.220	0.565	0.559	Dương Đà Linh Hóa thủ thân mệnh, yêu đà khúc bối chi nhân.
+0.213	0.543	0.138	- Dịch nghĩa:
+0.216	0.520	0.634	Kinh Dương, Đà La, Linh Tinh, Hoa tinh, thủ cung thân hay
+0.142	0.499	0.429	cung mệnh, là người lưng gù, lưng khom.
+0.214	0.477	0.115	- Chú giải:
+0.216	0.455	0.589	Đây là nói tứ sát tinh hội hợp cung mệnh. (Xem hình 248)
+0.144	0.413	0.070	TẬT ÁCH
+0.294	0.414	0.105	TI TÀI BẠCH
+0.450	0.414	0.039	NGO
+0.491	0.414	0.062	TỪ NỮ
+0.626	0.414	0.124	MÙI PHU THÊ
+0.799	0.415	0.047	THÂN
+0.144	0.401	0.105	Liêm Trinh hđm
+0.320	0.400	0.097	Cự Môa vượng
+0.501	0.402	0.119	Thiên Tướng nhân
+0.674	0.400	0.125	Tbiêo Đồng vượng
+0.144	0.387	0.105	Tham Lang hôm
+0.320	0.388	0.080	Kinh Dương
+0.676	0.389	0.117	Thiên Lương hăm
+0.144	0.357	0.072	THIÊN DI
+0.308	0.354	0.339	Si à à nưn tn 9, nãm Mậ T
+0.671	0.358	0.089	HUYNH ĐẸ
+0.807	0.358	0.041	DẠU
+0.140	0.345	0.152	Thái Ảm nhàn (Quyền)
+0.673	0.344	0.105	Va Khác vượng
+0.142	0.332	0.068	Văn Khúc
+0.675	0.334	0.091	Thắt Sát nhàn
+0.144	0.320	0.041	DA LA
+0.148	0.300	0.074	GIAO HỮU
+0.271	0.301	0.043	MÀO
+0.427	0.309	0.134	Vêu đã khúc bổi
+0.148	0.289	0.093	Thiên Phú bình
+0.671	0.294	0.161	Mn Dong nàm Khoa)
+0.795	0.302	0.049	TUAT
+0.674	0.276	0.074	Vin Xương
+0.674	0.267	0.064	Linh Tinh
+0.139	0.243	0.091	SỰ NGHIỆP
+0.275	0.245	0.142	DẪN ĐIÊN TRẠCH
+0.450	0.246	0.131	SỨU PHÚC ĐỨC
+0.647	0.246	0.101	TI PHỤ MÀU
+0.805	0.244	0.037	HOI
+0.142	0.232	0.064	Hòa Tinh
+0.320	0.233	0.076	Từ Vi miếu
+0.497	0.233	0.094	Thiên Cơ miếu
+0.142	0.219	0.066	Thiên MB
+0.318	0.220	0.111	Phá Quân vượng
+0.144	0.208	0.082	Thiên Nguyệi
+0.452	0.183	0.076	H. 248
+0.136	0.125	0.230	KHÂM THIÊN GIÁM BÍ CÁP
+0.797	0.120	0.041	633

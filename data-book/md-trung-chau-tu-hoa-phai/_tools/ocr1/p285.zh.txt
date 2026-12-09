@@ -1,0 +1,37 @@
+0.212	0.918	0.572	Nhung sur tinh khong nghiem trong, chi cin chuan bi tam li va sap
+0.212	0.895	0.572	xep chu dao cac mat truoc khni ra ben ngoai, di xa, xuat ngoai thi co
+0.212	0.873	0.576	the khic phuc dugc. Ngoai ra, khong dupc den nhimg noi dang c6
+0.212	0.850	0.520	dich benh, hoic den nhumg khu vuc hay quoc gia kem an ninh.
+0.275	0.828	0.513	- Vin di xa, xust ngopi khong tot, vi viy cing nin luru y van
+0.216	0.807	0.576	de an toin giao thong. Neu t6 hop sao co ket ciu dang nay dong
+0.212	0.785	0.576	cung voi hung tinh khac, lay tuong: de xay ra sur c6 giao thong hay
+0.212	0.765	0.576	bi benh hoan kha nghiem trong. Cho nen netu dai van hay Iuu nien
+0.212	0.742	0.576	gip n6, lic bi buoe phai xuat ngoai hay di xa thi nen mua bao hitm
+0.212	0.720	0.305	tai nan va bao hitimn y te, de an tam！
+0.275	0.697	0.509	- Se xay ra tinh trang lo ling ve do 6n dinh tai chinh, thai do
+0.219	0.677	0.565	ding tian va cong vifc ou nghitp cia nguoi phoi ngiu, boi vi kha
+0.212	0.652	0.576	nang xay ra bat on co tan suit rit cao （nfu co cat tinh hoic chinh tinh
+0.212	0.630	0.554	khac ding cung, thi con co thet tru duros, chi xdy ra dao dong nho）.
+0.271	0.608	0.517	• Ch tinh cia cha holc me khd co tich, cho nen ho co khuynh
+0.216	0.585	0.257	huing it qua Lai voi than hiru.
+0.275	0.542	0.416	（8） Cung no boc phi Hoa Ki nhap cung phu miu：
+0.271	0.518	0.517	• Trong s ban be giao du, du Ia quan cao tude Iom hay Ih dei
+0.216	0.497	0.572	thuong gia cing dfu thuring xuat hien tinh trong bit Ipl ddi voi
+0.216	0.477	0.572	menh tgo, con c thet khien menh too thvemn bot roi, kh6 xit Ho rat
+0.216	0.453	0.390	kho mang Iai loi ich co thue chat cho menh tao.
+0.275	0.430	0.509	• Cuoe doi khong nen tam nguoi bho Janh, cang khong nean
+0.219	0.408	0.569	hop thc lam chung cong vifc hoke dau tur lam in, nfu khong, rait co
+0.216	0.385	0.439	the se vi vin de tfin bac ma Lam t6n thuong tinh ban.
+0.275	0.363	0.509	- Tinb trang the chat cia menh too khong duroc tft, vi vay nen
+0.219	0.345	0.565	vin dong nhftu, nghi ngoi nhftu, chi y vin de dinh duong, dE cal
+0.216	0.322	0.123	thien the chit.
+0.275	0.298	0.513	- Cuoc dii cia song than khong dugc binh yin thufn Iei cho
+0.216	0.277	0.572	Iam, neu khong phai su nghiep khong thuan loi hoac thuong hay
+0.216	0.255	0.572	thay doi cong vifc, thi cing rat Lao tam Jao luc. Nhin tir goc do khsc
+0.219	0.232	0.383	de giai thich, song than la nguoi kha tiet kiem.
+0.271	0.210	0.517	- Ytren li ding o gbe di cia menh tao dE luin gisi, la cin ci
+0.216	0.188	0.576	vao sur tuong giao v6i menh tao ma phan tich; boi vi song than cing
+0.219	0.168	0.569	c6 menh ban cia rieng ho, cs the menh tao cho rang ho qus nhoc
+0.219	0.145	0.569	nhin, vit va, nhumg ho lai thay vui, hudng ho "lao tam lao lurc"
+0.219	0.095	0.033	286
+0.491	0.102	0.294	TRUNGCHAUTU VIOAUSO-TT HOA PHA

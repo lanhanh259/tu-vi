@@ -1,0 +1,34 @@
+0.308	0.919	0.387	hop dio hoa nhur vay co the dodn ra dupc tir minh ban Tir Vi Dau
+0.308	0.897	0.387	S6，. chi cin trong mfnh ban xuit hifn t5 hop nhus trinh bay duGi day.
+0.308	0.877	0.385	Lic hinih han dehn dai van hofc lunu nitn co chc sao nay tpa lac, deu
+0.308	0.854	0.387	c6 the xay ra tinh trang diho hoa bira bai Niu nguyin cuc la chinh
+0.308	0.833	0.387	tinh thufc loai ving ving, thi con co the kifm chi bin than; nhumng
+0.308	0.810	0.385	neiu chinh tinh cia nguyin cuc vin thufe loai da tinh da camn, vorl
+0.308	0.790	0.387	tien nhin hju qud nhur vay, thiet tuning khing th chiu noil Nhumg
+0.308	0.769	0.387	su vife lh do ngvbi lam, lic co hpi diin phli xem ban hinh xir nhur
+0.308	0.747	0.385	the' ndo ma thoi. Do moi lh nguyin the t6i cao cia mfnh IL, tic lh tri
+0.308	0.727	0.138	menh dE difu chinh vin
+0.349	0.682	0.344	Cung tir nir c6 "Litm Think, Tham Lang"， hojc "Liem Trinh
+0.308	0.660	0.221	Phi Quin™， holc :36a Lic, Hoa Quyfn：
+0.346	0.640	0.346	Liem Trinh, Tham Lang dfu lh sao dio hos: con Pha Quln la
+0.308	0.616	0.385	sao tieu hao. L.Gc sao vo con rol vao cung hoan lyc bien quan den dol
+0.308	0.596	0.385	song tinh duc, phiin nihifu vi tinh duc sung min mi theo dudi thd
+0.308	0.574	0.387	vui nhuc the. Neu co them H6s Lic hofe Hba Quyfn, cing de buong
+0.308	0.552	0.385	thi tinh cim, chim dim trong hoan lac, thuing co the hh Kn ldt vung
+0.308	0.530	0.385	trgm holc tinh qua dim. Duong nhitn "di dem c ngly sip ma".
+0.308	0.507	0.385	phai thuc hitn bitn phip phong ve Ife mdi duoe. Nhung, nfiu chi
+0.308	0.487	0.385	dua vio mot cung dE xem vf mit ngubi, chle chln lh khong cong
+0.305	0.463	0.387	bing: huding h5 ckc sao o cung ni na co duc nifm hay khong, vi co
+0.308	0.441	0.385	thuc hifn duoc n6 hay khing con phai xem bin Iinh cia cac.sao d
+0.308	0.419	0.385	cung iit iich. Chc sao i cung tih ni di manh, rhung bi Kinh Duong
+0.308	0.397	0.385	vi Di La gidp cung kifm chE thi rat co the tim ding van khbng dim
+0.308	0.374	0.382	hanh ding. hojc bi tim li thich sach se qus dang nin so chu6c hpa
+0.308	0.352	0.382	vio than; con bl Khoing Kitp gihp cung cing se khong hinh dfng
+0.308	0.330	0.385	Ngoti ra, nfu b cung ii nit ll soo dio hoa va sit tinh ding ti, cing
+0.308	0.308	0.226	co kha ning tro thinh "dgi deo hii hoa'
+0.346	0.266	0.346	Cung phu the co H6a Lic, H6a Quyen, con c6 Ti Phu, Hiru
+0.346	0.219	0.346	Nguoi cung phu tha ding thoi thiy HHia Lix va Hoa Quyen
+0.305	0.199	0.387	vdn rat co duyin vGi nguoi khbc gioi, tinh si khd phong phi, phan
+0.305	0.178	0.387	nhieu "mnft nira kia" cia ho cing khing phii hang ngwbi tm
+0.308	0.155	0.385	thuring. Neu trong cung con thay sao dso hoa, Iai co don tinh Ta Phu
+0.305	0.108	0.023	726

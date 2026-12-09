@@ -1,0 +1,37 @@
+0.310	0.921	0.385	me cia mot nguoi choi co bpc, thuc ra nguyin nhan la do Thien
+0.308	0.899	0.387	Luong gip Kinh Duong, Di La, Hba Tinh, Linh Tinh, Dia Khong
+0.308	0.879	0.387	Dia Kiep phd hogi. Thien Luong bi phs hogi khong phai la khong
+0.308	0.857	0.387	lam gi. ve bin chst vin mudn anh hubmg hay qubn li ngubi khac，
+0.308	0.837	0.385	them vao do, sao thubc th5 co tinh cing thong, se di gihi tai ich gial
+0.308	0.815	0.387	nguy nan, lic Thien Luong thitu ning Iuc cia bin thin, con thitiu
+0.305	0.791	0.390	tinh nguyen tac, trong hoan canh ban be lai co khuynh huong phirc
+0.305	0.773	0.390	tap, voi ch tinh mudn nhing tay vho, ghip ngobi ta hoa giai tai sch.
+0.305	0.749	0.390	thuing thuimg se khitin Thitn Luong de bi thi phi, chufe phien
+0.308	0.729	0.387	phirc. Do do, ve ch tinh, Thien Luong thuong hay tu gay kho khan
+0.305	0.707	0.077	cho ban thin
+0.349	0.687	0.346	Moi ngubi dfu bift, chc sao dfu c6 hoa khi cia nd, tic dung
+0.308	0.665	0.387	cia hoa khi chi yfu la o hinh han, no dai bifu cho nhing gi mh chc
+0.308	0.643	0.387	sa0 phit huy. Ih mdt loei luc thc ding l6 ra ben ngoli. Tim hifu Thien
+0.308	0.621	0.387	Luong mic d0 thhm sfu hon, Thitn Lurong lh sao khd d&c bift, no
+0.308	0.599	0.387	c6 hai loai hoa khi, mot loai hda khi lim "thifn" （tot Lanh）， m6t loail
+0.308	0.576	0.387	hda khi lam "hinh （hinh phat）： vos hai logi hde khi nay. ching ta
+0.308	0.554	0.387	phai quan sft ki tinh hinh no phoi hop luc the ding cia t hoa, vi
+0.308	0.530	0.385	anh hudng cia chc cung. Lic Thifn Luong Hde Khoa, h6a khi Lam
+0.308	0.510	0.387	“thifn" thi ro ring no c thke dung tich aurc, khing chi lh ngubi co
+0.308	0.488	0.387	danh vong mh cin co the gifo hoa hay tro giip ngubi khkc. Vi Thien
+0.308	0.466	0.387	Luong co tinh chit, ch tinh ds thult o tren, trong tinh trang no khong
+0.308	0.443	0.385	bi pha hoal, thuing thuing co die vi khs cao trong nginh y diroc.
+0.308	0.423	0.385	phap lust, co y turgng: giip ngubi trong thi phi hogn nan. Cin Nic
+0.308	0.401	0.387	Thien Luong bi Kinh Duong, Cu Min H6a Ki giy inh huing, si
+0.308	0.380	0.387	khith no hoa khi lam "hink'， ph.Sn nhifu lh vugt quh nguyin tsc aia
+0.308	0.357	0.387	bin thin, co tpo thc khong thich ding ms dln din tai sch. Xet ti gor
+0.308	0.335	0.387	ti ch tinh anh huing minh vin, diy lh vich tinh ma giy ra rit nhieu
+0.308	0.315	0.385	thi phi phien phic: hom nira, vi Thitn Luong vin c6 tinh nguyin tac，
+0.308	0.293	0.387	tinh curong truc, nen co tinh ding nhat rit cao so voi tinh khong the
+0.308	0.271	0.387	thay doi chc quy dinh cia phip luft, do d6 Thiin Luong co lien quan
+0.308	0.251	0.387	dthn tur phip, phap Iuit vi vay lie Thien Luong hos khi lam "hinh".
+0.310	0.227	0.277	phan nhitu cing chi vE vin de phip luft quan Ei
+0.349	0.205	0.346	Trong chc sao thufe tho, Ta Phu Bh phu tinh manh nhat, Ta
+0.310	0.185	0.382	Phu cing thube Miu th6， "dat kh6 rho"， nhung do khong, phai la
+0.310	0.163	0.385	chinh tinh nen no kihong c6 tinh phich l5i, thich ra oai va duc vong
+0.310	0.116	0.021	328

@@ -1,0 +1,34 @@
+0.308	0.919	0.387	the quan sat tir cung ditn trach de biet diu mai, Trong tiet nay ching
+0.310	0.896	0.385	ta se tim hieu xem ngubi c6 t6 hop sao the nio moi co co hoi thandh
+0.308	0.875	0.136	ong trim bat dong sin！
+0.349	0.833	0.241	Cung difn trach co Thii Am mifu, vugng
+0.349	0.811	0.344	Trong Tir Vi Dlu S6, Thii Am la chi cung difn tradh, tirc
+0.308	0.791	0.387	phim la gia dinh, bat ding sin, thim chi la mbil quan he voi me, deu
+0.308	0.769	0.387	co thf xem Thai Am lh dsu mdi. Trubng hop Thii Am roi vho cung
+0.308	0.746	0.385	difn trach, do Ih diem bdo ngaoi nby co plurong cach Lam cho bai
+0.308	0.726	0.385	ding sin, dia 6e gitr vimg gih ari hon naa, duti tin cia ho ding La
+0.308	0.704	0.387	co bit ding sn tri gid khd cao. Ngoli ra, do Thii Am co len quan
+0.310	0.684	0.382	voi gia dinh, vi viy phin nbifu minh tao cin c6 co hoi thira ke tal
+0.310	0.663	0.382	sdn cia gia dinh. Vi Thai Am c6 tinh chit bi dlng, cho nen rat hiti
+0.308	0.640	0.385	khi thaiy merh tao ding bit ding sin vbo vife diu tu mao hifm, vi
+0.310	0.618	0.379	co the se gic duros phin thf sin thira ke ndy hot it, nhieu Lim lh hg
+0.308	0.598	0.385	Lam ong chu （ba chu） cho thue nha, mnh con ih ong chu （ba chu） cho
+0.308	0.577	0.385	thue nhi khi cin thin, mSu ngwoi niy co thf nbi lh ngubi co tien
+0.308	0.552	0.067	chinh cong
+0.349	0.510	0.210	Cung difn trach co Vi Khic dbc tpr：
+0.349	0.488	0.344	Trong Ti Vi Diu S5 cbn co mdt "dai til tinh~ khac do la VG
+0.308	0.465	0.385	Khuc. Truing hop Vi Khic dfe toa lai roi vao cung dien trach, do la
+0.308	0.443	0.385	ngim bdo menh tao co co hoi rat Iom vin dung bat ding stn mi
+0.308	0.421	0.385	thanh dai phi gia. Ldc cung diin trech （dai vin hojc lunu nidn） cia
+0.308	0.401	0.385	ban c6 turong nay. dai da s5 tnaing hop lh cho biet ban rat c6 kha
+0.308	0.375	0.385	ning trong vifc vin dung nguyin li don biy trong Linh vuc tai
+0.308	0.355	0.385	chinh, con rit nhay ben dsi voi su biin ding cis thi truing, do do
+0.308	0.335	0.385	neu vin dung dia 6, bat ding sin dE kitim ten, holic vin dung hieu
+0.308	0.313	0.385	biet cia minh ve phuong ditn nay lim cho tai sin ting Ien gip may
+0.308	0.291	0.385	ISn! Cing vi rhu viy, miu ngubi niy rat tu tin cach dinh gih cia
+0.308	0.269	0.385	minh, ho co y thic rat manh ve phuong ditn xir lf thi chinh, va rat
+0.308	0.249	0.385	tin tam tin luxc bao ve thi sin cia ho. Ai mudn xen vao ban bac ve ke
+0.308	0.226	0.333	hoach dSu tu, ket caiu tai chinh cia ho thi hay doi sup d6 dal
+0.349	0.182	0.174	Cung dien trach co Thiin Phi：
+0.349	0.162	0.344	Thien Phi la thube th5, dei bifu cho dat dai rong 16m, lic sao
+0.664	0.109	0.023	633

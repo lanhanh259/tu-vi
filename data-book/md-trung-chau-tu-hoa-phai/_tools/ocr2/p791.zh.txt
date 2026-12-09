@@ -1,0 +1,37 @@
+0.305	0.918	0.392	the, cung tir nii, cung ni bos, hay cung phu mju, thi ngubi trong
+0.305	0.896	0.390	cung niy rat co the la mit quf nhin rat quan tring trong cufe doi
+0.308	0.874	0.387	cia minh tgo; nhumg netu H6s Khos b cung mfnh, vay quy nhin cia
+0.308	0.852	0.387	menh tao chinh la bin than minh tao, ic gip phai viin de chi c6 thel
+0.305	0.832	0.390	dua vio no lurc aia ban thin, binh tim tinh khi va ding co tri cia
+0.305	0.808	0.390	minh de hoa giai nguy co. Nhung vi ban thin chinh la quy nhin, cho
+0.305	0.788	0.390	nen it khi hoa bam vio thin, con duoc cit vin cao chitiu, chuyen Iom
+0.305	0.766	0.221	hoa nho, chuyin nho hda thinh khbng
+0.346	0.744	0.349	Hoa Khoa o cung menh: Viy qug nhin cia menh tao chinh la
+0.305	0.722	0.392	bin thin menh tao, lic gip vin dE, cing chi dua vho sy no luc cia
+0.305	0.699	0.392	ban thin, binh tim tinh khi va ding co uri dE hoo giai nguy co. Vi
+0.305	0.678	0.390	ban than chinh Ia quy nhin, cho nin it khi gip hoa hogn, con dugs
+0.305	0.657	0.341	cit vin "chuyen Iin hoa nhe, chuytn nho hoa thinh khong"
+0.346	0.635	0.349	Hoa Khoa d cung phu the Ngubi phGi nghu l quy nhin, tic
+0.305	0.611	0.203	Ih sau khi ket hon moi co quy nhin
+0.344	0.589	0.354	Hoa Khoa d cung tir nir Lic trung nitn, lso nien, con chi co
+0.305	0.567	0.390	the thanh Ih quy nhin, nic la c con cii hifu thujn, lic gip chuyin，
+0.305	0.544	0.326	con chi co the thay minh mni ra strc hofc ra mlt gili quye.
+0.346	0.524	0.349	Hoa Khoa o cung thi byche Ngubi co Hoa Khoa o cung tll
+0.305	0.502	0.390	bach, khong cin phai xin tien de ci trong iic khSin clip, nhung lic
+0.305	0.480	0.390	8ip chuytn, co the dua vho cuong vi clng tke dE xin giip do tir mail
+0.305	0.458	0.092	quan he giao tE
+0.344	0.436	0.354	H6a Khoa o cung quan Ife Se khdng vi nguyin nhin trong
+0.305	0.416	0.390	cong vifc hay su nghitp mi giy ra chuyin kho khin. Vi thhi d6 cia
+0.305	0.394	0.390	menh tao rat binh tinh on hoa, it co vong tuing 4ot ngot: nen trong
+0.305	0.372	0.390	nghe nghitp cing it xay ra tai bch. Nhib lam vife co phuong phip.
+0.308	0.350	0.387	cho nin lic gip chuyin thuing co the dua vio nang iuc cia minh，
+0.305	0.328	0.228	tutn tu co Iop lang ma hba gihi nguy cot
+0.346	0.308	0.349	H6a Khoa d cung tit ach Lic xdy ra tai ach, minh tgo se nghi
+0.308	0.285	0.390	ra phurong in giti quyit; voi chch suy nghi "y thirs cin bin thain
+0.308	0.264	0.387	chinh ia quy nhin cia minh'， cho rin minh tao lh ngubi khing nho
+0.305	0.242	0.095	ngubi khac airu
+0.346	0.221	0.349	H6a Khoa 6 cung ditn trach: Lic cim thiy nghi nan khong
+0.305	0.200	0.390	biet phai Liam sao, hobe Nic xay za tai ach, nen difu chinh hoan canb
+0.308	0.177	0.387	niha o （sira doi phong thily noi thail, hokc mang bo cac thie linh tinb
+0.308	0.157	0.390	khong ding, don dep nha cira sach se, nhimg tong tac nay co thi
+0.672	0.104	0.021	79

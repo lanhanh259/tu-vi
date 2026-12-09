@@ -1,0 +1,26 @@
+0.212	0.916	0.577	chuyen khong giai quyet duoc nui tien thuong trong rong, kitm
+0.212	0.892	0.576	khong ra tien, it dugc huong thu, khong c tien cing phai tieu xai，
+0.216	0.872	0.569	kicm duge tien cang khng gitr duoc, di vi tam trang khong tot mz
+0.216	0.852	0.572	sieu tien, dE bi mat ngi, giong nhur bi chimg uu uit: gilra vg chong
+0.212	0.828	0.580	thuong xay ra cai va vi chuyin tien nong: co tinh thien chip vio thi
+0.212	0.807	0.130	hifu cua minh.
+0.271	0.762	0.390	Cung menh phi Hoa Ki nhap cung phu mau：
+0.271	0.738	0.520	Duyen phin bac voi cha me, giira hai doi co sr giao luru cam
+0.212	0.717	0.576	thong, hittu thuan, quan tam cham ste cha me, nhung khong cach
+0.212	0.697	0.576	nao sum hop Iau dai, sau khi lap gia dinh se khong & chung voi cha
+0.212	0.675	0.580	me, thuong phin khang cha me: tam din tot, khong c6 tim co, bung
+0.216	0.585	0.572	hop voi gia dinh ching nhimg ngiy thang trbi qua rit kh6 khian：
+0.216	0.563	0.572	hay xdy ra tinh trang khong hop y kisn wil cip tren, kho duoc ngudi
+0.212	0.543	0.580	ta dt bat. nang di, cong vite caing hay bitn dong, hofc thich hop vei
+0.212	0.518	0.580	cong vifc phai bon ba nhiteu o bein ngoal; van thi cir khong tot, hoc
+0.208	0.497	0.580	hinh rit vit va, nhumg co the vin dimng chot: loi noi thurong hay
+0.212	0.472	0.580	khoa tnrong, c6 gay sdc, khong hi doa duoc ngubt ta quyet khong
+0.212	0.452	0.045	thol.
+0.275	0.408	0.264	5.5.2. Cung huynh df phi hon
+0.275	0.363	0.279	（2） Cung huynh de phi Hoa Loc.
+0.279	0.343	0.394	Cung huynh de phi H6a Loc nhap cung menh：
+0.271	0.320	0.520	Anh chi em ddi xi rit hoa hop voi merh too, c6 phic se chin
+0.208	0.297	0.539	se voi menh tao, co tfen cing xai chung, rit quan tfm minh tgo.
+0.212	0.165	0.580	em hoic ban be than cin rat vui ve, chi cin trong tay dang co tien，
+0.212	0.143	0.580	ban be can giup di, menh tao khong bao gio tir choi, ma cing ching
+0.212	0.098	0.160	KHAM THIEN RI NGHI

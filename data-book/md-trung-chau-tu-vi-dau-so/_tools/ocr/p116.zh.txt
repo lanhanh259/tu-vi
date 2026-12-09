@@ -1,0 +1,8 @@
+0.144	0.936	0.374	nghieng thi thaly tran Iech, cam lem.
+0.218	0.914	0.431	Thien Kh6c, Thien Hur: chi ve cam nhon.
+0.218	0.892	0.285	Ca Than, Qua Ti:dau nho.
+0.215	0.867	0.539	Kiep Sat: chi vE thien dinh va cam khong tay dan.
+0.216	0.843	0.653	Cac sao dao hoa: cam nhon vu6ng, hoacnhon trion; nhan than
+0.138	0.824	0.091	difm l.
+0.214	0.800	0.368	Pha Toai:chi vE hinh dang co doc.
+0.211	0.775	0.298	Phi Liem: chu ve mieng xau.

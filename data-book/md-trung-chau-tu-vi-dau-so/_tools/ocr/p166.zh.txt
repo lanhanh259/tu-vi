@@ -1,0 +1,37 @@
+0.131	0.936	0.721	Hinh, thi co the gip bat hanh, tinh than bi kich thich, hoac mac benh
+0.131	0.915	0.723	rim. Pham "Ti Vi, Thien Tuomg" thi menh, di khong gap sat tinh，
+0.131	0.892	0.610	cung nen chu y surc khoe tim mach, va tu duong tinh than.
+0.209	0.869	0.643	Neu co nhieu sat tinh hoi hop, chi ve phat len mot cach
+0.131	0.847	0.721	nhanh chong roi suy sup cung rat nhanh chong, ma con de co bieu
+0.131	0.824	0.721	hien vo tinh vo nghia. Neu co sao cat tuong hoi, thi chi ve doi nguoi
+0.131	0.803	0.721	trai qua nhieu song gid, trac tro, hoac cuoc doi co su thay doi dac
+0.131	0.779	0.721	biet, hoac gap bat hanh bat ngo, hoacgap co hoi tot. Nhumg trong
+0.131	0.759	0.600	ngau nhien vo tinh van co bieu hifn tinh nghia lanh nhat.
+0.209	0.736	0.643	Ni menh "Tir Vi, Thien Tuong"， cain chi y sinh hoat tinh
+0.131	0.712	0.721	cam, dong thoi cing can luru y dac tinh vo tinh vo nghia cia tinh he
+0.133	0.690	0.719	nay ma biet tu kem che thi moi tot lanh, nhumg trong tinh yeu at se
+0.133	0.669	0.183	thuomg noi song.
+0.211	0.646	0.641	Cung menh cia luu nien hay dai han co "Tir Vi, Thien
+0.133	0.623	0.719	Tuong"， neu gip cac sao sat, ki, at se bi nhieu trd ngai roi sinh long
+0.133	0.600	0.721	thay doi, nhu mong muon thay doi viec lam, nhumng lai khong dugc；
+0.133	0.577	0.669	gap cat tinh thi van han thuan loi toai y, su nghiep co thanh turu.
+0.207	0.534	0.211	- "Tir Vi, That Sar"
+0.209	0.511	0.645	"Ti Vi, That Sat dong do d hai cung Ti hoac Hoi. Ti Vi la de
+0.133	0.488	0.721	dieu, That Sat la turong tinh, hai sao nay ma dong cung se co uy the
+0.133	0.466	0.719	khong ai so bi dugc. Cho nen chi ve giau tinh khai sang, hon nira
+0.133	0.443	0.263	con co tur tuong doc dao.
+0.209	0.422	0.643	Thong thurong， "Tir Vi, That Sat" co the xem la turong trumg
+0.133	0.399	0.719	cia quyen luc, cho nen Tir Vi khong nen Hoa Quyen,vi nhu vay se
+0.133	0.377	0.719	chi vE co long ham muon quyEn Iuc qua cao, bieu hien khi ba dao
+0.133	0.353	0.400	khieh cho ngudi ta kho ma nhin dugc.
+0.211	0.333	0.641	Rat nen duoc cac sao cat hoi chieu. Nhu co Ta Phu, Hiru Bat，
+0.135	0.310	0.715	Van Xuong, Vin Khiic, Loc T6n, Thien Ma hoi hop. thi tinh curong
+0.135	0.286	0.713	ding cia That Sat co dat dung vo. Cai goi la "hba sat lam quyin"， la
+0.133	0.265	0.717	cach cuc nay. Nhumg gia du khong co sao cat hoi chieu, thi giong
+0.133	0.242	0.715	nhu anh hing thao da lam giac cudp, kho tranh co bieu hien tan
+0.133	0.221	0.715	nhan ba dao, chi ve phat len mot cach nhanh chong roi suy sup cing
+0.133	0.195	0.183	rat nhanh chong•
+0.211	0.176	0.637	Neu nhur khong co sao cat, ma con co sat tinh hoi hop, thi kh6
+0.136	0.153	0.322	tranh "hinh thurong, khac hair.
+0.136	0.108	0.232	KHAM THIEN GIAM BI CAP
+0.799	0.109	0.043	169

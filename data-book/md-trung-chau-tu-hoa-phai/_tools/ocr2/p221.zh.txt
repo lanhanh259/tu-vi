@@ -1,0 +1,36 @@
+0.310	0.919	0.387	miing lundi de kiem an, ndi mai thinh quen thudc; nhumng thuc ra Cu
+0.310	0.899	0.385	Min hoa khi Lam “am"， binh thuing phiin nhifu kha trfm tinh va
+0.310	0.877	0.385	khong thich ndi nthifu, se Sm thiim lamn cing vife cia minh, khing
+0.308	0.857	0.341	tranh dogt danh Ipi. Chc t6 hop Cu Min o cung tii bach nhur
+0.349	0.835	0.346	- Cr Mon die toa cung Stiru hoiac Mii, tuy cung quan lfc vo
+0.308	0.813	0.385	chinh difu, nhumg vi Tir Vi va Thitn Phi gitp cung quan Ife khien
+0.308	0.791	0.385	ngudi nay co y hudng ring lin, vi vay thich hop lam giing su hofc
+0.305	0.769	0.282	nihan vien quing ba, mo ring thi truing bin hang
+0.346	0.749	0.346	• Cu Min dfc toa cung Ti holc Hol, vf cung quan Ibc lh Thitn
+0.308	0.727	0.346	Co nin khd thich hop voi cic cing vife ve vin va lip ke hoach，
+0.346	0.707	0.346	- Cu Mon o cung Thin hofe Tuit, cung quan Ic lh Thai Am
+0.308	0.684	0.385	tnuing hop Tht Duong 6 cung Thin la cung vuong, thich hop im
+0.308	0.662	0.385	cong chdc hay giing su; traing hop Thai Duong o cung Tuit thi lam
+0.305	0.641	0.387	cang chic Ih bat Jol, co thE Lam nghe moi gibi bdo hifm, t6 chire sv
+0.305	0.620	0.136	kien, cha tri hot truing
+0.346	0.598	0.346	•T6 hop "Thitn Ding Cu Mdn'， vi tam hop voi Thiin Col
+0.305	0.577	0.387	nen thich hop voi nhimg cing vife o6 tinh chit bith ding nhifu, cic
+0.305	0.556	0.164	nghitp vu phai bdn ba te xG.
+0.346	0.532	0.346	• T6 hop “Thai Duong, Cu Min'， vi tam phuong deu vo
+0.308	0.512	0.385	chinh difu, cho nen vE cong vife sf c6 bithn s5 rat l6n. lhm giing sur
+0.308	0.488	0.385	hay dai sur menh li dfu c6 khi nling: nfu c6 H6a Lic, Hbs Quyfn, co
+0.305	0.466	0.387	the thinh nhin vit cia cong ching nhur ngubi din chuong trinh cia
+0.305	0.444	0.387	kenh mua sdm trin dai truyin hinh, holc nguoi phu trach chuong
+0.305	0.423	0.110	trinih tho su.v.w...
+0.346	0.375	0.179	Cung thi bach co Thien Tudng
+0.346	0.355	0.344	Thien Tubng thufe thiy. hoa khi lam "iin'， chi vE chirc quan
+0.305	0.333	0.387	khong Lim nhing cing vifc lao tim lao luc, mh lim nhing cong vifc
+0.305	0.311	0.387	c6 vai tro tham muu va phg ta. Chc t5 hop Thien Tuing o cung tai
+0.305	0.291	0.059	bach nhu：
+0.344	0.266	0.346	• Thien Tuong doe toa cung thi bach thi cung quan bc ta
+0.308	0.246	0.385	Thien Phi, Thien Phi chi ve "kho chia"， nin thich hop voi vai tro
+0.305	0.224	0.228	quin li tai chinh, chuyin vien quy hogd.
+0.344	0.202	0.349	• T6 hop “Vi Khic, Thien Tuing：. vi ding cung voi "tai
+0.305	0.180	0.385	tinh" Vi Khic nin thich hop cic nghe nghitp litn quan din tien te.
+0.305	0.158	0.387	bio hiem hoic y leu; nhung vi Vi Khic va Liem Trinh deu la tuong
+0.664	0.111	0.023	221

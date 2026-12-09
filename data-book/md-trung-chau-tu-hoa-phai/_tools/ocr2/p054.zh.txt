@@ -1,0 +1,35 @@
+0.349	0.918	0.346	Vi cung no boc la cung vi "tuyet tinh , nen co the xem vel
+0.308	0.897	0.387	menh cach cua con cai thanh bai thay doi the nio. Xem tinh hinh con
+0.308	0.875	0.385	cai giao du ban be, quan he voi ngubi tot hay xiu. Cing c6 the xem
+0.308	0.854	0.385	van dho hoa, duyen vot nguos khac giot cua menh tao; vi su phat
+0.308	0.832	0.387	trien tinh duyin voi nguin khic gioi co lien quan truc tiep dih tim
+0.308	0.811	0.221	su, tam trang quan nifm aia minh tao，
+0.346	0.788	0.349	• Cung vi guan loc cua cung tir ni lap thdi cpc la cung phu
+0.308	0.771	0.031	mlu：
+0.349	0.746	0.346	Co thE xem vE hoc luc, vin the sur nghitp, va hanh vi cia con
+0.308	0.726	0.387	chi. Cung tir nir lh cung vi -thop thc, nen cin co the xem tinh hinh
+0.308	0.702	0.231	hop thic cin menh to the nko, Ipi hay hai
+0.346	0.680	0.349	•Cung vi din trach cia cung ti nGr Ip thai cuc la cung
+0.308	0.658	0.038	menk
+0.346	0.638	0.349	Xem tinh trang gia dinh, gis vin， “kho tlfn' va tinh trang sin
+0.308	0.616	0.108	nghitp cia con chi.
+0.346	0.594	0.349	• Cung vi phic di cia cung ti nir Iip thhi ovc la cung
+0.308	0.572	0.059	huynh de：
+0.349	0.551	0.346	Xem tu tuing, thi hifu, so thich quan nitm hubng thu. phic
+0.308	0.529	0.387	phin, nguon tien tai va tuoi tho cia con cli. Cing co the ding de
+0.308	0.507	0.387	xem tinh hinh huabng thu dio hoa slc duc cis menh to; ntu cung
+0.308	0.485	0.387	huynh de co Hoa Ki. chi vE sinh hogt tinh duc cia vo ching khong
+0.308	0.461	0.082	dupc hoa hop
+0.346	0.441	0.349	• Cung vi phu miu cis cung sih nir Lip thili apc la cung phu
+0.308	0.423	0.023	the
+0.349	0.399	0.346	Xem cing danih, hoe Ius cis con chi. Cung vi phu miu cia
+0.308	0.377	0.387	cung ti ni nic lh nguoi phdi ngau cia menh tao, cho nin cung phu
+0.308	0.355	0.387	the trong truing hop niy cin c6 the xem vE gene di truyin mi con
+0.310	0.333	0.087	chi thira huing.
+0.349	0.298	0.190	1.8.5.Cung ti bgch iip thai cye
+0.349	0.249	0.092	- Cung tai bgch：
+0.349	0.227	0.336	Ding de xem cich thikc va ning buxc kitin tien cina minh too.
+0.349	0.207	0.346	• Cung vi huynh ae cis cung tahi bech Iip thai ouc la cung iat
+0.349	0.165	0.344	Xem tien bac c6 thanih tyru hay khing, tinh trang quin li cal
+0.308	0.116	0.018	S4
+0.495	0.123	0.197	TRING CRAI TE VI DAUSO-TITHOA PHA

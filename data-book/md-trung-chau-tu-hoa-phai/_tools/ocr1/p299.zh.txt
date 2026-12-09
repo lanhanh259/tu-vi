@@ -1,0 +1,37 @@
+0.212	0.918	0.576	tuong dua vao so hoc chuyen mon de co chi dumg trong nghie
+0.212	0.897	0.580	nghiep: con IGc tyr Hoa Khoa, lay' turong: hee de van dung, con co the
+0.212	0.873	0.576	phat huy het mic. Luc Hoa Loc va Hoa Ki ［nam sinh］ chia ra G "nga
+0.212	0.853	0.576	cung"， hien turong ke tren la kha ro rang: con Iic H6a Lic va H6a Ki
+0.212	0.828	0.576	Inim sinh］ khong & vi tri thich dang thi hien tuong ke tren se nhu
+0.212	0.808	0.576	"'nuoc duc mo ca"， tuy cing dua vao cong vifc chuyen mon de co
+0.212	0.787	0.576	cho dimg trong nghe nghiep. nhung co the loi dung danh nghia cia
+0.208	0.765	0.580	noi lam vife de thuc hien j do khac co Ioi cho ban than （nhu lam
+0.212	0.743	0.197	them ngoai gio, v.v..）
+0.271	0.720	0.517	Cung tai bach c6 H6a Khon Inam sinh） con tu Hoa Quyin，
+0.212	0.698	0.576	hose cung tai bach c6 Hba Khoa ［nim sinh）， con phi Hoa Quyin
+0.212	0.675	0.576	nhip cung phic dic, tit nhien phai truy cinu vi tri H6a Loc va Hoa
+0.212	0.655	0.576	Ki do can cung tai bach phi xuat. Nhumg cung tai bach tur H6a Quyitn
+0.212	0.632	0.580	hay phi Hoa Quyin nhap cung phiic dic se xay ra hien tirong khkc
+0.212	0.610	0.056	nhau：
+0.275	0.565	0.513	（1） Cung tai bach co Hoa Khoa （nim sinh） con tu Hoa Quyitn：
+0.212	0.543	0.576	La lam viec ning n6 ma khong ne ha chie traich c6 dinh, khien cho
+0.212	0.520	0.576	ho ton sang, trd thanh tam diem dugc nhieu nguoi chi y, ma bat
+0.212	0.495	0.576	Juin co tang them thu nhap hay khong, nhung luong cong vifre thi
+0.212	0.475	0.576	tang Ien nhfetu. Dhy la y tuong: menh tgo Ly thdi do nghiem tdc da
+0.212	0.453	0.580	Tam viec, con co the tgo ra mot hieu suat moi hole tang them logi sin
+0.212	0.430	0.576	phim. Xet o goc do khac, do la co the tang them viec kitm nhiem，
+0.212	0.410	0.576	hay lim them ban thoi gian. Lic cung tv hoa Quyin se chifu sang.
+0.212	0.385	0.576	doi cung, Iai con vi goe Ia Hoa Khoa （nam sinh）， cho nin su phan
+0.212	0.363	0.580	khoi cia no la tang them thu nhap hoic lam vimg them dja vi trong
+0.212	0.342	0.580	nghie nghiep: nhung chieu sang cung phiic die la ting them ban ron
+0.212	0.320	0.461	vit vi, se it co thoi gian va co hoi de giai tri huong thu！
+0.275	0.295	0.517	（2） Cung tai bach co Hoa Khoa ［nam sinh］ va phi Hoa Quyin
+0.212	0.273	0.279	nhap doi cung Ia cung phic dirc：
+0.271	0.252	0.517	- Menh tao c ki vong cao dbi voi ban than, nhung tinh chat
+0.212	0.230	0.576	cong viec cia ho thuing cin phai "dich dong". （bbi vi Hda Quyin
+0.212	0.207	0.576	san sinh Iuc din dit khd manh, hon nira, cung phic dic con la cung
+0.212	0.185	0.249	vi thien di cua cung tai bach）
+0.271	0.163	0.517	• Do sirc anh huing cia noi lam vifc, menh tao tang them
+0.212	0.142	0.576	nang luc tur duy co ke hoach. Cung phiic dic thay Hiba Quyiten, lay
+0.216	0.093	0.030	300
+0.491	0.098	0.297	TRUNG CHAU TU VI DAU SO-TU HOA PHAI

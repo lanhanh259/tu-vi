@@ -1,0 +1,63 @@
+0.207	0.936	0.649	Nhung mot nha doanh nghiep thi khong nhat dinh phai la
+0.133	0.913	0.725	menh cach nay. Bdi vi Liem Trinh la sao ghet phi phiem be ngoai
+0.133	0.890	0.725	nhumg lai khong thuc te, thieu sur vimg vang. khong co nang luc khai
+0.131	0.869	0.725	sang cuc dien mdi, do do "Liem Trinh Vin Vi cach" chi co the thanh
+0.131	0.846	0.690	mang giam d6c cua mot cong ti hoac hieu truong cia mot truong.
+0.140	0.805	0.053	TUNG
+0.312	0.807	0.078	PHUTHE
+0.444	0.806	0.037	NGO
+0.501	0.806	0.089	HUYNH DE
+0.630	0.807	0.037	MUI
+0.684	0.805	0.058	MENH
+0.799	0.805	0.049	THAN
+0.138	0.791	0.115	Thien Luong hdm
+0.316	0.794	0.105	Thdt sat wrnk
+0.686	0.793	0.115	Liem Trinh mies
+0.137	0.735	0.076	TAI BACH
+0.255	0.737	0.039	THIN
+0.316	0.733	0.343	Sinh git Than,ngay 15, thang 3, nam Dinh
+0.686	0.737	0.076	PHVMAU
+0.811	0.737	0.039	DAU
+0.135	0.723	0.072	Ti Vibinh
+0.316	0.720	0.041	Mii
+0.138	0.711	0.127	Thitn Tudng vurmg
+0.135	0.669	0.074	TATACH
+0.253	0.669	0.041	MAO
+0.686	0.669	0.094	PHUC DUC
+0.792	0.669	0.060	TUAT
+0.138	0.655	0.105	Thike Ce vumg
+0.688	0.656	0.113	Pha Quln vrpmg
+0.138	0.642	0.088	Cy Mba mifu
+0.138	0.597	0.072	THIEN DI
+0.257	0.600	0.041	DAN
+0.314	0.600	0.089	GIAO HGU
+0.437	0.600	0.041	SUU
+0.476	0.600	0.115	SUNGHIEP
+0.694	0.598	0.093	DIEN TRACH
+0.803	0.599	0.049	HdI
+0.135	0.586	0.111	Tham Lang binh
+0.316	0.586	0.113	Thai Duonghdm
+0.511	0.586	0.088	10 Khic vutms
+0.698	0.587	0.092	hlen Dbng mie
+0.316	0.575	0.099	Thal Am midi
+0.511	0.576	0.088	Thien Pha mid
+0.501	0.563	0.070	Van Khuc
+0.456	0.524	0.068	H.78
+0.197	0.483	0.257	- Ta Hiru thi vien cach
+0.199	0.460	0.663	"Ta Hiru thi vien cach" tic la Ta Phu, Hiru Bat dong cung，
+0.127	0.437	0.735	con huong hoi voi cac sao vE khoa cir danh tieng trong Daiu S6, nhu
+0.129	0.414	0.476	Van Xuong, Van Khic, Hba Khoa. Ca ca noi：
+0.201	0.388	0.181	格逮辅粥命中临，
+0.201	0.368	0.179	加会科星福更深；
+0.199	0.344	0.183	事业昂昂追魏郑，
+0.203	0.323	0.179	官居台阁万人钦，
+0.201	0.299	0.111	Phien am：
+0.203	0.276	0.376	Cach phiing Phu Bat menh trung lam，
+0.203	0.252	0.339	Gia hpi khoa tinh phic canh thim：
+0.203	0.230	0.417	Sur nghitp ngang ngang truy Nguy Trinh，
+0.203	0.208	0.321	Quan cu dii cac van nhan khim.
+0.203	0.182	0.125	Dich nghia：
+0.203	0.161	0.374	Cach gyp Phy Bat vao trong menh，
+0.203	0.140	0.386	Gap them khoa tinh phic cang day：
+0.129	0.094	0.041	46
+0.472	0.101	0.394	TRUNG CHAU TU VI DAUSO-TAM HOP PHAI

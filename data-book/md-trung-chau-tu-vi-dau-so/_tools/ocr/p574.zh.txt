@@ -1,0 +1,59 @@
+0.140	0.934	0.058	TUNG
+0.287	0.933	0.107	TI PHUTHE
+0.444	0.934	0.140	NGO HUVNH DE
+0.632	0.934	0.097	MUI MENH
+0.799	0.934	0.048	THAN
+0.142	0.921	0.092	Cu Moa binh
+0.320	0.922	0.111	Litm Trioh binh
+0.497	0.920	0.131	Tbien Lorong vpmg
+0.675	0.922	0.099	Thli sarmiku
+0.320	0.908	0.129	Thien Tueng vpg
+0.142	0.866	0.076	TAIBACH
+0.271	0.863	0.480	THIN （3） Luu nitn GiAp Than. Duong Da tring PHU MAU
+0.803	0.866	0.045	DAU
+0.144	0.855	0.109	Tham Lang mitu
+0.320	0.847	0.039	ditp
+0.678	0.853	0.109	Thien Ddng bimh
+0.675	0.840	0.078	Lou Duomg
+0.417	0.808	0.158	Menh bin Iru nien
+0.142	0.799	0.072	TATACH
+0.269	0.799	0.043	MAO
+0.684	0.798	0.070	PHGC DUC
+0.799	0.797	0.047	TUAT
+0.142	0.786	0.088	Thai Am hdm
+0.686	0.786	0.078	'e Khiemid
+0.148	0.773	0.070	Cinh Duang
+0.146	0.762	0.066	Lsu Duong
+0.140	0.730	0.078	THIEN DI
+0.275	0.730	0.127	DAN GIAO HOU
+0.452	0.730	0.037	sUU
+0.645	0.730	0.023	™
+0.667	0.730	0.109	DIEN TRACH
+0.811	0.729	0.035	HGI
+0.140	0.719	0.078	Tu vimidu
+0.322	0.719	0.090	Thien Co ham
+0.678	0.718	0.109	Thui Durong ham
+0.139	0.706	0.107	ThiEn Phi mitu
+0.320	0.704	0.043	DaLa
+0.320	0.694	0.053	Liru Da
+0.454	0.655	0.078	H.215
+0.211	0.614	0.138	- Dich nghia：
+0.214	0.592	0.639	That Sat deh cung than hay cung menh, luru nien co cac sao
+0.138	0.570	0.363	hinh ki, chi ve tai hoa, ton thurong.
+0.211	0.548	0.115	-Chi giai：
+0.216	0.526	0.634	Nguyen cuc c6 That Sat & cung mfnh. Luu nien lai den cung
+0.138	0.504	0.713	That Sat, gap cac sao hung hinh, ki, luru sat; hoi hop voi sao l6c thi co
+0.138	0.481	0.384	the hba giai. （Xem hinh 213, 214,215）
+0.209	0.439	0.156	- Nguyen van：
+0.216	0.418	0.277	杀临绝地会羊陀，颜回天折.
+0.214	0.396	0.503	Sat lam tuyet dia hoi Duong Da, Nhan Hoi yeiu chiet.
+0.209	0.374	0.142	- Dich nghia：
+0.214	0.352	0.634	That Sat den Tuyet dia hoi hop voi Kinh Durong, Ba La, thi
+0.135	0.331	0.255	chet yau nhur Nhan Hoi.
+0.207	0.307	0.119	-Chi giai：
+0.207	0.287	0.639	Nguyen cuc cd That Sat d cung Tuyet, neu luru nien lai la
+0.135	0.265	0.713	cung That Sat, bi Kinh Duong va Da La cia nguyen cuc hoi chieu, bi
+0.138	0.243	0.708	Luru Duong va Luru Da xung khti. Nhung neu gip sao Ifc thi co the
+0.138	0.218	0.092	hba giai.
+0.136	0.151	0.230	KHAM THIEN GIAM BI CAP
+0.793	0.147	0.047	sn

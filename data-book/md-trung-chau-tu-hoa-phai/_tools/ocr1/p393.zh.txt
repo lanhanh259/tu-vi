@@ -1,0 +1,28 @@
+0.275	0.920	0.245	5.5.7. Cung thitn di phi hoa
+0.216	0.810	0.067	quanh.
+0.271	0.788	0.520	Kiem durge tfen thich huong thu. ra ngoai vui ve, loe an
+0.212	0.767	0.115	khong thieu.
+0.271	0.743	0.517	Ra ngoai phai dua vao bin than, co nhfeu co hoi, kitm duoc
+0.212	0.722	0.048	tien.
+0.275	0.677	0.383	Cung thien di Hoa Locnhap cung huynh de：
+0.271	0.655	0.517	Rat co duyen voi nguoi chung quanh, giao du rong, hoa hop
+0.216	0.633	0.487	voi ban be, tinh cim anhi chi em tot dep, vui ve hanh phdic.
+0.260	0.608	0.528	Co thE nhd anh em holc ban be tro gilp ma kitim tfen, co tin
+0.216	0.588	0.398	cang mang vit cho anh em ban be hubng chung.
+0.271	0.565	0.517	Cong viec hay su nghifp phat tridin thuin lol, co nhitu co hoi
+0.216	0.543	0.089	kitm tfen.
+0.286	0.495	0.349	cung thien di Hoa Loe nhap cung Phu the
+0.286	0.475	0.491	ir nghiep co khong glan df phat trien, co the duoe ngut
+0.216	0.453	0.494	phdi nghu to gitp, Lam cho sunghitp phat triein thuan Joi.
+0.286	0.430	0.491	Jgui phdi nghu rit co duyen voi ngubi chung quanh, co th
+0.230	0.410	0.543	no gug nhan khhe gioi tuong trg ma J5p nen co nghitp. co nhitu s
+0.216	0.387	0.130	hoi kitm tien.
+0.275	0.343	0.353	Cung thien di How Locmhip cung ti ntr
+0.275	0.320	0.513	Con cai co duyen voi ngubi chung quanh, ra ngoai vui ve, co
+0.216	0.298	0.119	nhieu tro lurc.
+0.268	0.277	0.349	Con chi sing voi nhau vui ve hanh phic.
+0.271	0.253	0.517	Ra ngoli nhfeu giao tE thi tac, thich noi dong aic, nao nhiet
+0.223	0.232	0.182	guan he giao tE rat tot.
+0.275	0.210	0.506	Ra ngoai vui ve, nen di xa, thuimng bitn dong: phin nhfeu lio
+0.216	0.188	0.279	xutt ngoai dieu c kthoach timi.
+0.279	0.165	0.320	O ben ngoli co nhiteu co hoi kifm tien.

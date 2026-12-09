@@ -1,0 +1,34 @@
+0.308	0.919	0.385	dinh phai lay cic sao d cung tit ach lam dung. Vi, mot la, cung s
+0.308	0.897	0.385	ach via cung menh cing la "ngi cung'， mh cin co quan he "nhat iuc
+0.310	0.875	0.382	cong ting"： hai la, cung thitn di khong phii la "ngi cung" hoin todn，
+0.310	0.855	0.241	ma la dai thien the gioi tiubc mlt minh tao）
+0.349	0.833	0.344	Mibt cao thi Bac phsi Tir Vi DSu S5 ds binh luan truing hop
+0.308	0.811	0.195	cung menh vo chinh difu nhu saur
+0.346	0.791	0.346	• Se chiu anh hudng cia nhin t5 ben ngoai ma thanh dinh
+0.308	0.769	0.385	kitin; vE cich nhin su vifs, mot khi di thinh tim ching, se ofi chip di
+0.346	0.727	0.323	- Mot doi "dich ding" hole c6 nhifu co hoi di cong tic xa
+0.346	0.704	0.346	- Quan he gia menh tao voi song th.in hay vot anh em hol co
+0.308	0.684	0.385	chdt khing hop nhau, gin nhau rat nhanh mh xs nhau cing rat
+0.308	0.663	0.259	nhanh giia hai ben kho co y kith tuong ding
+0.349	0.618	0.344	Vidu nhu, cung menh l cung vo chinh difu, dai vin cio im
+0.308	0.598	0.385	niam duong ntr di theo hudng nghich chuifu kim d6ng hd, Mdic din Qei
+0.308	0.576	0.385	vin thi tu, cung minh cia nguyin cuc se thinh cung dien trach cia
+0.308	0.552	0.385	doi van （con cung minh cia dai van o v tri cung tur nur cua nguyen
+0.308	0.530	0.385	cuc）. Trong tinh huSing nby. su kifn co the xhy ra trong dai vin nay
+0.308	0.510	0.385	se khong dinh gi dlin gia nghitp, md co the vi chuytn hpc hank, cusi
+0.308	0.488	0.385	ga, cong thc, holic lh ra nubc ngoll dinh cu. Dly la du dodn chi dom
+0.308	0.466	0.385	thufin cin cir tinh hinh vin hinh cia cung ma lien tubng mot s6 hifn
+0.308	0.443	0.113	hurong co thE xhy ra
+0.349	0.423	0.344	Lic cung minh khdng co chinh tinh, nhst dinh se bi ini
+0.308	0.401	0.385	huing cia chc sao o cung thitn di mh sinh ra hitn tuong "dich
+0.308	0.379	0.385	dong". Chinh tinh toa thi cung thien di cing Ion, thi Iuc khoi ding
+0.308	0.359	0.385	cang lon. Can ai vio day co the suy doin cufe doi cia menh tao c
+0.308	0.335	0.385	vin "dich ding" khd manh. Trong dpi vin thie tu, cung minh cia
+0.308	0.313	0.385	nguyen cuc bitn thanh cung dien trach cia dai vin, muin giai thid
+0.308	0.293	0.385	bitin s6 cia cung mfnh （nguytn cyc） thinh bitin s6 cia cung dien
+0.308	0.271	0.385	trach （dai van）， khong phii la khing the. Trong dai vin nay chi can
+0.308	0.247	0.385	can cung dai vin khitn ti hoa nhip cung thitn di cia nguyin cuc.
+0.308	0.227	0.385	nhu vay ckc hitn tugng nhur ra thue nhi ra o ritng, hosc mua nhi
+0.308	0.205	0.385	khac, xust ngogi di cing thc, di du hoc, di din, v.v.. c6 the thinh lhp.
+0.308	0.185	0.385	Phuong thic tinh todin bitn s6 cia cung vi chinh dieu apc ki thivi.
+0.308	0.163	0.387	NEu cung thien di cia nguyin cuc c6 ti hsa Inim sinh）， nhu vay vi

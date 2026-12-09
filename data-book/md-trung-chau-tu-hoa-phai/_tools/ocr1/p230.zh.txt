@@ -1,0 +1,36 @@
+0.212	0.920	0.580	minh. Vi vay hanl vi cia menh tao it nhitu cing se tao cho nguoi ta
+0.212	0.897	0.476	cam giac ho co "muc dich truc lgi™ dai lau hay ngin han.
+0.271	0.877	0.520	M6i mot nyuoi deu co chi hurbng rieng cia minh, nhung dori
+0.212	0.853	0.580	nguoi lay viec kicm tien lam muc dich, duong nhu la chan dung
+0.216	0.832	0.572	dep nhat cia nguoi c Hoa Ki d cung tai bach. Binh tim ma noi，
+0.212	0.810	0.576	neu mot nguoi doan menh noi vdi ngubi cung tai bach co Hoa Ki
+0.212	0.788	0.580	ring， "Ong thifu tfen, rait hung"， thi cang khong phai Ia sai hoan
+0.212	0.765	0.576	toan. Boi vi nguoi cung tai bach co Hba Ki luon theo dubi tien bac，
+0.212	0.743	0.576	duong nhur luic nao cing cam thay thieu, khing bao gio nhin xa.
+0.216	0.722	0.576	Cho nin Iay "tinh trang thifu tien" de hinh dung tam cinh cia ho
+0.212	0.698	0.580	cing ding voi y tuong cia truong hop nay. Nhung nfu dua vio
+0.216	0.678	0.572	"Hoa Kio cung tai bach" de lujn giai duong sur khong c6 sd traing
+0.216	0.655	0.572	kitim "tien"， tinh hinh tai chinh khong t6t, thi rit de sai Tim. Boi vi
+0.212	0.633	0.580	tren thuc te, nguel cung tai bach c6 Hoa Ki co the lieu mang de
+0.212	0.612	0.097	kiem tien！
+0.271	0.568	0.346	4.5.6. H6a Ki Inim sinbj o cung t9t ach
+0.271	0.522	0.520	Trong Ti Vi Diu S6, ve huyen nghia, cung sat ach Ia dal bieu
+0.212	0.503	0.580	cho tftem thic, caing dai bifu cho hinh thai tur duy d ting thim sihu.
+0.219	0.477	0.569	Voi rong ra. no cang co the dai bieu cho toln the nhimg gi co trong
+0.216	0.457	0.572	"ngi cung"， con neiu theo nghia hep, cung tat ach la cha vi trang thai
+0.212	0.435	0.580	stc khde cua bin than menh tao. Vi vay, truimg hop cung tat ach co
+0.212	0.413	0.375	Hoa Ki Inhm sinh］. se anh huong nhfeu mit.
+0.268	0.392	0.520	Dudi day xin tom tht cic g turong co ban cia tnrong hop H6a
+0.216	0.368	0.316	Ki ［nam sinhl d cung tat ich nhur sau：
+0.271	0.345	0.520	（1） Cung tat ach li noi tang chira tiem thire, do la noi siu kin
+0.219	0.323	0.565	t duoc don dep sach se, nen truing hop co Hoa Ki se d& chia nhitu
+0.219	0.302	0.565	hait do ban, durong nhien clng co nhieu tri thic trong do, vi it duoc
+0.216	0.278	0.572	chinh Ii nen trong dau diy ap nhimng kith vin nhung kho vin dung
+0.212	0.258	0.268	thuring thay dau 6c bi rbi loan.
+0.264	0.235	0.524	（2） Do Hoa Ki la hau qui cia Hoa Lic, Hba Khoa va Hoa
+0.212	0.212	0.576	Quyin, nen trurong hop Hoa Ki o cung tiat ach la trong the gioi tinh
+0.212	0.190	0.576	thin co dong thai thu vao, chju dumg, vi vay menh tgo co tinh thin
+0.212	0.168	0.576	Sin nhian, sirc chiu dung kha manh, thuong nubt nhin buon phien
+0.212	0.147	0.576	hoac thua thiet. Nhung trong thuc ta, vi Hoa Ki o ben trong tam hon，
+0.212	0.102	0.156	KHAM THIIEN BF NGHI
+0.751	0.095	0.030	23】

@@ -1,0 +1,36 @@
+0.197	0.920	0.584	cung" a “thu vao; neu Hoa Ki roi vao tha cung thi no se vi tad
+0.201	0.897	0.584	dong "thu vao" ma quay sang "nga cung". do do sinh ra luc xung
+0.197	0.875	0.584	kich “nga cung". Vi du, Hoa Ki nhap cung phu miu （tha cung）， lic
+0.201	0.852	0.580	quay sang cung tat ach （ngi cung） de "thu vao"， ma sinh ra luc xung
+0.197	0.830	0.584	kich co the, co the de mic binh. Nguoi Hoa Ki 6 cung minh, tuy hoi
+0.197	0.808	0.587	kha si, nhung cubc sdng c noi dung phong phi, ding la "vui ve
+0.197	0.785	0.201	liam, tinh nguyen chiu"
+0.257	0.765	0.524	Gia thiet Thai Am ton thi cung menh & Hoi, Thai Am si vi
+0.201	0.742	0.580	cuc nga hanh （thiy nhi cuc, moc tam cuc, kim tir cuc, th6 nga cuc.
+0.201	0.718	0.584	hoa luc cuc） Khic nhau mi co luc taic dong khac nhau. H6a Kibcung
+0.201	0.698	0.580	dien trach Ia cach cuc cia nguoi c6 tfen, boi vi Hon Ki la "thu vao
+0.197	0.675	0.584	trong"， chi nbi rieng ve cung dien trach, day la chi vie "luon luon
+0.201	0.653	0.580	khong thoa min"， cho nen G trong mot s6 cung Hoa Ki la chuyen t6t.
+0.201	0.630	0.413	cho khong phai lic nao cang am dam, hung hao.
+0.264	0.610	0.528	Con phd cich trong cung ditn trach la Hoa Ki dong. cung voiA
+0.208	0.587	0.572	J6a Loc, Hon Quyin, hay Hoa Khon; hosc trong cung diin trach cd
+0.201	0.562	0.595	Hon Ki xust hien them Dio Kiip, Dia Khong, holc Kin Duong Da（
+0.201	0.543	0.506	La. Hoa Tinh, Linh Tinh: nhu vay se khithn Hoa Ki bitn chat.
+0.260	0.520	0.520	Nhu di thuat o trin, Hon Ki o cung ditn trach Ia pha cuc.
+0.204	0.497	0.576	Neu co sno Hia Khon ding cung hitu nhu al cang cho ring HGa
+0.201	0.475	0.580	Khoa Ia t6t, Hoa Ki lh xfiu. Nhung thuc ra, trong hifn tuong nay sao
+0.201	0.453	0.584	H6a Khoa Ia chuyen xfu, con sao Hoa Ki la chuyen t6t. Tinh huong
+0.201	0.432	0.580	nay se lam cho Hoa Ki khong hoin thinh duoc cong dung "thu vao”
+0.201	0.410	0.584	（Hia Ki thude thuy, thdy se sinh moc, ma Hoa Khioa thuoc mec）， vi
+0.204	0.387	0.576	vay si chi vi tai sin, bit dong sin cia menh tgo se xiy ro tinh trang
+0.201	0.365	0.349	ding tifc la "trong cai durge co cai mat".
+0.260	0.320	0.301	（3） Phu luc ve g turong cia Hoa Ki：
+0.260	0.298	0.520	Sao Hoa Ki chi ve tinh trang thu nap cat chita, khong thuan，
+0.201	0.275	0.450	bien dong. thi phi, ton that, khim khuyet，. ganh ghet.
+0.260	0.253	0.520	Sao Hoa Ki nhap cung menh, chi ve tinh thang thin, duing
+0.201	0.232	0.584	doi gip ghinh, nhieu bitn dong, khi vat vi, tinh co tjch, it noi, trong
+0.201	0.208	0.086	tinh cam.
+0.264	0.185	0.520	Sao Hoa Ki nhap cung menh, cung tir nai, cung thien di, cung
+0.204	0.165	0.576	aien trach, chu ve bitn dong, hon nira, trong doi dE xay ra sur c6, tai
+0.201	0.140	0.112	aich bat ngo.
+0.483	0.098	0.301	TRENG CHALTE V DAI: SO-TE HOA PHAI

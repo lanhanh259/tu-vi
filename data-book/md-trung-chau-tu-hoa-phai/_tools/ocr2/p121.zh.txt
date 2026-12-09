@@ -1,0 +1,33 @@
+0.308	0.918	0.385	voi doi, khong cau nf phep the le gibo. Con Thien Hinh thi chi ve tai
+0.308	0.894	0.385	ach nghiem khac. Hanh han mi sip Thitn Dieu, rit co thE se khoi
+0.308	0.874	0.385	dong thc dung cia Thien Hinh. Noi mje cach dom gidn, dio hoa
+0.308	0.852	0.387	khong chinh ding se co nguy co doi mlt voi thi phi rac roi, hinb
+0.308	0.830	0.387	kihdc. Thien Dieu con chi ve tai nan sing nuabs, hic co Dja Kitp ding
+0.308	0.809	0.321	cung thi khong nin din nhing noi sing nubc nguy hifm
+0.349	0.788	0.344	Thien Hinh toa Lac & 12 cung vi se co bifu hifn khic nhau; d
+0.308	0.766	0.385	cung minh lh chi vE tih c6 dic, cao ngeo, quyfn uy. curong nganh，
+0.308	0.746	0.387	uong burbmg, kh6 thba hitp: o cung quan Ifc, niiu c6 Kinh Duong
+0.308	0.722	0.385	dong cung, vE tinh cach Ih co khuynh hubng pham phap: o cung tail
+0.308	0.700	0.385	boch lh chid vE co hifn tuong "cho mun" trong quan hef vet dGng sur.
+0.308	0.678	0.385	o cung tht ach lh chi vE thuring hay mnkc binh vit. Thien Hinh o
+0.308	0.658	0.387	cung diin trach chi vE hda tai （c6 Hba Tinh d5ng cung）， cin chi ve
+0.305	0.636	0.362	gia doo khing an ninh hay bi trdm clp （c6 hung tinh d6ng cung）
+0.349	0.593	0.221	Cung mfnh co Van Xuong, Vin Khuc
+0.349	0.574	0.344	S& Lam cho menh tao c6 khi chit va phong thai van nha hon.
+0.308	0.551	0.385	Truing hop co thim Kinh Duong o cung mfnh, se Lam cho 15 hop
+0.308	0.527	0.382	sao trong cung thay doi hinh tuong va ca tini cua menh tao. Tuy nol
+0.308	0.507	0.382	su thay doi nay Ih iuc phh hogl su hai hoa, nhung khong co nghia La
+0.310	0.485	0.379	n6 pha hogi su thd dbc cing danh, Ioi He: bol vi no se khitih cho
+0.310	0.463	0.380	nguoi thu dong tro nen tich cuc, dly la chuyen tot nhumng d5i vall
+0.308	0.439	0.385	nguos troi sinh da co khuynih huoag. bgo luc, se tang them khi the
+0.308	0.418	0.126	phach Joi, thich ra oai.|
+0.349	0.377	0.190	2.1.7. Xem tai phG tir cuns mfob/
+0.349	0.333	0.344	Thuc ra chi dua vio tien lunong, di nihjn in nhin utng cing
+0.308	0.313	0.385	kh6 trd nin gibu co; biet dsu ta va quin li tiai chinh moi c6 the khith
+0.308	0.291	0.385	ban thinh ngubi giau co. Thhi ds vi phuong thdre dsu tu hay quin li
+0.308	0.268	0.385	thi chinh cia moi ch nhin deu chiu anbh huing rait ning tir chinh tinh
+0.308	0.247	0.385	o cung menh. Kitin tifn rSi nhung co git: durgc hay khong, thi phai
+0.308	0.226	0.385	xem cung vi "kho tiEn" co bi hao tie hay khnbng, Nhung trude ten
+0.308	0.204	0.385	ching ta hay xem chc sao i cung minh （cing co thE ap dung cho
+0.308	0.182	0.385	cung menh cia luru nitn）， de biet phuong huing dSu tu va quin li tai
+0.308	0.160	0.115	chinh cua menh tao：

@@ -1,0 +1,38 @@
+0.216	0.908	0.071	GUAN OC
+0.335	0.908	0.078	" Nó BọC
+0.472	0.915	0.089	100 THIÊN DỊ
+0.747	0.917	0.033	THÂN
+0.216	0.842	0.141	TIESTRACH THÓN
+0.725	0.847	0.056	1, DAU
+0.323	0.782	0.033	MÃO
+0.740	0.782	0.041	TUAT
+0.651	0.770	0.056	Mo Tries
+0.219	0.758	0.071	ThiEe LoosE
+0.647	0.757	0.059	THEN PAS
+0.223	0.707	0.048	ra kaie
+0.323	0.707	0.104	DAN Met Dae
+0.227	0.690	0.056	Sile Tria
+0.480	0.638	0.045	H. 46
+0.275	0.593	0.513	Lúc người có "Thiên Đồng. Cự Môn" thủ mệnh đến hành hạn |
+0.219	0.572	0.565	"Thái Ảm, Văn Khúc", cung quan lộc của đại vận có can chi là Ki
+0.216	0.547	0.569	Mão, khiến Vẫn Khúc Hóa Kị xung phá Thiên Cơ ở cung quan lộc
+0.216	0.525	0.569	của thiên bàn, đó là ý tượng: Trong đại vận này, vận sự nghiệp sẽ bị
+0.216	0.502	0.569	phá hao tốn thất. Trong đại vận này, cung tài bạch của đại vận là vô
+0.216	0.478	0.569	chính diệu, như vậy sự nghiệp của nữ mệnh chủ không được thuận
+0.216	0.455	0.569	lợi, có thế xáy ra tinh trạng thất nghiệp. Vì cung quan lộc của đại vận
+0.216	0.435	0.569	phí Hóa Kị xung cung quan lộc của thiên bàn (Văn Khúc Hóa Ki
+0.234	0.410	0.532	ing cung quan lộc của thiên bàn), như vậy cung quan lộc của thịc
+0.234	0.393	0.532	in đã bị phá hoại. Ngoài ra, "Thái Âm, Văn Khúc" toa thú cur
+0.216	0.367	0.569	Đinh Hợi, tử hóa [đại vận] khiến Thiên Đồng Hóa Quyền và Cự Môn
+0.216	0.345	0.569	Hóa Kị trong cung mệnh của thiên bàn, còn khiến Thái Âm Hóa Lộc
+0.216	0.323	0.569	trong cung phu thê của thiên bàn, Thiên Cơ Hóa Khoa trong cung
+0.216	0.300	0.435	quan lộc của thiên bàn; tổng hợp luận đoán như sau:
+0.275	0.278	0.509	"Thái Ấm, Văn Khúc" trong cung hạn, nữ mệnh chủ sẽ vi hôn
+0.216	0.255	0.569	nhân mà từ bò công việc đang làm, nhưng hành động này làm cho
+0.216	0.233	0.569	người phụ nữ này có tâm trạng mâu thuẫn khá lâu. Vì cung tài bạch
+0.216	0.212	0.569	của đại vận có can chi là Quý Mùi, khiến Tham Lang Hóa Kị, đây là
+0.216	0.190	0.305	tượng "kho tiên" tạm thời thiếu tiên!
+0.275	0.167	0.506	Thông thường người có "Thiên Đồng. Cự Môn" thủ mệnh,
+0.216	0.145	0.565	hành hạn đến cung Hợi là Thái Âm tọa thủ, cuộc đời của họ là thêm
+0.216	0.092	0.149	KHÂM THIÊN BÌ NGHI
+0.747	0.083	0.030	709

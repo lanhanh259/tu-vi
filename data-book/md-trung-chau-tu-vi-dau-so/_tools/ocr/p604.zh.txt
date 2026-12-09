@@ -1,0 +1,47 @@
+0.271	0.937	0.543	THIN Sinh git Dan, ngay 13, thang 7, nam Cirap / DitN TRACH
+0.136	0.927	0.074	PHUTHE
+0.137	0.914	0.103	Thlr Sht vrgmg
+0.323	0.917	0.156	（Dan, N8o, Tuat）
+0.330	0.905	0.344	Duac xumg tung Ia "huong trdi ao ngoc，
+0.127	0.856	0.064	TTUNO
+0.273	0.863	0.047	MAO
+0.717	0.867	0.088	SUNGHILP
+0.136	0.844	0.121	Thai Doogmifu
+0.729	0.849	0.115	Jea TrinkmaglL
+0.731	0.840	0.078	hita Padmi
+0.137	0.832	0.127	Thiln Luomg mieu
+0.135	0.785	0.084	TAIBACH
+0.271	0.788	0.045	DAN
+0.326	0.790	0.082	TAT ACH
+0.474	0.795	0.138	SUU THIEN DI
+0.690	0.794	0.023	TI
+0.715	0.792	0.086	CIAO HON
+0.136	0.772	0.152	Va Khic nhin （Khoa）
+0.328	0.778	0.120	Thien Dbng ham
+0.521	0.781	0.140	Tham Lang naemg
+0.723	0.779	0.089	Tbaikamits
+0.842	0.784	0.018	HO
+0.138	0.759	0.127	Thifn Tutmg midu
+0.328	0.764	0.099	Cy M6n ham
+0.135	0.747	0.060	Loc Tbn
+0.483	0.711	0.082	H.238
+0.209	0.660	0.171	-Nguyen vin：
+0.215	0.637	0.307	昌曲陷宫凶煞破，虚誉之隆，
+0.214	0.613	0.532	Xucong Khic hamn cung hung sat Pha, hur due chilong.
+0.209	0.586	0.152	- Dich nghia：
+0.211	0.564	0.653	Vin Xuong, Vin Khiic & cung ham co hung sat tink, Pai
+0.131	0.540	0.511	Quan; chi vE vinh du nhumg chi la hu danh.
+0.209	0.515	0.125	-Chu giai：
+0.209	0.491	0.626	"'Hung sat tinh" la chi ti sat tinh va Dia Khong, Dia Kiep
+0.207	0.440	0.171	-Nguyen van：
+0.216	0.416	0.281	昌曲陷于天殇，颜回天折.
+0.211	0.390	0.565	Xaong Khvic him ou Thien Thuong, Nhan Hoi yeu chiet
+0.207	0.367	0.152	•Dich nghia：
+0.206	0.344	0.659	Van Xuong. Van Khic ham d cung c6 sao Thien Thumg dw
+0.126	0.320	0.335	vE yeu mang nhu Nhan H6i.
+0.207	0.297	0.130	-Chi giai：
+0.208	0.268	0.268	Dieu nay khong ding
+0.205	0.225	0.172	- Nguyen vin：
+0.210	0.195	0.389	昌曲己辛壬生人，限逢质成應授河.
+0.209	0.172	0.643	Xuomng Knic Ki Tan Mhaim sinh rhasn ner phring Tin Tuehiee
+0.123	0.117	0.256	KHAM THIN GIAM RI CAF

@@ -1,0 +1,35 @@
+0.349	0.918	0.349	Phá Quản Hóa Lộc nhập cung quan lộc và chiếu cung phu
+0.308	0.896	0.390	thẻ, nhập cung điển trạch và chiếu cung từ nữ, nhập cung huynh đệ
+0.305	0.875	0.390	và chiếu cung nô bộc, là ý tượng vợ chống đôi xử với nhau ý hợp
+0.305	0.855	0.379	tâm đầu, tình ý hợp nhau; con cái để thân cận, bạn bè trợ lực nhiều.
+0.346	0.833	0.351	Phá Quản Hóa Lộc nhập cung mệnh, thích họp buôn bán
+0.305	0.813	0.069	kinh doanh.
+0.346	0.790	0.351	Phá Quân Hóa Lộc nhập cung quan lộc, cung tài bạch, là ý
+0.305	0.768	0.192	tượng: phải lao lực mới kiểm tiền.
+0.346	0.746	0.351	Phá Quân Hóa Quyên, là có tượng dịch mũ, nhập đất Tứ Mã
+0.305	0.724	0.295	Dẫn, Thân, Tị. Hợi, thì tác dụng dịch mã càng rõ rệt.
+0.346	0.702	0.349	Phá Quân Hóa Quyên nhập cung thiên đi, xung cung mệnh,
+0.305	0.680	0.231	là ý tượng: cuộc đời vất và bôn ba nhiều.
+0.346	0.660	0.351	Phá Quân Hóa Kị là sao chủ về tốn hao, nhập cung lục thân
+0.305	0.636	0.203	chủ về trong lục thân có người mất.
+0.346	0.614	0.349	Phá Quân Hóa Kị nhập cung quan lộc, xung cung phu thê, là
+0.305	0.594	0.390	ý tượng: vợ chống không họp nhau, bit lợi đổi với người phối ngẫu,
+0.305	0.572	0.185	khó sống với nhau đến bạc đâu.
+0.346	0.549	0.351	Phá Quân Hóa Kị nhập cung tật ách, xung cung phụ mẫu, do
+0.308	0.527	0.390	Phá Quân không chủ về trưởng bối, cho nên không liên quan đến
+0.308	0.505	0.208	cha mẹ, chỉ xảy ra văn để về văn thư.
+0.346	0.483	0.351	Phá Quân Hóa Kị nhập cung nô bộc, là ý tượng: không có trợ
+0.305	0.460	0.321	thủ đắc lực, bạn bè hay đông sự không cách nảo trợ giúp.
+0.346	0.436	0.349	Tượng ở người: nhân viên thúc đây tiêu thụ, quân nhân, cảnh
+0.308	0.418	0.128	sát, vận tải, mậu dịch.
+0.346	0.392	0.185	Tượng ở sự việc biến động lớn.
+0.349	0.374	0.164	Tượng ở vật: tù kệ hàng hóa.
+0.349	0.350	0.256	Tượng ở đất: thị trường thức ăn, tiệm tạp hóa.
+0.349	0.330	0.231	Tượng ở bệnh: tai nạn có "huyết quang".
+0.349	0.308	0.082	Màu sắc: đen.
+0.349	0.266	0.146	5.1.15. Tả Phụ, Hữu Bặt
+0.349	0.222	0.346	Tả Phụ là Mậu thổ, thuộc dương, là trọ tinh của Bắc Đầu, là
+0.305	0.199	0.392	thăn phủ hộ, giúp đã, hóa khí làm "lệnh", là người ôn hòa, thông |
+0.308	0.178	0.387	minh, giỏi giang, linh hoạt, khéo léo; còn Hữu Bật là Quý thủy, thuộc
+0.305	0.158	0.390	âm, là trợ tinh của Bắc Đấu, là thần phù hộ, giúp đỏ, hóa khí làm
+0.305	0.109	0.023	552

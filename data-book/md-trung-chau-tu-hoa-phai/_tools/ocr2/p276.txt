@@ -1,0 +1,36 @@
+0.344	0.919	0.351	- Ham hiểu biết, ham học hỏi, mọt sách, tuân thủ pháp luật.
+0.305	0.899	0.390	có khuynh hướng câu nệ nguyên tắc, không giời quyền biến, tương
+0.305	0.877	0.390	đối giảm bót tính quả quyết và độ tích cực, tiến bộ từng bước trong
+0.305	0.855	0.074	nghề nghiệp.
+0.344	0.832	0.349	- Vân Xương thiên về phương diện chế độ điển chương; Văn.
+0.308	0.813	0.387	Khúc thì thiên về biện giải trong ngôn ngữ văn từ, Văn Xương có xu
+0.305	0.790	0.390	hướng có thứ tự lớp lang phân minh, Văn Khác thì tỉ mi, kĩ càng, tẽ
+0.305	0.768	0.390	nhị. Cả hai đêu có cùng tính chất là không thích Làm lớn chuyện, có
+0.305	0.746	0.390	khuynh hướng khoa trương phù phiếm, hư giả không có thực chất.
+0.305	0.724	0.090	che đậy cải xầu.
+0.346	0.704	0.349	- Va suy nghĩ và nghiên cứu sâu, cho nên "không gấp mà
+0.305	0.682	0.390	cũng không hoăn" cũng là tính chất của chúng, không loại trừ sẽ xảy
+0.308	0.660	0.387	ra hiện tượng nhu nhược, thiếu quyết đoán, trù trử, đo dự, không
+0.305	0.636	0.077	cương quyêt.
+0.346	0.596	0.349	Nếu Vân Xương và Văn Khúc cùng ở cung quan lộc, thì
+0.305	0.574	0.387	người này học rộng hoặc tài cao, tư duy tế nhị cũng khá nhu hòa,
+0.305	0.552	0.387	nặng cảm tính, thậm chí xử sự bằng cim tính thay cho lí trí. Tuy
+0.308	0.532	0.382	phong thái văn nhã có tính chất "thu vào", không có tính phách 1ối|
+0.308	0.510	0.385	thích ra cai, mà dễ gân gũi, nhưng e rằng quá giảu cảm tính và nhu.
+0.305	0.488	0.390	hòa, bản thân hay lí tướng hóa, đòi hỏi mọi việc phải thật hoàn mĩ và
+0.305	0.466	0.164	tinh tế, mà quên mãt đại thể.
+0.346	0.423	0.349	Lúc Hóa Khoa (năm sinh] ở "ngã cung" là đã hình thành một
+0.305	0.401	0.390	lớp bảo vệ cung này. Bãt kế cung này có thực lực hay không, thì tên
+0.305	0.379	0.390	ngoài cũng đã được phòng thủ rất tốt. Nhưng phải nói thêm, Hóa
+0.308	0.357	0.387	Khoa cũng giống như tam hóa còn lại, không thích nhập cung tật
+0.308	0.335	0.387	ách, vì sẽ không cách nào phát huy tác dụng trong sinh hoạt thường
+0.305	0.315	0.390	ngày. Người có Hoa Lộc và Hóá Kị đêu ở "ngã cung", còn Hóa Khoa
+0.308	0.293	0.387	thì ở cung quan lộc, bất luận là tinh thân, ý chí, tinh cảm, hay tiết
+0.305	0.271	0.390	tháo đều rất đủng đần, bình dị tự nhiên: bất kẽ trong học tập, làm
+0.305	0.249	0.387	việc, hay trong sinh hoạt ngủ nghi hàng ngày, thậm chí lác đồi diện
+0.305	0.227	0.387	với sự tinh hiểm nguy, cấp bách, họ cũng đêu có khí độ ung dung.
+0.308	0.205	0.385	Do đã có "lớp bảo vệ". phải trải qua thử thách mới biết được nó dây
+0.308	0.184	0.387	hay mỏng, không giống như Hóa Khoa ở cung tài bạch hay ở cung
+0.308	0.162	0.133	mệnh nhìn là biết ngay.
+0.305	0.116	0.023	276
+0.497	0.120	0.195	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÓA PHẢI

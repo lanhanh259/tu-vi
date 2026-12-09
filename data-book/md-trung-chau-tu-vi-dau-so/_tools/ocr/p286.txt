@@ -1,0 +1,36 @@
+0.209	0.938	0.643	"Từ Vi, Phá Quân" gặp sát tinh thì có thể hoạnh phát, nhưng
+0.133	0.914	0.719	sợ không được lâu; không gặp sát tinh, có thể có tiền của, nhưng vẫn
+0.133	0.893	0.719	thành rồi bại; gặp cát tinh thì dễ có tiền của bất ngò, hoặc có nguồn
+0.133	0.871	0.702	tiền rất đặc biệt, nhưng trường hợp ở cung Mùi tốt hơn ở cung Sửu.
+0.209	0.849	0.643	"Từ Vi, Thất Sát", có các sao cát phù trọ thì có thể hoạnh
+0.136	0.826	0.649	phát, nhưng đến vãn niên vẫn phải đề phòng phá tán, thất bại.
+0.211	0.786	0.138	(2) Thiên Cơ
+0.211	0.762	0.641	Thiên Cơ thủ cung tài bạch, chủ về có tiền của nhưng khó
+0.136	0.739	0.715	giữ. Dù nhập miếu, cũng tiền đến rồi tiền đi, nhưng không lo thiếu
+0.136	0.718	0.057	thốn.
+0.211	0.694	0.639	Thiên Cơ nhập miêu, hội hợp với Lộc Tôn, Thiên Mã, Hóa
+0.136	0.672	0.719	Lộc, nhất định sẽ giàu có, tiền của dổi dào. Nếu Thiên Cơ Hóa Lộc,
+0.133	0.650	0.719	thì từ sự nghiệp cũ mà phát sinh sự nghiệp mới, nhờ đó có tiền của.
+0.136	0.627	0.489	Chi gặp Lộc Tồn, chủ về bị tiểu nhân dòm ngó.
+0.214	0.605	0.639	Nếu Thiên Cơ ở cung lạc hãm, thì nguồn tiền tài có nhiều
+0.136	0.584	0.717	biến hóa rắc rối, gặp khó khăn, còn chủ về lao tâm lao lực. Nếu lại
+0.136	0.560	0.612	hội sát tinh, chủ về có tiền bạc sau khi đã trải qua gian khổ.
+0.211	0.538	0.641	Thiên Cơ rất ngại hội chiếu với Cự Môn, cần phải hao tốn
+0.136	0.515	0.719	nhiều nước bọt, lo toan nghĩ ngợi, lao tổn tinh thần mới có tiền,
+0.136	0.493	0.359	nhưng việc gì cũng có cạnh tranh.
+0.211	0.470	0.641	Thiên Cơ có Thiên Lương hội chiếu, chủ về dùng mưu kế đề
+0.135	0.448	0.501	kiếm tiền, lúc lâm sự nhiều mưu trí, quyền biến.
+0.211	0.426	0.641	Thiên Cơ rất kị có tứ sát, Địa Không, Địa Kiếp, Đại Hao hội
+0.136	0.403	0.643	chiếu, chủ về không có nhiều cơ duyên phát tài, còn tụ rồi tán.
+0.218	0.382	0.632	Thái Cơ, Thái Âm, chủ về tay trắng làm nên, hoặc không
+0.136	0.358	0.715	được hưởng phúc ấm của cha mẹ, nhưng bản thân có thể tự sảng lập
+0.133	0.336	0.269	sự nghiệp mà có tiền bạc.
+0.216	0.315	0.633	"Thiên Cơ, Cự Môn", chủ về lao thần phí sức, cạnh tranh đa
+0.135	0.292	0.717	đoan; phảm chuyện gì lúc chưa vào tay thì chẳng ai chú ý, nhưng khi
+0.135	0.270	0.715	tiến hành thì có người khác giành giật, tranh đoạt; hơn nữa, muốn có
+0.136	0.246	0.384	tiền bạc cần phải tốn nhiều nước bọt.
+0.209	0.226	0.639	"Thiên Cơ, Thiên Lương" chủ về dùng xảo kế để mưu cầu
+0.135	0.202	0.711	tiền bạc. Nếu hội các sao sát, kị, thì dù có dùng mọi mưu kế cũng chú
+0.136	0.179	0.133	về bần cùng.
+0.133	0.111	0.232	KHÂM THIÊN GIÁM BÍ CẤP
+0.799	0.108	0.041	289

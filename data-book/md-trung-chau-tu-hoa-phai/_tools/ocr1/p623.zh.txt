@@ -1,0 +1,25 @@
+0.271	0.920	0.405	（4） Cung tai bach phi Hoa Ki nhap cung mgnh：
+0.271	0.898	0.517	Chi ve tfen tim den menh tao, tien dinh vio menh tao, vi vay
+0.208	0.877	0.580	kha xemn trong tfen bac, keo kift, lo xa, giir duoc tfen, tu tai, nhumg
+0.212	0.853	0.502	doi voi bin than khong nhat dinh Ia lic nio cing tiet kiem.
+0.271	0.808	0.428	（5） Cung tai bach phi H6a Ki nhap cung quan loc：
+0.275	0.788	0.509	Chi vi thich dau tu lam an. Cung tai bach phi Hoa Ki nhap
+0.208	0.698	0.119	nguoi khbc.
+0.268	0.655	0.253	（6） Cung tai bach tu Hoa Ki：
+0.268	0.633	0.520	Tu hda, chi ve bin than lam tifu hao, tien vio tay liten tieu
+0.212	0.610	0.576	xai het, khong gitr duge tien. Con cung tai bgch tur hoa se bln nguc
+0.212	0.588	0.576	diin cung phic dic, cung phic dirc la cung vi tieu xhi tien chol
+0.212	0.567	0.572	cuyen huong thu. lom tang dse tinh ten vho tay Iitm tieu xhi het.
+0.212	0.543	0.576	Truing hop cung tai boch tur hoa noi 0 day lh bno gbm tur Hba Loc，
+0.212	0.522	0.572	tur Hoa Quyitn, tur Hoa Khoa, tur H6a Ki mbu ngubi cung tai bach tu
+0.208	0.500	0.580	hoa khd git tien, ngoal trir hifiu blat menh I, mei co thei thoat khdi
+0.212	0.478	0.145	ving nga hinh.
+0.275	0.432	0.398	（7） Cung quan loc phi H6a Ki nhip cung menh
+0.275	0.412	0.506	Chi ve cong viee lam an khh c5 dinh, Jam vifc binh on, di c
+0.208	0.390	0.580	titn mieng vin than khong co titn, khong muon cho ai muon tien.
+0.219	0.365	0.558	Phim hai cung tai, quan mi phi Hba Ki nhap cung menh thi vit
+0.223	0.345	0.283	om kha binh 6n, nhumng keo kiet）.
+0.279	0.297	0.413	8） Cung quan Ioc phi H6a Ki nhap cung tai bach，
+0.275	0.277	0.502	Chi ve mang sur nghitp din cung tai bach, chi ve tsi daunu
+0.212	0.255	0.580	du kitim duoe tien cang khong muon cim vt, ma mudn mang di tai
+0.491	0.122	0.301	TRING CHAU TU V DAUISO -TE HOA PHAI

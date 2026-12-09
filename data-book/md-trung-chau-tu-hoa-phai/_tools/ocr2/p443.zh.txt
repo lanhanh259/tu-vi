@@ -1,0 +1,34 @@
+0.308	0.918	0.236	4.I1.HINH PHG COA THIEN TUONG
+0.346	0.874	0.241	4.1）.1. Y tugng co bia cia Thitn Tuing
+0.349	0.830	0.064	Gio thiew：
+0.349	0.806	0.346	Thien Tuong cai quan tube Ic, hoa khi Lam "in'， la chi quan
+0.305	0.786	0.390	Iic, difn mpo din hju, hitn Lanh. Dia vi cia Thifn Tuong gibing nhur
+0.308	0.764	0.390	we tuong- quy hier, tai kiem van vo, nhung co thien huong van thao：
+0.305	0.744	0.392	ditn mgo tulin t, doan trang, c6 uy nghil, chi trong dang ve be
+0.305	0.724	0.390	ngoil. Vi lh sao chi vf phic thitn, nin ngwbi nby mit thuong mim
+0.305	0.700	0.167	cuil, cich xir su dhy hoa khi.
+0.346	0.682	0.062	Tinh chie
+0.346	0.657	0.351	（1） Tam dia thitn luong. co ling trlc in, hien hoa, khing co
+0.308	0.635	0.346	chiip, khang khdt: thich duroc khen ngoi, tin tung, khing dinh，
+0.349	0.613	0.346	（2） Thien Tuong co bin chit thinh thuc nhumg truong hop
+0.308	0.591	0.390	co hung tinh ding cung se Lam gilm tinh chit nay, cin co the thanh
+0.305	0.569	0.164	nguoi ndi doi huyin thuyin.
+0.349	0.549	0.346	（3） Thiin Tudng o cung mfnh, chi vE co kh.iiu phic, rat thich
+0.305	0.527	0.390	Jn ngon mjc dep, chi trong be ngoil, thich in vit, con la ngubi sinh
+0.308	0.503	0.021	in
+0.349	0.483	0.062	Dicdiem，
+0.346	0.458	0.349	（1） Thien Tuong ia Gai quan pho t quan trong, nen phai tinh
+0.308	0.438	0.387	thong vin thao v5 luroc, vi vay ngvoi niy rat thong minh, co bifu
+0.305	0.416	0.085	hien kiet xuat.
+0.349	0.394	0.346	（2） Thien Tuing cing gilng nhu ving dit mong, nhd phu
+0.308	0.372	0.387	thudc vio ai do ma co thanh tunu ruac ni，. nhung no la thitn hay dc, thil
+0.308	0.348	0.215	phai xem noi nbo chi sir de phin bitt
+0.346	0.327	0.349	（3） Thien Tuing khing phai la logi sao mo rong cuong tho.
+0.308	0.306	0.387	cho nen thich hop lam vifc trong cing ti lon, co quan nha nube, co
+0.305	0.283	0.344	the tin dung ning luc ca nhin, con phit huy dupc si truong.
+0.346	0.261	0.349	（4） Thing thuong nguti co Thitn Tufng thi menh, tinh cam
+0.308	0.241	0.349	hon nhan di gip song gi6 tric trb, lai dibi dong doi cuon troi！
+0.346	0.219	0.349	（5） Thien Tuing ia nguot lgc quan tien thi, het long voi tradh
+0.308	0.199	0.387	nhiem cia minh, khoan dung, aimg cip, chlke chin, air di nha nhjn
+0.308	0.177	0.385	nhung ving vang, c6 long trakc ain, tinh cim de xung ding va cimding.
+0.669	0.123	0.021	43

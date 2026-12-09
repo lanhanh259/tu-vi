@@ -1,0 +1,38 @@
+0.216	0.918	0.576	chuyen; phin nhieu cha me khong phai la nguoi trong gioi kinh
+0.216	0.897	0.572	doanh buon ban, ma la nguoi di lam huing luong （bao gom nhan
+0.212	0.873	0.576	vien cong vu）， trir phi la Vi Khdc Hoa Khoa hoic co t6 hop sao dac
+0.212	0.850	0.576	biet khac dong cung. Vi Hoa Khoa o cung vi bieu hien cua cung phu
+0.212	0.830	0.576	mau. nen phin nhitu la cha me sbng voi nhau yen binh hoa hop, co
+0.212	0.807	0.301	tac dung giao duc d6i voi menh tgo.
+0.268	0.785	0.520	（8） Cung tir ni la cung chi ve tieu xai chi ra, thiy Hba Khoa
+0.212	0.762	0.572	Ia chu ve ding tien hop li，. co quan nifm thu chi can doi, cho ner
+0.216	0.742	0.572	duong sur khong dein noi sing thuong cudc sing xa hoa, ma co ke
+0.216	0.718	0.569	hoach chi xuat ro raing: c6 lic cing chi ve tinh hinh chi xuat cho vir
+0.216	0.698	0.569	de nao do mot cach Iau dai, dse biet la chi xust cho bio hitim hay
+0.216	0.673	0.145	mua nha tra gop.
+0.271	0.652	0.517	（2） Do H6a Khoa d cung.tir nd, vi vay sau khi sinh con moi
+0.216	0.632	0.572	khoi dong co chE cia Hoa Khon, moi bft dhu co thc dung "che chor.
+0.216	0.605	0.572	Cho nen co the xemn con cai Ih quy nhin cia menh tqo, Lic con cai
+0.212	0.585	0.576	con be, H6a Khon d day co the dung Sn dinh gia dinh, tro Iuc cho
+0.212	0.562	0.576	vifc duy tri hon nhin cia menh too vi nguei phdi ngau; sau khi con
+0.212	0.542	0.580	cal truong thhnh, Hoa Khon & day co tdc dung ngam tro Iue cho
+0.212	0.518	0.093	menh tao.
+0.268	0.495	0.520	（10） Cung tir nt con Ia cung chi vi hubng lec, lh cung chi vit
+0.216	0.472	0.572	tinh hinh huing thu sinh hoat tinh duc; Hoa Khoa d cung tt nG, Ia
+0.216	0.450	0.572	c ham y lang man, ve tinh thitn menh too durgc hubng thy day ai
+0.212	0.427	0.576	niem hoan lac, ttrc vg chong co sinh hogt tinh duc hoa hop vien min，
+0.216	0.405	0.572	tinh cam gita hai ngubi cang c6 the duy tri ISu dai. Nhung cung tir
+0.212	0.385	0.576	nir thiy Hoa Khoa, ngoai trie ham nghia chi trong sinh hoat tinh
+0.216	0.360	0.576	duc, con ngim bao y mit di sur binh Ifng thuing co, vi viy clng titm
+0.216	0.338	0.212	phucy tuong ngoal tinh.
+0.271	0.317	0.517	（11） H6a Khoa co ham y Lau dai, tor ti, cham, ting curing do
+0.216	0.293	0.576	hanh dong: vi vay Hoa Khoa d cung tir ni, nfu xay ra chuyen ngogi
+0.216	0.272	0.572	tinh, thuong thuring la keo dai. Hon nira, do stc anh hurbng cia H6a
+0.216	0.250	0.576	Khoa co the thim vio tan tam hon, cho nen neu co nguoi khic d ben
+0.216	0.227	0.576	ngoai thi khong phai vi tinh duc, ma chi vi hop nhau ve tinh thian，
+0.216	0.205	0.558	cho nin mot khi xay ra ngoai tinh thi kho ma dit doan giia chimg.
+0.271	0.183	0.520	（12） H6a Khoa von chi ve li tri, li tinh, va tuan thi quy ci，
+0.216	0.158	0.576	nhung mot khi xay ra ngopi tinh, thi tinh cam se lira get li tri, trong
+0.216	0.138	0.576	tinh huong nay, Iuic li tri bi pha hoai, cing la lic H6a Khoa mit di
+0.216	0.095	0.156	KHAM THIEN BI NGHE
+0.747	0.085	0.037	189

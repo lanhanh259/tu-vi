@@ -1,0 +1,36 @@
+0.209	0.934	0.639	Thién Khốc là dương kim, chủ vê bệnh bệnh lao, ho dai dẵng.
+0.209	0.914	0.581	Thiên Hư là âm thổ, chủ về bệnh hư tôn, phụ nữ âm hư.
+0.209	0.891	0.643	Hồng Loan là âm thủy, chủ về bệnh thận hàn, thận hư, bệnh
+0.133	0.868	0.167	kín của phụ nữ.
+0.209	0.847	0.591	Thiên Hi là dương thủy, chủ về bệnh thận, bệnh tử cung.
+0.207	0.824	0.645	Tam Thai là dương thô, chủ về bệnh rối loạn tiêu hoa, mụn
+0.133	0.800	0.094	trứng cá.
+0.209	0.780	0.643	Bát Tọa là âm thổ, chủ về vi dinh dưỡng quá dư dẫn đến các
+0.133	0.757	0.280	bệnh béo phi, mỡ máu cao.
+0.207	0.735	0.587	Long Trì là dương thủy, chủ về bệnh ở tai, tai điếc, tai ù.
+0.209	0.712	0.643	Phượng Các là dương thô, chủ vê bệnh tàn nhang, bệnh béo
+0.133	0.690	0.045	phi.
+0.205	0.669	0.435	Thiên Tài là âm mộc, chủ về bệnh nội tiết.
+0.207	0.646	0.571	Thiên Thọ là dương thổ, chủ về bệnh cơ quan tiêu hóa.
+0.209	0.624	0.645	Thiên Quan là dương thổ, bệnh ngoài da, bệnh thấp khi, rối
+0.131	0.602	0.144	loạn tiêu hoa.
+0.207	0.578	0.450	Thiên Phúc là dương thổ, chủ về bệnh tì vị.
+0.209	0.557	0.645	Ân Quang là dương hoa, chủ về bệnh kinh dương minh, hư
+0.133	0.536	0.047	hòa.
+0.207	0.512	0.626	Thiên Quý là dương thổ, chủ về bệnh tì vị, rối loạn tiêu hóa.
+0.209	0.490	0.413	Đài Phụ là dương thổ, chủ về bệnh tì vị
+0.207	0.467	0.561	Phong Cáo là âm thổ, chủ về bệnh về đường ăn uống.
+0.209	0.445	0.581	Cô Thần là dương hỏa, chủ về bệnh nhiệt, huyết áp cao.
+0.209	0.423	0.417	Quà Tú là âm hòa, chủ về chứng phong.
+0.211	0.378	0.643	Dùng Đâu Số đề luận đoán bệnh tật, tai ách, không thể chi
+0.133	0.356	0.721	dùng cung tật ách của nguyên cục, mà phải tiến hành xem xét cung
+0.131	0.334	0.723	tật ách của từng đại hạn mới có thể suy ra để luận đoán các bệnh tật
+0.133	0.311	0.719	chủ yêu trong cuộc đời của mệnh tạo. Có lúc còn phải xem xét cung
+0.133	0.289	0.719	tật ách của lưu niên, mới có thể đoán được sự phát triển của bệnh
+0.136	0.267	0.719	tình. Đây là kĩ thuật quan trọng dùng để luận đoán tật bệnh, bạn đọc
+0.135	0.247	0.108	cần chú ý.
+0.209	0.208	0.101	(1) Từ Vi
+0.211	0.182	0.643	Từ Vi thủ cung tật ách, thông thường đều chủ về bệnh ti vị,
+0.138	0.160	0.717	thường bị tình trạng tiêu chảy, ói mửa, đau bụng, khí trướng. Bệnh tì
+0.138	0.112	0.039	304
+0.472	0.114	0.382	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHẢI

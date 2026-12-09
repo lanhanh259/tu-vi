@@ -1,0 +1,35 @@
+0.271	0.920	0.517	Tir Vi Dau So doin menh thoat nhin co ve phirc tap, thuc
+0.208	0.897	0.580	ra trong diem cua no chi la tinh toan tinh hinh tir hoa di qua cac
+0.212	0.877	0.375	cung, noi cac sao xay ra bitn h6a ma thail
+0.271	0.853	0.517	Nhu da thuat, Hoa Loc la suoi nguon cua duc vong, la
+0.212	0.833	0.576	dong luc cua sinh menh; H6a Quytn la nang Iuc thue hien, la
+0.212	0.810	0.576	bieu hien phuong cach dat thanh muc tieu; Hoa Khoa la dya
+0.212	0.787	0.576	vao tinh chat cua sao hanh hoa de logi tri chuong ngai, de bu
+0.212	0.767	0.580	dap sau khi trang hoang. mi hoa; Hoa Ki la dua vao tinh chat
+0.212	0.743	0.580	cia sao hanh hba via cung no toa thu de luan giai tinh hinh cat
+0.212	0.720	0.576	hung thanh bai va danh gia tinh trang cat hung hoa phic sau
+0.212	0.698	0.580	khi Hoa Loc dong tam khoi niem. Neu mang ching lien tuong
+0.212	0.677	0.561	rong ra, do la nhimng hien tugng xay ra cuoc s6ng thuong nhat，
+0.271	0.653	0.517	Lay menh bin cua ong A Jam vi du de giup ban doc hieu
+0.216	0.632	0.576	ro hon ve tac dong cia tir hoa （xin tam thoi gac sang mot ben
+0.216	0.610	0.569	nhirng quan nifm trudc day ve Tir Vi Dlu So mi cac ban di hod
+0.219	0.588	0.569	1ugct） Ong A sinh nim Quy, cung menh o Sinu, c6 Thai Duong
+0.212	0.565	0.580	vh Thai Am Hoa Khoa truing hop: cung ti no c6 Pha Quan
+0.212	0.543	0.580	Hoa Loc toa tha d cung Tuft: cung phie dire co Thien Co, Cu
+0.212	0.522	0.576	Mon Hoa Quyin toa thi o cung Mlo: cung phu mlu c Tham
+0.212	0.498	0.257	Lang Hoa Ki. （Xem hinh 44）
+0.743	0.455	0.037	THAT
+0.647	0.385	0.063	TATESCH
+0.647	0.372	0.078	woaweh oite
+0.216	0.317	0.071	NICDC
+0.316	0.318	0.037	MAD
+0.736	0.318	0.045	TUAT
+0.643	0.308	0.086	理23医
+0.465	0.248	0.100	WUNUAHDH
+0.755	0.248	0.030	1O1
+0.643	0.235	0.071	Thite INns
+0.502	0.225	0.056	Thieto
+0.480	0.180	0.045	H.44|
+0.275	0.133	0.513	Can Iuu y, trong menh ban cua ong A, Hoa Loc o "tha
+0.212	0.102	0.152	KHAN THIIEN BI NGHI
+0.747	0.093	0.033	695

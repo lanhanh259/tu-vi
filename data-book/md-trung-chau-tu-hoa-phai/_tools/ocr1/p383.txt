@@ -1,0 +1,28 @@
+0.275	0.920	0.390	Cung tật ách phi Hóa Lộc nhập cung phu thê:
+0.271	0.897	0.520	Sẽ rất yêu thương người phối ngẫu, tình cảm vợ chồng tốt
+0.212	0.875	0.145	đẹp, hạnh phúc.
+0.260	0.853	0.502	Sau kết hôn dễ phát phì, sự nghiệp làm ăn kiếm được tiền.
+0.271	0.808	0.375	Cung tật ách phi Hóa Lộc nhập cung tử nữ:
+0.271	0.720	0.323	Ra ngoài giao tế thủ tạc nhiều, vui vẻ.
+0.271	0.675	0.394	Cung tật ách phi Hóa Lộc nhập cung tài bạch:
+0.271	0.653	0.520	Có thể nhờ được trưởng bối, cấp trên trợ lực mà kiếm tiên
+0.216	0.618	0.517	nhẹ nhảng tài tùng co thể để kiếm tiên, vẽ vì tiên mà bán thâm.
+0.279	0.588	0.506	Dựa vào bán thân để kiếm tiên, nam mệnh có thể kiếm tiên
+0.216	0.553	0.569	cun phu hà, cờn hừ ngpn cế tết po ngh trê ch g h hm co thi
+0.219	0.522	0.160	giúp vốn mệnh tạo.
+0.268	0.498	0.249	Mệnh tạo thích hưởng thụ.
+0.271	0.450	0.227	Cung tật ách tự Hóa Lộc:
+0.271	0.430	0.517	Tính khi tốt, tu dưỡng tốt, có độ lượng, không hay so đo tính
+0.212	0.407	0.238	toán, lạc quan, dễ phát phi.
+0.271	0.385	0.513	Cơ thế suy nhược, thể chất hư nhược, hệ tiêu hóa không được
+0.216	0.363	0.405	tốt, ăn uống thiếu tiết chế, cơ thế dễ bị bệnh đau.
+0.268	0.342	0.520	Quan hệ tốt đẹp với cấp trên, trưởng bối; có bề ngoài tốt đẹp.
+0.212	0.318	0.580	nhưng bên trong thiếu khi chất, không bền. (Xin xem thêm mục liên
+0.212	0.295	0.197	quan trong chương 6)
+0.275	0.252	0.394	Cung tật ách phí Hóa Lộc nhập cung thiên di:
+0.275	0.230	0.513	Ra ngoài thuận lợi, rất có duyên với người chung quanh.
+0.212	0.208	0.305	thích viễn du vui chơi cùng bạn bè.
+0.271	0.185	0.268	Tình cảm vợ chồng hạnh phúc.
+0.275	0.165	0.416	Sự nghiệp hay công việc đều phát triển thuận lợi.
+0.216	0.115	0.033	384
+0.491	0.118	0.301	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỨ HÓA PHÁI

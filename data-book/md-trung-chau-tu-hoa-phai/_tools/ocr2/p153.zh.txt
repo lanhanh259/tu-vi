@@ -1,0 +1,25 @@
+0.308	0.919	0.385	Loc o cung menh, la xemn trgng bin thin, chi trong su cim thu cua
+0.308	0.897	0.385	bin thin, se khong Lam tin hai bin than Thai Am o cung Ti anh
+0.310	0.877	0.382	sang hoi yeu, Hoa Loe lam tang them tinh ua thich phi hoa gia tpo.
+0.310	0.854	0.382	Vi lh Thai Am toa menh, cho nin ngubi phu nit nay co ngi quan ti
+0.310	0.833	0.382	le, cih chi doan trang: cn o6 Di La ding cung h khithn cho sbc dep
+0.310	0.811	0.382	cia ba ding Ia lam ding ling nguoi, khong kE Nic cin tre ma thim
+0.308	0.786	0.385	chi hitn glo bo van ering aat quy th ni. Ci thit Thai, Am la tr HGg
+0.308	0.769	0.385	Lic thi ngubi phu nir niy ds duroe troi ban cho di "difu kitn" de
+0.308	0.746	0.385	hudng thu loc thd cufe sing, kat qus tuy mang tifn ra tifu xhi het.
+0.308	0.724	0.382	nhung trong quan niem cia mfnh tyo se khong den not than 1
+0.310	0.704	0.379	*khong ding". Cin Thal Am Hba Le ghp t H6a Ki lh trong lus
+0.308	0.682	0.385	thuc hitn hinh vi "loi ki"， menh tao khdeg cach nbo cim thu duoc
+0.308	0.658	0.385	nifm hanh phdc hay nifm vui thoa min, sau khi chuyen qua rdi thi
+0.308	0.635	0.385	thuing cam thiy do nho. Ca hai truong hop, doi voi phin Ion hanh
+0.310	0.616	0.372	vi "loi ki" dfu bifu hitn o phuong difn hu vinh va phi hoa gis tao.
+0.610	0.505	0.036	AKL0C
+0.664	0.436	0.023	TUAT
+0.590	0.369	0.041	mntxe
+0.487	0.301	0.028	H.10
+0.349	0.254	0.344	Lic phan tich minh bin, ban khing the mnang tinh chilt cia
+0.308	0.234	0.385	Thai Am H6a Lic va tinh chit cis Da La ding cung tich bift ra hoin
+0.308	0.214	0.385	toin. O day tinh hoin mi cia Thai Am bi Di La phs hogi lam cho co
+0.308	0.190	0.385	ti vEt, khuyet ditm: lgi cin khitn cho ding ve vi dung mao cin
+0.308	0.168	0.385	menh tao trong dong long nguii. NEu Thail Am Hda Loc toa menh a
+0.308	0.148	0.385	cung T7i Ipi tuy Hoa Lic, thi ding ve va dung mpo se khong dilm i

@@ -1,0 +1,10 @@
+0.216	0.920	0.375	cua bin than menh tao, c6 gidip ich minh tao.
+0.264	0.898	0.524	Hoa Quyin ［nam sinh］ toa cung menh, c6 Ioi doi voi ban
+0.212	0.877	0.056	than.
+0.271	0.855	0.520	Hoa Khoa ［nam sinhj toa cung phic dire chieu cung tai bach，
+0.212	0.832	0.112	cing rat tot.
+0.268	0.810	0.524	Tom lai, Loc, Quyen, Khoa deu toa hoic chieu cung tam hop.
+0.212	0.788	0.580	nen co the nho Loe, Quyin, Khoa ma duoc ich Ioi; nhug do can nim
+0.227	0.765	0.550	inh o cung thien di, cho nin neu & Lai que nha thi khong co pha
+0.227	0.745	0.546	itin. phai li hnurong xa xir, moi duroe Loc, Quyin, Khoa ［nam sinl
+0.212	0.720	0.309	tro luc ma phat tai va co danh vong.

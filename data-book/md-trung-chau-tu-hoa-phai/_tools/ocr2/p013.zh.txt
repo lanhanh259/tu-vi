@@ -1,0 +1,31 @@
+0.308	0.919	0.387	chinh cia no la "sir no phu ditn". Trong Tir Vi Diu St, Tam Hop phai
+0.308	0.899	0.387	die biet chi trong cich cuc cic sao cia tam phuong ni chinh vi tinh
+0.308	0.875	0.387	do mitu vuong loi harn, con Ti Hbo phdi thi cha trong phi tinh to hoa：
+0.308	0.854	0.387	xic dinh tir chinh cia cung ndo d6 la thE, con tam hop cia cung nao
+0.308	0.833	0.387	do lh dung. Cho nen bit kE thubx luru phai nbo, phim thio lugn vE cat
+0.308	0.811	0.387	hung thanh boi cia cic cung deu cin phbi tham chitu tam phuong tir
+0.308	0.791	0.036	chinh.
+0.328	0.742	0.369	1.1.2. Tinh tuyjt dbi vi tinh tuong dli cia cung vivi cung chis
+0.331	0.692	0.364	Cung chirc vh cung vi dfu co ham nghin mang tinh taytt dai vi
+0.308	0.670	0.195	tinh tuong doi cie ching nhu sac
+0.328	0.626	0.367	（1） Him nghia c6 tinh tuyft dsi vi tinh tuong ddi cia cung chic
+0.328	0.599	0.367	Lic biy dinh 12 cung cia minh ban, lh tien thien menh bin. con
+0.308	0.576	0.387	8oi la tinh ban: neu lay cung menh lh "）'. md cung menh ton lac o
+0.308	0.556	0.387	cung, Din，.thi d5i voi titn thiln mfnh bin, cung menh lh "1"chinh la
+0.308	0.534	0.354	"1'. Cung minh chinh I cung mnfnh, o dly lh -tinh tuyet doi"，
+0.328	0.507	0.367	Nhung theo thbi gian Iuu chuyiin: ci 10 nidm chuyfin hodn nhip
+0.308	0.487	0.387	vio mot cung vi. Nhu im mam duong ni, dai vin di nghich, thi dai vin
+0.308	0.463	0.387	thir hai nhip vio cung huaynh de, Nic nly cung huynh de cia nguyin
+0.308	0.439	0.387	cucbitin thinh cung minh cio dai vin nily. Con curg minh cia nguyin
+0.308	0.419	0.387	cuc bitin thinh cung phu miu cis dai vin niy. Cing mGt lE, lunu nien
+0.308	0.396	0.387	bin moi nim cing hodn chuyin nhur viy. Dly lh cung cinuyin hodn
+0.308	0.375	0.387	theo hpn vin, cing li theo thir gian lunu chuyfn wiy. ls tinh tuong dai.
+0.308	0.354	0.387	Tic cung minh co the bien thinh 1l cung cin lai, va chc cung con lgi
+0.308	0.333	0.205	cing ci the bitn thinh 11 cung khic.
+0.331	0.306	0.364	Mot logi tinh tuong doi khic la y chitu theo chi de dang xem
+0.308	0.286	0.387	xet, liy cung vi chi ve vifs dang n6i t6i lh s5"1"， chc cung con lai
+0.308	0.266	0.387	theo no ma thay dbi. Nhu hoi vE nhin duyin la 6 cung phu the cial
+0.308	0.242	0.387	nguyen cuc: lay cung phu the cia nguyen lap thai cuc. ih s6"1"，thi
+0.308	0.222	0.387	cung phiic dirc cua nguyin cuc blEn thinh "9"； tinc cung phiic dic
+0.308	0.200	0.387	cis nguyin cuc bitin thanh cung vi quan lfc cia cung phu the, tirs
+0.308	0.180	0.385	cung phic dine la cung vi -khi s5 cia cung pbu the （nguyin cuc）

@@ -1,0 +1,47 @@
+0.220	0.937	0.173	鱿沙剪象府为亞.
+0.220	0.916	0.170	得地乘鯛福自薪，
+0.220	0.895	0.170	輔粥忠臣身报图.
+0.220	0.875	0.171	腰金衣紫拜童瞳.
+0.217	0.853	0.107	Phien am：
+0.218	0.829	0.300	Kien tn qudn turmg phi oi than，
+0.218	0.809	0.277	Ec dha lai triei phiic tr tin，
+0.218	0.786	0.322	Phw Bat trung than thin bo qutk，
+0.218	0.765	0.263	Yeu kim y tie bai trong dong
+0.216	0.743	0.123	Dich nghia：
+0.216	0.721	0.320	Kien L.a tuong vua Phi la thain，
+0.216	0.699	0.318	Dac dia dfn chau phic ty sinh，
+0.216	0.678	0.351	Phu Bat trung than than bao qutkc，
+0.216	0.655	0.324	Dai vang do ta ngudi bai trong
+0.216	0.616	0.628	Cach cuc ndy, thurc ra la phat urifh tir "Cuc hurdmg Li minh
+0.140	0.594	0.706	cach"， bdri vi lic Tir Vid cung Ngo. "Liem Trinh, Thien Phi" at se d
+0.140	0.573	0.706	cung Tuht. Ngubl dinh ra cach ouc ndy co y lay Ti Vi la de' cung.
+0.142	0.550	0.704	Thien Phi d cung Tuat gidng nhur mot vi dai than, dimg chau （trieu
+0.141	0.530	0.138	cing） de tpa.
+0.216	0.507	0.628	Cho nen trong ca quyet moi cd thuyat "Kitn La turong vua
+0.142	0.486	0.513	Phu ba thhin"： "Phy BAt trung th ain than bao qute
+0.146	0.444	0.070	TAT ACH
+0.290	0.444	0.018	™I
+0.320	0.445	0.076	TAI BACH
+0.450	0.446	0.099	NOOTUNO
+0.630	0.445	0.035	MUI
+0.671	0.446	0.072	PHU TH®
+0.797	0.445	0.043	THAN
+0.146	0.433	0.090	Taita Oe bsuk
+0.320	0.434	0.072	Tewah
+0.674	0.432	0.092	Pls Qeta hdm
+0.148	0.380	0.070	THICNDI
+0.271	0.379	0.037	THIN
+0.322	0.377	0.164	Navbi sinh nhm Gilp
+0.673	0.379	0.082	HUYMH DR
+0.805	0.379	0.037	DAU
+0.148	0.314	0.076	GLAD MON'
+0.275	0.315	0.041	MAo
+0.674	0.314	0.051	MENB
+0.148	0.248	0.082	W NGHIP
+0.277	0.249	0.039	DAN
+0.333	0.249	0.078	NBN TIUC
+0.454	0.250	0.131	suv mic wirc
+0.805	0.249	0.033	HO
+0.501	0.238	0.107	Thee Laeg wmm
+0.456	0.180	0.076	H.104
+0.474	0.139	0.370	TRUING CHAU TU VI BAU BO-TAM HP PILAI

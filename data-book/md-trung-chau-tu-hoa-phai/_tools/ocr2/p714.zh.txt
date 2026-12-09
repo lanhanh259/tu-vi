@@ -1,0 +1,35 @@
+0.349	0.919	0.154	Cung thien di c6 Vi Khic
+0.349	0.897	0.346	"Mot nira kia" 1a ngubi ngoan cf, rat chi quan, ma cing rat
+0.308	0.875	0.387	thuc dung lai khaic kh6, chiu duoc vat va. Ho rait truc tinh, khong
+0.305	0.854	0.390	hitu miy vE nir tinh, khong blt Ling man, nhung ban dimg cho rang
+0.308	0.832	0.385	ho khong biet quan tim chim sic ngubi ban doi cia minh. Thuc ra，
+0.308	0.810	0.385	trong tim hon ho cing co cho yeu mem, chin thanh va tin tuy. chi la
+0.305	0.788	0.390	yeu trong long ma kh6 noi ra. Trong su nghitp, ning luc xung kich
+0.308	0.769	0.387	cia khong thua :fmn ai, nhung Nie bifu hitn tinh cim thi lai nhit
+0.308	0.746	0.387	nihst. Thuc ra ho cling rat tinh sE, nhung khing biet phai bifu dot
+0.305	0.724	0.387	nhur the nio ma thol. Khong phli ho khing biet ghen, nhung luon
+0.305	0.702	0.387	bifu hifn gidng nhu biel sou moi nguoi, khikin ngubi ta hifu Lim hol
+0.308	0.678	0.385	din don. Trong thuc tE, ho rit manh me, khong bao gio chiu noi dau
+0.308	0.658	0.385	hang hay chiu thua al nfu mdnh tpo hifu duoe tim y cia ho, tin
+0.308	0.638	0.218	chic ho se dsi xir tot voh menh tao hon.
+0.349	0.594	0.177	Cung thien di co Thitn Tubng
+0.349	0.571	0.344	“Mbt niza kio' Dh ngubi rat nhilft thm, nhung hoi xu phu
+0.308	0.551	0.385	quyin the, Iod lfc, rat chi y hinh tuyng b ngolil cia bain thin, cir chi
+0.308	0.529	0.385	tao nh&， rat xem trong chuyen an ngon, gibi giso te, thich ket giao
+0.308	0.507	0.387	ban be co dja vi xa hoi hole c6 hinh tuyng t5t dep co the ning cao gis
+0.308	0.485	0.385	mri cia ho. Ho gioi hieu y nguid khkc, tinh cach nhu hoa, phiin rhieu
+0.308	0.463	0.385	deu co difn moo khong i. co duyin voi nguit khdc gidi Nhung, vi
+0.308	0.441	0.385	ho c6 tinh ch ne, khong thich xic pham hay Jam phifn long nguot
+0.308	0.419	0.385	khks, nen lic gip chuyin thuing khing quyet dofn, hay do du：
+0.305	0.396	0.387	ngoii ra, binh thurimg thiy ho in hoa nho nha, nhung mot khi gip
+0.308	0.375	0.372	chuyfn xung dot Jpi ich nghifm trong hp c6 the tno mjt rst nhanhl
+0.349	0.330	0.167	Cung thien di co Liem Tnink：
+0.346	0.310	0.346	Nguoi ban doi cia minh tgo c6 tinh cim phong phi, tinh hay
+0.308	0.288	0.385	thay doi, gioi quan he giao tE, nhumg lgi de co cach suy nghi khong
+0.308	0.268	0.385	thoing ura tr trol minh vio nhing sy vife khong gili quyet duoc.
+0.308	0.244	0.385	Phiin nhieu ho la nguor giol giang, sing suot, rit bitt cach khai thsc
+0.308	0.222	0.385	so ho. Binih thuring rat co dsu o khoi hil, giol choc curi thien ha，
+0.305	0.200	0.387	nhung benh da nghi rit nine ning iurc quan sht khs nhay ben, co lic
+0.308	0.180	0.385	cing siing rat khep kin. Ho thich cai moi la, lu6n di dsu trao hnu, cho
+0.305	0.160	0.387	nen minh tao phat biet cach lim the nio dE thu hit su chi gcia ho.
+0.492	0.120	0.200	TRLNG CHAU TU NI DAU SO-TO HOK PHAI

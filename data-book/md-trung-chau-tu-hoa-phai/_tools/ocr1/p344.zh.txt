@@ -1,0 +1,22 @@
+0.275	0.920	0.416	Cung huynh de phi Hoa Khoa nhap cungtit ach：
+0.271	0.898	0.513	Da s6 anh chi em deu khoe manh, it benh dau, gip nan se co
+0.212	0.877	0.572	c quy nhin giip do; ban than menh tao tuy khong thiy cuong trang
+0.212	0.853	0.572	nhung cing it benh dau, co the phing hung hba cat, di co nan tai
+0.212	0.832	0.576	benh tat, cing de chira khoi, lic binh thuongcing biet trong nom stirc
+0.216	0.810	0.052	khoe.
+0.283	0.765	0.420	Cung huynh de phi H6a Khoa nhip cung thien di：
+0.279	0.743	0.506	Anh chi em ra ngoai phin nhieu deu duroe qug nhan xem
+0.216	0.720	0.572	trong, cang rit quan tam va c6 the tro gitip menh tqo; ngubi phai
+0.219	0.698	0.565	ngaiu cia menh tgo quan li tai chinh co ke hoach, khong c6i theo duoil
+0.219	0.677	0.498	chuyin gi, cling khong Iing phi, cupe sdng gie dinh hoa hop.
+0.219	0.567	0.569	be quan tam Ln mhau; trong sur nghitp vi cong vifc, menh tgo co
+0.219	0.545	0.554	bitu hien kha tot, co nhitu tro luc, cude sding gia dinh caing binh an.
+0.286	0.498	0.424	cung huynh de phi H6a Khoa nhip cung quen I0c
+0.286	0.477	0.494	snh chl em phin nhieu. deu c sur nghitp binh on, duon
+0.219	0.452	0.569	nhieu qug nhan gidp do, thich hop lam vifc trong Iink vuc vin gido
+0.223	0.432	0.558	va lam cong chic; menh tao gibi dau tur kifiu co nguy co thip nhit
+0.223	0.410	0.558	anh cm va ban be c6 tro luc cho menh tgo trong su nghiep va cong
+0.216	0.388	0.513	vife; wvifc lam thuin Ioi. nhgm chic trong cong ti khs on dinh.
+0.216	0.250	0.572	dum hop li, str dung tfen co kE hoach, cubc sting gia dinh binh yin
+0.212	0.228	0.238	thuin loi, khong ling phi.
+0.216	0.098	0.160	KHAN THIEN Bi NGHI

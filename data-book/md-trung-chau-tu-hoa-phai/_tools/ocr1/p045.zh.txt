@@ -1,0 +1,24 @@
+0.219	0.918	0.387	cuc, can cung can menh la Canh Tuat, Tan Hoi.
+0.219	0.767	0.090	ciaminh.
+0.271	0.743	0.383	- Kha chuong hur vinkh, nhumg rat thuc dung.
+0.275	0.702	0.361	2.2.2. Cung mfnh cia ngwoi th6 nga cyc
+0.282	0.657	0.171	1） Bich thuong th6：
+0.283	0.635	0.498	Th6 nga cuc d cung Ti vi cung Siru Ia Bich thugng th6 ngi
+0.219	0.612	0.349	cuc can cung mfnh Ia Canh Ti, Tin Stn.
+0.275	0.590	0.249	Ytuong cia Bich thuong tho
+0.275	0.570	0.509	• La nguoi c ranh gibil trong ngoli ro ring, hay che cho cho
+0.219	0.548	0.164	“ngubi cia minh”.
+0.271	0.523	0.520	-Khong thich boc 10 ban than am ttim hanh.ow,co the cfin
+0.223	0.503	0.561	than thi phan, khong tranh cong. khong mang J0i tam d6 thiea cho
+0.223	0.482	0.524	ngudl khvic, ngubi ngodi rat kh6 hitu duroe chch suy nghi cia ho.
+0.275	0.458	0.513	• Cin phal dua vho csil gi db mol co th& dimg vamng dua vio
+0.219	0.438	0.569	vat manh thi manh theo; neiu dua vho vit yttu tuy tan trung voi chirc
+0.216	0.415	0.301	vi caa minh nhung clng la tha yiul
+0.271	0.370	0.167	（2） Thinh diu th6：
+0.275	0.303	0.234	Yhong cia Thinh dau tha.
+0.279	0.283	0.502	• Li ngubi co tinh nguyin thc, ch tinh co dic, cao ngao, khong
+0.216	0.260	0.093	hop quin.
+0.216	0.175	0.569	hoic st la ngubi co doc va tyr danh gid cao ve minh mot cach ao
+0.216	0.152	0.063	tuong：
+0.216	0.102	0.022	46
+0.487	0.108	0.297	TRUING CHAU TI VI DAUSO-TE HOA PHAI

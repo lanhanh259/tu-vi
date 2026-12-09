@@ -1,0 +1,29 @@
+0.308	0.916	0.221	4.5. HINH PHG CUA THIEN DONG
+0.346	0.877	0.226	4.5.1. Y tveng co bin cia Thitn Ding
+0.349	0.833	0.067	Gioi thieu：
+0.349	0.811	0.346	Thien Ding Ia chi cung phikc dirc, vira chi ve phic vira chi
+0.346	0.747	0.346	Thien Bong tinh cach on hoa, khiemn tokn, le a0, tim dia thien
+0.305	0.726	0.387	huong, ti ii, ngay thing, tinh thong char nghia, phin nhifu ura thich
+0.305	0.704	0.387	vin nghe, co nhifu thi hitiu, cha trong sinh hoet tinh clm, thich cuoc
+0.308	0.684	0.385	sing thur thh nhin ha. thm tinh Sn dinh hon ngwoi binh thuing, sirc
+0.305	0.660	0.387	tuong tuong phong phd, thuing co ke hoach cno xa to tat, nhung
+0.305	0.640	0.223	hanh ding thuc tE cin phhi manh them
+0.346	0.620	0.064	Dic difme
+0.346	0.596	0.346	（1） De hoc da nlng, nhung ring ma khing chuyin tinh.
+0.308	0.574	0.385	thuing sif vi hoi thoa min moe chit thi khong chifu nghien ciu sau，
+0.305	0.551	0.387	phim chuyin gi cing co thai d6 lgc quan. NEu chc sao ding cung
+0.305	0.529	0.387	thitu hung tinh, sat tinh, thi hanh s se thuitu tich oyrc. Co khiu phic
+0.305	0.505	0.177	thuong co co hoi duoc in ngon
+0.346	0.483	0.346	（2） Thien Ding tuy Ia phdc tinh, nhung phic cia no khong
+0.308	0.463	0.385	phai lh phic phfn sinh ra di co, mi la phll tral qua vit va kh6 cuc
+0.305	0.441	0.387	sau moi dugc huing phude. Nhifu tring hop phai dtn vin nien
+0.308	0.419	0.385	mdi co co hpi hurbng phube khi, lic cin tre thuing xa que huong, t
+0.344	0.350	0.349	（1） Khu6n mnjt hinth vuing hoi trin, the hinh b6o tron, ma
+0.308	0.330	0.269	mat nhu tre con hodc da s6 la ngi quan thuanh ti.
+0.344	0.306	0.318	（2） B6 vi co the dai bieu lh tai ti （tuyen tuy） bing quang.
+0.346	0.285	0.072	Vitn djalf：
+0.349	0.264	0.323	Nha o gin song rach. giting, susi, him nud, hoje guan in.
+0.349	0.242	0.118	Kien lip quan niem
+0.346	0.219	0.344	Thitn Bing ia sao thir 4 cia Nam Diu, thufke durong thiy
+0.305	0.199	0.385	（Nham thiy）. la sao c6 hoa khi nhat trong tinih he Nam Dfu, day la
+0.305	0.177	0.385	chi vifs Thien Ding se khing bao gio lim chuyen chding doi hay

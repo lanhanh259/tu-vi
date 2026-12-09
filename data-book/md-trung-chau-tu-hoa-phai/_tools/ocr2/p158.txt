@@ -1,0 +1,37 @@
+0.308	0.919	0.387	cung phu thẻ, cho nên thuộc cung tam hợp của cung phu thẻ; một
+0.308	0.899	0.387	cung tam họp khác của cung phu thê là cung thiên di, cung thiên di
+0.308	0.877	0.387	là cung vị tải bạch của cung phu thê, cho nên kết cấu và tứ hóa tượng
+0.308	0.855	0.387	của cung phúc đức và cung thiên di là ưu hay liệt, đối với vấn để
+0.305	0.833	0.387	thành hay bại trong sinh hoạt tinh cảm vợ chông, cũng đóng một vai
+0.305	0.813	0.118	trò rất là quan trọng
+0.349	0.788	0.344	Cung từ chỉnh của cung phu thẻ trong mệnh bản là cung tật
+0.308	0.769	0.385	ách, cung quan lộc, cung phụ mẫu. Cung tam họp của cung phu thể
+0.308	0.746	0.387	là cung thiên di, cung phúc đúc; cung tật ách của nguyên cục là co
+0.305	0.726	0.390	thế của "ta", là cung vị giao tế đảo hoa của người phối ngẫu; cung
+0.305	0.704	0.387	quan lộc của nguyên cục là sự nghiệp của "ta", là mệnh ở bên ngoài
+0.305	0.682	0.387	của người phối ngầu; cung phụ mẫu của nguyên cục là vé bế ngoài
+0.305	0.660	0.387	của "Ta", là thể thí bạch của người phối nghu; cung thiên đi của
+0.305	0.636	0.387	nguyên cục là mệnh xuit ngoại của "ta", là tiên tải của người phối
+0.305	0.614	0.387	ngàu; cung phúc đức của nguyên cục là phúc khí của "ta", là sự
+0.305	0.591	0.387	nghiệp của người phối ngầu. Do đó cung tam phương và cung tứ
+0.308	0.569	0.385	chính của cung phu thẻ không những tương quan mặt thiết với chủ
+0.305	0.544	0.285	nhằn của mệnh bằn, mà còn cùng chung họa phúc.
+0.346	0.524	0.349	Vì vậy, cung phu thê phí Hóa Lộc hay Hóa Kị, nhập hay xung
+0.308	0.503	0.385	chiếu cung tam phương và tử chính của cung phu thê, hoặc cung tam
+0.305	0.480	0.387	phương và cung tứ chính của cung phu thê phí Hóa Lộc hay Hóa Ki
+0.305	0.456	0.387	nhập hoặc xung chiếu cung tam phương và cung tứ chính của cung
+0.305	0.436	0.387	mệnh, sẽ tạo thành cát hung họa phúc, ảnh hưởng rất lớn đến sự
+0.305	0.412	0.159	thành hay bại của mệnh tạo.
+0.346	0.389	0.346	Dùng các sao ở cung phu thể để xem cá tính của người phối
+0.305	0.370	0.221	ngẫu (không bao gôm tứ hóa), như sau:
+0.356	0.347	0.254	Từ Vi: người phối ngàu có giáo dục, có khí chấ
+0.356	0.327	0.326	Thiên Cơ: người phối ngàu nhiều ảo tường, thông min!
+0.305	0.305	0.077	nhiêu tâm co.
+0.346	0.279	0.346	- Thái Dương: người phối ngẫu không ưa bị người khác quản
+0.305	0.261	0.267	thúc, khá vất và (vì Thái Dương là sao dịch mã).
+0.346	0.237	0.346	- Vũ Khúc: người phối ngẫu rất ham làm ăn, tính toán tinh tế,
+0.305	0.217	0.249	khá sáng suốt, khá nặng tinh thân sự nghiệp.
+0.349	0.194	0.344	- Thiên Đông: người phối ngẫu lười biếng, thích hưởng thụ.
+0.308	0.175	0.085	đa tinh dễ cảm.
+0.346	0.153	0.346	- Liêm Trinh: người phối ngẫu hay ghen, làm việc dễ xung
+0.492	0.109	0.200	TRUNG CHÂU TẾ VỊ ĐẦU SỐ - TỪ HÓA PHẢI

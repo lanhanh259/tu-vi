@@ -1,0 +1,21 @@
+0.271	0.920	0.517	Di lam huong luong co kha nang bi giam bien che, hojc bi
+0.212	0.898	0.089	duoi viec.
+0.279	0.875	0.498	Sur nghitp si tuot d6c, de bi pha san, dong cira: di pham tiev
+0.223	0.855	0.502	han, thi phi ve van thugity to hop dong va thi phi kifn tung
+0.264	0.830	0.524	Vong vsn xoay chuytn Khong thusn Ioi, no day ngurl, kho
+0.216	0.810	0.294	tri, d& bi ngubi ta lam khd. gay luy.
+0.212	0.745	0.041	16t.
+0.279	0.722	0.502	Cha me co tinh bao thi, ua so do tinh todn, co thia ke sar
+0.219	0.702	0.164	nghiep cia t6 tien.|
+0.271	0.658	0.283	5.5.10. Cung din trgch phi hoa
+0.286	0.615	0.260	1） Cung dien trach phi Hoa Loc
+0.286	0.595	0.375	ung dien trach phi H6a Loc nhap cung ment
+0.216	0.483	0.141	hole di co con.
+0.212	0.372	0.197	ho quan tam chim lo.
+0.268	0.348	0.513	Co duyin vti ngusi chung quanh, sing hon hop vsi ban be.
+0.212	0.242	0.480	Iay danh nghia cia ngubi phoi ngau dE mua tau nha cira.
+0.268	0.220	0.524	Rit c duyen voi nguoi khac gioi, sau kit hon vin con giao
+0.216	0.198	0.227	du nhieu ban be khac gioi.
+0.275	0.153	0.398	Cung dien trach phi H6a Locnhap cung tir nir：
+0.216	0.108	0.156	KHAM THIEN Bi NGHI
+0.747	0.100	0.033	427

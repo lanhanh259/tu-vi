@@ -1,0 +1,37 @@
+0.275	0.920	0.249	（1） Cung phu the tu Hoa Loc：
+0.275	0.898	0.506	Duoi day la cac y turong co ban cia cung phu the ty H6a Loc：
+0.271	0.877	0.513	• Sau khi quan he va chiong xac lsp, hitn tuong do cung phu
+0.212	0.857	0.576	the tur hoa dan phat moi co y nghia umng nghiem, bat huan d6 la hor，
+0.212	0.833	0.576	nhan chinh thirc hay chi la quan he o chung nhu vo chong. Luc do
+0.216	0.812	0.569	dong thai tu hoa se co hieu img, ma tur hoa se lien quan den doi
+0.216	0.790	0.569	cung tic cung quan I6c. NEu cung phu the tur Hoa Loc, menh tao si
+0.212	0.768	0.576	c duge tro Iuc nho hon nhin, tuic la, nho ngubi phai ngiu ma su
+0.212	0.745	0.572	nghitp nhin dugc sur tro lurc, do co the la tien bac hinu hinh hay
+0.216	0.725	0.149	phic iim vo hinh
+0.268	0.702	0.520	• Duyen vdi nguoi khac gioi cua minh tao se bit dau co hifu
+0.216	0.680	0.569	img sau khi quan he ve chong xic lap. se xuat hien hign tuong dal
+0.216	0.658	0.572	tinh: o ben ngoai, theo cach nhin cia moi ngubi hai vg chong la met
+0.212	0.638	0.576	cap vo chiong hanh phic, thuc ra mie do chung thiy cia menh 1g0
+0.216	0.613	0.572	cin phai xem lai! Cho nen sau khi ket hon nen phong xdy ra tinh
+0.216	0.592	0.379	trong lam tinh va khong cich nho tur ching do.
+0.271	0.570	0.517	• DSi vol hon nhin, menh tgo ki vong ddi tuong se mang iei
+0.216	0.547	0.572	tai pha hodc trg gidp lam cho su nghip phat trien. Cho nen neu tu
+0.219	0.525	0.561	hon ［nam sinhj khong d cung phu the, ma cung phu the lal co tu Hor
+0.219	0.503	0.565	Loc （tst nhien phal co tur hda ［dai vSn］ khoi dong）. menh tao se ket
+0.212	0.480	0.576	hon muon; nhung trudc khi ket hon tinh yeu chi Ih tam thoi, khong
+0.212	0.458	0.576	cich nio duy tri lau dai, hojc goi li gip dio hon bit ngo. Vivay bat
+0.212	0.435	0.576	ke truce khi ket hon hay sau khi ket hon deu de gip song gio trac tro
+0.216	0.413	0.572	vie tinb cam, nhung c6 the deu la vi ban than da tinh mi chuGe ric
+0.212	0.392	0.041	rOi
+0.264	0.370	0.524	• Ngubi phoi ngiu tinh tinh hitn hoa, khong c6 chip, neu
+0.216	0.348	0.569	khong phai la tai nang hon ngubi, thi tuong mao cling xinh dep.
+0.212	0.327	0.576	tuain td; tie se co dieu kien kha t6t, nhung doi voi hon nhan, lai
+0.212	0.303	0.576	khong thity duroc su bio dim cia long chung thiy. Neu la sao c
+0.212	0.283	0.576	tinh "thu vao" khi manh, nhu Thien Luong hofe Va Khic, thi co the
+0.212	0.260	0.572	tur lo lieu hoijc chiu dung, Neu Ia tinh he khic se co phan imng manh，
+0.212	0.238	0.576	tinh huoing te nhat la: nguci thi vui choi, ngubi thi ban ron; hien
+0.212	0.215	0.576	nuong song gid tric tro va y loan tinh me co the xay ra d hai nguoi.
+0.216	0.193	0.572	Vi viy nguii cung phu the tur Hia Loc, cin phai luu g. co the vi thai
+0.216	0.172	0.572	do khong Sn dinh vi quan nifm thifu nguyen tsc khith cho cupc
+0.212	0.152	0.331	song hon nhin bi anh hu6ng khong tot！
+0.216	0.108	0.156	KHAM THIEN BI NGHI

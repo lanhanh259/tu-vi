@@ -1,0 +1,37 @@
+0.208	0.918	0.587	benh co nguyin nhin tam li, noi sau thim nhat trong tam hon. Mot
+0.208	0.893	0.587	s6 it benh tat trong truong hgp cung tat ach ty hoa, la phai ding
+0.208	0.870	0.587	cung tat ach de luan doan chimng thuc. Neu chi cin cur chc sao o cung
+0.208	0.848	0.587	tst ich thi rst kh6 luin doin ve binh tit, vi da so cac truong hop
+0.208	0.827	0.587	benh tst la xay ra d co the, nen phai phoi hop voi cung dien trach de
+0.208	0.803	0.216	thay ro hon ve binh tinh.
+0.268	0.782	0.528	Noi chung, Hoa Lic o cung tat ach Ia chi ve the gidi tinh caim
+0.208	0.758	0.587	vih sic tuing tugng cia menh to giong nhu him mo, khong khai
+0.208	0.737	0.584	thic thi khong cach nao biet dugc mire de trir lugng cua no; ho la
+0.208	0.715	0.587	miu ngubi co be ngoai lanh nhot, tram tinh, it noi nhug noi tim rait
+0.208	0.693	0.584	phong phd, caing rit de phit phi va hay bi benh: ho thuong lanh heil
+0.208	0.670	0.584	bang chi tam, sic cam nhan rit manh, nhung phan nhieu chi "vio
+0.208	0.648	0.587	ma khong ra"， khd trit ra nhimg cim xic day ap trong long, hien
+0.208	0.627	0.584	turong nhy cang co the lam cho menh tao c6 ditu kifn de phat phic，
+0.208	0.603	0.587	Theo li thuyEt, lic con tre co the song than di timg co mot sur kien
+0.208	0.580	0.491	tinh cim da doan, menh tao dugc di truyin tinh chat nay！
+0.271	0.558	0.524	Dudi day xin tom tit chc y tuong co bin cia truong hop Hoa
+0.212	0.537	0.327	Loc ［nim sinhl o cung tat ach nhu sau：
+0.268	0.515	0.528	（1） Cung tat ich la tong hoa ctia "ngi cung". vi nd la cho sau
+0.212	0.492	0.584	kin nhat trong s6 che “nga cung"， nen no co him nghia la "noi cat
+0.212	0.470	0.584	ginu"， trwing hop Hin Loc Inam sinhl o cung tit ach, co nghia 1a
+0.212	0.447	0.580	menh tgo mang mong tuong cua cuoc doi minh gifu kin tin dby
+0.212	0.425	0.584	king, cude song mst di muc tieu, bon ba bin ron ma khong biet minh
+0.212	0.400	0.130	dang tim cai gi
+0.271	0.380	0.520	（2） La cung vi chi ve cht gisiu, thuoc vit noi tam, cho nen co
+0.212	0.357	0.584	the giai thich dhy la dai bieu cho tiem thirc, vo thic, hay la nei sau/
+0.212	0.335	0.584	thim nhat trong tam hion. Lic Hoa Loc bi cht gifu d noi sau thim
+0.212	0.313	0.584	nhat trong tim hon, la chu ve tri tudng tuong phong phi. c6 rat
+0.212	0.292	0.584	nhieu g tuong. nhung caing co nghia la suy nghi nhieu nhumng it hinh
+0.212	0.267	0.056	dong.
+0.268	0.245	0.528	（3） Vi Hoa Lic bi cung lit ach cil gisiu, han che, luc tic dung
+0.212	0.225	0.584	cua no khong thoit ra duoc; con H6a Loc ［nam sinh］ c6 the xem la
+0.216	0.200	0.576	duc tinh. y yeu durong: thay deu bi hon che, vi vay se it co dong Iuc
+0.216	0.178	0.576	de ket hon, si ket hon muin, hoic khong biet chi goi la hon nhan se
+0.212	0.157	0.071	durgcgi
+0.271	0.135	0.520	（4） Vi H6a Loc i cung vi dai bieu cho cha tham siu mhat cua
+0.494	0.092	0.297	TRL NGi CHAI T DAE SO-TEHOA PHAD

@@ -1,0 +1,37 @@
+0.214	0.938	0.179	4*** F-11.
+0.209	0.916	0.175	#*+***E
+0.207	0.892	0.322	Cục định sinh nhật nghịch bố Từ.
+0.209	0.870	0.324	Tà đối Thiên Phu thuạn lưu hanh.
+0.211	0.846	0.321	Duy hữu Dân Thân đông nhất vị.
+0.207	0.826	0.251	Ki dư Siu Mão hỗ an sao.
+0.207	0.800	0.124	Dịch nghĩa:
+0.207	0.778	0.400	Cục định ngày sinh Tử Vi bày nghịch;
+0.207	0.757	0.343	Đối chéo Thiên Phủ thì đi thuận;
+0.207	0.733	0.347	Chi có Dần Thân cùng một cung;
+0.205	0.711	0.316	Còn lại Sửu Mão an đối nhau.
+0.454	0.673	0.043	NGO|
+0.815	0.674	0.051	THAN
+0.643	0.665	0.084	MUT Tư VI
+0.680	0.646	0.072	Thiên Phú
+0.269	0.621	0.039	THIN
+0.825	0.622	0.041	DAU
+0.267	0.572	0.041	MÃO
+0.817	0.572	0.047	TUẤT
+0.269	0.519	0.037	DÂN
+0.454	0.520	0.041	SUU
+0.832	0.520	0.035	HƠI
+0.125	0.506	0.043	Từ Vi
+0.123	0.493	0.072	Thiên Phú
+0.456	0.461	0.064	H.21
+0.201	0.421	0.664	Vị trí của hai sao Từ Vi và Thiên Phủ là bắt đầu từ cung Dần,
+0.123	0.395	0.741	chia ra hai hướng đối nhau, đến cung Thân thì tụ tập trong một
+0.123	0.373	0.743	cung. Ví dụ như Từ Vi ở cung Tí, thì Thiên Phú ở cung Thìn. Tử Vi ở
+0.125	0.350	0.538	cung Thìn, thì Thiên Phủ ở cung Tí. (Xem hình 21)
+0.201	0.305	0.343	1.8.10. An 12 chính diệu còn lại
+0.201	0.282	0.392	Khẩu quyết an 12 chính diệu còn lại:
+0.201	0.259	0.144	Nguyên văn:
+0.203	0.238	0.179	*mi*****.
+0.203	0.214	0.179	M-*Fes #*.
+0.203	0.191	0.177	*M=*51
+0.123	0.090	0.033	64
+0.468	0.094	0.398	TRUNG CHÂU TỬ VI ĐẦU SÔ - TAM HỢP PHÁI

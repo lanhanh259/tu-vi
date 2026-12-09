@@ -1,0 +1,31 @@
+0.216	0.918	0.119	hop voi nhau
+0.275	0.895	0.509	Co duyen voi nguoi chung quanh, xem trong tien bac, tu tur
+0.219	0.877	0.565	or Loi, sang suot tai can, co tha lam nghe lien quan den ki thuat da
+0.212	0.853	0.097	muu sinh.
+0.279	0.828	0.446	St mua bitl dong sar, co nhitu nha cira, co the cho thue
+0.279	0.808	0.502	Lic phin chia gia sin si co chuyin tranh gianh. （Xin xen
+0.216	0.785	0.305	them muc len quan trong chuong 6）
+0.275	0.742	0.457	Cung diien trach phi Hon Quyin nhip cung phic dirc
+0.271	0.720	0.517	Sinh hoat gia dinh khong tiet kiem, tieu xai lom, kha pho
+0.216	0.685	0.572	Iwone. Npvoh phloimnpghlu wi se mnehitp mni st ban risn, thuting pha
+0.216	0.653	0.435	giao t thi tae df tranh thi tinh cim doi tdc lam in.
+0.275	0.610	0.457	Cung dien trach phi Hoa Quyin mhap cung phu miu：
+0.275	0.585	0.517	Cha me rfit chi quan, wa ra oal, uy nghiem, khb chip nhan
+0.216	0.563	0.342	loi noi nhe nhang lich su aia nguol khbc.
+0.271	0.543	0.353	Se khong ngirng diu sur vho bit dong sdn.
+0.271	0.498	0.305	（3） Cung dien trech phi Hoa Khom：
+0.275	0.453	0.416	Cung dien trach phi Hoa Khoa nhap cung menk：
+0.275	0.432	0.513	Gin dinh c gito duc tdit, cude sding binh yin vui ve; menh tao
+0.216	0.410	0.409	duoc gia dinh quan tam, thoa min vdi t6 nghiep.
+0.271	0.388	0.517	Lic thieu vGn lieing xoay sd, se Liiy bat dong sdn the chip de
+0.216	0.367	0.078	vay tien.
+0.275	0.322	0.442	Cung dien trach phi H6a Khoa nhip cung huynh de：
+0.275	0.300	0.509	Trong anl chi em c ngubi lam vifc trong nganh vin hoa
+0.216	0.278	0.082	gido duc.
+0.301	0.257	0.431	oc soing gia dinh binh yen, it tranh chap voi ngudikh
+0.301	0.237	0.461	h ki gia dinh binh an thuan loi, co thecan doi thu chi, t
+0.216	0.212	0.309	khong nhieu, nhung khong lo thitu.
+0.268	0.188	0.517	Riat c duyen vei.nguoi chung quank, ra ben ngoil c6 tro lurc.
+0.275	0.148	0.435	Cung dien trach phi Hon Khoa nhap cung phu the：
+0.216	0.105	0.149	KHAM TMISN RINGA
+0.747	0.095	0.033	437

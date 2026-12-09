@@ -1,0 +1,36 @@
+0.164	0.937	0.286	nhau cùng chu về khác mẹ.
+0.240	0.918	0.605	"Từ Vi, Thiên Phú", ba người anh chi am có chủ kiến riệng.
+0.238	0.897	0.629	"Từ Vi, Tham Lang", ba người; d nhân cung mià gập các sao
+0.164	0.874	0.304	sát, kị thì hai người hàa mục.
+0.238	0.855	0.631	"Từ Vi Thất Sát", hai người; gặp các sao sát ki thì một người;
+0.162	0.832	0.281	chú về có lòng tranh quyền.
+0.232	0.813	0.637	"Từ Vi Thiên Tướng", ba bôn người; thêm các sao sát ki thì
+0.158	0.789	0.409	hai người; tành cảm dễ bảng sinh đổ và,
+0.230	0.746	0.140	(2) Thida Co
+0.230	0.726	0.639	Chủ về ít anh chi em. Nấu gặp sao phụ tá cát thì có thể tăng
+0.154	0.703	0.158	thêm sô người.
+0.228	0.682	0.643	Thiên Ca nhập miêu thi hai người sặp cát tinh thì có người
+0.148	0.660	0.107	hiển quý.
+0.226	0.639	0.645	Có Cụ Màn, hoặc Thiện Lương hoặc Thai Ảm hội chiêu thì
+0.148	0.616	0.113	hai người.
+0.224	0.594	0.645	Thiện Ca lạc hàm thu cung huynh đệ, anh em bất hòa, có chú
+0.146	0.570	0.725	kiên riềng: sặp Thiên Lượng Thiên Hình khù có tranh chấp, kiện
+0.146	0.548	0.057	sung.
+0.222	0.526	0.639	Nêu gặp tí sát, Thiện Hình, Thiên Mã, chú về hình khắc, chia li
+0.222	0.504	0.647	Thiên Ca lạc hăm sặp các sao sát kị thì không có anh em,
+0.144	0.484	0.199	hoặc có hành khác.
+0.222	0.460	0.643	"Thiên Ca, Thái Âm" thi hai người Gặp khôm sát tinh thì chia li
+0.217	0.438	0.652	"Thiên Ca, Cụ Màn" thì hai người, cá điểu tiếng thi phi,
+0.139	0.416	0.122	tanh chấp.
+0.216	0.393	0.655	"Thiên Ca, Thiên Lương" thi hai người dễ vì hoàn cánh mà
+0.138	0.370	0.361	chin li nhung có thể trúng phùng.
+0.209	0.323	0.177	(3 Thái Durng
+0.211	0.300	0.659	Thải Dưang nhập miêu th anh am ka nguời trà làn sấp cát
+0.133	0.278	0.384	tinh hội họp thì anh qan dau vẽ quý.
+0.211	0.255	0.659	Thái Dương lạc hằm và người sinh vào ban đêm anh em
+0.129	0.232	0.739	phần nhiều có tranh chấja hất hòa, chia rẽ hoặc không giúp đã nhau
+0.127	0.209	0.743	được. Nêu gặp tứ sát Địn Không Địa Kiếp, Thiên Hình chú về anh
+0.125	0.187	0.743	Bm cá hinh khắc, hoặc bản thân vì anh sm mà kị tấn thương, họa hại
+0.123	0.162	0.199	một cách bải ngà
+0.478	0.121	0.390	TRƯNG CHÂU TỪ V4 BẢU HỘ - TẠM NỢP NH!
+0.123	0.110	0.035	250

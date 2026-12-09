@@ -1,0 +1,28 @@
+0.672	0.860	0.018	DAU
+0.667	0.818	0.023	TUAT
+0.605	0.795	0.041	Mio Locag
+0.579	0.753	0.064	“閉
+0.346	0.658	0.349	Lic cung Ti vo chinh ditu, dsi cung cia no nhit dinh lh 56
+0.308	0.638	0.385	hop tinh he "Thien Ding Thai Am'： Liy cung tu hoa dE thuyet minh
+0.308	0.616	0.387	can cung Ih Canh Ngo, Binh Ngo, Mbu Ngo thi nhit dinih se khieh
+0.308	0.596	0.387	Thien Dong holc Thai Am ty hoa, tic la, sau khi Thien Ding hay
+0.308	0.576	0.387	Thai Am tu hba mdi c6 hitn tuong "s5ng" o cung Ngo. Mbt hay mot
+0.308	0.554	0.387	nhom sao phii co "ty hdo' moi the hifn dupe tinh chat cia ching va
+0.308	0.530	0.387	thich ting voi difu kifn cis cung vi dE phat huy cong dung cia
+0.308	0.508	0.387	chang. Vi du. nguoi sinh nlm Binh, Mju hay sinh nlm Dinh, Ki, o
+0.308	0.485	0.387	cung Ngo se xust hitn Kinh Duong holc Loc Ton, hudng ho con col
+0.308	0.465	0.387	tc hoa ［nim sinh）， nhu: nim At （Thai Am Hoa KI）. nim Binh （Thien
+0.308	0.443	0.387	Dong Hoa LAc）， nam Dinh （Thii Am Hoa Li, Thien Dong Hoa
+0.308	0.419	0.387	QuyEn）， nim Miu （Ihai Am H6a Quyfn）， nim Canh （Thai Am H6a
+0.310	0.397	0.385	Khoa, Thien Ding H6a KI）， nim Quy （Thai Am Hba Khoa）. Co tir
+0.310	0.374	0.385	noa nhap Jhien Dong hay Thal Am. Neu dups phep mugn sao dE an
+0.308	0.354	0.387	cung the thi ngudi cung minh vo chinh difu se co nhitu Iuc thc
+0.308	0.332	0.387	dung cia tir hoa hon cic cung minh cia nhimng minh ban binl
+0.310	0.310	0.385	：huong khic, ninu vay tinih hinh se roi tung kint Vi moi met sao lic
+0.308	0.288	0.390	hinh han diin deu c cong ning cia ring no o oung d6, khong the
+0.308	0.266	0.387	kiem vai tro o cung khic. Cho nin o menih va vin diu khong the
+0.308	0.246	0.074	“muon sao"！
+0.349	0.222	0.346	Ngudi cung mfnh vo chinh difu, Iic binh thuirg khong bao
+0.310	0.200	0.382	Blo dE cao hay dinh bing bin thin, nhat l khi d trong holn cinh x
+0.308	0.178	0.385	Is. ho co dang ve trim mnks nhung khing co nghia la ho khong co
+0.308	0.158	0.387	chi kith. Do doi cung （cung thitn di） la dyi bifu cho y thiic vE hoin

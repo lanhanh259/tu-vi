@@ -1,0 +1,38 @@
+0.208	0.920	0.584	Loc nhap hay Ki nhap co tu hoa hay khong se co y nghia khac nhau.
+0.208	0.898	0.305	c tu hoa thi co bien dong thay doi.
+0.268	0.875	0.524	（14） Nbi rong ra, cung phic dic phi Hba Lic nhip cung ditn
+0.208	0.855	0.584	trach, phi Hoa Ki nhap cung tir nir, la y tuong: tranh chip gira vo
+0.212	0.832	0.580	chiong co lien quan den con cai. Khoan ban den phi Hoa Loc, chi xet
+0.212	0.808	0.584	cung phic dirc phi Hoa Ki nhap cung tir nir xung cung ditn trach, thi
+0.208	0.788	0.587	ds bitt gia dinh co tranh chap, muon biet tranh chap the nao? Thi
+0.208	0.767	0.257	xem H6a Loc nhap cung nao？
+0.271	0.743	0.520	（15） Ni menh, neu cung phic dic phi Hoa Ki nhap cung
+0.216	0.722	0.576	hien di xung cung menh, la y tuong: chong aoi xir voi nang khong
+0.208	0.702	0.584	tot: nau la cung phic aic phi Hoa Ki nhap cung tai bach quay loi
+0.208	0.678	0.587	xung cung phic dirc, la g tuong: ching khong yeu ma kat hon voi
+0.208	0.657	0.587	ning. chong khong cho nang tien tieu xai; neu la cung phic dic phi
+0.219	0.633	0.569	1oa Kinhap cung quan loc xung cung phu the, la y tuong: vg chong.
+0.219	0.612	0.565	shong giup di lan nhau; neu la cung phic dic phi Hoa Ki nhap
+0.208	0.588	0.580	cung phu the xung cung quan I0c, lh y tuong: chong tinh ich ki，
+0.212	0.568	0.472	khong quan tam din ning. nang tr kitim tftn tr teu xai.
+0.264	0.545	0.528	（16） Cung menh phi Hoa Loc nhap cung phu the, mot la cha
+0.212	0.525	0.580	ve menh tgo doi xir t0t voi nguoi phoi ngfu: hai lh chi ve co duyin
+0.208	0.502	0.584	vdi ngubi khic gibi. Neu cung tir na cang Hoa Ki phi nhip cung phu
+0.212	0.478	0.580	the, thi Loc Ki d cung phu the thinb "chin khdc"， tuong nay it se
+0.212	0.455	0.580	xdy ra vin de gita hai vo chiong va vin de dio hoa, kh6 sding voi
+0.212	0.435	0.580	nhau den bac dau: vi ldic can cung khdc nhau ma dong chp dong thor
+0.212	0.412	0.580	phi Hoa Loc va phi Hoa Ki nhip vio cing mot cung, se chi vi
+0.212	0.393	0.115	"chithn khic".
+0.264	0.368	0.528	（17） Ni menh, mubn xem vin de dsi dai gida vg ching, phii
+0.212	0.345	0.584	xem cung phic dikc, vi cung phic dic Ia cung vi quan lbe cia cung
+0.216	0.325	0.572	phu the, vg xem su nghiep cua chiong la quy, cho nen cung phie due
+0.216	0.303	0.572	h cung vi chiong. Ntu cung phic dic phi H6a Ki nhap cung menh
+0.208	0.278	0.584	hay xung curng menh, la y tuong: chong hay can thifp vio chuyin
+0.219	0.258	0.565	ta nang, nang bi quan thdc. Neu cung menh phi H6a Ki phi nhar
+0.219	0.235	0.561	ung tai bach xung cung phiic dirc, se chi vie menh tao hay can thip
+0.212	0.213	0.152	quan thiic chong.
+0.271	0.190	0.517	（18） Cung no bGc la cung vi tir nir cta cung tai bach, neu cung
+0.216	0.170	0.569	no bge phi H6a Ki nhap cung phu the, ia g tuong: menh tao hay
+0.212	0.148	0.576	ghen, mubn quan thic dao hoa cia nguoi phbi ngiu. Ma cung iat
+0.212	0.105	0.152	KHAMTHINBINCHI
+0.751	0.095	0.030	767

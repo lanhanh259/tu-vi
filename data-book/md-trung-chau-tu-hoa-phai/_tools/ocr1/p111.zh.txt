@@ -1,0 +1,35 @@
+0.208	0.918	0.587	c nhieu tham vong. Vi vay phan'nhieu de c6 tinh da tinh va khong
+0.208	0.895	0.587	chuyen nhat, thifu li tri, thieu than trong, xir su bing tinh cam, cing
+0.208	0.873	0.316	cha ve khong chuyen tam hoc hanh.
+0.264	0.850	0.532	（5） Ve ca tinh, ho thuing la nguoi lac quan, di hoa dong, khi
+0.212	0.828	0.580	mong tuong nao d6 bi d5 va ho se tao ra mong tuong m6i, co lic
+0.212	0.807	0.580	cang lac quan qua do, ham nuon tiay tien, thay doi bat thuong.
+0.208	0.782	0.587	Nhung neu Hoa Loc va Hoa Ki ［nam sinh） deu nhap "ngi cung"，thi
+0.208	0.762	0.587	ho si na luc thuc hien mong tuong cia minh, co hoi thanh cong cing
+0.208	0.735	0.067	nhieu
+0.264	0.717	0.532	（6） Vi Hoa Lic c him y la "nhitu"， cho nen trong cufc sing
+0.208	0.695	0.587	he co nhieu tam trang khdc nhau, mudn gop va mudn biet rat nhieu
+0.208	0.673	0.587	chuyin, rst musin bin thin thinh cong. rhumg d& bi tinh trang hoc
+0.208	0.652	0.178	shftu ma thitu tinh.
+0.268	0.628	0.528	（7） Do thuing nhin sur vit tir goe do cam tinh, nen ho thich
+0.212	0.605	0.584	duoc nguoi khic xu ninh, rit thich duoc ngubi ta ning niu, chftu
+0.212	0.582	0.078	chuong.
+0.271	0.560	0.524	（8） Ho co sur cim thu trong tinh yeu khd cao. phin nhieu deu
+0.216	0.538	0.576	burde vho con duing tinh qud som. Nhung vi che dai vin se lai khol
+0.216	0.517	0.576	1ong Hoa Loc, nen con duing tinh thuing chong no chong tin, vi
+0.212	0.492	0.286	cing de la tinh yeu don phuong.
+0.279	0.470	0.509	（9） Doi voi vo chiong, cung menh In cung vi phic dire cin
+0.223	0.448	0.565	ung phu the, Hon Loc d cung menh Ia chui ve sau khi ket hon, chct
+0.212	0.425	0.584	xir sur voi nhau khd tot: nhung cang vi Hoa Loc d cung vi phic dirc
+0.212	0.403	0.554	cin cung phu the, nen nguci phoi ngiu cing di co tfim vien g mi.
+0.271	0.382	0.524	（10） Ben trai va ben phai coa cung menh Ia cung phu mlu va
+0.212	0.358	0.580	cung huynh de. co the lugn day Ia cau noi gitra cha me vh anh em.
+0.216	0.337	0.580	Nguci c Hoo Loe d cung menh, nhin mhftu diu co tinh cam tot dep
+0.212	0.312	0.294	gicra nhing nguoi trong gia dinh.
+0.279	0.292	0.509	（11） Doi voi con cai, cung menh la cung vi dien trach cie
+0.219	0.268	0.569	cung tir nir, cung menh co Hoa Loe Inim sinh） Ia chi ve con chl
+0.212	0.245	0.509	hudng vie gia dinh. vui ve duy tri su hoa hop trong gia dinh.
+0.271	0.202	0.524	Trin li nhimng luin giai co ban ve tnrong hop Hoa Lac ［nam
+0.227	0.178	0.558	inhl o cung manh, nhumg biet sao nao H6a Loc se bitt ro hon ve xu
+0.227	0.158	0.561	uong cia Hoa Loc. Vi du nher Vi Khic Hoa Loc, vi la sao thuox
+0.216	0.133	0.580	tinh kim, khi "kim" cua Hon Loc co tinh "thu vio". thuing thuong

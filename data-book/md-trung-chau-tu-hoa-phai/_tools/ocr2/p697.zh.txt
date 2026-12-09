@@ -1,0 +1,33 @@
+0.349	0.919	0.262	Cung phic dirc co Thien Co H6a Ki, Cu Mom：
+0.349	0.896	0.346	Cu Mon hoa lam "am'， tuong trung cho mjt den toi cia nhan
+0.308	0.874	0.387	tinth. Mot mot nguoi deu co mat tieu ouc cia ring minh, di khong
+0.308	0.852	0.385	co chuyin gi lom, nhung them vio tinh min cam va tam trang hoa
+0.308	0.832	0.387	cia Thien Co H6a Ki rat de lam cho ngubi nay chi suy nghi mat xau
+0.308	0.810	0.387	cia sur tinh, von khong c6 gi mh np tim phitn tosi. Mot khi that tinh
+0.308	0.786	0.382	thuong thuong se nghi moi chuyen xau den muc khong the chiu noi
+0.308	0.768	0.385	het thube chira, lam nhur ngwbi trong thiln ha dfu c6 Ji voi ho: lic
+0.308	0.744	0.385	nghiem trong thim chi con c6 the lam ra chuyfn khong thE chiu noi
+0.308	0.722	0.138	di beu xaiu ngwii ytu ca
+0.349	0.677	0.269	Cung phic dic phi Hoa Ki nhip cung tii bach：
+0.349	0.655	0.346	Cung phic dic lh cung chi vE tinh thin va tinh chm cin mot
+0.308	0.631	0.385	nguoi mi doi cung cis cung phic dir Lh cung thi boch, mot khi
+0.308	0.613	0.385	cung phic dic phi H6a Ki nhip cung thi bach, Hda Ki tt nhien si
+0.308	0.589	0.385	giy tion hai dtn cung phic dic. Do d6 nguii co cich cuc nay. ngoail
+0.308	0.569	0.385	trir c6 khuynh hudng bi quan d& thult o tren, tham chi con c6 the tu
+0.308	0.545	0.385	huy hoai ban than, boi vi thm hon cia ho rat ytu duoi. Vi viy nguol
+0.308	0.524	0.385	nguoi nha hay bon be cia ho cin phdil quan tm ho nhifu hon, dimg
+0.308	0.502	0.156	de ho lam chuyen ngu ng6e，
+0.349	0.458	0.262	Cung tit ach phi Hoa Ki nhip cung phic dic
+0.349	0.436	0.344	Cung tit ich lh noi siu thdm nhit trong tim hin cia motl
+0.308	0.416	0.385	nguoi, con cung phuc duc ih mit "li ti trong tim hon cua motl
+0.308	0.394	0.385	nguoi. Noi mot chch khsc, hic cung tht ach phi Hoa Kj nhip cung
+0.308	0.372	0.385	phic dirc, thuing thubng de mang tinh cim trong long phat titt ra，
+0.308	0.350	0.385	diin noi co nhimg hanh vi giy roi logn. Thubng ngly thay Io rat van
+0.308	0.330	0.385	nha, le di, netu mot ngiy nio do vi that tinh mi noi con tam banh luc
+0.308	0.308	0.385	tic thi ban ciing dimg Iiy Bam la: nhumg difu khith ngubi ta lo ling
+0.308	0.288	0.385	nhat ta khuynh hurGng tur sst hose vi that tinh mi din dein bi benh
+0.349	0.222	0.256	Cung menh phi Hoa Ki nhip cung phu mis：
+0.346	0.199	0.349	Ngubi co ket cliu mnenh bin niy, bat kE la dang yeu hay dang
+0.308	0.177	0.385	chon lura dbi tuong kit hin, deu cin phai than trong hon ngubi binh
+0.305	0.157	0.387	thuing, vi mit khi tinh truimg thst loi, mfnh tao se mat kitim sost.
+0.664	0.108	0.023	697

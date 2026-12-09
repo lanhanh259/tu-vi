@@ -1,0 +1,35 @@
+0.195	0.936	0.398	Tie Vi nghi Ngo mot, dic ki cur lacrong
+0.195	0.913	0.446	Thien Cu hi dio hon, Sinu wi nhdn mo dicong
+0.195	0.889	0.495	Thai Durang hi thucung, Tuat Hpi Ti tha quang
+0.197	0.867	0.454	Vi Khic nghi gioi M6, Ti cung ttc bal luong
+0.195	0.843	0.517	Thien Ding Ti Hpicat, Ngo him Sinu Mii thurong.
+0.195	0.818	0.509	L.iem Trinh hi trung Din, dao hoa hi hiem phuong
+0.195	0.795	0.501	Thien Phi wo ham dia, Mao Ti Than binh thuong.
+0.195	0.772	0.466	Nguyft hi Hpi Ti Sinu, Mao Thin Ti va gunng.
+0.195	0.748	0.548	Tham Lang nghi nhan M6, Than Din lec him phirong.
+0.195	0.724	0.483	Cur Mon hi kim mdc, Thin Tuat vi hung thudng，
+0.195	0.699	0.530	Thien Tuong da miek dia, duy hiem Mao Ddu phong.
+0.197	0.677	0.524	Thien Luong dipc da miei, Ti Than Hpiham thuong.
+0.195	0.654	0.458	That Sat hitm Ti Hoi, du cung gini cat tuong.
+0.197	0.630	0.448	Phd Quan ki Mao Dau, toi hi Ti Nge phurong.
+0.197	0.606	0.489	Xuong Khic hi kim cuc, ham vu hod wiem hurong.
+0.197	0.583	0.450	Hod Linh tu nghi hod, thuy cuc kieh tai uong.
+0.197	0.560	0.452	Kinh Durong hi tir M6,tie trong khi bat dumng
+0.197	0.537	0.419	Da La dipc nghi Mo, tie manh tdc va lucng
+0.197	0.514	0.431	Hda Lbc ki tir trong, hi cu Din Thin durong
+0.197	0.490	0.476	Hdn QuyEn nghi Stru Tuat, duy ki ti sat huong
+0.197	0.467	0.501	Hda Khoahi Than Siru, Kitp Khong dai bat tuong.
+0.197	0.443	0.437	Hoa Ki hi Ti Siru, hod cuc thiem tai thuong.
+0.197	0.420	0.501	Hinh Dieu nghi thuy hod, Sinu Miivi M6 duomg.
+0.197	0.397	0.491	Loan Hi Sin Tuat Hpi, huu hi toa dong phiong.
+0.197	0.372	0.433	Chur tinh tri hi ki, dohn todn tu tinh tuong.
+0.197	0.326	0.312	Cac sao d cung vien hi ki ca
+0.197	0.302	0.441	Ti Vi nen Ngo Mii, chi ki d La Vong.
+0.195	0.278	0.520	Thien Co ua dao hoa, Siru Mui nhap cung Mo.
+0.195	0.253	0.544	Thai Duong ua cung sach, Tuat Hoi Ti mat sang.
+0.197	0.230	0.528	Vi Khuc nen mieu Mo, cung Ti thi khong lanh.
+0.197	0.205	0.567	Thien Ding Ti Hai cat, Ngo ham, Suu Mui thuong
+0.197	0.181	0.544	Liem Trinh ua cung Dan, chi ngai cung dao hoa.
+0.197	0.158	0.600	Thien Phi khong ham dia, Mao Ti Than binh thuong.
+0.197	0.133	0.522	Nguyet ua Hoi Ti Siru, Mao Thin Ti mat sang.
+0.197	0.108	0.575	Tham Lang nen nhap Mo. Than Din cung lacham.

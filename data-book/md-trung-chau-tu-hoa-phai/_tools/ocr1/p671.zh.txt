@@ -1,0 +1,37 @@
+0.212	0.920	0.576	co so rat quan trong, nhung do chila phan noi cua Tu Vi Dau So, conl
+0.212	0.897	0.580	npi dung ching toi trinh bay trong bo sach nay la phan chim cia Tir
+0.212	0.875	0.584	Vi Dsu S6, cing Ia nhimg Ii thuyat cuc ki quan trong de burde vio
+0.212	0.853	0.580	canh gidi sau kin cia Tir Vi Dau S6, ma theo cic tien boi cao thi Bac
+0.212	0.830	0.580	Phai Ti Hoa Tir Vi Diu S6, day la phan li thuyet bi mat luru truyin ca
+0.212	0.808	0.580	ngin nam trong Dao giso, chi moi dupc cong b5 vio thip nien 80 cia
+0.212	0.787	0.078	the ki 20.
+0.271	0.763	0.520	Gii thiet, Hoa Loc Inim sinh］ o cung tai bach cia nguyen cuc.
+0.212	0.742	0.580	gini thich mot cich don giin， "thiy turong" niy la doi nhan xir the rat
+0.212	0.720	0.580	co tinh ngubri, tieu xai tien rong rai, co kha nhieu co hoi kiem tien, va
+0.212	0.695	0.580	caing rat biet teu xai tien, ao la thubc ve ban ning thien phd. Nhung
+0.212	0.675	0.580	lic burde vho dai vin thi hai （Iay truong hop di thuin chftu kim
+0.216	0.653	0.576	dong ho Lam vi du）， lic niy cung tai bach bitn thinh cung tit ach
+0.212	0.630	0.580	cua dai vin. Tirc la noi, Hoa Loc ［nim sinhl cia nguyen cuc ton tgi
+0.212	0.608	0.580	trong cung tat ach cia dai vin, nhung Hoa Loc ［nam sinh） o cung tit
+0.212	0.587	0.580	sch cia dai vin khong the phat huy tdc dung trong cuoc sing
+0.212	0.565	0.580	thurong ngiy. Lugn giai "thay tuong" cia nd & dai vin lh, trong dai
+0.212	0.542	0.580	vin niy, trong titm thic cia minh tao co nhitu duc vong, kha da
+0.212	0.518	0.580	tinh: lic co co hol, mudn the hien nhimg duc vong nay （nhug
+0.212	0.497	0.580	khong nhat thiet se the hien, cang khong nhat dinh se c6 co hoi）.
+0.212	0.473	0.387	nhung dim then chot cua no Ja vin sirc khoe.
+0.271	0.452	0.520	Liic can cung dai van thur hai khiehn sao Hoa Loe （nam sinh）
+0.212	0.428	0.580	bien thainh sno Hoa Kl. Nhu vay trong dai van thor hal, tieu diem
+0.212	0.407	0.580	cuoc song se d cung tit ach cua dai von. Neu khong co Hoa Loc ［nam
+0.212	0.385	0.580	sinhl, thi di co Hon Ki Idal vinl o cung tit sch cia dia bin, cing
+0.212	0.362	0.580	khong phai la chuyin xiu: vi Hoa Ki la Jue "thu vao"， tot hay xfu
+0.212	0.342	0.580	deu duge titp nhin o "ngi cung"， cang khong din nbi nao, va cung
+0.212	0.320	0.580	khong co anh hurong gi Ion. Nhumg tir H6a Loc bifn thanh H6a Ki. la
+0.212	0.297	0.580	di lam cho sao thay dbi tinh chat rat Ion, trong cufc sing thuc te se
+0.212	0.273	0.580	xay ra bien dong thay doi, co the juin doin trong 10 nim nay, sirc
+0.212	0.250	0.580	khoe se co vin de, may ma khong xay ra su co gi ve vin thu "quan
+0.212	0.228	0.580	phi" （li luan nay ching ta se tim hitu sau）， ma vin de la do tim ii
+0.212	0.207	0.580	hoic sinh Ii. Diy la can cir vao hien tugng sao H6a Loc chuyEn thanh
+0.212	0.185	0.580	sao H6a Ki dt luin doin. Cung tat ich cta dai van ding thii cing
+0.212	0.163	0.580	bitn thanh cung vi thien di cia cung phu mau （dai vSn）. Day la
+0.212	0.143	0.580	turong song than cia menh tao se tao ap luc kha Lon. Vi cung tit ach
+0.494	0.098	0.294	TRIAG CHAL TU YIDAU SO-TU HOA PHAI

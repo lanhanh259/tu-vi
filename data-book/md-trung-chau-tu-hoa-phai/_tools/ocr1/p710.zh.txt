@@ -1,0 +1,31 @@
+0.212	0.917	0.409	9.3. PHUONG PHAP LUAN DOAN DAI VAN
+0.268	0.873	0.524	Nhu cac ban da biet, ci moi 10 nam la mot dai van, noi mot
+0.212	0.850	0.580	cich don gian day chinh Ian mot giai doan Ion trong menh van vi dy
+0.208	0.827	0.584	nhu khoing thoi gian tir 3 tuoi den 13 tuoi, hay tir 5 tuoi den 15 tuoi.
+0.212	0.807	0.576	Moi ca nhan deu co thoi diem khoi van khac nhau, vi cac su kien
+0.208	0.783	0.584	cugc doi cua mot nguoi khong the chi cin cir vio mot nim nao do
+0.212	0.762	0.576	ma co the dodn ra, ma mai mot sy kien deu co tinh lien tuc cia no.，
+0.212	0.738	0.580	Do ds Tir Vi Diu st ding he thong dai van de quan sat chc giai doan
+0.212	0.717	0.580	diin bien trong menh vin. Trong doi ngubi c6 may dai vin 10nim
+0.212	0.695	0.580	quan trong thuong thuong la thoi ki then chot xiy ra cac su kifn
+0.212	0.672	0.580	trong dai. Vi thoi gian dai vin khd dai va lien tuc, nen co the luin
+0.212	0.650	0.580	dodn toan the qug tich vin hinh cia mot nguoi mot cach ro ring：
+0.212	0.627	0.580	con luru nien Ih mot loat qus trinh tmg nghiem trong khoing thoi
+0.212	0.605	0.580	gian mot nim cia dai vin niy. Phai xem xet ca hai thi moi co the
+0.208	0.583	0.520	nim duoe toin bo difn mao cia menh vin mot cich xfc thuc.
+0.249	0.545	0.309	'9.3.1.van dung tir hon 1ael vgnl
+0.271	0.497	0.520	Theo Tir Hoa phai, menh ban nguyen cuc goi la "thien ban”.
+0.212	0.477	0.580	con "dal vin bin" goi la "dio bin"， Trong Jdic tinh todn van trinh, liy
+0.212	0.455	0.580	thien bin Lam "che™， dia ban Jam "dung". Df tim hifu moil quen le
+0.212	0.432	0.580	giia tht vi dung, ldic vio chc dai van, cic ban liy t6 hop tam phuomng
+0.212	0.410	0.580	cin menh ban nguyin cuc Lam ban thE, con Iiy t5 hop sno cua dei
+0.212	0.388	0.584	vin lam tam cinh. ve phuong phap lufn doan nhimg bitn ding
+0.219	0.367	0.565	hay dbi thing trhm, bo phin tbi quan trong Ia quan he the dung
+0.219	0.343	0.565	gita tur hoa ［dai vin］ voi minh ban nguyen cuc （thien bin）. Duo）
+0.212	0.320	0.580	day ching ta se lay tie hoa Fdai van］ de phan tich cach luan doan
+0.212	0.298	0.156	quan he the dung
+0.268	0.255	0.524	（1） Tir hoa ［dai van］ nhap “ngi cung" va "tha cung" cua thien
+0.212	0.232	0.041	⑦an：
+0.268	0.208	0.528	Nhu chc ban da biet, truong hop H6a Lic va H6a Ki inam
+0.212	0.188	0.580	sinh］ deu d "ngi cung" la tinh huong "thu vao" hop Ii, con HGa LAc
+0.208	0.165	0.584	vi Hoa Ki ［nam sinh］ 6 "tha cung" Ia tinh hudng "thu vao" khong

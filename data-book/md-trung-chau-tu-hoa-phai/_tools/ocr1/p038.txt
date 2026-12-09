@@ -1,0 +1,35 @@
+0.212	0.920	0.572	vòng, nhất định sẽ có 4 cung trùng thiên can. Hiện tượng này gọi là
+0.212	0.898	0.572	"cung thiên can trùng điệp", thoạt nhin thấy không có gì đặc biệt.
+0.212	0.877	0.572	nhưng, vì thiên can có ý nghĩa rất quan trọng, cho nên 4 cung thiện
+0.212	0.855	0.572	can trùng điệp thường thường có ảnh hưởng rất lón đối với mệnh vận.
+0.275	0.812	0.286	2.1.4. Cune than va iz cune chuc
+0.271	0.767	0.517	Sau khi các cung đã có thiên can và địa chi, bây giờ chúng
+0.216	0.747	0.569	định vị trí cho cung mệnh. Từ cung Dần chúng ta tính là tháng giêng.
+0.216	0.725	0.572	đếm các cung theo chiều thuận đến tháng sinh, định là giò Tỉ, rồi
+0.216	0.702	0.572	đếm các cung theo chiêu nghịch đến giờ sinh, đó là vị trí của cung
+0.216	0.680	0.572	mệnh. Vi dụ sinh vào tháng 5, giò Tị, bước thứ nhất là đếm từ cung
+0.216	0.658	0.572	Dăn là 1, đến đến cung thứ 5; sau đó đếm theo chiêu nghịch từ Tỉ
+0.216	0.635	0.572	đến Tị, đó là vị trí cung mệnh; và đếm theo chiêu thuận từ Tỉ đến Ti.
+0.216	0.612	0.572	đó là vị tri cung thân (cung thân tất sẽ đồng cung với một trong sáu
+0.215	0.590	0.573	cung sau: cung mệnh, cung phúc đức, cung quan lộc, cung thiên di.
+0.216	0.568	0.242	cung tài bạch, cung phu thê).
+0.275	0.543	0.513	Tiếp theo, bắt đầu từ cung mệnh, mang các cung chức bố trí
+0.212	0.525	0.576	theo chiêu nghịch vào 11 cung vị còn lại, thứ tự như sau: cung mệnh,
+0.216	0.502	0.572	cung huynh đệ, cung phu thể, cung từ nữ, cung tài bạch, cung tật
+0.219	0.478	0.565	ích, cung thiên di, cung nó bộc, cung quan lộc, cung điên trạch, cung
+0.219	0.455	0.212	phúc đức, cung phụ mẫu.
+0.279	0.417	0.056	Luu ý:
+0.279	0.398	0.361	Ảm lịch, tháng sinh có thể sắp tháng nhuận:
+0.271	0.373	0.513	Có phái gặp tháng nhuận Ăm lịch, sinh trong khoảng 15 ngày
+0.212	0.352	0.576	trước của tháng nhuận, được xem là thuộc tháng đó; sinh trong
+0.212	0.328	0.576	khoảng 15 ngày sau của tháng nhuận, được xem là thuộc tháng sau.
+0.216	0.307	0.572	Vi dụ, sinh trong khoảng 15 ngày trước tháng 8 nhuận, được xem là
+0.216	0.285	0.572	tháng 8; sinh trong khoảng 15 ngày sau của tháng nhuận, được xem
+0.216	0.263	0.145	là thuộc tháng 9.
+0.271	0.242	0.517	Có phải gặp tháng nhuận Âm lịch, xem như tháng đó lặp lại.
+0.216	0.217	0.498	Ví dụ, sinh trong tháng 8 nhuận, được xem là thuộc tháng 8.
+0.271	0.197	0.520	Nếu bạn sinh vào tháng nhuận, nên lập hai mệnh bản theo
+0.212	0.173	0.413	hai kiểu, xem mệnh bản nào ứng nghiệm với bạn.
+0.271	0.152	0.517	Đến đây mệnh bàn của bà sinh năm Canh Tuất, tháng 9, ngày
+0.212	0.098	0.152	KHAM THIEN BINGHI
+0.758	0.092	0.026	39

@@ -1,0 +1,32 @@
+0.205	0.937	0.160	-Nguyen van：
+0.209	0.916	0.310	擎羊子午卵西，非天折即刑伤.
+0.209	0.896	0.565	Kinh Dumg Ti Ngo min dfu phi gei chieh licc hinh thiamg.
+0.203	0.870	0.146	• Dich nghia：
+0.207	0.850	0.660	Kinh Duong dcac cung Ti, Ngo. Mao, Diu, khong yeu mang
+0.125	0.825	0.232	cung bi hinh thuong.
+0.203	0.802	0.119	-Chu giai：
+0.205	0.781	0.664	Kinh Duomg d bon cung Ti, Ngo, Mio, Dau la ham dia：
+0.125	0.759	0.441	nhumng khau quyet nay noi hoi qua dang.
+0.199	0.711	0.163	-Nguyen van：
+0.205	0.690	0.240	擊羊達力士，李广难封，
+0.201	0.666	0.466	Kinh Dueong phing Lec Si, Li Quing nan phons.
+0.199	0.642	0.148	•Dich nghia：
+0.203	0.621	0.491	Kinh Duong gip Luc Si, Li Quang kho phong.
+0.201	0.595	0.119	- Chu giai：
+0.205	0.575	0.662	Cau nay hoi v6 li, vi pham la duong nam, am nir thi menh 6
+0.125	0.552	0.376	cung Tir Vupng at se gip cach may.
+0.199	0.504	0.164	-Nguyen van：
+0.205	0.483	0.179	羊陀臭忌汐败局.
+0.203	0.459	0.279	Duong Di gitp Kiwi bgi cuc.
+0.199	0.435	0.146	- Dich nghia：
+0.203	0.414	0.561	Kinh Diurong, Da La giap Hba Ki la cach cue that bai.
+0.199	0.390	0.119	-Chi giai：
+0.201	0.367	0.489	Khbng chi cung mfnh, ma van han cing vay.
+0.199	0.320	0.162	-Nguyen vin：
+0.203	0.299	0.265	羊铃坐命，流年白虎灾伤.
+0.201	0.275	0.503	Diong Linh tpa menh, lucu nien Bech H6 tai thuong.
+0.197	0.251	0.150	- Dich nghia：
+0.201	0.228	0.669	Kinh Durong, Linh Tinh tpa menh, luru nien co Bach H6, chi
+0.119	0.205	0.267	vE nan tai, hinh thurong.
+0.197	0.182	0.123	-Chi giai：
+0.199	0.161	0.667	Luru nien den cung menh cia nguyen cuc, co ca Bach H6 den.

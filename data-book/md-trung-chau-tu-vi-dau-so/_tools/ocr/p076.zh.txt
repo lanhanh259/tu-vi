@@ -1,0 +1,33 @@
+0.211	0.935	0.470	Ngudi sinh nam Dan Nge Tuat heo mit den；
+0.211	0.914	0.444	Nguoi sinh nam Ti Dau Siru cop gam thet.
+0.209	0.871	0.651	Kiep Sat lay tam hop cuc de dinh vi. vi dy nhu Than Ti Thin
+0.131	0.845	0.731	tam hop thiy cuc, vi tri Tuyet cua thuy cuc la Ti, an Kiep Sat o day.
+0.133	0.823	0.727	Vi vay Dain Ngo Tuat tam hop hoa cuc, vi tri Tuyet o cung Hoi, an
+0.131	0.800	0.731	Kiep Sat d cung Hoi. Hoi Mao Mui tam hop moc cuc, an Kiep Sat 6
+0.131	0.777	0.694	cung Than; Ti Dau Siru tam hgp kim cuc, an Kiep Sat o cung Dan.
+0.207	0.756	0.655	Con mot cach nho don gian khac la, Kiep Sat & truoc Hoa Cai
+0.131	0.732	0.669	mot cung Vi du Hoa Cai o cung Mui, thi Kiep Sat o cung Than.
+0.205	0.688	0.195	1.8.25 An Dai Hao
+0.205	0.666	0.497	Khau quyet an Dai Hao theo chi cia nam sinh.
+0.205	0.640	0.140	Nguyen van：
+0.205	0.620	0.177	但用年支去对冲；
+0.207	0.597	0.172	阴阳移位过一宫.
+0.205	0.574	0.175	阳顺阴逆移其位；
+0.211	0.552	0.172	大耗原来不可逢.
+0.203	0.527	0.322	Din dung nien chi khie doi xung：
+0.203	0.505	0.309	Am duong divi qud nhat cung.
+0.203	0.483	0.320	Duong thuan am nghich dikiuii
+0.203	0.457	0.341	Dai Hao nguyen lai bat khi phing.
+0.201	0.434	0.125	Dich nghia：
+0.201	0.411	0.491	Ding cung doi xung vdi cung co chi cia nam；
+0.203	0.390	0.343	Am duog doi vi qua mot cung.
+0.203	0.367	0.407	Duong thuan am nghich thay doi chd；
+0.201	0.342	0.335	Dai Hao von la khong nen gip.
+0.201	0.298	0.663	Phuong phap an Dai Hao la, d doi cung cia cung do co chi
+0.125	0.275	0.737	cia nam sinh, an Dai Hao truoc mot cung hoic sau mot cung. Duong
+0.127	0.251	0.690	chi di thuan la trudc mot cung, am chi di nghich la sau mot cung.
+0.203	0.205	0.659	1.8.26. An Phi Liem, Pha Toai, Hoa Cai, Ham Tri, Long Dirc，
+0.127	0.184	0.136	Nguyet Dirc
+0.203	0.160	0.659	Khau quyet an Phi Liem, Pha Toai, Hoa Cai, Ham Tri, Long
+0.129	0.138	0.427	Dirc, Nguyet Dic theo chi cia nam sinh.
+0.466	0.093	0.396	TRUNG CHAU TO VI DAUSO -TAM HOP PHAI

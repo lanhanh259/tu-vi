@@ -1,0 +1,29 @@
+0.275	0.920	0.509	（6） “Tha cung" phi Hoa Loc nhap "tha cung". phi H6a Ki
+0.216	0.898	0.152	xung "nga cung"：
+0.271	0.875	0.517	Hiin tuong nay rst hung, vi lic"tha cung" phi Hda Locnhip
+0.216	0.853	0.572	"tha cung"， da ciu tao thanh dieu kien bat Igi doi voi menh tao, lai
+0.216	0.832	0.569	con bi sao Hoa Ki cia no den xung "ngi cung"， chi ve ton that lon.
+0.216	0.810	0.572	Neu la Hoa Ki nhip "nga cung" thi cling chi ve ton that, nhung t6n
+0.216	0.788	0.145	that nhe ma thoi.
+0.275	0.767	0.513	Xung “nga cung" co mot viin de, do la hai cung phic duc va
+0.216	0.743	0.572	tai bach deu li “nga cung". nhung tuyin "phiic, tai" niy gher hifn
+0.216	0.722	0.572	tuong nay: neu Hoa Ki nhap cung phiic dire va xung cung tai bach，
+0.216	0.700	0.572	tuy Hoa Ki "nhap" nhung co y nghia Ia cing nhau moi khach; neu
+0.216	0.678	0.569	Hoa Ki nhap cung tai bach vi xung cung phic die thi bst Ioi hon，
+0.216	0.657	0.572	Hoa Loe dirn "tho cung" con Hoa Ki nhip “ngi cung"， la chi vi cai
+0.216	0.633	0.572	tot thi cho ngubi khdc con cai xiu moi din tim menh tao. Cho nin
+0.216	0.612	0.572	khong phai he cung no boc phi Hoa Loe chieu cung dfen trach thi co
+0.219	0.590	0.569	loi d6i voi menh tao, vi ntu Hoa Ki xung cung menh thi se moi mot
+0.216	0.567	0.576	s6 ldn cin menh tao mang di; tire mang I0c cho nguoi khic, menh tao
+0.216	0.545	0.428	chi cd chi trd mi khong co thu hoach. （xerh hinh 27）
+0.216	0.375	0.063	TATACH
+0.323	0.377	0.033	MAO
+0.747	0.375	0.037	TUAT
+0.216	0.315	0.063	mutND
+0.502	0.315	0.067	OUANLOC
+0.625	0.315	0.104	T1 OIENTRSCI
+0.480	0.242	0.048	H.27
+0.279	0.202	0.379	7.2.3. Vin ae "xuft nhap" cia cung thitn di
+0.279	0.160	0.509	Cung menh va cung thien di la "nhat the luong dien"， noi
+0.219	0.138	0.569	"nhat the luong dign" la, vi cung thien di la "ta" ding nhumg "tha
+0.216	0.102	0.033	590

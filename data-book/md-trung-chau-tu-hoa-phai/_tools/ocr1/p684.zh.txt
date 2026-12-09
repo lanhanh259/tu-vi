@@ -1,0 +1,35 @@
+0.216	0.918	0.572	mdi roi cung phu mau, ding voi cau noi "nubc mat chay xudng"， di
+0.216	0.895	0.572	anh em va cha me la rat gin gii, nhung saukhi kEt hon thi con cai va
+0.216	0.877	0.572	ngubi phbi ngiu moi la trong tim, ho thubng lh nindng ngroi duoc
+0.216	0.852	0.572	ching ta uru tifn nghi toi, bat ke.co ximg ding hay khiong dai da so
+0.216	0.828	0.572	con nguoi diu song theo phuong thdrc thi ty ninu viy. Ping ia hon
+0.216	0.808	0.572	mot ngin nim trudc chc vi t6 sur da co cai nhin siu siie vi trang thai
+0.216	0.787	0.175	tam li cia ngubi doi.
+0.275	0.763	0.513	Dua vao dong tuyin vira ke co the dofn ra qud trinh kifm
+0.212	0.742	0.576	Hien va tieu xai tfen. Cung tai bach （kifim tfen）， cung tir niz （chich tieu
+0.216	0.720	0.572	xhi tien va chi dung trong gia dinh）， cung phu the （ve ching giao
+0.212	0.698	0.576	nop tien cho nhau, dur tinh khodn chi dung）， cung hoynhi de （ket dur
+0.216	0.677	0.572	moi cho vio kho tien）， roi cung menh （menh tao inot cim chit tien
+0.216	0.653	0.572	bdo hicu cha me） din cung phy mau. Diy la dong wuyEn cie.qua
+0.216	0.630	0.572	Irinh tien bac luu chuyen cua dal da so con nguot rht phu hop voi
+0.216	0.610	0.405	kinh nghifm doi, rit thau hifu nhan tinh the thai.
+0.275	0.587	0.513	Co the xem cung dien trach Ia cung vi "eiu tG sink minh".
+0.216	0.565	0.569	ding di luin dodn vi viin de sding chit: cha yfu w. aag dien trech
+0.216	0.543	0.569	la cung vi gino djch cia cung tat ich. Cung tir ner la cung, vi cha ve
+0.216	0.520	0.569	chi xuat, tieu xai tien; neu o cung tir nor xuit hifn TA Phu hay Hin
+0.216	0.498	0.569	Bat, ban se nghi nhur the ndo? Con cal co thanh twu? Ch con dbng
+0.216	0.475	0.569	thu? Co tinh nhan o ben ngobi? Duong rhitn dE thinh lop rhing
+0.216	0.453	0.569	imng nghiem vira ke, con can co mot sd dftu kieh phdi hop kid quan
+0.216	0.430	0.208	trong moi xac djnh durgc，
+0.271	0.410	0.513	Lic thly trong cung tir ni c6 Th Phu hay Hiru Bit do thuing
+0.216	0.387	0.572	khong phai Ia chuyen tdt doi voi tui tien ais menh tao: vi day co the
+0.216	0.362	0.569	ia diem bio phai lo tien chi dung trong gia dinh minhy con phitl ganh
+0.216	0.342	0.569	vhc tien chi dung cho mot gia dinh khac o ben ngoli. D6 co the la
+0.216	0.320	0.569	rien chi dung cia cha me hay cha me vg （hodc chang）， hioac c6 tinh
+0.216	0.297	0.569	nhan o ben ngoai. Cho nin cic ban dimg voi vui mimg vi thiy Ta
+0.216	0.275	0.569	Phy hay Hinu Bat trong cung tir nd, vi do la yeu sich ve tin bac hojc
+0.216	0.252	0.305	mu6n menh tao tieu xai tien gip bpi.
+0.275	0.210	0.439	8.2.3. Che vidy ve phuong phip giai ma mfnh bin
+0.275	0.165	0.071	Vi du 1
+0.271	0.142	0.513	Nam menh sinh nam Nham, thang 7， "Tir Vi, Thien Phi" 1pa
+0.216	0.098	0.149	KHAMTHICN RINGHI

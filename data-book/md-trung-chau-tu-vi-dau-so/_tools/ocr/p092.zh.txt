@@ -1,0 +1,55 @@
+0.131	0.938	0.731	Quan, Tau Thu, Phi Liem, Hi Than, Benh Phi, Dai Hao, Phuc Binh，
+0.131	0.914	0.115	Quan Phu.
+0.207	0.870	0.349	1.8.44. An Luru Xurong Luru Khic
+0.209	0.847	0.409	Khau quyet an Luru Xuong. Luu Khic：
+0.207	0.823	0.140	Nguyen van：
+0.209	0.802	0.281	流昌起巳位；甲乙顺流去.
+0.216	0.777	0.281	不用四墓宫；日月同年岁.
+0.209	0.752	0.281	流曲起西位；甲乙逆行踪.
+0.209	0.727	0.287	亦不用四墓；年日月相同.
+0.207	0.704	0.456	Linu Xieong Khoi Tivi; Ginp At thun lira khie.
+0.207	0.680	0.501	Bit dung Tir Mo cung: Nhat Nguyet dong nien tue.
+0.205	0.660	0.489	Linu Khic khdi Diuvi; Giop Alnghich hanh tuing.
+0.207	0.633	0.520	Diec bat dung tie Mo; Nien Nhat Nguyet tuong dong.
+0.205	0.610	0.125	Dich nghia：
+0.205	0.589	0.483	Luu Xuong khdi d cung Ti, Giap Atdi thuan.
+0.205	0.564	0.657	Khong ding Ti Mo cung. luu nien,luu nhat, luu nguyet
+0.127	0.541	0.185	cing an nhu vay.
+0.205	0.522	0.501	Liru Khic khdi dcung Dau, Giap Atdinghich.
+0.203	0.496	0.659	Cing khong ding Ti Mo cung, lurunien, luru nhat lurunguyet
+0.127	0.472	0.187	cing an nhu vay.
+0.203	0.427	0.657	Hai cau khau quyet cuoi cing noi, khi an Luru Xuong, Luru
+0.127	0.405	0.733	Khic cia luru nien, luru nguyet, luru nhat, luru thoi, deu lay theo thien
+0.125	0.380	0.049	can.
+0.203	0.359	0.661	Cac phai khac v6n khong co Nien Giai va Luu Khic, day la bi
+0.127	0.336	0.493	truyan cua phai Trung Chau Vuong Dinh Chi.
+0.142	0.296	0.072	Luu nien
+0.240	0.298	0.088	Gisp | Ai
+0.349	0.297	0.121	Binh Dinh
+0.485	0.297	0.088	MAu KI
+0.608	0.298	0.236	Canh|Tan_T Nham i guy
+0.141	0.275	0.122	Linu XwngT
+0.298	0.275	0.043	Npe
+0.357	0.276	0.057	Than
+0.415	0.276	0.047	DAu
+0.485	0.273	0.064	Than
+0.542	0.276	0.045	DAn
+0.606	0.274	0.043	Hoi
+0.674	0.276	0.025	Ti
+0.733	0.277	0.041	Dan
+0.801	0.276	0.045	Mao
+0.142	0.257	0.084	Lunu Khdic
+0.240	0.257	0.043	Dau
+0.281	0.257	0.124	Than|Nge.
+0.411	0.257	0.037	一ni
+0.487	0.256	0.086	NgoiT
+0.606	0.257	0.045	MAo
+0.667	0.259	0.045	DAn
+0.733	0.258	0.027	ni
+0.803	0.258	0.037	Ho
+0.205	0.217	0.175	1.8.45. Lurudieu
+0.207	0.192	0.653	Phai Trung Chau ding cac sao trong dai han, luru nien, luru
+0.129	0.171	0.370	nguyet, luru nhat, luru thdi, gom co：
+0.207	0.148	0.655	Luru Khoi, Luru Vift, Luru Loc, Luru Duong （Kinh Duong）， Luu
+0.125	0.091	0.035	96
+0.472	0.096	0.393	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

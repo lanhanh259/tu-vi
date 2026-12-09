@@ -1,0 +1,31 @@
+0.305	0.918	0.390	ong chi, netu co them Hfoa Quyin thi nguoi niy rat co tinh thin stng
+0.305	0.896	0.390	Lop co nghitp via toan tinh cho tuong Lai, hon niro ho con co luc hanih
+0.305	0.875	0.095	ding cuc manh
+0.349	0.833	0.331	Cung quan lfc c6 Thit Sat dong cung v6i sao Hoa Quyen：
+0.349	0.811	0.346	That Sat thufc hia kim, bin thin ds o6 sat khi rat manh, tha
+0.308	0.788	0.387	chien dau den chet cho khong chiu sing an nhin; neu o cung tii
+0.305	0.768	0.390	bach, co the thinh mot cao thi nghitp vw. khing ngimg tranh thi de
+0.308	0.746	0.387	c6 thu nhip cao hon. That Sit 6 cung quan Bc, menh tso se mang
+0.305	0.722	0.390	uoe mo cin minh ra thuc hitn, rhung Lam chi de daing quh cing se
+0.305	0.700	0.390	khitn cho cing ti bl cuGng phong bo tp, dhy lh difu ma nguil co
+0.305	0.680	0.154	menh cach niy phai cho g.
+0.349	0.636	0.346	Thai Duong thi cung mfnh hay cung quan Ifc la cung
+0.305	0.614	0.197	vugng （Din, Mao, Thin, TL Ngok：
+0.305	0.547	0.390	hop no o cung mfnh hay cung quan Ws, phiin nhieu mfnh tgo la
+0.305	0.525	0.390	nguoi co li tuing cao xa va g ti ore manh, se nhim theo hubng ii
+0.305	0.505	0.387	tuing ma ten thing tot, kis ning ho sdeng Lip duoe su nghiep
+0.308	0.481	0.385	duong nhien cao homn ngubi binh thuing. Nhung nhu dh de cip，
+0.313	0.460	0.377	hai Duong khong nen Hoa Ki neu khong. e rang se co khuyet dien
+0.310	0.438	0.377	mudin thi nhieu mh Lam thi i, Lam gidm khd ning sdng Iip dugc sl
+0.305	0.416	0.046	nghiep，
+0.349	0.374	0.146	Cung tai bach c6 Hos KE
+0.349	0.350	0.344	Vi cung tai bech la 'ngi cung'， cing co dlc tinh "thu vao"，
+0.308	0.330	0.387	cho nen H6a Ki roi vio cung thi bach khing nhing khong chi ve
+0.308	0.308	0.387	“pha tai"， ma trai Lai, cin chii vf lam hat sire minh de kieimn tifn, tien
+0.308	0.286	0.385	cia ho theo quan nifm cia ngabi khke thuing khong phai la tien
+0.305	0.264	0.390	kitim dupc theo cach binh thuimng, ma do Lich phap huit ma kitim
+0.308	0.242	0.387	duroc: do d6 co hgi lam ong chi rst cao, cing co the la hi kinh doanh
+0.308	0.222	0.385	ci the, ban than vira lam chi vira lam nihan vien. Neu khi the cial
+0.308	0.199	0.385	cung quan Ioc khong manh, thi cin phii thin trong de tranh thi phi
+0.308	0.111	0.021	600
+0.495	0.116	0.197	TRING CRAL TE N7 DAU SO-TE HOA PHAI

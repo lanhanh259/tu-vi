@@ -1,0 +1,35 @@
+0.308	0.918	0.387	đức, không chủ vẽ thọ, mà dễ bị thương bất ngờ, mắc bệnh khá
+0.305	0.896	0.069	phiên phúc.
+0.349	0.872	0.344	Tham Lang Hóa Quyền nhập cung từ nữ xung cung điên
+0.308	0.852	0.387	trạch, là ý tượng: giữa mệnh tạo với con cái ý kiến không hợp nhau.
+0.308	0.830	0.179	dẻ có sự ngăn cách giữa hai đời.
+0.312	0.798	0.383	ưong: co th bạc Hược nì nhi pài sch tếc hn cu tnh húc để k hàng
+0.308	0.766	0.031	kém.
+0.344	0.744	0.351	Tham Lang Hóa Kị nhập cung tài bạch, để vì đào hoa mà xây
+0.305	0.722	0.144	ra tranh chấp về tiên bạc.
+0.346	0.699	0.349	Tham Lang Hóa Kị nhập cung điên trạch, là ý tượng: cuộc đời
+0.305	0.678	0.146	hay tranh giành đào hoa.
+0.346	0.657	0.349	Tham Lang Hóa Kị nhập cung phụ mẫu hay cung tật ách, là ý
+0.305	0.633	0.110	tượng: bệnh nan y.
+0.346	0.614	0.349	Tượng ở người: giáo su, làm việc trong linh vực nghệ thuật
+0.305	0.593	0.326	biếu diễn, người đi làm hướng lương trong ngành giải trí.
+0.344	0.569	0.318	Tượng ở sự việc: dục vọng. lòng tham, cò bạc, rượu chè.
+0.346	0.549	0.279	Tượng ở vật: nghệ phẩm, nhạc khí, rượu, cây lớn.
+0.346	0.527	0.349	Tượng ở đất: quán rượu, nơi day khi công, miếu, công ti
+0.305	0.505	0.080	chứng khoán.
+0.346	0.481	0.349	Tượng ở bệnh: gan (tạng can), mặt (đảm), tạng thận, bản
+0.308	0.463	0.033	chân.
+0.346	0.439	0.087	Màu sắc: xanh.
+0.349	0.396	0.092	5.1.10. Cụ Môn
+0.349	0.354	0.346	Ngũ hành Quý thủy, thuộc âm, là sao của Bắc Đấu, là thân cai
+0.305	0.332	0.390	quản miệng lưỡi, hóa khí làm "ám" (che phú), là ý tượng: thị phi, còn
+0.305	0.310	0.326	gọi là "Cách Giác Sát" M A M, là ý tượng: đỗ kị và nghi kị.
+0.346	0.288	0.349	Cự Môn chủ về ngâm lo âu, là tượng trưng cho tranh luận thị
+0.305	0.266	0.228	phi, có tính nói lám nhảm không ngùng.
+0.349	0.244	0.346	Cự Môn nhập cung mệnh, là ý tượng: cuộc đời dễ chuốc thị
+0.305	0.222	0.390	sinh phi, ít họp với lục thân, giỏi đối trả, công việc trổi sụt không ổn
+0.308	0.200	0.300	định, học rộng mà ít tinh, lao tâm nhiêu, thanh tĩnh it.
+0.349	0.178	0.346	Cự Môn là một sao cô độc, chỉ có Lộc Tôn mới giải được tính
+0.308	0.158	0.387	chất này của nó, đại vận hoặc lưu niên đến cung hạn Cự Môn tọa
+0.308	0.111	0.021	548
+0.495	0.113	0.200	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÒA PHÁI

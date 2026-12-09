@@ -1,0 +1,28 @@
+0.275	0.918	0.435	1.1.3.Noi dung trong diem cia Tir Hoa phai la gi？
+0.271	0.878	0.517	Tir Hoa phai co npi dung rit phirc tap, nhung thong thuring
+0.219	0.858	0.487	nhimg li luin chi yttu imng dung trong lic luin doan gim co：
+0.275	0.837	0.506	• Lap thai cuc: ia lap tieu diem de lusn vi mot sur kifn, tic l
+0.216	0.815	0.572	lic muon doan menh van can phai dinh chu de de chon mot cung
+0.216	0.792	0.212	chirc nao d6 lam "dung".
+0.271	0.772	0.517	• Cung chic hodn vi: dE hitu ra ham nghia cia cic cung, ban
+0.216	0.747	0.572	cin phai dot pha su gioi han cua mubi hai cung. de van dung huyen
+0.216	0.725	0.572	nghia thien bitn van hoa cia ching trong lic luan giai chi de minh
+0.215	0.702	0.135	dang quan tim.
+0.279	0.682	0.506	• Phan the dung （im duong）： chi yeu la de phin hang muc
+0.219	0.662	0.565	sur kitn dbi imng, sic la phan chia vai tro "chu" va "khich" cia mot
+0.216	0.637	0.405	sur kitn, cang co nghia Li phin chia "am duong.
+0.216	0.548	0.238	（thudc pham vi"luu nien"）.
+0.271	0.525	0.517	• Phi cung hoa tuong: Lh qug tich cia t hoa plsi tinh, cang la
+0.216	0.503	0.572	I Jugn rit tinh vi uyen do trong Ti H6a phai, la chikc ning djc biet
+0.216	0.482	0.565	xhu chudi mbi quan he gioa chc cung, vi ra hudng di cia menh vin.
+0.271	0.437	0.517	Chc diim quan trong thuit o tren khong th timg dung don
+0.216	0.415	0.572	doc, thifu mot didim nao cang khong dugs, ching la nhimng mic xich
+0.216	0.328	0.572	nhing bac doc di doe qua Nghien ciue Tinh menh hpc va Trung Chau
+0.216	0.305	0.572	Tie Vi Bai st - Tie Hor phai cia ching t6i, nin se khong nhic loi
+0.216	0.283	0.569	nhing noi dung tring Lop gitra Tam Hop phai va Tir Hoa phai di de
+0.216	0.263	0.569	cap trong hai bo sich kf' tren. VE bdi cuc, thir tu nei dung si sip xep
+0.216	0.242	0.572	theo ihir ty phan loai chi de, ma khong theo thir tur tir de dtin khd, vi
+0.212	0.218	0.576	viy trubc tien cac ban can phai doc so qua toin bo mot Ian de biet
+0.212	0.197	0.576	dsi khai mot si guan niem hoin toin khong cs trong Ti Vi Dau s6
+0.216	0.173	0.572	Tam Hop phai, sau d6 doc ki lai nhimg tiet va muc cic ban cin tim
+0.212	0.152	0.045	nreu.

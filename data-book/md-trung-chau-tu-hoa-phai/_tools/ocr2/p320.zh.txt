@@ -1,0 +1,34 @@
+0.305	0.916	0.387	nihur can At la Thien Co Hoa Lic, can Binh la Thien Co Hoa Quyin，
+0.305	0.896	0.346	can Dinh ti Thien Co H6a Khoa, can MBu la Thitn Co H6a Ki.
+0.346	0.848	0.349	（11） Ham nghia cia tinh difu oo len quan den can cung no
+0.305	0.828	0.387	toa thi. Nhur Cu Mon toa cung Tin, khith Cu Min tu H6a Lic, toa
+0.305	0.805	0.390	cung Quy khitin Cur Min tu Hia Quyen, tpa cung Dinh khien Cu
+0.308	0.785	0.385	Min ty H6a Ki. Can cung khic nhau sf phi xuat tie hoa khac nhau，
+0.305	0.763	0.277	duong nhitn se dnh huing diin tinh cia Cu Min.
+0.346	0.719	0.346	（12） Hiam nghia cis tinh difu c6 len quan dih :6 hop tinh he.
+0.305	0.697	0.390	T6 hop tinh he （holc goi tft la~86 horp'， hay 'nh6m sao"）noi opham
+0.308	0.675	0.387	vi rong, nhu nhom sao "Co Nguyft Ding Luong' vh 16 hop tinh he
+0.308	0.652	0.387	“Ti VG Litm" duong nhiin tinh cia ching se khkc nhau. Noi 0
+0.308	0.630	0.385	pham vi nho, cing lh t6 hop tinh he "Ti Vo Litm"， nhumg "Tiu Vi，
+0.308	0.609	0.385	Thien Tudng" vh "Ti Vi. Thit Str duong nhiln tinh cia Tir Vi sel
+0.305	0.588	0.064	khic nhau.
+0.346	0.544	0.349	（13） Ham nghia cia tinh difu co lien quan dihn cikch ouc dac
+0.305	0.522	0.390	bift. Cach cuc dlc bift lh chon ra cic trubng hop rat i6it dep hofe cuc
+0.308	0.500	0.385	ki hung tan trong nhimng 16 hop tinh he ma thinh: Trong Ti V Da
+0.310	0.480	0.385	SE todn thur va Tir Vi Da S5 toin tfy c6 kha nhifu cach cuc. Phuong
+0.308	0.456	0.351	thdc hinh thinb cich cyc dfe bift dpi kli co mly loai nhur saur
+0.346	0.436	0.349	• Dua vho chic 16 hop tinh he hole cic tinh he bitin hba mi
+0.308	0.412	0.313	chon ra cic tnning hop rat tfk dep holc cuc ki hung tin
+0.346	0.392	0.349	• Dua vio su ua ghit giia cic sao de chon ra cac truing hop
+0.310	0.369	0.174	rat tot dep hofc cuc ki hung tan
+0.346	0.348	0.349	- Dua vao nguyin the sinh khsc chf hba cia chc sao, dE chon
+0.308	0.325	0.346	ra cic truing hop sinh phin hay tuong khic che hda din hinh.
+0.346	0.306	0.349	• Dua vao bit cat tinh hobc fuc sft tinh c6 thc ding den chinh
+0.308	0.283	0.359	tinh, de chon ra cic tnving hop rit not dep hofe cuc ki hung tan.
+0.346	0.263	0.349	• Dua vao nir hba fnSm sinh） Lic Quytn Khoa Ki inh huing
+0.308	0.241	0.387	din chinh tinh, de chon ta cic truing hop rat tst dep hoie auc ki
+0.308	0.217	0.056	hung tan.
+0.349	0.175	0.346	（14） Mit ma him nghia cia tinh ditu dugc ting ket trong
+0.310	0.155	0.172	cich bay b6 cic sao b tinh ban
+0.310	0.106	0.021	320
+0.497	0.113	0.197	TRLNG CHAU TO N1 BAU SO-TUHOA PHAI

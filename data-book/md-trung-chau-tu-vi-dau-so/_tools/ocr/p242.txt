@@ -1,0 +1,36 @@
+0.131	0.935	0.723	hành hiệp trượng nghĩa, gặp chuyện bất bình thì lập tức ra tay; cho
+0.131	0.915	0.721	nên tuy tinh tình cứng rắn nhưng cũng được người ta ủng hộ và yêu
+0.131	0.892	0.723	mến. Hơn nữa cần phải có một nghề tùy thân, sau đó có thể lưu lạc
+0.131	0.870	0.134	tha phương.
+0.209	0.848	0.647	Nếu gặp Lộc Tôn và Hóa Lộc, Hóa Quyền, Hóa Khoa hội
+0.131	0.823	0.723	chiêu, lại có Tả Phụ, Hữu Bật, Thiên Khôi, Thiên Việt, thì tuy hiếu
+0.131	0.802	0.725	động, trôi nổi, bất ổn, nhưng cũng chủ về sự nghiệp có thành tích, có
+0.131	0.780	0.725	thể rời xa quê hương để phát triển. Nếu ở nơi sinh ra, tính chất hời
+0.131	0.757	0.725	hợt, hiếu động sẽ biên thành không chuyên một nghề nào, sự nghiệp
+0.131	0.735	0.721	và chức vị luôn thay đối, hoặc hoàn cảnh công tác cũng hay thay đổi.
+0.209	0.711	0.647	Phá Quân an mệnh ở hai cung này, nếu gặp Văn Xương, Văn
+0.133	0.690	0.725	Khúc, là văn sĩ nghèo nàn, thất chi; nếu gặp sát tinh trùng trùng hội
+0.131	0.667	0.727	chiếu, thì một đời cô độc phiêu bạt. Gặp Hóa Ki, Kinh Dương, Đà La
+0.131	0.644	0.727	tụ hội ở cung mệnh, thì chủ về tàn tật, nhưng tính hiếu chiến hung
+0.131	0.623	0.253	dữ vẫn không thay đổi.
+0.209	0.600	0.649	Nữ mệnh dễ trụy lạc phong trần, nhất là khi mệnh ở cung
+0.131	0.576	0.727	Thân thì càng nghiệm, phần nhiều còn có quan hệ hôn nhân không
+0.131	0.555	0.128	chính thức.
+0.205	0.510	0.294	- "Phá Quân, Liêm Trinh"
+0.209	0.485	0.649	Phá Quân và Liêm Trinh đồng độ ở hai cung Mão hoặc Dậu,
+0.131	0.463	0.497	xin tham khảo ở mục "Liêm Trinh, Phá Quân".
+0.205	0.417	0.499	- Phá Quân độc tọa ở hai cung Thìn hoặc Tuất
+0.209	0.395	0.643	Phá Quân độc tọa ở hai cung Thìn hoặc Tuất, đối cung là "Tử
+0.131	0.373	0.719	Vi, Thiên Tướng". Phá Quân một mặt bị kềm chế ở "Thiên La, Địa
+0.131	0.350	0.719	Võng", một mặt lại bị Từ Vi kềm chế, thêm vào đó bản thân Phá
+0.131	0.329	0.721	Quân có bản chất "tướng ở ngoài mặt trận, không thụ mệnh vua", sẽ
+0.131	0.305	0.717	càng phản kháng sự kềm chế của Tử Vi, cho nên kết cấu tinh hệ này
+0.129	0.283	0.324	có nhiều tính cách mâu thuẫn.
+0.207	0.260	0.643	"Mâu thuẫn" ở đây có thể biểu hiện cụ thể ở nhiều phương
+0.131	0.237	0.721	diện. Chí lớn mà tài sơ là một; lí tưởng cao mà không có hành động
+0.131	0.214	0.719	thực tế là hai; thích đầu cơ mạo hiểm mà tính quyết đoán không đủ
+0.129	0.192	0.721	là ba; lúc có Văn Xương. Văn Khúc hội chiếu, ưa thích văn nghệ mà
+0.129	0.171	0.721	nghề nghiệp và chức vị chẳng liên quan gì với văn nghệ là bốn; có
+0.131	0.148	0.719	một nghề sở trường nhưng lại không biểu hiện, đến lúc cần biểu hiện
+0.131	0.104	0.234	KHÂM THIÊN GIÁM BÍ CÁP
+0.805	0.099	0.043	245

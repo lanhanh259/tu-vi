@@ -1,0 +1,32 @@
+0.315	0.919	0.372	hing nguoi o vao truing hop ngupc iai nhu the nao? Da co "Nhj
+0.315	0.901	0.372	iguyft phan boi" tit phaico dha khhe nhau voi -Nhgt Nguyet chinl
+0.349	0.854	0.344	Thai Duong xuat hitn vao ban ngay （tir cung Sinu den cung
+0.308	0.837	0.385	Ngo）， tit rhien Thai Am se toa lac vio ban dem （tir cung Mii den
+0.308	0.813	0.385	cung TD. ci tinh cia ngubi niy khs trong sing: cin truing hop
+0.308	0.791	0.379	“Nhjt Nguyet phin boi"， Dh chi vE nhifu lo nghi, vat va cing nhieu.
+0.367	0.769	0.308	i luan, nguo thuoc cich "Nhit Nguyet phan boi kho
+0.328	0.749	0.346	x thanh tuu, nhumng trong thuc te, o6 rat nhifu danh nhin v/
+0.308	0.726	0.385	phi la thubc nhom menh cich "Nhjt Nguyft phin boi, difu nay）
+0.308	0.705	0.385	khien cho ngubri ta phai nho din clu cs nhin noi "siing ning co thel
+0.308	0.684	0.192	bi dhp cho kem coi"（點能補款 cfn
+0.508	0.684	0.087	Jng bTchue）！
+0.349	0.620	0.346	Ngubi co Nhgt Nguytt o cung vi thich ding thi duing dol sa
+0.308	0.599	0.387	it khd so. Noi -b cung vi thich ding' la chi Thai Duong toa tir cung
+0.310	0.574	0.379	Din den cung Ngo. Thhi Am toa nir cung Thin den cung Ti. Tha
+0.310	0.556	0.379	Duong vi Thai Am tiy theo toa cung. mi c6 ckc tinh hubng, vuong
+0.308	0.532	0.387	tuong, iac him, mat sing （oing cing mfe ll chc sao khic o clc cung
+0.308	0.508	0.385	vi khac nhau cung co tinih trang mieu vuong, lac ham; vi giua thuoc
+0.308	0.488	0.385	tinh nga hanh cia cic sao va thufe tinh nga hanh cia cung vi co moil
+0.305	0.468	0.177	tuong quan sinh khsc che h6a）.
+0.346	0.443	0.346	Trong y tuong co bin, ngubi co Thli Duong mit sing thuing
+0.308	0.423	0.385	thay y chi khong kien dinh, chi sbi nGi nhit thoi holc Nc dfu sitng
+0.305	0.399	0.390	Iic sau lurbi, hio nhodng ma khing co thuc chit. Thuc ra nhing hinh
+0.305	0.379	0.387	dung vi mit trai nay co th noi la binh thuing thay cia con ngubi.
+0.305	0.357	0.387	Liiy truing hop Thii Duong toa cung Tult cis ing X dE Bim vi du
+0.305	0.335	0.387	（xem hinh 28）， c6 the ban se rhin dinh ong ta la "hao nhoang ma
+0.305	0.313	0.390	khong c thuc chat, thuc ra cau hinh dung niy chi c6 thE ap dung o
+0.310	0.290	0.379	'phuong dien tinh than' cua ong ta. Hon nia, tit rat nhieu bieu hier
+0.308	0.269	0.385	cia mfnh tpo co the thiy dupe ong ts khing phli la nguoi co y dhi
+0.305	0.247	0.387	bec nhupe. Nhu viy li luin ve Thii Duong trong Tir Vi Dau S6l
+0.305	0.226	0.387	khong ap dung dugc doi voi dng ta7 Hay la co difu gi do ma ching
+0.305	0.205	0.100	ta chua bish don？

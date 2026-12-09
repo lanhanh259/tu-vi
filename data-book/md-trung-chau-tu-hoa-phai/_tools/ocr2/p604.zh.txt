@@ -1,0 +1,33 @@
+0.349	0.919	0.246	Cung quan Ioc co Liem Trinh, Thien Hink：
+0.349	0.899	0.346	Cung quan lfc lh cung vi khi s5 cia su nghitp, nin truing
+0.308	0.874	0.387	hop nay cing ngim bao co vin de ve phap iuat. Liem Trinh hoa kni
+0.308	0.854	0.387	lam "ti"， Thien Hinh quan vE hinh nguc. ch hai dfu la sao co vin de
+0.305	0.832	0.387	vE luat phip; Nic ching nhip cung quan le cia dai vin hojic luu
+0.305	0.811	0.387	nien rat de dinh dang dein phip luit iGc sing ihp co nghitp, thim dh/
+0.308	0.788	0.387	giy ra tai hoa bat ngo, co the la kitp nan lao nguc. Cho nin neu trong
+0.305	0.768	0.387	cung qunn Kic thay "thiay tugng' nhu tren, khong nien sfng lip c
+0.305	0.744	0.208	nghiep, ma nin di tam huung iuong
+0.346	0.702	0.264	Cung minh holc cung quan Ifc c6 Hoa Khow
+0.346	0.680	0.349	Sao Hoa Khoa o cung menh hole cung quan Ife Bh nguol co
+0.308	0.658	0.385	ch rinh vin nha ke do. nhumg Lm vifc Igi hay qua loa cho xong.
+0.305	0.636	0.387	thuong che dby chi xdu. Neu khdng thiy Nira tap den nguoi thi ral
+0.305	0.614	0.390	kh6 co hanh dong dot phk: do do trong su nghitp duong nhitn kho
+0.305	0.594	0.387	gip tai hoa, quan vin thufn Iot togl y. nhumg nfu di con duing tu
+0.308	0.572	0.387	sdng lap co nghitp thi lai thitu quytt tam titn thd, mdt khi hoi gip
+0.305	0.551	0.387	tro ngai. Lip nic nln "chim sg nk"， len tniin trdnh, tinh cach nay
+0.305	0.529	0.326	duong nhien cing khong thkch hop tu sing lhp co nghitp.
+0.349	0.488	0.313	6.1.6. Ai co the lam them nghe phy de tiog thu nhip？
+0.346	0.443	0.346	Trong Tir Vi Diu S6, cung tis bech la cung vi co thE dodn rol
+0.308	0.421	0.385	nghi nghitp cua menh tpo, con cung quan lc la cung vi chu ve tail
+0.305	0.399	0.387	ning va tiem luc, do do xem xet cung quan lfc co thE dodn ra loail
+0.305	0.375	0.387	nghe phu thich hop. Dudi diy la moe s6 t6 horp soo co the Lam themn
+0.305	0.355	0.159	nghe phu dE ting thu nhip：
+0.349	0.313	0.264	Cung quan l6c c6 Vin Xuong hoic Vin Khic
+0.346	0.290	0.349	Van Xuong hojc Vin Khic deu la sao tai nght, trong tinh
+0.305	0.268	0.390	hinh khong co chinh tinh kh.kc giy anh huimng, c le ching khong co
+0.305	0.246	0.387	hoc van uu ti dic biet gi, nlung trong tay co mot hai tai nang hoj
+0.308	0.226	0.387	nang Iuc ma nguoi khic khing co: vi du nhu co thi viet Lach, hojc co
+0.308	0.204	0.385	giong ca hay. Neu trong cung quan l6c c mjt trong hai sao nay.
+0.308	0.184	0.387	menh tao co the thi lam them nghe phu, vi dy nhu viet lach, ve
+0.308	0.160	0.385	tranh.. hoc lam dien vien ling tEng, ca si phing tra, v.w. diu sel
+0.495	0.116	0.197	TRLNG CHAL TO NI DAESO-TC HOA PHA

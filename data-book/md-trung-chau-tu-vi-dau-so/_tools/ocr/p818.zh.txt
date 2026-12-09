@@ -1,0 +1,35 @@
+0.127	0.935	0.701	tang phing sach cA nhan hokc wh phong thai tieu sal cta ber darh aL
+0.127	0.915	0.703	cha nen rat thkh hurp lam c6 van.co dia vi ma kheng cAn phai phy
+0.127	0.892	0.710	traut sting tar thur ke, hodc thich hurp vel nhorg nehe nehitp tu dw
+0.127	0.874	0.246	wi tinh chuytn nghltp.
+0.207	0.851	0.635	Nfu Bp Van Khdc Hoa Ki cing bay deh, co thE la vanei
+0.129	0.831	0.417	giang h6 hay "hao mdn thanh khdch”*
+0.207	0.786	0.639	*Thai Darmg Thien Lurong' dng do d hai cung Mho hoks
+0.129	0.764	0.719	Dau Thitn Lurong Hoe Khoa, cung tam hop la Thai Am doc toa va
+0.131	0.741	0.719	muon "Thien Ddng, Cu Mon"： nhumg tam phurong nir chinh dfu sAp
+0.129	0.718	0.723	sat tirh. Tinh he naly khong Cain thanh cach auc "Durong Lrong
+0.131	0.697	0.723	Xuong Loe" di co tirh chat canh tranh, dfng thoi do Thien Luong
+0.129	0.675	0.725	sau khi Hba Khoa di gihm bdt tinh chat "co doc va hinh khhc"， wi
+0.127	0.651	0.727	vay sike manh cla Thai Durong cang durps phat huy, gtip rang thanh
+0.129	0.629	0.333	danh va su bifu hifn ban than.
+0.207	0.606	0.649	Tinh he nay thich hop nghien ciu hoc thule. boi vi ban than
+0.133	0.585	0.725	*Thai Am Thitn Luong" cd sic thai gir nguytn thc, nghien cirnu hor
+0.129	0.561	0.729	thuat hie la xic lap nguyen tc holc dinh nghia. Cho nen Thai
+0.131	0.539	0.729	Durong Thien Lurong" khong thien vE vin nghe. di ghp Van Xuong
+0.129	0.515	0.501	ning chi nang cao nang hyc li gidi va khbo ctru.
+0.211	0.493	0.649	NEu co Van Khic Hoa Ki dong do. thi nen nghien ciru hoc
+0.131	0.472	0.680	thust mot cach khbch quan, nfu khong it se co nhifu tranh luin.
+0.207	0.448	0.655	*Thitn Co, Thien Luong" d6ng df & hai cung Thin hoshc Tuat
+0.127	0.426	0.737	（t cung Tuat durpc hoi Loe TOn）， Thitn Lurong H6a Khoa, turong hoi
+0.133	0.403	0.731	Thitn Ddng, Thai Am' va mugn Thai Duong, Cu Mont dE hei
+0.129	0.379	0.057	hop.
+0.209	0.357	0.651	Do d6ng ai voi Thien Co, co tinh chat do du, khong 6n dirh
+0.129	0.334	0.733	cho nen tinh he nay trai nguoc voi tinh he "Thai Durong, Thifn
+0.129	0.311	0.733	Luong'， hurbng ngoai ma khing hudmg noi. Vi vay thich hop vti chc
+0.129	0.288	0.731	nginh nghe nhu qudng ba, quan hf corng cong ngoai vu v.v.. Hba
+0.129	0.264	0.634	Khoa chi wE co danh khi giip co bifu hifn trong clng wlc.
+0.209	0.243	0.651	NEu theo chc ngih nghE noivu. qudn Ei thiet kE,v.v..thi
+0.129	0.219	0.729	cin phai phat huy phong cach ca nhan mot cach dEy di mdri co thanh
+0.129	0.195	0.047	tnu.
+0.125	0.138	0.348	•Na bn bhach cia absh pan bet oa.
+0.131	0.108	0.238	BEAM TEAN CUBM CAP

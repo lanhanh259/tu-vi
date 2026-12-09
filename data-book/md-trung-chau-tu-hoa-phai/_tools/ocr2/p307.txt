@@ -1,0 +1,26 @@
+0.305	0.909	0.387	tính phát ra ngoài và chi số IQ cao hay thấp; cũng xem hình dạng
+0.305	0.891	0.387	ngũ quan, diện mạo bế ngoài, là nơi thế hiện tính di truyên rõ nhất
+0.305	0.865	0.192	cho nên gọi là "cung tướng mạo".
+0.346	0.845	0.349	- Cung phụ mẫu là cung vị tật ách, cũng là cung vị bản thể
+0.305	0.825	0.390	khi cung thiên di lập thái cục; dùng để xem căn cơ lúc ở bên ngoài;
+0.305	0.803	0.390	có liên quan đến cơ hội phát triển ở bên ngoài và ấn tượng của mệnh
+0.305	0.781	0.108	tạo nơi người khác.
+0.344	0.759	0.351	- Cung phụ mẫu là cung vị tải bạch khi cung nô bộc lập thái
+0.305	0.739	0.390	cực; dùng đề xem bạn bè có năng lực tải chính hay không. Cung nô
+0.305	0.717	0.390	bộc cũng là cung vị chúng sinh tướng phảm đại chúng không đặc
+0.305	0.695	0.390	định trong xã hội đêu thuộc vẽ nó. Cho nên tải bạch của xã hội ở
+0.305	0.673	0.390	cung phụ mẫu; cung phụ mẫu còn là nơi tự tập những khách hàng
+0.305	0.652	0.390	tiêu tiên, lúc luận đoán về sự nghiệp, lợi nhuận tăng giảm thế nào thì
+0.305	0.630	0.387	nó là cung trọng điểm; phảm mở tiệm, mở cửa hàng tự kinh doanh
+0.305	0.606	0.195	thì cung này không được bị xung !
+0.346	0.586	0.346	- Cung phụ mẫu là cung vị tử nữ khi cung quan lộc lập thải
+0.308	0.567	0.382	cực: lúc xem về sự nghiệp, nó chủ về co cấu chỉ nhánh, công ti con
+0.305	0.545	0.390	Cung từ nữ cũng là cung vị hoạt động giao tế, phảm sự nghiệp phát
+0.305	0.525	0.390	triển ra bên ngoài ưu hay liệt đều xem cung phụ mẫu, vì vậy cung
+0.305	0.502	0.295	phụ mẫu là cung vị quan hệ công cộng về sự nghiệp.
+0.344	0.480	0.351	- Cung phụ mẫu là cung vị phu thê khi cung điên trạch lập
+0.305	0.458	0.336	thái cục. Cung điên trạch chủ về kho, nhà cửa, bất động sản.
+0.346	0.436	0.349	- Cung phụ mẫu là cung vị huynh đệ khi cung phúc đức lịp
+0.305	0.414	0.390	thái cực dùng đề xem lí tường, quan niệm thành hay bại, ưu liệt thể
+0.305	0.392	0.026	nào.
+0.305	0.109	0.077	THIÊN CƠ LUẬN

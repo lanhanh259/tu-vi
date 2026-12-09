@@ -1,0 +1,59 @@
+0.205	0.934	0.661	Thien Luong nhap mieu d sau cung Ti, Ngo. Thin, Tuat, Dan，
+0.131	0.912	0.732	Mao2; thira vugng o hai cung Stru Mui; Van Khic nhap mieu d ba
+0.129	0.890	0.734	cung Ti, Dau, Stru, thira vuong G ba cung Dan Mao Mui; cho nen ca
+0.129	0.867	0.673	hai sao deu thuoc cung mieu vurong. la ba cung Siru, Mao, Mui.
+0.203	0.844	0.658	Thien Luong d cung Siru, Mui la doc toa, doi cung la Thien
+0.129	0.822	0.735	Co. Thien Luong ocung Mao at co Thai Duong dong do.So sanh hai
+0.127	0.799	0.736	ket cau nay thi truong hop "Thai Duong. Thien Luong" dong do la
+0.127	0.776	0.736	uu. Liic Thien Luong va Thien Co chieu Ian nhau, tinh cach cua
+0.127	0.756	0.431	Thien Luong se hoi co doc va hinh khac.
+0.201	0.729	0.664	C6 quyet noi： "Van Khic va Thien Luong dong cung, chirc vi
+0.125	0.708	0.731	den Dai Cuong." Day la can cir cua "Vin Luong chain ki cach"
+0.125	0.684	0.738	Nguoi doi Minh chi rang： "Hai sao cing an menh & cung Ngo la
+0.125	0.661	0.739	thugng cach, cung Dain la ke do." Nhumg khong phai vay, bdi vi van
+0.125	0.639	0.740	Khiic d cung Ngo thi lac ham, d cung Dain chi thuoc cung nhan; tuy
+0.125	0.615	0.740	Thien Luong nhap mifu cing khong cach nao nhd Van Khic d6ng
+0.125	0.592	0.324	cung ma tang them surc manh.
+0.125	0.551	0.088	SVNGHIEP
+0.273	0.551	0.126	TGAOHOU
+0.448	0.550	0.041	NGO
+0.493	0.552	0.087	THIEN DI
+0.643	0.550	0.119	MUI TAT ACH
+0.805	0.549	0.052	THAN
+0.127	0.538	0.123	Thdi Duong vrmg
+0.308	0.538	0.111	Pht Quln mifu
+0.501	0.539	0.094	Thitn Coham
+0.692	0.536	0.074	Ti Vi vromk
+0.692	0.525	0.090	Thitn Phi binl
+0.123	0.480	0.103	DIEN TRACH
+0.259	0.480	0.039	THIN
+0.310	0.477	0.166	Ngudi sinh gid Dau
+0.684	0.480	0.084	TAI BACH
+0.819	0.480	0.039	DAU
+0.127	0.467	0.095	Va Khic miku
+0.686	0.467	0.105	Thui Am ney
+0.123	0.409	0.086	PHUCDUC
+0.257	0.409	0.043	MAO
+0.686	0.411	0.055	TU NG
+0.805	0.411	0.049	TUAT
+0.125	0.395	0.113	Thiln Dbng mitu
+0.686	0.398	0.113	Tham Langmd
+0.140	0.336	0.047	HU MA
+0.259	0.336	0.041	DAN
+0.306	0.336	0.057	MENH
+0.450	0.341	0.138	SUU |HUYNH DE
+0.663	0.340	0.088	TI PHUTH！
+0.821	0.340	0.035	HOI
+0.140	0.326	0.064	r Sttmi
+0.310	0.323	0.136	Thitn Lurong vepmy
+0.505	0.326	0.103	Litm Trinh bimh
+0.694	0.328	0.085	y Mba vurcm
+0.310	0.312	0.068	van Khic
+0.505	0.314	0.113	Thita Turbng mid
+0.456	0.263	0.078	H.105
+0.195	0.221	0.670	Thien Luong & thdi ca dai la giam sat ngu sir （Dai Cuong），
+0.125	0.198	0.740	them vao do, gp Vin Khic khong nhing lam tang vi phong thai
+0.123	0.140	0.743	* V& vin ae mifu han, Vwong Dinh Chi noi co mhidu cbf mAu thusn vfl cAc baing tra
+0.125	0.116	0.726	mtfu bam cia ong ma ching tbi da trinh bay trong tiet "Cac Bao mifu ham" 6chooog .
+0.471	0.087	0.394	TRUNG CHAUTU VI BAU SO-TAM HOP PHAI
+0.121	0.076	0.039	448

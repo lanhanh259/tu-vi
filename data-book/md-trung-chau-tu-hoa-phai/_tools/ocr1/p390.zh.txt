@@ -1,0 +1,32 @@
+0.268	0.918	0.517	Vo chong it song chung voi nhau, sinh hoat tinh giao khong
+0.208	0.897	0.086	hoadifu.
+0.268	0.875	0.431	Di co tinh nhan & ben ngoai, nhitu dao hoa thi phi.
+0.275	0.828	0.379	Cung tat ich phi Hoa Ki nhap cung phu the：
+0.271	0.808	0.483	Sur nghitp khong kitm dugc tien, vifc lam khong 6n dinh.
+0.271	0.785	0.520	Va chong sinh hoat tinh giao khong hoa dieu, suic khbe ciia
+0.208	0.765	0.227	nguoi phai ngau hoi kem.
+0.279	0.718	0.353	Cung tit ach phi H6a Ki nhap cung tirnir
+0.275	0.698	0.513	Duyen phin bacvdi con cai, day di con theo kifu tam trang
+0.212	0.677	0.416	hoa, rit nghiem khhs, ma cang qus chitu chuong.
+0.268	0.653	0.520	Sinh hoat tinh giao nhieu, dE co dio hoa, dio hoa theo kifu
+0.212	0.630	0.160	ning ve nhue duc.
+0.268	0.610	0.524	Ra ngoii di gip tai hoa, di mhc benh liy nhitm qua duing
+0.212	0.585	0.082	tinh duc.
+0.271	0.563	0.398	Nar menh nen cin than, d& bi luru sdin, trwy thal.
+0.271	0.542	0.461	Cong vifc hay sur nghitp kho kitim tfen, kh6 phat tritn.
+0.275	0.495	0.387	Cung tit ach phi Hoa Ki nhap cung tai bach：
+0.268	0.473	0.520	Li ngui c tam co khb luong, khid xem trong tfen bac, se vi
+0.212	0.453	0.253	bin thin ma tri muu tinh ke.
+0.275	0.430	0.509	Chi ra nhitu ma thu vio it, tfen bac khong thuan Joi, nd Ius
+0.216	0.408	0.357	Kitim tien, vl kitm tfen ma ton hai stirc khbe.
+0.268	0.385	0.461	Di mic benh tfem Sn, thuing vi sinh beinh ma pha tai.
+0.271	0.365	0.517	Nam menh vi benh ma hao tai: nir menh kiim tien trong
+0.216	0.343	0.491	nginh gisi tri, tinh duc manh, co nhitu nhu chu vi tinh duc.
+0.271	0.298	0.208	Cung tit ach tu Hoa Ki：
+0.271	0.278	0.513	Co thet om ytu, de mic binh man tinh hote am tat trien mien，
+0.212	0.255	0.576	nhung khong dot ngot phat benh nghiem trong, kh6 mac beinh
+0.216	0.232	0.268	truyitn nhitm hay benh ung thur.
+0.268	0.210	0.517	La nguoi thang than, khong c tam co, dthu oe img bien
+0.212	0.188	0.338	khong lanh le, tam trang khong on dinh.
+0.271	0.165	0.357	Tinh tinh hoi ki quai, khong tin ai thai qus.
+0.268	0.145	0.520	Bung da khong coi mo, tu tu trloi, c l6c se vilei ich cia bin

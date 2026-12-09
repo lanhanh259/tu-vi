@@ -1,0 +1,31 @@
+0.212	0.918	0.535	7.9.TU HOA HAU THIEN NHAP CUNG VA XUNG CUNG
+0.271	0.872	0.520	Cung menh phi tie hoa, la mot loai hanh vi doi dai. Ki nhip
+0.212	0.852	0.580	cung nio la "mdc no". "dinh vao" cung do. Ki xung cung la vo
+0.212	0.827	0.175	duyen voi cung do.
+0.268	0.785	0.513	7.9.1.Hign turgng phi hoa o cung tam hop mfnh, tai, quan
+0.271	0.742	0.520	Trudc tien ching ta tim hifu tir goc di cac cung menh, tai.
+0.212	0.718	0.580	quan. Pham cung phi Hoa Ki nhap cung nao do, la c6 ham y "dinh
+0.212	0.698	0.390	vho" cung niy. se vit va vi"mhe no" cung do.
+0.268	0.653	0.409	（1） Cung menh phi H6a Ki nhip cung tai bach：
+0.271	0.630	0.520	Cung menh phi Hon Ki nhip cung tai bach, bieu thi ngudi
+0.212	0.608	0.580	nay phai di kitm tfen, chay theo tfen, nhung titn thi bon chin mi
+0.216	0.585	0.576	ngubi tsi hai chin, chay the nio cang khong dusi theo kip. Mau
+0.216	0.563	0.572	ngubi niy xem nhe tfen bac, cang khong co tfen, di kifim duoc tien
+0.212	0.542	0.580	cling khong gitr duoc. Minh too cang khd ban ron vit vh, do khong
+0.212	0.518	0.580	xem trong tin bac, md con phai di kidim tfin, vi vay thude menh cach
+0.212	0.497	0.190	vit va, khiong c titn.
+0.264	0.473	0.528	Neiu li ngvbi sinh nim Glip, cung tai bach c Hon Ki［nam
+0.212	0.450	0.580	sinkl toa thd, cung menh Lal pli Hon Ki nhap cung thi bach, bifu thi
+0.212	0.430	0.257	ngubi niy co tien ma keo kiet.
+0.268	0.407	0.520	Neiu la nguci sinh nam Canh, cung tai bach co Hon Loc ［nam
+0.212	0.383	0.576	sinkj toa thi, con cung menh phi Hon Ki nhip cung ti bach, bitu thi
+0.212	0.362	0.353	ngubi niy co tftn vi xem trong titn bgc.
+0.271	0.317	0.405	（2） Cung menh phi Hoa Ki nhap cung quan lic：
+0.275	0.297	0.509	Chi ve ngudi nay "mic no" cong vifc, xem trong sur nghitp，
+0.212	0.268	0.428	nlhst dinh phai dtikeimn tfitn.nhst dinh phai b6n bo.
+0.271	0.228	0.230	（3） Cung menh tu H6a Ki：
+0.268	0.207	0.524	Chi ve neu xay ra chuyen khong hay thi ban than deu huing
+0.212	0.183	0.576	chiu, la nguoi thien luong, cho nen “cii gi to”， "chi gi c6 Ioi" deu
+0.212	0.162	0.576	cho ngubi khac, ngoai ra, menh tao con thubc mau nguoi co chap
+0.212	0.140	0.097	dieu thifn.
+0.212	0.092	0.152	KHAM THIFS IINGIM

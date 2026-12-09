@@ -1,0 +1,36 @@
+0.129	0.935	0.723	nhung lai cam thay trong rong. Neu cung dien trach hoac cung phu
+0.129	0.913	0.723	the, cung tir nir khong cat turong thi dE co nai dau vi nguoi phoi ngau
+0.129	0.890	0.723	hay con cai bi hinh khac ton hai; hoac co con gai ma khong co con
+0.129	0.867	0.725	trai; hoac phai ket hon lan nira moi soing voi nhau den bac dau, doi
+0.129	0.844	0.271	nguoi kho dugc hoan mi.
+0.209	0.823	0.647	Neu cat tinh it ma sat tinh nhieu, thi doi ngudi thieu an dinh.
+0.129	0.799	0.725	Tur sat cing chieu, thi uu diem cia Thien Phi mat het, bien thanh
+0.131	0.776	0.725	nguoi gioi lap muru, thich xao tra. Hoi hop them Thien Dieu, chu ve
+0.131	0.754	0.199	thu doan am muu.
+0.209	0.732	0.647	Trong xa hoi hien dai, nir menh co cach cuc nay ciing co the
+0.131	0.709	0.725	tro thanh nhan vat lanh dao trong Lanh vuc chinh tri, kinh doanh；
+0.131	0.686	0.723	nhung phain nhieu hon nhan khong duoc li turong may, thich nhimg
+0.131	0.664	0.725	cong vifc lat vat, tin min, nho nhat hoac thuong mang chong trong
+0.131	0.642	0.725	nhing vifc nha. Neu chong phuc ting la do tai tri khong bang ban
+0.131	0.618	0.727	than menh tao. Nhumg nhimg khuyet diem nay khong lom, co the
+0.131	0.596	0.179	khac phucdugc.
+0.205	0.551	0.239	•"Thien Phi, Tir vi"
+0.207	0.528	0.649	"Thien Phi, Tir Vi" dong do d hai cung Dan hoac Than, xin
+0.131	0.505	0.402	tham khao d muc"Tir Vi, Thien Phir.
+0.205	0.460	0.493	- Thien Phi doc toa d hai cung Mao hoic Dau
+0.209	0.438	0.647	Thien Phi doc toa d hai cung Mao hoac Dau, dbi cung la "vi
+0.131	0.414	0.727	Khic, That Sar"； cung tai bach muon "Liem Trinh, Tham Lang" da
+0.131	0.392	0.727	an cung; cung su nghifp la Thien Tuong. Khi an menh o cung Dau，
+0.131	0.370	0.723	Thien Phi thira vurong gip Thien Turdng thi nhap mieu; con khi an
+0.131	0.348	0.728	menh d cung Mao, Thien Phi va Thien Tuong chi dicdja. So sanh
+0.133	0.324	0.723	tinh chat cia hai cung, durong nhien an menh & cung Dau thi uu hon.
+0.133	0.301	0.721	Trong Dau S6, Thien Phi va Thien Tuong la'sao doi"， khi gip nhau
+0.133	0.280	0.474	thi sirc manh cia chiing arh hubmg Ian nhau.
+0.209	0.257	0.645	Tinh he cua ban cung, chi ve ua yen on va bao thi, thich
+0.131	0.234	0.723	hurong thu, nhumng thieu pham cach dac biet. Nhung do anh hubng
+0.133	0.212	0.721	cia "Vi Khic, That Sat" d doi cung, nen co lic kh6 ma an dinh, hoic
+0.131	0.190	0.664	co hifn turong "khong vifc gi dang ma cir phai bon ba ban rfn".
+0.209	0.169	0.643	Thien Phi Hoa Khoa chi vE co danh du, uy tin; bat ke kinh
+0.133	0.145	0.717	doanh buon ban hay lam vifc cho nha nubc, deu cd the hubmg danh
+0.131	0.100	0.234	KHAM THIEN GIAMBI CAP
+0.801	0.097	0.045	217

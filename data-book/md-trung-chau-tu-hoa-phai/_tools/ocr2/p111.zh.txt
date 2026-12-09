@@ -1,0 +1,32 @@
+0.300	0.919	0.387	kha cao ngudi co mnfnh toa cung Din va cung Hot, goi cung Din la
+0.300	0.899	0.390	“son diu”山頻 （diu ngon niij）， con goi Hoi la "yetu dja” 卖地 （dat
+0.300	0.877	0.387	trong yeu）. Tikc la noi, nam ni toa minh o hai cung vi nay thuing la
+0.300	0.854	0.387	phi quy song toin. Bit luin nam ni. ch tinh dix Lap, si co tao thic Ion
+0.300	0.833	0.390	Lao; cho nin gip ngubi cung minh toa lac o cung Din hojc cung
+0.300	0.811	0.390	Hoi, thi khiong nen xemn thuing, co the ho se thanh dai phi gia, hosc
+0.300	0.790	0.100	co thanih turu lom
+0.341	0.749	0.341	2.1.5, Uu khuyft dilm cia che chinh tiah ldc & cung mfnh
+0.341	0.709	0.349	Trong s5 chke sao Kn nid cin Tir Vi Dfu S6 co stic anh hudng Km
+0.300	0.687	0.387	nihat Bh nhom so cip 1, gim 14 dhinh tinth L Tie Vi. Thuin Co, Thai
+0.300	0.665	0.387	Duomg, Vi Khnic, Thiln ESng, Likm Trinh, Thitn Phi, Thii Am, Tham
+0.300	0.641	0.333	Lang Cu Min, Thiin Tubng Thutn Luone, Thit Stt Fd Quln
+0.341	0.621	0.349	Trong cung mfnh co thE la mfe chinh tinh toa thi, hai chinh
+0.303	0.598	0.387	tinh cing toa thd, hosc wo chinh difu. D/ cuing nhuge cia chc sao
+0.300	0.576	0.390	trong cung minh la y oi trong yeu iuc lujn gili menh bin, nhung
+0.300	0.552	0.387	cung Khong duoc Lay cac sao toa iac o cung menh ce gial coin mor
+0.300	0.532	0.387	cich vo gioi han, mi cin phli mang chc toin bo chc sao nhu chinh
+0.300	0.510	0.390	tinh, hung tinh, cit tinh, phu tinh, va te hoa trong cung menh tgo
+0.303	0.487	0.390	（hinh mot su len quin, valdung hop vot cuc nga hanh cia merb
+0.303	0.466	0.382	ban （thuy nhi cuc, moc tam cuc, kim tir cuc, tho ngu cuc, hoa luc cuc）
+0.300	0.444	0.387	moi co the dura ra lufn dodn mit cich tinh te. Dudi day lh tom tat wu
+0.300	0.424	0.338	khuyet difm cia chc chinh tinb toa thd cung mtnh, nhu sau：
+0.344	0.386	0.141	Tu Vi doc toa thu menk
+0.341	0.362	0.292	• Uu diem: Ving ving t trong co ning luc quan li
+0.341	0.343	0.333	- Khuyet diem: Chi quan, ua Nng quyen, d& tin loi noi xiu
+0.341	0.300	0.162	Thien Co dic tpa thi mfnk：
+0.341	0.276	0.349	• Uu diem: Nhay ben, co ning luc quan sit. gioi co munu va
+0.303	0.256	0.059	nang ii tri.
+0.341	0.236	0.338	•Khuyet difm: C6 moi ni ci, gibi bifn lusn, ua khoe manh.
+0.341	0.192	0.179	Thai Duong dpc tpa thi minh：
+0.341	0.170	0.349	• Uu difm: Nhift tinh, kinkng khki, hifu thujn, cham lo cho
+0.303	0.148	0.051	gia dinh.

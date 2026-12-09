@@ -1,0 +1,27 @@
+0.216	0.915	0.063	H11231 08
+0.338	0.915	0.063	T1 MENH
+0.747	0.915	0.033	THLAN
+0.509	0.902	0.063	HieN Tees
+0.480	0.648	0.045	H.21
+0.275	0.603	0.517	Qus trinh Hoa Khoa lai tu H6a Khoa, duong nhien se theo
+0.212	0.582	0.580	cach thic cia Thai Am: se khong kho hinh dung chch tieu xai coa ba
+0.216	0.557	0.175	T trong dai vin nay.
+0.275	0.513	0.245	（4） Cung phu the ty Hoa Ki：
+0.271	0.490	0.520	Neu mang nhang hien tuong xay ra cua cung phu the ty hoa
+0.216	0.468	0.576	de lam dfeu kiin thinh Iap quan he vg chiong, thi ban da hifu y
+0.212	0.445	0.580	nghia cia cung phu the tur hoa. Noi mot cach khdc, nguoi khong col
+0.212	0.423	0.580	tam li va hanh vi phin khing, hogc nguoi menh lim phac lin se
+0.212	0.400	0.584	khong roi vho "hoan cinh dJc bigt" niy, tdre se khong co co hoi
+0.216	0.378	0.576	thinh nguori phoi ngiu cta minh tao. Cung phu the tur hba, doi voi
+0.212	0.357	0.584	ngubi ph6i ngau Ih "bi bdre bach". "chang dang dimng". hose "hoin
+0.216	0.333	0.580	canh khicn phai nhur vay"； cho nen hon nhan cia menh tao v6 hinh
+0.212	0.312	0.584	trung da bi "hon che". NEu cung phu the tur H6a Ki, la g tuong: co
+0.212	0.290	0.584	the se ket hon muon, con c6 nguy co khong duy tri hon nhan dugc
+0.212	0.267	0.584	lau. Duong nhien, co nguoi vin hon nhan chi hoi suy cho khong qua
+0.212	0.245	0.584	suy, nen Iic sap lay nhau, thay co thai do phan img qus kich liet. vi
+0.212	0.222	0.580	vay ma bo chay; day la dai hanh trong bat hanh, vin de la, co hon
+0.216	0.200	0.580	nhan nhur vay se khien cho nguoi ay cam thay ding tiec, khong cach
+0.212	0.178	0.584	nao xoa diu nai dau trong tam hon. Nhung dimg & Isp truong cua
+0.212	0.157	0.584	menh tao ma noi. se co cach nhin dinh khac, co thE la: gap nguoi
+0.216	0.133	0.580	khong tot, hoic doi turgng khong biet tran quy tinh yeu va hanh
+0.212	0.085	0.037	504

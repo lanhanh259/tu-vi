@@ -1,0 +1,33 @@
+0.212	0.918	0.572	khác, làm việc lại không nắm được trọng điểm, sẽ rất vất vả, dễ
+0.212	0.893	0.572	mang bệnh nghè nghiệp, công việc hay sự nghiệp đều có thành tích
+0.212	0.872	0.454	kém, vận kinh doanh không tốt, phải gượng chống đõ.
+0.271	0.850	0.513	Công việc không có cơ hội tốt, dễ phạm tiểu nhân, kiện tụng.
+0.212	0.827	0.063	thị phi.
+0.275	0.805	0.253	Công việc có nhiều biển động.
+0.275	0.760	0.394	Cung quan lộc phi Hóa Kị nhập cung thiên di:
+0.275	0.737	0.509	Nên đi làm hưởng lương, không nên sáng lập cơ nghiệp.
+0.219	0.715	0.498	công việc có nhiêu áp lực, thường bị tắc nghẽn, gặp nguy co.
+0.275	0.692	0.517	Nên làm công tác ngoại vụ, làm công tác nội vụ sẽ gặp nhiêu
+0.219	0.670	0.067	thị phi.
+0.275	0.648	0.517	Thường vì công việc mà phải bôn ba ở bên ngoài, nên đi xa
+0.219	0.628	0.323	tìm hướng phát triến sẽ thuận lợi hơn.
+0.286	0.605	0.498	Công việc bận rộn, thường biến động thu nhập ít, vận trình
+0.227	0.583	0.279	hăn nhiều không được thuận lợi.
+0.283	0.537	0.379	Cung quan lộc phi Hóa Kị nhập cung nô bộc:
+0.283	0.515	0.502	Công việc hay sự nghiệp đều khó có thành tựu, dễ bị bạn bở
+0.219	0.493	0.264	ảnh hưởng, bị bạn bè chơi xấu.
+0.279	0.470	0.506	Dễ bị bạn bè giật nọ, thành quả do vất và khố sở làm ra dễ bì
+0.223	0.450	0.561	bạn bè hoặc cấp trên đoạt mất, tiên kiếm được đều rơi vào tủi người
+0.218	0.425	0.059	khác.
+0.271	0.403	0.520	Dễ phạm tiếu nhân, gốp nguy cơ về tải chính, sinh kẽ gia
+0.219	0.382	0.130	đình bị tốn hại.
+0.271	0.355	0.520	Đi làm hưởng lương, khó hòa hợp với cấp trên, tình trạng noi
+0.219	0.335	0.390	làm việc (công ti...) không được tốt cho lắm. •
+0.279	0.267	0.223	Cung quan lộc tự Hóa Kị:
+0.279	0.245	0.509	Công việc hay sự nghiệp đều không ốn định, không có bối
+0.216	0.223	0.576	cảnh tốt, nơi làm việc (công ti...) dễ bị phá sản, đóng cửa; thường
+0.216	0.200	0.197	hay thay đổi công việc.
+0.275	0.178	0.513	Tâm nhin thiển cận, khó kiẽm tiên, không thế thành tựu sự
+0.216	0.155	0.572	nghiệp, lớn, cũng khó sảng lập cơ nghiệp, khó giữ được thành quả,
+0.219	0.133	0.257	thích hợp đi làm hưởng lương.
+0.751	0.082	0.033	425

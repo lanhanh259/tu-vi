@@ -1,0 +1,36 @@
+0.197	0.937	0.610	Vi Khic khong ua Hba Loc trong "Thien La, Dia Vong”
+0.117	0.914	0.737	bi Hoa Loc troi bugc, khien mat di hing tam trang chi, se vi chut ho
+0.119	0.890	0.735	danh chut Igi nho ma khong nghi den tieh thu. Nhumng lai va Hoa
+0.117	0.868	0.497	Quyen, khien doi nguti co bieu hien it nhieu.
+0.199	0.845	0.320	Trong "Thien La, Dia Vong”.
+0.505	0.842	0.353	“. Vi Khic Hoa QuyEn hay Bip
+0.117	0.821	0.741	sat tinh dau co the kich thich chi phain dau, nhumg tinh chat khic
+0.117	0.796	0.739	nhau. Hoa QuyEn thi lam tang long tranh thi quyEn Iurc, vi vay ma
+0.119	0.773	0.740	duong doi de di hon; neu gap Hoa Tinh, Kinh Durong thi duong doi
+0.117	0.750	0.743	se kha gap genh, phai trai qua nhieu song gi6 trac tro moi thanh tuu.
+0.119	0.727	0.739	NEu co Da La dong do, thi trai lai, se de bien thanh nguoi hay lan
+0.117	0.702	0.743	Iitra, cau tha. Cho nen Vi Khiic co Da La ding cung, rat nen dung
+0.117	0.680	0.448	nghe chuyin mon de an than lap nghisp.
+0.199	0.658	0.663	Vi Khic Hba Khoa d trong "Thien La, Dia Vong" chang duor
+0.117	0.634	0.745	Igi ich gii gep sat tinh dong do, chi vE co tieing tam 6n ao; khong gip
+0.117	0.610	0.674	sat tinh thi thich hop lam vifc trong lanh vuc kinh te tai chinh.
+0.199	0.586	0.661	Vi Khic d hai cung Thin hoac Tuat, neu co Ta Phu, Hiru Bat，
+0.117	0.563	0.743	Thien Khoi, Thien Viet, Van Xurong Van Khic vay chieu, hpi hop
+0.117	0.541	0.745	hay ding d6, lai gap them Hoa Loc, Hba Quyin, Hoa Khoa la toi
+0.115	0.515	0.746	thugng cach. NEu Vi Khic Hoa Ki hosc Tham Lang Hoa Kj d daa
+0.117	0.496	0.739	cung, lai gap Kinh Duong, Da La, ma khing co sao phu ta, sao lc vi
+0.117	0.471	0.739	Thien Tho hda giai, thi chi vE lic tre bi tai nan benh at rat nang cac
+0.117	0.447	0.741	sao sat hung ty tap, lai hoi hop voi cac sao khong tot cia cung Phuc
+0.117	0.423	0.744	dirc, co nguy co yEu mang. NEu dugc song lau, thi den vian trung
+0.117	0.400	0.526	nien hay van nien mti cam thay thuan lgi toai y.
+0.199	0.378	0.666	Nit menh Vi Khic, khong ua nhap "Thien La, Dia Vong"；du
+0.115	0.353	0.750	co cac sao cat tu tap,cing e la tinh cam vo chong thieu dam am; neu
+0.117	0.331	0.754	sat tinh tu tap o cung menh, tudi tre dubng doi gap gEnh, bat dac chi，
+0.117	0.305	0.393	con co nguy co luan lac phong tran.
+0.199	0.283	0.670	Cung menh cia dai han hoic luu nien gip Vi Khic tga hai
+0.117	0.259	0.754	cung Thin hoac Tuat, thong thurong, phai trhi qua kh6 khan rai moi
+0.117	0.235	0.754	thuan loi, vi vay gap phai chuyen khang nhuy cing khong dugc nan
+0.117	0.211	0.754	long. Cap Vi Khic Hba Ki. de phong co tranh chaip vi tien bac how
+0.117	0.186	0.752	tai vat bi trom, trong lam an thi chi ve tiEn bac xoay chuyen kho
+0.119	0.161	0.068	khan.
+0.119	0.065	0.248	KHAM THIEN GIAM BICAP

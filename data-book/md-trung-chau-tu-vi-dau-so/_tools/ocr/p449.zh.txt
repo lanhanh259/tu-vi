@@ -1,0 +1,37 @@
+0.127	0.934	0.732	nhieu khau quyet, nhu "Co Luong Ta Hir Xuong Khic hoi, van thi
+0.127	0.911	0.735	quy hien vo thi trung luong”（机染左右昌曲会，文力费显武忠良Co
+0.127	0.889	0.732	Lrong Ta Hinu Xirong Khiic hoi,oan vi quyj hieh wii trung hcong）； "Thien
+0.127	0.867	0.734	Ca Thien Luomg dong cung Thin Tuat, at co nghe cao tiy than"
+0.125	0.842	0.734	（天机天染同宫辰成，必有高艺随身 Thin Ca Thien Lurong dong cung
+0.127	0.818	0.733	Thin Tuil. tai hinu cao nghe ruy thin）； "Co Lrong hoi hop gidi ban viec
+0.125	0.797	0.738	binh”（机梁会合善谈兵 Co Luong hoi hop thien dam binh）；"Thien Co，
+0.125	0.774	0.736	Thien Luong cing thi menh a cung Thin hoic Tuat, them sao cat thi
+0.125	0.752	0.735	giau sang, an lanh, neu gip Kinh Duong, Da La va sao khong, thi
+0.125	0.730	0.740	nen lam tang nhan,daosi."（机梁同在辰成守命，加吉啦，富貴慈祥，
+0.125	0.707	0.738	若遇羊陀空曜，偏宜僧道 Ca Liong ding tai Thin Tuat thil menh, gin cat
+0.125	0.683	0.738	dieu. phii quaj tir ting, nhuoc ng6 Duong Di Khong dieu, thien nghiting
+0.125	0.661	0.045	dno）
+0.199	0.638	0.662	Thuc ra t6 hop "Thien Co, Thien Luong" chi chi ve thich
+0.123	0.614	0.737	chuyen la doi, gioi bien luan, gioi bieu hien, hon nira phain nhieu hia
+0.125	0.591	0.737	theo y kieh cia nguoi khac. Trong thdi co dai, co the la ngudi co tai
+0.125	0.567	0.735	tranh bien sang choi thi khong nhieu, thurong gap nhat la van nhan
+0.125	0.544	0.738	dam luan binh phap, cho nen moi co thuyet "Co Luong hoi hgp gioi
+0.125	0.523	0.154	ban viec binh"
+0.201	0.498	0.661	Vuong Dinh Chi sau khi so sanh, thi xem trong thuyet "at co
+0.125	0.475	0.737	nghe cao tiy than". "Nghe cao" d day la chi tay nghe gibi. Trong thoi
+0.125	0.451	0.739	hien dai, nguoi thuoc to hop tinh he nay thich hop hoc dien toan，
+0.125	0.429	0.269	hoac lam kiem toan vien.
+0.195	0.382	0.290	- Quyen Sat Hba Loc cach
+0.197	0.360	0.666	"QuyEn sat Hoa Loc cach" tirc la Kinh Duong hoic Da La va
+0.125	0.339	0.741	Hoa Tinh toa menh nhap mieu. Trong do lay truong hop Kinh
+0.125	0.315	0.740	Duong va Hba Tinh d cung menh thi tat hon truong hop Ba La va
+0.125	0.290	0.539	Hoa Tinh & cung menh （Xem hinh 108）.Ca ca noi：
+0.203	0.265	0.181	三煞加临庙旺宫，
+0.201	0.242	0.183	性情剛猛宸英雄，
+0.203	0.219	0.181	几番险地都经过，
+0.203	0.196	0.181	凜凛威权众罕同.
+0.201	0.172	0.111	Phien am：
+0.201	0.149	0.354	Tam sht gia lam mieiu wugng cung，
+0.201	0.127	0.389	Tinh tinh cuong mainh chain ank hing，
+0.475	0.089	0.392	TRUNG CHAU TU VI BAUSO-TAM HOP PHAI
+0.127	0.076	0.037	452

@@ -1,0 +1,36 @@
+0.308	0.919	0.387	vi deim nghich dein "6"， viy cung dien trach va cung phu tihe theo Ha
+0.308	0.899	0.387	D5 noi la "nhat luc cing tong' . giia hai cung c6 khi truong tuong
+0.308	0.875	0.026	imng
+0.344	0.854	0.351	Neu cung difn trach La cung vi "I' thi cung tai bach la cung
+0.308	0.833	0.387	vi diim nghich den "8'， cung tai bach la cung vi "huyit tinh"cia cung
+0.308	0.813	0.059	dien trach，
+0.349	0.791	0.346	Cung ditn trach, cung mfnh, cung tir nit, cung thien di, la tir
+0.308	0.769	0.303	chinh cia cung difn trachu s chinh la "the, la tinh".
+0.346	0.747	0.349	Cung quan We, cung huynh de, cung tit ach la tam phuong
+0.308	0.726	0.310	cin cung diin trach: tam phuong lh -dung". h"dimg".
+0.346	0.704	0.351	Cung vi "khi s6' cia cung dien trach lh cung sat ach, cung
+0.308	0.682	0.308	dien trach cing lh cung vi"khi so cia cung huynh de.
+0.349	0.660	0.346	Muoi hai cung chis ra bin cung va doi cung, cung dien trach
+0.308	0.638	0.387	I bin cung thi cung tir ni Lh doil cung "difn tir hop lai thinh thail
+0.308	0.618	0.223	cvc. tuytin tir diin Ih tuythn bilin ding：，
+0.349	0.576	0.236	2.10.2. Huyin aghis cia cung din trgch
+0.349	0.530	0.346	Cha ~gia' * thoi xza lh "dgi gie dinh'， trong thoi dal 66 su
+0.308	0.508	0.387	Hi Di Trin Doin sding， "gia" lh "nga dpi ddng duing"， Coi gia dinh
+0.308	0.487	0.387	tih trin xuding Liy din ong Lam trung tim cia gia dinh, khing gi6ng.
+0.305	0.465	0.354	kifiu gia dinh thoi hitn dai thong thuing chi lA -wfu gia dinh".
+0.349	0.443	0.346	*Gia" trong mfnh bin Ti Vi Diu S5 lh cung diin trach. Ket
+0.308	0.421	0.390	ciu phiin cimg cia "gia" la bat dong sin. Lim sao phin biet bat dong
+0.308	0.399	0.387	sin trong cung difn trach lh Win hay rho? Chc ban ds biet thir eg
+0.308	0.378	0.387	manh yfu: Tir Vi, Thien Phi > Thii Duong, Thii Am > Vi Khic>
+0.308	0.355	0.387	That Sht, Phi Quin, Tham Lang > Thitn Co, Thitn Lurong, Thien
+0.308	0.332	0.387	DSng Thien Tuing, Liim Trinh, Cu Min > Vin Xurong, Van Khic
+0.308	0.311	0.390	Ta Phu, Hinu Bat Tinh quan trong cia thir ty niy, ngogi trir ding de
+0.310	0.288	0.385	uan dodn ning luc hoa giai tai ach va sy an nguy trong menh vin，
+0.308	0.269	0.385	con ding dE phan biet bat ding sin Iim hay nho, nhieu hay it, tirc la
+0.308	0.244	0.387	ding dE uic lupng gih tri. Nhung che ban ding cho raing chi dua
+0.308	0.222	0.387	vio chc seo i cung din trach thi co the dinh gis duoc bat ding sin
+0.308	0.204	0.387	co gis tri the nio. Chc sao xuit hitn o cung diln urach, noi vE Tphan
+0.308	0.178	0.387	cimg"， ching chi mang j nghia tuong tnumg va khong Phai chi cin
+0.308	0.162	0.387	cir chi yeu viao chc sao d cung diln trach, vinfu cung Gitn trach va
+0.308	0.116	0.077	Tus co usN
+0.669	0.109	0.021	279

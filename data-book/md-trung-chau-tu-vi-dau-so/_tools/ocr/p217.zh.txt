@@ -1,0 +1,36 @@
+0.136	0.935	0.618	khi bi that nghiep, roi dan den tam tinh phien muon bat an.
+0.207	0.892	0.129	（8） Thai Am
+0.207	0.847	0.651	Trong 12 cung d tinh ban, Thai Am co 6 cung vi dong do voi
+0.133	0.824	0.725	cac sao khac; con 6 cung vi thi doc tpa nhu cung Mao, Thin, Ti, Dau，
+0.133	0.801	0.723	Tuat, va Hoi. Do tiay theo & cung nao trong tinh ban ma Thai Am
+0.131	0.779	0.727	sinh bieh hoa ra khac nhau, vi vay nen can cur cung vi ma xem xet
+0.133	0.756	0.199	mot cach tong hgp.
+0.207	0.736	0.649	Theo bi truyen aia phai Trung Chau, Thai Am & 12 cung deu
+0.131	0.711	0.725	co ten goi rieng va tinh chat dac biet cua no nhu liet ke duoi day, tuy
+0.131	0.690	0.725	lic luan doan thurc te cain phai linh hoat, nhung van co the ding de
+0.131	0.667	0.121	tham khao.
+0.205	0.645	0.655	Thien Co 天姬 la Thai Am & cung Ti. Chi vE nguti suy nghi
+0.131	0.621	0.723	sau sac, gibi muru lugc, co noi tai, hay quyen bieh. Thong thuomng chi
+0.131	0.597	0.446	vEnam menh phi quy, nir menh vinh hoa.
+0.205	0.577	0.653	Thien Kha 天库 la Thai Am d cung Siru. Thai Duong va Thai
+0.133	0.553	0.721	Am tuong hoi t ban cung, chi ve tinh tinh hao sang, tuy co luic bifu
+0.131	0.530	0.725	hifn chot am chot duong, lic thi tich cuc, luic thi tieu cuc, nhumng van
+0.131	0.506	0.154	dugc quan I6c.
+0.205	0.486	0.654	Thien Mupi 天味 la Thai Am d cung Dan. Lic nay mat troi
+0.131	0.462	0.723	mdi moc, Thai Am mat sang, cho nen chi va tinh hay do du, phan
+0.129	0.438	0.696	imng sai lam, hanh dong khong mang lai hieu qua tot cho ban than.
+0.203	0.418	0.653	Phan B6i反背 la Thai Am & cung Mao. Ca nhan cho rang chi
+0.129	0.393	0.727	vE dai phd, nhung phai gip cac sao cat hoa Loc, Quyen, Khoa moi
+0.131	0.371	0.064	ding.
+0.205	0.349	0.653	Thien Thurong 天常 la Thai Am & cung Thin, mat trang mat
+0.129	0.325	0.727	hao quang, von chi ve bat Igi. Nhumg neu ban cung dugc cac sao
+0.131	0.302	0.723	thubc hanh kim dong do hoic turong hoi nhu Da La, Thien Khdc; hay
+0.131	0.280	0.723	durgc Hoa Loc, Hoa Quyan, Hba Khoa hoi chieu, goi la "Am tinh
+0.131	0.257	0.474	nhap thd cach"， co the nam duoc quyen binh.
+0.205	0.236	0.651	Thien The 天休la Thai Am & cung Ti, con goi la "That Difn"
+0.133	0.213	0.723	失殿，chi vE dE mac banh tat d mat, hoic can thi, loan thi, lba mat.
+0.131	0.190	0.725	Nir menh chi vE co chong ma hiru danh va thuc, thuong di xa，
+0.131	0.167	0.725	khong & nha; hoac lay chong la vi ngudi ma lay chir khong phai vi
+0.133	0.144	0.721	mu6n co gia dinh ma lay. Neu co Hba L6c, Hoa QuyEn, Hoa Khoa thi
+0.131	0.099	0.035	220
+0.468	0.100	0.388	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

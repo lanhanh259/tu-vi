@@ -1,0 +1,34 @@
+0.305	0.913	0.388	inn ap nsot ngio hay lh "mnu din bi' sit khi ding ding? Ben musin
+0.305	0.889	0.387	bitt nguii iy nghi gi vE minh, thi phai xemn xet cung tai bach, vi cung
+0.308	0.866	0.385	tai bach i cung vi phu the cua cung phu the, tic la nguii phoi ngau
+0.308	0.847	0.385	（nie hinh anh minh tao） trong long cia ngubi pho ngau cua meninl
+0.308	0.823	0.385	tpo. NEu trong cung co6 H6a Lie la chi vE nguih iy cam thiy ban col
+0.321	0.784	0.371	nenet Eiy cam thity bo ol phong im ians rons cung cs Hio
+0.308	0.756	0.387	Khoa Ia chi vE nguoi iiy cim thay ban co phong thai vin nhi; trong
+0.308	0.732	0.387	cung co Hoa Ki.. ding IK.， dai khki la di co cim thiy tot cing
+0.308	0.712	0.387	ching din diu. Cho nin mnuSin bift trong Jong cia "mdt nir kia
+0.310	0.690	0.385	nghi gi vE ban, lh mot phu na sot hay lh nguoi dan oh hung dG, thim
+0.310	0.668	0.385	chi coi Lh "cop chi"， ban co thf tham khio 5 hop sao trong cung tai
+0.308	0.648	0.033	bach.
+0.351	0.603	0.128	Ti Vio cung tai bedr
+0.349	0.582	0.346	Ti Vi l ae tinh, khong gitn mi co uy, Cai bifu cho quyfn uy
+0.310	0.561	0.382	vo thuong. Neu trong cung tal bech cua ban co Tur Vi, co le ban s
+0.310	0.539	0.382	cam thay minh la ngutt diu ding, biel quan tim chlm sdc ngudl
+0.308	0.519	0.387	khic, co dirc tinh cia phu ni truyen thding Lin tri thire cia phu na
+0.308	0.497	0.387	hien dat... Nhung thuc ra trong kong cua chong hay tinh nhin, ban
+0.308	0.473	0.387	chinh la phin bin cia Tir Hi that hiu, con bin thin ho chi lh mot ten
+0.308	0.451	0.387	thai gihm nho nhot, subt ngiy phll tung cau "Lio Phit gia cht|
+0.308	0.429	0.385	tuing/". co th ban mudin phin bua ring tinh khi cia minh rat s6t）
+0.308	0.407	0.385	rat it khi giin di. Duong nhitn, dieu nay c6 the lh sur thuc tuyet doi）
+0.308	0.386	0.387	neu co nguot dam choc giin Lao Fhit gia, dai khai da bi chem dau
+0.308	0.365	0.046	1u r5i
+0.351	0.320	0.149	Pha Quin o cung ti back
+0.349	0.300	0.344	Bin thin la mgt phin cia b6 ba Sit Phs Tham, Phi Quin Gal
+0.308	0.276	0.387	bieu cho tinh pha hogi vo trit ty va thi dung chi moi, con dai bifu
+0.310	0.256	0.382	cho su phin no phi li tinh NEu cung thi bach cia ban c6 Phs Quin，
+0.308	0.232	0.385	ve co ban trong ling cia "mjt niza kia' ban gibing nhu qua bom
+0.308	0.210	0.387	chua ni co uy luc cupc ki, nhung khing biet se no lic nao. Tinh ninin
+0.310	0.189	0.385	ma giong nhu qus bom chura ni, khing dupc cham vao ma cing
+0.310	0.168	0.382	duroe doi di moi ngiy deu phbi cinih gibi cin thin va cfu Trol khin
+0.308	0.145	0.387	Phat phu ho cho binlh an vo su. Nhung roi cing c6 ngiy "tring s6"！
+0.669	0.096	0.021	701

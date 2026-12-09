@@ -1,0 +1,37 @@
+0.310	0.914	0.385	con Loc Ton ro ring labi Kinh Duong va Di La gihp cung "pha cuc
+0.310	0.894	0.385	cia Lie TOn phai do tu H6o Ki nfu ty H6a Ki khing o trong cung bi
+0.310	0.874	0.387	Kinh Duong va Da La din gihp, thi nst xaiu lin lon, va chi bi Kinh
+0.308	0.852	0.390	Duong va Di La kiem che. Y tuong cia truing hop nay gi6ng nhu o
+0.310	0.830	0.385	trong hai cing vi vay ngubi cung tai bgch c6 Lic Ton, goi la c6 "thin
+0.310	0.808	0.385	tai tieu khi"， vi thieu tinh chi ding xust kich, nhung the thi thi rat
+0.310	0.786	0.359	manh, y tuong khsc voi H6a Lic la co thifn duyin giao kit rjng.
+0.349	0.764	0.349	Nguoi theo nghitp budn bin mudn lam Gng chu, neu khong
+0.308	0.744	0.387	c chi hubng, tham vong via khi d6 cia 6ng chi thi du co tien de khai
+0.308	0.722	0.387	nghitp, thi cang chi uGng cong vit vi mi thoi. Mudin bitt chi hubng
+0.308	0.700	0.387	tham vong va khi do cin phai xem xet cic sao o cung quan I6c. M04
+0.308	0.678	0.387	ngubi nhu nhuoc, sg diu so dubi mh di lim cinh sst, lam quin nhin，
+0.310	0.657	0.382	Tam sao di ndng luc dim nhifm chic trac mudn mot nguii tho beg
+0.308	0.636	0.387	di lam gido su, khong nhing hai cho con em, mi ho con Ih sft thu
+0.308	0.613	0.387	cia nhimg bfc anh thi mai sau! Cho ntn cung quan Ibe con goi la
+0.308	0.591	0.385	"cung vi khi s6"， mang cung vi khi s5 umg dung vio chc cung khac，
+0.308	0.569	0.387	la chi tri hanh vi tao tac cia cung d6. Vi viy mudn dinh nghia ding
+0.308	0.547	0.387	din cung thi boch, trude tien cfn phii thch sii va dinh ro chirc ning
+0.308	0.524	0.387	cia cung quan Ife. Cung thi bach Ih cung giao dich, la cina ngo doil
+0.308	0.502	0.387	ngogl cia cung mfnh, chi cia ngo niy co vho ml cing co ra, nen dly
+0.305	0.480	0.390	khong phai La thu hep de chi lujn dodn vf nghf nghitp. mi con kiem
+0.308	0.460	0.308	xem chch doi nhan xir the, thai db tieu xhi tien va li tal.
+0.349	0.436	0.346	Tien co the noi la nguSn gfe cis moi ding Iuc, trong minh
+0.308	0.416	0.387	ban Ti Vi Dfu S5, cung co lien quan din tifn bac khong chi c6 cung
+0.308	0.392	0.385	tai bach, nhumng cung thi bach lh tiefp cin nhat voi vin dE ten bac. Col
+0.305	0.370	0.390	cung tai bach la cira ngo giao dich, tic lh tram giao dich xuat nhap
+0.308	0.347	0.385	tien bac, cic sao trong cung tai bach la bieu thi phurong thirc ttep xud
+0.308	0.327	0.377	tiEn bac, cing co the xem n6 li mbe loai "tra gis" de doi liy tien bac，
+0.346	0.303	0.349	Gib thiet cung tai bech co Cu Min l chi vE ding mitng
+0.305	0.283	0.390	Iubi, khaiu tai de kitim tifn; nhung Cu Min rat co the se Hba Lic
+0.305	0.261	0.390	Hoa Quyen hay H6a Ki the thi phuong thic muru sinh cia nhimng
+0.305	0.241	0.390	nguoi nay se khac nhau rat nhieu, cing co the ding ching dE luin
+0.305	0.219	0.233	gini menh tao thich hop Lam nghe gi nhat
+0.346	0.197	0.346	Neu cung thi bech la -Thai Duong, Thai Am" cing toa thil，
+0.305	0.173	0.387	thi mit nio minh tao cing suy nghi tinh todn chu dio, se thuc hien
+0.305	0.155	0.390	nhiem vu mit cach nghiem tic. Vi tinh he "Nhgt, Nguyer ding
+0.669	0.106	0.021	207

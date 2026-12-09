@@ -1,0 +1,34 @@
+0.346	0.918	0.349	Ti Vi din dgo chc sao: Thitn Co, Thai Duong, Vi Khic，
+0.308	0.897	0.387	Thien DSng via Liem Trink con Thitn Phi din dso cic sso: Thai Am，
+0.308	0.875	0.387	Tham Lang, Cu Mon, Thitn Tuing, Thitn Luomg, Thiat Sit va Pha
+0.308	0.852	0.387	Quin, Thufc tinh ngi hanh cia Tir Vila Ki tha, Thien Phi la duong
+0.308	0.832	0.390	th6, cin Thien Luong la duong tho. Tinh chat cia ngu hanh tha
+0.308	0.810	0.387	khong co tinh xam pham, ma la yin tinh, hop thuan, vimng vang. Ti
+0.308	0.788	0.385	quan difm sao thufc hanh th6 khing c6 H6a Ki co the biet duroc, ba
+0.308	0.766	0.387	sao Ti Vi, Thien Phi, Thien Luog co cing dung ap che hojc lam
+0.305	0.744	0.390	cho thong suot doi vol sao ding cung bi H6a Kj nhap vio. Bat lufn la
+0.308	0.724	0.385	Ap chf hay liam cho thong subit. dfu lh df gili trir tuong hung ach
+0.308	0.702	0.387	Phuong thdre cda TU Vi lh tich oyc, cing c6 him y lh ap che; con
+0.308	0.678	0.387	Thien Pha thi bao dung, khikhn cho su c5 khdng kukh dgl. Tir Vi va
+0.308	0.658	0.387	Thitn Phi co the phit huy diy di uu thf to lin aia minh dE ap chel
+0.305	0.636	0.390	hay bao dung, cho nin se khitn chuyen Iin hba nhd, chuyen nho hoa
+0.305	0.614	0.390	thinh khong. Nhumng Thifn Luong thi phai ding todn bo sdirc manh
+0.308	0.591	0.387	dE hoa giai tai ach, co thE ndi Thitn Luong i phong tuyfin bao ve su
+0.308	0.569	0.385	an nguy va ton nghiem cua cuoc song. Cong dung tri nan giai acy
+0.308	0.552	0.387	cia Thitn Luong Ih bit ngufn tir thude tinh nga hinh MSu th6 （tha
+0.305	0.525	0.390	Khikc Hoa KI thdy）. Clng do Thitn Long thuds tinh he chi dong
+0.308	0.507	0.387	khong phai bi dong. nen y tuong v nghe nghitp cia Thien Luong
+0.308	0.485	0.385	thuing la: cin sat, kifm sft, difu tra vitn, hofc lh nhan vien tu
+0.305	0.463	0.390	phap phu trich hba giai, v.v- cing lh co him y thuing hay gip
+0.305	0.443	0.185	chuyfn rbe roi, thi phi nguy nan
+0.346	0.380	0.349	Thien Luong o cung mfnh lh ngubi c6 thai d6 vimg vang
+0.305	0.359	0.390	khong hoi hot. c6 phong thii cia danh si. Lic Thiin Luong Hba Lix
+0.305	0.337	0.390	thuing thuring se c6 tinh trang qus thii phing khoe khoang huinh
+0.305	0.316	0.390	hoang: cho khong phai la phit tai, hay vi tken mi khith cho ngudi. ta
+0.308	0.295	0.387	roi loan: con lam cho li tinh cia Thitn Luong kem chit cam tinh, ket
+0.305	0.273	0.390	qud nby se khith cho con ngubi thuc dung cia Thitn Luong thoat li
+0.308	0.251	0.387	"qug tich thuring ngiy". H6o Lix la "duc vong'，vi vay nguii Thien
+0.305	0.229	0.390	Luong Hoa Loc tihi menih khong lanh Ning, Ling l, ma se mang tinh
+0.305	0.209	0.390	chat thuan hanh. tho （khong c6 khi kim） ra dE bsfu det, nen se thai
+0.308	0.187	0.387	phong, khoe khoang, huerh hoang, trai ngups woi tinh chat thien
+0.305	0.167	0.390	phii co bin cia Thien Luong, Nhumg hin chst cia Thien Luong H6a

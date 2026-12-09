@@ -1,0 +1,36 @@
+0.201	0.936	0.655	Q dai van hoac luu rien ma gAp ket cau tinh he nay, thi ner
+0.125	0.914	0.735	chon sach lurac tao dung uy tin （bao gom thurong hieu va tin nhiem）
+0.125	0.892	0.109	la tot nhat
+0.201	0.846	0.659	Thai Durong doc tga & hai cung Thin hoac Tuat: doi nhau vdi
+0.127	0.823	0.731	Thai Am; cung tam hop la Cu Mon dbc tga Hoa Loc, va "Thien
+0.127	0.801	0.733	Ding Thien Luomg"： cung menh con d6ng thoi gap Kinh Duong Da
+0.127	0.776	0.368	La holc dong d6 voi Kinh Duong
+0.203	0.754	0.655	Thai Durong Hoa Quyin d hai cung nay do, tuy co ning Iuc
+0.127	0.732	0.731	aot pha "Thien La, Dia Ving"， nhung lai thuong vi vay ma hi sinh
+0.127	0.709	0.733	hanh phic hon nhan. Thai Am va Thai Duong doi nhau, cing vinhu
+0.129	0.687	0.731	binh aang trong h8n nhan: nhumg mat khi Thai Duong Hba QuyEn，
+0.127	0.664	0.670	lap hirc xay ra xung dot. Nhat la ni menh. can hru tam y vinay.
+0.203	0.643	0.657	Thai Duong Hba QuyEn a cung Thin co nhieu "trieu khi" （khi
+0.129	0.618	0.729	ban ngay）， nhan sinh quan kha coi md, tich cuc, dong thoi cung de
+0.131	0.596	0.727	thich img vti xu the phat trien thay dBi cia xa hoi: Thai Duong Hoa
+0.131	0.574	0.727	Quytn o cung Tuat lai c6 nhieu "mo khi" （khi ban dem）， bieu hien
+0.133	0.550	0.725	dinh chi quan auyc ning kh6 thich img vGi suy chuyen bithn cia hoan
+0.136	0.528	0.725	canh, cho nen Hic vin han khong cat hurong hay co cam giac"khong
+0.138	0.506	0.355	BAp thoir, d& bitn thanh tieu cyc..
+0.211	0.484	0.647	O lnu nien hay dai vin ma gip ket cau sao kieu nay, trong xa
+0.142	0.460	0.719	hoi hien dal, nen muon Iuc cia ngudi ngoai qudc （hay nguti d
+0.142	0.438	0.721	Phurong xa） dE tihn thi. O trong gibi hoc thuat thi nen phat bitu hay
+0.141	0.417	0.307	diln giang dE ning cao diav.
+0.214	0.372	0.649	Thai Duong dic toa, Hba Quytn 6 hai cung Ti hoic Hoi, aai
+0.135	0.348	0.725	nhau voi Cu Mon dbc toa Hba Lac; cung tam hop la Thien Luong
+0.135	0.327	0.724	doc toa va Thai Am doc toa. 0 cung Ti con Bap Loc T6n, vi viay wu
+0.133	0.303	0.725	hon a cung Hgi, la Thai Duong lac ham. Thai Duong cung Ti, chi
+0.133	0.281	0.725	vE c6 tai lanh dao rat manh, dong thori menh lenh cing khien cho
+0.133	0.258	0.725	nguoni ta vui ve nghe theo. Thai Duong cung Hoi thi chi nen Igi
+0.133	0.235	0.725	dung sirc manh cua Thien Luong lui ve phong thu, hoic giir nguyen
+0.131	0.212	0.725	cuC dien hien co, khong nen mo rong. Ngubi kinh doanh Iam an nen
+0.131	0.189	0.727	chi y tao dung thurong hitu; ngubi trong gion hoc thuat hoic gio
+0.131	0.169	0.729	Chuyen nehitp thi nen chi y cong hitn trong lanh vuc cia minh. d
+0.131	0.146	0.473	dai van hofc hnu nien cing co cing mot y vi.
+0.129	0.100	0.039	42
+0.468	0.100	0.390	TRUNG CHAU TU MI DAU BO-TAM HOP PHAI

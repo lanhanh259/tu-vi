@@ -1,0 +1,35 @@
+0.308	0.919	0.387	truyẽn bá, quảng cáo, quan hệ công cộng, pháp luật, thời trang, kim
+0.308	0.901	0.205	cương, đá quý, trang hoàng, thiêt kẽ.
+0.349	0.855	0.164	Cung tải bạch có Thiên Phủ:
+0.349	0.835	0.346	Thiên Phù là "kho tiên", chường quản lí tài bạch và điên
+0.308	0.813	0.387	trạch, vận "thiên tài" (tiên thu nhập không thường xuyên) khá tốt.
+0.308	0.791	0.387	khéo tích lũy, tuy rất thương tiên, nhưng không hẹp hòi, rất biết điều
+0.308	0.769	0.387	tiết chỉ thu. Bất luận làm công việc gì, làm nghề gì, cũng đều có
+0.308	0.749	0.387	nguồn tiên không gián đoạn, thích đầu tư vào những thứ giữ được
+0.308	0.727	0.387	nguyên giá trị, ít bị ảnh hưởng lên xuống của thị trường như bãt
+0.308	0.705	0.387	động sản, kim cương. đã quý, đỗ cố, hoặc chứng khoán có giá tri.
+0.308	0.684	0.387	v.v... Thiên Phù căn thận bảo thủ, nặng tâm lí phòng vệ, thiếu tinh
+0.308	0.662	0.387	thân mạo hiểm, nhưng giòi giữ thành quả, không thích hợp kinh
+0.308	0.643	0.387	doanh buôn bán, tốt nhất là nên làm việc cho cơ cấu lớn hoặc đơn vị
+0.305	0.620	0.141	công. là nhân tài quản lí.
+0.349	0.577	0.154	Cung tải bạch có Thái Ảm:
+0.349	0.556	0.346	Thái Ảm cũng là sao tiến tải, tuy xem trọng sinh hoạt tinh
+0.308	0.532	0.387	thần và không chú ý lầm về tiến bạc, nhưng lại rất biết quản lí tài
+0.308	0.510	0.387	chính, thích mua bất động sản hoặc đất đai, cũng giỏi để tích lây
+0.305	0.488	0.390	tiến, có thể nói là cao thủ trong việc lấy tiến để ra tiến, lấy lợi lôi cuốn
+0.308	0.470	0.387	lợi. Nếu Thái Âm ở cung tải bạch lại cư ở cung vượng (Dậu, Tuất.
+0.305	0.446	0.390	Họi, Tỉ, Sửu), là nguồn tiến ổn định, có thế làm những nghề nghiệp
+0.308	0.424	0.387	có tính phục vụ, đại lí thương phẩm, bác sĩ y tá, thời trang , làm đẹp.
+0.305	0.402	0.203	giáo đục, nghệ thuật sáng tác, v.v....
+0.349	0.360	0.167	Cung tài bạch có Tham Lang
+0.349	0.338	0.346	Tham Lang là sao đào hoa, ắt đa tài đa nghệ: nó còn là sao tri
+0.305	0.315	0.390	tuệ, cơ hội và chủ về vận thiên tài (tức tiên thu nhập không thường
+0.305	0.293	0.390	xuyên); giỏi giao tế, xử sự khéo đưa đấy, rất có tính đầu co, nặng tâm
+0.305	0.271	0.390	lí toan tính, có ý chí phấn đầu; làm những công việc liên quan đến
+0.305	0.249	0.387	ấm thực, giải trí, nghệ thuật biểu diễn, quán rượu, hoặc du lịch, khu
+0.305	0.227	0.390	nghĩ mát, quán bar, v.v... tháy đều có thể phát triên. Tham Lang có
+0.305	0.204	0.390	tính khai sáng, tiếp nhận được quan niệm mới, phảm những nghé
+0.305	0.185	0.390	nghiệp dẫn đầu trảo lưu cho đến kí thuật chuyên nghiệp đêu rất
+0.305	0.162	0.059	thích hợp.
+0.305	0.120	0.077	THIÊN CƠ LUẬN
+0.667	0.113	0.021	235

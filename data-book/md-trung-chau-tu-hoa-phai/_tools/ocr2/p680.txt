@@ -1,0 +1,33 @@
+0.308	0.919	0.390	thuận lợi toại ý. Phụ nữ có các sao dương cương thủ mệnh rất nhiêu
+0.305	0.899	0.223	khả năng lấy chống nhỏ tuổi hơn mình.
+0.349	0.857	0.203	6.3.11. Vợ chông không xứng đôi?
+0.349	0.815	0.346	Rất nhiêu đôi bạn tinh hay vọ chông bẽ ngoài trông rất xứng
+0.305	0.791	0.390	đôi, nhưng sau cùng lại chia tay trong sự ngạc nhiên của mọi người.
+0.305	0.771	0.390	Thực ra, người bình thường đều chỉ nhìn bề ngoài của sự việc mã
+0.308	0.749	0.387	thôi, hạnh phúc thật sự lại không ở cái bề ngoài xứng đôi hay không.
+0.305	0.726	0.390	mà tính cách của đương sự mới là điều tối quan trọng. Vậy tố hợp
+0.305	0.705	0.336	sao của nam nữ như thế nảo mới xứng đôi trong hôn nhân?
+0.349	0.663	0.221	Nữ mệnh Thái Dương tọa cung mệnh:
+0.349	0.640	0.346	Nhất là phụ nữ có Thải Dương ở cung vượng thủ mệnh, phân
+0.308	0.618	0.387	nhiêu, bất kế tải năng hay năng lực đều không thua đản ông, không
+0.308	0.599	0.387	những hiểu thuận, chấm lo cho gia đình còn rất nhiệt tinh, trong
+0.305	0.577	0.387	nghề nghiệp có thể sánh vai với đản ông để tác chiến, cũng rất có chủ
+0.305	0.554	0.390	kiến, có thế độc lập phần đầiu; nhưng trong chuyện kinh doanh tinh
+0.305	0.534	0.390	cảm hôn nhân, họ lại thường săp nhiều rắc rồi. Vì nỗ lực kiếm tiên
+0.308	0.510	0.387	để người nhà có cuộc sống vật chất tốt hơn, có thể quả chuyên chủ
+0.308	0.488	0.387	vào sự nghiệp, nên sự nghiệp sẽ thành công hơn chống rất nhiêu, nữ
+0.305	0.466	0.390	cường nam nhược, trong tinh hình này, người chống rõ ràng chuyện
+0.308	0.443	0.387	gi cũng không bằng nằng, trong một xã hội bảo thủ phương Đông
+0.305	0.423	0.390	trọng nam khinh nữ, luôn cường điệu người chống phải thành tựu
+0.305	0.401	0.354	hơn người vợ, rất có thể dẫn đến tâm li khô chịu cho phía nam.
+0.349	0.359	0.169	Nữ mệnh Thất Sát thủ mệnh:
+0.349	0.335	0.346	Nàng là người túc trí đa muu, chủ quan và ở thế mạnh, là mầu
+0.305	0.313	0.387	phụ nữ mạnh mề không chịu thua đàn ông; về tính cách cũng thuộc loại
+0.305	0.291	0.387	nặng lí tinh hơn cảm tính, không giỏi trong chuyện tình trường nhỉ nữ.
+0.308	0.269	0.387	Nhưng mẫu người mà nàng yêu hoặc để chiếm được trái tim của nàng
+0.305	0.247	0.387	rất có thể là người có khí chất nam nhí hay một người đàn ông tuấn tú,
+0.305	0.227	0.387	biết quan tảm chăm sóc và dịu dàng. Biểu hiện bế ngoài hoặc về cá tính.
+0.308	0.204	0.387	có thể hai người có một khoảng cách khá xa, mà phong cách hành sự
+0.308	0.182	0.387	của hai người cũng rất khác nhau, bãt kế thể nảo, nhiều chỗ ở hai người
+0.308	0.163	0.262	đều dễ khiến cho người kia cảm thấy không họp.
+0.495	0.120	0.197	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHẢI

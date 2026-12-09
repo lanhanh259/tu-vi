@@ -1,0 +1,33 @@
+0.209	0.936	0.380	文昌顺数至生日；退后一步是思光.
+0.209	0.911	0.380	文曲顺数至生日；退后一步天贵方.
+0.207	0.887	0.653	Van Xuomg thun s6' chi sinh nhat; thoai hau nhat bo thi An
+0.131	0.860	0.070	Qunng
+0.207	0.841	0.655	Vin Khic thuan so chi sinh nhat thoai hau nhat bo Thien Quj
+0.129	0.814	0.078	phirong
+0.207	0.794	0.121	Dich nghia：
+0.205	0.773	0.655	Van Xuong dem thuan den ngay sinh; lui lai mot cung la An
+0.129	0.736	0.729	CuanB van Khnie dEimn thuan deh ngay sinh: 1i lai mor cung la Thien
+0.127	0.701	0.060	Quy.
+0.203	0.659	0.210	1.8.38 An menh chi
+0.201	0.635	0.511	Khau quyet an menh chi theo chi cia nam sinh.
+0.201	0.610	0.138	Nguyen van：
+0.203	0.589	0.187	子属贪狼丑亥门；
+0.203	0.565	0.187	寅成生人属禄存.
+0.203	0.539	0.185	卯酉属文已未式；
+0.201	0.515	0.189	辰中廉宿午破军.
+0.199	0.490	0.343	Ti thubc Tham Lang Sinu Hoi mon；
+0.199	0.467	0.347	Din Tunt sinh nhan thufc Loc Ton.
+0.199	0.444	0.316	Mao Diu thube Vin Ti Mii Vi；
+0.199	0.419	0.343	Thin Thin Lim ti Ngo Pha Quan.
+0.199	0.396	0.121	Dich nghia：
+0.199	0.373	0.661	Ti thuGc Tham Lang, Siru Hoi la Cu Mon; Dan Tuat thupc Loc
+0.127	0.353	0.049	Ton.
+0.193	0.326	0.670	Mio Dau thuic Van, Ti Mui thuoc Vi; Thin Than la Liem，
+0.127	0.307	0.187	Nge la Pha Quan.
+0.193	0.259	0.665	VE phuong phap an menh chi, con cd thuyet an theo chi cia
+0.125	0.239	0.128	cung menh.
+0.197	0.193	0.208	1.8.39.An thain chi
+0.199	0.169	0.501	KhSu quyet an than chi theo chi cia nim sinh.
+0.201	0.148	0.142	NguyEn van：
+0.123	0.090	0.035	92
+0.456	0.089	0.402	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI

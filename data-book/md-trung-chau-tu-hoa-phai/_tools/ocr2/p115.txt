@@ -1,0 +1,32 @@
+0.344	0.919	0.351	- Khuyết điểm: Cô tịch, thiếu nhẫn nại, hay đố kị, ưa tính toán |
+0.305	0.897	0.036	so đo.
+0.346	0.854	0.215	Thái Dương, Thiên Lương thủ mệnh:
+0.346	0.833	0.349	- Ưu điểm: Nhiệt tâm, hay lo cho người khác, năng lực lập kể
+0.305	0.811	0.218	hoạch không tệ, quan hệ giao tẽ rất tốt.
+0.346	0.790	0.349	- Khuyết điểm: Hấp tấp, nóng nãy, ưa làm cao, lời nói dễ
+0.305	0.769	0.062	chuốc oán.
+0.346	0.732	0.190	Thái Dương. Thải Âm thủ mệnh:
+0.344	0.710	0.351	- Ưu điểm: Cần kiệm, nhiệt tâm, tâm tư tế nhị, có tính nhằn
+0.305	0.687	0.149	nại, có năng lực thích ứng.
+0.344	0.668	0.351	- Khuyết điểm: Tăm trạng hay thay đãi, lúc nóng lúc lạnh, tư
+0.305	0.643	0.082	tâm khá nặng.
+0.346	0.603	0.190	Thái Dương. Cự Môn thủ mệnh:
+0.346	0.579	0.349	- Ưu điểm: Trung thực, chân thành, có mưu lược, giòi ứng
+0.305	0.559	0.121	biến, nhiều toan tính.
+0.346	0.537	0.349	- Khuyết điểm: Nặng tâm lí đầu co, đa nghỉ, nói chuyện dễ
+0.305	0.513	0.159	làm tốn thương người khác.
+0.346	0.468	0.197	Vũ Khúc, Thiên Tưởng thủ mệnh:
+0.346	0.446	0.349	- Ưu điểm: Thông minh, nhiệt tâm, nghiêm túc, cấn thận, giỏi
+0.305	0.426	0.031	lí tài.
+0.349	0.401	0.341	• Khuyết điểm: Ưa can thiếp vào chuyện của người khác, xem
+0.308	0.380	0.321	trọng tiên bạc quả đảng, tính ưa khiêu khích, hay thay đổi.
+0.346	0.343	0.169	Vũ Khúc, Thất Sát thủ mệnh:
+0.346	0.322	0.346	- Ưu điểm: Tích cực tiến thủ, kiên trì với lí tưởng và quan
+0.305	0.300	0.279	niệm của mình, trung thành với chức vị của mình.
+0.346	0.278	0.326	- Khuyết điểm: Chủ quan, cố chấp, không biết quyền biến.
+0.346	0.236	0.179	Vũ Khúc, Phá Quân thủ mệnh:
+0.346	0.212	0.349	- Ưu điểm: Siêng năng, nỗ lực, nhiều toan tính, giỏi vận dụng
+0.305	0.190	0.093	quan hệ giao từ.
+0.344	0.168	0.349	- Khuyết điễm: Cổ chấp, ưa tranh giảnh, tham lam không biết
+0.308	0.150	0.028	chán
+0.305	0.116	0.077	THIÊN CƠ LUÂN

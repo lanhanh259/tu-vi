@@ -1,0 +1,28 @@
+0.216	0.920	0.576	đễ ý đến chuyện viết giấy nợ hoặc thế chấp. (Xin xem thêm mục liên|
+0.216	0.897	0.193	quan trong chương 6)
+0.208	0.762	0.450	có thể được hưởng tiên của hoặc di sản của cha mẹ.
+0.275	0.720	0.401	Cung huynh đệ phí Hóa Lộc nhập cung tử nữ:
+0.275	0.698	0.517	Chị em dâu sống hòa mục với nhau, gia đình vui vẻ hạnh
+0.216	0.677	0.580	phúc, anh chị em bận rộn trong sự nghiệp, thường đi xa, ra bên
+0.216	0.657	0.576	ngoài thuận lợi, có thể thu được lợi: cuộc sống gia đình rất sung túc,
+0.216	0.632	0.576	được hưởng thụ, chi tiêu thoải mái, tuy không bị thấu chi, nhưng
+0.216	0.610	0.580	cũng khó dành dụm; anh chị em đi làm ăn, sẽ mang tiên của gia đình
+0.216	0.588	0.097	đi đầu tư.
+0.275	0.543	0.420	Cung huynh đệ phi Hóa Lộc nhập cung tải bạch:
+0.275	0.522	0.517	Anh chị em giúp đỡ lẫn nhau về tiên bạc, quan hệ giao tế của
+0.216	0.498	0.576	anh chị em rất tốt đẹp, có duyên với người khác giới, con cái của họ
+0.216	0.477	0.576	thông minh lanh lợi; tài vận của mệnh tạo hưng vượng, làm ăn kiếm
+0.216	0.455	0.580	được tiền, tiên do bản thân mệnh tạo kiếm được cũng có thế là tiên
+0.212	0.432	0.178	trong ngành giải tri.
+0.279	0.388	0.409	Cung huynh đệ phí Hóa Lộc nhập cung tật ách:
+0.279	0.363	0.509	Anh chị em có quan hệ giao tế không tệ, giao du với người ta
+0.219	0.343	0.572	khá hòa hợp, hòa khí sinh tài; bản thân cũng được hưởng thụ: lúc
+0.216	0.318	0.580	còn nhỏ thế chất của mệnh tạo không được tốt, nhiều nạn tai bệnh
+0.219	0.297	0.569	tật, được cha mẹ trông nom chăm sóc; không keo kiệt với bản thân.
+0.219	0.277	0.257	ăn mặc dùng toàn đỗ cao cấp.
+0.279	0.230	0.420	Cung huynh đệ phi Hóa Lộc nhập cung thiên di:
+0.279	0.210	0.517	Anh chị em là người lạc quan, ở bên ngoài có duyên với
+0.216	0.185	0.580	người chung quanh, rất quan tâm chăm lo cho mệnh tạo, sự nghiệp
+0.216	0.163	0.580	của mệnh tạo có anh em trợ lực, kiếm được tiền; ra ngoài có nhiều
+0.216	0.143	0.524	bạn bè, quan hệ giao tẽ tốt, chỉ tiêu nhiều cho sinh kẽ gia đình.
+0.498	0.098	0.297	TRUNG CHÂU TỪ VI ĐÂU SỐ - TỪ HÓA PHÁI

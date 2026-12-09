@@ -1,0 +1,37 @@
+0.346	0.919	0.349	- Từ Vi đông cung với Thiên Hình hoặc Địa Không: trùng
+0.308	0.899	0.177	phong (tai biến mạch máu não).
+0.346	0.879	0.349	- Từ Vi đồng cung với Địa Không Địa Kiếp: Suy nhược thân
+0.305	0.857	0.033	kinh.
+0.346	0.833	0.346	- Từ Vi đông cung với Kinh Dương. Đả La, Hỏa Tinh, Linh
+0.308	0.813	0.123	Tinh: thiên đầu thống.
+0.346	0.791	0.349	- Từ Vi đông cung với Văn Xương Văn Khúc: trí tuệ cao siêu,
+0.308	0.769	0.210	tháo vát, lanh trí, siêng năng mẫn cản.
+0.344	0.747	0.351	- Từ Vị đồng cung với Tà Phụ, Hữu Bặt: hòa nhã, thành thực
+0.305	0.727	0.177	trung hậu, "đại trí nhược ngu".
+0.346	0.704	0.349	- Từ Vi đồng cung với Phá Quản hoặc Kinh Dương: chấn
+0.308	0.684	0.069	thương não.
+0.346	0.660	0.349	- Từ Vì đông cung với Liêm Trinh, Kinh Dương: não xung
+0.305	0.638	0.038	huyet.
+0.349	0.598	0.095	Tình của Từ Vi:
+0.349	0.574	0.344	Tôn quý, tước lộc, hóa giải tai ách, kéo dài tuổi thọ, chế hóa,
+0.308	0.552	0.387	lãnh đạo chỉ huy, ham muốn là lãnh tụ, chủ tế, ra lệnh, ghét bị chỉ
+0.308	0.530	0.385	huy, uy nghiêm, cao thượng, thể diện, cao ngạo, nhin cao, chủ quan,
+0.308	0.508	0.385	tự tôn, tự tin, tự phụ, tự đại, khoa trương, bánh trướng cái tôi, tự
+0.308	0.487	0.385	khen mình, luôn tự cho mình là đúng, tự ki vọng vào chính mình, tự
+0.308	0.463	0.385	thương hại, tự than thân trách phận, tự kiếm chế, tự trọng, tự ái, tự
+0.308	0.443	0.385	kiêu, trung hậu, ưa sĩ diện, xem trọng thế diện, kín đáo, che đậy.
+0.308	0.421	0.387	không dễ gì biểu lộ cảm xúc trong lòng, không cách nào mở miệng
+0.308	0.397	0.385	xin giúp đã, không thích bị người ta chọc phá, chú ý ánh mắt của
+0.308	0.377	0.385	người khác, chuộng hư vinh, mục tiêu quả cao, trọng tình cảm, thiện
+0.308	0.355	0.387	lương đễ xiêu lòng, có lòng che chở người khác, bao dung, ưa nghe
+0.308	0.333	0.385	lời siễm ninh, ưa được tôn trọng, tinh độ lượng, đa nghi, không tín
+0.305	0.311	0.387	nhiệm ai, cô độc, độc đoán, bị động, ý lại, lười biếng, già dặn, vất vả
+0.308	0.291	0.385	vẽ tinh thân, hứng thủ nhiều lành vực, tính ngang bướng, tâm trạng
+0.308	0.271	0.385	dễ thay đối, có nạn sắc tinh; nữ mệnh khiêm cung, thẳng thắn.
+0.308	0.247	0.305	thương ai thì thương tới cùng, ghét ai thì ghết tới chết.
+0.346	0.226	0.346	Từ Vi thuộc Ki thổ, thuộc âm, trong âm tính có chứa dương
+0.308	0.207	0.385	khí, là trong tĩnh có động, chủ về tinh thân (Thiên Phú thuộc Mậu
+0.308	0.185	0.385	thố, là ý tượng: vật chất), là người thuân hậu, trung thực, tâm địa
+0.308	0.163	0.385	thiện lương, tính hay thay đôi, có thế bị uốn nắn (muốn biết điều gì
+0.308	0.116	0.023	382
+0.495	0.120	0.197	TRUNG CHÀU TỪ VI ĐÀU SỐ - TỪ HÓA PHẢI

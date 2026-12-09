@@ -1,0 +1,33 @@
+0.308	0.916	0.385	bạch của "người ấy", trong sinh hoạt bình thường có thể toát ra khi
+0.308	0.897	0.385	vương giả, hấp dẫn sự chủ ý của bạn; nễu ở cung quan lộc, có thể
+0.308	0.875	0.387	phải trải qua một thời gian quen biết mới phát hiện những tính cách
+0.305	0.857	0.138	tiểm ấn của "người ấy".
+0.349	0.811	0.346	Nếu cung phu thê của bạn có Thái Dương: cung mệnh, cung
+0.308	0.788	0.338	tài bạch, hay cung quan lộc của "người ấy" có Thái Dương
+0.349	0.766	0.346	Vẽ tinh cảm, những người có tính cói mò, lạc quan, có tài nói
+0.308	0.746	0.387	chuyện, rất dễ thu hút bạn. Họ đặc biệt đánh giá cao tính lăng mạn
+0.308	0.724	0.387	hỗn nhiên, "người ấy" có thể vi lí tường mà bất chấp tất cả xông tới
+0.308	0.704	0.385	phía trước, và cảm thấy rằng nỗ lực có thế vượt qua mọi khó khăn,
+0.308	0.684	0.385	không sợ chông gai cản trở; tuy họ không biết dịu dàng và quan tâm
+0.308	0.662	0.387	châm sóc cũng không sao. Nếu cung mệnh hoặc cung tài bạch của
+0.305	0.638	0.390	"người ấy" có Thái Dương, rãt để để lại cho bạn ấn tượng họ là người
+0.305	0.618	0.390	hoạt bát, cời mở, hộn nhiên, nỗ lực; những tính cách này sẽ thu hút
+0.308	0.594	0.387	sự chủ ý của bạn. Nếu Thái Dương ở cung quan lộc, có thể phải trải
+0.305	0.572	0.390	qua một thời gian bạn mói phát hiện ra những tính chất của "người
+0.349	0.510	0.346	Nếu cung phu thê của bạn có Thái Âm; cung mệnh, cung tải
+0.308	0.487	0.305	bạch, hay cung quan lộc của "người ấy" có Thải Ảm:
+0.349	0.463	0.346	Bạn sẽ đặc biệt đánh giá cao người có tính nhu hòa, quan tâm
+0.308	0.441	0.387	chăm sóc, thông minh, giỏi hiểu ý người khác, có khí chất văn nghệ:
+0.308	0.419	0.387	"người ấy" phải thật nhiêu nữ tính, hoặc là người đàn ông dịu dàng
+0.315	0.397	0.367	nh tế, giòi biết ý người. Giả thiết cung mệnh hoặc cung tài bạch củ
+0.321	0.377	0.362	gười ấy" có Thái Ảm, bạn sẽ bị khí âm nhu của "người ấy" hấp dã
+0.305	0.355	0.387	rất nhanh, không cách nào chống lại. Nhưng nếu cung quan lộc của
+0.308	0.335	0.385	"người ấy" là Thái Âm, nói không chừng trông họ rất có nam tính,
+0.308	0.311	0.385	mãi sau khi quen biết lâu ngày mới phát hiện nội tâm của "người ấy"
+0.305	0.290	0.133	rất mẫn cảm, dịu dàng.
+0.349	0.247	0.344	Nếu cung phu thê của bạn có Thất Sát; cung mệnh, cung tài
+0.308	0.227	0.297	bạch, hay cung quan lộc của "người ấy" có Thất Sát:
+0.349	0.205	0.344	"Một nửa kia" trong lí tưởng của bạn là người đây cá tính
+0.308	0.184	0.382	mạnh, gan dạ, có thế vi lí tưởng mà bất chấp tất cà, bản thân hay
+0.308	0.162	0.385	người khác có bị thương tích đây mình cũng không tiếc. Ngoài ra.
+0.495	0.120	0.197	TRUNG CHÂU TẾ VI ĐẦU SỐ - TỪ HÓA PHÁI

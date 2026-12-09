@@ -1,0 +1,37 @@
+0.279	0.918	0.506	Cho khitn cho ngubi ta ddau dfu chinh Ja lam ro ldic niao la
+0.216	0.897	0.572	tidn ma, luc nao la thoai ma. Tren thuc 1E, nfu ban doc xem ki dinh
+0.216	0.875	0.572	nghia thi biet ring "tri ma" （dh6 ma dimng lai） luon di nghich, thuan
+0.216	0.852	0.569	Kiy chi tai vi vi tri cia cung phixuat phan chia ranh gibi nen moi co
+0.216	0.830	0.572	sur phan biet tien ma va thoai ma. Vi vfy nen ghi nho ldic nao "tri
+0.216	0.807	0.301	ma" cing di nghich thi se khong sai.
+0.275	0.787	0.513	Lay hai vi du tren de noi, neu phi Hoa Ki gip tinh huong tu
+0.216	0.765	0.383	Hoa Ki, thi goi la Titn Ma Ki hay Thosi Ma Ki.
+0.271	0.742	0.517	Ve phuong phap vin dung, c mot s6 ngubi cho ring, gip
+0.216	0.720	0.569	Tien Thoai Ma thi mang phi hoa truc tiep den cung di nghich. Nhu
+0.216	0.700	0.569	trong vi du tren, co hien tuong "cung menh phi Hoa L.oc nhap cung
+0.216	0.677	0.569	phu the"， nhung vi la tien mi, nen true tiep thanh "cung menh phil
+0.216	0.655	0.572	Hoa Loe nhap cung tai bach". Nhu viy qua trinh "cung menh phi
+0.216	0.632	0.424	Hoa Loc nhap cung phu the" bong nhien bithn mit.
+0.271	0.612	0.517	Thuc ra hien tuong tien thodi mi khong thin thong quing
+0.216	0.588	0.572	dai din mic co the lam thay doi phuong hudmg phi hoa. Dftiu vim
+0.216	0.567	0.572	thust d tren Ia sai Iam, do nguoi ta khong hieu nguyen li ten thoai
+0.216	0.545	0.037	ma.
+0.271	0.522	0.513	Cin iuu g, neu di nghich, muc dich bay din Ia cung phu the，
+0.216	0.502	0.569	Ia cung vi "ddi dsi"， ding df gidi thich mdi quan he doi dhi. Lic
+0.216	0.477	0.569	cung phu the tur hoa, thi moi quan he ddi dai xuat hifn bitn s6, phail
+0.216	0.455	0.569	md rong den cung tai bach. Thuc ra cung tai bach Ia cung vi dsi dail
+0.216	0.433	0.569	cia cung phu the （cung vi phu the cia cung phu the）， cho nen cung
+0.216	0.412	0.569	menh phi hoa xusit quay trd loi quan ditim xuft phat cia chinh cung
+0.219	0.387	0.071	phu the.
+0.271	0.367	0.513	Liic di thuan, tinh hinh truc tiGp si nhfeu hon. Cung menh
+0.216	0.343	0.569	chinh Ia cung vi doi dsi cua cung phic dic, phi din cung phic dtrc
+0.216	0.322	0.454	roi vi ty hoa mi doi tro ve, La truc tieip bay vt ban than.
+0.275	0.300	0.509	Hieu dugc day chi la thay dbi cia cung vi dsi dai, thi se hieu
+0.216	0.277	0.569	duge thuc ra mue dich cia phi hoa khong thay d6i, ma chi lh nham
+0.216	0.255	0.569	den muc tieu doi dsi khic cia no. Phi hoa vin din cung phu the，
+0.216	0.232	0.569	hien tugng chay den cung tai bach co the xem la mot trong nhing
+0.216	0.212	0.532	nguyen nhan tao thanh ket qua cia qua trinh phi h6a, vidu nhu.
+0.275	0.188	0.509	• Cung menih phi Hoa Lic nhip cung phu the gip tu Hoa
+0.216	0.167	0.569	Loc, xuat hifn hien tuong Tien Ma Loc, phi Hoa Loc den cung tai
+0.216	0.122	0.152	KHAM THIEN BI NGHI
+0.747	0.115	0.030	317

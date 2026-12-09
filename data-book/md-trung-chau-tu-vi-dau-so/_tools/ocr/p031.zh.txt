@@ -1,0 +1,32 @@
+0.153	0.912	0.732	• Tap difu: Tic cac sau Dia Khong. Dia Kiep. Tam Tha, Bal
+0.071	0.886	0.813	Toa. Thien Hinh, Thien Dieu, Co Thin, Qhui Tu. Hing Loan, Thitn
+0.072	0.849	0.109	Hi,V.V.••
+0.155	0.834	0.730	• Luru dieu; Luu Loc, Luru Ma: Luu Durong （Luu Kink
+0.073	0.808	0.816	Duomg）. Luu Di; Luru Xuong, Luu Khic （Luu Vin Khic）； Lin Khil，
+0.073	0.781	0.812	Lunu Viet; Luru tur hba: va 36 sao trong ba nhdmm "Tuong tien chu
+0.073	0.755	0.581	tinh%， "Tue tien chu tinh%."Bsc Si tien chur tinh
+0.075	0.688	0.351	1.4. CAC SAO MIEU HAM
+0.162	0.641	0.730	Eoi voi 12 cung do. cac sao cua DSu S6 co sur ura ghit khis
+0.076	0.614	0.818	nhau, vi mai cung deu co hoan canh khac nhau. Khi cac sao hay den，
+0.076	0.588	0.818	hoan canh cua cung do c6 thich hop hay kh6ng, se anh hurdmg dien s
+0.078	0.560	0.327	phat huy sirc manh cia no.
+0.164	0.537	0.732	VE hoan canh cua cic cung phai Trung Chau Vuong Dinh
+0.078	0.511	0.536	Chi thuomg ding “mieu"， “vuong"， "binh”
+0.600	0.514	0.296	，"nhan"， "ham" dedai
+0.078	0.485	0.064	bieu
+0.166	0.460	0.729	Ndi "nhap mieu"， nire chc sno & vao cung do thich hop rha！
+0.078	0.434	0.817	doi vbi no. Nhb dd cat tinh co the phat huy sirc manh mol cach Io
+0.078	0.408	0.818	nhat, con hung sat tinh cing se giam bdt tinh hung bao. Eitu niy
+0.080	0.383	0.817	cing gidng nhu quan tir o mitu difn thi co th@ thi thg tai nang oda，
+0.080	0.357	0.815	con tieu nhan thi dugc rugu thit. cing khong ranh rbi de gay chuyen
+0.080	0.332	0.092	thi phi.
+0.168	0.306	0.729	Ndi "lac ham"， nirc cac sao G vao cung d6 cuc ki khoing thich
+0.082	0.279	0.815	hgp. Vi viy cat tinh khong the phat huy suc manh cia no, con sao
+0.082	0.253	0.815	hung thi Lai phat huy tinh hung bao cua no. DiEu nay cing Bioing
+0.082	0.228	0.815	nhu quin tir a chon hoang da, bi tieu nhan irc hiep, lam nhgs. khong
+0.082	0.204	0.815	the phat huy thong minh tai tri cia minh;con tieu nhan thi khan
+0.082	0.177	0.816	cing durong nhien se xong vao chon hung hiem, giy ra chuyin thi
+0.168	0.128	0.727	"Thica vuong" chi kem hom "nhap mieu" mat bic. "Binh
+0.082	0.103	0.816	cung" va"nhan dijo" co anh hurimg khang Iom doi voi cac sao, nhung
+0.081	0.085	0.279	"binh" tot hon "nhan”™.
+0.170	0.050	0.700	Durbi diy La chc bing liet k&cung"mieu, him"cuia cacso.

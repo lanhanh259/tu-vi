@@ -1,0 +1,34 @@
+0.112	0.934	0.734	Ia de bhn thAn quyet dinh. Nhung lic chc sao chl tuomg hi herp thi
+0.115	0.911	0.732	dAy Ih mong diroc hudng phubc thanh nhan,nhug lai dk bi tinh
+0.112	0.889	0.738	trang, suft nghy khomg co viecp） lam,phal tim cach tieukhien de kuir
+0.113	0.866	0.740	thtni ginn. Chi trong tinh hinh c（ hai sao cat tinh va sat tinh phfi hop
+0.115	0.845	0.738	thich dang thi moi bar dhu tao dung su nghiep cun rieng minh,di
+0.115	0.823	0.269	nguini cang ch muctieu.
+0.195	0.798	0.667	"Thien ECng, Thai Am" dBng db 6 hai cung Ti hofc Ngo.
+0.115	0.777	0.745	Thin b6ng Hoa QuyEn thi Thai Am se d6ng thon Hoa Lbc. Xin tham
+0.115	0.756	0.370	khan b doan "Thai Am Hba Lbc".
+0.195	0.707	0.670	"'Thien Denp, Cu Mon" d6ng db b cung Mui, Thien Dthg Hbn
+0.115	0.683	0.752	Quythn thi Cu Men se d6ng, thoi Hoa LAc, con hei Thien Co dbc koa H6a
+0.115	0.659	0.756	Khom, vh muon "Thai Duong, Thien Luong" de hei hop; d6ng, thih cb
+0.117	0.634	0.655	Kinh Duong, Dh La hoi hgp, hotc dong cung vol Kinh Duong，
+0.197	0.613	0.674	SAc thai dhc biet cua nhom tinh he nay la ThAi Am Hoa Loc
+0.117	0.589	0.756	doc toa b cung phu the. Thai Am Hoa LOc d cung Hoi la cat, con la
+0.115	0.565	0.758	cach cuc tir hba "Loc Quy&n Khoa Ki deu gAp di, cho nen tuy chi
+0.117	0.540	0.758	vE de co ngoal tnh, nhumg vE phuong dlfn hon nhan lal cd khuynh
+0.115	0.515	0.760	huong lay vo dep, duoc vg tro Iuc. Na menh thi chi v& chong co su
+0.117	0.492	0.563	nghitp t6t, nhung cong dl co tinh nhan ben ngoal.
+0.199	0.470	0.678	Dal van hofc Iuru nien ma ghp nhom tinh he nay. se chu vE dl
+0.117	0.443	0.760	xby ra tinh hubng nglm co rkc roi ve tinh cam. Thitn DOng Hoa
+0.117	0.418	0.637	QuyEn cbn lam manh them av xung dong trong ban than.
+0.197	0.373	0.678	"Thien D6ng, Thien Luong" dong ao hal cung Din holc
+0.117	0.348	0.758	ThAn, Thien D6ng Hba Quyin （"Thien Ding, Thitn Luong" d cung
+0.115	0.324	0.761	Diin dong thol con gAp LOs T6n）， At se dong thoi hoi Thal Am doc tpa
+0.117	0.301	0.757	Hoa LAc,va Thien Co dbc tpa Hba Khow, thanh cach cuc "'Loc Quyln
+0.117	0.275	0.549	Khoa hoi"， thong thuomg dfu lh cach cuc tot lanh.
+0.199	0.253	0.670	Nhung nhom tinh he nay lel hoan todn co khuynh hubrng lam
+0.117	0.229	0.751	manh them dlc trh cia Thin Lurong cho nen thdng thurbg dh
+0.115	0.206	0.751	chu vf co nhiet tlm aoi vol viec cong ich, hols thkch glip do nsutd
+0.115	0.183	0.751	khdc ma khong ngel vat va; dong thbl ban than cOng co oinh hoet
+0.115	0.155	0.255	hubng thu lanh menh.
+0.197	0.138	0.663	Khuyeh dilm cie tinh he nay IA Cu Mon Hoe Ki d cuns phu
+0.112	0.115	0.745	the, cho nen thurbng xaly ra tranh cal 6 bo khong cln thiet, sd thd

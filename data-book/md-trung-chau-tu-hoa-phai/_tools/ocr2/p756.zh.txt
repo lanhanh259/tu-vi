@@ -1,0 +1,35 @@
+0.308	0.919	0.387	nay Cat diin tieu chudin "gih d5i" thi ds inh huing dtin cufc siing cia
+0.308	0.899	0.387	ngubi khac gibing nhu thi dogn doi trd cia cie ong chi c5 phitu
+0.308	0.877	0.387	"gilt gin"， Lam cho ngubi ta bi tin thuong vE tinh thain via thift hai
+0.305	0.854	0.328	vE tai chinh， "trong ngoai bat nhat nhua vay la ding trach.
+0.351	0.833	0.344	Nhung "trong ngoai bat nhat khing hodn todn xust phat tir
+0.308	0.811	0.387	tam dja xliu, chc chuyin gia tam li ds chi ra cho chding ta biet, lic ni
+0.305	0.788	0.390	vai chinh trong mot cuie tinh cuong nhiet noi voi nam vai chinh
+0.308	0.768	0.387	ring "khong cin anh”， thi thring co nghis la "cin anh'； mot ngudi
+0.308	0.746	0.387	co ve nhur khong c6 lip trubng, chinh Ih ngutri c6 Iip truing rat
+0.308	0.724	0.387	manh. Thor khdc ban noi "anh yeu em hay "em yiu anh"， thuing
+0.308	0.702	0.387	thuimg la JGc bst diu phien phid Vi king phli Mic nlo cing "trong
+0.305	0.682	0.387	ngoli nhur mor, trdi qua moe thol gian thi thich, I0 nhur "anh yeu
+0.305	0.662	0.356	em" chi la vi tinh duc holc sb ciu gi khic, thid co viin dE lon roil
+0.344	0.638	0.351	Lic ching ta phat gike bin thin minh I ngubi co tinh chkch
+0.308	0.616	0.385	song tring holc tinh chch da tring, thi cing khing co gi ding ngac
+0.308	0.596	0.387	nhien. Vi phim la con ngubi dfu c6 tinh chat niy. nen mdi c6 chc
+0.305	0.572	0.390	chuyin gia phap luit, nhih ton gilo, nhs dgo diic,nhh tur tuing
+0.308	0.552	0.385	nghien cihu, tim hifu va di tpo ra rit nhifu phtp the le nghi nhim ci
+0.308	0.529	0.385	chinh tu duy cia con nguit. Lic y thirc tu ngi ngoc diy thi cic thir
+0.308	0.507	0.385	Ago Ii diu bi Uing quen, tinh "trong ngodi bit nhat" caing nhu bay
+0.308	0.487	0.385	ong bay khdi t5, chuyin lamn cho ngubi khbe dau kihG va odn hin tro
+0.308	0.463	0.385	thinh difu kho tranh khol, ngay ch ciu noi huyin difu "anh yiu em"
+0.305	0.443	0.321	ban cing cin phai vin dung tim tua dE phin bift that git！
+0.346	0.401	0.164	Hoa Quyfn & cung thi bache
+0.346	0.379	0.346	La ngubi lieu mang c6 thai d6 Lam vife rat nghiem tic. Hinh
+0.305	0.357	0.390	tuong cia ho nEu khing phai la mfe ngudl din ong manh me, budng
+0.305	0.333	0.390	binh, gan da, hung hin, thurs durg dkm chiu trich nhiem, thi cing
+0.308	0.313	0.387	1a mot phu ni manh me hofe co tinh knd giing din ong. Thuing
+0.308	0.291	0.387	thaiy ho Lam vife theo nguyin thc vof tinh thin khing khoan nhuong
+0.308	0.268	0.385	ai. Lam cho ngubi ta co cam gibc kho gin gii, thin thiet, nhumg tin
+0.308	0.247	0.385	day ling ho co thE la ngutfi yfu dusi. Vi lam vife theo nguyin thc la
+0.308	0.226	0.385	thoi quen, cho nin cau ndi "anh yiu em' it nhifu cing co y vil
+0.308	0.202	0.385	*nguyin tac, khong phai hoin toin tr nhitn, di day la chin tinh thi
+0.308	0.180	0.115	cing hoi cing ngac！
+0.305	0.113	0.023	756

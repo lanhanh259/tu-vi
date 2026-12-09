@@ -1,0 +1,28 @@
+0.275	0.920	0.506	Thịch ra ngoài, tâm tinh vui vẻ, hoàn cảnh bên ngoài thuận lợi.
+0.271	0.875	0.390	Cung tật ách phi Hóa Lộc nhập cung nô bộc:
+0.271	0.852	0.517	Bạn bè nhiều, có duyên với người chung quanh, rất có duyên
+0.219	0.832	0.554	với người khác giới, có nhiều bạn bè khác giới, dễ có đào hoa kì ngô.
+0.271	0.810	0.431	Người phối ngẫu cũng dễ có tình nhân ở bên ngoài.
+0.286	0.698	0.487	ông việc nhẹ nhàng, sự nghiệp thuận lợi, kiếm được tiên
+0.230	0.678	0.361	ông sự trong công tỉ xử sự hòa hợp với nhau
+0.271	0.632	0.409	Cung tật ách phi Hóa Lộc nhập cung điên trạch:
+0.271	0.610	0.513	Sức khỏe tốt, tài vận tốt, sinh hoạt gia đinh du giả, bình
+0.216	0.588	0.461	thuận, rất có duyên với người khác giới, nhiều đảo hoa.
+0.271	0.567	0.286	Nữ mệnh sau kết hôn sẽ phát phì.
+0.275	0.522	0.401	Cung tật ách phi Hóa Lộc nhập cung phúc đức:
+0.279	0.498	0.361	Là người lọc quan, sức khóe tốt, dễ phát phì.
+0.279	0.477	0.346	Nhiều phúc trạch, quan hệ giao tế tốt đẹp.
+0.275	0.452	0.439	Xem trọng hướng thụ, ăn mặc thích dùng đồ cao cấp.
+0.275	0.432	0.502	Người phối ngẫu ra ngoài để đào hoa, tình nhân ở bên ngoài.
+0.275	0.387	0.398	Cung tật ách phi Hóa Lộc nhập cung phụ mẫu:
+0.275	0.363	0.513	Quan hệ tốt đẹp với cấp trên, trưởng bối; dễ được quý nhân
+0.212	0.340	0.167	trưởng bỗi trợ lục.
+0.275	0.317	0.349	Ra ngoài vui vẻ đắc ý, hòa hợp với bạn bè.
+0.279	0.298	0.316	Cơ thể khỏe mạnh, nhưng dễ phát phì.
+0.275	0.273	0.197	Cha mẹ có sản nghiệp.
+0.275	0.228	0.279	(2) Cung tật ách phi Hóa Quyền:
+0.271	0.210	0.405	Cung tật ách phí Hóa Quyền nhập cung mệnh:
+0.275	0.185	0.509	Cá tính cương cường không chịu thua; thể chất yếu nhưng
+0.216	0.163	0.372	sức hoạt độnglại mạnh, dễ bị tai nạn bất ngờ.
+0.271	0.143	0.238	Mắc bệnh sẽ khó chữa khỏi.
+0.212	0.098	0.156	KHÂM THIỀN RI NGH!

@@ -1,0 +1,31 @@
+0.212	0.918	0.576	tieu tfen rong rai. Sau ket hon doi hbi nhieu o ngubi phoi ngau ve
+0.216	0.895	0.572	chuyen tinh giao, di xung dong tinh duc, nen phong qua do se tpo
+0.216	0.873	0.572	thanh ap luc noi ngubi phai ngau; co con nam it nir nhitu. Minh tao
+0.212	0.852	0.576	co the hop tac lam an voi ngubi khac de kitm tiin. Neu ding thoi
+0.212	0.828	0.576	cung tir nir phi H6a Ki nhap cung phu mau, nir manh co the ban than
+0.216	0.807	0.494	dE kiem tin, sinh hoat tinh duc qua do, strc khbe khong t0t.
+0.283	0.762	0.401	ung tir nir phi Hoa Quyen nhip cung phu miu
+0.279	0.742	0.502	Con cai hitu dong, thuing ra ngoai; co the chat kem, co tha
+0.212	0.652	0.576	too de xung dong tinh duc: nfu hop tac lam an voi ngudil khdc, se
+0.212	0.630	0.398	kha vit vi, chiu ap luc, nhung co the phat trien.
+0.275	0.585	0.257	（3） Cung tir ni phi H6a Khoa：
+0.275	0.563	0.375	Cung ti nG phi H6a Khoa nhap cung menk：
+0.268	0.542	0.520	Con chi dbi xir vui ve voi nhau, co li tinh, hon hop, it xay ra
+0.212	0.518	0.572	tranh chfp: con cfi co thai do tot, de day. Minh tgo rit co duyen vGi
+0.212	0.497	0.576	ngvi khde gidi, ldic giao du vei ban be khde gidi rit cha trong tinh
+0.212	0.475	0.572	chm, thuong I do gioi thifu ma den: menh tao l ngubi phong nhi，
+0.212	0.452	0.576	c phong df: hop tdc lim an co the kiim tien, khong nhitu nhung
+0.212	0.432	0.078	feu dSn.
+0.271	0.385	0.409	Cung tir ni phi H6a Khoa mhip cung huynh de：
+0.271	0.363	0.513	Menh tao co thet hop thc Lam an, tal chinh binh Sn: cong vite
+0.212	0.342	0.572	Iim Jn thuong dura vio thuong hifu hojc nho nguoi ta giti thieu
+0.212	0.320	0.572	giup di, kitm duoc tien ma khong Cin phai gtao te thi tac; dao hoa
+0.223	0.297	0.550	6 hien tuong thurong yiu, chiam sbc stc khoe cho menh tgo. Anh er
+0.227	0.277	0.546	hong Iuru, rat co duyen voi nguoi khac gioi. Con cai dai xir vui ve
+0.212	0.255	0.572	hien hoa voi anh em ban be cua menh tao, ding tien co ke hoach，
+0.216	0.232	0.138	khong ling phi.
+0.279	0.188	0.383	Cung tir nir phi Hoa Khoa nhap cung phu the：
+0.275	0.168	0.506	Con cai voi nguoi phoi ngau cia menh tao co tinh cam rat tot
+0.212	0.143	0.576	khong c sur ngan cach gita hai doir cong vifc hay su nghitp cia
+0.216	0.095	0.030	366
+0.487	0.100	0.301	TRUNG CHALTY VI DAU SO -TIHOA PHAI

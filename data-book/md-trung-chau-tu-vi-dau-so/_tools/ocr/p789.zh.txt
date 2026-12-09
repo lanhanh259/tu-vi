@@ -1,0 +1,33 @@
+0.201	0.931	0.665	Tham Lang Hoa Quven rat ki dong do vor Van Khuic Hba Ki.
+0.136	0.907	0.727	tuv vu li rit 6n thoa.nhug ket qua se mat cong v6 ich, hao tdin tinh
+0.133	0.886	0.730	Ain hel hen tai mot Cach wing phl, muc tieu theo duti khang duos
+0.133	0.863	0.123	rthurnguytn.
+0.197	0.842	0.671	NEui aug phic durc hokc cung Phu the gip cac sao dao hoa.
+0.131	0.816	0.733	dine. thon con BAp Cac SeO Shl, hinh, Dia Khong. Dia Kiep, thi se
+0.131	0.793	0.733	surdn bou thanh cuee doi bi Lin Sin vi rinh, tien bac cing vi vay
+0.127	0.770	0.118	miphe tin
+0.193	0.725	0.671	Tham Lang Hoa Quyin d hai cung Siru hohic Mii. ar se e vi
+0.129	0.701	0.717	Khic Hoe Lor d6mg d6, xin tham khao o doan "Vi Khic Hoa Loe".
+0.189	0.653	0.678	Thamn Lang dic toa, Hoa QuyEn & hai cung Din hosic Than.
+0.125	0.630	0.741	doi nhau voi Liem Trinh, hoi That Sat dfc toa va Pha Quan dic tpa.
+0.125	0.609	0.739	Thann Lang o cung Diin con dugc hoi Lfc T6n. Dic difm cia Tham
+0.125	0.584	0.741	Lang Hoa QuyEn o hai cung nay la cung phu the co sao lfc qud ningi
+0.127	0.561	0.738	Vi Khuic, Thien Phu ma Vi Khic Hoa Loc, d6ng thdi con gip Loc
+0.125	0.538	0.665	T6n nin cuoc doi thubng dupc bifu trung o ngubri phbi nglu.
+0.189	0.513	0.676	Nam menh Tham Lang Hba Quyfn tuy cd sv nghiep cia
+0.123	0.491	0.741	rieng mirh rhung y vi 'vo doet quyfn ching"quh ning. Lic cung
+0.123	0.465	0.741	phu tthe ding thoi ghp sao vin, tuy cd khuyrh hurdng duoc tiEn bac
+0.123	0.443	0.435	cia wo. nhurg vin kteb trfnh bi vp Iin at.
+0.187	0.418	0.678	Nit menh Tham Lang Hba Quyfn chi vE d& bi nguti gibu cd
+0.123	0.394	0.713	di c vo theo dufi, thuring vi vay ma menh vin cubc dor thay d6i.
+0.189	0.347	0.678	*Ti Vi Tham Lang" dong d6 d hai cung Mio hotc Dau，
+0.123	0.324	0.741	Tham Lang Hba Quyen; hbi "Vi Khic, Phh Quan' ma Vi Khic H6a
+0.123	0.302	0.741	Lic:va hoi "Liem Trinh, That Sar"，ma "Liem Trinh, That Sar" lai gep
+0.123	0.275	0.549	Kinh Drong, Da La hoic d6ng d6 vti Kinh Duong.
+0.185	0.253	0.682	Day la rhom tirh he oo tinh chit ham mutin vat chat rat
+0.123	0.231	0.744	manth me. Do cung tai bach la "Vi Khic, Pha Qu&n" Hoa Lac, thi khi
+0.123	0.207	0.742	khong yiiL, nen thuring cd bifu hien Ling phi va thich trang difm be
+0.123	0.183	0.742	rgoai, phin son Loe loet, so guln barh bao, nhumg nel tam lai "roing
+0.193	0.136	0.672	Tir Vi, Tham Lang' Hba QuyEn, con la blflu trung cia tinh
+0.125	0.113	0.742	Rich ding ihi doan, khong cin Lim vifke trong chinh Bkti, di hout
+0.455	0.069	0.408	TRIRG CHAUI TTYVI BAU SO- TAM HOP FHA！

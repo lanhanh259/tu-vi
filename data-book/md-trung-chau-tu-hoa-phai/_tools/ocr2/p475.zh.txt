@@ -1,0 +1,36 @@
+0.305	0.919	0.392	cuong hieu thang va cuic doi sing gi6 khing nging cia Pha Quin
+0.305	0.899	0.390	la khuyet difm, nhung 6 thbi dai ding loan thi n6 c6 the phat huy
+0.305	0.877	0.256	tinh qui cim, khai sing va ning Iurc Lanh dpo，
+0.346	0.854	0.349	Nsoai trir tnuing hop Phs Quin dfe toa d chc cung Ti Ngo
+0.305	0.833	0.390	Din, Thain, Thin, Tust: dai khai ctn co ding cung woi tinh difu khkc rthu
+0.308	0.815	0.387	•Ti Vi Pha Quin" o Sin Miui "Vi Khic, Pha Quin" o Ti Hoi "Liem
+0.305	0.790	0.390	Trinh, Fha Quin' o Mio Dfu Truing hop "Tir Vi. Pha Quan" d5ng
+0.305	0.769	0.390	cung do Tir Vi co quyin uy ap chf' sit khi cia Phi Qulr, cho nien kni
+0.305	0.746	0.390	the cie no khd yetr do tinh thin trong vimg ving cia Ti Vi gly anh
+0.305	0.726	0.341	hubng khitihn Phi Quin khing phit huy duoe xung luc aia no.
+0.346	0.705	0.349	Ti Vi Dfu Sf tabn thur co ch& Iim Iin, Phi Quan khong gip
+0.305	0.682	0.390	Thien Phi, cang khong tuong hfi vot Thin Co: Pha Quan cing
+0.305	0.658	0.390	khang dong cung voi Cu Min. PhA Quan ding cung voi Lem Trinh
+0.305	0.638	0.390	o hai cung Mbo holc Dou, neu co them Hda Tinh holc Linh Tinh, la
+0.305	0.616	0.192	tuong quan phi, rat nhifu thi phi.
+0.346	0.594	0.349	Pha Quln ding cung voi Kinh Duong hale Da La, thi o bG vil
+0.305	0.572	0.390	ndo d6 tren co thfe se co thitu sot. hay mnkc benh tit gi d6 dco bim
+0.308	0.551	0.387	sudt cufe doi. Pha Quin ding cung voi Vi Khic. o hai cung Ti holc
+0.305	0.529	0.390	Hoi nhip cung tai bach, thi cung minh &t se co Ti Vi, Tham Lang: do
+0.305	0.508	0.387	Vi Khic Ih "tai tinh" （sao tifn tii）. gip Phi Quin thi t6n tai, hao til/
+0.305	0.487	0.390	cho nen trong cufe dor s co mot khoing thei gian rat dien dho, sy
+0.308	0.465	0.385	nghitp Lim gi cing khing thinh. Phi Quin ding cung voi Vin Khic
+0.305	0.444	0.387	hole Van Xuong, lh chd vE bin han, bon ba vat va,vi khi chit va dic
+0.305	0.421	0.190	tinh cia hai bin khong hop nhuu.
+0.346	0.399	0.349	Pha Quin gip Kinh Duong, Di La, His Tinh, Linh Tinh, se
+0.305	0.379	0.390	ket be ket phai thanh bay, Nic diu rat doin kit hop tic, vE sau doy
+0.305	0.357	0.390	kithn khing hop mi tan din xe nghe. Thien Luong thube tha, co the
+0.305	0.335	0.387	kiEm che Pha Quin thuix thiy. Phs Quin khd nong nay. tnoi. n6i: com
+0.308	0.315	0.387	Loe Ton thi kia thin trong vimg ving, binh hba, khong de bi nguoi
+0.308	0.295	0.387	ta kich dong, tinh toan roi moi hinih dimg, nen co the hoa gsiai tinh 36
+0.308	0.273	0.118	ming cia Pha Quin.
+0.349	0.251	0.346	Pham cung than, cung minh co Pha Quin, o hai cung Tihokc
+0.305	0.229	0.387	Ngo. c6 Tham Lang vi Thit Sit o tam phuong hji chitu, lai hpi hop
+0.308	0.207	0.385	"luc cat tinh'， neu la nguoi sinh nim Gidp, Liem Trinh Hoa L6c, Pha
+0.308	0.185	0.385	Quin Hba Quyin, Los Ton o cung Din; nfu lh nguoi sinh nam Quy.
+0.308	0.163	0.385	Phi Quin H6a Lis, Lis Ton o cung Ti: deu la minh cith t6t，. co dia

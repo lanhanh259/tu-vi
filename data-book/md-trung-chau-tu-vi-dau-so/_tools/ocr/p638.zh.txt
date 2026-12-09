@@ -1,0 +1,33 @@
+0.213	0.937	0.138	- Dich nghia：
+0.218	0.916	0.624	Thin KhGic va Thien Hu mifiu vurong. gap sao J6c thi durong danh.
+0.215	0.895	0.113	-Chigiai：
+0.218	0.873	0.628	Thien Khdc va Thien Hu d ba cung Siru, Mao, Than la nhip
+0.144	0.853	0.064	mieu.
+0.215	0.807	0.152	- Nguyen van：
+0.222	0.786	0.203	哭虚陷地，穷独刑伤.
+0.218	0.765	0.372	Khbt Hu haim dia, cing doc hinh thuong.
+0.215	0.743	0.140	- Dich nghia：
+0.218	0.720	0.630	Thien Kh6ic, Thien Hu d ham dia, chi vE ngheo ting, ca d6c，
+0.144	0.698	0.138	hinh thuong.
+0.215	0.677	0.116	-Chi giai：
+0.218	0.656	0.499	O nam cung Ti, Thin, Ngo, Mui, Tuat la ham dia.
+0.215	0.611	0.154	- Nguyen van：
+0.220	0.589	0.253	哭虚迁移，出门必慈是非.
+0.218	0.567	0.400	Khoc Hu Thien Di, xut mon tat nhe thi phi.
+0.215	0.545	0.140	- Dich nghia：
+0.218	0.524	0.614	Thien Kh6c, Thien Hu d cung thien di, di xa at chu6c thi phi.
+0.215	0.501	0.113	-Chigiai：
+0.218	0.480	0.300	Gap cac sao sat, ki mfi ding.
+0.213	0.435	0.157	-Nguyen van：
+0.220	0.414	0.251	哭虚居父母，破荡卖田庄，
+0.218	0.393	0.427	Kh8c Hue cur phu mau, phi ding mai difn trang.
+0.213	0.371	0.142	- Dich nghia：
+0.214	0.348	0.630	Thien Khbe va Thien Hu d phu mau, pha sach, ban hit gia
+0.142	0.327	0.128	san dat dai.
+0.207	0.304	0.123	-Chigiai：
+0.216	0.282	0.302	Gip cac sao sat, ki moi ding.
+0.214	0.238	0.201	Tam Thai, Bat Toa
+0.209	0.216	0.161	-Nguyen van：
+0.218	0.194	0.275	三台八座守夫委，生离克害.
+0.216	0.174	0.419	Tam Thai Bdt Tpa thii phue the, sinh li khac hei.
+0.142	0.131	0.228	KGHAM THIEN GIAM B!CAP

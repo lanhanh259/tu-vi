@@ -1,0 +1,28 @@
+0.351	0.918	0.341	Kem anh em của cha (tức tinh hình chú bác), cũng có thể xem
+0.310	0.897	0.369	vẽ cơ cấu công (nơi làm việc....) mà mệnh tạo thường lui tới qua lại.
+0.346	0.854	0.349	- Cung vị phu thê của cung phụ mẫu lập thái cực là cung
+0.308	0.832	0.059	huynh đệ:
+0.349	0.811	0.346	Cung huynh đệ luận vẽ người là đại biểu cho mẹ, đõi với
+0.308	0.788	0.385	nam mệnh là cha vợ, đối với nữ mệnh là cha chồng. Nên có thể xem
+0.305	0.768	0.387	người phối ngẫu của cha và tinh hình hôn nhân của họ; cũng xem
+0.308	0.746	0.344	tinh trạng gắn kết giữa cha mẹ, cha mẹ sống với nhau thể nào.
+0.346	0.705	0.349	- Cung vị tử nữ của cung phụ mẫu lịp thái cực là cung phu
+0.308	0.682	0.023	thê:
+0.346	0.658	0.333	Xem tình hình giao du đảo hoa, hay đâu tư hợp tác của cha.
+0.346	0.618	0.349	- Cung vị tải bạch của cung phụ mẫu lập thái cực là cung tử
+0.305	0.594	0.023	nử:
+0.349	0.574	0.346	Có thế xem nguồn tiên của cha, và cha chủ yếu dùng tiên vào
+0.308	0.551	0.387	chuyện gì. Cung phụ mẫu hiều theo nghĩa rộng là đại biểu cho dòng
+0.308	0.529	0.385	họ, cho nên cung tử nữ ở đây là đại biểu cho tải sản chung của từ
+0.313	0.456	0.379	n - Cang vị tật ách cảa cung phụ mãu lip thải cực là cung tà
+0.308	0.443	0.031	bạch:
+0.349	0.421	0.251	Xem tăm tính và tinh trạng sức khóe của cha.
+0.346	0.379	0.349	- Cung vị thiên đi của cung phụ mẫu lập thái cực là cung tật
+0.308	0.359	0.026	ách:
+0.349	0.335	0.346	Xem sức hoạt động và cảnh ngô sặp phải ở bên ngoài của
+0.308	0.315	0.026	cha.
+0.344	0.271	0.351	- Cung vị nô bộc của cung phụ mẫu lập thái cực là cung thiên
+0.308	0.247	0.023	di:
+0.349	0.226	0.344	Cung thiên di là cung vị nô bộc còn là cung vị "tuyệt tình"
+0.308	0.204	0.385	của cung phụ mẫu, nên có thể xem tuổi thọ của cha mẹ, hoặc quan bệ
+0.308	0.182	0.087	giao tế của cha.

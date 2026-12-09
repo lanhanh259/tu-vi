@@ -1,0 +1,37 @@
+0.197	0.918	0.576	phuong dien dao hoa thi chu ve phong luu sic tinh; ve nghe nghier
+0.197	0.895	0.580	Ia giso sur, cong tic kE hoach; ve ch tinh khong thich chu6 thi phi.
+0.201	0.873	0.576	Neu cung menh phi Hoa Khoa nhip cung quan I6c, chi ve la giso
+0.197	0.852	0.584	su, hojc nghe nghiep co lien quan dEn giso duc, hay cong tac ke
+0.197	0.828	0.584	hoach, nhan vifn c6 viin. Ve cong viec, trong sur nghitp phin nhitu
+0.197	0.807	0.584	durgc quy nhan de bat, khong thich cong vifc lao luc, co khuynh
+0.197	0.782	0.361	huong lam nhimg cong viec can dong nio.
+0.257	0.762	0.524	Hoa Ki thubc phuong bic thiy, s6 1 va 6, phuong bac la noi
+0.197	0.740	0.584	van vit trd vie, la phuong vi cia que Khon （me） trong tien thien Ha
+0.197	0.717	0.580	Do, cho nen no bao trum dien rong. co sirc anh huong Ion. Vi vay.
+0.197	0.695	0.584	Bic phai Tie Vi Daiu S6 Iay Hoa Ki lam dung thian, lay no lam tuong
+0.197	0.675	0.580	dei dinh biein hoa cho toin the menh ban. H6a Ki chi ve mic mo, tom
+0.197	0.648	0.584	hao, thi phi ding sai, khong nhu y, dih tre, kiem che, bicn d6i, vo
+0.197	0.628	0.613	dujyen, v.v... Niu cung menh phi Fon Ki nhap cung no boc, la thieu ，
+0.197	0.603	0.584	no. Hoo Ki bieu thi sur xemn trong tint bar nhug khong duoc co
+0.197	0.584	0.580	quan he vay muenw mot khi co quan he vay muon, ban be d& trd mit
+0.197	0.562	0.580	thinh thi, mgt doi hay pham nan tfu nhin, khong co duyen voi anh
+0.197	0.542	0.580	em, tal var d& bi t6n hac, ban be gino du hay xiy ra chuyen thi phi，
+0.197	0.517	0.364	khong nhuy, ban be phim cach khong cao.
+0.260	0.493	0.517	Sao ttr hoa ngoal don tinh ra, con co t6 hop song tinh, tam
+0.201	0.472	0.580	tinh dong cung, nhung t6 hop tam tinh rat hidin thly, t6 hop song
+0.197	0.448	0.580	tinh thi gip khd nhitu. T6 hop song tinh co sdu logi la Loc Quyien，
+0.197	0.427	0.435	Loc Khoa, Loc Ki Quyen Khoa, Quyen Ki, Khoa Ki.
+0.260	0.407	0.520	Trong cc sao tir hoa, cic nha Dllu S5 Tir Hda phai thurimg lky 15
+0.197	0.383	0.584	hop Loc Ki di xem su mbi quan he doi nhau cia ching de dinh cit|
+0.201	0.360	0.580	hung. Trong tr hoa, tuy Hoa Loc la lso duong, Hoa Kj la lio am, nhumg
+0.201	0.338	0.580	phan chia thudc tinh thi Loc, Ki la duong, Quyin Khoa la am. Duong
+0.201	0.317	0.580	chi ve l6 ra, cho nen khi Loe Ki doi nhau se co tugng 16 ro, de cat ma
+0.201	0.293	0.576	cing de hung. vi viy lay t6 hop Loc Ki de xem tugng cat hung cing co
+0.201	0.272	0.517	nghia la lsy t6 hop Loc Ki lam dung thian cia hanh han bitin hba.
+0.264	0.248	0.513	Vi du nhu cung menh phi Hoa Loc nhap cung tai bach, phi
+0.201	0.227	0.580	H6a Ki nhap cung dien trach, luan ve tfen ogc, la dai cat, khing
+0.201	0.203	0.580	hung, la y tugng: mua 5u dugc bat dong san, co tinh thin trach
+0.201	0.182	0.576	nhiem doi voi gin dinh, vo chong hanh phic, khong chu6e tai kiep
+0.201	0.160	0.576	dao hoa, nhumg con chau hoi it, lam an mot minh c6 the thu loi lim，
+0.201	0.137	0.580	co dong hop tic thi khong dugc. Neu cung minh phi Hba Lec nhip
+0.480	0.095	0.294	TRENG CHAL TU VI DAIISO- TT HOA PAD

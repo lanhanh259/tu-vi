@@ -1,0 +1,33 @@
+0.275	0.920	0.513	Bản thân mệnh tạo có tài năng, có trí tuệ, được cha mẹ hoặc
+0.216	0.897	0.572	trưởng bốỗi chỉ dẫn, thêm vào đó còn được gia đình của người phối
+0.216	0.875	0.476	ngẫu trợ lực, khiến công việc hay sự nghiệp có thành tụu.
+0.279	0.853	0.416	Cha mẹ của mệnh tạo dạy dỗ con cái nghiêm khắc.
+0.275	0.830	0.297	Sự nghiệp của cha mẹ có thành tựu.
+0.279	0.787	0.413	Cung phụ mẫu phi Hóa Quyền nhập cung tử nữ:
+0.275	0.765	0.513	Con cái của mệnh tạo có tải năng, có khả năng làm việc độc
+0.216	0.742	0.290	lập, thông minh, có lực xung kích.
+0.275	0.722	0.420	Cha mẹ của mệnh tạo dạy dỗ con cái nghiêm khắc.
+0.275	0.698	0.204	Cha mẹ có địa vị xã hội.
+0.275	0.653	0.439	Cung phụ mẫu phi Hóa Quyền nhập cung tải bạch:
+0.275	0.632	0.513	Mệnh tạo hợp tác với người khác bằng nghề chuyên môn của
+0.216	0.610	0.197	mình, có thể kiếm tiền.
+0.275	0.587	0.513	Cha mẹ có thể cho tiên giúp đỡ mệnh tạo đâu tư sáng lập co
+0.216	0.563	0.208	nghiệp, có thể kiểm tiền.
+0.275	0.520	0.428	Cung phụ mẫu phi Hóa Quyền nhập cung tật ách:
+0.271	0.495	0.513	Mệnh tạo có cơ thể cường tráng, có thế lực tốt, nghịch ngọm,
+0.216	0.473	0.097	hiếu động.
+0.271	0.452	0.517	Mệnh tạo có tính tinh cương cường, cố chấp, không chịu nghe
+0.212	0.428	0.208	lời nói thắng, ta ra oai.
+0.271	0.408	0.401	Cha mẹ ở bên ngoài được người ta xem trọng.
+0.275	0.362	0.439	Cung phụ mẫu phi Hóa Quyền nhập cung thiên di:
+0.275	0.340	0.513	Cha mẹ của mệnh tạo dạy đỗ con cái nghiêm khắc, không thê
+0.216	0.318	0.253	trò chuyện trao đổi với nhau.
+0.271	0.295	0.517	Cha mẹ ở bên ngoài cạnh tranh với nhiều người, được người
+0.216	0.273	0.331	ta kính trọng, nhưng cũng dễ có thị phi.
+0.275	0.228	0.428	Cung phụ mẫu phi Hóa Quyền nhập cung nô bộc:
+0.275	0.207	0.513	Cha mẹ có cơ thế khỏe mạnh, làm lụng vất và đến giả vẫn
+0.216	0.183	0.152	không chịu nghi.
+0.271	0.160	0.517	Cha mẹ sẽ can thiệp vào chuyện chọn đối tượng giao du của
+0.216	0.140	0.089	mệnh tạo.
+0.216	0.097	0.156	KHẨM THIÊN BÍ NGHI
+0.751	0.088	0.030	449

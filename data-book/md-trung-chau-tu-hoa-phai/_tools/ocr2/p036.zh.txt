@@ -1,0 +1,37 @@
+0.308	0.919	0.385	Muc dich cusi cing dai khai la c6 the thay doi droc vin rii khong？
+0.308	0.899	0.387	Lien quan dein viin dE ngudl sinh ra cing mdt thoi ditm, thing
+0.308	0.875	0.385	thuong ve trang thai tam ii, mdc do nhin thikc ve bin than, deu se co
+0.308	0.854	0.385	qug tich minh vin tuong tu nhau. Di ho sinh ra cing mit thoi diem
+0.308	0.833	0.387	nhurng hoin canh ben ngoai cia ho nhat dinh la khac nhau, nhung
+0.308	0.811	0.387	trong cing mot luru nien, ngubi sinh ra cing mft thoi ditm thuing
+0.308	0.788	0.385	thuing ve taim li nhjn thirc va phin ing se tuong t nhau. Tuy
+0.308	0.769	0.385	nhien, nhing ngubi sinh ra cang mfe thoi ditm vin c nhimng dieim
+0.308	0.746	0.387	khdic nlhau, ngogi tri do hoin cinh sinh ra va holn cinh truing
+0.308	0.724	0.385	thinh co inh huimg rat lon, thi vin de ch nhin co the lam thay doi
+0.308	0.702	0.387	menh vin hay khong vin Lh mbt cfu hbi Nnl Ching ta thir lly gbe
+0.308	0.682	0.385	do cia Ti Vi Dsiu S5 df phin tich xem, nguoi tri menh oo the "xu cat
+0.308	0.658	0.121	t hung"hay khdng？
+0.349	0.636	0.344	Nhur cic ban di biet, trong Ti Vi DSu S5, ngodi chc khai nifm
+0.308	0.616	0.385	nhur cang vi. cung chirc， "hinh phd" cia cie sao, ti hoa va phi hda，
+0.308	0.594	0.385	con moe khai nifm toi quan trong khic dupe ding lam co so dE luin
+0.308	0.571	0.387	doin, do lh phin bift "ngi cung' va "ths oung'， Khhi nifm niy co
+0.308	0.552	0.385	ihe gihi thich clu hoi mi ching ta vira nen & tin. Trong Tu i6a
+0.310	0.524	0.379	phat, cac "ngd cung" trong trung cho y ahu cash suy nghi, hanhv
+0.310	0.507	0.377	io thc cin ban thin minh tao: con cke "thncung" lh tuong trug che
+0.308	0.483	0.385	hoin canh va ngubi ma menh too nfp xic. Noi mot cach domn gian，
+0.308	0.461	0.387	*niga cung" lh bo phin mfnh tyo ndm trong tay. con "tha cung" I
+0.310	0.438	0.382	nhing gi bi nguii khic kifin sodt Cho nin ngvdi co tir hoa ［nim
+0.310	0.418	0.379	sinh］ o "ngi cung"， bat kE lh difm xult phit cia duc vong, cich thGt
+0.308	0.396	0.387	dat duroe muc dich, hay thinh quh cusi cing thly deu xoay quanh
+0.308	0.374	0.387	ban than menh tao, dua vio ning Iuc bin thin ma ning cao, do bin
+0.308	0.352	0.385	than ndm cic nguin Iuc de dat thinh muc tieu cia minh. Vi vay
+0.308	0.330	0.385	ngubi co Lix Ki 6 "ngi cung' thuing co thf thost khoi wo ken miz
+0.308	0.306	0.385	chui ra. Con tinh hudng Loe Kj 6 "tha cung, thuing thuing phail
+0.308	0.285	0.385	doi nguoi khdc; minh tpo di mang quyin quyit dinh giao vio tay
+0.308	0.264	0.387	ngubi ta khsc, thgm chi mang thinh qub ding cho ngubi ta, giy ra
+0.308	0.242	0.144	ton that doi voi bin thain
+0.349	0.222	0.346	Tren co so Ii luin niy, ching ta co the nhin thire mot chch
+0.308	0.200	0.387	don giin rang, diem bay vao cia H6a Lic va H6a Ki se quyit dinh
+0.308	0.180	0.385	ket qua thanh bai, con co tha bieht ring， "ngi cung"lh chi ta mu6n, cail
+0.308	0.158	0.385	c6 the kifim sodt, cho nen hifn tuong can cung phi xuat tie hoa nhip
+0.495	0.116	0.197	TRENG CKAE TO VI DAE SO-TE HOA PLI

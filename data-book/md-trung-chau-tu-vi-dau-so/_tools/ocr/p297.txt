@@ -1,0 +1,39 @@
+0.140	0.936	0.713	hợp với cung điển trạch để xem trạng thái sức khỏe của các thành
+0.140	0.914	0.715	viên trong gia đinh. Thậm chi quan sát tinh các cung hội hợp với
+0.138	0.892	0.715	cung huynh đệ đề xem đời người có hung ách hay không, theo kinh
+0.137	0.871	0.448	nghiệm của Vương Đình Chi vẫn hữu hiệu.
+0.211	0.849	0.641	Cung tật ách chủ về bệnh tật và tai ách. Nhưng liên quan đến
+0.136	0.826	0.719	vấn để có tai ách xảy ra hay không, cung tật ách thực ra chi có thể
+0.136	0.804	0.719	dùng để tham khảo. Bởi vì khi luận đoán tai ách thường thường phải
+0.136	0.781	0.717	phối hợp thêm tô hợp tinh hệ của cung mệnh, hơn là dùng trực tiếp
+0.136	0.759	0.717	tinh hệ của cung tật ách, còn đối với việc luận đoán bệnh tật thì nên
+0.136	0.738	0.719	xem xét cà tinh hệ của cung mệnh lẫn tinh hệ của cung tật ách, hai
+0.136	0.714	0.719	cung đều quan trọng ngang nhau. Vi dụ như "Liêm Trinh, Thất Sát"
+0.136	0.693	0.719	thông thường chủ về bệnh đường hô hấp, nếu cung tật ách gặp nó,
+0.136	0.670	0.719	đương nhiên là có ý nghĩa này, nhưng nếu cung tật ách gặp sao ác,
+0.136	0.648	0.464	mà cung mệnh là "Liêm Trinh, Thất Sát",
+0.585	0.648	0.267	", thì cũng chủ về bệnh
+0.135	0.624	0.155	đường hô hap.
+0.209	0.603	0.643	Có lúc thậm chi phải lấy tinh hệ của cung mệnh và tinh hệ
+0.133	0.580	0.717	của cung tật ách phối hợp lại để luận đoán một loại bệnh tật. Vi dụ
+0.133	0.558	0.721	như cung tật ách gặp "Liêm Trinh, Thất Sát", có sát tinh hội chiếu,
+0.133	0.535	0.719	cung mệnh gặp Hồng Loan và Thiên Hi, theo Vương Đình Chi, có
+0.133	0.514	0.719	thế phát hen suyễn, hoặc tạm thời không phát tác, đến khi cung
+0.133	0.490	0.719	mệnh của đại hạn hoặc lưu niên gặp Hồng Loan, Thiên Hi, lại có
+0.133	0.468	0.474	thêm lưu sát tinh xung hội thì mới phát bệnh.
+0.209	0.447	0.643	Từ ví dụ kề trên có thể biết, dựa vào các sao để luận đoán tật
+0.133	0.424	0.717	bệnh là rất khó. Tiết này trình bày một số kinh nghiệm bí truyền và
+0.133	0.401	0.719	nghiên cứu của Vương Đình Chi về tính chất các tinh hệ trong vấn
+0.133	0.380	0.717	để bệnh tật và tai ách, nhưng bạn đọc vẫn nên vận dụng một cách
+0.133	0.356	0.719	linh hoạt, không được câu nệ. Có lúc phải mang các sao của cung
+0.136	0.334	0.715	mệnh và cung tật ách cùng với các sao hội hợp ở tam phương tử
+0.133	0.312	0.719	chính ra đồng thời tham chiếu, thậm chí còn phải mang "Lưu diệu"
+0.133	0.289	0.717	của đại hạn và lưu niên ra phối họp để luận đoán, mới có thể chính
+0.136	0.268	0.043	xác.
+0.211	0.244	0.639	Vi dụ trường hợp xem bệnh ung thư mũi họng, tinh hệ chủ
+0.136	0.223	0.717	yếu vẫn là "Liêm Trinh, Thất Sát", hành vận đến cung hạn Thiên
+0.136	0.201	0.717	Đồng và Cự Môn đối nhau, nếu đại hạn có các sao sát tinh, kị cùng
+0.136	0.178	0.717	chiếu, mà còn gặp Long Trì đồng độ hoặc xung chiếu cung mệnh,
+0.136	0.157	0.719	còn "Liêm Trinh, Thất Sát" lại hội hợp với Hòa Tinh, Linh Tinh hoặc
+0.138	0.110	0.035	300
+0.472	0.113	0.380	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI

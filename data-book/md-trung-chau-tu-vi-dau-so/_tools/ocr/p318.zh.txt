@@ -1,0 +1,37 @@
+0.207	0.936	0.637	Liem Trinh duoc Thien Tuong dong do, khi chat se chuyin
+0.129	0.916	0.715	thanh "may man, binh hoar, chi ve xuat ngoai nhumg co tinh kien
+0.131	0.893	0.713	nhan cuong nghi. cuoi cung co the sang lap su nghiep: va gip nhat la
+0.131	0.871	0.715	tam cat hoa va Loc Ton, chi ve dat dugc danh Igi, di gap cac sao sat，
+0.131	0.849	0.715	ki, hinh, hao, cing co the chuyen nguy thanh an. Nhumg cing chi ve
+0.131	0.826	0.717	d noi xa it co duyen voi nguoi: du duoc Ta Phu, Hiru Bat nang do，
+0.131	0.806	0.228	van kho tranh co doc.
+0.207	0.781	0.637	Liem Trinh va That Sat dong do, tinh huong cat hung sE thay
+0.131	0.759	0.715	doi rat Ion: co Loc Ton, Hoa Loc hoi chieu, chi ve d noi xa phat dat，
+0.131	0.738	0.713	nhumng neu co sat tinh, Hoa Ki hoi chieu, thi chi vE d noi xa vi tien
+0.131	0.716	0.713	bac ma sinh nan tai, hoac vi tiru sac ma sinh hoa, hoic co tai nan chay
+0.131	0.692	0.713	mau. Cho nen gip ket cau sao dang nay d cung thien di cua luru nien
+0.131	0.670	0.715	hoac cua dai han thi trong nien han do khong nen xuat ngoai, di xa.
+0.131	0.648	0.715	NEu nguoi da roi que hurong thi nen d yen, khong duac di noi khac
+0.131	0.626	0.468	nira, dgi nien han do qua moi co the di dong.
+0.209	0.603	0.637	Ket cau Liem Trinh va Pha Quan ding do tuong ding voi ket
+0.131	0.581	0.715	cau Liem Trinh va That Sat dong do, ban doc co the tham khao d
+0.131	0.558	0.715	muc da thuat o trudc. Nhumg Liem Trinh va Pha Quan thi cung
+0.131	0.536	0.715	thien di ma gip sao cat, tuy co the phat dat, cing chi vi phai lao tam
+0.131	0.515	0.713	phi surc, nhumg thanh tuu khing Iom bang ket cau Liem Trinh va
+0.131	0.493	0.099	Thait Sat.
+0.209	0.469	0.634	Liem Trinh va Tham Lang dong d6 d cung thien di, chu vE co
+0.129	0.448	0.717	sd truong giao thiep d noi xa, quan hf giao te rat tat, nhieu thi tac：
+0.131	0.425	0.713	gip cat tinh thi co the nho do ma phat phic. Gap Hoa Tinh, Linh
+0.131	0.403	0.715	Tinh dong do, lai chi vE phat len mot cach nhanh chong o noi khac.
+0.131	0.381	0.711	Neu gap Tham Lang Hoa Ki. thi viec se khong nhu li turingi neu
+0.133	0.359	0.666	Liem Trinh Hoa Ki, thi chi vE d noi xa vi riru sac ma sinh tai ach.
+0.205	0.339	0.641	"Liem Trinh, Thien Phi" dong do, d ben ngoai giao du rong：
+0.131	0.315	0.713	gip cat tinh, co the lam thuong gia giau co: gip sat tinh, thi lam viec
+0.133	0.291	0.362	phan nhieu phai hao ton tinh than.
+0.207	0.249	0.148	（7） Thien Phi
+0.207	0.227	0.565	Thien Phi d cung thien di, chi vE nen co di dong tinh.
+0.207	0.204	0.633	Neu xuat ngoai hoac di d noi khac, co the vira y, hon nia con
+0.131	0.182	0.711	dugc nguoi ta ton trong, co tro luc, sang lap su nghifp hotc kinh
+0.131	0.161	0.710	doanh lam an deu co the thanh giau co. Nhat la co Vi Khic ddng d6
+0.131	0.116	0.230	KHAM THIEN GIAM BI CAP
+0.789	0.113	0.045	™I

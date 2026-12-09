@@ -1,0 +1,50 @@
+0.166	0.937	0.380	shong, chi vE lam tang nhan, dao si.
+0.168	0.915	0.115	-Chigiai：
+0.168	0.894	0.643	"Thien Co, Thien Luong" thi cung menh, Thien Dong thi
+0.166	0.873	0.148	kem hinh 161）
+0.269	0.831	0.088	TTAI BACH
+0.411	0.832	0.103	NGOTUNG
+0.593	0.833	0.117	Mun PHUTHE
+0.758	0.832	0.049	THAN
+0.279	0.819	0.070	C.THAN
+0.294	0.806	0.076	an Xuong（K
+0.292	0.796	0.049	hEn Khi
+0.226	0.749	0.499	THIN Ngudi sinh gid Thin. ngay 4, thang 1, nam HUVAH DE.
+0.770	0.752	0.039	DAU
+0.168	0.727	0.060	1 wromg
+0.279	0.735	0.072	Tan DAu
+0.636	0.739	0.101	Phi Qola hdm
+0.637	0.727	0.111	Liem Trimh binh
+0.335	0.686	0.244	Chi v& lam ting nhan, ago si
+0.166	0.670	0.016	J
+0.218	0.671	0.051	MAO
+0.637	0.672	0.057	MENH
+0.762	0.671	0.048	TUAT
+0.166	0.659	0.051	ig hdm
+0.639	0.659	0.080	Kinh Duang
+0.636	0.648	0.060	HOu Bj！
+0.641	0.636	0.082	Thien Khong
+0.228	0.591	0.148	DAN DIEN TRACH
+0.415	0.592	0.130	Sin PHUC DUC
+0.614	0.591	0.095	TIPHVMAI
+0.772	0.591	0.041	HOI
+0.468	0.578	0.101	Dita Dlog vom
+0.647	0.580	0.097	Thifa Phi vrom
+0.281	0.567	0.109	Tham Langmitu
+0.417	0.504	0.080	H.161
+0.168	0.461	0.159	- Nguyin vin：
+0.172	0.440	0.351	机粱七杀破军冲，羽客僧流命所连，
+0.172	0.419	0.620	Ca luong That Sat Pha Quan xung, wi khich ting hcu menh so phing.
+0.168	0.397	0.142	- Dich nghia：
+0.168	0.374	0.645	Thien Co, Thien Luong, That Sat, Pha Quan xung, menh lam
+0.164	0.350	0.224	lan, thuat si ciru lunu.
+0.168	0.329	0.119	-Chiigiai：
+0.168	0.309	0.645	Thien Co, Thien Luong thi menh, den nien han That SAt, Pha
+0.168	0.286	0.643	hi vE xuat gia. Nhumg phai gip sao sat, sao kh6ng mdi ding.
+0.168	0.239	0.158	- Nguyen vin：
+0.170	0.219	0.179	机月同粱作吏人.
+0.170	0.196	0.341	Ca nguyft dong luong tac lei nhin.
+0.168	0.173	0.142	- Dich nghia：
+0.170	0.153	0.431	Ca Nguyet Ddng Luong Iam vin thu lai.
+0.168	0.116	0.160	HIEN GLM BI CAP
+0.760	0.113	0.043	s0

@@ -1,0 +1,38 @@
+0.207	0.936	0.647	"Liem Trinh, That Sat' an menh d cung Mui, co Van Xuong
+0.136	0.914	0.719	Van Khic, gip sao Loc, khong co cac sao sat, ki, la cach cuc "Hing ti
+0.133	0.892	0.721	kien nguyen"， chu vE phai trai qua gian kh6 moi durgc phi quy. Neu
+0.133	0.870	0.671	sat tinh nhe thi cing co the cain kiem tich liy ma trd nen giau co.
+0.215	0.847	0.639	"Liem Trinh, That Sat" tpa cung menh, chi ve duong ho hap
+0.133	0.825	0.721	yeu; neu co Hong Loan, Thien Hi d6ng cung va doi chieiu, thi dE mac
+0.133	0.802	0.721	benh hen suyen. Neu Hoa Ki ma con gip Da La dong do, phan nhieu
+0.133	0.778	0.721	chu vE benh ve mau mu; Hoa Ki lai gap ti sat cing chieu, ma khong
+0.133	0.757	0.721	co Hoa LGc hoac Loc Ton va Vin Xuong Van Khic giai ctru, ca doi
+0.133	0.735	0.721	than the hu nhugc, hoic yeu mang: co tir sat cing chifu ma con gip
+0.133	0.711	0.719	cac sao hinh ki, chi ve cac benh mau nhu tang bach huyet cau, thieu
+0.133	0.692	0.158	mau bam sinh.
+0.211	0.667	0.645	Liem Trinh Hoa Ki ma con gip ti sat cing chieu, c6 nhan co
+0.133	0.645	0.723	thuyet "chon thay tren durong”（路上埋尸16 thirgng mai thi）， vao dai
+0.133	0.622	0.721	han Binh （nhu Binh Ti, Binh Dan,v.v..） hoic nam Binh can phai dac
+0.133	0.600	0.324	biet can than, khong nen di xa.
+0.211	0.577	0.353	Nir menh "Liem Trinh, That Sat"
+0.556	0.578	0.298	"，at xinh dep, nhumg khong
+0.133	0.555	0.721	de bi ngvoi khac gidi du do, cung phu the tat co Thien Tuongi neu
+0.133	0.532	0.721	khong gip cac sao sat, ki thi hon nhan hanh phiic, nen phu xuong
+0.133	0.510	0.721	phu tiay, vg chong dong long thi su nghisp at se phat trien, nhumg
+0.133	0.488	0.721	phain nhieu de vi doi tuong khong hop y ma ket hon muon. Thich
+0.133	0.464	0.480	hop nhat la lay chong hon minh 8 tuoi tro len.
+0.207	0.443	0.647	"Liem Trinh, That Sat" cia dai han va luru nien, chi vE co
+0.133	0.419	0.721	bitn dong thay doi, gip sao cat thi thang tien, phat trien rong, hoic
+0.131	0.398	0.723	tang luromg, chi vE co tich liy; gap sat tinh thi khong nen thay ddi.
+0.133	0.375	0.719	Neu cac sao hinh ki cing den, nhat la Vi Khic Hoa Ki gip Liem
+0.133	0.353	0.721	Trinh Hba Ki, ma khong gip Loc Ton, Hoa Loc, cain phai de phong
+0.131	0.330	0.707	tai nan chay mau, khong nen di xa, tranh moi tranh chaip, kien tung.
+0.205	0.286	0.466	- Liem Trinh doc tpa d cung Dan hoac Than
+0.209	0.263	0.641	Liem Trinh doc tpa d cung Dain hoacThan,doi cung at la
+0.133	0.240	0.715	Tham Lang, co cac sao dao hoa chinh va thir turong hoi, bat ke nam
+0.131	0.218	0.717	hay ni, deu chi ve co tai nang, con de dugc ngudi khac trong dung
+0.131	0.195	0.341	nhung lai de co sd thich tiru sic.
+0.209	0.176	0.641	Nguoi sinh nam Binh, Tan, At, Mau neu menh bcung Datn, la
+0.131	0.153	0.717	cach cuc "Liem Trinh thanh bach"； ngubi sinh nam Gidp, Ki, Canh，
+0.131	0.108	0.232	KHAM THIEN GIAM BI CAP
+0.795	0.105	0.049	20

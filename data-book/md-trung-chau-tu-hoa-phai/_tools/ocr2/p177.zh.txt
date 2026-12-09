@@ -1,0 +1,26 @@
+0.313	0.918	0.382	doi voi menh tpo, ho rat tin trong: nhung trong the gioi cia hail
+0.310	0.897	0.385	ngubi se co sur kifim che nhau, hie l se ngim gi nguytn tc cio
+0.310	0.875	0.385	cufc hin nhan, cho di hai nguii deu co y nghi xa xoi, nhung se
+0.310	0.855	0.190	khong ai "xe rao". （Xem hinh 14）
+0.662	0.820	0.023	TuAs
+0.426	0.731	0.151	Tham Lang ioe ti cung phate
+0.472	0.712	0.059	oong Tul
+0.659	0.699	0.028	TUAT
+0.485	0.571	0.035	H. 14.
+0.349	0.527	0.282	（3） Kifu tinh yiu kho s6ng voi nhau den bac dic
+0.349	0.503	0.344	Hoa Loc o cung mtnh, Hoa Ki o cung phu the, Hoa Ki o
+0.308	0.483	0.210	cung mfnh, Hoa Loc & cung phu the
+0.349	0.460	0.344	Do lurc tie ding cia cic sao hoa Bam cho cic sao d cung menh
+0.308	0.438	0.382	va cung phu the cia ban xay ra bitn ding mni mil quin binh. Vi vay
+0.308	0.418	0.385	quan nifm vi goe d6 nhin cia ban vE tinb yeu se khkc vofl ngwoi
+0.308	0.394	0.385	binh thuing, tro thanbh mninh liet hon, chip trude hon, thjm chi co
+0.308	0.372	0.382	khuynh hudng theo y mudin chi quan bit chiip tinh trang thurc ie, del
+0.308	0.352	0.382	xdy ra tinh huding nhin khong ro sir thuc, hole bith thanh ngubi luan
+0.305	0.330	0.108	Iac trong bitn tinh
+0.349	0.286	0.167	Cung phu the vo chinh dieu
+0.346	0.264	0.344	Rat co thE lh ban se khing lay duoe vo. hcdic khing lay duo
+0.308	0.242	0.385	chong. Cung vo chinh difu d6i v6i mft s6 ngudi la chi vE kh6 co
+0.308	0.221	0.385	mgt tinh yeu vinh hang, co thf ho chi co tinh yeu ngin ngii. Dieu
+0.305	0.199	0.387	dang titc nhat cia nguoi cung phu the wo chinh digu co le la: danh
+0.305	0.178	0.277	phin "chong" hay "vo" se mai mai treo o diu dol
+0.664	0.108	0.021	177

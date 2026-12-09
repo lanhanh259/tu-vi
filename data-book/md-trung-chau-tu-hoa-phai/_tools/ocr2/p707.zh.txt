@@ -1,0 +1,34 @@
+0.349	0.918	0.246	Kinh Duong vi Di La giap cung phu mic：
+0.346	0.894	0.349	Su kitn nay ding nghis voi tinh trang trong cung phu mau co
+0.308	0.875	0.387	Loe Tin. Kinh Duong, va Di La chia ra o cung minh va cung, phic
+0.308	0.852	0.387	dikc， "thiy turong" nay cing tuong tp nhu Ta Phu va Hitu Bit viay
+0.308	0.832	0.390	chieu hay giap cung phu miu, cha me cia ban c6 gia sin to tit：
+0.305	0.810	0.390	nhumg, cha khsc nhau rat quan trong cia hai truing hop chinh la, bi
+0.308	0.786	0.390	Kinh Duong va Di La gihp cung phu miu thi cha me cia ban rat
+0.308	0.768	0.390	“keo kift"， lie viet di chdic se khing cho -mgt nia kis' cia ban dong
+0.305	0.744	0.390	ndo. NEu co them Hoa Ki. co th ngay ch chi phi sinh hoat hing ngly
+0.305	0.724	0.392	nha ban phai tu gili quydt. Neu ban thude mfnh cich nay. chi c6 the
+0.305	0.700	0.213	trong agi co "mot ngay deh voi ban？.
+0.349	0.658	0.305	（2） Xem inh huong cia cha me chong hay cha me ve.
+0.349	0.635	0.349	Trin ds dE cip truing hop Ti Vi Thitn Pha" o cung phu
+0.308	0.614	0.387	m&u la cha me chong （vo） kho d5i pho, con s5i ngvoi nho se ghp duoc
+0.308	0.593	0.390	cha me chong （vo） t0t? Vi cung vi phu miu cia cung phu the o cung
+0.305	0.569	0.292	huynh de. cho nen chung ta xem tir cung huynh de
+0.346	0.530	0.287	Cung huynh de la Thai Duong hole Thitn D6ng：
+0.346	0.508	0.349	VE co bdn, cha me chdng （vo） cia ban se lh nguoi coi mo.
+0.305	0.487	0.390	mau mln, khong dE bung, khdng c6 tim co g. binh thubng luon
+0.305	0.463	0.390	mim cuoi..w nhurng tuy ho tinh tid khd ai, nhung khong phai l
+0.305	0.443	0.390	ngubi d& bi blt nat, nfu ban gih difn cubi Wn diu ho, thi ban sf biet
+0.305	0.421	0.238	sirc boc phat cia ho c6 the doa chit nguii.
+0.346	0.379	0.251	Cung huynh de la Thitn Co hoic Thai Am：
+0.346	0.355	0.349	VE co ban, ho lha ngubli tst. on hos, hien lanih, nhung nhieu
+0.305	0.333	0.390	tam ke, ch tinh Igi hay tim trang hba, co Nic thjm chi cin mic chimg
+0.305	0.311	0.390	hoang tuimg bi hai. Bsi difn ho, nhat dinih ban phai gih b6 thit tu
+0.305	0.290	0.390	nhien, de ho tin la moi chuyin dfu rat tot, khing o6 van de gl, neu
+0.305	0.268	0.390	khong di ho khong co sc g. nhumg mitng cia ho se lim cho ban
+0.305	0.247	0.056	dien Cau！|
+0.346	0.204	0.146	Cung tit ich c6 H6a Lic
+0.346	0.182	0.346	Ding cung huynh de de xem cha me ching （vo） la vi no la
+0.305	0.160	0.387	cung vi phu mlu cia w chong: cn cung vi tai bach （hie cung tat
+0.305	0.116	0.079	THIEN CO LIAN
+0.667	0.109	0.023	707

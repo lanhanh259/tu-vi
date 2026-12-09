@@ -1,0 +1,30 @@
+0.214	0.936	0.532	Thai Dương hóa ki, thị phi nhật hữu mục hoàn thương
+0.209	0.914	0.144	- Dịch nghĩa:
+0.211	0.892	0.569	Thái Dương Hóa Kị, thị phi và mắt còn bị thương tật.
+0.209	0.869	0.117	- Chú giải:
+0.211	0.847	0.524	Rất kị có sát tinh hội hợp, còn kị gặp Thiên Hình.
+0.207	0.802	0.160	- Nguyên văn:
+0.209	0.757	0.565	Nhật lạc Mùi Thân tại mệnh vị, vi nhân tiên cần hậu đọa.
+0.205	0.732	0.144	- Dịch nghĩa:
+0.207	0.711	0.665	Thái dương thủ mệnh ở hai cung Mùi hoặc Thân, là người
+0.127	0.686	0.347	trước siêng năng sau lười biếng.
+0.203	0.665	0.121	- Chú giái:
+0.207	0.643	0.552	Ở cung Thân mới đúng, chủ về đầu voi đuôi chuột.
+0.201	0.596	0.165	- Nguyên văn:
+0.205	0.551	0.667	Thái Dương Dậu cung thủ mệnh, quý nhi bất hiển, miêu nhi bất tú.
+0.201	0.528	0.146	- Dịch nghĩa:
+0.203	0.504	0.671	Thái Dương thủ mệnh ở cung Dậu, quý mà không hiển đạt,
+0.125	0.480	0.322	nảy mấm mà không trổ bông.
+0.201	0.457	0.121	- Chú giái:
+0.203	0.435	0.561	Ở cung Dậu là mặt trời lặn về tây, cho nên như vậy.
+0.201	0.388	0.163	- Nguyên văn:
+0.207	0.365	0.357	*/X*7.-*****x15
+0.201	0.341	0.626	Thái Dương Tuất Hợi Tỉ, nhất sinh thị phi lao lục mục hoàn thương.
+0.201	0.320	0.148	- Dịch nghĩa:
+0.203	0.296	0.671	Thái Dương ở Tuất Hợi Tí, một đời thị phi vất vả mà còn bị
+0.121	0.273	0.197	thương tật ở mắt.
+0.201	0.250	0.121	- Chú giài:
+0.201	0.227	0.674	Cự Môn Hóa Kị là vất và, thị phi; Thái Dương Hóa Kị chủ về
+0.119	0.203	0.439	bị thương tật ở mắt. (xem hình 163, 164)
+0.476	0.092	0.398	TRUNG CU TỪ VI ĐÀU SÓ- TAM HỢP PHÁI
+0.113	0.079	0.049	314

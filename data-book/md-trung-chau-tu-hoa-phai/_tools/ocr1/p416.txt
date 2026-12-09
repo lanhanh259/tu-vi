@@ -1,0 +1,26 @@
+0.271	0.920	0.230	Cung quan lộc tự Hoa Lộc:
+0.271	0.897	0.506	Có húng thú với nhiều lãnh vực, không thế chuyên nhất, học
+0.212	0.877	0.565	hành không chuyên tâm, ham vui; không thích cuộc sống đơn điệu
+0.208	0.855	0.517	khô khan, vì vậy thường thường học nhiều mà không chuyên.
+0.268	0.832	0.509	Là người xử sự rất vững vàng, mặt nào cũng thấu đáo, không
+0.212	0.810	0.565	xúc phạm hay làm phiên lòng người khác, vì vậy mệnh tạo đến đâu
+0.208	0.787	0.357	cũng được đón tiếp, quan hệ xã hội rất tốt.
+0.271	0.765	0.405	Công việc hay sự nghiệp đêu phát triên thuận lợi.
+0.271	0.745	0.502	Rất biết làm ăn, đi làm việc cho công ti sẽ hưng vượng hơn
+0.208	0.655	0.297	lại tiên bạc, tự kiếm tiên tự tiêu xải.
+0.264	0.632	0.517	Tình cảm vợ chồng rất tốt đẹp. (Xin xem thêm mục liên quan
+0.208	0.610	0.141	trong chương 6)
+0.268	0.565	0.428	Cung quan lộc phi Hóa Lộc nhập cung điền trạch:
+0.264	0.545	0.517	Sẽ mua tậu bất động sản, tích lũy tiên được, có thế làm ăn
+0.208	0.522	0.576	kinh doanh liên quan đến bất động sản, cũng có thế mở tiệm, kinh
+0.208	0.498	0.565	doanh tại nhả, kết hợp cơ sở doanh nghiệp với nhà ở thành một chỗ.
+0.268	0.452	0.424	Cung quan lộc phi Hóa Lộc nhập cung phúc đức:
+0.208	0.365	0.193	với người phối ngẫu.
+0.279	0.298	0.394	ung quan lộc phi Hóa Lộc nhập cung phụ mẫu
+0.279	0.277	0.494	ông việc hay sự nghiệp gấp cơ hội tốt, có thể được trưởng
+0.208	0.253	0.572	bối, quý nhân đề bạt, nâng đỡ, dễ thăng tiến, chức vị cao, có tài năng.
+0.208	0.233	0.082	học giỏi.
+0.264	0.210	0.413	Làm công chức có thể thăng tiến, thành quan to.
+0.264	0.188	0.517	Vê công việc, có thế được cha mẹ quan tâm, hoặc có thể làm
+0.208	0.165	0.468	những công việc về văn thư, hoặc làm cho co quan công.
+0.743	0.115	0.033	417

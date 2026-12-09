@@ -1,0 +1,35 @@
+0.216	0.917	0.186	9.1.MENH VA VAN
+0.275	0.870	0.509	Nhing nguoi sinh cung nam, cung thing. cing ngiy，
+0.216	0.850	0.572	cing gib, cing gidi tinh, se c6 minh van giong nhau? Rat nhieu
+0.216	0.827	0.572	nguoi nghi ngo diteu nay, trong d6 co ch nhing nha nghien ciru
+0.216	0.807	0.572	menh li da lau nam. Mot si nha menh li dira ra vai li do dE ba
+0.216	0.783	0.572	sung. vi dy nhu: vi dien tuong khac nhau, b6i canh sinh truing
+0.216	0.760	0.569	khac nhau, dia diem sinh ra khac nhau, v.v...cho nen, tuy sinh
+0.216	0.735	0.569	cing nam,cung thang, cing ngay. cing. gto, cung giot,tnh, ma
+0.216	0.715	0.569	vin co menh vin khic nhau. Thuc ra dap an cia vin di niy la
+0.216	0.693	0.569	"ho co menh vin giong nhau”. Ti Tru Tir Binh hay. Tir Vi Dau
+0.216	0.672	0.565	S6 lic lujn menh deu cin phai co thong tin nim, thang ngiy，
+0.216	0.648	0.569	gio sinh chinh xac, con cac nhan t6 khdc rit it co nguei hoi dEn，
+0.216	0.627	0.569	vi muc dich chu yeu cia viec dodn menh la tim;ra cac khic
+0.216	0.605	0.539	tuydn cia lich trinh tim l6, ditu mi c6 nhan goi "menh vin".
+0.271	0.583	0.513	Nguii co cing nim thang ngay gic sinh, chc khdc tuytn
+0.216	0.560	0.565	mirng gion buon vul trong lich trinh cuoc diri at se khong khac
+0.216	0.540	0.569	nhau, tuy ho co the lam vifc d chc Janh vuc khic nhau, b6i canh
+0.216	0.517	0.569	cuoc sdng cang khic nhau, tham chi thi shn ft hay nhftu cing
+0.216	0.493	0.565	khac nhau, nhung trong qud trinh tam 10, d0 chm thw mire do
+0.216	0.470	0.565	thoa min hay bat man ve cuc song, diu se co cing mot dang
+0.216	0.448	0.428	khac tuyen, cang tic Ia, co cing mot menh vin！
+0.275	0.427	0.509	Xem xet nhfeu menh ban Dliu S6, ching ta se phat gifc ngudi
+0.216	0.405	0.569	sinh nam khkc nhau lai co menh bin gin nhu Ia gibng rhau ve tinh
+0.216	0.382	0.569	chat, chd khac nhau chi la ti hoa Inam sinh）， ditu nby se cfiu tao
+0.216	0.358	0.569	thanh nhing xu hurong cuoe doi khke nhau. Hai menh bin nhur viy.
+0.216	0.335	0.569	nhitu nguoi se cho ring hai nguori nay se co menh vin giGng nhau，
+0.216	0.315	0.569	thuc ra, day la ket lugn cia nhimg ngudi nghien cin Dsu S6 khong
+0.216	0.293	0.569	chuyin siu, doi voi ngubi c6 tam thit su dBi voi menh Ii hoc thi ho
+0.216	0.268	0.565	se phan biet dugc ditim khic nhau gita hai truing hop iniy, cho
+0.216	0.250	0.569	khong chi cin cir vio tinh chit cia cic sao ma ditn gidng chung
+0.216	0.225	0.569	chung, Vi hai ngubi niy tuy co "phin cimg" Ia cing mbt dang （16
+0.216	0.203	0.569	hop sao ging nhau）， rhung trong cufc dori, hubng n& luc cia ho
+0.216	0.182	0.565	van co the khic nhau hoin toin. Day deu do tic dong cua.ti hba，
+0.216	0.160	0.569	cung c tur hba ［nam sinh］ toa thi se dinh trong cufc doi cia mot
+0.743	0.105	0.033	693

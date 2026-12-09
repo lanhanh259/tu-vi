@@ -1,0 +1,12 @@
+0.305	0.921	0.387	biet, cung co chinh tinh toa thi la duong'. cin cung v6 chinh difu
+0.308	0.901	0.385	Ia “sm'. Boi vi cung duong tinh cs the quan sat j turyng co bin cia
+0.308	0.879	0.385	chinh tinh dE bitt ban linh cia no, nhug cung v6 chinh ditu la co
+0.308	0.857	0.315	tinh in, rat kho bitt noi ham that sr cia no, nin lh "am".
+0.664	0.811	0.026	TAN
+0.308	0.736	0.044	B8
+0.377	0.677	0.023	MA0
+0.662	0.677	0.028	NUAT
+0.379	0.618	0.026	OAN|
+0.485	0.237	0.031	H.20
+0.308	0.113	0.021	270
+0.495	0.120	0.197	TRING CHAL TU NI BAU SO -TC HOA PHLAI

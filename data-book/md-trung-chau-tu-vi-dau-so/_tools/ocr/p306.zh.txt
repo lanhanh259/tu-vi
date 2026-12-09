@@ -1,0 +1,34 @@
+0.136	0.937	0.715	Vu Khuc Hoa Ki, lai gap them cac sat tinh, thi chu ve co khoi u.phu
+0.133	0.915	0.226	thing. benh ung thu.
+0.211	0.872	0.167	（5） Thien D6ng
+0.211	0.849	0.641	Thien Dong nhap cung tat ach, trong cac tinh hinh thong
+0.136	0.827	0.719	thuong deu chi va it tai nan. Ve phurong dien benh tat, thi bieu hien cac
+0.136	0.805	0.671	benh a than, bang quang, nifu dao, ong dan tinh hoic buong timg.
+0.211	0.782	0.641	Thien Dong gap sat tinh, thi chi va benh tir cung, benh tuyen
+0.136	0.759	0.692	tien liet, hoac chu ve benh lau, thoat vi ben, sa di, sumg hon dai, tri.
+0.211	0.737	0.641	Thien Dong gip Thien Hu, Phugng Cac, Thien Nguyet, chi
+0.136	0.714	0.526	vE phong ta han nhiet, hoac bi dau bung tieu chay.
+0.214	0.692	0.641	Thien Dong co Cur Mon dong do hoic hoi chieu ma gip sat
+0.136	0.670	0.717	tinh, chi va cac chimg viem khop, thoai hba khop, dan deh anh
+0.133	0.648	0.721	huong he thain kinh van dong. gay ra te liet, dau nhirc. Co nhieu sao
+0.135	0.626	0.717	sat, ki hoi hop, thi de vi cac benh xuong khop hoac sot te liet, lao
+0.136	0.602	0.335	xuong ma thanh tan tat,bai liet.
+0.214	0.581	0.639	Thien Dong co Thai Am dong do, chi vE cang tirc nguc, thuy
+0.136	0.558	0.717	thing. c6 truong, cuoc khi （te phi chan）， thieu vitamin B, hir chi vo
+0.136	0.536	0.717	lurc, than the ue oai, met moi, cac benh vE thap khi, Neu co nhieu sao
+0.136	0.513	0.719	sat, ki hoi hop, cing co the chi va benh bai liet; cing chi vE benh tat
+0.136	0.491	0.296	d mat, than kinh suy nhurgc.
+0.214	0.468	0.639	Thin Ding co Thien Luong dong do, chi ve dau bung do
+0.135	0.446	0.717	gan hay da day. Neu gip sat tinh, thi chi va lbi tim va kho thd, tac
+0.135	0.424	0.715	nghen co tim hoic benh ve mach mau.Neu Thien Dong lac ham ma
+0.135	0.402	0.715	gip them cac sao sat, ki, hinh, hao, thi chi vE nir menh dE mac benh
+0.136	0.379	0.715	than hoac phu khoa; nam menh cing chi ve benh than,hoic co quan
+0.136	0.356	0.263	sinh duc hoat dong kem.
+0.211	0.313	0.158	（6） Liem Trinh
+0.213	0.292	0.639	Liem Trinh & cung tat ach, phain nhieu chi ve cac benh hu
+0.135	0.268	0.608	hoa boc len hoic tam hba cap tao, vi Liem Trinh la am hda.
+0.213	0.247	0.639	Liem Trinh trong Dau S6' con la "huyet tinh”， vi vay chu ve
+0.136	0.225	0.715	dai tien ra mau, lac huyer, tam huyet hao t6n, tam than bat giao gay
+0.135	0.202	0.715	nen thieu mau va mat ngu; nir menh cing chi va mau kinh kh6ng
+0.133	0.144	0.637	'' Tic xuat huyat & mieng ti duong ho hap hosc da day ma khong ho, khong 6i.
+0.138	0.113	0.230	KHAM THIEN GIAM BI CAP

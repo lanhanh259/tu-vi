@@ -1,0 +1,33 @@
+0.346	0.919	0.349	• Ta thuit, ma quj, thin din, mitu nho, nghia trang. g0 ma，
+0.305	0.899	0.390	ngo hem, phi nhi, ngi ba duong mach nude ngim, duong nube
+0.308	0.877	0.315	duoi dat, bai mat chuoc （xura lay xuong ding vat che ra），
+0.346	0.857	0.200	• Gin toc, gia dinh, h5 khFu, ha tich
+0.346	0.833	0.349	- Cing vifc khong co gily chimg nhin, bac si gia dinh, ding
+0.305	0.813	0.392	bong, tien phi （bia tien）， thay djs E, tthugt si giang h6, trjm cip, tp
+0.305	0.793	0.079	doin Jira dho.
+0.346	0.769	0.154	• Tay duoc, benh vien nho.
+0.346	0.747	0.349	• D5 in vft （ngoli hai bia chinh）， thich an uong, in ngon
+0.305	0.727	0.041	mieng.
+0.346	0.705	0.349	• Ung oco the con ngubit Thuc quin, de diy: khsi u, ung thu，
+0.305	0.682	0.390	benh man tinh, ngubi bfnh phli uding thufke quanh nim, tring ta，
+0.305	0.662	0.046	Am khi.
+0.346	0.640	0.326	• During slt, vin tal, xe tli, xe ca, xe cong （khdng cao clip）.
+0.349	0.599	0.123	5.2.11. Thifn Tudng
+0.346	0.554	0.349	Nga hinh thufe Nhim thdiy: hoa khl Lam "kin"， chi vel
+0.308	0.532	0.331	'quyEn"， "quan chic "， cai quin 'y thue'， chi vE "tube vi.
+0.346	0.510	0.349	• Thic mude, sudi phin nub （nhin tao）， khong phai nurbc
+0.305	0.488	0.097	ding dE nsiu in.
+0.346	0.465	0.349	•Chi tay, tuing thujt thuit xem tudng xuong tudng nha.
+0.305	0.441	0.174	tuong mo ma, tuong dong vat
+0.346	0.421	0.187	• D5 in ngon （che bitn tinh xbo）.
+0.346	0.397	0.144	• Nguoi chuyin hoa giat
+0.349	0.377	0.054	- Sao tho.
+0.349	0.333	0.123	5.2.12. Thien Lurong
+0.349	0.290	0.346	Ngi hanh thufe Miu thd, la "tim tin （sao che cho, kfo dai
+0.305	0.268	0.056	tuoi tho）.
+0.349	0.247	0.346	- Con goi "phu miu tinh, lio dgi tinh'： quan vin, canh sit，
+0.305	0.222	0.208	cuc dieu tra, quin nhin, tuing quin
+0.349	0.200	0.346	- Thube bao che tir thuc vit, Ding dupc, Ding y. beinh vien
+0.308	0.180	0.174	chuyen khoa （keo dai tudi tho）.
+0.349	0.158	0.323	• Dai thu （che cho）， nha liu Iom， "biet thu "，nha d cao cip.
+0.495	0.116	0.197	TRINCADT MDAnSO.TTHOA PAI

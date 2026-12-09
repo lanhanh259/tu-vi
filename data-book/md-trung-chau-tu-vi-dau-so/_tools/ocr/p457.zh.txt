@@ -1,0 +1,38 @@
+0.123	0.934	0.736	honi cal grid, ting nge tai quen da bt zinh）. Noi cach khaic, tirc la ua d cung
+0.125	0.912	0.736	Mio, ma khong va G cung Dau. Nguyen nhan la vi Thien Ca thuoc
+0.125	0.890	0.736	moc, d cung Dau thi bi kim khaic che, khong nhu & cung Mao duoc
+0.125	0.868	0.207	vurgng khicua moc.
+0.197	0.845	0.546	Do do co the thay trong "Cu Co dong lam cach"
+0.733	0.838	0.127	• sao Thien
+0.123	0.821	0.738	Co ding la then chot cua cach cuc. Chi yeu la vi Thien Co chi ve
+0.123	0.798	0.738	munu tri, quyen bien, va Linh dong; neu Thien Co bi khac che, thi "khi
+0.123	0.776	0.425	am" cia Cu Mon khong dugc dieu hoa.
+0.195	0.752	0.666	Nhumg "Cu Co dong lam" cing co nhifu khuyet diem, no
+0.123	0.728	0.738	kha dE thanh soic noi, khong thiet thuc, hon nira con co cai te la hpc
+0.121	0.705	0.741	nhifu ma khong thanh. Trong co ca noi "hoc tru' trong "Hoc tuu nhat
+0.123	0.682	0.737	trieu ding dat khi" la noi"hoc hanh thanh turu"， e rang da tham vao
+0.122	0.661	0.285	phain b6 ciru hau thien roi！
+0.195	0.636	0.665	Nguoi xua noi "Cu Mon ma giao du voi nguoi thi truoc thien
+0.121	0.613	0.746	sau a”（巨门交人，始善终惡 Ci Mon gino nhan, thuij thien chung ic），
+0.123	0.589	0.733	khuyet difm nay khac vai khuyet diem cua "Cu Co ding lam cach”
+0.123	0.565	0.739	Co dieu, neu nguoi thuoc cach cuc nay co the stra doi khuyet diem ke
+0.121	0.541	0.741	tren, gan quan tir ma lanh xa tieu nhan thi ty nhien se co phong khi
+0.123	0.517	0.216	thanh cao tiet nghia.
+0.190	0.474	0.291	• Hing ba trieu vien cach
+0.191	0.450	0.676	"Hing ba trieu vien cach' tirc la Liem Trinh thii menh d hai
+0.123	0.424	0.509	cung Mui hoac cung Than （Xem hinh 113, 114）.
+0.195	0.403	0.109	Co ca noi：
+0.197	0.379	0.183	中未廉贞得地方，
+0.197	0.355	0.181	纵加七杀不为凶，
+0.195	0.331	0.185	声名显达风云远，
+0.197	0.307	0.183	二限优游富貴中.
+0.197	0.284	0.113	Phien am：
+0.197	0.262	0.370	Thain Vi Liem Trinh dic dia phucong，
+0.199	0.236	0.310	Ting gia Thit Sat bat vi hung.
+0.199	0.214	0.375	Thanh danh hieh dat phong wan wien，
+0.199	0.189	0.304	Nhi han inu du phti quy trung.
+0.199	0.166	0.130	Dich nghia：
+0.199	0.146	0.388	Than Mii Liem Trinh dac dia cung，
+0.199	0.121	0.396	Diu them That Sat cing kh6ng hung，
+0.473	0.081	0.392	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI
+0.131	0.070	0.031	469

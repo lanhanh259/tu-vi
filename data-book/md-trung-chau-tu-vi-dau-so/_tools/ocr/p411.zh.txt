@@ -1,0 +1,59 @@
+0.150	0.934	0.692	day la mot ket cau hoan mi, khong ti hi vet, hai chi tinh ty thanh cach
+0.148	0.914	0.078	cuCtot.
+0.224	0.895	0.620	Co ai biet van ae lai d cha "hai chi tinh dong cung"！ Ding
+0.146	0.871	0.698	cau "mot nui khong the co hai cop" de hinh dung thi duong nhu hoi
+0.146	0.850	0.698	qus dang nhumg tinh chat mau thuBn gitra Tir Vi va Thien Phu lai co
+0.146	0.828	0.515	the anh huomg den canh ngo cia ca mot doi nguoi.
+0.220	0.806	0.625	Tu Vi so truong vE sang tao, nhumg Thien Phu lai co khuynh
+0.144	0.786	0.700	hurdmg bao thu. Tir Vi co the phat trien su nghiep moi, nhung Thien
+0.144	0.764	0.701	Phi thi chi gioi vE thi thanh, day la nhimg tinh cach mau thuan cua
+0.144	0.743	0.700	hai sao. Them vao d6, tai lanh dao cua Tir Vi co khuynh huong vE uy
+0.142	0.722	0.704	tin, con Thien Phi thi chi khu khu git kieu mau ci de dieu hoa. Vi
+0.142	0.700	0.702	vay, ve phuong dien tai nang lanh dao cing bi hai tinh chat nay gay
+0.142	0.677	0.703	can tro, quay roi nhau, khong the tao uy tin, ma cing khong the dieu
+0.142	0.655	0.238	hoa nguoi dudi quyEn，
+0.218	0.634	0.626	C6 nhan danh gia cach cucnay qus cao, do durong thoi la xa
+0.140	0.612	0.706	hoi quan lieu, co chit danh vong dja vi, doi voi chinh su co the vo
+0.142	0.590	0.704	vit, Lam cho qua, con sq mat chirc. Con xa hoi ngay nay thi chi trong
+0.142	0.568	0.705	trinh de va ti nang sang tao thurc tE, do do cach cuc "Tir Vi, Thien
+0.142	0.547	0.706	Phi" dong cung" chi co the dam nhiem vai tri chi quan mot bo
+0.142	0.525	0.193	phan nho mh thbi.
+0.152	0.485	0.097	BHCN TRACH
+0.287	0.485	0.018	n
+0.326	0.485	0.086	NNGHIRP
+0.446	0.485	0.037	NOO
+0.503	0.485	0.080	GIAO HGU
+0.626	0.487	0.035	MGI
+0.676	0.486	0.078	THIEN DI
+0.791	0.486	0.045	THAN
+0.152	0.472	0.085	Ce Hla bieh
+0.329	0.473	0.105	LAs Triak bnh
+0.501	0.472	0.129	Talla Leweg nomg
+0.680	0.475	0.088	Thh satmidi
+0.329	0.460	0.125	TalfaTetesmupmg
+0.152	0.419	0.082	FHOC DUC
+0.265	0.419	0.039	THIN
+0.678	0.419	0.076	TATACH
+0.801	0.418	0.035	DAU
+0.152	0.406	0.109	Tham Lasg mke
+0.680	0.406	0.107	Talle Dhag hinh
+0.326	0.371	0.333	"To Pha abog cung" khong phal lh ce
+0.152	0.352	0.072	PHU MAU
+0.269	0.352	0.037	MAO
+0.680	0.352	0.078	TAI BACH
+0.791	0.352	0.047	TUAT
+0.678	0.341	0.097	ve Khbe mnidi
+0.152	0.286	0.049	MEIH
+0.267	0.287	0.041	DAM
+0.335	0.286	0.070	HUYNKD
+0.448	0.287	0.039	sUU
+0.501	0.286	0.074	PHU THE
+0.639	0.286	0.029	™I
+0.675	0.286	0.058	TUNG
+0.799	0.284	0.039	HOI
+0.152	0.276	0.072	Tewiad
+0.505	0.275	0.099	NA Oela mide
+0.684	0.275	0.103	ThAl DuongMom
+0.456	0.217	0.070	H.77
+0.472	0.136	0.376	TRUING CHAU TU VI BAU BO-TAM HOR PIAI
+0.136	0.127	0.043	44

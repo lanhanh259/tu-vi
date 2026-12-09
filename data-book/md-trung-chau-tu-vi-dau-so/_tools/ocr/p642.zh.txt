@@ -1,0 +1,36 @@
+0.144	0.935	0.468	5.1. KI THUAT LUAN DOAN THIEN BAN
+0.218	0.894	0.493	5.1.1. Lay boi canh vin hoa, xi hoi lam nen tang
+0.218	0.850	0.624	Boi canh vin hoa xa hoi anh hurong den cach luan doan, do la
+0.144	0.828	0.700	dieu rat quan trong can phai luru y khi chiing ta muon ding Dau So
+0.144	0.808	0.156	de doan menh.
+0.220	0.784	0.622	Vuong Einh Chi timg noi, nt menh co That Sat toa thu cung
+0.146	0.762	0.698	menh cua luru nien, neu nhu cung tir nir cia nguyen cuc gip luc sat
+0.146	0.741	0.698	tinh: Hoa Tinh, Linh Tinh, Kinh Duong, Da La, Dia Khong, Dia Kiep，
+0.146	0.719	0.651	ma cac sao cua luu nien lai khong tot, chi ve sinh de co nguy co.
+0.220	0.697	0.624	Nhumg luan doan nay da khieh cho Vurong Dinh Chi bi ho.
+0.146	0.674	0.696	Vuong Dinh Chi xem menh ban cua nguoi phuy nir nay, hoi ba ta
+0.144	0.654	0.698	nam ngoai co sinh con khong, lic sinh con co bi phien phic nhieu
+0.146	0.632	0.696	khong? Ngudi phu nir tra loi： "Vang, nam ngoai co sinh con, nhumg
+0.144	0.610	0.700	sinh de thuan Ioi." Vuong Binh Chi nhiu may. Nguoi phu nir ndi
+0.146	0.589	0.694	them："Co dieu toi ding phuong phap gay te toan than de sinh con.”
+0.220	0.565	0.622	Thuc su, Vurong Dinh Chi khong biet co chuyen gay te toan
+0.146	0.544	0.698	than de sinh con, chieu theo li， "gay te toan than"' cing la co vah de
+0.144	0.522	0.698	roi. Nhumng lic sinh con ba khong cam thay dau kho va dau don, nen
+0.146	0.501	0.429	khong cho rang da co phien phirc ma thoi.
+0.220	0.478	0.622	Sinh con khong ua gip Pha Quan, chu ve sinh con kho
+0.146	0.456	0.696	durong, day cing la thuyet cia co nhan, nhung Vuong Dinh Chi
+0.144	0.434	0.698	cing bi ho, dira con cia ngudi phu nir nay lic mbi sinh ra dugc cac
+0.146	0.413	0.696	bac si ding ki thuat hien dai chira tri khieim khuyet bam sinh ve tim
+0.146	0.391	0.696	cho dira be, nhumg nguoi ta khong cho do la nan tai, cing khong cho
+0.144	0.368	0.228	rang dira be kho nuoi.
+0.220	0.348	0.620	Do do co the biet, Tir Vi Dau S6 chi co tha luan doan xu
+0.146	0.325	0.694	huong cia mot menh van, hau thien tuyet dai co the thay doi tinh
+0.146	0.303	0.695	chat cia xu huong nay. Nhat la ngay nay khoa hoc tieh bo, von co
+0.146	0.282	0.696	the xoay chuyen dugc van the tien thien, nhimg xu huong ma co
+0.146	0.258	0.298	nhan da lap thanh dinh uan.
+0.220	0.239	0.620	Co tha cir mot so vi du de chimg minh Tir Vi Dau S6 khong
+0.146	0.216	0.695	phai la tic menh luan, hirc chang the luan doan ra chuyen "'khong the
+0.146	0.194	0.696	thay doi dugc”. Boi vi khuynh hubng tien thien tuyet doi co the
+0.146	0.172	0.694	ding viec lam hau thien cia con ngubi de bd ciru （nhu menh ban
+0.146	0.124	0.224	KHAM THIEN GLAM BI CAP
+0.795	0.123	0.039	6¢7

@@ -1,0 +1,37 @@
+0.212	0.918	0.576	cung phuc duc la bieu thi aong co hanh vi cua menh chu. Cung tai
+0.212	0.897	0.580	bach con la cung vi bieu thi phuong cach kiem tien muu sinh. Lujn
+0.208	0.875	0.584	vie kitim tien, gia thiet cung thi bach c6 hung tinh ty top （ngoai trir
+0.212	0.852	0.580	Dia Kitp, Dia Khong）： con cung quan Ioc thi co cat tinh tu tsp ma con
+0.208	0.830	0.584	hinu luc, nhu vay phurong thirc kiem tien cia menh tao hoin toan
+0.212	0.808	0.580	khong binh thuong, nhung khong trai vGi "tinh hop I" va "tinh hop
+0.212	0.785	0.580	phap"， boi vi cic sao d cung quan Ioc la bitiu thi/ khi the, khi s6, chi
+0.208	0.763	0.584	ve merh tao se khong vi khong binh thuing ma pham luit; co the
+0.208	0.743	0.431	noi la ho theo li ma cat lurc canh tranh d& kiem tien.
+0.275	0.718	0.517	Cic sao dai bieu cho menh vin phin b60 12 cung, nen khong
+0.212	0.697	0.580	the chi laty cfc sao b cung menh de lusn giai ve menh vin. Di
+0.212	0.675	0.580	phuong thirc Jusn giai cia ban da dung hop cuc nga hinh voi 14
+0.212	0.653	0.580	chinh tinh, vh t6 hop sao tu tap d cung menh, tuy trinh do c cao
+0.216	0.632	0.572	hom, nhumng vin con cich mot khodng xa moi dat toi cinh giti cao
+0.216	0.612	0.182	rong chch Juan dodn，
+0.271	0.587	0.517	Vi du, lufn ve mo thire vi thai do tiiu xai tien, thi cin phai
+0.212	0.565	0.580	xem xet toin difn ba cung: menh, tai bach vh tir nd. Chc sao trong
+0.212	0.542	0.580	cung menh duong nhien Ia bifu thi hinh tuong chi doo cia menh
+0.212	0.518	0.580	too: vi du nhu mot nguoi y mio duong duing, rit co dia vi xi hei.
+0.212	0.498	0.580	thi cung tai bach ctia ho phai chd vi rit bift chch kitim tfen: da ho la
+0.212	0.475	0.580	Tham Lang hay Thien Tuong thd menh, nhung cung tir nG la cung vi
+0.212	0.453	0.580	dai bifu cho tinh trang chi xust tieu xai se o trang thai "be mon".
+0.212	0.432	0.576	holc di di anh huing dtn cung vi cung ditn trach cia cung tir na，
+0.212	0.408	0.572	thi nguei nay "mot sqi long chan cing khong nhow cho ngubi khic
+0.212	0.385	0.580	Nhu viy ban khong the chi vi thuGc tinh cia Tham Lang thi menh
+0.212	0.362	0.580	mi chi quan dodn ho nhat dinh rit thic teu xai tien, tieu xai tien
+0.212	0.342	0.580	khong biet tiet che, hojc rat thich mua sdm. Vi lic lusn giai nhu cach
+0.212	0.320	0.580	ke d tran, la lay cac sao trong cung de giai ma mo thie chi xuat tieu
+0.212	0.297	0.580	xii, cho khong mang chc sao trong cung minh ra luin giai mot cich
+0.212	0.275	0.245	chi quan va khong giGi han.
+0.275	0.253	0.513	Can biet ring, Tham Lang doc toa menh & cung Din hosc
+0.212	0.232	0.580	Than, Thin hoic Tuat, hay Ti hoic Nge si co "hinh phi" hoan toin
+0.212	0.208	0.576	khac nhau. Truring hop Tham Lang khong bi pha hoai, nhur Tham
+0.212	0.188	0.580	Lang dong cung vdi Loe Ton, hay diong auing voi Dia Khong, Dia
+0.216	0.165	0.572	Kitp, luic nay Tham Lang nhat dinh se khong tieu xai tfen loan xa
+0.212	0.143	0.576	theo kieu mat kiem soat; neu tham chifu phoi hop voi cung tir nir，
+0.494	0.098	0.294	TRLNG CHAUTU YI BAU SO- TO MOA PHAI

@@ -1,0 +1,35 @@
+0.308	0.919	0.385	Iuc diin cung han luru nien c6 H6a Ki phi nhip ih dimg. Neu H6e Kj
+0.308	0.899	0.385	6 sau H6a Khoa, thil van han hoc luc chi dthn cung han Hba Khoa，
+0.310	0.877	0.382	nhung se tieip tuc di tu hoe hay tu hoe them dtn cung han c6 H6a Kj
+0.308	0.854	0.056	phinhap.
+0.349	0.833	0.346	Cung c6 H6a Khoa fnim sinh）， can cung phi H6a Ki den cung
+0.308	0.811	0.385	A vi xung oung B, lic Iuru nien den cung A hay cung B, thi vifc hoc
+0.310	0.790	0.208	hinh dimg lai hodc la nam tft nghitp.
+0.349	0.768	0.344	Do can Tin khith Vin Xuong Hoa Ki, cho nen ldc Iunu nien
+0.308	0.747	0.387	dih cung co Hba Ki （cia can Tin） nhip cung, thi cung nay lh han tot
+0.308	0.724	0.123	nghiep hofc nghi noc
+0.349	0.705	0.344	Neu can Tin cin cung phy mbu khitin Vin Xuong Hde Ki o
+0.308	0.680	0.385	cung dkin trach, ngudi ndy kideg phai l khing co hoc, ma lh lucl
+0.308	0.662	0.057	hoc hinh，
+0.348	0.641	0.347	Ntu can Thn cla cups phue mdlu khfn Van Xong Hss KJb0
+0.308	0.616	0.385	cung phu the va xung cung quan Iic, lh vi nhin t6 gia canh hodc
+0.308	0.596	0.385	khong c6 holn canh hoc thp Lam anh huing dtin vin hoc hinh, hofc
+0.308	0.571	0.387	Khien Khong the tuep tuc vife hoc （v Hoa Ki o cung Phu the xung
+0.308	0.551	0.385	cung quan Ie, xung cung quan Ie lh xung cung vi difn trach cial
+0.308	0.529	0.085	cung vin thu）-
+0.349	0.490	0.297	6.2.4. Trong difm cia phooeg phip xem vjn thi ci
+0.349	0.444	0.344	Trin lh phuong php thuing thly ding dE xem vE vin hoc
+0.308	0.426	0.385	tp thi ci trong Ti H6a phai. Trong thue iE, niu chi can ci chc sao d
+0.308	0.402	0.385	cung minh dE doin vin thi cir nse hay xfiu, thi ching khic nio len
+0.308	0.379	0.385	caly bit ch. Di cung mfnih cia Jurnu nitn xust hifn Hos Khos, Vin
+0.308	0.355	0.385	Xuong Vin Khic, thi cing chi co co hpi bobe hing thd hoc tap, hoc
+0.308	0.335	0.385	nghe, lam tang them tri thic, cho ching litn quan gi nhieu den van
+0.308	0.311	0.385	thi cir tot hay xau! Nhung dai da s6 chc nhi minh li thuing liy cung
+0.308	0.290	0.385	menh cia luu nitn lam cung lujn doin vin thi ci, duong nhien tin
+0.308	0.268	0.385	suat dodn sai khs cao. Khong thg liy cung menh cia lunu nien lam
+0.308	0.247	0.385	cha y ai, the xem xet cung quan Ife cia hunu nitn c6 durpc khong？
+0.308	0.226	0.385	Giira cung quan Ioc aia lunu nien va vin thi cir oo lien quan vE hinh
+0.308	0.204	0.385	thai y thic khong? Thuc ra, trong vife huin doin vin thi cir tst hay
+0.308	0.178	0.359	xau, cung quan loc cua luu nitn chi dong vai tro phu tro mna thoi.
+0.349	0.160	0.344	Cung phu mnbu lh cung vi "quang minh'， cho nen xem xet tir
+0.667	0.106	0.021	64

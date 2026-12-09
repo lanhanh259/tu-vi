@@ -1,0 +1,23 @@
+0.268	0.918	0.520	- Có lòng tự tôn quả độ, vì vậy mặc cảm tự ti cũng nghiêm
+0.208	0.895	0.052	trong
+0.268	0.853	0.152	(3) Đại lâm mộc:
+0.268	0.832	0.517	Mộc tam cục ở cung Thìn và cung Tị là Đại lâm mộc tam cục.
+0.216	0.810	0.283	can cung mệnh là Mậu Thìn, Ki Ti.
+0.271	0.785	0.223	Y tượng của Đại lâm mộc:
+0.268	0.763	0.520	- Có sức mạnh tinh thăn, hiên hòa, không cố chấp, không
+0.212	0.743	0.234	thích hành động một mình.
+0.264	0.720	0.524	- Tâm chí cao, lúc gặp cảnh không thuận lợi cũng không đánh
+0.215	0.697	0.127	mất chí hướng.
+0.268	0.677	0.520	- Nếu quá theo thói thường thì sẽ đánh mất bản ngã. Nói về
+0.212	0.587	0.152	loại mộc vừa nói.
+0.264	0.545	0.190	(4) Dương Liêu mộc:
+0.264	0.522	0.524	Mộc tam cục ở cung Ngọ và cung Mùi là Dương Liễu mộc
+0.212	0.367	0.461	theo, dễ bị nhân tố bên ngoài làm thay đối sự chọn lụa.
+0.268	0.310	0.517	(5) Thạch lựợ mùng Thân và cung Dậu là Thạch lựu mộc tam
+0.216	0.278	0.372	cục, can cung mệnh là Canh Thân, Tân Dậu.
+0.275	0.258	0.238	Ý tượng của Thạch lựu mộc:
+0.275	0.237	0.509	- Bê ngoài bình thán, vũng vàng, nhưng nội tâm thì hay nóng
+0.212	0.213	0.112	nảy, bục bội.
+0.279	0.192	0.439	Khá cố chấp, khó trò chuyện trao đổi với người khác
+0.279	0.172	0.383	Cá tính quật cường, có thể vượt qua thứ thách
+0.212	0.105	0.152	KHÂM THIÊN BÍ NGHI

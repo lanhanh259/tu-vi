@@ -1,0 +1,50 @@
+0.214	0.938	0.140	-Dich nghia：
+0.217	0.918	0.642	Hoa Khoa thui cung than hay cung menh. gip sao ac cing la
+0.137	0.895	0.070	van si.
+0.216	0.872	0.111	- Chu giai：
+0.216	0.850	0.172	Nhung ban han.
+0.211	0.805	0.158	-Nguyen van：
+0.214	0.785	0.304	化科独嫌天空旬空，遇則虚名.
+0.214	0.765	0.585	Hon Khoa dic hieim Thien Khong Tuain Khong,nge tic hue danh.
+0.209	0.740	0.142	- Dich nghia：
+0.211	0.719	0.651	Hoa Khoa chi ngai Thien Khong va Tuan Khong. gip ching
+0.133	0.697	0.201	thi chi co hu danh.
+0.207	0.672	0.119	-Chigiai：
+0.211	0.650	0.273	Co danh ma khong co lgi.
+0.207	0.605	0.159	- Nguyen vin：
+0.211	0.583	0.257	科权对拱，跃三汲于高门.
+0.209	0.560	0.448	Khoa Quryen doi cing, duoc tam cip ou wi mon.
+0.205	0.537	0.146	- Dich nghia：
+0.209	0.516	0.643	Hoa Khoa, Hba Quyen dti nhau, chi vE thang tien nuot cap.
+0.207	0.492	0.117	-Chi giai：
+0.209	0.471	0.587	Hai sao dai nhau, chi vE dE dd dat. （Xem hinh 246,247）
+0.136	0.429	0.055	TUNO
+0.287	0.429	0.105	T PHU THE
+0.448	0.429	0.140	NGO HUYNHH DE
+0.637	0.428	0.103	MUn MEMH
+0.803	0.429	0.055	THAN
+0.136	0.416	0.088	Tei Am kom
+0.316	0.415	0.121	Tham Lass ninmg
+0.499	0.416	0.111	Thita Blag hi
+0.682	0.416	0.146	Va Kkic bink （Khoe）
+0.499	0.403	0.090	CrMia hde
+0.684	0.404	0.121	Thifa Tirkag mib
+0.136	0.359	0.082	TAIBACH
+0.269	0.358	0.049	THIN|
+0.316	0.357	0.072	Vidy I：
+0.682	0.359	0.082	PHV MAU
+0.813	0.358	0.043	DAU
+0.133	0.347	0.109	Tthe Pai mb
+0.318	0.342	0.172	Nguti sinh nhm Gilp
+0.682	0.346	0.123	Tdi Doong nhin
+0.133	0.334	0.125	Luta Triak nons
+0.682	0.333	0.126	Talea Loroog binh
+0.133	0.290	0.074	TAT ACH
+0.265	0.290	0.043	MAO
+0.688	0.289	0.080	PHUCDUC
+0.813	0.289	0.047	TUAT
+0.690	0.278	0.088	nlrsatmid
+0.131	0.220	0.080	THLN DY
+0.825	0.217	0.033	HOI
+0.454	0.147	0.082	H.246
+0.476	0.109	0.392	TRUNG CHAUTU VI BAU 8O-TAM HOP PEAI

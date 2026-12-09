@@ -1,0 +1,37 @@
+0.349	0.919	0.346	Sao thubc tinh thiy doi nhau voi Thai Am la Pha Quan. Pha
+0.310	0.897	0.379	Quin ciing lha sao manh, nhung 16 tuyin cia no khac nhau hoan todr
+0.310	0.877	0.379	vti Thai Am. Lay hitn tuong trong the gidi tur nhitn dE so sanh, Pha
+0.308	0.854	0.385	Quin giong nhur thac nuads, dong nube chay xiet. Pha Quin con dail
+0.308	0.832	0.385	bifu cho t5e d6 nhanh, nhimg thc ding v6 tinin; do do Pha Quin
+0.308	0.810	0.385	trong Diu S6 chi vE bgo phit, phi hoai, chi cach. Rat nhieu lic luc
+0.308	0.786	0.387	bgo phit cia Phs Quin lam cho minh tao thich hop voi nhimg nghe
+0.305	0.766	0.387	nghitp cain phai c6 t6ie d6, tinh quyit doin, luc hinh dong nihur quin
+0.308	0.742	0.387	nhin, cinh sat, vin ding vitn, v.v.. Duong nhitn vi Pha Quin co
+0.308	0.722	0.387	tinh khong chju bi trdi bude, nin trong chc Linh vue cin c6 tinh khai
+0.308	0.699	0.387	slng, sing tgo, canh tranh, thuing thiy rit nhifu ngubi xult ching
+0.308	0.678	0.387	thude truing hop Phi Quin toa thi cung minh. Pha Quln cing
+0.308	0.655	0.385	thabe thdy, nen cing lh sao doi dio tinh cim. Lic yiu duong cing sil
+0.308	0.633	0.385	thi trien Iuc hinh ding xing thing toi tnudk, do d6 chuytn tinh cia
+0.308	0.611	0.385	Phi Qubn thuing mo dfu rit canh oanh let lft, nhung vi Pha Quin
+0.308	0.591	0.387	co tinh khong on dinh, nein chuytn tinh cia ho cing df ket thic oanh
+0.308	0.569	0.387	oanh liet Iiet. Truong hop & trong t5 hop sao khong not, tham chi co
+0.308	0.547	0.387	the ding ti bi kich dE hinh dung, nhiit lh ldc Pha Quln thiy ding
+0.308	0.525	0.305	cung vi Vin Xuomng Vin Khic khnitn no bi bieh chit.
+0.346	0.481	0.346	Thiy chi vE tri, hai sao thufe thdy kE trin diu c6 tinh chat
+0.308	0.460	0.385	"ur'， nhug khing mang tri tuf cis ching phit huy dii mic t6i da，
+0.308	0.438	0.385	cin Thien Tudng lh sao vin dung duoc tri cia no rat tot. Thien
+0.308	0.416	0.385	Tubng l duong thiy, tuy sirc manh cia no khing ion, nhung lai cho
+0.308	0.396	0.385	ngubi ta cim gibc iim ap, trong sing, do do cing c6 hiam j merh tgo
+0.308	0.374	0.387	co tri tue thong dat. Ngubi cung minh c6 Thitn Tuong, ning Iuc If|
+0.308	0.352	0.385	gibi va co tri diu khi t5t, nhumg phin tst nhat cia no ha ning iuc
+0.308	0.330	0.387	img dung Nhumg noi co ning lurc ing dung tit, vin chua ro bing
+0.308	0.310	0.385	ndi Thitn Tuing lh undiy iimn ap, nen luon mudn boi duing cho soi
+0.308	0.286	0.385	mot huing nbo do, Thien Tuing bitt tap trung vao trong diem, vil
+0.308	0.268	0.382	dua vho no luc dE dat Cuoc mue tiku, se vin dung co tri va tinh hal
+0.308	0.244	0.385	hou cia minh de biet loai nang lupc mi bin than cin phai co, va ding
+0.308	0.221	0.385	ns dE tim ra khing gian mi Thitn Tuing oo th phat huy. Vi viy.
+0.308	0.200	0.385	tuy Thien Tuing khong phai la ngwbi din diu cia mjt nginh，
+0.308	0.178	0.385	nhung lai la ngubi vin dung tot nhat cia nganih nay; trong tinh cimy
+0.308	0.155	0.385	boi vi Thien Tuong Ia thiy Eimn ap, nen tih cam cing phong phi ma
+0.308	0.109	0.021	342
+0.492	0.116	0.200	TRING CHAU TE YI DAU SO -TITHOA PHAI

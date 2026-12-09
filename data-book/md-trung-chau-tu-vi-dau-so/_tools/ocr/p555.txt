@@ -1,0 +1,65 @@
+0.216	0.938	0.158	- Nguyên văn:
+0.220	0.916	0.326	* SR FE y 4 * T. * E M:A*3*.
+0.214	0.893	0.628	Tham Lang Đà La tại Dần cung, hiệu viết Phong lưu thái trượng.
+0.211	0.874	0.146	- Dịch nghĩa:
+0.216	0.851	0.647	Tham Lang và Đà La ở cung Dẫn, gọi là "Phong lưu thái
+0.136	0.829	0.094	trượng".
+0.209	0.807	0.119	- Chú giải:
+0.211	0.785	0.651	Xem các mục liên quan đến cách cục "Phong lưu thái trượng"
+0.133	0.762	0.166	trong sách này.
+0.133	0.723	0.056	мени
+0.291	0.722	0.109	T1 PHỤ MÁU
+0.456	0.722	0.132	NGO PHÚC ĐỨC
+0.641	0.722	0.152	MIT ĐIỆN TRẠCH
+0.799	0.724	0.057	THẦN
+0.131	0.711	0.064	Lanh Tinh
+0.318	0.709	0.103	Thiên Ce midu
+0.501	0.710	0.078	T* Vi miếu
+0.136	0.698	0.049	Ca Thie
+0.501	0.697	0.103	Phs Ouda mitu
+0.136	0.687	0.055	Theo Hi
+0.131	0.629	0.086	HUYNH DE
+0.269	0.627	0.119	THÌN VI dụ 2:
+0.682	0.629	0.091	SỰ NGHIỆP
+0.815	0.629	0.043	DẬU
+0.131	0.615	0.125	Thll Doong ruong
+0.316	0.609	0.368	Sinh giờ Múi, ngày 14, tháng 11, năm Canh
+0.678	0.616	0.107	Thiên Phé hinh
+0.680	0.603	0.084	Kiah Duong
+0.316	0.594	0.045	Thin
+0.682	0.591	0.064	Hoa Tinh
+0.316	0.579	0.205	Chú vé nam nữ tham dâm
+0.682	0.579	0.060	Hem Tri
+0.131	0.536	0.072	PHU THÊ
+0.267	0.535	0.041	MÃO
+0.682	0.535	0.084	GIAO HỮU
+0.805	0.537	0.052	TUẤT
+0.131	0.522	0.088	Va Nhớc hoa
+0.686	0.523	0.103	Thái Âm vương
+0.133	0.509	0.084	Tele Bảt hêm
+0.131	0.441	0.053	TỪ NỮ
+0.300	0.440	0.094	I TAI BẠCH
+0.454	0.441	0.043	SCU
+0.491	0.440	0.084	TẬT ÁCH
+0.649	0.441	0.109	TỈ THIỂN DI
+0.821	0.440	0.037	HOI
+0.138	0.428	0.103	alla Blag ehi
+0.316	0.428	0.127	Thiêo Trong mitu
+0.499	0.428	0.103	Cạ Moe nong
+0.682	0.427	0.109	Libe Triah hôm
+0.138	0.415	0.111	Tolla Lorng mede
+0.316	0.415	0.057	Pli Toke
+0.682	0.414	0.109	Tham Leag hôm
+0.316	0.403	0.053	Oed Té
+0.682	0.403	0.066	Vớn Khóc
+0.682	0.390	0.072	Hồng Lom
+0.682	0.378	0.057	Dei Hao
+0.682	0.366	0.072	Thiêe Diêu
+0.454	0.341	0.080	H. 197
+0.199	0.296	0.164	- Nguyên văn:
+0.203	0.275	0.183	****5**.
+0.203	0.253	0.310	Nữ mệnh Tham Lang đa tật đố.
+0.199	0.228	0.150	- Dịch nghĩa:
+0.203	0.208	0.561	Nữ mệnh Tham Lang thủ mệnh, chủ về nhiều đỡ kị.
+0.199	0.183	0.124	- Chú giái:
+0.203	0.161	0.383	Gặp Kinh Dương, Đả La mới đúng.

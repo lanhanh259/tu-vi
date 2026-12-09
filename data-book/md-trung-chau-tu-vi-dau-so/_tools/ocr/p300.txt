@@ -1,0 +1,37 @@
+0.201	0.929	0.506	Cự Môn là âm thổ, chủ về hệnh tuyển tụy (ti)
+0.200	0.904	0.659	Thiên Tưởng là dương thùy, chủ về bệnh ở mặt. hoặc hệnh và
+0.127	0.868	0.080	bài tiêt.
+0.202	0.861	0.623	Thiên Lương là dương thổ, chủ về bệnh dạ dày, tuyên vu
+0.202	0.837	0.486	Thất Sát là âm kim, chủ về bệnh hệ hô hấp.
+0.203	0.813	0.651	Phá Quân là âm thủy, chủ về bệnh âm hư và hệ co quan sinh chạ:
+0.202	0.791	0.607	Tả Phụ là dương thổ, chủ về bệnh thống phong (gout).
+0.204	0.767	0.488	Hữu Bật là âm thủy, chủ về bệnh thận yếu.
+0.205	0.741	0.655	Văn Xương là dương kim, chủ về bệnh đại trường và tam
+0.127	0.709	0.049	tiêu.
+0.205	0.693	0.639	Văn Khúc là âm thủy, chủ về bệnh ban đỏ, đường sinh dục
+0.203	0.670	0.641	Thiên Khôi là dương hòa, chủ về bệnh ở kinh dương minh
+0.205	0.647	0.458	Thiên Việt là âm hoa, chủ về bệnh viêm.
+0.205	0.622	0.416	Lộc Tốn là âm thổ, chủ về bệnh tì vị.
+0.205	0.599	0.661	Thiên Mã là dương hoa, chủ về bệnh dịch, huyết không nuời
+0.125	0.573	0.464	được gân (cân), thấp hòa lưu ở gân (cân).
+0.205	0.549	0.663	Kinh Dương là dương kim, chủ vẽ bệnh đại trường, bị còn
+0.125	0.523	0.275	trùng cắn, ngoại thương.
+0.205	0.499	0.567	Đà La là âm kim, chủ về bệnh phối, ngoại thương.
+0.205	0.475	0.663	Hoa Tinh là dương hỏa, chủ vẽ bệnh thấp hoa, vết thương
+0.123	0.451	0.183	làm độc, u nhọt.
+0.205	0.427	0.563	Linh Tinh là âm hỏa, chủ về bệnh hư hóa bốc lên.
+0.203	0.402	0.651	Địa Không là âm hoa, chủ vẽ bệnh huyết hư, huyết áp thấp
+0.203	0.378	0.557	Địa Kiếp là dương hoa, chủ về bệnh đau dạ dày.
+0.203	0.354	0.424	Hóa Lộc là âm thổ, chủ về bệnh tì vị.
+0.203	0.329	0.652	Hóa Quyền là dương mộc, chủ về bệnh gan mật, hệ nội tết
+0.203	0.303	0.541	Hóa Khoa là dương thủy, chủ về bệnh thận hư.
+0.203	0.279	0.668	Hóa Kị dương thủy, chủ về bệnh hệ cơ quan sinh dục, rung
+0.120	0.257	0.667	chủ vẽ chứng sưng tuyến tụy, chứng "khí phận bất hành".
+0.200	0.230	0.656	Thiên Thương là dương thủy, chủ vẽ bệnh di tinh, bệnh lao
+0.201	0.207	0.673	Thiên Sử là âm thủy, chủ về bệnh rối loạn nhip tim, binh pt
+0.119	0.193	0.088	khoa.
+0.198	0.158	0.675	Thiên Hình là dương hòa, chú về bệnh tim, còn chú về bạnh
+0.118	0.142	0.222	dịch, ngoại thương.
+0.198	0.109	0.677	Thiên Diêu là âm thúy, chú vẽ bệnh âm hu, bệnh bàng quang
+0.115	0.093	0.297	bệnh hệ cơ quan sinh dục.
+0.116	0.050	0.249	KHÂM THIÊN GIÁM BÍ CÁP

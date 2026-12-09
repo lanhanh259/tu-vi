@@ -1,0 +1,33 @@
+0.271	0.920	0.520	• Neu lai tuy Hoa Quyen, la y turong: menh tao doi xir tat voi
+0.216	0.897	0.572	nguoi phoi ngiu, nguoi phoi ngiu cing doi xir tot voi menh tao, con
+0.216	0.877	0.394	rat gioigiang, tro gitp menh tgo ve sunghitp.
+0.271	0.855	0.520	- Neu lai ty Hoa Khoa, la g tuong: menh tgo doi xir tot voi
+0.208	0.832	0.587	nguoi phbi ngiu, con nguoi phoi ngiu co gia the va sy tu duing
+0.212	0.810	0.580	cing khong t, rat quan tam menh tao, co the cing chia se cay ding
+0.208	0.785	0.086	ngot bii.
+0.268	0.763	0.524	• NEu lpi tur Hoa Ki, la y tuong: menh tao van doi xir tot voi
+0.216	0.743	0.572	ngwbi phoi nghu nher Isu nay. nhumg nguoi phoi nghu lai khong thiy
+0.216	0.722	0.572	menh tao doi xie tot voi minh. Vi Loc Ki tuong xung, nen menh tao
+0.212	0.698	0.580	can han che toi da vifc qua lai voi ban khac gioi, ngubi phoi ngiu rat
+0.212	0.673	0.052	ghen.
+0.268	0.632	0.524	（2） Cung phu the von di co Hon Quyin ［nam sinh）. ma con tu
+0.271	0.585	0.520	• NEu Iai tur Hon Loc, lh ban thin menh tao co di nang Iurc.
+0.212	0.563	0.580	con duoc ngudi phoi ngiu tre gtuip, khitin co hoi thing tien, thanh
+0.212	0.542	0.580	cong cing Iom, tuy gita hai ngubi clng cd xAy ra chuyin tranh cil.
+0.212	0.518	0.450	nhung khong anh huong dfn tinh cam cia hai nguoi.
+0.275	0.497	0.517	• Nifu Ial tur Hoa Quytn, la g tuong: menh tao mu6n quin
+0.219	0.475	0.572	hic ngsubi phdi nghu, ma ngubi phoi ngiu cang mudn qudn thdc
+0.212	0.450	0.580	menh tao: menh tao c6 nang Iuc, ngudl phoi ngiu cang gidl giang：
+0.212	0.428	0.580	menh tao c6 ch tinh manh, ch tinh cia nguii phdi ngiu cang manh
+0.212	0.407	0.442	khong kem; co the noi la ke tfm Jang nguoi nia can.
+0.271	0.385	0.520	• NEu Iai tur H6a Khoa, la lic menh tao nbi gian thi ngudi
+0.212	0.363	0.584	phoi ngiu nhuring khong di bung, khong tinh tosn so bi. Do c6 sao
+0.212	0.340	0.580	Khoa tur hoa, nen co y tuong: ngubi phoi ngiu co cong phu tu duing
+0.212	0.318	0.037	t6t.
+0.275	0.297	0.517	• NEu lai ty Hoa Ki la menh tao muSn quan thic ngubi phoi
+0.216	0.275	0.572	ngaiu, lic ngudi phoi nghu nai gisn, cai vi, se khong nhuong bo, hay
+0.212	0.252	0.580	ne mat menh tao, tinh hinh nay neu keo dai thi ding Ia cubc doi gip
+0.212	0.228	0.097	"oan gin".
+0.275	0.185	0.517	（3） Cung phu the von da c6 Hba Khoa ［nim sinh）. mi con tu
+0.275	0.142	0.517	• NEu lai tu Hba LO, la y tuong: vo chiong co the song voi
+0.494	0.098	0.297	TRUNG CHAU TUVI BAU SO- TOHOA PII

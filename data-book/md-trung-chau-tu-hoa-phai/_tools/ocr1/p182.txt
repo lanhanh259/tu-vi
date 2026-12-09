@@ -1,0 +1,38 @@
+0.275	0.920	0.517	(2) Trường hợp Hóa Khoa ở cung huynh đệ, vì có tính so
+0.212	0.898	0.576	sánh nên phần nhiều anh chị em trông có khí chất và học văn hơn
+0.212	0.877	0.576	mệnh tạo; thông thường họ có sở học tinh chuyên, hay học lực cao
+0.212	0.855	0.126	hơn mệnh tạo.
+0.271	0.832	0.517	(3) Hóa Khoa chủ về bảo vệ, trật tự hóa; trường hợp có Hóa
+0.216	0.810	0.572	Khoa ở cung huynh đệ là ngăm báo ông Trời che chờ anh chị em của
+0.212	0.787	0.390	mệnh tạo, bảo vệ sinh mệnh hay tài sản của họ.
+0.271	0.765	0.517	(4) Do có tác dụng trật tự hóa, làm cho thông suốt, hòa hợp.
+0.212	0.742	0.580	nên thường thường anh chị em rất thương yêu nhau; dủ có xảy ra
+0.216	0.720	0.569	chuyện tranh chấp cải vã với anh chị em, rốt cuộc vẫn có thể văn hỏi.
+0.271	0.697	0.520	(5) Cung huynh đệ còn có ý tượng là "kho tiên bạc", lúc xem
+0.216	0.677	0.572	xét ở góc độ "kho tiên bạc", đương nhiên yêu cầu cung này nên tĩnh.
+0.216	0.655	0.576	không nên động. Mà lực tác động của Hóa Khoa là "bảo vệ", "bảo)
+0.216	0.630	0.576	đảm", nên trong trưởờng họp ở cung huynh đệ là chủ về lúc tuổi trẻ
+0.216	0.610	0.576	tiên túi và tiên để dành của mệnh tạo đã hơn người; ngoài ra, còn
+0.216	0.585	0.442	chủ về mệnh tạo quản lí tiên bạc khá cần thận, hợp Ií.
+0.271	0.563	0.520	(6) Cung huynh đệ còn là cung vị đại biếu cho mẹ, trường
+0.212	0.543	0.580	hợp có Hóa Khoa, xét ở góc độ so sánh, mẹ là người thông tình đạt lĩ.
+0.216	0.518	0.323	xử lí việc nhà cũng có lớp lang rõ ràng.
+0.279	0.495	0.506	(7) Cung huynh đệ còn là cầu nối giữa cung mệnh và cung
+0.219	0.477	0.561	phu thê, có thể dùng để xem về cha mẹ chồng hay cha mẹ vợ
+0.212	0.452	0.580	Trường họp có Hóa Khoa, thông thường song thân của "một nửa)
+0.212	0.430	0.580	kia" là người thông tình đạt lí, không thủ cựu, sẽ không làm khó
+0.212	0.408	0.093	mệnh tạo.
+0.268	0.385	0.524	(8) Nhưng lực tác động của Hóa Khoa phần nhiều sẽ khiến
+0.212	0.365	0.580	cho bộc trưởng bối chỉ trợ lực cho mệnh tạo về tình cảm, chớ không
+0.212	0.343	0.580	phải về tiên bạc; lúc bộc trưởng bỗi giúp đỡ tiên bạc thì hữu hết đã là
+0.212	0.320	0.227	lúc mệnh tạo rất nguy cấp.
+0.271	0.298	0.517	(9) Cung huynh đệ là cung vị khí số của cung tật ách, trường
+0.216	0.278	0.572	hợp có Hóa Khoa, phần nhiều là chủ về mệnh tạo có sức khỏe tốt, thể
+0.212	0.255	0.420	chất không tệ, ít khi bị các bệnh vặt như cảm mạo.
+0.275	0.232	0.509	(10) Vì Hóa Khoa ở đõi cung của cung nô bộc, nên sẽ khiến
+0.219	0.212	0.565	:ho "nô bộc" của mệnh tạo ít có ý niệm bất chính trong đâu. Cũng do
+0.212	0.188	0.576	Hóa Khoa ở tuyến "huynh nô" là chủ về bảo vệ, giải ách, nên sẽ
+0.212	0.167	0.494	khiến mệnh tạo ít khi gặp bất trắc, vô có bị tốn hại, tổn thất.
+0.264	0.145	0.524	(11) Cung huynh đệ là cầu nối giữa mệnh tạo với vợ hoặc
+0.212	0.102	0.156	KHÂM THIÊN BI NGHI
+0.747	0.092	0.033	183

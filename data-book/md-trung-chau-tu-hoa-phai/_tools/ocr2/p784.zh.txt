@@ -1,0 +1,29 @@
+0.349	0.919	0.138	Cung no bic ty H6a Ki：
+0.346	0.897	0.349	Nguoi phoi ngiu kh6 c6 con cai, co khi ning la vs sinh: cung
+0.308	0.875	0.387	tst Ach tu Hoa Ki la y tuong: bin thin kho co con cal, co kha ning la
+0.308	0.854	0.044	vo sinh
+0.349	0.811	0.144	Cung phu the to H6a Kf
+0.349	0.790	0.264	Khi ning sinh de cia ngubi. phoi ngiu rat kem
+0.346	0.746	0.349	Nam mfnh, cung no bie tu Hoa Ki holc phi Hoa Ki nhip
+0.308	0.726	0.069	cung menh：|
+0.346	0.704	0.272	Phin nhifu vo co thE khing co khi ning sinh de
+0.349	0.660	0.346	Nam menh, cung n6 boc phi Hoa Ki nhip cung quan Ioc va
+0.305	0.638	0.115	xung cung phu the
+0.349	0.618	0.285	Nguoi phoi ngau kho mang thai holc de bi luu sin，
+0.346	0.572	0.141	Pha Quin o cung mfnh
+0.346	0.551	0.346	Lichi vE menh tpo nubng chifu con chi （nam menh vh no
+0.308	0.529	0.387	mfnh lufn nhu nhau）， mufn c6 con nbi dol, hon nia, ph.Sn nhieu
+0.305	0.505	0.226	cha con khong co duyen phin voi nhau.
+0.346	0.463	0.349	Ni menh co Phi Quin H6a Loc hole dong cung voi Lfc Ton
+0.305	0.439	0.115	toa thu cung menh：
+0.346	0.416	0.187	Menh tao rat yeu thuong con cfi.
+0.346	0.374	0.159	Thai Am nhip cung mfnh
+0.346	0.350	0.341	Menh tpo rat xemn trong gia Cinh, thuing qus lo ling cho.con cfi.
+0.346	0.306	0.346	Trin Ih mot s6 ket ciu bifu thi duyin phin voil con chi. Do con
+0.308	0.285	0.385	cai co binh an hay khong, lh su kifn kin, do do khing dupc chi dom
+0.308	0.261	0.385	thuin ding chc sno dE xern, mnh phhi phGi hop voi phuong phip phir
+0.308	0.241	0.385	tp pihi cung hba tuyng mbi oo th dua ra kit hufn mit cach chinh xfc
+0.308	0.219	0.385	va tinh te. Neiu trong menh c6 nhing ditm trifu khing tst nhur dal
+0.305	0.197	0.359	thuit o tren, chi cin can thin la duos, khing cin phli qus lo ling.
+0.308	0.130	0.021	284
+0.495	0.133	0.197	TRLNG CHAE TE MIDAU SO-TEHOA PHAI

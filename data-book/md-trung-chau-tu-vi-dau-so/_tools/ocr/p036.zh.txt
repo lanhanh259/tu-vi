@@ -1,0 +1,33 @@
+0.103	0.961	0.803	menh ban co chinlsxac hay khong Phuong phap nay se tuong thuat
+0.121	0.939	0.045	Sau
+0.187	0.914	0.721	Can cu theo lich phap hien dai, neu da biei ngay gio sinh theo
+0.101	0.888	0.700	Tay lich, co the dung phuong phap duroi day de chuyin doi.
+0.187	0.844	0.322	1.5.1.ChuyEn dbi nam sinh
+0.187	0.818	0.717	Mubn luin doan Dau S6, cin phai biet can chi cua nim sinh，
+0.100	0.793	0.801	ban doc co the ding ich van nien de tra tim;sau khi biet can chi cua
+0.101	0.767	0.803	nam sinh, nhu nam sinh laGidp, Binh, Mju, Canh, Nhim la thuGe
+0.099	0.741	0.805	duong, nam menh la duong nam, ni menh la duong nir: nam sinh
+0.101	0.718	0.805	At, Dinh, Ti. Tan, Quy la thuoc am.nam minh la am nam, ni menh
+0.096	0.692	0.114	la am ni.
+0.183	0.643	0.405	1.6.2. ChuyEn dai ngiy thing sinh
+0.181	0.617	0.723	Ban doc co the ding lich van nien dE tra tim, nhumg cain chi
+0.094	0.592	0.811	y, trin thi trrimg co mot so sach lich van nien khong phan biet cach
+0.094	0.567	0.811	tinh mui gio trong Am lich cia Viet Nam va Am lich cia Trung
+0.094	0.541	0.809	Qu6e, nen thieu chinh xic neu dung cho nguti Viet Nam, nin chon
+0.094	0.516	0.343	loai sach co su phin biet niy.
+0.179	0.467	0.318	1.6.3. ChuyEn doi gio sinh
+0.179	0.440	0.725	Mubn trinh bay menh ban Diu S6, difu toi trong yeu la dinh
+0.094	0.415	0.809	thbi gian sinh ra, Vuong Dinh Chi lay gid cia khu vuc Lac Durong
+0.092	0.390	0.811	lam tieu chuan tuyet doi; khac voi quan diem cia Luc Ban Trieu va
+0.094	0.366	0.163	Luc Tai DiEn.
+0.179	0.340	0.725	Lien quan den vikc phan chia khoang thori gian tong "gio
+0.094	0.315	0.809	Ti,cing co nhieu tranh luin. Co thuyit lay ti 11 gib t6i den 1 gibo
+0.097	0.290	0.807	sang, dEu quy thuic vE gio Ti cia ngay do; hirc lic giao vao 11 gib la
+0.096	0.265	0.809	bdt dau ngay moi. Theo Vuong Dinh Chi, lic giao vho 12 gio dem
+0.096	0.240	0.808	（nic 0 gic）， moi la blr dau ngay moi. din 12 gio dem （ric 24 gic） la
+0.097	0.216	0.222	kit thiic mot ngay.
+0.183	0.164	0.441	1.6.4. Phuong phhp tinh thing nhuin
+0.183	0.139	0.721	Trung Qudkc tinh toan lich phap la phot hop lich mat trang
+0.097	0.114	0.807	（Ly chu ki cua mat tring Lam tieu chu Sn） va lich mat troi （Laiy chu ki
+0.097	0.089	0.807	cia mat Iroi lam tieu chuin）. Su vin chuyEn cia mat troi va mat
+0.474	0.036	0.427	TRUNG CHAL TU VI BAU SO - TAM HOT PHAI

@@ -1,0 +1,37 @@
+0.203	0.934	0.641	Vi vậy, có thể căn cứ vào tinh bàn để tìm ra một số chỉ dẫn. Vi
+0.127	0.911	0.717	dụ như, quan sát sự hiền thị của cung tử nữ để biết tính cách của con
+0.127	0.890	0.446	cái mệnh tạo mà đưa ra một số lời khuyên.
+0.205	0.866	0.641	Đây cũng chính là nói, tứ tam phương tử chính của cung tử
+0.129	0.844	0.717	nữ ngoại trừ xem có con nhiều hay ít, còn luận đoán về tình cảm của
+0.129	0.822	0.717	mệnh tạo đối với con cải, và tính cách chủ yêu của con cái. Nhưng
+0.129	0.800	0.717	liên quan về những luận đoán này, chúng ta phải kết hợp xem cung
+0.129	0.778	0.717	tử nữ của đại vận hay lưu niên để đánh giá về mệnh vận của con cái,
+0.129	0.757	0.719	xem có thành tựu hay không (xin tham khảo thêm tiết "Tính chất cơ
+0.131	0.736	0.356	bản của các sao" trong chương 3).
+0.207	0.692	0.105	(1) Từ Vi
+0.205	0.667	0.645	Từ Vi ở cung tử nữ, chủ về con cái tính cương, chí cao khí
+0.133	0.645	0.405	ngạo, nhưng phần nhiều đều phát đạt.
+0.211	0.623	0.641	Tử Vi hội Hóa Lộc, Hóa Quyền, Hóa Khoa ắt có con xinh đẹp,
+0.133	0.600	0.534	nhưng nên chậm có con, chủ về sang quý và có lộc.
+0.211	0.578	0.639	Tử Vi hội Tà Phụ, Hữu Bật, chủ về có năm con trở lên. Nếu
+0.133	0.555	0.719	đồng thời hội chiếu tứ sát, thì có hình khắc, chủ về hư ảo, không chắc
+0.133	0.531	0.520	chắn, hoặc chủ về con cái vì cao ngạo mà phá tán.
+0.213	0.509	0.639	Từ Vi hội Văn Xương. Văn Khúc, hoặc Hóa Khoa, chủ về con
+0.135	0.485	0.655	cái thông minh; hội Tả Phụ, Hữu Bật, chủ về con cái trung hậu.
+0.214	0.464	0.454	Từ Vi hội Thiên Mã, chủ về xa cách con cải.
+0.214	0.443	0.641	Từ Vi hội Lộc Tôn hoặc Hóa Lộc, chủ về con cái có thể giàu
+0.136	0.417	0.035	có.
+0.213	0.396	0.645	Từ Vi có Kinh Dương đồng độ, chủ về con cái có phá tướng
+0.137	0.373	0.637	hoặc cha con bất hòa, hoặc không thể hưởng phúc về con cái.
+0.216	0.352	0.606	Từ Vi hội Thiên Khôi, Thiên Việt, chủ về con cái sang quý.
+0.215	0.328	0.647	Từ Vi độc tọa, miếu vượng, chủ về ba trai, hai gái; có thêm cát
+0.137	0.304	0.721	tinh như Tá Phụ, Hữu Bật, Văn Xương, Văn Khúc thì chủ về năm
+0.137	0.281	0.721	người; có thêm Kinh Dương, Đà La, Hoa Tinh, Linh Tinh, Địa
+0.139	0.257	0.721	Không, Địa Kiếp, chủ về hai người, nhị phòng hoặc kế thất sinh con,
+0.137	0.235	0.724	hoặc xin con nuôi. Nhất là gặp Địa Không, Địa Kiếp càng chủ vẽ có
+0.140	0.208	0.152	con dòng thứ.
+0.215	0.189	0.647	"Tử Vi, Thiên Phủ", chủ về có ba người con; thêm Tả Phụ,
+0.139	0.166	0.724	Hữu Bật, Văn Xương, Văn Khú, chủ về có năm người, còn sang quý;
+0.139	0.143	0.722	nêu gặp thêm Phá Quân, các sao hình, kị, chủ về sinh con thì nhiều
+0.140	0.094	0.240	KHÂM THIÊN GIẢM BÍ CÁP
+0.811	0.097	0.049	277

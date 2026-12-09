@@ -1,0 +1,66 @@
+0.306	0.947	0.078	Dis chi
+0.508	0.952	0.109	Nri hanh
+0.304	0.923	0.025	Ti
+0.511	0.928	0.053	Thiy
+0.306	0.899	0.043	Siu
+0.511	0.906	0.041	Thd
+0.308	0.876	0.041	Din
+0.308	0.852	0.045	Mag
+0.511	0.856	0.043	Msc
+0.308	0.828	0.047	Thln
+0.511	0.834	0.043	Th&
+0.513	0.809	0.043	Hba
+0.308	0.779	0.045	Nga
+0.513	0.783	0.041	Hbs
+0.310	0.757	0.043	Mii
+0.513	0.760	0.041	Th6
+0.308	0.732	0.053	Than
+0.513	0.736	0.045	Kim
+0.310	0.707	0.041	Diu
+0.515	0.712	0.043	Kim
+0.308	0.685	0.053	Tuat
+0.515	0.687	0.041	Th6
+0.308	0.661	0.041	Hai
+0.515	0.661	0.055	Thiy
+0.177	0.615	0.199	- Dia chi lgc hgp
+0.183	0.595	0.723	Muoi hai dia chi chia thanh sau t6, mmai t6 co hai dia chi mang
+0.094	0.567	0.811	ngi hanh khac nhau, hop lai thanh mot, hoa khi bien thanh mot ngi
+0.094	0.542	0.811	hanh khac, chi co "Ngo" va "Mir sau khi hoa hep thi khing thuic
+0.094	0.517	0.813	ngi hanh nao, ma lay "Ngo" lam Thai Duong， "Mui" lam Thai Am.
+0.094	0.491	0.464	Chc to hop nay goi la "dia chi luchgp".
+0.119	0.443	0.039	Dt
+0.218	0.443	0.027	Ti
+0.316	0.444	0.047	DAn
+0.417	0.444	0.047	Mao
+0.517	0.443	0.049	Thin
+0.618	0.443	0.027	Ti
+0.721	0.442	0.043	Npe
+0.817	0.445	0.043	Mu
+0.115	0.421	0.037	chi
+0.218	0.422	0.045	Sir
+0.318	0.421	0.039	Ho
+0.417	0.421	0.051	Tui
+0.517	0.420	0.045	Dau
+0.618	0.420	0.055	Thho
+0.119	0.397	0.043	Hda
+0.218	0.397	0.043	Th6
+0.318	0.397	0.043	Mifc
+0.417	0.397	0.045	Hba
+0.517	0.397	0.045	Kim
+0.618	0.395	0.055	Thiy
+0.719	0.395	0.053	Thai
+0.819	0.397	0.047	Thai
+0.119	0.373	0.041	hgp
+0.721	0.371	0.068	Durg
+0.821	0.374	0.033	Am
+0.179	0.329	0.209	• Dia chi lyc xueg
+0.183	0.305	0.725	Muii hai dia chi co "lyc hop"，con co "luc xung"， "lucxung"
+0.097	0.278	0.811	trong Ti Vi Diu S6 khaic voi "luc xung" trong "Tir Binh”. Trong
+0.094	0.254	0.814	thuat Ti Binh, h& doi cung at phai hrong xung: nhur Ti Ngo. Siu
+0.096	0.227	0.812	Mui, w.v.. Luc xung tong Tir Binh co y nghia pha hoai va xung
+0.097	0.203	0.696	khai, nhung Tit Vi Diu S8"luc xung" co y nghia hoi khac.
+0.183	0.177	0.725	Dau S6 mudin huAin dodn tinh hinh cat hung nia menh bain phai sa
+0.097	0.153	0.811	xet tarn phurong ti chirh."Tam phuromg”chinh ia dia chi tam hai oyc. （we
+0.096	0.127	0.810	gihi thich d sau）.Cbn "hie chinh* la cong them cung doi nhau vori bdn ours
+0.098	0.102	0.808	Day chinh la "lyc xung".Trong Dsiu S6'bat kE lh cat tinh hay hung trk.bto
+0.100	0.056	0.260	KHAM THIEN GIAH al CAP

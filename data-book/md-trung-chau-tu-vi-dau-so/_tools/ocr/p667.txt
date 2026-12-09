@@ -1,0 +1,36 @@
+0.228	0.935	0.645	Nhưng năm kẻ tiệp, cung mệnh là cung Dậu có Thải Dương
+0.146	0.913	0.727	(đại hạn thi Hóa Ki) và Thiên Lương, hội hợp với Văn Khúc (lưu niên
+0.148	0.892	0.727	thi Hóa Khoa) và Văn Xương (lưu niên thì Hóa Ki) của cung Siu. lại
+0.146	0.871	0.727	hội hợp với Thiên Đồng và Cự Môn (lưu niên thi Hoa Lộc) mượn của
+0.144	0.847	0.731	cung Mùi để an sao, còn hội hợp với Thái Âm Hóa Quyền và Lộc
+0.144	0.827	0.731	Tón của tinh bàn gốc. Chúng ta còn nên chú ý cung Dậu có Lưu
+0.142	0.804	0.731	Dương và Lưu Đà của đại hạn cùng chiếu, thêm vào đó còn có Thiên
+0.139	0.782	0.735	Hình, Kiêp Sát đến hội. Cho nên năm đó tuy có Lộc Tổn của lưu niên
+0.139	0.760	0.735	xung khởi Lộc Tốn của tinh bàn, nhưng vẫn chủ về có dinh dáng đến
+0.138	0.736	0.339	pháp luật, kiện tụng và phá tài.
+0.218	0.715	0.659	Đên năm Át Sửu, cung mệnh là cung Sửu vô chinh diệu,
+0.137	0.692	0.739	mượn "Thiên Đồng, Cự Môn" và Linh Tinh, Thiên Việt của đổi cung
+0.136	0.670	0.743	để nhập cung, lại có Đà La của đại hạn đồng độ; rồi lại hội hợp với
+0.138	0.648	0.741	Thái Âm lạc hãm (hưu niên thì Hóa Ki) và Thái Dương (đại hạn thì
+0.136	0.623	0.692	Hóa Kị), vi vậy mà bị cuốn vào vòng thị phi, bất hòa, tranh chấp.
+0.214	0.600	0.661	Tương lai đến năm Đinh Mão, đổi lại mượn Thái Dương Hóa
+0.133	0.578	0.741	Kị để an sao, lại hội hợp với Cự Môn (lưu niên thì Hóa Lộc) và Thiên
+0.133	0.555	0.741	Co Hóa Kị, mà còn kèm theo Đà La của lưu niên, nguyên cục lại có
+0.131	0.531	0.743	Hoa Tinh và Linh Tính cùng chiếu, lại gặp thêm các sao hung Thiên
+0.131	0.509	0.747	Hình, Đại Hao, Thiên Nguyệt, nên cẩn thận, cần tránh tranh chấp,
+0.129	0.486	0.749	tuyệt đối không đẽ bị cuốn vào vòng thị phi, nếu không e rằng sẽ vì
+0.129	0.463	0.298	phạm pháp mà phá tài lớn.
+0.207	0.420	0.349	Ghi chú về phép định tiểu hạn:
+0.207	0.395	0.669	Tiếu hạn là chủ về cát hung của một năm. Do phái Trung
+0.125	0.371	0.752	Châu Vương Đình Chi không dùng tiểu hạn, mà chỉ dùng lưu niên
+0.125	0.349	0.754	để luận đoán tiếu hạn, nên chúng tôi không trình bày phép định tiểu
+0.123	0.326	0.756	hạn trong chương 1. Ở đây xin ghi chú phép định tiểu hạn để bạn
+0.121	0.302	0.756	đọc tham khảo. Phép định tiểu hạn là căn cứ vào địa chi của năm
+0.119	0.278	0.161	sinh, như sau:
+0.203	0.255	0.661	Người sinh năm Dẫn, Ngọ, Tuất, tiểu hạn khởi từ cung Thìn.
+0.201	0.231	0.649	Người sinh năm Thân, Tí, Thìn, tiểu hạn khởi từ cung Tuất.
+0.199	0.209	0.655	Người sinh năm Hợi, Mão, Mùi, tiểu hạn khởi từ cung Sừu.
+0.199	0.185	0.630	Người sinh năm Ti, Dậu, Sửu, tiểu hạn khởi từ cung Mùi.
+0.199	0.161	0.684	Nam mệnh đi thuận, một năm là một cung: nữ mệnh đi nghịch,
+0.113	0.138	0.678	một năm là một cung; bất kể âm hay dương, cứ vậy mà tính tới.
+0.476	0.089	0.402	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHẢI

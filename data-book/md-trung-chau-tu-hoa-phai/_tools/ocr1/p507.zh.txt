@@ -1,0 +1,37 @@
+0.212	0.920	0.580	goi tir hoin canh ben ngoai, tic la se lay “Loc dai bieu cho "duc
+0.215	0.898	0.149	tinh de dap img.
+0.268	0.877	0.520	（2） Vi tr Hoa Loc khong co tinh keo dai, nen cau chuyfn tinh
+0.212	0.853	0.401	cam niy khong"nd hoo" mai, ma se ching tan.
+0.271	0.832	0.520	（3） Cung tir ni tur H6a Loc la tinh cam som chin mii, hosc de
+0.212	0.810	0.580	c6 khuynh huiing quan he nam nir thain mat. Trong xi hoi nong
+0.212	0.785	0.580	nghiep khep kin thoi xua, co the la ket hon som, nhug trong thoi
+0.212	0.765	0.580	dai ngay nay thi som c6 ban khic gioi hoic som dinh vao chuyin
+0.212	0.742	0.580	tinh yeu nam nir. o tuong co ban tuy luan giai nhu viy, nhung con
+0.212	0.718	0.580	phai xem sao nao hoa va chc sao khac trong cung moi oo the dura ket
+0.212	0.697	0.580	Iuan. Gid thiet la Tham Lang tr HGa Loc,hay Liem Tinh tur H6a Loc.
+0.212	0.677	0.580	ma trong cung ti nir con c6 nhitu sao mang tinh chit tim trang, nhu
+0.212	0.652	0.580	vay tinh trang dio hoa keo dai khong nbi cing di ro; nhung neu la
+0.212	0.632	0.580	tinh he thuoc loai "co khdc™， nhu Va Khdic, thi c the chi la dao hoa
+0.212	0.610	0.372	xung dong nhat thoi, tinh duyin tam bo..）
+0.268	0.585	0.524	（4） Vi phuong difn chim lo cho con chi se xiy ra hifn tuong
+0.212	0.563	0.580	vi qud nuong chifu ma so xust trong vifc quan thic va day do
+0.212	0.542	0.580	nghiem tic, trong d6 cang phai ki deih viin dE nhin nal cia menh
+0.268	0.495	0.524	（5） Lsc hop tde diu tur lam in, se co Hien tuong "dsu vol duoi
+0.216	0.473	0.576	chuor, lic daiu thi soi noi nhug thieiu stic ben, cho nen chi thich
+0.212	0.450	0.576	hop hin hap co tinh ngan han. Cang do tu Hoa Loc la "Loe xuat"
+0.212	0.428	0.580	cia cung tir ni, cho nen neu ket giao ban khic gioi, thi cain phai
+0.212	0.405	0.580	nghiem khbe de phong vugt qus gioi han tinh ban: hon nira, la “Lic
+0.212	0.383	0.576	xust"， ma cung tir nar lai la cung vi chi vE tieu xai tien, cho nen trudc
+0.212	0.360	0.580	khi hop tac cin phai tinh den tinh hinh phat sinh co the xay ra la can
+0.212	0.338	0.145	"tang them von"
+0.268	0.315	0.528	（6） Giao du voi ban be cain nhift tinh, neu khong, mbi quan
+0.212	0.292	0.580	he cia hai ben s de gidm bot thin thiet, con co thE xay ra tinh trang
+0.208	0.270	0.156	IGc nong Iic lanh.
+0.275	0.248	0.517	（7） Gia thiet cung ti nir tu Hoa Li, doi cung la cung dien
+0.212	0.225	0.576	trach co tir hoa （nam sinh］ （Hoa Loc, H6a Quyin, Hoa Khoa, hay
+0.212	0.202	0.580	Hoa Ki）， nhu vay kha ning xay ra su kien dao hoa se cyc cao, liic do
+0.212	0.182	0.580	viee chi trong cuoc song gia dinh, ton trong ngubi phot ngiu va
+0.212	0.158	0.561	hinh turong ban than, deu la nhimg thir thach lin doi vGi menh tao！
+0.271	0.137	0.520	（8） Nguoi cung tir nir ty Hba Lic de vi cam tinh ma xung
+0.216	0.092	0.030	508
+0.494	0.095	0.297	TRUNG CHAL TE VI DAE SO -TI HOA PHAT

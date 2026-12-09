@@ -1,0 +1,28 @@
+0.219	0.920	0.416	5.4. TIEN THIEN TO HOA PHI TINH Ki PHO
+0.271	0.873	0.517	Tien thien hie hdin pli tinh ki ph6 （goi tat la Ki timh ki pha） la de tai
+0.216	0.852	0.572	thio lusn keo dai rat nhieu nam trong gidi nghien cinu Biu S8. Ten
+0.219	0.830	0.569	goi cia no co le xuit phat tir cau chuytn "Tong Thai t6 danh co thua
+0.219	0.808	0.565	nui Hon Son”". Tuong truyin, Tang Thai t6 va Tran Boin Ito t6 dinh
+0.216	0.783	0.572	co, vin diu hoa. Trong van thit hai, Hi Di Tian Doian kh6o Io ding
+0.216	0.763	0.572	don ma chieu bi Thai t6 trong Jic con mi phao va nim chot voi si
+0.216	0.743	0.572	tuong toin. Nhio vin co thang niy mi Hi Di Tian Doam duoc d tren
+0.216	0.717	0.572	nui Hon Som mot ngin nim mien thue. Bat kE tnuyien thuyet co ding
+0.223	0.697	0.558	aur thuc hay khong, trong ki ph& da thust tom tft vi g tuong cin cae
+0.223	0.675	0.230	opi "Hon Kiphap" nhur sau：
+0.271	0.632	0.175	5.4.1. Lurw Xuit Ki
+0.275	0.585	0.513	Thien can cia bin cung （cung A） khitn sao cia doi cung
+0.219	0.563	0.561	（cung B） Hoo Ki, tikc tr ban cung phi Hon Ki nhip adi cung. 8oi 12
+0.223	0.543	0.558	Luru Xust Ki". la cung A se luu xuit （chly ra）， H6a Ki. khong gia lol
+0.216	0.518	0.572	nhGp vio sao d cung B. Nfu dai cung （cung B） lai co Hda Ki ［nam
+0.216	0.497	0.569	sinh］ toa thi, thi cfu tao thanh "Nghich Thay Ki". y nghia cia nd se
+0.216	0.475	0.569	khic di. Ntu bin cung （cung A） phi H6a Ki lh cung menh, cung quan
+0.216	0.452	0.569	I0c, hay cung tai bach, thi Hoa Kiniy duge goi la "Thdy menh Ki"，ua
+0.216	0.430	0.572	y tuong: menh tgo khong thich hop Lam nghite kinh doanh, che toc
+0.216	0.407	0.572	sin xuat, nen lam nhimg nghe c6 tinh phuc vu, nghe mua ban giao
+0.216	0.385	0.390	dich bing tien mat hodc lam vifc huomg luong.
+0.275	0.342	0.156	5.4.2. Xg Xufr Ki
+0.271	0.295	0.513	Phim ban cung phi Hda Ki nhip doi cung goi la Xa Xuat Ki
+0.216	0.275	0.572	hay con goi la Tiet Xumt Ki. "Tiet xuae la khong gitr lai, neu cung phat
+0.219	0.183	0.565	mis. nhumg khong nen tich trir hang hoa, khong mua ban thielu, tirc
+0.219	0.165	0.494	efen phai lunu thong, thi co loi. （Xem them muc "Liu Xuat Ki"）
+0.747	0.105	0.033	305

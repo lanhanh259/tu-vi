@@ -1,0 +1,34 @@
+0.204	0.920	0.587	.co tinh ma cung giau cam tinh, nhung vi qua u thu vao nen khong
+0.219	0.897	0.576	cich nao bieu dat thoai mai nhimg dieu muon nol, nguoingoai se
+0.219	0.875	0.572	kho doan durgc ho nghi gi. V vay Vu Khuc Hoa Loc thuong co
+0.216	0.853	0.580	huong no Iuc trai nguec voi phuong cich kidm tien: hon nia, Vi
+0.219	0.832	0.576	Khdic Ia sao tien tai, co co hoi thanh tuu ve tien bac nhieu hon cac sao
+0.219	0.808	0.576	Hoa Loc khac; dong thoi vi khi "kim" thinh nin kho l6 ra, nen ngoai
+0.219	0.787	0.576	da co the co lom dim nhitu hon nguoi khac. NEu la Thien Luong
+0.216	0.765	0.580	Hoa Loc, vi Thien Luong thuoc tho, khi "tho" lam vugng thinh khi
+0.219	0.742	0.576	"kim" cia Hoa LAc, nen ho se boe 10 tri tue va nang Iue de tn tai. Vi
+0.219	0.720	0.576	vay ngubi Thien Luong Hoa Loc d cung menh, sau khi tieu hba kifn
+0.219	0.698	0.576	thic di hoc duoc, phin nhitu ho dtu co nang luc mang sb hoc va so
+0.219	0.678	0.576	kithn cia bin than ra phit trifn vaithe hien tot hon gip boi; ho con c6
+0.219	0.653	0.576	khaiu tai mang kinh nghifm ca nguei khde noi thanlt cia minh.
+0.219	0.632	0.576	Nhung neu Thien Dong Hoa Loc bi anh hudng cta che sao chi vit
+0.219	0.608	0.576	tim trang, vbin chi ve trong tinh cami de co thay ddi, tang stke tuong
+0.219	0.587	0.576	tuong vi pham vi tung hodnh cua H6a Loc, nhumg Loi bi Thien Ding
+0.219	0.565	0.576	kitm che nen Hoa LAc se bi gidm bdt thc dung. Dftlu niy choithiy.
+0.219	0.542	0.576	tinh dicu Hoa Loc khdc nhau, se lim cho Hoa Loc c pham vi tac
+0.223	0.518	0.572	dung khdc nhau; ngohi ra, yeu t6 cung vi （dia chf） cling anh huing
+0.219	0.498	0.309	dtn the dung cia tinh difu H6n LAc.
+0.279	0.453	0.379	4.2.2. Hoa Loc Inam sinbl o cung huynh de
+0.279	0.408	0.517	Nhamg hifn tuong do cung co tir hba ［nam sink］ sinh ra, ban
+0.219	0.385	0.576	than minh tgo se nhan biet rst ro ring. nhumg thuing thuring ti hoa
+0.223	0.363	0.572	d cung cha ve bitu hien cta menh tao hay cung Iuc thin moi lam
+0.223	0.340	0.572	cho nguci khdc nhan bitt duoc. Do do t how d cac cung nle sat ich，
+0.227	0.318	0.565	quan loc, dien trach, phic dirc, thuing thuing cing giong nhur uong
+0.223	0.298	0.569	nude, lonh nong nguai u6ng tu biet; con ti hba xust hien o chc cung
+0.219	0.275	0.394	khac, d& sinh ra hitn tuong cu the de nhan biet，
+0.279	0.252	0.517	Noi chung, Hoa Lac d cung huynh de thi "giau co"， "tien bac
+0.223	0.228	0.572	dbi dao" la thude tinh cia menh tao: tuy da tinh khong phai la ban
+0.223	0.205	0.572	tinh, nhumg chura din 20 tu6i, menh tgo co the da roi vao the gioi tinh
+0.219	0.183	0.576	cam nam ni hojc hon nhan, co the day la do di truyen tir song than：
+0.219	0.160	0.576	theo li thuyet, luc con rat tre, menh tao da timng trii qua mot su kien
+0.223	0.138	0.454	phong luru roi trfen mien xot xa, ngim ngii trong long.

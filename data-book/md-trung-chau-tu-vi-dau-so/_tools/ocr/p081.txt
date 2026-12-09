@@ -1,0 +1,50 @@
+0.290	0.932	0.018	TI
+0.454	0.932	0.043	NGỌ
+0.634	0.932	0.037	MUI
+0.807	0.932	0.043	THÁN
+0.142	0.921	0.049	Nain Tr
+0.322	0.922	0.070	Nam Thin
+0.503	0.920	0.066	Năm Mão
+0.684	0.920	0.066	Năm Dần
+0.269	0.877	0.045	THIN
+0.815	0.876	0.039	DAU
+0.140	0.863	0.066	Năm Ngo
+0.686	0.863	0.060	Năm Sứu
+0.361	0.837	0.275	An Niên Giài theo chi của năm sinh
+0.271	0.820	0.043	MÃO
+0.809	0.818	0.043	TUAT
+0.142	0.806	0.062	Nam Mui
+0.686	0.807	0.053	Năm Ti
+0.275	0.768	0.039	DAN
+0.456	0.767	0.039	SUU
+0.653	0.767	0.023	Ti
+0.821	0.767	0.035	HOI
+0.142	0.754	0.070	Nai Thân
+0.324	0.757	0.066	Năm Dâu
+0.507	0.755	0.066	Năm Tuải
+0.686	0.756	0.064	Năm Hợi
+0.468	0.704	0.062	H. 40
+0.211	0.662	0.647	Về phương pháp an Giải Thân, Lục Bân Triệu căn cứ chi của
+0.133	0.639	0.725	năm để an, còn Mân phái và Bắc phái đều căn cứ tháng sinh để khởi.
+0.133	0.615	0.723	Theo lưu truyền của phái Trung Châu Vương Đình Chi thì dùng cả
+0.133	0.594	0.723	hai loại Giải Thần là "Niên Giải Thần" và "Nguyệt Giải Thần", gọi
+0.133	0.571	0.563	tắt là "Niên Giải, và "Nguyệt Giái". (Xem hình 39, 40)
+0.211	0.529	0.345	1.8.28. An Thiên Tài, Thiên Thọ
+0.211	0.506	0.618	Khẩu quyết an Thiên Tài, Thiên Thọ theo chi của năm sinh.
+0.211	0.482	0.142	Nguyên văn:
+0.211	0.461	0.179	#*7*+;
+0.214	0.438	0.177	***7***
+0.214	0.414	0.351	Mệnh cung khởi Tí Thiên Tài thuận;
+0.214	0.391	0.355	Thân cung khởi Tí Thiên Thọ đường.
+0.211	0.368	0.129	Dịch nghĩa:
+0.211	0.347	0.592	Cung mệnh khởi Tí đi thuận đến năm sinh an Thiên Tài;
+0.209	0.325	0.588	Cung thân khởi Tí đi thuận đến năm sinh an Thiên Thọ.
+0.211	0.278	0.350	1.8.29. An Long Trì, Phượng Các
+0.209	0.256	0.632	Khẩu quyết an Long Trì, Phượng Các theo chi của năm sinh.
+0.209	0.231	0.148	Nguyên văn:
+0.214	0.211	0.177	te/t7xf;
+0.214	0.189	0.177	**5|xirA.
+0.214	0.166	0.177	RA*È#*7:
+0.218	0.143	0.179	i85|*4***.
+0.136	0.092	0.234	KHẨM THIÊN GIÁM BÍ CÁP
+0.815	0.092	0.033	85

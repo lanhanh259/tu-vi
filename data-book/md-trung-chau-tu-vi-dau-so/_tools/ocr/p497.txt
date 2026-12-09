@@ -1,0 +1,44 @@
+0.125	0.940	0.091	GIAO HỮU
+0.262	0.937	0.279	THÌN | Nam mệnh sinh nấm Nhâm
+0.690	0.932	0.076	PHU THẺ
+0.823	0.924	0.037	DAU
+0.689	0.915	0.119	Thiên Tưởng hôm
+0.417	0.881	0.165	Phủ quý song toàn
+0.131	0.868	0.089	SỰ NGHIỆP
+0.255	0.869	0.049	MÃO
+0.133	0.855	0.113	Liêm Trinh nhn
+0.688	0.860	0.090	HUỲNH DẸ
+0.133	0.843	0.109	Phá Quản vượng
+0.690	0.848	0.105	Thiên Cơ miều
+0.815	0.856	0.048	TUAT
+0.689	0.835	0.133	Thiên Lương vượng
+0.131	0.798	0.099	ĐIÊN TRẠCH
+0.263	0.797	0.140	ĐẪN PHÚC ĐỨC
+0.454	0.796	0.129	SỮU PHỤ MÁU
+0.657	0.792	0.086	TỈ MỆNH
+0.825	0.787	0.035	HỢI
+0.688	0.777	0.140	Từ Vi vượng (Quyền)
+0.688	0.766	0.093	Thất Sát hình
+0.686	0.753	0.060	Lộc Tôn
+0.456	0.719	0.080	H. 152
+0.193	0.675	0.169	- Nguyên văn:
+0.201	0.653	0.316	**05**8
+0.199	0.628	0.598	Tử Phủ Nhật Nguyệt cư vượng địa, định xuất công hầu khí.
+0.195	0.604	0.146	- Dịch nghĩa:
+0.197	0.582	0.670	Tử, Thiên Phú, Thái Dương, Thái Âm ở cung vượng, là có địa
+0.125	0.557	0.220	vị đến bậc công hầu.
+0.193	0.533	0.121	- Chú giài:
+0.197	0.511	0.669	Từ Vi ở cung Ngọ, là cung vượng của Thái dương; Thiên Phủ
+0.123	0.488	0.745	ở cung Tí, là cung vượng của Thái Âm; thảy cũng phải không có sát
+0.123	0.463	0.214	tinh mà gặp sao lộc.
+0.193	0.416	0.165	- Nguyên văn:
+0.199	0.393	0.368	*4**10**+****.
+0.197	0.371	0.649	Tử Phủ Vũ Khúc lâm tài trạch, cánh kiêm Quyền Lộc phú xa ông.
+0.193	0.345	0.150	- Dịch nghĩa:
+0.195	0.324	0.672	Từ Vi, Thiên Phủ, Vũ Khúc đến "tài trạch", có cả Quyền lẫn
+0.123	0.299	0.308	Lộc, là người giàu có xa hoa.
+0.193	0.275	0.121	- Chú giải:
+0.193	0.254	0.674	*Tài trạch" là chỉ cung tài bạch hoặc cung điền trạch, gặp ba
+0.121	0.230	0.579	chính diệu cùng tự hội, được Hóa Quyền và Hóa Lộc.
+0.469	0.149	0.396	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI
+0.119	0.141	0.043	500

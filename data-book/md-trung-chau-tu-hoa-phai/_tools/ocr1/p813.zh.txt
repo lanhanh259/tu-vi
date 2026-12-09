@@ -1,0 +1,36 @@
+0.279	0.918	0.513	Dai van 35-44 tudi tring diep voi cung dien trach cia nguyin
+0.216	0.897	0.576	cuC, cung dien trach chi ve kho tien, gia vin va cing chi ve menh
+0.216	0.873	0.572	tao （la cung vi am duong cua nhau voi cung menh ciia nguyen cuc），
+0.216	0.853	0.576	Cung menh cia dai van la can Nham, phi H6a Loc nhap Thien
+0.216	0.830	0.576	Luong o cung dien trach cua dai vin （tirc cung thien di cia nguyen
+0.216	0.808	0.576	cuc） va chifu cung tir nir cia dai vin （tic cung menh cia nguyen
+0.216	0.787	0.576	cuc）： phi Hba Quyin nhap Tir Vi d cung thien di cia dai van （tirc
+0.216	0.763	0.576	cung tiur nir cua nguyin cuc）； phi Hoa Khoa nhap Ta Phu d cung phy
+0.216	0.742	0.576	mau cia dai vin （tic cung quan Ioc cia nguyen cuc）： phi Hba Ki
+0.216	0.720	0.576	nhap Vu Khiic d cung phic dirc cia dai vin （tic cung n6 bfe cia
+0.216	0.695	0.576	nguyen cuc）， Irong vin nay o ben ngoii khong nhing co quyin ma
+0.212	0.675	0.569	con co danh nhung vt cing vife thi hao t6n tinh thin vi ching sinh.
+0.275	0.653	0.517	Ching nghiem: trong han nay lien tiGp hai Fin duge bau lam
+0.216	0.630	0.182	nghi vien cua huyen.
+0.275	0.587	0.175	• Dai vin 45-54 tuoi：
+0.275	0.565	0.513	Dei vin 45-54 tudi tring ditp voi cung quan Ioc, lh cung tam
+0.216	0.543	0.572	hop cin nguyen cuc. Cung menh cia dai vin c6 Th Phu Hoa Khoa
+0.216	0.520	0.576	［nim sinh］， Cur Mon tu Hoa Quyin; lufn ve tugng, Hon Khoa ［n.im
+0.219	0.497	0.565	sinb/ con gip ty Hoa Quyin, trong van nay co tuong vira co danly
+0.219	0.478	0.565	vira ndm quytn. Can Quy kiuth Hoa Loc nhap Phh Quan o cung tat
+0.216	0.453	0.569	ich cia doi vin （tire cung huynh de cia nguyen cuc）. phi Hoa K/
+0.216	0.432	0.572	nhap Tham Lang d cung huynh de cio dai vin （tie cung dien trach
+0.212	0.410	0.576	cta nguyin cuc）. Lfc nhap“tha cung"， Kinhap "ngi cung"， tire "LAe
+0.216	0.388	0.513	di theo Ki". la g tuong: duoe ban be tro gitp co lpi ich thue tE.
+0.271	0.365	0.517	Ching nghiem: trong han niy lien tEp hai Tin dugc lam
+0.216	0.343	0.123	huyen truong.
+0.275	0.300	0.175	- Dai van 55-64 tuoi：
+0.275	0.278	0.513	Dai vin 55-64 tu6i tring difp voi cung no boc cia nguyin
+0.216	0.257	0.572	cuc. Cung menh cia dai vin co Thien Tuong, Vi Khic H6a Ki
+0.212	0.235	0.576	［nimn sinh］ lgi tu H6a Ki. iay.tuong: trong vin nay ban ron vi
+0.216	0.212	0.572	chuyen cia ching sinh; Thien Luong Hda Loc ［nam sinhj o cung
+0.212	0.190	0.576	phu mfu cia dei van （tic cung thien di cia nguyen cuc） va chicu
+0.212	0.168	0.576	cung tat ach cia dai van （tirc cung mfnh cia nguyen cuc）； Ti Vi
+0.212	0.145	0.576	Hba Quyin Inam sinhl cung quan Ifc cia dai vin （tic cung tir
+0.212	0.098	0.037	814
+0.491	0.105	0.297	TRUNG CHAU TE VI DAU SO -TOnOA PHAI

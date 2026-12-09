@@ -1,0 +1,41 @@
+0.195	0.937	0.376	Su nghiep Ion lao duai Nguy Trinh，
+0.195	0.914	0.339	Quan & lau gac van ngudi trong.
+0.195	0.871	0.649	Trong xa hoi hien dai, can cir cau khau quyet cia c6 nhan：
+0.144	0.849	0.698	a Hiru dong cung, khoat ao lua tia”（左右同宫，披罗衣* Ta Hinu
+0.142	0.826	0.700	ng cung, phi la y tir）， co tha cho rang cach cuc "Ta Hinu thu vien
+0.142	0.803	0.308	zh” la va li. （Xem hinh 79,80）
+0.277	0.763	0.023	TI
+0.444	0.764	0.090	NGO MgNH
+0.610	0.763	0.047	Mil
+0.788	0.764	0.052	THAN
+0.487	0.751	0.130	Thita Loong （Khoa）
+0.478	0.738	0.053	Ta Phu
+0.478	0.727	0.064	Hou Ba
+0.255	0.706	0.041	THIN
+0.302	0.704	0.068	Vidy ！：
+0.799	0.707	0.043	DAU
+0.302	0.688	0.337	Sinh gid Tual, ngay 5, thang 4, nam Ki（Ti.
+0.300	0.672	0.086	Dau, Siu）
+0.257	0.638	0.039	MAO
+0.791	0.638	0.045	TUAT
+0.259	0.570	0.039	DAN
+0.439	0.570	0.037	si
+0.634	0.573	0.023	Ti
+0.803	0.570	0.037	HOI
+0.448	0.496	0.062	H.79
+0.439	0.455	0.037	NGO
+0.622	0.455	0.037	MUI
+0.791	0.454	0.047	THAN
+0.255	0.384	0.115	TH vidu2：
+0.799	0.386	0.045	DAU
+0.300	0.366	0.185	Sinh gid Tuat, thang 10
+0.255	0.318	0.041	MAo
+0.791	0.317	0.045	TUAT
+0.256	0.250	0.093	DANMENH
+0.388	0.249	0.039	sin
+0.801	0.249	0.035	HOI
+0.146	0.235	0.037	Khic
+0.296	0.236	0.049	T& Phu
+0.476	0.237	0.078	Van Xuong
+0.298	0.225	0.053	Hou Bat
+0.444	0.175	0.064	H.80

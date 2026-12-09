@@ -1,0 +1,35 @@
+0.349	0.919	0.346	- Cung nô bộc phi Hóa Lộc nhập cung từ nữ, phi Hóa Kị nhập
+0.310	0.897	0.385	cung tật ách, mà cung từ nữ gặp Tà Phu hoặc Hữu Bật, là ý tượng:
+0.310	0.874	0.385	mệnh tạo có con riêng; cung tử nữ không có Tả Phụ hoặc Hữu Bật, là
+0.308	0.855	0.218	ý tượng: người phối ngẫu có con riêng.
+0.349	0.833	0.344	- Cung nô bộc phí Hóa Lộc nhập cung tứ nữ, phí Hóa Kị nhập
+0.310	0.811	0.382	cung tật ách, mà cung tử nữ có cát tinh, là ý tượng: con ngoại hôn có
+0.310	0.791	0.382	thể nhận tổ quy tông: nếu cung tử nữ có sao Hóa Kị và sát tinh, là ý
+0.310	0.769	0.195	tượng: có điều đáng tiếc về con cái.
+0.349	0.747	0.344	- Cung phu thể phi Hóa Kị nhập cung tử nữ, cung vị tật ách
+0.308	0.726	0.387	(tức cung nô bộc) của cung phu thê phí Hóa Kị nhập cung mệnh, là ý
+0.308	0.707	0.385	tượng: người phối ngàu không thể sinh để; nếu cung từ nữ có sao
+0.308	0.684	0.333	đào hoa hoặc Cự Môn, là chủ về mệnh tạo có con ngoại hôn.
+0.349	0.662	0.346	- Cung vị tử nữ (tức cung tật ách) của cung phu thê phí Hóa
+0.310	0.640	0.382	Kị nhập cung mệnh hoặc cung phúc đức, là ý tượng: khó sống chung
+0.310	0.620	0.362	với con cái của người phối ngẫu: có cát tinh thì có thể sống chung
+0.346	0.599	0.346	- Cung từ nữ của đại vận có Cự Môn Hóa Lộc hoặc Hóa Kị.
+0.308	0.577	0.310	đông cung với sao đào hoa, là ý tượng: dễ có con riêng.
+0.349	0.532	0.131	(2) Tình trạng sinh đề:
+0.346	0.510	0.346	- Cung tử nữ của đại vận phí Hóa Kị nhập cung huynh đệ của
+0.308	0.490	0.385	lưu niên (túc cung vị phúc đức của cung từ nữ), là ý tượng: nữ mệnh
+0.308	0.468	0.077	đễ bị leu sản.
+0.346	0.444	0.346	- Cung tử nữ của đại vận phi Hóa Kị nhập cung tật ách của
+0.308	0.424	0.205	lưu niên, sau khi sinh co thể khá yếu.
+0.346	0.401	0.346	- Cung từ nữ của đại vận phi Hóa Kị nhập tuyến "phụ tật"
+0.308	0.380	0.382	hoặc tuyến "phu quan" của lưu niên, là ý tượng; nữ mệnh sinh để
+0.308	0.315	0.385	phí Hóa Kị xung cung từ nữ của lưu niên, là ý tượng; lúc sinh sản
+0.308	0.293	0.123	phải chủ ý trẻ sơ sinh.
+0.346	0.271	0.346	- Cung vị tài bạch (túc cung nô bộc) của cung từ nữ (đại vận)
+0.308	0.247	0.385	phí Hóa Kị xung cung mệnh của lưu niên, là ý tượng; lúc sinh đẻ
+0.305	0.227	0.387	phải chú ý sức khỏe của vợ (nam mệnh), phải chú ý sức khỏe của bản
+0.305	0.205	0.095	thân (nữ mệnh).
+0.346	0.182	0.346	- Cung vị tài bạch (tức cung nô bộc) của cung từ nữ (đại vận)
+0.308	0.162	0.385	phi Hóa Kị xung cung phu thẻ của lưu niên, là ý tượng; lúc sinh sản
+0.308	0.120	0.077	THIÊN CƠ LEẬN
+0.664	0.113	0.023	185

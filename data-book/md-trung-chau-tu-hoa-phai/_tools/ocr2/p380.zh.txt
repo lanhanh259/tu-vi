@@ -1,0 +1,34 @@
+0.305	0.919	0.390	thanh "ning Iuc". Cho nen phai xem hai cung giap Thien Tuong la
+0.305	0.899	0.392	cht hay hung. Neu hai cung giap Thitn Tuong ih Thien Luong va Cu
+0.305	0.877	0.390	Mon mang tinh "c6 khbc hinh ki"， thi Thitn Tuing khing cich nio
+0.305	0.855	0.133	tro Iuc cho Tir Vi dugc
+0.349	0.811	0.264	（9） Xem anh huing cia Loc Ton doi voi Tu Vi：
+0.349	0.791	0.346	Ti Vi ua gip Lic Tin. NEu "Ti Vi Thit Sar gip Lfc T6n, si
+0.305	0.771	0.185	hoa "sft khi thinh "quyfn luc，
+0.349	0.727	0.277	Tuing mao cia nguoi Tir Vi toa thi cung menk
+0.346	0.705	0.349	Ti Vi dE too con lh phic tinh, cho nen tuing mgo dly din，
+0.308	0.684	0.387	vimg ving. gih din, uy nghitm, thin hinh cao trung binh holc trdng
+0.308	0.662	0.385	kien: vai rong lung diy. co tron, mlp map, mjt hinh cha nhat, long
+0.308	0.641	0.385	ban tay dfy, thitn dinh khs cao, hai mlt sing co thin, Iong may/
+0.308	0.618	0.387	thanh ti, mfm va xich Jen, duong chi phip Ierh siu mi co net oai）
+0.308	0.598	0.385	phong, thsi do ung dung, cir chi khodng aat nit mfnh dsy din, tron
+0.308	0.576	0.387	tria, doan trang quy phai （c6 doan trang hay khong. phai xem co sao
+0.308	0.554	0.387	dbo hoa hbi nhip khong. gip nhifu sao dbo hoa thil tam sao doan
+0.305	0.530	0.390	trang thim chi cin troi nGi）. Nhung t6m Lal Tir Vi la ngubf co phong
+0.305	0.508	0.082	thai guy phal
+0.349	0.468	0.149	Cic bifu trmg cia Tir Vi：
+0.346	0.443	0.346	• VE nguot: Nguoi Linh deo, nguoi chi huy, nguoi tong hop，
+0.308	0.423	0.387	nguoi co dia vi xs hal, ong （ba） chi, ting gihm dik, gidm dsc, hol
+0.308	0.401	0.385	truong, quan doc, chu quin, quan ll, quan vien, nguoi co uy quyin，
+0.308	0.380	0.387	ngubi trong si diin, tinh tvy ton manh, nguoi co ling bao dung, ngubi
+0.308	0.359	0.133	co hoc, hoagia, giao su.
+0.346	0.337	0.349	•VE vife Le dhe din chuong nghi thikc, khinh difn，. hoi.cho
+0.308	0.316	0.387	urien tim, game show （iro choi tren dai truyen hinh）， aoi hol, dei
+0.308	0.295	0.051	nhac hoil
+0.346	0.271	0.346	• VE dat: Tia nha cao ting, nhi sang trong （Nire nhi co dic
+0.308	0.249	0.385	tinbh cao, ring, hao nhoing, Iom, siu）， dbc cao, g6 lang, cao nguyen，
+0.308	0.229	0.385	co ciu kinh doanh tifn te, ngin hing, thuong hitu bin nir trang va
+0.308	0.205	0.385	ngoc, quan nha, quan thu. co quan cing quyin, hpi so, noi phat m
+0.308	0.184	0.385	quyin huc. phing khich lin, tiem an hay quin in sang trong, nha
+0.310	0.162	0.356	hang cao cap, biet thu, khu nha o cao diem hofc trung tam difm.
+0.495	0.120	0.197	TRENG CLt TiVI BAU SO -TI/ HOA PHAI

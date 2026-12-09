@@ -1,0 +1,32 @@
+0.305	0.919	0.390	din vin dio hoa Thitn Ditu, minh tao o6 the gip tai tir giai nhin
+0.305	0.897	0.390	ma cing co the gip mjt ngubi din ing ching n gi hojc mjt ngubil
+0.305	0.877	0.390	phu nir noi ning h6 d5, hinh vi tbo bao. O day cin nhain manh mor
+0.305	0.854	0.390	dieu, phiim chat cia dio hoa la dieu rat quan trong minh tao phail
+0.305	0.833	0.305	kiemn sodt ban than thjt tt moi khing hoi hin vf saul
+0.346	0.788	0.351	Mot trong ba cung tam hop cua cung han luu nien co Hong
+0.305	0.768	0.095	Loan xust hien：
+0.344	0.746	0.351	Hong Loan tuy lh sao caip 3, nhung la theo kinh nghifm
+0.308	0.724	0.387	thuing thuing no co lien quan dtin ket hin, nhung ngobi kat hon, nol
+0.305	0.702	0.390	cin dai bifu cho mbu huyit, thfm chi lh tai ach lic sinh de. NEu
+0.305	0.680	0.390	dang mang thai trong nim niy. phii d5c bift huu j sic khbe cia
+0.305	0.657	0.123	nguoi me va thai nhi.
+0.346	0.613	0.349	Mot trong ba cung tam hop cia cung han Juu nien c6 Vin
+0.305	0.593	0.167	Xuong, Vin Khic xuit hifn：
+0.346	0.569	0.349	VE hon nhin, so vod HSng Loan va Thien Hl, thc dung cia
+0.305	0.547	0.390	Vin Xuong vi Van KhGc yfiu hon rat nhifu, nfu khong co phoi hop
+0.305	0.525	0.387	khic, tac dung cia ching nhifu Llm cing chi lh tinh thiin dao hoa，
+0.305	0.502	0.390	nhumg phai o cung tr na cua nguyen cuc, mnl cing co tac dung khac
+0.305	0.481	0.390	voi HGng Loan va Thitn Hi. Lic hinh han lunu nien dein cung niy, la
+0.305	0.460	0.390	y tuong: c the se sip rait nhifu dio hoa co tinh chat "cho vui™， nhe
+0.308	0.438	0.387	thi tro chuyen qua lai, ning thi mly mua trang gio, nhung noi den
+0.305	0.421	0.318	chuyen dinh tinh suot dot, thi con cich mot bube khd xa.
+0.349	0.374	0.308	Cung phic dirc cis Iunu nien co tam cit hoa phi nhip：
+0.349	0.352	0.346	Cung phic dic cia luru niln c6 duoc tam cit hoa phi nhip
+0.305	0.330	0.390	hay khong, dnh hubng rat quan trong din vife o6 thanh hon hay
+0.305	0.308	0.390	khong. Bbi vi cung phic dire lh cung vi khi s6 cia hin nhin, lic co
+0.305	0.288	0.390	H6a Khoa, Hoa Quyfn, Hia Lic phi nhjp, ding co muon ket hon
+0.305	0.266	0.390	cia menh tpo khd manh, de thinh lip quan he hin nhin. Neu la H6a
+0.305	0.244	0.285	Ki phi nhap, se de vi mot s5 duyen co ma thay dou.
+0.346	0.200	0.349	Can cung phu the cis dai vin phi H6a Lic nhip cung nio
+0.305	0.180	0.231	d6, diy li vi tri de tim durin hon nhin：|
+0.344	0.158	0.351	Vi du nhu, cung phu the cia dai vin phi H6a Lic nhip cung

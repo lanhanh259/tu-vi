@@ -1,0 +1,30 @@
+0.219	0.920	0.572	Thien Co tpa thi cung Ngo o the doan ra ong A co dau oc kha tot.
+0.223	0.898	0.572	IQ cao, phin img nhanh rhay. Thien Co thufe moc, con cung Ngo
+0.219	0.877	0.576	thi thuic hoa, moc sinh hba, cho nin ong A se titu hao khi meco dat
+0.219	0.853	0.361	hoa, day la hien tuong ding dau oc qua do.
+0.283	0.833	0.509	HGa Loe thuoc kim, kim khic moe, cho nen Thien Co H6a Lic
+0.219	0.808	0.572	la quy pham, cho khong phai sy ubc thic theo kifiu dp bufc; H6a Lic
+0.216	0.785	0.572	con dai bifu cho duc tinh, d cung tit ach la chi ve ipc quan: vi cung
+0.216	0.763	0.572	tit ach co tinh "an"， vi vay Thien Co Hba Lfc toa cung Ngo （hoa） la
+0.216	0.742	0.572	miu ngubi co bi ngoai lenh nhet, trim tinh, it noi, nhung noi tfm rat
+0.216	0.720	0.572	phong phu. Co dieu, sau khi Thien Co H6a Loe bi kich phdt, lic cung
+0.216	0.700	0.572	tat ach cia nguyen cuc theo dai vin bien thanh la cung khdc, si
+0.216	0.675	0.572	giong nhu ngon ndi lina b6c phat （lic cung mfnh cia dai vin nhip
+0.216	0.655	0.572	cung Binh Tuit, cung Ngo in cung tai bach cia dei vin）， Thien Colei
+0.216	0.632	0.572	bi can cung Binh Tust lam cho thanh Hoa Quyitn. Ldic d6, 6ng A co
+0.216	0.608	0.569	bifu hifn ham vui, con thiy "urdi tim" mo rong （suy dodn tr cung tai
+0.216	0.587	0.572	bach）， nhumg thinh tuu ve hoe viin thi khong t6t （do cung phu mau/
+0.216	0.565	0.309	cua dai van thiy Liem Trinh Hoa Ki）
+0.275	0.543	0.513	Vi du nhu ong A c6 "Lifm Trinh Tham Lang" thi menh o
+0.216	0.520	0.572	cung Hoi, hanh han den cung Ki Mbo; con c6 B c6 Cu Mon thi menh
+0.216	0.495	0.572	o cung Ti （xem hinh 48）， hinh hum din cung Dinh Mho, hal tnving
+0.216	0.473	0.368	hop nay co hien tugng hoan todn khac nhau.
+0.216	0.437	0.052	NO moe
+0.613	0.435	0.167	MO TAI BACH TRAN
+0.323	0.367	0.033	THIN
+0.751	0.365	0.030	DU
+0.219	0.297	0.082	DIENTICSC
+0.323	0.300	0.033	MAO
+0.743	0.298	0.037	TUAT
+0.219	0.228	0.067	PHICDUC
+0.480	0.152	0.045	H.48

@@ -1,0 +1,31 @@
+0.308	0.918	0.387	nhieu tinh cam. C6 tha hip din duroc ban, duong nhifn ho cing la
+0.308	0.894	0.387	ngubi trong ming Ci- nhifu nguoi khic. Trong tinh yeu, ban gibng
+0.308	0.872	0.182	nhu nguoi say, la mot ke si tinh
+0.349	0.828	0.233	Cung phu the co Liem Trinh, Thien Phir
+0.349	0.808	0.344	Ban la ngubi ling man, giau cim xic, rat c6 tinh thain toan
+0.308	0.786	0.385	tinh cho tuong Iai. Lic cin tre, o6 the ban di co mot thien tinh str
+0.308	0.764	0.385	phong phd, holc trong cufe doi ban se co mft mbi tinh ling. man
+0.308	0.744	0.385	khdc cot ghi thm, nhung vi theo du6i sy nghitp hay dol soing vitl
+0.308	0.722	0.385	chat, khien ban co thdi do thin trong trong viec chon iua ban dot, sau/
+0.308	0.700	0.385	vai Lin chon lua, ban mot kith Ihp moe tinh cim di den hin nhan Iau
+0.305	0.682	0.026	dhi
+0.349	0.636	0.259	（2） Kifu tinh yeu de c6 ngubi thir ba xen vio：
+0.349	0.616	0.223	Cung phu the co Ti Phu holc Hiru Bat
+0.349	0.593	0.344	Nguii co the thinh ban dol cia ban, thuing thuing la ngubll
+0.308	0.571	0.385	di tro giup ban trong mot giai doan nao do cia cuoc dot, quan niem/
+0.308	0.549	0.385	cin hai ngubi c6 nhifu cho phii va cham rfi moi hop nhau, de dil
+0.308	0.527	0.387	nguoc duing nhau, rat de co ngubl thi ba xen vho, thuing c the
+0.308	0.505	0.174	phai ket hon them mot LEn nia
+0.349	0.461	0.221	Cung phu the co Hoa Loc, Hoa Quyens
+0.349	0.441	0.344	Doi tuong giao du khing phii theo mb thirc mot doi mot. bin
+0.305	0.418	0.387	thin ban la ngubi rat co duyin voi nguii khic giol, mi nguoi ban
+0.308	0.396	0.382	dii cia bon cing khong phhi hang ngubi tim thuing. Trong dol
+0.308	0.377	0.385	sdig tinh cim, hai bin deu c6 co hji "bit ch hai tay"， muon hon nhan
+0.308	0.354	0.385	duoc mi man, ban cin phii dfe bift chi g ube thic bin than, vi ban
+0.305	0.332	0.264	rit de bi tinh chm cia ngubi khbc gibi hap din.
+0.349	0.290	0.172	Cung phu the c6 Kinh Duong：
+0.349	0.266	0.344	Tinh yeu cia hai ngubi din rat nhanh va cing rat minh liet.
+0.305	0.246	0.387	nhung rat de vi chuyen nho ma giy go nhau, doi v6i hai ngubi c6 the
+0.305	0.224	0.387	"danh la thuong, ming ia yeu'. Tuy hai ngubi deu c6 tinh thich aic
+0.308	0.200	0.385	chieim rat monh se tpo ap luc va han che cho ch doi ben, nhung lai
+0.305	0.178	0.164	rat de co tinh camn ben ngoai

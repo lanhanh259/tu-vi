@@ -1,0 +1,35 @@
+0.194	0.929	0.676	Nếu Thái Âm có Hòa Tinh và Đà La đãng đủ hi thưang r
+0.118	0.905	0.749	tim bận rộn, vất vả. Nếu có Kinh Dương và Linh Tinh đông độ, thi
+0.116	0.882	0.751	theo đuối lí tưởng, vĩnh viễn không bao giờ hài lòng, dể khiên ho
+0.116	0.857	0.620	nghĩ ngợi nhiều và cảm thấy đời người thật quá bi lụy.
+0.197	0.836	0.674	"Thái Âm, Thiên Cơ" đống độ, chủ về tinh thãn luôn hản ròn
+0.119	0.811	0.750	tư tưởng thi nhiều lúc suy nghĩ thiêu sâu sắc, nhưng thích cuộc sóng
+0.119	0.779	0.123	thanh tình.
+0.199	0.764	0.674	"Thái Âm, Thái Dương" đồng độ, rất có phước, nhưng "rất co
+0.112	0.736	0.759	phước" à đây là nhờ trong đời có rất nhiều lúc thiếu tinh thẫn tích cực
+0.197	0.717	0.676	"Thái Âm, Thiên Đông" đồng độ, chủ về có sinh hoạt tinh
+0.119	0.686	0.123	cảm thú vị.
+0.199	0.640	0.170	(9) Tham Lang
+0.199	0.618	0.674	Tham Lang thủ cung phúc đức, nhập miêu, chủ về chìm đăm
+0.119	0.595	0.754	trong hưởng thụ vật chât, từu sắc, hoặc chìm đăm trong nghệ thuật.
+0.117	0.566	0.222	tôn giáo hay triết lí.
+0.199	0.544	0.676	Thông thường. Tham Lang có các sao đào hoa hội hợp thi
+0.117	0.520	0.758	chìm đắm trong tửu sắc; Tham Lang có các sao văn hội hợp thi chưm
+0.119	0.496	0.756	đắm trong nghệ thuật; Tham Lang có các sao không, Hoa Cải hỏi
+0.117	0.473	0.507	hợp thì chìm đắm trong tôn giáo hay triết lí.
+0.199	0.447	0.678	Tham Lang thủ cung phúc đức, có sao cát hội hợp, chu về
+0.119	0.422	0.756	mệnh tạo có phong cách thú vị, u mặc, thích nói đùa. Nếu không c
+0.117	0.398	0.758	sao cát mà lạc hãm, thì chủ về sinh hoạt vật chất không đủ, nhưng
+0.117	0.375	0.479	phong cách thú vị, u mặc không thay đổi.
+0.197	0.349	0.680	Tham Lang có các sao phụ, tá cát hội chiếu, chủ về hướng thu
+0.117	0.329	0.179	vật chất dư dật.
+0.199	0.300	0.678	Nếu Tham Lang có Kinh Dương, Đà La, Địa Không, Địa Kiệp.
+0.117	0.276	0.760	Đại Hao, Thiên Hình hội chiếu, thì hay nồi giận, tranh chấp, sinh
+0.117	0.252	0.762	hoạt vật chất và sinh hoạt tinh thần đều thiếu; sở thích cũng thiên về
+0.116	0.232	0.205	thế tục và dục lạc.
+0.197	0.204	0.680	Nếu Tham Lang có Hòa Tinh, Linh Tinh hội chiếu, về trưòng
+0.112	0.178	0.765	lạc thì không có ảnh hưởng gì, vẫn giống trường hợp trên, nhưng
+0.114	0.155	0.514	chủ về có tính vội vàng nóng này, cứng rắn.
+0.195	0.113	0.150	(10) Cự Môn
+0.194	0.080	0.683	Cự Môn là ám tinh, nên khi thủ cung phúc đức, da nhn
+0.112	0.043	0.252	KHÂM THIÊN GIẤM BÍ CÁP

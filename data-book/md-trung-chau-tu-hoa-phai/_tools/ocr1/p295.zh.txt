@@ -1,0 +1,34 @@
+0.271	0.920	0.520	Hifn tupng cung phi hba khong phai bay suot nam nay qua
+0.212	0.897	0.576	nam no khong dimg, ma la luic bi khoi dong. bi dan dit moi sinh ra
+0.212	0.873	0.580	phan img day chuyen; cho nin iuc thay meni bin cua bin thin hoic
+0.212	0.853	0.580	cia than hiru co hien tuong cung tat ach phi H6a Ki nhap cung phic
+0.212	0.830	0.580	dirc, thi hay lo lieu, cham soc kip thoi, boi vi trong truing hop
+0.212	0.808	0.580	nghiem trong, bi chimg tram cam ning co the dan dEn tur sat. Nhumg
+0.212	0.787	0.580	gia thiet can cung tat ach phi Hoa Lfe nhap "nga cung". phi H6a Ki
+0.212	0.765	0.580	nhap cung phiic dic, thi khong phai la g tuong： "thu vao" theo kieu
+0.212	0.743	0.580	tieu cwc, cho nen lic nay menh tao se "khi dinh thian an"， huing
+0.212	0.720	0.242	thinh qua mot cach vui ve！
+0.271	0.682	0.242	5.3.6.Truy ciru "lai mhin”
+0.271	0.637	0.520	Ong A sinh nam At, cung menh d cung Miu Din, trong cung
+0.216	0.615	0.572	c6 Cur Mon, Thai Duong toa thi. Cuc nga hanh cia ing A Ia Th6 nga
+0.212	0.593	0.576	cuc, khoi van tir 5 tuoi. Ldc di nghich diin cung Mau Ti, la dai vin
+0.212	0.572	0.576	25-34 tudi, trong cung menh cia dai vin co Thiin Ding, Thai Am
+0.212	0.537	0.576	Fsoe fl wi du. bh ecde Bs aih rin At. cings met Hineh in wth ang, Ae
+0.212	0.505	0.580	cung menh vo chinh difu d cung Binh Tuat. Cuc nga hanh cia ba B
+0.212	0.482	0.576	Ia Th6 nga cuc, cang khdi van ti 5 tuoi. Lic di thuan din cung Mau
+0.212	0.460	0.576	Ti. cang Ia doi vin 25-34 tusi, trong cung cling Ii Thien Bing, Thai
+0.216	0.438	0.572	Am H6a Ki toa thu.Gia thiet trong dftu kifn, hai ngubi nay deu sinh
+0.212	0.415	0.580	vho thang 7 Am lich, cho nin cung Thin co Hinu Bal, cung Tuit co Ta
+0.212	0.393	0.357	Phu. hifn Ia Juu nien nam 2010 suy doin.
+0.271	0.370	0.520	Ho cb cing mot dai van Thien Ding Thai Am Hoa Ki nhumg
+0.216	0.350	0.572	doi voi ong A va co B, g nghia co khic nhau khong? Sinh nam At，
+0.219	0.325	0.565	ung Thin co Kinh Duong, cung Mio co Loe Tin, cung Din c Di
+0.219	0.305	0.554	La. Ong A va co B trong dai van nay co the xay ra nhirng chuytn git
+0.275	0.282	0.517	Cung Miu Ti la cung phu the ctia ong A, con cia c6 B la cung
+0.212	0.260	0.580	phic dic. Lic & cung phu the, Thai Am Hoa Ki ［nam sinh］ loi tur
+0.212	0.238	0.576	Hoa Quyien, se xay ra chuyin gi? Con d cung phic dirc, Thai Am
+0.212	0.213	0.580	Hoa Ki ［nam sinh］ lai tu Hoa Quyen, se xay ra hien tugng gi? Cung
+0.216	0.192	0.569	phu the la "tha cung"， cung phtic dikc la "ngi cung"； sao A d "ngi
+0.216	0.172	0.572	cung" va "tha cung" Hoa Ki inam sinh］ lai ty H6a Quyien se sinh ra
+0.212	0.147	0.576	hien tuong hoin toan khac nhau, cho nen dimg cho rang trong dai
+0.494	0.098	0.294	TRENG CHAU TU YI BAU SO-TU HOA PHA

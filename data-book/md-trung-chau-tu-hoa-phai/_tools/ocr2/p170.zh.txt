@@ -1,0 +1,36 @@
+0.181	0.916	0.634	chuyin bat binh, kha nhiet tim wof vife cing ich, cing hay xen vio
+0.181	0.895	0.634	chuyen aia nguoi khic mijt cich khing cin thiet, co tinh hoi khoe
+0.176	0.872	0.639	khoang, xem trong si difn va rat chi y hinih tugng cia minh, nhieu
+0.176	0.848	0.639	Iiic thanh khoa truong. Vi vay, ho rat co duyin vdi ngubi chung
+0.176	0.827	0.634	quanh, nhung cing thuong mang lgi phifn phie cho ngubi nha：
+0.181	0.804	0.634	"mot nira kia" cia ban cing rat biet cich tao ra biu khing khi ling
+0.181	0.781	0.634	man, xem trong y vi trong sinh hoat tinh yeu, ch tinh chu dso diu
+0.181	0.760	0.634	dang, ho bitt chon caich an mic, de lam cho nir giti vui long binh
+0.181	0.736	0.630	thuong tuy co thE lh nguti toe. nhung choe gin ho thi ngubi than
+0.176	0.717	0.634	cing khong nhin. Neu ban la ngubi ph&i nghu cia ho, thi ding la
+0.176	0.692	0.172	vira yfu vira giin.
+0.248	0.645	0.378	Nir menh cung phu the co Thien Luong
+0.248	0.624	0.563	“Mot niza kia' aia ben tring co ve gih din, ving ving, doi
+0.181	0.603	0.630	dai voi ngwoi rat l d6 vi cing rat bilt cich bho vf cho bin than, gioi
+0.181	0.579	0.630	phin tich sur vifs, mni con co khfu tai, lh ngubi rat chinh trwe vi thich
+0.181	0.558	0.630	iam vifc thifn, nhumg tinh rat nguytn thk, con ih ngubi hay tranh cai，
+0.176	0.533	0.639	noi chuyin hay ep ngubi ta vho ngs cut ho cin c6 tinh hol co dfc wi
+0.181	0.512	0.634	tr dinh gis cao vE ban thin, qus cfu todn, nhifu Nic lam cho ngubi
+0.181	0.491	0.634	ta ghet, nen duyin vai ngudi chung quanh khong duoe tot. lai dl
+0.181	0.467	0.634	chude thi phi. Ntu ban B 'mft nina kia' cia ho thi nen thay ho lam
+0.181	0.442	0.450	cong vifc hoa gihi, va guan hf ngoai giao giip hol
+0.248	0.399	0.336	Nir menh cung phu the c6 That Sit：
+0.252	0.376	0.563	“Sat Pha Tham' deu co y tugng bithn ding, con tugng tnng
+0.181	0.355	0.630	cho "tham san si"， trong do That Sit la dai bitu cho phin "si". Do do，
+0.181	0.330	0.634	ngubi cung phu the co Thit Sht, dsi tuyng giso du phin nhieu co
+0.181	0.308	0.634	tinh rat chi quan, qud tu tin va khing tin nhitm ait se kh6 chiip nhin
+0.181	0.285	0.634	via rat xem thuing nhimg gi ho chin ghet: doi woi nhing gi ho thich，
+0.181	0.262	0.634	thi khong cich nbo dit ra duoc. Vi viy, sau khi ho yiu mot ngvos
+0.181	0.241	0.634	nao d6, tinh cam thuing thuing rat sfu nfng, kh6 thuay doi, mjc di
+0.181	0.219	0.634	ket qud thuing la bu6n ba chia li. Nhung mot khi ngubi yeu ci thiet
+0.185	0.198	0.630	tha yeu ciu, thi ho van giup do. Cing vi vay. msi tinh ci cia ho co
+0.181	0.177	0.634	co hbi rat cao se tai hop: ho khong phai lh ngubi noi chia tay la dirt
+0.181	0.154	0.307	khoat roi hoin toan vui ve trd lai
+0.248	0.131	0.567	Neu ban la ngubi phsi ngau cia ho, nen tyg lfp tur cuong nhat
+0.181	0.082	0.034	170
+0.492	0.087	0.324	TRLNG CHAU TO M DAL SO-TO HOAPHAT

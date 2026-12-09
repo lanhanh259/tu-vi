@@ -1,0 +1,36 @@
+0.209	0.937	0.650	"Vi Khdc, Thien Tuong" ding do. gap cat hinh, chu ve khong
+0.133	0.916	0.512	co hinh khac: gap cac sao sal, ki thi co hinh khac.
+0.207	0.871	0.166	（5） Thien Ding
+0.207	0.847	0.651	Thien Dong la sao phuc, nhung "phic o day co luc bieu thi
+0.133	0.825	0.723	tudi tre gian kho, tay tring lam nen. Cho nen lic nhep thi cung phy
+0.133	0.802	0.725	mau, van can chi y xem co tinh chat hinh khaic, ton thuong, hoa hai
+0.133	0.779	0.117	hay khong.
+0.207	0.756	0.651	Thien Dong nhap mieu, chu ve luc nho cha me day du, khong
+0.131	0.737	0.278	co "khac hai hinh thuomg”
+0.205	0.711	0.653	Thien Dong lac ham,ma gip sao phu, ta cat, va Thien Dirc，
+0.131	0.688	0.727	Nguyet Dirc, Thien Tho, Thien Phic, chu ve khong co "hinh thuong
+0.131	0.666	0.727	khac hai"； neu khong. chu ve roi xa cha me hoic lam con thira tu cia
+0.131	0.643	0.131	baic hay chu.
+0.205	0.621	0.651	Thien Ding a cung phu mau, co Hoa Tinh, Linh Tinh, Kinh
+0.131	0.597	0.725	Duong. Da La, Dia Khong, Dia Kiep, Thien Hinh hoi hop. cing chi
+0.131	0.577	0.536	vE hinh khac, hay lam con thira tu cua bac hay chi.
+0.201	0.554	0.657	"'Thien Dong, Thai Am" d6ng do, Thai Am Hoa Ki hoac dong
+0.129	0.531	0.729	do d cung Ngo. gip cac sao sat, hinh ma khong co sao cat giai ciru，
+0.129	0.508	0.727	chi ve lic dau khac me; neu co cat tinh giai ciru ma trong menh ban
+0.129	0.486	0.727	co Thai Durong lac ham hoi chieu, thi chi ve lic dau khac cha. NEu
+0.127	0.463	0.733	"'Thai Am, Thien Ding" ding d6 d cung Ti, khong gip cac sao sat，
+0.129	0.440	0.727	hinh thi chi ve cha me khong co hinh khac, ton thuong, hoa hai: neu
+0.127	0.417	0.731	lpi gap nhieu sao cat hoi chieu hoac dong do, thi chi ve dugc cha me
+0.129	0.395	0.088	che cho.
+0.203	0.372	0.657	"Thien Ding, Cu Mon" dong do, chi ve cha con bat hba，
+0.127	0.349	0.458	hoic tudi tac gitra cha con cach nhau rat xa.
+0.203	0.327	0.655	"Thien Dong, Thien Luong” dong d6, khong chi vE hinh
+0.131	0.305	0.727	khac, ton thuong. hoa hai; chi truong hop Thien Ding Hoa Ki, hoac
+0.131	0.283	0.729	co cac sao sat, hinh, co hoi chieu thi van chu vE co khachai. Neu cac
+0.129	0.259	0.546	sao cat hung cing chieu, thi chi ve cha con bait hoa.
+0.203	0.214	0.160	（6） Liem Trinh
+0.207	0.193	0.651	Liem Trinh thi cung phu mau la sao ac, thong thurong deu
+0.131	0.171	0.729	bat loi vE cha me, co "hinh thuong khic hair, nhe thi chi ve khong
+0.131	0.148	0.552	dugc cha me che chd, hoic tinh cam khong durgc t6t.
+0.127	0.097	0.043	392
+0.472	0.104	0.384	TRUNG CHAU TU VI DAU SO -TAM HOP PHAI

@@ -1,0 +1,58 @@
+0.158	0.932	0.411	biio tinh ban nguyen cuc de luan doan.
+0.234	0.911	0.648	Iuan dobn Iunu nien cing vay. Nhu Iuru nitn nam Giap Tl，
+0.158	0.889	0.722	muron sao cua cung Ti trong tinh ban, rirc lay Thien Co lam chinh
+0.156	0.868	0.726	dieu cie cung menh cia Iuru nien. Ding thbi cing tir cung Ti bai bo
+0.156	0.845	0.724	n&hich chiEu, lay cung Hoi lam cung huynh de cua luru nien.. den
+0.154	0.822	0.446	cung Sinu lam cung phu mdu cia lru nien.
+0.232	0.801	0.647	Nhumg khi tim cac Iuu ditu, do la luru nien Gisp Ti, cho nin
+0.152	0.778	0.730	phai dua vao can Gihp de tim cac hru dieu, ma khong dung "Binh
+0.150	0.756	0.478	Ti" cia tinh ban, ditm nby can dac biet chiy.
+0.228	0.734	0.653	Tom lal, do cung menh cd the"phi dong"， cho nin khi luan
+0.150	0.711	0.731	doan van the cua dal han, Iuu nien, can phai theo nhirng dieu vira
+0.148	0.688	0.736	thult o tren dE nhan thirc tnh chat cia cung menh sau khi da "phi
+0.148	0.666	0.078	dong".
+0.154	0.628	0.092	WNCHILP
+0.335	0.629	0.089	CIAO HUU
+0.456	0.629	0.045	NGO
+0.520	0.629	0.078	THINDI
+0.651	0.629	0.035	MUT
+0.700	0.630	0.086	TATACI
+0.823	0.630	0.049	THANT
+0.154	0.614	0.109	LAe Trish hom
+0.337	0.615	0.103	Cy MAn wems
+0.522	0.616	0.123	Thibe Tedmg nhdn
+0.704	0.615	0.125	Taitn Bbag moumg
+0.154	0.602	0.107	Thsm Lsng hdm
+0.704	0.603	0.123	Thiln L.uonghom
+0.269	0.565	0.047	THIN
+0.700	0.565	0.088	TAI BACH
+0.834	0.565	0.039	DAU
+0.152	0.552	0.095	Thal Am mhen
+0.704	0.552	0.109	Ya KhGe ncmg
+0.704	0.540	0.101	Thle Bet mhdn
+0.148	0.503	0.090	FHUC PUC
+0.271	0.502	0.043	MO
+0.368	0.501	0.012	：
+0.702	0.502	0.170	TUNU O TUAT
+0.150	0.488	0.103	Thabba Pas blmh
+0.704	0.488	0.117	Tal Duong hdm
+0.146	0.440	0.080	FHRAU MAU
+0.273	0.438	0.035	DAN
+0.333	0.438	0.054	MINH
+0.439	0.440	0.057	D sUU
+0.509	0.437	0.099	HUYAH GE
+0.645	0.438	0.043	FTT
+0.840	0.438	0.035	HOT
+0.333	0.424	0.076	Te Vimidu
+0.517	0.425	0.101	Taten Ce midu
+0.331	0.411	0.113	Pal Quln wsmr
+0.329	0.388	0.037	3.1
+0.472	0.342	0.068	H.50
+0.207	0.302	0.109	（1）TirVi
+0.207	0.254	0.392	• Tir Vi doc tps d cung Ti holc Nge
+0.209	0.231	0.674	Tir Vi doc tpa, d cung Ti khbng bang cung Ngo. bdi vi khid
+0.125	0.207	0.758	cung Ngo la nhap mieu, tai Lanh dao va luc difu hba che'hba dEu I6m
+0.125	0.184	0.756	hom khi dbc toa b cung Ti, vi vay dla vi va tai phi cling dEu hon han.
+0.201	0.161	0.682	Tir Vi doc tga, ngohi viec ua "bach quan trieu cing" ra, con
+0.121	0.136	0.764	ura Th Phu, Hiru Bat giAp menh; Van Xurong, Van Khic giap menh；
+0.483	0.088	0.400	TRUNG CHAU TO VI BAU BO -TAM HOP PHAI

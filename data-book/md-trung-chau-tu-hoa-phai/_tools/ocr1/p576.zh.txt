@@ -1,0 +1,35 @@
+0.216	0.920	0.572	chung quanh ma dugc tai loc, cing chi ve tur lap; Cain phai phat huy
+0.219	0.898	0.572	dic tinh tai hoa cia Tham Lang, nhu nghe thuat, thi cong mi nghe
+0.216	0.875	0.576	hoke thuat s6 ma dlc tai Ioc; nhug Tham Lang la sao co the too
+0.216	0.853	0.572	phic ma cing co the gay hoa. neu long tham duc qud ning hoac qua
+0.216	0.832	0.576	u lem dung dao hoa, thi day Ia sao gay hoa tpa cung minh, lam ton
+0.216	0.808	0.193	phiic trach va tuoi tho.
+0.271	0.785	0.520	（3） Phd Quin H6a Loe （nim sinhj o cung quan loc, cho co
+0.219	0.762	0.569	duyen tu la cung quan Joc, sur nghiep la trong tim, dupc tai loc nho
+0.219	0.742	0.565	bin ron: nhung Pha Quan chi ve "thien tair （tire tien thu nhap
+0.216	0.718	0.576	khong thuring xuyen）， tfen thuing holie tfen lunu ding cho nin co
+0.216	0.697	0.572	Ihe lam nhing nghie nghiep len guan din c6 phitu, moi giGi, s6 x6.
+0.212	0.673	0.093	ci cugc...
+0.275	0.653	0.156	Tim Iai, Hoa Loc：
+0.271	0.630	0.520	•Noi ve ngubi lh: duyin phin, phic lfe, thong minh. Chi vit
+0.212	0.610	0.580	c duyin voi ngubl, tuoi cuoi thong minh, khh Juor bitng, thich
+0.216	0.585	0.201	nhin roi, ua hurbng lgc.
+0.271	0.563	0.502	•Noi vi vlec （our tinb） lh: thufn lo, tot, co phit triein, vien min.
+0.271	0.542	0.520	• Noi ve vit la: tfen bac, vat tot dep. vit co gih. Chi vh dlu tur.
+0.216	0.518	0.480	nhu chu thude ve phuong difn thue chat; thu duge led ich.
+0.271	0.497	0.234	•Noi ve oi luong Ih: nhieu.
+0.275	0.452	0.142	（2） Hoa Quyin：
+0.271	0.430	0.517	Hon Quyin bitu thi tinh thin tur ISp, tinh thin trich mhitm，
+0.216	0.405	0.572	tinh bien bi khong chiu khust phuc hoin cinh, d6i voi chuyen gi
+0.212	0.382	0.576	caing khong mudn murgn tay ngubi khdc, co nang luc iing bith, ganh
+0.216	0.358	0.576	vac trach nhiem din cang. Cho nen mu6n co dfeu gi do mot chch
+0.219	0.338	0.569	hue chat, caing cin phai tri mot gis tuong duong moi co duoc: co
+0.219	0.318	0.565	hien tuong "khong chiu mai dia thi khong thanh vat hiru dung"
+0.216	0.293	0.576	Dung la ong Troi doi dai voi nguoi co Hoa Quyen o cung minh qus
+0.216	0.272	0.572	bit cong, co nguoi chiu khong noi phai cft teng than ofn, ma "Toi
+0.212	0.252	0.576	doi dai ngvbi ta nhu the nao, ma ngubi ta doi dai toi the nay? That
+0.212	0.228	0.580	khing cong binh！' Nhung cha khong cong binh nay phai di tim cung
+0.212	0.207	0.576	c Hoa Khoa hodc Hoa Loc ［nam sinh］ de lam difm quan binh. Do
+0.212	0.183	0.576	d6, Hon Quyin ngim c tinh co dfc, hanh dong mot minh, c6 met s6
+0.212	0.160	0.576	nha vin, nha khoa hoc, nha sinh vat hoc, triet gia, v.v... nho tinh co
+0.216	0.140	0.234	dic ma bin than thanh tys.

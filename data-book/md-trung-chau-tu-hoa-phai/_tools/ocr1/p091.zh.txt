@@ -1,0 +1,4 @@
+0.208	0.918	0.584	trach co Kinh Duong, thi co the phai phau thuat. Duong nhien mic
+0.208	0.897	0.520	xich quan he gira cac cung chinh Ia tit hoa, phi hba va tur hoa.
+0.268	0.875	0.524	Gia thiet ldc cung no boc c6 Hoa Ki ［nam sinh］ lai tw H6a Ki.
+0.208	0.763	0.509	gin"， nguyin nhan thuong thuing Ia do dsi pho khong kip.

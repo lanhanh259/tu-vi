@@ -1,0 +1,34 @@
+0.308	0.916	0.387	Di ho co cham dihn ban hay khong, ban cing se gibing nhu set danh
+0.308	0.894	0.385	Ni trien trii xuding may min khong chet thi cing bithn thinh tin phe
+0.308	0.872	0.385	Phs Quan o cung 'i bach thuc su dang so nhur vay sao? Duing la nhu
+0.308	0.852	0.387	vay. vi qua bom thong thuing chi n6 mngt In, nhung ban thi c6 the
+0.308	0.830	0.098	no roi lei no tiep：|
+0.349	0.788	0.167	Kinh Duong o cung tai bach：
+0.346	0.766	0.346	Trong Tir Vi Diu S6, Kinh Duong Ia hung tinh, con hoa lam
+0.308	0.746	0.385	"hinh, cai bifu cho tai nan va ach vin. NEu Kirh Duong & trong
+0.305	0.724	0.387	cung tai bach cia ban, nhu viy trong Iong "mbt nina kia"， bgn rat
+0.305	0.700	0.387	gi0ng “Lho dal" cua si hoi den， "mot nura kianghi minh dang bi bon
+0.308	0.680	0.385	din ap, lic ban khing vul mh con phli nhin dE chiu dung ban phat/
+0.349	0.614	0.141	That Sat o cung tai back
+0.349	0.593	0.341	Cing voi Pha Quin lh mdt phin cia bo ba Sat Pha Tham，
+0.308	0.571	0.382	That Sat dai bifu cho tinh ct khu khu chith dsiu va khong chfu bo）
+0.308	0.551	0.385	nhung thi dogn cia no rlt do dfi va bit cin nhin tinh. Ntlu trong
+0.308	0.529	0.385	cung tai bach cia ban lh That Sit dfe toa, o6 lE ban se tu nhin minh
+0.308	0.507	0.385	si tinh, yeu rit thuin thinh, kh5 wi tinh, c6 the vi "mot nina kia" ma
+0.308	0.483	0.385	hi sinh tat ca, khing oin khdng hjin, Iai con co the viza chim ede gia
+0.308	0.461	0.385	dinh vira lo cho su nghitp, c6 di uu difi cia Tifu Long NG Lin cia
+0.305	0.436	0.387	Hoing Dung xinh dep md con co tri tue va d5i voi tinh yeu thi mot
+0.308	0.416	0.385	Nng mbt da chung thiy.. Nhumng trong Wng "mjt nia kia"， ban co
+0.305	0.394	0.387	khi the bic ngubi, ding la ai dE che phi tit ch: ban c6 thai d6 khi
+0.308	0.372	0.382	thing Ii thi khong thua cho ail, truy khuyet diim cia ngubi ta cho din
+0.308	0.350	0.385	cing, lim cho nguiri ta khing dim giin, khing dim noi. Khing biet|
+0.308	0.328	0.385	noi sao, rhug chi it clng co mgt diem la ho nghi duing. D6 la, ban la
+0.308	0.306	0.385	tong hop cia Hodng Dung va Tifu Long N3, vi ve vo luc thi manh
+0.308	0.285	0.385	me, buing binih gan do. hung hin bgn thgt sur kifm di si truing
+0.308	0.263	0.118	cia hai nhan vit nay.
+0.349	0.219	0.182	Hba Tinh doc toa cung tai bach
+0.349	0.197	0.341	Di Hoa Tinh khing phai lh chinh tinh nhung van co vai tro
+0.308	0.175	0.385	quan trong, la dgi blfu cia tai hoa xay ra dit ngit. Glh thiet trong
+0.308	0.155	0.382	menh bin aia ban, Hba Tinh o cung thi bach, co le ban se cam thiy
+0.305	0.106	0.023	702
+0.492	0.113	0.197	TRENG CHAU TO VI BAU SO-TUHOA PHAI

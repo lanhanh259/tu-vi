@@ -1,0 +1,33 @@
+0.279	0.920	0.509	NEu cung menh cia dai vin tring diep voi cung quan lfc cia
+0.216	0.897	0.572	nguyen cuc, phi Hoa Ki va xung cung tai bach cia nguyen cuc, lay
+0.216	0.875	0.572	tupng: trong 10 nim cua dai van nay su nghiep kinh E sf gip song
+0.219	0.853	0.565	gi6 trac tro nghiem trong: nhug neu cung tai bach co sao Hoa Kj
+0.216	0.830	0.572	［nim sinhj toa thu, thi co the ngin tro Hoa Ki tet xuat, lag tugng：
+0.216	0.808	0.357	vit va, nhieu song gio nhung co thanh tyu.
+0.279	0.767	0.257	5.4.7. Thi Phi Ki （Loc Lai Ki）
+0.275	0.722	0.513	"Thi" （ding） Ia Loc （dirc）. “phi" （sal） la Ki （odn）， day la chi
+0.219	0.700	0.569	moi quan he gita Hoa Loc va H6a Ki cia hai cung. Gih thidt hai cung
+0.219	0.678	0.565	A vi B khong phai la dbi cung cia nhau, mi cung A phi Hoa Loe
+0.216	0.657	0.572	nhap cung B, ding thoi cung B cing phi Hoa Ki nhap cung A, hinh
+0.216	0.635	0.572	thhi Loc di Ki diin nay goi la "Thi Phi Ki". Neu hai cung A, B lh doi
+0.216	0.612	0.569	cung cia nhau, thi diy la logi "Loc Ki xung"， khong phai la "Thi Phi
+0.216	0.590	0.569	KI". Gita ngubi voi nguoi moi co thi phi, cho nen "Thi Phi Ki" La
+0.216	0.568	0.569	hifn tuong bidu hifn & cung Juc than, co tinh trang "ly dirc bho oan”"
+0.216	0.545	0.569	hay "Isy odn blo dirc"， tie se co mot ben tinh nguyen doi xir tdt voil
+0.216	0.522	0.569	bein kia, nhung khong duge ben kia bso ddp, con chudie thil phi, odn
+0.216	0.498	0.569	trach. Vi du cung menh phi Hoa Lec nhap cung phu the, cung phu
+0.216	0.478	0.569	the phi Hoa Ki quay lai nhap cung menh, bitiu thi menh tao rat yeu
+0.216	0.455	0.569	thuong ngubi phbil ngiu, nhung ngubi phdi ngiu Iei cho ring menh
+0.212	0.435	0.572	tao qua lo ling, quan tam qud do, tqo ra 6p luc nang nit, khien ho
+0.216	0.412	0.569	cam thiy mit tu do. NEu cung menh phi Hoa Loc nhap cung no boc，
+0.216	0.388	0.569	vh cung no boe phi Hoa Ki nhap cung menh, chi ve tfen cia menh
+0.212	0.365	0.390	tao bi muon hojc bi giat, la nguoi "mhc no" ta.
+0.275	0.325	0.286	5.4.8. Ci Trien Ki （H5 Xung Ki）
+0.271	0.278	0.513	Tic hai cung khic nhau phi Hoa Ki nhap hal cung khic
+0.212	0.257	0.572	thanh trang thai doi cung xung nhau. Vi du: cung menh phi Hba Ki
+0.212	0.235	0.572	nhip cung phic dirc, con cung no boc phi H6a Ki nhip cung tai
+0.212	0.212	0.572	bach, hai H6a Ki d tuy tin tai phic thanh trang thhi d6i cung xung
+0.212	0.190	0.569	rhou, goi la "Ci Trien Ki". la y tuong: gitima ban be va menh tao xay
+0.212	0.168	0.572	ra tinh trang roi ram, khong ro rang ve tien bac, de co tranh chap
+0.212	0.147	0.572	phfen phirc, vi vay luic qua lai titn bac voi ban be can phai cfin thin.
+0.747	0.092	0.030	309

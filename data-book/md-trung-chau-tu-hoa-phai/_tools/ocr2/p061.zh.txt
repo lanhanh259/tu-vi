@@ -1,0 +1,29 @@
+0.310	0.918	0.385	Neu cung n6 bie phi H6s Lic ninip cung phic dikc, doi voi ban be
+0.310	0.897	0.385	ma noi, la ho ua giao tf c6 dio hoa, hom nira, vi cung no boc phi hoa
+0.310	0.874	0.385	nhip cung vi huring lgc cis mfnh to, cho nin la minh tgo cing
+0.310	0.852	0.121	huing igc voi bgn be.
+0.346	0.808	0.349	• Cung vi tai bach cia cung no boe Lip thai cuc la cung phu
+0.310	0.788	0.031	miu：
+0.349	0.766	0.346	Co the xemn vE nlng Iue kitimn tien cia ban be ding su: trong
+0.310	0.742	0.385	cong vifc Lam in cia mfnh tao, cing ding de xem tinh hinh bot
+0.310	0.722	0.382	nhuin tang hay giam. Cung n6 boe lh cung vi chang sinh tuong/
+0.310	0.700	0.379	phim dgi ching trong xa hoi dfu thofe vE noy vi vay cung phu ma
+0.310	0.678	0.385	trong trubng hop nly lh noi rhom nguii ving lai tu tip dE tieu xli
+0.310	0.655	0.385	tien Ih cung rat quan trong trong Nic bufn doin ve tinh hinh Ioil
+0.310	0.635	0.385	nhujn trong sur nghifp: pham ind tefm, our kinh doanh thi cung nay
+0.310	0.611	0.119	khbng duoe bi xung|
+0.349	0.569	0.336	•Cung vi tit ach cia cung n6 bfe lip thsi curc lh aung menh：
+0.349	0.547	0.346	Xem t6 chit tim tinh, tinbh trang stke khbe, mic d thanh tu
+0.310	0.524	0.136	cia ban be hay ding su.
+0.349	0.480	0.346	• Cung vi thien di cia cung no boe Lip thdi cuc lh cung huynh
+0.349	0.370	0.346	• Cung vi no boc cia cung no bk ihp thai cuc ia cung phu
+0.310	0.352	0.023	the
+0.351	0.327	0.344	Xem tinh trang giao du, quan hif giao W cia ban be the nbo.
+0.310	0.306	0.115	c6 tai kitp gi khong
+0.349	0.263	0.346	• Cung vi quan He cia cung no boe lip thai ovc la cung ti ni：
+0.351	0.241	0.344	Xem ban be, dong suh, ban horp tic trong sur nghitp tot hay
+0.310	0.221	0.387	xsu: cung tir nit la cung vi hop thc, chi vE cs dong, co thf hop tsc c
+0.310	0.199	0.382	dong voi ban be hay khing phil xem hda tuong cia cung tie nir
+0.310	0.178	0.387	Cung ni bic chi ve tai kiep bat ngo, cin cung tit nie la cung vi "khi
+0.310	0.157	0.387	s5 cia n6, rat nhifu tai kitp bat ngo da phin Ba do cung tir nir cai
+0.305	0.114	0.082	'THIEN COLUAN

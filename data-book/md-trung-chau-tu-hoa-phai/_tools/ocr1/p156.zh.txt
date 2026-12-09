@@ -1,0 +1,36 @@
+0.275	0.920	0.513	Nguoi co Hoa Quyen d cung tai bach tao cho ngwiri ta mft
+0.212	0.897	0.576	thir cam giac cap bach kho dimg lai tuy co khong it co hoi kiem.tien，
+0.212	0.875	0.576	va cing rat nghiem tic, nhung lai khong chi ve c6 chite vi.cao, hay
+0.216	0.852	0.572	thu nhap dbi dao. Lien quan din vin de nay can phai xem.vi.tti cia
+0.212	0.828	0.576	Hoa Lic va Hoa Ki Inim sinhl. co thich ding hay khong de doan
+0.216	0.808	0.572	dinh sur vat va cia ho c dugc bao dap hay khong, Lic dei vin khien
+0.216	0.785	0.572	cung. tai bach cia thien ban hay cung tai bach aia dai van.c6 H6a
+0.216	0.763	0.572	Quyitn, cing se co hien turong turong tu nhu da ke tren. Codfeu，
+0.216	0.742	0.572	nhan sinh quan cia ngubi cung tai bach co Hon Quytn thirimg
+0.212	0.718	0.576	thuong la tim sur thoa min trong cong viec, di ho phai tra gis, bat ke
+0.212	0.697	0.572	nguoi khic nghi gi, bin thain menh too vin cho ring ct tip tuc ne
+0.212	0.675	0.576	Iut, nhst dinh se co thu hoach. Co mot cong su nhur vfy. tuy hoi kha
+0.216	0.652	0.572	sb, nhug thuring thuing c the hoc duoc o ho nhitu kinh nghifm
+0.216	0.628	0.297	quy gid trong moi truong lam vifc.
+0.275	0.587	0.379	4.3.6. H6a Quyen Inim sinh］ ocung tt ich
+0.275	0.542	0.513	Cung tat dch la cho tham sfu nhst cia noi tam, nen lic no phi
+0.216	0.518	0.572	hoa se ltn quan toi cung menh. Thuong thrbng co the dua vdo no
+0.216	0.495	0.572	dE luin dodn ve ch tinh vh cach suy nghi cia menh tgo. Vi du niu
+0.216	0.475	0.572	ldic cung tot ach phi Hoa Ki nhap cung menh, day la nol sfu thim
+0.216	0.452	0.572	nhit trong tam hon truyc ttp boc 10 ra ben ngoul, thong thuimg menh
+0.216	0.428	0.572	tao se co tinh cuong nghi, chinh tryc, loi noi khong mdu me, chas
+0.216	0.405	0.572	chu6t. Ngohi ra, phi Hoa Ki se mang nhing bait Ioi chia d cung fit
+0.216	0.382	0.572	ach din cung menh, chi ve menh tgo co the chat khong durge t0t.
+0.216	0.360	0.572	hole mac binh biim sinh. NGu cung menh phi Hoa Ki nhip cung tat
+0.219	0.338	0.569	ich, thuong thuing menh tao se cat giflu va chiu dung nbi bat min
+0.216	0.315	0.572	va nhimg gi da phai trai qua, nhung chiu dug iy khic Lau ngay
+0.216	0.292	0.572	nhur vay cubi cing cing se bao phat, vi su chiu dung la d cung tiat
+0.216	0.268	0.572	ach nen phin nhieu nhang cufc bo phat deu co nguyin nhin tamIi
+0.216	0.248	0.576	ma din din benh tat vi vay cung tit ach co vai trb quan trong trong
+0.216	0.227	0.413	vife tim hieu lich trinh chuy En bitn cia tam thirc.
+0.279	0.203	0.506	Noi chung, Hoa Quyin & cung tit ach Ia chid ve lic nho
+0.223	0.182	0.561	huong la dira tre nghich ngom, nhieu benh dau; sau khi thanh nien，
+0.216	0.158	0.572	thain the aring trfng. Thuc ra, ngudi c6 Hoa Quyin & cung tit ach
+0.216	0.137	0.572	thuing cing c6 1Q cao, y thirc hoat dong vai t6c di cuc ki nhanh.
+0.219	0.092	0.149	KHAM THISN RINGH
+0.751	0.085	0.033	157

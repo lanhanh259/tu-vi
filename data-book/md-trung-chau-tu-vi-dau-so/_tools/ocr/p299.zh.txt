@@ -1,0 +1,38 @@
+0.168	0.937	0.435	tuyen tuy, he tieu hoa, hoac khoang mieng.
+0.240	0.917	0.627	Kim bi hoa khac,hoa qua manh, chi ve cac benh o phoi va
+0.166	0.897	0.470	ruot gia. he ha hap, hosc xoang mii, khi quan.
+0.236	0.876	0.633	Thiy bi tho khac,tha qua manh, chi ve cac benh d than va
+0.160	0.853	0.575	bang quang he bai tiet, hoac khoang tai trong, tai ngoai.
+0.232	0.834	0.639	Ngoai ra con co thuyet "Me nu6ng chieu qua thi con hu"
+0.156	0.812	0.715	（母感滅子 mau tir diet tir）. Nhu hoa qua thinh, hoa tuy sinh th6，
+0.156	0.789	0.713	nhumg sinh thai qua thi trai lai se lam tho benh. Vi vay, can cur vao
+0.154	0.768	0.579	thuyet nay lai co the dinh ra mot so' nguyen tac nhu sau.
+0.226	0.746	0.645	Hoa duroc mfc sinh, sinh thai qua thi hoa benh, nhu benh tim.
+0.226	0.723	0.606	Moc durgc thuy sinh, sinh thai qua thi moc benh, nhur benh gan.
+0.224	0.701	0.616	Tha duoc hoa sinh, sinh thai qua thi tho benh, nhur benh da day.
+0.224	0.680	0.602	Kim duroc th6 sinh, sinh thai qua thi kim benh,nhur benh phoi.
+0.222	0.657	0.626	Thiy duroc kim sinh, sinh thai qua thi thiy benh, nhur benh than.
+0.222	0.635	0.647	Do do co the thay, dura vao cac sao de luan doan tat benh la
+0.148	0.613	0.723	rat kho khan, doi hoi phai co mot so kinh nghiem. Nhumg co mot
+0.148	0.589	0.721	nguyen tac chung la. gap cac sao d cung iat ach trudic tien phai xet ve
+0.148	0.565	0.719	am duong ngu hanh cua no, nhu kim yeu, thi truoc tien phai nghi la
+0.146	0.544	0.723	kim bi benh;neu kim manh thi phai nghi hanh no khac la moc bi
+0.144	0.521	0.586	benh; neu sao kim qua manh thi phai nghi thiy bi benh.
+0.220	0.498	0.649	Duroi day xin liet ke mot s6 chirng benh chi yeu cia cac sao
+0.144	0.475	0.612	theo nguyen li am duong ngi hanh de ban doc tham khao.
+0.218	0.453	0.653	Tir Vi la am tho, chi vE benh ti vi（da day, tuyen tuy）， benh ca
+0.142	0.429	0.727	quan tieu hoa. Thien Co la am moc, chi va benh gan mat （can, dim），
+0.140	0.411	0.172	benh he noi tiet.
+0.216	0.383	0.651	Thai Duong la durong hoa, chi vE benh tim （tam）， mit, tuan
+0.138	0.364	0.230	hoan va he thain kinh.
+0.213	0.339	0.629	Vi Khic la am kim, chi ve benh ph6i, khi quan, he ho hap.
+0.211	0.315	0.660	Thien Dong la duong thiy, chi vE benh bang quang, he bai
+0.136	0.297	0.043	tiet.
+0.201	0.270	0.668	Liem Trinh la am hoa, chi va benh tam hba, phu khoa, he
+0.131	0.251	0.117	tuain hoan.
+0.207	0.223	0.650	Thien Phi la duong tho, chi vE benh da day, khoang mifng.
+0.205	0.200	0.664	Thai Am ha am thiy, chi vE benh am hu,than, he co quan
+0.126	0.181	0.129	sinh duc.
+0.205	0.155	0.637	Tham Lang la durong mbc, chi vE benh gan mat, he noi tiet.
+0.117	0.104	0.045	302
+0.474	0.107	0.393	TRUNG CHAU TU VI BAU SO- TAM HOP PHAI

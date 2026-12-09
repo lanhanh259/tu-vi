@@ -1,0 +1,35 @@
+0.305	0.919	0.392	Hoa Loc, la hon nihan cia song thin kifn todn, la ngubi trung hju
+0.305	0.897	0.390	chat phic. （Cih thitt menh bin o kit du cing dang, nhung nim
+0.305	0.877	0.387	sinh Giap, nhu vay menh tao se co hat me （Thki Duong Hba Ki. cor
+0.305	0.855	0.390	cung huynh de thiy Lifm Trinh H6a Lic）： mit la, song thin li di cha
+0.305	0.833	0.390	tai hon; hai la, me ruft qua dot; cha tuc huyan: ba la, cha cua minh
+0.305	0.810	0.392	t00 co hal vo. Cang co thE doin quan hf gita menh tao wil cha
+0.305	0.790	0.277	khong duroc hoa hop, ma thin thiet voi me hon.）
+0.346	0.747	0.326	4.3.3. Djc tinh cia Thai Durong thi minb i chc cung vi
+0.349	0.705	0.233	Thai Duong doc toa d cung Ti hokc Ngo
+0.349	0.684	0.346	Thli Duong dic toa o vavng dia, phin rhifu la nguol chil
+0.305	0.663	0.390	aong, tich cuc, co chi tieh thd; dlc bift lh Thal Duong o cic cung
+0.305	0.641	0.390	Thin, Ti. Ngo cing diy sir sGing vh nhift luc. ho rat nhigt tinh, long
+0.308	0.621	0.387	tur tin manh, c duyin voi nguii khic git; vE tinh cach, thich canh
+0.305	0.598	0.390	tranh, trong danh du. co khuynh hudng theo dudl cong dank, quyEn
+0.305	0.577	0.390	quy. doi voi cic hoat ding nhim co dia vi trong xi hoi ho deu rat
+0.308	0.556	0.387	nhiet tam, chi cfin minh cich khing gip Dia Khing, Dia Kifp pha
+0.305	0.535	0.390	hoai, ma con gAp cht tinh va ni hoa hop cich, se dh noi bft trong linh
+0.308	0.512	0.385	vuc chuyin nghitp. Cin Thii Duong o cke cung Diu, Tuit, Hoi, Ti/
+0.308	0.490	0.387	Sinu la luc hoan todn mat sang. chu ve nguo nay mot doi vat va bon
+0.305	0.471	0.390	ba, ctiu co chc cft tinh tu h8i vin khong thf giim bot kho nho, vat
+0.305	0.446	0.021	va
+0.351	0.423	0.344	Thai Duong o cung Ngo duoc got lh cach cuc "Nhat le trung
+0.308	0.404	0.387	thien"， lac d6 bong ram rit nhb, mni con bi mfnh tao dap dubil chln：
+0.308	0.382	0.387	c5 thur cho rang lh dai phi dai quy. Nhumg kitm tra thuc vE cho thiy.
+0.308	0.360	0.385	cach cuc nay Iai hifim la qus nGi bit, thi phic tin mit, de chu6ie d5 ki/
+0.308	0.338	0.385	oan thi, giong nhu anh ning chinh ngo himg huc cia bubi trua hel
+0.308	0.316	0.382	khitin cho nguii ta kh6 mi chiu noi, hoa khi qus d0 cing de din dE
+0.308	0.295	0.387	roi logn nhip tim, dinh trSng nguc, cim thily bat an, thfm chi huyet
+0.308	0.273	0.387	ap bat thuing: IGc nay rait ua co Lie Ton dE thu bit nhift luc qua u
+0.308	0.249	0.387	phat tin, de gomn tu inh sing qud phit tin. cang them phi qus, trinh
+0.308	0.229	0.356	c6 mi danh "trdng rong'， Thio nhoing mi khing c6 thuc chat”.
+0.351	0.207	0.344	Thai Duong o cung Ti hode Nigo ngogi trir co bifu hien cor
+0.308	0.185	0.385	mo, sing khoal, trong ban, giir chir tin, phin nhieu con co thai d6 xir
+0.308	0.165	0.385	sur te nhi ving ving va muu lurye gih dfn, dic bift khong bieu 16 hil
+0.310	0.116	0.021	396

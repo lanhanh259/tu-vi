@@ -1,0 +1,34 @@
+0.308	0.919	0.387	Người có mệnh cách này hiểm khi có hành động mạo hiểm, mà mục
+0.305	0.897	0.374	tiêu rốt ráo của họ là theo đuối cuộc sống làng mạn, họp ý, dễ chịu.
+0.346	0.860	0.169	Cung thiên di thấy Vũ Khúc:
+0.346	0.838	0.346	Là người khá có định kiễn, một khi đã xác định chí hướng và
+0.308	0.818	0.387	mục tiêu của tiên đỗ, họ sẽ khó thay đối hoặc bó phế. Dù gặp trở lực
+0.308	0.796	0.385	do ảnh hướng của bên ngoài, mệnh tạo vẫn nhấm đến lí tưởng của
+0.308	0.773	0.385	mình bằng cách trực tiếp hoặc đi đường vòng. Mặc đù họ không rời
+0.308	0.754	0.385	mục tiêu lí tưởng nhưng vẫn đối mặt với thực tế để ổn định tài
+0.308	0.729	0.385	chính. Họ cũng rất tò mò, muốn hiều rõ về thể giới siêu linh, về
+0.305	0.707	0.164	những kì nhằn được đồn đạt.
+0.346	0.672	0.164	Cung thiên di thấy Cụ Môn:
+0.346	0.650	0.346	Vẽ nhân sinh quan, mệnh tạo luôn nhìn đời qua lăng kính
+0.308	0.626	0.385	màu xám, cảm thấy bản thân đang đối điện với thế giới u ám, hỗn
+0.308	0.604	0.385	độn. Vì vậy, mệnh tạo nếu không phải là người giàu cảm tính, thì
+0.308	0.584	0.385	cũng có hứng thú đối với tôn giáo, triết học. Do họ mong muốn thay
+0.308	0.562	0.387	đối thế giới, nên có thế thành thi nhân hay nhà văn biếm trích thể
+0.305	0.540	0.387	tục; các nghề như chuyên viên tư pháp, bác sĩ, y tố, v.v... cũng có thể
+0.305	0.520	0.387	là hướng đi của cuộc đời người này, họ còn có thể thình nhân sĩ
+0.308	0.497	0.385	trong giới tôn giáo, vì người có mệnh cách nảy phần nhiều đều có
+0.305	0.475	0.108	lòng từ bi lân mẫn.
+0.346	0.433	0.282	2.7.4. Xem sự nghiệp của chồng tử cung thiên di
+0.346	0.397	0.346	Trong Từ Vi Đầu Số của Tứ Hóa phái, lúc luận đoán đại vận
+0.308	0.375	0.385	thứ hai hay thứ ba (hoặc lúc luận đoán lưu niên), do cung thiên đi là
+0.305	0.355	0.387	cung vị tài bạch của cung phu thê, cho nên quan sát cung thiến di
+0.308	0.332	0.385	của đại vận (hoặc lưu niên) không những có thế hiểu rõ tình hình hai
+0.305	0.310	0.387	người xử sự với nhau, mà còn có thể xem xét về tình hình nghề
+0.305	0.290	0.387	nghiệp của "người Sy . Dưới đây chúng tôi sẽ phân tích một số tố
+0.305	0.266	0.154	hợp để bạn đọc tham khảo.
+0.346	0.222	0.154	Cung thiên di có Và Khúc
+0.346	0.204	0.346	Vũ Khúc là "tài tinh" (sao tiên tải), còn là sao tượng trung về
+0.305	0.180	0.387	quản sự, thông thường "người ấy" là người trong giới tài chính, tiên
+0.308	0.160	0.385	tệ, thương nghiệp hoặc quân nhân. Trong đó nếu Vũ Khúc Hóa Lộc.
+0.305	0.113	0.023	262
+0.492	0.120	0.200	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÓA PHÁI

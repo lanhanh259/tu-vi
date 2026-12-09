@@ -1,0 +1,24 @@
+0.260	0.920	0.238	5.5.8. Cung no bfc phi h6a
+0.260	0.875	0.257	（1） Cung no boc phi Hoa Loc
+0.264	0.853	0.372	Cung no bic phi Hoa Locnhip cung menh：
+0.260	0.835	0.517	Ban be doi xir rit tot voi menh tao, than phuc tai nang cia
+0.201	0.810	0.268	menh tao. quan tam menh tao.
+0.257	0.792	0.554	Rit co duyin vi ngurti khsc gisi, rit duoc ban be khsc gioi •
+0.197	0.765	0.364	nguing mo, dao hoa se chi dong din cira.
+0.253	0.743	0.528	Neu dong thoi cung no bic Iai phi Hba Ki xung cung tam
+0.201	0.722	0.580	hop. la y tuong: vi ban be mi hao t6n tien. NEu Hoa Ki nhip cung tir
+0.201	0.698	0.576	nG la y tugng: ban be giao te thi tac voi menh tao hoic ban be muGn
+0.201	0.678	0.301	menh tgo gitip ho xoay si tien bac.
+0.268	0.632	0.398	Cung n6 boc phi H6a Loc nhip cung huynh de
+0.264	0.608	0.509	Gia trach humg vusng nhieu anth chi em, co the gip di lar
+0.201	0.585	0.257	nhau, sding voi nhau hoa muc.
+0.257	0.563	0.520	Sinh kf gia dinh sung tic, ban be co the gitp menh tao kitim
+0.197	0.540	0.056	tien.
+0.257	0.518	0.520	NEu dong thol cung no boc phi Hoa Ki nhap cung menh，
+0.201	0.497	0.576	cing ban be thd tac d ben ngoai phin Jon dtu do menh tgo mo，
+0.197	0.473	0.364	nhung c6 ban be tot mnoi menh tgo trude.
+0.260	0.428	0.398	Cung no boc phi H6a Locnhap cung phu the：
+0.193	0.317	0.591	no boc phi H6a Ki nhap cung menh, la g tuong: ban be giip menh
+0.193	0.295	0.387	tao phat tritn va muon menh tao st bao dap.
+0.197	0.245	0.037	404
+0.483	0.248	0.301	TRUNG CHAU TI VI BAU SO-TI HOA PHAE

@@ -1,0 +1,25 @@
+0.308	0.919	0.385	tur. tinh todn so do. Thai Duong phat tin nhift tinh ra bin ngoai
+0.310	0.899	0.385	Nhung bin trong lai de bi tinh trang qui nghitm den mic kh6 chiu.
+0.308	0.877	0.387	tuy thinh ngubi nha cia Thai Duong se durys Thii Duong bio ve.
+0.305	0.854	0.369	nhung quh gin gii thi lai de bi uy nghitm cia ho Lam tfn thuong.
+0.346	0.832	0.349	NG menh Thai Daong ia nguii gibi giang, vira c6 If tinh vira
+0.308	0.810	0.387	co cim tinh, co siic quyin ri hap din su chii j cia ngubi khbc gioi，
+0.308	0.788	0.387	the gioi tinh cam phong phd, nhung thuing thuong phai trai qua
+0.308	0.768	0.387	trkc trb mi nein duoe vi ngoe cia tinh yeu: ho thuing Ii nguii phu
+0.305	0.744	0.390	nir manh me truoc m.jt ngubi khkc, lh dai nG nhin trong cing vifc.
+0.305	0.722	0.390	nhnung trong tinh camn. va gie dinh ho Ipi lh ngurbi ginh vic trich
+0.305	0.702	0.241	nhitm, kh6 sb cho ramn'.cing khing xong.
+0.349	0.658	0.231	Thai Duong dbc toa d cung Ti holc Hot
+0.346	0.635	0.346	Thai Duong o cung TL tam phuong se durpc Thai Am dhc vi/
+0.308	0.593	0.049	dEu dep
+0.377	0.497	0.023	TN
+0.315	0.438	0.031	METH
+0.485	0.311	0.031	H.29
+0.346	0.273	0.346	Di c6 Thii Duong tim tinh coi mo, sing khodi va Thai Am
+0.308	0.249	0.385	gibi biet gnguol, quan trong hon do la di hou gili thien tinh "u am"
+0.308	0.227	0.385	cia Cur Min va thien tinh "c6 die hinh khie" cis Thien Luong, lim
+0.308	0.207	0.385	ting unu diem ma giam khuyet difm aia cic sao. Neu Jic niy la Thai
+0.308	0.185	0.385	Durong, cur Hoi, tuy la thoi khic Thfi Duong hoin toin mat sing，
+0.308	0.163	0.385	nhurng cing sdp gin Hic tio mo sing, di kh6 nhoc, vat va bon ba，
+0.495	0.120	0.197	TRLNG CHAE TE NT DAUSO-TE HOA PHLAI
+0.308	0.111	0.021	492

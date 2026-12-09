@@ -1,0 +1,37 @@
+0.279	0.913	0.509	Cung tai bach co Hba Ki, rat nhieu phai Tir Vi Dau S6 deu
+0.216	0.890	0.569	xem day la tinh huong dang sq nen tranh xa; co phai noi thang rang，
+0.216	0.868	0.569	menh tao la nguoi khong biet kifm tfen， "phd tai"， de bi ton that，
+0.216	0.847	0.569	tham chi, dai van gip no thi st dau tur that bai. Nhumg trong thurc te，
+0.219	0.825	0.569	Hoa Ki o cung tai bach co diing Ia dang so nhur vay khong?C6 rat
+0.216	0.802	0.572	nhieu vi du thuc te da chimg minh, Hoa Ki o cung tai bach khong
+0.216	0.780	0.572	ghe gom nhu vay. ho khong nhimg rit biet kiem tien, rit thich kiem
+0.216	0.757	0.572	tien, thim chi co nguoi con giau co, d ngoi nha sang trgng trong khu
+0.219	0.735	0.569	dat cla nhimg ti phi. Vi viy Hon Ki b cung thi bach khong phai la
+0.216	0.715	0.405	ngubi khong biet kitm tfen, ma co y tuong khac.
+0.275	0.693	0.513	Noi chung, H6a Ki d cung tai bach la cha vit di co tftn, menh
+0.216	0.670	0.572	tao cing than ngheo, doi voi ban than thi teu xai rit rong ral, doi voi
+0.216	0.648	0.572	nguoi ngoai thi ha tien: trong diu lic nio cang nghi chch kifim tien，
+0.216	0.627	0.572	sudt ngiy tinh todn xem Jim cach nao dE lfy tiin trong tii cia thien
+0.216	0.603	0.572	ha bo vio til cta minh. Menh tqo se rit lo Ldng nefu phai chi tien
+0.216	0.582	0.572	trude trong chc quan he glao s&， kinh doanh; ho thue sy khd chiu neu
+0.219	0.560	0.223	khong chch nio thu tfin ve，
+0.275	0.538	0.513	Dubi dhy xin tom tdt chc g tuong co ban cda truong hop H6a
+0.216	0.515	0.323	Ki ［nam sinh］ o cung tai bach nhur sau：
+0.271	0.493	0.517	（1） Cung, tai bach Ih cim ngo tfen bac ra vho, truing hop Hoa
+0.216	0.470	0.572	Ki o cung tai bach, lh chi ve titen bac ra vho nol gibing nhur chi h6 siu
+0.216	0.448	0.569	khong day, khong bao gto Iip dhy dupc. Xem xet o goc do duong su，
+0.216	0.427	0.572	Ih chi ve menh tao chi mu6n tfen vio cho khong ra; d0i voi tai phi
+0.216	0.403	0.283	ho co duc vong theo dubi cuccao.
+0.275	0.382	0.513	（2） Cung tal bach Ia chi ve ning Iuc, thi dogn vi phuong
+0.216	0.360	0.572	thire kifim tien: truong hop Hoa Ki 6 cung tai bach, la chi ve menh
+0.216	0.338	0.572	tao kifimn durge tftn, hay co dugc tai phi trong hoin canh thi phi. vi
+0.216	0.317	0.572	vay, durong sur co ning Iuc kitim tien kha cao, c6 ban lanh nhin ra co
+0.216	0.293	0.361	hoi kiem tien ma nguoi khdc kh6ng nhin ra.
+0.275	0.272	0.513	（3） Titip theo tren, vi tinh chat aia cong vife c len quan din
+0.216	0.250	0.572	prhip lust, thong thuimng minh tao thich hop Lam Juat sur hay nhimg nghie
+0.212	0.228	0.576	nghitp lien quan dihn phap lust cing co kha nhieu co hfi kitim tien
+0.216	0.207	0.572	khong theo le thuing hojc dau co c6 Iori. Vi thuong hay luin ban chuyen
+0.216	0.185	0.509	ngudi khic thi phi, ding sai, nen cing thich hop lam nha minh ii
+0.275	0.163	0.513	（4） Vi H6a Ki dong o cira ngo ra vao cia tTen bac, do d6 minh
+0.216	0.118	0.152	KHAM THIEN BI NGHI
+0.747	0.110	0.033	229

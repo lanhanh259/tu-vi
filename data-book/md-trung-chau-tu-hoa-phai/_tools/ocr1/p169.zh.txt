@@ -1,0 +1,38 @@
+0.216	0.920	0.569	con cung dien trach la dai bieu cho bat dong san, dwrong nhien se
+0.216	0.897	0.572	khien menh tao rat muon co bat dong sin, tir do se co y muon mua
+0.212	0.877	0.576	nha rat manh, khitn menh tao tat bat liam vifc, miet mai gianh dum
+0.212	0.853	0.576	tien de mua bat dong sin, tuon luon co tam li muon co nhieu. Cung
+0.216	0.833	0.572	ditn trach c6 Hda Quyin thuong thuong cing chi ve co nhieu bat
+0.216	0.810	0.082	dong san.
+0.271	0.790	0.513	（2） Tiep theo tren, vi Hoa Ouyen co xu the thay doi mau le, do
+0.216	0.767	0.572	do menh tao rat de thay doi bat dong san; hon nire, nihu da thugt d
+0.216	0.745	0.572	tnubc, menh tao si khong ngimg co y muSn mua bit dong stn, ho
+0.216	0.722	0.572	thuing ding bit dong sain lam cong au quan li tien bac va cing la
+0.216	0.700	0.197	phuong thirc kitm tien.
+0.268	0.678	0.520	（3） Nhung cung dien trach Ia cung vi bifiu hifn cia cho sau
+0.216	0.657	0.572	tham trong tim hion （oung tht ach）， truing hop cung ditn trach xust
+0.216	0.635	0.576	hien Hoa Quyitn, la tr noi sau thdm trong tam hion se bGe 16 voi the
+0.216	0.612	0.572	qud manh, Iic gip tinh hudng boe phat aot ngot （luic dai vin khoi
+0.216	0.590	0.572	dong cung tat Achi）， menh tao se 10 r6 tinh hap tp, de bi kich dong
+0.212	0.568	0.576	voi vang di co thai do bic bich ngubi khde, lic binh thuing phian
+0.216	0.545	0.498	nhieu ho se rait thich liam chi dgo, thich ep bubc ngudi khdc.
+0.271	0.522	0.517	（4） Cung dfen trach Ia cung vi bifu hifn cta cung tat ich, do
+0.216	0.500	0.572	ao c the turong trung cho y lieu; truong hop Hoa Quyen d cung dien
+0.216	0.477	0.572	trach, thuong thuing Itc menh too doi mit voi benh tat, se rait tich
+0.216	0.455	0.572	cuc chda tri caing thuimg hay dsi bde si, thily thude, hole thir nhitu
+0.212	0.433	0.576	Iieu phap khdc nhau; nhumg phin tich ti mi thi thay thai do cia
+0.212	0.412	0.576	menh tqo khong Lac quar, ma lai dE bi kich dong, voi ving khi doi
+0.216	0.390	0.171	dien voi moi vin dfe.
+0.268	0.367	0.520	（5） Truring hop Hoa Quyen & cung dien trach, tnurde tien co
+0.216	0.345	0.572	the nghi din ia, trong long minh tqo hay lo ling khong yen, kh6 tam
+0.212	0.322	0.576	binh khi hoa. Vi cung dien trach con Ia cung vi chi ve benh tat, nen
+0.212	0.302	0.576	mfni tzo de mic nhftu benh ching khic nhau, thuing thuing sirc
+0.216	0.280	0.546	khoe bitn doi rat nhanh, l6ic phat benh de gap tinh hudng kich liet.，
+0.271	0.258	0.513	（6） Cung ditn trach con co thE chi vie quan he ctia ch gia dinh，
+0.216	0.235	0.572	tncing hop cung dien trach co Hoa Quytn, minh tao la ngudi nim
+0.212	0.212	0.576	quyin trong nha, doi voi chuyin Iom nho trong nha dieu la ngudi
+0.216	0.190	0.572	quyit dinh, co sirc anh huong tuyit doi. Nhumg vi luc tac ding cia
+0.212	0.168	0.576	Hoa Quyin Ia din thing di thing, va nghiem tic, vi vay tuy menh
+0.212	0.147	0.576	tao va ngudi nha cur xir vGi nhau t6t dep （vi Hoa Quyin chi ve qua
+0.212	0.098	0.033	170
+0.491	0.102	0.294	JRUNG CHAU TUYDAUSO-TU HOA PHAI

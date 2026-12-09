@@ -1,0 +1,34 @@
+0.300	0.918	0.364	6.2. PHƯƠNG PHÁP LUẬN ĐOÁN VẬN HỌC TẬP THI CỬ
+0.341	0.874	0.133	6.2.1. Xem vận học tặp
+0.341	0.832	0.344	Theo Khâm thiên môn, trọng điểm của việc xem vận học
+0.300	0.810	0.385	hành là ở cung phụ mẫu và cung huynh đị. Tùy theo vận đi thuận
+0.297	0.788	0.387	hay vận đi nghịch, hai cung vị này là đại vận thứ 2 của đời người,
+0.300	0.766	0.387	thuộc vào hạn học hành. Còn liên quan đến việc học hành tốt xấu thế
+0.297	0.744	0.387	nào thì phải xem phi cung hóa tượng của cung quan lộc phối hợp với
+0.297	0.722	0.387	ý tượng trùng điệp của các cung liên quan mà luận đoán. Cung quan
+0.300	0.702	0.385	lộc chủ về thăng cấp học, thành tích học tập, thì cứ có đậu hay
+0.297	0.677	0.041	không,
+0.338	0.657	0.346	Thí lên cấp học: lấy phí cung hóa tượng của cung quan lộc
+0.300	0.636	0.385	(lưu nguyệt hay lưu niên) phối hợp tam bản "thiên địa nhân" mà
+0.300	0.614	0.059	luận đoán.
+0.338	0.591	0.346	Thi tốt nghiệp, thi kiếm định kì năng, thi tuyến: lấy cung tài
+0.297	0.569	0.387	bạch làm dụng thần, lấy phi cung hóa tượng của nó mà luận đoán (vì
+0.297	0.547	0.292	cung tài bạch là cung vị quan lộc của cung quan lộc).
+0.338	0.525	0.356	Lấy hai sao Vận Xương. Văn Khúc làm "dụng tinh" về học /|
+0.300	0.507	0.385	hánh, xem tỉnh trạng hai sao nảy Hóa Khoa, Hóa Kị nhập cung nào
+0.300	0.488	0.395	mả luận đoán xem có hiếu học hay không. Nếu Văn Xương Hóa KLV
+0.300	0.461	0.385	có thế đoán là không hiều học, bit kế bản thăn mệnh tạo có thông
+0.297	0.441	0.387	minh hay không. Nếu hai sao Văn Xương, Vin Khúc đỗng cung tọa
+0.297	0.419	0.387	thủ cung phúc đức, có thế đoán là thích đọc tiêu thuyết ngôn tình
+0.297	0.397	0.318	hay tạp chí vớ vẫn, mà không thích đọc sách chính khóa.
+0.338	0.375	0.346	Nếu Thiên Đồng lọa cung quan lộc, là ý tượng; người này
+0.297	0.355	0.387	ham chơi hơn là học hành, không cố công học tập. Thiên Đông là sao
+0.300	0.333	0.382	lười biếng, ưa hưởng thụ. Còn Thiên Phú là "thọ tinh" (sao thọ) cũng
+0.300	0.313	0.382	thích đọc những sách báo bên ngoài, mà không chuyên tăm với sách
+0.297	0.291	0.085	và chính khóa.
+0.338	0.264	0.346	Phi cung hóa tượng của cung quan lộc chủ vé thành tích học
+0.297	0.246	0.144	hành tốt hay xấu thế nào:
+0.338	0.224	0.346	1. Lộc chủ về thành tích tốt, nhưng không nhất định là đứng
+0.297	0.204	0.031	đầu.
+0.336	0.182	0.346	2. Quyên chủ về hiếu học, nhưng không nhất định là đứng
+0.482	0.133	0.200	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÒA PHÁI

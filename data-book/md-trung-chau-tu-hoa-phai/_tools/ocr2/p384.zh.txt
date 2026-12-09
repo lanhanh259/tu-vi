@@ -1,0 +1,32 @@
+0.346	0.919	0.349	Tie Vi cing khing ua d hai cung Thin hosc Tuat, la thien la
+0.305	0.899	0.392	dia vang: neiu khong c6 cht tinh phi tro thi co dic, bat min, cam khai
+0.305	0.877	0.392	than tho, dai chi kh6 thinh Lic niy cin phal co cait tinh phi tro, va
+0.305	0.855	0.392	co met sit tinh ding cung, dE giip dE tinh co xung Iuc thoat khoi
+0.305	0.833	0.392	thien la dia ving, nhung it co khi thusin hju, ani lai rhieu khi gian
+0.305	0.813	0.390	xio. Cho nen Ti Vi va Kinh Duong ding cung o6 Ioi ve kinh doanh
+0.305	0.793	0.059	buon bin
+0.346	0.769	0.351	Tir Vi tuy khing sg sit tinh, nhung nfiu khong co cat tinh phu
+0.305	0.749	0.390	tro. ma lai c6 Kinh Duong, Di La, Hbs Tini, Linh Tinh xung hou.
+0.305	0.727	0.390	khong bi kifm che, thi gol la -s6 hitp dip chir, day lh trung thin va
+0.308	0.705	0.390	ke hien tai dfu xa Jinh, tifu nhin ndm quyfn, sol lh -vua vo dgo".
+0.305	0.685	0.195	gian th xdo tra, gih nhin gih nghia
+0.349	0.662	0.346	DE tinh Ti Vi, thdng thuing diu thudc ve ting Iofp Jinh dao，
+0.305	0.641	0.390	cdch cuc lom thi Jam chi mdt phuong, cich cyc rhb thi cing tim cha
+0.308	0.620	0.387	mot dom vi nhd; cao quy wn nghiem, trong sf dlfn, rat ua duos
+0.305	0.601	0.390	ngwoi khdc khen ngoi，. mi khdng ua bi phe binh, c6 long tu ton, khi
+0.305	0.577	0.390	tthe to lim, uy nghitm, de khikin ngubi khie kinh trgng, co long trke
+0.308	0.554	0.387	in. bao dung, Ih nguol din hfu, on hoa nlhung tinh tinh quft cuing.
+0.308	0.532	0.387	rait chi trong vifc ngubi khkc dong tinh vol chch nhin cia bin thin，
+0.308	0.510	0.387	cing rit dE y vife dupe ngubi khke tin trong khong ua bi ngubi ta
+0.305	0.485	0.187	khding che, chi huy hay wbc thic.
+0.349	0.466	0.346	Tu Vi la sao phic tho, nin phin nhifu khing phst hic tuoi
+0.305	0.443	0.387	tre, phai sau trung nitn moi humg thinh, khd d trim 6n mh wy）
+0.308	0.423	0.387	nghiem, gih din trung hju nhung dinh kitn bat nhat: chi cao khil
+0.308	0.399	0.387	ngao, tinh tinh quat cuing, li ndl co trong iuong, xem trong lofi hia，
+0.308	0.379	0.385	una ra linh, ch tinh cuong nhu khing quin binh, khong co chi kith，
+0.308	0.355	0.179	de bi ngoai gii gay anh huing
+0.346	0.335	0.349	Tir Vi tam dia thitn luong, c6 long che cho ngubi khbc cia bsc
+0.308	0.311	0.387	de vuong, nhung khing ciu bso dip, vE tinh thin, vi khing dups
+0.308	0.291	0.387	ngwoi khac hitu, nen co cim gise c dbc day Bhviovitriaonen co
+0.308	0.268	0.385	cim giac co doc, vi cam thiy nguos khac khong hieu minh; hinh sul
+0.308	0.246	0.274	thu Cing. hay thay dai, da nghi, chd quan, ty dai

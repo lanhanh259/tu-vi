@@ -1,0 +1,35 @@
+0.211	0.939	0.140	- Dich nghia：
+0.216	0.917	0.643	Thien Co, Thien Luong cing o Thin Tuat, at se cd nghe cao
+0.138	0.895	0.261	tily than. （Xem hinh 162）
+0.209	0.874	0.117	-Chigiai：
+0.214	0.850	0.647	Muon sao an cung thi khong ding, con phai gap cat tinh va
+0.135	0.829	0.091	sat tinh.
+0.207	0.787	0.156	-Nguyen van：
+0.211	0.766	0.351	机巨西上化吉曜，纵遇财宫也不荣.
+0.209	0.742	0.612	Co Cur Dau thiong hon cait dieu,tiing ngo tai cung da bat vinh.
+0.207	0.721	0.142	- Dich nghia：
+0.209	0.697	0.651	Thien Co, Cu Mon d cung Dau hoa sao cat, di gip cung tai
+0.131	0.677	0.183	cing khong vinh.
+0.205	0.654	0.118	- Chigiai：
+0.207	0.631	0.653	Thai Duong & cung Siru hay Mui la co hao quang, nhumg
+0.131	0.608	0.729	Thai Duong & cung Siru uru hon & cung Mui vi mat trdi da hoi nga ve
+0.129	0.587	0.731	tay. "Thien Co, Cur Mon" d cung Mao vi hoi hop voi Thai Duong cia
+0.131	0.564	0.731	cung Siru （murgn sao an cung）， cho nen t6t hon "Thien Co, Cu Mon”
+0.131	0.540	0.129	d cung Dau.
+0.201	0.495	0.158	- Nguyen van：
+0.205	0.475	0.357	机粱同在辰戌宫，加吉曜富贵慈祥，
+0.205	0.451	0.649	Co Luong dong tai Thin Tuat cung. gia cat dieu phi quj tir tuomg.
+0.201	0.428	0.142	- Dich nghia：
+0.205	0.407	0.655	Thien Co va Thien Luong cing & hai cung Thin hoic Tuat，
+0.129	0.382	0.419	them sao cat, chi ve phi quy cat turong.
+0.203	0.360	0.115	-Chu giai：
+0.205	0.340	0.655	Gap cac sao sat, ki thi thien vE lam ting nhan, dao si, nhumg
+0.129	0.316	0.150	cing t6t lanh.
+0.199	0.271	0.144	Thai Duong
+0.201	0.248	0.160	- Nguyen van：
+0.209	0.226	0.281	日照雷门，画生人富責声扬.
+0.205	0.205	0.577	Nhat chieiu loi mon, hogch sinh rhan phi quyj thanh duong.
+0.199	0.181	0.148	-Dich nghia：
+0.203	0.159	0.649	Nhit chieu l6i mor,ngudi day sinh khi, phi quy va c danh tieng.
+0.125	0.107	0.043	512
+0.470	0.113	0.390	TRUNG CHAU TU VI BAU SO -TAM HOP PHAI

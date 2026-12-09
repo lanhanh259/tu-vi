@@ -1,0 +1,59 @@
+0.140	0.929	0.706	dai van can Quy nen Tham Lang Hoa Ki: doi nhau vo Leem Imm
+0.141	0.906	0.706	Cng doinhau xa xa voi cac tap dien, HiSing Loan, Thin H, Ltibe
+0.142	0.883	0.706	cung Dan hoi hop voi cac sao phu ta o hai cung Than va Ngo.bh
+0.142	0.861	0.708	Phu, Hinu Bat, Van Xurong Van Khdic, co the noi la dao hoa te w
+0.141	0.831	0.171	cung phic duc.
+0.144	0.790	0.084	GIAOHGU
+0.301	0.795	0.111	TI THIEN DI
+0.476	0.799	0.039	NGO
+0.521	0.799	0.080	TATACH
+0.671	0.799	0.031	MUI
+0.710	0.796	0.072	TAI BACH
+0.144	0.777	0.121	Thien Laomghdm
+0.333	0.782	0.105	Thit Sht wong
+0.710	0.783	0.099	Lia Tiieh s
+0.333	0.770	0.066	Van Khuc
+0.710	0.770	0.068	Yha Xuog
+0.333	0.757	0.060	Hin Bar
+0.713	0.759	0.045	Ta Phg
+0.333	0.744	0.060	Lo Tan
+0.713	0.746	0.064	Hbag Loan
+0.144	0.694	0.090	SVNCHIEP
+0.281	0.699	0.043	THIN
+0.715	0.700	0.047	TEN
+0.146	0.682	0.074	Ti Vi binh
+0.144	0.670	0.138	Tbitn Tintng wong
+0.152	0.599	0.095	DIENTRACH
+0.275	0.602	0.051	MAO
+0.446	0.608	0.160	Liu nien Gihp Ti
+0.714	0.602	0.068	PHU THE
+0.815	0.600	0.035	TA！
+0.719	0.590	0.088	Pli Crlnwem
+0.152	0.503	0.074	HUCDUC
+0.283	0.504	0.134	DAN PHV MAU
+0.483	0.504	0.107	SUMENH
+0.684	0.503	0.111	m HTonHBE
+0.821	0.503	0.029	8
+0.154	0.491	0.101	bam Lang binh
+0.335	0.490	0.121	Tbli Dreaghdm
+0.522	0.491	0.119	Va Khic wog
+0.714	0.490	0.099	ThitsNlegs
+0.335	0.478	0.103	Tui Xm mide
+0.521	0.477	0.097	Iita Khoa］
+0.521	0.464	0.120	Takta Phi mbu
+0.521	0.452	0.078	Linh Tich
+0.530	0.438	0.055	Ham Tri
+0.530	0.427	0.131	DaiHao Vin Lo
+0.482	0.397	0.083	H.262
+0.213	0.349	0.637	Trong tinh hinh nay, Vurong Dinh Chi da luan doin, co ma
+0.140	0.327	0.710	sinh nay tuy thanh tich hoc hanh khong te, nhumg dang tit la nin
+0.142	0.304	0.706	do da roi vao chuyen yeu duong, vi viay anh hursng den thinhst
+0.142	0.280	0.705	thi cu. Nir sinh no von cing vi thi cit that bai, nen moi tim de
+0.142	0.257	0.191	Vuong DinhChi.
+0.219	0.232	0.627	Tir vi du nay co the biet, chi vi "cung menh cia lunu nt'
+0.139	0.210	0.707	xuat hien cac tap dieu Ham Tri, Dai Hao, khien cho tinh chat cua t
+0.139	0.187	0.707	he "Loc van cing menh " phat sinh bien hoa. Day la mot vi dy ei ei
+0.139	0.162	0.463	nguyen tac"cac sao anh hurong Lan nhau"
+0.213	0.118	0.510	• "Sao doi" xuat hien thi sic manh tang them
+0.217	0.095	0.630	Khi lusn doan Dau S6, co mot nguyen tac quan trgng as
+0.137	0.065	0.246	KHAM THIEN GIAM BICAP

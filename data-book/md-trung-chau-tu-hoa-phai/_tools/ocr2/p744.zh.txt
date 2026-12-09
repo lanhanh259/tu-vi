@@ -1,0 +1,36 @@
+0.308	0.919	0.387	te: tihoi ki thanh nien, oo the co rat nhieu co hji yeu duong, nhung
+0.308	0.899	0.387	phiin nhieu deu Ih tinh yeu khing chin chin. Minh tao phan nhieu la
+0.308	0.875	0.387	nguii da nghi Lai ua tinh todn, ling bu tin rat manh, ning tim Ii
+0.308	0.854	0.385	phong ve, lic thit su muSin noil chuyin yfu duong thi lai chon totl
+0.308	0.832	0.385	chon luil Trudc khi ket hon, minh tgo giao du nhifu doi tuong
+0.308	0.810	0.387	nhumng co the deu bi ho bei mbe khuyet difm, sg gud mud bo chay: do
+0.308	0.790	0.387	do, bi mst ding sau chuytn tinh yeu cia ho thuing la it hom so voi
+0.308	0.766	0.387	nhirg gi md ngubi ngoli d5n dai. Ho thuing bi cho lh nhan vit khd
+0.305	0.746	0.387	giao du, nhung mot khi di boade vbo l duing voi ngubi ho yfu，
+0.305	0.724	0.387	trong cudc sbing hon nhin, ho ching kh6 khin chdt nho; mien lh hol
+0.305	0.700	0.387	nhin ban la nguii ben dol cia minh, ho se vi ban ma lam trau lam
+0.305	0.680	0.390	ngva! Dilc bift la phu nir c6 Cur Min thi menh, Ly dugc co ta lam vo
+0.305	0.657	0.118	thi se rait hanh phic
+0.349	0.614	0.259	Thien Ding thi mnfnh d cung Mio holc Dje
+0.349	0.591	0.344	Thuien DSng co ch tinh Con hoa gibl buet j ngubi, da tinh con
+0.308	0.569	0.385	lang man: nhat La nur menih, ho rat mong co mdt nguos yeu hieu
+0.308	0.549	0.385	minh, oo the bauo ve va chlm soe minh. VE tinh cim ho trudng thinh
+0.305	0.527	0.387	kha somn, duins rhur troi sinh ho lh dE di tim mft tinh yeu Ling man：
+0.305	0.505	0.387	chi cin ben cho ho mot chit quan hoii yiu thurong, ho rat de co cim
+0.305	0.483	0.387	tinh vori ban, thuing thuing tpo cho ngubi ta in tugng ho la nguotl
+0.308	0.463	0.385	co duc tinh bira bai. Nhumg thue ra, ho sding ki cam tinh va tam
+0.308	0.441	0.385	trang hoa, tieu chuiin ve ngubi ban dbi lhi cao: dE tim thiy mot tinh
+0.305	0.418	0.387	yeu dich thuc, trudc khi ket hin da s6 deu timg trbi nhifu trdc tnd
+0.305	0.396	0.387	trong tinh cam, thubng thaing cing khdng ckch nio kat hop thinh
+0.305	0.372	0.387	vo ching trong moi tinh diu, Nurg mdt khi ho quyet tam sing
+0.308	0.354	0.385	chung sust doi voi ngubi nio d6, ho se thinh vo hien me t6t, khong
+0.305	0.332	0.249	bao gio roi bo ma con bdo ve ngubi ban donl
+0.349	0.288	0.236	"Thien Co, Thai Am" toa thi cung minh
+0.349	0.268	0.344	Phu niz cung minh o6 -Thitn Co, Thii Am". phin nhieu troi
+0.305	0.244	0.385	sinh co ding ve diu ding ding yeu, din ing cing o difn mgo ti
+0.305	0.224	0.387	tuin. phong thai xust ching, rat biet lamn vui ling nguoi khac, rit co
+0.305	0.200	0.385	duyen voi nguoi khic gibi, xi giso khs hoat bat. ho lam cho ngubi ta
+0.308	0.178	0.385	co cimn giic rit thin thdel, con rat co stirc thu hit. VE ca tinh, ho cing
+0.305	0.157	0.385	khithn che ngubi yeu nghi rang ho lubn chieu theo y minh, quan tam
+0.305	0.111	0.023	744
+0.492	0.116	0.197	TRUNG CHRAD TO VI DAU SO -TE HOA PHAI

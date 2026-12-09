@@ -1,0 +1,36 @@
+0.349	0.916	0.349	Lai huin ve hitn tuvng xay Ta hic Hioa Loc Inamn sinhj va tw
+0.308	0.897	0.390	Hoa Ki doi img nhau. Trubng hop Hbs Li （nim sinh］ nhip vio soo
+0.308	0.875	0.387	o cung phu the, la bieu thi menh tao khat vong co dugc mit tinh yeu
+0.308	0.854	0.387	diy ming bo, co khuynh hudng kit hin som, doi xir rait tot voi doil
+0.308	0.832	0.387	tuong hon nhin, va cing mong dupc dap lai nthur vay. Nhung Hoa
+0.308	0.811	0.387	Loc con co tinh chat "nhifu". nikc lh de nay sinh tinh cim don
+0.308	0.791	0.387	phuong voi nhieu ngubi khic nhau, diy cing ih cho "nguyen luc"
+0.308	0.769	0.390	cio ho se the hitn. Lly gbe d6 so stnh dE giti thich, doi tugng cia
+0.308	0.749	0.387	menh tpo lh ngubi tinh cm ning dim （hom mfnh tao）， tire da tinh
+0.308	0.726	0.387	hon meinh too, vi vay co the tinh cim se thay doi. Trong tinh trang.
+0.308	0.705	0.387	nay, neiu can cung phu the khitin sao H6a LAc （nim sinh］ Lal tu H6a
+0.308	0.684	0.387	Ki. la difm bio doi tuong tinh cim khong dinh gid cao mdi tinh nay.
+0.308	0.662	0.390	nie sau khi quan he di thin mjt, vugt qud giet han ban be, rat co the
+0.305	0.640	0.390	biEn tinh se xay ra bitih c6, hai nguoi se tro mlt nhau, cho nen quan
+0.308	0.618	0.177	he hon nhdn khdng thly xdy ra.
+0.346	0.596	0.349	Nhung neu Hoa Lic （nim sinh） nhap cung phu the, ma can
+0.308	0.576	0.387	cung phu the khitn cung mfnh c6 sao H6a Ki nhur vay quan he hon
+0.308	0.554	0.387	nhin nhat dinh se thinh lip, nhumg sau khi thinh thin, dsi tuong
+0.313	0.530	0.377	ion nhin se khong ngim tro gip vE thuc chat hay vE tinh thin, dil
+0.313	0.512	0.377	hu vay. nhumg vin khong Ii hbn. Truing hop 16 hop sao cia cung
+0.305	0.485	0.390	Phic dir co HHoo Ki hay HHoa Quyin, hofe co Ta Phu hay Hinu Bit.
+0.305	0.468	0.213	moi co di difu kin dE li hon, thi hbn.
+0.346	0.423	0.213	2.3.6. Chin difn mye cia ngwif ytu
+0.346	0.377	0.349	Nguoi Sy cia ban guan tim va rit diu ding voi ban? Hay ho
+0.305	0.359	0.390	Ia nguoi nghiem tue va chijm chap? La mge dai tnegng phu diu doi
+0.305	0.335	0.392	trbi chin dap dat hay la mit ngubi din ing yfu dubi tim thuing？
+0.305	0.313	0.390	Thuc ra, tin day long cia mjt dai tnugng phu luon iuon co mjt
+0.305	0.291	0.390	ngubi din ong yitu dubi tim thuing iin niip trong do, va difu nay
+0.305	0.266	0.346	cing co anh huong quan trong doi wot Hinah yeu Gia hai nguoi
+0.344	0.247	0.351	S6 luong sao la hiru han va bay bo co dinh trong 12 cung, vi
+0.305	0.226	0.387	vay liic lujn giai phai chi y him nghia cia to hop sao d cung do, do
+0.305	0.205	0.390	moi mot sao se xust hifn duy nhat trong mit cung （ngogi trir sao Phi
+0.305	0.182	0.390	Liem）， cho nen cin phai thin trong hifu ro dinh nghia cia cic sao 6
+0.305	0.160	0.387	cac cung khac nhau. Lay cung phu the doi voi cung menh Lam vi du，
+0.305	0.116	0.077	THIEN CO LUAN
+0.667	0.109	0.023	163

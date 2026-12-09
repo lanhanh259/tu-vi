@@ -1,0 +1,37 @@
+0.208	0.920	0.584	Hoa Ki ［nam sinh］ 6 vi tri khong thich dang, tinh dinh huing cua
+0.208	0.898	0.587	Hoa Quyin se theo di ma pham sai lam, no Iuc hoc tap ma khong
+0.208	0.875	0.587	vin dung duoc, hoic lam ma khong dugc huing cng, ngubi nay
+0.208	0.853	0.587	tuy bung day thi thu nhung kho thi trien tai nang, se cam khai than
+0.208	0.830	0.353	tho, mubi nim den sach ma chang ai biet.
+0.268	0.808	0.528	（9） Tiep theo tren, neu Hba Quyen va Hoa Ki dong cung, Ia
+0.208	0.787	0.587	hinh thinh tinh trang "thiy hoa giao chitn" gitra H6a Quyin va H6a
+0.208	0.765	0.587	Ki: khitn sur n6 luc mau thuan voi ki vong, con de xhy ra tinh trang
+0.208	0.742	0.587	mat phuong huig. con duing hoe vin se de thay tinh trang lic
+0.208	0.718	0.454	nong lic lanh, tim tinh cing se bi anh hubng rat Iom.
+0.264	0.697	0.532	（10） Cung quan lfc la cung vi khi s6 cia cung menh, truimg
+0.208	0.675	0.587	hop co sao Hoa Quyin toa thi la chi ve sirc sting va y chi phin dau
+0.208	0.653	0.584	cia menh tao rit vuong thinh, kho bi hoin canh dinh bai. Lic doil
+0.212	0.632	0.576	mst voi nghich canh nghiem trong, phin nhfeu ho co the dua vioy
+0.212	0.610	0.498	chi phan dfu ngoan cuomg di hoa hung hifm thanh yen 6n，
+0.268	0.587	0.524	（11） Cung quan Ioc Ia cung vi bifu hifn cia cung thi bach，
+0.208	0.565	0.584	truong hop co Hoa Quyen, Ia chi ve vach ra ke hoach roi moi hinh
+0.223	0.542	0.558	ong: khong Iing phi tiin bac. phin nhieu ldc ding tien deu co cal
+0.223	0.522	0.558	hdc tnh tosn, chd khsc nhau voi truing, hop cung, tai bach c6 H6
+0.216	0.497	0.502	Quyien la, nguoi nay chi xuat tien bac khong mau le cho ldm，
+0.275	0.475	0.513	（12） Cung quan I0e con Ia cung vi thien di cia cung phu the，
+0.212	0.452	0.584	truong hop cung quan Iac thdy Hoa Quyin ［nim sinhl, chi ve sau
+0.212	0.432	0.580	khi ket hon menh 1g0 va doi tuong hon phoi d& xiy ra hien tung
+0.223	0.408	0.558	dich aong". Cung quan Ioc la cung vi thien di cta nguoi phoi ngiu
+0.219	0.387	0.565	wong, trung cho vien chnh ma ngubi ph6i ngau c6 the thaly duroc
+0.212	0.363	0.580	truing hop c H6a Quyitn, thi ngubi phoi ngiu se vi cubc siing hon
+0.212	0.342	0.580	nhan ma tim ra hurbng dE n6 luc, ddi mat voi muc tieu cia doi nguoi.
+0.275	0.297	0.517	Thanh cong thurong khong phai la ngiu nhien, con that bai thi
+0.212	0.275	0.584	thuong la do luoi bieng! Ngubi cung quan Ioc thay Hoa Quyien. phin
+0.212	0.252	0.584	nhieu se liy ning lurc liam vifc va dja vi trong moi truong lim vifc de
+0.212	0.228	0.580	Iam tieu chusin thanh bai cia doi nguoi. Vi cung quan l6c con la cung
+0.212	0.208	0.580	vi bieu hifn cia cung tai bach, truing hop Hoa Quyin cung quan
+0.212	0.185	0.580	16c, ngvoi nay se co bieu hifn nghitm tic, cin than, xem trong si
+0.212	0.163	0.580	dien, co muc dich de theo dubi, hon nira thuong thuong co the nho
+0.212	0.142	0.580	thi cir mi co co hoi di xa, thang tien. Vi menh tao lao tam lao luc nhu
+0.216	0.092	0.033	168
+0.491	0.098	0.301	TRUNG CHAE TUVI DAU SO -TE HOA PHAI

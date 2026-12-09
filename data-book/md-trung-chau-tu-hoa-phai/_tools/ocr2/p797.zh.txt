@@ -1,0 +1,21 @@
+0.351	0.919	0.087	Vi du thuctE 3：
+0.351	0.897	0.164	Dodn thoi gian xiy ra tai nan
+0.349	0.875	0.344	Menh tao rat yeu thich min dua xe dap, trong mot lin tp
+0.308	0.854	0.387	Iuyen, Nic tro vE xuling con duing dic, vi quay diu lai nhin d6ng
+0.310	0.832	0.385	doi xem c6 theo kip khdng, thi bi te, phin Iin lh bi thuong o tay va
+0.308	0.810	0.328	chan phai, dugc dua vao benh vifn chira tri （Xem hinh 46）
+0.664	0.769	0.026	TuAN
+0.379	0.571	0.026	MA
+0.654	0.574	0.026	TAT
+0.382	0.473	0.021	DAN
+0.349	0.323	0.346	Nhu ds bitt, lujn dodn vE tai ach bat ngo duong nhien lay
+0.308	0.303	0.387	bon cung menh, di, tit, dien lam chi, vi cung hir chinh chi vE cic su
+0.308	0.281	0.310	tinh rhur di ding, doi chuyin, dich mi, bat ngb, tai ach
+0.349	0.259	0.346	Menh tao la vin di nghich, vin nay cung menh cia dai vin
+0.308	0.237	0.387	tring ditp vei cung tir ni cia nguyin ayc, c6 Tham Lang Hoa Ki
+0.308	0.214	0.385	Inam sinh］ toa thi. Theo Phi tink ki ph5, Ki nay la "Sich Mi Ki
+0.310	0.193	0.385	許為&；Tham Lang hitiu ding kining chiju yin tinh, cing chi vE hoa
+0.310	0.172	0.382	phic: con H6a Ki 6 cung ti nir cia nguyin cuc, cung tie nt cia
+0.308	0.152	0.385	nguyen cuc chi vE ongodi gha dinh, vi viy tuong niy chi vE vio dai
+0.308	0.116	0.079	THIEN CO LUAN
+0.669	0.111	0.021	797

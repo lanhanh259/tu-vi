@@ -1,0 +1,36 @@
+0.125	0.936	0.723	chuyện không cách nào giải quyết vấn để, dẫn đến tiến thoái thiểu
+0.125	0.915	0.386	chừng mực, nhiều lo nghĩ ưu phiền.
+0.205	0.890	0.646	Nếu Thiên Cơ có Kinh Dương, Đà La hội chiếu, thì chủ về tự
+0.127	0.868	0.724	tìm buồn phiên, không có chuyện thì tự tìm cho ra chuyện, dẫn đến
+0.125	0.849	0.281	suốt ngày bận rộn bôn ba.
+0.207	0.823	0.648	Nếu Thiên Cơ có Hòa Tinh, Linh Tinh, Địa Không, Địa Kiếp,
+0.125	0.801	0.728	Thiên Hình, Đại Hao hội chiêu, thì chủ về không có hưởng thụ tinh
+0.127	0.778	0.726	thần, suốt ngày bôn ba bận rộn, tâm buốn phiền, thân không được
+0.127	0.757	0.099	yên tịnh.
+0.207	0.732	0.648	Nếu Thiên Cơ có cát tinh hội chiếu hoặc đồng độ, thì chủ về
+0.125	0.709	0.729	lao tâm mà thân nhàn, nhưng tinh trạng lao tâm cũng không đến nồi
+0.127	0.687	0.729	không giải quyết được để dẫn đến những tinh huống bối rối khó xử
+0.127	0.663	0.728	một cách vô vị. Nhưng mệnh tạo là người theo đuổi sự hưởng thụ
+0.127	0.640	0.730	tinh thần, hoặc để giết thời gian, nên ưa học nhiều thứ nhưng lại
+0.127	0.618	0.230	không thích đào sâu.
+0.205	0.594	0.654	"Thiên Cơ, Cự Môn" đồng độ, chủ về sốc nổi, không thiết
+0.127	0.570	0.731	thực, đa nghi, giỏi biện luận, nhanh trí, tháo vát, nhưng thích phiền
+0.127	0.547	0.731	phức, thị phi. Nêu hội sao cát thì nhiều lo toan nghĩ ngợi nhưng thân
+0.129	0.525	0.472	nhàn; hội các sao sát, kị mới lao tâm lao lực.
+0.207	0.503	0.651	"Thiên Cơ, Thái Âm" đồng độ, chủ về thân tâm vất vả, biều
+0.127	0.478	0.733	hiện bề ngoài là một người thích náo nhiệt, nhưng thực ra nội tâm lại
+0.129	0.454	0.735	ưa thanh tĩnh. Hơn nữa, lúc có Văn Xương, Văn Khúc tương hội,
+0.129	0.431	0.663	hoặc gặp Hồng Loan, Thiên Hi, mệnh tạo ắt sẽ thích văn nghệ.
+0.207	0.409	0.653	"Thiên Cơ, Thiên Lương" đồng độ, dù gặp sát tinh vẫn chủ
+0.129	0.384	0.733	về có thể nhàn nhã theo đuổi sự hướng thụ tinh thần trong tinh trạng
+0.129	0.361	0.733	bận rộn. Nhưng nếu Thiên Cơ Hóa Kị, thì có khuynh hướng bi quan
+0.129	0.339	0.735	tiêu cực, hoặc tâm tư hay than trời trách đất, dễ mũi lòng, thương
+0.129	0.312	0.333	cảm cảnh ngộ của người khác.
+0.209	0.266	0.179	(3) Thái Dương
+0.209	0.243	0.656	Thái Dương không lúc nào ngừng di động trên bấu trời, do
+0.129	0.219	0.736	đó lúc thủ cung phúc đức, chủ về bôn ba, bận rộn không ngừng nghi,
+0.129	0.194	0.518	nhưng thân vất và nhưng chưa chắc đã lao tâm.
+0.211	0.173	0.654	Nếu có sao phụ, tá cát hội hợp, hoặc được "bách quan triểu
+0.129	0.145	0.070	cùng"
+0.186	0.148	0.617	", thì chủ về thành tựu sự nghiệp trong sự bận rộn, vất vả.
+0.211	0.126	0.654	Nếu gặp tứ sát tinh, Địa Không, Địa Kiếp hội chiếu, thì chủ

@@ -1,0 +1,32 @@
+0.230	0.938	0.314	• "Thien Lurong, Thai Durong"
+0.233	0.919	0.630	Thien Luong va Thai Duromg dong do d hai cung Mao hokc
+0.158	0.895	0.570	Dau, vin tham khao d muc "Thai Durong, Thien Luong".
+0.228	0.851	0.286	•'Thien Luog, Thien Co
+0.230	0.832	0.633	Thien L.uong va Thien Co d6ng d6 a hai cung Thin hoac Tuat.
+0.154	0.808	0.481	vin tham Khao o muc"Thien Co, Thien Luong"
+0.224	0.766	0.479	- Thien Luong doc toa t hai cung Ti hoac Hoi
+0.226	0.744	0.637	Thien Luomg d6c tpa d hai cung Ti hoac Hoi, dEu roi vao
+0.150	0.722	0.713	cung ham, Thien D6ng cia dbi cung huy cat, nhumg lai lam tang tinh
+0.148	0.700	0.715	Iurori bieng cia Thien Lurong. Bdi vi Thien Eang thich hurimg thu, con
+0.148	0.676	0.715	ban tinh cua Thien Luong thi tray lurdi, do do khi hai sao nay hurong
+0.148	0.656	0.594	hoi, c6 nhan cd thuyet "nam phong dang, nir tham dam".
+0.222	0.633	0.641	Thien Luong d ban cung co mot sao minh mot sao am hoi hop la
+0.146	0.612	0.721	Thai Durong va mupn "Thien Co, Cur Mon' nhap cung su nghifp. Nhu
+0.144	0.589	0.723	way cang tang themn sac thdi "phong dang” cia Thien Luong. NEu Bip
+0.144	0.566	0.723	car sao sat, ki, hinh, hao thi durong nhien chii vE xa cach ngutri than, luru
+0.140	0.543	0.727	lac phong dang khang gitr mot nghe. Nhumg neu co cac sao cat nhu
+0.142	0.521	0.725	Thifn Khai, Thien Viet, Van Xuong, Van Khic, Ta Phu, Hiru Bat, Thien
+0.142	0.499	0.725	Quy. Thifn Phic hoi hop, thi co the chuyEn hba thanh du Lich hay du hoc
+0.140	0.477	0.394	nudc ngoai, hoac xuat ngoai dicong tac.
+0.216	0.453	0.651	Neu gip Thien Ma d cung menh, lai gap cac sao dao hoa nbu
+0.140	0.432	0.725	Hong Loan, Thien Hi, Ham Tri, Dai Hao, Thien Difu, Moc Duc, mdi
+0.138	0.410	0.727	chi vE phong Iuru hieu sac, long bong, va cong rBi nghe, tham chi cd
+0.136	0.385	0.729	so thich khong lanh manh. Neu lai gip Kinh Durong, Da La d6ng do
+0.136	0.362	0.729	hoac hoi chieu, thi nan tai tat benh,tham chi tai hoa lao nguc. Cd Hoa
+0.133	0.341	0.733	Tinh, Linh Tinh dong do hoac hoi chieu, thi chu ve mot phen hi via
+0.133	0.318	0.733	hoac hoa hoan. Neu cac sao sat, ki, hinh, thuong cing den thi chi ve
+0.129	0.294	0.390	de nay sinh y khbng con mu6n stng.
+0.205	0.271	0.659	Thien Luong an menh d cung Ti chi ve phieu bat, phan
+0.127	0.249	0.741	nhieu khong & mot noi nhat dinh, thich hop lam viectren bieh, hofc
+0.121	0.198	0.039	238
+0.472	0.205	0.394	TRUNG CHAU TE VI DAUI SO-TAM HOP PHAI

@@ -1,0 +1,34 @@
+0.308	0.919	0.269	1.13. LUAN DOAN CUNG VO CHINH DIEU
+0.349	0.875	0.297	1.16.1. Phurong phip lujn dodn cung vi chinh dife
+0.349	0.832	0.346	Y nghia cia cung vo chinh ditu cing hh rc"， cing la mot
+0.305	0.811	0.390	hinh thai "t5n tai"， nhumg rit cude thi no "t6n tai" cai gi？ "C6" chi
+0.308	0.788	0.387	gi? Day la de tai rat co y nghia de nghien cinu tim hieu. Cung vo
+0.308	0.766	0.387	chinh difu trong mfnh bln cis ing A va cvo chinh difu trong mirh
+0.305	0.746	0.390	ban cia Ong B, tuy deu lh "vor. nhung tinh chit cia cha -vo" nay.
+0.308	0.724	0.387	holc noi don gidn hon lh, y tuong cia cha "vo" niy. lai co the khong
+0.305	0.702	0.390	gidng rhau. Cho ntn ban doc dimg cho ring chi "vo" nay Lh "bain lal
+0.308	0.678	0.387	vo nihait vat, ma la co khd ning "uGn tai nhieu vo han, tike "wo" lal
+0.308	0.658	0.085	"hiru".ia"cd~，
+0.349	0.635	0.346	Cung Ia bifu trung cia khing gian, di lh khing gian thi st col
+0.308	0.611	0.390	Ion nho khic nhau: cho nin got ls cung v chinh difu, li co khd ning
+0.308	0.591	0.387	ton tai rit nhifu hifn tuong, c6 ifk, co xiu, co Iot, co hal: hofe khsc
+0.305	0.569	0.390	nhou vE mirc d6, co t6it nhifu, lSk it, xliu nhifu, xiu it, v.v.. Trong ciil
+0.305	0.547	0.390	tot con co swr phan bift Ioi cho minh hay loi cho ngubi khic; trong chi
+0.308	0.524	0.387	xiiu cang vay. cing co su phin bift hai cho minh hay hai cho ngvotl
+0.305	0.503	0.031	khac
+0.349	0.481	0.346	So df cung khong c6 chinh tinh toa thi, d6 la vi "cin phai
+0.305	0.460	0.390	nhu viy'.cing c6 nghia lh khbng c6 doi tupng cu thE. Noi "khong
+0.308	0.438	0.387	co". khong co nghin lh "hodn todn khing co"， ma lh noi "tam thori co
+0.308	0.414	0.385	the xay ra rat nhieu hien tuvng- Nhung huen tuong nay khong Phay
+0.308	0.394	0.385	la hur vo, ma la mo ho, thoat co thoat khing nhumg co the sat minh
+0.305	0.372	0.390	liet, duong sur co sur chip trudc nihat thoi, cin co the kha kien tri, lail
+0.305	0.352	0.390	vi co tthe xay ra rat nhieu hifn tugng'， nen khong the vai ba loi ma
+0.308	0.328	0.336	miiu th toin bo hiin tuong xay ra trong cung vo chinh ditu.
+0.349	0.308	0.344	Truing hop cung khing co chinh tinh toa thi, co the lh cung
+0.308	0.288	0.385	menh, cung tai bach, cung phu the.. Muon lujn doin xu huing vin
+0.305	0.264	0.341	the cia truing hop cung vo chinh ditu bon phai co ban linh.
+0.346	0.244	0.349	Thong thuing cie nhi Diu S6 thuie Nam phsi （Tam Hop
+0.305	0.224	0.387	phai） deu luon nhin manh vife mupn sao 6 dsi cung lam dung.
+0.305	0.200	0.387	nhung trong thuc IE thaing thuing se thiy khing phi hop hoin
+0.305	0.180	0.387	toin voi thurc tt, vi dsi cung ha cung c6 tie ding true titip, co inh
+0.305	0.133	0.077	THIEN COLFAS

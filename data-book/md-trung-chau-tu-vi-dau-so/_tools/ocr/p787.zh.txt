@@ -1,0 +1,35 @@
+0.258	0.933	0.611	Thai Am doc toa, Hba Quyin d hai cung Thin hoic Tual, doi
+0.182	0.912	0.687	nhau voi Thai Duong Hoa Khoa 6doi cung: g4p Kinh Durong, Da La
+0.183	0.895	0.686	hoac co Da La hoi chieu: cac sao hor hop la"Thien Dong Thien
+0.181	0.867	0.287	Lurong" va Thien Co Hoa Ki.
+0.252	0.851	0.619	Thai Am o hai cung do nay la roi vao "Thien La, Dia Vong"；
+0.176	0.829	0.693	con co ban chat khong ditu hoa voi Thai Durong. gay ra y vi xung
+0.174	0.809	0.697	dot: hoi giong tinh trang hai sao nay dong cung & hai cung Siru hoic
+0.174	0.788	0.697	Mii, chi khac nhau la khong xung dot truc tiep. Vi vay nguoi Thai
+0.172	0.768	0.697	Am Hoa QuyEn & hai cung Siru hoac Mui co the bong nhien lap ra
+0.170	0.746	0.701	mot ke hoach, roi cing co the bong nhien huy bo ke hoach do; nhung
+0.166	0.726	0.703	G hai cung Thin hoac Tuat, thi lai tri hoan, keo dai, khong thurc hien
+0.166	0.703	0.705	nBay Ke hoach, chir khing hiy bo. Tri hoan d day con kem co j vi
+0.160	0.681	0.228	"dau voi dubi chuot".
+0.238	0.661	0.636	Them vao do, cung tai bach la Thien Co Hoa Ki, chi vE co
+0.162	0.639	0.709	tien ma rat hao t6n tam lurc; khac vai Thai Am Hoa Quyen & hai cung
+0.158	0.616	0.713	Siru hoic Mui， "Thien Co,Cur Mon" d cung tai bach la phai vat va
+0.158	0.595	0.713	noi nang. Day la dac diem cia Thai Am Hba QuyEn & "Thien La, Dia
+0.158	0.570	0.068	Vong"
+0.230	0.550	0.643	Trong van han ma gap tinh he nay thi khong c6 ban chat
+0.154	0.527	0.717	thuat o tren, can phai xem xet ki cac sao （phu, ta, sat, hoa） hoi hop
+0.150	0.505	0.264	thuc te de dinh cathung.
+0.226	0.461	0.647	Thai Am Hoa Quyin, doc tpa d hai cung Ti hoic Hoi, at se
+0.146	0.438	0.725	ghp Lic TOn, va doi nhau vdi Thien Co Hoa Kii mugn "Thien Dong.
+0.144	0.416	0.731	Cur Mon" dE hoi hop, hai sao hbi hop khac la "Thai Duong, Thien
+0.144	0.393	0.378	Lurong". ma Thai Duong Hba Khoa.
+0.220	0.370	0.653	Trong hai cung. Thhi Am cung Hoi tot hon nhieu so voi d
+0.136	0.347	0.739	cung Ti. Co dieu, bat ke la b cung Ti hai d cung Hoi, deu la "loc gip
+0.138	0.326	0.739	Thai Am"， chi ve gap nhieu rac rai ve tinh cam, nhumg gibi quan li
+0.136	0.300	0.739	tai chinh, sau khi su nghiep on dinh thi tinh cam va su nghiep lai deu
+0.133	0.276	0.741	khong on dinh, nhumg nguon tien tai lai cuc ki thinh vuong. Su
+0.131	0.254	0.745	nghitp khong Sn dinh o day cing chua chac la khuyet diem, bbi vi
+0.131	0.230	0.721	chu dong tim su thay doi, thuong thuomg co the phat trien tot hon.
+0.209	0.208	0.653	O hru nien hay dai van cing co y vi thay doi theo hurGmg tot.
+0.115	0.108	0.047	秘
+0.476	0.115	0.400	TRURG CHAU TO VI BAU BO•TAM HOR FHIA！

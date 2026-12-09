@@ -1,0 +1,34 @@
+0.222	0.934	0.628	Cach cuc nay, thuc ra cang co the got la"Tih Turimg msh
+0.145	0.910	0.707	vien"， bot wl cung menh d Tuat, Ti Vi b aing NBe. Thien Tungs
+0.145	0.887	0.703	cung Dah, hai cung DAn va Ngo chalu vE cunp Tuat. Cho nen dd rek
+0.146	0.864	0.705	chorang "Thien Pha deh cung Tuat, co gao vay chift thl dal ving t
+0.146	0.837	0.047	Ha."
+0.221	0.818	0.627	Tir goc do lap y de dinh ra cach cuc ma xet, hlen nhien -That
+0.146	0.797	0.702	Phi trieu vien" chi cd thg thanh ke pho td, noi "dal vang do ra" dil
+0.146	0.771	0.698	vinh du cta dai thain, roit cuc cing dau phal la vua, la mgwdi la
+0.146	0.746	0.049	dao.
+0.224	0.726	0.622	Nbi theo xa hoi hien dai, nguoi cd "Liem Trinh, Thitn Phs
+0.146	0.701	0.696	cing thi menh d cung Tuat, chi la mguroi quan lf tal chinh rlt e
+0.146	0.679	0.700	Neu sinh nam Giap, Liem Trinh Hoa Loc, lai tuong hdi Lic Te
+0.146	0.657	0.700	cung Dan, thil ngudi nay cing co thE lap nen sy nghiep va tro therl
+0.144	0.635	0.700	giau co, nhumg lai thieu tinh khal sang, chi cd the phat trifn bary
+0.144	0.610	0.696	cach thu thanh. Neu Thien Ma d cung Dan, thi ngurbi nay koi re lm
+0.145	0.590	0.278	an kinh doanh d noi khac.
+0.218	0.544	0.283	•Vin Luomg chin kichch
+0.220	0.521	0.620	"Van Luong chah ki cach" hic Ia Van Khiic gip Thitn Log
+0.145	0.498	0.543	thi menh d cung vrpng （Xem hinh 105）.C8 ca ndi：
+0.224	0.479	0.177	文曲馱直遇天粱，
+0.222	0.457	0.177	位列黄门鸟府行，
+0.222	0.435	0.177	铜紀制中功业見，
+0.220	0.414	0.179	通人清气满能坤，
+0.218	0.393	0.109	Phien am：
+0.219	0.367	0.377	Van Khic cdnh true ngd Thien Luomg，
+0.219	0.346	0.293	Viliet hodng mon 6 phi hang.
+0.217	0.323	0.383	Cirong K trifu trung cong nghitp kith，
+0.217	0.303	0.345	Birc nhdm thanh khi man kifn khOrt.
+0.217	0.284	0.126	Dich nghia：
+0.215	0.258	0.406	Van Khic ma gip thang Thien Lurong
+0.215	0.236	0.314	Dla vi lies vao hang mdn pha，
+0.212	0.214	0.395	trtfu dinh cong nghiap nen kl curong
+0.212	0.193	0.403	Thanh khf birc ngubt khdp kith khdmn.
+0.139	0.148	0.230	KHAM THICN GUAMB CAP

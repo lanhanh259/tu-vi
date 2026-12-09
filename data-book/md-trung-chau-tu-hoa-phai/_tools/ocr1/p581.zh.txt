@@ -1,0 +1,35 @@
+0.275	0.915	0.472	7.2.4. Khai nien tugng va s6 trong phi cung hoa tugng
+0.275	0.873	0.513	Nghien ciru Tir Vi Dilu S5 Tir H6a phsi, sau khi trai qua mot
+0.216	0.850	0.572	thoi gian nghitn ciru tham nhip, se phat hiin mot minh ban don
+0.216	0.828	0.569	gian hitin thi nhimg tin tie thong qua t6 hop cung, sao va hda tugng，
+0.216	0.807	0.572	ma san sinh bien hoa vo cing. Cac vi t6 su cia Kham Thien mon cho
+0.216	0.783	0.572	ring, khong co "tuong" thi khong du dieu kiin de ban den menh，
+0.216	0.763	0.572	khong co "st" thi khong thE noi toi cat hung, cho nen noi cat hung
+0.216	0.742	0.572	hea phic la & "so"， khong phai & "tuong". Menh ban Dau S8 c6 12
+0.216	0.718	0.569	cung, bit kE nam menh hay nit minh, thuoe vin di thu.an hay vin di
+0.219	0.695	0.565	nghich fiu gidng nhau, cung tring diep va tie hda xuyen suot si
+0.219	0.677	0.565	Ninh thanh 12 cung gbm 576 tuong, cb thet biet duoc mirc d6 plic
+0.216	0.653	0.316	tap chong cheo cia no La nhur the nio.
+0.275	0.632	0.509	Phuong phap vin dung 12 cung cua Tu Hda phai noi chung.
+0.219	0.612	0.565	cia Kham Thien mon noi rieng, ding Ia tin chia nhieu huyiten cor do
+0.216	0.587	0.572	d6 trong tiet nay ching ta se ban vt li lujn "phi cung hon tuong" de
+0.216	0.565	0.572	ban hoc hieu duge li do toi sao Khim Thien mon Ioi cho rang cat
+0.216	0.542	0.572	hung hoa phic la 6 ~s6, khong phai 6 "tugng". Vi du nhur lly hal
+0.216	0.518	0.572	cung ”6"，"10 ki the & hai cung "2”， “8"， lkc cung tit ach hofe cung
+0.216	0.497	0.572	diten trach ki the d cung huynh ae. cung no b0e. Lic hal cung "6".
+0.219	0.475	0.569	“10" ki the o hal cung “2"， "8"， can phal chi y tal ich, viin de strc
+0.216	0.453	0.572	khde. Noi “ki the" co nghia Jh phi Hoa Ki nhop, ttc cung tat ach hosc
+0.216	0.432	0.550	cung ditn trach phi Hon Ki nhap cung huynh ae hodc cung no boc.
+0.271	0.410	0.517	Lic hai cung "5". "10" ki the & hai cung "2"，“8"； neu cung tii
+0.219	0.387	0.569	bach phi Hoa Ki nhip cung huynh de hole cung n6 boc, la chi ve
+0.216	0.365	0.572	tSn tai, hao tai: nguoe lai, nftu cung tai bach phi H6a Loc hodc H6a
+0.219	0.343	0.569	Quyin nhap cung huynh de hosc cung no boc, Lh chi ve nho ban ma
+0.216	0.322	0.572	asc tai l8c. Cung tai bach phi Hoa Loc va Hoa Ki cing nhsp hai cung
+0.219	0.300	0.316	"2"， "8"， la chi ve vi ban ma mang no.
+0.275	0.278	0.513	Hai cung "4" hodc "10"， bat kE la phi Hoa Loc hay Hoa Ki
+0.216	0.255	0.572	neu cung dfen trach phi Hoa Loc hay Hoa Ki nh@p cung tir ni, hojc
+0.216	0.232	0.572	cung Kir nir phi Hba Loc hay Hba Ki nhap cung ditn trach, hoic lic
+0.216	0.212	0.572	cung tir nir va cung dien trach tur Hoa Loc, hay luc tu H6a Ki ma daa
+0.216	0.188	0.569	cung gip Loc, Quyin, Khoa, Ki. la chi ve than mang vin dio hoa.
+0.216	0.167	0.572	Phi Hoa Ki nhap cung 6 hoic phi H6a Loc nhap cung 6, la dao hoa
+0.216	0.147	0.316	theo menh tao. chi vie tinh duc manh.

@@ -1,0 +1,62 @@
+0.298	0.937	0.631	Thực ra cách cục này. Cụ Mân sẽ gặp hai trong ba sao hóa
+0.220	0.916	0.710	Lôc Quyền rả Khoa. Nếu phân tích ti mi thì kết câu tạo thanh
+0.224	0.894	0.540	"Thạch trung án ngọc" phải có vài loại như đươi đấy
+0.294	0.872	0.637	- Thử nhất, người sinh năm Tân. Cự Môn Hóa Lộc hội Thai
+0.222	0.850	0.709	Dương Hóa Quyền, được Vân Xương Hóa Khoa hội chiếu, là thượng
+0.222	0.829	0.216	cach (Xem hirdh 118)
+0.220	0.787	0.082	HAWNE BE
+0.536	0.788	0.115	NGC | PHI RAT
+0.715	0.789	0.125	MJI | PRC BUC
+0.879	0.789	0.043	THAN
+0.222	0.775	0.103	Lie Toath ade
+0.402	0.775	0.051	Car Nan
+0.460	0.775	0.088	apre: aven
+0.579	0.775	0.113	Tiellm Tanng wec
+0.756	0.777	0.117	Thien Dieg varumg
+0.222	0.763	0.103	Toes Lang son
+0.756	0.764	0.111	Thie Laosg Acr
+0.222	0.720	0.068	PHL THE
+0.351	0.720	0.037	THI
+0.402	0.719	0.060	Vi du 2
+0.756	0.721	0.099	SIEN TRACH
+0.891	0.720	0.033	DA-
+0.220	0.709	0.088	Thee don ee
+0.400	0.702	0.318	Nguơ: sah năm Quy cũng la thương cact.
+0.749	0.709	0.107	: to kitac namy
+0.749	0.698	0.094	і Тых Баг писи
+0.353	0.653	0.041	MAD
+0.754	0.653	0.090	BC NORER
+0.881	0.653	0.043	TUAT
+0.224	0.642	0.068	Tala Flas
+0.758	0.641	0.103	Thair Berunug nón
+0.220	0.585	0.070	Tel Bech
+0.353	0.585	0.033	DICH
+0.400	0.585	0.060	TẠT dO
+0.532	0.585	0.047	HOR +
+0.754	0.585	0.080	GINO MOR
+0.895	0.584	0.031	HOI
+0.402	0.573	0.066	Sir dã md
+0.579	0.574	0.088	Blo Ca mds
+0.577	0.561	0.051	Lec The
+0.536	0.514	0.072	H.119
+0.372	0.471	0.018	TI
+0.755	0.470	0.087	PHÚC ĐÚX
+0.879	0.469	0.049	THAN
+0.758	0.458	0.172	Tulo telng ong (Qogdn)
+0.758	0.445	0.111	Thiln Lang ide
+0.349	0.403	0.035	THI
+0.398	0.401	0.062	VI du 3
+0.758	0.401	0.092	GIỚN TRẠCH
+0.402	0.385	0.263	Diganir ainh alan Bush la snung cack
+0.760	0.389	0.088	uis alis mer
+0.762	0.379	0.078	Malr Set ale
+0.353	0.337	0.043	MÃCi
+0.881	0.333	0.045	TUAT
+0.772	0.323	0.039	Hi se
+0.220	0.268	0.070	TM BeCI
+0.359	0.270	0.021	béti
+0.534	0.269	0.045	SURI 1
+0.760	0.268	0.072	QUAO MDR
+0.895	0.266	0.029	HOI
+0.581	0.256	0.142	Alia Co etu (Gala
+0.540	0.198	0.070	H. 120

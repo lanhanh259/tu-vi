@@ -1,0 +1,35 @@
+0.308	0.918	0.356	thi dju （nhip cung no bje chitiu cung huynih de thi kinong tinh）.
+0.349	0.896	0.349	Cung quan Ioc cia iuru nien phi H6s Ki xung cung minh hofc
+0.308	0.877	0.182	xung cung ditn trach, thi thi rot.
+0.349	0.854	0.346	Cung quan Ioc cia huu nitn c6 H6s Khoa va H6a Ki dong
+0.308	0.832	0.387	cung hay xung chieu nihau, la y tuong: dimg ben bo vuc nguy hiem.
+0.308	0.810	0.262	tuy vin co the thi dju, nihung dimg hang choe
+0.346	0.788	0.346	Lic cung quan l6c cia huu nien phi H6a Ki nhip cung phu
+0.308	0.769	0.387	the quay lai xung cung quan Ve, bit luan trong cung quan loc c cht
+0.305	0.746	0.208	tinh, cht hba hay khing, cing thi rot
+0.349	0.726	0.346	Cung quan Ie cin luru nitn phi H6a Ki xung cung phu mlu
+0.305	0.702	0.390	hay xung cung dien trach, tuy khing o5 clng hoc hinh, nhung
+0.305	0.682	0.390	khong nhat dinh Ia thi rot: phi Hoa Ki quay lai tg xung cung quan
+0.305	0.658	0.390	Ioc hay t xung cung mfnh, nhat dinh thi rot. Clng viy, nfu cung
+0.308	0.636	0.387	dien trach phi Hoa Ki nhip cung ti nir quay Lai ty xung, hofc cung
+0.308	0.616	0.367	minh phi H6a Ki nhip cung thifn di quay lai tr xung. deu thi rot.
+0.346	0.594	0.349	Ntu can cung qguan Iic la Miu hode Nhim, khitin Hiu Bat
+0.308	0.572	0.387	hosc Ta Phu H6a Khoa d cung phu miu cia nguyin cuc, de co hitn
+0.305	0.552	0.172	tuong nghi hoc, thi lai. hoc lai
+0.346	0.529	0.349	Ta Phu, Hinu Bat toa cung tit ach hay cung no boc, cing se cd
+0.305	0.508	0.231	hien tuong nghi hoc, hofc thi lai, hoe lai
+0.346	0.487	0.349	Neu cung phu mbu tu Hoa Ki Lh g tugng: ban than khong
+0.305	0.465	0.221	thich hoc hinh, holc hoc hinh nira vot.
+0.346	0.441	0.349	Tham du thi tuyin, tuyen cir cing liy phi cung hoa tugng
+0.308	0.419	0.387	cia cung quan We dE luin doin dupe tuyin hay khing. Trang thai
+0.305	0.397	0.390	va thanh tich cua doanh nghitp cing ti tok hay xiu, cing ly phi
+0.308	0.375	0.269	cung hda tuong cia cung quan Mc de luin doin
+0.346	0.333	0.164	6.2.3. Xem vin han hpc luc
+0.346	0.290	0.349	Nguoi c6 vin di thuin thi ding H6a Khoa, H6a Ki d cung vi|
+0.308	0.268	0.387	tthien di （tirc cung tit ach） cia cung phu mju （cung vin thu） de lujn
+0.308	0.244	0.387	dodn. Nguii co vin di nghich thi ding H6a Khoa, H6a Ki b cung vi
+0.308	0.222	0.331	thien di （tic cung no bic） cia cung huynh de de iutn doin.
+0.346	0.200	0.349	Cung tit ach cia nguyin auc phi Hba Khoa ninip cung nio
+0.308	0.178	0.385	thi do la vin han luu nien ve hoc luc, nhumg neu cung eit ach phil
+0.308	0.158	0.385	Hoa Ki nhip cung ding trubs cung c6 Hi6a Khos phi nihip, thi hos
+0.308	0.111	0.021	640

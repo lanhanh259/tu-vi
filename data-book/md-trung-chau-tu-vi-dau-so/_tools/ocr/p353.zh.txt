@@ -1,0 +1,38 @@
+0.133	0.937	0.721	churc vo ma lam viec van, la nhan tai kiem vin vo. Neu kinh doanh
+0.136	0.914	0.721	buon bin, thi nen xem ki cac sao hdi chieu de dinh nghe nghiep hoic
+0.133	0.892	0.721	huong kinh doanh. Neu co Tham Lang hoi chieu, co the theo nganh
+0.133	0.869	0.723	thiet ke, quan he cong cong. quang cao; co That Sat hoi chieu, gip
+0.133	0.847	0.723	Thien Tri, co the theo nganh am thurc, thuc pham; co Thien Phu hpi
+0.133	0.826	0.723	chieu, co the theo nganh tien te. ngan hang: co Thien Tuong hoi
+0.133	0.802	0.723	chieu, la nhan tai thurong nghiep chuyen vach ke sach, hoic nhan tai
+0.133	0.780	0.723	ke hoach kinh te; co Van Xuong. Van Khic dong d6, thi thich hop
+0.131	0.757	0.335	theo duai su nghiep nghe thuat.
+0.205	0.736	0.651	"Liem Trinh, Thien Tuomg" thi cung su nghiep. gip cat tinh
+0.131	0.712	0.723	thi thich hop gia nhap quan doi hay canh sat, cong tac hai quan; lam
+0.131	0.690	0.725	viec trong chinh gidi cing se chirc vin ma lam viec vo; gip cac sao
+0.131	0.668	0.727	ac, sat, hinh, ki, hao hoi hop. thi co nguy co bi bai chirc hoac that
+0.131	0.645	0.725	nghiep, vo no, sap tiem; gip sat tinh nhe thi thich hop kinh doanh
+0.131	0.623	0.725	buon ban, theo nganh cong nghiep. co the dua vao ki thuat ma khdi
+0.131	0.600	0.082	nghiep.
+0.205	0.578	0.649	'Liem Trinh, Pha Quan" cing thi cung su nghiep, ket cau
+0.129	0.555	0.727	nay kha xau, neu theo nganh kinh doanh buon ban, hoac cong
+0.129	0.532	0.727	nghiep, deu chi ve cuoc doi it nhat cing co mot lan that bai hay gip
+0.131	0.511	0.725	trac tro, vi vay can xem xet ki dai han va lunu nien, de ung pho mot
+0.129	0.487	0.727	cach thiet thuc. Neu lam viec trong chinh gioi, thi dam nhiem ve van
+0.131	0.464	0.725	thu; gap cat tinh, cung co the nho su kinh lich ma len chirc, thang
+0.131	0.443	0.725	tien: gap sat tinh thi d mai mot ch6. Neu kinh doanh buon ban, cing
+0.129	0.419	0.725	nen lay am thuc lam nghe nghiep, hoac lam nhimg nghe co tinh
+0.129	0.396	0.727	nguy hiem, cing co the gia nhap quan doi hay canh sat, lam cong tac
+0.131	0.374	0.179	bao an, hai quan.
+0.203	0.352	0.653	"'Liem Trinh, Thien Phi" cing thi cung su nghiep. gip cat
+0.131	0.333	0.725	tinh hoi hop, chi vE sur nghiep hinh ihanh duoc cuc dien. Do anh
+0.131	0.307	0.725	huong tinh cach bao thi, can than cia Thien Phi, vi vay khong thich
+0.131	0.285	0.725	hgp voi vo nghiep, co the lam viec trong nganh tien te, ngan hang. tai
+0.131	0.262	0.723	chinh kinh te. Neu gip sat tinh, thi su nghiep co nhieu bien dong.
+0.131	0.241	0.725	song gib, trac trd; gap Hba Ki, thi kinh doanh khong thuan loi, khong
+0.131	0.220	0.124	nen dau co.
+0.205	0.195	0.649	"Liem Trinh, Tham Lang" cing thu cung su nghiep, rat nen
+0.131	0.172	0.725	lam nhimg nghe nghiep nhieu giao te thi tac, hoac co tinh tieu ding
+0.131	0.150	0.725	co tinh vui choi giai tri, nghe thuat. Cip Van Xuong, Van Khic，
+0.133	0.103	0.035	356
+0.470	0.108	0.386	TRUNG CHAU TU VI DAU SO -TAM HOP PHAI

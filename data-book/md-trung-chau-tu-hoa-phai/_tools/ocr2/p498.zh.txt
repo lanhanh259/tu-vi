@@ -1,0 +1,36 @@
+0.349	0.919	0.346	Gid thiet nguoi ban o cing phing v6i ban la nguoi van nha
+0.308	0.899	0.387	diu dang, hoc ring bitt nhifu, nhat dinh ban se bi bau khong khinho
+0.308	0.874	0.387	nha do tic ding, vi vay tim trang va ning luc tur duy cing se bi anh
+0.308	0.854	0.387	huring, day la ban finh thing thuing cia con nguoi. Cing cing mjt
+0.308	0.832	0.387	Ii, trong cung ngoii chinh tinih ra, cin c6 Van Xuong, Van Khic holc
+0.308	0.810	0.387	HGa Khoa, se tao ra inh huing ise doi voi cung d6. Gil thift nguge
+0.308	0.788	0.387	Iai, trong cung co cacsao hung nhu Hoa Tinh Linh Tinh, v.w... lGc
+0.308	0.766	0.387	iuin doin hanh har, chc ban phai tinh soln diy du sirc dnh huing
+0.308	0.744	0.159	cin ching doi voi menh tgo.
+0.349	0.710	0.197	4.19.1. Y twvng co bin cia Di La
+0.349	0.672	0.067	Gioi thifw：|
+0.349	0.648	0.344	Di La thubc am kim, la g tuyng: mol hinh vi tao thc, bat kE l
+0.308	0.628	0.385	hei, hay lh sc diu din im thim. Chi ve "tn nhln, ding cam, thi
+0.308	0.606	0.387	phir: cang tic la thi phi cing ngim dih mh miu tholn thi phi trong
+0.308	0.584	0.333	tim rat phdrc tap, hole thly phifn phidc rac roi lip di llp lei.
+0.349	0.539	0.346	Di La co tinh cuong cvbng, co chiip, tim tu va hanh ding
+0.308	0.517	0.387	bst nhat. Lic xuit hitn o cung menh, cing se bi chc sao khic d cung
+0.308	0.497	0.385	menh gay anh huing Lamn gidm bot holc ting them hung tinh. Doil
+0.308	0.473	0.387	voi nam menh, thong thuing Di La o cung minh lh ngubi c hinh
+0.308	0.451	0.385	dang tuing mpo hoi tho kach holc miy rim, nhung nit menh thi lei
+0.308	0.429	0.385	xinh dep, ham ring se hoi khuyft ham nlhuns Lpi lam tng them net
+0.308	0.409	0.385	duyin ding ding yfu （bst kf nam ni, dfu dl co tinh trang nay）！
+0.310	0.387	0.385	Thong thuing Da La thuing gili quyet khong tot chuyin thve Nit, vE
+0.308	0.367	0.387	tinh cim, mic di be ngoii tinh duyen di dit dogn, nhumg trong
+0.310	0.343	0.382	iong van con roi cdm, khing ro ring. VE phuong din benh dau，
+0.308	0.322	0.385	Kinh Duong chi vE bi thuong ben ngobi, con Di La thi chi vEnoi
+0.308	0.301	0.385	thuong. Kinh Duong thi coong liet, cin Di La thi sa da, day du phi
+0.308	0.281	0.385	thoi gian. Kinh Duong chi dimg, Da La thi khs bi dong. Kinh
+0.310	0.258	0.382	Duong, Di La o cung mfnh thi khong nen hoat ding trong chinh
+0.310	0.237	0.382	gioi; con Da La d cung tai bech, ve nghe nghitp, thich hop Lam quan
+0.308	0.214	0.385	nhin, canh sft, lust su. y ti nehe co sioi. v.w- cing thich hop
+0.310	0.194	0.385	nhumg khnong phai noi nhat dinh sa lam. nhimg cing vifc, nghe
+0.308	0.173	0.387	nghitp ki trin. Co difu, dE tinh chat cia Di La phat huy trong cong
+0.308	0.150	0.244	vitc thi co the tranh duroc hung tinh aia nal
+0.310	0.109	0.021	598
+0.495	0.116	0.197	TRENG CHit TE SI DAU SO -TU NOA PILAI

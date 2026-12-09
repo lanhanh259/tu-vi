@@ -1,0 +1,36 @@
+0.139	0.940	0.066	Than，
+0.216	0.916	0.620	Khang ki cac sao huung chi ki Dia Khong Dia Kitp va Nd
+0.139	0.895	0.200	Nguyet bham dis.
+0.209	0.871	0.105	• Hba k
+0.213	0.850	0.614	La sao diua Truang Thify, dhurong, thnigy: dhii mai Lim,dd kj va h ph
+0.216	0.828	0.624	Ua chc sao cat, ua rha ia mfnh thdy cuc va ngurbi sinh nte
+0.138	0.805	0.156	Than, Ti, Thin.
+0.216	0.784	0.232	Uab cac cung Ti, Siru
+0.216	0.762	0.628	Ki cac sao hung ki rhat Ba mfnh hba ayc va ngurti sinh nim
+0.140	0.740	0.166	Dan, Ngo, Tuat.
+0.214	0.717	0.392	Kib csc cung Din, Ngo. Tua, Ti Hga.
+0.211	0.673	0.158	3.2.5. Tap dita
+0.211	0.652	0.138	- Dia Khong
+0.216	0.629	0.626	La sa0 cua Trung Thien; am hoa; chi vE nhieu tai hpa; cht ao
+0.139	0.609	0.177	chi ve do luong
+0.216	0.586	0.630	Ua cac sao cal, va hai hanh kim, hoa. Mieu o ha cung hoa，
+0.140	0.565	0.051	kim.
+0.207	0.543	0.643	Ki chc sao hung, chi khing ki Hoa Tinh, Linh Tinh. Ham 6 hai
+0.140	0.520	0.173	aung thay, mic.
+0.211	0.499	0.119	•Dia Kiep
+0.218	0.476	0.622	La sao Cia Trung Thin; duong hba; dhi vE phs tian, that bel.
+0.215	0.455	0.635	Ua chc sao cal; ura nhat la d chc cung Thin, Tul, b chc aing
+0.140	0.431	0.232	con lai dEu khong cat.
+0.216	0.408	0.175	Ki chc sao hung
+0.211	0.387	0.181	• Thien Thisong
+0.218	0.366	0.630	LA sao cua Tnuing Thitn; durong thily: chi vE trdng Png he
+0.140	0.342	0.047	tn.
+0.216	0.320	0.630	0 ba cung Stru, Diu, Tuat thi hoa nhe; b chc cung T, Ma
+0.140	0.296	0.357	Thin, Ngo, Miui thi hpa khiin chp.
+0.214	0.275	0.127	•Thitn Sir
+0.218	0.250	0.520	LAaao Tia Trung Thien: Am thty: chi vE tai hpe.
+0.215	0.228	0.629	O che cung Ti, Ngo. Mii thi hoa nhe; b chc cung Stu, Mha
+0.140	0.204	0.361	Thin, Dfu, Tuik thi hoa khEin chp.
+0.213	0.182	0.152	• Thiln Hish
+0.220	0.157	0.620	LA Beo cia Trung Thien, durong hbe, dul vE do &te val
+0.142	0.113	0.238	KRAN TRICN GIAN B CAP

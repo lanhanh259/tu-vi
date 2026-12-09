@@ -1,0 +1,33 @@
+0.308	0.919	0.387	siy; hojc cung minih, cung tai bych, cung quan lic, hay cung thien dil
+0.308	0.896	0.387	cua nguor ay trung von cung menh cua ban, viy hai nguoi khong
+0.308	0.875	0.387	nhdmg hoin todn co the noi chuyin voi nhau ma con co tihe phat
+0.308	0.855	0.115	tritin thanh tinh yeu
+0.349	0.811	0.121	（3） Ong Troi tic hop：
+0.349	0.788	0.346	Cia thuet minh ban nguyen cuc cua hai nguvi tuong dong
+0.308	0.769	0.387	nhu difu （1） va （2） di thuit o trin, nfu chinh tinh trong cung phu the
+0.308	0.746	0.387	cia ban tring voi chinh tinh trong cung minh cia nguoi ay, holc
+0.308	0.724	0.387	chinh tinh trong cung minh cia bun tring voi chinh tinh trong cung
+0.308	0.704	0.387	phu the cia ngubi ay, thit kith cho nguoli ta cim thay bat khd tu
+0.308	0.682	0.262	nghi, vic the ndi d6 la lunong duyin troi dinhl
+0.346	0.638	0.208	（4） Mot cip khong phli ngiu nhitm：
+0.308	0.594	0.385	cung minh cia hai ngubi co mot chinh tinh giing nhau. Thuaimng hop
+0.305	0.572	0.387	nay kia ning kat thinh vo ching cing rit cao, vi ch tinh cia hal
+0.308	0.551	0.385	nguoi co rit nhifu dim tuong tu. gita hai ngudi cing kha hop
+0.308	0.527	0.385	nhau, cho nen nu qucn biet nhau, Nke do phat trifn tinh cim se khd
+0.308	0.507	0.382	nhanh, tinh yeu cing se rat nong chiy, nhung binh thuing khong cll
+0.308	0.485	0.385	nhau thi thoi mot khi xiy ra tranh chip, thubng se khong nhubng
+0.308	0.461	0.385	nhin nhau. Vo chving dang nay co lic ging nihu doi ban thin tien, co
+0.308	0.438	0.385	IGc igi giong nhu cho voi meo, cho nin cing co the noil day la mot
+0.308	0.418	0.133	cip kha ximg voi nhaul|
+0.349	0.374	0.187	（5） Mot cip co cinh bio nguy co.
+0.346	0.352	0.346	Cung tir na con ding dE huin dodn tinh hinh dao hoa, hoan
+0.305	0.328	0.387	lac, tinh giao: gia thiet chinh tinh （hay mnft chinh tinh） trong cung
+0.308	0.306	0.385	minih cia ban tring voi chinh tinh （hay mglt chinh tinh） trong cung
+0.305	0.283	0.387	tir ni cis nguei iy; nhur viy ban nen vi mai quan he ban be cia hol
+0.308	0.264	0.385	ngubi ma binh thimn tinh khi suy nghi, vi neu chi quan he ve nhuc tha
+0.305	0.241	0.131	thi kho duy tri lau danl
+0.346	0.199	0.151	（6） Mit cip u oin tinh saur
+0.346	0.178	0.346	Cung minh cia haingubi nfu 6 cung Ngo hay & cung Ti vay
+0.305	0.155	0.385	cung phu the cia hai ngubi nhat dinh & cung Thin hay 6 cung Tuat
+0.305	0.108	0.023	654
+0.492	0.113	0.200	TRUNG CHLiD TU VI BAU SO - TU HOA PHAI

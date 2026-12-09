@@ -1,0 +1,38 @@
+0.216	0.918	0.576	dE mua. Do doi cung la cung phic dirc, cho nen mu6n ding tien de
+0.216	0.897	0.182	tim ban tinh vui choi.
+0.271	0.875	0.517	（3） Cung tir nir phi Hoa Lie hoic phi H6a Ki nhap cung aat
+0.216	0.853	0.572	ich, la y tuong: xiy ra vin dao hoa phin nhitu doi turong deu co tuai
+0.216	0.832	0.572	tac Ion hon, da li hon, hojic ching （vo） da qua doi, cing co truing
+0.216	0.808	0.227	hop ho van con chiong （vo）.
+0.275	0.785	0.513	（4） Cung tir nir phi Hoa Lo nhap cung thien di va chifu cung
+0.216	0.765	0.572	menh, la y tuong: manh tao gibi giao te, co duyen voi nguoi chung
+0.216	0.742	0.572	quanbh, co dao hoa. Ldic nay neu gip cung thien di tr Hoa Ki thi lei
+0.216	0.720	0.572	la tuong ching lien quan gi t6i dho hoa, mi chi ve xust ngoai tuy
+0.216	0.698	0.572	tot, nhumg khong co quy nhan tuong tro （khong dugc hieu Iam la co
+0.216	0.678	0.572	vin di dio hoa）. Gih thitt cung thitn di khong phai tu H6a Ki. ma la
+0.216	0.653	0.572	tur Hoa Loc, tugng nay lai chi ve dio hoa rit manh, con thudc loai
+0.216	0.632	0.572	thich dio hoa, nhung loai dio hoa niy si khong giy ra phitn phirc
+0.216	0.608	0.283	gl mi c hifn tuong la quy nhin.
+0.271	0.585	0.517	（5） Cung tir nir phi H6a Loe hode phi H6a Ki nhap cung quan
+0.216	0.565	0.572	I0c, lh y tuong: c duyen vdi ngubi chung quanb, cd nhitu ban khhc
+0.216	0.543	0.264	gidi, thich vui choi o ben ngoil.
+0.271	0.520	0.517	（6） Cung tir nir phi Hoa Loc nhap cung t chinh menh di tGr
+0.216	0.498	0.572	ditn, la g tuong: cude dol &t nhieu dio hoa. Nfu cung Loc nhip co tu
+0.212	0.475	0.576	Hoa Ki. lh co thc dung kitim sodt dsi voi dio hoa nay: nfu khong, bat
+0.216	0.453	0.572	kE trong tinh hinh nho cang deu khong the ng.an can su kifn dho hoa
+0.212	0.430	0.063	xay ra.
+0.271	0.408	0.513	（7） Cung tie nir phi Hoa Loc nhip cung phu the, nhat dinh
+0.212	0.387	0.572	nhieu dao hoa, neu gip cung phu the co sao Hoa Ki Inam sinh］ tga
+0.216	0.365	0.565	thdi, thi thanh chi dong khong co day. vi Loc khong kitim sodt noi Ki
+0.216	0.343	0.572	Ngohi ra, Ki tten thien rft so Loc hfu thien din xung pha, xung thi
+0.216	0.320	0.569	thanh "Song Ki"， la tuong Loc xuit. gip tinh huong nay, dio hoa tuy
+0.212	0.298	0.576	nhieu nhung khong co abi turong nio co the kit hon, muon lay chiong
+0.212	0.277	0.167	hay lay vo deu kh6.
+0.271	0.255	0.513	（8） Cung tir mir ty Hoa Loc chitu cung dien trach hay cung tir
+0.212	0.232	0.572	nir phi Hoa Loc nhap cung ditn trach quay lai tu chitu, hojc cung
+0.212	0.210	0.572	ditn trach tu Hba Loc chitu cung tir na, at chi ve ngubi nay co nhu
+0.216	0.187	0.569	cau tinh duc kha manh, nhumg tinh duc manh khong phai la nhieu
+0.216	0.165	0.569	dio hoa, furong nay thuoc vt vin de nhuc duc, ma khong co y vi dao
+0.212	0.145	0.572	hoa luyen ai. Nhumg cung tir ni phi H6a Loc, chi lic nhap cung tr
+0.212	0.095	0.033	762
+0.487	0.098	0.297	TRUNG CHAU TU VI DAU SO-TUHOA PHAT

@@ -1,0 +1,28 @@
+0.476	0.912	0.030	N00
+0.327	0.855	0.033	TIN
+0.216	0.793	0.063	TATAG
+0.502	0.730	0.071	ouwt6c
+0.483	0.668	0.045	H. 25
+0.275	0.647	0.517	（5） “Tha cung" phi Hoa Loc nhip "tha cung". phi Hon Ki
+0.216	0.625	0.153	nhap"ngi cung"：
+0.275	0.603	0.513	NEu cung no boc phi Hon Loc nhip cung tir nd, phi Hoa Ki/
+0.216	0.580	0.576	nhap cung menh, Ih Loc xuat, Dicm dfc biet nay cin chi y, cung no
+0.216	0.558	0.576	bic phi Hoa Loc nhap cung tir ni vh chieu cung ditn trach, thoat
+0.216	0.535	0.572	nhin Ih cat Iei, nhung lic Hon Ki nhip cung menh, Hon Lac niy se di
+0.216	0.512	0.576	mht, la tuong Loc xuit. Dly Ih LAc cin ta "xufe （turong niy Ih cung
+0.216	0.490	0.572	no boc phi Hoa Ki nhop cung menh cia ta, con H6a Loc chifu "kho
+0.216	0.468	0.572	Iin" cuin ta, tire ban be co mue dich nho cdy. y Iai vho menh 1g0, la
+0.216	0.445	0.576	nhin tien bac ctn menh tao mudn cing huong, hay mudn tien bac
+0.216	0.423	0.572	cua menh tao）， chi ve ban be doi xir tot voi menh too la c6 muc dich，
+0.216	0.400	0.483	menh tao phai din dap, chi lien thay cho Io. （xem hinl 26））
+0.216	0.372	0.041	mxG
+0.472	0.368	0.030	NTO
+0.216	0.248	0.063	TsTic
+0.320	0.248	0.037	（whD
+0.219	0.185	0.059	mEsB
+0.323	0.185	0.093	BAN NO BOC
+0.472	0.185	0.097	OLNLOC
+0.625	0.185	0.104	Tii otcxTRsGn
+0.480	0.122	0.048	H.26
+0.216	0.088	0.152	KILAS TIES BI NGI
+0.740	0.082	0.041	-589

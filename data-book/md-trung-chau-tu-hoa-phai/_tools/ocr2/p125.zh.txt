@@ -1,0 +1,32 @@
+0.310	0.919	0.385	tao la mit tinh nhan tuyet voi, nhung c6 mbt s6 ngubi lai hay thay
+0.310	0.897	0.264	doi, khong thich cufc siing don difu, binh ling.
+0.349	0.855	0.149	（2） Liem Trinh thi menh：
+0.349	0.832	0.346	La sao dio hoa thd, giau cim tinh, da tinh, duc vong nhuc the
+0.308	0.811	0.387	rat manh; d5i woi y vi trong tinh yeu, ho thich moi la va luon thay
+0.308	0.790	0.387	doi. Phin nhieu ho Lh ngubi tinh be Nitza nhung rat uong buong va
+0.308	0.769	0.387	khong thich bi ude thdc. Lic vin dho hoa diin, phii tiem phong min
+0.308	0.751	0.279	dich moi khong dho hoa boa bai mi chuke tai hoa
+0.349	0.704	0.115	（3） Tir Vi thi menk：
+0.349	0.682	0.346	Minh to cing rit co duyin voi ngubi khic gioi, nhung no la
+0.310	0.660	0.382	sao de vuong, nen ua si dien, thuing thuing khing chiu ba minh，
+0.310	0.638	0.382	rat de y xemn "mot nua kia" co xumg, vot minh khong, than phan aia
+0.310	0.616	0.385	vi co phi hop voi minh khdng. Ho khdng phdi Ia nguoi tinh Ling
+0.310	0.596	0.385	man, nhung c6 vin dho hoa khs vt. Phin nhifu ngubi Tir Vi tha
+0.310	0.572	0.385	minh co ve be ngoli rat phong thai, ci chi duing be, de dupc ngudt
+0.308	0.552	0.085	khic gioi dEg.
+0.349	0.510	0.133	（4） Thai Am thi menk
+0.349	0.487	0.346	Bit kE nam minh hay ni menh, ho dfu Ia ngubl tinh cam
+0.308	0.463	0.385	phong phd, tam tu tE nhi va ling mans rit biel chch lam cho cude
+0.308	0.441	0.387	sding co y vi phain nhifu con co ditn mao vin nhl xinh dep.nin rat
+0.308	0.419	0.387	c6 duyin v6h nguoi khbe gidt. Nhumg Thli Am th menh Ih moe tinh
+0.308	0.399	0.226	nhin co tinh hay thay daiu, rat kh6 doin
+0.351	0.354	0.156	（5） Thien Tuing thi mfnk：|
+0.349	0.332	0.346	Bst ke nam nii, phin nhifu dfu c6 ve b ngodi bat pham, v6e
+0.308	0.308	0.385	ngubi ding tieu chuiin, cin co tinh hay quan tim chim sbe ngwoil
+0.308	0.286	0.385	khic, cing gioi hieu y nguii khkc, biet lam cho cudc sing co g wi
+0.308	0.266	0.387	biet cach tao ra bau khong khi lam cho nguoi khic vui ve. Ho la mot
+0.308	0.242	0.385	tinh nhin tuyet voi, duyin dio hoa voi ngubi khac gioi duong nhien
+0.308	0.221	0.385	cing rat nhiful Siing v6i ho. cufe sing rit vui.s, hanh phic via thi
+0.308	0.199	0.385	vi nhumg ban phai c6 y thic vE nguy co. Vi the gioi tinh cam cia hol
+0.308	0.178	0.336	day bith dong, nen ban phai co trai tim cuc manh moi dupc.
+0.308	0.113	0.077	THIEN CO LUAN|

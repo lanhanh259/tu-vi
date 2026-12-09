@@ -1,0 +1,36 @@
+0.219	0.918	0.569	se chifu doi cung, lam cho doi cung truc tifp sinh ra bitin ding thay
+0.219	0.897	0.227	doi voi mirc d6 tuong tmg！
+0.279	0.873	0.513	Gis thiet ong A co cung phu the la Va Khic tpa thi, can cung
+0.223	0.850	0.569	a Nham, Khien Vu Khic tu Hoa Ki. Day la ket cau bat Jos ve hon
+0.219	0.828	0.569	nhin. Lic hainh han nhap cung phu the, cung phu the cia nguyin
+0.219	0.807	0.572	cuc se bien thanh cung menh cua dai van, duong nhien se khoi dong
+0.219	0.785	0.569	Vu Khuc tw Hoa Ki. Luc chung ta noi nguoi phoi ngau cua ong A
+0.219	0.765	0.572	khong tot, co bo qua "airc tinh" cia ong A khong? Bal cinh cung
+0.219	0.740	0.572	phu the cua nguyen cuc tu H6a Ki cing co the la boi canh cung
+0.219	0.718	0.569	meni cia dai vin tur Hon Ki, nhu vay co the noi nguoi phoi ngau
+0.219	0.697	0.569	khong tot khong？！ Hay la ban tinh cia menh tao vGin c6 thieu sot？
+0.216	0.675	0.569	Diy la ditu dang dE suy nghi. Neu chc ben biet ro tinh cia sao, vay
+0.216	0.652	0.572	se tlay dugc VG Khic d cung phu the tur Hoa Ki la chi vi ong A co
+0.216	0.632	0.167	thE rst khd ket hon！
+0.271	0.607	0.517	Gih thiet cung menh cia ong A o cung Ti, vay cung phu the
+0.216	0.587	0.569	tat nhien se d cung Tust, ma cung Tuft la cung Thin La Pia Vong.
+0.216	0.565	0.565	co the noi ong A lam cho ngubi phoi ngiu nhdp "thien Ia dia vong"
+0.216	0.542	0.572	Lol gid thiet cung phu the cin ong A IA Tir Vi toa thi, Ih bifu thi
+0.216	0.518	0.572	nguol phdi ngiu se Ih quy nhan cia ong A? Se doi tdt vdil ong A? Gia
+0.216	0.495	0.569	Ihidt cung phu the phi Hon Ki nhap cung menh hole pht-Hoa Loc
+0.216	0.475	0.572	nhip cung menh, vfy ngubi phoi nghu oe co thai de ddi xir khac
+0.216	0.452	0.208	nhau thei nio voi ong A？
+0.271	0.428	0.517	Lai gia thiet cung phu the la vo chinh difu, cin cung phiic
+0.216	0.407	0.572	dirc Iai thay Hoa Ki ［nim sinhj, vay hon nhin cia ho cang chi co the
+0.216	0.385	0.569	Ia cude tinh ling man: di co ket hon, sau khi kft hon cling se khs khG
+0.216	0.362	0.569	so. Nhung nfu cung phu the la vo chinh dieu, con cung phic dic
+0.212	0.340	0.561	thay Ta Phu hodc HGu Bat, day y tugng kit hon Tan thir hai moi cat.
+0.271	0.297	0.372	10.1.2. Phi cung hoa tuyng cia cung tir na
+0.271	0.253	0.513	（1） Cung tir nir phi Hoa Loc hoic phi H6a Ki nhap cung
+0.212	0.232	0.576	huynh de, la y tuong: doi tuong dao hoa phian nhitu la nguoi tre
+0.212	0.208	0.572	ruai, ning ve dia gion, phin nhftu giac du voi nguti khic giti chu
+0.216	0.187	0.071	ket hon.
+0.271	0.163	0.513	（2） Cung tir nir phi Hba Loc hoic phi Hoa Ki nhap cung tai
+0.216	0.142	0.569	bach, xay ra dao hoa phian Ion deu phai tieu xai tien, can ding titn
+0.212	0.098	0.156	KIAM THIEN BE NGHI
+0.747	0.090	0.030	761

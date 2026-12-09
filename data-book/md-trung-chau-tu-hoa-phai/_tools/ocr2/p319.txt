@@ -1,0 +1,32 @@
+0.310	0.919	0.385	định nghĩa đương nhiên khác nhau. Vì Vũ Khúc chủ vẽ tiến tải mà
+0.305	0.899	0.390	"nhập cung tài bạch, là ở đúng chỗ; nhưng Vũ Khúc còn chủ vẽ cô
+0.308	0.875	0.285	độc, nếu ở cung phu thể đương nhiên là không tốt.
+0.349	0.833	0.349	- Hàm nghĩa của tinh diệu có liên quan đến cung vị mà nó roi
+0.308	0.811	0.028	vào:
+0.349	0.788	0.349	Như Từ Vì và Thất Sát đồng cung ở cung Tị hoặc Hợi, ở cung
+0.308	0.768	0.156	Tị sẽ mạnh hơn ở cung Họi.
+0.346	0.744	0.351	Như Thiên Cơ và Cự Môn đồng cung ở Mão hoặc Dậu, ở
+0.308	0.724	0.203	cung Mão sẽ mạnh hơn ở cung Dậu.
+0.341	0.700	0.356	Như Thái Dưong ở các cung Tì, Họi. Tuất, thì độ sáng sẽ yếu
+0.349	0.633	0.346	Cung chức và cung vị không chỉ ảnh hưởng đến tính của sao,
+0.305	0.614	0.297	mà còn ảnh hưởng đến cách cục và cả tố hợp tinh hệ.
+0.349	0.571	0.308	(5) Tình trạng "miễu vượng hãm nhược" của tính diệu:
+0.349	0.551	0.349	Chủ yếu để phân biệt các sao mạnh hay yếu, vì có liên quan
+0.308	0.527	0.387	đến 12 cung vi Ií lê của chúng tương thông nhau, có thế lấy làm
+0.308	0.505	0.387	dụng, như lúc miếu vượng thì lực của sao khá mạnh, độ sáng sẽ
+0.308	0.483	0.387	vượng, cát càng thêm cát, hung thì bót hung. Ngược lại, lúc hăm
+0.308	0.461	0.387	nhược thì lực của sao sẽ yếu, độ sắng sẽ mở, cát thì không thấy cát,
+0.305	0.439	0.138	mà hung thì cảng hung.
+0.349	0.397	0.310	(9) Hàm nghĩa của sao có liên quan đến tên gọi của sao:
+0.349	0.377	0.349	Có thế từ tên sao mà liên tưởng ra tỉnh và tinh của nó. Như
+0.305	0.354	0.392	tinh của Thiên Cơ có liên quan đến chữ "co" đ, tượng trưng cho co
+0.305	0.332	0.392	trí, cơ biến, co động, cơ muu, tùy co ứng biến, co mẫn (nhay bén), ca
+0.305	0.310	0.390	linh (linh hoạt), đầu cơ, co hội, co tâm, thần co diệu toán, co khi, co
+0.305	0.288	0.390	giới, cơ xa (xe máy). phi co; như Cự Môn là đại biểu cho cái cửa lớn,
+0.305	0.268	0.392	chủ về "miệng", cho nên ưa biện luận mà dẫn đến nhiều thị phi;
+0.305	0.247	0.326	"miệng" chủ về ăn uống, vì vậy Cự Môn còn là vật phẩm.
+0.346	0.200	0.349	(10) Hàm nghĩa của tính diệu có liên quan đến tứ hóa [năm
+0.305	0.182	0.390	sinh]: Như tình của Cự Môn Hóa Lộc khác với tình của Cự Môn Hóa
+0.308	0.160	0.387	Quyên. Sao càng có nhiêu hành hóa thì hàm nghĩa càng phức tạp.
+0.305	0.116	0.077	THIÊN CƠ LUẬN
+0.669	0.109	0.021	319

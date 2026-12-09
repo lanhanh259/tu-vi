@@ -1,0 +1,35 @@
+0.308	0.919	0.385	Vin Khic giip Nhit. Nguyet ding cung o cung Sinu hojc Mii. goi lal
+0.308	0.899	0.382	cich cuc "Xuong Khic giap uri. C6 nhin cho ring menh cach nay
+0.308	0.877	0.385	chi vE mot doi phi quy song toin （Thhi Duong con goi la "Dan Trir
+0.308	0.857	0.190	骨样，Thai Am la “Que Thi” 桂样）.
+0.346	0.833	0.346	Luc Van Xuong Hoa Ki ma dinh den chuyen tinh cam, do ngu
+0.308	0.815	0.385	hinh thube kim nin c6 tinh trang dir la dit hin Vin Xucng co tiil
+0.308	0.791	0.387	nfng theo con duing khos cir binh thuing thien hudng hoc thuat E
+0.308	0.773	0.385	ludn, cin dua vio nd luc hoe hint mni thinh toa, nftu khong ci la Lanh
+0.308	0.746	0.385	Ioi ma tho. Vin Xuong &ip hung tini holke loai sao khdeng traim Cn
+0.308	0.726	0.385	thay doi blt thuing nhu Thitn Co, Tham Lang, Kinh Duong, Di La
+0.308	0.704	0.387	Hoa Tini, Linh Tinh, tthi se bi chuyin thinh tinh chat chve diy cfi xfiu.
+0.308	0.682	0.364	chi dep chi lh trang dlfimn bf ngoll, vE tinh cich cing hoi phi phitm.
+0.349	0.640	0.164	4.15.2. Vin Xuong tinh giai|
+0.349	0.598	0.344	Van Xuong va Van Khuc khong nim trong nhom 14 chinh
+0.308	0.576	0.385	tinh, tuy khing phii lh "vai chinh"， nhug trong tinh bin ching khs
+0.308	0.554	0.387	c trong lupng. Lic hai seo niy ding cung voil chirh einh co the lim
+0.308	0.532	0.387	ting thim hinh tuong va khi chit cia chinh tinh. Noli dom gin hon，
+0.308	0.510	0.385	ching co cng ning ning cich cuc Min, khitih cho hinh tupng bal
+0.305	0.488	0.390	ngoli cin menh tao trong vin nhi, lE do. c6 khi sich vo va phiong
+0.305	0.466	0.390	thdi thu sinh, holc.khuon mit co net u tich ding ytu, holc thogt nhin
+0.308	0.443	0.138	ds lam ding ling nguoi.
+0.346	0.423	0.349	Vin Xuong c6 tinh chat bdo thi, o5 chip, la ban s5k, di ding
+0.305	0.401	0.390	Iunu van khing hia theo lam chuyin xaiu, kh6 titp nhin quan niem
+0.308	0.377	0.387	va su vat theo trao luru mot, thich quan niym va sy vat theo dong chu
+0.308	0.357	0.385	Iunu trung dung, bao gom ch vifc hoc tip va doc sichy chch in mk
+0.308	0.335	0.387	ding phep thc, b ngoii trong nghiem tic mi "nhe nhing"， nhumg
+0.308	0.313	0.385	khong mat ve trang trong, doan trang hop le, cho nen vo hinh trung
+0.308	0.291	0.385	tda ra khi chal cao quy. Nhung nhimng tinh chai nay kinong phar La
+0.308	0.273	0.385	thien phi, ma nho trai qua hoin cinh t6i luyin mi thinh, lh sao chi
+0.305	0.247	0.387	vE co kitin giai riing va rat co tinh nguyin tic tuy trong gi6ng nhu
+0.305	0.227	0.387	do du, thitu qua quyet, thuc ra chi la yi tinh in hoa, khong thich
+0.305	0.207	0.387	traih luan mot cach vo vi vfi ngubi khbe. Vin Xuong di quyit dinh
+0.305	0.185	0.387	rai thi rht dat khost, mot khi da chis tay thi se khing bao gio quay
+0.305	0.163	0.387	diu Lpi. Phong caich hinh sur aio Van Xuong hic binh thuong ia
+0.667	0.114	0.021	479

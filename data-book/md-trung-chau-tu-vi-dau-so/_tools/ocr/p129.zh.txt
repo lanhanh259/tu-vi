@@ -1,0 +1,39 @@
+0.133	0.936	0.721	miang sic thai tinh yeu, day la dao hoa giai. Tren thuc te, pham la
+0.133	0.914	0.723	nguoi co Lim Trinh thu cung menh, phan nhieu cing yeu thich mi
+0.131	0.892	0.723	thuat, co khuynh huromg ve thu hoa; neu khong. cing se co cam thu
+0.133	0.869	0.725	kha dac biet ve thuomg ngoan, nhat la luc hoi hop voi Tham Lang thi
+0.131	0.845	0.119	cang dung-
+0.207	0.824	0.647	Neu khong gip sao van,ma chi hoi hop voi cac phu dieu
+0.133	0.801	0.723	trong Dau S6i nhu Thien Khoi, Thien Viet, Ta Phu, Hiru Bat, trai lai se
+0.131	0.779	0.725	de lam tang tinh hay ling ting kho xir cua Liem Trinh, dan den tien
+0.131	0.756	0.132	thoai bat an.
+0.207	0.734	0.649	Luc de khang cia Liem Trinh doi vdi tir sat Hoa Tinh, Linh
+0.131	0.712	0.725	Tinh, Kinh Duong, Da La, rat yeu, Cho nen h Liem Trinh dong d
+0.131	0.688	0.725	cung menh thi can phai khong gap tur sat, moi nen chuyen. Nhat la o
+0.129	0.666	0.727	hai cung Ti hoac Hoi, gip tir sat thi chi ve bon ba ti hai; neu gap
+0.129	0.642	0.727	them Thien Hinh, Dai Hao, Hoa Ki, cang chu ve song chet o tha
+0.128	0.620	0.082	huong
+0.205	0.597	0.651	Liem Trinh la sao co tinh chat bien hoa rat phirc tap, tuy co
+0.129	0.576	0.727	thuyet "dao hoa thir"， nhumg lai khong chac chan la "menh dao
+0.129	0.554	0.053	hoa"
+0.172	0.552	0.686	'，hoic co tinh cach dam dang. Chi co mot tinh chat co ban co the
+0.129	0.531	0.729	khang dinh, d6 la ngudi nay tat se co chit lang lo va.di dom, nhung
+0.129	0.508	0.577	noi tam lai chi quan cuc manh, khong dE chieu theo ai.
+0.205	0.485	0.653	Tham Lang la "dao hoa chinh”， Liem Trinh la "dao hoa thi"，
+0.129	0.461	0.725	cung thufc dao hoa, nhung nguoi Tham Lang thi menh lai kheo an
+0.129	0.440	0.727	kheo d, khac vi Liem Trinh hoi co chiit trbi n6i. Cha khac nhau nay
+0.129	0.417	0.230	cain phai.phan bift ro.
+0.209	0.393	0.647	Liem Trinh tuy di dom nhe nhang, trong giao te hoi co chit
+0.129	0.371	0.727	hai huoc, nhumg do co tinh chat chi quan manh, cho nen khong the
+0.129	0.349	0.729	thaiy anh ta di dbm nhe nhang roi lay d6 de ban cong vifc. Tren thuc
+0.127	0.326	0.729	te anh ta rat co thE la mot ngubi c6 tinh "lam vifc theo nguyen tac".
+0.129	0.303	0.725	Lic hbi hop Dia Khong, Dia Kiep, tinh chait nay cang ro ret, cho nen
+0.129	0.281	0.727	thich hop theo dubi cong vifc nghien ciru vE phuong difn khoa hoc
+0.129	0.258	0.713	ki thuat, bdi vi cong trinh khoa hoc ki thuat rat can ngan nap thir tu.
+0.209	0.235	0.647	Liem Trinh dong d cung menh cing thich hop lam vE kieh
+0.129	0.212	0.590	tric, bdi vi cong trinh kien tric co mang y vi nghe thuat.
+0.211	0.190	0.645	Liem Trinh rat ngai Hba Ki, chi va benh tat mau mi. N6 cu
+0.131	0.168	0.723	cung manh, cung tit ach va cung thien di, deu co anhh hurong dehn vin
+0.129	0.147	0.203	trinh ciangubido.
+0.129	0.100	0.039	132
+0.468	0.101	0.388	TRUNG CHAU TU VI BAU SO-TAM HOP PHAI

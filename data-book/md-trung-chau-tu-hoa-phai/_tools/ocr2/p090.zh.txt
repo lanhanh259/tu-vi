@@ -1,0 +1,34 @@
+0.305	0.919	0.256	con cung minh phi tir hda la tg hoa hiu thien
+0.344	0.899	0.349	Mot nguii phli c6 15 hop sao （cung mfnh） the nao d6 moi co
+0.305	0.877	0.385	durpc trinh do tri thirc va trf tuf （cung quan Wfc） cao siu tuong imng.
+0.305	0.854	0.385	va moi co duoc bifu hitn Iofi ndi ai chi （cuns thi bach） nhu wiy: day
+0.305	0.833	0.385	Ia nho ti hoa Inam sinh） va ckc sao nhu Van Xuong, Vin Khic, Tal
+0.305	0.815	0.385	Phu, Hiu Bst, Kinh Duong, Di La, Hbs Tinh, Linh Tinh, Dia Khong，
+0.305	0.791	0.387	Dia Kitp, v.v... dugc can cung phi hoa dieu tiet, moi mieu ta dugs
+0.305	0.769	0.313	qug tich menh vin hokn toln kh.kc nhau cis timg nguoi.
+0.344	0.751	0.349	Ban se hifu sbu hon vE thude tinh tinh thin cia tir hoa, nhat
+0.303	0.726	0.387	ian ldic ching nhip vao cic sao co thude tinh nxi hinh khbc nhau，
+0.305	0.705	0.385	ching se kich thich hoa vi Lam manh them luc the ding cia chc sao.
+0.303	0.684	0.387	Lhy Tham Lang Lam vi du. Tham Lang nga hinh thufe mfc, con kem
+0.303	0.663	0.387	khi thiy, tinh chat "thiy sinh moe co thf dfe thie bin linh cia
+0.305	0.640	0.385	Tham Lang them Ion manh. Lic Tham Lang Hos LAc, khi mfe se
+0.303	0.618	0.387	khong con hinh ding theo kifu khdng co muc tifu, d6 la vi kh kim
+0.305	0.598	0.385	cia Hba Loc co thc ding "uSh nin" dsi voi khi mfe. Cho nen tir hoa
+0.303	0.576	0.387	rit cin thiet trong vife difu chinh bin thin, no khitin cho Tham Lang
+0.305	0.556	0.385	moe vach ra muc tieu dE theo du6i. Nhumng, Hfa LAe cing se khith
+0.305	0.530	0.385	cho khi thdy trong Tham Lang dupc kich thich hoo mi co bifu hitn
+0.303	0.510	0.387	vot, mo chnh aia tri tuf cho Tham Lang mot lupc te dong khic la Dam
+0.303	0.487	0.231	giitu them cim tinh do khi thay mang lei
+0.344	0.443	0.344	Trube khi ching ta thio lufn titp vE "cung vo chinh difu"，
+0.303	0.421	0.385	ban doc nhat dinh phai bitt ro y nghia cia 'cung vo chinh difur，
+0.303	0.399	0.387	Mbi mbt sao toa Lac trong cung neu khing thich ding hoje khing
+0.305	0.377	0.385	phia hop voi yeu cilu cia hoin cinh cung vi viy phai liy hifn tuong
+0.303	0.355	0.387	tur hoa va phi hoa dE phin imng difu chini Lay truing hop ong A tpa
+0.303	0.333	0.387	menh o cung Ti lam vi du （chi c6 truing hop Ti Vi, That Sit cing
+0.303	0.311	0.387	toa thi o cung Hpi, thi cung Ti mbi v6 chinh difu）. g tuong cia cung
+0.303	0.288	0.387	vs chinh ditu niy. chi at cing c6 hinh thsi riing cia no. Tic la trong
+0.305	0.268	0.385	difu kifn cung Ti la Gin Ha Thiny, Phich Lit H6a, Bich Thiuygng
+0.305	0.246	0.385	Th6, Tang D6 Mic, hay Hii Trung Kim; thi doi cung cia no （0 Ngo）
+0.305	0.224	0.385	se doi ing theo thir tu ha Le Bang th6, Duong Lieu mfc, Sa Trung
+0.305	0.202	0.385	kim, Thien Ha thiy, hay Oe Thurng iho （dua vio can cung dE dinh
+0.305	0.178	0.197	nap im 60 Hoa Giap）. （em hinh）

@@ -1,0 +1,31 @@
+0.137	0.936	0.680	Đà (La), Lưu Xương , Lưu Khúc, Hóa Lưu Lộc, Hó: : Lưu Quyên, 1
+0.138	0.916	0.248	Lưu Khoa, Hóa Lưu Kị.
+0.216	0.893	0.637	Trong đó, các lưu diệu như "Thiên Khôi, Thiêa Việt, Kinh,
+0.138	0.869	0.713	Dương, Đà La, Lộc Tôn", và các sao Lưu "Tứ Hóa" đều an gióng -hư
+0.138	0.849	0.368	phương pháp an sao ở nguyên cục.
+0.215	0.806	0.169	1.8.46. Tiểu hạn
+0.216	0.781	0.639	Về vấn để tiểu hạn, Lục Bân Triệu lẫn Vương Đình Chi khi
+0.138	0.758	0.715	luận mệnh đều chỉ dùng lưu niên, không dùng tiểu hạn, vì vậy ở đây
+0.137	0.737	0.169	không bàn đến.
+0.216	0.693	0.279	1.8.47. Lưu niên Thái Tuế
+0.216	0.670	0.641	Khi luận đoán lưu niên, cần phải lấy lưu niên Thái Tuế làm
+0.138	0.647	0.719	chủ, lưu niên Thái Tuế chính là cung độ lưu niên hiện hành. Ví dụ
+0.138	0.625	0.717	như năm Giáp Tí thì lấy cung Tí làm vị trí Thái Tuế; năm Bính Thân
+0.140	0.600	0.715	thì lấy cung Thân làm vị trí Thái Tuế, v.v... Xem cát hung một năm,
+0.140	0.578	0.715	phải lấy các sao ở tam phương tứ chính của vị trí Thái Tuế năm đó
+0.140	0.557	0.715	mà định. Lưu diệu thì dựa vào can của năm đó để khởi, không dùng
+0.137	0.533	0.149	can của cung.
+0.216	0.511	0.639	Muốn tìm hiểu ti mi vận trình trong một năm, phải lây cung
+0.138	0.488	0.717	lưu niên Thái Tuế làm cung mệnh của năm đó, chiếu theo thứ tự 12
+0.140	0.466	0.713	cung là huynh đệ, phu thê, v.v... đi nghịch mà bài bố, vận trình
+0.142	0.444	0.711	trong một năm của vợ chồng, con cái, tiền tài, v.v... đều có thể luận
+0.140	0.422	0.717	đoán. Khi ứng dụng, phải lấy các sao cát hung của đại hạn làm "thế",
+0.137	0.399	0.610	• Du cứn sao cát hung của lưu niên là "dụng" để tham khảo.
+0.215	0.354	0.225	1.8.48. An Đẩu Quân
+0.215	0.332	0.619	Khẩu quyết an Đẩu Quân theo chi của năm, tháng, giờ sinh.
+0.217	0.307	0.142	Nguyên văn:
+0.217	0.237	0.354	Thái Tuế cung trung tiện khởi chính;
+0.217	0.214	0.338	Nghịch hồi số chí sinh nguyệt đình.
+0.217	0.191	0.297	Thứ cung thuận lưu Tí thời vị;
+0.218	0.171	0.308	Lưu chi thời sinh an Đấu Quân.
+0.141	0.106	0.233	KHÂM THIÊN GIÁM BÍ CÁP

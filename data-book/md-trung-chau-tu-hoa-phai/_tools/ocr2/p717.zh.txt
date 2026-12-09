@@ -1,0 +1,35 @@
+0.308	0.914	0.387	nit, thim chi do do mna do vo. Nguyin nhin din den vo chong bat
+0.308	0.892	0.387	hoa va li hon, tuy chi yeu vin do nhin t5 tifn bgc va dao hoa duc
+0.308	0.870	0.387	tinh bira bai; nhumng mire d6 vit chit hoa o thol hitn dai nghiem
+0.308	0.847	0.387	trong hon, cihi nghis ch nhin troi dhy munh mE lam cho hai nguoil
+0.308	0.828	0.387	khong cich nio tro chuyin voi rhan, khing bitt tro chuyin wGi nhau
+0.308	0.806	0.385	nhur the nio, hoje khong mu5n tro chuyin vi nhau, v.v...din de
+0.308	0.785	0.321	vo ching bat hoa roi chia tay, lim cho ni ie li hon Hng cao，
+0.349	0.763	0.346	Trong mfnh bin con duing tro chuytn giao Iunu cam thong
+0.308	0.741	0.387	cia vo chong Ih cung huynh de. Gih thiet cung huynh de vo chini
+0.308	0.719	0.387	difu, du rat co duyen voi ngubi khkc giol nhung tinh duyin va hon
+0.308	0.699	0.387	nhan vin gip nhifu viin de ngoai tri rat kho tim ra duoe caich tim
+0.305	0.677	0.390	hieu vE doi tuong tinh yeu cia minh （difu niy se tao thanh tro ngai
+0.308	0.655	0.387	cho vifc thinb hon）， sau khi tral qua tat ch nhing kh6 khin, hail
+0.308	0.633	0.385	nguoi di ket hon, thuing thuing giia vo chGng sf xdy ra tinh hudng
+0.308	0.613	0.385	kh6 trb chuyin giao Iuru voi nhau hofe Nic tro chuytn giao luru voll
+0.308	0.589	0.387	nhau hay xdy ra cai co, khong duoc im lim, khien cho canh cira hin
+0.308	0.567	0.387	nhdn bi khep lai Trong tiEt niy ching ta s xem xet tim hifu anh
+0.308	0.544	0.344	hubng cie mot s6 ket cfiu o cung huyrh oe dsi wot hon nhin.
+0.349	0.498	0.192	Lic cung huynh de thay Cu Mom：
+0.349	0.478	0.346	Xin dimg vi thiy Cu Min mh cho ring IGc hai vo chong noi
+0.308	0.456	0.387	chuyfn voi nhou thi chi co chi vi hole o6 bfu king khi chitin tranh
+0.308	0.433	0.387	lanh, ma thurbng thly hai ngubd khing noil gi nhung ngim hieu
+0.308	0.411	0.387	nhau, vi trudc khi ket hon hai nguoi di timg trai qua nhieu lan cai va
+0.308	0.389	0.387	6n ao; tuy nhien, phai noi la, quan he hin nhin cia nhing cip vol
+0.308	0.365	0.387	ching cam thuing thay trang thai cing thing Ngwii co chc t6 hop
+0.308	0.345	0.387	nhur Thitn Co, Cu Min-， Cy Min aie toa， "Thiin Ding, Cu Mon"，
+0.308	0.323	0.387	v.v.. d cung huynh de, Nic wo ching cin phai tro chuyin trao doi voil
+0.308	0.301	0.387	nhau, thurong huay tranh cai chuyin Bi hin hay chis tay sao cho tot: vil
+0.308	0.279	0.387	viy. ngubi thupc nhimg menh cich niy, trudc kini ket hon nhit dinh
+0.308	0.258	0.387	phai tro chuyen trao dsi g kiln voil nhau, dE that sur hifu nhau，
+0.308	0.236	0.187	phong xay ra chuyin khong hay.
+0.349	0.192	0.200	Lic cung huynh de thiy Thien Co
+0.349	0.172	0.346	Lic vo chong o6 y kitn nghich nhau din dtn bat hoa, rat cin
+0.308	0.150	0.387	phai tro chuyin trao doi w6i nhou dE di diin nhjn thie chung, Bgn
+0.669	0.101	0.021	717

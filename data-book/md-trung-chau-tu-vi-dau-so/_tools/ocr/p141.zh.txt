@@ -1,0 +1,35 @@
+0.137	0.938	0.099	dien mo.
+0.211	0.919	0.645	Do tinh cach sd truong vE khai sang ma khong gioi thi thanh，
+0.137	0.897	0.717	neu cung phic durc gap "Tir Vi, Thien Phi"， se bien thanh nguoi co
+0.135	0.873	0.719	nang Iuc, chiu khd va tinh chu quan rat manh, nhumg khong nhan
+0.136	0.851	0.719	nai mot khi da thanh cuc dien phat trien, tham chi luc su nghiep da
+0.136	0.828	0.497	on dinh, co khi con muon thay doi cuc dien moi.
+0.209	0.806	0.647	Pha Quan tranh than doat trai, pha hoai trudc roi kien thiet
+0.133	0.783	0.721	sau, cho nen ban than gip nguy nan cing nhieu, de thanh vuot qua
+0.133	0.760	0.721	tam kifm soat, roi vao canh nguy khon ma khong the tu dirng len
+0.133	0.738	0.666	durac. Khi xir sy, thurong de bieh trd ngai nho thanh trac tro Ion.
+0.207	0.715	0.647	Cho nen Pha Quan rat wa gip sao loc, tien tai co nguon vien
+0.133	0.693	0.723	tre phia sau khong ngimg bo sung. goi la "co gbc re". Pha Quan co
+0.133	0.671	0.723	Loc Ton hoac H6a Loc dong cung la tot nhat, hoi hop voi chinh dieu
+0.131	0.648	0.723	Hba Loc khac la ke do, truong hop hoi hop voi Loc Ton la ke do nira.
+0.207	0.624	0.649	Hoa Quyin, Thien Khoi, Thien Viet, Ta Phu, Hiru Bat hoi
+0.131	0.602	0.723	chieu hosc dong do voi Pha Quan, co the lam tang khi the' sang lap
+0.131	0.578	0.725	su nghiep. Neu gap Dia Khong Dia Kiep, thi mot doi nhieu tro ngai；
+0.131	0.556	0.723	gap tir sat Hoa Tinh, Linh Tinh, Kinh Durong, Da La, pham co bieh
+0.131	0.533	0.725	dong, deu gip bat loi trurdc; gip Thien Khoc, Thien Hu, thi chu ve
+0.129	0.512	0.211	tam hon trong r6ng.
+0.207	0.488	0.649	Do Pha Quan co ham nghia pha hoai trudc, kien thiet sau，
+0.129	0.467	0.729	nen cubc doi va su nghifp phai gap bifn dong Ion. Nhung ha co bieh
+0.131	0.443	0.723	dong thi deu co tinh chat "bo ci ma canh tan"，cho nen trong kinh
+0.131	0.421	0.723	doanh lam an phain nhieu deu tir su nghiep cti ma lap nen cuc dien
+0.131	0.398	0.723	mdi, phan Ibn cing chi vE co hai su nghiep mot ltic; lam cong an
+0.129	0.375	0.727	lurong thi chu ve kiem them chirc vu khac, hoic thuong ganh vac
+0.131	0.353	0.723	cong vifc qua mirc. "Ngudi gibi, lam nhieu" chinh la hinh anh cia
+0.131	0.332	0.312	Pha Quan dong cung menh.
+0.207	0.309	0.651	Ni menh Pha Quan, thong thuong deu nen ket hon muon；
+0.131	0.286	0.727	gAp Kinh Duong, Ea La thi cang nhu vay. NEu Pha Quan Hba L6c，
+0.131	0.263	0.725	thi cd khuynh huomng thich sira sacdep, lic nay cain luru y xem tieu
+0.131	0.241	0.725	han co turong hoi sao hinh, sat, ki hay khong. Neu dung thi phai can
+0.131	0.219	0.246	than keo dE lai dau vet.
+0.131	0.106	0.039	14
+0.468	0.108	0.390	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI

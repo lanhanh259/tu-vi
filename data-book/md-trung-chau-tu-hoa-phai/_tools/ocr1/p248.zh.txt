@@ -1,0 +1,38 @@
+0.216	0.920	0.572	cing tir cung nay co tint biet dugc tinh hinh dgi khai cia cha me. Noi
+0.216	0.897	0.572	rong ra, cung nay con dai bifu cho hoim canh gia dinh noi menih tac
+0.216	0.873	0.572	trurong thanh, va gene di truyen cia cha me anh hurong nhur the nic
+0.216	0.853	0.569	doi voi co the cia menh tao. Ngoai ra, cung nay con lien quan dEn
+0.216	0.830	0.572	tinh trang hoc Iuc va tinh hinh khoa cir cong danh cia ho. Hoan canh
+0.216	0.808	0.572	sinh truong ding Ia co anh hubng rat quan trong d6i voi thanh tich
+0.216	0.785	0.572	hoc top cia mot cd nhin, tie do se anh huring din dia vi xa hoi va
+0.216	0.763	0.275	thanh tuu cia ho trong cubc doi.
+0.271	0.743	0.517	N6i chung, HGa Ki d cung phu mau, tuy menh tao rat hifu
+0.216	0.718	0.572	thuan, nhung durong nhur luon co su ngin cach voi cha me. N6i
+0.219	0.698	0.565	Khong chimg mfnh tgo cim thfy cha me thifn vi, khong thuong yfu
+0.219	0.678	0.565	minh nhieu; hote Ia, ho vi cong vifc vi su nghiep, ban ron Jam in de
+0.216	0.655	0.572	Iam cho chat lugng cubc sfng duoc tot hon, nen khong c thori gian
+0.216	0.632	0.569	dinh cho menh tao, dap imng nhu cau cia tam hibn duong su, la chin
+0.216	0.610	0.569	duoe giao Juru va cim thong. Lic menh too ion Ien, da co thanh tuu，
+0.216	0.588	0.572	mu6n phung duong bho hitu cha me. thi lai khong c duyen. Ngoai
+0.216	0.567	0.561	ra, lic gip dh kich bat ngb, menh tgo rit df mdc ching benh Su siu.
+0.271	0.543	0.517	Duoi day xin tom tht chc g tuong co ban cia truong hop H6a
+0.216	0.520	0.331	Ki［nam sinh］ o cung phu mau nhur sau：
+0.279	0.497	0.502	（1） Cung phu mlu Ih dal bifu cho song thin, truing hop Ho）
+0.223	0.477	0.558	<i ccung phu mldu, l chi vih cthia me sding woi nthau khong duryc hoe
+0.216	0.455	0.572	hop, tham chi con co nhieu ditm bao khdc. Nhur quan he gioa cha va
+0.216	0.432	0.572	me khong don thuiln, c the mot trong hai ngurdil co them nguci
+0.216	0.410	0.572	kidc. Cang cing mot dang, cung co the dung nap hai ngubi lh cung
+0.216	0.388	0.338	phu the, co the dua vio linay mh suy ra.
+0.275	0.363	0.509	（2） Vi gitra cac cung Iuc thin co y nghis so sanh, nen chi it
+0.219	0.343	0.565	menh too cing cho ring trong song than c6 mot nguoi khong hon
+0.216	0.320	0.572	menh tao, bat lusn ve hoc luc, ve kitn thic, hay d phuong difn nhan
+0.216	0.298	0.572	sinh quan, minh to deu cam thay cach suy nghi cia minh ding
+0.216	0.277	0.167	hon, sang su6t hon.
+0.275	0.255	0.506	（3） H6a Ki con co y tuong la "lam cho r6i rim". "lam phien'
+0.219	0.233	0.565	va "phirc tap hoa tinh cam". Vi vay truong hop cung phu mau co
+0.216	0.212	0.569	Hoa Ki, la chi vit co su ngin cach giira hai doi, nhung menh tgo lai
+0.216	0.188	0.569	rit quan tam song than, ture c6 hien tuong vira thuong yfu vira oin
+0.216	0.165	0.569	gian, hoic thuong yeu nguoi nay ma oan gisn nguori kia; ciing co
+0.212	0.145	0.572	truing hop doi dai voi cha me khong nhu nhau （c6 the dac biet gin
+0.216	0.102	0.152	KMAM TIMRINGH
+0.747	0.092	0.033	249

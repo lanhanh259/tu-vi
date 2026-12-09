@@ -1,0 +1,32 @@
+0.131	0.937	0.711	cung Dậu; Thiên Phúc là vị tri cọp, tức là cung Dân. (Ki kê cư nhiên
+0.133	0.911	0.116	dữ hồ trù).
+0.207	0.869	0.216	1.8.17. An Thiên Trù
+0.209	0.848	0.501	Khẩu quyết an Thiên Trù theo can của năm sinh.
+0.209	0.825	0.136	Nguyên văn:
+0.211	0.804	0.251	*T**0;2**5*
+0.209	0.782	0.246	FuX01;2*7**
+0.209	0.760	0.253	****L; ***#*.
+0.207	0.739	0.478	Giáp Đinh thực xà khẩu; Ất Mậu Tân mã phương.
+0.209	0.716	0.446	Bính tòng thứ khẩu đắc; Ki thực ư hầu phương.
+0.207	0.695	0.497	Canh thực hồ đâu thượng; Nhâm kê Quý trư đường.
+0.207	0.672	0.125	Dịch nghĩa:
+0.207	0.652	0.363	Sinh năm Giáp Đinh ăn miệng rắn;
+0.209	0.631	0.405	Sinh năm Ất Mậu Tân ở phương ngựa.
+0.209	0.610	0.388	Sinh năm Bính miệng chuột được ăn;
+0.207	0.585	0.317	Sinh năm Ki ăn ở phương khi.
+0.207	0.565	0.341	Sinh năm Canh ăn trên đầu cọp;
+0.207	0.543	0.335	Sinh năm Nhâm gà, Quý ở heo.
+0.207	0.497	0.653	Vi dụ như người sinh năm Ki, Thiên Trù ở nhà khi, tức cung
+0.129	0.475	0.068	Thân.
+0.207	0.430	0.238	1.8.18. An Tiệt Không
+0.207	0.406	0.534	Khẩu quyết an Tiệt Không theo can của năm sinh.
+0.207	0.384	0.144	Nguyên văn:
+0.211	0.340	0.258	****Ż;***iN.
+0.207	0.316	0.425	Mậu Quý Tí Sửu khởi; suy chí Giáp Ki chi.
+0.207	0.293	0.487	Thân Dậu thị Tiệt Không; Tuất Hợi bât luận thứ.
+0.205	0.271	0.129	Dịch nghĩa:
+0.205	0.246	0.660	Sinh năm Mậu Quý khởi ở Tí Sửu khởi; suy đến Giáp Ki thì
+0.127	0.227	0.072	dừng.
+0.205	0.198	0.630	Thân Dậu là Tiệt Không; Tuất Hợi thì không luận như vậy
+0.202	0.152	0.661	Tức là, người sinh năm Giáp KI, an Tiệt Không ở cung Thân,
+0.126	0.114	0.240	KHẢM THIÊN GIÁM BÌ CẤP

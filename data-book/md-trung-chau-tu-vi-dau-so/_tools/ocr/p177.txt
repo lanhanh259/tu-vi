@@ -1,0 +1,38 @@
+0.136	0.936	0.462	sức khỏe có vấn để, dễ đầu đau, đầu choáng.
+0.209	0.913	0.645	Cung mệnh của đại hạn hoặc lưu niên có Thái Dương ở cung
+0.138	0.890	0.717	Ngo, gặp cát tinh thì hoạn lộ thênh thang, kết hôn sinh con trai; gặp
+0.136	0.870	0.721	sát tinh thì nhiều vất vả, cũng dễ mắc bệnh đầu đau, đầu choáng;
+0.135	0.845	0.313	gặp Hóa Kị, có tật bệnh ở mắt.
+0.205	0.801	0.291	- "Thái Dương, Thái Âm"
+0.207	0.780	0.647	"Thái Dương, Thái Âm" đồng độ ở hai cung Sửu hoặc Mùi.
+0.133	0.757	0.721	Thái Dương lạc hãm ở cung Sửu, Thái Âm lạc hãm ở cung Mùi, hai
+0.133	0.734	0.721	cung đều có chính diệu bị lạc hãm. Cho nên, tuy cổ nhân có cách cục
+0.133	0.710	0.272	"Nhật Nguyệt tịnh minh"
+0.394	0.711	0.460	", thực ra không phải nói tình huống "Thái
+0.133	0.689	0.721	Dương, Thái Âm" đồng cung ở Sửu hay Mùi, mà là nói Thái Dương
+0.133	0.667	0.363	ở Mão hội hợp với Thái Âm ở Hợi.
+0.207	0.645	0.648	Lúc "Thái Dương, Thái Âm" đồng độ, tính chất cơ bản nhất là
+0.131	0.620	0.479	có biểu hiện lúc âm lúc dương, rất mâu thuẫn.
+0.207	0.597	0.649	Nói cụ thể hơn, đối với người thì thái độ lúc nóng lúc lạnh,
+0.133	0.575	0.721	đối với sự nghiệp thì lúc tiêu cực lúc tích cực, đối với tiền tài thì lúc
+0.131	0.552	0.304	rộng rãi lúc keo kiệt, bún xin.
+0.205	0.529	0.649	So sánh hai cung, cung Sửu do Thái Dương mất sáng, hào
+0.133	0.508	0.721	quang của Thái Âm không chiếu sáng Thái Dương được; nhưng ở
+0.133	0.485	0.721	cung Mùi, Thái Âm mất sáng lại có thể nhờ Thái Dương chiếu ứng.
+0.133	0.462	0.721	Vì vậy, thông thường cung Sửu không bằng cung Mùi. Người an
+0.133	0.440	0.721	mệnh ở cung Sửu dễ có những hành vi mang sắc thái rất trôi nổi; còn
+0.133	0.416	0.723	khi an mệnh ở cung Mùi, về cơ bản là có tính tình phóng khoáng.
+0.133	0.394	0.721	Nhưng lúc có sát tinh hội chiếu thì an mệnh ở hai cung đều là keo
+0.133	0.371	0.721	kiệt, bún xin. Giả dụ như Thái Dương Hóa Kị, có thể lúc bé thiếu
+0.133	0.349	0.725	duyên phận với cha mẹ, bản thân thì nhiều phen hú vía hoặc bệnh tật
+0.131	0.327	0.725	triển miên. Nếu Thái Âm Hóa Kị thì hay lo nghĩ, đời người cũng gian
+0.133	0.307	0.051	khổ.
+0.205	0.281	0.649	Thái Dương Hóa Lộc, Hóa Quyền, hoặc Hóa Khoa ở cung
+0.133	0.259	0.721	Sứu, có thể tăng sức mạnh của Thái Dương, được Thái Âm nhập
+0.133	0.236	0.721	miếu làm quân bình, nhờ đó tính tình cởi mở hơn khi không được
+0.133	0.214	0.721	hóa diệu, cảnh ngô cuộc đời cũng thuận lợi hơn, theo những ngành
+0.133	0.190	0.721	nghề có tính phục vụ hoặc giáo dục có thể thành tựu. Ưa nhất là có
+0.135	0.168	0.719	Văn Xương, Văn Khúc ở hai cung Tị và Dậu đến hội, không những
+0.135	0.145	0.719	có thể tăng địa vị xã hội, đồng thời còn tăng năng lực lãnh đạo. Đây
+0.136	0.100	0.035	180
+0.466	0.101	0.388	TRUNG CHÂU TỬ VI ĐẦU SỐ - TAM HỢP PHÁI

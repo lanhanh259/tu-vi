@@ -1,0 +1,35 @@
+0.197	0.934	0.677	Nhom nay tinh he, cing chu ve kheo van dung co hpi. co
+0.118	0.911	0.755	nang lurc quan li cuc tot; cing kheo van dung tien bac de loi keo su
+0.118	0.886	0.344	ing ho, nen dugc nhieu tre lurc.
+0.197	0.868	0.676	Van Khic Hoa Ki d cung nao thi khuyet diem cua tinh he nay
+0.117	0.839	0.062	d d6.
+0.195	0.799	0.682	Vi Khuc Hoa Loc d hai cung Thin hoic Tuat, Tham Lang Hoa
+0.117	0.775	0.760	Quyen & doi cung: cung tai bach la "Liem Trinh, Thien Tuomg" co
+0.117	0.750	0.760	Loc Ton dong do hoic vay chieu; cung su nghiep la "Ti Vi, Thien
+0.117	0.727	0.066	Phi".
+0.195	0.704	0.684	Nhom nay tinh he tai locdeu vuong. nhumng Vi Khic ham o
+0.113	0.682	0.764	"Thien La, Dia Vong"， e rang strc khai sang khong du, de ham thich
+0.115	0.657	0.684	an nhan. Cho nen rat ngai Van Khic Hoa Ki o cung phic duc.
+0.195	0.634	0.520	Cung tai bach la "Liem Trinh, Thien Tuong”
+0.704	0.634	0.175	neu dong do
+0.115	0.610	0.766	vdi Loc Ton thi keo kiet, ich ki. Neu Loc Ton vay chieu thi chi ve
+0.113	0.586	0.199	rong rai hao sang.
+0.195	0.563	0.686	Nhung neu gap tinh he nay d luru nien hoic dai han, ma d
+0.113	0.539	0.770	nguyen cuc Liem Trinh Hoa Ki hoac Vi Khiic Hba Ki. thi khong cat
+0.113	0.517	0.550	hurong. chi vE vi tiEn bac ma dan den that bai lbm.
+0.189	0.469	0.693	"Vi Khic, Pha Quan' dong do d hai cung Ti hoac Hoi, ma
+0.111	0.444	0.770	Vi Khic Hoa Loc, hoi hop vti"Tir Vi, tham Lang" 6 cung su
+0.111	0.419	0.770	nghiep, ma Tham Lang Hoa QuyEh, va "Liem Trinh, That Sat" d
+0.111	0.396	0.770	cung tai bach. Luc luan doan can luru y tinh hinh ba tinh he nay hoi
+0.110	0.372	0.492	hgp voi Kinh Duong Da La. （Xem hinh 324）
+0.189	0.349	0.693	Tinh he nay co sirc khai sang rat manh, chi khi dong d6 vdi
+0.109	0.325	0.771	Da La d cung Ti, mdi chi vE sirc khbe khong t6t, gay anh huing den
+0.109	0.304	0.238	Sirc khai sang cia no.
+0.186	0.277	0.687	"Tir Vi, Tham Lang" Hba QuyEn d cung su nghiep, cuc ki tich
+0.109	0.254	0.764	cuC, co the phoi hop tot vdi cung menh. Nhumg cung tai bach lai kha
+0.107	0.232	0.768	yeu, thich tich liy tien bac nhung thieu lyc, dan den khong the ph6i
+0.106	0.207	0.762	hop voi cung menh va cung su nghiep, day la khuyet diem lon nhat
+0.107	0.187	0.179	cua tinh he nay.
+0.187	0.161	0.678	Nguyen nhan khong the tich liy tifn cua thuomg thurbng co
+0.104	0.137	0.625	lien quan den sirc khbe, cing c6 lien quan den hon nhan.
+0.104	0.073	0.245	KHAM THIEN GIAM BI CAP

@@ -1,0 +1,36 @@
+0.127	0.937	0.715	am kim cia That Sat duoc am hoa cia Liem Trinh toi luyen ma thuarh
+0.129	0.914	0.606	hiru dung. NEu That Sat thi menh o cung Ti thi sot kE do.
+0.207	0.891	0.637	That Sat d cung Siru, tuy cing co Liem Trinh dGng di, nhung
+0.129	0.869	0.711	cach auc binh thuing. Neu hoi chieiu bir sat Hoa Tinh,Linh Tinh
+0.129	0.847	0.717	Kinh Durong, Da La, se chi ve hinh khsc, khoin khd, ton thuromng, hoa
+0.129	0.823	0.368	hai, nang thi cuoi cing sinh tin bL
+0.205	0.802	0.643	That Sat rat ngai lac ham, Hoa Ki cing khong wa cac sao tur
+0.127	0.779	0.721	sait. Dia Khong. Dia Kiep, Thitn Hu, Am Sat. chi ve cd d6c, phic khi
+0.129	0.757	0.717	bat toan. Phan nhieu tim den tin gibo dE gidi thodt train the, con dhi
+0.129	0.734	0.546	vE ao hurimg, nhieu lic cam thaiy tam hoin trfing rdng
+0.205	0.712	0.643	That Sat our hai cung Sinu hofc Mili, cung thitn di at ia Thitn
+0.129	0.690	0.719	Phi, chi vE be ngoai cimg rdn mna bin trong giku tieh cim, dl c tr
+0.125	0.667	0.723	huring xust the. phSn Ion hay buGin ba khong duyen oi, df mai kiog
+0.129	0.647	0.253	con bat lgi va hon nhan.
+0.207	0.623	0.634	That Sar gap"Thai Durong, Cu Mon™ a cung De Vupng poi la
+0.129	0.601	0.711	"'cat xir tang hung" （trong cat co hung）. chu vE d trong thuan can
+0.129	0.580	0.423	bong sinh bien co, nen giau bot tai nang.
+0.209	0.557	0.637	That Sat la turong tinh, cac sao Thien Khoi, Thien Viet. Van
+0.131	0.535	0.717	Xuong, Vin Khic, cho toi Hoa Loc, Hoa QuyEn, Hoa Khoa, d6i voi
+0.129	0.513	0.721	no ma noi, deu quan trong, cd thE Lam tang thanh the cho no. Viviy
+0.129	0.491	0.725	khong bang truong hop cac sao cat phian phdi deu d cac cung khac，
+0.129	0.468	0.727	lic aiy cach phbi tri mfnh ban se quan binh hon. Nam menh Thait Sat
+0.129	0.445	0.729	cung phiic dirc nen gip cac sao cat; nir menh Thait Sat, cung phu the
+0.129	0.422	0.214	nen gap cac sao cat.
+0.207	0.379	0.185	3.1.14. Pha Quln
+0.209	0.355	0.649	Pha Qran mieu & ba cung Ti, Ngo. Mii; ham & ba cung Din
+0.131	0.334	0.117	Than DSu.
+0.209	0.310	0.649	Pha Quin la sao thi bay cia Bac Dau, ngi hanh thufe bm
+0.131	0.287	0.269	thiy, hba khi lam"hao".
+0.209	0.263	0.649	Trong Dfu S6, Phd Quin la seo tifn phong, g4p nii ti mo
+0.131	0.241	0.729	dubng, 8ep nubc thi Lam cau, hon nira con xung phong pha trin, dho
+0.129	0.217	0.731	nen tinh chat co ban cia no la co the cong ma khbng the thi. Tirh
+0.131	0.195	0.729	chat nay khitn cho nguoi co Pha Quan thi menh d& co tinh khi rang
+0.129	0.170	0.729	nay.bop chop, nhumg lai chinh muc, cimg ran: d trong hoin cot
+0.129	0.147	0.729	khoin kh6 se biflu hifn tai nang Lanh dao va phach Iuc khai sang oe
+0.129	0.105	0.242	KHAM Tey GHa M CAP

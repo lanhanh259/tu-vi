@@ -1,0 +1,29 @@
+0.275	0.918	0.517	Di sao toa thi cung Mao deu la "Vi Khic, That Sat"， nhumg
+0.216	0.897	0.572	rat co the trong dai van Ki Mao su nghifp cia ong A lai huy hoang：
+0.216	0.873	0.576	con co B trong aai vin Dinh Mao co the phai doi mit voi su nghiep
+0.216	0.850	0.572	gia dinh do vo. Do cac cung co ttr hoa ［nim sinh］ khac nhau se sinh
+0.216	0.828	0.572	ra anh huring khac nhau doi voi "Vi Khic, That Sar”. Ngoai ra, can
+0.216	0.807	0.576	cung dai vin sf dinh gioi han cia "Vd Khic, Thit Sat"； them vao d6
+0.216	0.783	0.572	Ia tac dung cua cac sao khic trong cung, se khitn cho cing la dai vin
+0.216	0.762	0.572	d cung Mio （khac cung chire）， nhung hai ngubri A va B se gap phai
+0.216	0.740	0.572	canh ngo cufe doi hoan toan khac nhau. Tuy hanh han caing deu la
+0.216	0.717	0.572	“Vu Khic Thit Sat"， nhung o dia ban khac nhau, luc hinh han den
+0.216	0.695	0.572	cung niy se thay cat hung hoa phiic hoan toin khdc nhau. Hu6ng hio，
+0.216	0.673	0.576	cung menh, cung tai bach vh cung quan Ioc cia doi vin co tinh lien
+0.216	0.652	0.572	quan bat khi phan "nhat the tam difn"； can cung cia ching phi h6a
+0.216	0.628	0.572	cing se dnh huong den sur hung suy cia hanh hon "VG Khic, That
+0.216	0.607	0.045	Sar.
+0.275	0.565	0.401	9.3.4. Vidy vi phuong phap giai dodn dgi vgn
+0.275	0.517	0.442	Lay hai menh bain A va B Jam vi du （xem hinh 49, 50）：
+0.725	0.477	0.045	THAN|
+0.320	0.408	0.033	TaN
+0.647	0.408	0.052	TuExO
+0.320	0.342	0.037	MAD
+0.743	0.342	0.041	TUAT
+0.621	0.275	0.086	TITAI RACH
+0.755	0.272	0.030	1O1
+0.506	0.262	0.059	Tom Lm
+0.219	0.250	0.071	Tiaa Twens
+0.361	0.248	0.048	Cu Mte
+0.643	0.248	0.056	Tui Am
+0.476	0.202	0.051	H.49.

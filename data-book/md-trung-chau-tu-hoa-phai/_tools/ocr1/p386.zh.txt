@@ -1,0 +1,30 @@
+0.271	0.918	0.509	Ca tinh cuong axong, tinh tinh ki quai, tinh khi de kich dong.
+0.271	0.895	0.520	The luc tot, chju dung dugc vat vi, hay so do tinh toan，
+0.212	0.872	0.513	khong thich bi thier thoi, khong cam tam de ngubi ta lira gat.
+0.264	0.852	0.528	D& bi te nga, bi thuong bat ngo; it mhe benh, nhung mot khi
+0.212	0.828	0.580	mac benh thi rat khd tri khbi. （Xin xem them muc lien quan trong
+0.212	0.803	0.093	chuong 6）
+0.271	0.762	0.428	Cung tat ach phi Hba Quyin nhip cung thien di：
+0.268	0.735	0.524	Co duyen vei ngucl chung quanh, rat ban ron, thuong bin ba
+0.212	0.715	0.115	d bin ngoii.
+0.219	0.650	0.335	Khin surc khde sa siit, co thebi tSn hgi.
+0.275	0.607	0.416	Cung tit ach phi H6a Quyin nhip cung no boc：
+0.271	0.583	0.520	Co duyin voi ban be, chon Iu ban be giao du rit cfin than, se
+0.212	0.563	0.245	mudn gio du nhfeu ban be.
+0.271	0.538	0.520	De vitinh cam xung domng ma vuot qud gidi han dinh bon vol
+0.212	0.518	0.152	nguoi khhc gioi.
+0.271	0.495	0.424	Cong vifc hay sur nghuiep deu duoc ban be trg luc.
+0.279	0.452	0.420	Cung tit ach phi Hoa Quyin nhip cung quan 10c
+0.275	0.430	0.513	Li ngudi rat c6 tinh thin trich nhifm, co yau clu cao dsi voil
+0.216	0.408	0.316	cong vifc hay sur nghifp. khs lao tam.
+0.268	0.383	0.524	Mo rong sur nghitp qud do hosc lam vifc qud met moi, khien
+0.212	0.363	0.190	co thet bi t6n thuomng.
+0.275	0.318	0.442	Cung tit ach phi Hoa Quyin nhip cung dien trach：
+0.275	0.298	0.290	Kinh doanh hoic mo tkim tai nha.
+0.268	0.277	0.524	Ci quyitn chi dao d nhi: duc vong doi voi tai phi rat manh：
+0.216	0.252	0.301	st co tinh trang tranh ginh gia sin.
+0.208	0.220	0.584	man depa oh iuc Ahice mpat co the diy vilo mehte chuyin
+0.283	0.162	0.420	Cung tat ach phi Hoa Quyen nhap cung phic dic
+0.286	0.142	0.494	2uan he giao t rat tot dep: thich hubng thu tiru sdc; sinl
+0.216	0.098	0.164	KHAM THIEN BI NGHL
+0.721	0.088	0.067	•.

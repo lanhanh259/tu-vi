@@ -1,0 +1,38 @@
+0.212	0.920	0.576	người có vui vé, hạnh phúc hay khỏng? Có thóa măn với thành tưu
+0.216	0.897	0.572	của bản thân hay không? Lúc bị xung kích, thành quả của sự nỗ lực
+0.212	0.877	0.580	có tiêu tan thành mây khói hay không? Bản thân có được hưởng thụ(
+0.216	0.855	0.390	đây đủ thành quả nỗ lực của mình hay không?
+0.275	0.833	0.517	Chi lấy cung có Hóa Lộc, Hóa Kị [năm sinh] để thuyết
+0.216	0.810	0.576	minh. Giá thiết cung mệnh có sao Hóa Kị, cung phu thẻ có sao
+0.216	0.787	0.576	Hóa Lộc là nhóm A; cung mệnh có sao Hóa Lộc, cung phu thê
+0.216	0.765	0.572	có sao Hóa Kị là nhóm B, nhưng các sao ở cung mệnh và cung
+0.216	0.745	0.576	phu thê của hai nhóm A và B đều giống nhau, vậy các bạn sẽ
+0.216	0.720	0.576	luận giải tinh hình hôn nhân của họ thế nào?! Giỗng nhau
+0.216	0.700	0.572	chăng? Rõ ràng vận thế tiên thiên của hai người sẽ khác nhau,
+0.216	0.677	0.572	ngoài ra, cuộc sống hôn nhân của nhóm A, đối với mệnh tạo mà
+0.216	0.655	0.572	nói, sẽ vì hôn nhân mà trả giá mọi thứ, để cuộc sống hôn nhân
+0.216	0.633	0.572	được êm ấm họ sẽ nuốt giận nín nhịn, nhưng cuối cùng vẫn là li
+0.216	0.610	0.572	hôn; còn nhóm B thì mệnh tạo tuy là người đa tình, đây cảm
+0.216	0.587	0.572	tính, nhưng lại khó gấp được đối tượng để phối đôi, trước khi
+0.216	0.565	0.572	kết hôn sẽ thấy khó khăn trùng trùng. göp nhiều trở lực, sau khi
+0.216	0.545	0.572	kết hôn còn có thế vì người phối ngấu mà ôm nặng ngở vực.
+0.216	0.520	0.572	trước sau không cách nào buỗng bỏ. Cảnh ngô gặp phải trong
+0.216	0.497	0.572	tinh trường của hai nhóm hoàn toàn khác nhau, tuy kết luận
+0.216	0.475	0.572	đều là hôn nhân bất hạnh, nhưng thực ra, lịch trinh tâm lộ của
+0.216	0.453	0.223	họ hoàn toàn khác nhau!
+0.271	0.430	0.517	Lại ví dụ. vào một đại vận nào đó, can cung đại vận
+0.216	0.408	0.572	khiến Hóa Kị ở cung phụ mẫu của địa bàn, còn Hóa Khoa ở
+0.216	0.387	0.572	cung quan lộc của địa bản, giả định người này là nhóm C; còn
+0.216	0.365	0.572	người khác thì can cung đại vận khiến Hóa Kị ở cung phụ mẫu
+0.216	0.345	0.572	của địa bàn, Hóa Khoa ở cung tái bạch của địa bàn, giá định
+0.216	0.320	0.572	người này là nhóm D. Giá thiết các sao ở địa bàn của hai người
+0.216	0.298	0.572	đều giống nhau, chỉ khác tứ hóa; như vậy trong đại vận này
+0.216	0.278	0.572	người nhóm C sẽ dễ sinh bệnh nhưng không đến nỗi nghiêm
+0.216	0.253	0.572	trọng, dủ bệnh nặng cùng chóng khỏi; nhưng người nhóm D thì
+0.216	0.232	0.572	không được lạc quan cho lắm, có thể lâm trọng bệnh! Lúc này vị
+0.216	0.208	0.572	trí của sao Hóa Khoa đóng vai trò then chốt trong chuyện có
+0.216	0.188	0.572	nguy ách háy không. Đến đây có lễ các bạn đã biết nguyên nhân
+0.216	0.167	0.572	tại sao người thuộc nhóm C và nhóm D dủ có tố hợp sao đồng
+0.216	0.145	0.297	dạng vẫn có vận trình khác nhau.
+0.216	0.095	0.033	694
+0.491	0.102	0.294	TRUNG CHÂU TU VỊ ĐÂU SỐ. TẾ HÒA PHẢI|

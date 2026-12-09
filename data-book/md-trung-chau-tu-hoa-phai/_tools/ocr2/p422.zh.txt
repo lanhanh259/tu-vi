@@ -1,0 +1,38 @@
+0.349	0.919	0.267	（3） Dai bieu cho be vi co the la he tieu hba, ti vi.
+0.349	0.899	0.069	Viti dia li
+0.349	0.875	0.295	Lau cao nhia lon, ngin hing, cing trinh kien tric Ion.
+0.349	0.855	0.118	Kien lip quan niem
+0.349	0.832	0.346	Tur Vi la chu te cia chc sao, cin Thien Phi thi qudn hat bay
+0.308	0.811	0.387	sao, thuoe tinh nga hinh cia hai sao niy deu thufc th6, nhung Thien
+0.308	0.791	0.387	Phi thudc duong th6, la "Venh tinh"， thich ra lnh, chE ngw ngubi
+0.305	0.769	0.390	khdc nhumg lai khong thich bi quin thic, co thf gis va y nitm lam
+0.308	0.746	0.385	ong chd. Do ua si difn, chi trong thin phjn, dia vi nen ngay ch ckc
+0.308	0.726	0.385	phuong difn nhur cich in mlc, so guin, Sim thuc ho dfu chi trong.
+0.308	0.704	0.364	Cho nen, ngoii "Loc kh6 （Kho Ic）， cin dups goi la thin "Y Le
+0.349	0.684	0.346	Thien Pha lh sao chi vE thong minh, bung da rong ral, nhung
+0.305	0.662	0.390	cich xir sy cang tham, c tim co, cich cin nhke I lE su tinh khac voi
+0.305	0.638	0.387	nguoi binh thuing, cho nin dsi voh vin dE mnh bo chip truadc se lam
+0.308	0.618	0.387	cho ngubi ta co cim gibe chuyen be mh xe ra to. Thien Phi khbng co
+0.308	0.596	0.385	tir hoa, nhung bin thin da co tinh chit cia H6a Khoa, giong nhu bin/
+0.308	0.574	0.387	thin Ti Vi die bift ds co tinh chit cia H6e quyfn, neiu Ti Vi con
+0.305	0.552	0.390	Hoa QuyEn, thi gibng nhu "ve rin them chin'.Thitn Phi gidi xr l|
+0.308	0.530	0.385	su vu linh tinh, lit vit: co khuytt dim qus tinh todn Ioi ich, ngoal
+0.308	0.508	0.290	trir tinh thuc dung con co khuynh hudng hien thuc.
+0.349	0.487	0.346	Chc c5 thur deu cho rins Thin Phi va Ti Vi toa lac o cung
+0.308	0.463	0.387	no boe la kha bat loi vi nhu viy duong su se khing duoc vin dung
+0.308	0.443	0.385	cic sao quan trong, chd vE vife gi cing nghe ngudi khdc sai khieh，
+0.308	0.421	0.385	bin than chi biet ving ving da da... Nhumng xa hoi hifn dai da khic
+0.305	0.399	0.387	xura, nfu noi d cung n6 bfe co Tir Vi Thien Phir la co ban be sieu
+0.308	0.377	0.385	cip, nhu vay khing phai lh chuyin 16t sao? Lic gip kh6 khan, ban
+0.308	0.355	0.385	thin co cira de cau cinul Hon nia， "Tir Vi, Thien Phi" o cung no b6c，
+0.308	0.333	0.385	con chui vE duys quy nhin chuilfu c6, dE bpt, ra sikc turong trg. Vio
+0.308	0.311	0.385	nhimg thoi ditm then chot quan trong c6 tha dupe giip di, so woil
+0.308	0.291	0.387	tinh trang bin thin phai nghitn rang mjt minh phain dsiu, khong
+0.308	0.268	0.385	phai la nhe nhang hon nhitu sao7 Noi mit cach khac, co the kit giao
+0.308	0.247	0.385	voi ban be quan qug hien dat, ngubi giau co, la chimng t6 trinh do.
+0.308	0.224	0.385	ning Iurc cia ban thin cing khing i. nfu khing, Lam sao phi hop
+0.308	0.200	0.251	voi li ke vat di loai tu （vit tu tip theo loalll
+0.349	0.180	0.344	MGt s6 quan nifm trong khos Ti Vi Dfu S6, theo quan ditm
+0.310	0.158	0.382	ve gid tri cia xi hoi ngiy nay di thay dai, nin phai dieu chinh cach
+0.308	0.111	0.021	422
+0.495	0.116	0.197	TRENG CHAU TO VI DAU SO -TU HOA PHAI

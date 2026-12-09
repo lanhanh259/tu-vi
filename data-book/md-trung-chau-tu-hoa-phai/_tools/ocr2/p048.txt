@@ -1,0 +1,35 @@
+0.349	0.918	0.346	Có thể xem vẽ phúc khí, đạo đức, tức phẩm chất, đức tính.
+0.308	0.897	0.387	quan niệm, lí tưởng, sở thích, thị hiếu của mệnh tạo; cũng biểu trưng
+0.308	0.875	0.385	cho tình trạng hưởng phước, thù tạc, hưởng thụ, y thực tài lộc. Nêu
+0.305	0.854	0.387	là nữ mệnh thì liên can đến chuyện sinh đẻ. Cung phúc đức cũng đại
+0.308	0.833	0.385	biểu nhân sinh quan, như lạc quan hay bì quan, tích cực hay tiêu cực;
+0.308	0.815	0.385	nên có thể dùng để xem mệnh tạo có lỗi suy nghĩ bế tắc không, trong
+0.308	0.791	0.387	lòng có phiên não hay không, xem có điều gì khiến tâm tư nặng nễ
+0.308	0.768	0.210	mà không buởng bò được hay không.
+0.346	0.747	0.349	- Cung vị phụ mẫu của cung mệnh lập thái cực là cung phụ
+0.308	0.729	0.033	mẫu:
+0.346	0.707	0.349	Xem lúc nhỏ mệnh tạo được cha mẹ chấm lo thế nào, cuộc đời
+0.308	0.684	0.387	bằng phẳng hay gập ghênh, tải trí và tinh trạng di truyên thế nào;
+0.308	0.662	0.385	tinh hình đối đãi giữa mệnh tạo với cha mẹ. Cũng có thể xem về cả
+0.308	0.640	0.385	tính và cách cục cao thấp của cha mẹ; cha mẹ hay thượng cấp với
+0.308	0.620	0.387	mệnh tạo có duyên phận hậu hay bạc. Cung phụ mẫu còn là cung
+0.308	0.596	0.351	văn thu, có thể xem về công danh, học lực, và 1Q của mệnh tạo.
+0.349	0.552	0.192	1.8.2. Cung huynh đệ lập thải cực
+0.349	0.508	0.103	- Cung huynh đệ:
+0.349	0.488	0.185	Xem cá tính, hành vi của anh em.
+0.346	0.465	0.349	- Cung vị huynh đệ của cung huynh đệ lập thái cực là cung
+0.308	0.444	0.051	phu thê:
+0.349	0.423	0.346	Cũng có thế xem tinh hình tác động lẫn nhau tốt hay xấu
+0.308	0.401	0.382	trong quan hệ anh em bạn bè và những mỗi quan hệ ngang vai khác.
+0.346	0.379	0.349	- Cung vị phu thẻ của cung huynh đệ lập thái cực là cung tử
+0.308	0.359	0.026	nữ:
+0.349	0.335	0.346	Có thể xem vẽ tinh trạng hôn nhân của anh em, và xem người
+0.308	0.315	0.387	phối ngẫu của họ có cách cục cao hay thấp, tính cách thế nào, thái độ
+0.308	0.293	0.131	đôi nhân xử thể ra sao.
+0.346	0.269	0.346	- Cung vị từ nữ của cung huynh đệ lập thái cực là cung tài
+0.308	0.249	0.036	bạch:
+0.349	0.227	0.346	Dùng để xem duyên với người khác giới và tinh hình họp tác
+0.308	0.207	0.177	đầu tư của anh chị em hoặc mẹ.
+0.349	0.185	0.346	- Cung vị tài bạch của cung huynh đệ lập thái cực là cung tật
+0.308	0.165	0.028	ách:
+0.497	0.123	0.192	TRỊNG CHẤU TỪ NỊ ĐẢU SỐ - TẾ HỒA PHẨI

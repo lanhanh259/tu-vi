@@ -1,0 +1,36 @@
+0.143	0.931	0.728	cung co pha tan. than bai. Nhumg neu "Liem Trinh, Pha Cuin" thiy
+0.141	0.908	0.732	sa Sao sal, ki hoi hop. thi pha tan, that bai da doan, mot doi cing
+0.143	0.887	0.732	Nhon. Neu lai pap them Dai Hao, thi ngheo den do khong co dil de
+0.140	0.863	0.099	cam dui.
+0.218	0.843	0.655	"Liem Trinh, Thien Phi" gap Loe Ton, Thien Mi, la1 Bap
+0.139	0.819	0.736	them Vin Xurg. Van Khic, Thien Khoi, Thien Viet, chi vE mot doi
+0.139	0.797	0.736	glau co sung hic. Neu kh6ng co sao cAt, thl gia san vao bactrung; Bap
+0.138	0.773	0.357	cac sao sat, ki thi chi ve that bai.
+0.213	0.752	0.662	"'Liem Trinh, Tham Lang" rat ua cd Hba Tinh hoac Linh Tinl
+0.136	0.730	0.737	dong do. hoi chieu cing cat, chi ve cd ngu6n tiEn tai bat ngo; neu
+0.135	0.706	0.740	khong. cing chi ve hoanh phat hoanh pha. Neu lai gip them sat tinh
+0.133	0.683	0.742	thi chu ve pha tan, that bai cang nang. Neu gip Hba Ki, thich hop Bia
+0.133	0.660	0.742	nhap quan doi hay nganh canh sat, hoac lam nghe phau thuat ngoai
+0.133	0.637	0.742	khoa, nha khoa; ha cach thi lam d6 te, nhur vay cd the tranh hung
+0.131	0.615	0.742	hiem; co cat rinh hoi chieu con cleu ve du gia, nhumg khong nin diu
+0.131	0.591	0.536	ca, cing nen de phong vi sic ma pha tan, that bal.
+0.207	0.547	0.156	（7） Thien Phii
+0.209	0.521	0.667	Thien Phi la kho tien, thi cung tal bach, chu vE co the tich tw，
+0.129	0.497	0.439	vi vay phan nhieu dEu giau co, sung tic.
+0.216	0.475	0.663	NEu hoi Ta Phu, Hiru Bat, Loc Tan, Hba L6c, Bip them Tir
+0.129	0.451	0.363	Vi. Va Khic la cach cuccu phi.
+0.207	0.427	0.667	Thien Phu d cung binh nhan, trubc thi gian nan sau mdi co
+0.127	0.406	0.094	tien cua.
+0.205	0.380	0.669	Thien Phu gip Dia Khong, Dia Kiep, Dai Hao, cing khong
+0.125	0.357	0.752	chi ve pha tan, that bai, ma chi chi vE moi khi tien vao at d6ng thdi
+0.123	0.335	0.152	se c6 hao ton.
+0.205	0.311	0.676	Neu Thien Phi cd Kinh Durong, Da La, Hoa Tinh, Linh Tinh，
+0.123	0.289	0.756	Thien Hinh hoi chieu, chi vE vi tien bac ma dan den tranh chap, hoic
+0.123	0.265	0.220	dinh den kien tung.
+0.199	0.220	0.142	（8） Thai Am
+0.201	0.195	0.678	Thai Am chi ve phi, vi vay khi thi cung tal bach thi chi va
+0.119	0.169	0.084	dur gid.
+0.201	0.146	0.680	Thai Am nhap cung mieu, nong hoi voi Loc Ton, Hba L6e，
+0.117	0.123	0.643	Ta Phu, Hiru Bat, Van Xurong, Vin Khic, la menh giau co.
+0.478	0.078	0.402	TRUNG CHAU TU VI DAU BO-TAM HOP PHAI
+0.111	0.067	0.045	294

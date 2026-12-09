@@ -1,0 +1,35 @@
+0.308	0.919	0.387	khac Iai thich hop Lam vifc trong cong ti nho, hojc ty sing iip co
+0.305	0.899	0.390	nghifp ma cing co titing thm. Khi ban phii doi mjt voi su Iura chon
+0.308	0.877	0.387	quan trong vE sinh kE va su nghitp, Tir Vi Diu S6 c6 the giip ban
+0.305	0.855	0.390	tim ra dip an, dE nim tien co. Trong tet nay ching ta se tim hifu
+0.308	0.833	0.315	xem co hoi ving quyet thing tai noi Lam vifc nim o dau
+0.349	0.791	0.218	Cung menh co Tir Vi hoic Thien Phir
+0.349	0.771	0.349	Vi bin than rat co ning Iuc, se lh nguoi tno li duge chip tren tin
+0.305	0.749	0.390	tuong va nhio cay. vE chirc vu rat dh duos thing kn cip chi quin，
+0.308	0.727	0.387	cing de y thi ma kitu ngao, nghi ring chic vi d6 phai lh cia minh.
+0.308	0.705	0.387	Niu kifu cich qus ding thi kho trinh co ngly se va vho vich dh, cho
+0.308	0.685	0.387	nen, nguii co minh cich nay dl thst bei vi tic phong pho truong
+0.305	0.660	0.121	cong trang cua minh
+0.346	0.620	0.349	Cung menh c6 mot trong ba sao Thit Sit, Phi Quin, Tham
+0.305	0.596	0.036	Lang
+0.346	0.574	0.349	Kha dfc Ifp, nlng Iuc phin dodn tft. khbng thich bi ube thic
+0.308	0.552	0.385	co tic phong rit qul quyet, ma cin hinh ding theo tinh tr nhien.，
+0.308	0.532	0.387	Lie ngubi nay trong ngobi git duoe thing bing, thuing thuong
+0.308	0.508	0.387	cang Ih luc dang o trong vin trinh thdng Iot: trude do, rat co the|
+0.308	0.487	0.387	menh tpo gip rit nhifu trbc tro, de xung aing va co hinh ding 16
+0.308	0.465	0.126	ming, IiEu linh vo ich.
+0.349	0.423	0.159	Cung menh co Hoa Quyfn：
+0.349	0.399	0.346	Hoa Quyin l chi vE canh tranh va thing chir, no o trong
+0.308	0.377	0.387	cic cung se co nhing y tuong khic nhau, anh huing den xu thi cia
+0.308	0.357	0.385	su nghitp. Khuyet difm cia truing hop cung minh co6 Hba Quyin Ll
+0.308	0.337	0.385	hoi c5 chisip, dl tim cao khi ngao, ki vong, vio bin thin qud cao, rall
+0.308	0.315	0.387	chi quan. Trong Iinh vus chuyin nghitp dl thinh ngubi xuat
+0.308	0.291	0.387	ching phin nhieu co cach cyc Linh deo, hiy bilt trin quy vin tot
+0.308	0.271	0.387	cia minh ma n6 luc de det durpc thanh tpu. Neu cung minh cia
+0.308	0.249	0.385	nguyin cuc khing c6 Hiba Quyin, nhug lic cung minh cia dgi vin
+0.310	0.227	0.382	holc Iuu nitn o6 H6a Quyen, chu ve trong dai van holc luu nien niy，
+0.308	0.205	0.385	menh to cing se la nhan vit co khi the oai phong o noi lam vifc，
+0.308	0.184	0.387	netu thubc nhom ngubi di lam huing luaong cing co co hoi thang
+0.308	0.163	0.033	chirc.
+0.308	0.116	0.023	388
+0.497	0.123	0.195	TRINC CHADT M7BAUSO-TI HOAPHA

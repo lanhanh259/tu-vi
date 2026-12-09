@@ -1,0 +1,38 @@
+0.212	0.918	0.569	tam li, no co the turong trung cho quan niem hay cach chon Iua nguo
+0.212	0.895	0.576	phoi ngau, dinh cac dieu kien thanh Iap hon nhan, via con co the
+0.216	0.873	0.572	doin ra menh tao co nhieu hay chi co mot nguoi phoi ngau, kat hon
+0.216	0.850	0.569	Dao suueu ian （nam nu co guan he song chnung aeu guoc xem la hor
+0.216	0.828	0.572	nhain, nhu vo chang co ket hon）. Vicung phu the co tinh so sanh va
+0.216	0.808	0.572	quy chifu voi cung minh, nen phai xem phoi hop vfi cung menh, do
+0.216	0.785	0.572	do co the dodn dugc cach dbi dai cia menh tao doi voi nguii phai
+0.216	0.765	0.576	ngau trong cudc soing hon nhan. Mol goc d0 khac cia cung phu the
+0.216	0.740	0.572	theo nghia rong ia， "co chong thi phai co vg"， turc phai co hai nguoi，
+0.216	0.718	0.572	do do sau khi quan he hon nhian thanh Isp, cung phu the ngoai vife
+0.216	0.698	0.572	chi ve ngubi phdi ngiu, con co ban thian menh tgo trong db, cing la
+0.216	0.675	0.576	bieu trung cho hop thf cia hai ngubi: ding thoi, cdc sao trong cung
+0.216	0.653	0.572	phu the turong nhur khong phai cia menh tqo, nhumng thue ra sau khi
+0.216	0.632	0.572	quan he vg chong thanh I6p, menh tao si gidn tiep co cac tinh chit
+0.216	0.607	0.227	cua cac sao trong cung niy，
+0.275	0.587	0.517	Nher da thuat d tren, cung phu the trude vh sau khi hon nhan
+0.216	0.565	0.572	thinh Lip se co sur biin hoa kha Ion, vh hai goc d0 phin tich nay tit
+0.216	0.542	0.576	nhien cang se khic nhau. Dat trin ritn ting I lugn nay, hien tugng
+0.216	0.520	0.572	cung phu the phi hoa duong nihien se sinh ra rit nhitu "thdy tuong"
+0.216	0.497	0.572	vi co cic huong tac dong khic nhau: Hien tuong phi hon cia no co
+0.216	0.475	0.572	the thay dSi trude vh sau khi hon nhin thanh Iap. Xet d mot gbc do
+0.216	0.453	0.572	khdc, d6 lh sur dieu chinh khi hon nhan thanh 10p, c6 the trude khi
+0.216	0.432	0.572	hon nhan thanh IAp phai trai qua kh6 nan: caing co th& la nguoi phai
+0.216	0.410	0.572	ngiu tro gitip hay c6 anh huomg din menh tgo, hotle sau khi hon
+0.216	0.387	0.572	nhin thinh I0p menh tao cd duoc dong Iuc mdi va ki vong moi; cang
+0.216	0.367	0.569	co thEf cudc hon nhin nay tao ra 6p luc d6il voi menh too, do c6 thE la，
+0.216	0.343	0.572	tnurdc khi hon nhan thanh Iip thi thir thach, con sau khi hon nhin
+0.216	0.322	0.572	thianh lap thi ube thdic, b6 bugc menh tao. Nhumg nhieu luic, hien
+0.216	0.300	0.572	tuong cung phu the phi hba hay tu hba rat co the la chi vi co ngudi
+0.216	0.279	0.573	thir ba d6 on dinh cia hon nhan, hojc cach nghi cia menh tpo hay
+0.216	0.255	0.405	chch nghi cta ngubi phoi ngiu ve tinh yeu, v.v...
+0.271	0.233	0.517	Lay cung phu the phi Hoa Ki nhap cung tir ncr Jam vi du, tir
+0.216	0.212	0.572	cac hurong da thust d tren, ching ta co the phat hifn c6 nhieu tinh
+0.216	0.190	0.572	hudng khac nhau co the xay ra. Vi cung phu the va cung tir nir la hai
+0.216	0.168	0.572	nhom dsi tuong nhanvit rieng bitt; do d6 trubc tien lay d6 lam bo
+0.216	0.145	0.572	phan de xem xet. Day la y tuong: phuong thirc quan thic va day do
+0.216	0.098	0.030	262
+0.491	0.102	0.294	TRLNG CHAU TUYTDAUSO-TU HOA PHAI

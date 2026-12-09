@@ -1,0 +1,61 @@
+0.158	0.932	0.411	bố ở tinh bàn nguyên cục để luận đoán.
+0.234	0.911	0.648	Tuận đoán lưu niên cũng vậy. Như lưu niên năm Giáp Tỉ,
+0.158	0.889	0.722	mượn sao của cung Tí trong tinh bàn, tức lấy Thiên Cơ làm chính
+0.156	0.868	0.726	diệu của cung mệnh của lưu niên. Đồng thời cũng từ cung Tí bài bổ
+0.156	0.845	0.724	nghịch chiều, láy cung Hợi làm cung huynh đệ của lưu niên... đên
+0.154	0.822	0.446	cung Sứu làm cung phụ mẫu của lưu niên.
+0.232	0.801	0.647	Nhưng khi tìm các lưu diệu, do là lưu niên Giáp Tỉ, cho nén
+0.152	0.778	0.730	phải dựa vào can Giáp đế tìm các lưu diệu, mà không dùng "Binh
+0.150	0.756	0.478	Tỉ" của tinh bàn, điểm này cần đặc biệt chú ý.
+0.228	0.734	0.653	Tóm lại, do cung mệnh có thể "phi động", cho nên khi luận
+0.150	0.711	0.731	đoán vận thế của đại hạn, lưu niên, cần phải theo những điều vừa
+0.148	0.688	0.736	thuật ở trên để nhận thức tính chất của cung mệnh sau khi đã "phi
+0.148	0.666	0.078	động".
+0.154	0.628	0.092	SỰ NGHIỆP
+0.335	0.629	0.089	GIAO HOU
+0.456	0.629	0.045	NGO
+0.520	0.629	0.078	THIÊN DI
+0.651	0.629	0.035	MUI
+0.700	0.630	0.086	TẬT ACH
+0.823	0.630	0.049	THAN
+0.154	0.614	0.109	Lêm Trish hôm
+0.337	0.615	0.103	Cụ Mên vượng
+0.522	0.616	0.123	Thiên Tưởng nhân
+0.704	0.615	0.125	Thiên Đồng vương
+0.154	0.602	0.107	Tham Lang hôm
+0.704	0.603	0.123	Thiên Lương hãm
+0.152	0.565	0.103	ĐIẾN TRẠCH
+0.269	0.565	0.047	THIN
+0.700	0.565	0.088	TAT HẠCH
+0.834	0.565	0.039	DÂU
+0.152	0.552	0.095	Tidi Ảm nhân
+0.704	0.552	0.109	Va Khóc vượng
+0.704	0.540	0.101	Thắt Sắt nhòn
+0.148	0.503	0.090	PHÚC ĐỨC
+0.271	0.502	0.043	MÃO
+0.368	0.501	0.012	:
+0.702	0.502	0.170	TU NƯ 0 TUAT
+0.150	0.488	0.103	Thia Phò bình
+0.704	0.488	0.117	Thái Dương hôm
+0.146	0.440	0.080	PHU MAU
+0.273	0.438	0.035	DAN
+0.333	0.438	0.054	MỊNH
+0.439	0.440	0.057	D SỮU
+0.509	0.437	0.099	HUYNH bE
+0.645	0.438	0.043	В тГ
+0.698	0.443	0.084	THU THE
+0.840	0.438	0.035	HƠI
+0.333	0.424	0.076	Từ Vi miếu
+0.517	0.425	0.101	Thiên Ca miếu
+0.331	0.411	0.113	Phi Quên wong
+0.329	0.388	0.037	2-11
+0.472	0.342	0.068	H.50
+0.207	0.302	0.109	(1) Từ Vi
+0.207	0.254	0.392	- Tử Vi độc tọa ở cung Tí hoặc Ngo
+0.209	0.231	0.674	Từ Vi độc toa, ở cung Tí không bằng ở cung Ngọ, bởi vì khi ó
+0.125	0.207	0.758	cung Ngọ là nhập miếu, tài lãnh đạo và lực điều hòa chế hóa đều lớn
+0.125	0.184	0.756	hơn khi độc tọa ở cung Tí, vì vậy địa vị và thi phú cũng đều hơn hắn.
+0.201	0.161	0.682	Từ Vi độc toa, ngoài việc ưa "bách quan triểu cùng" ra, còn
+0.121	0.136	0.764	ưa Tá Phụ, Hữu Bật giáp mệnh; Văn Xương, Văn Khúc giáp mệnh;
+0.483	0.088	0.400	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI
+0.113	0.078	0.045	162

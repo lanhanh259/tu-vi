@@ -1,0 +1,38 @@
+0.216	0.918	0.576	chuyên; phần nhiều cha mẹ không phải là người trong giới kinh
+0.216	0.897	0.572	doanh buôn bán, mà là người đi làm hưởng lương (bao gồm nhân
+0.212	0.873	0.576	viên công vụ), trừ phi là Vũ Khúc Hóa Khoa hoặc có tố hợp sao đặc
+0.212	0.850	0.576	biệt khác đồng cung. Vì Hóa Khoa ở cung vị biểu hiện của cung phụ
+0.212	0.830	0.576	mẫu, nên phần nhiều là cha mẹ sống với nhau yên bình hòa hợp, có
+0.212	0.807	0.301	tác dụng giáo dục đổi với mệnh tạo.
+0.268	0.785	0.520	(8) Cung từ nữ là cung chủ về tiêu xải chỉ ra, thấy Hóa Khoa
+0.212	0.762	0.572	là chủ vẽ dùng tiên hợp lí, có quan niệm thu chi cân đối, cho nên
+0.216	0.742	0.572	đương sự không đến nỗi sùng thượng cuộc sống xa hoa, mả có kể
+0.216	0.718	0.569	hoạch chỉ xuất rõ ràng: có lúc cũng chủ về tình hình chỉ xuất cho văn
+0.216	0.698	0.569	đề nào đó một cách lâu dài, đặc biệt là chỉ xuất cho bảo hiểm hay
+0.216	0.673	0.145	mua nhà trà góp.
+0.271	0.652	0.517	(9) Do Hóa Khoa ở cung tử nữ, vì vậy sau khi sinh con mỏi
+0.216	0.632	0.572	khoi động cơ chế của Hóa Khoa, mới bắt đầu có tác dụng "che chờ".
+0.216	0.605	0.572	Cho nên có thể xem con cái là quý nhân của mệnh tạo. Lúc con cái
+0.212	0.585	0.576	còn bé, Hóa Khoa ở đây có tác dụng ốn định gia đình, trợ lực cho
+0.212	0.562	0.576	việc duy trì hôn nhân của mệnh tạo và người phối ngẫu; sau khi con
+0.212	0.542	0.580	cái trưởng thành, Hóa Khoa ở đây có tác dụng ngâm trợ lực cho
+0.212	0.518	0.093	mệnh tạo.
+0.268	0.495	0.520	(10) Cung tử nữ còn là cung chủ về hưởng lạc, là cung chủ vẽ
+0.216	0.472	0.572	tình hình hưởng thụ sinh hoạt tính dục; Hóa Khoa ở cung tử nữ, là
+0.216	0.450	0.572	có hàm ý lăng mạn, về tinh thăn mệnh tạo được hưởng thụ đầy đủ
+0.212	0.427	0.576	niêm hoan lạc, tức vợ chỗng có sinh hoạt tính dục hòa hợp viên mãn.
+0.216	0.405	0.572	tinh cảm giữa hai người cũng có thế duy trì lấu dài. Nhưng cung tử
+0.212	0.385	0.576	nữ thấy Hóa Khoa, ngoại trừ hàm nghĩa chú trọng sinh hoạt tỉnh
+0.216	0.360	0.576	dục, còn ngăm báo ý mất đi sự bình lặng thường có, vì vậy cũng tiêm
+0.216	0.338	0.212	phục ý tượng ngoại tình.
+0.271	0.317	0.517	(11) Hóa Khoa có hàm ý lâu dài, từ từ, chậm, tăng cường độ
+0.216	0.293	0.576	hành động; vì vậy Hóa Khoa ở cung tử nữ, nếu xảy ra chuyện ngoại
+0.216	0.272	0.572	tình, thường thường là kéo dài. Hơn nữa, do sức ảnh hưởng của Hóa
+0.216	0.250	0.576	Khoa có thể thấm vào tận tâm hồn, cho nên nếu có người khác ở bên
+0.216	0.227	0.576	ngoài thì không phải vì tính dục, mà chỉ vì hợp nhau về tinh thăn. |
+0.216	0.205	0.558	cho nên một khi xảy ra ngoại tinh thì khó mà đút đoạn giữa chừng.
+0.271	0.183	0.520	(12) Hóa Khoa vốn chủ về lí trí, lí tính, và tuần thủ quy củ,
+0.216	0.158	0.576	nhưng một khi xảy ra ngoại tình, thì tình cảm sẽ lừa gạt lí trí, trong
+0.216	0.138	0.576	tinh huỡng này, lúc lí trí bị phá hoại, cũng là lúc Hóa Khoa mất đi
+0.216	0.095	0.156	KHÂM THIÊN BI NGH!
+0.747	0.085	0.037	189

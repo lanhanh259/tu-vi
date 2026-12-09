@@ -1,0 +1,33 @@
+0.308	0.919	0.387	trong tinh trang logn thin kinh khong bitt ho se lam ra chuyin ngu
+0.308	0.896	0.046	ngoc gi
+0.349	0.855	0.341	6.3.16. Ai yeu mjt cach si dgi? Aiyeu mjt chch ding cim？
+0.349	0.811	0.344	Benh tinh cam rat nguy hiea, lic din thi "phong hoa tuyet
+0.308	0.790	0.387	nguyet"， iic di thi "mnby sfu gi6 thim'.Xem tin tire ching ta thuing
+0.308	0.769	0.385	thiiy vi yeu ma ngubi ta lim ra rhifu chuyin ngu ngfe, ching han
+0.308	0.746	0.385	nlhur bi tinh nhin Nia tien, hole chin sfing tu niz, tin cong tinh dich...
+0.308	0.726	0.385	Al yeu mot cich si dai? Ai yeu mot cich ding cam? Ai Nic binh
+0.308	0.702	0.385	thuing thi Ii tri binh Gn, nlung khi gip phli tinh yeu thi mat di lf tri？
+0.308	0.680	0.385	Ai de vi tinh cdm ma Bam chuyfn ngu ng6e? Duti day xin dua ra mot
+0.308	0.658	0.385	sd' kit ciu mfnh ban difin hinh dE ching ta tim hifu vE nhing vin de
+0.308	0.636	0.085	via neu o tren，
+0.349	0.593	0.123	Cung menh co Di La：
+0.349	0.571	0.344	Di La lh sao turong trung cho su "ng Sim lo Ling' ， con dai bifu
+0.308	0.547	0.385	cho y tih pha hogl. Ngubl cung mfnh co Di La thuing thuing co
+0.308	0.525	0.385	mdc cim ty ti, de nghi thin nghi qug. trong long chm thiy bat an
+0.308	0.503	0.385	Cung menh c6 Di La thi cung phic dic nhit dinh se co Kinh Duong：
+0.308	0.481	0.385	cung phic dirc lh cung vi c6 lien quan v6i EQ. nhung Kinh Duong lai
+0.308	0.460	0.385	doi bieu cho sur phis hoai va di kich kich Bet, mlu ngvbd nay lic tinh
+0.308	0.436	0.385	cimn khong thujin Iot, be ngoti se nudt giln nin nhin nhumg tim
+0.308	0.414	0.385	trong xuong tiy ho se co cach suy nghi khing thong, tam trang
+0.308	0.392	0.385	mutn phin kich cing rit kijch lift co the vi yeu ma lam nhimg
+0.308	0.372	0.374	chuyin ngu ngte vGi tin suat cao hom ngubi binh thubng rat nhieo.
+0.349	0.327	0.187	Cung menh co Thien Co Hoa Kj：
+0.349	0.306	0.344	Phu nir c6 Thien Co tpa cung minh, c6 the noi la sao chi vel
+0.308	0.285	0.385	thong mninh tuyet dinh cing khi co muu va gibi quyin bithn: phin
+0.308	0.261	0.385	nhieu deu la giai nhin thanih ti. gii hieu j nguoi khic, rat sing suot
+0.308	0.241	0.385	va sic ben, co yin cau rait cao dsi wol bin thin Nhumng mot khi sao
+0.308	0.221	0.385	nay Hia Ki, menh tao rat da bi tinh trang "dsu 6e roi fogn"， "thin
+0.305	0.200	0.387	hon lan man"： neu khong thi bung ds iat xiiu xa, nhifu g xau den noi
+0.308	0.177	0.385	ngubi ta mudn phong cing khing phong nii Do do dan ong dimg
+0.308	0.155	0.385	bao git gay sur voi phu nir co Thien Co Hoe Ki thi menh cing dimg
+0.492	0.111	0.200	TRLING CHAD TE NI DAE SO-TI HOA PHAI

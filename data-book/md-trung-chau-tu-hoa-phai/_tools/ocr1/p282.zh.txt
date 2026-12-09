@@ -1,0 +1,24 @@
+0.268	0.920	0.524	• Ltic xem ve mua ban bat dong san, can phai chi y cain than
+0.208	0.897	0.305	vin de tiei bac, nhate la tfen dit coc.
+0.264	0.877	0.528	• Lic xem ve hon nhin, nir menh sau khi kft hon se khong
+0.208	0.852	0.584	hop voi cha me chong, hoic nam minh sau khi ket hon se khong hop
+0.212	0.830	0.580	voi cha me vo. Diu cac sao d cung huynh de cat Ioi, thuing thuing
+0.212	0.810	0.580	d6 chi la hoa hop bie ngoai; ngoai ra con mot hamy khac, co thg mor
+0.208	0.787	0.550	nguoi trong hai nguoi （cha me chiong, hay cha me vo） di qua dii.
+0.271	0.743	0.439	（3） Cung phu the phi Hon Kinhap cung phu mau：
+0.268	0.720	0.524	• Nguoi phoi ngiu rat hieu thuisn voi cha me cia menh tgo
+0.212	0.633	0.580	co the bi benh tat tien thien （bim sinh）， co khi phai ph&u thuat （neu
+0.212	0.610	0.580	cung ditn trach hay cung phu mfu thay Kinh Duong, Da La thi ing
+0.212	0.590	0.323	nghiem; ntfu khong, chi lh tifu phhu）.
+0.271	0.543	0.413	（4） Cung tir no phi Hoa Ki nhip cung phu miu：
+0.271	0.522	0.520	• Con chi se thay khong durgc khoe manh, the chit kem, tham
+0.216	0.455	0.572	hay khong thi phai xem cung vi tal bach va cung vi quan Ioc cia
+0.212	0.433	0.178	cung tirnir mi dinh.
+0.268	0.410	0.520	• Tieu xhi nhieu trong gioo tE thia toc, thgm chi Ba trong chuyin
+0.219	0.390	0.546	tio hoa phong nhi hosc phong hunu di sit khong c6 kttquh tot.
+0.212	0.257	0.580	nhur:cung tir nc phi H6a Loc nhap cung tai bach, phi Hoa Ki nhip
+0.212	0.235	0.517	cung phu mau,viy nhimg hien tuong co the xay ra nhu sau：
+0.271	0.212	0.520	• Con cai tro gitp menh tgo trong cong vifc lam an, di rot
+0.212	0.192	0.580	tien bae vio di ainu vitn, hifu qgua vin khong ro ret ma thay "nhur
+0.212	0.170	0.134	muoi bi bien".
+0.271	0.145	0.517	• Lic dinh vi cung tir nir la dsi tuong diao hoa, viy, cung tir

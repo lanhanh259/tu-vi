@@ -1,0 +1,38 @@
+0.268	0.918	0.513	• Cung từ nữ ngoài việc đại biểu cho những hiện tượng liên
+0.212	0.895	0.572	quan đến con cái, còn có thể đại biểu cho những hiện tượng mà
+0.212	0.872	0.569	mệnh tạo từng trải trong cuộc sống, qua đó có thế hiểu rõ hơn về con
+0.212	0.850	0.569	người này. Ví dụ trường hợp Hóa Lộc [năm sinh] ở cung tít nữ,
+0.212	0.828	0.572	thông thường có ý tượng là: ít trông mong con cái được tốt đẹp, cũng
+0.212	0.805	0.572	chủ về có nhiều con; còn ý tượng của tự Hóa Lộc thì không chủ vẽ
+0.208	0.783	0.572	nhiêu hay ít con cái, mà là chi xu hướng "sinh hoạt tính dục" của
+0.208	0.762	0.572	mệnh tạo. Lấy sự kiện đào hoa để nói, Hóa Lộc (năm sinh) là chủ
+0.208	0.738	0.506	động "truy cầu", còn tự Hóa Lộc lại là hành vi "hưởng ứng".
+0.264	0.718	0.517	Dưới đây là các ý tượng cơ bản của trường hợp cung từ nữ tự
+0.208	0.695	0.071	Hóa Kị:
+0.264	0.672	0.517	(1) Trường họp cung từ nữ có Hóa Ki [năm sinh] là dễ xảy ra
+0.208	0.650	0.572	hiện tượng lưu sản tự nhiên mà không giữ được thai nhỉ; còn tự Hóa
+0.208	0.627	0.572	Kị là lưu sản do dùng phương pháp tránh thai không đủng cách hay
+0.208	0.605	0.572	không muốn mang thai, hoặc do dùng thuốc không đúng cách khiến
+0.208	0.583	0.572	thai nhi không khỏe mạnh, cũng có thế vì chăm sóc không đúng
+0.208	0.562	0.316	cách, dẫn đến bệnh tật hay yếu mạng.
+0.268	0.538	0.513	(2) Cung tử nữ Kị [năm sinh] là chủ về có ít con, không phải
+0.208	0.517	0.572	vì hạn chế sinh đẻ; còn tự Hóa Kị là ít con do hạn chế sinh đẻ, thậm
+0.208	0.493	0.383	chí còn có khuynh hướng không muốn có con.
+0.268	0.470	0.513	(3) Cung tử nữ Hóa Kị [năm sinh] là bất lợi vẽ hợp tác, nễu
+0.208	0.448	0.572	họp tác thường thường sẽ làm cho người nhà luôn bất an, cũng có thể
+0.208	0.423	0.572	gây tốn thất cho gia nghiệp; còn cung tử nữ tự. Hóa Kị là tự động
+0.208	0.403	0.572	không chịu hùn vốn hợp fác làm ăn, tức cũng có thể tham dự tạm thời
+0.208	0.382	0.572	nhưng sau đó rút lui, mà dẫn đến phá cục, đù đã rút lui vẫn có thế gây
+0.208	0.355	0.572	tổn thất cho gia nghiệp. Hóa Ki [năm sinh] ở cung từ nữ (tha cung) sẽ
+0.208	0.335	0.572	xung kích cung điên trạch, còn cung tử nữ tự Hóa Kị thì xung chiếu
+0.208	0.315	0.572	cung điên trạch, tuy hai trường hợp có sự khác biệt, nhưng đổi với gia
+0.208	0.292	0.572	đinh hay gia nghiệp đêu sẽ tạo ra ảnh hưởng không tốt, nhưng Hóa Ki
+0.208	0.270	0.572	[năm sinh] thì có tính lâu dài, còn tự Hóa Kị thì có tính ngắn hạn (lúc
+0.208	0.247	0.364	sao hóa trong cung bị khơi động mới xảy ra).
+0.268	0.223	0.513	(4) Trong tình trạng cung tử nữ có Hóa Kị [năm sinh], là ý
+0.208	0.202	0.572	tượng: vì quá thương con, giận con hư hỏng, không nên người mà
+0.208	0.180	0.572	thành xa cách, hoặc có thể vì nhân tố khác khiển không thể sống
+0.204	0.158	0.576	chung với con cái, hay ít găn con cái; tuy bề ngoài có vẻ xa cách,
+0.208	0.135	0.572	nhưng thực ra trong lòng rất quan tâm cho nhau, khó mà bỏ phẽ.
+0.208	0.092	0.156	KHẨM THIÊN BỈ NGHI |
+0.743	0.085	0.033	$13

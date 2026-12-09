@@ -1,0 +1,38 @@
+0.214	0.937	0.121	- Chú giái:
+0.211	0.913	0.668	"Văn Xương, Tà Phụ, Kinh Dương" là một nhóm; "Văn Khúc,
+0.129	0.890	0.638	Hũu Bật, Đả La" là một nhóm; nếu lắn lôn thi không đúng
+0.209	0.847	0.167	- Nguyên văn:
+0.215	0.824	0.221	****.**%*.
+0.209	0.799	0.312	Tả Hĩu Khói Việt, Lác phù vi ki.
+0.207	0.778	0.150	- Dịch nghĩa:
+0.207	0.754	0.671	Tá Phụ, Hữu Bát, Thiên Khôi, Thiến Việt, có Lộc Tồn phù trọ
+0.127	0.733	0.225	là cách cục đặc biệt.
+0.203	0.709	0.128	- Chú giái:
+0.207	0.687	0.452	Trong bốn phụ diệu, Lộc Tôn là quý nhất.
+0.201	0.641	0.169	- Nguyên văn:
+0.207	0.620	0.183	****i**.
+0.205	0.595	0.343	Tả Hin Trính Dương tao hình đạo.
+0.199	0.572	0.150	- Dịch nghĩa:
+0.199	0.549	0.680	Tà Phụ, Húu Bột, Liêm Trính, Kinh Dương, chú về bị "hinh
+0.120	0.525	0.207	khắc", trộm cướp.
+0.197	0.501	0.124	- Chú giái:
+0.201	0.477	0.306	Liêm Trính Hóa Kị là đúng
+0.456	0.385	0.041	NGO
+0.828	0.386	0.047	THÀN
+0.507	0.372	0.055	Tà Phée
+0.513	0.359	0.049	Ho Be
+0.497	0.347	0.107	Chiee duing 4)
+0.312	0.323	0.374	Ngati sine dadng 1, thé sabale ér cang Thla,
+0.834	0.327	0.043	DAN
+0.125	0.313	0.047	10 Pi
+0.322	0.309	0.082	hoc Tuáa
+0.127	0.287	0.099	đah dong 1)
+0.320	0.291	0.339	Ngebi side soớng 4, té mênh ở cong Miu
+0.263	0.269	0.039	MÃO
+0.828	0.267	0.045	TUẤT
+0.700	0.254	0.057	Mae Be
+0.700	0.227	0.097	(hode dodng 1)
+0.265	0.209	0.037	DẦN
+0.456	0.210	0.041	SỮAU
+0.842	0.206	0.031	HO
+0.456	0.145	0.082	H. 225

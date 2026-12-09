@@ -1,0 +1,36 @@
+0.216	0.920	0.576	cia luru nien phi hoa, can cung la Tan, Tan khien Loc nhap Cu Mon o
+0.216	0.898	0.572	cung menh cia luru nien, phi H6a Ki nhip Vin Xuong & cung thien
+0.216	0.877	0.572	di cia luu nien: Cur Mon chi ve trom cap, Vin Xuong chi vie hoc tip.
+0.216	0.855	0.572	Loc nhap ding de dinh thoi gian, Ki nhap ding de dinh tuong y
+0.216	0.833	0.572	tuong rit minh xac chi ve ngay 5 thang 7 vi di hoc o ben ngoai ma bi
+0.216	0.812	0.104	trom tai vat，
+0.275	0.768	0.320	9.5.2. Quy Nguyen phi tinh phap tic
+0.275	0.723	0.513	Lien quan den tir "quy nguyen"， trong tap 1 cia bo Trang
+0.216	0.702	0.572	Quse tuyft hpc 中國絕畢 co noi, trong giGi nghifn ciru Dlu S6, dai sur
+0.216	0.680	0.572	Phuong Ngoai Nhan la nguoi diu tien vin dung tir nay. Day la tir
+0.212	0.658	0.576	cia Phat gia, c nghia Ja "tro vi voil chan nhur. Trong Diu S6, quay
+0.216	0.635	0.572	Iai tim chi ban diu cia n6, goi lh "quy nguyen"； con tie "phi tinh”.
+0.216	0.612	0.572	duong nhien Ia chi phi tinh toe hoa. Nhung ve vin dung "quy
+0.216	0.592	0.572	nguyen phi tinh"， Phuong Ngoai Nhan nhain manh phai liy phep tac
+0.216	0.568	0.572	“Hi Lac Ti Vi Dlu 56 quy nguyin" Lim chd. Tirc Ia tir cung menh
+0.212	0.547	0.576	tinh la "1"， ddm nghich diin cung tft ich Ih s6 m6"， day goi la "nhit
+0.216	0.525	0.569	Iuc cong tong"： roi dfm nghich,din cung quan I0c lh o6 "g"， dby la
+0.216	0.502	0.569	g0i lh cung vi "khi so, can cia hai cung niy phi hda Ldc, Quyitn，
+0.216	0.482	0.569	Khoa, hay Ki oe tmng tinh hinh cat hung hoa phic cia ban cung.
+0.216	0.458	0.569	Trong tet nay ching toi chi Lly tuy in 16 Ki Juru tinh phi hoa ma Jufn
+0.212	0.435	0.576	CAt hung dugc mit, de thuyat minh ve "Quy nguyin phi tinh phap
+0.216	0.412	0.569	nic.tha phap quan sht.phi hon nay hoin, toin khic voi phuong
+0.216	0.392	0.532	phap cua Phuong Ngooi Nhin ten sinh. Xin lugc thust nhu sau：
+0.271	0.370	0.513	Liic bai b6 xong, mfnh bin, sau khi biet dugc cich cuc cia
+0.216	0.348	0.569	menh tao, ke din Ia ding "Quy nguyen phi tinh phap tic" ds luan
+0.216	0.327	0.052	dodn.
+0.271	0.302	0.517	Gid thiet sau khi quan set menh ban, di tinh ra hanh han co
+0.212	0.282	0.572	hien turong tai nan giao thong cung thien di cia Junu nien co Thien
+0.216	0.260	0.572	Co Hoa Ki. Mu6n biet qud trinh xay ra tai nan giao thong, c6 the
+0.212	0.237	0.572	ding can cung thien di lai phi xust Ki, neu nhap cung no boc, lai lay
+0.216	0.215	0.569	can cung no boc phi xust Ki mhap cung tai bach, ri lai tir cung tai
+0.212	0.193	0.572	bach phi xust Ki, neu lai phi trd ve cung no bec, thi dimng vifc truy
+0.212	0.172	0.063	tim Ki.
+0.271	0.150	0.513	Tir d6 co the biet Ki tir cung minh = cung thien di = cung
+0.212	0.100	0.033	746
+0.483	0.105	0.297	TRUNG CHAUTU VI DAU SO -TIHOA PHAI

@@ -1,0 +1,32 @@
+0.212	0.920	0.498	1.4. TRI THOC COSO CUA BAC PHAI TU VI DAU SO
+0.271	0.882	0.138	1.4.1. Thai cuc
+0.271	0.843	0.513	Tir Vi nic thai cuc. Thuc the ton tai cia su vat goi la thai cuc.
+0.216	0.822	0.569	Noi mot cach don gian, pham ngubi nio d6, vit nao d6, vifc nao d6.
+0.216	0.800	0.491	deu co mot thuc the doc lap, thuc the do goi la mot thai cyc.
+0.271	0.778	0.517	Trong Tir Vi Dfu S6 Ti H6a phai, noi "lap thai cuc" la y noi
+0.216	0.757	0.572	"lsp tieu diem"， dinh trong tam cia vin de, tic Iay "csi nguyin
+0.212	0.735	0.230	nhan" de dinh ra tieu diem.
+0.260	0.713	0.528	Liy am duong trach lam vi du, toa som tic thdi cuc, ben trai
+0.212	0.690	0.576	cia no li thanh long, ben phai cia no Ia bach h6, phia trube la chu
+0.212	0.668	0.576	turdc, phia sau Ja huyin vi, deu lay toa son Jam chi diin lujn xem co
+0.212	0.647	0.576	nhap cuc hay khong. Trong Bsc phsi Tir Vi Dfu S6, nelu hdi tinh cam
+0.212	0.625	0.576	vo chong the nao? Co the liy cung phu the lam chi de lsp tieu diem，
+0.212	0.600	0.576	cho nen Iiy cung phu the dinh la thai cuc; hoic Liy Thdi Duong lam
+0.212	0.582	0.576	phu tinh （neu Ia nor menh）， Iky Thai Am Jam the tinh （neu Ia nam
+0.212	0.558	0.576	menh）. Moi thir deu co cai li thai cuc, Thai Duong hay Thai Am cang
+0.212	0.537	0.576	co the ding de dinh Ih thdi cuc. Tic la truGc ten phal co vin de, oau
+0.212	0.515	0.361	dd moi co the lly do ds dinh aifim thai cvc.
+0.271	0.478	0.153	1.4.2. Am duong
+0.271	0.438	0.520	Nam nG, trGng mai, nhat nguyet, cat hung, duoc mat, song
+0.212	0.417	0.576	chet, tien thodi, thuan nghich, khdng dinh va phi dinh dong tinh，
+0.212	0.395	0.576	trin duci, trong ngoai, thifn ac, thi phi ding sal, phi qug, nghco
+0.212	0.372	0.576	hen, shng t6i, tich cuc tieu cuc, chi dong bi dong v.v.. Van sur van
+0.212	0.350	0.576	vat trong troi dat deu sin chia hien tuong tuong doi, trong Dich hoc.
+0.212	0.330	0.576	hien tuong tuong ddi nay dugc goi la "am duong". Thai cuc coing im
+0.212	0.308	0.580	bong duong, trong im co duong, trong duong c6 am. Tic la co am
+0.216	0.285	0.572	bst sinh, co duong bat tnrong, am durong Ia mot hien tuong phat
+0.216	0.265	0.439	tritin cua sur vat theo cich doi lip nhung thoing nhit.
+0.271	0.242	0.520	Cic mon thuat s6 Trung Qute deu rat xem trong nguyen li am
+0.216	0.218	0.576	duong nga hinh sinh khac che hoa, khong nhimg img dung trong B5e
+0.212	0.198	0.576	Dich, Tir Tru Tir Binh, mi con img dung trong Tie Vi Daiu S5, Liy
+0.212	0.165	0.152	KHAN TIIEN BINGHI

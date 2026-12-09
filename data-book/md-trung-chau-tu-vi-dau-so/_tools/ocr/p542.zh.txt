@@ -1,0 +1,35 @@
+0.209	0.937	0.117	-Chigiai：
+0.216	0.916	0.600	Van Xuong, Vin Khuic, Thien Khoi, Thien Viet cing ding.
+0.209	0.872	0.158	•Nguyen vin：
+0.218	0.851	0.349	天府武曲居财宅，更兼科禄富奢翁．
+0.214	0.828	0.606	Thien Phi Vii Khiic cu tai trach, canh kiem khoa l6c phi xa ong.
+0.211	0.805	0.142	- Dich nghia：
+0.214	0.785	0.600	Thien Phi, Vu Khic d"tai trach"， la ngudi giau co xa hoa.
+0.211	0.761	0.113	-Chi giai：
+0.214	0.740	0.524	"Tai trach" la chi cung tai bach va cung ditn trach.
+0.211	0.695	0.156	- Nguyen vin：
+0.216	0.673	0.209	左府同宫，尊居万乘.
+0.216	0.650	0.355	Ta Phi dong cung, ton cur wan thing.
+0.211	0.630	0.143	- Dich nghia：
+0.214	0.606	0.639	Ta Phu va Thien Phi dong cung, chi ve dia vi ton quy, cd
+0.138	0.584	0.146	bong lochau.
+0.213	0.562	0.113	-Chi giai：
+0.216	0.541	0.501	An mfnh d cung Tuat moi ding. （Xemn hinh 189）
+0.211	0.498	0.158	- Nguyen vin：
+0.218	0.476	0.279	天府守命会四煞，为人奸诈.
+0.216	0.454	0.460	Thien Phi thi menh hoi ti sat,vi nhin gian tra.
+0.211	0.432	0.150	-Dich nghia：
+0.366	0.429	0.016	•
+0.214	0.410	0.556	Thien Phi thi menh gip ti sat tinh, la ngudi gian tra.
+0.211	0.387	0.117	-Chigiai：
+0.214	0.366	0.637	Day la Thien Phi thupc loai "kho J6"."kho trong"， kh6ng c
+0.138	0.343	0.211	Hba Loc thi cang t.
+0.209	0.299	0.159	-Nguyen van：
+0.216	0.278	0.175	天府守命忌空亡.
+0.214	0.254	0.341	Thien Phi thi menh ki khong vong.
+0.207	0.233	0.148	•Dich nghia：
+0.211	0.211	0.378	Thien Phi thi menh ki khong vong.
+0.209	0.188	0.119	-Chi giai：
+0.213	0.167	0.635	La chi Dia Khong, Dia Kiep, Chinh Tiet Kh6ng va Thien
+0.136	0.118	0.234	KHAM THIEN GLAM BI CAP
+0.797	0.115	0.043	S4S

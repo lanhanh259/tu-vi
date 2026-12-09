@@ -1,0 +1,34 @@
+0.349	0.918	0.349	Thái Dương tọa thủ cung phúc đức ở các cung Dần, Mão.
+0.305	0.897	0.154	Thìn, Ti, Ngo, Mùi, Thân:
+0.344	0.875	0.351	Mệnh tạo có thái độ sống tích cực, và khỏe mạnh. Hiện tượng
+0.305	0.852	0.392	này đồng thời cũng sẽ biểu hiện trong tinh cảm. Đối với "một nửa
+0.305	0.833	0.392	kia", có thể nói là chân thành và có thế trông cậy, tinh nguyện vì
+0.305	0.811	0.392	người bạn đời mà làm tất cà, tinh cảm thường thường cũng khá lâu
+0.305	0.790	0.026	dài.
+0.346	0.740	0.346	Thối Dương tọa thủ cung phúc đúc ở che cung Dậu, Tuất.
+0.305	0.726	0.079	Hợi, Tỉ, Sưu:
+0.346	0.704	0.349	Mệnh tạo có thái độ sống bi quan, tiêu cực, thiếu động lực
+0.305	0.682	0.390	tiến lên. Tình cảm phần nhiêu xuất phát tử sự xung động nhất thời.
+0.305	0.658	0.390	sự quyết tâm thường không kéo dải, khoảng thời gian yêu cũng
+0.305	0.638	0.390	ngắn. Sau khi yêu rất cuống nhiệt, có thể họ sẽ cảm thấy mãt dẫn
+0.305	0.616	0.182	hứng thú, nhiệt tình không còn.
+0.349	0.572	0.156	Vũ Khúc ở cung phúc đức:
+0.346	0.549	0.349	Mệnh tạo có cử chi ôn hòa văn nhã và sang quý, khí chất "thu
+0.305	0.527	0.390	vào bên trong" vững vàng, làm cho người ta có cảm giác đáng tin
+0.305	0.505	0.390	cậy. Trong tinh cảm, họ có thái độ kiên định và trung thực, sẽ cố hết
+0.305	0.483	0.387	sức đề sống thật trọn vẹn với người phối ngẫu cho đến hết đời.
+0.305	0.460	0.390	Trong giao du thực tế, phần nhiêu tinh yêu cũng khá lâu đài và bên
+0.305	0.438	0.390	bĩ: nhưng không có nghĩa họ là người niu kéo tinh nhân cũ; một khi
+0.305	0.416	0.390	đã cảm thấy mỗi tình này không phải của mình, họ có thể cắt đứt mà
+0.305	0.394	0.118	không hể lưu luyến.
+0.349	0.350	0.174	Thiên Đồng ở cung phúc đức:
+0.349	0.327	0.346	Mệnh tạo vừa địu dàng vừa giàu lòng cảm thông, nhưng
+0.305	0.306	0.390	phần nhiều lại không phân biệt được thế nào là tình yêu, thế nào là
+0.305	0.285	0.390	cảm thông. Dù miệng hay nói lời cay độc, nhưng nhiêu lầm họ cùng
+0.305	0.263	0.390	chi là miệng cứng mà lòng mềm, mặt ác mà lòng thiện. Khuyết điểm
+0.305	0.242	0.390	của họ là hay do dự, thiếu quyết đoán. Cái này nhắc không lên mà
+0.308	0.221	0.387	cái kia cũng không buông xuống, vô tình từ lòng cảm thông biến
+0.305	0.200	0.390	thành tinh yêu, từ người tốt biến thành người "bắt cá hai tay". Tuy
+0.305	0.175	0.390	mệnh tạo không phải có ý, nhưng người bạn đời cần phải nhìn cho
+0.305	0.157	0.100	rõ hơn một chút.
+0.495	0.113	0.200	TRUNG CHÂU TỪ VỊ ĐẦU SỐ - TỪ HÔA PHẢI

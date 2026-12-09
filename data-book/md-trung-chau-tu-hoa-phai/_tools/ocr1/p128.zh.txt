@@ -1,0 +1,35 @@
+0.212	0.920	0.576	trang khing yen. Nhung bat luan the nao, deu can phai phoi hop tac
+0.216	0.898	0.572	dong cia tif hoa voi trang thai cia cac sao d cung vi va y nghia cia
+0.212	0.875	0.576	cung chirc, khong duoc lay thiy tuong roi rac de luan doan, nhur vay
+0.212	0.854	0.205	moi tranh duroc sai fam.
+0.275	0.810	0.353	4.2.8. H6a Loc ［nam sinhl or cung no bic
+0.275	0.763	0.513	Nhu caic ban da biet, cung phi hoa la li luan dac biet va bi
+0.216	0.742	0.576	truytn cia Tir Hoa phai. Liy cung phu the phi hoa lam vi du, can
+0.216	0.720	0.576	cung phu the phi Hoa Ki nhip cung menh, chua tinh din tac dong
+0.216	0.700	0.576	cun tam hoa con lai, c6 the noi la bat loi ve tinh cam, menh tao nen
+0.216	0.677	0.576	ket hon muon, ket hon sdm se thiy hien tuong phan li. Toi sao lujn
+0.216	0.652	0.572	gidi nhur vay? Liic cung phu the phi Hon Ki nhdp cung.menh, i xay
+0.216	0.632	0.576	ra mot kieu u6c thic, ap luc cia "tha cung" doivoi "ngi cung”. Y
+0.216	0.608	0.576	nghia tuong trumg diu tien la, doi voi menh tao quan he vg chibng la
+0.216	0.587	0.576	mot thir ganh ning： & nghia ther hai la, snu khi quan he vg chong
+0.216	0.563	0.572	thinh I5p: de xhy ra chuyen khong vul, thuing va cham voi ngudi
+0.216	0.542	0.576	phoi ngiu （Hoa Ki nhap cung vi phic dirc cia ngwbi phoi ngau）， lam
+0.216	0.518	0.572	anh hudng dlin cuoe sCing chung cia hai nguii （inh huong dfn cung
+0.216	0.495	0.572	vi dbi dai vh cong Ih cung vi giao dich cia cung phu the）. D6i voi
+0.216	0.473	0.572	menh tao ma noi, tuong Iai cang ding trong mong gi. hai ngubi deu
+0.216	0.450	0.572	khong thich tmg voi quan he hon nhan. Luan ve thoi gian xay ra bien
+0.216	0.428	0.576	dong thay ddi, lic menh tao vio dai vin thir ba, bat lugn di thuin
+0.216	0.405	0.576	hay di nghich, deu se khoi dong cung phu the phi Hoa Ki nhip cung
+0.216	0.383	0.576	menh, chu ve vin luc tre bat loi ve tinh cam, neu ket hon muon （sau
+0.219	0.360	0.290	khi qua doi vin thir ba） thi t6t hon.
+0.275	0.337	0.517	Nhung neu khong ro nguyen nhan, dieu kien de ket luin tinh
+0.216	0.315	0.576	hinh bifn dong thay dbi trube sau se xdy ra, cing khong xem xet tsc
+0.216	0.292	0.576	dong cia tam hoa con Iai, anh huing cia cac sao, anh hubng cia
+0.216	0.270	0.576	cung vi. mi chi ding cong thirc don nhat de noi menh tao nhat dinh
+0.216	0.247	0.576	vo chong khong hoa hop. tinh duyen va hon nhan khong hanh phic，
+0.216	0.223	0.405	thi ding la vo doan, luan menh khong chinh xac.
+0.275	0.202	0.517	Noi chung, Hoa Loc d cung no boe la chi vie menh tao giao
+0.219	0.180	0.569	du nhitu ban be, doi voi ban be deu lay tinh nghia chan that ra doi
+0.216	0.157	0.576	dai, nhieu nguoi trong s6 ho chi la ban be vui choi; minh tao trong
+0.216	0.135	0.576	thoi ki con di hoc, rat co thes6 ban be niy di dan du khitn menh tpo
+0.751	0.082	0.033	129

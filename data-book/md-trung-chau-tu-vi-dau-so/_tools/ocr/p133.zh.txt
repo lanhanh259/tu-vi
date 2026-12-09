@@ -1,0 +1,36 @@
+0.137	0.934	0.713	rhuromg thuring se trai lai, de dan den dau kh6 ve phuong dien tinh
+0.135	0.909	0.360	thain, khi luan doan can phai chu y.
+0.207	0.864	0.179	3.1.9. Tham Lang
+0.207	0.843	0.645	Tham Lang mieu d bon Thin, Tuat, Stru, Mui, ham a hai cung
+0.136	0.817	0.080	Ti, Hoi
+0.207	0.799	0.647	Tham Lang la sao thir nhat cua Bic Dau, thupc duong moc，
+0.133	0.775	0.375	thupc thiy, hoa khi thanh "dao hoa"
+0.207	0.752	0.645	Trong Bau S6, Tham Lang va Liem Trinh la "'sao doi"， tinh
+0.133	0.732	0.721	chat cua hai sao co cha tuong d6ng ma cing co cha turong di. Vi vay，
+0.133	0.706	0.719	cing la sao dao hoa, nhung Tham Lang thi co khuynh huong duong
+0.133	0.683	0.719	cuong, con Liem Trinh thi co khuynh hurong am nhu. Cing co the
+0.133	0.662	0.720	noi, dao hoa cia Tham Lang ro net dam me tiru sic, con Liem Trinh
+0.133	0.640	0.528	thi ham thich thanh sac nhumg con biet tu kem che.
+0.207	0.616	0.645	Tham Lang d cung menh hay than, chu ve co so truong giao
+0.133	0.594	0.721	te, con co tai nghe d nhieu phuong dien, hieu dong, kheo an kheo d.
+0.133	0.572	0.491	Nhung lai de chim dam trong thi hieu, sd thich.
+0.207	0.549	0.645	Neu hoi hop voi Van Xuong Van Khic, thi co sd thich cam ki
+0.133	0.526	0.719	thi tiru; xet ve phuong difn vat duc, la ham me tiru sac. Neu gip Hoa
+0.133	0.503	0.721	Cai, thi chu vE wra thich triet hoc than bi; xet ve phuong dien vat duc，
+0.131	0.481	0.259	la ura thich su vat thain bi.
+0.205	0.456	0.647	Co dieu, neu Tham Lang hoi hop voi cac sao Hoa Tinh, Linh
+0.133	0.435	0.721	Tinh, Kinh Duong, Da La, Hba Ki, thi tinh chat vat duc rat sau ning，
+0.133	0.414	0.441	dE thanh dam me tiru sac, co bac, hit sach.
+0.207	0.389	0.645	C6 nhan doi voi Tham Lang, c6 thuyet "Tham Lang o cung
+0.133	0.368	0.723	vuong, su6t ddi trom cap nhur chuo”（贪居旺宫，终身鼠窃 Tham cue
+0.131	0.345	0.723	wumg cung, chung than thi thiel）， goi la "Tham cur vuong cung"， tirc
+0.207	0.298	0.565	Nguoi sinh nam Than Ti Thin, Tham Lang cu cung Ti.
+0.207	0.275	0.602	Nguoi sinh nam Dain Ngo Tuat, Tham Lang cu cung Nge.
+0.207	0.252	0.598	Ngudi sinh nam Hoi Mao Mui, Tham Lang cu cung Mao.
+0.207	0.230	0.569	Nguoi sinh nam Ti Dau Siru, Tham Lang cu cung Siru.
+0.207	0.207	0.643	Tren day la bi truyan cua phai Trung Chau; nguoi sinh nam
+0.136	0.185	0.717	Ti, Dau, Siru, Tham Lang cur Dau khong phai la"cung vuong"， day
+0.133	0.162	0.696	la dieu chura co sach nao ghi chep, cac phai cing khong luru truyen.
+0.207	0.140	0.645	Thuyet cia c6 nhan la do tam li chap trubcvao cau "Tham cu
+0.131	0.097	0.043	136
+0.466	0.097	0.386	TRUNG CHAU TU VI DAU SO-TAM HOP PHAI

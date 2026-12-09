@@ -1,0 +1,38 @@
+0.305	0.918	0.390	vE hoan cinh gia dinh, noi 6 c6 su thay dsi, hofc hoin cinh lam viec
+0.305	0.897	0.390	c bith ding thay doi. Ngoiira, n6 con ngim c6 mot ham g khac, do
+0.305	0.874	0.390	Ih roi khoi noi cur tri. Cho nin cung thien di co bitn hoa la vi ming
+0.305	0.852	0.208	tubng mni xay ra bitn ding thay doi.
+0.515	0.852	0.179	thuing thuing "dich ding" voi|
+0.305	0.830	0.387	thnoi gian dai va khoing cich khing gian kha xa; vi du nhur du hoc，
+0.305	0.810	0.390	hole di dan, v.v... Con tuytn "tir ditn" cs bith hba thong thubng la
+0.305	0.786	0.390	chdp nhodng "dich ding' voi kholng cach gin, thoi gian ngin, cho
+0.305	0.764	0.390	nen phiin nhieu la xult ngoqi du lich, tu nghitp trong thoi ngan, di
+0.305	0.742	0.187	doi noi o, hole thay doi cing thc.
+0.346	0.719	0.349	Con vE trang thii se xdy ra Nic di dfng, di ra ngoli: trudc tien
+0.305	0.699	0.390	phai so sinh chc sao G hai cung minh di hay tir difn, xem sao d cung
+0.305	0.677	0.390	nho Iin va o cung nio nh6, dE quytt dinh ben nfng ben nhe, ben nhe
+0.305	0.657	0.254	duong nhitn se bi ben ning Wi k6o, kifm che）
+0.346	0.631	0.346	Nhu da thudt, cac sao co su phin biet stirc manh lom nho，
+0.305	0.611	0.390	thuing thuing stkc manh Iin nho cia no se anh hunbng dein Iuc Wi
+0.305	0.591	0.390	keo, kifm chef cia no. Cho nen liic sao d cung thitn di Ion hon sao o
+0.305	0.569	0.390	cung menh, hofc seo cung tir nGr lon hom sao cung difn trach, thi
+0.305	0.547	0.390	"tha cung" （cung thitn di, cung nih na） se loi kdo, kifm che 'nga
+0.305	0.524	0.390	cung' （oung menh, cung dien trach）， thuing thuing menh tao se bi
+0.308	0.505	0.385	"tha cung" Ioi keo, ph.in nhifu se di xa df phit trifn. Vi du cung.
+0.308	0.483	0.385	thien di lh "Tur Vi Thien Phur dong cung voi Loe Ton, lh chd ve
+0.305	0.460	0.390	menh tgo se xa roi que huong dE phit trih. Hitn turong nay cing
+0.305	0.438	0.387	giing nhu thuyet trong c6 phd， "nguoi cung minh vo chinh dieu，
+0.305	0.416	0.387	phin nhifu li huong, xa roi dat t6: vi cung minh vo chinh difu, nen
+0.305	0.397	0.390	d cung thien di bat kf sao nbo toa thi cing deu Kin hon, li turong cia
+0.308	0.375	0.385	ho la G ngoli que huong hom nia, bin ngoli c6 sie loi kdo rat manh，
+0.308	0.352	0.387	vi vay menh tgo thuing xa que huong dE lip nghitpl Ching toi cing
+0.308	0.332	0.387	timng noi, cung difn trach cia thitn bin vo chinh difu, rat de mua bat
+0.308	0.310	0.274	ding sin o noi khic hole di din, cing Ih Ni lniy.
+0.346	0.288	0.346	Ding dang, dya vio nguyin the "1oi kbo, kifm che" nay.
+0.308	0.266	0.385	cin cir sao tir hoa o trong cung ching ta co the biet dugc trang
+0.305	0.244	0.387	thsi quan binh ban diu cia hai cung c6 xiy ra bitn ding hay
+0.305	0.222	0.387	khong. Thubng thubng t hos （dai vin） la nguyen nhin galy ra
+0.305	0.200	0.387	bitn ding thay dai, trong do truing hop Hbs Quyin hay H6a
+0.308	0.180	0.385	Khoa ［dai van］ nhap cung thien di hay cung tir nir cia nguyin cuc
+0.305	0.158	0.387	1a co strc loi keo, kitm che rit manh. N6 se khitin minh tao co cach
+0.305	0.116	0.077	THIEN CO LIIAN

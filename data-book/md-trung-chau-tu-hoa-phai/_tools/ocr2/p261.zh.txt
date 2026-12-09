@@ -1,0 +1,34 @@
+0.349	0.919	0.182	Cung thien di thiy Liem Trink
+0.349	0.899	0.344	Li ngubi theo chi nghia duy mi, menh tao thuing chi y den
+0.308	0.879	0.385	nhin t6 thuc te aia hodn chnl va hinh turong, vi vay, cach hinh su
+0.308	0.857	0.385	khsc rat nhieu so voi niem tin trong tim hin Mic di thing minh va
+0.308	0.835	0.385	co nlng Iuc, tham chif con c6 thE tpo thc nhing chuyen Iom Lao va co
+0.308	0.813	0.385	dja vixa hoi khi t5k, nhung lai con cbch khi xa voi nhing ham mudn
+0.308	0.791	0.172	tot dep tir day ling Iic ban so.
+0.349	0.749	0.192	Cung thien di thay Thien Tuons
+0.349	0.727	0.344	Tuy luc tao thc cuc manh, thuing xuyin c nhing thinh tu
+0.310	0.705	0.382	va loi ich tam thoi，. nhumg thubng sip phli rhing tinh hudng ging
+0.308	0.684	0.385	guong lhm, ghp tro luc mh van th tol. Thuing thiy thieu su thuin
+0.308	0.663	0.385	Ioi toai f. nigoli ra, con bi mli dda dE tro nin holn hio, cho nin neu
+0.308	0.641	0.385	khong cin phbi sir chie sau khi chuyfn xdy ra, thi cing de lai hju
+0.308	0.620	0.385	di chimg vi vay nguoi co mfnh clch nly hudn tring mong dung hop
+0.308	0.598	0.197	duoe hai trang thai miu thuin niy，
+0.349	0.552	0.190	Cang thien di thay Thien Laong
+0.349	0.532	0.344	Li ngubi co bifu hitn xult silc, con c6 thE tinh tam hoc hinh，
+0.308	0.510	0.385	thing minh, co url, Lanh Iot, co sdkc thuyit phuc. Nhumng do tu duy
+0.308	0.488	0.385	hay thay ddi, nin trong quh trinh thinh vikc, thaing suy nghi quf
+0.310	0.465	0.379	nhucu hobc co ging cau toan mh thinh tu trol bufc tay chan. Vi viy，
+0.310	0.444	0.382	ngvbi co menh cich nay thuing mong moi hinh vi cia ho duoc
+0.310	0.423	0.382	cong nhin, khing dinh, thfm chi lh duroe bso ve. Co difu phai lo la
+0.308	0.401	0.385	minh tao lam vifc thieu nguyin thc, cho nin se tring mong dupc 6n
+0.308	0.380	0.215	dinh binh hoa, va bio ve duoc tifn d6.
+0.349	0.337	0.185	Cung thien di thay Thien Ding
+0.349	0.315	0.344	Cufe dbi gip nhifu phitn tosi hoie khong duroe nhur g: rat
+0.308	0.293	0.385	nhieu Iic phifn mufn, suy nghi nhifu ve hoin cinh cia minh. Do ca
+0.308	0.273	0.385	tinh huGng noi nen thitu hiing tim tring chi lim nen chuyen oani
+0.310	0.251	0.382	oanh liet lift: vi vay, dsi woi tien d5 tuong Lni, neu khong phai lh thai
+0.310	0.231	0.382	ao om gite tinh trang yen binh, thi cing niim den cube siing in
+0.308	0.207	0.385	nhin. Cho nin phin nhieu st di nghitn cinu hofe bai duing vin hoc
+0.308	0.185	0.385	nghe thuait himg thi hojc sd thich, thij hieu thuong co tinh chat tinh.
+0.310	0.143	0.074	THIEN CO LEAN
+0.667	0.136	0.021	267

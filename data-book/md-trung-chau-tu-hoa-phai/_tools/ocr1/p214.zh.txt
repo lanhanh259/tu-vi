@@ -1,0 +1,35 @@
+0.275	0.920	0.513	（10） Cung menh la cung vi phiic dic cia cung phu the，
+0.212	0.897	0.580	truong hop cung minh thay Hoa Ki, mot khi quan he vo chong
+0.212	0.878	0.580	thanh Iap. la lic cung vi phic dirc cia ngwbi phoi nglu chiu anh
+0.216	0.853	0.576	huong cua Hoa Ki. Tic la, minh tao se chiu trach nhiem ve hanh
+0.216	0.832	0.576	phic cia ngubi yeu, se ganh vic trach nhiem lam cho nguoi phoi
+0.212	0.810	0.208	ngau vui ve, hanh phic.
+0.275	0.787	0.517	（11） Cung menh co tinh chat so sinh voi cung Iuc than khac
+0.216	0.765	0.576	truong hop cung menh co Hoa Ki tuong giao voi cung khac, menh
+0.216	0.745	0.576	tao se khong tur tin, ve cich suy nghi cang d& thay toan mau xam, do
+0.216	0.722	0.576	d6 sinh ra caim gidc sai Tam la khong dugc cha thuong, me yeu; vi
+0.216	0.700	0.576	vay aoi voi tinh than, tinh yeu, tinh ban nguii nay deu co long nghi
+0.271	0.633	0.520	Cung menh co Iuc tac dong cia Hoa Ki. khong phai hoin
+0.216	0.612	0.576	toin bit Igi doi voi menh tgo, nhumg menh tgo se tur nhan rft nhieu
+0.216	0.588	0.576	ginh ning, trdch nhiftm, noi chung bin thin si cam thiy kh6 hom
+0.212	0.570	0.580	ngvoi khdic, mi cing de thinh ngubl hay lo ling chuyen khong dbu.
+0.216	0.545	0.576	Mau nguoi tur nhan chiu gian kh6 nhur vay, ban thin da co tinh trang
+0.212	0.523	0.580	y thic khong on, se tao thinh Sin tuong khong tot trong long ddi voi
+0.212	0.502	0.580	cubc doi. Nhumng vifc gi cang deu co rat nhitu ditm quan sat khic
+0.212	0.478	0.580	nhau, ngubi c6 Hoa Ki d cung menh co ste chiu dung hon nguoi
+0.212	0.455	0.580	binb thuing, cang do c tinl chiit niy nen bin than dugc mal dia，
+0.212	0.435	0.580	toi luyen, thuong thuong co the nho do ma di thanh twu ve mar
+0.216	0.412	0.264	chuyen nghiep honi nguoi khsc.
+0.275	0.388	0.513	Nhu di thuat o tren, lic H6a Ki Inam sinhj toa thi cung
+0.219	0.368	0.569	nenh, vi ca tinh ding Ih co "thu vho"， nhung cang co hien tugng
+0.216	0.347	0.576	"dich dong" don dap, xa que huong lau dai, tham chi la di hec o tha
+0.216	0.323	0.572	huong Nhung vi "thu vio" d cung menh, cho nen, ngay ca truong
+0.216	0.302	0.569	hop truong ki o tha hurong nhung vin luon co y niem la rung vt coi
+0.216	0.280	0.576	Con cung tai bach thay Hoa Ki toa thu thi se vi tinh rit me tien ma
+0.212	0.258	0.580	tait bat, miet mai lo kiem tien; nguyen nhin xau xa la vi ho khong co
+0.212	0.235	0.580	cim gidc an toan ve tfin bac, phirc cam tam li nay se bitn thanh ding
+0.212	0.213	0.576	Iue cia hanh vi kiem tien cang nhieu cang tot. Vi ba cung menh, tai，
+0.212	0.192	0.580	quan la "nhat the tam dien" （ba mit cua mot the thong nhat）， cho
+0.212	0.168	0.580	nen ngubi co Hoa Ki o cung menh, ngoai ch tinh tham trim vimg
+0.212	0.147	0.576	vang. ho khong thich giao te voi nguoi khac, con thay ho kha lao
+0.751	0.095	0.033	215

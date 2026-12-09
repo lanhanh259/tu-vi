@@ -1,0 +1,32 @@
+0.308	0.919	0.287	1.1. ĐỊNH NGHĨA CUNG VỊ VÀ CUNG CHỨC
+0.349	0.874	0.346	Trong Từ Vì Đầu Số Từ Hóa phái, người ta phân biệt khái
+0.308	0.852	0.310	niệm "cung" thành hai loại, đó là cung vị và cung chức
+0.349	0.830	0.346	Định nghĩa của cung vị và cung chức ít nhất cũng có ba tăng
+0.308	0.808	0.087	nghĩa như sau:
+0.346	0.788	0.349	(1) Cung vị và cung chức có sự phân biệt vẽ hàm nghĩa có
+0.308	0.766	0.108	tính chuyên thuộc.
+0.349	0.744	0.346	(2) Trong các hàm nghĩa có tính chuyên thuộc, cung vị và
+0.308	0.724	0.344	cung chức còn phân biệt "tinh tuyệt đối" và "tính tương đỡi".
+0.349	0.702	0.346	(3) cung chức và cung vị còn có hàm nghĩa "tính tổng hợp"
+0.308	0.682	0.159	và "tinh tác động lẫn nhau".
+0.349	0.636	0.346	Cung chức (tức cung mệnh, cung huynh đệ, cung tử nữ...)
+0.308	0.614	0.385	trong bộ sách này chúng tôi thường goi tất là "cung", riêng 12 cung.
+0.308	0.593	0.385	vị địa chi chúng tôi văn viêt theo thói quen là, "cung Ti". "cung)
+0.308	0.571	0.387	Sữu"... khi đọc xin hiều là "cung vị Tỉ", "cung vị Siu"... Các trường
+0.305	0.549	0.390	họp được viết là cung vị khác có lúc là gọi chung hai tính năng cung
+0.308	0.525	0.385	vị và cung chức, nhưng phăn lớn là dùng để chị vị tri số của các cung
+0.308	0.502	0.167	chức, như sẽ trình bảy ở đưới.
+0.349	0.458	0.344	"Cung chức" và "cung vị" sau khi được định vị ở "tịnh bản)
+0.308	0.438	0.277	địa chi" (là bản cõ định) và định 12 cung chức thì:
+0.349	0.414	0.187	- Thiên can được an trước địa chi.
+0.349	0.389	0.344	- Thảo luận vệ sự tỉnh của con người, 12 cung chức được bải
+0.308	0.369	0.385	bố theo thứ tự nghịch chiều kim đông hỗ. Cung vị và cung chức đã
+0.308	0.347	0.315	định thì luận lí lẽ và định cát hung mới được hình thành.
+0.349	0.327	0.254	- Các sao Nam Bắc Đấu mới có trú sở cỡ định.
+0.349	0.305	0.344	- Phương vị đã định thì tác động giao dịch lẫn nhau xuyên
+0.308	0.279	0.385	suốt giữa cung với cung- giữa sao với sao,phép luận mệnh mới thành
+0.305	0.259	0.159	lập được khung giá kết cầu.
+0.349	0.237	0.344	- Dùng can để bài bố từ hóa, là biểu thị hiện tượng diễn biến
+0.308	0.215	0.097	ảo hóa vô cùng!
+0.346	0.192	0.226	- Không gian và thời gian được định vị.
+0.492	0.126	0.200	TRUNG CHÂU TẾ V1 ĐẢU SỐ - TẾT HÓA PHẢI

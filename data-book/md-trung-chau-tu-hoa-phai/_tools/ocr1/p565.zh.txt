@@ -1,0 +1,37 @@
+0.216	0.920	0.572	danh, lic tu Hoa Quyin la co tic dong khich Ie ban thin tiin thi, tim
+0.216	0.897	0.572	kiem cong danh, nhung dieu lo lang la menh tao chi co kinh luc lam
+0.216	0.877	0.572	mot hoi, vi la ty Hoa Quyen cho khong phai H6a Quyen ［nam sinh］.
+0.216	0.853	0.572	cho nen thuong se nay sinh y chi phan dau, nhumg sirc bien thi con
+0.216	0.830	0.297	Pha: doi su thur thach cua thor gian！
+0.275	0.810	0.513	（6） Mot y turong khic la, con cai cia menh tgo thinh thoang co
+0.216	0.787	0.260	chi hurong va nguyen vong cao.
+0.279	0.745	0.271	（3） Cung phu mau tu Hoa Khoa：
+0.275	0.722	0.513	Cung v6 chinh dleu la "bien so cia menh van, cac "cung vo
+0.216	0.700	0.572	chinh difu" feu co the dua vao chc sao d doi cung di tham khao anh
+0.216	0.677	0.572	huong cua no, nhumg tinh trang cat hung cua doi cung khong the
+0.216	0.655	0.572	hoin toin chuyfhn qua cung vo chinh difu, ma phai truy cinu d cung
+0.216	0.635	0.572	vikhis5 cia "cung vo chinh difu" de dinh doat. Day la ch& khic biet
+0.216	0.612	0.572	gita Tir Hoa phai va Tam Hop phsi. Neu cung phu mlu vo chinh
+0.216	0.588	0.572	difu, nhur viy gita mfnh tao vi song thin co moi quan he khs dic
+0.216	0.568	0.572	biet: muda biet mdi quan he nay tot hay xifu thi phai xem cung no
+0.216	0.545	0.572	boe de luan dodn, nhumg moi quan he niy thuing thuing la ft gin
+0.216	0.522	0.572	gal, di rat gin gai thi cang co su ngan cach gida hai doi, kho giao
+0.216	0.502	0.572	Iuu trao ddi voi nhau. Ndu noi trong long menh tqo canh canh noi
+0.216	0.478	0.572	buin lo thilm kin d cung vi niy, cang khong phai la qud; khong theo
+0.216	0.458	0.572	chung voi cha me dE lim tron cha hifu, dftu niy co khd ning xhy ra
+0.216	0.435	0.572	cvc cao. C6 nhin goi cung phu mau la cung tuong mgo,nhumg trong
+0.216	0.413	0.572	qus trinh phat trien Tir Vi Dfu S6, c6 nhin di doi chire danh cia
+0.216	0.392	0.572	cung vi niy thinh cung phu mau. Tudng mao la mot khau cia gene
+0.219	0.372	0.565	di truyin, nhung neu lay cung phu mlu Lim cung vi luan doan
+0.216	0.348	0.572	turong mao, thi e rang qud bao bifn, ma con khong phi hop voi
+0.216	0.327	0.572	nhimg tmg nghiem trong thue te. Cung phu mau duoc dinh vi la noi
+0.216	0.303	0.572	tang chira ~gene di truyin"， con tuong mao thi duoc mic dinh o cac
+0.216	0.283	0.572	sao cia cung minh, di truyin mang "tinh hien" la lay cac sao d cung
+0.216	0.262	0.572	tir na de luan doin. Trong menh ban Tir Vi Datu S6 co su phan biet
+0.219	0.240	0.569	"nga cung” va "tha cung"， cic sao cia "tha cung" la "dbi turong" so
+0.216	0.215	0.572	sinh vi quy chitu voi chc sao cia cung minh. Cung phu miu la~tha
+0.216	0.195	0.572	cung"， con cung fit ach la doi cung cia no, la "nga cung". vi viy
+0.216	0.173	0.572	khong the muon cac sao cua cung tat ach lam "dung"： hon nira, da
+0.216	0.150	0.572	khong the ma con gay kh6 khin trong vifc vin dung cic sao cia
+0.216	0.102	0.030	$66
+0.491	0.108	0.294	TRIINGCHNIT MDARSO•TIT HOA PHA

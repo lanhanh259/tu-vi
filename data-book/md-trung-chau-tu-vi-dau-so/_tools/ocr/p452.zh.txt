@@ -1,0 +1,50 @@
+0.152	0.927	0.708	hop"， muong hop sau La"vay chieu" （cing chifu）. Hai ke Lia
+0.150	0.906	0.709	Cia tinh he nay cing mat dang, la deu co ihd nho arth sing ro se
+0.151	0.884	0.568	cia Thai Duong ma chi thiAn tinh chat cia Cu Mon.
+0.156	0.835	0.103	BIEN TRACH
+0.310	0.837	0.025	T
+0.341	0.839	0.090	料NGH乾®
+0.480	0.843	0.043	NCO
+0.526	0.845	0.094	GLO NOU
+0.156	0.820	0.084	Te Vi naes
+0.156	0.809	0.090	Thle Bet bish
+0.156	0.766	0.086	FHOC BUC
+0.292	0.768	0.039	THi
+0.330	0.769	0.381	Thai Ducng va Cu Mon dbng cmg, cn ptts
+0.723	0.771	0.066	TAT ACW
+0.154	0.752	0.101	Thite Ce kte
+0.341	0.752	0.211	co wr tu duong hfu tite.
+0.156	0.739	0.131	Thibe Lueeg nug
+0.156	0.695	0.076	PIAy MAL
+0.290	0.697	0.041	MAO
+0.721	0.698	0.072	TAA BACW
+0.156	0.682	0.117	Thlte Teteg hde
+0.156	0.624	0.051	MENH
+0.294	0.626	0.039	DAN
+0.341	0.626	0.088	HUYNH Bf
+0.534	0.628	0.074	PRE Tit
+0.723	0.627	0.047	TEA
+0.156	0.612	0.125	The Deeg mAng
+0.341	0.614	0.099	Va Mhds mnuda
+0.156	0.600	0.088	Cr Mla miey
+0.341	0.601	0.117	Thom Leeg muds
+0.536	0.602	0.092	Thel Ae aik
+0.491	0.549	0.076	H. 109
+0.230	0.505	0.620	Nhug bat kE Cu Mon Lin duoc Thai Durong ding d, r
+0.150	0.481	0.700	chitu, hay tam hop, cing deu can phai diung nd huc hau titn 位i
+0.150	0.459	0.698	cinu. NEu de phat trien ty nhien, Cur Mon van cd thf mang b 的
+0.150	0.436	0.698	NiEng thi phi, can phai co sy tu duong hau thith, sau di dieu bb
+0.149	0.413	0.373	phi mbi c6 tha hba thanh tai nang.
+0.228	0.389	0.616	Nhat la trong xi hai hien dai， "Cy Nhat dong aung' di l
+0.150	0.366	0.694	con Bici han trong vifc Lam quan da co cong danh, mi co thd beet
+0.148	0.346	0.203	buat sur chhng han.
+0.219	0.298	0.303	• Tho tinh nhAp mifu cAch
+0.230	0.278	0.610	The tirh nhsp mnieiu cact" cul co met kat cin, So l le
+0.150	0.254	0.690	Luong thd menh o aung Ngo, va 60i nihau voi That Doong dtu a
+0.145	0.234	0.206	Ti （em hinh 110）.
+0.224	0.212	0.111	C8 ca ndi：
+0.223	0.188	0.183	會通島明挑寿星，
+0.218	0.166	0.187	一生漿选体屠踝，
+0.224	0.144	0.180	飞勝鴻鶴衝實近，
+0.223	0.123	0.171	气車堂堂修會延
+0.147	0.085	0.234	INMAns THsN CLM m CAr

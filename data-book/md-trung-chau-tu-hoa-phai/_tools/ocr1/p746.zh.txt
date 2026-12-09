@@ -1,0 +1,32 @@
+0.208	0.920	0.584	no boc = cung tai bach, va dimg lai o cung no bic, thi co the lujn
+0.212	0.900	0.580	doan tai nan giao thong nay la dung ngubi khac, nguoi khac bi
+0.212	0.877	0.580	thuong, ban than menh tao khong sao, nhung hao tai boi thuong cho
+0.208	0.855	0.104	nguoi khac，
+0.271	0.833	0.520	Neu trong qua trinh truy tim Ki co phi nhip cung tat ach
+0.212	0.813	0.442	hoac cung phu mau, thi se giai quyit theo phap luat.
+0.271	0.790	0.520	NCu kat qua truy tim Ki dimg lai 6 cung menh thi nguorl bi
+0.212	0.767	0.171	thuong la menh tao.
+0.271	0.747	0.520	Trong qud trinh truy tim Kima gip tring lip hoic cung tu
+0.212	0.723	0.212	Hoa Ki thi phai dimg lai.
+0.275	0.680	0.190	Vidu thue te nhur sau：
+0.275	0.657	0.253	Lujn doan luu nguyet phi tai
+0.275	0.637	0.283	Menh ban gib Mio （xem hinh 57）：
+0.223	0.590	0.052	SUANLO
+0.457	0.588	0.108	NOOWHCNDH
+0.504	0.572	0.064	VEvRE2！
+0.755	0.513	0.033	DAU
+0.361	0.493	0.086	XX,gid Mhd
+0.219	0.442	0.063	PCDEG
+0.320	0.445	0.033	MAO
+0.651	0.445	0.041	TUNO
+0.751	0.445	0.037	TUAT
+0.468	0.363	0.104	SUU IOUNMI DE］
+0.762	0.365	0.022	10
+0.208	0.345	0.086	𨺬
+0.480	0.272	0.045	H.S7
+0.271	0.227	0.283	Phuong phap luin dodn nhu sau：
+0.268	0.203	0.520	Vi dy Iuin dodn Iuu nguyet phd tai nay truoc di lusn doin
+0.208	0.182	0.576	durpc dhp an la: Tay lich nam 2009, thang &， ngay 24, vio lic 21-22
+0.204	0.162	0.580	gio ngay thir hai （tic Am lich nim Ki Sirnu, thang 7, ngay 5, lic di hoc
+0.208	0.105	0.152	KHAM THIEN BEAUH
+0.743	0.102	0.033	747

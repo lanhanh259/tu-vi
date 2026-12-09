@@ -1,0 +1,36 @@
+0.349	0.919	0.090	5.1.8. Thai Am
+0.349	0.874	0.346	Ngi hanh Qug thiy, lh sao Trung Thitn Difu, hoa khi Lam
+0.308	0.854	0.387	"tinh chit cia nurds"， cha vE "phir, chi nE cia "1oc khG" （kho 16c）： 1a
+0.305	0.832	0.390	me. vg. con glt; la nguoi thdng minh on hoa, bdc ai, da hoc da ning.
+0.305	0.810	0.351	Co Loe Tin ding cung co the tam ting anih sing ruc ro cia no.
+0.349	0.790	0.346	Thai Am chi ve thong minh, thanh ti, tim tinh on hoa, ua
+0.308	0.768	0.387	sach se, khh yftu dusi ve phuong difn tinh chm, That Am con goi la
+0.308	0.746	0.346	s00 "hhuyet quang' ， va co lien quan din dao keo, d6 ben nhon.
+0.346	0.726	0.349	Thai Am caing Ih moe sao dich mk, nhit la ldc o chc cung Din，
+0.308	0.702	0.387	Than, Ti Hoi mia gip Thitn Co, de phiea bot tha huong, mu sinh o
+0.305	0.680	0.164	nol xa dE tim cich phat trifn
+0.349	0.658	0.346	Nam menh Thai Am khing nfn thi cung menh, lh sao doatl
+0.305	0.638	0.390	vo. c6 phong thai cir chi cia nir giot, tinh ndng vfi, hay nghi ki. thic
+0.308	0.616	0.385	nhau nhet, cing ua thin cin voil phu na, tinh cim vg ching de xay）
+0.308	0.596	0.385	ra tinh trang kh6 xi. Thong thuing co nube da trang, ph.in Iom sinh/
+0.305	0.572	0.390	nhai bing nghe thuit, holc theo sy nghitp vin giio, nfu co Lie T6n
+0.308	0.551	0.279	ding cung co the lam ting anh sing ruc ro cia no.
+0.346	0.529	0.349	Nam mfnh Thai Am nhip cung minh holc cung phu the，
+0.308	0.507	0.385	cung tai bach, cung tu ni, cudc dol phan nhieu nho vo ma duoc quy）
+0.308	0.485	0.385	hiein, holc nho phu nG ma dkc tai Lic. Lic tuong hoi voi Vin Xuong.
+0.305	0.461	0.390	Van Khic, Th Phu, Hin Bat thi sic manh se thng len, nhumg co
+0.305	0.441	0.174	nhieu benh, nen chi y git gin
+0.349	0.419	0.346	Thhi Am Hoa Lic nhip cung huynh de, cung no boe, cung tir
+0.308	0.397	0.341	na, cung dien trach lh csch cuc hop thc, l mang lim c5 ding
+0.349	0.375	0.346	Thai Am Hoa Loc Lh seo "kho tien" （thi kh5）， nhap cung aai
+0.308	0.354	0.179	bach, cung difn trach at se gihu.
+0.349	0.332	0.346	NG menh Thsi Am Hbs LAc nhbp cung mfnh, cung tai bach，
+0.308	0.310	0.387	cung quan Ife Lh cich auc Lam chi. Nam menh Thai Am H6a Loc
+0.308	0.268	0.133	va co cich cuc lam chi.
+0.349	0.244	0.346	Thai Am Hoa Lic nihip cung tit ich, lh sao tifn tai nhap cung
+0.308	0.222	0.251	binh tit, la y tugng: khong c6 mang lam chi
+0.349	0.202	0.349	Thai Am Hoa Lic nhip cung phu miu, thich hop voi sur
+0.305	0.178	0.095	nghiep vin hoa.
+0.349	0.160	0.346	Thai Am Hba Quytn, ni menh neu nhip cung menh, la y
+0.308	0.111	0.021	＄40
+0.495	0.116	0.197	TRING CHAUTE MTDAUSO-T HOA PRAI

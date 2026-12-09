@@ -1,0 +1,33 @@
+0.308	0.919	0.213	2.3. CUNG PHU THÊ BIỆT LUẬN
+0.351	0.875	0.246	2.3.1. Hàm nghĩa cơ bán của cung phu thẻ
+0.349	0.832	0.346	Từ tố hợp tinh diệu ở cung phu thê, có thể luận đoán ra các
+0.308	0.811	0.387	tinh huỡng như tình trạng hôn nhân, kết hôn sớm, kết hôn muộn.
+0.308	0.791	0.387	không kết hôn, li hôn; mà còn có thế biết được mỗi quan hệ xử sự
+0.308	0.769	0.387	giữa vọ chông. Cung phu thê chường quản về tinh duyên với người
+0.313	0.736	0.372	tinh nh ường có chủ khi c nhui nh của cùng chúc đếc th in
+0.308	0.704	0.387	chi, đục tinh, tinh tự (tăm trạng), tỉnh thủ (cảm xúc thủ vị), quan
+0.308	0.684	0.387	niệm, xu hướng. hứng thú, gọi chung "tinh chí". Còn "tinh" của
+0.308	0.662	0.390	cung phu thể là tỉnh hoài, tinh cảm, tinh yêu, tinh duyên, tỉnh phận:
+0.308	0.638	0.138	sọi chung "tinh duyên".
+0.349	0.616	0.349	Tinh hoài, tinh cảm, tinh yêu, tinh duyên, tinh phận của cung
+0.308	0.596	0.049	phu thẻ:
+0.349	0.574	0.346	- "Tình hoài" là ý thấm hoài tướng về người minh ái mộ, là
+0.308	0.554	0.208	bắt đầu nghĩ đến chuyện yêu đương.
+0.349	0.530	0.346	- "Tỉnh cảm" là sự thỏa mãn liên thông xảy ra trong lòng, tình
+0.305	0.510	0.369	của hai người đã có sự giao cảm, đối tượng đã bắt đầu chấp nhận.
+0.349	0.487	0.346	• "Tình yêu", người ta thường nói "yêu" là "ham muốn", là
+0.305	0.465	0.392	lúc tình cảm trao ra đã thành tập quán; sự quyền luyến tinh cảm và
+0.305	0.443	0.272	đục vọng chiếm hữu tràn đây trong thân tâm ta.
+0.349	0.421	0.346	- "Tình duyên" là lúc nhân duyên đã chin mùi, bản đến việc
+0.305	0.401	0.392	cưới gả, quyên lợi và nghĩa vụ trong việc thực hiện chức trách của
+0.305	0.380	0.233	tinh yêu là "rằng buộc và che chỏ nhau".
+0.349	0.357	0.346	- "Tình phận" là lúc danh phận đã định, hai cá thể tiếp nhận
+0.305	0.335	0.277	quy phạm xã hội, đạo đức, pháp luật, nhân luân.
+0.351	0.293	0.344	Cho nên luận về cung phu thể là thảo luận vẽ tinh yêu của
+0.308	0.271	0.387	mệnh tạo trong thế giới của hai người. Còn luận về cung phúc đức là
+0.305	0.247	0.390	thảo luận về thiên hướng tinh tự (tâm trạng), xu hướng đục tình,
+0.305	0.227	0.203	hứng thú và sở thích của mệnh tạo.
+0.351	0.205	0.346	Cung phu thẻ chường quan chung mọi tình duyên với người
+0.305	0.184	0.390	khác giới, bao góm người và sự tình; luận vẽ người, đổi với người
+0.305	0.135	0.023	144
+0.497	0.136	0.197	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÔA PHẢI

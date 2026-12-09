@@ -1,0 +1,37 @@
+0.211	0.939	0.136	（10） Cu Mon
+0.211	0.915	0.643	Cu Mon thu cung giao hiru, rat ura Hoa Loc, Hoa QuyEn, Hoa
+0.136	0.894	0.719	Khoa, Loc Tin, Van Xuong. Vin Khiic, Thien Khoi, Thien Viet, Ta
+0.136	0.871	0.719	Phu, Hiru Bat hoi chieu, chu ve co ban be gioi noi nang. gioi bien
+0.133	0.848	0.721	luan, da muru tic tri, ma con durgc ban be tro luc: nguoi duoi quyen
+0.136	0.826	0.719	cing co long trung thanh, co the giup ban than menh tao lam cho gia
+0.136	0.804	0.378	van humg thinh, sang lap su nghiep.
+0.211	0.782	0.643	Cu Mon rat ua co Thai Duong dong do, chi ve co ban be
+0.136	0.760	0.721	truong nghia.C nhan cho rang "chi co nghia td bao on"
+0.133	0.738	0.454	（主招义仆报恩 chi chieu nghia boc bao an）.
+0.213	0.716	0.641	Nhumng cac ket cau tinh he vira noi d tren van chi ve co dieu
+0.136	0.692	0.719	tieng, tranh cai 6n ao voi ban be hoac nguroi duoi quyen, co dieu vi
+0.136	0.671	0.511	giao du vGi ngudi tot nen khong den nbi tro mat.
+0.209	0.648	0.647	Truong hgp Cur Mon co Thien Co d6ng do, thi ban be hoac
+0.136	0.625	0.719	ngudi duoi quyen phan nhieu la ngudi soic noi, khong thiet thuc, kho
+0.136	0.602	0.251	xem la nguoi tam phic.
+0.214	0.580	0.641	Cu Mon co Thien Dong dong do, chi vE nhieu dieu tieng thi
+0.136	0.557	0.655	phi, ban be va nguoi durdi quyen trong long va loi noi bat nhat.
+0.214	0.536	0.641	NEu Cu Mon Hba Ki, thi nhieu dieu tieng thi phi, su tinh roi
+0.136	0.513	0.719	boi, ma khong co ban be hay nguoi durdi quyen tro luc. Neu gip
+0.136	0.491	0.717	them tir sat tinh, thi ban be hoac nguoi dudi quyen boi tin, quen
+0.136	0.469	0.719	nghia. Gip Am Sat, Thien Nguyet, chi ve am mou ham hai, hoic
+0.136	0.445	0.717	ding loi ngon tiehg ngot da lira gat. Neu gip them Dia Khong, Dia
+0.136	0.424	0.717	Kiep, Dai Hao, thi pha tai hao ton, bi xam pham tai vat, hoac bin
+0.136	0.402	0.337	than bi ton hai moi dugc lgi ich.
+0.211	0.356	0.191	（11） Thien Turong
+0.211	0.334	0.639	Thien Tuong thu cung giao hiru, trong cac tinh hinh thong
+0.136	0.312	0.715	thurong co the xem la sao tdt nhat, vi Thien Tuong co long chinh
+0.135	0.290	0.715	nghia, con giau nhiet tam, cho nen giao du vai ho co the gidp menh
+0.135	0.268	0.715	tao lam cho gia vin humng thinh, la ban be chan chinh co the ra sirc vi
+0.136	0.246	0.717	menh tao, ding thdi cing chi ve dugc ngubi dudi quyen ding ho.
+0.136	0.222	0.310	trung thanh, co the trong cay.
+0.211	0.202	0.637	Neu gip Ta Phu, Hiru Bat, cing chi ve ban than giao du
+0.133	0.178	0.407	rong hoac co nhieu ngudi dubi quyen.
+0.211	0.158	0.639	NEu gap Hoa Loc, Hba Quyin, Hba Khoa, Loc T6n hoi chieu，
+0.136	0.113	0.230	KHAM THIEN GIAM BI CAP
+0.801	0.111	0.039	341

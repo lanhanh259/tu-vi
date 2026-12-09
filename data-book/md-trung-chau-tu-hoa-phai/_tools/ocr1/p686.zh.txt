@@ -1,0 +1,29 @@
+0.212	0.917	0.580	Nham Ti, Cu Mon Hoa Quyin o cung At Ti, Thai Am tu H6a Khoa d
+0.212	0.893	0.580	cung Quy Mao, Tham Lang Hoa Ki o cung Giap Thin, luc luin gia
+0.212	0.872	0.580	menh ban phai mang cac cung nay quy chieu ve menh ban nguyin
+0.212	0.852	0.309	cuc dEluan giai, thi co tht bitt dugc：
+0.268	0.828	0.524	•'Trong dai van thir hai, menh tao se giao du voi ban be khac
+0.212	0.808	0.409	gioi （vi Thai Am la thuoc thiy, chi ve tinh caml）
+0.268	0.783	0.524	•Minh tao si co y kit hon thinh gia that （c6 guan he trai gai
+0.212	0.763	0.580	than mat, hose thue nha o ben ngoii song chung nhu vo chiong）， vi
+0.216	0.677	0.323	dong cung voi Thai Am tu H6a Khoa）.
+0.268	0.650	0.524	•Lic menh tao mo rong phom vicung menh （tirce vho dal vin
+0.219	0.628	0.565	hi hai）， cung phu miu （cia doi vin） cang se chuyin sang cung Giar
+0.219	0.608	0.565	Thin, thay Tham Lang toa thii; can cung Qug Mio khitin Tham Lang
+0.216	0.518	0.576	ctia chc sno d cung Gifp Thin hay khong, cho nen phai xem tinh hinh
+0.216	0.497	0.513	ditu chinh cda can cung Gidp Tin phi tG hoa xay ra the nio.
+0.472	0.477	0.048	*
+0.286	0.445	0.491	ic cung Gisp Thin khong co tie hoa thich hop ds hoa gin
+0.227	0.423	0.554	ung tuong cin Thai Am tu Hoa Khoa, vay trong dei van tha he
+0.216	0.398	0.572	cing ting nguy co menh tao sf pham toi: nhug co mot ngoni le, neu
+0.216	0.378	0.572	stre khbe ca the co viin de thi it co khi nang xay ra hien tuong pham
+0.212	0.353	0.063	Phap.
+0.271	0.335	0.520	Ntu minh tao la phu ni, viy dai van thir hai la di nghich den
+0.212	0.312	0.580	cung Quy Siru c6 Thien Co toa thi, la chi vie co the lay thai do
+0.212	0.290	0.580	nghiem tic de hoc hanh, rat so hoc hanh kem; ma khong co ban trai
+0.212	0.268	0.089	than mat.
+0.271	0.223	0.074	Vidu 2
+0.271	0.200	0.520	Nam menh cung minh & Din, la cung v6 chinh dieu, con doi
+0.212	0.178	0.550	cung （cung thien di） la "Thien Bing, Thien Lurong" （xem hinh 43）.
+0.216	0.098	0.149	KHAM THIEN BI NGHI
+0.751	0.092	0.033	6RT

@@ -1,0 +1,32 @@
+0.308	0.916	0.387	tgo thuing ding cach cam ram va nghiem khkc dE quin thic va dey
+0.308	0.894	0.387	do con cail, nhumng con cai li ngwbi c6 ling tu sin rat cao, mit bin ura
+0.308	0.874	0.387	quin thiic, mjt ben ua phin khing nen trong nha rat de thinh ta
+0.349	0.810	0.346	Cung mfnh co ti hos, cung tir nir chi co don chinh tinh
+0.308	0.790	0.341	hoict5 hop song chinh tinh, khong co tir hoa vatir sit tinh：
+0.349	0.766	0.346	Con cai khing co tinh cich giling minh tao; xu the cia vin
+0.308	0.746	0.387	trinh cufe dod binh Sn hon mfnh tao, day cing L difu ding hai long！
+0.349	0.700	0.346	Cung mtnh cia Iuw nien hay cung mtnh cia dai vin co
+0.308	0.680	0.059	Thien Hi：
+0.346	0.658	0.346	Luru nien hofc dai vin din cung o6 Thitn Hi （nhat la dai vin），
+0.308	0.636	0.387	co hoi co con se cao hon binh thuing: nfu Thitn Hl o cung tir na cia
+0.305	0.614	0.390	nguyen cuc, phain rhifu dia be rit tulin ta hay xinh dep, quan he
+0.308	0.593	0.387	giao tE cia ching cing thuin li khing kim cha me ching lGc tre, co
+0.305	0.571	0.236	the thinh thin turong cia nguet khkc giot.
+0.349	0.527	0.346	Cung ti ni cia thien bin c6 Hoa Loc hay Hba Quyfn （dei
+0.305	0.505	0.033	vinl：
+0.346	0.483	0.349	Vin sinh con trai rat so rft nhung sot nhat lh dong thoi d
+0.308	0.461	0.387	cung no boc hoge cung phu mfu cia nguyen ayc c6 HGa LA, Hoa
+0.308	0.439	0.387	Quyin hofe Hba Khoa （nim sinh）， nfu khing c6 the chi lh mimg
+0.349	0.375	0.344	Cung ti ni vo chinh difu, cung phy mlu cing vo chinh
+0.308	0.352	0.031	difu：|
+0.349	0.332	0.346	Cung vo chinh difu khing c6 nghie la khing c6 con, nhumg
+0.313	0.310	0.374	veu cung tir ni va cung vi quan Ifc aia cung tir nir deu vo. chinl
+0.313	0.288	0.374	lifu, thi ding ha hoi nguy hifm Miu ngubi nay khong phai bi vair
+0.308	0.266	0.385	dE kho sinh con ma lha kh6 sinh con trai, hose duyen phin voi con
+0.305	0.244	0.387	trai kha bec. Ngoal ra, nfu co con tral thi tinh cach cung rat kho
+0.308	0.224	0.385	doin, nhumg nhu viy cing co nghin la, tinh tinh con cut rat d& usn
+0.305	0.202	0.387	nin. NEu ban ia cha me. ding bso gio mang quan difm vE gis tri cis
+0.308	0.180	0.385	minh ra ap dit hoje gibo dur con cai nen nunong thea j thich cia
+0.308	0.160	0.379	ching ma day d, con duing tuong lai cia ching se khic hoin toan，
+0.305	0.111	0.023	782
+0.492	0.116	0.195	TKLG CHAU TU NTDAU SO-TU HOA PHA

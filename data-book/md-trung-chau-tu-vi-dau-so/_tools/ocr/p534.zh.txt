@@ -1,0 +1,35 @@
+0.209	0.938	0.140	- Dich nghia：
+0.216	0.917	0.639	Liem Trinh & hai cung Than hoac Mui, khong co sat tinh, chi
+0.138	0.894	0.326	vE phi quy, danh tieng don xa.
+0.211	0.871	0.113	-Chu giai：
+0.214	0.852	0.413	Day la do Liem Trinh kem che That Sat.
+0.211	0.807	0.156	- Nguyen van：
+0.218	0.784	0.322	廉贞卵酉官加煞，公骨无面官人。
+0.214	0.762	0.595	Liem Trinh Mio Dau cung gia sait, cong tue wo dien quan nhin.
+0.211	0.740	0.142	- Dich nghia：
+0.214	0.717	0.641	Liem Trinh d hai cung Mao hoac Dau, co them sat tinh, chi
+0.140	0.695	0.216	vE lam quan lai nho.
+0.214	0.673	0.115	-Chti giai：
+0.216	0.650	0.639	Day la noi "Liem Trinh, Pha Quan" & hai cung Mao hoic
+0.140	0.627	0.359	Dau, la quan lai nho ma tham lam.
+0.211	0.584	0.158	-Nguyen van：
+0.216	0.563	0.349	廉贞贪杀破军连，文曲迁移作贝找.
+0.216	0.539	0.641	Liem Trinh Tham Sat Pha Quan phing, Vin Khic thien di thc bai
+0.136	0.515	0.076	nhum8-
+0.211	0.494	0.142	- Dich nghia：
+0.216	0.473	0.637	Liem Trinh, Tham Lang, That Sat, Pha Quan gap nhau; Van
+0.138	0.450	0.398	Khic d cung thien di; chii vE lam giac.
+0.211	0.427	0.117	-Chi giai：
+0.216	0.406	0.637	Day la nbi "Liem Trinh, Tham Lang” & hai cung Ti hoac Hoi：
+0.138	0.384	0.717	doi cung co Van Khic. Hai chir "贝戎”（bai rnhung） tiec chiz “感”
+0.138	0.361	0.053	（tc）.
+0.209	0.316	0.158	- Nguyan vin：
+0.216	0.294	0.322	廉贞七杀居庙旺，反力积富之人.
+0.214	0.273	0.598	Liem Trinh That Sat cu mitiuueng. phan wi tich phii chi nhan.
+0.207	0.249	0.148	-Dich nghia：
+0.211	0.227	0.634	Liem Trinh, That Sat & cung mieu vuong, lai la nguoi giau co.
+0.207	0.204	0.119	-Chi gidi：
+0.207	0.183	0.641	"'Liem Trinh, That Sar" & cung Mii la cach dic biet, cung Siru
+0.137	0.161	0.171	thi khong ding.
+0.136	0.118	0.232	KHIAM THIEN GIAM BI CAP
+0.797	0.113	0.043	$37

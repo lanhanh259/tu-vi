@@ -1,0 +1,33 @@
+0.308	0.918	0.310	1.12. KHAI NIEM TU CHINH MENH DI TU DIEN
+0.349	0.874	0.344	Phim cung t chinh mnfnh tie di din （nguyin cuc dsi vGi dai
+0.308	0.854	0.385	vin, dai van dsi voi hunu nitn, lunu nitn doi voi hunu nguyit）， lic H6a
+0.308	0.832	0.385	Lie hoic H6a Ki cia ching nhip cung phu miu va xung cung tit
+0.308	0.810	0.385	ach, hoje nhip cung tit Ach va xung cung phu mfu, thi goi la "Dich
+0.308	0.788	0.385	mi thien tinh"， la y tuong: ra ngoilil, xuat ngoai: Liy truing hop Hoa
+0.308	0.768	0.385	Ki lh manh. Dim quan trong nihst cia ching ' Ly hai gbe do：. cung
+0.308	0.746	0.174	thien di va cung ti ni Ham cha
+0.349	0.726	0.346	Neu cung phu mla hay cung iit ach cia nguyen cuc khong
+0.308	0.704	0.385	c6 sao H6a Ki thi tuong dich mi cia ching se hifn hitn JGc cung t
+0.308	0.682	0.385	chinh phi Hoa Ki nhip cung tr chinh cia nguyin cyc. NEu nir chinh
+0.308	0.660	0.385	cia Iunu nitn va ti chinh cia nguyin cuc （kong cin phai cing loal））
+0.308	0.638	0.385	mring ditp, ma cung thitn di Lpi tur hoa, thi turyng dich mi ching
+0.349	0.594	0.344	NEu tr chinh toa bdin cung TI Ngo Mho Diu, phi H6a Ki nhip
+0.308	0.571	0.385	boin cung Din Thin Ti Hot lh cung phu tir hay cung tit ach cial
+0.308	0.549	0.382	nguyin cuc, thi tupng dich ma niy lh dot nhien, quyet dinh tdie thbi/
+0.308	0.527	0.385	NEu tr chinh toa bdi cung Ti Nigo Mbo Dfu, mi H6a Ki nhip bGin
+0.308	0.505	0.385	cung Thin Tust Sinu Mil, Bh cung phu tih hay cung tft ach cia
+0.308	0.483	0.305	nguyin cuc, thi tuong dich mi niy la co tinh kE hogch.
+0.349	0.461	0.344	Cung thien di cia dai vin phi H6a KI nhip cung phu ti hay
+0.308	0.438	0.385	cung tat ach cia dai vin, hofc cung thien di cia lunu nien phi H6a Ki
+0.308	0.416	0.385	nhap cung phu tie hay cung tit ach cis luu nitn, cing la tuyng dich
+0.308	0.394	0.385	mi. Ngoli ra, nftu cung thitn di cia dai vin pisi H6a Ki xung cung
+0.308	0.372	0.385	thien di cia nguyin cuc, thi khbng phii lh tryng dich ma, mb la
+0.308	0.348	0.385	tuong tail ach Ion. NEu cung thien di cis nguyin cuc co sao Hbs Lic
+0.308	0.330	0.379	［namn sinh）， thi cang bst lot. nfu c6 tu hoa thi tai ach c6 thE gidm nhe.
+0.349	0.308	0.344	Chi thich: Phuong Ngosi Nhin c6 Suin vf tuong dich mi ra
+0.308	0.285	0.385	nubc ngoai, phurong phip xen la, lic cung han thitn di phi Hba Lic
+0.308	0.264	0.385	nhap dat Tu Mia Din Thin Ti Hoi, lay tuong ra nube ngoii & lu6n；
+0.308	0.241	0.385	phi Hoa Ki nhip dat Ti Mi Din Thin Ti Hot, thi ra nule ngoki vi
+0.308	0.221	0.385	cong vife. Cung thitn di cia hunu niin phi H6a Lie nihip cung tir ni
+0.308	0.199	0.385	cia luru nien o dat dio hoa Ti Ngo Mio Diu Bh ra nudc ngodi tham
+0.308	0.177	0.385	quan. Cung thien di cia luru nien phi H6e Lic nhap bSn cung Thin

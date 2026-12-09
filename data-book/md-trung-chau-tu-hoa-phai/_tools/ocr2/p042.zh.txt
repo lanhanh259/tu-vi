@@ -1,0 +1,32 @@
+0.308	0.919	0.292	1.7. PHAN BIET CUNG AM VA CUNG DUONG
+0.349	0.874	0.285	1.7.1. Y aghia vjn dyng cic cung im （cung s6 Ie）
+0.349	0.832	0.346	（1） Hai tuytn cung phu mau va cung tit ich, cung huynh ae
+0.308	0.808	0.385	vi cung no bic la bo phin quan trong cia minh ban Diu S6. Cung
+0.308	0.788	0.385	phu mau cia nguyin cuc lh cung vi tii bach cia cung n6 boc, cung
+0.308	0.766	0.387	eht ach lh cung vi tai bech cia cung huynh de. vi cing la cung vi
+0.308	0.744	0.385	huynh de cia cung tai bach; cho nin cung phu miu, cung tit ach，
+0.308	0.724	0.387	cung huynh de. cung no boe dfu lh kifien tifn cia ngubi khic. Neu
+0.308	0.702	0.387	cung menh cia Iuru nitn phi Hdo Lfe va phi H6a Quyfn rhap cung
+0.308	0.680	0.385	am （nhu cung phu miu, cung tit ich, cung huynh de, cung no bdc））
+0.308	0.660	0.387	Ih chi vE n8m d6 co thu hoach: nfu lai chuyfn phi H6a Ki cang nhip
+0.308	0.636	0.385	cung am, lh sau khi menh tpo thu hoach Lgi mang cho ngubi khic, tniy
+0.308	0.614	0.387	phi chuyin phi H6a Ki nhip cung difn trach hole cung tam hop cia
+0.308	0.593	0.192	cung minh thi bdn thin tieu ding
+0.346	0.549	0.346	（2） NEu phi Hoa Lic va phi Hoa Quyen nhip cung tir nc
+0.308	0.527	0.382	（cing Ia cung am）， thi cing viy. theo thi kitin dupec tien khong Ifm，
+0.308	0.505	0.382	nhung cho khkc nhau lh, cfm tifn chi ra nivfu mi titin thu vao it, tir
+0.308	0.481	0.385	c6 tuong "nha ra"， hofc mu5n kitm tEn thi phuichi ra trude. Cho
+0.308	0.460	0.385	nen thuc WE phi Hoa Lic va phi Hbo Quyin nhip cung tir nakhong
+0.308	0.438	0.385	phai lh cit thuc su. ma chi lh cat gik: rhung nfiu Lai chuyfin phi Hoa
+0.308	0.416	0.315	Ki nhap cung difn trach, thi moi tinh l Ioi thuc, cht thuc.
+0.349	0.374	0.344	（3） Cung tit ach Ih thf cia menh; cung tit bch lh kho cia cung
+0.310	0.350	0.379	quan Joc; cung tat aich iia tinh trang qudn li tien boc cia cung tai bach
+0.308	0.330	0.385	Cung huynh de lh me cis cung minh: cung, huynh de la the cia cung
+0.308	0.306	0.385	quan l6c, cung huynh de lh kino cia cung tai bach. Cung n6 bfe la
+0.308	0.286	0.385	tien thien tao hoa cia cung minh, lh cung vi "nhat khi ti"； cung no
+0.308	0.263	0.385	boc la tinh trang ting giam cia cung quan ic cung no boc la tinb
+0.308	0.242	0.172	hinh thu chi cia cung tii bach
+0.349	0.197	0.344	（4） Cung phu mau la cung vi dien trach cia cung phu the
+0.310	0.178	0.090	cung iit jchDas
+0.400	0.178	0.292	ung vi difn trach cia cung quan lc: cho nien, cung
+0.495	0.133	0.197	TRLNG CHAN TE NI DADSO-TC HOA PHA

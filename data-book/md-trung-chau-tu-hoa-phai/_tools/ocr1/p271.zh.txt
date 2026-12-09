@@ -1,0 +1,31 @@
+0.212	0.920	0.572	nhung cac sao bat ke la chnh dteu hay phu ta dieu, cat tinh hay sa
+0.216	0.900	0.572	tinh, cung deu la "tuong ， "tuong" thi chua dinh cat hung, cho nen d
+0.216	0.875	0.576	vi du tren, khong the chi vi gung phu thd.co Cy Mon, thi nhat dinh se
+0.212	0.853	0.580	chu ve vg chong thuong hay cai va nhau; neu co them Hoa Tinh hia
+0.212	0.832	0.286	vao. thi giong nnu ao cau vao ua
+0.271	0.810	0.517	Nhu ban doc da biet, cung, sao, va tu hoa cia nguyen cuc tien
+0.212	0.788	0.576	thien deu thufe vie thE, la "phue tuong"， khong c6 hau thien din
+0.212	0.765	0.576	dong thi se khong xay ra cat hung. Do do luc quan sat menh ban de
+0.212	0.743	0.580	Iuan dodn, khong nen dua ra dinh Juin mot cach khinh suat, ma can
+0.212	0.720	0.580	phai xem xet tinh hinh Iic khong gian va thoi gian trung ditp, trong
+0.216	0.700	0.476	d6 co dong thai phi cung hoa tuong moi co the dinh luan.
+0.271	0.677	0.520	Vay phuong phap vin dung Cach Giac Sat la nhu the nio？
+0.216	0.655	0.372	Thyc ra rit don gian, xin Juroc thuat nhu sau：
+0.743	0.615	0.033	THAN
+0.327	0.505	0.033	MAD
+0.747	0.505	0.030	TUA
+0.327	0.448	0.030	CAN|
+0.465	0.448	0.037	sUU
+0.755	0.448	0.022	HO
+0.506	0.425	0.126	OLIAN LOC LIU NIEN！
+0.279	0.347	0.506	/ham cac cung Tl, wgo, Mao, Dau ph Foa Ki nhap cac cung
+0.216	0.328	0.572	Dian, Than, Ti Hoi thi goi la "Cich Gisc Sat"， ham nghia cia sht nay
+0.212	0.303	0.580	khong phai la hung sat hay co "quan phi"， ma chu ve dot ngot, dot
+0.212	0.285	0.580	nhien. "Cach gidc" la cach mot cung, no chi vt hien tuong phat dot
+0.212	0.262	0.580	ngot, khong don thuan chi la "djch ma". Neu cung quan Joc cia luru
+0.212	0.238	0.576	nien & Ti, Ngo. Mio, Diu, mi phi Hba Kinhap cac cung Dan, Thin，
+0.216	0.215	0.576	Ti, Hpi, thi chi ve su nghiep dot nhien bith dong. Neu cung tai bach
+0.212	0.193	0.580	o Ti, Ngo. Mio, Diu, ma phi H6a Ki nhip cac cung Dan, Than, Ti.
+0.212	0.172	0.580	Hoi thi cau tao thinh " Cich Gisc Sat "， la g tuong: titn bac dot nhien
+0.212	0.150	0.301	din, co hoanh tai. （Xem hinh 12, 13）
+0.494	0.102	0.294	TAING CIAU TIIVI DAUISO- TU HOA PHAT

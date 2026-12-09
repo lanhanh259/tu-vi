@@ -1,0 +1,45 @@
+0.216	0.920	0.572	và "tha cung" của cung phu thể (vi dụ như, cung phúc đức là cung vị
+0.216	0.898	0.576	quan lộc của cung phu thê, là "ngã cung" của cung phu thê), xem tố
+0.216	0.877	0.572	họp sao tọa thủ trong cung, và hiện tượng phi hóa, thì biết tốt xấu. Vi
+0.216	0.853	0.572	dụ như: cung phúc đức phi hóa nhập cung quan lộc, là ý tượng: sự
+0.212	0.832	0.435	nghiệp và vận đô của người phối ngấu đều không tệ.
+0.275	0.787	0.361	5.2.3. Ví dụ minh họa hiện tượng phi hóa
+0.275	0.745	0.513	Hai hình dưới đây có liên quan đến trường hợp tứ hóa [can
+0.212	0.722	0.576	cung) "Lộc Kị hợp dụng". Theo thuyết thông thường: Lộc nhập "ngã
+0.216	0.700	0.576	cung", Kị nhập "ngã cung" là tượng cát lợi. Ví dụ trong hai hình 10|
+0.216	0.677	0.320	và 11 phù hợp với trường hợp kế trên.
+0.219	0.635	0.086	ÊN TRACH
+0.338	0.635	0.093	TI QUAN LỌC
+0.465	0.635	0.093	NOO NỐ ĐỘC
+0.613	0.635	0.097	MÙI THIÊN DI
+0.743	0.635	0.041	THÂN
+0.215	0.578	0.075	PHOC ĐIC
+0.320	0.578	0.037	THIN
+0.651	0.578	0.059	TẬT ÁCH
+0.755	0.578	0.030	DAU
+0.216	0.522	0.063	PHỤ MÁU
+0.320	0.522	0.033	MÃO
+0.647	0.522	0.067	TÀI RẠCH
+0.747	0.522	0.037	TUAT
+0.219	0.465	0.041	MỆNH
+0.323	0.470	0.104	DIN (DUSNI DÜ
+0.468	0.465	0.097	SƯU PHU THẺ
+0.625	0.465	0.067	TI TỪNG
+0.480	0.408	0.048	H. 10
+0.216	0.367	0.086	DIẾN TRẠCH
+0.335	0.367	0.097	T1 QUAN LỌC
+0.468	0.368	0.089	NOO NÔ ĐỌC
+0.613	0.367	0.093	MỚI THIÊN DI
+0.320	0.312	0.037	THIN
+0.651	0.310	0.056	TAT ÁCH
+0.755	0.310	0.026	DAL
+0.216	0.255	0.063	PHỤ MÁU
+0.320	0.255	0.037	MÃO
+0.747	0.253	0.033	TUAT
+0.219	0.198	0.045	MENH
+0.323	0.198	0.108	DÂN HUYNH DE
+0.468	0.198	0.097	SƯU PHU THẺ
+0.625	0.198	0.067	TỈ (TỪNG
+0.480	0.142	0.048	H. 11
+0.212	0.098	0.037	268
+0.494	0.102	0.294	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪT HÓA PHÁI

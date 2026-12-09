@@ -1,0 +1,37 @@
+0.209	0.938	0.105	Phiên âm:
+0.209	0.914	0.304	Văn tinh giáp mệnh sát vô xâm,
+0.207	0.892	0.287	Đắc thừ đa vị cần phản nhân,
+0.207	0.870	0.324	Tá đắc phong vân tương triển xứ,
+0.207	0.847	0.353	Thiếu niên long dược xuất thiên tân.
+0.207	0.825	0.121	Dịch nghĩa:
+0.205	0.802	0.355	Sao văn giáp mệnh sát nào phạm,
+0.205	0.779	0.382	Được nó người siêng năng hiểu biết,
+0.205	0.757	0.417	Rộng bước phong vân vận thêng thang,
+0.203	0.734	0.337	Tuổi trẻ hóa rồng vượt bến trời.
+0.203	0.688	0.651	Như đã biết, xã hội cổ đại trọng văn sĩ, mà thi cử lại là con
+0.131	0.666	0.727	đường duy nhất để văn nhân phát triển, cho nên Đầu Số của hai đời
+0.131	0.642	0.419	Minh Thanh đều đặc biệt chú ý sao văn.
+0.201	0.619	0.655	Trong thư tịch Đâu Số của đời Nguyên đã xuất hiện cách cục
+0.127	0.597	0.727	"Lộc Văn củng mệnh". Tức là Lộc Tồn thủ mệnh, tam hợp với Văn
+0.129	0.574	0.727	Xương và Văn Khúc, người xưa cho rằng cách cục này có thể nhờ thi
+0.129	0.552	0.725	cử mà được lộc ăn, là thuộc loại suy diễn mơ hồ, phát triển đến "Văn
+0.129	0.529	0.727	tinh ám củng", đương nhiên là theo kết luận của giới giang hồ thuật
+0.129	0.505	0.727	sĩ, vẫn có thể nhìn ra bối cảnh công danh lợi lộc của văn hóa xã hội
+0.129	0.483	0.132	thời bấy giờ.
+0.201	0.460	0.653	Ý nghĩa thật sự của Văn Xương và Văn Khúc chỉ là phong lưu
+0.129	0.438	0.725	nho nhã, là người có khí chất đẹp, có sức thu hút, đối với nữ mệnh
+0.129	0.415	0.727	thì có thể giải thích là sức hấp dần, quyến rũ; chúng cũng chủ về
+0.129	0.392	0.725	thông minh. Các giang hồ thuật sĩ mang tính chất này suy diễn mơ
+0.127	0.369	0.727	hồ, giải thích là "được nó là người siêng năng hiểu biết", cho rằng dễ
+0.127	0.346	0.727	thi đậu cao, đúng là thêm thắt khiên cưỡng. Dĩ nhiên người thông
+0.129	0.324	0.725	minh tuấn tú mà thi cử thì cũng dễ thi đậu, cho nên cách cục này có
+0.129	0.301	0.725	thể là nguy cách nhưng trong đó cũng có lí của nó, không đến nỗi
+0.129	0.277	0.725	như "Thiên Ất cùng mệnh", "Tả Hữu thủ viên" là hoàn toàn suy
+0.129	0.256	0.125	diễn mơ hồ.
+0.201	0.232	0.653	Văn Xương và Văn Khúc lấy trường hợp đồng cung là có sức
+0.129	0.209	0.723	mạnh lớn nhất; trường hợp đối nhau là kế đó; trường hợp hội hợp là
+0.129	0.188	0.725	kể đó nữa; giáp cung thì sức mạnh khá yếu. Ở đây lấy "giáp cung"
+0.129	0.164	0.725	gọi là " ám cùng ", e rằng hơi miễn cưỡng, cho nên khi thấy cách cục
+0.129	0.142	0.618	này cần phải vận dụng một cách thận trọng để đoán mệnh.
+0.129	0.094	0.037	420
+0.466	0.099	0.389	TRUNG CHÂU TỪ VI ĐÂU SỐ - TAM HỢP PHÁI

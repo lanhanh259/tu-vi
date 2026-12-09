@@ -1,0 +1,21 @@
+0.271	0.918	0.517	Ngudi phai ngau co khi chat, co phong 46, cong vifc thuan
+0.212	0.893	0.576	Igi co danh vong, cing co trg luc cho cong vifc hay su nghifp cia
+0.212	0.873	0.093	menh tao.
+0.279	0.828	0.401	Cung phic dirc phi H6a Khoa nhip cung tir nir：
+0.275	0.808	0.506	Ra ben ngoai kiem tien it gap song gio, sinh hoat gia dinh or
+0.216	0.785	0.509	dinh, nhi d trang nha thoai mai, cubc siing hon nhin 6n dinh.
+0.275	0.741	0.432	Cung phic dirc phi Hoa Khoa nhip cung tai bach：
+0.271	0.718	0.517	Duoe t6 nghitp tro lurc, tai chinh on dinh, ding tien co ke
+0.212	0.690	0.487	hooch 6,Mhding ling phs, oong cuse dol t BAp wongsgio.
+0.271	0.652	0.424	Cung phic aic phi Hoa Khoa nkap cung tat Ach：
+0.283	0.497	0.416	Cung phic dic phi H6a Khou nhap cung thien dis
+0.279	0.477	0.502	Co phic Sim t6 tien, ro beni ngoai gip nhitu quy nhan, binh ar
+0.219	0.455	0.223	thugn loi, tinh thln vul ve.
+0.271	0.432	0.253	Cude sing hon nhin yin Gn.
+0.275	0.388	0.420	Cung phic dic phi Hoa Khoa nhip cung no boe
+0.275	0.365	0.476	Thich tro giip bun be, scing hoo opp vei ban be,dong su.
+0.223	0.278	0.558	KE hoach, khong gip gap xong toi. mi di timg burbs, di duoc quy
+0.223	0.258	0.375	nhan giip do, de bat, cing di co thanh danh.
+0.227	0.168	0.234	ho tien, nhung khong nhieu.
+0.264	0.145	0.528	Gia giso t6t. c6 the gitr thanh qua: ve tai dhinh, co the can doi
+0.491	0.102	0.297	TRIING CHALTUVI BAE SO -TEHOA PHAI

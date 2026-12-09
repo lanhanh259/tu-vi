@@ -1,0 +1,47 @@
+0.216	0.918	0.572	23:00~00:00 gio phai xem la thoi gian cia ngay hom sau. Xin xem
+0.216	0.895	0.442	bang dbi chieu gio Duong Iich va gid Am lich duGi：
+0.312	0.852	0.108	Gid Am lich
+0.509	0.850	0.138	Gio Durong lic
+0.312	0.828	0.026	Ti
+0.509	0.828	0.097	23:00-01:00
+0.312	0.803	0.041	Siru
+0.509	0.805	0.097	01:00-03:00
+0.312	0.782	0.045	Din
+0.502	0.782	0.104	03:00-05:00
+0.312	0.758	0.045	Mio
+0.509	0.758	0.097	05:00-07:00
+0.312	0.735	0.051	Thin.
+0.509	0.735	0.097	07:00-09:00
+0.312	0.710	0.026	Ti
+0.509	0.712	0.097	09:00-11:00
+0.312	0.687	0.048	Ngo
+0.509	0.687	0.097	11:00-13:00
+0.312	0.665	0.045	Mui
+0.509	0.665	0.097	13:00-15:00
+0.312	0.642	0.052	Than
+0.506	0.642	0.100	15:00~17:00
+0.312	0.618	0.045	Dlu
+0.506	0.618	0.100	17:00~19:00
+0.316	0.595	0.045	Tuat
+0.506	0.597	0.100	19:00-21:00
+0.312	0.572	0.041	Hoi
+0.505	0.573	0.101	21:00-23:00
+0.275	0.527	0.063	Luuy：
+0.275	0.503	0.513	• Tir ngiy 1/5/1911 din ngiy 31/12/1942, glo d Viet Nam duoc
+0.216	0.480	0.424	tinh theo mai gio 7, tic nhur cach tinh gio hien nay.
+0.275	0.458	0.513	• Ti nghy 1/1/1943 din ngdy 13/3/1945, gib & Viet Nam duoe
+0.216	0.437	0.572	tinh theo mai gio 8, do viy ding ho duge vin nhanh Jen 60 phdit. Vi
+0.216	0.415	0.572	vay khi tinh gib cho nguoi sinh vho giai doan nay phai lai lai 1 gio
+0.216	0.393	0.100	duong lich.
+0.275	0.370	0.513	• Tir ngiy 14/3/1945 din ngiy 1/9/1945, gib o Viet Nam dugc
+0.216	0.347	0.572	tinh theo mui gio 9, do vay ding ho dugc van nhanh Ien them 60
+0.216	0.325	0.572	phit. Vi vay khi tinh gib cho nguoi sinh vho giai doen nay phai Idl
+0.212	0.305	0.171	Iai 2 gio duong lich.
+0.275	0.282	0.513	- Ti ngiy 2/9/1945 cho dein nay. d mitn BSc Vift Nam, gid
+0.216	0.258	0.572	durgc tinh lai theo mdi gio 7. Rieng o miten Nam Viet Nam, vifc tinh
+0.215	0.237	0.112	gio hoi khac.
+0.275	0.215	0.513	- Tir ngiy 1/4/1947 din ngay 30/6/1955, o mien Nam Vift
+0.216	0.192	0.572	Nam, gio dugc tinh theo mui gio &， do vay dong hio dugc vin nhanh
+0.216	0.170	0.569	Ien 60 phiit. Vi vay khi tinh gib cho ngudi sinh vao giai doan nay
+0.216	0.147	0.238	Phar lui lai 1 gio duong lich.
+0.216	0.100	0.156	KHAM THIEN BI NGHI

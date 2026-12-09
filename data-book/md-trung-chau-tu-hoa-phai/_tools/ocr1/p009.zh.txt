@@ -1,0 +1,19 @@
+0.219	0.920	0.390	1.1. CAC BUOC TiM HIEU TU HOA PHAI
+0.279	0.873	0.502	Ti Hoa phai, ten goi du la Bac phai Tu Hoa Phi Tinh Tir V
+0.223	0.852	0.558	Dau st, la bao gom cac chi luru Diu S6 thuoc he thoing Tir Hoa phap
+0.271	0.830	0.517	Khi nghien ctru Ti Hoa phai （Bic phsi Tir Vi Diiu s6）， ban
+0.219	0.807	0.383	doc chn chi y may difm quan trong duoi day：
+0.275	0.765	0.394	1.1.1. Bit diu hoe Tir H6a phai nher the nao？
+0.290	0.725	0.483	rube tin, cang theo phuong phap thong thuing la tim hie
+0.230	0.705	0.539	himg ditu co st cia thuat s6' （tirc la thien can, dia chi, am duon
+0.219	0.613	0.569	niy hitu het deu turong tir nhur Tam Hop phai, tip diin moi tim hiltu
+0.219	0.592	0.230	Iiluan Phi cung hba tuong.
+0.275	0.548	0.472	1.1.2. Lac bal b6 mfnh bin can chi g chi nhimg gi？
+0.279	0.508	0.491	Noi chung chch bal b6 menh ban caing gidng nhu Tam Ho
+0.234	0.488	0.331	hai, ngoei trir mot sdi di biet nhur dudi day
+0.219	0.378	0.104	nhancung".
+0.275	0.358	0.465	- Ghi cha hien tuong phihoa, tu hoa, vi chuyin phi hda.
+0.275	0.335	0.506	•Dai vin Ia khdi vin tir cung menh; khong ding tifu han, chil
+0.219	0.315	0.130	ding huru nien.
+0.268	0.292	0.517	• MOt s6 chi luu thuoc he T Hoa phai khong ding thuyet
+0.216	0.272	0.156	mitu vuong him.

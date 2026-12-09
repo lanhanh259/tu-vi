@@ -1,0 +1,36 @@
+0.121	0.932	0.725	Turoig b cung sue nghiep vo lur, cing co the lien Juy den Thitn Fhw，
+0.121	0.909	0.721	cung menh, khien menh tao cam chay phifn phir va ban rin tie
+0.119	0.887	0.723	chi ve su nghifp se gsp tinh huding khong nhu s. bai nti ko e
+0.121	0.865	0.725	Nhat la ldic Thien Phi dfc tpa, ma kh6ng co sao nao trong sr Thee
+0.121	0.839	0.727	Khoi, Thien Viet, Van Xuong Van Khic, Ta Phu, Hinu Bir din
+0.121	0.818	0.726	cung: di su nghifp c tien trien, menh tao vSn se buSn raiu. e da
+0.121	0.793	0.699	lic co Dia Khong, Dia Kiep d6ng d6. cam gisc co doc cang manh
+0.199	0.769	0.653	Cho nen nguti thi manh & ban cung khong ua Thien Tun
+0.121	0.745	0.731	cua su nghip co sat rinh ding d6. lam giam bot stre manh cia Thier
+0.121	0.723	0.736	Tuimg dan deh han che dia vi cia ban than menh tao. Vi vay du
+0.123	0.698	0.733	*Tir Vi, That Sat cia d6i cung va Thien Phu cua cung menh c se
+0.121	0.676	0.740	phu ta cat d6ng d6 hoac hoi chieu, ma gep phai tinh hinh Thie
+0.123	0.653	0.739	Tuong lac ham gip sat hinh khdc che thi cing kh6 trb thanh nhan vi
+0.121	0.629	0.549	lanh dao, trong cufc dori khing nen d vi tri toi cao.
+0.201	0.607	0.663	Thien Phi Hba Khoa, khieh menh tpo co tieng trong sach, neu
+0.123	0.582	0.520	gap them vian tinh thi chi ve nghe cao tai nhifu.
+0.201	0.560	0.665	Nir menh nen thi menh d cung Hoi, nam mfnh thui nen thu
+0.123	0.537	0.745	menh & cung Ti: bdi vi cung Hoi kha cin than va bao thd, gidl quan b
+0.121	0.514	0.743	tai chinh ma khong so trurong van dung tien tai: con cung Ti thi kha
+0.123	0.491	0.565	co lurc phat trien, va so trrbng va van dung tiEn bac.
+0.199	0.448	0.493	• Thien Phi dfc tpa d dai han hoac Iru nien
+0.201	0.421	0.667	Pham Thien Phi dfc tpa, bat ke d cung vi nac, neu i cung
+0.123	0.398	0.745	menh cia dai han hoac cung menh cia luru nien, thi trong han deu
+0.121	0.375	0.745	chi ve su nghiep dang phat trifn tir tir trong sur Sn dirh r6i bong 84p
+0.121	0.352	0.749	c hbi phat dat. Ngudi kinh doanh bu6n ban se md rong nghifp w
+0.123	0.328	0.743	Iro thanh nhan vat noi bat trong ngha nghifp: con neu la rhan vin
+0.121	0.305	0.744	lam thue thi co the dupc thang chirc, durgt thurgng cap giao cho cho
+0.121	0.282	0.660	vu quan trong: hoac c chuyen mimg, ket hon, sinh con trai.
+0.201	0.259	0.665	Neu gap sat tinh, thi dE mat co hoi, nhieu khong turong, nthiteu
+0.121	0.237	0.746	kE hoach, nhumg lan lira, do dur, thieu quyet doan, de moi vifs dan
+0.121	0.211	0.746	dlin lec hau; hon nira, phain nhieu kh6ng c vifc gi dang ma cr pha
+0.121	0.192	0.373	bon ba ban ron, tam tinh sau kha.
+0.201	0.164	0.664	Neu lai gap Hoa Kiva Dai Hao, thi de gap rinh huang boi ri
+0.118	0.142	0.747	khd xi, hoac mac benh, nhu dau da day, vi han, vi nhiet neu khdied
+0.118	0.122	0.749	thi dE bi dieu teng thi phi. Neu cac sao sat, ki, hirh, ho deu Bip “
+0.121	0.079	0.239	KHAM THIGN GIAM M CAP

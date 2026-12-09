@@ -1,0 +1,32 @@
+0.308	0.919	0.326	tỉnh hình hợp tác qua lại trong sự nghiệp, trong công việc.
+0.346	0.875	0.349	- Cung vị từ nữ của cung quan lộc lập thái cực là cung phụ
+0.349	0.832	0.346	Có thể xem về co cấu chi nhánh, tình trạng công ti con, tách
+0.308	0.810	0.387	công ti, tinh hình mỏ rộng sự nghiệp tốt hay xấu, cũng có thể quan
+0.308	0.790	0.387	sát tinh trạng khách hàng. Cung vị tử nữ cũng là cung vị hợp tác, nên
+0.308	0.768	0.387	trong trường hợp này, phảm tinh hình sự nghiệp phát triển thế nào
+0.308	0.744	0.126	đều có thể xem ở đây.
+0.346	0.700	0.349	- Cung vị tài bạch của cung quan lộc lập thái cực là cung
+0.308	0.678	0.038	mệnh:
+0.346	0.657	0.349	Có thế xem lương bống, tinh trạng tải vụ, vốn liững, hay tinh
+0.308	0.633	0.387	tình thu lợi trong công việc làm ăn; cùng có thể xem sở đặc trong
+0.308	0.611	0.344	công việc hay trong sự nghiệp, năng lực thu lợi của mệnh tạo.
+0.349	0.567	0.346	- Cung vị tật ách của cung quan lộc lập thái cực là cung
+0.307	0.545	0.059	huynh đè:
+0.346	0.524	0.349	Xem tinh hình tốt xấu của sự nghiệp hoặc công việc; xem tố
+0.308	0.502	0.387	chức nội bộ của sự nghiệp, thực chất là mạnh hay yếu và nhược điểm
+0.308	0.480	0.387	của sự nghiệp nằm ở đâu. Lúc cung quan lộc là cung vị "1", thì cung
+0.308	0.458	0.387	huynh đệ là cung vị "6" của cung quan lộc; "6" bị xung thì nghiêng
+0.308	0.438	0.387	ngà! Tức lúc cung huynh đệ bị xung khắc, thì nguy cơ nằm ở cung
+0.308	0.414	0.054	quan lộc.
+0.344	0.372	0.351	- Cung vị thiên di của cung quan lộc lập thái cực là cung phu
+0.308	0.352	0.026	thẻ:
+0.349	0.330	0.344	Xem tiêm lực và hướng đi của sự nghiệp; xem về cục diện ở
+0.310	0.311	0.382	bên ngoài của sự nghiệp như thế nào, ví đụ tinh hình hoạt động mở
+0.308	0.286	0.128	rộng thị trường rà sao.
+0.346	0.242	0.346	- Cung vị nô bộc của cung quan lộc lập thái cực là cung từ nữ:
+0.349	0.221	0.344	Xem người hợp tác trong công việc hoặc sự nghiệp tốt hay
+0.308	0.200	0.387	xấu, có trọ lực hay không, tức là xem tinh trạng nhân viên. Luận vẽ
+0.308	0.178	0.385	người, cung tử nữ là người họp tác với mệnh tạo trong sự nghiệp.
+0.308	0.158	0.387	cho nên có thế xem về tình hình cõ đông. Luận về sự tình, lúc cung
+0.308	0.116	0.074	THIÊN CƠ LEAN
+0.672	0.109	0.015	63

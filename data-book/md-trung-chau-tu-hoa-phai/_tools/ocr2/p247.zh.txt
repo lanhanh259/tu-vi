@@ -1,0 +1,34 @@
+0.308	0.919	0.210	2.7. CUNG THIEN DI BIET LUAN
+0.349	0.874	0.246	2.7.1. Him aghis co bin cia cung thitn di
+0.349	0.832	0.346	Cung thitn di cing gidng nhu cung minh o bin ngoai, menh
+0.308	0.808	0.387	la tinh, ca tinh cua menh tao se gay in tupng noi nguoi khac; cho nin
+0.308	0.788	0.387	anh hubng cia minh tao d5i v6i bin ngobi se mo ring nang Iunc vil
+0.308	0.764	0.113	hieu qua thanh tvu.
+0.349	0.746	0.346	Cung thien di chi vE nhimg "bitn thien' o ben ngoli cung
+0.308	0.722	0.387	menh： "bitin' Ia bitin dong him s5 in, bith s5 cia doi ngvit； "thien'
+0.308	0.700	0.387	ia dol chuytn, dich mi, du lih di dln. Co the tir t6 hop tinh ditu o
+0.308	0.680	0.385	cung thitn di ma nhin ra tinh hinh di xa, du lich, vin doi nha, duytr
+0.308	0.658	0.292	voi ngubi o ben ngoli vh cinh ngo gip phii the nbo
+0.349	0.636	0.346	Cung thitn di con goi lh cung co hi, bao g6m co hoi cia doi
+0.308	0.613	0.387	nguot nhu co hoi xult ngogl cht hung, dupc mit the nao, duyin voi
+0.308	0.593	0.387	ngubi o bin ngoai the nio, co gip quy nhin khdng, hju thien tao hoa
+0.308	0.571	0.036	ra Sao
+0.346	0.549	0.349	Cung thien di cing lh cung vin ve gih, bifu trung cho tinh
+0.308	0.529	0.387	huding vin vE gih cia mfnh tao, hoa phic Nic nby the nio, am dirc co
+0.305	0.505	0.333	tot khong, co hoi tot co hay bi tifu nhin ghy tro ngai khdng.
+0.346	0.485	0.349	Cung thien di Ih dai bifu cho hoin cinh o ben ngodi cia doi
+0.305	0.461	0.390	nguot, bao gom noi duin va nhimg gip go o ben ngodl （nhu tieu
+0.305	0.441	0.203	nhin holc quy nhin） cia minh tao.
+0.308	0.397	0.387	phin hon nhin siu hay can, d5i dii v6i nhau toe hay xsiu, tinh trang
+0.305	0.375	0.110	tuong gino the nio，
+0.346	0.354	0.349	Neu cung thien di B cung vi "1"， thi cung phu miu lh cung wi
+0.308	0.332	0.387	deim nghich dehn "6"， viy cung thitn di va cung phu mau theo Ha D6|
+0.305	0.310	0.377	noi lh "nhat luc cong ting". gita hai cung co khi truing tuong imng.
+0.346	0.288	0.349	Neu cung thien di lh cung vi "1"， thi cung huynh de la cung
+0.308	0.266	0.385	vi dem nghich den "8, viy cung huynih de la cung vi "tuyet tinh
+0.308	0.246	0.100	aia cung thien di
+0.346	0.224	0.349	Cung thien di, cung dien trach, cung minh, cung tir ni, la tu
+0.308	0.202	0.285	chinh aia cung thien di: ta chinh Ih "the , lh "tinh"，
+0.346	0.180	0.349	Cung thien di, cung phic dic, cung phu the la tam phuong
+0.305	0.133	0.077	THIENCOLA
+0.667	0.126	0.023	247

@@ -1,0 +1,28 @@
+0.308	0.919	0.213	1.10. YNGHIA CUA CUNG THAN
+0.349	0.872	0.346	Ngoai 12 cung chic ke trin, trong Ti Vi Dau S6 con co them
+0.308	0.852	0.387	mot cung chic khac, d6 lh cung thin. Diu S5 bai b5 12 cung vi, theo
+0.308	0.830	0.387	nguyen tac dem thuan den thang stnh rol dem nghich den gio.sinh
+0.308	0.806	0.387	de dinh cung minh, va dem thuin din thing sinh roi dem thuin din
+0.308	0.786	0.387	gio sinh de dinh cung thin, nhu vay cung thin at phai ding cung voi
+0.308	0.766	0.387	mot trong sfu cung co s6 ke lh cung minh cung phic dic, cung quan
+0.308	0.744	0.387	Ioc, cung thien di, cung tai bech, cung phu the. Thong thuong c6 y
+0.305	0.721	0.090	nghia nhu sau：
+0.349	0.680	0.138	1.10.1. Vitri cung thin
+0.349	0.635	0.233	（1） Cung thin ding cung voi cung minh
+0.346	0.614	0.310	Rit chi quan, kho bi nhin t5 bin ngoui ghy dnh hurbng.
+0.349	0.571	0.246	（2） Cung thin ding cung voi cung phu the：
+0.349	0.549	0.346	Xem trong trach nhitm gis dinh, con xem.trong nifm vui
+0.308	0.529	0.354	trong sinh hoat gia dinh, de bi nguii phoi ngiu gly anh huong.
+0.349	0.485	0.246	（3） Cung thin dong cung voi cung tai bach：
+0.349	0.463	0.346	Xem trong gih trj ding tifn, dh bi nhin 05 kinh te thc dong
+0.308	0.441	0.162	diin hudng di cia menh vin.
+0.346	0.397	0.249	（4） Cung thin dong cung voi cung thien di：
+0.349	0.377	0.344	De bi hoin canh thay doi giy anh huing, nha 6 vh noi lhm
+0.308	0.354	0.100	viec hay thay doi.
+0.351	0.313	0.249	（5） Cung thin dong cung voi cung quan I6c
+0.349	0.290	0.346	Co nhiet tinih trong su nghotp. co knuynh huong xemn trong
+0.308	0.269	0.364	danh vi via su nghitp, cing xem trong sur cim thu trong cong viec
+0.349	0.226	0.256	（6） Cung thin ding cung vbi cung phic dic
+0.349	0.205	0.346	Rht biet cam thu va huing thy cufc sing, ning quan nifm
+0.308	0.182	0.192	nhan qui va phic dirc aia to tien
+0.495	0.138	0.200	TRING CHU TO NI DAL SO -TO HOA PHAI

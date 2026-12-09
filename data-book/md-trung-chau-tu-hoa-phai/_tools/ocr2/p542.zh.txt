@@ -1,0 +1,36 @@
+0.349	0.919	0.344	Tham Lang gioing Litm Trinh, sau khi "cuing hba" se chi ve
+0.308	0.899	0.385	"ham tranh gianh”， yeu hin kh6 phin bift, c6 long bio thi, do do
+0.308	0.875	0.226	hoa hay phuc xay ra chui trong mot niim.
+0.349	0.855	0.341	Tham Lang nihap cung minh, lh y tuong: thich nghien cir，
+0.308	0.833	0.385	huyin hoc, tritt l, phan ung nhanh, thoog minh nhanh tri hon xal
+0.349	0.790	0.346	Tham Lang nhip cung mfrh, l y tupng: dho hoa （thupe vi
+0.308	0.768	0.387	nhuc duc）， cain phai xem thiem cung phic dir ds dodn, nhug netu
+0.308	0.746	0.387	cung minh hofe cung thin co Dia Khbng hole Dia Kitfp bay vio, moi
+0.308	0.724	0.108	quay vEchinhdoo，
+0.349	0.702	0.346	Tham Lang c liin quan dlin "ufo tf'， ding dih That Sft.
+0.310	0.680	0.385	（ha Quin, Tham Lang. VG Khdc lh chinh thi tinh （sao chi vE tien
+0.308	0.660	0.385	thu nhip chinh thirc）， o vi tri thir nhit, kE din lh Tham Lang o wi tri
+0.308	0.638	0.387	thir hai. Nhurng "tiEn thl" cia Tham Lang lai c6 g vi "trong si thinh
+0.308	0.616	0.387	cong co sy phh hao, ngubt xura ndt： "tho tind （sao tho） nhip cung
+0.308	0.596	0.387	menh, khong phat Nic cin tre'. Do d6 Vi Khic, Tham Lang kho phat/
+0.308	0.574	0.387	lic con trt, phat som se that bai, truabe 35 tuoi giu sang chi thodng
+0.308	0.551	0.118	hien trong chop mdt.
+0.351	0.530	0.341	Tham Lang nhap cung menh o cc cung Thin, Tuat, Suu，
+0.308	0.508	0.385	Mil lh "cit dia'， c6 cing ning gili nguy, o hal cung inin Juat, neu
+0.308	0.487	0.385	Tham Lang khdng Hoa Ki mh co Hba Tinh ding cung. goi lh chch
+0.310	0.465	0.382	'Hoa Tham"： con neu Tham Lang khing Hoa Kj mi co Linh Tinh
+0.308	0.444	0.387	dong cung, goi lh cach "Linh Tham , deu lh cich dic bift, chi vE
+0.308	0.423	0.346	hosnihn phit, nhumng sau khi phit phii c5 gii nhing gi dang co.
+0.349	0.401	0.344	Tham Lang nhjp cung minh thich o6 Lfs T6n hojc sao H6a
+0.308	0.379	0.385	Lo dong cung, c6 the phia tng gitr chinih dpo, co hbi pham sai l6m
+0.349	0.335	0.344	Tham Lang la “thi tirh （sao tiEn tii, nihip cbe cung Thin，
+0.308	0.313	0.385	Tuat, Sinu, Mii, goi lh tifn nhip vio kiho'， khing bi Thien La Dia
+0.308	0.291	0.385	Vong han che. Xin Iunu y! Pai doi Nic Hf6a Ki xung phs "kho" roil
+0.308	0.269	0.056	moi phat
+0.349	0.249	0.346	Ni menh Tham Lang khiong nemn tha cung mfnh, vi Tham
+0.308	0.227	0.387	Lang la sao dio hoa, kitm sao rhiuc duc, lei con la "tai tinh" （s06 tien
+0.308	0.204	0.387	tin,khb o yin trong nha, la y tung: hitu ding hurbng ngowi, khong
+0.310	0.184	0.303	chju durge canih ving ve, nin tu tim duing tinh nhieu.
+0.349	0.160	0.344	Tham Lang nihip cung minh o hai cung Sinu hoac Mil, lai
+0.308	0.113	0.023	S42
+0.497	0.120	0.197	TRLNG CHiU TU VI DAU SO -TO HOA PHAI

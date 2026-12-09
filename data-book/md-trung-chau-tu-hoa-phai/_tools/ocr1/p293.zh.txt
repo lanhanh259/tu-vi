@@ -1,0 +1,38 @@
+0.216	0.918	0.576	cung dien trach, cung phic dic cia thien ban, thi se phat huy cong
+0.212	0.895	0.580	nang hoa giai tai ach loai nghiem trong. Tai ach nguy nan de cip o
+0.216	0.875	0.572	day la noi ve benh tat: tirc la se gip dugc baic si gioi, hay lurong y.
+0.216	0.853	0.498	lurong durgc, bao gom ca viec chia tri ding phep va kip thoi.
+0.275	0.833	0.513	Luc tac dung cia H6a Khoa c6 the giai ciu va kdo dai sinh
+0.216	0.810	0.572	menh luc, do co the la sur cham lo, sin soc, y duoc, tri lieu, phic am，
+0.216	0.787	0.572	v.V... Tham chi no cang co the la nhimg loi vang ngoc lam cho ngubi
+0.216	0.765	0.576	ta tinh ng6. Cho nen, luic cung tat ach phi H6a Khoa nhap cung phic
+0.216	0.743	0.572	dirc, co the phat huy tinh dung hop "thien nhan tuong img" troi
+0.216	0.720	0.572	gitp roi tv gitp. hoic tu giup roi troi giup. Vi cung tat ach la noi
+0.216	0.700	0.576	chia nhimg tfem ning ma nhieu lGc menh tao se chm thay vurot
+0.216	0.677	0.576	ngoil stic tuing tugng, cho nen cung tit ach phi H6a Khoa c6 the
+0.216	0.653	0.572	khien cho tam trang （do cung phuc duc chu dao） dugc binh hoa tro
+0.216	0.632	0.572	Iai, vi suy nghi ra duoc cach giai quyet cac vin de kho khan （bao
+0.216	0.610	0.572	gom ch nguy co ve tai chinh）， hoic lam cho ban than mo rong tam
+0.216	0.588	0.572	hon theo huGng tich cvc （bao gom ch chch titfp can ton giso tin
+0.216	0.563	0.078	nguong）
+0.271	0.542	0.517	Tic dong cia Hoa Khoa phht xuit tir cung tat ach din cung
+0.216	0.522	0.572	phic die caing giong nhur dong ning luromg luu dong cla noi bo （wi
+0.216	0.498	0.572	tir "ngi cung" dtn "nga cung"）， ding nang luong nay diin dong tru
+0.216	0.475	0.572	o cung phic dire （la cung vi bifu hien cia cung phu the） nen cang se
+0.216	0.453	0.572	o thc dung gidp ning cao tinh duyen vo chong cia Hon Loc, hogc
+0.216	0.432	0.572	Iam chuydin bitn khiuynh huong teu cvc cia Hoa Ki, hosc lam gim
+0.216	0.410	0.572	bot song gi6 ba dio cia Hoa Quyen, co the hoa giai cac nguy col
+0.216	0.388	0.569	trong hon nhan khifh hai nguof thay hoa hop hanh phic hon.
+0.216	0.367	0.572	Nhumng co y nghia tich cue dic biet nhat la lic Hoa Khoa phi nhip
+0.216	0.343	0.572	cung phiic dirc ma thay trong cung co Hoa Ki ［nam sinhl, neu sao
+0.216	0.322	0.572	Hda Ki fnim sinh） vi sao H6a Khoa la cing mot sao, la g tuong: do
+0.216	0.300	0.572	trai qua su giso hoa mi thay doi, hoa giai dugc I0i suy nghi teu cuc.
+0.216	0.278	0.572	bat an va lo ling, nho d6 cai thifn tinh hinh va ning cao chit lugng
+0.219	0.255	0.093	cuoc song！
+0.275	0.233	0.513	Cid thiet day la hai sao khac nhau, vay day la, sao H6a Khoa
+0.219	0.212	0.565	bay ra phuong thirc ciru sao H6a Ki ［nim sinh）， dong thbi cing se
+0.219	0.190	0.565	xuat hifn hat l0i tu duy khic nhau. D6 la H6a Khoa "quang minh” se
+0.219	0.168	0.546	chieu saing Hioa Ki "u im"； cho nen dd cing la "phuong thu6e toe”，
+0.275	0.143	0.513	Cung phic dic la khu vuc tac nghitp, co chirc nang quy
+0.216	0.095	0.033	294
+0.491	0.102	0.297	TRLNG CHAUTIT VI DAU SO-TC HOA PHAI

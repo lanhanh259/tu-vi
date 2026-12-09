@@ -1,0 +1,35 @@
+0.308	0.919	0.228	người viết thư và đơn từ cho người khác.
+0.349	0.897	0.346	Lúc luận về hôn nhân, cung phụ mẫu là cung vị danh phận
+0.308	0.875	0.267	của hôn nhân, cũng là giấy chứng nhận kết hôn.
+0.349	0.852	0.346	Nếu cung phụ mẫu là cung vị "1" thì cung tải bạch là cung vị
+0.308	0.832	0.387	đếm nghịch đến "6", vậy cung phụ mẫu và cung tài bạch theo Hà Đồ
+0.308	0.808	0.374	nói là "nhất lục cộng tỏng" - giữa hai cung có khi trường tương ứng.
+0.349	0.788	0.344	Cung phụ mẫu là cung vị "1" thì cung thiên di là cung vị đếm)
+0.308	0.769	0.385	nghịch đến "8", vậy cung thiên di là cung vị "tuyệt tinh" của cung
+0.308	0.746	0.056	phụ mẫu.
+0.349	0.726	0.344	Cung phụ mẫu, cung phu thế, cung tật ách, cung quan lộc, là
+0.308	0.702	0.313	tứ chính của cung phụ mẫu; tứ chính là "thế", là "tinh".
+0.349	0.682	0.346	Cung phụ mẫu, cung tử nữ, cung nô bộc là tam phương của
+0.308	0.658	0.279	cung phụ mẫu; tam phương là "dụng". là "động".
+0.349	0.638	0.344	Cung vị "khi số" của cung phụ mầu là cung nô bộc, cung phụ
+0.308	0.618	0.251	mẫu cũng là cung vị "khí số" của cung tử nữ.
+0.349	0.596	0.346	Mười hai cung chía ra bản cung và đổi cung, cung phụ mẫu
+0.310	0.572	0.385	là bản cung, thì cung tật ách là đổi cung. "phụ tật hợp lại thành thái
+0.308	0.552	0.238	cực, tuyến "phụ, tật" là tuyến quang minh.
+0.349	0.510	0.228	2.12.2. Huyền nghĩa của cung phụ mẫu
+0.349	0.466	0.346	Từ cung quan lộc đến cung phụ mẫu là tác dụng tinh thân tử
+0.308	0.444	0.072	sâu đến cạn.
+0.349	0.424	0.344	Sức ảnh hưởng của cung phụ mẫu: nghe nhiêu thấy nhiều mà
+0.308	0.399	0.385	bị ảnh hưởng (học tập trong lúc nghỉ ngoi). Kết nỗi với cung tật ách
+0.308	0.380	0.315	thành liên tuyến là cầu tạo thành nhân tố gene di truyền.
+0.351	0.359	0.341	Cung phụ mẫu còn là cung dùng để luận đoán học lực, thi cử.
+0.308	0.337	0.385	công danh của mệnh tạo. Các đạo sĩ thời có đại cho răng khoa cứ.
+0.310	0.315	0.382	công danh, quan chức, hàm tước, chức vụ đều có nội hàm tinh thân
+0.308	0.291	0.387	cạn cọt: nhưng hàm tước, chức vụ vé vang của cung phụ mẫu lại có
+0.308	0.273	0.331	ảnh hưởng rất lớn và rất trực tiếp đối với tiên đồ của mệnh.
+0.349	0.249	0.346	Trường hợp cung phụ mầu thấy Hóa Lậc và Hóa Khoa (năm)
+0.308	0.229	0.385	sinh], là "Lộc phá Khoa", nhưng cha mẹ nhất định sẽ có tính chất của
+0.308	0.207	0.387	Hóa Lộc và Hóa Khoa, còn có hàm ý mệnh tạo kiếm tiên phụng
+0.310	0.184	0.382	dưỡng cha mẹ. Hóa Lộc ở cung phụ mẫu là phù họp với quỹ tích
+0.308	0.163	0.387	theo hướng bình thường của vật chất, còn Hóa Khoa là phù hợp với
+0.667	0.113	0.021	307

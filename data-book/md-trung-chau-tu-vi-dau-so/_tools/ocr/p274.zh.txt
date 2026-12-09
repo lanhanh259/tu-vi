@@ -1,0 +1,37 @@
+0.203	0.934	0.641	Vi vay, co the can cir vao tinh ban de tim ra mot so' chi dan. Vi
+0.127	0.911	0.717	du nhu, quan sat su hien thi cua cung tir nir de biet tinh cach aia con
+0.127	0.890	0.446	cai mgnh tao ma dua ra mot s6 loi khuyen.
+0.205	0.866	0.641	Day cing chinh la noi, tir tam phurong ti chinh cua cung tir
+0.129	0.844	0.717	nir ngoai trir xem co con nhieu hay it, con luan doan ve tinh cam cua
+0.129	0.822	0.717	menh tao doi voi con cai, va tinh cach chu yeu cua con cai. Nhumng
+0.129	0.800	0.717	lien quan vE nhing luan doan nay, ching ta phai ket hop xem cung
+0.129	0.778	0.717	tiur ni cua dai van hay luru nien de danh gia ve menh van cia con cai，
+0.129	0.757	0.719	xem co thanh tuu hay khong （xin tham khao them tiet "Tinh chat co
+0.131	0.736	0.356	ban cia cac sao" trong churong 3）.
+0.207	0.692	0.105	（1） Tir Vi
+0.205	0.667	0.645	Ti Vi d cung tir nir, chi ve con cai tinh cuong, chi cao khi
+0.133	0.645	0.405	ngao, nhung phain nhieu deu phat dat.
+0.211	0.623	0.641	Tir Vi hoi Hoa Loc, Hba Quyen, Hoa Khoa at co con xinh dep，
+0.133	0.600	0.534	nhumg nen cham co con, chi vE sang quy va co l6c.
+0.211	0.578	0.639	Tir Vi hoi Ta Phu, Hiru Bat, chi ve co nam con tro len, Neu
+0.133	0.555	0.719	dong thoi hoi chieu tir sat, thi co hinh khac, chi vE hur ao, khong chac
+0.133	0.531	0.520	chan, hoac chi vE con cai vi cao ngao ma pha tan.
+0.213	0.509	0.639	Ti Vi hoi Van Xuong, Vin Khiic, hoac Hoa Khoa, chi va con
+0.135	0.485	0.655	cai thong minh; hoi Ta Phu, Hinu Bat, chd vE con cai trung hau.
+0.214	0.464	0.454	Tir Vi hoi Thien Ma, chi ve xa cach con cai.
+0.214	0.443	0.641	Ti Vi hoi Loc Ton hoic Hoa Loc, chi ve con cai co the giau
+0.136	0.417	0.035	co.
+0.213	0.396	0.645	Ti Vi co Kinh Duong dong do, chi vE con cai co pha tuong
+0.137	0.373	0.637	hoac cha con bat hoa, hoac khong tha huring phic vE con cai.
+0.216	0.352	0.606	Ti Vi hoi Thien Khai, Thien Viet, chi vE con cai sang quy.
+0.215	0.328	0.647	Ti Vi d6c toa, mieu vuong, chi vE ba trai, hai gai; co them cat
+0.137	0.304	0.721	tinh nhu Ta Phu, Hiru Bat, Van Xuong, Van Khic thi chi va nam
+0.137	0.281	0.721	nguoi; c6 them Kinh Durong, Ea La, Hoa Tinh, Linh Tinh, Dia
+0.139	0.257	0.721	Khong, Dia Kiep, chu vE hai nguoi, nhi phong hoic ke that sinh con，
+0.137	0.235	0.724	hoac xin con nuoi. Nhat la gap Dia Khong, Dia Kiep cang chi vE co
+0.140	0.208	0.152	con dong thur.
+0.215	0.189	0.647	"Tir Vi, Thien Phur, chi ve co ba nguoi con; them Ta Phu
+0.139	0.166	0.724	Hiru Bat, Vin Xurong, Vin Khi, chi vE co nam ngudi, con sang quy；
+0.139	0.143	0.722	neu gap them Pha Quan, cac sao hinh, ki, chi ve sinh con thi nhieu
+0.140	0.094	0.240	KHAM THIEN GIAM BI CAP
+0.811	0.097	0.049	277

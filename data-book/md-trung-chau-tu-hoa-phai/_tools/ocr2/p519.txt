@@ -1,0 +1,33 @@
+0.308	0.919	0.387	chủ về khi chất, cung mệnh và cung tật ách có quan hệ biểu lí; vì vậy
+0.308	0.899	0.387	Thiên Diêu ở cung mệnh là tinh hiện, ở cung tật ách là tính ăn, là bị
+0.305	0.877	0.390	nỗi sâu muộn thiêu đốt. Người có Thiên Diêu tọa cung tật ách, có thể
+0.305	0.855	0.390	nói là người hay buốn rầu. Vì cung tật ách là thể giới nội tâm của một
+0.308	0.833	0.387	người, cũng là nơi sâu thăm nhất trong tâm hồn, người như vậy rất
+0.308	0.811	0.387	chú ý hình tượng tự tổn, nhưng lại ít có co hội và dùng khi để tỏ tinh.
+0.308	0.791	0.387	hoặc khó trao lẻ vật xin tiếp nhận tình yêu một cách tự nhiên; là mẫu
+0.305	0.771	0.321	người điến hình của "yêu trong lòng mà khó mỏ miệng".
+0.349	0.727	0.169	Cung thiên đi có Thiên Diêu:
+0.349	0.704	0.346	Là mệnh tạo gặp đảo hoa, có quan hệ giao tế rất tốt, duyên •
+0.308	0.684	0.387	bên ngoài rất tốt, thường được bạn khác giới trợ giúp. Cùng vì muốn
+0.308	0.660	0.387	người ta "nhin trông được", cho nên mệnh tạo rất chủ trọng hình
+0.305	0.638	0.390	thức bề ngoài và đỗ trang sức; thường thường trước khi hẹn đi ăn với
+0.305	0.618	0.351	"người ly". họ sẽ sửa soạn, trang điểm rất kì lưỡng rồi mới đị!
+0.349	0.576	0.164	Cung nô bộc có Thiên Diêu:
+0.349	0.554	0.346	Trong số bạn bè của mệnh tạo, ắt sẽ có người rất có duyên với
+0.305	0.532	0.390	người khác giới; còn đỗi tượng đảo hoa của mệnh tạo có khả năng là
+0.305	0.508	0.205	bạn bè mà mệnh tạo thường qua lại.
+0.349	0.466	0.174	Cung quan lộc có Thiên Diêu:
+0.349	0.444	0.346	Là trong tâm của mệnh tạo có nhã hứng của tao nhân mặc
+0.308	0.424	0.387	khách, đông thời cũng chủ về người phối ngẫu có duyên với người ở
+0.308	0.401	0.095	bên ngoài rất tốt.
+0.349	0.357	0.182	Cung điển trạch có Thiên Diêu:
+0.346	0.335	0.349	Trang hoàng, bải trí trong nhà rất đặc biệt: dù nhà không lớn
+0.308	0.313	0.387	hay cách trang hoàng. bải trí không tinh xáo, nhưng cũng sẽ bố tri
+0.308	0.293	0.151	khá tao nhã và có phẩm vị.
+0.349	0.249	0.177	Cung phúc đức có Thiên Diêu:
+0.346	0.227	0.349	Là kà vọng ở ý trung nhân một cách bức thiết, đổi với chuyện
+0.308	0.204	0.385	tình cảm sẽ để bị ý loạn tinh mê, tâm ý bát nhất, thích cảm giác yêu
+0.308	0.182	0.387	và được yêu, đối với tình yêu họ đây khát vọng lãng mạn. Tinh chất
+0.308	0.162	0.387	Thiên Diêu trong cung phúc đức có thể chia thành hai giai đoạn để
+0.308	0.116	0.074	THIEN COLLAN
+0.667	0.111	0.023	519

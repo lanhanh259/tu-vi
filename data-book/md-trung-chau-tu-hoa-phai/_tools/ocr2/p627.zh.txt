@@ -1,0 +1,35 @@
+0.349	0.918	0.187	Cung phu miu co cit tinh tu lpr
+0.346	0.897	0.346	Neu 6 cung phu mbu co Lie Ton dong cung voi sao H6a Lic.
+0.305	0.874	0.387	hoic Lic Ton ding cung woi sao H6a Quyin, niz minh se gi vao nha
+0.308	0.854	0.387	giau co nhieu hon so voi truong hop nir minh Tur Vi thu minh o
+0.305	0.832	0.390	cung Ti hoic Ngo. vi thuing thuing chi re c6 the duoc thina ke gia
+0.308	0.810	0.387	sin cia trudng boi. Phu nir c6 minh cach nay, thong thubng c6 xuat
+0.308	0.786	0.387	than cing khs tot, trinh do gibo duc khing thiip Lim. Nhumg quan he|
+0.305	0.766	0.390	hon nhan cia cha me co thE se khing dom thuin; nhu cfu va thai do
+0.308	0.744	0.387	ve tinh cam cia bin than ho co the bf hon nhin cia cha me anh
+0.305	0.722	0.113	hubng rst siu d8m.
+0.346	0.678	0.349	Cung phiu the co sao Hba Lis d5ng cung voi sao Hoa
+0.308	0.655	0.046	Quyen：
+0.346	0.633	0.349	NG menh tgo sau khi kat hon, tii ph va dia vi xa hoi c6 the
+0.308	0.611	0.387	duoe naing Ien nhifu, nguyin rhin duoe tai phi va dia vi la nho gia
+0.308	0.589	0.387	dinh ching quan tam lo cho. Tuy nhu viy, nhang khing co nghia la
+0.305	0.567	0.390	hon nhin cia ho nhat dinh se trdm nim hanbh phic, rit co khd ning
+0.308	0.545	0.231	s giiu co cia ni minh tao la rho li hGel
+0.346	0.502	0.215	Tir Vithi menh o cung Ti holc Ngo：
+0.346	0.480	0.349	Tir Vi thi minh, thong thuing nit mfnh tgo co tinh thfin toan
+0.305	0.458	0.390	tinh cho tuong lai rat manh, xir su ving ving, tm tur tinh te, ki vong
+0.305	0.436	0.390	khh cao vio bin thin, ding cim theo duoi cufc sting t6t dep va dia
+0.308	0.416	0.387	vi xa hoi. Vi viy doi tuong mh nit minh to nhim din phai co dieu
+0.305	0.394	0.387	kifn rat tot, bin Lanh hole gia the nok. Cho nin ket ciiu minh ban nay/
+0.308	0.372	0.387	co nhieu co hot Lay duoc chong giau co, co hoi ga vao nha giau cung
+0.308	0.350	0.385	nhieu. Trong minh ban cia ni menh tpo, cung phu the nhat dinh l
+0.308	0.328	0.387	That Sit, cing chi ve dsi. tupng cia nir menh tao co lurc tao tac kha
+0.305	0.308	0.390	lom, moi hap din duys phu ni co Ti Vi o cung minh. Nhumg sau
+0.305	0.285	0.377	khi ket hon thuong thuring lai de xay ra hifn tupng kifm che nhau.
+0.349	0.244	0.346	Cung difn trach co Thien Phi hay Thii Am dong cung vai
+0.305	0.222	0.056	Loc T6n：
+0.346	0.200	0.346	Day la menh cach di khong lay durps ching giau vin co bin
+0.308	0.177	0.387	lanh lam cho minh tro nin giau co. NEu la Thai Am toa thi, vay cung
+0.308	0.155	0.387	ditn trach phai o cung Tuat, Hoi, hay Ti. Trong tinh huong cung
+0.308	0.113	0.077	THIEN CO LIAN
+0.667	0.106	0.023	627

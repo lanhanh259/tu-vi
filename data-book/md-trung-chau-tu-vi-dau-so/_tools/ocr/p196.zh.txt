@@ -1,0 +1,32 @@
+0.201	0.932	0.644	"Thien Dong, Thai Am" d cung menh cua dai han hay tor
+0.123	0.908	0.719	nien, chi vE su nghiep co thay doi theo huong tot; neu gp sao ca）
+0.123	0.884	0.725	thi dong tinh deu dugc; gip ti sat, Dia Khong, Dia Kitp, thi to
+0.123	0.860	0.251	pha bai sau thanh turu.
+0.201	0.818	0.296	• "Thien Ding, Cu Mon"
+0.203	0.791	0.649	"Thien Dong, Cu Mon" d6ng do d hai cung Siru hoaic Mun
+0.123	0.767	0.733	Cu Mon la dieu tieng thi phi, vi vay Thien Dong dong do voi no
+0.123	0.743	0.733	khong the phat huy uru diem. Ve nganh nghe thich hop thi nen chon
+0.121	0.719	0.735	nhimg cong viec can den tai an noi. Ni menh thi co the lam thay day
+0.123	0.697	0.735	trang diem, lam t6c, cam hoa, natu an, tirc cong vifc truyen thu cac
+0.121	0.674	0.744	mon hoc cd tinh hurimg thu. Neu theo cac nganh nghe co tinh chat
+0.121	0.652	0.351	khac se rat dE xiy ra dieu tieng.
+0.201	0.627	0.661	"'Thien D6ng, Cu Mon" cain phai hoi hop Van Xurong, Vin
+0.123	0.603	0.739	Khic, hay Thien Khoi, Thien Viet, hoac Ta Phu, Hiru Bat; hoac Ta
+0.123	0.580	0.741	Phu, Hiru Bat giap cung menh con Thien Khoi, Thien Viet hoi chieu：
+0.121	0.556	0.743	thi co the phi quy. Nen lam cong chirc, giao chirc, hoac lam cho cac
+0.121	0.533	0.745	cong ti dich vui cing co the theo nganh quang cao hoac quang ba
+0.121	0.510	0.745	（nhat la phat thanh vien, ca si）. Nhumg tuoi tre ring kho tranh duomg
+0.121	0.488	0.745	doi nhiEu gap genh, bat dac chi, vat va, can phai sieng nang, phain
+0.121	0.464	0.308	dau moi co durgc thanh tuu.
+0.201	0.440	0.665	"Thien Dong, Cu Mon" dong d cung menh, co mot cach cuc
+0.121	0.416	0.745	dac thi la nguai sinh nam Dinh, dong cung voi Dia Kiep. Vi nguo
+0.121	0.393	0.743	sinh nam Einh, Kinh Durong & cung Mui, tirc co Kinh Durong va Dia
+0.123	0.370	0.741	Kiep dong cung hoac hoi chieu. Do cung tai bach vo chinh dieu, pha
+0.121	0.347	0.743	muon "Thai Duong, Thien Luong" cia doi cung, nen toan ket ciu
+0.121	0.323	0.745	cua tinh he se bieh thanh "Thien Dong, Cu Mon, Thai Durong Thien
+0.123	0.299	0.740	Luong, Thien Co, Kinh Durong. Dia Kiep"； nganh nghe thich hop la
+0.121	0.275	0.743	cong tac xa hoi, giao duc, hoic quang cao, quang ba,v.v...cung c
+0.121	0.251	0.741	the tro thanh nhan vat lanh dao. Neu cung menh co sao dao hoa hoas
+0.121	0.228	0.742	sao van, thi co the theo nganh bieu dien am nhac, hoic thanh danh
+0.121	0.203	0.441	trong gioi van hoa. （Xem hinh 59 va 60）
+0.123	0.061	0.248	KHAM THIEN GIAM BI CAP

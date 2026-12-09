@@ -1,0 +1,46 @@
+0.113	0.935	0.741	bat hoac nang do. thich hop voi nghe kanh doanh ban ke. nghe,An
+0.113	0.912	0.442	den tai an noi hoac phai hao ton tam Iuc.
+0.193	0.891	0.664	Cung hir nir tuy Liem Trinh Hoa Ki nhumg ding cung vo
+0.115	0.870	0.746	Thien Turing: nEu thanh cach cuc "Tai dim gihp ln"， ctmn chi vf duox
+0.113	0.847	0.749	ngurti duti quyEn tro lurc. NEu khong thanh ckch, thuorg thuing de
+0.113	0.823	0.207	bigay phien phirc.
+0.119	0.781	0.074	PR:MAL
+0.275	0.782	0.021	n
+0.306	0.783	0.086	PHLC PLC
+0.448	0.784	0.037	NGO
+0.499	0.783	0.094	SEX TBUCW
+0.813	0.784	0.043	TMAW
+0.117	0.769	0.092	V& RDdr Ael
+0.684	0.759	0.092	Teli Ae bee
+0.255	0.712	0.041	THTN
+0.686	0.714	0.084	GIAO NCE
+0.825	0.714	0.035	DAL：
+0.117	0.699	0.154	Thste Sdng Net Loc）
+0.686	0.701	0.074	TeM
+0.257	0.643	0.041	MAO
+0.823	0.642	0.043	TUAT
+0.119	0.571	0.072	PHLTHE
+0.259	0.573	0.039	DAN
+0.296	0.572	0.064	TUMC
+0.454	0.570	0.041	SUU
+0.499	0.571	0.082	TAI BACH
+0.682	0.571	0.082	TAT AC
+0.832	0.571	0.035	HO
+0.308	0.558	0.123	Lite Trieh og
+0.499	0.559	0.126	Tits Levs -ds
+0.308	0.546	0.094	TAe Sermh
+0.456	0.492	0.080	H. 318
+0.193	0.444	0.682	Thien Ding Hoa Lic & hai cung Thin hofc Tull, co Da La
+0.113	0.420	0.764	ding do. hoac bi Kanh Durong, Da La hfi chifu; cung su nghitp la
+0.115	0.398	0.764	*Thien Co. Thai Am'，ma Thifn Co Hba QuyEn, it se bi Kinh Durong
+0.113	0.373	0.764	hoac Da La chieu xe cung tai bech la Thifn Lurong dong 46 vbi Kinh
+0.111	0.347	0.676	Durong holic bi Kinh Durong, Da La chieiu xa. （Xem hinh 318）
+0.193	0.326	0.684	Lic Thien D6ng o cung Thin, ding 46 vti Di La, thi df Ling
+0.111	0.301	0.754	phi thori gian mot cach v6 ich, tien bac cing chait vit moi kifm dupc.
+0.191	0.277	0.684	Thien Ding d cung Tuat, co Kinh Durong, Da La chieu xe sAy
+0.113	0.254	0.762	kich phat nhug cung tai bech Ia Thien Luong d6ing d6 voi Kinh
+0.113	0.231	0.760	Durong: Thai Duong cia dbi cung Lai Lec ham, huc hoa giai khdng di
+0.109	0.207	0.764	nen khd kifin durpc tien ma con bi gay bro ngai: chi vE trung nitn
+0.109	0.184	0.764	phat manh, lic diu rat kho khin rhumg vE sau co thanh tyu, rhung
+0.109	0.161	0.762	cufc dor dE vi tifn bec ma xdy ra kitn tung hokc bi ngfon trach oip.
+0.111	0.137	0.415	nguti durdi quyEn cing thieu trg hurc.

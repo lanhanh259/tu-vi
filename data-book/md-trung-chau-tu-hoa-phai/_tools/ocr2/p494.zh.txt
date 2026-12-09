@@ -1,0 +1,36 @@
+0.354	0.919	0.236	（3） Tinh tinh ua ghet cia Le T6n nhu sau：
+0.351	0.899	0.090	• VE cung chirc
+0.351	0.877	0.349	Ua nhap cahc cung tal, quan, dien, lh chi vE tai phi, nhumg
+0.310	0.855	0.390	khong nin co sao Hoa Ki va sat tinh phs hoat: Lic Ton ki nhap cung
+0.310	0.835	0.390	luc thin, do tinh cin sao lh -c6 khic'， thong thubng deu thi ve
+0.310	0.813	0.390	duyin bac hoic kho cape nuong tro. Ngoti ra, Lfc Ton nhip "ngi
+0.310	0.791	0.197	cung" thi t6t hon nhip "tha cung".
+0.349	0.769	0.085	• Ve tinh dieu：
+0.351	0.747	0.349	Ua dong cung hofe hei chitu voi sao H6a Lic, goi lh “Song
+0.300	0.727	0.397	'Loc giao Iunu”， lh chi vE nguoen tin thi vuvng thinh, rimg burbe Ier
+0.310	0.704	0.387	cno. Niu d5ng cung hofe hdi chifu voi Thien MA, goi lh "Lke MA
+0.313	0.684	0.382	gino tri". c6 tuong danh loi song thu. NEu c6 Vin Khic d6ng cung
+0.313	0.662	0.385	Iai con hoi hop Van Xuong, thi goi lh "LAe Vin cing mfnh "， vel
+0.310	0.638	0.387	phuong dien vin nghe sf co bifu hitn ddt xult, van tai va tien boc co
+0.310	0.618	0.390	ai, khong nhing phi mh cn quy. NEu d6ng cung hole hoi chitu
+0.310	0.598	0.390	voi Thai Duong, Thien Lrong, Vin Xuong, ll caich cyc "Duong
+0.310	0.576	0.387	Luong Xuong Loe". lh chi vE c6 cong phu tu duong vE vin nghe, co
+0.310	0.556	0.310	Ioi wE thi cir, vi co tha nho viy mi c6 duoe vike lam toe.
+0.351	0.532	0.346	LAc TOn co sao Hoa Ki d5ng cung hofc hoi chitu, theo Tir Wi
+0.310	0.510	0.387	Dfiu Sf todin thur noi： “Kinh Duong, Di La gidp Kj lh bal cuc"， khong
+0.310	0.488	0.387	tot. Sich niy con nol： "Lc gip xung phd lh trong cit chira hung"
+0.310	0.466	0.387	（株達沖破，古處破凶 Lfc phing nung phd cft ao sing humg）， lh chi vel
+0.310	0.444	0.387	phit ma khong duoc IBu. Ghp Dis Khong, Dis Kitp, Hoa Tinh, Linh
+0.310	0.423	0.387	Tinh, hoic soo H6a Kj xung pha, thi truabc cht sau hung, cit nay la
+0.310	0.402	0.387	mot logi dln du. bE ngoli tuy ve vang nhung ngim chia nguy co.
+0.310	0.380	0.387	NEu gip Dia Khong, Dia Kitp ding cung, thi goi la "Ling tring
+0.310	0.359	0.387	hoa chir"， cufe doi tuy tam thoh du git, nhung rit cufe cing trb wel
+0.310	0.335	0.387	binh thuring. LAs Ton t5i ki dimg mit minh, la chi vE co dic hinh
+0.310	0.315	0.387	khic, nitu dimg mit minh & cung tai bch hay cung no bic, la chi vel
+0.310	0.291	0.387	tinh trang kinh sE kihong tsk. Lak Tin dimg mnit minh kiing c6 chinh
+0.310	0.271	0.387	tinh o cung menh ma ding cung voi sit tinh hoje doi cung c6 satl
+0.310	0.247	0.367	tinh xung chitu, hojic cung tit ach co sht tinh, thi debi thuong tt.
+0.351	0.205	0.136	（4） Lujn doin t6ng hop
+0.351	0.185	0.346	Thiet ke ban diu cia Diiu S5, mang sao thir ba cia Bhc Diiu la
+0.310	0.162	0.387	Loc Ton dat vao cung "nhin'， lai c6 Kinh Duong o phia truie va Di
+0.497	0.120	0.200	TRING CHAE TE VI DAEISO -TO HOA PHAI

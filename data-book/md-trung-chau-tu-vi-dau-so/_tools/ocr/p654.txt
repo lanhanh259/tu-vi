@@ -1,0 +1,39 @@
+0.218	0.937	0.620	Loại tinh huống có sức mạnh nhất là "sao đôi đông cung"
+0.144	0.915	0.698	Như trong hình 263, ở cung Sửu, "Thái Âm, Thái Dương" cùng thủ
+0.142	0.892	0.702	một cung, kết cấu tinh hệ kiểu này có sức mạnh tuyệt đổi không thẽ
+0.142	0.871	0.134	xem thường.
+0.218	0.850	0.626	Kế đến, loại tình huống có sức mạnh khá nặng là "sao đôi
+0.142	0.829	0.129	chiều nhau"
+0.263	0.827	0.582	như trong hình 263, ở hai cung Thìn và Tuất, Thái Âm
+0.142	0.805	0.702	và Thái Dương chiếu nhau, sự phát huy sức mạnh của chúng cũng
+0.142	0.783	0.242	không thể xem thường.
+0.218	0.762	0.620	Tiếp đến nữa là tinh huống hội hợp "Song phi hồ điệp thức"
+0.144	0.741	0.700	tức "sao đôi" chia ra ở hai bên "hợp cung" của bản cung. Như trong
+0.142	0.718	0.702	hình 263, lấy cung Ngọ làm bản cung, đi nghịch cách 3 cung đến
+0.142	0.696	0.700	cung Dần gặp Thiên Khốc; đi thuận cách 3 cung đến cung Tuất gặp
+0.142	0.674	0.702	Thiên Hư, là cặp "sao đôi" Thiên Khốc, Thiên Hư lấy tư cách "Song
+0.142	0.653	0.700	phi hồ điệp" hội hợp với cung Ngọ, đối với cung Ngọ, sức ảnh
+0.142	0.631	0.702	hưởng cũng nặng. Nhưng đối với hai cung Dần và Tuất mà nói, sự
+0.142	0.609	0.702	hội hợp của Thiên Khốc và Thiên Hư so với cung Ngọ thì không có
+0.142	0.588	0.702	gì quan trọng, bởi vì chúng không thuộc loại hội hợp "Song phi hồ
+0.142	0.565	0.113	điệp thức"
+0.218	0.544	0.540	Cuối cùng, là hội hợp "Thiên tà thức" (kiểu đối lệch).
+0.218	0.520	0.626	Như trong hình 263, lấy cung Tí làm bản cung, tương hội với
+0.142	0.499	0.700	Văn Khúc ở cung Thân và Văn Xương ở đối cung (cung Ng9), nhưng
+0.142	0.477	0.700	đối với cung Tí mà nói, hai cung vị Thân và Ngọ có vị trí đối nhau
+0.142	0.456	0.700	không chuẩn, do đó hình thức xuất hiện "sao đôi" kiểu này có sức
+0.142	0.433	0.158	mạnh hơi kém.
+0.215	0.412	0.627	Tóm lại, sức mạnh của các tình huống xuất hiện "sao đôi"
+0.141	0.389	0.313	theo thứ tự giảm dần như sau:
+0.215	0.368	0.625	Đồng cung; đối nhau; tam hợp hội chiếu; một ở tam hợp
+0.142	0.345	0.700	cung, một ở đối cung hội chiếu; các sao tương hội ở tam hợp cung
+0.142	0.325	0.563	(như Thiên Khốc và Thiên Hư ở hai cung Dần và Tuất).
+0.218	0.303	0.622	Như đã nói, nguyên tắc vừa thuật được người xưa xem là bí
+0.142	0.280	0.698	truyền. Cho nên dựa theo các sách cổ để học Đấu Số, thường thường
+0.142	0.259	0.698	sẽ biết được sự hội hợp một số sao có tác dụng rất mạnh, nhưng có
+0.142	0.236	0.698	lúc lại thấy sự hội hợp của chúng không hiễn thị tác dụng mạnh như
+0.141	0.216	0.697	vậy. Đây là vì không biết các hình thức hội hợp vừa kể trên để tính
+0.142	0.193	0.361	toán sức mạnh hơn kém của chúng.
+0.215	0.173	0.623	Theo lời kể của Vương Đình Chi, "Tá cung an sao"; "Tinh
+0.142	0.128	0.226	KHÁM THIÊN GIẢM BÍ CÁP
+0.793	0.126	0.037	659

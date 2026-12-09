@@ -1,0 +1,32 @@
+0.308	0.919	0.223	4.15. HINH PHG COA VAN XUONG
+0.349	0.875	0.231	4.15.1. Y tugng co ban cia Van Xuong
+0.349	0.832	0.064	Gioi thifu：
+0.349	0.810	0.346	Van Xuong la sao ioe thujt Phim Ia vin hps, nghe thust.
+0.308	0.790	0.387	vin thu, ditn chuong, v.v.. tuin thi quy the che di chinh thie deu
+0.308	0.766	0.387	thudc vho no. Truing iop Vin Xuong toa thi cung menh, chi vel
+0.308	0.744	0.387	menh tao co hoc thurc, rat co duyen voi nguoi, nhung hay dua gion
+0.308	0.724	0.385	tinh cim. Vin Xuong thufe kim y tuong cia chat kim la cimg, chdl
+0.310	0.702	0.382	ve "thu vao. Cho nen dot ung vos van vat dien chuong, che do
+0.308	0.678	0.387	truyfn thdng Ih rat thich hop, ding muc, con la hinh tuong trang
+0.308	0.658	0.387	trong. quy ci, nghitm tic va chinh trvc. Vin Xuong chi vE khoa ci.
+0.308	0.636	0.387	Ih dimg dsu cia vin khdi, cho nin cang chi vE trving hoc, gido duc.
+0.308	0.614	0.318	khoa ban truyfn thding, thufe logi uu ti, hoc rong da cai.
+0.349	0.594	0.062	Tinh chit：
+0.349	0.571	0.346	Tinh Woi lec, da hoc da ning, thich vin hox nghe thust. thong
+0.308	0.549	0.387	minh, cuvong ki, co nang luc li gial, con co khitu van hoc nghe thuat
+0.308	0.527	0.115	va biet thuong thuc
+0.349	0.508	0.062	Dicdifm：
+0.349	0.483	0.346	Vin Xuong La sao thube he gib, thbng thuaing tinh chat cio
+0.308	0.461	0.387	sa0 he gio la bifu hien 16e do nhanh, cho nen tnuing hop Van Xuong
+0.308	0.441	0.387	o cung minh, khd de thily tinh trang da tinh nhung khong chuyin
+0.308	0.416	0.387	nhat. Vin Xuong o cung mfnh, chia vE tinh hinh sdrc khce khd uot, d
+0.308	0.396	0.282	cung tie ni, thi chi vE co nhu ciu tinh giao rat lom
+0.349	0.354	0.346	Mi thanh muc ti, nam mfnh tusin ti, nir menh mi ie. phong
+0.308	0.332	0.290	thai vin nhin nho nhi, co khi chit sich vo, thur tich.
+0.346	0.310	0.072	Viti dia li
+0.349	0.288	0.344	Truing hoc, tia sogn, tiem van phing phim, nhi sach, vitn
+0.349	0.242	0.118	Kien Lap quan nieo
+0.349	0.221	0.346	Van Xuong chi ve cao thuon&， thanh nhi, phin son, Phong
+0.310	0.202	0.379	thsi vin nhi. Do la sao he gio, nin khi co thitn huGng co tri, quy@r
+0.308	0.182	0.385	bithn phin img Lanh le. kheo leo, hoc ring biet nhieu. Vin Xuong val
+0.495	0.136	0.195	TRINC CNNTUMDANSO.TI HOAPHA

@@ -1,0 +1,16 @@
+0.212	0.920	0.383	song chung voi nhau at khong may thuin boi.
+0.212	0.702	0.093	menh tao.
+0.283	0.657	0.379	9） Cung menh phi Hoa Ki nhip cung no boc：
+0.283	0.635	0.498	26i voi ban be rit nghia khi, vi ban be ma chi ra, nfu cho bal
+0.212	0.613	0.576	be muon tien thi khong nghi den vifc doi lai, neiu khong se vi vin ds
+0.219	0.591	0.565	ien boc mh toin thuong tinh cam ban be. （Cho nen lic tro gidip bon
+0.219	0.570	0.561	se bin than phai csin thgn mot chit mel khong bi hao tom Lon. D）
+0.212	0.548	0.539	“mdc no" ban be, vi vay khong duoc hop tac Lam an voi ban be）.
+0.279	0.502	0.416	（10） Cung menh phi Hoa Ki nhap cung phu miu：
+0.279	0.482	0.502	Cung menh phi Hoa Ki nhap cung phu mlu, mlu ngwoi nay
+0.208	0.455	0.561	Ih con co hlfu, cha me gap chuyen gi cang thich tim dih menh too.
+0.212	0.213	0.167	chu ve vo duyen）.
+0.275	0.171	0.417	（13） Cung mfnh phi Hoa Ki nhip cung quan loc.
+0.275	0.150	0.509	Cung minh phi How Ki nhip cung quan l6c, at se xung cung
+0.212	0.105	0.160	KHAM THIEN BINGH！
+0.747	0.098	0.033	627

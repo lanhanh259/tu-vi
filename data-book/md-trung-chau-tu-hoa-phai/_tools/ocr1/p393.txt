@@ -1,0 +1,28 @@
+0.275	0.920	0.245	5.5.7. Cung thiên di phi hóa
+0.216	0.810	0.067	quanh.
+0.271	0.788	0.520	Kiếm được tiên thích hưởng thụ, ra ngoài vui vẻ, lộc ăn
+0.212	0.767	0.115	không thiếu.
+0.271	0.743	0.517	Ra ngoài phải dựa vào bản thân, có nhiều cơ hội, kiếm được
+0.212	0.722	0.048	tiền.
+0.275	0.677	0.383	Cung thiên di Hóa Lộc nhập cung huynh đệ:
+0.271	0.655	0.517	Rất có duyên với người chung quanh, giao du rộng, hòa hợp
+0.216	0.633	0.487	với bạn bè, tình cảm anh chị em tốt đẹp, vui vẻ hạnh phúc.
+0.260	0.608	0.528	: Có thế nhờ anh em hoặc bạn bè trợ giúp mà kiếm tiên, có tiền
+0.216	0.588	0.398	cũng mang về cho anh em bạn bè hưởng chung.
+0.271	0.565	0.517	Công việc hay sự nghiệp phát triển thuận lợi, có nhiều cơ hội
+0.216	0.543	0.089	kiếm tiền.
+0.286	0.495	0.349	Cung thiên di Hóa Lộc nhập cung phu thê:
+0.286	0.475	0.491	ự nghiệp có không gian để phát triến, có thế được ngườ
+0.216	0.453	0.494	phối ngẫu trợ giúp, làm cho sự nghiệp phát triển thuận lợi.
+0.286	0.430	0.491	guời phối ngẫu rất có duyên với người chung quanh, có th
+0.230	0.410	0.543	hờ quý nhân khác giới tưởng trợ mà lập nên cơ nghiệp, có nhiều c
+0.216	0.387	0.130	hội kiếm tiên.
+0.275	0.343	0.353	Cung thiên di Hóa Lộc nhập cung tử nữ:
+0.275	0.320	0.513	Con cái có duyên với người chung quanh, ra ngoài vui vẻ, có
+0.216	0.298	0.119	nhiêu trợ lực.
+0.268	0.277	0.349	Cơn cái sống với nhau vui vẻ hạnh phúc.
+0.271	0.253	0.517	Ra ngoài nhiều giao tế thủ tạc, thích nơi đông đúc, náo nhiệt.
+0.223	0.232	0.182	quan hệ giao tế rất tốt.
+0.275	0.210	0.506	Ra ngoài vui vé, nên đi xa, thường biến động; phần nhiều lúc
+0.216	0.188	0.279	xuất ngoại đêu có kế hoạch tỉ mì.
+0.279	0.165	0.320	Ở bên ngoài có nhiều cơ hội kiếm tiền.

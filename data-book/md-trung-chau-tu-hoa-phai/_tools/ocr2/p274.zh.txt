@@ -1,0 +1,34 @@
+0.308	0.921	0.223	2.9. CUNG QUAN LOC BIET LUAN
+0.349	0.877	0.254	2.9.1. Ham nghia co ban cua cung quan Ioc
+0.349	0.833	0.346	Cung quan lfc cin goi lh cung "danh co vin”名後運，la noi ki
+0.308	0.811	0.387	thic tinh than cia mjt nguit, oo the kiem iuin dodn ve tinh hinb
+0.308	0.790	0.387	nghe nghiep hosc hoc hinh, trang thhi tinh thain trong Linh vuc cing
+0.308	0.769	0.028	vicc.
+0.349	0.746	0.346	Cung quan Wc chubng quin ning lunc lam vife cia minh tgo.
+0.308	0.724	0.387	va su nghitp vinh kh5, bao gim thing chirc, gidng chirc, chuyin
+0.308	0.699	0.115	nghiep, that nghiep
+0.349	0.678	0.346	Cung quan Iie thia ke tinh cich cia cung minh, o day la
+0.308	0.658	0.387	hinh vi the hitn o bin ngoit co hanih vi tic o6 nhin qud, cho nen
+0.308	0.635	0.387	day ciing lh so tai cia nghitp Iuc. Chi vE hinh wi doan chinh luong
+0.308	0.613	0.236	thien thi co Iot cho sur nghitp phkt trien..
+0.349	0.591	0.346	Cung quan Iic con chi vE tinh hinh hoe hinh, thi cir tot hay
+0.308	0.567	0.387	xdiu. Cung quan Ife cling co the phai hop voi cung phu mau （vln thu
+0.308	0.545	0.387	song dank） dE xem vEcht hung cia guan vin cong chic. Xem vin thd
+0.308	0.524	0.354	tuyin thi phai tham chiku cung no bfe （dai ching trong x& h0D）.
+0.349	0.502	0.346	Cung quan I0c con dai bifu cho duyin phsn voil nguoi khac
+0.308	0.480	0.387	gioi ngoli quan he vo chdng （vin dE ndy cin co thuyet khhc, ching
+0.308	0.458	0.387	ta se tim hieu sau）： nfu cung ndy co nr hoe （nkon sirl） thi cat de co
+0.308	0.438	0.387	tinh clmn ngoai hin nhin Niu li idn, thi in thi cung quan Ifc dei
+0.308	0.416	0.387	bifu cho nguoi thi hai, cho nin cing xem vE tinh duyin sau khi ti
+0.308	0.396	0.026	hon
+0.349	0.372	0.346	Neu cung quan lic la cung vi "1' thi cung huynh de la cung
+0.308	0.350	0.387	vi dem nghich den "6°， viy cung quan ifc va cung huynh de theo Ha
+0.308	0.330	0.387	D5 noi lh "nhat luc cing t5ng . giia hai cung c khi truing tuong
+0.308	0.306	0.028	imng
+0.349	0.286	0.346	Cung quan loe lh cung vi "1' thi cung ti ni lh cung vi dim
+0.308	0.264	0.387	nghich den "8"， vay cung tih ni B cung vi "tuyet tinh' cia cung
+0.308	0.242	0.387	quan Ioc giao tE, hop tac, su nghitp mi thit bai la do cung tie nir ma
+0.349	0.200	0.346	Cung quan ios, cung phu msu, cung phu the, cung st ach, Ba
+0.308	0.178	0.310	tir chinh cia cung quan lfc, tir chinih la "the ,lh "tinh".
+0.308	0.126	0.023	274
+0.495	0.133	0.197	RINCCAETMDAUS MTROARRA

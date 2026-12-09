@@ -1,0 +1,36 @@
+0.216	0.920	0.576	truGe khi ket hon, menh tao kiem sodt dugc ban than, khong dung
+0.212	0.898	0.238	cham den chuyen tinh duc.
+0.264	0.877	0.532	（4） Vi luc tic dong cia tur H6a Khoa khong co tinh keo dai，
+0.216	0.853	0.576	cho nen se tao thanh sur kifn dao hon theo kifu dut dit noi noi.
+0.216	0.830	0.576	ahung cing co the la “nu hoar bi "thieu chst dinh duong"nen
+0.216	0.810	0.134	khong nd durgc.
+0.268	0.788	0.524	（5） Thai do sinh hoat tinh duc cia truing hop cung tir nir t
+0.216	0.765	0.576	H6a Khoa thuoc logi xem trong "chit" ma khing xem trong "luong".
+0.216	0.745	0.576	thich biu khong khi ling man, tinh y cach difu, du binh thuing
+0.212	0.720	0.584	Irong ho rat te nhat don dieu, nhung lic ho 6 trong phong the thi lai
+0.216	0.698	0.115	rit sinh dong：
+0.268	0.678	0.520	（6） Neu dinh vho chuyin hin von hop thc lam an, tuy rst it
+0.212	0.657	0.580	khi xay ra chuytn rfc rSi, nhumg vin khong nen hop thic lam an lsu
+0.216	0.632	0.572	dii, trir phi trong cung c6 Hon L.oc hay Hoa Quyin ［nim sinh］ tli co
+0.216	0.610	0.572	the thu duoc loi loc: nhung neiu trong cung la H6a Khon hay Hoa Ki
+0.212	0.588	0.375	Indm sinh］ thi khong duoc tham gia hop tfc.
+0.268	0.543	0.230	（4） Cung tir nir ty H6a Ki：
+0.268	0.520	0.524	Tnrdc khi tim hicu hien tugng cung tir nGr tu Hoa Ki, ching
+0.216	0.497	0.405	n cin phal nim ving mot o6 guan niem sau diy：
+0.268	0.477	0.520	• Cung tir na la "tha cung". tot hay xfu do tur hoa sinh ra lia
+0.208	0.453	0.584	nhan dinh chi quan ciia menh tao: nhat la dong thai tu Hoa Ki, do
+0.208	0.432	0.349	khong phai la ditu menh tao mu6n thay.
+0.268	0.410	0.524	•Day la "ditu kien' do menh tao "dit ra"， "sdp dat" di con
+0.212	0.383	0.580	Chi "an than Lip menh". ching may min hay bat hanh, tot hay xiu
+0.219	0.362	0.565	Teu la do minh tao. Ngay ca tinh cia chc sao trong cung nay cing
+0.216	0.342	0.569	shieu theo cic sao cia cung menh ma "dinh vf"， noi diy la gene d
+0.212	0.320	0.580	truyin cia menh tgo va ngubi phoi ngau cang dugc, hodc noi day la
+0.208	0.297	0.587	nhin tS hsu thien （giso duc gia dinh, hoin canh nha d. giso duc nha
+0.208	0.275	0.584	truong, v.v..） cing xong. nhung ro rang con cai ma bitn thinh ngubi
+0.208	0.252	0.550	xilu lh co mbi tuong quan mat thiet voi cach nuoi day cia cha me.
+0.264	0.230	0.528	• Xet o phurong difn khhc cua dong thsi tu hoa, co the noi day
+0.212	0.208	0.580	Ih mit hinh thic phan ing cia con cai dbi voi menh tao （hoic doi
+0.212	0.185	0.580	voi ca gia dinh）： luc phan img cang manh thi su khac nhau gita ban
+0.212	0.165	0.584	chit cia con cai vGi sur ki vong o con cai cia minh tao se co khoang
+0.208	0.143	0.126	cich cang IGn！
+0.491	0.098	0.301	TRLNG CHAL TE V D.iU SO -TEHOA PAT

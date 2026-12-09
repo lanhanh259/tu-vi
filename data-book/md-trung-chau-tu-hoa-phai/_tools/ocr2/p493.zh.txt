@@ -1,0 +1,36 @@
+0.308	0.916	0.387	Lie Ton khoi o cung Din, theo thur tu mutr thien can ma bdt daiu tir
+0.308	0.894	0.387	cung Din, khing nhap vao dit "Tir M6" Thin, Tual, Siru, Mii. Vi tri
+0.308	0.874	0.387	cio Loe TOn tat se bi Kinh Duong va Di Le gihp cung kiEm chit, vi co
+0.308	0.852	0.387	hai sdt tinih kifim che, ve phuong difn tai vit la co ham y bbo ve: ve
+0.308	0.830	0.297	phurong difn tinh thin thi cha vEco dfe, kho gin git.
+0.349	0.788	0.223	（2） Tinh hinh Lk Ton bay vao cic cung
+0.346	0.769	0.349	•Cung menh: chi vE pha, nhumg tinh c6 doc, vi co Kinh
+0.308	0.746	0.310	Duong, Di La gidp cung nin cim thiy nhu bi bo bufc.
+0.346	0.724	0.349	•Cung huynh de. niu khing glp cic sao sit ki, thi chi vE anh
+0.308	0.702	0.387	em quy hifn: neiu co cdc sao sit ki. thi anh em di quy hifn cang
+0.305	0.680	0.100	khong tuong tro.
+0.346	0.658	0.349	•Cung phu the: Co khuynh hudng sg vo （choing）， nen kat hon
+0.307	0.639	0.321	muonc &hp Thitn Mi th nho ngubi. phsi nghu ma gihu co.
+0.346	0.618	0.349	• Cung tir nir chi vE co khke, it con chi. Ciin ghp tam cat Hoa
+0.305	0.596	0.390	Lic Quyin Khoa, Thien Khoi, Thitn Vift, Ta Phu, FGu Bat, thi co the
+0.305	0.574	0.154	gidm nhe sinh hinh vira kE.
+0.344	0.551	0.349	•Cung tai boch Li sao ten tahi nihip cung ti bach, ua gip Val
+0.308	0.530	0.172	Khuc, Thien Phu, va Thien Ma
+0.346	0.507	0.346	• Cung t5t Ach: Loe TOn lh am th6, lh g turyng: ti vi khong i6t.
+0.308	0.487	0.385	tusi tre nhifu bfnh. Gip them Hbe Tinh, Linh Tinh, thi df bi thuong
+0.308	0.463	0.349	nr cht: gip thim Khong, Kifp thil de bi benh kin deo who ngubl.
+0.346	0.441	0.349	• Cung thitn di: o bin ngoil dugs quy nhin tuong tro. Gip
+0.308	0.419	0.385	cakc sao H6a Ki Hba Tinh, Linh Tinh, Dla Kiing Dis Kitp, thi phail
+0.308	0.397	0.146	phong teu nhin deo bim.
+0.346	0.375	0.346	- Cung no boe giso du ring, rit co duyin voi nguii, de duge
+0.308	0.355	0.344	ngubi giip ma cing hay giip ngubi, nhung kho trinh bon ba.
+0.346	0.333	0.346	-Cung quan Ie ghp thim cait tinh thi "tai quan" song mi: cat
+0.305	0.311	0.387	tinh nhieu thi danh titng va chic vi cao, hung tinh nhifu thi anh
+0.305	0.288	0.223	huring dihn su phat trien cis su nghitp.
+0.346	0.268	0.346	- Cung difn trache chi ve gin stn nhifu, nhung ntu dong
+0.308	0.247	0.336	cuing voi sao H6a Ki va luc sit tinh thi it phac Sim cia t6 tien
+0.346	0.224	0.346	• Cung phic dic gip thim cit tinh thi nhieu hi khanh va
+0.308	0.202	0.310	phiic hju: gip tihim sft tinh thi tinh thin khing yin on.
+0.349	0.182	0.344	- Cung phu mdu: it duyin woi cha me; ntu dong cung v6i sao
+0.308	0.160	0.282	H6a Ki va sat tinh thi tinh hinih chng nghiem trong
+0.667	0.111	0.021	493

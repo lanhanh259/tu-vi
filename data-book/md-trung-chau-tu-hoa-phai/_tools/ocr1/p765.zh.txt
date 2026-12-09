@@ -1,0 +1,38 @@
+0.275	0.920	0.513	（11） Nam menh, cung tir nir phi H6a Loc nhap tuytn "huynh
+0.216	0.898	0.572	no". phian lom co lien quan den dao hoa; cing mot li, ni menh neu
+0.212	0.877	0.576	cung phic dire phi H6a Loc nhap tuyin "huynh no" thi cing vay. co
+0.216	0.853	0.572	lien quan den dao hoa. Nam menh, cung phu the phi Hoa Loc nhap
+0.216	0.833	0.572	cung na boc, do cung no boc la cung vi tir nir cia cung tai bach, hon
+0.216	0.812	0.572	nira, cung tai bach chi ve nam, lai la cung vi tat ach cia cung phu
+0.216	0.787	0.572	the, cho nen tuong dio hoa niy thuoc ve dao hoa cua nguoi phoi
+0.216	0.768	0.052	ngau.
+0.271	0.743	0.517	（12） Cung tir nir cua nguyen cuc phi Hoa Ki nhap cung phu
+0.216	0.722	0.572	the, khong co lien quan den tinh hinh doi dai voi nhau cia hai ngudi
+0.216	0.700	0.569	md co lien quan din tinh hinh sinh de. Vi cung tir nir phi H6a Ki
+0.216	0.678	0.569	nhap cung phu the xung cung quan loc la cung vi tit ich cia cung tui
+0.216	0.655	0.572	nir, tuong nay la Ki xung co the cta con cai, cho nen co the la khong
+0.216	0.633	0.572	c con chl, di co cang kh6 nuoi duing holc khong gitr duoc. Noi
+0.216	0.612	0.572	rong ra: nam menh nfu cung menh 1a Thai Am toa tha, Thai Am chi
+0.216	0.588	0.572	vi phai na, gih du nhur cung menh phi Hoa Ki nhap cung quan I0c
+0.216	0.567	0.572	xung cung phu the, c the dofn co the cia vg khong khoe, luan ve
+0.216	0.545	0.572	benh tat thi thude ve benh phu khoa co llen quan diin tir cung, bubng
+0.216	0.523	0.119	inimg noi tiet.
+0.271	0.502	0.517	Nam minh, muon biet ngui phoi ngiu nhur the nio? Phai
+0.216	0.478	0.569	xem cung phu the. Mudh biet menh too nhu th& nao? Ti phai xem
+0.212	0.455	0.572	cung til bach, vi cung tat bach Ia cung vi phu the cla cung phu the，
+0.212	0.435	0.572	tirc IN menh too. Theo nguoi xira, nir menh, mu6n xem ngubi phoi
+0.212	0.412	0.576	ngait nhur thi nao phai xem cung phic dirc, vi cung phdc dic ih cung
+0.216	0.388	0.569	vi chong, md nie menh Iiy ching lim quy, cho nen ldic muGin xem
+0.212	0.367	0.576	tinh hinh doi dai nhau, no menh phai xem cung vi quan loc cia cung
+0.212	0.345	0.572	phu the, tie phai xem tinh hinh phi cung hoa tugng cia cung phic
+0.212	0.325	0.145	dire nhu the nho.
+0.268	0.303	0.517	（13） Lity hai vo chiong de noi, hai cung tai bach va phic dirc
+0.212	0.280	0.572	thinh cung vi doi dai gitre vg ching, Ii le la o day. Cang chinh la noi.
+0.212	0.258	0.572	bit ke cung minh hay cung phu the, phi H6a Ki khong duce nhap
+0.212	0.237	0.572	tuyirn "tai phae"， nhap thi tinh hinh dsi dai nhau &t se khong hay.
+0.212	0.213	0.572	thoi diem xiy ra chuyen khong hay. bat luan hanh han di thuan hay
+0.212	0.190	0.572	di nghich, thuong thuong den dai vin thir 4 hay thir 5 thi img
+0.212	0.170	0.572	nghiem. Neu mu6n tim hieu sau them nguyen nhan cia chuyen
+0.212	0.147	0.572	khong hay va ditn bitn thanh ket qua cudi cing, duong nhien cung
+0.216	0.100	0.030	766
+0.487	0.105	0.294	TRIING CHAUTU VI DAUISO-TT HOA PHAI

@@ -1,0 +1,38 @@
+0.349	0.919	0.346	Thông thường người ta cho răng Thiên Diêu là sao nặng vẽ
+0.308	0.899	0.387	đào hoa, nhưng thực ra tính chất của sao này làm cho đương sự có
+0.308	0.874	0.387	cách nói chuyện thu hút người khác, có tính hướng ngoại, co trí, hiếu
+0.308	0.854	0.387	học, thích bấu không khí nhộn nhịp vui vé, có duyên với người khác
+0.315	0.832	0.372	tới, chuộng hư vinh và cũng dè bị dẫn đến phiên phúc. Người xư
+0.385	0.813	0.300	'con người võn vô tội, vì giữ của báu mới có tội
+0.305	0.791	0.390	(B5 A.AT. 18.92 X B Thit phu vô tội, hoài bích kí tột), là nói tinh trạng|
+0.308	0.771	0.387	xấu sẽ gặp phải lúc một người bộc lộ tài hoa của mình, mà người
+0.308	0.749	0.338	cung mệnh có Thiên Diều chính là đang ở vào tỉnh cánh này.
+0.349	0.726	0.344	Lúc Thiên Diêu ở cung phúc đức, thông thường người tạ chú
+0.305	0.705	0.387	giái là "sẽ ý loạn tinh mê", có nhiều do tưởng, thích hưởng lạc, ura
+0.308	0.685	0.387	phong lưu. Cách luận giải như vậy sẽ không có gì khác so với trường
+0.308	0.665	0.387	hợp Thiên Diêu ở cung mệnh, hấu như hể thấy Thiên Diêu thì nhất
+0.308	0.641	0.385	định sẽ có đảo hoa, sẽ có phong lưu, sẽ có quyến rũ; cũng có người
+0.308	0.621	0.385	cho rằng Thiên Dịêu đông nghĩa với "dằm tả", mà không biết rằng
+0.308	0.598	0.364	nó là sao đại biếu cho vé đẹp, cho sự lằng mạn của tình thơ ý họa.
+0.346	0.577	0.346	Mỗi một sao đều có ý nghĩa tích cực và tiêu cực của nó, các
+0.308	0.554	0.385	sao đồng cung cũng sẽ ảnh hướng lẫn nhau. Tỉnh chất của Thiên
+0.308	0.532	0.385	Diêu ở cung phúc đức có thể chia thành hai giai đoạn để luận giải,
+0.308	0.512	0.385	một giai đoạn là trước khi kết hôn, một giai đoạn khác là sau khi kết
+0.308	0.490	0.385	hôn. Cách biểu hiện đối với đõi tượng tỉnh yêu trước khi kết hôn,
+0.308	0.466	0.385	thông thường sẽ rất duyên dăng, quyến rũ mà không thô tục, sẽ say
+0.308	0.444	0.385	lúy túy lúc đối mặt nhau trong các cuộc hẹn hò. Sẽ có cử chỉ thật đẹp.
+0.308	0.423	0.385	thật phong độ, hoặc đây cảm xúc, tạo nên bâu không khí lăng mạn
+0.308	0.399	0.385	cho cuộc hẹn hò, có một sự cảm thụ hạnh phúc, hưng phần trước khi
+0.305	0.379	0.387	ngõ lời yêu nhau; họ cho rằng nói chuyện yêu đương là một loại
+0.308	0.357	0.382	hưởng thụ, sự tưởng tượng của người theo đuối tình yêu đêu sẽ rất
+0.308	0.335	0.382	lảng mạn, và họ sẽ đi lững thứng trong sự cảm thụ tỉnh yêu! Còn giai.
+0.305	0.313	0.387	đoạn hai là sau khi kết hôn, đối với ki vọng trong tình yêu hôn nhân
+0.305	0.291	0.387	họ sẽ duy trì ào tường đẹp để giống như trước khi kết hôn, sẽ toàn
+0.308	0.269	0.385	tâm toàn ý tạo nên bâu không khí lãng mạn đã có trước khi kết hôn.
+0.308	0.247	0.385	làm cho sự lãng mạn dung hợp trong sự ân ái của cuộc sống gia
+0.305	0.227	0.033	đình.
+0.349	0.205	0.344	Thiên Diêu là một sao ki lạ, trong thế giới tỉnh cảm của cuộc
+0.308	0.184	0.382	sống thực tế, không những có thể tạo nên bâu không khí lăng mạn,
+0.305	0.162	0.328	còn khiến cho đời sống tình cảm tăng thêm nhiêu màu sắc!
+0.305	0.116	0.023	516
+0.495	0.120	0.195	TRUNG CHÂU TỪ VI ĐẦU SỐ - TỪ HÒA PHẢI

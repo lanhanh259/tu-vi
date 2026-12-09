@@ -1,0 +1,59 @@
+0.120	0.932	0.714	thuộc cách cục "Mã đầu đới kiếm" tuy phú quý nhưng không bèn
+0.200	0.906	0.653	Ngày nay it người có khả năng "uy trân biên cumg" nhưng
+0.122	0.878	0.366	cũng có thể là giang hồ hảo hán.
+0.202	0.834	0.340	- Mệnh lí phùng không cách
+0.207	0.814	0.650	Cách cục "Mệnh lí phùng không" tức là Đia Kiếp va Dịa
+0.124	0.785	0.735	Không thủ mệnh, cung mệnh lại không có sao cát (Xem hình 14) có
+0.127	0.756	0.074	ca nói:
+0.211	0.714	0.189	*8 **& ne se,
+0.211	0.689	0.189	#HĐ****.
+0.211	0.664	0.191	***4 it 141.
+0.209	0.640	0.117	Phiên âm:
+0.211	0.615	0.323	Không diệu lai lâm cát diệu vô,
+0.211	0.593	0.339	Cầu danh cầu lợi tổng thành hư,
+0.214	0.568	0.380	Thanh nhàn cô độc phương diên thọ,
+0.214	0.543	0.337	Phú quý vinh hoa quá khích câu.
+0.214	0.518	0.134	Dịch nghĩa:
+0.214	0.496	0.396	Sao không đến mà cát diệu không,
+0.214	0.472	0.341	Cầu danh cầu lợi mọi việc hư,
+0.214	0.448	0.382	Thanh nhàn cô độc sống mới thọ,
+0.216	0.423	0.368	Vinh hoa phú quý sẽ chóng qua.
+0.140	0.381	0.076	THIÊN DI
+0.302	0.379	0.021	TI
+0.330	0.379	0.078	TẬT ÁCH
+0.474	0.379	0.043	NGO
+0.519	0.380	0.095	TÀI BẠCH
+0.674	0.385	0.103	MÙI TỪ NỮ
+0.825	0.392	0.031	THiN
+0.140	0.366	0.111	Liêm Trinh hđm
+0.333	0.366	0.109	Cr Môa vượng
+0.528	0.367	0.132	Thiên Tướng nhân
+0.719	0.371	0.105	Thiêe Ding nong
+0.142	0.353	0.142	Tham Lang hđm (Ki)
+0.720	0.359	0.100	Thife Lawng le
+0.830	0.320	0.021	DAL
+0.139	0.308	0.089	GIAO HỒU
+0.273	0.309	0.049	THÌN
+0.332	0.305	0.458	Người sinh giờ TI, ngày 1, tháng 10, nâm PHU THE
+0.144	0.297	0.097	Thái Ảm nhàn
+0.719	0.299	0.092	Ve Khôc nuong
+0.721	0.288	0.084	Thầu Sảt nhân
+0.825	0.252	0.029	TUAT
+0.140	0.237	0.095	SỰ NGHIỆP
+0.273	0.237	0.049	MÀO
+0.717	0.241	0.082	HUYNH BỆ
+0.144	0.227	0.105	Thiên Phù bình
+0.719	0.229	0.097	Tali Dees tim
+0.142	0.167	0.105	DIỆN TRẠCH
+0.281	0.166	0.144	ĐÂN PHÚC ĐỨC
+0.478	0.162	0.045	SƯU
+0.521	0.161	0.086	PHỤ MÁU
+0.690	0.167	0.078	TI MENH
+0.333	0.152	0.082	Từ Vi midu
+0.522	0.151	0.111	Thiên Co miéu
+0.719	0.154	0.039	De La
+0.333	0.138	0.119	Phá Quảa rượmg
+0.717	0.142	0.066	Đoa Không
+0.717	0.131	0.057	Daa Kuho
+0.483	0.085	0.080	H. 143
+0.138	0.052	0.248	KHẨM THIÊN GIẢM BÍ CẤP

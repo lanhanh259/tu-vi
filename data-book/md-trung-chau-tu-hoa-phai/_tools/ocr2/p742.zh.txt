@@ -1,0 +1,36 @@
+0.308	0.919	0.387	cho nin, sau khi ket hin hai ngubi it hieu biet ve nhau, do hai ben
+0.308	0.897	0.387	deu khong phai la ngubi nhu nhuys, nen de xay ra xung dit Nhumg
+0.308	0.874	0.387	trong cach cuc niy. con chi Bh cinu tinh cia hai ngadl, sau khi c6 con，
+0.308	0.854	0.228	cube sding hon nhin msi din din em iim.
+0.349	0.810	0.346	Cung minh & Siru hoic Mii la cung vo chinh difu, doi cung
+0.308	0.788	0.141	Ia Vi Khic, Tham Lang：
+0.349	0.764	0.346	Nguoi co cich cuc nly thuing thuong su nghitp thinh tuu
+0.308	0.744	0.387	khd muon, ngay ch hin rhin cing c6 thvE bi I6 thol co, thoat nhin
+0.308	0.719	0.387	thiy diu dang, nhung thuc ma tinh tinh cis minh tao, ngay ch tnving
+0.308	0.699	0.385	hop “Tir Vi, Thit Sar toa cung phu the, ngwoi phoi ngau cing khd
+0.308	0.677	0.359	ma chiu noi. Menh cich niy c6 mdt s5 difm ding hunu g nhu sau：
+0.346	0.653	0.349	• Yeu duong khd chim, nihung mot khi gip doi tupng viray
+0.308	0.633	0.121	thi ket hon rat nharh
+0.346	0.611	0.346	• Lic yeu duong ko dil, rit co thf ngubi yiu se gay khd
+0.308	0.591	0.172	khin, hofe dot nhien bitn mit
+0.346	0.567	0.349	• NEu khong phai Lly ngubi ngoal qufk, thi clng lly ngudl o
+0.308	0.545	0.064	phuong xa.
+0.346	0.525	0.346	• Sau khi: ket hon, cufe sling rat bin ron, nha hole nol d co the
+0.308	0.503	0.221	la vin de lo lling Lon nhat cia hai nguot.，
+0.344	0.481	0.349	•Thuong than odin tinh tinh cia ngubl phoi ngau that khd
+0.308	0.460	0.385	hitfu. Vi qud yeu vi non trong ngubi ban doi, cho nln sau khi ket hon
+0.308	0.439	0.385	rat cung chieu vo （hoje chdng）. khith ho bitn thinh sur tir hay cop
+0.308	0.416	0.021	chi.
+0.349	0.374	0.344	Cung minh o Thin holc Taft la cung vo chinh dieu, doi
+0.308	0.350	0.182	cung la Thien Co, Thien Luong
+0.346	0.328	0.346	Thong thuing hon nhin cang chjm cing t6t, nfu voi va, hap
+0.308	0.308	0.382	tip. se bi tinh trang "an mau se vo bit'. Thuc ra, ngubi c6 ket chiud
+0.308	0.286	0.385	menh bin dang nay cing khs ip dung cau -duc tse bat dat, vi ct
+0.308	0.264	0.385	thong tha hay ban den chuyin cuti hoi, thi khong biet ban be cing
+0.308	0.242	0.385	tuoi thc da ket hon miy lin roi. Minh cich nay co mjt s6 ditm ding
+0.305	0.219	0.085	hnu g nhu sau：
+0.349	0.199	0.264	• Co nhieu co hgi ket hon vdi ngubi ngoai qu6e.
+0.346	0.178	0.231	- Tinh yeu se phai trii qua nhieu tro ngpil
+0.346	0.157	0.344	- Sau khi ket hon, nam nir vai chinh khing cach nao thu hep
+0.305	0.109	0.021	742
+0.492	0.113	0.200	TRUNG CEAU TU VI BAU SO-TU HOA PHAT

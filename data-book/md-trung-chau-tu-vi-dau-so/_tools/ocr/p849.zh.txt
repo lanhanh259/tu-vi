@@ -1,0 +1,36 @@
+0.146	0.937	0.700	nh:Hoa Khea: cung tam hop ta"Liem Trinh, Tham Lang". lai hoy
+0.154	0.914	0.411	TJ'i Pha Quan"， ma Tu Vi Hoa Quyen.
+0.209	0.895	0.639	Tinh chat c bin cia tinh he nay la -co dbe va hinh khacr；
+0.141	0.872	0.707	：ho min khing thich hop voi ni menh en, ching va con cai deu dE li
+0.140	0.850	0.708	rar Canhan cho rang nen lam nhi phong hay ke that:thori hien dai
+0.138	0.827	0.357	chu vekhiing co hon le chinh thur.
+0.207	0.807	0.643	Dti ngurbi tnring gap soing gi6 Ion, day cing la dac diem cia
+0.139	0.783	0.709	tinh hei nay. cho men mu su thurimg rat hao t6n sirc huc, tinh thin bi
+0.140	0.759	0.402	ap huc rat nang. Ocung Mio thi da hon.
+0.207	0.740	0.641	Nhieu luic de thu gian, giam ap lurc. lai chui vE thich tieu xai，
+0.138	0.716	0.710	ni menh thi cang ning. Neu o Phi Liem dng do. thi mua sim
+0.138	0.693	0.569	cuong rhiet, nhumg mua roi lai thuong khong ding toi.
+0.203	0.672	0.649	Vi Khic abc tpa. Hoa Ki b hai cug Thin hoac Tuat:doi aug
+0.133	0.647	0.719	Ia Tham Lang: cung tam hop la "Liem Trinh, Thien Tudmg" va Tir
+0.137	0.628	0.715	Vi. Thien Phi"， ma Tir Vi Hba QuyEn, Thien Phi Hoa Khoa. d aung
+0.137	0.603	0.715	Thin thi bi Kinh Durong, Da La hoi thieu; i cung Tuat thi d6ng do
+0.135	0.580	0.103	voi Da La.
+0.203	0.558	0.647	Thin va Tuat la Thien La, Dia Vong"， Vi Khic Hda Ki o day
+0.138	0.535	0.715	de bien thanh suy nghi nfng can, nong long muGh dft pha, nhumg
+0.136	0.512	0.361	lai gay them khd khan, phien phirc.
+0.203	0.491	0.647	Tinh he nay con chi vE vi bi trale tri ma c phin img sai laim
+0.138	0.467	0.595	Hien thodi khing hop thori co, do do dE bien thanh that chi.
+0.203	0.444	0.649	Thich Laing phi cing la khuyet diem cia tinh he nay. Thuing
+0.138	0.422	0.598	thuong tin hao tiEn vi ban be, nhung khGng thaly bho dap.
+0.203	0.399	0.649	Cing chi ve hai Uin ket hbn, nen ket honmufn, rhat la nir
+0.138	0.379	0.060	menh
+0.203	0.330	0.647	"Vi Khuic, Pha Quan' ding d6 & hai cung Ti holc Hoi, Vii
+0.139	0.308	0.713	Khic Hoa Ki At se co LAc Ton dbng d6 hoic viy chifu: doi cung la
+0.139	0.286	0.715	Thkin Tubng: cung tam hop la "Liem Trinh, That Sar" va Tir Vi.
+0.139	0.263	0.713	Tham Lang".ma Tie Vi Hba Quyfn. T& hop caic sao co ban da co tinh
+0.137	0.240	0.715	ihait dd via va trhc tro, nhat ba hop tac vti nguti khdc sf co ket cuc
+0.209	0.195	0.643	Neu Vi Khic can Nhaim H6s Kjd cung Hoi, Kinh Duong, Da
+0.141	0.173	0.711	Lo al se o hai cung kE can, thanh Kih Digihp kir, tinh hirh se xiu
+0.141	0.151	0.712	hom o oung Ti. Ngoai vife khong nen hop thc vfi neguti kthhc, otn
+0.142	0.112	0.037	56
+0.456	0.104	0.394	TRUNG CHAL TOVI BAE30 -TANK行W

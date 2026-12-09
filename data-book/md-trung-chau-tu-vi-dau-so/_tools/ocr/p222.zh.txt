@@ -1,0 +1,36 @@
+0.131	0.938	0.070	chuot.
+0.209	0.915	0.647	Tham Lang Hoa Quyen thi can khong gap sat tinh, neu gip
+0.133	0.892	0.723	tir sat, trai lai se chi ve vi thu tac ma pha tai. Tham Lang Hoa Loi
+0.131	0.870	0.725	cain dong thoi gip Hoa Tinh, L.inh Tinh; neu khong, tuy cing chi ve
+0.131	0.848	0.657	co tien nhumg so' luong khong nhieu, lai con de chu6c dao hoa.
+0.211	0.824	0.645	Nguoi sinh nam Than, Ti, Thin, an menh d cung Ti: nguoi
+0.131	0.802	0.725	sinh nam Dan, Nge, Tuat, an menh d cung Nge: deu la Tham Lang
+0.133	0.781	0.725	nhap cung vuong, chi ve tham loi nho, con de bi rac roi kho xir ve
+0.133	0.757	0.723	tinh cam. Tham Lang nhap vuong, ham muon vat chat va duc tinh
+0.133	0.734	0.647	deu nang, neu co cac sao sat, ki cing den thi nhan pham kem.
+0.207	0.690	0.275	•"Tham Lang, Vii Khic"
+0.207	0.668	0.654	"Tham Lang, Vi Khic" dong do d hai cung Siru hoaic Mii，
+0.131	0.645	0.487	xin tham khao d muc"Vi Khic, Tham Lang".
+0.207	0.600	0.509	- Tham Lang doctoa d hai cung Dan hoic Than
+0.209	0.577	0.647	Tham Lang doc toa d hai cung Dan hoac Than, dbi cung at la
+0.131	0.554	0.725	Liem Trinh, cho nen co ngao khi va nhanh tri, thao vat; thich hop lam
+0.131	0.531	0.624	viec trong chinh gidi, hoac dam nhiem chirc vu hanh chinh.
+0.209	0.508	0.649	Tham Lang d cung Dain, neu co sat tinh hoi chieu, chi vE tuoi
+0.131	0.486	0.725	tre da hien dat, dac chi, thong minh nhung chi cao khi ngao, tai hoa
+0.131	0.462	0.727	lao nguc thurong cung den voi su nghiep, phat ma khong dugc lau，
+0.131	0.441	0.725	can phai de nen tam chi, kiem soat hanh vi mdi co the gitr duoc humg
+0.131	0.417	0.195	thinh va yen lanh.
+0.209	0.394	0.647	Tham Lang o cung Than, tubi tre dvong doi gip nhieu gap
+0.131	0.372	0.725	ghenh, trac trd, su nghiep mot doi nho phan daiu gian kh6 ma co，
+0.131	0.350	0.725	nhumg thurong thi sau khi thanh cong da chim dam trong tiru sac, ket
+0.131	0.327	0.723	qua lai quay trd ve that bai. NEu khong co sat tinh, thi tir tay trang
+0.131	0.305	0.723	ma thanh su nghiep Iom, tuy bi nguoi ta chi trich, nhung G mat khac
+0.129	0.282	0.725	cing co nguoi suy ton. Neu cac sao sat, ki, hinh, kiep cing deh, thi
+0.129	0.261	0.725	cing dE bi tai hoa lao ngyc, hoac nem mui kha st dang cay, luru vong
+0.129	0.236	0.109	xir ngudi.
+0.207	0.215	0.645	Tham Lang d cung Dan hoic Than, ua Hoa Tinh, la "Hba
+0.129	0.193	0.725	Tham cach"，gap Linh Tinh thi khong thanh cach. "Hba Tham cach”
+0.129	0.170	0.725	cing chi vE phat dot ngot; gip Loc Ton, Hoa Loc la tot nhat, kh6ng
+0.129	0.148	0.723	gap cac sat tinh khac va Hba Ki, Dla Khong, Dia Kiep, thi co the kinh
+0.129	0.104	0.234	KHAM THIEN GIAM BI CAP
+0.805	0.100	0.039	225

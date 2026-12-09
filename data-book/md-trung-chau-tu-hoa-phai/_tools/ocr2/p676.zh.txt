@@ -1,0 +1,35 @@
+0.313	0.918	0.387	nhjn, co mot nguoi ban doi nhu viy. khing nhing se doe thic ban
+0.313	0.897	0.385	thain na luc hon, ma con co the giam bot ginh ning trong nhitu nam.
+0.354	0.854	0.346	Cung thien di co Nhjt, Nguyit hoic Vin Xuong, Van Khis
+0.313	0.830	0.064	giap cung
+0.356	0.808	0.346	Cung thien di la cung vi thi bach cia cung phu the, ngogi tri
+0.313	0.788	0.387	dai bifu cho tifn bac cin chi v cich doi nhin xir the va ning luc
+0.313	0.768	0.387	laim vifc. Ngubi c6 mfnh cich niy， "mdt nira kia" se co ning Iure lam
+0.313	0.744	0.387	vitc va thu phip gieo w cuc cao, du khong co xuit thin tot, clng sfl
+0.313	0.724	0.387	co bin liinh tay tring lam nen; ro rang o nhifu phuong ditn deu hon
+0.313	0.702	0.390	xa minh tao. Co nguoi ban doi nhu viy cing nhau nb Iue duong
+0.313	0.680	0.387	nhien rat not. mot khi co tranh chi gi voi ho holc khing hop nhau，
+0.310	0.658	0.387	ban be bh con co thE se ding vE phia ho, vi ho thin thong qudng dai，
+0.310	0.636	0.159	chuyen gi cing qufn xuyin
+0.346	0.594	0.346	Cung huynh de hokc cung phu mie c6 Vin Xuong, Vin
+0.305	0.569	0.223	Khic hodc Ti Phu, Hiu Bat giap cung
+0.344	0.549	0.346	Cung huynh df lh cung vi phy mfu cia cung phiu the, con
+0.300	0.525	0.390	cung phiu mlu la cung vi difn trach cia cung phu the; hail cung vi
+0.300	0.505	0.387	niy deu lh vi tri guan trong ding df quan sit gia thf cia "mot nia
+0.300	0.481	0.387	kia". Cung duroe Vin Xuong, Vin Khic hole Ti Phu, Hiru Bit gip
+0.300	0.460	0.387	cung. Ih cung khdh co trong luong. Do d6 nfiu cung huynh de hay
+0.300	0.439	0.387	cung phu miu duze Vin Xuong, Vin Khac hole Ta Phu, Hinu Bse
+0.300	0.416	0.387	gidp cung, thuong thuong ngiim chi "mjt nina kis' co cha me hirul
+0.300	0.396	0.390	Iuc, tham chi lh c6 gia the, co co hoi "chu ria vang' hose "coi ring
+0.300	0.372	0.387	bay"： nhumg, gia the cia minh tao mh sinh voi ho thi co sur chinh
+0.300	0.348	0.074	Iech kha Ion
+0.344	0.308	0.346	Cung huynh de hole cung phu miu vo chinh difu, nhung
+0.303	0.285	0.169	c Dia Khong hojcDiaKifp：
+0.351	0.266	0.328	Toin toan tuong phin voi truing hop trubc, ngiim dhi "md
+0.313	0.244	0.367	ira kia" co gin cinh khong lot, trong qus trinh truing thanh 6
+0.303	0.221	0.387	nhimg ngay thaing aure ki khing dupc yin on. Trong d6, Dia Khong
+0.303	0.199	0.387	via Dia Kitp phin Iim tugng trung cho 'su tring khong voin co".
+0.305	0.177	0.385	nhumg Hoa Tinh hay Linh Tinh lai la "tinh trang phi hao dot ngit ip
+0.305	0.155	0.385	den". Do do, neu cung phu miu hofe cung huynh de la vo chinh
+0.490	0.114	0.200	TRLNG CHAI: TC VIDAIISO -TITHOA PHLA！
+0.303	0.106	0.023	676

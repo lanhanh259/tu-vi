@@ -1,0 +1,37 @@
+0.208	0.920	0.584	voi quan ditm cia Vuong Dinh Chi）. Nu Hoa L6c nhip vao sao 6
+0.208	0.895	0.580	cung minh, y turong co ban la: da tinh, da duc, wa ao tuong: con
+0.212	0.875	0.580	truong hop Loc Ton d cung menh, la chi vie bao thi, co chap nguyin
+0.212	0.850	0.580	tac, ning tam li phong ve. Su phin biet nay tuy hoi so Jurgc, nhung
+0.208	0.832	0.584	co tht chi ra duoc cha khsc nhau cia ching. Vi nga hanh cua Loc
+0.212	0.808	0.580	Ton thubc tha, cho nen co y tuong tinh Iang, bat dong, yin Gn, thich
+0.212	0.785	0.580	tinh ma khong thich dong: con Hoa Loc la khoi nguon cia "duc
+0.208	0.765	0.584	vong". cho nen xu huomng sau khi "Hoa Loe" lh "dong"， vi vay giia
+0.212	0.742	0.253	ching co sw khic bift rat lon：
+0.268	0.720	0.524	Hoa Loc la khoi dhu cia duc vong. khong phai la ket qua: la
+0.212	0.698	0.580	noi ki thac hi vong, nguyen vong, khat vong. cho khong phai la "ket
+0.212	0.675	0.580	qua"， cho nen khong duge vi thay Hoa Loc, thi xem n6 la tien bac.
+0.212	0.652	0.580	Tuy c gisic mong rit dep, nhung khong phai mong tuong nao caing
+0.212	0.628	0.580	thanh hien thuc. Truing hop cung menh co Hoa Loc, la nguoi khong
+0.212	0.608	0.580	dE cho ban than chiu thiet thoi, lic nio caing suy nghi cho bin than，
+0.212	0.585	0.580	tinh cim co tinh xung dong, c6 the co bifiu hitn xust she hon ngubi
+0.212	0.563	0.580	（trir phi cung menh o Thin, Tust la hai cung Thitn La Dia Vong, bi
+0.212	0.542	0.584	kitm che, ndu khong, ngubi co Hoa LAc d cung menh se khong cam
+0.216	0.518	0.580	chiu co don tich mich）： con nguil co Loc TOn d cung menh thi cam
+0.212	0.495	0.580	chiu cfm cd trong sur co don tich mich. Hon Loc o cung menh, bat
+0.212	0.473	0.580	Iufn nhap viho sao ndc, feu khong lien quan den "tien bac"， ma la cd
+0.212	0.448	0.580	mong tuong muon tro thanh “nguol co tfen™， nhung gita mong
+0.219	0.428	0.565	uong va hien thue la mot khoang cich khd xa. Hon Loc d cung pho
+0.219	0.407	0.565	he khong cha ve nguoi phoi ngau c nhitu tien, ma la rat da tinh
+0.216	0.383	0.576	Cang co the luin giai la, tinh chm cua menh tgo chan that hon "mot
+0.212	0.362	0.580	nina kin"： cang c6 the vi "ngubi ay qud nhitu duc tinh ma xiy ra
+0.212	0.338	0.580	tinh trang trin lan, doi tuomg co the da tinh hon menh tgo va caing c
+0.212	0.317	0.201	the se thay long doi da.
+0.271	0.295	0.520	Nhur da biet, Hoa Loc la khoi dau cia duc vong. Cung minh
+0.216	0.273	0.576	c6 Hoa Loc la ngubi da tinh, giau cam tinh, lac quan, dhy tinh nguoi，
+0.212	0.252	0.580	tgo quan he tinh cam nam nir kha nhanh, c6 khuynh huong truing
+0.212	0.228	0.584	thinh soim ve tinh duc, nhung neu ket hon qui som se di gip song
+0.212	0.205	0.580	gi6 tric tro. Day chi la thuat cac y tuong co ban, cin phai can cir tinh
+0.212	0.185	0.580	cin sno Hon Loc di luin giai. Nhung y tuong co ban cia H6a Loc toa
+0.212	0.145	0.584	' Xin xem Lai Thang Chau Ti Hi Dliu Si-Toow Hop phai cia cing tic gis Nguytn
+0.216	0.128	0.063	AnhVa.
+0.494	0.095	0.301	TRUNG CHAU TIVI DAUSO -TEHOA PHAI

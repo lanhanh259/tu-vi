@@ -1,0 +1,33 @@
+0.351	0.918	0.344	2） Lic khning duce nhug ve nifn bec, se c6 "qug nhin"xuat
+0.308	0.897	0.356	hien kip lic, du rat cing quin cing khong sp khing c6 tiin xai.
+0.349	0.875	0.346	（3） C6 co hoi kiem rhifm, Iim them bin thoi gian, neu di lam
+0.308	0.854	0.244	huing luong thi co the tam thim ngoii gic.
+0.349	0.832	0.346	（4） Nguii co Ta Phu holc Hiu Bat o cung tai bach bin ron
+0.307	0.810	0.136	hom nguii binh thuong
+0.349	0.768	0.346	Lic Ta Phu hole Hiu Bit roi vio cung tai bach, con chi vE co
+0.308	0.746	0.387	IhE lam vifc o cip quin Ei trong nghi nghitp rot cubc cing duoc Ien
+0.308	0.724	0.387	chirc vi cao. Niu lasu nghitp tu kinh doanh, thi cong vifc kinh
+0.308	0.702	0.387	doanh se co quan hf voi xi nghitp: nfu l thuong nghitp mlu dich，
+0.308	0.680	0.290	thi chi vE co giao djch nhifu loai sin phiim chu luc.
+0.349	0.616	0.346	Cic sao k trin co khi ning xult hifn 46ng thoi mot holc hai
+0.308	0.593	0.390	sao o cung tal bach. Ngogi tru Dia Kitp, Dia Khong se lam gam do
+0.308	0.571	0.387	man cim cia cic sao khi, holc ndng Iuc kitim ten se kem di, cic sao
+0.308	0.549	0.390	con lgi thuc ra cung co gih tr, doi vot viec giao dkh kiem ten. Vidu
+0.305	0.527	0.390	nhu hai sao Dia Kitp, Dia Khing cing khing din noi qud te: ngudt
+0.308	0.503	0.387	co hai sao nay o cung thi bech, nfu lam nhing nghE nghitp lin quan
+0.305	0.483	0.321	ti ton gibo, thl co the thinh tu hon nguit binh thubng！
+0.349	0.439	0.151	（3） Anh hubng cia ti hou：
+0.349	0.418	0.151	Cung tai bach c6 Hoa Lic
+0.346	0.394	0.349	（1） Duc vong kitm tien khi manh, khat vong ddi voi tien bac
+0.305	0.374	0.205	hoi vurot qud ning Iuc cia bin thin
+0.346	0.350	0.223	（2） Thich co nhieu con duing kitim tien
+0.349	0.328	0.346	（3） Co hol kiimn tifn nhifu hon ngubi binh thuimg, cho nen
+0.305	0.306	0.326	cing c6 nhifu co hoi kiem nhifm Bim thim bin thoi gian.
+0.346	0.285	0.349	（4） Rit biet cach nim difm miiu choe de nhdy vao nghe
+0.305	0.263	0.387	nghitp moi la, co nhifu ki ning kiem tiEn, kitin thirc phong phi，
+0.305	0.241	0.162	nhumg da ma khong chuyin.
+0.346	0.219	0.349	（5 Di ning iuc dim nhitm cing vifc o tuyin diu, gioi lip
+0.305	0.200	0.390	quan be giira vGi ngubi khic, thich hop voi nghe nghifp c6 tinh phyc
+0.305	0.178	0.205	vw. nghifp vu. quan hie cing oing..
+0.346	0.157	0.349	（6） Ban thin co the gin giil, sot sang, va kha soi ndi tong
+0.667	0.106	0.023	231

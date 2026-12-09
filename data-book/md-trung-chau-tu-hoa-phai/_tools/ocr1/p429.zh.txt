@@ -1,0 +1,23 @@
+0.279	0.920	0.420	Cung dien trach phi Hoa Quyen nhap cung tirnir
+0.275	0.898	0.513	O ben ngoii, menh tao c6 luc canh tranh; se xa que huong de
+0.216	0.878	0.190	tim huong phat tritn.
+0.275	0.853	0.513	Con cai co tai ning. co nghie chuyen mon, o ben ngoai dugc
+0.216	0.832	0.104	khang dinh.
+0.271	0.808	0.517	Rat c duyin voi nguoi khac gidi, de co dao hoa quin vio
+0.283	0.743	0.435	Cung dien trach phi H6a Quyin nhap cung tai bach：
+0.279	0.722	0.450	Mua bat dong sdn, phai dua vio bin than de kifin tien.
+0.271	0.695	0.509	Biu tur sding LAp co nghitp lim in, cdm tien trong nhi ra diu tu，
+0.275	0.653	0.446	Cung diin trach phi H6a Quyin nhip cung tit Ach：
+0.279	0.633	0.506	Phin nhitu dua vio bin thin nd luc, nghit nghifp chuyin
+0.279	0.435	0.435	Cung diin trach phi Hba Quyin nhip cung no boc
+0.279	0.412	0.502	Tu gidip minh roi nguoi mol gitip minh, c the phat huy se
+0.238	0.390	0.494	romg cia minh, duoc nguwoi ta xem trong, rft co luc canl trar
+0.297	0.368	0.353	ino du nhitu ban be, dugc ban be ton trong.
+0.290	0.323	0.428	ung din trgch phi H6a Quyin nhap cung quan Los
+0.283	0.305	0.494	Phin nhitu dua vao nghiet chuyin mon va tai nang di mu
+0.219	0.282	0.554	sinh, kha vit va, dong ho ba con co the giup vin sing i6p co nghiep.
+0.271	0.260	0.513	Phin nhieu se duroc ban be khaic gidi tro luc, khith dbi song
+0.212	0.235	0.543	tint cam hoac hin nhan xay za nhftur chuyen phiten phikc, rdic roi.
+0.275	0.195	0.279	Cung dien trach tr Hoa Quyin：
+0.279	0.172	0.509	Ngubi trong nha c6 rhitu y kitin, ua tranh quyien, khong hoo
+0.491	0.127	0.297	TRLNG CHALTEVI DAL SO-TEMOA PHSI

@@ -1,0 +1,35 @@
+0.133	0.937	0.702	chu ve cuocdon Phan rineu Jeu bi kinh teap luc. he co hanh ing.
+0.131	0.916	0.708	thr bi kinh te gion han, khien khong the dat dugc h hump Neu.o
+0.131	0.894	0.708	them Hoa Tinh, Linh Tinh dong do. thi day la diem hunmg sp tu
+0.133	0.873	0.713	thuong thurong viec sip thianh Lai hong: gAp Thien Nguyer Thwm
+0.131	0.851	0.545	Hu. Am Sat, thi dhvui vE co the suy nhuoc, benh hoan.
+0.207	0.829	0.637	He Via Khic Hoa Ki, Ti Vi trong nhom sao "Tir Vi Tham
+0.133	0.808	0.715	Lang” i se Hoa Quytn, n viy tinh tih kho khan kinh w thuring
+0.133	0.786	0.715	thaurong do ham mubn quyin luc giy ra, bieu hien & khuyrh huring
+0.131	0.763	0.460	lunc balt song timn va khuynh huing Ling phi.
+0.207	0.740	0.645	Vi Khic Hoa Ki o hai cung Ti hokc Hoi,ram menh bht bpi ve
+0.133	0.719	0.343	hon rhin, chi vE vo king quyen.
+0.209	0.674	0.382	40. THAM LANG （can Qay Hoa KG）
+0.207	0.631	0.645	Y nghia co ban cita Tham Lang Hia Ki la doet tinh. Vi viy.
+0.133	0.607	0.719	nhe thi khdng nhur li tuing ning thi cim thiy tric tro wE tam li
+0.133	0.585	0.530	Nhung thoing thuring, chang bi Non thit we vit ctat.
+0.211	0.562	0.643	Tham Lang Hoa Ki mang Lsi biat loi co tinh chat kha Gn hoa
+0.133	0.540	0.723	thuing chi la tranh cai Gn ao, hoic timn trang khong yin, tam trang
+0.131	0.517	0.686	khing yin co hikc keo dai, vi viy menh tao de di tim sr kich thich.
+0.209	0.494	0.649	Tham Lang vin di co y vi trang sirc, trang hoing lam dang：
+0.133	0.472	0.725	Hoa Ki se Lam mait phep lich sur. hoac co pham dirc khong tot. Co lus
+0.131	0.448	0.725	cing la trang sikc, trang hoing, lam dang hhing duoc nhur h turing.
+0.131	0.426	0.723	Cung dien trach ma gep Tham Lang Hoa Ki, di ton nhieu tifn cing
+0.131	0.404	0.725	khong cach nio stie sang hop y, hoic sla sang tay dop niung dabd
+0.131	0.381	0.097	ra rung
+0.209	0.358	0.641	Lic giao te thi tac, anh hutng cile Them Laeg Hoa Ki mang
+0.127	0.336	0.726	Lai se la tin tiEn mot cach vi ich ding bifn md lirg toecmi de md
+0.131	0.313	0.713	dein, kthGng durpc ban be chu p. cing khlng dhuroc newbi te Bol li bie
+0.131	0.289	0.064	slng-
+0.209	0.272	0.628	Lic co cac sao dio boa hole chc seo ktioun vn dfeeg 4 Thee
+0.131	0.247	0.705	Lang Hoa Ki la bifu trveg cho biflu dian nehef ttreft, bafu hitm bdn
+0.131	0.225	0.674	thin trong giao tE rtveg khbng xiy ra su cd co tinkh chht dho hoa.
+0.211	0.204	0.628	Tham Lang Hba Ki cing chui ve vit via, co dic tinth "khding co
+0.129	0.179	0.708	viec gi ding mh ck phhi bon be bfin ron'. king hame mredin teo dumsg
+0.129	0.157	0.706	S nghitp aoc ning thuring khong ho nehi dfhn gin fird, sio sn kiel
+0.136	0.108	0.232	IDLAM THRDN GLAM II CAP

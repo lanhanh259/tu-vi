@@ -1,0 +1,37 @@
+0.199	0.935	0.283	1.7.5. Dinh nghia 12 cung
+0.199	0.917	0.648	Tinh ban cua Dau Sa tong cong co 12 cung, doi voi tinh chat
+0.120	0.891	0.728	cia 12 cung, dinh nghia cua phai Trung Chau hoi khac voi cac phal
+0.121	0.860	0.099	nhu sau：
+0.199	0.844	0.652	- Cung menh: Luan doan ve tinh cach chi yeu cia menh lao.
+0.123	0.820	0.730	co khuynh hurong thich hop voi nghe nghitp, duyen phan vingvt
+0.123	0.795	0.730	than the nao, dinh cach cuc cia nguoi nay cao hay thap, va xu huong
+0.122	0.767	0.240	chung cia menh van.
+0.201	0.748	0.654	- Cung huynh de: Luan doan tinh cam gita anh em, co duos
+0.125	0.724	0.730	tra luc hay khong. dong thoi cing co the luan doan moi quan he voi
+0.125	0.696	0.307	ding su trong nghe nghiep.
+0.201	0.676	0.656	- Cung phu the: Luan doan nen ket hon som hay muon, khai
+0.125	0.652	0.736	quat vi tuong mao va tinh cach dac trung cua nguoi phoi ngau, tinh
+0.125	0.626	0.290	cam va quan he hon nhan.
+0.203	0.604	0.658	- Cung tir ni: Luan doan con cai nhieu hay it, tinh cam gia
+0.127	0.580	0.734	menh tao voi con cai, sinh con cai co thuan loi hay khong, turong lai
+0.125	0.558	0.735	cua con cai dai khai nhu the nao, trong qua trinih truong thanh co
+0.127	0.532	0.405	hifn tupng hung hiem gi hay khong.
+0.203	0.508	0.658	• Cung tai bach: Luan doan khuynh huong chi yeu cia hinh
+0.127	0.485	0.738	thirc co tien bac, nhu thu nhap co' dinh （chinh tai）， thu nhap bat ngo
+0.125	0.461	0.740	（thien tai）， tien cia do kinh doanh lam an ma co, dong thdi co the
+0.125	0.437	0.721	luan doan van the tai lfc cia doi ngudi, xen co dai dao hay khong
+0.203	0.414	0.659	-Cung tat ach: Luan doan ve sirc khoe, nhu dE mac benh g，
+0.127	0.391	0.735	co quan nao trong ngudi yeunhat, va cd bi tai nan bat ngo hay
+0.127	0.366	0.526	khong, co gip chuyen gi nguy hiem hay khong.
+0.203	0.343	0.663	•Cung thien di: Luan doan vE nang luc thich ing vdi su they
+0.127	0.320	0.737	doi cia hoan canh, bao g6m thay ddi hoan canh sang va hoan canh
+0.127	0.296	0.737	cong tac, xem co tdit hay khong; tham chi co the luan doan vE nhing
+0.127	0.273	0.257	tao ngo trong lic di xa.
+0.205	0.247	0.657	：Cung Biao hiru: Xura goi la"cung nd boc"， lusn doan vi mo
+0.129	0.225	0.733	quan he giia menh tao voi d6ng su ngang vai va ngvoi duci guyan
+0.129	0.202	0.735	xem co dac Iuc hay khong,co bi d6ng su hay nguai durdi quyen bin
+0.129	0.182	0.146	ding khong.
+0.205	0.154	0.657	- Cung su nghiep: Xua goi la "cung quan Lac"， luan doin
+0.129	0.131	0.734	khuynh huong Phat trien cua su nghiep, nen phat trien theo huny
+0.129	0.107	0.734	nao. Vi du nhu menh tao nen sing lp su nghifp hay la di lam dns
+0.129	0.069	0.241	KHAM THIEN GIAM BI CAP

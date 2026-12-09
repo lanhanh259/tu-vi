@@ -1,0 +1,35 @@
+0.160	0.931	0.715	hanh ding deu lien quan den chuyen tai phu. Neu cung menh eap t
+0.158	0.911	0.717	hop san nay thi cs the ngudn tien tai thinh vurmg, nhug ang tiec la
+0.158	0.890	0.717	drung phic din:vi vay chi la difn tupg tinh than ham muon cau tai
+0.158	0.868	0.483	ma thai trong thu t chang thu hoach due gl.
+0.232	0.847	0.641	Den nam Qu Hoi （1983）， cung phic dire cia luru nien la
+0.156	0.826	0.719	Thicn Dong Hta QuyEn, Cu Mon Hoa Ki, bi Kinh Dummg, Fa lncin
+0.154	0.804	0.721	nguyen cuc chifu xa. Cap sao Kinh Duong, Da La nay con gieu hoi
+0.152	0.782	0.723	voi Kinh Durog, Da La cia dai van. kha co luc, cho nen y niem ciu
+0.150	0.760	0.725	tai trong dau co khuynh hurdng lam quyth, camg lam quyen thl cang
+0.150	0.737	0.448	pham sai lam, do do da tifm phuc hoa can.
+0.226	0.715	0.649	Den nam Gidp Ti （1984）， day la nam cung phic dire cia luu
+0.148	0.693	0.727	nien co cung t6 hop sao vei cung phu the cin dai vin, tire "Song
+0.144	0.671	0.733	tring hinh ki" giap "Vi Khuc, Thien Turing". Vi vat dur qua mt
+0.146	0.647	0.729	ma mang lai tai ach. Cung tat ach cang xau te （ban doc thir tu minh
+0.144	0.626	0.729	quan sat phi tinh cia nd xem sao）， the la khong nhimg bin than bi uy
+0.142	0.602	0.733	hiep sinh mang （dby la difm img cia cung tat ach, bdi vl cung tet ach
+0.142	0.581	0.735	ding thdi cing luan dobn vE tai hoa） ma ngudi nha cing bi uy hiep，
+0.142	0.557	0.733	cung difn trach cia luru nien la Thai Duong song Hoa Ki xung khdi
+0.140	0.535	0.735	"Thien Ding, Cu Mon" Hba Ki. （day la difm img cua cung diln
+0.139	0.514	0.074	trach）.
+0.218	0.491	0.659	Mot niem sai Ifm co the dln den tinh than bi dn vat. Cho
+0.136	0.467	0.739	nen khi quan sat cung phiic durc, ngudi nghien ciru Dau S6 nen canh
+0.136	0.443	0.614	gidc va phdi luru y phuong phbp tranh ne. （Xem hinh 301）
+0.133	0.379	0.651	5.5. BI QUYET DOAN MENH CUA VUONG DINH CHI
+0.211	0.334	0.665	Ban doc can luru y, theo Vuong Dinh Chi, phai Trung Chau co
+0.129	0.311	0.743	phong cach doan menh kha dic biet, thurbmg chn cir vao tinh thain
+0.127	0.289	0.747	cua menh tpo （cung phic dirc）， dgo "xu cat t hung"， va nhan manh
+0.125	0.264	0.577	sy quan trong cia nb luc hau thien de dua ra lot glal.
+0.207	0.241	0.666	Dau S6 co the luan doan xu huong van the ten thien （thien
+0.123	0.217	0.752	van） cua mbt ngubi, nhung quyet dinh nhimg tao ng6 thuc te trong
+0.121	0.196	0.754	cuoc doi mot ngutri con co "dia van" va"nhan vAn". "Dia van" co
+0.119	0.172	0.760	quan he den boi canh xi hei, ditu nay ch nhln khong klem most
+0.117	0.150	0.758	duoc. Nhung "nhan vfn" thi khong phail vay. MBi ch nhan deu chiu
+0.476	0.098	0.401	TRUNG CHAU TU VI BAU BO-TAM HOP PHAI
+0.111	0.084	0.041	732

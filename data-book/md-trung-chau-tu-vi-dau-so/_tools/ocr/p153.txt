@@ -1,0 +1,36 @@
+0.207	0.938	0.158	3.2.6. Lưu diệu
+0.205	0.915	0.084	- Bác Sĩ
+0.207	0.894	0.649	Chủ về thông minh. Ưa các sao phụ tá, có thể trợ giúp khoa
+0.133	0.868	0.144	cử công danh.
+0.205	0.847	0.086	- Lực Sĩ
+0.207	0.827	0.476	Chủ về quyền thể; ưa Hóa Quyền đồng cung.
+0.203	0.802	0.148	- Thanh Long
+0.203	0.782	0.345	- Chủ về hỉ sự. Năm Thìn rất cát.
+0.203	0.759	0.119	- Tiểu Hao
+0.207	0.736	0.643	Chú về hao tài; gặp sát tinh, nên đề phòng rơi mất, đánh mất.
+0.203	0.712	0.156	- Tướng Quân
+0.207	0.690	0.649	Chủ về uy phúc. Cung mệnh của lưu nhật mà gặp nó thì chủ
+0.131	0.667	0.097	về đắc ý.
+0.205	0.647	0.111	- Tấu Thư
+0.207	0.623	0.649	Chủ về chuyện mừng liên quan đến văn thư. Kiện tụng mà
+0.133	0.600	0.242	gặp nó thì có thể thắng.
+0.203	0.578	0.115	- Phi Liêm
+0.205	0.555	0.339	Chủ về nói xấu, gièm pha, đố kị.
+0.201	0.534	0.111	- Hi Thần
+0.205	0.509	0.651	Chủ về hi khánh (chuyện mừng). Cũng chủ về lần lữa, kéo
+0.131	0.488	0.043	dài.
+0.201	0.465	0.125	- Bệnh Phù
+0.205	0.440	0.382	Chủ về tai nạn bệnh tật, kèm thị phi.
+0.201	0.419	0.109	- Đại Hao
+0.205	0.395	0.651	Chủ về phá tán hao tài, khó thừa kế tổ nghiệp; cũng chủ về
+0.133	0.375	0.493	mất đỗ. Gặp đào hoa thì chủ về tai họa sắc tình.
+0.201	0.351	0.132	- Phục Binh
+0.205	0.328	0.398	Chủ về ngầm hao tốn, lần lữa kéo dài.
+0.203	0.306	0.128	- Quan Phú
+0.207	0.282	0.651	Chủ về khởi kiện, kiện tụng, kị hội hợp với Thất Sát, Bạch Hổ,
+0.133	0.262	0.246	Tang Môn, Điếu Khách.
+0.205	0.238	0.144	- Tướng Tinh
+0.207	0.215	0.651	Chủ về võ quý (quý hiến bằng võ nghiệp), đắc ý. Lưu nhật
+0.135	0.194	0.364	mà gặp nó, chủ về thần thái hồ hởi.
+0.133	0.148	0.041	156
+0.464	0.148	0.392	TRUNG CHÂU TỪ VI ĐẦU SỐ - TAM HỢP PHÁI

@@ -1,0 +1,34 @@
+0.138	0.937	0.637	Kinh Durong, Linh Tinh, hoac gap Hba Tinh, Da La moi ding.
+0.211	0.894	0.157	- Nguyen vin：
+0.216	0.872	0.322	月朗天门于亥地，登云职掌大权，
+0.216	0.853	0.622	Nguyet ling thien mon o. Hri din, ding win chitc chaeing taiquysen，
+0.211	0.828	0.142	- Dich nghia：
+0.216	0.806	0.637	Thai Am d cung Hoi goi la"Nguyft lang thien mon". hoan 16
+0.138	0.783	0.337	hanh thong. nam gitr dai quyen.
+0.211	0.762	0.115	-Chigiai：
+0.216	0.739	0.639	Ngubi sinh vao ban dem, Thai Am d cung Hoi, la cung menh，
+0.136	0.718	0.283	lai dugc cat hba va sao l6c.
+0.211	0.672	0.158	-Nguyen vin：
+0.216	0.651	0.175	月曜天梁女淫贫.
+0.214	0.628	0.372	Nguyet dieu Thien Lucong nie dam ban.
+0.211	0.606	0.142	- Dich nghia：
+0.214	0.584	0.550	Thai Am, Thien Luong, chi vE nir menh dam, ngheo.
+0.211	0.561	0.115	-Chigiai：
+0.216	0.539	0.637	Ngubi sinh ban ngay, Thai Am lac ham & cung Ti. lai gwp sat
+0.138	0.518	0.540	tinh, hoac cung phic dirc gip sat tinh, thi khong t6t.
+0.209	0.471	0.158	-Nguyen vin：
+0.216	0.449	0.277	太阴落陷，夜生人伤母刑身.
+0.214	0.428	0.507	Thai Am lacham,da sinh nhan thuong mau hinh the.
+0.211	0.404	0.140	- Dich nghia：
+0.214	0.384	0.637	Thai Am lac ham, nguti sinh vao ban dem, chii vE bat lpi cho
+0.137	0.360	0.105	meva vg.
+0.209	0.338	0.118	- Chi giai：
+0.214	0.317	0.634	Ngudi sinh vao ban dem lay Thai Am lam chi tinh, vi viy
+0.137	0.294	0.183	khang thich hgp.
+0.209	0.249	0.158	- Nguyan van：
+0.216	0.227	0.345	太阴落陷且化忌，日生人随娘过继.
+0.211	0.206	0.587	Thai Am lac him thd hoa ki, nhat sinh nhan tiy nurong qua kE.
+0.207	0.182	0.144	•Dich nghia：
+0.211	0.161	0.634	Thai Am lac ham ma con Hoa Ki, nguti sinh ban ngiy theo
+0.133	0.117	0.234	KHAM THIEN GIAM BI CAP
+0.797	0.113	0.041	$∞

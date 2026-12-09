@@ -1,0 +1,39 @@
+0.309	0.915	0.245	QUÝ TI THIÊN DI GIAP NGỌ | TẠT ACH
+0.591	0.915	0.186	AT MUI TAI BACH BINH THAY
+0.506	0.892	0.052	71 Quin
+0.717	0.847	0.059	DNHDA
+0.230	0.833	0.074	sis Oese Oan
+0.219	0.778	0.138	ĐIẾN TRẠCH TẢN MÀO
+0.643	0.777	0.138	PHU THẺ MAU TUAT
+0.227	0.753	0.030	hits
+0.223	0.710	0.316	PHÚC ĐỘC CANH ĐÂN | PHỤ MÁU TÂN SƯU | MẸNH
+0.736	0.712	0.041	KINC
+0.223	0.697	0.056	вий інет
+0.506	0.697	0.063	w sie Lod
+0.643	0.697	0.067	Safee Trinh
+0.219	0.685	0.063	Thiia Laon
+0.509	0.687	0.033	ma l
+0.647	0.683	0.063	TRAR LAN
+0.476	0.628	0.048	H. 37
+0.275	0.587	0.283	Xin phân tích mệnh bàn như sau:
+0.275	0.565	0.283	(1) Ý nghĩa cơ bản của Hóa Khoa:
+0.275	0.545	0.230	- Chú về thi cử, công danh.
+0.275	0.520	0.208	- Thông minh, học rộng.
+0.286	0.498	0.465	Chủ về danh tiếng, danh vọng, trọng sĩ diện, thanh bạch
+0.286	0.477	0.494	Bình ổn, thuận lợi, nho nhã, thiện duyên, chất phác, sự
+0.216	0.453	0.576	trường về lập kế hoạch (công tác kế hoạch), Lộc và Khoa đêu thuộc
+0.216	0.430	0.576	về thiện duyên, thích cho ra, vui với điều thiện, có hàm ý cái sáng
+0.216	0.410	0.576	xua đuối cái tối, trong thuận cảnh thì mình hay giúp người khác, lúc
+0.216	0.387	0.379	gốp nghịch cảnh thì có người đến giúp mình.
+0.275	0.365	0.472	- Chủ về quý nhân giải nguy, có liên quan đến sức khỏe.
+0.271	0.343	0.520	- Phong độ, phong tinh, quan tâm, quý trọng, nhớ chuyện cũ,
+0.216	0.322	0.580	hòa mục (phong độ: phong thái của hành vi, cử chi biếu hiện bên
+0.216	0.300	0.576	ngoài của phái nam; phong tình: vẻ phong nhã và tình cảm hàm súc
+0.216	0.278	0.201	bên trong của phái nữ).
+0.275	0.255	0.413	(2) Cung mệnh phi Hóa Khoa nhập cung phu thẻ:
+0.275	0.235	0.509	Là tinh duyên với đổi tượng hôn phối khá đẹp, sẽ hướng dẫn.
+0.216	0.212	0.572	quan tâm chăm sóc người phối ngẫu, là quý nhân của người phối
+0.216	0.190	0.572	ngẫu. Khoa chủ về quý nhân, nhập cung phu thê, dễ phạm đào hoa
+0.216	0.168	0.576	hoặc có người thứ ba xen vào. Khoa nhập cung phu thê chiếu cung
+0.216	0.122	0.152	KHÂM THIỂN BÍ NGHI
+0.751	0.112	0.030	647

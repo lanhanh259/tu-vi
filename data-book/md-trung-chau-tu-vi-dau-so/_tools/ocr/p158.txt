@@ -1,0 +1,38 @@
+0.209	0.936	0.458	Còn cung thân, theo thuyết thông thường
+0.133	0.914	0.528	đoán sự phát triển hậu thiên của người đó. Nếu cu
+0.131	0.892	0.577	thân cũng cát, đương nhiên cuộc đời nhiều thuận lụ
+0.133	0.869	0.647	cung mệnh cát, nhưng cung thân không cát, thì giống như ki.
+0.133	0.847	0.721	đẹp, nhưng lúc điêu khắc đã xảy ra sai sót, do đó làm giảm đẹp. Ne..
+0.133	0.824	0.721	cung mệnh không cát, nhưng cung thân lại cát, thì giống như đá đẹp
+0.133	0.802	0.721	mà gặp người thọ điêu khắc giỏi, khiến đá thành vật quý. Nếu cung
+0.133	0.780	0.721	mệnh không cát, cung thân cũng không cát, thì cũng giống như gỗ
+0.133	0.759	0.721	xấu không được điêu khắc, đời người đương nhiên giảm sắc, chỉ có
+0.131	0.735	0.723	thể khéo vận dụng đại hạn và lưu niên, lấy nỗ lực hậu thiên để bố
+0.133	0.711	0.051	cứu.
+0.211	0.689	0.643	Thông thường người mới học Đâu Số chi lấy tính chất các sau
+0.133	0.666	0.721	của cung mệnh để làm đối tượng quan sát tinh bàn. Thực ra không
+0.133	0.644	0.719	phải vậy, đại hạn có cung mệnh của đại hạn, lưu niên có cung mệnh
+0.133	0.622	0.719	của lưu niên. Thảy đều căn cứ vào những điều được thuật ở tiết này
+0.133	0.600	0.148	để luận đoán.
+0.211	0.577	0.641	Như trong hình 50, cung mệnh của tinh bàn ở cung Sửu, có
+0.133	0.555	0.721	các sao "Tử Vi, Phá Quân", khi luận đoán, đương nhiên sẽ căn cứ
+0.133	0.532	0.719	tính chất của các sao ở tam phương tứ chính hội hợp với "Từ Vi, Phá
+0.133	0.509	0.721	Quân" của cung mệnh để luận định. Lúc 2-11 tuổi, cũng dùng các
+0.133	0.486	0.721	sao của cùng một cung để luận đoán; nhưng còn phải thêm vào các
+0.133	0.464	0.721	lưu diệu thuộc cung này. Như cung can của bản cung là Đinh, cho
+0.133	0.442	0.721	nên Lưu Lộc ở cung Ngọ; Lưu Dương ở cung Mùi; Lưu Đà ở cung Tỉ;
+0.136	0.419	0.719	Lưu Khôi ở cung Hợi; Lưu Việt ở cung Dậu; Lưu Hóa Lộc là Thái
+0.136	0.397	0.719	Âm; Lưu Hóa Quyền là Thiên Đồng; Lưu Hóa Khoa là Thiên Cơ;
+0.136	0.375	0.717	Lưu Hóa Kị là Cự Môn. Lại vì, cung chi là Sửu, cho nên Lưu Mã ở
+0.132	0.351	0.115	cung Hợi.
+0.211	0.330	0.643	Lúc 32-41 tuổi, đại hạn đến cung Giáp Tuất, tuy là cung từ nữ
+0.133	0.307	0.717	của tinh bàn, nhưng lúc này không phải xem con cái, mà là lấy nó
+0.133	0.284	0.717	làm cung mệnh của đại hạn, tức Thái Dương đóng ở cung mệnh của
+0.133	0.263	0.717	đại hạn. Lần lượt theo thứ tự đi nghịch mà sắp xếp 12 cung đại hạn:
+0.131	0.239	0.719	lấy cung Dậu làm cung huynh đệ của đại hạn; cung Thân làm cung
+0.133	0.217	0.717	phu thê của đại hạn; cung Mùi làm cung tử nữ của đại hạn... Căn cử
+0.133	0.194	0.715	can chi của cung Giáp Tuất mà tìm Lưu diệu. Như Lưu Lộc ở cung
+0.135	0.172	0.713	Dần; Lưu Dương ở cung Mão; Lưu Đà ở cung Sửu... cho đến Lưu
+0.133	0.150	0.715	Mã ở cung Thân. Rồi mang các lưu diệu kết hợp với các sao vốn bài
+0.136	0.105	0.232	KHÂM THIÊN GIÁM BÍ CÁP
+0.797	0.102	0.045	161

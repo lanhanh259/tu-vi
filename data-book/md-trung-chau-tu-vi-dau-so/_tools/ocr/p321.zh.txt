@@ -1,0 +1,35 @@
+0.138	0.937	0.577	trong va ung ho. co the tro nen giau co, hoac phat phuc.
+0.214	0.914	0.643	Thien Turong co Ti Vi dong do, cang chu ve co dia vi cao.
+0.138	0.892	0.255	durgc nguoi nguong mo.
+0.211	0.871	0.643	Thien Tuong co Vu Khic dong do, chu ve a nuoc ngoai dugc
+0.136	0.849	0.236	nguon tien tai bat ngo.
+0.211	0.826	0.643	Thien Tuing co Vu Khic va Pha Quan vay chieu, chi ve it
+0.136	0.804	0.717	duyen voi nguoi dan den thanh bai bat nhat, nen nhan nai sang lap
+0.136	0.782	0.253	su nghiep hay git ngha.
+0.209	0.759	0.647	Thien Tuong khong nen co Dia Khong, Dia Kiep, Dai Hao，
+0.136	0.738	0.719	Kiep Sat hoi chieu; neu khong se chi ve gip nhieu song gid, trac tro
+0.133	0.715	0.719	d noi xa. Neu co Kinh Duong, Da La, Hoa Tinh, Linh Tinh, Thien
+0.136	0.694	0.717	Hinh hoi chieu, thi chi vE o noi xa de bi hoa, bi tieu nhan ham hai; co
+0.133	0.670	0.505	sao cat hoa giai, cing chi ve it duyen voi ngvoi.
+0.209	0.626	0.187	（12）Thien Luong
+0.209	0.604	0.633	Thien Luong thu cung thien di, o noi xa dugc nguoi kinh ne.
+0.209	0.581	0.645	Neu doc toa d hai cung Ti hoac Hoi, hoac d cung Than co
+0.136	0.559	0.719	Thien Dong dong do, chi ve d noi sinh ra chi chi va bon ba vat va，
+0.136	0.537	0.719	khong bang di xa d tha hurong, thi trai lai, se phat phic. Rat wa dugc
+0.136	0.515	0.719	Hba Loc, Hoa QuyEn, Hoa Khoa hoi chieu, chi ve d nudc ngoai co
+0.136	0.492	0.283	the thanh danh lap nghiep.
+0.209	0.469	0.645	Thien Lurong thi cung thien di d Ngo, cing wa di xa, nhumg
+0.133	0.448	0.719	Thien Luong ma d cung do nay thi de bi tieu nhan do ki; khong nen
+0.133	0.424	0.721	co xuat dau lo dien, cing khong nen phe binh sai lam cua nguoi
+0.133	0.404	0.062	khac.
+0.209	0.381	0.645	Thien Co va Thien Luong cing thi cung thien di, chi vE co
+0.136	0.358	0.717	nhieu co hoi di xa, nhung d ben ngoai se gip nhieu bieh dong, khieh
+0.136	0.337	0.419	menh tao bat an, khong bang o que nha.
+0.209	0.315	0.647	Thai Duong va Thien Luong dong do, chi vE thanh danh d
+0.136	0.292	0.721	que ngudi; thich hop theo nganh y dugc, phap luat, kE toan, hoic
+0.136	0.270	0.222	nghien ciru khoa hoc.
+0.211	0.249	0.645	NEu Thien Luong va Hoa Ki dong do, chi vE xuat ngoai se bi
+0.136	0.225	0.721	nhieu dieu tieng thi phi; neu lai gap tir sat tinh hoi chieu, xuat ngoai
+0.136	0.202	0.526	se co tai hoa, con chi va bi tieu nhan ngam ton hai.
+0.133	0.112	0.043	324
+0.472	0.117	0.384	TRUNG CHAU TU VI BAU SO -TAM HOP PHAI

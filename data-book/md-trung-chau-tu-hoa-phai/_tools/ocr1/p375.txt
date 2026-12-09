@@ -1,0 +1,33 @@
+0.212	0.920	0.576	tài năng và nghề chuyên môn của minh để mưu cầu lợi ích; nếu họp
+0.212	0.898	0.502	tác làm ăn cũng có thể chỉ lấy nghề chuyên môn ra hùn hạp.
+0.275	0.853	0.446	Cung tài bạch phi Hóa Quyền nhập cung huynh đệ:
+0.271	0.832	0.517	Biết kiếm tiên, khá lao tâm lao lực, phải cho ra trước, phấn
+0.212	0.812	0.580	đấu và cạnh tranh, mới kiếm được tiền; tiền kiếm được đem ra lo cho
+0.212	0.785	0.576	sinh hoạt gia đình, còn có thế giúp vốn cho anh chị em; thái độ đối
+0.212	0.765	0.550	xử vói bạn bè hơi cao ngạo, còn xem thường cấp trên hay ông chủ.
+0.271	0.718	0.435	Cung tải bạch phi Hóa Quyền nhập cung phu thẻ:
+0.275	0.697	0.509	Thường không thỏa mãn mức thu nhập hiện có, sẽ tìm cách
+0.216	0.677	0.569	khai mở "tài lộ", cho nên sẽ có nhiều sự nghiệp, có nhiều công việc.
+0.216	0.653	0.576	Có thể giao tiên cho người phối ngẫu quản lí, giữa mệnh tạo với
+0.212	0.630	0.580	người phối ngẫu thường có ý kiến nghịch nhau, nhưng vẫn có thế
+0.212	0.612	0.580	giao lưu cảm thôngcho nhau; mệnh tạo sẽ quản thúc phối ngẫu,
+0.212	0.587	0.580	nhưng cũng sẽ quan tâm chấm lo và nghe theo kiến nghị của người
+0.216	0.565	0.097	phối ngâu.
+0.275	0.520	0.409	Cung tải bạch phi Hóa Quyền nhập cung tử nữ:
+0.283	0.498	0.502	Có thế hợp tác làm ăn với người khác, cũng có thế đầu tư bã
+0.223	0.478	0.561	tộng sản; sau khi kiếm được tiên sẽ tái đầu tư, sẽ mua tậu nhà cửa.
+0.212	0.453	0.580	mua nhiều bất động sản. Tiêu xải nhiều tiền trong chuyện giao tế thủ
+0.216	0.430	0.572	tạc, hưởng thụ; cho con cái (đã lớn) tiên tiêu xài, có thể dùng danh
+0.216	0.412	0.216	nghĩa con cái để giữ tiên.
+0.275	0.365	0.260	Cung tài bạch tự Hóa Quyền:
+0.271	0.343	0.520	Có dục vọng tiên bạc rất mạnh, thích nắm quyền tài chính.
+0.212	0.320	0.580	năng lực kiếm tiên không tê, nhưng rất có tham vọng, hơi bị tinh
+0.216	0.298	0.576	trạng "mắt nhìn cao mà tay với không tới", tôm lại phải trái qua sóng
+0.216	0.277	0.576	gió trắc trò, nỗ lực phấn đấu, cạnh tranh với người khác mới có
+0.216	0.255	0.576	thành quả; có cơ hội kiếm được một số tiền lớn, nhưng tiêu xải tiên
+0.216	0.232	0.572	không biết tiết chế, vì hưởng thụ, phô trương mà tiêu xài rất nhĩều
+0.216	0.212	0.572	tiên; trong xã giao, ưa tranh hơn thua, khoa trường; sống với người
+0.216	0.188	0.576	phối ngẫu cũng có tinh trạng phô trương, hơi thiếu tự tin. (Xin xem)
+0.216	0.165	0.312	thêm mục liên quan trong chương 6)
+0.216	0.098	0.030	276
+0.494	0.102	0.297	TRUNG CHÂU TỨ VI ĐÂU SỐ - TỪ HÓA PHẢT

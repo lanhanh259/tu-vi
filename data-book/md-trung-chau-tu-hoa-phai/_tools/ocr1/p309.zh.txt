@@ -1,0 +1,34 @@
+0.216	0.918	0.572	Nhung neu Hoa Ki cia cung minh va cua cung phu the thanh trang
+0.216	0.898	0.572	thai doi aung xung nhau thi con goi la "Oin Than Ki". chi ve vo
+0.216	0.875	0.572	chiong lbi qua tieng lai, traich moc nhau, cii va nhau. Neu H6a Ki nay
+0.216	0.853	0.572	xuat hien d tuyen phu quan, thi vg chong cai nhau din gia, nhung
+0.216	0.832	0.572	khong nhat dinh se li hon; mu6n biet ho cai nhau chuyen gi thi phai
+0.212	0.808	0.327	xem cung nio phi H6a Ki dE giai doin.
+0.275	0.765	0.264	5.4.9. Sich Ma Ki （Tur Ma Ki）
+0.275	0.722	0.509	"Sach"折 co nghia la "boe ra, tach ra". Vi tri H6a Ki nay xay
+0.216	0.700	0.572	ra la d dit Tir Mi, tire roi vao 4 cung, Din, Thin, Ti. Hoi, nen con goi
+0.216	0.678	0.572	la "Tu Ms Ki". Hinh thai cia no la Hoa Ki Inim sinh］ roi vao cac
+0.216	0.655	0.572	cung Tir ma, hoke thien can cia 4 cung niy co tu hoa, deu goi la
+0.216	0.632	0.572	“Sach Mi Ki"， chi ve bon ba, vit va. Neu cung nay la cung luc than.
+0.216	0.610	0.572	Iay turong:gin shau thi it mi xa nhau thi nhieu, hon nGra, t6t nhat la
+0.216	0.588	0.572	nin gin nhau it mi xa nhau nhitu, nitu khong gin nhau lau rat dz
+0.216	0.563	0.572	xhy ra xung dOt. NEtu Sich Mi Ki xdy ra dcung menh, Ih g tuong: cin
+0.219	0.542	0.569	phai roi xn que huong, bon ba viit va o ben ngohi, hon nia doi vdi
+0.216	0.518	0.572	ngubi nhi phin nhieu co cich tro; o cung phu the, thi vo chiong it o
+0.216	0.498	0.472	gin nhau; d cung ditn trach thi phifu bac, xa que huong.
+0.275	0.455	0.186	5.4.10. Nhap Kh6 Ki
+0.271	0.410	0.517	Chc cung Thin, Tust, Sinu, Mui goi la “Ti M6 Kho"， neu co
+0.216	0.388	0.572	Hoa Ki ［nam sinhJ toa thd, nhung lai khong c6 tu hda. goi la "Nhip
+0.216	0.365	0.572	Kh6 Ki". T6 hop Nhap Kh6 Ki khong duoc lai tu hoa, tu hda thi
+0.216	0.343	0.572	khong co tien. Nhap Kh8 Ki co y tuong: gitr tien, tfen vho; nhitu vat
+0.216	0.322	0.572	vi, vi vay, co tien hay khong cing deu phai no lurc kitim tien, co xay
+0.216	0.298	0.572	ra chuyen hay khong cang deu phai quan tam, cho nin con goi la
+0.216	0.278	0.572	Khiem Trai Ki. c6 him y Ia "mdc no". Nhur lic o cung luc than, tirc la
+0.216	0.255	0.572	Iuc than nay no luc kitimn tien, con menh tao nho vay ma dugc lpi：
+0.216	0.233	0.572	neu bicung phu the, sau khi kat honingubi phai nghlu se mang tien
+0.216	0.212	0.572	din, hose sau khi kat hon ngubi phai ngau na Iuc kitim tien cho
+0.216	0.188	0.572	manh tao tieu xai. Nfu khong phai d cung luc than, thi menh tao tait
+0.216	0.167	0.572	phai no Iue kitin tien; ndu d cung diin trach, la y tuong: ginh ning
+0.216	0.145	0.572	sinh ke gia dinh, menh tao phai kiem tien de nudi gia dinh, hoic vi
+0.216	0.092	0.033	310
+0.491	0.098	0.297	TREING CHAU TI VI DA! SO-TEHOA PHAI

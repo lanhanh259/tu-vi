@@ -1,0 +1,60 @@
+0.209	0.937	0.140	• Dich nghia：
+0.214	0.916	0.641	Tir Vid Ti Ngo, dugc tam cat hba Khoa Loc Quyen hoi chieu
+0.138	0.895	0.181	thi rat la dac biet.
+0.211	0.871	0.113	- Chu giai：
+0.214	0.848	0.464	Tir Vid hai cung Tihoic Ngo la cach cuc tat.
+0.209	0.804	0.156	- Nguyen vin：
+0.216	0.781	0.347	紫微男亥女寅宫，壬甲生人富贵同，
+0.213	0.759	0.616	Tir Vinam Hoi ni Dan cung, Nham Gitp sinh nhan phii quyj dong.
+0.209	0.737	0.142	-Dich nghia：
+0.214	0.714	0.643	Ti Vi, nam menh d cung Hoi, nir mfnh & cung Dan, ngudi
+0.138	0.693	0.622	sinh nam Nham hay Giap deu phi quy. （Xem hinh 149, 150）
+0.209	0.670	0.117	-Chigiai：
+0.211	0.647	0.623	O day laiy trring hop duoc Lae Tin cing bay dein la phi quy.
+0.144	0.604	0.076	THIENDI
+0.146	0.597	0.162	TONEPRH eimh Khoa！
+0.320	0.603	0.082	TATACH
+0.505	0.603	0.080	TAI BACH
+0.628	0.604	0.037	MUI
+0.679	0.603	0.060	TUNO
+0.786	0.602	0.053	THAN
+0.324	0.591	0.111	Thita pbng hdm
+0.511	0.590	0.113	va Khde midu （Ki）
+0.682	0.589	0.117	Thli Durongnhdn
+0.324	0.579	0.092	TutAm ham
+0.511	0.578	0.099	Tam Lang mit.
+0.684	0.579	0.090	Cy Mds mila
+0.144	0.536	0.086	GIAO HGU
+0.263	0.535	0.043	THIN
+0.326	0.532	0.070	VIdy ！：
+0.681	0.535	0.077	PHU THE
+0.797	0.533	0.043	DAU
+0.324	0.517	0.216	Nam menh sinh nam Nham
+0.682	0.523	0.119	Thitn Tutng ham
+0.144	0.467	0.093	SUNGHIEP
+0.251	0.467	0.055	MAO
+0.388	0.471	0.216	Chi ve pha guy song toin
+0.682	0.467	0.092	HUYNHBE.
+0.778	0.467	0.064	TUAT
+0.146	0.454	0.113	Litm Trinh ahan
+0.679	0.455	0.106	Thita Ce midu
+0.144	0.441	0.115	Phh Qulo wrog
+0.679	0.441	0.134	Thite Lomg vems
+0.144	0.398	0.160	DIEP'PRCH DAN
+0.324	0.398	0.160	PHGCDUCst
+0.503	0.399	0.076	PHU MAU
+0.641	0.399	0.025	TI
+0.680	0.399	0.055	MENH
+0.803	0.398	0.039	HOI
+0.680	0.386	0.140	Te Vi nmmg （Quyte）
+0.680	0.375	0.093	Thlk Sut binct
+0.680	0.363	0.057	Lac T&a
+0.454	0.324	0.076	H.149
+0.207	0.281	0.159	-Nguyen van：
+0.214	0.260	0.347	紫徽卵百劫空煞，多为脱俗出象人，
+0.209	0.238	0.594	Tie Vi Mio Dau Kip Khong Sat, da vi thoait tuc xuat gia nhan.
+0.207	0.215	0.142	- Dich nghia：
+0.207	0.195	0.641	Tir Vi d hai cung Mao hoic Dau gap Kifp, Kh6ng, sat tinh，
+0.135	0.171	0.403	phan nhieu la ngudi xuat gia thoat tuc.
+0.135	0.112	0.231	KHAM THIEN GLAM BI CAP
+0.795	0.109	0.041	•

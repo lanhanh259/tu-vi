@@ -1,0 +1,36 @@
+0.212	0.920	0.576	tu Hoa Ki, bat luan la o "nga cung" hay "tha cung" deu nhu nhau, se
+0.212	0.898	0.580	khish cho cung nay va doi cung gap phai hoa hai va bi xung kich: do
+0.212	0.878	0.576	cing la noi, dein cung han phu mau co the gip tai wong ve sirc khoe
+0.212	0.853	0.108	va quan phs.
+0.275	0.833	0.517	Bay git chang ta lai quay ve chi de Thien Luong H6a Loc 6
+0.212	0.812	0.576	cung ditn trach cia dai van. Thien Luong chang phai la "tai tinh”.
+0.212	0.790	0.576	mi la sao chi ve cong chinh liem minh, Thien Luong khong c6 H6a
+0.212	0.768	0.580	Ki vi ban than no da co him g"hinh khac". La gidm sat dai nhan ma
+0.216	0.745	0.576	loi khoi niem tham lam lim xing, bit ke la tham Jam hay shic tinh, co
+0.212	0.725	0.580	ket cfu niy tit nhien se xay ra chuyen thim kin, nhat la Thien Luong
+0.212	0.703	0.409	Hoa Loe thi hoi co chit bat kha tur nghi. nhur sau：
+0.268	0.680	0.524	• Thien Luong Ii hoa than cia chinh nghia, nhu vay Thien
+0.212	0.657	0.394	Luong Hoa Loc se kho trinh mang tinh thi phi.
+0.271	0.633	0.517	• Trong vi du nay cang co the giai thich la thi phi da doan，
+0.216	0.613	0.264	caing co rhc roi vie vin de loi ich，
+0.268	0.590	0.524	•Trong vi du niy, neu khong co Van Khic, Thien Dieu dong
+0.212	0.570	0.580	cung, thi khong dinh dfn dho hoa va tinh duc; nhung nflu co sao dbo
+0.212	0.547	0.498	hoa dong cung, nhur viy e rang se la "tinh ngay ma li gian”.
+0.271	0.502	0.517	Nhu cic ban di biet, cung huynh de co mot dia vi quan trong
+0.216	0.480	0.572	khac, ngoai viec dai bidu cho anh em, dd Ia lam clu noi de kitn 10p
+0.212	0.458	0.576	quan he gita ve chiong hay gita ban be trai gui, vio gita cung menh
+0.216	0.435	0.572	vh cung phu the la cung huynh de. Cung huynh de con la cung vikhi
+0.216	0.413	0.576	s6 cia cung tat ich, lic co the mic benh ning, neu luc d6 cung
+0.212	0.392	0.580	huynh de cia dai van hay luu nien cd cit tinh tu tap, thi khong co tro
+0.212	0.368	0.576	ngai gi lon: nfu cung quan Ibc cia nguyen cuc hodc cung quan I0c
+0.216	0.348	0.532	cia dai van co khi tht cuc manh, la chi vt co stic siing rit manh.
+0.275	0.327	0.517	Cung thien di co Hda Ki hodc co hung tinh, duong nhien la co
+0.216	0.305	0.576	chuyen, nhumg ntu cac sao d qung.vi khi sf （cung phu the） cia cung
+0.212	0.282	0.576	thien di kha cit tuing, thi co the chi kinh sp ma khong nguy hiEm
+0.212	0.262	0.576	hodc gAp nan co the hoa giai duge tai ach. Duong nhien, chuytn
+0.212	0.238	0.580	nguy nan cia cung thien di se c cach giai quyet, co the xem xet o
+0.216	0.218	0.572	cung phic dire de bitt. Vi cung phic dic la cung vi giao dich cia
+0.216	0.195	0.572	cung thien di, la cung vi hien ra dau mai. Tren Ia thuat ve phuong
+0.216	0.173	0.572	phip vin dung hoat ban, vi du nhu lic cung tat ach xay ra sur ca，
+0.208	0.145	0.580	Cui% vi sloo dich cia no la cung dien trach, nftu trong cung din
+0.216	0.108	0.149	KHAM THIEN RI NGH

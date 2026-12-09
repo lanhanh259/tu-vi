@@ -1,0 +1,26 @@
+0.305	0.909	0.387	tinh phat ra ngoai va chi s6 1Q cao hay thip: cing xem hinh dang
+0.305	0.891	0.387	ngi quan, dien mgo be ngoii, lh noi the hitn tinh di truyin ro nhat
+0.305	0.865	0.192	cho nen goi la "cung tuing mgo.
+0.346	0.845	0.349	• Cung phu mau la cung vi tat ach, cing la cung vi ban the
+0.305	0.825	0.390	khi cung thien di lip thhi ac, ding de xem cin co Nic o bin ngoai：
+0.305	0.803	0.390	co lien quan den co hbi phit trifn o bin ngoti va in tuong cia minh
+0.305	0.781	0.108	tgo noi nguoi khAc
+0.344	0.759	0.351	• Cung phu mdu lh cung vi tai bech khi cung no boc Iap thai
+0.305	0.739	0.390	cvc; ding de xem ban be co ning Iuc thi chinh hay khong. Cung no
+0.305	0.717	0.390	boe cing Ih cung vi ching sinh tuing. phim Qpi ching khong dkc
+0.305	0.695	0.390	dinh trong xi hoi deu thufr vE no. Cho nin tal bach cia xa hoi o
+0.305	0.673	0.390	cung phu mbu: cung phu mfu con lh not tu tip nhing khsch hang
+0.305	0.652	0.390	tieu tien, luic lujn dodn vE su nghitp, Ioi nhujn ting gidm the nbo thi
+0.305	0.630	0.387	no la cung trong difm: phim mo tifm, mo cia hing ty kinh doanh
+0.305	0.606	0.195	thi cung nly khong duoe b xung！
+0.346	0.586	0.346	• Cung phu mau lh cung vi tur nur kni cung quan loc Lap thall
+0.308	0.567	0.382	auc: IGc xem vE su nghitp, no thi vE co cliu chi nhinh, cong ti con
+0.305	0.545	0.390	Cung tir ni cing Ih cung vi hoat d0ng giao tE pham su nghitp phat
+0.305	0.525	0.390	trien ra ben ngoui uu hay lit deu xemn cung phu mlu, vi vay cung
+0.305	0.502	0.295	phu miu lh cung vi quan he cong ong vE su nghitp.
+0.344	0.480	0.351	• Cung phu mlu lh cung vi phu the khi cung dien trach Iip
+0.305	0.458	0.336	thhi cpc. Cung dien trach chi vE kho, nhi cta, bit dfng stn.
+0.346	0.436	0.349	- Cung phu mlu la cung vi huynh de khi cung phic dikc Ip
+0.305	0.414	0.390	thai cuc, ding de xem li tuing, quan nifm thinh hay bai, unu lift the
+0.305	0.392	0.026	nio
+0.305	0.109	0.077	THIEN CO LUAN

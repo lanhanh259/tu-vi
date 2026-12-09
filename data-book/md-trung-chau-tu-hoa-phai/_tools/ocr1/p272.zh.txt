@@ -1,0 +1,29 @@
+0.740	0.915	0.041	THAN
+0.327	0.860	0.033	THIN
+0.751	0.860	0.030	DAL
+0.327	0.798	0.033	wAO
+0.468	0.735	0.033	s0u
+0.480	0.675	0.048	H. 13
+0.275	0.630	0.513	Neu cung nio do phi Hoa Loc, Hoa Quyen, hay Hoa Khoa
+0.216	0.610	0.569	nhu tren, cang goi la "Cach Gife Sit". Nhung Hoa Ki chi ve bifn
+0.216	0.588	0.569	dong. Ih dich mi dot niien dtin, Jic xemn vih tai I0e thi tali dot nhien
+0.216	0.565	0.569	dtn, nhung co thi phi, duoc nhung vit va. Con Loc chd vi tai loe dein
+0.216	0.545	0.572	dl dang nhe nhiang: Quyin thi cha vt duoe tai Hoe mnh vit vii cin di
+0.216	0.522	0.569	bi tranh chip: Khoa thil chi ve dhie thi Joc nhe co quy nhin tuonig tro.
+0.216	0.500	0.572	Chc cung khic ctr theo d6 ma suy ra, lly cung chie df dodn hifn
+0.216	0.475	0.572	tuong gi dot nhien xdy ra. Vi du nhur Cu Mon odit Ti Mi, cang gol
+0.216	0.455	0.572	Ia "Chch Gidc Sar"， thuong dot nhien xay ra thi phi, cude dil de phat
+0.216	0.433	0.569	dot ngot, cing cha ve dich ma bon ba, di xa hay ra ngohi deu la
+0.216	0.408	0.387	quyet dinh dot ngot, khong Lip ki hoach trubc，
+0.275	0.368	0.513	5.3.2. Y ngbia cia hifn turgng cung huyrh af vh cung tii
+0.216	0.347	0.119	bgch phi hoa
+0.271	0.302	0.513	Ha Lac Dich li c thuyat "tam dong luing di" （ba giding nhau，
+0.216	0.282	0.572	hai khic nhau）， lay vi tri st cua Ha D8 va Lac Thur de so sanh si eri
+0.216	0.258	0.569	s6"1". "3"， "5" deu tuong ding nin goi la "tam dong"； con "luing
+0.216	0.238	0.572	di" ta vitris6"2" cia Hi Da la vi tri s6 "g" cia Lac Thur, vavitri ss
+0.216	0.217	0.349	"4" cua Ha Di la vi tri s6 "7" cia Lac Thu.
+0.275	0.193	0.513	Liy s6 trong Dau S8 dE n6i. “1"+"3"4"5"."g"， Cain la "thien".
+0.216	0.172	0.569	"thien" la “1"； Khon la"dja"， "djn" 1a "3"； Kftn Ja"nhan"， "nhan" 13
+0.216	0.148	0.572	“5"；"thien nhan hop rhat" la “1"+"5"=6.Them vao thinh "thien dia
+0.216	0.112	0.152	KHAN THIEN BINGHI
+0.747	0.108	0.033	273

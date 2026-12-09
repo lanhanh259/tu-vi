@@ -1,0 +1,37 @@
+0.131	0.935	0.425	3.2.TOM TAT VE CHU TINH Hi KI
+0.211	0.890	0.187	3.2.1. Chinh difu
+0.209	0.869	0.084	-Tir Vi
+0.211	0.845	0.647	La chi tinh cia Bac Dau, am tha, hoa "ton quy"， la chi quan
+0.131	0.823	0.045	l6c.
+0.214	0.800	0.647	Ua cac sao cat, wa nhat la Thien Phi, Thien Tuong; ua d ba
+0.133	0.777	0.485	cung Siru, Mui, Ngo; kid hai cung Thin, Tuat.
+0.211	0.754	0.647	Ghet cac sao hung, ghet nhat la Tham Lang, Pha Quan; khong
+0.133	0.730	0.349	ki Hoa Tinh, Linh Tinh, That Sat.
+0.211	0.709	0.647	Cat thi chi ve do luong, hung thi chi ve de nhiem xau; co the
+0.133	0.685	0.168	hoa giai tai ach.
+0.209	0.666	0.123	- Thien Ca
+0.211	0.641	0.647	La sao thuoc Nam Dau, am moc, hba "thien" （kheo）， la chi
+0.133	0.618	0.113	huynh de.
+0.211	0.595	0.626	Ua cac sao cat; wa d cac cung Ti, Ngo, Mao, Dau, Dan, Thin.
+0.211	0.573	0.585	Ki cac sao hung, ki nhat la Cy Mon; ki d cung Siru, Mui.
+0.211	0.550	0.647	Cat thi chi vE tri tue, hung thi chi ve mo turong, kheo difu
+0.133	0.528	0.049	hoa.
+0.207	0.505	0.156	-Thai Duong
+0.211	0.484	0.647	La chi tinh cia Trung Thien, durong hba, hba "quy"， la chi
+0.133	0.458	0.100	quan Loc.
+0.211	0.438	0.648	Ua cac sao cat, nhat la Thai Am; va d cac cung Mao, Thin, Ti，
+0.133	0.414	0.058	Ngo.
+0.211	0.392	0.647	Ki cac sao hung, ki nhat la Cu Mon; ki d cac cung Dau, Tuat，
+0.131	0.368	0.088	Hoi, Ti.
+0.209	0.347	0.647	Cat thi chi ve phach luc, hung thi chi vE phi hoa; kheo bao
+0.129	0.323	0.076	dung
+0.207	0.302	0.121	• Vi Khic
+0.209	0.280	0.569	La sao cia Bac Dau, am kim, hba"tai"， la chi tai bach.
+0.209	0.258	0.645	Ua cac sao cat; ua nhat la Thien Phi, Thien Tudng, Van
+0.129	0.234	0.727	Xurong, Van Khic; Igi cho nguoi sinh vao nam Ti M6, ngubi sinh d
+0.129	0.211	0.166	hubng tay bac.
+0.201	0.190	0.653	Ki cac sao hung, ki nhat la Pha Quan, Hoa Tinh, Linh Tinh；
+0.131	0.167	0.723	khong sq Kinh Duong, Da La: bat loi cho ngvdi sinh & hubng dong
+0.131	0.145	0.060	nam.
+0.131	0.100	0.236	KHAM THIEN GIAM BI CAP
+0.801	0.095	0.045	I45

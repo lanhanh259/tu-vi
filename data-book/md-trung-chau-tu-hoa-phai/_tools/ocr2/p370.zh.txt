@@ -1,0 +1,37 @@
+0.308	0.918	0.387	thinh ngubi hbo sing la ngay thing dit khos, c6 luc hanh ding, co
+0.308	0.896	0.385	tinh deo dai va phan ing min titp, thuing thuing la ngubi thong
+0.310	0.875	0.379	minh, sbi nai, con c6 difn mao bat phim, biet quan sit sle mit va lo
+0.310	0.854	0.382	noi cia nguoi khac, miing mom ianh lot, rat biet noi chuyen. Do
+0.308	0.832	0.387	long ham mu6n hitu biet va thitn phi cia Tham Lan, phin nhitu
+0.308	0.808	0.387	menh tgo se co nghE chuyin mon hay so Inuing dic bift vE nghe
+0.305	0.790	0.110	thust holc van hoc
+0.344	0.768	0.351	Mot dic tinh Khic cia Tham Lang la chi vE truing sinh, Nic
+0.305	0.746	0.387	dkc tinh nay hieh 16, menh tao se rat thich tim hifu thule thin tien.
+0.308	0.722	0.387	Thong thuing mh noi, bat ke tam phuong hfi hop voil chinh tinh
+0.308	0.702	0.385	nbc, chi cin co Dia Khone, Dia Kifp nhbp cung minh, deu ot lam
+0.308	0.680	0.387	gidm yfu nhu cfu vit chat cia -Tir Vi. Tham Lang' mi chuyin sang
+0.308	0.658	0.385	phuong difn sinh thSn. Neu glp them Kinh Duong, Di La, Hoa
+0.308	0.635	0.387	Tink, Linh Tinh d5ng d6, se co khuynh hudng phat trin vE phuong
+0.305	0.611	0.387	dien ton gibo （ton gido nho cing duoc, khing chi rieng Phat giho, vi/
+0.308	0.591	0.385	diy la khuynh hubng tim sy an ii tim h6n），. cho nin c5 nhin con noi
+0.310	0.567	0.382	Ti Vi cur Mio Diu co th sit tinh, Dia Kifp, Dia Khong dong cung
+0.308	0.546	0.385	phin nhifu lh su ting thoit tuc”（極局即器，粉空四熬，多再既好之備
+0.308	0.524	0.385	Cur cur Malo Dfn, Kifp Khing ti sat, da oi thodt tpc chi ting）. "tlng"
+0.305	0.500	0.295	trong chch cuc nay cing chi bfc situ phim thodt tyct
+0.346	0.456	0.323	*Ti Vi, Thien Tubng" thd mfnh o cung Thin holc Tuit
+0.346	0.434	0.349	*Ti Vi. Thien Tuing" thi minh o cung Thin hofe Tuat, o
+0.305	0.412	0.387	cung Thin unu hon o oung Tuit Hai cung Thin Tuit, trong Tir Vi Dau
+0.308	0.391	0.385	S6 goi lh Thien La, Dia Ving, Bat cir sao ndo roi vdo hai cung vi nay
+0.308	0.369	0.385	cing deu giing nhur roi vio ving bin Liy lt, cin phai hao ton rat
+0.308	0.343	0.387	nhifu sic lurc mnotl thost ra duoc nol mdt cich nuong doi, thodilt ra
+0.308	0.323	0.385	duoe diu khing phai li hang ngubi tim churine Tir Vi 6 hai cung
+0.308	0.301	0.385	nay se ding cung voi Thitn Tuing, Thitn Tuing lh quan pho ts del
+0.308	0.281	0.385	vuong, chuing qubn Sin ti de phit hifu lenb, Tir Vi md durpc &in ti tdirc
+0.308	0.261	0.385	h vua duroe quin thin cing nhin va tuin theo, nhumg vi "Tir Vi，
+0.308	0.239	0.385	Thien Tuing" roi vao cung Thin hobe Tuat la cinh kh6 khan, nin
+0.308	0.217	0.387	khong cach nao tao tac, do d6 hai cung vi nay rat la bat loi doi voi Ti
+0.305	0.197	0.023	V：
+0.346	0.173	0.346	- MGt la, tuy Tir Vi durpe iin Thitn Tuing nhumg khong xung
+0.305	0.153	0.387	pha duroe sur han che cia cung vi nen di diy tinh than chinh nghia
+0.308	0.106	0.021	370
+0.495	0.109	0.197	TRING CHU TO NI BAU SO -TC HOA PHAI

@@ -1,0 +1,38 @@
+0.216	0.920	0.572	trong cung han Iuu nien khong co ti hoa ［nam sinh］， ti h6a ［dail
+0.216	0.900	0.572	vanl, vi tir hba ［luru nien］， thi trong Iuu nifn nay it xay ra su kifn dac
+0.216	0.877	0.572	bift: di trong cung c6 Kinh Duong va hung tinh khic tu tap, nhumg
+0.216	0.853	0.572	cac hung tinh nay khong co khi nang gay ra bio tap. Nhung neu ti
+0.216	0.832	0.572	hoa cia luru nguyet co co hpi nhap vao cac sao d cung han Juru nien，
+0.216	0.810	0.572	thi se kich dong hung tinh cia hung tinh, nhung thoi gian se khong
+0.216	0.787	0.572	qus dai, han ki chi mot hai ngay, cho nen nhieu lic tinh khi cia
+0.212	0.765	0.472	menh tao gidng nhur phat cuong, sau d6 binh tinh tro lail
+0.271	0.743	0.517	Lic gap hung tinh o cung han luu nien, co the noi do La then
+0.216	0.722	0.572	chdt quan trong de luin dodn. Neu khong co them luc tac dong cia
+0.216	0.702	0.572	sao tir hba nio, thi luru nien niy vin & trong tinh trang "thang bing".
+0.216	0.678	0.572	khong din nbi xiy ra sur c6. Vidu, t hoa cia nim Binh Tuat la Thien
+0.216	0.655	0.572	DOng Hoa Loc, Thien Co Hoa Quyin, Vin Xuong Hoa Khoa, Liem
+0.216	0.635	0.572	Trinh Hoa Ki: thay deu khong o trong cung han Iuu nien; tir hoa ldai
+0.216	0.610	0.572	vin］ vi tir hoa ［nam sink］ deu khong nhip vao, vay nim do se troi
+0.216	0.588	0.572	qua mot cach binh Iing, di trong aung c Linh Tinh hay Hoa Tinh
+0.216	0.565	0.572	cang vay. Nhumg 12 nim sau tikc la nim Mju Tuit, vi cang di sang
+0.216	0.543	0.572	can cung dai vin 10 nim khac; lic do tir hoa ［luu nien］ cua can Miu
+0.216	0.522	0.572	c co hoi nhap cung, vi vay Juru nien d6 se khong binh Iing nhurnim
+0.216	0.498	0.572	Binh Tuft, nhung d6 Ia van tot Ifin nhau hay bi chuyen xfu xung
+0.216	0.477	0.572	kich, thi phai xem xet sao nio hoa, va tr hon nao da tao ra hieu dng
+0.216	0.453	0.041	nay.
+0.271	0.432	0.517	Thong thuing nguoi moi nghien cinu Tir Vi Dliu S6 se bi
+0.216	0.412	0.572	hung tinh khiing b6, khi thay sno H6a Ki thi sg si xay ra su c5 bit an，
+0.216	0.388	0.572	thue ra, co ldic sur ton tai cia hung tinh la dong luc Jam cho tinh thin
+0.216	0.367	0.572	phtin chlin va cd tinh kich thich; con su xuat hien cia H6a Ki nhieu
+0.216	0.345	0.483	ldic co y nghia Ia "thu vio"， "gilr gin ket qua cua H6a Loc.
+0.487	0.323	0.026	*
+0.271	0.292	0.513	Nhur chc ban di biet, di chc sao trong cung gidng nhau，
+0.216	0.268	0.572	nhung cuc nga hanh khic nhau van khifn cac sao co db.tfc dung
+0.216	0.247	0.572	khae nhau. Lay cac sao d cung menh lam vi du, trong cung menh co
+0.216	0.223	0.572	cic sao khic ding cung khien chinh tinh bi anh huong, lam bien doi
+0.216	0.203	0.572	tinh chat cia n6. Nhat la lac c6 ti hba, se cuing hba tinh chait cia
+0.216	0.178	0.071	sao nay.
+0.275	0.158	0.513	Lay Pha Quan thi minh & cung Ngo lam vi du （Anh tinh
+0.216	0.135	0.569	nhap mitu cach）/ y tuong thong thuong ia co chi kitih, tinh hap tap，
+0.216	0.095	0.030	678
+0.487	0.102	0.297	TRUNG CHAU TI VI DAU SO-TIHOA PHLAI

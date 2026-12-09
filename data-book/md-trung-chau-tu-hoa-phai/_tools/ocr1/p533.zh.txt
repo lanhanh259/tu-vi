@@ -1,0 +1,36 @@
+0.212	0.918	0.576	trong menh ban Tir Vi Dau S6 la nhimng mat xich lien hoin, mbi mot
+0.216	0.895	0.572	cung ngoai tinh chat thong thuong theo y nghia cia ten goi, con co
+0.216	0.873	0.572	cong dung va luc tac dong khac & tang "huyen nghia". Cho nen cung
+0.212	0.852	0.576	nao cing quan trong nhu cung menh, boi vi noi cho cing thi cung
+0.216	0.828	0.572	menh cing chi la mot trong 12 cung. doi voi minh ban no cing chi
+0.216	0.808	0.572	chiem ti le la 1/12: neu lic luan menh chi xem xet cac sao d cung
+0.216	0.785	0.193	menh Ia qua thien lech.
+0.275	0.763	0.509	Dsi voi cung menh, cung no boc la mot "tha cung" trong che
+0.219	0.742	0.565	cung Iuc than: Xet o ting huyin nghia, cung no bic Ia dai bifu cho
+0.216	0.718	0.572	nhimng ngubi （bao gbm than hiru, bac cao nien, ngubi ngang vai va
+0.219	0.697	0.565	ngudi nho tudi） co dnh hubng ti cubc s6ing cia menh tao, cho
+0.219	0.677	0.565	khong chi la nhimg ngubi d chp dubi hay IGp van boi. Xet d phuong.
+0.216	0.653	0.572	difn cung no bde la cung vi tai bach cia cung tir nd, thi day la "lop
+0.216	0.630	0.572	vin boir: con xet o phuong dien cung phu miu lh cung vi tai bach
+0.216	0.610	0.572	cia cung nb boc, moi la"bac truing boi". Nhung ve"thai do" ban be
+0.216	0.587	0.528	doi dsi voi minh tqo thi phai phan tich cic sno d cung phu mau.
+0.275	0.543	0.242	（1） Cung no boc tu H6a L.oe
+0.275	0.520	0.513	Tinh cia chc sao d cung no boc chi ve ca tinh, nghe nghitp.
+0.216	0.498	0.572	tham chf th dia vi x& hoi cia ban be. Eo la ditm tuong nhin qua la co
+0.216	0.477	0.572	the doin ra, hien tugng cung no boc tur hoa cang giong nhur tinh cia
+0.216	0.455	0.572	chc sac, co ditu, ditm trifu cuia tur hoa la y tugng: vho thoi khdc
+0.216	0.435	0.572	"then chor lien can dihn viin de Ioi hai, ban be c the la thinh ngudi
+0.216	0.412	0.572	gay ra "ric roi". Mudn biet ldic binh thuimg thai do ho doi dai vdi
+0.216	0.388	0.572	menh tao the ndo, co the cin cir cic sao d cung phu mau. Nhimg vin
+0.216	0.368	0.572	de nhur, mire d6 than tinh va Ifu ben cda moi gino du gita menh tao
+0.216	0.345	0.572	voi ho, khi d6 tiet thio cia ho, ho co thanh tuu hay khong, v.v.. deu
+0.219	0.323	0.565	c the xem xet tir chc sao d cung tir nir de luan dodn. Noi mot cach
+0.219	0.303	0.565	khsc, trong lurong cia ho doi voi menh tao, la do chc sao d cung tur
+0.216	0.282	0.119	nir dinh doat.
+0.268	0.258	0.520	DuGi day la cac y tugng co bain cia tnring hop cung n6 boc
+0.216	0.237	0.104	tur H6a Loc：
+0.271	0.215	0.517	（1） Truong hop cung no boc c6 Hoa Loe （nam sinh）， la chi ve
+0.216	0.192	0.572	menh tgo giao du voi ban be khd ning hiu. Truong hop chi co mot
+0.216	0.170	0.572	minh Hoa LAc ［nam sinh］， Ia y tugng: co phiin trong mong vao ban
+0.216	0.148	0.572	be; noi mot cach tuong doi, ban be da tinh da duc hon minh tao：
+0.491	0.105	0.297	TRUNG CHAL TEVI DAU SO -TETHOA PHAD

@@ -1,0 +1,30 @@
+0.275	0.918	0.513	Người phối ngẫu là con nhà có gia giáo, đối xử vui vẻ với cha
+0.212	0.895	0.576	mẹ của mệnh tạo, quan hệ rất tốt với bậc trưởng bối, có thế được cấp
+0.212	0.873	0.576	trên để bạt, nâng đỡ; thích hợp làm biệc trong cơ cấu lón như cơ cấu
+0.212	0.852	0.223	công hay cơ cấu giáo dục.
+0.275	0.807	0.253	(4) Cung phu thê phi Hóa Kị:
+0.275	0.762	0.375	Cung phu thê phi Hóa Kị nhập cung mệnh:
+0.271	0.740	0.520	Tốt nhất là mệnh tạo nên kết hôn muộn, kết hôn sớm thường
+0.279	0.632	0.401	Cung phu thê phi Hóa Kị nhập cung huynh đệ:
+0.275	0.612	0.513	Người phối ngẫu khó hòa hợp với anh em bạn bè của mệnh
+0.212	0.588	0.580	tạo, con đường giao lưu cảm thông giữa vụ chồng dễ bị đứt đoạn
+0.216	0.565	0.572	giữa chứng. đây là cuộc hôn nhân không được chúc phúc; sau kết
+0.212	0.545	0.576	hôn sinh kế gia đình dễ bị rơi vào cảnh khó khẩn; trước khi kết hôn
+0.212	0.522	0.580	cũng gấp nhiêu sóng gió trắc trở, hoặc khó có hôn nhân; sự nghiệp
+0.212	0.498	0.212	làm ăn không thuận lợi.
+0.275	0.453	0.219	Cung phu thê tự Hóa Kị:
+0.283	0.432	0.498	Người phối ngẫu có tính tình thẳng thần, nhưng thiếu tự
+0.219	0.412	0.565	in, hơi bi quan , dễ chuốc oán với tiếu nhân, thể chất yếu, nhiêu
+0.212	0.385	0.580	bệnh đau, không trợ lực được cho công việc hay sự nghiệp của mệnh
+0.212	0.365	0.580	tạo. Mệnh tạo có duyên bạc với hôn nhân, khó tim được đối tượng
+0.212	0.343	0.580	kết hôn, có khả năng sẽ không có hôn nhân, sau kết hôn dễ xáy ra
+0.212	0.320	0.580	tinh trạng đồng sàng dị mộng , thường vì chuyện nhỏ mà cải và, hôn
+0.212	0.298	0.569	nhân khó hạnh phúc. (Xin xem thêm mục liên quan trong chương 6)
+0.275	0.252	0.375	Cung phu thê phi Hóa Kị nhập cung tử nữ:
+0.275	0.232	0.513	Người phối ngẫu quản tâm lo liệu cho con cái thái quá, gây
+0.212	0.208	0.584	áp lực lớn cho con cái, tạo ra sự ngăn cách giữa hai bên, cách xử sự
+0.212	0.188	0.580	không được tốt đẹp; người phối ngẫu không thích ngồi đợi ở nhà,
+0.216	0.165	0.576	thường ra ngoài, đi xa. Lúc đi ra ngoài mệnh tạo nên cần thận, dễ xảy
+0.212	0.143	0.580	ra sự cố giao thông. Sau kết hôn gia đình không yên ốn, dẻ có người
+0.216	0.098	0.030	356
+0.498	0.100	0.290	TRUNG CHẢU TỬ VỊ ĐẦU SỐ - TẾ HÓA PHÁI

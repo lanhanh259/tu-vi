@@ -1,0 +1,37 @@
+0.212	0.920	0.572	the mieu ta diing chan tuong sur thuc. Cac ban co the dya vao cac y
+0.212	0.900	0.572	tuong co ban ma ching toi da thuat de kitn lap quan niem, ket hop
+0.212	0.878	0.476	voi tinh cia sao dE dua ra luan giai ding dan va tinh te.
+0.271	0.855	0.517	Dudi day la cicy tuong co ban cua truong hop auing thien di
+0.212	0.833	0.123	tyr Hoa Khoa：
+0.271	0.812	0.513	（1） Trubng hop Hoa Khoa Inam sinh］ cung thien di, lay
+0.216	0.790	0.572	tuong: c quy nhin o phuong xa; lic xuat ngoai co the co danh tieng
+0.212	0.768	0.580	tot; hodc di xa, xust ngoai co the hoc len cao. Ddi voi cung menh, day
+0.212	0.745	0.580	Ia menh tgo trong mong mot vien canb tuong lai binh yen thuin lpi：
+0.212	0.725	0.576	khong thay bien dong bat on, tuy khong phai la "nha ving rve rar
+0.212	0.703	0.576	nhung cpide sur hoa hop vui ve va hanh phiic. Nhung lic cung thien
+0.216	0.680	0.572	di tu Hoa Khoa, tinh huGng tim dugc phuong vi phong thiy cat Igi
+0.216	0.658	0.572	vi d ben ngoal nho bileu hien kiet xuat ma co durgc thanh danh, se
+0.216	0.637	0.572	khdc voi tinh huGing gip gi guy nhian o ben ngoii. Noi dio lai, giong
+0.216	0.615	0.572	nhur chi cin "kim thien thoat xic" chay ra duoc nudc ngoai thi co the
+0.216	0.592	0.572	tranh xa thi phi, roi rdm phien phirc. Lurc the dong cia tu H6a Khoa
+0.216	0.570	0.572	Ia tir sao d cung thien di phong ra, co tdc dung giai ach, che gilfiu cail
+0.216	0.548	0.572	xlu, hosc hoa giai tdc dung cia Hoa Ki diin tir cung minb; thim chi
+0.216	0.525	0.572	hoa gial thc dung cia Hoa Ki ［nam sinh） o cung thien di ddi voi
+0.216	0.505	0.572	menh tgo Ih si sinh ra luc xung kich, khitn nhimg tdc dung xiu
+0.216	0.482	0.572	chuyifn hoa thinh co th& tifp nhan, hodc bltin thanh chi co hinh thirc
+0.216	0.460	0.335	xlu nhung khong c6 ap luc vi thue chait.
+0.279	0.437	0.506	（2） Lyc tdc dong cia tu hoa se khong xay ra thuong ngay. mal
+0.219	0.418	0.565	Nic bi xung kich hobe kich phat, co che tur hoa moi khoi dong, cho
+0.216	0.393	0.572	nen thoi gian khong iau dai. Lic phat huy tac dung. con co y tuong：
+0.219	0.375	0.572	"cai kho I6 cai khon". Phuong chch hoa giai tai ach co the la nho vio
+0.223	0.352	0.558	ri thic chuyen mon hojc ban nang munu sinh thien phi, hoie t/
+0.223	0.332	0.558	cinh nghiem timg trai trong cudc s6ng. Nhumg bat ke la cach nao
+0.216	0.308	0.572	"lam nguy khong bi roi loan"' hobc "c6 phuong phap" vin la thuoc
+0.216	0.285	0.301	tinh cia cung thien di tu H6a Khoa.
+0.271	0.263	0.517	（3） Hi6a Khoa fnam sinh］ o cung thiten di la co luc tro giup cia
+0.216	0.242	0.572	quy nhan; con tur H6a Khoa la troi gilip, tu gitp, quy nhan chinh la
+0.216	0.220	0.164	bin than menh tao.
+0.271	0.198	0.517	（4） Lic ra ben ngoai, menh tao se rit luru y hinh tuong cia
+0.216	0.177	0.572	minh, vi du nhur khong dung tuc, cach in mac va trang stic hop voi
+0.216	0.155	0.572	than phan, the difn. Giong nhu nhing sieu sao ca nhac hay minh
+0.216	0.112	0.152	KHAM THIEN BINGHI

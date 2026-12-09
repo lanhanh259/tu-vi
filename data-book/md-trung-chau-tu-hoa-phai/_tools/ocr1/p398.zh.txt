@@ -1,0 +1,22 @@
+0.212	0.920	0.271	hien hoa, khong tinh todn so do.
+0.268	0.898	0.524	Nen di xa de hoc tap, roi xa gia dinh tim hu6ng phat trien se
+0.212	0.878	0.160	dE c thanh danh.
+0.268	0.853	0.524	O ben ngoai cat Ioi, lam vifc se co quy nhan giup do, gioi
+0.212	0.832	0.580	thieu, de bat, nang do: thich hop Lam cong vife ve van. （Xin xem
+0.212	0.810	0.312	them muc lien quan trong chuong 6）
+0.279	0.655	0.401	Cung thien di Hoa Khoa nhip cung huynh de：
+0.279	0.635	0.357	Tro Jue cho anh chi em, la quy nhan cia ho.
+0.268	0.610	0.524	Xi giao hoa hop voi ban be, ban be phin nhieu th ngudi hitn
+0.216	0.588	0.554	hoa, lE d6. "quan tir chi gino"， ban be thuong Ia ngudi co teng tim，
+0.271	0.567	0.372	Bon be phin nhfeu co thf gip do l5n nhau.
+0.212	0.433	0.093	menh tao.
+0.264	0.412	0.524	Vo chong song voi nhau binh yin, hoa hop, it xiy ra tranh
+0.212	0.387	0.052	chap
+0.268	0.342	0.375	Cung thien di Hoa Khoa nhip cung tir nar
+0.208	0.257	0.182	ngoii cb tieng tim.
+0.271	0.210	0.390	Cung thien di Hoa Khoa nhap cung tii bach：
+0.271	0.188	0.520	Ding tfen c ki hogch ro rang, can doi thu chi, thu nhap on
+0.212	0.165	0.420	dinh, tai van binh on, thuan loi, it nhung deu din.
+0.264	0.143	0.524	O ben ngoai c quy nhan gitip do, xir su vfi moi ngudi mot
+0.212	0.100	0.152	KHAM THIEN BI NGHI
+0.747	0.092	0.033	399
